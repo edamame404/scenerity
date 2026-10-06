@@ -1,0 +1,11 @@
+{
+	"name": "scenerity",
+	"compatibility_date": "2026-10-06",
+	"assets": {
+		"directory": "./dist"
+	},
+	"routes": [
+		{ "pattern": "scenerity.org", "custom_domain": true },
+		{ "pattern": "www.scenerity.org", "custom_domain": true }
+	]
+}
