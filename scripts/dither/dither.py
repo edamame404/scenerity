@@ -37,7 +37,8 @@ def floyd(g):
     return out
 
 
-def halftone(g, cell=7, angle=45):
+def halftone(g, cell=4.0, angle=45, gamma=0.78):
+    g = np.clip(g, 0, 1) ** gamma  # lift tones so the dots stay light and airy
     h, w = g.shape
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     a = math.radians(angle)
@@ -47,7 +48,7 @@ def halftone(g, cell=7, angle=45):
     return (g > (1 - screen) * 0.98 + 0.01).astype(np.float32) * 1.0
 
 
-def scan(g, pitch=10, blur=1.6, gamma=0.8, max_cover=0.9):
+def scan(g, pitch=6, blur=1.0, gamma=0.7, max_cover=0.78):
     """Line screen: horizontal lines whose thickness follows tone (engraving look).
 
     A triangle wave across each pitch sets the threshold, so thickness is linear in

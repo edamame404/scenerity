@@ -111,7 +111,16 @@ const items = s.photos.map((p) => ({
 		}
 		function resetZoom() { sc = 1; tx = 0; ty = 0; apply(); }
 
+		// controls fade out after a moment so the photo has the whole screen
+		let idleT;
+		function wake() {
+			dlg.classList.remove('idle');
+			clearTimeout(idleT);
+			idleT = setTimeout(() => dlg.classList.add('idle'), 2600);
+		}
+		['pointermove', 'pointerdown', 'keydown', 'touchstart'].forEach((ev) => dlg.addEventListener(ev, wake, { passive: true }));
 		function show(n) {
+			wake();
 			i = (n + items.length) % items.length;
 			const it = items[i];
 			resetZoom();
