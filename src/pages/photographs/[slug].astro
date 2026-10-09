@@ -10,6 +10,8 @@ export async function getStaticPaths() {
 	return all.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 const { entry } = Astro.props;
+const pick = <T,>(opts: T[], key: string) => opts[[...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % opts.length];
+const shadows = pick([['d'], ['e', 'cl'], ['a', 'c'], ['bl'], ['d', 'cl'], ['e']], entry.id);
 const s = entry.data;
 // justified rows: add photos until the row's combined aspect ratio is wide enough
 const ratioOf = (file: string) => {
@@ -34,7 +36,7 @@ const items = s.photos.map((p) => ({
 	place: p.place ?? s.place ?? '',
 }));
 ---
-<Base title={s.title} description={s.summary}>
+<Base title={s.title} description={s.summary} shadows={shadows}>
 	<div class="wrap">
 		<div class="lab-head">
 			<div class="label crumb"><a href="/photographs/">Photographs</a> / {fmt(s.date)}{s.place ? ` / ${s.place}` : ''}</div>

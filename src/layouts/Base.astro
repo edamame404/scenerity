@@ -7,8 +7,8 @@ import WordField from '../components/WordField.astro';
 import social from '../data/social.json';
 import Dapple from '../components/Dapple.astro';
 
-interface Props { title?: string; description?: string; }
-const { title, description = 'Photographs and thoughts.' } = Astro.props;
+interface Props { title?: string; description?: string; shadows?: string[]; }
+const { title, description = 'Photographs and thoughts.', shadows = [] } = Astro.props;
 const full = title ? `${title} / Scenerity` : 'Scenerity';
 const path = Astro.url.pathname;
 const nav = [
@@ -75,6 +75,6 @@ const nav = [
 			paint();
 		})();
 	</script>
-	<Dapple />
+	<Dapple layers={shadows} />
 	</body>
 </html>

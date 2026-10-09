@@ -258,3 +258,6 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 [data-theme='dark'] .cf { background: linear-gradient(90deg, transparent 0, rgba(255, 224, 168, 0.10) 30%, rgba(255, 224, 168, 0.03) 50%, rgba(0, 0, 0, 0.32) 74%, transparent 100%); }
 @media (prefers-reduced-motion: reduce) { .cf, .curtain-sway { animation: none; } }
 @media print { .curtain { display: none; } }
+
+/* each page shows only its own few shadows, so keep them present rather than fading out completely */
+.dapple .dp { --o1: 0.04 !important; }
