@@ -251,17 +251,26 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 	mask-composite: intersect; }
 .curtain-sway { position: absolute; inset: 0 -4vw 0 -2vw; transform-origin: 80% 0; animation: curtain-gust 11s ease-in-out infinite alternate; }
 .cf { position: absolute; top: 0; bottom: 0; transform-origin: 50% 0;
-	background: linear-gradient(90deg, transparent 0, rgba(255, 251, 238, 0.62) 16%, rgba(255, 251, 238, 0.2) 40%, rgba(96, 66, 32, 0.2) 62%, rgba(96, 66, 32, 0.06) 82%, transparent 100%);
+	background: linear-gradient(90deg, transparent 0, rgba(255, 251, 238, var(--a)) 22%, rgba(255, 251, 238, calc(var(--a) * 0.35)) 46%, rgba(96, 66, 32, var(--s)) 70%, rgba(96, 66, 32, calc(var(--s) * 0.3)) 88%, transparent 100%);
 	animation: cf-billow var(--dur) ease-in-out var(--delay) infinite alternate; }
-/* the fine woven grain of linen: threads in both directions, slightly uneven */
-.weave { position: absolute; inset: 0; opacity: 0.9;
+.cf.flip { transform: scaleX(-1); animation-name: cf-billow-flip; }
+.crease { position: absolute; top: 0; bottom: 0; transform-origin: 50% 0; opacity: var(--o);
+	background: linear-gradient(90deg, transparent, rgba(96, 66, 32, 0.55) 50%, transparent);
+	-webkit-mask-image: linear-gradient(to bottom, #000 0, #000 60%, transparent 100%); mask-image: linear-gradient(to bottom, #000 0, #000 60%, transparent 100%);
+	animation: cf-billow var(--dur) ease-in-out var(--delay) infinite alternate; }
+.weave { position: absolute; inset: -40px; filter: url(#linen-warp); opacity: 0.95;
 	background:
-		repeating-linear-gradient(90deg, rgba(110, 80, 44, 0.075) 0 1px, transparent 1px 3px),
-		repeating-linear-gradient(0deg, rgba(110, 80, 44, 0.06) 0 1px, transparent 1px 4px),
-		repeating-linear-gradient(90deg, rgba(255, 252, 240, 0.12) 0 1px, transparent 1px 7px); }
+		repeating-linear-gradient(90deg, rgba(110, 80, 44, 0.08) 0 1px, transparent 1px 3px),
+		repeating-linear-gradient(0deg, rgba(110, 80, 44, 0.065) 0 1px, transparent 1px 4px),
+		repeating-linear-gradient(90deg, rgba(255, 252, 240, 0.12) 0 1px, transparent 1px 7px),
+		repeating-linear-gradient(0deg, rgba(110, 80, 44, 0.05) 0 2px, transparent 2px 23px); }
 @keyframes cf-billow {
 	from { transform: skewX(calc(var(--lean) * -1)) scaleX(0.82) translateX(-2.4vw); }
 	to { transform: skewX(var(--lean)) scaleX(1.2) translateX(2.8vw); }
+}
+@keyframes cf-billow-flip {
+	from { transform: scaleX(-1) skewX(calc(var(--lean) * -1)) scaleX(0.82) translateX(-2.4vw); }
+	to { transform: scaleX(-1) skewX(var(--lean)) scaleX(1.2) translateX(2.8vw); }
 }
 @keyframes curtain-gust {
 	0% { transform: translateX(-2.6vw) skewX(-2.4deg); }
@@ -269,6 +278,7 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 	100% { transform: translateX(3.4vw) skewX(3.2deg); }
 }
 [data-theme='dark'] .cf { background: linear-gradient(90deg, transparent 0, rgba(255, 224, 168, 0.12) 16%, rgba(255, 224, 168, 0.04) 40%, rgba(0, 0, 0, 0.34) 62%, rgba(0, 0, 0, 0.1) 82%, transparent 100%); }
+[data-theme='dark'] .crease { background: linear-gradient(90deg, transparent, rgba(0,0,0,0.7) 50%, transparent); }
 [data-theme='dark'] .weave { opacity: 0.5; filter: invert(1) sepia(1) saturate(1.6) brightness(0.55); }
 @media (max-width: 700px) { .curtain { width: 62vw; } }
 @media (prefers-reduced-motion: reduce) { .cf, .curtain-sway { animation: none; } }
