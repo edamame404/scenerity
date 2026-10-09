@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scenerity title and body options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Doto:ROND,wght@0..100,100..900&family=Antonio:wght@100;200;300;400&family=Barlow+Condensed:wght@200;300;400&family=Saira+Extra+Condensed:wght@200;300;400&family=IBM+Plex+Sans+Condensed:wght@200;300;400&family=Fragment+Mono&family=Cutive+Mono&family=IBM+Plex+Mono:wght@200;300;400&family=Courier+Prime:wght@400&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#f7f5f0; --ink:#2b2b2b; --mute:#6b6b6b; --rule:#b9b7b1; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:14px/1.6 "IBM Plex Mono", monospace; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 24px 80px; }
+  h1 { font:400 14px/1.4 "IBM Plex Mono"; letter-spacing:.08em; text-transform:uppercase; margin:36px 0 6px; color:#000; }
+  .lead { color:var(--mute); max-width:70ch; margin:0 0 8px; }
+  h2 { font:400 12px/1 "IBM Plex Mono"; letter-spacing:.1em; text-transform:uppercase; margin:48px 0 14px; color:#000; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); border-top:1px solid var(--rule); border-left:1px solid var(--rule); }
+  .card { padding:18px 20px 24px; border-right:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+  .tag { display:flex; justify-content:space-between; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); }
+  .tag b { color:#000; font-weight:400; }
+  .t { font-size:56px; line-height:1.05; margin:16px 0 4px; color:#111; }
+  .meta { font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); }
+  .b { font-size:17px; line-height:1.75; margin:14px 0 0; max-width:62ch; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Scenerity / title and body options</h1>
+  <p class="lead">Part 1 is the page title: narrower, less rounded, finer. Part 2 is the reading text: lighter weight and softer ink instead of solid black. Pick a letter in each part.</p>
+
+  <h2>1 / Title</h2>
+  <div class="grid">
+    <div class="card"><div class="tag"><b>T1 - Doto, square dots</b><span>ROND 0, weight 500</span></div><div class="t" style="font-family:'Doto';font-variation-settings:'ROND' 0;font-weight:500;letter-spacing:-0.03em;font-size:52px">Sample Thought</div></div>
+    <div class="card"><div class="tag"><b>T2 - Doto, square, tight</b><span>ROND 0, weight 700, narrower</span></div><div class="t" style="font-family:'Doto';font-variation-settings:'ROND' 0;font-weight:700;letter-spacing:-0.06em;font-size:50px;transform:scaleX(.88);transform-origin:left">Sample Thought</div></div>
+    <div class="card"><div class="tag"><b>T3 - Antonio Light</b><span>tall, narrow, refined</span></div><div class="t" style="font-family:'Antonio';font-weight:300;font-size:64px;letter-spacing:.01em">Sample Thought</div></div>
+    <div class="card"><div class="tag"><b>T4 - Barlow Condensed Light</b><span>calm, slightly technical</span></div><div class="t" style="font-family:'Barlow Condensed';font-weight:300;font-size:64px;letter-spacing:.01em">Sample Thought</div></div>
+    <div class="card"><div class="tag"><b>T5 - Saira Extra Condensed Light</b><span>squared, robotic</span></div><div class="t" style="font-family:'Saira Extra Condensed';font-weight:300;font-size:68px">Sample Thought</div></div>
+    <div class="card"><div class="tag"><b>T6 - IBM Plex Sans Condensed Light</b><span>quiet, matches Plex Mono</span></div><div class="t" style="font-family:'IBM Plex Sans Condensed';font-weight:300;font-size:56px;letter-spacing:-0.01em">Sample Thought</div></div>
+    <div class="card"><div class="tag"><b>T7 - Fragment Mono</b><span>sharp, narrow-ish mono</span></div><div class="t" style="font-family:'Fragment Mono';font-size:44px;letter-spacing:-0.04em">Sample Thought</div></div>
+    <div class="card"><div class="tag"><b>T8 - Antonio ExtraLight, caps</b><span>sophisticated, airy</span></div><div class="t" style="font-family:'Antonio';font-weight:200;font-size:56px;text-transform:uppercase;letter-spacing:.06em">Sample Thought</div></div>
+  </div>
+
+  <h2>2 / Reading text</h2>
+  <div class="grid">
+    <div class="card"><div class="tag"><b>B1 - Courier Prime, soft ink</b><span>#2b2b2b, 17px</span></div><div class="meta" style="margin-top:14px">Thoughts / 2026.10.01</div><p class="b" style="font-family:'Courier Prime';color:#444">This is placeholder text. It exists only to test the reading column, line length and type. Replace it with a real thought. Typewriter text at a comfortable size reads well for a few thousand words.</p></div>
+    <div class="card"><div class="tag"><b>B2 - Cutive Mono</b><span>thin true typewriter</span></div><div class="meta" style="margin-top:14px">Thoughts / 2026.10.01</div><p class="b" style="font-family:'Cutive Mono';font-size:18px;color:#222">This is placeholder text. It exists only to test the reading column, line length and type. Replace it with a real thought. Typewriter text at a comfortable size reads well for a few thousand words.</p></div>
+    <div class="card"><div class="tag"><b>B3 - IBM Plex Mono Light</b><span>weight 300</span></div><div class="meta" style="margin-top:14px">Thoughts / 2026.10.01</div><p class="b" style="font-family:'IBM Plex Mono';font-weight:300;color:#222">This is placeholder text. It exists only to test the reading column, line length and type. Replace it with a real thought. Typewriter text at a comfortable size reads well for a few thousand words.</p></div>
+    <div class="card"><div class="tag"><b>B4 - IBM Plex Mono ExtraLight</b><span>weight 200, lightest</span></div><div class="meta" style="margin-top:14px">Thoughts / 2026.10.01</div><p class="b" style="font-family:'IBM Plex Mono';font-weight:200;color:#111">This is placeholder text. It exists only to test the reading column, line length and type. Replace it with a real thought. Typewriter text at a comfortable size reads well for a few thousand words.</p></div>
+    <div class="card"><div class="tag"><b>B5 - Courier Prime, lighter gray</b><span>#555</span></div><div class="meta" style="margin-top:14px">Thoughts / 2026.10.01</div><p class="b" style="font-family:'Courier Prime';color:#666;font-size:16.5px">This is placeholder text. It exists only to test the reading column, line length and type. Replace it with a real thought. Typewriter text at a comfortable size reads well for a few thousand words.</p></div>
+    <div class="card"><div class="tag"><b>B6 - Space Mono</b><span>regular, geometric</span></div><div class="meta" style="margin-top:14px">Thoughts / 2026.10.01</div><p class="b" style="font-family:'Space Mono';font-size:15.5px;color:#333">This is placeholder text. It exists only to test the reading column, line length and type. Replace it with a real thought. Typewriter text at a comfortable size reads well for a few thousand words.</p></div>
+  </div>
+</div>
+</body>
+</html>
