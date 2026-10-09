@@ -47,11 +47,23 @@ def halftone(g, cell=7, angle=45):
     return (g > (1 - screen) * 0.98 + 0.01).astype(np.float32) * 1.0
 
 
-def scan(g, pitch=4):
+def scan(g, pitch=10, blur=1.6, gamma=0.8, max_cover=0.9):
+    """Line screen: horizontal lines whose thickness follows tone (engraving look).
+
+    A triangle wave across each pitch sets the threshold, so thickness is linear in
+    darkness. max_cover keeps a hairline gap even in the deepest shadows.
+    """
+    from PIL import ImageFilter
     h, w = g.shape
+    im = Image.fromarray((np.clip(g, 0, 1) * 255).astype(np.uint8))
+    if blur:
+        im = im.filter(ImageFilter.GaussianBlur(blur))
+    g = (np.asarray(im, dtype=np.float32) / 255.0) ** gamma
     yy = np.arange(h, dtype=np.float32)[:, None]
-    wave = (np.sin(2 * math.pi * yy / pitch) + 1) / 2
-    return (g > wave * 0.9 + 0.05).astype(np.float32) * np.ones((1, w), np.float32)
+    frac = (yy / pitch) % 1.0
+    tri = 1.0 - np.abs(2.0 * frac - 1.0)          # 0 at line edge, 1 at line center
+    ink = g < tri * max_cover + (1 - max_cover) * 0.0
+    return np.where(ink, 0.0, 1.0).astype(np.float32) * np.ones((1, w), np.float32)
 
 
 def save(arr, path, ink, paper):
