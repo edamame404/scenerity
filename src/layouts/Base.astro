@@ -1,7 +1,6 @@
 ---
 import '@fontsource-variable/inconsolata/wght.css';
 import '@fontsource/lekton/400.css';
-import '@fontsource-variable/handjet/wght.css';
 import '../styles/global.css';
 import Subscribe from '../components/Subscribe.astro';
 
@@ -9,9 +8,6 @@ interface Props { title?: string; description?: string; }
 const { title, description = 'Photographs and thoughts.' } = Astro.props;
 const full = title ? `${title} / Scenerity` : 'Scenerity';
 const path = Astro.url.pathname;
-const lab = import.meta.env.PUBLIC_STYLE_LAB;
-const labNames = {"W1": "Dotted (current) - Handjet light", "W2": "Prompt - scenerity_ with a blinking cursor", "W3": "Spaced capitals - SCENERITY, wide tracking", "W4": "File path - ~/scenerity", "W5": "Light mono - thin lowercase monospace", "W6": "Reading face - Scenerity in Lekton", "W7": "Bracketed - [scenerity]", "W8": "Block cursor - scenerity with a blinking block", "W9": "Condensed caps - tall narrow SCENERITY, light", "W10": "Domain - scenerity.org"};
-if (lab) { await import('../styles/lab.css'); }
 const nav = [
 	['/photographs/', 'Photographs'],
 	['/thoughts/', 'Thoughts'],
@@ -29,7 +25,6 @@ const nav = [
 		<meta property="og:title" content={full} />
 		<meta property="og:description" content={description} />
 		<meta name="generator" content={Astro.generator} />
-		{lab && <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300&display=swap" rel="stylesheet" />}
 		<script is:inline>
 			(function () {
 				var t = new URLSearchParams(location.search).get('theme');
@@ -72,26 +67,5 @@ const nav = [
 			paint();
 		})();
 	</script>
-	{lab && (
-		<>
-			<div class="lab-name" id="lab-name"></div>
-			<div class="lab-bar" id="lab-bar">
-				<span class="k">Wordmark</span>
-				{Object.keys(labNames).map((k) => <button type="button" data-v={k} aria-pressed="false">{k}</button>)}
-				<button type="button" data-v="">Reset</button>
-			</div>
-			<script is:inline define:vars={{ labNames }}>
-				(function () {
-					var root = document.documentElement, bar = document.getElementById('lab-bar'), nm = document.getElementById('lab-name');
-					var q = new URLSearchParams(location.search);
-					function set(v) { if (v) root.dataset.w = v; else delete root.dataset.w; try { v ? localStorage.setItem('lab-w', v) : localStorage.removeItem('lab-w'); } catch (e) {} paint(); }
-					function paint() { var cur = root.dataset.w || ''; nm.textContent = cur ? cur + ' / ' + labNames[cur] : 'current'; bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', cur && b.dataset.v === cur ? 'true' : 'false'); }); }
-					var v0 = q.get('w'); try { v0 = v0 || localStorage.getItem('lab-w'); } catch (e) {} if (v0) root.dataset.w = v0;
-					bar.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) set(b.dataset.v); });
-					paint();
-				})();
-			</script>
-		</>
-	)}
 	</body>
 </html>

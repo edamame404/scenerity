@@ -12,7 +12,6 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@fontsource-variable/handjet": "^5.3.0",
     "@fontsource-variable/inconsolata": "^5.3.0",
     "@fontsource/lekton": "^5.3.0",
     "astro": "^7.3.6"

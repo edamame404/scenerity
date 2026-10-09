@@ -6,7 +6,7 @@
 	--body-ink: #4b3f2f;
 	--title-ink: #2a2116;
 	--rule: #cfbe9f;
-	--display: 'Handjet Variable', 'Inconsolata Variable', monospace;
+	--display: 'Inconsolata Variable', ui-monospace, Menlo, monospace;
 	--head: 'Lekton', 'Inconsolata Variable', monospace;
 	--ui: 'Inconsolata Variable', ui-monospace, Menlo, monospace;
 	--prose: 'Lekton', 'Inconsolata Variable', ui-monospace, monospace;
@@ -43,7 +43,9 @@ img, video { max-width: 100%; display: block; }
 /* header */
 .site-header { border-top: 1px solid var(--rule); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 32px; padding-top: 14px; padding-bottom: 14px; }
-.wordmark { font-family: var(--display); font-weight: 200; font-size: 34px; line-height: 1; text-decoration: none; letter-spacing: 0.02em; color: var(--title-ink); }
+.wordmark { font: 400 22px/1 var(--ui); text-transform: lowercase; text-decoration: none; letter-spacing: 0.01em; color: var(--title-ink); }
+.wordmark::before { content: '[ '; color: var(--mute); }
+.wordmark::after { content: ' ]'; color: var(--mute); }
 .nav { display: flex; gap: 22px; flex-wrap: wrap; }
 .nav a { font: 400 12px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent; }
 .nav a:hover, .nav a[aria-current='page'] { border-bottom-color: var(--ink); }
