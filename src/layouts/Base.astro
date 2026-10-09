@@ -10,6 +10,9 @@ interface Props { title?: string; description?: string; }
 const { title, description = 'Photographs and thoughts.' } = Astro.props;
 const full = title ? `${title} / Scenerity` : 'Scenerity';
 const path = Astro.url.pathname;
+const lab = import.meta.env.PUBLIC_STYLE_LAB;
+const labNames = {"B7": "JetBrains Mono - current", "B8": "JetBrains Mono Light - lighter", "B9": "Geist Mono - clean, modern", "B10": "Red Hat Mono - friendly, round", "B11": "Sometype Mono - compact, editorial", "B12": "Fira Code - coder classic", "B13": "Source Code Pro - neutral, warm", "B14": "Roboto Mono - tall, tidy", "B15": "Spline Sans Mono - soft, geometric", "B16": "Chivo Mono - sturdy grotesque", "B17": "Intel One Mono - open, legible", "B18": "Reddit Mono - crisp, friendly", "B19": "Overpass Mono - highway-sign feel", "B20": "Noto Sans Mono - plain", "B21": "Victor Mono - narrow, slanted italics", "B22": "Sono - wide, techy", "B23": "M PLUS 1 Code - compact", "B24": "Ubuntu Sans Mono - humanist", "B25": "Lekton - thin, instrument-like", "B26": "B612 Mono - cockpit, aviation"};
+if (lab) { await import('../styles/lab.css'); }
 const nav = [
 	['/photographs/', 'Photographs'],
 	['/thoughts/', 'Thoughts'],
@@ -27,6 +30,7 @@ const nav = [
 		<meta property="og:title" content={full} />
 		<meta property="og:description" content={description} />
 		<meta name="generator" content={Astro.generator} />
+		{lab && <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400&family=Geist+Mono&family=Red+Hat+Mono&family=Sometype+Mono&family=Fira+Code&family=Source+Code+Pro&family=Roboto+Mono&family=Spline+Sans+Mono&family=Chivo+Mono&family=Intel+One+Mono&family=Reddit+Mono&family=Overpass+Mono&family=Noto+Sans+Mono&family=Victor+Mono&family=Sono&family=M+PLUS+1+Code&family=Ubuntu+Sans+Mono&family=Lekton&family=B612+Mono&display=swap" rel="stylesheet" />}
 		<script is:inline>
 			try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 		</script>
@@ -56,5 +60,26 @@ const nav = [
 			try { localStorage.setItem('theme', next); } catch (e) {}
 		});
 	</script>
-		</body>
+			{lab && (
+		<>
+			<div class="lab-name" id="lab-name"></div>
+			<div class="lab-bar" id="lab-bar">
+				<span class="k">Body</span>
+				{Object.keys(labNames).map((k) => <button type="button" data-v={k} aria-pressed="false">{k}</button>)}
+				<button type="button" data-v="">Reset</button>
+			</div>
+			<script is:inline define:vars={{ labNames }}>
+				(function () {
+					var root = document.documentElement, bar = document.getElementById('lab-bar'), nm = document.getElementById('lab-name');
+					var q = new URLSearchParams(location.search);
+					function set(v) { if (v) root.dataset.b = v; else delete root.dataset.b; try { v ? localStorage.setItem('lab-b', v) : localStorage.removeItem('lab-b'); } catch (e) {} paint(); }
+					function paint() { var cur = root.dataset.b || ''; nm.textContent = cur ? cur + ' / ' + labNames[cur] : 'default'; bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === cur && cur ? 'true' : 'false'); }); }
+					var v0 = q.get('b'); try { v0 = v0 || localStorage.getItem('lab-b'); } catch (e) {} if (v0) root.dataset.b = v0;
+					bar.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) set(b.dataset.v); });
+					paint();
+				})();
+			</script>
+		</>
+	)}
+	</body>
 </html>

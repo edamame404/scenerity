@@ -1,0 +1,29 @@
+
+/* preview only: body font options */
+.prose .body { font-family: var(--b-ff, var(--prose)); font-weight: var(--b-fw, 400); color: var(--b-color, var(--body-ink)); font-size: var(--b-fs, 16px); }
+[data-b='B7'] { --b-ff: 'JetBrains Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 16px; }
+[data-b='B8'] { --b-ff: 'JetBrains Mono', monospace; --b-fw: 300; --b-color: #555; --b-fs: 16px; }
+[data-b='B9'] { --b-ff: 'Geist Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 15.5px; }
+[data-b='B10'] { --b-ff: 'Red Hat Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 16px; }
+[data-b='B11'] { --b-ff: 'Sometype Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 16px; }
+[data-b='B12'] { --b-ff: 'Fira Code', monospace; --b-fw: 400; --b-color: #555; --b-fs: 15.5px; }
+[data-b='B13'] { --b-ff: 'Source Code Pro', monospace; --b-fw: 400; --b-color: #555; --b-fs: 16px; }
+[data-b='B14'] { --b-ff: 'Roboto Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 15.5px; }
+[data-b='B15'] { --b-ff: 'Spline Sans Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 16px; }
+[data-b='B16'] { --b-ff: 'Chivo Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 15.5px; }
+[data-b='B17'] { --b-ff: 'Intel One Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 15.5px; }
+[data-b='B18'] { --b-ff: 'Reddit Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 15.5px; }
+[data-b='B19'] { --b-ff: 'Overpass Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 16px; }
+[data-b='B20'] { --b-ff: 'Noto Sans Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 15.5px; }
+[data-b='B21'] { --b-ff: 'Victor Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 16px; }
+[data-b='B22'] { --b-ff: 'Sono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 15.5px; }
+[data-b='B23'] { --b-ff: 'M PLUS 1 Code', monospace; --b-fw: 400; --b-color: #555; --b-fs: 15.5px; }
+[data-b='B24'] { --b-ff: 'Ubuntu Sans Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 16px; }
+[data-b='B25'] { --b-ff: 'Lekton', monospace; --b-fw: 400; --b-color: #444; --b-fs: 17px; }
+[data-b='B26'] { --b-ff: 'B612 Mono', monospace; --b-fw: 400; --b-color: #555; --b-fs: 15.5px; }
+[data-b] .prose .body blockquote { font-family: inherit; }
+.lab-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--paper); border-top: 1px solid var(--ink); padding: 8px var(--gutter); display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; font: 400 11px/1 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; }
+.lab-bar .k { color: var(--mute); margin-right: 8px; }
+.lab-bar button { font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; border: 1px solid var(--rule); color: var(--ink); padding: 6px 8px; cursor: pointer; border-radius: 3px; }
+.lab-bar button[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.lab-name { position: fixed; right: var(--gutter); bottom: 78px; font: 400 11px/1 var(--ui); letter-spacing: .08em; text-transform: uppercase; background: var(--ink); color: var(--paper); padding: 6px 8px; border-radius: 3px; z-index: 51; }
