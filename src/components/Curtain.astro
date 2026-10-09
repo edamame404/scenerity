@@ -1,16 +1,16 @@
 ---
-// A sheer curtain stirred by wind, for the home page: soft vertical folds that sway out of step,
-// so a ripple travels along the fabric. Only transforms animate. Seeded: same folds every build.
-const N = 15;
+// A light linen curtain on the right edge of the home page, stirred by wind. Structured pleats with crisp
+// edges and a fine woven grain; each pleat swings on its own beat so a ripple runs along the cloth.
+const N = 9;
 const folds = Array.from({ length: N }, (_, i) => {
-	const h = Math.sin(i * 12.9898) * 43758.5453;
+	const h = Math.sin((i + 3) * 12.9898) * 43758.5453;
 	const r = h - Math.floor(h);
 	return {
-		left: (i / N) * 100 - 4,
-		width: (100 / N) * (1.5 + r * 0.7),
-		dur: 8 + r * 6,
-		delay: -i * 1.15,
-		lean: 3 + r * 3,
+		left: (i / N) * 100 - 3,
+		width: (100 / N) * (1.35 + r * 0.45),
+		dur: 5.5 + r * 4.5,
+		delay: -i * 0.9,
+		lean: 6 + r * 6,
 	};
 });
 ---
@@ -19,5 +19,6 @@ const folds = Array.from({ length: N }, (_, i) => {
 		{folds.map((f) => (
 			<div class="cf" style={`left:${f.left}%;width:${f.width}%;--dur:${f.dur}s;--delay:${f.delay}s;--lean:${f.lean}deg`} />
 		))}
+		<div class="weave"></div>
 	</div>
 </div>

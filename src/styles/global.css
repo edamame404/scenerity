@@ -243,21 +243,33 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 @media (prefers-reduced-motion: reduce) { .dp { animation: none !important; opacity: calc(0.06 * var(--k)); } }
 @media print { .dapple { display: none; } }
 
-/* the home page curtain: a sheer fabric moved by wind, behind the cards */
-.curtain { position: fixed; top: 0; left: 0; right: 0; height: 82vh; z-index: 0; overflow: hidden; pointer-events: none;
-	-webkit-mask-image: linear-gradient(to bottom, #000 0, #000 52%, transparent 100%); mask-image: linear-gradient(to bottom, #000 0, #000 52%, transparent 100%); }
-.curtain-sway { position: absolute; inset: 0 -3vw; animation: curtain-gust 19s ease-in-out infinite alternate; }
+/* the home page curtain: light linen on the right side, moved by wind, behind the cards */
+.curtain { position: fixed; top: 0; right: 0; width: 40vw; min-width: 280px; height: 92vh; z-index: 0; overflow: hidden; pointer-events: none;
+	-webkit-mask-image: linear-gradient(to right, transparent 0, #000 34%), linear-gradient(to bottom, #000 0, #000 58%, transparent 100%);
+	-webkit-mask-composite: source-in;
+	mask-image: linear-gradient(to right, transparent 0, #000 34%), linear-gradient(to bottom, #000 0, #000 58%, transparent 100%);
+	mask-composite: intersect; }
+.curtain-sway { position: absolute; inset: 0 -4vw 0 -2vw; transform-origin: 80% 0; animation: curtain-gust 11s ease-in-out infinite alternate; }
 .cf { position: absolute; top: 0; bottom: 0; transform-origin: 50% 0;
-	background: linear-gradient(90deg, transparent 0, rgba(255, 251, 238, 0.55) 30%, rgba(255, 251, 238, 0.12) 50%, rgba(96, 66, 32, 0.15) 74%, transparent 100%);
+	background: linear-gradient(90deg, transparent 0, rgba(255, 251, 238, 0.62) 16%, rgba(255, 251, 238, 0.2) 40%, rgba(96, 66, 32, 0.2) 62%, rgba(96, 66, 32, 0.06) 82%, transparent 100%);
 	animation: cf-billow var(--dur) ease-in-out var(--delay) infinite alternate; }
+/* the fine woven grain of linen: threads in both directions, slightly uneven */
+.weave { position: absolute; inset: 0; opacity: 0.9;
+	background:
+		repeating-linear-gradient(90deg, rgba(110, 80, 44, 0.075) 0 1px, transparent 1px 3px),
+		repeating-linear-gradient(0deg, rgba(110, 80, 44, 0.06) 0 1px, transparent 1px 4px),
+		repeating-linear-gradient(90deg, rgba(255, 252, 240, 0.12) 0 1px, transparent 1px 7px); }
 @keyframes cf-billow {
-	from { transform: skewX(calc(var(--lean) * -1)) scaleX(0.88) translateX(-1.3vw); }
-	to { transform: skewX(var(--lean)) scaleX(1.14) translateX(1.5vw); }
+	from { transform: skewX(calc(var(--lean) * -1)) scaleX(0.82) translateX(-2.4vw); }
+	to { transform: skewX(var(--lean)) scaleX(1.2) translateX(2.8vw); }
 }
-@keyframes curtain-gust { from { transform: translateX(-1.4vw); opacity: 0.8; } to { transform: translateX(1.8vw); opacity: 1; } }
-[data-theme='dark'] .cf { background: linear-gradient(90deg, transparent 0, rgba(255, 224, 168, 0.10) 30%, rgba(255, 224, 168, 0.03) 50%, rgba(0, 0, 0, 0.32) 74%, transparent 100%); }
+@keyframes curtain-gust {
+	0% { transform: translateX(-2.6vw) skewX(-2.4deg); }
+	45% { transform: translateX(1.2vw) skewX(1.2deg); }
+	100% { transform: translateX(3.4vw) skewX(3.2deg); }
+}
+[data-theme='dark'] .cf { background: linear-gradient(90deg, transparent 0, rgba(255, 224, 168, 0.12) 16%, rgba(255, 224, 168, 0.04) 40%, rgba(0, 0, 0, 0.34) 62%, rgba(0, 0, 0, 0.1) 82%, transparent 100%); }
+[data-theme='dark'] .weave { opacity: 0.5; filter: invert(1) sepia(1) saturate(1.6) brightness(0.55); }
+@media (max-width: 700px) { .curtain { width: 62vw; } }
 @media (prefers-reduced-motion: reduce) { .cf, .curtain-sway { animation: none; } }
 @media print { .curtain { display: none; } }
-
-/* each page shows only its own few shadows, so keep them present rather than fading out completely */
-.dapple .dp { --o1: 0.04 !important; }
