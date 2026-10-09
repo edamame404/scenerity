@@ -10,8 +10,9 @@ interface Props {
 	text?: string;
 	kind?: string;
 	index?: number;
+	fx?: 'halftone' | 'scan';
 }
-const { href, series, file, tag, tagRight, title, text, kind, index } = Astro.props;
+const { href, series, file, tag, tagRight, title, text, kind, index, fx = 'halftone' } = Astro.props;
 const base = series && file ? `/photos/${series}/${file}` : null;
 const Tag = href ? 'a' : 'button';
 ---
@@ -21,7 +22,7 @@ const Tag = href ? 'a' : 'button';
 	{base && (
 		<div class="frame">
 			<img src={`${base}-tile.webp`} alt="" loading="lazy" decoding="async" />
-			<Fx src={`${base}-halftone.webp`} />
+			<Fx src={`${base}-${fx}.webp`} />
 		</div>
 	)}
 	<h3>{title}</h3>

@@ -2,23 +2,13 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
-const essays = defineCollection({
-	loader: glob({ pattern: '**/*.md', base: './src/content/essays' }),
+const thoughts = defineCollection({
+	loader: glob({ pattern: '**/*.md', base: './src/content/thoughts' }),
 	schema: z.object({
 		title: z.string(),
 		date: z.coerce.date(),
 		summary: z.string(),
-		draft: z.boolean().default(false),
-	}),
-});
-
-const reviews = defineCollection({
-	loader: glob({ pattern: '**/*.md', base: './src/content/reviews' }),
-	schema: z.object({
-		title: z.string(),
-		author: z.string(),
-		date: z.coerce.date(),
-		summary: z.string(),
+		book: z.string().optional(),
 		draft: z.boolean().default(false),
 	}),
 });
@@ -42,4 +32,4 @@ const series = defineCollection({
 	}),
 });
 
-export const collections = { essays, reviews, series };
+export const collections = { thoughts, series };

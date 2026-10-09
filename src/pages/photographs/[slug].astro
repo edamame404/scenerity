@@ -26,7 +26,7 @@ const items = s.photos.map((p) => ({
 		</div>
 		<div class="grid">
 			{s.photos.map((p, i) => (
-				<Tile series={entry.id} file={p.file} index={i} tag={`#${pad(i + 1)} ${p.place ?? s.place ?? ''}`} tagRight="Open" title={p.caption} />
+				<Tile fx={i % 2 ? 'scan' : 'halftone'} series={entry.id} file={p.file} index={i} tag={`#${pad(i + 1)} ${p.place ?? s.place ?? ''}`} tagRight="Open" title={p.caption} />
 			))}
 		</div>
 	</div>

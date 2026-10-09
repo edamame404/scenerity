@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import { fmt } from '../../lib';
 
 export async function getStaticPaths() {
-	const all = await getCollection('reviews', (e) => !e.data.draft);
+	const all = await getCollection('thoughts', (e) => !e.data.draft);
 	return all.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 const { entry } = Astro.props;
@@ -13,9 +13,10 @@ const d = entry.data;
 ---
 <Base title={d.title} description={d.summary}>
 	<article class="prose">
-		<div class="label meta"><a href="/reviews/">Reviews</a> / {fmt(d.date)} / {d.author}</div>
+		<div class="label meta"><a href="/thoughts/">Thoughts</a> / {fmt(d.date)}</div>
 		<h1>{d.title}</h1>
+		{d.book && <p class="label" style="margin:-12px 0 24px">On {d.book}</p>}
 		<div class="body"><Content /></div>
-		<a class="label back" href="/reviews/">Back to Reviews</a>
+		<a class="label back" href="/thoughts/">Back to Thoughts</a>
 	</article>
 </Base>

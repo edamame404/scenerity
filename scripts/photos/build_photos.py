@@ -6,7 +6,7 @@ originals/<series>/<name>.jpg  ->  public/photos/<series>/<name>-{full,tile,half
   full      original colors, 2000px long edge, lossy webp (lightbox and essay use)
   tile      original colors, 900px wide, lossy webp (hover reveal in grids)
   halftone  one-ink dot screen, 900px wide, lossless webp (grid default)
-  scan      one-ink line screen, 1600px wide, lossless webp (hero and wide use)
+  scan      one-ink line screen, 900px wide, lossless webp (grid, alternates with halftone)
 
 Ink is black on transparent so the CSS can set paper/ink and invert in dark mode.
 Usage: .venv/bin/python scripts/photos/build_photos.py [series ...]
@@ -63,7 +63,7 @@ def process(series_dir):
         t = t.resize((900, round(t.height * 900 / t.width)), Image.LANCZOS)
         t.save(out / f"{stem}-tile.webp", quality=80, method=6)
         ink_png(halftone(gray(im, 900))).save(out / f"{stem}-halftone.webp", lossless=True, method=6)
-        ink_png(scan(gray(im, 1600), pitch=5)).save(out / f"{stem}-scan.webp", lossless=True, method=6)
+        ink_png(scan(gray(im, 900), pitch=4)).save(out / f"{stem}-scan.webp", lossless=True, method=6)
         n += 1
         print(f"  {series_dir.name}/{stem}")
     return n

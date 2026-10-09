@@ -1,11 +1,11 @@
 ---
-title: Sample Essay
+title: Sample Thought
 date: 2026-10-01
-summary: A placeholder essay to test the reading layout.
+summary: A placeholder to test the reading layout.
 draft: false
 ---
 
-This is placeholder text. It exists only to test the reading column, line length and type. Replace it with a real essay.
+This is placeholder text. It exists only to test the reading column, line length and type. Replace it with a real thought.
 
 ## A Second Heading
 

@@ -9,13 +9,12 @@ import '../styles/global.css';
 import Subscribe from '../components/Subscribe.astro';
 
 interface Props { title?: string; description?: string; }
-const { title, description = 'Photographs, essays and book reviews.' } = Astro.props;
+const { title, description = 'Photographs and thoughts.' } = Astro.props;
 const full = title ? `${title} / Scenerity` : 'Scenerity';
 const path = Astro.url.pathname;
 const nav = [
 	['/photographs/', 'Photographs'],
-	['/essays/', 'Essays'],
-	['/reviews/', 'Reviews'],
+	['/thoughts/', 'Thoughts'],
 	['/about/', 'About'],
 ];
 ---
