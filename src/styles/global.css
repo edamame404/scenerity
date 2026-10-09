@@ -248,15 +248,15 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 	-webkit-mask-image: linear-gradient(to top left, #000 0, #000 30%, rgba(0,0,0,.6) 42%, rgba(0,0,0,.2) 52%, transparent 62%);
 	mask-image: linear-gradient(to top left, #000 0, #000 30%, rgba(0,0,0,.6) 42%, rgba(0,0,0,.2) 52%, transparent 62%); }
 .curtain-sway { position: absolute; width: 150vmax; height: 150vmax; right: -34vmax; top: -26vmax; transform-origin: 100% 40%; animation: curtain-gust 12s ease-in-out infinite alternate; }
-.cf { position: absolute; top: 0; bottom: 0; transform-origin: 50% 0;
-	background: linear-gradient(90deg, transparent 0, rgba(255, 251, 238, var(--a)) 22%, rgba(255, 251, 238, calc(var(--a) * 0.35)) 46%, rgba(96, 66, 32, var(--s)) 70%, rgba(96, 66, 32, calc(var(--s) * 0.3)) 88%, transparent 100%);
+.cf { position: absolute; top: 0; bottom: 0; transform-origin: 50% 0; filter: url(#cloth-edge);
 	animation: cf-billow var(--dur) ease-in-out var(--delay) infinite alternate; }
+.cf > i { position: absolute; inset: 0; background: linear-gradient(90deg, transparent 0, rgba(255, 251, 238, var(--a)) 22%, rgba(255, 251, 238, calc(var(--a) * 0.35)) 46%, rgba(96, 66, 32, calc(var(--s) * 2)) 70%, rgba(96, 66, 32, calc(var(--s) * 0.7)) 88%, transparent 100%); }
 .cf.flip { transform: scaleX(-1); animation-name: cf-billow-flip; }
-.crease { position: absolute; top: 0; bottom: 0; transform-origin: 50% 0; opacity: var(--o);
+.crease { position: absolute; top: 0; bottom: 0; transform-origin: 50% 0; opacity: var(--o); filter: url(#cloth-edge);
 	background: linear-gradient(90deg, transparent, rgba(96, 66, 32, 0.55) 50%, transparent);
 	-webkit-mask-image: linear-gradient(to bottom, #000 0, #000 60%, transparent 100%); mask-image: linear-gradient(to bottom, #000 0, #000 60%, transparent 100%);
 	animation: cf-billow var(--dur) ease-in-out var(--delay) infinite alternate; }
-.weave { position: absolute; inset: -40px; filter: url(#linen-warp); opacity: 0.95;
+.weave { position: absolute; inset: -40px; filter: url(#linen-warp); opacity: 0.55;
 	background:
 		repeating-linear-gradient(90deg, rgba(110, 80, 44, 0.08) 0 1px, transparent 1px 3px),
 		repeating-linear-gradient(90deg, rgba(255, 252, 240, 0.12) 0 1px, transparent 1px 7px); }
@@ -273,7 +273,7 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 	50% { transform: rotate(39deg) translateX(1vmax); }
 	100% { transform: rotate(44deg) translateX(2.6vmax); }
 }
-[data-theme='dark'] .cf { background: linear-gradient(90deg, transparent 0, rgba(255, 255, 255, calc(var(--a) * 0.85)) 22%, rgba(255, 255, 255, calc(var(--a) * 0.38)) 46%, rgba(20, 16, 12, calc(var(--s) * 1.9)) 72%, rgba(20, 16, 12, calc(var(--s) * 0.5)) 90%, transparent 100%); }
+[data-theme='dark'] .cf > i { background: linear-gradient(90deg, transparent 0, rgba(255, 255, 255, calc(var(--a) * 0.85)) 22%, rgba(255, 255, 255, calc(var(--a) * 0.38)) 46%, rgba(20, 16, 12, calc(var(--s) * 1.9)) 72%, rgba(20, 16, 12, calc(var(--s) * 0.5)) 90%, transparent 100%); }
 [data-theme='dark'] .crease { background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5) 50%, transparent); }
 [data-theme='dark'] .weave { opacity: 0.55; filter: url(#linen-warp) invert(1); }
 [data-theme='dark'] .curtain { background: radial-gradient(130% 110% at 100% 100%, rgba(255,255,255,0.07), transparent 70%); }
