@@ -210,19 +210,3 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 
 /* footer separator: content width like the other rules, with a clear strip so words don't cut through it */
 .site-footer .wrap::before { content: ''; flex: 0 0 100%; height: 0; border-top: 1px solid var(--rule); box-shadow: 0 0 10px 9px var(--paper); margin-bottom: 8px; }
-
-/* experiment: a coded sunrise (light) and dawn (dark) at the very end of the page */
-:root { --s1: #f3b21c; --s2: #ee8227; --s3: #e0587f; --s4: #c98a9a; --s5: #a99fc8; }
-[data-theme='dark'] { --s1: #ffdc7c; --s2: #ff9b52; --s3: #ff6f9b; --s4: #b0587f; --s5: #b7addc; }
-.sunrise { position: relative; z-index: 1; margin-top: -40px; padding-top: 30px; overflow: hidden; user-select: none; pointer-events: none;
-	display: flex; justify-content: center;
-	background: linear-gradient(to bottom, transparent 0, var(--paper) 42px);
-	-webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 46px); mask-image: linear-gradient(to bottom, transparent 0, #000 46px); }
-.sc { font: 400 11px/12px var(--ui); letter-spacing: 0; white-space: pre; -webkit-text-stroke: 0; flex: none; }
-.sr { height: 12px; white-space: pre; }
-.sc i { font-style: normal; }
-.sc .c1 { color: var(--s1); } .sc .c2 { color: var(--s2); } .sc .c3 { color: var(--s3); } .sc .c4 { color: var(--s4); } .sc .c5 { color: var(--s5); }
-.sc-dawn { display: none; }
-[data-theme='dark'] .sc-sunrise { display: none; }
-[data-theme='dark'] .sc-dawn { display: block; }
-@media print { .sunrise { display: none; } }
