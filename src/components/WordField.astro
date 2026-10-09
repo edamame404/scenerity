@@ -1,0 +1,38 @@
+---
+// A pale matrix of words for the footer. Seeded, so the pattern is identical on every build.
+const words = [
+	'compartmentalize', 'ruminate', 'contemplate', 'notice', 'linger', 'observe', 'wander', 'reflect',
+	'dwell', 'ponder', 'absorb', 'interpret', 'hesitate', 'remember', 'rehearse', 'imagine', 'drift',
+	'savor', 'surmise', 'digest', 'mull', 'brood', 'deliberate', 'reconsider', 'wonder', 'glimpse',
+	'frame', 'focus', 'develop', 'expose', 'crop', 'listen', 'recall', 'unfold', 'trace', 'attend',
+	'dawn', 'hush', 'pause', 'gather', 'sift', 'tend', 'let go', 'return', 'stay', 'look again',
+];
+function rng(seed: number) {
+	return () => {
+		seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+		let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+		t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+		return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+	};
+}
+const rand = rng(20261010);
+const ROWS = 9, PER_ROW = 46;
+const rows = Array.from({ length: ROWS }, () => {
+	const out: { w: string; hi: boolean }[] = [];
+	let last = '';
+	for (let i = 0; i < PER_ROW; i++) {
+		let w = words[Math.floor(rand() * words.length)];
+		while (w === last) w = words[Math.floor(rand() * words.length)];
+		last = w;
+		out.push({ w, hi: rand() < 0.07 });
+	}
+	return { indent: Math.floor(rand() * 14), out };
+});
+---
+<div class="wordfield" aria-hidden="true">
+	{rows.map((r) => (
+		<div class="wf-row" style={`padding-left:${r.indent}ch`}>
+			{r.out.map((x) => <span class={x.hi ? 'wf hi' : 'wf'}>{x.w}</span>)}
+		</div>
+	))}
+</div>

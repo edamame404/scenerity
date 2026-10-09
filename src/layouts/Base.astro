@@ -3,6 +3,7 @@ import '@fontsource-variable/inconsolata/wght.css';
 import '@fontsource/lekton/400.css';
 import '../styles/global.css';
 import Subscribe from '../components/Subscribe.astro';
+import WordField from '../components/WordField.astro';
 
 interface Props { title?: string; description?: string; }
 const { title, description = 'Photographs and thoughts.' } = Astro.props;
@@ -54,6 +55,7 @@ const nav = [
 				<Subscribe />
 				<div class="label"><a href="/rss.xml">RSS</a></div>
 			</div>
+			<WordField />
 		</footer>
 		<script is:inline>
 		(function () {
