@@ -51,7 +51,8 @@ img, video { max-width: 100%; display: block; }
 .nav a:hover, .nav a[aria-current='page'] { border-bottom-color: var(--ink); }
 
 /* footer */
-.site-footer { border-top: 1px solid var(--rule); margin-top: 96px; padding: 28px 0 0; overflow: hidden; }
+.site-footer { position: relative; overflow: hidden; border-top: 1px solid var(--rule); margin-top: 96px; padding: 34px 0 120px; min-height: 280px; }
+.site-footer .wrap { position: relative; z-index: 1; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; }
 
 /* lab-style page head */
@@ -178,12 +179,18 @@ dialog.lightbox:fullscreen { background: var(--paper); }
 @keyframes blink { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .prose h1::after, .lab-head h1::after { animation: none; } }
 
-/* footer: a pale matrix of words */
-.wordfield { margin-top: 44px; height: 190px; overflow: hidden; user-select: none; pointer-events: none;
-	font: 400 12px/1.95 var(--ui); letter-spacing: 0.05em; color: var(--mute);
-	-webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 28%, #000 62%, transparent 100%);
-	mask-image: linear-gradient(to bottom, transparent 0%, #000 28%, #000 62%, transparent 100%); }
+/* footer: a pale matrix of words behind the whole footer */
+.wordfield { position: absolute; inset: 0; z-index: 0; margin: 0; overflow: hidden; user-select: none; pointer-events: none;
+	padding-top: 6px; font: 400 12px/1.95 var(--ui); letter-spacing: 0.05em; color: var(--mute);
+	-webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 14%);
+	mask-image: linear-gradient(to bottom, transparent 0, #000 14%); }
 .wf-row { white-space: nowrap; }
 .wf { opacity: 0.2; margin-right: 1.6ch; }
-.wf.hi { opacity: 0.42; }
+.wf.hi { opacity: 0.4; }
 @media print { .wordfield { display: none; } }
+
+/* footer text stays readable over the word field: a soft paper halo behind it, stronger ink */
+.site-footer .wrap > * { background: var(--paper); box-shadow: 0 0 12px 10px var(--paper); border-radius: 2px; }
+.site-footer .label, .site-footer .subscribe p, .site-footer .subscribe input { color: var(--ink); }
+.site-footer .subscribe p { color: var(--body-ink); }
+.site-footer a { color: var(--ink); }
