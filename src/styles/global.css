@@ -2,15 +2,16 @@
 	--paper: #f7f5f0;
 	--ink: #000;
 	--mute: #666;
+	--body-ink: #555;
 	--rule: #b9b7b1;
-	--display: 'Doto Variable', 'IBM Plex Mono', monospace;
-	--head: 'Space Mono', 'IBM Plex Mono', monospace;
-	--ui: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
-	--prose: 'Courier Prime', 'Courier New', monospace;
+	--display: 'Handjet Variable', 'JetBrains Mono', monospace;
+	--head: 'Space Mono', 'JetBrains Mono', monospace;
+	--ui: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+	--prose: 'JetBrains Mono', ui-monospace, Menlo, monospace;
 	--page: 1180px;
 	--gutter: clamp(16px, 4vw, 32px);
 }
-[data-theme='dark'] { --paper: #0b0b0b; --ink: #f7f5f0; --mute: #9a9a95; --rule: #3a3a38; }
+[data-theme='dark'] { --paper: #0b0b0b; --ink: #f7f5f0; --mute: #9a9a95; --rule: #3a3a38; --body-ink: #c9c9c4; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
@@ -39,7 +40,7 @@ img, video { max-width: 100%; display: block; }
 /* header */
 .site-header { border-top: 1px solid var(--ink); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 32px; padding-top: 14px; padding-bottom: 14px; }
-.wordmark { font-family: var(--display); font-weight: 600; font-size: 28px; line-height: 1; text-decoration: none; letter-spacing: 0.02em; }
+.wordmark { font-family: var(--display); font-weight: 300; font-size: 38px; line-height: 1; text-decoration: none; letter-spacing: 0.02em; }
 .nav { display: flex; gap: 22px; flex-wrap: wrap; }
 .nav a { font: 400 12px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent; }
 .nav a:hover, .nav a[aria-current='page'] { border-bottom-color: var(--ink); }
@@ -50,7 +51,7 @@ img, video { max-width: 100%; display: block; }
 
 /* lab-style page head */
 .lab-head { padding: 34px 0 22px; border-bottom: 1px solid var(--rule); }
-.lab-head h1 { font: 400 14px/1.4 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 6px; }
+.lab-head h1 { font: 300 clamp(40px, 7.4vw, 66px)/1.05 var(--display); letter-spacing: 0.02em; margin: 0 0 10px; }
 .lab-head p { margin: 0; color: var(--mute); max-width: 70ch; }
 .lab-head .crumb { margin-bottom: 14px; }
 
@@ -80,11 +81,11 @@ button.tile:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px;
 /* essay and review reading column */
 .prose { max-width: 62ch; margin: 0 auto; padding: 0 var(--gutter); }
 .prose .meta { margin-top: 40px; }
-.prose h1 { font-family: var(--display); font-weight: 600; font-size: clamp(34px, 6vw, 48px); line-height: 1; margin: 10px 0 28px; letter-spacing: 0.01em; }
-.prose .body { font: 400 18px/1.7 var(--prose); }
+.prose h1 { font-family: var(--display); font-weight: 300; font-size: clamp(48px, 9vw, 80px); line-height: 1; margin: 10px 0 28px; letter-spacing: 0.02em; }
+.prose .body { font: 400 16px/1.75 var(--prose); color: var(--body-ink); }
 .prose .body p { margin: 0 0 1.3em; }
 .prose .body h2 { font: 400 13px/1.4 var(--head); text-transform: uppercase; letter-spacing: 0.08em; margin: 2.6em 0 0.9em; padding-top: 10px; border-top: 1px solid var(--ink); }
-.prose .body blockquote { margin: 1.8em 0; padding-left: 20px; border-left: 2px solid var(--ink); font: 400 clamp(19px, 2.6vw, 23px)/1.4 var(--head); }
+.prose .body blockquote { margin: 1.8em 0; padding-left: 20px; border-left: 2px solid var(--ink); font: 400 clamp(18px, 2.4vw, 21px)/1.45 var(--ui); }
 .prose .body blockquote p { margin: 0; }
 .prose .body img, .prose .body video { margin: 2em 0; border-radius: 4px; }
 .prose .back { margin-top: 56px; display: inline-block; }
@@ -109,49 +110,3 @@ dialog.lightbox::backdrop { background: var(--paper); }
 
 /* no bold anywhere */
 h1, h2, h3, h4, h5, h6, b, strong, th { font-weight: 400; }
-
-/* ---- style lab (preview only; attributes are never set in production) ---- */
-.wordmark, .prose h1 { text-transform: var(--t-tt, none); font-family: var(--t-ff, var(--display)); font-weight: var(--t-fw, 600); letter-spacing: var(--t-ls, 0.02em); font-variation-settings: var(--t-fv, normal); }
-.wordmark { font-size: var(--w-fs, 28px); }
-.prose h1 { font-size: var(--t-fs, clamp(34px, 6vw, 48px)); transform: var(--t-tf, none); transform-origin: left; }
-.prose .body { font-family: var(--b-ff, var(--prose)); font-weight: var(--b-fw, 400); color: var(--b-color, var(--ink)); font-size: var(--b-fs, 18px); }
-
-[data-t='T1'] { --t-ff: 'Doto'; --t-fv: 'ROND' 0; --t-fw: 500; --t-ls: -0.03em; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
-[data-t='T2'] { --t-ff: 'Doto'; --t-fv: 'ROND' 0; --t-fw: 700; --t-ls: -0.06em; --t-fs: clamp(34px, 6vw, 50px); --t-tf: scaleX(0.88); --w-fs: 27px; }
-[data-t='T4'] { --t-ff: 'Barlow Condensed'; --t-fw: 300; --t-ls: 0.01em; --t-fs: clamp(44px, 8vw, 68px); --w-fs: 34px; }
-[data-t='T5'] { --t-ff: 'Saira Extra Condensed'; --t-fw: 300; --t-ls: 0; --t-fs: clamp(46px, 8.5vw, 72px); --w-fs: 36px; }
-[data-t='T6'] { --t-ff: 'IBM Plex Sans Condensed'; --t-fw: 300; --t-ls: -0.01em; --t-fs: clamp(38px, 7vw, 58px); --w-fs: 30px; }
-[data-t='T7'] { --t-ff: 'Fragment Mono'; --t-fw: 400; --t-ls: -0.04em; --t-fs: clamp(32px, 6vw, 46px); --w-fs: 26px; }
-
-[data-b='B1'] { --b-ff: 'Courier Prime'; --b-color: #444; }
-[data-b='B2'] { --b-ff: 'Cutive Mono'; --b-color: #222; --b-fs: 19px; }
-[data-b='B3'] { --b-ff: 'IBM Plex Mono'; --b-fw: 300; --b-color: #222; }
-[data-b='B4'] { --b-ff: 'IBM Plex Mono'; --b-fw: 200; --b-color: #111; }
-[data-b='B6'] { --b-ff: 'Space Mono'; --b-color: #333; --b-fs: 16px; }
-
-.lab-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--paper); border-top: 1px solid var(--ink); padding: 8px var(--gutter); display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; font: 400 11px/1 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; }
-.lab-bar span.k { color: var(--mute); }
-.lab-bar button { font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; border: 1px solid var(--rule); color: var(--ink); padding: 6px 8px; cursor: pointer; border-radius: 3px; }
-.lab-bar button[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-
-[data-t='T8'] { --t-ff: 'JetBrains Mono'; --t-fw: 400; --t-ls: 0.06em; --t-tt: uppercase; --t-fs: clamp(22px, 4vw, 30px); --w-fs: 18px; }
-[data-b='B7'] { --b-ff: 'JetBrains Mono'; --b-fw: 400; --b-color: #555; --b-fs: 16px; }
-[data-u='U2'] { --ui: 'JetBrains Mono', ui-monospace, Menlo, monospace; }
-[data-u='U2'] .prose .body blockquote { font-family: 'JetBrains Mono', monospace; }
-
-/* more dotted and dot-matrix titles */
-[data-t='T9']  { --t-ff: 'Doto'; --t-fv: 'ROND' 0; --t-fw: 300; --t-ls: -0.04em; --t-fs: clamp(36px, 6.5vw, 56px); --w-fs: 29px; }
-[data-t='T10'] { --t-ff: 'DotGothic16'; --t-fw: 400; --t-ls: 0.01em; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
-[data-t='T11'] { --t-ff: 'Handjet'; --t-fw: 300; --t-ls: 0.02em; --t-fs: clamp(48px, 9vw, 80px); --w-fs: 38px; }
-[data-t='T12'] { --t-ff: 'Handjet'; --t-fw: 600; --t-ls: 0.02em; --t-fs: clamp(48px, 9vw, 80px); --w-fs: 38px; }
-[data-t='T13'] { --t-ff: 'Bitcount Grid Single'; --t-fw: 300; --t-ls: 0; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
-[data-t='T14'] { --t-ff: 'Bitcount Grid Double'; --t-fw: 300; --t-ls: 0; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
-[data-t='T15'] { --t-ff: 'Bitcount Single'; --t-fw: 300; --t-ls: 0; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
-[data-t='T16'] { --t-ff: 'Sixtyfour'; --t-fw: 400; --t-ls: -0.02em; --t-fs: clamp(26px, 4.5vw, 38px); --w-fs: 20px; }
-[data-t='T17'] { --t-ff: 'Workbench'; --t-fw: 400; --t-ls: 0; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
-[data-t='T18'] { --t-ff: 'Micro 5'; --t-fw: 400; --t-ls: 0.02em; --t-fs: clamp(48px, 9vw, 78px); --w-fs: 38px; }
-[data-t='T19'] { --t-ff: 'Tiny5'; --t-fw: 400; --t-ls: 0; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
-[data-t='T20'] { --t-ff: 'Jersey 10'; --t-fw: 400; --t-ls: 0.02em; --t-fs: clamp(48px, 9vw, 80px); --w-fs: 38px; }
-
-/* page titles on grid pages follow the chosen title font (preview) */
-[data-t] .lab-head h1 { font-family: var(--t-ff); font-weight: var(--t-fw); letter-spacing: var(--t-ls); font-variation-settings: var(--t-fv, normal); text-transform: var(--t-tt, none); font-size: calc(var(--t-fs) * 0.82); line-height: 1.05; margin: 0 0 10px; }

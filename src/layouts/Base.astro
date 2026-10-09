@@ -1,10 +1,8 @@
 ---
-import '@fontsource/ibm-plex-mono/400.css';
-import '@fontsource/ibm-plex-mono/500.css';
+import '@fontsource/jetbrains-mono/400.css';
 import '@fontsource/space-mono/400.css';
-import '@fontsource/courier-prime/400.css';
-import '@fontsource/courier-prime/400-italic.css';
-import '@fontsource-variable/doto/wght.css';
+import '@fontsource/jetbrains-mono/400-italic.css';
+import '@fontsource-variable/handjet/wght.css';
 import '../styles/global.css';
 import Subscribe from '../components/Subscribe.astro';
 
@@ -12,7 +10,6 @@ interface Props { title?: string; description?: string; }
 const { title, description = 'Photographs and thoughts.' } = Astro.props;
 const full = title ? `${title} / Scenerity` : 'Scenerity';
 const path = Astro.url.pathname;
-const lab = import.meta.env.PUBLIC_STYLE_LAB;
 const nav = [
 	['/photographs/', 'Photographs'],
 	['/thoughts/', 'Thoughts'],
@@ -30,7 +27,6 @@ const nav = [
 		<meta property="og:title" content={full} />
 		<meta property="og:description" content={description} />
 		<meta name="generator" content={Astro.generator} />
-		{lab && <link href="https://fonts.googleapis.com/css2?family=Doto:ROND,wght@0..100,100..900&family=Barlow+Condensed:wght@300&family=Saira+Extra+Condensed:wght@300&family=IBM+Plex+Sans+Condensed:wght@300&family=Fragment+Mono&family=Cutive+Mono&family=IBM+Plex+Mono:wght@200;300;400&family=JetBrains+Mono:wght@300;400&family=DotGothic16&family=Handjet:wght@100..900&family=Bitcount+Grid+Single:wght@100..900&family=Bitcount+Grid+Double:wght@100..900&family=Bitcount+Single:wght@100..900&family=Sixtyfour&family=Workbench&family=Micro+5&family=Tiny5&family=Jersey+10&display=swap" rel="stylesheet" />}
 		<script is:inline>
 			try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 		</script>
@@ -60,28 +56,5 @@ const nav = [
 			try { localStorage.setItem('theme', next); } catch (e) {}
 		});
 	</script>
-		{lab && (
-		<div class="lab-bar" id="lab-bar">
-			<span class="k">Title</span>
-			{['T8','T1','T2','T9','T10','T11','T12','T13','T14','T15','T16','T17','T18','T19','T20'].map((k) => <button type="button" data-k="t" data-v={k} aria-pressed="false">{k}</button>)}
-			<span class="k">Body</span>
-			{['B7','B3','B4','B2','B1','B6'].map((k) => <button type="button" data-k="b" data-v={k} aria-pressed="false">{k}</button>)}
-			<span class="k">Site font</span>
-			{['U1','U2'].map((k) => <button type="button" data-k="u" data-v={k} aria-pressed="false">{k}</button>)}
-			<button type="button" data-k="reset" data-v="">Reset</button>
-		</div>
-		<script is:inline>
-			(function () {
-				var root = document.documentElement, bar = document.getElementById('lab-bar');
-				var q = new URLSearchParams(location.search);
-				function get(k) { try { return q.get(k) || localStorage.getItem('lab-' + k) || ''; } catch (e) { return q.get(k) || ''; } }
-				function set(k, v) { if (v) { root.dataset[k] = v; } else { delete root.dataset[k]; } try { if (v) localStorage.setItem('lab-' + k, v); else localStorage.removeItem('lab-' + k); } catch (e) {} paint(); }
-				function paint() { bar.querySelectorAll('button[data-k]').forEach(function (b) { if (b.dataset.k !== 'reset') b.setAttribute('aria-pressed', root.dataset[b.dataset.k] === b.dataset.v ? 'true' : 'false'); }); }
-				['t', 'b', 'u'].forEach(function (k) { var v = get(k); if (v) root.dataset[k] = v; });
-				bar.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; if (b.dataset.k === 'reset') { set('t', ''); set('b', ''); set('u', ''); } else set(b.dataset.k, b.dataset.v); });
-				paint();
-			})();
-		</script>
-	)}
-	</body>
+		</body>
 </html>
