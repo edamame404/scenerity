@@ -11,6 +11,7 @@ originals/<series>/<name>.jpg  ->  public/photos/<series>/<name>-{full,tile,half
 Ink is black on transparent so the CSS can set paper/ink and invert in dark mode.
 Usage: .venv/bin/python scripts/photos/build_photos.py [series ...]
 """
+import json
 import sys
 from pathlib import Path
 
@@ -23,6 +24,7 @@ from dither import halftone, scan  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "originals"
 OUT = ROOT / "public" / "photos"
+SIZES = ROOT / "src" / "data" / "photo-sizes.json"
 EXTS = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".webp"}
 
 
@@ -49,7 +51,7 @@ def resize_long(im, long_edge):
     return im
 
 
-def process(series_dir):
+def process(series_dir, sizes):
     out = OUT / series_dir.name
     out.mkdir(parents=True, exist_ok=True)
     n = 0
@@ -58,6 +60,8 @@ def process(series_dir):
             continue
         im = Image.open(f)
         stem = f.stem
+        oriented = ImageOps.exif_transpose(im)
+        sizes[f"{series_dir.name}/{stem}"] = [oriented.width, oriented.height]
         resize_long(im, 2000).save(out / f"{stem}-full.webp", quality=82, method=6)
         t = ImageOps.exif_transpose(im).convert("RGB")
         t = t.resize((900, round(t.height * 900 / t.width)), Image.LANCZOS)
@@ -72,8 +76,11 @@ def process(series_dir):
 if __name__ == "__main__":
     wanted = set(sys.argv[1:])
     total = 0
+    SIZES.parent.mkdir(parents=True, exist_ok=True)
+    sizes = json.loads(SIZES.read_text()) if SIZES.exists() else {}
     for d in sorted(p for p in SRC.iterdir() if p.is_dir()):
         if wanted and d.name not in wanted:
             continue
-        total += process(d)
+        total += process(d, sizes)
+    SIZES.write_text(json.dumps(sizes, indent=1, sort_keys=True))
     print(f"{total} photos processed -> {OUT}")
