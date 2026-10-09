@@ -1,0 +1,23 @@
+---
+// A sheer curtain stirred by wind, for the home page: soft vertical folds that sway out of step,
+// so a ripple travels along the fabric. Only transforms animate. Seeded: same folds every build.
+const N = 15;
+const folds = Array.from({ length: N }, (_, i) => {
+	const h = Math.sin(i * 12.9898) * 43758.5453;
+	const r = h - Math.floor(h);
+	return {
+		left: (i / N) * 100 - 4,
+		width: (100 / N) * (1.5 + r * 0.7),
+		dur: 8 + r * 6,
+		delay: -i * 1.15,
+		lean: 3 + r * 3,
+	};
+});
+---
+<div class="curtain" aria-hidden="true">
+	<div class="curtain-sway">
+		{folds.map((f) => (
+			<div class="cf" style={`left:${f.left}%;width:${f.width}%;--dur:${f.dur}s;--delay:${f.delay}s;--lean:${f.lean}deg`} />
+		))}
+	</div>
+</div>

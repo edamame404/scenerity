@@ -42,20 +42,17 @@ const rows = Array.from({ length: ROWS }, () => {
 	return { indent: Math.floor(rand() * 14), html: parts.join(' ') };
 });
 
-// rows are grouped into bands; each band drifts sideways very slowly, in alternating directions
-const perBand = Math.ceil(ROWS / BANDS);
-const bands = Array.from({ length: BANDS }, (_, i) => ({
-	rows: rows.slice(i * perBand, (i + 1) * perBand),
-	dur: 70 + ((i * 37) % 55),          // 70 to 125 seconds per sweep
-	delay: -((i * 23) % 60),
+// every row drifts on its own: neighbours go opposite ways, at different speeds and distances
+const lines = rows.map((r, i) => ({
+	...r,
+	dur: 38 + ((i * 53) % 61),            // 38 to 98 seconds per sweep
+	delay: -((i * 31) % 70),
 	reverse: i % 2 === 1,
-	amp: 70 + ((i * 29) % 60),          // 70 to 130 px of travel
+	amp: 60 + ((i * 41) % 90),            // 60 to 150 px of travel
 }));
 ---
 <div class="wordfield" aria-hidden="true">
-	{bands.map((b) => (
-		<div class={b.reverse ? 'wf-band rev' : 'wf-band'} style={`--dur:${b.dur}s;--delay:${b.delay}s;--amp:${b.amp}px`}>
-			{b.rows.map((r) => <div class="wf-row" style={`padding-left:${r.indent}ch`} set:html={r.html} />)}
-		</div>
+	{lines.map((r) => (
+		<div class={r.reverse ? 'wf-row rev' : 'wf-row'} style={`padding-left:${r.indent}ch;--dur:${r.dur}s;--delay:${r.delay}s;--amp:${r.amp}px`} set:html={r.html} />
 	))}
 </div>
