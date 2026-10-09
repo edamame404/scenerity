@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo effects</title>
+<link href="https://fonts.googleapis.com/css2?family=Handjet:wght@200&family=Inconsolata:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3e6cf;--ink:#1c160e;--mute:#7a6a54;--rule:#cfbe9f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.6 'Inconsolata',monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px 80px}
+h1{font:200 56px/1 'Handjet',monospace;margin:40px 0 8px;letter-spacing:.02em}
+.lead{color:var(--mute);max-width:70ch;margin:0 0 28px;font-weight:300}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.card{padding:18px 18px 22px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.tag{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.tag b{color:var(--ink);font-weight:400}
+.pair{display:grid;grid-template-columns:1fr 1.45fr;gap:10px;margin:14px 0 12px;align-items:start}
+.swap{position:relative;overflow:hidden;border-radius:3px;background:#0001}
+.swap img{display:block;width:100%;height:auto}
+.swap .top{position:absolute;inset:0;height:100%;object-fit:cover;transition:opacity .45s steps(9)}
+.swap:hover .top{opacity:0}
+.card p{margin:0;color:var(--mute);font-weight:300;font-size:14px}
+</style></head><body><div class="wrap">
+<h1>Photo effects</h1>
+<p class="lead">Nine treatments on two of your photos. The first two are what the site uses now; the rest are new and more refined. Hover any photo to see the original, the way a grid tile would behave. Tell me the numbers you like, or which two to alternate.</p>
+<div class="grid">
+    <div class="card">
+      <div class="tag"><b>#01 Halftone dots</b><span>H</span></div>
+      <div class="pair">
+        <div class="swap v"><img class="base" src="../public/photos/sample-florence/01-scooter-tile.webp" alt=""><img class="top" src="effects/01-scooter-h.jpg" alt=""></div>
+        <div class="swap hz"><img class="base" src="../public/photos/sample-florence/04-ring-tile.webp" alt=""><img class="top" src="effects/04-ring-h.jpg" alt=""></div>
+      </div>
+      <p>current. Newspaper dot screen.</p>
+    </div>
+    <div class="card">
+      <div class="tag"><b>#02 Scan lines</b><span>L</span></div>
+      <div class="pair">
+        <div class="swap v"><img class="base" src="../public/photos/sample-florence/01-scooter-tile.webp" alt=""><img class="top" src="effects/01-scooter-l.jpg" alt=""></div>
+        <div class="swap hz"><img class="base" src="../public/photos/sample-florence/04-ring-tile.webp" alt=""><img class="top" src="effects/04-ring-l.jpg" alt=""></div>
+      </div>
+      <p>current. Tone-weighted horizontal lines.</p>
+    </div>
+    <div class="card">
+      <div class="tag"><b>#03 Atkinson dither</b><span>E1</span></div>
+      <div class="pair">
+        <div class="swap v"><img class="base" src="../public/photos/sample-florence/01-scooter-tile.webp" alt=""><img class="top" src="effects/01-scooter-e1.jpg" alt=""></div>
+        <div class="swap hz"><img class="base" src="../public/photos/sample-florence/04-ring-tile.webp" alt=""><img class="top" src="effects/04-ring-e1.jpg" alt=""></div>
+      </div>
+      <p>Fine, airy grain. Keeps highlights clean. The classic early-Mac look, softer than ordinary dithering.</p>
+    </div>
+    <div class="card">
+      <div class="tag"><b>#04 Grain duotone</b><span>E6</span></div>
+      <div class="pair">
+        <div class="swap v"><img class="base" src="../public/photos/sample-florence/01-scooter-tile.webp" alt=""><img class="top" src="effects/01-scooter-e6.jpg" alt=""></div>
+        <div class="swap hz"><img class="base" src="../public/photos/sample-florence/04-ring-tile.webp" alt=""><img class="top" src="effects/04-ring-e6.jpg" alt=""></div>
+      </div>
+      <p>Continuous tone with film grain. The most photographic and gentle, like a sepia silver print.</p>
+    </div>
+    <div class="card">
+      <div class="tag"><b>#05 Engraving</b><span>E3</span></div>
+      <div class="pair">
+        <div class="swap v"><img class="base" src="../public/photos/sample-florence/01-scooter-tile.webp" alt=""><img class="top" src="effects/01-scooter-e3.jpg" alt=""></div>
+        <div class="swap hz"><img class="base" src="../public/photos/sample-florence/04-ring-tile.webp" alt=""><img class="top" src="effects/04-ring-e3.jpg" alt=""></div>
+      </div>
+      <p>Cross-hatched lines, more layers in the shadows. Currency-note and etching feel.</p>
+    </div>
+    <div class="card">
+      <div class="tag"><b>#06 Stipple</b><span>E2</span></div>
+      <div class="pair">
+        <div class="swap v"><img class="base" src="../public/photos/sample-florence/01-scooter-tile.webp" alt=""><img class="top" src="effects/01-scooter-e2.jpg" alt=""></div>
+        <div class="swap hz"><img class="base" src="../public/photos/sample-florence/04-ring-tile.webp" alt=""><img class="top" src="effects/04-ring-e2.jpg" alt=""></div>
+      </div>
+      <p>Hand-pricked dots, denser in the dark. Pointillist print.</p>
+    </div>
+    <div class="card">
+      <div class="tag"><b>#07 Contour lines</b><span>E4</span></div>
+      <div class="pair">
+        <div class="swap v"><img class="base" src="../public/photos/sample-florence/01-scooter-tile.webp" alt=""><img class="top" src="effects/01-scooter-e4.jpg" alt=""></div>
+        <div class="swap hz"><img class="base" src="../public/photos/sample-florence/04-ring-tile.webp" alt=""><img class="top" src="effects/04-ring-e4.jpg" alt=""></div>
+      </div>
+      <p>Topographic isolines of brightness. Quiet and graphic, best on smooth tones.</p>
+    </div>
+    <div class="card">
+      <div class="tag"><b>#08 Wave lines</b><span>E5</span></div>
+      <div class="pair">
+        <div class="swap v"><img class="base" src="../public/photos/sample-florence/01-scooter-tile.webp" alt=""><img class="top" src="effects/01-scooter-e5.jpg" alt=""></div>
+        <div class="swap hz"><img class="base" src="../public/photos/sample-florence/04-ring-tile.webp" alt=""><img class="top" src="effects/04-ring-e5.jpg" alt=""></div>
+      </div>
+      <p>Lines lifted by shadow, front lines hide back ones. Bold and poster-like.</p>
+    </div>
+    <div class="card">
+      <div class="tag"><b>#09 Ink sketch</b><span>E7</span></div>
+      <div class="pair">
+        <div class="swap v"><img class="base" src="../public/photos/sample-florence/01-scooter-tile.webp" alt=""><img class="top" src="effects/01-scooter-e7.jpg" alt=""></div>
+        <div class="swap hz"><img class="base" src="../public/photos/sample-florence/04-ring-tile.webp" alt=""><img class="top" src="effects/04-ring-e7.jpg" alt=""></div>
+      </div>
+      <p>A drawn outline with a faint wash. Reads like a pen study.</p>
+    </div>
+</div></div></body></html>
