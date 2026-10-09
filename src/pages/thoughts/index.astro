@@ -7,7 +7,7 @@ const items = (await getCollection('thoughts', (e) => !e.data.draft)).sort((a, b
 ---
 <Base title="Thoughts">
 	<div class="wrap">
-		<div class="lab-head"><h1>Scenerity / Thoughts</h1><p>{items.length} total, newest first.</p></div>
+		<div class="lab-head"><h1>Thoughts</h1><p>{items.length} total, newest first.</p></div>
 		<div class="grid">
 			{items.map((e, i) => (
 				<Tile href={`/thoughts/${e.id}/`} tag={`#${pad(i + 1)} Thought`} tagRight={fmt(e.data.date)} title={e.data.title} text={e.data.summary} />
