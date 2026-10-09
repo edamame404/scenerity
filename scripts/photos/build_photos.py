@@ -3,7 +3,7 @@
 
 originals/<series>/<name>.jpg  ->  public/photos/<series>/<name>-{full,tile,halftone,scan}.webp
 
-  full      original colors, 2000px long edge, lossy webp (lightbox and essay use)
+  full      original colors, 2800px long edge, lossy webp (lightbox and essay use)
   tile      original colors, 900px wide, lossy webp (hover reveal in grids)
   halftone  one-ink dot screen, 900px wide, lossless webp (grid default)
   scan      one-ink line screen, 1000px wide, lossless webp (grid, alternates with halftone)
@@ -62,7 +62,7 @@ def process(series_dir, sizes):
         stem = f.stem
         oriented = ImageOps.exif_transpose(im)
         sizes[f"{series_dir.name}/{stem}"] = [oriented.width, oriented.height]
-        resize_long(im, 2000).save(out / f"{stem}-full.webp", quality=82, method=6)
+        resize_long(im, 2800).save(out / f"{stem}-full.webp", quality=82, method=6)
         t = ImageOps.exif_transpose(im).convert("RGB")
         t = t.resize((900, round(t.height * 900 / t.width)), Image.LANCZOS)
         t.save(out / f"{stem}-tile.webp", quality=80, method=6)
