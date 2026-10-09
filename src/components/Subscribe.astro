@@ -1,0 +1,15 @@
+---
+const user = import.meta.env.PUBLIC_BUTTONDOWN_USER;
+---
+<div class="subscribe">
+	<div class="label">Newsletter</div>
+	{user ? (
+		<form action={`https://buttondown.com/api/emails/embed-subscribe/${user}`} method="post" target="_blank">
+			<label class="sr-only" for="sub-email">Email address</label>
+			<input id="sub-email" type="email" name="email" placeholder="you@example.com" required />
+			<button type="submit">Subscribe</button>
+		</form>
+	) : (
+		<p style="margin:8px 0 0;color:var(--mute)">Opening soon.</p>
+	)}
+</div>

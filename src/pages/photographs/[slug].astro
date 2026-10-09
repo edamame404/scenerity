@@ -1,0 +1,68 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Tile from '../../components/Tile.astro';
+import { fmt, pad } from '../../lib';
+
+export async function getStaticPaths() {
+	const all = await getCollection('series', (e) => !e.data.draft);
+	return all.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const s = entry.data;
+const items = s.photos.map((p) => ({
+	src: `/photos/${entry.id}/${p.file}-full.webp`,
+	alt: p.alt,
+	caption: p.caption,
+	place: p.place ?? s.place ?? '',
+}));
+---
+<Base title={s.title} description={s.summary}>
+	<div class="wrap">
+		<div class="label" style="margin-top:36px"><a href="/photographs/">Photographs</a> / {fmt(s.date)}{s.place ? ` / ${s.place}` : ''}</div>
+		<h1 class="page-title">{s.title}</h1>
+		<p class="page-sub">{s.summary}</p>
+		<div class="section-head"><h2>{s.photos.length} photos</h2><span class="label">Click to open, arrows to browse</span></div>
+		<div class="tiles">
+			{s.photos.map((p, i) => (
+				<Tile series={entry.id} file={p.file} index={i} label={`#${pad(i + 1)} ${p.place ?? s.place ?? ''}`} title={p.caption} />
+			))}
+		</div>
+	</div>
+
+	<dialog class="lightbox" id="lb" aria-label="Photo viewer">
+		<div class="stage">
+			<div class="bar"><span class="label" id="lb-count"></span><button type="button" id="lb-close">Close</button></div>
+			<div class="pic"><img id="lb-img" alt="" /></div>
+			<div class="foot">
+				<button type="button" id="lb-prev" aria-label="Previous photo">Prev</button>
+				<span class="cap" id="lb-cap"></span>
+				<button type="button" id="lb-next" aria-label="Next photo">Next</button>
+			</div>
+		</div>
+	</dialog>
+	<script is:inline define:vars={{ items }}>
+		const dlg = document.getElementById('lb');
+		const img = document.getElementById('lb-img');
+		const cap = document.getElementById('lb-cap');
+		const count = document.getElementById('lb-count');
+		let i = 0;
+		function show(n) {
+			i = (n + items.length) % items.length;
+			const it = items[i];
+			img.src = it.src; img.alt = it.alt;
+			cap.textContent = it.place ? it.caption + ' / ' + it.place : it.caption;
+			count.textContent = '#' + String(i + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0');
+		}
+		document.querySelectorAll('button.tile').forEach((b) => b.addEventListener('click', () => {
+			show(Number(b.dataset.index)); dlg.showModal();
+		}));
+		document.getElementById('lb-close').addEventListener('click', () => dlg.close());
+		document.getElementById('lb-prev').addEventListener('click', () => show(i - 1));
+		document.getElementById('lb-next').addEventListener('click', () => show(i + 1));
+		dlg.addEventListener('keydown', (e) => {
+			if (e.key === 'ArrowLeft') show(i - 1);
+			if (e.key === 'ArrowRight') show(i + 1);
+		});
+	</script>
+</Base>

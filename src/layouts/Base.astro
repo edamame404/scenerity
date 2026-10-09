@@ -1,0 +1,64 @@
+---
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
+import '@fontsource/space-mono/400.css';
+import '@fontsource/space-mono/700.css';
+import '@fontsource/courier-prime/400.css';
+import '@fontsource/courier-prime/400-italic.css';
+import '@fontsource-variable/doto/wght.css';
+import '../styles/global.css';
+import Subscribe from '../components/Subscribe.astro';
+
+interface Props { title?: string; description?: string; }
+const { title, description = 'Photographs, essays and book reviews.' } = Astro.props;
+const full = title ? `${title} / Scenerity` : 'Scenerity';
+const path = Astro.url.pathname;
+const nav = [
+	['/photographs/', 'Photographs'],
+	['/essays/', 'Essays'],
+	['/reviews/', 'Reviews'],
+	['/about/', 'About'],
+];
+---
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<title>{full}</title>
+		<meta name="description" content={description} />
+		<meta property="og:title" content={full} />
+		<meta property="og:description" content={description} />
+		<meta name="generator" content={Astro.generator} />
+		<script is:inline>
+			try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+		</script>
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="wrap">
+				<a class="wordmark" href="/">Scenerity</a>
+				<nav class="nav" aria-label="Main">
+					{nav.map(([href, name]) => (
+						<a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{name}</a>
+					))}
+				</nav>
+			</div>
+		</header>
+		<main><slot /></main>
+		<footer class="site-footer">
+			<div class="wrap">
+				<Subscribe />
+				<div class="label">Scenerity / <a href="/rss.xml">RSS</a> / <button class="theme-toggle" type="button" id="theme">Light / Dark</button></div>
+			</div>
+		</footer>
+		<script is:inline>
+		document.getElementById('theme').addEventListener('click', function () {
+			var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+			document.documentElement.dataset.theme = next;
+			try { localStorage.setItem('theme', next); } catch (e) {}
+		});
+	</script>
+	</body>
+</html>

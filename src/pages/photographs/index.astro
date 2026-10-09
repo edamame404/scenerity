@@ -1,0 +1,20 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Tile from '../../components/Tile.astro';
+import { fmt, pad } from '../../lib';
+const series = (await getCollection('series', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+---
+<Base title="Photographs">
+	<div class="wrap">
+		<h1 class="page-title">Photographs</h1>
+		<p class="page-sub">Series, newest first. Hover a tile for the original.</p>
+		<div class="section-head"><h2>{series.length} series</h2></div>
+		<div class="tiles">
+			{series.map((s, i) => (
+				<Tile href={`/photographs/${s.id}/`} series={s.id} file={s.data.photos[0].file}
+					label={`#${pad(i + 1)} ${s.data.place ?? 'Series'}`} title={s.data.title} meta={`${fmt(s.data.date)} - ${s.data.photos.length} photos`} />
+			))}
+		</div>
+	</div>
+</Base>

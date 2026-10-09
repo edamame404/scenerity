@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { fmt } from '../../lib';
+const items = (await getCollection('reviews', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+---
+<Base title="Reviews">
+	<div class="wrap">
+		<h1 class="page-title">Reviews</h1>
+		<div class="section-head"><h2>{items.length} total</h2><span class="label">Newest first</span></div>
+		<ul class="index">
+			{items.map((e) => (
+				<li><a href={`/reviews/${e.id}/`}>
+					<span class="label">{fmt(e.data.date)}</span>
+					<span class="label">Review</span>
+					<span class="t">{e.data.title}<span class="s">{'author' in e.data ? `by ${e.data.author}` : e.data.summary}</span></span>
+				</a></li>
+			))}
+		</ul>
+	</div>
+</Base>

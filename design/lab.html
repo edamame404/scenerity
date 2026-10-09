@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scenerity design lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=IBM+Plex+Mono:wght@400;600&family=Space+Mono:wght@400;700&family=Courier+Prime:wght@400;700&family=Geist+Mono:wght@400;700&family=Martian+Mono:wght@300;500&family=Red+Hat+Mono:wght@400;600&family=Sometype+Mono:wght@400;600&family=Fira+Code:wght@400;600&family=Anonymous+Pro:wght@400;700&family=Share+Tech+Mono&family=VT323&family=Silkscreen:wght@400;700&family=Doto:wght@400;800&family=Major+Mono+Display&family=Syne+Mono&family=Xanh+Mono&family=Cutive+Mono&family=League+Gothic&family=Antonio:wght@400;700&family=Barlow+Condensed:wght@400;600&family=Big+Shoulders+Display:wght@500;800&family=Oswald:wght@400;600&family=Saira+Extra+Condensed:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#f7f5f0; --ink:#000; --rule:#9a9a9a; --mute:#6b6b6b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:14px/1.6 "JetBrains Mono", monospace; }
+  header, section { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  header { padding-top: 40px; border-bottom:1px solid var(--rule); padding-bottom: 24px; }
+  h1 { font: 400 14px/1.4 "JetBrains Mono", monospace; letter-spacing:.08em; text-transform:uppercase; margin:0 0 6px; }
+  header p { margin:0; color:var(--mute); max-width: 70ch; }
+  h2 { font: 400 12px/1 "JetBrains Mono", monospace; letter-spacing:.1em; text-transform:uppercase; margin:56px 0 4px; }
+  .sub { color:var(--mute); margin:0 0 22px; max-width: 70ch; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(340px,1fr)); gap: 0; border-top:1px solid var(--rule); border-left:1px solid var(--rule); }
+  .card { padding:18px 18px 20px; border-right:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+  .tag { font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); display:flex; justify-content:space-between; gap:8px; }
+  .tag b { color:var(--ink); font-weight:400; }
+  .big { font-size: 34px; line-height:1.1; margin:14px 0 8px; }
+  .cap { font-size: 11px; letter-spacing:.06em; text-transform:uppercase; color:var(--mute); margin-bottom:8px; }
+  .body { font-size: 15px; line-height:1.7; margin:0; }
+  .disp { font-size: 64px; line-height: .95; margin: 10px 0 6px; letter-spacing: .005em; }
+  .pair { padding: 26px; border-right:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+  .pair .disp { font-size: 58px; }
+  .imgs { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px,1fr)); gap: 14px; }
+  figure { margin:0; }
+  figure img { width:100%; display:block; border-radius:3px; image-rendering: auto; }
+  figcaption { font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; margin-top:6px; color:var(--mute); }
+  /* hover reveals the original: the dither sits on top, fades on hover */
+  .swap { position:relative; border-radius:3px; overflow:hidden; background:#ddd; }
+  .swap img.top { position:absolute; inset:0; height:100%; object-fit:cover; transition: opacity .35s steps(6); }
+  .swap:hover img.top { opacity:0; }
+  .swap img.base { height:100%; object-fit:cover; aspect-ratio: 3/2; }
+  .note { margin:18px 0 0; color:var(--mute); font-size:12px; }
+  footer { max-width:1180px; margin:60px auto; padding:0 24px; color:var(--mute); font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Scenerity / design lab</h1>
+  <p>Section 1 is typefaces: monospace bodies, robotic and pixel faces, and condensed display faces. Section 2 is pairings on a real page. Section 3 is one-ink photo treatments on two of your photos. Hover the last row to see the original. All fonts are free and open source (OFL).</p>
+</header>
+
+<section>
+  <h2>1a / Monospace body candidates</h2>
+  <p class="sub">The terminal feel. Look at how the paragraph reads at 15px, since essays will be set in this.</p>
+  <div class="grid">
+    <div class="card" style="font-family:'JetBrains Mono'"><div class="tag"><b>JetBrains Mono</b><span>neutral, tall x-height</span></div><div class="big">Scenerity 0123</div><div class="cap">#04 Tuscany - 2024.09</div><p class="body">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="card" style="font-family:'IBM Plex Mono'"><div class="tag"><b>IBM Plex Mono</b><span>warm, slightly literary</span></div><div class="big">Scenerity 0123</div><div class="cap">#04 Tuscany - 2024.09</div><p class="body">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="card" style="font-family:'Space Mono'"><div class="tag"><b>Space Mono</b><span>geometric, quirky</span></div><div class="big">Scenerity 0123</div><div class="cap">#04 Tuscany - 2024.09</div><p class="body">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="card" style="font-family:'Courier Prime'"><div class="tag"><b>Courier Prime</b><span>true typewriter</span></div><div class="big">Scenerity 0123</div><div class="cap">#04 Tuscany - 2024.09</div><p class="body">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="card" style="font-family:'Geist Mono'"><div class="tag"><b>Geist Mono</b><span>clean, modern, robotic</span></div><div class="big">Scenerity 0123</div><div class="cap">#04 Tuscany - 2024.09</div><p class="body">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="card" style="font-family:'Martian Mono'"><div class="tag"><b>Martian Mono</b><span>wide, sci-fi</span></div><div class="big" style="font-size:28px">Scenerity 0123</div><div class="cap">#04 Tuscany - 2024.09</div><p class="body" style="font-size:13.5px">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="card" style="font-family:'Red Hat Mono'"><div class="tag"><b>Red Hat Mono</b><span>friendly, round</span></div><div class="big">Scenerity 0123</div><div class="cap">#04 Tuscany - 2024.09</div><p class="body">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="card" style="font-family:'Sometype Mono'"><div class="tag"><b>Sometype Mono</b><span>compact, editorial</span></div><div class="big">Scenerity 0123</div><div class="cap">#04 Tuscany - 2024.09</div><p class="body">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="card" style="font-family:'Fira Code'"><div class="tag"><b>Fira Code</b><span>coder classic</span></div><div class="big">Scenerity 0123</div><div class="cap">#04 Tuscany - 2024.09</div><p class="body">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="card" style="font-family:'Anonymous Pro'"><div class="tag"><b>Anonymous Pro</b><span>bookish, light</span></div><div class="big">Scenerity 0123</div><div class="cap">#04 Tuscany - 2024.09</div><p class="body">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>1b / Robotic and pixel faces (headlines only)</h2>
+  <p class="sub">Too tiring for paragraphs. These work for the wordmark, labels and big titles.</p>
+  <div class="grid">
+    <div class="card"><div class="tag"><b>Doto</b><span>dot matrix, variable weight</span></div><div class="disp" style="font-family:'Doto';font-weight:800">Scenerity</div><div class="cap" style="font-family:'Doto';font-size:16px;text-transform:none">Photographs / Essays / Reviews</div></div>
+    <div class="card"><div class="tag"><b>Silkscreen</b><span>bitmap caps</span></div><div class="disp" style="font-family:'Silkscreen';font-size:46px">Scenerity</div><div class="cap" style="font-family:'Silkscreen';font-size:12px">Photographs / Essays</div></div>
+    <div class="card"><div class="tag"><b>VT323</b><span>CRT terminal</span></div><div class="disp" style="font-family:'VT323';font-size:84px">Scenerity</div><div class="cap" style="font-family:'VT323';font-size:20px;text-transform:none">Photographs / Essays / Reviews</div></div>
+    <div class="card"><div class="tag"><b>Share Tech Mono</b><span>engineered, thin</span></div><div class="disp" style="font-family:'Share Tech Mono';font-size:56px">Scenerity</div><div class="cap" style="font-family:'Share Tech Mono';font-size:14px;text-transform:none">Photographs / Essays / Reviews</div></div>
+    <div class="card"><div class="tag"><b>Major Mono Display</b><span>lowercase, geometric</span></div><div class="disp" style="font-family:'Major Mono Display';font-size:44px;text-transform:lowercase">Scenerity</div></div>
+    <div class="card"><div class="tag"><b>Syne Mono</b><span>art-school mono</span></div><div class="disp" style="font-family:'Syne Mono';font-size:54px">Scenerity</div></div>
+    <div class="card"><div class="tag"><b>Xanh Mono</b><span>old-style, italic option</span></div><div class="disp" style="font-family:'Xanh Mono';font-size:56px">Scenerity</div></div>
+    <div class="card"><div class="tag"><b>Cutive Mono</b><span>typewriter, high contrast</span></div><div class="disp" style="font-family:'Cutive Mono';font-size:56px">Scenerity</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>1c / Condensed display faces (the Hermes headline look)</h2>
+  <p class="sub">Tall, tight grotesques like the headlines in your screenshot. Pair one with a mono body.</p>
+  <div class="grid">
+    <div class="card"><div class="tag"><b>League Gothic</b><span>closest to the screenshot</span></div><div class="disp" style="font-family:'League Gothic';font-size:78px">Tuscany, Late Light</div></div>
+    <div class="card"><div class="tag"><b>Antonio</b><span>soft, elegant</span></div><div class="disp" style="font-family:'Antonio';font-weight:700;font-size:64px">Tuscany, Late Light</div></div>
+    <div class="card"><div class="tag"><b>Barlow Condensed</b><span>calm, readable</span></div><div class="disp" style="font-family:'Barlow Condensed';font-weight:600;font-size:66px">Tuscany, Late Light</div></div>
+    <div class="card"><div class="tag"><b>Big Shoulders Display</b><span>industrial</span></div><div class="disp" style="font-family:'Big Shoulders Display';font-weight:800;font-size:62px">Tuscany, Late Light</div></div>
+    <div class="card"><div class="tag"><b>Oswald</b><span>sturdy, familiar</span></div><div class="disp" style="font-family:'Oswald';font-weight:600;font-size:56px">Tuscany, Late Light</div></div>
+    <div class="card"><div class="tag"><b>Saira Extra Condensed</b><span>techy, narrow</span></div><div class="disp" style="font-family:'Saira Extra Condensed';font-weight:700;font-size:70px">Tuscany, Late Light</div></div>
+    <div class="card"><div class="tag"><b>Bebas Neue</b><span>caps only, poster</span></div><div class="disp" style="font-family:'Bebas Neue';font-size:66px">Tuscany, Late Light</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>2 / Six pairings on a real page</h2>
+  <p class="sub">Each is one display face plus one mono. Same content, same black and white.</p>
+  <div class="grid">
+    <div class="pair"><div class="tag" style="font-family:'JetBrains Mono'"><b>A - League Gothic + JetBrains Mono</b></div><div class="cap" style="font-family:'JetBrains Mono';margin-top:16px">#04 Essay - 2026.10.09</div><div class="disp" style="font-family:'League Gothic'">What the House Sounded Like</div><p class="body" style="font-family:'JetBrains Mono'">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="pair"><div class="tag" style="font-family:'IBM Plex Mono'"><b>B - Barlow Condensed + IBM Plex Mono</b></div><div class="cap" style="font-family:'IBM Plex Mono';margin-top:16px">#04 Essay - 2026.10.09</div><div class="disp" style="font-family:'Barlow Condensed';font-weight:600">What the House Sounded Like</div><p class="body" style="font-family:'IBM Plex Mono'">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="pair"><div class="tag" style="font-family:'Geist Mono'"><b>C - Geist Mono only</b></div><div class="cap" style="font-family:'Geist Mono';margin-top:16px">#04 Essay - 2026.10.09</div><div class="disp" style="font-family:'Geist Mono';font-size:40px;line-height:1.05;font-weight:700">What the House Sounded Like</div><p class="body" style="font-family:'Geist Mono'">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="pair"><div class="tag" style="font-family:'Courier Prime'"><b>D - Doto + Courier Prime</b></div><div class="cap" style="font-family:'Courier Prime';margin-top:16px">#04 Essay - 2026.10.09</div><div class="disp" style="font-family:'Doto';font-weight:800;font-size:42px;line-height:1.1">What the House Sounded Like</div><p class="body" style="font-family:'Courier Prime'">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="pair"><div class="tag" style="font-family:'Space Mono'"><b>E - Antonio + Space Mono</b></div><div class="cap" style="font-family:'Space Mono';margin-top:16px">#04 Essay - 2026.10.09</div><div class="disp" style="font-family:'Antonio';font-weight:700">What the House Sounded Like</div><p class="body" style="font-family:'Space Mono'">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+    <div class="pair"><div class="tag" style="font-family:'Share Tech Mono'"><b>F - VT323 + Sometype Mono</b></div><div class="cap" style="font-family:'Sometype Mono';margin-top:16px">#04 Essay - 2026.10.09</div><div class="disp" style="font-family:'VT323';font-size:64px;line-height:.9">What the House Sounded Like</div><p class="body" style="font-family:'Sometype Mono'">The light moved across the hills for an hour and then stopped. I wrote down what the house sounded like instead.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>3 / One-ink photo treatments</h2>
+  <p class="sub">Same two photos in four states. Error diffusion is the soft grain, halftone is the newspaper dot, scan lines is the fax or CRT. Hover the bottom row: the effect fades to the original, which is how a grid tile would behave.</p>
+  <div class="imgs">
+    <figure><img src="samples/ring-orig.jpg" alt="Original"><figcaption>Original</figcaption></figure>
+    <figure><img src="samples/ring-floyd.png" alt="Error diffusion"><figcaption>Error diffusion</figcaption></figure>
+    <figure><img src="samples/ring-halftone.png" alt="Halftone"><figcaption>Halftone dots</figcaption></figure>
+    <figure><img src="samples/ring-scan.png" alt="Scan lines"><figcaption>Scan lines</figcaption></figure>
+  </div>
+  <div class="imgs" style="margin-top:14px">
+    <figure><img src="samples/garden-orig.jpg" alt="Original"><figcaption>Original</figcaption></figure>
+    <figure><img src="samples/garden-floyd.png" alt="Error diffusion"><figcaption>Error diffusion</figcaption></figure>
+    <figure><img src="samples/garden-halftone.png" alt="Halftone"><figcaption>Halftone dots</figcaption></figure>
+    <figure><img src="samples/garden-scan.png" alt="Scan lines"><figcaption>Scan lines</figcaption></figure>
+  </div>
+  <h2 style="margin-top:36px">Hover test</h2>
+  <div class="imgs" style="margin-top:14px">
+    <figure><div class="swap"><img class="base" src="samples/ring-orig.jpg" alt=""><img class="top" src="samples/ring-floyd.png" alt=""></div><figcaption>#01 Ring - hover for original</figcaption></figure>
+    <figure><div class="swap"><img class="base" src="samples/garden-orig.jpg" alt=""><img class="top" src="samples/garden-halftone.png" alt=""></div><figcaption>#02 Garden - hover for original</figcaption></figure>
+    <figure><div class="swap"><img class="base" src="samples/ring-orig.jpg" alt=""><img class="top" src="samples/ring-scan.png" alt=""></div><figcaption>#03 Ring - hover for original</figcaption></figure>
+  </div>
+  <p class="note">Tile labels follow your reference: small uppercase mono, a # number, then the title.</p>
+</section>
+
+<footer>Fonts load from Google Fonts for this preview only. The real site will self-host the chosen files.</footer>
+</body>
+</html>

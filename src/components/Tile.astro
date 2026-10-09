@@ -1,0 +1,24 @@
+---
+import Fx from './Fx.astro';
+interface Props {
+	href?: string;
+	series: string;
+	file: string;
+	label: string;
+	title: string;
+	meta?: string;
+	index?: number;
+}
+const { href, series, file, label, title, meta, index } = Astro.props;
+const base = `/photos/${series}/${file}`;
+const Tag = href ? 'a' : 'button';
+---
+<Tag class="tile" href={href} type={href ? undefined : 'button'} data-index={index}>
+	<div class="frame">
+		<img src={`${base}-tile.webp`} alt="" loading="lazy" decoding="async" />
+		<Fx src={`${base}-halftone.webp`} />
+	</div>
+	<div class="label">{label}</div>
+	<h3>{title}</h3>
+	{meta && <p>{meta}</p>}
+</Tag>

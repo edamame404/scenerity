@@ -1,48 +1,50 @@
 ---
----
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Fx from '../components/Fx.astro';
+import Tile from '../components/Tile.astro';
+import { fmt, pad } from '../lib';
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="generator" content={Astro.generator} />
-		<meta name="description" content="Photography, essays and book reviews. Coming soon." />
-		<title>Scenerity</title>
-		<style>
-			:root {
-				--paper: #f7f5f0;
-				--ink: #000;
-				--rule: #8a8a8a;
-			}
-			@media (prefers-color-scheme: dark) {
-				:root {
-					--paper: #0b0b0b;
-					--ink: #f7f5f0;
-				}
-			}
-			* { box-sizing: border-box; }
-			body {
-				margin: 0;
-				min-height: 100vh;
-				display: grid;
-				place-items: center;
-				background: var(--paper);
-				color: var(--ink);
-				font-family: "Courier New", Courier, monospace;
-				padding: 24px;
-			}
-			main { text-align: center; max-width: 34rem; }
-			h1 { font-size: clamp(2.5rem, 9vw, 4.5rem); font-weight: 400; letter-spacing: 0.04em; margin: 0 0 1.25rem; }
-			hr { border: 0; border-top: 1px solid var(--rule); width: 4rem; margin: 0 auto 1.25rem; }
-			p { font-size: 1.05rem; line-height: 1.7; margin: 0; }
-		</style>
-	</head>
-	<body>
-		<main>
-			<h1>Scenerity</h1>
-			<hr />
-			<p>Photographs, essays and book reviews.<br />Coming soon.</p>
-		</main>
-	</body>
-</html>
+const series = (await getCollection('series', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const essays = (await getCollection('essays', (e) => !e.data.draft));
+const reviews = (await getCollection('reviews', (e) => !e.data.draft));
+
+const feed = [
+	...series.map((e) => ({ kind: 'Photos', href: `/photographs/${e.id}/`, title: e.data.title, sub: e.data.summary, date: e.data.date })),
+	...essays.map((e) => ({ kind: 'Essay', href: `/essays/${e.id}/`, title: e.data.title, sub: e.data.summary, date: e.data.date })),
+	...reviews.map((e) => ({ kind: 'Review', href: `/reviews/${e.id}/`, title: e.data.title, sub: `by ${e.data.author}`, date: e.data.date })),
+].sort((a, b) => +b.date - +a.date).slice(0, 8);
+
+const lead = series[0];
+const hero = lead?.data.photos[0];
+---
+<Base>
+	<div class="wrap">
+		{lead && hero && (
+			<a class="hero" href={`/photographs/${lead.id}/`} aria-label={`Open ${lead.data.title}`}>
+				<img src={`/photos/${lead.id}/${hero.file}-full.webp`} alt={hero.alt} />
+				<Fx src={`/photos/${lead.id}/${hero.file}-scan.webp`} />
+			</a>
+		)}
+		<p class="intro">Photographs, essays and book reviews.</p>
+
+		<div class="section-head"><h2>Index</h2><span class="label">Newest first</span></div>
+		<ul class="index">
+			{feed.map((f) => (
+				<li><a href={f.href}>
+					<span class="label">{fmt(f.date)}</span>
+					<span class="label">{f.kind}</span>
+					<span class="t">{f.title}<span class="s">{f.sub}</span></span>
+				</a></li>
+			))}
+		</ul>
+
+		<div class="section-head"><h2>Photographs</h2><a class="label" href="/photographs/">All series</a></div>
+		<div class="tiles">
+			{series.slice(0, 3).map((s, i) => (
+				<Tile href={`/photographs/${s.id}/`} series={s.id} file={s.data.photos[0].file}
+					label={`#${pad(i + 1)} ${s.data.place ?? 'Series'}`} title={s.data.title} meta={fmt(s.data.date)} />
+			))}
+		</div>
+	</div>
+</Base>
