@@ -9,9 +9,6 @@ interface Props { title?: string; description?: string; }
 const { title, description = 'Photographs and thoughts.' } = Astro.props;
 const full = title ? `${title} / Scenerity` : 'Scenerity';
 const path = Astro.url.pathname;
-const lab = import.meta.env.PUBLIC_STYLE_LAB;
-const labNames = {"H1": "Terminal prompt - > title_ with a blinking cursor", "H2": "Spaced capitals - small uppercase, wide tracking", "H3": "Black block - title on an ink highlight, like text selection", "H4": "Light mono, lowercase - thin large monospace, lowercase, static cursor", "H5": "Condensed capitals - tall narrow grotesque, light", "H6": "Light mono display - thin large monospace, mixed case", "H7": "Bracketed - [ title ] in the reading face", "H8": "Plain label - same size as body, underlined like a link"};
-if (lab) { await import('../styles/lab.css'); }
 const nav = [
 	['/photographs/', 'Photographs'],
 	['/thoughts/', 'Thoughts'],
@@ -29,7 +26,6 @@ const nav = [
 		<meta property="og:title" content={full} />
 		<meta property="og:description" content={description} />
 		<meta name="generator" content={Astro.generator} />
-		{lab && <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300&display=swap" rel="stylesheet" />}
 		<script is:inline>
 			(function () {
 				var t = new URLSearchParams(location.search).get('theme');
@@ -72,26 +68,5 @@ const nav = [
 			paint();
 		})();
 	</script>
-	{lab && (
-		<>
-			<div class="lab-name" id="lab-name"></div>
-			<div class="lab-bar" id="lab-bar">
-				<span class="k">Headline</span>
-				{Object.keys(labNames).map((k) => <button type="button" data-v={k} aria-pressed="false">{k}</button>)}
-				<button type="button" data-v="">Reset</button>
-			</div>
-			<script is:inline define:vars={{ labNames }}>
-				(function () {
-					var root = document.documentElement, bar = document.getElementById('lab-bar'), nm = document.getElementById('lab-name');
-					var q = new URLSearchParams(location.search);
-					function set(v) { if (v) root.dataset.h = v; else delete root.dataset.h; try { v ? localStorage.setItem('lab-h', v) : localStorage.removeItem('lab-h'); } catch (e) {} paint(); }
-					function paint() { var cur = root.dataset.h || ''; nm.textContent = cur ? cur + ' / ' + labNames[cur] : 'current (Handjet)'; bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', cur && b.dataset.v === cur ? 'true' : 'false'); }); }
-					var v0 = q.get('h'); try { v0 = v0 || localStorage.getItem('lab-h'); } catch (e) {} if (v0) root.dataset.h = v0;
-					bar.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) set(b.dataset.v); });
-					paint();
-				})();
-			</script>
-		</>
-	)}
 	</body>
 </html>
