@@ -245,9 +245,9 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 
 /* the home page curtain: light linen on the right side, moved by wind, behind the cards */
 .curtain { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none;
-	-webkit-mask-image: linear-gradient(to bottom left, #000 0, #000 30%, rgba(0,0,0,.55) 52%, transparent 78%);
-	mask-image: linear-gradient(to bottom left, #000 0, #000 30%, rgba(0,0,0,.55) 52%, transparent 78%); }
-.curtain-sway { position: absolute; width: 150vmax; height: 150vmax; right: -34vmax; top: -26vmax; transform-origin: 100% 18%; animation: curtain-gust 12s ease-in-out infinite alternate; }
+	-webkit-mask-image: linear-gradient(to top left, #000 0, #000 30%, rgba(0,0,0,.6) 42%, rgba(0,0,0,.2) 52%, transparent 62%);
+	mask-image: linear-gradient(to top left, #000 0, #000 30%, rgba(0,0,0,.6) 42%, rgba(0,0,0,.2) 52%, transparent 62%); }
+.curtain-sway { position: absolute; width: 150vmax; height: 150vmax; right: -34vmax; top: -26vmax; transform-origin: 100% 40%; animation: curtain-gust 12s ease-in-out infinite alternate; }
 .cf { position: absolute; top: 0; bottom: 0; transform-origin: 50% 0;
 	background: linear-gradient(90deg, transparent 0, rgba(255, 251, 238, var(--a)) 22%, rgba(255, 251, 238, calc(var(--a) * 0.35)) 46%, rgba(96, 66, 32, var(--s)) 70%, rgba(96, 66, 32, calc(var(--s) * 0.3)) 88%, transparent 100%);
 	animation: cf-billow var(--dur) ease-in-out var(--delay) infinite alternate; }
@@ -259,9 +259,7 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 .weave { position: absolute; inset: -40px; filter: url(#linen-warp); opacity: 0.95;
 	background:
 		repeating-linear-gradient(90deg, rgba(110, 80, 44, 0.08) 0 1px, transparent 1px 3px),
-		repeating-linear-gradient(0deg, rgba(110, 80, 44, 0.065) 0 1px, transparent 1px 4px),
-		repeating-linear-gradient(90deg, rgba(255, 252, 240, 0.12) 0 1px, transparent 1px 7px),
-		repeating-linear-gradient(0deg, rgba(110, 80, 44, 0.05) 0 2px, transparent 2px 23px); }
+		repeating-linear-gradient(90deg, rgba(255, 252, 240, 0.12) 0 1px, transparent 1px 7px); }
 @keyframes cf-billow {
 	from { transform: skewX(calc(var(--lean) * -1)) scaleX(0.82) translateX(-2.4vw); }
 	to { transform: skewX(var(--lean)) scaleX(1.2) translateX(2.8vw); }
