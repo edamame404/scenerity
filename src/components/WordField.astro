@@ -27,7 +27,7 @@ function rng(seed: number) {
 	};
 }
 const rand = rng(20261010);
-const ROWS = 82, PER_ROW = 48;
+const ROWS = 84, PER_ROW = 54, BANDS = 7;
 const esc = (x: string) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 // one string per row keeps the page light: plain text with an occasional highlighted word
 const rows = Array.from({ length: ROWS }, () => {
@@ -41,7 +41,21 @@ const rows = Array.from({ length: ROWS }, () => {
 	}
 	return { indent: Math.floor(rand() * 14), html: parts.join(' ') };
 });
+
+// rows are grouped into bands; each band drifts sideways very slowly, in alternating directions
+const perBand = Math.ceil(ROWS / BANDS);
+const bands = Array.from({ length: BANDS }, (_, i) => ({
+	rows: rows.slice(i * perBand, (i + 1) * perBand),
+	dur: 70 + ((i * 37) % 55),          // 70 to 125 seconds per sweep
+	delay: -((i * 23) % 60),
+	reverse: i % 2 === 1,
+	amp: 70 + ((i * 29) % 60),          // 70 to 130 px of travel
+}));
 ---
 <div class="wordfield" aria-hidden="true">
-	{rows.map((r) => <div class="wf-row" style={`padding-left:${r.indent}ch`} set:html={r.html} />)}
+	{bands.map((b) => (
+		<div class={b.reverse ? 'wf-band rev' : 'wf-band'} style={`--dur:${b.dur}s;--delay:${b.delay}s;--amp:${b.amp}px`}>
+			{b.rows.map((r) => <div class="wf-row" style={`padding-left:${r.indent}ch`} set:html={r.html} />)}
+		</div>
+	))}
 </div>

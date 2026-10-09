@@ -200,6 +200,10 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 	font: 400 12px/1.95 var(--ui); letter-spacing: 0.05em; word-spacing: 1.5ch; color: var(--mute); opacity: 0.22;
 	-webkit-mask-image: linear-gradient(to bottom, transparent 0, transparent 130px, rgba(0,0,0,.1) 38%, rgba(0,0,0,.42) 68%, #000 100%);
 	mask-image: linear-gradient(to bottom, transparent 0, transparent 130px, rgba(0,0,0,.1) 38%, rgba(0,0,0,.42) 68%, #000 100%); }
+.wf-band { flex: none; width: max-content; margin-left: -150px; animation: wf-drift var(--dur) ease-in-out var(--delay) infinite alternate; will-change: transform; }
+.wf-band.rev { animation-direction: alternate-reverse; }
+@keyframes wf-drift { from { transform: translateX(calc(var(--amp) * -1)); } to { transform: translateX(var(--amp)); } }
+@media (prefers-reduced-motion: reduce) { .wf-band { animation: none; } }
 .wf-row { white-space: nowrap; flex: none; }
 .wf-row .hi { opacity: 1.9; color: var(--ink); }
 @media print { .wordfield { display: none; } }
@@ -210,3 +214,34 @@ body { position: relative; min-height: 100vh; overflow-x: hidden; }
 
 /* footer separator: content width like the other rules, with a clear strip so words don't cut through it */
 .site-footer .wrap::before { content: ''; flex: 0 0 100%; height: 0; border-top: 1px solid var(--rule); box-shadow: 0 0 10px 9px var(--paper); margin-bottom: 8px; }
+
+/* soft shadows drifting over the page: leaves, poplar, pine, a window, blinds, a cloud and dappled light.
+   Each layer is blurred once and only its transform and opacity animate, so it stays light. */
+.dapple { position: fixed; inset: 0; z-index: 5; overflow: hidden; pointer-events: none; --k: 1.6; }
+[data-theme='dark'] .dapple { --k: 0.85; }
+.dp { position: absolute; color: #4f3418; mix-blend-mode: multiply; filter: blur(var(--blur, 16px)); will-change: transform, opacity;
+	--o1: 0.045; --o2: 0.11; opacity: calc(var(--o1) * var(--k));
+	animation: var(--sway) var(--sdur) ease-in-out infinite alternate, dp-breathe var(--bdur, 17s) ease-in-out var(--bdel, 0s) infinite alternate; }
+[data-theme='dark'] .dp { color: #ffe3a6; mix-blend-mode: screen; }
+.dp svg { display: block; width: 100%; height: 100%; }
+@keyframes dp-breathe { from { opacity: calc(var(--o1) * var(--k)); } to { opacity: calc(var(--o2) * var(--k)); } }
+
+.dp-a { width: 96vmax; height: 96vmax; top: -34vmax; right: -30vmax; transform-origin: 85% 6%; --sway: dp-sway-a; --sdur: 27s; }
+.dp-b { width: 90vmax; height: 90vmax; bottom: -36vmax; left: -30vmax; transform-origin: 8% 92%; --sway: dp-sway-b; --sdur: 33s; --bdur: 21s; --bdel: -7s; }
+.dp-c { width: 58vmax; height: 58vmax; top: 22vh; right: -20vmax; transform-origin: 90% 50%; --sway: dp-sway-c; --sdur: 21s; --bdur: 13s; --bdel: -4s; }
+.dp-d { width: 74vmax; height: 74vmax; top: -26vmax; left: -26vmax; transform-origin: 6% 6%; --sway: dp-sway-b; --sdur: 29s; --bdur: 19s; --bdel: -3s; --blur: 12px; --o1: 0.04; --o2: 0.095; }
+.dp-e { width: 66vmax; height: 66vmax; bottom: -28vmax; right: -24vmax; transform-origin: 94% 94%; --sway: dp-sway-c; --sdur: 37s; --bdur: 25s; --bdel: -11s; --blur: 7px; --o1: 0.04; --o2: 0.085; }
+.dp-w { width: 118vmax; height: 118vmax; top: -30vmax; left: -34vmax; --sway: dp-slide; --sdur: 78s; --bdur: 41s; --bdel: -13s; --blur: 13px; --o1: 0.03; --o2: 0.075; }
+.dp-bl { width: 84vmax; height: 84vmax; top: -6vmax; right: -34vmax; --sway: dp-rise; --sdur: 62s; --bdur: 33s; --bdel: -19s; --blur: 11px; --o1: 0.022; --o2: 0.06; }
+.dp-cl { width: 150vmax; height: 90vmax; top: -18vmax; left: -34vmax; --sway: dp-cloud; --sdur: 104s; --bdur: 47s; --bdel: -9s; --blur: 64px; --o1: 0.03; --o2: 0.085; }
+.dp-sp { width: 104vmax; height: 104vmax; bottom: -30vmax; left: -6vmax; --sway: dp-drift; --sdur: 46s; --bdur: 11s; --bdel: -2s; --blur: 5px; --o1: 0.018; --o2: 0.07; }
+
+@keyframes dp-sway-a { from { transform: rotate(-2.4deg) translate(0, 0); } to { transform: rotate(2.6deg) translate(-2.2vmax, 1.4vmax); } }
+@keyframes dp-sway-b { from { transform: rotate(2deg) translate(0, 0); } to { transform: rotate(-2.8deg) translate(2vmax, -1.2vmax); } }
+@keyframes dp-sway-c { from { transform: rotate(-3deg) translate(0, 0); } to { transform: rotate(3.4deg) translate(-1.6vmax, 1.8vmax); } }
+@keyframes dp-slide { from { transform: translate(-4vmax, 5vmax) rotate(-1deg); } to { transform: translate(9vmax, -5vmax) rotate(1.2deg); } }
+@keyframes dp-rise { from { transform: translate(0, 5vmax) rotate(-1.5deg); } to { transform: translate(-3vmax, -7vmax) rotate(1.5deg); } }
+@keyframes dp-cloud { from { transform: translate(-6vmax, 2vmax); } to { transform: translate(26vmax, -3vmax); } }
+@keyframes dp-drift { from { transform: translate(-2vmax, 1vmax) rotate(-1deg); } to { transform: translate(3vmax, -2vmax) rotate(1.4deg); } }
+@media (prefers-reduced-motion: reduce) { .dp { animation: none !important; opacity: calc(0.06 * var(--k)); } }
+@media print { .dapple { display: none; } }

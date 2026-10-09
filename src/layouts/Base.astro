@@ -5,6 +5,7 @@ import '../styles/global.css';
 import Subscribe from '../components/Subscribe.astro';
 import WordField from '../components/WordField.astro';
 import social from '../data/social.json';
+import Dapple from '../components/Dapple.astro';
 
 interface Props { title?: string; description?: string; }
 const { title, description = 'Photographs and thoughts.' } = Astro.props;
@@ -73,5 +74,6 @@ const nav = [
 			paint();
 		})();
 	</script>
+	<Dapple />
 	</body>
 </html>

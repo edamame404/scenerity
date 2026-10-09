@@ -1,0 +1,79 @@
+---
+// Soft, slow leaf shadows drifting across the page, like sun through a tree. Pure CSS motion on three
+// pre-blurred layers (only transforms animate, so it stays light). Seeded: same shapes every build.
+function rng(seed: number) {
+	return () => {
+		seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+		let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+		t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+		return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+	};
+}
+const leaf = 'M0 0 C 25 -34, 78 -34, 100 0 C 78 34, 25 34, 0 0Z';
+function branch(seed: number, p0: number[], p1: number[], p2: number[], n: number, size: [number, number]) {
+	const r = rng(seed);
+	const pt = (t: number) => [
+		(1 - t) * (1 - t) * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0],
+		(1 - t) * (1 - t) * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1],
+	];
+	const tan = (t: number) => Math.atan2(
+		2 * (1 - t) * (p1[1] - p0[1]) + 2 * t * (p2[1] - p1[1]),
+		2 * (1 - t) * (p1[0] - p0[0]) + 2 * t * (p2[0] - p1[0]),
+	);
+	const leaves = [];
+	for (let i = 0; i < n; i++) {
+		const t = 0.1 + (0.88 * i) / n + r() * 0.03;
+		const [x, y] = pt(t);
+		const side = i % 2 ? 1 : -1;
+		const a = (tan(t) * 180) / Math.PI + side * (28 + r() * 38);
+		const s = (size[0] + r() * (size[1] - size[0])) / 100;
+		leaves.push({ x, y, a, s });
+	}
+	const d = `M${p0[0]} ${p0[1]} Q${p1[0]} ${p1[1]} ${p2[0]} ${p2[1]}`;
+	return { d, leaves };
+}
+const leafRound = 'M0 0 C 10 -42, 74 -44, 92 -4 C 74 40, 10 38, 0 0Z';
+const A = branch(11, [980, 40], [640, 120], [180, 520], 16, [95, 150]);
+const B = branch(23, [40, 960], [330, 820], [820, 470], 15, [85, 140]);
+const C = branch(37, [980, 520], [760, 600], [520, 860], 9, [70, 110]);
+const D = branch(51, [30, 50], [330, 90], [760, 470], 14, [80, 135]);        // poplar: rounder leaves
+const E = branch(67, [980, 980], [700, 880], [250, 560], 22, [60, 95]);      // pine: thin needles
+
+// pine needles: pairs of thin strokes along the branch
+function needles() {
+	const r = rng(83);
+	const [p0, p1, p2] = [[980, 980], [700, 880], [250, 560]];
+	const out: string[] = [];
+	for (let i = 0; i < 30; i++) {
+		const tt = 0.06 + (0.9 * i) / 30;
+		const x = (1 - tt) ** 2 * p0[0] + 2 * (1 - tt) * tt * p1[0] + tt * tt * p2[0];
+		const y = (1 - tt) ** 2 * p0[1] + 2 * (1 - tt) * tt * p1[1] + tt * tt * p2[1];
+		const ang = Math.atan2(2 * (1 - tt) * (p1[1] - p0[1]) + 2 * tt * (p2[1] - p1[1]), 2 * (1 - tt) * (p1[0] - p0[0]) + 2 * tt * (p2[0] - p1[0]));
+		for (const side of [-1, 1]) {
+			const a2 = ang + side * (0.75 + r() * 0.5);
+			const len = 70 + r() * 70;
+			out.push(`M${x.toFixed(1)} ${y.toFixed(1)} L${(x + Math.cos(a2) * len).toFixed(1)} ${(y + Math.sin(a2) * len).toFixed(1)}`);
+		}
+	}
+	return out.join(' ');
+}
+const needleD = needles();
+
+// scattered round gaps of light, as through a thick canopy
+const spotsR = rng(97);
+const spots = Array.from({ length: 52 }, () => ({ x: spotsR() * 1000, y: spotsR() * 1000, r: 7 + spotsR() * 24 }));
+
+// a few soft overlapping ellipses for a passing cloud
+const clouds = [[250, 520, 230, 90], [430, 470, 260, 110], [640, 520, 240, 95], [800, 470, 170, 70], [520, 560, 340, 80]];
+---
+<div class="dapple" aria-hidden="true">
+	<div class="dp dp-a"><svg viewBox="0 0 1000 1000"><path d={A.d} fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" />{A.leaves.map((l) => <path d={leaf} fill="currentColor" transform={`translate(${l.x.toFixed(1)} ${l.y.toFixed(1)}) rotate(${l.a.toFixed(1)}) scale(${l.s.toFixed(2)})`} />)}</svg></div>
+	<div class="dp dp-b"><svg viewBox="0 0 1000 1000"><path d={B.d} fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" />{B.leaves.map((l) => <path d={leaf} fill="currentColor" transform={`translate(${l.x.toFixed(1)} ${l.y.toFixed(1)}) rotate(${l.a.toFixed(1)}) scale(${l.s.toFixed(2)})`} />)}</svg></div>
+	<div class="dp dp-c"><svg viewBox="0 0 1000 1000"><path d={C.d} fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" />{C.leaves.map((l) => <path d={leaf} fill="currentColor" transform={`translate(${l.x.toFixed(1)} ${l.y.toFixed(1)}) rotate(${l.a.toFixed(1)}) scale(${l.s.toFixed(2)})`} />)}</svg></div>
+	<div class="dp dp-d"><svg viewBox="0 0 1000 1000"><path d={D.d} fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" />{D.leaves.map((l) => <path d={leafRound} fill="currentColor" transform={`translate(${l.x.toFixed(1)} ${l.y.toFixed(1)}) rotate(${l.a.toFixed(1)}) scale(${l.s.toFixed(2)})`} />)}</svg></div>
+	<div class="dp dp-e"><svg viewBox="0 0 1000 1000"><path d={E.d} fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" /><path d={needleD} fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" /></svg></div>
+	<div class="dp dp-w"><svg viewBox="0 0 1000 1000"><g transform="skewX(-14) translate(130 0)" fill="currentColor"><rect x="60" y="120" width="760" height="34" /><rect x="60" y="470" width="760" height="30" /><rect x="60" y="820" width="760" height="34" /><rect x="60" y="120" width="34" height="734" /><rect x="313" y="120" width="28" height="734" /><rect x="566" y="120" width="28" height="734" /><rect x="786" y="120" width="34" height="734" /></g></svg></div>
+	<div class="dp dp-bl"><svg viewBox="0 0 1000 1000"><g transform="rotate(-14 500 500)" fill="currentColor">{Array.from({ length: 15 }, (_, i) => <rect x="-200" y={i * 78 - 60} width="1400" height="30" />)}</g></svg></div>
+	<div class="dp dp-cl"><svg viewBox="0 0 1000 1000">{clouds.map((c) => <ellipse cx={c[0]} cy={c[1]} rx={c[2]} ry={c[3]} fill="currentColor" />)}</svg></div>
+	<div class="dp dp-sp"><svg viewBox="0 0 1000 1000">{spots.map((s) => <circle cx={s.x.toFixed(1)} cy={s.y.toFixed(1)} r={s.r.toFixed(1)} fill="currentColor" />)}</svg></div>
+</div>
