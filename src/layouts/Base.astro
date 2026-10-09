@@ -27,7 +27,12 @@ const nav = [
 		<meta property="og:description" content={description} />
 		<meta name="generator" content={Astro.generator} />
 		<script is:inline>
-			try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+			(function () {
+				var t = new URLSearchParams(location.search).get('theme');
+				try { t = t || localStorage.getItem('theme'); } catch (e) {}
+				if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+				document.documentElement.dataset.theme = t;
+			})();
 		</script>
 	</head>
 	<body>
@@ -39,21 +44,29 @@ const nav = [
 						<a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{name}</a>
 					))}
 				</nav>
+				<div class="mode" role="group" aria-label="Color mode">
+					<button type="button" data-mode="light" aria-pressed="false">Light</button><span aria-hidden="true">/</span><button type="button" data-mode="dark" aria-pressed="false">Dark</button>
+				</div>
 			</div>
 		</header>
 		<main><slot /></main>
 		<footer class="site-footer">
 			<div class="wrap">
 				<Subscribe />
-				<div class="label">Scenerity / <a href="/rss.xml">RSS</a> / <button class="theme-toggle" type="button" id="theme">Light / Dark</button></div>
+				<div class="label">Scenerity / <a href="/rss.xml">RSS</a></div>
 			</div>
 		</footer>
 		<script is:inline>
-		document.getElementById('theme').addEventListener('click', function () {
-			var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-			document.documentElement.dataset.theme = next;
-			try { localStorage.setItem('theme', next); } catch (e) {}
-		});
+		(function () {
+			var root = document.documentElement, btns = document.querySelectorAll('.mode button');
+			function paint() { btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.mode === root.dataset.theme ? 'true' : 'false'); }); }
+			btns.forEach(function (b) { b.addEventListener('click', function () {
+				root.dataset.theme = b.dataset.mode;
+				try { localStorage.setItem('theme', b.dataset.mode); } catch (e) {}
+				paint();
+			}); });
+			paint();
+		})();
 	</script>
 	</body>
 </html>
