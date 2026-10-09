@@ -47,7 +47,7 @@ const items = s.photos.map((p) => ({
 				return (
 					<div class="row">
 						{row.map(({ p, i, r }) => (
-							<Tile natural fx={i % 2 ? 'scan' : 'halftone'} series={entry.id} file={p.file} index={i}
+							<Tile natural series={entry.id} file={p.file} index={i}
 								style={`--r:${r.toFixed(4)};--n:${row.length};--s:${sumR.toFixed(4)}`}
 								tag={`#${pad(i + 1)} ${p.place ?? s.place ?? ''}`} tagRight="Open" title={p.caption} />
 						))}

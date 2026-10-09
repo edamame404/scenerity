@@ -23,7 +23,7 @@ const all = [
 				const n = `#${pad(i + 1)}`;
 				if (x.type === 'photos') {
 					const s = x.e as typeof series[number];
-					return <Tile fx={i % 2 ? 'scan' : 'halftone'} href={`/photographs/${s.id}/`} series={s.id} file={s.data.photos[0].file}
+					return <Tile href={`/photographs/${s.id}/`} series={s.id} file={s.data.photos[0].file}
 						tag={`${n} Photos`} tagRight={fmt(s.data.date)} title={s.data.title} text={s.data.summary} />;
 				}
 				const s = x.e as typeof thoughts[number];

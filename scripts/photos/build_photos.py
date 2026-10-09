@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """Turn originals into web assets for every series folder.
 
-originals/<series>/<name>.jpg  ->  public/photos/<series>/<name>-{full,tile,halftone,scan}.webp
+originals/<series>/<name>.jpg  ->  public/photos/<series>/<name>-{full,tile,halftone}.webp
 
   full      original colors, 2800px long edge, lossy webp (lightbox and essay use)
   tile      original colors, 900px wide, lossy webp (hover reveal in grids)
   halftone  one-ink dot screen, 900px wide, lossless webp (grid default)
-  scan      one-ink line screen, 1000px wide, lossless webp (grid, alternates with halftone)
 
 Ink is black on transparent so the CSS can set paper/ink and invert in dark mode.
 Usage: .venv/bin/python scripts/photos/build_photos.py [series ...]
@@ -19,7 +18,7 @@ import numpy as np
 from PIL import Image, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "dither"))
-from dither import halftone, scan  # noqa: E402
+from dither import halftone  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "originals"
@@ -67,7 +66,6 @@ def process(series_dir, sizes):
         t = t.resize((900, round(t.height * 900 / t.width)), Image.LANCZOS)
         t.save(out / f"{stem}-tile.webp", quality=80, method=6)
         ink_png(halftone(gray(im, 900))).save(out / f"{stem}-halftone.webp", lossless=True, method=6)
-        ink_png(scan(gray(im, 1000, cutoff=0.3))).save(out / f"{stem}-scan.webp", lossless=True, method=6)
         n += 1
         print(f"  {series_dir.name}/{stem}")
     return n

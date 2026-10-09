@@ -11,11 +11,10 @@ interface Props {
 	text?: string;
 	kind?: string;
 	index?: number;
-	fx?: 'halftone' | 'scan';
 	natural?: boolean;
 	style?: string;
 }
-const { href, series, file, tag, tagRight, title, text, kind, index, fx = 'halftone', natural = false, style } = Astro.props;
+const { href, series, file, tag, tagRight, title, text, kind, index, natural = false, style } = Astro.props;
 const base = series && file ? `/photos/${series}/${file}` : null;
 const dim = natural && series && file ? (sizes as Record<string, number[]>)[`${series}/${file}`] : null;
 const ratio = dim ? `${dim[0]} / ${dim[1]}` : undefined;
@@ -27,7 +26,7 @@ const Tag = href ? 'a' : 'button';
 	{base && (
 		<div class="frame" style={ratio ? `aspect-ratio:${ratio}` : undefined}>
 			<img src={`${base}-tile.webp`} alt="" loading="lazy" decoding="async" />
-			<Fx src={`${base}-${fx}.webp`} />
+			<Fx src={`${base}-halftone.webp`} />
 		</div>
 	)}
 	<h3>{title}</h3>
