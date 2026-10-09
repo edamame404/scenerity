@@ -7,13 +7,11 @@ const series = (await getCollection('series', (e) => !e.data.draft)).sort((a, b)
 ---
 <Base title="Photographs">
 	<div class="wrap">
-		<h1 class="page-title">Photographs</h1>
-		<p class="page-sub">Series, newest first. Hover a tile for the original.</p>
-		<div class="section-head"><h2>{series.length} series</h2></div>
-		<div class="tiles">
+		<div class="lab-head"><h1>Scenerity / Photographs</h1><p>{series.length} series, newest first. Hover a tile for the original.</p></div>
+		<div class="grid">
 			{series.map((s, i) => (
 				<Tile href={`/photographs/${s.id}/`} series={s.id} file={s.data.photos[0].file}
-					label={`#${pad(i + 1)} ${s.data.place ?? 'Series'}`} title={s.data.title} meta={`${fmt(s.data.date)} - ${s.data.photos.length} photos`} />
+					tag={`#${pad(i + 1)} ${s.data.place ?? 'Series'}`} tagRight={fmt(s.data.date)} title={s.data.title} text={`${s.data.photos.length} photos`} />
 			))}
 		</div>
 	</div>

@@ -19,13 +19,14 @@ const items = s.photos.map((p) => ({
 ---
 <Base title={s.title} description={s.summary}>
 	<div class="wrap">
-		<div class="label" style="margin-top:36px"><a href="/photographs/">Photographs</a> / {fmt(s.date)}{s.place ? ` / ${s.place}` : ''}</div>
-		<h1 class="page-title">{s.title}</h1>
-		<p class="page-sub">{s.summary}</p>
-		<div class="section-head"><h2>{s.photos.length} photos</h2><span class="label">Click to open, arrows to browse</span></div>
-		<div class="tiles">
+		<div class="lab-head">
+			<div class="label crumb"><a href="/photographs/">Photographs</a> / {fmt(s.date)}{s.place ? ` / ${s.place}` : ''}</div>
+			<h1>{s.title}</h1>
+			<p>{s.summary}</p>
+		</div>
+		<div class="grid">
 			{s.photos.map((p, i) => (
-				<Tile series={entry.id} file={p.file} index={i} label={`#${pad(i + 1)} ${p.place ?? s.place ?? ''}`} title={p.caption} />
+				<Tile series={entry.id} file={p.file} index={i} tag={`#${pad(i + 1)} ${p.place ?? s.place ?? ''}`} tagRight="Open" title={p.caption} />
 			))}
 		</div>
 	</div>

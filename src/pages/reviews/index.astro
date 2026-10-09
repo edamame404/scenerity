@@ -1,21 +1,17 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { fmt } from '../../lib';
+import Tile from '../../components/Tile.astro';
+import { fmt, pad } from '../../lib';
 const items = (await getCollection('reviews', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 ---
 <Base title="Reviews">
 	<div class="wrap">
-		<h1 class="page-title">Reviews</h1>
-		<div class="section-head"><h2>{items.length} total</h2><span class="label">Newest first</span></div>
-		<ul class="index">
-			{items.map((e) => (
-				<li><a href={`/reviews/${e.id}/`}>
-					<span class="label">{fmt(e.data.date)}</span>
-					<span class="label">Review</span>
-					<span class="t">{e.data.title}<span class="s">{'author' in e.data ? `by ${e.data.author}` : e.data.summary}</span></span>
-				</a></li>
+		<div class="lab-head"><h1>Scenerity / Reviews</h1><p>{items.length} total, newest first.</p></div>
+		<div class="grid">
+			{items.map((e, i) => (
+				<Tile href={`/reviews/${e.id}/`} tag={`#${pad(i + 1)} Review`} tagRight={fmt(e.data.date)} title={e.data.title} text={`by ${e.data.author}`} />
 			))}
-		</ul>
+		</div>
 	</div>
 </Base>

@@ -1,21 +1,17 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { fmt } from '../../lib';
+import Tile from '../../components/Tile.astro';
+import { fmt, pad } from '../../lib';
 const items = (await getCollection('essays', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 ---
 <Base title="Essays">
 	<div class="wrap">
-		<h1 class="page-title">Essays</h1>
-		<div class="section-head"><h2>{items.length} total</h2><span class="label">Newest first</span></div>
-		<ul class="index">
-			{items.map((e) => (
-				<li><a href={`/essays/${e.id}/`}>
-					<span class="label">{fmt(e.data.date)}</span>
-					<span class="label">Essay</span>
-					<span class="t">{e.data.title}<span class="s">{'author' in e.data ? `by ${e.data.author}` : e.data.summary}</span></span>
-				</a></li>
+		<div class="lab-head"><h1>Scenerity / Essays</h1><p>{items.length} total, newest first.</p></div>
+		<div class="grid">
+			{items.map((e, i) => (
+				<Tile href={`/essays/${e.id}/`} tag={`#${pad(i + 1)} Essay`} tagRight={fmt(e.data.date)} title={e.data.title} text={e.data.summary} />
 			))}
-		</ul>
+		</div>
 	</div>
 </Base>

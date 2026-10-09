@@ -1,50 +1,40 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import Fx from '../components/Fx.astro';
 import Tile from '../components/Tile.astro';
 import { fmt, pad } from '../lib';
 
-const series = (await getCollection('series', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
-const essays = (await getCollection('essays', (e) => !e.data.draft));
-const reviews = (await getCollection('reviews', (e) => !e.data.draft));
+const series = await getCollection('series', (e) => !e.data.draft);
+const essays = await getCollection('essays', (e) => !e.data.draft);
+const reviews = await getCollection('reviews', (e) => !e.data.draft);
 
-const feed = [
-	...series.map((e) => ({ kind: 'Photos', href: `/photographs/${e.id}/`, title: e.data.title, sub: e.data.summary, date: e.data.date })),
-	...essays.map((e) => ({ kind: 'Essay', href: `/essays/${e.id}/`, title: e.data.title, sub: e.data.summary, date: e.data.date })),
-	...reviews.map((e) => ({ kind: 'Review', href: `/reviews/${e.id}/`, title: e.data.title, sub: `by ${e.data.author}`, date: e.data.date })),
-].sort((a, b) => +b.date - +a.date).slice(0, 8);
-
-const lead = series[0];
-const hero = lead?.data.photos[0];
+const all = [
+	...series.map((e) => ({ type: 'photos', date: e.data.date, e })),
+	...essays.map((e) => ({ type: 'essay', date: e.data.date, e })),
+	...reviews.map((e) => ({ type: 'review', date: e.data.date, e })),
+].sort((a, b) => +b.date - +a.date);
 ---
 <Base>
 	<div class="wrap">
-		{lead && hero && (
-			<a class="hero" href={`/photographs/${lead.id}/`} aria-label={`Open ${lead.data.title}`}>
-				<img src={`/photos/${lead.id}/${hero.file}-full.webp`} alt={hero.alt} />
-				<Fx src={`/photos/${lead.id}/${hero.file}-scan.webp`} />
-			</a>
-		)}
-		<p class="intro">Photographs, essays and book reviews.</p>
-
-		<div class="section-head"><h2>Index</h2><span class="label">Newest first</span></div>
-		<ul class="index">
-			{feed.map((f) => (
-				<li><a href={f.href}>
-					<span class="label">{fmt(f.date)}</span>
-					<span class="label">{f.kind}</span>
-					<span class="t">{f.title}<span class="s">{f.sub}</span></span>
-				</a></li>
-			))}
-		</ul>
-
-		<div class="section-head"><h2>Photographs</h2><a class="label" href="/photographs/">All series</a></div>
-		<div class="tiles">
-			{series.slice(0, 3).map((s, i) => (
-				<Tile href={`/photographs/${s.id}/`} series={s.id} file={s.data.photos[0].file}
-					label={`#${pad(i + 1)} ${s.data.place ?? 'Series'}`} title={s.data.title} meta={fmt(s.data.date)} />
-			))}
+		<div class="lab-head">
+			<h1>Scenerity / Index</h1>
+			<p>Photographs, essays and book reviews. Newest first. Hover a photo for the original.</p>
+		</div>
+		<div class="grid">
+			{all.map((x, i) => {
+				const n = `#${pad(i + 1)}`;
+				if (x.type === 'photos') {
+					const s = x.e as typeof series[number];
+					return <Tile href={`/photographs/${s.id}/`} series={s.id} file={s.data.photos[0].file}
+						tag={`${n} Photos`} tagRight={fmt(s.data.date)} title={s.data.title} text={s.data.summary} />;
+				}
+				if (x.type === 'essay') {
+					const s = x.e as typeof essays[number];
+					return <Tile href={`/essays/${s.id}/`} tag={`${n} Essay`} tagRight={fmt(s.data.date)} title={s.data.title} text={s.data.summary} />;
+				}
+				const s = x.e as typeof reviews[number];
+				return <Tile href={`/reviews/${s.id}/`} tag={`${n} Review`} tagRight={fmt(s.data.date)} title={s.data.title} text={`by ${s.data.author}`} />;
+			})}
 		</div>
 	</div>
 </Base>
