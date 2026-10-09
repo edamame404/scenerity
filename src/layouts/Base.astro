@@ -4,6 +4,7 @@ import '@fontsource/lekton/400.css';
 import '../styles/global.css';
 import Subscribe from '../components/Subscribe.astro';
 import WordField from '../components/WordField.astro';
+import social from '../data/social.json';
 
 interface Props { title?: string; description?: string; }
 const { title, description = 'Photographs and thoughts.' } = Astro.props;
@@ -54,7 +55,10 @@ const nav = [
 		<footer class="site-footer">
 			<div class="wrap">
 				<Subscribe />
-				<div class="label"><a href="/rss.xml">RSS</a></div>
+				<div class="label links">
+					{social.map((s) => <><a href={s.url} rel="me noopener" target="_blank">{s.name}</a><span aria-hidden="true"> / </span></>)}
+					<a href="/rss.xml">RSS</a>
+				</div>
 			</div>
 		</footer>
 		<script is:inline>
