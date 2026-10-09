@@ -1,0 +1,63 @@
+---
+// An experiment: a sunrise (light mode) and a dawn (dark mode) drawn out of code characters.
+// Built once at build time, so the page ships plain text. Deterministic: same picture every build.
+const COLS = 240, ROWS = 22, CW = 5.5, LH = 12, H = 16;   // H = horizon row
+const R = 74;                                              // sun radius in px
+const ramp = [' ', '.', ':', '-', '=', '+', '*', '#', '%', '@'];
+
+function hash(a: number, b: number, s: number) {
+	let h = Math.imul(a * 374761393 + b * 668265263 + s * 2147483647, 1274126177);
+	h = Math.imul(h ^ (h >>> 13), 1103515245);
+	return ((h ^ (h >>> 16)) >>> 0) / 4294967296;
+}
+
+function scene(kind: 'sunrise' | 'dawn') {
+	const cx = (COLS / 2) * CW;
+	const cy = kind === 'sunrise' ? H * LH - 0.4 * R : H * LH + 0.5 * R;
+	const reach = kind === 'sunrise' ? 1.45 : 2.5;
+	const rows: string[] = [];
+	for (let row = 0; row < ROWS; row++) {
+		let html = '', open = '', run = '';
+		const flush = () => { if (run) html += open ? `<i class="${open}">${run}</i>` : run; run = ''; };
+		for (let col = 0; col < COLS; col++) {
+			const x = col * CW, below = row > H;
+			let y = row * LH;
+			if (below) y = 2 * H * LH - y;                 // mirror for the reflection
+			const dx = below ? (x - cx) * 2.4 : x - cx;    // reflection stretches into streaks
+			const dy = y - cy, d = Math.hypot(dx, dy);
+			let I = 0;
+			if (d < R && (!below || kind === 'sunrise')) I = 1;
+			else I = Math.exp(-Math.pow(Math.max(0, d - R) / (reach * R), 1.45)) * (kind === 'sunrise' ? 0.78 : 0.9);
+			const th = Math.atan2(dy, dx);
+			if (!below) I += Math.pow(Math.max(0, Math.cos(th * 13)), 14) * Math.exp(-d / (7 * R)) * (kind === 'sunrise' ? 0.5 : 0.28);
+			if (below) I *= (row - H) % 2 ? 0.45 : 0.7;
+			I += (hash(col, row, 1) - 0.5) * 0.12;
+			I = Math.max(0, Math.min(1, I));
+			let ch = ramp[Math.min(9, Math.floor(I * 9.99))];
+			// the coded part: faint areas become bits
+			if (I > 0.06 && I < 0.26) ch = hash(col, row, 2) < 0.55 ? (hash(col, row, 5) < 0.5 ? '0' : '1') : ' ';
+			if (d > 6.2 * R && ch !== ' ' && !(kind === 'dawn' && row < 9)) ch = ' ';
+			if (row === H) ch = I > 0.2 ? '=' : d < 7.5 * R ? '-' : ' ';
+			let cls = '';
+			if (ch !== ' ') {
+				const dd = d / R;
+				cls = dd < 1.05 ? 'c1' : dd < 2.0 ? 'c2' : dd < 3.4 ? 'c3' : 'c4';
+				if (row === H) cls = dd < 3 ? 'c2' : 'c4';
+			}
+			// a few faint stars in the dawn sky
+			if (kind === 'dawn' && ch === ' ' && row < 9 && hash(col, row, 3) < 0.012) { ch = hash(col, row, 4) < 0.3 ? '*' : '.'; cls = 'c5'; }
+			if (cls !== open) { flush(); open = cls; }
+			run += ch;
+		}
+		flush();
+		rows.push(html);
+	}
+	return rows;
+}
+const sunrise = scene('sunrise');
+const dawn = scene('dawn');
+---
+<div class="sunrise" aria-hidden="true">
+	<div class="sc sc-sunrise">{sunrise.map((r) => <div class="sr" set:html={r} />)}</div>
+	<div class="sc sc-dawn">{dawn.map((r) => <div class="sr" set:html={r} />)}</div>
+</div>
