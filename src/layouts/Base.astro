@@ -11,7 +11,7 @@ const { title, description = 'Photographs and thoughts.' } = Astro.props;
 const full = title ? `${title} / Scenerity` : 'Scenerity';
 const path = Astro.url.pathname;
 const lab = import.meta.env.PUBLIC_STYLE_LAB;
-const labNames = {"B7": "JetBrains Mono - current", "B8": "JetBrains Mono Light - lighter", "B9": "Geist Mono - clean, modern", "B10": "Red Hat Mono - friendly, round", "B11": "Sometype Mono - compact, editorial", "B12": "Fira Code - coder classic", "B13": "Source Code Pro - neutral, warm", "B14": "Roboto Mono - tall, tidy", "B15": "Spline Sans Mono - soft, geometric", "B16": "Chivo Mono - sturdy grotesque", "B17": "Intel One Mono - open, legible", "B18": "Reddit Mono - crisp, friendly", "B19": "Overpass Mono - highway-sign feel", "B20": "Noto Sans Mono - plain", "B21": "Victor Mono - narrow, slanted italics", "B22": "Sono - wide, techy", "B23": "M PLUS 1 Code - compact", "B24": "Ubuntu Sans Mono - humanist", "B25": "Lekton - thin, instrument-like", "B26": "B612 Mono - cockpit, aviation"};
+const labNames = {"B7": "JetBrains Mono - current, tuned", "B8": "JetBrains Mono 300 - lighter", "B24": "Ubuntu Sans Mono - humanist", "B25": "Lekton - thin, instrument-like", "C1": "IBM Plex Mono 300 - light, squared", "C2": "Share Tech Mono - engineered, narrow", "C3": "Cutive Mono - thin typewriter", "C4": "Anonymous Pro - bookish, light", "C5": "Syne Mono - art-school mono", "C6": "Xanh Mono - old-style mono", "C7": "Nova Mono - techy, narrow", "C8": "Oxygen Mono - neutral, round", "C9": "Cousine - Courier-metric sans", "C10": "PT Mono - sturdy, plain", "C11": "Inconsolata 300 - light, compact", "C12": "Space Mono - geometric, quirky", "C13": "Courier Prime - true typewriter", "C14": "Libertinus Mono - serif mono", "C15": "JetBrains Mono 200 - extra light", "D1": "IBM Plex Sans Condensed 300 - narrow, quiet", "D2": "IBM Plex Sans Condensed - narrow, regular", "D3": "Barlow Semi Condensed - calm, technical", "D4": "Saira Semi Condensed 300 - squared, robotic", "D5": "Roboto Condensed 300 - neutral, tidy", "D6": "Archivo Narrow - plain, narrow"};
 if (lab) { await import('../styles/lab.css'); }
 const nav = [
 	['/photographs/', 'Photographs'],
@@ -30,7 +30,7 @@ const nav = [
 		<meta property="og:title" content={full} />
 		<meta property="og:description" content={description} />
 		<meta name="generator" content={Astro.generator} />
-		{lab && <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400&family=Geist+Mono&family=Red+Hat+Mono&family=Sometype+Mono&family=Fira+Code&family=Source+Code+Pro&family=Roboto+Mono&family=Spline+Sans+Mono&family=Chivo+Mono&family=Intel+One+Mono&family=Reddit+Mono&family=Overpass+Mono&family=Noto+Sans+Mono&family=Victor+Mono&family=Sono&family=M+PLUS+1+Code&family=Ubuntu+Sans+Mono&family=Lekton&family=B612+Mono&display=swap" rel="stylesheet" />}
+		{lab && <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@200;300;400&family=Ubuntu+Sans+Mono&family=Lekton&family=IBM+Plex+Mono:wght@300;400&family=Share+Tech+Mono&family=Cutive+Mono&family=Anonymous+Pro&family=Syne+Mono&family=Xanh+Mono&family=Nova+Mono&family=Oxygen+Mono&family=Cousine&family=PT+Mono&family=Inconsolata:wght@300;400&family=Space+Mono&family=Courier+Prime&family=Libertinus+Mono&family=IBM+Plex+Sans+Condensed:wght@300;400&family=Barlow+Semi+Condensed&family=Saira+Semi+Condensed:wght@300;400&family=Roboto+Condensed:wght@300;400&family=Archivo+Narrow&display=swap" rel="stylesheet" />}
 		<script is:inline>
 			try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 		</script>
@@ -64,18 +64,32 @@ const nav = [
 		<>
 			<div class="lab-name" id="lab-name"></div>
 			<div class="lab-bar" id="lab-bar">
-				<span class="k">Body</span>
-				{Object.keys(labNames).map((k) => <button type="button" data-v={k} aria-pressed="false">{k}</button>)}
-				<button type="button" data-v="">Reset</button>
+				<span class="k">Mono</span>
+				{["B7", "B8", "B24", "B25", "C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10", "C11", "C12", "C13", "C14", "C15"].map((k) => <button type="button" data-k="b" data-v={k} aria-pressed="false">{k}</button>)}
+				<span class="k">Sans</span>
+				{["D1", "D2", "D3", "D4", "D5", "D6"].map((k) => <button type="button" data-k="b" data-v={k} aria-pressed="false">{k}</button>)}
+				<span class="k">Title weight</span>
+				{[['1','Light'],['2','Default'],['3','Regular']].map(([k,n]) => <button type="button" data-k="w" data-v={k} aria-pressed="false">{n}</button>)}
+				<button type="button" data-k="reset" data-v="">Reset</button>
 			</div>
 			<script is:inline define:vars={{ labNames }}>
 				(function () {
 					var root = document.documentElement, bar = document.getElementById('lab-bar'), nm = document.getElementById('lab-name');
 					var q = new URLSearchParams(location.search);
-					function set(v) { if (v) root.dataset.b = v; else delete root.dataset.b; try { v ? localStorage.setItem('lab-b', v) : localStorage.removeItem('lab-b'); } catch (e) {} paint(); }
-					function paint() { var cur = root.dataset.b || ''; nm.textContent = cur ? cur + ' / ' + labNames[cur] : 'default'; bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === cur && cur ? 'true' : 'false'); }); }
-					var v0 = q.get('b'); try { v0 = v0 || localStorage.getItem('lab-b'); } catch (e) {} if (v0) root.dataset.b = v0;
-					bar.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) set(b.dataset.v); });
+					function set(k, v) { if (v) root.dataset[k] = v; else delete root.dataset[k]; try { v ? localStorage.setItem('lab-' + k, v) : localStorage.removeItem('lab-' + k); } catch (e) {} paint(); }
+					function paint() {
+						var cur = root.dataset.b || '';
+						nm.textContent = cur ? cur + ' / ' + labNames[cur] : 'default';
+						bar.querySelectorAll('button').forEach(function (b) {
+							if (!b.dataset.k || b.dataset.k === 'reset') return;
+							b.setAttribute('aria-pressed', root.dataset[b.dataset.k] === b.dataset.v ? 'true' : 'false');
+						});
+					}
+					['b', 'w'].forEach(function (k) { var v = q.get(k); try { v = v || localStorage.getItem('lab-' + k); } catch (e) {} if (v) root.dataset[k] = v; });
+					bar.addEventListener('click', function (e) {
+						var b = e.target.closest('button'); if (!b) return;
+						if (b.dataset.k === 'reset') { set('b', ''); set('w', ''); } else set(b.dataset.k, b.dataset.v);
+					});
 					paint();
 				})();
 			</script>
