@@ -138,3 +138,17 @@ h1, h2, h3, h4, h5, h6, b, strong, th { font-weight: 400; }
 [data-b='B7'] { --b-ff: 'JetBrains Mono'; --b-fw: 400; --b-color: #555; --b-fs: 16px; }
 [data-u='U2'] { --ui: 'JetBrains Mono', ui-monospace, Menlo, monospace; }
 [data-u='U2'] .prose .body blockquote { font-family: 'JetBrains Mono', monospace; }
+
+/* more dotted and dot-matrix titles */
+[data-t='T9']  { --t-ff: 'Doto'; --t-fv: 'ROND' 0; --t-fw: 300; --t-ls: -0.04em; --t-fs: clamp(36px, 6.5vw, 56px); --w-fs: 29px; }
+[data-t='T10'] { --t-ff: 'DotGothic16'; --t-fw: 400; --t-ls: 0.01em; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
+[data-t='T11'] { --t-ff: 'Handjet'; --t-fw: 300; --t-ls: 0.02em; --t-fs: clamp(48px, 9vw, 80px); --w-fs: 38px; }
+[data-t='T12'] { --t-ff: 'Handjet'; --t-fw: 600; --t-ls: 0.02em; --t-fs: clamp(48px, 9vw, 80px); --w-fs: 38px; }
+[data-t='T13'] { --t-ff: 'Bitcount Grid Single'; --t-fw: 300; --t-ls: 0; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
+[data-t='T14'] { --t-ff: 'Bitcount Grid Double'; --t-fw: 300; --t-ls: 0; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
+[data-t='T15'] { --t-ff: 'Bitcount Single'; --t-fw: 300; --t-ls: 0; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
+[data-t='T16'] { --t-ff: 'Sixtyfour'; --t-fw: 400; --t-ls: -0.02em; --t-fs: clamp(26px, 4.5vw, 38px); --w-fs: 20px; }
+[data-t='T17'] { --t-ff: 'Workbench'; --t-fw: 400; --t-ls: 0; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
+[data-t='T18'] { --t-ff: 'Micro 5'; --t-fw: 400; --t-ls: 0.02em; --t-fs: clamp(48px, 9vw, 78px); --w-fs: 38px; }
+[data-t='T19'] { --t-ff: 'Tiny5'; --t-fw: 400; --t-ls: 0; --t-fs: clamp(34px, 6vw, 52px); --w-fs: 28px; }
+[data-t='T20'] { --t-ff: 'Jersey 10'; --t-fw: 400; --t-ls: 0.02em; --t-fs: clamp(48px, 9vw, 80px); --w-fs: 38px; }
