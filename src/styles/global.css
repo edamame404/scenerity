@@ -158,3 +158,9 @@ button.tile .frame { width: 100%; flex: none; }
 .lightbox .tools { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .lightbox .tools button[hidden] { display: none; }
 dialog.lightbox:fullscreen { background: var(--paper); }
+
+/* viewer polish: no focus ring on the photo area, safe areas on notched phones */
+.lightbox .pic:focus { outline: none; }
+.lightbox .bar { padding-top: max(14px, env(safe-area-inset-top)); }
+.lightbox .foot { padding-bottom: max(14px, env(safe-area-inset-bottom)); }
+.lightbox .bar, .lightbox .foot { padding-left: max(var(--gutter), env(safe-area-inset-left)); padding-right: max(var(--gutter), env(safe-area-inset-right)); }
