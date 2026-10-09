@@ -64,7 +64,8 @@ const items = s.photos.map((p) => ({
 					<button type="button" id="lb-out" aria-label="Zoom out">-</button>
 					<button type="button" id="lb-in" aria-label="Zoom in">+</button>
 					<button type="button" id="lb-fit">Fit</button>
-					<button type="button" id="lb-full">Full</button>
+					<button type="button" id="lb-actual">Full size</button>
+					<button type="button" id="lb-full">Screen</button>
 					<button type="button" id="lb-close">Close</button>
 				</div>
 			</div>
@@ -85,7 +86,7 @@ const items = s.photos.map((p) => ({
 		let i = 0;
 
 		// zoom state: sc = 1 means the whole photo fits the screen
-		const MAX = 5;
+		let MAX = 5;
 		let sc = 1, tx = 0, ty = 0;
 		const ptrs = new Map();
 		let startDist = 0, startSc = 1, moved = 0, downAt = 0;
@@ -110,6 +111,17 @@ const items = s.photos.map((p) => ({
 			return [x - (r.left + r.width / 2), y - (r.top + r.height / 2)];
 		}
 		function resetZoom() { sc = 1; tx = 0; ty = 0; apply(); }
+		// Full size = one image pixel per screen pixel, centered
+		function fitFactor() { return Math.min(pic.clientWidth / img.naturalWidth, pic.clientHeight / img.naturalHeight); }
+		function actualSize() {
+			if (!img.naturalWidth) return;
+			const target = Math.max(1, 1 / fitFactor());
+			MAX = Math.max(5, target);
+			sc = 1; tx = 0; ty = 0;
+			zoomTo(target, 0, 0);
+		}
+		img.addEventListener('load', () => { if (img.naturalWidth) MAX = Math.max(5, 1 / fitFactor()); });
+		window.addEventListener('resize', () => { clamp(); apply(); });
 
 		// controls fade out after a moment so the photo has the whole screen
 		let idleT;
@@ -182,6 +194,7 @@ const items = s.photos.map((p) => ({
 		document.getElementById('lb-in').addEventListener('click', () => zoomTo(sc * 1.6, 0, 0));
 		document.getElementById('lb-out').addEventListener('click', () => zoomTo(sc / 1.6, 0, 0));
 		document.getElementById('lb-fit').addEventListener('click', resetZoom);
+		document.getElementById('lb-actual').addEventListener('click', actualSize);
 		const fullBtn = document.getElementById('lb-full');
 		if (!dlg.requestFullscreen) fullBtn.hidden = true;
 		fullBtn.addEventListener('click', () => {
@@ -194,6 +207,7 @@ const items = s.photos.map((p) => ({
 			else if (e.key === '+' || e.key === '=') zoomTo(sc * 1.4, 0, 0);
 			else if (e.key === '-') zoomTo(sc / 1.4, 0, 0);
 			else if (e.key === '0') resetZoom();
+			else if (e.key === '1') actualSize();
 			else if (e.key === 'f' || e.key === 'F') fullBtn.click();
 		});
 	</script>
