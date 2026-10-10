@@ -343,7 +343,7 @@ main { position: relative; z-index: 2; }
 /* thought pages: the text is typed on a single punched sheet of paper, like a loose-leaf A5 page */
 .sheet-wrap { --sw: min(680px, calc(100vw - 24px)); --ph: calc(var(--sw) * 1.395); --hx: calc(var(--sw) * 0.075); --hr: calc(var(--sw) * 0.0185);
 	width: var(--sw); margin: 40px auto 0; filter: drop-shadow(0 1px 1px rgba(40, 28, 10, 0.2)) drop-shadow(0 12px 20px rgba(60, 40, 14, 0.16)) drop-shadow(0 40px 60px rgba(60, 40, 14, 0.1)); transform: rotate(-0.25deg); }
-.sheet { position: relative; min-height: var(--ph); padding: calc(var(--sw) * 0.1) calc(var(--sw) * 0.08) calc(var(--sw) * 0.12) calc(var(--sw) * 0.155); color: #1f1b17; background-color: var(--sheet, #f8f6f1);
+.sheet { position: relative; min-height: var(--ph); padding: calc(var(--sw) * 0.1) calc(var(--sw) * 0.08) calc(var(--sw) * 0.12) calc(var(--sw) * 0.155); color: #3a352e; background-color: var(--sheet, #f8f6f1);
 	background-image:
 		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .32 0 0 0 0 .29 0 0 0 0 .24 0 0 0 .2 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
 		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .009' numOctaves='3' seed='11'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .38 0 0 0 0 .32 0 0 0 .16 -.03'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E"),
@@ -359,11 +359,11 @@ main { position: relative; z-index: 2; }
 .sheet::before { content: ''; position: absolute; inset: 0; pointer-events: none;
 	background-image: radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.157), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.248), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.336), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.669), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.759), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.851), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), linear-gradient(90deg, transparent calc(var(--hx) - 3px), rgba(255, 255, 255, 0.28) calc(var(--hx) - 1px), rgba(70, 55, 35, 0.035) calc(var(--hx) + 1px), transparent calc(var(--hx) + 5px));
 	background-size: 100% var(--ph), 100% var(--ph), 100% var(--ph), 100% var(--ph), 100% var(--ph), 100% var(--ph), 100% 100%; background-repeat: repeat-y, repeat-y, repeat-y, repeat-y, repeat-y, repeat-y, no-repeat; }
-.typed { position: relative; font: 400 15.5px/1.72 var(--prose); letter-spacing: 0.015em; color: #1f1b17; filter: url(#ink); transform: rotate(0.12deg); }
-.typed .label { color: #4a443b; }
-.typed a { color: #25211c; text-decoration: underline; text-decoration-thickness: 0.6px; text-underline-offset: 3px; }
+.typed { position: relative; font: 400 15.5px/1.72 var(--prose); letter-spacing: 0.015em; color: #3a352e; filter: url(#ink); transform: rotate(0.12deg); }
+.typed .label { color: #6b645a; }
+.typed a { color: #3a352e; text-decoration: underline; text-decoration-thickness: 0.6px; text-underline-offset: 3px; }
 .typed .meta { margin: 0 0 22px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
-.typed h1 { margin: 0 0 6px; padding: 0; background: none; color: #25211c; font: 400 17px/1.5 var(--prose); letter-spacing: 0.12em; text-transform: uppercase; display: block; }
+.typed h1 { margin: 0 0 6px; padding: 0; background: none; color: #3a352e; font: 400 17px/1.5 var(--prose); letter-spacing: 0.12em; text-transform: uppercase; display: block; }
 .typed h1::before { content: none; }
 .typed h1::after { content: '========================================'; display: block; overflow: hidden; white-space: nowrap; animation: none; letter-spacing: 0; opacity: 0.8; margin-top: 2px; }
 .typed .on-book { margin: 0 0 18px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
@@ -375,8 +375,8 @@ main { position: relative; z-index: 2; }
 .typed .body img, .typed .body video { max-width: 100%; margin: 1.5em 0; filter: grayscale(0.2) contrast(0.95); }
 .typed .w { white-space: nowrap; }
 .typed span[class^='k'] { display: inline-block; }
-.k0 { opacity: 0.74; } .k1 { opacity: 0.82; transform: translateY(0.4px); } .k2 { opacity: 0.9; transform: translateY(-0.35px) rotate(-0.5deg); } .k3 { opacity: 0.96; }
-.k4 { opacity: 1; } .k5 { opacity: 1; transform: translateY(0.3px) rotate(0.45deg); } .k6 { opacity: 1; text-shadow: 0 0 0.25px currentColor; transform: translateY(-0.2px); } .k7 { opacity: 0.86; transform: translateX(0.35px); }
+.k0 { opacity: 0.6; } .k1 { opacity: 0.68; transform: translateY(0.4px); } .k2 { opacity: 0.74; transform: translateY(-0.35px) rotate(-0.5deg); } .k3 { opacity: 0.8; }
+.k4 { opacity: 0.84; } .k5 { opacity: 0.84; transform: translateY(0.3px) rotate(0.45deg); } .k6 { opacity: 0.9; text-shadow: 0 0 0.2px currentColor; transform: translateY(-0.2px); } .k7 { opacity: 0.7; transform: translateX(0.35px); }
 .sheet-back { text-align: center; margin: 44px 0 0; }
 [data-theme='dark'] .sheet-wrap { --sheet: #e3dccd; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.6)) drop-shadow(0 18px 28px rgba(0, 0, 0, 0.6)); }
 @media (max-width: 560px) { .typed { font-size: 14.5px; } .sheet { padding-left: calc(var(--sw) * 0.17); padding-right: calc(var(--sw) * 0.07); } }
