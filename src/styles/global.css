@@ -233,6 +233,10 @@ main { position: relative; z-index: 2; }
 .dp-e { width: 66vmax; height: 66vmax; bottom: -28vmax; right: -24vmax; transform-origin: 94% 94%; --sway: dp-sway-c; --sdur: 37s;   --blur: 7px; --o1: 0; --o2: 0.08; --bdur: 58s; --bdel: -12s; }
 .dp-w { width: 118vmax; height: 118vmax; top: -30vmax; left: -34vmax; --sway: dp-slide; --sdur: 78s;   --blur: 13px; --o1: 0.05; --o2: 0.085; --bdur: 45s; --bdel: -13s; }
 .dp-bl { width: 84vmax; height: 84vmax; top: -6vmax; right: -34vmax; --sway: dp-rise; --sdur: 62s;   --blur: 11px; --o1: 0; --o2: 0.055; --bdur: 83s; --bdel: -50s; }
+.dp-f { left: -4vw; bottom: -4vh; width: 108vw; aspect-ratio: 1000 / 660; --sway: dp-sway-f; --sdur: 41s; --blur: 3.5px; --o1: 0.09; --o2: 0.17; --bdur: 44s; --bdel: -9s; transform-origin: 10% 100%; }
+.dp-f .fs { animation: fs-sway var(--dur) ease-in-out var(--del) infinite alternate; }
+@keyframes fs-sway { from { transform: rotate(calc(var(--amp) * -0.7)); } to { transform: rotate(var(--amp)); } }
+@keyframes dp-sway-f { from { transform: translate(0, 0) skewX(-6deg); } to { transform: translate(2vmax, -0.4vmax) skewX(-12deg); } }
 .dp-cl { width: 150vmax; height: 90vmax; top: -18vmax; left: -34vmax; --sway: dp-cloud; --sdur: 104s;   --blur: 64px; --o1: 0; --o2: 0.075; --bdur: 92s; --bdel: -27s; }
 
 @keyframes dp-sway-a { from { transform: rotate(-2.4deg) translate(0, 0); } to { transform: rotate(2.6deg) translate(-2.2vmax, 1.4vmax); } }
@@ -241,7 +245,8 @@ main { position: relative; z-index: 2; }
 @keyframes dp-slide { from { transform: translate(-4vmax, 5vmax) rotate(-1deg); } to { transform: translate(9vmax, -5vmax) rotate(1.2deg); } }
 @keyframes dp-rise { from { transform: translate(0, 5vmax) rotate(-1.5deg); } to { transform: translate(-3vmax, -7vmax) rotate(1.5deg); } }
 @keyframes dp-cloud { from { transform: translate(-6vmax, 2vmax); } to { transform: translate(26vmax, -3vmax); } }
-@media (prefers-reduced-motion: reduce) { .dp { animation: none !important; opacity: calc(0.06 * var(--k)); } }
+@media (prefers-reduced-motion: reduce) { .dp-f .fs { animation: none !important; }
+.dp { animation: none !important; opacity: calc(0.06 * var(--k)); } }
 @media print { .dapple { display: none; } }
 
 /* the home page curtain: light linen on the right side, moved by wind, behind the cards */
