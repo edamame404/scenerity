@@ -384,13 +384,25 @@ main { position: relative; z-index: 2; }
 
 /* inverted reading mode, like an e-reader: a black sheet with cream type */
 .sheet-tools button[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.sheet-wrap[data-inv] { --sheet: #15120e; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.7)) drop-shadow(0 16px 26px rgba(0, 0, 0, 0.45)); }
-.sheet-wrap[data-inv] .sheet { --ink: #f3e6cf; --body-ink: #e6dac3; --title-ink: #f3e6cf; --mute: #bba988; --rule: #4a4034; --paper: #15120e;
+.sheet-wrap[data-inv] { --sheet: #0e0c09; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.7)) drop-shadow(0 16px 26px rgba(0, 0, 0, 0.45)); }
+.sheet-wrap[data-inv] .sheet { --ink: #fff6e3; --body-ink: #f6ecd8; --title-ink: #fff6e3; --mute: #d6c7a6; --rule: #5a4e3f; --paper: #0e0c09;
 	background-image:
-		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .84 0 0 0 0 .72 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
-		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .009' numOctaves='3' seed='11'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .84 0 0 0 0 .72 0 0 0 .045 -.01'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E"),
-		radial-gradient(130% 90% at 30% 10%, rgba(255, 244, 220, 0.06), transparent 60%),
+		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .84 0 0 0 0 .72 0 0 0 .035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .009' numOctaves='3' seed='11'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .84 0 0 0 0 .72 0 0 0 .02 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E"),
+		radial-gradient(130% 90% at 30% 10%, rgba(255, 244, 220, 0.025), transparent 60%),
 		linear-gradient(100deg, rgba(255, 255, 255, 0.03), transparent 12%, transparent 88%, rgba(0, 0, 0, 0.25)); }
-.sheet-wrap[data-inv] .sheet::before { box-shadow: inset 0 0 0 1px rgba(255, 240, 210, 0.07); opacity: 0.3; }
+.sheet-wrap[data-inv] .sheet::before { box-shadow: inset 0 0 0 1px rgba(255, 240, 210, 0.1); opacity: 0.12; }
 .sheet-wrap[data-inv] .sheet ::selection { background: rgba(224, 180, 70, 0.34); color: #f3e6cf; }
 .sheet-wrap[data-inv] .sheet ::-moz-selection { background: rgba(224, 180, 70, 0.34); color: #f3e6cf; }
+
+/* coffee stains: lie on the paper like dried drink, darker at the rim; they darken the type under them, never hide it */
+.sheet { overflow: hidden; }
+.stains { position: absolute; inset: 0; pointer-events: none; z-index: 2; mix-blend-mode: multiply; }
+.stain { position: absolute; height: auto; aspect-ratio: 1; overflow: visible; }
+.sheet-wrap[data-inv] .stains { display: none; }
+@media print { .stains { display: none; } }
+
+/* inverted: light type on dark reads thinner, so thicken it a touch and keep the small labels bright */
+.sheet-wrap[data-inv] .typed .body { -webkit-text-stroke: 0.3px currentColor; }
+.sheet-wrap[data-inv] .typed .label, .sheet-wrap[data-inv] .typed .meta { color: #d6c7a6; }
+.sheet-wrap[data-inv] .sheet { box-shadow: inset 0 0 0 1px rgba(255, 240, 210, 0.13), inset 0 0 40px rgba(255, 240, 210, 0.03); }
