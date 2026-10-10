@@ -359,25 +359,15 @@ main { position: relative; z-index: 2; }
 .sheet::before { content: ''; position: absolute; inset: 0; pointer-events: none;
 	background-image: radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.157), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.248), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.336), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.669), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.759), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), radial-gradient(circle var(--hr) at var(--hx) calc(var(--ph) * 0.851), transparent calc(var(--hr) * 1.0), rgba(60, 45, 25, 0.09) calc(var(--hr) * 1.05), transparent calc(var(--hr) * 1.6)), linear-gradient(90deg, transparent calc(var(--hx) - 3px), rgba(255, 255, 255, 0.28) calc(var(--hx) - 1px), rgba(70, 55, 35, 0.035) calc(var(--hx) + 1px), transparent calc(var(--hx) + 5px));
 	background-size: 100% var(--ph), 100% var(--ph), 100% var(--ph), 100% var(--ph), 100% var(--ph), 100% var(--ph), 100% 100%; background-repeat: repeat-y, repeat-y, repeat-y, repeat-y, repeat-y, repeat-y, no-repeat; }
-.typed { position: relative; font: 400 15.5px/1.72 var(--prose); letter-spacing: 0.015em; color: #3a352e; filter: url(#ink); transform: rotate(0.12deg); }
-.typed .label { color: #6b645a; }
-.typed a { color: #3a352e; text-decoration: underline; text-decoration-thickness: 0.6px; text-underline-offset: 3px; }
-.typed .meta { margin: 0 0 22px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
-.typed h1 { margin: 0 0 6px; padding: 0; background: none; color: #3a352e; font: 400 17px/1.5 var(--prose); letter-spacing: 0.12em; text-transform: uppercase; display: block; }
-.typed h1::before { content: none; }
-.typed h1::after { content: '========================================'; display: block; overflow: hidden; white-space: nowrap; animation: none; letter-spacing: 0; opacity: 0.8; margin-top: 2px; }
-.typed .on-book { margin: 0 0 18px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
-.typed .body { font: inherit; color: inherit; margin-top: 26px; -webkit-text-stroke: 0; }
-.typed .body p { margin: 0 0 1.72em; }
-.typed .body h2 { font: 400 15.5px/1.72 var(--prose); letter-spacing: 0.12em; text-transform: uppercase; color: inherit; margin: 2.4em 0 0.4em; padding: 0; border: 0; }
-.typed .body blockquote { margin: 1.7em 0; padding: 0 0 0 4ch; border: 0; font: inherit; }
-.typed .body blockquote p { margin: 0; }
-.typed .body img, .typed .body video { max-width: 100%; margin: 1.5em 0; filter: grayscale(0.2) contrast(0.95); }
-.typed .w { white-space: nowrap; }
-.typed span[class^='k'] { display: inline-block; }
-.k0 { opacity: 0.7; } .k1 { opacity: 0.73; transform: translateY(0.3px); } .k2 { opacity: 0.75; transform: translateY(-0.25px) rotate(-0.35deg); } .k3 { opacity: 0.77; }
-.k4 { opacity: 0.78; } .k5 { opacity: 0.74; transform: translateY(0.2px) rotate(0.3deg); } .k6 { opacity: 0.76; transform: translateY(-0.15px); } .k7 { opacity: 0.72; transform: translateX(0.3px); }
+/* the page's normal typography, set on the paper: always the dark ink colours, in both themes */
+.sheet { --ink: #1c160e; --body-ink: #4b3f2f; --title-ink: #2a2116; --mute: #64553f; --rule: #cfbe9f; --paper: #f8f6f1; }
+.typed.prose { max-width: none; padding: 0; background: none; box-shadow: none; border-radius: 0; }
+.typed.prose h1 { margin-top: 6px; }
+.typed.prose .meta { margin-top: 0; }
 .sheet-back { text-align: center; margin: 44px 0 0; }
 [data-theme='dark'] .sheet-wrap { --sheet: #e3dccd; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.6)) drop-shadow(0 18px 28px rgba(0, 0, 0, 0.6)); }
 @media (max-width: 560px) { .typed { font-size: 14.5px; } .sheet { padding-left: calc(var(--sw) * 0.17); padding-right: calc(var(--sw) * 0.07); } }
 @media print { .sheet-wrap { filter: none; transform: none; } }
+/* selecting text on the sheet: a soft, even, see-through highlight like a marker, text stays dark */
+.sheet ::selection { background: rgba(224, 180, 70, 0.32); color: #2a2116; text-shadow: none; }
+.sheet ::-moz-selection { background: rgba(224, 180, 70, 0.32); color: #2a2116; }
