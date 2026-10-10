@@ -40,6 +40,7 @@ function slBoot() {
 	'}',
 	'vec3 nFromSlope(float s){ return normalize(vec3(CRS*(-s*0.055), 1.0)); }',
 	'float densOf(float s){ return 0.30 + 0.70*smoothstep(0.0, 1.0, abs(s)*0.5); }',
+	'float gOcc = 0.0;',
 	'vec4 shadeN(vec3 N, float dens, float fade, float hem){',
 	'  vec3 L = normalize(vec3(-0.55, 0.62, 0.62));',
 	'  float diff = clamp((dot(N,L)+0.5)/1.5, 0., 1.);',
@@ -49,16 +50,32 @@ function slBoot() {
 	'  vec3 col; float a;',
 	'  if (uDark < 0.5) {',
 	'    vec3 hi = uTint, lo = mix(vec3(0.36,0.25,0.13), vec3(0.24,0.13,0.05), uShade);',
-	'    float sh = 1.0 - diff;',
+	'    float sh = clamp(1.0 - diff + gOcc*0.35, 0., 1.);',
 	'    col = mix(hi, lo, sh*(0.85 + 0.15*uShade));',
 	'    a = fade*(0.13 + 0.50*dens)*(0.55 + (0.85 + 0.9*uShade)*sh) + back*0.16*fade + fres*0.07*fade + hem*fade;',
 	'  } else {',
 	'    vec3 hi = vec3(1.0), lo = vec3(0.10,0.085,0.07);',
-	'    col = mix(lo, hi, diff);',
+	'    col = mix(lo, hi, diff*(1.0 - gOcc*0.5));',
 	'    a = fade*(0.03 + 0.30*dens)*(0.30 + 1.0*diff*diff) + back*0.10*fade + fres*0.07*fade + hem*fade;',
 	'  }',
+	'  float spec = pow(max(dot(N, normalize(L + vec3(0.,0.,1.))), 0.), 26.0);',
+	'  if (uDark < 0.5) { col = mix(col, vec3(1.0), spec*0.45); a += spec*0.10*fade; } else { a += spec*0.16*fade; }',
+	'  a += gOcc*0.12*fade;',
 	'  a = clamp((a + grain*fade)*uStrength*(uDark < 0.5 ? uBoost : 1.0), 0., uDark < 0.5 ? 0.93 : 0.85);',
 	'  return vec4(col*a, a);',
+	'}',
+	'vec2 micro(float u, float v){',
+	'  vec2 p = vec2(u*28.0, v*5.0);',
+	'  vec2 q = vec2(u, v)*60.0;',
+	'  vec2 m1 = vec2(vnoise(p+vec2(.35,0.))-vnoise(p-vec2(.35,0.)), vnoise(p+vec2(0.,.35))-vnoise(p-vec2(0.,.35)));',
+	'  vec2 m2 = vec2(vnoise(q+vec2(.4,0.))-vnoise(q-vec2(.4,0.)), vnoise(q+vec2(0.,.4))-vnoise(q-vec2(0.,.4)));',
+	'  return m1*1.7 + m2*0.8;',
+	'}',
+	'vec4 shadeG(vec3 G, vec2 m, float fade, float hem){',
+	'  vec2 g2 = G.xy + micro(m.x, m.y)*fade;',
+	'  gOcc = clamp(G.z*0.012, 0., 1.);',
+	'  vec3 N = normalize(vec3((CRS*g2.x + DIR*g2.y)*(-0.055), 1.0));',
+	'  return shadeN(N, densOf(length(G.xy)), fade, hem);',
 	'}',
 	'vec4 diffuseLight(vec2 uv, float t){',
 	'  vec2 c = vec2(0.47, 0.42) + vec2(0.03*sin(t*0.11), 0.02*cos(t*0.09));',
@@ -74,12 +91,16 @@ function slBoot() {
 	'}',
 	'float H1(float u, float v, float t){',
 	'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',
-	'  float n1 = vnoise(vec2(u*1.1, v*0.7 - t*0.10));',
-	'  float n2 = vnoise(vec2(u*2.3 + 7.0, v*1.3 - t*0.16));',
-	'  float a = sin(u*8.6 + 0.9*sin(v*2.0 - t*0.50) + n1*3.2 - t*0.34);',
-	'  float b = sin(u*16.5 - v*1.1 + t*0.27 + n2*2.4);',
-	'  float c = sin(u*4.1 + v*0.45 - t*0.21);',
-	'  return amp*(0.5*a + 0.2*b + 0.38*c);',
+	'  float w1 = fbm(vec2(u*0.8, v*0.55 - t*0.05)) - 0.5;',
+	'  float w2 = fbm(vec2(u*1.6 + 3.1, v*0.9 + t*0.04)) - 0.5;',
+	'  float uu = u + w1*0.9 + 0.12*sin(v*1.6 - t*0.22);',
+	'  float f = 8.4*(1.0 + 0.4*w2);',
+	'  float a = sin(uu*f + 0.9*sin(v*2.0 - t*0.50) - t*0.34);',
+	'  float b = sin(uu*f*0.52 + 1.3 + w2*3.0 + v*0.4 - t*0.21);',
+	'  float c = 0.30*sin(uu*f*1.9 - v*1.1 + w1*5.0 + t*0.27);',
+	'  float h = 0.5*a + 0.42*b + c;',
+	'  h += 0.2*h*abs(h);',
+	'  return amp*h*0.9;',
 	'}'
 	].join('\n');
 
@@ -87,19 +108,31 @@ function slBoot() {
 	'void main(){',
 	'  vec3 c = coords(vUv); float u=c.x, v=c.y, t=uTime;',
 	'  vec2 fh = fadeHem(vUv,u,v,t); float e=0.006;',
-	'  float s = (Hx(u+e,v,t)-Hx(u-e,v,t))/(2.*e);',
-	'  gl_FragColor = shadeN(nFromSlope(s), densOf(s), fh.x, fh.y);',
+	'  e = 0.007; float h0 = Hx(u,v,t), hx1 = Hx(u+e,v,t), hx0 = Hx(u-e,v,t), hy1 = Hx(u,v+e,t), hy0 = Hx(u,v-e,t);',
+	'  vec3 G = vec3((hx1-hx0)/(2.*e), (hy1-hy0)/(2.*e), (hx1+hx0+hy1+hy0-4.*h0)/(e*e));',
+	'  gl_FragColor = shadeG(G, vec2(u,v), fh.x, fh.y);',
 	'}'].join('\n');
 
 	var TWO = [
-	'float Hy(float u,float v,float t){ float amp=0.2+0.8*smoothstep(0.0,0.9,v); return amp*(0.55*sin(u*5.6 + 1.7*vnoise(vec2(u*0.9,v*0.6 - t*0.09))*3.0 + t*0.24 + 2.0) + 0.3*sin(u*11.5 - v*0.6 - t*0.2)); }',
+	'float Hy(float u,float v,float t){',
+	'  float amp = 0.2 + 0.8*smoothstep(0.0, 0.9, v);',
+	'  float w1 = fbm(vec2(u*0.7 + 9.0, v*0.5 - t*0.04)) - 0.5;',
+	'  float w2 = fbm(vec2(u*1.3 + 1.7, v*0.8 + t*0.05)) - 0.5;',
+	'  float uu = u + w1*1.1 + 0.15*sin(v*1.2 + t*0.17);',
+	'  float f = 5.6*(1.0 + 0.45*w2);',
+	'  float h = 0.55*sin(uu*f + t*0.24 + 2.0) + 0.3*sin(uu*f*2.05 - v*0.6 - t*0.2 + w1*4.0) + 0.2*sin(uu*f*0.5 + 0.7 + w2*2.0);',
+	'  h += 0.2*h*abs(h);',
+	'  return amp*h;',
+	'}',
+	'vec3 gradOf(float hx1, float hx0, float hy1, float hy0, float h0, float e){ return vec3((hx1-hx0)/(2.*e), (hy1-hy0)/(2.*e), (hx1+hx0+hy1+hy0-4.*h0)/(e*e)); }',
 	'void main(){',
 	'  vec3 c = coords(vUv); float u=c.x, v=c.y, t=uTime;',
-	'  vec2 fh = fadeHem(vUv,u,v,t); float e=0.006;',
-	'  float sa = (H1(u+e,v,t)-H1(u-e,v,t))/(2.*e);',
-	'  float ub = u + 0.09 + 0.02*sin(t*0.3); float sb = (Hy(ub+e,v,t)-Hy(ub-e,v,t))/(2.*e);',
-	'  vec4 A = shadeN(nFromSlope(sa), densOf(sa), fh.x, fh.y);',
-	'  vec4 B = shadeN(nFromSlope(sb), densOf(sb), fh.x*0.9, 0.0);',
+	'  vec2 fh = fadeHem(vUv,u,v,t); float e = 0.007;',
+	'  vec3 GA = gradOf(H1(u+e,v,t), H1(u-e,v,t), H1(u,v+e,t), H1(u,v-e,t), H1(u,v,t), e);',
+	'  float ub = u + 0.09 + 0.02*sin(t*0.3);',
+	'  vec3 GB = gradOf(Hy(ub+e,v,t), Hy(ub-e,v,t), Hy(ub,v+e,t), Hy(ub,v-e,t), Hy(ub,v,t), e);',
+	'  vec4 A = shadeG(GA, vec2(u,v), fh.x, fh.y);',
+	'  vec4 B = shadeG(GB, vec2(ub+3.7,v+1.3), fh.x*0.9, 0.0);',
 	'  gl_FragColor = B + A*(1.0 - B.a);',
 	'}'].join('\n');
 
@@ -164,17 +197,63 @@ function slBoot() {
 		'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',
 		'  return H1(u,v,t) + (amp+0.3)*push*(0.9*sin(du*12.0 - t*2.0) + 0.5*cos(dv*9.0));',
 		'}']);
+	var TWO7 = [
+	'float pushT(float u, float v, float t){',
+	'  vec3 m = coords(uMouse); float du=u-m.x, dv=v-m.y;',
+	'  float push = exp(-(du*du + dv*dv)/0.06) * step(-1.0, uMouse.x);',
+	'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',
+	'  return (amp+0.3)*push*(0.9*sin(du*12.0 - t*2.0) + 0.5*cos(dv*9.0));',
+	'}',
+	'float Hx(float u,float v,float t){ return H1(u,v,t) + pushT(u,v,t); }',
+	TWO.replace(/H1\(/g, 'Hx(').replace(/Hy\(/g, 'Hz(').replace('return amp*h;', 'return amp*h + 0.8*pushT(u,v,t);').replace('float Hx(', 'float Hx(')
+	].join('\n');
+	var HX7C = [
+	'float H1c(float u, float v, float t){',
+	'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',
+	'  float n1 = vnoise(vec2(u*1.1, v*0.7 - t*0.10));',
+	'  float n2 = vnoise(vec2(u*2.3 + 7.0, v*1.3 - t*0.16));',
+	'  float a = sin(u*8.6 + 0.9*sin(v*2.0 - t*0.50) + n1*3.2 - t*0.34);',
+	'  float b = sin(u*16.5 - v*1.1 + t*0.27 + n2*2.4);',
+	'  float c = sin(u*4.1 + v*0.45 - t*0.21);',
+	'  return amp*(0.5*a + 0.2*b + 0.38*c);',
+	'}',
+	'float Hx(float u,float v,float t){',
+	'  vec3 m = coords(uMouse); float du=u-m.x, dv=v-m.y;',
+	'  float push = exp(-(du*du + dv*dv)/0.06) * step(-1.0, uMouse.x);',
+	'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',
+	'  return H1c(u,v,t) + (amp+0.3)*push*(0.9*sin(du*12.0 - t*2.0) + 0.5*cos(dv*9.0));',
+	'}'].join('\n');
+	var CLASSIC = [
+	'void main(){',
+	'  vec3 c = coords(vUv); float u=c.x, v=c.y, t=uTime;',
+	'  vec2 fh = fadeHem(vUv,u,v,t); float e=0.006;',
+	'  float s = (Hx(u+e,v,t)-Hx(u-e,v,t))/(2.*e);',
+	'  gl_FragColor = shadeN(nFromSlope(s), densOf(s), fh.x, fh.y);',
+	'}'].join('\n');
 	var FIELDS = {
 		s1: [HX1, GENERIC], s2: [HX2, GENERIC], s3: [HX1, TWO], s4: [HX4, GENERIC],
-		s5: [HX1, WINDOW], s6: [HX1, WEAVE], s7: [HX7, GENERIC], glow: [HX1, GLOW]
+		s5: [HX1, WINDOW], s6: [HX1, WEAVE], s7: [HX7C, CLASSIC], s8: [HX7, GENERIC], m2: ['', TWO7], glow: [HX1, GLOW]
 	};
 
 	var VERT_FS = 'attribute vec2 p; varying vec2 vUv; void main(){ vUv = p*0.5+0.5; gl_Position = vec4(p,0.,1.); }';
-	var VERT_CL = 'attribute vec2 aUv; attribute vec3 aN; attribute float aD; varying vec2 vUv; varying vec3 vN; varying float vD; void main(){ vUv = aUv; vN = aN; vD = aD; gl_Position = vec4(aUv*2.0-1.0, 0., 1.); }';
-	var FRAG_CL = PRE.replace('varying vec2 vUv;', 'varying vec2 vUv; varying vec3 vN; varying float vD;') + '\n' + [
+	var VERT_CL = 'attribute vec2 aUv; attribute vec2 aM; attribute vec3 aN; attribute float aD; varying vec2 vUv; varying vec2 vM; varying vec3 vN; varying float vD; void main(){ vUv = aUv; vM = aM; vN = aN; vD = aD; gl_Position = vec4(aUv*2.0-1.0, 0., 1.); }';
+	var FRAG_CL = PRE.replace('varying vec2 vUv;', 'varying vec2 vUv; varying vec2 vM; varying vec3 vN; varying float vD;') + '\n' + [
+	'float Hp(float u, float v){',
+	'  float amp = 0.15 + 0.85*smoothstep(0.0, 0.9, v);',
+	'  float w = fbm(vec2(u*1.1, v*0.8)) - 0.5;',
+	'  return amp*(sin(u*13.0 + w*5.0)*0.6 + sin(u*27.0 - v*1.5 + w*7.0)*0.25);',
+	'}',
 	'void main(){',
 	'  vec3 c = coords(vUv); vec2 fh = fadeHem(vUv, c.x, c.y, uTime);',
-	'  gl_FragColor = shadeN(normalize(vN), vD, fh.x, fh.y);',
+	'  float u = vM.x, v = vM.y, e = 0.01;',
+	'  float h0 = Hp(u,v);',
+	'  vec2 gp = vec2((Hp(u+e,v)-Hp(u-e,v))/(2.*e), (Hp(u,v+e)-Hp(u,v-e))/(2.*e));',
+	'  vec2 g2 = gp*0.8 + micro(u, v);',
+	'  vec3 N = normalize(vN); N = normalize(vec3(N.xy*0.65, N.z));',
+	'  N = normalize(vec3(N.xy - (CRS*g2.x + DIR*g2.y)*0.055, N.z));',
+	'  gOcc = clamp(0.55*smoothstep(0.55, 1.0, vD) + max(0., -h0)*0.4, 0., 1.);',
+	'  float ed = smoothstep(0.0, 0.22, 1.09 - abs(u) + (vnoise(vec2(v*5.0, u*3.0)) - 0.5)*0.18) * smoothstep(0.0, 0.28, 1.70 - v + (vnoise(vec2(u*6.0, 3.0)) - 0.5)*0.2);',
+	'  gl_FragColor = shadeN(N, vD, fh.x*ed, fh.y*ed);',
 	'}'].join('\n');
 
 	function sh(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { console.error(gl.getShaderInfoLog(s)); return null; } return s; }
@@ -254,7 +333,8 @@ function slBoot() {
 		}
 		s.cons.forEach(function (c) { if (c[3] === undefined) c[3] = 1; });
 		s.tris = new Uint16Array(s.tris);
-		s.buf = { uv: new Float32Array(n*2), nor: new Float32Array(n*3), den: new Float32Array(n) };
+		s.buf = { uv: new Float32Array(n*2), mat: new Float32Array(n*2), nor: new Float32Array(n*3), den: new Float32Array(n) };
+		for (var jj = 0; jj < NY; jj++) for (var ii = 0; ii < NX; ii++) { var kk = jj*NX + ii; s.buf.mat[kk*2] = (ii/(NX-1) - 0.5)*WID*0.78; s.buf.mat[kk*2+1] = jj*sy*0.78; }
 		return s;
 	}
 	function windAt(P, x, y, z, t) {
@@ -285,7 +365,7 @@ function slBoot() {
 				var fx = kN*dn*nx + kT*(rvx - dn*nx), fy = kN*dn*ny + kT*(rvy - dn*ny), fz = kN*dn*nz + kT*(rvz - dn*nz);
 				frc[a] += fx/3; frc[a+1] += fy/3; frc[a+2] += fz/3; frc[b] += fx/3; frc[b+1] += fy/3; frc[b+2] += fz/3; frc[c] += fx/3; frc[c+1] += fy/3; frc[c+2] += fz/3;
 			}
-			var mass = 0.012;
+			var mass = 0.012, M = s.mouse, UVb = s.buf.uv, asp = live.width/live.height;
 			for (var k2 = 0; k2 < n; k2++) {
 				if (inv[k2] === 0) continue;
 				var i3 = k2*3;
@@ -294,6 +374,7 @@ function slBoot() {
 				var vzz = (pos[i3+2]-prev[i3+2])*0.998 + (frc[i3+2]/mass)*h*h;
 				prev[i3] = pos[i3]; prev[i3+1] = pos[i3+1]; prev[i3+2] = pos[i3+2];
 				var cap = 0.03; vxx = Math.max(-cap, Math.min(cap, vxx)); vyy = Math.max(-cap, Math.min(cap, vyy)); vzz = Math.max(-cap, Math.min(cap, vzz));
+				if (M && M.x > -1) { var qx = (UVb[k2*2] - M.x)*asp, qy = UVb[k2*2+1] - M.y, d2 = qx*qx + qy*qy, pw = Math.exp(-d2/0.08)*0.0007; vzz += pw; }
 				pos[i3] += vxx; pos[i3+1] += vyy; pos[i3+2] += vzz;
 			}
 			for (var it = 0; it < 8; it++) for (var q = 0; q < s.cons.length; q++) {
@@ -337,13 +418,14 @@ function slBoot() {
 	function ensureCloth(key) {
 		if (!progs.cloth) progs.cloth = program(VERT_CL, FRAG_CL);
 		if (!progs.cloth) return false;
-		if (!clothGL) { clothGL = { uv: gl.createBuffer(), nor: gl.createBuffer(), den: gl.createBuffer(), idx: gl.createBuffer(), n: 0 }; }
+		if (!clothGL) { clothGL = { uv: gl.createBuffer(), mat: gl.createBuffer(), nor: gl.createBuffer(), den: gl.createBuffer(), idx: gl.createBuffer(), n: 0 }; }
 		sim = makeSim(key);
 		gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, clothGL.idx); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, sim.tris, gl.STATIC_DRAW); clothGL.n = sim.tris.length;
 		for (var w = 0; w < 240; w++) stepSim(sim, 1/60);          // let it settle into its first drape
 		return true;
 	}
 	function drawCloth(dt, keep) {
+		sim.mouse = null;
 		var pr = progs.cloth; if (!keep) size();
 		sim.acc += Math.min(dt, 1/30);
 		var steps = 0; while (sim.acc >= 1/60 && steps < 2) { stepSim(sim, 1/60); sim.acc -= 1/60; steps++; }
@@ -351,10 +433,10 @@ function slBoot() {
 		if (!keep) { gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT); }
 		gl.useProgram(pr); setUniforms(pr, sim.t);
 		function bind(buf, data, name, size) { gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, data, gl.DYNAMIC_DRAW); var l = gl.getAttribLocation(pr, name); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, size, gl.FLOAT, false, 0, 0); }
-		bind(clothGL.uv, sim.buf.uv, 'aUv', 2); bind(clothGL.nor, sim.buf.nor, 'aN', 3); bind(clothGL.den, sim.buf.den, 'aD', 1);
+		bind(clothGL.uv, sim.buf.uv, 'aUv', 2); bind(clothGL.mat, sim.buf.mat, 'aM', 2); bind(clothGL.nor, sim.buf.nor, 'aN', 3); bind(clothGL.den, sim.buf.den, 'aD', 1);
 		gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, clothGL.idx);
 		gl.drawElements(gl.TRIANGLES, clothGL.n, gl.UNSIGNED_SHORT, 0);
-		['aUv','aN','aD'].forEach(function (nme) { gl.disableVertexAttribArray(gl.getAttribLocation(pr, nme)); });
+		['aUv','aM','aN','aD'].forEach(function (nme) { gl.disableVertexAttribArray(gl.getAttribLocation(pr, nme)); });
 	}
 
 	function drawFs(key, t) {
