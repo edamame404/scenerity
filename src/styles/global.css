@@ -282,12 +282,15 @@ main { position: relative; z-index: 2; }
 @media print { .curtain { display: none; } }
 
 /* curtain lab (sample page only) */
+.cgl { position: fixed; right: 0; bottom: 0; width: 66vw; height: 80vh; z-index: 0; pointer-events: none; display: none; }
+[data-curtain='gl'] .cgl { display: block; }
+@media print { .cgl { display: none !important; } }
 .sl-box { position: fixed; right: 0; bottom: 0; width: 66vw; height: 80vh; z-index: 0; pointer-events: none; display: none; }
 .sl-box img { width: 100%; height: 100%; display: block; }
 [data-curtain='shader'] #sl-live { display: block; }
 [data-curtain='still'] #sl-still { display: block; }
 [data-curtain='layers'] #sl-layers { display: block; }
-[data-curtain='shader'] .curtain, [data-curtain='still'] .curtain, [data-curtain='layers'] .curtain { display: none; }
+[data-curtain='shader'] .curtain, [data-curtain='gl'] .curtain, [data-curtain='still'] .curtain, [data-curtain='layers'] .curtain { display: none; }
 .sl-layer { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 100% 12%; }
 .sl-l1 { opacity: 0.6; animation: sl-a 15s ease-in-out infinite alternate; }
 .sl-l2 { opacity: 0.5; animation: sl-b 21s ease-in-out -6s infinite alternate; }
