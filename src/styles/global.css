@@ -181,7 +181,7 @@ dialog.lightbox:fullscreen { background: var(--paper); }
 
 
 /* footer text stays readable over the word field: a soft paper halo behind it, stronger ink */
-.site-footer .wrap > * { background: var(--paper); box-shadow: 0 0 12px 10px var(--paper); border-radius: 2px; }
+.site-footer .wrap > * { background: var(--paper); box-shadow: 0 0 18px 8px var(--paper); border-radius: 2px; }
 .site-footer .label, .site-footer .subscribe p, .site-footer .subscribe input { color: var(--ink); }
 .site-footer .subscribe p { color: var(--body-ink); }
 .site-footer a { color: var(--ink); }
@@ -213,7 +213,7 @@ main { position: relative; z-index: 2; }
 .tile, button.tile { background: var(--paper); }
 
 /* footer separator: content width like the other rules, with a clear strip so words don't cut through it */
-.site-footer .wrap::before { content: ''; flex: 0 0 100%; height: 0; border-top: 1px solid var(--rule); box-shadow: 0 0 10px 9px var(--paper); margin-bottom: 8px; }
+.site-footer .wrap::before { content: ''; flex: 0 0 100%; height: 0; border-top: 1px solid var(--rule); box-shadow: 0 0 16px 7px var(--paper); margin-bottom: 8px; }
 
 /* soft shadows drifting over the page: leaves, poplar, pine, a window, blinds, a cloud and dappled light.
    Each layer is blurred once and only its transform and opacity animate, so it stays light. */
@@ -282,7 +282,7 @@ main { position: relative; z-index: 2; }
 @media print { .curtain { display: none; } }
 
 /* curtain lab (sample page only) */
-.cgl { position: fixed; right: 0; bottom: 0; width: 66vw; height: 80vh; z-index: 0; pointer-events: none; display: none; }
+.cgl { position: fixed; right: 0; bottom: 0; width: 66vw; height: 80vh; z-index: 2; pointer-events: none; display: none; }
 [data-curtain='gl'] .cgl { display: block; }
 @media print { .cgl { display: none !important; } }
 .sl-box { position: fixed; right: 0; bottom: 0; width: 66vw; height: 80vh; z-index: 0; pointer-events: none; display: none; }
