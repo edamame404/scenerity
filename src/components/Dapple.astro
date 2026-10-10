@@ -136,13 +136,14 @@ function meadow() {
 	const pickKind = () => { let t = r(), acc = 0; for (const [k, w] of kinds) { acc += w; if (t <= acc) return k; } return 'none'; };
 	const out: string[] = [];
 	// clumps: plants gather in a few patches, with scattered singles between
-	const centres = Array.from({ length: 9 }, () => 40 + r() * 920);
+	const centres = Array.from({ length: 9 }, () => ({ x: 40 + r() * 920, pat: Math.floor(r() * 4), dur: 11 + r() * 12, phase: r() }));
 	const N = 70;
 	const plants = Array.from({ length: N }, () => {
 		const clump = r() < 0.72;
-		const x = clump ? centres[Math.floor(r() * centres.length)] + (r() - 0.5) * 150 : 20 + r() * 960;
+		const c = clump ? centres[Math.floor(r() * centres.length)] : null;
+		const x = c ? c.x + (r() - 0.5) * 150 : 20 + r() * 960;
 		const depth = r();   // 0 far .. 1 near
-		return { x: Math.max(8, Math.min(992, x)), depth };
+		return { x: Math.max(8, Math.min(992, x)), depth, c };
 	}).sort((a, b) => a.depth - b.depth);
 	for (const pl of plants) {
 		const sc = 0.55 + pl.depth * 0.7;
@@ -166,9 +167,12 @@ function meadow() {
 			const d = leaf(P[i][0], P[i][1], la, (34 + r() * 60) * sc);
 			if (i < 2) leaves0 += d; else leaves1 += d;
 		}
-		const amp = 1.2 + r() * 2.0, dur = 3.8 + r() * 3.4, del = -((x0 / 1000) * 7 + r() * 1.5);
+		// wind is gusty, not a steady wave: plants in a clump share one irregular gust pattern (a gust hits a patch
+		// at once, with a small lag between plants), loners follow their own
+		const amp = 1.2 + r() * 2.0, pat = pl.c ? pl.c.pat : Math.floor(r() * 4), dur = pl.c ? pl.c.dur : 10 + r() * 12;
+		const del = -((pl.c ? pl.c.phase : r()) * dur + r() * 0.6);
 		const g = (cls: string, i: number, m: number, lag: number, inner: string) =>
-			`<g class="fs" style="transform-origin:${f(P[i][0])}px ${f(P[i][1])}px;--amp:${f(amp)}deg;--m:${m};--dur:${f(dur)}s;--del:${f(del)}s;--lag:${lag}s">${inner}</g>`;
+			`<g class="fs" style="transform-origin:${f(P[i][0])}px ${f(P[i][1])}px;--amp:${f(amp)}deg;--m:${m};--dur:${f(dur)}s;--del:${f(del)}s;--lag:${lag}s;--an:fs-g${pat}">${inner}</g>`;
 		const tip = P[4], tipA = (ang(3) * 180) / Math.PI + 90;
 		const nod = kind === 'bud' ? 0 : (r() - 0.5) * 30;
 		const head = kind === 'none' ? '' : `<g transform="translate(${f(tip[0])} ${f(tip[1])}) rotate(${f(tipA + nod)})">${heads[kind](sc * (0.8 + r() * 0.4))}</g>`;
