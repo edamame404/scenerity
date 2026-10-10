@@ -14,11 +14,42 @@ const { Content } = await render(entry);
 const d = entry.data;
 ---
 <Base title={d.title} description={d.summary} shadows={shadows}>
-	<article class="prose">
-		<div class="label meta"><a href="/thoughts/">Thoughts</a> / {fmt(d.date)}</div>
-		<h1>{d.title}</h1>
-		{d.book && <p class="label" style="margin:-12px 0 24px">On {d.book}</p>}
-		<div class="body"><Content /></div>
-		<a class="label back" href="/thoughts/">Back to Thoughts</a>
-	</article>
+	<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+		<filter id="ink" x="-2%" y="-2%" width="104%" height="104%">
+			<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n" />
+			<feDisplacementMap in="SourceGraphic" in2="n" scale="0.9" xChannelSelector="R" yChannelSelector="G" result="d" />
+			<feGaussianBlur in="d" stdDeviation="0.22" />
+		</filter>
+	</svg>
+	<div class="sheet-wrap">
+		<article class="sheet">
+			<div class="typed">
+				<div class="label meta"><a href="/thoughts/">Thoughts</a> / {fmt(d.date)}</div>
+				<h1>{d.title}</h1>
+				{d.book && <p class="label on-book">On {d.book}</p>}
+				<div class="body"><Content /></div>
+			</div>
+		</article>
+	</div>
+	<p class="sheet-back"><a class="label back" href="/thoughts/">Back to Thoughts</a></p>
+	<script is:inline>
+	(function () {
+		var root = document.querySelector('.typed'); if (!root) return;
+		var seed = 90210; function rnd() { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
+		var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nodes = [];
+		while (w.nextNode()) nodes.push(w.currentNode);
+		nodes.forEach(function (n) {
+			var t = n.nodeValue; if (!t.trim()) return;
+			var f = document.createDocumentFragment();
+			t.split(/(\s+)/).forEach(function (part) {
+				if (!part) return;
+				if (/^\s+$/.test(part)) { f.appendChild(document.createTextNode(part)); return; }
+				var word = document.createElement('span'); word.className = 'w';
+				for (var i = 0; i < part.length; i++) { var sp = document.createElement('span'); sp.className = 'k' + Math.floor(rnd() * 8); sp.textContent = part[i]; word.appendChild(sp); }
+				f.appendChild(word);
+			});
+			n.parentNode.replaceChild(f, n);
+		});
+	})();
+	</script>
 </Base>
