@@ -28,7 +28,7 @@ const slots = [[76, 74], [26, 80], [62, 88], [42, 91], [86, 86], [18, 92]];
 const count = 1 + (hash % 3);
 const order = slots.map((sl, i) => ({ sl, k: R() })).sort((a, b) => a.k - b.k).slice(0, count);
 const kinds = ['ring', 'broken', 'splash'];
-const stains = order.map(({ sl }, i) => {
+const stainsAll = order.map(({ sl }, i) => {
 	const kind = kinds[Math.floor(R() * 3)];
 	const size = 0.2 + R() * 0.12;
 	const drops = Array.from({ length: 5 + Math.floor(R() * 7) }, () => {
@@ -40,6 +40,9 @@ const stains = order.map(({ sl }, i) => {
 	const blob = 'M' + pts.map((q) => `${f1(q[0])} ${f1(q[1])}`).join('L') + 'Z';
 	return { kind, size, x: sl[0] + (R() - 0.5) * 6, y: sl[1] + (R() - 0.5) * 5, rot: Math.floor(R() * 360), drops, blob, id: i, dash: 380 + Math.floor(R() * 90), gap: 40 + Math.floor(R() * 70), op: 0.5 + R() * 0.2 };
 });
+// when there are several, the right-most one is just a small splash of a stain
+const tiny = stainsAll.length > 1 ? stainsAll.reduce((m, st, k, arr) => (st.x > arr[m].x ? k : m), 0) : -1;
+const stains = stainsAll.map((st, k) => (k === tiny ? { ...st, size: 0.075 } : st));
 ---
 <Base title={d.title} description={d.summary} shadows={shadows}>
 	<div class="sheet-tools" role="group" aria-label="Text size">
