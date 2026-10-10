@@ -1,58 +1,49 @@
 ---
-// Sample page only: three ways to draw a sheer curtain, to compare against the current CSS one.
-//  still  - one rendered frame (what a baked image with a soft hem would look like)
-//  layers - three rendered frames moved only with transform and opacity (cheap, no live filter)
-//  shader - live WebGL fragment shader: travelling fold field, analytic normals, alpha that compounds in folds
+// Sample page only. Many ways to draw a sheer curtain, to compare with the current CSS one.
+//  S1-S7: fragment shaders (fold field, domain-warped silk, two panels, gust billow, window light, woven gauze, cursor wind)
+//  P1-P3: a real position-based cloth simulation rendered as a lit, translucent mesh
+import variants from '../data/curtain-variants.json';
 ---
 <canvas id="sl-live" class="sl-box" aria-hidden="true"></canvas>
-<div id="sl-layers" class="sl-box sl-layers" aria-hidden="true"></div>
-<div id="sl-still" class="sl-box sl-still" aria-hidden="true"></div>
 
-<script is:inline>
+<script is:inline define:vars={{ variants }}>
 function slBoot() {
-	var VERT = 'attribute vec2 p; varying vec2 vUv; void main(){ vUv = p*0.5+0.5; gl_Position = vec4(p,0.,1.); }';
-	var FRAG = [
+	var live = document.getElementById('sl-live');
+	var readout = document.getElementById('sl-readout');
+	var gl = live.getContext('webgl', { antialias: false, alpha: true, premultipliedAlpha: true, powerPreference: 'low-power' });
+	var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+	var strength = 1.0, mode = 'css', raf = 0, last = 0, visible = true, hiddenTab = false, startT = performance.now();
+	var mouse = { x: -5, y: -5, tx: -5, ty: -5 };
+	var costs = [];
+
+	// ---------- shared GLSL ----------
+	var PRE = [
 	'precision highp float;',
 	'varying vec2 vUv;',
-	'uniform vec2 uRes; uniform float uTime; uniform float uDark; uniform float uStrength;',
+	'uniform vec2 uRes; uniform vec2 uMouse; uniform float uTime; uniform float uDark; uniform float uStrength;',
 	'float hash(vec2 p){ p = fract(p*vec2(123.34, 456.21)); p += dot(p, p+45.32); return fract(p.x*p.y); }',
 	'float vnoise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);',
 	'  return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y); }',
-	'float H(float u, float v, float t){',
-	'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',        // gathered at the rod, free at the hem
-	'  float n1 = vnoise(vec2(u*1.1, v*0.7 - t*0.10));',
-	'  float n2 = vnoise(vec2(u*2.3 + 7.0, v*1.3 - t*0.16));',
-	'  float a = sin(u*8.6 + 0.9*sin(v*2.0 - t*0.50) + n1*3.2 - t*0.34);',
-	'  float b = sin(u*16.5 - v*1.1 + t*0.27 + n2*2.4);',
-	'  float c = sin(u*4.1 + v*0.45 - t*0.21);',
-	'  return amp*(0.5*a + 0.2*b + 0.38*c);',
-	'}',
-	'void main(){',
-	'  float asp = uRes.x/uRes.y;',
-	'  vec2 q = vec2(vUv.x*asp, vUv.y);',
-	'  float ang = 0.64;',
-	'  vec2 d = vec2(-sin(ang), -cos(ang));',                      // along the drop: down and to the left
-	'  vec2 cx = vec2(cos(ang), -sin(ang));',                      // across the cloth
-	'  vec2 r = q - vec2(asp, 1.0);',
-	'  float v = dot(r, d);',
-	'  float u = dot(r, cx);',
-	'  float t = uTime;',
-	'  float e = 0.006;',
-	'  float h0 = H(u, v, t);',
-	'  float slope = (H(u+e, v, t) - H(u-e, v, t))/(2.*e);',
-	'  vec2 nxy = cx * (-slope*0.055);',
-	'  vec3 N = normalize(vec3(nxy, 1.0));',
-	'  vec3 L = normalize(vec3(-0.55, 0.62, 0.62));',
-	'  float diff = clamp((dot(N,L)+0.5)/1.5, 0., 1.);',          // wrapped diffuse, light bleeds through the cloth
-	'  float back = max(0., -dot(N,L));',
-	'  float fres = pow(1.0 - N.z, 2.0);',
-	'  float dens = 0.30 + 0.70*smoothstep(0.0, 1.0, abs(slope)*0.5);',   // steep folds are layers seen edge-on: denser
-	// soft diagonal band, strongest in the lower right, with a ragged, faintly bright hem
+	'float fbm(vec2 p){ float a=0.5, s=0.; for(int i=0;i<3;i++){ s+=a*vnoise(p); p=p*2.03+vec2(7.1,3.7); a*=0.5; } return s; }',
+	'const float ANG = 0.64;',
+	'vec2 DIR = vec2(-sin(ANG), -cos(ANG));',
+	'vec2 CRS = vec2(cos(ANG), -sin(ANG));',
+	'vec3 coords(vec2 uv){ float asp=uRes.x/uRes.y; vec2 r = vec2(uv.x*asp, uv.y) - vec2(asp, 1.0); return vec3(dot(r,CRS), dot(r,DIR), 0.); }',
+	'vec2 fadeHem(vec2 uv, float u, float v, float t){',
 	'  vec2 bd = normalize(vec2(-1., 1.));',
-	'  float g = dot(vUv - vec2(1.,0.), bd)/1.41;',
+	'  float g = dot(uv - vec2(1.,0.), bd)/1.41;',
 	'  g += (vnoise(vec2(u*3.0, v*1.1 - t*0.09)) - 0.5)*0.16;',
-	'  float fade = (1.0 - smoothstep(0.34, 0.80, g)) * smoothstep(1.0, 0.70, vUv.y) * smoothstep(0.0, 0.22, vUv.x);',
+	'  float fade = (1.0 - smoothstep(0.34, 0.80, g)) * smoothstep(1.0, 0.70, uv.y) * smoothstep(0.0, 0.22, uv.x);',
 	'  float hem = exp(-pow((g-0.60)/0.014, 2.0))*0.22;',
+	'  return vec2(fade, hem);',
+	'}',
+	'vec3 nFromSlope(float s){ return normalize(vec3(CRS*(-s*0.055), 1.0)); }',
+	'float densOf(float s){ return 0.30 + 0.70*smoothstep(0.0, 1.0, abs(s)*0.5); }',
+	'vec4 shadeN(vec3 N, float dens, float fade, float hem){',
+	'  vec3 L = normalize(vec3(-0.55, 0.62, 0.62));',
+	'  float diff = clamp((dot(N,L)+0.5)/1.5, 0., 1.);',
+	'  float back = max(0., -dot(N,L));',
+	'  float fres = pow(1.0 - abs(N.z), 2.0);',
 	'  float grain = (hash(floor(gl_FragCoord.xy)) - 0.5)*0.05;',
 	'  vec3 col; float a;',
 	'  if (uDark < 0.5) {',
@@ -66,32 +57,133 @@ function slBoot() {
 	'    a = fade*(0.03 + 0.30*dens)*(0.30 + 1.0*diff*diff) + back*0.10*fade + fres*0.07*fade + hem*fade;',
 	'  }',
 	'  a = clamp((a + grain*fade)*uStrength, 0., 0.85);',
-	'  gl_FragColor = vec4(col*a, a);',
+	'  return vec4(col*a, a);',
+	'}',
+	'float H1(float u, float v, float t){',
+	'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',
+	'  float n1 = vnoise(vec2(u*1.1, v*0.7 - t*0.10));',
+	'  float n2 = vnoise(vec2(u*2.3 + 7.0, v*1.3 - t*0.16));',
+	'  float a = sin(u*8.6 + 0.9*sin(v*2.0 - t*0.50) + n1*3.2 - t*0.34);',
+	'  float b = sin(u*16.5 - v*1.1 + t*0.27 + n2*2.4);',
+	'  float c = sin(u*4.1 + v*0.45 - t*0.21);',
+	'  return amp*(0.5*a + 0.2*b + 0.38*c);',
+	'}'
+	].join('\n');
+
+	var GENERIC = [
+	'void main(){',
+	'  vec3 c = coords(vUv); float u=c.x, v=c.y, t=uTime;',
+	'  vec2 fh = fadeHem(vUv,u,v,t); float e=0.006;',
+	'  float s = (Hx(u+e,v,t)-Hx(u-e,v,t))/(2.*e);',
+	'  gl_FragColor = shadeN(nFromSlope(s), densOf(s), fh.x, fh.y);',
 	'}'].join('\n');
 
-	var live = document.getElementById('sl-live');
-	var layersEl = document.getElementById('sl-layers');
-	var stillEl = document.getElementById('sl-still');
-	var gl = live.getContext('webgl', { antialias: false, alpha: true, premultipliedAlpha: true, powerPreference: 'low-power', preserveDrawingBuffer: true });
-	var mode = 'css', startT = performance.now(), last = 0, raf = 0, visible = true, hiddenTab = false;
-	var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-	var frames = [], ready = false;
+	var TWO = [
+	'float Hy(float u,float v,float t){ float amp=0.2+0.8*smoothstep(0.0,0.9,v); return amp*(0.55*sin(u*5.6 + 1.7*vnoise(vec2(u*0.9,v*0.6 - t*0.09))*3.0 + t*0.24 + 2.0) + 0.3*sin(u*11.5 - v*0.6 - t*0.2)); }',
+	'void main(){',
+	'  vec3 c = coords(vUv); float u=c.x, v=c.y, t=uTime;',
+	'  vec2 fh = fadeHem(vUv,u,v,t); float e=0.006;',
+	'  float sa = (H1(u+e,v,t)-H1(u-e,v,t))/(2.*e);',
+	'  float ub = u + 0.09 + 0.02*sin(t*0.3); float sb = (Hy(ub+e,v,t)-Hy(ub-e,v,t))/(2.*e);',
+	'  vec4 A = shadeN(nFromSlope(sa), densOf(sa), fh.x, fh.y);',
+	'  vec4 B = shadeN(nFromSlope(sb), densOf(sb), fh.x*0.9, 0.0);',
+	'  gl_FragColor = B + A*(1.0 - B.a);',
+	'}'].join('\n');
 
-	function compile(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { console.error(gl.getShaderInfoLog(s)); return null; } return s; }
-	var prog, loc = {};
-	function init() {
-		if (!gl) return false;
-		var vs = compile(gl.VERTEX_SHADER, VERT), fs = compile(gl.FRAGMENT_SHADER, FRAG);
-		if (!vs || !fs) return false;
-		prog = gl.createProgram(); gl.attachShader(prog, vs); gl.attachShader(prog, fs); gl.linkProgram(prog);
-		if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return false;
-		gl.useProgram(prog);
-		var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
-		gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
-		var p = gl.getAttribLocation(prog, 'p'); gl.enableVertexAttribArray(p); gl.vertexAttribPointer(p, 2, gl.FLOAT, false, 0, 0);
-		['uRes','uTime','uDark','uStrength'].forEach(function (n) { loc[n] = gl.getUniformLocation(prog, n); });
-		gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
-		return true;
+	var WINDOW = [
+	'void main(){',
+	'  vec3 c = coords(vUv); float u=c.x, v=c.y, t=uTime;',
+	'  vec2 fh = fadeHem(vUv,u,v,t); float e=0.006;',
+	'  float s = (Hx(u+e,v,t)-Hx(u-e,v,t))/(2.*e);',
+	'  vec4 cloth = shadeN(nFromSlope(s), densOf(s), fh.x, fh.y);',
+	// a window behind the cloth: pane with a cross of mullions, glowing, with soft bloom
+	'  vec2 wc = vec2(0.50, 0.40); vec2 hs = vec2(0.17, 0.27);',
+	'  vec2 dd = abs(vUv - wc) - hs;',
+	'  float outside = max(dd.x, dd.y);',
+	'  float pane = 1.0 - smoothstep(-0.05, 0.05, outside);',
+	'  float bloom = exp(-max(outside, 0.0)*4.5)*0.7;',
+	'  float mull = max(smoothstep(0.016, 0.004, abs(vUv.x - wc.x)), smoothstep(0.016, 0.004, abs(vUv.y - wc.y - 0.02)))*0.55;',
+	'  float glow = (pane*(1.0 - 0.7*mull) + bloom*0.6) * (0.7 + 0.3*vnoise(vUv*5.0 + uTime*0.05));',
+	'  vec3 lc = uDark < 0.5 ? vec3(1.0, 0.90, 0.68) : vec3(1.0, 0.72, 0.60);',
+	'  float wa = glow * (uDark < 0.5 ? 0.55 : 0.50) * smoothstep(0.0, 0.18, vUv.x) * smoothstep(1.0, 0.8, vUv.y) * uStrength;',
+	'  float light = wa * (1.0 - 0.55*cloth.a/max(uStrength,0.3));',
+	'  gl_FragColor = cloth + vec4(lc*light, light)*(1.0 - cloth.a);',
+	'}'].join('\n');
+
+	var WEAVE = [
+	'void main(){',
+	'  vec3 c = coords(vUv); float u=c.x, v=c.y, t=uTime;',
+	'  vec2 fh = fadeHem(vUv,u,v,t); float e=0.006;',
+	'  float h = Hx(u,v,t);',
+	'  float s = (Hx(u+e,v,t)-Hx(u-e,v,t))/(2.*e);',
+	'  float u2 = u + 0.02*h, v2 = v + 0.012*h;',
+	'  float wa = 0.5 + 0.5*sin(u2*88.0), wb = 0.5 + 0.5*sin(v2*76.0 + 1.3);',
+	'  float th = wa*0.88 + wb*0.12;',
+	'  float dens = densOf(s)*(0.86 + 0.30*th);',
+	'  vec4 cl = shadeN(nFromSlope(s), dens, fh.x, fh.y);',
+	'  float sheen = pow(abs(sin(u2*88.0)), 12.0)*0.07*fh.x*uStrength;',
+	'  vec3 sc = uDark < 0.5 ? vec3(1.0,0.97,0.90) : vec3(1.0);',
+	'  gl_FragColor = cl + vec4(sc*sheen, sheen)*(1.0 - cl.a);',
+	'}'].join('\n');
+
+	function fn(lines) { return lines.join('\n'); }
+	var HX1 = 'float Hx(float u,float v,float t){ return H1(u,v,t); }';
+	var HX2 = fn([
+		'float Hx(float u,float v,float t){',
+		'  float amp = 0.15 + 0.85*smoothstep(0.0, 0.95, v);',
+		'  vec2 p = vec2(u, v*0.55);',
+		'  vec2 w = vec2(fbm(p*1.15 + vec2(0.0, t*0.05)), fbm(p*1.15 + vec2(5.2, 1.3 - t*0.04)));',
+		'  float a = sin(u*7.2 + w.x*6.0 + 2.2*w.y - t*0.22);',
+		'  float b = sin(u*13.0 + w.y*8.0 - t*0.28 + v*0.8)*0.33;',
+		'  float c = sin(u*3.3 + w.x*3.0 + t*0.15)*0.45;',
+		'  return amp*(0.55*a + b + c)*0.8;',
+		'}']);
+	var HX4 = fn([
+		'float Hx(float u,float v,float t){',
+		'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',
+		'  float g = 0.5 + 0.5*sin(t*0.42 - v*1.9);',
+		'  float bulge = pow(g, 3.0);',
+		'  float k = 8.0*(1.0 - 0.42*bulge);',
+		'  float uu = u + bulge*0.10;',
+		'  float a = sin(uu*k + bulge*2.6*sin(uu*3.0 - t*0.3) + vnoise(vec2(uu*1.2, v*0.7 - t*0.12))*2.8 - t*0.3);',
+		'  float b = 0.35*sin(uu*2.2 - t*0.3 + v*0.4);',
+		'  return amp*(0.55*a + b)*(0.55 + 1.0*bulge);',
+		'}']);
+	var HX7 = fn([
+		'float Hx(float u,float v,float t){',
+		'  vec3 m = coords(uMouse); float du=u-m.x, dv=v-m.y;',
+		'  float push = exp(-(du*du + dv*dv)/0.06) * step(-1.0, uMouse.x);',
+		'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',
+		'  return H1(u,v,t) + (amp+0.3)*push*(0.9*sin(du*12.0 - t*2.0) + 0.5*cos(dv*9.0));',
+		'}']);
+	var FIELDS = {
+		s1: [HX1, GENERIC], s2: [HX2, GENERIC], s3: [HX1, TWO], s4: [HX4, GENERIC],
+		s5: [HX1, WINDOW], s6: [HX1, WEAVE], s7: [HX7, GENERIC]
+	};
+
+	var VERT_FS = 'attribute vec2 p; varying vec2 vUv; void main(){ vUv = p*0.5+0.5; gl_Position = vec4(p,0.,1.); }';
+	var VERT_CL = 'attribute vec2 aUv; attribute vec3 aN; attribute float aD; varying vec2 vUv; varying vec3 vN; varying float vD; void main(){ vUv = aUv; vN = aN; vD = aD; gl_Position = vec4(aUv*2.0-1.0, 0., 1.); }';
+	var FRAG_CL = PRE.replace('varying vec2 vUv;', 'varying vec2 vUv; varying vec3 vN; varying float vD;') + '\n' + [
+	'void main(){',
+	'  vec3 c = coords(vUv); vec2 fh = fadeHem(vUv, c.x, c.y, uTime);',
+	'  gl_FragColor = shadeN(normalize(vN), vD, fh.x, fh.y);',
+	'}'].join('\n');
+
+	function sh(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { console.error(gl.getShaderInfoLog(s)); return null; } return s; }
+	function program(vsrc, fsrc) {
+		var vs = sh(gl.VERTEX_SHADER, vsrc), fs = sh(gl.FRAGMENT_SHADER, fsrc); if (!vs || !fs) return null;
+		var pr = gl.createProgram(); gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr);
+		if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { console.error(gl.getProgramInfoLog(pr)); return null; }
+		pr.u = {}; ['uRes','uMouse','uTime','uDark','uStrength'].forEach(function (n) { pr.u[n] = gl.getUniformLocation(pr, n); });
+		return pr;
+	}
+	var progs = {};
+	var quad = null;
+	function getFsProgram(key) {
+		if (progs[key]) return progs[key];
+		var f = FIELDS[key];
+		progs[key] = program(VERT_FS, PRE + '\n' + f[0] + '\n' + f[1]);
+		return progs[key];
 	}
 	function dark() { return document.documentElement.dataset.theme === 'dark' ? 1 : 0; }
 	function size() {
@@ -100,55 +192,204 @@ function slBoot() {
 		if (live.width !== w || live.height !== h) { live.width = w; live.height = h; }
 		gl.viewport(0, 0, live.width, live.height);
 	}
-	function draw(t) {
-		size();
+	function setUniforms(pr, t) {
+		gl.uniform2f(pr.u.uRes, live.width, live.height);
+		gl.uniform2f(pr.u.uMouse, mouse.x, mouse.y);
+		gl.uniform1f(pr.u.uTime, t); gl.uniform1f(pr.u.uDark, dark()); gl.uniform1f(pr.u.uStrength, strength);
+	}
+
+	// ---------- cloth simulation (position-based dynamics) ----------
+	var NX = 26, NY = 30, WID = 2.8, LEN = 2.2;
+	var sim = null;
+	var PRESETS = {
+		p1: { wind: 0.95, gust: 0.35, turb: 0.55, gather: 0.62, strips: 0, drag: 0.9 },
+		p2: { wind: 1.55, gust: 0.8, turb: 0.8, gather: 0.62, strips: 0, drag: 0.9 },
+		p3: { wind: 1.7, gust: 0.7, turb: 0.9, gather: 0.78, strips: 5, drag: 0.9 }
+	};
+	function makeSim(key) {
+		var P = PRESETS[key], n = NX*NY, s = { P: P, n: n, pos: new Float32Array(n*3), prev: new Float32Array(n*3), inv: new Float32Array(n), cons: [], tris: [], t: 0, acc: 0 };
+		var sx = WID/(NX-1), sy = LEN/(NY-1);
+		for (var j = 0; j < NY; j++) for (var i = 0; i < NX; i++) {
+			var k = j*NX + i, x = (i/(NX-1) - 0.5)*WID, y = -j*sy;
+			s.pos[k*3] = j === 0 ? x*P.gather : x; s.pos[k*3+1] = y; s.pos[k*3+2] = 0.02*Math.sin(i*1.7 + j*0.4);
+			s.prev[k*3] = s.pos[k*3]; s.prev[k*3+1] = s.pos[k*3+1]; s.prev[k*3+2] = s.pos[k*3+2];
+			s.inv[k] = j === 0 ? 0 : 1;
+		}
+		function add(a, b) { var dx = s.pos[a*3]-s.pos[b*3], dy = s.pos[a*3+1]-s.pos[b*3+1], dz = s.pos[a*3+2]-s.pos[b*3+2]; s.cons.push([a, b, Math.sqrt(dx*dx+dy*dy+dz*dz), 1]); }
+		// rest lengths come from the flat, ungathered layout
+		function restLen(a, b) { var ai = a % NX, aj = (a/NX)|0, bi = b % NX, bj = (b/NX)|0; var dx = (ai-bi)*sx, dy = (aj-bj)*sy; return Math.sqrt(dx*dx + dy*dy); }
+		for (var j2 = 0; j2 < NY; j2++) for (var i2 = 0; i2 < NX; i2++) {
+			var a = j2*NX + i2;
+			var brk = P.strips && (i2 % Math.ceil(NX/P.strips) === 0) && i2 > 0;
+			if (i2 < NX-1 && !brk) s.cons.push([a, a+1, restLen(a, a+1)]);
+			if (j2 < NY-1) s.cons.push([a, a+NX, restLen(a, a+NX)]);
+			if (i2 < NX-1 && j2 < NY-1 && !brk) { s.cons.push([a, a+NX+1, restLen(a, a+NX+1)]); s.cons.push([a+1, a+NX, restLen(a+1, a+NX)]); }
+			// light bending resistance: skip-one constraints, loose so the cloth stays soft
+			if (i2 < NX-2 && !brk) s.cons.push([a, a+2, restLen(a, a+2)*1.04, 0.35]);
+			if (j2 < NY-2) s.cons.push([a, a+2*NX, restLen(a, a+2*NX)*1.04, 0.35]);
+			if (i2 < NX-1 && j2 < NY-1) { var q = a, r = a+1, w = a+NX, z = a+NX+1; if (!brk) { s.tris.push(q, r, w); s.tris.push(r, z, w); } }
+		}
+		s.cons.forEach(function (c) { if (c[3] === undefined) c[3] = 1; });
+		s.tris = new Uint16Array(s.tris);
+		s.buf = { uv: new Float32Array(n*2), nor: new Float32Array(n*3), den: new Float32Array(n) };
+		return s;
+	}
+	function windAt(P, x, y, z, t) {
+		var gust = 0.5 + 0.5*Math.sin(t*0.45 - y*1.4);
+		var g = (1 - P.gust) + P.gust*gust*gust*1.6;
+		var n1 = Math.sin(x*2.1 + t*0.9 + y*1.3) * Math.cos(y*1.7 - t*0.7 + x*0.6);
+		var n2 = Math.sin(x*3.7 - t*1.1 + 2.0) * Math.cos(y*2.4 + t*0.8);
+		var b = P.wind * g;
+		return [b*0.22 + P.turb*0.5*n2, P.turb*0.15*n1, b*(0.85 + 0.35*n1*P.turb) + P.turb*0.3*n2];
+	}
+	function stepSim(s, dt) {
+		var P = s.P, sub = 5, h = dt/sub, pos = s.pos, prev = s.prev, inv = s.inv, tris = s.tris, n = s.n;
+		for (var st = 0; st < sub; st++) {
+			s.t += h;
+			var vel = new Float32Array(n*3), frc = new Float32Array(n*3);
+			for (var k = 0; k < n; k++) { vel[k*3] = (pos[k*3]-prev[k*3])/h; vel[k*3+1] = (pos[k*3+1]-prev[k*3+1])/h; vel[k*3+2] = (pos[k*3+2]-prev[k*3+2])/h; }
+			for (var f = 0; f < tris.length; f += 3) {
+				var a = tris[f]*3, b = tris[f+1]*3, c = tris[f+2]*3;
+				var ux = pos[b]-pos[a], uy = pos[b+1]-pos[a+1], uz = pos[b+2]-pos[a+2];
+				var vx = pos[c]-pos[a], vy = pos[c+1]-pos[a+1], vz = pos[c+2]-pos[a+2];
+				var nx = uy*vz-uz*vy, ny = uz*vx-ux*vz, nz = ux*vy-uy*vx;
+				var len = Math.sqrt(nx*nx+ny*ny+nz*nz) + 1e-9, area = 0.5*len; nx /= len; ny /= len; nz /= len;
+				var cx = (pos[a]+pos[b]+pos[c])/3, cy = (pos[a+1]+pos[b+1]+pos[c+1])/3, cz = (pos[a+2]+pos[b+2]+pos[c+2])/3;
+				var w = windAt(P, cx, cy, cz, s.t);
+				var rvx = w[0] - (vel[a]+vel[b]+vel[c])/3, rvy = w[1] - (vel[a+1]+vel[b+1]+vel[c+1])/3, rvz = w[2] - (vel[a+2]+vel[b+2]+vel[c+2])/3;
+				var dn = nx*rvx + ny*rvy + nz*rvz;
+				var kN = 0.55*area*P.drag, kT = 0.05*area*P.drag;
+				var fx = kN*dn*nx + kT*(rvx - dn*nx), fy = kN*dn*ny + kT*(rvy - dn*ny), fz = kN*dn*nz + kT*(rvz - dn*nz);
+				frc[a] += fx/3; frc[a+1] += fy/3; frc[a+2] += fz/3; frc[b] += fx/3; frc[b+1] += fy/3; frc[b+2] += fz/3; frc[c] += fx/3; frc[c+1] += fy/3; frc[c+2] += fz/3;
+			}
+			var mass = 0.012;
+			for (var k2 = 0; k2 < n; k2++) {
+				if (inv[k2] === 0) continue;
+				var i3 = k2*3;
+				var vxx = (pos[i3]-prev[i3])*0.998 + (frc[i3]/mass)*h*h;
+				var vyy = (pos[i3+1]-prev[i3+1])*0.998 + (frc[i3+1]/mass - 1.6)*h*h;
+				var vzz = (pos[i3+2]-prev[i3+2])*0.998 + (frc[i3+2]/mass)*h*h;
+				prev[i3] = pos[i3]; prev[i3+1] = pos[i3+1]; prev[i3+2] = pos[i3+2];
+				var cap = 0.03; vxx = Math.max(-cap, Math.min(cap, vxx)); vyy = Math.max(-cap, Math.min(cap, vyy)); vzz = Math.max(-cap, Math.min(cap, vzz));
+				pos[i3] += vxx; pos[i3+1] += vyy; pos[i3+2] += vzz;
+			}
+			for (var it = 0; it < 8; it++) for (var q = 0; q < s.cons.length; q++) {
+				var cn = s.cons[q], A = cn[0]*3, B = cn[1]*3;
+				var dx = pos[B]-pos[A], dy = pos[B+1]-pos[A+1], dz = pos[B+2]-pos[A+2];
+				var d = Math.sqrt(dx*dx+dy*dy+dz*dz) + 1e-9;
+				var wA = inv[cn[0]], wB = inv[cn[1]], wS = wA + wB; if (wS === 0) continue;
+				var diff = (d - cn[2]) / d / wS * cn[3];
+				if (cn[3] < 1 && d < cn[2]) continue;           // loose bending links only pull, never push
+				pos[A] += dx*diff*wA; pos[A+1] += dy*diff*wA; pos[A+2] += dz*diff*wA;
+				pos[B] -= dx*diff*wB; pos[B+1] -= dy*diff*wB; pos[B+2] -= dz*diff*wB;
+			}
+		}
+	}
+	var SCALE = 0.78;
+	function project(s) {
+		var asp = live.width/live.height, pos = s.pos, nor = s.buf.nor, den = s.buf.den, uv = s.buf.uv, n = s.n;
+		var dx = -Math.sin(0.64), dy = -Math.cos(0.64), cxx = Math.cos(0.64), cxy = -Math.sin(0.64);
+		nor.fill(0);
+		for (var f = 0; f < s.tris.length; f += 3) {
+			var a = s.tris[f]*3, b = s.tris[f+1]*3, c = s.tris[f+2]*3;
+			var ux = pos[b]-pos[a], uy = pos[b+1]-pos[a+1], uz = pos[b+2]-pos[a+2], vx = pos[c]-pos[a], vy = pos[c+1]-pos[a+1], vz = pos[c+2]-pos[a+2];
+			var nx = uy*vz-uz*vy, ny = uz*vx-ux*vz, nz = ux*vy-uy*vx;
+			var ia = s.tris[f]*3, ib = s.tris[f+1]*3, ic = s.tris[f+2]*3;
+			nor[ia] += nx; nor[ia+1] += ny; nor[ia+2] += nz; nor[ib] += nx; nor[ib+1] += ny; nor[ib+2] += nz; nor[ic] += nx; nor[ic+1] += ny; nor[ic+2] += nz;
+		}
+		for (var k = 0; k < n; k++) {
+			var x = pos[k*3], y = pos[k*3+1], z = pos[k*3+2];
+			var nx2 = nor[k*3], ny2 = nor[k*3+1], nz2 = nor[k*3+2], l = Math.sqrt(nx2*nx2+ny2*ny2+nz2*nz2) + 1e-9;
+			nx2 /= l; ny2 /= l; nz2 /= l; if (nz2 < 0) { nx2 = -nx2; ny2 = -ny2; nz2 = -nz2; }
+			// into screen space (rotated like the shader cloth): xy follows the cross and drop axes
+			var sx = nx2*cxx + (-ny2)*dx, sy = nx2*cxy + (-ny2)*dy;
+			nor[k*3] = sx*1.6; nor[k*3+1] = sy*1.6; nor[k*3+2] = nz2;
+			var steep = 1 - nz2; den[k] = 0.30 + 0.70*Math.min(1, steep*2.4);
+			var drop = -y;
+			var qx = asp + drop*dx*SCALE + x*cxx*SCALE + z*(-0.10), qy = 1 + drop*dy*SCALE + x*cxy*SCALE + z*0.04;
+			uv[k*2] = qx/asp; uv[k*2+1] = qy;
+		}
+	}
+	var clothGL = null;
+	function ensureCloth(key) {
+		if (!progs.cloth) progs.cloth = program(VERT_CL, FRAG_CL);
+		if (!progs.cloth) return false;
+		if (!clothGL) { clothGL = { uv: gl.createBuffer(), nor: gl.createBuffer(), den: gl.createBuffer(), idx: gl.createBuffer(), n: 0 }; }
+		sim = makeSim(key);
+		gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, clothGL.idx); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, sim.tris, gl.STATIC_DRAW); clothGL.n = sim.tris.length;
+		for (var w = 0; w < 240; w++) stepSim(sim, 1/60);          // let it settle into its first drape
+		return true;
+	}
+	function drawCloth(dt) {
+		var pr = progs.cloth; size();
+		sim.acc += Math.min(dt, 1/30);
+		var steps = 0; while (sim.acc >= 1/60 && steps < 2) { stepSim(sim, 1/60); sim.acc -= 1/60; steps++; }
+		project(sim);
 		gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT);
-		gl.uniform2f(loc.uRes, live.width, live.height);
-		gl.uniform1f(loc.uTime, t); gl.uniform1f(loc.uDark, dark()); gl.uniform1f(loc.uStrength, strength);
-		gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+		gl.useProgram(pr); setUniforms(pr, sim.t);
+		function bind(buf, data, name, size) { gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, data, gl.DYNAMIC_DRAW); var l = gl.getAttribLocation(pr, name); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, size, gl.FLOAT, false, 0, 0); }
+		bind(clothGL.uv, sim.buf.uv, 'aUv', 2); bind(clothGL.nor, sim.buf.nor, 'aN', 3); bind(clothGL.den, sim.buf.den, 'aD', 1);
+		gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, clothGL.idx);
+		gl.drawElements(gl.TRIANGLES, clothGL.n, gl.UNSIGNED_SHORT, 0);
+		['aUv','aN','aD'].forEach(function (nme) { gl.disableVertexAttribArray(gl.getAttribLocation(pr, nme)); });
 	}
-	var strength = 1.0;
-	function snapshot(t) { draw(t); return live.toDataURL('image/png'); }
-	function bake() {
-		frames = [snapshot(3.0), snapshot(9.5), snapshot(17.0)];
-		layersEl.innerHTML = frames.map(function (src, i) { return '<img class="sl-layer sl-l' + (i+1) + '" src="' + src + '" alt="">'; }).join('');
-		stillEl.innerHTML = '<img src="' + frames[0] + '" alt="">';
+
+	function drawFs(key, t) {
+		var pr = getFsProgram(key); if (!pr) return;
+		size(); gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT);
+		gl.useProgram(pr); setUniforms(pr, t);
+		if (!quad) { quad = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, quad); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW); }
+		gl.bindBuffer(gl.ARRAY_BUFFER, quad);
+		var l = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 2, gl.FLOAT, false, 0, 0);
+		gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); gl.disableVertexAttribArray(l);
 	}
-	// perf readout: average frame cost in ms over the last 60 frames
-	var costs = [], readout = document.getElementById('sl-readout');
+
+	function render(now, dt) {
+		mouse.x += (mouse.tx - mouse.x)*0.15; mouse.y += (mouse.ty - mouse.y)*0.15;
+		if (mode[0] === 'p') drawCloth(dt); else drawFs(mode, (now - startT)/1000);
+	}
 	function loop(now) {
 		raf = requestAnimationFrame(loop);
-		if (now - last < 33) return;            // about 30 fps
-		last = now;
+		if (now - last < 33) return;
+		var dt = (now - last)/1000; last = now;
 		var t0 = performance.now();
-		draw((now - startT) / 1000);
-		gl.finish && gl.finish();
+		render(now, dt);
 		costs.push(performance.now() - t0); if (costs.length > 60) costs.shift();
-		if (readout && costs.length === 60) { var avg = costs.reduce(function (a, b) { return a + b; }) / 60; readout.textContent = 'shader frame: ' + avg.toFixed(2) + ' ms, canvas ' + live.width + 'x' + live.height; }
+		if (readout && costs.length === 60) readout.textContent = 'frame cost: ' + (costs.reduce(function (a, b) { return a + b; })/60).toFixed(2) + ' ms (js + submit), canvas ' + live.width + 'x' + live.height;
 	}
 	function stop() { cancelAnimationFrame(raf); raf = 0; }
-	function run() { if (!raf && mode === 'shader' && visible && !hiddenTab && !reduce) raf = requestAnimationFrame(loop); }
+	function run() { if (!raf && mode !== 'css' && visible && !hiddenTab && !reduce) raf = requestAnimationFrame(loop); }
 
 	function setMode(m) {
-		mode = m; stop();
-		document.documentElement.dataset.curtain = m;
+		mode = m; stop(); costs = [];
+		document.documentElement.dataset.curtain = m === 'css' ? 'css' : 'shader';
 		document.querySelectorAll('.sl-bar button[data-m]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.m === m ? 'true' : 'false'); });
-		if (m === 'shader') { if (reduce) draw(6.0); else run(); }
-		if (readout && m !== 'shader') readout.textContent = '';
+		var d = variants.filter(function (v) { return v.key === m; })[0];
+		var note = document.getElementById('sl-note'); if (note && d) note.textContent = d.label + ': ' + d.desc;
+		if (readout) readout.textContent = '';
+		if (m === 'css') return;
+		if (m[0] === 'p') { if (!ensureCloth(m)) { if (readout) readout.textContent = 'could not start the simulation'; return; } }
+		else if (!getFsProgram(m)) { if (readout) readout.textContent = 'shader failed to compile (see console)'; return; }
+		if (reduce) { render(performance.now(), 1/60); } else { last = 0; run(); }
 	}
-	var ok = init();
-	if (ok) { bake(); ready = true; }
-	else { document.querySelectorAll('.sl-bar button[data-m="shader"], .sl-bar button[data-m="layers"], .sl-bar button[data-m="still"]').forEach(function (b) { b.disabled = true; }); if (readout) readout.textContent = 'WebGL not available here'; }
 
-	document.querySelector('.sl-bar').addEventListener('click', function (e) { var b = e.target.closest('button[data-m]'); if (b && !b.disabled) setMode(b.dataset.m); });
-	var sl = document.getElementById('sl-strength');
-	if (sl) sl.addEventListener('input', function () { strength = +sl.value; if (ready) { bake(); if (mode === 'shader') draw((performance.now() - startT)/1000); } });
-	new MutationObserver(function () { if (ready) { bake(); if (mode === 'shader' && reduce) draw(6.0); } }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-	document.addEventListener('visibilitychange', function () { hiddenTab = document.hidden; if (hiddenTab) stop(); else run(); });
+	// buttons
+	var bar = document.getElementById('sl-buttons');
+	var lastGroup = '';
+	variants.forEach(function (v) {
+		if (v.group !== lastGroup) { var sp = document.createElement('span'); sp.className = 'k grp'; sp.textContent = v.group; bar.appendChild(sp); lastGroup = v.group; }
+		var b = document.createElement('button'); b.type = 'button'; b.dataset.m = v.key; b.textContent = v.label; b.setAttribute('aria-pressed', 'false'); bar.appendChild(b);
+	});
+	if (!gl) { bar.querySelectorAll('button:not([data-m="css"])').forEach(function (b) { b.disabled = true; }); if (readout) readout.textContent = 'WebGL not available here'; }
+	bar.addEventListener('click', function (e) { var b = e.target.closest('button[data-m]'); if (b && !b.disabled) setMode(b.dataset.m); });
+	var slider = document.getElementById('sl-strength');
+	if (slider) slider.addEventListener('input', function () { strength = +slider.value; if (reduce && mode !== 'css') render(performance.now(), 1/60); });
+	window.addEventListener('pointermove', function (e) { var r = live.getBoundingClientRect(); var x = (e.clientX - r.left)/r.width, y = 1 - (e.clientY - r.top)/r.height; if (x < 0 || x > 1 || y < 0 || y > 1) { mouse.tx = -5; mouse.ty = -5; } else { mouse.tx = x; mouse.ty = y; } }, { passive: true });
+	new MutationObserver(function () { if (reduce && mode !== 'css') render(performance.now(), 1/60); }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+	document.addEventListener('visibilitychange', function () { hiddenTab = document.hidden; if (hiddenTab) stop(); else { last = 0; run(); } });
 	if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { visible = en[0].isIntersecting; if (!visible) stop(); else run(); }).observe(live);
 	live.addEventListener('webglcontextlost', function (e) { e.preventDefault(); stop(); });
-	window.addEventListener('resize', function () { if (ready && mode === 'shader') draw((performance.now() - startT)/1000); });
-	var q = new URLSearchParams(location.search).get('m'); setMode(q || 'css');
+	setMode(new URLSearchParams(location.search).get('m') || 'css');
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', slBoot); else slBoot();
 </script>
