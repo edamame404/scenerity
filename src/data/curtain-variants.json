@@ -1,13 +1,74 @@
 [
-	{ "key": "css", "group": "Current", "label": "Current CSS", "desc": "Folds as CSS elements with an SVG edge warp. The version on the home page now." },
-	{ "key": "s1", "group": "Shader", "label": "S1 Fold field", "desc": "Travelling sine folds, wrapped diffuse light, alpha that compounds in steep folds, ragged soft hem." },
-	{ "key": "s2", "group": "Shader", "label": "S2 Warped silk", "desc": "No regular stripes: folds come from domain-warped noise, so the drape looks organic and uneven." },
-	{ "key": "s3", "group": "Shader", "label": "S3 Two panels", "desc": "Two overlapping sheer layers at different scales and speeds. Where they cross, the cloth doubles and darkens." },
-	{ "key": "s4", "group": "Shader", "label": "S4 Gust billow", "desc": "A gust travels down the cloth: folds spread and swell, the cloth is pushed out, then settles." },
-	{ "key": "s5", "group": "Shader", "label": "S5 Window light", "desc": "A bright window with mullions glows behind the cloth. Folds modulate the light that comes through." },
-	{ "key": "s6", "group": "Shader", "label": "S6 Woven gauze", "desc": "A fine woven thread pattern that bends with the folds, with a faint sheen along the threads." },
-	{ "key": "s7", "group": "Shader", "label": "S7 Follows cursor", "desc": "Like S1, but the cloth bulges and ripples away from your pointer, as if you blew on it." },
-	{ "key": "p1", "group": "Physics", "label": "P1 Soft breeze", "desc": "A real cloth simulation: 26x30 particles, gathered at the rod, light wind with slow gusts." },
-	{ "key": "p2", "group": "Physics", "label": "P2 Strong gust", "desc": "The same simulation in stronger wind. The cloth lifts, billows and snaps back." },
-	{ "key": "p3", "group": "Physics", "label": "P3 Free panels", "desc": "Six separate panels hanging side by side, each moving on its own in the wind." }
+	{
+		"key": "css",
+		"group": "Current",
+		"label": "Current CSS",
+		"desc": "Folds as CSS elements with an SVG edge warp. The version on the home page now."
+	},
+	{
+		"key": "s1",
+		"group": "Shader",
+		"label": "S1 Fold field",
+		"desc": "Travelling sine folds, wrapped diffuse light, alpha that compounds in steep folds, ragged soft hem."
+	},
+	{
+		"key": "s2",
+		"group": "Shader",
+		"label": "S2 Warped silk",
+		"desc": "No regular stripes: folds come from domain-warped noise, so the drape looks organic and uneven."
+	},
+	{
+		"key": "s3",
+		"group": "Shader",
+		"label": "S3 Two panels",
+		"desc": "Two overlapping sheer layers at different scales and speeds. Where they cross, the cloth doubles and darkens."
+	},
+	{
+		"key": "s4",
+		"group": "Shader",
+		"label": "S4 Gust billow",
+		"desc": "A gust travels down the cloth: folds spread and swell, the cloth is pushed out, then settles."
+	},
+	{
+		"key": "s5",
+		"group": "Shader",
+		"label": "S5 Diffused light",
+		"desc": "Soft warm light spreads behind the cloth with no window shape and no silhouette. It drifts slowly; thin cloth lets more through, folds hold it back."
+	},
+	{
+		"key": "s6",
+		"group": "Shader",
+		"label": "S6 Woven gauze",
+		"desc": "A fine woven thread pattern that bends with the folds, with a faint sheen along the threads."
+	},
+	{
+		"key": "s7",
+		"group": "Shader",
+		"label": "S7 Follows cursor",
+		"desc": "Like S1, but the cloth bulges and ripples away from your pointer, as if you blew on it."
+	},
+	{
+		"key": "p1",
+		"group": "Physics",
+		"label": "P1 Soft breeze",
+		"desc": "A real cloth simulation: 26x30 particles, gathered at the rod, light wind with slow gusts."
+	},
+	{
+		"key": "p2",
+		"group": "Physics",
+		"label": "P2 Strong gust",
+		"desc": "The same simulation in stronger wind. The cloth lifts, billows and snaps back."
+	},
+	{
+		"key": "p3",
+		"group": "Physics",
+		"label": "P3 Free panels",
+		"desc": "Six separate panels hanging side by side, each moving on its own in the wind."
+	},
+	{
+		"key": "p4",
+		"group": "Physics",
+		"label": "P4 Breeze + diffused light",
+		"desc": "The P1 cloth simulation in front of the same shapeless warm glow."
+	}
 ]

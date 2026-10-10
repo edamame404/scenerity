@@ -12,6 +12,7 @@ function slBoot() {
 	var readout = document.getElementById('sl-readout');
 	var gl = live.getContext('webgl', { antialias: false, alpha: true, premultipliedAlpha: true, powerPreference: 'low-power' });
 	var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+	if (gl) { gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); }
 	var strength = 1.0, mode = 'css', raf = 0, last = 0, visible = true, hiddenTab = false, startT = performance.now();
 	var mouse = { x: -5, y: -5, tx: -5, ty: -5 };
 	var costs = [];
@@ -59,6 +60,18 @@ function slBoot() {
 	'  a = clamp((a + grain*fade)*uStrength, 0., 0.85);',
 	'  return vec4(col*a, a);',
 	'}',
+	'vec4 diffuseLight(vec2 uv, float t){',
+	'  vec2 c = vec2(0.47, 0.42) + vec2(0.03*sin(t*0.11), 0.02*cos(t*0.09));',
+	'  float d = length((uv - c)*vec2(1.0, 1.08));',
+	'  float g = exp(-d*d*4.2)*0.85 + exp(-d*2.0)*0.30;',
+	'  float n = fbm(uv*2.2 + vec2(t*0.025, -t*0.018));',
+	'  g *= 0.70 + 0.55*n;',
+	'  g *= 0.88 + 0.12*sin(t*0.21);',
+	'  g *= smoothstep(0.0, 0.25, uv.x) * smoothstep(1.0, 0.78, uv.y);',
+	'  vec3 lc = uDark < 0.5 ? vec3(1.0, 0.86, 0.58) : vec3(1.0, 0.73, 0.59);',
+	'  float a = g * (uDark < 0.5 ? 0.62 : 0.40) * uStrength;',
+	'  return vec4(lc*a, a);',
+	'}',
 	'float H1(float u, float v, float t){',
 	'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',
 	'  float n1 = vnoise(vec2(u*1.1, v*0.7 - t*0.10));',
@@ -96,19 +109,14 @@ function slBoot() {
 	'  vec2 fh = fadeHem(vUv,u,v,t); float e=0.006;',
 	'  float s = (Hx(u+e,v,t)-Hx(u-e,v,t))/(2.*e);',
 	'  vec4 cloth = shadeN(nFromSlope(s), densOf(s), fh.x, fh.y);',
-	// a window behind the cloth: pane with a cross of mullions, glowing, with soft bloom
-	'  vec2 wc = vec2(0.50, 0.40); vec2 hs = vec2(0.17, 0.27);',
-	'  vec2 dd = abs(vUv - wc) - hs;',
-	'  float outside = max(dd.x, dd.y);',
-	'  float pane = 1.0 - smoothstep(-0.05, 0.05, outside);',
-	'  float bloom = exp(-max(outside, 0.0)*4.5)*0.7;',
-	'  float mull = max(smoothstep(0.016, 0.004, abs(vUv.x - wc.x)), smoothstep(0.016, 0.004, abs(vUv.y - wc.y - 0.02)))*0.55;',
-	'  float glow = (pane*(1.0 - 0.7*mull) + bloom*0.6) * (0.7 + 0.3*vnoise(vUv*5.0 + uTime*0.05));',
-	'  vec3 lc = uDark < 0.5 ? vec3(1.0, 0.90, 0.68) : vec3(1.0, 0.72, 0.60);',
-	'  float wa = glow * (uDark < 0.5 ? 0.55 : 0.50) * smoothstep(0.0, 0.18, vUv.x) * smoothstep(1.0, 0.8, vUv.y) * uStrength;',
-	'  float light = wa * (1.0 - 0.55*cloth.a/max(uStrength,0.3));',
-	'  gl_FragColor = cloth + vec4(lc*light, light)*(1.0 - cloth.a);',
+	'  vec4 light = diffuseLight(vUv, t);',
+	// thin parts of the cloth let more light through, folds hold it back
+	'  float pass = 1.0 - 0.5*densOf(s)*fh.x;',
+	'  gl_FragColor = cloth + light*pass*(1.0 - cloth.a);',
 	'}'].join('\n');
+
+	var GLOW = [
+	'void main(){ gl_FragColor = diffuseLight(vUv, uTime); }'].join('\n');
 
 	var WEAVE = [
 	'void main(){',
@@ -158,7 +166,7 @@ function slBoot() {
 		'}']);
 	var FIELDS = {
 		s1: [HX1, GENERIC], s2: [HX2, GENERIC], s3: [HX1, TWO], s4: [HX4, GENERIC],
-		s5: [HX1, WINDOW], s6: [HX1, WEAVE], s7: [HX7, GENERIC]
+		s5: [HX1, WINDOW], s6: [HX1, WEAVE], s7: [HX7, GENERIC], glow: [HX1, GLOW]
 	};
 
 	var VERT_FS = 'attribute vec2 p; varying vec2 vUv; void main(){ vUv = p*0.5+0.5; gl_Position = vec4(p,0.,1.); }';
@@ -204,7 +212,8 @@ function slBoot() {
 	var PRESETS = {
 		p1: { wind: 0.95, gust: 0.35, turb: 0.55, gather: 0.62, strips: 0, drag: 0.9 },
 		p2: { wind: 1.55, gust: 0.8, turb: 0.8, gather: 0.62, strips: 0, drag: 0.9 },
-		p3: { wind: 1.7, gust: 0.7, turb: 0.9, gather: 0.78, strips: 5, drag: 0.9 }
+		p3: { wind: 1.7, gust: 0.7, turb: 0.9, gather: 0.78, strips: 5, drag: 0.9 },
+		p4: { wind: 0.95, gust: 0.35, turb: 0.55, gather: 0.62, strips: 0, drag: 0.9 }
 	};
 	function makeSim(key) {
 		var P = PRESETS[key], n = NX*NY, s = { P: P, n: n, pos: new Float32Array(n*3), prev: new Float32Array(n*3), inv: new Float32Array(n), cons: [], tris: [], t: 0, acc: 0 };
@@ -320,12 +329,12 @@ function slBoot() {
 		for (var w = 0; w < 240; w++) stepSim(sim, 1/60);          // let it settle into its first drape
 		return true;
 	}
-	function drawCloth(dt) {
-		var pr = progs.cloth; size();
+	function drawCloth(dt, keep) {
+		var pr = progs.cloth; if (!keep) size();
 		sim.acc += Math.min(dt, 1/30);
 		var steps = 0; while (sim.acc >= 1/60 && steps < 2) { stepSim(sim, 1/60); sim.acc -= 1/60; steps++; }
 		project(sim);
-		gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT);
+		if (!keep) { gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT); }
 		gl.useProgram(pr); setUniforms(pr, sim.t);
 		function bind(buf, data, name, size) { gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, data, gl.DYNAMIC_DRAW); var l = gl.getAttribLocation(pr, name); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, size, gl.FLOAT, false, 0, 0); }
 		bind(clothGL.uv, sim.buf.uv, 'aUv', 2); bind(clothGL.nor, sim.buf.nor, 'aN', 3); bind(clothGL.den, sim.buf.den, 'aD', 1);
@@ -346,7 +355,8 @@ function slBoot() {
 
 	function render(now, dt) {
 		mouse.x += (mouse.tx - mouse.x)*0.15; mouse.y += (mouse.ty - mouse.y)*0.15;
-		if (mode[0] === 'p') drawCloth(dt); else drawFs(mode, (now - startT)/1000);
+		if (mode === 'p4') { drawFs('glow', (now - startT)/1000); drawCloth(dt, true); }
+		else if (mode[0] === 'p') drawCloth(dt); else drawFs(mode, (now - startT)/1000);
 	}
 	function loop(now) {
 		raf = requestAnimationFrame(loop);
@@ -368,8 +378,8 @@ function slBoot() {
 		var note = document.getElementById('sl-note'); if (note && d) note.textContent = d.label + ': ' + d.desc;
 		if (readout) readout.textContent = '';
 		if (m === 'css') return;
-		if (m[0] === 'p') { if (!ensureCloth(m)) { if (readout) readout.textContent = 'could not start the simulation'; return; } }
-		else if (!getFsProgram(m)) { if (readout) readout.textContent = 'shader failed to compile (see console)'; return; }
+		if (m[0] === 'p') { if (m === 'p4') getFsProgram('glow'); if (!ensureCloth(m)) { if (readout) readout.textContent = 'could not start the simulation'; return; } }
+		else if (!getFsProgram(m === 'p4' ? 'glow' : m)) { if (readout) readout.textContent = 'shader failed to compile (see console)'; return; }
 		if (reduce) { render(performance.now(), 1/60); } else { last = 0; run(); }
 	}
 

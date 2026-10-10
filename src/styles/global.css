@@ -317,3 +317,11 @@ main { position: relative; z-index: 2; }
 .sl-list span { color: var(--mute); font-size: 14px; line-height: 1.45; }
 .sl-bar { max-height: none; overflow: visible; padding-top: 6px; padding-bottom: 6px; gap: 4px; }
 .sl-note { display: none; }
+
+/* dark background tone options (lab) */
+[data-theme='dark'][data-tone='d1'] { --paper: #000000; --rule: #3a342b; }
+[data-theme='dark'][data-tone='d2'] { --paper: #050403; --rule: #3b342a; }
+[data-theme='dark'][data-tone='d3'] { --paper: #0a0806; --rule: #403829; }
+[data-theme='dark'][data-tone='d4'] { --paper: #0f0b07; --rule: #46392a; }
+[data-theme='dark'][data-tone='d5'] { --paper: #06080b; --rule: #343a42; }
+[data-theme='dark'][data-tone='d6'] { --paper: #0b0b0b; --rule: #3a3a38; }
