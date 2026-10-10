@@ -23,6 +23,14 @@ import variants from '../../data/curtain-variants.json';
 	<div class="sl-bar" role="group" aria-label="Curtain version">
 		<div id="sl-buttons" class="sl-buttons"></div>
 		<div class="sl-row"><label class="k" for="sl-strength">Strength</label><input id="sl-strength" type="range" min="0.5" max="1.8" step="0.05" value="1" /><span class="k" id="sl-readout" aria-live="off"></span></div>
+		<div class="sl-row" id="sl-look"><span class="k">Light mode</span>
+			<span class="k grp">Fold shadow</span>
+			<button type="button" data-lk="shade" data-lv="off">Off</button><button type="button" data-lk="shade" data-lv="soft">Soft brown</button><button type="button" data-lk="shade" data-lv="deep">Deep brown</button>
+			<span class="k grp">Opacity</span>
+			<button type="button" data-lk="boost" data-lv="x1">1x</button><button type="button" data-lk="boost" data-lv="x13">1.3x</button><button type="button" data-lk="boost" data-lv="x17">1.7x</button>
+			<span class="k grp">Fabric</span>
+			<button type="button" data-lk="tint" data-lv="white">White</button><button type="button" data-lk="tint" data-lv="sand">Sand</button><button type="button" data-lk="tint" data-lv="linen">Linen</button><button type="button" data-lk="tint" data-lv="rose">Rose</button>
+		</div>
 		<div class="sl-row" id="sl-tones"><span class="k">Dark tone</span>
 			<button type="button" data-tone="d1">1 Pure black</button>
 			<button type="button" data-tone="d2">2 Warm black</button>

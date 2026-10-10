@@ -21,7 +21,7 @@ function slBoot() {
 	var PRE = [
 	'precision highp float;',
 	'varying vec2 vUv;',
-	'uniform vec2 uRes; uniform vec2 uMouse; uniform float uTime; uniform float uDark; uniform float uStrength;',
+	'uniform vec2 uRes; uniform vec2 uMouse; uniform float uTime; uniform float uDark; uniform float uStrength; uniform float uShade; uniform float uBoost; uniform vec3 uTint;',
 	'float hash(vec2 p){ p = fract(p*vec2(123.34, 456.21)); p += dot(p, p+45.32); return fract(p.x*p.y); }',
 	'float vnoise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);',
 	'  return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y); }',
@@ -48,16 +48,16 @@ function slBoot() {
 	'  float grain = (hash(floor(gl_FragCoord.xy)) - 0.5)*0.05;',
 	'  vec3 col; float a;',
 	'  if (uDark < 0.5) {',
-	'    vec3 hi = vec3(1.0,0.985,0.93), lo = vec3(0.36,0.25,0.13);',
+	'    vec3 hi = uTint, lo = mix(vec3(0.36,0.25,0.13), vec3(0.24,0.13,0.05), uShade);',
 	'    float sh = 1.0 - diff;',
-	'    col = mix(hi, lo, sh*0.85);',
-	'    a = fade*(0.13 + 0.50*dens)*(0.55 + 0.85*sh) + back*0.16*fade + fres*0.07*fade + hem*fade;',
+	'    col = mix(hi, lo, sh*(0.85 + 0.15*uShade));',
+	'    a = fade*(0.13 + 0.50*dens)*(0.55 + (0.85 + 0.9*uShade)*sh) + back*0.16*fade + fres*0.07*fade + hem*fade;',
 	'  } else {',
 	'    vec3 hi = vec3(1.0), lo = vec3(0.10,0.085,0.07);',
 	'    col = mix(lo, hi, diff);',
 	'    a = fade*(0.03 + 0.30*dens)*(0.30 + 1.0*diff*diff) + back*0.10*fade + fres*0.07*fade + hem*fade;',
 	'  }',
-	'  a = clamp((a + grain*fade)*uStrength, 0., 0.85);',
+	'  a = clamp((a + grain*fade)*uStrength*(uDark < 0.5 ? uBoost : 1.0), 0., uDark < 0.5 ? 0.93 : 0.85);',
 	'  return vec4(col*a, a);',
 	'}',
 	'vec4 diffuseLight(vec2 uv, float t){',
@@ -182,7 +182,7 @@ function slBoot() {
 		var vs = sh(gl.VERTEX_SHADER, vsrc), fs = sh(gl.FRAGMENT_SHADER, fsrc); if (!vs || !fs) return null;
 		var pr = gl.createProgram(); gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr);
 		if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { console.error(gl.getProgramInfoLog(pr)); return null; }
-		pr.u = {}; ['uRes','uMouse','uTime','uDark','uStrength'].forEach(function (n) { pr.u[n] = gl.getUniformLocation(pr, n); });
+		pr.u = {}; ['uRes','uMouse','uTime','uDark','uStrength','uShade','uBoost','uTint'].forEach(function (n) { pr.u[n] = gl.getUniformLocation(pr, n); });
 		return pr;
 	}
 	var progs = {};
@@ -204,11 +204,24 @@ function slBoot() {
 		gl.uniform2f(pr.u.uRes, live.width, live.height);
 		gl.uniform2f(pr.u.uMouse, mouse.x, mouse.y);
 		gl.uniform1f(pr.u.uTime, t); gl.uniform1f(pr.u.uDark, dark()); gl.uniform1f(pr.u.uStrength, strength);
+		gl.uniform1f(pr.u.uShade, look.shade); gl.uniform1f(pr.u.uBoost, look.boost); gl.uniform3f(pr.u.uTint, look.tint[0], look.tint[1], look.tint[2]);
 	}
 
 	// ---------- cloth simulation (position-based dynamics) ----------
 	var NX = 26, NY = 30, WID = 2.8, LEN = 2.2;
 	var sim = null;
+	var LOOK = {
+		shade: { off: 0, soft: 0.5, deep: 1 },
+		boost: { x1: 1, x13: 1.3, x17: 1.7 },
+		tint: { white: [1.0,0.985,0.93], sand: [0.93,0.84,0.68], linen: [0.88,0.80,0.66], rose: [0.95,0.82,0.76] }
+	};
+	var look = { shade: 0, boost: 1, tint: LOOK.tint.white };
+	var lookKeys = { shade: 'off', boost: 'x1', tint: 'white' };
+	try { var sv = JSON.parse(localStorage.getItem('lab-look') || 'null'); if (sv) for (var k in lookKeys) if (sv[k] && LOOK[k][sv[k]] !== undefined) lookKeys[k] = sv[k]; } catch (e) {}
+	function applyLook() {
+		for (var k in lookKeys) look[k] = LOOK[k][lookKeys[k]];
+		document.querySelectorAll('#sl-look button').forEach(function (b) { b.setAttribute('aria-pressed', lookKeys[b.dataset.lk] === b.dataset.lv ? 'true' : 'false'); });
+	}
 	var PRESETS = {
 		p1: { wind: 0.95, gust: 0.35, turb: 0.55, gather: 0.62, strips: 0, drag: 0.9 },
 		p2: { wind: 1.55, gust: 0.8, turb: 0.8, gather: 0.62, strips: 0, drag: 0.9 },
@@ -395,6 +408,14 @@ function slBoot() {
 	});
 	if (!gl) { bar.querySelectorAll('button:not([data-m="css"])').forEach(function (b) { b.disabled = true; }); if (readout) readout.textContent = 'WebGL not available here'; }
 	bar.addEventListener('click', function (e) { var b = e.target.closest('button[data-m]'); if (b && !b.disabled) setMode(b.dataset.m); });
+	var lookBar = document.getElementById('sl-look');
+	if (lookBar) lookBar.addEventListener('click', function (e) {
+		var b = e.target.closest('button[data-lk]'); if (!b) return;
+		lookKeys[b.dataset.lk] = b.dataset.lv; applyLook();
+		try { localStorage.setItem('lab-look', JSON.stringify(lookKeys)); } catch (x) {}
+		if (reduce && mode !== 'css') render(performance.now(), 1/60);
+	});
+	applyLook();
 	var slider = document.getElementById('sl-strength');
 	if (slider) slider.addEventListener('input', function () { strength = +slider.value; if (reduce && mode !== 'css') render(performance.now(), 1/60); });
 	window.addEventListener('pointermove', function (e) { var r = live.getBoundingClientRect(); var x = (e.clientX - r.left)/r.width, y = 1 - (e.clientY - r.top)/r.height; if (x < 0 || x > 1 || y < 0 || y > 1) { mouse.tx = -5; mouse.ty = -5; } else { mouse.tx = x; mouse.ty = y; } }, { passive: true });
