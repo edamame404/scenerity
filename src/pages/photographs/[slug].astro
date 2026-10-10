@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const pick = <T,>(opts: T[], key: string) => opts[[...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % opts.length];
-const shadows = ['f'];       // wildflowers swaying in the wind, for every photo series
+const shadows = ['w'];       // window light, for every photo series (the index page has the flowers)
 const s = entry.data;
 // justified rows: add photos until the row's combined aspect ratio is wide enough
 const ratioOf = (file: string) => {
