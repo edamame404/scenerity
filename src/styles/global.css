@@ -406,3 +406,15 @@ main { position: relative; z-index: 2; }
 .sheet-wrap[data-inv] .typed .body { -webkit-text-stroke: 0.3px currentColor; }
 .sheet-wrap[data-inv] .typed .label, .sheet-wrap[data-inv] .typed .meta { color: #d6c7a6; }
 .sheet-wrap[data-inv] .sheet { box-shadow: inset 0 0 0 1px rgba(255, 240, 210, 0.13), inset 0 0 40px rgba(255, 240, 210, 0.03); }
+
+/* long thoughts: the text is laid out in sheet-sized columns and a click turns the page */
+.sheet-wrap { perspective: 1600px; }
+.sheet.paged { min-height: 0; }
+.sheet.paged .typed { will-change: transform; }
+.sheet:focus-visible { outline: 1px dashed var(--rule); outline-offset: 6px; }
+.pager { position: absolute; left: 0; right: 0; bottom: calc(var(--sw) * 0.035); z-index: 3; display: flex; align-items: center; justify-content: center; gap: 14px; font: 400 11px/1 var(--ui); letter-spacing: 0.12em; color: var(--mute); pointer-events: none; }
+.pager[hidden] { display: none; }
+.pager button { pointer-events: auto; font: 400 18px/1 var(--ui); color: var(--mute); background: none; border: 0; padding: 4px 8px; cursor: pointer; }
+.pager button:hover:not(:disabled) { color: var(--ink); }
+.pager button:disabled { opacity: 0.25; cursor: default; }
+.pg-hint { position: absolute; bottom: 24px; font-size: 10px; letter-spacing: 0.1em; opacity: 0.8; transition: opacity 0.6s; text-transform: uppercase; }
