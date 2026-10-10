@@ -24,7 +24,7 @@ function rng(seed: number) {
 }
 const R = rng(hash);
 const f1 = (n: number) => n.toFixed(1);
-const slots = [[74, 14], [18, 46], [80, 62], [46, 84], [62, 36], [26, 20], [86, 88]];
+const slots = [[76, 74], [26, 80], [62, 88], [42, 91], [86, 86], [18, 92]];
 const count = 1 + (hash % 3);
 const order = slots.map((sl, i) => ({ sl, k: R() })).sort((a, b) => a.k - b.k).slice(0, count);
 const kinds = ['ring', 'broken', 'splash'];
@@ -38,7 +38,7 @@ const stains = order.map(({ sl }, i) => {
 	// an uneven blob for splashes: radius wobbles around a centre
 	const pts = Array.from({ length: 28 }, (_, k) => { const a = (k / 28) * 6.283, rr = 52 + Math.sin(a * 3 + R() * 2) * 12 + R() * 8; return [Math.cos(a) * rr, Math.sin(a) * rr * 0.8]; });
 	const blob = 'M' + pts.map((q) => `${f1(q[0])} ${f1(q[1])}`).join('L') + 'Z';
-	return { kind, size, x: sl[0] + (R() - 0.5) * 6, y: sl[1] + (R() - 0.5) * 5, rot: Math.floor(R() * 360), drops, blob, id: i, dash: 380 + Math.floor(R() * 90), gap: 40 + Math.floor(R() * 70), op: 0.8 + R() * 0.2 };
+	return { kind, size, x: sl[0] + (R() - 0.5) * 6, y: sl[1] + (R() - 0.5) * 5, rot: Math.floor(R() * 360), drops, blob, id: i, dash: 380 + Math.floor(R() * 90), gap: 40 + Math.floor(R() * 70), op: 0.45 + R() * 0.2 };
 });
 ---
 <Base title={d.title} description={d.summary} shadows={shadows}>
@@ -51,8 +51,8 @@ const stains = order.map(({ sl }, i) => {
 		<defs>
 			<filter id="cf-rough" x="-25%" y="-25%" width="150%" height="150%">
 				<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="3" result="t" />
-				<feDisplacementMap in="SourceGraphic" in2="t" scale="13" xChannelSelector="R" yChannelSelector="G" result="d" />
-				<feGaussianBlur in="d" stdDeviation="0.5" />
+				<feDisplacementMap in="SourceGraphic" in2="t" scale="11" xChannelSelector="R" yChannelSelector="G" result="d" />
+				<feGaussianBlur in="d" stdDeviation="1.4" />
 			</filter>
 			<filter id="cf-soft" x="-25%" y="-25%" width="150%" height="150%">
 				<feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="t" />
@@ -64,8 +64,8 @@ const stains = order.map(({ sl }, i) => {
 				<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.55" result="m" />
 				<feComposite in="SourceGraphic" in2="m" operator="in" />
 			</filter>
-			<radialGradient id="cf-fill"><stop offset="0" stop-color="#b98748" stop-opacity="0.05" /><stop offset="0.7" stop-color="#a87238" stop-opacity="0.15" /><stop offset="0.93" stop-color="#8a5726" stop-opacity="0.26" /><stop offset="1" stop-color="#8a5726" stop-opacity="0" /></radialGradient>
-			<radialGradient id="cf-blob"><stop offset="0" stop-color="#a87238" stop-opacity="0.12" /><stop offset="0.75" stop-color="#9a6630" stop-opacity="0.24" /><stop offset="1" stop-color="#7a4a1c" stop-opacity="0.3" /></radialGradient>
+			<radialGradient id="cf-fill"><stop offset="0" stop-color="#b98748" stop-opacity="0.03" /><stop offset="0.7" stop-color="#a87238" stop-opacity="0.08" /><stop offset="0.93" stop-color="#8a5726" stop-opacity="0.14" /><stop offset="1" stop-color="#8a5726" stop-opacity="0" /></radialGradient>
+			<radialGradient id="cf-blob"><stop offset="0" stop-color="#a87238" stop-opacity="0.06" /><stop offset="0.75" stop-color="#9a6630" stop-opacity="0.12" /><stop offset="1" stop-color="#7a4a1c" stop-opacity="0.16" /></radialGradient>
 		</defs>
 	</svg>
 	<div class="sheet-wrap">
@@ -75,19 +75,19 @@ const stains = order.map(({ sl }, i) => {
 					<svg class="stain" viewBox="-135 -135 270 270" style={`left:${f1(st.x)}%;top:${f1(st.y)}%;width:calc(var(--sw) * ${st.size.toFixed(3)});transform:translate(-50%,-50%) rotate(${st.rot}deg);opacity:${st.op.toFixed(2)}`}>
 						{st.kind === 'splash' ? (
 							<g>
-								<g filter="url(#cf-rough)"><path d={st.blob} fill="url(#cf-blob)" /><path d={st.blob} fill="none" stroke="#6b3d14" stroke-opacity="0.42" stroke-width="2.2" /></g>
-								<g filter="url(#cf-soft)"><path d={st.blob} fill="none" stroke="#7a4a1c" stroke-opacity="0.2" stroke-width="12" transform="scale(0.8)" /></g>
-								<g filter="url(#cf-rough)" fill="#6b3d14" fill-opacity="0.5">{st.drops.map((d) => <circle cx={f1(d.x)} cy={f1(d.y)} r={f1(d.r)} />)}</g>
+								<g filter="url(#cf-rough)"><path d={st.blob} fill="url(#cf-blob)" /><path d={st.blob} fill="none" stroke="#7a4a1c" stroke-opacity="0.2" stroke-width="2.4" /></g>
+								<g filter="url(#cf-soft)"><path d={st.blob} fill="none" stroke="#8a5a28" stroke-opacity="0.1" stroke-width="12" transform="scale(0.8)" /></g>
+								<g filter="url(#cf-rough)" fill="#8a5a28" fill-opacity="0.3">{st.drops.map((d) => <circle cx={f1(d.x)} cy={f1(d.y)} r={f1(d.r)} />)}</g>
 							</g>
 						) : (
 							<g>
 								<g filter="url(#cf-rough)">
 									<circle r="84" fill="url(#cf-fill)" />
-									<circle r="82" fill="none" stroke="#6b3d14" stroke-opacity="0.5" stroke-width="3" stroke-dasharray={st.kind === 'broken' ? `${st.dash} ${st.gap}` : undefined} />
-									<circle cx="1.2" cy="-1" r="79" fill="none" stroke="#7a4a1c" stroke-opacity="0.22" stroke-width="1.6" />
+									<circle r="82" fill="none" stroke="#7a4a1c" stroke-opacity="0.24" stroke-width="3.2" stroke-dasharray={st.kind === 'broken' ? `${st.dash} ${st.gap}` : undefined} />
+									<circle cx="1.2" cy="-1" r="79" fill="none" stroke="#8a5a28" stroke-opacity="0.1" stroke-width="1.6" />
 								</g>
-								<g filter="url(#cf-soft)"><circle r="76" fill="none" stroke="#7a4a1c" stroke-opacity="0.2" stroke-width="9" /></g>
-								<g filter="url(#cf-rough)" fill="#6b3d14" fill-opacity="0.45">{st.drops.map((d) => <circle cx={f1(d.x)} cy={f1(d.y)} r={f1(d.r)} />)}</g>
+								<g filter="url(#cf-soft)"><circle r="76" fill="none" stroke="#8a5a28" stroke-opacity="0.12" stroke-width="10" /></g>
+								<g filter="url(#cf-rough)" fill="#8a5a28" fill-opacity="0.28">{st.drops.map((d) => <circle cx={f1(d.x)} cy={f1(d.y)} r={f1(d.r)} />)}</g>
 							</g>
 						)}
 					</svg>
