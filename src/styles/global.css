@@ -233,8 +233,9 @@ main { position: relative; z-index: 2; }
 .dp-e { width: 66vmax; height: 66vmax; bottom: -28vmax; right: -24vmax; transform-origin: 94% 94%; --sway: dp-sway-c; --sdur: 37s;   --blur: 7px; --o1: 0; --o2: 0.08; --bdur: 58s; --bdel: -12s; }
 .dp-w { width: 118vmax; height: 118vmax; top: -30vmax; left: -34vmax; --sway: dp-slide; --sdur: 78s;   --blur: 13px; --o1: 0.05; --o2: 0.085; --bdur: 45s; --bdel: -13s; }
 .dp-bl { width: 84vmax; height: 84vmax; top: -6vmax; right: -34vmax; --sway: dp-rise; --sdur: 62s;   --blur: 11px; --o1: 0; --o2: 0.055; --bdur: 83s; --bdel: -50s; }
-.dp-f { left: -4vw; bottom: -4vh; width: 108vw; aspect-ratio: 1000 / 660; --sway: dp-sway-f; --sdur: 41s; --blur: 2.5px; --o1: 0.08; --o2: 0.15; --bdur: 44s; --bdel: -9s; transform-origin: 10% 100%; }
+.dp-f { left: -4vw; bottom: -4vh; width: 108vw; aspect-ratio: 1000 / 660; --sway: dp-sway-f; --sdur: 41s; --blur: 2px; --o1: 0.06; --o2: 0.12; --bdur: 44s; --bdel: -9s; transform-origin: 10% 100%; }
 .dp-flow { bottom: -17vh; }
+[data-theme='dark'] .dp-f { --o1: 0.2; --o2: 0.34; --blur: 2.5px; }
 .dp-f .fs { animation: var(--an) var(--dur) cubic-bezier(.35, 0, .3, 1) calc(var(--del) - var(--lag)) infinite; }
 /* irregular gust patterns: long stillness, then sudden pushes that spring back with a small overshoot */
 @keyframes fs-g0 { 0%,100% { transform: rotate(0deg); } 6% { transform: rotate(calc(var(--amp) * var(--m) * 0.25)); } 11% { transform: rotate(calc(var(--amp) * var(--m) * 1.05)); } 16% { transform: rotate(calc(var(--amp) * var(--m) * -0.35)); } 21% { transform: rotate(calc(var(--amp) * var(--m) * 0.5)); } 27% { transform: rotate(calc(var(--amp) * var(--m) * -0.1)); } 33% { transform: rotate(calc(var(--amp) * var(--m) * 0.12)); } 58% { transform: rotate(calc(var(--amp) * var(--m) * 0.04)); } 63% { transform: rotate(calc(var(--amp) * var(--m) * 0.55)); } 68% { transform: rotate(calc(var(--amp) * var(--m) * -0.2)); } 75% { transform: rotate(calc(var(--amp) * var(--m) * 0.08)); } }
