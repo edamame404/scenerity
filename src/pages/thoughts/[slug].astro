@@ -15,6 +15,7 @@ const d = entry.data;
 ---
 <Base title={d.title} description={d.summary} shadows={shadows}>
 	<div class="sheet-tools" role="group" aria-label="Text size">
+		<button type="button" id="inv" aria-pressed="false" aria-label="Invert sheet colours">Invert</button>
 		<button type="button" id="fs-down" aria-label="Smaller text">A&minus;</button>
 		<button type="button" id="fs-up" aria-label="Larger text">A+</button>
 	</div>
@@ -41,6 +42,11 @@ const d = entry.data;
 		}
 		document.getElementById('fs-down').addEventListener('click', function () { v = Math.max(MIN, Math.round((v - STEP) * 100) / 100); apply(); });
 		document.getElementById('fs-up').addEventListener('click', function () { v = Math.min(MAX, Math.round((v + STEP) * 100) / 100); apply(); });
+		var wrap = document.querySelector('.sheet-wrap'), inv = document.getElementById('inv'), on = false;
+		try { on = localStorage.getItem('sheet-inv') === '1'; } catch (e) {}
+		function paint() { if (on) wrap.setAttribute('data-inv', ''); else wrap.removeAttribute('data-inv'); inv.setAttribute('aria-pressed', on ? 'true' : 'false'); try { localStorage.setItem('sheet-inv', on ? '1' : '0'); } catch (e) {} }
+		inv.addEventListener('click', function () { on = !on; paint(); });
+		paint();
 		apply();
 	})();
 	</script>
