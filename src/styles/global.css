@@ -371,3 +371,13 @@ main { position: relative; z-index: 2; }
 /* selecting text on the sheet: a soft, even, see-through highlight like a marker, text stays dark */
 .sheet ::selection { background: rgba(224, 180, 70, 0.32); color: #2a2116; text-shadow: none; }
 .sheet ::-moz-selection { background: rgba(224, 180, 70, 0.32); color: #2a2116; }
+
+/* text size controls for the thought sheet */
+.sheet-tools { width: var(--sw, min(680px, calc(100vw - 24px))); margin: 28px auto -22px; display: flex; justify-content: flex-end; gap: 6px; position: relative; z-index: 1; }
+.sheet-tools button { font: 400 13px/1 var(--ui); color: var(--ink); background: transparent; border: 1px solid var(--rule); border-radius: 2px; padding: 7px 11px; cursor: pointer; }
+.sheet-tools button:hover:not(:disabled) { border-color: var(--ink); }
+.sheet-tools button:disabled { opacity: 0.35; cursor: default; }
+.typed.prose .body { font-size: calc(18px * var(--fs, 1)); }
+.typed.prose .body h2 { font-size: calc(13px * var(--fs, 1)); }
+.typed.prose .body blockquote { font-size: calc(clamp(19px, 2.4vw, 22px) * var(--fs, 1)); }
+@media (max-width: 560px) { .typed.prose .body { font-size: calc(16px * var(--fs, 1)); } }

@@ -14,6 +14,10 @@ const { Content } = await render(entry);
 const d = entry.data;
 ---
 <Base title={d.title} description={d.summary} shadows={shadows}>
+	<div class="sheet-tools" role="group" aria-label="Text size">
+		<button type="button" id="fs-down" aria-label="Smaller text">A&minus;</button>
+		<button type="button" id="fs-up" aria-label="Larger text">A+</button>
+	</div>
 	<div class="sheet-wrap">
 		<article class="sheet">
 			<div class="typed prose">
@@ -25,4 +29,19 @@ const d = entry.data;
 		</article>
 	</div>
 	<p class="sheet-back"><a class="label back" href="/thoughts/">Back to Thoughts</a></p>
+	<script is:inline>
+	(function () {
+		var el = document.querySelector('.sheet'), MIN = 0.8, MAX = 1.6, STEP = 0.1, v = 1;
+		try { var sv = parseFloat(localStorage.getItem('sheet-fs')); if (sv >= MIN && sv <= MAX) v = sv; } catch (e) {}
+		function apply() {
+			el.style.setProperty('--fs', v.toFixed(2));
+			document.getElementById('fs-down').disabled = v <= MIN + 0.001;
+			document.getElementById('fs-up').disabled = v >= MAX - 0.001;
+			try { localStorage.setItem('sheet-fs', String(v)); } catch (e) {}
+		}
+		document.getElementById('fs-down').addEventListener('click', function () { v = Math.max(MIN, Math.round((v - STEP) * 100) / 100); apply(); });
+		document.getElementById('fs-up').addEventListener('click', function () { v = Math.min(MAX, Math.round((v + STEP) * 100) / 100); apply(); });
+		apply();
+	})();
+	</script>
 </Base>
