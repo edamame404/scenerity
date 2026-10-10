@@ -1,0 +1,154 @@
+---
+// Sample page only: three ways to draw a sheer curtain, to compare against the current CSS one.
+//  still  - one rendered frame (what a baked image with a soft hem would look like)
+//  layers - three rendered frames moved only with transform and opacity (cheap, no live filter)
+//  shader - live WebGL fragment shader: travelling fold field, analytic normals, alpha that compounds in folds
+---
+<canvas id="sl-live" class="sl-box" aria-hidden="true"></canvas>
+<div id="sl-layers" class="sl-box sl-layers" aria-hidden="true"></div>
+<div id="sl-still" class="sl-box sl-still" aria-hidden="true"></div>
+
+<script is:inline>
+function slBoot() {
+	var VERT = 'attribute vec2 p; varying vec2 vUv; void main(){ vUv = p*0.5+0.5; gl_Position = vec4(p,0.,1.); }';
+	var FRAG = [
+	'precision highp float;',
+	'varying vec2 vUv;',
+	'uniform vec2 uRes; uniform float uTime; uniform float uDark; uniform float uStrength;',
+	'float hash(vec2 p){ p = fract(p*vec2(123.34, 456.21)); p += dot(p, p+45.32); return fract(p.x*p.y); }',
+	'float vnoise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);',
+	'  return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y); }',
+	'float H(float u, float v, float t){',
+	'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',        // gathered at the rod, free at the hem
+	'  float n1 = vnoise(vec2(u*1.1, v*0.7 - t*0.10));',
+	'  float n2 = vnoise(vec2(u*2.3 + 7.0, v*1.3 - t*0.16));',
+	'  float a = sin(u*8.6 + 0.9*sin(v*2.0 - t*0.50) + n1*3.2 - t*0.34);',
+	'  float b = sin(u*16.5 - v*1.1 + t*0.27 + n2*2.4);',
+	'  float c = sin(u*4.1 + v*0.45 - t*0.21);',
+	'  return amp*(0.5*a + 0.2*b + 0.38*c);',
+	'}',
+	'void main(){',
+	'  float asp = uRes.x/uRes.y;',
+	'  vec2 q = vec2(vUv.x*asp, vUv.y);',
+	'  float ang = 0.64;',
+	'  vec2 d = vec2(-sin(ang), -cos(ang));',                      // along the drop: down and to the left
+	'  vec2 cx = vec2(cos(ang), -sin(ang));',                      // across the cloth
+	'  vec2 r = q - vec2(asp, 1.0);',
+	'  float v = dot(r, d);',
+	'  float u = dot(r, cx);',
+	'  float t = uTime;',
+	'  float e = 0.006;',
+	'  float h0 = H(u, v, t);',
+	'  float slope = (H(u+e, v, t) - H(u-e, v, t))/(2.*e);',
+	'  vec2 nxy = cx * (-slope*0.055);',
+	'  vec3 N = normalize(vec3(nxy, 1.0));',
+	'  vec3 L = normalize(vec3(-0.55, 0.62, 0.62));',
+	'  float diff = clamp((dot(N,L)+0.5)/1.5, 0., 1.);',          // wrapped diffuse, light bleeds through the cloth
+	'  float back = max(0., -dot(N,L));',
+	'  float fres = pow(1.0 - N.z, 2.0);',
+	'  float dens = 0.30 + 0.70*smoothstep(0.0, 1.0, abs(slope)*0.5);',   // steep folds are layers seen edge-on: denser
+	// soft diagonal band, strongest in the lower right, with a ragged, faintly bright hem
+	'  vec2 bd = normalize(vec2(-1., 1.));',
+	'  float g = dot(vUv - vec2(1.,0.), bd)/1.41;',
+	'  g += (vnoise(vec2(u*3.0, v*1.1 - t*0.09)) - 0.5)*0.16;',
+	'  float fade = (1.0 - smoothstep(0.34, 0.80, g)) * smoothstep(1.0, 0.70, vUv.y) * smoothstep(0.0, 0.22, vUv.x);',
+	'  float hem = exp(-pow((g-0.60)/0.014, 2.0))*0.22;',
+	'  float grain = (hash(floor(gl_FragCoord.xy)) - 0.5)*0.05;',
+	'  vec3 col; float a;',
+	'  if (uDark < 0.5) {',
+	'    vec3 hi = vec3(1.0,0.985,0.93), lo = vec3(0.36,0.25,0.13);',
+	'    float sh = 1.0 - diff;',
+	'    col = mix(hi, lo, sh*0.85);',
+	'    a = fade*(0.13 + 0.50*dens)*(0.55 + 0.85*sh) + back*0.16*fade + fres*0.07*fade + hem*fade;',
+	'  } else {',
+	'    vec3 hi = vec3(1.0), lo = vec3(0.10,0.085,0.07);',
+	'    col = mix(lo, hi, diff);',
+	'    a = fade*(0.03 + 0.30*dens)*(0.30 + 1.0*diff*diff) + back*0.10*fade + fres*0.07*fade + hem*fade;',
+	'  }',
+	'  a = clamp((a + grain*fade)*uStrength, 0., 0.85);',
+	'  gl_FragColor = vec4(col*a, a);',
+	'}'].join('\n');
+
+	var live = document.getElementById('sl-live');
+	var layersEl = document.getElementById('sl-layers');
+	var stillEl = document.getElementById('sl-still');
+	var gl = live.getContext('webgl', { antialias: false, alpha: true, premultipliedAlpha: true, powerPreference: 'low-power', preserveDrawingBuffer: true });
+	var mode = 'css', startT = performance.now(), last = 0, raf = 0, visible = true, hiddenTab = false;
+	var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+	var frames = [], ready = false;
+
+	function compile(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { console.error(gl.getShaderInfoLog(s)); return null; } return s; }
+	var prog, loc = {};
+	function init() {
+		if (!gl) return false;
+		var vs = compile(gl.VERTEX_SHADER, VERT), fs = compile(gl.FRAGMENT_SHADER, FRAG);
+		if (!vs || !fs) return false;
+		prog = gl.createProgram(); gl.attachShader(prog, vs); gl.attachShader(prog, fs); gl.linkProgram(prog);
+		if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return false;
+		gl.useProgram(prog);
+		var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+		gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+		var p = gl.getAttribLocation(prog, 'p'); gl.enableVertexAttribArray(p); gl.vertexAttribPointer(p, 2, gl.FLOAT, false, 0, 0);
+		['uRes','uTime','uDark','uStrength'].forEach(function (n) { loc[n] = gl.getUniformLocation(prog, n); });
+		gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+		return true;
+	}
+	function dark() { return document.documentElement.dataset.theme === 'dark' ? 1 : 0; }
+	function size() {
+		var dpr = Math.min(window.devicePixelRatio || 1, 1.5), scale = 0.6;
+		var w = Math.round(live.clientWidth * dpr * scale), h = Math.round(live.clientHeight * dpr * scale);
+		if (live.width !== w || live.height !== h) { live.width = w; live.height = h; }
+		gl.viewport(0, 0, live.width, live.height);
+	}
+	function draw(t) {
+		size();
+		gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT);
+		gl.uniform2f(loc.uRes, live.width, live.height);
+		gl.uniform1f(loc.uTime, t); gl.uniform1f(loc.uDark, dark()); gl.uniform1f(loc.uStrength, strength);
+		gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+	}
+	var strength = 1.0;
+	function snapshot(t) { draw(t); return live.toDataURL('image/png'); }
+	function bake() {
+		frames = [snapshot(3.0), snapshot(9.5), snapshot(17.0)];
+		layersEl.innerHTML = frames.map(function (src, i) { return '<img class="sl-layer sl-l' + (i+1) + '" src="' + src + '" alt="">'; }).join('');
+		stillEl.innerHTML = '<img src="' + frames[0] + '" alt="">';
+	}
+	// perf readout: average frame cost in ms over the last 60 frames
+	var costs = [], readout = document.getElementById('sl-readout');
+	function loop(now) {
+		raf = requestAnimationFrame(loop);
+		if (now - last < 33) return;            // about 30 fps
+		last = now;
+		var t0 = performance.now();
+		draw((now - startT) / 1000);
+		gl.finish && gl.finish();
+		costs.push(performance.now() - t0); if (costs.length > 60) costs.shift();
+		if (readout && costs.length === 60) { var avg = costs.reduce(function (a, b) { return a + b; }) / 60; readout.textContent = 'shader frame: ' + avg.toFixed(2) + ' ms, canvas ' + live.width + 'x' + live.height; }
+	}
+	function stop() { cancelAnimationFrame(raf); raf = 0; }
+	function run() { if (!raf && mode === 'shader' && visible && !hiddenTab && !reduce) raf = requestAnimationFrame(loop); }
+
+	function setMode(m) {
+		mode = m; stop();
+		document.documentElement.dataset.curtain = m;
+		document.querySelectorAll('.sl-bar button[data-m]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.m === m ? 'true' : 'false'); });
+		if (m === 'shader') { if (reduce) draw(6.0); else run(); }
+		if (readout && m !== 'shader') readout.textContent = '';
+	}
+	var ok = init();
+	if (ok) { bake(); ready = true; }
+	else { document.querySelectorAll('.sl-bar button[data-m="shader"], .sl-bar button[data-m="layers"], .sl-bar button[data-m="still"]').forEach(function (b) { b.disabled = true; }); if (readout) readout.textContent = 'WebGL not available here'; }
+
+	document.querySelector('.sl-bar').addEventListener('click', function (e) { var b = e.target.closest('button[data-m]'); if (b && !b.disabled) setMode(b.dataset.m); });
+	var sl = document.getElementById('sl-strength');
+	if (sl) sl.addEventListener('input', function () { strength = +sl.value; if (ready) { bake(); if (mode === 'shader') draw((performance.now() - startT)/1000); } });
+	new MutationObserver(function () { if (ready) { bake(); if (mode === 'shader' && reduce) draw(6.0); } }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+	document.addEventListener('visibilitychange', function () { hiddenTab = document.hidden; if (hiddenTab) stop(); else run(); });
+	if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { visible = en[0].isIntersecting; if (!visible) stop(); else run(); }).observe(live);
+	live.addEventListener('webglcontextlost', function (e) { e.preventDefault(); stop(); });
+	window.addEventListener('resize', function () { if (ready && mode === 'shader') draw((performance.now() - startT)/1000); });
+	var q = new URLSearchParams(location.search).get('m'); setMode(q || 'css');
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', slBoot); else slBoot();
+</script>

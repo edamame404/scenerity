@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import Curtain from '../../components/Curtain.astro';
+import SheerLab from '../../components/SheerLab.astro';
+---
+<Base title="Curtain lab">
+	<Curtain slot="backdrop" />
+	<SheerLab slot="backdrop" />
+	<meta name="robots" content="noindex" />
+	<div class="wrap">
+		<div class="lab-head">
+			<h1>Curtain lab</h1>
+			<p>A sample page to compare four ways of drawing the sheer curtain. Switch with the bar at the bottom. The shader draws everything live; the others are cheaper.</p>
+		</div>
+		<div class="grid">
+			<div class="tile text"><div class="tag"><b>#01 CSS</b><span>current</span></div><h3>Folds as CSS elements</h3><p>Eight fold shapes, an SVG edge warp and blur. Cheap to animate, but edges ignore the folds.</p></div>
+			<div class="tile text"><div class="tag"><b>#02 Still</b><span>baked</span></div><h3>One rendered frame</h3><p>No motion. What a baked image with a soft hem looks like. Zero runtime cost.</p></div>
+			<div class="tile text"><div class="tag"><b>#03 Layers</b><span>transform + opacity</span></div><h3>Three frames, drifting</h3><p>Rendered frames moved only by transform and opacity. No live filter, no live shader.</p></div>
+			<div class="tile text"><div class="tag"><b>#04 Shader</b><span>WebGL</span></div><h3>Live fold field</h3><p>Travelling folds, darker where cloth overlaps, backlit glow, soft hem. The frame cost shows at the bottom.</p></div>
+		</div>
+	</div>
+	<div style="height:64px" aria-hidden="true"></div>
+	<div class="sl-bar" role="group" aria-label="Curtain version">
+		<span class="k">Curtain</span>
+		<button type="button" data-m="css" aria-pressed="false">1 Current CSS</button>
+		<button type="button" data-m="still" aria-pressed="false">2 Still</button>
+		<button type="button" data-m="layers" aria-pressed="false">3 Layers</button>
+		<button type="button" data-m="shader" aria-pressed="false">4 Shader</button>
+		<label class="k" for="sl-strength">Strength</label>
+		<input id="sl-strength" type="range" min="0.5" max="1.8" step="0.05" value="1" />
+		<span class="k" id="sl-readout" aria-live="off"></span>
+	</div>
+</Base>
