@@ -45,13 +45,7 @@
 		"key": "s7",
 		"group": "Shader",
 		"label": "S7 Follows cursor",
-		"desc": "Like S1, but the cloth bulges and ripples away from your pointer, as if you blew on it. Kept exactly as you chose it: broad, soft folds."
-	},
-	{
-		"key": "s8",
-		"group": "Shader",
-		"label": "S8 Cursor, 3D folds",
-		"desc": "S7's pointer response with the developed cloth: folds that meander and fork, soft creases, fine linen texture, sheen."
+		"desc": "Like S1, but the cloth bulges and ripples away from your pointer, as if you blew on it."
 	},
 	{
 		"key": "p1",
@@ -82,11 +76,5 @@
 		"group": "Mix",
 		"label": "M1 Two panels + breeze",
 		"desc": "S3's two overlapping sheer layers behind, P1's real cloth simulation in front."
-	},
-	{
-		"key": "m2",
-		"group": "Mix",
-		"label": "M2 Two panels + cursor",
-		"desc": "S3's two sheer layers with the new 3D folds, both pushed and rippled by your pointer like S7."
 	}
 ]
