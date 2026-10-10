@@ -213,7 +213,8 @@ function slBoot() {
 		p1: { wind: 0.95, gust: 0.35, turb: 0.55, gather: 0.62, strips: 0, drag: 0.9 },
 		p2: { wind: 1.55, gust: 0.8, turb: 0.8, gather: 0.62, strips: 0, drag: 0.9 },
 		p3: { wind: 1.7, gust: 0.7, turb: 0.9, gather: 0.78, strips: 5, drag: 0.9 },
-		p4: { wind: 0.95, gust: 0.35, turb: 0.55, gather: 0.62, strips: 0, drag: 0.9 }
+		p4: { wind: 0.95, gust: 0.35, turb: 0.55, gather: 0.62, strips: 0, drag: 0.9 },
+		m1: { wind: 0.95, gust: 0.35, turb: 0.55, gather: 0.62, strips: 0, drag: 0.9 }
 	};
 	function makeSim(key) {
 		var P = PRESETS[key], n = NX*NY, s = { P: P, n: n, pos: new Float32Array(n*3), prev: new Float32Array(n*3), inv: new Float32Array(n), cons: [], tris: [], t: 0, acc: 0 };
@@ -356,6 +357,7 @@ function slBoot() {
 	function render(now, dt) {
 		mouse.x += (mouse.tx - mouse.x)*0.15; mouse.y += (mouse.ty - mouse.y)*0.15;
 		if (mode === 'p4') { drawFs('glow', (now - startT)/1000); drawCloth(dt, true); }
+		else if (mode === 'm1') { drawFs('s3', (now - startT)/1000); drawCloth(dt, true); }
 		else if (mode[0] === 'p') drawCloth(dt); else drawFs(mode, (now - startT)/1000);
 	}
 	function loop(now) {
@@ -378,7 +380,8 @@ function slBoot() {
 		var note = document.getElementById('sl-note'); if (note && d) note.textContent = d.label + ': ' + d.desc;
 		if (readout) readout.textContent = '';
 		if (m === 'css') return;
-		if (m[0] === 'p') { if (m === 'p4') getFsProgram('glow'); if (!ensureCloth(m)) { if (readout) readout.textContent = 'could not start the simulation'; return; } }
+		if (m === 'm1') { getFsProgram('s3'); if (!ensureCloth(m)) { if (readout) readout.textContent = 'could not start the simulation'; return; } }
+		else if (m[0] === 'p') { if (m === 'p4') getFsProgram('glow'); if (!ensureCloth(m)) { if (readout) readout.textContent = 'could not start the simulation'; return; } }
 		else if (!getFsProgram(m === 'p4' ? 'glow' : m)) { if (readout) readout.textContent = 'shader failed to compile (see console)'; return; }
 		if (reduce) { render(performance.now(), 1/60); } else { last = 0; run(); }
 	}

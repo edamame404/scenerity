@@ -70,5 +70,11 @@
 		"group": "Physics",
 		"label": "P4 Breeze + diffused light",
 		"desc": "The P1 cloth simulation in front of the same shapeless warm glow."
+	},
+	{
+		"key": "m1",
+		"group": "Mix",
+		"label": "M1 Two panels + breeze",
+		"desc": "S3's two overlapping sheer layers behind, P1's real cloth simulation in front."
 	}
 ]
