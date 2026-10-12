@@ -3,6 +3,9 @@
 	"date": "2024-12-01",
 	"place": "Odesa, Truskavets, Vienna",
 	"summary": "Shot on film in 2024 in three cities: Odesa, Truskavets and Vienna.",
+	"camera": "Olympus OM-1n",
+	"lenses": "Zuiko 100mm f/2.8, Zuiko 50mm f/1.4",
+	"film": "Kodak Portra 800 and 400",
 	"photos": [
 		{"file": "01-soldier-claw-machine", "alt": "A soldier with a crutch stands at a lit claw machine holding a large white teddy bear, a queue waiting behind him in the dark", "caption": "Claw machine at night"},
 		{"file": "05-bears", "alt": "Large teddy bears behind glass in neon-lit claw machines", "caption": "Bears behind glass"},

@@ -433,3 +433,9 @@ main { position: relative; z-index: 2; }
 .pager button:hover:not(:disabled) { color: var(--ink); }
 .pager button:disabled { opacity: 0.25; cursor: default; }
 .pg-hint { position: absolute; bottom: 24px; font-size: 10px; letter-spacing: 0.1em; opacity: 0.8; transition: opacity 0.6s; text-transform: uppercase; }
+
+/* camera, lenses and film under an album summary */
+.gear { margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 6px 28px; font: 400 11px/1.5 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; }
+.gear div { display: flex; gap: 8px; }
+.gear dt { color: var(--mute); }
+.gear dd { margin: 0; color: var(--ink); }
