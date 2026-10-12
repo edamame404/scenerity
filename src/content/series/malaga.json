@@ -5,6 +5,9 @@
 	"summary": "Shot on film in Malaga in June 2026.",
 	"camera": "Olympus OM-1n",
 	"lenses": "Zuiko 50mm f/1.4",
+	"text": [
+		"A week in Malaga with my friends."
+	],
 	"photos": [
 		{"file": "01-coffee", "alt": "Paper bags of coffee beans and two small glass grinders on a cafe counter", "caption": "Coffee counter"},
 		{"file": "02-oat-milk", "alt": "Stacked cartons of oat and whole milk in green, lilac and striped packaging under a shelf with a lamp", "caption": "Milk boxes"},
