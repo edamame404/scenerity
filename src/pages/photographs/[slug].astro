@@ -50,10 +50,15 @@ const items = s.photos.map((p) => ({
 				</dl>
 			)}
 			{s.text && s.text.length > 0 && (
-				<details class="series-text">
-					<summary><span>About the series</span></summary>
-					<div class="body">{s.text.map((para) => <p>{para}</p>)}</div>
-				</details>
+				<div class="series-text">
+					<div class="body">{s.text.slice(0, 2).map((para) => <p>{para}</p>)}</div>
+					{s.text.length > 2 && (
+						<details>
+							<summary><span class="more">Read more</span><span class="less">Read less</span></summary>
+							<div class="body">{s.text.slice(2).map((para) => <p>{para}</p>)}</div>
+						</details>
+					)}
+				</div>
 			)}
 		</div>
 		<div class="just">
