@@ -30,7 +30,7 @@ const order = slots.map((sl, i) => ({ sl, k: R() })).sort((a, b) => a.k - b.k).s
 const kinds = ['ring', 'broken', 'splash'];
 const stainsAll = order.map(({ sl }, i) => {
 	const kind = kinds[Math.floor(R() * 3)];
-	const size = 0.2 + R() * 0.12;
+	const size = (0.2 + R() * 0.12) * 0.5;
 	const drops = Array.from({ length: 5 + Math.floor(R() * 7) }, () => {
 		const a = R() * 6.283, d = 86 + R() * 38;
 		return { x: Math.cos(a) * d, y: Math.sin(a) * d, r: 0.9 + R() * R() * 5 };
@@ -42,7 +42,7 @@ const stainsAll = order.map(({ sl }, i) => {
 });
 // when there are several, the right-most one is just a small splash of a stain
 const tiny = stainsAll.length > 1 ? stainsAll.reduce((m, st, k, arr) => (st.x > arr[m].x ? k : m), 0) : -1;
-const stains = stainsAll.map((st, k) => (k === tiny ? { ...st, size: 0.075 } : st));
+const stains = stainsAll.map((st, k) => (k === tiny ? { ...st, size: 0.0375 } : st));
 ---
 <Base title={d.title} description={d.summary} shadows={shadows}>
 	<div class="sheet-tools" role="group" aria-label="Text size">
