@@ -18,17 +18,23 @@ const ratioOf = (file: string) => {
 	const d = (sizes as Record<string, number[]>)[`${entry.id}/${file}`];
 	return d ? d[0] / d[1] : 1.5;
 };
+// a portrait cover gets the next portrait photo beside it
+const photos = [...s.photos];
+const portrait = (file: string) => ratioOf(file) < 1;
+const pairFirst = portrait(photos[0].file) && photos.slice(1).some((x) => portrait(x.file));
+if (pairFirst) { const j = photos.findIndex((x, k) => k > 0 && portrait(x.file)); photos.splice(1, 0, ...photos.splice(j, 1)); }
+const lead = pairFirst ? 2 : 1;   // photos in the opening row
 const rows: { p: (typeof s.photos)[number]; i: number; r: number }[][] = [];
 let cur: (typeof rows)[number] = [];
 let sum = 0;
-s.photos.forEach((p, i) => {
+photos.forEach((p, i) => {
 	const r = ratioOf(p.file);
 	cur.push({ p, i, r });
 	sum += r;
-	if (i === 0 || sum >= 2.7) { rows.push(cur); cur = []; sum = 0; }   // the first photo gets a row of its own, full width
+	if (i === lead - 1 || (i >= lead && sum >= 2.7)) { rows.push(cur); cur = []; sum = 0; }   // the first photo gets a row of its own, full width
 });
 if (cur.length) rows.push(cur);
-const items = s.photos.map((p) => ({
+const items = photos.map((p) => ({
 	src: `/photos/${entry.id}/${p.file}-full.webp`,
 	tile: `/photos/${entry.id}/${p.file}-tile.webp`,
 	alt: p.alt,
@@ -68,8 +74,8 @@ const items = s.photos.map((p) => ({
 				return (
 					<div class="row">
 						{row.map(({ p, i, r }) => (
-							<Tile natural big={i === 0} series={entry.id} file={p.file} index={i}
-								style={`--r:${r.toFixed(4)};--n:${row.length};--s:${sumR.toFixed(4)}${i === 0 ? ';--cap:860px' : ''}`}
+							<Tile natural big={i < lead} series={entry.id} file={p.file} index={i}
+								style={`--r:${r.toFixed(4)};--n:${row.length};--s:${sumR.toFixed(4)}${i < lead ? ';--cap:860px' : ''}`}
 								tag={`#${pad(i + 1)}${p.place ? ' ' + p.place : ''}`} tagRight="Open" title={p.caption} />
 						))}
 					</div>
