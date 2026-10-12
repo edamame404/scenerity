@@ -2,11 +2,19 @@
 	"title": "Occupied Childhood",
 	"date": "2024-12-01",
 	"place": "Odesa, Truskavets, Vienna",
-	"countries": ["Ukraine", "Austria"],
+	"countries": [
+		"Ukraine",
+		"Austria"
+	],
 	"summary": "Photographs of soft toys in Odesa, Truskavets and Vienna, signs of a childhood that war has put out of reach.",
 	"camera": "Olympus OM-1n",
-	"lenses": ["Zuiko 100mm f/2.8", "Zuiko 50mm f/1.4"],
-	"film": ["Kodak Portra 800", "Kodak Portra 400"],
+	"lenses": [
+		"Zuiko 100mm f/2.8",
+		"Zuiko 50mm f/1.4"
+	],
+	"film": [
+		"Kodak Portra 800"
+	],
 	"text": [
 		"I learned what war is in the year I graduated. Since 2014, I've lost fellow journalists, friends, and my land. I can no longer drive to see my grandparents, with whom I spent my childhood, because their city is occupied by Russia.",
 		"My family photos, my toys, and my artworks are occupied too.",
@@ -15,12 +23,89 @@
 		"I had just bought my first real camera. Before that, I had only taken a few photos as a kid. I love these first shots the way I love the early years of my life."
 	],
 	"photos": [
-		{"file": "01-soldier-claw-machine", "alt": "A soldier with a crutch stands at a lit claw machine holding a large white teddy bear, a queue waiting behind him in the dark", "caption": "Claw machine at night"},
-		{"file": "05-bears", "alt": "Large teddy bears behind glass in neon-lit claw machines", "caption": "Bears behind glass"},
-		{"file": "03-husky", "alt": "A plush husky lying on a pile of soft toys inside a claw machine", "caption": "Husky on top"},
-		{"file": "04-chalk-hearts", "alt": "Chalk drawings of a cat, hearts and a star on paving stones, a black shoe at the edge of the frame", "caption": "Chalk on the pavement"},
-		{"file": "02-window-snowflake", "alt": "A white window in a grey stone facade with a paper snowflake on the glass and a heart-shaped shadow inside", "caption": "Paper snowflake"},
-		{"file": "06-red-truck", "alt": "A red delivery truck with two small teddy bears on the dashboard", "caption": "Drivers"},
-		{"file": "07-yellow-box", "alt": "A yellow wall box with a round window showing a small toy horse, graffiti below it", "caption": "Letter box"}
+		{
+			"file": "01-soldier-claw-machine",
+			"alt": "A soldier with a crutch stands at a lit claw machine holding a large white teddy bear, a queue waiting behind him in the dark",
+			"caption": "Claw machine at night",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 100mm f/2.8"
+			],
+			"film": [
+				"Kodak Portra 800"
+			]
+		},
+		{
+			"file": "05-bears",
+			"alt": "Large teddy bears behind glass in neon-lit claw machines",
+			"caption": "Bears behind glass",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 100mm f/2.8"
+			],
+			"film": [
+				"Kodak Portra 800"
+			]
+		},
+		{
+			"file": "03-husky",
+			"alt": "A plush husky lying on a pile of soft toys inside a claw machine",
+			"caption": "Husky on top",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 800"
+			]
+		},
+		{
+			"file": "04-chalk-hearts",
+			"alt": "Chalk drawings of a cat, hearts and a star on paving stones, a black shoe at the edge of the frame",
+			"caption": "Chalk on the pavement",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 800"
+			]
+		},
+		{
+			"file": "02-window-snowflake",
+			"alt": "A white window in a grey stone facade with a paper snowflake on the glass and a heart-shaped shadow inside",
+			"caption": "Paper snowflake",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 800"
+			]
+		},
+		{
+			"file": "06-red-truck",
+			"alt": "A red delivery truck with two small teddy bears on the dashboard",
+			"caption": "Drivers",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 800"
+			]
+		},
+		{
+			"file": "07-yellow-box",
+			"alt": "A yellow wall box with a round window showing a small toy horse, graffiti below it",
+			"caption": "Letter box",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 800"
+			]
+		}
 	]
 }
