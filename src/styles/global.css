@@ -439,3 +439,8 @@ main { position: relative; z-index: 2; }
 .gear div { display: flex; gap: 8px; }
 .gear dt { color: var(--mute); }
 .gear dd { margin: 0; color: var(--ink); }
+
+/* the artist's text under an album */
+.series-text { margin: 72px auto 24px; }
+.series-text .label { margin-bottom: 18px; }
+.series-text .body p { font: 400 17px/1.8 var(--prose); color: var(--body-ink); margin: 0 0 1.3em; }

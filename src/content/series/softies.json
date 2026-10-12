@@ -6,6 +6,13 @@
 	"camera": "Olympus OM-1n",
 	"lenses": "Zuiko 100mm f/2.8, Zuiko 50mm f/1.4",
 	"film": "Kodak Portra 800 and 400",
+	"text": [
+		"I learned what war is in the year I graduated. Since 2014, I've lost fellow journalists, friends, and my land. I can no longer drive to see my grandparents, with whom I spent my childhood, because their city is occupied by Russia.",
+		"My family photos, my toys, and my artworks are occupied too.",
+		"So I keep seeing these soft things everywhere around me: teddy bears behind glass, a plush husky waiting to be won, toys on a dashboard. Like the chalk hearts on the pavement near my home in Odesa, these signs of childhood are always close but just out of reach, like a prize that slips from the claw at the last moment.",
+		"The photos you see were taken in 2024, when I left home because Odesa was being attacked by missiles and drones several times a day and the electricity was off. I went to Truskavets, Ukraine's hub for the medical, physical, and psychological rehabilitation of military veterans. In the evenings, its streets glow with claw machines, and wounded soldiers walk among them.",
+		"I had just bought my first real camera. Before that, I had only taken a few photos as a kid. I love these first shots the way I love the early years of my life."
+	],
 	"photos": [
 		{"file": "01-soldier-claw-machine", "alt": "A soldier with a crutch stands at a lit claw machine holding a large white teddy bear, a queue waiting behind him in the dark", "caption": "Claw machine at night"},
 		{"file": "05-bears", "alt": "Large teddy bears behind glass in neon-lit claw machines", "caption": "Bears behind glass"},
