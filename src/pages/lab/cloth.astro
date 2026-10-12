@@ -7,13 +7,13 @@ import Base from '../../layouts/Base.astro';
 	<div class="wrap">
 		<div class="lab-head">
 			<h1>Cloth lab</h1>
-			<p>A real cloth simulation of a sheer curtain: 44 x 64 threads joined by springs, hung from a rod, gathered at the top so it pleats by itself, and pushed by a gusty wind from the right. It hangs from above the screen, so only the cloth, its side edges and its hem corners are in view.</p>
+			<p>A real cloth simulation of a sheer curtain: 60 x 76 threads joined by springs, hung from a rod, gathered at the top so it pleats by itself, and pushed by a gusty wind from the right. It hangs from above the screen, so only the cloth, its side edges and its hem corners are in view.</p>
 		</div>
 	</div>
 	<div class="cl-bar" role="group" aria-label="Cloth controls">
 		<label>Wind <input id="cl-wind" type="range" min="0" max="2" step="0.05" value="1" /></label>
 		<label>Gusts <input id="cl-gust" type="range" min="0" max="2" step="0.05" value="1" /></label>
-		<label>Gather <input id="cl-gather" type="range" min="0.35" max="0.9" step="0.01" value="0.55" /></label>
+		<label>Gather <input id="cl-gather" type="range" min="0.35" max="0.9" step="0.01" value="0.42" /></label>
 		<button type="button" id="cl-puff">Gust now</button>
 		<button type="button" id="cl-reset">Reset</button>
 		<button type="button" id="cl-pause" aria-pressed="false">Pause</button>
@@ -39,9 +39,9 @@ import Base from '../../layouts/Base.astro';
 	const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 	const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
 
-	const W = 44, H = 64;                 // threads across and down
+	const W = 60, H = 76;                 // threads across and down
 	const N = W * H;
-	const P = { wind: 1, gust: 1, gather: 0.55 };
+	const P = { wind: 1, gust: 1, gather: 0.42 };
 
 	const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'low-power' });
 	renderer.setClearColor(0x000000, 0);
@@ -79,7 +79,10 @@ import Base from '../../layouts/Base.astro';
 		float slub = vn(vec2(g.x*0.05, g.y*0.4)) + vn(vec2(g.x*0.4, g.y*0.05));
 		float tx = smoothstep(0.2, 0.5, abs(fract(g.x + (slub-1.0)*0.2) - 0.5));
 		float ty = smoothstep(0.2, 0.5, abs(fract(g.y + (slub-1.0)*0.2) - 0.5));
-		float weave = 0.9 + 0.2*(1.0 - 0.5*tx - 0.5*ty);
+		float fw = fwidth(g.x) + fwidth(g.y);
+		float wv = 1.0 - smoothstep(0.25, 0.8, fw);   // fade the weave out where it would alias
+		float weave = 1.0 + (0.36*(1.0 - 0.5*tx - 0.5*ty) - 0.18 + 0.30*(slub - 1.0))*wv;
+		float crease = smoothstep(0.015, 0.14, length(fwidth(n)));
 		// edges: hem at the bottom, selvedges at the sides, heading tape at the top
 		float ex = min(vUv.x, 1.0 - vUv.x), ey = vUv.y;
 		float hem = 0.0;
@@ -90,7 +93,7 @@ import Base from '../../layouts/Base.astro';
 		float topLine = exp(-pow((vUv.y - 0.945)/0.004, 2.0));
 		float band = clamp(hem*0.55 + side*0.45 + top*0.55 + (hemLine + sideLine + topLine)*0.35, 0.0, 1.0);
 		// opacity: thin face on, thicker where the cloth turns edge on or folds over itself
-		float a = 0.055 + 0.30*pow(1.0 - facing, 1.5) + 0.15*(1.0 - diff);
+		float a = 0.05 + 0.34*pow(1.0 - facing, 1.3) + 0.18*(1.0 - diff) + crease*0.16;
 		a = a*weave + band*0.30;
 		vec3 col;
 		if (uDark < 0.5) {
@@ -112,7 +115,7 @@ import Base from '../../layouts/Base.astro';
 		Wc = narrow ? 3.0 : 4.8; Hc = halfH_ * 2 + 0.55;
 		const g = P.gather, gs = (Wc * g) / (W - 1), dx = Wc / (W - 1), dy = Hc / (H - 1);
 		const rodRight = halfW - (narrow ? 0.1 : 0.25), rodLeft = rodRight - Wc * g, rodY = halfH + 0.6;   // the rod and the gathered top stay above the screen
-		const pleatCols = 7, lam = pleatCols * gs, amp = lam * 0.29;
+		const pleatCols = 5, lam = pleatCols * gs, amp = lam * 0.29;
 		for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
 			const k = (j * W + i) * 3;
 			pos[k] = rodLeft + i * gs; pos[k + 1] = rodY - j * dy * 0.985;
@@ -130,14 +133,14 @@ import Base from '../../layouts/Base.astro';
 			if (i + 1 < W) add(a, a + 1, 1);
 			if (j + 1 < H) add(a, a + W, 1);
 			if (i + 1 < W && j + 1 < H) { add(a, a + W + 1, 0.6); add(a + 1, a + W, 0.6); }
-			if (i + 2 < W) add(a, a + 2, 0.12);
-			if (j + 2 < H) add(a, a + 2 * W, 0.12);
+			if (i + 2 < W) add(a, a + 2, 0.05);
+			if (j + 2 < H) add(a, a + 2 * W, 0.05);
 		}
 		if (mesh) { scene.remove(mesh); geo.dispose(); }
 		if (rod) { scene.remove(rod); }
 		geo = new THREE.PlaneGeometry(1, 1, W - 1, H - 1);
 		geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(pos), 3).setUsage(THREE.DynamicDrawUsage));
-		mat = mat || new THREE.ShaderMaterial({ vertexShader: vert, fragmentShader: frag, transparent: true, side: THREE.DoubleSide, depthWrite: false, uniforms: { uDark: { value: 0 }, uGrid: { value: new THREE.Vector2(W * 1.3, H * 1.3) } } });
+		mat = mat || new THREE.ShaderMaterial({ vertexShader: vert, fragmentShader: frag, transparent: true, side: THREE.DoubleSide, depthWrite: false, uniforms: { uDark: { value: 0 }, uGrid: { value: new THREE.Vector2(W * 2.4, H * 2.4) } } });
 		mesh = new THREE.Mesh(geo, mat); mesh.frustumCulled = false; scene.add(mesh);
 		// the rod, its rings and the finials
 		rod = new THREE.Group();
@@ -171,8 +174,8 @@ import Base from '../../layouts/Base.astro';
 	const tmp = [0, 0, 0];
 	function physics(dt: number) {
 		// wind and gravity as accelerations
-		for (let k = 0; k < N * 3; k += 3) { acc[k] = 0; acc[k + 1] = -4.2; acc[k + 2] = 0; }
-		const K = 240;
+		for (let k = 0; k < N * 3; k += 3) { acc[k] = 0; acc[k + 1] = -3.6; acc[k + 2] = 0; }
+		const K = 270;
 		for (let j = 0; j < H - 1; j++) for (let i = 0; i < W - 1; i++) {
 			const a = (j * W + i) * 3, b = a + 3, c = a + W * 3, d = c + 3;
 			for (let tri = 0; tri < 2; tri++) {
@@ -209,7 +212,7 @@ import Base from '../../layouts/Base.astro';
 			}
 		}
 		// verlet
-		const damp = 0.993, dt2 = dt * dt;
+		const damp = 0.9955, dt2 = dt * dt;
 		for (let n = 0; n < N; n++) {
 			if (pinned[n]) continue;
 			const k = n * 3;
