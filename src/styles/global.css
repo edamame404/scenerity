@@ -28,7 +28,10 @@ body {
 a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
 img, video { max-width: 100%; display: block; }
-::selection { background: var(--ink); color: var(--paper); }
+::selection { background: #262626; color: #fdfaf4; }
+::-moz-selection { background: #262626; color: #fdfaf4; }
+[data-theme='dark'] ::selection { background: #ece6d8; color: #1a1a1a; }
+[data-theme='dark'] ::-moz-selection { background: #ece6d8; color: #1a1a1a; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
 .wrap { max-width: var(--page); margin: 0 auto; padding: 0 var(--gutter); }
@@ -373,8 +376,8 @@ main { position: relative; z-index: 2; }
 @media (max-width: 560px) { .typed { font-size: 14.5px; } .sheet { padding-left: calc(var(--sw) * 0.17); padding-right: calc(var(--sw) * 0.07); } }
 @media print { .sheet-wrap { filter: none; transform: none; } }
 /* selecting text on the sheet: a soft, even, see-through highlight like a marker, text stays dark */
-.sheet ::selection { background: rgba(181, 181, 181, 0.32); color: #222222; text-shadow: none; }
-.sheet ::-moz-selection { background: rgba(181, 181, 181, 0.32); color: #222222; }
+.sheet ::selection { background: #262626; color: #fdfaf4; text-shadow: none; }
+.sheet ::-moz-selection { background: #262626; color: #fdfaf4; }
 
 /* text size controls for the thought sheet */
 .sheet-tools { width: var(--sw, min(680px, calc(100vw - 24px))); margin: 28px auto -22px; display: flex; justify-content: flex-end; gap: 6px; position: relative; z-index: 1; }
@@ -396,8 +399,8 @@ main { position: relative; z-index: 2; }
 		radial-gradient(130% 90% at 30% 10%, rgba(245, 245, 245, 0.025), transparent 60%),
 		linear-gradient(100deg, rgba(255, 255, 255, 0.03), transparent 12%, transparent 88%, rgba(0, 0, 0, 0.25)); }
 .sheet-wrap[data-inv] .sheet::before { box-shadow: inset 0 0 0 1px rgba(241, 241, 241, 0.1); opacity: 0.12; }
-.sheet-wrap[data-inv] .sheet ::selection { background: rgba(181, 181, 181, 0.34); color: #e7e7e7; }
-.sheet-wrap[data-inv] .sheet ::-moz-selection { background: rgba(181, 181, 181, 0.34); color: #e7e7e7; }
+.sheet-wrap[data-inv] .sheet ::selection { background: #ece6d8; color: #1a1a1a; }
+.sheet-wrap[data-inv] .sheet ::-moz-selection { background: #ece6d8; color: #1a1a1a; }
 
 /* coffee stains: lie on the paper like dried drink, darker at the rim; they darken the type under them, never hide it */
 .sheet { overflow: hidden; }
