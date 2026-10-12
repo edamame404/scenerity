@@ -22,8 +22,8 @@ const series = defineCollection({
 		place: z.string().optional(),
 		summary: z.string(),
 		camera: z.string().optional(),
-		lenses: z.string().optional(),
-		film: z.string().optional(),
+		lenses: z.union([z.string(), z.array(z.string())]).optional(),
+		film: z.union([z.string(), z.array(z.string())]).optional(),
 		text: z.array(z.string()).optional(),
 		draft: z.boolean().default(false),
 		photos: z.array(

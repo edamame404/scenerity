@@ -14,14 +14,15 @@ interface Props {
 	natural?: boolean;
 	big?: boolean;
 	style?: string;
+	tags?: string[];
 }
-const { href, series, file, tag, tagRight, title, text, kind, index, natural = false, big = false, style } = Astro.props;
+const { href, series, file, tag, tagRight, title, text, kind, index, natural = false, big = false, style, tags } = Astro.props;
 const base = series && file ? `/photos/${series}/${file}` : null;
 const dim = natural && series && file ? (sizes as Record<string, number[]>)[`${series}/${file}`] : null;
 const ratio = dim ? `${dim[0]} / ${dim[1]}` : undefined;
 const Tag = href ? 'a' : 'button';
 ---
-<Tag class:list={['tile', { text: !base }]} href={href} type={href ? undefined : 'button'} data-index={index} style={style}>
+<Tag class:list={['tile', { text: !base }]} href={href} type={href ? undefined : 'button'} data-index={index} data-tags={tags ? tags.join('|') : undefined} style={style}>
 	<div class="tag"><b>{tag}</b><span>{tagRight}</span></div>
 	{kind && <div class="kind">{kind}</div>}
 	{base && (

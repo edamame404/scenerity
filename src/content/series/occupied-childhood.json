@@ -4,8 +4,8 @@
 	"place": "Odesa, Truskavets, Vienna",
 	"summary": "Shot on film in 2024 in three cities: Odesa, Truskavets and Vienna.",
 	"camera": "Olympus OM-1n",
-	"lenses": "Zuiko 100mm f/2.8, Zuiko 50mm f/1.4",
-	"film": "Kodak Portra 800 and 400",
+	"lenses": ["Zuiko 100mm f/2.8", "Zuiko 50mm f/1.4"],
+	"film": ["Kodak Portra 800", "Kodak Portra 400"],
 	"text": [
 		"I learned what war is in the year I graduated. Since 2014, I've lost fellow journalists, friends, and my land. I can no longer drive to see my grandparents, with whom I spent my childhood, because their city is occupied by Russia.",
 		"My family photos, my toys, and my artworks are occupied too.",
