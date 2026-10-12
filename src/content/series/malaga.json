@@ -3,13 +3,10 @@
 	"date": "2026-06-05",
 	"dateEnd": "2026-06-11",
 	"place": "Malaga",
-	"summary": "Shot on film in Malaga in June 2026.",
+	"summary": "A week in Malaga with my friends.",
 	"camera": "Olympus OM-1n",
 	"lenses": ["Zuiko 50mm f/1.4"],
 	"film": ["Kodak Gold 200"],
-	"text": [
-		"A week in Malaga with my friends."
-	],
 	"photos": [
 		{"file": "05-pizza-caps", "alt": "The edge of a pizza in a box and two beer bottle caps, Victoria and San Miguel, on grey ground", "caption": "Two caps"},
 		{"file": "01-coffee", "alt": "Paper bags of coffee beans and two small glass grinders on a cafe counter", "caption": "Coffee counter"},
