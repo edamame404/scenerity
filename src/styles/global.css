@@ -1,8 +1,8 @@
 :root {
 	/* warm paper, like a reading light at dawn */
 	--paper: #f6efe2;
-	--card: rgba(255, 255, 255, 0.35);
-	--card-solid: #f9f5ec;
+	--card: var(--paper);
+	--card-solid: var(--paper);
 	--ink: #1c160e;
 	--mute: #64553f;
 	--body-ink: #4b3f2f;
