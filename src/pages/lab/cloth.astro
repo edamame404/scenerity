@@ -82,8 +82,8 @@ import Base from '../../layouts/Base.astro';
 		float weave = 0.9 + 0.2*(1.0 - 0.5*tx - 0.5*ty);
 		// edges: hem at the bottom, selvedges at the sides, heading tape at the top
 		float ex = min(vUv.x, 1.0 - vUv.x), ey = vUv.y;
-		float hem = smoothstep(0.045, 0.0, ey);
-		float hemLine = exp(-pow((ey - 0.045)/0.004, 2.0));
+		float hem = 0.0;
+		float hemLine = 0.0;
 		float side = smoothstep(0.014, 0.0, ex);
 		float sideLine = exp(-pow((ex - 0.016)/0.0025, 2.0));
 		float top = smoothstep(0.945, 0.985, vUv.y);
@@ -109,7 +109,7 @@ import Base from '../../layouts/Base.astro';
 		renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); renderer.setSize(w, hgt, false);
 		const halfH_ = Math.tan((camera.fov * Math.PI) / 360) * camera.position.z; halfH = halfH_; halfW = halfH_ * aspect;
 		const narrow = aspect < 1;
-		Wc = narrow ? 2.4 : 3.7; Hc = halfH_ * 2 + 0.15;
+		Wc = narrow ? 3.0 : 4.8; Hc = halfH_ * 2 + 0.55;
 		const g = P.gather, gs = (Wc * g) / (W - 1), dx = Wc / (W - 1), dy = Hc / (H - 1);
 		const rodRight = halfW - (narrow ? 0.1 : 0.25), rodLeft = rodRight - Wc * g, rodY = halfH + 0.6;   // the rod and the gathered top stay above the screen
 		const pleatCols = 7, lam = pleatCols * gs, amp = lam * 0.29;
