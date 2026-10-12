@@ -1,13 +1,13 @@
 :root {
 	/* warm paper, like a reading light at dawn */
-	--paper: #efeae0;
+	--paper: #f0e6d6;
 	--card: var(--paper);
 	--card-solid: var(--paper);
 	--ink: #1c160e;
 	--mute: #64553f;
 	--body-ink: #4b3f2f;
 	--title-ink: #2a2116;
-	--rule: #cfbe9f;
+	--rule: #d2b48c;
 	--display: 'Inconsolata Variable', ui-monospace, Menlo, monospace;
 	--head: 'Lekton', 'Inconsolata Variable', monospace;
 	--ui: 'Inconsolata Variable', ui-monospace, Menlo, monospace;
