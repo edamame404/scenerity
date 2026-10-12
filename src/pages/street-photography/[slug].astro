@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Tile from '../../components/Tile.astro';
-import { fmt, fmtRange, list, pad } from '../../lib';
+import { fmtRange, orderPhotos, albumMeta, photoMeta, ratioOf, pad } from '../../lib';
 import sizes from '../../data/photo-sizes.json';
 
 export async function getStaticPaths() {
@@ -14,21 +14,14 @@ const pick = <T,>(opts: T[], key: string) => opts[[...key].reduce((h, c) => (h *
 const shadows = ['w'];       // window light, for every photo series (the index page has the flowers)
 const s = entry.data;
 // justified rows: add photos until the row's combined aspect ratio is wide enough
-const ratioOf = (file: string) => {
-	const d = (sizes as Record<string, number[]>)[`${entry.id}/${file}`];
-	return d ? d[0] / d[1] : 1.5;
-};
-// a portrait cover gets the next portrait photo beside it
-const photos = [...s.photos];
-const portrait = (file: string) => ratioOf(file) < 1;
-const pairFirst = portrait(photos[0].file) && photos.slice(1).some((x) => portrait(x.file));
-if (pairFirst) { const j = photos.findIndex((x, k) => k > 0 && portrait(x.file)); photos.splice(1, 0, ...photos.splice(j, 1)); }
-const lead = pairFirst ? 2 : 1;   // photos in the opening row
+const photos = orderPhotos(entry.id, s.photos);
+const lead = photos.length > 2 && ratioOf(entry.id, photos[0].file) < 1 && ratioOf(entry.id, photos[1].file) < 1 ? 2 : 1;   // photos in the opening row
+const meta = albumMeta(s);
 const rows: { p: (typeof s.photos)[number]; i: number; r: number }[][] = [];
 let cur: (typeof rows)[number] = [];
 let sum = 0;
 photos.forEach((p, i) => {
-	const r = ratioOf(p.file);
+	const r = ratioOf(entry.id, p.file);
 	cur.push({ p, i, r });
 	sum += r;
 	if (i === lead - 1 || (i >= lead && sum >= 2.7)) { rows.push(cur); cur = []; sum = 0; }   // the first photo gets a row of its own, full width
@@ -39,7 +32,7 @@ const items = photos.map((p) => ({
 	tile: `/photos/${entry.id}/${p.file}-tile.webp`,
 	alt: p.alt,
 	caption: p.caption,
-	place: p.place ?? '',
+	place: (() => { const m = photoMeta(s, p); return [p.place ?? m.city[0], m.camera.join(', '), m.lenses.join(', '), m.film.join(', ')].filter(Boolean).join(' / '); })(),
 }));
 ---
 <Base title={s.title} description={s.summary} shadows={shadows}>
@@ -48,12 +41,12 @@ const items = photos.map((p) => ({
 			<div class="label crumb"><a href="/street-photography/">Street photography</a> / {fmtRange(s.date, s.dateEnd)}{s.place ? ` / ${s.place}` : ''}</div>
 			<h1>{s.title}</h1>
 			<p>{s.summary}</p>
-			{(s.camera || s.lenses || s.film || s.countries.length > 0) && (
+			{(meta.country.length + meta.camera.length + meta.lenses.length + meta.film.length > 0) && (
 				<dl class="gear">
-					{s.countries.length > 0 && <div><dt>{s.countries.length > 1 ? 'Countries' : 'Country'}</dt><dd>{s.countries.join(', ')}</dd></div>}
-					{s.camera && <div><dt>Camera</dt><dd>{s.camera}</dd></div>}
-					{s.lenses && <div><dt>{list(s.lenses).length > 1 ? 'Lenses' : 'Lens'}</dt><dd>{list(s.lenses).join(', ')}</dd></div>}
-					{s.film && <div><dt>Film</dt><dd>{list(s.film).join(', ')}</dd></div>}
+					{meta.country.length > 0 && <div><dt>{meta.country.length > 1 ? 'Countries' : 'Country'}</dt><dd>{meta.country.join(', ')}</dd></div>}
+					{meta.camera.length > 0 && <div><dt>{meta.camera.length > 1 ? 'Cameras' : 'Camera'}</dt><dd>{meta.camera.join(', ')}</dd></div>}
+					{meta.lenses.length > 0 && <div><dt>{meta.lenses.length > 1 ? 'Lenses' : 'Lens'}</dt><dd>{meta.lenses.join(', ')}</dd></div>}
+					{meta.film.length > 0 && <div><dt>Film</dt><dd>{meta.film.join(', ')}</dd></div>}
 				</dl>
 			)}
 			{s.text && s.text.length > 0 && (

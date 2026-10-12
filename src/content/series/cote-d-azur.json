@@ -1,27 +1,268 @@
 {
 	"title": "Côte d'Azur",
 	"date": "2026-07-01",
-	"place": "Nice",
-	"countries": ["France"],
-	"camera": "Olympus O-Product",
-	"film": ["Ilford HP5 Plus 400", "Kodak Portra 160"],
-	"summary": "Gardens, alleys and sea on the Côte d'Azur, summer 2026.",
+	"place": "Côte d'Azur",
+	"countries": [
+		"France",
+		"Italy"
+	],
+	"film": [
+		"Ilford HP5 Plus 400",
+		"Kodak Portra 160"
+	],
+	"summary": "Gardens, alleys, rooftops and sea on the Côte d'Azur, summer 2026.",
 	"photos": [
-		{"file": "01-suitcase", "alt": "A woman in a turquoise ruffled dress pulling a red suitcase across a pebble mosaic, seen from above", "caption": "Arrival"},
-		{"file": "02-crochet-flowers", "alt": "A crocheted curtain of pink, lilac and teal flowers hanging under a worn stone arch, bougainvillea above", "caption": "Crochet curtain"},
-		{"file": "03-cat-shelter", "alt": "A pink wooden shelter for street cats with a cat-head scratching pad on top", "caption": "Cat house"},
-		{"file": "04-green-shutter", "alt": "A green louvred shutter and a white wrought iron window grille in hard sunlight, olive branches at the left", "caption": "Shutter and iron"},
-		{"file": "05-alley", "alt": "A narrow alley in black and white leading to a gated arch, ceramic plates on the wall and a bead curtain in the window above", "caption": "Alley with plates"},
-		{"file": "06-agave", "alt": "A large agave rosette with a flowering shrub behind it", "caption": "Agave"},
-		{"file": "07-cactus", "alt": "Two columns of euphorbia with red flower tips against palms and sky", "caption": "Red tips"},
-		{"file": "08-statue", "alt": "A white statue of a woman in a rock niche, framed by vines and ferns", "caption": "Garden statue"},
-		{"file": "09-bamboo-shadow", "alt": "Shadow of bamboo leaves on a pale plaster wall, black and white", "caption": "Shadow"},
-		{"file": "10-cafe-table", "alt": "A small white cafe table and folding chairs in a sunlit stepped lane, black and white", "caption": "Empty terrace"},
-		{"file": "11-tiled-stairs", "alt": "A narrow staircase with patterned ceramic tiles on every riser and a handrail, black and white", "caption": "Tiled stairs"},
-		{"file": "12-swimmer", "alt": "A swimmer seen from behind in calm open water, a headland on the horizon, black and white", "caption": "Swimmer"},
-		{"file": "13-cat-on-wall", "alt": "A cat's ears and eyes peeking over the top of a dark wall against a pale sky, black and white", "caption": "Cat on the wall"},
-		{"file": "14-foot-in-surf", "alt": "A bare foot in a sandal on a pebble beach as foam from a wave washes in, seen from above, black and white", "caption": "Foam"},
-		{"file": "15-wave-rocks", "alt": "A wave breaking against a rock on a pebble shore, black and white", "caption": "Wave and rock"},
-		{"file": "16-beach-stairs", "alt": "Metal steps with cable railings leading down onto a pebble beach, black and white", "caption": "Steps to the beach"}
+		{
+			"file": "01-suitcase",
+			"alt": "A woman in a turquoise ruffled dress pulling a red suitcase across a pebble mosaic, seen from above",
+			"caption": "Arrival",
+			"place": "Menton",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 100mm f/2.8"
+			],
+			"film": [
+				"Kodak Gold 200"
+			],
+			"country": "France"
+		},
+		{
+			"file": "02-crochet-flowers",
+			"alt": "A crocheted curtain of pink, lilac and teal flowers hanging under a worn stone arch, bougainvillea above",
+			"caption": "Crochet curtain",
+			"country": "France"
+		},
+		{
+			"file": "03-cat-shelter",
+			"alt": "A pink wooden shelter for street cats with a cat-head scratching pad on top",
+			"caption": "Cat house",
+			"country": "France"
+		},
+		{
+			"file": "04-green-shutter",
+			"alt": "A green louvred shutter and a white wrought iron window grille in hard sunlight, olive branches at the left",
+			"caption": "Shutter and iron",
+			"country": "France"
+		},
+		{
+			"file": "05-alley",
+			"alt": "A narrow alley in black and white leading to a gated arch, ceramic plates on the wall and a bead curtain in the window above",
+			"caption": "Alley with plates",
+			"country": "France"
+		},
+		{
+			"file": "06-agave",
+			"alt": "A large agave rosette with a flowering shrub behind it",
+			"caption": "Agave",
+			"place": "Giardini Botanici Hanbury",
+			"country": "Italy"
+		},
+		{
+			"file": "07-cactus",
+			"alt": "Two columns of euphorbia with red flower tips against palms and sky",
+			"caption": "Red tips",
+			"place": "Giardini Botanici Hanbury",
+			"country": "Italy"
+		},
+		{
+			"file": "08-statue",
+			"alt": "A white statue of a woman in a rock niche, framed by vines and ferns",
+			"caption": "Garden statue",
+			"place": "Giardini Botanici Hanbury",
+			"country": "Italy"
+		},
+		{
+			"file": "09-bamboo-shadow",
+			"alt": "Shadow of bamboo leaves on a pale plaster wall, black and white",
+			"caption": "Shadow",
+			"country": "France"
+		},
+		{
+			"file": "10-cafe-table",
+			"alt": "A small white cafe table and folding chairs in a sunlit stepped lane, black and white",
+			"caption": "Empty terrace",
+			"place": "Roquebrune-Cap-Martin",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Gold 200"
+			],
+			"country": "France"
+		},
+		{
+			"file": "11-tiled-stairs",
+			"alt": "A narrow staircase with patterned ceramic tiles on every riser and a handrail, black and white",
+			"caption": "Tiled stairs",
+			"country": "France"
+		},
+		{
+			"file": "12-swimmer",
+			"alt": "A swimmer seen from behind in calm open water, a headland on the horizon, black and white",
+			"caption": "Swimmer",
+			"place": "Nice",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			],
+			"country": "France"
+		},
+		{
+			"file": "13-cat-on-wall",
+			"alt": "A cat's ears and eyes peeking over the top of a dark wall against a pale sky, black and white",
+			"caption": "Cat on the wall",
+			"place": "Nice",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			],
+			"country": "France"
+		},
+		{
+			"file": "14-foot-in-surf",
+			"alt": "A bare foot in a sandal on a pebble beach as foam from a wave washes in, seen from above, black and white",
+			"caption": "Foam",
+			"place": "Nice",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			],
+			"country": "France"
+		},
+		{
+			"file": "15-wave-rocks",
+			"alt": "A wave breaking against a rock on a pebble shore, black and white",
+			"caption": "Wave and rock",
+			"place": "Nice",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			],
+			"country": "France"
+		},
+		{
+			"file": "16-beach-stairs",
+			"alt": "Metal steps with cable railings leading down onto a pebble beach, black and white",
+			"caption": "Steps to the beach",
+			"place": "Nice",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			],
+			"country": "France"
+		},
+		{
+			"file": "17-table-for-two",
+			"alt": "Two turquoise folding chairs and a small table in a sunlit lane under a blooming plumbago, a pink house at the end",
+			"caption": "Table for two",
+			"place": "Roquebrune-Cap-Martin",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Gold 200"
+			],
+			"country": "France"
+		},
+		{
+			"file": "18-ivy-window",
+			"alt": "A dark wooden window half hidden behind sunlit ivy leaves",
+			"caption": "Ivy window",
+			"place": "Roquebrune-Cap-Martin",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Gold 200"
+			],
+			"country": "France"
+		},
+		{
+			"file": "19-bell-tower",
+			"alt": "An orange bell tower above terracotta roofs, wooded hills and a hazy sea beyond",
+			"caption": "Bell tower",
+			"place": "Roquebrune-Cap-Martin",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Gold 200"
+			],
+			"country": "France"
+		},
+		{
+			"file": "20-honesty",
+			"alt": "Papery translucent seed pods of honesty on thin stems against soft green foliage",
+			"caption": "Honesty",
+			"place": "Roquebrune-Cap-Martin",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Gold 200"
+			],
+			"country": "France"
+		},
+		{
+			"file": "21-through-the-screen",
+			"alt": "Sunlit leaves seen out of focus through a fine window mesh",
+			"caption": "Through the screen",
+			"place": "Roquebrune-Cap-Martin",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Gold 200"
+			],
+			"country": "France"
+		},
+		{
+			"file": "22-roofs-and-sea",
+			"alt": "Terracotta roofs stepping down to a turquoise sea, terraces with potted plants and a white parasol",
+			"caption": "Roofs and sea",
+			"place": "Roquebrune-Cap-Martin",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Gold 200"
+			],
+			"country": "France"
+		},
+		{
+			"file": "23-window-to-the-sea",
+			"alt": "A stone window frame looking down to a blue sea and a small white boat, a sprig of green at the corner",
+			"caption": "Window to the sea",
+			"place": "Roquebrune-Cap-Martin",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Gold 200"
+			],
+			"country": "France"
+		},
+		{
+			"file": "24-through-the-wall",
+			"alt": "A rough stone opening framing a pine forest and a hillside, one white house below",
+			"caption": "Through the wall",
+			"place": "Roquebrune-Cap-Martin",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Gold 200"
+			],
+			"country": "France"
+		}
 	]
 }

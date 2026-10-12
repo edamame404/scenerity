@@ -3,17 +3,64 @@
 	"date": "2026-09-26",
 	"dateEnd": "2026-10-02",
 	"place": "Côte d'Azur, Sanremo",
-	"countries": ["France", "Italy"],
+	"countries": [
+		"France",
+		"Italy"
+	],
 	"summary": "Late afternoon light on boats, glass and sand along the Côte d'Azur and the Ligurian coast.",
 	"camera": "Fujifilm X-T3",
-	"lenses": ["Fujinon 18-55mm f/2.8-4"],
+	"lenses": [
+		"Fujinon 18-55mm f/2.8-4"
+	],
 	"photos": [
-		{"file": "02-glass-shadow", "alt": "A wine glass casting a long shadow across a pale wooden table, a camcorder lens and a green glass at the edge of the frame", "caption": "Glass and shadow"},
-		{"file": "01-catamaran", "alt": "The stern of a white catamaran with sunlit ripples of reflected water moving across its hull, dark water below", "caption": "Reflections on the hull"},
-		{"file": "03-bench", "alt": "A cast iron bench with an ornate back in low sun against a yellow plaster wall, its shadow on the wall", "caption": "Bench in the last sun"},
-		{"file": "04-silhouettes", "alt": "Two silhouetted walkers on a rocky shore with the low sun and the sea behind them, black and white", "caption": "Walkers against the sun"},
-		{"file": "05-ferry", "alt": "A small white ferry crossing a bay framed by an old stone tower with orange buoys, a hillside of villas behind", "caption": "Ferry across the bay"},
-		{"file": "06-boat-at-sunset", "alt": "A small boat in silhouette on glittering water, a hazy coastline and mountains under a peach sky", "caption": "Small boat, peach sky"},
-		{"file": "07-beach-sanremo", "alt": "A curved beach with closed striped umbrellas and a few swimmers, a marina with masts behind", "caption": "Beach, Sanremo"}
+		{
+			"file": "02-glass-shadow",
+			"alt": "A wine glass casting a long shadow across a pale wooden table, a camcorder lens and a green glass at the edge of the frame",
+			"caption": "Glass and shadow",
+			"place": "Villefranche-sur-Mer",
+			"country": "France"
+		},
+		{
+			"file": "01-catamaran",
+			"alt": "The stern of a white catamaran with sunlit ripples of reflected water moving across its hull, dark water below",
+			"caption": "Reflections on the hull",
+			"place": "Villefranche-sur-Mer",
+			"country": "France"
+		},
+		{
+			"file": "03-bench",
+			"alt": "A cast iron bench with an ornate back in low sun against a yellow plaster wall, its shadow on the wall",
+			"caption": "Bench in the last sun",
+			"place": "Villefranche-sur-Mer",
+			"country": "France"
+		},
+		{
+			"file": "04-silhouettes",
+			"alt": "Two silhouetted walkers on a rocky shore with the low sun and the sea behind them, black and white",
+			"caption": "Walkers against the sun",
+			"place": "Nice",
+			"country": "France"
+		},
+		{
+			"file": "05-ferry",
+			"alt": "A small white ferry crossing a bay framed by an old stone tower with orange buoys, a hillside of villas behind",
+			"caption": "Ferry across the bay",
+			"place": "Villefranche-sur-Mer",
+			"country": "France"
+		},
+		{
+			"file": "06-boat-at-sunset",
+			"alt": "A small boat in silhouette on glittering water, a hazy coastline and mountains under a peach sky",
+			"caption": "Small boat, peach sky",
+			"place": "Nice",
+			"country": "France"
+		},
+		{
+			"file": "07-beach-sanremo",
+			"alt": "A curved beach with closed striped umbrellas and a few swimmers, a marina with masts behind",
+			"caption": "Beach, Sanremo",
+			"place": "Sanremo",
+			"country": "Italy"
+		}
 	]
 }
