@@ -14,20 +14,20 @@ const all = [
 	...thoughts.map((e) => ({ type: 'thought', date: e.data.date, e })),
 ].sort((a, b) => +b.date - +a.date);
 ---
-<Base>
+<Base title="Photo essays and thoughts" description="Photo essays shot on film, and thoughts. Newest first.">
 	<Curtain slot="backdrop" />
 	<CurtainCloth slot="backdrop" />
 	<div class="wrap">
 		<div class="lab-head">
-			<h1>Index</h1>
-			<p>Photographs and thoughts. Newest first. Hover a photo for the original.</p>
+			<h1>Photo essays and thoughts</h1>
+			<p>Photo essays shot on film, and thoughts. Newest first. Hover a photo for the original.</p>
 		</div>
 		<div class="grid">
 			{all.map((x, i) => {
 				const n = `#${pad(i + 1)}`;
 				if (x.type === 'photos') {
 					const s = x.e as typeof series[number];
-					return <Tile href={`/photographs/${s.id}/`} series={s.id} file={s.data.photos[0].file}
+					return <Tile href={`/street-photography/${s.id}/`} series={s.id} file={s.data.photos[0].file}
 						tag={`${n} Photos`} tagRight={fmt(s.data.date)} title={s.data.title} text={s.data.summary} />;
 				}
 				const s = x.e as typeof thoughts[number];
