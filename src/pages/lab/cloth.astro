@@ -7,7 +7,7 @@ import Base from '../../layouts/Base.astro';
 	<div class="wrap">
 		<div class="lab-head">
 			<h1>Cloth lab</h1>
-			<p>A real cloth simulation of a sheer curtain: 60 x 76 threads joined by springs, hung from a rod, gathered at the top so it pleats by itself, and pushed by a gusty wind from the right. It hangs from above the screen, so only the cloth, its side edges and its hem corners are in view.</p>
+			<p>A real cloth simulation of a sheer curtain: 72 x 76 threads joined by springs, hung from a rod, gathered at the top so it pleats by itself, and pushed by a gusty wind from the right. It hangs from above the screen, so only the cloth, its side edges and its hem corners are in view.</p>
 		</div>
 	</div>
 	<div class="cl-bar" role="group" aria-label="Cloth controls">
@@ -39,7 +39,7 @@ import Base from '../../layouts/Base.astro';
 	const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 	const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
 
-	const W = 60, H = 76;                 // threads across and down
+	const W = 72, H = 76;                 // threads across and down
 	const N = W * H;
 	const P = { wind: 1, gust: 1, gather: 0.42 };
 
@@ -112,7 +112,7 @@ import Base from '../../layouts/Base.astro';
 		renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); renderer.setSize(w, hgt, false);
 		const halfH_ = Math.tan((camera.fov * Math.PI) / 360) * camera.position.z; halfH = halfH_; halfW = halfH_ * aspect;
 		const narrow = aspect < 1;
-		Wc = narrow ? 3.0 : 4.8; Hc = halfH_ * 2 + 0.55;
+		Wc = narrow ? 3.8 : 6.6; Hc = halfH_ * 2 + 0.55;
 		const g = P.gather, gs = (Wc * g) / (W - 1), dx = Wc / (W - 1), dy = Hc / (H - 1);
 		const rodRight = halfW - (narrow ? 0.1 : 0.25), rodLeft = rodRight - Wc * g, rodY = halfH + 0.6;   // the rod and the gathered top stay above the screen
 		const pleatCols = 5, lam = pleatCols * gs, amp = lam * 0.29;
@@ -157,18 +157,20 @@ import Base from '../../layouts/Base.astro';
 	let gust = 0, nextGust = 1, clock = 0, wob = 0;
 	function stepWind(dt: number) {
 		nextGust -= dt;
-		if (nextGust <= 0) { gust = Math.min(1, gust + 0.45 + Math.random() * 0.55); nextGust = 0.5 + Math.random() * Math.random() * 6; }
-		gust *= Math.exp(-dt * (0.5 + Math.random() * 0.4));
+		if (nextGust <= 0) { gust = Math.min(1, gust + 0.25 + Math.random() * 0.4); nextGust = 0.8 + Math.random() * Math.random() * 7; }
+		gust *= Math.exp(-dt * (0.3 + Math.random() * 0.25));
 		wob += dt;
 	}
 	const hash = (x: number) => { const s = Math.sin(x * 127.1) * 43758.5453; return s - Math.floor(s); };
 	const vnoise = (x: number) => { const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f); return hash(i) * (1 - u) + hash(i + 1) * u; };
 	function windAt(x: number, y: number, t: number, out: number[]) {
-		const flutter = 0.55 * Math.sin(wob * 2.1) + 0.3 * Math.sin(wob * 4.7 + 1.3);
-		const lvl = P.wind * (0.8 + 0.5 * flutter + 1.9 * P.gust * gust);
-		const local = 0.65 + 0.9 * vnoise(x * 0.9 + y * 0.6 + t * 1.1) + 0.5 * vnoise(x * 2.4 - y * 1.7 - t * 2.3);
-		const m = lvl * local * 1.6;
-		out[0] = -m; out[1] = 0.12 * m * (vnoise(t * 0.8 + y) - 0.4); out[2] = 0.55 * m;
+		// a calm breeze with soft waves travelling across the cloth, plus the odd gentle gust
+		const flutter = 0.5 * Math.sin(wob * 1.3) + 0.3 * Math.sin(wob * 2.9 + 1.3) + 0.2 * Math.sin(wob * 0.55);
+		const lvl = P.wind * (0.72 + 0.3 * flutter + 1.5 * P.gust * gust);
+		const w1 = Math.sin(x * 1.5 + y * 0.45 + t * 1.5), w2 = Math.sin(x * 3.0 - y * 0.9 + t * 2.6 + 1.7), w3 = Math.sin(y * 2.0 + t * 0.9 + x * 0.8);
+		const local = 0.62 + 0.24 * w1 + 0.14 * w2 + 0.12 * w3 + 0.35 * vnoise(x * 0.8 + y * 0.5 + t * 0.7);
+		const m = lvl * local * 1.5;
+		out[0] = -m; out[1] = 0.10 * m * (vnoise(t * 0.6 + y) - 0.4); out[2] = 0.55 * m;
 	}
 
 	const tmp = [0, 0, 0];
@@ -212,7 +214,7 @@ import Base from '../../layouts/Base.astro';
 			}
 		}
 		// verlet
-		const damp = 0.9955, dt2 = dt * dt;
+		const damp = 0.9965, dt2 = dt * dt;
 		for (let n = 0; n < N; n++) {
 			if (pinned[n]) continue;
 			const k = n * 3;
