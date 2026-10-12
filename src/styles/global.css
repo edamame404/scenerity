@@ -94,7 +94,7 @@ button.tile:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px;
 .prose .body { font: 400 18px/1.75 var(--prose); color: var(--body-ink); }
 .prose .body p { margin: 0 0 1.3em; }
 .prose .body h2 { font: 400 13px/1.5 var(--ui); text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink); margin: 2.8em 0 1em; padding-top: 16px; border-top: 1px solid var(--rule); }
-.prose .body blockquote { margin: 2.4em 0; padding: 1.2em 6% 1.3em; border: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); text-align: center; text-wrap: balance; letter-spacing: 0.01em; font: 400 clamp(19px, 2.4vw, 22px)/1.55 var(--prose); }
+.prose .body blockquote { margin: 2.4em 0; padding: 1.2em 6% 1.3em; border: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); text-align: center; text-wrap: balance; letter-spacing: 0.01em; font: inherit; }
 .prose .body blockquote p { margin: 0; }
 .prose .body blockquote p::before { content: '\201C'; color: var(--mute); margin-right: 0.15em; }
 .prose .body blockquote p::after { content: '\201D'; color: var(--mute); margin-left: 0.1em; }
@@ -386,7 +386,7 @@ main { position: relative; z-index: 2; }
 .sheet-tools button:disabled { opacity: 0.35; cursor: default; }
 .typed.prose .body { font-size: calc(18px * var(--fs, 1)); }
 .typed.prose .body h2 { font-size: calc(13px * var(--fs, 1)); }
-.typed.prose .body blockquote { font-size: calc(clamp(19px, 2.4vw, 22px) * var(--fs, 1)); }
+.typed.prose .body blockquote { font-size: inherit; }
 @media (max-width: 560px) { .typed.prose .body { font-size: calc(16px * var(--fs, 1)); } }
 
 /* inverted reading mode, like an e-reader: a black sheet with cream type */
