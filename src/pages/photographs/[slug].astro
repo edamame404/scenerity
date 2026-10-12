@@ -25,7 +25,7 @@ s.photos.forEach((p, i) => {
 	const r = ratioOf(p.file);
 	cur.push({ p, i, r });
 	sum += r;
-	if (sum >= 2.7) { rows.push(cur); cur = []; sum = 0; }
+	if (i === 0 || sum >= 2.7) { rows.push(cur); cur = []; sum = 0; }   // the first photo gets a row of its own, full width
 });
 if (cur.length) rows.push(cur);
 const items = s.photos.map((p) => ({
@@ -67,8 +67,8 @@ const items = s.photos.map((p) => ({
 				return (
 					<div class="row">
 						{row.map(({ p, i, r }) => (
-							<Tile natural series={entry.id} file={p.file} index={i}
-								style={`--r:${r.toFixed(4)};--n:${row.length};--s:${sumR.toFixed(4)}`}
+							<Tile natural big={i === 0} series={entry.id} file={p.file} index={i}
+								style={`--r:${r.toFixed(4)};--n:${row.length};--s:${sumR.toFixed(4)}${i === 0 ? ';--cap:860px' : ''}`}
 								tag={`#${pad(i + 1)}${p.place ? ' ' + p.place : ''}`} tagRight="Open" title={p.caption} />
 						))}
 					</div>

@@ -144,7 +144,7 @@ h1, h2, h3, h4, h5, h6, b, strong, th { font-weight: 400; }
 /* justified rows: every row fills the width and photos keep their proportions */
 .just { container-type: inline-size; border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); margin-top: 40px; }
 .just .row { display: flex; }
-.just .tile, .just button.tile { flex: none; width: calc(var(--r) * min((100cqw - 1px - var(--n) * 37px) / var(--s), 560px) + 37px); }
+.just .tile, .just button.tile { flex: none; width: calc(var(--r) * min((100cqw - 1px - var(--n) * 37px) / var(--s), var(--cap, 560px)) + 37px); }
 .just .tile .frame { aspect-ratio: auto; }
 @media (max-width: 640px) {
 	.just .row { display: block; }
