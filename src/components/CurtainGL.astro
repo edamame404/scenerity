@@ -21,7 +21,7 @@
 	var PRE = [
 	'precision highp float;',
 	'varying vec2 vUv;',
-	'uniform vec2 uRes; uniform vec2 uMouse; uniform float uTime; uniform float uDark; uniform float uStrength; uniform float uShade; uniform float uBoost; uniform vec3 uTint;',
+	'uniform vec2 uRes; uniform vec2 uMouse; uniform float uTime; uniform float uDark; uniform float uStrength; uniform float uShade; uniform float uBoost; uniform vec3 uTint; uniform float uGust;',
 	'float hash(vec2 p){ p = fract(p*vec2(123.34, 456.21)); p += dot(p, p+45.32); return fract(p.x*p.y); }',
 	'float vnoise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);',
 	'  return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y); }',
@@ -79,7 +79,8 @@
 	'  float a = sin(u*8.6 + 0.9*sin(v*2.0 - t*0.50) + n1*3.2 - t*0.34);',
 	'  float b = sin(u*16.5 - v*1.1 + t*0.27 + n2*2.4);',
 	'  float c = sin(u*4.1 + v*0.45 - t*0.21);',
-	'  return amp*(0.5*a + 0.2*b + 0.38*c);',
+	'  float d = sin(u*11.5 + v*3.1 - t*1.15 + n2*4.0) * sin(u*5.3 - v*1.7 + t*0.8 + n1*3.0);',
+	'  return amp*(0.5*a + 0.2*b + 0.38*c + uGust*0.42*d);',
 	'}'
 	].join('\n');
 
@@ -105,7 +106,7 @@
 	if (!vs || !fs) return;
 	var pr = gl.createProgram(); gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr);
 	if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return;
-	var U = {}; ['uRes','uMouse','uTime','uDark','uStrength','uShade','uBoost','uTint'].forEach(function (n) { U[n] = gl.getUniformLocation(pr, n); });
+	var U = {}; ['uRes','uMouse','uTime','uGust','uDark','uStrength','uShade','uBoost','uTint'].forEach(function (n) { U[n] = gl.getUniformLocation(pr, n); });
 	var quad = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, quad); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
 	var loc = gl.getAttribLocation(pr, 'p');
 
@@ -116,11 +117,21 @@
 		if (live.width !== w || live.height !== h) { live.width = w; live.height = h; }
 		gl.viewport(0, 0, live.width, live.height);
 	}
+	var gust = 0, phase = 6.0, lastNow = 0, nextGust = 0.8, wob = 0;
+	function wind(now) {   // sporadic wind: calm spells, sudden gusts that die away, and a restless base flutter
+		var dt = Math.min(0.1, (now - lastNow)/1000); lastNow = now;
+		nextGust -= dt;
+		if (nextGust <= 0) { gust = Math.min(1, gust + 0.45 + Math.random()*0.55); nextGust = 0.4 + Math.random()*Math.random()*5.5; }
+		gust *= Math.exp(-dt*(0.55 + Math.random()*0.5));
+		wob += dt; var flutter = 0.55*Math.sin(wob*2.3) + 0.35*Math.sin(wob*5.1 + 1.3) + 0.25*Math.sin(wob*0.7);
+		phase += dt*Math.max(0.35, 1.9 + 4.2*gust + 0.9*flutter);
+		return phase;
+	}
 	function draw(t) {
 		size(); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
 		gl.useProgram(pr);
 		gl.uniform2f(U.uRes, live.width, live.height); gl.uniform2f(U.uMouse, mouse.x, mouse.y);
-		gl.uniform1f(U.uTime, t); gl.uniform1f(U.uDark, dark() ? 1 : 0);
+		gl.uniform1f(U.uTime, t); gl.uniform1f(U.uGust, gust); gl.uniform1f(U.uDark, dark() ? 1 : 0);
 		gl.uniform1f(U.uStrength, dark() ? LOOK.strengthDark : LOOK.strengthLight);
 		gl.uniform1f(U.uShade, LOOK.shade); gl.uniform1f(U.uBoost, LOOK.boost); gl.uniform3f(U.uTint, LOOK.tint[0], LOOK.tint[1], LOOK.tint[2]);
 		gl.bindBuffer(gl.ARRAY_BUFFER, quad); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
@@ -130,7 +141,7 @@
 		raf = requestAnimationFrame(frame);
 		if (now - last < 33) return; last = now;
 		mouse.x += (mouse.tx - mouse.x)*0.15; mouse.y += (mouse.ty - mouse.y)*0.15;
-		draw((now - startT)/1000);
+		lastNow = lastNow || now; draw(wind(now));
 	}
 	function stop() { cancelAnimationFrame(raf); raf = 0; }
 	function run() { if (!raf && visible && !hiddenTab && !reduce) raf = requestAnimationFrame(frame); }

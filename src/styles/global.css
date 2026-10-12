@@ -1,6 +1,6 @@
 :root {
 	/* warm paper, like a reading light at dawn */
-	--paper: #f6efe2;
+	--paper: #efeae0;
 	--card: var(--paper);
 	--card-solid: var(--paper);
 	--ink: #1c160e;
