@@ -15,7 +15,7 @@
 	var raf = 0, last = 0, visible = true, hiddenTab = false, startT = performance.now();
 	var mouse = { x: -5, y: -5, tx: -5, ty: -5 };
 	// chosen look: Deep brown folds, 1x opacity, Linen fabric; strength 1.8 in light mode, 1.0 in dark
-	var LOOK = { shade: 1, boost: 1.7, tint: [1.0, 1.0, 1.0], strengthLight: 1.8, strengthDark: 1.0 };
+	var LOOK = { shade: 1, boost: 1.4, tint: [1.0, 1.0, 1.0], strengthLight: 1.8, strengthDark: 1.0 };
 	function fn(lines) { return lines.join('\n'); }
 
 	var PRE = [
@@ -26,17 +26,16 @@
 	'float vnoise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);',
 	'  return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y); }',
 	'float fbm(vec2 p){ float a=0.5, s=0.; for(int i=0;i<3;i++){ s+=a*vnoise(p); p=p*2.03+vec2(7.1,3.7); a*=0.5; } return s; }',
-	'const float ANG = 0.03;',
+	'const float ANG = 0.64;',
 	'vec2 DIR = vec2(-sin(ANG), -cos(ANG));',
 	'vec2 CRS = vec2(cos(ANG), -sin(ANG));',
 	'vec3 coords(vec2 uv){ float asp=uRes.x/uRes.y; vec2 r = vec2(uv.x*asp, uv.y) - vec2(asp, 1.0); return vec3(dot(r,CRS), dot(r,DIR), 0.); }',
 	'vec2 fadeHem(vec2 uv, float u, float v, float t){',
-	'  float gx = 1.0 - uv.x;',
-	'  float sway = sin(v*4.2 - t*0.9)*0.035 + sin(v*9.0 - t*1.7 + 1.3)*0.015*(0.4 + uGust*2.0) + (vnoise(vec2(v*3.0, t*0.35)) - 0.5)*0.10*(0.5 + uGust);',
-	'  float w = 0.70 + 0.20*smoothstep(0.0, 1.0, v) + sway*(0.3 + 1.3*v);',
-	'  float edge = gx + (vnoise(vec2(v*5.0 + 3.0, t*0.2)) - 0.5)*0.05;',
-	'  float fade = (1.0 - smoothstep(w - 0.13, w, edge)) * smoothstep(1.0, 0.80, uv.y);',
-	'  float hem = exp(-pow((edge - (w - 0.045))/0.022, 2.0))*0.20*smoothstep(1.0, 0.82, uv.y);',
+	'  vec2 bd = normalize(vec2(-1., 1.));',
+	'  float g = dot(uv - vec2(1.,0.), bd)/1.41;',
+	'  g += (vnoise(vec2(u*3.0, v*1.1 - t*0.09)) - 0.5)*0.16;',
+	'  float fade = (1.0 - smoothstep(0.34, 0.80, g)) * smoothstep(1.0, 0.70, uv.y) * smoothstep(0.0, 0.22, uv.x);',
+	'  float hem = exp(-pow((g-0.60)/0.014, 2.0))*0.22;',
 	'  return vec2(fade, hem);',
 	'}',
 	'vec3 nFromSlope(float s){ return normalize(vec3(CRS*(-s*0.055), 1.0)); }',
@@ -69,7 +68,7 @@
 	'  g *= 0.70 + 0.55*n;',
 	'  g *= 0.88 + 0.12*sin(t*0.21);',
 	'  g *= smoothstep(0.0, 0.25, uv.x) * smoothstep(1.0, 0.78, uv.y);',
-	'  vec3 lc = uDark < 0.5 ? vec3(0.870,0.870,0.870) : vec3(0.795,0.795,0.795);',
+	'  vec3 lc = uDark < 0.5 ? vec3(1.0, 0.86, 0.58) : vec3(1.0, 0.73, 0.59);',
 	'  float a = g * (uDark < 0.5 ? 0.62 : 0.40) * uStrength;',
 	'  return vec4(lc*a, a);',
 	'}',
@@ -86,31 +85,11 @@
 	].join('\n');
 
 	var GENERIC = [
-	'vec2 mapUV(vec2 uv, float t){',
-	'  float asp = uRes.x/uRes.y;',
-	'  vec2 p = vec2(uv.x*asp, uv.y) - vec2(0.0, 0.10);',
-	'  float r = length(p), th = atan(p.y, p.x);',
-	'  float k = 1.0 - exp(-r/0.38);',
-	'  float thHi = 0.66*k + 0.05*sin(r*5.0 + t*1.1)*(0.4 + uGust*1.6) + (vnoise(vec2(r*2.0, t*0.3)) - 0.5)*0.09*(0.4 + uGust)*k;',
-	'  float thLo = -0.40*k - 0.03*sin(r*4.0 + t*0.9 + 1.0)*(0.4 + uGust*1.2)*k;',
-	'  float sA = (th - thLo)/max(thHi - thLo, 0.02);',
-	'  return vec2(sA, r);',
-	'}',
-	'float Hf(float u, float v, float t, vec2 mm){',
-	'  float du = u - mm.x, dv = v - mm.y;',
-	'  float push = exp(-(du*du*2.2 + dv*dv)/0.06) * step(-1.0, uMouse.x);',
-	'  float amp = 0.12 + 0.88*smoothstep(0.0, 0.95, v);',
-	'  return H1(u, v + 0.10*sin(u*3.0 + t*1.2)*(0.3 + uGust), t) + (amp + 0.3)*push*(0.9*sin(dv*12.0 - t*2.0) + 0.5*cos(du*9.0));',
-	'}',
 	'void main(){',
-	'  float t = uTime; float asp = uRes.x/uRes.y;',
-	'  vec2 m = mapUV(vUv, t); float sA = m.x, r = m.y;',
-	'  vec2 mm0 = mapUV(uMouse, t); vec2 mm = vec2((mm0.x - 0.5)*1.25, mm0.y*1.2);',
-	'  float u = (sA - 0.5)*1.25, v = r*1.2; float e = 0.006;',
-	'  float s = (Hf(u+e, v, t, mm) - Hf(u-e, v, t, mm))/(2.*e);',
-	'  float fade = smoothstep(0.0, 0.08, sA) * (1.0 - smoothstep(0.90, 1.0, sA)) * smoothstep(0.0, 0.12, r) * smoothstep(1.0, 0.96, vUv.y);',
-	'  float rim = exp(-pow((sA - 0.955)/0.03, 2.0))*0.20;',
-	'  gl_FragColor = shadeN(nFromSlope(s), densOf(s), fade, rim*fade);',
+	'  vec3 c = coords(vUv); float u=c.x, v=c.y, t=uTime;',
+	'  vec2 fh = fadeHem(vUv,u,v,t); float e=0.006;',
+	'  float s = (Hx(u+e,v,t)-Hx(u-e,v,t))/(2.*e);',
+	'  gl_FragColor = shadeN(nFromSlope(s), densOf(s), fh.x, fh.y);',
 	'}'].join('\n');
 
 	var HX7 = fn([
@@ -133,7 +112,7 @@
 
 	function dark() { return root.dataset.theme === 'dark'; }
 	function size() {
-		var dpr = Math.min(window.devicePixelRatio || 1, 1.5), scale = 1.0;
+		var dpr = Math.min(window.devicePixelRatio || 1, 1.5), scale = 0.6;
 		var w = Math.round(live.clientWidth * dpr * scale), h = Math.round(live.clientHeight * dpr * scale);
 		if (live.width !== w || live.height !== h) { live.width = w; live.height = h; }
 		gl.viewport(0, 0, live.width, live.height);

@@ -295,10 +295,10 @@ main { position: relative; z-index: 2; }
 @media print { .curtain { display: none; } }
 
 /* curtain lab (sample page only) */
-.cgl { position: fixed; right: 0; bottom: 0; width: 62vw; height: 84vh; z-index: 2; pointer-events: none; display: none; }
+.cgl { position: fixed; right: 0; bottom: 0; width: 52vw; height: 68vh; z-index: 2; pointer-events: none; display: none; }
 [data-curtain='gl'] .cgl { display: block; }
 @media print { .cgl { display: none !important; } }
-.sl-box { position: fixed; right: 0; bottom: 0; width: 62vw; height: 84vh; z-index: 0; pointer-events: none; display: none; }
+.sl-box { position: fixed; right: 0; bottom: 0; width: 52vw; height: 68vh; z-index: 0; pointer-events: none; display: none; }
 .sl-box img { width: 100%; height: 100%; display: block; }
 [data-curtain='shader'] #sl-live { display: block; }
 [data-curtain='still'] #sl-still { display: block; }
