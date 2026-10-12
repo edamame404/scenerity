@@ -1,8 +1,8 @@
 :root {
 	/* warm paper, like a reading light at dawn */
 	--paper: #f6efe2;
-	--card: rgba(255, 255, 255, 0.5);
-	--card-solid: #fbf7f0;
+	--card: rgba(255, 255, 255, 0.25);
+	--card-solid: #f8f3e9;
 	--ink: #1c160e;
 	--mute: #64553f;
 	--body-ink: #4b3f2f;
@@ -288,7 +288,7 @@ main { position: relative; z-index: 2; }
 	100% { transform: rotate(44deg) translateX(2.6vmax); }
 }
 [data-theme='dark'] .cf > i { background: linear-gradient(90deg, transparent 0, rgba(255, 255, 255, calc(var(--a) * 0.85)) 22%, rgba(255, 255, 255, calc(var(--a) * 0.38)) 46%, rgba(20, 16, 12, calc(var(--s) * 1.9)) 72%, rgba(20, 16, 12, calc(var(--s) * 0.5)) 90%, transparent 100%); }
-[data-theme='dark'] .crease { background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5) 50%, transparent); }
+[data-theme='dark'] .crease { background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25) 50%, transparent); }
 [data-theme='dark'] .weave { opacity: 0.55; filter: url(#linen-warp) invert(1); }
 [data-theme='dark'] .curtain { background: radial-gradient(130% 110% at 100% 100%, rgba(255,255,255,0.07), transparent 70%); }
 @media (prefers-reduced-motion: reduce) { .cf, .curtain-sway { animation: none; } }
