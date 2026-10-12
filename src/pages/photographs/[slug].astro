@@ -33,7 +33,7 @@ const items = s.photos.map((p) => ({
 	tile: `/photos/${entry.id}/${p.file}-tile.webp`,
 	alt: p.alt,
 	caption: p.caption,
-	place: p.place ?? s.place ?? '',
+	place: p.place ?? '',
 }));
 ---
 <Base title={s.title} description={s.summary} shadows={shadows}>
@@ -51,7 +51,7 @@ const items = s.photos.map((p) => ({
 						{row.map(({ p, i, r }) => (
 							<Tile natural series={entry.id} file={p.file} index={i}
 								style={`--r:${r.toFixed(4)};--n:${row.length};--s:${sumR.toFixed(4)}`}
-								tag={`#${pad(i + 1)} ${p.place ?? s.place ?? ''}`} tagRight="Open" title={p.caption} />
+								tag={`#${pad(i + 1)}${p.place ? ' ' + p.place : ''}`} tagRight="Open" title={p.caption} />
 						))}
 					</div>
 				);
