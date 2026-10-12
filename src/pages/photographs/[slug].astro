@@ -49,6 +49,12 @@ const items = s.photos.map((p) => ({
 					{s.film && <div><dt>Film</dt><dd>{s.film}</dd></div>}
 				</dl>
 			)}
+			{s.text && s.text.length > 0 && (
+				<details class="series-text">
+					<summary><span>About the series</span></summary>
+					<div class="body">{s.text.map((para) => <p>{para}</p>)}</div>
+				</details>
+			)}
 		</div>
 		<div class="just">
 			{rows.map((row) => {
@@ -64,12 +70,6 @@ const items = s.photos.map((p) => ({
 				);
 			})}
 		</div>
-		{s.text && s.text.length > 0 && (
-			<section class="series-text prose" aria-label="About the series">
-				<div class="label">About the series</div>
-				<div class="body">{s.text.map((para) => <p>{para}</p>)}</div>
-			</section>
-		)}
 	</div>
 
 	<dialog class="lightbox" id="lb" aria-label="Photo viewer">

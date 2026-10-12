@@ -440,7 +440,12 @@ main { position: relative; z-index: 2; }
 .gear dt { color: var(--mute); }
 .gear dd { margin: 0; color: var(--ink); }
 
-/* the artist's text under an album */
-.series-text { margin: 72px auto 24px; }
-.series-text .label { margin-bottom: 18px; }
+/* the artist's text, folded under the technical details */
+.series-text { margin: 22px 0 0; max-width: 62ch; }
+.series-text summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; font: 400 11px/1.5 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); padding: 6px 0; }
+.series-text summary::-webkit-details-marker { display: none; }
+.series-text summary::before { content: '+'; display: inline-grid; place-items: center; width: 18px; height: 18px; border: 1px solid var(--ink); font-size: 13px; line-height: 1; }
+.series-text[open] summary::before { content: '-'; }
+.series-text summary:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.series-text .body { margin-top: 14px; padding-bottom: 8px; }
 .series-text .body p { font: 400 17px/1.8 var(--prose); color: var(--body-ink); margin: 0 0 1.3em; }
