@@ -48,7 +48,11 @@
 			"file": "05-alley",
 			"alt": "A narrow alley in black and white leading to a gated arch, ceramic plates on the wall and a bead curtain in the window above",
 			"caption": "Alley with plates",
-			"country": "France"
+			"country": "France",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
 		},
 		{
 			"file": "06-agave",
@@ -75,7 +79,11 @@
 			"file": "09-bamboo-shadow",
 			"alt": "Shadow of bamboo leaves on a pale plaster wall, black and white",
 			"caption": "Shadow",
-			"country": "France"
+			"country": "France",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
 		},
 		{
 			"file": "10-cafe-table",
@@ -95,7 +103,11 @@
 			"file": "11-tiled-stairs",
 			"alt": "A narrow staircase with patterned ceramic tiles on every riser and a handrail, black and white",
 			"caption": "Tiled stairs",
-			"country": "France"
+			"country": "France",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
 		},
 		{
 			"file": "12-swimmer",
