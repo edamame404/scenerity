@@ -24,7 +24,7 @@ function rng(seed: number) {
 }
 const R = rng(hash);
 const f1 = (n: number) => n.toFixed(1);
-const slots = [[76, 74], [26, 80], [62, 88], [42, 91], [86, 86], [18, 92]];
+const slots = [[76, 84], [28, 86], [62, 90], [42, 91], [86, 88], [20, 90]];
 const count = 1 + (hash % 3);
 const order = slots.map((sl, i) => ({ sl, k: R() })).sort((a, b) => a.k - b.k).slice(0, count);
 const kinds = ['ring', 'broken', 'splash'];
