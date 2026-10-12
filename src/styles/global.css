@@ -1,6 +1,6 @@
 :root {
 	/* strictly black and white: white paper, black ink, neutral greys */
-	--paper: #ffffff;
+	--paper: #fbf7ee;
 	--card: var(--paper);
 	--card-solid: var(--paper);
 	--ink: #000000;
