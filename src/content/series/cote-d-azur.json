@@ -3,8 +3,7 @@
 	"date": "2026-07-01",
 	"place": "Nice",
 	"countries": ["France"],
-	"camera": "Fujifilm X-T3",
-	"lenses": ["Fujinon 18-55mm f/2.8-4"],
+	"film": ["Ilford HP5 Plus 400", "Kodak Portra 160"],
 	"summary": "Gardens, alleys and sea on the Côte d'Azur, summer 2026.",
 	"photos": [
 		{"file": "01-suitcase", "alt": "A woman in a turquoise ruffled dress pulling a red suitcase across a pebble mosaic, seen from above", "caption": "Arrival"},
