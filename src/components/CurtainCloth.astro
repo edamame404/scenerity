@@ -7,7 +7,9 @@
 <style is:global>
 	.cloth-home { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 2; pointer-events: none; display: none; }
 	[data-curtain='cloth'] .cloth-home { display: block; }
-	[data-curtain='cloth'] .curtain { display: none; }
+	/* the old CSS curtain is only a fallback now, never a flash while the real one loads */
+	.curtain { display: none; }
+	[data-curtain='fallback'] .curtain { display: block; }
 	@media print { .cloth-home { display: none !important; } }
 </style>
 
@@ -15,6 +17,7 @@
 	const el = document.getElementById('cloth-home') as HTMLCanvasElement | null;
 	const probe = document.createElement('canvas');
 	const ok = !!(el && (probe.getContext('webgl2') || probe.getContext('webgl')));
+	if (!ok) document.documentElement.dataset.curtain = 'fallback';
 	if (ok) {
 		const go = () => import('three').then((THREE) => {
 	
@@ -261,7 +264,7 @@
 
 		build();
 		settle();
-		canvas.addEventListener('webglcontextlost', () => { root.dataset.curtain = ''; });
+		canvas.addEventListener('webglcontextlost', () => { root.dataset.curtain = 'fallback'; });
 		draw();
 		root.dataset.curtain = 'cloth';
 		if (!reduce) requestAnimationFrame(frame);
@@ -271,7 +274,7 @@
 		};
 		start(el as HTMLCanvasElement, 1);
 		start(document.getElementById('cloth-home-l') as HTMLCanvasElement, -1);
-		}).catch(() => { document.documentElement.dataset.curtain = ''; });
+		}).catch(() => { document.documentElement.dataset.curtain = 'fallback'; });
 		if ('requestIdleCallback' in window) (window as any).requestIdleCallback(go, { timeout: 1500 }); else setTimeout(go, 300);
 	}
 </script>
