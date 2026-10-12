@@ -5,9 +5,9 @@ import Tile from '../../components/Tile.astro';
 import { fmt, pad } from '../../lib';
 const items = (await getCollection('thoughts', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 ---
-<Base title="Thoughts, a personal blog" description="A personal blog about work, relationships, psychology, art and culture." shadows={['a', 'b', 'c']}>
+<Base title="Thoughts" description="A personal blog about work, relationships, psychology, art and culture." shadows={['a', 'b', 'c']}>
 	<div class="wrap">
-		<div class="lab-head"><h1>Thoughts</h1><p>A personal blog on work, relationships, psychology, art and culture. {items.length} total, newest first.</p></div>
+		<div class="lab-head"><h1>Thoughts</h1><p>{items.length} total, newest first.</p></div>
 		<div class="grid">
 			{items.map((e, i) => (
 				<Tile href={`/thoughts/${e.id}/`} tag={`#${pad(i + 1)} Thought`} tagRight={fmt(e.data.date)} title={e.data.title} text={e.data.summary} />
