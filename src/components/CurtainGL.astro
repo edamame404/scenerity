@@ -15,7 +15,7 @@
 	var raf = 0, last = 0, visible = true, hiddenTab = false, startT = performance.now();
 	var mouse = { x: -5, y: -5, tx: -5, ty: -5 };
 	// chosen look: Deep brown folds, 1x opacity, Linen fabric; strength 1.8 in light mode, 1.0 in dark
-	var LOOK = { shade: 1, boost: 1, tint: [0.995, 0.982, 0.955], strengthLight: 1.8, strengthDark: 1.0 };
+	var LOOK = { shade: 1, boost: 1, tint: [1.0, 1.0, 1.0], strengthLight: 1.8, strengthDark: 1.0 };
 	function fn(lines) { return lines.join('\n'); }
 
 	var PRE = [
@@ -26,7 +26,7 @@
 	'float vnoise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);',
 	'  return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y); }',
 	'float fbm(vec2 p){ float a=0.5, s=0.; for(int i=0;i<3;i++){ s+=a*vnoise(p); p=p*2.03+vec2(7.1,3.7); a*=0.5; } return s; }',
-	'const float ANG = 0.10;',
+	'const float ANG = 0.03;',
 	'vec2 DIR = vec2(-sin(ANG), -cos(ANG));',
 	'vec2 CRS = vec2(cos(ANG), -sin(ANG));',
 	'vec3 coords(vec2 uv){ float asp=uRes.x/uRes.y; vec2 r = vec2(uv.x*asp, uv.y) - vec2(asp, 1.0); return vec3(dot(r,CRS), dot(r,DIR), 0.); }',
@@ -49,12 +49,12 @@
 	'  float grain = (hash(floor(gl_FragCoord.xy)) - 0.5)*0.05;',
 	'  vec3 col; float a;',
 	'  if (uDark < 0.5) {',
-	'    vec3 hi = uTint, lo = mix(vec3(0.36,0.25,0.13), vec3(0.30,0.26,0.215), uShade);',
+	'    vec3 hi = uTint, lo = mix(vec3(0.269,0.269,0.269), vec3(0.267,0.267,0.267), uShade);',
 	'    float sh = 1.0 - diff;',
 	'    col = mix(hi, lo, sh*(0.85 + 0.15*uShade));',
 	'    a = fade*(0.13 + 0.50*dens)*(0.55 + (0.85 + 0.45*uShade)*sh) + back*0.16*fade + fres*0.07*fade + hem*fade;',
 	'  } else {',
-	'    vec3 hi = vec3(0.98,0.91,0.78), lo = vec3(0.10,0.085,0.07);',
+	'    vec3 hi = vec3(0.916,0.916,0.916), lo = vec3(0.088,0.088,0.088);',
 	'    col = mix(lo, hi, diff);',
 	'    a = fade*(0.03 + 0.30*dens)*(0.30 + 1.0*diff*diff) + back*0.10*fade + fres*0.07*fade + hem*fade;',
 	'  }',
@@ -69,7 +69,7 @@
 	'  g *= 0.70 + 0.55*n;',
 	'  g *= 0.88 + 0.12*sin(t*0.21);',
 	'  g *= smoothstep(0.0, 0.25, uv.x) * smoothstep(1.0, 0.78, uv.y);',
-	'  vec3 lc = uDark < 0.5 ? vec3(1.0, 0.86, 0.58) : vec3(1.0, 0.73, 0.59);',
+	'  vec3 lc = uDark < 0.5 ? vec3(0.870,0.870,0.870) : vec3(0.795,0.795,0.795);',
 	'  float a = g * (uDark < 0.5 ? 0.62 : 0.40) * uStrength;',
 	'  return vec4(lc*a, a);',
 	'}',
@@ -88,9 +88,40 @@
 	var GENERIC = [
 	'void main(){',
 	'  vec3 c = coords(vUv); float u=c.x, v=c.y, t=uTime;',
-	'  vec2 fh = fadeHem(vUv,u,v,t); float e=0.006;',
-	'  float s = (Hx(u+e,v,t)-Hx(u-e,v,t))/(2.*e);',
-	'  gl_FragColor = shadeN(nFromSlope(s), densOf(s), fh.x, fh.y);',
+	'  vec2 fh = fadeHem(vUv,u,v,t);',
+	'  vec3 m = coords(uMouse); float du=u-m.x, dv=v-m.y;',
+	'  float push = exp(-(du*du + dv*dv)/0.07) * step(-1.0, uMouse.x);',
+	'  float lat = (vnoise(vec2(v*1.3, t*0.28)) - 0.5)*0.014*(0.35 + v) + sin(v*2.6 - t*0.9)*0.008*(0.3 + uGust*1.6) + uGust*0.012*sin(v*5.0 - t*2.2 + u*1.5);',
+	'  float w = u + lat - push*(0.008*sin(dv*9.0 - t*2.0) + 0.02*du);',
+	'  const float P = 0.56;',
+	'  float q = w/P; float cell = floor(q); float p = fract(q);',
+	'  float wid = 0.58 + 0.07*sin(cell*2.7 + 1.3) + 0.04*sin(cell*5.1);',
+	'  float inside = smoothstep(0.02, 0.09, p) * (1.0 - smoothstep(wid, wid + 0.07, p));',
+	'  float x = clamp((p - 0.05)/(wid - 0.05), 0., 1.);',
+	'  float cyl = sqrt(max(0., 1.0 - pow(2.0*x - 1.0, 2.0)));',
+	'  float edgeSh = exp(-pow((p - wid - 0.045)/0.035, 2.0)) + 0.6*exp(-pow((p - 0.0)/0.03, 2.0));',
+	'  float body = 0.30 + 0.70*(0.35 + 0.65*(1.0 - cyl)) + 0.15*(2.0*x - 1.0);',
+	'  float vv = 0.55 + 0.45*smoothstep(0.0, 0.8, v);',
+	'  vec2 fp = gl_FragCoord.xy / 4.0;',
+	'  float slub = vnoise(vec2(fp.x*0.07, fp.y*0.5)) + vnoise(vec2(fp.x*0.5, fp.y*0.07));',
+	'  float tx = smoothstep(0.18, 0.5, abs(fract(fp.x + (slub - 1.0)*0.25) - 0.5));',
+	'  float ty = smoothstep(0.18, 0.5, abs(fract(fp.y + (slub - 1.0)*0.25) - 0.5));',
+	'  float thread = clamp(1.0 - 0.5*tx - 0.5*ty, 0., 1.);',
+	'  float grain = (hash(floor(gl_FragCoord.xy)) - 0.5)*0.05;',
+	'  vec3 col; float a;',
+	'  if (uDark < 0.5) {',
+	'    vec3 hi = uTint, lo = vec3(0.298,0.298,0.298);',
+	'    float dk = clamp(inside*(0.18 + 0.50*body) + (1.0 - inside)*0.06 + edgeSh*0.35, 0., 1.);',
+	'    col = mix(hi, lo, dk);',
+	'    a = (mix(0.10, 0.36, inside) + edgeSh*0.10 + (inside*0.10)*(1.0 - cyl))*vv*(0.45 + 1.0*thread);',
+	'  } else {',
+	'    vec3 hi = vec3(0.916,0.916,0.916), lo = vec3(0.088,0.088,0.088);',
+	'    float lum = clamp(inside*(0.30 + 0.60*cyl) + (1.0 - inside)*0.16 - edgeSh*0.25, 0., 1.);',
+	'    col = mix(lo, hi, lum);',
+	'    a = (mix(0.05, 0.34, inside) + edgeSh*0.10)*vv*(0.65 + 0.6*thread);',
+	'  }',
+	'  a = clamp((a + grain)*fh.x*uStrength*(uDark < 0.5 ? uBoost : 1.0) + fh.y*fh.x*0.5, 0., uDark < 0.5 ? 0.78 : 0.85);',
+	'  gl_FragColor = vec4(col*a, a);',
 	'}'].join('\n');
 
 	var HX7 = fn([
@@ -113,7 +144,7 @@
 
 	function dark() { return root.dataset.theme === 'dark'; }
 	function size() {
-		var dpr = Math.min(window.devicePixelRatio || 1, 1.5), scale = 0.6;
+		var dpr = Math.min(window.devicePixelRatio || 1, 1.5), scale = 1.0;
 		var w = Math.round(live.clientWidth * dpr * scale), h = Math.round(live.clientHeight * dpr * scale);
 		if (live.width !== w || live.height !== h) { live.width = w; live.height = h; }
 		gl.viewport(0, 0, live.width, live.height);
