@@ -1,0 +1,21 @@
+{
+	"title": "Côte d'Azur",
+	"date": "2026-07-01",
+	"place": "Nice",
+	"countries": ["France"],
+	"summary": "Gardens, alleys and sea on the Côte d'Azur, summer 2026.",
+	"photos": [
+		{"file": "01-suitcase", "alt": "A woman in a turquoise ruffled dress pulling a red suitcase across a pebble mosaic, seen from above", "caption": "Arrival"},
+		{"file": "02-crochet-flowers", "alt": "A crocheted curtain of pink, lilac and teal flowers hanging under a worn stone arch, bougainvillea above", "caption": "Crochet curtain"},
+		{"file": "03-cat-shelter", "alt": "A pink wooden shelter for street cats with a cat-head scratching pad on top", "caption": "Cat house"},
+		{"file": "04-green-shutter", "alt": "A green louvred shutter and a white wrought iron window grille in hard sunlight, olive branches at the left", "caption": "Shutter and iron"},
+		{"file": "05-alley", "alt": "A narrow alley in black and white leading to a gated arch, ceramic plates on the wall and a bead curtain in the window above", "caption": "Alley with plates"},
+		{"file": "06-agave", "alt": "A large agave rosette with a flowering shrub behind it", "caption": "Agave"},
+		{"file": "07-cactus", "alt": "Two columns of euphorbia with red flower tips against palms and sky", "caption": "Red tips"},
+		{"file": "08-statue", "alt": "A white statue of a woman in a rock niche, framed by vines and ferns", "caption": "Garden statue"},
+		{"file": "09-bamboo-shadow", "alt": "Shadow of bamboo leaves on a pale plaster wall, black and white", "caption": "Shadow"},
+		{"file": "10-cafe-table", "alt": "A small white cafe table and folding chairs in a sunlit stepped lane, black and white", "caption": "Empty terrace"},
+		{"file": "11-tiled-stairs", "alt": "A narrow staircase with patterned ceramic tiles on every riser and a handrail, black and white", "caption": "Tiled stairs"},
+		{"file": "12-swimmer", "alt": "A swimmer seen from behind in calm open water, a headland on the horizon, black and white", "caption": "Swimmer"}
+	]
+}
