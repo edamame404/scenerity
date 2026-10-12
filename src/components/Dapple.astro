@@ -142,7 +142,7 @@ function meadow() {
 		},
 		none() { return ''; },
 	};
-	const kinds: [string, number][] = [['none', 0.2], ['daisy', 0.16], ['umbel', 0.12], ['poppy', 0.08], ['bud', 0.04], ['corn', 0.09], ['ball', 0.07], ['oat', 0.14], ['fox', 0.1]];
+	const kinds: [string, number][] = [['none', 0.2], ['daisy', 0.16], ['umbel', 0.12], ['corn', 0.09], ['ball', 0.07], ['oat', 0.14], ['fox', 0.1]];
 	const pickKind = () => { let t = r(), acc = 0; for (const [k, w] of kinds) { acc += w; if (t <= acc) return k; } return 'none'; };
 	const out: string[] = [];
 	// clumps: plants gather in a few patches, with scattered singles between
