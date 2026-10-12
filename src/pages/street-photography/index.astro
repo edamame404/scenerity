@@ -4,8 +4,9 @@ import Base from '../../layouts/Base.astro';
 import Tile from '../../components/Tile.astro';
 import { fmtRange, list, pad, GEAR } from '../../lib';
 const series = (await getCollection('series', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
-const tagsOf = (d: any) => [...list(d.camera), ...list(d.lenses), ...list(d.film)];
-const groups = [['Camera', GEAR.camera], ['Lenses', GEAR.lenses], ['Film', GEAR.film]] as const;
+const tagsOf = (d: any) => [...d.countries, ...list(d.camera), ...list(d.lenses), ...list(d.film)];
+const countries = [...new Set(series.flatMap((s) => s.data.countries))].sort();
+const groups = [['Location', countries], ['Camera', GEAR.camera], ['Lenses', GEAR.lenses], ['Film', GEAR.film]] as const;
 const count = (t: string) => series.filter((s) => tagsOf(s.data).includes(t)).length;
 ---
 <Base title="Street photography" description="Street photography on film, shown as photo series. Newest first." shadows={['fl']}>

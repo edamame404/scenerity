@@ -20,6 +20,7 @@ const series = defineCollection({
 		date: z.coerce.date(),
 		dateEnd: z.coerce.date().optional(),
 		place: z.string().optional(),
+		countries: z.array(z.string()).default([]),
 		summary: z.string(),
 		camera: z.string().optional(),
 		lenses: z.union([z.string(), z.array(z.string())]).optional(),

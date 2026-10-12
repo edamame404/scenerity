@@ -42,8 +42,9 @@ const items = s.photos.map((p) => ({
 			<div class="label crumb"><a href="/street-photography/">Street photography</a> / {fmtRange(s.date, s.dateEnd)}{s.place ? ` / ${s.place}` : ''}</div>
 			<h1>{s.title}</h1>
 			<p>{s.summary}</p>
-			{(s.camera || s.lenses || s.film) && (
+			{(s.camera || s.lenses || s.film || s.countries.length > 0) && (
 				<dl class="gear">
+					{s.countries.length > 0 && <div><dt>{s.countries.length > 1 ? 'Countries' : 'Country'}</dt><dd>{s.countries.join(', ')}</dd></div>}
 					{s.camera && <div><dt>Camera</dt><dd>{s.camera}</dd></div>}
 					{s.lenses && <div><dt>{list(s.lenses).length > 1 ? 'Lenses' : 'Lens'}</dt><dd>{list(s.lenses).join(', ')}</dd></div>}
 					{s.film && <div><dt>Film</dt><dd>{list(s.film).join(', ')}</dd></div>}
