@@ -93,7 +93,7 @@ import Base from '../../layouts/Base.astro';
 		float topLine = exp(-pow((vUv.y - 0.945)/0.004, 2.0));
 		float band = clamp(hem*0.55 + side*0.45 + top*0.55 + (hemLine + sideLine + topLine)*0.35, 0.0, 1.0);
 		// opacity: thin face on, thicker where the cloth turns edge on or folds over itself
-		float a = 0.035 + 0.27*pow(1.0 - facing, 1.4) + 0.14*(1.0 - diff) + crease*0.10;
+		float a = 0.02 + 0.19*pow(1.0 - facing, 1.5) + 0.095*(1.0 - diff) + crease*0.065;
 		a = a*weave + band*0.30;
 		vec3 col;
 		if (uDark < 0.5) {
@@ -133,8 +133,8 @@ import Base from '../../layouts/Base.astro';
 			if (i + 1 < W) add(a, a + 1, 1);
 			if (j + 1 < H) add(a, a + W, 1);
 			if (i + 1 < W && j + 1 < H) { add(a, a + W + 1, 0.6); add(a + 1, a + W, 0.6); }
-			if (i + 2 < W) add(a, a + 2, 0.05);
-			if (j + 2 < H) add(a, a + 2 * W, 0.05);
+			if (i + 2 < W) add(a, a + 2, 0.09);
+			if (j + 2 < H) add(a, a + 2 * W, 0.09);
 		}
 		if (mesh) { scene.remove(mesh); geo.dispose(); }
 		if (rod) { scene.remove(rod); }
@@ -157,18 +157,18 @@ import Base from '../../layouts/Base.astro';
 	let gust = 0, nextGust = 1, clock = 0, wob = 0;
 	function stepWind(dt: number) {
 		nextGust -= dt;
-		if (nextGust <= 0) { gust = Math.min(1, gust + 0.25 + Math.random() * 0.4); nextGust = 0.8 + Math.random() * Math.random() * 7; }
-		gust *= Math.exp(-dt * (0.3 + Math.random() * 0.25));
+		if (nextGust <= 0) { gust = Math.min(1, gust + 0.18 + Math.random() * 0.3); nextGust = 1.2 + Math.random() * Math.random() * 8; }
+		gust *= Math.exp(-dt * 0.22);
 		wob += dt;
 	}
 	const hash = (x: number) => { const s = Math.sin(x * 127.1) * 43758.5453; return s - Math.floor(s); };
 	const vnoise = (x: number) => { const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f); return hash(i) * (1 - u) + hash(i + 1) * u; };
 	function windAt(x: number, y: number, t: number, out: number[]) {
 		// a calm breeze with soft waves travelling across the cloth, plus the odd gentle gust
-		const flutter = 0.5 * Math.sin(wob * 1.3) + 0.3 * Math.sin(wob * 2.9 + 1.3) + 0.2 * Math.sin(wob * 0.55);
-		const lvl = P.wind * (0.72 + 0.3 * flutter + 1.5 * P.gust * gust);
-		const w1 = Math.sin(x * 1.5 + y * 0.45 + t * 1.5), w2 = Math.sin(x * 3.0 - y * 0.9 + t * 2.6 + 1.7), w3 = Math.sin(y * 2.0 + t * 0.9 + x * 0.8);
-		const local = 0.62 + 0.24 * w1 + 0.14 * w2 + 0.12 * w3 + 0.35 * vnoise(x * 0.8 + y * 0.5 + t * 0.7);
+		const flutter = 0.5 * Math.sin(wob * 0.9) + 0.25 * Math.sin(wob * 1.9 + 1.3) + 0.25 * Math.sin(wob * 0.45);
+		const lvl = P.wind * (0.68 + 0.22 * flutter + 1.2 * P.gust * gust);
+		const w1 = Math.sin(x * 1.2 + y * 0.4 + t * 1.0), w2 = Math.sin(x * 2.2 - y * 0.7 + t * 1.7 + 1.7), w3 = Math.sin(y * 1.5 + t * 0.6 + x * 0.6);
+		const local = 0.62 + 0.26 * w1 + 0.11 * w2 + 0.10 * w3 + 0.22 * vnoise(x * 0.6 + y * 0.4 + t * 0.45);
 		const m = lvl * local * 1.5;
 		out[0] = -m; out[1] = 0.10 * m * (vnoise(t * 0.6 + y) - 0.4); out[2] = 0.55 * m;
 	}
@@ -214,7 +214,7 @@ import Base from '../../layouts/Base.astro';
 			}
 		}
 		// verlet
-		const damp = 0.9965, dt2 = dt * dt;
+		const damp = 0.9945, dt2 = dt * dt;
 		for (let n = 0; n < N; n++) {
 			if (pinned[n]) continue;
 			const k = n * 3;
@@ -225,7 +225,7 @@ import Base from '../../layouts/Base.astro';
 			}
 		}
 		// constraints
-		for (let it = 0; it < 9; it++) {
+		for (let it = 0; it < 11; it++) {
 			for (let c = 0; c < cons.length; c++) {
 				const [a, b, rest, wgt] = cons[c];
 				const ia = a * 3, ib = b * 3;
