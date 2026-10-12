@@ -441,8 +441,8 @@ main { position: relative; z-index: 2; }
 .gear dd { margin: 0; color: var(--ink); }
 
 /* the artist's text: the opening lines show, the rest unfolds */
-.series-text { margin: 24px 0 0; max-width: 62ch; }
-.series-text .body p { font: 400 17px/1.8 var(--prose); color: var(--body-ink); margin: 0 0 1.3em; }
+.series-text { margin: 24px 0 0; max-width: 112ch; }
+.series-text .body p { font: 400 17px/1.8 var(--prose); color: var(--body-ink); margin: 0 0 1.3em; max-width: none; }
 .series-text details { margin-top: -0.4em; }
 .series-text summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; font: 400 11px/1.5 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); padding: 6px 0; }
 .series-text summary::-webkit-details-marker { display: none; }
