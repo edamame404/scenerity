@@ -124,7 +124,7 @@
 	'    vec3 hi = vec3(0.95,0.95,0.95), lo = vec3(0.088,0.088,0.088);',
 	'    float lum = clamp(inside*(0.30 + 0.60*cyl) + (1.0 - inside)*0.16 - edgeSh*0.25, 0., 1.);',
 	'    col = mix(lo, hi, lum);',
-	'    a = (mix(0.05, 0.34, inside) + edgeSh*0.10 + rimHi*0.12)*vv*(0.65 + 0.6*thread);',
+	'    a = (mix(0.06, 0.24, inside) + edgeSh*0.06 + rimHi*0.10)*vv*(0.65 + 0.6*thread);',
 	'  }',
 	'  a = clamp((a + grain)*edgeMask*uStrength*(uDark < 0.5 ? uBoost : 1.0), 0., uDark < 0.5 ? 0.78 : 0.85);',
 	'  gl_FragColor = vec4(col*a, a);',
