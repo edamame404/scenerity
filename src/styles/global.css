@@ -217,8 +217,8 @@ main { position: relative; z-index: 2; }
 
 /* soft shadows drifting over the page: leaves, poplar, pine, a window, blinds, a cloud and dappled light.
    Each layer is blurred once and only its transform and opacity animate, so it stays light. */
-.dapple { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; --k: 1.15; }
-[data-theme='dark'] .dapple { --k: 0.7; }
+.dapple { position: fixed; inset: 0; z-index: 3; mix-blend-mode: multiply; overflow: hidden; pointer-events: none; --k: 1.15; }
+[data-theme='dark'] .dapple { --k: 0.7; mix-blend-mode: screen; }
 .dp { position: absolute; color: #4f3418; mix-blend-mode: multiply; filter: blur(var(--blur, 16px)); will-change: transform, opacity;
 	--o1: 0.045; --o2: 0.11; opacity: calc(var(--o1) * var(--k));
 	animation: var(--sway) var(--sdur) ease-in-out infinite alternate, dp-breathe var(--bdur, 17s) ease-in-out var(--bdel, 0s) infinite alternate; }
