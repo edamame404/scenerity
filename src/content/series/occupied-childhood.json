@@ -33,7 +33,9 @@
 			],
 			"film": [
 				"Kodak Portra 800"
-			]
+			],
+			"place": "Truskavets",
+			"country": "Ukraine"
 		},
 		{
 			"file": "05-bears",
@@ -41,11 +43,13 @@
 			"caption": "Bears behind glass",
 			"camera": "Olympus OM-1n",
 			"lenses": [
-				"Zuiko 100mm f/2.8"
+				"Zuiko 50mm f/1.4"
 			],
 			"film": [
 				"Kodak Portra 800"
-			]
+			],
+			"place": "Truskavets",
+			"country": "Ukraine"
 		},
 		{
 			"file": "03-husky",
@@ -57,7 +61,9 @@
 			],
 			"film": [
 				"Kodak Portra 800"
-			]
+			],
+			"place": "Truskavets",
+			"country": "Ukraine"
 		},
 		{
 			"file": "04-chalk-hearts",
@@ -69,7 +75,9 @@
 			],
 			"film": [
 				"Kodak Portra 800"
-			]
+			],
+			"place": "Odesa",
+			"country": "Ukraine"
 		},
 		{
 			"file": "02-window-snowflake",
@@ -77,11 +85,13 @@
 			"caption": "Paper snowflake",
 			"camera": "Olympus OM-1n",
 			"lenses": [
-				"Zuiko 50mm f/1.4"
+				"Zuiko 100mm f/2.8"
 			],
 			"film": [
 				"Kodak Portra 800"
-			]
+			],
+			"place": "Vienna",
+			"country": "Austria"
 		},
 		{
 			"file": "06-red-truck",
@@ -93,7 +103,9 @@
 			],
 			"film": [
 				"Kodak Portra 800"
-			]
+			],
+			"place": "Vienna",
+			"country": "Austria"
 		},
 		{
 			"file": "07-yellow-box",
@@ -105,7 +117,9 @@
 			],
 			"film": [
 				"Kodak Portra 800"
-			]
+			],
+			"place": "Vienna",
+			"country": "Austria"
 		}
 	]
 }
