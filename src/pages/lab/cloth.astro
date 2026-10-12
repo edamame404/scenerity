@@ -7,7 +7,7 @@ import Base from '../../layouts/Base.astro';
 	<div class="wrap">
 		<div class="lab-head">
 			<h1>Cloth lab</h1>
-			<p>A real cloth simulation of a sheer curtain: 44 x 64 threads joined by springs, hung from a rod, gathered at the top so it pleats by itself, and pushed by a gusty wind from the right. The hem, the side edges, the heading tape and the rod are drawn so it reads as a curtain.</p>
+			<p>A real cloth simulation of a sheer curtain: 44 x 64 threads joined by springs, hung from a rod, gathered at the top so it pleats by itself, and pushed by a gusty wind from the right. It hangs from above the screen, so only the cloth, its side edges and its hem corners are in view.</p>
 		</div>
 	</div>
 	<div class="cl-bar" role="group" aria-label="Cloth controls">
@@ -109,9 +109,9 @@ import Base from '../../layouts/Base.astro';
 		renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); renderer.setSize(w, hgt, false);
 		const halfH_ = Math.tan((camera.fov * Math.PI) / 360) * camera.position.z; halfH = halfH_; halfW = halfH_ * aspect;
 		const narrow = aspect < 1;
-		Wc = narrow ? 2.4 : 3.7; Hc = narrow ? 4.6 : 4.9;
+		Wc = narrow ? 2.4 : 3.7; Hc = halfH_ * 2 + 0.15;
 		const g = P.gather, gs = (Wc * g) / (W - 1), dx = Wc / (W - 1), dy = Hc / (H - 1);
-		const rodRight = halfW - (narrow ? 0.3 : 0.55), rodLeft = rodRight - Wc * g, rodY = halfH - 0.75;
+		const rodRight = halfW - (narrow ? 0.1 : 0.25), rodLeft = rodRight - Wc * g, rodY = halfH + 0.6;   // the rod and the gathered top stay above the screen
 		const pleatCols = 7, lam = pleatCols * gs, amp = lam * 0.29;
 		for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
 			const k = (j * W + i) * 3;
@@ -147,8 +147,7 @@ import Base from '../../layouts/Base.astro';
 		const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, len, 10), ink); bar.rotation.z = Math.PI / 2; bar.position.set(rodLeft + (Wc * g) / 2, rodY + 0.06, 0); rod.add(bar);
 		for (const sx of [rodLeft - 0.26, rodRight + 0.26]) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.06, 14, 10), ink); f.position.set(sx, rodY + 0.06, 0); rod.add(f); }
 		for (let i = 0; i < W; i += 4) { const r = new THREE.Mesh(new THREE.TorusGeometry(0.04, 0.007, 6, 18), ink); r.position.set(rodLeft + i * gs, rodY + 0.02, 0); rod.add(r); }
-		scene.add(rod);
-		applyTheme();
+		applyTheme();   // rod is built but not added: the top of the curtain is out of view
 	}
 
 	// wind
