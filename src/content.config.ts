@@ -33,6 +33,7 @@ const series = defineCollection({
 				alt: z.string(),
 				caption: z.string(),
 				place: z.string().optional(),
+				spot: z.string().optional(),
 				country: z.string().optional(),
 				camera: z.string().optional(),
 				lenses: z.union([z.string(), z.array(z.string())]).optional(),
