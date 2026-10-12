@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Tile from '../../components/Tile.astro';
-import { fmt, pad } from '../../lib';
+import { fmt, fmtRange, pad } from '../../lib';
 import sizes from '../../data/photo-sizes.json';
 
 export async function getStaticPaths() {
@@ -39,7 +39,7 @@ const items = s.photos.map((p) => ({
 <Base title={s.title} description={s.summary} shadows={shadows}>
 	<div class="wrap">
 		<div class="lab-head">
-			<div class="label crumb"><a href="/street-photography/">Street photography</a> / {fmt(s.date)}{s.place ? ` / ${s.place}` : ''}</div>
+			<div class="label crumb"><a href="/street-photography/">Street photography</a> / {fmtRange(s.date, s.dateEnd)}{s.place ? ` / ${s.place}` : ''}</div>
 			<h1>{s.title}</h1>
 			<p>{s.summary}</p>
 			{(s.camera || s.lenses || s.film) && (

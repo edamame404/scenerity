@@ -18,6 +18,7 @@ const series = defineCollection({
 	schema: z.object({
 		title: z.string(),
 		date: z.coerce.date(),
+		dateEnd: z.coerce.date().optional(),
 		place: z.string().optional(),
 		summary: z.string(),
 		camera: z.string().optional(),
