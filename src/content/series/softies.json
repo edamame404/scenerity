@@ -4,12 +4,12 @@
 	"place": "Odesa, Truskavets, Vienna",
 	"summary": "Shot on film in 2024 in three cities: Odesa, Truskavets and Vienna.",
 	"photos": [
-		{ "file": "01-soldier-claw-machine", "alt": "A soldier with a crutch stands at a lit claw machine holding a large white teddy bear, a queue waiting behind him in the dark", "caption": "Claw machine at night" },
-		{ "file": "02-window-snowflake", "alt": "A white window in a grey stone facade with a paper snowflake on the glass and a heart-shaped shadow inside", "caption": "Paper snowflake" },
-		{ "file": "03-husky", "alt": "A plush husky lying on a pile of soft toys inside a claw machine", "caption": "Husky on top" },
-		{ "file": "04-chalk-hearts", "alt": "Chalk drawings of a cat, hearts and a star on paving stones, a black shoe at the edge of the frame", "caption": "Chalk on the pavement" },
-		{ "file": "05-bears", "alt": "Large teddy bears behind glass in neon-lit claw machines", "caption": "Bears behind glass" },
-		{ "file": "06-red-truck", "alt": "A red delivery truck with two small teddy bears on the dashboard", "caption": "Passengers" },
-		{ "file": "07-yellow-box", "alt": "A yellow wall box with a round window showing a small toy horse, graffiti below it", "caption": "Wish box" }
+		{"file": "01-soldier-claw-machine", "alt": "A soldier with a crutch stands at a lit claw machine holding a large white teddy bear, a queue waiting behind him in the dark", "caption": "Claw machine at night"},
+		{"file": "05-bears", "alt": "Large teddy bears behind glass in neon-lit claw machines", "caption": "Bears behind glass"},
+		{"file": "03-husky", "alt": "A plush husky lying on a pile of soft toys inside a claw machine", "caption": "Husky on top"},
+		{"file": "04-chalk-hearts", "alt": "Chalk drawings of a cat, hearts and a star on paving stones, a black shoe at the edge of the frame", "caption": "Chalk on the pavement"},
+		{"file": "02-window-snowflake", "alt": "A white window in a grey stone facade with a paper snowflake on the glass and a heart-shaped shadow inside", "caption": "Paper snowflake"},
+		{"file": "06-red-truck", "alt": "A red delivery truck with two small teddy bears on the dashboard", "caption": "Passengers"},
+		{"file": "07-yellow-box", "alt": "A yellow wall box with a round window showing a small toy horse, graffiti below it", "caption": "Wish box"}
 	]
 }
