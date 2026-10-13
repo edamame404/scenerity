@@ -353,16 +353,48 @@
 		},
 		{
 			"file": "32-paper-snowflake",
-			"alt": "A white-framed window on a grey stone facade, a paper snowflake on the glass and the dark shape of a heart-shaped balloon against warm yellow light inside",
+			"alt": "A white window in a grey stone facade with a paper snowflake on the glass and a heart-shaped shadow inside",
 			"caption": "Paper snowflake",
-			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 100mm f/2.8"
+			],
+			"film": [
+				"Kodak Portra 800"
+			],
+			"place": "Vienna",
+			"country": "Austria",
+			"year": 2024
+		},
+		{
+			"file": "33-drivers",
+			"alt": "A red delivery truck with two small teddy bears on the dashboard",
+			"caption": "Drivers",
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
 			],
 			"film": [
-				"Kodak Portra 400"
-			]
+				"Kodak Portra 800"
+			],
+			"place": "Vienna",
+			"country": "Austria",
+			"year": 2024
+		},
+		{
+			"file": "34-letter-box",
+			"alt": "A yellow wall box with a round window showing a small toy horse, graffiti below it",
+			"caption": "Letter box",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 800"
+			],
+			"place": "Vienna",
+			"country": "Austria",
+			"year": 2024
 		}
 	]
 }
