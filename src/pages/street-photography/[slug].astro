@@ -263,9 +263,10 @@ const items = photos.map((p) => ({
 		document.getElementById('lb-fit').addEventListener('click', resetZoom);
 		document.getElementById('lb-actual').addEventListener('click', actualSize);
 		const fullBtn = document.getElementById('lb-full');
-		if (!dlg.requestFullscreen) fullBtn.hidden = true;
+		const root = document.documentElement;
+		if (!root.requestFullscreen) fullBtn.hidden = true;
 		fullBtn.addEventListener('click', () => {
-			if (document.fullscreenElement) document.exitFullscreen(); else dlg.requestFullscreen().catch(() => {});
+			if (document.fullscreenElement) document.exitFullscreen(); else root.requestFullscreen().catch(() => {});
 		});
 		dlg.addEventListener('keydown', (e) => {
 			if (e.key === 'ArrowLeft') show(i - 1);

@@ -166,7 +166,7 @@ button.tile .frame { width: 100%; flex: none; }
 
 .lightbox .tools { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .lightbox .tools button[hidden] { display: none; }
-dialog.lightbox:fullscreen { background: var(--paper); }
+
 
 /* viewer polish: no focus ring on the photo area, safe areas on notched phones */
 .lightbox .pic:focus { outline: none; }
