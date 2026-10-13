@@ -5,7 +5,7 @@
 	"countries": [
 		"Spain"
 	],
-	"summary": "A day in Barcelona in May with the team: mosaic chimneys, a graffiti bar, the hill, and the cemetery angels.",
+	"summary": "Five days in Barcelona in May with the team: mosaic chimneys, a graffiti bar, the hill, and the cemetery angels.",
 	"photos": [
 		{
 			"file": "11-palm-shadow",
@@ -227,5 +227,6 @@
 			"alt": "A black and white print of a dancer beside a half of blue sky, set in a stone wall",
 			"caption": "Print on a stone wall"
 		}
-	]
+	],
+	"dateEnd": "2025-05-26"
 }
