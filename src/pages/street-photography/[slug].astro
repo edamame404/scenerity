@@ -68,7 +68,7 @@ const items = photos.map((p) => ({
 				return (
 					<div class="row">
 						{row.map(({ p, i, r }) => (
-							<Tile natural big={i < lead} series={entry.id} file={p.file} index={i}
+							<Tile natural plain big={i < lead} series={entry.id} file={p.file} index={i}
 								style={`--r:${r.toFixed(4)};--n:${row.length};--s:${sumR.toFixed(4)}${i < lead ? ';--cap:860px' : ''}`}
 								tag={`#${pad(i + 1)}${p.spot || p.place ? ' ' + (p.spot ?? p.place) : ''}`} tagRight="Open" title={p.caption} />
 						))}
