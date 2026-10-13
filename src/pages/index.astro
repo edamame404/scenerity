@@ -14,13 +14,13 @@ const all = [
 	...thoughts.map((e) => ({ type: 'thought', date: e.data.date, e })),
 ].sort((a, b) => +b.date - +a.date);
 ---
-<Base title="Photo essays and thoughts" description="Photo essays shot on film, and thoughts. Newest first.">
+<Base title="Photo essays and thoughts" description="Albums from my travels, on film and digital, and thoughts on work, people, art and culture.">
 	<Curtain slot="backdrop" />
 	<CurtainCloth slot="backdrop" />
 	<div class="wrap">
 		<div class="lab-head">
 			<h1>Photo essays and thoughts</h1>
-			<p>Photo essays shot on film, and thoughts.</p>
+			<p>Albums from my travels, on film and digital. Thoughts on work, people, art and culture.</p>
 		</div>
 		<div class="grid">
 			{all.map((x, i) => {
