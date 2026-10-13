@@ -43,7 +43,7 @@ const groups: [string, readonly string[]][] = [
 		</div>
 		<div class="grid" id="photo-grid" data-mode="photos" hidden>
 			{photoTiles.map(({ s, p, n, tags }) => (
-				<Tile href={`/street-photography/${s.id}/#${n}`} series={s.id} file={p.file} tags={tags}
+				<Tile href={`/street-photography/${s.id}/#${n}`} series={s.id} file={p.file} tags={tags} plain
 					tag={s.data.title} tagRight={p.place ?? ''} title={p.caption} />
 			))}
 		</div>
