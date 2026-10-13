@@ -42,6 +42,25 @@ def ink_png(arr):
     return Image.fromarray(rgba, "RGBA")
 
 
+OWNER = "shkriabina"
+RIGHTS = "\u00a9 shkriabina. All rights reserved. Not to be copied, downloaded or used without written permission. scenerity.org"
+_exif = Image.Exif()
+_exif[0x013B] = OWNER      # Artist
+_exif[0x8298] = RIGHTS     # Copyright
+EXIF = _exif.tobytes()
+XMP = (
+    '<?xpacket begin="\ufeff" id="W5M0MpCehiHzreSzNTczkc9d"?>'
+    '<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">'
+    '<rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" '
+    'xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/" xmlns:plus="http://ns.useplus.org/ldf/xmp/1.0/" '
+    'xmpRights:Marked="True" xmpRights:WebStatement="https://scenerity.org/">'
+    f'<dc:creator><rdf:Seq><rdf:li>{OWNER}</rdf:li></rdf:Seq></dc:creator>'
+    f'<dc:rights><rdf:Alt><rdf:li xml:lang="x-default">{RIGHTS}</rdf:li></rdf:Alt></dc:rights>'
+    '</rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="w"?>'
+).encode("utf-8")
+META = {"exif": EXIF, "xmp": XMP}
+
+
 def resize_long(im, long_edge):
     im = ImageOps.exif_transpose(im).convert("RGB")
     s = long_edge / max(im.size)
@@ -61,11 +80,11 @@ def process(series_dir, sizes):
         stem = f.stem
         oriented = ImageOps.exif_transpose(im)
         sizes[f"{series_dir.name}/{stem}"] = [oriented.width, oriented.height]
-        resize_long(im, 2800).save(out / f"{stem}-full.webp", quality=82, method=6)
+        resize_long(im, 2800).save(out / f"{stem}-full.webp", quality=82, method=6, **META)
         t = ImageOps.exif_transpose(im).convert("RGB")
         t = t.resize((900, round(t.height * 900 / t.width)), Image.LANCZOS)
-        t.save(out / f"{stem}-tile.webp", quality=80, method=6)
-        ink_png(halftone(gray(im, 900))).save(out / f"{stem}-halftone.webp", lossless=True, method=6)
+        t.save(out / f"{stem}-tile.webp", quality=80, method=6, **META)
+        ink_png(halftone(gray(im, 900))).save(out / f"{stem}-halftone.webp", lossless=True, method=6, **META)
         n += 1
         print(f"  {series_dir.name}/{stem}")
     return n
