@@ -38,7 +38,7 @@ const items = photos.map((p) => ({
 <Base title={s.title} description={s.summary} shadows={shadows}>
 	<div class="wrap">
 		<div class="lab-head">
-			<div class="label crumb"><a href="/street-photography/">Street photography</a> / {fmtRange(s.date, s.dateEnd)}{s.place ? ` / ${s.place}` : ''}</div>
+			<div class="label crumb"><a href="/street-photography/">Street photography</a> / {s.dateLabel ?? fmtRange(s.date, s.dateEnd)}{s.place ? ` / ${s.place}` : ''}</div>
 			<h1>{s.title}</h1>
 			<p>{s.summary}</p>
 			{(meta.country.length + meta.camera.length + meta.lenses.length + meta.film.length > 0) && (

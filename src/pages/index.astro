@@ -28,7 +28,7 @@ const all = [
 				if (x.type === 'photos') {
 					const s = x.e as typeof series[number];
 					return <Tile href={`/street-photography/${s.id}/`} series={s.id} file={s.data.photos[0].file}
-						tag={`${n} Photos`} tagRight={fmtRange(s.data.date, s.data.dateEnd)} title={s.data.title} text={s.data.summary} />;
+						tag={`${n} Photos`} tagRight={(s.data.dateLabel ?? fmtRange(s.data.date, s.data.dateEnd))} title={s.data.title} text={s.data.summary} />;
 				}
 				const s = x.e as typeof thoughts[number];
 				return <Tile href={`/thoughts/${s.id}/`} tag={`${n} Thought`} tagRight={fmt(s.data.date)} title={s.data.title} text={s.data.summary} />;

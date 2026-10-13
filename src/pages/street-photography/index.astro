@@ -39,7 +39,7 @@ const groups: [string, readonly string[]][] = [
 		<div class="grid" id="series-grid" data-mode="series">
 			{series.map((s, i) => (
 				<Tile href={`/street-photography/${s.id}/`} series={s.id} file={s.data.photos[0].file} tags={seriesTags(s)}
-					tag={`#${pad(i + 1)} ${s.data.place ?? 'Series'}`} tagRight={fmtRange(s.data.date, s.data.dateEnd)} title={s.data.title} text={`${s.data.photos.length} photos`} />
+					tag={`#${pad(i + 1)} ${s.data.place ?? 'Series'}`} tagRight={(s.data.dateLabel ?? fmtRange(s.data.date, s.data.dateEnd))} title={s.data.title} text={`${s.data.photos.length} photos`} />
 			))}
 		</div>
 		<div class="grid" id="photo-grid" data-mode="photos" hidden>
