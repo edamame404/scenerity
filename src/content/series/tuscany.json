@@ -1,0 +1,422 @@
+{
+	"title": "Flamingo gathering in Tuscany",
+	"date": "2026-08-01",
+	"dateLabel": "2026.08",
+	"place": "Tuscany",
+	"countries": [
+		"Italy"
+	],
+	"summary": "A summer gathering in a villa in Tuscany: flamingo floats, long dinners, a cooking class and a day in Florence.",
+	"photos": [
+		{
+			"file": "01-flamingo-gathering",
+			"alt": "Fifteen people in sunglasses standing in front of a white outbuilding behind two flamingo floats, one making a heart with his hands",
+			"caption": "Flamingo gathering",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "02-sun-on-floor",
+			"alt": "A diagonal band of sunlight across a dark tiled floor beside the edge of a floral armchair, black and white",
+			"caption": "Sun on the floor",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "03-window-to-valley",
+			"alt": "A tall dark window frame with green hills and a haze of valley beyond, sunlight on the stone sill, black and white",
+			"caption": "Window to the valley",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "04-pergola-path",
+			"alt": "A garden path under a pergola of climbing roses, dappled shade on the gravel, black and white",
+			"caption": "Pergola path",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "05-chair-and-curtains",
+			"alt": "A wooden chair in front of sheer curtains in a tall window, the curtains casting a wavy shadow, black and white",
+			"caption": "Chair and curtains",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "06-fiat-500",
+			"alt": "A vintage Fiat 500 parked on gravel above a stone wall, hills and mountains behind, black and white",
+			"caption": "Fiat 500",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "07-mirror",
+			"alt": "A person holding a camera, reflected in a mirror in a bakery above a glass counter, black and white",
+			"caption": "Mirror",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "08-focaccia",
+			"alt": "Slabs of focaccia and small pizzas on a counter, a hand reaching in at the top, black and white",
+			"caption": "Focaccia",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "09-autostrada",
+			"alt": "A motorway curve with a guardrail and an overpass, a wing mirror in the corner, black and white",
+			"caption": "Autostrada",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "10-tunnel",
+			"alt": "A motorway under a long steel-roofed gallery, a van ahead, black and white",
+			"caption": "Tunnel",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "11-wing-mirror",
+			"alt": "A car's wing mirror reflecting the driver as the road blurs past, black and white",
+			"caption": "Wing mirror",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "12-glitter-ring",
+			"alt": "A clear inflatable ring full of gold glitter floating on bright turquoise water, its shadow on the pool floor",
+			"caption": "Glitter ring",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "13-two-flamingos",
+			"alt": "Two pink flamingo floats at the corner of a pool, a row of tiny flamingo drink holders behind them",
+			"caption": "Two flamingos",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "14-umbrella-flamingo",
+			"alt": "A paper flamingo hanging from the pole of a cream parasol over a clipped garden and a pale villa",
+			"caption": "Flamingo under the parasol",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "15-toast",
+			"alt": "A long dinner table under a chandelier, a smiling man standing and guests raising glasses and bottles toward him",
+			"caption": "Toast",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "16-laughing",
+			"alt": "A laughing woman in glasses and a checked shirt beside a man in a white T-shirt covering his face, in front of grey panelled doors",
+			"caption": "Laughing",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "17-profile-sunglasses",
+			"alt": "A man in profile in a white T-shirt and narrow black sunglasses against dark foliage",
+			"caption": "Profile",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "18-poker",
+			"alt": "People playing cards at a wooden table with pasta and pistachios as chips, a beer bottle and phones among the cards",
+			"caption": "Poker",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "19-poker-night",
+			"alt": "A card game on a wooden table with a laptop showing hand rankings, cards laid out, pasta and pistachios for chips",
+			"caption": "Poker night",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "20-valley-view",
+			"alt": "Dry fennel stalks in front of reeds and a hazy valley with mountains in warm evening light",
+			"caption": "Valley view",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "21-fennel-sky",
+			"alt": "Seed heads of dry fennel against a blue and pink evening sky above the valley",
+			"caption": "Fennel against the sky",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "22-yellow-house",
+			"alt": "A tall ochre house with barred windows beside an empty road, mountains in the distance and a pole with insulators",
+			"caption": "Yellow house",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "23-cooking-class",
+			"alt": "About twenty people in white aprons holding glasses of white wine behind a table of fresh pasta and bruschetta, a gilded mirror on the wall",
+			"caption": "Cooking class",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "24-cheers-kitchen",
+			"alt": "People in aprons clinking wine glasses around a table with sparkling wine bottles, an ornate mirror behind",
+			"caption": "Cheers in the kitchen",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "25-cheers-cook",
+			"alt": "A man in a green apron clinking glasses with the group, snacks and pasta boards on the table in front",
+			"caption": "Cheers with the cook",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "26-pasta-table",
+			"alt": "Boards of fresh tagliatelle, ravioli, bruschetta, salami and crisps on a wooden table",
+			"caption": "Pasta table",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			]
+		},
+		{
+			"file": "27-number-23",
+			"alt": "An arched iron grille above a doorway with a lion head and the house number 23, a bright reflected window shape on the wall",
+			"caption": "Number 23",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			],
+			"place": "Florence"
+		},
+		{
+			"file": "28-florence-street",
+			"alt": "A man on a bicycle with a yellow bag riding down a narrow sunlit street, a bell tower at its end and boys sitting on a step",
+			"caption": "Street in Florence",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			],
+			"place": "Florence"
+		},
+		{
+			"file": "29-motorbikes",
+			"alt": "A long row of parked motorbikes and scooters along a stone palazzo wall",
+			"caption": "Motorbikes",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			],
+			"place": "Florence"
+		},
+		{
+			"file": "30-neptune",
+			"alt": "The marble statue of Neptune with sea horses and spraying water in front of a stone palazzo",
+			"caption": "Fountain of Neptune",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			],
+			"place": "Florence"
+		},
+		{
+			"file": "31-vespa",
+			"alt": "A cream Vespa parked in a narrow shaded cobbled street, a bright slice of sky above",
+			"caption": "Vespa",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Portra 160"
+			],
+			"place": "Florence"
+		},
+		{
+			"file": "32-sunglasses",
+			"alt": "Five people in black sunglasses with arms crossed in front of a dark-framed window and green leaves",
+			"caption": "Sunglasses",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "33-chins-in-hands",
+			"alt": "Five people at a table, two women in front resting their chins on their hands, three men standing behind, one holding a copy of High Output Management",
+			"caption": "Chins in hands",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "34-reading-together",
+			"alt": "Five people in sunglasses leaning over an open copy of High Output Management",
+			"caption": "Reading together",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "35-sunglasses-closer",
+			"alt": "Five people in black sunglasses with arms crossed, standing close in front of a dark-framed window",
+			"caption": "Sunglasses, closer",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "36-reading-vertical",
+			"alt": "Five people in sunglasses laughing over an open copy of High Output Management",
+			"caption": "Reading, vertical",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "37-floating",
+			"alt": "A man in a pink flamingo ring in a pool with olive hills and a parasol behind",
+			"caption": "Floating",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "38-two-floats",
+			"alt": "A woman waving from one flamingo float and a man lying back in another, small flamingo cup holders around them",
+			"caption": "Two floats",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "39-sofa-laptop",
+			"alt": "A man with earbuds working on a laptop on a tufted sofa, a phone charging beside him",
+			"caption": "Working from the sofa",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "40-laptop-on-floor",
+			"alt": "A bearded man in glasses sitting cross-legged on the floor typing on a laptop in front of a shelf of books",
+			"caption": "Laptop on the floor",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "41-arms-crossed",
+			"alt": "A smiling man in a navy T-shirt with arms crossed beside red geraniums and a brick path",
+			"caption": "Arms crossed",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "42-ring",
+			"alt": "A man in sunglasses catching a spinning glitter ring in front of a dark green hedge",
+			"caption": "Catching the ring",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "43-splash",
+			"alt": "A woman in a red swimsuit rising from the pool with her hands together above her head, an orange ball behind her",
+			"caption": "Splash",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
+		},
+		{
+			"file": "44-little-swimmer",
+			"alt": "A toddler in flamingo swim shorts carrying a green ball past a striped paddling pool",
+			"caption": "Little swimmer",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 180mm f/2.8"
+			]
+		},
+		{
+			"file": "45-flamingo-hat",
+			"alt": "A woman in large sunglasses at the pool edge with a small flamingo float on her head",
+			"caption": "Flamingo hat",
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 180mm f/2.8"
+			]
+		}
+	]
+}
