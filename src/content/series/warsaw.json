@@ -1,7 +1,7 @@
 {
 	"title": "Warsaw",
 	"date": "2025-01-01",
-	"dateLabel": "2025.01",
+	"dateLabel": "2024-2025",
 	"place": "Warsaw",
 	"countries": [
 		"Poland"
@@ -43,6 +43,66 @@
 			"film": [
 				"Ilford HP5 Plus 400"
 			]
+		},
+		{
+			"file": "05-lake-view",
+			"alt": "A wide view over a lake and lava fields, the low sun glittering on the water between dark hills, black and white",
+			"caption": "Light on the water",
+			"camera": "Canon Prima Mini II",
+			"film": [
+				"Kodak Double-X"
+			],
+			"year": 2024
+		},
+		{
+			"file": "06-dog-on-the-floor",
+			"alt": "A curly dog lying with its nose on its paw on a pale tiled floor, white clogs at the edges of the frame, black and white",
+			"caption": "Dog on the floor",
+			"camera": "Canon Prima Mini II",
+			"film": [
+				"Kodak Double-X"
+			],
+			"year": 2024
+		},
+		{
+			"file": "07-hug-with-dog",
+			"alt": "A woman in a checked flannel shirt hugging a man who holds a blurred dog on his lap, a balcony window and apartment blocks behind, black and white",
+			"caption": "Hug with the dog",
+			"camera": "Canon Prima Mini II",
+			"film": [
+				"Kodak Double-X"
+			],
+			"year": 2024
+		},
+		{
+			"file": "08-girl-with-dog",
+			"alt": "A smiling woman in a flannel shirt holding a poodle, a man resting his chin on his hand behind her, black and white",
+			"caption": "Girl with the dog",
+			"camera": "Canon Prima Mini II",
+			"film": [
+				"Kodak Double-X"
+			],
+			"year": 2024
+		},
+		{
+			"file": "09-blur",
+			"alt": "A dark, out-of-focus abstract of shadow and bright shapes, black and white",
+			"caption": "Blur",
+			"camera": "Canon Prima Mini II",
+			"film": [
+				"Kodak Double-X"
+			],
+			"year": 2024
+		},
+		{
+			"file": "10-dog-portrait",
+			"alt": "A curly white poodle looking up at the camera while held in someone's hands, black and white",
+			"caption": "Dog portrait",
+			"camera": "Canon Prima Mini II",
+			"film": [
+				"Kodak Double-X"
+			],
+			"year": 2024
 		}
 	]
 }
