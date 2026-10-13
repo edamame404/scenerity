@@ -102,6 +102,67 @@
 			"file": "18-alpenrose-lake",
 			"alt": "Sharp pink alpenrose and yellow globeflowers in a meadow beside a green mountain lake under a larch branch",
 			"caption": "Alpenrose by the lake"
+		},
+		{
+			"file": "19-sforza-courtyard",
+			"alt": "A castle courtyard with a two-storey brick-trimmed loggia, a rectangular pool and lawn with a stone capital in the foreground",
+			"caption": "Castle courtyard",
+			"place": "Milan",
+			"spot": "Castello Sforzesco"
+		},
+		{
+			"file": "20-park-and-arch",
+			"alt": "A broad lawn with people resting between dark trees, a triumphal arch small at the far end of the park",
+			"caption": "Park and arch",
+			"place": "Milan",
+			"spot": "Parco Sempione"
+		},
+		{
+			"file": "21-pride-at-the-arch",
+			"alt": "A dense crowd in front of a stage with rainbow columns beneath a triumphal arch topped with a bronze chariot",
+			"caption": "Milano Pride at the arch",
+			"place": "Milan",
+			"spot": "Arco della Pace"
+		},
+		{
+			"file": "22-pride-float-google",
+			"alt": "A parade float covered in rainbow stripes and green and yellow balloons, people on top, a crowd below",
+			"caption": "Pride float",
+			"place": "Milan"
+		},
+		{
+			"file": "23-pride-float-balloons",
+			"alt": "A parade float with arches of rainbow balloons above a crowd, the roof of a white police car in the foreground",
+			"caption": "Float and police car",
+			"place": "Milan"
+		},
+		{
+			"file": "24-duomo-facade",
+			"alt": "The marble Gothic facade of Milan cathedral with pinnacles and statues, seen from below against a blue sky",
+			"caption": "Duomo",
+			"place": "Milan",
+			"spot": "Duomo di Milano"
+		},
+		{
+			"file": "25-duomo-relief",
+			"alt": "A carved marble relief of flowers, a hare and a bow in a long recessed panel, seen at a steep angle",
+			"caption": "Duomo relief",
+			"place": "Milan",
+			"spot": "Duomo di Milano"
+		},
+		{
+			"file": "26-duomo-bronze-door",
+			"alt": "A tall bronze cathedral door with rows of relief scenes and quatrefoil medallions, green with age",
+			"caption": "Bronze door",
+			"place": "Milan",
+			"spot": "Duomo di Milano"
+		},
+		{
+			"file": "27-doges-palace",
+			"alt": "Domes, arcades and statues around a courtyard of the Doge's Palace, seen from below against a pale blue sky",
+			"caption": "Palazzo Ducale",
+			"place": "Venice",
+			"spot": "Palazzo Ducale"
 		}
 	]
 }
