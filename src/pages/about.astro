@@ -6,6 +6,7 @@ import Base from '../layouts/Base.astro';
 		<div class="label meta">About</div>
 		<h1>About</h1>
 		<div class="body">
+			<figure class="me"><img src="/photos/vienna/10-pizza-tile.webp" width="900" height="597" alt="Kristina in star-shaped glasses eating a slice of pizza, black and white" /></figure>
 			<p>I'm Kristina. Photography has been my hobby for the last two years.</p>
 			<p>I'm on the road often now, and film has become harder to use. So I bought a used Fujifilm X-T3 and I'm learning to shoot digital.</p>
 			<p>I have a Master's in Journalism and worked for several years at the Ukrainian broadcaster Suspilne. Now I do content, SEO and PR for an American startup.</p>
@@ -13,3 +14,7 @@ import Base from '../layouts/Base.astro';
 		</div>
 	</article>
 </Base>
+<style>
+	.me { margin: 0 0 1.8em; }
+	.me img { display: block; width: 100%; height: auto; }
+</style>
