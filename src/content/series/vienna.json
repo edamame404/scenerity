@@ -1,0 +1,147 @@
+{
+	"title": "My temporary home in Vienna",
+	"date": "2026-09-01",
+	"dateLabel": "2025-2026",
+	"place": "Vienna",
+	"countries": [
+		"Austria"
+	],
+	"summary": "Light, shadows and small things from my temporary home in Vienna.",
+	"photos": [
+		{
+			"file": "01-glass-facade",
+			"alt": "A tall glass office facade reflecting a pale cloudy sky, a stone block building beside it, seen from below",
+			"caption": "Glass facade",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Gold 200"
+			]
+		},
+		{
+			"file": "02-steel-petals",
+			"alt": "Folded polished steel sculpture shaped like petals against a blue sky with soft clouds",
+			"caption": "Steel petals",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Gold 200"
+			]
+		},
+		{
+			"file": "03-stucco-ceiling",
+			"alt": "An ornate rococo stucco ceiling with cherubs, garlands and a rectangular skylight, seen from below",
+			"caption": "Stucco ceiling",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Gold 200"
+			]
+		},
+		{
+			"file": "04-swan",
+			"alt": "A white swan on dark rippled water, its neck and reflection curving in the light",
+			"caption": "Swan",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Gold 200"
+			]
+		},
+		{
+			"file": "05-fitting-room",
+			"alt": "A woman in a coral cropped T-shirt photographing herself with a film camera in a fitting room mirror, patchwork curtains behind",
+			"caption": "Fitting room",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Gold 200"
+			]
+		},
+		{
+			"file": "06-red-light",
+			"alt": "A deep red-orange glow along the folds of a dark fabric, teal shadows around it",
+			"caption": "Red light",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Gold 200"
+			]
+		},
+		{
+			"file": "07-minion-window",
+			"alt": "A small yellow figure on the sill behind an old window with frosted glass, graffiti on the wall below, black and white",
+			"caption": "Minion in the window",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Double-X"
+			]
+		},
+		{
+			"file": "08-shadow-on-mat",
+			"alt": "A bright rectangle of sunlight on a ribbed mat with cut-out postcards and the shadow of a plant, black and white",
+			"caption": "Shadow on the mat",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Double-X"
+			]
+		},
+		{
+			"file": "09-japanese-design",
+			"alt": "A book called Japanese Design and a compact camera on a patterned bedspread, black and white",
+			"caption": "Japanese Design",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Double-X"
+			]
+		},
+		{
+			"file": "10-pizza",
+			"alt": "A woman in star-shaped glasses eating a slice of pizza in front of white tiles and a neon sign, black and white",
+			"caption": "Pizza and cream",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Double-X"
+			]
+		},
+		{
+			"file": "11-cutting-mat",
+			"alt": "A green cutting mat with a blurred photo print in the middle, surrounded by collage cut-outs of faces and torn paper, black and white",
+			"caption": "Cutting mat",
+			"camera": "Olympus O-Product",
+			"film": [
+				"Kodak Double-X"
+			]
+		},
+		{
+			"file": "12-ducks",
+			"alt": "Mallards swimming on a green pond beside tall grasses",
+			"caption": "Ducks",
+			"camera": "Fujifilm X-T3",
+			"lenses": [
+				"Fujinon 18-55mm f/2.8-4"
+			]
+		},
+		{
+			"file": "13-stump",
+			"alt": "A hollow, moss-covered tree stump in tall grass in warm light",
+			"caption": "Stump",
+			"camera": "Fujifilm X-T3",
+			"lenses": [
+				"Fujinon 18-55mm f/2.8-4"
+			]
+		},
+		{
+			"file": "14-stump-close",
+			"alt": "A close view of the same hollow stump, moss on its rim and a dark opening in the middle",
+			"caption": "Stump, closer",
+			"camera": "Fujifilm X-T3",
+			"lenses": [
+				"Fujinon 18-55mm f/2.8-4"
+			]
+		},
+		{
+			"file": "15-dragonfly",
+			"alt": "A red dragonfly resting on a weathered wooden railing, blurred reeds behind",
+			"caption": "Dragonfly",
+			"camera": "Fujifilm X-T3",
+			"lenses": [
+				"Fujinon 18-55mm f/2.8-4"
+			]
+		}
+	]
+}
