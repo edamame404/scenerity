@@ -19,7 +19,8 @@
 	const ok = !!(el && (probe.getContext('webgl2') || probe.getContext('webgl')));
 	if (!ok) document.documentElement.dataset.curtain = 'fallback';
 	if (ok) {
-		const go = () => import('three').then((THREE) => {
+		const load = () => import('three').catch(() => new Promise((r) => setTimeout(r, 800)).then(() => import('three')));
+		const go = () => load().then((THREE) => {
 	
 		const start = (canvas: HTMLCanvasElement, side: number) => {
 		const root = document.documentElement;
@@ -264,7 +265,8 @@
 
 		build();
 		settle();
-		canvas.addEventListener('webglcontextlost', () => { root.dataset.curtain = 'fallback'; });
+		canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); console.warn('[curtain] WebGL context lost'); });
+		canvas.addEventListener('webglcontextrestored', () => { build(); settle(); draw(); });
 		draw();
 		root.dataset.curtain = 'cloth';
 		if (!reduce) requestAnimationFrame(frame);
@@ -274,7 +276,7 @@
 		};
 		start(el as HTMLCanvasElement, 1);
 		start(document.getElementById('cloth-home-l') as HTMLCanvasElement, -1);
-		}).catch(() => { document.documentElement.dataset.curtain = 'fallback'; });
+		}).catch((err) => { console.warn('[curtain] cloth failed, using the CSS curtain', err); document.documentElement.dataset.curtain = 'fallback'; });
 		if ('requestIdleCallback' in window) (window as any).requestIdleCallback(go, { timeout: 1500 }); else setTimeout(go, 300);
 	}
 </script>
