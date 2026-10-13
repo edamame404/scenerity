@@ -1,3 +1,4 @@
+@font-face { font-family: 'Inconsolata Fallback'; src: local('Menlo'), local('Courier New'), local('monospace'); size-adjust: 83%; ascent-override: 85%; descent-override: 20%; line-gap-override: 0%; }
 :root {
 	/* strictly black and white: white paper, black ink, neutral greys */
 	--paper: #fdfaf4;
@@ -8,10 +9,10 @@
 	--body-ink: #1f1f1f;
 	--title-ink: #000000;
 	--rule: #cfcfcf;
-	--display: 'Inconsolata Variable', ui-monospace, Menlo, monospace;
-	--head: 'Lekton', 'Inconsolata Variable', monospace;
-	--ui: 'Inconsolata Variable', ui-monospace, Menlo, monospace;
-	--prose: 'Lekton', 'Inconsolata Variable', ui-monospace, monospace;
+	--display: 'Inconsolata Variable', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
+	--head: 'Lekton', 'Inconsolata Variable', 'Inconsolata Fallback', monospace;
+	--ui: 'Inconsolata Variable', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
+	--prose: 'Lekton', 'Inconsolata Variable', 'Inconsolata Fallback', ui-monospace, monospace;
 	--page: 1180px;
 	--gutter: clamp(16px, 4vw, 32px);
 }

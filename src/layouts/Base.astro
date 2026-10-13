@@ -4,6 +4,8 @@ import '@fontsource/lekton/400.css';
 import '../styles/global.css';
 import Subscribe from '../components/Subscribe.astro';
 import WordField from '../components/WordField.astro';
+import incUrl from '@fontsource-variable/inconsolata/files/inconsolata-latin-wght-normal.woff2?url';
+import lekUrl from '@fontsource/lekton/files/lekton-latin-400-normal.woff2?url';
 import social from '../data/social.json';
 import Dapple from '../components/Dapple.astro';
 
@@ -22,6 +24,8 @@ const nav = [
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href={incUrl} as="font" type="font/woff2" crossorigin />
+		<link rel="preload" href={lekUrl} as="font" type="font/woff2" crossorigin />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<title>{full}</title>
 		<meta name="description" content={description} />
