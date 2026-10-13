@@ -285,6 +285,71 @@
 			"film": [
 				"Ilford HP5 Plus 400"
 			]
+		},
+		{
+			"file": "27-riesenrad",
+			"alt": "The steel frame and cabins of the Vienna Riesenrad ferris wheel against a cloudy sky, a snowflake decoration hanging on a wire, black and white",
+			"caption": "Riesenrad",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "28-painted-bird",
+			"alt": "A close view of an expressionist painting of a creature with a large dark eye and thick white brushstrokes, black and white",
+			"caption": "Painted creature",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "29-brushstrokes",
+			"alt": "A close view of a painting of swirling brushstrokes and torn shapes in black and white",
+			"caption": "Brushstrokes",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "30-painted-windows",
+			"alt": "A pale modern facade with real windows and painted ones, a woman on a painted balcony, a vase of flowers and a cat, bare branches across it",
+			"caption": "Painted windows",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 400"
+			]
+		},
+		{
+			"file": "31-gondola",
+			"alt": "A ferris wheel gondola with a painted portrait of an emperor in an ornate frame against a blue and white sky",
+			"caption": "Gondola",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 400"
+			]
 		}
 	]
 }
