@@ -225,7 +225,7 @@ main { position: relative; z-index: 2; }
 
 /* soft shadows drifting over the page: leaves, poplar, pine, a window, blinds, a cloud and dappled light.
    Each layer is blurred once and only its transform and opacity animate, so it stays light. */
-.dapple { position: fixed; inset: 0; z-index: 3; mix-blend-mode: multiply; overflow: hidden; pointer-events: none; --k: 1.15; }
+.dapple { position: fixed; inset: 0; z-index: 1; mix-blend-mode: multiply; overflow: hidden; pointer-events: none; --k: 1.15; }
 [data-theme='dark'] .dapple { --k: 0.7; mix-blend-mode: screen; }
 .dp { position: absolute; color: #000; mix-blend-mode: multiply; filter: blur(var(--blur, 16px)); will-change: transform, opacity;
 	--o1: 0.045; --o2: 0.11; opacity: calc(var(--o1) * var(--k));
@@ -458,3 +458,4 @@ main { position: relative; z-index: 2; }
 /* Photos: no drag, no long-press save menu, clicks pass through to the tile or viewer */
 .tile img, .lightbox .pic img, .frame img, .prose img { -webkit-user-drag: none; user-drag: none; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; pointer-events: none; }
 .site-footer .rights { flex: 0 0 100%; order: 3; margin: 0; max-width: 62ch; text-transform: none; letter-spacing: 0.02em; }
+.grid .tile, .grid button.tile { background: var(--paper); }
