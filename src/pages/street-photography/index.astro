@@ -11,7 +11,6 @@ const seriesTags = (s: (typeof series)[number]) => metaTags(albumMeta(s.data));
 const sorted = (a: string[]) => [...new Set(a)].sort((x, y) => x.localeCompare(y));
 const groups: [string, readonly string[]][] = [
 	['Country', sorted(photoTiles.flatMap((t) => t.tags).filter((t) => series.some((s) => albumMeta(s.data).country.includes(t))))],
-	['City', sorted(series.flatMap((s) => albumMeta(s.data).city))],
 	['Camera', GEAR.camera],
 	['Lens', GEAR.lenses],
 	['Film', GEAR.film],
