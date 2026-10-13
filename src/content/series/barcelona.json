@@ -8,6 +8,11 @@
 	"summary": "A day in Barcelona in May with the team: mosaic chimneys, a graffiti bar, the hill, and the cemetery angels.",
 	"photos": [
 		{
+			"file": "11-palm-shadow",
+			"alt": "The shadow of a fan palm on a white wall above a row of parked motorbikes",
+			"caption": "Palm shadow"
+		},
+		{
 			"file": "01-chimneys",
 			"alt": "Five tall chimneys covered in broken ceramic mosaic, each topped with a ball of coloured tiles, against a white sky",
 			"caption": "Chimneys"
@@ -56,11 +61,6 @@
 			"file": "10-street-to-sea",
 			"alt": "A steep street between brick buildings, a white van, two pedestrians and a sliver of sea at the end",
 			"caption": "Street to the sea"
-		},
-		{
-			"file": "11-palm-shadow",
-			"alt": "The shadow of a fan palm on a white wall above a row of parked motorbikes",
-			"caption": "Palm shadow"
 		},
 		{
 			"file": "12-gothic-window",
