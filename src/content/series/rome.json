@@ -16,6 +16,11 @@
 	],
 	"photos": [
 		{
+			"file": "10-scooter-mirror",
+			"alt": "A scooter mirror reflecting a street, in front of a crumbling wall with a stencil of figures evolving into a cyclist",
+			"caption": "Scooter mirror"
+		},
+		{
 			"file": "01-lantern-arch",
 			"alt": "A lantern hanging in a dark arch that frames a pale courtyard with a balustrade and round window",
 			"caption": "Lantern in the arch"
@@ -59,11 +64,6 @@
 			"file": "09-door-ring",
 			"alt": "A worn iron door ring on a dark green door, a second ring blurred beside it",
 			"caption": "Door ring"
-		},
-		{
-			"file": "10-scooter-mirror",
-			"alt": "A scooter mirror reflecting a street, in front of a crumbling wall with a stencil of figures evolving into a cyclist",
-			"caption": "Scooter mirror"
 		},
 		{
 			"file": "11-posters",
