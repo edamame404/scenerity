@@ -454,3 +454,6 @@ main { position: relative; z-index: 2; }
 .series-text details[open] summary .less { display: inline; }
 .series-text summary:hover span { text-decoration: underline; text-underline-offset: 3px; }
 .series-text details[open] .body { margin-top: 14px; }
+
+/* Photos: no drag, no long-press save menu, clicks pass through to the tile or viewer */
+.tile img, .lightbox .pic img, .frame img, .prose img { -webkit-user-drag: none; user-drag: none; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; pointer-events: none; }

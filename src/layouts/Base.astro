@@ -31,6 +31,7 @@ const nav = [
 		<meta name="description" content={description} />
 		<meta property="og:title" content={full} />
 		<meta property="og:description" content={description} />
+		<meta name="robots" content="noai, noimageai" />
 		<meta name="generator" content={Astro.generator} />
 		<script is:inline>
 			(function () {
@@ -78,6 +79,10 @@ const nav = [
 			}); });
 			paint();
 		})();
+	</script>
+	<script is:inline>
+		document.addEventListener('contextmenu', function (e) { if (e.target.closest && e.target.closest('.tile, .frame, .lightbox, .prose img, img')) e.preventDefault(); });
+		document.addEventListener('dragstart', function (e) { if (e.target.tagName === 'IMG') e.preventDefault(); });
 	</script>
 	<Dapple layers={shadows} />
 	</body>
