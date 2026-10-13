@@ -4,7 +4,8 @@
 	"place": "Côte d'Azur",
 	"countries": [
 		"France",
-		"Italy"
+		"Italy",
+		"Monaco"
 	],
 	"film": [
 		"Ilford HP5 Plus 400",
@@ -431,7 +432,7 @@
 			"file": "32-cat-in-window",
 			"alt": "A grey cat asleep on the sill of an open window with white shutters, a cream facade below",
 			"caption": "Cat in the window",
-			"country": "France",
+			"country": "Monaco",
 			"year": 2025,
 			"camera": "Olympus OM-1n",
 			"film": [
@@ -439,7 +440,8 @@
 			],
 			"lenses": [
 				"Zuiko 100mm f/2.8"
-			]
+			],
+			"place": "Monaco"
 		}
 	],
 	"dateLabel": "2025-2026"
