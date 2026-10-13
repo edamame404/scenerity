@@ -23,17 +23,26 @@
 		{
 			"file": "02-window-slit",
 			"alt": "A narrow gap between two dark panels framing a rooftop and a clock tower, blurred leaves above, black and white",
-			"caption": "Through the gap"
+			"caption": "Through the gap",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
 		},
 		{
 			"file": "03-perfektionismus",
 			"alt": "A stack of magazines on a shelf seen between two black bars, the top cover reading Perfektionismus, black and white",
-			"caption": "Perfektionismus"
+			"caption": "Perfektionismus",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
 		},
 		{
 			"file": "04-cantucci",
 			"alt": "An open box of Cantucci Toscani on a white shelf between a blurred glass jar and a dark ceramic cup, black and white",
-			"caption": "Cantucci"
+			"caption": "Cantucci",
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
 		}
 	]
 }
