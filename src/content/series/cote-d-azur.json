@@ -163,11 +163,14 @@
 			"alt": "A swimmer seen from behind in calm open water, a headland on the horizon, black and white",
 			"caption": "Swimmer",
 			"place": "Nice",
-			"camera": "Olympus O-Product",
+			"camera": "Olympus OM-1n",
 			"film": [
 				"Ilford HP5 Plus 400"
 			],
-			"country": "France"
+			"country": "France",
+			"lenses": [
+				"Zuiko 180mm f/2.8"
+			]
 		},
 		{
 			"file": "13-cat-on-wall",

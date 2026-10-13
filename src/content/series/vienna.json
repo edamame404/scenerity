@@ -395,6 +395,66 @@
 			"place": "Vienna",
 			"country": "Austria",
 			"year": 2024
+		},
+		{
+			"file": "35-o-product-book",
+			"alt": "An Olympus O-Product camera on an open book about Olympus design, double exposed with a second page, black and white",
+			"caption": "Double exposure",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Ilford HP5 Plus 400"
+			],
+			"place": "Vienna",
+			"country": "Austria",
+			"year": 2026
+		},
+		{
+			"file": "36-duck-reflections",
+			"alt": "A duck swimming through rippled reflections on dark water, black and white",
+			"caption": "Duck in the reflections",
+			"lenses": [
+				"Zuiko 100mm f/2.8"
+			],
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Ilford HP5 Plus 400"
+			],
+			"place": "Vienna",
+			"country": "Austria",
+			"year": 2026
+		},
+		{
+			"file": "37-two-ducks",
+			"alt": "Two ducks on dark water scattered with petals, black and white",
+			"caption": "Two ducks",
+			"lenses": [
+				"Zuiko 100mm f/2.8"
+			],
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Ilford HP5 Plus 400"
+			],
+			"place": "Vienna",
+			"country": "Austria",
+			"year": 2026
+		},
+		{
+			"file": "38-duck-on-the-bank",
+			"alt": "A duck turning its head on rippling water beside a grassy bank, black and white",
+			"caption": "Duck by the bank",
+			"lenses": [
+				"Zuiko 100mm f/2.8"
+			],
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Ilford HP5 Plus 400"
+			],
+			"place": "Vienna",
+			"country": "Austria",
+			"year": 2026
 		}
 	]
 }
