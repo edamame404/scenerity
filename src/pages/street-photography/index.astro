@@ -18,7 +18,7 @@ const groups: [string, readonly string[]][] = [
 ---
 <Base title="Street photography" description="Street photography on film, shown as photo series. Newest first." shadows={['fl']}>
 	<div class="wrap">
-		<div class="lab-head"><h1>Street photography</h1><p id="intro">Street photography on film. {series.length} series, newest first. Hover a tile for the original.</p><p>I prefer film. The only edits I make to my photos are occasional crops.</p></div>
+		<div class="lab-head"><h1>Street photography</h1><p id="intro">Street photography on film.</p><p>I prefer film. The only edits I make to my photos are occasional crops.</p></div>
 		<div class="viewswitch" role="group" aria-label="View">
 			<button type="button" class="chip" data-view="series" aria-pressed="true">Series</button>
 			<button type="button" class="chip" data-view="photos" aria-pressed="false">Photos</button>
@@ -100,7 +100,7 @@ const groups: [string, readonly string[]][] = [
 			t.hidden = !ok; if (ok) shown++;
 		});
 		clear.hidden = on.size === 0; empty.hidden = shown > 0;
-		intro.textContent = view === 'photos' ? `${tiles.length} photos, newest series first. Click a photo to open it in its series.` : `Street photography on film. ${tiles.length} series, newest first. Hover a tile for the original.`;
+		intro.textContent = view === 'photos' ? `${tiles.length} photos, newest series first. Click a photo to open it in its series.` : `Street photography on film.`;
 		try {
 			const u = new URL(location.href);
 			on.size ? u.searchParams.set('f', [...on].join('|')) : u.searchParams.delete('f');
