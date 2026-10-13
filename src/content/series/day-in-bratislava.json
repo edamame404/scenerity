@@ -161,35 +161,40 @@
 			"alt": "A supermarket window covered by a large photo of a smiling woman, her face smudged with dark ink, next to a red and yellow BILLA sign",
 			"caption": "Billa",
 			"place": "Bratislava",
-			"country": "Slovakia"
+			"country": "Slovakia",
+			"spot": "City center"
 		},
 		{
 			"file": "07-portcullis",
 			"alt": "A steel portcullis hung on a wall between two buildings, a coat of arms with three towers at its centre",
 			"caption": "Portcullis",
 			"place": "Bratislava",
-			"country": "Slovakia"
+			"country": "Slovakia",
+			"spot": "City center"
 		},
 		{
 			"file": "12-clock",
 			"alt": "A facade clock above three rows of small bells with long shadows, a person walking out of a dark passage below, black and white",
 			"caption": "Clock and bells",
 			"place": "Bratislava",
-			"country": "Slovakia"
+			"country": "Slovakia",
+			"spot": "City center"
 		},
 		{
 			"file": "15-hearts",
 			"alt": "Three pixel-style hearts, cream, blue and red, fixed to a grooved stone wall over yellow graffiti",
 			"caption": "Three hearts",
 			"place": "Bratislava",
-			"country": "Slovakia"
+			"country": "Slovakia",
+			"spot": "City center"
 		},
 		{
 			"file": "18-white-building",
 			"alt": "A bare tree in front of a white stone building with a square opening to the sky, dark steps in front",
 			"caption": "Bare tree, white building",
 			"place": "Bratislava",
-			"country": "Slovakia"
+			"country": "Slovakia",
+			"spot": "City center"
 		}
 	]
 }
