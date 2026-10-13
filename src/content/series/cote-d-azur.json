@@ -330,7 +330,14 @@
 			"caption": "Children on the rocks",
 			"country": "France",
 			"year": 2025,
-			"spot": "Château de la Napoule"
+			"spot": "Château de la Napoule",
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Kodak Portra 400"
+			],
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
 		},
 		{
 			"file": "26-villa-garden",
@@ -338,14 +345,28 @@
 			"caption": "Villa at the end of the garden",
 			"country": "France",
 			"year": 2025,
-			"spot": "Villa Ephrussi de Rothschild"
+			"spot": "Villa Ephrussi de Rothschild",
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Kodak Portra 400"
+			],
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
 		},
 		{
 			"file": "27-pebbles",
 			"alt": "A small collection of pale and rust-coloured pebbles arranged on a large reddish rock in the sun",
 			"caption": "Pebbles",
 			"country": "France",
-			"year": 2025
+			"year": 2025,
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Kodak Portra 400"
+			],
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
 		},
 		{
 			"file": "28-catamaran-slit",
@@ -353,7 +374,14 @@
 			"caption": "Catamaran through a slit",
 			"country": "France",
 			"year": 2025,
-			"spot": "Château de la Napoule"
+			"spot": "Château de la Napoule",
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Kodak Portra 400"
+			],
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
 		},
 		{
 			"file": "29-water-through-stone",
@@ -361,7 +389,14 @@
 			"caption": "Water through stone",
 			"country": "France",
 			"year": 2025,
-			"spot": "Château de la Napoule"
+			"spot": "Château de la Napoule",
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Kodak Portra 400"
+			],
+			"lenses": [
+				"Zuiko 100mm f/2.8"
+			]
 		},
 		{
 			"file": "30-palm-leaf",
@@ -369,21 +404,42 @@
 			"caption": "Palm leaf",
 			"country": "France",
 			"year": 2025,
-			"spot": "Château de la Napoule"
+			"spot": "Château de la Napoule",
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Kodak Portra 400"
+			],
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
 		},
 		{
 			"file": "31-statue-and-yachts",
 			"alt": "A small white statue behind clipped bushes and a wire fence, with two large yachts on the bay and mountains in the haze",
 			"caption": "Statue and yachts",
 			"country": "France",
-			"year": 2025
+			"year": 2025,
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Kodak Portra 400"
+			],
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
 		},
 		{
 			"file": "32-cat-in-window",
 			"alt": "A grey cat asleep on the sill of an open window with white shutters, a cream facade below",
 			"caption": "Cat in the window",
 			"country": "France",
-			"year": 2025
+			"year": 2025,
+			"camera": "Olympus OM-1n",
+			"film": [
+				"Kodak Portra 400"
+			],
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			]
 		}
 	]
 }
