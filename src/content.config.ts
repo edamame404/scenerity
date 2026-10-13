@@ -38,6 +38,7 @@ const series = defineCollection({
 				camera: z.string().optional(),
 				lenses: z.union([z.string(), z.array(z.string())]).optional(),
 				film: z.union([z.string(), z.array(z.string())]).optional(),
+				year: z.number().optional(),
 			}),
 		),
 	}),

@@ -32,7 +32,7 @@ const items = photos.map((p) => ({
 	tile: `/photos/${entry.id}/${p.file}-tile.webp`,
 	alt: p.alt,
 	caption: p.caption,
-	place: (() => { const m = photoMeta(s, p); return [p.spot, p.place ?? m.city[0], m.camera.join(', '), m.lenses.join(', '), m.film.join(', ')].filter(Boolean).join(' / '); })(),
+	place: (() => { const m = photoMeta(s, p); return [p.spot, p.place ?? m.city[0], m.camera.join(', '), m.lenses.join(', '), m.film.join(', '), m.year.join(', ')].filter(Boolean).join(' / '); })(),
 }));
 ---
 <Base title={s.title} description={s.summary} shadows={shadows}>
@@ -46,6 +46,7 @@ const items = photos.map((p) => ({
 					{meta.country.length > 0 && <div><dt>{meta.country.length > 1 ? 'Countries' : 'Country'}</dt><dd>{meta.country.join(', ')}</dd></div>}
 					{meta.camera.length > 0 && <div><dt>{meta.camera.length > 1 ? 'Cameras' : 'Camera'}</dt><dd>{meta.camera.join(', ')}</dd></div>}
 					{meta.lenses.length > 0 && <div><dt>{meta.lenses.length > 1 ? 'Lenses' : 'Lens'}</dt><dd>{meta.lenses.join(', ')}</dd></div>}
+					{meta.year.length > 0 && <div><dt>{meta.year.length > 1 ? 'Years' : 'Year'}</dt><dd>{meta.year.join(', ')}</dd></div>}
 					{meta.film.length > 0 && <div><dt>Film</dt><dd>{meta.film.join(', ')}</dd></div>}
 				</dl>
 			)}

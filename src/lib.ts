@@ -41,19 +41,21 @@ export function photoMeta(s: any, p: any) {
 		camera: own(p.camera, list(s.camera)),
 		lenses: own(p.lenses, list(s.lenses)),
 		film: own(p.film, list(s.film)),
+		year: [String(p.year ?? new Date(s.date).getUTCFullYear())],
 	};
 }
 
 /** Everything an album covers: its own fields plus every photo's. */
 export function albumMeta(s: any) {
 	const m = s.photos.map((p: any) => photoMeta(s, p));
-	const all = (k: 'country' | 'city' | 'camera' | 'lenses' | 'film', own: string[]) => uniq([...own, ...m.flatMap((x: any) => x[k])]);
+	const all = (k: 'country' | 'city' | 'camera' | 'lenses' | 'film' | 'year', own: string[]) => uniq([...own, ...m.flatMap((x: any) => x[k])]);
 	return {
 		country: all('country', s.countries ?? []),
 		city: all('city', []),
 		camera: all('camera', list(s.camera)),
 		lenses: all('lenses', list(s.lenses)),
 		film: all('film', list(s.film)),
+		year: all('year', []),
 	};
 }
-export const metaTags = (m: { country: string[]; city: string[]; camera: string[]; lenses: string[]; film: string[] }) => [...m.country, ...m.city, ...m.camera, ...m.lenses, ...m.film];
+export const metaTags = (m: { country: string[]; city: string[]; camera: string[]; lenses: string[]; film: string[]; year: string[] }) => [...m.country, ...m.city, ...m.camera, ...m.lenses, ...m.film, ...m.year];
