@@ -1,7 +1,7 @@
 {
 	"title": "My temporary home in Vienna",
 	"date": "2026-09-01",
-	"dateLabel": "2025-2026",
+	"dateLabel": "2024-2026",
 	"place": "Vienna",
 	"countries": [
 		"Austria"
@@ -141,6 +141,149 @@
 			"camera": "Fujifilm X-T3",
 			"lenses": [
 				"Fujinon 18-55mm f/2.8-4"
+			]
+		},
+		{
+			"file": "16-linocuts",
+			"alt": "Framed linocut prints stacked in a shop window, a 1920s woman in a blue headscarf at the centre, red carnations and flying geese beside her",
+			"caption": "Linocuts",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 400"
+			]
+		},
+		{
+			"file": "17-freud-door",
+			"alt": "A brass plate reading Prof. Dr. Freud 3-4 on a dark panelled door above a round peephole, black and white",
+			"caption": "Prof. Dr. Freud",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "18-pillow",
+			"alt": "A white pillow with pleated edge lit against deep black shadow, black and white",
+			"caption": "Pillow",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "19-swan-wing",
+			"alt": "A large photograph of a white swan wing on a gallery wall, a blurred woman with long dark hair passing in front, black and white",
+			"caption": "Wing",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "20-shark-jaws",
+			"alt": "The open jaws of a shark with rows of teeth, a faint reflection of the photographer in the mouth, black and white",
+			"caption": "Jaws",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "21-bullet-holes",
+			"alt": "Shattered glass with four numbered bullet holes marked by evidence tags, black and white",
+			"caption": "Bullet holes",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "22-gallery-mirror",
+			"alt": "A blurred reflection of the photographer with a camera in a gallery window, a leather chair and a dark abstract painting, black and white",
+			"caption": "Gallery reflection",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "23-chandelier-flat",
+			"alt": "A wide oval crystal chandelier seen from below, glowing gold against darkness",
+			"caption": "Chandelier from below",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 400"
+			]
+		},
+		{
+			"file": "24-chandeliers",
+			"alt": "A row of crystal chandeliers receding diagonally into the dark, the nearest one sharp, the rest blurred into gold light",
+			"caption": "Chandeliers",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Kodak Portra 400"
+			]
+		},
+		{
+			"file": "25-eyes",
+			"alt": "A giant projection of a woman's eyes above a gallery room, visitors photographing in silhouette below, black and white",
+			"caption": "Eyes",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
+			]
+		},
+		{
+			"file": "26-bread-boxes",
+			"alt": "Two boxes with ink portraits on a metal shelf in a bakery window, an old building blurred behind, black and white",
+			"caption": "Bread boxes",
+			"year": 2024,
+			"camera": "Olympus OM-1n",
+			"lenses": [
+				"Zuiko 50mm f/1.4"
+			],
+			"film": [
+				"Ilford HP5 Plus 400"
 			]
 		}
 	]
