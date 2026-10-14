@@ -9,15 +9,15 @@
 	--body-ink: #1f1f1f;
 	--title-ink: #000000;
 	--rule: #cfcfcf;
-	--display: 'Inconsolata Variable', 'Anonymous Pro', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
-	--head: 'Lekton', 'Inconsolata Variable', 'Anonymous Pro', 'Inconsolata Fallback', monospace;
-	--ui: 'Inconsolata Variable', 'Anonymous Pro', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
-	--prose: 'Lekton', 'Inconsolata Variable', 'Anonymous Pro', 'Inconsolata Fallback', ui-monospace, monospace;
+	--display: 'Inconsolata Variable', 'IBM Plex Mono', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
+	--head: 'Lekton', 'Inconsolata Variable', 'IBM Plex Mono', 'Inconsolata Fallback', monospace;
+	--ui: 'Inconsolata Variable', 'IBM Plex Mono', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
+	--prose: 'Lekton', 'Inconsolata Variable', 'IBM Plex Mono', 'Inconsolata Fallback', ui-monospace, monospace;
 	--page: 1180px;
 	--gutter: clamp(16px, 4vw, 32px);
 }
 /* Ukrainian pages: one typewriter face for Cyrillic and Latin, so mixed text matches */
-html[lang='uk'] { --display: 'Anonymous Pro', 'Inconsolata Fallback', ui-monospace, Menlo, monospace; --head: var(--display); --ui: var(--display); --prose: var(--display); }
+html[lang='uk'] { --display: 'IBM Plex Mono', 'Inconsolata Fallback', ui-monospace, Menlo, monospace; --head: var(--display); --ui: var(--display); --prose: var(--display); }
 [data-theme='dark'] { --paper: #000000; --card: #000000; --card-solid: #000000; --ink: #ffffff; --mute: #b0b0b0; --rule: #333333; --body-ink: #e8e8e8; --title-ink: #ffffff; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; color-scheme: light; }
@@ -51,7 +51,7 @@ img, video { max-width: 100%; display: block; }
 /* header */
 .site-header { border-top: 1px solid var(--rule); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 32px; padding-top: 14px; padding-bottom: 14px; }
-.wordmark { font: 400 22px/1 var(--ui); text-transform: lowercase; text-decoration: none; letter-spacing: 0.01em; color: var(--title-ink); }
+.wordmark { font: 400 22px/1 'Inconsolata Variable', 'Inconsolata Fallback', ui-monospace, Menlo, monospace; text-transform: lowercase; text-decoration: none; letter-spacing: 0.01em; color: var(--title-ink); }
 .wordmark::before { content: '[ '; color: var(--mute); }
 .wordmark::after { content: ' ]'; color: var(--mute); }
 .nav { display: flex; gap: 22px; flex-wrap: wrap; }
