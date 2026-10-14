@@ -80,7 +80,7 @@ const ui = {
 		aboutParas: [
 			"I'm Kristina. I was born in Kakhovka and spent the following years in Odesa. There I worked for several years as a correspondent for Suspilne television and became interested in photography.",
 			"Soon after I left the job and started working in IT, I bought a film camera, a Canon Prima Mini II, which I later replaced with an Olympus OM-1n. My kit has four lenses: 28mm f/2.8, 50mm f/1.4, 100mm f/2.8 and 180mm f/2.8. I also have an Olympus O-Product, which I snapped up at an auction, and I love this little one very much.",
-			"After logistical problems with film, I had to play it safe with a digital camera, so my arsenal now also includes a Fujifilm X-T3. I bought it from a German man who was working temporarily in Vienna and had stopped using it. For now I'm getting to know it, and I still find the move from analog to digital difficult.",
+			"After logistical problems with film, I had to play it safe with a digital camera, so my arsenal now also includes a Fujifilm X-T3. I bought it from a German guy who was working temporarily in Vienna and had stopped using it. For now I'm getting to know it, and I still find the move from analog to digital difficult.",
 		],
 		aboutRights: 'All photographs and texts on this site are &copy; shkriabina, all rights reserved. Please do not copy, download or reuse them without written permission. To ask for permission, write to me at',
 		aboutPhotoAlt: 'Kristina in star-shaped glasses eating a slice of pizza, black and white',
