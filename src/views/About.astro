@@ -1,8 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import { getEntry } from 'astro:content';
 import { langOf, t } from '../i18n';
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
+const lviv = (await getEntry('series', 'lviv'))!.data;
+const shot = lviv.photos.find((p) => p.file === '15-mirror-selfie-red')!;
+const shotAlt = (lang === 'uk' ? shot.uk?.alt : undefined) ?? shot.alt;
 ---
 <Base title={L.about} shadows={['bl', 'cl']}>
 	<article class="prose">
@@ -10,7 +14,12 @@ const L = t(lang);
 		<h1>{L.about}</h1>
 		<div class="body">
 			<figure class="me"><img src="/photos/vienna/10-pizza-tile.webp" width="900" height="597" alt={L.aboutPhotoAlt} /></figure>
-			{L.aboutParas.map((para) => <p>{para}</p>)}
+			{L.aboutParas.map((para, i) => (
+				<>
+					<p>{para}</p>
+					{i === 1 && <figure class="me"><img src="/photos/lviv/15-mirror-selfie-red-tile.webp" width="900" height="597" alt={shotAlt} loading="lazy" /></figure>}
+				</>
+			))}
 			<p><Fragment set:html={L.aboutRights} /> <a href="mailto:shkriabina@gmail.com">shkriabina@gmail.com</a>.</p>
 		</div>
 	</article>
