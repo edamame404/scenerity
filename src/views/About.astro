@@ -4,16 +4,17 @@ import { getEntry } from 'astro:content';
 import { langOf, t } from '../i18n';
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
-const lviv = (await getEntry('series', 'lviv'))!.data;
-const altOf = (file: string) => {
-	const p = lviv.photos.find((x) => x.file === file)!;
+const albums = { lviv: (await getEntry('series', 'lviv'))!.data, vienna: (await getEntry('series', 'vienna'))!.data };
+const altOf = (album: keyof typeof albums, file: string) => {
+	const p = albums[album].photos.find((x) => x.file === file)!;
 	return (lang === 'uk' ? p.uk?.alt : undefined) ?? p.alt;
 };
-// beside the paragraph: Canon Prima Mini II on the left, Olympus OM-1n on the right, each level with its mention
-const pair = [['01-mirror-selfie', 'left', 'prima'], ['15-mirror-selfie-red', 'right', 'om1']];
+// beside the paragraph, each level with its mention: Canon Prima Mini II (left), Olympus OM-1n (right), Olympus O-Product (left, below the first)
+const pair = [['lviv', '01-mirror-selfie', 'left', 'prima'], ['lviv', '15-mirror-selfie-red', 'right', 'om1'], ['vienna', '35-o-product-book', 'left', 'oprod']] as const;
 const mark = (t: string) => t
 	.replace('Canon Prima Mini II', '<span data-anchor="prima">Canon Prima Mini II</span>')
-	.replace('Olympus OM-1n', '<span data-anchor="om1">Olympus OM-1n</span>');
+	.replace('Olympus OM-1n', '<span data-anchor="om1">Olympus OM-1n</span>')
+	.replace('Olympus O-Product', '<span data-anchor="oprod">Olympus O-Product</span>');
 ---
 <Base title={L.about} shadows={['bl', 'cl']}>
 	<article class="prose">
@@ -25,8 +26,8 @@ const mark = (t: string) => t
 				<div class="note-wrap">
 					<p set:html={mark(para)} />
 					<div class="notes">
-						{pair.map(([f, side, key]) => (
-							<figure class={`note ${side}`} data-for={key}><img src={`/photos/lviv/${f}-tile.webp`} width="900" height="597" alt={altOf(f)} loading="lazy" /></figure>
+						{pair.map(([album, f, side, key]) => (
+							<figure class={`note ${side}`} data-for={key}><img src={`/photos/${album}/${f}-tile.webp`} width="900" height="597" alt={altOf(album, f)} loading="lazy" /></figure>
 						))}
 					</div>
 				</div>
@@ -38,11 +39,48 @@ const mark = (t: string) => t
 	(function () {
 		var wrap = document.querySelector('.note-wrap');
 		if (!wrap) return;
+		var NS = 'http://www.w3.org/2000/svg';
+		var svg = document.createElementNS(NS, 'svg');
+		svg.setAttribute('class', 'arrows');
+		svg.setAttribute('aria-hidden', 'true');
+		wrap.appendChild(svg);
 		function place() {
-			var wide = matchMedia('(min-width: 1000px)').matches, top = wrap.getBoundingClientRect().top;
-			wrap.querySelectorAll('.note').forEach(function (f) {
+			var wide = matchMedia('(min-width: 1000px)').matches, wr = wrap.getBoundingClientRect(), floor = { left: 0, right: 0 };
+			svg.innerHTML = '';
+			var notes = wrap.querySelectorAll('.note');
+			notes.forEach(function (f) {
 				var a = wrap.querySelector('[data-anchor="' + f.dataset.for + '"]');
-				f.style.top = wide && a ? Math.round(a.getBoundingClientRect().top - top - 6) + 'px' : '';
+				if (!wide || !a) { f.style.top = ''; return; }
+				var side = f.classList.contains('left') ? 'left' : 'right';
+				var y = Math.max(Math.round(a.getBoundingClientRect().top - wr.top - (f.dataset.for === 'oprod' ? 6 : 100)), floor[side]);   // never overlap the photo above it
+				f.style.top = y + 'px';
+				floor[side] = y + f.offsetHeight + 16;
+			});
+			if (!wide) return;
+			svg.setAttribute('width', wr.width); svg.setAttribute('height', wr.height);
+			notes.forEach(function (f) {
+				var a = wrap.querySelector('[data-anchor="' + f.dataset.for + '"]');
+				if (!a) return;
+				var left = f.classList.contains('left'), r = a.getClientRects()[0], pr = f.getBoundingClientRect();
+				var top = r.top - wr.top, bottom = r.bottom - wr.top, mid = (top + bottom) / 2;
+				var clear = left ? r.left - wr.left < 8 : wr.right - r.right < 8;   // nothing on this line between the word and the margin
+				var tx = (left ? pr.right : pr.left) - wr.left + (left ? 5 : -5);
+				var ty = Math.min(Math.max(clear ? mid : bottom + 5, pr.top - wr.top + 14), pr.bottom - wr.top - 14);
+				var sx = left ? r.left - wr.left : r.right - wr.left;
+				var pts = [];
+				if (clear) pts.push([sx - (left ? 4 : -4), mid]);
+				else { var bx = left ? sx + 8 : sx - 8; pts.push([bx, bottom + 1], [bx, bottom + 5]); }
+				var lineY = pts[pts.length - 1][1];
+				var margin = left ? (tx + 16) : (tx - 16);
+				pts.push([margin, lineY], [margin, ty], [tx, ty]);
+				var d = 'M' + pts.map(function (q) { return q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join(' L');
+				var path = document.createElementNS(NS, 'path');
+				path.setAttribute('d', d); path.setAttribute('fill', 'none'); path.setAttribute('stroke', 'currentColor'); path.setAttribute('stroke-width', '1');
+				svg.appendChild(path);
+				var dir = left ? -1 : 1, head = document.createElementNS(NS, 'path');
+				head.setAttribute('d', 'M' + tx + ' ' + ty + ' L' + (tx - dir * 8) + ' ' + (ty - 4) + ' L' + (tx - dir * 8) + ' ' + (ty + 4) + 'Z');
+				head.setAttribute('fill', 'currentColor');
+				svg.appendChild(head);
 			});
 		}
 		place();
@@ -52,15 +90,17 @@ const mark = (t: string) => t
 </script>
 <style>
 	.me { margin: 0 0 1.8em; }
-	.notes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 1.8em; }
+	:global(.arrows) { display: none; }
+	.notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 0 0 1.8em; }
 	.note { margin: 0; }
 	.note img { display: block; width: 100%; height: auto; }
 	@media (min-width: 1000px) {
 		.note-wrap { position: relative; }
 		.notes { display: block; margin: 0; }
-		.note { position: absolute; top: 0; width: min(300px, calc((100vw - 100%) / 2 - 48px)); }
+		.note { position: absolute; top: 0; width: min(100%, calc((100vw - 100%) / 2 - 56px)); }
 		.note.left { right: calc(100% + 32px); }
 		.note.right { left: calc(100% + 32px); }
+		:global(.arrows) { display: block; position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; color: var(--mute); }
 	}
 	.me img { display: block; width: 100%; height: auto; }
 </style>
