@@ -5,8 +5,15 @@ import { langOf, t } from '../i18n';
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
 const lviv = (await getEntry('series', 'lviv'))!.data;
-const shot = lviv.photos.find((p) => p.file === '15-mirror-selfie-red')!;
-const shotAlt = (lang === 'uk' ? shot.uk?.alt : undefined) ?? shot.alt;
+const altOf = (file: string) => {
+	const p = lviv.photos.find((x) => x.file === file)!;
+	return (lang === 'uk' ? p.uk?.alt : undefined) ?? p.alt;
+};
+// beside the paragraph: Canon Prima Mini II on the left, Olympus OM-1n on the right, each level with its mention
+const pair = [['01-mirror-selfie', 'left', 'prima'], ['15-mirror-selfie-red', 'right', 'om1']];
+const mark = (t: string) => t
+	.replace('Canon Prima Mini II', '<span data-anchor="prima">Canon Prima Mini II</span>')
+	.replace('Olympus OM-1n', '<span data-anchor="om1">Olympus OM-1n</span>');
 ---
 <Base title={L.about} shadows={['bl', 'cl']}>
 	<article class="prose">
@@ -14,17 +21,46 @@ const shotAlt = (lang === 'uk' ? shot.uk?.alt : undefined) ?? shot.alt;
 		<h1>{L.about}</h1>
 		<div class="body">
 			<figure class="me"><img src="/photos/vienna/10-pizza-tile.webp" width="900" height="597" alt={L.aboutPhotoAlt} /></figure>
-			{L.aboutParas.map((para, i) => (
-				<>
-					<p>{para}</p>
-					{i === 1 && <figure class="me"><img src="/photos/lviv/15-mirror-selfie-red-tile.webp" width="900" height="597" alt={shotAlt} loading="lazy" /></figure>}
-				</>
-			))}
-			<p><Fragment set:html={L.aboutRights} /> <a href="mailto:shkriabina@gmail.com">shkriabina@gmail.com</a>.</p>
+			{L.aboutParas.map((para, i) => i === 1 ? (
+				<div class="note-wrap">
+					<p set:html={mark(para)} />
+					<div class="notes">
+						{pair.map(([f, side, key]) => (
+							<figure class={`note ${side}`} data-for={key}><img src={`/photos/lviv/${f}-tile.webp`} width="900" height="597" alt={altOf(f)} loading="lazy" /></figure>
+						))}
+					</div>
+				</div>
+			) : <p>{para}</p>)}
 		</div>
 	</article>
 </Base>
+<script is:inline>
+	(function () {
+		var wrap = document.querySelector('.note-wrap');
+		if (!wrap) return;
+		function place() {
+			var wide = matchMedia('(min-width: 1000px)').matches, top = wrap.getBoundingClientRect().top;
+			wrap.querySelectorAll('.note').forEach(function (f) {
+				var a = wrap.querySelector('[data-anchor="' + f.dataset.for + '"]');
+				f.style.top = wide && a ? Math.round(a.getBoundingClientRect().top - top - 6) + 'px' : '';
+			});
+		}
+		place();
+		window.addEventListener('resize', place);
+		if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
+	})();
+</script>
 <style>
 	.me { margin: 0 0 1.8em; }
+	.notes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 1.8em; }
+	.note { margin: 0; }
+	.note img { display: block; width: 100%; height: auto; }
+	@media (min-width: 1000px) {
+		.note-wrap { position: relative; }
+		.notes { display: block; margin: 0; }
+		.note { position: absolute; top: 0; width: min(300px, calc((100vw - 100%) / 2 - 48px)); }
+		.note.left { right: calc(100% + 32px); }
+		.note.right { left: calc(100% + 32px); }
+	}
 	.me img { display: block; width: 100%; height: auto; }
 </style>
