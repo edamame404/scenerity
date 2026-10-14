@@ -2,11 +2,23 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
+const uk = z.object({ title: z.string(), summary: z.string(), text: z.array(z.string()).optional(), dateLabel: z.string().optional() });
+
 const thoughts = defineCollection({
 	loader: glob({ pattern: '**/*.md', base: './src/content/thoughts' }),
 	schema: z.object({
 		title: z.string(),
 		date: z.coerce.date(),
+		summary: z.string(),
+		book: z.string().optional(),
+		draft: z.boolean().default(false),
+	}),
+});
+
+const thoughtsUk = defineCollection({
+	loader: glob({ pattern: '**/*.md', base: './src/content/thoughts-uk' }),
+	schema: z.object({
+		title: z.string(),
 		summary: z.string(),
 		book: z.string().optional(),
 		draft: z.boolean().default(false),
@@ -28,6 +40,7 @@ const series = defineCollection({
 		dateLabel: z.string().optional(),
 		text: z.array(z.string()).optional(),
 		draft: z.boolean().default(false),
+		uk: uk.optional(),
 		photos: z.array(
 			z.object({
 				file: z.string(),
@@ -40,9 +53,10 @@ const series = defineCollection({
 				lenses: z.union([z.string(), z.array(z.string())]).optional(),
 				film: z.union([z.string(), z.array(z.string())]).optional(),
 				year: z.number().optional(),
+				uk: z.object({ alt: z.string(), caption: z.string() }).optional(),
 			}),
 		),
 	}),
 });
 
-export const collections = { thoughts, series };
+export const collections = { thoughts, thoughtsUk, series };

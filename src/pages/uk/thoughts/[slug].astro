@@ -1,0 +1,10 @@
+---
+import { getCollection } from 'astro:content';
+import View from '../../../views/Thought.astro';
+export async function getStaticPaths() {
+	const all = await getCollection('thoughts', (e) => !e.data.draft);
+	const uk = await getCollection('thoughtsUk', (e) => !e.data.draft);
+	return all.map((entry) => ({ params: { slug: entry.id }, props: { entry, uk: uk.find((u) => u.id === entry.id) } }));
+}
+---
+<View entry={Astro.props.entry} uk={Astro.props.uk} />

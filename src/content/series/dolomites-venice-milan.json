@@ -15,149 +15,257 @@
 		{
 			"file": "01-foggy-peak",
 			"alt": "A dark rock peak wrapped in cloud above pines and green leaves, bright white sky",
-			"caption": "Peak in the cloud"
+			"caption": "Peak in the cloud",
+			"uk": {
+				"alt": "Темна скеляста вершина, оповита хмарою, над соснами та зеленим листям, яскраво-біле небо",
+				"caption": "Вершина в хмарі"
+			}
 		},
 		{
 			"file": "02-venice-canal",
 			"alt": "A narrow Venice canal between brick and pink buildings, moored boats and reflections, deep blue sky",
 			"caption": "Canal in Venice",
-			"place": "Venice"
+			"place": "Venice",
+			"uk": {
+				"alt": "Вузький венеційський канал між цегляними та рожевими будівлями, пришвартовані човни й відображення, глибоке синє небо",
+				"caption": "Канал у Венеції"
+			}
 		},
 		{
 			"file": "03-dolomites-village",
 			"alt": "A snow-streaked rock massif half in cloud above a green meadow with wooden chalets and tall spruces",
-			"caption": "Village under the peaks"
+			"caption": "Village under the peaks",
+			"uk": {
+				"alt": "Скелястий масив зі смугами снігу, наполовину в хмарі, над зеленою галявиною з дерев’яними шале та високими ялинами",
+				"caption": "Село під вершинами"
+			}
 		},
 		{
 			"file": "04-storm-meadow",
 			"alt": "Heavy grey clouds over the same rock massif, a green wildflower meadow and chalets below",
-			"caption": "Storm over the meadow"
+			"caption": "Storm over the meadow",
+			"uk": {
+				"alt": "Важкі сірі хмари над тим самим скелястим масивом, унизу зелений луг із польовими квітами та шале",
+				"caption": "Гроза над лугом"
+			}
 		},
 		{
 			"file": "05-four-friends",
 			"alt": "Four women standing together on a country road in front of the peaks, a meadow behind them",
-			"caption": "Four friends on the road"
+			"caption": "Four friends on the road",
+			"uk": {
+				"alt": "Чотири жінки стоять разом на сільській дорозі на тлі гір, позаду луг",
+				"caption": "Четверо подруг на дорозі"
+			}
 		},
 		{
 			"file": "06-clouds-valley",
 			"alt": "Cloud rolling through a forested valley, a rocky ridge on the right, dark larches in front",
-			"caption": "Clouds in the valley"
+			"caption": "Clouds in the valley",
+			"uk": {
+				"alt": "Хмара котиться залісненою долиною, праворуч скелястий хребет, попереду темні модрини",
+				"caption": "Хмари в долині"
+			}
 		},
 		{
 			"file": "07-rock-wall",
 			"alt": "A steep layered rock wall with mist over its jagged crest and pines at its foot",
-			"caption": "Rock wall in the mist"
+			"caption": "Rock wall in the mist",
+			"uk": {
+				"alt": "Крута шарувата скеляста стіна з туманом над зубчастим гребенем і соснами біля підніжжя",
+				"caption": "Скеля в тумані"
+			}
 		},
 		{
 			"file": "08-alpenrose",
 			"alt": "Pink alpenrose and yellow globeflowers in a meadow in front of a pale cliff",
-			"caption": "Alpenrose"
+			"caption": "Alpenrose",
+			"uk": {
+				"alt": "Рожеві рододендрони та жовті купальниці на лузі на тлі світлої скелі",
+				"caption": "Альпійська роза"
+			}
 		},
 		{
 			"file": "09-two-cows",
 			"alt": "Two cows with bells resting nose to nose on the shore of a green mountain lake",
-			"caption": "Two cows by the lake"
+			"caption": "Two cows by the lake",
+			"uk": {
+				"alt": "Дві корови з дзвониками відпочивають ніс до носа на березі зеленого гірського озера",
+				"caption": "Дві корови біля озера"
+			}
 		},
 		{
 			"file": "10-cow-by-the-lake",
 			"alt": "A brown cow with a leather bell collar lying on the grass at the edge of a turquoise lake, a rock face behind",
-			"caption": "Cow by the lake"
+			"caption": "Cow by the lake",
+			"uk": {
+				"alt": "Руда корова зі шкіряним нашийником із дзвоником лежить на траві край бірюзового озера, позаду скеля",
+				"caption": "Корова біля озера"
+			}
 		},
 		{
 			"file": "11-waving-from-the-boat",
 			"alt": "A wooden rowing boat on a turquoise lake with five friends waving, tall cliffs and forest behind",
-			"caption": "Waving from the boat"
+			"caption": "Waving from the boat",
+			"uk": {
+				"alt": "Дерев’яний гребний човен на бірюзовому озері, п’ятеро друзів махають рукою, позаду високі скелі й ліс",
+				"caption": "Махаємо з човна"
+			}
 		},
 		{
 			"file": "12-hat-and-socks",
 			"alt": "A woman in a white cap and sunglasses sitting in the bow of a wooden boat, mountains and blue sky behind",
-			"caption": "Hat and socks"
+			"caption": "Hat and socks",
+			"uk": {
+				"alt": "Жінка в білій кепці та сонцезахисних окулярах сидить на носі дерев’яного човна, позаду гори й синє небо",
+				"caption": "Кепка і шкарпетки"
+			}
 		},
 		{
 			"file": "13-lake-and-mountain",
 			"alt": "A turquoise lake with small rowing boats below a grey limestone mountain and a ridge of spruces",
-			"caption": "Lake and mountain"
+			"caption": "Lake and mountain",
+			"uk": {
+				"alt": "Бірюзове озеро з невеликими гребними човнами під сірою вапняковою горою та хребтом із ялин",
+				"caption": "Озеро і гора"
+			}
 		},
 		{
 			"file": "14-white-flowers",
 			"alt": "White mountain avens in the foreground, a blurred valley and distant peaks behind",
-			"caption": "White flowers"
+			"caption": "White flowers",
+			"uk": {
+				"alt": "Білі дріади на передньому плані, позаду розмита долина й далекі вершини",
+				"caption": "Білі квіти"
+			}
 		},
 		{
 			"file": "15-three-in-the-boat",
 			"alt": "Two women and a man in sun hats and sunglasses in a wooden boat, the man at the oars, a mountain behind",
-			"caption": "Three in the boat"
+			"caption": "Three in the boat",
+			"uk": {
+				"alt": "Дві жінки та чоловік у сонцезахисних капелюхах і окулярах у дерев’яному човні, чоловік на веслах, позаду гора",
+				"caption": "Втрьох у човні"
+			}
 		},
 		{
 			"file": "17-soft-flowers",
 			"alt": "Pink alpenrose and yellow flowers in soft focus in front of a small mountain lake",
-			"caption": "Soft flowers"
+			"caption": "Soft flowers",
+			"uk": {
+				"alt": "Рожеві рододендрони та жовті квіти в м’якому фокусі на тлі невеликого гірського озера",
+				"caption": "М’які квіти"
+			}
 		},
 		{
 			"file": "18-alpenrose-lake",
 			"alt": "Sharp pink alpenrose and yellow globeflowers in a meadow beside a green mountain lake under a larch branch",
-			"caption": "Alpenrose by the lake"
+			"caption": "Alpenrose by the lake",
+			"uk": {
+				"alt": "Чіткі рожеві рододендрони та жовті купальниці на лузі біля зеленого гірського озера під гілкою модрини",
+				"caption": "Альпійська роза біля озера"
+			}
 		},
 		{
 			"file": "19-sforza-courtyard",
 			"alt": "A castle courtyard with a two-storey brick-trimmed loggia, a rectangular pool and lawn with a stone capital in the foreground",
 			"caption": "Castle courtyard",
 			"place": "Milan",
-			"spot": "Castello Sforzesco"
+			"spot": "Castello Sforzesco",
+			"uk": {
+				"alt": "Двір замку з дворівневою лоджією з цегляним оздобленням, прямокутним басейном і газоном, на передньому плані кам’яна капітель",
+				"caption": "Двір замку"
+			}
 		},
 		{
 			"file": "20-park-and-arch",
 			"alt": "A broad lawn with people resting between dark trees, a triumphal arch small at the far end of the park",
 			"caption": "Park and arch",
 			"place": "Milan",
-			"spot": "Parco Sempione"
+			"spot": "Parco Sempione",
+			"uk": {
+				"alt": "Широкий газон, де між темними деревами відпочивають люди, а в дальньому кінці парку маленька тріумфальна арка",
+				"caption": "Парк і арка"
+			}
 		},
 		{
 			"file": "21-pride-at-the-arch",
 			"alt": "A dense crowd in front of a stage with rainbow columns beneath a triumphal arch topped with a bronze chariot",
 			"caption": "Milano Pride at the arch",
 			"place": "Milan",
-			"spot": "Arco della Pace"
+			"spot": "Arco della Pace",
+			"uk": {
+				"alt": "Щільний натовп перед сценою з веселковими колонами під тріумфальною аркою, увінчаною бронзовою колісницею",
+				"caption": "Milano Pride біля арки"
+			}
 		},
 		{
 			"file": "22-pride-float-google",
 			"alt": "A parade float covered in rainbow stripes and green and yellow balloons, people on top, a crowd below",
 			"caption": "Pride float",
-			"place": "Milan"
+			"place": "Milan",
+			"uk": {
+				"alt": "Парадна платформа, обвішана веселковими смугами та зеленими й жовтими кульками, нагорі люди, унизу натовп",
+				"caption": "Платформа Прайду"
+			}
 		},
 		{
 			"file": "23-pride-float-balloons",
 			"alt": "A parade float with arches of rainbow balloons above a crowd, the roof of a white police car in the foreground",
 			"caption": "Float and police car",
-			"place": "Milan"
+			"place": "Milan",
+			"uk": {
+				"alt": "Парадна платформа з арками з веселкових кульок над натовпом, на передньому плані дах білої поліцейської машини",
+				"caption": "Платформа і поліцейська машина"
+			}
 		},
 		{
 			"file": "24-duomo-facade",
 			"alt": "The marble Gothic facade of Milan cathedral with pinnacles and statues, seen from below against a blue sky",
 			"caption": "Duomo",
 			"place": "Milan",
-			"spot": "Duomo di Milano"
+			"spot": "Duomo di Milano",
+			"uk": {
+				"alt": "Мармуровий готичний фасад Міланського собору зі шпилями та статуями, знімок знизу на тлі синього неба",
+				"caption": "Дуомо"
+			}
 		},
 		{
 			"file": "25-duomo-relief",
 			"alt": "A carved marble relief of flowers, a hare and a bow in a long recessed panel, seen at a steep angle",
 			"caption": "Duomo relief",
 			"place": "Milan",
-			"spot": "Duomo di Milano"
+			"spot": "Duomo di Milano",
+			"uk": {
+				"alt": "Різьблений мармуровий рельєф із квітами, зайцем і луком у довгій заглибленій панелі, знімок під гострим кутом",
+				"caption": "Рельєф Дуомо"
+			}
 		},
 		{
 			"file": "26-duomo-bronze-door",
 			"alt": "A tall bronze cathedral door with rows of relief scenes and quatrefoil medallions, green with age",
 			"caption": "Bronze door",
 			"place": "Milan",
-			"spot": "Duomo di Milano"
+			"spot": "Duomo di Milano",
+			"uk": {
+				"alt": "Високі бронзові двері собору з рядами рельєфних сцен і медальйонами-чотирилистниками, позеленілі від часу",
+				"caption": "Бронзові двері"
+			}
 		},
 		{
 			"file": "27-doges-palace",
 			"alt": "Domes, arcades and statues around a courtyard of the Doge's Palace, seen from below against a pale blue sky",
 			"caption": "Palazzo Ducale",
 			"place": "Venice",
-			"spot": "Palazzo Ducale"
+			"spot": "Palazzo Ducale",
+			"uk": {
+				"alt": "Куполи, аркади та статуї навколо двору Палацу дожів, знімок знизу на тлі блідо-блакитного неба",
+				"caption": "Палац дожів"
+			}
 		}
-	]
+	],
+	"uk": {
+		"title": "Доломіти, Венеція та Мілан",
+		"summary": "Гори, озера й канал на півночі Італії, червень і липень 2024 року."
+	}
 }

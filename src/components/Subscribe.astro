@@ -1,15 +1,17 @@
 ---
+import { langOf, t } from '../i18n';
 const user = import.meta.env.PUBLIC_BUTTONDOWN_USER;
+const L = t(langOf(Astro.url.pathname));
 ---
 <div class="subscribe">
-	<div class="label">Newsletter</div>
+	<div class="label">{L.newsletter}</div>
 	{user ? (
 		<form action={`https://buttondown.com/api/emails/embed-subscribe/${user}`} method="post" target="_blank">
-			<label class="sr-only" for="sub-email">Email address</label>
+			<label class="sr-only" for="sub-email">{L.emailLabel}</label>
 			<input id="sub-email" type="email" name="email" placeholder="you@example.com" required />
-			<button type="submit">Subscribe</button>
+			<button type="submit">{L.subscribe}</button>
 		</form>
 	) : (
-		<p style="margin:8px 0 0;color:var(--mute)">Opening soon.</p>
+		<p style="margin:8px 0 0;color:var(--mute)">{L.openingSoon}</p>
 	)}
 </div>

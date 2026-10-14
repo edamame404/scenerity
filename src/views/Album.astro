@@ -1,0 +1,288 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Tile from '../components/Tile.astro';
+import { fmtRange, orderPhotos, albumMeta, photoMeta, ratioOf, pad } from '../lib';
+import sizes from '../data/photo-sizes.json';
+import { langOf, href, t, tr } from '../i18n';
+const lang = langOf(Astro.url.pathname);
+const L = t(lang);
+const uk = lang === 'uk';
+
+export async function getStaticPaths() {
+	const all = await getCollection('series', (e) => !e.data.draft);
+	return all.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const pick = <T,>(opts: T[], key: string) => opts[[...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % opts.length];
+const shadows = ['w'];       // window light, for every photo series (the index page has the flowers)
+const s = entry.data;
+const u = uk ? s.uk : undefined;
+const title = u?.title ?? s.title, summary = u?.summary ?? s.summary, text = u?.text ?? s.text;
+const dateLabel = u?.dateLabel ?? s.dateLabel;
+// justified rows: add photos until the row's combined aspect ratio is wide enough
+const photos = orderPhotos(entry.id, s.photos);
+const lead = photos.length > 2 && ratioOf(entry.id, photos[0].file) < 1 && ratioOf(entry.id, photos[1].file) < 1 ? 2 : 1;   // photos in the opening row
+const meta = albumMeta(s);
+const rows: { p: (typeof s.photos)[number]; i: number; r: number }[][] = [];
+let cur: (typeof rows)[number] = [];
+let sum = 0;
+photos.forEach((p, i) => {
+	const r = ratioOf(entry.id, p.file);
+	cur.push({ p, i, r });
+	sum += r;
+	if (i === lead - 1 || (i >= lead && sum >= 2.7)) { rows.push(cur); cur = []; sum = 0; }   // the first photo gets a row of its own, full width
+});
+if (cur.length) rows.push(cur);
+const items = photos.map((p) => ({
+	src: `/photos/${entry.id}/${p.file}-full.webp`,
+	tile: `/photos/${entry.id}/${p.file}-tile.webp`,
+	alt: (uk ? p.uk?.alt : undefined) ?? p.alt,
+	caption: (uk ? p.uk?.caption : undefined) ?? p.caption,
+	place: (() => { const m = photoMeta(s, p); return [tr(lang, p.spot), tr(lang, p.place ?? m.city[0]), m.camera.join(', '), m.lenses.join(', '), m.film.join(', '), m.year.join(', ')].filter(Boolean).join(' / '); })(),
+}));
+---
+<Base title={title} description={summary} shadows={shadows}>
+	<div class="wrap">
+		<div class="lab-head">
+			<div class="label crumb"><a href={href(lang, '/street-photography/')}>{L.streetTitle}</a> / {dateLabel ?? fmtRange(s.date, s.dateEnd)}{s.place ? ` / ${tr(lang, s.place)}` : ''}</div>
+			<h1>{title}</h1>
+			<p>{summary}</p>
+			{(meta.country.length + meta.camera.length + meta.lenses.length + meta.film.length > 0) && (
+				<dl class="gear">
+					{meta.country.length > 0 && <div><dt>{meta.country.length > 1 ? L.countries : L.country}</dt><dd>{meta.country.map((c) => tr(lang, c)).join(', ')}</dd></div>}
+					{meta.camera.length > 0 && <div><dt>{meta.camera.length > 1 ? L.cameras : L.camera}</dt><dd>{meta.camera.join(', ')}</dd></div>}
+					{meta.lenses.length > 0 && <div><dt>{meta.lenses.length > 1 ? L.lenses : L.lens}</dt><dd>{meta.lenses.join(', ')}</dd></div>}
+					{meta.year.length > 0 && <div><dt>{meta.year.length > 1 ? L.years : L.year}</dt><dd>{meta.year.join(', ')}</dd></div>}
+					{meta.film.length > 0 && <div><dt>{L.film}</dt><dd>{meta.film.join(', ')}</dd></div>}
+				</dl>
+			)}
+			{text && text.length > 0 && (
+				<div class="series-text">
+					<div class="body">{text.slice(0, 2).map((para) => <p>{para}</p>)}</div>
+					{text.length > 2 && (
+						<details>
+							<summary><span class="more">{L.readMore}</span><span class="less">{L.readLess}</span></summary>
+							<div class="body">{text.slice(2).map((para) => <p>{para}</p>)}</div>
+						</details>
+					)}
+				</div>
+			)}
+		</div>
+		<div class="just">
+			{rows.map((row) => {
+				const sumR = row.reduce((t, x) => t + x.r, 0);
+				return (
+					<div class="row">
+						{row.map(({ p, i, r }) => (
+							<Tile natural plain big={i < lead} series={entry.id} file={p.file} index={i}
+								style={`--r:${r.toFixed(4)};--n:${row.length};--s:${sumR.toFixed(4)}${i < lead ? ';--cap:860px' : ''}`}
+								tag={`#${pad(i + 1)}${p.spot || p.place ? ' ' + tr(lang, p.spot ?? p.place) : ''}`} tagRight={L.open} title={(uk ? p.uk?.caption : undefined) ?? p.caption} />
+						))}
+					</div>
+				);
+			})}
+		</div>
+	</div>
+
+	<dialog class="lightbox" id="lb" aria-label={L.viewer}>
+		<div class="stage">
+			<div class="bar">
+				<span class="label" id="lb-count"></span>
+				<div class="tools">
+					<button type="button" id="lb-out" aria-label={L.zoomOut}>-</button>
+					<button type="button" id="lb-in" aria-label={L.zoomIn}>+</button>
+					<button type="button" id="lb-fit">{L.fit}</button>
+					<button type="button" id="lb-actual">{L.fullSize}</button>
+					<button type="button" id="lb-full">{L.fullscreen}</button>
+					<button type="button" id="lb-close">{L.close}</button>
+				</div>
+			</div>
+			<div class="pic" id="lb-pic" tabindex="-1"><img id="lb-img" alt="" draggable="false" /></div>
+			<div class="foot">
+				<button type="button" id="lb-prev" aria-label={L.prevPhoto}>{L.prev}</button>
+				<span class="cap" id="lb-cap"></span>
+				<button type="button" id="lb-next" aria-label={L.nextPhoto}>{L.next}</button>
+			</div>
+		</div>
+	</dialog>
+	<script is:inline define:vars={{ items }}>
+		const dlg = document.getElementById('lb');
+		const pic = document.getElementById('lb-pic');
+		const img = document.getElementById('lb-img');
+		const cap = document.getElementById('lb-cap');
+		const count = document.getElementById('lb-count');
+		let i = 0;
+		let lastTrigger = null;
+
+		// ---- zoom state: sc = 1 means the whole photo fits the screen ----
+		let MAX = 4;
+		let sc = 1, tx = 0, ty = 0;
+		const ptrs = new Map();
+		let startDist = 0, startSc = 1, moved = 0, downAt = 0, downX = 0, downY = 0;
+
+		function fitFactor() {
+			// how much the photo is scaled down to fit the screen at sc = 1
+			return img.naturalWidth ? Math.min(pic.clientWidth / img.naturalWidth, pic.clientHeight / img.naturalHeight) : 1;
+		}
+		function apply() {
+			img.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + sc + ')';
+			pic.classList.toggle('zoomed', sc > 1.001);
+		}
+		function clamp() {
+			// pan limits come from the real photo size on screen, not the empty box around it
+			const f = fitFactor();
+			const cw = img.naturalWidth * f * sc, ch = img.naturalHeight * f * sc;
+			const mx = Math.max(0, (cw - pic.clientWidth) / 2), my = Math.max(0, (ch - pic.clientHeight) / 2);
+			tx = Math.max(-mx, Math.min(mx, tx));
+			ty = Math.max(-my, Math.min(my, ty));
+		}
+		function zoomTo(next, cx, cy) {
+			next = Math.max(1, Math.min(MAX, next));
+			const k = next / sc;
+			tx = cx - (cx - tx) * k; ty = cy - (cy - ty) * k; sc = next;
+			if (sc <= 1.001) { sc = 1; tx = 0; ty = 0; }
+			clamp(); apply();
+		}
+		function rel(x, y) {
+			const r = pic.getBoundingClientRect();
+			return [x - (r.left + r.width / 2), y - (r.top + r.height / 2)];
+		}
+		function resetZoom() { sc = 1; tx = 0; ty = 0; apply(); }
+		function actualSize() {
+			// Full size: one photo pixel per screen pixel
+			if (!img.naturalWidth) return;
+			const target = Math.max(1, 1 / fitFactor());
+			MAX = Math.max(MAX, target);
+			sc = 1; tx = 0; ty = 0;
+			zoomTo(target, 0, 0);
+		}
+		function updateMax() { MAX = Math.max(3, 1.5 / fitFactor()); }
+
+		// ---- showing a photo: sharp preview first, full size swaps in when loaded ----
+		const preloaded = new Set();
+		function preload(n) {
+			const it = items[(n + items.length) % items.length];
+			if (preloaded.has(it.src)) return;
+			preloaded.add(it.src);
+			const im = new Image(); im.src = it.src;
+		}
+		let token = 0;
+		function show(n) {
+			wake();
+			i = (n + items.length) % items.length;
+			const it = items[i];
+			resetZoom();
+			const mine = ++token;
+			img.alt = it.alt;
+			img.src = it.tile;                       // already cached from the grid
+			const full = new Image();
+			full.onload = () => { if (mine === token) { img.src = it.src; updateMax(); } };
+			full.src = it.src;
+			cap.textContent = it.place ? it.caption + ' / ' + it.place : it.caption;
+			count.textContent = '#' + String(i + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0');
+			preload(i + 1); preload(i - 1);
+		}
+		img.addEventListener('load', updateMax);
+
+		// ---- controls fade out so the photo has the whole screen ----
+		let idleT;
+		function wake() {
+			dlg.classList.remove('idle');
+			clearTimeout(idleT);
+			idleT = setTimeout(() => dlg.classList.add('idle'), 2600);
+		}
+		['pointermove', 'pointerdown', 'keydown', 'touchstart'].forEach((ev) => dlg.addEventListener(ev, wake, { passive: true }));
+
+		// ---- gestures ----
+		pic.addEventListener('wheel', (e) => {
+			e.preventDefault();
+			const [cx, cy] = rel(e.clientX, e.clientY);
+			// trackpad pinch arrives as ctrl+wheel with small deltas; a mouse wheel has big steps
+			zoomTo(sc * Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0018)), cx, cy);
+		}, { passive: false });
+		pic.addEventListener('pointerdown', (e) => {
+			pic.setPointerCapture(e.pointerId);
+			ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+			if (ptrs.size === 1) { moved = 0; downAt = Date.now(); downX = e.clientX; downY = e.clientY; }
+			if (ptrs.size === 2) {
+				const [a, b] = [...ptrs.values()];
+				startDist = Math.hypot(a[0] - b[0], a[1] - b[1]); startSc = sc; moved = 99;
+			}
+		});
+		pic.addEventListener('pointermove', (e) => {
+			if (!ptrs.has(e.pointerId)) return;
+			const prev = ptrs.get(e.pointerId);
+			ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+			if (ptrs.size === 2) {
+				const [a, b] = [...ptrs.values()];
+				const dist = Math.hypot(a[0] - b[0], a[1] - b[1]);
+				const [cx, cy] = rel((a[0] + b[0]) / 2, (a[1] + b[1]) / 2);
+				zoomTo(startSc * dist / startDist, cx, cy);
+			} else if (ptrs.size === 1) {
+				const dx = e.clientX - prev[0], dy = e.clientY - prev[1];
+				moved += Math.abs(dx) + Math.abs(dy);
+				if (sc > 1) { tx += dx; ty += dy; clamp(); apply(); }
+			}
+		});
+		pic.addEventListener('pointerup', (e) => {
+			const wasSingle = ptrs.size === 1;
+			ptrs.delete(e.pointerId);
+			if (!wasSingle) return;
+			const dx = e.clientX - downX, dy = e.clientY - downY;
+			if (moved < 8 && Date.now() - downAt < 450) {
+				// tap or click: toggle between fit and a closer look at that spot
+				const [cx, cy] = rel(e.clientX, e.clientY);
+				if (sc > 1) resetZoom(); else zoomTo(2.5, cx, cy);
+			} else if (sc <= 1.001) {
+				// at fit size: swipe sideways for the next photo, drag down to close
+				if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy)) show(dx < 0 ? i + 1 : i - 1);
+				else if (dy > 110 && dy > Math.abs(dx)) dlg.close();
+			}
+		});
+		pic.addEventListener('pointercancel', (e) => ptrs.delete(e.pointerId));
+		window.addEventListener('resize', () => { updateMax(); clamp(); apply(); });
+
+		// ---- open, close, history (the phone back button closes the viewer) ----
+		function open(n, trigger) {
+			lastTrigger = trigger || null;
+			show(n);
+			if (!dlg.open) dlg.showModal();
+			pic.focus({ preventScroll: true });
+			if (!(history.state && history.state.lb)) history.pushState({ lb: 1 }, '', '#' + (i + 1));
+		}
+		document.querySelectorAll('button.tile').forEach((b) => b.addEventListener('click', () => open(Number(b.dataset.index), b)));
+		const hashN = parseInt(location.hash.slice(1), 10);
+		if (hashN >= 1 && hashN <= items.length) { show(hashN - 1); dlg.showModal(); pic.focus({ preventScroll: true }); }
+		dlg.addEventListener('close', () => {
+			if (document.fullscreenElement) document.exitFullscreen();
+			if (history.state && history.state.lb) history.back();
+			if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+		});
+		window.addEventListener('popstate', () => { if (dlg.open) dlg.close(); });
+		dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+
+		document.getElementById('lb-close').addEventListener('click', () => dlg.close());
+		document.getElementById('lb-prev').addEventListener('click', () => show(i - 1));
+		document.getElementById('lb-next').addEventListener('click', () => show(i + 1));
+		document.getElementById('lb-in').addEventListener('click', () => zoomTo(sc * 1.6, 0, 0));
+		document.getElementById('lb-out').addEventListener('click', () => zoomTo(sc / 1.6, 0, 0));
+		document.getElementById('lb-fit').addEventListener('click', resetZoom);
+		document.getElementById('lb-actual').addEventListener('click', actualSize);
+		const fullBtn = document.getElementById('lb-full');
+		const root = document.documentElement;
+		if (!root.requestFullscreen) fullBtn.hidden = true;
+		fullBtn.addEventListener('click', () => {
+			if (document.fullscreenElement) document.exitFullscreen(); else root.requestFullscreen().catch(() => {});
+		});
+		dlg.addEventListener('keydown', (e) => {
+			if (e.key === 'ArrowLeft') show(i - 1);
+			else if (e.key === 'ArrowRight') show(i + 1);
+			else if (e.key === '+' || e.key === '=') zoomTo(sc * 1.4, 0, 0);
+			else if (e.key === '-') zoomTo(sc / 1.4, 0, 0);
+			else if (e.key === '0') resetZoom();
+			else if (e.key === '1') actualSize();
+			else if (e.key === 'f' || e.key === 'F') fullBtn.click();
+		});
+	</script>
+</Base>

@@ -1,0 +1,266 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { fmt } from '../lib';
+import { langOf, href, t } from '../i18n';
+
+const lang = langOf(Astro.url.pathname);
+const L = t(lang);
+const { entry, uk } = Astro.props;
+const source = lang === 'uk' && uk ? uk : entry;
+const pick = <T,>(opts: T[], key: string) => opts[[...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % opts.length];
+const shadows = pick([['e'], ['d', 'cl'], ['b', 'c'], ['bl', 'cl'], ['a'], ['d']], entry.id);
+const { Content } = await render(source);
+const d = { ...entry.data, ...source.data };
+// 1-3 coffee stains on the sheet: where and what kind depends on the thought, so each sheet has its own
+const hash = [...entry.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 11);
+function rng(seed: number) {
+	return () => {
+		seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+		let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+		t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+		return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+	};
+}
+const R = rng(hash);
+const f1 = (n: number) => n.toFixed(1);
+const slots = [[76, 84], [28, 86], [62, 90], [42, 91], [86, 88], [20, 90]];
+const count = 1 + (hash % 3);
+const order = slots.map((sl, i) => ({ sl, k: R() })).sort((a, b) => a.k - b.k).slice(0, count);
+const kinds = ['ring', 'broken', 'splash'];
+const stainsAll = order.map(({ sl }, i) => {
+	const kind = kinds[Math.floor(R() * 3)];
+	const size = (0.2 + R() * 0.12) * 0.5;
+	const drops = Array.from({ length: 5 + Math.floor(R() * 7) }, () => {
+		const a = R() * 6.283, d = 86 + R() * 38;
+		return { x: Math.cos(a) * d, y: Math.sin(a) * d, r: 0.9 + R() * R() * 5 };
+	});
+	// an uneven blob for splashes: radius wobbles around a centre
+	const pts = Array.from({ length: 28 }, (_, k) => { const a = (k / 28) * 6.283, rr = 52 + Math.sin(a * 3 + R() * 2) * 12 + R() * 8; return [Math.cos(a) * rr, Math.sin(a) * rr * 0.8]; });
+	const blob = 'M' + pts.map((q) => `${f1(q[0])} ${f1(q[1])}`).join('L') + 'Z';
+	return { kind, size, x: sl[0] + (R() - 0.5) * 6, y: sl[1] + (R() - 0.5) * 5, rot: Math.floor(R() * 360), drops, blob, id: i, dash: 380 + Math.floor(R() * 90), gap: 40 + Math.floor(R() * 70), op: 0.5 + R() * 0.2 };
+});
+// when there are several, the right-most one is just a small splash of a stain
+const tiny = stainsAll.length > 1 ? stainsAll.reduce((m, st, k, arr) => (st.x > arr[m].x ? k : m), 0) : -1;
+const stains = stainsAll.map((st, k) => (k === tiny ? { ...st, size: 0.0375 } : st));
+---
+<Base title={d.title} description={d.summary} shadows={shadows}>
+	<div class="sheet-tools" role="group" aria-label={L.textSize}>
+		<button type="button" id="inv" aria-pressed="false" aria-label={L.invertLabel}>{L.invert}</button>
+		<button type="button" id="fs-down" aria-label={L.smaller}>A&minus;</button>
+		<button type="button" id="fs-up" aria-label={L.larger}>A+</button>
+	</div>
+	<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+		<defs>
+			<filter id="cf-rough" x="-25%" y="-25%" width="150%" height="150%">
+				<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="3" result="t" />
+				<feDisplacementMap in="SourceGraphic" in2="t" scale="11" xChannelSelector="R" yChannelSelector="G" result="d" />
+				<feGaussianBlur in="d" stdDeviation="1.4" />
+			</filter>
+			<filter id="cf-soft" x="-25%" y="-25%" width="150%" height="150%">
+				<feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="t" />
+				<feDisplacementMap in="SourceGraphic" in2="t" scale="20" xChannelSelector="G" yChannelSelector="R" result="d" />
+				<feGaussianBlur in="d" stdDeviation="3.2" />
+			</filter>
+			<filter id="cf-grain" x="-25%" y="-25%" width="150%" height="150%">
+				<feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="2" seed="5" result="g" />
+				<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.55" result="m" />
+				<feComposite in="SourceGraphic" in2="m" operator="in" />
+			</filter>
+			<linearGradient id="cf-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#494949" stop-opacity="0.3" /><stop offset="0.5" stop-color="#535353" stop-opacity="0.13" /><stop offset="1" stop-color="#636363" stop-opacity="0.04" /></linearGradient>
+			<radialGradient id="cf-fill"><stop offset="0" stop-color="#8f8f8f" stop-opacity="0.015" /><stop offset="0.7" stop-color="#7c7c7c" stop-opacity="0.045" /><stop offset="0.93" stop-color="#616161" stop-opacity="0.09" /><stop offset="1" stop-color="#616161" stop-opacity="0" /></radialGradient>
+			<radialGradient id="cf-blob"><stop offset="0" stop-color="#7c7c7c" stop-opacity="0.06" /><stop offset="0.75" stop-color="#6f6f6f" stop-opacity="0.12" /><stop offset="1" stop-color="#535353" stop-opacity="0.16" /></radialGradient>
+		</defs>
+	</svg>
+	<div class="sheet-wrap">
+		<article class="sheet" id="sheet" tabindex="0" aria-label="Thought, turn pages with a click or the arrow keys">
+			<div class="stains" aria-hidden="true">
+				{stains.map((st) => (
+					<svg class="stain" viewBox="-135 -135 270 270" style={`left:${f1(st.x)}%;top:${f1(st.y)}%;width:calc(var(--sw) * ${st.size.toFixed(3)});transform:translate(-50%,-50%) rotate(${st.rot}deg);opacity:${st.op.toFixed(2)}`}>
+						{st.kind === 'splash' ? (
+							<g>
+								<g filter="url(#cf-soft)"><path d={st.blob} fill="#636363" fill-opacity="0.05" transform="scale(1.15)" /></g>
+								<g filter="url(#cf-rough)"><g filter="url(#cf-grain)"><path d={st.blob} fill="url(#cf-blob)" /></g><path d={st.blob} fill="none" stroke="url(#cf-rim)" stroke-width="2.4" /></g>
+								<g filter="url(#cf-soft)"><path d={st.blob} fill="none" stroke="#636363" stroke-opacity="0.07" stroke-width="12" transform="scale(0.82)" /></g>
+								<g filter="url(#cf-rough)" fill="#636363" fill-opacity="0.22">{st.drops.map((d) => <circle cx={f1(d.x)} cy={f1(d.y)} r={f1(d.r)} />)}</g>
+							</g>
+						) : (
+							<g>
+								<g filter="url(#cf-soft)"><circle r="94" fill="#636363" fill-opacity="0.04" /></g>
+								<g filter="url(#cf-rough)">
+									<g filter="url(#cf-grain)"><circle cx="2" cy="-1" r="84" fill="url(#cf-fill)" /></g>
+									<circle r="82" fill="none" stroke="url(#cf-rim)" stroke-width="3.4" stroke-dasharray={st.kind === 'broken' ? `${st.dash} ${st.gap}` : undefined} />
+									<circle cx="2.5" cy="-2" r="78.5" fill="none" stroke="url(#cf-rim)" stroke-width="1.3" stroke-opacity="0.5" />
+								</g>
+								<g filter="url(#cf-soft)"><circle cx="3" cy="-2" r="75" fill="none" stroke="#636363" stroke-opacity="0.08" stroke-width="10" /></g>
+								<g filter="url(#cf-rough)" fill="#636363" fill-opacity="0.22">{st.drops.map((d) => <circle cx={f1(d.x)} cy={f1(d.y)} r={f1(d.r)} />)}</g>
+							</g>
+						)}
+					</svg>
+				))}
+			</div>
+			<div class="typed prose" id="typed">
+				<div class="label meta"><a href={href(lang, '/thoughts/')}>{L.thoughts}</a> / {fmt(d.date)}</div>
+				<h1>{d.title}</h1>
+				{d.book && <p class="label" style="margin:-12px 0 24px">{L.onBook(d.book)}</p>}
+				<div class="body"><Content /></div>
+			</div>
+			<div class="pager" id="pager" hidden>
+				<button type="button" id="pg-prev" aria-label={L.prevPage}>&lsaquo;</button>
+				<span id="pg-n" aria-live="polite">1 / 1</span>
+				<button type="button" id="pg-next" aria-label={L.nextPage}>&rsaquo;</button>
+				<span class="pg-hint" id="pg-hint">{L.turnHint}</span>
+			</div>
+		</article>
+	</div>
+	<p class="sheet-back"><a class="label back" href={href(lang, '/thoughts/')}>{L.backToThoughts}</a></p>
+	<script is:inline>
+	(function () {
+		var el = document.querySelector('.sheet'), MIN = 0.8, MAX = 1.6, STEP = 0.1, v = 1;
+		try { var sv = parseFloat(localStorage.getItem('sheet-fs')); if (sv >= MIN && sv <= MAX) v = sv; } catch (e) {}
+		function apply() {
+			el.style.setProperty('--fs', v.toFixed(2));
+			document.getElementById('fs-down').disabled = v <= MIN + 0.001;
+			document.getElementById('fs-up').disabled = v >= MAX - 0.001;
+			try { localStorage.setItem('sheet-fs', String(v)); } catch (e) {}
+			window.dispatchEvent(new Event('sheet-fs'));
+		}
+		document.getElementById('fs-down').addEventListener('click', function () { v = Math.max(MIN, Math.round((v - STEP) * 100) / 100); apply(); });
+		document.getElementById('fs-up').addEventListener('click', function () { v = Math.min(MAX, Math.round((v + STEP) * 100) / 100); apply(); });
+		var wrap = document.querySelector('.sheet-wrap'), inv = document.getElementById('inv'), on = false;
+		try { on = localStorage.getItem('sheet-inv') === '1'; } catch (e) {}
+		function paint() { if (on) wrap.setAttribute('data-inv', ''); else wrap.removeAttribute('data-inv'); inv.setAttribute('aria-pressed', on ? 'true' : 'false'); try { localStorage.setItem('sheet-inv', on ? '1' : '0'); } catch (e) {} }
+		inv.addEventListener('click', function () { on = !on; paint(); });
+		paint();
+		apply();
+	})();
+	</script>
+	<script is:inline>
+	(function () {
+		var sheet = document.getElementById('sheet'), typed = document.getElementById('typed'), pager = document.getElementById('pager');
+		var nEl = document.getElementById('pg-n'), prev = document.getElementById('pg-prev'), next = document.getElementById('pg-next'), hint = document.getElementById('pg-hint');
+		var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+		var page = 0, pages = 1, SW = 0, busy = false, paged = false, turned = false;
+		function show() {
+			typed.style.transform = 'translateX(' + (-page * SW) + 'px)';
+			nEl.textContent = (page + 1) + ' / ' + pages;
+			prev.disabled = page === 0; next.disabled = page === pages - 1;
+			hint.style.opacity = turned ? 0 : 1;
+		}
+		function layout() {
+			sheet.classList.remove('paged'); typed.style.cssText = ''; sheet.style.height = ''; pager.hidden = true; paged = false;
+			var cs = getComputedStyle(sheet);
+			SW = sheet.offsetWidth;
+			var pt = parseFloat(cs.paddingTop), pb = parseFloat(cs.paddingBottom), pl = parseFloat(cs.paddingLeft), pr = parseFloat(cs.paddingRight);
+			var PH = SW * 1.395;
+			if (sheet.offsetHeight <= PH + 2) { page = 0; pages = 1; return; }       // fits one sheet
+			var cw = SW - pl - pr, ch = PH - pt - pb;
+			sheet.classList.add('paged'); sheet.style.height = PH + 'px';
+			typed.style.width = cw + 'px'; typed.style.height = ch + 'px';
+			typed.style.columnWidth = cw + 'px'; typed.style.columnGap = (SW - cw) + 'px'; typed.style.columnFill = 'auto';
+			pages = Math.max(1, Math.round((typed.scrollWidth - cw) / SW) + 1);
+			if (pages <= 1) { sheet.classList.remove('paged'); typed.style.cssText = ''; sheet.style.height = ''; page = 0; return; }
+			paged = true; pager.hidden = false; page = Math.min(page, pages - 1); show();
+		}
+		// A page turn that behaves like paper: the sheet is cut into thin vertical strips that hinge on the punched edge,
+		// the free edge trails behind as the page lifts, each strip is lit by its own angle, and the lifted page casts a
+		// soft shadow on the one underneath. The back of the leaf shows the paper with the text ghosting through.
+		var N = 20, L = (function () { var x = -0.35, y = 0.35, z = 0.87, m = Math.sqrt(x * x + y * y + z * z); return [x / m, y / m, z / m]; })();
+		function ease(p) { return p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; }
+		function buildLeaf(idx) {
+			var wrap = sheet.parentNode, w = SW / N, H = sheet.offsetHeight;
+			var stage = document.createElement('div'); stage.className = 'leaf-stage';
+			var shadow = document.createElement('div'); shadow.className = 'leaf-shadow';
+			var leaf = document.createElement('div'); leaf.className = 'leaf'; stage.appendChild(leaf);
+			var strips = [];
+			for (var i = 0; i < N; i++) {
+				var st = document.createElement('div'); st.className = 'strip'; st.style.width = (w + 1.6) + 'px'; st.style.height = H + 'px';
+				var fr = document.createElement('div'); fr.className = 'face front';
+				var c = sheet.cloneNode(true); c.removeAttribute('id'); c.removeAttribute('tabindex'); c.removeAttribute('aria-label');
+				c.querySelectorAll('[id]').forEach(function (e) { e.removeAttribute('id'); });
+				var pg = c.querySelector('.pager'); if (pg) pg.remove();
+				var ty = c.querySelector('.typed'); if (ty) ty.style.transform = 'translateX(' + (-idx * SW) + 'px)';
+				c.classList.add('clone'); c.style.left = (-i * w) + 'px'; c.style.top = '0'; c.style.width = SW + 'px'; c.style.height = H + 'px'; c.style.position = 'absolute'; c.style.margin = '0';
+				var fs = document.createElement('div'); fs.className = 'shade'; c.appendChild(fs); fr.appendChild(c);
+				var bk = document.createElement('div'); bk.className = 'face back';
+				var b = sheet.cloneNode(false); b.removeAttribute('id'); b.removeAttribute('tabindex'); b.removeAttribute('aria-label');
+				b.classList.add('clone'); b.style.left = (-i * w) + 'px'; b.style.top = '0'; b.style.width = SW + 'px'; b.style.height = H + 'px'; b.style.position = 'absolute'; b.style.margin = '0';
+				var bs = document.createElement('div'); bs.className = 'shade'; b.appendChild(bs); bk.appendChild(b);
+				st.appendChild(fr); st.appendChild(bk); leaf.appendChild(st);
+				strips.push({ el: st, fs: fs, bs: bs });
+			}
+			wrap.appendChild(shadow); wrap.appendChild(stage);
+			return { stage: stage, shadow: shadow, strips: strips, w: w };
+		}
+		function renderLeaf(o, th0, p, dir) {
+			var x = 0, z = 0, w = o.w, lag = 0.34 * Math.sin(Math.PI * Math.min(1, Math.max(0, p)));
+			var wob = 0.025 * Math.sin(p * 9.4);
+			for (var i = 0; i < N; i++) {
+				var u = (i + 0.5) / N;
+				var th = th0 * (1 + (dir > 0 ? -lag : lag) * Math.pow(u, 1.25)) + wob * u;
+				var s = Math.sin(th), c = Math.cos(th);
+				var q = o.strips[i];
+				q.el.style.transform = 'translate3d(' + x.toFixed(2) + 'px,0,' + z.toFixed(2) + 'px) rotateY(' + th.toFixed(4) + 'rad)';
+				var nz = c, nx = s, lit = nx * L[0] + nz * L[2];
+				var a = Math.max(0, Math.min(0.5, 0.52 * (0.82 - lit))), b = Math.max(0, Math.min(0.5, 0.52 * (0.82 + lit)));
+				q.fs.style.opacity = a.toFixed(3); q.bs.style.opacity = b.toFixed(3);
+				x += w * c; z += -w * s;
+			}
+			var xe = Math.max(0, x), vis = Math.sin(Math.PI * Math.min(1, Math.max(0, p)));
+			var amt = Math.max(0, Math.min(1, x / (w * N * 0.35))) * vis;
+			o.shadow.style.background = 'linear-gradient(to right, rgba(0,0,0,' + (0.10 * amt).toFixed(3) + ') 0px, rgba(0,0,0,' + (0.26 * amt).toFixed(3) + ') ' + (xe * 0.6).toFixed(1) + 'px, rgba(0,0,0,' + (0.30 * amt).toFixed(3) + ') ' + xe.toFixed(1) + 'px, rgba(0,0,0,0) ' + (xe + SW * 0.16).toFixed(1) + 'px)';
+		}
+		function turn(dir) {
+			if (!paged || busy) return;
+			var to = page + dir; if (to < 0 || to > pages - 1) return;
+			turned = true;
+			if (reduce) { page = to; show(); return; }
+			busy = true;
+			var o = buildLeaf(dir > 0 ? page : to);
+			var DUR = dir > 0 ? 1150 : 1000, t0 = performance.now();
+			var PI = Math.PI;
+			if (dir > 0) { page = to; show(); } else { nEl.textContent = (to + 1) + ' / ' + pages; prev.disabled = to === 0; next.disabled = false; hint.style.opacity = 0; }
+			function step(now) {
+				var p = Math.min(1, (now - t0) / DUR), e = ease(p);
+				var th0 = dir > 0 ? -PI * e * 0.995 : -PI * (1 - e) * 0.995;
+				renderLeaf(o, th0, p, dir);
+				var op = 1;
+				if (dir > 0 && p > 0.82) op = 1 - (p - 0.82) / 0.18;
+				if (dir < 0 && p < 0.14) op = p / 0.14;
+				o.stage.style.opacity = op.toFixed(3);
+				if (p < 1) { requestAnimationFrame(step); return; }
+				if (dir < 0) { page = to; show(); }
+				o.stage.remove(); o.shadow.remove(); busy = false;
+			}
+			renderLeaf(o, dir > 0 ? 0 : -PI * 0.995, 0, dir);
+			requestAnimationFrame(step);
+		}
+		var down = null;
+		sheet.addEventListener('pointerdown', function (e) { down = { x: e.clientX, y: e.clientY }; });
+		sheet.addEventListener('pointerup', function (e) {
+			if (!down || !paged) return; var dx = e.clientX - down.x, dy = e.clientY - down.y; down = null;
+			if (e.target.closest('a, button')) return;
+			if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { turn(dx < 0 ? 1 : -1); return; }
+			if (Math.abs(dx) > 5 || Math.abs(dy) > 5) return;
+			if (String(getSelection())) return;
+			var r = sheet.getBoundingClientRect(); turn((e.clientX - r.left) < r.width * 0.34 ? -1 : 1);
+		});
+		sheet.addEventListener('pointermove', function (e) {
+			if (!paged) { sheet.style.cursor = ''; return; }
+			var r = sheet.getBoundingClientRect(), left = (e.clientX - r.left) < r.width * 0.34;
+			sheet.style.cursor = e.target.closest('a, button') ? '' : (left ? (page > 0 ? 'w-resize' : '') : (page < pages - 1 ? 'e-resize' : ''));
+		});
+		prev.addEventListener('click', function (e) { e.stopPropagation(); turn(-1); });
+		next.addEventListener('click', function (e) { e.stopPropagation(); turn(1); });
+		document.addEventListener('keydown', function (e) {
+			if (!paged || /input|textarea|select/i.test((e.target.tagName || ''))) return;
+			if (e.key === 'ArrowRight' || e.key === 'PageDown') { turn(1); e.preventDefault(); }
+			else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { turn(-1); e.preventDefault(); }
+		});
+		var t; function relayout() { clearTimeout(t); t = setTimeout(layout, 60); }
+		window.addEventListener('resize', relayout); window.addEventListener('sheet-fs', relayout);
+		if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
+		layout();
+	})();
+	</script>
+</Base>

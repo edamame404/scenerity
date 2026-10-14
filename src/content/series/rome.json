@@ -18,207 +18,375 @@
 		{
 			"file": "10-scooter-mirror",
 			"alt": "A scooter mirror reflecting a street, in front of a crumbling wall with a stencil of figures evolving into a cyclist",
-			"caption": "Scooter mirror"
+			"caption": "Scooter mirror",
+			"uk": {
+				"alt": "Дзеркало скутера відображає вулицю на тлі облупленої стіни з трафаретом, де постаті перетворюються на велосипедиста",
+				"caption": "Дзеркало скутера"
+			}
 		},
 		{
 			"file": "01-lantern-arch",
 			"alt": "A lantern hanging in a dark arch that frames a pale courtyard with a balustrade and round window",
-			"caption": "Lantern in the arch"
+			"caption": "Lantern in the arch",
+			"uk": {
+				"alt": "Ліхтар висить у темній арці, що обрамляє світлий дворик із балюстрадою та круглим вікном",
+				"caption": "Ліхтар в арці"
+			}
 		},
 		{
 			"file": "02-pantheon-dome",
 			"alt": "The coffered dome of the Pantheon seen from below, rows of square recesses narrowing toward the centre",
-			"caption": "Pantheon dome"
+			"caption": "Pantheon dome",
+			"uk": {
+				"alt": "Кесонований купол Пантеону знизу: ряди квадратних заглиблень звужуються до центру",
+				"caption": "Купол Пантеону"
+			}
 		},
 		{
 			"file": "03-fountain-rotonda",
 			"alt": "Carved stone figures and a coat of arms on a fountain, pigeons on the rim, pastel buildings behind",
-			"caption": "Fountain, Piazza della Rotonda"
+			"caption": "Fountain, Piazza della Rotonda",
+			"uk": {
+				"alt": "Різьблені кам’яні постаті та герб на фонтані, голуби на краю чаші, пастельні будинки позаду",
+				"caption": "Фонтан, П’яцца делла Ротонда"
+			}
 		},
 		{
 			"file": "04-fountain-and-houses",
 			"alt": "A stone fountain with an inscription in front of orange and cream buildings, pigeons perched on it",
-			"caption": "Fountain and houses"
+			"caption": "Fountain and houses",
+			"uk": {
+				"alt": "Кам’яний фонтан із написом на тлі помаранчевих і кремових будинків, на ньому сидять голуби",
+				"caption": "Фонтан і будинки"
+			}
 		},
 		{
 			"file": "05-obelisk-pigeons",
 			"alt": "The base of an obelisk with carved putti and an inscription, pigeons on the stone, a grey sky",
-			"caption": "Obelisk and pigeons"
+			"caption": "Obelisk and pigeons",
+			"uk": {
+				"alt": "Підніжжя обеліска з різьбленими путті та написом, голуби на камені, сіре небо",
+				"caption": "Обеліск і голуби"
+			}
 		},
 		{
 			"file": "06-gull-in-flight",
 			"alt": "A white gull in flight in front of a dark doorway and pale stone wall",
-			"caption": "Gull in flight"
+			"caption": "Gull in flight",
+			"uk": {
+				"alt": "Біла чайка летить на тлі темних дверей і світлої кам’яної стіни",
+				"caption": "Чайка в польоті"
+			}
 		},
 		{
 			"file": "07-stone-wall-gull",
 			"alt": "A pale weathered stone wall with a single gull passing at the right",
-			"caption": "Stone wall and gull"
+			"caption": "Stone wall and gull",
+			"uk": {
+				"alt": "Світла вивітрена кам’яна стіна, праворуч пролітає самотня чайка",
+				"caption": "Кам’яна стіна і чайка"
+			}
 		},
 		{
 			"file": "08-lamp-and-vine",
 			"alt": "A black iron street lamp on a wall covered with a dry vine",
-			"caption": "Lamp and dry vine"
+			"caption": "Lamp and dry vine",
+			"uk": {
+				"alt": "Чорний залізний вуличний ліхтар на стіні, обплетеній сухою лозою",
+				"caption": "Ліхтар і сухий виноград"
+			}
 		},
 		{
 			"file": "09-door-ring",
 			"alt": "A worn iron door ring on a dark green door, a second ring blurred beside it",
-			"caption": "Door ring"
+			"caption": "Door ring",
+			"uk": {
+				"alt": "Потерте залізне дверне кільце на темно-зелених дверях, поруч розмите друге кільце",
+				"caption": "Дверне кільце"
+			}
 		},
 		{
 			"file": "11-posters",
 			"alt": "Two pasted posters on a bare plaster wall: a blue profile with a heart and a black and white version of The Scream, dry vines either side",
-			"caption": "Posters on a wall"
+			"caption": "Posters on a wall",
+			"uk": {
+				"alt": "Два наклеєні плакати на голій штукатурній стіні: синій профіль із серцем і чорно-біла версія «Крику», з обох боків суха лоза",
+				"caption": "Плакати на стіні"
+			}
 		},
 		{
 			"file": "12-courtyard-palm",
 			"alt": "A yellow courtyard with a stone head fountain, a tall palm and terracotta pots seen through a dark doorway",
-			"caption": "Courtyard with palm"
+			"caption": "Courtyard with palm",
+			"uk": {
+				"alt": "Жовтий дворик із кам’яним фонтаном-головою, високою пальмою та теракотовими горщиками, видно крізь темні двері",
+				"caption": "Дворик із пальмою"
+			}
 		},
 		{
 			"file": "13-church-facade",
 			"alt": "A baroque church facade with angels over a pediment, a blue dome behind and flat modern buildings either side",
-			"caption": "Sant'Andrea della Valle"
+			"caption": "Sant'Andrea della Valle",
+			"uk": {
+				"alt": "Фасад барокової церкви з ангелами над фронтоном, позаду синій купол, з боків пласкі сучасні будівлі",
+				"caption": "Сант’Андреа делла Валле"
+			}
 		},
 		{
 			"file": "14-rooftop-palms",
 			"alt": "Small palms in pots along the roofline of a terracotta building, a church lantern beside it",
-			"caption": "Rooftop palms"
+			"caption": "Rooftop palms",
+			"uk": {
+				"alt": "Невеликі пальми в горщиках уздовж даху теракотової будівлі, поруч ліхтар церковної бані",
+				"caption": "Пальми на даху"
+			}
 		},
 		{
 			"file": "15-giordano-bruno",
 			"alt": "A hooded bronze statue in a market square among stalls, with ochre and brown houses behind",
-			"caption": "Giordano Bruno"
+			"caption": "Giordano Bruno",
+			"uk": {
+				"alt": "Бронзова статуя в каптурі на ринковій площі серед прилавків, позаду охристі та коричневі будинки",
+				"caption": "Джордано Бруно"
+			}
 		},
 		{
 			"file": "16-statue-in-window",
 			"alt": "A marble figure with a cornucopia in a lit niche seen through a window with black frames and a Scala B sign",
-			"caption": "Statue in the window"
+			"caption": "Statue in the window",
+			"uk": {
+				"alt": "Мармурова постать із рогом достатку в освітленій ніші, видно крізь вікно з чорними рамами та табличку «Scala B»",
+				"caption": "Статуя у вікні"
+			}
 		},
 		{
 			"file": "17-gulls-on-statue",
 			"alt": "Two gulls perched on a stone sculpture against a pink and grey sky",
-			"caption": "Gulls on the statue"
+			"caption": "Gulls on the statue",
+			"uk": {
+				"alt": "Дві чайки сидять на кам’яній скульптурі на тлі рожево-сірого неба",
+				"caption": "Чайки на статуї"
+			}
 		},
 		{
 			"file": "18-bridge-sculpture",
 			"alt": "A standing stone figure above grieving figures on a bridge sculpture, soft clouds behind",
-			"caption": "Sculpture against the sky"
+			"caption": "Sculpture against the sky",
+			"uk": {
+				"alt": "Стояча кам’яна постать над сумними фігурами на скульптурі мосту, позаду м’які хмари",
+				"caption": "Скульптура на тлі неба"
+			}
 		},
 		{
 			"file": "19-lilies",
 			"alt": "A close view of a painting of white lilies on a dark gold background, a hand in the corner",
-			"caption": "Lilies"
+			"caption": "Lilies",
+			"uk": {
+				"alt": "Крупний план картини з білими лілеями на темному золотому тлі, у кутку видно руку",
+				"caption": "Лілії"
+			}
 		},
 		{
 			"file": "20-scuola-pontificia",
 			"alt": "A pediment and doors lit at night below the words Scuola Pontificia Femminile, tree shadows across the wall",
-			"caption": "Scuola Pontificia"
+			"caption": "Scuola Pontificia",
+			"uk": {
+				"alt": "Освітлений уночі фронтон і двері під написом «Scuola Pontificia Femminile», на стіні тіні дерев",
+				"caption": "Scuola Pontificia"
+			}
 		},
 		{
 			"file": "21-blue-door",
 			"alt": "A blue door with an iron fanlight and a white wreath, two potted trees and a parked motorcycle",
-			"caption": "Blue door"
+			"caption": "Blue door",
+			"uk": {
+				"alt": "Сині двері із залізним віконцем над ними та білим вінком, два дерева в горщиках і припаркований мотоцикл",
+				"caption": "Сині двері"
+			}
 		},
 		{
 			"file": "22-column-st-paul",
 			"alt": "A statue of St Paul on top of a carved column, white sky",
-			"caption": "Column of Marcus Aurelius"
+			"caption": "Column of Marcus Aurelius",
+			"uk": {
+				"alt": "Статуя святого Павла на вершині різьбленої колони, біле небо",
+				"caption": "Колона Марка Аврелія"
+			}
 		},
 		{
 			"file": "23-plane",
 			"alt": "A small aeroplane crossing a soft grey sky",
-			"caption": "Plane"
+			"caption": "Plane",
+			"uk": {
+				"alt": "Маленький літак перетинає м’яке сіре небо",
+				"caption": "Літак"
+			}
 		},
 		{
 			"file": "24-pavement-holes",
 			"alt": "Eight dark leaf-shaped holes in a pale stone pavement forming a flower",
-			"caption": "Pavement holes"
+			"caption": "Pavement holes",
+			"uk": {
+				"alt": "Вісім темних отворів у формі листків у світлому кам’яному покритті складаються в квітку",
+				"caption": "Отвори в бруківці"
+			}
 		},
 		{
 			"file": "25-street-to-colosseum",
 			"alt": "A narrow street with hanging lamps, the Colosseum small at the end",
-			"caption": "Street to the Colosseum"
+			"caption": "Street to the Colosseum",
+			"uk": {
+				"alt": "Вузька вулиця з підвісними ліхтарями, вдалині маленький Колізей",
+				"caption": "Вулиця до Колізею"
+			}
 		},
 		{
 			"file": "26-colosseum-wall",
 			"alt": "The upper levels of the Colosseum wall in brick and travertine under a blue sky",
-			"caption": "Colosseum, inside"
+			"caption": "Colosseum, inside",
+			"uk": {
+				"alt": "Верхні яруси стіни Колізею з цегли та травертину під синім небом",
+				"caption": "Колізей зсередини"
+			}
 		},
 		{
 			"file": "27-wall-and-gull",
 			"alt": "A brick wall edged with stone blocks, one gull in the pale blue sky",
-			"caption": "Wall and gull"
+			"caption": "Wall and gull",
+			"uk": {
+				"alt": "Цегляна стіна з кам’яними блоками по краю, у блідо-блакитному небі одна чайка",
+				"caption": "Стіна і чайка"
+			}
 		},
 		{
 			"file": "28-gull-on-rail",
 			"alt": "A gull standing under an iron rail, blurred ruins behind",
-			"caption": "Gull on the rail"
+			"caption": "Gull on the rail",
+			"uk": {
+				"alt": "Чайка стоїть під залізним поручнем, позаду розмиті руїни",
+				"caption": "Чайка на поручні"
+			}
 		},
 		{
 			"file": "29-arch-of-titus",
 			"alt": "The coffered underside of the Arch of Titus with winged figures in the spandrels",
-			"caption": "Arch of Titus"
+			"caption": "Arch of Titus",
+			"uk": {
+				"alt": "Кесонована нижня поверхня арки Тита з крилатими постатями в пазухах",
+				"caption": "Арка Тита"
+			}
 		},
 		{
 			"file": "30-statues-on-roof",
 			"alt": "Two white statues on a roof corner against a blue sky and cloud, a gull on the head of one",
-			"caption": "Statues on the roof"
+			"caption": "Statues on the roof",
+			"uk": {
+				"alt": "Дві білі статуї на розі даху на тлі синього неба й хмар, на голові однієї сидить чайка",
+				"caption": "Статуї на даху"
+			}
 		},
 		{
 			"file": "31-castor-columns-grey",
 			"alt": "Three columns with an entablature of the Temple of Castor and Pollux against a pale sky",
-			"caption": "Temple of Castor"
+			"caption": "Temple of Castor",
+			"uk": {
+				"alt": "Три колони з антаблементом храму Кастора і Поллукса на тлі блідого неба",
+				"caption": "Храм Кастора"
+			}
 		},
 		{
 			"file": "32-gull-and-temple",
 			"alt": "A gull standing in front of the columns of the Temple of Antoninus and Faustina and the church built into it",
-			"caption": "Gull and temple"
+			"caption": "Gull and temple",
+			"uk": {
+				"alt": "Чайка стоїть перед колонами храму Антоніна і Фаустини та церквою, вбудованою в нього",
+				"caption": "Чайка і храм"
+			}
 		},
 		{
 			"file": "33-castor-columns-blue",
 			"alt": "Three Corinthian columns and the stone beam above them against a blue sky, a bird in flight",
-			"caption": "Columns, blue sky"
+			"caption": "Columns, blue sky",
+			"uk": {
+				"alt": "Три коринфські колони та кам’яна балка над ними на тлі синього неба, летить птах",
+				"caption": "Колони, синє небо"
+			}
 		},
 		{
 			"file": "34-bell-tower",
 			"alt": "A brick bell tower with arched windows and small coloured discs against a deep blue sky",
-			"caption": "Bell tower"
+			"caption": "Bell tower",
+			"uk": {
+				"alt": "Цегляна дзвіниця з арковими вікнами та маленькими кольоровими дисками на тлі насиченого синього неба",
+				"caption": "Дзвіниця"
+			}
 		},
 		{
 			"file": "35-cypresses",
 			"alt": "Two cypress trunks with dark green crowns in warm light, a white sky",
-			"caption": "Cypresses"
+			"caption": "Cypresses",
+			"uk": {
+				"alt": "Два стовбури кипарисів із темно-зеленими кронами в теплому світлі, біле небо",
+				"caption": "Кипариси"
+			}
 		},
 		{
 			"file": "36-two-gulls",
 			"alt": "Two gulls on a grassy slope above ruins and a bare tree, long shadows",
-			"caption": "Two gulls"
+			"caption": "Two gulls",
+			"uk": {
+				"alt": "Дві чайки на трав’янистому схилі над руїнами та голим деревом, довгі тіні",
+				"caption": "Дві чайки"
+			}
 		},
 		{
 			"file": "37-gull-and-palm",
 			"alt": "A gull's head in the grass beside a fan palm, a soft red light leak at the corner",
-			"caption": "Gull and palm"
+			"caption": "Gull and palm",
+			"uk": {
+				"alt": "Голова чайки в траві поруч із віялоподібною пальмою, у кутку м’який червоний засвіт",
+				"caption": "Чайка і пальма"
+			}
 		},
 		{
 			"file": "38-railing-sweater",
 			"alt": "A woman in a white cable knit sweater leaning on a wooden railing between cypress trunks, ruins behind",
-			"caption": "At the railing"
+			"caption": "At the railing",
+			"uk": {
+				"alt": "Жінка в білому светрі з косами спирається на дерев’яний поручень між стовбурами кипарисів, позаду руїни",
+				"caption": "Біля поручня"
+			}
 		},
 		{
 			"file": "39-profile-in-sun",
 			"alt": "A woman in profile, her long hair lit by low sun, cypress trunks behind",
-			"caption": "Profile in the sun"
+			"caption": "Profile in the sun",
+			"uk": {
+				"alt": "Жінка в профіль, її довге волосся освітлене низьким сонцем, позаду стовбури кипарисів",
+				"caption": "Профіль на сонці"
+			}
 		},
 		{
 			"file": "40-reading",
 			"alt": "The photographer, in dark glasses, reading a small book on a bench under olive trees",
-			"caption": "Me, reading"
+			"caption": "Me, reading",
+			"uk": {
+				"alt": "Фотографка в темних окулярах читає маленьку книжку на лавці під оливковими деревами",
+				"caption": "Я за читанням"
+			}
 		},
 		{
 			"file": "41-sunglasses",
 			"alt": "A woman in sunglasses and a dark jacket by an iron railing and a brick and stone wall, backlit",
-			"caption": "Sunglasses"
+			"caption": "Sunglasses",
+			"uk": {
+				"alt": "Жінка в сонцезахисних окулярах і темній куртці біля залізного поручня та цегляно-кам’яної стіни, підсвічена ззаду",
+				"caption": "Сонцезахисні окуляри"
+			}
 		}
-	]
+	],
+	"uk": {
+		"title": "Вперше в Римі",
+		"summary": "Рим у січні: Пантеон, подвір’я, чайки на руїнах і Форум у низькому зимовому сонці."
+	}
 }

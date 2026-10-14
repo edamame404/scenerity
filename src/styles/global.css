@@ -9,10 +9,10 @@
 	--body-ink: #1f1f1f;
 	--title-ink: #000000;
 	--rule: #cfcfcf;
-	--display: 'Inconsolata Variable', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
-	--head: 'Lekton', 'Inconsolata Variable', 'Inconsolata Fallback', monospace;
-	--ui: 'Inconsolata Variable', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
-	--prose: 'Lekton', 'Inconsolata Variable', 'Inconsolata Fallback', ui-monospace, monospace;
+	--display: 'Inconsolata Variable', 'Anonymous Pro', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
+	--head: 'Lekton', 'Inconsolata Variable', 'Anonymous Pro', 'Inconsolata Fallback', monospace;
+	--ui: 'Inconsolata Variable', 'Anonymous Pro', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
+	--prose: 'Lekton', 'Inconsolata Variable', 'Anonymous Pro', 'Inconsolata Fallback', ui-monospace, monospace;
 	--page: 1180px;
 	--gutter: clamp(16px, 4vw, 32px);
 }
@@ -138,6 +138,10 @@ h1, h2, h3, h4, h5, h6, b, strong, th { font-weight: 400; }
 .mode { display: flex; align-items: center; gap: 2px; font: 400 11px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--mute); }
 .mode button { font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; border: 0; color: var(--mute); padding: 5px 6px; cursor: pointer; }
 .mode button:hover { color: var(--ink); }
+.lang { display: flex; align-items: center; gap: 2px; margin-left: 14px; font: 400 11px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--mute); }
+.lang a { color: var(--mute); text-decoration: none; padding: 5px 6px; }
+.lang a:hover { color: var(--ink); }
+.lang a[aria-current='true'] { background: var(--ink); color: var(--paper); }
 .mode button[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
 .site-header .nav { margin-left: auto; margin-right: 18px; }
 @media (max-width: 640px) { .site-header .nav { margin-left: 0; width: 100%; order: 3; } }

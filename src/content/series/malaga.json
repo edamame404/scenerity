@@ -3,19 +3,93 @@
 	"date": "2026-06-05",
 	"dateEnd": "2026-06-11",
 	"place": "Malaga",
-	"countries": ["Spain"],
+	"countries": [
+		"Spain"
+	],
 	"summary": "A week in Malaga with my friends.",
 	"camera": "Olympus OM-1n",
-	"lenses": ["Zuiko 50mm f/1.4"],
-	"film": ["Kodak Gold 200"],
+	"lenses": [
+		"Zuiko 50mm f/1.4"
+	],
+	"film": [
+		"Kodak Gold 200"
+	],
 	"photos": [
-		{"file": "05-pizza-caps", "alt": "The edge of a pizza in a box and two beer bottle caps, Victoria and San Miguel, on grey ground", "caption": "Two caps"},
-		{"file": "01-coffee", "alt": "Paper bags of coffee beans and two small glass grinders on a cafe counter", "caption": "Coffee counter"},
-		{"file": "02-oat-milk", "alt": "Stacked cartons of oat and whole milk in green, lilac and striped packaging under a shelf with a lamp", "caption": "Milk boxes"},
-		{"file": "03-jacaranda", "alt": "A paved path under jacaranda trees in purple bloom, cafe tables at the far end", "caption": "Jacaranda"},
-		{"file": "04-white-canopy", "alt": "A white layered concrete canopy seen from below against a pale sky", "caption": "White canopy"},
-		{"file": "06-hills", "alt": "A hazy view over apartment blocks and dry scrub toward mountains", "caption": "Edge of the city"},
-		{"file": "07-friends", "alt": "Two friends at a rooftop table in low sun, a can of Fanta and a can of beer between them, a closed white umbrella behind", "caption": "Roof terrace"},
-		{"file": "08-cat", "alt": "A black and white cat sitting on a brick pillar below an old stone tower, pink bougainvillea beside it", "caption": "Cat at the wall"}
-	]
+		{
+			"file": "05-pizza-caps",
+			"alt": "The edge of a pizza in a box and two beer bottle caps, Victoria and San Miguel, on grey ground",
+			"caption": "Two caps",
+			"uk": {
+				"alt": "Край піци в коробці та дві кришечки від пляшок пива, Victoria і San Miguel, на сірій землі",
+				"caption": "Дві кришечки"
+			}
+		},
+		{
+			"file": "01-coffee",
+			"alt": "Paper bags of coffee beans and two small glass grinders on a cafe counter",
+			"caption": "Coffee counter",
+			"uk": {
+				"alt": "Паперові пакети з кавовими зернами та дві маленькі скляні кавомолки на прилавку кав’ярні",
+				"caption": "Кавовий прилавок"
+			}
+		},
+		{
+			"file": "02-oat-milk",
+			"alt": "Stacked cartons of oat and whole milk in green, lilac and striped packaging under a shelf with a lamp",
+			"caption": "Milk boxes",
+			"uk": {
+				"alt": "Стоси пакетів вівсяного та цільного молока в зеленому, ліловому та смугастому пакуванні під полицею з лампою",
+				"caption": "Коробки з молоком"
+			}
+		},
+		{
+			"file": "03-jacaranda",
+			"alt": "A paved path under jacaranda trees in purple bloom, cafe tables at the far end",
+			"caption": "Jacaranda",
+			"uk": {
+				"alt": "Викладена плиткою доріжка під жакарандами в фіолетовому цвіту, вдалині столики кав’ярні",
+				"caption": "Жакаранда"
+			}
+		},
+		{
+			"file": "04-white-canopy",
+			"alt": "A white layered concrete canopy seen from below against a pale sky",
+			"caption": "White canopy",
+			"uk": {
+				"alt": "Білий багатошаровий бетонний навіс, знятий знизу на тлі блідого неба",
+				"caption": "Білий навіс"
+			}
+		},
+		{
+			"file": "06-hills",
+			"alt": "A hazy view over apartment blocks and dry scrub toward mountains",
+			"caption": "Edge of the city",
+			"uk": {
+				"alt": "Серпанковий краєвид на багатоквартирні будинки та сухі зарості в бік гір",
+				"caption": "Край міста"
+			}
+		},
+		{
+			"file": "07-friends",
+			"alt": "Two friends at a rooftop table in low sun, a can of Fanta and a can of beer between them, a closed white umbrella behind",
+			"caption": "Roof terrace",
+			"uk": {
+				"alt": "Двоє друзів за столиком на даху в низькому сонці, між ними бляшанка Fanta та бляшанка пива, позаду закрита біла парасоля",
+				"caption": "Тераса на даху"
+			}
+		},
+		{
+			"file": "08-cat",
+			"alt": "A black and white cat sitting on a brick pillar below an old stone tower, pink bougainvillea beside it",
+			"caption": "Cat at the wall",
+			"uk": {
+				"alt": "Чорно-білий кіт сидить на цегляному стовпі під старою кам’яною вежею, поруч рожева бугенвілея",
+				"caption": "Кіт біля стіни"
+			}
+		}
+	],
+	"uk": {
+		"title": "Малага",
+		"summary": "Тиждень у Малазі з друзями."
+	}
 }

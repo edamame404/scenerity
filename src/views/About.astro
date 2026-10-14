@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { langOf, t } from '../i18n';
+const lang = langOf(Astro.url.pathname);
+const L = t(lang);
+---
+<Base title={L.about} shadows={['bl', 'cl']}>
+	<article class="prose">
+		<div class="label meta">{L.about}</div>
+		<h1>{L.about}</h1>
+		<div class="body">
+			<figure class="me"><img src="/photos/vienna/10-pizza-tile.webp" width="900" height="597" alt={L.aboutPhotoAlt} /></figure>
+			<p>{L.aboutP1}</p>
+			<p>{L.aboutP2}</p>
+			<p>{L.aboutP3}</p>
+			<p><Fragment set:html={L.aboutRights} /> <a href="mailto:shkriabina@gmail.com">shkriabina@gmail.com</a>.</p>
+		</div>
+	</article>
+</Base>
+<style>
+	.me { margin: 0 0 1.8em; }
+	.me img { display: block; width: 100%; height: auto; }
+</style>

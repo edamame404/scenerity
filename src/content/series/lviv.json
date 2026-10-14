@@ -15,74 +15,122 @@
 			"file": "10-blossom-and-windows",
 			"alt": "Branches of pink double cherry blossom in front of a peeling facade with three windows",
 			"caption": "Blossom and windows",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Гілки рожевої махрової сакури на тлі облупленого фасаду з трьома вікнами",
+				"caption": "Цвіт і вікна"
+			}
 		},
 		{
 			"file": "05-family-photos",
 			"alt": "A wall of framed old black and white family portraits beside a mirror that repeats them, a dark skirt draped over cushions below",
 			"caption": "Family photos",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Стіна зі старими чорно-білими родинними портретами в рамках поруч із дзеркалом, яке їх повторює, а внизу на подушках лежить темна спідниця",
+				"caption": "Сімейні фото"
+			}
 		},
 		{
 			"file": "01-mirror-selfie",
 			"alt": "A blurred woman in a white-collared dress photographing herself with a compact camera in a mirror, a sprig of dried flowers taped to the wooden frame",
 			"caption": "Mirror and dried flowers",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Розмита жінка в сукні з білим комірцем фотографує себе в дзеркалі компактною камерою, до дерев’яної рамки приклеєна гілочка сухоцвітів",
+				"caption": "Дзеркало і сухоцвіти"
+			}
 		},
 		{
 			"file": "02-chalkboard",
 			"alt": "A chalkboard wall with a film-strip drawing and Ukrainian words, pink printed cards with photos pinned around it",
 			"caption": "Days without a pipe",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Крейдова стіна з малюнком кіноплівки та українськими словами, навколо прикріплені рожеві друковані картки з фото",
+				"caption": "Дні без люльки"
+			}
 		},
 		{
 			"file": "03-lunch",
 			"alt": "Three colleagues at a long wooden table in front of a chalkboard wall, one eating broccoli, one holding a meatball on a fork, one resting her chin on her hand behind a laptop",
 			"caption": "Lunch at the office",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Троє колег за довгим дерев’яним столом на тлі крейдової стіни: одна їсть броколі, друга тримає на виделці фрикадельку, третя спирається підборіддям на руку за ноутбуком",
+				"caption": "Обід в офісі"
+			}
 		},
 		{
 			"file": "04-poodle",
 			"alt": "A curly apricot poodle looking up at the camera while a hand pets its head, blue jeans in the foreground",
 			"caption": "Poodle",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Кучерявий абрикосовий пудель дивиться в камеру, поки рука гладить його по голові, на передньому плані блакитні джинси",
+				"caption": "Пудель"
+			}
 		},
 		{
 			"file": "06-latin-lintel",
 			"alt": "A carved stone lintel with a Latin inscription and scrolls over a barred window on an orange wall, house number 28",
 			"caption": "Latin lintel",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Різьблена кам’яна перемичка з латинським написом і завитками над заґратованим вікном на помаранчевій стіні, номер будинку 28",
+				"caption": "Латинський напис"
+			}
 		},
 		{
 			"file": "07-courtyard-tower",
 			"alt": "A green copper cupola rising behind weathered courtyard walls, a Gothic wall with two blind arches and bare trees under a grey sky",
 			"caption": "Courtyard and tower",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Зелена мідна баня над потрісканими стінами подвір’я, готична стіна з двома сліпими арками та голі дерева під сірим небом",
+				"caption": "Подвір’я і вежа"
+			}
 		},
 		{
 			"file": "08-poem-on-the-wall",
 			"alt": "A Ukrainian poem by Lesya Ukrainka painted in a white niche on a pink wall, surrounded by graffiti",
 			"caption": "Poem on the wall",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Український вірш Лесі Українки, написаний у білій ніші на рожевій стіні, довкола графіті",
+				"caption": "Вірш на стіні"
+			}
 		},
 		{
 			"file": "09-blue-sticker",
 			"alt": "A blue ink drawing of a bearded man sleeping with his head on his arms, pasted on a yellow wall covered with Ukrainian graffiti",
 			"caption": "Blue sticker",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Намальований синім чорнилом бородатий чоловік, що спить, поклавши голову на руки, наклеєний на жовту стіну, вкриту українськими графіті",
+				"caption": "Синя наклейка"
+			}
 		},
 		{
 			"file": "11-dominican-church",
 			"alt": "The floodlit baroque facade of a church at night, white statues on its roof and the words Soli Deo on the pediment",
 			"caption": "Dominican church at night",
 			"camera": "Canon Prima Mini II",
-			"spot": "Dominican Church"
+			"spot": "Dominican Church",
+			"uk": {
+				"alt": "Підсвічений бароковий фасад собору вночі, білі статуї на даху та слова Soli Deo на фронтоні",
+				"caption": "Домініканський собор уночі"
+			}
 		},
 		{
 			"file": "12-night-blossom",
 			"alt": "A dense mass of pale pink cherry blossom lit by flash against darkness",
 			"caption": "Blossom at night",
-			"camera": "Canon Prima Mini II"
+			"camera": "Canon Prima Mini II",
+			"uk": {
+				"alt": "Густа маса блідо-рожевого цвіту вишні, освітленого спалахом, на тлі темряви",
+				"caption": "Цвіт уночі"
+			}
 		},
 		{
 			"file": "13-kitchen-counter",
@@ -91,7 +139,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Біла стійка з пляшкою червоного вина, келихом, плетеними килимками, дерев’яними мисками та двома білими вазами із сухими очеретинами під рейковою стелею",
+				"caption": "Кухонна стійка"
+			}
 		},
 		{
 			"file": "14-lamp",
@@ -100,7 +152,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Ротангова настільна лампа світиться й відкидає на стіл плетений візерунок світла, поруч ваза із сухою травою зайцехвіст",
+				"caption": "Лампа"
+			}
 		},
 		{
 			"file": "15-mirror-selfie-red",
@@ -109,7 +165,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Темна постать фотографує себе дзеркальною камерою в дзеркалі над вазою із сухою травою, праворуч червоний засвіт плівки",
+				"caption": "Дзеркало, червоний засвіт"
+			}
 		},
 		{
 			"file": "16-coffee-table",
@@ -118,7 +178,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Круглий стіл із теразиту, на ньому чотири червоні горнята чорної кави, графин, склянки та тарілки з яйцями й соусом, праворуч білий засвіт плівки",
+				"caption": "Кава"
+			}
 		},
 		{
 			"file": "17-video-call",
@@ -127,7 +191,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Ноутбук на дерев’яному ослінчику показує відеодзвінок із друзями, одна група сидить на дивані з вином, ліворуч червоний засвіт плівки",
+				"caption": "Відеодзвінок"
+			}
 		},
 		{
 			"file": "18-bench",
@@ -136,7 +204,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Літній чоловік у картузі та шкіряній куртці дивиться в телефон на чавунній лавці з левовими підлокітниками, його тростина зачеплена за підлокітник, позаду пішохідна вулиця",
+				"caption": "Лавка"
+			}
 		},
 		{
 			"file": "19-canvas-backs",
@@ -145,7 +217,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Звороти розписаних полотен, розвішані на дроті на вуличному ринку, кожне підписане й датоване від руки, позаду вишиті сорочки та ікони",
+				"caption": "Звороти полотен"
+			}
 		},
 		{
 			"file": "20-lantern",
@@ -154,7 +230,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Чорний ліхтар із золотим орнаментом на кованому кронштейні біля білої колони, позаду закриті статуї та синє небо",
+				"caption": "Ліхтар"
+			}
 		},
 		{
 			"file": "21-river-plaque",
@@ -163,7 +243,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Маленька бетонна табличка із зеленим каменем на стіні з графіті, на якій українською написано, що тут тече річка, якої не існує",
+				"caption": "Річка, якої немає"
+			}
 		},
 		{
 			"file": "22-opera-house",
@@ -173,7 +257,11 @@
 			"lenses": [
 				"Zuiko 50mm f/1.4"
 			],
-			"spot": "Lviv Opera House"
+			"spot": "Lviv Opera House",
+			"uk": {
+				"alt": "Статуї та рельєфний фронтон Львівської опери на тлі синього неба, за центральною золотою постаттю український прапор, по кутах закриті статуї",
+				"caption": "Оперний театр"
+			}
 		},
 		{
 			"file": "23-green-blur",
@@ -182,7 +270,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "М’яке розмиття зеленого пагорба й синього неба з виразним плівковим зерном",
+				"caption": "Зелене розмиття"
+			}
 		},
 		{
 			"file": "24-laughing",
@@ -191,7 +283,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Жінка з довгим темним волоссям сміється із заплющеними очима на тлі макраме на стіні та вікна",
+				"caption": "Сміх"
+			}
 		},
 		{
 			"file": "25-two-in-the-kitchen",
@@ -200,7 +296,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Дві жінки за дерев’яним кухонним столом із подарунковою коробкою та горням, позаду кулер для води",
+				"caption": "Дві на кухні"
+			}
 		},
 		{
 			"file": "26-second-of-november",
@@ -209,7 +309,11 @@
 			"camera": "Olympus OM-1n",
 			"lenses": [
 				"Zuiko 50mm f/1.4"
-			]
+			],
+			"uk": {
+				"alt": "Дві усміхнені жінки за кухонним столом позаду дерев’яного календаря з датою 02 листопада, поруч подарункова коробка й рослина",
+				"caption": "2 листопада"
+			}
 		},
 		{
 			"file": "27-couple-and-turbine",
@@ -218,7 +322,11 @@
 			"camera": "Canon Prima Mini II",
 			"film": [
 				"Kodak Double-X"
-			]
+			],
+			"uk": {
+				"alt": "Двоє людей стоять поруч на гравійній дорозі перед високою вітровою турбіною, позаду ялини, чорно-біле фото",
+				"caption": "Біля вітряка"
+			}
 		},
 		{
 			"file": "28-turbines-on-the-ridge",
@@ -227,7 +335,11 @@
 			"camera": "Canon Prima Mini II",
 			"film": [
 				"Kodak Double-X"
-			]
+			],
+			"uk": {
+				"alt": "Гравійна дорога піднімається хребтом повз високу вітрову турбіну, вдалині ще дві менші, чорно-біле фото",
+				"caption": "Турбіни на хребті"
+			}
 		},
 		{
 			"file": "29-turbine-silhouette",
@@ -236,7 +348,11 @@
 			"camera": "Canon Prima Mini II",
 			"film": [
 				"Kodak Double-X"
-			]
+			],
+			"uk": {
+				"alt": "Маточина та лопаті вітрової турбіни силуетом на тлі сяючого неба, чорно-біле фото",
+				"caption": "Турбіна проти сонця"
+			}
 		},
 		{
 			"file": "30-turbine-from-below",
@@ -245,7 +361,11 @@
 			"camera": "Canon Prima Mini II",
 			"film": [
 				"Kodak Double-X"
-			]
+			],
+			"uk": {
+				"alt": "Вежа вітрової турбіни та одна довга лопать, знімок різко знизу на тлі сірого неба, чорно-біле фото",
+				"caption": "Турбіна знизу"
+			}
 		},
 		{
 			"file": "31-couple-close",
@@ -254,7 +374,11 @@
 			"camera": "Canon Prima Mini II",
 			"film": [
 				"Kodak Double-X"
-			]
+			],
+			"uk": {
+				"alt": "Усміхнена жінка й чоловік у футболці Hilfiger на гравійній дорозі, позаду них ряд вітрових турбін на хребті, чорно-біле фото",
+				"caption": "Поруч, на вітрі"
+			}
 		},
 		{
 			"file": "32-dog",
@@ -263,7 +387,15 @@
 			"camera": "Canon Prima Mini II",
 			"film": [
 				"Kodak Double-X"
-			]
+			],
+			"uk": {
+				"alt": "Маленький біло-чорний пес у візерунчастій шлейці з висунутим язиком на залитому сонцем гравії, поруч довгі тіні, чорно-біле фото",
+				"caption": "Пес на гравії"
+			}
 		}
-	]
+	],
+	"uk": {
+		"title": "Львів",
+		"summary": "Львів у квітні й листопаді 2024 року: цвіт, подвір’я, вірш на стіні та друзі за кухонним столом."
+	}
 }

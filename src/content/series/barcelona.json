@@ -10,218 +10,394 @@
 		{
 			"file": "11-palm-shadow",
 			"alt": "The shadow of a fan palm on a white wall above a row of parked motorbikes",
-			"caption": "Palm shadow"
+			"caption": "Palm shadow",
+			"uk": {
+				"alt": "Тінь віялової пальми на білій стіні над рядом припаркованих мотоциклів",
+				"caption": "Тінь пальми"
+			}
 		},
 		{
 			"file": "01-chimneys",
 			"alt": "Five tall chimneys covered in broken ceramic mosaic, each topped with a ball of coloured tiles, against a white sky",
-			"caption": "Chimneys"
+			"caption": "Chimneys",
+			"uk": {
+				"alt": "П’ять високих димарів, вкритих розбитою керамічною мозаїкою, кожен увінчаний кулею з кольорової плитки, на тлі білого неба",
+				"caption": "Димарі"
+			}
 		},
 		{
 			"file": "02-starbucks-gull",
 			"alt": "A white gull perched on a black Starbucks awning under green plane trees and a street lamp",
-			"caption": "Gull on the awning"
+			"caption": "Gull on the awning",
+			"uk": {
+				"alt": "Біла чайка сидить на чорному навісі Starbucks під зеленими платанами та вуличним ліхтарем",
+				"caption": "Чайка на навісі"
+			}
 		},
 		{
 			"file": "03-orange-lamp",
 			"alt": "A cone-shaped glowing lamp on an orange ceiling, a deep red-orange wash all round",
-			"caption": "Orange lamp"
+			"caption": "Orange lamp",
+			"uk": {
+				"alt": "Конусоподібна лампа, що світиться на помаранчевій стелі, навколо глибокий червоно-помаранчевий відтінок",
+				"caption": "Помаранчева лампа"
+			}
 		},
 		{
 			"file": "04-tiled-gate",
 			"alt": "A white wrought-iron gate and a bench of colourful mosaic tiles with plants behind, blue and white checks below",
-			"caption": "Tiled gate"
+			"caption": "Tiled gate",
+			"uk": {
+				"alt": "Біла кована брама та лавка з різнокольорової мозаїчної плитки, позаду рослини, а внизу синьо-білі клітинки",
+				"caption": "Брама з плиткою"
+			}
 		},
 		{
 			"file": "05-mosaic-arch",
 			"alt": "A pointed arch covered in round glass and ceramic discs in blue, gold and green",
-			"caption": "Mosaic arch"
+			"caption": "Mosaic arch",
+			"uk": {
+				"alt": "Стрілчаста арка, вкрита круглими скляними й керамічними дисками синього, золотого та зеленого кольорів",
+				"caption": "Мозаїчна арка"
+			}
 		},
 		{
 			"file": "07-pink-cardigan",
 			"alt": "A woman with wavy hair, a pearl necklace and a pink knitted cardigan on a rooftop terrace, a blurred city behind",
-			"caption": "Pink cardigan"
+			"caption": "Pink cardigan",
+			"uk": {
+				"alt": "Жінка з хвилястим волоссям, перловим намистом і в рожевому в’язаному кардигані на терасі на даху, позаду розмите місто",
+				"caption": "Рожевий кардиган"
+			}
 		},
 		{
 			"file": "08-champagne-vertical",
 			"alt": "A woman in a white top holding a flute of sparkling wine, a pale railing and cloudy sky behind her",
-			"caption": "Rooftop toast"
+			"caption": "Rooftop toast",
+			"uk": {
+				"alt": "Жінка в білому топі тримає келих ігристого, позаду бліда огорожа й хмарне небо",
+				"caption": "Тост на даху"
+			}
 		},
 		{
 			"file": "09-yellow-arches",
 			"alt": "A yellow and pink building with three arched openings behind a wire fence and trees, blue sky",
-			"caption": "Yellow arches"
+			"caption": "Yellow arches",
+			"uk": {
+				"alt": "Жовто-рожева будівля з трьома арковими отворами за дротяною огорожею та деревами, синє небо",
+				"caption": "Жовті арки"
+			}
 		},
 		{
 			"file": "10-street-to-sea",
 			"alt": "A steep street between brick buildings, a white van, two pedestrians and a sliver of sea at the end",
-			"caption": "Street to the sea"
+			"caption": "Street to the sea",
+			"uk": {
+				"alt": "Крута вулиця між цегляними будинками, білий фургон, двоє перехожих і смужка моря в кінці",
+				"caption": "Вулиця до моря"
+			}
 		},
 		{
 			"file": "12-gothic-window",
 			"alt": "A stone courtyard wall with a green-framed Gothic window and balcony, the photographer reflected inside",
-			"caption": "Gothic window"
+			"caption": "Gothic window",
+			"uk": {
+				"alt": "Кам’яна стіна внутрішнього дворика із зеленим готичним вікном і балконом, у склі відбивається фотографка",
+				"caption": "Готичне вікно"
+			}
 		},
 		{
 			"file": "13-we-can-be-heroes",
 			"alt": "A poster of a man with a red stripe across his eyes and the words We can be heroes in gold paint, graffiti beside it",
-			"caption": "We can be heroes"
+			"caption": "We can be heroes",
+			"uk": {
+				"alt": "Плакат із чоловіком із червоною смугою через очі та золотими літерами «We can be heroes», поруч графіті",
+				"caption": "We can be heroes"
+			}
 		},
 		{
 			"file": "14-graffiti-room",
 			"alt": "A wide-angle view of a small room covered in graffiti and paintings, the photographer holding a camera in the middle",
-			"caption": "Graffiti room"
+			"caption": "Graffiti room",
+			"uk": {
+				"alt": "Ширококутний знімок маленької кімнати, вкритої графіті та картинами, посередині фотографка з фотоапаратом",
+				"caption": "Кімната з графіті"
+			}
 		},
 		{
 			"file": "15-convex-mirror",
 			"alt": "Four friends waving in a round convex mirror above a gallery of framed prints",
-			"caption": "Convex mirror"
+			"caption": "Convex mirror",
+			"uk": {
+				"alt": "Четверо друзів махають у круглому опуклому дзеркалі над галереєю картин у рамах",
+				"caption": "Опукле дзеркало"
+			}
 		},
 		{
 			"file": "16-neon-corridor",
 			"alt": "The photographer in a white cap and an Olympus camera in a narrow tiled corridor lit by pink neon tubes",
-			"caption": "Neon corridor"
+			"caption": "Neon corridor",
+			"uk": {
+				"alt": "Фотографка в білій кепці та з фотоапаратом Olympus у вузькому викладеному плиткою коридорі, освітленому рожевими неоновими трубками",
+				"caption": "Неоновий коридор"
+			}
 		},
 		{
 			"file": "17-photo-booth",
 			"alt": "A yellow photo booth covered in printed strips under a painting of two black-faced figures",
-			"caption": "Photo booth"
+			"caption": "Photo booth",
+			"uk": {
+				"alt": "Жовта фотобудка, обліплена роздрукованими смужками знімків, під картиною з двома чорнолицими постатями",
+				"caption": "Фотобудка"
+			}
 		},
 		{
 			"file": "18-glasshouse",
 			"alt": "An iron and glass roof framing a pine tree, with a brick tower beyond",
-			"caption": "Glasshouse"
+			"caption": "Glasshouse",
+			"uk": {
+				"alt": "Залізний скляний дах обрамляє сосну, за нею цегляна вежа",
+				"caption": "Оранжерея"
+			}
 		},
 		{
 			"file": "19-carrer-del-comerc",
 			"alt": "A street sign for Carrer del Comerc with a poster of a bull and a small teal ice-lolly on a stone wall",
-			"caption": "Carrer del Comerc"
+			"caption": "Carrer del Comerc",
+			"uk": {
+				"alt": "Табличка з назвою вулиці Carrer del Comerc, плакат із биком і маленьке бірюзове морозиво на кам’яній стіні",
+				"caption": "Carrer del Comerc"
+			}
 		},
 		{
 			"file": "20-me-bailo",
 			"alt": "The words Me bailo spelled in blue painted cans on a peach wall above a tangle of cables",
-			"caption": "Me bailo"
+			"caption": "Me bailo",
+			"uk": {
+				"alt": "Слова «Me bailo», викладені синіми балончиками з фарбою на персиковій стіні над клубком кабелів",
+				"caption": "Me bailo"
+			}
 		},
 		{
 			"file": "21-two-friends",
 			"alt": "Two women against a dark slatted wall and a low brick wall, one in glasses and a white shirt, one in an Espresso Lovers tee",
-			"caption": "Two friends"
+			"caption": "Two friends",
+			"uk": {
+				"alt": "Дві жінки на тлі темної стіни з планок і низького цегляного муру, одна в окулярах і білій сорочці, інша у футболці Espresso Lovers",
+				"caption": "Дві подруги"
+			}
 		},
 		{
 			"file": "22-three-on-the-hill",
 			"alt": "Three friends close together with the harbour and the sea hazy behind them",
-			"caption": "Three friends, the harbour"
+			"caption": "Three friends, the harbour",
+			"uk": {
+				"alt": "Троє друзів поруч, позаду в серпанку гавань і море",
+				"caption": "Троє друзів, гавань"
+			}
 		},
 		{
 			"file": "23-three-on-the-wall",
 			"alt": "Three friends in white and yellow sitting on a stone wall against a bright blue sky",
-			"caption": "Three on the wall"
+			"caption": "Three on the wall",
+			"uk": {
+				"alt": "Троє друзів у білому та жовтому сидять на кам’яному мурі на тлі яскраво-синього неба",
+				"caption": "Троє на мурі"
+			}
 		},
 		{
 			"file": "24-castle-tower",
 			"alt": "A stone tower with a mast and wires seen through a dark arch against deep blue sky",
-			"caption": "Castle tower"
+			"caption": "Castle tower",
+			"uk": {
+				"alt": "Кам’яна вежа з щоглою та дротами, видна крізь темну арку на тлі глибокого синього неба",
+				"caption": "Вежа замку"
+			}
 		},
 		{
 			"file": "25-allium",
 			"alt": "A purple allium head on a long stem among dry grasses, blue sky behind",
-			"caption": "Allium"
+			"caption": "Allium",
+			"uk": {
+				"alt": "Фіолетова голівка декоративної цибулі на довгому стеблі серед сухих трав, позаду синє небо",
+				"caption": "Цибуля декоративна"
+			}
 		},
 		{
 			"file": "26-acanthus",
 			"alt": "Two spikes of acanthus flowers, white and mauve, against green grass",
-			"caption": "Acanthus"
+			"caption": "Acanthus",
+			"uk": {
+				"alt": "Два колоски аканта, білий і ліловий, на тлі зеленої трави",
+				"caption": "Акант"
+			}
 		},
 		{
 			"file": "27-boardwalk",
 			"alt": "A wooden boardwalk beside still water and reeds, light glittering on the surface",
-			"caption": "Boardwalk"
+			"caption": "Boardwalk",
+			"uk": {
+				"alt": "Дерев’яний настил біля нерухомої води й очерету, на поверхні виблискує світло",
+				"caption": "Дощатий настил"
+			}
 		},
 		{
 			"file": "28-bench-and-pine",
 			"alt": "A woman on a long wooden bench looking back, a leaning pine trunk and a fence of wooden posts",
-			"caption": "Bench and pine"
+			"caption": "Bench and pine",
+			"uk": {
+				"alt": "Жінка на довгій дерев’яній лавці озирається, нахилений стовбур сосни та огорожа з дерев’яних стовпчиків",
+				"caption": "Лавка й сосна"
+			}
 		},
 		{
 			"file": "29-diver",
 			"alt": "A bronze figure seen from behind on a plinth, two ornate towers and pine branches around it",
-			"caption": "Diver"
+			"caption": "Diver",
+			"uk": {
+				"alt": "Бронзова постать зі спини на постаменті, навколо дві химерні вежі та соснові гілки",
+				"caption": "Пірнальник"
+			}
 		},
 		{
 			"file": "30-view-of-sagrada",
 			"alt": "A stone statue of a bearded man with a pigeon on his head, the city and the Sagrada Familia behind",
-			"caption": "Pigeon and Sagrada Familia"
+			"caption": "Pigeon and Sagrada Familia",
+			"uk": {
+				"alt": "Кам’яна статуя бородатого чоловіка з голубом на голові, позаду місто та Саграда Фамілія",
+				"caption": "Голуб і Саграда Фамілія"
+			}
 		},
 		{
 			"file": "31-red-room",
 			"alt": "A blurred red-orange room with white covered shapes and a doorway glowing yellow",
-			"caption": "Red room"
+			"caption": "Red room",
+			"uk": {
+				"alt": "Розмита червоно-помаранчева кімната з білими закритими тканиною формами та дверним отвором, що світиться жовтим",
+				"caption": "Червона кімната"
+			}
 		},
 		{
 			"file": "32-dreamcatchers",
 			"alt": "Two dreamcatchers hanging behind iron balcony bars, red geraniums below",
-			"caption": "Dreamcatchers"
+			"caption": "Dreamcatchers",
+			"uk": {
+				"alt": "Два ловці снів висять за залізними балконними ґратами, унизу червоні герані",
+				"caption": "Ловці снів"
+			}
 		},
 		{
 			"file": "33-columns-and-figures",
 			"alt": "A standing figure between fluted columns, with a winged angel and a mother with a child either side",
-			"caption": "Columns and figures"
+			"caption": "Columns and figures",
+			"uk": {
+				"alt": "Постать між канельованими колонами, по боках крилатий ангел і мати з дитиною",
+				"caption": "Колони й постаті"
+			}
 		},
 		{
 			"file": "34-doll-altar",
 			"alt": "A small doll sitting on the steps of a worn altar below a painting of three crosses, seen through blurred lace-like ironwork",
-			"caption": "Doll on the altar"
+			"caption": "Doll on the altar",
+			"uk": {
+				"alt": "Маленька лялька сидить на сходинках старого вівтаря під картиною з трьома хрестами, знімок крізь розмите мереживо кованих ґрат",
+				"caption": "Лялька на вівтарі"
+			}
 		},
 		{
 			"file": "35-cemetery-columns",
 			"alt": "Three pale columns framing a cemetery wall of niches and an angel beside a cross",
-			"caption": "Cemetery columns"
+			"caption": "Cemetery columns",
+			"uk": {
+				"alt": "Три бліді колони обрамляють цвинтарну стіну з нішами та ангела біля хреста",
+				"caption": "Колони на цвинтарі"
+			}
 		},
 		{
 			"file": "36-praying-angel",
 			"alt": "A winged angel with folded hands looking up from a marble tomb against deep blue sky",
-			"caption": "Praying angel"
+			"caption": "Praying angel",
+			"uk": {
+				"alt": "Крилатий ангел зі складеними руками дивиться вгору з мармурової гробниці на тлі глибокого синього неба",
+				"caption": "Ангел у молитві"
+			}
 		},
 		{
 			"file": "37-angel-and-tomb",
 			"alt": "A winged angel with a long rod leaning against a worn tomb, a green tree on the left",
-			"caption": "Angel and tomb"
+			"caption": "Angel and tomb",
+			"uk": {
+				"alt": "Крилатий ангел із довгим жезлом спирається на стару гробницю, ліворуч зелене дерево",
+				"caption": "Ангел і гробниця"
+			}
 		},
 		{
 			"file": "38-girl-with-wreath",
 			"alt": "A seated stone girl holding a wreath, chapels and a veiled statue behind",
-			"caption": "Girl with a wreath"
+			"caption": "Girl with a wreath",
+			"uk": {
+				"alt": "Кам’яна дівчинка сидить із вінком у руках, позаду каплиці та статуя під покривалом",
+				"caption": "Дівчинка з вінком"
+			}
 		},
 		{
 			"file": "39-m-font-angel",
 			"alt": "A reclining winged angel in front of a cross, signed M. Font, oleander and chapel roofs behind",
-			"caption": "Angel by M. Font"
+			"caption": "Angel by M. Font",
+			"uk": {
+				"alt": "Ангел із крилами напівлежить перед хрестом, підпис M. Font, позаду олеандр і дахи каплиць",
+				"caption": "Ангел роботи M. Font"
+			}
 		},
 		{
 			"file": "40-angel-lifting",
 			"alt": "A winged angel with an outstretched arm carrying a falling woman, deep blue sky",
-			"caption": "Angel lifting"
+			"caption": "Angel lifting",
+			"uk": {
+				"alt": "Крилатий ангел простягає руку й несе жінку, що падає, глибоке синє небо",
+				"caption": "Ангел підіймає"
+			}
 		},
 		{
 			"file": "41-tin-doll",
 			"alt": "A small tin doll with a red hat and a pram standing on a grave, dark marble behind",
-			"caption": "Tin doll"
+			"caption": "Tin doll",
+			"uk": {
+				"alt": "Маленька бляшана лялька в червоному капелюшку з візочком стоїть на могилі, позаду темний мармур",
+				"caption": "Бляшана лялька"
+			}
 		},
 		{
 			"file": "42-kiss-of-death",
 			"alt": "A skeleton with wings kissing a kneeling young man, niches of the cemetery behind",
-			"caption": "The Kiss of Death"
+			"caption": "The Kiss of Death",
+			"uk": {
+				"alt": "Крилатий скелет цілує юнака, що стоїть навколішки, позаду ніші цвинтаря",
+				"caption": "Поцілунок смерті"
+			}
 		},
 		{
 			"file": "43-mourning-statue",
 			"alt": "A hooded stone woman with her hand on her forehead, framed by bougainvillea and yucca",
-			"caption": "Mourning statue"
+			"caption": "Mourning statue",
+			"uk": {
+				"alt": "Кам’яна жінка в каптурі з рукою на чолі, обрамлена бугенвілеєю та юкою",
+				"caption": "Скорботна статуя"
+			}
 		},
 		{
 			"file": "44-wall-print",
 			"alt": "A black and white print of a dancer beside a half of blue sky, set in a stone wall",
-			"caption": "Print on a stone wall"
+			"caption": "Print on a stone wall",
+			"uk": {
+				"alt": "Чорно-біла картинка з танцівницею поруч із половинкою синього неба, вбудована в кам’яну стіну",
+				"caption": "Принт на кам’яній стіні"
+			}
 		}
 	],
-	"dateEnd": "2025-05-26"
+	"dateEnd": "2025-05-26",
+	"uk": {
+		"title": "Барселона з командою",
+		"summary": "П’ять травневих днів у Барселоні з командою: мозаїчні димарі, бар із графіті, пагорб і ангели на цвинтарі."
+	}
 }

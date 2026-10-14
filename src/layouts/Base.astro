@@ -1,6 +1,7 @@
 ---
 import '@fontsource-variable/inconsolata/wght.css';
 import '@fontsource/lekton/400.css';
+import '@fontsource/anonymous-pro/cyrillic-400.css';
 import '../styles/global.css';
 import Subscribe from '../components/Subscribe.astro';
 import WordField from '../components/WordField.astro';
@@ -8,19 +9,24 @@ import incUrl from '@fontsource-variable/inconsolata/files/inconsolata-latin-wgh
 import lekUrl from '@fontsource/lekton/files/lekton-latin-400-normal.woff2?url';
 import social from '../data/social.json';
 import Dapple from '../components/Dapple.astro';
+import { langOf, href, swapPath, t } from '../i18n';
 
 interface Props { title?: string; description?: string; shadows?: string[]; }
-const { title, description = 'Photographs and thoughts.', shadows = [] } = Astro.props;
+const lang = langOf(Astro.url.pathname);
+const L = t(lang);
+const { title, description = L.homeDesc, shadows = [] } = Astro.props;
 const full = title ? `${title} / Scenerity` : 'Scenerity';
 const path = Astro.url.pathname;
 const nav = [
-	['/street-photography/', 'Photographs'],
-	['/thoughts/', 'Thoughts'],
-	['/about/', 'About'],
+	[href(lang, '/street-photography/'), L.photographs],
+	[href(lang, '/thoughts/'), L.thoughts],
+	[href(lang, '/about/'), L.about],
 ];
+const site = 'https://scenerity.org';
+const altEn = swapPath(path, 'en'), altUk = swapPath(path, 'uk');
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -29,6 +35,10 @@ const nav = [
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<title>{full}</title>
 		<meta name="description" content={description} />
+		<link rel="alternate" hreflang="en" href={site + altEn} />
+		<link rel="alternate" hreflang="uk" href={site + altUk} />
+		<link rel="alternate" hreflang="x-default" href={site + altEn} />
+		<meta property="og:locale" content={lang === 'uk' ? 'uk_UA' : 'en_US'} />
 		<meta property="og:title" content={full} />
 		<meta property="og:description" content={description} />
 		<meta name="robots" content="noai, noimageai" />
@@ -46,14 +56,17 @@ const nav = [
 		<WordField />
 		<header class="site-header">
 			<div class="wrap">
-				<a class="wordmark" href="/">Scenerity</a>
-				<nav class="nav" aria-label="Main">
-					{nav.map(([href, name]) => (
-						<a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{name}</a>
+				<a class="wordmark" href={href(lang, '/')}>Scenerity</a>
+				<nav class="nav" aria-label={L.mainNav}>
+					{nav.map(([h, name]) => (
+						<a href={h} aria-current={path.startsWith(h) ? 'page' : undefined}>{name}</a>
 					))}
 				</nav>
-				<div class="mode" role="group" aria-label="Color mode">
-					<button type="button" data-mode="light" aria-pressed="false">Light</button><span aria-hidden="true">/</span><button type="button" data-mode="dark" aria-pressed="false">Dark</button>
+				<div class="mode" role="group" aria-label={L.colorMode}>
+					<button type="button" data-mode="light" aria-pressed="false">{L.light}</button><span aria-hidden="true">/</span><button type="button" data-mode="dark" aria-pressed="false">{L.dark}</button>
+				</div>
+				<div class="lang" role="group" aria-label={L.language}>
+					<a href={altEn} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined}>EN</a><span aria-hidden="true">/</span><a href={altUk} hreflang="uk" lang="uk" aria-current={lang === 'uk' ? 'true' : undefined}>УК</a>
 				</div>
 			</div>
 		</header>
@@ -62,7 +75,7 @@ const nav = [
 		<footer class="site-footer">
 			<div class="wrap">
 				<Subscribe />
-				<p class="label rights">&copy; 2024-{new Date().getFullYear()} shkriabina. All rights reserved. Photographs may not be copied, downloaded or used without written permission.</p>
+				<p class="label rights">&copy; 2024-{new Date().getFullYear()} shkriabina. {L.rights}</p>
 				<div class="label links">
 					{social.map((s) => <><a href={s.url} rel="me noopener" target="_blank">{s.name}</a><span aria-hidden="true"> / </span></>)}
 					<a href="/rss.xml">RSS</a>

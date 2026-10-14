@@ -18,7 +18,11 @@
 			"caption": "Golfer and cormorants",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Висока жовто-червоно-синя скульптура гольфіста на галявині біля води, над нею небом летить ключ бакланів",
+				"caption": "Гольфіст і баклани"
+			}
 		},
 		{
 			"file": "03-perforated-wall",
@@ -26,7 +30,11 @@
 			"caption": "Perforated wall",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Кругла будівля з перфорованою металевою обшивкою біля вигнутого бетонного пандуса, вгорі важкі хмари, чорно-біле фото",
+				"caption": "Перфорована стіна"
+			}
 		},
 		{
 			"file": "04-embrace",
@@ -34,7 +42,11 @@
 			"caption": "Embrace",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Глянцева біла скульптура двох фігур в обіймах у галереї, позаду на стіні дві картини в м’яких кольорах",
+				"caption": "Обійми"
+			}
 		},
 		{
 			"file": "05-light-stripes",
@@ -42,7 +54,11 @@
 			"caption": "Stripes of light",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Смуги сонячного світла з засклених дверей лягають на темну підлогу разом із тінню ручки й листя, чорно-біле фото",
+				"caption": "Смуги світла"
+			}
 		},
 		{
 			"file": "06-lizard",
@@ -50,7 +66,11 @@
 			"caption": "Lizard",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Маленька ящірка відпочиває на шорсткому бетонному бордюрі, над нею трава",
+				"caption": "Ящірка"
+			}
 		},
 		{
 			"file": "09-stairs",
@@ -58,7 +78,11 @@
 			"caption": "Stairs and shadow",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Широкі бетонні сходи між двома стінами, наполовину в тіні, чорно-біле фото",
+				"caption": "Сходи й тінь"
+			}
 		},
 		{
 			"file": "11-frosted-glass",
@@ -66,7 +90,11 @@
 			"caption": "Frosted glass",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Дві темні колони за матовими скляними панелями в сітці чорних рам, унизу два маленькі прожектори",
+				"caption": "Матове скло"
+			}
 		},
 		{
 			"file": "13-painting",
@@ -74,7 +102,11 @@
 			"caption": "Painting of grass",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Крупний план картини з польовою травою та квітами в блідих зелених, жовтих і рожевих тонах",
+				"caption": "Картина з травою"
+			}
 		},
 		{
 			"file": "14-shade-and-light",
@@ -82,7 +114,11 @@
 			"caption": "Shade and light",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Рулонні штори під перфорованим металевим екраном, на них стоїть тінь, чорно-біле фото",
+				"caption": "Тінь і світло"
+			}
 		},
 		{
 			"file": "16-spiral-stairs",
@@ -90,7 +126,11 @@
 			"caption": "Spiral stairs",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Погляд донизу на вигнуті сходи, вкриті килимом, металеві краї сходинок віялом, чорно-біле фото",
+				"caption": "Гвинтові сходи"
+			}
 		},
 		{
 			"file": "17-disc",
@@ -98,7 +138,11 @@
 			"caption": "Disc on the water",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Кругла сталева скульптура з вирізом на високій підставці, у кадрі між двома стінами, позаду вода, чорно-біле фото",
+				"caption": "Диск над водою"
+			}
 		},
 		{
 			"file": "19-gravel-shadow",
@@ -106,7 +150,11 @@
 			"caption": "Shadow on gravel",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Тінь гілки розходиться по дрібному гравію, чорно-біле фото",
+				"caption": "Тінь на гравії"
+			}
 		},
 		{
 			"file": "20-cd",
@@ -114,7 +162,11 @@
 			"caption": "Badu",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Китайський буклет із диском лежить розкритий під склом над аркушем із маленькими малюнками тушшю та рукописними нотатками",
+				"caption": "Badu"
+			}
 		},
 		{
 			"file": "21-blinds",
@@ -122,7 +174,11 @@
 			"caption": "Blinds",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Рулонні штори під перфорованим металевим екраном, на них висока тінь, угорі світла щілина",
+				"caption": "Штори"
+			}
 		},
 		{
 			"file": "22-rings",
@@ -130,7 +186,11 @@
 			"caption": "Rings",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Два сталеві гімнастичні кільця висять на перекладині на тлі темного неба, чорно-біле фото",
+				"caption": "Кільця"
+			}
 		},
 		{
 			"file": "23-mosaic",
@@ -138,7 +198,11 @@
 			"caption": "Mosaic wing",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "Danubiana"
+			"spot": "Danubiana",
+			"uk": {
+				"alt": "Величезна вигнута мозаїчна скульптура з чорно-білої плитки, за поруччям позаду неї стоять двоє маленьких відвідувачів",
+				"caption": "Мозаїчне крило"
+			}
 		},
 		{
 			"file": "08-ufo-bridge",
@@ -146,7 +210,11 @@
 			"caption": "The bridge and the saucer",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "UFO Observation Deck"
+			"spot": "UFO Observation Deck",
+			"uk": {
+				"alt": "Міст Most SNP і його вежа у формі літаючої тарілки, вигляд зверху через річку, чорно-біле фото",
+				"caption": "Міст і тарілка"
+			}
 		},
 		{
 			"file": "10-ufo-below",
@@ -154,7 +222,11 @@
 			"caption": "Saucer from below",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "UFO Observation Deck"
+			"spot": "UFO Observation Deck",
+			"uk": {
+				"alt": "Оглядовий майданчик у формі літаючої тарілки на вежі мосту, вигляд просто знизу вночі, віялом розходяться троси, чорно-біле фото",
+				"caption": "Тарілка знизу"
+			}
 		},
 		{
 			"file": "02-billa",
@@ -162,7 +234,11 @@
 			"caption": "Billa",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "City center"
+			"spot": "City center",
+			"uk": {
+				"alt": "Вітрина супермаркету, затягнута великим фото усміхненої жінки з обличчям, замазаним темним чорнилом, поруч червоно-жовта вивіска BILLA",
+				"caption": "Billa"
+			}
 		},
 		{
 			"file": "07-portcullis",
@@ -170,7 +246,11 @@
 			"caption": "Portcullis",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "City center"
+			"spot": "City center",
+			"uk": {
+				"alt": "Сталева герса на стіні між двома будівлями, посередині герб із трьома вежами",
+				"caption": "Герса"
+			}
 		},
 		{
 			"file": "12-clock",
@@ -178,7 +258,11 @@
 			"caption": "Clock and bells",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "City center"
+			"spot": "City center",
+			"uk": {
+				"alt": "Фасадний годинник над трьома рядами маленьких дзвіночків із довгими тінями, унизу з темного проходу виходить людина, чорно-біле фото",
+				"caption": "Годинник і дзвіночки"
+			}
 		},
 		{
 			"file": "15-hearts",
@@ -186,7 +270,11 @@
 			"caption": "Three hearts",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "City center"
+			"spot": "City center",
+			"uk": {
+				"alt": "Три піксельні серця, кремове, синє й червоне, прикріплені до рифленої кам’яної стіни поверх жовтого графіті",
+				"caption": "Три серця"
+			}
 		},
 		{
 			"file": "18-white-building",
@@ -194,7 +282,15 @@
 			"caption": "Bare tree, white building",
 			"place": "Bratislava",
 			"country": "Slovakia",
-			"spot": "City center"
+			"spot": "City center",
+			"uk": {
+				"alt": "Голе дерево перед білою кам’яною будівлею з квадратним отвором до неба, попереду темні сходи",
+				"caption": "Голе дерево, біла будівля"
+			}
 		}
-	]
+	],
+	"uk": {
+		"title": "День у Братиславі",
+		"summary": "Один день у Братиславі: міст у формі літаючої тарілки, скульптури біля води, сходи, тіні й скло."
+	}
 }

@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Tile from '../components/Tile.astro';
+import { fmt, pad } from '../lib';
+import { langOf, href, t } from '../i18n';
+const lang = langOf(Astro.url.pathname);
+const L = t(lang);
+const thoughtsUk = await getCollection('thoughtsUk', (e) => !e.data.draft);
+const items = (await getCollection('thoughts', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+---
+<Base title={L.thoughtsTitle} description={L.thoughtsDesc} shadows={['a', 'b', 'c']}>
+	<div class="wrap">
+		<div class="lab-head"><h1>{L.thoughts}</h1><p>{L.thoughtsCount(items.length)}</p></div>
+		<div class="grid">
+			{items.map((e, i) => {
+				const u = lang === 'uk' ? thoughtsUk.find((x) => x.id === e.id) : undefined;
+				return <Tile href={href(lang, `/thoughts/${e.id}/`)} tag={`#${pad(i + 1)} ${L.thought}${lang === 'uk' && !u ? ' / EN' : ''}`} tagRight={fmt(e.data.date)} title={(u ?? e).data.title} text={(u ?? e).data.summary} />;
+			})}
+		</div>
+	</div>
+</Base>
