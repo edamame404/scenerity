@@ -16,6 +16,8 @@
 	--page: 1180px;
 	--gutter: clamp(16px, 4vw, 32px);
 }
+/* Ukrainian pages: one typewriter face for Cyrillic and Latin, so mixed text matches */
+html[lang='uk'] { --display: 'Anonymous Pro', 'Inconsolata Fallback', ui-monospace, Menlo, monospace; --head: var(--display); --ui: var(--display); --prose: var(--display); }
 [data-theme='dark'] { --paper: #000000; --card: #000000; --card-solid: #000000; --ink: #ffffff; --mute: #b0b0b0; --rule: #333333; --body-ink: #e8e8e8; --title-ink: #ffffff; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; color-scheme: light; }
