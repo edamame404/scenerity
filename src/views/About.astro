@@ -10,9 +10,7 @@ const L = t(lang);
 		<h1>{L.about}</h1>
 		<div class="body">
 			<figure class="me"><img src="/photos/vienna/10-pizza-tile.webp" width="900" height="597" alt={L.aboutPhotoAlt} /></figure>
-			<p>{L.aboutP1}</p>
-			<p>{L.aboutP2}</p>
-			<p>{L.aboutP3}</p>
+			{L.aboutParas.map((para) => <p>{para}</p>)}
 			<p><Fragment set:html={L.aboutRights} /> <a href="mailto:shkriabina@gmail.com">shkriabina@gmail.com</a>.</p>
 		</div>
 	</article>
