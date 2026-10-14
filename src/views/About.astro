@@ -27,7 +27,7 @@ const mark = (t: string) => t
 					<p set:html={mark(para)} />
 					<div class="notes">
 						{pair.map(([album, f, side, key]) => (
-							<figure class={`note ${side}`} data-for={key}><img src={`/photos/${album}/${f}-tile.webp`} width="900" height="597" alt={altOf(album, f)} loading="lazy" /></figure>
+							<figure class={`note ${side}`} data-for={key}><img src={`/photos/${album}/${f}-tile.webp`} width="900" height="597" alt={altOf(album, f)} /></figure>
 						))}
 					</div>
 				</div>
@@ -45,14 +45,16 @@ const mark = (t: string) => t
 		svg.setAttribute('aria-hidden', 'true');
 		wrap.appendChild(svg);
 		function place() {
-			var wide = matchMedia('(min-width: 1000px)').matches, wr = wrap.getBoundingClientRect(), floor = { left: 0, right: 0 };
+			var wide = matchMedia('(min-width: 1000px)').matches, wr = wrap.getBoundingClientRect();
+			var prev = wrap.previousElementSibling, base = prev ? Math.round(prev.getBoundingClientRect().top - wr.top) : 0;   // the Prima and OM-1n photos start level with the first paragraph
+			var floor = { left: base, right: base };
 			svg.innerHTML = '';
 			var notes = wrap.querySelectorAll('.note');
 			notes.forEach(function (f) {
 				var a = wrap.querySelector('[data-anchor="' + f.dataset.for + '"]');
 				if (!wide || !a) { f.style.top = ''; return; }
 				var side = f.classList.contains('left') ? 'left' : 'right';
-				var y = Math.max(Math.round(a.getBoundingClientRect().top - wr.top - (f.dataset.for === 'oprod' ? 6 : 100)), floor[side]);   // never overlap the photo above it
+				var y = Math.max(f.dataset.for === 'oprod' ? Math.round(a.getBoundingClientRect().top - wr.top - 6) : base, floor[side]);   // never overlap the photo above it
 				f.style.top = y + 'px';
 				floor[side] = y + f.offsetHeight + 16;
 			});
@@ -85,6 +87,7 @@ const mark = (t: string) => t
 		}
 		place();
 		window.addEventListener('resize', place);
+		wrap.querySelectorAll('.note img').forEach(function (im) { if (!im.complete) im.addEventListener('load', place); });
 		if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
 	})();
 </script>
@@ -93,7 +96,7 @@ const mark = (t: string) => t
 	:global(.arrows) { display: none; }
 	.notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 0 0 1.8em; }
 	.note { margin: 0; }
-	.note img { display: block; width: 100%; height: auto; }
+	.note-wrap .note img { margin: 0; display: block; width: 100%; height: auto; }
 	@media (min-width: 1000px) {
 		.note-wrap { position: relative; }
 		.notes { display: block; margin: 0; }
