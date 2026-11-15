@@ -160,28 +160,35 @@ const items = photos.map((p) => ({
 		function updateMax() { MAX = Math.max(3, 1.5 / fitFactor()); }
 
 		// ---- showing a photo: sharp preview first, full size swaps in when loaded ----
-		const preloaded = new Set();
+		const preloaded = new Map();
 		function preload(n) {
 			const it = items[(n + items.length) % items.length];
 			if (preloaded.has(it.src)) return;
-			preloaded.add(it.src);
 			const im = new Image(); im.src = it.src;
+			im.decode().catch(() => {});
+			preloaded.set(it.src, im);
 		}
 		let token = 0;
 		function show(n) {
-			wake();
+			if (!document.fullscreenElement) wake();   // in fullscreen the controls stay hidden while paging
 			i = (n + items.length) % items.length;
 			const it = items[i];
 			resetZoom();
 			const mine = ++token;
 			img.alt = it.alt;
-			img.src = it.tile;                       // already cached from the grid
-			const full = new Image();
-			full.onload = () => { if (mine === token) { img.src = it.src; updateMax(); } };
-			full.src = it.src;
+			const ready = preloaded.get(it.src);
+			if (ready && ready.complete && ready.naturalWidth) {
+				img.src = it.src;                    // neighbours are preloaded: straight to the sharp photo
+				updateMax();
+			} else {
+				img.src = it.tile;                   // already cached from the grid
+				const full = new Image();
+				full.onload = () => { if (mine === token) { img.src = it.src; updateMax(); } };
+				full.src = it.src;
+			}
 			cap.textContent = it.place ? it.caption + ' / ' + it.place : it.caption;
 			count.textContent = '#' + String(i + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0');
-			preload(i + 1); preload(i - 1);
+			preload(i + 1); preload(i - 1); preload(i + 2);
 		}
 		img.addEventListener('load', updateMax);
 
@@ -192,7 +199,15 @@ const items = photos.map((p) => ({
 			clearTimeout(idleT);
 			idleT = setTimeout(() => dlg.classList.add('idle'), 2600);
 		}
-		['pointermove', 'pointerdown', 'keydown', 'touchstart'].forEach((ev) => dlg.addEventListener(ev, wake, { passive: true }));
+		['pointermove', 'pointerdown', 'keydown', 'touchstart'].forEach((ev) => dlg.addEventListener(ev, (e) => {
+			// in fullscreen only a real mouse movement brings the controls back; keys, swipes and taps do not
+			if (document.fullscreenElement && !(ev === 'pointermove' && e.pointerType === 'mouse' && (Math.abs(e.movementX) + Math.abs(e.movementY)) > 4)) return;
+			wake();
+		}, { passive: true }));
+		document.addEventListener('fullscreenchange', () => {
+			if (!dlg.open) return;
+			if (document.fullscreenElement) { clearTimeout(idleT); dlg.classList.add('idle'); } else wake();
+		});
 
 		// ---- gestures ----
 		pic.addEventListener('wheel', (e) => {
