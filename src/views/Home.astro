@@ -16,7 +16,6 @@ const ukOf = (id: string) => (lang === 'uk' ? thoughtsUk.find((u) => u.id === id
 
 const all = [
 	...series.map((e) => ({ type: 'photos', date: e.data.date, e })),
-	...thoughts.map((e) => ({ type: 'thought', date: e.data.date, e })),
 ].sort((a, b) => +b.date - +a.date);
 ---
 <Base title={L.homeTitle} description={L.homeDesc}>
