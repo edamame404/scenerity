@@ -530,16 +530,31 @@ export function mountStudio(canvas: HTMLCanvasElement, initial: Look, onFrame?: 
 		}
 
 		// draw
-		cctx.putImageData(img!, 0, 0);
-
-		if (S === 'pixels') {
+		if (S === 'pixels' && !usePhotoColour) {
+			// Two-tone print: the inked cells go straight onto the canvas as one path, each row's neighbours joined into a
+			// single bar. No helper canvas in between: iPhone browsers showed that canvas as it was before the paper
+			// colour went in, so the whole tile came out as solid ink.
+			ctx.fillStyle = `rgb(${strong[0]},${strong[1]},${strong[2]})`;
+			ctx.beginPath();
+			for (let r = 0; r < rows; r++) {
+				for (let c = 0; c < cols; c++) {
+					if (!level[r * cols + c]) continue;
+					const c0 = c;
+					while (c + 1 < cols && level[r * cols + c + 1]) c++;
+					ctx.rect(offX + c0 * tw, offY + r * th, (c - c0 + 1) * tw, th);
+				}
+			}
+			ctx.fill();
+		} else if (S === 'pixels') {
 			for (let i = 0; i < level.length; i++) if (!level[i]) { col[i * 4] = P.bg[0]; col[i * 4 + 1] = P.bg[1]; col[i * 4 + 2] = P.bg[2]; }
 			cctx.putImageData(img!, 0, 0);
 			ctx.imageSmoothingEnabled = false;
 			ctx.drawImage(colour, offX, offY, cols * tw, rows * th);
 		} else if (S === 'neon') {
+			cctx.putImageData(img!, 0, 0);
 			drawNeon(P);
 		} else {
+			cctx.putImageData(img!, 0, 0);
 			mctx.globalCompositeOperation = 'source-over';
 			mctx.clearRect(0, 0, W, H);
 			if (S === 'stipple') drawStipple(slot);
@@ -748,7 +763,8 @@ export function mountStudio(canvas: HTMLCanvasElement, initial: Look, onFrame?: 
 		if (!live && !dirty) return;
 		dirty = false;
 		fpsAvg = fpsAvg * 0.9 + (dt ? 1 / dt : 24) * 0.1;
-		const ready = !fit || (!!photo.img && !!F && photo.w > 0);
+		// a photo that has not been read yet draws nothing, so the plain picture underneath shows instead of a block of ink
+		const ready = fit ? !!photo.img && !!F && photo.w > 0 : look.source !== 'photo' || photo.w > 0;
 		if (ready) render(); else ctx.clearRect(0, 0, W, H);
 		frame++;
 		onFrame?.({ frame, cols, rows, fps: fpsAvg, w: Math.round(W / dpr), h: Math.round(H / dpr), ready });
