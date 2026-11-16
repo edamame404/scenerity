@@ -126,8 +126,14 @@ dialog.lightbox.idle .bar > *, dialog.lightbox.idle .foot > * { pointer-events: 
 .lightbox #lb-count { background: var(--paper); padding: 6px 10px; border-radius: 3px; color: var(--ink); }
 
 /* photo study: the sheet under the opened photo (src/lib/photo-study.ts) */
-.lightbox .study { position: absolute; inset: 0; z-index: 3; background: var(--paper); overflow-y: auto; overscroll-behavior: contain; transform: translateY(100%); visibility: hidden; transition: transform 0.9s cubic-bezier(0.22, 0.7, 0.2, 1), visibility 0s 0.9s; }
-.lightbox .study.on { transform: none; visibility: visible; transition: transform 0.9s cubic-bezier(0.22, 0.7, 0.2, 1); }
+.lightbox .study { position: absolute; inset: 0; z-index: 1; background: transparent; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; visibility: hidden; }
+.lightbox .study::-webkit-scrollbar { display: none; }
+.lightbox .study.on { visibility: visible; }
+.lightbox.deep .study { z-index: 3; }
+dialog.lightbox.deep .bar, dialog.lightbox.deep .foot { opacity: 0; }
+dialog.lightbox.deep .bar > *, dialog.lightbox.deep .foot > * { pointer-events: none; }
+.study .st-hud { opacity: 0; transition: opacity 0.5s; }
+.lightbox.deep .study .st-hud { opacity: 1; }
 .study .st-head { position: sticky; top: 0; z-index: 4; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 14px var(--gutter); background: var(--paper); border-bottom: 1px solid var(--rule); font: 400 12px/1.3 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; }
 .study .st-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .study .st-tools label { display: flex; align-items: center; gap: 6px; color: var(--mute); }
@@ -159,8 +165,10 @@ dialog.lightbox.idle .bar > *, dialog.lightbox.idle .foot > * { pointer-events: 
 .study .st-acts { display: flex; gap: 4px; flex-wrap: wrap; }
 .study .st-acts button { font-size: 10px; padding: 4px 6px; }
 /* photo study, the journey: the photo fills the screen and the scroll flies a camera through it */
-.study .st-trip { position: relative; background: #0b0b0b; }
-.study .st-view { position: sticky; top: 0; height: 100vh; overflow: hidden; background: #0b0b0b; color: #fff; }
+.study .st-trip { position: relative; }
+.lightbox.deep .study .st-view { background: var(--paper); }
+.study .st-wrap { background: var(--paper); min-height: 100%; }
+.study .st-view { position: sticky; top: 0; height: 100vh; overflow: hidden; color: #fff; }
 .study .st-plain { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; will-change: transform; pointer-events: none; user-select: none; }
 .study .st-fx { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
 .study .st-hud { position: absolute; inset: 0; pointer-events: none; font: 400 11px/1.3 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; }
@@ -188,7 +196,7 @@ dialog.lightbox.idle .bar > *, dialog.lightbox.idle .foot > * { pointer-events: 
 	.study .st-side { position: static; }
 	.study .st-grid { grid-template-columns: repeat(2, 1fr); }
 }
-@media (prefers-reduced-motion: reduce) { .lightbox .study, .lightbox .study.on { transition: none; } .study .st-piece.new .st-frame { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .study .st-hud { transition: none; } .study .st-piece.new .st-frame { animation: none; } }
 
 /* subscribe */
 .subscribe form { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }

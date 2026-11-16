@@ -35,7 +35,7 @@ const FXS: { id: FxId; en: string; uk: string; look: Partial<Look> }[] = [
 const FX = FXS.map((f) => f.id);
 // the looks the scroll journey passes through, one per stop
 const TRIP_FX: FxId[] = ['dither', 'halftone-colour', 'ascii', 'dither-pink', 'lines', 'braille', 'dither-night', 'stipple'];
-const TRIP_Z = [2.4, 3.4, 2.2, 3.8, 2.8, 3.2];
+const TRIP_Z = [2.8, 4.2, 2.4, 4.8, 3.2, 3.8];
 const hover = matchMedia('(hover: hover)').matches;
 const T = uk
 	? { study: 'Етюд', back: 'До фото', shuffle: 'Перемішати', loupe: 'Лупа', hint: 'Клацніть на фото, щоб вирізати новий фрагмент. Фрагмент можна тягнути, гортати над ним для масштабу і клацати, щоб змінити вигляд.', open: 'Відкрити у фото', rm: 'Прибрати', save: 'Зберегти', copy: 'Копіювати', saveAll: 'Зберегти колаж', copyAll: 'Копіювати колаж', saved: 'Збережено', copied: 'Скопійовано', go: 'Гортайте, щоб мандрувати фотографією.' + (hover ? ' Ведіть курсором, щоб зазирнути крізь ефект.' : ''), pieces: 'Фрагменти' }
@@ -297,7 +297,7 @@ export function attachStudy() {
 		const x = w >= W ? clamp(W / 2 - cam.u * w, W - w, 0) : (W - w) / 2, y = h >= H ? clamp(H / 2 - cam.v * h, H - h, 0) : (H - h) / 2;
 		return { x, y, w, h };
 	};
-	const segH = () => sheet.clientHeight * 1.7;
+	const segH = () => sheet.clientHeight * 1.4;
 	function tripSize() {
 		view.style.height = `${sheet.clientHeight}px`;
 		trip.style.height = `${sheet.clientHeight + Math.max(1, keys.length - 1) * segH()}px`;
@@ -330,11 +330,11 @@ export function attachStudy() {
 		if (segs < 1 || range <= 0 || sheet.scrollTop > trip.offsetHeight || !plain.naturalWidth) return;
 		const p = clamp(sheet.scrollTop / range, 0, 1), s = Math.min(Math.floor(p * segs), segs - 1), t = p * segs - s, a = keys[s], b = keys[s + 1], e = t * t * t * (t * (t * 6 - 15) + 10);
 		// between two marks the camera pulls back a little, then dives again
-		const dip = a.w && b.w ? 1 - 0.22 * Math.sin(Math.PI * e) : 1;
+		const dip = a.w && b.w ? 1 - 0.32 * Math.sin(Math.PI * e) : 1;
 		let tu = a.u + (b.u - a.u) * e, tv = a.v + (b.v - a.v) * e;
 		const tz = Math.exp(Math.log(a.z) + (Math.log(b.z) - Math.log(a.z)) * e) * dip;
-		if (mouse.in && !still) { tu += ((mouse.x - 0.5) * 0.03) / tz; tv += ((mouse.y - 0.5) * 0.03) / tz; }
-		const ease = still ? 1 : 0.055;
+		if (mouse.in && !still) { tu += ((mouse.x - 0.5) * 0.05) / tz; tv += ((mouse.y - 0.5) * 0.05) / tz; }
+		const ease = still ? 1 : 0.09;
 		cam.u += (tu - cam.u) * ease; cam.v += (tv - cam.v) * ease; cam.z += (tz - cam.z) * ease;
 		const r = place(plain.naturalWidth, plain.naturalHeight);
 		if (!r) return;
@@ -350,7 +350,9 @@ export function attachStudy() {
 		const m = lens.a > 0.02 && op > 0.02 ? `radial-gradient(circle ${rad}px at ${lens.x.toFixed(1)}px ${lens.y.toFixed(1)}px, transparent 0 62%, #000 100%)` : '';
 		fxc.style.setProperty('-webkit-mask-image', m); fxc.style.setProperty('mask-image', m);
 		num.style.opacity = (at.w ? op : 0).toFixed(3);
-		go.style.opacity = (1 - ss(0, 0.03, p)).toFixed(3);
+		go.style.opacity = (ss(0.002, 0.012, p) * (1 - ss(0.035, 0.06, p))).toFixed(3);
+		// the viewer's own buttons stay until the journey is under way, then the journey's readouts take over
+		dlg!.classList.toggle('deep', sheet.scrollTop > 24);
 		const txt = `${n}|${(p * 100).toFixed(1)}|${cam.u.toFixed(2)}|${cam.v.toFixed(2)}|${cam.z.toFixed(1)}`;
 		if (txt !== lastTxt) {
 			lastTxt = txt;
@@ -374,29 +376,33 @@ export function attachStudy() {
 	function close() {
 		if (!on) return;
 		on = false;
-		sheet.classList.remove('on'); dlg!.classList.remove('studying'); loupe.hidden = true;
+		armed = false;
+		sheet.classList.remove('on'); dlg!.classList.remove('studying', 'deep'); loupe.hidden = true;
 		(pic as HTMLElement).focus({ preventScroll: true });
 	}
-	open.addEventListener('click', show);
+	const lead = () => { show(); sheet.scrollTo({ top: segH(), behavior: still ? 'auto' : 'smooth' }); };
+	open.addEventListener('click', lead);
 	dlg.addEventListener('close', () => { close(); pieces.forEach(drop); pieces = []; key = ''; });
 	dlg.addEventListener('cancel', (e) => { if (on) { e.preventDefault(); close(); } });
-	// scrolling down on the photo at its fit size opens the sheet; scrolling up past the sheet's top closes it
-	let acc = 0, accT = 0;
-	const pull = (d: number) => { const now = performance.now(); if (now - accT > 350) acc = 0; accT = now; acc += d; return acc; };
+	// The journey starts with the first scroll down on the photo at its fit size: nothing slides in, the photo stays where it is
+	// and the scroll starts moving the camera. Scrolling back to the very top hands the photo back to the viewer.
 	pic.addEventListener('wheel', (e) => {
-		if (on || e.ctrlKey || pic.classList.contains('zoomed') || e.deltaY <= 0) { acc = 0; return; }
-		if (pull(e.deltaY) > 90) { acc = 0; show(); }
+		if (on || e.ctrlKey || pic.classList.contains('zoomed') || e.deltaY <= 0) return;
+		show(); sheet.scrollTop = e.deltaY;
 	}, { passive: true });
-	sheet.addEventListener('wheel', (e) => {
-		if (sheet.scrollTop > 0 || e.deltaY >= 0) { acc = 0; return; }
-		if (pull(e.deltaY) < -160) { acc = 0; close(); }
-	}, { passive: true });
-	// on a phone: swipe up on the photo
-	let sy = 0, sx = 0;
-	pic.addEventListener('pointerdown', (e) => { sx = e.clientX; sy = e.clientY; }, true);
-	pic.addEventListener('pointerup', (e) => {
+	let armed = false;
+	sheet.addEventListener('scroll', () => { if (sheet.scrollTop > 2) armed = true; else if (armed && on) close(); }, { passive: true });
+	sheet.addEventListener('wheel', (e) => { if (on && sheet.scrollTop <= 0 && e.deltaY < 0) close(); }, { passive: true });
+	// on a phone: the first upward drag on the photo starts it, and the same finger keeps scrolling
+	let sy = 0, sx = 0, drag = false;
+	pic.addEventListener('pointerdown', (e) => { sx = e.clientX; sy = e.clientY; drag = e.pointerType === 'touch' && e.isPrimary; }, true);
+	pic.addEventListener('pointermove', (e) => {
+		if (!drag || e.pointerType !== 'touch' || pic.classList.contains('zoomed')) return;
 		const dy = e.clientY - sy, dx = e.clientX - sx;
-		if (!on && !pic.classList.contains('zoomed') && dy < -90 && Math.abs(dy) > Math.abs(dx) * 1.4) show();
+		if (!on && dy < -14 && Math.abs(dy) > Math.abs(dx) * 1.4) { show(); sy = e.clientY - 1; }
+		if (on) sheet.scrollTop = Math.max(1, sy - e.clientY);
 	}, true);
-	document.addEventListener('keydown', (e) => { if (dlg.open && !on && e.key === 'ArrowDown') { e.preventDefault(); show(); } });
+	const lift = () => { drag = false; };
+	pic.addEventListener('pointerup', lift, true); pic.addEventListener('pointercancel', lift, true);
+	document.addEventListener('keydown', (e) => { if (dlg.open && !on && e.key === 'ArrowDown') { e.preventDefault(); lead(); } });
 }
