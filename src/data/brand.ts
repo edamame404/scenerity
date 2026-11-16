@@ -26,33 +26,32 @@ export const limeRamp: Swatch[] = [
 	{ name: 'Lime 50', hex: '#f4ffd6', use: 'Brightest neon highlights' },
 ];
 // The team: four colours tuned to sit together. All four are fully saturated and bright (no grey, no dark shade in any of them),
-// and their hues are spread around the wheel: lime 73°, orange 29°, pink 317°, violet 259°. Lime leads; the other three are for prints.
+// and their hues are spread around the wheel: lime 73°, violet 259°, pink 317°, orange 29°. Lime leads; the other three are for prints.
 export const team: Swatch[] = [
 	{ name: 'Electric lime', hex: '#c6ff00', use: 'The accent. Interface and effects' },
-	{ name: 'Tangerine', hex: '#ff8a1f', use: 'Print ink' },
-	{ name: 'Orchid pink', hex: '#ff6ad5', use: 'Print ink' },
 	{ name: 'Electric violet', hex: '#7b3dff', use: 'Print ink' },
+	{ name: 'Orchid pink', hex: '#ff6ad5', use: 'Print ink' },
+	{ name: 'Tangerine', hex: '#ff8a1f', use: 'Print ink' },
 ];
-// orange and pink each come in three steps, settled 16 Nov 2026: the deep one (the main ink), a middle, and the lightest
+// the order is always lime, violet, pink, orange
+// pink and orange each come in three steps, settled 16 Nov 2026: the deep one (the main ink), a middle, and the lightest
 export const shades: { name: string; steps: [string, string, string][] }[] = [
-	{ name: 'Orange', steps: [['Tangerine', '#ff8a1f', 'Deep'], ['Bright tangerine', '#ffa81f', 'Middle'], ['Sunflower', '#ffca3a', 'Light']] },
 	{ name: 'Pink', steps: [['Orchid pink', '#ff6ad5', 'Deep'], ['Light orchid', '#ff9bf5', 'Middle'], ['Powder orchid', '#ffc2f5', 'Light']] },
+	{ name: 'Orange', steps: [['Tangerine', '#ff8a1f', 'Deep'], ['Bright tangerine', '#ffa81f', 'Middle'], ['Sunflower', '#ffca3a', 'Light']] },
 ];
 // colours liked for prints and effects; they stay out of the interface, where lime is the only accent
 export const printColours: Swatch[] = [
-	{ name: 'Tangerine', hex: '#ff8a1f', use: 'Print ink for effects' },
-	{ name: 'Orchid pink', hex: '#ff6ad5', use: 'Print ink for effects' },
 	{ name: 'Electric violet', hex: '#7b3dff', use: 'Print ink for effects' },
+	{ name: 'Orchid pink', hex: '#ff6ad5', use: 'Print ink for effects' },
+	{ name: 'Tangerine', hex: '#ff8a1f', use: 'Print ink for effects' },
 ];
 // two-tone pairs for the dither print: [paper, ink]
 export const ditherPairs: { name: string; paper: string; ink: string; note: string; current?: boolean }[] = [
 	{ name: 'Violet on cream', paper: '#fdfaf4', ink: '#7b3dff', note: 'In use. Sits opposite lime, so the two set each other off', current: true },
-	{ name: 'Black on paper', paper: '#fdfaf4', ink: '#000000', note: 'Keeps lime the only colour' },
-	{ name: 'Orange on cream', paper: '#fdfaf4', ink: '#ff8a1f', note: 'Warm and bright; a second accent next to lime' },
 	{ name: 'Pink on cream', paper: '#fdfaf4', ink: '#ff6ad5', note: 'Bright; a second accent next to lime' },
+	{ name: 'Orange on cream', paper: '#fdfaf4', ink: '#ff8a1f', note: 'Warm and bright; a second accent next to lime' },
+	{ name: 'Black on paper', paper: '#fdfaf4', ink: '#000000', note: 'Keeps lime the only colour' },
 	{ name: 'Lime on black', paper: '#000000', ink: '#c6ff00', note: 'Loud; one tile at most' },
-	{ name: 'Lime on forest', paper: '#0f2b14', ink: '#c6ff00', note: 'A softer lime print' },
-	{ name: 'Olive on cream', paper: '#fdfaf4', ink: '#333b0c', note: 'Tonal with lime, low contrast' },
 ];
 export const tileEffects: [string, string][] = [
 	['Low Sun on the Water', 'LED matrix'], ['My temporary home in Vienna', 'Fluted glass'], ['Day in Bratislava', 'Specimen marks'],

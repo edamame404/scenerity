@@ -54,9 +54,9 @@ const on = (h: string) => (lum(h) > 0.5 ? '#000000' : '#ffffff');
 		<section>
 			<h2><span>04</span> Print colours</h2>
 			<h3>The team</h3>
-			<p class="bb-note">Four colours tuned to sit together: each is fully saturated and bright, with no grey or dark shade in any of them, and the hues are spread evenly around the wheel. Lime leads. The other three are print inks.</p>
+			<p class="bb-note">Four colours tuned to sit together: each is fully saturated and bright, with no grey or dark shade in any of them, and the hues are spread evenly around the wheel. Lime leads. The other three are print inks. The order is always lime, violet, pink, orange.</p>
 			<div class="bb-team">{['#000000', '#fdfaf4'].map((bg) => <div style={`background:${bg}`}>{team.map((s, k) => <i data-slot={k} style={`background:${s.hex}`} title={`${s.name} ${s.hex}`}></i>)}</div>)}</div>
-			<h3>Orange and pink in three steps</h3>
+			<h3>Pink and orange in three steps</h3>
 			<p class="bb-note">Each has a deep step (the main ink), a middle, and a light one that comes closest to the lime's brightness of 93. Lime and violet stay single.</p>
 			<div class="bb-shades">{shades.map((c) => <div><span class="label">{c.name}</span>{c.steps.map(([name, hex, step]) => <i style={`background:${hex}`}><span>{step}<br />{name}<br />{hex}<br />Brightness {lstar(hex)}</span></i>)}</div>)}</div>
 			<div class="bb-sw" style="margin:14px 0 26px">{team.map((s) => <div class="sw"><i style={`background:${s.hex};color:#000`}>{s.hex}</i><b>{s.name}</b><p>{s.use}</p></div>)}</div>

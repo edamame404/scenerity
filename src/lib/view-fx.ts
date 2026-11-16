@@ -5,6 +5,19 @@
 // picker both announce a change with a 'viewchange' event on document.
 import { mountStudio, DEFAULT_LOOK, type Fit, type Look } from './ascii-studio';
 import { VIEW_MODES, VIEW_DEFAULT, type ViewId } from '../data/view-modes';
+import { SPECIMEN_MARKS } from '../data/specimen-marks';
+
+// Hand-placed specimen marks. In the local preview, marks placed in the browser (localStorage 'photo-marks') come first,
+// so they can be tried before they are pasted into src/data/specimen-marks.ts.
+const photoKey = (src: string) => (/\/photos\/(.+)-(?:tile|full)\.webp$/.exec(src)?.[1] ?? '');
+let localMarks: Record<string, string> = {};
+if (import.meta.env.DEV) try { localMarks = JSON.parse(localStorage.getItem('photo-marks') || '{}'); } catch {}
+const marksFor = (src: string) => { const k = photoKey(src); return localMarks[k] ?? SPECIMEN_MARKS[k] ?? ''; };
+function saveMarks(src: string, v: string) {
+	const k = photoKey(src);
+	if (v) localMarks[k] = v; else delete localMarks[k];
+	try { localStorage.setItem('photo-marks', JSON.stringify(localMarks)); } catch {}
+}
 
 const KEY = 'view';
 
@@ -59,7 +72,7 @@ export function attachViewFx() {
 			pic!.classList.remove('fx-on');
 			return;
 		}
-		const look: Look = { ...DEFAULT_LOOK, ...preset, source: 'photo', photo: fullOf(src) };
+		const look: Look = { ...DEFAULT_LOOK, ...preset, source: 'photo', photo: fullOf(src), points: preset.specimen ? marksFor(src) : '' };
 		canvas.hidden = false;
 		if (studio) studio.set(look);
 		else studio = mountStudio(canvas, look, (f) => pic!.classList.toggle('fx-on', f.ready), fit);
@@ -93,7 +106,7 @@ export function attachTileFx(selector = 'button.tile .frame', pick?: (frame: HTM
 		const src = frame.querySelector('img')?.getAttribute('src');
 		if (!preset || !src) return null;
 		const cell = Math.max(2, (preset.cell ?? DEFAULT_LOOK.cell) * 0.75);
-		return { ...DEFAULT_LOOK, ...preset, source: 'photo', photo: src, motion: 'still', cell, fluted: preset.fluted ? 12 : 0, ...(tweak ? tweak(id, frame) : {}) };
+		return { ...DEFAULT_LOOK, ...preset, source: 'photo', photo: src, motion: 'still', cell, fluted: preset.fluted ? 12 : 0, points: preset.specimen && !pick ? marksFor(src) : '', ...(tweak ? tweak(id, frame) : {}) };
 	}
 	function drop(frame: HTMLElement) {
 		const it = live.get(frame);
@@ -125,5 +138,56 @@ export function attachTileFx(selector = 'button.tile .frame', pick?: (frame: HTM
 		mode = (e as CustomEvent<ViewId>).detail;
 		frames.forEach(update);
 	});
+	if (import.meta.env.DEV && !pick) placingTools(frames, () => mode, () => frames.forEach(update));
 	return { refresh: () => frames.forEach(update) };
+}
+
+// Local preview only: with View set to Specimen marks, every album photo gets "Place marks" and "Clear",
+// and a "Copy specimen marks" button gathers everything placed so far for src/data/specimen-marks.ts.
+function placingTools(frames: HTMLElement[], mode: () => ViewId, refresh: () => void) {
+	const shows: (() => void)[] = [];
+	const mk = (text: string, top: number) => {
+		const b = document.createElement('span');
+		b.className = 'fx-tool'; b.setAttribute('role', 'button'); b.tabIndex = 0; b.textContent = text; b.style.top = top + 'px';
+		return b;
+	};
+	for (const frame of frames) {
+		const src = frame.querySelector('img')?.getAttribute('src');
+		if (!src) continue;
+		const place = mk('Place marks', 6), clear = mk('Clear', 30);
+		let placing = false;
+		const show = () => {
+			const on = mode() === 'specimen';
+			if (!on) placing = false;
+			place.hidden = !on; clear.hidden = !on || !localMarks[photoKey(src)];
+			place.textContent = placing ? 'Done' : 'Place marks';
+			frame.classList.toggle('fx-placing', placing);
+		};
+		shows.push(show);
+		// the photo is a button that opens the viewer: while placing, a click sets a mark and goes no further
+		frame.addEventListener('click', (e) => {
+			const t = e.target as Element;
+			if (mode() !== 'specimen') return;
+			if (t === place) { e.stopPropagation(); placing = !placing; show(); return; }
+			if (t === clear) { e.stopPropagation(); saveMarks(src, ''); refresh(); show(); return; }
+			if (!placing) return;
+			e.stopPropagation();
+			const b = frame.getBoundingClientRect(), pts = (localMarks[photoKey(src)] || '').split(';').filter(Boolean);
+			if (pts.length >= 6 || !b.width || !b.height) return;
+			pts.push(`${((e.clientX - b.left) / b.width).toFixed(3)},${((e.clientY - b.top) / b.height).toFixed(3)}`);
+			saveMarks(src, pts.join(';')); refresh(); show();
+		});
+		frame.append(place, clear);
+		show();
+	}
+	const copy = document.createElement('button');
+	copy.type = 'button'; copy.className = 'fx-copy'; copy.textContent = 'Copy specimen marks';
+	copy.addEventListener('click', () => {
+		const n = Object.keys(localMarks).length;
+		navigator.clipboard?.writeText(JSON.stringify(localMarks, null, '\t')).then(() => { copy.textContent = `Copied ${n} photo${n === 1 ? '' : 's'}`; });
+	});
+	document.body.appendChild(copy);
+	const all = () => { shows.forEach((f) => f()); copy.hidden = mode() !== 'specimen'; };
+	document.addEventListener('viewchange', () => setTimeout(all));
+	all();
 }
