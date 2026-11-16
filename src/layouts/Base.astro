@@ -6,7 +6,7 @@ import '@fontsource/ibm-plex-mono/cyrillic-700.css';
 import '@fontsource/ibm-plex-mono/latin-400.css';
 import '@fontsource/ibm-plex-mono/latin-700.css';
 import '../styles/global.css';
-import Subscribe from '../components/Subscribe.astro';
+// The newsletter block (components/Subscribe.astro) is out of the footer for now; add <Subscribe /> back as the footer's first item to restore it.
 import WordField from '../components/WordField.astro';
 import incUrl from '@fontsource-variable/inconsolata/files/inconsolata-latin-wght-normal.woff2?url';
 import lekUrl from '@fontsource/lekton/files/lekton-latin-400-normal.woff2?url';
@@ -80,7 +80,6 @@ const altEn = swapPath(path, 'en'), altUk = swapPath(path, 'uk');
 		<main><slot /></main>
 		<footer class="site-footer">
 			<div class="wrap">
-				<Subscribe />
 				<p class="label rights">&copy; 2024-{new Date().getFullYear()} shkriabina. {L.rights}</p>
 				<div class="label links">
 					{social.map((s) => <><a href={s.url} rel="me noopener" target="_blank">{s.name}</a><span aria-hidden="true"> / </span></>)}
