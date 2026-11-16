@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "quotes": "node scripts/sync-quotes.mjs"
+    "quotes": "node scripts/sync-quotes.mjs",
+    "marks": "node scripts/auto-marks.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inconsolata": "^5.3.0",

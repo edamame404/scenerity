@@ -4,13 +4,15 @@
 import { mountStudio, DEFAULT_LOOK, type Fit, type Look } from './ascii-studio';
 import { VIEW_MODES, VIEW_DEFAULT, type ViewId } from '../data/view-modes';
 import { SPECIMEN_MARKS } from '../data/specimen-marks';
+import AUTO_MARKS from '../data/specimen-marks-auto.json';
 
-// Hand-placed specimen marks. In the local preview, marks placed in the browser (localStorage 'photo-marks') come first,
+// Specimen marks: the ones placed by hand (data/specimen-marks.ts), else the prepared set for every photo
+// (data/specimen-marks-auto.json, `npm run marks`). In the local preview, marks placed in the browser (localStorage 'photo-marks') come first,
 // so they can be tried before they are pasted into src/data/specimen-marks.ts.
 const photoKey = (src: string) => (/\/photos\/(.+)-(?:tile|full)\.webp$/.exec(src)?.[1] ?? '');
 let localMarks: Record<string, string> = {};
 if (import.meta.env.DEV) try { localMarks = JSON.parse(localStorage.getItem('photo-marks') || '{}'); } catch {}
-const marksFor = (src: string) => { const k = photoKey(src); return localMarks[k] ?? SPECIMEN_MARKS[k] ?? ''; };
+const marksFor = (src: string) => { const k = photoKey(src); return localMarks[k] ?? SPECIMEN_MARKS[k] ?? (AUTO_MARKS as Record<string, string>)[k] ?? ''; };
 function saveMarks(src: string, v: string) {
 	const k = photoKey(src);
 	if (v) localMarks[k] = v; else delete localMarks[k];
@@ -59,7 +61,7 @@ export function attachViewFx() {
 			pic!.classList.remove('fx-on');
 			return;
 		}
-		const look: Look = { ...DEFAULT_LOOK, ...preset, source: 'photo', photo: fullOf(src), points: preset.specimen ? marksFor(src) : '' };
+		const look: Look = { ...DEFAULT_LOOK, ...preset, source: 'photo', photo: fullOf(src), points: preset.specimen ? marksFor(src) : '', cursor: '#c6ff00' };
 		canvas.hidden = false;
 		if (studio) studio.set(look);
 		else studio = mountStudio(canvas, look, (f) => pic!.classList.toggle('fx-on', f.ready), fit);

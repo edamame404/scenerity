@@ -31,6 +31,7 @@ export interface Look {
 	seed: number;
 	ink?: string;        // two own colours as #rrggbb in place of the palette: the marks...
 	paper?: string;      // ...and the ground they sit on
+	cursor?: string;     // colour of the mark that follows the cursor as #rrggbb; its labels stay as they are
 }
 
 export const DEFAULT_LOOK: Look = {
@@ -383,8 +384,7 @@ export function mountStudio(canvas: HTMLCanvasElement, initial: Look, onFrame?: 
 		const asp = fit && photo.w ? photo.w / photo.h : aspect();
 		if (look.points) {
 			specimen = look.points.split(';').map((p) => p.split(',').map(Number)).filter((p) => p.length === 2 && p.every((n) => n >= 0 && n <= 1)).map(([u, v]) => ({ u, v }));
-			specimen.sort((a, b) => a.u - b.u);
-			return;
+			return;   // given points keep their order: the line joins them as they were set
 		}
 		const cand: { u: number; v: number; s: number }[] = [];
 		if (look.source === 'photo') {
@@ -741,6 +741,7 @@ export function mountStudio(canvas: HTMLCanvasElement, initial: Look, onFrame?: 
 				g.beginPath(); g.moveTo(x, y); g.lineTo(near.x, near.y); g.stroke();
 				g.setLineDash([]); g.globalAlpha = 1;
 			}
+			if (HEX.test(look.cursor || '')) g.strokeStyle = look.cursor!;
 			g.strokeRect(x - h / 2, y - h / 2, h, h);
 			g.beginPath(); g.moveTo(x - arm, y); g.lineTo(x + arm, y); g.moveTo(x, y - arm); g.lineTo(x, y + arm); g.stroke();
 			g.fillText(`x: ${Math.round(x / dpr)}, y: ${Math.round(y / dpr)}`, x - h / 2 + 2 * dpr, y - h / 2 - 3 * dpr);
