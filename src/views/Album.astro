@@ -92,8 +92,6 @@ const items = photos.map((p) => ({
 				<div class="tools">
 					<button type="button" id="lb-out" aria-label={L.zoomOut}>-</button>
 					<button type="button" id="lb-in" aria-label={L.zoomIn}>+</button>
-					<button type="button" id="lb-fit">{L.fit}</button>
-					<button type="button" id="lb-actual">{L.fullSize}</button>
 					<button type="button" id="lb-full">{L.fullscreen}</button>
 					<button type="button" id="lb-close">{L.close}</button>
 				</div>
@@ -149,14 +147,6 @@ const items = photos.map((p) => ({
 			return [x - (r.left + r.width / 2), y - (r.top + r.height / 2)];
 		}
 		function resetZoom() { sc = 1; tx = 0; ty = 0; apply(); }
-		function actualSize() {
-			// Full size: one photo pixel per screen pixel
-			if (!img.naturalWidth) return;
-			const target = Math.max(1, 1 / fitFactor());
-			MAX = Math.max(MAX, target);
-			sc = 1; tx = 0; ty = 0;
-			zoomTo(target, 0, 0);
-		}
 		function updateMax() { MAX = Math.max(3, 1.5 / fitFactor()); }
 
 		// ---- showing a photo: sharp preview first, full size swaps in when loaded ----
@@ -282,8 +272,6 @@ const items = photos.map((p) => ({
 		document.getElementById('lb-next').addEventListener('click', () => show(i + 1));
 		document.getElementById('lb-in').addEventListener('click', () => zoomTo(sc * 1.6, 0, 0));
 		document.getElementById('lb-out').addEventListener('click', () => zoomTo(sc / 1.6, 0, 0));
-		document.getElementById('lb-fit').addEventListener('click', resetZoom);
-		document.getElementById('lb-actual').addEventListener('click', actualSize);
 		const fullBtn = document.getElementById('lb-full');
 		const root = document.documentElement;
 		if (!root.requestFullscreen) fullBtn.hidden = true;
@@ -295,8 +283,6 @@ const items = photos.map((p) => ({
 			else if (e.key === 'ArrowRight') show(i + 1);
 			else if (e.key === '+' || e.key === '=') zoomTo(sc * 1.4, 0, 0);
 			else if (e.key === '-') zoomTo(sc / 1.4, 0, 0);
-			else if (e.key === '0') resetZoom();
-			else if (e.key === '1') actualSize();
 			else if (e.key === 'f' || e.key === 'F') fullBtn.click();
 		});
 	</script>
