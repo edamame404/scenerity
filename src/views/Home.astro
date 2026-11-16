@@ -8,9 +8,9 @@ import AsciiCurtain from '../components/AsciiCurtain.astro';
 import { fmt, fmtRange, pad } from '../lib';
 import { langOf, href, t } from '../i18n';
 
-// The curtains are switched off while the ASCII version is in the works (dev-only page /lab/ascii/).
-// Set to true to bring the cloth back.
-const SHOW_CURTAINS = false;
+// The cloth curtains are back on the home page; the ASCII curtain stays in the code but is not shown.
+// Set SHOW_CURTAINS to false to show the ASCII curtain again.
+const SHOW_CURTAINS = true;
 // The home page wears the ASCII curtain in characters. The dev-only page /lab/home-chars/ passes `trial`,
 // which adds the colour bar and the per-tile effect menus for trying things out.
 interface Props { ascii?: 'braille' | 'chars'; trial?: boolean }
@@ -27,7 +27,7 @@ const all = [
 ].sort((a, b) => +b.date - +a.date);
 ---
 <Base title={L.homeTitle} description={L.homeDesc}>
-	{ascii && <AsciiCurtain slot="backdrop" style={ascii} trial={trial} />}
+	{ascii && <AsciiCurtain slot="backdrop" style={ascii} trial={trial} hidden={SHOW_CURTAINS} />}
 	{SHOW_CURTAINS && <Curtain slot="backdrop" />}
 	{SHOW_CURTAINS && <CurtainCloth slot="backdrop" />}
 	<div class="wrap">

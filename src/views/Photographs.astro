@@ -58,8 +58,8 @@ const groups: [string, string, readonly string[]][] = [
 <script>
 	// album tiles wear the same effects as on the home page (data/tile-effects.ts)
 	import { attachTileFx } from '../lib/view-fx';
-	import { ALBUM_EFFECTS, albumOf } from '../data/tile-effects';
-	attachTileFx('#series-grid a.tile .frame', (frame) => ALBUM_EFFECTS[albumOf(frame)] ?? 'original');
+	import { ALBUM_EFFECTS, TILE_EFFECTS_ON, albumOf } from '../data/tile-effects';
+	if (TILE_EFFECTS_ON) attachTileFx('#series-grid a.tile .frame', (frame) => ALBUM_EFFECTS[albumOf(frame)] ?? 'original');
 </script>
 
 <style is:global>

@@ -3,8 +3,9 @@
 // the per-tile effect menus and the accent example; the real home page gets the curtain, the cursor mark and the fixed tile effects.
 // A sheer curtain drawn by the studio engine (src/lib/ascii-studio.ts) on a canvas fixed behind the content.
 // Specimen marks sit on it and one follows the cursor; the small bar picks their colour.
-interface Props { style: 'braille' | 'chars'; trial?: boolean }
-const { style, trial = false } = Astro.props;
+// `hidden` keeps the tile effects and the cursor mark but does not show the ASCII curtain itself (the cloth curtains are back).
+interface Props { style: 'braille' | 'chars'; trial?: boolean; hidden?: boolean }
+const { style, trial = false, hidden = false } = Astro.props;
 const marks = [
 	['', 'Electric lime'], ['#62f53a', 'Fuji green'], ['#39ff14', 'Neon green'], ['#7cff00', 'Lawn'], ['#a6ff00', 'Spring lime'], ['#bfff00', 'Bitter lime'],
 	['#ccff00', 'Volt'], ['#d4ff3a', 'Soft lime'], ['#e1ff5e', 'Pale lime'], ['#a8e810', 'Acid'],
@@ -15,8 +16,10 @@ const dithers = [
 	['dLime', 'Lime on black', '#000000', '#c6ff00'],
 	['dPink', 'Pink on cream', '#fdfaf4', '#ff6ad5'], ['dOrange', 'Orange on cream', '#fdfaf4', '#ff8a1f'],
 ];
+const inks = [['#c6ff00', 'Electric lime'], ['#7b3dff', 'Electric violet'], ['#ff6ad5', 'Orchid pink'], ['#ff8a1f', 'Tangerine'], ['#000000', 'Black'], ['#ffffff', 'White']];
+const papers = [['#fdfaf4', 'Cream'], ['#ffffff', 'White'], ['#000000', 'Black'], ['#efffb3', 'Pale lime'], ['#d3c2ff', 'Pale violet'], ['#ffe1fa', 'Pale orchid'], ['#ffe6a8', 'Pale sunflower']];
 ---
-<canvas id="ascii-curtain" class="ascii-curtain" data-style={style} data-trial={trial ? '1' : undefined} aria-hidden="true"></canvas>
+<canvas id="ascii-curtain" class:list={['ascii-curtain', hidden && 'off']} data-style={style} data-trial={trial ? '1' : undefined} aria-hidden="true"></canvas>
 <canvas id="ascii-marks" class="ascii-marks" aria-hidden="true"></canvas>
 {trial && (
 <div class="ac-bar" role="group" aria-label="Specimen mark colour">
@@ -29,14 +32,42 @@ const dithers = [
 	<button type="button" class="t" id="ac-copy">Copy tile choices</button>
 </div>
 )}
+{trial && (
+<form class="ac-dither" id="ac-dither" aria-label="Dither print settings">
+	<div class="row"><span class="k">Dither</span><button type="button" class="t" id="ac-dfold" aria-expanded="true">Hide panel</button></div>
+	<div class="row"><span class="k">All tiles</span>
+		<label><input type="radio" name="mode" value="dither" /> Dither</label>
+		<label><input type="radio" name="mode" value="plain" /> Plain</label>
+		<label><input type="radio" name="mode" value="own" /> Per album</label>
+	</div>
+	<fieldset id="ac-dset">
+		<label class="row"><span class="k">Pixel</span><input type="range" name="cell" min="1" max="10" step="0.5" /><output data-for="cell"></output></label>
+		<label class="row"><span class="k">Contrast</span><input type="range" name="contrast" min="0.5" max="2.5" step="0.05" /><output data-for="contrast"></output></label>
+		<label class="row"><span class="k">Pattern</span><select name="pattern">
+			<option value="atkinson">Atkinson</option><option value="bayer4">Ordered 4x4</option><option value="bayer8">Ordered 8x8</option><option value="noise">Noise</option><option value="none">Hard edge</option>
+		</select></label>
+		<div class="row"><span class="k">Ink</span>
+			{inks.map(([v, name]) => <button type="button" class="sw" data-ink={v} title={name} aria-label={name} style={`background:${v}`}></button>)}
+			<input type="color" name="ink" aria-label="Own ink colour" /><output data-for="ink"></output>
+		</div>
+		<div class="row"><span class="k">Paper</span>
+			{papers.map(([v, name]) => <button type="button" class="sw" data-paper={v} title={name} aria-label={name} style={`background:${v}`}></button>)}
+			<input type="color" name="paper" aria-label="Own paper colour" /><output data-for="paper"></output>
+		</div>
+		<label class="row"><span class="k">Swap</span><input type="checkbox" name="invert" /> ink on the light parts</label>
+	</fieldset>
+	<div class="row"><button type="button" class="t" id="ac-dcopy">Copy dither settings</button><button type="button" class="t" id="ac-dreset">Reset</button></div>
+</form>
+)}
 
 <style is:global>
+	.ascii-curtain.off { visibility: hidden; }
 	.ascii-curtain { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
 	/* the specimen marks ride above everything on the page; the header keeps a plain background so the curtain never shows through it */
 	.ascii-marks { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 40; pointer-events: none; }
-	body:has(.ascii-curtain) .site-header { background: var(--paper); }
+	body:has(.ascii-curtain:not(.off)) .site-header { background: var(--paper); }
 	/* the header's plain ground runs on under the page title and its line, then fades out into the curtain */
-	body:has(.ascii-curtain) main::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 380px; z-index: -1; pointer-events: none; background: linear-gradient(to bottom, var(--paper) 0, var(--paper) 130px, transparent 100%); }
+	body:has(.ascii-curtain:not(.off)) main::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 380px; z-index: -1; pointer-events: none; background: linear-gradient(to bottom, var(--paper) 0, var(--paper) 130px, transparent 100%); }
 	.ac-bar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 50; display: flex; align-items: center; gap: 8px; padding: 7px 10px; background: var(--paper); border: 1px solid var(--ink); border-radius: 3px; font: 400 11px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; flex-wrap: wrap; justify-content: center; width: max-content; max-width: calc(100vw - 24px); }
 	.ac-bar .k { color: var(--mute); }
 	.ac-bar .t { font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; color: var(--ink); border: 1px solid var(--ink); border-radius: 3px; padding: 5px 8px; cursor: pointer; }
@@ -56,29 +87,51 @@ const dithers = [
 	.ac-bar button[aria-pressed='true'] { outline: 2px solid var(--ink); outline-offset: 2px; }
 		/* rule: text is never set in the accent colour; it goes on lines, fills and underlines only */
 	/* no tall empty band around the footer on the curtain page; its text blocks keep their own paper ground (global.css) */
-	body:has(.ascii-curtain) .site-footer { margin-top: 64px; padding: 26px 0 40px; min-height: 0; }
+	body:has(.ascii-curtain:not(.off)) .site-footer { margin-top: 64px; padding: 26px 0 40px; min-height: 0; }
 	/* accent example: the chosen mark colour carried into a few page elements (trial page only) */
 	html[data-accent] .nav a:hover, html[data-accent] .nav a[aria-current='page'] { border-bottom-color: var(--accent); }
 	html[data-accent] .tile:hover h3, html[data-accent] .tile:focus-visible h3 { text-decoration-color: var(--accent); }
 	html[data-accent] .mode button[aria-pressed='true'], html[data-accent] .lang a[aria-current='true'] { background: var(--accent); color: #000; }
 	html[data-accent] ::selection { background: var(--accent); color: #000; }
 	html[data-accent] .ac-pick { border-color: var(--accent); }
-	@media print { .ascii-curtain, .ascii-marks, .ac-bar { display: none; } }
+	.ac-dither { position: fixed; right: 14px; top: 96px; z-index: 50; width: 270px; display: grid; gap: 9px; padding: 11px 12px; background: var(--paper); border: 1px solid var(--ink); border-radius: 3px; font: 400 11px/1.3 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); }
+	.ac-dither .row { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+	.ac-dither .k { color: var(--mute); min-width: 64px; }
+	.ac-dither fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 9px; }
+	.ac-dither fieldset[disabled] { opacity: 0.35; }
+	.ac-dither input[type='range'] { flex: 1; min-width: 0; accent-color: var(--ink); }
+	.ac-dither input[type='color'] { width: 26px; height: 20px; padding: 0; border: 1px solid var(--rule); background: none; cursor: pointer; }
+	.ac-dither select { font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--ink); border-radius: 3px; padding: 4px 6px; }
+	.ac-dither .sw { width: 18px; height: 18px; padding: 0; border: 1px solid var(--rule); border-radius: 2px; cursor: pointer; }
+	.ac-dither .sw[aria-pressed='true'] { outline: 2px solid var(--ink); outline-offset: 2px; }
+	.ac-dither .t { font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; color: var(--ink); border: 1px solid var(--ink); border-radius: 3px; padding: 5px 8px; cursor: pointer; }
+	.ac-dither output { text-transform: none; }
+	.ac-dither.folded > :not(:first-child) { display: none; }
+	.ac-dither.folded { width: auto; }
+	html[data-dmode]:not([data-dmode='own']) .ac-pick, html[data-dmode]:not([data-dmode='own']) .ac-dpick, html[data-dmode]:not([data-dmode='own']) .ac-place { display: none; }
+	@media (max-width: 640px) { .ac-dither { left: 12px; right: 12px; top: auto; bottom: 120px; width: auto; } }
+	@media print { .ascii-curtain, .ascii-marks, .ac-bar, .ac-dither { display: none; } }
 </style>
 
 <script>
 	import { mountStudio, DEFAULT_LOOK, type Look } from '../lib/ascii-studio';
 	import { attachTileFx } from '../lib/view-fx';
 	import { VIEW_MODES, type ViewId } from '../data/view-modes';
-	import { ALBUM_EFFECTS } from '../data/tile-effects';
+	import { ALBUM_EFFECTS, TILE_EFFECTS_ON } from '../data/tile-effects';
 	// Each home tile has its own effect, picked from the small menu on the tile and kept in this browser.
 	// The albums listed in data/tile-effects.ts have their chosen effect; the rest start plain.
-	const START = ALBUM_EFFECTS;
 	const trial = !!document.getElementById('ascii-curtain')?.dataset.trial;
+	const START: Record<string, ViewId> = trial || TILE_EFFECTS_ON ? ALBUM_EFFECTS : {};
 	let chosen: Record<string, ViewId> = {};
 	if (trial) try { chosen = JSON.parse(localStorage.getItem('tile-fx') || '{}'); } catch {}
 	const slugOf = (el: Element) => (el.closest('a.tile')?.getAttribute('href') || '').split('/').filter(Boolean).pop() || '';
-	const effectOf = (slug: string): ViewId => chosen[slug] ?? START[slug] ?? 'original';
+	// Dither trial: one switch puts every tile into the dither print (or leaves them all plain), with its pixel size,
+	// colours, contrast and pattern set from the panel. "Per album" goes back to the effects picked tile by tile.
+	const DSTART = { mode: 'plain', cell: 2, contrast: 1.1, pattern: 'atkinson', ink: '#7b3dff', paper: '#fdfaf4', invert: false };
+	let ds = { ...DSTART };
+	if (trial) try { ds = { ...DSTART, ...JSON.parse(localStorage.getItem('dither-trial') || '{}') }; } catch {}
+	const allMode = () => (trial ? ds.mode : 'own');
+	const effectOf = (slug: string): ViewId => (allMode() === 'dither' ? 'dither' : allMode() === 'plain' ? 'original' : chosen[slug] ?? START[slug] ?? 'original');
 	// Specimen marks set by hand, per album: 'u,v;u,v' across and down the tile. An album missing here gets automatic marks.
 	// On the trial page a tile's "Place marks" button lets you click them in; they are kept in this browser.
 	const MARKS: Record<string, string> = {};
@@ -99,7 +152,7 @@ const dithers = [
 	let tileDither: Record<string, string> = {};
 	if (trial) try { tileDither = JSON.parse(localStorage.getItem('tile-dither') || '{}'); } catch {}
 	const ditherOf = (slug: string) => { const v = tileDither[slug] ?? DITHER[slug] ?? ditherPal; return PAIRS.some((p) => p[0] === v) ? v : 'dViolet'; };
-	const tiles = attachTileFx('.grid a.tile .frame', (frame) => effectOf(slugOf(frame)), (id, frame) => (id === 'dither' ? { palette: ditherOf(slugOf(frame)) as Look['palette'] } : id === 'specimen' ? { points: marksOf(slugOf(frame)) } : {}));
+	const tiles = attachTileFx('.grid a.tile .frame', (frame) => effectOf(slugOf(frame)), (id, frame) => (id === 'dither' && allMode() === 'dither' ? { cell: ds.cell, contrast: ds.contrast, dither: ds.pattern as Look['dither'], ink: ds.ink, paper: ds.paper, invert: ds.invert } : id === 'dither' ? { palette: ditherOf(slugOf(frame)) as Look['palette'] } : id === 'specimen' ? { points: marksOf(slugOf(frame)) } : {}));
 	const dBtns = document.querySelectorAll<HTMLButtonElement>('.ac-bar button[data-dither]');
 	const dPaint = () => dBtns.forEach((b) => {
 		const on = b.dataset.dither === ditherPal;
@@ -115,6 +168,38 @@ const dithers = [
 		document.dispatchEvent(new Event('ac-dither'));
 	}));
 	dPaint();
+	const dForm = document.getElementById('ac-dither') as HTMLFormElement | null;
+	if (dForm) {
+		const f = dForm.elements as unknown as Record<string, HTMLInputElement & RadioNodeList>;
+		const show = () => {
+			f.mode.value = ds.mode; f.cell.value = String(ds.cell); f.contrast.value = String(ds.contrast); f.pattern.value = ds.pattern;
+			f.ink.value = ds.ink; f.paper.value = ds.paper; f.invert.checked = ds.invert;
+			const text: Record<string, string> = { cell: `${ds.cell} px`, contrast: ds.contrast.toFixed(2), ink: ds.ink, paper: ds.paper };
+			dForm.querySelectorAll<HTMLOutputElement>('output').forEach((o) => { o.textContent = text[o.dataset.for || ''] ?? ''; });
+			dForm.querySelectorAll<HTMLButtonElement>('.sw').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.ink ?? b.dataset.paper) === (b.dataset.ink ? ds.ink : ds.paper))));
+			(document.getElementById('ac-dset') as HTMLFieldSetElement).disabled = ds.mode !== 'dither';
+			document.documentElement.dataset.dmode = ds.mode;
+		};
+		const apply = () => {
+			try { localStorage.setItem('dither-trial', JSON.stringify(ds)); } catch {}
+			show(); tiles.refresh();
+			document.querySelectorAll<HTMLSelectElement>('.ac-pick').forEach((s) => { s.value = effectOf(slugOf(s)); if (ds.mode === 'own') s.dispatchEvent(new Event('change')); });
+		};
+		dForm.addEventListener('input', () => {
+			ds = { ...ds, mode: f.mode.value, cell: +f.cell.value, contrast: +f.contrast.value, pattern: f.pattern.value, ink: f.ink.value, paper: f.paper.value, invert: f.invert.checked };
+			apply();
+		});
+		dForm.querySelectorAll<HTMLButtonElement>('.sw').forEach((b) => b.addEventListener('click', () => {
+			if (b.dataset.ink) ds.ink = b.dataset.ink; else if (b.dataset.paper) ds.paper = b.dataset.paper;
+			apply();
+		}));
+		document.getElementById('ac-dreset')?.addEventListener('click', () => { ds = { ...DSTART }; apply(); });
+		document.getElementById('ac-dcopy')?.addEventListener('click', (e) => {
+			navigator.clipboard?.writeText(JSON.stringify(ds, null, '\t')).then(() => { (e.target as HTMLElement).textContent = 'Copied'; setTimeout(() => { (e.target as HTMLElement).textContent = 'Copy dither settings'; }, 1500); });
+		});
+		document.getElementById('ac-dfold')?.addEventListener('click', (e) => { const on = dForm.classList.toggle('folded'); (e.target as HTMLElement).textContent = on ? 'Show panel' : 'Hide panel'; (e.target as HTMLElement).setAttribute('aria-expanded', String(!on)); });
+		show();
+	}
 	if (trial) document.querySelectorAll<HTMLAnchorElement>('.grid a.tile').forEach((tile) => {
 		const frame = tile.querySelector('.frame'), slug = slugOf(tile);
 		if (!frame || !slug) return;

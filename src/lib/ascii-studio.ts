@@ -29,6 +29,8 @@ export interface Look {
 	mark: string;        // colour of the specimen marks as #rrggbb, '' = the palette's own
 	invert: boolean;
 	seed: number;
+	ink?: string;        // two own colours as #rrggbb in place of the palette: the marks...
+	paper?: string;      // ...and the ground they sit on
 }
 
 export const DEFAULT_LOOK: Look = {
@@ -66,6 +68,7 @@ export const LOOKS: [string, Partial<Look>][] = [
 type RGB = [number, number, number];
 interface Pal { bg: RGB; stops: RGB[]; light: boolean }
 const hex = (h: string): RGB => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+const HEX = /^#[0-9a-f]{6}$/i;
 const pal = (bg: string, stops: string[], light: boolean): Pal => ({ bg: hex(bg), stops: stops.map(hex), light });
 const PALETTES: Record<string, Pal> = {
 	inkLight: pal('#fdfaf4', ['#bdb8af', '#7a7875', '#3a3a3a', '#000000'], true),
@@ -166,6 +169,10 @@ export function mountStudio(canvas: HTMLCanvasElement, initial: Look, onFrame?: 
 	const tmp: RGB = [0, 0, 0];
 
 	function palette(): Pal {
+		if (HEX.test(look.ink || '') && HEX.test(look.paper || '')) {
+			const i = hex(look.ink!), b = hex(look.paper!), lum = (c: RGB) => 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+			return { bg: b, stops: [i], light: lum(b) >= lum(i) };
+		}
 		if (look.palette === 'ink') return document.documentElement.dataset.theme === 'dark' ? PALETTES.inkDark : PALETTES.inkLight;
 		if (look.palette === 'photo') return look.source === 'photo' ? PALETTES.photo : PALETTES.spectral;
 		return PALETTES[look.palette];

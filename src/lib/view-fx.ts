@@ -1,6 +1,6 @@
-// Draws a View mode over the photo viewer (src/views/Album.astro). A canvas sits on top of the photo and follows the
-// viewer's zoom, pan, paging and fullscreen. The viewer always opens on "original" (the plain photo); its own menu
-// switches the effect while it is open. The header picker sets the effect for the album page's tiles.
+// Draws the specimen marks over the photo viewer (src/views/Album.astro). A canvas sits on top of the photo and follows
+// the viewer's zoom, pan, paging and fullscreen. The viewer always opens on the plain photo; its Specimen button turns
+// the marks on and off while it is open. The other looks in data/view-modes.ts are kept but have no menu.
 import { mountStudio, DEFAULT_LOOK, type Fit, type Look } from './ascii-studio';
 import { VIEW_MODES, VIEW_DEFAULT, type ViewId } from '../data/view-modes';
 import { SPECIMEN_MARKS } from '../data/specimen-marks';
@@ -23,7 +23,7 @@ export function attachViewFx() {
 	const dlg = document.getElementById('lb') as HTMLDialogElement | null;
 	const pic = document.getElementById('lb-pic');
 	const img = document.getElementById('lb-img') as HTMLImageElement | null;
-	const sel = document.getElementById('lb-view') as HTMLSelectElement | null;
+	const btn = document.getElementById('lb-spec') as HTMLButtonElement | null;
 	if (!dlg || !pic || !img) return;
 
 	const canvas = document.createElement('canvas');
@@ -35,7 +35,7 @@ export function attachViewFx() {
 	// the opened photo always starts as the original; the viewer's own menu changes it for as long as the viewer stays open
 	let mode: ViewId = VIEW_DEFAULT;
 	let studio: ReturnType<typeof mountStudio> | null = null;
-	if (sel) sel.value = mode;
+	const paint = () => btn?.setAttribute('aria-pressed', String(mode === 'specimen'));
 
 	// the viewer scales the photo to fit, then applies translate(tx, ty) scale(sc) around the middle of the screen
 	const fit: Fit = (nw, nh) => {
@@ -67,13 +67,9 @@ export function attachViewFx() {
 
 	new MutationObserver(sync).observe(img, { attributes: true, attributeFilter: ['src'] });
 	new MutationObserver(sync).observe(dlg, { attributes: true, attributeFilter: ['open'] });
-	dlg.addEventListener('close', () => { mode = VIEW_DEFAULT; if (sel) sel.value = mode; });
-	if (sel) {
-		// after a pick the keyboard goes back to the photo, so the arrow keys page again straight away
-		sel.addEventListener('change', () => { mode = sel.value as ViewId; sync(); (pic as HTMLElement).focus({ preventScroll: true }); });
-		// arrows and +/- belong to the picker while it has focus, not to paging and zoom
-		sel.addEventListener('keydown', (e) => e.stopPropagation());
-	}
+	dlg.addEventListener('close', () => { mode = VIEW_DEFAULT; paint(); });
+	// the Specimen button turns the marks on and off; the keyboard stays with the photo, so the arrow keys keep paging
+	btn?.addEventListener('click', () => { mode = mode === 'specimen' ? VIEW_DEFAULT : 'specimen'; paint(); sync(); btn.blur(); (pic as HTMLElement).focus({ preventScroll: true }); });
 	sync();
 }
 
@@ -96,7 +92,7 @@ export function attachTileFx(selector = 'button.tile .frame', pick?: (frame: HTM
 		const src = frame.querySelector('img')?.getAttribute('src');
 		if (!preset || !src) return null;
 		const cell = Math.max(2, (preset.cell ?? DEFAULT_LOOK.cell) * 0.75);
-		return { ...DEFAULT_LOOK, ...preset, source: 'photo', photo: src, motion: 'still', cell, fluted: preset.fluted ? 12 : 0, points: preset.specimen && !pick ? marksFor(src) : '', ...(tweak ? tweak(id, frame) : {}) };
+		return { ...DEFAULT_LOOK, ...preset, source: 'photo', photo: src, motion: 'still', cell, fluted: preset.fluted ? 12 : 0, points: preset.specimen && !pick ? marksFor(src) : '', ink: undefined, paper: undefined, ...(tweak ? tweak(id, frame) : {}) };
 	}
 	function drop(frame: HTMLElement) {
 		const it = live.get(frame);
