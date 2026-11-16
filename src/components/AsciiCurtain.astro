@@ -35,6 +35,8 @@ const dithers = [
 	/* the specimen marks ride above everything on the page; the header keeps a plain background so the curtain never shows through it */
 	.ascii-marks { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 40; pointer-events: none; }
 	body:has(.ascii-curtain) .site-header { background: var(--paper); }
+	/* the header's plain ground runs on under the page title and its line, then fades out into the curtain */
+	body:has(.ascii-curtain) main::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 380px; z-index: -1; pointer-events: none; background: linear-gradient(to bottom, var(--paper) 0, var(--paper) 130px, transparent 100%); }
 	.ac-bar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 50; display: flex; align-items: center; gap: 8px; padding: 7px 10px; background: var(--paper); border: 1px solid var(--ink); border-radius: 3px; font: 400 11px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; flex-wrap: wrap; justify-content: center; width: max-content; max-width: calc(100vw - 24px); }
 	.ac-bar .k { color: var(--mute); }
 	.ac-bar .t { font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; color: var(--ink); border: 1px solid var(--ink); border-radius: 3px; padding: 5px 8px; cursor: pointer; }
