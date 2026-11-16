@@ -1,21 +1,7 @@
 ---
 // A pale matrix of words for the footer. Seeded, so the pattern is identical on every build.
-const words = [
-	// psychology
-	'compartmentalize', 'ruminate', 'projection', 'repression', 'sublimation', 'cognitive dissonance', 'attachment',
-	'catharsis', 'persona', 'shadow', 'archetype', 'introspection', 'displacement', 'transference', 'ambivalence',
-	'habituation', 'flow', 'apophenia', 'liminal', 'unconscious', 'empathy', 'dissociation', 'self-image',
-	// philosophy
-	'epistemology', 'phenomenology', 'ontology', 'dialectic', 'aporia', 'solipsism', 'ennui', 'the absurd',
-	'being', 'becoming', 'qualia', 'hermeneutics', 'teleology', 'existence', 'stoicism', 'nihilism',
-	'the sublime', 'praxis', 'dasein', 'epoché', 'eudaimonia', 'ataraxia', 'the other',
-	// literature (kept few)
-	'metaphor', 'epiphany', 'palimpsest', 'marginalia', 'subtext',
-	// art
-	'chiaroscuro', 'negative space', 'composition', 'patina', 'impasto', 'sfumato', 'contrapposto', 'vanitas',
-	'tenebrism', 'gesture', 'texture', 'pentimento', 'mise en abyme', 'trompe-l\'oeil', 'aura', 'plein air',
-	'grain', 'exposure', 'decisive moment', 'punctum', 'studium', 'perspective', 'tone',
-];
+// Click a word to read a short meaning (script below; meanings live in src/data/glossary.ts).
+import { terms as words } from '../data/glossary';
 function rng(seed: number) {
 	return () => {
 		seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
@@ -54,3 +40,159 @@ const lines = rows.map((r, i) => ({
 		<div class={r.reverse ? 'wf-row rev' : 'wf-row'} style={`padding-left:${r.indent}ch;--dur:${r.dur}s;--delay:${r.delay}s;--amp:${r.amp}px`} set:html={r.html} />
 	))}
 </div>
+
+<script>
+	// Click a word in the watermark to read what it means. The field itself takes no pointer events
+	// (it sits under everything), so clicks on empty page areas are matched to the word drawn there.
+	import { glossary } from '../data/glossary';
+
+	const field = document.querySelector<HTMLElement>('.wordfield');
+	if (field) {
+		const root = document.documentElement;
+		const uk = root.lang === 'uk';
+		const byTerm = new Map(glossary.map((g) => [g.term, g]));
+		const longestFirst = [...byTerm.keys()].sort((a, b) => b.length - a.length);
+		const rows = Array.from(field.querySelectorAll<HTMLElement>('.wf-row'));
+		// clicks on these belong to the page, never to the words behind them
+		const OWN = 'a, button, input, textarea, select, label, summary, form, dialog, img, picture, video, canvas, svg, iframe, p, h1, h2, h3, h4, li, dt, dd, figure, figcaption, blockquote, pre, table, .tile, .prose, .lightbox, .sl-bar, .gloss';
+
+		type Word = { term: string; range: Range };
+		type Hit = { row: HTMLElement; word: Word };
+		const cache = new WeakMap<HTMLElement, Word[]>();
+
+		// a row is one run of text with an occasional highlighted span: split it back into glossary terms
+		function wordsOf(row: HTMLElement): Word[] {
+			const known = cache.get(row);
+			if (known) return known;
+			const nodes: Text[] = [], starts: number[] = [];
+			let text = '';
+			const walk = document.createTreeWalker(row, NodeFilter.SHOW_TEXT);
+			for (let n = walk.nextNode(); n; n = walk.nextNode()) { nodes.push(n as Text); starts.push(text.length); text += n.nodeValue; }
+			const at = (pos: number, end: boolean): [Text, number] => {
+				let k = nodes.length - 1;
+				while (k > 0 && (end ? starts[k] >= pos : starts[k] > pos)) k--;
+				return [nodes[k], pos - starts[k]];
+			};
+			const list: Word[] = [];
+			let i = 0;
+			while (i < text.length) {
+				if (text[i] === ' ') { i++; continue; }
+				const term = longestFirst.find((w) => text.startsWith(w, i) && (i + w.length === text.length || text[i + w.length] === ' '));
+				if (!term) { const sp = text.indexOf(' ', i); i = sp < 0 ? text.length : sp; continue; }
+				const range = document.createRange();
+				range.setStart(...at(i, false));
+				range.setEnd(...at(i + term.length, true));
+				list.push({ term, range });
+				i += term.length;
+			}
+			cache.set(row, list);
+			return list;
+		}
+
+		function hit(x: number, y: number): Hit | null {
+			const f = field!.getBoundingClientRect();
+			// the top of the field fades out under its mask: only words you can actually see answer
+			if (y < f.top + f.height * 0.45 || y > f.bottom) return null;
+			let lo = 0, hi = rows.length - 1, row: HTMLElement | null = null;
+			while (lo <= hi) {
+				const m = (lo + hi) >> 1, r = rows[m].getBoundingClientRect();
+				if (y < r.top) hi = m - 1; else if (y >= r.bottom) lo = m + 1; else { row = rows[m]; break; }
+			}
+			if (!row) return null;
+			const list = wordsOf(row);
+			lo = 0; hi = list.length - 1;
+			while (lo <= hi) {
+				const m = (lo + hi) >> 1, r = list[m].range.getBoundingClientRect();
+				if (x < r.left - 2) hi = m - 1; else if (x > r.right + 2) lo = m + 1; else return { row, word: list[m] };
+			}
+			return null;
+		}
+
+		function covered(t: EventTarget | null): boolean {
+			if (!(t instanceof Element)) return true;
+			if (t.closest(OWN)) return true;
+			// anything painted with its own background hides the words behind it
+			for (let el: Element | null = t; el && el !== document.body; el = el.parentElement) {
+				const cs = getComputedStyle(el);
+				if (cs.backgroundImage !== 'none' || !/^(transparent|rgba\(.*,\s*0\))$/.test(cs.backgroundColor)) return true;
+			}
+			return false;
+		}
+
+		let open: (Hit & { card: HTMLElement; mark: HTMLElement }) | null = null;
+
+		function close() {
+			if (!open) return;
+			open.row.style.animationPlayState = '';
+			open.card.remove();
+			open.mark.remove();
+			open = null;
+		}
+
+		function show(h: Hit) {
+			close();
+			const g = byTerm.get(h.word.term)!;
+			h.row.style.animationPlayState = 'paused';
+			const r = h.word.range.getBoundingClientRect();
+			const sx = window.scrollX, sy = window.scrollY;
+
+			// the clicked word, lifted out of the faded field at full strength
+			const mark = document.createElement('span');
+			mark.className = 'gloss-word';
+			mark.textContent = g.term;
+			mark.style.cssText = `left:${r.left + sx}px;top:${r.top + sy}px;height:${r.height}px;line-height:${r.height}px`;
+
+			const card = document.createElement('div');
+			card.className = 'gloss';
+			card.setAttribute('role', 'status');
+			const head = document.createElement('div');
+			head.className = 'gl-head';
+			const name = document.createElement('b');
+			name.textContent = g.term;
+			head.append(name);
+			if (uk) { const t = document.createElement('span'); t.textContent = g.ukTerm; head.append(t); }
+			const x = document.createElement('button');
+			x.type = 'button';
+			x.setAttribute('aria-label', uk ? 'Закрити' : 'Close');
+			x.textContent = '×';
+			x.addEventListener('click', close);
+			head.append(x);
+			const p = document.createElement('p');
+			p.textContent = uk ? g.uk : g.en;
+			card.append(head, p);
+			document.body.append(mark, card);
+
+			// above the word, or below it when there is no room; never past the window edges
+			const vw = root.clientWidth, cw = card.offsetWidth, ch = card.offsetHeight;
+			const left = Math.max(12, Math.min(r.left + r.width / 2 - cw / 2, vw - cw - 12));
+			let top = r.top - ch - 12;
+			if (top < 12) top = r.bottom + 12;
+			card.style.left = `${left + sx}px`;
+			card.style.top = `${top + sy}px`;
+			open = { ...h, card, mark };
+		}
+
+		document.addEventListener('click', (e) => {
+			if (open && open.card.contains(e.target as Node)) return;
+			const sel = getSelection();
+			if (sel && !sel.isCollapsed) return;
+			const h = covered(e.target) ? null : hit(e.clientX, e.clientY);
+			if (h && !(open && open.word === h.word)) show(h); else close();
+		});
+		document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+		window.addEventListener('resize', close);
+
+		// a help cursor wherever a click would open a meaning
+		let px = 0, py = 0, pt: EventTarget | null = null, queued = false;
+		document.addEventListener('pointermove', (e) => {
+			if (e.pointerType !== 'mouse') return;
+			px = e.clientX; py = e.clientY; pt = e.target;
+			if (queued) return;
+			queued = true;
+			requestAnimationFrame(() => {
+				queued = false;
+				root.classList.toggle('wf-point', !covered(pt) && !!hit(px, py));
+			});
+		}, { passive: true });
+	}
+</script>

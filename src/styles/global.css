@@ -9,6 +9,7 @@
 	--body-ink: #1f1f1f;
 	--title-ink: #000000;
 	--rule: #cfcfcf;
+	--accent: #c6ff00;   /* electric lime: lines, fills and underlines only, never text (see /lab/brand/) */
 	--display: 'Inconsolata Variable', 'IBM Plex Mono', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
 	--head: 'Lekton', 'Inconsolata Variable', 'IBM Plex Mono', 'Inconsolata Fallback', monospace;
 	--ui: 'Inconsolata Variable', 'IBM Plex Mono', 'Inconsolata Fallback', ui-monospace, Menlo, monospace;
@@ -145,8 +146,18 @@ h1, h2, h3, h4, h5, h6, b, strong, th { font-weight: 400; }
 .lang a:hover { color: var(--ink); }
 .lang a[aria-current='true'] { background: var(--ink); color: var(--paper); }
 .mode button[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
+/* View picker beside Light / Dark: how the photo viewer draws photos (src/lib/view-fx.ts) */
+.view-pick { display: flex; align-items: center; gap: 6px; margin-right: 14px; font: 400 11px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--mute); }
+.view-pick select, .lightbox select {
+	appearance: none; -webkit-appearance: none; font: inherit; letter-spacing: inherit; text-transform: uppercase; color: var(--ink); cursor: pointer;
+	background-color: var(--paper); border: 1px solid var(--rule); border-radius: 3px; padding: 4px 22px 4px 7px;
+	background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+	background-position: right 11px center, right 7px center; background-size: 4px 4px; background-repeat: no-repeat;
+}
+.view-pick select:hover { border-color: var(--ink); }
+.view-pick select option, .lightbox select option { text-transform: none; }
 .site-header .nav { margin-left: auto; margin-right: 18px; }
-@media (max-width: 640px) { .site-header .nav { margin-left: 0; width: 100%; order: 3; } }
+@media (max-width: 640px) { .site-header .nav { margin-left: 0; width: 100%; order: 3; } .view-pick { order: 2; } }
 
 /* justified rows: every row fills the width and photos keep their proportions */
 .just { container-type: inline-size; border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); margin-top: 40px; }
@@ -172,6 +183,12 @@ button.tile .frame { width: 100%; flex: none; }
 
 .lightbox .tools { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .lightbox .tools button[hidden] { display: none; }
+.lightbox select { font: 400 12px/1 var(--ui); letter-spacing: 0.1em; border-color: var(--ink); padding: 9px 28px 9px 12px; background-position: right 15px center, right 11px center; }
+.tile .frame canvas.fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; background: none; }
+/* a tile with an effect fades straight from the effect to the original photo: the black-and-white halftone layer steps aside */
+.tile .frame:has(canvas.fx) > div.fx { display: none; }
+.lightbox .pic canvas.fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.lightbox .pic.fx-on img { opacity: 0; }
 
 
 /* viewer polish: no focus ring on the photo area, safe areas on notched phones */
@@ -221,6 +238,18 @@ main { position: relative; z-index: 2; }
 .wf-row.rev { animation-direction: alternate-reverse; }
 .wf-row .hi { opacity: 1.9; color: var(--ink); }
 @media print { .wordfield { display: none; } }
+/* watermark meanings: click a word to read what it means */
+html.wf-point body { cursor: help; }
+.gloss-word { position: absolute; z-index: 3; pointer-events: none; white-space: pre; font: 400 12px var(--ui); letter-spacing: 0.05em; color: var(--ink); background: var(--paper); box-shadow: 0 0 0 3px var(--paper); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.gloss { position: absolute; z-index: 60; width: max-content; max-width: min(320px, calc(100vw - 24px)); padding: 11px 14px 13px; background: var(--paper); color: var(--ink); border: 1px solid var(--ink); font: 400 13px/1.55 var(--ui); animation: gloss-in 0.14s ease-out; }
+.gloss .gl-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 6px; font: 400 11px/1.4 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--mute); }
+.gloss .gl-head b { font-weight: 400; color: var(--ink); }
+.gloss .gl-head button { margin-left: auto; padding: 0 0 0 10px; font: 400 15px/1 var(--ui); background: none; border: 0; color: var(--mute); cursor: pointer; }
+.gloss .gl-head button:hover { color: var(--ink); }
+.gloss p { margin: 0; }
+@keyframes gloss-in { from { opacity: 0; transform: translateY(3px); } }
+@media (prefers-reduced-motion: reduce) { .gloss { animation: none; } }
+@media print { .gloss, .gloss-word { display: none; } }
 
 /* keep the reading column and the cards clean so text stays easy to read */
 .prose { background: var(--paper); box-shadow: 0 0 28px 20px var(--paper); border-radius: 2px; }

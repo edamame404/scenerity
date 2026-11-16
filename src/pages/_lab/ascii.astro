@@ -1,0 +1,242 @@
+---
+// ASCII studio: try ASCII, braille, LED, stipple, neon-grid and dither looks for the curtain and other objects.
+// Hidden page (underscore folder). While `astro dev` runs it opens at /lab/ascii/.
+import Base from '../../layouts/Base.astro';
+import { LOOKS, PHOTOS } from '../../lib/ascii-studio';
+
+const groups: { n: string; k: string; title: string; opts: [string, string][] }[] = [
+	{ n: '01', k: 'source', title: 'Source', opts: [['curtain', 'Sheer curtain'], ['blinds', 'Blinds'], ['window', 'Window light'], ['photo', 'Photo']] },
+	{ n: '02', k: 'style', title: 'Marks', opts: [['chars', 'Characters'], ['braille', 'Braille'], ['led', 'LED matrix'], ['stipple', 'Stippling'], ['neon', 'Neon grid'], ['dots', 'Halftone dots'], ['lines', 'Lines'], ['pixels', 'Dither print'], ['words', 'Glossary letters']] },
+	{ n: '03', k: 'dither', title: 'Dither', opts: [['none', 'None'], ['bayer4', 'Bayer 4'], ['bayer8', 'Bayer 8'], ['noise', 'Noise'], ['atkinson', 'Atkinson']] },
+	{ n: '04', k: 'palette', title: 'Palette', opts: [['ink', 'Ink (site)'], ['linen', 'Linen'], ['cobalt', 'Cobalt'], ['neon', 'Neon'], ['amber', 'Amber'], ['spectral', 'Spectral'], ['photo', 'From the photo']] },
+	{ n: '05', k: 'motion', title: 'Motion', opts: [['still', 'Still'], ['shimmer', 'Shimmer'], ['rain', 'Rain'], ['ripple', 'Ripple'], ['wave', 'Palette wave'], ['scan', 'Scan']] },
+];
+const sliders: { k: string; label: string; min: number; max: number; step: number }[] = [
+	{ k: 'cell', label: 'Cell size', min: 2, max: 28, step: 1 },
+	{ k: 'contrast', label: 'Contrast', min: 0.5, max: 2.2, step: 0.05 },
+	{ k: 'wind', label: 'Wind', min: 0, max: 2, step: 0.05 },
+];
+---
+<Base title="ASCII studio">
+	<meta name="robots" content="noindex" />
+	<div class="as">
+		<section class="as-stage-col">
+			<div class="as-toolbar">
+				<label class="as-k" for="as-looks">Look</label>
+				<select id="as-looks">
+					{LOOKS.map(([name], i) => <option value={i}>{name}</option>)}
+					<option value="-1" hidden>Custom</option>
+				</select>
+				<button type="button" id="as-random" class="as-strong">Randomize all</button>
+				<button type="button" id="as-copy">Copy link</button>
+				<button type="button" id="as-hold" aria-pressed="false">Hold</button>
+			</div>
+			<div class="as-stage">
+				<canvas id="as-canvas" aria-label="ASCII rendering of the selected source"></canvas>
+				<span class="as-tag as-tl" id="as-code">A-01</span>
+				<span class="as-tag as-tr" id="as-dims"></span>
+				<i class="as-c as-c1"></i><i class="as-c as-c2"></i><i class="as-c as-c3"></i><i class="as-c as-c4"></i>
+				<span class="as-axis as-ax">X / cell index</span>
+				<span class="as-axis as-ay">Y / luminance</span>
+			</div>
+			<div class="as-status"><span id="as-status"></span><span id="as-frame"></span></div>
+			<p class="as-note">With Specimen marks on, a mark follows the pointer and reads the light under it. Copy link keeps the exact look, so you can send it back to me.</p>
+		</section>
+
+		<aside class="as-panel" aria-label="Studio controls">
+			{groups.map((g) => (
+				<div class="as-sec">
+					<div class="as-h"><span>{g.n} / {g.title}</span><span class="as-val" data-val={g.k}></span></div>
+					<div class="as-chips">
+						{g.opts.map(([v, l]) => <button type="button" data-k={g.k} data-v={v} aria-pressed="false">{l}</button>)}
+					</div>
+					{g.k === 'source' && (
+						<select id="as-photo" class="as-select" aria-label="Photo">
+							{PHOTOS.map(([v, l]) => <option value={v}>{l}</option>)}
+						</select>
+					)}
+				</div>
+			))}
+			<div class="as-sec">
+				<div class="as-h"><span>06 / Grid</span></div>
+				{sliders.map((s) => (
+					<label class="as-slider"><span>{s.label}</span><output data-out={s.k}></output>
+						<input type="range" data-k={s.k} min={s.min} max={s.max} step={s.step} /></label>
+				))}
+				<div class="as-chips"><button type="button" data-toggle="invert" aria-pressed="false">Invert</button></div>
+			</div>
+			<div class="as-sec">
+				<div class="as-h"><span>07 / Glass + finish</span></div>
+				<label class="as-slider"><span>Fluted glass, reed width</span><output data-out="fluted"></output>
+					<input type="range" data-k="fluted" min="0" max="44" step="1" /></label>
+				<div class="as-chips">
+					<button type="button" data-toggle="glow" aria-pressed="false">Glow</button>
+					<button type="button" data-toggle="specimen" aria-pressed="false">Specimen marks</button>
+				</div>
+			</div>
+			<div class="as-sec">
+				<div class="as-h"><span>08 / Seed</span></div>
+				<div class="as-seed"><input id="as-seed" type="number" min="0" max="99999" aria-label="Seed" /><button type="button" id="as-apply">Apply</button></div>
+			</div>
+		</aside>
+	</div>
+</Base>
+
+<style is:global>
+	.as { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) 312px; background: var(--paper); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font: 400 11px/1.4 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; }
+	.as button, .as select, .as input { font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--ink); }
+	.as button { background: none; border: 1px solid var(--rule); padding: 6px 8px; border-radius: 2px; cursor: pointer; }
+	.as button:hover { border-color: var(--ink); }
+	.as button[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+	.as button:disabled { opacity: 0.35; cursor: default; }
+	.as button.as-strong { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+	.as select, .as input[type='number'] { background: var(--paper); border: 1px solid var(--rule); padding: 6px 8px; border-radius: 2px; }
+	.as-k { color: var(--mute); }
+
+	.as-stage-col { position: relative; padding: 18px 28px 28px; min-width: 0; }
+	.as-stage-col::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0.45;
+		background-image: linear-gradient(var(--rule) 1px, transparent 1px), linear-gradient(90deg, var(--rule) 1px, transparent 1px); background-size: 48px 48px; }
+	.as-toolbar { position: relative; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 18px; }
+	.as-toolbar select { min-width: 240px; }
+	.as-stage { position: relative; width: 100%; aspect-ratio: 16 / 10; max-height: calc(100vh - 170px); margin: 0 auto; }
+	.as-stage canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: crosshair; outline: 1px solid var(--rule); }
+	.as-tag { position: absolute; top: 8px; padding: 3px 6px; font-size: 10px; background: rgba(0, 0, 0, 0.62); color: #fff; pointer-events: none; }
+	.as-tl { left: 8px; } .as-tr { right: 8px; }
+	.as-c { position: absolute; width: 12px; height: 12px; border: 0 solid var(--ink); pointer-events: none; }
+	.as-c1 { left: -7px; top: -7px; border-left-width: 1px; border-top-width: 1px; }
+	.as-c2 { right: -7px; top: -7px; border-right-width: 1px; border-top-width: 1px; }
+	.as-c3 { left: -7px; bottom: -7px; border-left-width: 1px; border-bottom-width: 1px; }
+	.as-c4 { right: -7px; bottom: -7px; border-right-width: 1px; border-bottom-width: 1px; }
+	.as-axis { position: absolute; font-size: 9.5px; color: var(--mute); pointer-events: none; white-space: nowrap; }
+	.as-ax { left: 50%; bottom: -20px; transform: translateX(-50%); }
+	.as-ay { left: -20px; top: 50%; transform: translate(-50%, -50%) rotate(-90deg); }
+	.as-status { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 18px; margin-top: 30px; padding-top: 10px; border-top: 1px solid var(--rule); color: var(--mute); }
+	.as-status span:first-child::before { content: '\25CF  '; color: var(--ink); }
+	.as-note { position: relative; margin: 14px 0 0; max-width: 72ch; text-transform: none; letter-spacing: 0.02em; font-size: 12px; color: var(--mute); }
+
+	.as-panel { border-left: 1px solid var(--rule); position: sticky; top: 0; align-self: start; max-height: 100vh; overflow: auto; background: var(--paper); }
+	.as-sec { padding: 13px 16px 15px; border-bottom: 1px solid var(--rule); }
+	.as-h { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 10px; font-weight: 700; }
+	.as-val { font-weight: 400; color: var(--mute); }
+	.as-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+	.as-select { display: block; width: 100%; margin-top: 8px; }
+	.as-select[hidden] { display: none; }
+	.as-slider { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; align-items: center; margin-bottom: 12px; }
+	.as-slider output { min-width: 44px; padding: 3px 6px; border: 1px solid var(--rule); text-align: right; }
+	.as-slider input { grid-column: 1 / -1; width: 100%; accent-color: var(--ink); }
+	.as-seed { display: flex; gap: 6px; }
+	.as-seed input { width: 110px; }
+
+	@media (max-width: 900px) {
+		.as { grid-template-columns: 1fr; }
+		.as-panel { position: static; max-height: none; border-left: 0; border-top: 1px solid var(--rule); }
+		.as-stage-col { padding: 14px 16px 22px; }
+		.as-ay { display: none; }
+		.as-toolbar select { min-width: 0; flex: 1 1 100%; }
+	}
+</style>
+
+<script>
+	import { mountStudio, DEFAULT_LOOK, LOOKS, type Look } from '../../lib/ascii-studio';
+
+	const $ = <T extends Element>(s: string) => document.querySelector(s) as T;
+	const canvas = $<HTMLCanvasElement>('#as-canvas');
+	const looksSel = $<HTMLSelectElement>('#as-looks');
+	const photoSel = $<HTMLSelectElement>('#as-photo');
+	const seedIn = $<HTMLInputElement>('#as-seed');
+	const code = $<HTMLElement>('#as-code'), dims = $<HTMLElement>('#as-dims');
+	const status = $<HTMLElement>('#as-status'), frameEl = $<HTMLElement>('#as-frame');
+
+	const keys = Object.keys(DEFAULT_LOOK) as (keyof Look)[];
+	function fromHash(): Partial<Look> {
+		const p = new URLSearchParams(location.hash.slice(1)), o: Record<string, unknown> = {};
+		for (const k of keys) {
+			const v = p.get(k);
+			if (v === null) continue;
+			const d = DEFAULT_LOOK[k];
+			o[k] = typeof d === 'number' ? Number(v) : typeof d === 'boolean' ? v === '1' : v;
+		}
+		return o as Partial<Look>;
+	}
+	const hashed = fromHash();
+	let look: Look = { ...DEFAULT_LOOK, ...LOOKS[0][1], ...hashed };
+	let lookIndex = Object.keys(hashed).length ? -1 : 0;
+
+	const studio = mountStudio(canvas, look, (f) => {
+		frameEl.textContent = `Frame ${String(f.frame % 10000).padStart(4, '0')} / ${Math.round(f.fps)} fps`;
+		dims.textContent = `${f.cols} × ${f.rows} cells`;
+	});
+
+	const label = (k: string, v: string) => (document.querySelector(`[data-k="${k}"][data-v="${v}"]`)?.textContent ?? v);
+	function paint() {
+		document.querySelectorAll<HTMLButtonElement>('[data-v]').forEach((b) => b.setAttribute('aria-pressed', String(look[b.dataset.k as keyof Look] === b.dataset.v)));
+		document.querySelectorAll<HTMLButtonElement>('[data-toggle]').forEach((b) => b.setAttribute('aria-pressed', String(!!look[b.dataset.toggle as keyof Look])));
+		document.querySelectorAll<HTMLElement>('[data-val]').forEach((e) => { e.textContent = label(e.dataset.val!, String(look[e.dataset.val as keyof Look])); });
+		document.querySelectorAll<HTMLInputElement>('input[type="range"]').forEach((i) => { i.value = String(look[i.dataset.k as keyof Look]); });
+		document.querySelectorAll<HTMLOutputElement>('[data-out]').forEach((o) => {
+			const v = look[o.dataset.out as keyof Look] as number;
+			o.textContent = o.dataset.out === 'fluted' ? (v ? `${v}px` : 'off') : o.dataset.out === 'cell' ? `${v}px` : v.toFixed(2);
+		});
+		const fromPhoto = document.querySelector<HTMLButtonElement>('[data-k="palette"][data-v="photo"]');
+		if (fromPhoto) fromPhoto.disabled = look.source !== 'photo';
+		photoSel.hidden = look.source !== 'photo';
+		photoSel.value = look.photo;
+		seedIn.value = String(look.seed);
+		looksSel.value = String(lookIndex);
+		code.textContent = lookIndex >= 0 ? LOOKS[lookIndex][0].slice(0, 4) : `S-${look.seed}`;
+		status.textContent = [`Source ${label('source', look.source)}`, `Marks ${label('style', look.style)}`, `Dither ${label('dither', look.dither)}`, `Palette ${label('palette', look.palette)}`, `Motion ${label('motion', look.motion)}`, look.fluted ? `Fluted ${look.fluted}px` : ''].filter(Boolean).join(' / ');
+		const q = new URLSearchParams();
+		for (const k of keys) { const v = look[k]; q.set(k, typeof v === 'boolean' ? (v ? '1' : '0') : String(v)); }
+		history.replaceState(null, '', '#' + q.toString());
+	}
+	function apply(next: Partial<Look>, fromLook = -1) {
+		if (next.source && next.source !== 'photo' && (next.palette ?? look.palette) === 'photo') next.palette = 'spectral';
+		look = { ...look, ...next };
+		lookIndex = fromLook;
+		studio.set(look);
+		paint();
+	}
+
+	document.querySelector('.as-panel')!.addEventListener('click', (e) => {
+		const b = (e.target as Element).closest('button');
+		if (!b) return;
+		if (b.dataset.v) apply({ [b.dataset.k!]: b.dataset.v } as Partial<Look>);
+		else if (b.dataset.toggle) apply({ [b.dataset.toggle]: !look[b.dataset.toggle as keyof Look] } as Partial<Look>);
+	});
+	document.querySelectorAll<HTMLInputElement>('input[type="range"]').forEach((i) => i.addEventListener('input', () => apply({ [i.dataset.k!]: Number(i.value) } as Partial<Look>)));
+	photoSel.addEventListener('change', () => apply({ photo: photoSel.value }));
+	looksSel.addEventListener('change', () => { const i = Number(looksSel.value); if (i >= 0) apply(LOOKS[i][1], i); });
+	$('#as-apply').addEventListener('click', () => apply({ seed: Math.max(0, Math.floor(Number(seedIn.value) || 0)) }));
+	seedIn.addEventListener('keydown', (e) => { if (e.key === 'Enter') apply({ seed: Math.max(0, Math.floor(Number(seedIn.value) || 0)) }); });
+
+	const hold = $<HTMLButtonElement>('#as-hold');
+	hold.addEventListener('click', () => { const on = hold.getAttribute('aria-pressed') !== 'true'; hold.setAttribute('aria-pressed', String(on)); studio.hold(on); });
+	const copy = $<HTMLButtonElement>('#as-copy');
+	copy.addEventListener('click', async () => {
+		try { await navigator.clipboard.writeText(location.href); copy.textContent = 'Copied'; } catch { copy.textContent = 'Copy failed'; }
+		setTimeout(() => { copy.textContent = 'Copy link'; }, 1600);
+	});
+
+	const pick = <T,>(a: readonly T[]) => a[Math.floor(Math.random() * a.length)];
+	const rnd = (a: number, b: number, step = 0.05) => Math.round((a + Math.random() * (b - a)) / step) * step;
+	const CELL: Record<Look['style'], [number, number]> = { chars: [8, 14], braille: [7, 12], led: [7, 12], stipple: [6, 10], neon: [10, 16], dots: [6, 12], lines: [6, 11], pixels: [2, 5], words: [11, 15] };
+	$('#as-random').addEventListener('click', () => {
+		const source = pick(['curtain', 'curtain', 'blinds', 'window', 'photo'] as const);
+		const style = pick(Object.keys(CELL) as Look['style'][]);
+		const palette = pick(source === 'photo' ? ['photo', 'photo', 'ink', 'linen', 'cobalt', 'neon', 'amber', 'spectral'] as const : ['ink', 'linen', 'cobalt', 'neon', 'amber', 'spectral'] as const);
+		const dark = ['neon', 'amber', 'spectral', 'photo'].includes(palette) || (palette === 'ink' && document.documentElement.dataset.theme === 'dark');
+		const [c0, c1] = CELL[style];
+		apply({
+			source, style, palette,
+			photo: pick(Array.from(photoSel.options).map((o) => o.value)),
+			dither: pick(['none', 'bayer4', 'bayer8', 'noise', 'atkinson'] as const),
+			motion: pick(['still', 'shimmer', 'rain', 'ripple', 'wave', 'scan'] as const),
+			cell: Math.round(rnd(c0, c1, 1)), contrast: rnd(1, 1.5), wind: rnd(0.4, 1.6),
+			fluted: Math.random() < 0.25 ? Math.round(rnd(10, 30, 1)) : 0,
+			glow: dark && Math.random() < 0.6, specimen: Math.random() < 0.18, invert: false,
+			seed: Math.floor(Math.random() * 99999),
+		});
+	});
+
+	paint();
+</script>

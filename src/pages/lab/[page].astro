@@ -1,0 +1,12 @@
+---
+// Dev-only door to the hidden lab pages in src/pages/_lab (open /lab/ascii/ while `astro dev` runs).
+// In a production build this route has no paths, so nothing from the lab reaches the live site.
+export function getStaticPaths() {
+	if (!import.meta.env.DEV) return [];
+	return Object.keys(import.meta.glob('../_lab/*.astro')).map((f) => ({ params: { page: f.split('/').pop()!.replace('.astro', '') } }));
+}
+const pages = import.meta.env.DEV ? import.meta.glob<{ default: any }>('../_lab/*.astro') : {};
+const load = (pages as Record<string, () => Promise<{ default: any }>>)[`../_lab/${Astro.params.page}.astro`];
+const Page = load ? (await load()).default : null;
+---
+{Page && <Page />}

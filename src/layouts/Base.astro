@@ -13,6 +13,7 @@ import lekUrl from '@fontsource/lekton/files/lekton-latin-400-normal.woff2?url';
 import social from '../data/social.json';
 import Dapple from '../components/Dapple.astro';
 import { langOf, href, swapPath, t } from '../i18n';
+import { VIEW_MODES, VIEW_DEFAULT } from '../data/view-modes';
 
 interface Props { title?: string; description?: string; shadows?: string[]; }
 const lang = langOf(Astro.url.pathname);
@@ -65,6 +66,12 @@ const altEn = swapPath(path, 'en'), altUk = swapPath(path, 'uk');
 						<a href={h} aria-current={path.startsWith(h) ? 'page' : undefined}>{name}</a>
 					))}
 				</nav>
+				<label class="view-pick" title={L.viewHint}>
+					<span>{L.view}</span>
+					<select id="view-pick" autocomplete="off">
+						{VIEW_MODES.map((m) => <option value={m.id} selected={m.id === VIEW_DEFAULT}>{lang === 'uk' ? m.uk : m.en}</option>)}
+					</select>
+				</label>
 				<div class="mode" role="group" aria-label={L.colorMode}>
 					<button type="button" data-mode="light" aria-pressed="false">{L.light}</button><span aria-hidden="true">/</span><button type="button" data-mode="dark" aria-pressed="false">{L.dark}</button>
 				</div>
@@ -95,6 +102,19 @@ const altEn = swapPath(path, 'en'), altUk = swapPath(path, 'uk');
 				paint();
 			}); });
 			paint();
+		})();
+		(function () {
+			// View mode for the photo viewer: remembered like the theme; src/lib/view-fx.ts draws it
+			var sel = document.getElementById('view-pick'), v = null;
+			if (!sel) return;
+			try { v = localStorage.getItem('view'); } catch (e) {}
+			sel.value = v || 'original';
+			if (sel.selectedIndex < 0) sel.value = 'original';
+			sel.addEventListener('change', function () {
+				try { localStorage.setItem('view', sel.value); } catch (e) {}
+				document.dispatchEvent(new CustomEvent('viewchange', { detail: sel.value }));
+			});
+			document.addEventListener('viewchange', function (e) { sel.value = e.detail; });
 		})();
 	</script>
 	<script is:inline>

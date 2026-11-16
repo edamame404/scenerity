@@ -4,9 +4,17 @@ import Base from '../layouts/Base.astro';
 import Tile from '../components/Tile.astro';
 import Curtain from '../components/Curtain.astro';
 import CurtainCloth from '../components/CurtainCloth.astro';
+import AsciiCurtain from '../components/AsciiCurtain.astro';
 import { fmt, fmtRange, pad } from '../lib';
 import { langOf, href, t } from '../i18n';
 
+// The curtains are switched off while the ASCII version is in the works (dev-only page /lab/ascii/).
+// Set to true to bring the cloth back.
+const SHOW_CURTAINS = false;
+// The home page wears the ASCII curtain in characters. The dev-only page /lab/home-chars/ passes `trial`,
+// which adds the colour bar and the per-tile effect menus for trying things out.
+interface Props { ascii?: 'braille' | 'chars'; trial?: boolean }
+const { ascii = 'chars', trial = false } = Astro.props;
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
 const series = await getCollection('series', (e) => !e.data.draft);
@@ -19,8 +27,9 @@ const all = [
 ].sort((a, b) => +b.date - +a.date);
 ---
 <Base title={L.homeTitle} description={L.homeDesc}>
-	<Curtain slot="backdrop" />
-	<CurtainCloth slot="backdrop" />
+	{ascii && <AsciiCurtain slot="backdrop" style={ascii} trial={trial} />}
+	{SHOW_CURTAINS && <Curtain slot="backdrop" />}
+	{SHOW_CURTAINS && <CurtainCloth slot="backdrop" />}
 	<div class="wrap">
 		<div class="lab-head">
 			<h1>{L.homeTitle}</h1>

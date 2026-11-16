@@ -1,0 +1,129 @@
+// Draws a View mode over the photo viewer (src/views/Album.astro). A canvas sits on top of the photo and follows the
+// viewer's zoom, pan, paging and fullscreen. The viewer always opens on "original" (the plain photo); its own menu
+// switches the effect while it is open. The header picker sets the effect for the album page's tiles.
+// The choice is kept in localStorage 'view'. The header picker (src/layouts/Base.astro) and the viewer's own
+// picker both announce a change with a 'viewchange' event on document.
+import { mountStudio, DEFAULT_LOOK, type Fit, type Look } from './ascii-studio';
+import { VIEW_MODES, VIEW_DEFAULT, type ViewId } from '../data/view-modes';
+
+const KEY = 'view';
+
+export function currentView(): ViewId {
+	let v: string | null = null;
+	try { v = localStorage.getItem(KEY); } catch {}
+	return VIEW_MODES.some((m) => m.id === v) ? (v as ViewId) : VIEW_DEFAULT;
+}
+
+export function setView(v: ViewId) {
+	try { localStorage.setItem(KEY, v); } catch {}
+	document.dispatchEvent(new CustomEvent('viewchange', { detail: v }));
+}
+
+export function attachViewFx() {
+	const dlg = document.getElementById('lb') as HTMLDialogElement | null;
+	const pic = document.getElementById('lb-pic');
+	const img = document.getElementById('lb-img') as HTMLImageElement | null;
+	const sel = document.getElementById('lb-view') as HTMLSelectElement | null;
+	if (!dlg || !pic || !img) return;
+
+	const canvas = document.createElement('canvas');
+	canvas.className = 'fx';
+	canvas.setAttribute('aria-hidden', 'true');
+	canvas.hidden = true;
+	pic.appendChild(canvas);
+
+	// the opened photo always starts as the original; the viewer's own menu changes it for as long as the viewer stays open
+	let mode: ViewId = VIEW_DEFAULT;
+	let studio: ReturnType<typeof mountStudio> | null = null;
+	if (sel) sel.value = mode;
+
+	// the viewer scales the photo to fit, then applies translate(tx, ty) scale(sc) around the middle of the screen
+	const fit: Fit = (nw, nh) => {
+		const pw = pic.clientWidth, ph = pic.clientHeight;
+		if (!pw || !ph || !nw || !nh) return null;
+		const m = /translate\(([-\d.e]+)px,\s*([-\d.e]+)px\)\s*scale\(([-\d.e]+)\)/.exec(img.style.transform);
+		const tx = m ? +m[1] : 0, ty = m ? +m[2] : 0, sc = m ? +m[3] : 1;
+		const k = Math.min(pw / nw, ph / nh) * sc, w = nw * k, h = nh * k;
+		return { x: pw / 2 + tx - w / 2, y: ph / 2 + ty - h / 2, w, h };
+	};
+	// the effect always reads the full-size photo, even while the viewer still shows the quick preview
+	const fullOf = (src: string) => src.replace(/-tile\.webp$/, '-full.webp');
+
+	function sync() {
+		const src = img!.getAttribute('src');
+		const preset = VIEW_MODES.find((m) => m.id === mode)?.look;
+		if (!dlg!.open || !preset || !src) {
+			studio?.destroy();
+			studio = null;
+			canvas.hidden = true;
+			pic!.classList.remove('fx-on');
+			return;
+		}
+		const look: Look = { ...DEFAULT_LOOK, ...preset, source: 'photo', photo: fullOf(src) };
+		canvas.hidden = false;
+		if (studio) studio.set(look);
+		else studio = mountStudio(canvas, look, (f) => pic!.classList.toggle('fx-on', f.ready), fit);
+	}
+
+	new MutationObserver(sync).observe(img, { attributes: true, attributeFilter: ['src'] });
+	new MutationObserver(sync).observe(dlg, { attributes: true, attributeFilter: ['open'] });
+	dlg.addEventListener('close', () => { mode = VIEW_DEFAULT; if (sel) sel.value = mode; });
+	if (sel) {
+		sel.addEventListener('change', () => { mode = sel.value as ViewId; sync(); });
+		// arrows and +/- belong to the picker while it has focus, not to paging and zoom
+		sel.addEventListener('keydown', (e) => e.stopPropagation());
+	}
+	sync();
+}
+
+// The same View mode on the album page's photo tiles. A tile gets its canvas only while it is on screen,
+// and tiles are drawn still (no flicker), so a long album costs little.
+// With `pick`, every tile gets the effect that function names and the View picker is ignored (the home page trial);
+// call the returned refresh() after the choices change.
+export function attachTileFx(selector = 'button.tile .frame', pick?: (frame: HTMLElement) => ViewId, tweak?: (id: ViewId, frame: HTMLElement) => Partial<Look>) {
+	const frames = [...document.querySelectorAll<HTMLElement>(selector)];
+	if (!frames.length) return { refresh() {} };
+	let mode = currentView();
+	const live = new Map<HTMLElement, { canvas: HTMLCanvasElement; studio: ReturnType<typeof mountStudio> }>();
+	const seen = new Set<HTMLElement>();
+
+	function lookFor(frame: HTMLElement): Look | null {
+		const id = pick ? pick(frame) : mode;
+		const preset = VIEW_MODES.find((m) => m.id === id)?.look;
+		const src = frame.querySelector('img')?.getAttribute('src');
+		if (!preset || !src) return null;
+		const cell = Math.max(2, (preset.cell ?? DEFAULT_LOOK.cell) * 0.75);
+		return { ...DEFAULT_LOOK, ...preset, source: 'photo', photo: src, motion: 'still', cell, fluted: preset.fluted ? 12 : 0, ...(tweak ? tweak(id, frame) : {}) };
+	}
+	function drop(frame: HTMLElement) {
+		const it = live.get(frame);
+		if (!it) return;
+		it.studio.destroy();
+		it.canvas.remove();
+		live.delete(frame);
+	}
+	function update(frame: HTMLElement) {
+		const look = seen.has(frame) ? lookFor(frame) : null;
+		if (!look) { drop(frame); return; }
+		const it = live.get(frame);
+		if (it) { it.studio.set(look); return; }
+		const canvas = document.createElement('canvas');
+		canvas.className = 'fx';
+		canvas.setAttribute('aria-hidden', 'true');
+		frame.appendChild(canvas);
+		live.set(frame, { canvas, studio: mountStudio(canvas, look) });
+	}
+	const io = new IntersectionObserver((entries) => {
+		for (const e of entries) {
+			const f = e.target as HTMLElement;
+			if (e.isIntersecting) seen.add(f); else seen.delete(f);
+			update(f);
+		}
+	}, { rootMargin: '200px' });
+	frames.forEach((f) => io.observe(f));
+	if (!pick) document.addEventListener('viewchange', (e) => {
+		mode = (e as CustomEvent<ViewId>).detail;
+		frames.forEach(update);
+	});
+	return { refresh: () => frames.forEach(update) };
+}

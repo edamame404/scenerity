@@ -5,6 +5,7 @@ import Tile from '../components/Tile.astro';
 import { fmtRange, orderPhotos, albumMeta, photoMeta, ratioOf, pad } from '../lib';
 import sizes from '../data/photo-sizes.json';
 import { langOf, href, t, tr } from '../i18n';
+import { VIEW_MODES, VIEW_DEFAULT } from '../data/view-modes';
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
 const uk = lang === 'uk';
@@ -90,6 +91,9 @@ const items = photos.map((p) => ({
 			<div class="bar">
 				<span class="label" id="lb-count"></span>
 				<div class="tools">
+					<select id="lb-view" aria-label={L.view} title={L.viewHint} autocomplete="off">
+						{VIEW_MODES.map((m) => <option value={m.id} selected={m.id === VIEW_DEFAULT}>{uk ? m.uk : m.en}</option>)}
+					</select>
 					<button type="button" id="lb-out" aria-label={L.zoomOut}>-</button>
 					<button type="button" id="lb-in" aria-label={L.zoomIn}>+</button>
 					<button type="button" id="lb-full">{L.fullscreen}</button>
@@ -285,5 +289,10 @@ const items = photos.map((p) => ({
 			else if (e.key === '-') zoomTo(sc / 1.4, 0, 0);
 			else if (e.key === 'f' || e.key === 'F') fullBtn.click();
 		});
+	</script>
+	<script>
+		import { attachViewFx, attachTileFx } from '../lib/view-fx';
+		attachViewFx();
+		attachTileFx();
 	</script>
 </Base>

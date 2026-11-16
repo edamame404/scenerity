@@ -1,0 +1,149 @@
+---
+// Scenerity brand book (dev-only: open /lab/brand/ while astro dev runs). Colours come from src/data/brand.ts.
+import Base from '../../layouts/Base.astro';
+import { light, dark, accent, limeRamp, team, shades, printColours, ditherPairs, tileEffects } from '../../data/brand';
+const lum = (h: string) => { const n = parseInt(h.slice(1), 16); return (0.2126 * (n >> 16) + 0.7152 * ((n >> 8) & 255) + 0.0722 * (n & 255)) / 255; };
+// perceived lightness, 0 black to 100 white (CIE L*): the scale used to compare how bright two colours look
+const lstar = (h: string) => { const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)); const y = 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; return Math.round(116 * Math.cbrt(y) - 16); };
+const on = (h: string) => (lum(h) > 0.5 ? '#000000' : '#ffffff');
+---
+<Base title="Brand book" description="Scenerity brand palette and brand book.">
+	<meta slot="head" name="robots" content="noindex" />
+	<div class="wrap bb">
+		<div class="lab-head">
+			<h1>Brand book</h1>
+			<p>How Scenerity looks, and the few rules that keep it that way. Version 0.1, 16 November 2026.</p>
+		</div>
+
+		<section>
+			<h2><span>01</span> The idea</h2>
+			<div class="bb-cols">
+				<p>Scenerity is a photo notebook kept at a terminal. The page is paper and ink, set in typewriter faces, with hairline rules like a contact sheet.</p>
+				<p>Photos carry the colour. The interface stays black and white, and one electric lime marks whatever is alive on the page: the cursor, a selection, a line of light.</p>
+			</div>
+		</section>
+
+		<section>
+			<h2><span>02</span> Core palette</h2>
+			<h3>Light theme</h3>
+			<div class="bb-sw">{light.map((s) => <div class="sw"><i style={`background:${s.hex};color:${on(s.hex)}`}>{s.hex}</i><b>{s.name}</b><code>{s.token}</code><p>{s.use}</p></div>)}</div>
+			<h3>Dark theme</h3>
+			<div class="bb-sw">{dark.map((s) => <div class="sw"><i style={`background:${s.hex};color:${on(s.hex)}`}>{s.hex}</i><b>{s.name}</b><code>{s.token}</code><p>{s.use}</p></div>)}</div>
+		</section>
+
+		<section>
+			<h2><span>03</span> Accent: electric lime</h2>
+			<div class="bb-accent">
+				<div class="big" style={`background:${accent.hex}`}><b>{accent.name}</b><span>{accent.hex}</span><span>{accent.token}</span></div>
+				<div class="bb-sw ramp">{limeRamp.map((s) => <div class="sw"><i style={`background:${s.hex};color:${on(s.hex)}`}>{s.hex}</i><b>{s.name}</b><p>{s.use}</p></div>)}</div>
+			</div>
+			<div class="bb-rules">
+				<div class="ok"><b>Do</b>
+					<p><span class="demo-fill">Selected</span> Fill behind black text.</p>
+					<p><span class="demo-line">Underline</span> Underlines and thin lines.</p>
+					<p><span class="demo-box"></span> The cursor mark and the neon grid.</p>
+				</div>
+				<div class="no"><b>Don't</b>
+					<p><span class="demo-text">Lime text</span> Text is never set in lime, in either theme.</p>
+					<p><span class="demo-two"><i></i><i></i></span> No second bright colour in the interface. Orange and pink belong to the photo prints.</p>
+					<p><span class="demo-big"></span> No large lime areas. It is a mark, the page stays paper or black.</p>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<h2><span>04</span> Print colours</h2>
+			<h3>The team</h3>
+			<p class="bb-note">Four colours tuned to sit together: each is fully saturated and bright, with no grey or dark shade in any of them, and the hues are spread evenly around the wheel. Lime leads. The other three are print inks.</p>
+			<div class="bb-team">{['#000000', '#fdfaf4'].map((bg) => <div style={`background:${bg}`}>{team.map((s, k) => <i data-slot={k} style={`background:${s.hex}`} title={`${s.name} ${s.hex}`}></i>)}</div>)}</div>
+			<h3>Orange and pink in three steps</h3>
+			<p class="bb-note">Each has a deep step (the main ink), a middle, and a light one that comes closest to the lime's brightness of 93. Lime and violet stay single.</p>
+			<div class="bb-shades">{shades.map((c) => <div><span class="label">{c.name}</span>{c.steps.map(([name, hex, step]) => <i style={`background:${hex}`}><span>{step}<br />{name}<br />{hex}<br />Brightness {lstar(hex)}</span></i>)}</div>)}</div>
+			<div class="bb-sw" style="margin:14px 0 26px">{team.map((s) => <div class="sw"><i style={`background:${s.hex};color:#000`}>{s.hex}</i><b>{s.name}</b><p>{s.use}</p></div>)}</div>
+			<h3>Dither pairs</h3>
+			<p class="bb-note">The cream is always the site paper, #fdfaf4. The dither print uses Electric violet on cream.</p>
+
+			<div class="bb-pairs">{ditherPairs.map((d) => <div class="pair"><i style={`background:linear-gradient(90deg, ${d.paper} 50%, ${d.ink} 50%)`}></i><b>{d.name}{d.current ? ' *' : ''}</b><code>{d.paper} / {d.ink}</code><p>{d.note}</p></div>)}</div>
+		</section>
+
+		<section>
+			<h2><span>05</span> Type</h2>
+			<div class="bb-type">
+				<div><span class="label">Interface and titles</span><p class="t-ui">Inconsolata</p><p class="spec">400. Labels are 11 to 12 px, uppercase, 0.1em tracking. Body 14 px / 1.6.</p></div>
+				<div><span class="label">Reading text</span><p class="t-prose">Lekton</p><p class="spec">400. Essays and long captions.</p></div>
+				<div><span class="label">Ukrainian pages</span><p class="t-uk">IBM Plex Mono Абвгґ</p><p class="spec">One face for Cyrillic and Latin, so mixed text matches.</p></div>
+			</div>
+		</section>
+
+		<section>
+			<h2><span>06</span> Signature elements</h2>
+			<div class="bb-els">
+				<div><span class="label">Wordmark</span><p><a class="wordmark" href="/">Scenerity</a></p><p class="spec">Lowercase, in square brackets. The brackets are mute grey.</p></div>
+				<div><span class="label">Headline</span><div class="lab-head"><h1>Photo essays</h1></div><p class="spec">A prompt on an ink block with a blinking cursor.</p></div>
+				<div><span class="label">Label</span><p class="label">#01 Photos / 2026.08</p><p class="spec">Numbered like frames on a roll. Dates as year.month.</p></div>
+				<div><span class="label">Frame</span><p><span class="demo-frame"></span></p><p class="spec">1 px rules, 3 px corners, no shadows.</p></div>
+			</div>
+		</section>
+
+		<section>
+			<h2><span>07</span> Photo effects</h2>
+			<p class="bb-note">On the home page every album tile wears one effect. In the viewer the visitor picks one from the View menu; Original is the default.</p>
+			<div class="bb-fx">{tileEffects.map(([a, e], i) => <div><span class="label">#{String(i + 1).padStart(2, '0')}</span><b>{a}</b><span>{e}</span></div>)}</div>
+		</section>
+
+		<section>
+			<h2><span>08</span> Motion</h2>
+			<div class="bb-cols">
+				<p><b>The curtain.</b> Two sheers drawn in characters behind the home page. Cell 7 px, contrast 0.8, wind 1.05, opening 40% of the width, about 24 frames a second. The header stays plain.</p>
+				<p><b>The cursor mark.</b> A lime box with a cross that sits exactly on the cursor, above everything, with its position and the light under it in ink. Motion stops for visitors who ask for reduced motion.</p>
+			</div>
+		</section>
+	</div>
+</Base>
+
+<style is:global>
+	.bb section { border-top: 1px solid var(--rule); padding: 28px 0 34px; }
+	.bb h2 { font: 400 13px/1.3 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; margin: 0 0 18px; }
+	.bb h2 span { color: var(--mute); margin-right: 10px; }
+	.bb h3 { font: 400 11px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--mute); margin: 18px 0 10px; }
+	.bb p { margin: 0 0 8px; max-width: 62ch; }
+	.bb code { font: 400 11px/1.4 var(--ui); color: var(--mute); }
+	.bb .spec, .bb .bb-note { color: var(--mute); font-size: 13px; }
+	.bb-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px 40px; }
+	.bb-sw { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 16px; }
+	.bb .sw i, .bb .pair i { display: flex; align-items: flex-end; height: 84px; padding: 8px; border: 1px solid var(--rule); border-radius: 3px; font: 400 11px/1 var(--ui); font-style: normal; letter-spacing: 0.08em; }
+	.bb .sw b, .bb .pair b { display: block; font-weight: 400; margin-top: 8px; }
+	.bb .sw p, .bb .pair p { font-size: 12px; color: var(--mute); margin-top: 4px; }
+	.bb-accent { display: grid; grid-template-columns: minmax(200px, 1fr) 2.4fr; gap: 16px; }
+	.bb-accent .big { min-height: 190px; border-radius: 3px; padding: 14px; color: #000; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; font: 400 12px/1.2 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; }
+	.bb-accent .big b { font-weight: 400; font-size: 18px; text-transform: none; letter-spacing: 0.01em; }
+	.bb-sw.ramp { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+	.bb-rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 22px; }
+	.bb-rules > div { border: 1px solid var(--rule); border-radius: 3px; padding: 14px 16px; }
+	.bb-rules b { display: block; font: 400 11px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 12px; }
+	.bb-rules .no b::after { content: ' ✕'; } .bb-rules .ok b::after { content: ' ✓'; }
+	.bb-rules p { display: flex; align-items: center; gap: 12px; font-size: 13px; }
+	.bb-rules p > span { flex: none; width: 96px; text-align: center; font: 400 11px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; }
+	.demo-fill { background: var(--accent); color: #000; padding: 6px 0; }
+	.demo-line { border-bottom: 2px solid var(--accent); padding-bottom: 4px; }
+	.demo-box { height: 26px; border: 1px solid var(--accent); width: 26px !important; margin: 0 35px; }
+	.demo-text { color: var(--accent); text-decoration: line-through; text-decoration-color: var(--ink); }
+	.demo-two { display: flex !important; gap: 4px; justify-content: center; } .demo-two i { width: 22px; height: 22px; background: var(--accent); } .demo-two i + i { background: #ff3d9a; }
+	.demo-big { height: 26px; background: var(--accent); }
+	.bb-team { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--rule); border-radius: 3px; overflow: hidden; margin: 12px 0; }
+	.bb-team > div { display: flex; gap: 0; padding: 22px; }
+	.bb-team i { flex: 1; height: 90px; }
+	.bb-shades > div { display: grid; grid-template-columns: 70px repeat(3, 1fr); gap: 8px; align-items: center; margin-bottom: 8px; }
+	.bb-shades i { height: 96px; border: 1px solid var(--rule); border-radius: 3px; padding: 8px; display: flex; align-items: flex-end; color: #000; font: 400 10px/1.35 var(--ui); font-style: normal; letter-spacing: 0.06em; text-transform: uppercase; }
+	@media (max-width: 640px) { .bb-shades > div { grid-template-columns: repeat(3, 1fr); } .bb-shades .label { grid-column: 1 / -1; } }
+	.bb-pairs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; margin-top: 14px; }
+	.bb-type, .bb-els { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px 40px; }
+	.bb-type p:not(.spec) { font-size: 34px; line-height: 1.2; margin: 8px 0; }
+	.t-ui { font-family: 'Inconsolata Variable', monospace; } .t-prose { font-family: 'Lekton', monospace; } .t-uk { font-family: 'IBM Plex Mono', monospace; font-size: 26px !important; }
+	.bb-els .lab-head { padding: 0; margin: 8px 0; } .bb-els .label { display: block; margin-bottom: 8px; }
+	.demo-frame { display: block; width: 120px; height: 80px; border: 1px solid var(--rule); border-radius: 3px; background: repeating-linear-gradient(90deg, var(--rule) 0 1px, transparent 1px 8px); }
+	.bb-fx { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); margin-top: 14px; }
+	.bb-fx > div { border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 12px 14px; display: grid; gap: 4px; }
+	.bb-fx b { font-weight: 400; } .bb-fx span:last-child { color: var(--mute); font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; }
+	@media (max-width: 640px) { .bb-accent { grid-template-columns: 1fr; } }
+</style>
