@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { getEntry } from 'astro:content';
 import { langOf, t } from '../i18n';
+import { HIGHLIGHTS, HIGHLIGHT_SHADES } from '../data/highlights';
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
 const albums = { lviv: (await getEntry('series', 'lviv'))!.data, vienna: (await getEntry('series', 'vienna'))!.data };
@@ -11,10 +12,15 @@ const altOf = (album: keyof typeof albums, file: string) => {
 };
 // beside the paragraph, each level with its mention: Canon Prima Mini II (left), Olympus OM-1n (right), Olympus O-Product (left, below the first)
 const pair = [['lviv', '01-mirror-selfie', 'left', 'prima'], ['lviv', '15-mirror-selfie-red', 'right', 'om1'], ['vienna', '35-o-product-book', 'left', 'oprod']] as const;
-const mark = (t: string) => t
-	.replace('Canon Prima Mini II', '<span data-anchor="prima">Canon Prima Mini II</span>')
-	.replace('Olympus OM-1n', '<span data-anchor="om1">Olympus OM-1n</span>')
-	.replace('Olympus O-Product', '<span data-anchor="oprod">Olympus O-Product</span>');
+// highlighted words (data/highlights.ts); the three film cameras also anchor the photos beside the paragraph
+const anchors = ['prima', 'om1', 'oprod'];
+const ink = (hex: string) => { const n = parseInt(hex.slice(1), 16); return 0.2126 * (n >> 16) + 0.7152 * ((n >> 8) & 255) + 0.0722 * (n & 255) > 110 ? '#000' : '#fff'; };
+const mark = (t: string) => HIGHLIGHTS.reduce((out, h) => {
+	const word = lang === 'uk' ? h.uk : h.en;
+	const v = (hex: string, m: string) => `--hl-${m}:${hex || 'transparent'};--hi-${m}:${hex ? ink(hex) : 'inherit'};`;
+	const style = ` style="${v(h.light, 'l')}${v(h.dark, 'd')}"`;
+	return out.replace(word, `<mark class="hl" data-hl="${h.key}"${anchors.includes(h.key) ? ` data-anchor="${h.key}"` : ''}${style}>${word}</mark>`);
+}, t);
 ---
 <Base title={L.about} shadows={['bl', 'cl']}>
 	<article class="prose">
@@ -31,10 +37,61 @@ const mark = (t: string) => t
 						))}
 					</div>
 				</div>
-			) : <p>{para}</p>)}
+			) : <p set:html={mark(para)} />)}
 		</div>
 	</article>
+	{import.meta.env.DEV && (
+		<div class="hl-bar">
+			<span class="k">Highlights for the <b id="hl-theme"></b> theme</span>
+			{HIGHLIGHTS.map((h) => <label>{h.en}<select data-key={h.key} data-light={h.light} data-dark={h.dark}><option value="">None</option>{HIGHLIGHT_SHADES.flatMap((g) => g.shades).map(([hex, name]) => <option value={hex}>{name}</option>)}</select></label>)}
+			<button type="button" id="hl-copy">Copy highlight colours</button>
+		</div>
+	)}
 </Base>
+{import.meta.env.DEV && (
+	<script is:inline>
+		(function () {
+			// local preview only: pick a colour per highlighted word, separately for the light and the dark theme.
+			// The menus always show the theme on screen; switch Light / Dark in the header to set the other one.
+			// Choices stay in this browser under 'hl-colours'.
+			var bar = document.querySelector('.hl-bar'), root = document.documentElement;
+			if (!bar) return;
+			var saved = { light: {}, dark: {} };
+			try { var j = JSON.parse(localStorage.getItem('hl-colours') || '{}'); if (j.light && j.dark) saved = j; } catch (e) {}
+			function ink(hex) { var n = parseInt(hex.slice(1), 16); return 0.2126 * (n >> 16) + 0.7152 * ((n >> 8) & 255) + 0.0722 * (n & 255) > 110 ? '#000' : '#fff'; }
+			var sels = bar.querySelectorAll('select');
+			function valueOf(s, theme) { var v = saved[theme][s.dataset.key]; return v !== undefined && (v === '' || s.querySelector('option[value="' + v + '"]')) ? v : s.dataset[theme]; }   // a saved colour no longer on offer falls back to the default
+			function paint() {
+				var theme = root.dataset.theme === 'dark' ? 'dark' : 'light';
+				document.getElementById('hl-theme').textContent = theme;
+				sels.forEach(function (s) {
+					s.value = valueOf(s, theme);
+					document.querySelectorAll('mark.hl[data-hl="' + s.dataset.key + '"]').forEach(function (m) {
+						[['light', 'l'], ['dark', 'd']].forEach(function (t) {
+							var hex = valueOf(s, t[0]);
+							m.style.setProperty('--hl-' + t[1], hex || 'transparent');
+							m.style.setProperty('--hi-' + t[1], hex ? ink(hex) : 'inherit');
+						});
+					});
+				});
+			}
+			sels.forEach(function (s) {
+				s.addEventListener('change', function () {
+					saved[root.dataset.theme === 'dark' ? 'dark' : 'light'][s.dataset.key] = s.value;
+					try { localStorage.setItem('hl-colours', JSON.stringify(saved)); } catch (e) {}
+					paint();
+				});
+			});
+			new MutationObserver(paint).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+			paint();
+			document.getElementById('hl-copy').addEventListener('click', function (e) {
+				var name = function (s, hex) { var o = s.querySelector('option[value="' + hex + '"]'); return hex ? o.text + ' ' + hex : 'none'; };
+				var text = Array.prototype.map.call(sels, function (s) { return s.dataset.key + ': light ' + name(s, valueOf(s, 'light')) + ', dark ' + name(s, valueOf(s, 'dark')); }).join('\n');
+				if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { e.target.textContent = 'Copied'; });
+			});
+		})();
+	</script>
+)}
 <script is:inline>
 	(function () {
 		var wrap = document.querySelector('.note-wrap');

@@ -1,8 +1,6 @@
 // Draws a View mode over the photo viewer (src/views/Album.astro). A canvas sits on top of the photo and follows the
 // viewer's zoom, pan, paging and fullscreen. The viewer always opens on "original" (the plain photo); its own menu
 // switches the effect while it is open. The header picker sets the effect for the album page's tiles.
-// The choice is kept in localStorage 'view'. The header picker (src/layouts/Base.astro) and the viewer's own
-// picker both announce a change with a 'viewchange' event on document.
 import { mountStudio, DEFAULT_LOOK, type Fit, type Look } from './ascii-studio';
 import { VIEW_MODES, VIEW_DEFAULT, type ViewId } from '../data/view-modes';
 import { SPECIMEN_MARKS } from '../data/specimen-marks';
@@ -20,17 +18,6 @@ function saveMarks(src: string, v: string) {
 }
 
 const KEY = 'view';
-
-export function currentView(): ViewId {
-	let v: string | null = null;
-	try { v = localStorage.getItem(KEY); } catch {}
-	return VIEW_MODES.some((m) => m.id === v) ? (v as ViewId) : VIEW_DEFAULT;
-}
-
-export function setView(v: ViewId) {
-	try { localStorage.setItem(KEY, v); } catch {}
-	document.dispatchEvent(new CustomEvent('viewchange', { detail: v }));
-}
 
 export function attachViewFx() {
 	const dlg = document.getElementById('lb') as HTMLDialogElement | null;
@@ -82,7 +69,8 @@ export function attachViewFx() {
 	new MutationObserver(sync).observe(dlg, { attributes: true, attributeFilter: ['open'] });
 	dlg.addEventListener('close', () => { mode = VIEW_DEFAULT; if (sel) sel.value = mode; });
 	if (sel) {
-		sel.addEventListener('change', () => { mode = sel.value as ViewId; sync(); });
+		// after a pick the keyboard goes back to the photo, so the arrow keys page again straight away
+		sel.addEventListener('change', () => { mode = sel.value as ViewId; sync(); (pic as HTMLElement).focus({ preventScroll: true }); });
 		// arrows and +/- belong to the picker while it has focus, not to paging and zoom
 		sel.addEventListener('keydown', (e) => e.stopPropagation());
 	}
@@ -96,7 +84,9 @@ export function attachViewFx() {
 export function attachTileFx(selector = 'button.tile .frame', pick?: (frame: HTMLElement) => ViewId, tweak?: (id: ViewId, frame: HTMLElement) => Partial<Look>) {
 	const frames = [...document.querySelectorAll<HTMLElement>(selector)];
 	if (!frames.length) return { refresh() {} };
-	let mode = currentView();
+	// Album tiles are plain. The View menu lives only in the opened viewer; here the mode changes solely through the
+	// local preview's "Place specimen marks" switch below, which shows the marks on the tiles so they can be set by hand.
+	let mode: ViewId = VIEW_DEFAULT;
 	const live = new Map<HTMLElement, { canvas: HTMLCanvasElement; studio: ReturnType<typeof mountStudio> }>();
 	const seen = new Set<HTMLElement>();
 
@@ -134,17 +124,14 @@ export function attachTileFx(selector = 'button.tile .frame', pick?: (frame: HTM
 		}
 	}, { rootMargin: '200px' });
 	frames.forEach((f) => io.observe(f));
-	if (!pick) document.addEventListener('viewchange', (e) => {
-		mode = (e as CustomEvent<ViewId>).detail;
-		frames.forEach(update);
-	});
-	if (import.meta.env.DEV && !pick) placingTools(frames, () => mode, () => frames.forEach(update));
+	if (import.meta.env.DEV && !pick) placingTools(frames, () => mode, (m) => { mode = m; frames.forEach(update); }, () => frames.forEach(update));
 	return { refresh: () => frames.forEach(update) };
 }
 
-// Local preview only: with View set to Specimen marks, every album photo gets "Place marks" and "Clear",
+// Local preview only: a "Place specimen marks" switch at the bottom of an album page shows the marks on every photo
+// and gives each one "Place marks" and "Clear",
 // and a "Copy specimen marks" button gathers everything placed so far for src/data/specimen-marks.ts.
-function placingTools(frames: HTMLElement[], mode: () => ViewId, refresh: () => void) {
+function placingTools(frames: HTMLElement[], mode: () => ViewId, setMode: (m: ViewId) => void, refresh: () => void) {
 	const shows: (() => void)[] = [];
 	const mk = (text: string, top: number) => {
 		const b = document.createElement('span');
@@ -186,8 +173,10 @@ function placingTools(frames: HTMLElement[], mode: () => ViewId, refresh: () => 
 		const n = Object.keys(localMarks).length;
 		navigator.clipboard?.writeText(JSON.stringify(localMarks, null, '\t')).then(() => { copy.textContent = `Copied ${n} photo${n === 1 ? '' : 's'}`; });
 	});
-	document.body.appendChild(copy);
-	const all = () => { shows.forEach((f) => f()); copy.hidden = mode() !== 'specimen'; };
-	document.addEventListener('viewchange', () => setTimeout(all));
+	const toggle = document.createElement('button');
+	toggle.type = 'button'; toggle.className = 'fx-copy fx-toggle';
+	const all = () => { const on = mode() === 'specimen'; shows.forEach((f) => f()); copy.hidden = !on; toggle.textContent = on ? 'Done placing marks' : 'Place specimen marks'; };
+	toggle.addEventListener('click', () => { setMode(mode() === 'specimen' ? VIEW_DEFAULT : 'specimen'); all(); });
+	document.body.append(toggle, copy);
 	all();
 }

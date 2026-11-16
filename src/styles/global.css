@@ -146,18 +146,16 @@ h1, h2, h3, h4, h5, h6, b, strong, th { font-weight: 400; }
 .lang a:hover { color: var(--ink); }
 .lang a[aria-current='true'] { background: var(--ink); color: var(--paper); }
 .mode button[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
-/* View picker beside Light / Dark: how the photo viewer draws photos (src/lib/view-fx.ts) */
-.view-pick { display: flex; align-items: center; gap: 6px; margin-right: 14px; font: 400 11px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--mute); }
-.view-pick select, .lightbox select {
+/* the View menu in the opened photo viewer (src/lib/view-fx.ts) */
+.lightbox select {
 	appearance: none; -webkit-appearance: none; font: inherit; letter-spacing: inherit; text-transform: uppercase; color: var(--ink); cursor: pointer;
 	background-color: var(--paper); border: 1px solid var(--rule); border-radius: 3px; padding: 4px 22px 4px 7px;
 	background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
 	background-position: right 11px center, right 7px center; background-size: 4px 4px; background-repeat: no-repeat;
 }
-.view-pick select:hover { border-color: var(--ink); }
-.view-pick select option, .lightbox select option { text-transform: none; }
+.lightbox select option { text-transform: none; }
 .site-header .nav { margin-left: auto; margin-right: 18px; }
-@media (max-width: 640px) { .site-header .nav { margin-left: 0; width: 100%; order: 3; } .view-pick { order: 2; } }
+@media (max-width: 640px) { .site-header .nav { margin-left: 0; width: 100%; order: 3; } }
 
 /* justified rows: every row fills the width and photos keep their proportions */
 .just { container-type: inline-size; border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); margin-top: 40px; }
@@ -187,11 +185,21 @@ button.tile .frame { width: 100%; flex: none; }
 .tile .frame canvas.fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; background: none; }
 /* a tile with an effect fades straight from the effect to the original photo: the black-and-white halftone layer steps aside */
 .tile .frame:has(canvas.fx) > div.fx { display: none; }
+/* highlighted words: a brand colour as a fill behind the word; the word itself stays black (white on the dark violet) */
+mark.hl { background: var(--hl-l, transparent); color: var(--hi-l, inherit); padding: 0.05em 0.3em; border-radius: 0; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+[data-theme='dark'] mark.hl { background: var(--hl-d, transparent); color: var(--hi-d, inherit); }
+.hl-bar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 50; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: center; width: max-content; max-width: calc(100vw - 24px); padding: 9px 12px; background: var(--paper); border: 1px solid var(--ink); border-radius: 3px; font: 400 11px/1 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; }
+.hl-bar .k { color: var(--mute); }
+.hl-bar .k b { color: var(--ink); font-weight: 400; }
+.hl-bar label { display: flex; align-items: center; gap: 6px; }
+.hl-bar select, .hl-bar button { font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 3px; padding: 4px 6px; cursor: pointer; }
+.hl-bar button { border-color: var(--ink); }
 /* local preview only: tools for placing specimen marks by hand on album photos (src/lib/view-fx.ts) */
 .fx-tool { position: absolute; right: 6px; z-index: 3; font: 400 10px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); background: var(--paper); border: 1px solid var(--ink); border-radius: 3px; padding: 5px 7px; cursor: pointer; }
 .fx-tool[hidden], .fx-copy[hidden] { display: none; }
 .frame.fx-placing { cursor: crosshair; outline: 1px dashed var(--ink); outline-offset: 2px; }
 .tile:hover .frame.fx-placing canvas.fx { opacity: 1; }
+.fx-toggle { left: 14px !important; transform: none !important; }
 .fx-copy { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 50; font: 400 11px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); background: var(--paper); border: 1px solid var(--ink); border-radius: 3px; padding: 9px 12px; cursor: pointer; }
 .lightbox .pic canvas.fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .lightbox .pic.fx-on img { opacity: 0; }
@@ -217,8 +225,10 @@ button.tile .frame { width: 100%; flex: none; }
 @media (prefers-reduced-motion: reduce) { .prose h1::after, .lab-head h1::after { animation: none; } }
 
 
-/* footer text stays readable over the word field: a soft paper halo behind it, stronger ink */
-.site-footer .wrap > * { background: var(--paper); box-shadow: 0 0 18px 8px var(--paper); border-radius: 2px; }
+/* footer text stays readable over the word field or the curtain: each text block has its own paper ground with the same soft edge as the text column */
+.site-footer .wrap > * { background: var(--paper); box-shadow: 0 0 28px 20px var(--paper); border-radius: 2px; }
+/* every block is only as tall as its own text, so a short one (the social links) carries no empty paper under it */
+.site-footer .wrap { align-items: flex-start; }
 .site-footer .label, .site-footer .subscribe p, .site-footer .subscribe input { color: var(--ink); }
 .site-footer .subscribe p { color: var(--body-ink); }
 .site-footer a { color: var(--ink); }
@@ -262,7 +272,7 @@ html.wf-point body { cursor: help; }
 .tile, button.tile { background: var(--card); }
 
 /* footer separator: content width like the other rules, with a clear strip so words don't cut through it */
-.site-footer .wrap::before { content: ''; flex: 0 0 100%; height: 0; border-top: 1px solid var(--rule); box-shadow: 0 0 16px 7px var(--paper); margin-bottom: 8px; }
+.site-footer .wrap::before { content: ''; flex: 0 0 100%; height: 0; border-top: 1px solid var(--rule); margin-bottom: 8px; }
 
 /* soft shadows drifting over the page: leaves, poplar, pine, a window, blinds, a cloud and dappled light.
    Each layer is blurred once and only its transform and opacity animate, so it stays light. */

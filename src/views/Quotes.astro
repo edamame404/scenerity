@@ -1,0 +1,45 @@
+---
+// Book quotes: one block per quote, grouped under its book. The quotes themselves come from src/data/quotes.txt.
+import Base from '../layouts/Base.astro';
+import { quotes } from '../data/quotes';
+import { langOf, t } from '../i18n';
+const lang = langOf(Astro.url.pathname);
+const L = t(lang);
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+<Base title={L.quotesTitle} description={L.quotesLine}>
+	<div class="wrap qt">
+		<div class="lab-head"><h1>{L.quotesTitle}</h1><p>{L.quotesLine}</p></div>
+		{quotes.length === 0 && <p class="qt-empty">{L.quotesEmpty}</p>}
+		<div class="qt-list">
+			{quotes.map((q, i) => (
+				<figure class="qt-item">
+					<div class="label qt-n">#{pad(i + 1)}</div>
+					<blockquote lang={/[а-яіїєґ]/i.test(q.text) ? 'uk' : 'en'}>{q.text.split('\n').map((line) => <p>{line}</p>)}</blockquote>
+					<figcaption>
+						<span class="qt-author">{q.author}</span>{q.book && <span class="qt-book">{q.book}</span>}
+						{q.tags.length > 0 && <span class="qt-tags">{q.tags.map((tag) => <i>{tag}</i>)}</span>}
+					</figcaption>
+				</figure>
+			))}
+		</div>
+	</div>
+</Base>
+
+<style is:global>
+	.qt-list { margin-top: 40px; border-top: 1px solid var(--rule); }
+	.qt-item { margin: 0; padding: 28px 0 30px; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: 70px minmax(0, 62ch); gap: 0 24px; background: var(--paper); box-shadow: 0 0 28px 20px var(--paper); }
+	.qt-n { color: var(--mute); padding-top: 6px; }
+	.qt-item blockquote { margin: 0; font: 400 18px/1.75 var(--prose); color: var(--body-ink); }
+	.qt-item blockquote p { margin: 0 0 0.7em; }
+	.qt-item blockquote p:first-child::before { content: '\201C'; }
+	.qt-item blockquote p:last-child::after { content: '\201D'; }
+	.qt-item figcaption { grid-column: 2; margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; font: 400 12px/1.5 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; }
+	.qt-author { color: var(--ink); }
+	.qt-book { color: var(--mute); }
+	.qt-book::before { content: '/ '; }
+	.qt-tags { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; margin-top: 4px; }
+	.qt-tags i { font-style: normal; font-size: 11px; color: var(--mute); border: 1px solid var(--rule); padding: 2px 6px; }
+	.qt-empty { margin-top: 40px; color: var(--mute); }
+	@media (max-width: 640px) { .qt-item { grid-template-columns: 1fr; } .qt-item figcaption { grid-column: 1; } .qt-n { padding: 0 0 8px; } .qt-item blockquote { font-size: 16px; } }
+</style>

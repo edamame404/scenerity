@@ -55,6 +55,8 @@ const dithers = [
 	.ac-bar button:not(.t) { --c: #c6ff00; width: 18px; height: 18px; padding: 0; border-radius: 50%; border: 1px solid var(--rule); background: var(--c); cursor: pointer; }
 	.ac-bar button[aria-pressed='true'] { outline: 2px solid var(--ink); outline-offset: 2px; }
 		/* rule: text is never set in the accent colour; it goes on lines, fills and underlines only */
+	/* no tall empty band around the footer on the curtain page; its text blocks keep their own paper ground (global.css) */
+	body:has(.ascii-curtain) .site-footer { margin-top: 64px; padding: 26px 0 40px; min-height: 0; }
 	/* accent example: the chosen mark colour carried into a few page elements (trial page only) */
 	html[data-accent] .nav a:hover, html[data-accent] .nav a[aria-current='page'] { border-bottom-color: var(--accent); }
 	html[data-accent] .tile:hover h3, html[data-accent] .tile:focus-visible h3 { text-decoration-color: var(--accent); }
@@ -68,14 +70,10 @@ const dithers = [
 	import { mountStudio, DEFAULT_LOOK, type Look } from '../lib/ascii-studio';
 	import { attachTileFx } from '../lib/view-fx';
 	import { VIEW_MODES, type ViewId } from '../data/view-modes';
+	import { ALBUM_EFFECTS } from '../data/tile-effects';
 	// Each home tile has its own effect, picked from the small menu on the tile and kept in this browser.
-	// The albums listed in START have their chosen effect; the rest start plain.
-	const START: Record<string, ViewId> = {
-		'low-sun-on-the-water': 'led', vienna: 'fluted', 'day-in-bratislava': 'specimen',
-		tuscany: 'stipple', 'cote-d-azur': 'specimen', malaga: 'braille',
-		barcelona: 'specimen', rome: 'glossary', warsaw: 'dither',
-		'occupied-childhood': 'neon', lviv: 'fluted', 'dolomites-venice-milan': 'specimen',
-	};
+	// The albums listed in data/tile-effects.ts have their chosen effect; the rest start plain.
+	const START = ALBUM_EFFECTS;
 	const trial = !!document.getElementById('ascii-curtain')?.dataset.trial;
 	let chosen: Record<string, ViewId> = {};
 	if (trial) try { chosen = JSON.parse(localStorage.getItem('tile-fx') || '{}'); } catch {}

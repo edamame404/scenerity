@@ -55,6 +55,13 @@ const groups: [string, string, readonly string[]][] = [
 	</div>
 </Base>
 
+<script>
+	// album tiles wear the same effects as on the home page (data/tile-effects.ts)
+	import { attachTileFx } from '../lib/view-fx';
+	import { ALBUM_EFFECTS, albumOf } from '../data/tile-effects';
+	attachTileFx('#series-grid a.tile .frame', (frame) => ALBUM_EFFECTS[albumOf(frame)] ?? 'original');
+</script>
+
 <style is:global>
 	.viewswitch { margin: 22px 0 0; display: flex; gap: 8px; }
 	.filters { margin: 18px 0 0; display: flex; flex-direction: column; gap: 10px; }
