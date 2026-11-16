@@ -125,6 +125,71 @@ dialog.lightbox.idle .bar > *, dialog.lightbox.idle .foot > * { pointer-events: 
 .lightbox .cap { font: 400 13px/1.5 var(--ui); background: var(--paper); padding: 6px 10px; border-radius: 3px; }
 .lightbox #lb-count { background: var(--paper); padding: 6px 10px; border-radius: 3px; color: var(--ink); }
 
+/* photo study: the sheet under the opened photo (src/lib/photo-study.ts) */
+.lightbox .study { position: absolute; inset: 0; z-index: 3; background: var(--paper); overflow-y: auto; overscroll-behavior: contain; transform: translateY(100%); visibility: hidden; transition: transform 0.9s cubic-bezier(0.22, 0.7, 0.2, 1), visibility 0s 0.9s; }
+.lightbox .study.on { transform: none; visibility: visible; transition: transform 0.9s cubic-bezier(0.22, 0.7, 0.2, 1); }
+.study .st-head { position: sticky; top: 0; z-index: 4; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 14px var(--gutter); background: var(--paper); border-bottom: 1px solid var(--rule); font: 400 12px/1.3 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; }
+.study .st-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.study .st-tools label { display: flex; align-items: center; gap: 6px; color: var(--mute); }
+.study .st-wrap { display: grid; grid-template-columns: minmax(240px, 32%) 1fr; gap: 28px; padding: 22px var(--gutter) 70px; align-items: start; }
+.study .st-side { position: sticky; top: 76px; }
+.study .st-map { position: relative; cursor: crosshair; line-height: 0; }
+.study .st-map img { display: block; width: 100%; height: auto; max-height: 68vh; object-fit: contain; pointer-events: auto; }
+.study .st-rects { position: absolute; inset: 0; pointer-events: none; }
+.study .st-rect { position: absolute; border: 1.5px solid var(--accent); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35); pointer-events: auto; transition: background 0.15s; }
+.study .st-rect i { position: absolute; left: -1px; top: -17px; font: 400 10px/1 var(--ui); font-style: normal; letter-spacing: 0.08em; color: var(--ink); background: var(--paper); padding: 3px 4px; }
+.study .st-rect.on { background: color-mix(in srgb, var(--accent) 35%, transparent); z-index: 1; }
+.study .st-loupe { position: absolute; width: 168px; height: 168px; border: 1px solid var(--ink); background: var(--paper); pointer-events: none; z-index: 3; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25); }
+.study .st-loupe[hidden] { display: none; }
+.study .st-loupe canvas { width: 100%; height: 100%; display: block; }
+.study .st-hint { margin: 14px 0 0; font: 300 13px/1.55 var(--ui); color: var(--mute); max-width: 44ch; }
+.study .st-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px 14px; grid-auto-flow: dense; align-items: start; }
+.study .st-piece { margin: 0; min-width: 0; }
+.study .st-l, .study .st-w { grid-column: span 2; }
+.study .st-frame { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: var(--card-solid); cursor: grab; touch-action: none; outline: 1.5px solid transparent; outline-offset: 2px; transition: outline-color 0.15s; }
+.study .st-frame:active { cursor: grabbing; }
+.study .st-l .st-frame { aspect-ratio: 4 / 3; }
+.study .st-t .st-frame { aspect-ratio: 3 / 4; }
+.study .st-w .st-frame { aspect-ratio: 2 / 1; }
+.study .st-piece.on .st-frame { outline-color: var(--accent); }
+.study .st-piece.new .st-frame { animation: st-pop 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+@keyframes st-pop { from { transform: scale(0.82); opacity: 0; } to { transform: none; opacity: 1; } }
+.study .st-frame canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.study figcaption { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 7px; font: 400 10px/1.4 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); }
+.study .st-acts { display: flex; gap: 4px; flex-wrap: wrap; }
+.study .st-acts button { font-size: 10px; padding: 4px 6px; }
+/* photo study, the journey: the photo fills the screen and the scroll flies a camera through it */
+.study .st-trip { position: relative; background: #0b0b0b; }
+.study .st-view { position: sticky; top: 0; height: 100vh; overflow: hidden; background: #0b0b0b; color: #fff; }
+.study .st-plain { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; will-change: transform; pointer-events: none; user-select: none; }
+.study .st-fx { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
+.study .st-hud { position: absolute; inset: 0; pointer-events: none; font: 400 11px/1.3 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; }
+.study .st-top { position: absolute; top: max(14px, env(safe-area-inset-top)); left: var(--gutter); right: var(--gutter); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.study .st-name, .study .st-read, .study .st-go { background: #0b0b0b; color: #fff; padding: 6px 8px; }
+.study .st-go { width: fit-content; margin-inline: auto; }
+.study .st-num { color: #fff; text-shadow: 0 2px 24px rgba(0, 0, 0, 0.55), 0 0 2px rgba(0, 0, 0, 0.6); }
+.study .st-right { display: flex; align-items: center; gap: 8px; }
+.study .st-pct { background: #0b0b0b; color: #fff; padding: 9px 10px; font-variant-numeric: tabular-nums; }
+.study .st-hud .st-back { pointer-events: auto; background: #fff; color: #0b0b0b; border-color: #fff; }
+.study .st-hud .st-back:hover { background: #0b0b0b; color: #fff; }
+.study .st-num { position: absolute; left: var(--gutter); bottom: 58px; font-family: var(--display); font-size: clamp(96px, 24vw, 340px); line-height: 0.82; letter-spacing: 0; opacity: 0; }
+.study .st-num b { font-weight: 400; }
+.study .st-num i { font-style: normal; font-size: 0.2em; }
+.study .st-read { position: absolute; left: var(--gutter); bottom: max(18px, env(safe-area-inset-bottom)); margin: 0; font-variant-numeric: tabular-nums; }
+.study .st-go { transition: opacity 0.6s; position: absolute; left: var(--gutter); right: var(--gutter); bottom: 20%; text-align: center; }
+.study .st-mini { position: absolute; right: var(--gutter); bottom: max(18px, env(safe-area-inset-bottom)); width: clamp(92px, 13vw, 170px); line-height: 0; outline: 1px solid rgba(255, 255, 255, 0.55); pointer-events: auto; }
+.study .st-mini img { display: block; width: 100%; height: auto; opacity: 0.9; }
+.study .st-cam { position: absolute; border: 1.5px solid var(--accent); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45); pointer-events: none; }
+.study .st-dots b { position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; border: 1.5px solid var(--accent); background: rgba(0, 0, 0, 0.55); cursor: pointer; }
+.study .st-dots b.on { background: var(--accent); }
+.study .st-acts .st-sel { font-size: 10px; padding: 4px 22px 4px 6px; max-width: 150px; }
+@media (max-width: 760px) {
+	.study .st-wrap { grid-template-columns: 1fr; gap: 20px; }
+	.study .st-side { position: static; }
+	.study .st-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .lightbox .study, .lightbox .study.on { transition: none; } .study .st-piece.new .st-frame { animation: none; } }
+
 /* subscribe */
 .subscribe form { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .subscribe input[type='email'] { font: 400 14px/1 var(--ui); padding: 12px; min-width: min(100%, 260px); border: 1px solid var(--ink); background: transparent; color: var(--ink); border-radius: 3px; }

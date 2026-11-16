@@ -12,7 +12,7 @@ import AUTO_MARKS from '../data/specimen-marks-auto.json';
 const photoKey = (src: string) => (/\/photos\/(.+)-(?:tile|full)\.webp$/.exec(src)?.[1] ?? '');
 let localMarks: Record<string, string> = {};
 if (import.meta.env.DEV) try { localMarks = JSON.parse(localStorage.getItem('photo-marks') || '{}'); } catch {}
-const marksFor = (src: string) => { const k = photoKey(src); return localMarks[k] ?? SPECIMEN_MARKS[k] ?? (AUTO_MARKS as Record<string, string>)[k] ?? ''; };
+export const marksFor = (src: string) => { const k = photoKey(src); return localMarks[k] ?? SPECIMEN_MARKS[k] ?? (AUTO_MARKS as Record<string, string>)[k] ?? ''; };
 function saveMarks(src: string, v: string) {
 	const k = photoKey(src);
 	if (v) localMarks[k] = v; else delete localMarks[k];

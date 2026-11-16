@@ -268,6 +268,13 @@ const items = photos.map((p) => ({
 		window.addEventListener('popstate', () => { if (dlg.open) dlg.close(); });
 		dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
 
+		// the photo study (src/lib/photo-study.ts) asks for a closer look at one spot: u, v across and down the photo, z the zoom
+		dlg.addEventListener('lb-zoom', (e) => {
+			const f = fitFactor(), d = e.detail;
+			sc = Math.max(1, Math.min(MAX, d.z));
+			tx = -(d.u - 0.5) * img.naturalWidth * f * sc; ty = -(d.v - 0.5) * img.naturalHeight * f * sc;
+			clamp(); apply();
+		});
 		document.getElementById('lb-close').addEventListener('click', () => dlg.close());
 		document.getElementById('lb-prev').addEventListener('click', () => show(i - 1));
 		document.getElementById('lb-next').addEventListener('click', () => show(i + 1));
@@ -294,5 +301,7 @@ const items = photos.map((p) => ({
 		import { attachViewFx, attachTileFx } from '../lib/view-fx';
 		attachViewFx();
 		attachTileFx();
+		// the photo study is on trial: local preview only
+		import('../lib/photo-study').then((m) => m.attachStudy());
 	</script>
 </Base>
