@@ -42,4 +42,79 @@ const pad = (n: number) => String(n).padStart(2, '0');
 	.qt-tags i { font-style: normal; font-size: 11px; color: var(--mute); border: 1px solid var(--rule); padding: 2px 6px; }
 	.qt-empty { margin-top: 40px; color: var(--mute); }
 	@media (max-width: 640px) { .qt-item { grid-template-columns: 1fr; } .qt-item figcaption { grid-column: 1; } .qt-n { padding: 0 0 8px; } .qt-item blockquote { font-size: 16px; } }
+	/* Quotes by scroll (the script below turns it on; without it, or with reduced motion, the plain list above stays).
+	   Each quote holds the whole screen in large type and its words come in one by one as the page scrolls. */
+	.qt-live .qt-list { margin-top: 0; border-top: 0; }
+	.qt-live .qt-item { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+	.qt-live .qt-stage { position: sticky; top: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; justify-content: center; gap: 22px; background: var(--paper); box-shadow: 0 0 28px 20px var(--paper); }
+	.qt-live .qt-n { padding: 0; display: flex; justify-content: space-between; }
+	.qt-live .qt-item blockquote { font: 400 var(--fs, 40px) / 1.24 var(--prose); letter-spacing: -0.01em; color: var(--ink); max-width: 1180px; text-wrap: pretty; }
+	.qt-live .qt-item blockquote p { margin: 0 0 0.5em; }
+	.qt-live .qt-item blockquote p:last-child { margin-bottom: 0; }
+	.qt-live .w { opacity: 0.13; transition: opacity 0.35s; }
+	.qt-live .w.in { opacity: 1; }
+	.qt-live .qt-item figcaption { margin-top: 0; opacity: 0; transition: opacity 0.4s; }
+	.qt-live .qt-item.said figcaption { opacity: 1; }
+	.qt-live .qt-author { padding: 3px 7px; margin-left: -7px; background: linear-gradient(var(--fill), var(--fill)) no-repeat 0 0 / 0% 100%; transition: background-size 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s, color 0.3s 0.3s; }
+	.qt-live .qt-item.said .qt-author { background-size: 100% 100%; color: #141414; }
+	.qt-live .qt-bar { position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: var(--ink); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); }
 </style>
+
+<script>
+	// Quotes by scroll. Each quote becomes a tall block with a screen-high stage that stays put while the page scrolls through
+	// it; the scroll position says how many of its words are lit. The author's name gets a pale fill once the quote is whole.
+	const root = document.querySelector<HTMLElement>('.qt');
+	const items = [...document.querySelectorAll<HTMLElement>('.qt-item')];
+	if (root && items.length && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+		root.classList.add('qt-live');
+		const FILLS = ['#efffb3', '#d3c2ff', '#ffe1fa', '#ffe6a8'];   // palest lime, violet, pink, orange, in the brand order
+		const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
+		const parts = items.map((el, k) => {
+			const bq = el.querySelector<HTMLElement>('blockquote')!, words: HTMLElement[] = [];
+			bq.querySelectorAll('p').forEach((p) => {
+				const bits = (p.textContent ?? '').split(/(\s+)/);
+				p.textContent = '';
+				for (const b of bits) {
+					if (!b) continue;
+					if (/^\s+$/.test(b)) { p.append(' '); continue; }
+					const w = document.createElement('span'); w.className = 'w'; w.textContent = b; p.append(w); words.push(w);
+				}
+			});
+			const stage = document.createElement('div');
+			stage.className = 'qt-stage';
+			while (el.firstChild) stage.append(el.firstChild);
+			const bar = document.createElement('span'); bar.className = 'qt-bar'; stage.append(bar);
+			el.append(stage);
+			el.style.setProperty('--fill', FILLS[k % FILLS.length]);
+			// a longer quote gets more scroll, within limits
+			el.style.height = `${100 + clamp(40 + words.length * 1.4, 90, 300)}vh`;
+			return { el, stage, bq, words, lit: -1 };
+		});
+		// the type is as large as lets the whole quote fit on the screen
+		function fit() {
+			const room = innerHeight * 0.64, top = Math.min(104, innerWidth * 0.075);
+			for (const q of parts) {
+				let lo = 15, hi = top;
+				for (let i = 0; i < 9; i++) { const mid = (lo + hi) / 2; q.bq.style.setProperty('--fs', `${mid}px`); if (q.bq.scrollHeight <= room) lo = mid; else hi = mid; }
+				q.bq.style.setProperty('--fs', `${lo.toFixed(1)}px`);
+			}
+		}
+		let ticking = false;
+		function frame() {
+			ticking = false;
+			for (const q of parts) {
+				const r = q.el.getBoundingClientRect();
+				if (r.bottom < -innerHeight || r.top > innerHeight * 2) continue;
+				const p = clamp(-r.top / (r.height - innerHeight), 0, 1), n = Math.round(clamp(p / 0.82, 0, 1) * q.words.length);
+				if (n !== q.lit) { q.words.forEach((w, i) => w.classList.toggle('in', i < n)); q.lit = n; }
+				q.el.classList.toggle('said', p > 0.84);
+				q.stage.style.setProperty('--p', p.toFixed(4));
+			}
+		}
+		const ask = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
+		addEventListener('scroll', ask, { passive: true });
+		addEventListener('resize', () => { fit(); ask(); });
+		document.fonts?.ready.then(() => { fit(); ask(); });
+		fit(); frame();
+	}
+</script>

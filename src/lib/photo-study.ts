@@ -6,6 +6,8 @@
 import { mountStudio, DEFAULT_LOOK, type Fit, type Look } from './ascii-studio';
 import { VIEW_MODES, type ViewId } from '../data/view-modes';
 import { marksFor } from './view-fx';
+interface Geo { l: number[][]; vp: number[] | null; s?: number[][][]; e?: number[][]; o?: number[][]; a?: number }
+interface Corner { u: number; v: number; a0: number; a1: number; deg: number; leg: number }
 
 type FxId = string;
 interface Piece { n: number; u: number; v: number; zoom: number; fx: FxId; size: 'l' | 'm' | 't' | 'w'; el?: HTMLElement; canvas?: HTMLCanvasElement; studio?: ReturnType<typeof mountStudio> }
@@ -38,8 +40,8 @@ const TRIP_FX: FxId[] = ['dither', 'halftone-colour', 'ascii', 'dither-pink', 'l
 const TRIP_Z = [2.8, 4.2, 2.4, 4.8, 3.2, 3.8];
 const hover = matchMedia('(hover: hover)').matches;
 const T = uk
-	? { study: 'Етюд', back: 'До фото', shuffle: 'Перемішати', loupe: 'Лупа', hint: 'Клацніть на фото, щоб вирізати новий фрагмент. Фрагмент можна тягнути, гортати над ним для масштабу і клацати, щоб змінити вигляд.', open: 'Відкрити у фото', rm: 'Прибрати', save: 'Зберегти', copy: 'Копіювати', saveAll: 'Зберегти колаж', copyAll: 'Копіювати колаж', saved: 'Збережено', copied: 'Скопійовано', go: 'Гортайте, щоб мандрувати фотографією.' + (hover ? ' Ведіть курсором, щоб зазирнути крізь ефект.' : ''), pieces: 'Фрагменти' }
-	: { study: 'Study', back: 'Back to photo', shuffle: 'Shuffle', loupe: 'Loupe', hint: 'Click the photo to cut a new piece. Drag a piece to move it, scroll over it to zoom, click it to change its look.', open: 'Open in photo', rm: 'Remove', save: 'Save', copy: 'Copy', saveAll: 'Save collage', copyAll: 'Copy collage', saved: 'Saved', copied: 'Copied', go: 'Scroll to travel through the photo.' + (hover ? ' Move the cursor to look through the effect.' : ''), pieces: 'Pieces' };
+	? { study: 'Етюд', back: 'До фото', shuffle: 'Перемішати', loupe: 'Лупа', hint: 'Клацніть на фото, щоб вирізати новий фрагмент. Фрагмент можна тягнути, гортати над ним для масштабу і клацати, щоб змінити вигляд.', open: 'Відкрити у фото', rm: 'Прибрати', save: 'Зберегти', copy: 'Копіювати', saveAll: 'Зберегти колаж', copyAll: 'Копіювати колаж', saved: 'Збережено', copied: 'Скопійовано', go: 'Гортайте, щоб мандрувати фотографією.' + (hover ? ' Ведіть курсором, щоб зазирнути крізь ефект.' : ''), pieces: 'Фрагменти', lines: 'Лінії', depth: 'Глибина', kLine: 'Прямі', kVp: 'До точки сходу', kNear: 'Найближче', kCurve: 'Криві', kForm: 'Форми' }
+	: { study: 'Study', back: 'Back to photo', shuffle: 'Shuffle', loupe: 'Loupe', hint: 'Click the photo to cut a new piece. Drag a piece to move it, scroll over it to zoom, click it to change its look.', open: 'Open in photo', rm: 'Remove', save: 'Save', copy: 'Copy', saveAll: 'Save collage', copyAll: 'Copy collage', saved: 'Saved', copied: 'Copied', go: 'Scroll to travel through the photo.' + (hover ? ' Move the cursor to look through the effect.' : ''), pieces: 'Pieces', lines: 'Lines', depth: 'Depth', kLine: 'Straight lines', kVp: 'To the vanishing point', kNear: 'Nearest subject', kCurve: 'Curves', kForm: 'Forms' };
 const nameOf = (id: FxId) => { const f = FXS.find((x) => x.id === id); return f ? (uk ? f.uk : f.en) : id; };
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 const ss = (a: number, b: number, t: number) => { const x = clamp((t - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); };
@@ -78,9 +80,12 @@ export function attachStudy() {
 	sheet.innerHTML = `
 		<div class="st-trip"><div class="st-view">
 			<img class="st-plain" alt="" draggable="false" />
+			<canvas class="st-depth"></canvas>
 			<canvas class="st-fx"></canvas>
+			<canvas class="st-lines"></canvas>
 			<div class="st-hud">
-				<div class="st-top"><span class="st-name"></span><span class="st-right"><span class="st-pct">0.0%</span><button type="button" class="st-back">${T.back}</button></span></div>
+				<div class="st-top"><span class="st-name"></span><span class="st-right"><button type="button" class="st-tog" data-t="lines" aria-pressed="true">${T.lines}</button><button type="button" class="st-tog" data-t="depth" aria-pressed="false">${T.depth}</button><span class="st-pct">0.0%</span><button type="button" class="st-back">${T.back}</button></span></div>
+				<div class="st-key"><span><i style="background:#fff"></i>${T.kLine}</span><span><i style="background:#c6ff00"></i>${T.kVp}</span><span><i style="background:#ff6ad5"></i>${T.kNear}</span><span><i style="background:#ff8a1f"></i>${T.kCurve}</span><span><i style="background:#d3c2ff"></i>${T.kForm}</span></div>
 				<div class="st-num"><b></b><i></i></div>
 				<p class="st-read"></p>
 				<p class="st-go">${T.go}</p>
@@ -306,6 +311,8 @@ export function attachStudy() {
 		const whole: Key = { u: 0.5, v: 0.5, z: 1, w: 0, fx: '' };
 		keys = [whole, ...pts.map(([u, v], i) => ({ u, v, z: TRIP_Z[i % TRIP_Z.length], w: 1, fx: TRIP_FX[i % TRIP_FX.length] })), whole];
 		plain.src = src; miniImg.src = s.replace(/-full\.webp$/, '-tile.webp');
+		geoLoad();
+		depthLoad();
 		tripFx = keys[1].fx;
 		if (tripStudio) tripStudio.set(lookOf(tripFx, src, true));
 		else tripStudio = mountStudio(fxc, lookOf(tripFx, src, true), undefined, place);
@@ -322,6 +329,247 @@ export function attachStudy() {
 		mouse.px = e.clientX - b.left; mouse.py = e.clientY - b.top; mouse.x = mouse.px / b.width; mouse.y = mouse.py / b.height; mouse.in = true;
 	});
 	view.addEventListener('pointerleave', () => { mouse.in = false; });
+
+	// ---- depth and geometry (scripts/geometry.py works both out for every photo)
+	// Depth: the photo is drawn again through its depth map, so near things slide a little against far things as the camera
+	// flies and as the cursor moves. Lines: the photo's long straight lines draw themselves in as the scroll starts; the ones
+	// that run to the vanishing point are lime and carry on to it.
+	const dc = sheet.querySelector<HTMLCanvasElement>('.st-depth')!, lc = sheet.querySelector<HTMLCanvasElement>('.st-lines')!, lg = lc.getContext('2d')!;
+	const gl = dc.getContext('webgl2', { alpha: true, premultipliedAlpha: true });
+	let geo: Geo | null = null, linesOn = true, depthOn = false, showD = 0, depthFor = '', depthPx: { w: number; h: number; d: Uint8ClampedArray } | null = null;
+	let texP: WebGLTexture | null = null, texD: WebGLTexture | null = null, uR: WebGLUniformLocation | null = null, uS: WebGLUniformLocation | null = null, uH: WebGLUniformLocation | null = null, uShow: WebGLUniformLocation | null = null;
+	const par = { x: 0, y: 0, u: 0.5, v: 0.5 };
+	if (gl) {
+		const sh = (type: number, code: string) => { const o = gl.createShader(type)!; gl.shaderSource(o, code); gl.compileShader(o); return o; };
+		const prog = gl.createProgram()!;
+		gl.attachShader(prog, sh(gl.VERTEX_SHADER, '#version 300 es\nvoid main(){ vec2 p = vec2(float((gl_VertexID << 1) & 2), float(gl_VertexID & 2)); gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0); }'));
+		gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, `#version 300 es
+precision highp float;
+uniform sampler2D P, D; uniform vec4 R; uniform vec2 S; uniform float H, show; out vec4 o;
+void main() {
+	vec2 uv = (vec2(gl_FragCoord.x, H - gl_FragCoord.y) - R.xy) / R.zw;
+	if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) { o = vec4(0.0); return; }
+	float d = texture(D, uv).r;
+	vec2 q = uv + S * (d - 0.5);
+	d = texture(D, q).r;
+	q = clamp(uv + S * (d - 0.5), 0.0, 1.0);
+	o = vec4(mix(texture(P, q).rgb, vec3(texture(D, q).r), show), 1.0);
+}`));
+		gl.linkProgram(prog);
+		if (gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+			gl.useProgram(prog);
+			uR = gl.getUniformLocation(prog, 'R'); uS = gl.getUniformLocation(prog, 'S'); uH = gl.getUniformLocation(prog, 'H'); uShow = gl.getUniformLocation(prog, 'show');
+			gl.uniform1i(gl.getUniformLocation(prog, 'P'), 0); gl.uniform1i(gl.getUniformLocation(prog, 'D'), 1);
+			texP = gl.createTexture(); texD = gl.createTexture();
+		}
+	}
+	// the photo's geometry file, fetched when its journey opens
+	const key4 = sheet.querySelector<HTMLElement>('.st-key')!;
+	let edges: { k: number; pts: number[][] }[] = [], corners: Corner[] = [], drawn = '';
+	function geoLoad() {
+		geo = null; edges = []; corners = []; key4.hidden = true; drawn = '';
+		const want = src;
+		fetch(src.replace(/-full\.webp$/, '-geo.json')).then((r) => (r.ok ? r.json() : null)).then((g: Geo | null) => {
+			if (want !== src || !g) return;
+			geo = g;
+			const asp = g.a || 1.5;
+			edges = (g.e ?? []).map((e) => { const pts: number[][] = []; for (let i = 1; i < e.length; i += 2) pts.push([e[i] / 4000, e[i + 1] / 4000]); return { k: e[0], pts }; });
+			// every corner: a point where an edge turns, with the angle between its two legs
+			for (const { pts } of edges) for (let i = 1; i < pts.length - 1; i++) {
+				const ax = (pts[i - 1][0] - pts[i][0]) * asp, ay = pts[i - 1][1] - pts[i][1], bx = (pts[i + 1][0] - pts[i][0]) * asp, by = pts[i + 1][1] - pts[i][1];
+				const la = Math.hypot(ax, ay), lb = Math.hypot(bx, by);
+				if (la < 0.012 || lb < 0.012) continue;
+				const deg = (Math.acos(clamp((ax * bx + ay * by) / (la * lb), -1, 1)) * 180) / Math.PI;
+				if (deg < 22 || deg > 158) continue;
+				corners.push({ u: pts[i][0], v: pts[i][1], a0: Math.atan2(ay, ax), a1: Math.atan2(by, bx), deg, leg: Math.min(la, lb) });
+			}
+			corners.sort((a, b) => b.leg - a.leg);
+			// the key names only what this photo has
+			const has = [edges.some((e) => e.k === 0), g.l.some((l) => l[4]), !!g.s?.length, edges.some((e) => e.k === 1), edges.some((e) => e.k === 2) || !!g.o?.length];
+			key4.querySelectorAll<HTMLElement>('span').forEach((el, i) => { el.hidden = !has[i]; });
+			key4.hidden = !linesOn || !has.some(Boolean);
+		}).catch(() => {});
+	}
+	const pic2 = (url: string) => new Promise<HTMLImageElement>((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = url; });
+	function depthLoad() {
+		depthFor = ''; depthPx = null; dc.style.opacity = '0';
+		if (!gl || !texP) return;
+		const want = src;
+		Promise.all([pic2(want), pic2(want.replace(/-full\.webp$/, '-depth.webp'))]).then(([a, b]) => {
+			if (want !== src) return;
+			const put = (unit: number, tex: WebGLTexture, im: HTMLImageElement, mip: boolean) => {
+				gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, tex);
+				gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im);
+				if (mip) gl.generateMipmap(gl.TEXTURE_2D);
+				gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, mip ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR);
+				gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+			};
+			put(0, texP!, a, true); put(1, texD!, b, false);
+			const c = document.createElement('canvas'); c.width = b.naturalWidth; c.height = b.naturalHeight;
+			const g = c.getContext('2d', { willReadFrequently: true })!; g.drawImage(b, 0, 0);
+			depthPx = { w: c.width, h: c.height, d: g.getImageData(0, 0, c.width, c.height).data };
+			depthFor = want;
+		}).catch(() => {});
+	}
+	const depthAt = (u: number, v: number) => depthPx ? depthPx.d[(Math.min(depthPx.h - 1, Math.floor(v * depthPx.h)) * depthPx.w + Math.min(depthPx.w - 1, Math.floor(u * depthPx.w))) * 4] / 255 : -1;
+	function layers(r: { x: number; y: number; w: number; h: number }, p: number, op: number) {
+		const W = view.clientWidth, H = view.clientHeight, dpr = Math.min(window.devicePixelRatio || 1, 2), cw = Math.round(W * dpr), ch = Math.round(H * dpr);
+		for (const c of [dc, lc]) if (c.width !== cw || c.height !== ch) { c.width = cw; c.height = ch; }
+		// depth
+		showD += ((depthOn ? 1 : 0) - showD) * (still ? 1 : 0.1);
+		if (gl && texP && depthFor === src) {
+			const vx = (cam.u - par.u) * r.w, vy = (cam.v - par.v) * r.h; par.u = cam.u; par.v = cam.v;
+			par.x += ((mouse.in ? (0.5 - mouse.x) * 44 : 0) + clamp(vx * 3.5, -60, 60) - par.x) * 0.1;
+			par.y += ((mouse.in ? (0.5 - mouse.y) * 44 : 0) + clamp(vy * 3.5, -60, 60) - par.y) * 0.1;
+			const k = still ? 0 : 1 - op * (1 - showD);
+			gl.viewport(0, 0, cw, ch); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+			gl.uniform4f(uR, r.x * dpr, r.y * dpr, r.w * dpr, r.h * dpr); gl.uniform2f(uS, (par.x * k) / r.w, (par.y * k) / r.h); gl.uniform1f(uH, ch); gl.uniform1f(uShow, showD);
+			gl.drawArrays(gl.TRIANGLES, 0, 3);
+			dc.style.opacity = '1';
+		}
+		// lines
+		const sig = `${linesOn}|${geo ? 1 : 0}|${src}|${cw}|${ch}|${r.x.toFixed(1)}|${r.y.toFixed(1)}|${r.w.toFixed(1)}|${p.toFixed(4)}|${op.toFixed(2)}`;
+		if (sig === drawn) return;
+		drawn = sig;
+		lg.setTransform(dpr, 0, 0, dpr, 0, 0); lg.clearRect(0, 0, W, H);
+		if (!linesOn || !geo) return;
+		const al = 0.6 + 0.4 * (1 - op), X = (u: number) => r.x + u * r.w, Y = (v: number) => r.y + v * r.h;
+		const stroke = (x1: number, y1: number, x2: number, y2: number, col: string, a: number, dash: number[] = [], wd = 2) => {
+			lg.setLineDash(dash);
+			if (wd > 1) { lg.globalAlpha = a * 0.4; lg.strokeStyle = '#000'; lg.lineWidth = wd + 2.5; lg.beginPath(); lg.moveTo(x1, y1); lg.lineTo(x2, y2); lg.stroke(); }
+			lg.globalAlpha = a; lg.strokeStyle = col; lg.lineWidth = wd; lg.beginPath(); lg.moveTo(x1, y1); lg.lineTo(x2, y2); lg.stroke();
+		};
+		// a bent line through its points, softened, drawn up to the share g of its length
+		const bent = (pts: number[][], col: string, g: number, a: number) => {
+			if (g <= 0 || pts.length < 2) return;
+			let len = 0;
+			for (let i = 1; i < pts.length; i++) len += Math.hypot(X(pts[i][0]) - X(pts[i - 1][0]), Y(pts[i][1]) - Y(pts[i - 1][1]));
+			const trace = () => {
+				lg.beginPath(); lg.moveTo(X(pts[0][0]), Y(pts[0][1]));
+				for (let i = 1; i < pts.length - 1; i++) lg.quadraticCurveTo(X(pts[i][0]), Y(pts[i][1]), (X(pts[i][0]) + X(pts[i + 1][0])) / 2, (Y(pts[i][1]) + Y(pts[i + 1][1])) / 2);
+				lg.lineTo(X(pts[pts.length - 1][0]), Y(pts[pts.length - 1][1])); lg.stroke();
+			};
+			lg.lineJoin = 'round'; lg.setLineDash([len * g, len * 1.2 + 4]);
+			lg.globalAlpha = a * 0.4; lg.strokeStyle = '#000'; lg.lineWidth = 4.5; trace();
+			lg.globalAlpha = a; lg.strokeStyle = col; lg.lineWidth = 2; trace();
+		};
+		// where the line through two points leaves the photo: its two crossings with the frame
+		const ends = (x1: number, y1: number, x2: number, y2: number) => {
+			const dx = x2 - x1, dy = y2 - y1, ts: number[] = [];
+			if (Math.abs(dx) > 1e-6) for (const e of [0, 1]) { const t = (e - x1) / dx, y = y1 + dy * t; if (y >= -1e-6 && y <= 1 + 1e-6) ts.push(t); }
+			if (Math.abs(dy) > 1e-6) for (const e of [0, 1]) { const t = (e - y1) / dy, x = x1 + dx * t; if (x >= -1e-6 && x <= 1 + 1e-6) ts.push(t); }
+			return ts.length >= 2 ? [Math.min(...ts), Math.max(...ts)] : null;
+		};
+		// 1. every edge of the photo, longest first: straight ones white, bent ones orange, closed forms pale violet
+		const ge = ss(0.003, 0.14, p), shown = Math.ceil(edges.length * ge);
+		if (shown > 0) {
+			const COL = ['#fff', '#ff8a1f', '#d3c2ff'];
+			const run = (k: number) => {
+				lg.beginPath();
+				for (let i = 0; i < shown; i++) {
+					const e = edges[i];
+					if (k >= 0 && e.k !== k) continue;
+					const pts = e.pts;
+					// off the screen: skip
+					let inside = false;
+					for (const q of pts) { const x = X(q[0]), y = Y(q[1]); if (x > -40 && x < W + 40 && y > -40 && y < H + 40) { inside = true; break; } }
+					if (!inside) continue;
+					lg.moveTo(X(pts[0][0]), Y(pts[0][1]));
+					if (e.k === 0 || pts.length < 4) for (let j = 1; j < pts.length; j++) lg.lineTo(X(pts[j][0]), Y(pts[j][1]));
+					else {
+						for (let j = 1; j < pts.length - 1; j++) lg.quadraticCurveTo(X(pts[j][0]), Y(pts[j][1]), (X(pts[j][0]) + X(pts[j + 1][0])) / 2, (Y(pts[j][1]) + Y(pts[j + 1][1])) / 2);
+						lg.lineTo(X(pts[pts.length - 1][0]), Y(pts[pts.length - 1][1]));
+					}
+				}
+				lg.stroke();
+			};
+			lg.setLineDash([]); lg.lineJoin = 'round'; lg.lineCap = 'round';
+			lg.globalAlpha = al * 0.32; lg.strokeStyle = '#000'; lg.lineWidth = 3.4; run(-1);
+			for (const k of [0, 1, 2]) { lg.globalAlpha = al * (k ? 1 : 0.9); lg.strokeStyle = COL[k]; lg.lineWidth = k === 2 ? 1.7 : 1.3; run(k); }
+		}
+		// 2. the ellipses that arcs and rings lie on, drawn whole as thin dashed construction lines, each with its centre
+		const go2 = ss(0.08, 0.16, p);
+		if (go2 > 0) for (const [cx, cy, ra, rb, turn] of geo.o ?? []) {
+			lg.setLineDash([6, 6]); lg.globalAlpha = al * go2 * 0.9; lg.strokeStyle = '#d3c2ff'; lg.lineWidth = 1.2;
+			lg.beginPath(); lg.ellipse(X(cx), Y(cy), ra * r.w, rb * r.w, (turn * Math.PI) / 180, 0, Math.PI * 2 * go2); lg.stroke();
+			lg.setLineDash([]); lg.beginPath(); lg.moveTo(X(cx) - 5, Y(cy)); lg.lineTo(X(cx) + 5, Y(cy)); lg.moveTo(X(cx), Y(cy) - 5); lg.lineTo(X(cx), Y(cy) + 5); lg.stroke();
+		}
+		// 3. the nearest subject's outline (from the depth map)
+		(geo.s ?? []).forEach((run, i) => bent(run, '#ff6ad5', ss(0.004 + i * 0.012, 0.075 + i * 0.012, p), al));
+		// 4. the longest straight lines carried on to the frame as thin dotted construction lines; the ones to the vanishing point in lime
+		geo.l.forEach(([x1, y1, x2, y2, v], i) => {
+			const g = ss(0.003 + i * 0.006, 0.05 + i * 0.006, p), g2 = ss(0.05 + i * 0.006, 0.11 + i * 0.006, p);
+			if (g <= 0) return;
+			const e = g2 > 0 && !v && i < 7 ? ends(x1, y1, x2, y2) : null;
+			if (e) {
+				const dx = x2 - x1, dy = y2 - y1;
+				stroke(X(x1), Y(y1), X(x1 + dx * e[0] * g2), Y(y1 + dy * e[0] * g2), '#fff', al * 0.45, [2, 5], 1);
+				stroke(X(x2), Y(y2), X(x2 + dx * (e[1] - 1) * g2), Y(y2 + dy * (e[1] - 1) * g2), '#fff', al * 0.45, [2, 5], 1);
+			}
+			if (v) stroke(X(x1), Y(y1), X(x1 + (x2 - x1) * g), Y(y1 + (y2 - y1) * g), '#c6ff00', al);
+		});
+		// 5. where those lines cross inside the photo: a small square
+		const gn = ss(0.1, 0.15, p);
+		if (gn > 0) {
+			const top = geo.l.slice(0, 7); let n = 0;
+			lg.setLineDash([]); lg.lineWidth = 1.5;
+			for (let i = 0; i < top.length && n < 8; i++) for (let j = i + 1; j < top.length && n < 8; j++) {
+				const [a1, b1, a2, b2] = top[i], [c1, d1, c2, d2] = top[j];
+				const den = (a1 - a2) * (d1 - d2) - (b1 - b2) * (c1 - c2);
+				if (Math.abs(den) < 1e-4) continue;
+				const u = ((a1 * b2 - b1 * a2) * (c1 - c2) - (a1 - a2) * (c1 * d2 - d1 * c2)) / den, v = ((a1 * b2 - b1 * a2) * (d1 - d2) - (b1 - b2) * (c1 * d2 - d1 * c2)) / den;
+				if (u < 0.02 || u > 0.98 || v < 0.02 || v > 0.98) continue;
+				n++;
+				lg.globalAlpha = al * gn * 0.5; lg.fillStyle = '#000'; lg.fillRect(X(u) - 5, Y(v) - 5, 10, 10);
+				lg.globalAlpha = al * gn; lg.strokeStyle = '#fff'; lg.strokeRect(X(u) - 4, Y(v) - 4, 8, 8);
+			}
+		}
+		// 6. every corner gets its arc once its legs are long enough on screen; the larger ones also get their angle in degrees.
+		// Coming closer brings out more of them.
+		if (gn > 0) {
+			lg.setLineDash([]); lg.lineWidth = 1.2; lg.strokeStyle = '#fff';
+			lg.font = '10px ui-monospace, Menlo, monospace'; lg.textBaseline = 'middle';
+			const taken = new Set<string>(); let arcs = 0, labels = 0;
+			for (const c of corners) {
+				const leg = c.leg * r.h;
+				if (leg < 24 || arcs > 320) break;
+				const x = X(c.u), y = Y(c.v);
+				if (x < -10 || x > W + 10 || y < -10 || y > H + 10) continue;
+				arcs++;
+				const rad = Math.min(16, leg * 0.3);
+				let d = c.a1 - c.a0; while (d > Math.PI) d -= Math.PI * 2; while (d < -Math.PI) d += Math.PI * 2;
+				lg.globalAlpha = al * gn * 0.95; lg.beginPath(); lg.arc(x, y, rad, c.a0, c.a0 + d, d < 0); lg.stroke();
+				if (leg < 70 || labels >= 26) continue;
+				const cell = `${Math.round(x / 64)}|${Math.round(y / 26)}`;
+				if (taken.has(cell)) continue;
+				taken.add(cell); labels++;
+				const mid = c.a0 + d / 2, t = `${Math.round(c.deg)}°`, tw = lg.measureText(t).width, tx = x + Math.cos(mid) * (rad + 14) - tw / 2, ty = y + Math.sin(mid) * (rad + 14);
+				lg.fillStyle = '#0b0b0b'; lg.fillRect(tx - 4, ty - 8, tw + 8, 16);
+				lg.fillStyle = '#fff'; lg.fillText(t, tx, ty + 0.5);
+			}
+		}
+		// 7. the vanishing point: the lime lines carry on to it
+		if (geo.vp) {
+			const g = ss(0.06, 0.12, p), [vu, vv] = geo.vp, vx = X(vu), vy = Y(vv);
+			if (g > 0) {
+				for (const [x1, y1, x2, y2, v] of geo.l) {
+					if (!v) continue;
+					const near = Math.hypot(x1 - vu, y1 - vv) < Math.hypot(x2 - vu, y2 - vv) ? [x1, y1] : [x2, y2];
+					stroke(X(near[0]), Y(near[1]), X(near[0] + (vu - near[0]) * g), Y(near[1] + (vv - near[1]) * g), '#c6ff00', al * 0.7, [5, 6], 1.5);
+				}
+				lg.setLineDash([]); lg.globalAlpha = al * g; lg.strokeStyle = '#c6ff00'; lg.lineWidth = 1.5;
+				lg.strokeRect(vx - 7, vy - 7, 14, 14);
+				lg.beginPath(); lg.moveTo(vx - 14, vy); lg.lineTo(vx + 14, vy); lg.moveTo(vx, vy - 14); lg.lineTo(vx, vy + 14); lg.stroke();
+			}
+		}
+		lg.setLineDash([]); lg.globalAlpha = 1;
+	}
+	sheet.querySelectorAll<HTMLButtonElement>('.st-tog').forEach((b) => b.addEventListener('click', () => {
+		const on2 = b.getAttribute('aria-pressed') !== 'true';
+		b.setAttribute('aria-pressed', String(on2));
+		if (b.dataset.t === 'lines') { linesOn = on2; key4.hidden = !on2 || !geo; } else depthOn = on2;
+		b.blur();
+	}));
 	let lastTxt = '';
 	function tripFrame() {
 		if (!on) { tripRaf = 0; return; }
@@ -342,7 +590,8 @@ export function attachStudy() {
 		const op = t < 0.5 ? a.w * (1 - ss(0.04, 0.5, t)) : b.w * ss(0.5, 0.96, t);
 		const at = t < 0.5 ? a : b, n = t < 0.5 ? s : s + 1;
 		if (at.fx && at.fx !== tripFx) { tripFx = at.fx; tripStudio?.set(lookOf(tripFx, src, true)); }
-		fxc.style.opacity = op.toFixed(3);
+		layers(r, p, op);
+		fxc.style.opacity = (op * (1 - showD)).toFixed(3);
 		// the cursor is a round window onto the plain photo
 		// it follows the cursor softly and fades in and out
 		lens.x += (mouse.px - lens.x) * (still ? 1 : 0.12); lens.y += (mouse.py - lens.y) * (still ? 1 : 0.12); lens.a += ((mouse.in ? 1 : 0) - lens.a) * (still ? 1 : 0.08);
@@ -358,7 +607,7 @@ export function attachStudy() {
 			lastTxt = txt;
 			pct.textContent = `${(p * 100).toFixed(1)}%`;
 			if (at.w) { numB.textContent = String(n).padStart(2, '0'); numI.textContent = ` / ${String(keys.length - 2).padStart(2, '0')}`; }
-			read.textContent = `x ${cam.u.toFixed(2)} / y ${cam.v.toFixed(2)} / ${cam.z.toFixed(1)}x${at.w && op > 0.3 ? ` / ${nameOf(at.fx)}` : ''}`;
+			read.textContent = `x ${cam.u.toFixed(2)} / y ${cam.v.toFixed(2)} / ${cam.z.toFixed(1)}x${depthPx ? ` / ${uk ? 'глибина' : 'depth'} ${(1 - depthAt(clamp(cam.u, 0, 1), clamp(cam.v, 0, 1))).toFixed(2)}` : ''}${at.w && op > 0.3 ? ` / ${nameOf(at.fx)}` : ''}`;
 			const W = view.clientWidth, l = clamp(-r.x / r.w, 0, 1), tp = clamp(-r.y / r.h, 0, 1), rt = clamp((W - r.x) / r.w, 0, 1), bt = clamp((H - r.y) / r.h, 0, 1);
 			camBox.style.cssText = `left:${l * 100}%;top:${tp * 100}%;width:${(rt - l) * 100}%;height:${(bt - tp) * 100}%`;
 			dots.querySelectorAll<HTMLElement>('b').forEach((d) => d.classList.toggle('on', at.w > 0 && Number(d.dataset.i) === n));
