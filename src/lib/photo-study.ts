@@ -293,6 +293,7 @@ export function attachStudy() {
 	interface Key { u: number; v: number; z: number; w: number; fx: FxId }
 	let keys: Key[] = [], tripStudio: ReturnType<typeof mountStudio> | null = null, tripFx = '', tripRaf = 0;
 	const cam = { u: 0.5, v: 0.5, z: 1 }, mouse = { x: 0.5, y: 0.5, px: 0, py: 0, in: false }, lens = { x: 0, y: 0, a: 0 };
+	let roll = 0;
 	const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 	const place = (nw: number, nh: number) => {
 		const W = view.clientWidth, H = view.clientHeight;
@@ -302,7 +303,7 @@ export function attachStudy() {
 		const x = w >= W ? clamp(W / 2 - cam.u * w, W - w, 0) : (W - w) / 2, y = h >= H ? clamp(H / 2 - cam.v * h, H - h, 0) : (H - h) / 2;
 		return { x, y, w, h };
 	};
-	const segH = () => sheet.clientHeight * 1.4;
+	const segH = () => sheet.clientHeight * 1.2;
 	function tripSize() {
 		view.style.height = `${sheet.clientHeight}px`;
 		trip.style.height = `${sheet.clientHeight + Math.max(1, keys.length - 1) * segH()}px`;
@@ -412,11 +413,11 @@ void main() {
 		}).catch(() => {});
 	}
 	const depthAt = (u: number, v: number) => depthPx ? depthPx.d[(Math.min(depthPx.h - 1, Math.floor(v * depthPx.h)) * depthPx.w + Math.min(depthPx.w - 1, Math.floor(u * depthPx.w))) * 4] / 255 : -1;
-	function layers(r: { x: number; y: number; w: number; h: number }, p: number, op: number) {
+	function layers(r: { x: number; y: number; w: number; h: number }, p: number, op: number, full: number) {
 		const W = view.clientWidth, H = view.clientHeight, dpr = Math.min(window.devicePixelRatio || 1, 2), cw = Math.round(W * dpr), ch = Math.round(H * dpr);
 		for (const c of [dc, lc]) if (c.width !== cw || c.height !== ch) { c.width = cw; c.height = ch; }
 		// depth
-		showD += ((depthOn ? 1 : 0) - showD) * (still ? 1 : 0.1);
+		showD += ((depthOn ? full : 0) - showD) * (still ? 1 : 0.14);
 		if (gl && texP && depthFor === src) {
 			const vx = (cam.u - par.u) * r.w, vy = (cam.v - par.v) * r.h; par.u = cam.u; par.v = cam.v;
 			par.x += ((mouse.in ? (0.5 - mouse.x) * 44 : 0) + clamp(vx * 3.5, -60, 60) - par.x) * 0.1;
@@ -428,11 +429,12 @@ void main() {
 			dc.style.opacity = '1';
 		}
 		// lines
-		const sig = `${linesOn}|${geo ? 1 : 0}|${src}|${cw}|${ch}|${r.x.toFixed(1)}|${r.y.toFixed(1)}|${r.w.toFixed(1)}|${p.toFixed(4)}|${op.toFixed(2)}`;
+		lc.style.opacity = full.toFixed(3);
+		const sig = full < 0.01 ? 'off' : `${linesOn}|${geo ? 1 : 0}|${src}|${cw}|${ch}|${r.x.toFixed(1)}|${r.y.toFixed(1)}|${r.w.toFixed(1)}|${p.toFixed(4)}|${op.toFixed(2)}`;
 		if (sig === drawn) return;
 		drawn = sig;
 		lg.setTransform(dpr, 0, 0, dpr, 0, 0); lg.clearRect(0, 0, W, H);
-		if (!linesOn || !geo) return;
+		if (!linesOn || !geo || full < 0.01) return;
 		const al = 0.6 + 0.4 * (1 - op), X = (u: number) => r.x + u * r.w, Y = (v: number) => r.y + v * r.h;
 		const stroke = (x1: number, y1: number, x2: number, y2: number, col: string, a: number, dash: number[] = [], wd = 2) => {
 			lg.setLineDash(dash);
@@ -571,26 +573,40 @@ void main() {
 		b.blur();
 	}));
 	let lastTxt = '';
+	const togs = [...sheet.querySelectorAll<HTMLButtonElement>('.st-tog')];
 	function tripFrame() {
 		if (!on) { tripRaf = 0; return; }
 		tripRaf = requestAnimationFrame(tripFrame);
 		const H = sheet.clientHeight, range = trip.offsetHeight - H, segs = keys.length - 1;
 		if (segs < 1 || range <= 0 || sheet.scrollTop > trip.offsetHeight || !plain.naturalWidth) return;
-		const p = clamp(sheet.scrollTop / range, 0, 1), s = Math.min(Math.floor(p * segs), segs - 1), t = p * segs - s, a = keys[s], b = keys[s + 1], e = t * t * t * (t * (t * 6 - 15) + 10);
+		const p = clamp(sheet.scrollTop / range, 0, 1), s = Math.min(Math.floor(p * segs), segs - 1), t = p * segs - s, a = keys[s], b = keys[s + 1];
+		// the whole photo holds still at both ends of the journey: that is where its lines and depth are read
+		const tt = !a.w && b.w ? clamp((t - 0.4) / 0.6, 0, 1) : a.w && !b.w ? clamp(t / 0.6, 0, 1) : t, e = tt * tt * tt * (tt * (tt * 6 - 15) + 10);
 		// between two marks the camera pulls back a little, then dives again
-		const dip = a.w && b.w ? 1 - 0.32 * Math.sin(Math.PI * e) : 1;
+		const dip = a.w && b.w ? 1 - 0.52 * Math.sin(Math.PI * e) : 1;
 		let tu = a.u + (b.u - a.u) * e, tv = a.v + (b.v - a.v) * e;
 		const tz = Math.exp(Math.log(a.z) + (Math.log(b.z) - Math.log(a.z)) * e) * dip;
 		if (mouse.in && !still) { tu += ((mouse.x - 0.5) * 0.05) / tz; tv += ((mouse.y - 0.5) * 0.05) / tz; }
-		const ease = still ? 1 : 0.09;
+		const ease = still ? 1 : 0.14;
+		// the camera banks into each move and levels out on arrival
+		const bank = still ? 0 : clamp((b.u - a.u) * 6, -1, 1) * 3.2 * Math.sin(Math.PI * e);
+		roll += (bank - roll) * ease;
 		cam.u += (tu - cam.u) * ease; cam.v += (tv - cam.v) * ease; cam.z += (tz - cam.z) * ease;
 		const r = place(plain.naturalWidth, plain.naturalHeight);
 		if (!r) return;
-		plain.style.transform = `translate(${r.x}px, ${r.y}px) scale(${r.w / plain.naturalWidth})`;
-		const op = t < 0.5 ? a.w * (1 - ss(0.04, 0.5, t)) : b.w * ss(0.5, 0.96, t);
+		// every layer turns together, scaled just enough that the corners stay covered
+		const W2 = view.clientWidth, ra = (roll * Math.PI) / 180, cover = Math.cos(ra) + Math.max(W2 / H, H / W2) * Math.sin(Math.abs(ra));
+		const turn = Math.abs(roll) > 0.01 ? `rotate(${roll.toFixed(3)}deg) scale(${cover.toFixed(4)})` : '';
+		plain.style.transform = `${turn ? `translate(${W2 / 2}px, ${H / 2}px) ${turn} translate(${-W2 / 2}px, ${-H / 2}px) ` : ''}translate(${r.x}px, ${r.y}px) scale(${r.w / plain.naturalWidth})`;
+		fxc.style.transform = dc.style.transform = lc.style.transform = turn;
+		const op = t < 0.5 ? a.w * (1 - ss(0.2, 0.5, t)) : b.w * ss(0.5, 0.8, t);
 		const at = t < 0.5 ? a : b, n = t < 0.5 ? s : s + 1;
 		if (at.fx && at.fx !== tripFx) { tripFx = at.fx; tripStudio?.set(lookOf(tripFx, src, true)); }
-		layers(r, p, op);
+		// lines and depth belong to the whole photo: they draw in over it at the start, wait at the end, and leave as the camera dives
+		const full = 1 - ss(1.03, 1.3, cam.z), lp = s === 0 && b.w ? 0.17 * clamp(t / 0.34, 0, 1) : 1;
+		layers(r, lp, op, full);
+		togs.forEach((el) => { el.style.opacity = full.toFixed(3); el.style.pointerEvents = full > 0.5 ? '' : 'none'; });
+		key4.style.opacity = full.toFixed(3);
 		fxc.style.opacity = (op * (1 - showD)).toFixed(3);
 		// the cursor is a round window onto the plain photo
 		// it follows the cursor softly and fades in and out
@@ -629,7 +645,7 @@ void main() {
 		sheet.classList.remove('on'); dlg!.classList.remove('studying', 'deep'); loupe.hidden = true;
 		(pic as HTMLElement).focus({ preventScroll: true });
 	}
-	const lead = () => { show(); sheet.scrollTo({ top: segH(), behavior: still ? 'auto' : 'smooth' }); };
+	const lead = () => { show(); sheet.scrollTo({ top: segH() * 0.36, behavior: still ? 'auto' : 'smooth' }); };
 	open.addEventListener('click', lead);
 	dlg.addEventListener('close', () => { close(); pieces.forEach(drop); pieces = []; key = ''; });
 	dlg.addEventListener('cancel', (e) => { if (on) { e.preventDefault(); close(); } });
