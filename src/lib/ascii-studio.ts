@@ -825,6 +825,13 @@ export function mountStudio(canvas: HTMLCanvasElement, initial: Look, onFrame?: 
 		get look() { return { ...look }; },
 		hold(on: boolean) { hold = on; },
 		redraw() { dirty = true; render(); },
+		// take the photo's new place and draw it now, inside the caller's frame, so a caller that moves the canvas itself stays in step
+		refit() {
+			if (!fit) return;
+			const f = photo.img ? fit(photo.img.naturalWidth, photo.img.naturalHeight) : null;
+			fitKey = f ? `${f.x},${f.y},${f.w},${f.h}` : ''; F = f; dirty = false;
+			if (photo.img && F && photo.w > 0) render(); else ctx.clearRect(0, 0, W, H);
+		},
 		destroy() { cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); mo.disconnect(); window.removeEventListener('pointermove', move); document.documentElement.removeEventListener('pointerleave', leave); },
 	};
 }

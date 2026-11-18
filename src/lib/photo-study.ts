@@ -294,6 +294,12 @@ export function attachStudy() {
 	let keys: Key[] = [], tripStudio: ReturnType<typeof mountStudio> | null = null, tripFx = '', tripRaf = 0;
 	const cam = { u: 0.5, v: 0.5, z: 1 }, mouse = { x: 0.5, y: 0.5, px: 0, py: 0, in: false }, lens = { x: 0, y: 0, a: 0 };
 	let roll = 0;
+	// On a phone the journey is shorter per stop and the camera keeps closer to the finger.
+	const touch = matchMedia('(pointer: coarse)').matches;
+	// The effect is costly to draw, so it is drawn for one camera position (the shot) and then moved and scaled with the camera
+	// by the compositor; a fresh shot is drawn a few times a second while the camera moves, and once more when it comes to rest.
+	let shot: { x: number; y: number; w: number; h: number } | null = null, shotAt = 0;
+	const SHOT_GAP = touch ? 120 : 34;
 	const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 	const place = (nw: number, nh: number) => {
 		const W = view.clientWidth, H = view.clientHeight;
@@ -303,7 +309,7 @@ export function attachStudy() {
 		const x = w >= W ? clamp(W / 2 - cam.u * w, W - w, 0) : (W - w) / 2, y = h >= H ? clamp(H / 2 - cam.v * h, H - h, 0) : (H - h) / 2;
 		return { x, y, w, h };
 	};
-	const segH = () => sheet.clientHeight * 1.2;
+	const segH = () => sheet.clientHeight * (touch ? 0.85 : 1.2);
 	function tripSize() {
 		view.style.height = `${sheet.clientHeight}px`;
 		trip.style.height = `${sheet.clientHeight + Math.max(1, keys.length - 1) * segH()}px`;
@@ -316,7 +322,7 @@ export function attachStudy() {
 		depthLoad();
 		tripFx = keys[1].fx;
 		if (tripStudio) tripStudio.set(lookOf(tripFx, src, true));
-		else tripStudio = mountStudio(fxc, lookOf(tripFx, src, true), undefined, place);
+		else tripStudio = mountStudio(fxc, lookOf(tripFx, src, true), undefined, () => shot);
 		dots.replaceChildren(...pts.map(([u, v], i) => { const d = document.createElement('b'); d.style.left = `${u * 100}%`; d.style.top = `${v * 100}%`; d.dataset.i = String(i + 1); return d; }));
 		cam.u = cam.v = 0.5; cam.z = 1;
 		tripSize();
@@ -414,7 +420,7 @@ void main() {
 	}
 	const depthAt = (u: number, v: number) => depthPx ? depthPx.d[(Math.min(depthPx.h - 1, Math.floor(v * depthPx.h)) * depthPx.w + Math.min(depthPx.w - 1, Math.floor(u * depthPx.w))) * 4] / 255 : -1;
 	function layers(r: { x: number; y: number; w: number; h: number }, p: number, op: number, full: number) {
-		const W = view.clientWidth, H = view.clientHeight, dpr = Math.min(window.devicePixelRatio || 1, 2), cw = Math.round(W * dpr), ch = Math.round(H * dpr);
+		const W = view.clientWidth, H = view.clientHeight, dpr = Math.min(window.devicePixelRatio || 1, touch ? 1.5 : 2), cw = Math.round(W * dpr), ch = Math.round(H * dpr);
 		for (const c of [dc, lc]) if (c.width !== cw || c.height !== ch) { c.width = cw; c.height = ch; }
 		// depth
 		showD += ((depthOn ? full : 0) - showD) * (still ? 1 : 0.14);
@@ -587,7 +593,7 @@ void main() {
 		let tu = a.u + (b.u - a.u) * e, tv = a.v + (b.v - a.v) * e;
 		const tz = Math.exp(Math.log(a.z) + (Math.log(b.z) - Math.log(a.z)) * e) * dip;
 		if (mouse.in && !still) { tu += ((mouse.x - 0.5) * 0.05) / tz; tv += ((mouse.y - 0.5) * 0.05) / tz; }
-		const ease = still ? 1 : 0.14;
+		const ease = still ? 1 : touch ? 0.22 : 0.14;
 		// the camera banks into each move and levels out on arrival
 		const bank = still ? 0 : clamp((b.u - a.u) * 6, -1, 1) * 3.2 * Math.sin(Math.PI * e);
 		roll += (bank - roll) * ease;
@@ -598,10 +604,15 @@ void main() {
 		const W2 = view.clientWidth, ra = (roll * Math.PI) / 180, cover = Math.cos(ra) + Math.max(W2 / H, H / W2) * Math.sin(Math.abs(ra));
 		const turn = Math.abs(roll) > 0.01 ? `rotate(${roll.toFixed(3)}deg) scale(${cover.toFixed(4)})` : '';
 		plain.style.transform = `${turn ? `translate(${W2 / 2}px, ${H / 2}px) ${turn} translate(${-W2 / 2}px, ${-H / 2}px) ` : ''}translate(${r.x}px, ${r.y}px) scale(${r.w / plain.naturalWidth})`;
-		fxc.style.transform = dc.style.transform = lc.style.transform = turn;
+		dc.style.transform = lc.style.transform = turn;
 		const op = t < 0.5 ? a.w * (1 - ss(0.2, 0.5, t)) : b.w * ss(0.5, 0.8, t);
 		const at = t < 0.5 ? a : b, n = t < 0.5 ? s : s + 1;
 		if (at.fx && at.fx !== tripFx) { tripFx = at.fx; tripStudio?.set(lookOf(tripFx, src, true)); }
+		// the effect canvas: a new shot when the old one has drifted and enough time has passed, otherwise the old one carried along
+		const now = performance.now(), off = !shot || Math.abs(shot.x - r.x) + Math.abs(shot.y - r.y) + Math.abs(shot.w - r.w) > 0.5;
+		if (off && (!shot || (op > 0.01 && now - shotAt > SHOT_GAP))) { shot = { ...r }; shotAt = now; tripStudio?.refit(); }
+		const sk = shot ? r.w / shot.w : 1, sx = shot ? r.x - shot.x * sk : 0, sy = shot ? r.y - shot.y * sk : 0;
+		fxc.style.transform = `${turn ? `translate(${W2 / 2}px, ${H / 2}px) ${turn} translate(${-W2 / 2}px, ${-H / 2}px) ` : ''}translate(${sx.toFixed(2)}px, ${sy.toFixed(2)}px) scale(${sk.toFixed(5)})`;
 		// lines and depth belong to the whole photo: they draw in over it at the start, wait at the end, and leave as the camera dives
 		const full = 1 - ss(1.03, 1.3, cam.z), lp = s === 0 && b.w ? 0.17 * clamp(t / 0.34, 0, 1) : 1;
 		layers(r, lp, op, full);
@@ -611,8 +622,8 @@ void main() {
 		// the cursor is a round window onto the plain photo
 		// it follows the cursor softly and fades in and out
 		lens.x += (mouse.px - lens.x) * (still ? 1 : 0.12); lens.y += (mouse.py - lens.y) * (still ? 1 : 0.12); lens.a += ((mouse.in ? 1 : 0) - lens.a) * (still ? 1 : 0.08);
-		const rad = Math.round(Math.min(view.clientWidth, H) * 0.19 * lens.a);
-		const m = lens.a > 0.02 && op > 0.02 ? `radial-gradient(circle ${rad}px at ${lens.x.toFixed(1)}px ${lens.y.toFixed(1)}px, transparent 0 62%, #000 100%)` : '';
+		const rad = Math.round((Math.min(view.clientWidth, H) * 0.19 * lens.a) / sk);
+		const m = lens.a > 0.02 && op > 0.02 ? `radial-gradient(circle ${rad}px at ${((lens.x - sx) / sk).toFixed(1)}px ${((lens.y - sy) / sk).toFixed(1)}px, transparent 0 62%, #000 100%)` : '';
 		fxc.style.setProperty('-webkit-mask-image', m); fxc.style.setProperty('mask-image', m);
 		num.style.opacity = (at.w ? op : 0).toFixed(3);
 		go.style.opacity = (ss(0.002, 0.012, p) * (1 - ss(0.035, 0.06, p))).toFixed(3);

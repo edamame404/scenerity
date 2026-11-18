@@ -38,6 +38,8 @@ const altEn = swapPath(path, 'en'), altUk = swapPath(path, 'uk');
 		<link rel="preload" href={incUrl} as="font" type="font/woff2" crossorigin />
 		<link rel="preload" href={lekUrl} as="font" type="font/woff2" crossorigin />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<!-- the page behind a link starts loading while the visitor hovers or begins to press it (browsers without this skip it) -->
+		<script type="speculationrules" is:inline set:html={JSON.stringify({ prefetch: [{ where: { href_matches: '/*' }, eagerness: 'moderate' }] })}></script>
 		<title>{full}</title>
 		<meta name="description" content={description} />
 		<link rel="alternate" type="application/rss+xml" title="Scenerity" href={lang === 'uk' ? '/uk/rss.xml' : '/rss.xml'} />

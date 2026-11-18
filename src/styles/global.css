@@ -177,7 +177,7 @@ dialog.lightbox.deep .bar > *, dialog.lightbox.deep .foot > * { pointer-events: 
 .study .st-key[hidden], .study .st-key span[hidden] { display: none; }
 .study .st-key span { display: inline-flex; align-items: center; gap: 6px; }
 .study .st-key i { width: 14px; height: 2px; }
-.study .st-fx { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
+.study .st-fx { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; transform-origin: 0 0; will-change: transform, opacity; }
 .study .st-hud { position: absolute; inset: 0; pointer-events: none; font: 400 11px/1.3 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; }
 .study .st-top { position: absolute; top: max(14px, env(safe-area-inset-top)); left: var(--gutter); right: var(--gutter); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .study .st-name, .study .st-read, .study .st-go { background: #0b0b0b; color: #fff; padding: 6px 8px; }

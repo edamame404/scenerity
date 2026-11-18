@@ -87,7 +87,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
 			el.append(stage);
 			el.style.setProperty('--fill', FILLS[k % FILLS.length]);
 			// a longer quote gets more scroll, within limits
-			el.style.height = `${100 + clamp(40 + words.length * 1.4, 90, 300)}vh`;
+			el.style.height = `${100 + clamp(40 + words.length * 1.4, 90, 300) * (matchMedia('(pointer: coarse)').matches ? 0.6 : 1)}vh`;
 			return { el, stage, bq, words, lit: -1 };
 		});
 		// the type is as large as lets the whole quote fit on the screen
