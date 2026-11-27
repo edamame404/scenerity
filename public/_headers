@@ -5,3 +5,7 @@
 # Photos and their line and depth files keep their names: kept for a day, then shown from the cache while a fresh copy is fetched.
 /photos/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
+
+# The portfolio is shared by link only: keep it and its files out of search results.
+/portfolio/*
+  X-Robots-Tag: noindex, nofollow, noarchive
