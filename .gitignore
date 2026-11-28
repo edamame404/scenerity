@@ -31,3 +31,6 @@ originals/
 .dev.vars*
 !.dev.vars.example
 !.env.example
+
+# Unlisted job-search portfolio: kept out of git, deployed from this folder (source: ~/career/portfolio)
+public/portfolio/
