@@ -16,6 +16,7 @@ export const swapPath = (pathname: string, to: Lang) => {
 const ui = {
 	en: {
 		photographs: 'Photographs',
+		collages: 'Collages',
 		thoughts: 'Thoughts',
 		about: 'About',
 		quotes: 'Quotes',
@@ -90,6 +91,7 @@ const ui = {
 	},
 	uk: {
 		photographs: 'Фотографії',
+		collages: 'Колажі',
 		thoughts: 'Думки',
 		about: 'Про мене',
 		quotes: 'Цитати',

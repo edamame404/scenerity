@@ -25,9 +25,7 @@ const thoughtsUk = defineCollection({
 	}),
 });
 
-const series = defineCollection({
-	loader: glob({ pattern: '**/*.json', base: './src/content/series' }),
-	schema: z.object({
+const album = z.object({
 		title: z.string(),
 		date: z.coerce.date(),
 		dateEnd: z.coerce.date().optional(),
@@ -56,7 +54,10 @@ const series = defineCollection({
 				uk: z.object({ alt: z.string(), caption: z.string() }).optional(),
 			}),
 		),
-	}),
-});
+	});
 
-export const collections = { thoughts, thoughtsUk, series };
+const series = defineCollection({ loader: glob({ pattern: '**/*.json', base: './src/content/series' }), schema: album });
+// the Collages page (/collages/) is one album of its own, kept apart from the photo series
+const collages = defineCollection({ loader: glob({ pattern: '**/*.json', base: './src/content/collages' }), schema: album });
+
+export const collections = { thoughts, thoughtsUk, series, collages };

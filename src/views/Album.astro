@@ -13,7 +13,9 @@ export async function getStaticPaths() {
 	const all = await getCollection('series', (e) => !e.data.draft);
 	return all.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
-const { entry } = Astro.props;
+// kind 'collages' is the Collages page: one album with no trail, gear list, dates or specimen marks
+const { entry, kind = 'series' } = Astro.props;
+const art = kind === 'collages';
 const pick = <T,>(opts: T[], key: string) => opts[[...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % opts.length];
 const shadows = ['w'];       // window light, for every photo series (the index page has the flowers)
 const s = entry.data;
@@ -39,16 +41,16 @@ const items = photos.map((p) => ({
 	tile: `/photos/${entry.id}/${p.file}-tile.webp`,
 	alt: (uk ? p.uk?.alt : undefined) ?? p.alt,
 	caption: (uk ? p.uk?.caption : undefined) ?? p.caption,
-	place: (() => { const m = photoMeta(s, p); return [tr(lang, p.spot), tr(lang, p.place ?? m.city[0]), m.camera.join(', '), m.lenses.join(', '), m.film.join(', '), m.year.join(', ')].filter(Boolean).join(' / '); })(),
+	place: art ? '' : (() => { const m = photoMeta(s, p); return [tr(lang, p.spot), tr(lang, p.place ?? m.city[0]), m.camera.join(', '), m.lenses.join(', '), m.film.join(', '), m.year.join(', ')].filter(Boolean).join(' / '); })(),
 }));
 ---
 <Base title={title} description={summary} shadows={shadows}>
-	<div class="wrap">
+	<div class="wrap" data-kind={kind}>
 		<div class="lab-head">
-			<div class="label crumb"><a href={href(lang, '/street-photography/')}>{L.streetTitle}</a> / {dateLabel ?? fmtRange(s.date, s.dateEnd)}{s.place ? ` / ${tr(lang, s.place)}` : ''}</div>
+			{!art && <div class="label crumb"><a href={href(lang, '/street-photography/')}>{L.streetTitle}</a> / {dateLabel ?? fmtRange(s.date, s.dateEnd)}{s.place ? ` / ${tr(lang, s.place)}` : ''}</div>}
 			<h1>{title}</h1>
 			<p>{summary}</p>
-			{(meta.country.length + meta.camera.length + meta.lenses.length + meta.film.length > 0) && (
+			{!art && (meta.country.length + meta.camera.length + meta.lenses.length + meta.film.length > 0) && (
 				<dl class="gear">
 					{meta.country.length > 0 && <div><dt>{meta.country.length > 1 ? L.countries : L.country}</dt><dd>{meta.country.map((c) => tr(lang, c)).join(', ')}</dd></div>}
 					{meta.camera.length > 0 && <div><dt>{meta.camera.length > 1 ? L.cameras : L.camera}</dt><dd>{meta.camera.join(', ')}</dd></div>}
@@ -90,7 +92,7 @@ const items = photos.map((p) => ({
 			<div class="bar">
 				<span class="label" id="lb-count"></span>
 				<div class="tools">
-					<button type="button" id="lb-spec" aria-pressed="false" title={uk ? 'Показати або сховати мітки зразка' : 'Show or hide the specimen marks'}>{uk ? 'Мітки' : 'Specimen'}</button>
+					{!art && <button type="button" id="lb-spec" aria-pressed="false" title={uk ? 'Показати або сховати мітки зразка' : 'Show or hide the specimen marks'}>{uk ? 'Мітки' : 'Specimen'}</button>}
 					<button type="button" id="lb-out" aria-label={L.zoomOut}>-</button>
 					<button type="button" id="lb-in" aria-label={L.zoomIn}>+</button>
 					<button type="button" id="lb-full">{L.fullscreen}</button>
@@ -300,8 +302,11 @@ const items = photos.map((p) => ({
 	<script>
 		import { attachViewFx, attachTileFx } from '../lib/view-fx';
 		attachViewFx();
-		attachTileFx();
-		// the photo study is on trial: local preview only
-		import('../lib/photo-study').then((m) => m.attachStudy());
+		// collages stay as they are: no mark placing and no photo study
+		if (!document.querySelector('.wrap[data-kind="collages"]')) {
+			attachTileFx();
+			// the photo study is on trial: local preview only
+			import('../lib/photo-study').then((m) => m.attachStudy());
+		}
 	</script>
 </Base>

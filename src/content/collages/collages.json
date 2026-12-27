@@ -1,0 +1,65 @@
+{
+	"title": "Collages",
+	"date": "2026-12-27",
+	"summary": "Paper collages, cut and glued by hand.",
+	"uk": {
+		"title": "Колажі",
+		"summary": "Паперові колажі, вирізані та склеєні вручну."
+	},
+	"photos": [
+		{
+			"file": "01-parking-lot",
+			"alt": "A dog in white goggles sits in a black-and-white Porsche race car numbered 25, a cocktail glass on the door and a disco ball in the corner, on a pink background. Cut-out text reads: Where is the “parking lot”?",
+			"caption": "Where is the “parking lot”?",
+			"uk": {
+				"alt": "Пес у білих окулярах сидить у чорно-білому гоночному Porsche з номером 25, на дверцятах келих із коктейлем, у кутку дискокуля, тло рожеве. Вирізаний напис: Where is the “parking lot”?",
+				"caption": "Where is the “parking lot”?"
+			}
+		},
+		{
+			"file": "02-imprisoned-society",
+			"alt": "A black-and-white photo of a man in a work uniform, seen from the neck down, reaching to a time clock on the wall. Chihiro and No-Face from Spirited Away sit on top of the clock in colour. A typed strip reads: an imprisoned society,",
+			"caption": "An imprisoned society",
+			"uk": {
+				"alt": "Чорно-біле фото чоловіка в робочій формі, видно від шиї донизу, він тягнеться до табельного годинника на стіні. На годиннику сидять кольорові Тіхіро й Безликий із «Віднесених привидами». Надрукована смужка: an imprisoned society,",
+				"caption": "An imprisoned society"
+			}
+		},
+		{
+			"file": "03-do-not-make-america-again",
+			"alt": "Black-and-white cut-out dancers leap across a green field under a turquoise sky full of falling rockets. A headline strip reads: Do not make America again!",
+			"caption": "Do not make America again!",
+			"uk": {
+				"alt": "Вирізані чорно-білі танцівниці стрибають зеленим полем під бірюзовим небом, з якого падають ракети. Смужка із заголовком: Do not make America again!",
+				"caption": "Do not make America again!"
+			}
+		},
+		{
+			"file": "04-lupine-field",
+			"alt": "A black-and-white collage: blurred upside-down figures above a field of lupines, with silver foil shapes, rhinestones and burnt matches glued on top",
+			"caption": "Untitled",
+			"uk": {
+				"alt": "Чорно-білий колаж: розмиті перевернуті постаті над полем люпинів, зверху наклеєні срібні фігури з фольги, стрази й обгорілі сірники",
+				"caption": "Без назви"
+			}
+		},
+		{
+			"file": "05-pouring-clouds",
+			"alt": "A man crouching on a hand-drawn black-and-white pattern pours rhinestones from a sack into a mass of clouds. A car wing mirror in the corner shows a desert road",
+			"caption": "Untitled",
+			"uk": {
+				"alt": "Чоловік навпочіпки на мальованому чорно-білому візерунку висипає стрази з мішка в купу хмар. У кутку автомобільне дзеркало з пустельною дорогою",
+				"caption": "Без назви"
+			}
+		},
+		{
+			"file": "06-paper-sun",
+			"alt": "A boy in a striped T-shirt, cut from a black-and-white photo, reaches towards a white paper sun with a drawn face, over a fragment of a classical painting of a torso. A small cartoon mole waves in the corner",
+			"caption": "Untitled",
+			"uk": {
+				"alt": "Хлопчик у смугастій футболці, вирізаний із чорно-білого фото, тягнеться до білого паперового сонця з намальованим обличчям на тлі фрагмента класичної картини з торсом. У кутку махає маленький мультяшний кріт",
+				"caption": "Без назви"
+			}
+		}
+	]
+}

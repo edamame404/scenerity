@@ -23,6 +23,7 @@ const full = title ? `${title} / Scenerity` : 'Scenerity';
 const path = Astro.url.pathname;
 const nav = [
 	[href(lang, '/street-photography/'), L.photographs],
+	[href(lang, '/collages/'), L.collages],
 	// the Quotes page joins the menu once it has quotes (src/data/quotes.txt)
 	...(quotes.length ? [[href(lang, '/quotes/'), L.quotes]] : []),
 	[href(lang, '/about/'), L.about],
