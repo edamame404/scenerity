@@ -768,7 +768,9 @@ export function mountStudio(canvas: HTMLCanvasElement, initial: Look, onFrame?: 
 		if (!hold && !reduced) t += dt;
 		// a still photo with no motion and no pointer is drawn once, then again only when something changes
 		const live = (!hold && !reduced && (look.source !== 'photo' || look.motion !== 'still' || look.wind > 0)) || !!pTarget || !!pointer;
-		if (!live && !dirty) return;
+		// a canvas that is styled out of sight (the home page's ASCII curtain behind the cloth) is drawn once, so the cursor mark
+		// has its light values, and then left alone: redrawing a full screen nobody sees cost most of every frame
+		if (unseen ? !dirty : !live && !dirty) return;
 		dirty = false;
 		fpsAvg = fpsAvg * 0.9 + (dt ? 1 / dt : 24) * 0.1;
 		// a photo that has not been read yet draws nothing, so the plain picture underneath shows instead of a block of ink
@@ -781,6 +783,7 @@ export function mountStudio(canvas: HTMLCanvasElement, initial: Look, onFrame?: 
 	const ro = new ResizeObserver(() => layout());
 	ro.observe(canvas);
 	const io = new IntersectionObserver((e) => { visible = e[0]?.isIntersecting ?? true; });
+	const unseen = getComputedStyle(canvas).visibility === 'hidden';
 	io.observe(canvas);
 	const mo = new MutationObserver(() => { atlasKey = ''; dirty = true; });
 	mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'lang'] });
