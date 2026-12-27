@@ -170,11 +170,11 @@ export const t = (lang: Lang) => ui[lang];
 
 const countries: Record<string, string> = {
 	Austria: 'Австрія', France: 'Франція', Italy: 'Італія', Monaco: 'Монако', Poland: 'Польща',
-	Slovakia: 'Словаччина', Spain: 'Іспанія', Ukraine: 'Україна',
+	Slovakia: 'Словаччина', Spain: 'Іспанія', Switzerland: 'Швейцарія', Ukraine: 'Україна',
 };
 const places: Record<string, string> = {
 	Barcelona: 'Барселона', Bratislava: 'Братислава', "Cap d'Antibes": 'Мис Антіб', "Côte d'Azur": 'Лазурний берег', Dolomites: 'Доломіти',
-	Florence: 'Флоренція', Lviv: 'Львів', Malaga: 'Малага', Menton: 'Ментона', Milan: 'Мілан', Monaco: 'Монако',
+	Florence: 'Флоренція', Geneva: 'Женева', Lviv: 'Львів', Malaga: 'Малага', Menton: 'Ментона', Milan: 'Мілан', Monaco: 'Монако',
 	Nice: 'Ніцца', Odesa: 'Одеса', Rome: 'Рим', 'Roquebrune-Cap-Martin': 'Рокбрюн-Кап-Мартен', Sanremo: 'Сан-Ремо',
 	Truskavets: 'Трускавець', Tuscany: 'Тоскана', Venice: 'Венеція', Vienna: 'Відень', 'Villefranche-sur-Mer': 'Вільфранш-сюр-Мер',
 	Warsaw: 'Варшава',
