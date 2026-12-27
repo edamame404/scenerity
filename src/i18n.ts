@@ -173,7 +173,7 @@ const countries: Record<string, string> = {
 	Slovakia: 'Словаччина', Spain: 'Іспанія', Ukraine: 'Україна',
 };
 const places: Record<string, string> = {
-	Barcelona: 'Барселона', Bratislava: 'Братислава', "Côte d'Azur": 'Лазурний берег', Dolomites: 'Доломіти',
+	Barcelona: 'Барселона', Bratislava: 'Братислава', "Cap d'Antibes": 'Мис Антіб', "Côte d'Azur": 'Лазурний берег', Dolomites: 'Доломіти',
 	Florence: 'Флоренція', Lviv: 'Львів', Malaga: 'Малага', Menton: 'Ментона', Milan: 'Мілан', Monaco: 'Монако',
 	Nice: 'Ніцца', Odesa: 'Одеса', Rome: 'Рим', 'Roquebrune-Cap-Martin': 'Рокбрюн-Кап-Мартен', Sanremo: 'Сан-Ремо',
 	Truskavets: 'Трускавець', Tuscany: 'Тоскана', Venice: 'Венеція', Vienna: 'Відень', 'Villefranche-sur-Mer': 'Вільфранш-сюр-Мер',

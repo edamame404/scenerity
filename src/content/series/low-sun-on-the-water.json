@@ -1,7 +1,7 @@
 {
 	"title": "Low Sun on the Water",
 	"date": "2026-09-26",
-	"dateEnd": "2026-10-02",
+	"dateEnd": "2026-10-23",
 	"place": "Côte d'Azur, Sanremo",
 	"countries": [
 		"France",
@@ -90,6 +90,72 @@
 			"uk": {
 				"alt": "Вигнутий пляж із закритими смугастими парасолями й кількома плавцями, позаду марина з щоглами",
 				"caption": "Пляж, Сан-Ремо"
+			}
+		},
+		{
+			"file": "08-swimmer-and-alps",
+			"alt": "A swimmer in a pink cap wades into the sea with arms spread, facing a bay with a city on the far shore and snow-topped Alps behind it",
+			"caption": "Into the bay",
+			"place": "Cap d'Antibes",
+			"country": "France",
+			"uk": {
+				"alt": "Плавчиня в рожевій шапочці заходить у море, розвівши руки, перед нею затока, місто на дальньому березі та засніжені Альпи",
+				"caption": "У затоку"
+			}
+		},
+		{
+			"file": "09-swimmer-and-buoys",
+			"alt": "A swimmer in a pink cap crosses a bay past a curving line of yellow buoys, with villas and umbrella pines on the shore behind",
+			"caption": "Along the buoys",
+			"place": "Cap d'Antibes",
+			"country": "France",
+			"uk": {
+				"alt": "Плавчиня в рожевій шапочці перетинає затоку повз вигнуту лінію жовтих буйків, на березі вілли та парасолькові сосни",
+				"caption": "Уздовж буйків"
+			}
+		},
+		{
+			"file": "10-two-on-the-wall",
+			"alt": "Silhouettes of a small child in a coat and an adult with a backpack on a stone wall against a pale orange sky",
+			"caption": "Two on the wall",
+			"place": "Cap d'Antibes",
+			"country": "France",
+			"uk": {
+				"alt": "Силуети малої дитини в пальті та дорослої людини з рюкзаком на кам’яному мурі на тлі блідо-помаранчевого неба",
+				"caption": "Двоє на мурі"
+			}
+		},
+		{
+			"file": "11-lookout-silhouettes",
+			"alt": "Silhouettes of people on a rocky headland at sunset: a group at a round railing, a couple, and a child with an adult",
+			"caption": "Lookout at sunset",
+			"place": "Cap d'Antibes",
+			"country": "France",
+			"uk": {
+				"alt": "Силуети людей на скелястому мисі на заході сонця: гурт біля круглого поруччя, пара, дитина з дорослим",
+				"caption": "Оглядовий майданчик на заході сонця"
+			}
+		},
+		{
+			"file": "12-spray-and-flare",
+			"alt": "Waves break against a dark cliff in the light of the setting sun, lens flare across the frame, a rope fence along the path in the corner",
+			"caption": "Spray and flare",
+			"place": "Cap d'Antibes",
+			"country": "France",
+			"uk": {
+				"alt": "Хвилі розбиваються об темну скелю у світлі призахідного сонця, через кадр відблиски об’єктива, в кутку мотузкова огорожа стежки",
+				"caption": "Бризки й відблиски"
+			}
+		},
+		{
+			"file": "13-breaking-wave",
+			"alt": "A wave bursts into golden spray in the low sun, hazy hills on the far shore",
+			"caption": "Wave in the last light",
+			"place": "Cap d'Antibes",
+			"country": "France",
+			"uk": {
+				"alt": "Хвиля розлітається золотими бризками в низькому сонці, на дальньому березі пагорби в серпанку",
+				"caption": "Хвиля в останньому світлі"
 			}
 		}
 	],
