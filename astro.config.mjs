@@ -1,6 +1,8 @@
 // @ts-check
 import { readFileSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
+import { nofollowDir } from './scripts/nofollow.mjs';
 
 // The list of pages for search engines: /sitemap.xml names one file per language, and each file holds that language's pages.
 // Written from the finished pages, so it can not miss one. Redirects and pages marked noindex stay out.
@@ -26,9 +28,16 @@ const sitemap = {
 	},
 };
 
+// Every link to another website gets rel="nofollow", in the text of articles too. The rule stands in scripts/nofollow.mjs.
+/** @type {import('astro').AstroIntegration} */
+const outside = {
+	name: 'nofollow',
+	hooks: { 'astro:build:done': ({ dir }) => void nofollowDir(fileURLToPath(dir)) },
+};
+
 // https://astro.build/config
 export default defineConfig({
-	integrations: [sitemap],
+	integrations: [sitemap, outside],
 	// the photographs section moved to /street-photography/; old links keep working
 	redirects: {
 		'/photographs': '/street-photography/',
