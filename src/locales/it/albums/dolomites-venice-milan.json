@@ -1,0 +1,110 @@
+{
+  "title": "Dolomiti, Venezia e Milano",
+  "summary": "Montagne, laghi e un canale nel Nord Italia, giugno e luglio 2024.",
+  "photos": {
+    "01-foggy-peak": {
+      "alt": "Una cima di roccia scura avvolta dalle nuvole sopra pini e foglie verdi, cielo bianco luminoso",
+      "caption": "Cima tra le nuvole"
+    },
+    "02-venice-canal": {
+      "alt": "Uno stretto canale di Venezia tra edifici rosa e di mattoni, barche ormeggiate e riflessi, cielo blu intenso",
+      "caption": "Canale a Venezia"
+    },
+    "03-dolomites-village": {
+      "alt": "Un massiccio roccioso striato di neve e mezzo coperto dalle nuvole, sopra un prato verde con baite di legno e abeti alti",
+      "caption": "Paese sotto le cime"
+    },
+    "04-storm-meadow": {
+      "alt": "Pesanti nuvole grigie sopra lo stesso massiccio roccioso, sotto un prato verde di fiori selvatici e delle baite",
+      "caption": "Temporale sul prato"
+    },
+    "05-four-friends": {
+      "alt": "Quattro donne insieme su una strada di campagna davanti alle cime, dietro di loro un prato",
+      "caption": "Quattro amiche sulla strada"
+    },
+    "06-clouds-valley": {
+      "alt": "Nuvole che scorrono in una valle boscosa, a destra una cresta rocciosa, davanti larici scuri",
+      "caption": "Nuvole nella valle"
+    },
+    "07-rock-wall": {
+      "alt": "Una ripida parete di roccia stratificata con la nebbia sulla cresta frastagliata e i pini ai suoi piedi",
+      "caption": "Parete nella nebbia"
+    },
+    "08-alpenrose": {
+      "alt": "Rododendri alpini rosa e botton d’oro gialli in un prato davanti a una parete di roccia chiara",
+      "caption": "Rododendro alpino"
+    },
+    "09-two-cows": {
+      "alt": "Due mucche con il campanaccio stese muso a muso sulla riva di un lago di montagna verde",
+      "caption": "Due mucche al lago"
+    },
+    "10-cow-by-the-lake": {
+      "alt": "Una mucca marrone con il campanaccio appeso a un collare di cuoio, sdraiata sull’erba in riva a un lago turchese, dietro una parete di roccia",
+      "caption": "Mucca in riva al lago"
+    },
+    "11-waving-from-the-boat": {
+      "alt": "Una barca a remi di legno su un lago turchese con cinque amici che salutano con la mano, dietro alte pareti di roccia e un bosco",
+      "caption": "Saluti dalla barca"
+    },
+    "12-hat-and-socks": {
+      "alt": "Una donna con un cappellino bianco e gli occhiali da sole seduta a prua di una barca di legno, dietro montagne e cielo azzurro",
+      "caption": "Cappellino e calzini"
+    },
+    "13-lake-and-mountain": {
+      "alt": "Un lago turchese con piccole barche a remi, sotto una montagna di calcare grigio e una cresta di abeti",
+      "caption": "Lago e montagna"
+    },
+    "14-white-flowers": {
+      "alt": "Camedri alpini bianchi in primo piano, dietro una valle sfocata e cime lontane",
+      "caption": "Fiori bianchi"
+    },
+    "15-three-in-the-boat": {
+      "alt": "Due donne e un uomo con cappelli e occhiali da sole in una barca di legno, l’uomo ai remi, dietro una montagna",
+      "caption": "In tre sulla barca"
+    },
+    "17-soft-flowers": {
+      "alt": "Rododendri alpini rosa e fiori gialli leggermente sfocati davanti a un piccolo lago di montagna",
+      "caption": "Fiori sfocati"
+    },
+    "18-alpenrose-lake": {
+      "alt": "Rododendri alpini rosa ben nitidi e botton d’oro gialli in un prato accanto a un lago di montagna verde, sotto un ramo di larice",
+      "caption": "Rododendri sul lago"
+    },
+    "19-sforza-courtyard": {
+      "alt": "Il cortile di un castello con una loggia a due piani bordata di mattoni, in primo piano una vasca rettangolare e un prato con un capitello di pietra",
+      "caption": "Cortile del castello"
+    },
+    "20-park-and-arch": {
+      "alt": "Un ampio prato con persone che si riposano tra alberi scuri, in fondo al parco un arco di trionfo in lontananza",
+      "caption": "Parco e arco"
+    },
+    "21-pride-at-the-arch": {
+      "alt": "Una folla fitta davanti a un palco con colonne arcobaleno, sotto un arco di trionfo con in cima un carro di bronzo",
+      "caption": "Milano Pride all’arco"
+    },
+    "22-pride-float-google": {
+      "alt": "Un carro della parata coperto di strisce arcobaleno e palloncini verdi e gialli, con delle persone sopra e la folla sotto",
+      "caption": "Carro del Pride"
+    },
+    "23-pride-float-balloons": {
+      "alt": "Un carro della parata con archi di palloncini arcobaleno sopra la folla, in primo piano il tetto di un’auto bianca della polizia",
+      "caption": "Carro e auto della polizia"
+    },
+    "24-duomo-facade": {
+      "alt": "La facciata gotica in marmo del Duomo di Milano con guglie e statue, vista dal basso contro un cielo azzurro",
+      "caption": "Duomo"
+    },
+    "25-duomo-relief": {
+      "alt": "Un rilievo scolpito nel marmo con fiori, una lepre e un fiocco in un lungo pannello incassato, visto molto di scorcio",
+      "caption": "Rilievo del Duomo"
+    },
+    "26-duomo-bronze-door": {
+      "alt": "L’alta porta di bronzo di una cattedrale con file di scene a rilievo e medaglioni quadrilobati, verde per il tempo",
+      "caption": "Porta di bronzo"
+    },
+    "27-doges-palace": {
+      "alt": "Cupole, arcate e statue intorno a un cortile di Palazzo Ducale, viste dal basso contro un cielo azzurro pallido",
+      "caption": "Palazzo Ducale"
+    }
+  }
+}

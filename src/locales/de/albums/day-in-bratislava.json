@@ -1,0 +1,98 @@
+{
+  "title": "Ein Tag in Bratislava",
+  "summary": "Ein Tag in Bratislava: eine Brücke in Form einer fliegenden Untertasse, Skulpturen am Wasser, Treppen, Schatten und Glas.",
+  "photos": {
+    "01-golfer": {
+      "alt": "Eine hohe Skulptur eines Golfers in Gelb, Rot und Blau auf einer Wiese am Wasser, darüber zieht eine Reihe Kormorane über den Himmel",
+      "caption": "Golfer und Kormorane"
+    },
+    "03-perforated-wall": {
+      "alt": "Ein rundes Gebäude mit gelochter Metallhülle neben einer geschwungenen Betonrampe, darüber schwere Wolken, schwarz-weiß",
+      "caption": "Gelochte Wand"
+    },
+    "04-embrace": {
+      "alt": "Eine glänzend weiße Skulptur zweier Figuren, die sich umarmen, in einer Galerie, an der Wand dahinter zwei Gemälde in sanften Farben",
+      "caption": "Umarmung"
+    },
+    "05-light-stripes": {
+      "alt": "Sonnenlicht fällt in Streifen durch eine Glastür auf einen dunklen Boden, mit den Schatten eines Türgriffs und von Blättern, schwarz-weiß",
+      "caption": "Lichtstreifen"
+    },
+    "06-lizard": {
+      "alt": "Eine kleine Eidechse auf einer rauen Betonkante, darüber Gras",
+      "caption": "Eidechse"
+    },
+    "09-stairs": {
+      "alt": "Eine breite Betontreppe zwischen zwei Wänden, zur Hälfte im Schatten, schwarz-weiß",
+      "caption": "Treppe und Schatten"
+    },
+    "11-frosted-glass": {
+      "alt": "Zwei dunkle Säulen hinter Milchglasscheiben in einem Raster aus schwarzen Rahmen, darunter zwei kleine Strahler",
+      "caption": "Milchglas"
+    },
+    "13-painting": {
+      "alt": "Nahaufnahme eines Gemäldes mit wildem Gras und Blumen in blassem Grün, Gelb und Rosa",
+      "caption": "Gemaltes Gras"
+    },
+    "14-shade-and-light": {
+      "alt": "Rollos unter einer Blende aus Lochblech, quer darüber ein aufrechter Schatten, schwarz-weiß",
+      "caption": "Schatten und Licht"
+    },
+    "16-spiral-stairs": {
+      "alt": "Blick hinunter auf eine geschwungene Treppe mit Teppich, die Metallkanten der Stufen laufen fächerförmig auseinander, schwarz-weiß",
+      "caption": "Wendeltreppe"
+    },
+    "17-disc": {
+      "alt": "Eine runde Stahlskulptur mit einem Ausschnitt auf einem hohen Ständer, eingerahmt von zwei Wänden, dahinter das Wasser, schwarz-weiß",
+      "caption": "Scheibe über dem Wasser"
+    },
+    "19-gravel-shadow": {
+      "alt": "Der Schatten eines Zweigs breitet sich über feinen Kies aus, schwarz-weiß",
+      "caption": "Schatten auf Kies"
+    },
+    "20-cd": {
+      "alt": "Das Booklet einer chinesischen CD und die CD liegen offen unter Glas, darunter ein Blatt mit kleinen Tuschezeichnungen und Handschrift",
+      "caption": "Badu"
+    },
+    "21-blinds": {
+      "alt": "Rollos unter einer Blende aus Lochblech, auf ihnen ein langer Schatten, oben ein heller Spalt",
+      "caption": "Rollos"
+    },
+    "22-rings": {
+      "alt": "Zwei Turnringe aus Stahl hängen an einer Stange vor dunklem Himmel, schwarz-weiß",
+      "caption": "Ringe"
+    },
+    "23-mosaic": {
+      "alt": "Eine riesige geschwungene Skulptur mit Mosaik aus schwarzen und weißen Fliesen, dahinter am Geländer zwei kleine Besucher",
+      "caption": "Mosaikflügel"
+    },
+    "08-ufo-bridge": {
+      "alt": "Die Brücke Most SNP mit ihrem Turm in Form einer Untertasse, von oben über den Fluss gesehen, schwarz-weiß",
+      "caption": "Brücke und Untertasse"
+    },
+    "10-ufo-below": {
+      "alt": "Die Aussichtsplattform des Brückenturms in Form einer Untertasse, nachts direkt von unten gesehen, die Seile fächern sich auf, schwarz-weiß",
+      "caption": "Untertasse von unten"
+    },
+    "02-billa": {
+      "alt": "Ein Supermarktfenster mit dem großen Foto einer lächelnden Frau, ihr Gesicht mit dunkler Tinte verschmiert, daneben ein rot-gelbes BILLA-Schild",
+      "caption": "Billa"
+    },
+    "07-portcullis": {
+      "alt": "Ein Fallgitter aus Stahl an einer Wand zwischen zwei Gebäuden, in der Mitte ein Wappen mit drei Türmen",
+      "caption": "Fallgitter"
+    },
+    "12-clock": {
+      "alt": "Eine Fassadenuhr über drei Reihen kleiner Glocken mit langen Schatten, unten kommt eine Person aus einem dunklen Durchgang, schwarz-weiß",
+      "caption": "Uhr und Glöckchen"
+    },
+    "15-hearts": {
+      "alt": "Drei Herzen in Pixeloptik, cremeweiß, blau und rot, an einer gerillten Steinwand über gelbem Graffiti",
+      "caption": "Drei Herzen"
+    },
+    "18-white-building": {
+      "alt": "Ein kahler Baum vor einem weißen Steingebäude mit einer eckigen Öffnung zum Himmel, davor dunkle Stufen",
+      "caption": "Kahler Baum, weißes Gebäude"
+    }
+  }
+}

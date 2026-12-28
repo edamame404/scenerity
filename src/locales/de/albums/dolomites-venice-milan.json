@@ -1,0 +1,110 @@
+{
+  "title": "Dolomiten, Venedig und Mailand",
+  "summary": "Berge, Seen und ein Kanal in Norditalien, Juni und Juli 2024.",
+  "photos": {
+    "01-foggy-peak": {
+      "alt": "Ein dunkler Felsgipfel in Wolken über Kiefern und grünen Blättern, heller weißer Himmel",
+      "caption": "Gipfel in Wolken"
+    },
+    "02-venice-canal": {
+      "alt": "Ein schmaler Kanal in Venedig zwischen Backsteinhäusern und rosa Häusern, vertäute Boote und Spiegelungen, tiefblauer Himmel",
+      "caption": "Kanal in Venedig"
+    },
+    "03-dolomites-village": {
+      "alt": "Ein Felsmassiv mit Schneestreifen, halb in Wolken, über einer grünen Wiese mit Holzhütten und hohen Fichten",
+      "caption": "Dorf unter den Gipfeln"
+    },
+    "04-storm-meadow": {
+      "alt": "Schwere graue Wolken über demselben Felsmassiv, darunter eine grüne Blumenwiese und Hütten",
+      "caption": "Gewitter über der Wiese"
+    },
+    "05-four-friends": {
+      "alt": "Vier Frauen stehen zusammen auf einer Landstraße vor den Gipfeln, hinter ihnen eine Wiese",
+      "caption": "Vier Freundinnen auf der Landstraße"
+    },
+    "06-clouds-valley": {
+      "alt": "Wolken ziehen durch ein bewaldetes Tal, rechts ein Felsgrat, vorn dunkle Lärchen",
+      "caption": "Wolken im Tal"
+    },
+    "07-rock-wall": {
+      "alt": "Eine steile, geschichtete Felswand, Nebel über dem zackigen Grat, am Fuß Kiefern",
+      "caption": "Felswand im Nebel"
+    },
+    "08-alpenrose": {
+      "alt": "Rosa Alpenrosen und gelbe Trollblumen auf einer Wiese vor einer hellen Felswand",
+      "caption": "Alpenrose"
+    },
+    "09-two-cows": {
+      "alt": "Zwei Kühe mit Glocken liegen Nase an Nase am Ufer eines grünen Bergsees",
+      "caption": "Zwei Kühe am See"
+    },
+    "10-cow-by-the-lake": {
+      "alt": "Eine braune Kuh mit ledernem Glockenband liegt im Gras am Rand eines türkisen Sees, dahinter eine Felswand",
+      "caption": "Kuh am See"
+    },
+    "11-waving-from-the-boat": {
+      "alt": "Ein hölzernes Ruderboot auf einem türkisen See mit fünf winkenden Freunden, dahinter hohe Felswände und Wald",
+      "caption": "Winken aus dem Boot"
+    },
+    "12-hat-and-socks": {
+      "alt": "Eine Frau mit weißer Kappe und Sonnenbrille sitzt im Bug eines Holzboots, dahinter Berge und blauer Himmel",
+      "caption": "Kappe und Socken"
+    },
+    "13-lake-and-mountain": {
+      "alt": "Ein türkiser See mit kleinen Ruderbooten unter einem grauen Kalksteinberg und einem Kamm mit Fichten",
+      "caption": "See und Berg"
+    },
+    "14-white-flowers": {
+      "alt": "Weiße Silberwurz im Vordergrund, dahinter unscharf ein Tal und ferne Gipfel",
+      "caption": "Weiße Blüten"
+    },
+    "15-three-in-the-boat": {
+      "alt": "Zwei Frauen und ein Mann mit Sonnenhüten und Sonnenbrillen in einem Holzboot, der Mann an den Rudern, dahinter ein Berg",
+      "caption": "Zu dritt im Boot"
+    },
+    "17-soft-flowers": {
+      "alt": "Rosa Alpenrosen und gelbe Blumen in weicher Unschärfe vor einem kleinen Bergsee",
+      "caption": "Weiche Blüten"
+    },
+    "18-alpenrose-lake": {
+      "alt": "Rosa Alpenrosen, scharf im Bild, und gelbe Trollblumen auf einer Wiese an einem grünen Bergsee unter einem Lärchenzweig",
+      "caption": "Alpenrosen am See"
+    },
+    "19-sforza-courtyard": {
+      "alt": "Ein Schlosshof mit einer zweistöckigen, mit Backstein eingefassten Loggia, einem rechteckigen Wasserbecken und Rasen, im Vordergrund ein steinernes Kapitell",
+      "caption": "Schlosshof"
+    },
+    "20-park-and-arch": {
+      "alt": "Eine weite Wiese mit Menschen, die sich zwischen dunklen Bäumen ausruhen, klein am anderen Ende des Parks ein Triumphbogen",
+      "caption": "Park und Bogen"
+    },
+    "21-pride-at-the-arch": {
+      "alt": "Eine dichte Menschenmenge vor einer Bühne mit Säulen in Regenbogenfarben, darüber ein Triumphbogen mit bronzenem Gespann",
+      "caption": "Milano Pride am Bogen"
+    },
+    "22-pride-float-google": {
+      "alt": "Ein Paradewagen mit Regenbogenstreifen und grünen und gelben Luftballons, oben Menschen, unten die Menge",
+      "caption": "Pride-Wagen"
+    },
+    "23-pride-float-balloons": {
+      "alt": "Ein Paradewagen mit Bögen aus Luftballons in Regenbogenfarben über der Menge, im Vordergrund das Dach eines weißen Polizeiautos",
+      "caption": "Pride-Wagen und Polizeiauto"
+    },
+    "24-duomo-facade": {
+      "alt": "Die gotische Marmorfassade des Mailänder Doms mit Fialen und Statuen, von unten vor blauem Himmel",
+      "caption": "Dom"
+    },
+    "25-duomo-relief": {
+      "alt": "Ein Marmorrelief mit Blumen, einem Hasen und einer Schleife in einem langen vertieften Feld, aus steilem Winkel gesehen",
+      "caption": "Relief am Dom"
+    },
+    "26-duomo-bronze-door": {
+      "alt": "Eine hohe bronzene Domtür mit Reihen von Reliefszenen und Vierpass-Medaillons, vom Alter grün geworden",
+      "caption": "Bronzetür"
+    },
+    "27-doges-palace": {
+      "alt": "Kuppeln, Arkaden und Statuen um einen Hof des Dogenpalasts, von unten vor blassblauem Himmel",
+      "caption": "Dogenpalast"
+    }
+  }
+}

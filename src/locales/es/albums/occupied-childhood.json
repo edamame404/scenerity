@@ -1,0 +1,41 @@
+{
+	"title": "Infancia ocupada",
+	"summary": "Fotografías de peluches en Odesa, Truskavets y Viena, señales de una infancia que la guerra ha dejado fuera de alcance.",
+	"text": [
+		"Supe lo que es la guerra el año en que me gradué. Desde 2014 he perdido a compañeros periodistas, a amigos y mi tierra. Ya no puedo ir a ver a mis abuelos, con quienes pasé la infancia, porque su ciudad está ocupada por Rusia.",
+		"Mis fotos de familia, mis juguetes y mis obras también están ocupados.",
+		"Por eso sigo viendo estas cosas blandas por todas partes: ositos de peluche tras un cristal, un husky de peluche que espera a que alguien lo gane, juguetes en un salpicadero. Como los corazones de tiza en la acera, cerca de mi casa en Odesa, estas señales de la infancia están siempre cerca, pero fuera de alcance, como un premio que se suelta del gancho en el último momento.",
+		"Las fotos que ves son de 2024, cuando me fui de casa porque Odesa sufría ataques con misiles y drones varias veces al día y no había electricidad. Me fui a Truskavets, el centro ucraniano de rehabilitación médica, física y psicológica de veteranos de guerra. Por las noches sus calles brillan con las máquinas de gancho, y entre ellas caminan soldados heridos.",
+		"Acababa de comprarme mi primera cámara de verdad. Antes solo había hecho unas pocas fotos de niña. Les tengo a estas primeras fotos el mismo amor que a los primeros años de mi vida."
+	],
+	"photos": {
+		"01-soldier-claw-machine": {
+			"alt": "Un soldado con una muleta ante una máquina de gancho iluminada, con un gran oso de peluche blanco en brazos y una fila de gente que espera detrás en la oscuridad",
+			"caption": "Máquina de gancho de noche"
+		},
+		"05-bears": {
+			"alt": "Grandes osos de peluche tras el cristal de unas máquinas de gancho iluminadas con neón",
+			"caption": "Osos tras el cristal"
+		},
+		"03-husky": {
+			"alt": "Un husky de peluche tumbado sobre un montón de peluches dentro de una máquina de gancho",
+			"caption": "Un husky arriba"
+		},
+		"04-chalk-hearts": {
+			"alt": "Dibujos de tiza de un gato, corazones y una estrella en las losas de la acera, con un zapato negro en el borde del encuadre",
+			"caption": "Tiza en la acera"
+		},
+		"02-window-snowflake": {
+			"alt": "Una ventana blanca en una fachada de piedra gris, con un copo de nieve de papel en el cristal y una sombra en forma de corazón dentro",
+			"caption": "Copo de papel"
+		},
+		"06-red-truck": {
+			"alt": "Un camión de reparto rojo con dos ositos de peluche en el salpicadero",
+			"caption": "Conductores"
+		},
+		"07-yellow-box": {
+			"alt": "Un buzón amarillo de pared con una ventana redonda en la que se ve un caballito de juguete, con grafitis debajo",
+			"caption": "Buzón"
+		}
+	}
+}

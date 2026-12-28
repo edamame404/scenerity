@@ -1,0 +1,54 @@
+{
+	"title": "Soleil bas sur l’eau",
+	"summary": "Lumière de fin d’après-midi sur les bateaux, le verre et le sable, le long de la Côte d’Azur et de la côte ligure.",
+	"photos": {
+		"02-glass-shadow": {
+			"alt": "Un verre à vin projetant une longue ombre sur une table en bois clair, l’objectif d’un caméscope et un verre vert au bord de l’image",
+			"caption": "Verre et ombre"
+		},
+		"01-catamaran": {
+			"alt": "La poupe d’un catamaran blanc, des reflets d’eau ensoleillée ondulant sur sa coque, de l’eau sombre en dessous",
+			"caption": "Reflets sur la coque"
+		},
+		"03-bench": {
+			"alt": "Un banc en fonte au dossier ouvragé, dans le soleil bas, contre un mur jaune en crépi où tombe son ombre",
+			"caption": "Banc au dernier soleil"
+		},
+		"04-silhouettes": {
+			"alt": "Les silhouettes de deux promeneurs sur une côte rocheuse, le soleil bas et la mer derrière eux, en noir et blanc",
+			"caption": "Promeneurs à contre-jour"
+		},
+		"05-ferry": {
+			"alt": "Un petit ferry blanc traversant une baie encadrée par une vieille tour en pierre avec des bouées orange, des villas à flanc de colline derrière",
+			"caption": "Ferry dans la baie"
+		},
+		"06-boat-at-sunset": {
+			"alt": "La silhouette d’un petit bateau sur une eau scintillante, une côte et des montagnes dans la brume sous un ciel couleur pêche",
+			"caption": "Petit bateau, ciel pêche"
+		},
+		"07-beach-sanremo": {
+			"alt": "Une plage en arc de cercle avec des parasols rayés fermés et quelques baigneurs, un port de plaisance et ses mâts derrière",
+			"caption": "Plage, Sanremo"
+		},
+		"08-swimmer-and-alps": {
+			"alt": "Une nageuse en bonnet rose entre dans la mer les bras écartés, face à une baie avec une ville sur l’autre rive et les Alpes enneigées derrière",
+			"caption": "Vers la baie"
+		},
+		"09-swimmer-and-buoys": {
+			"alt": "Une nageuse en bonnet rose traverse une baie le long d’une ligne courbe de bouées jaunes, des villas et des pins parasols sur la rive derrière",
+			"caption": "Le long des bouées"
+		},
+		"11-lookout-silhouettes": {
+			"alt": "Des silhouettes sur un cap rocheux au coucher du soleil : un groupe près d’une rambarde ronde, un couple, et un enfant avec un adulte",
+			"caption": "Belvédère au couchant"
+		},
+		"12-spray-and-flare": {
+			"alt": "Des vagues se brisent contre une falaise sombre dans la lumière du soleil couchant, des reflets d’objectif en travers de l’image, une clôture en corde le long du sentier dans le coin",
+			"caption": "Embruns et reflets"
+		},
+		"13-breaking-wave": {
+			"alt": "Une vague éclate en embruns dorés dans le soleil bas, des collines brumeuses sur l’autre rive",
+			"caption": "Vague, dernière lumière"
+		}
+	}
+}

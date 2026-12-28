@@ -1,0 +1,298 @@
+{
+  "compartmentalize": {
+    "term": "Kompartmentalisierung",
+    "text": "Gedanken und Gefühle in getrennten Schubladen halten, damit das eine nicht auf das andere übergreift."
+  },
+  "ruminate": {
+    "term": "Grübeln",
+    "text": "Dieselbe Sorge oder Erinnerung immer wieder durchkauen, ohne voranzukommen."
+  },
+  "projection": {
+    "term": "Projektion",
+    "text": "Eigene unerwünschte Gefühle oder Eigenschaften in jemand anderem sehen."
+  },
+  "repression": {
+    "term": "Verdrängung",
+    "text": "Schmerzhafte Gedanken und Erinnerungen aus dem Bewusstsein drängen, während sie im Stillen weiterwirken."
+  },
+  "sublimation": {
+    "term": "Sublimierung",
+    "text": "Einen rohen Trieb in etwas Anerkanntes oder Nützliches umwandeln, etwa Wut in Sport oder Begehren in Kunst."
+  },
+  "cognitive dissonance": {
+    "term": "kognitive Dissonanz",
+    "text": "Das Unbehagen, wenn zwei Überzeugungen oder eine Überzeugung und eine Handlung einander widersprechen."
+  },
+  "attachment": {
+    "term": "Bindung",
+    "text": "Das emotionale Band zu den Menschen, auf die wir uns verlassen, zuerst geprägt davon, wie man als Kind für uns gesorgt hat."
+  },
+  "catharsis": {
+    "term": "Katharsis",
+    "text": "Das Lösen aufgestauter Gefühle durch Kunst, Tränen oder das Erzählen der Geschichte."
+  },
+  "persona": {
+    "term": "Persona",
+    "text": "Die soziale Maske, die wir für andere tragen (Jung)."
+  },
+  "shadow": {
+    "term": "Schatten",
+    "text": "Die Seiten an uns, die wir leugnen oder verbergen, auch vor uns selbst (Jung)."
+  },
+  "archetype": {
+    "term": "Archetyp",
+    "text": "Ein ererbtes, universelles Muster oder eine Figur, etwa die Mutter, der Trickster oder der Held (Jung)."
+  },
+  "introspection": {
+    "term": "Introspektion",
+    "text": "Der Blick nach innen, um die eigenen Gedanken und Gefühle zu beobachten."
+  },
+  "displacement": {
+    "term": "Verschiebung",
+    "text": "Ein Gefühl auf ein ungefährlicheres Ziel lenken, zum Beispiel nach einem schlechten Arbeitstag den Hund anfahren."
+  },
+  "transference": {
+    "term": "Übertragung",
+    "text": "Gefühle, die einer Person gelten, oft einem Elternteil, auf jemand anderen richten, etwa auf einen Therapeuten."
+  },
+  "ambivalence": {
+    "term": "Ambivalenz",
+    "text": "Gegenüber derselben Person oder Sache zugleich zwei gegensätzliche Gefühle haben."
+  },
+  "habituation": {
+    "term": "Habituation",
+    "text": "Etwas allmählich nicht mehr bemerken, weil es ständig geschieht."
+  },
+  "flow": {
+    "term": "Flow",
+    "text": "Völliges Aufgehen in einer Tätigkeit, bei dem die Zeit zu verschwinden scheint (Csíkszentmihályi)."
+  },
+  "apophenia": {
+    "term": "Apophänie",
+    "text": "In zufälligen Dingen sinnvolle Muster oder Zusammenhänge sehen, etwa Gesichter in Wolken."
+  },
+  "liminal": {
+    "term": "liminal",
+    "text": "Zu einer Schwelle oder einem Zwischenzustand gehörend: nicht mehr hier, noch nicht dort."
+  },
+  "unconscious": {
+    "term": "das Unbewusste",
+    "text": "Der Teil der Psyche mit Gedanken und Wünschen, von denen wir nichts wissen und die doch unser Handeln prägen."
+  },
+  "empathy": {
+    "term": "Empathie",
+    "text": "Fühlen oder verstehen, was ein anderer Mensch fühlt, aus seiner Sicht."
+  },
+  "dissociation": {
+    "term": "Dissoziation",
+    "text": "Das Gefühl, von den eigenen Gedanken, dem Körper oder der Umgebung abgetrennt zu sein, als sähe man von außen zu."
+  },
+  "self-image": {
+    "term": "Selbstbild",
+    "text": "Das Bild, das man von sich selbst hat. Es kann mit dem übereinstimmen, wie andere einen sehen, oder auch nicht."
+  },
+  "epistemology": {
+    "term": "Erkenntnistheorie",
+    "text": "Die Lehre vom Wissen: was wir wissen können und woher wir es wissen."
+  },
+  "phenomenology": {
+    "term": "Phänomenologie",
+    "text": "Die Untersuchung der Erfahrung, wie sie uns erscheint, aus der ersten Person (Husserl)."
+  },
+  "ontology": {
+    "term": "Ontologie",
+    "text": "Die Lehre vom Sein: was existiert und welche Arten von Dingen es gibt."
+  },
+  "dialectic": {
+    "term": "Dialektik",
+    "text": "Der Weg zur Wahrheit über den Zusammenstoß gegensätzlicher Ideen und das, was daraus entsteht."
+  },
+  "aporia": {
+    "term": "Aporie",
+    "text": "Ratlosigkeit vor einem Gedankengang, der in eine Sackgasse führt, ohne klaren Ausweg."
+  },
+  "solipsism": {
+    "term": "Solipsismus",
+    "text": "Die Auffassung, dass nur die Existenz des eigenen Bewusstseins sicher ist."
+  },
+  "ennui": {
+    "term": "Ennui",
+    "text": "Ein matter, müder Überdruss am Leben."
+  },
+  "the absurd": {
+    "term": "das Absurde",
+    "text": "Der Zusammenstoß zwischen unserer Suche nach Sinn und einer schweigenden, gleichgültigen Welt (Camus)."
+  },
+  "being": {
+    "term": "das Sein",
+    "text": "Die Tatsache, dass etwas existiert, und die alte Frage, was es überhaupt heißt zu sein."
+  },
+  "becoming": {
+    "term": "das Werden",
+    "text": "Ständiger Wandel, die Welt als Prozess gesehen (Heraklit)."
+  },
+  "qualia": {
+    "term": "Qualia",
+    "text": "Wie sich Erfahrungen anfühlen, etwa wie Rot für einen aussieht oder wie Kaffee schmeckt."
+  },
+  "hermeneutics": {
+    "term": "Hermeneutik",
+    "text": "Theorie und Kunst der Auslegung, zuerst von Texten, später von allem, was für Menschen Sinn hat."
+  },
+  "teleology": {
+    "term": "Teleologie",
+    "text": "Dinge durch ihren Zweck oder ihr Endziel erklären."
+  },
+  "existence": {
+    "term": "Existenz",
+    "text": "Die Tatsache, wirklich zu sein. Für Existenzialisten das Leben, das wir selbst gestalten müssen."
+  },
+  "stoicism": {
+    "term": "Stoizismus",
+    "text": "Eine antike Schule, die lehrte, gelassen hinzunehmen, was nicht in unserer Macht liegt."
+  },
+  "nihilism": {
+    "term": "Nihilismus",
+    "text": "Die Überzeugung, dass das Leben von sich aus keinen Sinn, Wert oder Zweck hat."
+  },
+  "the sublime": {
+    "term": "das Erhabene",
+    "text": "Ehrfurcht, gemischt mit Angst, vor etwas Gewaltigem oder Überwältigendem, etwa einem Sturm oder einem Berg."
+  },
+  "praxis": {
+    "term": "Praxis",
+    "text": "In die Tat umgesetzte Theorie: durchdachtes, bewusstes Handeln."
+  },
+  "dasein": {
+    "term": "Dasein",
+    "text": "Heideggers Wort für die menschliche Existenz: das Seiende, das nach dem Sein fragt. Wörtlich „da sein“."
+  },
+  "epoché": {
+    "term": "Epoché",
+    "text": "Sich des Urteils enthalten: Annahmen beiseitelassen, um eine Sache so zu sehen, wie sie erscheint."
+  },
+  "eudaimonia": {
+    "term": "Eudaimonie",
+    "text": "Das Gedeihen, ein gutes, gelungenes Leben (Aristoteles)."
+  },
+  "ataraxia": {
+    "term": "Ataraxie",
+    "text": "Seelenruhe, ein Geist frei von Beunruhigung (Epikur)."
+  },
+  "the other": {
+    "term": "der Andere",
+    "text": "Wer nicht das Ich ist: ein anderer Mensch, den man nie ganz kennen kann (Levinas)."
+  },
+  "metaphor": {
+    "term": "Metapher",
+    "text": "Eine Sache als eine andere beschreiben, um etwas Neues an ihr zu zeigen."
+  },
+  "epiphany": {
+    "term": "Epiphanie",
+    "text": "Ein Moment plötzlicher Einsicht."
+  },
+  "palimpsest": {
+    "term": "Palimpsest",
+    "text": "Ein abgeschabtes und neu beschriebenes Manuskript, in dem Spuren des älteren Textes noch durchscheinen."
+  },
+  "marginalia": {
+    "term": "Marginalien",
+    "text": "Notizen und Zeichnungen am Rand eines Buches."
+  },
+  "subtext": {
+    "term": "Subtext",
+    "text": "Die Bedeutung unter dem, was offen gesagt wird."
+  },
+  "chiaroscuro": {
+    "term": "Chiaroscuro",
+    "text": "Starker Kontrast zwischen Hell und Dunkel, der Formen plastisch macht."
+  },
+  "negative space": {
+    "term": "Negativraum",
+    "text": "Der leere Raum um die Motive und zwischen ihnen, der das Bild ebenso prägt wie sie."
+  },
+  "composition": {
+    "term": "Komposition",
+    "text": "Die Anordnung der Elemente im Bild."
+  },
+  "patina": {
+    "term": "Patina",
+    "text": "Die Oberfläche, die Alter und Gebrauch auf einem Material hinterlassen, etwa Grün auf Bronze oder Glanz auf abgenutztem Holz."
+  },
+  "impasto": {
+    "term": "Impasto",
+    "text": "So dick aufgetragene Farbe, dass die Spuren von Pinsel oder Spachtel hervortreten."
+  },
+  "sfumato": {
+    "term": "Sfumato",
+    "text": "Weiche, rauchige Übergänge zwischen den Tönen, ohne harte Konturen (Leonardo)."
+  },
+  "contrapposto": {
+    "term": "Kontrapost",
+    "text": "Eine Haltung mit dem Gewicht auf einem Bein, sodass Hüfte und Schultern sich in entgegengesetzte Richtungen neigen."
+  },
+  "vanitas": {
+    "term": "Vanitas",
+    "text": "Ein Stillleben, das an den Tod und die vergehende Zeit erinnert: Schädel, Kerzen, welkende Blumen."
+  },
+  "tenebrism": {
+    "term": "Tenebrismus",
+    "text": "Dramatisches Licht, in dem Figuren aus tiefer Dunkelheit hervortreten (Caravaggio)."
+  },
+  "gesture": {
+    "term": "Geste",
+    "text": "Die Bewegung oder Haltung eines Körpers oder die Spur der Künstlerhand in einem Strich."
+  },
+  "texture": {
+    "term": "Textur",
+    "text": "Die Beschaffenheit einer Oberfläche, gefühlt oder gesehen."
+  },
+  "pentimento": {
+    "term": "Pentimento",
+    "text": "Die Spur eines früheren Bildes, die durch die Farbe scheint, weil es sich der Künstler anders überlegt hat."
+  },
+  "mise en abyme": {
+    "term": "Mise en abyme",
+    "text": "Ein Bild, das eine kleinere Kopie seiner selbst enthält, wie zwei Spiegel, die einander gegenüberstehen."
+  },
+  "trompe-l'oeil": {
+    "term": "Trompe-l’œil",
+    "text": "So lebensechte Malerei, dass sie das Auge täuscht und man wirkliche Gegenstände zu sehen glaubt."
+  },
+  "aura": {
+    "term": "Aura",
+    "text": "Die einmalige Gegenwart eines originalen Kunstwerks an seinem Ort und in seiner Zeit (Benjamin)."
+  },
+  "plein air": {
+    "term": "Pleinairmalerei",
+    "text": "Malen im Freien, direkt nach der Natur."
+  },
+  "grain": {
+    "term": "Korn",
+    "text": "Die sichtbare Struktur des Films durch seine Silberpartikel oder das Rauschen in einem digitalen Bild."
+  },
+  "exposure": {
+    "term": "Belichtung",
+    "text": "Die Menge an Licht, die auf den Film oder Sensor trifft. Auch: eine einzelne Aufnahme."
+  },
+  "decisive moment": {
+    "term": "der entscheidende Augenblick",
+    "text": "Der Moment, in dem Form und Bedeutung in einer Fotografie zusammenkommen (Cartier-Bresson)."
+  },
+  "punctum": {
+    "term": "Punctum",
+    "text": "Das Detail einer Fotografie, das einen persönlich trifft (Barthes)."
+  },
+  "studium": {
+    "term": "Studium",
+    "text": "Das allgemeine, kulturelle Interesse, das eine Fotografie weckt (Barthes)."
+  },
+  "perspective": {
+    "term": "Perspektive",
+    "text": "Tiefe und Entfernung, dargestellt auf einer Fläche. Auch: ein Blickwinkel."
+  },
+  "tone": {
+    "term": "Tonalität",
+    "text": "Der Umfang von Hell und Dunkel in einem Bild. Auch: die Stimmung eines Werks."
+  }
+}

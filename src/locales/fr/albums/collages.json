@@ -1,0 +1,30 @@
+{
+	"title": "Collages",
+	"summary": "Des collages en papier, découpés et collés à la main.",
+	"photos": {
+		"01-parking-lot": {
+			"alt": "Un chien avec des lunettes de protection blanches, assis dans une Porsche de course noir et blanc portant le numéro 25, un verre à cocktail sur la portière et une boule à facettes dans le coin, sur fond rose. Texte découpé : Where is the “parking lot”?",
+			"caption": "Where is the “parking lot”?"
+		},
+		"02-imprisoned-society": {
+			"alt": "La photo en noir et blanc d’un homme en tenue de travail, cadré sous le cou, la main tendue vers une pointeuse au mur. Chihiro et le Sans-Visage, du « Voyage de Chihiro », sont assis en couleur sur la pointeuse. Une bande tapée à la machine dit : an imprisoned society,",
+			"caption": "An imprisoned society"
+		},
+		"03-do-not-make-america-again": {
+			"alt": "Des danseuses découpées en noir et blanc bondissent sur un champ vert, sous un ciel turquoise plein de roquettes qui tombent. Un titre de journal découpé dit : Do not make America again!",
+			"caption": "Do not make America again!"
+		},
+		"04-lupine-field": {
+			"alt": "Un collage en noir et blanc : des figures floues à l’envers au-dessus d’un champ de lupins, avec des formes en papier argenté, des strass et des allumettes brûlées collés dessus",
+			"caption": "Sans titre"
+		},
+		"05-pouring-clouds": {
+			"alt": "Un homme accroupi sur un motif noir et blanc dessiné à la main verse les strass d’un sac dans une masse de nuages. Dans le coin, un rétroviseur de voiture montre une route dans le désert",
+			"caption": "Sans titre"
+		},
+		"06-paper-sun": {
+			"alt": "Un garçon en T-shirt rayé, découpé dans une photo en noir et blanc, tend la main vers un soleil en papier blanc au visage dessiné, sur un fragment de tableau classique représentant un torse. Une petite taupe de dessin animé fait signe dans le coin",
+			"caption": "Sans titre"
+		}
+	}
+}

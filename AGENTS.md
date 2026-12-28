@@ -20,3 +20,14 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## Languages
+
+The list of languages is `LANGUAGES` in `src/i18n.ts`. English has no prefix; every other language is served from `src/pages/[lang]/` under its code (`/uk/`, `/fr/`, ...).
+
+- English and Ukrainian texts live in `src/i18n.ts`, `src/data/glossary.ts` and next to each photo in `src/content/`.
+- Every other language lives in `src/locales/<code>/`: `ui.json` (interface, About page, place names), `glossary.json`, `study.json` (labels of the Study tool in the photo viewer) and `albums/<album>.json` with a title, a summary and, per photo file, `alt` and `caption`.
+- A missing text shows in English and breaks nothing. After adding photos, albums, places or interface words, run `node scripts/check-locales.mjs` and fill in what it lists, in every language.
+- To add a language: one line in `LANGUAGES` and a new folder in `src/locales/`.
+- A page that does not exist in every language passes `langs={['en', 'uk']}` to `Base`, so the switch and the hreflang tags leave the others out.
+- The switch itself is `src/components/LangPicker.astro`; `/lab/languages/` (dev only) shows its variants side by side.

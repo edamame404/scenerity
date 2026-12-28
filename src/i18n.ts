@@ -1,17 +1,39 @@
-export type Lang = 'en' | 'uk';
-export const LANGS: Lang[] = ['en', 'uk'];
+/** Every language of the site, in the order the language list shows them: the two the site is written in, then the rest by name.
+ *  `name` is the language's own name, `short` is what the header button shows, `tag` goes into <html lang> and `og` into the share tags.
+ *  Texts: English and Ukrainian live here and in the content files; every other language lives in src/locales/<code>/. */
+export const LANGUAGES = [
+	{ code: 'en', name: 'English', short: 'EN', tag: 'en', og: 'en_US' },
+	{ code: 'uk', name: 'Українська', short: 'УК', tag: 'uk', og: 'uk_UA' },
+	{ code: 'de', name: 'Deutsch', short: 'DE', tag: 'de', og: 'de_DE' },
+	{ code: 'es', name: 'Español', short: 'ES', tag: 'es', og: 'es_ES' },
+	{ code: 'fr', name: 'Français', short: 'FR', tag: 'fr', og: 'fr_FR' },
+	{ code: 'it', name: 'Italiano', short: 'IT', tag: 'it', og: 'it_IT' },
+	{ code: 'pl', name: 'Polski', short: 'PL', tag: 'pl', og: 'pl_PL' },
+	{ code: 'pt', name: 'Português', short: 'PT', tag: 'pt', og: 'pt_BR' },
+	{ code: 'ja', name: '日本語', short: '日本語', tag: 'ja', og: 'ja_JP' },
+	{ code: 'zh', name: '中文', short: '中文', tag: 'zh-Hans', og: 'zh_CN' },
+] as const;
+export type Lang = (typeof LANGUAGES)[number]['code'];
+export const LANGS: Lang[] = LANGUAGES.map((l) => l.code);
+export const langInfo = (lang: Lang) => LANGUAGES.find((l) => l.code === lang)!;
 
-/** Language of a page, from its address: everything under /uk/ is Ukrainian. */
-export const langOf = (pathname: string): Lang => (pathname === '/uk' || pathname.startsWith('/uk/') ? 'uk' : 'en');
+/** The page's address without its language: '/fr/about/' gives '/about/'. */
+const plain = (pathname: string) => {
+	const [, first] = pathname.split('/');
+	return first !== 'en' && LANGS.includes(first as Lang) ? pathname.slice(first.length + 1) || '/' : pathname;
+};
+
+/** Language of a page, from its address: everything under /uk/ is Ukrainian, under /fr/ French; no prefix is English. */
+export const langOf = (pathname: string): Lang => (plain(pathname) === pathname ? 'en' : (pathname.split('/')[1] as Lang));
 
 /** Address of an English path in the given language. */
-export const href = (lang: Lang, path: string) => (lang === 'uk' ? '/uk' + (path === '/' ? '/' : path) : path);
+export const href = (lang: Lang, path: string) => (lang === 'en' ? path : `/${lang}${path}`);
 
-/** The same page in the other language. */
-export const swapPath = (pathname: string, to: Lang) => {
-	const en = pathname === '/uk' ? '/' : pathname.replace(/^\/uk\//, '/');
-	return href(to, en);
-};
+/** The same page in another language. */
+export const swapPath = (pathname: string, to: Lang) => href(to, plain(pathname));
+
+/** Paths for the pages under src/pages/[lang]/: every language but English, which has no prefix. */
+export const langPaths = () => LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }));
 
 const ui = {
 	en: {
@@ -87,6 +109,9 @@ const ui = {
 			"After logistical problems with film, I had to play it safe with a digital camera, so my arsenal now also includes a Fujifilm X-T3. I bought it from a German guy who was working temporarily in Vienna and had stopped using it. For now I'm getting to know it, and I still find the move from analog to digital difficult.",
 		],
 		aboutRights: 'All photographs and texts on this site are &copy; shkriabina, all rights reserved. Please do not copy, download or reuse them without written permission. To ask for permission, write to me at',
+		specimen: 'Specimen',
+		specimenHint: 'Show or hide the specimen marks',
+		feedDesc: 'Photo albums from my travels, on film and digital.',
 		aboutPhotoAlt: 'Kristina in star-shaped glasses eating a slice of pizza, black and white',
 	},
 	uk: {
@@ -162,11 +187,36 @@ const ui = {
 			'Після логістичних проблем з плівкою довелося підстрахуватися цифровою камерою, тож тепер в арсеналі є ще Fujifilm X-T3. Я купила її в німця, який тимчасово працював у Відні й перестав користуватися камерою. Наразі вивчаю її і поки маю труднощі з переходом від аналогу до цифри.',
 		],
 		aboutRights: 'Усі фотографії й тексти на цьому сайті &copy; shkriabina, усі права захищено. Будь ласка, не копіюйте, не завантажуйте й не використовуйте їх без письмового дозволу. Щоб попросити дозвіл, напишіть мені на',
+		specimen: 'Мітки',
+		specimenHint: 'Показати або сховати мітки зразка',
+		feedDesc: 'Фотоальбоми з моїх подорожей, на плівку й цифру.',
 		aboutPhotoAlt: 'Христина в окулярах у формі зірок їсть шматок піци, чорно-біле фото',
 	},
 } as const;
 
-export const t = (lang: Lang) => ui[lang];
+type Ui = { [K in keyof typeof ui.en]: (typeof ui.en)[K] extends (...a: infer A) => string ? (...a: A) => string : (typeof ui.en)[K] extends string ? string : readonly string[] };
+interface Locale { ui: Record<string, any>; places: Record<string, string>; highlights: Record<string, string> }
+const locales = Object.fromEntries(
+	Object.entries(import.meta.glob<Locale>('./locales/*/ui.json', { eager: true, import: 'default' })).map(([f, l]) => [f.split('/')[2], l]),
+) as Partial<Record<Lang, Locale>>;
+
+/** The site's own words in a language. A word missing from src/locales/<code>/ui.json shows in English. */
+export const t = (lang: Lang): Ui => {
+	if (lang === 'en' || lang === 'uk') return ui[lang];
+	const own = locales[lang]?.ui;
+	if (!own) return ui.en;
+	const plural = new Intl.PluralRules(langInfo(lang).tag);
+	return {
+		...ui.en,
+		...own,
+		photoCount: (n) => (own.photoCount[plural.select(n)] ?? own.photoCount.other).replace('{n}', String(n)),
+		thoughtsCount: (n) => own.thoughtsCount.replace('{n}', String(n)),
+		onBook: (b) => own.onBook.replace('{book}', b),
+	} as Ui;
+};
+
+/** The word to highlight on the About page, where a language spells or declines it its own way (data/highlights.ts). */
+export const highlightWord = (lang: Lang, h: { key: string; en: string; uk: string }) => (lang === 'uk' ? h.uk : (locales[lang]?.highlights[h.key] ?? h.en));
 
 const countries: Record<string, string> = {
 	Austria: 'Австрія', France: 'Франція', Italy: 'Італія', Monaco: 'Монако', Poland: 'Польща',
@@ -191,5 +241,6 @@ const spots: Record<string, string> = {
 /** A place, country or spot name in the page's language; "A, B" lists are translated part by part. */
 export const tr = (lang: Lang, name: string | undefined) => {
 	if (!name || lang === 'en') return name ?? '';
-	return name.split(', ').map((x) => countries[x] ?? places[x] ?? spots[x] ?? x).join(', ');
+	const own = locales[lang]?.places;
+	return name.split(', ').map((x) => (lang === 'uk' ? (countries[x] ?? places[x] ?? spots[x]) : own?.[x]) ?? x).join(', ');
 };

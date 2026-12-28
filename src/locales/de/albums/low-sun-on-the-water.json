@@ -1,0 +1,54 @@
+{
+  "title": "Tiefe Sonne über dem Wasser",
+  "summary": "Spätes Nachmittagslicht auf Booten, Glas und Sand an der Côte d’Azur und der ligurischen Küste.",
+  "photos": {
+    "02-glass-shadow": {
+      "alt": "Ein Weinglas wirft einen langen Schatten über einen hellen Holztisch, am Bildrand das Objektiv eines Camcorders und ein grünes Glas",
+      "caption": "Glas und Schatten"
+    },
+    "01-catamaran": {
+      "alt": "Das Heck eines weißen Katamarans, über den Rumpf wandern sonnige Lichtreflexe vom Wasser, darunter dunkles Wasser",
+      "caption": "Spiegelungen am Rumpf"
+    },
+    "03-bench": {
+      "alt": "Eine gusseiserne Bank mit verzierter Lehne in der tief stehenden Sonne vor einer gelb verputzten Wand, auf der Wand ihr Schatten",
+      "caption": "Bank im letzten Licht"
+    },
+    "04-silhouettes": {
+      "alt": "Die Silhouetten zweier Spaziergänger an einem felsigen Ufer, hinter ihnen die tief stehende Sonne und das Meer, schwarz-weiß",
+      "caption": "Spaziergänger im Gegenlicht"
+    },
+    "05-ferry": {
+      "alt": "Eine kleine weiße Fähre fährt durch eine Bucht, eingerahmt von einem alten Steinturm mit orangefarbenen Bojen, dahinter ein Hang mit Villen",
+      "caption": "Fähre in der Bucht"
+    },
+    "06-boat-at-sunset": {
+      "alt": "Die Silhouette eines kleinen Boots auf glitzerndem Wasser, Küste und Berge im Dunst unter einem pfirsichfarbenen Himmel",
+      "caption": "Kleines Boot, Pfirsichhimmel"
+    },
+    "07-beach-sanremo": {
+      "alt": "Ein geschwungener Strand mit geschlossenen gestreiften Sonnenschirmen und ein paar Badenden, dahinter ein Jachthafen mit Masten",
+      "caption": "Strand, Sanremo"
+    },
+    "08-swimmer-and-alps": {
+      "alt": "Eine Schwimmerin mit rosa Badekappe geht mit ausgebreiteten Armen ins Meer, vor ihr eine Bucht mit einer Stadt am anderen Ufer und dahinter die verschneiten Alpen",
+      "caption": "In die Bucht"
+    },
+    "09-swimmer-and-buoys": {
+      "alt": "Eine Schwimmerin mit rosa Badekappe durchquert eine Bucht entlang einer geschwungenen Kette gelber Bojen, dahinter am Ufer Villen und Schirmkiefern",
+      "caption": "An den Bojen entlang"
+    },
+    "11-lookout-silhouettes": {
+      "alt": "Silhouetten von Menschen auf einer felsigen Landzunge bei Sonnenuntergang: eine Gruppe an einem runden Geländer, ein Paar und ein Kind mit einem Erwachsenen",
+      "caption": "Aussichtspunkt bei Sonnenuntergang"
+    },
+    "12-spray-and-flare": {
+      "alt": "Wellen brechen sich im Licht der untergehenden Sonne an einer dunklen Klippe, Blendenflecke im ganzen Bild, in der Ecke ein Seilgeländer am Weg",
+      "caption": "Gischt und Lichtreflexe"
+    },
+    "13-breaking-wave": {
+      "alt": "Eine Welle zerstiebt in der tief stehenden Sonne zu goldener Gischt, am anderen Ufer Hügel im Dunst",
+      "caption": "Welle im letzten Licht"
+    }
+  }
+}

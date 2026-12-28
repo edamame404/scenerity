@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import Tile from '../components/Tile.astro';
 import { fmtRange, pad, orderPhotos, photoMeta, albumMeta, metaTags, GEAR } from '../lib';
 import { langOf, href, t, tr } from '../i18n';
+import { albumWords, photoWords } from '../album-words';
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
 const series = (await getCollection('series', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
@@ -41,15 +42,15 @@ const groups: [string, string, readonly string[]][] = [
 		<p class="fempty" id="fempty" hidden>{L.nothing}</p>
 		<div class="grid" id="series-grid" data-mode="series">
 			{series.map((s, i) => {
-				const u = lang === 'uk' ? s.data.uk : undefined;
+				const w = albumWords(lang, s);
 				return <Tile href={href(lang, `/street-photography/${s.id}/`)} series={s.id} file={s.data.photos[0].file} tags={seriesTags(s)}
-					tag={`#${pad(i + 1)} ${s.data.place ? tr(lang, s.data.place) : L.series}`} tagRight={(u?.dateLabel ?? s.data.dateLabel ?? fmtRange(s.data.date, s.data.dateEnd))} title={u?.title ?? s.data.title} text={L.photoCount(s.data.photos.length)} />;
+					tag={`#${pad(i + 1)} ${s.data.place ? tr(lang, s.data.place) : L.series}`} tagRight={(w.dateLabel ?? fmtRange(s.data.date, s.data.dateEnd))} title={w.title} text={L.photoCount(s.data.photos.length)} />;
 			})}
 		</div>
 		<div class="grid" id="photo-grid" data-mode="photos" hidden>
 			{photoTiles.map(({ s, p, n, tags }) => (
 				<Tile href={href(lang, `/street-photography/${s.id}/#${n}`)} series={s.id} file={p.file} tags={tags} plain
-					tag={(lang === 'uk' ? s.data.uk?.title : undefined) ?? s.data.title} tagRight={tr(lang, p.place)} title={(lang === 'uk' ? p.uk?.caption : undefined) ?? p.caption} />
+					tag={albumWords(lang, s).title} tagRight={tr(lang, p.place)} title={photoWords(lang, s.id, p).caption} />
 			))}
 		</div>
 	</div>

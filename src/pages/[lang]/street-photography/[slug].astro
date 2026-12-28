@@ -1,0 +1,10 @@
+---
+import { getCollection } from 'astro:content';
+import { langPaths } from '../../../i18n';
+import View from '../../../views/Album.astro';
+export async function getStaticPaths() {
+	const all = await getCollection('series', (e) => !e.data.draft);
+	return langPaths().flatMap(({ params }) => all.map((entry) => ({ params: { ...params, slug: entry.id }, props: { entry } })));
+}
+---
+<View entry={Astro.props.entry} />

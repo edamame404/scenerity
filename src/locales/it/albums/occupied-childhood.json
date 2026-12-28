@@ -1,0 +1,41 @@
+{
+  "title": "Infanzia occupata",
+  "summary": "Fotografie di peluche a Odesa, Truskavets e Vienna, segni di un’infanzia che la guerra ha reso irraggiungibile.",
+  "text": [
+    "Ho imparato che cos’è la guerra l’anno in cui ho finito gli studi. Dal 2014 ho perso colleghi giornalisti, amici e la mia terra. Non posso più andare a trovare i nonni, con cui ho passato l’infanzia, perché la loro città è occupata dalla Russia.",
+    "Anche le mie foto di famiglia, i miei giocattoli e i miei lavori sono occupati.",
+    "Così continuo a vedere queste cose morbide ovunque intorno a me: orsacchiotti dietro un vetro, un husky di peluche che aspetta di essere vinto, giocattoli su un cruscotto. Come i cuori disegnati con il gesso sul marciapiede vicino a casa mia a Odesa, questi segni dell’infanzia sono sempre vicini ma appena fuori portata, come un premio che scivola dalla pinza all’ultimo momento.",
+    "Le foto che vedi sono state scattate nel 2024, quando sono andata via da casa perché Odesa veniva attaccata con missili e droni più volte al giorno e mancava la corrente. Sono andata a Truskavets, il centro ucraino per la riabilitazione medica, fisica e psicologica dei veterani di guerra. La sera le sue strade si illuminano di macchine pesca peluche, e in mezzo camminano i soldati feriti.",
+    "Avevo appena comprato la mia prima vera fotocamera. Prima di allora avevo scattato solo qualche foto da bambina. Amo questi primi scatti come amo i primi anni della mia vita."
+  ],
+  "photos": {
+    "01-soldier-claw-machine": {
+      "alt": "Un soldato con una stampella davanti a una macchina pesca peluche illuminata, con un grande orso di peluche bianco in braccio, dietro di lui una fila che aspetta al buio",
+      "caption": "Pesca peluche di notte"
+    },
+    "05-bears": {
+      "alt": "Grandi orsi di peluche dietro il vetro di macchine pesca peluche illuminate al neon",
+      "caption": "Orsi dietro il vetro"
+    },
+    "03-husky": {
+      "alt": "Un husky di peluche sopra un mucchio di pupazzi dentro una macchina pesca peluche",
+      "caption": "Husky in cima"
+    },
+    "04-chalk-hearts": {
+      "alt": "Disegni con il gesso di un gatto, cuori e una stella sulle pietre del selciato, al bordo dell’immagine una scarpa nera",
+      "caption": "Gesso sul marciapiede"
+    },
+    "02-window-snowflake": {
+      "alt": "Una finestra bianca in una facciata di pietra grigia, con un fiocco di neve di carta sul vetro e dentro un’ombra a forma di cuore",
+      "caption": "Fiocco di neve di carta"
+    },
+    "06-red-truck": {
+      "alt": "Un furgone rosso per le consegne con due piccoli orsacchiotti sul cruscotto",
+      "caption": "Autisti"
+    },
+    "07-yellow-box": {
+      "alt": "Una cassetta gialla a muro con una finestrella rotonda in cui si vede un cavallino giocattolo, sotto dei graffiti",
+      "caption": "Cassetta delle lettere"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+ "title": "Genebra",
+ "summary": "Um dia cinzento de novembro em Genebra: cisnes na água verde, pássaros nos Bains des Pâquis, fondue, um parque sob folhas caídas e nuvens de tempestade sobre o porto.",
+ "photos": {
+  "29-les-corsaires": {
+   "alt": "Três barcos sobre suportes vistos de proa, dois cobertos e com o nome Les Corsaires e um pequeno, amarelo, entre eles, nuvens escuras sobre o lago",
+   "caption": "Les Corsaires"
+  },
+  "01-swan-preening": {
+   "alt": "Um cisne branco limpando as penas em água turquesa transparente em primeiro plano, com uma ponte baixa e uma fileira de prédios de escritórios atrás, sob um céu cinza",
+   "caption": "Cisne e a ponte"
+  },
+  "02-swan-under-footbridge": {
+   "alt": "Um cisne branco em água preta ao lado de uma parede de concreto manchada, com uma passarela de tela metálica cruzando a imagem na diagonal",
+   "caption": "Sob a passarela"
+  },
+  "03-swan-by-the-wall": {
+   "alt": "Um cisne branco em água escura e ondulada, abaixo de um muro de concreto com musgo e do canto de um guarda-corpo de tela",
+   "caption": "Cisne na água preta"
+  },
+  "04-three-swans": {
+   "alt": "Dois cisnes jovens, marrons e brancos, e um cisne branco em água cinza, com uma ponte e prédios de bancos atrás, uma árvore laranja à esquerda",
+   "caption": "Três cisnes no Ródano"
+  },
+  "05-swan-and-flags": {
+   "alt": "Um cisne nadando em direção à câmera em água verde-acinzentada, com uma ponte de bandeiras coloridas e uma árvore sem folhas com lâmpadas penduradas atrás",
+   "caption": "Bandeiras na ponte"
+  },
+  "06-swan-from-above": {
+   "alt": "Um cisne visto de cima em água verde-escura, com as asas erguidas e o pescoço curvado para trás sobre o corpo",
+   "caption": "Cisne visto de cima"
+  },
+  "07-leaf-on-water": {
+   "alt": "Uma única folha laranja de plátano flutuando em água transparente verde-clara",
+   "caption": "Uma folha"
+  },
+  "08-gull-on-the-sign": {
+   "alt": "Uma gaivota sobre uma placa amarela onde se lê Genève Pâquis, com uma montanha baixa sob nuvens ao longe",
+   "caption": "Genève Pâquis"
+  },
+  "09-gull-taking-off": {
+   "alt": "Uma gaivota de patas vermelhas levantando voo acima da placa amarela Genève Pâquis contra um céu cinza, com as asas borradas",
+   "caption": "Decolagem"
+  },
+  "11-pigeon-and-plaque": {
+   "alt": "Um pombo voando ao lado de uma parede branca com uma placa de latão, um fio de lâmpadas e um cartaz azul colado com dois velhos e peixes",
+   "caption": "Hommage à Raymond"
+  },
+  "12-pigeon-under-the-table": {
+   "alt": "Um pombo de asas abertas pousando ao lado de uma mesa verde-menta, com um cartaz de dois homens segurando um peixe colado na parede atrás",
+   "caption": "Pouso"
+  },
+  "13-sparrows-on-a-plate": {
+   "alt": "Três pardais comendo sobras num prato branco sobre um balcão de aço, com um balde branco ao lado",
+   "caption": "Sobras"
+  },
+  "14-fondue": {
+   "alt": "Uma panela vermelha de fondue de queijo vista de cima numa mesa verde-menta, ao lado de uma bandeja com uma cesta de pão, batatas e ostras",
+   "caption": "Fondue"
+  },
+  "15-oysters": {
+   "alt": "Uma bandeja de almoço vista de cima: uma cesta de pão, uma tigela de batatas, salada de frutas, um prato com cinco ostras e limão, chá, sal e pimenta",
+   "caption": "Ostras, pão, batatas"
+  },
+  "16-fondue-burners": {
+   "alt": "Fileiras de fogareiros pretos de fondue numa prateleira verde-menta e, abaixo, aros de metal empilhados em vermelho, azul, amarelo, rosa e verde, com vacas e pinheiros recortados",
+   "caption": "Fogareiros de fondue"
+  },
+  "17-swan-no-smoking": {
+   "alt": "Um cisne em água rasa diante de um píer de concreto com um sinal vermelho de proibido fumar pintado",
+   "caption": "Proibido fumar"
+  },
+  "18-villa-in-storm-light": {
+   "alt": "Um casarão claro iluminado pelo sol sob um céu escuro de tempestade, um grande cedro à esquerda, o lago entre eles e folhas caídas no gramado",
+   "caption": "Luz antes da chuva"
+  },
+  "19-runner-at-the-colonnade": {
+   "alt": "Um corredor de blusa branca e short amarelo numa rua do parque, ao lado de uma colunata de pedra, com galhos quase sem folhas acima",
+   "caption": "Corredor no parque"
+  },
+  "20-bench-in-the-leaves": {
+   "alt": "Duas pessoas com um cachorro pequeno junto a bancos verdes de parque, com um gramado coberto de folhas laranja em primeiro plano",
+   "caption": "Perto do banco"
+  },
+  "21-four-in-the-wind": {
+   "alt": "Quatro pessoas subindo um gramado verde e amplo contra o vento, uma delas atrás de um guarda-chuva xadrez, com uma balaustrada e o lago atrás",
+   "caption": "Quatro no vento"
+  },
+  "22-pollarded-tree": {
+   "alt": "Uma árvore escura, muito podada, com brotos novos e finos se abrindo em leque sobre um gramado verde, árvores alaranjadas ao longo da outra margem",
+   "caption": "Árvore podada"
+  },
+  "23-goal-in-the-park": {
+   "alt": "Dois pequenos gols de futebol num gramado de parque coberto de folhas espalhadas, com árvores amarelas e alaranjadas atrás",
+   "caption": "Gol vazio"
+  },
+  "24-harbour-under-clouds": {
+   "alt": "Barcos cobertos e mastros nus num porto, com uma fileira de prédios da cidade atrás e um pico nevado aparecendo entre nuvens escuras e pesadas",
+   "caption": "Porto sob as nuvens"
+  },
+  "25-fisherman-and-cranes": {
+   "alt": "Um homem pescando num píer de madeira em água agitada verde-acinzentada, com três estacas de amarração ao lado, guindastes e nuvens de tempestade na outra margem",
+   "caption": "Pescador"
+  },
+  "26-fisherman-and-the-far-shore": {
+   "alt": "Um pescador num píer olhando para a câmera, com estacas de amarração na água, dezenas de aves aquáticas escuras e a orla da cidade atrás dele",
+   "caption": "Linha na água"
+  },
+  "27-net-and-rope": {
+   "alt": "Uma rede verde e uma corda vermelha com um nó e um gancho de metal penduradas contra um céu cinza e nublado",
+   "caption": "Rede e corda"
+  },
+  "28-two-on-the-jetty": {
+   "alt": "Duas pessoas pescando na ponta de um píer com uma caixa térmica azul, os prédios da orla e montanhas cobertas de nuvens do outro lado do lago",
+   "caption": "Dois no píer"
+  }
+ }
+}

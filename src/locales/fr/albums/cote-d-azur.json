@@ -1,0 +1,134 @@
+{
+	"title": "Étés sur la Côte d’Azur",
+	"summary": "Des jardins, des ruelles, des toits et la mer : des étés sur la Côte d’Azur.",
+	"photos": {
+		"01-suitcase": {
+			"alt": "Une femme en robe turquoise à volants tirant une valise rouge sur une mosaïque de galets, vue d’en haut",
+			"caption": "Arrivée"
+		},
+		"02-crochet-flowers": {
+			"alt": "Un rideau de fleurs au crochet roses, lilas et bleu canard, suspendu sous une vieille arche en pierre, un bougainvillier au-dessus",
+			"caption": "Rideau au crochet"
+		},
+		"03-cat-shelter": {
+			"alt": "Un abri en bois rose pour les chats des rues, avec un griffoir en forme de tête de chat sur le toit",
+			"caption": "Maison des chats"
+		},
+		"04-green-shutter": {
+			"alt": "Une persienne verte et une grille de fenêtre blanche en fer forgé en plein soleil, des branches d’olivier à gauche",
+			"caption": "Persienne et grille"
+		},
+		"05-alley": {
+			"alt": "Une ruelle étroite menant à une arche fermée par une grille, des assiettes en céramique au mur et un rideau de perles à la fenêtre au-dessus, en noir et blanc",
+			"caption": "Ruelle aux assiettes"
+		},
+		"06-agave": {
+			"alt": "Une grande rosette d’agave, un arbuste en fleurs derrière",
+			"caption": "Agave"
+		},
+		"07-cactus": {
+			"alt": "Deux colonnes d’euphorbe aux pointes fleuries de rouge, devant des palmiers et le ciel",
+			"caption": "Pointes rouges"
+		},
+		"08-statue": {
+			"alt": "La statue blanche d’une femme dans une niche de rocher, encadrée de plantes grimpantes et de fougères",
+			"caption": "Statue de jardin"
+		},
+		"09-bamboo-shadow": {
+			"alt": "L’ombre de feuilles de bambou sur un mur clair en crépi, en noir et blanc",
+			"caption": "Ombre"
+		},
+		"10-cafe-table": {
+			"alt": "Une petite table de café blanche et des chaises pliantes dans une ruelle en escalier au soleil, en noir et blanc",
+			"caption": "Terrasse vide"
+		},
+		"11-tiled-stairs": {
+			"alt": "Un escalier étroit avec des carreaux de céramique à motifs sur chaque contremarche et une main courante, en noir et blanc",
+			"caption": "Escalier carrelé"
+		},
+		"12-swimmer": {
+			"alt": "Une nageuse vue de dos au large, dans une eau calme, un cap à l’horizon, en noir et blanc",
+			"caption": "Nageuse"
+		},
+		"13-cat-on-wall": {
+			"alt": "Les oreilles et les yeux d’un chat dépassant d’un mur sombre, sur un ciel pâle, en noir et blanc",
+			"caption": "Chat sur le mur"
+		},
+		"14-foot-in-surf": {
+			"alt": "Un pied nu en sandale sur une plage de galets, au moment où arrive l’écume d’une vague, vu d’en haut, en noir et blanc",
+			"caption": "Écume"
+		},
+		"15-wave-rocks": {
+			"alt": "Une vague se brisant contre un rocher sur un rivage de galets, en noir et blanc",
+			"caption": "Vague et rocher"
+		},
+		"16-beach-stairs": {
+			"alt": "Des marches en métal avec des garde-corps en câble, descendant vers une plage de galets, en noir et blanc",
+			"caption": "Escalier vers la plage"
+		},
+		"17-table-for-two": {
+			"alt": "Deux chaises pliantes turquoise et une petite table dans une ruelle au soleil, sous un plumbago en fleurs, une maison rose au bout",
+			"caption": "Table pour deux"
+		},
+		"18-ivy-window": {
+			"alt": "Une fenêtre en bois sombre à moitié cachée par des feuilles de lierre au soleil",
+			"caption": "Fenêtre dans le lierre"
+		},
+		"19-bell-tower": {
+			"alt": "Un clocher orange au-dessus de toits en tuiles, des collines boisées et la mer dans la brume au loin",
+			"caption": "Clocher"
+		},
+		"20-honesty": {
+			"alt": "Les gousses translucides de la monnaie-du-pape, Lunaria annua, fines comme du papier, sur des tiges minces devant un feuillage vert flou",
+			"caption": "Monnaie-du-pape, Lunaria annua"
+		},
+		"21-through-the-screen": {
+			"alt": "Des feuilles au soleil, floues, vues à travers les mailles fines d’une moustiquaire",
+			"caption": "À travers la moustiquaire"
+		},
+		"22-roofs-and-sea": {
+			"alt": "Des toits en tuiles descendant par paliers vers une mer turquoise, des terrasses avec des plantes en pot et un parasol blanc",
+			"caption": "Toits et mer"
+		},
+		"23-window-to-the-sea": {
+			"alt": "L’encadrement en pierre d’une fenêtre donnant sur une mer bleue et un petit bateau blanc, un brin de verdure dans le coin",
+			"caption": "Fenêtre sur la mer"
+		},
+		"24-through-the-wall": {
+			"alt": "Une ouverture dans la pierre brute encadrant une forêt de pins et le flanc d’une colline, une maison blanche en contrebas",
+			"caption": "À travers le mur"
+		},
+		"25-children-on-rocks": {
+			"alt": "Deux enfants qui pataugent et grimpent sur des rochers sombres au bord d’une eau claire, vus d’en haut entre deux blocs de pierre flous",
+			"caption": "Enfants sur les rochers"
+		},
+		"26-villa-garden": {
+			"alt": "Une villa rose pâle au bout d’une allée de jardin et d’un long bassin avec une fontaine, de grands pins et des massifs de fleurs au premier plan, une colline verte derrière",
+			"caption": "Villa au fond du jardin"
+		},
+		"27-pebbles": {
+			"alt": "Une petite collection de galets pâles et couleur rouille, disposés sur un grand rocher rougeâtre au soleil",
+			"caption": "Galets"
+		},
+		"28-catamaran-slit": {
+			"alt": "Un catamaran blanc sur une eau calme, vu par une étroite fente verticale entre deux murs de pierre sombres, une colline boisée derrière",
+			"caption": "Catamaran par la fente"
+		},
+		"29-water-through-stone": {
+			"alt": "Des rides d’eau au soleil, vues par une ouverture dans un vieux mur de pierre, des pierres floues au premier plan",
+			"caption": "L’eau à travers la pierre"
+		},
+		"30-palm-leaf": {
+			"alt": "Une feuille verte de palmier éventail à contre-jour, devant un mur de pierre flou et un feuillage sombre",
+			"caption": "Feuille de palmier"
+		},
+		"31-statue-and-yachts": {
+			"alt": "Une petite statue blanche derrière des buissons taillés et un grillage, avec deux grands yachts dans la baie et des montagnes dans la brume",
+			"caption": "Statue et yachts"
+		},
+		"32-cat-in-window": {
+			"alt": "Un chat gris endormi sur le rebord d’une fenêtre ouverte aux volets blancs, une façade crème en dessous",
+			"caption": "Chat à la fenêtre"
+		}
+	}
+}

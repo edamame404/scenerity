@@ -2,6 +2,8 @@
 // A pale matrix of words for the footer. Seeded, so the pattern is identical on every build.
 // Click a word to read a short meaning (script below; meanings live in src/data/glossary.ts).
 import { terms as words } from '../data/glossary';
+import { langOf, t } from '../i18n';
+const L = t(langOf(Astro.url.pathname));
 function rng(seed: number) {
 	return () => {
 		seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
@@ -35,7 +37,7 @@ const lines = rows.map((r, i) => ({
 	amp: 60 + ((i * 41) % 90),            // 60 to 150 px of travel
 }));
 ---
-<div class="wordfield" aria-hidden="true">
+<div class="wordfield" aria-hidden="true" data-close={L.close}>
 	{lines.map((r) => (
 		<div class={r.reverse ? 'wf-row rev' : 'wf-row'} style={`padding-left:${r.indent}ch;--dur:${r.dur}s;--delay:${r.delay}s;--amp:${r.amp}px`} set:html={r.html} />
 	))}
@@ -49,7 +51,12 @@ const lines = rows.map((r, i) => ({
 	const field = document.querySelector<HTMLElement>('.wordfield');
 	if (field) {
 		const root = document.documentElement;
-		const uk = root.lang === 'uk';
+		// English and Ukrainian meanings come with the glossary; any other language is fetched when the page is one of its own
+		const lang = root.lang.split('-')[0];
+		let own: Record<string, { term: string; text: string }> = {};
+		const load = import.meta.glob<typeof own>('../locales/*/glossary.json', { import: 'default' })[`../locales/${lang}/glossary.json`];
+		load?.().then((g) => (own = g));
+		const meaning = (g: (typeof glossary)[number]) => (lang === 'uk' ? { term: g.ukTerm, text: g.uk } : (own[g.term] ?? { term: '', text: g.en }));
 		const byTerm = new Map(glossary.map((g) => [g.term, g]));
 		const longestFirst = [...byTerm.keys()].sort((a, b) => b.length - a.length);
 		const rows = Array.from(field.querySelectorAll<HTMLElement>('.wf-row'));
@@ -150,15 +157,16 @@ const lines = rows.map((r, i) => ({
 			const name = document.createElement('b');
 			name.textContent = g.term;
 			head.append(name);
-			if (uk) { const t = document.createElement('span'); t.textContent = g.ukTerm; head.append(t); }
+			const said = meaning(g);
+			if (said.term && said.term !== g.term) { const t = document.createElement('span'); t.textContent = said.term; head.append(t); }
 			const x = document.createElement('button');
 			x.type = 'button';
-			x.setAttribute('aria-label', uk ? 'Закрити' : 'Close');
+			x.setAttribute('aria-label', field!.dataset.close!);
 			x.textContent = '×';
 			x.addEventListener('click', close);
 			head.append(x);
 			const p = document.createElement('p');
-			p.textContent = uk ? g.uk : g.en;
+			p.textContent = said.text;
 			card.append(head, p);
 			document.body.append(mark, card);
 

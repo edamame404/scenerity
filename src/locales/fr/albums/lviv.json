@@ -1,0 +1,134 @@
+{
+	"title": "Lviv",
+	"summary": "Lviv en avril et en novembre 2024 : des arbres en fleurs, des cours, un poème sur un mur et des amis autour d’une table de cuisine.",
+	"photos": {
+		"10-blossom-and-windows": {
+			"alt": "Des branches de cerisier à fleurs doubles roses devant une façade écaillée à trois fenêtres",
+			"caption": "Fleurs et fenêtres"
+		},
+		"05-family-photos": {
+			"alt": "Un mur de vieux portraits de famille en noir et blanc encadrés, à côté d’un miroir qui les répète, une jupe sombre étalée sur des coussins en dessous",
+			"caption": "Photos de famille"
+		},
+		"01-mirror-selfie": {
+			"alt": "Une femme floue, en robe à col blanc, se photographiant dans un miroir avec un appareil compact, un brin de fleurs séchées scotché au cadre en bois",
+			"caption": "Miroir et fleurs séchées"
+		},
+		"02-chalkboard": {
+			"alt": "Un mur peint en tableau noir avec un dessin de pellicule et des mots en ukrainien, des cartes roses imprimées avec des photos épinglées autour",
+			"caption": "Jours sans paille"
+		},
+		"03-lunch": {
+			"alt": "Trois collègues à une longue table en bois devant un mur peint en tableau noir : l’une mange du brocoli, une autre tient une boulette au bout d’une fourchette, la troisième a le menton dans la main derrière un ordinateur portable",
+			"caption": "Déjeuner au bureau"
+		},
+		"04-poodle": {
+			"alt": "Un caniche abricot tout bouclé levant les yeux vers l’objectif pendant qu’une main lui caresse la tête, un jean bleu au premier plan",
+			"caption": "Caniche"
+		},
+		"06-latin-lintel": {
+			"alt": "Un linteau en pierre sculptée avec une inscription latine, des volutes et une fenêtre à barreaux sur un mur orange, maison numéro 28",
+			"caption": "Inscription latine"
+		},
+		"07-courtyard-tower": {
+			"alt": "Une coupole en cuivre vert dépassant des vieux murs d’une cour, un mur gothique à deux arcs aveugles et des arbres nus sous un ciel gris",
+			"caption": "Cour et tour"
+		},
+		"08-poem-on-the-wall": {
+			"alt": "Un poème en ukrainien de Lessia Oukraïnka peint dans une niche blanche sur un mur rose, entouré de graffitis",
+			"caption": "Poème sur le mur"
+		},
+		"09-blue-sticker": {
+			"alt": "Le dessin à l’encre bleue d’un homme barbu endormi la tête sur les bras, collé sur un mur jaune couvert de graffitis en ukrainien",
+			"caption": "Autocollant bleu"
+		},
+		"11-dominican-church": {
+			"alt": "La façade baroque illuminée d’une église la nuit, des statues blanches sur le toit et les mots « Soli Deo » sur le fronton",
+			"caption": "Église des Dominicains, la nuit"
+		},
+		"12-night-blossom": {
+			"alt": "Une masse dense de fleurs de cerisier rose pâle éclairées au flash dans l’obscurité",
+			"caption": "Fleurs la nuit"
+		},
+		"13-kitchen-counter": {
+			"alt": "Un comptoir blanc avec une bouteille de vin rouge, un verre, des sets tressés, des bols en bois et deux vases blancs de roseaux séchés, sous un plafond à lattes",
+			"caption": "Comptoir de cuisine"
+		},
+		"14-lamp": {
+			"alt": "Une lampe de table en rotin allumée, projetant un motif de lumière tressé sur la table, un vase de queues-de-lièvre séchées à côté",
+			"caption": "Lampe"
+		},
+		"15-mirror-selfie-red": {
+			"alt": "Une silhouette sombre se photographiant avec un reflex dans un miroir, au-dessus d’un vase d’herbes séchées, une fuite de lumière rouge à droite",
+			"caption": "Miroir, lumière rouge"
+		},
+		"16-coffee-table": {
+			"alt": "Une table ronde en terrazzo avec quatre tasses rouges de café noir, une carafe, des verres et des assiettes avec des œufs et de la sauce, une fuite de lumière blanche à droite",
+			"caption": "Café"
+		},
+		"17-video-call": {
+			"alt": "Un ordinateur portable sur un tabouret en bois pendant un appel vidéo entre amis, un groupe sur un canapé avec du vin, une fuite de lumière rouge à gauche",
+			"caption": "Appel vidéo"
+		},
+		"18-bench": {
+			"alt": "Un vieil homme en casquette plate et veste en cuir regardant son téléphone sur un banc en fonte aux accoudoirs en forme de lion, sa canne accrochée à l’accoudoir, une rue piétonne derrière",
+			"caption": "Banc"
+		},
+		"19-canvas-backs": {
+			"alt": "Le dos de toiles peintes accrochées à un fil sur un marché de rue, chacune signée et datée à la main, des chemises brodées et des icônes derrière",
+			"caption": "Dos des toiles"
+		},
+		"20-lantern": {
+			"alt": "Une lanterne noire à ornements dorés sur une potence en fer forgé, à côté d’une colonne blanche, des statues bâchées et le ciel bleu derrière",
+			"caption": "Lanterne"
+		},
+		"21-river-plaque": {
+			"alt": "Une petite plaque en béton avec une pierre verte sur un mur de graffitis, où il est écrit en ukrainien qu’ici coule une rivière qui n’existe pas",
+			"caption": "La rivière qui n’existe pas"
+		},
+		"22-opera-house": {
+			"alt": "Les statues et le fronton en relief de l’opéra de Lviv sur un ciel bleu, un drapeau ukrainien derrière la figure dorée du centre, des statues bâchées aux angles",
+			"caption": "Opéra"
+		},
+		"23-green-blur": {
+			"alt": "Un flou doux de colline verte et de ciel bleu, avec un fort grain de pellicule",
+			"caption": "Flou vert"
+		},
+		"24-laughing": {
+			"alt": "Une femme aux longs cheveux foncés riant les yeux fermés, devant une suspension en macramé et une fenêtre",
+			"caption": "Rire"
+		},
+		"25-two-in-the-kitchen": {
+			"alt": "Deux femmes à une table de cuisine en bois avec une boîte cadeau et une tasse, une fontaine à eau derrière",
+			"caption": "À deux dans la cuisine"
+		},
+		"26-second-of-november": {
+			"alt": "Deux femmes souriantes à une table de cuisine, derrière un calendrier en bois qui affiche « 02 November », une boîte cadeau et une plante à côté d’elles",
+			"caption": "2 novembre"
+		},
+		"27-couple-and-turbine": {
+			"alt": "Deux personnes serrées l’une contre l’autre sur un chemin de gravier devant une haute éolienne, des épicéas derrière, en noir et blanc",
+			"caption": "Près de l’éolienne"
+		},
+		"28-turbines-on-the-ridge": {
+			"alt": "Un chemin de gravier montant sur une crête et passant devant une haute éolienne, deux autres plus petites au loin, en noir et blanc",
+			"caption": "Éoliennes sur la crête"
+		},
+		"29-turbine-silhouette": {
+			"alt": "Le moyeu et les pales d’une éolienne en silhouette sur un ciel lumineux, en noir et blanc",
+			"caption": "Éolienne à contre-jour"
+		},
+		"30-turbine-from-below": {
+			"alt": "Le mât d’une éolienne et une longue pale en forte contre-plongée, sur un ciel gris, en noir et blanc",
+			"caption": "Éolienne vue d’en bas"
+		},
+		"31-couple-close": {
+			"alt": "Une femme souriante et un homme en T-shirt Hilfiger sur un chemin de gravier, une rangée d’éoliennes sur la crête derrière eux, en noir et blanc",
+			"caption": "Tout près, dans le vent"
+		},
+		"32-dog": {
+			"alt": "Un petit chien blanc et noir avec un harnais à motifs, la langue dehors, sur du gravier au soleil, de longues ombres à côté de lui, en noir et blanc",
+			"caption": "Chien sur le gravier"
+		}
+	}
+}

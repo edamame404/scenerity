@@ -1,0 +1,170 @@
+{
+  "title": "Pierwszy raz w Rzymie",
+  "summary": "Rzym w styczniu: Panteon, dziedzińce, mewy na ruinach i Forum w niskim zimowym słońcu.",
+  "photos": {
+    "10-scooter-mirror": {
+      "alt": "Ulica odbita w lusterku skutera, za nim krusząca się ściana z szablonem postaci, które ewoluują w rowerzystę",
+      "caption": "Lusterko skutera"
+    },
+    "01-lantern-arch": {
+      "alt": "Latarnia wisząca w ciemnym łuku, przez który widać jasny dziedziniec z balustradą i okrągłym oknem",
+      "caption": "Latarnia w łuku"
+    },
+    "02-pantheon-dome": {
+      "alt": "Kasetonowa kopuła Panteonu widziana z dołu, rzędy kwadratowych wnęk zwężają się ku środkowi",
+      "caption": "Kopuła Panteonu"
+    },
+    "03-fountain-rotonda": {
+      "alt": "Rzeźbione kamienne postacie i herb na fontannie, gołębie na krawędzi, z tyłu budynki w pastelowych kolorach",
+      "caption": "Fontanna, Piazza della Rotonda"
+    },
+    "04-fountain-and-houses": {
+      "alt": "Kamienna fontanna z inskrypcją na tle pomarańczowych i kremowych budynków, siedzą na niej gołębie",
+      "caption": "Fontanna i domy"
+    },
+    "05-obelisk-pigeons": {
+      "alt": "Podstawa obelisku z rzeźbionymi puttami i inskrypcją, gołębie na kamieniu, szare niebo",
+      "caption": "Obelisk i gołębie"
+    },
+    "06-gull-in-flight": {
+      "alt": "Biała mewa w locie na tle ciemnych drzwi i jasnej kamiennej ściany",
+      "caption": "Mewa w locie"
+    },
+    "07-stone-wall-gull": {
+      "alt": "Jasny zwietrzały kamienny mur, po prawej przelatuje jedna mewa",
+      "caption": "Kamienny mur i mewa"
+    },
+    "08-lamp-and-vine": {
+      "alt": "Czarna żelazna latarnia uliczna na ścianie porośniętej suchym pnączem",
+      "caption": "Latarnia i suche pnącze"
+    },
+    "09-door-ring": {
+      "alt": "Zniszczone żelazne kółko na ciemnozielonych drzwiach, obok drugie, rozmyte",
+      "caption": "Kółko na drzwiach"
+    },
+    "11-posters": {
+      "alt": "Dwa plakaty naklejone na gołą otynkowaną ścianę: niebieski profil z sercem i czarno-biała wersja „Krzyku”, po obu stronach suche pnącza",
+      "caption": "Plakaty na ścianie"
+    },
+    "12-courtyard-palm": {
+      "alt": "Żółty dziedziniec z fontanną w kształcie kamiennej głowy, wysoką palmą i donicami z terakoty widziany przez ciemne drzwi",
+      "caption": "Dziedziniec z palmą"
+    },
+    "13-church-facade": {
+      "alt": "Barokowa fasada kościoła z aniołami nad frontonem, za nią niebieska kopuła, po obu stronach płaskie nowoczesne budynki",
+      "caption": "Sant’Andrea della Valle"
+    },
+    "14-rooftop-palms": {
+      "alt": "Małe palmy w donicach wzdłuż krawędzi dachu budynku w kolorze terakoty, obok latarnia kościelnej kopuły",
+      "caption": "Palmy na dachu"
+    },
+    "15-giordano-bruno": {
+      "alt": "Posąg z brązu w kapturze na placu targowym wśród straganów, za nim ochrowe i brązowe domy",
+      "caption": "Giordano Bruno"
+    },
+    "16-statue-in-window": {
+      "alt": "Marmurowa postać z rogiem obfitości w oświetlonej niszy widziana przez okno z czarnymi ramami, obok tabliczka „Scala B”",
+      "caption": "Posąg w oknie"
+    },
+    "17-gulls-on-statue": {
+      "alt": "Dwie mewy na kamiennej rzeźbie na tle różowo-szarego nieba",
+      "caption": "Mewy na posągu"
+    },
+    "18-bridge-sculpture": {
+      "alt": "Kamienna postać stojąca nad pogrążonymi w żałobie postaciami, rzeźba na moście, za nią miękkie chmury",
+      "caption": "Rzeźba na tle nieba"
+    },
+    "19-lilies": {
+      "alt": "Zbliżenie obrazu z białymi liliami na ciemnozłotym tle, w rogu dłoń",
+      "caption": "Lilie"
+    },
+    "20-scuola-pontificia": {
+      "alt": "Fronton i drzwi oświetlone nocą pod napisem „Scuola Pontificia Femminile”, na ścianie cienie drzew",
+      "caption": "Scuola Pontificia"
+    },
+    "21-blue-door": {
+      "alt": "Niebieskie drzwi z żelaznym naświetlem i białym wieńcem, dwa drzewka w donicach i zaparkowany motocykl",
+      "caption": "Niebieskie drzwi"
+    },
+    "22-column-st-paul": {
+      "alt": "Posąg świętego Pawła na szczycie rzeźbionej kolumny, białe niebo",
+      "caption": "Kolumna Marka Aureliusza"
+    },
+    "23-plane": {
+      "alt": "Mały samolot na miękkim szarym niebie",
+      "caption": "Samolot"
+    },
+    "24-pavement-holes": {
+      "alt": "Osiem ciemnych otworów w kształcie liści w jasnym kamiennym bruku, razem tworzą kwiat",
+      "caption": "Otwory w bruku"
+    },
+    "25-street-to-colosseum": {
+      "alt": "Wąska ulica z wiszącymi lampami, na końcu małe Koloseum",
+      "caption": "Ulica do Koloseum"
+    },
+    "26-colosseum-wall": {
+      "alt": "Górne kondygnacje muru Koloseum z cegły i trawertynu pod niebieskim niebem",
+      "caption": "Koloseum od środka"
+    },
+    "27-wall-and-gull": {
+      "alt": "Ceglany mur obramowany blokami kamienia, na bladoniebieskim niebie jedna mewa",
+      "caption": "Mur i mewa"
+    },
+    "28-gull-on-rail": {
+      "alt": "Mewa stoi pod żelazną barierką, za nią rozmyte ruiny",
+      "caption": "Mewa przy barierce"
+    },
+    "29-arch-of-titus": {
+      "alt": "Kasetonowe podniebienie Łuku Tytusa ze skrzydlatymi postaciami w pachwinach",
+      "caption": "Łuk Tytusa"
+    },
+    "30-statues-on-roof": {
+      "alt": "Dwa białe posągi na rogu dachu na tle niebieskiego nieba i chmury, na głowie jednego mewa",
+      "caption": "Posągi na dachu"
+    },
+    "31-castor-columns-grey": {
+      "alt": "Trzy kolumny z belkowaniem świątyni Kastora i Polluksa na tle jasnego nieba",
+      "caption": "Świątynia Kastora"
+    },
+    "32-gull-and-temple": {
+      "alt": "Mewa stoi przed kolumnami świątyni Antonina i Faustyny, w którą wbudowano kościół",
+      "caption": "Mewa i świątynia"
+    },
+    "33-castor-columns-blue": {
+      "alt": "Trzy korynckie kolumny z kamienną belką nad nimi na tle niebieskiego nieba, ptak w locie",
+      "caption": "Kolumny, niebieskie niebo"
+    },
+    "34-bell-tower": {
+      "alt": "Ceglana dzwonnica z łukowymi oknami i małymi kolorowymi krążkami na tle ciemnoniebieskiego nieba",
+      "caption": "Dzwonnica"
+    },
+    "35-cypresses": {
+      "alt": "Dwa pnie cyprysów z ciemnozielonymi koronami w ciepłym świetle, białe niebo",
+      "caption": "Cyprysy"
+    },
+    "36-two-gulls": {
+      "alt": "Dwie mewy na trawiastym zboczu nad ruinami i nagim drzewem, długie cienie",
+      "caption": "Dwie mewy"
+    },
+    "37-gull-and-palm": {
+      "alt": "Głowa mewy w trawie obok palmy wachlarzowej, w rogu miękkie czerwone zaświetlenie kliszy",
+      "caption": "Mewa i palma"
+    },
+    "38-railing-sweater": {
+      "alt": "Kobieta w białym swetrze w warkocze opiera się o drewnianą barierkę między pniami cyprysów, za nią ruiny",
+      "caption": "Przy barierce"
+    },
+    "39-profile-in-sun": {
+      "alt": "Kobieta z profilu, jej długie włosy oświetla niskie słońce, za nią pnie cyprysów",
+      "caption": "Profil w słońcu"
+    },
+    "40-reading": {
+      "alt": "Fotografka w okularach w ciemnych oprawkach czyta małą książkę na ławce pod drzewami oliwnymi",
+      "caption": "Ja z książką"
+    },
+    "41-sunglasses": {
+      "alt": "Kobieta w okularach przeciwsłonecznych i ciemnej kurtce przy żelaznej barierce i ścianie z cegły i kamienia, pod światło",
+      "caption": "Okulary przeciwsłoneczne"
+    }
+  }
+}

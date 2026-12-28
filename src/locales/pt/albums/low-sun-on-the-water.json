@@ -1,0 +1,54 @@
+{
+ "title": "Sol baixo sobre a água",
+ "summary": "Luz do fim da tarde em barcos, vidro e areia ao longo da Côte d’Azur e da costa da Ligúria.",
+ "photos": {
+  "02-glass-shadow": {
+   "alt": "Uma taça de vinho projetando uma sombra comprida numa mesa clara de madeira, a lente de uma filmadora e um copo verde na borda da imagem",
+   "caption": "Vidro e sombra"
+  },
+  "01-catamaran": {
+   "alt": "A popa de um catamarã branco com reflexos ondulados do sol na água correndo pelo casco, água escura embaixo",
+   "caption": "Reflexos no casco"
+  },
+  "03-bench": {
+   "alt": "Um banco de ferro fundido com encosto ornamentado sob o sol baixo, contra uma parede amarela de reboco, com a sombra do banco na parede",
+   "caption": "Banco no último sol"
+  },
+  "04-silhouettes": {
+   "alt": "As silhuetas de duas pessoas caminhando numa margem rochosa, com o sol baixo e o mar atrás, em preto e branco",
+   "caption": "Passantes contra o sol"
+  },
+  "05-ferry": {
+   "alt": "Uma pequena barca branca atravessando uma baía, emoldurada por uma antiga torre de pedra com boias laranja, uma encosta com casas ao fundo",
+   "caption": "Barca na baía"
+  },
+  "06-boat-at-sunset": {
+   "alt": "A silhueta de um barco pequeno na água cintilante, um litoral enevoado e montanhas sob um céu cor de pêssego",
+   "caption": "Barquinho, céu pêssego"
+  },
+  "07-beach-sanremo": {
+   "alt": "Uma praia em curva com guarda-sóis listrados fechados e alguns banhistas na água, uma marina com mastros atrás",
+   "caption": "Praia, Sanremo"
+  },
+  "08-swimmer-and-alps": {
+   "alt": "Uma nadadora de touca rosa entra no mar de braços abertos, de frente para uma baía com uma cidade na outra margem e os Alpes nevados atrás",
+   "caption": "Rumo à baía"
+  },
+  "09-swimmer-and-buoys": {
+   "alt": "Uma nadadora de touca rosa atravessa uma baía ao longo de uma linha curva de boias amarelas, com casas e pinheiros-mansos na margem atrás",
+   "caption": "Ao longo das boias"
+  },
+  "11-lookout-silhouettes": {
+   "alt": "Silhuetas de pessoas num promontório rochoso ao pôr do sol: um grupo junto a um parapeito redondo, um casal e uma criança com um adulto",
+   "caption": "Mirante ao pôr do sol"
+  },
+  "12-spray-and-flare": {
+   "alt": "Ondas quebram num penhasco escuro à luz do sol poente, com reflexos da lente atravessando a imagem e uma cerca de corda ao longo do caminho no canto",
+   "caption": "Respingos e reflexos"
+  },
+  "13-breaking-wave": {
+   "alt": "Uma onda se desfaz em respingos dourados sob o sol baixo, colinas enevoadas na outra margem",
+   "caption": "Onda na última luz"
+  }
+ }
+}

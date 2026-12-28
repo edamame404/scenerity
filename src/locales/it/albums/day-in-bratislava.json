@@ -1,0 +1,98 @@
+{
+  "title": "Un giorno a Bratislava",
+  "summary": "Una giornata a Bratislava: un ponte a forma di disco volante, sculture in riva all’acqua, scale, ombre e vetro.",
+  "photos": {
+    "01-golfer": {
+      "alt": "L’alta scultura gialla, rossa e blu di un golfista su un prato in riva all’acqua, in cielo una fila di cormorani in volo",
+      "caption": "Golfista e cormorani"
+    },
+    "03-perforated-wall": {
+      "alt": "Un edificio rotondo con un rivestimento di metallo forato accanto a una rampa curva di cemento, sopra nuvole pesanti, in bianco e nero",
+      "caption": "Parete forata"
+    },
+    "04-embrace": {
+      "alt": "Una scultura bianca lucida di due figure che si abbracciano in una galleria, sulla parete dietro due dipinti dai colori tenui",
+      "caption": "Abbraccio"
+    },
+    "05-light-stripes": {
+      "alt": "Fasce di sole su un pavimento scuro da una porta a vetri, con l’ombra di una maniglia e di foglie, in bianco e nero",
+      "caption": "Strisce di luce"
+    },
+    "06-lizard": {
+      "alt": "Una piccola lucertola ferma su un cordolo di cemento ruvido, sopra dell’erba",
+      "caption": "Lucertola"
+    },
+    "09-stairs": {
+      "alt": "Un’ampia scala di cemento che sale tra due muri, per metà in ombra, in bianco e nero",
+      "caption": "Scala e ombra"
+    },
+    "11-frosted-glass": {
+      "alt": "Due colonne scure dietro pannelli di vetro satinato in una griglia di telai neri, in basso due piccoli faretti",
+      "caption": "Vetro satinato"
+    },
+    "13-painting": {
+      "alt": "Particolare di un dipinto di erbe selvatiche e fiori in verdi, gialli e rosa chiari",
+      "caption": "Erba dipinta"
+    },
+    "14-shade-and-light": {
+      "alt": "Tende a rullo sotto uno schermo di metallo forato, attraversate da un’ombra, in bianco e nero",
+      "caption": "Ombra e luce"
+    },
+    "16-spiral-stairs": {
+      "alt": "Una scala curva rivestita di moquette vista dall’alto, con i bordi metallici dei gradini aperti a ventaglio, in bianco e nero",
+      "caption": "Scala a chiocciola"
+    },
+    "17-disc": {
+      "alt": "Una scultura rotonda d’acciaio con un intaglio, su un supporto alto, incorniciata tra due muri con l’acqua alle spalle, in bianco e nero",
+      "caption": "Disco sull’acqua"
+    },
+    "19-gravel-shadow": {
+      "alt": "L’ombra di un ramo che si allarga sulla ghiaia fine, in bianco e nero",
+      "caption": "Ombra sulla ghiaia"
+    },
+    "20-cd": {
+      "alt": "Il libretto di un CD cinese e il disco aperti sotto un vetro, sopra un foglio di piccoli disegni a inchiostro con scritte a mano",
+      "caption": "Badu"
+    },
+    "21-blinds": {
+      "alt": "Tende a rullo sotto uno schermo di metallo forato, attraversate da un’ombra alta, con una fessura luminosa in cima",
+      "caption": "Tende"
+    },
+    "22-rings": {
+      "alt": "Due anelli da ginnastica d’acciaio appesi a una sbarra contro un cielo scuro, in bianco e nero",
+      "caption": "Anelli"
+    },
+    "23-mosaic": {
+      "alt": "Un’enorme scultura curva a mosaico in tessere bianche e nere, dietro due piccoli visitatori accanto alla ringhiera",
+      "caption": "Ala a mosaico"
+    },
+    "08-ufo-bridge": {
+      "alt": "Il ponte Most SNP e la sua torre a forma di disco volante visti dall’alto, dall’altra riva del fiume, in bianco e nero",
+      "caption": "Il ponte e il disco"
+    },
+    "10-ufo-below": {
+      "alt": "La terrazza panoramica a forma di disco volante della torre del ponte, vista di notte esattamente da sotto, con i cavi aperti a ventaglio, in bianco e nero",
+      "caption": "Il disco da sotto"
+    },
+    "02-billa": {
+      "alt": "La vetrata di un supermercato coperta dalla grande foto di una donna sorridente, il viso macchiato di inchiostro scuro, accanto all’insegna BILLA rossa e gialla",
+      "caption": "Billa"
+    },
+    "07-portcullis": {
+      "alt": "Una saracinesca d’acciaio da castello appesa a un muro tra due edifici, al centro uno stemma con tre torri",
+      "caption": "Saracinesca da castello"
+    },
+    "12-clock": {
+      "alt": "L’orologio di una facciata sopra tre file di campanelle dalle ombre lunghe, in basso una persona esce da un passaggio buio, in bianco e nero",
+      "caption": "Orologio e campanelle"
+    },
+    "15-hearts": {
+      "alt": "Tre cuori in stile pixel, crema, blu e rosso, fissati a un muro di pietra scanalata sopra dei graffiti gialli",
+      "caption": "Tre cuori"
+    },
+    "18-white-building": {
+      "alt": "Un albero spoglio davanti a un edificio di pietra bianca con un’apertura quadrata sul cielo, davanti gradini scuri",
+      "caption": "Albero spoglio, edificio bianco"
+    }
+  }
+}

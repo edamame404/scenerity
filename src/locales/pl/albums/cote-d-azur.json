@@ -1,0 +1,134 @@
+{
+  "title": "Lato na Lazurowym Wybrzeżu",
+  "summary": "Ogrody, zaułki, dachy i morze: letnie pobyty na Lazurowym Wybrzeżu.",
+  "photos": {
+    "01-suitcase": {
+      "alt": "Kobieta w turkusowej sukience z falbanami ciągnie czerwoną walizkę po mozaice z kamyków, widok z góry",
+      "caption": "Przyjazd"
+    },
+    "02-crochet-flowers": {
+      "alt": "Szydełkowa zasłona z różowych, liliowych i turkusowych kwiatów pod zniszczonym kamiennym łukiem, nad nią bugenwilla",
+      "caption": "Szydełkowa zasłona"
+    },
+    "03-cat-shelter": {
+      "alt": "Różowy drewniany domek dla bezdomnych kotów, na wierzchu drapak w kształcie kociej głowy",
+      "caption": "Koci domek"
+    },
+    "04-green-shutter": {
+      "alt": "Zielona okiennica żaluzjowa i biała krata okienna z kutego żelaza w ostrym słońcu, po lewej gałązki oliwne",
+      "caption": "Okiennica i krata"
+    },
+    "05-alley": {
+      "alt": "Wąski zaułek prowadzący do łuku z bramą, ceramiczne talerze na ścianie i zasłona z koralików w oknie powyżej, zdjęcie czarno-białe",
+      "caption": "Zaułek z talerzami"
+    },
+    "06-agave": {
+      "alt": "Duża rozeta agawy, za nią kwitnący krzew",
+      "caption": "Agawa"
+    },
+    "07-cactus": {
+      "alt": "Dwie kolumny wilczomlecza z czerwonymi kwiatami na czubkach na tle palm i nieba",
+      "caption": "Czerwone czubki"
+    },
+    "08-statue": {
+      "alt": "Biały posąg kobiety w skalnej niszy, wokół pnącza i paprocie",
+      "caption": "Ogrodowa rzeźba"
+    },
+    "09-bamboo-shadow": {
+      "alt": "Cień liści bambusa na jasnej otynkowanej ścianie, zdjęcie czarno-białe",
+      "caption": "Cień"
+    },
+    "10-cafe-table": {
+      "alt": "Mały biały stolik kawiarniany i składane krzesła w nasłonecznionym zaułku ze schodami, zdjęcie czarno-białe",
+      "caption": "Pusty taras"
+    },
+    "11-tiled-stairs": {
+      "alt": "Wąskie schody z wzorzystymi ceramicznymi płytkami na pionowej ściance każdego stopnia i z poręczą, zdjęcie czarno-białe",
+      "caption": "Schody z płytkami"
+    },
+    "12-swimmer": {
+      "alt": "Pływaczka widziana od tyłu na spokojnej otwartej wodzie, na horyzoncie przylądek, zdjęcie czarno-białe",
+      "caption": "Pływaczka"
+    },
+    "13-cat-on-wall": {
+      "alt": "Uszy i oczy kota wystające znad ciemnego muru na tle jasnego nieba, zdjęcie czarno-białe",
+      "caption": "Kot na murze"
+    },
+    "14-foot-in-surf": {
+      "alt": "Bosa stopa w sandale na kamienistej plaży, podpływa do niej piana z fali, widok z góry, zdjęcie czarno-białe",
+      "caption": "Piana"
+    },
+    "15-wave-rocks": {
+      "alt": "Fala rozbija się o skałę na kamienistym brzegu, zdjęcie czarno-białe",
+      "caption": "Fala i skała"
+    },
+    "16-beach-stairs": {
+      "alt": "Metalowe schodki z balustradą z linek prowadzą na kamienistą plażę, zdjęcie czarno-białe",
+      "caption": "Schodki na plażę"
+    },
+    "17-table-for-two": {
+      "alt": "Dwa turkusowe składane krzesła i mały stolik w nasłonecznionym zaułku pod kwitnącym ołownikiem, na końcu różowy dom",
+      "caption": "Stolik dla dwojga"
+    },
+    "18-ivy-window": {
+      "alt": "Ciemne drewniane okno na wpół ukryte za oświetlonymi słońcem liśćmi bluszczu",
+      "caption": "Okno w bluszczu"
+    },
+    "19-bell-tower": {
+      "alt": "Pomarańczowa dzwonnica nad dachami z terakoty, dalej zalesione wzgórza i zamglone morze",
+      "caption": "Dzwonnica"
+    },
+    "20-honesty": {
+      "alt": "Cienkie jak papier, półprzezroczyste łuszczynki miesiącznicy, Lunaria annua, na cienkich łodygach na tle miękkiej zieleni",
+      "caption": "Miesiącznica, Lunaria annua"
+    },
+    "21-through-the-screen": {
+      "alt": "Oświetlone słońcem liście, nieostre, widziane przez drobną siatkę okienną",
+      "caption": "Przez siatkę"
+    },
+    "22-roofs-and-sea": {
+      "alt": "Dachy z terakoty schodzące ku turkusowemu morzu, tarasy z roślinami w doniczkach i biały parasol",
+      "caption": "Dachy i morze"
+    },
+    "23-window-to-the-sea": {
+      "alt": "Kamienna rama okna z widokiem w dół na niebieskie morze i małą białą łódkę, w rogu zielona gałązka",
+      "caption": "Okno na morze"
+    },
+    "24-through-the-wall": {
+      "alt": "Nierówny otwór w kamiennym murze, a w nim sosnowy las i zbocze, w dole jeden biały dom",
+      "caption": "Przez mur"
+    },
+    "25-children-on-rocks": {
+      "alt": "Dwoje dzieci brodzi i wspina się po ciemnych skałach na brzegu przejrzystej wody, widok z góry między dwoma rozmytymi blokami kamienia",
+      "caption": "Dzieci na skałach"
+    },
+    "26-villa-garden": {
+      "alt": "Bladoróżowa willa na końcu ogrodowej alejki i długiego basenu z fontanną, na pierwszym planie wysokie sosny i rabaty, z tyłu zielone wzgórze",
+      "caption": "Willa na końcu ogrodu"
+    },
+    "27-pebbles": {
+      "alt": "Mała kolekcja jasnych i rdzawych kamyków ułożonych w słońcu na dużej czerwonawej skale",
+      "caption": "Kamyki"
+    },
+    "28-catamaran-slit": {
+      "alt": "Biały katamaran na spokojnej wodzie widziany przez wąską pionową szczelinę między dwiema ciemnymi kamiennymi ścianami, za nim zalesione wzgórze",
+      "caption": "Katamaran w szczelinie"
+    },
+    "29-water-through-stone": {
+      "alt": "Oświetlona słońcem falująca woda widziana przez otwór w starym kamiennym murze, na pierwszym planie rozmyte kamienie",
+      "caption": "Woda przez kamień"
+    },
+    "30-palm-leaf": {
+      "alt": "Podświetlony zielony liść palmy wachlarzowej na tle rozmytego kamiennego muru i ciemnych roślin",
+      "caption": "Liść palmy"
+    },
+    "31-statue-and-yachts": {
+      "alt": "Mały biały posąg za przyciętymi krzewami i drucianym ogrodzeniem, w zatoce dwa duże jachty, a dalej góry we mgle",
+      "caption": "Posąg i jachty"
+    },
+    "32-cat-in-window": {
+      "alt": "Szary kot śpi na parapecie otwartego okna z białymi okiennicami, poniżej kremowa elewacja",
+      "caption": "Kot w oknie"
+    }
+  }
+}

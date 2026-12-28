@@ -1,0 +1,110 @@
+{
+	"title": "Dolomites, Venise et Milan",
+	"summary": "Des montagnes, des lacs et un canal dans le nord de l’Italie, juin et juillet 2024.",
+	"photos": {
+		"01-foggy-peak": {
+			"alt": "Un sommet rocheux sombre pris dans les nuages, au-dessus de pins et de feuilles vertes, ciel très blanc",
+			"caption": "Sommet dans les nuages"
+		},
+		"02-venice-canal": {
+			"alt": "Un canal étroit à Venise entre des maisons roses et en brique, des bateaux amarrés et des reflets, ciel bleu profond",
+			"caption": "Canal à Venise"
+		},
+		"03-dolomites-village": {
+			"alt": "Un massif rocheux strié de neige, à moitié dans les nuages, au-dessus d’un pré vert avec des chalets en bois et de grands épicéas",
+			"caption": "Village sous les sommets"
+		},
+		"04-storm-meadow": {
+			"alt": "De lourds nuages gris sur le même massif rocheux, un pré vert en fleurs et des chalets en bas",
+			"caption": "Orage sur le pré"
+		},
+		"05-four-friends": {
+			"alt": "Quatre femmes debout côte à côte sur une route de campagne devant les sommets, un pré derrière elles",
+			"caption": "Quatre amies sur la route"
+		},
+		"06-clouds-valley": {
+			"alt": "Des nuages roulant dans une vallée boisée, une crête rocheuse à droite, des mélèzes sombres devant",
+			"caption": "Nuages dans la vallée"
+		},
+		"07-rock-wall": {
+			"alt": "Une paroi rocheuse abrupte et stratifiée, de la brume sur sa crête dentelée et des pins à son pied",
+			"caption": "Paroi dans la brume"
+		},
+		"08-alpenrose": {
+			"alt": "Des rhododendrons roses et des trolles jaunes dans un pré devant une falaise claire",
+			"caption": "Rhododendrons"
+		},
+		"09-two-cows": {
+			"alt": "Deux vaches avec des cloches, au repos museau contre museau sur la rive d’un lac de montagne vert",
+			"caption": "Deux vaches au bord du lac"
+		},
+		"10-cow-by-the-lake": {
+			"alt": "Une vache brune, une cloche à son collier de cuir, couchée dans l’herbe au bord d’un lac turquoise, une paroi rocheuse derrière",
+			"caption": "Vache au bord du lac"
+		},
+		"11-waving-from-the-boat": {
+			"alt": "Une barque en bois sur un lac turquoise avec cinq amis qui font signe de la main, de hautes falaises et une forêt derrière",
+			"caption": "Saluts depuis la barque"
+		},
+		"12-hat-and-socks": {
+			"alt": "Une femme en casquette blanche et lunettes de soleil assise à la proue d’une barque en bois, des montagnes et un ciel bleu derrière",
+			"caption": "Casquette et chaussettes"
+		},
+		"13-lake-and-mountain": {
+			"alt": "Un lac turquoise avec de petites barques, au pied d’une montagne calcaire grise et d’une crête d’épicéas",
+			"caption": "Lac et montagne"
+		},
+		"14-white-flowers": {
+			"alt": "Des dryades blanches au premier plan, une vallée floue et des sommets lointains derrière",
+			"caption": "Fleurs blanches"
+		},
+		"15-three-in-the-boat": {
+			"alt": "Deux femmes et un homme avec chapeaux et lunettes de soleil dans une barque en bois, l’homme aux rames, une montagne derrière",
+			"caption": "À trois dans la barque"
+		},
+		"17-soft-flowers": {
+			"alt": "Des rhododendrons roses et des fleurs jaunes dans un flou doux, devant un petit lac de montagne",
+			"caption": "Fleurs dans le flou"
+		},
+		"18-alpenrose-lake": {
+			"alt": "Des rhododendrons roses bien nets et des trolles jaunes dans un pré au bord d’un lac de montagne vert, sous une branche de mélèze",
+			"caption": "Rhododendrons au bord du lac"
+		},
+		"19-sforza-courtyard": {
+			"alt": "La cour d’un château avec une loggia sur deux niveaux bordée de brique, un bassin rectangulaire et une pelouse avec un chapiteau en pierre au premier plan",
+			"caption": "Cour du château"
+		},
+		"20-park-and-arch": {
+			"alt": "Une vaste pelouse entre des arbres sombres, avec des gens qui se reposent, un arc de triomphe tout petit au bout du parc",
+			"caption": "Parc et arc"
+		},
+		"21-pride-at-the-arch": {
+			"alt": "Une foule dense devant une scène aux colonnes arc-en-ciel, au pied d’un arc de triomphe surmonté d’un char en bronze",
+			"caption": "Milano Pride devant l’arc"
+		},
+		"22-pride-float-google": {
+			"alt": "Un char couvert de rayures arc-en-ciel et de ballons verts et jaunes, des gens dessus, la foule en bas",
+			"caption": "Char de la Pride"
+		},
+		"23-pride-float-balloons": {
+			"alt": "Un char avec des arches de ballons arc-en-ciel au-dessus de la foule, le toit d’une voiture de police blanche au premier plan",
+			"caption": "Char et voiture de police"
+		},
+		"24-duomo-facade": {
+			"alt": "La façade gothique en marbre de la cathédrale de Milan, avec ses pinacles et ses statues, vue d’en bas sur un ciel bleu",
+			"caption": "Duomo"
+		},
+		"25-duomo-relief": {
+			"alt": "Un relief en marbre avec des fleurs, un lièvre et un nœud de ruban dans un long panneau en creux, vu sous un angle très oblique",
+			"caption": "Relief du Duomo"
+		},
+		"26-duomo-bronze-door": {
+			"alt": "Une haute porte de cathédrale en bronze, avec des rangées de scènes en relief et de médaillons quadrilobés, verdie par le temps",
+			"caption": "Porte en bronze"
+		},
+		"27-doges-palace": {
+			"alt": "Des coupoles, des arcades et des statues autour d’une cour du palais des Doges, vues d’en bas sur un ciel bleu pâle",
+			"caption": "Palais des Doges"
+		}
+	}
+}

@@ -1,0 +1,298 @@
+{
+	"compartmentalize": {
+		"term": "compartimentar",
+		"text": "Guardar los pensamientos y las emociones en cajas mentales separadas, para que unos no se mezclen con otros."
+	},
+	"ruminate": {
+		"term": "rumiar",
+		"text": "Dar vueltas una y otra vez a la misma preocupación o al mismo recuerdo sin llegar a ninguna parte."
+	},
+	"projection": {
+		"term": "proyección",
+		"text": "Ver en otra persona los sentimientos o rasgos propios que uno rechaza."
+	},
+	"repression": {
+		"term": "represión",
+		"text": "Expulsar de la conciencia pensamientos y recuerdos dolorosos, que siguen actuando en silencio."
+	},
+	"sublimation": {
+		"term": "sublimación",
+		"text": "Transformar un impulso primario en algo aceptado o útil, como la rabia en deporte o el deseo en arte."
+	},
+	"cognitive dissonance": {
+		"term": "disonancia cognitiva",
+		"text": "El malestar de sostener dos creencias, o una creencia y un acto, que se contradicen."
+	},
+	"attachment": {
+		"term": "apego",
+		"text": "El vínculo emocional con las personas en las que nos apoyamos, que empieza a formarse según cómo nos cuidaron en la infancia."
+	},
+	"catharsis": {
+		"term": "catarsis",
+		"text": "La liberación de emociones contenidas a través del arte, las lágrimas o el relato de lo vivido."
+	},
+	"persona": {
+		"term": "persona",
+		"text": "La máscara social que llevamos ante los demás (Jung)."
+	},
+	"shadow": {
+		"term": "sombra",
+		"text": "Las partes de uno mismo que se niegan o se esconden, incluso ante uno mismo (Jung)."
+	},
+	"archetype": {
+		"term": "arquetipo",
+		"text": "Un patrón o una figura universal y heredada, como la madre, el embaucador o el héroe (Jung)."
+	},
+	"introspection": {
+		"term": "introspección",
+		"text": "Mirar hacia dentro para observar los propios pensamientos y emociones."
+	},
+	"displacement": {
+		"term": "desplazamiento",
+		"text": "Llevar un sentimiento hacia un blanco más seguro, como gritarle al perro tras un mal día en el trabajo."
+	},
+	"transference": {
+		"term": "transferencia",
+		"text": "Trasladar a alguien, como el terapeuta, lo que se siente por otra persona, a menudo el padre o la madre."
+	},
+	"ambivalence": {
+		"term": "ambivalencia",
+		"text": "Sentir a la vez dos cosas opuestas por la misma persona o la misma cosa."
+	},
+	"habituation": {
+		"term": "habituación",
+		"text": "Dejar de notar algo poco a poco porque ocurre sin parar."
+	},
+	"flow": {
+		"term": "flujo",
+		"text": "Estar absorto por completo en una actividad, cuando el tiempo parece desaparecer (Csikszentmihalyi)."
+	},
+	"apophenia": {
+		"term": "apofenia",
+		"text": "Ver patrones o conexiones con sentido en cosas al azar, como caras en las nubes."
+	},
+	"liminal": {
+		"term": "liminal",
+		"text": "Propio de un umbral o de un estado intermedio: ya no aquí, todavía no allí."
+	},
+	"unconscious": {
+		"term": "inconsciente",
+		"text": "La parte de la mente con pensamientos y deseos de los que no nos damos cuenta y que aun así influyen en lo que hacemos."
+	},
+	"empathy": {
+		"term": "empatía",
+		"text": "Sentir o comprender lo que siente otra persona, desde su lugar."
+	},
+	"dissociation": {
+		"term": "disociación",
+		"text": "La sensación de estar separado de los propios pensamientos, del cuerpo o del entorno, como si se mirara desde fuera."
+	},
+	"self-image": {
+		"term": "autoimagen",
+		"text": "La imagen que uno tiene de sí mismo, que puede coincidir o no con la que ven los demás."
+	},
+	"epistemology": {
+		"term": "epistemología",
+		"text": "El estudio del conocimiento: qué podemos saber y cómo lo sabemos."
+	},
+	"phenomenology": {
+		"term": "fenomenología",
+		"text": "El estudio de la experiencia tal como se nos aparece, en primera persona (Husserl)."
+	},
+	"ontology": {
+		"term": "ontología",
+		"text": "El estudio del ser: qué existe y qué clases de cosas hay."
+	},
+	"dialectic": {
+		"term": "dialéctica",
+		"text": "Llegar a la verdad mediante el choque de ideas opuestas y lo que surge de él."
+	},
+	"aporia": {
+		"term": "aporía",
+		"text": "La perplejidad ante un razonamiento que acaba en un callejón sin salida."
+	},
+	"solipsism": {
+		"term": "solipsismo",
+		"text": "La idea de que lo único seguro es que existe la propia mente."
+	},
+	"ennui": {
+		"term": "hastío",
+		"text": "Un aburrimiento ante la vida, sin ganas ni energía."
+	},
+	"the absurd": {
+		"term": "el absurdo",
+		"text": "El choque entre nuestra búsqueda de sentido y un mundo callado e indiferente (Camus)."
+	},
+	"being": {
+		"term": "ser",
+		"text": "El hecho de existir, y la vieja pregunta de qué significa que algo sea."
+	},
+	"becoming": {
+		"term": "devenir",
+		"text": "El cambio constante, el mundo visto como proceso (Heráclito)."
+	},
+	"qualia": {
+		"term": "qualia",
+		"text": "Las cualidades sentidas de la experiencia, como el modo en que ves el rojo o el sabor que tiene para ti el café."
+	},
+	"hermeneutics": {
+		"term": "hermenéutica",
+		"text": "La teoría y el arte de la interpretación, primero de los textos y después de todo sentido humano."
+	},
+	"teleology": {
+		"term": "teleología",
+		"text": "Explicar las cosas por su propósito o su fin."
+	},
+	"existence": {
+		"term": "existencia",
+		"text": "El hecho de ser real. Para los existencialistas, la vida a la que nosotros mismos tenemos que dar forma."
+	},
+	"stoicism": {
+		"term": "estoicismo",
+		"text": "Una escuela antigua que enseñaba a aceptar con calma lo que no depende de nosotros."
+	},
+	"nihilism": {
+		"term": "nihilismo",
+		"text": "La creencia de que la vida no tiene en sí misma sentido, valor ni propósito."
+	},
+	"the sublime": {
+		"term": "lo sublime",
+		"text": "Asombro mezclado con miedo ante algo inmenso o abrumador, como una tormenta o una montaña."
+	},
+	"praxis": {
+		"term": "praxis",
+		"text": "La teoría llevada a la práctica: acción meditada y deliberada."
+	},
+	"dasein": {
+		"term": "dasein",
+		"text": "La palabra de Heidegger para la existencia humana, el ente que se pregunta qué es ser. Literalmente, «ser ahí»."
+	},
+	"epoché": {
+		"term": "epojé",
+		"text": "Suspender el juicio: dejar a un lado los supuestos para ver una cosa tal como aparece."
+	},
+	"eudaimonia": {
+		"term": "eudaimonía",
+		"text": "Florecimiento, una vida buena y bien vivida (Aristóteles)."
+	},
+	"ataraxia": {
+		"term": "ataraxia",
+		"text": "Serenidad, una mente libre de perturbación (Epicuro)."
+	},
+	"the other": {
+		"term": "el otro",
+		"text": "Quien no es uno mismo: otra persona, a quien nunca se puede conocer del todo (Levinas)."
+	},
+	"metaphor": {
+		"term": "metáfora",
+		"text": "Describir una cosa como si fuera otra para mostrar algo nuevo de ella."
+	},
+	"epiphany": {
+		"term": "epifanía",
+		"text": "Un momento repentino de comprensión."
+	},
+	"palimpsest": {
+		"term": "palimpsesto",
+		"text": "Un manuscrito raspado y vuelto a escribir, en el que aún se ven huellas del texto anterior."
+	},
+	"marginalia": {
+		"term": "marginalia",
+		"text": "Notas y dibujos en los márgenes de un libro."
+	},
+	"subtext": {
+		"term": "subtexto",
+		"text": "El sentido que hay debajo de lo que se dice abiertamente."
+	},
+	"chiaroscuro": {
+		"term": "claroscuro",
+		"text": "Un contraste fuerte entre luz y sombra, usado para dar volumen."
+	},
+	"negative space": {
+		"term": "espacio negativo",
+		"text": "El espacio vacío alrededor de los motivos y entre ellos, que da forma a la imagen tanto como ellos."
+	},
+	"composition": {
+		"term": "composición",
+		"text": "La disposición de los elementos dentro del encuadre."
+	},
+	"patina": {
+		"term": "pátina",
+		"text": "La superficie que el tiempo y el uso dejan en un material, como el verde en el bronce o el brillo en la madera gastada."
+	},
+	"impasto": {
+		"term": "empaste",
+		"text": "Pintura aplicada en una capa tan gruesa que resaltan las marcas del pincel o la espátula."
+	},
+	"sfumato": {
+		"term": "sfumato",
+		"text": "Transiciones suaves entre tonos, como de humo, sin contornos duros (Leonardo)."
+	},
+	"contrapposto": {
+		"term": "contrapposto",
+		"text": "Una postura con el peso en una pierna, de modo que las caderas y los hombros se inclinan en sentidos opuestos."
+	},
+	"vanitas": {
+		"term": "vanitas",
+		"text": "Un bodegón que recuerda la muerte y el paso del tiempo: calaveras, velas, flores marchitas."
+	},
+	"tenebrism": {
+		"term": "tenebrismo",
+		"text": "Iluminación dramática en la que las figuras surgen de una oscuridad profunda (Caravaggio)."
+	},
+	"gesture": {
+		"term": "gesto",
+		"text": "El movimiento o la actitud de un cuerpo, o la huella de la mano del artista en un trazo."
+	},
+	"texture": {
+		"term": "textura",
+		"text": "La cualidad de la superficie de una cosa, al tacto o a la vista."
+	},
+	"pentimento": {
+		"term": "pentimento",
+		"text": "La huella de una imagen anterior que asoma bajo la pintura, donde el artista cambió de idea."
+	},
+	"mise en abyme": {
+		"term": "mise en abyme",
+		"text": "Una imagen que contiene una copia más pequeña de sí misma, como dos espejos enfrentados."
+	},
+	"trompe-l'oeil": {
+		"term": "trampantojo",
+		"text": "Pintura tan realista que engaña al ojo y le hace ver objetos de verdad."
+	},
+	"aura": {
+		"term": "aura",
+		"text": "La presencia única de una obra de arte original en su propio tiempo y lugar (Benjamin)."
+	},
+	"plein air": {
+		"term": "plein air",
+		"text": "Pintar al aire libre, directamente del natural."
+	},
+	"grain": {
+		"term": "grano",
+		"text": "La textura visible de la película, que viene de sus partículas de plata, o el ruido de una imagen digital."
+	},
+	"exposure": {
+		"term": "exposición",
+		"text": "La cantidad de luz que llega a la película o al sensor. También, un solo fotograma."
+	},
+	"decisive moment": {
+		"term": "instante decisivo",
+		"text": "El instante en que forma y sentido se encuentran en una fotografía (Cartier-Bresson)."
+	},
+	"punctum": {
+		"term": "punctum",
+		"text": "El detalle de una fotografía que te punza a ti en particular (Barthes)."
+	},
+	"studium": {
+		"term": "studium",
+		"text": "El interés general, cultural, que tiene una fotografía (Barthes)."
+	},
+	"perspective": {
+		"term": "perspectiva",
+		"text": "La profundidad y la distancia mostradas en una superficie plana. También, un punto de vista."
+	},
+	"tone": {
+		"term": "tono",
+		"text": "La gama de luces y sombras de una imagen. También, el ambiente de una obra."
+	}
+}

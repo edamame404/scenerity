@@ -1,0 +1,30 @@
+{
+	"title": "Collages",
+	"summary": "Collages de papel, recortados y pegados a mano.",
+	"photos": {
+		"01-parking-lot": {
+			"alt": "Un perro con gafas protectoras blancas sentado en un Porsche de carreras en blanco y negro con el número 25, con una copa de cóctel en la puerta y una bola de discoteca en la esquina, sobre un fondo rosa. El texto recortado dice: Where is the “parking lot”?",
+			"caption": "Where is the “parking lot”?"
+		},
+		"02-imprisoned-society": {
+			"alt": "Una foto en blanco y negro de un hombre con uniforme de trabajo, visto del cuello para abajo, que alarga la mano hacia un reloj de fichar en la pared. Encima del reloj están sentados, en color, Chihiro y Sin Cara, de «El viaje de Chihiro». Una tira escrita a máquina dice: an imprisoned society,",
+			"caption": "An imprisoned society"
+		},
+		"03-do-not-make-america-again": {
+			"alt": "Bailarinas recortadas en blanco y negro saltan por un campo verde bajo un cielo turquesa lleno de cohetes que caen. Una tira con un titular dice: Do not make America again!",
+			"caption": "Do not make America again!"
+		},
+		"04-lupine-field": {
+			"alt": "Un collage en blanco y negro: figuras desenfocadas boca abajo sobre un campo de lupinos, con formas de papel plateado, pedrería y fósforos quemados pegados encima",
+			"caption": "Sin título"
+		},
+		"05-pouring-clouds": {
+			"alt": "Un hombre agachado sobre un estampado en blanco y negro dibujado a mano vierte pedrería de un saco sobre una masa de nubes. El retrovisor de un coche, en la esquina, muestra una carretera en el desierto",
+			"caption": "Sin título"
+		},
+		"06-paper-sun": {
+			"alt": "Un niño con camiseta de rayas, recortado de una foto en blanco y negro, alarga la mano hacia un sol de papel blanco con una cara dibujada, sobre un fragmento de un cuadro clásico de un torso. Un pequeño topo de dibujos animados saluda en la esquina",
+			"caption": "Sin título"
+		}
+	}
+}

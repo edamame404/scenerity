@@ -1,0 +1,46 @@
+{
+ "title": "Varsóvia",
+ "summary": "Varsóvia em janeiro: uma cancela ao anoitecer, uma fresta na parede, revistas e uma prateleira de cozinha.",
+ "photos": {
+  "01-came-barrier": {
+   "alt": "Uma cancela de estacionamento CAME branca e azul ao anoitecer, com o anel de luz vermelha aceso e faíscas atravessando a imagem",
+   "caption": "Cancela"
+  },
+  "02-window-slit": {
+   "alt": "Uma fresta estreita entre dois painéis escuros emoldurando um telhado e uma torre com relógio, folhas desfocadas acima, em preto e branco",
+   "caption": "Pela fresta"
+  },
+  "03-perfektionismus": {
+   "alt": "Uma pilha de revistas numa prateleira vista entre duas barras pretas, com a palavra Perfektionismus na capa de cima, em preto e branco",
+   "caption": "Perfektionismus"
+  },
+  "04-cantucci": {
+   "alt": "Uma caixa aberta de Cantucci Toscani numa prateleira branca entre um pote de vidro desfocado e uma xícara escura de cerâmica, em preto e branco",
+   "caption": "Cantucci"
+  },
+  "05-lake-view": {
+   "alt": "Uma vista ampla de um lago e de campos de lava, com o sol baixo cintilando na água entre colinas escuras, em preto e branco",
+   "caption": "Luz na água"
+  },
+  "06-dog-on-the-floor": {
+   "alt": "Um cachorro de pelo encaracolado deitado com o focinho sobre a pata num piso claro de ladrilhos, tamancos brancos nas bordas da imagem, em preto e branco",
+   "caption": "Cachorro no chão"
+  },
+  "07-hug-with-dog": {
+   "alt": "Uma mulher de camisa de flanela xadrez abraçando um homem que segura no colo um cachorro desfocado, uma janela de sacada e prédios atrás, em preto e branco",
+   "caption": "Abraço com o cachorro"
+  },
+  "08-girl-with-dog": {
+   "alt": "Uma mulher sorridente de camisa de flanela segurando um poodle, um homem com o queixo apoiado na mão atrás dela, em preto e branco",
+   "caption": "Moça com o cachorro"
+  },
+  "09-blur": {
+   "alt": "Uma imagem abstrata escura e desfocada, de sombra e formas claras, em preto e branco",
+   "caption": "Borrão"
+  },
+  "10-dog-portrait": {
+   "alt": "Um poodle branco de pelo encaracolado olhando para a câmera, segurado pelas mãos de alguém, em preto e branco",
+   "caption": "Retrato do cachorro"
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Varsavia",
+  "summary": "Varsavia a gennaio: una sbarra al crepuscolo, una fessura nel muro, riviste e una mensola in cucina.",
+  "photos": {
+    "01-came-barrier": {
+      "alt": "La sbarra bianca e blu CAME di un parcheggio al crepuscolo, l’anello luminoso rosso acceso e scintille che attraversano l’immagine",
+      "caption": "Sbarra"
+    },
+    "02-window-slit": {
+      "alt": "Una stretta fessura tra due pannelli scuri che incornicia un tetto e una torre con l’orologio, sopra foglie sfocate, in bianco e nero",
+      "caption": "Attraverso la fessura"
+    },
+    "03-perfektionismus": {
+      "alt": "Una pila di riviste su uno scaffale vista tra due sbarre nere, sulla copertina in cima si legge «Perfektionismus», in bianco e nero",
+      "caption": "Perfektionismus"
+    },
+    "04-cantucci": {
+      "alt": "Una scatola aperta di Cantucci Toscani su una mensola bianca, tra un barattolo di vetro sfocato e una tazza di ceramica scura, in bianco e nero",
+      "caption": "Cantucci"
+    },
+    "05-lake-view": {
+      "alt": "Un’ampia veduta su un lago e campi di lava, il sole basso che brilla sull’acqua tra colline scure, in bianco e nero",
+      "caption": "Luce sull’acqua"
+    },
+    "06-dog-on-the-floor": {
+      "alt": "Un cane riccio sdraiato con il muso sulla zampa su un pavimento di piastrelle chiare, zoccoli bianchi ai bordi dell’immagine, in bianco e nero",
+      "caption": "Cane sul pavimento"
+    },
+    "07-hug-with-dog": {
+      "alt": "Una donna con una camicia di flanella a quadri abbraccia un uomo che tiene in braccio un cane sfocato, dietro la finestra di un balcone e dei palazzi, in bianco e nero",
+      "caption": "Abbraccio con il cane"
+    },
+    "08-girl-with-dog": {
+      "alt": "Una donna sorridente con una camicia di flanella tiene un barboncino, dietro di lei un uomo appoggia il mento sulla mano, in bianco e nero",
+      "caption": "Ragazza con il cane"
+    },
+    "09-blur": {
+      "alt": "Un’immagine astratta scura e fuori fuoco di ombre e forme chiare, in bianco e nero",
+      "caption": "Sfocatura"
+    },
+    "10-dog-portrait": {
+      "alt": "Un barboncino bianco riccio guarda verso l’obiettivo tra le mani di qualcuno, in bianco e nero",
+      "caption": "Ritratto di cane"
+    }
+  }
+}

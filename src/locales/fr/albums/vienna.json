@@ -1,0 +1,158 @@
+{
+	"title": "Mon chez-moi temporaire à Vienne",
+	"summary": "Lumière, ombres et petites choses de mon chez-moi temporaire à Vienne.",
+	"photos": {
+		"26-bread-boxes": {
+			"alt": "Deux boîtes ornées de portraits à l’encre sur une étagère en métal dans la vitrine d’une boulangerie, un vieil immeuble flou derrière, en noir et blanc",
+			"caption": "Boîtes à pain"
+		},
+		"01-glass-facade": {
+			"alt": "Une haute façade de bureaux en verre reflétant un ciel pâle et nuageux, un immeuble en blocs de pierre à côté, vue d’en bas",
+			"caption": "Façade en verre"
+		},
+		"02-steel-petals": {
+			"alt": "Une sculpture en acier poli et plié, en forme de pétales, sur un ciel bleu avec des nuages doux",
+			"caption": "Pétales d’acier"
+		},
+		"03-stucco-ceiling": {
+			"alt": "Un plafond rococo en stuc très orné, avec des chérubins, des guirlandes et une verrière rectangulaire, vu d’en bas",
+			"caption": "Plafond en stuc"
+		},
+		"04-swan": {
+			"alt": "Un cygne blanc sur une eau sombre et ridée, les courbes de son cou et de son reflet dans la lumière",
+			"caption": "Cygne"
+		},
+		"05-fitting-room": {
+			"alt": "Une femme en T-shirt court corail se photographiant avec un appareil argentique dans le miroir d’une cabine d’essayage, des rideaux en patchwork derrière",
+			"caption": "Cabine d’essayage"
+		},
+		"06-red-light": {
+			"alt": "Une lueur d’un rouge orangé profond le long des plis d’un tissu sombre, entourée d’ombres bleu canard",
+			"caption": "Lumière rouge"
+		},
+		"07-minion-window": {
+			"alt": "Une petite figurine jaune sur le rebord, derrière une vieille fenêtre au verre dépoli, des graffitis sur le mur en dessous, en noir et blanc",
+			"caption": "Minion à la fenêtre"
+		},
+		"08-shadow-on-mat": {
+			"alt": "Un rectangle de soleil sur un tapis côtelé, avec des cartes postales découpées et l’ombre d’une plante, en noir et blanc",
+			"caption": "Ombre sur le tapis"
+		},
+		"09-japanese-design": {
+			"alt": "Un livre intitulé « Japanese Design » et un appareil compact sur un couvre-lit à motifs, en noir et blanc",
+			"caption": "Japanese Design"
+		},
+		"10-pizza": {
+			"alt": "Une femme aux lunettes en forme d’étoiles mangeant une part de pizza devant des carreaux blancs et une enseigne au néon « Pizzis and Cream », en noir et blanc",
+			"caption": "Pizzis and Cream"
+		},
+		"11-cutting-mat": {
+			"alt": "Un tapis de découpe vert avec un tirage photo flou au milieu, entouré de découpes pour collages, visages et papier déchiré, en noir et blanc",
+			"caption": "Tapis de découpe"
+		},
+		"12-ducks": {
+			"alt": "Des colverts nageant sur un étang vert à côté de hautes herbes",
+			"caption": "Canards"
+		},
+		"13-stump": {
+			"alt": "Une souche d’arbre creuse et moussue dans les hautes herbes, dans une lumière chaude",
+			"caption": "Souche"
+		},
+		"14-stump-close": {
+			"alt": "Vue rapprochée de la même souche creuse, de la mousse sur le bord et une ouverture sombre au milieu",
+			"caption": "Souche, de plus près"
+		},
+		"15-dragonfly": {
+			"alt": "Une libellule rouge posée sur une vieille rambarde en bois, des roseaux flous derrière",
+			"caption": "Libellule"
+		},
+		"16-linocuts": {
+			"alt": "Des linogravures encadrées, empilées dans une vitrine, au centre une femme des années 1920 au foulard bleu, à côté d’elle des œillets rouges et des oies en vol",
+			"caption": "Linogravures"
+		},
+		"17-freud-door": {
+			"alt": "Une plaque en laiton où l’on lit « Prof. Dr. Freud 3-4 » sur une porte sombre à panneaux, au-dessus d’un judas rond, en noir et blanc",
+			"caption": "Prof. Dr. Freud"
+		},
+		"18-pillow": {
+			"alt": "Un oreiller blanc au bord plissé, éclairé dans une ombre noire et profonde, en noir et blanc",
+			"caption": "Oreiller"
+		},
+		"19-swan-wing": {
+			"alt": "La grande photographie d’une aile de cygne blanc au mur d’une galerie, une femme floue aux longs cheveux foncés passant devant, en noir et blanc",
+			"caption": "Aile"
+		},
+		"20-shark-jaws": {
+			"alt": "Les mâchoires ouvertes d’un requin avec des rangées de dents, un faible reflet de la photographe dans la gueule, en noir et blanc",
+			"caption": "Mâchoires"
+		},
+		"21-bullet-holes": {
+			"alt": "Du verre brisé avec quatre impacts de balles signalés par des étiquettes numérotées, en noir et blanc",
+			"caption": "Impacts de balles"
+		},
+		"22-gallery-mirror": {
+			"alt": "Le reflet flou de la photographe avec son appareil dans la vitre d’une galerie, un fauteuil en cuir et un tableau abstrait sombre, en noir et blanc",
+			"caption": "Reflet dans la galerie"
+		},
+		"23-chandelier-flat": {
+			"alt": "Un large lustre ovale en cristal vu d’en bas, lumière dorée dans l’obscurité",
+			"caption": "Lustre vu d’en bas"
+		},
+		"24-chandeliers": {
+			"alt": "Une rangée de lustres en cristal s’éloignant en diagonale dans le noir, le plus proche net, les autres fondus en lumière dorée",
+			"caption": "Lustres"
+		},
+		"25-eyes": {
+			"alt": "Les yeux d’une femme en projection géante au-dessus d’une salle de galerie, des visiteurs en silhouette prenant des photos en bas, en noir et blanc",
+			"caption": "Yeux"
+		},
+		"27-riesenrad": {
+			"alt": "La structure en acier et les cabines du Riesenrad, la grande roue de Vienne, sur un ciel nuageux, un flocon décoratif suspendu à un fil, en noir et blanc",
+			"caption": "Riesenrad"
+		},
+		"28-painted-bird": {
+			"alt": "Vue rapprochée d’un tableau expressionniste, une créature avec un grand œil sombre et d’épais coups de pinceau blancs, en noir et blanc",
+			"caption": "Créature peinte"
+		},
+		"29-brushstrokes": {
+			"alt": "Vue rapprochée d’un tableau, coups de pinceau tourbillonnants et formes déchirées en noir et blanc",
+			"caption": "Coups de pinceau"
+		},
+		"30-painted-windows": {
+			"alt": "Une façade moderne et claire avec de vraies fenêtres et des fenêtres peintes, une femme sur un balcon peint, un vase de fleurs et un chat, des branches nues devant",
+			"caption": "Fenêtres peintes"
+		},
+		"31-gondola": {
+			"alt": "La nacelle d’une grande roue avec le portrait peint d’un empereur dans un cadre orné, sur un ciel bleu et blanc",
+			"caption": "Nacelle"
+		},
+		"32-paper-snowflake": {
+			"alt": "Une fenêtre blanche dans une façade en pierre grise, avec un flocon de neige en papier sur la vitre et une ombre en forme de cœur à l’intérieur",
+			"caption": "Flocon en papier"
+		},
+		"33-drivers": {
+			"alt": "Un camion de livraison rouge avec deux petits ours en peluche sur le tableau de bord",
+			"caption": "Chauffeurs"
+		},
+		"34-letter-box": {
+			"alt": "Une boîte murale jaune avec une fenêtre ronde où l’on voit un petit cheval en jouet, des graffitis en dessous",
+			"caption": "Boîte aux lettres"
+		},
+		"35-o-product-book": {
+			"alt": "Un appareil Olympus O-Product sur un livre ouvert consacré au design d’Olympus, en double exposition avec une autre page, en noir et blanc",
+			"caption": "Double exposition"
+		},
+		"36-duck-reflections": {
+			"alt": "Un canard nageant parmi des reflets ondulants sur une eau sombre, en noir et blanc",
+			"caption": "Canard dans les reflets"
+		},
+		"37-two-ducks": {
+			"alt": "Deux canards sur une eau sombre parsemée de pétales, en noir et blanc",
+			"caption": "Deux canards"
+		},
+		"38-duck-on-the-bank": {
+			"alt": "Un canard tournant la tête sur une eau ridée, près d’une berge herbeuse, en noir et blanc",
+			"caption": "Canard près de la rive"
+		}
+	}
+}

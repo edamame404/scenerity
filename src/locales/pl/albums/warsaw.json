@@ -1,0 +1,46 @@
+{
+  "title": "Warszawa",
+  "summary": "Warszawa w styczniu: szlaban o zmierzchu, szczelina w ścianie, czasopisma i kuchenna półka.",
+  "photos": {
+    "01-came-barrier": {
+      "alt": "Biało-niebieski szlaban parkingowy CAME o zmierzchu, świeci jego czerwony pierścień, przez kadr lecą iskry",
+      "caption": "Szlaban"
+    },
+    "02-window-slit": {
+      "alt": "Wąska szczelina między dwoma ciemnymi panelami, w niej dach i wieża zegarowa, u góry rozmyte liście, zdjęcie czarno-białe",
+      "caption": "Przez szczelinę"
+    },
+    "03-perfektionismus": {
+      "alt": "Stos czasopism na półce widziany między dwoma czarnymi prętami, na górnej okładce napis „Perfektionismus”, zdjęcie czarno-białe",
+      "caption": "Perfektionismus"
+    },
+    "04-cantucci": {
+      "alt": "Otwarte pudełko Cantucci Toscani na białej półce między rozmytym szklanym słoikiem a ciemnym ceramicznym kubkiem, zdjęcie czarno-białe",
+      "caption": "Cantucci"
+    },
+    "05-lake-view": {
+      "alt": "Szeroki widok na jezioro i pola lawy, niskie słońce migocze na wodzie między ciemnymi wzgórzami, zdjęcie czarno-białe",
+      "caption": "Światło na wodzie"
+    },
+    "06-dog-on-the-floor": {
+      "alt": "Kędzierzawy pies leży z nosem na łapie na jasnej podłodze z płytek, na brzegach kadru białe chodaki, zdjęcie czarno-białe",
+      "caption": "Pies na podłodze"
+    },
+    "07-hug-with-dog": {
+      "alt": "Kobieta we flanelowej koszuli w kratę obejmuje mężczyznę, który trzyma na kolanach rozmytego psa, za nimi okno balkonowe i bloki, zdjęcie czarno-białe",
+      "caption": "Uścisk z psem"
+    },
+    "08-girl-with-dog": {
+      "alt": "Uśmiechnięta kobieta we flanelowej koszuli trzyma pudla, mężczyzna za nią opiera podbródek na dłoni, zdjęcie czarno-białe",
+      "caption": "Dziewczyna z psem"
+    },
+    "09-blur": {
+      "alt": "Ciemna, nieostra abstrakcja z cienia i jasnych kształtów, zdjęcie czarno-białe",
+      "caption": "Rozmycie"
+    },
+    "10-dog-portrait": {
+      "alt": "Kędzierzawy biały pudel trzymany na rękach patrzy w górę w obiektyw, zdjęcie czarno-białe",
+      "caption": "Portret psa"
+    }
+  }
+}

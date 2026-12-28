@@ -1,0 +1,182 @@
+{
+  "title": "Il ritrovo di flamingo in Toscana",
+  "summary": "Un ritrovo estivo in una villa in Toscana: fenicotteri gonfiabili, lunghe cene, un corso di cucina e una giornata a Firenze.",
+  "photos": {
+    "11-wing-mirror": {
+      "alt": "Lo specchietto laterale di un’auto riflette chi guida mentre la strada scorre via sfocata, in bianco e nero",
+      "caption": "Specchietto retrovisore"
+    },
+    "01-flamingo-gathering": {
+      "alt": "Quindici persone con gli occhiali da sole davanti a una dépendance bianca, in primo piano due fenicotteri gonfiabili, una di loro fa un cuore con le mani",
+      "caption": "Raduno di fenicotteri"
+    },
+    "02-sun-on-floor": {
+      "alt": "Una fascia diagonale di sole su un pavimento scuro di piastrelle, accanto al bordo di una poltrona a fiori, in bianco e nero",
+      "caption": "Sole sul pavimento"
+    },
+    "03-window-to-valley": {
+      "alt": "Il telaio scuro di una finestra alta, al di là colline verdi e una valle nella foschia, sole sul davanzale di pietra, in bianco e nero",
+      "caption": "Finestra sulla valle"
+    },
+    "04-pergola-path": {
+      "alt": "Il vialetto di un giardino sotto un pergolato di rose rampicanti, macchie d’ombra sulla ghiaia, in bianco e nero",
+      "caption": "Vialetto sotto il pergolato"
+    },
+    "05-chair-and-curtains": {
+      "alt": "Una sedia di legno davanti a tende leggere in una finestra alta, le tende proiettano un’ombra ondulata, in bianco e nero",
+      "caption": "Sedia e tende"
+    },
+    "06-fiat-500": {
+      "alt": "Una Fiat 500 d’epoca parcheggiata sulla ghiaia sopra un muro di pietra, dietro colline e montagne, in bianco e nero",
+      "caption": "Fiat 500"
+    },
+    "07-mirror": {
+      "alt": "Una persona con una fotocamera in mano riflessa nello specchio di un forno, sopra un bancone di vetro, in bianco e nero",
+      "caption": "Specchio"
+    },
+    "08-focaccia": {
+      "alt": "Tranci di focaccia e pizzette su un bancone, in alto una mano che si allunga, in bianco e nero",
+      "caption": "Focaccia"
+    },
+    "09-autostrada": {
+      "alt": "La curva di un’autostrada con un guardrail e un cavalcavia, nell’angolo uno specchietto, in bianco e nero",
+      "caption": "Autostrada"
+    },
+    "10-tunnel": {
+      "alt": "Un’autostrada sotto una lunga galleria con il tetto d’acciaio, davanti un furgone, in bianco e nero",
+      "caption": "Galleria"
+    },
+    "12-glitter-ring": {
+      "alt": "Una ciambella gonfiabile trasparente piena di brillantini dorati galleggia sull’acqua turchese, la sua ombra sul fondo della piscina",
+      "caption": "Ciambella con i brillantini"
+    },
+    "13-two-flamingos": {
+      "alt": "Due fenicotteri rosa gonfiabili nell’angolo di una piscina, dietro una fila di minuscoli portabicchieri a forma di fenicottero",
+      "caption": "Due fenicotteri"
+    },
+    "14-umbrella-flamingo": {
+      "alt": "Un fenicottero di carta appeso al palo di un ombrellone color crema, sullo sfondo un giardino con le siepi potate e una villa chiara",
+      "caption": "Fenicottero sotto l’ombrellone"
+    },
+    "15-toast": {
+      "alt": "Una lunga tavola apparecchiata per cena sotto un lampadario, un uomo sorridente in piedi e gli ospiti che alzano bicchieri e bottiglie verso di lui",
+      "caption": "Brindisi"
+    },
+    "16-laughing": {
+      "alt": "Una donna con gli occhiali e una camicia a quadri che ride accanto a un uomo con una maglietta bianca che si copre il viso, davanti a porte grigie a pannelli",
+      "caption": "Risata"
+    },
+    "17-profile-sunglasses": {
+      "alt": "Un uomo di profilo con una maglietta bianca e occhiali da sole neri e stretti, contro un fogliame scuro",
+      "caption": "Profilo"
+    },
+    "18-poker": {
+      "alt": "Persone che giocano a carte a un tavolo di legno usando pasta e pistacchi come fiches, tra le carte una bottiglia di birra e dei telefoni",
+      "caption": "Poker"
+    },
+    "19-poker-night": {
+      "alt": "Una partita a carte su un tavolo di legno, un portatile con la classifica delle mani, carte scoperte, pasta e pistacchi come fiches",
+      "caption": "Serata di poker"
+    },
+    "20-valley-view": {
+      "alt": "Steli di finocchio secco davanti a delle canne e a una valle nella foschia con montagne, nella luce calda della sera",
+      "caption": "Vista sulla valle"
+    },
+    "21-fennel-sky": {
+      "alt": "Ombrelle di semi di finocchio secco contro un cielo serale azzurro e rosa sopra la valle",
+      "caption": "Finocchio contro il cielo"
+    },
+    "22-yellow-house": {
+      "alt": "Un’alta casa color ocra con le inferriate alle finestre accanto a una strada vuota, montagne in lontananza e un palo con isolatori",
+      "caption": "Casa gialla"
+    },
+    "23-cooking-class": {
+      "alt": "Una ventina di persone in grembiule bianco con calici di vino bianco in mano, dietro a un tavolo con pasta fresca e bruschette, uno specchio dorato alla parete",
+      "caption": "Corso di cucina"
+    },
+    "24-cheers-kitchen": {
+      "alt": "Persone in grembiule che brindano con calici di vino intorno a un tavolo con bottiglie di spumante, dietro uno specchio ornato",
+      "caption": "Cin cin in cucina"
+    },
+    "25-cheers-cook": {
+      "alt": "Un uomo con un grembiule verde brinda con il gruppo, davanti sul tavolo stuzzichini e taglieri di pasta",
+      "caption": "Cin cin con il cuoco"
+    },
+    "26-pasta-table": {
+      "alt": "Taglieri con tagliatelle fresche, ravioli, bruschette, salame e patatine su un tavolo di legno",
+      "caption": "Tavolo con la pasta"
+    },
+    "27-number-23": {
+      "alt": "Un’inferriata ad arco sopra un portone con una testa di leone e il numero civico 23, sul muro il riflesso luminoso di una finestra",
+      "caption": "Numero 23"
+    },
+    "28-florence-street": {
+      "alt": "Un uomo in bicicletta con una borsa gialla percorre una strada stretta e assolata, in fondo un campanile, dei ragazzi seduti su un gradino",
+      "caption": "Strada a Firenze"
+    },
+    "29-motorbikes": {
+      "alt": "Una lunga fila di moto e scooter parcheggiati lungo il muro di pietra di un palazzo",
+      "caption": "Moto"
+    },
+    "30-neptune": {
+      "alt": "La statua in marmo di Nettuno con cavalli marini e spruzzi d’acqua davanti a un palazzo di pietra",
+      "caption": "Fontana del Nettuno"
+    },
+    "31-vespa": {
+      "alt": "Una Vespa color crema parcheggiata in una strada stretta, acciottolata e in ombra, sopra uno spicchio di cielo luminoso",
+      "caption": "Vespa"
+    },
+    "32-sunglasses": {
+      "alt": "Cinque persone con occhiali da sole neri e braccia conserte davanti a una finestra dal telaio scuro e a foglie verdi",
+      "caption": "Occhiali da sole"
+    },
+    "33-chins-in-hands": {
+      "alt": "Cinque persone a un tavolo, davanti due donne con il mento appoggiato sulle mani, dietro tre uomini in piedi, uno con una copia di High Output Management",
+      "caption": "Mento sulle mani"
+    },
+    "34-reading-together": {
+      "alt": "Cinque persone con gli occhiali da sole chine su una copia aperta di High Output Management",
+      "caption": "Leggiamo insieme"
+    },
+    "35-sunglasses-closer": {
+      "alt": "Cinque persone con occhiali da sole neri e braccia conserte, vicine tra loro davanti a una finestra dal telaio scuro",
+      "caption": "Occhiali, più da vicino"
+    },
+    "36-reading-vertical": {
+      "alt": "Cinque persone con gli occhiali da sole ridono su una copia aperta di High Output Management",
+      "caption": "Leggiamo, in verticale"
+    },
+    "37-floating": {
+      "alt": "Un uomo in un fenicottero gonfiabile rosa in una piscina, dietro colline di ulivi e un ombrellone",
+      "caption": "A galla"
+    },
+    "38-two-floats": {
+      "alt": "Una donna saluta con la mano da un fenicottero gonfiabile e un uomo è sdraiato in un altro, intorno piccoli portabicchieri a forma di fenicottero",
+      "caption": "Due gonfiabili"
+    },
+    "39-sofa-laptop": {
+      "alt": "Un uomo con gli auricolari lavora al portatile su un divano capitonné, accanto un telefono in carica",
+      "caption": "Al lavoro dal divano"
+    },
+    "40-laptop-on-floor": {
+      "alt": "Un uomo con la barba e gli occhiali seduto a gambe incrociate sul pavimento scrive al portatile davanti a uno scaffale di libri",
+      "caption": "Portatile sul pavimento"
+    },
+    "41-arms-crossed": {
+      "alt": "Un uomo sorridente con una maglietta blu scuro e le braccia conserte, accanto gerani rossi e un vialetto di mattoni",
+      "caption": "Braccia conserte"
+    },
+    "42-ring": {
+      "alt": "Un uomo con gli occhiali da sole afferra una ciambella con i brillantini che gira, davanti a una siepe verde scuro",
+      "caption": "Ciambella al volo"
+    },
+    "43-splash": {
+      "alt": "Una donna con un costume rosso emerge dalla piscina con le mani unite sopra la testa, dietro di lei una palla arancione",
+      "caption": "Schizzi"
+    },
+    "45-flamingo-hat": {
+      "alt": "Una donna con grandi occhiali da sole a bordo piscina con un piccolo fenicottero gonfiabile sulla testa",
+      "caption": "Cappello-fenicottero"
+    }
+  }
+}

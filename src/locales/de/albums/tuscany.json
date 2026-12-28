@@ -1,0 +1,182 @@
+{
+  "title": "flamingo-Treffen in der Toskana",
+  "summary": "Ein Sommertreffen in einer Villa in der Toskana: aufblasbare Flamingos, lange Abendessen, ein Kochkurs und ein Tag in Florenz.",
+  "photos": {
+    "11-wing-mirror": {
+      "alt": "Im Außenspiegel eines Autos ist der Fahrer zu sehen, die Straße zieht verschwommen vorbei, schwarz-weiß",
+      "caption": "Außenspiegel"
+    },
+    "01-flamingo-gathering": {
+      "alt": "Fünfzehn Menschen mit Sonnenbrillen vor einem weißen Nebengebäude, vor ihnen zwei aufblasbare Flamingos, ein Mann formt mit den Händen ein Herz",
+      "caption": "Flamingo-Treffen"
+    },
+    "02-sun-on-floor": {
+      "alt": "Ein schräger Streifen Sonnenlicht auf einem dunklen Fliesenboden neben dem Rand eines geblümten Sessels, schwarz-weiß",
+      "caption": "Sonne auf dem Boden"
+    },
+    "03-window-to-valley": {
+      "alt": "Ein hoher dunkler Fensterrahmen, dahinter grüne Hügel und das Tal im Dunst, Sonnenlicht auf der steinernen Fensterbank, schwarz-weiß",
+      "caption": "Fenster zum Tal"
+    },
+    "04-pergola-path": {
+      "alt": "Ein Gartenweg unter einer Pergola mit Kletterrosen, Licht und Schatten auf dem Kies, schwarz-weiß",
+      "caption": "Weg unter der Pergola"
+    },
+    "05-chair-and-curtains": {
+      "alt": "Ein Holzstuhl vor durchscheinenden Vorhängen in einem hohen Fenster, die Vorhänge werfen einen welligen Schatten, schwarz-weiß",
+      "caption": "Stuhl und Vorhänge"
+    },
+    "06-fiat-500": {
+      "alt": "Ein alter Fiat 500 auf Kies über einer Steinmauer, dahinter Hügel und Berge, schwarz-weiß",
+      "caption": "Fiat 500"
+    },
+    "07-mirror": {
+      "alt": "Eine Person mit einer Kamera, gespiegelt in einer Bäckerei über einer Glastheke, schwarz-weiß",
+      "caption": "Spiegel"
+    },
+    "08-focaccia": {
+      "alt": "Focaccia-Stücke und kleine Pizzen auf einer Theke, oben greift eine Hand ins Bild, schwarz-weiß",
+      "caption": "Focaccia"
+    },
+    "09-autostrada": {
+      "alt": "Eine Autobahnkurve mit Leitplanke und Überführung, in der Ecke ein Außenspiegel, schwarz-weiß",
+      "caption": "Autostrada"
+    },
+    "10-tunnel": {
+      "alt": "Eine Autobahn unter einer langen Galerie mit Stahldach, vorn ein Lieferwagen, schwarz-weiß",
+      "caption": "Tunnel"
+    },
+    "12-glitter-ring": {
+      "alt": "Ein durchsichtiger Schwimmreifen voller Goldglitter auf leuchtend türkisem Wasser, sein Schatten auf dem Beckenboden",
+      "caption": "Glitzerreifen"
+    },
+    "13-two-flamingos": {
+      "alt": "Zwei rosa aufblasbare Flamingos an der Ecke eines Pools, dahinter eine Reihe winziger Flamingos als Getränkehalter",
+      "caption": "Zwei Flamingos"
+    },
+    "14-umbrella-flamingo": {
+      "alt": "Ein Papierflamingo hängt am Mast eines cremefarbenen Sonnenschirms, dahinter ein gestutzter Garten und eine helle Villa",
+      "caption": "Flamingo unterm Sonnenschirm"
+    },
+    "15-toast": {
+      "alt": "Eine lange Abendtafel unter einem Kronleuchter, ein lächelnder Mann steht, die Gäste heben Gläser und Flaschen in seine Richtung",
+      "caption": "Trinkspruch"
+    },
+    "16-laughing": {
+      "alt": "Eine lachende Frau mit Brille und kariertem Hemd neben einem Mann in weißem T-Shirt, der sein Gesicht verdeckt, dahinter graue Kassettentüren",
+      "caption": "Lachen"
+    },
+    "17-profile-sunglasses": {
+      "alt": "Ein Mann im Profil in weißem T-Shirt und mit schmaler schwarzer Sonnenbrille vor dunklem Laub",
+      "caption": "Profil"
+    },
+    "18-poker": {
+      "alt": "Menschen spielen Karten an einem Holztisch, Nudeln und Pistazien dienen als Chips, zwischen den Karten eine Bierflasche und Handys",
+      "caption": "Poker"
+    },
+    "19-poker-night": {
+      "alt": "Ein Kartenspiel auf einem Holztisch, ein Laptop zeigt die Rangfolge der Pokerblätter, daneben ausgelegte Karten, Nudeln und Pistazien als Chips",
+      "caption": "Pokerabend"
+    },
+    "20-valley-view": {
+      "alt": "Trockene Fenchelstängel vor Schilf und einem dunstigen Tal mit Bergen im warmen Abendlicht",
+      "caption": "Blick ins Tal"
+    },
+    "21-fennel-sky": {
+      "alt": "Samendolden von trockenem Fenchel vor einem blau-rosa Abendhimmel über dem Tal",
+      "caption": "Fenchel vor dem Himmel"
+    },
+    "22-yellow-house": {
+      "alt": "Ein hohes ockerfarbenes Haus mit vergitterten Fenstern an einer leeren Straße, in der Ferne Berge, daneben ein Mast mit Isolatoren",
+      "caption": "Gelbes Haus"
+    },
+    "23-cooking-class": {
+      "alt": "Rund zwanzig Menschen in weißen Schürzen mit Gläsern Weißwein hinter einem Tisch mit frischer Pasta und Bruschetta, an der Wand ein vergoldeter Spiegel",
+      "caption": "Kochkurs"
+    },
+    "24-cheers-kitchen": {
+      "alt": "Menschen in Schürzen stoßen mit Weingläsern an, auf dem Tisch in ihrer Mitte Sektflaschen, dahinter ein verzierter Spiegel",
+      "caption": "Anstoßen in der Küche"
+    },
+    "25-cheers-cook": {
+      "alt": "Ein Mann in grüner Schürze stößt mit der Gruppe an, vorn auf dem Tisch Snacks und Bretter mit Pasta",
+      "caption": "Anstoßen mit dem Koch"
+    },
+    "26-pasta-table": {
+      "alt": "Bretter mit frischen Tagliatelle, Ravioli, Bruschetta, Salami und Chips auf einem Holztisch",
+      "caption": "Tisch mit Pasta"
+    },
+    "27-number-23": {
+      "alt": "Ein Bogen mit Eisengitter über einem Eingang mit Löwenkopf und der Hausnummer 23, auf der Wand der helle Widerschein eines Fensters",
+      "caption": "Nummer 23"
+    },
+    "28-florence-street": {
+      "alt": "Ein Mann mit gelber Tasche fährt auf dem Fahrrad durch eine schmale sonnige Straße, am Ende ein Glockenturm, auf einer Stufe sitzen Jungen",
+      "caption": "Straße in Florenz"
+    },
+    "29-motorbikes": {
+      "alt": "Eine lange Reihe geparkter Motorräder und Roller an der Steinwand eines Palazzo",
+      "caption": "Motorräder"
+    },
+    "30-neptune": {
+      "alt": "Die Marmorstatue des Neptun mit Seepferden und sprühendem Wasser vor einem steinernen Palazzo",
+      "caption": "Neptunbrunnen"
+    },
+    "31-vespa": {
+      "alt": "Eine cremefarbene Vespa in einer schmalen, schattigen Straße mit Kopfsteinpflaster, darüber ein heller Streifen Himmel",
+      "caption": "Vespa"
+    },
+    "32-sunglasses": {
+      "alt": "Fünf Menschen mit schwarzen Sonnenbrillen und verschränkten Armen vor einem dunkel gerahmten Fenster und grünen Blättern",
+      "caption": "Sonnenbrillen"
+    },
+    "33-chins-in-hands": {
+      "alt": "Fünf Menschen an einem Tisch, vorn zwei Frauen, das Kinn auf die Hände gestützt, dahinter stehen drei Männer, einer hält das Buch High Output Management",
+      "caption": "Kinn in den Händen"
+    },
+    "34-reading-together": {
+      "alt": "Fünf Menschen mit Sonnenbrillen beugen sich über ein aufgeschlagenes Exemplar von High Output Management",
+      "caption": "Gemeinsam lesen"
+    },
+    "35-sunglasses-closer": {
+      "alt": "Fünf Menschen mit schwarzen Sonnenbrillen und verschränkten Armen dicht vor einem dunkel gerahmten Fenster",
+      "caption": "Sonnenbrillen aus der Nähe"
+    },
+    "36-reading-vertical": {
+      "alt": "Fünf Menschen mit Sonnenbrillen lachen über einem aufgeschlagenen Exemplar von High Output Management",
+      "caption": "Lesen, Hochformat"
+    },
+    "37-floating": {
+      "alt": "Ein Mann in einem rosa Flamingo-Schwimmreifen im Pool, dahinter Hügel mit Olivenbäumen und ein Sonnenschirm",
+      "caption": "Auf dem Wasser"
+    },
+    "38-two-floats": {
+      "alt": "Eine Frau winkt von einem aufblasbaren Flamingo, ein Mann liegt zurückgelehnt in einem zweiten, ringsum kleine Flamingos als Getränkehalter",
+      "caption": "Zwei aufblasbare Flamingos"
+    },
+    "39-sofa-laptop": {
+      "alt": "Ein Mann mit Ohrhörern arbeitet auf einem gesteppten Sofa am Laptop, neben ihm lädt ein Handy",
+      "caption": "Arbeiten auf dem Sofa"
+    },
+    "40-laptop-on-floor": {
+      "alt": "Ein bärtiger Mann mit Brille sitzt im Schneidersitz auf dem Boden und tippt auf einem Laptop, hinter ihm ein Bücherregal",
+      "caption": "Laptop auf dem Boden"
+    },
+    "41-arms-crossed": {
+      "alt": "Ein lächelnder Mann in dunkelblauem T-Shirt mit verschränkten Armen neben roten Geranien und einem Backsteinweg",
+      "caption": "Verschränkte Arme"
+    },
+    "42-ring": {
+      "alt": "Ein Mann mit Sonnenbrille fängt einen wirbelnden Glitzerreifen vor einer dunkelgrünen Hecke",
+      "caption": "Reifen fangen"
+    },
+    "43-splash": {
+      "alt": "Eine Frau in rotem Badeanzug taucht aus dem Pool auf, die Hände über dem Kopf zusammengelegt, hinter ihr ein orangefarbener Ball",
+      "caption": "Platsch"
+    },
+    "45-flamingo-hat": {
+      "alt": "Eine Frau mit großer Sonnenbrille am Beckenrand, auf dem Kopf ein kleiner aufblasbarer Flamingo",
+      "caption": "Flamingo-Hut"
+    }
+  }
+}

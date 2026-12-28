@@ -1,0 +1,158 @@
+{
+  "title": "Mój tymczasowy dom w Wiedniu",
+  "summary": "Światło, cienie i drobiazgi z mojego tymczasowego domu w Wiedniu.",
+  "photos": {
+    "26-bread-boxes": {
+      "alt": "Dwa pudełka z portretami rysowanymi tuszem na metalowej półce w oknie piekarni, z tyłu rozmyty stary budynek, zdjęcie czarno-białe",
+      "caption": "Pudełka na chleb"
+    },
+    "01-glass-facade": {
+      "alt": "Wysoka szklana fasada biurowca, w której odbija się jasne pochmurne niebo, obok budynek z kamiennych bloków, widok z dołu",
+      "caption": "Szklana fasada"
+    },
+    "02-steel-petals": {
+      "alt": "Rzeźba z giętej polerowanej stali w kształcie płatków na tle niebieskiego nieba z miękkimi chmurami",
+      "caption": "Stalowe płatki"
+    },
+    "03-stucco-ceiling": {
+      "alt": "Bogato zdobiony rokokowy sufit ze sztukaterią, z cherubinami, girlandami i prostokątnym świetlikiem, widziany z dołu",
+      "caption": "Sufit ze sztukaterią"
+    },
+    "04-swan": {
+      "alt": "Biały łabędź na ciemnej falującej wodzie, jego szyja i odbicie wyginają się w świetle",
+      "caption": "Łabędź"
+    },
+    "05-fitting-room": {
+      "alt": "Kobieta w krótkiej koralowej koszulce fotografuje się aparatem na kliszę w lustrze przymierzalni, za nią patchworkowe zasłony",
+      "caption": "Przymierzalnia"
+    },
+    "06-red-light": {
+      "alt": "Głęboki czerwono-pomarańczowy blask na fałdach ciemnej tkaniny, wokół zielononiebieskie cienie",
+      "caption": "Czerwone światło"
+    },
+    "07-minion-window": {
+      "alt": "Mała żółta figurka na parapecie za starym oknem z matową szybą, poniżej na ścianie graffiti, zdjęcie czarno-białe",
+      "caption": "Minionek w oknie"
+    },
+    "08-shadow-on-mat": {
+      "alt": "Jasny prostokąt słońca na prążkowanej macie, na niej wycięte pocztówki i cień rośliny, zdjęcie czarno-białe",
+      "caption": "Cień na macie"
+    },
+    "09-japanese-design": {
+      "alt": "Książka „Japanese Design” i kompaktowy aparat na wzorzystej narzucie, zdjęcie czarno-białe",
+      "caption": "Japanese Design"
+    },
+    "10-pizza": {
+      "alt": "Kobieta w okularach w kształcie gwiazdek je kawałek pizzy na tle białych kafelków i neonu „Pizzis and Cream”, zdjęcie czarno-białe",
+      "caption": "Pizzis and Cream"
+    },
+    "11-cutting-mat": {
+      "alt": "Zielona mata do cięcia z rozmytą odbitką pośrodku, wokół wycinki do kolażu, twarze i podarty papier, zdjęcie czarno-białe",
+      "caption": "Mata do cięcia"
+    },
+    "12-ducks": {
+      "alt": "Krzyżówki pływają po zielonym stawie obok wysokich traw",
+      "caption": "Kaczki"
+    },
+    "13-stump": {
+      "alt": "Pusty w środku, omszały pniak w wysokiej trawie w ciepłym świetle",
+      "caption": "Pniak"
+    },
+    "14-stump-close": {
+      "alt": "Zbliżenie tego samego pustego pniaka, mech na brzegu i ciemny otwór pośrodku",
+      "caption": "Pniak z bliska"
+    },
+    "15-dragonfly": {
+      "alt": "Czerwona ważka na zniszczonej drewnianej barierce, za nią rozmyte trzciny",
+      "caption": "Ważka"
+    },
+    "16-linocuts": {
+      "alt": "Oprawione linoryty ustawione w witrynie sklepu, pośrodku kobieta z lat 20. w niebieskiej chustce, obok czerwone goździki i lecące gęsi",
+      "caption": "Linoryty"
+    },
+    "17-freud-door": {
+      "alt": "Mosiężna tabliczka z napisem „Prof. Dr. Freud 3-4” na ciemnych drzwiach z płycinami nad okrągłym wizjerem, zdjęcie czarno-białe",
+      "caption": "Prof. Dr. Freud"
+    },
+    "18-pillow": {
+      "alt": "Biała poduszka z plisowanym brzegiem oświetlona na tle głębokiego czarnego cienia, zdjęcie czarno-białe",
+      "caption": "Poduszka"
+    },
+    "19-swan-wing": {
+      "alt": "Duże zdjęcie białego skrzydła łabędzia na ścianie galerii, przed nim przechodzi rozmyta kobieta z długimi ciemnymi włosami, zdjęcie czarno-białe",
+      "caption": "Skrzydło"
+    },
+    "20-shark-jaws": {
+      "alt": "Otwarte szczęki rekina z rzędami zębów, w paszczy słabe odbicie fotografki, zdjęcie czarno-białe",
+      "caption": "Szczęki"
+    },
+    "21-bullet-holes": {
+      "alt": "Rozbite szkło z czterema ponumerowanymi śladami po kulach, oznaczonymi jak dowody, zdjęcie czarno-białe",
+      "caption": "Ślady po kulach"
+    },
+    "22-gallery-mirror": {
+      "alt": "Rozmyte odbicie fotografki z aparatem w oknie galerii, skórzany fotel i ciemny abstrakcyjny obraz, zdjęcie czarno-białe",
+      "caption": "Odbicie w galerii"
+    },
+    "23-chandelier-flat": {
+      "alt": "Szeroki owalny kryształowy żyrandol widziany z dołu, świeci na złoto w ciemności",
+      "caption": "Żyrandol od dołu"
+    },
+    "24-chandeliers": {
+      "alt": "Rząd kryształowych żyrandoli biegnie na ukos w ciemność, najbliższy ostry, pozostałe rozmyte w złote światło",
+      "caption": "Żyrandole"
+    },
+    "25-eyes": {
+      "alt": "Ogromna projekcja oczu kobiety nad salą galerii, poniżej sylwetki fotografujących zwiedzających, zdjęcie czarno-białe",
+      "caption": "Oczy"
+    },
+    "27-riesenrad": {
+      "alt": "Stalowa konstrukcja i wagoniki wiedeńskiego diabelskiego młyna Riesenrad na tle pochmurnego nieba, na drucie wisi ozdoba w kształcie płatka śniegu, zdjęcie czarno-białe",
+      "caption": "Riesenrad"
+    },
+    "28-painted-bird": {
+      "alt": "Zbliżenie ekspresjonistycznego obrazu, stworzenie z dużym ciemnym okiem i grubymi białymi pociągnięciami pędzla, zdjęcie czarno-białe",
+      "caption": "Namalowane stworzenie"
+    },
+    "29-brushstrokes": {
+      "alt": "Zbliżenie obrazu z wirującymi pociągnięciami pędzla i poszarpanymi kształtami, zdjęcie czarno-białe",
+      "caption": "Pociągnięcia pędzla"
+    },
+    "30-painted-windows": {
+      "alt": "Jasna nowoczesna fasada z prawdziwymi i namalowanymi oknami, kobieta na namalowanym balkonie, wazon z kwiatami i kot, przed nią nagie gałęzie",
+      "caption": "Namalowane okna"
+    },
+    "31-gondola": {
+      "alt": "Gondola diabelskiego młyna z namalowanym portretem cesarza w ozdobnej ramie na tle niebiesko-białego nieba",
+      "caption": "Gondola"
+    },
+    "32-paper-snowflake": {
+      "alt": "Białe okno w szarej kamiennej fasadzie z papierowym płatkiem śniegu na szybie i cieniem w kształcie serca w środku",
+      "caption": "Papierowy płatek śniegu"
+    },
+    "33-drivers": {
+      "alt": "Czerwona ciężarówka dostawcza z dwoma małymi misiami na desce rozdzielczej",
+      "caption": "Kierowcy"
+    },
+    "34-letter-box": {
+      "alt": "Żółta skrzynka na ścianie z okrągłym okienkiem, w którym widać małego konika, poniżej graffiti",
+      "caption": "Skrzynka na listy"
+    },
+    "35-o-product-book": {
+      "alt": "Aparat Olympus O-Product na otwartej książce o wzornictwie Olympusa, w podwójnej ekspozycji nakłada się na nią druga strona, zdjęcie czarno-białe",
+      "caption": "Podwójna ekspozycja"
+    },
+    "36-duck-reflections": {
+      "alt": "Kaczka płynie przez falujące odbicia na ciemnej wodzie, zdjęcie czarno-białe",
+      "caption": "Kaczka wśród odbić"
+    },
+    "37-two-ducks": {
+      "alt": "Dwie kaczki na ciemnej wodzie usianej płatkami kwiatów, zdjęcie czarno-białe",
+      "caption": "Dwie kaczki"
+    },
+    "38-duck-on-the-bank": {
+      "alt": "Kaczka odwraca głowę na falującej wodzie przy trawiastym brzegu, zdjęcie czarno-białe",
+      "caption": "Kaczka przy brzegu"
+    }
+  }
+}

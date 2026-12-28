@@ -1,0 +1,30 @@
+{
+  "title": "コラージュ",
+  "summary": "手で切って貼った紙のコラージュ。",
+  "photos": {
+    "01-parking-lot": {
+      "alt": "ピンクの背景に、ゼッケン25のモノクロのPorscheのレーシングカーに乗った白いゴーグルの犬。ドアにカクテルグラス、隅にミラーボール。切り抜きの文字は「Where is the “parking lot”?」",
+      "caption": "Where is the “parking lot”?"
+    },
+    "02-imprisoned-society": {
+      "alt": "壁のタイムレコーダーに手を伸ばす、作業着の男性の首から下のモノクロ写真。時計の上に『千と千尋の神隠し』の千尋とカオナシがカラーで座る。タイプ打ちの紙片に「an imprisoned society,」",
+      "caption": "An imprisoned society"
+    },
+    "03-do-not-make-america-again": {
+      "alt": "落ちてくるロケット弾でいっぱいのターコイズ色の空の下、緑の野原を跳ぶモノクロの切り抜きのダンサーたち。見出しの紙片に「Do not make America again!」",
+      "caption": "Do not make America again!"
+    },
+    "04-lupine-field": {
+      "alt": "モノクロのコラージュ。ルピナスの野原の上に、逆さまのぼやけた人影。銀の箔、ラインストーン、燃えたマッチが貼りつけてある",
+      "caption": "無題"
+    },
+    "05-pouring-clouds": {
+      "alt": "手描きの白黒の模様の上にしゃがみ、袋からラインストーンを雲のかたまりへ注ぐ男性。隅の車のサイドミラーに砂漠の道",
+      "caption": "無題"
+    },
+    "06-paper-sun": {
+      "alt": "モノクロ写真から切り抜いた縞模様のTシャツの少年が、顔の描かれた白い紙の太陽に手を伸ばす。背景は胴体を描いた古典絵画の断片。隅で小さなアニメのモグラが手を振る",
+      "caption": "無題"
+    }
+  }
+}

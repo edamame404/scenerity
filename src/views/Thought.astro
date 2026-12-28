@@ -44,7 +44,7 @@ const stainsAll = order.map(({ sl }, i) => {
 const tiny = stainsAll.length > 1 ? stainsAll.reduce((m, st, k, arr) => (st.x > arr[m].x ? k : m), 0) : -1;
 const stains = stainsAll.map((st, k) => (k === tiny ? { ...st, size: 0.0375 } : st));
 ---
-<Base title={d.title} description={d.summary} shadows={shadows}>
+<Base title={d.title} description={d.summary} shadows={shadows} langs={['en', 'uk']}>
 	<div class="sheet-tools" role="group" aria-label={L.textSize}>
 		<button type="button" id="inv" aria-pressed="false" aria-label={L.invertLabel}>{L.invert}</button>
 		<button type="button" id="fs-down" aria-label={L.smaller}>A&minus;</button>

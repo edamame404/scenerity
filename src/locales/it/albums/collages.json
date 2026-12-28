@@ -1,0 +1,30 @@
+{
+  "title": "Collage",
+  "summary": "Collage di carta, ritagliati e incollati a mano.",
+  "photos": {
+    "01-parking-lot": {
+      "alt": "Un cane con occhialoni bianchi seduto in una Porsche da corsa in bianco e nero con il numero 25, un bicchiere da cocktail sulla portiera e una palla da discoteca nell’angolo, su fondo rosa. Il testo ritagliato dice: Where is the “parking lot”?",
+      "caption": "Where is the “parking lot”?"
+    },
+    "02-imprisoned-society": {
+      "alt": "La foto in bianco e nero di un uomo in divisa da lavoro, visto dal collo in giù, che allunga la mano verso l’orologio marcatempo sul muro. Sopra l’orologio siedono, a colori, Chihiro e il Senza Volto de La città incantata. Una striscia battuta a macchina dice: an imprisoned society,",
+      "caption": "An imprisoned society"
+    },
+    "03-do-not-make-america-again": {
+      "alt": "Ballerini ritagliati in bianco e nero saltano su un campo verde sotto un cielo turchese pieno di razzi che cadono. Una striscia con un titolo di giornale dice: Do not make America again!",
+      "caption": "Do not make America again!"
+    },
+    "04-lupine-field": {
+      "alt": "Un collage in bianco e nero: figure sfocate a testa in giù sopra un campo di lupini, con sagome di carta argentata, strass e fiammiferi bruciati incollati sopra",
+      "caption": "Senza titolo"
+    },
+    "05-pouring-clouds": {
+      "alt": "Un uomo accovacciato su un motivo in bianco e nero disegnato a mano versa strass da un sacco in una massa di nuvole. Nell’angolo, lo specchietto di un’auto mostra una strada nel deserto",
+      "caption": "Senza titolo"
+    },
+    "06-paper-sun": {
+      "alt": "Un bambino con una maglietta a righe, ritagliato da una foto in bianco e nero, si allunga verso un sole di carta bianca con un volto disegnato, sopra il frammento di un dipinto classico di un torso. Nell’angolo saluta una piccola talpa dei cartoni animati",
+      "caption": "Senza titolo"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "title": "Spotkanie flamingo w Toskanii",
+  "summary": "Letnie spotkanie w willi w Toskanii: dmuchane flamingi, długie kolacje, warsztaty kulinarne i dzień we Florencji.",
+  "photos": {
+    "11-wing-mirror": {
+      "alt": "Kierowca odbity w bocznym lusterku samochodu, obok rozmyta w pędzie droga, zdjęcie czarno-białe",
+      "caption": "Lusterko boczne"
+    },
+    "01-flamingo-gathering": {
+      "alt": "Piętnaście osób w okularach przeciwsłonecznych stoi przed białym budynkiem gospodarczym za dwoma dmuchanymi flamingami, jedna układa z dłoni serce",
+      "caption": "Zlot flamingów"
+    },
+    "02-sun-on-floor": {
+      "alt": "Ukośny pas słońca na ciemnej podłodze z płytek, obok brzeg fotela w kwiaty, zdjęcie czarno-białe",
+      "caption": "Słońce na podłodze"
+    },
+    "03-window-to-valley": {
+      "alt": "Wysoka ciemna rama okna, za nią zielone wzgórza i zamglona dolina, słońce na kamiennym parapecie, zdjęcie czarno-białe",
+      "caption": "Okno na dolinę"
+    },
+    "04-pergola-path": {
+      "alt": "Ogrodowa ścieżka pod pergolą z pnących róż, plamy cienia na żwirze, zdjęcie czarno-białe",
+      "caption": "Ścieżka pod pergolą"
+    },
+    "05-chair-and-curtains": {
+      "alt": "Drewniane krzesło przed przezroczystymi zasłonami w wysokim oknie, zasłony rzucają falisty cień, zdjęcie czarno-białe",
+      "caption": "Krzesło i zasłony"
+    },
+    "06-fiat-500": {
+      "alt": "Zabytkowy Fiat 500 zaparkowany na żwirze nad kamiennym murem, za nim wzgórza i góry, zdjęcie czarno-białe",
+      "caption": "Fiat 500"
+    },
+    "07-mirror": {
+      "alt": "Osoba z aparatem odbita w lustrze w piekarni nad szklaną ladą, zdjęcie czarno-białe",
+      "caption": "Lustro"
+    },
+    "08-focaccia": {
+      "alt": "Kawałki focaccii i małe pizze na ladzie, u góry sięga po nie dłoń, zdjęcie czarno-białe",
+      "caption": "Focaccia"
+    },
+    "09-autostrada": {
+      "alt": "Zakręt autostrady z barierą i wiaduktem, w rogu boczne lusterko, zdjęcie czarno-białe",
+      "caption": "Autostrada"
+    },
+    "10-tunnel": {
+      "alt": "Autostrada pod długą galerią ze stalowym dachem, z przodu furgonetka, zdjęcie czarno-białe",
+      "caption": "Tunel"
+    },
+    "12-glitter-ring": {
+      "alt": "Przezroczyste dmuchane koło pełne złotego brokatu na jasnej turkusowej wodzie, na dnie basenu jego cień",
+      "caption": "Koło z brokatem"
+    },
+    "13-two-flamingos": {
+      "alt": "Dwa różowe dmuchane flamingi w rogu basenu, za nimi rząd malutkich flamingów na napoje",
+      "caption": "Dwa flamingi"
+    },
+    "14-umbrella-flamingo": {
+      "alt": "Papierowy flaming zawieszony na słupku kremowego parasola nad przyciętym ogrodem i jasną willą",
+      "caption": "Flaming pod parasolem"
+    },
+    "15-toast": {
+      "alt": "Długi stół podczas kolacji pod żyrandolem, uśmiechnięty mężczyzna stoi, a goście wznoszą w jego stronę kieliszki i butelki",
+      "caption": "Toast"
+    },
+    "16-laughing": {
+      "alt": "Śmiejąca się kobieta w okularach i koszuli w kratę obok mężczyzny w białym T-shircie, który zasłania twarz, za nimi szare drzwi z płycinami",
+      "caption": "Śmiech"
+    },
+    "17-profile-sunglasses": {
+      "alt": "Mężczyzna z profilu w białym T-shircie i wąskich czarnych okularach przeciwsłonecznych na tle ciemnych liści",
+      "caption": "Profil"
+    },
+    "18-poker": {
+      "alt": "Ludzie grają w karty przy drewnianym stole, zamiast żetonów makaron i pistacje, między kartami butelka piwa i telefony",
+      "caption": "Poker"
+    },
+    "19-poker-night": {
+      "alt": "Gra w karty na drewnianym stole, laptop z listą układów pokerowych, rozłożone karty, makaron i pistacje zamiast żetonów",
+      "caption": "Wieczór pokerowy"
+    },
+    "20-valley-view": {
+      "alt": "Suche łodygi kopru włoskiego na tle trzcin i zamglonej doliny z górami w ciepłym wieczornym świetle",
+      "caption": "Widok na dolinę"
+    },
+    "21-fennel-sky": {
+      "alt": "Suche baldachy kopru włoskiego na tle niebiesko-różowego wieczornego nieba nad doliną",
+      "caption": "Koper włoski i niebo"
+    },
+    "22-yellow-house": {
+      "alt": "Wysoki ochrowy dom z zakratowanymi oknami przy pustej drodze, w oddali góry i słup z izolatorami",
+      "caption": "Żółty dom"
+    },
+    "23-cooking-class": {
+      "alt": "Około dwudziestu osób w białych fartuchach z kieliszkami białego wina za stołem ze świeżym makaronem i bruschettą, na ścianie lustro w złoconej ramie",
+      "caption": "Warsztaty kulinarne"
+    },
+    "24-cheers-kitchen": {
+      "alt": "Ludzie w fartuchach stukają się kieliszkami wokół stołu z butelkami wina musującego, za nimi ozdobne lustro",
+      "caption": "Toast w kuchni"
+    },
+    "25-cheers-cook": {
+      "alt": "Mężczyzna w zielonym fartuchu stuka się kieliszkiem z grupą, na stole z przodu przekąski i deski z makaronem",
+      "caption": "Toast z kucharzem"
+    },
+    "26-pasta-table": {
+      "alt": "Deski ze świeżym tagliatelle, ravioli, bruschettą, salami i chipsami na drewnianym stole",
+      "caption": "Stół z makaronem"
+    },
+    "27-number-23": {
+      "alt": "Łukowa żelazna krata nad drzwiami z głową lwa i numerem domu 23, na ścianie jasne odbicie w kształcie okna",
+      "caption": "Numer 23"
+    },
+    "28-florence-street": {
+      "alt": "Mężczyzna z żółtą torbą jedzie na rowerze wąską nasłonecznioną ulicą, na jej końcu dzwonnica, na stopniu siedzą chłopcy",
+      "caption": "Ulica we Florencji"
+    },
+    "29-motorbikes": {
+      "alt": "Długi rząd motocykli i skuterów zaparkowanych pod kamienną ścianą pałacu",
+      "caption": "Motocykle"
+    },
+    "30-neptune": {
+      "alt": "Marmurowy posąg Neptuna z końmi morskimi i tryskającą wodą przed kamiennym pałacem",
+      "caption": "Fontanna Neptuna"
+    },
+    "31-vespa": {
+      "alt": "Kremowa Vespa zaparkowana na wąskiej zacienionej brukowanej ulicy, u góry jasny skrawek nieba",
+      "caption": "Vespa"
+    },
+    "32-sunglasses": {
+      "alt": "Pięć osób w czarnych okularach przeciwsłonecznych ze skrzyżowanymi rękami, za nimi okno w ciemnej ramie i zielone liście",
+      "caption": "Okulary przeciwsłoneczne"
+    },
+    "33-chins-in-hands": {
+      "alt": "Pięć osób przy stole, dwie kobiety z przodu opierają podbródki na dłoniach, trzej mężczyźni stoją za nimi, jeden trzyma książkę „High Output Management”",
+      "caption": "Podbródki na dłoniach"
+    },
+    "34-reading-together": {
+      "alt": "Pięć osób w okularach przeciwsłonecznych pochyla się nad otwartą książką „High Output Management”",
+      "caption": "Czytamy razem"
+    },
+    "35-sunglasses-closer": {
+      "alt": "Pięć osób w czarnych okularach przeciwsłonecznych ze skrzyżowanymi rękami stoi blisko siebie przed oknem w ciemnej ramie",
+      "caption": "Okulary, bliżej"
+    },
+    "36-reading-vertical": {
+      "alt": "Pięć osób w okularach przeciwsłonecznych śmieje się nad otwartą książką „High Output Management”",
+      "caption": "Czytamy, w pionie"
+    },
+    "37-floating": {
+      "alt": "Mężczyzna w różowym dmuchanym flamingu w basenie, za nim wzgórza z oliwkami i parasol",
+      "caption": "Na wodzie"
+    },
+    "38-two-floats": {
+      "alt": "Kobieta macha z jednego dmuchanego flaminga, mężczyzna leży w drugim, wokół małe flamingi na kubki",
+      "caption": "Dwa dmuchane flamingi"
+    },
+    "39-sofa-laptop": {
+      "alt": "Mężczyzna ze słuchawkami w uszach pracuje na laptopie na pikowanej kanapie, obok ładuje się telefon",
+      "caption": "Praca z kanapy"
+    },
+    "40-laptop-on-floor": {
+      "alt": "Brodaty mężczyzna w okularach siedzi po turecku na podłodze i pisze na laptopie przed półką z książkami",
+      "caption": "Laptop na podłodze"
+    },
+    "41-arms-crossed": {
+      "alt": "Uśmiechnięty mężczyzna w granatowym T-shircie ze skrzyżowanymi rękami obok czerwonych pelargonii i ceglanej ścieżki",
+      "caption": "Skrzyżowane ręce"
+    },
+    "42-ring": {
+      "alt": "Mężczyzna w okularach przeciwsłonecznych łapie wirujące koło z brokatem na tle ciemnozielonego żywopłotu",
+      "caption": "Łapie koło"
+    },
+    "43-splash": {
+      "alt": "Kobieta w czerwonym stroju kąpielowym wynurza się z basenu z dłońmi złączonymi nad głową, za nią pomarańczowa piłka",
+      "caption": "Plusk"
+    },
+    "45-flamingo-hat": {
+      "alt": "Kobieta w dużych okularach przeciwsłonecznych na brzegu basenu z małym dmuchanym flamingiem na głowie",
+      "caption": "Flaming na głowie"
+    }
+  }
+}

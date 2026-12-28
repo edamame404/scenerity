@@ -1,0 +1,30 @@
+{
+  "title": "Kolaże",
+  "summary": "Papierowe kolaże, wycinane i klejone ręcznie.",
+  "photos": {
+    "01-parking-lot": {
+      "alt": "Pies w białych goglach siedzi w czarno-białym wyścigowym Porsche z numerem 25, na drzwiach kieliszek z koktajlem, w rogu kula dyskotekowa, różowe tło. Tekst z wycinków: Where is the “parking lot”?",
+      "caption": "Where is the “parking lot”?"
+    },
+    "02-imprisoned-society": {
+      "alt": "Czarno-białe zdjęcie mężczyzny w roboczym uniformie, widocznego od szyi w dół, który sięga do zegara kontrolnego na ścianie. Na zegarze siedzą kolorowi Chihiro i Bez Twarzy z filmu „Spirited Away: W krainie bogów”. Na pasku tekst z maszyny do pisania: an imprisoned society,",
+      "caption": "An imprisoned society"
+    },
+    "03-do-not-make-america-again": {
+      "alt": "Czarno-biali tancerze z wycinków skaczą po zielonym polu pod turkusowym niebem pełnym spadających rakiet. Na pasku nagłówek: Do not make America again!",
+      "caption": "Do not make America again!"
+    },
+    "04-lupine-field": {
+      "alt": "Czarno-biały kolaż: rozmyte postacie do góry nogami nad polem łubinu, na wierzchu naklejone kształty ze srebrnej folii, dżety i spalone zapałki",
+      "caption": "Bez tytułu"
+    },
+    "05-pouring-clouds": {
+      "alt": "Mężczyzna kucający na ręcznie narysowanym czarno-białym wzorze wysypuje dżety z worka w kłąb chmur. W rogu boczne lusterko samochodu z pustynną drogą",
+      "caption": "Bez tytułu"
+    },
+    "06-paper-sun": {
+      "alt": "Chłopiec w pasiastej koszulce, wycięty z czarno-białego zdjęcia, sięga ku białemu papierowemu słońcu z narysowaną twarzą, nad fragmentem klasycznego obrazu z torsem. W rogu macha mały kreskówkowy kret",
+      "caption": "Bez tytułu"
+    }
+  }
+}

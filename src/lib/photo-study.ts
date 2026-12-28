@@ -16,6 +16,9 @@ const SIZES: Piece['size'][] = ['l', 'm', 't', 'm', 'w', 'm'];
 const ZOOMS = [2.4, 4.2, 3, 5, 2.8, 3.6];
 const PLAIN: Partial<Look> = { style: 'image', dither: 'none', palette: 'ink', cell: 10, contrast: 1, glow: false, invert: false };
 const uk = document.documentElement.lang === 'uk';
+// English and Ukrainian words are below; every other language brings its own file (src/locales/<code>/study.json)
+interface Words { study: string; back: string; shuffle: string; loupe: string; look: string; hint: string; open: string; rm: string; save: string; copy: string; saveAll: string; copyAll: string; saved: string; copied: string; go: string; goHover: string; pieces: string; lines: string; depth: string; kLine: string; kVp: string; kNear: string; kCurve: string; kForm: string; fx: Record<string, string> }
+const own = await import.meta.glob<Words>('../locales/*/study.json', { import: 'default' })[`../locales/${location.pathname.split('/')[1]}/study.json`]?.().catch(() => undefined);
 const vm = (id: ViewId) => VIEW_MODES.find((m) => m.id === id)!;
 const CREAM = '#fdfaf4';
 // every look a piece can take: the viewer's own modes, then versions of them in the brand colours and in the photo's colours
@@ -39,10 +42,12 @@ const FX = FXS.map((f) => f.id);
 const TRIP_FX: FxId[] = ['dither', 'halftone-colour', 'ascii', 'dither-pink', 'lines', 'braille', 'dither-night', 'stipple'];
 const TRIP_Z = [2.8, 4.2, 2.4, 4.8, 3.2, 3.8];
 const hover = matchMedia('(hover: hover)').matches;
-const T = uk
+const T = own
+	? { ...own, go: hover ? own.goHover : own.go }
+	: uk
 	? { study: 'Етюд', back: 'До фото', shuffle: 'Перемішати', loupe: 'Лупа', hint: 'Клацніть на фото, щоб вирізати новий фрагмент. Фрагмент можна тягнути, гортати над ним для масштабу і клацати, щоб змінити вигляд.', open: 'Відкрити у фото', rm: 'Прибрати', save: 'Зберегти', copy: 'Копіювати', saveAll: 'Зберегти колаж', copyAll: 'Копіювати колаж', saved: 'Збережено', copied: 'Скопійовано', go: 'Гортайте, щоб мандрувати фотографією.' + (hover ? ' Ведіть курсором, щоб зазирнути крізь ефект.' : ''), pieces: 'Фрагменти', lines: 'Лінії', depth: 'Глибина', kLine: 'Прямі', kVp: 'До точки сходу', kNear: 'Найближче', kCurve: 'Криві', kForm: 'Форми' }
 	: { study: 'Study', back: 'Back to photo', shuffle: 'Shuffle', loupe: 'Loupe', hint: 'Click the photo to cut a new piece. Drag a piece to move it, scroll over it to zoom, click it to change its look.', open: 'Open in photo', rm: 'Remove', save: 'Save', copy: 'Copy', saveAll: 'Save collage', copyAll: 'Copy collage', saved: 'Saved', copied: 'Copied', go: 'Scroll to travel through the photo.' + (hover ? ' Move the cursor to look through the effect.' : ''), pieces: 'Pieces', lines: 'Lines', depth: 'Depth', kLine: 'Straight lines', kVp: 'To the vanishing point', kNear: 'Nearest subject', kCurve: 'Curves', kForm: 'Forms' };
-const nameOf = (id: FxId) => { const f = FXS.find((x) => x.id === id); return f ? (uk ? f.uk : f.en) : id; };
+const nameOf = (id: FxId) => { const f = FXS.find((x) => x.id === id); return own?.fx[id] ?? (f ? (uk ? f.uk : f.en) : id); };
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 const ss = (a: number, b: number, t: number) => { const x = clamp((t - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); };
 
@@ -148,7 +153,7 @@ export function attachStudy() {
 	function mount(p: Piece) {
 		const el = document.createElement('figure');
 		el.className = `st-piece st-${p.size}`;
-		el.innerHTML = `<div class="st-frame"><canvas></canvas></div><figcaption><span class="st-cap"></span><span class="st-acts"><select class="st-sel" aria-label="Look"></select><button type="button" data-act="copy">${T.copy}</button><button type="button" data-act="save">${T.save}</button><button type="button" data-act="go">${T.open}</button><button type="button" data-act="rm">${T.rm}</button></span></figcaption>`;
+		el.innerHTML = `<div class="st-frame"><canvas></canvas></div><figcaption><span class="st-cap"></span><span class="st-acts"><select class="st-sel" aria-label="${own?.look ?? 'Look'}"></select><button type="button" data-act="copy">${T.copy}</button><button type="button" data-act="save">${T.save}</button><button type="button" data-act="go">${T.open}</button><button type="button" data-act="rm">${T.rm}</button></span></figcaption>`;
 		const frame = el.querySelector<HTMLElement>('.st-frame')!, canvas = el.querySelector('canvas')!;
 		p.el = el; p.canvas = canvas;
 		grid.appendChild(el);
@@ -634,7 +639,7 @@ void main() {
 			lastTxt = txt;
 			pct.textContent = `${(p * 100).toFixed(1)}%`;
 			if (at.w) { numB.textContent = String(n).padStart(2, '0'); numI.textContent = ` / ${String(keys.length - 2).padStart(2, '0')}`; }
-			read.textContent = `x ${cam.u.toFixed(2)} / y ${cam.v.toFixed(2)} / ${cam.z.toFixed(1)}x${depthPx ? ` / ${uk ? 'глибина' : 'depth'} ${(1 - depthAt(clamp(cam.u, 0, 1), clamp(cam.v, 0, 1))).toFixed(2)}` : ''}${at.w && op > 0.3 ? ` / ${nameOf(at.fx)}` : ''}`;
+			read.textContent = `x ${cam.u.toFixed(2)} / y ${cam.v.toFixed(2)} / ${cam.z.toFixed(1)}x${depthPx ? ` / ${own ? own.depth.toLowerCase() : uk ? 'глибина' : 'depth'} ${(1 - depthAt(clamp(cam.u, 0, 1), clamp(cam.v, 0, 1))).toFixed(2)}` : ''}${at.w && op > 0.3 ? ` / ${nameOf(at.fx)}` : ''}`;
 			const W = view.clientWidth, l = clamp(-r.x / r.w, 0, 1), tp = clamp(-r.y / r.h, 0, 1), rt = clamp((W - r.x) / r.w, 0, 1), bt = clamp((H - r.y) / r.h, 0, 1);
 			camBox.style.cssText = `left:${l * 100}%;top:${tp * 100}%;width:${(rt - l) * 100}%;height:${(bt - tp) * 100}%`;
 			dots.querySelectorAll<HTMLElement>('b').forEach((d) => d.classList.toggle('on', at.w > 0 && Number(d.dataset.i) === n));

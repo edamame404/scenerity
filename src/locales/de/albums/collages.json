@@ -1,0 +1,30 @@
+{
+  "title": "Collagen",
+  "summary": "Papiercollagen, von Hand geschnitten und geklebt.",
+  "photos": {
+    "01-parking-lot": {
+      "alt": "Ein Hund mit weißer Schutzbrille sitzt in einem schwarz-weißen Porsche-Rennwagen mit der Nummer 25, an der Tür ein Cocktailglas, in der Ecke eine Discokugel, auf rosa Hintergrund. Ausgeschnittener Text: Where is the “parking lot”?",
+      "caption": "Where is the “parking lot”?"
+    },
+    "02-imprisoned-society": {
+      "alt": "Das Schwarz-Weiß-Foto eines Mannes in Arbeitskleidung, vom Hals abwärts zu sehen, der nach einer Stechuhr an der Wand greift. Auf der Uhr sitzen in Farbe Chihiro und das Ohngesicht aus „Chihiros Reise ins Zauberland“. Auf einem getippten Streifen steht: an imprisoned society,",
+      "caption": "An imprisoned society"
+    },
+    "03-do-not-make-america-again": {
+      "alt": "Ausgeschnittene schwarz-weiße Tänzerinnen springen über eine grüne Wiese unter einem türkisen Himmel voller fallender Raketen. Auf einem Streifen mit einer Schlagzeile steht: Do not make America again!",
+      "caption": "Do not make America again!"
+    },
+    "04-lupine-field": {
+      "alt": "Eine schwarz-weiße Collage: unscharfe, auf dem Kopf stehende Figuren über einem Lupinenfeld, darauf geklebt Formen aus Silberfolie, Strasssteine und abgebrannte Streichhölzer",
+      "caption": "Ohne Titel"
+    },
+    "05-pouring-clouds": {
+      "alt": "Ein hockender Mann auf einem handgezeichneten schwarz-weißen Muster schüttet Strasssteine aus einem Sack in eine Wolkenmasse. In der Ecke zeigt ein Autospiegel eine Wüstenstraße",
+      "caption": "Ohne Titel"
+    },
+    "06-paper-sun": {
+      "alt": "Ein Junge in gestreiftem T-Shirt, ausgeschnitten aus einem Schwarz-Weiß-Foto, streckt die Hand nach einer weißen Papiersonne mit gezeichnetem Gesicht aus, dahinter der Ausschnitt eines klassischen Gemäldes mit einem Torso. In der Ecke winkt ein kleiner Zeichentrick-Maulwurf",
+      "caption": "Ohne Titel"
+    }
+  }
+}

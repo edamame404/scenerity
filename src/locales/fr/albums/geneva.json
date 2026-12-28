@@ -1,0 +1,118 @@
+{
+	"title": "Genève",
+	"summary": "Une journée grise de novembre à Genève : des cygnes sur l’eau verte, des oiseaux aux Bains des Pâquis, une fondue, un parc sous les feuilles mortes et des nuages d’orage au-dessus du port.",
+	"photos": {
+		"29-les-corsaires": {
+			"alt": "Trois bateaux sur cales vus de face, deux bâchés et marqués « Les Corsaires », un petit jaune entre eux, des nuages sombres au-dessus du lac",
+			"caption": "Les Corsaires"
+		},
+		"01-swan-preening": {
+			"alt": "Un cygne blanc se lissant les plumes dans une eau turquoise et claire au premier plan, un pont routier bas et une rangée d’immeubles de bureaux derrière, sous un ciel gris",
+			"caption": "Le cygne et le pont"
+		},
+		"02-swan-under-footbridge": {
+			"alt": "Un cygne blanc sur une eau noire, le long d’un mur en béton taché, une passerelle en treillis métallique traversant l’image en diagonale",
+			"caption": "Sous la passerelle"
+		},
+		"03-swan-by-the-wall": {
+			"alt": "Un cygne blanc sur une eau sombre et ridée, sous un mur en béton moussu et le coin d’un garde-corps grillagé",
+			"caption": "Cygne sur l’eau noire"
+		},
+		"04-three-swans": {
+			"alt": "Deux jeunes cygnes bruns et blancs et un cygne blanc sur une eau grise, un pont et des immeubles de banques derrière eux, un arbre au feuillage orange à gauche",
+			"caption": "Trois cygnes sur le Rhône"
+		},
+		"05-swan-and-flags": {
+			"alt": "Un cygne nageant vers l’objectif sur une eau gris-vert, un pont bordé de drapeaux colorés et un arbre nu garni d’ampoules derrière lui",
+			"caption": "Drapeaux sur le pont"
+		},
+		"06-swan-from-above": {
+			"alt": "Un cygne vu d’en haut sur une eau vert foncé, les ailes soulevées et le cou recourbé en arrière sur le corps",
+			"caption": "Cygne vu d’en haut"
+		},
+		"07-leaf-on-water": {
+			"alt": "Une seule feuille de platane orange flottant sur une eau claire, vert pâle",
+			"caption": "Une feuille"
+		},
+		"08-gull-on-the-sign": {
+			"alt": "Une mouette posée sur un panneau jaune où l’on lit « Genève Pâquis », une montagne basse sous les nuages au loin",
+			"caption": "Genève Pâquis"
+		},
+		"09-gull-taking-off": {
+			"alt": "Une mouette aux pattes rouges s’envolant au-dessus du panneau jaune « Genève Pâquis », sur un ciel gris, les ailes floues",
+			"caption": "Envol"
+		},
+		"11-pigeon-and-plaque": {
+			"alt": "Un pigeon en vol le long d’un mur blanc avec une plaque en laiton, une guirlande d’ampoules et un collage bleu de deux vieux hommes et de poissons",
+			"caption": "Hommage à Raymond"
+		},
+		"12-pigeon-under-the-table": {
+			"alt": "Un pigeon aux ailes déployées se posant à côté d’une table vert menthe, un collage de deux hommes tenant un poisson sur le mur derrière",
+			"caption": "Atterrissage"
+		},
+		"13-sparrows-on-a-plate": {
+			"alt": "Trois moineaux mangeant des restes dans une assiette blanche sur un comptoir en inox, un seau blanc à côté d’eux",
+			"caption": "Restes"
+		},
+		"14-fondue": {
+			"alt": "Un caquelon rouge de fondue au fromage vu d’en haut sur une table vert menthe, à côté d’un plateau avec une corbeille de pain, des pommes de terre et des huîtres",
+			"caption": "Fondue"
+		},
+		"15-oysters": {
+			"alt": "Un plateau de déjeuner vu d’en haut : une corbeille de pain, un bol de pommes de terre, une salade de fruits, une assiette de cinq huîtres au citron, du thé, du sel et du poivre",
+			"caption": "Huîtres, pain, pommes de terre"
+		},
+		"16-fondue-burners": {
+			"alt": "Des rangées de réchauds à fondue noirs sur une étagère vert menthe et, en dessous, des anneaux en métal empilés, rouges, bleus, jaunes, roses et verts, avec des vaches et des sapins découpés",
+			"caption": "Réchauds à fondue"
+		},
+		"17-swan-no-smoking": {
+			"alt": "Un cygne debout dans une eau peu profonde, devant une jetée en béton où est peint un panneau rouge d’interdiction de fumer",
+			"caption": "Défense de fumer"
+		},
+		"18-villa-in-storm-light": {
+			"alt": "Une villa claire éclairée par le soleil sous un ciel d’orage sombre, un grand cèdre à gauche, le lac entre les deux et des feuilles mortes sur la pelouse",
+			"caption": "Lumière avant la pluie"
+		},
+		"19-runner-at-the-colonnade": {
+			"alt": "Un coureur en haut blanc et short jaune sur une allée de parc le long d’une colonnade en pierre, des branches nues avec quelques feuilles brunes au-dessus",
+			"caption": "Coureur"
+		},
+		"20-bench-in-the-leaves": {
+			"alt": "Deux personnes avec un petit chien, debout près de bancs verts dans un parc, une pelouse couverte de feuilles orange au premier plan",
+			"caption": "Près du banc"
+		},
+		"21-four-in-the-wind": {
+			"alt": "Quatre personnes remontant une grande pelouse verte face au vent, l’une derrière un parapluie à carreaux, une balustrade et le lac derrière elles",
+			"caption": "Quatre dans le vent"
+		},
+		"22-pollarded-tree": {
+			"alt": "Un arbre têtard sombre, ses fines pousses neuves en éventail au-dessus d’une pelouse verte, des arbres orange tout au fond",
+			"caption": "Arbre taillé"
+		},
+		"23-goal-in-the-park": {
+			"alt": "Deux petits buts de football sur la pelouse d’un parc parsemée de feuilles, des arbres jaunes et orange derrière",
+			"caption": "But vide"
+		},
+		"24-harbour-under-clouds": {
+			"alt": "Des bateaux bâchés et des mâts nus dans un port, une rangée d’immeubles derrière et un sommet enneigé visible entre de lourds nuages sombres",
+			"caption": "Port sous les nuages"
+		},
+		"25-fisherman-and-cranes": {
+			"alt": "Un homme pêchant depuis un ponton en bois sur une eau agitée gris-vert, trois pieux d’amarrage à côté de lui, des grues et des nuages d’orage sur l’autre rive",
+			"caption": "Pêcheur"
+		},
+		"26-fisherman-and-the-far-shore": {
+			"alt": "Un pêcheur sur un ponton regardant vers l’objectif, des pieux d’amarrage dans l’eau, des dizaines d’oiseaux d’eau sombres et les quais de la ville derrière lui",
+			"caption": "Ligne à l’eau"
+		},
+		"27-net-and-rope": {
+			"alt": "Un filet vert et une corde rouge avec un nœud et une attache en métal, suspendus devant un ciel gris et nuageux",
+			"caption": "Filet et corde"
+		},
+		"28-two-on-the-jetty": {
+			"alt": "Deux personnes pêchant au bout d’un ponton avec une glacière bleue, les immeubles du quai et des montagnes couvertes de nuages de l’autre côté du lac",
+			"caption": "Deux sur le ponton"
+		}
+	}
+}

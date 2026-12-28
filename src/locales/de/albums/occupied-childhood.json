@@ -1,0 +1,41 @@
+{
+  "title": "Besetzte Kindheit",
+  "summary": "Fotografien von Kuscheltieren in Odesa, Truskawez und Wien, Zeichen einer Kindheit, die der Krieg unerreichbar gemacht hat.",
+  "text": [
+    "Was Krieg ist, habe ich in dem Jahr erfahren, in dem ich mein Studium abgeschlossen habe. Seit 2014 habe ich Journalistenkollegen, Freunde und meine Heimat verloren. Ich kann nicht mehr zu meinen Großeltern fahren, bei denen ich meine Kindheit verbracht habe, denn ihre Stadt ist von Russland besetzt.",
+    "Auch meine Familienfotos, meine Spielsachen und meine künstlerischen Arbeiten sind besetzt.",
+    "Deshalb sehe ich diese weichen Dinge überall um mich herum: Teddybären hinter Glas, einen Plüsch-Husky, den man gewinnen kann, Spielzeug auf einem Armaturenbrett. Wie die Kreideherzen auf dem Gehweg vor meinem Zuhause in Odesa sind diese Zeichen der Kindheit immer nah und doch unerreichbar, wie ein Preis, der im letzten Moment aus dem Greifer rutscht.",
+    "Die Fotos, die Sie hier sehen, sind 2024 entstanden, als ich von zu Hause wegging, weil Odesa mehrmals am Tag mit Raketen und Drohnen angegriffen wurde und es keinen Strom gab. Ich fuhr nach Truskawez, in das ukrainische Zentrum für die medizinische, körperliche und psychologische Rehabilitation von Kriegsveteranen. Abends leuchten dort in den Straßen die Greifautomaten, und zwischen ihnen gehen verwundete Soldaten umher.",
+    "Ich hatte mir gerade meine erste richtige Kamera gekauft. Davor hatte ich nur als Kind ein paar Fotos gemacht. Ich liebe diese ersten Aufnahmen so, wie ich die ersten Jahre meines Lebens liebe."
+  ],
+  "photos": {
+    "01-soldier-claw-machine": {
+      "alt": "Ein Soldat mit Krücke steht an einem beleuchteten Greifautomaten und hält einen großen weißen Teddybären, hinter ihm wartet im Dunkeln eine Schlange",
+      "caption": "Greifautomat bei Nacht"
+    },
+    "05-bears": {
+      "alt": "Große Teddybären hinter Glas in Greifautomaten mit Neonlicht",
+      "caption": "Bären hinter Glas"
+    },
+    "03-husky": {
+      "alt": "Ein Plüsch-Husky liegt in einem Greifautomaten auf einem Haufen Kuscheltiere",
+      "caption": "Husky obenauf"
+    },
+    "04-chalk-hearts": {
+      "alt": "Kreidezeichnungen von einer Katze, Herzen und einem Stern auf Pflastersteinen, am Bildrand ein schwarzer Schuh",
+      "caption": "Kreide auf dem Gehweg"
+    },
+    "02-window-snowflake": {
+      "alt": "Ein weißes Fenster in einer grauen Steinfassade, an der Scheibe eine Schneeflocke aus Papier, innen ein herzförmiger Schatten",
+      "caption": "Papierschneeflocke"
+    },
+    "06-red-truck": {
+      "alt": "Ein roter Lieferwagen mit zwei kleinen Teddybären auf dem Armaturenbrett",
+      "caption": "Fahrer"
+    },
+    "07-yellow-box": {
+      "alt": "Ein gelber Kasten an der Wand mit einem runden Fenster, darin ein kleines Spielzeugpferd, darunter Graffiti",
+      "caption": "Briefkasten"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+	"title": "Rencontre flamingo en Toscane",
+	"summary": "Une rencontre d’été dans une villa en Toscane : des bouées flamant rose, de longs dîners, un cours de cuisine et une journée à Florence.",
+	"photos": {
+		"11-wing-mirror": {
+			"alt": "Le rétroviseur extérieur d’une voiture reflétant le conducteur, la route défilant floue à côté, en noir et blanc",
+			"caption": "Rétroviseur"
+		},
+		"01-flamingo-gathering": {
+			"alt": "Quinze personnes en lunettes de soleil debout devant une dépendance blanche, derrière deux bouées flamant rose, un homme faisant un cœur avec ses mains",
+			"caption": "Réunion de flamants"
+		},
+		"02-sun-on-floor": {
+			"alt": "Une bande de soleil en diagonale sur un sol carrelé sombre, à côté du bord d’un fauteuil à fleurs, en noir et blanc",
+			"caption": "Soleil sur le sol"
+		},
+		"03-window-to-valley": {
+			"alt": "Une haute fenêtre au cadre sombre donnant sur des collines vertes et une vallée dans la brume, du soleil sur le rebord en pierre, en noir et blanc",
+			"caption": "Fenêtre sur la vallée"
+		},
+		"04-pergola-path": {
+			"alt": "Une allée de jardin sous une pergola de rosiers grimpants, des taches d’ombre et de lumière sur le gravier, en noir et blanc",
+			"caption": "Allée sous la pergola"
+		},
+		"05-chair-and-curtains": {
+			"alt": "Une chaise en bois devant les voilages d’une haute fenêtre, qui projettent une ombre ondulée, en noir et blanc",
+			"caption": "Chaise et rideaux"
+		},
+		"06-fiat-500": {
+			"alt": "Une Fiat 500 ancienne garée sur du gravier au-dessus d’un mur de pierre, des collines et des montagnes derrière, en noir et blanc",
+			"caption": "Fiat 500"
+		},
+		"07-mirror": {
+			"alt": "Une personne tenant un appareil photo, reflétée dans le miroir d’une boulangerie au-dessus d’un comptoir vitré, en noir et blanc",
+			"caption": "Miroir"
+		},
+		"08-focaccia": {
+			"alt": "De grands morceaux de focaccia et de petites pizzas sur un comptoir, une main tendue en haut de l’image, en noir et blanc",
+			"caption": "Focaccia"
+		},
+		"09-autostrada": {
+			"alt": "Un virage d’autoroute avec une glissière et un pont routier, un rétroviseur dans le coin, en noir et blanc",
+			"caption": "Autostrada"
+		},
+		"10-tunnel": {
+			"alt": "Une autoroute sous une longue galerie au toit en acier, une camionnette devant, en noir et blanc",
+			"caption": "Tunnel"
+		},
+		"12-glitter-ring": {
+			"alt": "Une bouée transparente pleine de paillettes dorées flottant sur une eau turquoise vif, son ombre au fond de la piscine",
+			"caption": "Bouée à paillettes"
+		},
+		"13-two-flamingos": {
+			"alt": "Deux bouées flamant rose au coin d’une piscine, une rangée de minuscules porte-gobelets flamant rose derrière elles",
+			"caption": "Deux flamants roses"
+		},
+		"14-umbrella-flamingo": {
+			"alt": "Un flamant rose en papier accroché au mât d’un parasol crème, un jardin taillé et une villa claire derrière",
+			"caption": "Flamant sous le parasol"
+		},
+		"15-toast": {
+			"alt": "Une longue table de dîner sous un lustre, un homme souriant debout et des convives qui lèvent leurs verres et leurs bouteilles vers lui",
+			"caption": "Toast"
+		},
+		"16-laughing": {
+			"alt": "Une femme en lunettes et chemise à carreaux qui rit, à côté d’un homme en T-shirt blanc se couvrant le visage, devant une porte grise à panneaux",
+			"caption": "Rire"
+		},
+		"17-profile-sunglasses": {
+			"alt": "Un homme de profil en T-shirt blanc et étroites lunettes de soleil noires, devant un feuillage sombre",
+			"caption": "Profil"
+		},
+		"18-poker": {
+			"alt": "Des gens jouant aux cartes à une table en bois, avec des pâtes et des pistaches en guise de jetons, une bouteille de bière et des téléphones parmi les cartes",
+			"caption": "Poker"
+		},
+		"19-poker-night": {
+			"alt": "Une partie de cartes sur une table en bois, avec un ordinateur portable qui affiche les combinaisons, des cartes étalées, des pâtes et des pistaches en guise de jetons",
+			"caption": "Soirée poker"
+		},
+		"20-valley-view": {
+			"alt": "Des tiges de fenouil sec devant des roseaux et une vallée brumeuse avec des montagnes, dans la lumière chaude du soir",
+			"caption": "Vue sur la vallée"
+		},
+		"21-fennel-sky": {
+			"alt": "Des ombelles de fenouil sec sur un ciel du soir bleu et rose au-dessus de la vallée",
+			"caption": "Fenouil et ciel"
+		},
+		"22-yellow-house": {
+			"alt": "Une haute maison ocre aux fenêtres à barreaux au bord d’une route vide, des montagnes au loin et un poteau avec des isolateurs",
+			"caption": "Maison jaune"
+		},
+		"23-cooking-class": {
+			"alt": "Une vingtaine de personnes en tablier blanc, un verre de vin blanc à la main, derrière une table de pâtes fraîches et de bruschettas, un miroir doré au mur",
+			"caption": "Cours de cuisine"
+		},
+		"24-cheers-kitchen": {
+			"alt": "Des gens en tablier trinquant autour d’une table avec des bouteilles de vin pétillant, un miroir ouvragé derrière",
+			"caption": "On trinque en cuisine"
+		},
+		"25-cheers-cook": {
+			"alt": "Un homme en tablier vert trinquant avec le groupe, des amuse-bouches et des planches de pâtes sur la table devant",
+			"caption": "On trinque avec le cuisinier"
+		},
+		"26-pasta-table": {
+			"alt": "Des planches de tagliatelles fraîches, des raviolis, des bruschettas, du salami et des chips sur une table en bois",
+			"caption": "Table de pâtes"
+		},
+		"27-number-23": {
+			"alt": "Une grille en fer en arc au-dessus d’une porte, avec une tête de lion et le numéro 23, le reflet lumineux d’une fenêtre sur le mur",
+			"caption": "Numéro 23"
+		},
+		"28-florence-street": {
+			"alt": "Un homme à vélo avec un sac jaune dans une rue étroite et ensoleillée, un clocher au bout et des garçons assis sur une marche",
+			"caption": "Rue à Florence"
+		},
+		"29-motorbikes": {
+			"alt": "Une longue rangée de motos et de scooters garés le long du mur en pierre d’un palais",
+			"caption": "Motos"
+		},
+		"30-neptune": {
+			"alt": "La statue en marbre de Neptune, avec des chevaux marins et des jets d’eau, devant un palais en pierre",
+			"caption": "Fontaine de Neptune"
+		},
+		"31-vespa": {
+			"alt": "Une Vespa crème garée dans une ruelle pavée à l’ombre, une bande de ciel clair au-dessus",
+			"caption": "Vespa"
+		},
+		"32-sunglasses": {
+			"alt": "Cinq personnes en lunettes de soleil noires, les bras croisés, devant une fenêtre au cadre sombre et des feuilles vertes",
+			"caption": "Lunettes de soleil"
+		},
+		"33-chins-in-hands": {
+			"alt": "Cinq personnes à une table, deux femmes devant, le menton posé sur les mains, trois hommes debout derrière, dont l’un tient un exemplaire de « High Output Management »",
+			"caption": "Le menton dans les mains"
+		},
+		"34-reading-together": {
+			"alt": "Cinq personnes en lunettes de soleil penchées sur un exemplaire ouvert de « High Output Management »",
+			"caption": "On lit ensemble"
+		},
+		"35-sunglasses-closer": {
+			"alt": "Cinq personnes en lunettes de soleil noires, les bras croisés, serrées devant une fenêtre au cadre sombre",
+			"caption": "Lunettes de soleil, de plus près"
+		},
+		"36-reading-vertical": {
+			"alt": "Cinq personnes en lunettes de soleil riant au-dessus d’un exemplaire ouvert de « High Output Management »",
+			"caption": "Lecture, format vertical"
+		},
+		"37-floating": {
+			"alt": "Un homme dans une bouée flamant rose au milieu d’une piscine, des collines d’oliviers et un parasol derrière",
+			"caption": "Sur l’eau"
+		},
+		"38-two-floats": {
+			"alt": "Une femme faisant signe depuis une bouée flamant rose et un homme allongé dans une autre, de petits porte-gobelets flamant rose autour d’eux",
+			"caption": "Deux bouées"
+		},
+		"39-sofa-laptop": {
+			"alt": "Un homme avec des écouteurs travaillant sur un ordinateur portable dans un canapé capitonné, un téléphone en charge à côté de lui",
+			"caption": "Au travail sur le canapé"
+		},
+		"40-laptop-on-floor": {
+			"alt": "Un homme barbu à lunettes assis en tailleur par terre, tapant sur un ordinateur portable devant une étagère de livres",
+			"caption": "Ordinateur par terre"
+		},
+		"41-arms-crossed": {
+			"alt": "Un homme souriant en T-shirt bleu marine, les bras croisés, à côté de géraniums rouges et d’une allée en brique",
+			"caption": "Bras croisés"
+		},
+		"42-ring": {
+			"alt": "Un homme en lunettes de soleil attrapant une bouée à paillettes qui tourne, devant une haie vert foncé",
+			"caption": "Attraper la bouée"
+		},
+		"43-splash": {
+			"alt": "Une femme en maillot de bain rouge sortant de l’eau de la piscine, les mains jointes au-dessus de la tête, un ballon orange derrière elle",
+			"caption": "Éclaboussures"
+		},
+		"45-flamingo-hat": {
+			"alt": "Une femme en grandes lunettes de soleil au bord de la piscine, une petite bouée flamant rose sur la tête",
+			"caption": "Chapeau flamant"
+		}
+	}
+}

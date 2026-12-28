@@ -1,14 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getEntry } from 'astro:content';
-import { langOf, t } from '../i18n';
+import { langOf, t, highlightWord } from '../i18n';
+import { photoWords } from '../album-words';
 import { HIGHLIGHTS, HIGHLIGHT_SHADES } from '../data/highlights';
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
 const albums = { lviv: (await getEntry('series', 'lviv'))!.data, vienna: (await getEntry('series', 'vienna'))!.data };
 const altOf = (album: keyof typeof albums, file: string) => {
 	const p = albums[album].photos.find((x) => x.file === file)!;
-	return (lang === 'uk' ? p.uk?.alt : undefined) ?? p.alt;
+	return photoWords(lang, album, p).alt;
 };
 // beside the paragraph, each level with its mention: Canon Prima Mini II (left), Olympus OM-1n (right), Olympus O-Product (left, below the first)
 const pair = [['lviv', '01-mirror-selfie', 'left', 'prima'], ['lviv', '15-mirror-selfie-red', 'right', 'om1'], ['vienna', '35-o-product-book', 'left', 'oprod']] as const;
@@ -16,7 +17,7 @@ const pair = [['lviv', '01-mirror-selfie', 'left', 'prima'], ['lviv', '15-mirror
 const anchors = ['prima', 'om1', 'oprod'];
 const ink = (hex: string) => { const n = parseInt(hex.slice(1), 16); return 0.2126 * (n >> 16) + 0.7152 * ((n >> 8) & 255) + 0.0722 * (n & 255) > 110 ? '#000' : '#fff'; };
 const mark = (t: string) => HIGHLIGHTS.reduce((out, h) => {
-	const word = lang === 'uk' ? h.uk : h.en;
+	const word = highlightWord(lang, h);
 	const v = (hex: string, m: string) => `--hl-${m}:${hex || 'transparent'};--hi-${m}:${hex ? ink(hex) : 'inherit'};`;
 	const style = ` style="${v(h.light, 'l')}${v(h.dark, 'd')}"`;
 	return out.replace(word, `<mark class="hl" data-hl="${h.key}"${anchors.includes(h.key) ? ` data-anchor="${h.key}"` : ''}${style}>${word}</mark>`);

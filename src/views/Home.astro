@@ -7,6 +7,7 @@ import CurtainCloth from '../components/CurtainCloth.astro';
 import AsciiCurtain from '../components/AsciiCurtain.astro';
 import { fmt, fmtRange, pad } from '../lib';
 import { langOf, href, t } from '../i18n';
+import { albumWords } from '../album-words';
 
 // The cloth curtains are back on the home page; the ASCII curtain stays in the code but is not shown.
 // Set SHOW_CURTAINS to false to show the ASCII curtain again.
@@ -40,9 +41,9 @@ const all = [
 				const n = `#${pad(i + 1)}`;
 				if (x.type === 'photos') {
 					const s = x.e as typeof series[number];
-					const u = lang === 'uk' ? s.data.uk : undefined;
+					const w = albumWords(lang, s);
 					return <Tile href={href(lang, `/street-photography/${s.id}/`)} series={s.id} file={s.data.photos[0].file}
-						tag={`${n} ${L.photos}`} tagRight={(u?.dateLabel ?? s.data.dateLabel ?? fmtRange(s.data.date, s.data.dateEnd))} title={u?.title ?? s.data.title} text={u?.summary ?? s.data.summary} />;
+						tag={`${n} ${L.photos}`} tagRight={(w.dateLabel ?? fmtRange(s.data.date, s.data.dateEnd))} title={w.title} text={w.summary} />;
 				}
 				const s = x.e as typeof thoughts[number];
 				const u = ukOf(s.id);

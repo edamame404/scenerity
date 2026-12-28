@@ -1,0 +1,118 @@
+{
+  "title": "Ginevra",
+  "summary": "Una grigia giornata di novembre a Ginevra: cigni sull’acqua verde, uccelli ai Bains des Pâquis, fonduta, un parco coperto di foglie cadute e nuvole di tempesta sul porto.",
+  "photos": {
+    "29-les-corsaires": {
+      "alt": "Tre barche su cavalletti viste di prua, due coperte con la scritta «Les Corsaires» e in mezzo una piccola gialla, nuvole scure sul lago",
+      "caption": "Les Corsaires"
+    },
+    "01-swan-preening": {
+      "alt": "Un cigno bianco si liscia le piume nell’acqua turchese limpida in primo piano, dietro un ponte stradale basso e una fila di palazzi di uffici sotto un cielo grigio",
+      "caption": "Il cigno e il ponte"
+    },
+    "02-swan-under-footbridge": {
+      "alt": "Un cigno bianco sull’acqua nera accanto a un muro di cemento macchiato, una passerella di rete metallica attraversa l’immagine in diagonale",
+      "caption": "Sotto la passerella"
+    },
+    "03-swan-by-the-wall": {
+      "alt": "Un cigno bianco sull’acqua scura e increspata, sotto un muro di cemento coperto di muschio e l’angolo di una ringhiera di rete",
+      "caption": "Cigno sull’acqua nera"
+    },
+    "04-three-swans": {
+      "alt": "Due giovani cigni marroni e bianchi e un cigno bianco sull’acqua grigia, dietro un ponte e sedi di banche, a sinistra un albero arancione",
+      "caption": "Tre cigni sul Rodano"
+    },
+    "05-swan-and-flags": {
+      "alt": "Un cigno nuota verso l’obiettivo sull’acqua grigio-verde, dietro un ponte con una fila di bandiere colorate e un albero spoglio con delle lampadine appese",
+      "caption": "Bandiere sul ponte"
+    },
+    "06-swan-from-above": {
+      "alt": "Un cigno visto dall’alto sull’acqua verde scuro, le ali sollevate e il collo ripiegato all’indietro sul corpo",
+      "caption": "Cigno dall’alto"
+    },
+    "07-leaf-on-water": {
+      "alt": "Una sola foglia di platano arancione galleggia sull’acqua limpida verde chiaro",
+      "caption": "Una foglia"
+    },
+    "08-gull-on-the-sign": {
+      "alt": "Un gabbiano su un cartello giallo con la scritta «Genève Pâquis», in lontananza una montagna bassa sotto le nuvole",
+      "caption": "Genève Pâquis"
+    },
+    "09-gull-taking-off": {
+      "alt": "Un gabbiano dalle zampe rosse si alza in volo sopra il cartello giallo «Genève Pâquis» contro un cielo grigio, le ali mosse",
+      "caption": "Decollo"
+    },
+    "11-pigeon-and-plaque": {
+      "alt": "Un piccione in volo accanto a un muro bianco con una targa di ottone, una fila di lampadine e un manifesto blu con due anziani e dei pesci",
+      "caption": "Hommage à Raymond"
+    },
+    "12-pigeon-under-the-table": {
+      "alt": "Un piccione ad ali aperte atterra accanto a un tavolo verde menta, sul muro dietro un manifesto con due uomini che tengono un pesce",
+      "caption": "Atterraggio"
+    },
+    "13-sparrows-on-a-plate": {
+      "alt": "Tre passeri mangiano gli avanzi da un piatto bianco su un bancone d’acciaio, accanto un secchio bianco",
+      "caption": "Avanzi"
+    },
+    "14-fondue": {
+      "alt": "Una pentola rossa di fonduta di formaggio vista dall’alto su un tavolo verde menta, accanto un vassoio con un cestino di pane, patate e ostriche",
+      "caption": "Fonduta"
+    },
+    "15-oysters": {
+      "alt": "Il vassoio di un pranzo visto dall’alto: un cestino di pane, una ciotola di patate, macedonia, un piatto di cinque ostriche con limone, tè, sale e pepe",
+      "caption": "Ostriche, pane, patate"
+    },
+    "16-fondue-burners": {
+      "alt": "File di fornelli neri da fonduta su un ripiano verde menta e, sotto, anelli di metallo impilati rossi, blu, gialli, rosa e verdi con sagome ritagliate di mucche e abeti",
+      "caption": "Fornelli da fonduta"
+    },
+    "17-swan-no-smoking": {
+      "alt": "Un cigno in piedi nell’acqua bassa davanti a un molo di cemento con un segnale rosso di divieto di fumo dipinto sopra",
+      "caption": "Vietato fumare"
+    },
+    "18-villa-in-storm-light": {
+      "alt": "Una villa chiara illuminata dal sole sotto un cielo scuro di tempesta, a sinistra un grande cedro, in mezzo il lago e foglie cadute sul prato",
+      "caption": "Luce prima della pioggia"
+    },
+    "19-runner-at-the-colonnade": {
+      "alt": "Un corridore con una maglia bianca e pantaloncini gialli su un viale del parco accanto a un colonnato di pietra, sopra rami spogli con poche foglie marroni",
+      "caption": "Corridore"
+    },
+    "20-bench-in-the-leaves": {
+      "alt": "Due persone con un cagnolino in piedi accanto a panchine verdi nel parco, in primo piano un prato coperto di foglie arancioni",
+      "caption": "Accanto alla panchina"
+    },
+    "21-four-in-the-wind": {
+      "alt": "Quattro persone risalgono controvento un ampio prato verde, una dietro un ombrello a quadri, alle loro spalle una balaustra e il lago",
+      "caption": "In quattro nel vento"
+    },
+    "22-pollarded-tree": {
+      "alt": "Un albero scuro capitozzato con sottili rami nuovi aperti a ventaglio su un prato verde, in fondo alberi arancioni",
+      "caption": "Albero capitozzato"
+    },
+    "23-goal-in-the-park": {
+      "alt": "Due piccole porte da calcio su un prato del parco cosparso di foglie, dietro alberi gialli e arancioni",
+      "caption": "Porta vuota"
+    },
+    "24-harbour-under-clouds": {
+      "alt": "Barche coperte e alberi senza vele in un porto, dietro una fila di palazzi della città e una cima innevata che spunta tra pesanti nuvole scure",
+      "caption": "Porto sotto le nuvole"
+    },
+    "25-fisherman-and-cranes": {
+      "alt": "Un uomo pesca da un pontile di legno sull’acqua mossa grigio-verde, accanto a lui tre pali d’ormeggio, sulla riva opposta gru e nuvole di tempesta",
+      "caption": "Pescatore"
+    },
+    "26-fisherman-and-the-far-shore": {
+      "alt": "Un pescatore su un pontile guarda verso l’obiettivo, pali d’ormeggio nell’acqua, dietro di lui decine di uccelli acquatici scuri e il lungolago della città",
+      "caption": "Lenza in acqua"
+    },
+    "27-net-and-rope": {
+      "alt": "Una rete verde e una corda rossa con un nodo e un gancio di metallo, appese contro un cielo grigio e nuvoloso",
+      "caption": "Rete e corda"
+    },
+    "28-two-on-the-jetty": {
+      "alt": "Due persone pescano in fondo a un pontile con una borsa frigo azzurra, dall’altra parte del lago i palazzi del lungolago e le montagne coperte di nuvole",
+      "caption": "In due sul pontile"
+    }
+  }
+}

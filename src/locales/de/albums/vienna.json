@@ -1,0 +1,158 @@
+{
+  "title": "Mein Zuhause auf Zeit in Wien",
+  "summary": "Licht, Schatten und kleine Dinge aus meinem Zuhause auf Zeit in Wien.",
+  "photos": {
+    "26-bread-boxes": {
+      "alt": "Zwei Kartons mit Tuscheporträts auf einem Metallregal im Schaufenster einer Bäckerei, dahinter unscharf ein altes Gebäude, schwarz-weiß",
+      "caption": "Brotkartons"
+    },
+    "01-glass-facade": {
+      "alt": "Eine hohe Bürofassade aus Glas spiegelt den hellen, bewölkten Himmel, daneben ein Gebäude aus Steinblöcken, von unten gesehen",
+      "caption": "Glasfassade"
+    },
+    "02-steel-petals": {
+      "alt": "Eine Skulptur aus gefaltetem poliertem Stahl in Form von Blütenblättern vor blauem Himmel mit weichen Wolken",
+      "caption": "Blütenblätter aus Stahl"
+    },
+    "03-stucco-ceiling": {
+      "alt": "Eine reich verzierte Rokoko-Stuckdecke mit Putten, Girlanden und einem rechteckigen Oberlicht, von unten gesehen",
+      "caption": "Stuckdecke"
+    },
+    "04-swan": {
+      "alt": "Ein weißer Schwan auf dunklem, gekräuseltem Wasser, Hals und Spiegelbild geschwungen im Licht",
+      "caption": "Schwan"
+    },
+    "05-fitting-room": {
+      "alt": "Eine Frau in einem kurzen korallenroten T-Shirt fotografiert sich mit einer analogen Kamera im Spiegel einer Umkleidekabine, dahinter Patchwork-Vorhänge",
+      "caption": "Umkleidekabine"
+    },
+    "06-red-light": {
+      "alt": "Ein tiefes rotoranges Leuchten entlang der Falten eines dunklen Stoffs, ringsum blaugrüne Schatten",
+      "caption": "Rotes Licht"
+    },
+    "07-minion-window": {
+      "alt": "Eine kleine gelbe Figur auf der Fensterbank hinter einem alten Fenster mit Milchglas, auf der Wand darunter Graffiti, schwarz-weiß",
+      "caption": "Minion im Fenster"
+    },
+    "08-shadow-on-mat": {
+      "alt": "Ein helles Rechteck Sonnenlicht auf einer gerippten Matte mit ausgeschnittenen Postkarten und dem Schatten einer Pflanze, schwarz-weiß",
+      "caption": "Schatten auf der Matte"
+    },
+    "09-japanese-design": {
+      "alt": "Ein Buch mit dem Titel Japanese Design und eine Kompaktkamera auf einer gemusterten Tagesdecke, schwarz-weiß",
+      "caption": "Japanese Design"
+    },
+    "10-pizza": {
+      "alt": "Eine Frau mit sternförmiger Brille isst ein Stück Pizza vor weißen Fliesen und einem Neonschild mit der Aufschrift Pizzis and Cream, schwarz-weiß",
+      "caption": "Pizzis and Cream"
+    },
+    "11-cutting-mat": {
+      "alt": "Eine grüne Schneidematte, in der Mitte ein unscharfer Fotoabzug, ringsum Ausschnitte von Gesichtern und zerrissenes Papier für Collagen, schwarz-weiß",
+      "caption": "Schneidematte"
+    },
+    "12-ducks": {
+      "alt": "Stockenten schwimmen auf einem grünen Teich neben hohen Gräsern",
+      "caption": "Enten"
+    },
+    "13-stump": {
+      "alt": "Ein hohler, bemooster Baumstumpf in hohem Gras in warmem Licht",
+      "caption": "Baumstumpf"
+    },
+    "14-stump-close": {
+      "alt": "Nahaufnahme desselben hohlen Baumstumpfs, Moos am Rand und in der Mitte eine dunkle Öffnung",
+      "caption": "Baumstumpf aus der Nähe"
+    },
+    "15-dragonfly": {
+      "alt": "Eine rote Libelle auf einem verwitterten Holzgeländer, dahinter unscharf Schilf",
+      "caption": "Libelle"
+    },
+    "16-linocuts": {
+      "alt": "Gerahmte Linolschnitte, übereinandergestellt in einem Schaufenster, in der Mitte eine Frau aus den 1920ern mit blauem Kopftuch, daneben rote Nelken und fliegende Gänse",
+      "caption": "Linolschnitte"
+    },
+    "17-freud-door": {
+      "alt": "Ein Messingschild mit der Aufschrift Prof. Dr. Freud 3-4 an einer dunklen Kassettentür über einem runden Türspion, schwarz-weiß",
+      "caption": "Prof. Dr. Freud"
+    },
+    "18-pillow": {
+      "alt": "Ein weißes Kissen mit gefältelter Kante im Licht vor tiefschwarzem Schatten, schwarz-weiß",
+      "caption": "Kissen"
+    },
+    "19-swan-wing": {
+      "alt": "Eine große Fotografie eines weißen Schwanenflügels an der Wand einer Galerie, davor geht unscharf eine Frau mit langen dunklen Haaren vorbei, schwarz-weiß",
+      "caption": "Flügel"
+    },
+    "20-shark-jaws": {
+      "alt": "Das offene Gebiss eines Hais mit Reihen von Zähnen, im Maul schwach die Spiegelung der Fotografin, schwarz-weiß",
+      "caption": "Haigebiss"
+    },
+    "21-bullet-holes": {
+      "alt": "Zersplittertes Glas mit vier nummerierten Einschusslöchern, markiert mit Spurentafeln, schwarz-weiß",
+      "caption": "Einschusslöcher"
+    },
+    "22-gallery-mirror": {
+      "alt": "Die unscharfe Spiegelung der Fotografin mit einer Kamera im Fenster einer Galerie, dazu ein Ledersessel und ein dunkles abstraktes Gemälde, schwarz-weiß",
+      "caption": "Spiegelung in der Galerie"
+    },
+    "23-chandelier-flat": {
+      "alt": "Ein breiter ovaler Kristallkronleuchter von unten, golden leuchtend in der Dunkelheit",
+      "caption": "Kronleuchter von unten"
+    },
+    "24-chandeliers": {
+      "alt": "Eine Reihe Kristallkronleuchter verläuft schräg ins Dunkel, der nächste scharf, die übrigen verschwimmen zu goldenem Licht",
+      "caption": "Kronleuchter"
+    },
+    "25-eyes": {
+      "alt": "Eine riesige Projektion der Augen einer Frau über einem Galerieraum, unten fotografieren Besucher als Silhouetten, schwarz-weiß",
+      "caption": "Augen"
+    },
+    "27-riesenrad": {
+      "alt": "Das Stahlgerüst und die Kabinen des Wiener Riesenrads vor bewölktem Himmel, an einem Draht hängt eine Schneeflocke als Dekoration, schwarz-weiß",
+      "caption": "Riesenrad"
+    },
+    "28-painted-bird": {
+      "alt": "Nahaufnahme eines expressionistischen Gemäldes: ein Wesen mit großem dunklem Auge und dicken weißen Pinselstrichen, schwarz-weiß",
+      "caption": "Gemaltes Wesen"
+    },
+    "29-brushstrokes": {
+      "alt": "Nahaufnahme eines Gemäldes mit wirbelnden Pinselstrichen und zerrissenen Formen in Schwarz-Weiß",
+      "caption": "Pinselstriche"
+    },
+    "30-painted-windows": {
+      "alt": "Eine helle moderne Fassade mit echten und gemalten Fenstern, eine Frau auf einem gemalten Balkon, eine Blumenvase und eine Katze, davor kahle Äste",
+      "caption": "Gemalte Fenster"
+    },
+    "31-gondola": {
+      "alt": "Die Gondel eines Riesenrads mit dem gemalten Porträt eines Kaisers in einem verzierten Rahmen vor blau-weißem Himmel",
+      "caption": "Gondel"
+    },
+    "32-paper-snowflake": {
+      "alt": "Ein weißes Fenster in einer grauen Steinfassade, an der Scheibe eine Schneeflocke aus Papier, innen ein herzförmiger Schatten",
+      "caption": "Papierschneeflocke"
+    },
+    "33-drivers": {
+      "alt": "Ein roter Lieferwagen mit zwei kleinen Teddybären auf dem Armaturenbrett",
+      "caption": "Fahrer"
+    },
+    "34-letter-box": {
+      "alt": "Ein gelber Kasten an der Wand mit einem runden Fenster, darin ein kleines Spielzeugpferd, darunter Graffiti",
+      "caption": "Briefkasten"
+    },
+    "35-o-product-book": {
+      "alt": "Eine Olympus O-Product auf einem offenen Buch über Olympus-Design, doppelt belichtet mit einer zweiten Seite, schwarz-weiß",
+      "caption": "Doppelbelichtung"
+    },
+    "36-duck-reflections": {
+      "alt": "Eine Ente schwimmt durch gekräuselte Spiegelungen auf dunklem Wasser, schwarz-weiß",
+      "caption": "Ente in Spiegelungen"
+    },
+    "37-two-ducks": {
+      "alt": "Zwei Enten auf dunklem Wasser mit verstreuten Blütenblättern, schwarz-weiß",
+      "caption": "Zwei Enten"
+    },
+    "38-duck-on-the-bank": {
+      "alt": "Eine Ente dreht auf gekräuseltem Wasser neben einem grasbewachsenen Ufer den Kopf, schwarz-weiß",
+      "caption": "Ente am Ufer"
+    }
+  }
+}

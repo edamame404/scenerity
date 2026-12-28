@@ -1,0 +1,98 @@
+{
+	"title": "Une journée à Bratislava",
+	"summary": "Une journée à Bratislava : un pont en forme de soucoupe volante, des sculptures au bord de l’eau, des escaliers, des ombres et du verre.",
+	"photos": {
+		"01-golfer": {
+			"alt": "Une grande sculpture jaune, rouge et bleue d’un golfeur sur une pelouse au bord de l’eau, une file de cormorans traversant le ciel au-dessus",
+			"caption": "Golfeur et cormorans"
+		},
+		"03-perforated-wall": {
+			"alt": "Un bâtiment rond habillé de métal perforé à côté d’une rampe courbe en béton, de lourds nuages au-dessus, en noir et blanc",
+			"caption": "Mur perforé"
+		},
+		"04-embrace": {
+			"alt": "Une sculpture blanche et brillante de deux figures enlacées dans une galerie, deux tableaux aux couleurs douces au mur derrière",
+			"caption": "Étreinte"
+		},
+		"05-light-stripes": {
+			"alt": "Des bandes de soleil sur un sol sombre, à travers une porte vitrée, avec l’ombre d’une poignée et de feuilles, en noir et blanc",
+			"caption": "Bandes de lumière"
+		},
+		"06-lizard": {
+			"alt": "Un petit lézard posé sur une bordure en béton brut, de l’herbe au-dessus",
+			"caption": "Lézard"
+		},
+		"09-stairs": {
+			"alt": "Un large escalier en béton montant entre deux murs, à moitié dans l’ombre, en noir et blanc",
+			"caption": "Escalier et ombre"
+		},
+		"11-frosted-glass": {
+			"alt": "Deux colonnes sombres derrière des panneaux de verre dépoli aux cadres noirs, deux petits projecteurs en dessous",
+			"caption": "Verre dépoli"
+		},
+		"13-painting": {
+			"alt": "Vue rapprochée d’un tableau d’herbes sauvages et de fleurs, dans des verts, des jaunes et des roses pâles",
+			"caption": "Tableau d’herbes"
+		},
+		"14-shade-and-light": {
+			"alt": "Des stores enrouleurs sous un écran de métal perforé, une ombre dressée en travers, en noir et blanc",
+			"caption": "Ombre et lumière"
+		},
+		"16-spiral-stairs": {
+			"alt": "Un escalier courbe à moquette vu d’en haut, les bords métalliques des marches en éventail, en noir et blanc",
+			"caption": "Escalier en colimaçon"
+		},
+		"17-disc": {
+			"alt": "Une sculpture ronde en acier, avec une découpe, sur un haut pied, encadrée par deux murs avec l’eau derrière, en noir et blanc",
+			"caption": "Disque au-dessus de l’eau"
+		},
+		"19-gravel-shadow": {
+			"alt": "L’ombre d’une branche étalée sur du gravier fin, en noir et blanc",
+			"caption": "Ombre sur le gravier"
+		},
+		"20-cd": {
+			"alt": "Le livret et le disque d’un CD chinois, ouverts sous une vitre, au-dessus d’une feuille de petits dessins à l’encre avec des notes manuscrites",
+			"caption": "Badu"
+		},
+		"21-blinds": {
+			"alt": "Des stores enrouleurs sous un écran de métal perforé, une grande ombre en travers et une fente lumineuse en haut",
+			"caption": "Stores"
+		},
+		"22-rings": {
+			"alt": "Deux anneaux de gymnastique en acier suspendus à une barre, sur un ciel sombre, en noir et blanc",
+			"caption": "Anneaux"
+		},
+		"23-mosaic": {
+			"alt": "Une immense sculpture courbe en mosaïque noire et blanche, deux visiteurs minuscules debout près de la rambarde derrière",
+			"caption": "Aile en mosaïque"
+		},
+		"08-ufo-bridge": {
+			"alt": "Le pont Most SNP et sa tour en forme de soucoupe, vus d’en haut depuis l’autre rive, en noir et blanc",
+			"caption": "Le pont et la soucoupe"
+		},
+		"10-ufo-below": {
+			"alt": "La plateforme panoramique en forme de soucoupe de la tour du pont, vue la nuit juste d’en dessous, les câbles en éventail, en noir et blanc",
+			"caption": "La soucoupe d’en dessous"
+		},
+		"02-billa": {
+			"alt": "La vitrine d’un supermarché couverte d’une grande photo de femme souriante, le visage taché d’encre sombre, à côté d’une enseigne BILLA rouge et jaune",
+			"caption": "Billa"
+		},
+		"07-portcullis": {
+			"alt": "Une herse en acier accrochée à un mur entre deux bâtiments, un blason à trois tours au centre",
+			"caption": "Herse"
+		},
+		"12-clock": {
+			"alt": "L’horloge d’une façade au-dessus de trois rangées de clochettes aux longues ombres, une personne sortant d’un passage sombre en bas, en noir et blanc",
+			"caption": "Horloge et clochettes"
+		},
+		"15-hearts": {
+			"alt": "Trois cœurs façon pixels, crème, bleu et rouge, fixés à un mur de pierre rainuré au-dessus d’un graffiti jaune",
+			"caption": "Trois cœurs"
+		},
+		"18-white-building": {
+			"alt": "Un arbre nu devant un bâtiment blanc en pierre avec une ouverture carrée sur le ciel, des marches sombres devant",
+			"caption": "Arbre nu, bâtiment blanc"
+		}
+	}
+}

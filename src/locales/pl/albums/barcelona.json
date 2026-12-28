@@ -1,0 +1,178 @@
+{
+  "title": "Barcelona z zespołem",
+  "summary": "Pięć majowych dni w Barcelonie z zespołem: mozaikowe kominy, bar z graffiti, wzgórze i cmentarne anioły.",
+  "photos": {
+    "11-palm-shadow": {
+      "alt": "Cień palmy wachlarzowej na białej ścianie nad rzędem zaparkowanych motocykli",
+      "caption": "Cień palmy"
+    },
+    "01-chimneys": {
+      "alt": "Pięć wysokich kominów pokrytych mozaiką z potłuczonej ceramiki, każdy zwieńczony kulą z kolorowych płytek, na tle białego nieba",
+      "caption": "Kominy"
+    },
+    "02-starbucks-gull": {
+      "alt": "Biała mewa na czarnej markizie Starbucksa, pod zielonymi platanami i uliczną latarnią",
+      "caption": "Mewa na markizie"
+    },
+    "03-orange-lamp": {
+      "alt": "Świecąca stożkowa lampa na pomarańczowym suficie, wokół głęboka czerwono-pomarańczowa poświata",
+      "caption": "Pomarańczowa lampa"
+    },
+    "04-tiled-gate": {
+      "alt": "Biała brama z kutego żelaza i ławka z kolorowych mozaikowych płytek, za nimi rośliny, poniżej niebiesko-biała szachownica",
+      "caption": "Brama z płytkami"
+    },
+    "05-mosaic-arch": {
+      "alt": "Ostry łuk pokryty okrągłymi krążkami ze szkła i ceramiki, niebieskimi, złotymi i zielonymi",
+      "caption": "Mozaikowy łuk"
+    },
+    "07-pink-cardigan": {
+      "alt": "Kobieta o falowanych włosach, w naszyjniku z pereł i różowym kardiganie z dzianiny, na tarasie na dachu, za nią rozmyte miasto",
+      "caption": "Różowy kardigan"
+    },
+    "08-champagne-vertical": {
+      "alt": "Kobieta w białej bluzce z kieliszkiem wina musującego, za nią jasna balustrada i pochmurne niebo",
+      "caption": "Toast na dachu"
+    },
+    "09-yellow-arches": {
+      "alt": "Żółto-różowy budynek z trzema łukowymi otworami za drucianym ogrodzeniem i drzewami, niebieskie niebo",
+      "caption": "Żółte łuki"
+    },
+    "10-street-to-sea": {
+      "alt": "Stroma ulica między ceglanymi budynkami, biała furgonetka, dwoje przechodniów i skrawek morza na końcu",
+      "caption": "Ulica do morza"
+    },
+    "12-gothic-window": {
+      "alt": "Kamienna ściana dziedzińca z gotyckim oknem w zielonej ramie i balkonem, w szybie odbicie fotografki",
+      "caption": "Gotyckie okno"
+    },
+    "13-we-can-be-heroes": {
+      "alt": "Plakat z mężczyzną z czerwonym pasem na oczach i złotym napisem „We can be heroes”, obok graffiti",
+      "caption": "We can be heroes"
+    },
+    "14-graffiti-room": {
+      "alt": "Szerokokątne ujęcie małego pokoju pokrytego graffiti i obrazami, pośrodku fotografka z aparatem",
+      "caption": "Pokój z graffiti"
+    },
+    "15-convex-mirror": {
+      "alt": "Cztery przyjaciółki machają w okrągłym wypukłym lustrze nad galerią oprawionych grafik",
+      "caption": "Wypukłe lustro"
+    },
+    "16-neon-corridor": {
+      "alt": "Fotografka w białej czapce, z aparatem Olympus, w wąskim korytarzu z kafelkami oświetlonym różowymi neonami",
+      "caption": "Neonowy korytarz"
+    },
+    "17-photo-booth": {
+      "alt": "Żółta fotobudka oblepiona paskami zdjęć, nad nią obraz z dwiema postaciami o czarnych twarzach",
+      "caption": "Fotobudka"
+    },
+    "18-glasshouse": {
+      "alt": "Dach z żelaza i szkła, pod nim widać sosnę, a dalej ceglaną wieżę",
+      "caption": "Oranżeria"
+    },
+    "19-carrer-del-comerc": {
+      "alt": "Tabliczka z nazwą ulicy Carrer del Comerc na kamiennej ścianie, obok plakat z bykiem i mały turkusowy lód na patyku",
+      "caption": "Carrer del Comerc"
+    },
+    "20-me-bailo": {
+      "alt": "Słowa „Me bailo” ułożone z pomalowanych na niebiesko puszek na brzoskwiniowej ścianie nad plątaniną kabli",
+      "caption": "Me bailo"
+    },
+    "21-two-friends": {
+      "alt": "Dwie kobiety na tle ciemnej ściany z listew i niskiego ceglanego murku, jedna w okularach i białej koszuli, druga w koszulce „Espresso Lovers”",
+      "caption": "Dwie przyjaciółki"
+    },
+    "22-three-on-the-hill": {
+      "alt": "Trzy przyjaciółki blisko siebie, za nimi zamglony port i morze",
+      "caption": "Trzy przyjaciółki, port"
+    },
+    "23-three-on-the-wall": {
+      "alt": "Trzy przyjaciółki ubrane na biało i żółto siedzą na kamiennym murze na tle jasnoniebieskiego nieba",
+      "caption": "Trzy na murze"
+    },
+    "24-castle-tower": {
+      "alt": "Kamienna wieża z masztem i przewodami widziana przez ciemny łuk na tle ciemnoniebieskiego nieba",
+      "caption": "Wieża zamku"
+    },
+    "25-allium": {
+      "alt": "Fioletowy kwiatostan czosnku ozdobnego na długiej łodydze wśród suchych traw, za nim niebieskie niebo",
+      "caption": "Czosnek ozdobny"
+    },
+    "26-acanthus": {
+      "alt": "Dwa kwiatostany akantu, biało-liliowe, na tle zielonej trawy",
+      "caption": "Akant"
+    },
+    "27-boardwalk": {
+      "alt": "Drewniana kładka przy spokojnej wodzie i trzcinach, światło migocze na powierzchni",
+      "caption": "Drewniana kładka"
+    },
+    "28-bench-and-pine": {
+      "alt": "Kobieta na długiej drewnianej ławce ogląda się za siebie, obok pochylony pień sosny i płot z drewnianych pali",
+      "caption": "Ławka i sosna"
+    },
+    "29-diver": {
+      "alt": "Postać z brązu na cokole widziana od tyłu, wokół dwie ozdobne wieże i gałęzie sosny",
+      "caption": "Skoczek do wody"
+    },
+    "30-view-of-sagrada": {
+      "alt": "Kamienny posąg brodatego mężczyzny z gołębiem na głowie, w tle miasto i Sagrada Família",
+      "caption": "Gołąb i Sagrada Família"
+    },
+    "31-red-room": {
+      "alt": "Rozmyty czerwono-pomarańczowy pokój z białymi zakrytymi kształtami i drzwiami, z których bije żółte światło",
+      "caption": "Czerwony pokój"
+    },
+    "32-dreamcatchers": {
+      "alt": "Dwa łapacze snów za żelaznymi prętami balkonu, niżej czerwone pelargonie",
+      "caption": "Łapacze snów"
+    },
+    "33-columns-and-figures": {
+      "alt": "Stojąca postać między żłobkowanymi kolumnami, po bokach skrzydlaty anioł i matka z dzieckiem",
+      "caption": "Kolumny i postacie"
+    },
+    "34-doll-altar": {
+      "alt": "Mała lalka siedzi na stopniach zniszczonego ołtarza pod obrazem z trzema krzyżami, widziana przez rozmytą żelazną kratę przypominającą koronkę",
+      "caption": "Lalka na ołtarzu"
+    },
+    "35-cemetery-columns": {
+      "alt": "Trzy jasne kolumny, między nimi cmentarna ściana z niszami i anioł przy krzyżu",
+      "caption": "Kolumny na cmentarzu"
+    },
+    "36-praying-angel": {
+      "alt": "Skrzydlaty anioł ze złożonymi dłońmi spogląda w górę z marmurowego grobowca na tle ciemnoniebieskiego nieba",
+      "caption": "Modlący się anioł"
+    },
+    "37-angel-and-tomb": {
+      "alt": "Skrzydlaty anioł z długim prętem, oparty o zniszczony grobowiec, po lewej zielone drzewo",
+      "caption": "Anioł i grobowiec"
+    },
+    "38-girl-with-wreath": {
+      "alt": "Siedząca kamienna dziewczynka z wieńcem w rękach, za nią kaplice i posąg w welonie",
+      "caption": "Dziewczynka z wieńcem"
+    },
+    "39-m-font-angel": {
+      "alt": "Półleżący skrzydlaty anioł przed krzyżem, podpisany „M. Font”, za nim oleander i dachy kaplic",
+      "caption": "Anioł, autor M. Font"
+    },
+    "40-angel-lifting": {
+      "alt": "Skrzydlaty anioł z wyciągniętą ręką niesie osuwającą się kobietę na tle ciemnoniebieskiego nieba",
+      "caption": "Anioł unosi kobietę"
+    },
+    "41-tin-doll": {
+      "alt": "Mała blaszana lalka w czerwonym kapeluszu, z wózkiem, stoi na grobie, za nią ciemny marmur",
+      "caption": "Blaszana lalka"
+    },
+    "42-kiss-of-death": {
+      "alt": "Szkielet ze skrzydłami całuje klęczącego młodego mężczyznę, w tle cmentarne nisze",
+      "caption": "Pocałunek śmierci"
+    },
+    "43-mourning-statue": {
+      "alt": "Kamienna kobieta w kapturze, z dłonią na czole, w otoczeniu bugenwilli i juki",
+      "caption": "Posąg w żałobie"
+    },
+    "44-wall-print": {
+      "alt": "Czarno-biały wydruk z tancerką obok połowy z niebieskim niebem, osadzony w kamiennej ścianie",
+      "caption": "Wydruk na kamiennej ścianie"
+    }
+  }
+}

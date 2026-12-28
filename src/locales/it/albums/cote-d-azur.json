@@ -1,0 +1,134 @@
+{
+  "title": "Estati in Costa Azzurra",
+  "summary": "Giardini, vicoli, tetti e mare: estati in Costa Azzurra.",
+  "photos": {
+    "01-suitcase": {
+      "alt": "Una donna con un vestito turchese a volant trascina una valigia rossa su un mosaico di ciottoli, vista dall’alto",
+      "caption": "Arrivo"
+    },
+    "02-crochet-flowers": {
+      "alt": "Una tenda di fiori all’uncinetto rosa, lilla e verde acqua appesa sotto un arco di pietra consumata, sopra una bouganville",
+      "caption": "Tenda all’uncinetto"
+    },
+    "03-cat-shelter": {
+      "alt": "Un rifugio di legno rosa per gatti di strada, con in cima un tiragraffi a forma di testa di gatto",
+      "caption": "Casa dei gatti"
+    },
+    "04-green-shutter": {
+      "alt": "Una persiana verde a stecche e l’inferriata bianca in ferro battuto di una finestra in pieno sole, a sinistra dei rami d’ulivo",
+      "caption": "Persiana e ferro"
+    },
+    "05-alley": {
+      "alt": "Un vicolo stretto in bianco e nero che porta a un arco con un cancello, piatti di ceramica sul muro e una tenda di perline alla finestra in alto",
+      "caption": "Vicolo con piatti"
+    },
+    "06-agave": {
+      "alt": "Una grande rosetta di agave, dietro un arbusto in fiore",
+      "caption": "Agave"
+    },
+    "07-cactus": {
+      "alt": "Due euforbie a colonna con la punta di fiori rossi, contro le palme e il cielo",
+      "caption": "Punte rosse"
+    },
+    "08-statue": {
+      "alt": "La statua bianca di una donna in una nicchia di roccia, incorniciata da rampicanti e felci",
+      "caption": "Statua in giardino"
+    },
+    "09-bamboo-shadow": {
+      "alt": "L’ombra di foglie di bambù su un muro di intonaco chiaro, in bianco e nero",
+      "caption": "Ombra"
+    },
+    "10-cafe-table": {
+      "alt": "Un tavolino bianco da caffè e delle sedie pieghevoli in un vicolo a gradini al sole, in bianco e nero",
+      "caption": "Terrazza vuota"
+    },
+    "11-tiled-stairs": {
+      "alt": "Una scala stretta con piastrelle di ceramica decorate su ogni alzata e un corrimano, in bianco e nero",
+      "caption": "Scala con piastrelle"
+    },
+    "12-swimmer": {
+      "alt": "Una nuotatrice vista di spalle in mare aperto e calmo, un promontorio all’orizzonte, in bianco e nero",
+      "caption": "Nuotatrice"
+    },
+    "13-cat-on-wall": {
+      "alt": "Le orecchie e gli occhi di un gatto spuntano da un muro scuro contro un cielo chiaro, in bianco e nero",
+      "caption": "Gatto sul muro"
+    },
+    "14-foot-in-surf": {
+      "alt": "Un piede nudo in un sandalo su una spiaggia di ciottoli mentre arriva la schiuma di un’onda, visto dall’alto, in bianco e nero",
+      "caption": "Schiuma"
+    },
+    "15-wave-rocks": {
+      "alt": "Un’onda si infrange su uno scoglio in una spiaggia di ciottoli, in bianco e nero",
+      "caption": "Onda e scoglio"
+    },
+    "16-beach-stairs": {
+      "alt": "Gradini di metallo con un parapetto di cavi che scendono verso una spiaggia di ciottoli, in bianco e nero",
+      "caption": "Scala per la spiaggia"
+    },
+    "17-table-for-two": {
+      "alt": "Due sedie pieghevoli turchesi e un tavolino in un vicolo al sole, sotto un plumbago in fiore, in fondo una casa rosa",
+      "caption": "Tavolo per due"
+    },
+    "18-ivy-window": {
+      "alt": "Una finestra di legno scuro seminascosta dietro foglie d’edera al sole",
+      "caption": "Finestra nell’edera"
+    },
+    "19-bell-tower": {
+      "alt": "Un campanile arancione sopra tetti di terracotta, più in là colline boscose e il mare nella foschia",
+      "caption": "Campanile"
+    },
+    "20-honesty": {
+      "alt": "Baccelli traslucidi come carta di moneta del papa, Lunaria annua, su steli sottili contro un fogliame verde tenue",
+      "caption": "Moneta del papa, Lunaria annua"
+    },
+    "21-through-the-screen": {
+      "alt": "Foglie al sole, fuori fuoco, viste attraverso la rete fitta di una zanzariera",
+      "caption": "Attraverso la zanzariera"
+    },
+    "22-roofs-and-sea": {
+      "alt": "Tetti di terracotta che digradano verso un mare turchese, terrazze con piante in vaso e un ombrellone bianco",
+      "caption": "Tetti e mare"
+    },
+    "23-window-to-the-sea": {
+      "alt": "La cornice in pietra di una finestra affacciata su un mare blu e una piccola barca bianca, nell’angolo un rametto verde",
+      "caption": "Finestra sul mare"
+    },
+    "24-through-the-wall": {
+      "alt": "Un’apertura nella pietra grezza che incornicia una pineta e il fianco di una collina, in basso una casa bianca",
+      "caption": "Attraverso il muro"
+    },
+    "25-children-on-rocks": {
+      "alt": "Due bambini camminano nell’acqua e si arrampicano su scogli scuri in riva a un’acqua limpida, visti dall’alto tra due blocchi di pietra sfocati",
+      "caption": "Bambini sugli scogli"
+    },
+    "26-villa-garden": {
+      "alt": "Una villa rosa pallido in fondo a un vialetto e a una lunga vasca con fontana, in primo piano pini alti e aiuole, dietro una collina verde",
+      "caption": "Villa in fondo al giardino"
+    },
+    "27-pebbles": {
+      "alt": "Una piccola raccolta di ciottoli chiari e color ruggine disposti al sole su una grande roccia rossastra",
+      "caption": "Ciottoli"
+    },
+    "28-catamaran-slit": {
+      "alt": "Un catamarano bianco sull’acqua calma, visto attraverso una stretta fessura verticale tra due muri di pietra scura, dietro una collina boscosa",
+      "caption": "Catamarano nella fessura"
+    },
+    "29-water-through-stone": {
+      "alt": "Acqua increspata al sole vista da un’apertura in un vecchio muro di pietra, pietre sfocate in primo piano",
+      "caption": "Acqua attraverso la pietra"
+    },
+    "30-palm-leaf": {
+      "alt": "Una foglia verde di palma a ventaglio in controluce, contro un muro di pietra sfocato e un fogliame scuro",
+      "caption": "Foglia di palma"
+    },
+    "31-statue-and-yachts": {
+      "alt": "Una piccola statua bianca dietro cespugli potati e una rete metallica, con due grandi yacht nella baia e le montagne nella foschia",
+      "caption": "Statua e yacht"
+    },
+    "32-cat-in-window": {
+      "alt": "Un gatto grigio dorme sul davanzale di una finestra aperta con le persiane bianche, sotto una facciata color crema",
+      "caption": "Gatto alla finestra"
+    }
+  }
+}

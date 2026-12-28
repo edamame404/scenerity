@@ -9,7 +9,7 @@ const L = t(lang);
 const thoughtsUk = await getCollection('thoughtsUk', (e) => !e.data.draft);
 const items = (await getCollection('thoughts', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 ---
-<Base title={L.thoughtsTitle} description={L.thoughtsDesc} shadows={['a', 'b', 'c']}>
+<Base title={L.thoughtsTitle} description={L.thoughtsDesc} shadows={['a', 'b', 'c']} langs={['en', 'uk']}>
 	<div class="wrap">
 		<div class="lab-head"><h1>{L.thoughts}</h1><p>{L.thoughtsCount(items.length)}</p></div>
 		<div class="grid">

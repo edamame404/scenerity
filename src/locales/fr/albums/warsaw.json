@@ -1,0 +1,46 @@
+{
+	"title": "Varsovie",
+	"summary": "Varsovie en janvier : une barrière au crépuscule, une fente dans le mur, des magazines et une étagère de cuisine.",
+	"photos": {
+		"01-came-barrier": {
+			"alt": "Une barrière de parking CAME blanche et bleue au crépuscule, son anneau lumineux rouge allumé, des étincelles à travers l’image",
+			"caption": "Barrière"
+		},
+		"02-window-slit": {
+			"alt": "Une fente étroite entre deux panneaux sombres encadrant un toit et une tour d’horloge, des feuilles floues au-dessus, en noir et blanc",
+			"caption": "Par la fente"
+		},
+		"03-perfektionismus": {
+			"alt": "Une pile de magazines sur une étagère, vue entre deux barres noires, avec le titre « Perfektionismus » sur la couverture du dessus, en noir et blanc",
+			"caption": "Perfektionismus"
+		},
+		"04-cantucci": {
+			"alt": "Une boîte ouverte de Cantucci Toscani sur une étagère blanche, entre un bocal en verre flou et une tasse sombre en céramique, en noir et blanc",
+			"caption": "Cantucci"
+		},
+		"05-lake-view": {
+			"alt": "Vue large sur un lac et des champs de lave, le soleil bas scintillant sur l’eau entre des collines sombres, en noir et blanc",
+			"caption": "Lumière sur l’eau"
+		},
+		"06-dog-on-the-floor": {
+			"alt": "Un chien bouclé couché, le museau sur la patte, sur un sol carrelé clair, des sabots blancs au bord de l’image, en noir et blanc",
+			"caption": "Chien par terre"
+		},
+		"07-hug-with-dog": {
+			"alt": "Une femme en chemise de flanelle à carreaux serrant dans ses bras un homme qui tient un chien flou sur les genoux, une porte-fenêtre et des immeubles derrière, en noir et blanc",
+			"caption": "Câlin avec le chien"
+		},
+		"08-girl-with-dog": {
+			"alt": "Une femme souriante en chemise de flanelle tenant un caniche, un homme derrière elle, le menton dans la main, en noir et blanc",
+			"caption": "Jeune femme au chien"
+		},
+		"09-blur": {
+			"alt": "Une image abstraite, sombre et floue, faite d’ombre et de formes claires, en noir et blanc",
+			"caption": "Flou"
+		},
+		"10-dog-portrait": {
+			"alt": "Un caniche blanc et bouclé levant les yeux vers l’objectif, tenu dans les mains de quelqu’un, en noir et blanc",
+			"caption": "Portrait de chien"
+		}
+	}
+}

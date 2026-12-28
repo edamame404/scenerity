@@ -12,13 +12,15 @@ import incUrl from '@fontsource-variable/inconsolata/files/inconsolata-latin-wgh
 import lekUrl from '@fontsource/lekton/files/lekton-latin-400-normal.woff2?url';
 import social from '../data/social.json';
 import Dapple from '../components/Dapple.astro';
-import { langOf, href, swapPath, t } from '../i18n';
+import LangPicker from '../components/LangPicker.astro';
+import { LANGS, langOf, langInfo, href, swapPath, t, type Lang } from '../i18n';
 import { quotes } from '../data/quotes';
 
-interface Props { title?: string; description?: string; shadows?: string[]; }
+// `langs`: the languages a page exists in, when that is not all of them; the others get no link to it
+interface Props { title?: string; description?: string; shadows?: string[]; langs?: Lang[]; }
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
-const { title, description = L.homeDesc, shadows = [] } = Astro.props;
+const { title, description = L.homeDesc, shadows = [], langs = LANGS } = Astro.props;
 const full = title ? `${title} / Scenerity` : 'Scenerity';
 const path = Astro.url.pathname;
 const nav = [
@@ -29,10 +31,10 @@ const nav = [
 	[href(lang, '/about/'), L.about],
 ];
 const site = 'https://scenerity.org';
-const altEn = swapPath(path, 'en'), altUk = swapPath(path, 'uk');
+const others = LANGS.filter((l) => l !== 'en');
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={langInfo(lang).tag}>
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -43,15 +45,20 @@ const altEn = swapPath(path, 'en'), altUk = swapPath(path, 'uk');
 		<script type="speculationrules" is:inline set:html={JSON.stringify({ prefetch: [{ where: { href_matches: '/*' }, eagerness: 'moderate' }] })}></script>
 		<title>{full}</title>
 		<meta name="description" content={description} />
-		<link rel="alternate" type="application/rss+xml" title="Scenerity" href={lang === 'uk' ? '/uk/rss.xml' : '/rss.xml'} />
-		<link rel="alternate" hreflang="en" href={site + altEn} />
-		<link rel="alternate" hreflang="uk" href={site + altUk} />
-		<link rel="alternate" hreflang="x-default" href={site + altEn} />
-		<meta property="og:locale" content={lang === 'uk' ? 'uk_UA' : 'en_US'} />
+		<link rel="alternate" type="application/rss+xml" title="Scenerity" href={href(lang, '/rss.xml')} />
+		{langs.map((l) => <link rel="alternate" hreflang={langInfo(l).tag} href={site + swapPath(path, l)} />)}
+		<link rel="alternate" hreflang="x-default" href={site + swapPath(path, 'en')} />
+		<meta property="og:locale" content={langInfo(lang).og} />
 		<meta property="og:title" content={full} />
 		<meta property="og:description" content={description} />
 		<meta name="robots" content="noai, noimageai" />
 		<meta name="generator" content={Astro.generator} />
+		{path === '/' && (
+			// someone who picked a language before gets the home page in it; every other address stays as it was opened
+			<script is:inline define:vars={{ others }}>
+				try { var l = localStorage.getItem('lang'); if (others.indexOf(l) >= 0) location.replace('/' + l + '/' + location.search); } catch (e) {}
+			</script>
+		)}
 		<script is:inline>
 			(function () {
 				var t = new URLSearchParams(location.search).get('theme');
@@ -71,11 +78,11 @@ const altEn = swapPath(path, 'en'), altUk = swapPath(path, 'uk');
 						<a href={h} aria-current={path.startsWith(h) ? 'page' : undefined}>{name}</a>
 					))}
 				</nav>
+				<div class="prefs">
 				<div class="mode" role="group" aria-label={L.colorMode}>
 					<button type="button" data-mode="light" aria-pressed="false">{L.light}</button><span aria-hidden="true">/</span><button type="button" data-mode="dark" aria-pressed="false">{L.dark}</button>
 				</div>
-				<div class="lang" role="group" aria-label={L.language}>
-					<a href={altEn} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined}>EN</a><span aria-hidden="true">/</span><a href={altUk} hreflang="uk" lang="uk" aria-current={lang === 'uk' ? 'true' : undefined}>УК</a>
+				<LangPicker langs={langs} />
 				</div>
 			</div>
 		</header>
@@ -86,7 +93,7 @@ const altEn = swapPath(path, 'en'), altUk = swapPath(path, 'uk');
 				<p class="label rights">&copy; 2024-{new Date().getFullYear()} shkriabina. {L.rights}</p>
 				<div class="label links">
 					{social.map((s) => <><a href={s.url} rel="me noopener" target="_blank">{s.name}</a><span aria-hidden="true"> / </span></>)}
-					<a href="/rss.xml">RSS</a>
+					<a href={href(lang, '/rss.xml')}>RSS</a>
 				</div>
 			</div>
 		</footer>

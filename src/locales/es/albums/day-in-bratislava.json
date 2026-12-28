@@ -1,0 +1,98 @@
+{
+	"title": "Un día en Bratislava",
+	"summary": "Un día en Bratislava: un puente con forma de platillo volante, esculturas junto al agua, escaleras, sombras y vidrio.",
+	"photos": {
+		"01-golfer": {
+			"alt": "Una escultura alta en amarillo, rojo y azul de un golfista sobre el césped, junto al agua, con una hilera de cormoranes que cruza el cielo por encima",
+			"caption": "Golfista y cormoranes"
+		},
+		"03-perforated-wall": {
+			"alt": "Un edificio redondo revestido de metal perforado junto a una rampa curva de hormigón, con nubes densas arriba, en blanco y negro",
+			"caption": "Muro perforado"
+		},
+		"04-embrace": {
+			"alt": "Una escultura blanca y brillante de dos figuras abrazadas en una galería, con dos cuadros de colores suaves en la pared del fondo",
+			"caption": "Abrazo"
+		},
+		"05-light-stripes": {
+			"alt": "Franjas de sol que entran por una puerta de vidrio sobre un suelo oscuro, con la sombra de un tirador y de unas hojas, en blanco y negro",
+			"caption": "Franjas de luz"
+		},
+		"06-lizard": {
+			"alt": "Una lagartija quieta en un bordillo de hormigón rugoso, con hierba encima",
+			"caption": "Lagartija"
+		},
+		"09-stairs": {
+			"alt": "Una escalera ancha de hormigón que sube entre dos muros, la mitad en sombra, en blanco y negro",
+			"caption": "Escalera y sombra"
+		},
+		"11-frosted-glass": {
+			"alt": "Dos columnas oscuras tras paneles de vidrio esmerilado en una cuadrícula de marcos negros, con dos focos pequeños abajo",
+			"caption": "Vidrio esmerilado"
+		},
+		"13-painting": {
+			"alt": "Detalle de un cuadro de hierbas y flores silvestres en verdes, amarillos y rosas pálidos",
+			"caption": "Hierba pintada"
+		},
+		"14-shade-and-light": {
+			"alt": "Cortinas enrollables bajo una pantalla de metal perforado, con una sombra que las cruza, en blanco y negro",
+			"caption": "Sombra y luz"
+		},
+		"16-spiral-stairs": {
+			"alt": "Una escalera curva con moqueta vista desde arriba, con los bordes metálicos de los peldaños en abanico, en blanco y negro",
+			"caption": "Escalera de caracol"
+		},
+		"17-disc": {
+			"alt": "Una escultura redonda de acero con un recorte, sobre un soporte alto, enmarcada entre dos muros con el agua detrás, en blanco y negro",
+			"caption": "Disco sobre el agua"
+		},
+		"19-gravel-shadow": {
+			"alt": "La sombra de una rama se extiende sobre grava fina, en blanco y negro",
+			"caption": "Sombra en la grava"
+		},
+		"20-cd": {
+			"alt": "El libreto de un CD chino y el disco, abiertos bajo un vidrio sobre una hoja con pequeños dibujos a tinta y texto manuscrito",
+			"caption": "Badu"
+		},
+		"21-blinds": {
+			"alt": "Cortinas enrollables bajo una pantalla de metal perforado, con una sombra alta que las cruza y un hueco luminoso en la parte de arriba",
+			"caption": "Cortinas enrollables"
+		},
+		"22-rings": {
+			"alt": "Dos anillas de gimnasia de acero cuelgan de una barra contra un cielo oscuro, en blanco y negro",
+			"caption": "Anillas"
+		},
+		"23-mosaic": {
+			"alt": "Una enorme escultura curva de mosaico en blanco y negro, con dos visitantes, pequeños, de pie junto a la barandilla del fondo",
+			"caption": "Ala de mosaico"
+		},
+		"08-ufo-bridge": {
+			"alt": "El puente Most SNP y su torre con forma de platillo, vistos desde arriba al otro lado del río, en blanco y negro",
+			"caption": "El puente y el platillo"
+		},
+		"10-ufo-below": {
+			"alt": "El mirador con forma de platillo de la torre del puente, visto justo desde abajo, de noche, con los cables en abanico, en blanco y negro",
+			"caption": "El platillo desde abajo"
+		},
+		"02-billa": {
+			"alt": "La ventana de un supermercado cubierta por una gran foto de una mujer sonriente, con la cara manchada de tinta oscura, junto a un letrero rojo y amarillo de BILLA",
+			"caption": "Billa"
+		},
+		"07-portcullis": {
+			"alt": "Una reja levadiza de acero colgada de un muro entre dos edificios, con un escudo de tres torres en el centro",
+			"caption": "Reja levadiza"
+		},
+		"12-clock": {
+			"alt": "El reloj de una fachada sobre tres filas de campanitas con sombras largas, y abajo una persona que sale de un pasaje oscuro, en blanco y negro",
+			"caption": "Reloj y campanas"
+		},
+		"15-hearts": {
+			"alt": "Tres corazones de estilo pixelado, crema, azul y rojo, fijados a un muro de piedra acanalada sobre un grafiti amarillo",
+			"caption": "Tres corazones"
+		},
+		"18-white-building": {
+			"alt": "Un árbol desnudo ante un edificio blanco de piedra con una abertura cuadrada al cielo, y escalones oscuros delante",
+			"caption": "Árbol desnudo, edificio blanco"
+		}
+	}
+}

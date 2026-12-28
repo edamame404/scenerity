@@ -1,0 +1,54 @@
+{
+	"title": "Sol bajo sobre el agua",
+	"summary": "Luz del final de la tarde sobre barcos, vidrio y arena, a lo largo de la Costa Azul y la costa de Liguria.",
+	"photos": {
+		"02-glass-shadow": {
+			"alt": "Una copa de vino proyecta una sombra larga sobre una mesa de madera clara, con el objetivo de una videocámara y un vaso verde en el borde del encuadre",
+			"caption": "Copa y sombra"
+		},
+		"01-catamaran": {
+			"alt": "La popa de un catamarán blanco, con las ondas del agua reflejadas al sol sobre el casco y agua oscura debajo",
+			"caption": "Reflejos en el casco"
+		},
+		"03-bench": {
+			"alt": "Un banco de hierro fundido con respaldo ornamentado, al sol bajo, contra una pared amarilla enlucida en la que cae su sombra",
+			"caption": "Banco al último sol"
+		},
+		"04-silhouettes": {
+			"alt": "Dos siluetas caminan por una orilla rocosa, con el sol bajo y el mar detrás, en blanco y negro",
+			"caption": "Paseantes a contraluz"
+		},
+		"05-ferry": {
+			"alt": "Un pequeño ferri blanco cruza una bahía enmarcada por una vieja torre de piedra con boyas naranjas, con una ladera de villas detrás",
+			"caption": "Ferri por la bahía"
+		},
+		"06-boat-at-sunset": {
+			"alt": "La silueta de una barca pequeña en agua centelleante, con una costa brumosa y montañas bajo un cielo color melocotón",
+			"caption": "Barquita, cielo melocotón"
+		},
+		"07-beach-sanremo": {
+			"alt": "Una playa en curva con sombrillas de rayas cerradas y unos pocos bañistas, con un puerto deportivo y sus mástiles detrás",
+			"caption": "Playa, San Remo"
+		},
+		"08-swimmer-and-alps": {
+			"alt": "Una nadadora con gorro rosa entra en el mar con los brazos abiertos, frente a una bahía con una ciudad en la orilla opuesta y los Alpes nevados detrás",
+			"caption": "Hacia la bahía"
+		},
+		"09-swimmer-and-buoys": {
+			"alt": "Una nadadora con gorro rosa cruza una bahía junto a una línea curva de boyas amarillas, con villas y pinos piñoneros en la orilla del fondo",
+			"caption": "A lo largo de las boyas"
+		},
+		"11-lookout-silhouettes": {
+			"alt": "Siluetas de personas en un promontorio rocoso al atardecer: un grupo junto a una barandilla redonda, una pareja y un niño con un adulto",
+			"caption": "Mirador al atardecer"
+		},
+		"12-spray-and-flare": {
+			"alt": "Las olas rompen contra un acantilado oscuro a la luz del sol poniente, con destellos del objetivo en la imagen y una valla de cuerda junto al sendero en la esquina",
+			"caption": "Salpicaduras y destellos"
+		},
+		"13-breaking-wave": {
+			"alt": "Una ola estalla en salpicaduras doradas con el sol bajo, con colinas brumosas en la orilla opuesta",
+			"caption": "Ola en la última luz"
+		}
+	}
+}

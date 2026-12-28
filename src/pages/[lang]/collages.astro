@@ -1,0 +1,8 @@
+---
+import { getEntry } from 'astro:content';
+import { langPaths } from '../../i18n';
+import View from '../../views/Album.astro';
+export const getStaticPaths = langPaths;
+const entry = await getEntry('collages', 'collages');
+---
+<View entry={entry} kind="collages" />

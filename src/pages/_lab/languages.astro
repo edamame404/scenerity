@@ -1,0 +1,48 @@
+---
+// Three ways to choose a language, each in a working copy of the site header (dev only: /lab/languages/).
+import Base from '../../layouts/Base.astro';
+import LangPicker from '../../components/LangPicker.astro';
+const looks = [
+	['list', 'A. List', 'One button with the current language. It opens a short list of names under it.'],
+	['row', 'B. Row', 'The button unrolls the language codes in the header line itself.'],
+	['sheet', 'C. Sheet', 'The button fills the screen with the names in large type.'],
+] as const;
+---
+<Base title="Language switch">
+	<div class="wrap">
+		<div class="lab-head"><h1>Language switch</h1><p>Click EN in each header.</p></div>
+		{looks.map(([look, name, text]) => (
+			<section class="lk">
+				<p class="label">{name}</p><p>{text}</p>
+				<div class="site-header"><div class="wrap">
+					<a class="wordmark" href="#">Scenerity</a>
+					<nav class="nav"><a href="#">Photographs</a><a href="#">Collages</a><a href="#">Quotes</a><a href="#">About</a></nav>
+					<div class="prefs"><div class="mode"><button type="button" aria-pressed="true">Light</button><span>/</span><button type="button">Dark</button></div>
+					<LangPicker look={look} /></div>
+				</div></div>
+			</section>
+		))}
+	</div>
+</Base>
+<style>
+	.lk { padding: 26px 0 150px; border-bottom: 1px solid var(--rule); }
+	.lk p { margin: 0 0 8px; max-width: 70ch; }
+	.lk .site-header { margin-top: 18px; border: 1px solid var(--rule); background: var(--paper); }
+</style>
+<style is:global>
+	/* the two looks still on trial; they move to global.css if one of them is chosen */
+	.lang[data-look='row'] details { display: flex; flex-direction: row-reverse; align-items: center; }
+	.lang[data-look='row'] details::details-content { display: contents; }
+	.lang[data-look='row'] details:not([open]) ul { display: none; }
+	.lang[data-look='row'] details[open] summary { display: none; }
+	.lang[data-look='row'] ul { display: flex; flex-wrap: wrap; gap: 2px; }
+	.lang[data-look='row'] li a { display: block; padding: 5px 6px; white-space: nowrap; }
+	.lang[data-look='row'] .full { display: none; }
+	.lang[data-look='row'] .code { display: inline; }
+	.lang[data-look='sheet'] ul { position: fixed; inset: 0; z-index: 70; background: var(--paper); padding: 12vh var(--gutter) 6vh; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); align-content: center; justify-items: start; gap: 2vh 40px; max-width: 100%; }
+	.lang[data-look='sheet'] details:not([open]) ul { display: none; }
+	.lang[data-look='sheet'] li a { display: block; padding: 4px 12px; font: 400 clamp(26px, 4.6vh, 44px)/1.2 var(--head); letter-spacing: 0; }
+	.lang[data-look='sheet'] li a:not([aria-current]) { color: var(--ink); }
+	.lang[data-look='sheet'] li a:hover:not([aria-current]) { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+	.lang[data-look='sheet'] details[open] summary { position: fixed; right: var(--gutter); top: 14px; z-index: 71; }
+</style>

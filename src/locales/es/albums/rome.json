@@ -1,0 +1,170 @@
+{
+	"title": "Primera vez en Roma",
+	"summary": "Roma en enero: el Panteón, patios, gaviotas sobre las ruinas y el Foro con el sol bajo del invierno.",
+	"photos": {
+		"10-scooter-mirror": {
+			"alt": "El espejo de una scooter refleja una calle, ante un muro desconchado con un esténcil de figuras que evolucionan hasta ser un ciclista",
+			"caption": "Espejo de una scooter"
+		},
+		"01-lantern-arch": {
+			"alt": "Un farol cuelga en un arco oscuro que enmarca un patio claro con una balaustrada y una ventana redonda",
+			"caption": "Farol en el arco"
+		},
+		"02-pantheon-dome": {
+			"alt": "La cúpula de casetones del Panteón vista desde abajo, con filas de huecos cuadrados que se estrechan hacia el centro",
+			"caption": "Cúpula del Panteón"
+		},
+		"03-fountain-rotonda": {
+			"alt": "Figuras de piedra tallada y un escudo en una fuente, con palomas en el borde y edificios de tonos pastel detrás",
+			"caption": "Fuente, Piazza della Rotonda"
+		},
+		"04-fountain-and-houses": {
+			"alt": "Una fuente de piedra con una inscripción ante edificios naranjas y crema, con palomas posadas en ella",
+			"caption": "Fuente y casas"
+		},
+		"05-obelisk-pigeons": {
+			"alt": "La base de un obelisco con putti tallados y una inscripción, con palomas en la piedra y un cielo gris",
+			"caption": "Obelisco y palomas"
+		},
+		"06-gull-in-flight": {
+			"alt": "Una gaviota blanca en vuelo ante un portal oscuro y un muro de piedra clara",
+			"caption": "Gaviota en vuelo"
+		},
+		"07-stone-wall-gull": {
+			"alt": "Un muro claro de piedra desgastada, con una sola gaviota que pasa por la derecha",
+			"caption": "Muro de piedra y gaviota"
+		},
+		"08-lamp-and-vine": {
+			"alt": "Un farol negro de hierro en un muro cubierto por una enredadera seca",
+			"caption": "Farol y enredadera seca"
+		},
+		"09-door-ring": {
+			"alt": "Una aldaba de hierro en forma de anillo, desgastada, en una puerta verde oscuro, con otra desenfocada al lado",
+			"caption": "Aldaba"
+		},
+		"11-posters": {
+			"alt": "Dos carteles pegados en una pared desnuda: un perfil azul con un corazón y una versión en blanco y negro de «El grito», con enredaderas secas a los lados",
+			"caption": "Carteles en la pared"
+		},
+		"12-courtyard-palm": {
+			"alt": "Un patio amarillo con una fuente en forma de cabeza de piedra, una palmera alta y macetas de terracota, visto desde un portal oscuro",
+			"caption": "Patio con palmera"
+		},
+		"13-church-facade": {
+			"alt": "La fachada barroca de una iglesia con ángeles sobre un frontón, con una cúpula azul detrás y edificios modernos y planos a los lados",
+			"caption": "Sant'Andrea della Valle"
+		},
+		"14-rooftop-palms": {
+			"alt": "Palmeras pequeñas en macetas a lo largo del borde del tejado de un edificio color terracota, con la linterna de una iglesia al lado",
+			"caption": "Palmeras en la azotea"
+		},
+		"15-giordano-bruno": {
+			"alt": "Una estatua de bronce con capucha en la plaza de un mercado, entre puestos, con casas ocres y marrones detrás",
+			"caption": "Giordano Bruno"
+		},
+		"16-statue-in-window": {
+			"alt": "Una figura de mármol con una cornucopia en un nicho iluminado, vista por una ventana de marcos negros con un letrero de «Scala B»",
+			"caption": "Estatua en la ventana"
+		},
+		"17-gulls-on-statue": {
+			"alt": "Dos gaviotas posadas en una escultura de piedra contra un cielo rosa y gris",
+			"caption": "Gaviotas en la estatua"
+		},
+		"18-bridge-sculpture": {
+			"alt": "Una figura de piedra de pie sobre figuras dolientes, en la escultura de un puente, con nubes suaves detrás",
+			"caption": "Escultura contra el cielo"
+		},
+		"19-lilies": {
+			"alt": "Detalle de un cuadro de lirios blancos sobre un fondo dorado oscuro, con una mano en la esquina",
+			"caption": "Lirios"
+		},
+		"20-scuola-pontificia": {
+			"alt": "Un frontón y unas puertas iluminados de noche bajo las palabras «Scuola Pontificia Femminile», con sombras de árboles en la pared",
+			"caption": "Scuola Pontificia"
+		},
+		"21-blue-door": {
+			"alt": "Una puerta azul con una reja de hierro en abanico encima y una corona blanca, dos árboles en macetas y una moto estacionada",
+			"caption": "Puerta azul"
+		},
+		"22-column-st-paul": {
+			"alt": "Una estatua de san Pablo en lo alto de una columna tallada, con cielo blanco",
+			"caption": "Columna de Marco Aurelio"
+		},
+		"23-plane": {
+			"alt": "Un avión pequeño cruza un cielo gris y suave",
+			"caption": "Avión"
+		},
+		"24-pavement-holes": {
+			"alt": "Ocho agujeros oscuros con forma de hoja que dibujan una flor en un pavimento de piedra clara",
+			"caption": "Agujeros en el pavimento"
+		},
+		"25-street-to-colosseum": {
+			"alt": "Una calle estrecha con lámparas colgantes, con el Coliseo, pequeño, al fondo",
+			"caption": "Calle hacia el Coliseo"
+		},
+		"26-colosseum-wall": {
+			"alt": "Los niveles superiores del muro del Coliseo, de ladrillo y travertino, bajo un cielo azul",
+			"caption": "El Coliseo por dentro"
+		},
+		"27-wall-and-gull": {
+			"alt": "Un muro de ladrillo con bordes de bloques de piedra y una gaviota en el cielo azul claro",
+			"caption": "Muro y gaviota"
+		},
+		"28-gull-on-rail": {
+			"alt": "Una gaviota de pie bajo una barandilla de hierro, con ruinas desenfocadas detrás",
+			"caption": "Gaviota en la barandilla"
+		},
+		"29-arch-of-titus": {
+			"alt": "La bóveda de casetones del Arco de Tito vista desde abajo, con figuras aladas en las enjutas",
+			"caption": "Arco de Tito"
+		},
+		"30-statues-on-roof": {
+			"alt": "Dos estatuas blancas en la esquina de un tejado contra un cielo azul con una nube, una de ellas con una gaviota en la cabeza",
+			"caption": "Estatuas en el tejado"
+		},
+		"31-castor-columns-grey": {
+			"alt": "Tres columnas con el entablamento del templo de Cástor y Pólux contra un cielo claro",
+			"caption": "Templo de Cástor"
+		},
+		"32-gull-and-temple": {
+			"alt": "Una gaviota ante las columnas del templo de Antonino y Faustina y la iglesia construida dentro de él",
+			"caption": "Gaviota y templo"
+		},
+		"33-castor-columns-blue": {
+			"alt": "Tres columnas corintias y la viga de piedra que sostienen, contra un cielo azul, con un pájaro en vuelo",
+			"caption": "Columnas, cielo azul"
+		},
+		"34-bell-tower": {
+			"alt": "Un campanario de ladrillo con ventanas en arco y pequeños discos de colores contra un cielo azul intenso",
+			"caption": "Campanario"
+		},
+		"35-cypresses": {
+			"alt": "Dos troncos de ciprés con copas verde oscuro en una luz cálida, con cielo blanco",
+			"caption": "Cipreses"
+		},
+		"36-two-gulls": {
+			"alt": "Dos gaviotas en una ladera con hierba, sobre unas ruinas y un árbol desnudo, con sombras largas",
+			"caption": "Dos gaviotas"
+		},
+		"37-gull-and-palm": {
+			"alt": "La cabeza de una gaviota entre la hierba junto a una palmera de abanico, con una suave fuga de luz roja en la esquina",
+			"caption": "Gaviota y palmera"
+		},
+		"38-railing-sweater": {
+			"alt": "Una mujer con un suéter blanco de punto trenzado, apoyada en una barandilla de madera entre troncos de ciprés, con ruinas detrás",
+			"caption": "En la barandilla"
+		},
+		"39-profile-in-sun": {
+			"alt": "Una mujer de perfil con el pelo largo iluminado por el sol bajo, con troncos de ciprés detrás",
+			"caption": "Perfil al sol"
+		},
+		"40-reading": {
+			"alt": "La fotógrafa, con gafas de montura oscura, lee un libro pequeño en un banco bajo unos olivos",
+			"caption": "Yo, leyendo"
+		},
+		"41-sunglasses": {
+			"alt": "Una mujer con gafas de sol y chaqueta oscura junto a una barandilla de hierro y un muro de ladrillo y piedra, a contraluz",
+			"caption": "Gafas de sol"
+		}
+	}
+}

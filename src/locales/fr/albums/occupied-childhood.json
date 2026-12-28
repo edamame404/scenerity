@@ -1,0 +1,41 @@
+{
+	"title": "Enfance occupée",
+	"summary": "Des photographies de peluches à Odesa, Truskavets et Vienne, signes d’une enfance que la guerre a mise hors de portée.",
+	"text": [
+		"J’ai appris ce qu’est la guerre l’année où j’ai terminé mes études. Depuis 2014, j’ai perdu des collègues journalistes, des amis et ma terre. Je ne peux plus prendre la route pour aller voir mes grands-parents, avec qui j’ai passé mon enfance, parce que leur ville est occupée par la Russie.",
+		"Mes photos de famille, mes jouets et mes œuvres sont occupés eux aussi.",
+		"Alors je ne cesse de voir ces choses douces partout autour de moi : des ours en peluche derrière une vitre, un husky en peluche qui attend d’être gagné, des jouets sur un tableau de bord. Comme les cœurs à la craie sur le trottoir près de chez moi à Odesa, ces signes d’enfance sont toujours proches, mais juste hors de portée, comme un lot qui échappe à la pince au dernier moment.",
+		"Les photos que vous voyez ont été prises en 2024, quand je suis partie de chez moi parce qu’Odesa était attaquée plusieurs fois par jour par des missiles et des drones, et que l’électricité était coupée. Je suis allée à Truskavets, le centre ukrainien de rééducation médicale, physique et psychologique des vétérans. Le soir, ses rues s’illuminent de machines à pince, et des soldats blessés marchent parmi elles.",
+		"Je venais d’acheter mon premier vrai appareil photo. Avant cela, je n’avais pris que quelques photos, enfant. J’aime ces premières images comme j’aime les premières années de ma vie."
+	],
+	"photos": {
+		"01-soldier-claw-machine": {
+			"alt": "Un soldat avec une béquille devant une machine à pince allumée, un grand ours en peluche blanc dans les bras, une file d’attente derrière lui dans le noir",
+			"caption": "Machine à pince, la nuit"
+		},
+		"05-bears": {
+			"alt": "De grands ours en peluche derrière la vitre de machines à pince éclairées au néon",
+			"caption": "Ours derrière la vitre"
+		},
+		"03-husky": {
+			"alt": "Un husky en peluche couché sur un tas de peluches dans une machine à pince",
+			"caption": "Husky tout en haut"
+		},
+		"04-chalk-hearts": {
+			"alt": "Des dessins à la craie, un chat, des cœurs et une étoile, sur des pavés, une chaussure noire au bord de l’image",
+			"caption": "Craie sur le trottoir"
+		},
+		"02-window-snowflake": {
+			"alt": "Une fenêtre blanche dans une façade en pierre grise, avec un flocon de neige en papier sur la vitre et une ombre en forme de cœur à l’intérieur",
+			"caption": "Flocon en papier"
+		},
+		"06-red-truck": {
+			"alt": "Un camion de livraison rouge avec deux petits ours en peluche sur le tableau de bord",
+			"caption": "Chauffeurs"
+		},
+		"07-yellow-box": {
+			"alt": "Une boîte murale jaune avec une fenêtre ronde où l’on voit un petit cheval en jouet, des graffitis en dessous",
+			"caption": "Boîte aux lettres"
+		}
+	}
+}

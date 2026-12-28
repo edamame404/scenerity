@@ -1,0 +1,41 @@
+{
+ "title": "Infância ocupada",
+ "summary": "Fotografias de bichos de pelúcia em Odesa, Truskavets e Viena, sinais de uma infância que a guerra colocou fora do alcance.",
+ "text": [
+  "Aprendi o que é a guerra no ano em que me formei. Desde 2014, perdi colegas jornalistas, amigos e a minha terra. Já não posso ir visitar meus avós, com quem passei a infância, porque a cidade deles está ocupada pela Rússia.",
+  "Minhas fotos de família, meus brinquedos e meus trabalhos artísticos também estão ocupados.",
+  "Por isso vejo essas coisas macias por toda parte ao meu redor: ursinhos atrás do vidro, um husky de pelúcia à espera de quem o ganhe, brinquedos no painel de um caminhão. Como os corações de giz na calçada perto da minha casa em Odesa, esses sinais da infância estão sempre perto, mas fora do alcance, como um prêmio que escapa da garra no último momento.",
+  "As fotos que você vê foram feitas em 2024, quando saí de casa porque Odesa era atacada com mísseis e drones várias vezes por dia e estava sem luz. Fui para Truskavets, a cidade que concentra na Ucrânia a reabilitação médica, física e psicológica de veteranos militares. À noite, as ruas brilham com máquinas de garra, e soldados feridos caminham entre elas.",
+  "Eu tinha acabado de comprar minha primeira câmera de verdade. Antes disso, só tinha tirado algumas fotos quando criança. Amo essas primeiras imagens como amo os primeiros anos da minha vida."
+ ],
+ "photos": {
+  "01-soldier-claw-machine": {
+   "alt": "Um soldado de muleta diante de uma máquina de garra iluminada, com um grande urso branco de pelúcia dentro, e uma fila esperando atrás dele no escuro",
+   "caption": "Máquina de garra à noite"
+  },
+  "05-bears": {
+   "alt": "Grandes ursos de pelúcia atrás do vidro em máquinas de garra iluminadas com neon",
+   "caption": "Ursos atrás do vidro"
+  },
+  "03-husky": {
+   "alt": "Um husky de pelúcia deitado numa pilha de bichos de pelúcia dentro de uma máquina de garra",
+   "caption": "Husky no topo"
+  },
+  "04-chalk-hearts": {
+   "alt": "Desenhos a giz de um gato, corações e uma estrela nas pedras da calçada, um sapato preto na borda da imagem",
+   "caption": "Giz na calçada"
+  },
+  "02-window-snowflake": {
+   "alt": "Uma janela branca numa fachada de pedra cinza, com um floco de neve de papel no vidro e uma sombra em forma de coração dentro",
+   "caption": "Floco de neve de papel"
+  },
+  "06-red-truck": {
+   "alt": "Um caminhão de entregas vermelho com dois ursinhos de pelúcia no painel",
+   "caption": "Motoristas"
+  },
+  "07-yellow-box": {
+   "alt": "Uma caixa amarela na parede com uma janela redonda que mostra um cavalinho de brinquedo, grafite embaixo",
+   "caption": "Caixa de correio"
+  }
+ }
+}

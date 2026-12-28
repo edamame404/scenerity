@@ -1,0 +1,110 @@
+{
+	"title": "Dolomitas, Venecia y Milán",
+	"summary": "Montañas, lagos y un canal en el norte de Italia, junio y julio de 2024.",
+	"photos": {
+		"01-foggy-peak": {
+			"alt": "Una cumbre de roca oscura envuelta en nubes, sobre pinos y hojas verdes, con un cielo blanco y luminoso",
+			"caption": "Cumbre en la nube"
+		},
+		"02-venice-canal": {
+			"alt": "Un canal estrecho de Venecia entre edificios de ladrillo y de color rosa, con barcas amarradas y reflejos, y un cielo azul intenso",
+			"caption": "Canal en Venecia"
+		},
+		"03-dolomites-village": {
+			"alt": "Un macizo rocoso con vetas de nieve, medio cubierto de nubes, sobre un prado verde con chalés de madera y abetos altos",
+			"caption": "Pueblo bajo las cumbres"
+		},
+		"04-storm-meadow": {
+			"alt": "Nubes grises y densas sobre el mismo macizo rocoso, con un prado verde de flores silvestres y chalés abajo",
+			"caption": "Tormenta sobre el prado"
+		},
+		"05-four-friends": {
+			"alt": "Cuatro mujeres juntas en una carretera rural ante las cumbres, con un prado detrás",
+			"caption": "Cuatro amigas en la carretera"
+		},
+		"06-clouds-valley": {
+			"alt": "Las nubes avanzan por un valle boscoso, con una cresta rocosa a la derecha y alerces oscuros delante",
+			"caption": "Nubes en el valle"
+		},
+		"07-rock-wall": {
+			"alt": "Una pared empinada de roca en capas, con niebla sobre la cresta dentada y pinos al pie",
+			"caption": "Pared rocosa en la niebla"
+		},
+		"08-alpenrose": {
+			"alt": "Rododendros alpinos rosas y trolios amarillos en un prado ante un risco claro",
+			"caption": "Rododendro alpino"
+		},
+		"09-two-cows": {
+			"alt": "Dos vacas con cencerro descansan hocico con hocico a la orilla de un lago verde de montaña",
+			"caption": "Dos vacas junto al lago"
+		},
+		"10-cow-by-the-lake": {
+			"alt": "Una vaca marrón con collar de cuero y cencerro, echada en la hierba al borde de un lago turquesa, con una pared de roca detrás",
+			"caption": "Vaca junto al lago"
+		},
+		"11-waving-from-the-boat": {
+			"alt": "Una barca de remos de madera en un lago turquesa con cinco amigos que saludan con la mano, con riscos altos y bosque detrás",
+			"caption": "Saludos desde la barca"
+		},
+		"12-hat-and-socks": {
+			"alt": "Una mujer con gorra blanca y gafas de sol sentada en la proa de una barca de madera, con montañas y cielo azul detrás",
+			"caption": "Gorra y calcetines"
+		},
+		"13-lake-and-mountain": {
+			"alt": "Un lago turquesa con pequeñas barcas de remos, al pie de una montaña gris de caliza y una cresta de abetos",
+			"caption": "Lago y montaña"
+		},
+		"14-white-flowers": {
+			"alt": "Dríadas blancas de montaña en primer plano, con un valle desenfocado y cumbres lejanas detrás",
+			"caption": "Flores blancas"
+		},
+		"15-three-in-the-boat": {
+			"alt": "Dos mujeres y un hombre con sombreros y gafas de sol en una barca de madera, él a los remos, con una montaña detrás",
+			"caption": "Tres en la barca"
+		},
+		"17-soft-flowers": {
+			"alt": "Rododendros alpinos rosas y flores amarillas con enfoque suave, ante un pequeño lago de montaña",
+			"caption": "Flores suaves"
+		},
+		"18-alpenrose-lake": {
+			"alt": "Rododendros alpinos rosas, nítidos, y trolios amarillos en un prado junto a un lago verde de montaña, bajo una rama de alerce",
+			"caption": "Rododendro junto al lago"
+		},
+		"19-sforza-courtyard": {
+			"alt": "El patio de un castillo con una logia de dos plantas con detalles de ladrillo, un estanque rectangular y césped, con un capitel de piedra en primer plano",
+			"caption": "Patio del castillo"
+		},
+		"20-park-and-arch": {
+			"alt": "Una amplia pradera con gente que descansa entre árboles oscuros, y un arco de triunfo, pequeño, al fondo del parque",
+			"caption": "Parque y arco"
+		},
+		"21-pride-at-the-arch": {
+			"alt": "Una multitud densa ante un escenario con columnas arcoíris, bajo un arco de triunfo coronado por un carro de bronce",
+			"caption": "Milano Pride ante el arco"
+		},
+		"22-pride-float-google": {
+			"alt": "Una carroza cubierta de franjas arcoíris y globos verdes y amarillos, con gente encima y una multitud abajo",
+			"caption": "Carroza del Orgullo"
+		},
+		"23-pride-float-balloons": {
+			"alt": "Una carroza con arcos de globos arcoíris sobre una multitud, con el techo de un coche blanco de policía en primer plano",
+			"caption": "Carroza y coche policial"
+		},
+		"24-duomo-facade": {
+			"alt": "La fachada gótica de mármol de la catedral de Milán, con pináculos y estatuas, vista desde abajo contra un cielo azul",
+			"caption": "Duomo"
+		},
+		"25-duomo-relief": {
+			"alt": "Un relieve de mármol tallado con flores, una liebre y un lazo en un panel largo y rehundido, visto en un ángulo muy cerrado",
+			"caption": "Relieve del Duomo"
+		},
+		"26-duomo-bronze-door": {
+			"alt": "Una puerta alta de bronce de la catedral, con filas de escenas en relieve y medallones cuadrilobulados, verde por los años",
+			"caption": "Puerta de bronce"
+		},
+		"27-doges-palace": {
+			"alt": "Cúpulas, arcadas y estatuas en torno a un patio del Palacio Ducal, vistas desde abajo contra un cielo azul claro",
+			"caption": "Palacio Ducal"
+		}
+	}
+}

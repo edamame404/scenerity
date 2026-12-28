@@ -1,0 +1,30 @@
+{
+  "title": "拼贴",
+  "summary": "纸上拼贴，手工剪裁、粘贴。",
+  "photos": {
+    "01-parking-lot": {
+      "alt": "粉色背景上，一只戴白色护目镜的狗坐在 25 号黑白保时捷赛车里，车门上有一只鸡尾酒杯，角落里有一个迪斯科球。剪下的文字写着：Where is the “parking lot”?",
+      "caption": "Where is the “parking lot”?"
+    },
+    "02-imprisoned-society": {
+      "alt": "一张黑白照片，一个穿工作服的男人，只拍到脖子以下，正伸手去按墙上的打卡钟。《千与千寻》里的千寻和无脸男以彩色坐在钟上。打字机打出的纸条写着：an imprisoned society,",
+      "caption": "An imprisoned society"
+    },
+    "03-do-not-make-america-again": {
+      "alt": "剪下的黑白舞者跃过绿色田野，绿松石色的天空布满坠落的火箭弹。标题纸条写着：Do not make America again!",
+      "caption": "Do not make America again!"
+    },
+    "04-lupine-field": {
+      "alt": "黑白拼贴：羽扇豆花田上方是模糊的倒置人影，表面粘着银箔片、水钻和烧过的火柴",
+      "caption": "无题"
+    },
+    "05-pouring-clouds": {
+      "alt": "一个男人蹲在手绘的黑白图案上，把一袋水钻倒进大片云里。角落的汽车后视镜里是一条沙漠公路",
+      "caption": "无题"
+    },
+    "06-paper-sun": {
+      "alt": "从黑白照片上剪下的男孩穿着条纹 T 恤，伸手去够一个画着脸的白纸太阳，背景是一幅古典绘画的躯干局部。角落里一只卡通小鼹鼠在挥手",
+      "caption": "无题"
+    }
+  }
+}

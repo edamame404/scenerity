@@ -1,0 +1,178 @@
+{
+ "title": "Barcelona com a equipe",
+ "summary": "Cinco dias de maio em Barcelona com a equipe: chaminés de mosaico, um bar com grafites, a colina e os anjos do cemitério.",
+ "photos": {
+  "11-palm-shadow": {
+   "alt": "A sombra de uma palmeira-leque numa parede branca, acima de uma fileira de motos estacionadas",
+   "caption": "Sombra de palmeira"
+  },
+  "01-chimneys": {
+   "alt": "Cinco chaminés altas revestidas de mosaico de cacos de cerâmica, cada uma com uma bola de azulejos coloridos no topo, contra um céu branco",
+   "caption": "Chaminés"
+  },
+  "02-starbucks-gull": {
+   "alt": "Uma gaivota branca pousada num toldo preto do Starbucks, sob plátanos verdes e um poste de luz",
+   "caption": "Gaivota no toldo"
+  },
+  "03-orange-lamp": {
+   "alt": "Uma luminária acesa em forma de cone num teto laranja, com uma luz intensa, laranja-avermelhada, ao redor",
+   "caption": "Luminária laranja"
+  },
+  "04-tiled-gate": {
+   "alt": "Um portão branco de ferro forjado e um banco de mosaico de azulejos coloridos com plantas atrás, xadrez azul e branco embaixo",
+   "caption": "Portão com azulejos"
+  },
+  "05-mosaic-arch": {
+   "alt": "Um arco pontiagudo coberto de discos de vidro e cerâmica em azul, dourado e verde",
+   "caption": "Arco de mosaico"
+  },
+  "07-pink-cardigan": {
+   "alt": "Uma mulher de cabelo ondulado, colar de pérolas e cardigã de tricô rosa num terraço, com a cidade desfocada atrás",
+   "caption": "Cardigã rosa"
+  },
+  "08-champagne-vertical": {
+   "alt": "Uma mulher de blusa branca segurando uma taça de espumante, com um parapeito claro e o céu nublado atrás",
+   "caption": "Brinde no terraço"
+  },
+  "09-yellow-arches": {
+   "alt": "Um prédio amarelo e rosa com três vãos em arco, atrás de uma cerca de arame e de árvores, céu azul",
+   "caption": "Arcos amarelos"
+  },
+  "10-street-to-sea": {
+   "alt": "Uma rua íngreme entre prédios de tijolo, uma van branca, dois pedestres e uma nesga de mar no fim",
+   "caption": "Rua até o mar"
+  },
+  "12-gothic-window": {
+   "alt": "Parede de pedra de um pátio com uma janela gótica de moldura verde e uma sacada, a fotógrafa refletida no vidro",
+   "caption": "Janela gótica"
+  },
+  "13-we-can-be-heroes": {
+   "alt": "Um cartaz de um homem com uma faixa vermelha sobre os olhos e as palavras We can be heroes em tinta dourada, com grafites ao lado",
+   "caption": "We can be heroes"
+  },
+  "14-graffiti-room": {
+   "alt": "Vista em grande-angular de uma sala pequena coberta de grafites e pinturas, com a fotógrafa no meio segurando uma câmera",
+   "caption": "Sala de grafites"
+  },
+  "15-convex-mirror": {
+   "alt": "Quatro amigas acenando num espelho redondo convexo, acima de uma parede de gravuras emolduradas",
+   "caption": "Espelho convexo"
+  },
+  "16-neon-corridor": {
+   "alt": "A fotógrafa de boné branco com uma câmera Olympus num corredor estreito de azulejos, iluminado por tubos de neon rosa",
+   "caption": "Corredor de neon"
+  },
+  "17-photo-booth": {
+   "alt": "Uma cabine de fotos amarela coberta de tiras impressas, sob uma pintura de duas figuras de rosto preto",
+   "caption": "Cabine de fotos"
+  },
+  "18-glasshouse": {
+   "alt": "Uma cobertura de ferro e vidro emoldurando um pinheiro, com uma torre de tijolo ao fundo",
+   "caption": "Estufa"
+  },
+  "19-carrer-del-comerc": {
+   "alt": "Uma placa de rua da Carrer del Comerc com um cartaz de um touro e um pequeno picolé azul-esverdeado numa parede de pedra",
+   "caption": "Carrer del Comerc"
+  },
+  "20-me-bailo": {
+   "alt": "As palavras Me bailo formadas por latas pintadas de azul numa parede cor de pêssego, acima de um emaranhado de cabos",
+   "caption": "Me bailo"
+  },
+  "21-two-friends": {
+   "alt": "Duas mulheres diante de uma parede escura de ripas e de uma mureta de tijolo, uma de óculos e camisa branca, a outra com uma camiseta Espresso Lovers",
+   "caption": "Duas amigas"
+  },
+  "22-three-on-the-hill": {
+   "alt": "Três amigas bem juntas, com o porto e o mar enevoados atrás delas",
+   "caption": "Três amigas, o porto"
+  },
+  "23-three-on-the-wall": {
+   "alt": "Três amigas de branco e amarelo sentadas num muro de pedra contra um céu azul vivo",
+   "caption": "Três no muro"
+  },
+  "24-castle-tower": {
+   "alt": "Uma torre de pedra com um mastro e fios, vista através de um arco escuro contra o céu azul profundo",
+   "caption": "Torre do castelo"
+  },
+  "25-allium": {
+   "alt": "A flor roxa de um alho ornamental numa haste longa entre capins secos, céu azul atrás",
+   "caption": "Alho ornamental"
+  },
+  "26-acanthus": {
+   "alt": "Duas espigas de flores de acanto, brancas e lilás, contra a grama verde",
+   "caption": "Acanto"
+  },
+  "27-boardwalk": {
+   "alt": "Uma passarela de madeira ao lado de água parada e juncos, com a luz cintilando na superfície",
+   "caption": "Passarela de madeira"
+  },
+  "28-bench-and-pine": {
+   "alt": "Uma mulher num longo banco de madeira olhando para trás, com o tronco inclinado de um pinheiro e uma cerca de estacas",
+   "caption": "Banco e pinheiro"
+  },
+  "29-diver": {
+   "alt": "Uma figura de bronze vista de costas sobre um pedestal, com duas torres ornamentadas e ramos de pinheiro ao redor",
+   "caption": "Mergulhador"
+  },
+  "30-view-of-sagrada": {
+   "alt": "Uma estátua de pedra de um homem barbudo com um pombo na cabeça, a cidade e a Sagrada Família atrás",
+   "caption": "Pombo e Sagrada Família"
+  },
+  "31-red-room": {
+   "alt": "Uma sala laranja-avermelhada desfocada, com formas cobertas de branco e uma porta iluminada em amarelo",
+   "caption": "Sala vermelha"
+  },
+  "32-dreamcatchers": {
+   "alt": "Dois filtros dos sonhos pendurados atrás das grades de ferro de uma sacada, com gerânios vermelhos embaixo",
+   "caption": "Filtros dos sonhos"
+  },
+  "33-columns-and-figures": {
+   "alt": "Uma figura de pé entre colunas caneladas, com um anjo alado de um lado e uma mãe com uma criança do outro",
+   "caption": "Colunas e figuras"
+  },
+  "34-doll-altar": {
+   "alt": "Uma boneca pequena sentada nos degraus de um altar gasto, abaixo de uma pintura de três cruzes, vista através de uma grade desfocada que parece renda",
+   "caption": "Boneca no altar"
+  },
+  "35-cemetery-columns": {
+   "alt": "Três colunas claras emoldurando uma parede de nichos do cemitério e um anjo ao lado de uma cruz",
+   "caption": "Colunas do cemitério"
+  },
+  "36-praying-angel": {
+   "alt": "Um anjo alado de mãos postas olhando para cima sobre um túmulo de mármore, contra o céu azul profundo",
+   "caption": "Anjo em oração"
+  },
+  "37-angel-and-tomb": {
+   "alt": "Um anjo alado com uma vara comprida apoiado num túmulo gasto, uma árvore verde à esquerda",
+   "caption": "Anjo e túmulo"
+  },
+  "38-girl-with-wreath": {
+   "alt": "Uma menina de pedra sentada segurando uma coroa de flores, com capelas e uma estátua com véu atrás",
+   "caption": "Menina com coroa"
+  },
+  "39-m-font-angel": {
+   "alt": "Um anjo alado reclinado diante de uma cruz, assinado M. Font, com oleandros e telhados de capelas atrás",
+   "caption": "Anjo de M. Font"
+  },
+  "40-angel-lifting": {
+   "alt": "Um anjo alado de braço estendido carregando uma mulher que cai, céu azul profundo",
+   "caption": "Anjo erguendo uma mulher"
+  },
+  "41-tin-doll": {
+   "alt": "Uma pequena boneca de lata com chapéu vermelho e um carrinho de bebê sobre um túmulo, mármore escuro atrás",
+   "caption": "Boneca de lata"
+  },
+  "42-kiss-of-death": {
+   "alt": "Um esqueleto com asas beijando um jovem ajoelhado, com os nichos do cemitério atrás",
+   "caption": "O beijo da morte"
+  },
+  "43-mourning-statue": {
+   "alt": "Uma mulher de pedra encapuzada com a mão na testa, emoldurada por buganvílias e iúcas",
+   "caption": "Estátua enlutada"
+  },
+  "44-wall-print": {
+   "alt": "Uma foto impressa em preto e branco de uma dançarina ao lado de uma metade de céu azul, fixada num muro de pedra",
+   "caption": "Foto impressa no muro"
+  }
+ }
+}

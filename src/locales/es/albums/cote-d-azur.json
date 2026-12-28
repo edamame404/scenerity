@@ -1,0 +1,134 @@
+{
+	"title": "Veranos en la Costa Azul",
+	"summary": "Jardines, callejones, tejados y mar: veranos en la Costa Azul.",
+	"photos": {
+		"01-suitcase": {
+			"alt": "Una mujer con un vestido turquesa de volantes tira de una maleta roja sobre un mosaico de guijarros, vista desde arriba",
+			"caption": "Llegada"
+		},
+		"02-crochet-flowers": {
+			"alt": "Una cortina de croché con flores rosas, lilas y verde azulado cuelga bajo un arco de piedra desgastado, con buganvillas encima",
+			"caption": "Cortina de croché"
+		},
+		"03-cat-shelter": {
+			"alt": "Un refugio de madera rosa para gatos callejeros, con un rascador en forma de cabeza de gato encima",
+			"caption": "Casita de gatos"
+		},
+		"04-green-shutter": {
+			"alt": "Un postigo verde de lamas y una reja blanca de hierro forjado en una ventana bajo un sol fuerte, con ramas de olivo a la izquierda",
+			"caption": "Postigo y reja"
+		},
+		"05-alley": {
+			"alt": "Un callejón estrecho que lleva a un arco con verja, con platos de cerámica en la pared y una cortina de cuentas en la ventana de arriba, en blanco y negro",
+			"caption": "Callejón con platos"
+		},
+		"06-agave": {
+			"alt": "Una gran roseta de agave con un arbusto en flor detrás",
+			"caption": "Agave"
+		},
+		"07-cactus": {
+			"alt": "Dos columnas de euforbia con flores rojas en las puntas, contra palmeras y cielo",
+			"caption": "Puntas rojas"
+		},
+		"08-statue": {
+			"alt": "Una estatua blanca de mujer en un nicho de roca, enmarcada por enredaderas y helechos",
+			"caption": "Estatua del jardín"
+		},
+		"09-bamboo-shadow": {
+			"alt": "Sombra de hojas de bambú en una pared clara enlucida, en blanco y negro",
+			"caption": "Sombra"
+		},
+		"10-cafe-table": {
+			"alt": "Una mesita blanca de café y sillas plegables en una callejuela con escalones, al sol, en blanco y negro",
+			"caption": "Terraza vacía"
+		},
+		"11-tiled-stairs": {
+			"alt": "Una escalera estrecha con azulejos estampados en el frente de cada peldaño y un pasamanos, en blanco y negro",
+			"caption": "Escalera con azulejos"
+		},
+		"12-swimmer": {
+			"alt": "Una nadadora vista de espaldas en aguas abiertas y tranquilas, con un cabo en el horizonte, en blanco y negro",
+			"caption": "Nadadora"
+		},
+		"13-cat-on-wall": {
+			"alt": "Las orejas y los ojos de un gato asoman por encima de un muro oscuro, contra un cielo claro, en blanco y negro",
+			"caption": "Gato en el muro"
+		},
+		"14-foot-in-surf": {
+			"alt": "Un pie desnudo con sandalia en una playa de guijarros mientras llega la espuma de una ola, visto desde arriba, en blanco y negro",
+			"caption": "Espuma"
+		},
+		"15-wave-rocks": {
+			"alt": "Una ola rompe contra una roca en una orilla de guijarros, en blanco y negro",
+			"caption": "Ola y roca"
+		},
+		"16-beach-stairs": {
+			"alt": "Escalones de metal con barandillas de cable que bajan a una playa de guijarros, en blanco y negro",
+			"caption": "Escalera a la playa"
+		},
+		"17-table-for-two": {
+			"alt": "Dos sillas plegables turquesa y una mesa pequeña en una callejuela al sol, bajo un plumbago en flor, con una casa rosa al fondo",
+			"caption": "Mesa para dos"
+		},
+		"18-ivy-window": {
+			"alt": "Una ventana de madera oscura medio escondida tras hojas de hiedra al sol",
+			"caption": "Ventana entre hiedra"
+		},
+		"19-bell-tower": {
+			"alt": "Un campanario naranja sobre tejados de terracota, con colinas arboladas y un mar brumoso al fondo",
+			"caption": "Campanario"
+		},
+		"20-honesty": {
+			"alt": "Vainas translúcidas de lunaria, Lunaria annua, finas como el papel, en tallos delgados contra un follaje verde suave",
+			"caption": "Lunaria, Lunaria annua"
+		},
+		"21-through-the-screen": {
+			"alt": "Hojas al sol, desenfocadas, vistas a través de la malla fina de una ventana",
+			"caption": "A través de la malla"
+		},
+		"22-roofs-and-sea": {
+			"alt": "Tejados de terracota que bajan escalonados hacia un mar turquesa, terrazas con macetas y una sombrilla blanca",
+			"caption": "Tejados y mar"
+		},
+		"23-window-to-the-sea": {
+			"alt": "El marco de piedra de una ventana que da a un mar azul y un barquito blanco, con una ramita verde en la esquina",
+			"caption": "Ventana al mar"
+		},
+		"24-through-the-wall": {
+			"alt": "Una abertura de piedra tosca que enmarca un pinar y una ladera, con una sola casa blanca abajo",
+			"caption": "A través del muro"
+		},
+		"25-children-on-rocks": {
+			"alt": "Dos niños se mojan los pies y trepan por rocas oscuras al borde del agua transparente, vistos desde arriba entre dos bloques de piedra desenfocados",
+			"caption": "Niños en las rocas"
+		},
+		"26-villa-garden": {
+			"alt": "Una villa rosa pálido al final de un sendero de jardín y un estanque alargado con una fuente, con pinos altos y parterres en primer plano y una colina verde detrás",
+			"caption": "Villa al final del jardín"
+		},
+		"27-pebbles": {
+			"alt": "Una pequeña colección de guijarros claros y de color óxido, dispuestos sobre una gran roca rojiza al sol",
+			"caption": "Guijarros"
+		},
+		"28-catamaran-slit": {
+			"alt": "Un catamarán blanco en aguas tranquilas, visto por una rendija vertical entre dos muros oscuros de piedra, con una colina arbolada detrás",
+			"caption": "Catamarán por una rendija"
+		},
+		"29-water-through-stone": {
+			"alt": "Agua ondulada al sol, vista por una abertura en un viejo muro de piedra, con piedras desenfocadas en primer plano",
+			"caption": "Agua tras la piedra"
+		},
+		"30-palm-leaf": {
+			"alt": "Una hoja verde de palmera de abanico a contraluz, contra un muro de piedra desenfocado y follaje oscuro",
+			"caption": "Hoja de palmera"
+		},
+		"31-statue-and-yachts": {
+			"alt": "Una pequeña estatua blanca tras unos arbustos recortados y una valla de alambre, con dos yates grandes en la bahía y montañas entre la bruma",
+			"caption": "Estatua y yates"
+		},
+		"32-cat-in-window": {
+			"alt": "Un gato gris dormido en el alféizar de una ventana abierta con postigos blancos, sobre una fachada de color crema",
+			"caption": "Gato en la ventana"
+		}
+	}
+}

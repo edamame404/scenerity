@@ -1,0 +1,41 @@
+{
+  "title": "Okupowane dzieciństwo",
+  "summary": "Zdjęcia pluszaków w Odesie, Truskawcu i Wiedniu, znaki dzieciństwa, które przez wojnę znalazło się poza zasięgiem.",
+  "text": [
+    "Czym jest wojna, dowiedziałam się w roku, w którym skończyłam studia. Od 2014 roku straciłam kolegów dziennikarzy, przyjaciół i swoją ziemię. Nie mogę już pojechać do dziadków, z którymi spędziłam dzieciństwo, bo ich miasto jest okupowane przez Rosję.",
+    "Moje rodzinne zdjęcia, moje zabawki i moje prace też są pod okupacją.",
+    "Dlatego wszędzie wokół widzę te miękkie rzeczy: pluszowe misie za szybą, pluszowego husky, którego można wygrać, zabawki na desce rozdzielczej. Tak jak serca narysowane kredą na chodniku koło mojego domu w Odesie, te znaki dzieciństwa są zawsze blisko, ale poza zasięgiem, jak nagroda, która w ostatniej chwili wyślizguje się z chwytaka.",
+    "Zdjęcia, które tu widzisz, powstały w 2024 roku, kiedy wyjechałam z domu, bo Odesę kilka razy dziennie atakowały rakiety i drony, a prądu nie było. Pojechałam do Truskawca, ukraińskiego centrum medycznej, fizycznej i psychologicznej rehabilitacji weteranów wojennych. Wieczorami jego ulice świecą od automatów z maskotkami, a między nimi chodzą ranni żołnierze.",
+    "Dopiero co kupiłam swój pierwszy prawdziwy aparat. Wcześniej zrobiłam tylko kilka zdjęć jako dziecko. Kocham te pierwsze kadry tak, jak kocham pierwsze lata swojego życia."
+  ],
+  "photos": {
+    "01-soldier-claw-machine": {
+      "alt": "Żołnierz o kuli stoi przy oświetlonym automacie z chwytakiem i trzyma dużego białego misia, za nim w ciemności czeka kolejka",
+      "caption": "Automat z maskotkami nocą"
+    },
+    "05-bears": {
+      "alt": "Duże pluszowe misie za szybą w automatach z chwytakiem oświetlonych neonami",
+      "caption": "Misie za szybą"
+    },
+    "03-husky": {
+      "alt": "Pluszowy husky leży na stosie maskotek w automacie z chwytakiem",
+      "caption": "Husky na górze"
+    },
+    "04-chalk-hearts": {
+      "alt": "Rysunki kredą na płytach chodnika: kot, serca i gwiazda, na skraju kadru czarny but",
+      "caption": "Kreda na chodniku"
+    },
+    "02-window-snowflake": {
+      "alt": "Białe okno w szarej kamiennej fasadzie z papierowym płatkiem śniegu na szybie i cieniem w kształcie serca w środku",
+      "caption": "Papierowy płatek śniegu"
+    },
+    "06-red-truck": {
+      "alt": "Czerwona ciężarówka dostawcza z dwoma małymi misiami na desce rozdzielczej",
+      "caption": "Kierowcy"
+    },
+    "07-yellow-box": {
+      "alt": "Żółta skrzynka na ścianie z okrągłym okienkiem, w którym widać małego konika, poniżej graffiti",
+      "caption": "Skrzynka na listy"
+    }
+  }
+}

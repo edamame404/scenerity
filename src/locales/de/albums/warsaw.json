@@ -1,0 +1,46 @@
+{
+  "title": "Warschau",
+  "summary": "Warschau im Januar: eine Schranke in der Dämmerung, eine Lücke in der Wand, Zeitschriften und ein Küchenregal.",
+  "photos": {
+    "01-came-barrier": {
+      "alt": "Eine weiß-blaue Parkschranke von CAME in der Dämmerung, ihr Leuchtring glüht rot, Funken fliegen durchs Bild",
+      "caption": "Schranke"
+    },
+    "02-window-slit": {
+      "alt": "Ein schmaler Spalt zwischen zwei dunklen Flächen, darin ein Dach und ein Uhrturm, darüber unscharfe Blätter, schwarz-weiß",
+      "caption": "Durch den Spalt"
+    },
+    "03-perfektionismus": {
+      "alt": "Ein Stapel Zeitschriften in einem Regal, zwischen zwei schwarzen Stäben gesehen, auf dem obersten Titelblatt steht Perfektionismus, schwarz-weiß",
+      "caption": "Perfektionismus"
+    },
+    "04-cantucci": {
+      "alt": "Eine offene Schachtel Cantucci Toscani auf einem weißen Regal zwischen einem unscharfen Glas und einer dunklen Keramiktasse, schwarz-weiß",
+      "caption": "Cantucci"
+    },
+    "05-lake-view": {
+      "alt": "Weiter Blick über einen See und Lavafelder, die tief stehende Sonne glitzert zwischen dunklen Hügeln auf dem Wasser, schwarz-weiß",
+      "caption": "Licht auf dem Wasser"
+    },
+    "06-dog-on-the-floor": {
+      "alt": "Ein lockiger Hund liegt mit der Schnauze auf der Pfote auf einem hellen Fliesenboden, am Bildrand weiße Clogs, schwarz-weiß",
+      "caption": "Hund auf dem Boden"
+    },
+    "07-hug-with-dog": {
+      "alt": "Eine Frau in einem karierten Flanellhemd umarmt einen Mann, der einen unscharfen Hund auf dem Schoß hält, dahinter ein Balkonfenster und Wohnblocks, schwarz-weiß",
+      "caption": "Umarmung mit Hund"
+    },
+    "08-girl-with-dog": {
+      "alt": "Eine lächelnde Frau in einem Flanellhemd hält einen Pudel, hinter ihr stützt ein Mann das Kinn auf die Hand, schwarz-weiß",
+      "caption": "Frau mit Hund"
+    },
+    "09-blur": {
+      "alt": "Eine dunkle, unscharfe Abstraktion aus Schatten und hellen Formen, schwarz-weiß",
+      "caption": "Unschärfe"
+    },
+    "10-dog-portrait": {
+      "alt": "Ein lockiger weißer Pudel, von jemandem in den Händen gehalten, schaut zur Kamera hoch, schwarz-weiß",
+      "caption": "Hundeporträt"
+    }
+  }
+}

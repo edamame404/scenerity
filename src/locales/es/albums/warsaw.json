@@ -1,0 +1,46 @@
+{
+	"title": "Varsovia",
+	"summary": "Varsovia en enero: una barrera al anochecer, un hueco en la pared, revistas y un estante de cocina.",
+	"photos": {
+		"01-came-barrier": {
+			"alt": "Una barrera de estacionamiento blanca y azul de CAME al anochecer, con el aro de luz roja encendido y chispas que cruzan el encuadre",
+			"caption": "Barrera"
+		},
+		"02-window-slit": {
+			"alt": "Un hueco estrecho entre dos paneles oscuros enmarca un tejado y una torre con reloj, con hojas desenfocadas arriba, en blanco y negro",
+			"caption": "Por el hueco"
+		},
+		"03-perfektionismus": {
+			"alt": "Una pila de revistas en un estante, vista entre dos barras negras, con la palabra «Perfektionismus» en la portada de arriba, en blanco y negro",
+			"caption": "Perfektionismus"
+		},
+		"04-cantucci": {
+			"alt": "Una caja abierta de Cantucci Toscani en un estante blanco, entre un tarro de vidrio desenfocado y una taza oscura de cerámica, en blanco y negro",
+			"caption": "Cantucci"
+		},
+		"05-lake-view": {
+			"alt": "Una vista amplia de un lago y campos de lava, con el sol bajo que centellea en el agua entre colinas oscuras, en blanco y negro",
+			"caption": "Luz en el agua"
+		},
+		"06-dog-on-the-floor": {
+			"alt": "Un perro de pelo rizado tumbado con el hocico en la pata en un suelo claro de baldosas, con zuecos blancos en los bordes del encuadre, en blanco y negro",
+			"caption": "Perro en el suelo"
+		},
+		"07-hug-with-dog": {
+			"alt": "Una mujer con camisa de franela de cuadros abraza a un hombre que tiene un perro borroso en el regazo, con la ventana de un balcón y bloques de viviendas detrás, en blanco y negro",
+			"caption": "Abrazo con el perro"
+		},
+		"08-girl-with-dog": {
+			"alt": "Una mujer sonriente con camisa de franela sostiene un caniche, con un hombre detrás que apoya la barbilla en la mano, en blanco y negro",
+			"caption": "Chica con el perro"
+		},
+		"09-blur": {
+			"alt": "Una imagen abstracta, oscura y desenfocada, de sombra y formas claras, en blanco y negro",
+			"caption": "Desenfoque"
+		},
+		"10-dog-portrait": {
+			"alt": "Un caniche blanco de pelo rizado mira a la cámara mientras alguien lo sostiene en las manos, en blanco y negro",
+			"caption": "Retrato del perro"
+		}
+	}
+}
