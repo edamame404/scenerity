@@ -42,11 +42,11 @@ Ein feines, regelmäßiges Muster, etwa Stoff, ein Netz oder eine ferne Fassade,
 
 ## Was Studien ergeben haben
 
-In einer Online-Studie wählten 421 Menschen jeweils zwischen zwei Bildern mit ordentlich angeordneten Gegenständen. Sowohl Ordnung als auch Komplexität beeinflussten, was ihnen gefiel. In einem zweiten Teil mit 84 von ihnen wurden ordentliche, einfache Bilder als beruhigender bewertet, ordentliche, komplexe als faszinierender. Wie oft jemand das ordentlichere Bild wählte, war von Mensch zu Mensch verschieden. Hier wurde nur eine Zusammenfassung gelesen.
+In [einer Online-Studie](https://elinevg.github.io/publications/2021_PACA_NeatlyOrganized.html) wählten 421 Menschen jeweils zwischen zwei Bildern mit ordentlich angeordneten Gegenständen. Sowohl Ordnung als auch Komplexität beeinflussten, was ihnen gefiel. In einem zweiten Teil mit 84 von ihnen wurden ordentliche, einfache Bilder als beruhigender bewertet, ordentliche, komplexe als faszinierender. Wie oft jemand das ordentlichere Bild wählte, war von Mensch zu Mensch verschieden. Hier wurde nur eine Zusammenfassung gelesen.
 
-Eine Übersichtsarbeit zu Hirnstudien berichtet, dass einfache Wiederholung eine etwas schwächere Reaktion auslöst als [Spiegelsymmetrie](handbook:symmetry). Gezeigt wurden abstrakte Muster.
+[Eine Übersichtsarbeit zu Hirnstudien](https://www.mdpi.com/2073-8994/6/4/975/htm) berichtet, dass einfache Wiederholung eine etwas schwächere Reaktion auslöst als [Spiegelsymmetrie](handbook:symmetry). Gezeigt wurden abstrakte Muster.
 
-In Suchtests wird ein Ding, das sich in einem einfachen Merkmal wie Farbe oder Richtung unterscheidet, unter wenigen und unter vielen anderen etwa gleich schnell gefunden. Den Menschen war dort gesagt worden, wonach sie suchen sollten.
+[In Suchtests](https://doi.org/10.1016/0010-0285%2880%2990005-5) wird ein Ding, das sich in einem einfachen Merkmal wie Farbe oder Richtung unterscheidet, unter wenigen und unter vielen anderen etwa gleich schnell gefunden. Den Menschen war dort gesagt worden, wonach sie suchen sollten.
 
 Es wurde keine Studie gefunden, die gleichmäßigen oder ungleichmäßigen Rhythmus oder ein unterbrochenes Muster an Fotografien geprüft hat.
 

@@ -37,9 +37,9 @@ En mode automatique, des photos du même endroit peuvent avoir des couleurs diff
 
 ## Ce que les études ont trouvé
 
-Dans une étude de 2025 sur des photos prises au téléphone, 20 personnes ont comparé des paires. L’une des versions était corrigée à l’aide d’une charte de couleurs. Pour l’autre, le photographe avait réglé la couleur à l’œil, pour qu’elle paraisse naturelle et proche de ce qu’il avait vu. Les personnes ont jugé la version du photographe plus naturelle dans 72 % des essais. Les 100 photos avaient été choisies parmi celles où les deux versions différaient le plus.
+Dans [une étude de 2025](https://arxiv.org/html/2504.05623v2) sur des photos prises au téléphone, 20 personnes ont comparé des paires. L’une des versions était corrigée à l’aide d’une charte de couleurs. Pour l’autre, le photographe avait réglé la couleur à l’œil, pour qu’elle paraisse naturelle et proche de ce qu’il avait vu. Les personnes ont jugé la version du photographe plus naturelle dans 72 % des essais. Les 100 photos avaient été choisies parmi celles où les deux versions différaient le plus.
 
-Dans une étude plus ancienne, sur des photos où [lumière intérieure et lumière extérieure se mélangent](handbook:mixed-light), 39 personnes ont le plus souvent préféré la version corrigée pour la lumière extérieure, qui laissait la lumière intérieure chaude.
+Dans [une étude plus ancienne](https://openaccess.thecvf.com/content_cvpr_2016/papers/Cheng_Two_Illuminant_Estimation_CVPR_2016_paper.pdf), sur des photos où [lumière intérieure et lumière extérieure se mélangent](handbook:mixed-light), 39 personnes ont le plus souvent préféré la version corrigée pour la lumière extérieure, qui laissait la lumière intérieure chaude.
 
 ## À essayer
 

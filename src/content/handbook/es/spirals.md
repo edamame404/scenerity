@@ -40,11 +40,11 @@ Una escalera de caracol sube a la vez que gira, como un muelle (la palabra exact
 
 ## Qué se sabe de ellas
 
-En un estudio en línea, 118 personas puntuaron la belleza de 15 espirales dibujadas. Los gustos variaban, y los autores encontraron tres grupos: 33 personas preferían las espirales uniformes, 45 preferían las áureas y otras que crecen deprisa, y 40 hacían menos diferencia entre unas y otras.
+[En un estudio en línea](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 118 personas puntuaron la belleza de 15 espirales dibujadas. Los gustos variaban, y los autores encontraron tres grupos: 33 personas preferían las espirales uniformes, 45 preferían las áureas y otras que crecen deprisa, y 40 hacían menos diferencia entre unas y otras.
 
-En una segunda prueba, 79 personas eligieron entre tres espirales presentadas de dos en dos. La uniforme, la creciente y la áurea quedaron primeras más o menos con la misma frecuencia.
+[En una segunda prueba](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 79 personas eligieron entre tres espirales presentadas de dos en dos. La uniforme, la creciente y la áurea quedaron primeras más o menos con la misma frecuencia.
 
-Eran simples líneas sobre fondo blanco. Una encuesta en línea de 2021 probó la espiral áurea como guía para organizar fotos. Las versiones hechas con ella no gustaron más que las hechas sin la proporción áurea. Solo se ha leído el resumen (el «abstract»). No se ha encontrado ningún estudio sobre fotos de espirales reales.
+Eran simples líneas sobre fondo blanco. [Una encuesta en línea de 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) probó la espiral áurea como guía para organizar fotos. Las versiones hechas con ella no gustaron más que las hechas sin la proporción áurea. Solo se ha leído el resumen (el «abstract»). No se ha encontrado ningún estudio sobre fotos de espirales reales.
 
 ## Para probar
 

@@ -44,11 +44,11 @@ Um rosto, um braço que aponta ou uma ferramenta na mão dá uma direção. A li
 
 A psicologia da visão descreveu há muito tempo que as pessoas ligam coisas separadas quando elas estão próximas ou seguem uma mesma direção (os princípios de agrupamento).
 
-Um estudo de 2014 registrou para onde as pessoas olhavam em imagens de outras pessoas. Na primeira parte, só a direção do olhar mudava de uma imagem para outra. Quem via as imagens seguia o olhar mais vezes do que o acaso daria, e mais vezes do que olhava para o ponto mais chamativo de todos. O mesmo valeu para imagens variadas tiradas da internet.
+[Um estudo de 2014](https://doi.org/10.1167/14.13.3) registrou para onde as pessoas olhavam em imagens de outras pessoas. Na primeira parte, só a direção do olhar mudava de uma imagem para outra. Quem via as imagens seguia o olhar mais vezes do que o acaso daria, e mais vezes do que olhava para o ponto mais chamativo de todos. O mesmo valeu para imagens variadas tiradas da internet.
 
 Ainda assim, um mapa de tudo o que chamava a atenção em uma imagem previu melhor para onde as pessoas olhavam do que a direção do olhar. As pessoas também avaliaram melhor essa direção em um rosto quando os olhos estavam visíveis. Para esta página foi lido apenas o resumo (o abstract), e ele não diz quantas pessoas participaram.
 
-Um estudo de 2010 comparou pessoas e chimpanzés. As pessoas reagiram igualmente aos sinais de uns e de outros. Foi lido apenas o resumo, que não descreve as imagens. Para outros animais, e para filas de objetos em fotografias, não foi encontrado nenhum teste desse tipo.
+[Um estudo de 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2936142/) comparou pessoas e chimpanzés. As pessoas reagiram igualmente aos sinais de uns e de outros. Foi lido apenas o resumo, que não descreve as imagens. Para outros animais, e para filas de objetos em fotografias, não foi encontrado nenhum teste desse tipo.
 
 ## Para experimentar
 

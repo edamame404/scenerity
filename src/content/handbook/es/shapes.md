@@ -33,11 +33,11 @@ Una foto es plana, así que lo que ves en ella depende de dónde estaba la cáma
 
 ## Qué encontraron los estudios
 
-Una revisión de 2022 reunió 61 estudios sobre formas redondeadas y angulosas. De media, las redondeadas gustaron moderadamente más. El resultado fue claro con dibujos sin significado y con objetos, e incierto con logotipos y letras. Con habitaciones y edificios no se encontró ninguna diferencia, y tampoco entre expertos en arquitectura, diseño y arte.
+[Una revisión de 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/) reunió 61 estudios sobre formas redondeadas y angulosas. De media, las redondeadas gustaron moderadamente más. El resultado fue claro con dibujos sin significado y con objetos, e incierto con logotipos y letras. Con habitaciones y edificios no se encontró ninguna diferencia, y tampoco entre expertos en arquitectura, diseño y arte.
 
-Los estudios sueltos sobre habitaciones y muebles no coinciden. En 2022, 198 personas valoraron imágenes de salas de estar hechas por ordenador, y las redondeadas obtuvieron una puntuación algo más alta en belleza y agrado. En 2025, dos experimentos con imágenes de mesas y sillas no mostraron una preferencia clara por las curvas. En otro, 196 personas amueblaron una sala de estar virtual y eligieron muebles angulosos con algo más de frecuencia. De este último artículo, también de 2025, solo se leyó el resumen (el «abstract»).
+Los estudios sueltos sobre habitaciones y muebles no coinciden. [En 2022, 198 personas](https://doi.org/10.3389/fpsyg.2022.933344) valoraron imágenes de salas de estar hechas por ordenador, y las redondeadas obtuvieron una puntuación algo más alta en belleza y agrado. El resumen dice que esto se cumplió con las salas modernas y entre las mujeres. En 2025, [dos experimentos con imágenes](https://pmc.ncbi.nlm.nih.gov/articles/PMC12099157/) de mesas y sillas no mostraron una preferencia clara por las curvas. [En otro, 196 personas](https://doi.org/10.1038/s41598-025-23543-5) amueblaron una sala de estar virtual y eligieron muebles angulosos con algo más de frecuencia. Esto se debió sobre todo a los hombres. De este último artículo, también de 2025, solo se leyó el resumen (el «abstract»).
 
-Las formas redondeadas y las puntiagudas también se asocian con sonidos. En un estudio con 917 personas, alrededor del 72 % emparejó «bouba» con una forma redondeada y «kiki» con una puntiaguda. La asociación fue fiable en 17 de los 25 idiomas estudiados.
+Las formas redondeadas y las puntiagudas también se asocian con sonidos. En [un estudio con 917 personas](https://pmc.ncbi.nlm.nih.gov/articles/PMC8591387/), alrededor del 72 % emparejó «bouba» con una forma redondeada y «kiki» con una puntiaguda. La asociación fue fiable en 17 de los 25 idiomas estudiados.
 
 En estas pruebas se usaron formas, objetos o habitaciones sueltos. No se encontró ningún estudio sobre qué efecto tiene un motivo redondeado o anguloso en una foto completa.
 

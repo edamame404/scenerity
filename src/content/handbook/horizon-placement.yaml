@@ -46,4 +46,4 @@ sources:
   - { name: "Anderson and others 2021, University of Melbourne: a Monet painting with a lowered horizon, 35 people", url: "https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf" }
   - { name: "Liu, Xu and Xiao 2024, Current Issues in Tourism: horizon height in travel advertising (summary)", url: "https://econpapers.repec.org/RePEc:taf:rcitxx:v:27:y:2024:i:13:p:2170-2192" }
   - { name: "Ibarra and others 2017, Frontiers in Psychology: features of scenes and liking, 52 people", url: "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full" }
-  - { name: "Svobodova and others 2014, Journal of Environmental Psychology: golden section and position of the horizon (only the record with the title read)", url: "https://api.openalex.org/works/doi:10.1016/j.jenvp.2014.01.005" }
+  - { name: "Svobodova and others 2014, Journal of Environmental Psychology: golden section and position of the horizon (only the record with the title read)", url: "https://doi.org/10.1016/j.jenvp.2014.01.005" }

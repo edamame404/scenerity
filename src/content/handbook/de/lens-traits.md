@@ -39,7 +39,7 @@ Ein Objektiv hinterlässt auf einem Bild eigene Spuren. Viele davon nennt man Ab
 
 Der Objektivhersteller Zeiss schreibt, dass die Beugung aus einem Lichtpunkt eine Scheibe macht. Ihre Breite in Mikrometern (Tausendstel Millimetern) entspricht etwa der Blendenzahl: 16 bei f/16. Auf einem 36 Millimeter breiten Sensor mit 6000 Pixeln in einer Reihe ist ein Pixel 6 Mikrometer breit.
 
-In einer Studie an der Purdue University verglichen 50 Menschen Bilder von zwei Szenen mit und ohne nachträglich hinzugefügte tonnenförmige Verzeichnung. Bei beiden Szenen wählten 23 Menschen meistens die Fassung ohne Verzeichnung und 5 die gebogene. Die übrigen 22 entschieden sich in den beiden Szenen unterschiedlich. Unschärfe veränderte die Bewertungen stärker als die Verzeichnung. Zu dunklen Ecken oder Streulicht wurde keine solche Studie gefunden.
+In [einer Studie an der Purdue University](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf) verglichen 50 Menschen Bilder von zwei Szenen mit und ohne nachträglich hinzugefügte tonnenförmige Verzeichnung. Bei beiden Szenen wählten 23 Menschen meistens die Fassung ohne Verzeichnung und 5 die gebogene. Die übrigen 22 entschieden sich in den beiden Szenen unterschiedlich. Unschärfe veränderte die Bewertungen stärker als die Verzeichnung. Zu dunklen Ecken oder Streulicht wurde keine solche Studie gefunden.
 
 Kleine Ausschnitte aus fünf Fotos dieser Website zeigten keine deutlichen Farbsäume. Keine der hier aufgezeichneten Einstellungen geht über f/11 hinaus, starke Beugung ist also ebenfalls nicht zu sehen.
 

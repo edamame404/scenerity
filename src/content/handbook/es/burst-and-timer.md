@@ -35,7 +35,7 @@ En una ráfaga también hay huecos. A 12 fotos por segundo y 1/500, el obturador
 
 ## Qué encontraron los estudios
 
-Un estudio examinó cómo se elige entre fotos de una misma cara. 102 estudiantes escogieron fotos de perfil entre 12 suyas y entre 12 de una persona desconocida. Después, otras personas valoraron las fotos por internet: 160 en un primer experimento y 432 en un segundo.
+[Un estudio](https://doi.org/10.1186/s41235-017-0058-3) examinó cómo se elige entre fotos de una misma cara. 102 estudiantes escogieron fotos de perfil entre 12 suyas y entre 12 de una persona desconocida. Después, otras personas valoraron las fotos por internet: 160 en un primer experimento y 432 en un segundo.
 
 Las fotos escogidas por una persona desconocida causaron una impresión más favorable que las que cada uno había escogido de sí mismo. En el primer experimento esto solo se cumplió con las fotos destinadas a redes profesionales. En el segundo se cumplió para la confianza y la competencia, sin una diferencia clara en el atractivo. El estudio no probó ráfagas ni motivos en movimiento.
 

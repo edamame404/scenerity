@@ -14,5 +14,5 @@
 	"figures.edge.edit": "la lumière de toute la photo a été divisée par deux.",
 	"figures.edge.caption": "La limite que vous déplacez agit comme un masque à bord net. Au milieu, elle passe à côté du bord de l’ombre en haut du mur et s’y voit mal, alors que sur le sol au soleil elle forme une cassure. Déplacez-la vers la droite, et la cassure apparaît aussi sur le mur.",
 	"figures.gradient.caption": "Un endroit où l’on pourrait poser un dégradé. Une modification aurait toute sa force au-dessus de la ligne continue et s’effacerait jusqu’à disparaître à la ligne en pointillé. Le haut de l’arbre sombre et la plupart des branches nues se trouvent entre les lignes et changeraient donc avec le ciel. Les extrémités des branches, tout en haut, recevraient la modification entière.",
-	"_source": "4ae0d047d67e"
+	"_source": "ecd6af26da78"
 }

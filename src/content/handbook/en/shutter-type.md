@@ -40,9 +40,9 @@ Many lamps get brighter and darker 100 or 120 times a second (flicker). An elect
 
 ## What is known about it
 
-Makers rarely publish how long the reading takes. Astronomers measured about 14 to 39 thousandths of a second on 11 types of video camera. Photo cameras were not tested, and only a version from before peer review was read.
+Makers rarely publish how long the reading takes. [Astronomers measured](https://arxiv.org/abs/2608.28304) about 14 to 39 thousandths of a second on 11 types of video camera. Photo cameras were not tested, and only a version from before peer review was read.
 
-In a study at Purdue University, 50 people compared still pictures, some slanted by about 4 to 12 degrees, as if the camera had swung. With the same blur, the more slanted one was often rated lower. The effect was weaker in a scene with many curved edges. No study was found on bent blades or the smallest lean people notice.
+In [a study at Purdue University](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf), 50 people compared still pictures, some slanted by about 4 to 12 degrees, as if the camera had swung. With the same blur, the more slanted one was often rated lower. The effect was weaker in a scene with many curved edges. No study was found on bent blades or the smallest lean people notice.
 
 ## Things to try
 

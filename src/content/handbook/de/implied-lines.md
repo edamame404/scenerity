@@ -44,11 +44,11 @@ Ein Gesicht, ein zeigender Arm oder ein Werkzeug in der Hand gibt eine Richtung 
 
 Die Psychologie des Sehens hat schon vor langer Zeit beschrieben, dass Menschen einzelne Dinge verbinden, die nahe beieinanderliegen oder einer Richtung folgen (Gestaltgesetze).
 
-Eine Studie von 2014 zeichnete auf, wohin Menschen auf Bildern von anderen Menschen schauten. Im ersten Teil unterschied sich von Bild zu Bild nur die Blickrichtung. Die Betrachter folgten dem Blick öfter, als es der Zufall ergeben würde, und öfter, als sie auf die eine auffälligste Stelle schauten. Dasselbe galt für unterschiedliche Bilder aus dem Internet.
+[Eine Studie von 2014](https://doi.org/10.1167/14.13.3) zeichnete auf, wohin Menschen auf Bildern von anderen Menschen schauten. Im ersten Teil unterschied sich von Bild zu Bild nur die Blickrichtung. Die Betrachter folgten dem Blick öfter, als es der Zufall ergeben würde, und öfter, als sie auf die eine auffälligste Stelle schauten. Dasselbe galt für unterschiedliche Bilder aus dem Internet.
 
 Trotzdem sagte eine Karte aller auffälligen Stellen eines Bildes besser voraus, wohin die Betrachter schauten, als es die Blickrichtung tat. Außerdem schätzten Menschen diese Richtung an einem Gesicht besser ein, wenn die Augen zu sehen waren. Für diese Seite wurde nur die Zusammenfassung (Abstract) gelesen, und darin steht nicht, wie viele Menschen teilnahmen.
 
-Eine Studie von 2010 verglich Menschen und Schimpansen. Die Menschen reagierten auf die Hinweise von beiden gleich. Gelesen wurde nur die Zusammenfassung, und sie beschreibt die Bilder nicht. Zu anderen Tieren und zu Reihen von Gegenständen auf Fotografien wurde kein solcher Test gefunden.
+[Eine Studie von 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2936142/) verglich Menschen und Schimpansen. Die Menschen reagierten auf die Hinweise von beiden gleich. Gelesen wurde nur die Zusammenfassung, und sie beschreibt die Bilder nicht. Zu anderen Tieren und zu Reihen von Gegenständen auf Fotografien wurde kein solcher Test gefunden.
 
 ## Zum Ausprobieren
 

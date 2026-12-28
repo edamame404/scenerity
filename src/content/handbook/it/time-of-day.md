@@ -34,9 +34,9 @@ Uno strumento di pianificazione la conta da quando il sole è a 6 gradi di altez
 
 ## Che cosa è emerso dagli studi
 
-Alcuni ricercatori hanno misurato la luce che arriva dal cielo in un parco buio e in una grande città, dal giorno fino alla notte. Il colore si è spostato verso il blu dopo il tramonto e poi di nuovo verso il rosso. Nel parco il blu era più intenso con il sole a circa 12 gradi sotto l’orizzonte, in città a circa 6 gradi sotto, dove le luci artificiali hanno preso il sopravvento prima.
+Alcuni ricercatori [hanno misurato la luce](https://www.nature.com/articles/srep26756) che arriva dal cielo in un parco buio e in una grande città, dal giorno fino alla notte. Il colore si è spostato verso il blu dopo il tramonto e poi di nuovo verso il rosso. Nel parco il blu era più intenso con il sole a circa 12 gradi sotto l’orizzonte, in città a circa 6 gradi sotto, dove le luci artificiali hanno preso il sopravvento prima.
 
-In un esperimento online 2509 persone hanno visto una città o una scena naturale create al computer, con luce e tempo atmosferico variabili. In tutte e due, a essere apprezzati di più sono stati l’alba e il tramonto. È stato letto solo il riassunto, e le scene non erano fotografie.
+[In un esperimento online](https://doi.org/10.1016/j.jenvp.2023.101955) 2509 persone hanno visto una città o una scena naturale create al computer, con luce e tempo atmosferico variabili. In tutte e due, a essere apprezzati di più sono stati l’alba e il tramonto. È stato letto solo il riassunto, e le scene non erano fotografie.
 
 ## Da provare
 

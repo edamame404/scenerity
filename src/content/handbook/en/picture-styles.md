@@ -39,9 +39,9 @@ Some cameras add effects beside the style. On the Fujifilm X-T5, Color Chrome Ef
 
 Two studies counted what happened to Flickr photos with filters. These are effects in a phone app, similar to picture styles.
 
-In the first, with 7.6 million photos, filtered ones were 21 percent more likely to be viewed and 45 percent more likely to get a comment. Only the summary on the Flickr blog was read.
+In [the first, with 7.6 million photos](https://doi.org/10.1609/icwsm.v9i1.14622), filtered ones were 21 percent more likely to be viewed and 45 percent more likely to get a comment. Only the summary on the Flickr blog was read.
 
-In the second, with 4.9 million photos, filtered photos of people got more views, comments and favourites. Filtered food photos got more views. Natural scenes and photos in low light drew more response without a filter. Only parts of the paper were read. The authors say that their data cannot show whether the filters were the cause.
+In [the second, with 4.9 million photos](https://cdn.aaai.org/ojs/3211/3211-28-6260-1-10-20190531.pdf), filtered photos of people got more views, comments and favourites. Filtered food photos got more views. Natural scenes and photos in low light drew more response without a filter. Only parts of the paper were read. The authors say that their data cannot show whether the filters were the cause.
 
 A search for this article found no study that compared the ready styles of cameras.
 

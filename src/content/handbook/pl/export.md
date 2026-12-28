@@ -46,7 +46,7 @@ Ekran sam świeci, a papier tylko odbija światło. Jeśli podczas obróbki ekra
 
 ## Co wykazały badania
 
-W jednym teście ponad 150 osób porównywało kopie JPEG 50 obrazów, zapisane z każdą jakością od 1 do 100. Dla większości obrazów badani zauważali w całym zakresie tylko od 4 do 7 spadków jakości. Więcej o tym teście jest w artykule [RAW, JPEG i HEIF](handbook:raw-and-jpeg).
+[W jednym teście](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf) ponad 150 osób porównywało kopie JPEG 50 obrazów, zapisane z każdą jakością od 1 do 100. Dla większości obrazów badani zauważali w całym zakresie tylko od 4 do 7 spadków jakości. Więcej o tym teście jest w artykule [RAW, JPEG i HEIF](handbook:raw-and-jpeg).
 
 ## Co wypróbować
 

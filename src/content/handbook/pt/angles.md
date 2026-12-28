@@ -49,9 +49,9 @@ Outros dois ângulos aparecem com frequência. Os cantos de um triângulo de lad
 
 ## O que os estudos encontraram
 
-As pessoas avaliam bem um ângulo quando a linha está quase na horizontal ou na vertical, e pior quando ela é inclinada. A 45 graus, os erros foram de duas a quatro vezes maiores. Um quadrado e o mesmo quadrado apoiado em um dos cantos têm ângulos iguais, e ainda assim as pessoas os veem como duas figuras diferentes.
+As pessoas avaliam bem um ângulo quando a linha está quase na horizontal ou na vertical, e [pior quando ela é inclinada](https://doi.org/10.1037/h0033117). A 45 graus, os erros foram de duas a quatro vezes maiores. Um quadrado e o mesmo quadrado [apoiado em um dos cantos](https://archive.org/details/analysisofsensat00machuoft/page/106/mode/1up) têm ângulos iguais, e ainda assim as pessoas os veem como duas figuras diferentes.
 
-Em um estudo com oito pinturas de Mondrian, as pessoas gostaram mais delas quando as linhas de dentro corriam paralelas às bordas do quadro. Para esta página foi lido apenas o resumo (o abstract).
+Em um estudo com [oito pinturas de Mondrian](https://doi.org/10.1068/p2352), as pessoas gostaram mais delas quando as linhas de dentro corriam paralelas às bordas do quadro. Para esta página foi lido apenas o resumo (o abstract).
 
 Não foi encontrado nenhum estudo que mostre um efeito de alinhar algo com a diagonal de uma foto.
 

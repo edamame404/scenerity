@@ -40,9 +40,9 @@ Molte lampade diventano più forti e più deboli 100 o 120 volte al secondo (sfa
 
 ## Che cosa se ne sa
 
-I produttori dicono di rado quanto dura la lettura. Alcuni astronomi hanno misurato da circa 14 a 39 millesimi di secondo su 11 tipi di videocamera. Le fotocamere non sono state provate, ed è stata letta solo una versione precedente alla revisione scientifica.
+I produttori dicono di rado quanto dura la lettura. [Alcuni astronomi hanno misurato](https://arxiv.org/abs/2608.28304) da circa 14 a 39 millesimi di secondo su 11 tipi di videocamera. Le fotocamere non sono state provate, ed è stata letta solo una versione precedente alla revisione scientifica.
 
-In uno studio della Purdue University, 50 persone hanno confrontato immagini fisse, alcune inclinate da circa 4 a 12 gradi, come se la fotocamera fosse stata girata durante lo scatto. A parità di mosso, quella più inclinata riceveva spesso una valutazione più bassa. L’effetto era più debole in una scena con molti contorni curvi. Non è stato trovato nessuno studio sulle pale piegate né sulla più piccola inclinazione che si riesce a notare.
+In [uno studio della Purdue University](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf), 50 persone hanno confrontato immagini fisse, alcune inclinate da circa 4 a 12 gradi, come se la fotocamera fosse stata girata durante lo scatto. A parità di mosso, quella più inclinata riceveva spesso una valutazione più bassa. L’effetto era più debole in una scena con molti contorni curvi. Non è stato trovato nessuno studio sulle pale piegate né sulla più piccola inclinazione che si riesce a notare.
 
 ## Da provare
 

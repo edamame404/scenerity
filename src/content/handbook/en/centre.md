@@ -27,13 +27,13 @@ The upright line makes a left half and a right half. The level line makes an upp
 
 A common piece of advice is to place the main subject off centre unless the picture is meant to be symmetrical. Tests of what people like gave another result.
 
-Researchers in Berkeley showed pairs of pictures with a fish, a dog or an eagle in one of nine places. The centre was preferred for every object, whichever way it faced. The preference was strongest for symmetrical objects facing forward. With the flying eagle, people also tended to like the higher places. In another of their tests, people preferred an unusual place when the context gave a reason for it. Only the laboratory's page was read; it does not say how many people took part.
+[Researchers in Berkeley](https://palmerlab.berkeley.edu/spatial.html) showed pairs of pictures with a fish, a dog or an eagle in one of nine places. The centre was preferred for every object, whichever way it faced. The preference was strongest for symmetrical objects facing forward. With the flying eagle, people also tended to like the higher places. [In another of their tests](https://palmerlab.berkeley.edu/spatial.html), people preferred an unusual place when the context gave a reason for it. Only the laboratory's page was read; it does not say how many people took part.
 
-A test from 2023 used photos of one thing on a plain or textured background, cropped to put it in the middle, on a line of thirds or on a crossing of thirds. There were 117 people, and 64 percent of their answers named the middle the most pleasing, for small and large objects alike.
+[A test from 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) used photos of one thing on a plain or textured background, cropped to put it in the middle, on a line of thirds or on a crossing of thirds. There were 117 people, and 64 percent of their answers named the middle the most pleasing, for small and large objects alike.
 
-Another team measured animals in the prints of Thomas Bewick, the paintings of George Stubbs and a 13th-century book of beasts. Taken together, the animals were not shifted to the left or to the right. There was a little more space in front of them than behind, mostly for animals facing left.
+[Another team measured animals](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) in the prints of Thomas Bewick, the paintings of George Stubbs and a 13th-century book of beasts. Taken together, the animals were not shifted to the left or to the right. There was a little more space in front of them than behind, mostly for animals facing left.
 
-The eyes go to the middle too. In [a study of where people look](handbook:subject-and-attention) in 1003 photos, 40 percent of the places where 15 people rested their eyes lay in the central 11 percent of the picture. The authors name two possible reasons: viewers sit facing the middle of the screen, and photographers often put the interesting thing there.
+The eyes go to the middle too. In [a study of where people look](handbook:subject-and-attention) in 1003 photos, 40 percent of the places where [15 people rested their eyes](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf) lay in the central 11 percent of the picture. The authors name two possible reasons: viewers sit facing the middle of the screen, and photographers often put the interesting thing there.
 
 ## Things to try
 

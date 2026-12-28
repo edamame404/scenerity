@@ -39,13 +39,13 @@ Spokojna woda powtarza to, co się nad nią wznosi. Gdy horyzont jest pośrodku,
 
 Rada, żeby nie prowadzić horyzontu przez środek, jest stara. W 1797 roku John Thomas Smith proponował, żeby niebo zajmowało około jednej trzeciej albo dwóch trzecich pejzażu. W 1845 roku George Field wątpił, czy to ogólne prawo.
 
-W badaniu z 2014 roku pytano, czy położenie horyzontu i złoty podział wpływają na to, które zdjęcia krajobrazu podobają się ludziom. Udało się otworzyć tylko wpis z tytułem tej pracy, dlatego nie podano tu jej wyniku.
+[W badaniu z 2014 roku](https://doi.org/10.1016/j.jenvp.2014.01.005) pytano, czy położenie horyzontu i złoty podział wpływają na to, które zdjęcia krajobrazu podobają się ludziom. Udało się otworzyć tylko wpis z tytułem tej pracy, dlatego nie podano tu jej wyniku.
 
-W badaniu reklam turystycznych z 2024 roku zmieniano wysokość horyzontu na szerokich obrazach. Wysoki horyzont zwiększał chęć podróży, gdy wyjazd miał dawać odpoczynek, a niski, gdy miał być wyzwaniem. Przeczytano tylko streszczenie. Nie podano w nim liczby osób.
+W [badaniu reklam turystycznych z 2024 roku](https://doi.org/10.1080/13683500.2023.2247530) zmieniano wysokość horyzontu na szerokich obrazach. Wysoki horyzont zwiększał chęć podróży, gdy wyjazd miał dawać odpoczynek, a niski, gdy miał być wyzwaniem. Przeczytano tylko streszczenie. Nie podano w nim liczby osób.
 
-W innym badaniu 52 osoby oceniały sceny. Położenie horyzontu nie znalazło się wśród cech, które pomagały przewidzieć, które zdjęcia spodobają się badanym.
+[W innym badaniu 52 osoby](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full) oceniały sceny. Położenie horyzontu nie znalazło się wśród cech, które pomagały przewidzieć, które zdjęcia spodobają się badanym.
 
-W Melbourne 35 osób porównywało wersje obrazu Moneta, w których obniżono morski horyzont. Wersje z niższym horyzontem podobały się bardziej. Autorzy tłumaczą to tym, że w oryginale horyzont zbiega się ze szczytem klifu.
+[W Melbourne 35 osób](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) porównywało wersje obrazu Moneta, w których obniżono morski horyzont. Wersje z niższym horyzontem podobały się bardziej. Autorzy tłumaczą to tym, że w oryginale horyzont zbiega się ze szczytem klifu.
 
 ## Co wypróbować
 

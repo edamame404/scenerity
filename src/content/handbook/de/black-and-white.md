@@ -34,11 +34,11 @@ Kamerahandbücher beschreiben die üblichen Filter so:
 
 ## Was Studien ergeben haben
 
-Farbe hilft Menschen, Szenen wiederzuerkennen. In einer Studie mit 20 Studierenden wurden Fotos von Naturszenen für Sekundenbruchteile gezeigt. Die Studierenden erkannten sie in Farbe besser wieder als in Schwarz-Weiß. In einem zweiten Test mit 33 Personen war es mit und ohne Farbe gleich leicht, ein schwach sichtbares Foto überhaupt zu bemerken.
+Farbe hilft Menschen, Szenen wiederzuerkennen. In [einer Studie mit 20 Studierenden](https://www.allpsych.uni-giessen.de/karl/pdf/31.recog.pdf) wurden Fotos von Naturszenen für Sekundenbruchteile gezeigt. Die Studierenden erkannten sie in Farbe besser wieder als in Schwarz-Weiß. In einem zweiten Test mit 33 Personen war es mit und ohne Farbe gleich leicht, ein schwach sichtbares Foto überhaupt zu bemerken.
 
-Eine spätere Reihe von fünf Experimenten mit jeweils 20 bis 36 Personen prüfte das Gedächtnis. An Farbfotos erinnerten sich die Menschen besser als an Schwarz-Weiß-Fotos. An Szenen in falschen Farben erinnerten sie sich nicht besser als an graue. Zu dieser Reihe wurde nur die Pressemitteilung gelesen.
+[Eine spätere Reihe von fünf Experimenten](https://doi.org/10.1037/0278-7393.28.3.509) mit jeweils 20 bis 36 Personen prüfte das Gedächtnis. An Farbfotos erinnerten sich die Menschen besser als an Schwarz-Weiß-Fotos. An Szenen in falschen Farben erinnerten sie sich nicht besser als an graue. Zu dieser Reihe wurde nur die Pressemitteilung gelesen.
 
-Zwei Studien fragten, wie Fotos mit und ohne Farbe gefallen. In der einen, von 2023, wurden angenehme Fotos in Farbe als angenehmer bewertet als in Grau und unangenehme als unangenehmer. In der anderen, von 2019, gefielen Landschaften in Farbe besser als in Schwarz-Weiß. Gelesen wurden nur die Zusammenfassungen, und darin steht nicht, wie viele Menschen teilnahmen.
+Zwei Studien fragten, wie Fotos mit und ohne Farbe gefallen. [In der einen, von 2023](https://doi.org/10.3758/s13423-023-02357-4), wurden angenehme Fotos in Farbe als angenehmer bewertet als in Grau und unangenehme als unangenehmer. [In der anderen, von 2019](https://doi.org/10.3846/jeelm.2019.9805), gefielen Landschaften in Farbe besser als in Schwarz-Weiß. Gelesen wurden nur die Zusammenfassungen, und darin steht nicht, wie viele Menschen teilnahmen.
 
 ## Zum Ausprobieren
 

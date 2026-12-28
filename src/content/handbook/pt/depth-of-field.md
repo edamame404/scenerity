@@ -37,9 +37,9 @@ Um corte ou uma impressão grande mostra a falta de nitidez que uma tela pequena
 
 ## O que os estudos encontraram
 
-Quando as pessoas olharam fotos com partes nítidas e desfocadas, os olhos delas foram mais cedo e mais vezes para as nítidas. Quando a tarefa era encontrar uma área nítida ou uma desfocada, a desfocada foi achada mais depressa. Só o resumo desse estudo foi lido, e ele não diz quantas pessoas participaram.
+[Quando as pessoas olharam fotos](https://doi.org/10.1037/a0029877) com partes nítidas e desfocadas, os olhos delas foram mais cedo e mais vezes para as nítidas. Quando a tarefa era encontrar uma área nítida ou uma desfocada, a desfocada foi achada mais depressa. Só o resumo desse estudo foi lido, e ele não diz quantas pessoas participaram.
 
-Em outro estudo, um desfoque forte fez um prédio marcado em uma imagem de uma cidade parecer mais próximo. Dez pessoas participaram, e as respostas de sete foram contadas. Quando o desfoque mudava apenas da esquerda para a direita, o efeito foi bem menor.
+Em [outro estudo](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/), um desfoque forte fez um prédio marcado em uma imagem de uma cidade parecer mais próximo. Dez pessoas participaram, e as respostas de sete foram contadas. Quando o desfoque mudava apenas da esquerda para a direita, o efeito foi bem menor.
 
 ## Para experimentar
 

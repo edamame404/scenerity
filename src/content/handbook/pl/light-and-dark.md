@@ -37,9 +37,9 @@ Rozkład światła i ciemności można zmienić bez ruszania ustawień. Obejdź 
 
 Malarze pisali o tym na długo przed fotografią. Joshua Reynolds radził, żeby jakaś część obrazu była tak jasna, a jakaś tak ciemna, jak to tylko możliwe. W 1797 roku John Thomas Smith pisał, że na jednym obrazie nigdy nie powinny się pojawić dwa równe światła. To opinie z tamtych czasów i nie znaleziono badań, które sprawdzałyby je na fotografiach.
 
-Uwagę zbadano lepiej. Silny kontrast przyciąga wzrok, ale twarze, ludzie i napisy często przyciągają go mocniej.
+Uwagę zbadano lepiej. Silny kontrast przyciąga wzrok, ale na niektórych zdjęciach ludzie patrzyli na [twarze, postacie i napisy](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html), choć program kierujący się kontrastem przewidywał, że spojrzą gdzie indziej.
 
-W badaniu par kolorów 48 osób na ogół wolało pary, które bardziej różniły się jasnością. Pokazywano w nim proste kolorowe figury, więc o całych zdjęciach mówi ono niewiele.
+W [badaniu par kolorów](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488/) 48 osób na ogół wolało pary, które bardziej różniły się jasnością. Pokazywano w nim proste kolorowe figury, więc o całych zdjęciach mówi ono niewiele.
 
 ## Co wypróbować
 

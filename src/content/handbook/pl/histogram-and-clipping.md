@@ -39,7 +39,7 @@ Niektórzy fotografowie dają tyle światła, ile się da bez utraty jasnych mie
 
 ## Co wykazały badania
 
-W pewnym badaniu 24 osoby oceniały 50 zdjęć 10 scen jako zbyt ciemne, prawidłowe lub zbyt jasne. Im więcej na zdjęciu było punktów o najwyższej możliwej wartości, tym częściej uznawano je za zbyt jasne. Dla czarnych punktów ten związek był słabszy. Autorzy napisali, że sam histogram nie daje wystarczających informacji o ekspozycji zdjęcia.
+[W pewnym badaniu 24 osoby](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) oceniały 50 zdjęć 10 scen jako zbyt ciemne, prawidłowe lub zbyt jasne. Im więcej na zdjęciu było punktów o najwyższej możliwej wartości, tym częściej uznawano je za zbyt jasne. Dla czarnych punktów ten związek był słabszy. Autorzy napisali, że sam histogram nie daje wystarczających informacji o ekspozycji zdjęcia.
 
 ## Co wypróbować
 

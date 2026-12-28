@@ -46,7 +46,7 @@ Uma tela emite luz, e o papel só a reflete. Se a tela estiver muito clara duran
 
 ## O que os estudos encontraram
 
-Em um teste, mais de 150 pessoas compararam cópias JPEG de 50 imagens, salvas em todas as qualidades de 1 a 100. Na maioria das imagens, elas notaram apenas de 4 a 7 quedas de qualidade ao longo de toda a escala. Há mais sobre esse teste em [RAW e JPEG](handbook:raw-and-jpeg).
+[Em um teste](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf), mais de 150 pessoas compararam cópias JPEG de 50 imagens, salvas em todas as qualidades de 1 a 100. Na maioria das imagens, elas notaram apenas de 4 a 7 quedas de qualidade ao longo de toda a escala. Há mais sobre esse teste em [RAW e JPEG](handbook:raw-and-jpeg).
 
 ## Para experimentar
 

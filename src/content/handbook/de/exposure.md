@@ -49,9 +49,9 @@ Für Schnee oder Sand in der Sonne nennt die Regel f/22. Das sind grobe Werte: I
 
 ## Was Studien ergeben haben
 
-In einer Studie beurteilten 24 Menschen 50 Fotos als zu dunkel, richtig oder zu hell. Ihre Antworten folgten der durchschnittlichen Helligkeit, bei „zu hell“ enger als bei „zu dunkel“. Die Autoren schlossen daraus, dass auch der Bildinhalt eine Rolle spielt.
+[In einer Studie beurteilten 24 Menschen](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) 50 Fotos als zu dunkel, richtig oder zu hell. Ihre Antworten folgten der durchschnittlichen Helligkeit, bei „zu hell“ enger als bei „zu dunkel“. Die Autoren schlossen daraus, dass auch der Bildinhalt eine Rolle spielt.
 
-In einer anderen Studie brachten Menschen bei 64 Szenen jeweils fünf Belichtungen in eine Rangfolge. Die Autoren schlossen daraus, dass kein einzelner Zielwert für die Helligkeit zu jeder Szene passt. In einer dritten bewerteten Freiwillige Fotos von 10 Menschen, jeweils mit fünf Belichtungen aufgenommen. Die Belichtung machte keinen klaren Unterschied dafür, wie attraktiv die Gesichter wirkten. Die Art und die Position des Lichts dagegen schon. Von diesen beiden Studien wurden nur die Zusammenfassungen gelesen.
+[In einer anderen Studie](https://doi.org/10.1117/12.768438) brachten Menschen bei 64 Szenen jeweils fünf Belichtungen in eine Rangfolge. Die Autoren schlossen daraus, dass kein einzelner Zielwert für die Helligkeit zu jeder Szene passt. [In einer dritten](https://doi.org/10.1097/iop.0000000000002110) bewerteten Freiwillige Fotos von 10 Menschen, jeweils mit fünf Belichtungen aufgenommen. Die Belichtung machte keinen klaren Unterschied dafür, wie attraktiv die Gesichter wirkten. Die Art und die Position des Lichts dagegen schon. Von diesen beiden Studien wurden nur die Zusammenfassungen gelesen.
 
 ## Zum Ausprobieren
 

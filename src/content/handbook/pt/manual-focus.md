@@ -41,7 +41,7 @@ A Fujifilm X-T3 tem duas versões dessa escala, uma para impressões e outra par
 
 Os fabricantes descrevem o que cada recurso faz. Não foi encontrado nenhum estudo que compare a precisão com que as pessoas focam usando contornos, ampliação ou só os olhos.
 
-Um fotógrafo publicou dois testes com alvos de teste parados. Em uma Nikon Z8, as fotos focadas à mão com a imagem muito ampliada saíram com nitidez parecida com a do foco automático. Em uma Nikon D850 com uma lente de 85 mm a f/1.4, os contornos cobriram uma profundidade de cerca de 21 milímetros no nível mais baixo e de 39 no mais alto. Ele mesmo considerou nítidos só cerca de 15.
+Um fotógrafo publicou dois testes com alvos de teste parados. [Em uma Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy), as fotos focadas à mão com a imagem muito ampliada saíram com nitidez parecida com a do foco automático. [Em uma Nikon D850](https://www.photoartfromscience.com/single-post/focus-peaking-accuracy-analysis-for-the-nikon-d850) com uma lente de 85 mm a f/1.4, os contornos cobriram uma profundidade de cerca de 21 milímetros no nível mais baixo e de 39 no mais alto. Ele mesmo considerou nítidos só cerca de 15.
 
 ## Para experimentar
 

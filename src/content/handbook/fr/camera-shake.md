@@ -32,7 +32,7 @@ La taille compte aussi. Une photo qui paraît nette sur un téléphone peut mont
 
 ## Ce que l’on en sait
 
-La norme que les fabricants utilisent pour annoncer les « crans » de leur stabilisation mesure l’appareil sur une machine qui le fait trembler. Ses auteurs ont enregistré le bougé de nombreuses personnes pour construire ce mouvement. Ils notent que le bougé varie d’une personne à l’autre, et même d’une situation à l’autre pour une même personne. Le résultat est évalué pour une photo au format carte postale : une photo agrandie peut donc gagner moins que le chiffre de la brochure. L’édition lue pour cet article date de 2014, et il en existe une plus récente.
+La norme que les fabricants utilisent pour annoncer les « crans » de leur stabilisation mesure l’appareil sur une machine qui le fait trembler. Ses auteurs ont [enregistré le bougé de nombreuses personnes](https://www.cipa.jp/image-stabilization/documents_e/DC-X011-2014_E.pdf) pour construire ce mouvement. Ils notent que le bougé varie d’une personne à l’autre, et même d’une situation à l’autre pour une même personne. Le résultat est évalué pour une photo au format carte postale : une photo agrandie peut donc gagner moins que le chiffre de la brochure. L’édition lue pour cet article date de 2014, et il en existe une plus récente.
 
 ## À essayer
 

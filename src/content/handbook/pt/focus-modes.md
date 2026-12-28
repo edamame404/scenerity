@@ -40,7 +40,7 @@ Um foco errado não pode ser mudado de lugar depois. Aumentar a nitidez na ediç
 
 ## O que se sabe sobre isso
 
-As descrições daqui vêm dos manuais dos fabricantes, que dizem para que cada modo foi feito. Não foi encontrado nenhum estudo independente que compare quantas vezes os dois modos erram quando o assunto se move. Um fotógrafo testou uma Nikon Z8 com um alvo de teste parado, cerca de dez fotos por modo, e viu pouca diferença de nitidez entre focar uma vez e acompanhar. O resultado depende da câmera, da lente, da luz e da velocidade do assunto.
+As descrições daqui vêm dos manuais dos fabricantes, que dizem para que cada modo foi feito. Não foi encontrado nenhum estudo independente que compare quantas vezes os dois modos erram quando o assunto se move. [Um fotógrafo testou uma Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) com um alvo de teste parado, cerca de dez fotos por modo, e viu pouca diferença de nitidez entre focar uma vez e acompanhar. O resultado depende da câmera, da lente, da luz e da velocidade do assunto.
 
 ## Para experimentar
 

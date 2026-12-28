@@ -37,9 +37,9 @@ Ein Zuschnitt oder ein großer Abzug zeigt Unschärfe, die ein kleiner Bildschir
 
 ## Was Studien ergeben haben
 
-Wenn Menschen Fotos mit scharfen und unscharfen Teilen ansahen, ging ihr Blick früher und öfter zu den scharfen. Sollten sie eine scharfe oder eine unscharfe Stelle suchen, fanden sie die unscharfe schneller. Von dieser Studie wurde nur die Zusammenfassung gelesen, und dort steht nicht, wie viele Menschen teilnahmen.
+[Wenn Menschen Fotos mit scharfen und unscharfen Teilen ansahen](https://doi.org/10.1037/a0029877), ging ihr Blick früher und öfter zu den scharfen. Sollten sie eine scharfe oder eine unscharfe Stelle suchen, fanden sie die unscharfe schneller. Von dieser Studie wurde nur die Zusammenfassung gelesen, und dort steht nicht, wie viele Menschen teilnahmen.
 
-In einer anderen Studie ließ starke Unschärfe ein markiertes Gebäude auf dem Bild einer Stadt näher erscheinen. Zehn Menschen nahmen teil, die Antworten von sieben wurden gewertet. Änderte sich die Unschärfe nur von links nach rechts, war der Effekt viel kleiner.
+In [einer anderen Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/) ließ starke Unschärfe ein markiertes Gebäude auf dem Bild einer Stadt näher erscheinen. Zehn Menschen nahmen teil, die Antworten von sieben wurden gewertet. Änderte sich die Unschärfe nur von links nach rechts, war der Effekt viel kleiner.
 
 ## Zum Ausprobieren
 

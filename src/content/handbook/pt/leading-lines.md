@@ -32,11 +32,11 @@ Nem toda linha comprida leva ao assunto. Algumas atravessam a cena de lado a lad
 
 As evidências são poucas e apontam em duas direções.
 
-Um estudo com 34 pessoas acompanhou os olhos delas enquanto olhavam fotos com linhas-guia. As linhas tiveram um efeito mensurável na atenção dada às partes principais, sobretudo quando havia um assunto claro. Essas fotos também foram olhadas por mais tempo, e as pessoas deram a elas notas mais altas de beleza e de sensação de direção. Para esta página foi lido apenas o resumo desse estudo (o abstract), e ele não diz de que tamanho eram as diferenças.
+[Um estudo com 34 pessoas](https://bop.unibe.ch/JEMR/article/view/11513) acompanhou os olhos delas enquanto olhavam fotos com linhas-guia. As linhas tiveram um efeito mensurável na atenção dada às partes principais, sobretudo quando havia um assunto claro. Essas fotos também foram olhadas por mais tempo, e as pessoas deram a elas notas mais altas de beleza e de sensação de direção. Para esta página foi lido apenas o resumo desse estudo (o abstract), e ele não diz de que tamanho eram as diferenças.
 
-Outro estudo, com 30 pessoas, entre especialistas e iniciantes, testou a ideia de que o olhar entra em uma foto, percorre a imagem e sai. Nenhum dos dois grupos olhou as fotos desse jeito. Desse artigo foi lido apenas um trecho curto.
+[Outro estudo, com 30 pessoas](https://soad.kmutt.ac.th/wp-content/uploads/2021/06/2021INTC3.pdf), entre especialistas e iniciantes, testou a ideia de que o olhar entra em uma foto, percorre a imagem e sai. Nenhum dos dois grupos olhou as fotos desse jeito. Desse artigo foi lido apenas um trecho curto.
 
-Outros trabalhos mostram que as pessoas olham com frequência para rostos, pessoas e textos em uma foto. E, quando muitas pessoas cortaram 68 fotografias, elas seguiram a regra dos terços com mais constância do que as linhas-guia.
+[Outros trabalhos](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html) mostram que as pessoas olham com frequência para rostos, pessoas e textos em uma foto. E, quando [muitas pessoas cortaram 68 fotografias](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html), elas seguiram a regra dos terços com mais constância do que as linhas-guia.
 
 ## Para experimentar
 

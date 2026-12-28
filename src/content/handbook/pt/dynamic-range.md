@@ -38,9 +38,9 @@ Você também pode deixar que uma forma escura contra um céu claro continue esc
 
 ## O que os estudos encontraram
 
-Um estudo fez dois experimentos com 10 imagens, um com 22 pessoas e outro com 16. Muitas vezes, as imagens HDR comprimidas para uma tela comum não foram mais bem avaliadas que a melhor exposição única. As imagens mostradas com todo o seu alcance em uma tela HDR especial foram mais bem avaliadas que as de uma tela comum. Só foram lidos a página dos autores na internet e um relato curto em outro artigo.
+[Um estudo](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf) fez dois experimentos com 10 imagens, um com 22 pessoas e outro com 16. Muitas vezes, as imagens HDR comprimidas para uma tela comum não foram mais bem avaliadas que a melhor exposição única. As imagens mostradas com todo o seu alcance em uma tela HDR especial foram mais bem avaliadas que as de uma tela comum. Só foram lidos a página dos autores na internet e um relato curto em outro artigo.
 
-Esse outro artigo, de 2008, testou 14 modos de comprimir o alcance, em três cenas, com 20 pessoas. No julgamento de quanto o resultado parecia natural, os modos que tratam a imagem inteira por igual muitas vezes se saíram melhor que os que trabalham área por área. Em um estudo anterior, com 14 pessoas, os modos que trabalham área por área mostraram mais detalhes nas partes claras. As câmeras e os celulares mudaram desde então.
+[Esse outro artigo, de 2008](https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf), testou 14 modos de comprimir o alcance, em três cenas, com 20 pessoas. No julgamento da qualidade do resultado, os modos que tratam a imagem inteira por igual muitas vezes se saíram melhor que os que trabalham área por área. Em [um estudo anterior, com 14 pessoas](https://doi.org/10.1117/12.587782), os modos que trabalham área por área mostraram mais detalhes nas partes claras. As câmeras e os celulares mudaram desde então.
 
 ## Para experimentar
 

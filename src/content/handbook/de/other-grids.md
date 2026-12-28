@@ -33,7 +33,7 @@ Auf einem Foto kann der Block zeigen, wo ein großes Motiv Platz finden könnte:
 
 Es wurde keine Studie gefunden, die Viertel, Fünftel, musikalische Verhältnisse oder den Seitenkanon an Fotografien geprüft hat. Eine Ausnahme sind die Linien der Oktave, denn sie sind die Drittellinien, und die [Drittelregel](handbook:rule-of-thirds) wurde getestet.
 
-Zwei japanische Studien verwendeten einfache Figuren, die eine Linie in zwei Teile schneidet; gelesen wurden nur ihre Zusammenfassungen. 1996 brachten 53 Studierende und 49 Kindergartenkinder sechs Teilungen in eine Rangfolge, und beiden Gruppen gefielen gleiche Hälften am besten. Danach folgten bei den Studierenden 1:1,618 und 1:2,098, bei den Kindern 1:3,885. 1997 zogen 63 Studierende und 45 Kinder die Linie selbst, und wieder waren Hälften am häufigsten.
+Zwei japanische Studien verwendeten einfache Figuren, die eine Linie in zwei Teile schneidet; gelesen wurden nur ihre Zusammenfassungen. [1996 brachten 53 Studierende](https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en) und 49 Kindergartenkinder sechs Teilungen in eine Rangfolge, und beiden Gruppen gefielen gleiche Hälften am besten. Danach folgten bei den Studierenden 1:1,618 und 1:2,098, bei den Kindern 1:3,885. [1997 zogen 63 Studierende](https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en) und 45 Kinder die Linie selbst, und wieder waren Hälften am häufigsten.
 
 Charles Bouleau schrieb, dass Maler der Renaissance, unter ihnen Botticelli, Albertis Verhältnisse in Bildern verwendeten. So deutet er die Gemälde; gelesen wurden nur ein Auszug aus seinem Buch und ein Essay, der es zitiert. Auch van de Graafs Kanon ist eine Rekonstruktion, nämlich davon, wie frühe Drucker gearbeitet haben könnten.
 

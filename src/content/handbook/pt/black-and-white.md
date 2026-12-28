@@ -34,11 +34,11 @@ Os manuais das câmeras descrevem assim os filtros mais comuns:
 
 ## O que os estudos encontraram
 
-A cor ajuda as pessoas a reconhecer cenas. Em um estudo com 20 estudantes, fotos de cenas naturais foram mostradas por uma fração de segundo. Os estudantes as reconheceram melhor em cores do que em preto e branco. Em um segundo teste, com 33 pessoas, simplesmente notar uma foto quase apagada foi igualmente fácil com e sem cor.
+A cor ajuda as pessoas a reconhecer cenas. Em [um estudo com 20 estudantes](https://www.allpsych.uni-giessen.de/karl/pdf/31.recog.pdf), fotos de cenas naturais foram mostradas por uma fração de segundo. Os estudantes as reconheceram melhor em cores do que em preto e branco. Em um segundo teste, com 33 pessoas, simplesmente notar uma foto quase apagada foi igualmente fácil com e sem cor.
 
-Uma série posterior de cinco experimentos, com 20 a 36 pessoas em cada um, testou a memória. As fotos em cores foram mais lembradas do que as em preto e branco. Cenas em cores falsas não foram mais lembradas do que as em cinza. Dessa série, só foi lido o comunicado à imprensa.
+[Uma série posterior de cinco experimentos](https://doi.org/10.1037/0278-7393.28.3.509), com 20 a 36 pessoas em cada um, testou a memória. As fotos em cores foram mais lembradas do que as em preto e branco. Cenas em cores falsas não foram mais lembradas do que as em cinza. Dessa série, só foi lido o comunicado à imprensa.
 
-Dois estudos perguntaram o quanto as pessoas gostam de fotos com e sem cor. Em um deles, de 2023, as fotos agradáveis foram avaliadas como mais agradáveis em cores do que em cinza, e as desagradáveis, como mais desagradáveis. No outro, de 2019, as paisagens agradaram mais em cores do que em preto e branco. Só os resumos foram lidos, e eles não informam o número de pessoas.
+Dois estudos perguntaram o quanto as pessoas gostam de fotos com e sem cor. [Em um deles, de 2023](https://doi.org/10.3758/s13423-023-02357-4), as fotos agradáveis foram avaliadas como mais agradáveis em cores do que em cinza, e as desagradáveis, como mais desagradáveis. [No outro, de 2019](https://doi.org/10.3846/jeelm.2019.9805), as paisagens agradaram mais em cores do que em preto e branco. Só os resumos foram lidos, e eles não informam o número de pessoas.
 
 ## Para experimentar
 

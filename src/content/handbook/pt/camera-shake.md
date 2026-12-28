@@ -32,7 +32,7 @@ O tamanho também conta. Uma foto que parece nítida no celular pode mostrar tre
 
 ## O que se sabe sobre isso
 
-A norma que os fabricantes de câmeras usam para os seus “pontos” de estabilização mede a câmera em uma máquina que treme. Os autores registraram a trepidação de muitas pessoas para criar esse movimento. Eles observam que ela varia de pessoa para pessoa e, até na mesma pessoa, de uma situação para outra. O resultado é avaliado para uma foto do tamanho de um cartão-postal, então uma foto ampliada pode ganhar menos do que o número do folheto. A edição lida para este artigo é de 2014, e existe uma mais nova.
+A norma que os fabricantes de câmeras usam para os seus “pontos” de estabilização mede a câmera em uma máquina que treme. Os autores [registraram a trepidação de muitas pessoas](https://www.cipa.jp/image-stabilization/documents_e/DC-X011-2014_E.pdf) para criar esse movimento. Eles observam que ela varia de pessoa para pessoa e, até na mesma pessoa, de uma situação para outra. O resultado é avaliado para uma foto do tamanho de um cartão-postal, então uma foto ampliada pode ganhar menos do que o número do folheto. A edição lida para este artigo é de 2014, e existe uma mais nova.
 
 ## Para experimentar
 

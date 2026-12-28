@@ -32,11 +32,11 @@ Toutes les longues lignes ne mènent pas au sujet. Certaines traversent l’imag
 
 Les données sont peu nombreuses, et elles vont dans deux sens.
 
-Une étude a suivi le regard de 34 personnes devant des photos comportant des lignes directrices. Ces lignes avaient un effet mesurable sur l’attention accordée aux éléments principaux, surtout en présence d’un sujet bien identifiable. Ces photos ont aussi été regardées plus longtemps, et mieux notées pour la beauté et pour l’impression de direction. Seul le résumé de cette étude (abstract) a été lu pour cette page, et il ne dit pas quelle était l’ampleur des différences.
+Une étude a suivi [le regard de 34 personnes](https://bop.unibe.ch/JEMR/article/view/11513) devant des photos comportant des lignes directrices. Ces lignes avaient un effet mesurable sur l’attention accordée aux éléments principaux, surtout en présence d’un sujet bien identifiable. Ces photos ont aussi été regardées plus longtemps, et mieux notées pour la beauté et pour l’impression de direction. Seul le résumé de cette étude (abstract) a été lu pour cette page, et il ne dit pas quelle était l’ampleur des différences.
 
-Une autre étude, avec 30 personnes, spécialistes et débutants, a mis à l’épreuve l’idée que l’œil entre dans une photo, la parcourt et en ressort. Aucun des deux groupes ne regardait les photos de cette façon. Seul un court extrait de cet article a été lu.
+[Une autre étude, avec 30 personnes](https://soad.kmutt.ac.th/wp-content/uploads/2021/06/2021INTC3.pdf), spécialistes et débutants, a mis à l’épreuve l’idée que l’œil entre dans une photo, la parcourt et en ressort. Aucun des deux groupes ne regardait les photos de cette façon. Seul un court extrait de cet article a été lu.
 
-D’autres travaux montrent que, sur une photo, on regarde souvent les visages, les personnes et les textes. Et quand de nombreuses personnes ont recadré 68 photographies, elles ont suivi la règle des tiers de façon plus constante que les lignes directrices.
+[D’autres travaux](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html) montrent que, sur une photo, on regarde souvent les visages, les personnes et les textes. Et quand de nombreuses personnes [ont recadré 68 photographies](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html), elles ont suivi la règle des tiers de façon plus constante que les lignes directrices.
 
 ## À essayer
 

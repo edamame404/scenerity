@@ -34,11 +34,11 @@ Vuoto non significa per forza bianco o senza niente. Un muro scuro o delle nuvol
 
 ## Che cosa è emerso dagli studi
 
-Quando le persone hanno scelto tra diverse grandezze di una cosa nell’inquadratura, hanno preferito le cose piccole in piccolo, con più spazio intorno, e le cose grandi in grande. L’articolo su [quanto è grande il soggetto](handbook:subject-size) ne parla più a lungo.
+Quando le persone [hanno scelto tra diverse grandezze](https://lirias.kuleuven.be/retrieve/173050) di una cosa nell’inquadratura, hanno preferito le cose piccole in piccolo, con più spazio intorno, e le cose grandi in grande. L’articolo su [quanto è grande il soggetto](handbook:subject-size) ne parla più a lungo.
 
-Un altro studio ha mostrato a 30 persone dei motivi grigi creati al computer, da semplici a complessi. In media è piaciuta di più una complessità intermedia. La media nascondeva due gruppi: a 20 persone i motivi piacevano meno man mano che diventavano più complessi, a 10 piacevano di più. Erano motivi astratti, senza foto né soggetti.
+[Un altro studio](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) ha mostrato a 30 persone dei motivi grigi creati al computer, da semplici a complessi. In media è piaciuta di più una complessità intermedia. La media nascondeva due gruppi: a 20 persone i motivi piacevano meno man mano che diventavano più complessi, a 10 piacevano di più. Erano motivi astratti, senza foto né soggetti.
 
-In un terzo studio, persone reclutate online hanno ritagliato 68 fotografie. Riempire l’inquadratura con il soggetto andava insieme ai ritagli che sceglievano, ma gli autori non hanno considerato il risultato conclusivo. Di quel rapporto è stato letto solo il riassunto.
+In un terzo studio, persone reclutate online [hanno ritagliato 68 fotografie](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html). Riempire l’inquadratura con il soggetto andava insieme ai ritagli che sceglievano, ma gli autori non hanno considerato il risultato conclusivo. Di quel rapporto è stato letto solo il riassunto.
 
 ## Da provare
 

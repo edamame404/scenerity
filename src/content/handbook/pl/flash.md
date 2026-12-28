@@ -35,9 +35,9 @@ Niektóre lampy potrafią bardzo szybko migotać, gdy szczelina migawki przesuwa
 
 ## Co o tym wiadomo
 
-W jednym badaniu sfotografowano 10 osób w sześciu rodzajach światła, w tym z lampą wbudowaną w aparat. Oglądający uznali je za najatrakcyjniejsze w świetle lampy w skrzynce z tkaniny (softbox), padającym z góry pod kątem 45 stopni, a za najmniej atrakcyjne przy lampie dokładnie nad głową. Przeczytano tylko streszczenie, a nie ma w nim wyniku dla lampy błyskowej.
+[W jednym badaniu sfotografowano 10 osób](https://doi.org/10.1097/iop.0000000000002110) w sześciu rodzajach światła, w tym z lampą wbudowaną w aparat. Oglądający uznali je za najatrakcyjniejsze w świetle lampy w skrzynce z tkaniny (softbox), padającym z góry pod kątem 45 stopni, a za najmniej atrakcyjne przy lampie dokładnie nad głową. Przeczytano tylko streszczenie, a nie ma w nim wyniku dla lampy błyskowej.
 
-W badaniu 14 gatunków ryb błyski miały niewielki wpływ, nie większy niż sama obecność ludzi w pobliżu. Silnym stresem było dla ryb branie ich do rąk. W innym badaniu zachowanie jaszczurek nie zmieniło się po błysku, ale po dźwięku migawki rzadziej dawały sobie nawzajem sygnały. Przeczytano tylko streszczenia. Nie znaleziono kontrolowanego badania wpływu błysku na ptaki.
+W [badaniu 14 gatunków ryb](https://pmc.ncbi.nlm.nih.gov/articles/PMC6345839/) błyski miały niewielki wpływ, nie większy niż sama obecność ludzi w pobliżu. Silnym stresem było dla ryb branie ich do rąk. [W innym badaniu](https://doi.org/10.1093/czoolo/57.1.77) samice jaszczurek jednego gatunku nie zmieniły zachowania po błysku, ale po dźwięku migawki rzadziej dawały sobie nawzajem sygnały. Przeczytano tylko streszczenia. Nie znaleziono kontrolowanego badania wpływu błysku na ptaki.
 
 ## Co wypróbować
 

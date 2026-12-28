@@ -41,7 +41,7 @@ Manche Kameras lassen die Blende offen, während Sie den Bildausschnitt wählen.
 
 ## Was Studien ergeben haben
 
-In einer Studie bewerteten 32 Menschen 339 Fotos mit geringer, mittlerer oder großer Schärfentiefe. Bei zwei von fünf Arten von Fotos machte sie einen klaren Unterschied dafür, wie schön ein Foto wirkte: Eine mittlere Schärfentiefe wurde bei Tieren niedriger und bei Sport höher bewertet. Bei der Gesamtqualität schnitten Fotos mit großer Schärfentiefe höher ab.
+[In einer Studie](https://repository.tudelft.nl/file/File_c73ead22-e75c-4f1d-8b93-c0add050fbd9) bewerteten 32 Menschen 339 Fotos mit geringer, mittlerer oder großer Schärfentiefe. Bei zwei von fünf Arten von Fotos machte sie einen klaren Unterschied dafür, wie schön ein Foto wirkte: Eine mittlere Schärfentiefe wurde bei Tieren niedriger und bei Sport höher bewertet. Bei der Gesamtqualität schnitten Fotos mit großer Schärfentiefe höher ab.
 
 Zu der Sammlung gehörten auch 24 arrangierte Fotos, aufgenommen mit f/2, f/6.3 und f/22. Dort machte die Blende einen klaren Unterschied, der von Szene zu Szene anders ausfiel.
 

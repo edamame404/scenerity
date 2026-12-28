@@ -35,7 +35,7 @@ W serii też są przerwy. Przy 12 zdjęciach na sekundę i czasie 1/500 migawka 
 
 ## Co wykazały badania
 
-Jedno badanie dotyczyło wybierania spośród zdjęć tej samej twarzy. 102 studentów i studentek wybierało zdjęcia profilowe z 12 własnych i z 12 zdjęć nieznajomej osoby. Potem inni ludzie oceniali te zdjęcia w internecie: 160 osób w pierwszym eksperymencie i 432 w drugim.
+[Jedno badanie](https://doi.org/10.1186/s41235-017-0058-3) dotyczyło wybierania spośród zdjęć tej samej twarzy. 102 studentów i studentek wybierało zdjęcia profilowe z 12 własnych i z 12 zdjęć nieznajomej osoby. Potem inni ludzie oceniali te zdjęcia w internecie: 160 osób w pierwszym eksperymencie i 432 w drugim.
 
 Zdjęcia wybrane przez kogoś nieznajomego robiły korzystniejsze wrażenie niż te, które ludzie sami wybrali spośród swoich. W pierwszym eksperymencie dotyczyło to tylko zdjęć do serwisów zawodowych. W drugim dotyczyło wrażenia, że ktoś budzi zaufanie i jest kompetentny, a w atrakcyjności nie było wyraźnej różnicy. Badanie nie obejmowało serii zdjęć ani motywów w ruchu.
 

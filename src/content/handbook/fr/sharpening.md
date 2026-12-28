@@ -40,7 +40,7 @@ Beaucoup d’appareils accentuent un JPEG avant même que vous le voyiez. Leurs 
 
 ## Ce que l’on en sait
 
-Dans une étude, 15 personnes ont regardé six images : trois contours simples et trois scènes. Elles augmentaient le contraste le long des contours aussi loin que possible, avant que cela leur paraisse un défaut. Les réponses de deux personnes ont été écartées parce qu’elles variaient trop. Les autres supportaient le moins bien les halos de largeur moyenne, et mieux les halos très fins ou très larges. Leurs limites différaient beaucoup d’une personne à l’autre.
+[Dans une étude](https://www.cl.cam.ac.uk/~rkm38/pdfs/trentacoste12countershading.pdf), 15 personnes ont regardé six images : trois contours simples et trois scènes. Elles augmentaient le contraste le long des contours aussi loin que possible, avant que cela leur paraisse un défaut. Les réponses de deux personnes ont été écartées parce qu’elles variaient trop. Les autres supportaient le moins bien les halos de largeur moyenne, et mieux les halos très fins ou très larges. Leurs limites différaient beaucoup d’une personne à l’autre.
 
 Les auteurs signalent aussi qu’un halo qui passait bien peut devenir gênant quand l’image est réduite ou regardée à une autre distance. Ils présentent leur résultat comme une règle approximative, tant que davantage d’images n’ont pas été testées.
 

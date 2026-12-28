@@ -34,11 +34,11 @@ Instrukcje aparatów opisują typowe filtry tak:
 
 ## Co wykazały badania
 
-Kolor pomaga ludziom rozpoznawać sceny. W badaniu z udziałem 20 studentów pokazywano zdjęcia przyrody przez ułamek sekundy. Studenci lepiej rozpoznawali je w kolorze niż w czerni i bieli. W drugim teście, z udziałem 33 osób, samo zauważenie słabo widocznego zdjęcia było tak samo łatwe z kolorem i bez niego.
+Kolor pomaga ludziom rozpoznawać sceny. W [badaniu z udziałem 20 studentów](https://www.allpsych.uni-giessen.de/karl/pdf/31.recog.pdf) pokazywano zdjęcia przyrody przez ułamek sekundy. Studenci lepiej rozpoznawali je w kolorze niż w czerni i bieli. W drugim teście, z udziałem 33 osób, samo zauważenie słabo widocznego zdjęcia było tak samo łatwe z kolorem i bez niego.
 
-Późniejsza seria pięciu eksperymentów, po 20 do 36 osób w każdym, sprawdzała pamięć. Kolorowe zdjęcia zapamiętywano lepiej niż czarno-białe. Scen w fałszywych kolorach nie zapamiętywano lepiej niż szarych. O tej serii przeczytano tylko informację prasową.
+[Późniejsza seria pięciu eksperymentów](https://doi.org/10.1037/0278-7393.28.3.509), po 20 do 36 osób w każdym, sprawdzała pamięć. Kolorowe zdjęcia zapamiętywano lepiej niż czarno-białe. Scen w fałszywych kolorach nie zapamiętywano lepiej niż szarych. O tej serii przeczytano tylko informację prasową.
 
-W dwóch badaniach pytano, jak podobają się ludziom zdjęcia z kolorem i bez niego. W jednym, z 2023 roku, przyjemne zdjęcia oceniano w kolorze jako przyjemniejsze niż w szarości, a nieprzyjemne jako bardziej nieprzyjemne. W drugim, z 2019 roku, krajobrazy podobały się bardziej w kolorze niż w czerni i bieli. Przeczytano tylko streszczenia, a nie podano w nich liczby osób.
+W dwóch badaniach pytano, jak podobają się ludziom zdjęcia z kolorem i bez niego. [W jednym, z 2023 roku](https://doi.org/10.3758/s13423-023-02357-4), przyjemne zdjęcia oceniano w kolorze jako przyjemniejsze niż w szarości, a nieprzyjemne jako bardziej nieprzyjemne. [W drugim, z 2019 roku](https://doi.org/10.3846/jeelm.2019.9805), krajobrazy podobały się bardziej w kolorze niż w czerni i bieli. Przeczytano tylko streszczenia, a nie podano w nich liczby osób.
 
 ## Co wypróbować
 

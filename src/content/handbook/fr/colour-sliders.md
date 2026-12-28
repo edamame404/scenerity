@@ -35,11 +35,11 @@ Le logiciel choisit d’après la couleur et ne sait pas ce qu’est un objet. U
 
 ## Ce que l’on en sait
 
-Dans une étude de 1995, dix personnes ont noté des photos de scènes naturelles dont les couleurs avaient été modifiées. Quand on décalait les teintes, les notes de qualité et de naturel baissaient dès que l’on s’écartait de l’original. L’intensité des couleurs comptait moins. Les gens préféraient légèrement des versions plus colorées, alors qu’elles leur paraissaient un peu artificielles.
+Dans [une étude de 1995](https://doi.org/10.1117/12.207555), dix personnes ont noté des photos de scènes naturelles dont les couleurs avaient été modifiées. Quand on décalait les teintes, les notes de qualité et de naturel baissaient dès que l’on s’écartait de l’original. L’intensité des couleurs comptait moins. Les gens préféraient légèrement des versions plus colorées, alors qu’elles leur paraissaient un peu artificielles.
 
-Une deuxième étude de la même année a trouvé le même écart entre ce qui plaît et ce qui paraît naturel. Il se réduisait quand les images étaient plus sombres. Dans une troisième, de 1997, les gens ont de nouveau préféré un peu plus de couleur que dans l’original.
+[Une deuxième étude](https://doi.org/10.2352/cic.1995.3.1.art00037) de la même année a trouvé le même écart entre ce qui plaît et ce qui paraît naturel. Il se réduisait quand les images étaient plus sombres. [Dans une troisième, de 1997](https://pure.tue.nl/ws/files/1539825/621989.pdf), les gens ont de nouveau préféré un peu plus de couleur que dans l’original.
 
-Dans une étude de 2023, des personnes ont noté des photos du quotidien en pleine couleur, en gris et avec moitié moins de couleur. Les photos agréables ont été jugées les plus agréables en pleine couleur. Les photos désagréables ont été moins bien notées en couleur qu’en gris, mais mieux en pleine couleur qu’avec moitié moins de couleur.
+Dans [une étude de 2023](https://doi.org/10.3758/s13423-023-02357-4), des personnes ont noté des photos du quotidien en pleine couleur, en gris et avec moitié moins de couleur. Les photos agréables ont été jugées les plus agréables en pleine couleur. Les photos désagréables ont été moins bien notées en couleur qu’en gris, mais mieux en pleine couleur qu’avec moitié moins de couleur.
 
 Seuls les résumés de ces quatre études ont été lus. Ils ne parlent ni de préréglages ni d’ombres teintées.
 

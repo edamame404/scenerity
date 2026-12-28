@@ -40,11 +40,11 @@ A spiral stair rises as it turns, like a spring (the exact word is a helix). See
 
 ## What is known about it
 
-In an online study, 118 people rated the beauty of 15 drawn spirals. Tastes differed, and the authors found three groups: 33 people preferred even spirals, 45 preferred golden and other fast-growing ones, and 40 made less difference between them.
+[In an online study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 118 people rated the beauty of 15 drawn spirals. Tastes differed, and the authors found three groups: 33 people preferred even spirals, 45 preferred golden and other fast-growing ones, and 40 made less difference between them.
 
-In a second test, 79 people chose between three spirals in pairs. The even, the growing and the golden one came first about equally often.
+[In a second test](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 79 people chose between three spirals in pairs. The even, the growing and the golden one came first about equally often.
 
-These were bare lines on a white ground. An online survey from 2021 tried the golden spiral as a guide for arranging photos. The versions made with it were not preferred to those made without the golden ratio. Only its summary (abstract) was read. No study was found on photos of real spirals.
+These were bare lines on a white ground. [An online survey from 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) tried the golden spiral as a guide for arranging photos. The versions made with it were not preferred to those made without the golden ratio. Only its summary (abstract) was read. No study was found on photos of real spirals.
 
 ## Things to try
 

@@ -37,11 +37,11 @@ A shadow can carry a photo without the thing that made it. It turns the thing in
 
 ## What studies found
 
-In one experiment 18 people looked at photos of plain cubes and said whether each one was real or made by a computer. All were real. With harder shadows the answers were close to guessing, and with the softest ones more photos were called real.
+[In one experiment 18 people](https://techreports.cs.unc.edu/papers/03-031.pdf) looked at photos of plain cubes and said whether each one was real or made by a computer. All were real. With harder shadows the answers were close to guessing, and with the softest ones more photos were called real.
 
-In another study 67 students looked at small patches. When one side was darker, they mostly took a sharp edge for the border of an object and a blurred one for a shadow.
+[In another study 67 students](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) looked at small patches. When one side was darker, they mostly took a sharp edge for the border of an object and a blurred one for a shadow.
 
-A third study followed the eyes of 31 people looking at seven photos. In a photo with a person and the large shadow of a tower, their eyes stopped on the shadow more often than on the person. In the other photos the result varied.
+[A third study](https://hrcak.srce.hr/305501) followed the eyes of 31 people looking at seven photos. In a photo with a person and the large shadow of a tower, their eyes stopped on the shadow more often than on the person. In the other photos the result varied.
 
 ## Things to try
 

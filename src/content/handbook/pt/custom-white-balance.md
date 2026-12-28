@@ -32,13 +32,13 @@ Uma cartela de cores tem muitos quadradinhos de cores conhecidas. Você a fotogr
 - Uma leitura serve para uma luz. Com [luz mista](handbook:mixed-light) (uma lâmpada e uma janela no mesmo quadro), a outra luz conserva o seu tom.
 - A cor de um pôr do sol ou de uma vela também é retirada. Outro [balanço de brancos](handbook:white-balance) pode mantê-la.
 
-Com [arquivos RAW](handbook:raw-and-jpeg), você pode fotografar o cartão uma vez e clicar nele depois, na edição. Um JPEG dá menos margem. Um estudo de 2019, do qual só o resumo foi lido, explica por quê: depois do balanço de brancos, a câmera muda as cores outra vez, e isso é difícil de desfazer.
+Com [arquivos RAW](handbook:raw-and-jpeg), você pode fotografar o cartão uma vez e clicar nele depois, na edição. Um JPEG dá menos margem. [Um estudo de 2019](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html), do qual só o resumo foi lido, explica por quê: depois do balanço de brancos, a câmera muda as cores outra vez, e isso é difícil de desfazer.
 
 ## O que os estudos encontraram
 
-Em um estudo de 2025 com 20 pessoas, descrito em [balanço de brancos](handbook:white-balance), as fotos com a cor ajustada a olho foram consideradas mais naturais do que as corrigidas com uma cartela de cores em 72% das comparações.
+Em um [estudo de 2025 com 20 pessoas](https://arxiv.org/html/2504.05623v2), descrito em [balanço de brancos](handbook:white-balance), as fotos com a cor ajustada a olho foram consideradas mais naturais do que as corrigidas com uma cartela de cores em 72% das comparações.
 
-Um estudo de 2022 fotografou pedaços de silicone colorido com uma única câmera Nikon. Em uma caixa com luz uniforme (caixa de luz), as cores ficaram mais longe das medidas depois da calibração com um cartão cinza do que sem ela. O artigo não diz que as fotos sem cartão usaram o modo automático.
+[Um estudo de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) fotografou pedaços de silicone colorido com uma única câmera Nikon. Em uma caixa com luz uniforme (caixa de luz), as cores ficaram mais longe das medidas depois da calibração com um cartão cinza do que sem ela. O artigo não diz que as fotos sem cartão usaram o modo automático.
 
 ## Para experimentar
 

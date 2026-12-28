@@ -44,9 +44,9 @@ Ta sama liczba może dać różny wygląd w dwóch aparatach. Nie znaleziono tes
 
 ## Co wykazały badania
 
-Praca z 1936 roku przytacza Irwina Priesta, który zaproponował skalę miredów: w najlepszych warunkach oglądania różnicę 1 mireda da się ledwie dostrzec, i to bez pewności. Chodziło o kolor światła. Istnieją testy z całymi zdjęciami, ale żadnego nie udało się otworzyć na potrzeby tego artykułu.
+[Praca z 1936 roku](https://nvlpubs.nist.gov/nistpubs/jres/17/jresv17n5p771_A1b.pdf) przytacza [Irwina Priesta](https://doi.org/10.1364/JOSA.23.000041), który zaproponował skalę miredów: w najlepszych warunkach oglądania różnicę 1 mireda da się ledwie dostrzec, i to bez pewności. Chodziło o kolor światła. Istnieją testy z całymi zdjęciami, ale żadnego nie udało się otworzyć na potrzeby tego artykułu.
 
-W 2025 roku badacze z firmy Samsung sfotografowali wzornik barw czterema aparatami w telefonach. Nieprzetworzone wartości dla tego samego światła różniły się między aparatami. Po przeliczeniu na wspólną skalę barw większość różnicy zniknęła. Ustawień w kelwinach nie porównywano.
+W 2025 roku [badacze z firmy Samsung](https://arxiv.org/html/2507.01342v2) sfotografowali wzornik barw czterema aparatami w dwóch telefonach. Nieprzetworzone wartości dla tego samego światła różniły się między aparatami. Gdy każdy aparat zastosował własny balans bieli, a wartości przeliczono na wspólną skalę barw, większość różnicy zniknęła. Ustawień w kelwinach nie porównywano.
 
 ## Co wypróbować
 

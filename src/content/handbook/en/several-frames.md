@@ -32,9 +32,9 @@ One finished picture can be built from two or more shots. Sometimes you see that
 
 ## What studies found
 
-In two experiments, with 22 and 16 people, HDR pictures squeezed to fit an ordinary screen were often rated no better than the best single exposure. Only a short report and the authors’ web page were read. More about this study is in [dynamic range](handbook:dynamic-range).
+[In two experiments](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf), people rated HDR pictures and single exposures. In the first, with 22 people, HDR pictures squeezed to fit an ordinary screen were often rated no better than the best single exposure. The second, with 16 people, did not test squeezed pictures. Only a short report and the authors’ web page were read. More about this study is in [dynamic range](handbook:dynamic-range).
 
-A study from 2014 asked which version looked closer to the scene itself. It found no statistical evidence that people preferred the squeezed HDR pictures to a single exposure, although these usually show more detail. Only its summary was read, and it does not say how many people took part. Methods for joining shots have changed since both studies.
+[A study from 2014](https://hal.science/hal-01160440) asked which version looked closer to the scene itself. It found no statistical evidence that people preferred the squeezed HDR pictures to a single exposure, although these usually show more detail. Only its summary was read, and it does not say how many people took part. Methods for joining shots have changed since both studies.
 
 ## Things to try
 

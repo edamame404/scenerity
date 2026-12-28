@@ -37,11 +37,11 @@ Un’ombra può reggere una foto senza la cosa che la proietta. Trasforma quella
 
 ## Che cosa è emerso dagli studi
 
-In un esperimento 18 persone hanno guardato foto di semplici cubi e hanno detto se ciascuna era vera o fatta al computer. Erano tutte vere. Con le ombre più dure le risposte erano quasi come tirate a caso, e con quelle più morbide un numero maggiore di foto è stato giudicato vero.
+[In un esperimento 18 persone](https://techreports.cs.unc.edu/papers/03-031.pdf) hanno guardato foto di semplici cubi e hanno detto se ciascuna era vera o fatta al computer. Erano tutte vere. Con le ombre più dure le risposte erano quasi come tirate a caso, e con quelle più morbide un numero maggiore di foto è stato giudicato vero.
 
-In un altro studio 67 studenti hanno guardato piccole zone di immagine. Quando un lato era più scuro, per lo più hanno preso un bordo netto per il confine di un oggetto e uno sfocato per un’ombra.
+[In un altro studio 67 studenti](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) hanno guardato piccole zone di immagine. Quando un lato era più scuro, per lo più hanno preso un bordo netto per il confine di un oggetto e uno sfocato per un’ombra.
 
-Un terzo studio ha seguito gli occhi di 31 persone che guardavano sette foto. In una foto con una persona e la grande ombra di una torre, gli occhi si sono fermati più spesso sull’ombra che sulla persona. Nelle altre foto il risultato variava.
+[Un terzo studio](https://hrcak.srce.hr/305501) ha seguito gli occhi di 31 persone che guardavano sette foto. In una foto con una persona e la grande ombra di una torre, gli occhi si sono fermati più spesso sull’ombra che sulla persona. Nelle altre foto il risultato variava.
 
 ## Da provare
 

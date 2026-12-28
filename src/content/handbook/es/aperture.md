@@ -41,7 +41,7 @@ Algunas cámaras mantienen el objetivo abierto mientras encuadras, así que la p
 
 ## Qué encontraron los estudios
 
-En un estudio, 32 personas puntuaron 339 fotos con una profundidad de campo pequeña, media o grande. La profundidad supuso una diferencia clara en lo bella que parecía una foto en dos de los cinco tipos de fotos: una profundidad media recibió puntuaciones más bajas en las de animales y más altas en las de deporte. En calidad general, las fotos con mucha profundidad recibieron puntuaciones más altas.
+[En un estudio](https://repository.tudelft.nl/file/File_c73ead22-e75c-4f1d-8b93-c0add050fbd9), 32 personas puntuaron 339 fotos con una profundidad de campo pequeña, media o grande. La profundidad supuso una diferencia clara en lo bella que parecía una foto en dos de los cinco tipos de fotos: una profundidad media recibió puntuaciones más bajas en las de animales y más altas en las de deporte. En calidad general, las fotos con mucha profundidad recibieron puntuaciones más altas.
 
 El conjunto incluía también 24 fotos preparadas, hechas a f/2, f/6,3 y f/22. En ellas la abertura supuso una diferencia clara, que cambiaba de una escena a otra.
 

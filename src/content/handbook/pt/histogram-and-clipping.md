@@ -39,7 +39,7 @@ Alguns fotógrafos dão o máximo de luz que conseguem sem perder as partes clar
 
 ## O que os estudos encontraram
 
-Em um estudo, 24 pessoas julgaram 50 fotos de 10 cenas como escuras demais, corretas ou claras demais. Quanto mais pixels no valor máximo uma foto tinha, mais vezes as pessoas diziam que ela era clara demais. Com os pixels pretos, a relação era mais fraca. Os autores escreveram que o histograma sozinho não dá informação suficiente sobre a exposição de uma foto.
+[Em um estudo, 24 pessoas](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) julgaram 50 fotos de 10 cenas como escuras demais, corretas ou claras demais. Quanto mais pixels no valor máximo uma foto tinha, mais vezes as pessoas diziam que ela era clara demais. Com os pixels pretos, a relação era mais fraca. Os autores escreveram que o histograma sozinho não dá informação suficiente sobre a exposição de uma foto.
 
 ## Para experimentar
 

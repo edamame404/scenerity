@@ -47,11 +47,11 @@ Stellen Sie das Motiv vor etwas viel Helleres, zum Beispiel den Himmel, und stel
 
 ## Was Studien ergeben haben
 
-In einer Studie achteten acht Studierende auf Tiere oder Fahrzeuge in Fotos, die kurz aufblitzten, und acht andere betrachteten dieselben Fotos einfach. Bekam das gesuchte Ding mehr Kontrast und sein Hintergrund weniger, wurde es häufiger bemerkt und häufiger angeschaut. Die umgekehrte Änderung hatte wenig Wirkung. Bei acht weiteren Studierenden zog auch eine Kontraständerung abseits aller Gegenstände den Blick an, aber weniger als die Gegenstände.
+[In einer Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC3758209/) achteten acht Studierende auf Tiere oder Fahrzeuge in Fotos, die kurz aufblitzten, und acht andere betrachteten dieselben Fotos einfach. Bekam das gesuchte Ding mehr Kontrast und sein Hintergrund weniger, wurde es häufiger bemerkt und häufiger angeschaut. Die umgekehrte Änderung hatte wenig Wirkung. Bei acht weiteren Studierenden zog auch eine Kontraständerung abseits aller Gegenstände den Blick an, aber weniger als die Gegenstände.
 
-In einer anderen Studie waren Bilder etwa eine Dreißigstelsekunde lang zu sehen, und die Aufgabe war, ein Tier oder etwas Essbares zu entdecken. Ohne Farbe änderte sich das durchschnittliche Ergebnis sehr wenig. Manche Menschen wurden etwas ungenauer, und bei Essbarem dauerte es etwas länger.
+[In einer anderen Studie](https://doi.org/10.1016/s0042-6989%2800%2900083-3) wurden Menschen und Affen Bilder etwa eine Dreißigstelsekunde lang gezeigt, und die Aufgabe war, ein Tier oder etwas Essbares zu entdecken. Ohne Farbe änderte sich das durchschnittliche Ergebnis sehr wenig. Manche Menschen wurden etwas ungenauer, und bei Essbarem dauerte es etwas länger.
 
-Eine dritte ergab, dass die Augen früher und häufiger zu scharfen Teilen eines Fotos gehen als zu unscharfen. War die Aufgabe, einen scharfen oder einen unscharfen Bereich zu finden, wurde der unscharfe schneller gefunden (mehr dazu unter [Hinzugefügte Unschärfe](handbook:blur-and-vignette)). Von den beiden letzten wurden nur die Zusammenfassungen gelesen, und darin steht nicht, wie viele Menschen teilnahmen.
+[Eine dritte](https://doi.org/10.1037/a0029877) ergab, dass die Augen früher und häufiger zu scharfen Teilen eines Fotos gehen als zu unscharfen. War die Aufgabe, einen scharfen oder einen unscharfen Bereich zu finden, wurde der unscharfe schneller gefunden (mehr dazu unter [Hinzugefügte Unschärfe](handbook:blur-and-vignette)). Von den beiden letzten wurden nur die Zusammenfassungen gelesen, und darin steht nicht, wie viele Menschen teilnahmen.
 
 ## Zum Ausprobieren
 

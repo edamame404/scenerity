@@ -42,7 +42,7 @@ La correction est une consigne, et un autre réglage doit l’exécuter.
 
 ## Ce que les études ont trouvé
 
-Dans une étude avec 24 personnes, 10 scènes ont été photographiées chacune à cinq niveaux de luminosité. Les scènes avec une forte lumière derrière le sujet sont celles qui ont été jugées correctes le moins souvent. Ce que la même étude a trouvé sur la luminosité moyenne se trouve dans l’article sur l’[exposition](handbook:exposure).
+Dans [une étude avec 24 personnes](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf), 10 scènes ont été photographiées chacune à cinq niveaux de luminosité. Les scènes avec une forte lumière derrière le sujet sont celles qui ont été jugées correctes le moins souvent. Ce que la même étude a trouvé sur la luminosité moyenne se trouve dans l’article sur l’[exposition](handbook:exposure).
 
 ## À essayer
 

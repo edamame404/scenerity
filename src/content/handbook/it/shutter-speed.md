@@ -35,9 +35,9 @@ Di nessuna foto di questo sito si sa che sia stata fatta in uno di questi due mo
 
 ## Che cosa è emerso dagli studi
 
-Una foto può dare un senso di movimento. In tre esperimenti con 77 persone (alcune sono state escluse dai risultati), i partecipanti guardavano foto di persone, animali e veicoli che si muovevano in una direzione. Subito dopo vedevano più spesso dei punti in movimento spostarsi nella direzione opposta, come succede dopo aver guardato un movimento reale. Lo studio non ha confrontato foto congelate e foto mosse.
+Una foto può dare un senso di movimento. In [tre esperimenti con 77 persone](https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_huk_boroditsky2008.pdf) (alcune sono state escluse dai risultati), i partecipanti guardavano foto di persone, animali e veicoli che si muovevano in una direzione. Subito dopo vedevano più spesso dei punti in movimento spostarsi nella direzione opposta, come succede dopo aver guardato un movimento reale. Lo studio non ha confrontato foto congelate e foto mosse.
 
-In uno studio con un videogioco di corse, 49 persone hanno giocato con e senza un effetto mosso aggiunto e hanno valutato la velocità. L’effetto mosso non ha cambiato in modo evidente quanto la corsa sembrava loro veloce. In un piccolo esperimento di laboratorio con tre persone, un motivo in movimento sfocato sembrava più veloce di uno nitido. Nei disegni, gli oggetti con linee di velocità sono stati giudicati più veloci di quelli senza, in esperimenti con 25 e 30 persone.
+In uno [studio con un videogioco di corse](https://people.csail.mit.edu/lavanya/PDF/sharanetal13_MIG.pdf), 49 persone hanno giocato con e senza un effetto mosso aggiunto e hanno valutato la velocità. L’effetto mosso non ha cambiato in modo evidente quanto la corsa sembrava loro veloce. In [un piccolo esperimento di laboratorio](https://pmc.ncbi.nlm.nih.gov/articles/PMC2792706/) con tre persone, un motivo in movimento sfocato sembrava più veloce di uno nitido. Nei disegni, gli oggetti con linee di velocità sono stati giudicati più veloci di quelli senza, in [esperimenti con 25 e 30 persone](https://pmc.ncbi.nlm.nih.gov/articles/PMC11720975/).
 
 Non è stato trovato nessuno studio che verifichi se l’effetto mosso faccia sembrare più veloce ciò che si vede in una foto.
 

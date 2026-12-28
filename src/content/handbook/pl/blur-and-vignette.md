@@ -32,9 +32,9 @@ Zwykle można ustawić wielkość, kształt i miękkość granicy. Przy miękkie
 
 ## Co o tym wiadomo
 
-To, jak wzrok reaguje na rozmycie, badano na fotografiach. W pracy z 2013 roku ludzie szybciej i częściej patrzyli na miejsce ostre niż na rozmyte, nawet gdy proszono ich, żeby na oba patrzyli tak samo. Gdy zadaniem było znalezienie miejsca ostrego lub rozmytego, rozmyte znajdowali szybciej. Autorzy wnioskują, że zależy to od tego, czego człowiek szuka. Na potrzeby tej strony przeczytano tylko streszczenie i nie ma w nim liczby uczestników.
+To, jak wzrok reaguje na rozmycie, badano na fotografiach. W [pracy z 2013 roku](https://doi.org/10.1037/a0029877) ludzie szybciej i częściej patrzyli na miejsce ostre niż na rozmyte, nawet gdy proszono ich, żeby na oba patrzyli tak samo. Gdy zadaniem było znalezienie miejsca ostrego lub rozmytego, rozmyte znajdowali szybciej. Autorzy wnioskują, że zależy to od tego, czego człowiek szuka. Na potrzeby tej strony przeczytano tylko streszczenie i nie ma w nim liczby uczestników.
 
-Wspomniany wyżej tryb aparatu w telefonie jego twórcy sprawdzili z udziałem 6 osób na 64 zdjęciach. Wszystkie osoby wolały go od dwóch starszych metod użytych w teście.
+Wspomniany wyżej tryb aparatu w telefonie [jego twórcy sprawdzili](https://ar5iv.labs.arxiv.org/html/1806.04171) z udziałem 6 osób na 64 zdjęciach. Wszystkie osoby wolały go od dwóch starszych metod użytych w teście.
 
 Nie znaleziono badania, w którym zmierzono by, gdzie ludzie patrzą przy ciemniejszych rogach. Rada, że winieta prowadzi wzrok do środka, pochodzi z praktyki.
 

@@ -34,7 +34,7 @@ La taille à laquelle une chose est enregistrée peut s’écrire avec un nombre
 
 ## Ce que l’on en sait
 
-La minceur de la tranche nette et la perte de lumière découlent de l’optique. Une courte recherche n’a trouvé aucune étude qui compare des gros plans de petites choses avec des cadrages plus larges. Deux études s’en approchent. Les gens avaient tendance à préférer les petits objets quand ils étaient petits dans le cadre ([taille du sujet dans l’image](handbook:subject-size)). Des visages photographiés de très près ont été notés un peu plus bas que les mêmes visages pris de plus loin ([distance et focale](handbook:distance-and-focal-length)).
+La minceur de la tranche nette et la perte de lumière découlent de l’optique. Une courte recherche n’a trouvé aucune étude qui compare des gros plans de petites choses avec des cadrages plus larges. Deux études s’en approchent. Les gens avaient tendance à [préférer les petits objets](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf) quand ils étaient petits dans le cadre ([taille du sujet dans l’image](handbook:subject-size)). [Des visages photographiés de très près](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) ont été notés un peu plus bas que les mêmes visages pris de plus loin ([distance et focale](handbook:distance-and-focal-length)).
 
 Pour les photos présentées ici, la distance n’est pas connue, et on n’en connaît aucune qui soit en grandeur nature.
 

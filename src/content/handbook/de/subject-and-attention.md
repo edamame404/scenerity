@@ -33,13 +33,13 @@ Manche Dinge ziehen den Blick eher an (Blickfang): Gesichter, Menschen, Tiere, W
 
 ## Was Studien ergeben haben
 
-In einer Studie sahen sich 15 Menschen 1003 Fotos an, jedes drei Sekunden lang. Etwa 10 Prozent der Stellen, an denen ihr Blick haltmachte, lagen auf Gesichtern und 11 Prozent auf Schrift. Sie schauten auch auf Tiere, Autos und Hände. Die Mitte zog sie stark an: 40 Prozent der Haltepunkte lagen in den mittleren 11 Prozent des Bildes. Der erste Haltepunkt bei jedem Foto wurde nicht mitgezählt.
+[In einer Studie](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf) sahen sich 15 Menschen 1003 Fotos an, jedes drei Sekunden lang. Etwa 10 Prozent der Stellen, an denen ihr Blick haltmachte, lagen auf Gesichtern und 11 Prozent auf Schrift. Sie schauten auch auf Tiere, Autos und Hände. Die Mitte zog sie stark an: 40 Prozent der Haltepunkte lagen in den mittleren 11 Prozent des Bildes. Der erste Haltepunkt bei jedem Foto wurde nicht mitgezählt.
 
-Kontrast erklärt das nur zum Teil. 2017 sahen sich 65 Menschen 40 Fotos an, um sie sich einzuprägen. Andere hatten bewertet, wie viel Bedeutung in jedem kleinen Bildstück steckt. Die Karten daraus stimmten besser mit den Haltepunkten des Blicks überein als Karten des Kontrasts, und zwar vom ersten Haltepunkt an.
+Kontrast erklärt das nur zum Teil. [2017 sahen sich 65 Menschen](https://viscoglab.ucdavis.edu/sites/g/files/dgvnsk12381/files/inline-files/hendersonhayesnhbreprint.pdf) 40 Fotos an, um sie sich einzuprägen. Andere hatten bewertet, wie viel Bedeutung in jedem kleinen Bildstück steckt. Die Karten daraus stimmten besser mit den Haltepunkten des Blicks überein als Karten des Kontrasts, und zwar vom ersten Haltepunkt an.
 
-Ein anderes Team stellte fest, dass Menschen in mehr als 80 Prozent der Fälle innerhalb der ersten zwei Haltepunkte auf ein Gesicht schauten. In einer späteren Studie wurden Gesichter 16,6-mal und Schrift 11,1-mal so oft angeschaut wie ähnliche Bereiche von gleicher Größe und Lage. Von diesen beiden wurden nur die Zusammenfassungen gelesen.
+[Ein anderes Team stellte fest](https://proceedings.neurips.cc/paper/2007/hash/708f3cf8100d5e71834b1db77dfa15d6-Abstract.html), dass Menschen in mehr als 80 Prozent der Fälle innerhalb der ersten zwei Haltepunkte auf ein Gesicht schauten. [In einer späteren Studie](https://authors.library.caltech.edu/40670) wurden Gesichter 16,6-mal und Schrift 11,1-mal so oft angeschaut wie ähnliche Bereiche von gleicher Größe und Lage. Von diesen beiden wurden nur die Zusammenfassungen gelesen.
 
-In einer weiteren Studie wählten Menschen ein Viertel eines Farbfotos aus, das übrig bleiben sollte. Nach der Schätzung eines Programms waren diese Teile auffälliger als die, die sie mieden, bei Anfängern und, weniger deutlich, bei Fotografie-Studierenden. Es wurde keine Studie gefunden, die helle Flecken nahe am Rand für sich allein geprüft hat.
+[In einer weiteren Studie wählten Menschen](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) ein Viertel eines Farbfotos aus, das übrig bleiben sollte. Nach der Schätzung eines Programms waren diese Teile auffälliger als die, die sie mieden, bei Anfängern und, weniger deutlich, bei Fotografie-Studierenden. Es wurde keine Studie gefunden, die helle Flecken nahe am Rand für sich allein geprüft hat.
 
 ## Zum Ausprobieren
 

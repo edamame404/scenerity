@@ -40,9 +40,9 @@ La regola riguarda le foto in cui si riconosce una persona intera. Una foto di u
 
 Non è stato trovato nessuno studio che abbia messo alla prova lo spazio sopra la testa, o che abbia confrontato i tagli sulle articolazioni con quelli tra un’articolazione e l’altra. Tutte e due le indicazioni vengono dall’insegnamento e dalla pratica.
 
-Due studi hanno esaminato ritratti ritagliati per altri motivi. Nel primo, 83 studenti hanno visto volti tagliati sulla fronte o sul mento, e in seguito ricordavano una parte del volto più grande di quella mostrata. Tra i 41 interrogati entro mezzo minuto, l’effetto era più forte sulla fronte. Tra gli altri 42, interrogati più tardi, questa differenza non c’era.
+Due studi hanno esaminato ritratti ritagliati per altri motivi. [Nel primo, 83 studenti](https://research.sabanciuniv.edu/id/eprint/34272/1/Boundary_Extension_in_Face_Processing.pdf) hanno visto volti tagliati sulla fronte o sul mento, e in seguito ricordavano una parte del volto più grande di quella mostrata. Tra i 41 interrogati entro mezzo minuto, l’effetto era più forte sulla fronte. Tra gli altri 42, interrogati più tardi, questa differenza non c’era.
 
-Nel secondo, 61 studenti, 32 donne e 29 uomini, hanno ritagliato ciascuno un proprio ritratto a mezza figura per una rete professionale inventata. Nei ritagli degli uomini il volto occupava una parte più grande dell’altezza visibile della figura rispetto a quelli delle donne: in media il 58 per cento contro il 51. Lo studio non ha chiesto quale ritaglio piaccia di più agli altri.
+[Nel secondo, 61 studenti](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.02295/full), 32 donne e 29 uomini, hanno ritagliato ciascuno un proprio ritratto a mezza figura per una rete professionale inventata. Nei ritagli degli uomini il volto occupava una parte più grande dell’altezza visibile della figura rispetto a quelli delle donne: in media il 58 per cento contro il 51. Lo studio non ha chiesto quale ritaglio piaccia di più agli altri.
 
 ## Da provare
 

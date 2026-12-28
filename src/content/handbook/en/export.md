@@ -46,7 +46,7 @@ A screen gives off light, and paper only reflects it. If the screen is very brig
 
 ## What studies found
 
-In one test more than 150 people compared JPEG copies of 50 pictures, saved at every quality from 1 to 100. For most pictures they noticed only 4 to 7 drops in quality along the whole range. More about this test is in [RAW and JPEG](handbook:raw-and-jpeg).
+[In one test](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf) more than 150 people compared JPEG copies of 50 pictures, saved at every quality from 1 to 100. For most pictures they noticed only 4 to 7 drops in quality along the whole range. More about this test is in [RAW and JPEG](handbook:raw-and-jpeg).
 
 ## Things to try
 

@@ -32,9 +32,9 @@ On peut en général régler la taille, la forme et la douceur de la limite. Qua
 
 ## Ce que l’on en sait
 
-Le regard et le flou ont été étudiés avec des photographies. Dans un article de 2013, des personnes regardaient plus tôt et plus souvent un endroit net qu’un endroit flou, même quand on leur demandait de regarder les deux autant. Quand il s’agissait de trouver un endroit net ou flou, elles trouvaient plus vite celui qui était flou. Les auteurs en concluent que cela dépend de ce que la personne cherche. Seul le résumé a été lu ici, et il n’indique pas le nombre de personnes.
+Le regard et le flou ont été étudiés avec des photographies. Dans [un article de 2013](https://doi.org/10.1037/a0029877), des personnes regardaient plus tôt et plus souvent un endroit net qu’un endroit flou, même quand on leur demandait de regarder les deux autant. Quand il s’agissait de trouver un endroit net ou flou, elles trouvaient plus vite celui qui était flou. Les auteurs en concluent que cela dépend de ce que la personne cherche. Seul le résumé a été lu ici, et il n’indique pas le nombre de personnes.
 
-Le mode portrait pour téléphone cité plus haut a été testé par ses créateurs avec 6 personnes et 64 images. Toutes l’ont préféré aux deux méthodes plus anciennes du test.
+Le mode portrait pour téléphone cité plus haut a été [testé par ses créateurs](https://ar5iv.labs.arxiv.org/html/1806.04171) avec 6 personnes et 64 images. Toutes l’ont préféré aux deux méthodes plus anciennes du test.
 
 Pour les coins plus sombres, on n’a trouvé aucune étude qui ait mesuré où les gens regardent. Le conseil selon lequel un vignetage conduit l’œil vers le milieu vient de la pratique.
 

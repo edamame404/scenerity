@@ -32,9 +32,9 @@ Manche Szenen enthalten eine eigene Kurve: eine Treppe, eine Muschel, eine Stra�
 
 ## Was darüber bekannt ist
 
-Es wurde ein Test mit Fotos gefunden, eine Online-Umfrage aus dem Jahr 2021 von vier Autoren an einer Highschool. Die Befragten wählten zwischen zwei Fassungen eines Fotos, von denen eine nach dem Goldenen Schnitt aufgebaut war. Die Spirale brachte keinen Vorteil. Gelesen wurde nur die Zusammenfassung, und darin steht nicht, wie viele Menschen geantwortet haben. Die Tests zum Goldenen Schnitt im Allgemeinen gelten als nicht eindeutig.
+Es wurde ein Test mit Fotos gefunden, [eine Online-Umfrage aus dem Jahr 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) von vier Autoren an einer Highschool. Die Befragten wählten zwischen zwei Fassungen eines Fotos, von denen eine nach dem Goldenen Schnitt aufgebaut war. Die Spirale brachte keinen Vorteil. Gelesen wurde nur die Zusammenfassung, und darin steht nicht, wie viele Menschen geantwortet haben. Die Tests zum Goldenen Schnitt im Allgemeinen gelten als nicht eindeutig.
 
-In einer Online-Studie wurden 106 Menschen zu den bloßen Kurven befragt, ohne Fotos. Ungefähr vier von fünf zogen die Goldene Spirale einer ähnlichen vor, die aus Viertelkreisen besteht (der Fibonacci-Spirale). Das berichtet Wikipedia; die Studie selbst wurde für diese Seite nicht gelesen.
+[In einer Online-Studie wurden 106 Menschen](https://pmc.ncbi.nlm.nih.gov/articles/PMC11005508/) zu den bloßen Kurven befragt, ohne Fotos. Ungefähr vier von fünf zogen die Goldene Spirale einer ähnlichen vor, die aus Viertelkreisen besteht (der Fibonacci-Spirale). Das berichtet Wikipedia; die Studie selbst wurde für diese Seite nicht gelesen.
 
 Oft heißt es, die Spirale stecke in den Schalen des Nautilus und in Galaxien. Solche Schalen wachsen tatsächlich in einer Spirale aus derselben Familie, die meisten aber mit deutlich anderem Tempo. Auch die Arme von Galaxien folgen ihr nicht genau.
 

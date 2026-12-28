@@ -34,11 +34,11 @@ Empty does not have to mean white or blank. A dark wall or soft clouds do the sa
 
 ## What studies found
 
-When people chose between several sizes of a thing in the frame, they liked small things to be small, with more space around them, and large things to be large. The article on [how big the subject is](handbook:subject-size) has more about this.
+When [people chose between several sizes](https://lirias.kuleuven.be/retrieve/173050) of a thing in the frame, they liked small things to be small, with more space around them, and large things to be large. The article on [how big the subject is](handbook:subject-size) has more about this.
 
-Another study showed 30 people computer patterns in grey, from simple to complex. On average, a middle amount of complexity was liked most. The average hid two groups: 20 people liked the patterns less as they became more complex, and 10 people liked them more. These were patterns, without any photos or subjects.
+[Another study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) showed 30 people computer patterns in grey, from simple to complex. On average, a middle amount of complexity was liked most. The average hid two groups: 20 people liked the patterns less as they became more complex, and 10 people liked them more. These were patterns, without any photos or subjects.
 
-In a third, people recruited online cropped 68 photographs. Filling the frame with the subject went together with the crops they chose, but the authors did not find this conclusive. Only the summary of that report was read.
+In a third, people recruited online [cropped 68 photographs](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html). Filling the frame with the subject went together with the crops they chose, but the authors did not find this conclusive. Only the summary of that report was read.
 
 ## Things to try
 

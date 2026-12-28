@@ -40,9 +40,9 @@ Die Regel gilt für Menschen, die man als ganze Person wahrnimmt. Ein Foto von e
 
 Es wurde keine Studie gefunden, die den Kopfraum geprüft oder Schnitte an den Gelenken mit Schnitten dazwischen verglichen hat. Beides stammt aus Unterricht und Praxis.
 
-Zwei Studien befassten sich aus anderen Gründen mit beschnittenen Porträts. In der einen sahen 83 Studierende Gesichter, die an der Stirn oder am Kinn abgeschnitten waren, und erinnerten sich später an mehr vom Gesicht, als gezeigt worden war. Bei den 41, die innerhalb einer halben Minute gefragt wurden, war der Effekt an der Stirn stärker. Bei den anderen 42, die später gefragt wurden, gab es diesen Unterschied nicht.
+Zwei Studien befassten sich aus anderen Gründen mit beschnittenen Porträts. [In der einen sahen 83 Studierende](https://research.sabanciuniv.edu/id/eprint/34272/1/Boundary_Extension_in_Face_Processing.pdf) Gesichter, die an der Stirn oder am Kinn abgeschnitten waren, und erinnerten sich später an mehr vom Gesicht, als gezeigt worden war. Bei den 41, die innerhalb einer halben Minute gefragt wurden, war der Effekt an der Stirn stärker. Bei den anderen 42, die später gefragt wurden, gab es diesen Unterschied nicht.
 
-In der anderen schnitten 61 Studierende, 32 Frauen und 29 Männer, jeweils ein Halbporträt von sich selbst für ein erfundenes berufliches Netzwerk zu. In den Ausschnitten der Männer nahm das Gesicht mehr von der sichtbaren Höhe der Figur ein als in denen der Frauen, im Durchschnitt 58 gegenüber 51 Prozent. Welcher Ausschnitt anderen besser gefällt, hat die Studie nicht gefragt.
+[In der anderen schnitten 61 Studierende](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.02295/full), 32 Frauen und 29 Männer, jeweils ein Halbporträt von sich selbst für ein erfundenes berufliches Netzwerk zu. In den Ausschnitten der Männer nahm das Gesicht mehr von der sichtbaren Höhe der Figur ein als in denen der Frauen, im Durchschnitt 58 gegenüber 51 Prozent. Welcher Ausschnitt anderen besser gefällt, hat die Studie nicht gefragt.
 
 ## Zum Ausprobieren
 

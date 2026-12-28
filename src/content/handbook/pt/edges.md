@@ -33,9 +33,9 @@ Toda foto termina em algum lugar, e é o enquadramento que decide onde. Cada coi
 
 Não foi encontrado nenhum estudo que testasse, em fotografias, o toque na borda, as faixas estreitas ou as coisas cortadas. O que se ensina também varia. Um guia pede mais espaço ou um corte decidido. Outro mostra assuntos bem na borda como um jeito de criar tensão.
 
-Dois resultados chegam perto do tema. Em Melbourne, 35 pessoas escolheram entre imagens de uma árvore na frente de dois morros. Elas preferiram a árvore um pouco para o lado à árvore exatamente alinhada com o topo ou com o vão entre os morros. Era um desenho, e as linhas se encontravam dentro da imagem. O trabalho foi publicado como pôster.
+Dois resultados chegam perto do tema. [Em Melbourne, 35 pessoas](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) escolheram entre imagens de uma árvore na frente de dois morros. Elas preferiram a árvore um pouco para o lado à árvore exatamente alinhada com o topo ou com o vão entre os morros. Era um desenho, e as linhas se encontravam dentro da imagem. O trabalho foi publicado como pôster.
 
-Em testes de memória, as pessoas muitas vezes se lembram de uma vista mais ampla do que a que a foto mostrava, como se a cena continuasse além das bordas (extensão de limites, em inglês boundary extension). Em um estudo, com grupos de 36 e 108 pessoas, isso aconteceu depois de uma interrupção de menos de um vigésimo de segundo. Ele não perguntou de que bordas as pessoas gostam.
+Em testes de memória, as pessoas muitas vezes se lembram de uma vista mais ampla do que a que a foto mostrava, como se a cena continuasse além das bordas (extensão de limites, em inglês boundary extension). [Em um estudo](https://pmc.ncbi.nlm.nih.gov/articles/PMC2754043/), com grupos de 36 e 108 pessoas, isso aconteceu depois de uma interrupção de menos de um vigésimo de segundo. Ele não perguntou de que bordas as pessoas gostam.
 
 ## Para experimentar
 

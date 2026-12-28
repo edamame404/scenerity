@@ -46,9 +46,9 @@ Una cosa que apunta hacia la cámara parece más corta que la misma cosa vista d
 
 ## Qué encontraron los estudios
 
-Un estudio usó 115 fotos con punto de fuga y registros de hacia dónde miraba la gente. La zona que rodea el punto atraía la mirada. En uno de los ejemplos, un texto que había en la foto la atrajo más. El artículo no dice cuántas personas participaron.
+[Un estudio usó 115 fotos](https://arxiv.org/abs/1505.03578) con punto de fuga y registros de hacia dónde miraba la gente. La zona que rodea el punto atraía la mirada. En uno de los ejemplos, un texto que había en la foto la atrajo más. El artículo no dice cuántas personas participaron.
 
-Un segundo artículo, de dos de los mismos autores, comunicó un resultado parecido con 10 personas que miraban fotos libremente y 14 que buscaban una letra. Uno de los autores lo retiró después y escribió que había un problema grave en sus argumentos y resultados.
+[Un segundo artículo](https://arxiv.org/abs/1512.01722), de dos de los mismos autores, comunicó un resultado parecido con 10 personas que miraban fotos libremente y 14 que buscaban una letra. Uno de los autores lo retiró después y escribió que había un problema grave en sus argumentos y resultados.
 
 No se ha encontrado ningún estudio que comprobara si una foto gusta más cuando tiene un punto de fuga.
 

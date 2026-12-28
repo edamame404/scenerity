@@ -36,13 +36,13 @@ In der Mathematik kann das endlos weitergehen. In der Natur hört es nach wenige
 
 ## Was Studien ergeben haben
 
-Forschende beschreiben die Menge an feinen Einzelheiten mit einer Zahl, der fraktalen Dimension. Bei einem Umriss steht 1 für eine glatte Linie. Nahe 2 ist die Linie so zerklüftet, dass sie die Fläche fast füllt. Für Wolken wurden etwa 1,3 gemessen, für Bäume 1,28 bis 1,9. Die Fotos hier wurden nicht gemessen.
+Forschende beschreiben die Menge an feinen Einzelheiten mit einer Zahl, der fraktalen Dimension. Bei einem Umriss steht 1 für eine glatte Linie. Nahe 2 ist die Linie so zerklüftet, dass sie die Fläche fast füllt. [Für Wolken wurden etwa 1,3 gemessen](https://doi.org/10.1126/science.216.4542.185), [für Bäume 1,28 bis 1,9](https://doi.org/10.1038/314731a0). Die Fotos hier wurden nicht gemessen.
 
-Eine Übersichtsarbeit von 2011 beschreibt eine Studie mit 220 Menschen, die Naturbilder, Computerbilder und Gemälde verglichen. Am häufigsten wählten sie Werte zwischen 1,3 und 1,5. Bei 119 Menschen, die Horizontlinien aus Landschaftsfotos betrachteten, lag der beliebteste Wert bei 1,3. Einige der Autoren dieser Übersichtsarbeit haben die Studien selbst durchgeführt.
+[Eine Übersichtsarbeit von 2011](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00060/full) beschreibt [eine Studie mit 220 Menschen](https://doi.org/10.1016/S0097-8493%2803%2900154-7), die Naturbilder, Computerbilder und Gemälde verglichen. Am häufigsten wählten sie Werte zwischen 1,3 und 1,5. Bei [119 Menschen, die Horizontlinien aus Landschaftsfotos betrachteten](https://doi.org/10.1016/j.jenvp.2003.12.004), lag der beliebteste Wert bei 1,3. Einige der Autoren dieser Übersichtsarbeit haben die Studien selbst durchgeführt.
 
-Eine spätere Studie prüfte Fraktale, die sich exakt wiederholen, mit 42 und dann mit 18 Menschen. Den meisten gefielen mehr Einzelheiten, bis zu Werten nahe 2. Etwa ein Viertel der ersten Gruppe bevorzugte weniger.
+[Eine spätere Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC4873502/) prüfte Fraktale, die sich exakt wiederholen, mit 42 und dann mit 18 Menschen. Den meisten gefielen mehr Einzelheiten, bis zu Werten nahe 2. Etwa ein Viertel der ersten Gruppe bevorzugte weniger.
 
-Die Übersichtsarbeit berichtet auch von 24 Menschen, die vor einem Bild Denkaufgaben lösten. Ihr Stress stieg bei einem Muster mit dem Wert 1,4 am wenigsten. Die Autoren nennen ihre Experimente vorläufig.
+Die Übersichtsarbeit berichtet auch von [24 Menschen, die vor einem Bild Denkaufgaben lösten](https://doi.org/10.1162/leon.2006.39.3.245). Ihr Stress stieg bei einem Muster mit dem Wert 1,4 am wenigsten. Die Autoren nennen ihre Experimente vorläufig.
 
 Es wurde keine Studie dazu gefunden, ob Menschen den Goldenen Winkel oder Wabenformen auf Fotos mögen.
 

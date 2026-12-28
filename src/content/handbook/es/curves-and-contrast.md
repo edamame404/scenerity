@@ -34,9 +34,9 @@ Muchos programas tienen además una línea propia para el rojo, el verde y el az
 
 ## Qué encontraron los estudios
 
-En un estudio de 2024 se analizó lo que eligieron 22 personas ante 499 fotos de paisajes de montaña. Se repartieron en tres grupos: uno prefería menos contraste, otro mucho más y el tercero se quedaba cerca del original.
+En [un estudio de 2024](https://www.mdpi.com/2313-433X/10/1/25) se analizó lo que eligieron 22 personas ante 499 fotos de paisajes de montaña. Se repartieron en tres grupos: uno prefería menos contraste, otro mucho más y el tercero se quedaba cerca del original.
 
-De dos tesis más antiguas solo se han leído los resúmenes. En una, del año 2000, participaron en cada experimento al menos 32 personas. Imágenes con el mismo negro y el mismo blanco parecían tener distinto contraste cuando se diferenciaban en los tonos medios, la fuerza del color o la nitidez. En la otra, de 1997, se usaron copias en papel de tres fotos y dos gráficos de empresa. Sin el original para comparar, la gente prefería de media más contraste. Cuando podía comparar, prefería menos, tanto en las fotos como en los gráficos. El resumen no dice cuántas personas participaron.
+De dos tesis más antiguas solo se han leído los resúmenes. [En una, del año 2000](https://repository.rit.edu/theses/2919), participaron en cada experimento al menos 32 personas. Imágenes con el mismo negro y el mismo blanco parecían tener distinto contraste cuando se diferenciaban en los tonos medios, la fuerza del color o la nitidez. [En la otra, de 1997](https://repository.rit.edu/theses/2856), se usaron copias en papel de tres fotos y dos gráficos de empresa. Sin el original para comparar, la gente prefería de media más contraste. Cuando podía comparar, prefería menos, tanto en las fotos como en los gráficos. El resumen no dice cuántas personas participaron.
 
 ## Para probar
 

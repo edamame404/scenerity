@@ -33,11 +33,11 @@ I nomi e il verso cambiano da un programma all’altro. In darktable un numero p
 
 ## Che cosa è emerso dagli studi
 
-In un progetto, cinque studenti di fotografia hanno regolato ognuno i toni delle stesse 5000 foto. Era stato chiesto loro di ottenere immagini gradevoli, come una cartolina. Le loro versioni erano spesso diverse. Per una foto i risultati andavano da un’atmosfera da tramonto a una normale luce diurna, e gli autori hanno scritto che non esiste un’unica risposta giusta.
+[In un progetto](https://people.csail.mit.edu/vladb/photoadjust/db_imageadjust.pdf), cinque studenti di fotografia hanno regolato ognuno i toni delle stesse 5000 foto. Era stato chiesto loro di ottenere immagini gradevoli, come una cartolina. Le loro versioni erano spesso diverse. Per una foto i risultati andavano da un’atmosfera da tramonto a una normale luce diurna, e gli autori hanno scritto che non esiste un’unica risposta giusta.
 
-In uno studio del 2006, 30 persone hanno valutato otto fotografie di Ansel Adams. Il contrasto era stato cambiato solo nelle ombre, solo nei mezzitoni o solo nelle alte luci. Le foto non modificate hanno ricevuto in media i voti più alti, 3,9 su 5. Le modifiche alle ombre hanno avuto 3,1 e quelle alle alte luci 2,6.
+In [uno studio del 2006](https://doi.org/10.2352/j.imagingsci.technol.%282006%2950:4%28320%29), 30 persone hanno valutato otto fotografie di Ansel Adams. Il contrasto era stato cambiato solo nelle ombre, solo nei mezzitoni o solo nelle alte luci. Le foto non modificate hanno ricevuto in media i voti più alti, 3,9 su 5. Le modifiche alle ombre hanno avuto 3,1 e quelle alle alte luci 2,6.
 
-In un altro studio, 20 persone hanno giudicato quanto sembravano naturali diverse versioni al computer di tre scene reali molto contrastate. La luminosità generale, il contrasto e il colore contavano molto più dei dettagli nei punti più scuri e più chiari. Lo stesso articolo descrive lavori precedenti di altri autori, in cui i dettagli visibili nelle ombre andavano di pari passo con le preferenze delle persone. Per questa pagina quei lavori precedenti non sono stati letti.
+[In un altro studio, 20 persone](https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf) hanno giudicato la qualità di diverse versioni al computer di tre scene reali molto contrastate. Dieci di loro potevano fare il confronto con la scena reale. Gli autori concludono che la luminosità generale, il contrasto e il colore contavano molto più dei dettagli nei punti più scuri e più chiari. Nel loro calcolo il contrasto e il colore pesavano molto, i dettagli poco, e la luminosità non aveva un effetto proprio. Lo stesso articolo descrive [lavori precedenti di altri autori](https://doi.org/10.2352/cic.2005.13.1.art00002), in cui i dettagli visibili nelle ombre andavano di pari passo con le preferenze delle persone. Per questa pagina quei lavori precedenti non sono stati letti.
 
 ## Da provare
 

@@ -34,11 +34,11 @@ Con ogni parte tagliata se ne vanno dei pixel. Un riquadro con i lati lunghi la 
 
 ## Che cosa è emerso dagli studi
 
-Un rapporto del 2011 descrive sei studi in cui le persone hanno ritagliato fotografie. Esperti e non esperti lo facevano in modo coerente e sicuro. I ritagli di alcune persone piacevano più di quelli di altre. Gli esperti ci mettevano più tempo e provavano più ritagli possibili, eppure chi guardava non preferiva i loro risultati. Togliere il colore aveva poco effetto, mentre ridurre le foto a semplici macchie bianche e nere spostava molto i ritagli. È stato letto solo il riassunto (l’abstract).
+[Un rapporto del 2011](https://doi.org/10.1068/p6700) descrive sei studi in cui le persone hanno ritagliato fotografie. Esperti e non esperti lo facevano in modo coerente e sicuro. I ritagli di alcune persone piacevano più di quelli di altre. Gli esperti ci mettevano più tempo e provavano più ritagli possibili, eppure chi guardava non preferiva i loro risultati. Togliere il colore aveva poco effetto, mentre ridurre le foto a semplici macchie bianche e nere spostava molto i ritagli. È stato letto solo il riassunto (l’abstract).
 
-Un’analisi successiva ha usato i ritagli di quel lavoro e di uno collegato, fatti da gruppi di 20, 51, 36 e 38 persone. Il riquadro aveva dimensioni fisse, un quarto della foto. Le persone tendevano a scegliere parti che attirano l’occhio, con gli elementi più vistosi distribuiti in modo uniforme intorno al centro. Questo equilibrio si vedeva soprattutto tra alto e basso, e quasi per niente tra un lato e l’altro. Tra gli esperti la tendenza era più debole.
+[Un’analisi successiva](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) ha usato i ritagli di quel lavoro e di [uno collegato](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801/), fatti da gruppi di 20, 51, 36 e 38 persone. Il riquadro aveva dimensioni fisse, un quarto della foto. Le persone tendevano a scegliere parti che attirano l’occhio, con gli elementi più vistosi distribuiti in modo uniforme intorno al centro. Questo equilibrio si vedeva soprattutto tra alto e basso, e quasi per niente tra un lato e l’altro. Tra gli esperti la tendenza era più debole.
 
-Anche i programmi ritagliano. Un tempo Twitter tagliava le anteprime intorno al punto in cui, secondo il suo software, le persone avrebbero guardato. Nel 2021 i suoi ricercatori hanno riferito che questo trattava in modo diseguale alcuni gruppi di persone, e hanno consigliato di lasciare più scelta agli utenti. Anche qui è stato letto solo il riassunto.
+Anche i programmi ritagliano. Un tempo Twitter tagliava le anteprime intorno al punto in cui, secondo il suo software, le persone avrebbero guardato. Nel 2021 [i suoi ricercatori hanno riferito](https://arxiv.org/abs/2105.08667) che questo trattava in modo diseguale alcuni gruppi di persone, e hanno consigliato di lasciare più scelta agli utenti. Anche qui è stato letto solo il riassunto.
 
 ## Da provare
 

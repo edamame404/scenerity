@@ -39,11 +39,11 @@ Algunas lámparas dan casi un solo color. Bajo una farola antigua de sodio de ba
 
 ## Qué encontraron los estudios
 
-En un estudio de 2016, 39 personas vieron 33 fotos con luz interior y exterior a la vez, cada una en dos versiones, una ajustada para cada luz. En casi el 80 % de las elecciones prefirieron la versión ajustada para la luz exterior, en la que la habitación seguía siendo cálida.
+En [un estudio de 2016](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf), 39 personas vieron 33 fotos con luz interior y exterior a la vez, cada una en dos versiones, una ajustada para cada luz. En casi el 80 % de las elecciones prefirieron la versión ajustada para la luz exterior, en la que la habitación seguía siendo cálida.
 
-En una segunda prueba, 34 personas pudieron elegir también mezclas de los dos ajustes. Con luz interior y exterior, la elección se inclinó hacia una cuarta parte de interior y tres cuartas partes de exterior. En cinco fotos con dos luces parecidas, como sol y sombra, se inclinó con menos fuerza, hacia una mezcla a partes iguales. Ninguna de las dos pruebas incluyó neón, lámparas de color ni flash.
+En [una segunda prueba](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf), 34 personas pudieron elegir también mezclas de los dos ajustes. Con luz interior y exterior, la elección se inclinó hacia una cuarta parte de interior y tres cuartas partes de exterior. En cinco fotos con dos luces parecidas, como sol y sombra, se inclinó con menos fuerza, hacia una mezcla a partes iguales. Ninguna de las dos pruebas incluyó neón, lámparas de color ni flash.
 
-En un estudio de 2021 se iluminaron por separado una persona y el fondo, cada uno con lámparas más frías o más cálidas. Con un fondo cálido, el aspecto de la piel decidió la elección. Con uno frío, la gente se inclinó por el mismo color de luz en los dos. Solo se leyó el resumen, que no indica el número de personas.
+En [un estudio de 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193) se iluminaron por separado una persona y el fondo, cada uno con lámparas más frías o más cálidas. Con un fondo cálido, el aspecto de la piel decidió la elección. Con uno frío, la gente se inclinó por el mismo color de luz en los dos. Solo se leyó el resumen, que no indica el número de personas.
 
 ## Para probar
 

@@ -46,7 +46,7 @@ Ein Bildschirm leuchtet selbst, Papier wirft Licht nur zurück. Ist der Bildschi
 
 ## Was Studien ergeben haben
 
-In einem Test verglichen mehr als 150 Personen JPEG-Kopien von 50 Bildern, gespeichert in jeder Qualität von 1 bis 100. Bei den meisten Bildern bemerkten sie über den ganzen Bereich hinweg nur 4 bis 7 Qualitätssprünge. Mehr zu diesem Test steht unter [RAW und JPEG](handbook:raw-and-jpeg).
+[In einem Test](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf) verglichen mehr als 150 Personen JPEG-Kopien von 50 Bildern, gespeichert in jeder Qualität von 1 bis 100. Bei den meisten Bildern bemerkten sie über den ganzen Bereich hinweg nur 4 bis 7 Qualitätssprünge. Mehr zu diesem Test steht unter [RAW und JPEG](handbook:raw-and-jpeg).
 
 ## Zum Ausprobieren
 

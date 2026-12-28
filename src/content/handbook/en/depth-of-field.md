@@ -37,9 +37,9 @@ A crop or a large print shows softness that a small screen hides. The usual limi
 
 ## What studies found
 
-When people looked at photos with sharp and blurred parts, their eyes went sooner and more often to the sharp ones. When the task was to find a sharp or a blurred area, the blurred one was found faster. Only the summary of this study was read, and it does not say how many people took part.
+[When people looked at photos](https://doi.org/10.1037/a0029877) with sharp and blurred parts, their eyes went sooner and more often to the sharp ones. When the task was to find a sharp or a blurred area, the blurred one was found faster. Only the summary of this study was read, and it does not say how many people took part.
 
-In another study, strong blur made a marked building in a picture of a city look nearer. Ten people took part, and the answers of seven were counted. When the blur changed only from left to right, the effect was much smaller.
+In [another study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/), strong blur made a marked building in a picture of a city look nearer. Ten people took part, and the answers of seven were counted. When the blur changed only from left to right, the effect was much smaller.
 
 ## Things to try
 

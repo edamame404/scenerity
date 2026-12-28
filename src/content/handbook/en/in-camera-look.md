@@ -40,11 +40,11 @@ A [RAW file](handbook:raw-and-jpeg) leaves many of these choices for later. On t
 
 ## What is known about it
 
-In one experiment, 37 people judged pictures with added noise and versions smoothed on a computer. Blur weighed most in their judgement of quality. For one picture, ten of them preferred the noisy version to two smoothed ones, mainly because those were blurred.
+[In one experiment, 37 people](https://new.eurasip.org/Proceedings/Eusipco/Eusipco2006/papers/1568981855.pdf) judged pictures with added noise and versions smoothed on a computer. Blur weighed most in their judgement of quality. Ten of them looked at one picture again. As a group they tended to prefer the noisy version to two smoothed ones, mainly because those were blurred.
 
-In another, 86 answers from students showed no clear difference between five ways of smoothing a black and white photo. Some people may have misread the scale.
+[In another, 86 answers](https://arxiv.org/abs/2012.10472) from students showed no clear difference between five ways of smoothing a black and white photo. Some people may have misread the scale.
 
-In a thesis on phone photos edited for contrast, clarity and sharpness, preferences changed with the person and the picture, and no edit was clearly preferred. Only its summary could be read.
+[In a thesis on phone photos](https://repository.rit.edu/theses/10237) edited for contrast, clarity and sharpness, preferences changed with the person and the picture, and no edit was clearly preferred. Only its summary could be read.
 
 No study was found that compared the settings of cameras themselves.
 

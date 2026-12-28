@@ -41,7 +41,7 @@ Die Fujifilm X-T3 hat zwei Fassungen dieser Skala, eine für Abzüge und eine f�
 
 Die Hersteller beschreiben, was jede Hilfe tut. Es wurde keine Studie gefunden, die vergleicht, wie genau Menschen mit Konturen, mit Vergrößerung und nur nach Augenmaß scharf stellen.
 
-Ein Fotograf veröffentlichte zwei Tests an unbewegten Testtafeln. An einer Nikon Z8 wurden Fotos, die in stark vergrößerter Ansicht von Hand scharf gestellt waren, etwa so scharf wie mit Autofokus. An einer Nikon D850 mit einem 85-mm-Objektiv bei f/1.4 deckten die Konturen auf der niedrigsten Stufe eine Tiefe von etwa 21 Millimetern ab und auf der höchsten 39. Er selbst zählte nur etwa 15 davon als scharf.
+Ein Fotograf veröffentlichte zwei Tests an unbewegten Testtafeln. [An einer Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) wurden Fotos, die in stark vergrößerter Ansicht von Hand scharf gestellt waren, etwa so scharf wie mit Autofokus. [An einer Nikon D850](https://www.photoartfromscience.com/single-post/focus-peaking-accuracy-analysis-for-the-nikon-d850) mit einem 85-mm-Objektiv bei f/1.4 deckten die Konturen auf der niedrigsten Stufe eine Tiefe von etwa 21 Millimetern ab und auf der höchsten 39. Er selbst zählte nur etwa 15 davon als scharf.
 
 ## Zum Ausprobieren
 

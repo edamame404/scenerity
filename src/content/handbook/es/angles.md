@@ -49,9 +49,9 @@ Hay otros dos ángulos que se encuentran a menudo. Las esquinas de un triángulo
 
 ## Qué encontraron los estudios
 
-La gente calcula bien un ángulo cuando una línea es casi horizontal o casi vertical, y peor cuando está inclinada. A 45 grados, los errores fueron entre dos y cuatro veces mayores. Un cuadrado y ese mismo cuadrado apoyado en una esquina tienen los mismos ángulos, y aun así la gente los ve como dos figuras distintas.
+La gente calcula bien un ángulo cuando una línea es casi horizontal o casi vertical, y [peor cuando está inclinada](https://doi.org/10.1037/h0033117). A 45 grados, los errores fueron entre dos y cuatro veces mayores. Un cuadrado y ese mismo [cuadrado apoyado en una esquina](https://archive.org/details/analysisofsensat00machuoft/page/106/mode/1up) tienen los mismos ángulos, y aun así la gente los ve como dos figuras distintas.
 
-En un estudio con ocho cuadros de Mondrian, estos gustaron más cuando las líneas del interior iban paralelas a los bordes del marco. Para esta página solo se ha leído el resumen (el «abstract»).
+En un estudio con [ocho cuadros de Mondrian](https://doi.org/10.1068/p2352), estos gustaron más cuando las líneas del interior iban paralelas a los bordes del marco. Para esta página solo se ha leído el resumen (el «abstract»).
 
 No se ha encontrado ningún estudio que muestre que alinear algo con la diagonal de una foto tenga algún efecto.
 

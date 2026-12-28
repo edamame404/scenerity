@@ -2,7 +2,7 @@
 
 Traccia da ogni angolo della foto una linea che divide l’angolo esattamente a metà, cioè a 45°. Ne risultano quattro linee. Il metodo delle diagonali suggerisce di mettere su una di esse un dettaglio importante, per esempio un occhio o una mano.
 
-Lo ha descritto il fotografo e insegnante olandese Edwin Westhoff. Insegnava la [regola dei terzi](handbook:rule-of-thirds) e cominciò a verificarla su fotografie, dipinti e acqueforti.
+Lo ha descritto il fotografo e insegnante olandese Edwin Westhoff. Insegnava la [regola dei terzi](handbook:rule-of-thirds) e [cominciò a verificarla](https://en.wikipedia.org/wiki/Diagonal_method) su fotografie, dipinti e acqueforti.
 
 **Due tipi di diagonale.** Una linea che unisce due angoli opposti è la diagonale dell’inquadratura. In una foto quadrata anche questa corre a 45°, quindi i due gruppi di linee coincidono. In un’inquadratura più lunga si separano, e le linee da angolo ad angolo appartengono a un altro metodo, la [simmetria dinamica](handbook:dynamic-symmetry). Nel 3:2 una linea a 45° raggiunge il lato lungo opposto a due terzi della sua lunghezza.
 
@@ -23,11 +23,11 @@ Il metodo riguarda un solo dettaglio. Scegli che cosa conta nella foto e sposti 
 
 ## Che cosa se ne sa
 
-Westhoff ha riferito che i dettagli importanti si trovano spesso su queste linee, per esempio gli occhi e le mani nelle opere di Rembrandt. Wikipedia segnala che per l’affermazione su Rembrandt manca una fonte. Gli articoli dello stesso Westhoff, del 2007 e del 2009, non sono stati letti per questa pagina.
+[Westhoff ha riferito](https://en.wikipedia.org/wiki/Diagonal_method) che i dettagli importanti si trovano spesso su queste linee, per esempio gli occhi e le mani nelle opere di Rembrandt. Wikipedia segnala che per l’affermazione su Rembrandt manca una fonte. Gli articoli dello stesso Westhoff, del 2007 e del 2009, non sono stati letti per questa pagina.
 
 Non è stata trovata nessuna verifica indipendente del metodo, e nessuno studio che abbia chiesto alle persone se preferiscono le foto composte così. DPReview lo mostra su due versioni della stessa sessione fotografica, e il giudizio è quello dell’autore.
 
-Un risultato vicino al tema arriva da Berkeley, dove le persone hanno scelto tra immagini di singoli oggetti in posizioni diverse. Il centro è piaciuto più di tutto. Le linee a 45° non erano oggetto della prova.
+[Un risultato vicino al tema](https://palmerlab.berkeley.edu/spatial.html) arriva da Berkeley, dove le persone hanno scelto tra immagini di singoli oggetti in posizioni diverse. Il centro è piaciuto più di tutto. Le linee a 45° non erano oggetto della prova.
 
 ## Da provare
 

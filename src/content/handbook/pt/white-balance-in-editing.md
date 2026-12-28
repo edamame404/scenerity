@@ -34,11 +34,11 @@ Quando as fotos foram feitas sob a mesma luz, você pode ajustar uma e copiar o 
 
 ## O que se sabe sobre isso
 
-Um estudo de 2019, de Afifi e outros, usou mais de 65.000 pares de imagens com o balanço errado e com o balanço certo. Imagens prontas são difíceis de corrigir, dizem os autores, porque a câmera muda as cores outra vez depois de definir o balanço de brancos, de modo desigual e diferente de um modelo para outro.
+[Um estudo de 2019](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html), de Afifi e outros, usou mais de 65.000 pares de imagens com o balanço errado e com o balanço certo. Imagens prontas são difíceis de corrigir, dizem os autores, porque a câmera muda as cores outra vez depois de definir o balanço de brancos, de modo desigual e diferente de um modelo para outro.
 
-Em um experimento de 2021 com uma pessoa sob luzes diferentes, o que as pessoas escolhiam dependia da cor do fundo ([luz mista](handbook:mixed-light)). Em um estudo de 2016 com oito tipos de luz, o branco de que as pessoas gostavam mudava com a luz e com o assunto.
+[Em um experimento de 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193) com uma pessoa sob luzes diferentes, o que as pessoas escolhiam dependia da cor do fundo ([luz mista](handbook:mixed-light)). [Em um estudo de 2016](https://doi.org/10.2352/issn.2470-1173.2016.13.iqsp-219) com oito tipos de luz, o branco de que as pessoas gostavam mudava com a luz e com o assunto.
 
-Em um estudo de 2009, as pessoas ajustaram a mesma foto de outro modo quando uma segunda, feita sob outra luz, era mostrada ao lado. Em cerca de 60% de 84 respostas, elas então deixaram ficar mais da dominante de cor.
+[Em um estudo de 2009](https://doi.org/10.2352/cic.2009.17.1.art00037), as pessoas ajustaram a mesma foto de outro modo quando uma segunda, feita sob outra luz, era mostrada ao lado. Em cerca de 60% de 84 respostas, elas então deixaram ficar mais da dominante de cor.
 
 Desses quatro estudos, só os resumos foram lidos. Os dois sobre o branco preferido não informam o número de pessoas.
 

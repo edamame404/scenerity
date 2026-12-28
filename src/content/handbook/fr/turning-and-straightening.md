@@ -41,9 +41,9 @@ L’effet miroir échange la gauche et la droite. Il ne coupe rien non plus, mai
 
 ## Ce que les études ont trouvé
 
-**Le redressement.** Dans une étude de 2014, 50 personnes ont comparé 40 photos avec des versions qu’un logiciel avait tournées, étirées ou les deux à la fois pour les redresser. Elles ont choisi la version corrigée dans 75 ou 80 % des cas, selon la façon dont les deux étaient recadrées. La préférence était plus forte quand la correction comprenait une rotation. Pour quelques photos, elle était absente ou allait dans l’autre sens. Les auteurs testaient leur propre logiciel.
+**Le redressement.** Dans [une étude de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), 50 personnes ont comparé 40 photos avec des versions qu’un logiciel avait tournées, étirées ou les deux à la fois pour les redresser. Elles ont choisi la version corrigée dans 75 ou 80 % des cas, selon la façon dont les deux étaient recadrées. La préférence était plus forte quand la correction comprenait une rotation. Pour quelques photos, elle était absente ou allait dans l’autre sens. Les auteurs testaient leur propre logiciel.
 
-**L’effet miroir.** Une autre étude a utilisé des portraits et des photos de groupe du XIXe siècle, pris en Espagne et en Iran, chacun dans sa version d’origine et en miroir. Quand 75 personnes ont noté les images une par une, le sens n’a fait aucune différence.
+**L’effet miroir.** Une autre [étude a utilisé des portraits](https://discovery.ucl.ac.uk/id/eprint/1503492/1/Chahboun%20et%20al%202016%20Reading%20and%20writing%20direction%20effects%20on%20the%20aesthetic%20appreciation%20of%20photographs.pdf) et des photos de groupe du XIXe siècle, pris en Espagne et en Iran, chacun dans sa version d’origine et en miroir. Quand 75 personnes ont noté les images une par une, le sens n’a fait aucune différence.
 
 Ensuite, 68 personnes ont choisi entre les deux versions placées côte à côte. Les lecteurs espagnols, qui lisent de gauche à droite, ont choisi la version où l’image va dans ce sens dans 58 % des cas. Les lecteurs marocains, qui lisent l’arabe de droite à gauche, l’ont choisie dans 44 % des cas, et ce second résultat est moins certain.
 

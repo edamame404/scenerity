@@ -46,9 +46,9 @@ Um mapa de profundidade é uma imagem em que cada ponto representa uma distânci
 
 ## O que os estudos encontraram
 
-Em um estudo, as pessoas compararam duas áreas sobre um fundo liso. A que tinha menos contraste parecia mais distante, mesmo quando o tamanho dela sugeria o contrário. As áreas pareciam mais afastadas uma da outra quando as pessoas olhavam com um olho só do que com os dois. Só o resumo foi lido, e ele não diz quantas pessoas participaram.
+Em [um estudo](https://doi.org/10.1016/0042-6989%2894%2990116-3), as pessoas compararam duas áreas sobre um fundo liso. A que tinha menos contraste parecia mais distante, mesmo quando o tamanho dela sugeria o contrário. As áreas pareciam mais afastadas uma da outra quando as pessoas olhavam com um olho só do que com os dois. Só o resumo foi lido, e ele não diz quantas pessoas participaram.
 
-Em outro, 10 pessoas compararam discos com pontos ou com uma textura de folha, e os de maior contraste pareceram mais próximos na maioria das comparações. Depois, 11 pessoas compararam versões de dois detalhes de fotos. Realces mais fortes deram mais profundidade, enquanto as mudanças nas partes escuras não mostraram essa relação. São grupos pequenos e imagens simples.
+Em outro, [10 pessoas compararam discos](https://www.cl.cam.ac.uk/~rkm38/pdfs/rempel11rc.pdf) com pontos ou com uma textura de folha, e os de maior contraste pareceram mais próximos na maioria das comparações. Depois, 11 pessoas compararam versões de dois detalhes de fotos. Realces mais fortes deram mais profundidade, enquanto as mudanças nas partes escuras não mostraram essa relação. São grupos pequenos e imagens simples.
 
 Não foi encontrado nenhum estudo que testasse se as pessoas preferem fotos com três planos.
 

@@ -41,7 +41,7 @@ Certains appareils gardent l’objectif ouvert pendant que vous cadrez : l’é
 
 ## Ce que les études ont trouvé
 
-Dans une étude, 32 personnes ont noté 339 photos dont la profondeur de champ était faible, moyenne ou grande. La profondeur changeait nettement la beauté perçue pour deux types de photos sur cinq : une profondeur moyenne était notée plus bas pour les animaux et plus haut pour le sport. Pour la qualité générale, les photos à grande profondeur étaient mieux notées.
+[Dans une étude](https://repository.tudelft.nl/file/File_c73ead22-e75c-4f1d-8b93-c0add050fbd9), 32 personnes ont noté 339 photos dont la profondeur de champ était faible, moyenne ou grande. La profondeur changeait nettement la beauté perçue pour deux types de photos sur cinq : une profondeur moyenne était notée plus bas pour les animaux et plus haut pour le sport. Pour la qualité générale, les photos à grande profondeur étaient mieux notées.
 
 L’ensemble comprenait aussi 24 photos mises en scène, prises à f/2, f/6,3 et f/22. Pour celles-ci, l’ouverture faisait une nette différence, qui changeait d’une scène à l’autre.
 

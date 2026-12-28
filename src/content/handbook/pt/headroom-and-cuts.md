@@ -40,9 +40,9 @@ A regra trata de pessoas vistas como um todo. Uma foto de uma mão ou de umas co
 
 Não foi encontrado nenhum estudo que testasse o espaço acima da cabeça ou que comparasse cortes nas articulações com cortes entre elas. As duas ideias vêm do ensino e da prática.
 
-Dois estudos olharam para retratos cortados por outros motivos. Em um deles, 83 estudantes viram rostos cortados na testa ou no queixo e, mais tarde, lembraram-se de uma parte do rosto maior do que a mostrada. Entre os 41 que responderam em até meio minuto, o efeito foi mais forte na testa. Entre os outros 42, que responderam mais tarde, não houve essa diferença.
+Dois estudos olharam para retratos cortados por outros motivos. [Em um deles, 83 estudantes](https://research.sabanciuniv.edu/id/eprint/34272/1/Boundary_Extension_in_Face_Processing.pdf) viram rostos cortados na testa ou no queixo e, mais tarde, lembraram-se de uma parte do rosto maior do que a mostrada. Entre os 41 que responderam em até meio minuto, o efeito foi mais forte na testa. Entre os outros 42, que responderam mais tarde, não houve essa diferença.
 
-No outro, 61 estudantes, 32 mulheres e 29 homens, cortaram cada um um retrato seu de meio corpo para uma rede profissional inventada. Nos cortes dos homens, o rosto ocupou uma parte maior da altura visível da figura do que nos das mulheres: 58% contra 51%, em média. O estudo não perguntou qual corte agrada mais a outras pessoas.
+[No outro, 61 estudantes](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.02295/full), 32 mulheres e 29 homens, cortaram cada um um retrato seu de meio corpo para uma rede profissional inventada. Nos cortes dos homens, o rosto ocupou uma parte maior da altura visível da figura do que nos das mulheres: 58% contra 51%, em média. O estudo não perguntou qual corte agrada mais a outras pessoas.
 
 ## Para experimentar
 

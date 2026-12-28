@@ -38,9 +38,9 @@ W Fujifilm X-T3, gdy obie granice są osiągnięte, a zdjęcie nadal byłoby za 
 
 ## Co wykazały badania
 
-W badaniu laboratoryjnym na Uniwersytecie Stanforda trzy osoby szukały szumu na jednolitych polach. Zaczynały go widzieć, gdy sięgał około 3 do 5% jasności pola, zarówno w słabym, jak i w jasnym świetle. Trzy osoby to mało. Autorzy przytaczają też wcześniejsze prace, w których szum trudniej było dostrzec na obrazie niż na jednolitym polu.
+W [badaniu laboratoryjnym na Uniwersytecie Stanforda](https://web.stanford.edu/~wandell/data/papers/ThousandPhoton-spie-2005.pdf) trzy osoby szukały szumu na jednolitych polach. Zaczynały go widzieć, gdy sięgał około 3 do 5% jasności pola, zarówno w słabym, jak i w jasnym świetle. Trzy osoby to mało. Autorzy przytaczają też [wcześniejsze prace](https://infoscience.epfl.ch/record/33959), w których szum trudniej było dostrzec na obrazie niż na jednolitym polu.
 
-W innym badaniu obliczano, jak w kilku ujęciach sfotografować scenę z bardzo jasnymi i bardzo ciemnymi miejscami. W tych planach użyto znacznie wyższych wartości ISO niż zwykłe 100 lub 200 i przy tym samym łącznym czasie najciemniejsze miejsca wychodziły czyściej. Przeczytano tylko streszczenie i stronę projektu.
+[W innym badaniu](https://people.csail.mit.edu/hasinoff/hdrnoise/) obliczano, jak w kilku ujęciach sfotografować scenę z bardzo jasnymi i bardzo ciemnymi miejscami. W tych planach użyto znacznie wyższych wartości ISO niż zwykłe 100 lub 200 i przy tym samym łącznym czasie najciemniejsze miejsca wychodziły czyściej. Przeczytano tylko streszczenie i stronę projektu.
 
 ## Co wypróbować
 

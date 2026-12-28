@@ -40,7 +40,7 @@ Obrót przesuwa też wszystkie linie razem. Jeśli brzeg jest poziomy, a ściana
 
 Linie poziome i pionowe ludzie oceniają dokładniej niż skośne. W badaniach błędy przy 45 stopniach były od dwóch do czterech razy większe (po angielsku oblique effect). To jeden z powodów, dla których lekko pochylone morze łatwiej zauważyć niż nieco inne nachylenie dachu.
 
-W jednym badaniu obrazy Mondriana z liniami poziomymi i pionowymi podobały się ludziom bardziej niż te same obrazy obrócone tak, że linie biegły na skos.
+[W jednym badaniu](https://doi.org/10.1068/p2352) obrazy Mondriana z liniami poziomymi i pionowymi podobały się ludziom bardziej niż te same obrazy obrócone tak, że linie biegły na skos.
 
 Nie znaleziono badania, w którym zmierzono by, jak duży musi być przechył, żeby ludzie dostrzegli go na zdjęciu. Poradniki dla filmowców nazywają małym przechył od 5 do 15 stopni, a średnim od 15 do 45. Te liczby pochodzą z praktyki.
 

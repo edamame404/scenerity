@@ -39,7 +39,7 @@ Obiektyw zostawia na zdjęciu własne ślady, a wady optyczne, które je powoduj
 
 Producent obiektywów Zeiss pisze, że dyfrakcja zamienia punkt światła w krążek. Jego szerokość w mikrometrach (tysięcznych częściach milimetra) jest mniej więcej równa liczbie przysłony: 16 przy f/16. Na matrycy o szerokości 36 milimetrów, z 6000 pikseli w rzędzie, jeden piksel ma 6 mikrometrów szerokości.
 
-W badaniu na Uniwersytecie Purdue 50 osób porównywało obrazy dwóch scen z dodanym wygięciem beczkowatym i bez niego. W obu scenach 23 osoby wybierały przeważnie wersję bez wygięcia, a 5 wygiętą. Pozostałe 22 w jednej scenie wybierały inaczej niż w drugiej. Rozmycie zmieniało oceny bardziej niż wygięcie. Dla ciemnych rogów i flary nie znaleziono takiego badania.
+W [badaniu na Uniwersytecie Purdue](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf) 50 osób porównywało obrazy dwóch scen z dodanym wygięciem beczkowatym i bez niego. W obu scenach 23 osoby wybierały przeważnie wersję bez wygięcia, a 5 wygiętą. Pozostałe 22 w jednej scenie wybierały inaczej niż w drugiej. Rozmycie zmieniało oceny bardziej niż wygięcie. Dla ciemnych rogów i flary nie znaleziono takiego badania.
 
 Na małych obszarach pięciu zdjęć z tej strony nie było wyraźnych kolorowych krawędzi. Żadne z zapisanych ustawień w tym artykule nie wykracza poza f/11, więc silnej dyfrakcji też tu nie pokazano.
 

@@ -34,15 +34,15 @@ Un cielo uniforme può mostrare dei gradini al posto di un passaggio graduale di
 
 ## Strumenti che hanno imparato dalle foto
 
-Alcuni programmi tolgono il disturbo con una rete addestrata su molte immagini (apprendimento automatico, spesso venduto come IA). Possono pulire una foto conservando una parte maggiore dei contorni. I ricercatori che se ne occupano scrivono che una rete di questo tipo può affidarsi troppo alle immagini su cui è stata addestrata e aggiungere dettagli che non ci sono mai stati. Qui è stato letto solo il riassunto del loro articolo.
+Alcuni programmi tolgono il disturbo con una rete addestrata su molte immagini (apprendimento automatico, spesso venduto come IA). Possono pulire una foto conservando una parte maggiore dei contorni. [I ricercatori che se ne occupano](https://arxiv.org/abs/2201.00429) scrivono che una rete di questo tipo può affidarsi troppo alle immagini su cui è stata addestrata e aggiungere dettagli che non ci sono mai stati. Qui è stato letto solo il riassunto del loro articolo.
 
 World Press Photo, un concorso per foto giornalistiche e documentarie, cita la riduzione del disturbo tra gli strumenti intelligenti che può accettare, purché non aggiungano alla foto informazioni nuove e non ne tolgano di quelle riprese.
 
 ## Che cosa se ne sa
 
-La grana fa sembrare una foto più nitida? In uno studio con foto in bianco e nero di cortecce d’albero, la nitidezza percepita per lo più calava all’aumentare del disturbo, anche se ad alcune persone sembrava maggiore. I puntini aggiunti ai contorni la riducevano soltanto. I puntini aggiunti alla trama delle superfici la aumentavano. È stato letto solo il riassunto, che non dice quante fossero le persone.
+La grana fa sembrare una foto più nitida? In uno studio con [foto in bianco e nero](https://doi.org/10.2352/j.imagingsci.technol.2011.55.3.030504) di cortecce d’albero, la nitidezza percepita per lo più calava all’aumentare del disturbo, anche se ad alcune persone sembrava maggiore. I puntini aggiunti ai contorni la riducevano soltanto. I puntini aggiunti alla trama delle superfici la aumentavano. È stato letto solo il riassunto, che non dice quante fossero le persone.
 
-In uno studio del 2024 le persone hanno confrontato foto con quantità diverse di puntini e ogni volta hanno preferito la quantità minore. Una grana simile a quella della pellicola è stata preferita al semplice disturbo casuale solo a un’intensità media. Nei video hanno preferito che la grana non ci fosse affatto. Anche qui è stato letto solo il riassunto, senza il numero delle persone.
+In [uno studio del 2024](https://doi.org/10.2352/ei.2024.36.11.hvei-230) le persone hanno confrontato foto con quantità diverse di puntini e ogni volta hanno preferito la quantità minore. Una grana simile a quella della pellicola è stata preferita al semplice disturbo casuale solo a un’intensità media. Nei video hanno preferito che la grana non ci fosse affatto. Anche qui è stato letto solo il riassunto, senza il numero delle persone.
 
 ## Da provare
 

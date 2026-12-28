@@ -29,11 +29,11 @@ In der Porträtfotografie gibt es Namen dafür, wo die Hauptlampe steht. Genau v
 
 ## Was Studien ergeben haben
 
-In einer Studie mit am Computer erzeugten Oberflächen hielten Menschen dieselbe Oberfläche für deutlich rauer, wenn das Licht in einem flacheren Winkel einfiel.
+In einer [Studie mit am Computer erzeugten Oberflächen](https://pmc.ncbi.nlm.nih.gov/articles/PMC2761220/) hielten Menschen dieselbe Oberfläche für deutlich rauer, wenn das Licht in einem flacheren Winkel einfiel.
 
-In einer anderen Studie ließ eine Beleuchtung, die auf den beiden Gesichtshälften verschieden war, die Form des Gesichts tiefer wirken, und das umso mehr, je weiter das Licht zur Seite wanderte. Die Gesichter waren Computermodelle.
+In [einer anderen Studie](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055865) ließ eine Beleuchtung, die auf den beiden Gesichtshälften verschieden war, die Form des Gesichts tiefer wirken, und das umso mehr, je weiter das Licht zur Seite wanderte. Die Gesichter waren Computermodelle.
 
-Für eine dritte wurden 10 Personen in sechs Arten von Licht fotografiert, und Freiwillige bewerteten die Bilder. Von den sechs erhielt eine Lampe 45 Grad oberhalb die höchsten Bewertungen und eine senkrecht über dem Kopf die niedrigsten. Bewertet wurde die Attraktivität. Von diesen drei Studien wurden hier nur die Zusammenfassungen gelesen.
+[Für eine dritte](https://doi.org/10.1097/IOP.0000000000002110) wurden 10 Personen in sechs Arten von Licht fotografiert, und Freiwillige bewerteten die Bilder. Von den sechs erhielt eine Lampe 45 Grad oberhalb die höchsten Bewertungen und eine senkrecht über dem Kopf die niedrigsten. Bewertet wurde die Attraktivität. Von diesen drei Studien wurden hier nur die Zusammenfassungen gelesen.
 
 ## Zum Ausprobieren
 

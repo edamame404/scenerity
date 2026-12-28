@@ -33,13 +33,13 @@ Le côté horizontal est souvent appelé la base. Le coin opposé (sommet) montr
 
 ## Ce que les études ont trouvé
 
-Dans une étude de 2012, des étudiants ont noté l’attrait de simples triangles. Dans les deux parties qui comparaient les directions, avec 39 et 48 personnes, les triangles pointés vers le haut ont été mieux notés que ceux pointés vers le bas. Dans les trois parties, les gens ont préféré les triangles compacts aux triangles longs et fins.
+Dans [une étude de 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485848/), des étudiants ont noté l’attrait de simples triangles. Dans les deux parties qui comparaient les directions, avec 39 et 48 personnes, les triangles pointés vers le haut ont été mieux notés que ceux pointés vers le bas. Dans les trois parties, les gens ont préféré les triangles compacts aux triangles longs et fins.
 
 L’auteur supposait qu’un triangle posé sur sa base semble moins risquer de tomber. Il écrivait aussi que l’étude n’avait pas testé cette explication, et que les gens sont peut-être simplement habitués à voir les triangles dans ce sens.
 
-Trois autres études ont porté sur l’humeur. Dans l’une, les gens associaient les triangles pointés vers le bas à des images désagréables plus vite qu’à des images neutres ou agréables. Dans une autre, 20 personnes ont noté les mêmes visages devant les deux sortes de triangle. Les visages paraissaient plus dominants quand le triangle pointait vers le bas.
+Trois autres études ont porté sur l’humeur. Dans l’une, [les gens associaient les triangles](https://pmc.ncbi.nlm.nih.gov/articles/PMC6097630/) pointés vers le bas à des images désagréables plus vite qu’à des images neutres ou agréables. [Dans une autre, 20 personnes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690415/) ont noté les mêmes visages devant les deux sortes de triangle. Les visages paraissaient plus dominants quand le triangle pointait vers le bas.
 
-Dans la troisième, des triangles pointés vers le bas à côté d’un visage ralentissaient les réponses sur les visages à l’expression positive et accéléraient les réponses sur les visages à l’expression négative, mais dans une seule expérience sur deux. Une étude antérieure du même groupe a montré que l’on repère un triangle pointé vers le bas plus vite qu’un triangle pointé vers le haut. De ces deux études, seuls les résumés (abstracts) ont été lus pour cette page.
+[Dans la troisième](https://doi.org/10.1037/a0024495), des triangles pointés vers le bas à côté d’un visage ralentissaient les réponses sur les visages à l’expression positive et accéléraient les réponses sur les visages à l’expression négative, mais dans une seule expérience sur deux. [Une étude antérieure](https://doi.org/10.1080/02699931.2010.525861) du même groupe a montré que l’on repère un triangle pointé vers le bas plus vite qu’un triangle pointé vers le haut. De ces deux études, seuls les résumés (abstracts) ont été lus pour cette page.
 
 Toutes ces études utilisaient des triangles dessinés. On n’en a trouvé aucune qui teste les triangles formés entre trois choses sur des photographies.
 

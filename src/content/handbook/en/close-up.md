@@ -34,7 +34,7 @@ How large a thing is recorded can be written as a number (magnification). At 1:1
 
 ## What is known about it
 
-The thin slice and the loss of light follow from optics. A short search found no study that compared close-up photos of small things with wider ones. Two studies come near. People tended to like small objects more when they were small in the frame ([how big the subject is](handbook:subject-size)). Faces photographed from very near were rated a little lower than the same faces from further away ([distance and focal length](handbook:distance-and-focal-length)).
+The thin slice and the loss of light follow from optics. A short search found no study that compared close-up photos of small things with wider ones. Two studies come near. [People tended to like small objects](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf) more when they were small in the frame ([how big the subject is](handbook:subject-size)). [Faces photographed from very near](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) were rated a little lower than the same faces from further away ([distance and focal length](handbook:distance-and-focal-length)).
 
 The distance is not known for the photos here, and none is known to be life size.
 

@@ -34,11 +34,11 @@ Jeśli zdjęcia powstały w tym samym świetle, możesz ustawić balans na jedny
 
 ## Co o tym wiadomo
 
-W badaniu z 2019 roku Afifi i współautorzy użyli ponad 65 000 par obrazów z błędnym i poprawnym balansem bieli. Według autorów gotowe obrazy trudno skorygować, bo po ustawieniu balansu bieli aparat jeszcze raz zmienia kolory, nierównomiernie i inaczej w każdym modelu.
+[W badaniu z 2019 roku](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html) Afifi i współautorzy użyli ponad 65 000 par obrazów z błędnym i poprawnym balansem bieli. Według autorów gotowe obrazy trudno skorygować, bo po ustawieniu balansu bieli aparat jeszcze raz zmienia kolory, nierównomiernie i inaczej w każdym modelu.
 
-W eksperymencie z 2021 roku, z osobą w różnym świetle, wybór badanych zależał od koloru tła ([światło mieszane](handbook:mixed-light)). W badaniu z 2016 roku z ośmioma rodzajami światła to, jaka biel się podobała, zmieniało się wraz ze światłem i z motywem.
+[W eksperymencie z 2021 roku](https://doi.org/10.2352/issn.2169-2629.2021.29.193), z osobą w różnym świetle, wybór badanych zależał od koloru tła ([światło mieszane](handbook:mixed-light)). [W badaniu z 2016 roku](https://doi.org/10.2352/issn.2470-1173.2016.13.iqsp-219) z ośmioma rodzajami światła to, jaka biel się podobała, zmieniało się wraz ze światłem i z motywem.
 
-W badaniu z 2009 roku ludzie inaczej ustawiali balans tego samego zdjęcia, gdy obok pokazano drugie, zrobione w innym świetle. W około 60% z 84 odpowiedzi zostawiali wtedy więcej dominanty barwnej.
+[W badaniu z 2009 roku](https://doi.org/10.2352/cic.2009.17.1.art00037) ludzie inaczej ustawiali balans tego samego zdjęcia, gdy obok pokazano drugie, zrobione w innym świetle. W około 60% z 84 odpowiedzi zostawiali wtedy więcej dominanty barwnej.
 
 Z tych czterech badań przeczytano tylko streszczenia. W dwóch, które dotyczą preferowanej bieli, nie podano liczby osób.
 

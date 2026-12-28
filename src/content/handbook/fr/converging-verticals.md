@@ -38,11 +38,11 @@ Un appareil penché sur le côté incline toutes les lignes du même angle ([niv
 
 ## Ce que l’on en sait
 
-Dans une étude de 2014, 50 personnes ont comparé 40 photos avec des versions redressées par un logiciel. Elles ont choisi la version redressée dans 75 ou 80 % des comparaisons, selon la façon dont les deux étaient recadrées. Pour quelques photos, l’original a plu autant ou davantage. Les auteurs avaient eux-mêmes conçu le logiciel, qui remettait aussi de niveau les photos penchées. On n’a trouvé aucune étude qui teste seulement les murs qui penchent.
+Dans [une étude de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), 50 personnes ont comparé 40 photos avec des versions redressées par un logiciel. Elles ont choisi la version redressée dans 75 ou 80 % des comparaisons, selon la façon dont les deux étaient recadrées. Pour quelques photos, l’original a plu autant ou davantage. Les auteurs avaient eux-mêmes conçu le logiciel, qui remettait aussi de niveau les photos penchées. On n’a trouvé aucune étude qui teste seulement les murs qui penchent.
 
-Un historien décrit comment les peintres occidentaux gardaient les murs parallèles, et explique que beaucoup de gens, au XIXe siècle, niaient les voir converger.
+[Un historien décrit](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf) comment les peintres occidentaux gardaient les murs parallèles, et explique que beaucoup de gens, au XIXe siècle, niaient les voir converger.
 
-Placez côte à côte deux photos identiques de la tour de Pise : celle de droite semble pencher davantage. Trois chercheurs spécialistes de la vision l’expliquent ainsi : nous nous attendons à ce que des tours vues d’en bas convergent, et deux tours qui restent parallèles semblent donc s’écarter. Ils ne mentionnent aucun test avec des observateurs.
+Placez côte à côte deux photos identiques de la tour de Pise : celle de droite semble pencher davantage. [Trois chercheurs spécialistes de la vision](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) l’expliquent ainsi : nous nous attendons à ce que des tours vues d’en bas convergent, et deux tours qui restent parallèles semblent donc s’écarter. Ils ne mentionnent aucun test avec des observateurs.
 
 ## À essayer
 

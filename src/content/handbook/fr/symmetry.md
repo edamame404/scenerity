@@ -31,21 +31,21 @@ Une forme peut aussi se répéter en tournant autour d’un point, comme les pé
 
 ## Ce que les études ont trouvé
 
-Une synthèse de 2014 rapporte que les gens sont plus sensibles à la symétrie en miroir qu’aux formes qui se répètent par rotation ou par décalage. Un axe vertical se remarque plus facilement qu’un axe horizontal. En général, les gens préfèrent les motifs abstraits symétriques aux motifs aléatoires.
+[Une synthèse de 2014](https://www.mdpi.com/2073-8994/6/4/975/htm) rapporte que les gens sont plus sensibles à la symétrie en miroir qu’aux formes qui se répètent par rotation ou par décalage. Un axe vertical se remarque plus facilement qu’un axe horizontal. En général, les gens préfèrent les motifs abstraits symétriques aux motifs aléatoires.
 
-Avec des photographies, les résultats sont partagés. En 2024, 100 étudiants ont noté la beauté d’images originales et de versions rendues symétriques :
+Avec des photographies, les résultats sont partagés. [En 2024, 100 étudiants](https://www.mdpi.com/2073-8994/16/11/1478) ont noté la beauté d’images originales et de versions rendues symétriques :
 
-- Les formes abstraites plaisaient davantage quand elles étaient symétriques.
+- Les formes abstraites plaisaient davantage quand elles étaient symétriques. Les taches de couleur floues plaisaient davantage telles quelles.
 - Les paysages plaisaient davantage tels quels. C’était la plus grande différence de l’étude.
 - Pour les fleurs et les visages, il n’y avait pas de différence nette.
 
-Une étude antérieure, avec 42 étudiants, allait dans le même sens pour les formes, les paysages et les fleurs, mais les visages y plaisaient davantage quand ils étaient symétriques.
+Une [étude antérieure, avec 42 étudiants](https://doi.org/10.7717/peerj.7078), allait dans le même sens pour les formes, les paysages et les fleurs, mais les visages y plaisaient davantage quand ils étaient symétriques.
 
-Dans un second test de 2024, 49 personnes ont trié rapidement des images et des mots. La symétrie y était associée à des mots agréables, même pour les paysages. Dans tous ces paysages, la gauche et la droite étaient en miroir : ces études ne couvrent donc pas les reflets dans un lac.
+Dans [un second test de 2024](https://www.mdpi.com/2073-8994/16/11/1478), 49 personnes ont trié rapidement des images et des mots. La symétrie y était associée à des mots agréables, même pour les paysages. Dans tous ces paysages, la gauche et la droite étaient en miroir : ces études ne couvrent donc pas les reflets dans un lac.
 
-Les goûts varient aussi. Dans un test de motifs dessinés par ordinateur avec 18 personnes, les deux tiers ont donné des notes bien plus élevées aux motifs en miroir. Pour les autres, la symétrie ne faisait aucune différence.
+Les goûts varient aussi. Dans [un test mené avec 18 personnes](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2016.00210/full) sur des motifs dessinés par ordinateur, les deux tiers ont donné des notes bien plus élevées aux motifs en miroir quand les motifs étaient simples. Quand les motifs se répétaient à de nombreux niveaux, ces personnes aimaient aussi ceux qui n’avaient pas de symétrie en miroir. Pour les autres, la symétrie ne faisait aucune différence.
 
-En 2026, 1 001 personnes ont noté des photos de compositions florales japonaises (ikebana). En Allemagne, au Royaume-Uni et aux États-Unis, celles qui paraissaient plus symétriques étaient aussi jugées plus belles. Au Japon, ce lien était proche de zéro. L’article n’a pas encore été vérifié par d’autres scientifiques (prépublication), et seul son résumé a été lu.
+[En 2026, 1 001 personnes](https://doi.org/10.21203/rs.3.rs-11400599/v2) ont noté des photos de compositions florales japonaises (ikebana). En Allemagne, au Royaume-Uni et aux États-Unis, celles qui paraissaient plus symétriques étaient aussi jugées plus belles. Au Japon, ce lien était proche de zéro. L’article n’a pas encore été vérifié par d’autres scientifiques (prépublication), et seul son résumé a été lu.
 
 ## À essayer
 

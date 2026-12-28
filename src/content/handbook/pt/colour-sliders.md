@@ -35,11 +35,11 @@ O programa escolhe pela cor e não sabe o que é cada coisa. Uma mudança nos ve
 
 ## O que se sabe sobre isso
 
-Em um estudo de 1995, dez pessoas avaliaram fotos de cenas naturais com as cores alteradas. Quando os matizes eram girados, as notas de qualidade e de naturalidade caíam assim que eles se afastavam do original. A força das cores pesava menos. As pessoas preferiram um pouco as versões mais coloridas, embora elas lhes parecessem um tanto artificiais.
+Em [um estudo de 1995](https://doi.org/10.1117/12.207555), dez pessoas avaliaram fotos de cenas naturais com as cores alteradas. Quando os matizes eram girados, as notas de qualidade e de naturalidade caíam assim que eles se afastavam do original. A força das cores pesava menos. As pessoas preferiram um pouco as versões mais coloridas, embora elas lhes parecessem um tanto artificiais.
 
-Um segundo estudo do mesmo ano encontrou a mesma distância entre o que agrada e o que parece natural. Ela diminuía quando as imagens eram mais escuras. Em um terceiro, de 1997, as pessoas preferiram de novo um pouco mais de cor do que no original.
+[Um segundo estudo do mesmo ano](https://doi.org/10.2352/cic.1995.3.1.art00037) encontrou a mesma distância entre o que agrada e o que parece natural. Ela diminuía quando as imagens eram mais escuras. [Em um terceiro, de 1997](https://pure.tue.nl/ws/files/1539825/621989.pdf), as pessoas preferiram de novo um pouco mais de cor do que no original.
 
-Em um estudo de 2023, as pessoas avaliaram fotos do dia a dia com toda a cor, em cinza e com metade da cor. As fotos agradáveis foram consideradas mais agradáveis com toda a cor. As desagradáveis receberam notas piores em cores do que em cinza, mas melhores com toda a cor do que com metade.
+Em [um estudo de 2023](https://doi.org/10.3758/s13423-023-02357-4), as pessoas avaliaram fotos do dia a dia com toda a cor, em cinza e com metade da cor. As fotos agradáveis foram consideradas mais agradáveis com toda a cor. As desagradáveis receberam notas piores em cores do que em cinza, mas melhores com toda a cor do que com metade.
 
 Desses quatro estudos, só foram lidos os resumos. Eles não mencionam predefinições nem sombras coloridas.
 

@@ -49,9 +49,9 @@ Para nieve o arena al sol, la regla dice f/22. Son valores aproximados: una tabl
 
 ## Qué encontraron los estudios
 
-En un estudio, 24 personas juzgaron si 50 fotos eran demasiado oscuras, correctas o demasiado claras. Sus respuestas seguían la luminosidad media, más de cerca en «demasiado clara» que en «demasiado oscura». Los autores concluyeron que también importa lo que hay en la imagen.
+[En un estudio, 24 personas](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) juzgaron si 50 fotos eran demasiado oscuras, correctas o demasiado claras. Sus respuestas seguían la luminosidad media, más de cerca en «demasiado clara» que en «demasiado oscura». Los autores concluyeron que también importa lo que hay en la imagen.
 
-En otro estudio, los participantes ordenaron cinco exposiciones de cada una de 64 escenas. Los autores concluyeron que no hay una única luminosidad de referencia que sirva para todas las escenas. En un tercero, unos voluntarios puntuaron fotos de 10 personas, cada una fotografiada con cinco exposiciones. La exposición no supuso una diferencia clara en lo atractivas que parecían las caras. El tipo de luz y su posición, sí. De estos dos estudios solo se leyeron los resúmenes.
+[En otro estudio](https://doi.org/10.1117/12.768438), los participantes ordenaron cinco exposiciones de cada una de 64 escenas. Los autores concluyeron que no hay una única luminosidad de referencia que sirva para todas las escenas. [En un tercero](https://doi.org/10.1097/iop.0000000000002110), unos voluntarios puntuaron fotos de 10 personas, cada una fotografiada con cinco exposiciones. La exposición no supuso una diferencia clara en lo atractivas que parecían las caras. El tipo de luz y su posición, sí. De estos dos estudios solo se leyeron los resúmenes.
 
 ## Para probar
 

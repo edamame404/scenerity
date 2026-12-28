@@ -46,7 +46,7 @@ Uno schermo emette luce, la carta la riflette soltanto. Se lo schermo è molto l
 
 ## Che cosa è emerso dagli studi
 
-In una prova più di 150 persone hanno confrontato copie JPEG di 50 immagini, salvate con ogni qualità da 1 a 100. Per la maggior parte delle immagini hanno notato solo da 4 a 7 cali di qualità lungo tutta la scala. Di questa prova si parla più a lungo in [RAW, JPEG e HEIF](handbook:raw-and-jpeg).
+[In una prova](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf) più di 150 persone hanno confrontato copie JPEG di 50 immagini, salvate con ogni qualità da 1 a 100. Per la maggior parte delle immagini hanno notato solo da 4 a 7 cali di qualità lungo tutta la scala. Di questa prova si parla più a lungo in [RAW, JPEG e HEIF](handbook:raw-and-jpeg).
 
 ## Da provare
 

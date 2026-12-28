@@ -34,7 +34,7 @@ Wie groß etwas aufgenommen wird, lässt sich als Zahl angeben (Abbildungsmaßst
 
 ## Was darüber bekannt ist
 
-Die dünne Schicht und der Lichtverlust folgen aus der Optik. Eine kurze Suche fand keine Studie, die Nahaufnahmen kleiner Dinge mit weiter gefassten Fotos vergleicht. Zwei Studien kommen dem nahe. Kleine Gegenstände gefielen den Menschen tendenziell besser, wenn sie auch im Bild klein waren ([wie groß das Motiv ist](handbook:subject-size)). Gesichter, die aus sehr geringer Entfernung fotografiert waren, wurden etwas niedriger bewertet als dieselben Gesichter aus größerer Entfernung ([Entfernung und Brennweite](handbook:distance-and-focal-length)).
+Die dünne Schicht und der Lichtverlust folgen aus der Optik. Eine kurze Suche fand keine Studie, die Nahaufnahmen kleiner Dinge mit weiter gefassten Fotos vergleicht. Zwei Studien kommen dem nahe. [Kleine Gegenstände gefielen den Menschen](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf) tendenziell besser, wenn sie auch im Bild klein waren ([wie groß das Motiv ist](handbook:subject-size)). Gesichter, die [aus sehr geringer Entfernung fotografiert](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) waren, wurden etwas niedriger bewertet als dieselben Gesichter aus größerer Entfernung ([Entfernung und Brennweite](handbook:distance-and-focal-length)).
 
 Bei den Fotos hier ist die Entfernung nicht bekannt, und von keinem ist bekannt, dass es Lebensgröße erreicht.
 

@@ -46,9 +46,9 @@ Une carte de profondeur est une image où chaque point représente une distance,
 
 ## Ce que les études ont trouvé
 
-Dans une étude, des personnes ont comparé deux surfaces sur un fond uni. Celle qui avait le moins de contraste paraissait plus éloignée, même quand sa taille suggérait le contraire. Les surfaces semblaient plus éloignées l’une de l’autre quand on regardait avec un seul œil qu’avec les deux. Seul le résumé a été lu, et il ne dit pas combien de personnes ont participé.
+[Dans une étude](https://doi.org/10.1016/0042-6989%2894%2990116-3), des personnes ont comparé deux surfaces sur un fond uni. Celle qui avait le moins de contraste paraissait plus éloignée, même quand sa taille suggérait le contraire. Les surfaces semblaient plus éloignées l’une de l’autre quand on regardait avec un seul œil qu’avec les deux. Seul le résumé a été lu, et il ne dit pas combien de personnes ont participé.
 
-Dans une autre, 10 personnes ont comparé des disques couverts de points ou d’une texture de feuilles, et les plus contrastés paraissaient plus proches dans la plupart des comparaisons. Ensuite, 11 personnes ont comparé des versions de deux détails de photos. Des hautes lumières plus marquées donnaient plus de profondeur, alors que les changements dans les parties sombres ne montraient pas ce lien. Ce sont de petits groupes et des images simples.
+Dans une autre, [10 personnes ont comparé des disques](https://www.cl.cam.ac.uk/~rkm38/pdfs/rempel11rc.pdf) couverts de points ou d’une texture de feuilles, et les plus contrastés paraissaient plus proches dans la plupart des comparaisons. Ensuite, 11 personnes ont comparé des versions de deux détails de photos. Des hautes lumières plus marquées donnaient plus de profondeur, alors que les changements dans les parties sombres ne montraient pas ce lien. Ce sont de petits groupes et des images simples.
 
 On n’a trouvé aucune étude qui teste si les gens préfèrent les photos à trois plans.
 

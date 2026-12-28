@@ -47,11 +47,11 @@ Coloque o assunto na frente de algo muito mais claro, como o céu, e ajuste a ex
 
 ## O que os estudos encontraram
 
-Em um estudo, oito estudantes procuraram animais ou veículos em fotos que passavam rapidamente, e outros oito apenas olharam as mesmas fotos. Quando o alvo recebeu mais contraste e o fundo, menos, ele foi notado e olhado com mais frequência. A mudança oposta teve pouco efeito. Com mais oito estudantes, uma mudança de contraste longe de qualquer objeto também atraiu o olhar, mas menos do que os objetos.
+[Em um estudo](https://pmc.ncbi.nlm.nih.gov/articles/PMC3758209/), oito estudantes procuraram animais ou veículos em fotos que passavam rapidamente, e outros oito apenas olharam as mesmas fotos. Quando o alvo recebeu mais contraste e o fundo, menos, ele foi notado e olhado com mais frequência. A mudança oposta teve pouco efeito. Com mais oito estudantes, uma mudança de contraste longe de qualquer objeto também atraiu o olhar, mas menos do que os objetos.
 
-Em outro, as imagens foram mostradas por cerca de um trigésimo de segundo, e a tarefa era perceber um animal ou comida. Retirar a cor mudou muito pouco o resultado médio. Algumas pessoas ficaram um pouco menos precisas, e reconhecer comida demorou um pouco mais.
+[Em outro](https://doi.org/10.1016/s0042-6989%2800%2900083-3), as imagens foram mostradas a pessoas e macacos por cerca de um trigésimo de segundo, e a tarefa era perceber um animal ou comida. Retirar a cor mudou muito pouco o resultado médio. Algumas pessoas ficaram um pouco menos precisas, e reconhecer comida demorou um pouco mais.
 
-Um terceiro concluiu que os olhos vão mais cedo e com mais frequência para as partes nítidas de uma foto do que para as desfocadas. Quando a tarefa era encontrar uma área nítida ou uma desfocada, a desfocada foi encontrada mais depressa ([desfoque e vinheta](handbook:blur-and-vignette)). Dos dois últimos foram lidos apenas os resumos, e eles não dizem quantas pessoas participaram.
+[Um terceiro](https://doi.org/10.1037/a0029877) concluiu que os olhos vão mais cedo e com mais frequência para as partes nítidas de uma foto do que para as desfocadas. Quando a tarefa era encontrar uma área nítida ou uma desfocada, a desfocada foi encontrada mais depressa ([desfoque e vinheta](handbook:blur-and-vignette)). Dos dois últimos foram lidos apenas os resumos, e eles não dizem quantas pessoas participaram.
 
 ## Para experimentar
 

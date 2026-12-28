@@ -33,7 +33,7 @@ On a photo, the block can show where a large subject could sit: a little high an
 
 No study was found that tested quarters, fifths, musical ratios or the page canon on photographs. The octave lines are an exception, because they are [the lines of thirds](handbook:rule-of-thirds), and those were tested.
 
-Two Japanese studies used plain figures cut in two by a line; only their summaries were read. In 1996, 53 students and 49 kindergarten children ranked six divisions, and both groups liked equal halves most. The students' next choices were 1:1.618 and 1:2.098, the children's was 1:3.885. In 1997, 63 students and 45 children drew the line themselves, and halves were again the most common.
+Two Japanese studies used plain figures cut in two by a line; only their summaries were read. [In 1996, 53 students](https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en) and 49 kindergarten children ranked six divisions, and both groups liked equal halves most. The students' next choices were 1:1.618 and 1:2.098, the children's was 1:3.885. [In 1997, 63 students](https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en) and 45 children drew the line themselves, and halves were again the most common.
 
 Charles Bouleau wrote that Renaissance painters, Botticelli among them, used Alberti's ratios in pictures. This is his reading of the paintings; only an extract of his book and an essay that cites it were read. Van de Graaf's canon is a reconstruction too, of how early printers may have worked.
 

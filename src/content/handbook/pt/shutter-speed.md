@@ -35,9 +35,9 @@ Não se sabe de nenhuma foto deste site feita de uma dessas duas maneiras. A pr�
 
 ## O que os estudos encontraram
 
-Uma foto parada pode dar uma sensação de movimento. Em três experimentos com 77 pessoas (algumas ficaram fora dos resultados), os participantes olharam fotos de pessoas, animais e veículos que se moviam para um lado. Depois disso, viram com mais frequência pontos em movimento se deslocarem para o outro lado, como acontece depois de olhar um movimento real. O estudo não comparou fotos congeladas com fotos borradas.
+Uma foto parada pode dar uma sensação de movimento. Em [três experimentos com 77 pessoas](https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_huk_boroditsky2008.pdf) (algumas ficaram fora dos resultados), os participantes olharam fotos de pessoas, animais e veículos que se moviam para um lado. Depois disso, viram com mais frequência pontos em movimento se deslocarem para o outro lado, como acontece depois de olhar um movimento real. O estudo não comparou fotos congeladas com fotos borradas.
 
-Em um estudo com um jogo de corrida, 49 pessoas jogaram com e sem borrão de movimento acrescentado e avaliaram a velocidade. O borrão não mudou com clareza a velocidade que a corrida parecia ter para elas. Em um pequeno teste de laboratório com três pessoas, um padrão borrado em movimento pareceu mais rápido do que um nítido. Em desenhos, objetos com linhas de velocidade foram avaliados como mais rápidos do que os sem elas, em experimentos com 25 e 30 pessoas.
+Em um [estudo com um jogo de corrida](https://people.csail.mit.edu/lavanya/PDF/sharanetal13_MIG.pdf), 49 pessoas jogaram com e sem borrão de movimento acrescentado e avaliaram a velocidade. O borrão não mudou com clareza a velocidade que a corrida parecia ter para elas. Em [um pequeno teste de laboratório](https://pmc.ncbi.nlm.nih.gov/articles/PMC2792706/) com três pessoas, um padrão borrado em movimento pareceu mais rápido do que um nítido. Em desenhos, objetos com linhas de velocidade foram avaliados como mais rápidos do que os sem elas, em [experimentos com 25 e 30 pessoas](https://pmc.ncbi.nlm.nih.gov/articles/PMC11720975/).
 
 Não foi encontrado nenhum estudo que testasse se o borrão faz uma foto parada parecer mais rápida.
 

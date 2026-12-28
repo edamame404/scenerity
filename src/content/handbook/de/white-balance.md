@@ -37,9 +37,9 @@ Mit der Automatik können Fotos vom selben Ort unterschiedliche Farben haben. Ei
 
 ## Was Studien ergeben haben
 
-In einer Studie von 2025 zu Handyfotos verglichen 20 Personen jeweils zwei Fassungen. Die eine war mit einer Farbkarte korrigiert. Bei der anderen hatte der Fotograf die Farbe nach Augenmaß eingestellt, sodass sie natürlich aussah und dem Gesehenen nahekam. In 72 Prozent der Durchgänge wählten die Teilnehmenden die Fassung des Fotografen als die natürlichere. Die 100 Fotos waren aus denen ausgesucht, bei denen sich die beiden Fassungen am stärksten unterschieden.
+[In einer Studie von 2025](https://arxiv.org/html/2504.05623v2) zu Handyfotos verglichen 20 Personen jeweils zwei Fassungen. Die eine war mit einer Farbkarte korrigiert. Bei der anderen hatte der Fotograf die Farbe nach Augenmaß eingestellt, sodass sie natürlich aussah und dem Gesehenen nahekam. In 72 Prozent der Durchgänge wählten die Teilnehmenden die Fassung des Fotografen als die natürlichere. Die 100 Fotos waren aus denen ausgesucht, bei denen sich die beiden Fassungen am stärksten unterschieden.
 
-In einer älteren Studie zu Fotos, in denen [Innen- und Außenlicht zusammenkommen](handbook:mixed-light), zogen 39 Personen meist die Fassung vor, die auf das Außenlicht abgestimmt war. Das Innenlicht blieb darin warm.
+[In einer älteren Studie](https://openaccess.thecvf.com/content_cvpr_2016/papers/Cheng_Two_Illuminant_Estimation_CVPR_2016_paper.pdf) zu Fotos, in denen [Innen- und Außenlicht zusammenkommen](handbook:mixed-light), zogen 39 Personen meist die Fassung vor, die auf das Außenlicht abgestimmt war. Das Innenlicht blieb darin warm.
 
 ## Zum Ausprobieren
 

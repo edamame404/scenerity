@@ -31,21 +31,21 @@ Eine Form kann sich auch rund um einen Punkt wiederholen, wie die Blütenblätte
 
 ## Was Studien ergeben haben
 
-Eine Übersichtsarbeit von 2014 berichtet, dass Menschen Spiegelsymmetrie leichter wahrnehmen als Formen, die sich durch Drehen oder Verschieben wiederholen. Eine senkrechte Achse wird leichter bemerkt als eine waagerechte. Symmetrische abstrakte Muster gefallen Menschen meist besser als zufällige.
+[Eine Übersichtsarbeit von 2014](https://www.mdpi.com/2073-8994/6/4/975/htm) berichtet, dass Menschen Spiegelsymmetrie leichter wahrnehmen als Formen, die sich durch Drehen oder Verschieben wiederholen. Eine senkrechte Achse wird leichter bemerkt als eine waagerechte. Symmetrische abstrakte Muster gefallen Menschen meist besser als zufällige.
 
-Bei Fotografien waren die Ergebnisse gemischt. 2024 bewerteten 100 Studierende, wie schön sie Originale und symmetrisch gemachte Fassungen fanden:
+Bei Fotografien waren die Ergebnisse gemischt. [2024 bewerteten 100 Studierende](https://www.mdpi.com/2073-8994/16/11/1478), wie schön sie Originale und symmetrisch gemachte Fassungen fanden:
 
-- Abstrakte Formen gefielen besser, wenn sie symmetrisch waren.
+- Abstrakte Formen gefielen besser, wenn sie symmetrisch waren. Verschwommene Farbflecken gefielen besser so, wie sie waren.
 - Landschaften gefielen besser so, wie sie waren. Das war der größte Unterschied in der Studie.
 - Bei Blumen und Gesichtern gab es keinen klaren Unterschied.
 
-Eine frühere Studie mit 42 Studierenden kam bei Formen, Landschaften und Blumen zum gleichen Ergebnis, Gesichter gefielen dort aber besser, wenn sie symmetrisch waren.
+[Eine frühere Studie mit 42 Studierenden](https://doi.org/10.7717/peerj.7078) kam bei Formen, Landschaften und Blumen zum gleichen Ergebnis, Gesichter gefielen dort aber besser, wenn sie symmetrisch waren.
 
-In einem zweiten Test von 2024 sortierten 49 Menschen schnell Bilder und Wörter. Dort war Symmetrie sogar bei Landschaften mit angenehmen Wörtern verknüpft. Alle diese Landschaften waren von links nach rechts gespiegelt, über Spiegelungen in einem See sagen diese Studien also nichts.
+[In einem zweiten Test von 2024](https://www.mdpi.com/2073-8994/16/11/1478) sortierten 49 Menschen schnell Bilder und Wörter. Dort war Symmetrie sogar bei Landschaften mit angenehmen Wörtern verknüpft. Alle diese Landschaften waren von links nach rechts gespiegelt, über Spiegelungen in einem See sagen diese Studien also nichts.
 
-Auch der Geschmack ist verschieden. In einem Test mit computergezeichneten Mustern und 18 Personen bewerteten zwei Drittel die gespiegelten viel höher. Für die übrigen machte Symmetrie keinen Unterschied.
+Auch der Geschmack ist verschieden. [In einem Test mit computergezeichneten Mustern](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2016.00210/full) und 18 Personen bewerteten zwei Drittel die gespiegelten viel höher, wenn die Muster einfach waren. Wiederholten sich die Muster auf vielen Ebenen, gefielen diesen Personen auch die ohne Spiegelsymmetrie. Für die übrigen machte Symmetrie keinen Unterschied.
 
-2026 bewerteten 1001 Menschen Fotos japanischer Blumengestecke (Ikebana). In Deutschland, dem Vereinigten Königreich und den Vereinigten Staaten wurden die Gestecke, die symmetrischer aussahen, auch als schöner bewertet. In Japan lag dieser Zusammenhang nahe null. Andere Forschende haben die Arbeit noch nicht geprüft (Preprint), und gelesen wurde nur die Zusammenfassung.
+[2026 bewerteten 1001 Menschen](https://doi.org/10.21203/rs.3.rs-11400599/v2) Fotos japanischer Blumengestecke (Ikebana). In Deutschland, dem Vereinigten Königreich und den Vereinigten Staaten wurden die Gestecke, die symmetrischer aussahen, auch als schöner bewertet. In Japan lag dieser Zusammenhang nahe null. Andere Forschende haben die Arbeit noch nicht geprüft (Preprint), und gelesen wurde nur die Zusammenfassung.
 
 ## Zum Ausprobieren
 

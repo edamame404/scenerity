@@ -33,13 +33,13 @@ Certaines choses ont tendance à attirer l’œil : les visages, les personnes,
 
 ## Ce que les études ont trouvé
 
-Dans une étude, 15 personnes ont regardé 1003 photos pendant trois secondes chacune. Environ 10 % des arrêts de leur regard (fixations) étaient sur des visages et 11 % sur du texte. Elles regardaient aussi les animaux, les voitures et les mains. Le milieu les attirait beaucoup : 40 % des arrêts se trouvaient dans les 11 % du centre de l’image. Le premier arrêt sur chaque photo n’a pas été compté.
+[Dans une étude, 15 personnes](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf) ont regardé 1003 photos pendant trois secondes chacune. Environ 10 % des arrêts de leur regard (fixations) étaient sur des visages et 11 % sur du texte. Elles regardaient aussi les animaux, les voitures et les mains. Le milieu les attirait beaucoup : 40 % des arrêts se trouvaient dans les 11 % du centre de l’image. Le premier arrêt sur chaque photo n’a pas été compté.
 
-Le contraste n’explique qu’une partie de tout cela. En 2017, 65 personnes ont regardé 40 photos pour les mémoriser. D’autres personnes avaient indiqué combien de sens elles voyaient dans chaque petit morceau de ces photos. Les cartes tirées de leurs réponses correspondaient mieux aux arrêts du regard que les cartes de contraste, et cela dès le premier arrêt.
+Le contraste n’explique qu’une partie de tout cela. [En 2017, 65 personnes](https://viscoglab.ucdavis.edu/sites/g/files/dgvnsk12381/files/inline-files/hendersonhayesnhbreprint.pdf) ont regardé 40 photos pour les mémoriser. D’autres personnes avaient indiqué combien de sens elles voyaient dans chaque petit morceau de ces photos. Les cartes tirées de leurs réponses correspondaient mieux aux arrêts du regard que les cartes de contraste, et cela dès le premier arrêt.
 
-Une autre équipe a constaté que, dans plus de 80 % des cas, les gens regardaient un visage dans les deux premiers arrêts du regard. Dans une étude plus tardive, les visages ont été regardés 16,6 fois plus, et le texte 11,1 fois plus, que des zones comparables de même taille et au même endroit. Seuls les résumés de ces deux études ont été lus.
+[Une autre équipe a constaté](https://proceedings.neurips.cc/paper/2007/hash/708f3cf8100d5e71834b1db77dfa15d6-Abstract.html) que, dans plus de 80 % des cas, les gens regardaient un visage dans les deux premiers arrêts du regard. [Dans une étude plus tardive](https://authors.library.caltech.edu/40670), les visages ont été regardés 16,6 fois plus, et le texte 11,1 fois plus, que des zones comparables de même taille et au même endroit. Seuls les résumés de ces deux études ont été lus.
 
-Dans une autre étude, des personnes ont choisi quel quart d’une photo en couleur garder. Selon l’estimation d’un programme, ces parties attiraient plus l’œil que celles qu’elles évitaient, chez les débutants et, moins nettement, chez les étudiants en photographie. On n’a trouvé aucune étude qui teste séparément les taches claires près du bord.
+[Dans une autre étude](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full), des personnes ont choisi quel quart d’une photo en couleur garder. Selon l’estimation d’un programme, ces parties attiraient plus l’œil que celles qu’elles évitaient, chez les débutants et, moins nettement, chez les étudiants en photographie. On n’a trouvé aucune étude qui teste séparément les taches claires près du bord.
 
 ## À essayer
 

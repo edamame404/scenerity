@@ -37,9 +37,9 @@ Przycięte zdjęcie albo duża odbitka pokazują miękkość, którą mały ekra
 
 ## Co wykazały badania
 
-Gdy ludzie patrzyli na zdjęcia z ostrymi i rozmytymi częściami, ich wzrok szybciej i częściej kierował się ku ostrym. Gdy zadaniem było znalezienie ostrego lub rozmytego obszaru, rozmyty znajdowano szybciej. Z tego badania przeczytano tylko streszczenie, a nie podano w nim, ile osób wzięło udział.
+[Gdy ludzie patrzyli na zdjęcia](https://doi.org/10.1037/a0029877) z ostrymi i rozmytymi częściami, ich wzrok szybciej i częściej kierował się ku ostrym. Gdy zadaniem było znalezienie ostrego lub rozmytego obszaru, rozmyty znajdowano szybciej. Z tego badania przeczytano tylko streszczenie, a nie podano w nim, ile osób wzięło udział.
 
-W innym badaniu silne rozmycie sprawiało, że zaznaczony budynek na obrazie miasta wydawał się bliższy. Wzięło w nim udział dziesięć osób, a uwzględniono odpowiedzi siedmiu. Gdy rozmycie zmieniało się tylko od lewej do prawej, efekt był znacznie mniejszy.
+[W innym badaniu](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/) silne rozmycie sprawiało, że zaznaczony budynek na obrazie miasta wydawał się bliższy. Wzięło w nim udział dziesięć osób, a uwzględniono odpowiedzi siedmiu. Gdy rozmycie zmieniało się tylko od lewej do prawej, efekt był znacznie mniejszy.
 
 ## Co wypróbować
 

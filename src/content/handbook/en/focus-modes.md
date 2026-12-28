@@ -40,7 +40,7 @@ A missed focus cannot be moved afterwards. Sharpening makes edges stronger and d
 
 ## What is known about it
 
-The descriptions here come from the makers' manuals, which say what each mode was built for. No independent study was found that compares how often the two modes miss when the subject moves. One photographer tested a Nikon Z8 on a chart that stood still, about ten photos per mode, and saw little difference in sharpness between focusing once and following. The result depends on the camera, the lens, the light and the speed of the subject.
+The descriptions here come from the makers' manuals, which say what each mode was built for. No independent study was found that compares how often the two modes miss when the subject moves. [One photographer tested a Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) on a chart that stood still, about ten photos per mode, and saw little difference in sharpness between focusing once and following. The result depends on the camera, the lens, the light and the speed of the subject.
 
 ## Things to try
 

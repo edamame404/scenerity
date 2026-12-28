@@ -32,13 +32,13 @@ Fujifilm 的说明书把这当作一种可选的用法：可以用有颜色的�
 - 一次测量适合一种光。遇到[混合光](handbook:mixed-light)，比如同一个画面里既有灯又有窗，另一种光仍会带着颜色。
 - 日落或烛光的颜色也会被去掉。换一种[白平衡](handbook:white-balance)可以把它留住。
 
-用 [RAW 文件](handbook:raw-and-jpeg)时，可以先拍一次卡片，之后在后期里点一下它。JPEG 的余地小一些。2019 年的一项研究解释了原因，这里只读了它的摘要：相机在白平衡之后还会再次改变颜色，而这很难还原。
+用 [RAW 文件](handbook:raw-and-jpeg)时，可以先拍一次卡片，之后在后期里点一下它。JPEG 的余地小一些。[2019 年的一项研究](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html)解释了原因，这里只读了它的摘要：相机在白平衡之后还会再次改变颜色，而这很难还原。
 
 ## 研究有什么发现
 
-2025 年一项有 20 人参加的[白平衡](handbook:white-balance)研究里，在 72% 的比较中，人们认为凭眼睛调整颜色的照片比用色卡校正的照片更自然。
+2025 年一项[有 20 人参加](https://arxiv.org/html/2504.05623v2)的[白平衡](handbook:white-balance)研究里，在 72% 的比较中，人们认为凭眼睛调整颜色的照片比用色卡校正的照片更自然。
 
-2022 年的一项研究用一台 Nikon 相机拍摄了一些彩色硅胶片。在光线均匀的箱子（灯箱）里，用灰卡校准之后，颜色与实测颜色的差距反而比不用灰卡时更大。文章没有说明，不用灰卡的照片是不是用自动模式拍的。
+[2022 年的一项研究](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029)用一台 Nikon 相机拍摄了一些彩色硅胶片。在光线均匀的箱子（灯箱）里，用灰卡校准之后，颜色与实测颜色的差距反而比不用灰卡时更大。文章没有说明，不用灰卡的照片是不是用自动模式拍的。
 
 ## 可以试试
 

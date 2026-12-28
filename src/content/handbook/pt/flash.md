@@ -35,9 +35,9 @@ Alguns flashes conseguem piscar muito rápido enquanto a fresta passa pelo senso
 
 ## O que se sabe sobre isso
 
-Em um estudo, 10 pessoas foram fotografadas com seis tipos de luz, entre eles um flash embutido. Quem viu as fotos achou as pessoas mais atraentes com uma luz em uma caixa de tecido (softbox) vinda de cima, a 45 graus, e menos atraentes com uma luz bem acima da cabeça. Só o resumo foi lido, e ele não traz resultado para o flash.
+[Em um estudo, 10 pessoas](https://doi.org/10.1097/iop.0000000000002110) foram fotografadas com seis tipos de luz, entre eles um flash embutido. Quem viu as fotos achou as pessoas mais atraentes com uma luz em uma caixa de tecido (softbox) vinda de cima, a 45 graus, e menos atraentes com uma luz bem acima da cabeça. Só o resumo foi lido, e ele não traz resultado para o flash.
 
-Um estudo com 14 tipos de peixe concluiu que os flashes tiveram pouco efeito, não maior que o da presença de pessoas por perto. Ser manuseados causou forte estresse nos peixes. Em outro estudo, o comportamento de lagartos não mudou depois de um flash, mas eles trocaram sinais entre si com menos frequência depois do som de um obturador. Só os resumos foram lidos. Não foi encontrado nenhum estudo controlado sobre flash e aves.
+[Um estudo com 14 tipos](https://pmc.ncbi.nlm.nih.gov/articles/PMC6345839/) de peixe concluiu que os flashes tiveram pouco efeito, não maior que o da presença de pessoas por perto. Ser manuseados causou forte estresse nos peixes. [Em outro estudo](https://doi.org/10.1093/czoolo/57.1.77), o comportamento das fêmeas de uma espécie de lagarto não mudou depois de um flash, mas elas trocaram sinais entre si com menos frequência depois do som de um obturador. Só os resumos foram lidos. Não foi encontrado nenhum estudo controlado sobre flash e aves.
 
 ## Para experimentar
 

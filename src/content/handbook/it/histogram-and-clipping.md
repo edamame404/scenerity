@@ -39,7 +39,7 @@ Alcuni fotografi danno tutta la luce che possono senza perdere le parti chiare, 
 
 ## Che cosa è emerso dagli studi
 
-In uno studio, 24 persone hanno giudicato 50 foto di 10 scene come troppo scure, corrette o troppo chiare. Più punti arrivati al massimo aveva una foto, più spesso le persone la dicevano troppo chiara. Per i punti neri il legame era più debole. Gli autori hanno scritto che l’istogramma da solo non dà informazioni sufficienti sull’esposizione di una foto.
+[In uno studio, 24 persone](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) hanno giudicato 50 foto di 10 scene come troppo scure, corrette o troppo chiare. Più punti arrivati al massimo aveva una foto, più spesso le persone la dicevano troppo chiara. Per i punti neri il legame era più debole. Gli autori hanno scritto che l’istogramma da solo non dà informazioni sufficienti sull’esposizione di una foto.
 
 ## Da provare
 

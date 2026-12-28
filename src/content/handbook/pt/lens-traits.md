@@ -39,7 +39,7 @@ Uma lente deixa marcas próprias na imagem.
 
 A Zeiss, fabricante de lentes, escreve que a difração transforma um ponto de luz em um disco. A largura dele em micrômetros (milésimos de milímetro) é mais ou menos igual ao número f: 16 em f/16. Em um sensor de 36 milímetros de largura com 6000 pixels por linha, um pixel tem 6 micrômetros.
 
-Em um estudo da Universidade Purdue, 50 pessoas compararam imagens de duas cenas com e sem distorção em barril acrescentada. Nas duas, 23 pessoas escolheram na maior parte das vezes a versão sem ela, e 5, a curvada. As outras 22 escolheram de forma diferente em cada cena. O desfoque mudou as notas mais do que a distorção. Não foi encontrado nenhum estudo desse tipo sobre cantos escuros ou flare.
+Em [um estudo da Universidade Purdue](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf), 50 pessoas compararam imagens de duas cenas com e sem distorção em barril acrescentada. Nas duas, 23 pessoas escolheram na maior parte das vezes a versão sem ela, e 5, a curvada. As outras 22 escolheram de forma diferente em cada cena. O desfoque mudou as notas mais do que a distorção. Não foi encontrado nenhum estudo desse tipo sobre cantos escuros ou flare.
 
 Áreas pequenas de cinco fotos deste site não mostraram contornos coloridos evidentes. Nenhum ajuste registrado aqui passa de f/11, então uma difração forte também não aparece.
 

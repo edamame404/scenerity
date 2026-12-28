@@ -40,7 +40,7 @@ Muchas cámaras aumentan la nitidez de un JPEG antes de que lo veas. En sus men�
 
 ## Qué se sabe de ello
 
-En un estudio, 15 personas miraron seis imágenes: tres bordes sencillos y tres escenas. Subieron el contraste a lo largo de los bordes todo lo que pudieron antes de que les pareciera un defecto. Las respuestas de dos personas se descartaron porque variaban demasiado. Las demás toleraron menos los halos de anchura media, y más los muy finos o los muy anchos. Los límites variaron mucho de una persona a otra.
+[En un estudio](https://www.cl.cam.ac.uk/~rkm38/pdfs/trentacoste12countershading.pdf), 15 personas miraron seis imágenes: tres bordes sencillos y tres escenas. Subieron el contraste a lo largo de los bordes todo lo que pudieron antes de que les pareciera un defecto. Las respuestas de dos personas se descartaron porque variaban demasiado. Las demás toleraron menos los halos de anchura media, y más los muy finos o los muy anchos. Los límites variaron mucho de una persona a otra.
 
 Los autores señalan también que un halo que se veía bien puede llegar a molestar cuando la imagen se reduce o se mira desde otra distancia. Llaman a su resultado una regla orientativa hasta que se prueben más imágenes.
 

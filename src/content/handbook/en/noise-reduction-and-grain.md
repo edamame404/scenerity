@@ -34,15 +34,15 @@ A smooth sky can show steps instead of an even change of tone (banding). Fine sp
 
 ## Tools that have learned from photos
 
-Some programs remove noise with a network trained on many pictures (machine learning, often sold as AI). They can clean a photo while keeping more of its edges. Researchers who study this write that such a network can lean too much on the pictures it was trained on and add detail that was never there. Only the summary of their paper was read here.
+Some programs remove noise with a network trained on many pictures (machine learning, often sold as AI). They can clean a photo while keeping more of its edges. [Researchers who study this](https://arxiv.org/abs/2201.00429) write that such a network can lean too much on the pictures it was trained on and add detail that was never there. Only the summary of their paper was read here.
 
 World Press Photo, a contest for news and documentary photos, names noise reduction among the smart tools it may accept, as long as they add no new information to the photo and remove none that was captured.
 
 ## What is known about it
 
-Does grain make a photo look sharper? In a study with black-and-white photos of tree bark, sharpness mostly dropped as noise grew, though some people seemed to see more of it. Specks added to edges only lowered the sharpness. Specks added to texture raised it. Only the summary was read, and it does not give the number of people.
+Does grain make a photo look sharper? In [a study with black-and-white photos](https://doi.org/10.2352/j.imagingsci.technol.2011.55.3.030504) of tree bark, sharpness mostly dropped as noise grew, though some people seemed to see more of it. Specks added to edges only lowered the sharpness. Specks added to texture raised it. Only the summary was read, and it does not give the number of people.
 
-In a study from 2024 people compared photos with different amounts of specks and preferred the lower amount every time. Film-like grain was preferred to plain random noise only at a middle strength. In video they preferred no grain at all. Again only the summary was read, without the number of people.
+In [a study from 2024](https://doi.org/10.2352/ei.2024.36.11.hvei-230) people compared photos with different amounts of specks and preferred the lower amount every time. Film-like grain was preferred to plain random noise only at a middle strength. In video they preferred no grain at all. Again only the summary was read, without the number of people.
 
 ## Things to try
 

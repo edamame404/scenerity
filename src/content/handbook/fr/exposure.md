@@ -49,9 +49,9 @@ Pour la neige ou le sable au soleil, la règle dit f/22. Ce sont des valeurs app
 
 ## Ce que les études ont trouvé
 
-Dans une étude, 24 personnes ont jugé 50 photos trop sombres, correctes ou trop claires. Leurs réponses suivaient la luminosité moyenne, de plus près pour « trop claire » que pour « trop sombre ». Les auteurs en ont conclu que ce que montre l’image compte aussi.
+[Dans une étude, 24 personnes](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) ont jugé 50 photos trop sombres, correctes ou trop claires. Leurs réponses suivaient la luminosité moyenne, de plus près pour « trop claire » que pour « trop sombre ». Les auteurs en ont conclu que ce que montre l’image compte aussi.
 
-Dans une autre étude, des personnes ont classé cinq expositions de chacune de 64 scènes. Les auteurs en ont conclu qu’aucune luminosité cible unique ne convient à toutes les scènes. Dans une troisième, des volontaires ont noté des photos de 10 personnes, chacune prise à cinq expositions. L’exposition ne changeait pas clairement l’attrait des visages. Le type de lumière et sa place, si. De ces deux dernières études, seuls les résumés ont été lus.
+[Dans une autre étude](https://doi.org/10.1117/12.768438), des personnes ont classé cinq expositions de chacune de 64 scènes. Les auteurs en ont conclu qu’aucune luminosité cible unique ne convient à toutes les scènes. [Dans une troisième](https://doi.org/10.1097/iop.0000000000002110), des volontaires ont noté des photos de 10 personnes, chacune prise à cinq expositions. L’exposition ne changeait pas clairement l’attrait des visages. Le type de lumière et sa place, si. De ces deux dernières études, seuls les résumés ont été lus.
 
 ## À essayer
 

@@ -33,11 +33,11 @@ A photo is flat, so what you see in it depends on where the camera stood.
 
 ## What studies found
 
-A review from 2022 put together 61 studies on round and angular shapes. On average people liked the round ones moderately more. It was clear for drawings without meaning and for objects, and uncertain for logos and lettering. For rooms and buildings no difference was found, and none among experts in architecture, design and the arts.
+[A review from 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/) put together 61 studies on round and angular shapes. On average people liked the round ones moderately more. It was clear for drawings without meaning and for objects, and uncertain for logos and lettering. For rooms and buildings no difference was found, and none among experts in architecture, design and the arts.
 
-Single studies of rooms and furniture disagree. In 2022, 198 people rated computer-made pictures of living rooms, and the rounded ones scored slightly higher on beauty and liking. In 2025 two experiments with pictures of tables and chairs showed no clear preference for the curved ones. In another, 196 people furnished a virtual living room and chose angular furniture a little more often. Only the summary (abstract) of this last paper, also from 2025, was read.
+Single studies of rooms and furniture disagree. [In 2022, 198 people](https://doi.org/10.3389/fpsyg.2022.933344) rated computer-made pictures of living rooms, and the rounded ones scored slightly higher on beauty and liking. The summary says that this held for modern rooms and for women. In 2025 [two experiments with pictures](https://pmc.ncbi.nlm.nih.gov/articles/PMC12099157/) of tables and chairs showed no clear preference for the curved ones. [In another, 196 people](https://doi.org/10.1038/s41598-025-23543-5) furnished a virtual living room and chose angular furniture a little more often. This came mainly from the men. Only the summary (abstract) of this last paper, also from 2025, was read.
 
-Round and spiky shapes also go with sounds. In a study with 917 people, about 72 percent matched "bouba" with a round shape and "kiki" with a spiky one. The match was reliable in 17 of the 25 languages tested.
+Round and spiky shapes also go with sounds. In [a study with 917 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC8591387/), about 72 percent matched "bouba" with a round shape and "kiki" with a spiky one. The match was reliable in 17 of the 25 languages tested.
 
 These tests used single shapes, objects or rooms. No study was found on what a round or an angular subject does to a whole photo.
 

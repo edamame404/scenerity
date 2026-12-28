@@ -38,11 +38,11 @@ A camera tipped to one side tilts every line by the same angle ([level and tilt]
 
 ## What is known about it
 
-In a study from 2014, 50 people compared 40 photos with versions that a program had set upright. They chose the upright version in 75 or 80 percent of comparisons, depending on how the two were cropped. For a few photos the original was liked as much or more. The authors had built the program, and it also levelled tilted photos. No study was found that tested leaning walls alone.
+In [a study from 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), 50 people compared 40 photos with versions that a program had set upright. They chose the upright version in 75 or 80 percent of comparisons, depending on how the two were cropped. For a few photos the original was liked as much or more. The authors had built the program, and it also levelled tilted photos. No study was found that tested leaning walls alone.
 
-One historian describes how Western painters kept walls parallel, and how many people in the 19th century denied seeing them converge.
+[One historian describes](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf) how Western painters kept walls parallel, and how many people in the 19th century denied seeing them converge.
 
-Place two identical photos of the Leaning Tower of Pisa side by side, and the right one seems to lean more. Three vision researchers explain that we expect towers seen from below to converge, so two that stay parallel look as if they spread apart. They report no test with viewers.
+Place two identical photos of the Leaning Tower of Pisa side by side, and the right one seems to lean more. [Three vision researchers](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) explain that we expect towers seen from below to converge, so two that stay parallel look as if they spread apart. They report no test with viewers.
 
 ## Things to try
 

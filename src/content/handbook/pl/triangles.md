@@ -33,13 +33,13 @@ Poziomy bok często nazywa się podstawą. Róg naprzeciw niej (wierzchołek) po
 
 ## Co wykazały badania
 
-W badaniu z 2012 roku studenci oceniali atrakcyjność zwykłych trójkątów. W dwóch częściach, w których porównywano kierunki, z udziałem 39 i 48 osób, trójkąty zwrócone w górę oceniano wyżej niż zwrócone w dół. We wszystkich trzech częściach badani woleli trójkąty zwarte od długich i wąskich.
+[W badaniu z 2012 roku](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485848/) studenci oceniali atrakcyjność zwykłych trójkątów. W dwóch częściach, w których porównywano kierunki, z udziałem 39 i 48 osób, trójkąty zwrócone w górę oceniano wyżej niż zwrócone w dół. We wszystkich trzech częściach badani woleli trójkąty zwarte od długich i wąskich.
 
 Autor sugerował, że trójkąt stojący na podstawie wygląda na mniej skłonny do przewrócenia się. Napisał też, że w badaniu nie sprawdzono tego wyjaśnienia i że ludzie mogą być po prostu przyzwyczajeni do trójkątów ustawionych w ten sposób.
 
-Trzy inne badania dotyczyły nastroju. W jednym ludzie szybciej łączyli trójkąty zwrócone w dół z nieprzyjemnymi obrazami niż z neutralnymi lub przyjemnymi. W innym 20 osób oceniało te same twarze na tle obu rodzajów trójkątów. Twarze wydawały się bardziej dominujące, gdy trójkąt był zwrócony w dół.
+Trzy inne badania dotyczyły nastroju. [W jednym ludzie szybciej łączyli trójkąty](https://pmc.ncbi.nlm.nih.gov/articles/PMC6097630/) zwrócone w dół z nieprzyjemnymi obrazami niż z neutralnymi lub przyjemnymi. [W innym 20 osób](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690415/) oceniało te same twarze na tle obu rodzajów trójkątów. Twarze wydawały się bardziej dominujące, gdy trójkąt był zwrócony w dół.
 
-W trzecim trójkąty zwrócone w dół, umieszczone obok twarzy, spowalniały odpowiedzi dotyczące twarzy o pozytywnym wyrazie i przyspieszały odpowiedzi dotyczące negatywnych, ale tylko w jednym z dwóch eksperymentów. We wcześniejszym badaniu tej samej grupy stwierdzono, że trójkąt zwrócony w dół ludzie dostrzegają szybciej niż zwrócony w górę. Z tych dwóch prac na potrzeby tej strony przeczytano tylko streszczenia (abstrakty).
+[W trzecim](https://doi.org/10.1037/a0024495) trójkąty zwrócone w dół, umieszczone obok twarzy, spowalniały odpowiedzi dotyczące twarzy o pozytywnym wyrazie i przyspieszały odpowiedzi dotyczące negatywnych, ale tylko w jednym z dwóch eksperymentów. [We wcześniejszym badaniu](https://doi.org/10.1080/02699931.2010.525861) tej samej grupy stwierdzono, że trójkąt zwrócony w dół ludzie dostrzegają szybciej niż zwrócony w górę. Z tych dwóch prac na potrzeby tej strony przeczytano tylko streszczenia (abstrakty).
 
 We wszystkich tych badaniach używano trójkątów narysowanych. Nie znaleziono badania, które sprawdzałoby trójkąty między trzema rzeczami na fotografiach.
 

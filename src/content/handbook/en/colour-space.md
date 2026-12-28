@@ -32,9 +32,9 @@ In a RAW file the space is still open. It is chosen when the photo is [exported]
 
 ## What studies found
 
-In one experiment, 9 people looked at smooth grey and coloured patterns in a virtual reality headset. The darker the pattern, the more bits it needed before the bands disappeared. For grey in sRGB, the paper's chart shows about 7.7 bits for the brightest pattern and about 9.6 for the darkest.
+[In one experiment, 9 people](https://www.cl.cam.ac.uk/~gd355/publications/hvei19_paper.pdf) looked at smooth grey and coloured patterns in a virtual reality headset. The darker the pattern, the more bits it needed before the bands disappeared. For grey in sRGB, the paper's chart shows about 7.7 bits for the brightest pattern and about 9.6 for the darkest.
 
-In another, 23 people who knew what banding looks like rated 86 short video clips, all in 8 bits. The ratings covered most of the scale between invisible and unwatchable.
+[In another, 23 people](https://arxiv.org/abs/2102.00079) who knew what banding looks like rated 86 short video clips, all in 8 bits. The ratings covered most of the scale between invisible and unwatchable.
 
 Neither experiment used still photos. No study was found that compared the same photos in sRGB and Adobe RGB.
 

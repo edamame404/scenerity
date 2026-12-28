@@ -32,9 +32,9 @@ Di solito si possono impostare la grandezza, la forma e la morbidezza del bordo.
 
 ## Che cosa se ne sa
 
-Il rapporto tra sguardo e sfocatura è stato studiato con delle fotografie. In un lavoro del 2013 le persone guardavano un punto nitido prima e più spesso di uno sfocato, anche quando era stato chiesto loro di guardarli tutti e due allo stesso modo. Quando il compito era trovare un punto nitido o uno sfocato, trovavano più in fretta quello sfocato. Gli autori concludono che dipende da che cosa una persona sta cercando. Qui è stato letto solo il riassunto, che non dice quante fossero le persone.
+Il rapporto tra sguardo e sfocatura è stato studiato con delle fotografie. In [un lavoro del 2013](https://doi.org/10.1037/a0029877) le persone guardavano un punto nitido prima e più spesso di uno sfocato, anche quando era stato chiesto loro di guardarli tutti e due allo stesso modo. Quando il compito era trovare un punto nitido o uno sfocato, trovavano più in fretta quello sfocato. Gli autori concludono che dipende da che cosa una persona sta cercando. Qui è stato letto solo il riassunto, che non dice quante fossero le persone.
 
-La modalità ritratto per telefoni citata sopra è stata provata dai suoi autori con 6 persone e 64 immagini. Tutte l’hanno preferita ai due metodi più vecchi inclusi nella prova.
+La modalità ritratto per telefoni citata sopra [è stata provata dai suoi autori](https://ar5iv.labs.arxiv.org/html/1806.04171) con 6 persone e 64 immagini. Tutte l’hanno preferita ai due metodi più vecchi inclusi nella prova.
 
 Per gli angoli più scuri non è stato trovato nessuno studio che misurasse dove guardano le persone. Il consiglio secondo cui una vignettatura guida l’occhio verso il centro viene dalla pratica.
 

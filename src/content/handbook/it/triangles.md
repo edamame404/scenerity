@@ -33,13 +33,13 @@ Il lato orizzontale si chiama spesso base. Il vertice opposto (apice) mostra da 
 
 ## Che cosa è emerso dagli studi
 
-In uno studio del 2012 alcuni studenti hanno valutato quanto fossero attraenti dei semplici triangoli. Nelle due parti che confrontavano le direzioni, con 39 e 48 persone, i triangoli rivolti verso l’alto hanno avuto voti più alti di quelli rivolti verso il basso. In tutte e tre le parti le persone preferivano i triangoli compatti a quelli lunghi e sottili.
+In [uno studio del 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485848/) alcuni studenti hanno valutato quanto fossero attraenti dei semplici triangoli. Nelle due parti che confrontavano le direzioni, con 39 e 48 persone, i triangoli rivolti verso l’alto hanno avuto voti più alti di quelli rivolti verso il basso. In tutte e tre le parti le persone preferivano i triangoli compatti a quelli lunghi e sottili.
 
 L’autore ha ipotizzato che un triangolo appoggiato sulla base sembri meno a rischio di cadere. Ha anche scritto che lo studio non aveva verificato questa spiegazione, e che forse le persone sono semplicemente abituate a vedere i triangoli in quel verso.
 
-Altri tre studi hanno riguardato lo stato d’animo. In uno, le persone collegavano i triangoli rivolti verso il basso a immagini spiacevoli più in fretta che a immagini neutre o piacevoli. In un altro, 20 persone hanno valutato gli stessi volti davanti a tutti e due i tipi di triangolo. I volti sembravano più dominanti quando il triangolo era rivolto verso il basso.
+Altri tre studi hanno riguardato lo stato d’animo. In uno, [le persone collegavano i triangoli](https://pmc.ncbi.nlm.nih.gov/articles/PMC6097630/) rivolti verso il basso a immagini spiacevoli più in fretta che a immagini neutre o piacevoli. [In un altro, 20 persone](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690415/) hanno valutato gli stessi volti davanti a tutti e due i tipi di triangolo. I volti sembravano più dominanti quando il triangolo era rivolto verso il basso.
 
-Nel terzo, i triangoli rivolti verso il basso accanto a un volto rallentavano le risposte sui volti con un’espressione positiva e acceleravano quelle sui volti con un’espressione negativa, ma solo in uno dei due esperimenti. Uno studio precedente dello stesso gruppo ha trovato che le persone individuano un triangolo rivolto verso il basso più in fretta di uno rivolto verso l’alto. Di questi ultimi due, per questa pagina sono stati letti solo i riassunti (gli abstract).
+[Nel terzo](https://doi.org/10.1037/a0024495), i triangoli rivolti verso il basso accanto a un volto rallentavano le risposte sui volti con un’espressione positiva e acceleravano quelle sui volti con un’espressione negativa, ma solo in uno dei due esperimenti. [Uno studio precedente](https://doi.org/10.1080/02699931.2010.525861) dello stesso gruppo ha trovato che le persone individuano un triangolo rivolto verso il basso più in fretta di uno rivolto verso l’alto. Di questi ultimi due, per questa pagina sono stati letti solo i riassunti (gli abstract).
 
 Tutti questi studi usavano triangoli disegnati. Non è stato trovato nessuno studio che abbia messo alla prova i triangoli tra tre cose nelle fotografie.
 

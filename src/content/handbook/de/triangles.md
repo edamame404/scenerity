@@ -33,13 +33,13 @@ Die waagerechte Seite heißt oft Grundseite oder Basis. Die Ecke gegenüber (Spi
 
 ## Was Studien ergeben haben
 
-In einer Studie von 2012 bewerteten Studierende, wie ansprechend sie einfache Dreiecke fanden. In den beiden Teilen, in denen Richtungen verglichen wurden, mit 39 und 48 Menschen, wurden Dreiecke mit der Spitze nach oben höher bewertet als solche mit der Spitze nach unten. In allen drei Teilen zogen die Teilnehmenden gedrungene Dreiecke langen, schmalen vor.
+[In einer Studie von 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485848/) bewerteten Studierende, wie ansprechend sie einfache Dreiecke fanden. In den beiden Teilen, in denen Richtungen verglichen wurden, mit 39 und 48 Menschen, wurden Dreiecke mit der Spitze nach oben höher bewertet als solche mit der Spitze nach unten. In allen drei Teilen zogen die Teilnehmenden gedrungene Dreiecke langen, schmalen vor.
 
 Der Autor vermutete, dass ein Dreieck auf seiner Grundseite weniger so aussieht, als könnte es umfallen. Er schrieb auch, dass die Studie diese Erklärung nicht geprüft hat und dass Menschen es vielleicht einfach gewohnt sind, Dreiecke so herum zu sehen.
 
-Drei andere Studien befassten sich mit der Stimmung. In einer verknüpften Menschen Dreiecke mit der Spitze nach unten schneller mit unangenehmen Bildern als mit neutralen oder angenehmen. In einer anderen bewerteten 20 Menschen dieselben Gesichter vor beiden Arten von Dreiecken. Die Gesichter wirkten dominanter, wenn das Dreieck nach unten zeigte.
+Drei andere Studien befassten sich mit der Stimmung. [In einer verknüpften Menschen Dreiecke](https://pmc.ncbi.nlm.nih.gov/articles/PMC6097630/) mit der Spitze nach unten schneller mit unangenehmen Bildern als mit neutralen oder angenehmen. [In einer anderen bewerteten 20 Menschen](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690415/) dieselben Gesichter vor beiden Arten von Dreiecken. Die Gesichter wirkten dominanter, wenn das Dreieck nach unten zeigte.
 
-In der dritten verlangsamten nach unten zeigende Dreiecke neben einem Gesicht die Antworten bei Gesichtern mit positivem Ausdruck und beschleunigten sie bei negativen, aber nur in einem von zwei Experimenten. Eine frühere Studie derselben Gruppe ergab, dass Menschen ein nach unten zeigendes Dreieck schneller entdecken als ein nach oben zeigendes. Von diesen beiden wurden für diese Seite nur die Zusammenfassungen (Abstracts) gelesen.
+[In der dritten](https://doi.org/10.1037/a0024495) verlangsamten nach unten zeigende Dreiecke neben einem Gesicht die Antworten bei Gesichtern mit positivem Ausdruck und beschleunigten sie bei negativen, aber nur in einem von zwei Experimenten. [Eine frühere Studie](https://doi.org/10.1080/02699931.2010.525861) derselben Gruppe ergab, dass Menschen ein nach unten zeigendes Dreieck schneller entdecken als ein nach oben zeigendes. Von diesen beiden wurden für diese Seite nur die Zusammenfassungen (Abstracts) gelesen.
 
 Alle diese Studien verwendeten gezeichnete Dreiecke. Es wurde keine Studie gefunden, die Dreiecke zwischen drei Dingen auf Fotografien geprüft hat.
 

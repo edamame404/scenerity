@@ -39,11 +39,11 @@ El marco y la vista suelen estar a distancias muy distintas, así que uno de los
 
 No se ha encontrado ningún estudio que comparara la misma escena con y sin una ventana o un arco. Otros tres se acercan a la pregunta. Solo se leyeron sus resúmenes.
 
-Uno siguió la mirada de la gente por fotos en las que la composición encierra el objeto principal (marco cerrado). Esas fotos recibieron más miradas, y más largas, y los autores dicen que esto ayuda a centrarse en el objeto principal. El resumen no dice cuántas personas participaron ni si entre los marcos había ventanas y arcos.
+[Uno siguió la mirada](https://doi.org/10.1177/21582440241290629) de la gente por fotos en las que la composición encierra el objeto principal (marco cerrado). Esas fotos recibieron más miradas, y más largas, y los autores dicen que esto ayuda a centrarse en el objeto principal. El resumen no dice cuántas personas participaron ni si entre los marcos había ventanas y arcos.
 
-En otro, se colocó un marco real a cierta distancia de una foto. Las 32 personas valoraron la escena como más profunda que sin él. En una segunda prueba, 12 personas vieron más profundidad con el marco delante o detrás de la foto que a la misma distancia. Ese marco era un objeto aparte, así que un arco dentro de una foto queda aquí sin probar.
+En otro, [se colocó un marco real](https://doi.org/10.3758/s13414-021-02345-7) a cierta distancia de una foto. Las 32 personas valoraron la escena como más profunda que sin él. En una segunda prueba, 12 personas vieron más profundidad con el marco delante o detrás de la foto que a la misma distancia. Ese marco era un objeto aparte, así que un arco dentro de una foto queda aquí sin probar.
 
-El tercero encontró que los ojos van antes y más a menudo a las partes nítidas de una foto que a las desenfocadas. Cuando la tarea era encontrar una zona nítida o una desenfocada, la desenfocada se encontraba antes (más en [desenfoque añadido y viñeta](handbook:blur-and-vignette)).
+[El tercero encontró](https://doi.org/10.1037/a0029877) que los ojos van antes y más a menudo a las partes nítidas de una foto que a las desenfocadas. Cuando la tarea era encontrar una zona nítida o una desenfocada, la desenfocada se encontraba antes (más en [desenfoque añadido y viñeta](handbook:blur-and-vignette)).
 
 ## Para probar
 

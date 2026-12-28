@@ -39,11 +39,11 @@ Niektóre lampy dają prawie jeden kolor. Pod starą niskoprężną lampą sodow
 
 ## Co wykazały badania
 
-W badaniu z 2016 roku 39 osób oglądało 33 zdjęcia, na których było zarówno światło we wnętrzu, jak i z zewnątrz. Każde pokazano w dwóch wersjach, po jednej ustawionej pod każde światło. W prawie 80% wyborów wolano wersję ustawioną pod światło z zewnątrz, w której pokój pozostawał ciepły.
+W [badaniu z 2016 roku](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf) 39 osób oglądało 33 zdjęcia, na których było zarówno światło we wnętrzu, jak i z zewnątrz. Każde pokazano w dwóch wersjach, po jednej ustawionej pod każde światło. W prawie 80% wyborów wolano wersję ustawioną pod światło z zewnątrz, w której pokój pozostawał ciepły.
 
-W drugim teście 34 osoby mogły wybrać także mieszanki obu ustawień. Przy świetle z wnętrza i z zewnątrz wybór skłaniał się ku jednej czwartej ustawienia pod wnętrze i trzem czwartym pod światło z zewnątrz. Przy pięciu zdjęciach z dwoma podobnymi światłami, takimi jak słońce i cień, przewaga była słabsza i skłaniała się ku równej mieszance. Żaden z testów nie obejmował neonów, kolorowych lamp ani lampy błyskowej.
+[W drugim teście](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf) 34 osoby mogły wybrać także mieszanki obu ustawień. Przy świetle z wnętrza i z zewnątrz wybór skłaniał się ku jednej czwartej ustawienia pod wnętrze i trzem czwartym pod światło z zewnątrz. Przy pięciu zdjęciach z dwoma podobnymi światłami, takimi jak słońce i cień, przewaga była słabsza i skłaniała się ku równej mieszance. Żaden z testów nie obejmował neonów, kolorowych lamp ani lampy błyskowej.
 
-W badaniu z 2021 roku osobno oświetlano osobę i tło, za każdym razem chłodniejszymi lub cieplejszymi lampami. Przy ciepłym tle o wyborze decydował wygląd skóry. Przy chłodnym skłaniano się ku temu samemu kolorowi światła na osobie i na tle. Przeczytano tylko streszczenie. Nie podano w nim liczby osób.
+[W badaniu z 2021 roku](https://doi.org/10.2352/issn.2169-2629.2021.29.193) osobno oświetlano osobę i tło, za każdym razem chłodniejszymi lub cieplejszymi lampami. Przy ciepłym tle o wyborze decydował wygląd skóry. Przy chłodnym skłaniano się ku temu samemu kolorowi światła na osobie i na tle. Przeczytano tylko streszczenie. Nie podano w nim liczby osób.
 
 ## Co wypróbować
 

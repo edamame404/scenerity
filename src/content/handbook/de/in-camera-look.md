@@ -40,11 +40,11 @@ Eine [RAW-Datei](handbook:raw-and-jpeg) lässt viele dieser Entscheidungen für 
 
 ## Was darüber bekannt ist
 
-In einem Experiment beurteilten 37 Personen Bilder mit hinzugefügtem Rauschen und Fassungen, die am Computer geglättet worden waren. Unschärfe wog in ihrem Qualitätsurteil am schwersten. Bei einem Bild gefiel zehn von ihnen die verrauschte Fassung besser als zwei geglättete, vor allem weil diese unscharf waren.
+[In einem Experiment beurteilten 37 Personen](https://new.eurasip.org/Proceedings/Eusipco/Eusipco2006/papers/1568981855.pdf) Bilder mit hinzugefügtem Rauschen und Fassungen, die am Computer geglättet worden waren. Unschärfe wog in ihrem Qualitätsurteil am schwersten. Zehn von ihnen sahen sich ein Bild noch einmal an. Als Gruppe mochten sie die verrauschte Fassung tendenziell lieber als zwei geglättete, vor allem weil diese unscharf waren.
 
-In einem anderen zeigten 86 Antworten von Studierenden keinen klaren Unterschied zwischen fünf Arten, ein Schwarz-Weiß-Foto zu glätten. Einige haben die Skala womöglich falsch verstanden.
+[In einem anderen zeigten 86 Antworten](https://arxiv.org/abs/2012.10472) von Studierenden keinen klaren Unterschied zwischen fünf Arten, ein Schwarz-Weiß-Foto zu glätten. Einige haben die Skala womöglich falsch verstanden.
 
-In einer Abschlussarbeit über Handyfotos, bei denen Kontrast, Klarheit und Schärfe bearbeitet wurden, hingen die Vorlieben von der Person und vom Bild ab, und keine Bearbeitung wurde klar bevorzugt. Nur die Zusammenfassung war zugänglich.
+[In einer Abschlussarbeit über Handyfotos](https://repository.rit.edu/theses/10237), bei denen Kontrast, Klarheit und Schärfe bearbeitet wurden, hingen die Vorlieben von der Person und vom Bild ab, und keine Bearbeitung wurde klar bevorzugt. Nur die Zusammenfassung war zugänglich.
 
 Es wurde keine Studie gefunden, die die Einstellungen der Kameras selbst verglichen hat.
 

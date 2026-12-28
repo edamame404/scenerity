@@ -44,9 +44,9 @@ Dieselbe Zahl kann an zwei Kameras unterschiedlich aussehen. Es wurde kein Test 
 
 ## Was Studien ergeben haben
 
-Ein Aufsatz von 1936 zitiert Irwin Priest, der die Mired-Skala vorgeschlagen hat: Unter den besten Sehbedingungen ist ein Unterschied von 1 Mired gerade noch zu erkennen, und auch das nicht sicher. Dabei ging es um die Farbe von Licht. Es gibt Tests mit ganzen Fotos, aber keiner davon ließ sich für diesen Artikel öffnen.
+[Ein Aufsatz von 1936](https://nvlpubs.nist.gov/nistpubs/jres/17/jresv17n5p771_A1b.pdf) zitiert [Irwin Priest](https://doi.org/10.1364/JOSA.23.000041), der die Mired-Skala vorgeschlagen hat: Unter den besten Sehbedingungen ist ein Unterschied von 1 Mired gerade noch zu erkennen, und auch das nicht sicher. Dabei ging es um die Farbe von Licht. Es gibt Tests mit ganzen Fotos, aber keiner davon ließ sich für diesen Artikel öffnen.
 
-2025 fotografierten Forschende bei Samsung eine Farbkarte mit vier Handykameras. Die unverarbeiteten Werte für dasselbe Licht unterschieden sich von Kamera zu Kamera. Nach der Umrechnung in eine gemeinsame Farbskala war der größte Teil des Unterschieds verschwunden. Kelvin-Einstellungen wurden dabei nicht verglichen.
+2025 fotografierten [Forschende bei Samsung](https://arxiv.org/html/2507.01342v2) eine Farbkarte mit vier Kameras in zwei Handys. Die unverarbeiteten Werte für dasselbe Licht unterschieden sich von Kamera zu Kamera. Nach dem eigenen Weißabgleich jeder Kamera und der Umrechnung in eine gemeinsame Farbskala war der größte Teil des Unterschieds verschwunden. Kelvin-Einstellungen wurden dabei nicht verglichen.
 
 ## Zum Ausprobieren
 

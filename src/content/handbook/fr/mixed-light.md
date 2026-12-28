@@ -39,11 +39,11 @@ Certaines lampes donnent une lumière presque d’une seule couleur. Sous un anc
 
 ## Ce que les études ont trouvé
 
-Dans une étude de 2016, 39 personnes ont vu 33 photos où se mélangeaient lumière intérieure et lumière extérieure, chacune en deux versions, une réglée pour chaque lumière. Dans près de 80 % des choix, elles ont préféré la version réglée pour la lumière extérieure, où la pièce restait chaude.
+Dans [une étude de 2016](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf), 39 personnes ont vu 33 photos où se mélangeaient lumière intérieure et lumière extérieure, chacune en deux versions, une réglée pour chaque lumière. Dans près de 80 % des choix, elles ont préféré la version réglée pour la lumière extérieure, où la pièce restait chaude.
 
-Dans un deuxième test, 34 personnes pouvaient aussi choisir des mélanges des deux réglages. Avec une lumière intérieure et une lumière extérieure, le choix penchait vers un quart d’intérieur et trois quarts d’extérieur. Pour cinq photos avec deux lumières semblables, comme le soleil et l’ombre, il penchait moins fortement, vers un mélange à parts égales. Aucun des deux tests ne portait sur le néon, les lampes colorées ou le flash.
+Dans [un deuxième test](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf), 34 personnes pouvaient aussi choisir des mélanges des deux réglages. Avec une lumière intérieure et une lumière extérieure, le choix penchait vers un quart d’intérieur et trois quarts d’extérieur. Pour cinq photos avec deux lumières semblables, comme le soleil et l’ombre, il penchait moins fortement, vers un mélange à parts égales. Aucun des deux tests ne portait sur le néon, les lampes colorées ou le flash.
 
-Dans une étude de 2021, une personne et le fond étaient éclairés séparément, chacun avec des lampes plus froides ou plus chaudes. Avec un fond chaud, l’aspect de la peau décidait du choix. Avec un fond froid, les gens penchaient vers une même couleur de lumière sur les deux. Seul le résumé a été lu. Il n’indique pas le nombre de personnes.
+Dans [une étude de 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193), une personne et le fond étaient éclairés séparément, chacun avec des lampes plus froides ou plus chaudes. Avec un fond chaud, l’aspect de la peau décidait du choix. Avec un fond froid, les gens penchaient vers une même couleur de lumière sur les deux. Seul le résumé a été lu. Il n’indique pas le nombre de personnes.
 
 ## À essayer
 

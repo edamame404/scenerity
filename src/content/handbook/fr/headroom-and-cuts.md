@@ -40,9 +40,9 @@ La règle concerne les personnes que l’on perçoit comme entières. Une photo 
 
 On n’a trouvé aucune étude qui teste l’espace au-dessus de la tête, ni aucune qui compare les coupes aux articulations et les coupes entre elles. Ces deux conseils viennent de l’enseignement et de la pratique.
 
-Deux études ont examiné des portraits recadrés pour d’autres raisons. Dans l’une, 83 étudiants ont vu des visages coupés au front ou au menton, et se sont souvenus ensuite d’une plus grande partie du visage que celle qui avait été montrée. Chez les 41 étudiants interrogés dans la demi-minute, l’effet était plus fort au front. Chez les 42 autres, interrogés plus tard, cette différence n’apparaissait pas.
+Deux études ont examiné des portraits recadrés pour d’autres raisons. [Dans l’une, 83 étudiants](https://research.sabanciuniv.edu/id/eprint/34272/1/Boundary_Extension_in_Face_Processing.pdf) ont vu des visages coupés au front ou au menton, et se sont souvenus ensuite d’une plus grande partie du visage que celle qui avait été montrée. Chez les 41 étudiants interrogés dans la demi-minute, l’effet était plus fort au front. Chez les 42 autres, interrogés plus tard, cette différence n’apparaissait pas.
 
-Dans l’autre, 61 étudiants, 32 femmes et 29 hommes, ont chacun recadré un portrait d’eux-mêmes à mi-corps pour un réseau professionnel imaginaire. Dans les recadrages des hommes, le visage occupait une plus grande part de la hauteur visible de la figure que dans ceux des femmes : 58 % contre 51 % en moyenne. L’étude n’a pas demandé quel recadrage plaît le plus aux autres.
+[Dans l’autre, 61 étudiants](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.02295/full), 32 femmes et 29 hommes, ont chacun recadré un portrait d’eux-mêmes à mi-corps pour un réseau professionnel imaginaire. Dans les recadrages des hommes, le visage occupait une plus grande part de la hauteur visible de la figure que dans ceux des femmes : 58 % contre 51 % en moyenne. L’étude n’a pas demandé quel recadrage plaît le plus aux autres.
 
 ## À essayer
 

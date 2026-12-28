@@ -32,9 +32,9 @@ Größe, Form und Weichheit des Übergangs lassen sich meist einstellen. Bei ein
 
 ## Was darüber bekannt ist
 
-Wie der Blick auf Unschärfe reagiert, wurde mit Fotografien untersucht. In einer Arbeit von 2013 sahen Menschen früher und öfter auf eine scharfe Stelle als auf eine unscharfe, selbst wenn sie beide gleich oft ansehen sollten. War die Aufgabe, eine scharfe oder eine unscharfe Stelle zu finden, fanden sie die unscharfe schneller. Die Autoren schließen daraus, dass es davon abhängt, wonach jemand sucht. Gelesen wurde hier nur die Zusammenfassung, und sie nennt die Zahl der Teilnehmenden nicht.
+Wie der Blick auf Unschärfe reagiert, wurde mit Fotografien untersucht. In [einer Arbeit von 2013](https://doi.org/10.1037/a0029877) sahen Menschen früher und öfter auf eine scharfe Stelle als auf eine unscharfe, selbst wenn sie beide gleich oft ansehen sollten. War die Aufgabe, eine scharfe oder eine unscharfe Stelle zu finden, fanden sie die unscharfe schneller. Die Autoren schließen daraus, dass es davon abhängt, wonach jemand sucht. Gelesen wurde hier nur die Zusammenfassung, und sie nennt die Zahl der Teilnehmenden nicht.
 
-Den oben erwähnten Porträtmodus testeten seine Entwickler mit 6 Personen und 64 Bildern. Alle zogen ihn den beiden älteren Verfahren im Test vor.
+Den oben erwähnten Porträtmodus [testeten seine Entwickler](https://ar5iv.labs.arxiv.org/html/1806.04171) mit 6 Personen und 64 Bildern. Alle zogen ihn den beiden älteren Verfahren im Test vor.
 
 Zu dunkleren Ecken wurde keine Studie gefunden, die gemessen hat, wohin Menschen schauen. Der Rat, eine Vignette führe den Blick zur Mitte, stammt aus der Praxis.
 

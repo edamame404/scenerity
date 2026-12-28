@@ -46,9 +46,9 @@ Mapa głębi to obraz, na którym każdy punkt oznacza odległość, na przykła
 
 ## Co wykazały badania
 
-W jednym badaniu ludzie porównywali dwa pola na jednolitym tle. To o mniejszym kontraście wydawało się dalsze, nawet gdy jego wielkość sugerowała coś przeciwnego. Pola wydawały się bardziej oddalone od siebie, gdy patrzono jednym okiem, niż gdy obojgiem. Przeczytano tylko streszczenie, w którym nie podano, ile osób wzięło udział.
+[W jednym badaniu](https://doi.org/10.1016/0042-6989%2894%2990116-3) ludzie porównywali dwa pola na jednolitym tle. To o mniejszym kontraście wydawało się dalsze, nawet gdy jego wielkość sugerowała coś przeciwnego. Pola wydawały się bardziej oddalone od siebie, gdy patrzono jednym okiem, niż gdy obojgiem. Przeczytano tylko streszczenie, w którym nie podano, ile osób wzięło udział.
 
-W innym 10 osób porównywało krążki z kropkami lub z fakturą liści i w większości porównań te o większym kontraście wydawały się bliższe. Następnie 11 osób porównywało wersje dwóch fragmentów zdjęć. Mocniejsze światła dawały więcej głębi, a dla zmian w ciemnych partiach takiego związku nie wykazano. To małe grupy i proste obrazy.
+W innym [10 osób porównywało krążki](https://www.cl.cam.ac.uk/~rkm38/pdfs/rempel11rc.pdf) z kropkami lub z fakturą liści i w większości porównań te o większym kontraście wydawały się bliższe. Następnie 11 osób porównywało wersje dwóch fragmentów zdjęć. Mocniejsze światła dawały więcej głębi, a dla zmian w ciemnych partiach takiego związku nie wykazano. To małe grupy i proste obrazy.
 
 Nie znaleziono badania, które sprawdzałoby, czy ludzie wolą zdjęcia z trzema planami.
 

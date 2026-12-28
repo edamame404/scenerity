@@ -37,9 +37,9 @@ Puoi cambiare chiari e scuri senza toccare le impostazioni. Gira intorno finché
 
 I pittori ne scrivevano molto prima della fotografia. Joshua Reynolds consigliava che una parte del quadro fosse la più chiara possibile e un’altra la più scura possibile. Nel 1797 John Thomas Smith scrisse che in un quadro non dovrebbero mai comparire due luci uguali. Sono opinioni del loro tempo, e non è stata trovata nessuna verifica fatta su fotografie.
 
-L’attenzione è stata studiata meglio. Un contrasto forte attira l’occhio, ma i volti, le persone e le scritte spesso lo attirano di più.
+L’attenzione è stata studiata meglio. Un contrasto forte attira l’occhio, ma in alcune foto le persone hanno guardato [volti, persone e scritte](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html), mentre un programma basato sul contrasto prevedeva che guardassero altrove.
 
-In uno studio su coppie di colori, 48 persone tendevano a preferire le coppie con una differenza di chiarezza maggiore. Usava semplici forme colorate, quindi dice poco sulle foto intere.
+In [uno studio su coppie di colori](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488/), 48 persone tendevano a preferire le coppie con una differenza di chiarezza maggiore. Usava semplici forme colorate, quindi dice poco sulle foto intere.
 
 ## Da provare
 

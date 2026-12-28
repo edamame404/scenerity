@@ -40,9 +40,9 @@ Viele Lampen werden 100- oder 120-mal pro Sekunde heller und dunkler (Flimmern).
 
 ## Was darüber bekannt ist
 
-Hersteller veröffentlichen selten, wie lange das Auslesen dauert. Astronomen haben bei 11 Typen von Videokameras etwa 14 bis 39 Tausendstelsekunden gemessen. Fotokameras wurden nicht geprüft, und gelesen wurde nur eine Fassung aus der Zeit vor der Begutachtung durch andere Fachleute (Preprint).
+Hersteller veröffentlichen selten, wie lange das Auslesen dauert. [Astronomen haben bei 11 Typen von Videokameras](https://arxiv.org/abs/2608.28304) etwa 14 bis 39 Tausendstelsekunden gemessen. Fotokameras wurden nicht geprüft, und gelesen wurde nur eine Fassung aus der Zeit vor der Begutachtung durch andere Fachleute (Preprint).
 
-In einer Studie der Purdue University verglichen 50 Menschen unbewegte Bilder. Einige davon waren um etwa 4 bis 12 Grad schräg verzerrt, als hätte die Kamera geschwenkt. Bei gleicher Unschärfe wurde das schrägere Bild oft schlechter bewertet. In einer Szene mit vielen gebogenen Kanten war die Wirkung schwächer. Es wurde keine Studie zu verbogenen Rotorblättern gefunden und auch keine dazu, welche Schräge Menschen gerade noch bemerken.
+In [einer Studie der Purdue University](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf) verglichen 50 Menschen unbewegte Bilder. Einige davon waren um etwa 4 bis 12 Grad schräg verzerrt, als hätte die Kamera geschwenkt. Bei gleicher Unschärfe wurde das schrägere Bild oft schlechter bewertet. In einer Szene mit vielen gebogenen Kanten war die Wirkung schwächer. Es wurde keine Studie zu verbogenen Rotorblättern gefunden und auch keine dazu, welche Schräge Menschen gerade noch bemerken.
 
 ## Zum Ausprobieren
 

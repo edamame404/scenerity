@@ -37,9 +37,9 @@ In automatic mode, photos of the same place may differ in colour. A preset or a 
 
 ## What studies found
 
-In a 2025 study of phone photos, 20 people compared pairs. One version was corrected with a colour chart. In the other, the photographer had set the colour by eye, to look natural and close to what was seen. People chose the photographer's version as more natural in 72 percent of the trials. The 100 photos were picked from those where the two versions differed most.
+[In a 2025 study](https://arxiv.org/html/2504.05623v2) of phone photos, 20 people compared pairs. One version was corrected with a colour chart. In the other, the photographer had set the colour by eye, to look natural and close to what was seen. People chose the photographer's version as more natural in 72 percent of the trials. The 100 photos were picked from those where the two versions differed most.
 
-In an older study of photos with [indoor and outdoor light together](handbook:mixed-light), 39 people mostly preferred the version corrected for the outdoor light, which left the indoor light warm.
+[In an older study](https://openaccess.thecvf.com/content_cvpr_2016/papers/Cheng_Two_Illuminant_Estimation_CVPR_2016_paper.pdf) of photos with [indoor and outdoor light together](handbook:mixed-light), 39 people mostly preferred the version corrected for the outdoor light, which left the indoor light warm.
 
 ## Things to try
 

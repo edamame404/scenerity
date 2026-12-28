@@ -24,9 +24,9 @@ In the middle of the frame, the space is equal on both sides. Close to an edge, 
 
 The name goes back to 1797, when John Thomas Smith wrote about dividing a landscape into one third and two thirds. He meant areas, such as sky and land. In 1845 George Field answered that this "does not supply a general law".
 
-Researchers in Berkeley asked people to choose between pictures of single objects in different places. The crossings were not the favourites. The centre was, for each object they tested. When an object was off centre, people preferred it to face into the frame. In a 2023 test with photos of one thing, 117 people compared the middle with two places on the thirds, and 64 percent of their answers named the middle the most pleasing.
+[Researchers in Berkeley](https://doi.org/10.1167/14.10.367) asked people to choose between pictures of single objects in different places. The crossings were not the favourites. The centre was, for each object they tested. When an object was off centre, people preferred it to face into the frame. In [a 2023 test](https://fanglue.github.io/papers/AsiaPoster.pdf) with photos of one thing, 117 people compared the middle with two places on the thirds, and 64 percent of their answers named the middle the most pleasing.
 
-A study of highly rated photographs and paintings in 2014 found that the rule plays "only a minor, if any, role". Another report points the other way: when many people cropped 68 photographs, they followed thirds more consistently than two other guidelines. Its summary does not say how this was counted.
+[A study of highly rated photographs](https://uniklinikum-jena.de/anatomie1_media/Inhalte/AmirshahiARTP2014-font-1.pdf) and paintings in 2014 found that the rule plays "only a minor, if any, role". [Another report](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html) points the other way: when many people cropped 68 photographs, they followed thirds more consistently than two other guidelines. Its summary does not say how this was counted.
 
 ## Things to try
 

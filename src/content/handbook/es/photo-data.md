@@ -40,9 +40,9 @@ El archivo del cisne tiene alrededor de la quinta parte de los píxeles que regi
 
 ## Qué se sabe de ello
 
-En 2010, dos investigadores reunieron 68 729 fotos enlazadas desde anuncios de venta de la zona de San Francisco. Alrededor del 48 % conservaba datos de la cámara, y alrededor del 1,3 % contenía un lugar. En una prueba con un teléfono de la época, el lugar guardado en la foto de una bicicleta los llevó hasta más o menos un metro de ella.
+[En 2010, dos investigadores](https://static.usenix.org/events/hotsec10/tech/full_papers/Friedland.pdf) reunieron 68 729 fotos enlazadas desde anuncios de venta de la zona de San Francisco. Alrededor del 48 % conservaba datos de la cámara, y alrededor del 1,3 % contenía un lugar. En una prueba con un teléfono de la época, el lugar guardado en la foto de una bicicleta los llevó hasta más o menos un metro de ella.
 
-En 2019, el IPTC, la organización de normas técnicas para la prensa, probó 16 sitios y servicios. Algunos devolvían el archivo con sus datos, otros conservaban una parte, otros los quitaban y dos no ofrecían ninguna copia que comprobar. Hoy puede ser distinto.
+En 2019, el IPTC, la organización de normas técnicas para la prensa, [probó 16 sitios y servicios](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/). Algunos devolvían el archivo con sus datos, otros conservaban una parte, otros los quitaban y dos no ofrecían ninguna copia que comprobar. Hoy puede ser distinto.
 
 No se ha encontrado ningún estudio sobre si leer los ajustes ayuda a aprender fotografía más deprisa. La búsqueda fue breve.
 

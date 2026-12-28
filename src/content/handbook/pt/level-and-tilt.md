@@ -40,7 +40,7 @@ O giro também move todas as linhas juntas. Se a margem está na horizontal e um
 
 As pessoas avaliam linhas horizontais ou verticais com mais precisão do que linhas inclinadas. Em testes, os erros foram de duas a quatro vezes maiores a 45 graus (o efeito oblíquo). Essa é uma das razões pelas quais é mais fácil notar um mar levemente inclinado do que uma inclinação levemente diferente em um telhado.
 
-Em um estudo, as pessoas preferiram pinturas de Mondrian com as linhas na horizontal e na vertical às mesmas pinturas giradas de modo que as linhas ficassem inclinadas.
+[Em um estudo](https://doi.org/10.1068/p2352), as pessoas preferiram pinturas de Mondrian com as linhas na horizontal e na vertical às mesmas pinturas giradas de modo que as linhas ficassem inclinadas.
 
 Não foi encontrado nenhum estudo que tenha medido de quanto precisa ser a inclinação para que as pessoas a vejam em uma foto. Guias para quem faz filmes chamam de pequena uma inclinação de 5 a 15 graus e de média uma de 15 a 45. Esses números vêm da prática.
 

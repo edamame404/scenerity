@@ -32,11 +32,11 @@ Not every long line leads to the subject. Some run right across and work like a 
 
 The evidence is thin, and it points in two directions.
 
-A study with 34 people followed their eyes while they looked at photos with leading lines. The lines had a measurable effect on the attention given to the main parts, above all when a clear subject was there. Those photos were also looked at for longer, and people rated them higher for beauty and for sense of direction. Only the summary of this study (the abstract) was read for this page, and it does not say how large the differences were.
+[A study with 34 people](https://bop.unibe.ch/JEMR/article/view/11513) followed their eyes while they looked at photos with leading lines. The lines had a measurable effect on the attention given to the main parts, above all when a clear subject was there. Those photos were also looked at for longer, and people rated them higher for beauty and for sense of direction. Only the summary of this study (the abstract) was read for this page, and it does not say how large the differences were.
 
-Another study with 30 people, experts and beginners, tested the idea that the eye enters a photo, travels along it and leaves. Neither group looked at photos that way. Only a short extract of this paper was read.
+[Another study with 30 people](https://soad.kmutt.ac.th/wp-content/uploads/2021/06/2021INTC3.pdf), experts and beginners, tested the idea that the eye enters a photo, travels along it and leaves. Neither group looked at photos that way. Only a short extract of this paper was read.
 
-Other work shows that people often look at faces, people and text in a photo. And when many people cropped 68 photographs, they kept to the rule of thirds more consistently than to leading lines.
+[Other work](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html) shows that people often look at faces, people and text in a photo. And when [many people cropped 68 photographs](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html), they kept to the rule of thirds more consistently than to leading lines.
 
 ## Things to try
 

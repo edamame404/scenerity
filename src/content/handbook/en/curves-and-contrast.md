@@ -34,9 +34,9 @@ Many programs also have a separate line for red, green and blue (RGB curves). Ra
 
 ## What studies found
 
-In a study from 2024, the choices of 22 people were analysed for 499 photos of mountain landscapes. They fell into three groups: one preferred lower contrast, one much higher, and one stayed close to the original.
+In [a study from 2024](https://www.mdpi.com/2313-433X/10/1/25), the choices of 22 people were analysed for 499 photos of mountain landscapes. They fell into three groups: one preferred lower contrast, one much higher, and one stayed close to the original.
 
-Two older theses were read only as summaries. In one, from 2000, each experiment had at least 32 people. Pictures with the same black and white looked different in contrast when their middle tones, colour strength or sharpness differed. The other, from 1997, used prints of three photos and two business graphics. Without the original to compare, people on average preferred more contrast. Once they could compare, they preferred less, for the photos and for the graphics. The summary does not say how many people took part.
+Two older theses were read only as summaries. [In one, from 2000](https://repository.rit.edu/theses/2919), each experiment had at least 32 people. Pictures with the same black and white looked different in contrast when their middle tones, colour strength or sharpness differed. [The other, from 1997](https://repository.rit.edu/theses/2856), used prints of three photos and two business graphics. Without the original to compare, people on average preferred more contrast. Once they could compare, they preferred less, for the photos and for the graphics. The summary does not say how many people took part.
 
 ## Things to try
 

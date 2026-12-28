@@ -35,9 +35,9 @@ Manche Blitzgeräte können sehr schnell flackern, während die Öffnung über d
 
 ## Was darüber bekannt ist
 
-In einer Studie wurden 10 Personen in sechs Arten von Licht fotografiert, darunter auch mit einem eingebauten Blitz. Am attraktivsten fanden die Betrachter sie mit einer Leuchte in einem Kasten aus Stoff (Softbox), schräg von oben im Winkel von 45 Grad, am wenigsten mit einer Leuchte genau über dem Kopf. Gelesen wurde nur die Zusammenfassung, und sie nennt kein Ergebnis für den Blitz.
+[In einer Studie wurden 10 Personen](https://doi.org/10.1097/iop.0000000000002110) in sechs Arten von Licht fotografiert, darunter auch mit einem eingebauten Blitz. Am attraktivsten fanden die Betrachter sie mit einer Leuchte in einem Kasten aus Stoff (Softbox), schräg von oben im Winkel von 45 Grad, am wenigsten mit einer Leuchte genau über dem Kopf. Gelesen wurde nur die Zusammenfassung, und sie nennt kein Ergebnis für den Blitz.
 
-Eine Studie an 14 Fischarten ergab, dass Blitze wenig Wirkung hatten, nicht mehr als die Nähe von Menschen. Angefasst zu werden stresste die Fische stark. In einer anderen Studie änderte sich das Verhalten von Echsen nach einem Blitz nicht, aber nach dem Geräusch eines Verschlusses gaben sie einander seltener Signale. Gelesen wurden nur die Zusammenfassungen. Eine kontrollierte Studie zu Blitz und Vögeln wurde nicht gefunden.
+[Eine Studie an 14 Fischarten](https://pmc.ncbi.nlm.nih.gov/articles/PMC6345839/) ergab, dass Blitze wenig Wirkung hatten, nicht mehr als die Nähe von Menschen. Angefasst zu werden stresste die Fische stark. [In einer anderen Studie](https://doi.org/10.1093/czoolo/57.1.77) änderte sich das Verhalten weiblicher Echsen einer Art nach einem Blitz nicht, aber nach dem Geräusch eines Verschlusses gaben sie einander seltener Signale. Gelesen wurden nur die Zusammenfassungen. Eine kontrollierte Studie zu Blitz und Vögeln wurde nicht gefunden.
 
 ## Zum Ausprobieren
 

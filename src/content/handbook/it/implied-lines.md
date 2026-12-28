@@ -44,11 +44,11 @@ Un volto, un braccio che indica o un attrezzo in mano danno una direzione. La li
 
 La psicologia della visione ha descritto da tempo che le persone uniscono cose separate quando sono vicine o seguono una stessa direzione (i principi di raggruppamento).
 
-Uno studio del 2014 ha registrato dove guardavano le persone davanti a immagini di altre persone. Nella prima parte, da un’immagine all’altra cambiava solo la direzione dello sguardo. Chi guardava seguiva lo sguardo più spesso di quanto sarebbe successo per caso, e più spesso di quanto guardasse il singolo punto che più saltava all’occhio. Lo stesso valeva per immagini varie prese dal web.
+[Uno studio del 2014](https://doi.org/10.1167/14.13.3) ha registrato dove guardavano le persone davanti a immagini di altre persone. Nella prima parte, da un’immagine all’altra cambiava solo la direzione dello sguardo. Chi guardava seguiva lo sguardo più spesso di quanto sarebbe successo per caso, e più spesso di quanto guardasse il singolo punto che più saltava all’occhio. Lo stesso valeva per immagini varie prese dal web.
 
 Tuttavia, una mappa di tutto ciò che salta all’occhio in un’immagine prevedeva dove le persone avrebbero guardato meglio di quanto facesse la direzione dello sguardo. Le persone inoltre capivano meglio quella direzione da un volto quando si vedevano gli occhi. Per questa pagina è stato letto solo il riassunto dello studio (l’abstract), che non dice quante persone hanno partecipato.
 
-Uno studio del 2010 ha messo a confronto persone e scimpanzé. Le persone reagivano allo stesso modo ai segnali degli uni e degli altri. È stato letto solo il riassunto, che non descrive le immagini. Per altri animali, e per file di oggetti nelle fotografie, non è stata trovata nessuna verifica di questo tipo.
+[Uno studio del 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2936142/) ha messo a confronto persone e scimpanzé. Le persone reagivano allo stesso modo ai segnali degli uni e degli altri. È stato letto solo il riassunto, che non descrive le immagini. Per altri animali, e per file di oggetti nelle fotografie, non è stata trovata nessuna verifica di questo tipo.
 
 ## Da provare
 

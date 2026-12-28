@@ -36,7 +36,7 @@ Anche il RAW ha dei limiti. Dove il sensore era del tutto pieno di luce, [i dett
 
 ## Che cosa è emerso dagli studi
 
-A uno studio sulla qualità dei JPEG hanno partecipato più di 150 persone, e ognuna delle 50 immagini è stata giudicata da 30 di loro. Ogni immagine era stata salvata con 100 livelli di qualità. Per la maggior parte delle immagini le persone hanno notato solo da 4 a 7 cali di qualità lungo tutta la scala. Le perdite si vedevano di più in un cielo uniforme che in una trama fitta. Le immagini sono state mostrate su un grande televisore e non sono state modificate dopo il salvataggio.
+A [uno studio sulla qualità dei JPEG](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf) hanno partecipato più di 150 persone, e ognuna delle 50 immagini è stata giudicata da 30 di loro. Ogni immagine era stata salvata con 100 livelli di qualità. Per la maggior parte delle immagini le persone hanno notato solo da 4 a 7 cali di qualità lungo tutta la scala. Le perdite si vedevano di più in un cielo uniforme che in una trama fitta. Le immagini sono state mostrate su un grande televisore e non sono state modificate dopo il salvataggio.
 
 Non è stato trovato nessuno studio in cui le persone confrontassero file RAW modificati e JPEG modificati.
 

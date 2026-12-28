@@ -34,11 +34,11 @@ Los manuales de las cámaras describen así los filtros habituales:
 
 ## Qué encontraron los estudios
 
-El color ayuda a reconocer escenas. En un estudio con 20 estudiantes se mostraron fotos de escenas naturales durante una fracción de segundo. Los estudiantes las reconocieron mejor en color que en blanco y negro. En una segunda prueba, con 33 personas, el simple hecho de notar una foto apenas visible fue igual de fácil con color y sin él.
+El color ayuda a reconocer escenas. En [un estudio con 20 estudiantes](https://www.allpsych.uni-giessen.de/karl/pdf/31.recog.pdf) se mostraron fotos de escenas naturales durante una fracción de segundo. Los estudiantes las reconocieron mejor en color que en blanco y negro. En una segunda prueba, con 33 personas, el simple hecho de notar una foto apenas visible fue igual de fácil con color y sin él.
 
-Una serie posterior de cinco experimentos, con entre 20 y 36 personas en cada uno, puso a prueba la memoria. Las fotos en color se recordaron mejor que las de blanco y negro. Las escenas con colores falsos no se recordaron mejor que las grises. De esta serie solo se leyó la nota de prensa.
+[Una serie posterior de cinco experimentos](https://doi.org/10.1037/0278-7393.28.3.509), con entre 20 y 36 personas en cada uno, puso a prueba la memoria. Las fotos en color se recordaron mejor que las de blanco y negro. Las escenas con colores falsos no se recordaron mejor que las grises. De esta serie solo se leyó la nota de prensa.
 
-Dos estudios preguntaron cuánto gustan las fotos con color y sin él. En uno, de 2023, las fotos agradables se valoraron como más agradables en color que en gris, y las desagradables, como más desagradables. En el otro, de 2019, los paisajes gustaron más en color que en blanco y negro. Solo se leyeron los resúmenes, y no indican el número de personas.
+Dos estudios preguntaron cuánto gustan las fotos con color y sin él. [En uno, de 2023](https://doi.org/10.3758/s13423-023-02357-4), las fotos agradables se valoraron como más agradables en color que en gris, y las desagradables, como más desagradables. [En el otro, de 2019](https://doi.org/10.3846/jeelm.2019.9805), los paisajes gustaron más en color que en blanco y negro. Solo se leyeron los resúmenes, y no indican el número de personas.
 
 ## Para probar
 

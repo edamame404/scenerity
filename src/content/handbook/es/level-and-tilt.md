@@ -40,7 +40,7 @@ Además, el giro mueve todas las líneas a la vez. Si una orilla está a nivel y
 
 La gente juzga con más exactitud las líneas horizontales y verticales que las inclinadas. En las pruebas, los errores fueron entre dos y cuatro veces mayores a 45 grados (efecto oblicuo). Es una de las razones por las que un mar ligeramente inclinado se nota más que una pequeña diferencia en la pendiente de un tejado.
 
-En un estudio, la gente prefirió los cuadros de Mondrian con sus líneas horizontales y verticales a esos mismos cuadros girados de modo que las líneas quedaran inclinadas.
+[En un estudio](https://doi.org/10.1068/p2352), la gente prefirió los cuadros de Mondrian con sus líneas horizontales y verticales a esos mismos cuadros girados de modo que las líneas quedaran inclinadas.
 
 No se ha encontrado ningún estudio que midiera cuánta inclinación hace falta para que la gente la vea en una foto. Algunas guías para cineastas llaman pequeña a una inclinación de 5 a 15 grados y mediana a una de 15 a 45. Esos números vienen de la práctica.
 

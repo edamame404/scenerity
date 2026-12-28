@@ -44,9 +44,9 @@ Le même nombre peut donner un aspect différent sur deux appareils. On n’a tr
 
 ## Ce que les études ont trouvé
 
-Un article de 1936 cite Irwin Priest, qui a proposé l’échelle des mireds : dans les meilleures conditions d’observation, une différence de 1 mired est tout juste visible, et sans certitude. Il s’agissait de la couleur d’une lumière. Des tests sur des photos entières existent, mais aucun n’a pu être ouvert pour cet article.
+[Un article de 1936](https://nvlpubs.nist.gov/nistpubs/jres/17/jresv17n5p771_A1b.pdf) cite [Irwin Priest](https://doi.org/10.1364/JOSA.23.000041), qui a proposé l’échelle des mireds : dans les meilleures conditions d’observation, une différence de 1 mired est tout juste visible, et sans certitude. Il s’agissait de la couleur d’une lumière. Des tests sur des photos entières existent, mais aucun n’a pu être ouvert pour cet article.
 
-En 2025, des chercheurs de Samsung ont photographié une charte de couleurs avec quatre appareils photo de téléphone. Pour une même lumière, les valeurs non traitées différaient d’un appareil à l’autre. Après conversion vers une échelle de couleurs commune, l’essentiel de la différence avait disparu. Ils n’ont pas comparé les réglages en kelvins.
+En 2025, [des chercheurs de Samsung](https://arxiv.org/html/2507.01342v2) ont photographié une charte de couleurs avec quatre appareils photo répartis sur deux téléphones. Pour une même lumière, les valeurs non traitées différaient d’un appareil à l’autre. Après la balance des blancs propre à chaque appareil et la conversion vers une échelle de couleurs commune, l’essentiel de la différence avait disparu. Ils n’ont pas comparé les réglages en kelvins.
 
 ## À essayer
 

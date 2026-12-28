@@ -33,9 +33,9 @@ Kadr gdzieś się kończy, a z każdą rzeczą blisko jego krawędzi dzieje się
 
 Nie znaleziono badania, które sprawdzałoby na fotografiach dotykanie krawędzi, wąskie skrawki albo ucięte rzeczy. Nie wszyscy też uczą tego samego. Jeden poradnik zaleca zostawić więcej miejsca albo uciąć zdecydowanie. Inny pokazuje motywy tuż przy krawędzi jako sposób na dodanie napięcia.
 
-Dwa wyniki są bliskie tematowi. W Melbourne 35 osób wybierało między obrazkami drzewa przed dwoma wzgórzami. Wolały drzewo przesunięte trochę w bok niż drzewo dokładnie na linii szczytu albo przerwy między wzgórzami. Był to rysunek, a linie spotykały się wewnątrz obrazka. Wynik opublikowano jako plakat konferencyjny.
+Dwa wyniki są bliskie tematowi. [W Melbourne 35 osób](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) wybierało między obrazkami drzewa przed dwoma wzgórzami. Wolały drzewo przesunięte trochę w bok niż drzewo dokładnie na linii szczytu albo przerwy między wzgórzami. Był to rysunek, a linie spotykały się wewnątrz obrazka. Wynik opublikowano jako plakat konferencyjny.
 
-W testach pamięci ludzie często przypominają sobie szerszy widok, niż pokazywało zdjęcie, jakby scena ciągnęła się dalej za jego krawędziami (rozszerzanie granic, boundary extension). W jednym badaniu, z grupami 36 i 108 osób, dochodziło do tego po przerwie krótszej niż jedna dwudziesta sekundy. Nie pytano w nim, jakie krawędzie podobają się ludziom.
+W testach pamięci ludzie często przypominają sobie szerszy widok, niż pokazywało zdjęcie, jakby scena ciągnęła się dalej za jego krawędziami (rozszerzanie granic, boundary extension). [W jednym badaniu](https://pmc.ncbi.nlm.nih.gov/articles/PMC2754043/), z grupami 36 i 108 osób, dochodziło do tego po przerwie krótszej niż jedna dwudziesta sekundy. Nie pytano w nim, jakie krawędzie podobają się ludziom.
 
 ## Co wypróbować
 

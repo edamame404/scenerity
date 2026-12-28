@@ -39,11 +39,11 @@ Rahmen und Ansicht sind oft sehr unterschiedlich weit entfernt, deshalb kann ein
 
 Es wurde keine Studie gefunden, die dieselbe Szene mit und ohne Fenster oder Bogen verglichen hat. Drei andere kommen der Frage nahe. Gelesen wurden nur ihre Zusammenfassungen.
 
-Eine verfolgte die Augenbewegungen von Menschen auf Fotos, bei denen der Bildaufbau das Hauptobjekt einschließt (geschlossener Rahmen). Solche Fotos bekamen mehr und längere Blicke, und den Autoren zufolge hilft das, sich auf das Hauptobjekt zu konzentrieren. In der Zusammenfassung steht nicht, wie viele Menschen teilnahmen und ob zu den Rahmen auch Fenster und Bögen gehörten.
+[Eine verfolgte die Augenbewegungen von Menschen](https://doi.org/10.1177/21582440241290629) auf Fotos, bei denen der Bildaufbau das Hauptobjekt einschließt (geschlossener Rahmen). Solche Fotos bekamen mehr und längere Blicke, und den Autoren zufolge hilft das, sich auf das Hauptobjekt zu konzentrieren. In der Zusammenfassung steht nicht, wie viele Menschen teilnahmen und ob zu den Rahmen auch Fenster und Bögen gehörten.
 
-In einer anderen stand ein echter Rahmen in einigem Abstand zu einem Foto. Die 32 Teilnehmenden bewerteten die Szene als tiefer als ohne ihn. In einem zweiten Test sahen 12 Menschen mehr Tiefe, wenn der Rahmen vor oder hinter dem Foto stand, als wenn er gleich weit entfernt war. Dieser Rahmen war ein eigener Gegenstand, ein Bogen innerhalb eines Fotos ist damit also nicht geprüft.
+In einer anderen [stand ein echter Rahmen](https://doi.org/10.3758/s13414-021-02345-7) in einigem Abstand zu einem Foto. Die 32 Teilnehmenden bewerteten die Szene als tiefer als ohne ihn. In einem zweiten Test sahen 12 Menschen mehr Tiefe, wenn der Rahmen vor oder hinter dem Foto stand, als wenn er gleich weit entfernt war. Dieser Rahmen war ein eigener Gegenstand, ein Bogen innerhalb eines Fotos ist damit also nicht geprüft.
 
-Die dritte ergab, dass die Augen früher und häufiger zu scharfen Teilen eines Fotos gehen als zu unscharfen. War die Aufgabe, einen scharfen oder einen unscharfen Bereich zu finden, wurde der unscharfe schneller gefunden (mehr dazu unter [Hinzugefügte Unschärfe](handbook:blur-and-vignette)).
+[Die dritte ergab](https://doi.org/10.1037/a0029877), dass die Augen früher und häufiger zu scharfen Teilen eines Fotos gehen als zu unscharfen. War die Aufgabe, einen scharfen oder einen unscharfen Bereich zu finden, wurde der unscharfe schneller gefunden (mehr dazu unter [Hinzugefügte Unschärfe](handbook:blur-and-vignette)).
 
 ## Zum Ausprobieren
 

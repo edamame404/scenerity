@@ -40,9 +40,9 @@ Plik z łabędziem ma około jednej piątej pikseli, które zapisuje ten aparat.
 
 ## Co o tym wiadomo
 
-W 2010 roku dwaj badacze zebrali 68 729 zdjęć, do których prowadziły ogłoszenia sprzedaży z okolic San Francisco. Około 48% nadal zawierało dane z aparatu, a około 1,3% zawierało miejsce. W próbie z ówczesnym telefonem miejsce zapisane w zdjęciu roweru doprowadziło ich na odległość mniej więcej metra.
+[W 2010 roku dwaj badacze](https://static.usenix.org/events/hotsec10/tech/full_papers/Friedland.pdf) zebrali 68 729 zdjęć, do których prowadziły ogłoszenia sprzedaży z okolic San Francisco. Około 48% nadal zawierało dane z aparatu, a około 1,3% zawierało miejsce. W próbie z ówczesnym telefonem miejsce zapisane w zdjęciu roweru doprowadziło ich na odległość mniej więcej metra.
 
-W 2019 roku IPTC, organizacja ustalająca standardy dla prasy, sprawdziła 16 stron i serwisów. Niektóre oddawały plik z danymi, niektóre zachowywały część, niektóre je usuwały, a dwa nie udostępniały kopii do sprawdzenia. Dziś może to wyglądać inaczej.
+W 2019 roku IPTC, organizacja ustalająca standardy dla prasy, [sprawdziła 16 stron i serwisów](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/). Niektóre oddawały plik z danymi, niektóre zachowywały część, niektóre je usuwały, a dwa nie udostępniały kopii do sprawdzenia. Dziś może to wyglądać inaczej.
 
 Nie znaleziono badania o tym, czy czytanie ustawień pomaga szybciej nauczyć się fotografii. Poszukiwania były krótkie.
 

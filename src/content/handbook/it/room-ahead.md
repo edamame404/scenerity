@@ -36,15 +36,15 @@ Il soggetto ha una posizione anche tra il bordo superiore e quello inferiore. Un
 
 ## Che cosa è emerso dagli studi
 
-A Berkeley alcuni ricercatori hanno mostrato alle persone immagini di singoli oggetti in punti diversi dell’inquadratura. Gli oggetti visti di lato piacevano di più quando erano rivolti verso l’interno. Il centro restava comunque la posizione preferita, da qualunque parte fosse rivolto l’oggetto.
+[A Berkeley alcuni ricercatori](https://doi.org/10.1163/156856808784532662) hanno mostrato alle persone immagini di singoli oggetti in punti diversi dell’inquadratura. Gli oggetti visti di lato piacevano di più quando erano rivolti verso l’interno. Gli oggetti visti di fronte piacevano di più al centro. In una prova successiva dello stesso laboratorio, il centro era la posizione preferita da qualunque parte fosse rivolto l’oggetto.
 
-In un’altra prova dello stesso laboratorio comparivano persone e cavalli, da fermi fino alla corsa. La stessa preferenza si indeboliva con l’aumentare della velocità. Per i tuffatori che si muovevano all’indietro, la direzione del movimento contava più di quella del volto. L’altezza contava meno della posizione a sinistra o a destra, anche se le persone tendevano a preferire un’aquila in volo più in alto. Sono state lette solo le sintesi del laboratorio, che non dicono quante persone hanno partecipato.
+In [un’altra prova dello stesso laboratorio](https://doi.org/10.1167/12.9.1081) comparivano persone e cavalli, da fermi fino alla corsa. È emersa la stessa preferenza. Non è chiaro se la velocità la cambiasse: la pagina del laboratorio dice che si indeboliva con l’aumentare della velocità, mentre il riassunto pubblicato dice che non è stata trovata nessuna differenza. Per i tuffatori che si muovevano all’indietro, la direzione del movimento contava più di quella del volto. L’altezza contava meno della posizione a sinistra o a destra, anche se le persone tendevano a preferire [un’aquila in volo più in alto](https://doi.org/10.1167/14.10.367). Sono state lette solo le sintesi del laboratorio, che non dicono quante persone hanno partecipato.
 
-In due prove successive, con 20 e 15 persone, erano preferiti i gruppi di oggetti che nell’insieme indicavano verso l’interno dell’inquadratura.
+In [due prove successive](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/), con 20 e 15 persone, erano preferiti i gruppi di oggetti che nell’insieme indicavano verso l’interno dell’inquadratura.
 
-Quando erano le persone stesse a collocare le figure, quelle che guardavano di lato venivano messe in modo che guardassero dentro l’immagine. Quelle che guardavano dritto verso l’osservatore non avevano un posto particolare. Con un volto di profilo, lo spazio davanti e quello dietro mantenevano più o meno lo stesso rapporto in inquadrature di larghezza diversa. Di questi due studi sono stati letti solo i riassunti.
+Quando erano le [persone stesse a collocare le figure](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), quelle che guardavano di lato venivano messe in modo che guardassero dentro l’immagine. Quelle che guardavano dritto verso l’osservatore non avevano un posto particolare. [Con un volto di profilo](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf), lo spazio davanti e quello dietro mantenevano più o meno lo stesso rapporto in inquadrature di larghezza diversa. Di questi due studi sono stati letti solo i riassunti.
 
-In 357 immagini antiche di singoli animali c’era in media più spazio davanti che dietro, in modo più netto per gli animali rivolti a sinistra. Lo stesso era consueto in 1831 ritratti dipinti di profilo (è stato letto solo il riassunto). Nessuno dei due studi verifica che cosa piace a chi guarda.
+In [357 immagini antiche di singoli animali](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) c’era in media più spazio davanti che dietro, in modo più netto per gli animali rivolti a sinistra. Lo stesso era consueto in [1831 ritratti dipinti di profilo](https://doi.org/10.1111/cogs.12866) (è stato letto solo il riassunto). Nessuno dei due studi verifica che cosa piace a chi guarda.
 
 ## Da provare
 

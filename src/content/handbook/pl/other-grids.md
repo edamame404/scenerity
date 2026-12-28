@@ -33,7 +33,7 @@ Na zdjęciu taki blok może pokazać, gdzie mógłby się znaleźć duży motyw:
 
 Nie znaleziono badania, które sprawdzałoby na fotografiach ćwiartki, piąte części, proporcje muzyczne lub kanon strony książkowej. Wyjątkiem są linie oktawy, bo to [linie trójpodziału](handbook:rule-of-thirds), a te badano.
 
-W dwóch japońskich badaniach użyto prostych figur przeciętych linią na dwie części; przeczytano tylko ich streszczenia. W 1996 roku 53 studentów i 49 dzieci z przedszkola ustawiało sześć podziałów w kolejności i obu grupom najbardziej podobały się równe połowy. Następne w kolejności były u studentów 1:1,618 i 1:2,098, a u dzieci 1:3,885. W 1997 roku 63 studentów i 45 dzieci samodzielnie rysowało linię i znów najczęściej wychodziły połowy.
+W dwóch japońskich badaniach użyto prostych figur przeciętych linią na dwie części; przeczytano tylko ich streszczenia. [W 1996 roku 53 studentów](https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en) i 49 dzieci z przedszkola ustawiało sześć podziałów w kolejności i obu grupom najbardziej podobały się równe połowy. Następne w kolejności były u studentów 1:1,618 i 1:2,098, a u dzieci 1:3,885. [W 1997 roku 63 studentów](https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en) i 45 dzieci samodzielnie rysowało linię i znów najczęściej wychodziły połowy.
 
 Charles Bouleau pisał, że malarze renesansu, wśród nich Botticelli, stosowali proporcje Albertiego w obrazach. To jego odczytanie tych obrazów; przeczytano tylko fragment jego książki i esej, który się na nią powołuje. Kanon van de Graafa to także rekonstrukcja tego, jak mogli pracować dawni drukarze.
 

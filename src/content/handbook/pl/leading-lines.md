@@ -32,11 +32,11 @@ Nie każda długa linia prowadzi do głównego motywu. Niektóre przecinają ca�
 
 Dowodów jest niewiele i wskazują w dwie strony.
 
-W jednym badaniu śledzono ruchy oczu 34 osób oglądających zdjęcia z liniami prowadzącymi. Linie miały mierzalny wpływ na uwagę poświęcaną najważniejszym częściom, zwłaszcza gdy na zdjęciu był wyraźny główny motyw. Takie zdjęcia oglądano też dłużej i wyżej oceniano ich piękno oraz poczucie kierunku. Na potrzeby tej strony przeczytano tylko streszczenie badania (abstrakt), a nie podano w nim, jak duże były różnice.
+W jednym [badaniu śledzono ruchy oczu 34 osób](https://bop.unibe.ch/JEMR/article/view/11513) oglądających zdjęcia z liniami prowadzącymi. Linie miały mierzalny wpływ na uwagę poświęcaną najważniejszym częściom, zwłaszcza gdy na zdjęciu był wyraźny główny motyw. Takie zdjęcia oglądano też dłużej i wyżej oceniano ich piękno oraz poczucie kierunku. Na potrzeby tej strony przeczytano tylko streszczenie badania (abstrakt), a nie podano w nim, jak duże były różnice.
 
-W innym badaniu, z udziałem 30 osób, ekspertów i początkujących, sprawdzano pogląd, że wzrok wchodzi w zdjęcie, wędruje po nim i z niego wychodzi. Żadna z grup nie oglądała zdjęć w ten sposób. Z tej pracy przeczytano tylko krótki fragment.
+W [innym badaniu, z udziałem 30 osób](https://soad.kmutt.ac.th/wp-content/uploads/2021/06/2021INTC3.pdf), ekspertów i początkujących, sprawdzano pogląd, że wzrok wchodzi w zdjęcie, wędruje po nim i z niego wychodzi. Żadna z grup nie oglądała zdjęć w ten sposób. Z tej pracy przeczytano tylko krótki fragment.
 
-Inne prace pokazują, że ludzie często patrzą na twarze, postacie i napisy na zdjęciu. A gdy wiele osób kadrowało 68 fotografii, trzymały się zasady trójpodziału bardziej konsekwentnie niż linii prowadzących.
+[Inne prace](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html) pokazują, że ludzie często patrzą na twarze, postacie i napisy na zdjęciu. A gdy [wiele osób kadrowało 68 fotografii](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html), trzymały się zasady trójpodziału bardziej konsekwentnie niż linii prowadzących.
 
 ## Co wypróbować
 

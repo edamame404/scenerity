@@ -32,7 +32,7 @@ Conta anche la grandezza. Una foto che sembra nitida su un telefono può mostrar
 
 ## Che cosa se ne sa
 
-Lo standard che i produttori di fotocamere usano per i loro «stop» di stabilizzazione misura la fotocamera su una macchina che la fa vibrare. Per costruire quel movimento, gli autori hanno registrato il tremolio di molte persone. Notano che il tremolio cambia da una persona all’altra, e anche per la stessa persona da una situazione all’altra. Il risultato viene valutato su una foto in formato cartolina, quindi una foto ingrandita può guadagnare meno del numero scritto nella brochure. L’edizione letta per questo articolo è del 2014, e ne esiste una più recente.
+Lo standard che i produttori di fotocamere usano per i loro «stop» di stabilizzazione misura la fotocamera su una macchina che la fa vibrare. Per costruire quel movimento, gli autori hanno [registrato il tremolio di molte persone](https://www.cipa.jp/image-stabilization/documents_e/DC-X011-2014_E.pdf). Notano che il tremolio cambia da una persona all’altra, e anche per la stessa persona da una situazione all’altra. Il risultato viene valutato su una foto in formato cartolina, quindi una foto ingrandita può guadagnare meno del numero scritto nella brochure. L’edizione letta per questo articolo è del 2014, e ne esiste una più recente.
 
 ## Da provare
 

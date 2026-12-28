@@ -40,9 +40,9 @@ Le fichier du cygne contient environ un cinquième des pixels que cet appareil e
 
 ## Ce que l’on en sait
 
-En 2010, deux chercheurs ont rassemblé 68 729 photos vers lesquelles renvoyaient des petites annonces de vente dans la région de San Francisco. Environ 48 % contenaient encore des informations de l’appareil, et environ 1,3 % un lieu. Lors d’un essai avec un téléphone de l’époque, le lieu enregistré dans la photo d’un vélo les a menés à environ un mètre de celui-ci.
+[En 2010, deux chercheurs](https://static.usenix.org/events/hotsec10/tech/full_papers/Friedland.pdf) ont rassemblé 68 729 photos vers lesquelles renvoyaient des petites annonces de vente dans la région de San Francisco. Environ 48 % contenaient encore des informations de l’appareil, et environ 1,3 % un lieu. Lors d’un essai avec un téléphone de l’époque, le lieu enregistré dans la photo d’un vélo les a menés à environ un mètre de celui-ci.
 
-En 2019, l’IPTC, un organisme de normalisation de la presse, a testé 16 sites et services. Certains rendaient le fichier avec ses informations, d’autres en gardaient une partie, d’autres les supprimaient, et deux ne proposaient aucune copie à vérifier. Cela peut être différent aujourd’hui.
+En 2019, l’IPTC, un organisme de normalisation de la presse, [a testé 16 sites et services](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/). Certains rendaient le fichier avec ses informations, d’autres en gardaient une partie, d’autres les supprimaient, et deux ne proposaient aucune copie à vérifier. Cela peut être différent aujourd’hui.
 
 On n’a trouvé aucune étude qui dise si lire les réglages aide à apprendre la photographie plus vite. La recherche a été courte.
 

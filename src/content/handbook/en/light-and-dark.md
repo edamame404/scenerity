@@ -37,9 +37,9 @@ You can change light and dark without touching a setting. Walk around until the 
 
 Painters wrote about this long before photography. Joshua Reynolds advised that some part of a picture be as light, and some as dark, as possible. In 1797 John Thomas Smith wrote that two equal lights should never appear in one picture. These are opinions of their time, and no test of them on photographs was found.
 
-Attention is better studied. Strong contrast draws the eye, but faces, people and text often draw it more.
+Attention is better studied. Strong contrast draws the eye, but in some photos people looked at [faces, people and text](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html) where a program that went by contrast expected them to look elsewhere.
 
-In a study of colour pairs, 48 people tended to prefer pairs that differed more in lightness. It used plain coloured shapes, so it says little about whole photos.
+In [a study of colour pairs](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488/), 48 people tended to prefer pairs that differed more in lightness. It used plain coloured shapes, so it says little about whole photos.
 
 ## Things to try
 

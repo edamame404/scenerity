@@ -34,13 +34,13 @@ Istnieje więcej niż jedno koło. Na kole malarzy naprzeciw czerwonego leży zi
 
 Dwa badania zwykłych par kolorów wskazują w różnych kierunkach.
 
-W pierwszym, z 2011 roku, 48 osób w Berkeley oceniało mały kwadrat na większym. Pary tego samego lub podobnego koloru oceniano jako bardziej harmonijne i bardziej się też podobały. Przeciwieństwa nie zyskiwały w ten sposób, z wyjątkiem pomarańczowego z niebieskim oraz żółtego na niebieskim. Gdy pytano tylko o mały kwadrat, jego kolor podobał się bardziej na mocno różniącym się tle.
+[W pierwszym, z 2011 roku](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488), 48 osób w Berkeley oceniało mały kwadrat na większym. Pary tego samego lub podobnego koloru oceniano jako bardziej harmonijne i bardziej się też podobały. Przeciwieństwa przeważnie nie zyskiwały w ten sposób. Były dwa wyjątki: pomarańczowy z niebieskim podobał się bardziej, choć nie oceniano go jako bardziej harmonijnego, a żółty na niebieskim oceniano jako bardziej harmonijny. Gdy pytano tylko o mały kwadrat, jego kolor podobał się bardziej na mocno różniącym się tle.
 
-W drugim, z 2026 roku, zebrano 346 odpowiedzi. Uczestnicy wybierali najbardziej i najmniej harmonijne pary spośród szachownic. Średnio wyżej wypadły kolory leżące mniej więcej naprzeciw siebie, a wyniki bardzo się różniły w zależności od koloru. Wszystkie kolory miały te same ustawienia nasycenia i jasności, więc wśród możliwości nie było dwóch odcieni jednego koloru.
+[W drugim, z 2026 roku](https://arxiv.org/html/2508.15777v3), zebrano 346 odpowiedzi. Uczestnicy wybierali najbardziej i najmniej harmonijne pary spośród szachownic. Średnio wyżej wypadły kolory leżące mniej więcej naprzeciw siebie, a wyniki bardzo się różniły w zależności od koloru. Wszystkie kolory miały te same ustawienia nasycenia i jasności, więc wśród możliwości nie było dwóch odcieni jednego koloru.
 
-Gdy ludzie dobierali kolory do okładek albumów, dla zespołów o nazwach takich jak Peace (pokój) woleli pary harmonijne, a dla zespołów o nazwach takich jak Chaos pary gryzące się. Przeczytano tylko streszczenie na stronie laboratorium, w którym nie podano liczby osób.
+Gdy ludzie [dobierali kolory do okładek albumów](https://palmerlab.berkeley.edu/Harmony.html), dla zespołów o nazwach takich jak Peace (pokój) woleli pary harmonijne, a dla zespołów o nazwach takich jak Chaos pary gryzące się. Przeczytano tylko streszczenie na stronie laboratorium, w którym nie podano liczby osób.
 
-O całych obrazach wiadomo mniej. W 2011 roku metoda komputerowa, która uwzględniała harmonię kolorów na zdjęciach, przewidywała oceny ludzi lepiej niż starsze metody. W 2021 roku pokazywano ludziom obrazy malarskie i sceny przyrodnicze, w których wszystkie kolory obrócono razem na kole. Zwykle woleli wersje bliskie oryginałowi. Z tych dwóch prac przeczytano tylko streszczenia. Nie znaleziono badania, w którym ludzie porównywaliby wymienione wyżej układy na całych fotografiach.
+O całych obrazach wiadomo mniej. [W 2011 roku metoda komputerowa](https://doi.org/10.1109/CVPR.2011.5995539), która uwzględniała harmonię kolorów na zdjęciach, przewidywała oceny ludzi lepiej niż starsze metody. [W 2021 roku pokazywano ludziom obrazy malarskie](https://doi.org/10.1016/j.visres.2021.03.010) i sceny przyrodnicze, w których wszystkie kolory obrócono razem na kole. Zwykle woleli wersje bliskie oryginałowi. Z tych dwóch prac przeczytano tylko streszczenia. Nie znaleziono badania, w którym ludzie porównywaliby wymienione wyżej układy na całych fotografiach.
 
 ## Co wypróbować
 

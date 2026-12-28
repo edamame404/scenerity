@@ -39,9 +39,9 @@ Niektóre aparaty mają oprócz stylu dodatkowe efekty. W Fujifilm X-T5 Color Ch
 
 W dwóch badaniach policzono, co działo się na Flickrze ze zdjęciami z filtrami. Chodzi o efekty w aplikacji na telefon, podobne do stylów obrazów.
 
-W pierwszym, obejmującym 7,6 miliona zdjęć, prawdopodobieństwo wyświetlenia zdjęć z filtrem było o 21% większe, a prawdopodobieństwo komentarza o 45% większe. Przeczytano tylko podsumowanie na blogu Flickra.
+W [pierwszym, obejmującym 7,6 miliona zdjęć](https://doi.org/10.1609/icwsm.v9i1.14622), prawdopodobieństwo wyświetlenia zdjęć z filtrem było o 21% większe, a prawdopodobieństwo komentarza o 45% większe. Przeczytano tylko podsumowanie na blogu Flickra.
 
-W drugim, obejmującym 4,9 miliona zdjęć, zdjęcia ludzi z filtrem miały więcej wyświetleń, komentarzy i polubień. Zdjęcia jedzenia z filtrem miały więcej wyświetleń. Widoki przyrody i zdjęcia przy słabym świetle wywoływały więcej reakcji bez filtra. Przeczytano tylko części pracy. Autorzy piszą, że ich dane nie mogą pokazać, czy przyczyną były filtry.
+W [drugim, obejmującym 4,9 miliona zdjęć](https://cdn.aaai.org/ojs/3211/3211-28-6260-1-10-20190531.pdf), zdjęcia ludzi z filtrem miały więcej wyświetleń, komentarzy i polubień. Zdjęcia jedzenia z filtrem miały więcej wyświetleń. Widoki przyrody i zdjęcia przy słabym świetle wywoływały więcej reakcji bez filtra. Przeczytano tylko części pracy. Autorzy piszą, że ich dane nie mogą pokazać, czy przyczyną były filtry.
 
 Podczas poszukiwań do tego artykułu nie znaleziono badania, które porównywałoby gotowe style aparatów.
 

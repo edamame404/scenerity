@@ -44,9 +44,9 @@ The same number may look different on two cameras. No test that compared this di
 
 ## What studies found
 
-A 1936 paper quotes Irwin Priest, who proposed the mired scale: in the best viewing conditions, a difference of 1 mired can only just be seen, and not with certainty. That was about the colour of light. Tests with whole photos exist, but none could be opened for this article.
+[A 1936 paper](https://nvlpubs.nist.gov/nistpubs/jres/17/jresv17n5p771_A1b.pdf) quotes [Irwin Priest](https://doi.org/10.1364/JOSA.23.000041), who proposed the mired scale: in the best viewing conditions, a difference of 1 mired can only just be seen, and not with certainty. That was about the colour of light. Tests with whole photos exist, but none could be opened for this article.
 
-In 2025 researchers at Samsung photographed a colour chart with four phone cameras. The unprocessed values for the same light differed from one camera to another. After conversion to a common colour scale, most of the difference was gone. They did not compare kelvin settings.
+In 2025 [researchers at Samsung](https://arxiv.org/html/2507.01342v2) photographed a colour chart with four cameras in two phones. The unprocessed values for the same light differed from one camera to another. After each camera's own white balance and conversion to a common colour scale, most of the difference was gone. They did not compare kelvin settings.
 
 ## Things to try
 

@@ -29,11 +29,11 @@ I fotografi ritrattisti hanno dei nomi per le posizioni della lampada principale
 
 ## Che cosa è emerso dagli studi
 
-In uno studio con superfici create al computer, le persone hanno giudicato la stessa superficie nettamente più ruvida quando la luce arrivava con un angolo più basso.
+In uno studio con [superfici create al computer](https://pmc.ncbi.nlm.nih.gov/articles/PMC2761220/), le persone hanno giudicato la stessa superficie nettamente più ruvida quando la luce arrivava con un angolo più basso.
 
-In un altro studio, una luce diversa sulle due metà di un volto ne faceva sembrare la forma più profonda, e l’effetto cresceva man mano che la luce si spostava di lato. I volti erano modelli al computer.
+In [un altro studio](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055865), una luce diversa sulle due metà di un volto ne faceva sembrare la forma più profonda, e l’effetto cresceva man mano che la luce si spostava di lato. I volti erano modelli al computer.
 
-In un terzo studio 10 persone sono state fotografate con sei tipi di luce, e alcuni volontari hanno dato un voto alle foto. Dei sei, una lampada a 45 gradi dall’alto ha avuto i voti più alti e una a picco sopra la testa i più bassi. I voti riguardavano l’attrattiva. Di questi tre studi qui sono stati letti solo i riassunti.
+[In un terzo studio](https://doi.org/10.1097/IOP.0000000000002110) 10 persone sono state fotografate con sei tipi di luce, e alcuni volontari hanno dato un voto alle foto. Dei sei, una lampada a 45 gradi dall’alto ha avuto i voti più alti e una a picco sopra la testa i più bassi. I voti riguardavano l’attrattiva. Di questi tre studi qui sono stati letti solo i riassunti.
 
 ## Da provare
 

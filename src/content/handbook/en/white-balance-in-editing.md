@@ -34,11 +34,11 @@ When photos were taken in the same light, you can balance one and copy the setti
 
 ## What is known about it
 
-A 2019 study by Afifi and others used over 65,000 pairs of wrongly and correctly balanced pictures. Finished pictures are hard to correct, its authors say, because the camera changes the colours again after setting the white balance, unevenly and differently from model to model.
+[A 2019 study](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html) by Afifi and others used over 65,000 pairs of wrongly and correctly balanced pictures. Finished pictures are hard to correct, its authors say, because the camera changes the colours again after setting the white balance, unevenly and differently from model to model.
 
-In a 2021 experiment with a person under different lights, what people chose depended on the colour of the background ([mixed light](handbook:mixed-light)). In a 2016 study with eight kinds of light, the shade of white that viewers liked changed with the light and with the subject.
+[In a 2021 experiment](https://doi.org/10.2352/issn.2169-2629.2021.29.193) with a person under different lights, what people chose depended on the colour of the background ([mixed light](handbook:mixed-light)). [In a 2016 study](https://doi.org/10.2352/issn.2470-1173.2016.13.iqsp-219) with eight kinds of light, the shade of white that viewers liked changed with the light and with the subject.
 
-In a 2009 study people balanced the same photo differently when a second one, taken in other light, was shown beside it. In about 60 percent of 84 responses they then left more of the colour cast in.
+[In a 2009 study](https://doi.org/10.2352/cic.2009.17.1.art00037) people balanced the same photo differently when a second one, taken in other light, was shown beside it. In about 60 percent of 84 responses they then left more of the colour cast in.
 
 Only the abstracts of these four studies were read. The two on preferred white give no number of people.
 

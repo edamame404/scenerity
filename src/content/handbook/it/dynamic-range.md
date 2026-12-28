@@ -38,9 +38,9 @@ Puoi anche lasciare scura una forma scura contro un cielo chiaro, e usare una so
 
 ## Che cosa è emerso dagli studi
 
-Uno studio ha svolto due esperimenti con 10 immagini, uno con 22 persone e uno con 16. Le immagini HDR compresse per uno schermo normale spesso non hanno avuto valutazioni migliori della migliore esposizione singola. Le immagini mostrate con tutta la loro gamma su uno speciale schermo HDR hanno avuto valutazioni più alte di quelle su uno schermo normale. Sono stati letti solo la pagina web degli autori e un breve resoconto in un altro articolo.
+[Uno studio](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf) ha svolto due esperimenti con 10 immagini, uno con 22 persone e uno con 16. Le immagini HDR compresse per uno schermo normale spesso non hanno avuto valutazioni migliori della migliore esposizione singola. Le immagini mostrate con tutta la loro gamma su uno speciale schermo HDR hanno avuto valutazioni più alte di quelle su uno schermo normale. Sono stati letti solo la pagina web degli autori e un breve resoconto in un altro articolo.
 
-Quell’altro articolo, del 2008, ha messo alla prova 14 modi di comprimere la gamma su tre scene con 20 persone. Nei giudizi su quanto il risultato sembrasse naturale, i modi che trattano tutta l’immagine allo stesso modo sono andati spesso meglio di quelli che lavorano zona per zona. In uno studio precedente con 14 persone, i modi che lavorano zona per zona mostravano più dettagli nelle parti chiare. Da allora fotocamere e telefoni sono cambiati.
+[Quell’altro articolo, del 2008](https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf), ha messo alla prova 14 modi di comprimere la gamma su tre scene con 20 persone. Nei giudizi sulla qualità del risultato, i modi che trattano tutta l’immagine allo stesso modo sono andati spesso meglio di quelli che lavorano zona per zona. In [uno studio precedente con 14 persone](https://doi.org/10.1117/12.587782), i modi che lavorano zona per zona mostravano più dettagli nelle parti chiare. Da allora fotocamere e telefoni sono cambiati.
 
 ## Da provare
 

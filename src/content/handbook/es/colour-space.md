@@ -32,9 +32,9 @@ En un archivo RAW, el espacio sigue sin decidir. Se elige al [exportar](handbook
 
 ## Qué encontraron los estudios
 
-En un experimento, 9 personas miraron patrones lisos, grises y de color, en unas gafas de realidad virtual. Cuanto más oscuro era el patrón, más bits hacían falta para que desaparecieran las bandas. Para el gris en sRGB, el gráfico del artículo muestra unos 7,7 bits con el patrón más claro y unos 9,6 con el más oscuro.
+[En un experimento, 9 personas](https://www.cl.cam.ac.uk/~gd355/publications/hvei19_paper.pdf) miraron patrones lisos, grises y de color, en unas gafas de realidad virtual. Cuanto más oscuro era el patrón, más bits hacían falta para que desaparecieran las bandas. Para el gris en sRGB, el gráfico del artículo muestra unos 7,7 bits con el patrón más claro y unos 9,6 con el más oscuro.
 
-En otro, 23 personas que sabían qué aspecto tienen las bandas valoraron 86 vídeos cortos, todos en 8 bits. Las valoraciones ocuparon casi toda la escala entre «las bandas no se ven» y «no se puede mirar».
+[En otro, 23 personas](https://arxiv.org/abs/2102.00079) que sabían qué aspecto tienen las bandas valoraron 86 vídeos cortos, todos en 8 bits. Las valoraciones ocuparon casi toda la escala entre «las bandas no se ven» y «no se puede mirar».
 
 Ninguno de los dos experimentos usó fotos fijas. No se encontró ningún estudio que comparara las mismas fotos en sRGB y en Adobe RGB.
 

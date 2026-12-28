@@ -37,9 +37,9 @@ On peut changer le clair et le sombre sans toucher à un réglage. Déplacez-vou
 
 Des peintres ont écrit sur ce sujet bien avant la photographie. Joshua Reynolds conseillait qu’une partie du tableau soit aussi claire que possible, et une autre aussi sombre que possible. En 1797, John Thomas Smith écrivait que deux lumières égales ne devraient jamais apparaître dans un même tableau. Ce sont des opinions de leur époque, et on n’a trouvé aucun test de ces idées sur des photographies.
 
-L’attention a été mieux étudiée. Un fort contraste attire l’œil, mais les visages, les personnes et les textes l’attirent souvent davantage.
+L’attention a été mieux étudiée. Un fort contraste attire l’œil, mais sur certaines photos, [les gens regardaient des visages](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html), des personnes et des textes là où un programme fondé sur le contraste prévoyait qu’ils regarderaient ailleurs.
 
-Dans une étude sur des paires de couleurs, 48 personnes avaient tendance à préférer les paires dont la luminosité différait le plus. Elle utilisait de simples formes colorées, et dit donc peu de chose des photos entières.
+Dans une [étude sur des paires de couleurs](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488/), 48 personnes avaient tendance à préférer les paires dont la luminosité différait le plus. Elle utilisait de simples formes colorées, et dit donc peu de chose des photos entières.
 
 ## À essayer
 

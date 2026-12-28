@@ -39,11 +39,11 @@ A moldura e a vista muitas vezes estão a distâncias bem diferentes, por isso u
 
 Não foi encontrado nenhum estudo que tenha comparado a mesma cena com e sem uma janela ou um arco. Três outros chegam perto da questão. Deles foram lidos apenas os resumos.
 
-Um acompanhou os olhos das pessoas em fotos nas quais a composição envolve o objeto principal (quadro fechado). Essas fotos receberam mais olhares, e mais longos, e os autores dizem que isso ajuda as pessoas a se concentrar no objeto principal. O resumo não diz quantas pessoas participaram nem se havia janelas e arcos entre as molduras.
+[Um acompanhou os olhos das pessoas](https://doi.org/10.1177/21582440241290629) em fotos nas quais a composição envolve o objeto principal (quadro fechado). Essas fotos receberam mais olhares, e mais longos, e os autores dizem que isso ajuda as pessoas a se concentrar no objeto principal. O resumo não diz quantas pessoas participaram nem se havia janelas e arcos entre as molduras.
 
-Em outro, uma moldura de verdade foi colocada a certa distância de uma foto. As 32 pessoas acharam a cena mais profunda do que sem ela. Em um segundo teste, 12 pessoas viram mais profundidade com a moldura na frente ou atrás da foto do que à mesma distância dela. Essa moldura era um objeto separado, portanto um arco dentro de uma foto continua sem teste aqui.
+Em outro, [uma moldura de verdade foi colocada](https://doi.org/10.3758/s13414-021-02345-7) a certa distância de uma foto. As 32 pessoas acharam a cena mais profunda do que sem ela. Em um segundo teste, 12 pessoas viram mais profundidade com a moldura na frente ou atrás da foto do que à mesma distância dela. Essa moldura era um objeto separado, portanto um arco dentro de uma foto continua sem teste aqui.
 
-O terceiro concluiu que os olhos vão mais cedo e com mais frequência para as partes nítidas de uma foto do que para as desfocadas. Quando a tarefa era encontrar uma área nítida ou uma desfocada, a desfocada foi encontrada mais depressa ([desfoque e vinheta](handbook:blur-and-vignette)).
+[O terceiro concluiu](https://doi.org/10.1037/a0029877) que os olhos vão mais cedo e com mais frequência para as partes nítidas de uma foto do que para as desfocadas. Quando a tarefa era encontrar uma área nítida ou uma desfocada, a desfocada foi encontrada mais depressa ([desfoque e vinheta](handbook:blur-and-vignette)).
 
 ## Para experimentar
 

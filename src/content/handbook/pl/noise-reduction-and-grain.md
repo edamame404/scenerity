@@ -34,15 +34,15 @@ Na gładkim niebie zamiast równego przejścia tonów mogą być widoczne stopni
 
 ## Narzędzia, które uczyły się na zdjęciach
 
-Niektóre programy usuwają szum za pomocą sieci wytrenowanej na wielu obrazach (uczenie maszynowe, często sprzedawane jako AI). Potrafią oczyścić zdjęcie i zachować przy tym więcej krawędzi. Badacze, którzy się tym zajmują, piszą, że taka sieć może zbyt mocno opierać się na obrazach, na których ją trenowano, i dodawać szczegóły, których nigdy nie było. Na potrzeby tej strony przeczytano tylko streszczenie ich pracy.
+Niektóre programy usuwają szum za pomocą sieci wytrenowanej na wielu obrazach (uczenie maszynowe, często sprzedawane jako AI). Potrafią oczyścić zdjęcie i zachować przy tym więcej krawędzi. [Badacze, którzy się tym zajmują](https://arxiv.org/abs/2201.00429), piszą, że taka sieć może zbyt mocno opierać się na obrazach, na których ją trenowano, i dodawać szczegóły, których nigdy nie było. Na potrzeby tej strony przeczytano tylko streszczenie ich pracy.
 
 World Press Photo, konkurs fotografii prasowej i dokumentalnej, wymienia redukcję szumu wśród inteligentnych narzędzi, które może dopuścić, o ile nie dodają do zdjęcia nowych informacji i nie usuwają tych, które zarejestrowano.
 
 ## Co o tym wiadomo
 
-Czy z ziarnem zdjęcie wydaje się ostrzejsze? W badaniu z czarno-białymi zdjęciami kory drzew ostrość na ogół malała, gdy szumu przybywało, choć niektórzy zdawali się dostrzegać jej więcej. Kropki dodane do krawędzi tylko obniżały ostrość. Kropki dodane do faktury ją podnosiły. Przeczytano tylko streszczenie i nie ma w nim liczby uczestników.
+Czy z ziarnem zdjęcie wydaje się ostrzejsze? W [badaniu z czarno-białymi zdjęciami](https://doi.org/10.2352/j.imagingsci.technol.2011.55.3.030504) kory drzew ostrość na ogół malała, gdy szumu przybywało, choć niektórzy zdawali się dostrzegać jej więcej. Kropki dodane do krawędzi tylko obniżały ostrość. Kropki dodane do faktury ją podnosiły. Przeczytano tylko streszczenie i nie ma w nim liczby uczestników.
 
-W badaniu z 2024 roku ludzie porównywali zdjęcia z różną ilością kropek i za każdym razem woleli mniejszą. Ziarno podobne do kliszy wybierali chętniej niż zwykły losowy szum tylko przy średniej sile. W filmach wideo woleli obraz zupełnie bez ziarna. Także tu przeczytano tylko streszczenie, w którym nie podano liczby osób.
+W [badaniu z 2024 roku](https://doi.org/10.2352/ei.2024.36.11.hvei-230) ludzie porównywali zdjęcia z różną ilością kropek i za każdym razem woleli mniejszą. Ziarno podobne do kliszy wybierali chętniej niż zwykły losowy szum tylko przy średniej sile. W filmach wideo woleli obraz zupełnie bez ziarna. Także tu przeczytano tylko streszczenie, w którym nie podano liczby osób.
 
 ## Co wypróbować
 

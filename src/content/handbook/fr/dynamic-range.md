@@ -38,9 +38,9 @@ On peut aussi laisser sombre une forme sombre devant un ciel clair, et n’utili
 
 ## Ce que les études ont trouvé
 
-Une étude a mené deux expériences avec 10 images, l’une avec 22 personnes et l’autre avec 16. Les images HDR comprimées pour un écran ordinaire n’ont souvent pas été mieux notées que la meilleure des expositions uniques. Les images montrées avec toute leur plage sur un écran HDR spécial ont été mieux notées que celles d’un écran ordinaire. Seules la page web des auteurs et une courte présentation dans un autre article ont été lues.
+[Une étude](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf) a mené deux expériences avec 10 images, l’une avec 22 personnes et l’autre avec 16. Les images HDR comprimées pour un écran ordinaire n’ont souvent pas été mieux notées que la meilleure des expositions uniques. Les images montrées avec toute leur plage sur un écran HDR spécial ont été mieux notées que celles d’un écran ordinaire. Seules la page web des auteurs et une courte présentation dans un autre article ont été lues.
 
-Cet autre article, de 2008, a testé 14 méthodes de compression sur trois scènes avec 20 personnes. Quand on jugeait l’aspect naturel du résultat, les méthodes qui traitent toute l’image de la même façon réussissaient souvent mieux que celles qui procèdent zone par zone. Dans une étude antérieure avec 14 personnes, les méthodes zone par zone montraient plus de détails dans les parties claires. Les appareils et les téléphones ont changé depuis.
+[Cet autre article, de 2008](https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf), a testé 14 méthodes de compression sur trois scènes avec 20 personnes. Quand on jugeait la qualité du résultat, les méthodes qui traitent toute l’image de la même façon réussissaient souvent mieux que celles qui procèdent zone par zone. Dans [une étude antérieure avec 14 personnes](https://doi.org/10.1117/12.587782), les méthodes zone par zone montraient plus de détails dans les parties claires. Les appareils et les téléphones ont changé depuis.
 
 ## À essayer
 

@@ -44,11 +44,11 @@ A face, a pointing arm or a tool in the hand gives a direction. The line begins 
 
 The psychology of seeing described long ago that people join separate things which lie close together or follow one direction (the principles of grouping).
 
-A study from 2014 recorded where people looked in pictures of other people. In the first part only the direction of the look differed from picture to picture. Viewers followed the look more often than chance would give, and more often than they looked at the single most eye-catching spot. The same held for varied pictures from the web.
+[A study from 2014](https://doi.org/10.1167/14.13.3) recorded where people looked in pictures of other people. In the first part only the direction of the look differed from picture to picture. Viewers followed the look more often than chance would give, and more often than they looked at the single most eye-catching spot. The same held for varied pictures from the web.
 
 Still, a map of everything eye-catching in a picture predicted where viewers looked better than the direction of the look did. People also judged that direction better from a face when the eyes could be seen. Only the summary (abstract) was read for this page, and it does not say how many people took part.
 
-A study from 2010 compared people and chimpanzees. The people reacted equally to the cues of both. Only the summary was read, and it does not describe the pictures. For other animals, and for rows of objects in photographs, no such test was found.
+[A study from 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2936142/) compared people and chimpanzees. The people reacted equally to the cues of both. Only the summary was read, and it does not describe the pictures. For other animals, and for rows of objects in photographs, no such test was found.
 
 ## Things to try
 

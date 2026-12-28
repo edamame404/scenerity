@@ -32,7 +32,7 @@ El tamaño también cuenta. Una foto que se ve nítida en un teléfono puede mos
 
 ## Qué se sabe de ello
 
-La norma que usan los fabricantes de cámaras para sus «pasos» de estabilización mide la cámara sobre una máquina que la sacude. Sus autores registraron el movimiento de muchas personas para crear el de la máquina. Señalan que varía de una persona a otra, y en una misma persona, de una situación a otra. El resultado se valora para una foto de tamaño postal, así que una foto ampliada puede ganar menos que la cifra del folleto. La edición leída para este artículo es de 2014, y existe una más reciente.
+La norma que usan los fabricantes de cámaras para sus «pasos» de estabilización mide la cámara sobre una máquina que la sacude. Sus autores [registraron el movimiento de muchas personas](https://www.cipa.jp/image-stabilization/documents_e/DC-X011-2014_E.pdf) para crear el de la máquina. Señalan que varía de una persona a otra, y en una misma persona, de una situación a otra. El resultado se valora para una foto de tamaño postal, así que una foto ampliada puede ganar menos que la cifra del folleto. La edición leída para este artículo es de 2014, y existe una más reciente.
 
 ## Para probar
 

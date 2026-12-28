@@ -40,7 +40,7 @@ Inoltre la rotazione muove tutte le linee insieme. Se una riva è orizzontale e 
 
 Le persone valutano con più precisione le linee orizzontali o verticali che quelle inclinate. Nelle prove gli errori erano da due a quattro volte più grandi a 45 gradi (effetto obliquo). È uno dei motivi per cui un mare leggermente in pendenza si nota più facilmente di un tetto con una pendenza leggermente diversa.
 
-In uno studio le persone hanno preferito i quadri di Mondrian con le linee orizzontali e verticali agli stessi quadri ruotati in modo che le linee risultassero oblique.
+[In uno studio](https://doi.org/10.1068/p2352) le persone hanno preferito i quadri di Mondrian con le linee orizzontali e verticali agli stessi quadri ruotati in modo che le linee risultassero oblique.
 
 Non è stato trovato nessuno studio che misuri quanto deve essere grande un’inclinazione perché le persone la vedano in una foto. Le guide per chi gira film chiamano piccola un’inclinazione da 5 a 15 gradi e media una da 15 a 45. Questi numeri vengono dalla pratica.
 

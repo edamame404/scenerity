@@ -49,9 +49,9 @@ Two more angles are met often. The corners of a triangle with equal sides have 6
 
 ## What studies found
 
-People judge an angle well when a line is almost level or upright, and less well when it slants. At 45 degrees errors were two to four times larger. A square and the same square standing on its corner have equal angles, and still people see them as two different figures.
+People judge an angle well when a line is almost level or upright, and [less well when it slants](https://doi.org/10.1037/h0033117). At 45 degrees errors were two to four times larger. A square and the [same square standing on its corner](https://archive.org/details/analysisofsensat00machuoft/page/106/mode/1up) have equal angles, and still people see them as two different figures.
 
-In a study with eight of Mondrian's paintings, people liked them more when the lines inside ran parallel to the edges of the frame. Only the summary (abstract) was read for this page.
+In a study with [eight of Mondrian's paintings](https://doi.org/10.1068/p2352), people liked them more when the lines inside ran parallel to the edges of the frame. Only the summary (abstract) was read for this page.
 
 No study was found that shows an effect of lining something up with the diagonal of a photo.
 

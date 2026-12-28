@@ -46,9 +46,9 @@ Ein Ding, das auf die Kamera zeigt, sieht kürzer aus als dasselbe Ding von der 
 
 ## Was Studien ergeben haben
 
-Eine Studie verwendete 115 Fotos mit einem Fluchtpunkt und Aufzeichnungen davon, wohin Menschen schauten. Der Bereich um den Punkt zog den Blick an. In einem Beispiel zog Schrift auf dem Foto die Blicke stärker an. Wie viele Menschen teilnahmen, steht in der Arbeit nicht.
+[Eine Studie verwendete 115 Fotos](https://arxiv.org/abs/1505.03578) mit einem Fluchtpunkt und Aufzeichnungen davon, wohin Menschen schauten. Der Bereich um den Punkt zog den Blick an. In einem Beispiel zog Schrift auf dem Foto die Blicke stärker an. Wie viele Menschen teilnahmen, steht in der Arbeit nicht.
 
-Eine zweite Arbeit, von zwei derselben Autoren, berichtete ein ähnliches Ergebnis mit 10 Personen, die Fotos frei betrachteten, und 14, die nach einem Buchstaben suchten. Einer der Autoren zog sie später zurück und schrieb, es gebe ein großes Problem mit ihrer Argumentation und ihren Ergebnissen.
+[Eine zweite Arbeit](https://arxiv.org/abs/1512.01722), von zwei derselben Autoren, berichtete ein ähnliches Ergebnis mit 10 Personen, die Fotos frei betrachteten, und 14, die nach einem Buchstaben suchten. Einer der Autoren zog sie später zurück und schrieb, es gebe ein großes Problem mit ihrer Argumentation und ihren Ergebnissen.
 
 Es wurde keine Studie gefunden, die geprüft hat, ob Menschen ein Foto mit Fluchtpunkt besser gefällt.
 

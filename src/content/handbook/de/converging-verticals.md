@@ -38,11 +38,11 @@ Eine zur Seite geneigte Kamera neigt alle Linien um denselben Winkel ([Waagerech
 
 ## Was darüber bekannt ist
 
-In einer Studie von 2014 verglichen 50 Personen 40 Fotos mit Fassungen, die ein Programm aufgerichtet hatte. In 75 oder 80 Prozent der Vergleiche wählten sie die aufgerichtete Fassung, je nachdem, wie die beiden zugeschnitten waren. Bei einigen wenigen Fotos gefiel das Original genauso gut oder besser. Das Programm stammte von den Autoren selbst, und es richtete auch seitlich geneigte Fotos gerade. Es wurde keine Studie gefunden, die nur die stürzenden Linien geprüft hat.
+In [einer Studie von 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf) verglichen 50 Personen 40 Fotos mit Fassungen, die ein Programm aufgerichtet hatte. In 75 oder 80 Prozent der Vergleiche wählten sie die aufgerichtete Fassung, je nachdem, wie die beiden zugeschnitten waren. Bei einigen wenigen Fotos gefiel das Original genauso gut oder besser. Das Programm stammte von den Autoren selbst, und es richtete auch seitlich geneigte Fotos gerade. Es wurde keine Studie gefunden, die nur die stürzenden Linien geprüft hat.
 
-Ein Historiker beschreibt, wie westliche Maler Wände parallel ließen und wie viele Menschen im 19. Jahrhundert bestritten, dass sie sie zusammenlaufen sahen.
+[Ein Historiker beschreibt](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf), wie westliche Maler Wände parallel ließen und wie viele Menschen im 19. Jahrhundert bestritten, dass sie sie zusammenlaufen sahen.
 
-Legt man zwei identische Fotos des Schiefen Turms von Pisa nebeneinander, scheint sich der rechte stärker zu neigen. Drei Forschende, die sich mit dem Sehen beschäftigen, erklären das so: Von Türmen, die man von unten sieht, erwarten wir, dass sie zusammenlaufen. Bleiben zwei parallel, sieht es aus, als strebten sie auseinander. Von einem Test mit Betrachtern berichten sie nicht.
+Legt man zwei identische Fotos des Schiefen Turms von Pisa nebeneinander, scheint sich der rechte stärker zu neigen. [Drei Forschende](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf), die sich mit dem Sehen beschäftigen, erklären das so: Von Türmen, die man von unten sieht, erwarten wir, dass sie zusammenlaufen. Bleiben zwei parallel, sieht es aus, als strebten sie auseinander. Von einem Test mit Betrachtern berichten sie nicht.
 
 ## Zum Ausprobieren
 

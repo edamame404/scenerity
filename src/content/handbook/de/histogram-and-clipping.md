@@ -39,7 +39,7 @@ Manche Fotografen geben so viel Licht wie möglich, ohne die hellen Teile zu ver
 
 ## Was Studien ergeben haben
 
-In einer Studie beurteilten 24 Personen 50 Fotos von 10 Szenen als zu dunkel, richtig oder zu hell. Je mehr Punkte eines Fotos ganz voll waren, desto häufiger nannten sie es zu hell. Bei schwarzen Punkten war der Zusammenhang schwächer. Die Autoren schrieben, das Histogramm allein gebe nicht genug Auskunft über die Belichtung eines Fotos.
+[In einer Studie beurteilten 24 Personen](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) 50 Fotos von 10 Szenen als zu dunkel, richtig oder zu hell. Je mehr Punkte eines Fotos ganz voll waren, desto häufiger nannten sie es zu hell. Bei schwarzen Punkten war der Zusammenhang schwächer. Die Autoren schrieben, das Histogramm allein gebe nicht genug Auskunft über die Belichtung eines Fotos.
 
 ## Zum Ausprobieren
 

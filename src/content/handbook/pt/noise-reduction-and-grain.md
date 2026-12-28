@@ -34,15 +34,15 @@ Um céu liso pode mostrar degraus no lugar de uma passagem gradual de tom (faixa
 
 ## Ferramentas que aprenderam com fotos
 
-Alguns programas retiram o ruído com uma rede treinada com muitas imagens (aprendizado de máquina, muitas vezes vendido como IA). Eles podem limpar uma foto e conservar melhor os contornos. Pesquisadores que estudam isso escrevem que uma rede assim pode se apoiar demais nas imagens com que foi treinada e acrescentar detalhes que nunca existiram. Aqui foi lido só o resumo do artigo deles.
+Alguns programas retiram o ruído com uma rede treinada com muitas imagens (aprendizado de máquina, muitas vezes vendido como IA). Eles podem limpar uma foto e conservar melhor os contornos. [Pesquisadores que estudam isso](https://arxiv.org/abs/2201.00429) escrevem que uma rede assim pode se apoiar demais nas imagens com que foi treinada e acrescentar detalhes que nunca existiram. Aqui foi lido só o resumo do artigo deles.
 
 O World Press Photo, um concurso de fotografia jornalística e documental, cita a redução de ruído entre as ferramentas inteligentes que pode aceitar, desde que elas não acrescentem informação nova à foto nem retirem nada do que foi captado.
 
 ## O que se sabe sobre isso
 
-O grão faz uma foto parecer mais nítida? Em um estudo com fotos em preto e branco de casca de árvore, a nitidez percebida em geral caiu à medida que o ruído aumentava, embora algumas pessoas parecessem ver mais nitidez. Pontinhos acrescentados só aos contornos diminuíram a nitidez. Pontinhos acrescentados à textura a aumentaram. Só o resumo foi lido, e ele não informa o número de pessoas.
+O grão faz uma foto parecer mais nítida? Em um estudo com [fotos em preto e branco](https://doi.org/10.2352/j.imagingsci.technol.2011.55.3.030504) de casca de árvore, a nitidez percebida em geral caiu à medida que o ruído aumentava, embora algumas pessoas parecessem ver mais nitidez. Pontinhos acrescentados só aos contornos diminuíram a nitidez. Pontinhos acrescentados à textura a aumentaram. Só o resumo foi lido, e ele não informa o número de pessoas.
 
-Em um estudo de 2024, as pessoas compararam fotos com quantidades diferentes de pontinhos e preferiram sempre a quantidade menor. O grão parecido com o do filme foi preferido ao ruído aleatório comum somente em uma intensidade média. Em vídeo, elas preferiram não ter grão nenhum. Também aqui só o resumo foi lido, sem o número de pessoas.
+Em [um estudo de 2024](https://doi.org/10.2352/ei.2024.36.11.hvei-230), as pessoas compararam fotos com quantidades diferentes de pontinhos e preferiram sempre a quantidade menor. O grão parecido com o do filme foi preferido ao ruído aleatório comum somente em uma intensidade média. Em vídeo, elas preferiram não ter grão nenhum. Também aqui só o resumo foi lido, sem o número de pessoas.
 
 ## Para experimentar
 

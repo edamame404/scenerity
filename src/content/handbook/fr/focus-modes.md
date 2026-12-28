@@ -40,7 +40,7 @@ Une mise au point ratée ne peut pas être déplacée après coup. L’accentuat
 
 ## Ce que l’on en sait
 
-Les descriptions données ici viennent des manuels des fabricants, qui disent pour quoi chaque mode a été conçu. On n’a trouvé aucune étude indépendante qui compare le nombre d’échecs des deux modes quand le sujet bouge. Un photographe a testé un Nikon Z8 sur une mire immobile, avec une dizaine de photos par mode, et a vu peu de différence de netteté entre la mise au point unique et le suivi. Le résultat dépend de l’appareil, de l’objectif, de la lumière et de la vitesse du sujet.
+Les descriptions données ici viennent des manuels des fabricants, qui disent pour quoi chaque mode a été conçu. On n’a trouvé aucune étude indépendante qui compare le nombre d’échecs des deux modes quand le sujet bouge. Un photographe [a testé un Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) sur une mire immobile, avec une dizaine de photos par mode, et a vu peu de différence de netteté entre la mise au point unique et le suivi. Le résultat dépend de l’appareil, de l’objectif, de la lumière et de la vitesse du sujet.
 
 ## À essayer
 

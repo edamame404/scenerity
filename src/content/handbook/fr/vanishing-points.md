@@ -46,9 +46,9 @@ Une chose pointée vers l’appareil paraît plus courte que la même chose vue 
 
 ## Ce que les études ont trouvé
 
-Une étude a utilisé 115 photos avec un point de fuite et des enregistrements de l’endroit où les gens regardaient. Le regard était attiré vers la zone autour du point. Dans un exemple, un texte présent sur la photo attirait davantage les yeux. L’article ne dit pas combien de personnes ont participé.
+[Une étude a utilisé 115 photos](https://arxiv.org/abs/1505.03578) avec un point de fuite et des enregistrements de l’endroit où les gens regardaient. Le regard était attiré vers la zone autour du point. Dans un exemple, un texte présent sur la photo attirait davantage les yeux. L’article ne dit pas combien de personnes ont participé.
 
-Un second article, de deux des mêmes auteurs, a rapporté un résultat semblable avec 10 personnes qui regardaient librement des photos et 14 qui y cherchaient une lettre. L’un des auteurs l’a ensuite retiré et a écrit que ses arguments et ses résultats posaient un problème majeur.
+[Un second article](https://arxiv.org/abs/1512.01722), de deux des mêmes auteurs, a rapporté un résultat semblable avec 10 personnes qui regardaient librement des photos et 14 qui y cherchaient une lettre. L’un des auteurs l’a ensuite retiré et a écrit que ses arguments et ses résultats posaient un problème majeur.
 
 On n’a trouvé aucune étude qui teste si les gens aiment davantage une photo quand elle a un point de fuite.
 

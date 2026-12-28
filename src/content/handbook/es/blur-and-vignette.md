@@ -32,9 +32,9 @@ El tamaño, la forma y la suavidad del límite suelen poder ajustarse. Con un l�
 
 ## Qué se sabe de ello
 
-La relación entre la mirada y el desenfoque se ha estudiado con fotografías. En un artículo de 2013, la gente miró antes y más a menudo una zona nítida que una desenfocada, incluso cuando se le pedía que mirara las dos por igual. Cuando la tarea era encontrar una zona nítida o una desenfocada, encontraba antes la desenfocada. Los autores concluyen que depende de lo que se esté buscando. Aquí solo se leyó el resumen, que no dice cuántas personas participaron.
+La relación entre la mirada y el desenfoque se ha estudiado con fotografías. En [un artículo de 2013](https://doi.org/10.1037/a0029877), la gente miró antes y más a menudo una zona nítida que una desenfocada, incluso cuando se le pedía que mirara las dos por igual. Cuando la tarea era encontrar una zona nítida o una desenfocada, encontraba antes la desenfocada. Los autores concluyen que depende de lo que se esté buscando. Aquí solo se leyó el resumen, que no dice cuántas personas participaron.
 
-El modo de cámara para teléfonos mencionado arriba lo probaron sus creadores con 6 personas y 64 imágenes. Todas lo prefirieron a los dos métodos anteriores que se incluyeron en la prueba.
+El modo de cámara para teléfonos mencionado arriba [lo probaron sus creadores](https://ar5iv.labs.arxiv.org/html/1806.04171) con 6 personas y 64 imágenes. Todas lo prefirieron a los dos métodos anteriores que se incluyeron en la prueba.
 
 Sobre las esquinas más oscuras no se ha encontrado ningún estudio que midiera adónde mira la gente. El consejo de que una viñeta lleva la mirada al centro viene de la práctica.
 

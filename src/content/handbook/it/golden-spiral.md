@@ -32,9 +32,9 @@ Alcune scene hanno già una curva loro: una scala, una conchiglia, una strada, u
 
 ## Che cosa se ne sa
 
-È stata trovata una sola prova fatta su foto, un sondaggio online del 2021 di quattro autori di una scuola superiore. Le persone sceglievano tra due versioni di una foto, una delle quali composta secondo uno schema basato sul rapporto aureo. La spirale non ha avuto alcun vantaggio. È stato letto solo il riassunto, che non dice quante persone hanno risposto. Gli esperimenti sul rapporto aureo in generale vengono descritti come non conclusivi.
+È stata trovata una sola prova fatta su foto, [un sondaggio online del 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) di quattro autori di una scuola superiore. Le persone sceglievano tra due versioni di una foto, una delle quali composta secondo uno schema basato sul rapporto aureo. La spirale non ha avuto alcun vantaggio. È stato letto solo il riassunto, che non dice quante persone hanno risposto. Gli esperimenti sul rapporto aureo in generale vengono descritti come non conclusivi.
 
-Uno studio online ha interrogato 106 persone sulle sole curve, senza foto. Circa quattro su cinque hanno preferito la spirale aurea a una simile fatta di quarti di cerchio (la spirale di Fibonacci). Lo riporta Wikipedia; lo studio in sé non è stato letto per questa pagina.
+[Uno studio online](https://pmc.ncbi.nlm.nih.gov/articles/PMC11005508/) ha interrogato 106 persone sulle sole curve, senza foto. Circa quattro su cinque hanno preferito la spirale aurea a una simile fatta di quarti di cerchio (la spirale di Fibonacci). Lo riporta Wikipedia; lo studio in sé non è stato letto per questa pagina.
 
 Si dice spesso che questa spirale si trovi nelle conchiglie del nautilo e nelle galassie. Le conchiglie crescono davvero secondo una spirale della stessa famiglia, ma quasi tutte a un ritmo chiaramente diverso. Neanche i bracci delle galassie la seguono con esattezza.
 

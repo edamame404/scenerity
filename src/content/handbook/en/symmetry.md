@@ -31,21 +31,21 @@ A shape can also repeat as it turns around a point, like the petals of a flower 
 
 ## What studies found
 
-A review from 2014 reports that people are more sensitive to mirror symmetry than to shapes that repeat by turning or shifting. An upright axis is noticed more easily than a level one. People usually prefer symmetrical abstract patterns to random ones.
+[A review from 2014](https://www.mdpi.com/2073-8994/6/4/975/htm) reports that people are more sensitive to mirror symmetry than to shapes that repeat by turning or shifting. An upright axis is noticed more easily than a level one. People usually prefer symmetrical abstract patterns to random ones.
 
-Photographs gave mixed results. In 2024, 100 students rated the beauty of originals and of versions made symmetrical:
+Photographs gave mixed results. [In 2024, 100 students](https://www.mdpi.com/2073-8994/16/11/1478) rated the beauty of originals and of versions made symmetrical:
 
-- Abstract shapes were liked more when symmetrical.
+- Abstract shapes were liked more when symmetrical. Blurred patches of colour were liked more as they were.
 - Landscapes were liked more as they were. This was the largest difference in the study.
 - For flowers and faces there was no clear difference.
 
-An earlier study with 42 students agreed on shapes, landscapes and flowers, but there faces were liked more when symmetrical.
+[An earlier study with 42 students](https://doi.org/10.7717/peerj.7078) agreed on shapes, landscapes and flowers, but there faces were liked more when symmetrical.
 
-In a second test from 2024, 49 people sorted pictures and words quickly. There, symmetry was linked with pleasant words even for landscapes. All these landscapes were mirrored left to right, so these studies do not cover reflections in a lake.
+[In a second test from 2024](https://www.mdpi.com/2073-8994/16/11/1478), 49 people sorted pictures and words quickly. There, symmetry was linked with pleasant words even for landscapes. All these landscapes were mirrored left to right, so these studies do not cover reflections in a lake.
 
-Tastes differ too. In a test of computer-drawn patterns with 18 people, two thirds rated mirrored ones much higher. For the others, symmetry made no difference.
+Tastes differ too. [In a test of computer-drawn patterns](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2016.00210/full) with 18 people, two thirds rated mirrored ones much higher when the patterns were simple. When the patterns repeated on many levels, these people also liked those without mirror symmetry. For the others, symmetry made no difference.
 
-In 2026, 1,001 people rated photos of Japanese flower arrangements (ikebana). In Germany, the United Kingdom and the United States, those that looked more symmetrical were also rated more beautiful. In Japan this link was close to zero. Other scientists have not yet checked the paper (a preprint), and only its summary was read.
+[In 2026, 1,001 people](https://doi.org/10.21203/rs.3.rs-11400599/v2) rated photos of Japanese flower arrangements (ikebana). In Germany, the United Kingdom and the United States, those that looked more symmetrical were also rated more beautiful. In Japan this link was close to zero. Other scientists have not yet checked the paper (a preprint), and only its summary was read.
 
 ## Things to try
 

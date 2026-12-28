@@ -32,7 +32,7 @@ Auch die Größe zählt. Ein Foto, das auf dem Handy klar wirkt, kann auf einem 
 
 ## Was darüber bekannt ist
 
-Die Norm, nach der Kamerahersteller die „Blendenstufen“ ihrer Bildstabilisatoren angeben, misst die Kamera auf einer Rüttelmaschine. Um deren Bewegung festzulegen, zeichneten die Verfasser das Zittern vieler Menschen auf. Sie merken an, dass es von Mensch zu Mensch verschieden ist und selbst bei derselben Person von Situation zu Situation. Beurteilt wird das Ergebnis für ein Foto in Postkartengröße, ein vergrößertes Foto gewinnt also vielleicht weniger, als die Zahl im Prospekt sagt. Die für diesen Artikel gelesene Ausgabe ist von 2014, und es gibt eine neuere.
+Die Norm, nach der Kamerahersteller die „Blendenstufen“ ihrer Bildstabilisatoren angeben, misst die Kamera auf einer Rüttelmaschine. Um deren Bewegung festzulegen, zeichneten die Verfasser [das Zittern vieler Menschen](https://www.cipa.jp/image-stabilization/documents_e/DC-X011-2014_E.pdf) auf. Sie merken an, dass es von Mensch zu Mensch verschieden ist und selbst bei derselben Person von Situation zu Situation. Beurteilt wird das Ergebnis für ein Foto in Postkartengröße, ein vergrößertes Foto gewinnt also vielleicht weniger, als die Zahl im Prospekt sagt. Die für diesen Artikel gelesene Ausgabe ist von 2014, und es gibt eine neuere.
 
 ## Zum Ausprobieren
 

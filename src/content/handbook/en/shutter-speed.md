@@ -35,9 +35,9 @@ No photo on this site is known to have been made in either of these ways. The ne
 
 ## What studies found
 
-A still photo can give a sense of movement. In three experiments with 77 people (some were left out of the results), participants looked at photos of people, animals and vehicles moving one way. Afterwards they more often saw moving dots drift the other way, as happens after watching real movement. The study did not compare frozen photos with smeared ones.
+A still photo can give a sense of movement. In [three experiments with 77 people](https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_huk_boroditsky2008.pdf) (some were left out of the results), participants looked at photos of people, animals and vehicles moving one way. Afterwards they more often saw moving dots drift the other way, as happens after watching real movement. The study did not compare frozen photos with smeared ones.
 
-In a study with a racing game, 49 people played with and without added motion blur and rated the speed. The blur did not clearly change how fast the race seemed to them. In a small laboratory test with three people, a blurred moving pattern looked faster than a sharp one. In drawings, objects with speed lines were rated as faster than those without, in experiments with 25 and 30 people.
+In [a study with a racing game](https://people.csail.mit.edu/lavanya/PDF/sharanetal13_MIG.pdf), 49 people played with and without added motion blur and rated the speed. The blur did not clearly change how fast the race seemed to them. In [a small laboratory test](https://pmc.ncbi.nlm.nih.gov/articles/PMC2792706/) with three people, a blurred moving pattern looked faster than a sharp one. In drawings, objects with speed lines were rated as faster than those without, in [experiments with 25 and 30 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC11720975/).
 
 No study was found that tested whether smear makes a still photo look faster.
 

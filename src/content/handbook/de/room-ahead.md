@@ -36,15 +36,15 @@ Das Motiv hat auch einen Platz zwischen oben und unten. Weit oben hat ein Vogel 
 
 ## Was Studien ergeben haben
 
-Forschende in Berkeley zeigten Menschen Bilder, auf denen ein einzelner Gegenstand an verschiedenen Stellen lag. Gegenstände in Seitenansicht gefielen besser, wenn sie ins Bild hinein gerichtet waren. Am beliebtesten blieb die Mitte, egal wohin der Gegenstand gerichtet war.
+[Forschende in Berkeley](https://doi.org/10.1163/156856808784532662) zeigten Menschen Bilder, auf denen ein einzelner Gegenstand an verschiedenen Stellen lag. Gegenstände in Seitenansicht gefielen besser, wenn sie ins Bild hinein gerichtet waren. Gegenstände in Vorderansicht gefielen in der Mitte am besten. In einem späteren Test desselben Labors war die Mitte am beliebtesten, egal wohin der Gegenstand gerichtet war.
 
-In einem anderen Test desselben Labors waren Menschen und Pferde zu sehen, vom Stillstand bis zum Rennen. Dieselbe Vorliebe wurde schwächer, je höher das Tempo war. Bei Wasserspringern, die sich rückwärts bewegten, zählte die Bewegungsrichtung mehr als die Richtung des Gesichts. Die Höhe war weniger wichtig als links und rechts, allerdings gefiel den Leuten ein fliegender Adler tendenziell weiter oben besser. Gelesen wurden nur die Zusammenfassungen des Labors, und darin steht nicht, wie viele Menschen teilnahmen.
+In [einem anderen Test desselben Labors](https://doi.org/10.1167/12.9.1081) waren Menschen und Pferde zu sehen, vom Stillstand bis zum Rennen. Dieselbe Vorliebe zeigte sich auch hier. Ob das Tempo sie veränderte, ist unklar: Auf der Seite des Labors steht, dass sie schwächer wurde, je höher das Tempo war, und in der veröffentlichten Zusammenfassung steht, dass kein Unterschied gefunden wurde. Bei Wasserspringern, die sich rückwärts bewegten, zählte die Bewegungsrichtung mehr als die Richtung des Gesichts. Die Höhe war weniger wichtig als links und rechts, allerdings gefiel den Leuten [ein fliegender Adler tendenziell weiter oben](https://doi.org/10.1167/14.10.367) besser. Gelesen wurden nur die Zusammenfassungen des Labors, und darin steht nicht, wie viele Menschen teilnahmen.
 
-In zwei späteren Tests mit 20 und 15 Personen wurden Gruppen von Gegenständen bevorzugt, die zusammen ins Bild hinein zeigten.
+In [zwei späteren Tests](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/) mit 20 und 15 Personen wurden Gruppen von Gegenständen bevorzugt, die zusammen ins Bild hinein zeigten.
 
-Wenn Menschen die Figuren selbst platzierten, setzten sie solche, die zur Seite schauten, so, dass sie ins Bild hineinschauten. Figuren, die den Betrachter direkt ansahen, bekamen keinen bestimmten Platz. Bei einem Gesicht im Profil blieb das Verhältnis zwischen dem Raum davor und dem Raum dahinter in unterschiedlich breiten Bildern etwa gleich. Von diesen beiden Studien wurden nur die Zusammenfassungen gelesen.
+[Wenn Menschen die Figuren selbst platzierten](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), setzten sie solche, die zur Seite schauten, so, dass sie ins Bild hineinschauten. Figuren, die den Betrachter direkt ansahen, bekamen keinen bestimmten Platz. [Bei einem Gesicht im Profil](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf) blieb das Verhältnis zwischen dem Raum davor und dem Raum dahinter in unterschiedlich breiten Bildern etwa gleich. Von diesen beiden Studien wurden nur die Zusammenfassungen gelesen.
 
-Auf 357 alten Bildern einzelner Tiere war im Durchschnitt vorn mehr Raum als hinten, deutlicher bei Tieren, die nach links gerichtet waren. Dasselbe war bei 1831 gemalten Porträts im Profil üblich (gelesen wurde nur die Zusammenfassung). Keine der beiden Studien prüft, was Betrachtern gefällt.
+Auf [357 alten Bildern einzelner Tiere](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) war im Durchschnitt vorn mehr Raum als hinten, deutlicher bei Tieren, die nach links gerichtet waren. Dasselbe war bei [1831 gemalten Porträts im Profil](https://doi.org/10.1111/cogs.12866) üblich (gelesen wurde nur die Zusammenfassung). Keine der beiden Studien prüft, was Betrachtern gefällt.
 
 ## Zum Ausprobieren
 

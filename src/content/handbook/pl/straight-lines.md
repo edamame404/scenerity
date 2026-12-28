@@ -34,15 +34,15 @@ Książki o kompozycji często przypisują liniom nastrój. Henry Poore pisał w
 
 ## Co wykazały badania
 
-Kierunek linii poziomych i pionowych ludzie oceniają dokładniej. Przy 45 stopniach ich błędy były od dwóch do czterech razy większe (po angielsku oblique effect). Przy ocenie długości linii takiej różnicy nie było. W badaniu z 2003 roku użyto wzorów bliższych codziennym widokom i sprawdzano, czy ludzie w ogóle je zauważają. Tam wzory poziome widziano najgorzej, a skośne najlepiej.
+Kierunek linii poziomych i pionowych ludzie oceniają dokładniej. Przy 45 stopniach ich błędy były od dwóch do czterech razy większe (po angielsku oblique effect). Przy ocenie długości linii takiej różnicy nie było. [W badaniu z 2003 roku](https://doi.org/10.1016/s0042-6989%2803%2900142-1) użyto wzorów bliższych codziennym widokom i sprawdzano, czy ludzie w ogóle je zauważają. Tam wzory poziome widziano najgorzej, a skośne najlepiej.
 
-W jednym badaniu ludzie oceniali osiem obrazów Mondriana, każdy pokazany w ośmiu położeniach. Woleli wersje z liniami poziomymi i pionowymi. Woleli też położenie wybrane przez malarza, a obrócenie obrazu zmienia również jego równowagę, więc linie mogą nie być jedyną przyczyną.
+[W jednym badaniu ludzie oceniali](https://doi.org/10.1068/p2352) osiem obrazów Mondriana, każdy pokazany w ośmiu położeniach. Woleli wersje z liniami poziomymi i pionowymi. Woleli też położenie wybrane przez malarza, a obrócenie obrazu zmienia również jego równowagę, więc linie mogą nie być jedyną przyczyną.
 
-W badaniu z 2026 roku 250 osób oceniało układy czterech rombów. Układy skośne sprawiały wrażenie bardziej ruchomych, głębszych i mniej stabilnych. To wczesna wersja pracy, jeszcze bez oznaczenia, że zrecenzowali ją inni naukowcy.
+[W badaniu z 2026 roku](https://doi.org/10.64898/2026.07.22.739875) 250 osób oceniało układy czterech rombów. Układy skośne sprawiały wrażenie bardziej ruchomych, głębszych i mniej stabilnych. To wczesna wersja pracy, jeszcze bez oznaczenia, że zrecenzowali ją inni naukowcy.
 
-W kolejnym badaniu porównano dwa kierunki skośne. Kobiety częściej wolały linie wznoszące się w prawo, mężczyźni linie opadające w prawo. Autorzy nie potrafili powiedzieć dlaczego. Na potrzeby tej strony przeczytano tylko streszczenia (abstrakty) tych czterech badań.
+[W kolejnym badaniu porównano](https://link.springer.com/article/10.3758/BF03195007) dwa kierunki skośne. Kobiety częściej wolały linie wznoszące się w prawo, mężczyźni linie opadające w prawo. Autorzy nie potrafili powiedzieć dlaczego. Na potrzeby tej strony przeczytano tylko streszczenia (abstrakty) tych czterech badań.
 
-W teście z udziałem 14 osób nie stwierdzono wyraźnej różnicy w tym, jak bardzo podobały się im wzory z linii prostych i z zygzaków.
+[W teście z udziałem 14 osób](https://pmc.ncbi.nlm.nih.gov/articles/PMC4975689) nie stwierdzono wyraźnej różnicy w tym, jak bardzo podobały się im wzory z linii prostych i z zygzaków.
 
 ## Co wypróbować
 

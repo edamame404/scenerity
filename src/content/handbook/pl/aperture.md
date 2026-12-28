@@ -41,7 +41,7 @@ Niektóre aparaty trzymają przysłonę otwartą, gdy ustawiasz kadr, więc na e
 
 ## Co wykazały badania
 
-W jednym badaniu 32 osoby oceniały 339 zdjęć o małej, średniej lub dużej głębi ostrości. Na to, jak piękne wydawało się zdjęcie, głębia wyraźnie wpływała w dwóch z pięciu rodzajów zdjęć: średnią oceniano niżej przy zwierzętach, a wyżej przy sporcie. Pod względem ogólnej jakości wyżej oceniano zdjęcia o dużej głębi.
+[W jednym badaniu](https://repository.tudelft.nl/file/File_c73ead22-e75c-4f1d-8b93-c0add050fbd9) 32 osoby oceniały 339 zdjęć o małej, średniej lub dużej głębi ostrości. Na to, jak piękne wydawało się zdjęcie, głębia wyraźnie wpływała w dwóch z pięciu rodzajów zdjęć: średnią oceniano niżej przy zwierzętach, a wyżej przy sporcie. Pod względem ogólnej jakości wyżej oceniano zdjęcia o dużej głębi.
 
 W zestawie były też 24 zdjęcia zaaranżowane, zrobione przy f/2, f/6,3 i f/22. Tam otwór wyraźnie wpływał na oceny, w każdej scenie inaczej.
 

@@ -38,9 +38,9 @@ Sind bei der Fujifilm X-T3 beide Grenzen erreicht und wäre das Foto immer noch 
 
 ## Was Studien ergeben haben
 
-In einer Laborstudie in Stanford suchten drei Menschen auf einfarbigen Flächen nach Rauschen. Sie begannen es zu sehen, wenn es etwa 3 bis 5 Prozent der Helligkeit der Fläche erreichte, in dunkler wie in heller Umgebung. Drei Menschen sind wenige. Die Autoren führen auch frühere Arbeiten an, in denen Rauschen auf einem Bild schwerer zu sehen war als auf einer einfarbigen Fläche.
+In [einer Laborstudie in Stanford](https://web.stanford.edu/~wandell/data/papers/ThousandPhoton-spie-2005.pdf) suchten drei Menschen auf einfarbigen Flächen nach Rauschen. Sie begannen es zu sehen, wenn es etwa 3 bis 5 Prozent der Helligkeit der Fläche erreichte, in dunkler wie in heller Umgebung. Drei Menschen sind wenige. Die Autoren führen auch [frühere Arbeiten](https://infoscience.epfl.ch/record/33959) an, in denen Rauschen auf einem Bild schwerer zu sehen war als auf einer einfarbigen Fläche.
 
-Eine andere Studie berechnete, wie man eine Szene mit sehr hellen und sehr dunklen Teilen in mehreren Aufnahmen fotografieren kann. Ihre Pläne verwendeten viel höhere ISO-Werte als die üblichen 100 oder 200, und bei gleicher Gesamtzeit wurden die dunkelsten Teile sauberer. Gelesen wurden nur die Zusammenfassung und die Projektseite.
+[Eine andere Studie](https://people.csail.mit.edu/hasinoff/hdrnoise/) berechnete, wie man eine Szene mit sehr hellen und sehr dunklen Teilen in mehreren Aufnahmen fotografieren kann. Ihre Pläne verwendeten viel höhere ISO-Werte als die üblichen 100 oder 200, und bei gleicher Gesamtzeit wurden die dunkelsten Teile sauberer. Gelesen wurden nur die Zusammenfassung und die Projektseite.
 
 ## Zum Ausprobieren
 

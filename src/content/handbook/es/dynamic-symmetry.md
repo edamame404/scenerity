@@ -36,13 +36,13 @@ El [método de las diagonales](handbook:diagonal-method) se parece, pero sus lí
 
 ## Qué se sabe de ella
 
-Jay Hambidge describió el sistema en libros impresos en 1920 y 1926. Midió edificios griegos y creía que los griegos los habían diseñado con él. Dos críticos, Edwin Blake y Rhys Carpenter, lo rebatieron en 1921: las versiones más completas, según lo explica el historiador del arte Michael Quick, podían describir cualquier forma. En 1979, Lee Malone dijo que esas teorías estaban desacreditadas. Pintores como George Bellows sí usaron el sistema.
+Jay Hambidge describió el sistema en [libros impresos en 1920](https://archive.org/details/dynamicsymmetry00hamb) y 1926. Midió edificios griegos y creía que los griegos los habían diseñado con él. Dos críticos, [Edwin Blake](https://archive.org/details/jstor-3046381) y [Rhys Carpenter](https://archive.org/details/jstor-497887), lo rebatieron en 1921: las versiones más completas, según lo explica [el historiador del arte Michael Quick](https://catalog.hathitrust.org/Record/002563669), podían describir cualquier forma. En 1979, Lee Malone dijo que esas teorías estaban desacreditadas. Pintores como George Bellows sí usaron el sistema.
 
 También se dice que Henri Cartier-Bresson trabajaba así. Wikipedia lo repite sin citar ninguna fuente. En unas palabras suyas que recoge una revista, espera que la «regla de oro» no llegue nunca a grabarse en la pantalla de enfoque de una cámara. No se ha encontrado ninguna declaración suya sobre la simetría dinámica.
 
-No se ha encontrado ningún estudio que pruebe si la gente prefiere las fotos organizadas sobre estas líneas. Un estudio de 2011 lleva la simetría dinámica en el título, pero con ella se refiere a la [proporción áurea](handbook:golden-ratio).
+No se ha encontrado ningún estudio que pruebe si la gente prefiere las fotos organizadas sobre estas líneas. [Un estudio de 2011](https://doi.org/10.2190/em.29.2.f) lleva la simetría dinámica en el título, pero con ella se refiere a la [proporción áurea](handbook:golden-ratio).
 
-En un estudio de 2026, 250 personas valoraron grupos de formas sencillas, y los grupos inclinados parecieron más dinámicos y menos estables que los horizontales y verticales. No usó fotos, y otros investigadores todavía no lo han revisado (es un «preprint»). De estos dos estudios solo se han leído los resúmenes.
+En [un estudio de 2026](https://doi.org/10.64898/2026.07.22.739875), 250 personas valoraron grupos de formas sencillas, y los grupos inclinados parecieron más dinámicos y menos estables que los horizontales y verticales. No usó fotos, y otros investigadores todavía no lo han revisado (es un «preprint»). De estos dos estudios solo se han leído los resúmenes.
 
 ## Para probar
 

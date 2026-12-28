@@ -44,9 +44,9 @@ O mesmo número pode dar cores diferentes em duas câmeras. Não foi encontrado 
 
 ## O que os estudos encontraram
 
-Um artigo de 1936 cita Irwin Priest, que propôs a escala mired: nas melhores condições de observação, uma diferença de 1 mired mal pode ser vista, e sem certeza. Isso se referia à cor da luz. Existem testes com fotos inteiras, mas nenhum pôde ser aberto para este artigo.
+[Um artigo de 1936](https://nvlpubs.nist.gov/nistpubs/jres/17/jresv17n5p771_A1b.pdf) cita [Irwin Priest](https://doi.org/10.1364/JOSA.23.000041), que propôs a escala mired: nas melhores condições de observação, uma diferença de 1 mired mal pode ser vista, e sem certeza. Isso se referia à cor da luz. Existem testes com fotos inteiras, mas nenhum pôde ser aberto para este artigo.
 
-Em 2025, pesquisadores da Samsung fotografaram uma cartela de cores com quatro câmeras de celular. Os valores não processados para a mesma luz variavam de uma câmera para outra. Depois da conversão para uma escala de cor comum, a maior parte da diferença desapareceu. Eles não compararam ajustes em kelvin.
+Em 2025, [pesquisadores da Samsung](https://arxiv.org/html/2507.01342v2) fotografaram uma cartela de cores com quatro câmeras de dois celulares. Os valores não processados para a mesma luz variavam de uma câmera para outra. Depois do balanço de brancos de cada câmera e da conversão para uma escala de cor comum, a maior parte da diferença desapareceu. Eles não compararam ajustes em kelvin.
 
 ## Para experimentar
 

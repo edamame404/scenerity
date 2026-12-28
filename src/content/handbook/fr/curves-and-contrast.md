@@ -34,9 +34,9 @@ Beaucoup de logiciels ont aussi une ligne séparée pour le rouge, le vert et le
 
 ## Ce que les études ont trouvé
 
-Une étude de 2024 a analysé les choix de 22 personnes pour 499 photos de paysages de montagne. Elles se répartissaient en trois groupes : l’un préférait un contraste plus faible, un autre un contraste beaucoup plus fort, et le dernier restait près de l’original.
+[Une étude de 2024](https://www.mdpi.com/2313-433X/10/1/25) a analysé les choix de 22 personnes pour 499 photos de paysages de montagne. Elles se répartissaient en trois groupes : l’un préférait un contraste plus faible, un autre un contraste beaucoup plus fort, et le dernier restait près de l’original.
 
-Deux thèses plus anciennes n’ont été lues que sous forme de résumés. Dans l’une, de 2000, chaque expérience réunissait au moins 32 personnes. Des images qui avaient le même noir et le même blanc paraissaient différentes en contraste quand leurs tons moyens, l’intensité de leurs couleurs ou leur netteté différaient. L’autre, de 1997, utilisait des tirages de trois photos et de deux graphiques de présentation. Sans l’original pour comparer, les gens préféraient en moyenne plus de contraste. Dès qu’ils pouvaient comparer, ils en préféraient moins, pour les photos comme pour les graphiques. Le résumé ne dit pas combien de personnes ont participé.
+Deux thèses plus anciennes n’ont été lues que sous forme de résumés. [Dans l’une, de 2000](https://repository.rit.edu/theses/2919), chaque expérience réunissait au moins 32 personnes. Des images qui avaient le même noir et le même blanc paraissaient différentes en contraste quand leurs tons moyens, l’intensité de leurs couleurs ou leur netteté différaient. [L’autre, de 1997](https://repository.rit.edu/theses/2856), utilisait des tirages de trois photos et de deux graphiques de présentation. Sans l’original pour comparer, les gens préféraient en moyenne plus de contraste. Dès qu’ils pouvaient comparer, ils en préféraient moins, pour les photos comme pour les graphiques. Le résumé ne dit pas combien de personnes ont participé.
 
 ## À essayer
 

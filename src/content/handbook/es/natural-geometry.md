@@ -36,13 +36,13 @@ En matemáticas esto puede seguir sin fin. En la naturaleza se detiene al cabo d
 
 ## Qué encontraron los estudios
 
-Los investigadores describen la cantidad de detalle fino con un número, la dimensión fractal. Para un contorno, 1 es una línea lisa, y cerca de 2 la línea es tan quebrada que casi llena la superficie. Las nubes miden alrededor de 1,3; los árboles, entre 1,28 y 1,9. Las fotos de este artículo no se midieron.
+Los investigadores describen la cantidad de detalle fino con un número, la dimensión fractal. Para un contorno, 1 es una línea lisa, y cerca de 2 la línea es tan quebrada que casi llena la superficie. [Las nubes miden alrededor de 1,3](https://doi.org/10.1126/science.216.4542.185); [los árboles, entre 1,28 y 1,9](https://doi.org/10.1038/314731a0). Las fotos de este artículo no se midieron.
 
-Una revisión de 2011 describe un estudio con 220 personas, que compararon imágenes de la naturaleza, imágenes de ordenador y pinturas. Lo que eligieron con más frecuencia fueron valores entre 1,3 y 1,5. Cuando 119 personas miraron líneas del horizonte sacadas de fotos de paisajes, la favorita fue la de 1,3. Algunos autores de la revisión hicieron ellos mismos estos estudios.
+[Una revisión de 2011](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00060/full) describe [un estudio con 220 personas](https://doi.org/10.1016/S0097-8493%2803%2900154-7), que compararon imágenes de la naturaleza, imágenes de ordenador y pinturas. Lo que eligieron con más frecuencia fueron valores entre 1,3 y 1,5. Cuando [119 personas miraron líneas del horizonte](https://doi.org/10.1016/j.jenvp.2003.12.004) sacadas de fotos de paisajes, la favorita fue la de 1,3. Algunos autores de la revisión hicieron ellos mismos estos estudios.
 
-Un estudio posterior probó fractales que se repiten con exactitud, con 42 personas y después con 18. A la mayoría le gustó más el detalle abundante, hasta valores cercanos a 2. Alrededor de una cuarta parte del primer grupo prefirió menos.
+[Un estudio posterior](https://pmc.ncbi.nlm.nih.gov/articles/PMC4873502/) probó fractales que se repiten con exactitud, con 42 personas y después con 18. A la mayoría le gustó más el detalle abundante, hasta valores cercanos a 2. Alrededor de una cuarta parte del primer grupo prefirió menos.
 
-La revisión habla también de 24 personas que hicieron tareas mentales delante de una imagen. Su estrés subió menos con un patrón de 1,4. Los autores califican sus experimentos de preliminares.
+La revisión habla también de [24 personas que hicieron tareas mentales](https://doi.org/10.1162/leon.2006.39.3.245) delante de una imagen. Su estrés subió menos con un patrón de 1,4. Los autores califican sus experimentos de preliminares.
 
 No se encontró ningún estudio sobre si a la gente le gustan en las fotos el ángulo áureo o las formas de panal.
 

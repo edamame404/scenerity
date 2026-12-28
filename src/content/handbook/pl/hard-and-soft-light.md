@@ -37,11 +37,11 @@ Cień może wystarczyć za całe zdjęcie, bez rzeczy, która go rzuca. Zamienia
 
 ## Co wykazały badania
 
-W jednym eksperymencie 18 osób oglądało zdjęcia zwykłych sześcianów i mówiło, czy każde z nich jest prawdziwe, czy zrobione przez komputer. Wszystkie były prawdziwe. Przy twardszych cieniach odpowiedzi były bliskie zgadywaniu, a przy najbardziej miękkich więcej zdjęć uznawano za prawdziwe.
+[W jednym eksperymencie 18 osób](https://techreports.cs.unc.edu/papers/03-031.pdf) oglądało zdjęcia zwykłych sześcianów i mówiło, czy każde z nich jest prawdziwe, czy zrobione przez komputer. Wszystkie były prawdziwe. Przy twardszych cieniach odpowiedzi były bliskie zgadywaniu, a przy najbardziej miękkich więcej zdjęć uznawano za prawdziwe.
 
-W innym badaniu 67 studentów oglądało małe wycinki. Gdy jedna strona była ciemniejsza, ostrą krawędź brali najczęściej za granicę przedmiotu, a rozmytą za cień.
+[W innym badaniu 67 studentów](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) oglądało małe wycinki. Gdy jedna strona była ciemniejsza, ostrą krawędź brali najczęściej za granicę przedmiotu, a rozmytą za cień.
 
-W trzecim badaniu śledzono wzrok 31 osób patrzących na siedem zdjęć. Na zdjęciu z człowiekiem i dużym cieniem wieży wzrok zatrzymywał się na cieniu częściej niż na człowieku. Przy pozostałych zdjęciach wyniki były różne.
+[W trzecim badaniu](https://hrcak.srce.hr/305501) śledzono wzrok 31 osób patrzących na siedem zdjęć. Na zdjęciu z człowiekiem i dużym cieniem wieży wzrok zatrzymywał się na cieniu częściej niż na człowieku. Przy pozostałych zdjęciach wyniki były różne.
 
 ## Co wypróbować
 

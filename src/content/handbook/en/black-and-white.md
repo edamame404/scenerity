@@ -34,11 +34,11 @@ Camera manuals describe the usual filters like this:
 
 ## What studies found
 
-Colour helps people recognise scenes. In a study with 20 students, photos of natural scenes were shown for a fraction of a second. The students recognised them better in colour than in black and white. In a second test, with 33 people, simply noticing a faint photo was equally easy with and without colour.
+Colour helps people recognise scenes. In [a study with 20 students](https://www.allpsych.uni-giessen.de/karl/pdf/31.recog.pdf), photos of natural scenes were shown for a fraction of a second. The students recognised them better in colour than in black and white. In a second test, with 33 people, simply noticing a faint photo was equally easy with and without colour.
 
-A later series of five experiments, with 20 to 36 people in each, tested memory. Colour photos were remembered better than black and white ones. Scenes in false colours were remembered no better than grey ones. For this series only the press release was read.
+[A later series of five experiments](https://doi.org/10.1037/0278-7393.28.3.509), with 20 to 36 people in each, tested memory. Colour photos were remembered better than black and white ones. Scenes in false colours were remembered no better than grey ones. For this series only the press release was read.
 
-Two studies asked how people like photos with and without colour. In one, from 2023, pleasant photos were rated more pleasant in colour than in grey, and unpleasant ones more unpleasant. In the other, from 2019, landscapes were liked more in colour than in black and white. Only the abstracts were read, and they do not give the number of people.
+Two studies asked how people like photos with and without colour. [In one, from 2023](https://doi.org/10.3758/s13423-023-02357-4), pleasant photos were rated more pleasant in colour than in grey, and unpleasant ones more unpleasant. [In the other, from 2019](https://doi.org/10.3846/jeelm.2019.9805), landscapes were liked more in colour than in black and white. Only the abstracts were read, and they do not give the number of people.
 
 ## Things to try
 

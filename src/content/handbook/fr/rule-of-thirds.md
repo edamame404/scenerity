@@ -24,9 +24,9 @@ Au milieu de l’image, l’espace est le même des deux côtés. Près d’un b
 
 Le nom remonte à 1797, quand John Thomas Smith a décrit le partage d’un paysage en un tiers et deux tiers. Il parlait de surfaces, comme le ciel et la terre. En 1845, George Field lui a répondu que cela « ne fournit pas une loi générale ».
 
-Des chercheurs de Berkeley ont demandé à des personnes de choisir entre des images d’un seul objet, placé à différents endroits. Les intersections n’étaient pas les préférées. La place préférée était le centre, pour chacun des objets testés. Quand un objet était décentré, les gens préféraient qu’il soit tourné vers l’intérieur du cadre. Dans un test de 2023 avec des photos d’un seul objet, 117 personnes ont comparé le milieu à deux emplacements sur les tiers, et dans 64 % des réponses, c’est le milieu qui a été jugé le plus agréable.
+[Des chercheurs de Berkeley](https://doi.org/10.1167/14.10.367) ont demandé à des personnes de choisir entre des images d’un seul objet, placé à différents endroits. Les intersections n’étaient pas les préférées. La place préférée était le centre, pour chacun des objets testés. Quand un objet était décentré, les gens préféraient qu’il soit tourné vers l’intérieur du cadre. Dans [un test de 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) avec des photos d’un seul objet, 117 personnes ont comparé le milieu à deux emplacements sur les tiers, et dans 64 % des réponses, c’est le milieu qui a été jugé le plus agréable.
 
-En 2014, une étude de photographies et de peintures très bien notées a conclu que la règle ne joue qu’« un rôle mineur, voire nul ». Un autre rapport va dans l’autre sens : quand de nombreuses personnes ont recadré 68 photographies, elles ont suivi les tiers de façon plus constante que deux autres principes. Son résumé ne dit pas comment cela a été compté.
+En 2014, [une étude de photographies](https://uniklinikum-jena.de/anatomie1_media/Inhalte/AmirshahiARTP2014-font-1.pdf) et de peintures très bien notées a conclu que la règle ne joue qu’« un rôle mineur, voire nul ». [Un autre rapport](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html) va dans l’autre sens : quand de nombreuses personnes ont recadré 68 photographies, elles ont suivi les tiers de façon plus constante que deux autres principes. Son résumé ne dit pas comment cela a été compté.
 
 ## À essayer
 

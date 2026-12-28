@@ -40,7 +40,7 @@ La rotation entraîne aussi toutes les lignes ensemble. Si une rive est horizont
 
 On évalue avec plus de précision les lignes horizontales ou verticales que les lignes obliques. Dans les tests, les erreurs étaient deux à quatre fois plus grandes à 45 degrés (effet oblique). C’est l’une des raisons pour lesquelles une mer un peu penchée se remarque plus facilement qu’un toit dont la pente a un peu changé.
 
-Dans une étude, les gens ont préféré les tableaux de Mondrian avec leurs lignes horizontales et verticales aux mêmes tableaux tournés de façon que les lignes soient obliques.
+[Dans une étude](https://doi.org/10.1068/p2352), les gens ont préféré les tableaux de Mondrian avec leurs lignes horizontales et verticales aux mêmes tableaux tournés de façon que les lignes soient obliques.
 
 On n’a trouvé aucune étude qui mesure à partir de quelle inclinaison les gens la remarquent sur une photo. Des guides destinés aux cinéastes parlent de petite inclinaison entre 5 et 15 degrés, et d’inclinaison moyenne entre 15 et 45. Ces nombres viennent de la pratique.
 

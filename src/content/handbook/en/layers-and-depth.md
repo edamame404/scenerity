@@ -46,9 +46,9 @@ A depth map is a picture in which each point stands for a distance, for example 
 
 ## What studies found
 
-In one study people compared two areas on a plain background. The one with less contrast looked further away, even when its size suggested the opposite. The areas seemed further apart when people looked with one eye than with both. Only the summary was read, and it does not say how many people took part.
+In [one study](https://doi.org/10.1016/0042-6989%2894%2990116-3) people compared two areas on a plain background. The one with less contrast looked further away, even when its size suggested the opposite. The areas seemed further apart when people looked with one eye than with both. Only the summary was read, and it does not say how many people took part.
 
-In another, 10 people compared discs with dots or a leaf texture, and those with more contrast looked closer in most of the comparisons. Then 11 people compared versions of two photo details. Stronger highlights gave more depth, while changes in the dark parts showed no such link. These are small groups and simple pictures.
+In another, [10 people compared discs](https://www.cl.cam.ac.uk/~rkm38/pdfs/rempel11rc.pdf) with dots or a leaf texture, and those with more contrast looked closer in most of the comparisons. Then 11 people compared versions of two photo details. Stronger highlights gave more depth, while changes in the dark parts showed no such link. These are small groups and simple pictures.
 
 No study was found that tests whether people prefer photos with three planes.
 

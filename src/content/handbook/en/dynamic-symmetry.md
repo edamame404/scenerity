@@ -36,13 +36,13 @@ The [diagonal method](handbook:diagonal-method) looks similar, but its lines alw
 
 ## What is known about it
 
-Jay Hambidge described the system in books printed in 1920 and 1926. He measured Greek buildings and believed the Greeks had designed with it. Two critics, Edwin Blake and Rhys Carpenter, argued against this in 1921: the fuller versions, as the art historian Michael Quick explains it, could describe any shape. In 1979 Lee Malone called the theories discredited. Painters such as George Bellows did use the system.
+Jay Hambidge described the system in [books printed in 1920](https://archive.org/details/dynamicsymmetry00hamb) and 1926. He measured Greek buildings and believed the Greeks had designed with it. Two critics, [Edwin Blake](https://archive.org/details/jstor-3046381) and [Rhys Carpenter](https://archive.org/details/jstor-497887), argued against this in 1921: the fuller versions, as [the art historian Michael Quick](https://catalog.hathitrust.org/Record/002563669) explains it, could describe any shape. In 1979 Lee Malone called the theories discredited. Painters such as George Bellows did use the system.
 
 It is also said that Henri Cartier-Bresson worked this way. Wikipedia repeats this without a source. In a magazine's quotation he hopes that the “Golden Rule” will never be etched on the viewing screen of a camera. No words of his about dynamic symmetry were found.
 
-No study was found that tests whether people prefer photos arranged on these lines. A study from 2011 has dynamic symmetry in its title, but means the [golden ratio](handbook:golden-ratio) by it.
+No study was found that tests whether people prefer photos arranged on these lines. [A study from 2011](https://doi.org/10.2190/em.29.2.f) has dynamic symmetry in its title, but means the [golden ratio](handbook:golden-ratio) by it.
 
-In a study from 2026, 250 people rated groups of simple shapes, and slanting groups seemed more dynamic and less stable than level and upright ones. It used no photos and has not yet been checked by other researchers (a preprint). Only the summaries of these two studies were read.
+In [a study from 2026](https://doi.org/10.64898/2026.07.22.739875), 250 people rated groups of simple shapes, and slanting groups seemed more dynamic and less stable than level and upright ones. It used no photos and has not yet been checked by other researchers (a preprint). Only the summaries of these two studies were read.
 
 ## Things to try
 

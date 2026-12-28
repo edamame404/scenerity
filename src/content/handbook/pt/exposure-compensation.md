@@ -42,7 +42,7 @@ A compensação é uma instrução, e outro ajuste precisa cumpri-la.
 
 ## O que os estudos encontraram
 
-Em um estudo com 24 pessoas, 10 cenas foram fotografadas em cinco níveis de luminosidade cada uma. As cenas com luz forte atrás do assunto foram as que menos vezes foram consideradas corretas. O que o mesmo estudo encontrou sobre a luminosidade média está em [exposição](handbook:exposure).
+Em [um estudo com 24 pessoas](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf), 10 cenas foram fotografadas em cinco níveis de luminosidade cada uma. As cenas com luz forte atrás do assunto foram as que menos vezes foram consideradas corretas. O que o mesmo estudo encontrou sobre a luminosidade média está em [exposição](handbook:exposure).
 
 ## Para experimentar
 

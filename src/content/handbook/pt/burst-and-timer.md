@@ -35,7 +35,7 @@ Mesmo assim, uma sequência tem lacunas. Com 12 fotos por segundo e 1/500, o obt
 
 ## O que os estudos encontraram
 
-Um estudo examinou a escolha entre fotos do mesmo rosto. 102 estudantes escolheram fotos de perfil entre 12 suas e entre 12 de uma pessoa desconhecida. Depois, outras pessoas avaliaram as fotos pela internet, 160 em um primeiro experimento e 432 em um segundo.
+[Um estudo](https://doi.org/10.1186/s41235-017-0058-3) examinou a escolha entre fotos do mesmo rosto. 102 estudantes escolheram fotos de perfil entre 12 suas e entre 12 de uma pessoa desconhecida. Depois, outras pessoas avaliaram as fotos pela internet, 160 em um primeiro experimento e 432 em um segundo.
 
 As fotos escolhidas por uma pessoa desconhecida causaram uma impressão mais favorável do que as que as pessoas tinham escolhido de si mesmas. No primeiro experimento, isso só valeu para fotos destinadas a redes profissionais. No segundo, valeu para confiança e competência, sem diferença clara em atratividade. O estudo não testou o disparo contínuo nem assuntos em movimento.
 

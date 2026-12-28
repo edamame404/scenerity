@@ -40,9 +40,9 @@ The rule is about people who are recognised as whole. A photo of a hand or of a 
 
 No study was found that tested headroom, or cuts at the joints against cuts between them. Both come from teaching and practice.
 
-Two studies looked at cropped portraits for other reasons. In one, 83 students saw faces cut at the forehead or at the chin, and later remembered more of the face than had been shown. Among the 41 who were asked within half a minute, the effect was stronger at the forehead. Among the other 42, asked later, there was no such difference.
+Two studies looked at cropped portraits for other reasons. [In one, 83 students](https://research.sabanciuniv.edu/id/eprint/34272/1/Boundary_Extension_in_Face_Processing.pdf) saw faces cut at the forehead or at the chin, and later remembered more of the face than had been shown. Among the 41 who were asked within half a minute, the effect was stronger at the forehead. Among the other 42, asked later, there was no such difference.
 
-In the other, 61 students, 32 women and 29 men, each cropped a half-length portrait of themselves for an invented work network. In the men's crops the face took up more of the visible height of the figure than in the women's, 58 percent against 51 on average. The study did not ask which crop looks better to others.
+[In the other, 61 students](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.02295/full), 32 women and 29 men, each cropped a half-length portrait of themselves for an invented work network. In the men's crops the face took up more of the visible height of the figure than in the women's, 58 percent against 51 on average. The study did not ask which crop looks better to others.
 
 ## Things to try
 

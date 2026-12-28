@@ -34,15 +34,15 @@ Les livres sur la composition attribuent souvent une humeur aux lignes. Henry Po
 
 ## Ce que les études ont trouvé
 
-On évalue avec plus de précision la direction des lignes horizontales et verticales. À 45 degrés, les erreurs étaient deux à quatre fois plus grandes (effet oblique). Quand il s’agissait d’évaluer la longueur d’une ligne, cette différence n’existait pas. Une étude de 2003 a utilisé des motifs plus proches de ce que l’on voit tous les jours, et a testé si les gens les remarquaient ou non. Là, les motifs horizontaux étaient les moins bien vus, et les obliques les mieux vus.
+On évalue avec plus de précision la direction des lignes horizontales et verticales. À 45 degrés, les erreurs étaient deux à quatre fois plus grandes (effet oblique). Quand il s’agissait d’évaluer la longueur d’une ligne, cette différence n’existait pas. [Une étude de 2003](https://doi.org/10.1016/s0042-6989%2803%2900142-1) a utilisé des motifs plus proches de ce que l’on voit tous les jours, et a testé si les gens les remarquaient ou non. Là, les motifs horizontaux étaient les moins bien vus, et les obliques les mieux vus.
 
-Dans une étude, des personnes ont noté huit tableaux de Mondrian, chacun montré dans huit positions. Elles ont préféré les versions aux lignes horizontales et verticales. Elles ont aussi préféré la position choisie par le peintre, et tourner un tableau change également son équilibre : les lignes ne sont donc peut-être pas la seule raison.
+[Dans une étude](https://doi.org/10.1068/p2352), des personnes ont noté huit tableaux de Mondrian, chacun montré dans huit positions. Elles ont préféré les versions aux lignes horizontales et verticales. Elles ont aussi préféré la position choisie par le peintre, et tourner un tableau change également son équilibre : les lignes ne sont donc peut-être pas la seule raison.
 
-Dans une étude de 2026, 250 personnes ont noté des compositions de quatre losanges. Les compositions obliques semblaient plus en mouvement, plus profondes et moins stables. C’est une première version, qui n’est pas encore signalée comme relue par d’autres scientifiques.
+Dans [une étude de 2026](https://doi.org/10.64898/2026.07.22.739875), 250 personnes ont noté des compositions de quatre losanges. Les compositions obliques semblaient plus en mouvement, plus profondes et moins stables. C’est une première version, qui n’est pas encore signalée comme relue par d’autres scientifiques.
 
-Une autre étude a comparé les deux directions obliques. Les femmes préféraient plus souvent les lignes qui montent vers la droite, les hommes celles qui descendent vers la droite. Les auteurs n’ont pas pu dire pourquoi. Seuls les résumés (abstracts) de ces quatre études ont été lus pour cette page.
+[Une autre étude a comparé](https://link.springer.com/article/10.3758/BF03195007) les deux directions obliques. Les femmes préféraient plus souvent les lignes qui montent vers la droite, les hommes celles qui descendent vers la droite. Les auteurs n’ont pas pu dire pourquoi. Seuls les résumés (abstracts) de ces quatre études ont été lus pour cette page.
 
-Un test avec 14 personnes n’a pas trouvé de différence claire entre leur goût pour des motifs de lignes droites et leur goût pour des motifs de lignes en zigzag.
+[Un test avec 14 personnes](https://pmc.ncbi.nlm.nih.gov/articles/PMC4975689) n’a pas trouvé de différence claire entre leur goût pour des motifs de lignes droites et leur goût pour des motifs de lignes en zigzag.
 
 ## À essayer
 

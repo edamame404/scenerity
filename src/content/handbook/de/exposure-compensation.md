@@ -42,7 +42,7 @@ Die Korrektur ist eine Anweisung, und eine andere Einstellung muss sie ausführe
 
 ## Was Studien ergeben haben
 
-In einer Studie mit 24 Personen wurden 10 Szenen in jeweils fünf Helligkeitsstufen fotografiert. Szenen mit starkem Licht hinter dem Motiv wurden am seltensten als richtig belichtet bezeichnet. Was dieselbe Studie über die durchschnittliche Helligkeit ergab, steht unter [Belichtung](handbook:exposure).
+In [einer Studie mit 24 Personen](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) wurden 10 Szenen in jeweils fünf Helligkeitsstufen fotografiert. Szenen mit starkem Licht hinter dem Motiv wurden am seltensten als richtig belichtet bezeichnet. Was dieselbe Studie über die durchschnittliche Helligkeit ergab, steht unter [Belichtung](handbook:exposure).
 
 ## Zum Ausprobieren
 

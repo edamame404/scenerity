@@ -39,11 +39,11 @@ La cornice e la veduta sono spesso a distanze molto diverse, quindi una delle du
 
 Non è stato trovato nessuno studio che confronti la stessa scena con e senza una finestra o un arco. Altri tre si avvicinano alla domanda. Ne sono stati letti solo i riassunti.
 
-Uno ha seguito gli occhi delle persone su foto in cui la composizione racchiude l’oggetto principale (cornice chiusa). Quelle foto ricevevano sguardi più numerosi e più lunghi, e gli autori dicono che questo aiuta le persone a concentrarsi sull’oggetto principale. Il riassunto non dice quante persone hanno partecipato, né se tra le cornici c’erano finestre e archi.
+Uno [ha seguito gli occhi delle persone](https://doi.org/10.1177/21582440241290629) su foto in cui la composizione racchiude l’oggetto principale (cornice chiusa). Quelle foto ricevevano sguardi più numerosi e più lunghi, e gli autori dicono che questo aiuta le persone a concentrarsi sull’oggetto principale. Il riassunto non dice quante persone hanno partecipato, né se tra le cornici c’erano finestre e archi.
 
-In un altro, una cornice vera è stata messa a una certa distanza da una foto. Le 32 persone hanno giudicato la scena più profonda che senza cornice. In una seconda prova, 12 persone hanno visto più profondità con la cornice davanti o dietro alla foto che con la cornice alla stessa distanza. Quella cornice era un oggetto separato, quindi un arco dentro una foto qui resta non verificato.
+In un altro, [una cornice vera è stata messa](https://doi.org/10.3758/s13414-021-02345-7) a una certa distanza da una foto. Le 32 persone hanno giudicato la scena più profonda che senza cornice. In una seconda prova, 12 persone hanno visto più profondità con la cornice davanti o dietro alla foto che con la cornice alla stessa distanza. Quella cornice era un oggetto separato, quindi un arco dentro una foto qui resta non verificato.
 
-Il terzo ha trovato che gli occhi vanno prima e più spesso sulle parti nitide di una foto che su quelle sfocate. Quando il compito era trovare una zona nitida o una sfocata, quella sfocata veniva trovata più in fretta ([per saperne di più sulla sfocatura](handbook:blur-and-vignette)).
+[Il terzo ha trovato](https://doi.org/10.1037/a0029877) che gli occhi vanno prima e più spesso sulle parti nitide di una foto che su quelle sfocate. Quando il compito era trovare una zona nitida o una sfocata, quella sfocata veniva trovata più in fretta ([per saperne di più sulla sfocatura](handbook:blur-and-vignette)).
 
 ## Da provare
 

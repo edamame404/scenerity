@@ -39,11 +39,11 @@ Alcune lampade danno quasi un solo colore. Sotto un vecchio lampione al sodio a 
 
 ## Che cosa è emerso dagli studi
 
-In uno studio del 2016, 39 persone hanno visto 33 foto con luce d’interni e luce esterna insieme, ognuna in due versioni, una regolata per ciascuna luce. In quasi l’80 per cento delle scelte hanno preferito la versione regolata per la luce esterna, in cui la stanza restava calda.
+In [uno studio del 2016](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf), 39 persone hanno visto 33 foto con luce d’interni e luce esterna insieme, ognuna in due versioni, una regolata per ciascuna luce. In quasi l’80 per cento delle scelte hanno preferito la versione regolata per la luce esterna, in cui la stanza restava calda.
 
-In una seconda prova, 34 persone potevano scegliere anche vie di mezzo tra le due impostazioni. Con luce d’interni e luce esterna, la scelta tendeva a un quarto per gli interni e tre quarti per l’esterno. Per cinque foto con due luci simili, come sole e ombra, la tendenza era meno marcata, verso una miscela in parti uguali. Nessuna delle due prove comprendeva neon, lampade colorate o flash.
+In [una seconda prova](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf), 34 persone potevano scegliere anche vie di mezzo tra le due impostazioni. Con luce d’interni e luce esterna, la scelta tendeva a un quarto per gli interni e tre quarti per l’esterno. Per cinque foto con due luci simili, come sole e ombra, la tendenza era meno marcata, verso una miscela in parti uguali. Nessuna delle due prove comprendeva neon, lampade colorate o flash.
 
-In uno studio del 2021 una persona e lo sfondo erano illuminati separatamente, ciascuno con lampade più fredde o più calde. Con uno sfondo caldo, a decidere la scelta era l’aspetto della pelle. Con uno sfondo freddo, le persone tendevano a preferire lo stesso colore di luce su entrambi. È stato letto solo il riassunto, che non indica il numero dei partecipanti.
+In [uno studio del 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193) una persona e lo sfondo erano illuminati separatamente, ciascuno con lampade più fredde o più calde. Con uno sfondo caldo, a decidere la scelta era l’aspetto della pelle. Con uno sfondo freddo, le persone tendevano a preferire lo stesso colore di luce su entrambi. È stato letto solo il riassunto, che non indica il numero dei partecipanti.
 
 ## Da provare
 

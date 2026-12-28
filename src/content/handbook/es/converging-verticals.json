@@ -1,5 +1,5 @@
 {
-	"_source": "c06d93704f46",
+	"_source": "5f028297c06f",
 	"title": "Paredes que se inclinan",
 	"summary": "Cuando la cámara apunta hacia arriba o hacia abajo, las paredes verticales se inclinan unas hacia otras. Un programa puede enderezarlas, pero corta parte de la imagen.",
 	"figures.facade.caption": "Tres bordes verticales, prolongados hasta la parte superior del encuadre. El de la izquierda se inclina 9 grados hacia la derecha; el del medio, 2,5; y el de la derecha, 8 hacia la izquierda. La línea discontinua sigue el borde superior de la pared de cristal, que se aleja de la cámara, así que es otro tipo de inclinación.",

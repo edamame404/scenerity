@@ -36,13 +36,13 @@ W złotym prostokącie jest to 27,6%, to samo miejsce co środek [złotej spiral
 
 ## Co o tym wiadomo
 
-Jay Hambidge opisał ten system w książkach wydanych w 1920 i 1926 roku. Mierzył greckie budowle i uważał, że Grecy projektowali według niego. W 1921 roku sprzeciwili się temu dwaj krytycy, Edwin Blake i Rhys Carpenter: pełniejsze wersje, jak wyjaśnia to historyk sztuki Michael Quick, mogły opisać dowolny kształt. W tekście z 1979 roku, podpisanym przez Lee Malone, teorie te nazwano zdyskredytowanymi. Malarze tacy jak George Bellows rzeczywiście korzystali z tego systemu.
+Jay Hambidge opisał ten system w [książkach wydanych w 1920](https://archive.org/details/dynamicsymmetry00hamb) i 1926 roku. Mierzył greckie budowle i uważał, że Grecy projektowali według niego. W 1921 roku sprzeciwili się temu dwaj krytycy, [Edwin Blake](https://archive.org/details/jstor-3046381) i [Rhys Carpenter](https://archive.org/details/jstor-497887): pełniejsze wersje, jak wyjaśnia to [historyk sztuki Michael Quick](https://catalog.hathitrust.org/Record/002563669), mogły opisać dowolny kształt. W tekście z 1979 roku, podpisanym przez Lee Malone, teorie te nazwano zdyskredytowanymi. Malarze tacy jak George Bellows rzeczywiście korzystali z tego systemu.
 
 Mówi się też, że tak pracował Henri Cartier-Bresson. Wikipedia powtarza to bez podania źródła. W wypowiedzi cytowanej przez pewne czasopismo ma on nadzieję, że „złota reguła” nigdy nie zostanie wytrawiona na matówce aparatu. Nie znaleziono żadnej jego wypowiedzi o symetrii dynamicznej.
 
-Nie znaleziono badania, które sprawdzałoby, czy ludzie wolą zdjęcia zbudowane na tych liniach. Badanie z 2011 roku ma symetrię dynamiczną w tytule, ale rozumie przez nią [złotą proporcję](handbook:golden-ratio).
+Nie znaleziono badania, które sprawdzałoby, czy ludzie wolą zdjęcia zbudowane na tych liniach. [Badanie z 2011 roku](https://doi.org/10.2190/em.29.2.f) ma symetrię dynamiczną w tytule, ale rozumie przez nią [złotą proporcję](handbook:golden-ratio).
 
-W badaniu z 2026 roku 250 osób oceniało grupy prostych kształtów i grupy skośne wydawały się bardziej dynamiczne i mniej stabilne niż poziome i pionowe. Nie użyto w nim zdjęć, a inni badacze jeszcze go nie sprawdzili (preprint). Z obu tych badań przeczytano tylko streszczenia.
+W [badaniu z 2026 roku](https://doi.org/10.64898/2026.07.22.739875) 250 osób oceniało grupy prostych kształtów i grupy skośne wydawały się bardziej dynamiczne i mniej stabilne niż poziome i pionowe. Nie użyto w nim zdjęć, a inni badacze jeszcze go nie sprawdzili (preprint). Z obu tych badań przeczytano tylko streszczenia.
 
 ## Co wypróbować
 

@@ -36,15 +36,15 @@ Motyw ma też swoje miejsce między górą a dołem. Ptak umieszczony wysoko ma 
 
 ## Co wykazały badania
 
-Badacze z Berkeley pokazywali ludziom obrazki pojedynczych przedmiotów w różnych miejscach kadru. Przedmioty widziane z boku podobały się bardziej, gdy były zwrócone do wnętrza kadru. Ulubionym miejscem nadal był środek, niezależnie od tego, w którą stronę zwrócony był przedmiot.
+[Badacze z Berkeley](https://doi.org/10.1163/156856808784532662) pokazywali ludziom obrazki pojedynczych przedmiotów w różnych miejscach kadru. Przedmioty widziane z boku podobały się bardziej, gdy były zwrócone do wnętrza kadru. Przedmioty widziane z przodu najbardziej podobały się pośrodku. W późniejszym teście tego samego laboratorium ulubionym miejscem był środek, niezależnie od tego, w którą stronę zwrócony był przedmiot.
 
-W innym teście z tego samego laboratorium pokazywano ludzi i konie, od stojących nieruchomo po biegnących. Im większa była prędkość, tym słabsza stawała się ta sama preferencja. U skoczków do wody poruszających się tyłem kierunek ruchu liczył się bardziej niż kierunek, w który zwrócona była twarz. Wysokość miała mniejsze znaczenie niż strona lewa i prawa, choć lecący orzeł na ogół podobał się bardziej, gdy był wyżej. Przeczytano tylko streszczenia przygotowane przez laboratorium, a nie podano w nich, ile osób wzięło udział.
+W [innym teście z tego samego laboratorium](https://doi.org/10.1167/12.9.1081) pokazywano ludzi i konie, od stojących nieruchomo po biegnących. Pojawiła się ta sama preferencja. Nie jest jasne, czy zmieniała ją prędkość: na stronie laboratorium napisano, że preferencja słabła wraz ze wzrostem prędkości, a w opublikowanym streszczeniu, że różnicy nie stwierdzono. U skoczków do wody poruszających się tyłem kierunek ruchu liczył się bardziej niż kierunek, w który zwrócona była twarz. Wysokość miała mniejsze znaczenie niż strona lewa i prawa, choć [lecący orzeł](https://doi.org/10.1167/14.10.367) na ogół podobał się bardziej, gdy był wyżej. Przeczytano tylko streszczenia przygotowane przez laboratorium, a nie podano w nich, ile osób wzięło udział.
 
-W dwóch późniejszych testach, z udziałem 20 i 15 osób, bardziej podobały się grupy przedmiotów, które razem wskazywały do wnętrza kadru.
+W [dwóch późniejszych testach](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/), z udziałem 20 i 15 osób, bardziej podobały się grupy przedmiotów, które razem wskazywały do wnętrza kadru.
 
-Gdy ludzie sami rozmieszczali postacie, te patrzące w bok ustawiali tak, żeby patrzyły do wnętrza obrazu. Postacie patrzące prosto na widza nie dostawały żadnego szczególnego miejsca. Przy twarzy z profilu stosunek przestrzeni z przodu do przestrzeni z tyłu pozostawał mniej więcej taki sam w kadrach o różnej szerokości. Z tych dwóch badań przeczytano tylko streszczenia.
+Gdy [ludzie sami rozmieszczali postacie](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), te patrzące w bok ustawiali tak, żeby patrzyły do wnętrza obrazu. Postacie patrzące prosto na widza nie dostawały żadnego szczególnego miejsca. [Przy twarzy z profilu](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf) stosunek przestrzeni z przodu do przestrzeni z tyłu pozostawał mniej więcej taki sam w kadrach o różnej szerokości. Z tych dwóch badań przeczytano tylko streszczenia.
 
-Na 357 dawnych obrazach pojedynczych zwierząt było średnio więcej miejsca z przodu niż z tyłu, wyraźniej u zwierząt zwróconych w lewo. Podobnie było zwykle na 1831 malowanych portretach z profilu (przeczytano tylko streszczenie). Żadne z tych dwóch badań nie sprawdza, co podoba się widzom.
+Na [357 dawnych obrazach pojedynczych zwierząt](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) było średnio więcej miejsca z przodu niż z tyłu, wyraźniej u zwierząt zwróconych w lewo. Podobnie było zwykle na [1831 malowanych portretach z profilu](https://doi.org/10.1111/cogs.12866) (przeczytano tylko streszczenie). Żadne z tych dwóch badań nie sprawdza, co podoba się widzom.
 
 ## Co wypróbować
 

@@ -39,13 +39,13 @@ A água parada repete o que está acima dela. Com o horizonte no meio, a cena e 
 
 O conselho de não deixar o horizonte no meio é antigo. Em 1797, John Thomas Smith sugeriu dar ao céu cerca de um terço ou dois terços de uma paisagem. Em 1845, George Field duvidou que isso fosse uma lei geral.
 
-Um estudo de 2014 perguntou se a posição do horizonte e a seção áurea influenciam quais fotos de paisagem agradam às pessoas. Só foi possível abrir um registro com o título, por isso o resultado não aparece aqui.
+[Um estudo de 2014](https://doi.org/10.1016/j.jenvp.2014.01.005) perguntou se a posição do horizonte e a seção áurea influenciam quais fotos de paisagem agradam às pessoas. Só foi possível abrir um registro com o título, por isso o resultado não aparece aqui.
 
-Um estudo de 2024 sobre publicidade de viagens mudou a altura do horizonte em imagens largas. Um horizonte alto aumentou mais a vontade de viajar quando a viagem era relaxante, e um baixo, quando ela era desafiadora. Foi lido apenas o resumo, que não informa o número de pessoas.
+[Um estudo de 2024](https://doi.org/10.1080/13683500.2023.2247530) sobre publicidade de viagens mudou a altura do horizonte em imagens largas. Um horizonte alto aumentou mais a vontade de viajar quando a viagem era relaxante, e um baixo, quando ela era desafiadora. Foi lido apenas o resumo, que não informa o número de pessoas.
 
-Em outro estudo, 52 pessoas avaliaram cenas. A posição do horizonte não estava entre as características que ajudaram a prever de quais fotos elas gostavam.
+[Em outro estudo, 52 pessoas](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full) avaliaram cenas. A posição do horizonte não estava entre as características que ajudaram a prever de quais fotos elas gostavam.
 
-Em Melbourne, 35 pessoas compararam versões de uma pintura de Monet em que o horizonte do mar tinha sido abaixado. Elas gostaram mais das versões com o horizonte mais baixo. A explicação dos autores é que, no original, o horizonte coincide com o topo de um penhasco.
+[Em Melbourne, 35 pessoas](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) compararam versões de uma pintura de Monet em que o horizonte do mar tinha sido abaixado. Elas gostaram mais das versões com o horizonte mais baixo. A explicação dos autores é que, no original, o horizonte coincide com o topo de um penhasco.
 
 ## Para experimentar
 

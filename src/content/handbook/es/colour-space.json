@@ -1,5 +1,5 @@
 {
-	"_source": "bb1ff0f007dd",
+	"_source": "4dc8efa2458d",
 	"title": "Espacio de color y profundidad de bits",
 	"summary": "El espacio de color dice qué colores puede describir un archivo, y la profundidad de bits, lo finos que son los escalones entre ellos. Un programa que no tiene en cuenta el espacio muestra otros colores.",
 	"figures.flower.before.label": "Como se publicó",

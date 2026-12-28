@@ -33,9 +33,9 @@ L’image s’arrête quelque part, et chaque chose proche de son bord se retrou
 
 On n’a trouvé aucune étude qui teste, sur des photographies, le contact avec le bord, les fines bandes ou les choses coupées. Tout le monde n’enseigne pas non plus la même chose. Un guide demande plus de place ou une coupe franche. Un autre montre des sujets tout au bord comme un moyen d’ajouter de la tension.
 
-Deux résultats sont proches de ce sujet. À Melbourne, 35 personnes ont choisi entre des images d’un arbre devant deux collines. Elles préféraient l’arbre un peu décalé sur le côté à l’arbre exactement aligné avec le sommet ou avec le creux entre les collines. C’était un dessin, et les lignes se rejoignaient à l’intérieur de l’image. Ce travail a été publié sous forme de poster.
+Deux résultats sont proches de ce sujet. [À Melbourne, 35 personnes](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) ont choisi entre des images d’un arbre devant deux collines. Elles préféraient l’arbre un peu décalé sur le côté à l’arbre exactement aligné avec le sommet ou avec le creux entre les collines. C’était un dessin, et les lignes se rejoignaient à l’intérieur de l’image. Ce travail a été publié sous forme de poster.
 
-Dans des tests de mémoire, les gens se souviennent souvent d’une vue plus large que celle de la photo, comme si la scène continuait au-delà de ses bords (extension des limites). Dans une étude, avec des groupes de 36 et de 108 personnes, cela se produisait après une interruption de moins d’un vingtième de seconde. Elle ne demandait pas quels bords plaisent aux gens.
+Dans des tests de mémoire, les gens se souviennent souvent d’une vue plus large que celle de la photo, comme si la scène continuait au-delà de ses bords (extension des limites). [Dans une étude](https://pmc.ncbi.nlm.nih.gov/articles/PMC2754043/), avec des groupes de 36 et de 108 personnes, cela se produisait après une interruption de moins d’un vingtième de seconde. Elle ne demandait pas quels bords plaisent aux gens.
 
 ## À essayer
 

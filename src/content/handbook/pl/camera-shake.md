@@ -32,7 +32,7 @@ Liczy się też wielkość. Zdjęcie, które na telefonie wygląda wyraźnie, na
 
 ## Co o tym wiadomo
 
-Norma, według której producenci aparatów podają „stopnie” stabilizacji, opisuje pomiar aparatu na urządzeniu wytwarzającym drgania. Żeby opracować ten ruch, jej autorzy zarejestrowali drgania rąk wielu osób. Zaznaczają, że drgania różnią się u różnych ludzi, a nawet u jednej osoby w różnych sytuacjach. Wynik ocenia się dla zdjęcia wielkości pocztówki, więc powiększone zdjęcie może zyskać mniej, niż mówi liczba w broszurze. Wydanie przeczytane na potrzeby tego artykułu pochodzi z 2014 roku, a istnieje już nowsze.
+Norma, według której producenci aparatów podają „stopnie” stabilizacji, opisuje pomiar aparatu na urządzeniu wytwarzającym drgania. Żeby opracować ten ruch, jej autorzy [zarejestrowali drgania rąk wielu osób](https://www.cipa.jp/image-stabilization/documents_e/DC-X011-2014_E.pdf). Zaznaczają, że drgania różnią się u różnych ludzi, a nawet u jednej osoby w różnych sytuacjach. Wynik ocenia się dla zdjęcia wielkości pocztówki, więc powiększone zdjęcie może zyskać mniej, niż mówi liczba w broszurze. Wydanie przeczytane na potrzeby tego artykułu pochodzi z 2014 roku, a istnieje już nowsze.
 
 ## Co wypróbować
 

@@ -32,9 +32,9 @@ In un file RAW lo spazio non è ancora deciso. Si sceglie quando la foto viene [
 
 ## Che cosa è emerso dagli studi
 
-In un esperimento, 9 persone hanno guardato motivi sfumati grigi e colorati in un visore per la realtà virtuale. Più il motivo era scuro, più bit servivano perché le bande sparissero. Per il grigio in sRGB, il grafico dell’articolo mostra circa 7,7 bit per il motivo più chiaro e circa 9,6 per quello più scuro.
+[In un esperimento, 9 persone](https://www.cl.cam.ac.uk/~gd355/publications/hvei19_paper.pdf) hanno guardato motivi sfumati grigi e colorati in un visore per la realtà virtuale. Più il motivo era scuro, più bit servivano perché le bande sparissero. Per il grigio in sRGB, il grafico dell’articolo mostra circa 7,7 bit per il motivo più chiaro e circa 9,6 per quello più scuro.
 
-In un altro, 23 persone che sapevano riconoscere il banding hanno valutato 86 brevi video, tutti a 8 bit. Le valutazioni coprivano gran parte della scala tra invisibile e inguardabile.
+[In un altro, 23 persone](https://arxiv.org/abs/2102.00079) che sapevano riconoscere il banding hanno valutato 86 brevi video, tutti a 8 bit. Le valutazioni coprivano gran parte della scala tra invisibile e inguardabile.
 
 Nessuno dei due esperimenti ha usato fotografie. Non è stato trovato nessuno studio che confrontasse le stesse foto in sRGB e in Adobe RGB.
 

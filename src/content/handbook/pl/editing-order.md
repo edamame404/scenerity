@@ -43,7 +43,7 @@ Program pamięta, co zostało zmienione. Nie wie dlaczego. Wystarczy kilka słó
 
 W internetowym podręczniku na stronie MIT usuwanie szumu stoi przed wyostrzaniem, bo wyostrzanie wzmacnia szum, który pozostał.
 
-Badacze porównywali kolejność trzech zadań, które komputer wykonuje na danych z aparatu: usuwania szumu, dodawania pikseli i obliczania kolorów. Gdy zadania wykonywano jedno po drugim, kolejność wpływała na jakość. W sieci, która robiła wszystko naraz, miała dużo mniejsze znaczenie. Przeczytano tylko streszczenie.
+[Badacze porównywali kolejność](https://arxiv.org/abs/1905.02538v3) trzech zadań, które komputer wykonuje na danych z aparatu: usuwania szumu, dodawania pikseli i obliczania kolorów. Gdy zadania wykonywano jedno po drugim, kolejność wpływała na jakość. W sieci, która robiła wszystko naraz, miała dużo mniejsze znaczenie. Przeczytano tylko streszczenie.
 
 Nie znaleziono badania, w którym sprawdzano by, czy ludzie wolą zdjęcia obrabiane w jednej kolejności od obrabianych w innej.
 

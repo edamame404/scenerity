@@ -33,13 +33,13 @@ Algumas coisas costumam atrair o olhar: rostos, pessoas, animais, palavras e pon
 
 ## O que os estudos encontraram
 
-Em um estudo, 15 pessoas olharam para 1003 fotos, três segundos para cada uma. Cerca de 10% das paradas do olhar caíram em rostos e 11% em textos. Elas também olharam para animais, carros e mãos. O meio atraiu muito o olhar: 40% das paradas ficaram nos 11% centrais da imagem. A primeira parada de cada foto não entrou na conta.
+[Em um estudo, 15 pessoas](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf) olharam para 1003 fotos, três segundos para cada uma. Cerca de 10% das paradas do olhar caíram em rostos e 11% em textos. Elas também olharam para animais, carros e mãos. O meio atraiu muito o olhar: 40% das paradas ficaram nos 11% centrais da imagem. A primeira parada de cada foto não entrou na conta.
 
-O contraste explica só uma parte disso. Em 2017, 65 pessoas olharam para 40 fotos com a tarefa de memorizá-las. Mapas de quanto significado outras pessoas viam em cada pedacinho da foto coincidiram com as paradas do olhar mais do que mapas de contraste, já a partir da primeira parada.
+O contraste explica só uma parte disso. [Em 2017, 65 pessoas](https://viscoglab.ucdavis.edu/sites/g/files/dgvnsk12381/files/inline-files/hendersonhayesnhbreprint.pdf) olharam para 40 fotos com a tarefa de memorizá-las. Mapas de quanto significado outras pessoas viam em cada pedacinho da foto coincidiram com as paradas do olhar mais do que mapas de contraste, já a partir da primeira parada.
 
-Outra equipe descobriu que, em mais de 80% das vezes, as pessoas olhavam para um rosto nas duas primeiras paradas do olhar. Em um estudo posterior, os rostos foram olhados 16,6 vezes mais, e os textos 11,1 vezes mais, do que áreas parecidas do mesmo tamanho e na mesma posição. Desses dois, só os resumos foram lidos.
+[Outra equipe descobriu](https://proceedings.neurips.cc/paper/2007/hash/708f3cf8100d5e71834b1db77dfa15d6-Abstract.html) que, em mais de 80% das vezes, as pessoas olhavam para um rosto nas duas primeiras paradas do olhar. [Em um estudo posterior](https://authors.library.caltech.edu/40670), os rostos foram olhados 16,6 vezes mais, e os textos 11,1 vezes mais, do que áreas parecidas do mesmo tamanho e na mesma posição. Desses dois, só os resumos foram lidos.
 
-Em outro estudo, as pessoas escolheram um quarto de uma foto em cores para conservar. Segundo a estimativa de um programa, essas partes chamavam mais a atenção do que as partes que elas evitavam, entre iniciantes e, com menos clareza, entre estudantes de fotografia. Não foi encontrado nenhum estudo que testasse separadamente os pontos claros perto da borda.
+[Em outro estudo, as pessoas escolheram](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) um quarto de uma foto em cores para conservar. Segundo a estimativa de um programa, essas partes chamavam mais a atenção do que as partes que elas evitavam, entre iniciantes e, com menos clareza, entre estudantes de fotografia. Não foi encontrado nenhum estudo que testasse separadamente os pontos claros perto da borda.
 
 ## Para experimentar
 

@@ -46,7 +46,7 @@ Una pantalla emite luz, y el papel solo la refleja. Si la pantalla está muy bri
 
 ## Qué encontraron los estudios
 
-En una prueba, más de 150 personas compararon copias JPEG de 50 imágenes, guardadas con todas las calidades de 1 a 100. En la mayoría de las imágenes notaron solo entre 4 y 7 bajadas de calidad en toda la escala. Hay más sobre esta prueba en [RAW y JPEG](handbook:raw-and-jpeg).
+[En una prueba](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf), más de 150 personas compararon copias JPEG de 50 imágenes, guardadas con todas las calidades de 1 a 100. En la mayoría de las imágenes notaron solo entre 4 y 7 bajadas de calidad en toda la escala. Hay más sobre esta prueba en [RAW y JPEG](handbook:raw-and-jpeg).
 
 ## Para probar
 

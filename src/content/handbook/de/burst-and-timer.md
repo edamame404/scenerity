@@ -35,7 +35,7 @@ Auch eine Serie hat Lücken. Bei 12 Fotos pro Sekunde und 1/500 ist der Verschlu
 
 ## Was Studien ergeben haben
 
-Eine Studie untersuchte, wie Menschen unter Fotos desselben Gesichts auswählen. 102 Studierende suchten Profilfotos aus, aus 12 eigenen Fotos und aus 12 Fotos einer fremden Person. Danach bewerteten andere Menschen die Fotos online, 160 in einem ersten Experiment und 432 in einem zweiten.
+[Eine Studie](https://doi.org/10.1186/s41235-017-0058-3) untersuchte, wie Menschen unter Fotos desselben Gesichts auswählen. 102 Studierende suchten Profilfotos aus, aus 12 eigenen Fotos und aus 12 Fotos einer fremden Person. Danach bewerteten andere Menschen die Fotos online, 160 in einem ersten Experiment und 432 in einem zweiten.
 
 Fotos, die eine fremde Person ausgesucht hatte, machten einen günstigeren Eindruck als solche, die Menschen von sich selbst ausgesucht hatten. Im ersten Experiment galt das nur für Fotos, die für berufliche Netzwerke gedacht waren. Im zweiten galt es für Vertrauenswürdigkeit und Kompetenz, bei der Attraktivität gab es keinen klaren Unterschied. Serienaufnahmen und bewegte Motive wurden in der Studie nicht geprüft.
 

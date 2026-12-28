@@ -40,9 +40,9 @@ O arquivo do cisne tem cerca de um quinto dos pixels que essa câmera registra. 
 
 ## O que se sabe sobre isso
 
-Em 2010, dois pesquisadores reuniram 68.729 fotos vinculadas a anúncios de venda na região de San Francisco. Cerca de 48% ainda tinham anotações da câmera, e cerca de 1,3% continham um lugar. Em um teste com um celular da época, o lugar gravado na foto de uma bicicleta os levou a cerca de um metro dela.
+[Em 2010, dois pesquisadores](https://static.usenix.org/events/hotsec10/tech/full_papers/Friedland.pdf) reuniram 68.729 fotos vinculadas a anúncios de venda na região de San Francisco. Cerca de 48% ainda tinham anotações da câmera, e cerca de 1,3% continham um lugar. Em um teste com um celular da época, o lugar gravado na foto de uma bicicleta os levou a cerca de um metro dela.
 
-Em 2019, o IPTC, grupo que cria padrões para a imprensa, testou 16 sites e serviços. Alguns devolveram o arquivo com as anotações, alguns mantiveram uma parte, alguns as retiraram, e dois não ofereciam nenhuma cópia para conferir. Hoje isso pode ser diferente.
+Em 2019, o IPTC, grupo que cria padrões para a imprensa, [testou 16 sites e serviços](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/). Alguns devolveram o arquivo com as anotações, alguns mantiveram uma parte, alguns as retiraram, e dois não ofereciam nenhuma cópia para conferir. Hoje isso pode ser diferente.
 
 Não foi encontrado nenhum estudo sobre se ler os ajustes ajuda as pessoas a aprender fotografia mais rápido. A busca foi curta.
 

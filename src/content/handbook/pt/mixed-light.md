@@ -39,11 +39,11 @@ Algumas lâmpadas dão quase uma cor só. Sob uma antiga lâmpada de rua de sód
 
 ## O que os estudos encontraram
 
-Em um estudo de 2016, 39 pessoas viram 33 fotos com luz interna e externa ao mesmo tempo, cada uma em duas versões, uma ajustada para cada luz. Em quase 80% das escolhas, elas preferiram a versão ajustada para a luz externa, em que o ambiente interno continuava quente.
+Em [um estudo de 2016](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf), 39 pessoas viram 33 fotos com luz interna e externa ao mesmo tempo, cada uma em duas versões, uma ajustada para cada luz. Em quase 80% das escolhas, elas preferiram a versão ajustada para a luz externa, em que o ambiente interno continuava quente.
 
-Em um segundo teste, 34 pessoas também podiam escolher misturas dos dois ajustes. Com luz interna e externa, a escolha tendeu a um quarto de interna e três quartos de externa. Em cinco fotos com duas luzes parecidas, como sol e sombra, a tendência foi mais fraca e na direção de uma mistura por igual. Nenhum dos dois testes incluiu neon, lâmpadas coloridas ou flash.
+Em [um segundo teste](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf), 34 pessoas também podiam escolher misturas dos dois ajustes. Com luz interna e externa, a escolha tendeu a um quarto de interna e três quartos de externa. Em cinco fotos com duas luzes parecidas, como sol e sombra, a tendência foi mais fraca e na direção de uma mistura por igual. Nenhum dos dois testes incluiu neon, lâmpadas coloridas ou flash.
 
-Um estudo de 2021 iluminou uma pessoa e o fundo separadamente, cada um com lâmpadas mais frias ou mais quentes. Com um fundo quente, a aparência da pele decidiu a escolha. Com um fundo frio, as pessoas tenderam a preferir a mesma cor de luz nos dois. Só o resumo foi lido. Ele não informa o número de pessoas.
+[Um estudo de 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193) iluminou uma pessoa e o fundo separadamente, cada um com lâmpadas mais frias ou mais quentes. Com um fundo quente, a aparência da pele decidiu a escolha. Com um fundo frio, as pessoas tenderam a preferir a mesma cor de luz nos dois. Só o resumo foi lido. Ele não informa o número de pessoas.
 
 ## Para experimentar
 

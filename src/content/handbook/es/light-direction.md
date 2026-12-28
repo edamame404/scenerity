@@ -29,11 +29,11 @@ Los fotógrafos de retrato tienen nombres para el sitio donde se pone la lámpar
 
 ## Qué encontraron los estudios
 
-En un estudio con superficies creadas por ordenador, a la gente la misma superficie le pareció claramente más rugosa cuando la luz llegaba desde un ángulo más bajo.
+En [un estudio con superficies creadas](https://pmc.ncbi.nlm.nih.gov/articles/PMC2761220/) por ordenador, a la gente la misma superficie le pareció claramente más rugosa cuando la luz llegaba desde un ángulo más bajo.
 
-En otro estudio, una luz distinta en cada mitad de la cara hizo que su forma pareciera tener más relieve, y el efecto crecía a medida que la luz se desplazaba hacia el lado. Las caras eran modelos de ordenador.
+En [otro estudio](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055865), una luz distinta en cada mitad de la cara hizo que su forma pareciera tener más relieve, y el efecto crecía a medida que la luz se desplazaba hacia el lado. Las caras eran modelos de ordenador.
 
-En un tercero se fotografió a 10 personas con seis tipos de luz, y unos voluntarios puntuaron las fotos. De los seis, una lámpara a 45 grados por encima obtuvo las puntuaciones más altas, y una justo sobre la cabeza, las más bajas. Lo que se puntuaba era el atractivo. De estos tres estudios solo se leyeron los resúmenes.
+[En un tercero](https://doi.org/10.1097/IOP.0000000000002110) se fotografió a 10 personas con seis tipos de luz, y unos voluntarios puntuaron las fotos. De los seis, una lámpara a 45 grados por encima obtuvo las puntuaciones más altas, y una justo sobre la cabeza, las más bajas. Lo que se puntuaba era el atractivo. De estos tres estudios solo se leyeron los resúmenes.
 
 ## Para probar
 

@@ -43,7 +43,7 @@ Un programma ricorda che cosa hai cambiato. Il perché non lo sa. Bastano poche 
 
 Un libro di testo online su un sito del MIT mette la rimozione del disturbo prima dell’aumento della nitidezza, perché aumentare la nitidezza rafforza tutto il disturbo rimasto.
 
-Alcuni ricercatori hanno confrontato l’ordine di tre operazioni che un computer esegue sui dati della fotocamera: togliere il disturbo, aggiungere pixel e ricostruire i colori. Quando le operazioni venivano eseguite una dopo l’altra, l’ordine cambiava la qualità. In una rete che faceva tutto insieme contava molto meno. È stato letto solo il riassunto.
+[Alcuni ricercatori hanno confrontato l’ordine](https://arxiv.org/abs/1905.02538v3) di tre operazioni che un computer esegue sui dati della fotocamera: togliere il disturbo, aggiungere pixel e ricostruire i colori. Quando le operazioni venivano eseguite una dopo l’altra, l’ordine cambiava la qualità. In una rete che faceva tutto insieme contava molto meno. È stato letto solo il riassunto.
 
 Non è stato trovato nessuno studio che chieda se le persone preferiscono le foto modificate in un ordine piuttosto che in un altro.
 

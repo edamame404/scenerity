@@ -32,13 +32,13 @@ Una tabella di colori ha molti riquadri di colore noto. La fotografi nella stess
 - Una misurazione va bene per una sola luce. Con [una lampada e una finestra nella stessa inquadratura](handbook:mixed-light), l’altra luce conserva la sua dominante.
 - Viene tolto anche il colore di un tramonto o di una candela. Un altro [bilanciamento del bianco](handbook:white-balance) può conservarlo.
 
-Con i [file RAW](handbook:raw-and-jpeg) puoi fotografare il cartoncino una volta e farci clic più tardi, quando modifichi le foto. Un JPEG lascia meno margine. Uno studio del 2019, letto qui solo nel riassunto, spiega perché: dopo il bilanciamento del bianco la fotocamera cambia ancora i colori, e tornare indietro è difficile.
+Con i [file RAW](handbook:raw-and-jpeg) puoi fotografare il cartoncino una volta e farci clic più tardi, quando modifichi le foto. Un JPEG lascia meno margine. [Uno studio del 2019](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html), letto qui solo nel riassunto, spiega perché: dopo il bilanciamento del bianco la fotocamera cambia ancora i colori, e tornare indietro è difficile.
 
 ## Che cosa è emerso dagli studi
 
-In uno [studio del 2025 con 20 persone](handbook:white-balance), nel 72 per cento delle prove le foto con il colore regolato a occhio sono state giudicate più naturali di quelle corrette con una tabella di colori.
+In uno [studio del 2025 con 20 persone](https://arxiv.org/html/2504.05623v2) sul [bilanciamento del bianco](handbook:white-balance), nel 72 per cento delle prove le foto con il colore regolato a occhio sono state giudicate più naturali di quelle corrette con una tabella di colori.
 
-In uno studio del 2022 sono stati fotografati pezzi di silicone colorato con una sola fotocamera Nikon. In una scatola con luce uniforme (light box), i colori erano più lontani da quelli misurati dopo la calibrazione con un cartoncino grigio che senza. L’articolo non dice se le foto senza cartoncino usassero la modalità automatica.
+In [uno studio del 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) sono stati fotografati pezzi di silicone colorato con una sola fotocamera Nikon. In una scatola con luce uniforme (light box), i colori erano più lontani da quelli misurati dopo la calibrazione con un cartoncino grigio che senza. L’articolo non dice se le foto senza cartoncino usassero la modalità automatica.
 
 ## Da provare
 

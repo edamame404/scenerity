@@ -32,9 +32,9 @@ Some scenes contain a curve of their own: stairs, a shell, a road, a neck. You c
 
 ## What is known about it
 
-One test on photos was found, an online survey from 2021 by four authors at a high school. People chose between two versions of a photo, one of them arranged with a golden ratio layout. The spiral had no advantage. Only the summary was read, and it does not say how many people answered. Tests of the golden ratio in general are described as inconclusive.
+One test on photos was found, [an online survey from 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) by four authors at a high school. People chose between two versions of a photo, one of them arranged with a golden ratio layout. The spiral had no advantage. Only the summary was read, and it does not say how many people answered. Tests of the golden ratio in general are described as inconclusive.
 
-One online study asked 106 people about the bare curves, without photos. About four out of five preferred the golden spiral to a similar one made of quarter circles (the Fibonacci spiral). This is reported by Wikipedia; the study itself was not read for this page.
+[One online study asked 106 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC11005508/) about the bare curves, without photos. About four out of five preferred the golden spiral to a similar one made of quarter circles (the Fibonacci spiral). This is reported by Wikipedia; the study itself was not read for this page.
 
 The spiral is often said to be in nautilus shells and in galaxies. Shells do grow in a spiral of the same family, but most at a clearly different rate. The arms of galaxies do not follow it exactly either.
 

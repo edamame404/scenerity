@@ -46,9 +46,9 @@ Uma coisa que aponta para a câmera parece mais curta do que a mesma coisa vista
 
 ## O que os estudos encontraram
 
-Um estudo usou 115 fotos com um ponto de fuga e registros de para onde as pessoas olharam. O olhar foi atraído para a área em volta do ponto. Em um dos exemplos, um texto na foto atraiu mais os olhos. O artigo não diz quantas pessoas participaram.
+[Um estudo usou 115 fotos](https://arxiv.org/abs/1505.03578) com um ponto de fuga e registros de para onde as pessoas olharam. O olhar foi atraído para a área em volta do ponto. Em um dos exemplos, um texto na foto atraiu mais os olhos. O artigo não diz quantas pessoas participaram.
 
-Um segundo artigo, de dois dos mesmos autores, relatou um resultado parecido com 10 pessoas que olhavam livremente para fotos e 14 que procuravam uma letra. Mais tarde, um dos autores o retirou e escreveu que havia um grande problema com os argumentos e os resultados dele.
+[Um segundo artigo](https://arxiv.org/abs/1512.01722), de dois dos mesmos autores, relatou um resultado parecido com 10 pessoas que olhavam livremente para fotos e 14 que procuravam uma letra. Mais tarde, um dos autores o retirou e escreveu que havia um grande problema com os argumentos e os resultados dele.
 
 Não foi encontrado nenhum estudo que testasse se uma foto agrada mais às pessoas quando tem um ponto de fuga.
 

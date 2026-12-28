@@ -40,11 +40,11 @@ Un [fichier RAW](handbook:raw-and-jpeg) laisse beaucoup de ces choix pour plus t
 
 ## Ce que l’on en sait
 
-Dans une expérience, 37 personnes ont jugé des images avec du bruit ajouté et des versions lissées par ordinateur. C’est le flou qui a le plus pesé dans leur jugement de la qualité. Pour une image, dix d’entre elles ont préféré la version bruitée à deux versions lissées, surtout parce que celles-ci étaient floues.
+[Dans une expérience, 37 personnes](https://new.eurasip.org/Proceedings/Eusipco/Eusipco2006/papers/1568981855.pdf) ont jugé des images avec du bruit ajouté et des versions lissées par ordinateur. C’est le flou qui a le plus pesé dans leur jugement de la qualité. Dix d’entre elles ont regardé une des images une nouvelle fois. En tant que groupe, elles avaient tendance à préférer la version bruitée à deux versions lissées, surtout parce que celles-ci étaient floues.
 
-Dans une autre, 86 réponses d’étudiants n’ont montré aucune différence claire entre cinq façons de lisser une photo en noir et blanc. Certains ont peut-être mal compris l’échelle de notation.
+[Dans une autre, 86 réponses](https://arxiv.org/abs/2012.10472) d’étudiants n’ont montré aucune différence claire entre cinq façons de lisser une photo en noir et blanc. Certains ont peut-être mal compris l’échelle de notation.
 
-Dans un mémoire universitaire sur des photos de téléphone dont on avait retouché le contraste, la clarté et la netteté, les préférences changeaient selon la personne et l’image, et aucune retouche n’était nettement préférée. Seul son résumé a pu être lu.
+Dans [un mémoire universitaire](https://repository.rit.edu/theses/10237) sur des photos de téléphone dont on avait retouché le contraste, la clarté et la netteté, les préférences changeaient selon la personne et l’image, et aucune retouche n’était nettement préférée. Seul son résumé a pu être lu.
 
 On n’a trouvé aucune étude qui compare les réglages des appareils eux-mêmes.
 

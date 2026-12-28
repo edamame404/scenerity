@@ -36,13 +36,13 @@ Die [Diagonalmethode](handbook:diagonal-method) sieht ähnlich aus, aber ihre Li
 
 ## Was darüber bekannt ist
 
-Jay Hambidge beschrieb das System in Büchern, die 1920 und 1926 gedruckt wurden. Er vermaß griechische Bauwerke und glaubte, die Griechen hätten danach entworfen. Zwei Kritiker, Edwin Blake und Rhys Carpenter, widersprachen 1921: Die umfangreicheren Fassungen, so erklärt es der Kunsthistoriker Michael Quick, könnten jede beliebige Form beschreiben. 1979 bezeichnete Lee Malone die Theorien als nicht mehr haltbar. Maler wie George Bellows haben das System tatsächlich verwendet.
+Jay Hambidge beschrieb das System in [Büchern, die 1920](https://archive.org/details/dynamicsymmetry00hamb) und 1926 gedruckt wurden. Er vermaß griechische Bauwerke und glaubte, die Griechen hätten danach entworfen. Zwei Kritiker, [Edwin Blake](https://archive.org/details/jstor-3046381) und [Rhys Carpenter](https://archive.org/details/jstor-497887), widersprachen 1921: Die umfangreicheren Fassungen, so erklärt es [der Kunsthistoriker Michael Quick](https://catalog.hathitrust.org/Record/002563669), könnten jede beliebige Form beschreiben. 1979 bezeichnete Lee Malone die Theorien als nicht mehr haltbar. Maler wie George Bellows haben das System tatsächlich verwendet.
 
 Es heißt auch, Henri Cartier-Bresson habe so gearbeitet. Wikipedia wiederholt das ohne Quelle. In einem Zitat, das eine Zeitschrift wiedergibt, hofft er, dass die „Goldene Regel“ nie in die Mattscheibe einer Kamera eingeätzt wird. Es wurde keine Äußerung von ihm über dynamische Symmetrie gefunden.
 
-Es wurde keine Studie gefunden, die prüft, ob Menschen Fotos bevorzugen, die nach diesen Linien aufgebaut sind. Eine Studie von 2011 führt die dynamische Symmetrie im Titel, meint damit aber den [Goldenen Schnitt](handbook:golden-ratio).
+Es wurde keine Studie gefunden, die prüft, ob Menschen Fotos bevorzugen, die nach diesen Linien aufgebaut sind. [Eine Studie von 2011](https://doi.org/10.2190/em.29.2.f) führt die dynamische Symmetrie im Titel, meint damit aber den [Goldenen Schnitt](handbook:golden-ratio).
 
-In einer Studie von 2026 bewerteten 250 Menschen Gruppen einfacher Formen, und schräge Gruppen wirkten dynamischer und weniger stabil als waagerechte und senkrechte. Fotos kamen darin nicht vor, und andere Forschende haben sie noch nicht geprüft (Preprint). Von diesen beiden Studien wurden nur die Zusammenfassungen gelesen.
+In [einer Studie von 2026](https://doi.org/10.64898/2026.07.22.739875) bewerteten 250 Menschen Gruppen einfacher Formen, und schräge Gruppen wirkten dynamischer und weniger stabil als waagerechte und senkrechte. Fotos kamen darin nicht vor, und andere Forschende haben sie noch nicht geprüft (Preprint). Von diesen beiden Studien wurden nur die Zusammenfassungen gelesen.
 
 ## Zum Ausprobieren
 

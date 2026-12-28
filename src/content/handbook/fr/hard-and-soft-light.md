@@ -37,11 +37,11 @@ Une ombre peut porter une photo sans la chose qui l’a produite. Elle réduit c
 
 ## Ce que les études ont trouvé
 
-Dans une expérience, 18 personnes ont regardé des photos de cubes tout simples et ont dit pour chacune si elle était réelle ou faite par ordinateur. Toutes étaient réelles. Avec des ombres plus dures, les réponses étaient proches du hasard, et avec les plus douces, davantage de photos ont été jugées réelles.
+[Dans une expérience, 18 personnes](https://techreports.cs.unc.edu/papers/03-031.pdf) ont regardé des photos de cubes tout simples et ont dit pour chacune si elle était réelle ou faite par ordinateur. Toutes étaient réelles. Avec des ombres plus dures, les réponses étaient proches du hasard, et avec les plus douces, davantage de photos ont été jugées réelles.
 
-Dans une autre étude, 67 étudiants ont regardé de petites surfaces. Quand un côté était plus sombre, ils prenaient le plus souvent un bord net pour la limite d’un objet et un bord flou pour une ombre.
+[Dans une autre étude, 67 étudiants](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) ont regardé de petites surfaces. Quand un côté était plus sombre, ils prenaient le plus souvent un bord net pour la limite d’un objet et un bord flou pour une ombre.
 
-Une troisième étude a suivi les yeux de 31 personnes devant sept photos. Sur une photo qui montrait une personne et la grande ombre d’une tour, leur regard s’est arrêté plus souvent sur l’ombre que sur la personne. Sur les autres photos, le résultat variait.
+[Une troisième étude](https://hrcak.srce.hr/305501) a suivi les yeux de 31 personnes devant sept photos. Sur une photo qui montrait une personne et la grande ombre d’une tour, leur regard s’est arrêté plus souvent sur l’ombre que sur la personne. Sur les autres photos, le résultat variait.
 
 ## À essayer
 

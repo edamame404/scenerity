@@ -40,9 +40,9 @@ A mesma ferramenta pode cobrir um fio, uma placa ou uma pessoa. O programa entã
 
 ## O que os estudos encontraram
 
-Em um laboratório, 120 pessoas viram uma foto ao lado de uma cópia em que um objeto tinha sido clareado ou escurecido dentro de uma máscara. Elas sabiam qual era o objeto. Em média, uma mudança de cerca de um quarto de ponto bastou para três respostas certas em quatro. Um ponto é o dobro ou a metade da luz. Em objetos claros e em objetos com muita textura, mudanças menores já eram percebidas.
+[Em um laboratório, 120 pessoas](https://arxiv.org/abs/1912.06433) viram uma foto ao lado de uma cópia em que um objeto tinha sido clareado ou escurecido dentro de uma máscara. Elas sabiam qual era o objeto. Em média, uma mudança de cerca de um quarto de ponto bastou para três respostas certas em quatro. Um ponto é o dobro ou a metade da luz. Em objetos claros e em objetos com muita textura, mudanças menores já eram percebidas.
 
-Em um estudo pela internet, 707 pessoas olharam para fotos de cenas reais, algumas com coisas removidas, acrescentadas ou mudadas, e disseram se cada uma tinha sido alterada. Elas acertaram em 66% das fotos, e quem respondesse ao acaso acertaria 50%. Quando tinham dito que sim, apontaram o lugar certo em 45% das vezes, e o acaso daria 24%.
+Em [um estudo pela internet](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514174/), 707 pessoas olharam para fotos de cenas reais, algumas com coisas removidas, acrescentadas ou mudadas, e disseram se cada uma tinha sido alterada. Elas acertaram em 66% das fotos, e quem respondesse ao acaso acertaria 50%. Quando tinham dito que sim, apontaram o lugar certo em 45% das vezes, e o acaso daria 24%.
 
 Não foi encontrado nenhum estudo que medisse quão suave a borda de uma máscara precisa ser para que as pessoas deixem de vê-la.
 

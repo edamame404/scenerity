@@ -41,7 +41,7 @@ Le Fujifilm X-T3 a deux versions de cette échelle, l’une pour les tirages et 
 
 Les fabricants décrivent ce que fait chaque aide. On n’a trouvé aucune étude qui compare la précision de la mise au point avec les contours, avec l’agrandissement et à l’œil seul.
 
-Un photographe a publié deux tests sur des mires immobiles. Sur un Nikon Z8, les photos mises au point à la main dans une vue fortement agrandie étaient à peu près aussi nettes qu’avec l’autofocus. Sur un Nikon D850 avec un objectif de 85 mm à f/1,4, les contours couvraient une profondeur d’environ 21 millimètres au niveau le plus bas et de 39 au plus élevé. Lui-même n’en jugeait nets qu’environ 15.
+Un photographe a publié deux tests sur des mires immobiles. [Sur un Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy), les photos mises au point à la main dans une vue fortement agrandie étaient à peu près aussi nettes qu’avec l’autofocus. [Sur un Nikon D850](https://www.photoartfromscience.com/single-post/focus-peaking-accuracy-analysis-for-the-nikon-d850) avec un objectif de 85 mm à f/1,4, les contours couvraient une profondeur d’environ 21 millimètres au niveau le plus bas et de 39 au plus élevé. Lui-même n’en jugeait nets qu’environ 15.
 
 ## À essayer
 

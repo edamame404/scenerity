@@ -33,13 +33,13 @@ The level side is often called the base. The corner opposite it (apex) shows whi
 
 ## What studies found
 
-In a study from 2012, students rated how attractive plain triangles were. In the two parts that compared directions, with 39 and 48 people, triangles pointing up were rated higher than those pointing down. In all three parts, people preferred compact triangles to long, thin ones.
+[In a study from 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485848/), students rated how attractive plain triangles were. In the two parts that compared directions, with 39 and 48 people, triangles pointing up were rated higher than those pointing down. In all three parts, people preferred compact triangles to long, thin ones.
 
 The author suggested that a triangle on its base looks less likely to fall over. He also wrote that the study had not tested this explanation, and that people may simply be used to seeing triangles that way up.
 
-Three other studies looked at mood. In one, people linked triangles pointing down with unpleasant pictures faster than with neutral or pleasant ones. In another, 20 people rated the same faces in front of both kinds of triangle. The faces looked more dominant when the triangle pointed down.
+Three other studies looked at mood. [In one, people linked triangles](https://pmc.ncbi.nlm.nih.gov/articles/PMC6097630/) pointing down with unpleasant pictures faster than with neutral or pleasant ones. [In another, 20 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690415/) rated the same faces in front of both kinds of triangle. The faces looked more dominant when the triangle pointed down.
 
-In the third, triangles pointing down beside a face slowed answers about faces with a positive look and sped up answers about negative ones, but in only one of two experiments. An earlier study by the same group found that people spot a triangle pointing down faster than one pointing up. Only the summaries (abstracts) of these two were read for this page.
+[In the third](https://doi.org/10.1037/a0024495), triangles pointing down beside a face slowed answers about faces with a positive look and sped up answers about negative ones, but in only one of two experiments. [An earlier study](https://doi.org/10.1080/02699931.2010.525861) by the same group found that people spot a triangle pointing down faster than one pointing up. Only the summaries (abstracts) of these two were read for this page.
 
 All of these used drawn triangles. No study was found that tested triangles between three things in photographs.
 

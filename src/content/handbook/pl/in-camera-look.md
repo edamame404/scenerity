@@ -40,11 +40,11 @@ Gdy aparat zapisuje JPEG, obraz jest już po obróbce. Aparat ustawia kontrast, 
 
 ## Co o tym wiadomo
 
-W jednym eksperymencie 37 osób oceniało obrazy z dodanym szumem i ich wersje wygładzone na komputerze. Na ocenę jakości najbardziej wpływało rozmycie. Przy jednym z obrazów dziesięć z tych osób wolało wersję z szumem od dwóch wygładzonych, głównie dlatego, że tamte były rozmyte.
+[W jednym eksperymencie 37 osób](https://new.eurasip.org/Proceedings/Eusipco/Eusipco2006/papers/1568981855.pdf) oceniało obrazy z dodanym szumem i ich wersje wygładzone na komputerze. Na ocenę jakości najbardziej wpływało rozmycie. Dziesięć z tych osób obejrzało jeden z obrazów ponownie. Jako grupa wolały na ogół wersję z szumem od dwóch wygładzonych, głównie dlatego, że tamte były rozmyte.
 
-W innym 86 odpowiedzi studentów nie wykazało wyraźnej różnicy między pięcioma sposobami wygładzania czarno-białego zdjęcia. Część osób mogła źle odczytać skalę.
+[W innym 86 odpowiedzi](https://arxiv.org/abs/2012.10472) studentów nie wykazało wyraźnej różnicy między pięcioma sposobami wygładzania czarno-białego zdjęcia. Część osób mogła źle odczytać skalę.
 
-W pracy dyplomowej o zdjęciach z telefonu, w których zmieniano kontrast, przejrzystość i ostrość, preferencje zależały od osoby i od zdjęcia i żadnej wersji po obróbce wyraźnie nie wolano. Można było przeczytać tylko streszczenie.
+W [pracy dyplomowej o zdjęciach z telefonu](https://repository.rit.edu/theses/10237), w których zmieniano kontrast, przejrzystość i ostrość, preferencje zależały od osoby i od zdjęcia i żadnej wersji po obróbce wyraźnie nie wolano. Można było przeczytać tylko streszczenie.
 
 Nie znaleziono badania, które porównywałoby ustawienia samych aparatów.
 

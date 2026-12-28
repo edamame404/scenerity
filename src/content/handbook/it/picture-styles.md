@@ -39,9 +39,9 @@ Alcune fotocamere aggiungono effetti accanto allo stile. Sulla Fujifilm X-T5, Co
 
 Due studi hanno contato che cosa succedeva su Flickr alle foto con filtri. Qui i filtri sono effetti di un’app per telefono, simili agli stili foto.
 
-Nel primo, con 7,6 milioni di foto, quelle con un filtro avevano il 21 per cento di probabilità in più di essere viste e il 45 per cento in più di ricevere un commento. È stato letto solo il riassunto sul blog di Flickr.
+Nel primo, [con 7,6 milioni di foto](https://doi.org/10.1609/icwsm.v9i1.14622), quelle con un filtro avevano il 21 per cento di probabilità in più di essere viste e il 45 per cento in più di ricevere un commento. È stato letto solo il riassunto sul blog di Flickr.
 
-Nel secondo, con 4,9 milioni di foto, le foto di persone con un filtro hanno avuto più visualizzazioni, commenti e preferiti. Le foto di cibo con un filtro hanno avuto più visualizzazioni. Le scene naturali e le foto con poca luce hanno ottenuto più reazioni senza filtro. Sono state lette solo alcune parti dell’articolo. Gli autori dicono che i loro dati non possono mostrare se la causa fossero i filtri.
+Nel secondo, [con 4,9 milioni di foto](https://cdn.aaai.org/ojs/3211/3211-28-6260-1-10-20190531.pdf), le foto di persone con un filtro hanno avuto più visualizzazioni, commenti e preferiti. Le foto di cibo con un filtro hanno avuto più visualizzazioni. Le scene naturali e le foto con poca luce hanno ottenuto più reazioni senza filtro. Sono state lette solo alcune parti dell’articolo. Gli autori dicono che i loro dati non possono mostrare se la causa fossero i filtri.
 
 Una ricerca fatta per questo articolo non ha trovato nessuno studio che confronti gli stili pronti delle fotocamere.
 

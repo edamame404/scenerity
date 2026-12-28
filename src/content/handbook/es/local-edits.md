@@ -40,9 +40,9 @@ La misma herramienta puede cubrir un cable, un cartel o una persona. El programa
 
 ## Qué encontraron los estudios
 
-En un laboratorio, 120 personas vieron una foto junto a una copia en la que un objeto se había aclarado u oscurecido dentro de una máscara. Sabían qué objeto era. De media, un cambio de alrededor de un cuarto de paso bastó para acertar tres respuestas de cada cuatro. Un paso es el doble o la mitad de luz. En los objetos claros y en los de mucha textura se notaban cambios más pequeños.
+[En un laboratorio, 120 personas](https://arxiv.org/abs/1912.06433) vieron una foto junto a una copia en la que un objeto se había aclarado u oscurecido dentro de una máscara. Sabían qué objeto era. De media, un cambio de alrededor de un cuarto de paso bastó para acertar tres respuestas de cada cuatro. Un paso es el doble o la mitad de luz. En los objetos claros y en los de mucha textura se notaban cambios más pequeños.
 
-En un estudio en línea, 707 personas miraron fotos de escenas reales, algunas con cosas eliminadas, añadidas o cambiadas, y dijeron de cada una si estaba alterada. Acertaron en el 66 % de las fotos; respondiendo al azar habrían acertado en el 50 %. Cuando habían dicho que sí, señalaron el lugar correcto el 45 % de las veces, frente al 24 % que daría el azar.
+En [un estudio en línea](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514174/), 707 personas miraron fotos de escenas reales, algunas con cosas eliminadas, añadidas o cambiadas, y dijeron de cada una si estaba alterada. Acertaron en el 66 % de las fotos; respondiendo al azar habrían acertado en el 50 %. Cuando habían dicho que sí, señalaron el lugar correcto el 45 % de las veces, frente al 24 % que daría el azar.
 
 No se ha encontrado ningún estudio que midiera lo suave que tiene que ser el borde de una máscara para que la gente deje de verlo.
 

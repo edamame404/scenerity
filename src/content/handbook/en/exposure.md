@@ -49,9 +49,9 @@ For snow or sand in the sun the rule says f/22. These are rough values: a Kodak 
 
 ## What studies found
 
-In one study, 24 people judged 50 photos as too dark, correct or too light. Their answers followed the average brightness, more closely for "too light" than for "too dark". The authors concluded that what is in the picture matters too.
+[In one study, 24 people](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) judged 50 photos as too dark, correct or too light. Their answers followed the average brightness, more closely for "too light" than for "too dark". The authors concluded that what is in the picture matters too.
 
-In another study, people ranked five exposures of each of 64 scenes. The authors concluded that no single target brightness fits every scene. In a third, volunteers rated photos of 10 people, each taken at five exposures. Exposure made no clear difference to how attractive the faces seemed. The kind and the place of the light did. Only the summaries of these two were read.
+[In another study](https://doi.org/10.1117/12.768438), people ranked five exposures of each of 64 scenes. The authors concluded that no single target brightness fits every scene. [In a third](https://doi.org/10.1097/iop.0000000000002110), volunteers rated photos of 10 people, each taken at five exposures. Exposure made no clear difference to how attractive the faces seemed. The kind and the place of the light did. Only the summaries of these two were read.
 
 ## Things to try
 

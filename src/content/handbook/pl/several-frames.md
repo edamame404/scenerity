@@ -32,9 +32,9 @@ Jedno gotowe zdjęcie może powstać z dwóch lub więcej ujęć. Czasem widać 
 
 ## Co wykazały badania
 
-W dwóch eksperymentach, z udziałem 22 i 16 osób, obrazy HDR ściśnięte tak, żeby zmieściły się w możliwościach zwykłego ekranu, często nie dostawały wyższych ocen niż najlepsza pojedyncza ekspozycja. Przeczytano tylko krótki raport i stronę internetową autorów. Więcej o tym badaniu jest w artykule [Zakres dynamiczny](handbook:dynamic-range).
+[W dwóch eksperymentach](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf) ludzie oceniali obrazy HDR i pojedyncze ekspozycje. W pierwszym, z udziałem 22 osób, obrazy HDR ściśnięte tak, żeby zmieściły się w możliwościach zwykłego ekranu, często nie dostawały wyższych ocen niż najlepsza pojedyncza ekspozycja. W drugim, z udziałem 16 osób, ściśniętych obrazów nie sprawdzano. Przeczytano tylko krótki raport i stronę internetową autorów. Więcej o tym badaniu jest w artykule [Zakres dynamiczny](handbook:dynamic-range).
 
-W badaniu z 2014 roku pytano, która wersja jest bliższa samej scenie. Nie znaleziono statystycznych dowodów na to, że ludzie wolą ściśnięte obrazy HDR od pojedynczej ekspozycji, choć zwykle widać na nich więcej szczegółów. Przeczytano tylko streszczenie, w którym nie podano, ile osób wzięło udział. Od czasu obu badań sposoby łączenia ujęć się zmieniły.
+[W badaniu z 2014 roku](https://hal.science/hal-01160440) pytano, która wersja jest bliższa samej scenie. Nie znaleziono statystycznych dowodów na to, że ludzie wolą ściśnięte obrazy HDR od pojedynczej ekspozycji, choć zwykle widać na nich więcej szczegółów. Przeczytano tylko streszczenie, w którym nie podano, ile osób wzięło udział. Od czasu obu badań sposoby łączenia ujęć się zmieniły.
 
 ## Co wypróbować
 

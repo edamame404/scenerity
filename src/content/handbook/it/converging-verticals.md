@@ -38,11 +38,11 @@ Una fotocamera inclinata di lato inclina tutte le linee dello stesso angolo ([in
 
 ## Che cosa se ne sa
 
-In uno studio del 2014, 50 persone hanno confrontato 40 foto con versioni raddrizzate da un programma. Hanno scelto la versione raddrizzata nel 75 o nell’80 per cento dei confronti, a seconda di come erano ritagliate le due. Per alcune foto l’originale è piaciuto altrettanto o di più. Gli autori avevano creato il programma, che raddrizzava anche le foto inclinate. Non è stato trovato nessuno studio che abbia messo alla prova solo i muri che pendono.
+In [uno studio del 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), 50 persone hanno confrontato 40 foto con versioni raddrizzate da un programma. Hanno scelto la versione raddrizzata nel 75 o nell’80 per cento dei confronti, a seconda di come erano ritagliate le due. Per alcune foto l’originale è piaciuto altrettanto o di più. Gli autori avevano creato il programma, che raddrizzava anche le foto inclinate. Non è stato trovato nessuno studio che abbia messo alla prova solo i muri che pendono.
 
-Uno storico descrive come i pittori occidentali tenessero paralleli i muri, e come nell’Ottocento molte persone negassero di vederli convergere.
+[Uno storico descrive](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf) come i pittori occidentali tenessero paralleli i muri, e come nell’Ottocento molte persone negassero di vederli convergere.
 
-Metti fianco a fianco due foto identiche della Torre di Pisa, e quella a destra sembra pendere di più. Tre studiosi della visione lo spiegano così: ci aspettiamo che le torri viste dal basso convergano, perciò due torri che restano parallele sembrano allontanarsi l’una dall’altra. Non riferiscono nessuna prova fatta con osservatori.
+Metti fianco a fianco due foto identiche della Torre di Pisa, e quella a destra sembra pendere di più. [Tre studiosi della visione](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) lo spiegano così: ci aspettiamo che le torri viste dal basso convergano, perciò due torri che restano parallele sembrano allontanarsi l’una dall’altra. Non riferiscono nessuna prova fatta con osservatori.
 
 ## Da provare
 

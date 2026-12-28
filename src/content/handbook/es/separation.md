@@ -47,11 +47,11 @@ Pon el motivo delante de algo mucho más claro, como el cielo, y ajusta la expos
 
 ## Qué encontraron los estudios
 
-En un estudio, ocho estudiantes buscaron animales o vehículos en fotos que pasaban muy deprisa, y otros ocho simplemente miraron las mismas fotos. Cuando se daba más contraste a lo que había que buscar y menos a su fondo, se detectaba y se miraba más a menudo. El cambio contrario tuvo poco efecto. Con ocho estudiantes más, un cambio de contraste lejos de cualquier objeto también atrajo la mirada, pero menos que los objetos.
+[En un estudio](https://pmc.ncbi.nlm.nih.gov/articles/PMC3758209/), ocho estudiantes buscaron animales o vehículos en fotos que pasaban muy deprisa, y otros ocho simplemente miraron las mismas fotos. Cuando se daba más contraste a lo que había que buscar y menos a su fondo, se detectaba y se miraba más a menudo. El cambio contrario tuvo poco efecto. Con ocho estudiantes más, un cambio de contraste lejos de cualquier objeto también atrajo la mirada, pero menos que los objetos.
 
-En otro, las imágenes se mostraron durante cerca de una trigésima de segundo, y la tarea era detectar un animal o comida. Quitar el color cambió muy poco el resultado medio. Algunas personas acertaron un poco menos, y con la comida se tardó un poco más.
+[En otro](https://doi.org/10.1016/s0042-6989%2800%2900083-3), las imágenes se mostraron a personas y monos durante cerca de una trigésima de segundo, y la tarea era detectar un animal o comida. Quitar el color cambió muy poco el resultado medio. Algunas personas acertaron un poco menos, y con la comida se tardó un poco más.
 
-Un tercero encontró que los ojos van antes y más a menudo a las partes nítidas de una foto que a las desenfocadas. Cuando la tarea era encontrar una zona nítida o una desenfocada, la desenfocada se encontraba antes (más en [desenfoque añadido y viñeta](handbook:blur-and-vignette)). De los dos últimos solo se leyeron los resúmenes, y no dicen cuántas personas participaron.
+[Un tercero](https://doi.org/10.1037/a0029877) encontró que los ojos van antes y más a menudo a las partes nítidas de una foto que a las desenfocadas. Cuando la tarea era encontrar una zona nítida o una desenfocada, la desenfocada se encontraba antes (más en [desenfoque añadido y viñeta](handbook:blur-and-vignette)). De los dos últimos solo se leyeron los resúmenes, y no dicen cuántas personas participaron.
 
 ## Para probar
 

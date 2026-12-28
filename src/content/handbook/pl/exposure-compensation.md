@@ -42,7 +42,7 @@ Kompensacja to polecenie, a wykonać je musi inne ustawienie.
 
 ## Co wykazały badania
 
-W badaniu z udziałem 24 osób każdą z 10 scen sfotografowano na pięciu poziomach jasności. Sceny z silnym światłem za głównym motywem najrzadziej uznawano za naświetlone prawidłowo. Co to samo badanie wykazało o średniej jasności, opisuje artykuł [Ekspozycja](handbook:exposure).
+W [badaniu z udziałem 24 osób](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) każdą z 10 scen sfotografowano na pięciu poziomach jasności. Sceny z silnym światłem za głównym motywem najrzadziej uznawano za naświetlone prawidłowo. Co to samo badanie wykazało o średniej jasności, opisuje artykuł [Ekspozycja](handbook:exposure).
 
 ## Co wypróbować
 

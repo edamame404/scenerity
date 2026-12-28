@@ -44,11 +44,11 @@ Twarz, wskazująca ręka albo narzędzie w dłoni nadają kierunek. Linia zaczyn
 
 Psychologia widzenia już dawno opisała, że ludzie łączą osobne rzeczy, które leżą blisko siebie albo układają się w jednym kierunku (zasady grupowania).
 
-W badaniu z 2014 roku rejestrowano, gdzie ludzie patrzą na obrazach przedstawiających innych ludzi. W pierwszej części obrazy różniły się tylko kierunkiem spojrzenia. Oglądający podążali za spojrzeniem częściej, niż wynikałoby z przypadku, i częściej, niż patrzyli na jedno najbardziej rzucające się w oczy miejsce. Tak samo było przy różnorodnych obrazach z internetu.
+[W badaniu z 2014 roku](https://doi.org/10.1167/14.13.3) rejestrowano, gdzie ludzie patrzą na obrazach przedstawiających innych ludzi. W pierwszej części obrazy różniły się tylko kierunkiem spojrzenia. Oglądający podążali za spojrzeniem częściej, niż wynikałoby z przypadku, i częściej, niż patrzyli na jedno najbardziej rzucające się w oczy miejsce. Tak samo było przy różnorodnych obrazach z internetu.
 
 Mimo to mapa wszystkiego, co na obrazie rzuca się w oczy, lepiej przewidywała, gdzie spojrzą oglądający, niż kierunek spojrzenia. Ludzie lepiej też oceniali ten kierunek na podstawie twarzy, gdy było widać oczy. Na potrzeby tej strony przeczytano tylko streszczenie (abstrakt), a nie podano w nim, ile osób wzięło udział.
 
-W badaniu z 2010 roku porównano ludzi i szympansy. Ludzie reagowali jednakowo na wskazówki jednych i drugich. Przeczytano tylko streszczenie, a nie opisano w nim obrazów. Nie znaleziono takiego badania dla innych zwierząt ani dla rzędów przedmiotów na fotografiach.
+[W badaniu z 2010 roku](https://pmc.ncbi.nlm.nih.gov/articles/PMC2936142/) porównano ludzi i szympansy. Ludzie reagowali jednakowo na wskazówki jednych i drugich. Przeczytano tylko streszczenie, a nie opisano w nim obrazów. Nie znaleziono takiego badania dla innych zwierząt ani dla rzędów przedmiotów na fotografiach.
 
 ## Co wypróbować
 

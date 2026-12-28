@@ -43,7 +43,7 @@ Um programa se lembra do que você mudou. Ele não sabe por quê. Bastam algumas
 
 Um livro didático on-line em um site do MIT põe a redução de ruído antes do aumento da nitidez, porque aumentar a nitidez reforça o ruído que sobrou.
 
-Pesquisadores compararam ordens para três tarefas que um computador faz com os dados da câmera: tirar o ruído, acrescentar pixels e calcular as cores. Quando as tarefas eram feitas uma depois da outra, a ordem mudava a qualidade. Em uma rede neural que fazia tudo junto, ela importava muito menos. Foi lido apenas o resumo.
+[Pesquisadores compararam ordens](https://arxiv.org/abs/1905.02538v3) para três tarefas que um computador faz com os dados da câmera: tirar o ruído, acrescentar pixels e calcular as cores. Quando as tarefas eram feitas uma depois da outra, a ordem mudava a qualidade. Em uma rede neural que fazia tudo junto, ela importava muito menos. Foi lido apenas o resumo.
 
 Não foi encontrado nenhum estudo que perguntasse se as pessoas preferem fotos editadas em uma ordem às editadas em outra.
 

@@ -47,11 +47,11 @@ Metti il soggetto davanti a qualcosa di molto più luminoso, come il cielo, e re
 
 ## Che cosa è emerso dagli studi
 
-In uno studio otto studenti dovevano individuare animali o veicoli in foto che passavano in un lampo, e altri otto guardavano semplicemente le stesse foto. Quando il contrasto era aumentato sull’oggetto da cercare e ridotto sul suo sfondo, quell’oggetto veniva notato e guardato più spesso. Il cambiamento opposto aveva poco effetto. Con altri otto studenti, anche un cambiamento di contrasto lontano da qualsiasi oggetto attirava l’occhio, ma meno di quanto lo attirassero gli oggetti.
+[In uno studio](https://pmc.ncbi.nlm.nih.gov/articles/PMC3758209/) otto studenti dovevano individuare animali o veicoli in foto che passavano in un lampo, e altri otto guardavano semplicemente le stesse foto. Quando il contrasto era aumentato sull’oggetto da cercare e ridotto sul suo sfondo, quell’oggetto veniva notato e guardato più spesso. Il cambiamento opposto aveva poco effetto. Con altri otto studenti, anche un cambiamento di contrasto lontano da qualsiasi oggetto attirava l’occhio, ma meno di quanto lo attirassero gli oggetti.
 
-In un altro studio le immagini venivano mostrate per circa un trentesimo di secondo, e il compito era riconoscere un animale o del cibo. Togliere il colore cambiava pochissimo il risultato medio. Alcune persone diventavano leggermente meno precise, e per il cibo serviva un po’ più di tempo.
+[In un altro studio](https://doi.org/10.1016/s0042-6989%2800%2900083-3) le immagini venivano mostrate a persone e scimmie per circa un trentesimo di secondo, e il compito era riconoscere un animale o del cibo. Togliere il colore cambiava pochissimo il risultato medio. Alcune persone diventavano leggermente meno precise, e per il cibo serviva un po’ più di tempo.
 
-Un terzo studio ha trovato che gli occhi vanno prima e più spesso sulle parti nitide di una foto che su quelle sfocate. Quando il compito era trovare una zona nitida o una sfocata, quella sfocata veniva trovata più in fretta ([per saperne di più sulla sfocatura](handbook:blur-and-vignette)). Degli ultimi due sono stati letti solo i riassunti, che non dicono quante persone hanno partecipato.
+[Un terzo studio](https://doi.org/10.1037/a0029877) ha trovato che gli occhi vanno prima e più spesso sulle parti nitide di una foto che su quelle sfocate. Quando il compito era trovare una zona nitida o una sfocata, quella sfocata veniva trovata più in fretta ([per saperne di più sulla sfocatura](handbook:blur-and-vignette)). Degli ultimi due sono stati letti solo i riassunti, che non dicono quante persone hanno partecipato.
 
 ## Da provare
 

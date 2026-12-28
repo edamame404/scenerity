@@ -34,15 +34,15 @@ In einem glatten Himmel können statt eines gleichmäßigen Übergangs Stufen zu
 
 ## Werkzeuge, die an Fotos gelernt haben
 
-Manche Programme entfernen Rauschen mit einem Netz, das an vielen Bildern trainiert wurde (maschinelles Lernen, oft als KI verkauft). Sie können ein Foto säubern und dabei mehr von seinen Kanten erhalten. Forschende auf diesem Gebiet schreiben, dass sich ein solches Netz zu sehr auf seine Trainingsbilder stützen und Einzelheiten hinzufügen kann, die es nie gab. Von ihrer Arbeit wurde hier nur die Zusammenfassung gelesen.
+Manche Programme entfernen Rauschen mit einem Netz, das an vielen Bildern trainiert wurde (maschinelles Lernen, oft als KI verkauft). Sie können ein Foto säubern und dabei mehr von seinen Kanten erhalten. [Forschende auf diesem Gebiet](https://arxiv.org/abs/2201.00429) schreiben, dass sich ein solches Netz zu sehr auf seine Trainingsbilder stützen und Einzelheiten hinzufügen kann, die es nie gab. Von ihrer Arbeit wurde hier nur die Zusammenfassung gelesen.
 
 World Press Photo, ein Wettbewerb für Nachrichten- und Dokumentarfotografie, nennt die Rauschreduzierung unter den intelligenten Werkzeugen, die er akzeptieren kann, solange sie dem Foto keine neue Information hinzufügen und keine aufgenommene entfernen.
 
 ## Was darüber bekannt ist
 
-Lässt Korn ein Foto schärfer wirken? In einer Studie mit Schwarz-Weiß-Fotos von Baumrinde nahm die Schärfe meist ab, wenn das Rauschen zunahm. Einige Menschen schienen allerdings mehr Schärfe zu sehen. Pünktchen, die an Kanten hinzugefügt wurden, verringerten die Schärfe nur. Pünktchen, die zu feiner Struktur hinzukamen, erhöhten sie. Gelesen wurde nur die Zusammenfassung, und sie nennt die Zahl der Teilnehmenden nicht.
+Lässt Korn ein Foto schärfer wirken? In [einer Studie mit Schwarz-Weiß-Fotos](https://doi.org/10.2352/j.imagingsci.technol.2011.55.3.030504) von Baumrinde nahm die Schärfe meist ab, wenn das Rauschen zunahm. Einige Menschen schienen allerdings mehr Schärfe zu sehen. Pünktchen, die an Kanten hinzugefügt wurden, verringerten die Schärfe nur. Pünktchen, die zu feiner Struktur hinzukamen, erhöhten sie. Gelesen wurde nur die Zusammenfassung, und sie nennt die Zahl der Teilnehmenden nicht.
 
-In einer Studie von 2024 verglichen Menschen Fotos mit unterschiedlich vielen Pünktchen und zogen jedes Mal die geringere Menge vor. Filmähnliches Korn gefiel ihnen nur bei mittlerer Stärke besser als einfaches zufälliges Rauschen. Bei Videos war ihnen gar kein Korn am liebsten. Auch hier wurde nur die Zusammenfassung gelesen, ohne die Zahl der Teilnehmenden.
+In [einer Studie von 2024](https://doi.org/10.2352/ei.2024.36.11.hvei-230) verglichen Menschen Fotos mit unterschiedlich vielen Pünktchen und zogen jedes Mal die geringere Menge vor. Filmähnliches Korn gefiel ihnen nur bei mittlerer Stärke besser als einfaches zufälliges Rauschen. Bei Videos war ihnen gar kein Korn am liebsten. Auch hier wurde nur die Zusammenfassung gelesen, ohne die Zahl der Teilnehmenden.
 
 ## Zum Ausprobieren
 

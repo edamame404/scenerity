@@ -39,13 +39,13 @@ Still water repeats what stands above it. With the horizon in the middle, the sc
 
 The advice to keep the horizon out of the middle is old. In 1797 John Thomas Smith suggested giving the sky about one third or two thirds of a landscape. In 1845 George Field doubted that this was a general law.
 
-A study from 2014 asked whether the position of the horizon and the golden section affect which landscape photos people like. Only a record with its title could be opened, so its result is not given here.
+[A study from 2014](https://doi.org/10.1016/j.jenvp.2014.01.005) asked whether the position of the horizon and the golden section affect which landscape photos people like. Only a record with its title could be opened, so its result is not given here.
 
-A 2024 study of travel advertising changed the height of the horizon in wide pictures. A high horizon raised the wish to travel more when the trip was relaxing, a low one when it was challenging. Only the summary was read. It gives no number of people.
+[A 2024 study of travel advertising](https://doi.org/10.1080/13683500.2023.2247530) changed the height of the horizon in wide pictures. A high horizon raised the wish to travel more when the trip was relaxing, a low one when it was challenging. Only the summary was read. It gives no number of people.
 
-In another study 52 people rated scenes. The position of the horizon was not among the features that helped to predict which photos they liked.
+[In another study 52 people](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full) rated scenes. The position of the horizon was not among the features that helped to predict which photos they liked.
 
-In Melbourne, 35 people compared versions of a Monet painting in which the sea horizon had been lowered. They liked the lower ones more. The authors’ explanation is that in the original the horizon lines up with the top of a cliff.
+[In Melbourne, 35 people](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) compared versions of a Monet painting in which the sea horizon had been lowered. They liked the lower ones more. The authors’ explanation is that in the original the horizon lines up with the top of a cliff.
 
 ## Things to try
 

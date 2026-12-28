@@ -34,7 +34,7 @@ Quanto grande viene registrata una cosa si può scrivere con un numero (ingrandi
 
 ## Che cosa se ne sa
 
-La fetta sottile e la perdita di luce derivano dall’ottica. Una breve ricerca non ha trovato studi che confrontino foto ravvicinate di cose piccole con foto più ampie. Due studi ci vanno vicino. Le persone tendevano a preferire gli oggetti piccoli quando erano piccoli nell’inquadratura ([quanto è grande il soggetto](handbook:subject-size)). I volti fotografati da molto vicino sono stati valutati un po’ peggio degli stessi volti ripresi da più lontano ([distanza e lunghezza focale](handbook:distance-and-focal-length)).
+La fetta sottile e la perdita di luce derivano dall’ottica. Una breve ricerca non ha trovato studi che confrontino foto ravvicinate di cose piccole con foto più ampie. Due studi ci vanno vicino. [Le persone tendevano a preferire](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf) gli oggetti piccoli quando erano piccoli nell’inquadratura ([quanto è grande il soggetto](handbook:subject-size)). [I volti fotografati da molto vicino](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) sono stati valutati un po’ peggio degli stessi volti ripresi da più lontano ([distanza e lunghezza focale](handbook:distance-and-focal-length)).
 
 Per le foto di questa pagina la distanza non è nota, e di nessuna si sa che sia a grandezza naturale.
 

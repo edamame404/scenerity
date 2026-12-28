@@ -44,9 +44,9 @@ Lo stesso numero può dare un aspetto diverso su due fotocamere. Non è stata tr
 
 ## Che cosa è emerso dagli studi
 
-Un articolo del 1936 cita Irwin Priest, che propose la scala dei mired: nelle migliori condizioni di osservazione, una differenza di 1 mired si riesce appena a vedere, e non con certezza. Si parlava del colore della luce. Esistono prove con foto intere, ma per questo articolo non è stato possibile aprirne nessuna.
+[Un articolo del 1936](https://nvlpubs.nist.gov/nistpubs/jres/17/jresv17n5p771_A1b.pdf) cita [Irwin Priest](https://doi.org/10.1364/JOSA.23.000041), che propose la scala dei mired: nelle migliori condizioni di osservazione, una differenza di 1 mired si riesce appena a vedere, e non con certezza. Si parlava del colore della luce. Esistono prove con foto intere, ma per questo articolo non è stato possibile aprirne nessuna.
 
-Nel 2025 alcuni ricercatori di Samsung hanno fotografato una tabella di colori con quattro fotocamere di telefoni. Per la stessa luce, i valori non elaborati cambiavano da una fotocamera all’altra. Dopo la conversione in una scala di colori comune, gran parte della differenza era scomparsa. Le impostazioni in kelvin non sono state confrontate.
+Nel 2025 [alcuni ricercatori di Samsung](https://arxiv.org/html/2507.01342v2) hanno fotografato una tabella di colori con quattro fotocamere di due telefoni. Per la stessa luce, i valori non elaborati cambiavano da una fotocamera all’altra. Dopo il bilanciamento del bianco proprio di ogni fotocamera e la conversione in una scala di colori comune, gran parte della differenza era scomparsa. Le impostazioni in kelvin non sono state confrontate.
 
 ## Da provare
 

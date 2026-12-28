@@ -35,9 +35,9 @@ Some flashes can flicker very fast while the opening moves across the sensor (hi
 
 ## What is known about it
 
-In one study, 10 people were photographed in six kinds of light, a built-in flash among them. Viewers found them most attractive with a light in a fabric box (softbox) from above at 45 degrees, and least with one straight overhead. Only the summary was read, and it gives no result for the flash.
+[In one study, 10 people](https://doi.org/10.1097/iop.0000000000002110) were photographed in six kinds of light, a built-in flash among them. Viewers found them most attractive with a light in a fabric box (softbox) from above at 45 degrees, and least with one straight overhead. Only the summary was read, and it gives no result for the flash.
 
-A study of 14 kinds of fish found that flashes had little effect, no more than people being near. Being handled stressed them strongly. In another study, the behaviour of lizards did not change after a flash, but they signalled to each other less often after the sound of a shutter. Only the summaries were read. No controlled study of flash on birds was found.
+[A study of 14 kinds](https://pmc.ncbi.nlm.nih.gov/articles/PMC6345839/) of fish found that flashes had little effect, no more than people being near. Being handled stressed them strongly. [In another study](https://doi.org/10.1093/czoolo/57.1.77), the behaviour of female lizards of one species did not change after a flash, but they signalled to each other less often after the sound of a shutter. Only the summaries were read. No controlled study of flash on birds was found.
 
 ## Things to try
 

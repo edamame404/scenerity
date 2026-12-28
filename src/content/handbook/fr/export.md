@@ -46,7 +46,7 @@ Un écran émet de la lumière, alors que le papier ne fait que la réfléchir. 
 
 ## Ce que les études ont trouvé
 
-Dans un test, plus de 150 personnes ont comparé des copies JPEG de 50 images, enregistrées à toutes les qualités de 1 à 100. Pour la plupart des images, elles n’ont remarqué que 4 à 7 baisses de qualité sur toute l’étendue des réglages. L’article [RAW et JPEG](handbook:raw-and-jpeg) en dit plus sur ce test.
+[Dans un test](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf), plus de 150 personnes ont comparé des copies JPEG de 50 images, enregistrées à toutes les qualités de 1 à 100. Pour la plupart des images, elles n’ont remarqué que 4 à 7 baisses de qualité sur toute l’étendue des réglages. L’article [RAW et JPEG](handbook:raw-and-jpeg) en dit plus sur ce test.
 
 ## À essayer
 

@@ -35,9 +35,9 @@ Certains flashs peuvent émettre une série d’éclairs très rapides pendant q
 
 ## Ce que l’on en sait
 
-Dans une étude, 10 personnes ont été photographiées sous six sortes de lumière, dont un flash intégré. Les observateurs les ont trouvées les plus attirantes avec une lumière placée dans une boîte en tissu (boîte à lumière), en hauteur, à 45 degrés, et les moins attirantes avec une lumière juste au-dessus de la tête. Seul le résumé a été lu, et il ne donne aucun résultat pour le flash.
+[Dans une étude, 10 personnes](https://doi.org/10.1097/iop.0000000000002110) ont été photographiées sous six sortes de lumière, dont un flash intégré. Les observateurs les ont trouvées les plus attirantes avec une lumière placée dans une boîte en tissu (boîte à lumière), en hauteur, à 45 degrés, et les moins attirantes avec une lumière juste au-dessus de la tête. Seul le résumé a été lu, et il ne donne aucun résultat pour le flash.
 
-Une étude sur 14 sortes de poissons a trouvé que les flashs avaient peu d’effet, pas plus que la présence de personnes à proximité. Le fait d’être manipulés les stressait fortement. Dans une autre étude, le comportement de lézards n’a pas changé après un flash, mais ils s’adressaient moins souvent des signaux après le bruit d’un obturateur. Seuls les résumés ont été lus. On n’a trouvé aucune étude contrôlée de l’effet du flash sur les oiseaux.
+[Une étude sur 14 sortes](https://pmc.ncbi.nlm.nih.gov/articles/PMC6345839/) de poissons a trouvé que les flashs avaient peu d’effet, pas plus que la présence de personnes à proximité. Le fait d’être manipulés les stressait fortement. [Dans une autre étude](https://doi.org/10.1093/czoolo/57.1.77), le comportement de lézards femelles d’une même espèce n’a pas changé après un flash, mais elles s’adressaient moins souvent des signaux après le bruit d’un obturateur. Seuls les résumés ont été lus. On n’a trouvé aucune étude contrôlée de l’effet du flash sur les oiseaux.
 
 ## À essayer
 

@@ -36,7 +36,7 @@ Le RAW a aussi ses limites. Là où le capteur était entièrement saturé de lu
 
 ## Ce que les études ont trouvé
 
-Dans une étude sur la qualité du JPEG, plus de 150 personnes ont participé, et chacune des 50 images a été évaluée par 30 d’entre elles. Chaque image a été enregistrée avec 100 réglages de qualité. Pour la plupart des images, les gens n’ont remarqué que 4 à 7 baisses de qualité sur toute l’étendue des réglages. Les pertes se voyaient davantage dans un ciel lisse que dans une texture chargée. Les images étaient montrées sur un grand téléviseur et n’ont pas été retouchées ensuite.
+Dans une [étude sur la qualité du JPEG](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf), plus de 150 personnes ont participé, et chacune des 50 images a été évaluée par 30 d’entre elles. Chaque image a été enregistrée avec 100 réglages de qualité. Pour la plupart des images, les gens n’ont remarqué que 4 à 7 baisses de qualité sur toute l’étendue des réglages. Les pertes se voyaient davantage dans un ciel lisse que dans une texture chargée. Les images étaient montrées sur un grand téléviseur et n’ont pas été retouchées ensuite.
 
 On n’a trouvé aucune étude où des personnes auraient comparé des fichiers RAW retouchés à des JPEG retouchés.
 

@@ -39,13 +39,13 @@ El agua quieta repite lo que hay por encima de ella. Con el horizonte en el medi
 
 El consejo de no poner el horizonte en el medio es antiguo. En 1797, John Thomas Smith propuso dar al cielo alrededor de un tercio o de dos tercios de un paisaje. En 1845, George Field dudó de que eso fuera una ley general.
 
-Un estudio de 2014 se preguntó si la posición del horizonte y la sección áurea influyen en qué fotos de paisaje gustan. Solo se pudo abrir una ficha con su título, así que aquí no se da su resultado.
+[Un estudio de 2014](https://doi.org/10.1016/j.jenvp.2014.01.005) se preguntó si la posición del horizonte y la sección áurea influyen en qué fotos de paisaje gustan. Solo se pudo abrir una ficha con su título, así que aquí no se da su resultado.
 
-Un estudio de 2024 sobre publicidad de viajes cambió la altura del horizonte en imágenes apaisadas. Un horizonte alto aumentaba más las ganas de viajar cuando el viaje era relajante, y uno bajo, cuando suponía un reto. Solo se leyó el resumen, que no dice cuántas personas participaron.
+[Un estudio de 2024](https://doi.org/10.1080/13683500.2023.2247530) sobre publicidad de viajes cambió la altura del horizonte en imágenes apaisadas. Un horizonte alto aumentaba más las ganas de viajar cuando el viaje era relajante, y uno bajo, cuando suponía un reto. Solo se leyó el resumen, que no dice cuántas personas participaron.
 
-En otro estudio, 52 personas valoraron escenas. La posición del horizonte no estuvo entre las características que ayudaban a predecir qué fotos les gustaban.
+[En otro estudio, 52 personas](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full) valoraron escenas. La posición del horizonte no estuvo entre las características que ayudaban a predecir qué fotos les gustaban.
 
-En Melbourne, 35 personas compararon versiones de un cuadro de Monet en las que se había bajado el horizonte del mar. Las que lo tenían más bajo les gustaron más. Los autores lo explican así: en el original, el horizonte coincide con lo alto de un acantilado.
+[En Melbourne, 35 personas](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) compararon versiones de un cuadro de Monet en las que se había bajado el horizonte del mar. Las que lo tenían más bajo les gustaron más. Los autores lo explican así: en el original, el horizonte coincide con lo alto de un acantilado.
 
 ## Para probar
 

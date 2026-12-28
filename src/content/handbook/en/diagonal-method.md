@@ -2,7 +2,7 @@
 
 Draw a line from each corner of the photo so that it cuts the corner exactly in half, at 45°. That gives four lines. The diagonal method suggests putting an important detail, such as an eye or a hand, on one of them.
 
-The Dutch photographer and teacher Edwin Westhoff described it. He had taught the [rule of thirds](handbook:rule-of-thirds) and began to test it on photographs, paintings and etchings.
+The Dutch photographer and teacher Edwin Westhoff described it. He had taught the [rule of thirds](handbook:rule-of-thirds) and [began to test it](https://en.wikipedia.org/wiki/Diagonal_method) on photographs, paintings and etchings.
 
 **Two kinds of diagonal.** A line that joins two opposite corners is the diagonal of the frame. In a square photo it runs at 45° too, so both sets of lines are the same. In a longer frame they part, and the corner to corner lines belong to another method, [dynamic symmetry](handbook:dynamic-symmetry). At 3:2, a line at 45° reaches the opposite long side two thirds of the way along.
 
@@ -23,11 +23,11 @@ The method is about one detail. You choose what matters in the photo, and move t
 
 ## What is known about it
 
-Westhoff reported that important details often lie on these lines, for example eyes and hands in works by Rembrandt. Wikipedia marks the claim about Rembrandt as lacking a source. Westhoff's own articles, from 2007 and 2009, were not read for this page.
+[Westhoff reported](https://en.wikipedia.org/wiki/Diagonal_method) that important details often lie on these lines, for example eyes and hands in works by Rembrandt. Wikipedia marks the claim about Rembrandt as lacking a source. Westhoff's own articles, from 2007 and 2009, were not read for this page.
 
 No independent test of the method was found, and no study that asked people whether they prefer photos made this way. DPReview shows it on two versions from one photo session, which is the author's own judgement.
 
-A related result comes from Berkeley, where people chose between pictures of single objects in different places. They liked the centre most. The 45° lines were not what was tested.
+[A related result](https://palmerlab.berkeley.edu/spatial.html) comes from Berkeley, where people chose between pictures of single objects in different places. They liked the centre most. The 45° lines were not what was tested.
 
 ## Things to try
 

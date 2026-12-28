@@ -34,11 +34,11 @@ Z każdą odciętą częścią znikają piksele. W ramce o bokach dwa razy krót
 
 ## Co wykazały badania
 
-W raporcie z 2011 roku opisano sześć badań, w których ludzie przycinali fotografie. Zarówno eksperci, jak i pozostali robili to w sposób powtarzalny i z przekonaniem. Kadry niektórych osób podobały się bardziej niż kadry innych. Eksperci pracowali dłużej i sprawdzali więcej możliwych kadrów, a mimo to widzowie nie woleli ich wyników. Usunięcie koloru miało niewielki wpływ, natomiast zamiana zdjęć w same czarne i białe plamy mocno przesuwała wybrane kadry. Przeczytano tylko streszczenie (abstrakt).
+[W raporcie z 2011 roku](https://doi.org/10.1068/p6700) opisano sześć badań, w których ludzie przycinali fotografie. Zarówno eksperci, jak i pozostali robili to w sposób powtarzalny i z przekonaniem. Kadry niektórych osób podobały się bardziej niż kadry innych. Eksperci pracowali dłużej i sprawdzali więcej możliwych kadrów, a mimo to widzowie nie woleli ich wyników. Usunięcie koloru miało niewielki wpływ, natomiast zamiana zdjęć w same czarne i białe plamy mocno przesuwała wybrane kadry. Przeczytano tylko streszczenie (abstrakt).
 
-W późniejszej analizie wykorzystano kadry z tej pracy i z pracy pokrewnej, wybrane przez grupy liczące 20, 51, 36 i 38 osób. Ramka miała stałą wielkość, jedną czwartą zdjęcia. Ludzie na ogół wybierali części, które przyciągają wzrok, a to, co przyciągało wzrok, było w nich równo rozłożone wokół środka. Tę równowagę było widać głównie między górą a dołem, a między lewą a prawą stroną prawie wcale. U ekspertów prawidłowość była słabsza.
+[W późniejszej analizie](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) wykorzystano kadry z tej pracy i [z pracy pokrewnej](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801/), wybrane przez grupy liczące 20, 51, 36 i 38 osób. Ramka miała stałą wielkość, jedną czwartą zdjęcia. Ludzie na ogół wybierali części, które przyciągają wzrok, a to, co przyciągało wzrok, było w nich równo rozłożone wokół środka. Tę równowagę było widać głównie między górą a dołem, a między lewą a prawą stroną prawie wcale. U ekspertów prawidłowość była słabsza.
 
-Programy też przycinają. Twitter wycinał kiedyś podglądy zdjęć wokół punktu, na który według jego oprogramowania ludzie spojrzą. W 2021 roku badacze z tej firmy podali, że różne grupy ludzi były przez to traktowane nierówno, i zalecili pozostawienie większej części wyboru użytkownikowi. Tu także przeczytano tylko streszczenie.
+Programy też przycinają. Twitter wycinał kiedyś podglądy zdjęć wokół punktu, na który według jego oprogramowania ludzie spojrzą. W 2021 roku [badacze z tej firmy podali](https://arxiv.org/abs/2105.08667), że różne grupy ludzi były przez to traktowane nierówno, i zalecili pozostawienie większej części wyboru użytkownikowi. Tu także przeczytano tylko streszczenie.
 
 ## Co wypróbować
 

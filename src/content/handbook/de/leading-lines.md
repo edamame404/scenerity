@@ -32,11 +32,11 @@ Nicht jede lange Linie führt zum Motiv. Manche laufen quer durchs Bild und wirk
 
 Es gibt wenige Belege, und sie weisen in zwei Richtungen.
 
-Eine Studie verfolgte die Augenbewegungen von 34 Menschen, während sie Fotos mit Führungslinien betrachteten. Die Linien hatten eine messbare Wirkung darauf, wie viel Aufmerksamkeit die wichtigsten Bildteile bekamen, vor allem wenn es ein klares Motiv gab. Diese Fotos wurden auch länger betrachtet und erhielten höhere Bewertungen für Schönheit und für das Gefühl von Richtung. Für diese Seite wurde nur die Zusammenfassung der Studie (Abstract) gelesen, und darin steht nicht, wie groß die Unterschiede waren.
+Eine Studie verfolgte die [Augenbewegungen von 34 Menschen](https://bop.unibe.ch/JEMR/article/view/11513), während sie Fotos mit Führungslinien betrachteten. Die Linien hatten eine messbare Wirkung darauf, wie viel Aufmerksamkeit die wichtigsten Bildteile bekamen, vor allem wenn es ein klares Motiv gab. Diese Fotos wurden auch länger betrachtet und erhielten höhere Bewertungen für Schönheit und für das Gefühl von Richtung. Für diese Seite wurde nur die Zusammenfassung der Studie (Abstract) gelesen, und darin steht nicht, wie groß die Unterschiede waren.
 
-Eine andere Studie mit 30 Menschen, Fachleuten und Anfängern, prüfte die Vorstellung, dass das Auge in ein Foto eintritt, darin entlangwandert und es wieder verlässt. Keine der beiden Gruppen betrachtete Fotos auf diese Weise. Von dieser Arbeit wurde nur ein kurzer Auszug gelesen.
+[Eine andere Studie mit 30 Menschen](https://soad.kmutt.ac.th/wp-content/uploads/2021/06/2021INTC3.pdf), Fachleuten und Anfängern, prüfte die Vorstellung, dass das Auge in ein Foto eintritt, darin entlangwandert und es wieder verlässt. Keine der beiden Gruppen betrachtete Fotos auf diese Weise. Von dieser Arbeit wurde nur ein kurzer Auszug gelesen.
 
-Andere Arbeiten zeigen, dass Menschen auf Fotos oft auf Gesichter, Personen und Schrift schauen. Und als viele Menschen 68 Fotografien zuschnitten, hielten sie sich konsequenter an die Drittelregel als an Führungslinien.
+[Andere Arbeiten](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html) zeigen, dass Menschen auf Fotos oft auf Gesichter, Personen und Schrift schauen. Und als [viele Menschen 68 Fotografien zuschnitten](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html), hielten sie sich konsequenter an die Drittelregel als an Führungslinien.
 
 ## Zum Ausprobieren
 

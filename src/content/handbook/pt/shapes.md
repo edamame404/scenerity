@@ -33,11 +33,11 @@ Uma foto é plana, por isso o que se vê nela depende de onde a câmera estava.
 
 ## O que os estudos encontraram
 
-Uma revisão de 2022 reuniu 61 estudos sobre formas redondas e angulosas. Em média, as pessoas gostaram moderadamente mais das redondas. O resultado foi claro para desenhos sem significado e para objetos, e incerto para logotipos e letras. Para salas e prédios não foi encontrada nenhuma diferença, e também nenhuma entre especialistas em arquitetura, design e artes.
+[Uma revisão de 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/) reuniu 61 estudos sobre formas redondas e angulosas. Em média, as pessoas gostaram moderadamente mais das redondas. O resultado foi claro para desenhos sem significado e para objetos, e incerto para logotipos e letras. Para salas e prédios não foi encontrada nenhuma diferença, e também nenhuma entre especialistas em arquitetura, design e artes.
 
-Estudos isolados sobre salas e móveis discordam entre si. Em 2022, 198 pessoas avaliaram imagens de salas de estar feitas em computador, e as arredondadas tiveram notas um pouco mais altas de beleza e de quanto agradavam. Em 2025, dois experimentos com imagens de mesas e cadeiras não mostraram uma preferência clara pelas curvas. Em outro, 196 pessoas mobiliaram uma sala de estar virtual e escolheram móveis angulosos com frequência um pouco maior. Deste último artigo, também de 2025, só foi lido o resumo (o abstract).
+Estudos isolados sobre salas e móveis discordam entre si. [Em 2022, 198 pessoas](https://doi.org/10.3389/fpsyg.2022.933344) avaliaram imagens de salas de estar feitas em computador, e as arredondadas tiveram notas um pouco mais altas de beleza e de quanto agradavam. O resumo diz que isso valeu para salas modernas e para mulheres. Em 2025, [dois experimentos com imagens](https://pmc.ncbi.nlm.nih.gov/articles/PMC12099157/) de mesas e cadeiras não mostraram uma preferência clara pelas curvas. [Em outro, 196 pessoas](https://doi.org/10.1038/s41598-025-23543-5) mobiliaram uma sala de estar virtual e escolheram móveis angulosos com frequência um pouco maior. Isso veio principalmente dos homens. Deste último artigo, também de 2025, só foi lido o resumo (o abstract).
 
-Formas redondas e pontudas também combinam com sons. Em um estudo com 917 pessoas, cerca de 72% associaram “bouba” a uma forma redonda e “kiki” a uma pontuda. A associação foi consistente em 17 das 25 línguas testadas.
+Formas redondas e pontudas também combinam com sons. Em [um estudo com 917 pessoas](https://pmc.ncbi.nlm.nih.gov/articles/PMC8591387/), cerca de 72% associaram “bouba” a uma forma redonda e “kiki” a uma pontuda. A associação foi consistente em 17 das 25 línguas testadas.
 
 Esses testes usaram formas, objetos ou salas isolados. Não foi encontrado nenhum estudo sobre o que um assunto redondo ou anguloso faz com uma foto inteira.
 

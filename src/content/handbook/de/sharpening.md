@@ -40,7 +40,7 @@ Viele Kameras schärfen ein JPEG, bevor Sie es zu sehen bekommen. In ihren Menü
 
 ## Was darüber bekannt ist
 
-In einer Studie sahen sich 15 Menschen sechs Bilder an: drei einfache Kanten und drei Szenen. Sie erhöhten den Kontrast entlang der Kanten so weit, wie es ging, ohne dass es für sie nach einem Fehler aussah. Die Antworten von zwei Personen wurden weggelassen, weil sie zu stark schwankten. Die übrigen ließen bei mittelbreiten Lichthöfen am wenigsten zu und bei sehr schmalen oder sehr breiten mehr. Ihre Grenzen unterschieden sich von Mensch zu Mensch stark.
+[In einer Studie](https://www.cl.cam.ac.uk/~rkm38/pdfs/trentacoste12countershading.pdf) sahen sich 15 Menschen sechs Bilder an: drei einfache Kanten und drei Szenen. Sie erhöhten den Kontrast entlang der Kanten so weit, wie es ging, ohne dass es für sie nach einem Fehler aussah. Die Antworten von zwei Personen wurden weggelassen, weil sie zu stark schwankten. Die übrigen ließen bei mittelbreiten Lichthöfen am wenigsten zu und bei sehr schmalen oder sehr breiten mehr. Ihre Grenzen unterschieden sich von Mensch zu Mensch stark.
 
 Die Autoren weisen auch darauf hin, dass ein Lichthof, der zunächst gut aussah, stören kann, sobald das Bild verkleinert oder aus einer anderen Entfernung betrachtet wird. Sie nennen ihr Ergebnis eine Faustregel, bis mehr Bilder getestet sind.
 

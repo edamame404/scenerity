@@ -39,7 +39,7 @@ Un objetivo deja sus propias huellas en la imagen.
 
 El fabricante de objetivos Zeiss escribe que la difracción convierte un punto de luz en un disco. Su ancho en micrómetros (milésimas de milímetro) equivale más o menos al número f: 16 a f/16. Un píxel mide 6 micrómetros de ancho en un sensor de 36 milímetros con 6000 píxeles por fila.
 
-En un estudio de la Universidad de Purdue, 50 personas compararon imágenes de dos escenas con y sin una distorsión de barril añadida. En las dos escenas, 23 personas eligieron casi siempre la versión sin ella, y 5, la curvada. Las otras 22 eligieron de forma distinta en cada escena. El desenfoque cambió las valoraciones más que la curvatura. No se encontró ningún estudio así sobre las esquinas oscuras ni sobre los destellos.
+En un [estudio de la Universidad de Purdue](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf), 50 personas compararon imágenes de dos escenas con y sin una distorsión de barril añadida. En las dos escenas, 23 personas eligieron casi siempre la versión sin ella, y 5, la curvada. Las otras 22 eligieron de forma distinta en cada escena. El desenfoque cambió las valoraciones más que la curvatura. No se encontró ningún estudio así sobre las esquinas oscuras ni sobre los destellos.
 
 En zonas pequeñas de cinco fotos de este sitio no se vieron bordes de color claros. Ninguno de los ajustes registrados aquí pasa de f/11, así que tampoco se muestra una difracción fuerte.
 

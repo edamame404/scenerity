@@ -32,9 +32,9 @@ Uma foto pronta pode ser montada a partir de duas ou mais fotos. Às vezes isso 
 
 ## O que os estudos encontraram
 
-Em dois experimentos, com 22 e 16 pessoas, imagens HDR comprimidas para caber em uma tela comum muitas vezes não foram mais bem avaliadas do que a melhor exposição única. Só foram lidos um relatório curto e a página dos autores na internet. Há mais sobre esse estudo em [alcance dinâmico](handbook:dynamic-range).
+[Em dois experimentos](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf), as pessoas avaliaram imagens HDR e exposições únicas. No primeiro, com 22 pessoas, imagens HDR comprimidas para caber em uma tela comum muitas vezes não foram mais bem avaliadas do que a melhor exposição única. O segundo, com 16 pessoas, não testou imagens comprimidas. Só foram lidos um relatório curto e a página dos autores na internet. Há mais sobre esse estudo em [alcance dinâmico](handbook:dynamic-range).
 
-Um estudo de 2014 perguntou qual versão parecia mais próxima da própria cena. Ele não encontrou evidência estatística de que as pessoas preferissem as imagens HDR comprimidas a uma exposição única, embora elas costumem mostrar mais detalhes. Só o resumo foi lido, e ele não diz quantas pessoas participaram. Os métodos para juntar fotos mudaram desde esses dois estudos.
+[Um estudo de 2014](https://hal.science/hal-01160440) perguntou qual versão parecia mais próxima da própria cena. Ele não encontrou evidência estatística de que as pessoas preferissem as imagens HDR comprimidas a uma exposição única, embora elas costumem mostrar mais detalhes. Só o resumo foi lido, e ele não diz quantas pessoas participaram. Os métodos para juntar fotos mudaram desde esses dois estudos.
 
 ## Para experimentar
 

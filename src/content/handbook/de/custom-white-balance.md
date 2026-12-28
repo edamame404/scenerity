@@ -32,13 +32,13 @@ Eine Farbkarte hat viele Felder mit bekannten Farben. Sie fotografieren sie im s
 - Eine Messung passt zu einem Licht. Sind eine Lampe und ein Fenster im selben Bild ([Mischlicht](handbook:mixed-light)), behält das andere Licht seine Tönung.
 - Auch die Farbe eines Sonnenuntergangs oder einer Kerze wird entfernt. Ein anderer [Weißabgleich](handbook:white-balance) kann sie erhalten.
 
-Mit [RAW-Dateien](handbook:raw-and-jpeg) können Sie die Karte einmal fotografieren und sie später in der Bearbeitung anklicken. Ein JPEG lässt weniger Spielraum. Eine Studie von 2019, hier nur in der Zusammenfassung gelesen, erklärt den Grund: Nach dem Weißabgleich verändert die Kamera die Farben noch einmal, und das lässt sich schwer rückgängig machen.
+Mit [RAW-Dateien](handbook:raw-and-jpeg) können Sie die Karte einmal fotografieren und sie später in der Bearbeitung anklicken. Ein JPEG lässt weniger Spielraum. [Eine Studie von 2019](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html), hier nur in der Zusammenfassung gelesen, erklärt den Grund: Nach dem Weißabgleich verändert die Kamera die Farben noch einmal, und das lässt sich schwer rückgängig machen.
 
 ## Was Studien ergeben haben
 
-In einer Studie von 2025 mit 20 Personen (siehe [Weißabgleich](handbook:white-balance)) wurden Fotos, deren Farbe nach Augenmaß eingestellt war, in 72 Prozent der Durchgänge natürlicher genannt als Fotos, die mit einer Farbkarte korrigiert waren.
+In einer [Studie von 2025 mit 20 Personen](https://arxiv.org/html/2504.05623v2) (siehe [Weißabgleich](handbook:white-balance)) wurden Fotos, deren Farbe nach Augenmaß eingestellt war, in 72 Prozent der Durchgänge natürlicher genannt als Fotos, die mit einer Farbkarte korrigiert waren.
 
-Für eine Studie von 2022 wurden Stücke aus farbigem Silikon mit einer Nikon-Kamera fotografiert. In einem Kasten mit gleichmäßigem Licht (Lichtbox) lagen die Farben nach dem Abgleich mit einer Graukarte weiter von den gemessenen entfernt als ohne sie. Dass die Fotos ohne Karte mit der Automatik gemacht wurden, sagt der Artikel nicht.
+Für [eine Studie von 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) wurden Stücke aus farbigem Silikon mit einer Nikon-Kamera fotografiert. In einem Kasten mit gleichmäßigem Licht (Lichtbox) lagen die Farben nach dem Abgleich mit einer Graukarte weiter von den gemessenen entfernt als ohne sie. Dass die Fotos ohne Karte mit der Automatik gemacht wurden, sagt der Artikel nicht.
 
 ## Zum Ausprobieren
 

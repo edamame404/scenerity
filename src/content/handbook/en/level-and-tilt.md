@@ -40,7 +40,7 @@ Turning also moves every line together. If a shore is level and a wall leans, st
 
 People judge lines that are level or upright more exactly than slanting ones. In tests, errors were two to four times larger at 45 degrees (the oblique effect). This is one reason why a slightly sloping sea is easier to notice than a slightly different slope of a roof.
 
-In one study people preferred Mondrian's paintings with their lines level and upright to the same paintings turned so that the lines slanted.
+[In one study](https://doi.org/10.1068/p2352) people preferred Mondrian's paintings with their lines level and upright to the same paintings turned so that the lines slanted.
 
 No study was found that measured how large a tilt has to be before people see it in a photo. Guides for film makers call 5 to 15 degrees a small tilt and 15 to 45 a medium one. Those numbers come from practice.
 

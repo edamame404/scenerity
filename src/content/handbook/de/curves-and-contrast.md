@@ -34,9 +34,9 @@ Viele Programme haben außerdem je eine eigene Linie für Rot, Grün und Blau. H
 
 ## Was Studien ergeben haben
 
-In einer Studie von 2024 wurde ausgewertet, was 22 Personen bei 499 Fotos von Berglandschaften wählten. Sie ließen sich in drei Gruppen teilen: Eine bevorzugte weniger Kontrast, eine viel mehr, und eine blieb nahe am Original.
+In [einer Studie von 2024](https://www.mdpi.com/2313-433X/10/1/25) wurde ausgewertet, was 22 Personen bei 499 Fotos von Berglandschaften wählten. Sie ließen sich in drei Gruppen teilen: Eine bevorzugte weniger Kontrast, eine viel mehr, und eine blieb nahe am Original.
 
-Zwei ältere Abschlussarbeiten wurden nur als Zusammenfassung gelesen. In der einen, aus dem Jahr 2000, hatte jeder Versuch mindestens 32 Teilnehmende. Bilder mit gleichem Schwarz und Weiß wirkten unterschiedlich kontrastreich, wenn sich ihre mittleren Töne, ihre Farbstärke oder ihre Schärfe unterschieden. Die andere, von 1997, verwendete Drucke von drei Fotos und zwei Geschäftsgrafiken. Ohne das Original zum Vergleich bevorzugten die Leute im Durchschnitt mehr Kontrast. Sobald sie vergleichen konnten, bevorzugten sie weniger, bei den Fotos wie bei den Grafiken. Wie viele Personen teilnahmen, steht in der Zusammenfassung nicht.
+Zwei ältere Abschlussarbeiten wurden nur als Zusammenfassung gelesen. In [der einen, aus dem Jahr 2000](https://repository.rit.edu/theses/2919), hatte jeder Versuch mindestens 32 Teilnehmende. Bilder mit gleichem Schwarz und Weiß wirkten unterschiedlich kontrastreich, wenn sich ihre mittleren Töne, ihre Farbstärke oder ihre Schärfe unterschieden. [Die andere, von 1997](https://repository.rit.edu/theses/2856), verwendete Drucke von drei Fotos und zwei Geschäftsgrafiken. Ohne das Original zum Vergleich bevorzugten die Leute im Durchschnitt mehr Kontrast. Sobald sie vergleichen konnten, bevorzugten sie weniger, bei den Fotos wie bei den Grafiken. Wie viele Personen teilnahmen, steht in der Zusammenfassung nicht.
 
 ## Zum Ausprobieren
 

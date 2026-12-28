@@ -39,11 +39,11 @@ Rama i widok leżą często w bardzo różnych odległościach, więc jedno z ni
 
 Nie znaleziono badania, w którym porównano by tę samą scenę z oknem albo łukiem i bez nich. Trzy inne są bliskie temu pytaniu. Przeczytano tylko ich streszczenia.
 
-W jednym śledzono wzrok ludzi oglądających zdjęcia, na których kompozycja otacza główny obiekt (kadr zamknięty). Na takie zdjęcia patrzono częściej i dłużej, a autorzy twierdzą, że pomaga to skupić się na głównym obiekcie. W streszczeniu nie podano, ile osób wzięło udział ani czy wśród ram były okna i łuki.
+[W jednym śledzono wzrok ludzi](https://doi.org/10.1177/21582440241290629) oglądających zdjęcia, na których kompozycja otacza główny obiekt (kadr zamknięty). Na takie zdjęcia patrzono częściej i dłużej, a autorzy twierdzą, że pomaga to skupić się na głównym obiekcie. W streszczeniu nie podano, ile osób wzięło udział ani czy wśród ram były okna i łuki.
 
-W innym prawdziwą ramę ustawiano w pewnej odległości od zdjęcia. Scena wydawała się 32 badanym głębsza niż bez ramy. W drugim teście 12 osób widziało więcej głębi, gdy rama była przed zdjęciem albo za nim, niż gdy była w tej samej odległości co ono. Ta rama była osobnym przedmiotem, więc łuk na samym zdjęciu pozostaje tu niesprawdzony.
+W innym [prawdziwą ramę ustawiano](https://doi.org/10.3758/s13414-021-02345-7) w pewnej odległości od zdjęcia. Scena wydawała się 32 badanym głębsza niż bez ramy. W drugim teście 12 osób widziało więcej głębi, gdy rama była przed zdjęciem albo za nim, niż gdy była w tej samej odległości co ono. Ta rama była osobnym przedmiotem, więc łuk na samym zdjęciu pozostaje tu niesprawdzony.
 
-W trzecim ustalono, że wzrok szybciej i częściej kieruje się na ostre części zdjęcia niż na rozmyte. Gdy zadaniem było znaleźć obszar ostry albo rozmyty, rozmyty znajdowano szybciej (więcej w artykule o [rozmyciu tła](handbook:blur-and-vignette)).
+[W trzecim ustalono](https://doi.org/10.1037/a0029877), że wzrok szybciej i częściej kieruje się na ostre części zdjęcia niż na rozmyte. Gdy zadaniem było znaleźć obszar ostry albo rozmyty, rozmyty znajdowano szybciej (więcej w artykule o [rozmyciu tła](handbook:blur-and-vignette)).
 
 ## Co wypróbować
 

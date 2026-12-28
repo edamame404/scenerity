@@ -40,9 +40,9 @@ Die Datei mit dem Schwan hat etwa ein Fünftel der Pixel, die diese Kamera aufze
 
 ## Was darüber bekannt ist
 
-2010 sammelten zwei Forschende 68.729 Fotos, die in Verkaufsanzeigen aus dem Raum San Francisco verlinkt waren. Etwa 48 Prozent enthielten noch Kameraangaben und etwa 1,3 Prozent einen Ort. Bei einem Versuch mit einem damaligen Handy führte sie der Ort, der im Foto eines Fahrrads gespeichert war, bis auf etwa einen Meter heran.
+[2010 sammelten zwei Forschende](https://static.usenix.org/events/hotsec10/tech/full_papers/Friedland.pdf) 68.729 Fotos, die in Verkaufsanzeigen aus dem Raum San Francisco verlinkt waren. Etwa 48 Prozent enthielten noch Kameraangaben und etwa 1,3 Prozent einen Ort. Bei einem Versuch mit einem damaligen Handy führte sie der Ort, der im Foto eines Fahrrads gespeichert war, bis auf etwa einen Meter heran.
 
-2019 prüfte die IPTC, die Standards für die Presse festlegt, 16 Websites und Dienste. Einige gaben die Datei mit ihren Angaben zurück, einige behielten einen Teil, einige entfernten sie, und zwei boten keine Kopie zum Prüfen an. Heute kann das anders sein.
+2019 [prüfte die IPTC](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/), die Standards für die Presse festlegt, 16 Websites und Dienste. Einige gaben die Datei mit ihren Angaben zurück, einige behielten einen Teil, einige entfernten sie, und zwei boten keine Kopie zum Prüfen an. Heute kann das anders sein.
 
 Es wurde keine Studie dazu gefunden, ob man schneller fotografieren lernt, wenn man sich die Einstellungen von Fotos ansieht. Die Suche war kurz.
 

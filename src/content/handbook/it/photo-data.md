@@ -40,9 +40,9 @@ Il file del cigno ha circa un quinto dei pixel che questa fotocamera registra. �
 
 ## Che cosa se ne sa
 
-Nel 2010 due ricercatori hanno raccolto 68.729 foto collegate ad annunci di vendita nella zona di San Francisco. Circa il 48 per cento aveva ancora le annotazioni della fotocamera, e circa l’1,3 per cento conteneva un luogo. In una prova con un telefono dell’epoca, il luogo memorizzato nella foto di una bicicletta li ha portati a circa un metro da essa.
+[Nel 2010 due ricercatori](https://static.usenix.org/events/hotsec10/tech/full_papers/Friedland.pdf) hanno raccolto 68.729 foto collegate ad annunci di vendita nella zona di San Francisco. Circa il 48 per cento aveva ancora le annotazioni della fotocamera, e circa l’1,3 per cento conteneva un luogo. In una prova con un telefono dell’epoca, il luogo memorizzato nella foto di una bicicletta li ha portati a circa un metro da essa.
 
-Nel 2019 l’IPTC, l’organizzazione che cura gli standard per la stampa, ha messo alla prova 16 siti e servizi. Alcuni restituivano il file con le sue annotazioni, alcuni ne conservavano una parte, altri le toglievano, e due non offrivano una copia da controllare. Oggi può essere diverso.
+Nel 2019 l’IPTC, l’organizzazione che cura gli standard per la stampa, [ha messo alla prova 16 siti](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/) e servizi. Alcuni restituivano il file con le sue annotazioni, alcuni ne conservavano una parte, altri le toglievano, e due non offrivano una copia da controllare. Oggi può essere diverso.
 
 Non è stato trovato nessuno studio che dica se leggere le impostazioni aiuta a imparare più in fretta la fotografia. La ricerca è stata breve.
 

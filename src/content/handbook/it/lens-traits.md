@@ -39,7 +39,7 @@ Un obiettivo lascia nell’immagine segni suoi.
 
 Il produttore di obiettivi Zeiss scrive che la diffrazione trasforma un punto di luce in un disco. La sua larghezza in micrometri (millesimi di millimetro) corrisponde all’incirca al numero f: 16 a f/16. Un pixel è largo 6 micrometri su un sensore di 36 millimetri con 6000 pixel in fila.
 
-In uno studio della Purdue University, 50 persone hanno confrontato immagini di due scene con e senza una curvatura a barile aggiunta. In tutte e due le scene, 23 persone hanno scelto per lo più la versione senza curvatura e 5 quella curvata. Le altre 22 hanno scelto in modo diverso nelle due scene. La sfocatura ha cambiato i giudizi più della curvatura. Non è stato trovato nessuno studio simile sugli angoli scuri o sui riflessi.
+In [uno studio della Purdue University](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf), 50 persone hanno confrontato immagini di due scene con e senza una curvatura a barile aggiunta. In tutte e due le scene, 23 persone hanno scelto per lo più la versione senza curvatura e 5 quella curvata. Le altre 22 hanno scelto in modo diverso nelle due scene. La sfocatura ha cambiato i giudizi più della curvatura. Non è stato trovato nessuno studio simile sugli angoli scuri o sui riflessi.
 
 In piccole zone di cinque foto di questo sito non si sono visti bordi colorati evidenti. Nessuna impostazione registrata qui va oltre f/11, quindi non viene mostrata nemmeno una diffrazione forte.
 

@@ -35,9 +35,9 @@ Alcuni flash possono lampeggiare molto velocemente mentre la fessura scorre sul 
 
 ## Che cosa se ne sa
 
-In uno studio, 10 persone sono state fotografate con sei tipi di luce, tra cui un flash incorporato. Chi guardava le foto le ha trovate più attraenti con una luce in una scatola di tessuto (softbox) dall’alto a 45 gradi, e meno attraenti con una luce esattamente sopra la testa. È stato letto solo il riassunto, che non riporta alcun risultato per il flash.
+[In uno studio, 10 persone](https://doi.org/10.1097/iop.0000000000002110) sono state fotografate con sei tipi di luce, tra cui un flash incorporato. Chi guardava le foto le ha trovate più attraenti con una luce in una scatola di tessuto (softbox) dall’alto a 45 gradi, e meno attraenti con una luce esattamente sopra la testa. È stato letto solo il riassunto, che non riporta alcun risultato per il flash.
 
-Uno studio su 14 specie di pesci ha trovato che i flash avevano poco effetto, non più della vicinanza delle persone. Essere maneggiati, invece, li stressava molto. In un altro studio il comportamento delle lucertole non è cambiato dopo un flash, ma si scambiavano segnali meno spesso dopo il suono di un otturatore. Sono stati letti solo i riassunti. Non è stato trovato nessuno studio controllato sul flash e gli uccelli.
+[Uno studio su 14 specie](https://pmc.ncbi.nlm.nih.gov/articles/PMC6345839/) di pesci ha trovato che i flash avevano poco effetto, non più della vicinanza delle persone. Essere maneggiati, invece, li stressava molto. [In un altro studio](https://doi.org/10.1093/czoolo/57.1.77) il comportamento delle femmine di una specie di lucertola non è cambiato dopo un flash, ma queste si scambiavano segnali meno spesso dopo il suono di un otturatore. Sono stati letti solo i riassunti. Non è stato trovato nessuno studio controllato sul flash e gli uccelli.
 
 ## Da provare
 

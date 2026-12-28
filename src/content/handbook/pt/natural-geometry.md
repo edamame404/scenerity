@@ -36,13 +36,13 @@ Na matemática, isso pode continuar sem fim. Na natureza, para depois de alguns 
 
 ## O que os estudos encontraram
 
-Os pesquisadores descrevem a quantidade de detalhes finos com um número, a dimensão fractal. Para um contorno, 1 é uma linha lisa, e perto de 2 a linha é tão recortada que quase preenche a superfície. As nuvens medem cerca de 1,3, e as árvores, de 1,28 a 1,9. As fotos daqui não foram medidas.
+Os pesquisadores descrevem a quantidade de detalhes finos com um número, a dimensão fractal. Para um contorno, 1 é uma linha lisa, e perto de 2 a linha é tão recortada que quase preenche a superfície. [As nuvens medem cerca de 1,3](https://doi.org/10.1126/science.216.4542.185), e [as árvores, de 1,28 a 1,9](https://doi.org/10.1038/314731a0). As fotos daqui não foram medidas.
 
-Uma revisão de 2011 descreve um estudo com 220 pessoas, que compararam fotos da natureza, imagens de computador e pinturas. Na maioria das vezes, elas escolheram valores entre 1,3 e 1,5. Com 119 pessoas que olhavam contornos do horizonte tirados de fotos de paisagem, o valor preferido foi 1,3. Alguns dos autores da revisão fizeram eles mesmos esses estudos.
+[Uma revisão de 2011](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00060/full) descreve [um estudo com 220 pessoas](https://doi.org/10.1016/S0097-8493%2803%2900154-7), que compararam fotos da natureza, imagens de computador e pinturas. Na maioria das vezes, elas escolheram valores entre 1,3 e 1,5. Com [119 pessoas que olhavam contornos](https://doi.org/10.1016/j.jenvp.2003.12.004) do horizonte tirados de fotos de paisagem, o valor preferido foi 1,3. Alguns dos autores da revisão fizeram eles mesmos esses estudos.
 
-Um estudo posterior testou fractais que se repetem com exatidão, com 42 e depois com 18 pessoas. A maioria gostou de mais detalhes, até valores perto de 2. Cerca de um quarto do primeiro grupo preferiu menos.
+[Um estudo posterior](https://pmc.ncbi.nlm.nih.gov/articles/PMC4873502/) testou fractais que se repetem com exatidão, com 42 e depois com 18 pessoas. A maioria gostou de mais detalhes, até valores perto de 2. Cerca de um quarto do primeiro grupo preferiu menos.
 
-A revisão também fala de 24 pessoas que fizeram tarefas mentais diante de uma imagem. O estresse delas aumentou menos com um padrão de 1,4. Os autores chamam seus experimentos de preliminares.
+A revisão também fala de [24 pessoas que fizeram tarefas mentais](https://doi.org/10.1162/leon.2006.39.3.245) diante de uma imagem. O estresse delas aumentou menos com um padrão de 1,4. Os autores chamam seus experimentos de preliminares.
 
 Não foi encontrado nenhum estudo sobre se as pessoas gostam do ângulo áureo ou das formas de favo de mel em fotos.
 

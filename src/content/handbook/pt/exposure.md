@@ -49,9 +49,9 @@ Para neve ou areia ao sol, a regra diz f/22. São valores aproximados: uma tabel
 
 ## O que os estudos encontraram
 
-Em um estudo, 24 pessoas classificaram 50 fotos como escuras demais, corretas ou claras demais. As respostas acompanharam a luminosidade média, mais de perto para “claras demais” do que para “escuras demais”. Os autores concluíram que o que está na imagem também importa.
+[Em um estudo, 24 pessoas](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) classificaram 50 fotos como escuras demais, corretas ou claras demais. As respostas acompanharam a luminosidade média, mais de perto para “claras demais” do que para “escuras demais”. Os autores concluíram que o que está na imagem também importa.
 
-Em outro estudo, as pessoas puseram em ordem de preferência cinco exposições de cada uma de 64 cenas. Os autores concluíram que nenhuma luminosidade única serve como meta para todas as cenas. Em um terceiro, voluntários avaliaram fotos de 10 pessoas, cada uma fotografada com cinco exposições. A exposição não fez diferença clara em quanto os rostos pareceram atraentes. O tipo e a posição da luz fizeram. Desses dois últimos, só os resumos foram lidos.
+[Em outro estudo](https://doi.org/10.1117/12.768438), as pessoas puseram em ordem de preferência cinco exposições de cada uma de 64 cenas. Os autores concluíram que nenhuma luminosidade única serve como meta para todas as cenas. [Em um terceiro](https://doi.org/10.1097/iop.0000000000002110), voluntários avaliaram fotos de 10 pessoas, cada uma fotografada com cinco exposições. A exposição não fez diferença clara em quanto os rostos pareceram atraentes. O tipo e a posição da luz fizeram. Desses dois últimos, só os resumos foram lidos.
 
 ## Para experimentar
 

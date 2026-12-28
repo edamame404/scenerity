@@ -32,13 +32,13 @@ Une charte de couleurs porte de nombreuses cases dont les couleurs sont connues.
 - Une mesure convient à une seule lumière. Avec une lampe et une fenêtre dans la même image ([lumières mélangées](handbook:mixed-light)), l’autre lumière garde sa teinte.
 - La couleur d’un coucher de soleil ou d’une bougie est supprimée elle aussi. Une autre [balance des blancs](handbook:white-balance) peut la garder.
 
-Avec des [fichiers RAW](handbook:raw-and-jpeg), vous pouvez photographier la carte une fois et cliquer dessus plus tard, à la retouche. Un JPEG laisse moins de marge. Une étude de 2019, dont seul le résumé a été lu ici, explique pourquoi : après la balance des blancs, l’appareil modifie encore les couleurs, et il est difficile de revenir en arrière.
+Avec des [fichiers RAW](handbook:raw-and-jpeg), vous pouvez photographier la carte une fois et cliquer dessus plus tard, à la retouche. Un JPEG laisse moins de marge. [Une étude de 2019](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html), dont seul le résumé a été lu ici, explique pourquoi : après la balance des blancs, l’appareil modifie encore les couleurs, et il est difficile de revenir en arrière.
 
 ## Ce que les études ont trouvé
 
-Dans une étude de 2025 avec 20 personnes, décrite dans l’article [Balance des blancs](handbook:white-balance), les photos dont la couleur avait été réglée à l’œil ont été jugées plus naturelles que les photos corrigées avec une charte de couleurs dans 72 % des essais.
+Dans [une étude de 2025](https://arxiv.org/html/2504.05623v2) avec 20 personnes, décrite dans l’article [Balance des blancs](handbook:white-balance), les photos dont la couleur avait été réglée à l’œil ont été jugées plus naturelles que les photos corrigées avec une charte de couleurs dans 72 % des essais.
 
-Pour une étude de 2022, des morceaux de silicone coloré ont été photographiés avec un seul appareil Nikon. Dans une boîte à l’éclairage uniforme (cabine à lumière), les couleurs étaient plus éloignées des couleurs mesurées après un étalonnage avec une carte grise que sans carte. L’article ne dit pas que les photos sans carte utilisaient le mode automatique.
+Pour [une étude de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029), des morceaux de silicone coloré ont été photographiés avec un seul appareil Nikon. Dans une boîte à l’éclairage uniforme (cabine à lumière), les couleurs étaient plus éloignées des couleurs mesurées après un étalonnage avec une carte grise que sans carte. L’article ne dit pas que les photos sans carte utilisaient le mode automatique.
 
 ## À essayer
 

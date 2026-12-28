@@ -34,9 +34,9 @@ Ein Planungsprogramm rechnet von einem Sonnenstand von 6 Grad bis zu dem Moment,
 
 ## Was Studien ergeben haben
 
-Forschende maßen das Licht des Himmels in einem dunklen Park und in einer Großstadt, vom Tag bis in die Nacht. Nach Sonnenuntergang verschob sich die Farbe zum Blau und dann wieder zurück zum Rot. Im Park war sie am blauesten, als die Sonne etwa 12 Grad unter dem Horizont stand, in der Stadt bei etwa 6 Grad darunter, denn dort überwogen die Lampen früher.
+[Forschende maßen das Licht](https://www.nature.com/articles/srep26756) des Himmels in einem dunklen Park und in einer Großstadt, vom Tag bis in die Nacht. Nach Sonnenuntergang verschob sich die Farbe zum Blau und dann wieder zurück zum Rot. Im Park war sie am blauesten, als die Sonne etwa 12 Grad unter dem Horizont stand, in der Stadt bei etwa 6 Grad darunter, denn dort überwogen die Lampen früher.
 
-In einem Online-Experiment sahen 2509 Personen eine am Computer erzeugte Stadt oder Naturszene bei wechselndem Licht und Wetter. In beiden wurden Sonnenaufgang und Sonnenuntergang am höchsten geschätzt. Gelesen wurde nur die Zusammenfassung, und die Szenen waren keine Fotografien.
+[In einem Online-Experiment](https://doi.org/10.1016/j.jenvp.2023.101955) sahen 2509 Personen eine am Computer erzeugte Stadt oder Naturszene bei wechselndem Licht und Wetter. In beiden wurden Sonnenaufgang und Sonnenuntergang am höchsten geschätzt. Gelesen wurde nur die Zusammenfassung, und die Szenen waren keine Fotografien.
 
 ## Zum Ausprobieren
 

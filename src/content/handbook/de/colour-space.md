@@ -32,9 +32,9 @@ In einer RAW-Datei ist der Farbraum noch offen. Er wird gewählt, wenn das Foto 
 
 ## Was Studien ergeben haben
 
-In einem Experiment betrachteten 9 Menschen glatte graue und farbige Muster in einer Virtual-Reality-Brille. Je dunkler das Muster war, desto mehr Bit waren nötig, bis die Streifen verschwanden. Für Grau in sRGB zeigt das Diagramm der Arbeit etwa 7,7 Bit beim hellsten Muster und etwa 9,6 beim dunkelsten.
+[In einem Experiment betrachteten 9 Menschen](https://www.cl.cam.ac.uk/~gd355/publications/hvei19_paper.pdf) glatte graue und farbige Muster in einer Virtual-Reality-Brille. Je dunkler das Muster war, desto mehr Bit waren nötig, bis die Streifen verschwanden. Für Grau in sRGB zeigt das Diagramm der Arbeit etwa 7,7 Bit beim hellsten Muster und etwa 9,6 beim dunkelsten.
 
-In einem anderen bewerteten 23 Menschen, die wussten, wie solche Streifen aussehen, 86 kurze Videoclips, alle mit 8 Bit. Die Bewertungen deckten den größten Teil der Skala zwischen unsichtbar und nicht anzusehen ab.
+[In einem anderen bewerteten 23 Menschen](https://arxiv.org/abs/2102.00079), die wussten, wie solche Streifen aussehen, 86 kurze Videoclips, alle mit 8 Bit. Die Bewertungen deckten den größten Teil der Skala zwischen unsichtbar und nicht anzusehen ab.
 
 In keinem der beiden Experimente wurden unbewegte Fotos verwendet. Es wurde keine Studie gefunden, die dieselben Fotos in sRGB und Adobe RGB verglichen hat.
 

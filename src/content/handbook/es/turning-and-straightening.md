@@ -41,9 +41,9 @@ Voltear una foto como en un espejo cambia la izquierda por la derecha. Tampoco c
 
 ## Qué encontraron los estudios
 
-**Enderezar.** En un estudio de 2014, 50 personas compararon 40 fotos con versiones que un programa había girado, estirado o las dos cosas para ponerlas verticales. Eligieron la versión corregida en el 75 o el 80 % de los casos, según cómo se hubieran recortado las dos. La preferencia era más fuerte cuando la corrección incluía un giro. En unas pocas fotos no la había o iba en sentido contrario. Los autores pusieron a prueba su propio programa.
+**Enderezar.** [En un estudio de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), 50 personas compararon 40 fotos con versiones que un programa había girado, estirado o las dos cosas para ponerlas verticales. Eligieron la versión corregida en el 75 o el 80 % de los casos, según cómo se hubieran recortado las dos. La preferencia era más fuerte cuando la corrección incluía un giro. En unas pocas fotos no la había o iba en sentido contrario. Los autores pusieron a prueba su propio programa.
 
-**Voltear.** Otro estudio usó retratos y fotos de grupo de la España y el Irán del siglo XIX, cada uno tal como era y volteado. Cuando 75 personas valoraron las imágenes de una en una, el sentido no influyó.
+**Voltear.** [Otro estudio usó retratos](https://discovery.ucl.ac.uk/id/eprint/1503492/1/Chahboun%20et%20al%202016%20Reading%20and%20writing%20direction%20effects%20on%20the%20aesthetic%20appreciation%20of%20photographs.pdf) y fotos de grupo de la España y el Irán del siglo XIX, cada uno tal como era y volteado. Cuando 75 personas valoraron las imágenes de una en una, el sentido no influyó.
 
 Después, 68 personas eligieron entre las dos formas, puestas una al lado de la otra. Los lectores españoles, que leen de izquierda a derecha, eligieron la versión en la que la imagen va en ese sentido en el 58 % de los casos. Los lectores marroquíes, que leen árabe de derecha a izquierda, la eligieron en el 44 %, y este segundo resultado es menos seguro.
 

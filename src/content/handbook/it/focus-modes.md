@@ -40,7 +40,7 @@ Una messa a fuoco sbagliata non si può spostare dopo. Aumentare la nitidezza re
 
 ## Che cosa se ne sa
 
-Le descrizioni di questo articolo vengono dai manuali dei produttori, che dicono per che cosa è stata pensata ogni modalità. Non è stato trovato nessuno studio indipendente che confronti quante volte le due modalità sbagliano quando il soggetto si muove. Un fotografo ha provato una Nikon Z8 su una mira ottica ferma, con circa dieci foto per modalità, e ha visto poca differenza di nitidezza tra mettere a fuoco una volta e seguire. Il risultato dipende dalla fotocamera, dall’obiettivo, dalla luce e dalla velocità del soggetto.
+Le descrizioni di questo articolo vengono dai manuali dei produttori, che dicono per che cosa è stata pensata ogni modalità. Non è stato trovato nessuno studio indipendente che confronti quante volte le due modalità sbagliano quando il soggetto si muove. Un fotografo [ha provato una Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) su una mira ottica ferma, con circa dieci foto per modalità, e ha visto poca differenza di nitidezza tra mettere a fuoco una volta e seguire. Il risultato dipende dalla fotocamera, dall’obiettivo, dalla luce e dalla velocità del soggetto.
 
 ## Da provare
 

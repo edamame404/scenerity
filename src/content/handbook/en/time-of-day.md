@@ -34,9 +34,9 @@ One planning tool counts from a sun 6 degrees up to the moment it touches the ho
 
 ## What studies found
 
-Researchers measured the light coming from the sky in a dark park and in a large city, from day into night. The colour moved towards blue after sunset and then back towards red. In the park it was bluest with the sun about 12 degrees below the horizon, in the city at about 6 degrees below, where lamps took over sooner.
+[Researchers measured the light](https://www.nature.com/articles/srep26756) coming from the sky in a dark park and in a large city, from day into night. The colour moved towards blue after sunset and then back towards red. In the park it was bluest with the sun about 12 degrees below the horizon, in the city at about 6 degrees below, where lamps took over sooner.
 
-In an online experiment 2,509 people saw a computer-made city or natural scene under changing light and weather. Sunrise and sunset were valued most in both. Only the summary was read, and the scenes were not photographs.
+[In an online experiment](https://doi.org/10.1016/j.jenvp.2023.101955) 2,509 people saw a computer-made city or natural scene under changing light and weather. Sunrise and sunset were valued most in both. Only the summary was read, and the scenes were not photographs.
 
 ## Things to try
 

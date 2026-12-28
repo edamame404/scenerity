@@ -34,9 +34,9 @@ Un outil de planification la compte à partir d’un soleil à 6 degrés de haut
 
 ## Ce que les études ont trouvé
 
-Des chercheurs ont mesuré la lumière qui vient du ciel dans un parc sombre et dans une grande ville, du jour à la nuit. Après le coucher du soleil, la couleur a glissé vers le bleu, puis est revenue vers le rouge. Dans le parc, elle était la plus bleue quand le soleil était à environ 12 degrés sous l’horizon ; en ville, à environ 6 degrés, car les lampes y prenaient le relais plus tôt.
+[Des chercheurs ont mesuré la lumière](https://www.nature.com/articles/srep26756) qui vient du ciel dans un parc sombre et dans une grande ville, du jour à la nuit. Après le coucher du soleil, la couleur a glissé vers le bleu, puis est revenue vers le rouge. Dans le parc, elle était la plus bleue quand le soleil était à environ 12 degrés sous l’horizon ; en ville, à environ 6 degrés, car les lampes y prenaient le relais plus tôt.
 
-Dans une expérience en ligne, 2 509 personnes ont vu une ville ou une scène naturelle créée par ordinateur, avec une lumière et une météo changeantes. Dans les deux, le lever et le coucher du soleil ont été les plus appréciés. Seul le résumé a été lu, et les scènes n’étaient pas des photographies.
+[Dans une expérience en ligne](https://doi.org/10.1016/j.jenvp.2023.101955), 2 509 personnes ont vu une ville ou une scène naturelle créée par ordinateur, avec une lumière et une météo changeantes. Dans les deux, le lever et le coucher du soleil ont été les plus appréciés. Seul le résumé a été lu, et les scènes n’étaient pas des photographies.
 
 ## À essayer
 

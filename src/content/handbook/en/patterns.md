@@ -42,11 +42,11 @@ A fine regular pattern, such as cloth, a mesh or a distant facade, can clash wit
 
 ## What studies found
 
-In an online study, 421 people chose between pairs of pictures of neatly arranged objects. Both order and complexity affected what they liked. In a second part with 84 of them, tidy and simple pictures were rated as more soothing, tidy and complex ones as more fascinating. People differed in how often they chose the tidier picture. Only a summary was read here.
+In [an online study](https://elinevg.github.io/publications/2021_PACA_NeatlyOrganized.html), 421 people chose between pairs of pictures of neatly arranged objects. Both order and complexity affected what they liked. In a second part with 84 of them, tidy and simple pictures were rated as more soothing, tidy and complex ones as more fascinating. People differed in how often they chose the tidier picture. Only a summary was read here.
 
-A review of brain studies reports that plain repetition gives a somewhat weaker response than [mirror symmetry](handbook:symmetry). These were abstract patterns.
+[A review of brain studies](https://www.mdpi.com/2073-8994/6/4/975/htm) reports that plain repetition gives a somewhat weaker response than [mirror symmetry](handbook:symmetry). These were abstract patterns.
 
-In search tests, a thing that differs in one simple feature, such as colour or direction, is found about equally fast among few or many others. People there were told what to look for.
+[In search tests](https://doi.org/10.1016/0010-0285%2880%2990005-5), a thing that differs in one simple feature, such as colour or direction, is found about equally fast among few or many others. People there were told what to look for.
 
 No study was found that tested even or uneven rhythm, or a broken pattern, in photographs.
 

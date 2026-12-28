@@ -24,9 +24,9 @@ Pośrodku kadru miejsca po obu stronach jest tyle samo. Tuż przy krawędzi praw
 
 Nazwa sięga 1797 roku, kiedy John Thomas Smith pisał o dzieleniu pejzażu na jedną trzecią i dwie trzecie. Miał na myśli powierzchnie, na przykład niebo i ląd. W 1845 roku George Field odpowiedział, że to „nie daje ogólnego prawa”.
 
-Badacze z Berkeley prosili ludzi, żeby wybierali między obrazkami pojedynczych przedmiotów umieszczonych w różnych miejscach. Przecięcia linii nie były ulubionym miejscem. Był nim środek, i to dla każdego z badanych przedmiotów. Gdy przedmiot znajdował się poza środkiem, badani woleli, żeby był zwrócony do wnętrza kadru. W teście z 2023 roku, na zdjęciach z jednym przedmiotem, 117 osób porównywało środek z dwoma miejscami na liniach trójpodziału i w 64% odpowiedzi za najprzyjemniejszy uznano środek.
+[Badacze z Berkeley](https://doi.org/10.1167/14.10.367) prosili ludzi, żeby wybierali między obrazkami pojedynczych przedmiotów umieszczonych w różnych miejscach. Przecięcia linii nie były ulubionym miejscem. Był nim środek, i to dla każdego z badanych przedmiotów. Gdy przedmiot znajdował się poza środkiem, badani woleli, żeby był zwrócony do wnętrza kadru. W [teście z 2023 roku](https://fanglue.github.io/papers/AsiaPoster.pdf), na zdjęciach z jednym przedmiotem, 117 osób porównywało środek z dwoma miejscami na liniach trójpodziału i w 64% odpowiedzi za najprzyjemniejszy uznano środek.
 
-W badaniu wysoko ocenianych fotografii i obrazów z 2014 roku stwierdzono, że zasada odgrywa „tylko niewielką rolę, jeśli w ogóle jakąkolwiek”. Inny raport wskazuje w przeciwną stronę: gdy wiele osób kadrowało 68 fotografii, trzymały się trójpodziału bardziej konsekwentnie niż dwóch innych wskazówek. W streszczeniu raportu nie podano, jak to liczono.
+W [badaniu wysoko ocenianych fotografii](https://uniklinikum-jena.de/anatomie1_media/Inhalte/AmirshahiARTP2014-font-1.pdf) i obrazów z 2014 roku stwierdzono, że zasada odgrywa „tylko niewielką rolę, jeśli w ogóle jakąkolwiek”. [Inny raport](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html) wskazuje w przeciwną stronę: gdy wiele osób kadrowało 68 fotografii, trzymały się trójpodziału bardziej konsekwentnie niż dwóch innych wskazówek. W streszczeniu raportu nie podano, jak to liczono.
 
 ## Co wypróbować
 

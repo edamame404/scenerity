@@ -34,11 +34,11 @@ Pusta nie musi znaczyć biała ani gładka. Ciemna ściana albo miękkie chmury 
 
 ## Co wykazały badania
 
-Gdy ludzie wybierali między kilkoma wielkościami rzeczy w kadrze, małe rzeczy podobały im się małe, z większą ilością miejsca wokół, a duże rzeczy duże. Więcej o tym jest w artykule [Jak duży jest główny motyw](handbook:subject-size).
+Gdy [ludzie wybierali między kilkoma wielkościami](https://lirias.kuleuven.be/retrieve/173050) rzeczy w kadrze, małe rzeczy podobały im się małe, z większą ilością miejsca wokół, a duże rzeczy duże. Więcej o tym jest w artykule [Jak duży jest główny motyw](handbook:subject-size).
 
-W innym badaniu pokazano 30 osobom szare wzory komputerowe, od prostych do złożonych. Średnio najbardziej podobała się umiarkowana złożoność. Średnia ukrywała dwie grupy: 20 osobom wzory podobały się tym mniej, im bardziej były złożone, a 10 osobom odwrotnie, tym bardziej. Były to same wzory, bez fotografii i bez głównego motywu.
+[W innym badaniu](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) pokazano 30 osobom szare wzory komputerowe, od prostych do złożonych. Średnio najbardziej podobała się umiarkowana złożoność. Średnia ukrywała dwie grupy: 20 osobom wzory podobały się tym mniej, im bardziej były złożone, a 10 osobom odwrotnie, tym bardziej. Były to same wzory, bez fotografii i bez głównego motywu.
 
-W trzecim badaniu osoby zaproszone przez internet przycinały 68 fotografii. Wypełnienie kadru głównym motywem szło w parze z wybieranymi przez nie kadrami, ale autorzy nie uznali tego za rozstrzygające. Przeczytano tylko streszczenie tego raportu.
+W trzecim badaniu osoby zaproszone przez internet [przycinały 68 fotografii](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html). Wypełnienie kadru głównym motywem szło w parze z wybieranymi przez nie kadrami, ale autorzy nie uznali tego za rozstrzygające. Przeczytano tylko streszczenie tego raportu.
 
 ## Co wypróbować
 

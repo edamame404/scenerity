@@ -35,11 +35,11 @@ Program wybiera według koloru i nie wie, czym jest dana rzecz. Zmiana czerwieni
 
 ## Co o tym wiadomo
 
-W badaniu z 1995 roku dziesięć osób oceniało zdjęcia naturalnych scen ze zmienionymi kolorami. Przy przesuwaniu barw oceny jakości i naturalności spadały, gdy tylko kolory odchodziły od oryginału. Siła kolorów miała mniejsze znaczenie. Badani nieco woleli wersje bardziej kolorowe, choć wydawały im się one trochę nienaturalne.
+W [badaniu z 1995 roku](https://doi.org/10.1117/12.207555) dziesięć osób oceniało zdjęcia naturalnych scen ze zmienionymi kolorami. Przy przesuwaniu barw oceny jakości i naturalności spadały, gdy tylko kolory odchodziły od oryginału. Siła kolorów miała mniejsze znaczenie. Badani nieco woleli wersje bardziej kolorowe, choć wydawały im się one trochę nienaturalne.
 
-W drugim badaniu z tego samego roku stwierdzono taką samą rozbieżność między tym, co się podoba, a tym, co wygląda naturalnie. Malała, gdy obrazy były ciemniejsze. W trzecim, z 1997 roku, ludzie znowu woleli trochę więcej koloru niż w oryginale.
+W [drugim badaniu z tego samego roku](https://doi.org/10.2352/cic.1995.3.1.art00037) stwierdzono taką samą rozbieżność między tym, co się podoba, a tym, co wygląda naturalnie. Malała, gdy obrazy były ciemniejsze. [W trzecim, z 1997 roku](https://pure.tue.nl/ws/files/1539825/621989.pdf), ludzie znowu woleli trochę więcej koloru niż w oryginale.
 
-W badaniu z 2023 roku oceniano codzienne zdjęcia w pełnym kolorze, w szarościach i z połową koloru. Zdjęcia przyjemne uznano za najprzyjemniejsze w pełnym kolorze. Nieprzyjemne oceniono gorzej w kolorze niż w szarościach, ale w pełnym kolorze lepiej niż z jego połową.
+W [badaniu z 2023 roku](https://doi.org/10.3758/s13423-023-02357-4) oceniano codzienne zdjęcia w pełnym kolorze, w szarościach i z połową koloru. Zdjęcia przyjemne uznano za najprzyjemniejsze w pełnym kolorze. Nieprzyjemne oceniono gorzej w kolorze niż w szarościach, ale w pełnym kolorze lepiej niż z jego połową.
 
 Z tych czterech badań przeczytano tylko streszczenia. Nie ma w nich mowy o presetach ani o zabarwianiu cieni.
 

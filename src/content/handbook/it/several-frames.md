@@ -32,9 +32,9 @@ Una foto finita può essere composta da due o più scatti. A volte lo vedi subit
 
 ## Che cosa è emerso dagli studi
 
-In due esperimenti, con 22 e 16 persone, le immagini HDR compresse per adattarle a uno schermo normale spesso non hanno avuto valutazioni più alte della migliore esposizione singola. Sono stati letti solo un breve resoconto e la pagina web degli autori. Di questo studio si parla anche in [Gamma dinamica](handbook:dynamic-range).
+[In due esperimenti](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf) le persone hanno valutato immagini HDR ed esposizioni singole. Nel primo, con 22 persone, le immagini HDR compresse per adattarle a uno schermo normale spesso non hanno avuto valutazioni più alte della migliore esposizione singola. Il secondo, con 16 persone, non ha messo alla prova immagini compresse. Sono stati letti solo un breve resoconto e la pagina web degli autori. Di questo studio si parla anche in [Gamma dinamica](handbook:dynamic-range).
 
-Uno studio del 2014 ha chiesto quale versione somigliasse di più alla scena reale. Non ha trovato prove statistiche che le persone preferissero le immagini HDR compresse a un’esposizione singola, anche se le prime di solito mostrano più dettagli. È stato letto solo il riassunto, che non dice quante persone hanno partecipato. Dopo entrambi gli studi i metodi per unire gli scatti sono cambiati.
+[Uno studio del 2014](https://hal.science/hal-01160440) ha chiesto quale versione somigliasse di più alla scena reale. Non ha trovato prove statistiche che le persone preferissero le immagini HDR compresse a un’esposizione singola, anche se le prime di solito mostrano più dettagli. È stato letto solo il riassunto, che non dice quante persone hanno partecipato. Dopo entrambi gli studi i metodi per unire gli scatti sono cambiati.
 
 ## Da provare
 

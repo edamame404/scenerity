@@ -47,11 +47,11 @@ Put the subject in front of something much brighter, such as the sky, and set th
 
 ## What studies found
 
-In one study eight students watched for animals or vehicles in photos that flashed by, and eight others simply looked at the same photos. When the target was given more contrast and its background less, it was noticed and looked at more often. The opposite change had little effect. With eight more students, a change of contrast away from any object drew the eye too, but less than the objects did.
+[In one study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3758209/) eight students watched for animals or vehicles in photos that flashed by, and eight others simply looked at the same photos. When the target was given more contrast and its background less, it was noticed and looked at more often. The opposite change had little effect. With eight more students, a change of contrast away from any object drew the eye too, but less than the objects did.
 
-In another, pictures were shown for about a thirtieth of a second, and the task was to spot an animal or food. Taking the colour away changed the average result very little. Some people became slightly less accurate, and food took slightly longer.
+[In another](https://doi.org/10.1016/s0042-6989%2800%2900083-3), pictures were shown to people and monkeys for about a thirtieth of a second, and the task was to spot an animal or food. Taking the colour away changed the average result very little. Some people became slightly less accurate, and food took slightly longer.
 
-A third found that eyes go sooner and more often to sharp parts of a photo than to blurred ones. When the task was to find a sharp or a blurred area, the blurred one was found faster (more in [added blur](handbook:blur-and-vignette)). Only the summaries of the last two were read, and they do not say how many people took part.
+[A third](https://doi.org/10.1037/a0029877) found that eyes go sooner and more often to sharp parts of a photo than to blurred ones. When the task was to find a sharp or a blurred area, the blurred one was found faster (more in [added blur](handbook:blur-and-vignette)). Only the summaries of the last two were read, and they do not say how many people took part.
 
 ## Things to try
 

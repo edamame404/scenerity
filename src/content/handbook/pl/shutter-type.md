@@ -40,9 +40,9 @@ Wiele lamp jaśnieje i ciemnieje 100 albo 120 razy na sekundę (migotanie świat
 
 ## Co o tym wiadomo
 
-Producenci rzadko podają, jak długo trwa odczyt. Astronomowie zmierzyli od około 14 do 39 tysięcznych sekundy w 11 typach kamer wideo. Aparatów fotograficznych nie sprawdzano, a przeczytano tylko wersję sprzed recenzji naukowej.
+Producenci rzadko podają, jak długo trwa odczyt. [Astronomowie zmierzyli](https://arxiv.org/abs/2608.28304) od około 14 do 39 tysięcznych sekundy w 11 typach kamer wideo. Aparatów fotograficznych nie sprawdzano, a przeczytano tylko wersję sprzed recenzji naukowej.
 
-W badaniu na Purdue University 50 osób porównywało nieruchome obrazy, z których część pochylono o około 4 do 12 stopni, jakby aparat się obrócił. Przy takim samym rozmyciu obraz bardziej pochylony często oceniano niżej. Efekt był słabszy w scenie z wieloma zakrzywionymi krawędziami. Nie znaleziono badania o wygiętych łopatach ani o najmniejszym pochyleniu, jakie ludzie zauważają.
+W [badaniu na Purdue University](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf) 50 osób porównywało nieruchome obrazy, z których część pochylono o około 4 do 12 stopni, jakby aparat się obrócił. Przy takim samym rozmyciu obraz bardziej pochylony często oceniano niżej. Efekt był słabszy w scenie z wieloma zakrzywionymi krawędziami. Nie znaleziono badania o wygiętych łopatach ani o najmniejszym pochyleniu, jakie ludzie zauważają.
 
 ## Co wypróbować
 

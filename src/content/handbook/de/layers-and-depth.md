@@ -46,9 +46,9 @@ Eine Tiefenkarte ist ein Bild, in dem jeder Punkt für eine Entfernung steht, zu
 
 ## Was Studien ergeben haben
 
-In einer Studie verglichen Menschen zwei Flächen auf einem einfarbigen Hintergrund. Die mit weniger Kontrast wirkte weiter entfernt, auch wenn ihre Größe das Gegenteil nahelegte. Beim Betrachten mit einem Auge schienen die Flächen weiter auseinanderzuliegen als mit beiden. Gelesen wurde nur die Zusammenfassung, und die Zahl der Teilnehmenden steht dort nicht.
+[In einer Studie](https://doi.org/10.1016/0042-6989%2894%2990116-3) verglichen Menschen zwei Flächen auf einem einfarbigen Hintergrund. Die mit weniger Kontrast wirkte weiter entfernt, auch wenn ihre Größe das Gegenteil nahelegte. Beim Betrachten mit einem Auge schienen die Flächen weiter auseinanderzuliegen als mit beiden. Gelesen wurde nur die Zusammenfassung, und die Zahl der Teilnehmenden steht dort nicht.
 
-In einer anderen verglichen 10 Personen Scheiben mit Punkten oder einer Blattstruktur, und in den meisten Vergleichen wirkten die mit mehr Kontrast näher. Danach verglichen 11 Personen verschiedene Fassungen von zwei Fotoausschnitten. Kräftigere helle Bereiche ergaben mehr Tiefe, bei Änderungen in den dunklen Teilen zeigte sich kein solcher Zusammenhang. Das sind kleine Gruppen und einfache Bilder.
+In einer anderen [verglichen 10 Personen Scheiben](https://www.cl.cam.ac.uk/~rkm38/pdfs/rempel11rc.pdf) mit Punkten oder einer Blattstruktur, und in den meisten Vergleichen wirkten die mit mehr Kontrast näher. Danach verglichen 11 Personen verschiedene Fassungen von zwei Fotoausschnitten. Kräftigere helle Bereiche ergaben mehr Tiefe, bei Änderungen in den dunklen Teilen zeigte sich kein solcher Zusammenhang. Das sind kleine Gruppen und einfache Bilder.
 
 Es wurde keine Studie gefunden, die prüft, ob Menschen Fotos mit drei Ebenen bevorzugen.
 

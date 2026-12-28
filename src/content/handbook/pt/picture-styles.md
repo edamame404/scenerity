@@ -39,9 +39,9 @@ Algumas câmeras acrescentam efeitos além do estilo. Na Fujifilm X-T5, o Color 
 
 Dois estudos contaram o que aconteceu no Flickr com fotos que tinham filtros. Esses filtros são efeitos de um aplicativo de celular, parecidos com os estilos de imagem.
 
-No primeiro, com 7,6 milhões de fotos, as que tinham filtro tiveram 21% mais chance de ser vistas e 45% mais chance de receber um comentário. Só foi lido o resumo no blog do Flickr.
+No primeiro, [com 7,6 milhões de fotos](https://doi.org/10.1609/icwsm.v9i1.14622), as que tinham filtro tiveram 21% mais chance de ser vistas e 45% mais chance de receber um comentário. Só foi lido o resumo no blog do Flickr.
 
-No segundo, com 4,9 milhões de fotos, as fotos de pessoas com filtro receberam mais visualizações, comentários e favoritos. As fotos de comida com filtro receberam mais visualizações. Cenas naturais e fotos com pouca luz tiveram mais resposta sem filtro. Só foram lidas partes do artigo. Os autores dizem que os dados deles não podem mostrar se os filtros foram a causa.
+No segundo, [com 4,9 milhões de fotos](https://cdn.aaai.org/ojs/3211/3211-28-6260-1-10-20190531.pdf), as fotos de pessoas com filtro receberam mais visualizações, comentários e favoritos. As fotos de comida com filtro receberam mais visualizações. Cenas naturais e fotos com pouca luz tiveram mais resposta sem filtro. Só foram lidas partes do artigo. Os autores dizem que os dados deles não podem mostrar se os filtros foram a causa.
 
 Uma busca feita para este artigo não encontrou nenhum estudo que comparasse os estilos prontos das câmeras.
 

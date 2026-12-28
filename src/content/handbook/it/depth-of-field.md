@@ -37,9 +37,9 @@ Un ritaglio o una stampa grande mostrano una sfocatura che uno schermo piccolo n
 
 ## Che cosa è emerso dagli studi
 
-Quando le persone guardavano foto con parti nitide e parti sfocate, i loro occhi andavano prima e più spesso su quelle nitide. Quando il compito era trovare una zona nitida o una sfocata, quella sfocata veniva trovata più in fretta. Di questo studio è stato letto solo il riassunto, che non dice quante persone hanno partecipato.
+[Quando le persone guardavano foto](https://doi.org/10.1037/a0029877) con parti nitide e parti sfocate, i loro occhi andavano prima e più spesso su quelle nitide. Quando il compito era trovare una zona nitida o una sfocata, quella sfocata veniva trovata più in fretta. Di questo studio è stato letto solo il riassunto, che non dice quante persone hanno partecipato.
 
-In un altro studio, una forte sfocatura faceva sembrare più vicino un edificio segnato nell’immagine di una città. Hanno partecipato dieci persone, e sono state contate le risposte di sette. Quando la sfocatura cambiava solo da sinistra a destra, l’effetto era molto più piccolo.
+In [un altro studio](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/), una forte sfocatura faceva sembrare più vicino un edificio segnato nell’immagine di una città. Hanno partecipato dieci persone, e sono state contate le risposte di sette. Quando la sfocatura cambiava solo da sinistra a destra, l’effetto era molto più piccolo.
 
 ## Da provare
 

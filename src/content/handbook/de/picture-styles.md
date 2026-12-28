@@ -39,9 +39,9 @@ Manche Kameras bieten neben dem Stil weitere Effekte an. An der Fujifilm X-T5 er
 
 Zwei Studien zählten aus, wie es Flickr-Fotos mit Filtern erging. Gemeint sind Effekte in einer Handy-App, die Bildstilen ähneln.
 
-In der ersten, mit 7,6 Millionen Fotos, war die Wahrscheinlichkeit, angesehen zu werden, bei Fotos mit Filter 21 Prozent höher und die Wahrscheinlichkeit eines Kommentars 45 Prozent höher. Gelesen wurde nur die Zusammenfassung im Flickr-Blog.
+In [der ersten, mit 7,6 Millionen Fotos](https://doi.org/10.1609/icwsm.v9i1.14622), war die Wahrscheinlichkeit, angesehen zu werden, bei Fotos mit Filter 21 Prozent höher und die Wahrscheinlichkeit eines Kommentars 45 Prozent höher. Gelesen wurde nur die Zusammenfassung im Flickr-Blog.
 
-In der zweiten, mit 4,9 Millionen Fotos, bekamen Fotos von Menschen mit Filter mehr Aufrufe, Kommentare und Favoriten. Fotos von Essen mit Filter bekamen mehr Aufrufe. Naturszenen und Fotos bei wenig Licht fanden ohne Filter mehr Resonanz. Von der Arbeit wurden nur Teile gelesen. Die Autoren schreiben, ihre Daten könnten nicht zeigen, ob die Filter die Ursache waren.
+In [der zweiten, mit 4,9 Millionen Fotos](https://cdn.aaai.org/ojs/3211/3211-28-6260-1-10-20190531.pdf), bekamen Fotos von Menschen mit Filter mehr Aufrufe, Kommentare und Favoriten. Fotos von Essen mit Filter bekamen mehr Aufrufe. Naturszenen und Fotos bei wenig Licht fanden ohne Filter mehr Resonanz. Von der Arbeit wurden nur Teile gelesen. Die Autoren schreiben, ihre Daten könnten nicht zeigen, ob die Filter die Ursache waren.
 
 Bei der Suche für diesen Artikel wurde keine Studie gefunden, die die fertigen Stile von Kameras verglichen hat.
 

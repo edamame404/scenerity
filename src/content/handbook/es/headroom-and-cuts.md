@@ -40,9 +40,9 @@ La regla se refiere a personas que se reconocen como enteras. Una foto de una ma
 
 No se ha encontrado ningún estudio que pusiera a prueba el espacio sobre la cabeza, ni que comparase los cortes en las articulaciones con los cortes entre ellas. Las dos cosas vienen de la enseñanza y de la práctica.
 
-Dos estudios examinaron retratos recortados por otros motivos. En uno, 83 estudiantes vieron caras cortadas por la frente o por la barbilla, y después recordaron una parte de la cara mayor que la que se les había mostrado. Entre los 41 que respondieron antes de medio minuto, el efecto fue más fuerte en la frente. Entre los otros 42, que respondieron más tarde, no hubo esa diferencia.
+Dos estudios examinaron retratos recortados por otros motivos. [En uno, 83 estudiantes](https://research.sabanciuniv.edu/id/eprint/34272/1/Boundary_Extension_in_Face_Processing.pdf) vieron caras cortadas por la frente o por la barbilla, y después recordaron una parte de la cara mayor que la que se les había mostrado. Entre los 41 que respondieron antes de medio minuto, el efecto fue más fuerte en la frente. Entre los otros 42, que respondieron más tarde, no hubo esa diferencia.
 
-En el otro, 61 estudiantes, 32 mujeres y 29 hombres, recortaron cada uno un retrato propio de medio cuerpo para una red profesional inventada. En los recortes de los hombres, la cara ocupaba una parte mayor de la altura visible de la figura que en los de las mujeres: de media, un 58 % frente a un 51 %. El estudio no preguntó qué recorte les parece mejor a los demás.
+[En el otro, 61 estudiantes](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.02295/full), 32 mujeres y 29 hombres, recortaron cada uno un retrato propio de medio cuerpo para una red profesional inventada. En los recortes de los hombres, la cara ocupaba una parte mayor de la altura visible de la figura que en los de las mujeres: de media, un 58 % frente a un 51 %. El estudio no preguntó qué recorte les parece mejor a los demás.
 
 ## Para probar
 

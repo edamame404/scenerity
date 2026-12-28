@@ -29,11 +29,11 @@ Portrait photographers have names for where the main lamp stands. Straight ahead
 
 ## What studies found
 
-In a study with computer-made surfaces, people judged the same surface as clearly rougher when the light came in at a lower angle.
+In [a study with computer-made surfaces](https://pmc.ncbi.nlm.nih.gov/articles/PMC2761220/), people judged the same surface as clearly rougher when the light came in at a lower angle.
 
-In another study, lighting that differed between the two halves of a face made its shape look deeper, and more so as the light moved to the side. The faces were computer models.
+In [another study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055865), lighting that differed between the two halves of a face made its shape look deeper, and more so as the light moved to the side. The faces were computer models.
 
-A third one photographed 10 people in six kinds of light and let volunteers rate them. Of the six, a lamp 45 degrees above gave the highest ratings and one straight overhead the lowest. The rating was about attractiveness. Only the summaries of these three studies were read here.
+[A third one](https://doi.org/10.1097/IOP.0000000000002110) photographed 10 people in six kinds of light and let volunteers rate them. Of the six, a lamp 45 degrees above gave the highest ratings and one straight overhead the lowest. The rating was about attractiveness. Only the summaries of these three studies were read here.
 
 ## Things to try
 

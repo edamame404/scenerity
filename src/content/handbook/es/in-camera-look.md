@@ -40,11 +40,11 @@ Un [archivo RAW](handbook:raw-and-jpeg) deja muchas de estas decisiones para des
 
 ## Qué se sabe de ello
 
-En un experimento, 37 personas juzgaron imágenes con ruido añadido y versiones alisadas por ordenador. Lo que más pesó en su opinión sobre la calidad fue la falta de nitidez. Con una de las imágenes, diez de ellas prefirieron la versión con ruido a dos alisadas, sobre todo porque estas se veían borrosas.
+[En un experimento, 37 personas](https://new.eurasip.org/Proceedings/Eusipco/Eusipco2006/papers/1568981855.pdf) juzgaron imágenes con ruido añadido y versiones alisadas por ordenador. Lo que más pesó en su opinión sobre la calidad fue la falta de nitidez. Diez de ellas volvieron a mirar una de las imágenes. Como grupo, tendieron a preferir la versión con ruido a dos alisadas, sobre todo porque estas se veían borrosas.
 
-En otro, 86 respuestas de estudiantes no mostraron ninguna diferencia clara entre cinco maneras de alisar una foto en blanco y negro. Es posible que algunas personas entendieran mal la escala.
+[En otro, 86 respuestas](https://arxiv.org/abs/2012.10472) de estudiantes no mostraron ninguna diferencia clara entre cinco maneras de alisar una foto en blanco y negro. Es posible que algunas personas entendieran mal la escala.
 
-En una tesis sobre fotos de teléfono editadas en contraste, Claridad y nitidez, las preferencias cambiaron según la persona y la imagen, y ninguna edición fue claramente la preferida. Solo se pudo leer su resumen.
+En [una tesis sobre fotos de teléfono](https://repository.rit.edu/theses/10237) editadas en contraste, Claridad y nitidez, las preferencias cambiaron según la persona y la imagen, y ninguna edición fue claramente la preferida. Solo se pudo leer su resumen.
 
 No se encontró ningún estudio que comparara los ajustes de las propias cámaras.
 

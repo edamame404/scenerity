@@ -32,7 +32,7 @@ Size matters too. A photo that looks clear on a phone can show shake on a large 
 
 ## What is known about it
 
-The standard that camera makers use for their "stops" of stabilisation measures the camera on a shaking machine. Its authors recorded the shake of many people to build that movement. They note that shake differs between people, and even for one person from one situation to another. The result is judged for a photo of postcard size, so an enlarged photo may gain less than the number in the brochure. The edition read for this article is from 2014, and a newer one exists.
+The standard that camera makers use for their "stops" of stabilisation measures the camera on a shaking machine. Its authors [recorded the shake of many people](https://www.cipa.jp/image-stabilization/documents_e/DC-X011-2014_E.pdf) to build that movement. They note that shake differs between people, and even for one person from one situation to another. The result is judged for a photo of postcard size, so an enlarged photo may gain less than the number in the brochure. The edition read for this article is from 2014, and a newer one exists.
 
 ## Things to try
 

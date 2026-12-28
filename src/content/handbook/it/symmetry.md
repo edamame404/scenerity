@@ -31,21 +31,21 @@ Una forma può anche ripetersi girando intorno a un punto, come i petali di un f
 
 ## Che cosa è emerso dagli studi
 
-Una rassegna del 2014 riferisce che le persone colgono la simmetria a specchio più facilmente delle forme che si ripetono girando o spostandosi. Un asse verticale si nota più facilmente di uno orizzontale. Di solito le persone preferiscono i motivi astratti simmetrici a quelli casuali.
+[Una rassegna del 2014](https://www.mdpi.com/2073-8994/6/4/975/htm) riferisce che le persone colgono la simmetria a specchio più facilmente delle forme che si ripetono girando o spostandosi. Un asse verticale si nota più facilmente di uno orizzontale. Di solito le persone preferiscono i motivi astratti simmetrici a quelli casuali.
 
-Con le fotografie i risultati sono contrastanti. Nel 2024, 100 studenti hanno valutato la bellezza di immagini originali e di versioni rese simmetriche:
+Con le fotografie i risultati sono contrastanti. [Nel 2024, 100 studenti](https://www.mdpi.com/2073-8994/16/11/1478) hanno valutato la bellezza di immagini originali e di versioni rese simmetriche:
 
-- Le forme astratte piacevano di più quando erano simmetriche.
+- Le forme astratte piacevano di più quando erano simmetriche. Le macchie di colore sfocate piacevano di più com’erano.
 - I paesaggi piacevano di più com’erano. È stata la differenza più grande dello studio.
 - Per i fiori e i volti non c’era una differenza chiara.
 
-Uno studio precedente con 42 studenti dava lo stesso risultato per forme, paesaggi e fiori, ma lì i volti piacevano di più quando erano simmetrici.
+[Uno studio precedente con 42 studenti](https://doi.org/10.7717/peerj.7078) dava lo stesso risultato per forme, paesaggi e fiori, ma lì i volti piacevano di più quando erano simmetrici.
 
-In una seconda prova del 2024, 49 persone hanno smistato rapidamente immagini e parole. Lì la simmetria era associata a parole piacevoli anche per i paesaggi. Tutti questi paesaggi erano specchiati da sinistra a destra, quindi questi studi non riguardano i riflessi in un lago.
+In [una seconda prova del 2024](https://www.mdpi.com/2073-8994/16/11/1478), 49 persone hanno smistato rapidamente immagini e parole. Lì la simmetria era associata a parole piacevoli anche per i paesaggi. Tutti questi paesaggi erano specchiati da sinistra a destra, quindi questi studi non riguardano i riflessi in un lago.
 
-Anche i gusti sono diversi. In una prova con motivi disegnati al computer e 18 persone, due terzi hanno dato valutazioni molto più alte a quelli speculari. Per gli altri la simmetria non faceva differenza.
+Anche i gusti sono diversi. [In una prova con 18 persone](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2016.00210/full) su motivi disegnati al computer, due terzi hanno dato valutazioni molto più alte a quelli speculari quando i motivi erano semplici. Quando i motivi si ripetevano su molti livelli, a queste persone piacevano anche quelli senza simmetria speculare. Per gli altri la simmetria non faceva differenza.
 
-Nel 2026, 1001 persone hanno valutato foto di composizioni floreali giapponesi (ikebana). In Germania, nel Regno Unito e negli Stati Uniti, quelle che sembravano più simmetriche venivano anche giudicate più belle. In Giappone questo legame era vicino allo zero. L’articolo non è ancora stato controllato da altri scienziati (è un preprint), e ne è stato letto solo il riassunto.
+[Nel 2026, 1001 persone](https://doi.org/10.21203/rs.3.rs-11400599/v2) hanno valutato foto di composizioni floreali giapponesi (ikebana). In Germania, nel Regno Unito e negli Stati Uniti, quelle che sembravano più simmetriche venivano anche giudicate più belle. In Giappone questo legame era vicino allo zero. L’articolo non è ancora stato controllato da altri scienziati (è un preprint), e ne è stato letto solo il riassunto.
 
 ## Da provare
 

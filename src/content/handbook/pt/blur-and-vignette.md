@@ -32,9 +32,9 @@ Em geral, é possível ajustar o tamanho, a forma e a suavidade da transição. 
 
 ## O que se sabe sobre isso
 
-O olhar e o desfoque foram estudados com fotografias. Em um artigo de 2013, as pessoas olharam mais cedo e mais vezes para um lugar nítido do que para um desfocado, mesmo quando lhes pediam que olhassem igualmente para os dois. Quando a tarefa era encontrar um lugar nítido ou desfocado, elas achavam o desfocado mais depressa. Os autores concluem que isso depende do que a pessoa está procurando. Aqui foi lido só o resumo, e ele não informa o número de pessoas.
+O olhar e o desfoque foram estudados com fotografias. Em [um artigo de 2013](https://doi.org/10.1037/a0029877), as pessoas olharam mais cedo e mais vezes para um lugar nítido do que para um desfocado, mesmo quando lhes pediam que olhassem igualmente para os dois. Quando a tarefa era encontrar um lugar nítido ou desfocado, elas achavam o desfocado mais depressa. Os autores concluem que isso depende do que a pessoa está procurando. Aqui foi lido só o resumo, e ele não informa o número de pessoas.
 
-O modo de câmera para celular citado acima foi testado por seus criadores com 6 pessoas e 64 imagens. Todas o preferiram aos dois métodos mais antigos do teste.
+O modo de câmera para celular citado acima foi [testado por seus criadores](https://ar5iv.labs.arxiv.org/html/1806.04171) com 6 pessoas e 64 imagens. Todas o preferiram aos dois métodos mais antigos do teste.
 
 Sobre os cantos mais escuros, não foi encontrado nenhum estudo que medisse para onde as pessoas olham. O conselho de que a vinheta leva o olhar para o meio vem da prática.
 

@@ -38,9 +38,9 @@ También puedes dejar oscura una forma oscura contra un cielo claro y usar una s
 
 ## Qué encontraron los estudios
 
-Un estudio hizo dos experimentos con 10 imágenes, uno con 22 personas y otro con 16. Las imágenes HDR comprimidas para una pantalla corriente a menudo no se valoraron mejor que la mejor exposición única. Las que se mostraron con su rango amplio en una pantalla HDR especial se valoraron más que las vistas en una corriente. Solo se leyeron la página web de los autores y un breve resumen en otro artículo.
+[Un estudio](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf) hizo dos experimentos con 10 imágenes, uno con 22 personas y otro con 16. Las imágenes HDR comprimidas para una pantalla corriente a menudo no se valoraron mejor que la mejor exposición única. Las que se mostraron con su rango amplio en una pantalla HDR especial se valoraron más que las vistas en una corriente. Solo se leyeron la página web de los autores y un breve resumen en otro artículo.
 
-Ese otro artículo, de 2008, probó 14 formas de comprimir en tres escenas con 20 personas. Al juzgar lo natural que parecía el resultado, las formas que tratan igual toda la imagen a menudo salieron mejor paradas que las que trabajan zona por zona. En un estudio anterior con 14 personas, las que trabajan zona por zona mostraron más detalle en las partes claras. Desde entonces, las cámaras y los teléfonos han cambiado.
+[Ese otro artículo, de 2008](https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf), probó 14 formas de comprimir en tres escenas con 20 personas. Al juzgar la calidad del resultado, las formas que tratan igual toda la imagen a menudo salieron mejor paradas que las que trabajan zona por zona. En [un estudio anterior con 14 personas](https://doi.org/10.1117/12.587782), las que trabajan zona por zona mostraron más detalle en las partes claras. Desde entonces, las cámaras y los teléfonos han cambiado.
 
 ## Para probar
 

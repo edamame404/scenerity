@@ -42,7 +42,7 @@ Compensation is an instruction, and another setting has to carry it out.
 
 ## What studies found
 
-In a study with 24 people, 10 scenes were each photographed at five brightness levels. Scenes with strong light behind the subject were called correct least often. What the same study found about average brightness is in [exposure](handbook:exposure).
+In [a study with 24 people](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf), 10 scenes were each photographed at five brightness levels. Scenes with strong light behind the subject were called correct least often. What the same study found about average brightness is in [exposure](handbook:exposure).
 
 ## Things to try
 

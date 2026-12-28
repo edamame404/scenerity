@@ -37,9 +37,9 @@ En modo automático, las fotos de un mismo lugar pueden tener colores distintos.
 
 ## Qué encontraron los estudios
 
-En un estudio de 2025 con fotos de teléfono, 20 personas compararon parejas. Una versión estaba corregida con una carta de color. En la otra, quien hizo la foto había ajustado el color a ojo, para que pareciera natural y cercano a lo que se veía. En el 72 % de las comparaciones se eligió como más natural la versión del fotógrafo. Las 100 fotos se escogieron entre aquellas en las que las dos versiones más se diferenciaban.
+En [un estudio de 2025](https://arxiv.org/html/2504.05623v2) con fotos de teléfono, 20 personas compararon parejas. Una versión estaba corregida con una carta de color. En la otra, quien hizo la foto había ajustado el color a ojo, para que pareciera natural y cercano a lo que se veía. En el 72 % de las comparaciones se eligió como más natural la versión del fotógrafo. Las 100 fotos se escogieron entre aquellas en las que las dos versiones más se diferenciaban.
 
-En un estudio anterior sobre fotos con [luz interior y exterior a la vez](handbook:mixed-light), 39 personas prefirieron en su mayoría la versión corregida para la luz exterior, que dejaba cálida la luz interior.
+[En un estudio anterior](https://openaccess.thecvf.com/content_cvpr_2016/papers/Cheng_Two_Illuminant_Estimation_CVPR_2016_paper.pdf) sobre fotos con [luz interior y exterior a la vez](handbook:mixed-light), 39 personas prefirieron en su mayoría la versión corregida para la luz exterior, que dejaba cálida la luz interior.
 
 ## Para probar
 

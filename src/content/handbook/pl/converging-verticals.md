@@ -38,11 +38,11 @@ Aparat przechylony na bok przechyla wszystkie linie o ten sam kąt ([poziom i pr
 
 ## Co o tym wiadomo
 
-W badaniu z 2014 roku 50 osób porównywało 40 zdjęć z wersjami, które program ustawił pionowo. Wyprostowaną wersję wybierano w 75 lub 80% porównań, zależnie od tego, jak przycięto obie. W przypadku kilku zdjęć oryginał podobał się tak samo albo bardziej. Program stworzyli sami autorzy badania, a poziomował on także przechylone zdjęcia. Nie znaleziono badania, które sprawdzałoby same pochylone ściany.
+W [badaniu z 2014 roku](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf) 50 osób porównywało 40 zdjęć z wersjami, które program ustawił pionowo. Wyprostowaną wersję wybierano w 75 lub 80% porównań, zależnie od tego, jak przycięto obie. W przypadku kilku zdjęć oryginał podobał się tak samo albo bardziej. Program stworzyli sami autorzy badania, a poziomował on także przechylone zdjęcia. Nie znaleziono badania, które sprawdzałoby same pochylone ściany.
 
-Pewien historyk opisuje, jak malarze Zachodu zachowywali równoległość ścian i jak wielu ludzi w XIX wieku zaprzeczało, że widzi, jak ściany się zbiegają.
+[Pewien historyk opisuje](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf), jak malarze Zachodu zachowywali równoległość ścian i jak wielu ludzi w XIX wieku zaprzeczało, że widzi, jak ściany się zbiegają.
 
-Połóż obok siebie dwa identyczne zdjęcia Krzywej Wieży w Pizie, a prawa wieża wyda się bardziej pochylona. Troje badaczy wzroku wyjaśnia to tak: spodziewamy się, że wieże widziane z dołu będą się zbiegać, więc dwie, które pozostają równoległe, wyglądają, jakby się rozchodziły. Autorzy nie wspominają o żadnym teście z udziałem widzów.
+Połóż obok siebie dwa identyczne zdjęcia Krzywej Wieży w Pizie, a prawa wieża wyda się bardziej pochylona. [Troje badaczy wzroku](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) wyjaśnia to tak: spodziewamy się, że wieże widziane z dołu będą się zbiegać, więc dwie, które pozostają równoległe, wyglądają, jakby się rozchodziły. Autorzy nie wspominają o żadnym teście z udziałem widzów.
 
 ## Co wypróbować
 

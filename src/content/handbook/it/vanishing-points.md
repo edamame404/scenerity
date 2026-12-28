@@ -46,9 +46,9 @@ Una cosa puntata verso la fotocamera sembra più corta della stessa cosa vista d
 
 ## Che cosa è emerso dagli studi
 
-Uno studio ha usato 115 foto con un punto di fuga e le registrazioni di dove guardavano le persone. Lo sguardo era attirato dalla zona intorno al punto. In un esempio, una scritta nella foto attirava di più gli occhi. L’articolo non dice quante persone hanno partecipato.
+[Uno studio ha usato 115 foto](https://arxiv.org/abs/1505.03578) con un punto di fuga e le registrazioni di dove guardavano le persone. Lo sguardo era attirato dalla zona intorno al punto. In un esempio, una scritta nella foto attirava di più gli occhi. L’articolo non dice quante persone hanno partecipato.
 
-Un secondo articolo, di due degli stessi autori, riportava un risultato simile con 10 persone che guardavano liberamente le foto e 14 che cercavano una lettera. In seguito uno degli autori lo ha ritirato, scrivendo che c’era un problema grave nelle argomentazioni e nei risultati.
+[Un secondo articolo](https://arxiv.org/abs/1512.01722), di due degli stessi autori, riportava un risultato simile con 10 persone che guardavano liberamente le foto e 14 che cercavano una lettera. In seguito uno degli autori lo ha ritirato, scrivendo che c’era un problema grave nelle argomentazioni e nei risultati.
 
 Non è stato trovato nessuno studio che abbia verificato se una foto piace di più quando ha un punto di fuga.
 

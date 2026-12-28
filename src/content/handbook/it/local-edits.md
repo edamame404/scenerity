@@ -40,9 +40,9 @@ Lo stesso strumento può coprire un filo, un cartello o una persona. Il programm
 
 ## Che cosa è emerso dagli studi
 
-In un laboratorio, 120 persone hanno visto una foto accanto a una copia in cui un oggetto era stato schiarito o scurito dentro una maschera. Sapevano di quale oggetto si trattava. In media bastava una modifica di circa un quarto di stop per avere tre risposte giuste su quattro. Uno stop è il doppio o la metà della luce. Con gli oggetti chiari e con quelli dalla superficie molto ricca di trama si notavano modifiche più piccole.
+[In un laboratorio, 120 persone](https://arxiv.org/abs/1912.06433) hanno visto una foto accanto a una copia in cui un oggetto era stato schiarito o scurito dentro una maschera. Sapevano di quale oggetto si trattava. In media bastava una modifica di circa un quarto di stop per avere tre risposte giuste su quattro. Uno stop è il doppio o la metà della luce. Con gli oggetti chiari e con quelli dalla superficie molto ricca di trama si notavano modifiche più piccole.
 
-In uno studio online, 707 persone hanno guardato foto di scene reali, alcune con cose tolte, aggiunte o cambiate, e hanno detto per ognuna se era stata alterata. Hanno risposto bene per il 66 per cento delle foto, mentre tirando a indovinare si arriverebbe al 50. Quando avevano detto di sì, indicavano il punto giusto nel 45 per cento dei casi, mentre il caso darebbe il 24.
+In [uno studio online](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514174/), 707 persone hanno guardato foto di scene reali, alcune con cose tolte, aggiunte o cambiate, e hanno detto per ognuna se era stata alterata. Hanno risposto bene per il 66 per cento delle foto, mentre tirando a indovinare si arriverebbe al 50. Quando avevano detto di sì, indicavano il punto giusto nel 45 per cento dei casi, mentre il caso darebbe il 24.
 
 Non è stato trovato nessuno studio che misuri quanto deve essere morbido il bordo di una maschera perché le persone smettano di vederlo.
 

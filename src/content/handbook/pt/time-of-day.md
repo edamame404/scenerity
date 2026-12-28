@@ -34,9 +34,9 @@ Uma ferramenta de planejamento conta desde o sol a 6 graus de altura até o mome
 
 ## O que os estudos encontraram
 
-Pesquisadores mediram a luz que vem do céu em um parque escuro e em uma cidade grande, do dia até a noite. A cor foi em direção ao azul depois do pôr do sol e depois voltou em direção ao vermelho. No parque, ela foi mais azul com o sol cerca de 12 graus abaixo do horizonte; na cidade, a cerca de 6 graus abaixo, onde as lâmpadas passaram a dominar mais cedo.
+[Pesquisadores mediram a luz](https://www.nature.com/articles/srep26756) que vem do céu em um parque escuro e em uma cidade grande, do dia até a noite. A cor foi em direção ao azul depois do pôr do sol e depois voltou em direção ao vermelho. No parque, ela foi mais azul com o sol cerca de 12 graus abaixo do horizonte; na cidade, a cerca de 6 graus abaixo, onde as lâmpadas passaram a dominar mais cedo.
 
-Em um experimento on-line, 2.509 pessoas viram uma cidade ou uma paisagem natural feitas por computador, com a luz e as condições do tempo mudando. O nascer e o pôr do sol foram os mais valorizados nas duas. Só o resumo foi lido, e as cenas não eram fotografias.
+[Em um experimento on-line](https://doi.org/10.1016/j.jenvp.2023.101955), 2.509 pessoas viram uma cidade ou uma paisagem natural feitas por computador, com a luz e as condições do tempo mudando. O nascer e o pôr do sol foram os mais valorizados nas duas. Só o resumo foi lido, e as cenas não eram fotografias.
 
 ## Para experimentar
 

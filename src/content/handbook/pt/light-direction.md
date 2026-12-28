@@ -29,11 +29,11 @@ Os fotógrafos de retrato têm nomes para o lugar da lâmpada principal. Bem na 
 
 ## O que os estudos encontraram
 
-Em um estudo com superfícies criadas no computador, a mesma superfície foi considerada claramente mais áspera quando a luz chegava em um ângulo mais baixo.
+Em um [estudo com superfícies criadas no computador](https://pmc.ncbi.nlm.nih.gov/articles/PMC2761220/), a mesma superfície foi considerada claramente mais áspera quando a luz chegava em um ângulo mais baixo.
 
-Em outro estudo, uma iluminação diferente em cada metade do rosto fez a forma dele parecer mais profunda, e isso aumentava à medida que a luz ia para o lado. Os rostos eram modelos de computador.
+Em [outro estudo](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055865), uma iluminação diferente em cada metade do rosto fez a forma dele parecer mais profunda, e isso aumentava à medida que a luz ia para o lado. Os rostos eram modelos de computador.
 
-Um terceiro fotografou 10 pessoas em seis tipos de luz e pediu a voluntários que dessem notas a elas. Dos seis, uma lâmpada a 45 graus acima recebeu as notas mais altas, e uma bem em cima da cabeça, as mais baixas. A nota era para a atratividade. Desses três estudos, só os resumos foram lidos aqui.
+[Um terceiro](https://doi.org/10.1097/IOP.0000000000002110) fotografou 10 pessoas em seis tipos de luz e pediu a voluntários que dessem notas a elas. Dos seis, uma lâmpada a 45 graus acima recebeu as notas mais altas, e uma bem em cima da cabeça, as mais baixas. A nota era para a atratividade. Desses três estudos, só os resumos foram lidos aqui.
 
 ## Para experimentar
 

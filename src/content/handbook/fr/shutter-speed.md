@@ -35,9 +35,9 @@ On ne connaît sur ce site aucune photo faite de l’une de ces façons. La suiv
 
 ## Ce que les études ont trouvé
 
-Une photo fixe peut donner une impression de mouvement. Dans trois expériences avec 77 personnes (certaines ont été écartées des résultats), les participants ont regardé des photos de personnes, d’animaux et de véhicules se déplaçant dans un sens. Ensuite, ils voyaient plus souvent des points mobiles dériver dans l’autre sens, comme après avoir regardé un vrai mouvement. L’étude n’a pas comparé des photos figées à des photos floues.
+Une photo fixe peut donner une impression de mouvement. Dans [trois expériences avec 77 personnes](https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_huk_boroditsky2008.pdf) (certaines ont été écartées des résultats), les participants ont regardé des photos de personnes, d’animaux et de véhicules se déplaçant dans un sens. Ensuite, ils voyaient plus souvent des points mobiles dériver dans l’autre sens, comme après avoir regardé un vrai mouvement. L’étude n’a pas comparé des photos figées à des photos floues.
 
-Dans une étude avec un jeu de course, 49 personnes ont joué avec et sans flou de mouvement ajouté, puis ont évalué la vitesse. Le flou n’a pas clairement changé la vitesse ressentie. Dans un petit test de laboratoire avec trois personnes, un motif mobile flou paraissait plus rapide qu’un motif net. Dans des dessins, les objets avec des lignes de vitesse ont été jugés plus rapides que les objets sans ces lignes, dans des expériences avec 25 et 30 personnes.
+Dans une étude avec [un jeu de course](https://people.csail.mit.edu/lavanya/PDF/sharanetal13_MIG.pdf), 49 personnes ont joué avec et sans flou de mouvement ajouté, puis ont évalué la vitesse. Le flou n’a pas clairement changé la vitesse ressentie. Dans [un petit test de laboratoire](https://pmc.ncbi.nlm.nih.gov/articles/PMC2792706/) avec trois personnes, un motif mobile flou paraissait plus rapide qu’un motif net. Dans des dessins, les objets avec des lignes de vitesse ont été jugés plus rapides que les objets sans ces lignes, dans des [expériences avec 25 et 30 personnes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11720975/).
 
 On n’a trouvé aucune étude qui teste si ce flou fait paraître une photo fixe plus rapide.
 

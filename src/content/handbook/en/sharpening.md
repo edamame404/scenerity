@@ -40,7 +40,7 @@ Many cameras sharpen a JPEG before you see it. Their menus have a setting for th
 
 ## What is known about it
 
-In one study 15 people looked at six pictures: three plain edges and three scenes. They raised the contrast along the edges as far as they could before it looked like a flaw to them. The answers of two people were left out because they varied too much. The others tolerated the least with halos of medium width, and more with very thin or very wide ones. Their limits differed a lot from person to person.
+[In one study](https://www.cl.cam.ac.uk/~rkm38/pdfs/trentacoste12countershading.pdf) 15 people looked at six pictures: three plain edges and three scenes. They raised the contrast along the edges as far as they could before it looked like a flaw to them. The answers of two people were left out because they varied too much. The others tolerated the least with halos of medium width, and more with very thin or very wide ones. Their limits differed a lot from person to person.
 
 The authors also point out that a halo which looked fine can become disturbing when the picture is made smaller or is seen from another distance. They call their result a rule of thumb until more pictures are tested.
 

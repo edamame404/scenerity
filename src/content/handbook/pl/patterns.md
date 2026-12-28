@@ -42,11 +42,11 @@ Drobny, regularny wzór, na przykład tkanina, siatka albo odległa fasada, moż
 
 ## Co wykazały badania
 
-W badaniu internetowym 421 osób wybierało z par obrazków przedstawiających starannie ułożone przedmioty. Na to, co się podobało, wpływały i porządek, i złożoność. W drugiej części, z udziałem 84 z tych osób, obrazki uporządkowane i proste oceniano jako bardziej kojące, a uporządkowane i złożone jako bardziej fascynujące. Badani różnili się tym, jak często wybierali obrazek bardziej uporządkowany. Przeczytano tu tylko streszczenie.
+W [badaniu internetowym](https://elinevg.github.io/publications/2021_PACA_NeatlyOrganized.html) 421 osób wybierało z par obrazków przedstawiających starannie ułożone przedmioty. Na to, co się podobało, wpływały i porządek, i złożoność. W drugiej części, z udziałem 84 z tych osób, obrazki uporządkowane i proste oceniano jako bardziej kojące, a uporządkowane i złożone jako bardziej fascynujące. Badani różnili się tym, jak często wybierali obrazek bardziej uporządkowany. Przeczytano tu tylko streszczenie.
 
-Przegląd badań mózgu podaje, że zwykłe powtórzenie wywołuje nieco słabszą reakcję niż [symetria osiowa](handbook:symmetry). Były to wzory abstrakcyjne.
+[Przegląd badań mózgu](https://www.mdpi.com/2073-8994/6/4/975/htm) podaje, że zwykłe powtórzenie wywołuje nieco słabszą reakcję niż [symetria osiowa](handbook:symmetry). Były to wzory abstrakcyjne.
 
-W testach wyszukiwania rzecz, która różni się jedną prostą cechą, na przykład kolorem lub kierunkiem, znajduje się mniej więcej równie szybko wśród niewielu i wśród wielu innych. Uczestnikom mówiono, czego mają szukać.
+[W testach wyszukiwania](https://doi.org/10.1016/0010-0285%2880%2990005-5) rzecz, która różni się jedną prostą cechą, na przykład kolorem lub kierunkiem, znajduje się mniej więcej równie szybko wśród niewielu i wśród wielu innych. Uczestnikom mówiono, czego mają szukać.
 
 Nie znaleziono badania, które sprawdzałoby na fotografiach równy lub nierówny rytm albo przerwany wzór.
 

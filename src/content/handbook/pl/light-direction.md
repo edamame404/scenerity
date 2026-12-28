@@ -29,11 +29,11 @@ Fotografowie portretowi mają nazwy na położenie głównej lampy. Gdy stoi na 
 
 ## Co wykazały badania
 
-W badaniu z powierzchniami wygenerowanymi komputerowo ludzie oceniali tę samą powierzchnię jako wyraźnie bardziej chropowatą, gdy światło padało pod mniejszym kątem.
+W [badaniu z powierzchniami wygenerowanymi komputerowo](https://pmc.ncbi.nlm.nih.gov/articles/PMC2761220/) ludzie oceniali tę samą powierzchnię jako wyraźnie bardziej chropowatą, gdy światło padało pod mniejszym kątem.
 
-W innym badaniu oświetlenie, które różniło się na obu połowach twarzy, sprawiało, że jej kształt wydawał się głębszy, i to tym bardziej, im dalej w bok przesuwało się światło. Twarze były modelami komputerowymi.
+[W innym badaniu](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055865) oświetlenie, które różniło się na obu połowach twarzy, sprawiało, że jej kształt wydawał się głębszy, i to tym bardziej, im dalej w bok przesuwało się światło. Twarze były modelami komputerowymi.
 
-W trzecim sfotografowano 10 osób w sześciu rodzajach światła, a zdjęcia oceniali ochotnicy. Z tych sześciu najwyższe oceny dała lampa ustawiona 45 stopni powyżej, a najniższe lampa dokładnie nad głową. Oceniano atrakcyjność. Z tych trzech badań przeczytano tu tylko streszczenia.
+[W trzecim sfotografowano 10 osób](https://doi.org/10.1097/IOP.0000000000002110) w sześciu rodzajach światła, a zdjęcia oceniali ochotnicy. Z tych sześciu najwyższe oceny dała lampa ustawiona 45 stopni powyżej, a najniższe lampa dokładnie nad głową. Oceniano atrakcyjność. Z tych trzech badań przeczytano tu tylko streszczenia.
 
 ## Co wypróbować
 

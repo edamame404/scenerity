@@ -41,9 +41,9 @@ A mirror flip swaps left and right. It cuts nothing either, but the picture no l
 
 ## What studies found
 
-**Straightening.** In a study from 2014, 50 people compared 40 photos with versions that a program had turned, stretched or both to make them upright. They chose the corrected version in 75 or 80 percent of cases, depending on how the two were cut. The preference was stronger where a turn was part of the correction. For a few photos it was missing or went the other way. The authors tested their own program.
+**Straightening.** [In a study from 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), 50 people compared 40 photos with versions that a program had turned, stretched or both to make them upright. They chose the corrected version in 75 or 80 percent of cases, depending on how the two were cut. The preference was stronger where a turn was part of the correction. For a few photos it was missing or went the other way. The authors tested their own program.
 
-**Mirror flips.** Another study used portraits and group photos from 19th-century Spain and Iran, each as it was and mirrored. The direction made no difference when 75 people rated the pictures one at a time.
+**Mirror flips.** [Another study used portraits](https://discovery.ucl.ac.uk/id/eprint/1503492/1/Chahboun%20et%20al%202016%20Reading%20and%20writing%20direction%20effects%20on%20the%20aesthetic%20appreciation%20of%20photographs.pdf) and group photos from 19th-century Spain and Iran, each as it was and mirrored. The direction made no difference when 75 people rated the pictures one at a time.
 
 Then 68 people chose between both forms side by side. Spanish readers, who read from left to right, chose the version in which the picture runs that way in 58 percent of cases. Moroccan readers, who read Arabic from right to left, chose it in 44 percent, and this second result is less certain.
 

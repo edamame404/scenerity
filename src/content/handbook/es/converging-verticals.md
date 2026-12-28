@@ -38,11 +38,11 @@ Una cámara inclinada hacia un lado inclina todas las líneas el mismo ángulo (
 
 ## Qué se sabe de ello
 
-En un estudio de 2014, 50 personas compararon 40 fotos con versiones que un programa había puesto verticales. Eligieron la versión vertical en el 75 o el 80 % de las comparaciones, según cómo se hubieran recortado las dos. En unas pocas fotos, la original gustó igual o más. Los autores habían creado el programa, que además enderezaba las fotos inclinadas. No se ha encontrado ningún estudio que pusiera a prueba solo las paredes que se inclinan.
+En [un estudio de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), 50 personas compararon 40 fotos con versiones que un programa había puesto verticales. Eligieron la versión vertical en el 75 o el 80 % de las comparaciones, según cómo se hubieran recortado las dos. En unas pocas fotos, la original gustó igual o más. Los autores habían creado el programa, que además enderezaba las fotos inclinadas. No se ha encontrado ningún estudio que pusiera a prueba solo las paredes que se inclinan.
 
-Un historiador describe cómo los pintores occidentales mantenían paralelas las paredes y cómo, en el siglo XIX, muchas personas negaban verlas converger.
+[Un historiador describe](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf) cómo los pintores occidentales mantenían paralelas las paredes y cómo, en el siglo XIX, muchas personas negaban verlas converger.
 
-Pon una al lado de otra dos fotos idénticas de la torre inclinada de Pisa y la de la derecha parecerá inclinarse más. Tres investigadores de la visión lo explican así: esperamos que las torres vistas desde abajo converjan, y por eso dos que siguen paralelas parecen separarse. No mencionan ninguna prueba con observadores.
+Pon una al lado de otra dos fotos idénticas de la torre inclinada de Pisa y la de la derecha parecerá inclinarse más. [Tres investigadores de la visión](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) lo explican así: esperamos que las torres vistas desde abajo converjan, y por eso dos que siguen paralelas parecen separarse. No mencionan ninguna prueba con observadores.
 
 ## Para probar
 

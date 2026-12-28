@@ -1,5 +1,5 @@
 {
-	"_source": "77c1b15bebce",
+	"_source": "2d19101da630",
 	"title": "Méthode des diagonales",
 	"summary": "Une ligne part de chaque coin à 45°, et un détail important, comme un œil, se place sur l’une des lignes. On n’a trouvé aucun test indépendant de cette méthode.",
 	"figures.dog.steps.0.label": "Lignes à 45°",

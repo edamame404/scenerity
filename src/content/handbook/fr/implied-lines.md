@@ -44,11 +44,11 @@ Un visage, un bras tendu ou un outil dans la main donnent une direction. La lign
 
 La psychologie de la vision a décrit depuis longtemps que l’on relie des choses séparées quand elles sont proches ou suivent une même direction (les principes de groupement).
 
-Une étude de 2014 a enregistré où se posait le regard devant des images d’autres personnes. Dans la première partie, seule la direction du regard changeait d’une image à l’autre. Les participants suivaient ce regard plus souvent que ne le voudrait le hasard, et plus souvent qu’ils ne regardaient l’endroit le plus voyant de l’image. Il en allait de même pour des images variées prises sur le web.
+[Une étude de 2014](https://doi.org/10.1167/14.13.3) a enregistré où se posait le regard devant des images d’autres personnes. Dans la première partie, seule la direction du regard changeait d’une image à l’autre. Les participants suivaient ce regard plus souvent que ne le voudrait le hasard, et plus souvent qu’ils ne regardaient l’endroit le plus voyant de l’image. Il en allait de même pour des images variées prises sur le web.
 
 Cependant, une carte de tout ce qui attire l’œil dans une image prédisait mieux où se posait le regard que la direction du regard représenté. Les participants jugeaient aussi mieux cette direction d’après un visage quand les yeux étaient visibles. Seul le résumé (abstract) a été lu pour cette page, et il ne dit pas combien de personnes ont participé.
 
-Une étude de 2010 a comparé des humains et des chimpanzés. Les humains réagissaient autant aux indices des uns qu’à ceux des autres. Seul le résumé a été lu, et il ne décrit pas les images. Pour d’autres animaux, et pour des rangs d’objets sur des photographies, on n’a trouvé aucun test de ce genre.
+[Une étude de 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2936142/) a comparé des humains et des chimpanzés. Les humains réagissaient autant aux indices des uns qu’à ceux des autres. Seul le résumé a été lu, et il ne décrit pas les images. Pour d’autres animaux, et pour des rangs d’objets sur des photographies, on n’a trouvé aucun test de ce genre.
 
 ## À essayer
 

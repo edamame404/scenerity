@@ -34,11 +34,11 @@ Con cada parte que cortas se van sus píxeles. Un marco con los lados la mitad d
 
 ## Qué encontraron los estudios
 
-Un informe de 2011 describe seis estudios en los que la gente recortó fotografías. Tanto los expertos como los demás lo hicieron de forma constante y con seguridad. Los recortes de algunas personas gustaron más que los de otras. Los expertos tardaron más y miraron más recortes posibles, pero quienes vieron los resultados no prefirieron los suyos. Quitar el color influyó poco. En cambio, convertir las fotos en simples manchas blancas y negras cambió mucho los recortes. Solo se leyó el resumen.
+[Un informe de 2011](https://doi.org/10.1068/p6700) describe seis estudios en los que la gente recortó fotografías. Tanto los expertos como los demás lo hicieron de forma constante y con seguridad. Los recortes de algunas personas gustaron más que los de otras. Los expertos tardaron más y miraron más recortes posibles, pero quienes vieron los resultados no prefirieron los suyos. Quitar el color influyó poco. En cambio, convertir las fotos en simples manchas blancas y negras cambió mucho los recortes. Solo se leyó el resumen.
 
-Un análisis posterior usó recortes de ese trabajo y de otro relacionado, hechos por grupos de 20, 51, 36 y 38 personas. El marco tenía un tamaño fijo, la cuarta parte de la foto. La gente tendía a elegir partes que atraen la mirada, con las cosas llamativas repartidas por igual alrededor del centro. Ese reparto se notaba sobre todo entre arriba y abajo, y apenas entre un lado y otro. La tendencia era más débil entre los expertos.
+[Un análisis posterior](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) usó recortes de ese trabajo y de [otro relacionado](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801/), hechos por grupos de 20, 51, 36 y 38 personas. El marco tenía un tamaño fijo, la cuarta parte de la foto. La gente tendía a elegir partes que atraen la mirada, con las cosas llamativas repartidas por igual alrededor del centro. Ese reparto se notaba sobre todo entre arriba y abajo, y apenas entre un lado y otro. La tendencia era más débil entre los expertos.
 
-Los programas también recortan. Twitter recortaba antes las vistas previas alrededor del punto al que, según su programa, miraría la gente. En 2021, sus investigadores informaron de que esto trataba de forma desigual a distintos grupos de personas y aconsejaron dejar más parte de la decisión al usuario. También aquí se leyó solo el resumen.
+Los programas también recortan. Twitter recortaba antes las vistas previas alrededor del punto al que, según su programa, miraría la gente. En 2021, [sus investigadores informaron](https://arxiv.org/abs/2105.08667) de que esto trataba de forma desigual a distintos grupos de personas y aconsejaron dejar más parte de la decisión al usuario. También aquí se leyó solo el resumen.
 
 ## Para probar
 

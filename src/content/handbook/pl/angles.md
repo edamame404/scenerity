@@ -49,9 +49,9 @@ Często spotyka się jeszcze dwa kąty. Rogi trójkąta o równych bokach mają 
 
 ## Co wykazały badania
 
-Ludzie dobrze oceniają kąt, gdy linia jest prawie pozioma lub pionowa, a gorzej, gdy biegnie na skos. Przy 45 stopniach błędy były od dwóch do czterech razy większe. Kwadrat i ten sam kwadrat postawiony na rogu mają równe kąty, a mimo to ludzie widzą w nich dwie różne figury.
+Ludzie dobrze oceniają kąt, gdy linia jest prawie pozioma lub pionowa, a [gorzej, gdy biegnie na skos](https://doi.org/10.1037/h0033117). Przy 45 stopniach błędy były od dwóch do czterech razy większe. Kwadrat i ten sam [kwadrat postawiony na rogu](https://archive.org/details/analysisofsensat00machuoft/page/106/mode/1up) mają równe kąty, a mimo to ludzie widzą w nich dwie różne figury.
 
-W badaniu z ośmioma obrazami Mondriana obrazy podobały się ludziom bardziej, gdy linie w środku biegły równolegle do krawędzi. Na potrzeby tej strony przeczytano tylko streszczenie (abstrakt).
+W [badaniu z ośmioma obrazami Mondriana](https://doi.org/10.1068/p2352) obrazy podobały się ludziom bardziej, gdy linie w środku biegły równolegle do krawędzi. Na potrzeby tej strony przeczytano tylko streszczenie (abstrakt).
 
 Nie znaleziono badania, które pokazywałoby, że ułożenie czegoś wzdłuż przekątnej zdjęcia ma jakiś wpływ.
 

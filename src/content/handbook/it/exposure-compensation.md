@@ -42,7 +42,7 @@ La compensazione è un’istruzione, e a eseguirla deve essere un’altra impost
 
 ## Che cosa è emerso dagli studi
 
-In uno studio con 24 persone, 10 scene sono state fotografate ciascuna a cinque livelli di luminosità. Le scene con una luce forte dietro il soggetto sono state giudicate corrette meno spesso di tutte le altre. Quello che lo stesso studio ha trovato sulla luminosità media è in [esposizione](handbook:exposure).
+In [uno studio con 24 persone](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf), 10 scene sono state fotografate ciascuna a cinque livelli di luminosità. Le scene con una luce forte dietro il soggetto sono state giudicate corrette meno spesso di tutte le altre. Quello che lo stesso studio ha trovato sulla luminosità media è in [esposizione](handbook:exposure).
 
 ## Da provare
 

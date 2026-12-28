@@ -37,9 +37,9 @@ W trybie automatycznym zdjęcia tego samego miejsca mogą różnić się kolorem
 
 ## Co wykazały badania
 
-W badaniu zdjęć z telefonów z 2025 roku 20 osób porównywało pary. Jedną wersję skorygowano według wzornika barw. W drugiej fotograf ustawił kolor na oko, tak żeby wyglądał naturalnie i był bliski temu, co widział. W 72% prób za naturalniejszą uznano wersję fotografa. Do badania wybrano 100 zdjęć spośród tych, na których obie wersje różniły się najbardziej.
+W [badaniu zdjęć z telefonów](https://arxiv.org/html/2504.05623v2) z 2025 roku 20 osób porównywało pary. Jedną wersję skorygowano według wzornika barw. W drugiej fotograf ustawił kolor na oko, tak żeby wyglądał naturalnie i był bliski temu, co widział. W 72% prób za naturalniejszą uznano wersję fotografa. Do badania wybrano 100 zdjęć spośród tych, na których obie wersje różniły się najbardziej.
 
-W starszym badaniu zdjęć, na których [światło z wnętrza spotyka się ze światłem z zewnątrz](handbook:mixed-light), 39 osób przeważnie wolało wersję skorygowaną pod światło z zewnątrz, w której światło we wnętrzu pozostawało ciepłe.
+[W starszym badaniu](https://openaccess.thecvf.com/content_cvpr_2016/papers/Cheng_Two_Illuminant_Estimation_CVPR_2016_paper.pdf) zdjęć, na których [światło z wnętrza spotyka się ze światłem z zewnątrz](handbook:mixed-light), 39 osób przeważnie wolało wersję skorygowaną pod światło z zewnątrz, w której światło we wnętrzu pozostawało ciepłe.
 
 ## Co wypróbować
 

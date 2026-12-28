@@ -34,11 +34,11 @@ Leer muss nicht heißen, dass die Fläche weiß ist oder gar nichts zeigt. Eine 
 
 ## Was Studien ergeben haben
 
-Als Menschen zwischen mehreren Größen eines Dings im Bild wählten, gefielen ihnen kleine Dinge klein, mit mehr Raum ringsum, und große Dinge groß. Mehr dazu steht im Artikel [Wie groß das Motiv ist](handbook:subject-size).
+Als [Menschen zwischen mehreren Größen eines Dings im Bild wählten](https://lirias.kuleuven.be/retrieve/173050), gefielen ihnen kleine Dinge klein, mit mehr Raum ringsum, und große Dinge groß. Mehr dazu steht im Artikel [Wie groß das Motiv ist](handbook:subject-size).
 
-Eine andere Studie zeigte 30 Menschen graue Computermuster, von einfach bis komplex. Im Durchschnitt gefiel eine mittlere Komplexität am besten. Hinter dem Durchschnitt verbargen sich zwei Gruppen: 20 Menschen gefielen die Muster weniger, je komplexer sie wurden, und 10 gefielen sie mehr. Das waren Muster, ohne Fotos und ohne Motive.
+[Eine andere Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) zeigte 30 Menschen graue Computermuster, von einfach bis komplex. Im Durchschnitt gefiel eine mittlere Komplexität am besten. Hinter dem Durchschnitt verbargen sich zwei Gruppen: 20 Menschen gefielen die Muster weniger, je komplexer sie wurden, und 10 gefielen sie mehr. Das waren Muster, ohne Fotos und ohne Motive.
 
-In einer dritten schnitten online angeworbene Teilnehmende 68 Fotografien zu. Dass das Motiv das Bild füllt, hing mit den gewählten Ausschnitten zusammen, die Autoren hielten das aber nicht für eindeutig. Von diesem Bericht wurde nur die Zusammenfassung gelesen.
+In einer dritten schnitten online angeworbene Teilnehmende [68 Fotografien](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html) zu. Dass das Motiv das Bild füllt, hing mit den gewählten Ausschnitten zusammen, die Autoren hielten das aber nicht für eindeutig. Von diesem Bericht wurde nur die Zusammenfassung gelesen.
 
 ## Zum Ausprobieren
 

@@ -42,11 +42,11 @@ Un patrón fino y regular, como el de una tela, una malla o una fachada lejana, 
 
 ## Qué encontraron los estudios
 
-En un estudio en línea, 421 personas eligieron entre parejas de imágenes de objetos bien ordenados. Tanto el orden como la complejidad influyeron en lo que les gustaba. En una segunda parte, con 84 de ellas, las imágenes ordenadas y sencillas se valoraron como más relajantes, y las ordenadas y complejas, como más fascinantes. No todas las personas elegían la imagen más ordenada con la misma frecuencia. Aquí solo se leyó un resumen.
+En [un estudio en línea](https://elinevg.github.io/publications/2021_PACA_NeatlyOrganized.html), 421 personas eligieron entre parejas de imágenes de objetos bien ordenados. Tanto el orden como la complejidad influyeron en lo que les gustaba. En una segunda parte, con 84 de ellas, las imágenes ordenadas y sencillas se valoraron como más relajantes, y las ordenadas y complejas, como más fascinantes. No todas las personas elegían la imagen más ordenada con la misma frecuencia. Aquí solo se leyó un resumen.
 
-Una revisión de estudios del cerebro indica que la simple repetición provoca una respuesta algo más débil que la [simetría de espejo](handbook:symmetry). Se trataba de patrones abstractos.
+[Una revisión de estudios del cerebro](https://www.mdpi.com/2073-8994/6/4/975/htm) indica que la simple repetición provoca una respuesta algo más débil que la [simetría de espejo](handbook:symmetry). Se trataba de patrones abstractos.
 
-En las pruebas de búsqueda, una cosa que se distingue por un solo rasgo sencillo, como el color o la dirección, se encuentra casi igual de rápido entre pocas que entre muchas. A esas personas se les había dicho qué debían buscar.
+[En las pruebas de búsqueda](https://doi.org/10.1016/0010-0285%2880%2990005-5), una cosa que se distingue por un solo rasgo sencillo, como el color o la dirección, se encuentra casi igual de rápido entre pocas que entre muchas. A esas personas se les había dicho qué debían buscar.
 
 No se encontró ningún estudio que pusiera a prueba en fotografías un ritmo regular o irregular, ni un patrón roto.
 

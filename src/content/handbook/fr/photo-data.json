@@ -9,5 +9,5 @@
 	"figures.kept.items.1.label": "Plus aucune information de l’appareil",
 	"figures.kept.items.1.note": "Le fichier contient l’image, sans aucun réglage de l’appareil.",
 	"figures.kept.caption": "Deux photos prises avec le même modèle d’appareil. Les fichiers lus pour cet article ont moins de pixels que cet appareil n’en enregistre, et il leur manque des informations : ils ont donc probablement été réenregistrés après la prise de vue. Ils n’en ont pas gardé la même quantité.",
-	"_source": "9da32f90c5d1"
+	"_source": "34e9a43a6acc"
 }

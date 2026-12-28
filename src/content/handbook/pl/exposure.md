@@ -49,9 +49,9 @@ Dla śniegu lub piasku w słońcu zasada podaje f/22. To wartości przybliżone:
 
 ## Co wykazały badania
 
-W jednym badaniu 24 osoby oceniały 50 zdjęć jako za ciemne, prawidłowe lub za jasne. Odpowiedzi szły za średnią jasnością, ściślej przy ocenie „za jasne” niż przy „za ciemne”. Autorzy doszli do wniosku, że liczy się również to, co jest na zdjęciu.
+[W jednym badaniu 24 osoby](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) oceniały 50 zdjęć jako za ciemne, prawidłowe lub za jasne. Odpowiedzi szły za średnią jasnością, ściślej przy ocenie „za jasne” niż przy „za ciemne”. Autorzy doszli do wniosku, że liczy się również to, co jest na zdjęciu.
 
-W innym badaniu uczestnicy układali w kolejności po pięć ekspozycji każdej z 64 scen. Autorzy doszli do wniosku, że żadna pojedyncza docelowa jasność nie pasuje do każdej sceny. W trzecim ochotnicy oceniali zdjęcia 10 osób, każdej sfotografowanej przy pięciu ekspozycjach. Ekspozycja nie wpływała wyraźnie na to, jak atrakcyjne wydawały się twarze. Wpływały na to rodzaj i położenie światła. Z tych dwóch badań przeczytano tylko streszczenia.
+[W innym badaniu](https://doi.org/10.1117/12.768438) uczestnicy układali w kolejności po pięć ekspozycji każdej z 64 scen. Autorzy doszli do wniosku, że żadna pojedyncza docelowa jasność nie pasuje do każdej sceny. [W trzecim ochotnicy oceniali](https://doi.org/10.1097/iop.0000000000002110) zdjęcia 10 osób, każdej sfotografowanej przy pięciu ekspozycjach. Ekspozycja nie wpływała wyraźnie na to, jak atrakcyjne wydawały się twarze. Wpływały na to rodzaj i położenie światła. Z tych dwóch badań przeczytano tylko streszczenia.
 
 ## Co wypróbować
 

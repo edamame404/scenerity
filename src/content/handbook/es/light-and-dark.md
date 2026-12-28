@@ -37,9 +37,9 @@ Puedes cambiar lo claro y lo oscuro sin tocar ningún ajuste. Muévete alrededor
 
 Los pintores escribieron sobre esto mucho antes de la fotografía. Joshua Reynolds aconsejaba que alguna parte de un cuadro fuera lo más clara posible y otra lo más oscura posible. En 1797, John Thomas Smith escribió que en un mismo cuadro nunca deberían aparecer dos luces iguales. Son opiniones de su época, y no se ha encontrado ninguna prueba de ellas con fotografías.
 
-La atención está mejor estudiada. Un contraste fuerte atrae la mirada, pero las caras, las personas y los textos suelen atraerla más.
+La atención está mejor estudiada. Un contraste fuerte atrae la mirada, pero en algunas fotos la gente miró [caras, personas y textos](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html), mientras que un programa que se guiaba por el contraste esperaba que mirara a otra parte.
 
-En un estudio sobre parejas de colores, 48 personas tendieron a preferir las que se diferenciaban más en claridad. Se usaron formas lisas de color, así que dice poco sobre fotos completas.
+En [un estudio sobre parejas de colores](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488/), 48 personas tendieron a preferir las que se diferenciaban más en claridad. Se usaron formas lisas de color, así que dice poco sobre fotos completas.
 
 ## Para probar
 

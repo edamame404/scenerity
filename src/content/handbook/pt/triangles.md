@@ -33,13 +33,13 @@ O lado horizontal costuma ser chamado de base. O canto oposto a ele (vértice) m
 
 ## O que os estudos encontraram
 
-Em um estudo de 2012, estudantes deram notas ao quanto triângulos simples eram atraentes. Nas duas partes que comparavam direções, com 39 e 48 pessoas, os triângulos que apontavam para cima receberam notas mais altas do que os que apontavam para baixo. Nas três partes, as pessoas preferiram triângulos compactos aos compridos e finos.
+[Em um estudo de 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485848/), estudantes deram notas ao quanto triângulos simples eram atraentes. Nas duas partes que comparavam direções, com 39 e 48 pessoas, os triângulos que apontavam para cima receberam notas mais altas do que os que apontavam para baixo. Nas três partes, as pessoas preferiram triângulos compactos aos compridos e finos.
 
 O autor sugeriu que um triângulo apoiado na base parece ter menos chance de tombar. Ele também escreveu que o estudo não tinha testado essa explicação e que as pessoas podem simplesmente estar acostumadas a ver triângulos nessa posição.
 
-Outros três estudos trataram do estado de ânimo. Em um deles, as pessoas associaram triângulos que apontavam para baixo a imagens desagradáveis mais depressa do que a imagens neutras ou agradáveis. Em outro, 20 pessoas deram notas aos mesmos rostos na frente dos dois tipos de triângulo. Os rostos pareceram mais dominantes quando o triângulo apontava para baixo.
+Outros três estudos trataram do estado de ânimo. Em um deles, [as pessoas associaram triângulos](https://pmc.ncbi.nlm.nih.gov/articles/PMC6097630/) que apontavam para baixo a imagens desagradáveis mais depressa do que a imagens neutras ou agradáveis. [Em outro, 20 pessoas](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690415/) deram notas aos mesmos rostos na frente dos dois tipos de triângulo. Os rostos pareceram mais dominantes quando o triângulo apontava para baixo.
 
-No terceiro, triângulos que apontavam para baixo ao lado de um rosto atrasaram as respostas sobre rostos com expressão positiva e aceleraram as respostas sobre os de expressão negativa, mas em apenas um de dois experimentos. Um estudo anterior do mesmo grupo concluiu que as pessoas encontram um triângulo que aponta para baixo mais depressa do que um que aponta para cima. Desses dois, foram lidos para esta página apenas os resumos (os abstracts).
+[No terceiro](https://doi.org/10.1037/a0024495), triângulos que apontavam para baixo ao lado de um rosto atrasaram as respostas sobre rostos com expressão positiva e aceleraram as respostas sobre os de expressão negativa, mas em apenas um de dois experimentos. [Um estudo anterior](https://doi.org/10.1080/02699931.2010.525861) do mesmo grupo concluiu que as pessoas encontram um triângulo que aponta para baixo mais depressa do que um que aponta para cima. Desses dois, foram lidos para esta página apenas os resumos (os abstracts).
 
 Todos eles usaram triângulos desenhados. Não foi encontrado nenhum estudo que tenha testado triângulos entre três coisas em fotografias.
 

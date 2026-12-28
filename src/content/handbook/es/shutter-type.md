@@ -40,9 +40,9 @@ Muchas lámparas se vuelven más y menos brillantes 100 o 120 veces por segundo 
 
 ## Qué se sabe de ello
 
-Los fabricantes rara vez publican cuánto dura la lectura. Unos astrónomos midieron entre unas 14 y 39 milésimas de segundo en 11 tipos de cámaras de vídeo. No se probaron cámaras de fotos, y solo se leyó una versión anterior a la revisión por pares.
+Los fabricantes rara vez publican cuánto dura la lectura. [Unos astrónomos midieron](https://arxiv.org/abs/2608.28304) entre unas 14 y 39 milésimas de segundo en 11 tipos de cámaras de vídeo. No se probaron cámaras de fotos, y solo se leyó una versión anterior a la revisión por pares.
 
-En un estudio de la Universidad de Purdue, 50 personas compararon imágenes fijas, algunas de ellas inclinadas entre unos 4 y 12 grados, como si la cámara hubiera girado. Con el mismo desenfoque, la más inclinada recibió a menudo una valoración más baja. El efecto fue más débil en una escena con muchos bordes curvos. No se encontró ningún estudio sobre palas curvadas ni sobre la inclinación más pequeña que la gente nota.
+En un [estudio de la Universidad de Purdue](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf), 50 personas compararon imágenes fijas, algunas de ellas inclinadas entre unos 4 y 12 grados, como si la cámara hubiera girado. Con el mismo desenfoque, la más inclinada recibió a menudo una valoración más baja. El efecto fue más débil en una escena con muchos bordes curvos. No se encontró ningún estudio sobre palas curvadas ni sobre la inclinación más pequeña que la gente nota.
 
 ## Para probar
 

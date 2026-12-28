@@ -29,11 +29,11 @@ Les photographes de portrait ont des noms pour la place de la lampe principale. 
 
 ## Ce que les études ont trouvé
 
-Dans une étude sur des surfaces créées par ordinateur, les gens ont jugé la même surface nettement plus rugueuse quand la lumière arrivait sous un angle plus rasant.
+Dans une étude sur [des surfaces créées par ordinateur](https://pmc.ncbi.nlm.nih.gov/articles/PMC2761220/), les gens ont jugé la même surface nettement plus rugueuse quand la lumière arrivait sous un angle plus rasant.
 
-Dans une autre étude, un éclairage différent sur les deux moitiés d’un visage donnait plus de relief à sa forme, et davantage encore à mesure que la lumière se déplaçait vers le côté. Les visages étaient des modèles informatiques.
+Dans [une autre étude](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055865), un éclairage différent sur les deux moitiés d’un visage donnait plus de relief à sa forme, et davantage encore à mesure que la lumière se déplaçait vers le côté. Les visages étaient des modèles informatiques.
 
-Une troisième a photographié 10 personnes sous six éclairages et les a fait noter par des volontaires. Parmi les six, une lampe placée à 45 degrés au-dessus a reçu les notes les plus hautes, et une lampe juste au-dessus de la tête les plus basses. Les notes portaient sur l’attrait. Seuls les résumés de ces trois études ont été lus ici.
+[Une troisième](https://doi.org/10.1097/IOP.0000000000002110) a photographié 10 personnes sous six éclairages et les a fait noter par des volontaires. Parmi les six, une lampe placée à 45 degrés au-dessus a reçu les notes les plus hautes, et une lampe juste au-dessus de la tête les plus basses. Les notes portaient sur l’attrait. Seuls les résumés de ces trois études ont été lus ici.
 
 ## À essayer
 

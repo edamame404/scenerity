@@ -40,11 +40,11 @@ Uma escada em caracol sobe enquanto gira, como uma mola (a palavra exata é hél
 
 ## O que se sabe sobre isso
 
-Em um estudo on-line, 118 pessoas deram notas de beleza a 15 espirais desenhadas. Os gostos variaram, e os autores encontraram três grupos: 33 pessoas preferiram as espirais uniformes, 45 preferiram as áureas e outras de crescimento rápido, e 40 fizeram menos diferença entre elas.
+[Em um estudo on-line](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 118 pessoas deram notas de beleza a 15 espirais desenhadas. Os gostos variaram, e os autores encontraram três grupos: 33 pessoas preferiram as espirais uniformes, 45 preferiram as áureas e outras de crescimento rápido, e 40 fizeram menos diferença entre elas.
 
-Em um segundo teste, 79 pessoas escolheram entre três espirais, apresentadas em pares. A uniforme, a crescente e a áurea ficaram em primeiro lugar mais ou menos o mesmo número de vezes.
+[Em um segundo teste](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 79 pessoas escolheram entre três espirais, apresentadas em pares. A uniforme, a crescente e a áurea ficaram em primeiro lugar mais ou menos o mesmo número de vezes.
 
-Eram só linhas sobre um fundo branco. Uma pesquisa on-line de 2021 experimentou a espiral áurea como guia para organizar fotos. As versões feitas com ela não foram preferidas às feitas sem a proporção áurea. Foi lido apenas o resumo (o abstract). Não foi encontrado nenhum estudo sobre fotos de espirais reais.
+Eram só linhas sobre um fundo branco. [Uma pesquisa on-line de 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) experimentou a espiral áurea como guia para organizar fotos. As versões feitas com ela não foram preferidas às feitas sem a proporção áurea. Foi lido apenas o resumo (o abstract). Não foi encontrado nenhum estudo sobre fotos de espirais reais.
 
 ## Para experimentar
 

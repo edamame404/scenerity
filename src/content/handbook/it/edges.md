@@ -33,9 +33,9 @@ L’inquadratura finisce da qualche parte, e per ogni cosa vicina al bordo ci so
 
 Non è stato trovato nessuno studio che abbia verificato sulle fotografie il contatto con il bordo, le strisce sottili o le cose tagliate. E non tutti insegnano la stessa cosa. Una guida chiede più spazio oppure un taglio deciso. Un’altra mostra soggetti proprio sul bordo come modo per aggiungere tensione.
 
-Due risultati sono vicini al tema. A Melbourne 35 persone hanno scelto tra immagini di un albero davanti a due colline. Hanno preferito l’albero un po’ di lato all’albero esattamente in linea con la cima o con lo spazio tra le colline. Era un disegno, e le linee si incontravano dentro l’immagine. È stato pubblicato come poster.
+Due risultati sono vicini al tema. [A Melbourne 35 persone](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) hanno scelto tra immagini di un albero davanti a due colline. Hanno preferito l’albero un po’ di lato all’albero esattamente in linea con la cima o con lo spazio tra le colline. Era un disegno, e le linee si incontravano dentro l’immagine. È stato pubblicato come poster.
 
-Nelle prove di memoria le persone ricordano spesso una veduta più ampia di quella mostrata dalla foto, come se la scena continuasse oltre i bordi (estensione dei confini, boundary extension). In uno studio, con gruppi di 36 e 108 persone, è successo dopo un’interruzione di meno di un ventesimo di secondo. Lo studio non chiedeva quali bordi piacciono alle persone.
+Nelle prove di memoria le persone ricordano spesso una veduta più ampia di quella mostrata dalla foto, come se la scena continuasse oltre i bordi (estensione dei confini, boundary extension). [In uno studio](https://pmc.ncbi.nlm.nih.gov/articles/PMC2754043/), con gruppi di 36 e 108 persone, è successo dopo un’interruzione di meno di un ventesimo di secondo. Lo studio non chiedeva quali bordi piacciono alle persone.
 
 ## Da provare
 

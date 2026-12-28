@@ -47,11 +47,11 @@ Placez le sujet devant quelque chose de beaucoup plus clair, comme le ciel, et r
 
 ## Ce que les études ont trouvé
 
-Dans une étude, huit étudiants cherchaient des animaux ou des véhicules dans des photos qui défilaient rapidement, et huit autres regardaient simplement les mêmes photos. Quand on donnait plus de contraste à la cible et moins à son fond, elle était remarquée et regardée plus souvent. Le changement inverse avait peu d’effet. Avec huit étudiants de plus, un changement de contraste loin de tout objet attirait aussi l’œil, mais moins que les objets.
+[Dans une étude](https://pmc.ncbi.nlm.nih.gov/articles/PMC3758209/), huit étudiants cherchaient des animaux ou des véhicules dans des photos qui défilaient rapidement, et huit autres regardaient simplement les mêmes photos. Quand on donnait plus de contraste à la cible et moins à son fond, elle était remarquée et regardée plus souvent. Le changement inverse avait peu d’effet. Avec huit étudiants de plus, un changement de contraste loin de tout objet attirait aussi l’œil, mais moins que les objets.
 
-Dans une autre, des images étaient montrées pendant environ un trentième de seconde, et il fallait repérer un animal ou de la nourriture. Supprimer la couleur changeait très peu le résultat moyen. Certaines personnes devenaient un peu moins précises, et la nourriture demandait un peu plus de temps.
+[Dans une autre](https://doi.org/10.1016/s0042-6989%2800%2900083-3), des images étaient montrées à des personnes et à des singes pendant environ un trentième de seconde, et il fallait repérer un animal ou de la nourriture. Supprimer la couleur changeait très peu le résultat moyen. Certaines personnes devenaient un peu moins précises, et la nourriture demandait un peu plus de temps.
 
-Une troisième a trouvé que le regard va plus tôt et plus souvent vers les parties nettes d’une photo que vers les parties floues. Quand il fallait trouver une zone nette ou une zone floue, c’est la floue qui était trouvée le plus vite (voir [Flou ajouté et coins plus sombres](handbook:blur-and-vignette)). Seuls les résumés des deux dernières ont été lus, et ils ne disent pas combien de personnes ont participé.
+[Une troisième](https://doi.org/10.1037/a0029877) a trouvé que le regard va plus tôt et plus souvent vers les parties nettes d’une photo que vers les parties floues. Quand il fallait trouver une zone nette ou une zone floue, c’est la floue qui était trouvée le plus vite (voir [Flou ajouté et coins plus sombres](handbook:blur-and-vignette)). Seuls les résumés des deux dernières ont été lus, et ils ne disent pas combien de personnes ont participé.
 
 ## À essayer
 

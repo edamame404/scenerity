@@ -34,9 +34,9 @@ Wiele programów ma też osobne linie dla czerwieni, zieleni i niebieskiego. Pod
 
 ## Co wykazały badania
 
-W badaniu z 2024 roku przeanalizowano wybory 22 osób dotyczące 499 zdjęć górskich krajobrazów. Osoby te podzieliły się na trzy grupy: jedna wolała mniejszy kontrast, druga znacznie większy, a trzecia trzymała się blisko oryginału.
+W [badaniu z 2024 roku](https://www.mdpi.com/2313-433X/10/1/25) przeanalizowano wybory 22 osób dotyczące 499 zdjęć górskich krajobrazów. Osoby te podzieliły się na trzy grupy: jedna wolała mniejszy kontrast, druga znacznie większy, a trzecia trzymała się blisko oryginału.
 
-Dwie starsze rozprawy przeczytano tylko w streszczeniu. W jednej, z 2000 roku, w każdym eksperymencie wzięły udział co najmniej 32 osoby. Obrazy z tą samą czernią i bielą wydawały się różnić kontrastem, gdy różniły się tonami średnimi, siłą kolorów albo ostrością. W drugiej, z 1997 roku, użyto odbitek trzech fotografii i dwóch grafik biznesowych. Bez oryginału do porównania ludzie średnio woleli większy kontrast. Gdy mogli porównać, woleli mniejszy, zarówno przy fotografiach, jak i przy grafikach. Streszczenie nie podaje, ile osób wzięło udział.
+Dwie starsze rozprawy przeczytano tylko w streszczeniu. [W jednej, z 2000 roku](https://repository.rit.edu/theses/2919), w każdym eksperymencie wzięły udział co najmniej 32 osoby. Obrazy z tą samą czernią i bielą wydawały się różnić kontrastem, gdy różniły się tonami średnimi, siłą kolorów albo ostrością. [W drugiej, z 1997 roku](https://repository.rit.edu/theses/2856), użyto odbitek trzech fotografii i dwóch grafik biznesowych. Bez oryginału do porównania ludzie średnio woleli większy kontrast. Gdy mogli porównać, woleli mniejszy, zarówno przy fotografiach, jak i przy grafikach. Streszczenie nie podaje, ile osób wzięło udział.
 
 ## Co wypróbować
 

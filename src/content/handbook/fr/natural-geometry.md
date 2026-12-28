@@ -36,13 +36,13 @@ En mathématiques, cela peut continuer sans fin. Dans la nature, cela s’arrêt
 
 ## Ce que les études ont trouvé
 
-Les chercheurs décrivent la quantité de détails fins par un nombre, la dimension fractale. Pour un contour, 1 correspond à une ligne lisse ; près de 2, la ligne est si découpée qu’elle remplit presque la surface. Les nuages sont à environ 1,3, les arbres entre 1,28 et 1,9. Les photos de cette page n’ont pas été mesurées.
+Les chercheurs décrivent la quantité de détails fins par un nombre, la dimension fractale. Pour un contour, 1 correspond à une ligne lisse ; près de 2, la ligne est si découpée qu’elle remplit presque la surface. [Les nuages sont à environ 1,3](https://doi.org/10.1126/science.216.4542.185), [les arbres entre 1,28 et 1,9](https://doi.org/10.1038/314731a0). Les photos de cette page n’ont pas été mesurées.
 
-Une synthèse de 2011 décrit une étude dans laquelle 220 personnes ont comparé des images de la nature, des images créées par ordinateur et des peintures. Elles ont choisi le plus souvent des valeurs entre 1,3 et 1,5. Quand 119 personnes ont regardé des contours de paysages se découpant sur le ciel, tirés de photos, la valeur préférée était 1,3. Certains auteurs de la synthèse ont eux-mêmes mené ces études.
+[Une synthèse de 2011](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00060/full) décrit [une étude dans laquelle 220 personnes](https://doi.org/10.1016/S0097-8493%2803%2900154-7) ont comparé des images de la nature, des images créées par ordinateur et des peintures. Elles ont choisi le plus souvent des valeurs entre 1,3 et 1,5. Quand [119 personnes ont regardé des contours](https://doi.org/10.1016/j.jenvp.2003.12.004) de paysages se découpant sur le ciel, tirés de photos, la valeur préférée était 1,3. Certains auteurs de la synthèse ont eux-mêmes mené ces études.
 
-Une étude plus récente a testé des fractales qui se répètent exactement, avec 42 puis 18 personnes. La plupart aimaient davantage de détails, jusqu’à des valeurs proches de 2. Environ un quart du premier groupe en préférait moins.
+[Une étude plus récente](https://pmc.ncbi.nlm.nih.gov/articles/PMC4873502/) a testé des fractales qui se répètent exactement, avec 42 puis 18 personnes. La plupart aimaient davantage de détails, jusqu’à des valeurs proches de 2. Environ un quart du premier groupe en préférait moins.
 
-La synthèse parle aussi de 24 personnes qui effectuaient des tâches mentales devant une image. Leur stress a le moins augmenté avec un motif de valeur 1,4. Les auteurs qualifient leurs expériences de préliminaires.
+La synthèse parle aussi de [24 personnes qui effectuaient des tâches](https://doi.org/10.1162/leon.2006.39.3.245) mentales devant une image. Leur stress a le moins augmenté avec un motif de valeur 1,4. Les auteurs qualifient leurs expériences de préliminaires.
 
 Aucune étude n’a été trouvée sur la question de savoir si les gens aiment l’angle d’or ou les formes en nid d’abeille sur les photos.
 

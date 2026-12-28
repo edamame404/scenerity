@@ -41,7 +41,7 @@ Some cameras keep the lens open while you frame, so the screen may show less in 
 
 ## What studies found
 
-In one study 32 people rated 339 photos with a small, medium or large depth of field. The depth made a clear difference to how beautiful a photo seemed in two of five kinds of photos: a medium depth was rated lower for animals and higher for sport. For overall quality, photos with a large depth were rated higher.
+In [one study](https://repository.tudelft.nl/file/File_c73ead22-e75c-4f1d-8b93-c0add050fbd9) 32 people rated 339 photos with a small, medium or large depth of field. The depth made a clear difference to how beautiful a photo seemed in two of five kinds of photos: a medium depth was rated lower for animals and higher for sport. For overall quality, photos with a large depth were rated higher.
 
 The set also had 24 arranged photos taken at f/2, f/6.3 and f/22. There the opening made a clear difference, which changed from scene to scene.
 

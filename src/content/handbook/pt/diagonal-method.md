@@ -2,7 +2,7 @@
 
 Trace uma linha a partir de cada canto da foto, de modo que ela corte o canto exatamente ao meio, a 45°. São quatro linhas. O método das diagonais sugere pôr um detalhe importante, como um olho ou uma mão, em uma delas.
 
-Quem o descreveu foi o fotógrafo e professor holandês Edwin Westhoff. Ele ensinava a [regra dos terços](handbook:rule-of-thirds) e começou a testá-la em fotografias, pinturas e gravuras em água-forte.
+Quem o descreveu foi o fotógrafo e professor holandês Edwin Westhoff. Ele ensinava a [regra dos terços](handbook:rule-of-thirds) e [começou a testá-la](https://en.wikipedia.org/wiki/Diagonal_method) em fotografias, pinturas e gravuras em água-forte.
 
 **Dois tipos de diagonal.** Uma linha que une dois cantos opostos é a diagonal do quadro. Em uma foto quadrada, ela também corre a 45°, então os dois conjuntos de linhas são iguais. Em um quadro mais comprido, eles se separam, e as linhas de canto a canto pertencem a outro método, a [simetria dinâmica](handbook:dynamic-symmetry). Em 3:2, uma linha a 45° chega ao lado comprido oposto a dois terços do comprimento dele.
 
@@ -23,11 +23,11 @@ O método trata de um único detalhe. Você escolhe o que importa na foto e move
 
 ## O que se sabe sobre ele
 
-Westhoff relatou que detalhes importantes muitas vezes ficam nessas linhas, por exemplo olhos e mãos em obras de Rembrandt. A Wikipédia assinala que falta uma fonte para a afirmação sobre Rembrandt. Os artigos do próprio Westhoff, de 2007 e 2009, não foram lidos para esta página.
+[Westhoff relatou](https://en.wikipedia.org/wiki/Diagonal_method) que detalhes importantes muitas vezes ficam nessas linhas, por exemplo olhos e mãos em obras de Rembrandt. A Wikipédia assinala que falta uma fonte para a afirmação sobre Rembrandt. Os artigos do próprio Westhoff, de 2007 e 2009, não foram lidos para esta página.
 
 Não foi encontrado nenhum teste independente do método, nem um estudo que perguntasse às pessoas se elas preferem fotos feitas assim. O DPReview o mostra em duas versões de uma mesma sessão de fotos, e a avaliação é do próprio autor.
 
-Um resultado próximo do tema vem de Berkeley, onde pessoas escolheram entre imagens de objetos isolados em lugares diferentes. O centro foi o que mais agradou. Não eram as linhas a 45° que estavam em teste.
+[Um resultado próximo do tema](https://palmerlab.berkeley.edu/spatial.html) vem de Berkeley, onde pessoas escolheram entre imagens de objetos isolados em lugares diferentes. O centro foi o que mais agradou. Não eram as linhas a 45° que estavam em teste.
 
 ## Para experimentar
 

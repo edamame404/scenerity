@@ -40,9 +40,9 @@ Dasselbe Werkzeug kann ein Kabel, ein Schild oder eine Person überdecken. Das P
 
 ## Was Studien ergeben haben
 
-In einem Labor sahen 120 Personen ein Foto neben einer Kopie, auf der ein Gegenstand innerhalb einer Maske heller oder dunkler gemacht worden war. Sie wussten, welcher Gegenstand es war. Im Durchschnitt genügte eine Änderung von etwa einer Viertelblendenstufe für drei richtige Antworten von vier. Eine Blendenstufe ist doppelt oder halb so viel Licht. Bei hellen Gegenständen und bei Gegenständen mit viel Oberflächenstruktur fielen schon kleinere Änderungen auf.
+[In einem Labor sahen 120 Personen](https://arxiv.org/abs/1912.06433) ein Foto neben einer Kopie, auf der ein Gegenstand innerhalb einer Maske heller oder dunkler gemacht worden war. Sie wussten, welcher Gegenstand es war. Im Durchschnitt genügte eine Änderung von etwa einer Viertelblendenstufe für drei richtige Antworten von vier. Eine Blendenstufe ist doppelt oder halb so viel Licht. Bei hellen Gegenständen und bei Gegenständen mit viel Oberflächenstruktur fielen schon kleinere Änderungen auf.
 
-In einer Online-Studie betrachteten 707 Personen Fotos realer Szenen, bei einigen war etwas entfernt, hinzugefügt oder verändert, und gaben an, ob das jeweilige Foto verändert worden war. Sie lagen bei 66 Prozent der Fotos richtig, Raten ergäbe 50. Hatten sie Ja gesagt, zeigten sie in 45 Prozent der Fälle auf die richtige Stelle, wo der Zufall 24 ergäbe.
+In [einer Online-Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514174/) betrachteten 707 Personen Fotos realer Szenen, bei einigen war etwas entfernt, hinzugefügt oder verändert, und gaben an, ob das jeweilige Foto verändert worden war. Sie lagen bei 66 Prozent der Fotos richtig, Raten ergäbe 50. Hatten sie Ja gesagt, zeigten sie in 45 Prozent der Fälle auf die richtige Stelle, wo der Zufall 24 ergäbe.
 
 Es wurde keine Studie gefunden, die gemessen hat, wie weich der Rand einer Maske sein muss, bis man ihn nicht mehr sieht.
 

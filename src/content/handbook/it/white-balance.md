@@ -37,9 +37,9 @@ In modalità automatica, le foto dello stesso posto possono avere colori diversi
 
 ## Che cosa è emerso dagli studi
 
-In uno studio del 2025 su foto fatte con il telefono, 20 persone hanno confrontato coppie di immagini. Una versione era corretta con una tabella di colori. Nell’altra il fotografo aveva regolato il colore a occhio, perché sembrasse naturale e vicino a quello che si vedeva. Nel 72 per cento delle prove le persone hanno indicato come più naturale la versione del fotografo. Le 100 foto erano state scelte tra quelle in cui le due versioni differivano di più.
+In [uno studio del 2025](https://arxiv.org/html/2504.05623v2) su foto fatte con il telefono, 20 persone hanno confrontato coppie di immagini. Una versione era corretta con una tabella di colori. Nell’altra il fotografo aveva regolato il colore a occhio, perché sembrasse naturale e vicino a quello che si vedeva. Nel 72 per cento delle prove le persone hanno indicato come più naturale la versione del fotografo. Le 100 foto erano state scelte tra quelle in cui le due versioni differivano di più.
 
-In uno studio meno recente su foto con [luce d’interni e luce esterna insieme](handbook:mixed-light), 39 persone hanno preferito per lo più la versione corretta per la luce esterna, che lasciava calda quella degli interni.
+[In uno studio meno recente](https://openaccess.thecvf.com/content_cvpr_2016/papers/Cheng_Two_Illuminant_Estimation_CVPR_2016_paper.pdf) su foto con [luce d’interni e luce esterna insieme](handbook:mixed-light), 39 persone hanno preferito per lo più la versione corretta per la luce esterna, che lasciava calda quella degli interni.
 
 ## Da provare
 

@@ -39,11 +39,11 @@ Some lamps give almost a single colour. Under an old low-pressure sodium street 
 
 ## What studies found
 
-In a study from 2016, 39 people saw 33 photos with both indoor and outdoor light, each in two versions, one set for each light. In almost 80 percent of the choices they preferred the version set for the outdoor light, where the room stayed warm.
+In [a study from 2016](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf), 39 people saw 33 photos with both indoor and outdoor light, each in two versions, one set for each light. In almost 80 percent of the choices they preferred the version set for the outdoor light, where the room stayed warm.
 
-In a second test, 34 people could also choose blends of the two settings. With indoor and outdoor light, the choice leaned towards one quarter indoor and three quarters outdoor. For five photos with two similar lights, such as sun and shade, it leaned less strongly, towards an even blend. Neither test covered neon, coloured lamps or flash.
+In [a second test](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf), 34 people could also choose blends of the two settings. With indoor and outdoor light, the choice leaned towards one quarter indoor and three quarters outdoor. For five photos with two similar lights, such as sun and shade, it leaned less strongly, towards an even blend. Neither test covered neon, coloured lamps or flash.
 
-A study from 2021 lit a person and the background separately, each with cooler or warmer lamps. With a warm background, the look of the skin decided the choice. With a cool one, people leaned towards the same colour of light on both. Only the abstract was read. It gives no number of people.
+[A study from 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193) lit a person and the background separately, each with cooler or warmer lamps. With a warm background, the look of the skin decided the choice. With a cool one, people leaned towards the same colour of light on both. Only the abstract was read. It gives no number of people.
 
 ## Things to try
 

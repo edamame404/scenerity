@@ -35,11 +35,11 @@ The program picks by colour and does not know what a thing is. A change to the r
 
 ## What is known about it
 
-In a study from 1995, ten people rated photos of natural scenes with changed colours. When the hues were turned, ratings of quality and naturalness fell as soon as they left the original. Strength of colour mattered less. People slightly preferred more colourful versions, although these looked somewhat unnatural to them.
+In [a study from 1995](https://doi.org/10.1117/12.207555), ten people rated photos of natural scenes with changed colours. When the hues were turned, ratings of quality and naturalness fell as soon as they left the original. Strength of colour mattered less. People slightly preferred more colourful versions, although these looked somewhat unnatural to them.
 
-A second study from that year found the same gap between liking and naturalness. It shrank when the pictures were darker. In a third, from 1997, people again preferred slightly more colour than in the original.
+[A second study from that year](https://doi.org/10.2352/cic.1995.3.1.art00037) found the same gap between liking and naturalness. It shrank when the pictures were darker. [In a third, from 1997](https://pure.tue.nl/ws/files/1539825/621989.pdf), people again preferred slightly more colour than in the original.
 
-In a study from 2023, people rated everyday photos in full colour, in grey and with half the colour. Pleasant photos were rated most pleasant in full colour. Unpleasant ones were rated worse in colour than in grey, but better in full colour than with half.
+In [a study from 2023](https://doi.org/10.3758/s13423-023-02357-4), people rated everyday photos in full colour, in grey and with half the colour. Pleasant photos were rated most pleasant in full colour. Unpleasant ones were rated worse in colour than in grey, but better in full colour than with half.
 
 Only the summaries of these four studies were read. They do not mention presets or tinted shadows.
 

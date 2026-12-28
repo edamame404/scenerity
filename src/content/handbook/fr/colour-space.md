@@ -32,9 +32,9 @@ Dans un fichier RAW, l’espace n’est pas encore fixé. On le choisit au momen
 
 ## Ce que les études ont trouvé
 
-Dans une expérience, 9 personnes ont regardé des dégradés gris et colorés dans un casque de réalité virtuelle. Plus le dégradé était sombre, plus il fallait de bits pour que les bandes disparaissent. Pour le gris en sRVB, le graphique de l’article indique environ 7,7 bits pour le dégradé le plus clair et environ 9,6 pour le plus sombre.
+[Dans une expérience, 9 personnes](https://www.cl.cam.ac.uk/~gd355/publications/hvei19_paper.pdf) ont regardé des dégradés gris et colorés dans un casque de réalité virtuelle. Plus le dégradé était sombre, plus il fallait de bits pour que les bandes disparaissent. Pour le gris en sRVB, le graphique de l’article indique environ 7,7 bits pour le dégradé le plus clair et environ 9,6 pour le plus sombre.
 
-Dans une autre, 23 personnes qui savaient reconnaître l’effet de bandes ont noté 86 courts extraits vidéo, tous en 8 bits. Les notes couvraient presque toute l’échelle, d’invisible à impossible à regarder.
+[Dans une autre, 23 personnes](https://arxiv.org/abs/2102.00079) qui savaient reconnaître l’effet de bandes ont noté 86 courts extraits vidéo, tous en 8 bits. Les notes couvraient presque toute l’échelle, d’invisible à impossible à regarder.
 
 Aucune des deux expériences n’a utilisé de photos fixes. On n’a trouvé aucune étude qui compare les mêmes photos en sRVB et en Adobe RVB.
 

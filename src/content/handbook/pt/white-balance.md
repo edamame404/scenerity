@@ -37,9 +37,9 @@ No modo automático, fotos do mesmo lugar podem sair com cores diferentes. Um aj
 
 ## O que os estudos encontraram
 
-Em um estudo de 2025 com fotos de celular, 20 pessoas compararam pares. Uma das versões foi corrigida com uma cartela de cores. Na outra, quem fotografou tinha ajustado a cor a olho, para que parecesse natural e próxima do que se via. As pessoas escolheram a versão de quem fotografou como a mais natural em 72% das comparações. As 100 fotos foram tiradas do grupo em que as duas versões mais diferiam.
+[Em um estudo de 2025](https://arxiv.org/html/2504.05623v2) com fotos de celular, 20 pessoas compararam pares. Uma das versões foi corrigida com uma cartela de cores. Na outra, quem fotografou tinha ajustado a cor a olho, para que parecesse natural e próxima do que se via. As pessoas escolheram a versão de quem fotografou como a mais natural em 72% das comparações. As 100 fotos foram tiradas do grupo em que as duas versões mais diferiam.
 
-Em um estudo mais antigo, com fotos que tinham [luz interna e externa juntas](handbook:mixed-light), 39 pessoas preferiram, na maioria das vezes, a versão corrigida para a luz externa, que deixava quente a luz interna.
+[Em um estudo mais antigo](https://openaccess.thecvf.com/content_cvpr_2016/papers/Cheng_Two_Illuminant_Estimation_CVPR_2016_paper.pdf), com fotos que tinham [luz interna e externa juntas](handbook:mixed-light), 39 pessoas preferiram, na maioria das vezes, a versão corrigida para a luz externa, que deixava quente a luz interna.
 
 ## Para experimentar
 

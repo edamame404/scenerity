@@ -33,13 +33,13 @@ Some things tend to draw the eye: faces, people, animals, words, and spots that 
 
 ## What studies found
 
-In one study, 15 people looked at 1003 photos for three seconds each. About 10 percent of the stops their eyes made were on faces and 11 percent on text. They also looked at animals, cars and hands. The middle drew them strongly: 40 percent of the stops fell in the central 11 percent of the picture. The first stop of each viewing was left out of the count.
+[In one study, 15 people](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf) looked at 1003 photos for three seconds each. About 10 percent of the stops their eyes made were on faces and 11 percent on text. They also looked at animals, cars and hands. The middle drew them strongly: 40 percent of the stops fell in the central 11 percent of the picture. The first stop of each viewing was left out of the count.
 
-Contrast explains only part of this. In 2017, 65 people looked at 40 photos to remember them. Maps of how much meaning others saw in each small piece matched the stops of their eyes more closely than maps of contrast did, from the first stop on.
+Contrast explains only part of this. [In 2017, 65 people](https://viscoglab.ucdavis.edu/sites/g/files/dgvnsk12381/files/inline-files/hendersonhayesnhbreprint.pdf) looked at 40 photos to remember them. Maps of how much meaning others saw in each small piece matched the stops of their eyes more closely than maps of contrast did, from the first stop on.
 
-Another team found that people looked at a face within the first two stops of the eye more than 80 percent of the time. In a later study, faces were looked at 16.6 times and text 11.1 times more than similar areas of the same size and position. Only the summaries of these two were read.
+[Another team found](https://proceedings.neurips.cc/paper/2007/hash/708f3cf8100d5e71834b1db77dfa15d6-Abstract.html) that people looked at a face within the first two stops of the eye more than 80 percent of the time. [In a later study](https://authors.library.caltech.edu/40670), faces were looked at 16.6 times and text 11.1 times more than similar areas of the same size and position. Only the summaries of these two were read.
 
-In another study people chose a quarter of a colour photo to keep. By a program's estimate, those parts were more eye-catching than the parts they avoided, for beginners and, less clearly, for photography students. No study was found that tested bright spots near the edge on their own.
+[In another study people chose](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) a quarter of a colour photo to keep. By a program's estimate, those parts were more eye-catching than the parts they avoided, for beginners and, less clearly, for photography students. No study was found that tested bright spots near the edge on their own.
 
 ## Things to try
 

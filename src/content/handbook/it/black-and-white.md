@@ -34,11 +34,11 @@ I manuali delle fotocamere descrivono così i filtri più comuni:
 
 ## Che cosa è emerso dagli studi
 
-Il colore aiuta le persone a riconoscere le scene. In uno studio con 20 studenti, foto di scene naturali sono state mostrate per una frazione di secondo. Gli studenti le hanno riconosciute meglio a colori che in bianco e nero. In una seconda prova, con 33 persone, accorgersi semplicemente di una foto appena visibile era altrettanto facile con e senza colore.
+Il colore aiuta le persone a riconoscere le scene. In [uno studio con 20 studenti](https://www.allpsych.uni-giessen.de/karl/pdf/31.recog.pdf), foto di scene naturali sono state mostrate per una frazione di secondo. Gli studenti le hanno riconosciute meglio a colori che in bianco e nero. In una seconda prova, con 33 persone, accorgersi semplicemente di una foto appena visibile era altrettanto facile con e senza colore.
 
-Una serie successiva di cinque esperimenti, con 20-36 persone ciascuno, ha messo alla prova la memoria. Le foto a colori sono state ricordate meglio di quelle in bianco e nero. Le scene in falsi colori non sono state ricordate meglio di quelle in grigio. Di questa serie è stato letto solo il comunicato stampa.
+[Una serie successiva di cinque esperimenti](https://doi.org/10.1037/0278-7393.28.3.509), con 20-36 persone ciascuno, ha messo alla prova la memoria. Le foto a colori sono state ricordate meglio di quelle in bianco e nero. Le scene in falsi colori non sono state ricordate meglio di quelle in grigio. Di questa serie è stato letto solo il comunicato stampa.
 
-Due studi hanno chiesto quanto piacciono le foto con e senza colore. In uno, del 2023, le foto piacevoli sono state giudicate più piacevoli a colori che in grigio, e quelle spiacevoli più spiacevoli. Nell’altro, del 2019, i paesaggi sono piaciuti di più a colori che in bianco e nero. Sono stati letti solo i riassunti, che non indicano il numero di persone.
+Due studi hanno chiesto quanto piacciono le foto con e senza colore. [In uno, del 2023](https://doi.org/10.3758/s13423-023-02357-4), le foto piacevoli sono state giudicate più piacevoli a colori che in grigio, e quelle spiacevoli più spiacevoli. [Nell’altro, del 2019](https://doi.org/10.3846/jeelm.2019.9805), i paesaggi sono piaciuti di più a colori che in bianco e nero. Sono stati letti solo i riassunti, che non indicano il numero di persone.
 
 ## Da provare
 

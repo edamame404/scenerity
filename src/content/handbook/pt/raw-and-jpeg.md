@@ -36,7 +36,7 @@ O RAW também tem limites. Onde o sensor ficou completamente cheio de luz, há [
 
 ## O que os estudos encontraram
 
-Em um estudo sobre a qualidade do JPEG participaram mais de 150 pessoas, e cada uma das 50 imagens foi avaliada por 30 delas. Cada imagem foi salva com 100 ajustes de qualidade. Na maioria das imagens, as pessoas notaram apenas de 4 a 7 quedas de qualidade ao longo de toda a escala. As perdas apareceram mais em céu liso do que em textura cheia de detalhes. As imagens foram mostradas em uma televisão grande e não foram editadas depois.
+Em um [estudo sobre a qualidade do JPEG](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf) participaram mais de 150 pessoas, e cada uma das 50 imagens foi avaliada por 30 delas. Cada imagem foi salva com 100 ajustes de qualidade. Na maioria das imagens, as pessoas notaram apenas de 4 a 7 quedas de qualidade ao longo de toda a escala. As perdas apareceram mais em céu liso do que em textura cheia de detalhes. As imagens foram mostradas em uma televisão grande e não foram editadas depois.
 
 Não foi encontrado nenhum estudo em que pessoas comparassem arquivos RAW editados com JPEGs editados.
 

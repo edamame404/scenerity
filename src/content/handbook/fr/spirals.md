@@ -40,11 +40,11 @@ Un escalier en colimaçon monte en tournant, comme un ressort (le mot exact est 
 
 ## Ce que l’on en sait
 
-Dans une étude en ligne, 118 personnes ont noté la beauté de 15 spirales dessinées. Les goûts différaient, et les auteurs ont distingué trois groupes : 33 personnes préféraient les spirales régulières, 45 la spirale d’or et d’autres à croissance rapide, et 40 faisaient moins de différence entre elles.
+[Dans une étude en ligne](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 118 personnes ont noté la beauté de 15 spirales dessinées. Les goûts différaient, et les auteurs ont distingué trois groupes : 33 personnes préféraient les spirales régulières, 45 la spirale d’or et d’autres à croissance rapide, et 40 faisaient moins de différence entre elles.
 
-Dans un deuxième test, 79 personnes ont choisi entre trois spirales, présentées deux par deux. La régulière, la croissante et la spirale d’or sont arrivées en tête à peu près aussi souvent l’une que l’autre.
+[Dans un deuxième test](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 79 personnes ont choisi entre trois spirales, présentées deux par deux. La régulière, la croissante et la spirale d’or sont arrivées en tête à peu près aussi souvent l’une que l’autre.
 
-C’étaient de simples lignes sur fond blanc. Une enquête en ligne de 2021 a essayé la spirale d’or comme guide pour composer des photos. Les versions faites avec elle n’ont pas été préférées à celles faites sans le nombre d’or. Seul le résumé (abstract) a été lu. On n’a trouvé aucune étude sur des photos de spirales réelles.
+C’étaient de simples lignes sur fond blanc. [Une enquête en ligne de 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) a essayé la spirale d’or comme guide pour composer des photos. Les versions faites avec elle n’ont pas été préférées à celles faites sans le nombre d’or. Seul le résumé (abstract) a été lu. On n’a trouvé aucune étude sur des photos de spirales réelles.
 
 ## À essayer
 

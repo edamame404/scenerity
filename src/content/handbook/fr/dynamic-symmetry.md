@@ -36,13 +36,13 @@ La [méthode des diagonales](handbook:diagonal-method) paraît semblable, mais s
 
 ## Ce que l’on en sait
 
-Jay Hambidge a décrit ce système dans des livres imprimés en 1920 et en 1926. Il a mesuré des bâtiments grecs et pensait que les Grecs s’en étaient servis pour les concevoir. Deux critiques, Edwin Blake et Rhys Carpenter, ont contesté cette idée en 1921 : comme l’explique l’historien de l’art Michael Quick, les versions les plus complètes pouvaient décrire n’importe quelle forme. En 1979, un texte de Lee Malone disait ces théories discréditées. Des peintres comme George Bellows ont bien utilisé ce système.
+Jay Hambidge a décrit ce système dans des [livres imprimés en 1920](https://archive.org/details/dynamicsymmetry00hamb) et en 1926. Il a mesuré des bâtiments grecs et pensait que les Grecs s’en étaient servis pour les concevoir. Deux critiques, [Edwin Blake](https://archive.org/details/jstor-3046381) et [Rhys Carpenter](https://archive.org/details/jstor-497887), ont contesté cette idée en 1921 : comme l’explique [l’historien de l’art Michael Quick](https://catalog.hathitrust.org/Record/002563669), les versions les plus complètes pouvaient décrire n’importe quelle forme. En 1979, un texte de Lee Malone disait ces théories discréditées. Des peintres comme George Bellows ont bien utilisé ce système.
 
 On dit aussi qu’Henri Cartier-Bresson travaillait ainsi. Wikipédia le répète sans source. Dans des propos cités par un magazine, il espère que la « règle d’or » ne sera jamais gravée sur le verre de visée d’un appareil photo. On n’a trouvé aucune parole de lui sur la symétrie dynamique.
 
-On n’a trouvé aucune étude qui teste si les gens préfèrent les photos composées sur ces lignes. Une étude de 2011 a la symétrie dynamique dans son titre, mais désigne ainsi le [nombre d’or](handbook:golden-ratio).
+On n’a trouvé aucune étude qui teste si les gens préfèrent les photos composées sur ces lignes. [Une étude de 2011](https://doi.org/10.2190/em.29.2.f) a la symétrie dynamique dans son titre, mais désigne ainsi le [nombre d’or](handbook:golden-ratio).
 
-Dans une étude de 2026, 250 personnes ont évalué des groupes de formes simples, et les groupes obliques ont paru plus dynamiques et moins stables que les groupes horizontaux et verticaux. Elle n’a utilisé aucune photo et n’a pas encore été vérifiée par d’autres chercheurs (prépublication). Seuls les résumés de ces deux études ont été lus.
+Dans [une étude de 2026](https://doi.org/10.64898/2026.07.22.739875), 250 personnes ont évalué des groupes de formes simples, et les groupes obliques ont paru plus dynamiques et moins stables que les groupes horizontaux et verticaux. Elle n’a utilisé aucune photo et n’a pas encore été vérifiée par d’autres chercheurs (prépublication). Seuls les résumés de ces deux études ont été lus.
 
 ## À essayer
 

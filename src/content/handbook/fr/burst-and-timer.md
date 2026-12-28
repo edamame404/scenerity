@@ -35,7 +35,7 @@ Une rafale a quand même des trous. À 12 photos par seconde et 1/500, l’obtur
 
 ## Ce que les études ont trouvé
 
-Une étude s’est intéressée au choix entre plusieurs photos d’un même visage. 102 étudiants ont choisi des photos de profil parmi 12 photos d’eux-mêmes et parmi 12 photos d’une personne inconnue. D’autres personnes ont ensuite noté les photos en ligne : 160 dans une première expérience et 432 dans une seconde.
+[Une étude](https://doi.org/10.1186/s41235-017-0058-3) s’est intéressée au choix entre plusieurs photos d’un même visage. 102 étudiants ont choisi des photos de profil parmi 12 photos d’eux-mêmes et parmi 12 photos d’une personne inconnue. D’autres personnes ont ensuite noté les photos en ligne : 160 dans une première expérience et 432 dans une seconde.
 
 Les photos choisies par une personne inconnue faisaient une impression plus favorable que celles que les gens avaient choisies d’eux-mêmes. Dans la première expérience, cela ne valait que pour les photos destinées aux réseaux professionnels. Dans la seconde, cela valait pour la confiance et la compétence, sans différence claire pour l’attrait physique. L’étude n’a testé ni les rafales ni les sujets en mouvement.
 

@@ -40,9 +40,9 @@ The swan file has about a fifth of the pixels that this camera records. It was c
 
 ## What is known about it
 
-In 2010 two researchers collected 68,729 photos linked from sale adverts in the San Francisco area. About 48 percent still had camera notes, and about 1.3 percent held a place. In a test with a phone of that time, the place stored in a photo of a bike led them to within about a metre.
+[In 2010 two researchers](https://static.usenix.org/events/hotsec10/tech/full_papers/Friedland.pdf) collected 68,729 photos linked from sale adverts in the San Francisco area. About 48 percent still had camera notes, and about 1.3 percent held a place. In a test with a phone of that time, the place stored in a photo of a bike led them to within about a metre.
 
-In 2019 the press standards group IPTC tested 16 sites and services. Some gave back the file with its notes, some kept a part, some removed them, and two offered no copy to check. This may be different today.
+In 2019 the press standards group [IPTC tested 16 sites](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/) and services. Some gave back the file with its notes, some kept a part, some removed them, and two offered no copy to check. This may be different today.
 
 No study was found on whether reading the settings helps people learn photography faster. The search was short.
 

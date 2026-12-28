@@ -32,13 +32,13 @@ Una carta de color tiene muchos cuadros de colores conocidos. La fotografías co
 - Una lectura sirve para una luz. Con [luz mixta](handbook:mixed-light), como la de una lámpara y una ventana en el mismo encuadre, la otra luz conserva su tinte.
 - También se quita el color de una puesta de sol o de una vela. Otro [balance de blancos](handbook:white-balance) puede conservarlo.
 
-Con [archivos RAW](handbook:raw-and-jpeg) puedes fotografiar la tarjeta una vez y hacer clic en ella más tarde, al editar. Un JPEG deja menos margen. Un estudio de 2019, del que aquí solo se leyó el resumen, explica por qué: después del balance de blancos, la cámara vuelve a cambiar los colores, y eso es difícil de deshacer.
+Con [archivos RAW](handbook:raw-and-jpeg) puedes fotografiar la tarjeta una vez y hacer clic en ella más tarde, al editar. Un JPEG deja menos margen. [Un estudio de 2019](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html), del que aquí solo se leyó el resumen, explica por qué: después del balance de blancos, la cámara vuelve a cambiar los colores, y eso es difícil de deshacer.
 
 ## Qué encontraron los estudios
 
-En un estudio de 2025 con 20 personas, descrito en [balance de blancos](handbook:white-balance), las fotos con el color ajustado a ojo se consideraron más naturales que las corregidas con una carta de color en el 72 % de las comparaciones.
+En un [estudio de 2025 con 20 personas](https://arxiv.org/html/2504.05623v2), descrito en [balance de blancos](handbook:white-balance), las fotos con el color ajustado a ojo se consideraron más naturales que las corregidas con una carta de color en el 72 % de las comparaciones.
 
-En un estudio de 2022 se fotografiaron piezas de silicona de colores con una cámara Nikon. En una caja con luz uniforme (caja de luz), los colores quedaron más lejos de los medidos después de calibrar con una tarjeta gris que sin ella. El artículo no dice que las fotos sin tarjeta usaran el modo automático.
+En [un estudio de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) se fotografiaron piezas de silicona de colores con una cámara Nikon. En una caja con luz uniforme (caja de luz), los colores quedaron más lejos de los medidos después de calibrar con una tarjeta gris que sin ella. El artículo no dice que las fotos sin tarjeta usaran el modo automático.
 
 ## Para probar
 

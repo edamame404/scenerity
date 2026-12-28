@@ -34,7 +34,7 @@
 
 ## 目前知道些什么
 
-清晰的薄层和光的减少，都来自光学原理。简短查找之后，没有找到把小东西的近摄照片和取景更宽的照片作比较的研究。有两项研究比较接近。小的物体在画面里也小时，人们往往更喜欢（[主体有多大](handbook:subject-size)）。从很近处拍的脸，得分比从较远处拍的同一张脸略低（[距离与焦距](handbook:distance-and-focal-length)）。
+清晰的薄层和光的减少，都来自光学原理。简短查找之后，没有找到把小东西的近摄照片和取景更宽的照片作比较的研究。有两项研究比较接近。[小的物体在画面里也小时](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf)，人们往往更喜欢（[主体有多大](handbook:subject-size)）。[从很近处拍的脸](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301)，得分比从较远处拍的同一张脸略低（[距离与焦距](handbook:distance-and-focal-length)）。
 
 这里的照片都不知道拍摄距离，也没有哪张能确认是等倍。
 

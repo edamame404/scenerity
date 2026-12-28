@@ -34,11 +34,11 @@ Wurden Fotos im selben Licht aufgenommen, können Sie eines abstimmen und die Ei
 
 ## Was darüber bekannt ist
 
-Eine Studie von Afifi und anderen aus dem Jahr 2019 verwendete über 65.000 Paare aus falsch und richtig abgeglichenen Bildern. Fertige Bilder sind schwer zu korrigieren, schreiben die Autoren, weil die Kamera die Farben nach dem Weißabgleich noch einmal verändert, ungleichmäßig und je nach Modell anders.
+[Eine Studie von Afifi und anderen](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html) aus dem Jahr 2019 verwendete über 65.000 Paare aus falsch und richtig abgeglichenen Bildern. Fertige Bilder sind schwer zu korrigieren, schreiben die Autoren, weil die Kamera die Farben nach dem Weißabgleich noch einmal verändert, ungleichmäßig und je nach Modell anders.
 
-In einem Experiment von 2021 mit einer Person in unterschiedlichem Licht hing die Wahl der Teilnehmenden von der Farbe des Hintergrunds ab ([Mischlicht](handbook:mixed-light)). In einer Studie von 2016 mit acht Arten von Licht änderte sich das bevorzugte Weiß mit dem Licht und mit dem Motiv.
+[In einem Experiment von 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193) mit einer Person in unterschiedlichem Licht hing die Wahl der Teilnehmenden von der Farbe des Hintergrunds ab ([Mischlicht](handbook:mixed-light)). [In einer Studie von 2016](https://doi.org/10.2352/issn.2470-1173.2016.13.iqsp-219) mit acht Arten von Licht änderte sich das bevorzugte Weiß mit dem Licht und mit dem Motiv.
 
-In einer Studie von 2009 stimmten die Teilnehmenden dasselbe Foto anders ab, wenn daneben ein zweites zu sehen war, das in anderem Licht aufgenommen war. In etwa 60 Prozent von 84 Antworten ließen sie dann mehr vom Farbstich stehen.
+[In einer Studie von 2009](https://doi.org/10.2352/cic.2009.17.1.art00037) stimmten die Teilnehmenden dasselbe Foto anders ab, wenn daneben ein zweites zu sehen war, das in anderem Licht aufgenommen war. In etwa 60 Prozent von 84 Antworten ließen sie dann mehr vom Farbstich stehen.
 
 Von diesen vier Studien wurden nur die Zusammenfassungen gelesen. Die beiden zum bevorzugten Weiß nennen keine Teilnehmerzahl.
 

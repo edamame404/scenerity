@@ -38,9 +38,9 @@ Możesz też pozwolić, żeby ciemny kształt na tle jasnego nieba pozostał cie
 
 ## Co wykazały badania
 
-W jednym badaniu przeprowadzono dwa eksperymenty z 10 obrazami, jeden z udziałem 22 osób, drugi 16. Obrazy HDR ściśnięte do możliwości zwykłego ekranu często oceniano nie lepiej niż najlepszą pojedynczą ekspozycję. Obrazy pokazane z szerokim zakresem na specjalnym ekranie HDR oceniono wyżej niż te na zwykłym. Przeczytano tylko stronę internetową autorów i krótkie omówienie w innej pracy.
+[W jednym badaniu](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf) przeprowadzono dwa eksperymenty z 10 obrazami, jeden z udziałem 22 osób, drugi 16. Obrazy HDR ściśnięte do możliwości zwykłego ekranu często oceniano nie lepiej niż najlepszą pojedynczą ekspozycję. Obrazy pokazane z szerokim zakresem na specjalnym ekranie HDR oceniono wyżej niż te na zwykłym. Przeczytano tylko stronę internetową autorów i krótkie omówienie w innej pracy.
 
-W tej innej pracy, z 2008 roku, sprawdzono 14 sposobów ściskania zakresu na trzech scenach, z udziałem 20 osób. Pod względem naturalności wyniku sposoby, które cały obraz traktują jednakowo, często wypadały lepiej niż te, które działają obszar po obszarze. We wcześniejszym badaniu z udziałem 14 osób sposoby działające obszar po obszarze pokazywały więcej szczegółów w jasnych miejscach. Od tego czasu aparaty i telefony się zmieniły.
+W [tej innej pracy, z 2008 roku](https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf), sprawdzono 14 sposobów ściskania zakresu na trzech scenach, z udziałem 20 osób. Pod względem jakości wyniku sposoby, które cały obraz traktują jednakowo, często wypadały lepiej niż te, które działają obszar po obszarze. [We wcześniejszym badaniu](https://doi.org/10.1117/12.587782) z udziałem 14 osób sposoby działające obszar po obszarze pokazywały więcej szczegółów w jasnych miejscach. Od tego czasu aparaty i telefony się zmieniły.
 
 ## Co wypróbować
 

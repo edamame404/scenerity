@@ -35,9 +35,9 @@ Algunos flashes pueden parpadear muy rápido mientras la abertura entre las cort
 
 ## Qué se sabe de ello
 
-En un estudio se fotografió a 10 personas con seis tipos de luz, entre ellos un flash integrado. A quienes vieron las fotos les parecieron más atractivas con una luz dentro de una caja de tela (softbox) desde arriba, a 45 grados, y menos con una luz justo encima de la cabeza. Solo se leyó el resumen, que no da ningún resultado para el flash.
+[En un estudio](https://doi.org/10.1097/iop.0000000000002110) se fotografió a 10 personas con seis tipos de luz, entre ellos un flash integrado. A quienes vieron las fotos les parecieron más atractivas con una luz dentro de una caja de tela (softbox) desde arriba, a 45 grados, y menos con una luz justo encima de la cabeza. Solo se leyó el resumen, que no da ningún resultado para el flash.
 
-Un estudio de 14 especies de peces encontró que los flashes tenían poco efecto, no más que la presencia de personas cerca. Que los tocaran y sujetaran les causó un estrés fuerte. En otro estudio, el comportamiento de unos lagartos no cambió después de un flash, pero se hicieron señales con menos frecuencia tras el sonido de un obturador. Solo se leyeron los resúmenes. No se encontró ningún estudio controlado del flash con aves.
+[Un estudio de 14 especies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6345839/) de peces encontró que los flashes tenían poco efecto, no más que la presencia de personas cerca. Que los tocaran y sujetaran les causó un estrés fuerte. [En otro estudio](https://doi.org/10.1093/czoolo/57.1.77), el comportamiento de las hembras de una especie de lagarto no cambió después de un flash, pero se hicieron señales con menos frecuencia tras el sonido de un obturador. Solo se leyeron los resúmenes. No se encontró ningún estudio controlado del flash con aves.
 
 ## Para probar
 

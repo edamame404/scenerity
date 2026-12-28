@@ -34,15 +34,15 @@ Un ciel lisse peut montrer des paliers au lieu d’un passage progressif d’un 
 
 ## Des outils qui ont appris à partir de photos
 
-Certains logiciels suppriment le bruit avec un réseau entraîné sur de nombreuses images (apprentissage automatique, souvent vendu sous le nom d’IA). Ils peuvent nettoyer une photo en gardant davantage de contours. Des chercheurs qui étudient ce sujet écrivent qu’un tel réseau peut trop s’appuyer sur les images de son entraînement et ajouter des détails qui n’ont jamais existé. Seul le résumé de leur article a été lu ici.
+Certains logiciels suppriment le bruit avec un réseau entraîné sur de nombreuses images (apprentissage automatique, souvent vendu sous le nom d’IA). Ils peuvent nettoyer une photo en gardant davantage de contours. [Des chercheurs qui étudient ce sujet](https://arxiv.org/abs/2201.00429) écrivent qu’un tel réseau peut trop s’appuyer sur les images de son entraînement et ajouter des détails qui n’ont jamais existé. Seul le résumé de leur article a été lu ici.
 
 World Press Photo, un concours de photos d’actualité et de photos documentaires, cite la réduction du bruit parmi les outils intelligents qu’il peut accepter, à condition qu’ils n’ajoutent aucune information nouvelle à la photo et n’en retirent aucune qui ait été enregistrée.
 
 ## Ce que l’on en sait
 
-Le grain fait-il paraître une photo plus nette ? Dans une étude avec des photos d’écorce en noir et blanc, la netteté perçue baissait en général quand le bruit augmentait, même si certaines personnes semblaient la trouver plus forte. Les points ajoutés aux contours ne faisaient que réduire la netteté. Les points ajoutés à la texture l’augmentaient. Seul le résumé a été lu, et il n’indique pas le nombre de personnes.
+Le grain fait-il paraître une photo plus nette ? Dans [une étude avec des photos d’écorce](https://doi.org/10.2352/j.imagingsci.technol.2011.55.3.030504) en noir et blanc, la netteté perçue baissait en général quand le bruit augmentait, même si certaines personnes semblaient la trouver plus forte. Les points ajoutés aux contours ne faisaient que réduire la netteté. Les points ajoutés à la texture l’augmentaient. Seul le résumé a été lu, et il n’indique pas le nombre de personnes.
 
-Dans une étude de 2024, des personnes ont comparé des photos avec plus ou moins de points et ont préféré à chaque fois la quantité la plus faible. Un grain semblable à celui d’un film n’a été préféré à un simple bruit aléatoire qu’à une force moyenne. En vidéo, elles préféraient l’absence totale de grain. Là encore, seul le résumé a été lu, sans le nombre de personnes.
+Dans [une étude de 2024](https://doi.org/10.2352/ei.2024.36.11.hvei-230), des personnes ont comparé des photos avec plus ou moins de points et ont préféré à chaque fois la quantité la plus faible. Un grain semblable à celui d’un film n’a été préféré à un simple bruit aléatoire qu’à une force moyenne. En vidéo, elles préféraient l’absence totale de grain. Là encore, seul le résumé a été lu, sans le nombre de personnes.
 
 ## À essayer
 

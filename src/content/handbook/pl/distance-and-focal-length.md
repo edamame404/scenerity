@@ -32,11 +32,11 @@ Mała matryca łapie tylko środek tego, co rzuca na nią obiektyw, więc widok 
 
 ## Co wykazały badania
 
-W jednym badaniu twarze 18 białych mężczyzn sfotografowano z 45 i ze 135 centymetrów i sprowadzono do tej samej wielkości. W teście internetowym z udziałem 268 osób twarze sfotografowane z większej odległości oceniano jako trochę bardziej godne zaufania, kompetentne i atrakcyjne. W innym teście uznawano je za cięższe.
+[W jednym badaniu](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) twarze 18 białych mężczyzn sfotografowano z 45 i ze 135 centymetrów i sprowadzono do tej samej wielkości. W teście internetowym z udziałem 268 osób twarze sfotografowane z większej odległości oceniano jako trochę bardziej godne zaufania, kompetentne i atrakcyjne. W innym teście uznawano je za cięższe.
 
-W innym badaniu 45 kobiet i mężczyzn sfotografowano przy 50, 85 i 105 milimetrach (w przeliczeniu na pełną klatkę), przesuwając aparat tak, żeby głowa miała zawsze tę samą wielkość. Wersję z 50 milimetrów, zrobioną z najbliższa, 369 studentów najrzadziej wybierało jako najatrakcyjniejszą.
+[W innym badaniu](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) 45 kobiet i mężczyzn sfotografowano przy 50, 85 i 105 milimetrach (w przeliczeniu na pełną klatkę), przesuwając aparat tak, żeby głowa miała zawsze tę samą wielkość. Wersję z 50 milimetrów, zrobioną z najbliższa, studenci najrzadziej wybierali jako najatrakcyjniejszą. Oceniało to 119 studentów, a inni oceniali inne cechy.
 
-Inni badacze wskazują na widza. Stwierdzili, że ludzie na ogół oglądają zdjęcia z długich obiektywów ze zbyt małej odległości, a z szerokich ze zbyt dużej, i tym tłumaczą spłaszczony lub rozciągnięty wygląd. Przeczytano tu tylko informację prasową i krótki list do czasopisma i w żadnym z nich nie podano liczby uczestników.
+[Inni badacze](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440305/) wskazują na widza. Stwierdzili, że ludzie na ogół oglądają zdjęcia z długich obiektywów ze zbyt małej odległości, a z szerokich ze zbyt dużej, i tym tłumaczą spłaszczony lub rozciągnięty wygląd. Przeczytano tu tylko informację prasową i [krótki list do czasopisma](https://escholarship.org/uc/item/0g40g8j8) i w żadnym z nich nie podano liczby uczestników.
 
 ## Co wypróbować
 

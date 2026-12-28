@@ -35,7 +35,7 @@ Anche una raffica ha dei vuoti. Con 12 foto al secondo e un tempo di 1/500, l’
 
 ## Che cosa è emerso dagli studi
 
-Uno studio ha esaminato la scelta tra più foto dello stesso volto. 102 studenti hanno scelto le foto per un profilo tra 12 foto proprie e tra 12 di una persona sconosciuta. Poi altre persone hanno valutato le foto online, 160 in un primo esperimento e 432 in un secondo.
+[Uno studio](https://doi.org/10.1186/s41235-017-0058-3) ha esaminato la scelta tra più foto dello stesso volto. 102 studenti hanno scelto le foto per un profilo tra 12 foto proprie e tra 12 di una persona sconosciuta. Poi altre persone hanno valutato le foto online, 160 in un primo esperimento e 432 in un secondo.
 
 Le foto scelte da una persona sconosciuta facevano un’impressione più favorevole di quelle che ciascuno aveva scelto per sé. Nel primo esperimento questo valeva solo per le foto destinate alle reti professionali. Nel secondo valeva per l’affidabilità e la competenza, senza una differenza chiara nell’attrattiva. Lo studio non ha messo alla prova raffiche né soggetti in movimento.
 

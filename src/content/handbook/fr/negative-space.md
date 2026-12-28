@@ -34,11 +34,11 @@ Vide ne veut pas forcément dire blanc ou sans rien. Un mur sombre ou des nuages
 
 ## Ce que les études ont trouvé
 
-Quand des personnes ont choisi entre plusieurs tailles d’une chose dans l’image, elles aimaient que les petites choses soient petites, avec plus d’espace autour, et que les grandes soient grandes. L’article sur [la taille du sujet dans l’image](handbook:subject-size) en dit plus.
+Quand des personnes [ont choisi entre plusieurs tailles](https://lirias.kuleuven.be/retrieve/173050) d’une chose dans l’image, elles aimaient que les petites choses soient petites, avec plus d’espace autour, et que les grandes soient grandes. L’article sur [la taille du sujet dans l’image](handbook:subject-size) en dit plus.
 
-Une autre étude a montré à 30 personnes des motifs gris créés par ordinateur, du plus simple au plus complexe. En moyenne, c’est une complexité intermédiaire qui plaisait le plus. Cette moyenne cachait deux groupes : 20 personnes aimaient moins les motifs à mesure qu’ils devenaient plus complexes, et 10 les aimaient davantage. C’étaient des motifs, sans photo ni sujet.
+[Une autre étude](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) a montré à 30 personnes des motifs gris créés par ordinateur, du plus simple au plus complexe. En moyenne, c’est une complexité intermédiaire qui plaisait le plus. Cette moyenne cachait deux groupes : 20 personnes aimaient moins les motifs à mesure qu’ils devenaient plus complexes, et 10 les aimaient davantage. C’étaient des motifs, sans photo ni sujet.
 
-Dans une troisième étude, des personnes recrutées en ligne ont recadré 68 photographies. Remplir le cadre avec le sujet allait de pair avec les recadrages choisis, mais les auteurs n’ont pas jugé ce résultat concluant. Seul le résumé de ce rapport a été lu.
+Dans une troisième étude, des personnes recrutées en ligne [ont recadré 68 photographies](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html). Remplir le cadre avec le sujet allait de pair avec les recadrages choisis, mais les auteurs n’ont pas jugé ce résultat concluant. Seul le résumé de ce rapport a été lu.
 
 ## À essayer
 

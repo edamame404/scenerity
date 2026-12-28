@@ -37,9 +37,9 @@ Un recadrage ou un grand tirage fait voir un manque de netteté qu’un petit é
 
 ## Ce que les études ont trouvé
 
-Quand des personnes regardaient des photos avec des parties nettes et des parties floues, leur regard allait plus tôt et plus souvent vers les parties nettes. Quand il s’agissait de trouver une zone nette ou une zone floue, la zone floue était trouvée plus vite. Seul le résumé de cette étude a été lu, et il ne dit pas combien de personnes y ont participé.
+Quand [des personnes regardaient des photos](https://doi.org/10.1037/a0029877) avec des parties nettes et des parties floues, leur regard allait plus tôt et plus souvent vers les parties nettes. Quand il s’agissait de trouver une zone nette ou une zone floue, la zone floue était trouvée plus vite. Seul le résumé de cette étude a été lu, et il ne dit pas combien de personnes y ont participé.
 
-Dans une autre étude, un fort flou faisait paraître plus proche un bâtiment signalé sur l’image d’une ville. Dix personnes y ont participé, et les réponses de sept d’entre elles ont été prises en compte. Quand le flou changeait seulement de gauche à droite, l’effet était beaucoup plus faible.
+Dans [une autre étude](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/), un fort flou faisait paraître plus proche un bâtiment signalé sur l’image d’une ville. Dix personnes y ont participé, et les réponses de sept d’entre elles ont été prises en compte. Quand le flou changeait seulement de gauche à droite, l’effet était beaucoup plus faible.
 
 ## À essayer
 

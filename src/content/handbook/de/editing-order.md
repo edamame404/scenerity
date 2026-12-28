@@ -43,7 +43,7 @@ Ein Programm merkt sich, was Sie geändert haben. Warum, weiß es nicht. Ein paa
 
 Ein Online-Lehrbuch auf einer Website des MIT setzt das Entfernen von Rauschen vor das Schärfen, weil Schärfen das übrige Rauschen verstärkt.
 
-Forschende haben Reihenfolgen für drei Aufgaben verglichen, die ein Computer mit Kameradaten erledigt: Rauschen entfernen, Pixel hinzufügen und die Farben berechnen. Liefen die Aufgaben nacheinander ab, veränderte die Reihenfolge die Qualität. In einem Netz, das alles zusammen erledigte, spielte sie eine viel geringere Rolle. Gelesen wurde nur die Zusammenfassung.
+[Forschende haben Reihenfolgen für drei Aufgaben verglichen](https://arxiv.org/abs/1905.02538v3), die ein Computer mit Kameradaten erledigt: Rauschen entfernen, Pixel hinzufügen und die Farben berechnen. Liefen die Aufgaben nacheinander ab, veränderte die Reihenfolge die Qualität. In einem Netz, das alles zusammen erledigte, spielte sie eine viel geringere Rolle. Gelesen wurde nur die Zusammenfassung.
 
 Es wurde keine Studie gefunden, die danach fragt, ob Menschen Fotos lieber mögen, die in einer bestimmten Reihenfolge bearbeitet wurden.
 

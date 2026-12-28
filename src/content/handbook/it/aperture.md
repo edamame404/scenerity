@@ -41,7 +41,7 @@ Alcune fotocamere tengono l’obiettivo aperto mentre inquadri, quindi sullo sch
 
 ## Che cosa è emerso dagli studi
 
-In uno studio 32 persone hanno valutato 339 foto con profondità di campo piccola, media o grande. In due tipi di foto su cinque la profondità ha cambiato in modo evidente quanto una foto sembrava bella: quella media ha avuto voti più bassi per gli animali e più alti per lo sport. Per la qualità complessiva, hanno avuto voti più alti le foto con una profondità grande.
+[In uno studio](https://repository.tudelft.nl/file/File_c73ead22-e75c-4f1d-8b93-c0add050fbd9) 32 persone hanno valutato 339 foto con profondità di campo piccola, media o grande. In due tipi di foto su cinque la profondità ha cambiato in modo evidente quanto una foto sembrava bella: quella media ha avuto voti più bassi per gli animali e più alti per lo sport. Per la qualità complessiva, hanno avuto voti più alti le foto con una profondità grande.
 
 Il gruppo comprendeva anche 24 foto di scene allestite, scattate a f/2, f/6,3 e f/22. Lì l’apertura ha fatto una differenza evidente, che cambiava da una scena all’altra.
 

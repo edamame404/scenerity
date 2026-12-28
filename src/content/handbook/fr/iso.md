@@ -38,9 +38,9 @@ Sur le Fujifilm X-T3, quand les deux limites sont atteintes et que la photo sera
 
 ## Ce que les études ont trouvé
 
-Dans une étude de laboratoire à Stanford, trois personnes ont cherché du bruit sur des plages unies. Elles commençaient à le voir quand il atteignait environ 3 à 5 % de la luminosité de la plage, en lumière faible comme en lumière vive. Trois personnes, c’est peu. Les auteurs citent aussi des travaux antérieurs où le bruit était plus difficile à voir sur une image que sur une plage unie.
+Dans [une étude de laboratoire à Stanford](https://web.stanford.edu/~wandell/data/papers/ThousandPhoton-spie-2005.pdf), trois personnes ont cherché du bruit sur des plages unies. Elles commençaient à le voir quand il atteignait environ 3 à 5 % de la luminosité de la plage, en lumière faible comme en lumière vive. Trois personnes, c’est peu. Les auteurs citent aussi [des travaux antérieurs](https://infoscience.epfl.ch/record/33959) où le bruit était plus difficile à voir sur une image que sur une plage unie.
 
-Une autre étude a calculé comment photographier en plusieurs vues une scène aux parties très claires et très sombres. Ses plans de prise de vue utilisaient des valeurs ISO bien plus élevées que les 100 ou 200 habituels et, pour un même temps total, les parties les plus sombres étaient plus propres. Seuls le résumé et la page du projet ont été lus.
+[Une autre étude](https://people.csail.mit.edu/hasinoff/hdrnoise/) a calculé comment photographier en plusieurs vues une scène aux parties très claires et très sombres. Ses plans de prise de vue utilisaient des valeurs ISO bien plus élevées que les 100 ou 200 habituels et, pour un même temps total, les parties les plus sombres étaient plus propres. Seuls le résumé et la page du projet ont été lus.
 
 ## À essayer
 

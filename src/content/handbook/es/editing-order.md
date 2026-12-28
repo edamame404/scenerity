@@ -43,7 +43,7 @@ Un programa recuerda qué cambiaste. No sabe por qué. Bastan unas palabras: «c
 
 Un libro de texto en línea, en un sitio del MIT, pone la eliminación del ruido antes del aumento de nitidez, porque este último refuerza el ruido que quede.
 
-Unos investigadores compararon distintos órdenes para tres tareas que un ordenador hace con los datos de la cámara: quitar el ruido, añadir píxeles y calcular los colores. Cuando las tareas se hacían una tras otra, el orden cambiaba la calidad. En una red que lo hacía todo a la vez, importaba mucho menos. Solo se leyó el resumen.
+[Unos investigadores compararon distintos órdenes](https://arxiv.org/abs/1905.02538v3) para tres tareas que un ordenador hace con los datos de la cámara: quitar el ruido, añadir píxeles y calcular los colores. Cuando las tareas se hacían una tras otra, el orden cambiaba la calidad. En una red que lo hacía todo a la vez, importaba mucho menos. Solo se leyó el resumen.
 
 No se ha encontrado ningún estudio que preguntara si la gente prefiere las fotos editadas en un orden a las editadas en otro.
 

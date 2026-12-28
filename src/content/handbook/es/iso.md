@@ -38,9 +38,9 @@ En la Fujifilm X-T3, cuando se alcanzan los dos límites y la foto aun así qued
 
 ## Qué encontraron los estudios
 
-En un estudio de laboratorio de Stanford, tres personas buscaron ruido en superficies lisas. Empezaron a verlo cuando alcanzaba aproximadamente entre el 3 y el 5 % de la luminosidad de la superficie, tanto con poca luz como con mucha. Tres personas son pocas. Los autores citan también trabajos anteriores en los que costaba más ver el ruido sobre una imagen que sobre una superficie lisa.
+En [un estudio de laboratorio de Stanford](https://web.stanford.edu/~wandell/data/papers/ThousandPhoton-spie-2005.pdf), tres personas buscaron ruido en superficies lisas. Empezaron a verlo cuando alcanzaba aproximadamente entre el 3 y el 5 % de la luminosidad de la superficie, tanto con poca luz como con mucha. Tres personas son pocas. Los autores citan también [trabajos anteriores](https://infoscience.epfl.ch/record/33959) en los que costaba más ver el ruido sobre una imagen que sobre una superficie lisa.
 
-Otro estudio calculó cómo fotografiar en varias tomas una escena con partes muy claras y muy oscuras. Sus planes usaban valores ISO mucho más altos que los habituales 100 o 200, y con el mismo tiempo total las partes más oscuras salían más limpias. Solo se leyeron el resumen y la página del proyecto.
+[Otro estudio](https://people.csail.mit.edu/hasinoff/hdrnoise/) calculó cómo fotografiar en varias tomas una escena con partes muy claras y muy oscuras. Sus planes usaban valores ISO mucho más altos que los habituales 100 o 200, y con el mismo tiempo total las partes más oscuras salían más limpias. Solo se leyeron el resumen y la página del proyecto.
 
 ## Para probar
 

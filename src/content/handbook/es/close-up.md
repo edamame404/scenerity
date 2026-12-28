@@ -34,7 +34,7 @@ El tamaño con que se registra una cosa se puede escribir con un número (amplia
 
 ## Qué se sabe de ello
 
-La franja fina y la pérdida de luz se deducen de la óptica. En una búsqueda breve no se encontró ningún estudio que comparara fotos de cosas pequeñas hechas muy de cerca con otras más amplias. Dos estudios se aproximan. Los objetos pequeños tendían a gustar más cuando se veían pequeños en el encuadre ([el tamaño del motivo](handbook:subject-size)). Las caras fotografiadas desde muy cerca recibieron valoraciones algo más bajas que las mismas caras desde más lejos ([distancia y distancia focal](handbook:distance-and-focal-length)).
+La franja fina y la pérdida de luz se deducen de la óptica. En una búsqueda breve no se encontró ningún estudio que comparara fotos de cosas pequeñas hechas muy de cerca con otras más amplias. Dos estudios se aproximan. [Los objetos pequeños tendían a gustar](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf) más cuando se veían pequeños en el encuadre ([el tamaño del motivo](handbook:subject-size)). [Las caras fotografiadas desde muy cerca](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) recibieron valoraciones algo más bajas que las mismas caras desde más lejos ([distancia y distancia focal](handbook:distance-and-focal-length)).
 
 No se conoce la distancia a la que se hicieron las fotos de esta página, y no consta que ninguna esté a tamaño natural.
 

@@ -32,11 +32,11 @@ Um sensor pequeno capta só o meio do que a lente projeta, por isso a vista é m
 
 ## O que os estudos encontraram
 
-Em um estudo, os rostos de 18 homens brancos foram fotografados a 45 e a 135 centímetros e ajustados para o mesmo tamanho. Em um teste on-line com 268 pessoas, os rostos fotografados de mais longe foram avaliados como um pouco mais confiáveis, competentes e atraentes. Em outro teste, eles pareceram mais pesados.
+[Em um estudo](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301), os rostos de 18 homens brancos foram fotografados a 45 e a 135 centímetros e ajustados para o mesmo tamanho. Em um teste on-line com 268 pessoas, os rostos fotografados de mais longe foram avaliados como um pouco mais confiáveis, competentes e atraentes. Em outro teste, eles pareceram mais pesados.
 
-Outro estudo fotografou 45 mulheres e homens a 50, 85 e 105 milímetros (em equivalência a full frame), movendo a câmera para que a cabeça ficasse sempre do mesmo tamanho. A versão de 50 milímetros, feita de mais perto, foi a que 369 estudantes escolheram menos vezes como a mais atraente.
+[Outro estudo fotografou](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) 45 mulheres e homens a 50, 85 e 105 milímetros (em equivalência a full frame), movendo a câmera para que a cabeça ficasse sempre do mesmo tamanho. A versão de 50 milímetros, feita de mais perto, foi a que os estudantes escolheram menos vezes como a mais atraente. Isso foi julgado por 119 estudantes, e outros julgaram características diferentes.
 
-Outros pesquisadores apontam para quem olha a foto. Eles constataram que as pessoas tendem a olhar as fotos feitas com teleobjetiva de perto demais e as feitas com grande-angular de longe demais, e explicam com isso a aparência achatada ou esticada. Aqui foram lidos apenas uma nota à imprensa e uma carta curta, e nenhuma das duas diz quantas pessoas participaram.
+[Outros pesquisadores](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440305/) apontam para quem olha a foto. Eles constataram que as pessoas tendem a olhar as fotos feitas com teleobjetiva de perto demais e as feitas com grande-angular de longe demais, e explicam com isso a aparência achatada ou esticada. Aqui foram lidos apenas uma nota à imprensa e [uma carta curta](https://escholarship.org/uc/item/0g40g8j8), e nenhuma das duas diz quantas pessoas participaram.
 
 ## Para experimentar
 

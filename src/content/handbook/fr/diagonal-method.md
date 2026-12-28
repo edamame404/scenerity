@@ -2,7 +2,7 @@
 
 Tracez à partir de chaque coin de la photo une ligne qui coupe ce coin exactement en deux, à 45°. Cela donne quatre lignes. La méthode des diagonales propose de placer un détail important, comme un œil ou une main, sur l’une d’elles.
 
-Elle a été décrite par le photographe et enseignant néerlandais Edwin Westhoff. Il avait enseigné la [règle des tiers](handbook:rule-of-thirds) et s’est mis à la vérifier sur des photographies, des peintures et des eaux-fortes.
+Elle a été décrite par le photographe et enseignant néerlandais Edwin Westhoff. Il avait enseigné la [règle des tiers](handbook:rule-of-thirds) et [s’est mis à la vérifier](https://en.wikipedia.org/wiki/Diagonal_method) sur des photographies, des peintures et des eaux-fortes.
 
 **Deux sortes de diagonales.** Une ligne qui relie deux coins opposés est la diagonale de l’image. Dans une photo carrée, elle est elle aussi à 45°, et les deux jeux de lignes se confondent. Dans une image plus allongée, ils se séparent, et les lignes qui vont d’un coin à l’autre relèvent d’une autre méthode, la [symétrie dynamique](handbook:dynamic-symmetry). En 3:2, une ligne à 45° rejoint le grand côté opposé aux deux tiers de sa longueur.
 
@@ -23,11 +23,11 @@ La méthode porte sur un seul détail. Vous choisissez ce qui compte dans la pho
 
 ## Ce que l’on en sait
 
-Westhoff a rapporté que des détails importants se trouvent souvent sur ces lignes, par exemple les yeux et les mains dans des œuvres de Rembrandt. Wikipédia signale que l’affirmation sur Rembrandt n’a pas de source. Les articles de Westhoff lui-même, de 2007 et 2009, n’ont pas été lus pour cette page.
+[Westhoff a rapporté](https://en.wikipedia.org/wiki/Diagonal_method) que des détails importants se trouvent souvent sur ces lignes, par exemple les yeux et les mains dans des œuvres de Rembrandt. Wikipédia signale que l’affirmation sur Rembrandt n’a pas de source. Les articles de Westhoff lui-même, de 2007 et 2009, n’ont pas été lus pour cette page.
 
 On n’a trouvé aucun test indépendant de la méthode, ni aucune étude qui demande aux gens s’ils préfèrent les photos composées ainsi. DPReview la montre sur deux versions tirées d’une même séance photo, et c’est le jugement personnel de l’auteur.
 
-Un résultat voisin vient de Berkeley, où des personnes ont choisi entre des images d’un seul objet placé à différents endroits. C’est le centre qu’elles préféraient. Les lignes à 45° n’étaient pas ce que l’on testait.
+[Un résultat voisin](https://palmerlab.berkeley.edu/spatial.html) vient de Berkeley, où des personnes ont choisi entre des images d’un seul objet placé à différents endroits. C’est le centre qu’elles préféraient. Les lignes à 45° n’étaient pas ce que l’on testait.
 
 ## À essayer
 

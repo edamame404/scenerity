@@ -34,7 +34,7 @@ To, jak duża rzecz zostaje zapisana, można wyrazić liczbą (skala odwzorowani
 
 ## Co o tym wiadomo
 
-Cienka ostra warstwa i utrata światła wynikają z optyki. W krótkich poszukiwaniach nie znaleziono badania, które porównywałoby zbliżenia małych rzeczy z szerszymi zdjęciami. Dwa badania są temu bliskie. Małe przedmioty na ogół bardziej podobały się ludziom, gdy były małe w kadrze ([jak duży jest główny motyw](handbook:subject-size)). Twarze sfotografowane z bardzo bliska oceniano trochę niżej niż te same twarze z większej odległości ([odległość i ogniskowa](handbook:distance-and-focal-length)).
+Cienka ostra warstwa i utrata światła wynikają z optyki. W krótkich poszukiwaniach nie znaleziono badania, które porównywałoby zbliżenia małych rzeczy z szerszymi zdjęciami. Dwa badania są temu bliskie. [Małe przedmioty na ogół bardziej podobały się ludziom](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf), gdy były małe w kadrze ([jak duży jest główny motyw](handbook:subject-size)). [Twarze sfotografowane z bardzo bliska](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) oceniano trochę niżej niż te same twarze z większej odległości ([odległość i ogniskowa](handbook:distance-and-focal-length)).
 
 Odległość, z jakiej zrobiono zdjęcia w tym artykule, nie jest znana i o żadnym nie wiadomo, żeby pokazywało coś w naturalnej wielkości.
 

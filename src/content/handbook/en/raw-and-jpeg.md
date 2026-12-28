@@ -36,7 +36,7 @@ RAW has limits too. Where the sensor was completely full of light, [the detail i
 
 ## What studies found
 
-In a study of JPEG quality, more than 150 people took part, and 30 of them judged each of 50 pictures. Every picture was saved at 100 quality settings. For most pictures people noticed only 4 to 7 drops in quality along the whole range. Losses showed more in smooth sky than in busy texture. The pictures were shown on a large television and were not edited afterwards.
+In [a study of JPEG quality](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf), more than 150 people took part, and 30 of them judged each of 50 pictures. Every picture was saved at 100 quality settings. For most pictures people noticed only 4 to 7 drops in quality along the whole range. Losses showed more in smooth sky than in busy texture. The pictures were shown on a large television and were not edited afterwards.
 
 No study was found in which people compared edited RAW files with edited JPEGs.
 

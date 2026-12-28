@@ -62,13 +62,13 @@ figures:
 sources:
   - { name: "Golden ratio, Wikipedia (Fechner, the Parthenon, Dalí, 565 paintings)", url: "https://en.wikipedia.org/wiki/Golden_ratio" }
   - { name: "Composition (visual arts), Wikipedia", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }
-  - { name: "Christopher Green, 1995: review of research on the golden section (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.1068/p240937" }
-  - { name: "McManus, Cook and Hunt, 2010: preferences for rectangles (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.1037/a0017316" }
-  - { name: "Stieger and Swami, 2015: the golden ratio in art pictures (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.1037/a0038506" }
+  - { name: "Christopher Green, 1995: review of research on the golden section (abstract)", url: "https://doi.org/10.1068/p240937" }
+  - { name: "McManus, Cook and Hunt, 2010: preferences for rectangles (abstract)", url: "https://doi.org/10.1037/a0017316" }
+  - { name: "Stieger and Swami, 2015: the golden ratio in art pictures (abstract)", url: "https://doi.org/10.1037/a0038506" }
   - { name: "Abeln and others, 2016: on cropping photographs (retells the selfie study)", url: "https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full" }
-  - { name: "Bruno and others, 2014: selfies and principles of composition (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.1163/22134913-00002027" }
-  - { name: "Ferg and others, 2011: preference judgment for dynamic symmetry (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.2190/em.29.2.f" }
+  - { name: "Bruno and others, 2014: selfies and principles of composition (abstract)", url: "https://doi.org/10.1163/22134913-00002027" }
+  - { name: "Ferg and others, 2011: preference judgment for dynamic symmetry (abstract)", url: "https://doi.org/10.2190/em.29.2.f" }
   - { name: "Vico-Prieto and others, 2016: the golden proportion in versions of Mondrian paintings", url: "https://www.uv.es/revispsi/articulos2.16/5Vico.pdf" }
-  - { name: "Gjonbalaj and others, 2021: the golden ratio and the appeal of photos (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.47611/jsrhs.v10i1.1346" }
+  - { name: "Gjonbalaj and others, 2021: the golden ratio and the appeal of photos (abstract)", url: "https://doi.org/10.47611/jsrhs.v10i1.1346" }
   - { name: "Fstoppers: crop overlays in Lightroom", url: "https://fstoppers.com/originals/dont-get-stuck-rule-thirds-lightroom-has-lot-more-offer-135275" }
   - { name: "Sony help guide: Golden Ratio Grid", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }

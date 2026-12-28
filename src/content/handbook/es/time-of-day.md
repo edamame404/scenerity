@@ -34,9 +34,9 @@ Una herramienta de planificación la cuenta desde que el sol está a 6 grados de
 
 ## Qué encontraron los estudios
 
-Unos investigadores midieron la luz que llegaba del cielo en un parque oscuro y en una gran ciudad, desde el día hasta entrada la noche. Tras la puesta de sol el color se desplazó hacia el azul y luego volvió hacia el rojo. En el parque fue más azul con el sol unos 12 grados por debajo del horizonte; en la ciudad, a unos 6 grados por debajo, porque allí las lámparas tomaron el relevo antes.
+[Unos investigadores midieron la luz](https://www.nature.com/articles/srep26756) que llegaba del cielo en un parque oscuro y en una gran ciudad, desde el día hasta entrada la noche. Tras la puesta de sol el color se desplazó hacia el azul y luego volvió hacia el rojo. En el parque fue más azul con el sol unos 12 grados por debajo del horizonte; en la ciudad, a unos 6 grados por debajo, porque allí las lámparas tomaron el relevo antes.
 
-En un experimento en línea, 2509 personas vieron una ciudad o un paisaje natural creados por ordenador con luz y tiempo cambiantes. El amanecer y el atardecer fueron lo más valorado en ambos. Solo se leyó el resumen, y las escenas no eran fotografías.
+[En un experimento en línea](https://doi.org/10.1016/j.jenvp.2023.101955), 2509 personas vieron una ciudad o un paisaje natural creados por ordenador con luz y tiempo cambiantes. El amanecer y el atardecer fueron lo más valorado en ambos. Solo se leyó el resumen, y las escenas no eran fotografías.
 
 ## Para probar
 

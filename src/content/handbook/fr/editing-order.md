@@ -43,7 +43,7 @@ Un logiciel se souvient de ce que vous avez modifié. Il ne sait pas pourquoi. Q
 
 Un manuel en ligne, sur un site du MIT, place la réduction du bruit avant l’accentuation de la netteté, parce que l’accentuation renforce le bruit qui reste.
 
-Des chercheurs ont comparé différents ordres pour trois tâches qu’un ordinateur effectue sur les données de l’appareil : enlever le bruit, ajouter des pixels et calculer les couleurs. Quand ces tâches étaient faites l’une après l’autre, l’ordre changeait la qualité. Dans un réseau de neurones qui faisait tout en même temps, il comptait beaucoup moins. Seul le résumé a été lu.
+Des [chercheurs ont comparé différents ordres](https://arxiv.org/abs/1905.02538v3) pour trois tâches qu’un ordinateur effectue sur les données de l’appareil : enlever le bruit, ajouter des pixels et calculer les couleurs. Quand ces tâches étaient faites l’une après l’autre, l’ordre changeait la qualité. Dans un réseau de neurones qui faisait tout en même temps, il comptait beaucoup moins. Seul le résumé a été lu.
 
 On n’a trouvé aucune étude qui demande si les gens préfèrent les photos retouchées dans un ordre plutôt que dans un autre.
 

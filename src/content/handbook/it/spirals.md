@@ -40,11 +40,11 @@ Una scala a chiocciola sale mentre gira, come una molla (la parola esatta è eli
 
 ## Che cosa se ne sa
 
-In uno studio online, 118 persone hanno valutato la bellezza di 15 spirali disegnate. I gusti erano diversi, e gli autori hanno trovato tre gruppi: 33 persone preferivano le spirali regolari, 45 preferivano quelle auree e altre che crescono in fretta, e 40 facevano meno differenza tra le une e le altre.
+[In uno studio online](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 118 persone hanno valutato la bellezza di 15 spirali disegnate. I gusti erano diversi, e gli autori hanno trovato tre gruppi: 33 persone preferivano le spirali regolari, 45 preferivano quelle auree e altre che crescono in fretta, e 40 facevano meno differenza tra le une e le altre.
 
-In una seconda prova, 79 persone hanno scelto tra tre spirali presentate a coppie. Quella regolare, quella crescente e quella aurea sono arrivate prime all’incirca con la stessa frequenza.
+[In una seconda prova](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 79 persone hanno scelto tra tre spirali presentate a coppie. Quella regolare, quella crescente e quella aurea sono arrivate prime all’incirca con la stessa frequenza.
 
-Erano semplici linee su fondo bianco. Un sondaggio online del 2021 ha provato la spirale aurea come guida per comporre le foto. Le versioni fatte con la spirale non sono state preferite a quelle fatte senza il rapporto aureo. Ne è stato letto solo il riassunto (l’abstract). Non è stato trovato nessuno studio su foto di spirali reali.
+Erano semplici linee su fondo bianco. [Un sondaggio online del 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) ha provato la spirale aurea come guida per comporre le foto. Le versioni fatte con la spirale non sono state preferite a quelle fatte senza il rapporto aureo. Ne è stato letto solo il riassunto (l’abstract). Non è stato trovato nessuno studio su foto di spirali reali.
 
 ## Da provare
 

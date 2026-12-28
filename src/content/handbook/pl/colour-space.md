@@ -32,9 +32,9 @@ W pliku RAW przestrzeń jest jeszcze nieustalona. Wybiera się ją przy [eksporc
 
 ## Co wykazały badania
 
-W jednym eksperymencie 9 osób oglądało gładkie szare i kolorowe wzory w goglach rzeczywistości wirtualnej. Im ciemniejszy był wzór, tym więcej bitów potrzebował, żeby pasy zniknęły. Dla szarości w sRGB wykres w publikacji pokazuje około 7,7 bitu przy najjaśniejszym wzorze i około 9,6 przy najciemniejszym.
+[W jednym eksperymencie 9 osób](https://www.cl.cam.ac.uk/~gd355/publications/hvei19_paper.pdf) oglądało gładkie szare i kolorowe wzory w goglach rzeczywistości wirtualnej. Im ciemniejszy był wzór, tym więcej bitów potrzebował, żeby pasy zniknęły. Dla szarości w sRGB wykres w publikacji pokazuje około 7,7 bitu przy najjaśniejszym wzorze i około 9,6 przy najciemniejszym.
 
-W innym 23 osoby, które wiedziały, jak wygląda banding, oceniały 86 krótkich klipów wideo, wszystkie w 8 bitach. Oceny objęły większość skali od niewidocznego po takie, którego nie da się oglądać.
+[W innym 23 osoby](https://arxiv.org/abs/2102.00079), które wiedziały, jak wygląda banding, oceniały 86 krótkich klipów wideo, wszystkie w 8 bitach. Oceny objęły większość skali od niewidocznego po takie, którego nie da się oglądać.
 
 W żadnym z tych eksperymentów nie użyto nieruchomych zdjęć. Nie znaleziono badania, które porównywałoby te same zdjęcia w sRGB i Adobe RGB.
 

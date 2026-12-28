@@ -59,4 +59,4 @@ figures:
 sources:
   - { name: "Golden spiral, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_spiral" }
   - { name: "Golden ratio, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_ratio" }
-  - { name: "Gjonbalaj and others, 2021: the golden ratio and the appeal of photos (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.47611/jsrhs.v10i1.1346" }
+  - { name: "Gjonbalaj and others, 2021: the golden ratio and the appeal of photos (abstract)", url: "https://doi.org/10.47611/jsrhs.v10i1.1346" }

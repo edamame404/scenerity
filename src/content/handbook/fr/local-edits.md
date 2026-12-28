@@ -40,9 +40,9 @@ Le même outil peut recouvrir un fil, un panneau ou une personne. Le logiciel re
 
 ## Ce que les études ont trouvé
 
-En laboratoire, 120 personnes ont vu une photo à côté d’une copie dans laquelle un objet avait été éclairci ou assombri à l’intérieur d’un masque. Elles savaient de quel objet il s’agissait. En moyenne, une modification d’environ un quart de cran suffisait pour obtenir trois bonnes réponses sur quatre. Un cran, c’est deux fois plus ou deux fois moins de lumière. Sur les objets clairs et sur les objets très texturés, des modifications plus petites se remarquaient déjà.
+[En laboratoire, 120 personnes](https://arxiv.org/abs/1912.06433) ont vu une photo à côté d’une copie dans laquelle un objet avait été éclairci ou assombri à l’intérieur d’un masque. Elles savaient de quel objet il s’agissait. En moyenne, une modification d’environ un quart de cran suffisait pour obtenir trois bonnes réponses sur quatre. Un cran, c’est deux fois plus ou deux fois moins de lumière. Sur les objets clairs et sur les objets très texturés, des modifications plus petites se remarquaient déjà.
 
-Dans une étude en ligne, 707 personnes ont regardé des photos de scènes réelles, dont certaines avec des choses enlevées, ajoutées ou modifiées, et ont dit pour chacune si elle avait été retouchée. Elles ont eu raison pour 66 % des photos, alors que répondre au hasard donnerait 50 %. Quand elles avaient répondu oui, elles montraient le bon endroit dans 45 % des cas, alors que le hasard donnerait 24 %.
+Dans [une étude en ligne](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514174/), 707 personnes ont regardé des photos de scènes réelles, dont certaines avec des choses enlevées, ajoutées ou modifiées, et ont dit pour chacune si elle avait été retouchée. Elles ont eu raison pour 66 % des photos, alors que répondre au hasard donnerait 50 %. Quand elles avaient répondu oui, elles montraient le bon endroit dans 45 % des cas, alors que le hasard donnerait 24 %.
 
 On n’a trouvé aucune étude qui mesure à quel point le bord d’un masque doit être doux pour que les gens cessent de le voir.
 

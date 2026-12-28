@@ -33,9 +33,9 @@ Irgendwo hört das Bild auf, und für jedes Ding nahe am Bildrand gibt es drei M
 
 Es wurde keine Studie gefunden, die Berührungen mit dem Rand, schmale Reste oder abgeschnittene Dinge auf Fotografien geprüft hat. Es lehren auch nicht alle dasselbe. Ein Ratgeber verlangt mehr Platz oder einen entschiedenen Schnitt. Ein anderer zeigt Motive direkt am Rand als eine Möglichkeit, Spannung zu erzeugen.
 
-Zwei Ergebnisse kommen dem Thema nahe. In Melbourne wählten 35 Menschen zwischen Bildern eines Baums vor zwei Hügeln. Ihnen gefiel der Baum besser, wenn er ein wenig seitlich stand, als wenn er genau auf einer Linie mit dem Gipfel oder mit der Lücke zwischen den Hügeln war. Das war eine Zeichnung, und die Linien trafen sich im Inneren des Bildes. Veröffentlicht wurde das als Poster.
+Zwei Ergebnisse kommen dem Thema nahe. [In Melbourne wählten 35 Menschen](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) zwischen Bildern eines Baums vor zwei Hügeln. Ihnen gefiel der Baum besser, wenn er ein wenig seitlich stand, als wenn er genau auf einer Linie mit dem Gipfel oder mit der Lücke zwischen den Hügeln war. Das war eine Zeichnung, und die Linien trafen sich im Inneren des Bildes. Veröffentlicht wurde das als Poster.
 
-In Gedächtnistests erinnern sich Menschen oft an mehr Umgebung, als das Foto gezeigt hat, so als ginge die Szene über die Ränder hinaus weiter (Grenzerweiterung, englisch „boundary extension“). In einer Studie mit Gruppen von 36 und 108 Menschen geschah das nach einer Unterbrechung von weniger als einer Zwanzigstelsekunde. Welche Ränder den Menschen gefallen, wurde dort nicht gefragt.
+In Gedächtnistests erinnern sich Menschen oft an mehr Umgebung, als das Foto gezeigt hat, so als ginge die Szene über die Ränder hinaus weiter (Grenzerweiterung, englisch „boundary extension“). [In einer Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC2754043/) mit Gruppen von 36 und 108 Menschen geschah das nach einer Unterbrechung von weniger als einer Zwanzigstelsekunde. Welche Ränder den Menschen gefallen, wurde dort nicht gefragt.
 
 ## Zum Ausprobieren
 

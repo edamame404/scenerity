@@ -32,9 +32,9 @@ The size, the shape and the softness of the border can usually be set. With a so
 
 ## What is known about it
 
-Eyes and blur have been studied with photographs. In a paper from 2013 people looked sooner and more often at a sharp place than at a blurred one, even when they were asked to look at both equally. When the task was to find a place that was sharp or blurred, they found the blurred one faster. The authors conclude that it depends on what a person is looking for. Only the summary was read here, and it does not give the number of people.
+Eyes and blur have been studied with photographs. In [a paper from 2013](https://doi.org/10.1037/a0029877) people looked sooner and more often at a sharp place than at a blurred one, even when they were asked to look at both equally. When the task was to find a place that was sharp or blurred, they found the blurred one faster. The authors conclude that it depends on what a person is looking for. Only the summary was read here, and it does not give the number of people.
 
-The phone camera mode mentioned above was tested by its makers with 6 people and 64 pictures. All of them preferred it to the two older methods in the test.
+The phone camera mode mentioned above was [tested by its makers](https://ar5iv.labs.arxiv.org/html/1806.04171) with 6 people and 64 pictures. All of them preferred it to the two older methods in the test.
 
 For darker corners no study was found that measured where people look. The advice that a vignette leads the eye to the middle comes from practice.
 

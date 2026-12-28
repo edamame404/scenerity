@@ -33,9 +33,9 @@ El encuadre acaba en algún sitio, y a cada cosa que está cerca del borde le pa
 
 No se ha encontrado ningún estudio que probara con fotografías lo que toca el borde, los restos o las cosas cortadas. Tampoco se enseña lo mismo en todas partes. Una guía pide más espacio o un corte decidido. Otra muestra motivos justo en el borde como una manera de añadir tensión.
 
-Dos resultados se acercan al tema. En Melbourne, 35 personas eligieron entre imágenes de un árbol delante de dos colinas. Prefirieron el árbol un poco a un lado antes que alineado exactamente con la cima o con el hueco entre las colinas. Era un dibujo, y las líneas se encontraban dentro de la imagen. Se publicó como póster.
+Dos resultados se acercan al tema. [En Melbourne, 35 personas](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) eligieron entre imágenes de un árbol delante de dos colinas. Prefirieron el árbol un poco a un lado antes que alineado exactamente con la cima o con el hueco entre las colinas. Era un dibujo, y las líneas se encontraban dentro de la imagen. Se publicó como póster.
 
-En pruebas de memoria, la gente suele recordar una vista más amplia que la que mostraba la foto, como si la escena siguiera más allá de los bordes (extensión de los límites). En un estudio, con grupos de 36 y 108 personas, esto ocurrió tras una interrupción de menos de una vigésima de segundo. No preguntó qué bordes gustan a la gente.
+En pruebas de memoria, la gente suele recordar una vista más amplia que la que mostraba la foto, como si la escena siguiera más allá de los bordes (extensión de los límites). [En un estudio](https://pmc.ncbi.nlm.nih.gov/articles/PMC2754043/), con grupos de 36 y 108 personas, esto ocurrió tras una interrupción de menos de una vigésima de segundo. No preguntó qué bordes gustan a la gente.
 
 ## Para probar
 

@@ -40,7 +40,7 @@ Nietrafionej ostrości nie da się potem przesunąć. Wyostrzanie wzmacnia kraw�
 
 ## Co o tym wiadomo
 
-Opisy pochodzą z instrukcji producentów, które mówią, do czego stworzono każdy tryb. Nie znaleziono niezależnego badania, które porównywałoby, jak często oba tryby chybiają, gdy motyw się porusza. Jeden fotograf sprawdził Nikona Z8 na nieruchomej tablicy testowej, robiąc około dziesięciu zdjęć w każdym trybie, i zobaczył niewielką różnicę ostrości między ustawieniem raz a śledzeniem. Wynik zależy od aparatu, obiektywu, światła i szybkości motywu.
+Opisy pochodzą z instrukcji producentów, które mówią, do czego stworzono każdy tryb. Nie znaleziono niezależnego badania, które porównywałoby, jak często oba tryby chybiają, gdy motyw się porusza. [Jeden fotograf sprawdził Nikona Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) na nieruchomej tablicy testowej, robiąc około dziesięciu zdjęć w każdym trybie, i zobaczył niewielką różnicę ostrości między ustawieniem raz a śledzeniem. Wynik zależy od aparatu, obiektywu, światła i szybkości motywu.
 
 ## Co wypróbować
 

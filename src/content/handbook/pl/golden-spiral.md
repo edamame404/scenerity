@@ -32,9 +32,9 @@ Niektóre sceny mają własną krzywą: schody, muszlę, drogę, szyję. Rysunek
 
 ## Co o tym wiadomo
 
-Znaleziono jeden test na zdjęciach: ankietę internetową z 2021 roku, którą przeprowadziło czworo autorów ze szkoły średniej. Ludzie wybierali między dwiema wersjami zdjęcia, z których jedną skomponowano według układu opartego na złotej proporcji. Spirala nie miała przewagi. Przeczytano tylko streszczenie, a nie podano w nim, ile osób odpowiedziało. Wyniki badań nad złotą proporcją w ogóle opisuje się jako nierozstrzygające.
+Znaleziono jeden test na zdjęciach: [ankietę internetową z 2021 roku](https://doi.org/10.47611/jsrhs.v10i1.1346), którą przeprowadziło czworo autorów ze szkoły średniej. Ludzie wybierali między dwiema wersjami zdjęcia, z których jedną skomponowano według układu opartego na złotej proporcji. Spirala nie miała przewagi. Przeczytano tylko streszczenie, a nie podano w nim, ile osób odpowiedziało. Wyniki badań nad złotą proporcją w ogóle opisuje się jako nierozstrzygające.
 
-W jednym badaniu internetowym zapytano 106 osób o same krzywe, bez zdjęć. Mniej więcej cztery osoby na pięć wolały złotą spiralę od podobnej, złożonej z ćwiartek okręgów (spirali Fibonacciego). Podaje to Wikipedia; samego badania na potrzeby tej strony nie przeczytano.
+W [jednym badaniu internetowym zapytano 106 osób](https://pmc.ncbi.nlm.nih.gov/articles/PMC11005508/) o same krzywe, bez zdjęć. Mniej więcej cztery osoby na pięć wolały złotą spiralę od podobnej, złożonej z ćwiartek okręgów (spirali Fibonacciego). Podaje to Wikipedia; samego badania na potrzeby tej strony nie przeczytano.
 
 Często mówi się, że złotą spiralę można znaleźć w muszlach łodzików i w galaktykach. Muszle rzeczywiście rosną po spirali z tej samej rodziny, ale większość w wyraźnie innym tempie. Ramiona galaktyk też nie układają się dokładnie według niej.
 

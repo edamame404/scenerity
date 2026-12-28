@@ -57,4 +57,4 @@ sources:
   - { name: "Webiano: Dynamic symmetry (names of the two diagonals)", url: "https://webiano.digital/knowledge-base/photography/composition/dynamic-symmetry/" }
   - { name: "Castellotti, Blini, Del Viva and Zaidi 2026: Dynamism in paintings and photographs (summary of a preprint)", url: "https://sciety.org/articles/activity/10.64898/2026.07.22.739875" }
   - { name: "Apogee Photo: golden ratio compositions (quotes Cartier-Bresson)", url: "https://www.apogeephoto.com/richard-avedon-henri-cartier-bresson-and-golden-ratio-compositions/" }
-  - { name: "Ferg and others, 2011: preference judgment for dynamic symmetry (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.2190/em.29.2.f" }
+  - { name: "Ferg and others, 2011: preference judgment for dynamic symmetry (abstract)", url: "https://doi.org/10.2190/em.29.2.f" }

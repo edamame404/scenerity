@@ -38,9 +38,9 @@ On the Fujifilm X-T3, when both limits are reached and the photo would still be 
 
 ## What studies found
 
-In a laboratory study at Stanford, three people looked for noise on plain patches. They began to see it when it reached about 3 to 5 percent of the brightness of the patch, in dim and in bright conditions. Three people are few. The authors also cite earlier work in which noise was harder to see on top of a picture than on a plain patch.
+In [a laboratory study at Stanford](https://web.stanford.edu/~wandell/data/papers/ThousandPhoton-spie-2005.pdf), three people looked for noise on plain patches. They began to see it when it reached about 3 to 5 percent of the brightness of the patch, in dim and in bright conditions. Three people are few. The authors also cite [earlier work](https://infoscience.epfl.ch/record/33959) in which noise was harder to see on top of a picture than on a plain patch.
 
-Another study calculated how to photograph a scene with very bright and very dark parts in several shots. Its plans used much higher ISO values than the usual 100 or 200, and in the same total time the darkest parts came out cleaner. Only the summary and the project page were read.
+[Another study](https://people.csail.mit.edu/hasinoff/hdrnoise/) calculated how to photograph a scene with very bright and very dark parts in several shots. Its plans used much higher ISO values than the usual 100 or 200, and in the same total time the darkest parts came out cleaner. Only the summary and the project page were read.
 
 ## Things to try
 

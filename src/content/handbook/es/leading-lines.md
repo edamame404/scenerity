@@ -32,11 +32,11 @@ No todas las líneas largas llevan al motivo. Algunas cruzan la foto de lado a l
 
 Las pruebas son escasas y apuntan en dos direcciones.
 
-Un estudio con 34 personas siguió sus ojos mientras miraban fotos con líneas guía. Las líneas tuvieron un efecto medible en la atención que recibían las partes principales, sobre todo cuando había un motivo claro. Además, esas fotos se miraron durante más tiempo, y la gente les dio notas más altas en belleza y en sensación de dirección. Para esta página solo se ha leído el resumen del estudio (el «abstract»), que no dice lo grandes que fueron las diferencias.
+[Un estudio con 34 personas](https://bop.unibe.ch/JEMR/article/view/11513) siguió sus ojos mientras miraban fotos con líneas guía. Las líneas tuvieron un efecto medible en la atención que recibían las partes principales, sobre todo cuando había un motivo claro. Además, esas fotos se miraron durante más tiempo, y la gente les dio notas más altas en belleza y en sensación de dirección. Para esta página solo se ha leído el resumen del estudio (el «abstract»), que no dice lo grandes que fueron las diferencias.
 
-Otro estudio con 30 personas, expertas y principiantes, puso a prueba la idea de que la mirada entra en una foto, la recorre y sale. Ninguno de los dos grupos miró las fotos de esa manera. De este artículo solo se ha leído un fragmento breve.
+[Otro estudio con 30 personas](https://soad.kmutt.ac.th/wp-content/uploads/2021/06/2021INTC3.pdf), expertas y principiantes, puso a prueba la idea de que la mirada entra en una foto, la recorre y sale. Ninguno de los dos grupos miró las fotos de esa manera. De este artículo solo se ha leído un fragmento breve.
 
-Otros trabajos muestran que en una foto la gente suele mirar las caras, las personas y los textos. Y cuando muchas personas recortaron 68 fotografías, siguieron la regla de los tercios de forma más constante que las líneas guía.
+[Otros trabajos](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html) muestran que en una foto la gente suele mirar las caras, las personas y los textos. Y cuando [muchas personas recortaron 68 fotografías](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html), siguieron la regla de los tercios de forma más constante que las líneas guía.
 
 ## Para probar
 

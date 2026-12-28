@@ -38,9 +38,9 @@ You can also let a dark shape against a bright sky stay dark, and use one exposu
 
 ## What studies found
 
-One study ran two experiments with 10 pictures, one with 22 people and one with 16. HDR pictures squeezed for an ordinary screen were often rated no better than the best single exposure. Pictures shown with their wide range on a special HDR screen were rated higher than those on an ordinary one. Only the authors' web page and a short report in another paper were read.
+[One study](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf) ran two experiments with 10 pictures, one with 22 people and one with 16. HDR pictures squeezed for an ordinary screen were often rated no better than the best single exposure. Pictures shown with their wide range on a special HDR screen were rated higher than those on an ordinary one. Only the authors' web page and a short report in another paper were read.
 
-That other paper, from 2008, tested 14 ways of squeezing on three scenes with 20 people. Judged by how natural the result looked, ways that treat the whole picture alike often did better than ways that work area by area. In an earlier study with 14 people, area by area ways showed more detail in the bright parts. Cameras and phones have changed since then.
+[That other paper, from 2008](https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf), tested 14 ways of squeezing on three scenes with 20 people. Judged by the quality of the result, ways that treat the whole picture alike often did better than ways that work area by area. In [an earlier study with 14 people](https://doi.org/10.1117/12.587782), area by area ways showed more detail in the bright parts. Cameras and phones have changed since then.
 
 ## Things to try
 

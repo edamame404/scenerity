@@ -36,15 +36,15 @@ El motivo también ocupa un lugar entre la parte de arriba y la de abajo. Si un 
 
 ## Qué encontraron los estudios
 
-Unos investigadores de Berkeley mostraron imágenes de objetos sueltos en distintos sitios de un encuadre. Los objetos vistos de lado gustaron más cuando miraban hacia el interior. El centro siguió siendo el sitio favorito, mirara hacia donde mirara el objeto.
+[Unos investigadores de Berkeley](https://doi.org/10.1163/156856808784532662) mostraron imágenes de objetos sueltos en distintos sitios de un encuadre. Los objetos vistos de lado gustaron más cuando miraban hacia el interior. Los objetos vistos de frente gustaron sobre todo en el centro. En una prueba posterior del mismo laboratorio, el centro fue el sitio favorito, mirara hacia donde mirara el objeto.
 
-En otra prueba del mismo laboratorio se mostraron personas y caballos, desde parados hasta corriendo. La misma preferencia se debilitaba a medida que aumentaba la velocidad. Con saltadores de trampolín que se movían hacia atrás, la dirección del movimiento contó más que la de la cara. La altura importó menos que la izquierda y la derecha, aunque un águila en vuelo tendía a gustar más arriba. Solo se han leído los resúmenes del laboratorio, y no dicen cuántas personas participaron.
+En [otra prueba del mismo laboratorio](https://doi.org/10.1167/12.9.1081) se mostraron personas y caballos, desde parados hasta corriendo. Apareció la misma preferencia. No está claro si la velocidad la cambió: la página del laboratorio dice que se debilitaba a medida que aumentaba la velocidad, y el resumen publicado dice que no se encontró ninguna diferencia. Con saltadores de trampolín que se movían hacia atrás, la dirección del movimiento contó más que la de la cara. La altura importó menos que la izquierda y la derecha, aunque [un águila en vuelo](https://doi.org/10.1167/14.10.367) tendía a gustar más arriba. Solo se han leído los resúmenes del laboratorio, y no dicen cuántas personas participaron.
 
-En dos pruebas posteriores, con 20 y 15 personas, se prefirieron los grupos de objetos que en conjunto apuntaban hacia el interior del encuadre.
+En [dos pruebas posteriores](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/), con 20 y 15 personas, se prefirieron los grupos de objetos que en conjunto apuntaban hacia el interior del encuadre.
 
-Cuando fue la propia gente quien colocó las figuras, puso las que miraban a un lado de modo que miraran hacia dentro de la imagen. Las que miraban de frente a quien las veía no recibieron un sitio concreto. Con una cara de perfil, el espacio de delante y el de detrás mantuvieron más o menos la misma proporción en encuadres de distinto ancho. De estos dos estudios solo se han leído los resúmenes.
+Cuando fue la propia gente [quien colocó las figuras](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), puso las que miraban a un lado de modo que miraran hacia dentro de la imagen. Las que miraban de frente a quien las veía no recibieron un sitio concreto. [Con una cara de perfil](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf), el espacio de delante y el de detrás mantuvieron más o menos la misma proporción en encuadres de distinto ancho. De estos dos estudios solo se han leído los resúmenes.
 
-En 357 imágenes antiguas de un solo animal había, de media, más espacio delante que detrás, con más claridad en los animales que miraban a la izquierda. Lo mismo era habitual en 1831 retratos pintados de perfil (solo se ha leído el resumen). Ninguno de los dos estudios comprueba qué le gusta a quien mira.
+En [357 imágenes antiguas](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) de un solo animal había, de media, más espacio delante que detrás, con más claridad en los animales que miraban a la izquierda. Lo mismo era habitual en [1831 retratos pintados de perfil](https://doi.org/10.1111/cogs.12866) (solo se ha leído el resumen). Ninguno de los dos estudios comprueba qué le gusta a quien mira.
 
 ## Para probar
 

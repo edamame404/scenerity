@@ -40,9 +40,9 @@ The same tool can cover a wire, a sign or a person. The program then fills the p
 
 ## What studies found
 
-In a laboratory, 120 people saw a photo beside a copy with one object made lighter or darker inside a mask. They knew which object it was. On average, a change of about a quarter of a stop was enough for three right answers in four. One stop is twice or half the light. Bright objects and objects with much texture gave smaller changes away.
+[In a laboratory, 120 people](https://arxiv.org/abs/1912.06433) saw a photo beside a copy with one object made lighter or darker inside a mask. They knew which object it was. On average, a change of about a quarter of a stop was enough for three right answers in four. One stop is twice or half the light. Bright objects and objects with much texture gave smaller changes away.
 
-In an online study, 707 people looked at photos of real scenes, some with things removed, added or changed, and said whether each had been altered. They were right for 66 percent of the photos, and guessing would give 50. When they had said yes, they pointed to the right place 45 percent of the time, where chance would give 24.
+In [an online study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514174/), 707 people looked at photos of real scenes, some with things removed, added or changed, and said whether each had been altered. They were right for 66 percent of the photos, and guessing would give 50. When they had said yes, they pointed to the right place 45 percent of the time, where chance would give 24.
 
 No study was found that measured how soft the edge of a mask has to be before people stop seeing it.
 

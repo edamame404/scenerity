@@ -33,9 +33,9 @@ The frame ends somewhere, and each thing near its edge ends up in one of three w
 
 No study was found that tested touching the edge, slivers or cut things in photographs. Not everyone teaches the same, either. One guide asks for more room or a decided cut. Another shows subjects right at the edge as a way to add tension.
 
-Two results are close to the topic. In Melbourne, 35 people chose between pictures of a tree in front of two hills. They preferred the tree a little to one side over the tree exactly in line with the top or with the gap between the hills. That was a drawing, and the lines met inside the picture. It was published as a poster.
+Two results are close to the topic. [In Melbourne, 35 people](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) chose between pictures of a tree in front of two hills. They preferred the tree a little to one side over the tree exactly in line with the top or with the gap between the hills. That was a drawing, and the lines met inside the picture. It was published as a poster.
 
-In memory tests, people often recall a wider view than the photo showed, as if the scene went on past its edges (boundary extension). In one study, with groups of 36 and 108 people, this happened after an interruption of less than a twentieth of a second. It did not ask which edges people like.
+In memory tests, people often recall a wider view than the photo showed, as if the scene went on past its edges (boundary extension). [In one study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2754043/), with groups of 36 and 108 people, this happened after an interruption of less than a twentieth of a second. It did not ask which edges people like.
 
 ## Things to try
 

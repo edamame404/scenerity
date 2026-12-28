@@ -46,9 +46,9 @@ Rzecz skierowana w stronę aparatu wygląda na krótszą niż ta sama rzecz widz
 
 ## Co wykazały badania
 
-W jednym badaniu wykorzystano 115 zdjęć z punktem zbiegu i zapisy tego, gdzie patrzyli ludzie. Wzrok przyciągał obszar wokół tego punktu. W jednym z przykładów napis na zdjęciu przyciągał wzrok mocniej. W pracy nie podano, ile osób wzięło udział.
+[W jednym badaniu wykorzystano 115 zdjęć](https://arxiv.org/abs/1505.03578) z punktem zbiegu i zapisy tego, gdzie patrzyli ludzie. Wzrok przyciągał obszar wokół tego punktu. W jednym z przykładów napis na zdjęciu przyciągał wzrok mocniej. W pracy nie podano, ile osób wzięło udział.
 
-Druga praca, którą napisały dwie osoby spośród tych samych autorów, podawała podobny wynik: 10 osób swobodnie oglądało zdjęcia, a 14 szukało na nich litery. Później jeden z autorów wycofał tę pracę i napisał, że jej argumenty i wyniki mają poważny problem.
+[Druga praca](https://arxiv.org/abs/1512.01722), którą napisały dwie osoby spośród tych samych autorów, podawała podobny wynik: 10 osób swobodnie oglądało zdjęcia, a 14 szukało na nich litery. Później jeden z autorów wycofał tę pracę i napisał, że jej argumenty i wyniki mają poważny problem.
 
 Nie znaleziono badania, które sprawdzałoby, czy zdjęcie bardziej się podoba, gdy ma punkt zbiegu.
 

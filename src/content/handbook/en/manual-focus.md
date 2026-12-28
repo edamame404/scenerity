@@ -41,7 +41,7 @@ The Fujifilm X-T3 has two versions of this scale, one for prints and one for loo
 
 The makers describe what each aid does. No study was found that compares how exactly people focus with outlines, with magnification and by eye alone.
 
-One photographer published two tests on charts that stood still. On a Nikon Z8, photos focused by hand in a strongly magnified view came out about as sharp as with autofocus. On a Nikon D850 with an 85 mm lens at f/1.4, the outlines covered a depth of about 21 millimetres at the lowest level and 39 at the highest. He himself counted only about 15 as sharp.
+One photographer published two tests on charts that stood still. [On a Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy), photos focused by hand in a strongly magnified view came out about as sharp as with autofocus. [On a Nikon D850](https://www.photoartfromscience.com/single-post/focus-peaking-accuracy-analysis-for-the-nikon-d850) with an 85 mm lens at f/1.4, the outlines covered a depth of about 21 millimetres at the lowest level and 39 at the highest. He himself counted only about 15 as sharp.
 
 ## Things to try
 

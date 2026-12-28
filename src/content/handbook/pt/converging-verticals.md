@@ -38,11 +38,11 @@ Uma câmera tombada para um lado inclina todas as linhas no mesmo ângulo ([nív
 
 ## O que se sabe sobre isso
 
-Em um estudo de 2014, 50 pessoas compararam 40 fotos com versões que um programa tinha endireitado. Elas escolheram a versão endireitada em 75 ou 80% das comparações, dependendo de como as duas estavam cortadas. Em algumas poucas fotos, a original agradou tanto quanto a outra, ou mais. Os autores tinham criado o programa, e ele também nivelava fotos tortas. Não foi encontrado nenhum estudo que testasse só as paredes inclinadas.
+Em [um estudo de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), 50 pessoas compararam 40 fotos com versões que um programa tinha endireitado. Elas escolheram a versão endireitada em 75 ou 80% das comparações, dependendo de como as duas estavam cortadas. Em algumas poucas fotos, a original agradou tanto quanto a outra, ou mais. Os autores tinham criado o programa, e ele também nivelava fotos tortas. Não foi encontrado nenhum estudo que testasse só as paredes inclinadas.
 
-Um historiador descreve como os pintores ocidentais mantinham as paredes paralelas e como muita gente no século XIX negava ver que elas convergiam.
+[Um historiador descreve](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf) como os pintores ocidentais mantinham as paredes paralelas e como muita gente no século XIX negava ver que elas convergiam.
 
-Ponha duas fotos idênticas da Torre de Pisa lado a lado, e a da direita parece mais inclinada. Três pesquisadores da visão explicam que esperamos que torres vistas de baixo convirjam, por isso duas que continuam paralelas parecem se afastar uma da outra. Eles não relatam nenhum teste com observadores.
+Ponha duas fotos idênticas da Torre de Pisa lado a lado, e a da direita parece mais inclinada. [Três pesquisadores da visão](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) explicam que esperamos que torres vistas de baixo convirjam, por isso duas que continuam paralelas parecem se afastar uma da outra. Eles não relatam nenhum teste com observadores.
 
 ## Para experimentar
 

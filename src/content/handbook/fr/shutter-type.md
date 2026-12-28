@@ -40,9 +40,9 @@ La lumière de beaucoup de lampes monte et baisse 100 ou 120 fois par seconde (s
 
 ## Ce que l’on en sait
 
-Les fabricants publient rarement la durée de la lecture. Des astronomes ont mesuré environ 14 à 39 millièmes de seconde sur 11 types de caméras vidéo. Les appareils photo n’ont pas été testés, et seule une version antérieure à la relecture par des pairs a été lue.
+Les fabricants publient rarement la durée de la lecture. [Des astronomes ont mesuré](https://arxiv.org/abs/2608.28304) environ 14 à 39 millièmes de seconde sur 11 types de caméras vidéo. Les appareils photo n’ont pas été testés, et seule une version antérieure à la relecture par des pairs a été lue.
 
-Dans une étude de l’université Purdue, 50 personnes ont comparé des images fixes, dont certaines penchaient d’environ 4 à 12 degrés, comme si l’appareil avait pivoté. À flou égal, l’image la plus penchée était souvent moins bien notée. L’effet était plus faible dans une scène avec beaucoup de contours courbes. On n’a trouvé aucune étude sur les pales courbées, ni sur la plus petite inclinaison que l’on remarque.
+Dans [une étude de l’université Purdue](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf), 50 personnes ont comparé des images fixes, dont certaines penchaient d’environ 4 à 12 degrés, comme si l’appareil avait pivoté. À flou égal, l’image la plus penchée était souvent moins bien notée. L’effet était plus faible dans une scène avec beaucoup de contours courbes. On n’a trouvé aucune étude sur les pales courbées, ni sur la plus petite inclinaison que l’on remarque.
 
 ## À essayer
 

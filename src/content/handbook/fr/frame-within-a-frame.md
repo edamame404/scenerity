@@ -39,11 +39,11 @@ Le cadre et la vue sont souvent à des distances très différentes, et l’un d
 
 On n’a trouvé aucune étude qui compare la même scène avec et sans fenêtre ou arche. Trois autres s’approchent de la question. Seuls leurs résumés ont été lus.
 
-L’une a suivi le regard de personnes devant des photos dont la composition entoure l’objet principal (cadre fermé). Ces photos attiraient des regards plus nombreux et plus longs, et les auteurs disent que cela aide à se concentrer sur l’objet principal. Le résumé ne dit pas combien de personnes ont participé, ni si des fenêtres et des arches figuraient parmi les cadres.
+L’une a [suivi le regard de personnes](https://doi.org/10.1177/21582440241290629) devant des photos dont la composition entoure l’objet principal (cadre fermé). Ces photos attiraient des regards plus nombreux et plus longs, et les auteurs disent que cela aide à se concentrer sur l’objet principal. Le résumé ne dit pas combien de personnes ont participé, ni si des fenêtres et des arches figuraient parmi les cadres.
 
-Dans une autre, un vrai cadre était placé à une certaine distance d’une photo. Les 32 personnes ont jugé la scène plus profonde que sans lui. Dans un deuxième test, 12 personnes ont vu plus de profondeur avec le cadre devant ou derrière la photo qu’avec le cadre à la même distance qu’elle. Ce cadre était un objet séparé : l’effet d’une arche à l’intérieur d’une photo n’a donc pas été testé ici.
+Dans une autre, [un vrai cadre était placé](https://doi.org/10.3758/s13414-021-02345-7) à une certaine distance d’une photo. Les 32 personnes ont jugé la scène plus profonde que sans lui. Dans un deuxième test, 12 personnes ont vu plus de profondeur avec le cadre devant ou derrière la photo qu’avec le cadre à la même distance qu’elle. Ce cadre était un objet séparé : l’effet d’une arche à l’intérieur d’une photo n’a donc pas été testé ici.
 
-La troisième a trouvé que le regard va plus tôt et plus souvent vers les parties nettes d’une photo que vers les parties floues. Quand il fallait trouver une zone nette ou une zone floue, c’est la floue qui était trouvée le plus vite (voir [Flou ajouté et coins plus sombres](handbook:blur-and-vignette)).
+[La troisième a trouvé](https://doi.org/10.1037/a0029877) que le regard va plus tôt et plus souvent vers les parties nettes d’une photo que vers les parties floues. Quand il fallait trouver une zone nette ou une zone floue, c’est la floue qui était trouvée le plus vite (voir [Flou ajouté et coins plus sombres](handbook:blur-and-vignette)).
 
 ## À essayer
 

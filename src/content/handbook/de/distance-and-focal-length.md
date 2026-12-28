@@ -32,11 +32,11 @@ Ein kleiner Sensor fängt nur die Mitte dessen auf, was das Objektiv abbildet, d
 
 ## Was Studien ergeben haben
 
-In einer Studie wurden die Gesichter von 18 weißen Männern aus 45 und aus 135 Zentimetern fotografiert und auf dieselbe Größe gebracht. In einem Online-Test mit 268 Menschen wurden die aus größerer Entfernung aufgenommenen Gesichter als etwas vertrauenswürdiger, kompetenter und attraktiver bewertet. In einem anderen Test wurden sie als schwerer eingeschätzt.
+[In einer Studie](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) wurden die Gesichter von 18 weißen Männern aus 45 und aus 135 Zentimetern fotografiert und auf dieselbe Größe gebracht. In einem Online-Test mit 268 Menschen wurden die aus größerer Entfernung aufgenommenen Gesichter als etwas vertrauenswürdiger, kompetenter und attraktiver bewertet. In einem anderen Test wurden sie als schwerer eingeschätzt.
 
-Für eine andere Studie wurden 45 Frauen und Männer mit 50, 85 und 105 Millimetern (bezogen auf Kleinbild) fotografiert, und die Kamera wurde so versetzt, dass der Kopf gleich groß blieb. Die Fassung mit 50 Millimetern, aus der geringsten Entfernung aufgenommen, wählten 369 Studierende am seltensten als die attraktivste.
+[Für eine andere Studie](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) wurden 45 Frauen und Männer mit 50, 85 und 105 Millimetern (bezogen auf Kleinbild) fotografiert, und die Kamera wurde so versetzt, dass der Kopf gleich groß blieb. Die Fassung mit 50 Millimetern, aus der geringsten Entfernung aufgenommen, wählten Studierende am seltensten als die attraktivste. Das beurteilten 119 Studierende, und andere beurteilten andere Eigenschaften.
 
-Andere Forschende verweisen auf die Betrachtenden. Sie fanden heraus, dass Menschen Teleaufnahmen eher aus zu geringer und Weitwinkelaufnahmen eher aus zu großer Entfernung ansehen, und erklären damit den flachen oder gedehnten Eindruck. Hier wurden nur eine Pressemitteilung und ein kurzer Brief gelesen, und in keinem davon steht, wie viele Menschen teilnahmen.
+[Andere Forschende](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440305/) verweisen auf die Betrachtenden. Sie fanden heraus, dass Menschen Teleaufnahmen eher aus zu geringer und Weitwinkelaufnahmen eher aus zu großer Entfernung ansehen, und erklären damit den flachen oder gedehnten Eindruck. Hier wurden nur eine Pressemitteilung und [ein kurzer Brief](https://escholarship.org/uc/item/0g40g8j8) gelesen, und in keinem davon steht, wie viele Menschen teilnahmen.
 
 ## Zum Ausprobieren
 

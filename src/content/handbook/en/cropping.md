@@ -34,11 +34,11 @@ Pixels go with every part that is cut. A frame with sides half as long keeps a q
 
 ## What studies found
 
-A report from 2011 describes six studies in which people cropped photographs. Experts and others alike did it reliably and confidently. Some people's crops were liked more than others'. Experts took longer and looked at more possible crops, yet viewers did not prefer their results. Taking the colour away had little effect, while turning photos into bare black and white patches moved the crops a lot. Only the abstract was read.
+[A report from 2011](https://doi.org/10.1068/p6700) describes six studies in which people cropped photographs. Experts and others alike did it reliably and confidently. Some people's crops were liked more than others'. Experts took longer and looked at more possible crops, yet viewers did not prefer their results. Taking the colour away had little effect, while turning photos into bare black and white patches moved the crops a lot. Only the abstract was read.
 
-A later analysis used crops from that work and a related one, made by groups of 20, 51, 36 and 38 people. The frame had a fixed size, a quarter of the photo. People tended to choose parts that draw the eye, with the eye-catching things spread evenly around the middle. The evenness showed mainly between top and bottom, and hardly from side to side. The pattern was weaker among the experts.
+[A later analysis](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) used crops from that work and [a related one](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801/), made by groups of 20, 51, 36 and 38 people. The frame had a fixed size, a quarter of the photo. People tended to choose parts that draw the eye, with the eye-catching things spread evenly around the middle. The evenness showed mainly between top and bottom, and hardly from side to side. The pattern was weaker among the experts.
 
-Programs crop too. Twitter once cut previews around the point its software expected people to look at. In 2021 its researchers reported that this treated groups of people unequally, and advised leaving more of the choice to the user. Here too only the abstract was read.
+Programs crop too. Twitter once cut previews around the point its software expected people to look at. In 2021 [its researchers reported](https://arxiv.org/abs/2105.08667) that this treated groups of people unequally, and advised leaving more of the choice to the user. Here too only the abstract was read.
 
 ## Things to try
 

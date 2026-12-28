@@ -40,7 +40,7 @@ Wiele aparatów wyostrza plik JPEG, zanim go zobaczysz. W menu jest do tego usta
 
 ## Co o tym wiadomo
 
-W jednym z badań 15 osób oglądało sześć obrazów: trzy proste krawędzie i trzy sceny. Zwiększały kontrast wzdłuż krawędzi tak bardzo, jak się dało, zanim zaczynał im wyglądać na wadę. Odpowiedzi dwóch osób pominięto, bo zbyt mocno się wahały. Pozostali najmniej tolerowali obwódki średniej szerokości, a więcej znosili przy bardzo cienkich lub bardzo szerokich. Granice u poszczególnych osób bardzo się różniły.
+[W jednym z badań](https://www.cl.cam.ac.uk/~rkm38/pdfs/trentacoste12countershading.pdf) 15 osób oglądało sześć obrazów: trzy proste krawędzie i trzy sceny. Zwiększały kontrast wzdłuż krawędzi tak bardzo, jak się dało, zanim zaczynał im wyglądać na wadę. Odpowiedzi dwóch osób pominięto, bo zbyt mocno się wahały. Pozostali najmniej tolerowali obwódki średniej szerokości, a więcej znosili przy bardzo cienkich lub bardzo szerokich. Granice u poszczególnych osób bardzo się różniły.
 
 Autorzy zwracają też uwagę, że obwódka, która wyglądała dobrze, może zacząć przeszkadzać, gdy obraz zostanie zmniejszony albo ogląda się go z innej odległości. Swój wynik nazywają regułą orientacyjną, dopóki nie sprawdzi się większej liczby obrazów.
 

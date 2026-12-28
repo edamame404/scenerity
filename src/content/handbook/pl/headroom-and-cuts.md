@@ -40,9 +40,9 @@ Zasada dotyczy ludzi, których odbieramy jako całe postacie. Zdjęcie dłoni al
 
 Nie znaleziono badania, które sprawdzałoby miejsce nad głową albo porównywało cięcia na stawach z cięciami między nimi. Obie wskazówki pochodzą z nauczania i praktyki.
 
-Dwa badania zajmowały się przyciętymi portretami z innych powodów. W jednym 83 studentom pokazano twarze ucięte na czole albo na brodzie, a oni później przypominali sobie większą część twarzy, niż było widać. U 41 osób zapytanych w ciągu pół minuty efekt był silniejszy przy czole. U pozostałych 42, zapytanych później, takiej różnicy nie było.
+Dwa badania zajmowały się przyciętymi portretami z innych powodów. [W jednym 83 studentom](https://research.sabanciuniv.edu/id/eprint/34272/1/Boundary_Extension_in_Face_Processing.pdf) pokazano twarze ucięte na czole albo na brodzie, a oni później przypominali sobie większą część twarzy, niż było widać. U 41 osób zapytanych w ciągu pół minuty efekt był silniejszy przy czole. U pozostałych 42, zapytanych później, takiej różnicy nie było.
 
-W drugim 61 studentów, 32 kobiety i 29 mężczyzn, przycinało własny portret do pasa na potrzeby zmyślonej sieci zawodowej. W kadrach mężczyzn twarz zajmowała większą część widocznej wysokości postaci niż w kadrach kobiet, średnio 58% wobec 51%. W badaniu nie pytano, który kadr bardziej podoba się innym.
+[W drugim 61 studentów](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.02295/full), 32 kobiety i 29 mężczyzn, przycinało własny portret do pasa na potrzeby zmyślonej sieci zawodowej. W kadrach mężczyzn twarz zajmowała większą część widocznej wysokości postaci niż w kadrach kobiet, średnio 58% wobec 51%. W badaniu nie pytano, który kadr bardziej podoba się innym.
 
 ## Co wypróbować
 

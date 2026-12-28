@@ -34,11 +34,11 @@ Se le foto sono state scattate nella stessa luce, puoi bilanciarne una e copiare
 
 ## Che cosa se ne sa
 
-Uno studio del 2019 di Afifi e altri ha usato oltre 65.000 coppie di immagini con il bilanciamento sbagliato e corretto. Le immagini finite sono difficili da correggere, dicono gli autori, perché dopo aver regolato il bilanciamento del bianco la fotocamera cambia ancora i colori, in modo non uniforme e diverso da un modello all’altro.
+[Uno studio del 2019](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html) di Afifi e altri ha usato oltre 65.000 coppie di immagini con il bilanciamento sbagliato e corretto. Le immagini finite sono difficili da correggere, dicono gli autori, perché dopo aver regolato il bilanciamento del bianco la fotocamera cambia ancora i colori, in modo non uniforme e diverso da un modello all’altro.
 
-In un esperimento del 2021 con una persona sotto luci diverse, le scelte dei partecipanti dipendevano dal colore dello sfondo ([luce mista](handbook:mixed-light)). In uno studio del 2016 con otto tipi di luce, il bianco che piaceva alle persone cambiava con la luce e con il soggetto.
+In [un esperimento del 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193) con una persona sotto luci diverse, le scelte dei partecipanti dipendevano dal colore dello sfondo ([luce mista](handbook:mixed-light)). In [uno studio del 2016](https://doi.org/10.2352/issn.2470-1173.2016.13.iqsp-219) con otto tipi di luce, il bianco che piaceva alle persone cambiava con la luce e con il soggetto.
 
-In uno studio del 2009 le persone bilanciavano la stessa foto in modo diverso quando accanto ne vedevano una seconda, scattata in un’altra luce. In circa il 60 per cento di 84 risposte lasciavano allora una parte maggiore della dominante di colore.
+In [uno studio del 2009](https://doi.org/10.2352/cic.2009.17.1.art00037) le persone bilanciavano la stessa foto in modo diverso quando accanto ne vedevano una seconda, scattata in un’altra luce. In circa il 60 per cento di 84 risposte lasciavano allora una parte maggiore della dominante di colore.
 
 Di questi quattro studi sono stati letti solo i riassunti. I due sul bianco preferito non indicano il numero dei partecipanti.
 

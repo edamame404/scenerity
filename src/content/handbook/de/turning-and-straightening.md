@@ -41,9 +41,9 @@ Beim Spiegeln werden links und rechts vertauscht. Auch dabei wird nichts abgesch
 
 ## Was Studien ergeben haben
 
-**Geraderichten.** In einer Studie von 2014 verglichen 50 Personen 40 Fotos mit Fassungen, die ein Programm gedreht, verzerrt oder beides hatte, um sie gerade zu stellen. Je nachdem, wie die beiden zugeschnitten waren, wählten sie in 75 oder 80 Prozent der Fälle die korrigierte Fassung. Die Vorliebe war stärker, wenn eine Drehung zur Korrektur gehörte. Bei einigen wenigen Fotos fehlte sie oder ging in die andere Richtung. Die Autoren testeten ihr eigenes Programm.
+**Geraderichten.** [In einer Studie von 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf) verglichen 50 Personen 40 Fotos mit Fassungen, die ein Programm gedreht, verzerrt oder beides hatte, um sie gerade zu stellen. Je nachdem, wie die beiden zugeschnitten waren, wählten sie in 75 oder 80 Prozent der Fälle die korrigierte Fassung. Die Vorliebe war stärker, wenn eine Drehung zur Korrektur gehörte. Bei einigen wenigen Fotos fehlte sie oder ging in die andere Richtung. Die Autoren testeten ihr eigenes Programm.
 
-**Spiegeln.** Eine andere Studie verwendete Porträts und Gruppenfotos aus dem Spanien und dem Iran des 19. Jahrhunderts, jedes im Original und gespiegelt. Als 75 Personen die Bilder einzeln bewerteten, machte die Richtung keinen Unterschied.
+**Spiegeln.** [Eine andere Studie verwendete Porträts](https://discovery.ucl.ac.uk/id/eprint/1503492/1/Chahboun%20et%20al%202016%20Reading%20and%20writing%20direction%20effects%20on%20the%20aesthetic%20appreciation%20of%20photographs.pdf) und Gruppenfotos aus dem Spanien und dem Iran des 19. Jahrhunderts, jedes im Original und gespiegelt. Als 75 Personen die Bilder einzeln bewerteten, machte die Richtung keinen Unterschied.
 
 Dann wählten 68 Personen zwischen beiden Fassungen nebeneinander. Spanische Teilnehmende, die von links nach rechts lesen, wählten in 58 Prozent der Fälle die Fassung, in der das Bild in diese Richtung verläuft. Marokkanische Teilnehmende, die Arabisch von rechts nach links lesen, wählten sie in 44 Prozent, und dieses zweite Ergebnis ist weniger sicher.
 

@@ -34,11 +34,11 @@ Cuando las fotos se hicieron con la misma luz, puedes equilibrar una y copiar el
 
 ## Qué se sabe de ello
 
-En un estudio de 2019, Afifi y otros autores usaron más de 65 000 parejas de imágenes con el balance de blancos mal y bien ajustado. Las imágenes terminadas son difíciles de corregir, dicen los autores, porque la cámara vuelve a cambiar los colores después de ajustar el balance de blancos, de forma desigual y distinta en cada modelo.
+En [un estudio de 2019](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html), Afifi y otros autores usaron más de 65 000 parejas de imágenes con el balance de blancos mal y bien ajustado. Las imágenes terminadas son difíciles de corregir, dicen los autores, porque la cámara vuelve a cambiar los colores después de ajustar el balance de blancos, de forma desigual y distinta en cada modelo.
 
-En un experimento de 2021 con una persona bajo distintas luces, lo que elegía la gente dependía del color del fondo ([luz mixta](handbook:mixed-light)). En un estudio de 2016 con ocho tipos de luz, el blanco que gustaba cambiaba con la luz y con el motivo.
+En [un experimento de 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193) con una persona bajo distintas luces, lo que elegía la gente dependía del color del fondo ([luz mixta](handbook:mixed-light)). En [un estudio de 2016](https://doi.org/10.2352/issn.2470-1173.2016.13.iqsp-219) con ocho tipos de luz, el blanco que gustaba cambiaba con la luz y con el motivo.
 
-En un estudio de 2009, la gente equilibró la misma foto de otra manera cuando se mostraba al lado una segunda, hecha con otra luz. En cerca del 60 % de las 84 respuestas dejaron entonces más dominante de color.
+[En un estudio de 2009](https://doi.org/10.2352/cic.2009.17.1.art00037), la gente equilibró la misma foto de otra manera cuando se mostraba al lado una segunda, hecha con otra luz. En cerca del 60 % de las 84 respuestas dejaron entonces más dominante de color.
 
 De estos cuatro estudios solo se leyeron los resúmenes. Los dos sobre el blanco preferido no indican el número de personas.
 

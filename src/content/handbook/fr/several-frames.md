@@ -32,9 +32,9 @@ Une image terminée peut être construite à partir de deux prises de vue ou plu
 
 ## Ce que les études ont trouvé
 
-Dans deux expériences, avec 22 et 16 personnes, les images HDR comprimées pour un écran ordinaire n’ont souvent pas été mieux notées que la meilleure des expositions uniques. Seules une courte présentation et la page web des auteurs ont été lues. Cette étude est décrite plus en détail dans l’article sur la [plage dynamique](handbook:dynamic-range).
+[Dans deux expériences](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf), des personnes ont noté des images HDR et des expositions uniques. Dans la première, avec 22 personnes, les images HDR comprimées pour un écran ordinaire n’ont souvent pas été mieux notées que la meilleure des expositions uniques. La seconde, avec 16 personnes, n’a pas testé d’images comprimées. Seules une courte présentation et la page web des auteurs ont été lues. Cette étude est décrite plus en détail dans l’article sur la [plage dynamique](handbook:dynamic-range).
 
-Une étude de 2014 a demandé quelle version paraissait la plus proche de la scène réelle. Elle n’a trouvé aucune preuve statistique que les gens préféraient les images HDR comprimées à une exposition unique, alors que ces images montrent en général plus de détails. Seul son résumé a été lu, et il ne dit pas combien de personnes ont participé. Les méthodes d’assemblage ont changé depuis ces deux études.
+[Une étude de 2014](https://hal.science/hal-01160440) a demandé quelle version paraissait la plus proche de la scène réelle. Elle n’a trouvé aucune preuve statistique que les gens préféraient les images HDR comprimées à une exposition unique, alors que ces images montrent en général plus de détails. Seul son résumé a été lu, et il ne dit pas combien de personnes ont participé. Les méthodes d’assemblage ont changé depuis ces deux études.
 
 ## À essayer
 

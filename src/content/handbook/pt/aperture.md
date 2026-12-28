@@ -41,7 +41,7 @@ Algumas câmeras mantêm a lente aberta enquanto você enquadra, e assim a tela 
 
 ## O que os estudos encontraram
 
-Em um estudo, 32 pessoas avaliaram 339 fotos com profundidade de campo pequena, média ou grande. A profundidade fez uma diferença clara em quanto a foto parecia bonita em dois de cinco tipos de foto: a média recebeu notas mais baixas em fotos de animais e mais altas em fotos de esporte. Na qualidade geral, as fotos com grande profundidade receberam notas mais altas.
+[Em um estudo](https://repository.tudelft.nl/file/File_c73ead22-e75c-4f1d-8b93-c0add050fbd9), 32 pessoas avaliaram 339 fotos com profundidade de campo pequena, média ou grande. A profundidade fez uma diferença clara em quanto a foto parecia bonita em dois de cinco tipos de foto: a média recebeu notas mais baixas em fotos de animais e mais altas em fotos de esporte. Na qualidade geral, as fotos com grande profundidade receberam notas mais altas.
 
 O conjunto tinha também 24 fotos de cenas montadas, feitas em f/2, f/6.3 e f/22. Nelas, a abertura fez uma diferença clara, que mudava de uma cena para outra.
 

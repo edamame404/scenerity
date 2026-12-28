@@ -37,11 +37,11 @@ Ein Schatten kann ein Foto auch ohne den Gegenstand tragen, der ihn wirft. Er ma
 
 ## Was Studien ergeben haben
 
-In einem Experiment sahen sich 18 Personen Fotos einfacher Würfel an und sagten bei jedem, ob es echt oder am Computer entstanden sei. Alle waren echt. Bei härteren Schatten lagen die Antworten nahe am bloßen Raten, bei den weichsten wurden mehr Fotos für echt gehalten.
+[In einem Experiment](https://techreports.cs.unc.edu/papers/03-031.pdf) sahen sich 18 Personen Fotos einfacher Würfel an und sagten bei jedem, ob es echt oder am Computer entstanden sei. Alle waren echt. Bei härteren Schatten lagen die Antworten nahe am bloßen Raten, bei den weichsten wurden mehr Fotos für echt gehalten.
 
-In einer anderen Studie betrachteten 67 Studierende kleine Bildflächen. War eine Seite dunkler, hielten sie eine scharfe Kante meist für die Grenze eines Gegenstands und eine unscharfe für einen Schatten.
+[In einer anderen Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) betrachteten 67 Studierende kleine Bildflächen. War eine Seite dunkler, hielten sie eine scharfe Kante meist für die Grenze eines Gegenstands und eine unscharfe für einen Schatten.
 
-Eine dritte Studie verfolgte die Augenbewegungen von 31 Personen, die sich sieben Fotos ansahen. Bei einem Foto mit einer Person und dem großen Schatten eines Turms blieb der Blick öfter am Schatten hängen als an der Person. Bei den anderen Fotos fiel das Ergebnis unterschiedlich aus.
+[Eine dritte Studie](https://hrcak.srce.hr/305501) verfolgte die Augenbewegungen von 31 Personen, die sich sieben Fotos ansahen. Bei einem Foto mit einer Person und dem großen Schatten eines Turms blieb der Blick öfter am Schatten hängen als an der Person. Bei den anderen Fotos fiel das Ergebnis unterschiedlich aus.
 
 ## Zum Ausprobieren
 

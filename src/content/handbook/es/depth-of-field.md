@@ -37,9 +37,9 @@ Un recorte o una copia grande en papel muestran una falta de nitidez que una pan
 
 ## Qué encontraron los estudios
 
-Cuando la gente miraba fotos con partes nítidas y desenfocadas, los ojos iban antes y más a menudo a las nítidas. Cuando la tarea era encontrar una zona nítida o una desenfocada, la desenfocada se encontraba más rápido. De este estudio solo se leyó el resumen, que no dice cuántas personas participaron.
+[Cuando la gente miraba fotos](https://doi.org/10.1037/a0029877) con partes nítidas y desenfocadas, los ojos iban antes y más a menudo a las nítidas. Cuando la tarea era encontrar una zona nítida o una desenfocada, la desenfocada se encontraba más rápido. De este estudio solo se leyó el resumen, que no dice cuántas personas participaron.
 
-En otro estudio, un desenfoque fuerte hacía que un edificio señalado en una imagen de una ciudad pareciera más cercano. Participaron diez personas, y se tuvieron en cuenta las respuestas de siete. Cuando el desenfoque cambiaba solo de izquierda a derecha, el efecto era mucho menor.
+En [otro estudio](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/), un desenfoque fuerte hacía que un edificio señalado en una imagen de una ciudad pareciera más cercano. Participaron diez personas, y se tuvieron en cuenta las respuestas de siete. Cuando el desenfoque cambiaba solo de izquierda a derecha, el efecto era mucho menor.
 
 ## Para probar
 

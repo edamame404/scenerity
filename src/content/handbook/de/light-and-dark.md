@@ -37,9 +37,9 @@ Hell und Dunkel lassen sich ändern, ohne eine Einstellung anzurühren. Gehen Si
 
 Maler schrieben darüber lange vor der Fotografie. Joshua Reynolds riet, irgendein Teil eines Bildes solle so hell und irgendein Teil so dunkel wie möglich sein. 1797 schrieb John Thomas Smith, in einem Bild sollten nie zwei gleich starke Lichter vorkommen. Das sind Meinungen ihrer Zeit, und es wurde kein Test gefunden, der sie an Fotografien geprüft hat.
 
-Die Aufmerksamkeit ist besser untersucht. Starker Kontrast zieht den Blick an, aber Gesichter, Personen und Schrift ziehen ihn oft stärker an.
+Die Aufmerksamkeit ist besser untersucht. Starker Kontrast zieht den Blick an, aber auf manchen Fotos schauten Menschen auf [Gesichter, Personen und Schrift](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html), während ein Programm, das nach dem Kontrast ging, ihren Blick an anderen Stellen erwartete.
 
-In einer Studie zu Farbpaaren neigten 48 Menschen dazu, Paare mit größerem Helligkeitsunterschied vorzuziehen. Gezeigt wurden einfache farbige Formen, über ganze Fotos sagt das also wenig.
+In [einer Studie zu Farbpaaren](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488/) neigten 48 Menschen dazu, Paare mit größerem Helligkeitsunterschied vorzuziehen. Gezeigt wurden einfache farbige Formen, über ganze Fotos sagt das also wenig.
 
 ## Zum Ausprobieren
 

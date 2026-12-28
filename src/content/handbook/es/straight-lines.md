@@ -34,15 +34,15 @@ Los libros de composición suelen atribuir un estado de ánimo a las líneas. He
 
 ## Qué encontraron los estudios
 
-La gente juzga con más exactitud la dirección de las líneas horizontales y verticales. A 45 grados, sus errores fueron entre dos y cuatro veces mayores (efecto oblicuo). Al juzgar la longitud de una línea no hubo esa diferencia. Un estudio de 2003 usó patrones más cercanos a lo que se ve a diario y comprobó si la gente llegaba a percibirlos. Ahí los patrones horizontales fueron los que peor se vieron, y los inclinados, los que mejor.
+La gente juzga con más exactitud la dirección de las líneas horizontales y verticales. A 45 grados, sus errores fueron entre dos y cuatro veces mayores (efecto oblicuo). Al juzgar la longitud de una línea no hubo esa diferencia. [Un estudio de 2003](https://doi.org/10.1016/s0042-6989%2803%2900142-1) usó patrones más cercanos a lo que se ve a diario y comprobó si la gente llegaba a percibirlos. Ahí los patrones horizontales fueron los que peor se vieron, y los inclinados, los que mejor.
 
-En un estudio, la gente valoró ocho cuadros de Mondrian, cada uno mostrado en ocho posiciones. Prefirió las versiones con líneas horizontales y verticales. También prefirió la posición que había elegido el pintor, y girar un cuadro cambia además su equilibrio, así que puede que las líneas no sean la única razón.
+[En un estudio, la gente valoró](https://doi.org/10.1068/p2352) ocho cuadros de Mondrian, cada uno mostrado en ocho posiciones. Prefirió las versiones con líneas horizontales y verticales. También prefirió la posición que había elegido el pintor, y girar un cuadro cambia además su equilibrio, así que puede que las líneas no sean la única razón.
 
-En un estudio de 2026, 250 personas valoraron composiciones de cuatro rombos. Las inclinadas parecían tener más movimiento, más profundidad y menos estabilidad. Es una versión preliminar («preprint»), que aún no consta como revisada por otros científicos.
+[En un estudio de 2026](https://doi.org/10.64898/2026.07.22.739875), 250 personas valoraron composiciones de cuatro rombos. Las inclinadas parecían tener más movimiento, más profundidad y menos estabilidad. Es una versión preliminar («preprint»), que aún no consta como revisada por otros científicos.
 
-Otro estudio comparó las dos direcciones de inclinación. Las mujeres prefirieron más a menudo las líneas que suben hacia la derecha, y los hombres, las que bajan hacia la derecha. Los autores no supieron decir por qué. Para esta página solo se leyeron los resúmenes (abstracts) de estos cuatro estudios.
+[Otro estudio comparó](https://link.springer.com/article/10.3758/BF03195007) las dos direcciones de inclinación. Las mujeres prefirieron más a menudo las líneas que suben hacia la derecha, y los hombres, las que bajan hacia la derecha. Los autores no supieron decir por qué. Para esta página solo se leyeron los resúmenes (abstracts) de estos cuatro estudios.
 
-Una prueba con 14 personas no encontró una diferencia clara en cuánto les gustaban los patrones de líneas rectas y los de líneas en zigzag.
+[Una prueba con 14 personas](https://pmc.ncbi.nlm.nih.gov/articles/PMC4975689) no encontró una diferencia clara en cuánto les gustaban los patrones de líneas rectas y los de líneas en zigzag.
 
 ## Para probar
 

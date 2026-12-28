@@ -35,9 +35,9 @@ Von keinem Foto auf dieser Website ist bekannt, dass es auf eine dieser beiden A
 
 ## Was Studien ergeben haben
 
-Ein unbewegtes Foto kann ein Gefühl von Bewegung vermitteln. In drei Experimenten mit 77 Menschen (einige wurden in den Ergebnissen nicht berücksichtigt) betrachteten die Teilnehmenden Fotos von Menschen, Tieren und Fahrzeugen, die sich in eine Richtung bewegten. Danach sahen sie bewegte Punkte häufiger in die Gegenrichtung driften, wie es auch nach dem Betrachten echter Bewegung geschieht. Eingefrorene und verwischte Fotos wurden in der Studie nicht verglichen.
+Ein unbewegtes Foto kann ein Gefühl von Bewegung vermitteln. In [drei Experimenten mit 77 Menschen](https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_huk_boroditsky2008.pdf) (einige wurden in den Ergebnissen nicht berücksichtigt) betrachteten die Teilnehmenden Fotos von Menschen, Tieren und Fahrzeugen, die sich in eine Richtung bewegten. Danach sahen sie bewegte Punkte häufiger in die Gegenrichtung driften, wie es auch nach dem Betrachten echter Bewegung geschieht. Eingefrorene und verwischte Fotos wurden in der Studie nicht verglichen.
 
-In einer Studie mit einem Rennspiel spielten 49 Menschen mit und ohne hinzugefügte Bewegungsunschärfe und bewerteten die Geschwindigkeit. Die Unschärfe änderte nicht deutlich, wie schnell ihnen das Rennen vorkam. In einem kleinen Labortest mit drei Menschen wirkte ein verwischtes bewegtes Muster schneller als ein scharfes. Auf Zeichnungen wurden Gegenstände mit Geschwindigkeitslinien als schneller eingeschätzt als solche ohne, in Experimenten mit 25 und 30 Menschen.
+In [einer Studie mit einem Rennspiel](https://people.csail.mit.edu/lavanya/PDF/sharanetal13_MIG.pdf) spielten 49 Menschen mit und ohne hinzugefügte Bewegungsunschärfe und bewerteten die Geschwindigkeit. Die Unschärfe änderte nicht deutlich, wie schnell ihnen das Rennen vorkam. In [einem kleinen Labortest](https://pmc.ncbi.nlm.nih.gov/articles/PMC2792706/) mit drei Menschen wirkte ein verwischtes bewegtes Muster schneller als ein scharfes. Auf Zeichnungen wurden Gegenstände mit Geschwindigkeitslinien als schneller eingeschätzt als solche ohne, in [Experimenten mit 25 und 30 Menschen](https://pmc.ncbi.nlm.nih.gov/articles/PMC11720975/).
 
 Es wurde keine Studie gefunden, die geprüft hat, ob ein unbewegtes Foto durch Verwischung schneller wirkt.
 

@@ -32,9 +32,9 @@ Certaines scènes contiennent leur propre courbe : un escalier, un coquillage, 
 
 ## Ce que l’on en sait
 
-On a trouvé un seul test sur des photos, une enquête en ligne de 2021 menée par quatre auteurs dans un lycée. Les participants choisissaient entre deux versions d’une photo, dont l’une était composée selon un schéma fondé sur le nombre d’or. La spirale n’avait aucun avantage. Seul le résumé a été lu, et il ne dit pas combien de personnes ont répondu. Les tests sur le nombre d’or en général sont décrits comme non concluants.
+On a trouvé un seul test sur des photos, [une enquête en ligne de 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) menée par quatre auteurs dans un lycée. Les participants choisissaient entre deux versions d’une photo, dont l’une était composée selon un schéma fondé sur le nombre d’or. La spirale n’avait aucun avantage. Seul le résumé a été lu, et il ne dit pas combien de personnes ont répondu. Les tests sur le nombre d’or en général sont décrits comme non concluants.
 
-Une étude en ligne a interrogé 106 personnes sur les courbes seules, sans photo. Environ quatre sur cinq ont préféré la spirale d’or à une spirale semblable faite de quarts de cercle (la spirale de Fibonacci). Ce résultat est rapporté par Wikipédia ; l’étude elle-même n’a pas été lue pour cette page.
+[Une étude en ligne](https://pmc.ncbi.nlm.nih.gov/articles/PMC11005508/) a interrogé 106 personnes sur les courbes seules, sans photo. Environ quatre sur cinq ont préféré la spirale d’or à une spirale semblable faite de quarts de cercle (la spirale de Fibonacci). Ce résultat est rapporté par Wikipédia ; l’étude elle-même n’a pas été lue pour cette page.
 
 On dit souvent que cette spirale se trouve dans les coquilles de nautile et dans les galaxies. Les coquilles grandissent bien selon une spirale de la même famille, mais la plupart à un rythme nettement différent. Les bras des galaxies ne la suivent pas exactement non plus.
 

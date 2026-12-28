@@ -41,9 +41,9 @@ Espelhar a foto troca a esquerda pela direita. Isso também não corta nada, mas
 
 ## O que os estudos encontraram
 
-**Endireitar.** Em um estudo de 2014, 50 pessoas compararam 40 fotos com versões que um programa tinha girado, esticado ou as duas coisas, para endireitá-las. Elas escolheram a versão corrigida em 75% ou 80% dos casos, dependendo de como as duas estavam cortadas. A preferência foi mais forte quando a correção incluía um giro. Em algumas poucas fotos, ela não apareceu ou foi no sentido contrário. Os autores testaram o próprio programa.
+**Endireitar.** [Em um estudo de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), 50 pessoas compararam 40 fotos com versões que um programa tinha girado, esticado ou as duas coisas, para endireitá-las. Elas escolheram a versão corrigida em 75% ou 80% dos casos, dependendo de como as duas estavam cortadas. A preferência foi mais forte quando a correção incluía um giro. Em algumas poucas fotos, ela não apareceu ou foi no sentido contrário. Os autores testaram o próprio programa.
 
-**Espelhar.** Outro estudo usou retratos e fotos de grupo da Espanha e do Irã do século XIX, cada uma como era e espelhada. A direção não fez diferença quando 75 pessoas avaliaram as imagens uma de cada vez.
+**Espelhar.** [Outro estudo usou retratos](https://discovery.ucl.ac.uk/id/eprint/1503492/1/Chahboun%20et%20al%202016%20Reading%20and%20writing%20direction%20effects%20on%20the%20aesthetic%20appreciation%20of%20photographs.pdf) e fotos de grupo da Espanha e do Irã do século XIX, cada uma como era e espelhada. A direção não fez diferença quando 75 pessoas avaliaram as imagens uma de cada vez.
 
 Depois, 68 pessoas escolheram entre as duas formas, lado a lado. Os leitores espanhóis, que leem da esquerda para a direita, escolheram a versão em que a imagem corre nessa direção em 58% dos casos. Os leitores marroquinos, que leem árabe da direita para a esquerda, a escolheram em 44%, e esse segundo resultado é menos seguro.
 

@@ -32,11 +32,11 @@ Un petit capteur ne reçoit que le milieu de l’image projetée par l’objecti
 
 ## Ce que les études ont trouvé
 
-Dans une étude, les visages de 18 hommes blancs ont été photographiés à 45 et à 135 centimètres, puis ramenés à la même taille. Dans un test en ligne mené avec 268 personnes, les visages pris de plus loin ont été jugés légèrement plus dignes de confiance, plus compétents et plus attirants. Dans un autre test, on a donné à ces mêmes hommes un poids plus élevé.
+[Dans une étude](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301), les visages de 18 hommes blancs ont été photographiés à 45 et à 135 centimètres, puis ramenés à la même taille. Dans un test en ligne mené avec 268 personnes, les visages pris de plus loin ont été jugés légèrement plus dignes de confiance, plus compétents et plus attirants. Dans un autre test, on a donné à ces mêmes hommes un poids plus élevé.
 
-Une autre étude a photographié 45 femmes et hommes à 50, 85 et 105 millimètres (équivalent plein format), en déplaçant l’appareil pour que la tête garde la même taille. La version à 50 millimètres, prise du plus près, est celle que 369 étudiants ont le moins souvent choisie comme la plus attirante.
+[Une autre étude a photographié](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) 45 femmes et hommes à 50, 85 et 105 millimètres (équivalent plein format), en déplaçant l’appareil pour que la tête garde la même taille. La version à 50 millimètres, prise du plus près, est celle que les étudiants ont le moins souvent choisie comme la plus attirante. 119 étudiants ont jugé ce point, et d’autres ont jugé d’autres caractéristiques.
 
-D’autres chercheurs s’intéressent à la personne qui regarde la photo. Ils ont constaté que les gens ont tendance à regarder de trop près les photos prises avec une longue focale, et de trop loin celles prises au grand angle. C’est ainsi qu’ils expliquent l’aspect aplati ou étiré. Seuls un communiqué de presse et une courte lettre ont été lus ici, et aucun des deux ne dit combien de personnes ont participé.
+[D’autres chercheurs](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440305/) s’intéressent à la personne qui regarde la photo. Ils ont constaté que les gens ont tendance à regarder de trop près les photos prises avec une longue focale, et de trop loin celles prises au grand angle. C’est ainsi qu’ils expliquent l’aspect aplati ou étiré. Seuls un communiqué de presse et [une courte lettre](https://escholarship.org/uc/item/0g40g8j8) ont été lus ici, et aucun des deux ne dit combien de personnes ont participé.
 
 ## À essayer
 

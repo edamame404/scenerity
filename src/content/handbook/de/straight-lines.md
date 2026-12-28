@@ -34,15 +34,15 @@ Bücher über Bildaufbau schreiben Linien oft eine Stimmung zu. Henry Poore schr
 
 ## Was Studien ergeben haben
 
-Die Richtung waagerechter und senkrechter Linien beurteilen Menschen genauer. Bei 45 Grad waren ihre Fehler zwei- bis viermal so groß (Oblique-Effekt). Beim Schätzen der Länge einer Linie gab es keinen solchen Unterschied. Eine Studie von 2003 verwendete Muster, die alltäglichen Ansichten näherkommen, und prüfte, ob Menschen sie überhaupt bemerken. Dort wurden waagerechte Muster am schlechtesten gesehen und schräge am besten.
+Die Richtung waagerechter und senkrechter Linien beurteilen Menschen genauer. Bei 45 Grad waren ihre Fehler zwei- bis viermal so groß (Oblique-Effekt). Beim Schätzen der Länge einer Linie gab es keinen solchen Unterschied. [Eine Studie von 2003](https://doi.org/10.1016/s0042-6989%2803%2900142-1) verwendete Muster, die alltäglichen Ansichten näherkommen, und prüfte, ob Menschen sie überhaupt bemerken. Dort wurden waagerechte Muster am schlechtesten gesehen und schräge am besten.
 
-In einer Studie bewerteten Menschen acht Gemälde von Mondrian, jedes in acht Lagen gezeigt. Die Fassungen mit waagerechten und senkrechten Linien gefielen ihnen besser. Auch die Lage, die der Maler gewählt hatte, zogen sie vor, und wenn man ein Gemälde dreht, ändert sich auch sein Gleichgewicht. Die Linien sind also vielleicht nicht der einzige Grund.
+[In einer Studie bewerteten Menschen](https://doi.org/10.1068/p2352) acht Gemälde von Mondrian, jedes in acht Lagen gezeigt. Die Fassungen mit waagerechten und senkrechten Linien gefielen ihnen besser. Auch die Lage, die der Maler gewählt hatte, zogen sie vor, und wenn man ein Gemälde dreht, ändert sich auch sein Gleichgewicht. Die Linien sind also vielleicht nicht der einzige Grund.
 
-In einer Studie von 2026 bewerteten 250 Menschen Anordnungen aus vier Rauten. Schräge Anordnungen wirkten bewegter, tiefer und weniger stabil. Das ist eine Vorabfassung (Preprint), bei der keine Begutachtung durch andere Fachleute vermerkt ist.
+[In einer Studie von 2026](https://doi.org/10.64898/2026.07.22.739875) bewerteten 250 Menschen Anordnungen aus vier Rauten. Schräge Anordnungen wirkten bewegter, tiefer und weniger stabil. Das ist eine Vorabfassung (Preprint), bei der keine Begutachtung durch andere Fachleute vermerkt ist.
 
-Eine weitere Studie verglich die beiden schrägen Richtungen. Frauen bevorzugten häufiger Linien, die nach rechts ansteigen, Männer Linien, die nach rechts abfallen. Die Autoren konnten nicht sagen, warum. Von diesen vier Studien wurden für diese Seite nur die Zusammenfassungen (Abstracts) gelesen.
+[Eine weitere Studie verglich](https://link.springer.com/article/10.3758/BF03195007) die beiden schrägen Richtungen. Frauen bevorzugten häufiger Linien, die nach rechts ansteigen, Männer Linien, die nach rechts abfallen. Die Autoren konnten nicht sagen, warum. Von diesen vier Studien wurden für diese Seite nur die Zusammenfassungen (Abstracts) gelesen.
 
-Ein Test mit 14 Menschen fand keinen klaren Unterschied darin, wie gut ihnen Muster aus geraden Linien und aus Zickzacklinien gefielen.
+[Ein Test mit 14 Menschen](https://pmc.ncbi.nlm.nih.gov/articles/PMC4975689) fand keinen klaren Unterschied darin, wie gut ihnen Muster aus geraden Linien und aus Zickzacklinien gefielen.
 
 ## Zum Ausprobieren
 

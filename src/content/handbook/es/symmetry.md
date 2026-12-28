@@ -31,21 +31,21 @@ Una forma también puede repetirse al girar alrededor de un punto, como los pét
 
 ## Qué encontraron los estudios
 
-Una revisión de 2014 señala que las personas son más sensibles a la simetría de espejo que a las formas que se repiten al girar o al desplazarse. Un eje vertical se nota con más facilidad que uno horizontal. La gente suele preferir los patrones abstractos simétricos a los hechos al azar.
+[Una revisión de 2014](https://www.mdpi.com/2073-8994/6/4/975/htm) señala que las personas son más sensibles a la simetría de espejo que a las formas que se repiten al girar o al desplazarse. Un eje vertical se nota con más facilidad que uno horizontal. La gente suele preferir los patrones abstractos simétricos a los hechos al azar.
 
-Con fotografías, los resultados fueron desiguales. En 2024, 100 estudiantes puntuaron la belleza de originales y de versiones convertidas en simétricas:
+Con fotografías, los resultados fueron desiguales. [En 2024, 100 estudiantes](https://www.mdpi.com/2073-8994/16/11/1478) puntuaron la belleza de originales y de versiones convertidas en simétricas:
 
-- Las formas abstractas gustaron más cuando eran simétricas.
+- Las formas abstractas gustaron más cuando eran simétricas. Las manchas de color desenfocadas gustaron más tal como eran.
 - Los paisajes gustaron más tal como eran. Fue la mayor diferencia del estudio.
 - Con las flores y las caras no hubo una diferencia clara.
 
-Un estudio anterior con 42 estudiantes coincidió en las formas, los paisajes y las flores, pero en él las caras gustaron más cuando eran simétricas.
+[Un estudio anterior con 42 estudiantes](https://doi.org/10.7717/peerj.7078) coincidió en las formas, los paisajes y las flores, pero en él las caras gustaron más cuando eran simétricas.
 
-En una segunda prueba de 2024, 49 personas clasificaron imágenes y palabras con rapidez. Allí la simetría apareció asociada a palabras agradables incluso con los paisajes. En todos estos paisajes una mitad era el espejo de la otra de izquierda a derecha, así que estos estudios no abarcan los reflejos en un lago.
+[En una segunda prueba de 2024](https://www.mdpi.com/2073-8994/16/11/1478), 49 personas clasificaron imágenes y palabras con rapidez. Allí la simetría apareció asociada a palabras agradables incluso con los paisajes. En todos estos paisajes una mitad era el espejo de la otra de izquierda a derecha, así que estos estudios no abarcan los reflejos en un lago.
 
-Los gustos también varían. En una prueba con 18 personas y patrones dibujados por ordenador, dos tercios puntuaron mucho más alto los que tenían simetría de espejo. Para los demás, la simetría no supuso ninguna diferencia.
+Los gustos también varían. En una prueba con 18 personas y [patrones dibujados por ordenador](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2016.00210/full), dos tercios puntuaron mucho más alto los que tenían simetría de espejo cuando los patrones eran sencillos. Cuando los patrones se repetían en muchos niveles, a estas personas también les gustaron los que no tenían simetría de espejo. Para los demás, la simetría no supuso ninguna diferencia.
 
-En 2026, 1001 personas puntuaron fotos de arreglos florales japoneses (ikebana). En Alemania, el Reino Unido y Estados Unidos, los que parecían más simétricos también se consideraron más bellos. En Japón esa relación fue casi nula. Otros científicos todavía no han revisado el artículo (es un «preprint»), y solo se ha leído su resumen.
+[En 2026, 1001 personas](https://doi.org/10.21203/rs.3.rs-11400599/v2) puntuaron fotos de arreglos florales japoneses (ikebana). En Alemania, el Reino Unido y Estados Unidos, los que parecían más simétricos también se consideraron más bellos. En Japón esa relación fue casi nula. Otros científicos todavía no han revisado el artículo (es un «preprint»), y solo se ha leído su resumen.
 
 ## Para probar
 

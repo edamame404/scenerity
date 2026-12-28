@@ -36,15 +36,15 @@ The subject also has a place between top and bottom. High up, a bird has more sp
 
 ## What studies found
 
-Researchers in Berkeley showed people pictures of single objects in different places in a frame. Objects seen from the side were liked more when they faced into the frame. The centre was still the favourite place, whichever way the object faced.
+[Researchers in Berkeley](https://doi.org/10.1163/156856808784532662) showed people pictures of single objects in different places in a frame. Objects seen from the side were liked more when they faced into the frame. Objects seen from the front were liked most in the centre. In a later test by the same laboratory, the centre was the favourite place whichever way the object faced.
 
-In another test from the same laboratory, people and horses were shown from standing still to running. The same preference became weaker as the speed grew. For divers moving backwards, the direction of movement counted more than the direction of the face. Height mattered less than left and right, though people tended to like a flying eagle higher up. Only the laboratory's summaries were read, and they do not say how many people took part.
+In [another test from the same laboratory](https://doi.org/10.1167/12.9.1081), people and horses were shown from standing still to running. The same preference appeared. Whether speed changed it is unclear: the laboratory's page says that it became weaker as the speed grew, and the published summary says that no difference was found. For divers moving backwards, the direction of movement counted more than the direction of the face. Height mattered less than left and right, though people tended to like [a flying eagle higher up](https://doi.org/10.1167/14.10.367). Only the laboratory's summaries were read, and they do not say how many people took part.
 
-In two later tests, with 20 and 15 people, groups of objects that together pointed into the frame were preferred.
+In [two later tests](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/), with 20 and 15 people, groups of objects that together pointed into the frame were preferred.
 
-When people placed the figures themselves, those looking to the side were placed so that they looked into the picture. Those looking straight at the viewer got no particular place. With a face in profile, the space in front and the space behind kept about the same ratio in frames of different widths. Only summaries of these two studies were read.
+[When people placed the figures themselves](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), those looking to the side were placed so that they looked into the picture. Those looking straight at the viewer got no particular place. [With a face in profile](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf), the space in front and the space behind kept about the same ratio in frames of different widths. Only summaries of these two studies were read.
 
-In 357 old pictures of single animals there was on average more space in front than behind, more clearly for animals facing left. The same was usual in 1,831 painted portraits in profile (only the summary was read). Neither study tests what viewers like.
+In [357 old pictures of single animals](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) there was on average more space in front than behind, more clearly for animals facing left. The same was usual in [1,831 painted portraits in profile](https://doi.org/10.1111/cogs.12866) (only the summary was read). Neither study tests what viewers like.
 
 ## Things to try
 

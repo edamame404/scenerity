@@ -34,15 +34,15 @@ Un cielo liso puede mostrar escalones en lugar de un cambio de tono gradual (ban
 
 ## Herramientas que han aprendido de fotos
 
-Algunos programas quitan el ruido con una red entrenada con muchas imágenes (aprendizaje automático, que a menudo se vende como IA). Pueden limpiar una foto y conservar más bordes. Investigadores que estudian esto escriben que una red así puede apoyarse demasiado en las imágenes con las que se entrenó y añadir detalle que nunca estuvo allí. Aquí solo se leyó el resumen de su artículo.
+Algunos programas quitan el ruido con una red entrenada con muchas imágenes (aprendizaje automático, que a menudo se vende como IA). Pueden limpiar una foto y conservar más bordes. [Investigadores que estudian esto](https://arxiv.org/abs/2201.00429) escriben que una red así puede apoyarse demasiado en las imágenes con las que se entrenó y añadir detalle que nunca estuvo allí. Aquí solo se leyó el resumen de su artículo.
 
 World Press Photo, un concurso de fotografía informativa y documental, nombra la reducción de ruido entre las herramientas inteligentes que puede aceptar, siempre que no añadan información nueva a la foto ni quiten nada de lo que se captó.
 
 ## Qué se sabe de ello
 
-¿El grano hace que una foto parezca más nítida? En un estudio con fotos en blanco y negro de corteza de árbol, la nitidez percibida bajó en general al aumentar el ruido, aunque algunas personas parecían ver más. Las motas añadidas solo a los bordes redujeron la nitidez. Las añadidas a la textura la aumentaron. Solo se leyó el resumen, que no dice cuántas personas participaron.
+¿El grano hace que una foto parezca más nítida? En [un estudio](https://doi.org/10.2352/j.imagingsci.technol.2011.55.3.030504) con fotos en blanco y negro de corteza de árbol, la nitidez percibida bajó en general al aumentar el ruido, aunque algunas personas parecían ver más. Las motas añadidas solo a los bordes redujeron la nitidez. Las añadidas a la textura la aumentaron. Solo se leyó el resumen, que no dice cuántas personas participaron.
 
-En un estudio de 2024, la gente comparó fotos con distintas cantidades de motas y prefirió siempre la cantidad menor. El grano parecido al de la película gustó más que el simple ruido al azar solo con una intensidad media. En vídeo prefirieron que no hubiera grano. También aquí se leyó solo el resumen, que no da el número de personas.
+En [un estudio de 2024](https://doi.org/10.2352/ei.2024.36.11.hvei-230), la gente comparó fotos con distintas cantidades de motas y prefirió siempre la cantidad menor. El grano parecido al de la película gustó más que el simple ruido al azar solo con una intensidad media. En vídeo prefirieron que no hubiera grano. También aquí se leyó solo el resumen, que no da el número de personas.
 
 ## Para probar
 

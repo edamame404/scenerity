@@ -41,7 +41,7 @@ Fujifilm X-T3 ma dwie wersje takiej skali: jedną dla odbitek, drugą do ogląda
 
 Producenci opisują, co robi każda z tych pomocy. Nie znaleziono badania, które porównywałoby, jak dokładnie ludzie ustawiają ostrość z konturami, z powiększeniem i na oko.
 
-Jeden fotograf opublikował dwa testy na nieruchomych tablicach. W Nikonie Z8 zdjęcia z ostrością ustawioną ręcznie przy mocno powiększonym podglądzie wyszły mniej więcej tak samo ostre jak z autofokusem. W Nikonie D850 z obiektywem 85 mm przy f/1,4 kontury obejmowały głębokość około 21 milimetrów na najniższym poziomie i 39 na najwyższym. On sam uznał za ostre tylko około 15.
+Jeden fotograf opublikował dwa testy na nieruchomych tablicach. [W Nikonie Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) zdjęcia z ostrością ustawioną ręcznie przy mocno powiększonym podglądzie wyszły mniej więcej tak samo ostre jak z autofokusem. [W Nikonie D850](https://www.photoartfromscience.com/single-post/focus-peaking-accuracy-analysis-for-the-nikon-d850) z obiektywem 85 mm przy f/1,4 kontury obejmowały głębokość około 21 milimetrów na najniższym poziomie i 39 na najwyższym. On sam uznał za ostre tylko około 15.
 
 ## Co wypróbować
 

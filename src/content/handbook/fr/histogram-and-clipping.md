@@ -39,7 +39,7 @@ Certains photographes donnent autant de lumière que possible sans perdre les pa
 
 ## Ce que les études ont trouvé
 
-Dans une étude, 24 personnes ont jugé 50 photos de 10 scènes : trop sombres, correctes ou trop claires. Plus une photo avait de points à la valeur maximale, plus elle était souvent jugée trop claire. Pour les points noirs, le lien était plus faible. Les auteurs ont écrit que l’histogramme seul ne donne pas assez d’informations sur l’exposition d’une photo.
+[Dans une étude, 24 personnes](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) ont jugé 50 photos de 10 scènes : trop sombres, correctes ou trop claires. Plus une photo avait de points à la valeur maximale, plus elle était souvent jugée trop claire. Pour les points noirs, le lien était plus faible. Les auteurs ont écrit que l’histogramme seul ne donne pas assez d’informations sur l’exposition d’une photo.
 
 ## À essayer
 

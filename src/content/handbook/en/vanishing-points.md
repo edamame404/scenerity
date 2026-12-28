@@ -46,9 +46,9 @@ A thing that points towards the camera looks shorter than the same thing seen fr
 
 ## What studies found
 
-One study used 115 photos with a vanishing point and records of where people looked. The gaze was drawn to the area around the point. In one example, text in the photo drew the eyes more. The paper does not say how many people took part.
+[One study used 115 photos](https://arxiv.org/abs/1505.03578) with a vanishing point and records of where people looked. The gaze was drawn to the area around the point. In one example, text in the photo drew the eyes more. The paper does not say how many people took part.
 
-A second paper, by two of the same authors, reported a similar result with 10 people looking freely at photos and 14 searching for a letter. One of the authors later withdrew it and wrote that there was a major problem with its arguments and results.
+[A second paper](https://arxiv.org/abs/1512.01722), by two of the same authors, reported a similar result with 10 people looking freely at photos and 14 searching for a letter. One of the authors later withdrew it and wrote that there was a major problem with its arguments and results.
 
 No study was found that tested whether people like a photo more when it has a vanishing point.
 

@@ -34,11 +34,11 @@ Les manuels d’appareils photo décrivent ainsi les filtres habituels :
 
 ## Ce que les études ont trouvé
 
-La couleur aide à reconnaître les scènes. Dans une étude avec 20 étudiants, des photos de scènes naturelles étaient montrées pendant une fraction de seconde. Les étudiants les reconnaissaient mieux en couleur qu’en noir et blanc. Dans un second test, avec 33 personnes, il était aussi facile de simplement remarquer une photo à peine visible avec ou sans couleur.
+La couleur aide à reconnaître les scènes. Dans [une étude avec 20 étudiants](https://www.allpsych.uni-giessen.de/karl/pdf/31.recog.pdf), des photos de scènes naturelles étaient montrées pendant une fraction de seconde. Les étudiants les reconnaissaient mieux en couleur qu’en noir et blanc. Dans un second test, avec 33 personnes, il était aussi facile de simplement remarquer une photo à peine visible avec ou sans couleur.
 
-Une série plus récente de cinq expériences, avec 20 à 36 personnes dans chacune, a testé la mémoire. Les photos en couleur ont été mieux retenues que celles en noir et blanc. Les scènes en fausses couleurs n’ont pas été mieux retenues que les grises. Pour cette série, seul le communiqué de presse a été lu.
+[Une série plus récente](https://doi.org/10.1037/0278-7393.28.3.509) de cinq expériences, avec 20 à 36 personnes dans chacune, a testé la mémoire. Les photos en couleur ont été mieux retenues que celles en noir et blanc. Les scènes en fausses couleurs n’ont pas été mieux retenues que les grises. Pour cette série, seul le communiqué de presse a été lu.
 
-Deux études ont cherché à savoir à quel point les gens aiment les photos avec et sans couleur. Dans l’une, de 2023, les photos agréables ont été jugées plus agréables en couleur qu’en gris, et les désagréables plus désagréables. Dans l’autre, de 2019, les paysages ont plu davantage en couleur qu’en noir et blanc. Seuls les résumés (abstracts) ont été lus, et ils n’indiquent pas le nombre de personnes.
+Deux études ont cherché à savoir à quel point les gens aiment les photos avec et sans couleur. [Dans l’une, de 2023](https://doi.org/10.3758/s13423-023-02357-4), les photos agréables ont été jugées plus agréables en couleur qu’en gris, et les désagréables plus désagréables. [Dans l’autre, de 2019](https://doi.org/10.3846/jeelm.2019.9805), les paysages ont plu davantage en couleur qu’en noir et blanc. Seuls les résumés (abstracts) ont été lus, et ils n’indiquent pas le nombre de personnes.
 
 ## À essayer
 

@@ -41,7 +41,7 @@ La Fujifilm X-T3 tiene dos versiones de esta escala, una para copias en papel y 
 
 Los fabricantes describen qué hace cada ayuda. No se encontró ningún estudio que compare con qué exactitud enfoca la gente con los contornos, con la ampliación y a simple vista.
 
-Un fotógrafo publicó dos pruebas con cartas de prueba inmóviles. En una Nikon Z8, las fotos enfocadas a mano en una vista muy ampliada salieron más o menos igual de nítidas que con el enfoque automático. En una Nikon D850 con un objetivo de 85 mm a f/1,4, los contornos abarcaban una profundidad de unos 21 milímetros en el nivel más bajo y de 39 en el más alto. Él solo consideró nítidos unos 15.
+Un fotógrafo publicó dos pruebas con cartas de prueba inmóviles. [En una Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy), las fotos enfocadas a mano en una vista muy ampliada salieron más o menos igual de nítidas que con el enfoque automático. [En una Nikon D850](https://www.photoartfromscience.com/single-post/focus-peaking-accuracy-analysis-for-the-nikon-d850) con un objetivo de 85 mm a f/1,4, los contornos abarcaban una profundidad de unos 21 milímetros en el nivel más bajo y de 39 en el más alto. Él solo consideró nítidos unos 15.
 
 ## Para probar
 

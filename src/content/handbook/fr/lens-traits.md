@@ -39,7 +39,7 @@ Un objectif laisse ses propres marques sur une image.
 
 Le fabricant d’objectifs Zeiss écrit que la diffraction transforme un point lumineux en disque. Sa largeur en micromètres (millièmes de millimètre) est à peu près égale au nombre f/ : 16 à f/16. Un pixel mesure 6 micromètres de large sur un capteur de 36 millimètres avec 6 000 pixels par ligne.
 
-Dans une étude de l’université Purdue, 50 personnes ont comparé des images de deux scènes, avec et sans distorsion en barillet ajoutée. Pour les deux scènes, 23 personnes ont surtout choisi la version sans distorsion, et 5 la version courbée. Les 22 autres ont choisi différemment d’une scène à l’autre. Le flou changeait davantage les notes que la courbure. On n’a trouvé aucune étude de ce genre sur les coins sombres ni sur les reflets dans l’objectif.
+Dans [une étude de l’université Purdue](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf), 50 personnes ont comparé des images de deux scènes, avec et sans distorsion en barillet ajoutée. Pour les deux scènes, 23 personnes ont surtout choisi la version sans distorsion, et 5 la version courbée. Les 22 autres ont choisi différemment d’une scène à l’autre. Le flou changeait davantage les notes que la courbure. On n’a trouvé aucune étude de ce genre sur les coins sombres ni sur les reflets dans l’objectif.
 
 De petites zones de cinq photos de ce site ne montraient pas de contours colorés nets. Aucun réglage enregistré ici ne dépasse f/11, et une forte diffraction n’est donc pas montrée non plus.
 

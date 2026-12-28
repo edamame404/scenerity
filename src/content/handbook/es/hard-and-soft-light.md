@@ -37,11 +37,11 @@ Una sombra puede sostener una foto sin la cosa que la proyecta. Convierte esa co
 
 ## Qué encontraron los estudios
 
-En un experimento, 18 personas miraron fotos de cubos lisos y dijeron de cada una si era real o hecha por ordenador. Todas eran reales. Con las sombras más duras, las respuestas estuvieron cerca del azar, y con las más suaves se consideraron reales más fotos.
+[En un experimento, 18 personas](https://techreports.cs.unc.edu/papers/03-031.pdf) miraron fotos de cubos lisos y dijeron de cada una si era real o hecha por ordenador. Todas eran reales. Con las sombras más duras, las respuestas estuvieron cerca del azar, y con las más suaves se consideraron reales más fotos.
 
-En otro estudio, 67 estudiantes miraron pequeñas zonas de imagen. Cuando un lado era más oscuro, casi siempre tomaron un borde nítido por el límite de un objeto y uno borroso por una sombra.
+[En otro estudio, 67 estudiantes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) miraron pequeñas zonas de imagen. Cuando un lado era más oscuro, casi siempre tomaron un borde nítido por el límite de un objeto y uno borroso por una sombra.
 
-Un tercer estudio siguió la mirada de 31 personas mientras veían siete fotos. En una foto con una persona y la gran sombra de una torre, los ojos se detuvieron más veces en la sombra que en la persona. En las demás fotos el resultado varió.
+[Un tercer estudio](https://hrcak.srce.hr/305501) siguió la mirada de 31 personas mientras veían siete fotos. En una foto con una persona y la gran sombra de una torre, los ojos se detuvieron más veces en la sombra que en la persona. En las demás fotos el resultado varió.
 
 ## Para probar
 

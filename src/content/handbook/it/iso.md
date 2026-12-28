@@ -38,9 +38,9 @@ Sulla Fujifilm X-T3, quando si raggiungono tutti e due i limiti e la foto sarebb
 
 ## Che cosa è emerso dagli studi
 
-In uno studio di laboratorio a Stanford, tre persone hanno cercato il disturbo su riquadri uniformi. Cominciavano a vederlo quando arrivava a circa il 3-5 per cento della luminosità del riquadro, sia con poca luce sia con molta. Tre persone sono poche. Gli autori citano anche lavori precedenti in cui il disturbo era più difficile da vedere sopra un’immagine che su un riquadro uniforme.
+In [uno studio di laboratorio a Stanford](https://web.stanford.edu/~wandell/data/papers/ThousandPhoton-spie-2005.pdf), tre persone hanno cercato il disturbo su riquadri uniformi. Cominciavano a vederlo quando arrivava a circa il 3-5 per cento della luminosità del riquadro, sia con poca luce sia con molta. Tre persone sono poche. Gli autori citano anche [lavori precedenti](https://infoscience.epfl.ch/record/33959) in cui il disturbo era più difficile da vedere sopra un’immagine che su un riquadro uniforme.
 
-Un altro studio ha calcolato come fotografare in più scatti una scena con parti molto chiare e parti molto scure. Le combinazioni calcolate usavano valori ISO molto più alti dei soliti 100 o 200, e a parità di tempo totale le parti più scure risultavano più pulite. Sono stati letti solo il riassunto e la pagina del progetto.
+[Un altro studio](https://people.csail.mit.edu/hasinoff/hdrnoise/) ha calcolato come fotografare in più scatti una scena con parti molto chiare e parti molto scure. Le combinazioni calcolate usavano valori ISO molto più alti dei soliti 100 o 200, e a parità di tempo totale le parti più scure risultavano più pulite. Sono stati letti solo il riassunto e la pagina del progetto.
 
 ## Da provare
 

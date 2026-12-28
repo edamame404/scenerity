@@ -35,9 +35,9 @@ O żadnym zdjęciu na tej stronie nie wiadomo, żeby powstało jednym z tych spo
 
 ## Co wykazały badania
 
-Nieruchome zdjęcie może dawać wrażenie ruchu. W trzech eksperymentach z udziałem 77 osób (część pominięto w wynikach) uczestnicy oglądali zdjęcia ludzi, zwierząt i pojazdów poruszających się w jedną stronę. Potem częściej widzieli, że ruchome kropki przesuwają się w stronę przeciwną, tak jak dzieje się po oglądaniu prawdziwego ruchu. W badaniu nie porównywano zdjęć z zatrzymanym ruchem i zdjęć rozmazanych.
+Nieruchome zdjęcie może dawać wrażenie ruchu. W [trzech eksperymentach z udziałem 77 osób](https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_huk_boroditsky2008.pdf) (część pominięto w wynikach) uczestnicy oglądali zdjęcia ludzi, zwierząt i pojazdów poruszających się w jedną stronę. Potem częściej widzieli, że ruchome kropki przesuwają się w stronę przeciwną, tak jak dzieje się po oglądaniu prawdziwego ruchu. W badaniu nie porównywano zdjęć z zatrzymanym ruchem i zdjęć rozmazanych.
 
-W badaniu z grą wyścigową 49 osób grało z dodanym rozmyciem ruchu i bez niego, a potem oceniało prędkość. Rozmycie nie zmieniło wyraźnie tego, jak szybki wydawał im się wyścig. W małym teście laboratoryjnym z udziałem trzech osób rozmyty ruchomy wzór wydawał się szybszy niż ostry. W eksperymentach z udziałem 25 i 30 osób narysowane obiekty z liniami prędkości oceniano jako szybsze niż te bez linii.
+W [badaniu z grą wyścigową](https://people.csail.mit.edu/lavanya/PDF/sharanetal13_MIG.pdf) 49 osób grało z dodanym rozmyciem ruchu i bez niego, a potem oceniało prędkość. Rozmycie nie zmieniło wyraźnie tego, jak szybki wydawał im się wyścig. W [małym teście laboratoryjnym](https://pmc.ncbi.nlm.nih.gov/articles/PMC2792706/) z udziałem trzech osób rozmyty ruchomy wzór wydawał się szybszy niż ostry. W [eksperymentach z udziałem 25 i 30 osób](https://pmc.ncbi.nlm.nih.gov/articles/PMC11720975/) narysowane obiekty z liniami prędkości oceniano jako szybsze niż te bez linii.
 
 Nie znaleziono badania, które sprawdzałoby, czy przez rozmazanie nieruchome zdjęcie wydaje się szybsze.
 

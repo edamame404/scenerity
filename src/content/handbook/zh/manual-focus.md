@@ -41,7 +41,7 @@ Fujifilm X-T3 的距离标尺有两种，一种针对打印的照片，一种针
 
 厂家说明了每种辅助功能做什么。没有找到研究来比较人们用轮廓线、用放大显示、只凭眼睛时，对焦各有多准确。
 
-一位摄影师发表过两次测试，拍的都是静止的测试图。在 Nikon Z8 上，用高倍放大显示手动对焦拍的照片，和自动对焦的差不多一样清晰。在 Nikon D850 上，配 85mm 镜头，用 f/1.4，轮廓线覆盖的纵深在最低级别约为 21 毫米，在最高级别约为 39 毫米。他自己认为清晰的只有大约 15 毫米。
+一位摄影师发表过两次测试，拍的都是静止的测试图。[在 Nikon Z8 上](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy)，用高倍放大显示手动对焦拍的照片，和自动对焦的差不多一样清晰。[在 Nikon D850 上](https://www.photoartfromscience.com/single-post/focus-peaking-accuracy-analysis-for-the-nikon-d850)，配 85mm 镜头，用 f/1.4，轮廓线覆盖的纵深在最低级别约为 21 毫米，在最高级别约为 39 毫米。他自己认为清晰的只有大约 15 毫米。
 
 ## 可以试试
 

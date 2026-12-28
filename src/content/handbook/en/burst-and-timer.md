@@ -35,7 +35,7 @@ A burst still has gaps. At 12 photos a second and 1/500, the shutter is open for
 
 ## What studies found
 
-One study looked at choosing among photos of the same face. 102 students picked profile photos from 12 of their own and from 12 of a stranger. Then other people rated the photos online, 160 in a first experiment and 432 in a second.
+[One study](https://doi.org/10.1186/s41235-017-0058-3) looked at choosing among photos of the same face. 102 students picked profile photos from 12 of their own and from 12 of a stranger. Then other people rated the photos online, 160 in a first experiment and 432 in a second.
 
 Photos picked by a stranger made a more favourable impression than photos people had picked of themselves. In the first experiment this held only for photos meant for work networks. In the second it held for trust and competence, with no clear difference in attractiveness. The study did not test bursts or moving subjects.
 

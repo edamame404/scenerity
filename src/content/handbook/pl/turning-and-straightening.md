@@ -41,9 +41,9 @@ Odbicie lustrzane zamienia miejscami lewą i prawą stronę. Też niczego nie ob
 
 ## Co wykazały badania
 
-**Prostowanie.** W badaniu z 2014 roku 50 osób porównywało 40 zdjęć z wersjami, które program obrócił, rozciągnął albo jedno i drugie, żeby ustawić je prosto. Poprawioną wersję wybierano w 75 lub 80% przypadków, zależnie od tego, jak przycięto obie. Przewaga była większa tam, gdzie częścią poprawki był obrót. W przypadku kilku zdjęć nie było jej wcale albo wybierano raczej oryginał. Autorzy sprawdzali własny program.
+**Prostowanie.** [W badaniu z 2014 roku](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf) 50 osób porównywało 40 zdjęć z wersjami, które program obrócił, rozciągnął albo jedno i drugie, żeby ustawić je prosto. Poprawioną wersję wybierano w 75 lub 80% przypadków, zależnie od tego, jak przycięto obie. Przewaga była większa tam, gdzie częścią poprawki był obrót. W przypadku kilku zdjęć nie było jej wcale albo wybierano raczej oryginał. Autorzy sprawdzali własny program.
 
-**Odbicie lustrzane.** W innym badaniu wykorzystano portrety i zdjęcia grupowe z XIX-wiecznej Hiszpanii i z Iranu, każde w oryginale i w odbiciu lustrzanym. Gdy 75 osób oceniało zdjęcia pojedynczo, kierunek nie miał znaczenia.
+**Odbicie lustrzane.** [W innym badaniu wykorzystano portrety](https://discovery.ucl.ac.uk/id/eprint/1503492/1/Chahboun%20et%20al%202016%20Reading%20and%20writing%20direction%20effects%20on%20the%20aesthetic%20appreciation%20of%20photographs.pdf) i zdjęcia grupowe z XIX-wiecznej Hiszpanii i z Iranu, każde w oryginale i w odbiciu lustrzanym. Gdy 75 osób oceniało zdjęcia pojedynczo, kierunek nie miał znaczenia.
 
 Potem 68 osób wybierało między obiema wersjami pokazanymi obok siebie. Hiszpanie, którzy czytają od lewej do prawej, w 58% przypadków wybierali wersję, w której zdjęcie biegnie w tę stronę. Marokańczycy, którzy czytają po arabsku od prawej do lewej, wybierali ją w 44% przypadków, a ten drugi wynik jest mniej pewny.
 

@@ -30,11 +30,11 @@ Una vista ampia mostra il soggetto e il luogo. Una vista intermedia mostra il so
 
 ## Che cosa è emerso dagli studi
 
-In uno studio nove persone hanno regolato 100 immagini di singoli oggetti sulla grandezza che a loro sembrava migliore. Gli oggetti piccoli, come un uovo, sono stati fatti più piccoli sullo schermo di quelli grandi, come un frigorifero. Misurata da angolo ad angolo, la media era il 36 per cento dello schermo. Quando altre 64 persone hanno disegnato degli oggetti a memoria, anche loro hanno disegnato più grandi le cose grandi. Nelle vecchie immagini di animali, quelli più grandi occupavano più spazio nell’inquadratura in due raccolte su tre.
+[In uno studio nove persone](https://tkonkle.github.io/Konklab/Papers/Konkle_2011_JEPHPP.pdf) hanno regolato 100 immagini di singoli oggetti sulla grandezza che a loro sembrava migliore. Gli oggetti piccoli, come un uovo, sono stati fatti più piccoli sullo schermo di quelli grandi, come un frigorifero. Misurata da angolo ad angolo, la media era il 36 per cento dello schermo. Quando altre 64 persone hanno disegnato degli oggetti a memoria, anche loro hanno disegnato più grandi le cose grandi. Nelle [vecchie immagini di animali](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf), quelli più grandi occupavano più spazio nell’inquadratura in due raccolte su tre.
 
-Un altro gruppo di ricerca ha chiesto quale di due grandezze piacesse di più. Il legame con la grandezza reale è comparso in 23 persone che hanno visto tutte e dodici le cose, e in 84 che ne hanno vista solo una a testa. Con immagini semplificate fino ad avere tutte la stessa quantità di dettagli, 28 persone lo mostravano ancora, ma in modo più debole.
+[Un altro gruppo di ricerca](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf) ha chiesto quale di due grandezze piacesse di più. Il legame con la grandezza reale è comparso in 23 persone che hanno visto tutte e dodici le cose, e in 84 che ne hanno vista solo una a testa. Con immagini semplificate fino ad avere tutte la stessa quantità di dettagli, 28 persone lo mostravano ancora, ma in modo più debole.
 
-Le prove usavano singole cose su uno sfondo vuoto. In un altro studio le persone hanno ritagliato 68 fotografie vere. Riempire l’inquadratura andava insieme ai ritagli che sceglievano, ma il risultato non era conclusivo. Di quel rapporto è stato letto solo il riassunto.
+Le prove usavano singole cose su uno sfondo vuoto. [In un altro studio](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html) le persone hanno ritagliato 68 fotografie vere. Riempire l’inquadratura andava insieme ai ritagli che sceglievano, ma il risultato non era conclusivo. Di quel rapporto è stato letto solo il riassunto.
 
 ## Da provare
 

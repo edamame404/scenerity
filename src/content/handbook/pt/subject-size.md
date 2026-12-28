@@ -30,11 +30,11 @@ Um plano aberto mostra o assunto e o lugar. Um plano médio mostra o assunto com
 
 ## O que os estudos encontraram
 
-Em um estudo, nove pessoas ajustaram 100 imagens de objetos isolados ao tamanho que lhes parecia melhor. Objetos pequenos, como um ovo, ficaram menores na tela do que os grandes, como uma geladeira. Na medida de canto a canto, a média foi de 36% da tela. Quando outras 64 pessoas desenharam objetos de memória, também desenharam maiores as coisas grandes. Em imagens antigas de animais, os animais maiores ocupavam uma parte maior do quadro em duas de três coleções.
+[Em um estudo, nove pessoas](https://tkonkle.github.io/Konklab/Papers/Konkle_2011_JEPHPP.pdf) ajustaram 100 imagens de objetos isolados ao tamanho que lhes parecia melhor. Objetos pequenos, como um ovo, ficaram menores na tela do que os grandes, como uma geladeira. Na medida de canto a canto, a média foi de 36% da tela. Quando outras 64 pessoas desenharam objetos de memória, também desenharam maiores as coisas grandes. Em [imagens antigas de animais](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf), os animais maiores ocupavam uma parte maior do quadro em duas de três coleções.
 
-Outra equipe perguntou de qual de dois tamanhos as pessoas gostavam mais. A relação com o tamanho real apareceu em 23 pessoas que viram todas as doze coisas e em 84 que viram só uma cada. Com imagens simplificadas até terem a mesma quantidade de detalhes, 28 pessoas ainda mostraram essa relação, porém mais fraca.
+[Outra equipe perguntou](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf) de qual de dois tamanhos as pessoas gostavam mais. A relação com o tamanho real apareceu em 23 pessoas que viram todas as doze coisas e em 84 que viram só uma cada. Com imagens simplificadas até terem a mesma quantidade de detalhes, 28 pessoas ainda mostraram essa relação, porém mais fraca.
 
-Os testes usaram coisas isoladas em um fundo vazio. Em outro estudo, pessoas cortaram 68 fotografias reais. Preencher o quadro apareceu associado aos cortes que elas escolheram, mas o resultado não foi conclusivo. Foi lido apenas o resumo desse relatório.
+Os testes usaram coisas isoladas em um fundo vazio. [Em outro estudo, pessoas cortaram](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html) 68 fotografias reais. Preencher o quadro apareceu associado aos cortes que elas escolheram, mas o resultado não foi conclusivo. Foi lido apenas o resumo desse relatório.
 
 ## Para experimentar
 

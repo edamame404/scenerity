@@ -38,9 +38,9 @@ Sie können eine dunkle Form vor hellem Himmel auch dunkel lassen und mit einer 
 
 ## Was Studien ergeben haben
 
-Eine Studie umfasste zwei Versuche mit 10 Bildern, einen mit 22 Personen und einen mit 16. HDR-Bilder, die für einen gewöhnlichen Bildschirm zusammengepresst waren, wurden oft nicht besser bewertet als die beste Einzelbelichtung. Bilder, die mit ihrem großen Umfang auf einem speziellen HDR-Bildschirm gezeigt wurden, wurden höher bewertet als die auf einem gewöhnlichen. Gelesen wurden nur die Webseite der Autoren und ein kurzer Bericht in einer anderen Arbeit.
+[Eine Studie](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf) umfasste zwei Versuche mit 10 Bildern, einen mit 22 Personen und einen mit 16. HDR-Bilder, die für einen gewöhnlichen Bildschirm zusammengepresst waren, wurden oft nicht besser bewertet als die beste Einzelbelichtung. Bilder, die mit ihrem großen Umfang auf einem speziellen HDR-Bildschirm gezeigt wurden, wurden höher bewertet als die auf einem gewöhnlichen. Gelesen wurden nur die Webseite der Autoren und ein kurzer Bericht in einer anderen Arbeit.
 
-Diese andere Arbeit aus dem Jahr 2008 prüfte mit 20 Personen 14 Arten des Zusammenpressens an drei Szenen. Danach beurteilt, wie natürlich das Ergebnis aussah, schnitten Verfahren, die das ganze Bild gleich behandeln, oft besser ab als solche, die Bereich für Bereich arbeiten. In einer früheren Studie mit 14 Personen zeigten Verfahren, die Bereich für Bereich arbeiten, mehr Einzelheiten in den hellen Teilen. Kameras und Handys haben sich seitdem verändert.
+Diese [andere Arbeit aus dem Jahr 2008](https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf) prüfte mit 20 Personen 14 Arten des Zusammenpressens an drei Szenen. Bei der Beurteilung der Qualität des Ergebnisses schnitten Verfahren, die das ganze Bild gleich behandeln, oft besser ab als solche, die Bereich für Bereich arbeiten. In [einer früheren Studie mit 14 Personen](https://doi.org/10.1117/12.587782) zeigten Verfahren, die Bereich für Bereich arbeiten, mehr Einzelheiten in den hellen Teilen. Kameras und Handys haben sich seitdem verändert.
 
 ## Zum Ausprobieren
 

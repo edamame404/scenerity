@@ -34,11 +34,11 @@ Vacío no tiene por qué significar blanco ni sin nada. Una pared oscura o unas 
 
 ## Qué encontraron los estudios
 
-Cuando la gente eligió entre varios tamaños de una cosa dentro del encuadre, le gustó que las cosas pequeñas se vieran pequeñas, con más espacio alrededor, y que las grandes se vieran grandes. El artículo sobre [el tamaño del motivo](handbook:subject-size) cuenta más sobre esto.
+Cuando [la gente eligió entre varios tamaños](https://lirias.kuleuven.be/retrieve/173050) de una cosa dentro del encuadre, le gustó que las cosas pequeñas se vieran pequeñas, con más espacio alrededor, y que las grandes se vieran grandes. El artículo sobre [el tamaño del motivo](handbook:subject-size) cuenta más sobre esto.
 
-Otro estudio mostró a 30 personas patrones grises hechos por ordenador, de sencillos a complejos. De media, lo que más gustó fue una complejidad intermedia. La media ocultaba dos grupos: a 20 personas los patrones les gustaban menos a medida que se volvían más complejos, y a 10 les gustaban más. Eran patrones, sin fotos ni motivos.
+[Otro estudio](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) mostró a 30 personas patrones grises hechos por ordenador, de sencillos a complejos. De media, lo que más gustó fue una complejidad intermedia. La media ocultaba dos grupos: a 20 personas los patrones les gustaban menos a medida que se volvían más complejos, y a 10 les gustaban más. Eran patrones, sin fotos ni motivos.
 
-En un tercero, personas reclutadas en línea recortaron 68 fotografías. Llenar el encuadre con el motivo iba unido a los recortes que eligieron, pero los autores no lo consideraron concluyente. De ese informe solo se ha leído el resumen.
+En un tercero, personas reclutadas en línea [recortaron 68 fotografías](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html). Llenar el encuadre con el motivo iba unido a los recortes que eligieron, pero los autores no lo consideraron concluyente. De ese informe solo se ha leído el resumen.
 
 ## Para probar
 

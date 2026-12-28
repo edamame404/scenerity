@@ -47,11 +47,11 @@ Ustaw motyw na tle czegoś znacznie jaśniejszego, na przykład nieba, i dobierz
 
 ## Co wykazały badania
 
-W jednym badaniu ośmioro studentów wypatrywało zwierząt albo pojazdów na zdjęciach, które tylko migały na ekranie, a ośmioro innych po prostu oglądało te same zdjęcia. Gdy szukanemu obiektowi dodano kontrastu, a jego tłu go odjęto, obiekt częściej zauważano i częściej na niego patrzono. Odwrotna zmiana dała niewielki efekt. U kolejnych ośmiorga studentów zmiana kontrastu z dala od jakiegokolwiek przedmiotu też przyciągała wzrok, ale słabiej niż przedmioty.
+[W jednym badaniu](https://pmc.ncbi.nlm.nih.gov/articles/PMC3758209/) ośmioro studentów wypatrywało zwierząt albo pojazdów na zdjęciach, które tylko migały na ekranie, a ośmioro innych po prostu oglądało te same zdjęcia. Gdy szukanemu obiektowi dodano kontrastu, a jego tłu go odjęto, obiekt częściej zauważano i częściej na niego patrzono. Odwrotna zmiana dała niewielki efekt. U kolejnych ośmiorga studentów zmiana kontrastu z dala od jakiegokolwiek przedmiotu też przyciągała wzrok, ale słabiej niż przedmioty.
 
-W innym obrazy pokazywano przez mniej więcej jedną trzydziestą sekundy, a zadaniem było wypatrzyć zwierzę albo jedzenie. Usunięcie koloru bardzo mało zmieniło średni wynik. Niektórzy odpowiadali trochę mniej trafnie, a rozpoznanie jedzenia trwało trochę dłużej.
+[W innym badaniu](https://doi.org/10.1016/s0042-6989%2800%2900083-3) obrazy pokazywano ludziom i małpom przez mniej więcej jedną trzydziestą sekundy, a zadaniem było wypatrzyć zwierzę albo jedzenie. Usunięcie koloru bardzo mało zmieniło średni wynik. Niektórzy odpowiadali trochę mniej trafnie, a rozpoznanie jedzenia trwało trochę dłużej.
 
-W trzecim ustalono, że wzrok szybciej i częściej kieruje się na ostre części zdjęcia niż na rozmyte. Gdy zadaniem było znaleźć obszar ostry albo rozmyty, rozmyty znajdowano szybciej (więcej w artykule o [rozmyciu tła](handbook:blur-and-vignette)). Z dwóch ostatnich badań przeczytano tylko streszczenia, a nie podano w nich, ile osób wzięło udział.
+[W trzecim ustalono](https://doi.org/10.1037/a0029877), że wzrok szybciej i częściej kieruje się na ostre części zdjęcia niż na rozmyte. Gdy zadaniem było znaleźć obszar ostry albo rozmyty, rozmyty znajdowano szybciej (więcej w artykule o [rozmyciu tła](handbook:blur-and-vignette)). Z dwóch ostatnich badań przeczytano tylko streszczenia, a nie podano w nich, ile osób wzięło udział.
 
 ## Co wypróbować
 

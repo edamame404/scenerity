@@ -34,11 +34,11 @@ Quand des photos ont été prises dans la même lumière, vous pouvez en régler
 
 ## Ce que l’on en sait
 
-Une étude de 2019 d’Afifi et d’autres auteurs a utilisé plus de 65 000 paires d’images, l’une avec une balance des blancs fausse, l’autre avec une balance correcte. Selon ses auteurs, les images terminées sont difficiles à corriger, parce que l’appareil modifie encore les couleurs après avoir réglé la balance des blancs, de façon inégale et différente d’un modèle à l’autre.
+[Une étude de 2019](https://openaccess.thecvf.com/content_CVPR_2019/html/Afifi_When_Color_Constancy_Goes_Wrong_Correcting_Improperly_White-Balanced_Images_CVPR_2019_paper.html) d’Afifi et d’autres auteurs a utilisé plus de 65 000 paires d’images, l’une avec une balance des blancs fausse, l’autre avec une balance correcte. Selon ses auteurs, les images terminées sont difficiles à corriger, parce que l’appareil modifie encore les couleurs après avoir réglé la balance des blancs, de façon inégale et différente d’un modèle à l’autre.
 
-Dans une expérience de 2021 avec une personne sous différentes lumières, les choix dépendaient de la couleur du fond ([lumières mélangées](handbook:mixed-light)). Dans une étude de 2016 avec huit sortes de lumière, le blanc que les gens aimaient changeait avec la lumière et avec le sujet.
+Dans [une expérience de 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193) avec une personne sous différentes lumières, les choix dépendaient de la couleur du fond ([lumières mélangées](handbook:mixed-light)). Dans [une étude de 2016](https://doi.org/10.2352/issn.2470-1173.2016.13.iqsp-219) avec huit sortes de lumière, le blanc que les gens aimaient changeait avec la lumière et avec le sujet.
 
-Dans une étude de 2009, les gens réglaient différemment la même photo quand une deuxième, prise sous une autre lumière, était montrée à côté. Dans environ 60 % des 84 réponses, ils laissaient alors une plus grande part de la dominante de couleur.
+Dans [une étude de 2009](https://doi.org/10.2352/cic.2009.17.1.art00037), les gens réglaient différemment la même photo quand une deuxième, prise sous une autre lumière, était montrée à côté. Dans environ 60 % des 84 réponses, ils laissaient alors une plus grande part de la dominante de couleur.
 
 Seuls les résumés de ces quatre études ont été lus. Les deux qui portent sur le blanc préféré n’indiquent pas le nombre de personnes.
 

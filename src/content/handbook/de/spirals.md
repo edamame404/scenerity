@@ -40,11 +40,11 @@ Eine Wendeltreppe steigt an, während sie sich dreht, wie eine Sprungfeder (das 
 
 ## Was darüber bekannt ist
 
-In einer Online-Studie bewerteten 118 Menschen die Schönheit von 15 gezeichneten Spiralen. Die Geschmäcker gingen auseinander, und die Autoren fanden drei Gruppen: 33 Menschen bevorzugten gleichmäßige Spiralen, 45 bevorzugten goldene und andere schnell wachsende, und 40 machten weniger Unterschied zwischen ihnen.
+[In einer Online-Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/) bewerteten 118 Menschen die Schönheit von 15 gezeichneten Spiralen. Die Geschmäcker gingen auseinander, und die Autoren fanden drei Gruppen: 33 Menschen bevorzugten gleichmäßige Spiralen, 45 bevorzugten goldene und andere schnell wachsende, und 40 machten weniger Unterschied zwischen ihnen.
 
-In einem zweiten Test wählten 79 Menschen paarweise zwischen drei Spiralen. Die gleichmäßige, die wachsende und die goldene kamen etwa gleich oft auf den ersten Platz.
+[In einem zweiten Test](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/) wählten 79 Menschen paarweise zwischen drei Spiralen. Die gleichmäßige, die wachsende und die goldene kamen etwa gleich oft auf den ersten Platz.
 
-Das waren bloße Linien auf weißem Grund. Eine Online-Umfrage von 2021 erprobte die Goldene Spirale als Hilfe beim Bildaufbau von Fotos. Die damit gestalteten Fassungen wurden gegenüber denen ohne Goldenen Schnitt nicht bevorzugt. Gelesen wurde nur die Zusammenfassung (Abstract). Zu Fotos von echten Spiralen wurde keine Studie gefunden.
+Das waren bloße Linien auf weißem Grund. [Eine Online-Umfrage von 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) erprobte die Goldene Spirale als Hilfe beim Bildaufbau von Fotos. Die damit gestalteten Fassungen wurden gegenüber denen ohne Goldenen Schnitt nicht bevorzugt. Gelesen wurde nur die Zusammenfassung (Abstract). Zu Fotos von echten Spiralen wurde keine Studie gefunden.
 
 ## Zum Ausprobieren
 

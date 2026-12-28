@@ -37,11 +37,11 @@ Uma sombra pode sustentar uma foto sem a coisa que a produziu. Ela transforma a 
 
 ## O que os estudos encontraram
 
-Em um experimento, 18 pessoas olharam fotos de cubos lisos e disseram se cada uma era real ou feita por computador. Todas eram reais. Com sombras mais duras, as respostas ficaram perto do acaso, e com as mais suaves mais fotos foram chamadas de reais.
+[Em um experimento, 18 pessoas](https://techreports.cs.unc.edu/papers/03-031.pdf) olharam fotos de cubos lisos e disseram se cada uma era real ou feita por computador. Todas eram reais. Com sombras mais duras, as respostas ficaram perto do acaso, e com as mais suaves mais fotos foram chamadas de reais.
 
-Em outro estudo, 67 estudantes olharam pequenos pedaços de imagem. Quando um dos lados era mais escuro, eles em geral tomavam uma borda nítida pelo limite de um objeto e uma borda borrada por uma sombra.
+[Em outro estudo, 67 estudantes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) olharam pequenos pedaços de imagem. Quando um dos lados era mais escuro, eles em geral tomavam uma borda nítida pelo limite de um objeto e uma borda borrada por uma sombra.
 
-Um terceiro estudo acompanhou os olhos de 31 pessoas que olhavam sete fotos. Em uma foto com uma pessoa e a sombra grande de uma torre, os olhos pararam mais vezes na sombra do que na pessoa. Nas outras fotos, o resultado variou.
+[Um terceiro estudo](https://hrcak.srce.hr/305501) acompanhou os olhos de 31 pessoas que olhavam sete fotos. Em uma foto com uma pessoa e a sombra grande de uma torre, os olhos pararam mais vezes na sombra do que na pessoa. Nas outras fotos, o resultado variou.
 
 ## Para experimentar
 

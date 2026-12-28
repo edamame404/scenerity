@@ -40,7 +40,7 @@ Beim Drehen bewegen sich außerdem alle Linien gemeinsam. Ist ein Ufer waagerech
 
 Waagerechte und senkrechte Linien beurteilen Menschen genauer als schräge. In Tests waren die Fehler bei 45 Grad zwei- bis viermal so groß (Oblique-Effekt). Das ist einer der Gründe, warum ein leicht schiefes Meer eher auffällt als eine etwas andere Dachneigung.
 
-In einer Studie gefielen den Teilnehmenden Mondrians Gemälde mit waagerechten und senkrechten Linien besser als dieselben Gemälde, wenn sie so gedreht waren, dass die Linien schräg standen.
+[In einer Studie](https://doi.org/10.1068/p2352) gefielen den Teilnehmenden Mondrians Gemälde mit waagerechten und senkrechten Linien besser als dieselben Gemälde, wenn sie so gedreht waren, dass die Linien schräg standen.
 
 Es wurde keine Studie gefunden, die gemessen hat, ab welcher Neigung Menschen sie auf einem Foto bemerken. Ratgeber für Filmschaffende nennen 5 bis 15 Grad eine kleine Neigung und 15 bis 45 Grad eine mittlere. Diese Zahlen stammen aus der Praxis.
 

@@ -39,11 +39,11 @@ The frame and the view are often at very different distances, so one of them may
 
 No study was found that compared the same scene with and without a window or an arch. Three others come near the question. Only their summaries were read.
 
-One followed people's eyes over photos in which the composition encloses the main object (closed frame). Such photos drew more and longer looks, and the authors say this helps people focus on the main object. The summary does not say how many people took part or whether the frames included windows and arches.
+[One followed people's eyes](https://doi.org/10.1177/21582440241290629) over photos in which the composition encloses the main object (closed frame). Such photos drew more and longer looks, and the authors say this helps people focus on the main object. The summary does not say how many people took part or whether the frames included windows and arches.
 
-In another, a real frame was placed at a distance from a photo. The 32 people rated the scene as deeper than without it. In a second test, 12 people saw more depth with the frame in front of or behind the photo than at the same distance. That frame was a separate object, so an arch inside a photo remains untested here.
+In another, [a real frame was placed](https://doi.org/10.3758/s13414-021-02345-7) at a distance from a photo. The 32 people rated the scene as deeper than without it. In a second test, 12 people saw more depth with the frame in front of or behind the photo than at the same distance. That frame was a separate object, so an arch inside a photo remains untested here.
 
-The third found that eyes go sooner and more often to sharp parts of a photo than to blurred ones. When the task was to find a sharp or a blurred area, the blurred one was found faster (more in [added blur](handbook:blur-and-vignette)).
+[The third found](https://doi.org/10.1037/a0029877) that eyes go sooner and more often to sharp parts of a photo than to blurred ones. When the task was to find a sharp or a blurred area, the blurred one was found faster (more in [added blur](handbook:blur-and-vignette)).
 
 ## Things to try
 

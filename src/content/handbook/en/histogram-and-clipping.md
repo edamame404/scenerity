@@ -39,7 +39,7 @@ Some photographers give as much light as they can without losing the bright part
 
 ## What studies found
 
-In a study, 24 people judged 50 photos of 10 scenes as too dark, correct or too light. The more completely full points a photo had, the more often people called it too light. For black points the link was weaker. The authors wrote that the histogram alone does not give enough information about the exposure of a photo.
+[In a study, 24 people](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) judged 50 photos of 10 scenes as too dark, correct or too light. The more completely full points a photo had, the more often people called it too light. For black points the link was weaker. The authors wrote that the histogram alone does not give enough information about the exposure of a photo.
 
 ## Things to try
 

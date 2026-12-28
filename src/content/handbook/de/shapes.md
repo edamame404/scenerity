@@ -33,11 +33,11 @@ Ein Foto ist flach. Was darauf zu sehen ist, hängt deshalb davon ab, wo die Kam
 
 ## Was Studien ergeben haben
 
-Eine Übersichtsarbeit von 2022 fasste 61 Studien zu runden und eckigen Formen zusammen. Im Durchschnitt gefielen den Menschen die runden mäßig besser. Deutlich war das bei Zeichnungen ohne Bedeutung und bei Gegenständen, unsicher bei Logos und Schriften. Bei Räumen und Gebäuden fand sich kein Unterschied, ebenso wenig bei Fachleuten aus Architektur, Design und Kunst.
+[Eine Übersichtsarbeit von 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/) fasste 61 Studien zu runden und eckigen Formen zusammen. Im Durchschnitt gefielen den Menschen die runden mäßig besser. Deutlich war das bei Zeichnungen ohne Bedeutung und bei Gegenständen, unsicher bei Logos und Schriften. Bei Räumen und Gebäuden fand sich kein Unterschied, ebenso wenig bei Fachleuten aus Architektur, Design und Kunst.
 
-Einzelne Studien zu Räumen und Möbeln widersprechen sich. 2022 bewerteten 198 Menschen am Computer erzeugte Bilder von Wohnzimmern. Die abgerundeten erhielten etwas höhere Werte für Schönheit und Gefallen. 2025 zeigten zwei Experimente mit Bildern von Tischen und Stühlen keine klare Vorliebe für die geschwungenen. In einem anderen Experiment richteten 196 Menschen ein virtuelles Wohnzimmer ein und wählten etwas häufiger eckige Möbel. Von dieser letzten Arbeit, ebenfalls aus dem Jahr 2025, wurde nur die Zusammenfassung (Abstract) gelesen.
+Einzelne Studien zu Räumen und Möbeln widersprechen sich. [2022 bewerteten 198 Menschen](https://doi.org/10.3389/fpsyg.2022.933344) am Computer erzeugte Bilder von Wohnzimmern. Die abgerundeten erhielten etwas höhere Werte für Schönheit und Gefallen. Laut der Zusammenfassung galt das für moderne Räume und für Frauen. 2025 zeigten [zwei Experimente mit Bildern](https://pmc.ncbi.nlm.nih.gov/articles/PMC12099157/) von Tischen und Stühlen keine klare Vorliebe für die geschwungenen. [In einem anderen Experiment](https://doi.org/10.1038/s41598-025-23543-5) richteten 196 Menschen ein virtuelles Wohnzimmer ein und wählten etwas häufiger eckige Möbel. Das ging vor allem auf die Männer zurück. Von dieser letzten Arbeit, ebenfalls aus dem Jahr 2025, wurde nur die Zusammenfassung (Abstract) gelesen.
 
-Runde und zackige Formen werden auch mit Klängen verbunden. In einer Studie mit 917 Menschen ordneten etwa 72 Prozent „bouba“ einer runden Form zu und „kiki“ einer zackigen. Verlässlich war diese Zuordnung in 17 der 25 getesteten Sprachen.
+Runde und zackige Formen werden auch mit Klängen verbunden. In [einer Studie mit 917 Menschen](https://pmc.ncbi.nlm.nih.gov/articles/PMC8591387/) ordneten etwa 72 Prozent „bouba“ einer runden Form zu und „kiki“ einer zackigen. Verlässlich war diese Zuordnung in 17 der 25 getesteten Sprachen.
 
 In diesen Tests ging es um einzelne Formen, Gegenstände oder Räume. Es wurde keine Studie dazu gefunden, was ein rundes oder eckiges Motiv mit einem ganzen Foto macht.
 

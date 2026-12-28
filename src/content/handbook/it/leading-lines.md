@@ -32,11 +32,11 @@ Non tutte le linee lunghe portano al soggetto. Alcune attraversano tutta la foto
 
 Le prove sono poche e vanno in due direzioni.
 
-Uno studio con 34 persone ha seguito i loro occhi mentre guardavano foto con linee guida. Le linee avevano un effetto misurabile sull’attenzione data alle parti principali, soprattutto quando c’era un soggetto chiaro. Quelle foto sono state anche guardate più a lungo, e le persone hanno dato loro voti più alti per la bellezza e per il senso di direzione. Per questa pagina è stato letto solo il riassunto dello studio (l’abstract), che non dice quanto fossero grandi le differenze.
+[Uno studio con 34 persone](https://bop.unibe.ch/JEMR/article/view/11513) ha seguito i loro occhi mentre guardavano foto con linee guida. Le linee avevano un effetto misurabile sull’attenzione data alle parti principali, soprattutto quando c’era un soggetto chiaro. Quelle foto sono state anche guardate più a lungo, e le persone hanno dato loro voti più alti per la bellezza e per il senso di direzione. Per questa pagina è stato letto solo il riassunto dello studio (l’abstract), che non dice quanto fossero grandi le differenze.
 
-Un altro studio con 30 persone, esperti e principianti, ha messo alla prova l’idea che l’occhio entri in una foto, la percorra ed esca. Nessuno dei due gruppi guardava le foto in quel modo. Di questo articolo è stato letto solo un breve estratto.
+[Un altro studio con 30 persone](https://soad.kmutt.ac.th/wp-content/uploads/2021/06/2021INTC3.pdf), esperti e principianti, ha messo alla prova l’idea che l’occhio entri in una foto, la percorra ed esca. Nessuno dei due gruppi guardava le foto in quel modo. Di questo articolo è stato letto solo un breve estratto.
 
-Altri lavori mostrano che in una foto le persone guardano spesso i volti, le figure umane e le scritte. E quando molte persone hanno ritagliato 68 fotografie, hanno seguito la regola dei terzi con più costanza delle linee guida.
+[Altri lavori](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html) mostrano che in una foto le persone guardano spesso i volti, le figure umane e le scritte. E quando [molte persone hanno ritagliato 68 fotografie](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html), hanno seguito la regola dei terzi con più costanza delle linee guida.
 
 ## Da provare
 

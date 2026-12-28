@@ -39,9 +39,9 @@ Certains appareils ajoutent des effets à côté du style. Sur le Fujifilm X-T5,
 
 Deux études ont compté ce qui arrivait à des photos avec filtre sur Flickr. Ces filtres sont des effets d’une application de téléphone, proches des styles d’image.
 
-Dans la première, sur 7,6 millions de photos, celles qui avaient un filtre avaient 21 % de chances de plus d’être vues et 45 % de plus de recevoir un commentaire. Seul le résumé publié sur le blog de Flickr a été lu.
+Dans la première, [sur 7,6 millions de photos](https://doi.org/10.1609/icwsm.v9i1.14622), celles qui avaient un filtre avaient 21 % de chances de plus d’être vues et 45 % de plus de recevoir un commentaire. Seul le résumé publié sur le blog de Flickr a été lu.
 
-Dans la seconde, sur 4,9 millions de photos, les photos de personnes avec filtre ont obtenu plus de vues, de commentaires et de favoris. Les photos de nourriture avec filtre ont obtenu plus de vues. Les scènes naturelles et les photos prises en faible lumière ont suscité plus de réactions sans filtre. Seules des parties de l’article ont été lues. Les auteurs disent que leurs données ne permettent pas de montrer si les filtres en étaient la cause.
+Dans la seconde, [sur 4,9 millions de photos](https://cdn.aaai.org/ojs/3211/3211-28-6260-1-10-20190531.pdf), les photos de personnes avec filtre ont obtenu plus de vues, de commentaires et de favoris. Les photos de nourriture avec filtre ont obtenu plus de vues. Les scènes naturelles et les photos prises en faible lumière ont suscité plus de réactions sans filtre. Seules des parties de l’article ont été lues. Les auteurs disent que leurs données ne permettent pas de montrer si les filtres en étaient la cause.
 
 Une recherche faite pour cet article n’a trouvé aucune étude qui compare les styles tout prêts des appareils photo.
 

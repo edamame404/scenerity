@@ -39,11 +39,11 @@ Manche Lampen geben fast nur eine einzige Farbe ab. Unter einer alten Natriumdam
 
 ## Was Studien ergeben haben
 
-In einer Studie von 2016 sahen 39 Personen 33 Fotos mit Innen- und Außenlicht, jedes in zwei Fassungen, eine für jedes Licht. In fast 80 Prozent der Entscheidungen zogen sie die Fassung vor, die auf das Außenlicht abgestimmt war und in der das Zimmer warm blieb.
+In [einer Studie von 2016](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf) sahen 39 Personen 33 Fotos mit Innen- und Außenlicht, jedes in zwei Fassungen, eine für jedes Licht. In fast 80 Prozent der Entscheidungen zogen sie die Fassung vor, die auf das Außenlicht abgestimmt war und in der das Zimmer warm blieb.
 
-In einem zweiten Test konnten 34 Personen auch Mischungen der beiden Einstellungen wählen. Bei Innen- und Außenlicht ging die Wahl in Richtung ein Viertel innen und drei Viertel außen. Bei fünf Fotos mit zwei ähnlichen Lichtern, etwa Sonne und Schatten, war die Neigung schwächer und ging zu einer gleichmäßigen Mischung. Neon, farbige Lampen oder Blitz kamen in keinem der beiden Tests vor.
+In [einem zweiten Test](https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf) konnten 34 Personen auch Mischungen der beiden Einstellungen wählen. Bei Innen- und Außenlicht ging die Wahl in Richtung ein Viertel innen und drei Viertel außen. Bei fünf Fotos mit zwei ähnlichen Lichtern, etwa Sonne und Schatten, war die Neigung schwächer und ging zu einer gleichmäßigen Mischung. Neon, farbige Lampen oder Blitz kamen in keinem der beiden Tests vor.
 
-In einer Studie von 2021 wurden eine Person und der Hintergrund getrennt beleuchtet, jeweils mit kälteren oder wärmeren Lampen. Bei warmem Hintergrund gab das Aussehen der Haut den Ausschlag. Bei kaltem Hintergrund neigten die Teilnehmenden zu gleicher Lichtfarbe auf beiden. Gelesen wurde nur die Zusammenfassung. Wie viele Personen teilnahmen, steht dort nicht.
+[In einer Studie von 2021](https://doi.org/10.2352/issn.2169-2629.2021.29.193) wurden eine Person und der Hintergrund getrennt beleuchtet, jeweils mit kälteren oder wärmeren Lampen. Bei warmem Hintergrund gab das Aussehen der Haut den Ausschlag. Bei kaltem Hintergrund neigten die Teilnehmenden zu gleicher Lichtfarbe auf beiden. Gelesen wurde nur die Zusammenfassung. Wie viele Personen teilnahmen, steht dort nicht.
 
 ## Zum Ausprobieren
 

@@ -34,7 +34,7 @@ O tamanho com que uma coisa é registrada pode ser escrito como um número (ampl
 
 ## O que se sabe sobre isso
 
-A fatia fina e a perda de luz decorrem da óptica. Uma busca curta não encontrou nenhum estudo que comparasse fotos de coisas pequenas feitas bem de perto com fotos mais abertas. Dois estudos chegam perto do tema. As pessoas tenderam a gostar mais de objetos pequenos quando eles eram pequenos no quadro ([o tamanho do assunto](handbook:subject-size)). Rostos fotografados de muito perto receberam notas um pouco mais baixas do que os mesmos rostos vistos de mais longe ([distância e distância focal](handbook:distance-and-focal-length)).
+A fatia fina e a perda de luz decorrem da óptica. Uma busca curta não encontrou nenhum estudo que comparasse fotos de coisas pequenas feitas bem de perto com fotos mais abertas. Dois estudos chegam perto do tema. As pessoas tenderam a [gostar mais de objetos pequenos](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf) quando eles eram pequenos no quadro ([o tamanho do assunto](handbook:subject-size)). [Rostos fotografados de muito perto](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) receberam notas um pouco mais baixas do que os mesmos rostos vistos de mais longe ([distância e distância focal](handbook:distance-and-focal-length)).
 
 Não se sabe a que distância foram feitas as fotos daqui, nem se alguma delas está em tamanho real.
 

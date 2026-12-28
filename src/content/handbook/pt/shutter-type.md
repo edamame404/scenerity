@@ -40,9 +40,9 @@ Muitas lâmpadas ficam mais claras e mais escuras 100 ou 120 vezes por segundo (
 
 ## O que se sabe sobre isso
 
-Os fabricantes raramente publicam quanto tempo a leitura demora. Astrônomos mediram cerca de 14 a 39 milésimos de segundo em 11 tipos de câmera de vídeo. Câmeras fotográficas não foram testadas, e só foi lida uma versão anterior à revisão por pares.
+Os fabricantes raramente publicam quanto tempo a leitura demora. [Astrônomos mediram](https://arxiv.org/abs/2608.28304) cerca de 14 a 39 milésimos de segundo em 11 tipos de câmera de vídeo. Câmeras fotográficas não foram testadas, e só foi lida uma versão anterior à revisão por pares.
 
-Em um estudo da Universidade Purdue, 50 pessoas compararam imagens paradas, algumas inclinadas em cerca de 4 a 12 graus, como se a câmera tivesse girado. Com o mesmo borrão, a mais inclinada recebeu muitas vezes uma nota mais baixa. O efeito foi mais fraco em uma cena com muitas bordas curvas. Não foi encontrado nenhum estudo sobre pás curvadas nem sobre a menor inclinação que as pessoas percebem.
+Em [um estudo da Universidade Purdue](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf), 50 pessoas compararam imagens paradas, algumas inclinadas em cerca de 4 a 12 graus, como se a câmera tivesse girado. Com o mesmo borrão, a mais inclinada recebeu muitas vezes uma nota mais baixa. O efeito foi mais fraco em uma cena com muitas bordas curvas. Não foi encontrado nenhum estudo sobre pás curvadas nem sobre a menor inclinação que as pessoas percebem.
 
 ## Para experimentar
 

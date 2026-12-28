@@ -36,7 +36,7 @@ RAW też ma granice. Tam, gdzie matryca całkowicie zapełniła się światłem,
 
 ## Co wykazały badania
 
-W badaniu jakości JPEG wzięło udział ponad 150 osób, a każdy z 50 obrazów oceniało 30 z nich. Każdy obraz zapisano przy 100 ustawieniach jakości. Dla większości obrazów badani zauważali w całym zakresie tylko od 4 do 7 spadków jakości. Straty były bardziej widoczne na gładkim niebie niż w gęstej fakturze. Obrazy pokazywano na dużym telewizorze i nie obrabiano ich później.
+W [badaniu jakości JPEG](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf) wzięło udział ponad 150 osób, a każdy z 50 obrazów oceniało 30 z nich. Każdy obraz zapisano przy 100 ustawieniach jakości. Dla większości obrazów badani zauważali w całym zakresie tylko od 4 do 7 spadków jakości. Straty były bardziej widoczne na gładkim niebie niż w gęstej fakturze. Obrazy pokazywano na dużym telewizorze i nie obrabiano ich później.
 
 Nie znaleziono badania, w którym ludzie porównywaliby obrobione pliki RAW z obrobionymi plikami JPEG.
 

@@ -32,9 +32,9 @@ Ein fertiges Bild kann aus zwei oder mehr Aufnahmen bestehen. Manchmal sieht man
 
 ## Was Studien ergeben haben
 
-In zwei Experimenten mit 22 und 16 Personen wurden HDR-Bilder, die für einen gewöhnlichen Bildschirm zusammengepresst waren, oft nicht besser bewertet als die beste Einzelbelichtung. Gelesen wurden nur ein kurzer Bericht und die Webseite der Autoren. Mehr zu dieser Studie steht unter [Dynamikumfang](handbook:dynamic-range).
+[In zwei Experimenten](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf) bewerteten Menschen HDR-Bilder und Einzelbelichtungen. Im ersten, mit 22 Personen, wurden HDR-Bilder, die für einen gewöhnlichen Bildschirm zusammengepresst waren, oft nicht besser bewertet als die beste Einzelbelichtung. Im zweiten, mit 16 Personen, wurden keine zusammengepressten Bilder geprüft. Gelesen wurden nur ein kurzer Bericht und die Webseite der Autoren. Mehr zu dieser Studie steht unter [Dynamikumfang](handbook:dynamic-range).
 
-Eine Studie von 2014 fragte, welche Fassung der Szene selbst näher kam. Sie fand keinen statistischen Beleg dafür, dass Menschen die zusammengepressten HDR-Bilder einer Einzelbelichtung vorzogen, obwohl diese Bilder meist mehr Einzelheiten zeigen. Gelesen wurde nur die Zusammenfassung, und darin steht nicht, wie viele Menschen teilnahmen. Die Verfahren zum Zusammenfügen haben sich seit beiden Studien verändert.
+[Eine Studie von 2014](https://hal.science/hal-01160440) fragte, welche Fassung der Szene selbst näher kam. Sie fand keinen statistischen Beleg dafür, dass Menschen die zusammengepressten HDR-Bilder einer Einzelbelichtung vorzogen, obwohl diese Bilder meist mehr Einzelheiten zeigen. Gelesen wurde nur die Zusammenfassung, und darin steht nicht, wie viele Menschen teilnahmen. Die Verfahren zum Zusammenfügen haben sich seit beiden Studien verändert.
 
 ## Zum Ausprobieren
 

@@ -32,9 +32,9 @@ Algunas escenas tienen su propia curva: una escalera, una concha, un camino, un 
 
 ## Qué se sabe de ella
 
-Se ha encontrado una sola prueba con fotos: una encuesta en línea de 2021, hecha por cuatro autores de un instituto de secundaria. La gente elegía entre dos versiones de una foto, una de ellas organizada con un esquema basado en la proporción áurea. La espiral no tuvo ninguna ventaja. Solo se ha leído el resumen, que no dice cuántas personas respondieron. Las pruebas sobre la proporción áurea en general se describen como no concluyentes.
+Se ha encontrado una sola prueba con fotos: [una encuesta en línea de 2021](https://doi.org/10.47611/jsrhs.v10i1.1346), hecha por cuatro autores de un instituto de secundaria. La gente elegía entre dos versiones de una foto, una de ellas organizada con un esquema basado en la proporción áurea. La espiral no tuvo ninguna ventaja. Solo se ha leído el resumen, que no dice cuántas personas respondieron. Las pruebas sobre la proporción áurea en general se describen como no concluyentes.
 
-Un estudio en línea preguntó a 106 personas por las curvas solas, sin fotos. Unas cuatro de cada cinco prefirieron la espiral áurea a otra parecida, hecha con cuartos de círculo (la espiral de Fibonacci). Lo cuenta Wikipedia; el estudio en sí no se ha leído para esta página.
+[Un estudio en línea preguntó](https://pmc.ncbi.nlm.nih.gov/articles/PMC11005508/) a 106 personas por las curvas solas, sin fotos. Unas cuatro de cada cinco prefirieron la espiral áurea a otra parecida, hecha con cuartos de círculo (la espiral de Fibonacci). Lo cuenta Wikipedia; el estudio en sí no se ha leído para esta página.
 
 A menudo se dice que la espiral está en las conchas de los nautilos y en las galaxias. Es cierto que las conchas crecen en una espiral de la misma familia, pero la mayoría lo hace a un ritmo claramente distinto. Los brazos de las galaxias tampoco la siguen con exactitud.
 

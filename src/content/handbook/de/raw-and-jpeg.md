@@ -36,7 +36,7 @@ Auch RAW hat Grenzen. Wo der Sensor ganz mit Licht gefüllt war, [fehlen die Ein
 
 ## Was Studien ergeben haben
 
-An einer Studie zur JPEG-Qualität nahmen mehr als 150 Menschen teil, und jedes der 50 Bilder wurde von 30 von ihnen beurteilt. Jedes Bild war in 100 Qualitätsstufen gespeichert. Bei den meisten Bildern bemerkten die Menschen über den ganzen Bereich hinweg nur 4 bis 7 Qualitätssprünge. In glattem Himmel fielen Verluste stärker auf als in unruhigen Strukturen. Die Bilder wurden auf einem großen Fernseher gezeigt und danach nicht bearbeitet.
+An [einer Studie zur JPEG-Qualität](https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf) nahmen mehr als 150 Menschen teil, und jedes der 50 Bilder wurde von 30 von ihnen beurteilt. Jedes Bild war in 100 Qualitätsstufen gespeichert. Bei den meisten Bildern bemerkten die Menschen über den ganzen Bereich hinweg nur 4 bis 7 Qualitätssprünge. In glattem Himmel fielen Verluste stärker auf als in unruhigen Strukturen. Die Bilder wurden auf einem großen Fernseher gezeigt und danach nicht bearbeitet.
 
 Es wurde keine Studie gefunden, in der Menschen bearbeitete RAW-Dateien mit bearbeiteten JPEGs verglichen.
 

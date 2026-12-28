@@ -39,13 +39,13 @@ Une eau calme répète ce qui se trouve au-dessus d’elle. Avec l’horizon au 
 
 Le conseil de ne pas mettre l’horizon au milieu est ancien. En 1797, John Thomas Smith proposait de donner au ciel environ un tiers ou deux tiers d’un paysage. En 1845, George Field doutait que ce soit une loi générale.
 
-Une étude de 2014 cherchait à savoir si la position de l’horizon et la section d’or influencent les photos de paysage que les gens aiment. Seule une notice avec son titre a pu être ouverte, et son résultat n’est donc pas donné ici.
+[Une étude de 2014](https://doi.org/10.1016/j.jenvp.2014.01.005) cherchait à savoir si la position de l’horizon et la section d’or influencent les photos de paysage que les gens aiment. Seule une notice avec son titre a pu être ouverte, et son résultat n’est donc pas donné ici.
 
-Une étude de 2024 sur la publicité touristique a modifié la hauteur de l’horizon dans des images larges. Un horizon haut augmentait davantage l’envie de partir quand le voyage était reposant, un horizon bas quand le voyage était un défi. Seul le résumé a été lu. Il n’indique pas le nombre de personnes.
+[Une étude de 2024](https://doi.org/10.1080/13683500.2023.2247530) sur la publicité touristique a modifié la hauteur de l’horizon dans des images larges. Un horizon haut augmentait davantage l’envie de partir quand le voyage était reposant, un horizon bas quand le voyage était un défi. Seul le résumé a été lu. Il n’indique pas le nombre de personnes.
 
-Dans une autre étude, 52 personnes ont noté des scènes. La position de l’horizon ne faisait pas partie des caractéristiques qui aidaient à prévoir quelles photos leur plairaient.
+[Dans une autre étude, 52 personnes](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full) ont noté des scènes. La position de l’horizon ne faisait pas partie des caractéristiques qui aidaient à prévoir quelles photos leur plairaient.
 
-À Melbourne, 35 personnes ont comparé des versions d’un tableau de Monet dans lesquelles l’horizon de la mer avait été abaissé. Elles ont préféré les versions où il était plus bas. Selon les auteurs, cela s’explique par le fait que, dans l’original, l’horizon est aligné avec le haut d’une falaise.
+[À Melbourne, 35 personnes](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) ont comparé des versions d’un tableau de Monet dans lesquelles l’horizon de la mer avait été abaissé. Elles ont préféré les versions où il était plus bas. Selon les auteurs, cela s’explique par le fait que, dans l’original, l’horizon est aligné avec le haut d’une falaise.
 
 ## À essayer
 

@@ -32,9 +32,9 @@ Una imagen terminada puede estar hecha con dos o más tomas. A veces se ve enseg
 
 ## Qué encontraron los estudios
 
-En dos experimentos, con 22 y 16 personas, las imágenes HDR comprimidas para adaptarse a una pantalla corriente a menudo no se valoraron mejor que la mejor de las exposiciones únicas. Solo se leyeron un informe breve y la página web de los autores. Hay más sobre este estudio en [rango dinámico](handbook:dynamic-range).
+[En dos experimentos](https://user.ceng.metu.edu.tr/~akyuz/files/hdrdisplay.pdf), la gente valoró imágenes HDR y exposiciones únicas. En el primero, con 22 personas, las imágenes HDR comprimidas para adaptarse a una pantalla corriente a menudo no se valoraron mejor que la mejor de las exposiciones únicas. En el segundo, con 16 personas, no se probaron imágenes comprimidas. Solo se leyeron un informe breve y la página web de los autores. Hay más sobre este estudio en [rango dinámico](handbook:dynamic-range).
 
-Un estudio de 2014 preguntó qué versión se parecía más a la escena real. No encontró pruebas estadísticas de que la gente prefiriera las imágenes HDR comprimidas a una exposición única, aunque suelen mostrar más detalle. Solo se leyó el resumen, que no dice cuántas personas participaron. Los métodos para unir tomas han cambiado desde ambos estudios.
+[Un estudio de 2014](https://hal.science/hal-01160440) preguntó qué versión se parecía más a la escena real. No encontró pruebas estadísticas de que la gente prefiriera las imágenes HDR comprimidas a una exposición única, aunque suelen mostrar más detalle. Solo se leyó el resumen, que no dice cuántas personas participaron. Los métodos para unir tomas han cambiado desde ambos estudios.
 
 ## Para probar
 

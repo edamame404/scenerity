@@ -30,11 +30,11 @@ Szeroki kadr pokazuje główny motyw i miejsce. Średni pokazuje motyw i trochę
 
 ## Co wykazały badania
 
-W jednym badaniu dziewięć osób ustawiało 100 obrazków pojedynczych przedmiotów na taką wielkość, jaka wyglądała dla nich najlepiej. Małe przedmioty, na przykład jajko, ustawiano na ekranie mniejsze niż duże, na przykład lodówkę. Średnia, mierzona od rogu do rogu, wyniosła 36% ekranu. Gdy 64 inne osoby rysowały przedmioty z pamięci, duże rzeczy też rysowały większe. Na dawnych obrazach zwierząt większe zwierzęta zajmowały więcej kadru w dwóch z trzech zbiorów.
+[W jednym badaniu dziewięć osób](https://tkonkle.github.io/Konklab/Papers/Konkle_2011_JEPHPP.pdf) ustawiało 100 obrazków pojedynczych przedmiotów na taką wielkość, jaka wyglądała dla nich najlepiej. Małe przedmioty, na przykład jajko, ustawiano na ekranie mniejsze niż duże, na przykład lodówkę. Średnia, mierzona od rogu do rogu, wyniosła 36% ekranu. Gdy 64 inne osoby rysowały przedmioty z pamięci, duże rzeczy też rysowały większe. Na [dawnych obrazach zwierząt](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) większe zwierzęta zajmowały więcej kadru w dwóch z trzech zbiorów.
 
-Inny zespół pytał, która z dwóch wielkości bardziej się podoba. Związek z prawdziwą wielkością pojawił się u 23 osób, które widziały wszystkie dwanaście rzeczy, i u 84, które widziały tylko po jednej. Przy obrazkach uproszczonych do tej samej ilości szczegółów nadal było go widać u 28 osób, ale słabiej.
+[Inny zespół pytał](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf), która z dwóch wielkości bardziej się podoba. Związek z prawdziwą wielkością pojawił się u 23 osób, które widziały wszystkie dwanaście rzeczy, i u 84, które widziały tylko po jednej. Przy obrazkach uproszczonych do tej samej ilości szczegółów nadal było go widać u 28 osób, ale słabiej.
 
-W testach używano pojedynczych rzeczy na pustym tle. W innym badaniu ludzie przycinali 68 prawdziwych fotografii. Wypełnienie kadru szło w parze z wybieranymi przez nich kadrami, ale wynik nie był rozstrzygający. Przeczytano tylko streszczenie tego raportu.
+W testach używano pojedynczych rzeczy na pustym tle. [W innym badaniu ludzie przycinali](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html) 68 prawdziwych fotografii. Wypełnienie kadru szło w parze z wybieranymi przez nich kadrami, ale wynik nie był rozstrzygający. Przeczytano tylko streszczenie tego raportu.
 
 ## Co wypróbować
 

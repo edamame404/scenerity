@@ -35,9 +35,9 @@ No consta que ninguna foto de este sitio se haya hecho de una de estas dos maner
 
 ## Qué encontraron los estudios
 
-Una foto fija puede dar sensación de movimiento. En tres experimentos con 77 personas (algunas quedaron fuera de los resultados), los participantes miraron fotos de personas, animales y vehículos que se movían en un mismo sentido. Después vieron con más frecuencia que unos puntos en movimiento iban en el sentido contrario, como ocurre tras mirar un movimiento real. El estudio no comparó fotos congeladas con fotos movidas.
+Una foto fija puede dar sensación de movimiento. En [tres experimentos con 77 personas](https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_huk_boroditsky2008.pdf) (algunas quedaron fuera de los resultados), los participantes miraron fotos de personas, animales y vehículos que se movían en un mismo sentido. Después vieron con más frecuencia que unos puntos en movimiento iban en el sentido contrario, como ocurre tras mirar un movimiento real. El estudio no comparó fotos congeladas con fotos movidas.
 
-En un estudio con un videojuego de carreras, 49 personas jugaron con desenfoque de movimiento añadido y sin él, y puntuaron la velocidad. El desenfoque no cambió con claridad lo rápida que les parecía la carrera. En una pequeña prueba de laboratorio con tres personas, un patrón borroso en movimiento pareció más rápido que uno nítido. En dibujos, los objetos con líneas de velocidad se valoraron como más rápidos que los que no las tenían, en experimentos con 25 y 30 personas.
+En [un estudio con un videojuego](https://people.csail.mit.edu/lavanya/PDF/sharanetal13_MIG.pdf) de carreras, 49 personas jugaron con desenfoque de movimiento añadido y sin él, y puntuaron la velocidad. El desenfoque no cambió con claridad lo rápida que les parecía la carrera. En [una pequeña prueba de laboratorio](https://pmc.ncbi.nlm.nih.gov/articles/PMC2792706/) con tres personas, un patrón borroso en movimiento pareció más rápido que uno nítido. En dibujos, los objetos con líneas de velocidad se valoraron como más rápidos que los que no las tenían, en [experimentos con 25 y 30 personas](https://pmc.ncbi.nlm.nih.gov/articles/PMC11720975/).
 
 No se ha encontrado ningún estudio que comprobara si ese desenfoque hace que una foto fija parezca más rápida.
 

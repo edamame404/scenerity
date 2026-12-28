@@ -41,9 +41,9 @@ Il ribaltamento a specchio scambia la destra con la sinistra. Nemmeno questo tag
 
 ## Che cosa è emerso dagli studi
 
-**Raddrizzare.** In uno studio del 2014, 50 persone hanno confrontato 40 foto con versioni che un programma aveva ruotato, deformato o tutte e due le cose per rimetterle in verticale. Hanno scelto la versione corretta nel 75 o nell’80 per cento dei casi, a seconda di come erano ritagliate le due versioni. La preferenza era più forte quando la correzione comprendeva una rotazione. Per alcune foto non c’era, o andava nella direzione opposta. Gli autori hanno messo alla prova il loro stesso programma.
+**Raddrizzare.** In [uno studio del 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), 50 persone hanno confrontato 40 foto con versioni che un programma aveva ruotato, deformato o tutte e due le cose per rimetterle in verticale. Hanno scelto la versione corretta nel 75 o nell’80 per cento dei casi, a seconda di come erano ritagliate le due versioni. La preferenza era più forte quando la correzione comprendeva una rotazione. Per alcune foto non c’era, o andava nella direzione opposta. Gli autori hanno messo alla prova il loro stesso programma.
 
-**Ribaltare a specchio.** Un altro studio ha usato ritratti e foto di gruppo dell’Ottocento, dalla Spagna e dall’Iran, ognuno com’era e a specchio. La direzione non ha fatto differenza quando 75 persone hanno valutato le immagini una alla volta.
+**Ribaltare a specchio.** [Un altro studio ha usato ritratti](https://discovery.ucl.ac.uk/id/eprint/1503492/1/Chahboun%20et%20al%202016%20Reading%20and%20writing%20direction%20effects%20on%20the%20aesthetic%20appreciation%20of%20photographs.pdf) e foto di gruppo dell’Ottocento, dalla Spagna e dall’Iran, ognuno com’era e a specchio. La direzione non ha fatto differenza quando 75 persone hanno valutato le immagini una alla volta.
 
 Poi 68 persone hanno scelto tra le due versioni messe una accanto all’altra. I lettori spagnoli, che leggono da sinistra a destra, hanno scelto la versione in cui l’immagine va in quella direzione nel 58 per cento dei casi. I lettori marocchini, che leggono l’arabo da destra a sinistra, l’hanno scelta nel 44 per cento, e questo secondo risultato è meno certo.
 

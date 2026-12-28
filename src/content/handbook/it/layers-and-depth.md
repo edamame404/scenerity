@@ -46,9 +46,9 @@ Una mappa di profondità è un’immagine in cui ogni punto indica una distanza,
 
 ## Che cosa è emerso dagli studi
 
-In uno studio le persone hanno confrontato due zone su uno sfondo uniforme. Quella con meno contrasto sembrava più lontana, anche quando la sua grandezza suggeriva il contrario. Le zone sembravano più distanti tra loro quando le persone guardavano con un occhio solo che con tutti e due. È stato letto solo il riassunto, che non dice quante persone hanno partecipato.
+[In uno studio](https://doi.org/10.1016/0042-6989%2894%2990116-3) le persone hanno confrontato due zone su uno sfondo uniforme. Quella con meno contrasto sembrava più lontana, anche quando la sua grandezza suggeriva il contrario. Le zone sembravano più distanti tra loro quando le persone guardavano con un occhio solo che con tutti e due. È stato letto solo il riassunto, che non dice quante persone hanno partecipato.
 
-In un altro, 10 persone hanno confrontato dischi con puntini o con la trama di una foglia, e quelli con più contrasto sono sembrati più vicini nella maggior parte dei confronti. Poi 11 persone hanno confrontato versioni diverse di due dettagli di foto. Alte luci più forti davano più profondità, mentre per le modifiche nelle parti scure non è emerso un legame simile. Sono gruppi piccoli e immagini semplici.
+In un altro, [10 persone hanno confrontato dischi](https://www.cl.cam.ac.uk/~rkm38/pdfs/rempel11rc.pdf) con puntini o con la trama di una foglia, e quelli con più contrasto sono sembrati più vicini nella maggior parte dei confronti. Poi 11 persone hanno confrontato versioni diverse di due dettagli di foto. Alte luci più forti davano più profondità, mentre per le modifiche nelle parti scure non è emerso un legame simile. Sono gruppi piccoli e immagini semplici.
 
 Non è stato trovato nessuno studio che verifichi se le persone preferiscono le foto con tre piani.
 

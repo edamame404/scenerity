@@ -32,9 +32,9 @@ Em um arquivo RAW, o espaço ainda está em aberto. Ele é escolhido quando a fo
 
 ## O que os estudos encontraram
 
-Em um experimento, 9 pessoas olharam para padrões lisos, cinza e coloridos, em um headset de realidade virtual. Quanto mais escuro o padrão, mais bits ele precisava para que as faixas desaparecessem. Para o cinza em sRGB, o gráfico do artigo mostra cerca de 7,7 bits para o padrão mais claro e cerca de 9,6 para o mais escuro.
+[Em um experimento, 9 pessoas](https://www.cl.cam.ac.uk/~gd355/publications/hvei19_paper.pdf) olharam para padrões lisos, cinza e coloridos, em um headset de realidade virtual. Quanto mais escuro o padrão, mais bits ele precisava para que as faixas desaparecessem. Para o cinza em sRGB, o gráfico do artigo mostra cerca de 7,7 bits para o padrão mais claro e cerca de 9,6 para o mais escuro.
 
-Em outro, 23 pessoas que sabiam como são essas faixas avaliaram 86 vídeos curtos, todos em 8 bits. As notas cobriram a maior parte da escala entre invisível e impossível de assistir.
+[Em outro, 23 pessoas](https://arxiv.org/abs/2102.00079) que sabiam como são essas faixas avaliaram 86 vídeos curtos, todos em 8 bits. As notas cobriram a maior parte da escala entre invisível e impossível de assistir.
 
 Nenhum dos dois experimentos usou fotos. Não foi encontrado nenhum estudo que comparasse as mesmas fotos em sRGB e em Adobe RGB.
 

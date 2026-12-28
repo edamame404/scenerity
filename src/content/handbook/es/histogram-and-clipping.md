@@ -39,7 +39,7 @@ Algunos fotógrafos dan toda la luz que pueden sin perder las partes claras y os
 
 ## Qué encontraron los estudios
 
-En un estudio, 24 personas juzgaron 50 fotos de 10 escenas como demasiado oscuras, correctas o demasiado claras. Cuantos más puntos había en el valor máximo, más a menudo se decía que la foto era demasiado clara. Con los puntos negros, la relación era más débil. Los autores escribieron que el histograma por sí solo no da información suficiente sobre la exposición de una foto.
+[En un estudio, 24 personas](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) juzgaron 50 fotos de 10 escenas como demasiado oscuras, correctas o demasiado claras. Cuantos más puntos había en el valor máximo, más a menudo se decía que la foto era demasiado clara. Con los puntos negros, la relación era más débil. Los autores escribieron que el histograma por sí solo no da información suficiente sobre la exposición de una foto.
 
 ## Para probar
 

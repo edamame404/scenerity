@@ -40,9 +40,9 @@ Tym samym narzędziem można zakryć przewód, znak albo człowieka. Program wyp
 
 ## Co wykazały badania
 
-W laboratorium 120 osób oglądało zdjęcie obok kopii, na której jeden przedmiot rozjaśniono lub przyciemniono wewnątrz maski. Badani wiedzieli, o który przedmiot chodzi. Średnio wystarczała zmiana o mniej więcej ćwierć stopnia, żeby trzy odpowiedzi na cztery były prawidłowe. Jeden stopień to dwa razy więcej albo dwa razy mniej światła. Na przedmiotach jasnych i na tych o wyraźnej fakturze dało się zauważyć mniejsze zmiany.
+[W laboratorium 120 osób](https://arxiv.org/abs/1912.06433) oglądało zdjęcie obok kopii, na której jeden przedmiot rozjaśniono lub przyciemniono wewnątrz maski. Badani wiedzieli, o który przedmiot chodzi. Średnio wystarczała zmiana o mniej więcej ćwierć stopnia, żeby trzy odpowiedzi na cztery były prawidłowe. Jeden stopień to dwa razy więcej albo dwa razy mniej światła. Na przedmiotach jasnych i na tych o wyraźnej fakturze dało się zauważyć mniejsze zmiany.
 
-W badaniu internetowym 707 osób oglądało zdjęcia prawdziwych scen. Na niektórych coś usunięto, dodano albo zmieniono, a uczestnicy mówili o każdym zdjęciu, czy było przerabiane. Mieli rację przy 66% zdjęć, a zgadywanie dałoby 50%. Gdy odpowiedzieli „tak”, wskazywali właściwe miejsce w 45% przypadków, a przypadkowe wskazania dałyby 24%.
+[W badaniu internetowym](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514174/) 707 osób oglądało zdjęcia prawdziwych scen. Na niektórych coś usunięto, dodano albo zmieniono, a uczestnicy mówili o każdym zdjęciu, czy było przerabiane. Mieli rację przy 66% zdjęć, a zgadywanie dałoby 50%. Gdy odpowiedzieli „tak”, wskazywali właściwe miejsce w 45% przypadków, a przypadkowe wskazania dałyby 24%.
 
 Nie znaleziono badania, w którym zmierzono by, jak miękka musi być krawędź maski, żeby ludzie przestali ją widzieć.
 

@@ -40,11 +40,11 @@ Un [file RAW](handbook:raw-and-jpeg) rimanda a più tardi molte di queste scelte
 
 ## Che cosa se ne sa
 
-In un esperimento 37 persone hanno valutato immagini con disturbo aggiunto e versioni levigate al computer. Nel loro giudizio sulla qualità la sfocatura è quella che ha pesato di più. Per una delle immagini, dieci di loro hanno preferito la versione con il disturbo a due versioni levigate, soprattutto perché queste erano sfocate.
+[In un esperimento 37 persone](https://new.eurasip.org/Proceedings/Eusipco/Eusipco2006/papers/1568981855.pdf) hanno valutato immagini con disturbo aggiunto e versioni levigate al computer. Nel loro giudizio sulla qualità la sfocatura è quella che ha pesato di più. Dieci di loro hanno guardato di nuovo una delle immagini. Come gruppo tendevano a preferire la versione con il disturbo a due versioni levigate, soprattutto perché queste erano sfocate.
 
-In un altro, 86 risposte di studenti non hanno mostrato differenze chiare tra cinque modi di levigare una foto in bianco e nero. Alcune persone potrebbero aver interpretato male la scala.
+[In un altro, 86 risposte](https://arxiv.org/abs/2012.10472) di studenti non hanno mostrato differenze chiare tra cinque modi di levigare una foto in bianco e nero. Alcune persone potrebbero aver interpretato male la scala.
 
-In una tesi su foto fatte con il telefono e modificate in contrasto, chiarezza e nitidezza, le preferenze cambiavano secondo la persona e l’immagine, e nessuna modifica è stata chiaramente preferita. È stato possibile leggerne solo il riassunto.
+In [una tesi su foto](https://repository.rit.edu/theses/10237) fatte con il telefono e modificate in contrasto, chiarezza e nitidezza, le preferenze cambiavano secondo la persona e l’immagine, e nessuna modifica è stata chiaramente preferita. È stato possibile leggerne solo il riassunto.
 
 Non è stato trovato nessuno studio che confronti le impostazioni delle fotocamere stesse.
 

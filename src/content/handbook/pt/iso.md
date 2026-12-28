@@ -38,9 +38,9 @@ Na Fujifilm X-T3, quando os dois limites são atingidos e a foto ainda ficaria e
 
 ## O que os estudos encontraram
 
-Em um estudo de laboratório em Stanford, três pessoas procuraram ruído em áreas lisas. Elas começaram a vê-lo quando ele chegava a cerca de 3% a 5% da luminosidade da área, tanto com pouca luz quanto com muita. Três pessoas são poucas. Os autores citam também um trabalho anterior em que o ruído era mais difícil de ver sobre uma imagem do que sobre uma área lisa.
+Em [um estudo de laboratório em Stanford](https://web.stanford.edu/~wandell/data/papers/ThousandPhoton-spie-2005.pdf), três pessoas procuraram ruído em áreas lisas. Elas começaram a vê-lo quando ele chegava a cerca de 3% a 5% da luminosidade da área, tanto com pouca luz quanto com muita. Três pessoas são poucas. Os autores citam também [um trabalho anterior](https://infoscience.epfl.ch/record/33959) em que o ruído era mais difícil de ver sobre uma imagem do que sobre uma área lisa.
 
-Outro estudo calculou como fotografar em várias fotos uma cena com partes muito claras e muito escuras. Os planos dele usavam valores de ISO muito mais altos que os habituais 100 ou 200, e, no mesmo tempo total, as partes mais escuras saíram mais limpas. Só o resumo e a página do projeto foram lidos.
+[Outro estudo](https://people.csail.mit.edu/hasinoff/hdrnoise/) calculou como fotografar em várias fotos uma cena com partes muito claras e muito escuras. Os planos dele usavam valores de ISO muito mais altos que os habituais 100 ou 200, e, no mesmo tempo total, as partes mais escuras saíram mais limpas. Só o resumo e a página do projeto foram lidos.
 
 ## Para experimentar
 

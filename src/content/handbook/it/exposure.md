@@ -49,9 +49,9 @@ Per la neve o la sabbia al sole la regola dice f/22. Sono valori approssimativi:
 
 ## Che cosa è emerso dagli studi
 
-In uno studio, 24 persone hanno giudicato 50 foto come troppo scure, corrette o troppo chiare. Le risposte seguivano la luminosità media, più da vicino per «troppo chiara» che per «troppo scura». Gli autori hanno concluso che conta anche che cosa c’è nell’immagine.
+[In uno studio, 24 persone](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) hanno giudicato 50 foto come troppo scure, corrette o troppo chiare. Le risposte seguivano la luminosità media, più da vicino per «troppo chiara» che per «troppo scura». Gli autori hanno concluso che conta anche che cosa c’è nell’immagine.
 
-In un altro studio, le persone hanno messo in ordine di preferenza cinque esposizioni di ognuna di 64 scene. Gli autori hanno concluso che nessun valore unico di luminosità va bene per tutte le scene. In un terzo, dei volontari hanno valutato foto di 10 persone, ognuna ripresa con cinque esposizioni. L’esposizione non ha cambiato in modo evidente quanto i volti sembravano attraenti. Il tipo di luce e la sua posizione sì. Di questi due studi sono stati letti solo i riassunti.
+[In un altro studio](https://doi.org/10.1117/12.768438), le persone hanno messo in ordine di preferenza cinque esposizioni di ognuna di 64 scene. Gli autori hanno concluso che nessun valore unico di luminosità va bene per tutte le scene. [In un terzo](https://doi.org/10.1097/iop.0000000000002110), dei volontari hanno valutato foto di 10 persone, ognuna ripresa con cinque esposizioni. L’esposizione non ha cambiato in modo evidente quanto i volti sembravano attraenti. Il tipo di luce e la sua posizione sì. Di questi due studi sono stati letti solo i riassunti.
 
 ## Da provare
 

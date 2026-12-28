@@ -40,7 +40,7 @@ Un enfoque fallido no se puede mover después. Aumentar la nitidez en la edició
 
 ## Qué se sabe de ello
 
-Estas descripciones proceden de los manuales de los fabricantes, que dicen para qué se creó cada modo. No se encontró ningún estudio independiente que compare con qué frecuencia fallan los dos modos cuando el motivo se mueve. Un fotógrafo probó una Nikon Z8 con una carta de prueba inmóvil, unas diez fotos por modo, y vio poca diferencia de nitidez entre enfocar una vez y seguir enfocando. El resultado depende de la cámara, el objetivo, la luz y la velocidad del motivo.
+Estas descripciones proceden de los manuales de los fabricantes, que dicen para qué se creó cada modo. No se encontró ningún estudio independiente que compare con qué frecuencia fallan los dos modos cuando el motivo se mueve. [Un fotógrafo probó una Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) con una carta de prueba inmóvil, unas diez fotos por modo, y vio poca diferencia de nitidez entre enfocar una vez y seguir enfocando. El resultado depende de la cámara, el objetivo, la luz y la velocidad del motivo.
 
 ## Para probar
 

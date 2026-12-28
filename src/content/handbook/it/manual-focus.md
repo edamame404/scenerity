@@ -41,7 +41,7 @@ La Fujifilm X-T3 ha due versioni di questa scala, una per le stampe e una per gu
 
 I produttori descrivono che cosa fa ogni aiuto. Non è stato trovato nessuno studio che confronti con quanta precisione le persone mettono a fuoco con i contorni, con l’ingrandimento e solo a occhio.
 
-Un fotografo ha pubblicato due prove su mire ottiche ferme. Su una Nikon Z8, le foto messe a fuoco a mano in una vista molto ingrandita sono venute nitide più o meno quanto quelle con l’autofocus. Su una Nikon D850 con un obiettivo da 85 mm a f/1,4, i contorni coprivano una profondità di circa 21 millimetri al livello più basso e di 39 al più alto. Lui stesso ne considerava nitidi solo circa 15.
+Un fotografo ha pubblicato due prove su mire ottiche ferme. [Su una Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy), le foto messe a fuoco a mano in una vista molto ingrandita sono venute nitide più o meno quanto quelle con l’autofocus. [Su una Nikon D850](https://www.photoartfromscience.com/single-post/focus-peaking-accuracy-analysis-for-the-nikon-d850) con un obiettivo da 85 mm a f/1,4, i contorni coprivano una profondità di circa 21 millimetri al livello più basso e di 39 al più alto. Lui stesso ne considerava nitidi solo circa 15.
 
 ## Da provare
 

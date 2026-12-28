@@ -40,7 +40,7 @@ Molte fotocamere aumentano la nitidezza di un JPEG prima ancora che tu lo veda. 
 
 ## Che cosa se ne sa
 
-In uno studio 15 persone hanno guardato sei immagini: tre semplici contorni e tre scene. Aumentavano il contrasto lungo i contorni fin dove potevano, prima che sembrasse loro un difetto. Le risposte di due persone sono state escluse perché variavano troppo. Le altre tolleravano meno di tutti gli aloni di larghezza media, e di più quelli molto sottili o molto larghi. I limiti erano molto diversi da una persona all’altra.
+[In uno studio](https://www.cl.cam.ac.uk/~rkm38/pdfs/trentacoste12countershading.pdf) 15 persone hanno guardato sei immagini: tre semplici contorni e tre scene. Aumentavano il contrasto lungo i contorni fin dove potevano, prima che sembrasse loro un difetto. Le risposte di due persone sono state escluse perché variavano troppo. Le altre tolleravano meno di tutti gli aloni di larghezza media, e di più quelli molto sottili o molto larghi. I limiti erano molto diversi da una persona all’altra.
 
 Gli autori fanno anche notare che un alone che sembrava accettabile può dare fastidio quando l’immagine viene rimpicciolita o guardata da un’altra distanza. Considerano il loro risultato un’indicazione approssimativa, finché non saranno state provate altre immagini.
 

@@ -39,7 +39,7 @@ A lens leaves its own marks on a picture, and some of them are called aberration
 
 The lens maker Zeiss writes that diffraction turns a point of light into a disc. Its width in micrometres (thousandths of a millimetre) is about the f-number: 16 at f/16. One pixel is 6 micrometres wide on a sensor 36 millimetres across with 6000 pixels in a row.
 
-In a study at Purdue University, 50 people compared pictures of two scenes with and without added barrel bending. In both, 23 people mostly chose the version without it, and 5 the bent one. The other 22 chose differently in the two scenes. Blur changed the ratings more than bending did. No such study was found for dark corners or flare.
+In [a study at Purdue University](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf), 50 people compared pictures of two scenes with and without added barrel bending. In both, 23 people mostly chose the version without it, and 5 the bent one. The other 22 chose differently in the two scenes. Blur changed the ratings more than bending did. No such study was found for dark corners or flare.
 
 Small areas of five photos of this site showed no clear coloured edges. No recorded setting here goes beyond f/11, so strong diffraction is not shown either.
 

@@ -43,7 +43,7 @@ A program remembers what you changed. It does not know why. A few words are enou
 
 An online textbook on an MIT site puts noise removal before sharpening, because sharpening strengthens any noise that is left.
 
-Researchers have compared orders for three jobs a computer does with camera data: removing noise, adding pixels and working out the colours. When the jobs ran one after another, the order changed the quality. In one network that did everything together, it mattered much less. Only the summary was read.
+[Researchers have compared orders](https://arxiv.org/abs/1905.02538v3) for three jobs a computer does with camera data: removing noise, adding pixels and working out the colours. When the jobs ran one after another, the order changed the quality. In one network that did everything together, it mattered much less. Only the summary was read.
 
 No study was found that asked whether people prefer photos edited in one order over another.
 
