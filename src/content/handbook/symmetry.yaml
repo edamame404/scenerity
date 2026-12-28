@@ -1,0 +1,61 @@
+title: { en: Symmetry and reflections, uk: Симетрія та віддзеркалення }
+summary:
+  en: Two halves mirror each other, a shape repeats as it turns, or water repeats what is above it. In two studies people preferred original landscapes to mirrored ones.
+  uk: Дві половини віддзеркалюють одна одну, форма повторюється під час обертання або вода повторює те, що над нею. У двох дослідженнях незмінені краєвиди подобалися людям більше за дзеркально складені.
+cover: rome/24-pavement-holes
+related: [centre, patterns, horizon-placement, balance]
+figures:
+  window:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: barcelona/12-gothic-window
+        alt: { en: "A tall green-framed window with a balcony in a stone wall. A dashed upright line runs through the middle of the carving, the frame and the balcony, close to the middle of the photo.", uk: "Високе вікно в зеленій рамі з балконом у кам’яній стіні. Штрихова вертикальна лінія йде через середину різьблення, рами й балкона, близько до середини фото." }
+        draw: [{ line: [0.514, 0, 0.514, 1], dash: true }]
+        note: { en: "The axis of the window is at 51 percent of the width. The wall on its two sides differs.", uk: "Вісь вікна стоїть на 51 відсотку ширини. Стіна обабіч вікна різна." }
+      - label: { en: Axis in the middle, uk: Вісь посередині }
+        image: edit:symmetry/window-axis-in-the-middle
+        alt: { en: "A narrower crop of the same window. The dashed axis stands in the middle of the frame, with similar strips of pale brick on both sides.", uk: "Вужчий кадр із тим самим вікном. Штрихова вісь стоїть посередині кадру, обабіч неї схожі смуги світлої цегли." }
+        draw: [{ line: [0.5, 0, 0.5, 1], dash: true }]
+        note: { en: "The two halves of the frame are now nearly alike.", uk: "Дві половини кадру тепер майже однакові." }
+      - label: { en: Axis to the side, uk: Вісь збоку }
+        image: edit:symmetry/window-axis-to-the-side
+        alt: { en: "A crop of the same size with the window on the right. The dashed axis stands at 71 percent of the width, and brick wall fills the left part.", uk: "Кадр такого самого розміру з вікном праворуч. Штрихова вісь стоїть на 71 відсотку ширини, а ліву частину заповнює цегляна стіна." }
+        draw: [{ line: [0.707, 0, 0.707, 1], dash: true }]
+        note: { en: "The window still mirrors itself, and the frame does not.", uk: "Вікно й далі симетричне, а кадр уже ні." }
+    edit:
+      en: two crops of the same photo, both of the same size. Each keeps 60 percent of the published photo.
+      uk: два обрізані варіанти одного фото, однакові за розміром. Кожен зберігає 60 відсотків опублікованого фото.
+    caption:
+      en: The dashed line is the axis of the window. The carving, the frame and the balcony mirror each other across it. The column behind the glass stands to the right of it.
+      uk: Штрихова лінія показує вісь вікна. Різьблення, рама й балкон віддзеркалюються відносно неї. Колона за склом стоїть праворуч від осі.
+  flower:
+    kind: photo
+    image: rome/24-pavement-holes
+    draw:
+      - line: [0.37, 0.554, 0.744, 0.55]
+      - line: [0.469, 0.804, 0.656, 0.31]
+      - line: [0.463, 0.313, 0.676, 0.794]
+    caption:
+      en: Three lines join the opposite holes and cross at the round hole or right beside it. Neighbouring lines are 56 to 64 degrees apart. In an exact flower with six petals, each of these angles would be 60.
+      uk: Три лінії сполучають протилежні отвори й перетинаються на круглому отворі або одразу біля нього. Між сусідніми лініями від 56 до 64 градусів. У точної квітки із шістьма пелюстками кожен із цих кутів мав би 60 градусів.
+  swan:
+    kind: photo
+    image: vienna/04-swan
+    draw: [{ line: [0, 0.7, 1, 0.7], dash: true }]
+    caption:
+      en: The dashed line marks where the swan's neck meets the water. The neck and head appear again below it, darker and broken up by ripples.
+      uk: Штрихова лінія показує, де шия лебедя торкається води. Нижче неї шия й голова видні ще раз, темніші й розбиті брижами.
+  cat:
+    kind: photo
+    image: cote-d-azur/32-cat-in-window
+    draw: [{ line: [0.518, 0, 0.518, 1], dash: true }]
+    caption:
+      en: The two ends of the sill, and the shutter hooks on both sides, lie at equal distances from the dashed line. The cat has no pair, and most of its body is to the left of the line.
+      uk: Обидва кінці підвіконня і гачки віконниць з обох боків лежать на однаковій відстані від штрихової лінії. Кіт пари не має, і більша частина його тіла лежить ліворуч від лінії.
+sources:
+  - { name: "Roccato, Contemori, Campana and Bertamini 2024, Symmetry: liking for symmetry in shapes, landscapes, flowers and faces, 100 people", url: "https://www.mdpi.com/2073-8994/16/11/1478" }
+  - { name: "Bertamini and others 2019, PeerJ: symmetry in shapes, faces, flowers and landscapes, 42 people", url: "https://doi.org/10.7717/peerj.7078" }
+  - { name: "Symmetry in ikebana, preprint 2026: 1,001 people in four countries (summary read)", url: "https://doi.org/10.21203/rs.3.rs-11400599/v2" }
+  - { name: "Bertamini and Makin 2014, Symmetry: review of brain activity in response to symmetry", url: "https://www.mdpi.com/2073-8994/6/4/975/htm" }
+  - { name: "Bies and others 2016, Frontiers in Human Neuroscience: liking for exact fractals, second experiment with 18 people", url: "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2016.00210/full" }

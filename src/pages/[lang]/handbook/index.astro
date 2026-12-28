@@ -1,0 +1,6 @@
+---
+import { HANDBOOK_LANGS } from '../../../lib/handbook-langs';
+import View from '../../../views/HandbookIndex.astro';
+export const getStaticPaths = () => HANDBOOK_LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }));
+---
+<View />

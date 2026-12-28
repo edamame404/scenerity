@@ -31,3 +31,10 @@ The list of languages is `LANGUAGES` in `src/i18n.ts`. English has no prefix; ev
 - To add a language: one line in `LANGUAGES` and a new folder in `src/locales/`.
 - A page that does not exist in every language passes `langs={['en', 'uk']}` to `Base`, so the switch and the hreflang tags leave the others out.
 - The switch itself is `src/components/LangPicker.astro`; `/lab/languages/` (dev only) shows its variants side by side.
+
+## Handbook
+
+`/handbook/` and `/uk/handbook/`: one article per camera setting, composition method, light reading and editing step, with the site's own photos as samples. How to write one: `src/content/handbook/README.md`. Check with `node scripts/handbook/check.mjs`.
+
+- It exists in English and Ukrainian (`HANDBOOK_LANGS` in `src/lib/handbook-langs.ts`); the menu item shows only in these.
+- Only finished articles show. Chapters and their order are in `src/data/handbook-chapters.json`; a slug listed there without an article shows nowhere.

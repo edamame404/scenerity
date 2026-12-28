@@ -1,0 +1,39 @@
+title: { en: ISO and noise, uk: ISO та шум }
+summary:
+  en: ISO makes the picture brighter without adding light. When it is high, fine specks (noise) usually show more, and there is less room left for the bright parts.
+  uk: ISO робить знімок світлішим, не додаючи світла. Коли воно високе, дрібні цятки (шум) зазвичай помітніші, а запас для світлих ділянок менший.
+cover: geneva/12-pigeon-under-the-table
+related: [exposure, noise-reduction-and-grain, exposure-modes, dynamic-range, shutter-speed]
+figures:
+  park:
+    kind: pair
+    items:
+      - image: shot:park-goals-lower-iso
+        label: { en: Lower ISO, uk: Нижче ISO }
+      - image: shot:park-goals-higher-iso
+        label: { en: Twice the ISO, uk: Удвічі вище ISO }
+    caption:
+      en: The same park a few seconds apart, with the same time and opening. Only the ISO was changed, by one stop, and the second photo is lighter. The camera was also moved and turned a little. A difference in noise is hard to see at this step, and the camera added a weak grain effect of its own to both.
+      uk: Той самий парк із різницею в кілька секунд, витримка й діафрагма однакові. Змінено лише ISO, на один ступінь, і друге фото світліше. Камеру також трохи зсунули й повернули. Різницю в шумі за такого кроку помітити важко, до того ж камера додала до обох фото власний слабкий ефект зерна.
+  noise:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/09-gull-taking-off
+        alt: { en: "A gull above a yellow sign against a grey, cloudy sky.", uk: "Мартин над жовтою вивіскою на тлі сірого хмарного неба." }
+      - label: { en: Some noise, uk: Трохи шуму }
+        image: edit:iso/gull-some-noise
+        alt: { en: "The same gull with fine noise added. It shows mostly in the sky.", uk: "Той самий мартин із доданим дрібним шумом. Він помітний переважно в небі." }
+      - label: { en: Much noise, uk: Багато шуму }
+        image: edit:iso/gull-much-noise
+        alt: { en: "The same gull with strong noise added. The sky looks sandy, and the small marks on the sign are harder to see.", uk: "Той самий мартин із доданим сильним шумом. Небо ніби піщане, а дрібні деталі вивіски видно гірше." }
+    edit: { en: "random specks were added evenly to the whole picture.", uk: "до всього знімка рівномірно додано випадкові цятки." }
+    caption:
+      en: An imitation of noise. Real noise is uneven, tends to show more in dark parts and can have coloured specks.
+      uk: Імітація шуму. Справжній шум нерівномірний, зазвичай помітніший у темних місцях і може мати кольорові цятки.
+sources:
+  - { name: "Fujifilm X-T3 manual: sensitivity", url: "https://fujifilm-dsc.com/en/manual/x-t3/taking_photo/iso/index.html" }
+  - { name: "OM System OM-1 Mark II manual: ISO sensitivity", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/iso_sensitivity_92.html" }
+  - { name: "Image noise, Wikipedia", url: "https://en.wikipedia.org/wiki/Image_noise" }
+  - { name: "Hasinoff and others 2010: noise-optimal capture (project page and abstract)", url: "http://people.csail.mit.edu/hasinoff/hdrnoise/" }
+  - { name: "Xiao, Farrell and Wandell 2005: the thousand photon limit", url: "https://web.stanford.edu/~wandell/data/papers/ThousandPhoton-spie-2005.pdf" }

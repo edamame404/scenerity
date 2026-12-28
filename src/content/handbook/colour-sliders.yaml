@@ -1,0 +1,59 @@
+title: { en: Saturation and single colours, uk: Насиченість і окремі кольори }
+summary:
+  en: One control changes the strength of all colours, others only the reds or the greens. Strong changes can flatten detail and shift the colour of skin.
+  uk: Один регулятор змінює силу всіх кольорів, інші лише червоних чи зелених. Сильні зміни можуть забрати деталі й змістити колір шкіри.
+cover: day-in-bratislava/15-hearts
+related: [colour-harmony, colour-accents, picture-styles, black-and-white, white-balance-in-editing, local-edits]
+figures:
+  hearts:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: day-in-bratislava/15-hearts
+        alt: { en: "Three hearts of small blocks on a grey stone wall: cream, blue and dull red. Pale yellow writing is on the wall behind them.", uk: "Три серця з дрібних блоків на сірій кам’яній стіні: кремове, синє і приглушено-червоне. За ними на стіні блідий жовтий напис." }
+        note: { en: "The writing behind the hearts is pale yellow.", uk: "Напис за серцями блідо-жовтий." }
+      - label: { en: No colour, uk: Без кольору }
+        image: edit:colour-sliders/hearts-none
+        alt: { en: "The same wall in greys. The blue and the red heart have nearly the same dark grey, and the writing has almost vanished.", uk: "Та сама стіна у відтінках сірого. Синє й червоне серця майже однаково темно-сірі, а напис майже зник." }
+        note: { en: "The blue and the red heart become nearly the same grey, and the writing almost vanishes.", uk: "Синє й червоне серця стають майже однаково сірими, а напис майже зникає." }
+      - label: { en: Half the colour, uk: Половина кольору }
+        image: edit:colour-sliders/hearts-weaker
+        alt: { en: "The same wall with half the strength of colour. The hearts are greyish cream, greyish blue and brownish red, and the writing is faint.", uk: "Та сама стіна з удвічі слабшим кольором. Серця сірувато-кремове, сірувато-синє й бурувато-червоне, напис ледь видно." }
+        note: { en: "The hearts are still easy to tell apart. The writing is faint.", uk: "Серця ще легко розрізнити. Напис ледь видно." }
+      - label: { en: Twice the colour, uk: Удвічі більше кольору }
+        image: edit:colour-sliders/hearts-stronger
+        alt: { en: "The same wall with twice the strength of colour. The blue and red hearts are vivid, the writing is bright yellow, and the grey stone looks yellowish.", uk: "Та сама стіна з удвічі сильнішим кольором. Синє й червоне серця яскраві, напис яскраво-жовтий, а сірий камінь жовтуватий." }
+        note: { en: "The writing is now bright, and the grey stone has turned yellowish.", uk: "Напис тепер яскравий, а сірий камінь став жовтуватим." }
+    edit: { en: "the strength of all colours was changed by the same factor, and the lightness was kept.", uk: "силу всіх кольорів змінено в однакову кількість разів, світлість збережено." }
+    caption:
+      en: Saturation on one photo. It reaches every colour, also the weak yellow in the stone.
+      uk: Насиченість на одному фото. Вона діє на кожен колір, навіть на слабкий жовтий у камені.
+  ranges:
+    kind: photo
+    image: geneva/16-fondue-burners
+    alt: { en: "Black burners on a pale green shelf, and stacked metal rings in red, blue, yellow, pink and green below. One box marks a red ring at the left edge, the other a pink ring near the centre.", uk: "Чорні пальники на блідо-зеленій полиці, а під нею складені металеві кільця: червоні, сині, жовте, рожеві й зелене. Одна рамка позначає червоне кільце біля лівого краю, друга рожеве ближче до центру." }
+    draw:
+      - { box: [0.004, 0.525, 0.108, 0.175] }
+      - { box: [0.474, 0.715, 0.18, 0.145] }
+    caption:
+      en: The colours of the marked red and pink rings were measured on this photo. They lie about 20 degrees apart on a colour circle of 360. A control for reds can move both. Green is much farther away.
+      uk: Кольори позначених червоного й рожевого кілець виміряно на цьому фото. На колірному колі у 360 градусів між ними близько 20. Регулятор червоних може змінити обидва. Зелений значно далі.
+  rings:
+    kind: compare
+    before: { image: "edit:colour-sliders/rings-detail", alt: { en: "A detail of the photo: blue, pink, red and yellow metal rings with cut-out cows. Fine marks and worn patches show in the red paint.", uk: "Деталь фото: сині, рожеве, червоні й жовте металеві кільця з прорізаними коровами. На червоній фарбі видно дрібні сліди й потерті місця." }, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:colour-sliders/rings-detail-stronger", alt: { en: "The same rings with much stronger colour. The red is one bright flat tone with only the dark scratches left, and the pink is very vivid.", uk: "Ті самі кільця з набагато сильнішим кольором. Червоний став одним яскравим рівним тоном, лишилися тільки темні подряпини, а рожевий дуже яскравий." }, label: { en: Stronger colour, uk: Сильніший колір } }
+    edit: { en: "a detail was cut out, and in the second version all colours were made 1.8 times as strong.", uk: "вирізано деталь, а в другому варіанті всі кольори зроблено в 1,8 раза сильнішими." }
+    caption:
+      en: Look at the two red rings. The fine marks in the paint melt into one flat red, and only the dark scratches stay.
+      uk: Подивіться на два червоні кільця. Дрібні сліди на фарбі зливаються в один рівний червоний, лишаються тільки темні подряпини.
+sources:
+  - { name: "darktable manual: color balance rgb (vibrance, saturation, colour in shadows and highlights)", url: "https://docs.darktable.org/usermanual/4.6/en/module-reference/processing-modules/color-balance-rgb/" }
+  - { name: "darktable manual: color zones", url: "https://docs.darktable.org/usermanual/4.6/en/module-reference/processing-modules/color-zones/" }
+  - { name: "darktable manual: styles", url: "https://docs.darktable.org/usermanual/4.6/en/module-reference/utility-modules/shared/styles/" }
+  - { name: "GIMP manual: Hue-Saturation", url: "https://docs.gimp.org/2.10/en/gimp-tool-hue-saturation.html" }
+  - { name: "Nikon NX Studio: colour blender and colour grading", url: "https://nikonimglib.com/nxstdo/onlinehelp/en/the_picture_controls_flexible_color_23.html" }
+  - { name: "Nikon NX Studio: Color Booster, with and without skin", url: "https://nikonimglib.com/nxstdo/onlinehelp/en/the_color_booster_tool_32.html" }
+  - { name: "De Ridder and others 1995: changed colours in photos of natural scenes, 10 people (summary read)", url: "https://doi.org/10.1117/12.207555" }
+  - { name: "De Ridder 1995: stronger colours at several lightness levels (summary read)", url: "https://doi.org/10.2352/cic.1995.3.1.art00037" }
+  - { name: "Fedorovskaya and others 1997: colour strength and quality of photos of four scenes (summary read)", url: "https://doi.org/10.1002/(sici)1520-6378(199704)22:2<96::aid-col5>3.0.co;2-z" }
+  - { name: "Lin, Mottaghi and Shams 2023: colour, grey and half the colour in real-life photos (summary read)", url: "https://doi.org/10.3758/s13423-023-02357-4" }

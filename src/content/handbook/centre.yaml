@@ -1,0 +1,51 @@
+title: { en: Centre, uk: Центр }
+summary:
+  en: The subject sits in the middle or on a middle line. In tests with pictures of one object people chose this place most often.
+  uk: Об’єкт стоїть посередині або на середній лінії. У тестах із зображеннями одного предмета люди обирали це місце найчастіше.
+cover: rome/34-bell-tower
+related: [rule-of-thirds, symmetry, room-ahead, other-grids, horizon-placement, cropping]
+figures:
+  angel:
+    kind: photo
+    image: barcelona/36-praying-angel
+    draw: [centre]
+    caption:
+      en: The upright middle line runs through the statue, along one side of the head. The folded hands are a little to the right of it, at 53 percent of the width.
+      uk: Вертикальна середня лінія проходить крізь статую, уздовж одного боку голови. Складені руки трохи праворуч від неї, на 53 відсотках ширини.
+  tower:
+    kind: photo
+    image: rome/34-bell-tower
+    draw: [centre]
+    caption:
+      en: The front corner of the tower stands just left of the upright middle line. At half the height there is sky on 34 percent of the width on the left and 37 percent on the right.
+      uk: Передній ріг вежі стоїть трохи ліворуч від вертикальної середньої лінії. На половині висоти небо займає 34 відсотки ширини ліворуч і 37 праворуч.
+  plane:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: rome/23-plane
+        alt: { en: "A tiny aeroplane in a soft grey sky, a little left of the crossing of the two middle lines and just below it.", uk: "Крихітний літак у м’яко-сірому небі, трохи ліворуч від перетину двох середніх ліній і ледь нижче." }
+        draw: [centre]
+        note: { en: "The plane is at 47 percent of the width and 51 percent of the height.", uk: "Літак на 47 відсотках ширини й 51 відсотку висоти." }
+      - label: { en: In the middle, uk: Посередині }
+        image: edit:centre/plane-in-the-middle
+        alt: { en: "The same plane in a tighter crop, right where the two middle lines cross.", uk: "Той самий літак у тіснішому кадрі, саме там, де перетинаються дві середні лінії." }
+        draw: [centre]
+        note: { en: "Nearly the same amount of sky in front of the plane and behind it.", uk: "Неба перед літаком і позаду майже порівну." }
+      - label: { en: Moved aside, uk: Збоку }
+        image: edit:centre/plane-aside
+        alt: { en: "A crop of the same size with the plane on the level middle line, halfway between the left edge and the middle. Its nose points right, into the wide part of the sky.", uk: "Кадр такого самого розміру: літак на горизонтальній середній лінії, на півдорозі від лівого краю до середини. Ніс дивиться праворуч, у широку частину неба." }
+        draw: [centre]
+        note: { en: "The plane is at 25 percent of the width. There is about three times as much sky in front of it as behind it.", uk: "Літак на 25 відсотках ширини. Перед ним приблизно втричі більше неба, ніж позаду." }
+    edit:
+      en: two crops of the same photo, both of the same size. Each keeps 49 percent of the published photo.
+      uk: два обрізані варіанти одного фото, однакові за розміром. Кожен зберігає 49 відсотків опублікованого фото.
+    caption:
+      en: One plane in three places. Between the two crops only its place across the frame changes.
+      uk: Один літак у трьох місцях. Між двома обрізаними варіантами змінюється лише його місце по ширині кадру.
+sources:
+  - { name: "Palmer Lab, University of California, Berkeley: spatial composition", url: "https://palmerlab.berkeley.edu/spatial.html" }
+  - { name: "Hoh, Zhang and Dodgson 2023: thirds or centre, 117 people (poster)", url: "https://fanglue.github.io/papers/AsiaPoster.pdf" }
+  - { name: "Bertamini and others 2011: animals in the pictures of Bewick, Stubbs and a bestiary (also describes Palmer, Gardner and Wickens 2008)", url: "https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf" }
+  - { name: "Judd, Ehinger, Durand and Torralba 2009: Learning to predict where humans look", url: "https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf" }
+  - { name: "Composition (visual arts), Wikipedia", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }

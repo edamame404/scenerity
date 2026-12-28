@@ -1,0 +1,78 @@
+title: { en: "Quarters, fifths and musical ratios", uk: "Чверті, п’яті частини й музичні пропорції" }
+summary:
+  en: Other ways to divide a frame into equal or simple parts. For most of them, no test on photographs was found.
+  uk: Інші способи поділити кадр на рівні або прості частини. Для більшості з них перевірок на фотографіях не знайдено.
+cover: geneva/28-two-on-the-jetty
+related: [rule-of-thirds, golden-ratio, rabatment, centre, aspect-ratio]
+figures:
+  jetty:
+    kind: steps
+    steps:
+      - label: { en: Quarters, uk: Чверті }
+        image: geneva/28-two-on-the-jetty
+        alt: { en: "Two people at the end of a jetty, one of them fishing with a rod, with lines at the quarters. The middle line across runs just below the far shore, the lowest one at the feet of the person with the rod.", uk: "Двоє людей на кінці причалу, одна з вудкою; поверх намальовано лінії чвертей. Середня горизонтальна лінія проходить трохи нижче далекого берега, найнижча біля ніг людини з вудкою." }
+        draw: [quarters]
+        note: { en: "Lines at 25, 50 and 75 percent. Both people stand between the left line and the middle one.", uk: "Лінії на 25, 50 і 75 відсотках. Обоє стоять між лівою лінією та середньою." }
+      - label: { en: Fifths, uk: П’яті частини }
+        image: geneva/28-two-on-the-jetty
+        alt: { en: "The same jetty with lines at the fifths. The second line down the frame runs through the person with the rod. No line passes through the middle.", uk: "Той самий причал із лініями п’ятих частин. Друга зліва вертикальна лінія проходить через людину з вудкою. Через середину жодна лінія не йде." }
+        draw:
+          - { line: [0.2, 0, 0.2, 1] }
+          - { line: [0.4, 0, 0.4, 1] }
+          - { line: [0.6, 0, 0.6, 1] }
+          - { line: [0.8, 0, 0.8, 1] }
+          - { line: [0, 0.2, 1, 0.2] }
+          - { line: [0, 0.4, 1, 0.4] }
+          - { line: [0, 0.6, 1, 0.6] }
+          - { line: [0, 0.8, 1, 0.8] }
+        note: { en: "Lines at 20, 40, 60 and 80 percent. One of them runs through the person with the rod.", uk: "Лінії на 20, 40, 60 і 80 відсотках. Одна з них проходить через людину з вудкою." }
+      - label: { en: "Octave, 1:2", uk: "Октава, 1:2" }
+        image: geneva/28-two-on-the-jetty
+        alt: { en: "The same jetty with lines that split each side one to two. The left line runs through the person with the backpack.", uk: "Той самий причал із лініями, що ділять кожну сторону як один до двох. Ліва лінія проходить через людину з рюкзаком." }
+        draw: [thirds]
+        note: { en: "One part to two, counted from either end. These are the lines of thirds.", uk: "Одна частина до двох, рахуючи з будь-якого краю. Це лінії третин." }
+      - label: { en: "Fifth, 2:3", uk: "Квінта, 2:3" }
+        image: geneva/28-two-on-the-jetty
+        alt: { en: "The same jetty with lines that split each side two to three. The left line runs through the person with the rod, the lower one crosses both people near the shoulders.", uk: "Той самий причал із лініями, що ділять кожну сторону як два до трьох. Ліва лінія проходить через людину з вудкою, нижня перетинає обох біля плечей." }
+        draw:
+          - { line: [0.4, 0, 0.4, 1] }
+          - { line: [0.6, 0, 0.6, 1] }
+          - { line: [0, 0.4, 1, 0.4] }
+          - { line: [0, 0.6, 1, 0.6] }
+        note: { en: "Lines at 40 and 60 percent, the two inner lines of the fifths.", uk: "Лінії на 40 і 60 відсотках, тобто дві внутрішні лінії п’ятих частин." }
+      - label: { en: "Fourth, 3:4", uk: "Кварта, 3:4" }
+        image: geneva/28-two-on-the-jetty
+        alt: { en: "The same jetty with lines that split each side three to four, close to the middle. The left line runs by the reel of the rod, the lower one crosses both heads.", uk: "Той самий причал із лініями, що ділять кожну сторону як три до чотирьох, близько до середини. Ліва лінія проходить біля котушки вудки, нижня перетинає обидві голови." }
+        draw:
+          - { line: [0.4286, 0, 0.4286, 1] }
+          - { line: [0.5714, 0, 0.5714, 1] }
+          - { line: [0, 0.4286, 1, 0.4286] }
+          - { line: [0, 0.5714, 1, 0.5714] }
+        note: { en: "Lines at about 43 and 57 percent, the closest pair to the middle.", uk: "Лінії приблизно на 43 і 57 відсотках, найближча до середини пара." }
+    caption:
+      en: One photo under five grids. The photo stays the same; what lies on a line changes with the grid.
+      uk: Одне фото під п’ятьма сітками. Саме фото не змінюється, а на лінії кожної сітки потрапляє щось інше.
+  page:
+    kind: steps
+    steps:
+      - label: { en: Right-hand page, uk: Права сторінка }
+        image: lviv/08-poem-on-the-wall
+        alt: { en: "A handwritten poem in a white niche on a pink wall. A drawn block sits higher and further left than the middle, and the whole poem is inside it.", uk: "Вірш, написаний від руки в білій ніші на рожевій стіні. Намальований блок стоїть вище й лівіше від середини, увесь вірш лежить у ньому." }
+        draw: [{ box: [0.1111, 0.1111, 0.6667, 0.6667] }]
+        note: { en: "The narrow margin is on the left, where the book is bound.", uk: "Вузьке поле ліворуч, де книжку зшито." }
+      - label: { en: Left-hand page, uk: Ліва сторінка }
+        image: lviv/08-poem-on-the-wall
+        alt: { en: "The same poem with the block mirrored: it sits higher and further right than the middle. The whole poem is inside it again.", uk: "Той самий вірш, блок віддзеркалено: він стоїть вище й правіше від середини. Увесь вірш і тут лежить у ньому." }
+        draw: [{ box: [0.2222, 0.1111, 0.6667, 0.6667] }]
+        note: { en: "The same block mirrored, with the narrow margin on the right.", uk: "Той самий блок віддзеркалено, вузьке поле праворуч." }
+    caption:
+      en: The text block of the page canon over a photo of a poem on a wall. The writing fits inside both blocks. The white border of the niche goes on below them.
+      uk: Блок тексту за книжковим каноном поверх фото вірша на стіні. Написане вміщається в обидва блоки. Біле обрамлення ніші тягнеться нижче за них.
+sources:
+  - { name: "Bouleau, The Painter's Secret Geometry: extract on the musical consonances and Alberti", url: "https://perlego.com/book/112982/the-painters-secret-geometry-a-study-of-composition-in-art-pdf" }
+  - { name: "The Art History Project: advanced composition techniques (Alberti, Botticelli)", url: "https://arthistoryproject.com/essays/advanced-composition-techniques" }
+  - { name: "Canons of page construction, Wikipedia (Van de Graaf)", url: "https://en.wikipedia.org/wiki/Canons_of_page_construction" }
+  - { name: "Yogo, Hama and Matsuyama, 1996: preferences for figures divided into two parts (summary)", url: "https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en" }
+  - { name: "Yogo, Hama and Matsuyama, 1997: drawing the preferred dividing line (summary)", url: "https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en" }
+  - { name: "Photofocus: crop overlays in Lightroom", url: "https://photofocus.com/photography/using-cropping-overlays-in-lightroom/" }
+  - { name: "Fstoppers: crop overlays in Lightroom", url: "https://fstoppers.com/originals/dont-get-stuck-rule-thirds-lightroom-has-lot-more-offer-135275" }

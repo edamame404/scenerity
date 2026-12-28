@@ -1,0 +1,69 @@
+title: { en: Shape of the frame, uk: Формат кадру }
+summary:
+  en: A photo can be wide, tall or square. Changing the shape cuts something off or asks for another framing, and it moves the guide lines.
+  uk: Фото може бути широким, високим або квадратним. Зміна формату щось відрізає або потребує іншого кадрування, а ще зсуває допоміжні лінії.
+cover: day-in-bratislava/21-blinds
+related: [cropping, golden-ratio, dynamic-symmetry, rule-of-thirds, raw-and-jpeg]
+figures:
+  shapes:
+    kind: steps
+    steps:
+      - label: { en: "3:2, as shot", uk: "3:2, як знято" }
+        image: geneva/24-harbour-under-clouds
+        alt: { en: "The whole photo. Covered boats and bare masts in a harbour, city buildings and a snowy peak behind, under dark clouds.", uk: "Усе фото. Накриті човни й голі щогли в гавані, позаду міські будівлі й засніжена вершина, угорі темні хмари." }
+        note: { en: "The whole photo. The shape of 35 mm film and of many camera sensors.", uk: "Усе фото. Формат плівки 35 мм і матриць багатьох камер." }
+      - label: { en: "4:3", uk: "4:3" }
+        image: geneva/24-harbour-under-clouds
+        alt: { en: "The same harbour with a 4:3 frame marked on it. A narrow strip on the left and on the right is shaded.", uk: "Та сама гавань із позначеною рамкою 4:3. Вузькі смуги ліворуч і праворуч затемнено." }
+        draw: [{ window: [0.0556, 0, 0.8889, 1] }]
+        note: { en: "Keeps 89 percent. The shape of silent film, early television and many compact cameras.", uk: "Зберігає 89 відсотків. Формат німого кіно, раннього телебачення й багатьох компактних камер." }
+      - label: { en: "1:1", uk: "1:1" }
+        image: geneva/24-harbour-under-clouds
+        alt: { en: "The same harbour with a square marked around the tall mast. The left side and a thin strip on the right are shaded.", uk: "Та сама гавань із позначеним квадратом навколо високої щогли. Ліву частину й тонку смугу праворуч затемнено." }
+        draw: [{ window: [0.27, 0, 0.6667, 1] }]
+        note: { en: "A square keeps 67 percent. Many cameras for wide roll film (120) use it.", uk: "Квадрат зберігає 67 відсотків. Його мають багато камер для широкої рулонної плівки (120)." }
+      - label: { en: "4:5", uk: "4:5" }
+        image: geneva/24-harbour-under-clouds
+        alt: { en: "The same harbour with an upright 4:5 frame marked around the tall mast. Nearly half of the photo, mostly on the left, is shaded.", uk: "Та сама гавань із позначеною вертикальною рамкою 4:5 навколо високої щогли. Майже половину фото, переважно ліворуч, затемнено." }
+        draw: [{ window: [0.35, 0, 0.5333, 1] }]
+        note: { en: "An upright frame cut from a lying one keeps 53 percent.", uk: "Вертикальний кадр, вирізаний із горизонтального, зберігає 53 відсотки." }
+      - label: { en: "16:9", uk: "16:9" }
+        image: geneva/24-harbour-under-clouds
+        alt: { en: "The same harbour with a 16:9 frame marked across the full width. A strip of cloud at the top and a thin strip at the bottom are shaded.", uk: "Та сама гавань із позначеною рамкою 16:9 на всю ширину. Смугу хмар угорі й тонку смугу внизу затемнено." }
+        draw: [{ window: [0, 0.12, 1, 0.8438] }]
+        note: { en: "Keeps 84 percent. The shape of television and most videos.", uk: "Зберігає 84 відсотки. Формат телебачення і більшості відео." }
+      - label: { en: "65:24", uk: "65:24" }
+        image: geneva/24-harbour-under-clouds
+        alt: { en: "The same harbour with a long 65:24 frame marked across the full width. The upper clouds and the covers of the nearest boats are shaded.", uk: "Та сама гавань із позначеною довгою рамкою 65:24 на всю ширину. Верхні хмари й накриття найближчих човнів затемнено." }
+        draw: [{ window: [0, 0.32, 1, 0.5538] }]
+        note: { en: "A panorama keeps 55 percent. The Hasselblad XPan film camera used this shape.", uk: "Панорама зберігає 55 відсотків. Такий формат мала плівкова камера Hasselblad XPan." }
+    caption:
+      en: The shaded part is what a crop of that shape would leave out. Each frame could also be moved, and then something else would stay.
+      uk: Затемнена частина показує, що відрізав би такий формат. Кожну рамку можна пересунути, і тоді лишиться щось інше.
+  turned:
+    kind: pair
+    items:
+      - image: day-in-bratislava/14-shade-and-light
+        label: { en: Lying frame, uk: Горизонтальний кадр }
+      - image: day-in-bratislava/21-blinds
+        label: { en: Upright frame, uk: Вертикальний кадр }
+    caption:
+      en: The same blinds in two photos, both 3:2. The lying frame follows the slanting beams further to the right. The upright one gives more height to the blinds and the shadow.
+      uk: Ті самі жалюзі на двох фото, обидва 3:2. Горизонтальний кадр далі йде праворуч за скісними балками. Вертикальний дає більше висоти жалюзі й тіні.
+  square:
+    kind: pair
+    items:
+      - image: geneva/24-harbour-under-clouds
+        draw: [thirds]
+        label: { en: "3:2, as shot", uk: "3:2, як знято" }
+      - image: edit:aspect-ratio/harbour-square
+        alt: { en: "The same harbour cropped to a square. The tall mast stands close to the middle, and the boats at both sides are gone.", uk: "Та сама гавань, обрізана до квадрата. Висока щогла стоїть близько до середини, а човнів по боках немає." }
+        draw: [thirds]
+        label: { en: "1:1, cropped", uk: "1:1, обрізано" }
+    edit: { en: "the sides were cut off to make a square.", uk: "боки відрізано, щоб вийшов квадрат." }
+    caption:
+      en: The lines of thirds move with the edges. The tall mast goes from beside the right line to the middle of the frame, though nothing in the harbour moved.
+      uk: Лінії третин рухаються разом із краями. Висока щогла переходить від правої лінії до середини кадру, хоча в гавані нічого не зрушило.
+sources:
+  - { name: "Aspect ratio (image), Wikipedia", url: "https://en.wikipedia.org/wiki/Aspect_ratio_(image)" }
+  - { name: "Hasselblad: history of the XPan", url: "https://www.hasselblad.com/about/history/xpan" }

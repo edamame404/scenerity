@@ -1,0 +1,43 @@
+title: { en: Level and tilt, uk: Рівень і нахил }
+summary:
+  en: How far the camera was turned to one side. A small tilt is easy to see on a long flat line such as the sea; a large one can look like a choice.
+  uk: Наскільки камеру було повернуто набік. Малий нахил легко помітити на довгій рівній лінії, як-от море; великий може здаватися свідомим вибором.
+cover: low-sun-on-the-water/06-boat-at-sunset
+related: [turning-and-straightening, straight-lines, converging-verticals, horizon-placement, angles, leading-lines]
+figures:
+  turn:
+    kind: turn
+    image: low-sun-on-the-water/06-boat-at-sunset
+    max: 15
+    draw: [{ line: [0, 0.425, 1, 0.425], dash: true }]
+    edit: { en: "your browser turns the photo and enlarges it just enough to leave no empty corners.", uk: "браузер повертає фото й збільшує його рівно настільки, щоб не було порожніх кутів." }
+    caption:
+      en: Move the control to turn the photo. The dashed line stays level. The number shows how much of the picture is left after the corners are cut.
+      uk: Рухайте повзунок, щоб повернути фото. Штрихова лінія лишається рівною. Число показує, скільки знімка лишається, коли відрізати кути.
+  two:
+    kind: compare
+    before: { image: low-sun-on-the-water/06-boat-at-sunset, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:level-and-tilt/boat-turned-2", alt: { en: "The same boat and shore turned clockwise by 2 degrees. The line of the shore now slopes down to the right.", uk: "Той самий човен і берег, повернуті за годинниковою стрілкою на 2 градуси. Лінія берега тепер спускається праворуч." }, label: { en: "Turned by 2°", uk: "Повернуто на 2°" } }
+    edit: { en: "turned clockwise by 2 degrees and cropped to the same shape.", uk: "повернуто за годинниковою стрілкою на 2 градуси й обрізано до того самого формату." }
+    caption:
+      en: The same shore, as published and turned by 2 degrees. At the border between the two you can see how far the line moves.
+      uk: Той самий берег, як на сайті і після повороту на 2 градуси. На межі між ними видно, наскільки зсувається лінія.
+  shore:
+    kind: photo
+    image: geneva/26-fisherman-and-the-far-shore
+    draw: [{ line: [0, 0.38, 0.206, 0.3815] }, { line: [0.454, 0.328, 0.543, 0.3285] }]
+    caption:
+      en: Two edges on the far shore, measured on the photo. They lie 0.3 and 0.2 degrees from level.
+      uk: Два краї на далекому березі, виміряні на фото. Вони відхиляються від рівня на 0,3 і 0,2 градуса.
+  beams:
+    kind: photo
+    image: day-in-bratislava/14-shade-and-light
+    draw: [{ line: [0, 0.1, 0.423, 0.227] }, { line: [0.531, 0.421, 0.883, 0.515] }, { line: [0.4295, 0.455, 0.432, 1] }]
+    caption:
+      en: The beams slope by 10 to 11 degrees here, and the post stands within 1 degree of upright. Slanting lines alone do not show whether a camera was tilted.
+      uk: Балки тут мають нахил 10–11 градусів, а стійка відхиляється від вертикалі менш ніж на 1 градус. Самі лише скісні лінії не показують, чи була нахилена камера.
+sources:
+  - { name: "Oblique effect, Wikipedia", url: "https://en.wikipedia.org/wiki/Oblique_effect" }
+  - { name: "Dutch angle, Wikipedia", url: "https://en.wikipedia.org/wiki/Dutch_angle" }
+  - { name: "Epidemic Sound: what is a Dutch angle", url: "https://www.epidemicsound.com/blog/what-is-a-dutch-angle/" }
+  - { name: "Latto, Brain and Kelly 2000: An oblique effect in aesthetics", url: "https://journals.sagepub.com/doi/10.1068/p2352" }

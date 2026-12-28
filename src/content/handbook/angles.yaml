@@ -1,0 +1,63 @@
+title: { en: Angles, uk: Кути }
+summary:
+  en: How the slant of a line and the corner between two lines are named and measured, and which angles the frame itself has.
+  uk: Як називають і вимірюють нахил лінії та кут між двома лініями і які кути має сам кадр.
+cover: day-in-bratislava/07-portcullis
+related: [straight-lines, level-and-tilt, aspect-ratio, dynamic-symmetry, diagonal-method, shapes]
+figures:
+  clock:
+    kind: photo
+    image: day-in-bratislava/12-clock
+    draw: [{ line: [0.4865, 0.177, 0.5124, 0.0475] }, { line: [0.4865, 0.177, 0.6257, 0.13] }]
+    caption:
+      en: The two hands stand about 56 degrees apart in the photo, an acute angle. Around the other side, the same two hands make 304 degrees, a reflex angle.
+      uk: На фото між стрілками приблизно 56 градусів, це гострий кут. З другого боку ті самі дві стрілки утворюють 304 градуси, це кут, більший за розгорнутий.
+  bar:
+    kind: photo
+    image: day-in-bratislava/22-rings
+    draw: [{ line: [0.042, 0, 1, 0.468] }, { line: [0, 0.468, 1, 0.468], dash: true }]
+    caption:
+      en: The upper edge of the bar goes down to the right by about 18 degrees from level. The dashed line is level.
+      uk: Верхній край перекладини опускається праворуч приблизно на 18 градусів від горизонталі. Штрихова лінія горизонтальна.
+  sign:
+    kind: pair
+    items:
+      - image: shot:gull-on-the-sign
+        label: { en: Farther away, uk: Здалеку }
+        alt: { en: "A gull on a yellow sign on a post. The four sides of the thin border line on the sign are drawn over. Its corners are close to square.", uk: "Мартин на жовтій вивісці на стовпі. Обведено чотири боки тонкої рамки на вивісці. Її кути близькі до прямих." }
+        draw: [{ path: [[0.339, 0.486], [0.573, 0.451], [0.571, 0.629], [0.336, 0.65], [0.339, 0.486]] }]
+        note: { en: "The corners measure about 97, 83, 95 and 85 degrees.", uk: "Кути мають приблизно 97, 83, 95 і 85 градусів." }
+      - image: shot:gull-leaving-the-sign
+        label: { en: Closer and from below, uk: Ближче і знизу }
+        alt: { en: "The same sign, larger, with the gull flying off. The drawn border slants strongly up to the right, with two wide and two sharp corners.", uk: "Та сама вивіска, більша, мартин відлітає. Обведена рамка круто піднімається праворуч, два її кути тупі, два гострі." }
+        draw: [{ path: [[0.121, 0.666], [0.506, 0.47], [0.501, 0.816], [0.106, 0.963], [0.121, 0.666]] }]
+        note: { en: "The same corners measure about 113, 70, 105 and 72 degrees.", uk: "Ті самі кути мають приблизно 113, 70, 105 і 72 градуси." }
+    caption:
+      en: The border line on one sign, at one focal length. Corners are counted clockwise from the upper left. A border like this normally has square ones. The gull, the place in the frame and the brightness differ too.
+      uk: Рамка на одній вивісці, фокусна відстань однакова. Кути пораховано за годинниковою стрілкою від верхнього лівого. Зазвичай у такої рамки вони прямі. Відрізняються також мартин, місце в кадрі та яскравість.
+  frames:
+    kind: steps
+    steps:
+      - label: { en: "3:2", uk: "3:2" }
+        image: day-in-bratislava/22-rings
+        draw: [diagonals]
+        alt: { en: "Two metal rings hanging from a slanting bar against the sky, with both diagonals of the 3:2 frame drawn. The bar is less steep than the diagonals.", uk: "Два металеві кільця на похилій перекладині на тлі неба, проведено обидві діагоналі кадру 3:2. Перекладина положистіша за діагоналі." }
+        note: { en: "The photo as published. The diagonals rise at 33.7 degrees.", uk: "Фото, як на сайті. Діагоналі нахилені на 33,7 градуса." }
+      - label: { en: "16:9", uk: "16:9" }
+        image: edit:angles/rings-16-9
+        draw: [diagonals]
+        alt: { en: "The same rings in a lower, wider frame with its two diagonals. The diagonals lie flatter than before.", uk: "Ті самі кільця в нижчому й ширшому кадрі з двома діагоналями. Діагоналі лежать положистіше, ніж раніше." }
+        note: { en: "The diagonals rise at 29.4 degrees. The bar keeps its slant.", uk: "Діагоналі нахилені на 29,4 градуса. Нахил перекладини той самий." }
+      - label: { en: "1:1", uk: "1:1" }
+        image: edit:angles/rings-square
+        draw: [diagonals]
+        alt: { en: "The right part of the photo as a square, with one ring. The two diagonals cross at a right angle.", uk: "Права частина фото у квадраті, з одним кільцем. Дві діагоналі перетинаються під прямим кутом." }
+        note: { en: "The diagonals rise at 45 degrees and cross at 90. Only the right ring is left.", uk: "Діагоналі нахилені на 45 градусів і перетинаються під 90. Лишилося тільки праве кільце." }
+    edit: { en: "cropped to 16:9 and to a square.", uk: "обрізано до 16:9 і до квадрата." }
+    caption:
+      en: One photo in three frame shapes, with the lines from corner to corner. The bar slants the same in all three, and the frame around it changes.
+      uk: Одне фото у трьох форматах і лінії з кута в кут. Перекладина в усіх трьох нахилена однаково, змінюється кадр навколо неї.
+sources:
+  - { name: "Angle, Wikipedia", url: "https://en.wikipedia.org/wiki/Angle" }
+  - { name: "Oblique effect, Wikipedia", url: "https://en.wikipedia.org/wiki/Oblique_effect" }
+  - { name: "Latto, Brain and Kelly 2000: An oblique effect in aesthetics (abstract)", url: "https://journals.sagepub.com/doi/10.1068/p2352" }

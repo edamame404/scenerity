@@ -1,0 +1,63 @@
+title: { en: "Near, middle and far", uk: "Ближній, середній і дальній план" }
+summary:
+  en: A photo is flat, yet people see at once what is near and what is far. Overlap, size, texture and haze give them the signs.
+  uk: Фото пласке, але люди одразу бачать, що близько, а що далеко. Ознаки для цього дають перекриття, розмір, фактура й серпанок.
+cover: cote-d-azur/19-bell-tower
+related: [frame-within-a-frame, depth-of-field, vanishing-points, separation, distance-and-focal-length, camera-height]
+figures:
+  bay:
+    kind: steps
+    steps:
+      - label: { en: Three planes, uk: Три плани }
+        image: low-sun-on-the-water/05-ferry
+        alt: { en: "A white ferry on a bay between a low stone wall on the left and a tower on the right, with a hillside of villas behind. Lines run along the edge of the wall, the walkway below, the edge of the tower and the far shore.", uk: "Білий пором у бухті між низьким кам’яним муром ліворуч і вежею праворуч, позаду схил із віллами. Лінії йдуть уздовж краю муру, містка внизу, краю вежі й дальнього берега." }
+        draw:
+          - path: [[0, 0.622], [0.052, 0.622], [0.22, 0.781], [0.272, 1]]
+          - path: [[0.914, 0.286], [0.906, 0.359], [0.876, 0.459], [0.778, 0.725], [0.708, 0.9], [0.692, 1]]
+          - path: [[0.262, 0.95], [0.42, 0.919], [0.58, 0.895]]
+          - path: [[0.635, 0.887], [0.71, 0.876]]
+          - path: [[0, 0.27], [0.253, 0.27], [0.272, 0.253], [1, 0.251]]
+        note: { en: "Near: the wall with the lamp post, the tower and the walkway. Middle: the water with the ferry. Far: the hillside and the sky.", uk: "Ближній план: мур із ліхтарем, вежа й місток. Середній: вода з поромом. Дальній: схил і небо." }
+      - label: { en: Without the near plane, uk: Без ближнього плану }
+        image: edit:layers-and-depth/bay-without-near-plane
+        alt: { en: "The same photo cropped to the ferry, the water and the hillside. The wall, the tower and the walkway are outside the frame.", uk: "Те саме фото, обрізане до порома, води й схилу. Мур, вежа й місток лишилися за межами кадру." }
+        note: { en: "The ferry is larger in the frame, and the place the photo was taken from can no longer be seen.", uk: "Пором займає більше кадру, і вже не видно місця, з якого знімали." }
+    edit: { en: "the second version is a crop. Nothing else was changed.", uk: "друга версія обрізана. Більше нічого не змінено." }
+    caption:
+      en: The lines follow the borders between the three planes. The second version keeps only the middle and the far one.
+      uk: Лінії позначають межі між трьома планами. У другій версії лишилися тільки середній і дальній.
+  roofs:
+    kind: steps
+    steps:
+      - label: { en: Whole photo, uk: Усе фото }
+        image: cote-d-azur/19-bell-tower
+        alt: { en: "An orange bell tower above tiled roofs, with wooded hills and a pale sea behind. One box lies on the roofs at the bottom, the other on small houses among the trees on the right.", uk: "Помаранчева дзвіниця над черепичними дахами, за нею лісисті пагорби й бліде море. Одна рамка лежить на дахах унизу, друга на маленьких будинках серед дерев праворуч." }
+        draw: [{ box: [0.39, 0.75, 0.24, 0.24] }, { box: [0.74, 0.46, 0.24, 0.24] }]
+        note: { en: "The tower hides part of the sea and the hillside, so it is in front of them.", uk: "Дзвіниця закриває частину моря й схилу, отже, вона перед ними." }
+      - label: { en: Near roofs, uk: Ближні дахи }
+        image: edit:layers-and-depth/near-roof
+        alt: { en: "The roofs from the lower box, enlarged. Rows of tiles and single tiles can be seen.", uk: "Збільшені дахи з нижньої рамки. Видно ряди черепиці й окремі черепиці." }
+        note: { en: "Two roofs fill most of the box, and their tiles can be seen one by one.", uk: "Два дахи займають більшу частину рамки, і на них видно кожну черепицю." }
+      - label: { en: Far houses, uk: Дальні будинки }
+        image: edit:layers-and-depth/far-houses
+        alt: { en: "The houses from the right box at the same enlargement. Whole houses and a yellow crane are small, the roofs are plain patches of colour, and the hill at the back is bluish.", uk: "Будинки з правої рамки в такому самому збільшенні. Цілі будинки й жовтий кран малі, дахи стали рівними плямами кольору, а пагорб позаду синюватий." }
+        note: { en: "Whole houses fit in, and the tiles have merged into plain colour.", uk: "Уміщаються цілі будинки, а черепиця злилася в рівний колір." }
+    edit: { en: "two parts of the same size were cut out of one photo and enlarged equally.", uk: "з одного фото вирізано дві однакові за розміром частини й однаково збільшено." }
+    caption:
+      en: Overlap, smaller sizes and finer texture in one photo.
+      uk: Перекриття, менші розміри й дрібніша фактура на одному фото.
+  valley:
+    kind: photo
+    image: tuscany/20-valley-view
+    alt: { en: "Dry fennel stalks and green reeds in front, a pale valley and mountains behind. One box lies on the reeds, the other on the valley.", uk: "Сухі стебла фенхелю й зелений очерет спереду, бліда долина й гори позаду. Одна рамка лежить на очереті, друга на долині." }
+    draw: [{ box: [0.66, 0.58, 0.12, 0.14] }, { box: [0.5, 0.43, 0.24, 0.05] }]
+    caption:
+      en: Haze over a valley. On a scale from 0 to 100, the light and dark parts of the reeds lie about 42 apart, and those of the valley about 14. The colour in the box on the reeds is about nine times as strong. Measured on the published photo, leaving out the lightest and the darkest 5 percent. The low sun and the film may account for part of the difference.
+      uk: Серпанок над долиною. На шкалі від 0 до 100 світле й темне в очереті відрізняються приблизно на 42, а в долині приблизно на 14. Колір у рамці на очереті сильніший приблизно в дев’ять разів. Виміряно на опублікованому фото без 5 відсотків найсвітлішого й 5 відсотків найтемнішого. Частину різниці могли дати низьке сонце й плівка.
+sources:
+  - { name: "Depth perception, Wikipedia (overlap, size, texture, haze, height)", url: "https://en.wikipedia.org/wiki/Depth_perception" }
+  - { name: "Texture gradient, Wikipedia", url: "https://en.wikipedia.org/wiki/Texture_gradient" }
+  - { name: "O'Shea, Blackburn and Ono 1994: contrast as a depth cue (summary read)", url: "https://researchportal.scu.edu.au/esploro/outputs/journalArticle/Contrast-as-a-depth-cue/991012820590902368" }
+  - { name: "Rempel, Heidrich and Mantiuk 2011: contrast and perceived depth, 10 and 11 people", url: "https://www.cl.cam.ac.uk/~rkm38/pdfs/rempel11rc.pdf" }
+  - { name: "Palmer Lab, Berkeley: height in the picture and distance to the horizon", url: "https://palmerlab.berkeley.edu/spatial.html" }
+  - { name: "Depth Anything 3: a program that estimates depth from a photo", url: "https://github.com/ByteDance-Seed/Depth-Anything-3" }

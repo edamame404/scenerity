@@ -1,0 +1,54 @@
+title: { en: Turning and straightening, uk: Поворот і вирівнювання }
+summary:
+  en: Turning a photo levels a line or tilts it further. The corners are cut off, and more is lost with a bigger angle.
+  uk: Поворот вирівнює лінію або нахиляє її ще більше. Кути обрізаються, і що більший кут, то більша втрата.
+cover: rome/33-castor-columns-blue
+related: [level-and-tilt, converging-verticals, cropping, straight-lines, room-ahead]
+figures:
+  lake:
+    kind: compare
+    before: { image: warsaw/05-lake-view, draw: [{ line: [0, 0.4313, 0.4957, 0.4504] }], label: { en: As published, uk: Як на сайті } }
+    after:
+      image: "edit:turning-and-straightening/lake-level"
+      draw: [{ line: [0, 0.4497, 0.4965, 0.4491] }]
+      label: { en: "Turned by 1.45°", uk: "Повернуто на 1,45°" }
+      alt: { en: "The same lake turned anticlockwise by 1.45 degrees. The drawn line along the far shore on the left is now level, and narrow strips at the edges are gone.", uk: "Те саме озеро, повернуте проти годинникової стрілки на 1,45 градуса. Проведена лінія вздовж далекого берега ліворуч тепер рівна, а вузьких смуг по краях немає." }
+    edit: { en: "turned anticlockwise by 1.45 degrees and cropped to the same shape.", uk: "повернуто проти годинникової стрілки на 1,45 градуса й обрізано до того самого формату." }
+    caption:
+      en: The line follows the far edge of the water on the left. As published it slopes down to the right by about 1.5 degrees. After the turn it lies within 0.1 degree of level, and about 93 percent of the picture is left.
+      uk: Лінія йде вздовж далекого краю води ліворуч. На фото з сайту вона спускається праворуч приблизно на 1,5 градуса. Після повороту вона відхиляється від рівня не більше ніж на 0,1 градуса, а від знімка лишається близько 93 відсотків.
+  columns:
+    kind: turn
+    image: rome/33-castor-columns-blue
+    max: 10
+    draw: [{ line: [0.25, 0, 0.25, 1], dash: true }, { line: [0.54, 0, 0.54, 1], dash: true }, { line: [0.81, 0, 0.81, 1], dash: true }]
+    edit: { en: "your browser turns the photo and enlarges it just enough to leave no empty corners.", uk: "браузер повертає фото й збільшує його рівно настільки, щоб не було порожніх кутів." }
+    caption:
+      en: Move the control and compare each column with the dashed upright lines, which stay still. As published, the left column stands within about 2 degrees of upright, and the right one leans to the left by 4 to 8. One of them can be made upright, and the other then leans.
+      uk: Рухайте повзунок і порівнюйте кожну колону зі штриховими вертикалями, які стоять на місці. На фото з сайту ліва колона відхиляється від вертикалі не більше ніж приблизно на 2 градуси, а права нахилена вліво на 4–8. Одну з них можна поставити рівно, але тоді хилиться інша.
+  corners:
+    kind: pair
+    items:
+      - image: rome/33-castor-columns-blue
+        draw: [{ path: [[0.049, 0.1749], [0.8741, 0], [0.951, 0.8251], [0.1259, 1], [0.049, 0.1749]] }]
+        label: { en: "As published, with the part that stays", uk: "Як на сайті, з частиною, яка лишається" }
+      - image: edit:turning-and-straightening/columns-turned
+        label: { en: "Turned by 8°", uk: "Повернуто на 8°" }
+        alt: { en: "The same columns turned clockwise by 8 degrees and enlarged. The right column is close to upright, the left one leans to the right, and only the tip of the bird shows at the bottom edge.", uk: "Ті самі колони, повернуті за годинниковою стрілкою на 8 градусів і збільшені. Права колона майже вертикальна, ліва хилиться вправо, а від птаха біля нижнього краю видно лише кінчик." }
+    edit: { en: "turned clockwise by 8 degrees and cropped to the same shape.", uk: "повернуто за годинниковою стрілкою на 8 градусів і обрізано до того самого формату." }
+    caption:
+      en: Everything outside the drawn frame is lost, and about 69 percent of the picture stays. The flying bird lies on the lower edge of that frame, so the turn cuts it.
+      uk: Усе за межами проведеної рамки зникає, а лишається близько 69 відсотків знімка. Птах у польоті опиняється на нижньому краї цієї рамки, тому поворот його обрізає.
+  letters:
+    kind: photo
+    image: barcelona/02-starbucks-gull
+    caption:
+      en: This photo is shown unflipped. A mirror flip would move the gull and the lamp to the right side, and the word would read backwards.
+      uk: Це фото показано без віддзеркалення. Віддзеркалення перенесло б мартина й ліхтар на правий бік, а слово читалося б навпаки.
+sources:
+  - { name: "Nikon NX Studio manual: the straighten tool", url: "https://nikonimglib.com/nxstdo/onlinehelp/en/the_straighten_tool_41.html" }
+  - { name: "darktable 4.6 manual: rotate and perspective", url: "https://docs.darktable.org/usermanual/4.6/en/module-reference/processing-modules/rotate-perspective/" }
+  - { name: "darktable 4.6 manual: orientation", url: "https://docs.darktable.org/usermanual/4.6/en/module-reference/processing-modules/orientation/" }
+  - { name: "GIMP 2.10 manual: transform tools", url: "https://docs.gimp.org/2.10/en/gimp-tools-transform.html" }
+  - { name: "Chahboun and others 2016: Reading and writing direction effects on the aesthetic appreciation of photographs", url: "https://discovery.ucl.ac.uk/id/eprint/1503492/1/Chahboun%20et%20al%202016%20Reading%20and%20writing%20direction%20effects%20on%20the%20aesthetic%20appreciation%20of%20photographs.pdf" }
+  - { name: "Lee and others 2014: automatic upright adjustment of photographs, with a test on 50 people", url: "https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf" }

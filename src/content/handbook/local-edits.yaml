@@ -1,0 +1,46 @@
+title: { en: Changing one part, uk: Зміна однієї частини }
+summary:
+  en: A mask lets a change touch only one area, such as the sky or the subject. A soft edge hides the change; a sharp one can leave a visible border.
+  uk: Маска дає змогу змінити лише одну ділянку, наприклад небо чи об’єкт. М’який край приховує зміну, а різкий може лишити видиму межу.
+cover: low-sun-on-the-water/03-bench
+related: [tone-sliders, separation, mixed-light, blur-and-vignette, light-and-dark]
+figures:
+  sky:
+    kind: pair
+    items:
+      - image: shot:villa-in-storm-light-raw
+        label: { en: Exposure unchanged, uk: Експозиція без змін }
+        alt: { en: "A pale villa, a dark cedar and a lawn with fallen leaves under heavy clouds. The clouds are full of shape, and the lawn and the path are very dark. A line follows the lower edge of the sky.", uk: "Світла вілла, темний кедр і газон з опалим листям під важкими хмарами. Хмари виразні, а газон і доріжка дуже темні. Лінія йде вздовж нижнього краю неба." }
+        note: { en: "Lightness out of 100: 55 in the clouds near the top, 10 in the middle of the lawn.", uk: "Світлість зі 100: 55 у хмарах угорі, 10 посередині газону." }
+        draw: [{ path: [[0, 0.365], [0.053, 0.356], [0.135, 0.359], [0.199, 0.374], [0.248, 0.39], [0.278, 0.415], [0.311, 0.44], [0.319, 0.463], [0.36, 0.502], [0.341, 0.53], [0.341, 0.573], [0.375, 0.586], [0.465, 0.586], [0.566, 0.596], [0.653, 0.595], [0.686, 0.54], [0.709, 0.545], [0.731, 0.535], [0.739, 0.514], [0.75, 0.527], [0.78, 0.508], [0.803, 0.499], [0.855, 0.496], [0.9, 0.5], [1, 0.5]] }]
+      - image: shot:villa-in-storm-light-raw-lighter
+        label: { en: Two stops lighter, uk: Світліше на два ступені }
+        alt: { en: "The same view, much lighter. The lawn is green, the leaves on the path are easy to see, and the clouds at the top are pale. The same line follows the lower edge of the sky.", uk: "Той самий краєвид, значно світліший. Газон зелений, листя на доріжці добре видно, а хмари вгорі бліді. Та сама лінія йде вздовж нижнього краю неба." }
+        note: { en: "The same two places are now 91 and 33.", uk: "Ті самі два місця тепер мають 91 і 33." }
+        draw: [{ path: [[0, 0.365], [0.053, 0.356], [0.135, 0.359], [0.199, 0.374], [0.248, 0.39], [0.278, 0.415], [0.311, 0.44], [0.319, 0.463], [0.36, 0.502], [0.341, 0.53], [0.341, 0.573], [0.375, 0.586], [0.465, 0.586], [0.566, 0.596], [0.653, 0.595], [0.686, 0.54], [0.709, 0.545], [0.731, 0.535], [0.739, 0.514], [0.75, 0.527], [0.78, 0.508], [0.803, 0.499], [0.855, 0.496], [0.9, 0.5], [1, 0.5]] }]
+    caption:
+      en: One RAW file developed twice, with only the exposure value changed. The program lifted the dark lawn by more than two stops and the clouds by a little less. The line is a rough outline of the sky. With it as a mask, the sky could come from the first version and everything below it from the second. Most of the bare branches lie above the line, so they would stay as dark as in the first version.
+      uk: Один файл RAW, проявлений двічі, змінено лише значення експозиції. Темний газон програма висвітлила більше ніж на два ступені, а хмари трохи менше. Лінія приблизно обводить небо. Якби вона стала маскою, небо можна було б узяти з першого варіанта, а все під ним з другого. Більшість голих гілок лежить над лінією, тож лишилася б такою темною, як у першому варіанті.
+  edge:
+    kind: compare
+    before: { image: low-sun-on-the-water/03-bench, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:local-edits/bench-darker", alt: { en: "The same bench and wall with half the light everywhere. The sunlit yellow wall is dull, and the shaded corner is almost black.", uk: "Та сама лавка і стіна, де світла всюди вдвічі менше. Освітлена жовта стіна стала тьмяною, а затінений кут майже чорним." }, label: { en: Darker, uk: Темніше } }
+    edit: { en: "the light of the whole photo was halved.", uk: "світло всього фото зменшено вдвічі." }
+    caption:
+      en: The border you move works like a mask with a sharp edge. In the middle it runs beside the edge of the shadow on the upper wall and is hard to see there, while on the sunny ground it shows as a step. Move it to the right, and the step appears on the wall too.
+      uk: Межа, яку ви рухаєте, діє як маска з різким краєм. Посередині вона йде поруч із краєм тіні вгорі на стіні, і там її важко помітити, а на освітленій землі видно сходинку. Посуньте її праворуч, і сходинка з’явиться й на стіні.
+  gradient:
+    kind: photo
+    image: geneva/18-villa-in-storm-light
+    draw: [{ line: [0, 0.1, 1, 0.1] }, { line: [0, 0.45, 1, 0.45], dash: true }]
+    caption:
+      en: Where a gradient could lie. A change would be at full strength above the solid line and fade to nothing at the dashed one. The top of the dark tree and most of the bare branches lie between the lines, so they would change along with the sky. The tips at the very top would get the full change.
+      uk: Де міг би лежати градієнт. Над суцільною лінією зміна мала б повну силу, а біля штрихової сходила б нанівець. Верхівка темного дерева й більшість голих гілок лежать між лініями, тож змінилися б разом із небом. Гілки біля самого верху змінилися б на повну силу.
+sources:
+  - { name: "darktable manual: drawn masks", url: "https://docs.darktable.org/usermanual/5.8/en/darkroom/masking-and-blending/masks/drawn/" }
+  - { name: "darktable manual: parametric masks", url: "https://docs.darktable.org/usermanual/5.8/en/darkroom/masking-and-blending/masks/parametric/" }
+  - { name: "darktable manual: retouch", url: "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/retouch/" }
+  - { name: "Dodging and burning, Wikipedia", url: "https://en.wikipedia.org/wiki/Dodging_and_burning" }
+  - { name: "World Press Photo: what counts as manipulation", url: "https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation" }
+  - { name: "Dolhasz, Harvey and Williams 2020: noticing a change of light in one object", url: "https://arxiv.org/abs/1912.06433" }
+  - { name: "Nightingale, Wade and Watson 2017: original and manipulated photos", url: "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-017-0067-2" }

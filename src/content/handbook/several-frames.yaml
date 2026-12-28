@@ -1,0 +1,54 @@
+title: { en: Several frames in one, uk: Кілька кадрів в одному }
+summary:
+  en: "Some modes join several shots: to show bright and dark parts together, to work at night, to get more detail or to layer pictures. Things that move between shots can leave traces."
+  uk: "Деякі режими поєднують кілька знімків: щоб показати разом світле й темне, знімати вночі, отримати більше деталей або накласти кадри. Те, що рухається між знімками, може лишити сліди."
+cover: vienna/35-o-product-book
+related: [dynamic-range, close-up, burst-and-timer, long-exposure, depth-of-field]
+figures:
+  double:
+    kind: photo
+    image: vienna/35-o-product-book
+    draw: [{ line: [0.574, 0, 0.575, 1], dash: true }]
+    alt:
+      en: "A camera on an open book, double exposed on black and white film. A dashed upright line, a little right of the middle, marks an edge. To the right of it folds of cloth show through the page, and a second view of the book lies sideways."
+      uk: "Камера на розгорнутій книжці, подвійна експозиція на чорно-білій плівці. Штрихова вертикальна лінія трохи праворуч від середини позначає край. Праворуч від неї крізь сторінку видно складки тканини, а другий вигляд книжки лежить боком."
+    caption:
+      en: A double exposure on film. The dashed line follows an edge in the photo. To the left of it one view is visible. To the right two views lie over each other, so the folds of a cloth run across the page and its picture.
+      uk: Подвійна експозиція на плівці. Штрихова лінія йде вздовж краю, помітного на фото. Ліворуч від неї видно один кадр. Праворуч накладено два, тому складки тканини проходять по сторінці та її ілюстрації.
+  window:
+    kind: steps
+    steps:
+      - image: "edit:several-frames/window-darker"
+        label: { en: Darker, uk: Темніше }
+        alt:
+          en: "A window seen from a dark room, made darker. The sky is an even grey with a faint cloud, and the wall around the window is almost black."
+          uk: "Вікно з темної кімнати, зроблене темнішим. Небо рівно-сіре з ледь помітною хмарою, а стіна навколо вікна майже чорна."
+      - image: tuscany/03-window-to-valley
+        label: { en: As published, uk: Як на сайті }
+        alt:
+          en: "The same window as published. Trees and a house are clear outside, the sky is very light, and the wall inside is very dark."
+          uk: "Те саме вікно, як на сайті. Надворі добре видно дерева й будинок, небо дуже світле, а стіна в кімнаті дуже темна."
+      - image: "edit:several-frames/window-lighter"
+        label: { en: Lighter, uk: Світліше }
+        alt:
+          en: "The same window made lighter. The rough wall beside it can be seen, while the sky and the house wall outside have turned plain white."
+          uk: "Те саме вікно, зроблене світлішим. Видно шорстку стіну поруч, а небо і стіна будинку надворі стали суцільно білими."
+    edit:
+      en: "the whole picture made darker by 2 stops and lighter by 2.5 stops."
+      uk: "увесь знімок зроблено темнішим на 2 ступені й світлішим на 2,5 ступеня."
+    caption:
+      en: An imitation of the separate shots that an HDR mode takes. Both edits come from one photo, so they hold no detail that the photo did not have. Real shots would each record new light.
+      uk: Імітація окремих кадрів, які знімає режим HDR. Обидві обробки зроблено з одного фото, тож деталей, яких на ньому не було, у них немає. Справжні кадри щоразу записували б нове світло.
+sources:
+  - { name: "Canon: multiple exposures", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0260.html" }
+  - { name: "Nikon Z8: multiple exposure", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_multiple_exposure_151.html" }
+  - { name: "Nikon Z8: HDR overlay", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_hdr_overlay_152.html" }
+  - { name: "Fujifilm X-T5: HDR", url: "https://fujifilm-dsc.com/en/manual/x-t5/taking_photo/hdr/" }
+  - { name: "Fujifilm X-T5: panoramas", url: "https://fujifilm-dsc.com/en/manual/x-t5/taking_photo/panorama/" }
+  - { name: "OM System OM-1 Mark II: focus stacking", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/focus_stacking_144.html" }
+  - { name: "OM System OM-1 Mark II: High Res Shot", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/high_res_shot_141.html" }
+  - { name: "Google Research: Night Sight on Pixel phones", url: "https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/" }
+  - { name: "Apple: edit Portrait mode photos", url: "https://support.apple.com/guide/iphone/edit-portrait-mode-photos-iph310a9a220/ios" }
+  - { name: "Čadík and others, 2008: evaluation of HDR tone mapping methods (also reports the study by Akyüz and others)", url: "https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf" }
+  - { name: "Akyüz and others: project page of the study on HDR displays", url: "https://user.ceng.metu.edu.tr/~akyuz/hdrdisp_eval/hdrdisp_project.html" }
+  - { name: "Narwaria and others, 2014: single exposure and tone mapped HDR images (summary)", url: "https://manuscript.isc.ac/inventory/49/149498.htm" }

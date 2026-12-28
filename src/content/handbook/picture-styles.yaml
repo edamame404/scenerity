@@ -1,0 +1,56 @@
+title: { en: Picture styles and film looks, uk: Стилі зображення та плівкові імітації }
+summary:
+  en: A ready recipe of colour and contrast that the camera applies to its JPEG. A RAW file keeps the original data.
+  uk: Готовий набір кольору й контрасту, який камера застосовує до JPEG. Файл RAW зберігає початкові дані.
+cover: geneva/23-goal-in-the-park
+related: [black-and-white, in-camera-look, raw-and-jpeg, colour-sliders, noise-reduction-and-grain]
+figures:
+  recipes:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/23-goal-in-the-park
+        alt: { en: "Two football goals on a green lawn with fallen leaves. Yellow and orange trees stand behind them under a pale sky.", uk: "Двоє футбольних воріт на зеленому газоні з опалим листям. За ними жовті й помаранчеві дерева під блідим небом." }
+      - label: { en: Strong, uk: Насичений }
+        image: edit:picture-styles/goal-strong
+        alt: { en: "The same park with bright green grass and deep orange leaves. The sky is almost plain white, and the dark bushes are nearly black.", uk: "Той самий парк із яскраво-зеленою травою і густо-помаранчевим листям. Небо майже суцільно біле, а темні кущі майже чорні." }
+        note: { en: "More colour and more contrast. The faint shades in the sky are nearly gone.", uk: "Більше кольору й контрасту. Ледь помітні відтінки неба майже зникли." }
+      - label: { en: Soft, uk: М’який }
+        image: edit:picture-styles/goal-soft
+        alt: { en: "The same park in paler colours. The sky is light grey, and the dark bushes are dark grey.", uk: "Той самий парк у блідіших кольорах. Небо світло-сіре, а темні кущі темно-сірі." }
+        note: { en: "Less colour and less contrast. Nothing is fully white or fully black.", uk: "Менше кольору й контрасту. Немає ні чисто білого, ні чисто чорного." }
+      - label: { en: Faded with grain, uk: Вицвілий із зерном }
+        image: edit:picture-styles/goal-faded
+        alt: { en: "The same park with muted, slightly warm colours. Fine grain covers the picture and is easiest to see in the sky.", uk: "Той самий парк у приглушених, трохи теплих кольорах. Усе фото вкриває дрібне зерно, найпомітніше в небі." }
+        note: { en: "Weak colour, a little warmth, slightly less contrast and added grain.", uk: "Слабкий колір, трохи тепла, дещо менший контраст і додане зерно." }
+    edit: { en: "colour strength and contrast were changed in all three versions; the last one also got warmth and grain.", uk: "у всіх трьох варіантах змінено силу кольору й контраст, а в останньому ще додано тепла й зерна." }
+    caption:
+      en: These three recipes imitate the idea of a picture style. They were made for this article and copy no camera brand. The original file already has a style, Classic Chrome, with the colour set to +4.
+      uk: Ці три рецепти імітують саму ідею стилю зображення. Їх зроблено для цієї статті, і вони не копіюють жодної марки камер. Початковий файл уже має стиль, Classic Chrome, із кольором +4.
+  same:
+    kind: pair
+    items:
+      - image: geneva/24-harbour-under-clouds
+        label: { en: Harbour, uk: Гавань }
+      - image: geneva/22-pollarded-tree
+        label: { en: Park, uk: Парк }
+    caption:
+      en: Both original files record the same style, Classic Chrome, with the colour at +4 and weak grain. Highlight and shadow settings differ a little, and the light and the subjects differ a lot.
+      uk: В обох початкових файлах записано той самий стиль, Classic Chrome, колір +4 і слабке зерно. Налаштування світлих і темних тонів трохи різняться, а світло й об’єкти різняться дуже.
+  adjusted:
+    kind: compare
+    before: { image: "shot:park-goals-weaker-colour", alt: { en: "Two football goals on a light green lawn with fallen leaves. The trees behind them are pale orange and yellow, and the sky is almost white.", uk: "Двоє футбольних воріт на світло-зеленому газоні з опалим листям. Дерева за ними блідо-помаранчеві й жовті, а небо майже біле." }, label: { en: "Colour +1", uk: "Колір +1" } }
+    after: { image: "shot:park-goals-stronger-colour", alt: { en: "The same view, darker and stronger in colour. The lawn is deep green, the leaves are deep orange, and the bushes are nearly black.", uk: "Той самий краєвид, темніший і насиченіший. Газон густо-зелений, листя густо-помаранчеве, а кущі майже чорні." }, label: { en: "Colour +4", uk: "Колір +4" } }
+    caption:
+      en: "One photo that the camera saved twice in the same style, Classic Chrome. More than colour was changed: shadow tone went from 0 to +2, highlight tone from +1 to -1 and sharpness from 0 to +4. The second version is also darker overall, and its file does not say why."
+      uk: "Одне фото, яке камера зберегла двічі в тому самому стилі, Classic Chrome. Змінено не лише колір: тон тіней з 0 на +2, тон світлих ділянок з +1 на -1, різкість з 0 на +4. Другий варіант ще й загалом темніший, а чому, у файлі не записано."
+sources:
+  - { name: "Canon EOS R5 Mark II manual: Picture Style", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0110.html" }
+  - { name: "Canon EOS R5 Mark II manual: adjusting a Picture Style, contrast and saturation from -4 to +4", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0120.html" }
+  - { name: "Nikon Z8 manual: Picture Controls", url: "https://onlinemanual.nikonimglib.com/z8/en/picture_controls_37.html" }
+  - { name: "Sony A7 IV manual: Creative Look", url: "https://helpguide.sony.net/ilc/2110/v1/en/contents/TP1000640837.html" }
+  - { name: "Fujifilm X-T5 manual: film simulation, grain and colour effects", url: "https://fujifilm-dsc.com/en/manual/x-t5/menu_shooting/image_quality_setting/" }
+  - { name: "Fujifilm X-T5 manual: bracketing", url: "https://fujifilm-dsc.com/en/manual/x-t5/taking_photo/bracketing/" }
+  - { name: "Apple: Photographic Styles on iPhone", url: "https://support.apple.com/guide/iphone/use-photographic-styles-iph629d2cd37/ios" }
+  - { name: "Flickr blog 2015: how photo filters affect online engagement", url: "https://blog.flickr.net/?p=67326" }
+  - { name: "Bakhshi and others 2019: filtered food and nofilter landscapes (PDF)", url: "https://cdn.aaai.org/ojs/3211/3211-28-6260-1-10-20190531.pdf" }

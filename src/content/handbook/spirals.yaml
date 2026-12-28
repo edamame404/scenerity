@@ -1,0 +1,53 @@
+title: { en: Spirals, uk: Спіралі }
+summary:
+  en: A curve that turns around a centre while moving away from it. There are several kinds, and one photo here shows how to test whether a spiral is golden.
+  uk: Крива, яка обертається навколо центра й водночас віддаляється від нього. Є кілька видів спіралей, а на одному з фото показано, як перевірити, чи спіраль золота.
+cover: lviv/06-latin-lintel
+related: [golden-spiral, curves, natural-geometry, golden-ratio, symmetry, leading-lines]
+figures:
+  scrolls:
+    kind: photo
+    image: lviv/06-latin-lintel
+    draw: [{ box: [0.16, 0.48, 0.12, 0.09] }, { box: [0.275, 0.333, 0.065, 0.085] }, { box: [0.711, 0.5, 0.09, 0.088] }, { box: [0.66, 0.347, 0.06, 0.075] }]
+    caption:
+      en: Two carved scrolls, each with a small spiral at the top and a larger one at the bottom. Each spiral has a partner on the other side of the window that turns the other way.
+      uk: Два різьблені завитки, у кожного мала спіраль угорі й більша внизу. Кожна спіраль має пару по другий бік вікна, і та закручується в протилежний бік.
+  kinds:
+    kind: steps
+    steps:
+      - label: { en: The carving, uk: Різьблення }
+        image: edit:spirals/scroll-close
+        alt: { en: "The left scroll, close. The line follows the raised edge of the lower spiral, nearly two turns from the outside to the small knob in the middle.", uk: "Лівий завиток зблизька. Лінія йде за опуклим краєм нижньої спіралі, майже два оберти ззовні до маленької опуклості посередині." }
+        draw: [{ path: [[0.618, 0.808], [0.616, 0.798], [0.613, 0.783], [0.608, 0.766], [0.603, 0.750], [0.597, 0.736], [0.589, 0.721], [0.581, 0.707], [0.570, 0.694], [0.557, 0.682], [0.543, 0.670], [0.527, 0.660], [0.510, 0.652], [0.492, 0.646], [0.473, 0.643], [0.454, 0.641], [0.435, 0.640], [0.416, 0.640], [0.397, 0.641], [0.378, 0.644], [0.360, 0.649], [0.343, 0.656], [0.328, 0.666], [0.313, 0.676], [0.300, 0.688], [0.288, 0.700], [0.278, 0.713], [0.268, 0.727], [0.260, 0.742], [0.253, 0.759], [0.247, 0.778], [0.242, 0.798], [0.240, 0.815], [0.240, 0.830], [0.243, 0.844], [0.248, 0.857], [0.253, 0.869], [0.260, 0.880], [0.268, 0.890], [0.277, 0.899], [0.287, 0.906], [0.298, 0.911], [0.311, 0.914], [0.324, 0.915], [0.338, 0.915], [0.353, 0.913], [0.369, 0.910], [0.385, 0.906], [0.400, 0.900], [0.413, 0.893], [0.426, 0.884], [0.437, 0.873], [0.447, 0.862], [0.457, 0.849], [0.465, 0.833], [0.472, 0.818], [0.477, 0.804], [0.479, 0.792], [0.478, 0.781], [0.475, 0.771], [0.472, 0.762], [0.468, 0.754], [0.463, 0.747], [0.458, 0.740], [0.452, 0.735], [0.446, 0.731], [0.440, 0.728], [0.433, 0.726], [0.425, 0.725], [0.415, 0.725], [0.403, 0.725], [0.391, 0.726], [0.380, 0.729], [0.369, 0.734], [0.358, 0.740], [0.348, 0.747], [0.340, 0.754], [0.334, 0.762], [0.328, 0.771], [0.325, 0.780], [0.323, 0.788], [0.323, 0.796], [0.325, 0.803], [0.329, 0.809], [0.333, 0.815], [0.338, 0.820], [0.345, 0.824], [0.353, 0.827], [0.360, 0.828], [0.368, 0.828], [0.376, 0.826], [0.384, 0.823], [0.390, 0.819], [0.394, 0.812], [0.397, 0.803], [0.399, 0.794], [0.400, 0.788]] }]
+        note: { en: "The line follows the carved edge. After one full turn it is between 2 and 3.5 times farther from the centre.", uk: "Лінія йде за різьбленим краєм. За один повний оберт вона віддаляється від центра у 2–3,5 раза." }
+      - label: { en: Even, uk: Рівномірна }
+        image: edit:spirals/scroll-close
+        alt: { en: "The same scroll with an even spiral drawn from the same outer point to the same centre. It runs outside the carved edge on the left, over the dark groove and beyond it.", uk: "Той самий завиток, від тієї самої зовнішньої точки до того самого центра проведено рівномірну спіраль. Ліворуч вона йде за межами різьбленого краю, по темній борозні й далі за нею." }
+        draw: [{ path: [[0.618, 0.808], [0.623, 0.759], [0.616, 0.713], [0.599, 0.673], [0.573, 0.638], [0.539, 0.612], [0.498, 0.594], [0.453, 0.585], [0.406, 0.585], [0.359, 0.594], [0.315, 0.612], [0.274, 0.636], [0.239, 0.666], [0.211, 0.700], [0.191, 0.737], [0.180, 0.774], [0.177, 0.810], [0.183, 0.844], [0.197, 0.874], [0.217, 0.898], [0.243, 0.917], [0.273, 0.929], [0.306, 0.935], [0.340, 0.933], [0.373, 0.926], [0.404, 0.912], [0.432, 0.894], [0.456, 0.873], [0.474, 0.849], [0.486, 0.823], [0.493, 0.798], [0.493, 0.774], [0.488, 0.752], [0.477, 0.734], [0.463, 0.719], [0.445, 0.708], [0.426, 0.702], [0.405, 0.700], [0.384, 0.702], [0.364, 0.709], [0.346, 0.718], [0.331, 0.729], [0.319, 0.743], [0.311, 0.757], [0.306, 0.770], [0.305, 0.784], [0.307, 0.795], [0.312, 0.805], [0.319, 0.813], [0.327, 0.818], [0.336, 0.821], [0.346, 0.821], [0.355, 0.819], [0.362, 0.816], [0.368, 0.811], [0.373, 0.806], [0.375, 0.801], [0.376, 0.796], [0.374, 0.792]] }]
+        note: { en: "An even spiral with two turns. The distance between its turns stays the same, and it passes outside the carved edge.", uk: "Рівномірна спіраль на два оберти. Відстань між її витками однакова, і вона проходить за межами різьбленого краю." }
+      - label: { en: Golden, uk: Золота }
+        image: edit:spirals/scroll-close
+        alt: { en: "The same scroll with a golden spiral drawn from the same outer point. It cuts across the carved band on the left and is close to the centre after one turn.", uk: "Той самий завиток, від тієї самої зовнішньої точки проведено золоту спіраль. Ліворуч вона перетинає різьблену смугу й уже за один оберт опиняється біля центра." }
+        draw: [{ path: [[0.618, 0.808], [0.611, 0.760], [0.594, 0.720], [0.569, 0.688], [0.538, 0.664], [0.503, 0.648], [0.466, 0.641], [0.429, 0.641], [0.394, 0.648], [0.362, 0.660], [0.334, 0.677], [0.311, 0.696], [0.293, 0.718], [0.281, 0.740], [0.274, 0.761], [0.272, 0.781], [0.275, 0.799], [0.281, 0.815], [0.291, 0.827], [0.302, 0.836], [0.316, 0.842], [0.330, 0.845], [0.344, 0.845], [0.357, 0.842], [0.370, 0.837], [0.380, 0.831], [0.389, 0.824], [0.396, 0.816], [0.401, 0.807], [0.403, 0.799], [0.404, 0.791], [0.403, 0.784], [0.401, 0.779], [0.397, 0.774], [0.392, 0.770], [0.387, 0.768], [0.382, 0.767], [0.377, 0.767]] }]
+        note: { en: "A golden spiral. One turn takes it nearly seven times closer to the centre, so it cuts across the carving.", uk: "Золота спіраль. За один оберт вона стає майже в сім разів ближчою до центра, тому перетинає різьблення." }
+    edit: { en: "one crop. The drawn spirals are flattened into an oval, because the photo was taken from below.", uk: "обрізано один раз. Намальовані спіралі сплющено в овал, бо фото зроблено знизу." }
+    caption:
+      en: The lower left spiral of the same photo with three curves over it. The oval was fitted to the carving, so the drawn curves are approximate.
+      uk: Нижня ліва спіраль із того самого фото і три криві поверх неї. Овал підібрано за різьбленням, тому намальовані криві приблизні.
+  stairs:
+    kind: photo
+    image: day-in-bratislava/16-spiral-stairs
+    draw: [{ path: [[0.000, 0.532], [0.020, 0.483], [0.047, 0.421], [0.073, 0.372], [0.102, 0.328], [0.134, 0.287], [0.170, 0.249], [0.211, 0.209], [0.255, 0.172], [0.298, 0.140], [0.340, 0.112], [0.386, 0.088], [0.425, 0.070], [0.449, 0.063], [0.462, 0.061]] }, { point: [0.678, 0.47] }]
+    caption:
+      en: The line follows the outer edge of the stair, and the circle marks where the upper steps run together. The frame shows less than one turn, too little to tell the kind of curve.
+      uk: Лінія йде за зовнішнім краєм сходів, а кружок позначає місце, де сходяться верхні сходинки. У кадрі менше ніж один оберт, цього замало, щоб визначити вид кривої.
+sources:
+  - { name: "Spiral, Wikipedia", url: "https://en.wikipedia.org/wiki/Spiral" }
+  - { name: "Archimedean spiral, Wikipedia", url: "https://en.wikipedia.org/wiki/Archimedean_spiral" }
+  - { name: "Logarithmic spiral, Wikipedia", url: "https://en.wikipedia.org/wiki/Logarithmic_spiral" }
+  - { name: "Golden spiral, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_spiral" }
+  - { name: "Hyperbolic spiral, Wikipedia (the view along a spiral stair)", url: "https://en.wikipedia.org/wiki/Hyperbolic_spiral" }
+  - { name: "Spiral stairs, Wikipedia (spiral and helix)", url: "https://en.wikipedia.org/wiki/Spiral_stairs" }
+  - { name: "Volute, Wikipedia", url: "https://en.wikipedia.org/wiki/Volute" }
+  - { name: "Hübner and Goodarzi 2025, Scientific Reports: preferences for kinds of spirals, 118 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/" }
+  - { name: "Gjonbalaj and others 2021: the golden ratio, the golden spiral and the appeal of photos (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.47611/jsrhs.v10i1.1346" }

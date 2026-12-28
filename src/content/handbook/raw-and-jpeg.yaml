@@ -1,0 +1,35 @@
+title: { en: "RAW, JPEG and HEIF", uk: "RAW, JPEG і HEIF" }
+summary:
+  en: A RAW file keeps more data and needs developing. A JPEG is ready at once and leaves less room for changes.
+  uk: Файл RAW зберігає більше даних і потребує проявлення. JPEG готовий одразу, але лишає менше можливостей для змін.
+cover: tuscany/31-vespa
+related: [histogram-and-clipping, colour-space, white-balance-in-editing, export, picture-styles]
+figures:
+  two-files:
+    kind: steps
+    steps:
+      - image: shot:villa-under-clouds-darker
+        label: { en: JPEG from the camera, uk: JPEG з камери }
+        alt: { en: "A sunlit villa by a lake under heavy grey clouds. The colours are muted and warm, and the lawn, the path and the tree on the left are nearly black.", uk: "Освітлена сонцем вілла біля озера під важкими сірими хмарами. Кольори приглушені й теплі, а газон, доріжка й дерево ліворуч майже чорні." }
+      - image: edit:raw-and-jpeg/villa-jpeg-lighter
+        label: { en: JPEG brightened, uk: JPEG висвітлено }
+        alt: { en: "The JPEG made lighter. The lawn and the path are visible in dull colours, and most of the upper sky is plain white.", uk: "Висвітлений JPEG. Газон і доріжку видно, їхні кольори тьмяні, а вгорі небо здебільшого суцільно біле." }
+      - image: shot:villa-in-storm-light-raw
+        label: { en: RAW developed, uk: RAW проявлено }
+        alt: { en: "The RAW file of the same shot. The clouds are blue-grey and the grass is a stronger green, but the lawn, the path and the tree are again very dark.", uk: "Файл RAW того самого кадру. Хмари сіро-сині, трава насиченіше зелена, але газон, доріжка й дерево знову дуже темні." }
+      - image: shot:villa-in-storm-light-raw-lighter
+        label: { en: RAW brightened, uk: RAW висвітлено }
+        alt: { en: "The RAW file developed lighter. The grass is bright green, the branches of the tree stand out, and pale clouds still show at the top.", uk: "Файл RAW, проявлений світліше. Трава яскраво-зелена, гілки дерева добре видно, а вгорі ще помітні бліді хмари." }
+    edit: { en: "the JPEG was made two stops brighter, four times the light.", uk: "JPEG зроблено на два ступені світлішим, це вчетверо більше світла." }
+    caption:
+      en: One shot, saved by the camera as two files. The colours differ because the camera's own colour settings are mixed into the JPEG, and the program that developed the RAW did not apply them. Both brightened versions were set two stops brighter. The JPEG got just that, and about a fifth of it turned plain white. The RAW program does more by itself. In it the lawn and the path came out about 2.6 stops brighter, and the brightest parts were softened. So the differences on the ground and in the sky do not come from the files alone.
+      uk: Один кадр, який камера зберегла у двох файлах. Кольори різні, бо в JPEG уже вмішані налаштування кольору камери, а програма, що проявила RAW, їх не застосувала. Для обох висвітлених версій задали на два ступені більше світла. JPEG стільки й отримав, і приблизно п’ята частина його стала суцільно білою. Програма для RAW ще дещо робить сама. У ній газон і доріжка стали світлішими приблизно на 2,6 ступеня, а найсвітліші місця пом’якшено. Тому різниця на землі й у небі залежить не лише від файлів.
+sources:
+  - { name: "Raw image format, Wikipedia", url: "https://en.wikipedia.org/wiki/Raw_image_format" }
+  - { name: "JPEG, Wikipedia", url: "https://en.wikipedia.org/wiki/JPEG" }
+  - { name: "High Efficiency Image File Format, Wikipedia", url: "https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format" }
+  - { name: "Sony a7 IV help guide: file format, RAW file type, JPEG/HEIF switch", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
+  - { name: "Fujifilm X-T5 manual: image quality settings", url: "https://fujifilm-dsc.com/en/manual/x-t5/menu_shooting/image_quality_setting/" }
+  - { name: "Nikon Z8 manual: image area, quality and size", url: "https://onlinemanual.nikonimglib.com/z8/en/image_area_quality_and_size_30.html" }
+  - { name: "Apple: about Apple ProRAW", url: "https://support.apple.com/en-us/119916" }
+  - { name: "Jin and others 2016: how many steps of JPEG quality people see, 50 pictures", url: "https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf" }

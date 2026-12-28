@@ -1,0 +1,56 @@
+title: { en: Where the camera focuses, uk: Де камера фокусується }
+summary:
+  en: A small point gives you control and asks for aim. A wide area is quick and lets the camera choose what to focus on.
+  uk: Мала точка дає контроль і вимагає точності. Широка зона працює швидко, але на чому фокусуватися, вирішує камера.
+cover: cote-d-azur/28-catamaran-slit
+related: [focus-modes, depth-of-field, manual-focus, subject-and-attention]
+figures:
+  swan:
+    kind: steps
+    steps:
+      - label: { en: Point, uk: Точка }
+        image: geneva/02-swan-under-footbridge
+        alt: { en: "A white swan on dark water beside a mesh footbridge. A small box is drawn around the head of the swan.", uk: "Білий лебідь на темній воді біля сітчастого містка. Навколо голови лебедя намальовано малу рамку." }
+        draw: [{ box: [0.265, 0.488, 0.05, 0.09] }]
+        note: { en: "The head and a little of the neck are inside. A small slip puts the box on the wall or on the water.", uk: "Усередині голова й трохи шиї. Від малого зсуву рамка опиниться на стіні або на воді." }
+      - label: { en: Zone, uk: Зона }
+        image: geneva/02-swan-under-footbridge
+        alt: { en: "The same photo with a medium box that holds the whole swan, some water and a part of the wall.", uk: "Те саме фото із середньою рамкою, у якій увесь лебідь, трохи води й частина стіни." }
+        draw: [{ box: [0.2, 0.43, 0.3, 0.32] }]
+        note: { en: "The whole bird fits in, with some wall and water. The camera picks the spot inside.", uk: "Уміщується весь птах, трохи стіни й води. Місце всередині вибирає камера." }
+      - label: { en: Wide area, uk: Широка зона }
+        image: geneva/02-swan-under-footbridge
+        alt: { en: "The same photo with a box around almost the whole frame. The swan, the wall, the water and the mesh are all inside.", uk: "Те саме фото з рамкою майже на весь кадр. Усередині й лебідь, і стіна, і вода, і сітка." }
+        draw: [{ box: [0.03, 0.04, 0.94, 0.92] }]
+        note: { en: "The bird, the wall and the mesh of the bridge are all possible targets.", uk: "Птах, стіна й сітка містка можуть стати ціллю." }
+    caption:
+      en: Three sizes of focus area, drawn for this article. They do not show where the camera focused when the photo was taken.
+      uk: Три розміри зони фокусування, намальовані для цієї статті. Вони не показують, де камера фокусувалася під час зйомки.
+  slit:
+    kind: photo
+    image: cote-d-azur/28-catamaran-slit
+    draw: [{ box: [0.425, 0.525, 0.105, 0.08] }]
+    caption:
+      en: A far boat between two near walls. A small area on the boat leaves the walls out. An area over the whole frame would hold both, and the camera would have to choose.
+      uk: Далекий човен між двома близькими стінами. Мала зона на човні лишає стіни поза увагою. У зоні на весь кадр були б і стіни, і човен, і вибирати довелося б камері.
+  steamer:
+    kind: pair
+    items:
+      - image: shot:steamer-out-of-focus
+        label: { en: Point on the sky, uk: Точка на небі }
+      - image: shot:steamer-in-focus
+        label: { en: Point on the ship, uk: Точка на пароплаві }
+    caption:
+      en: Two photos taken nine seconds apart with the same settings. The camera recorded where its focus point was, in the first on plain sky at the upper left, in the second on the ship. The first came out blurred all over. The framing moved a little.
+      uk: Два фото, зроблені з різницею в дев’ять секунд з однаковими налаштуваннями. Камера записала, де була точка фокусування, на першому на рівному небі вгорі ліворуч, на другому на пароплаві. Перше вийшло розмитим повністю. Кадр трохи змістився.
+  cat:
+    kind: photo
+    image: cote-d-azur/13-cat-on-wall
+    caption:
+      en: Only the upper part of a dark head shows above the wall, and the eyes are hard to make out. Partly hidden subjects and dark ones are both on a maker's list of what its camera may fail to detect.
+      uk: Над стіною видно лише верхню частину темної голови, а очі ледве помітні. Частково закриті й темні об’єкти є в переліку виробника серед того, що його камера може не розпізнати.
+sources:
+  - { name: "Canon EOS R6 Mark II manual: selecting the AF area", url: "https://cam.start.canon/en/C012/manual/html/UG-05_AF-Drive_0060.html" }
+  - { name: "Fujifilm X-T3 manual: autofocus options", url: "https://fujifilm-dsc.com/en/manual/x-t3/taking_photo/autofocus/index.html" }
+  - { name: "Sony A7 IV help guide: focus area", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
+  - { name: "Apple: camera tools on iPhone", url: "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios" }

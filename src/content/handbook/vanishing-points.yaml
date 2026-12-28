@@ -1,0 +1,76 @@
+title: { en: Perspective and vanishing points, uk: Перспектива і точки сходу }
+summary:
+  en: Lines that are parallel in the scene seem to meet far away. The meeting point can be inside the frame or outside it.
+  uk: Лінії, паралельні насправді, на фото ніби сходяться вдалині. Точка, де вони сходяться, може бути в кадрі або за його межами.
+cover: rome/25-street-to-colosseum
+related: [leading-lines, converging-verticals, distance-and-focal-length, camera-height, layers-and-depth, shapes]
+figures:
+  street:
+    kind: photo
+    image: rome/25-street-to-colosseum
+    draw: [{ line: [0.295, 0.217, 0.459, 0.867] }, { line: [0.01, 0.262, 0.459, 0.867] }, { line: [0.706, 0.173, 0.459, 0.867] }, { line: [0.724, 0.412, 0.459, 0.867] }, { point: [0.459, 0.867] }]
+    caption:
+      en: Four lines follow roof edges, a window ledge and a row of stones on both sides of the street. They meet on the lower part of the Colosseum, 87 percent of the way down the frame.
+      uk: Чотири лінії йдуть уздовж країв дахів, підвіконня й ряду каменів з обох боків вулиці. Вони сходяться на нижній частині Колізею, на 87 відсотках висоти кадру, якщо рахувати згори.
+  courtyard:
+    kind: photo
+    image: dolomites-venice-milan/19-sforza-courtyard
+    draw:
+      - line: [0.135, 0.086, 0.743, 0.686]
+      - line: [0, 0.267, 0.743, 0.686]
+      - line: [0, 0.374, 0.743, 0.686]
+      - line: [0.825, 0, 0.743, 0.686]
+      - line: [0.921, 0, 0.743, 0.686]
+      - line: [0.999, 0.759, 0.743, 0.686]
+      - point: [0.743, 0.686]
+      - { line: [0.787, 0.215, 0, 0.292], dash: true }
+      - { line: [0.8, 0.397, 0, 0.435], dash: true }
+      - { line: [0.782, 0.476, 0, 0.496], dash: true }
+    caption:
+      en: The edges of the left and right walls meet at one point under the last arch on the right. The dashed lines follow the back wall. They come together so slowly that they would meet roughly three frame widths to the left of the photo.
+      uk: Краї лівої і правої стін сходяться в одній точці під останньою аркою праворуч. Штрихові лінії йдуть уздовж задньої стіни. Вони зближуються так повільно, що зійшлися б ліворуч від фото, на відстані приблизно трьох його ширин.
+  roofs:
+    kind: pair
+    items:
+      - image: shot:rooftops-wide
+        label: { en: Camera turned to the left, uk: Камеру повернуто ліворуч }
+        alt: { en: "Old roofs seen from high up, with a long church roof on the left. Two lines, along the gutter of the church and the gutter of the house across the lane, meet right of the middle, on a distant block of flats.", uk: "Старі дахи згори, ліворуч довгий дах церкви. Дві лінії, уздовж ринви церкви й ринви будинку через провулок, сходяться праворуч від середини, на далекому багатоповерховому будинку." }
+        draw: [{ line: [0.0351, 0.923, 0.585, 0.41] }, { line: [0.6513, 0.9993, 0.585, 0.41] }, { point: [0.585, 0.41] }]
+        note: { en: "The point is at 59 percent of the width.", uk: "Точка стоїть на 59 відсотках ширини." }
+      - image: shot:old-roofs-short-time
+        label: { en: Camera turned to the right, uk: Камеру повернуто праворуч }
+        alt: { en: "The same roofs, with less of the church and more of the city on the right. The same two lines meet on the same distant block of flats, now left of the middle.", uk: "Ті самі дахи, церкви видно менше, а міста праворуч більше. Ті самі дві лінії сходяться на тому самому далекому будинку, тепер ліворуч від середини." }
+        draw: [{ line: [0, 0.6787, 0.355, 0.344] }, { line: [0.4463, 0.9601, 0.355, 0.344] }, { point: [0.355, 0.344] }]
+        note: { en: "The point is at 36 percent of the width.", uk: "Точка стоїть на 36 відсотках ширини." }
+    caption:
+      en: Two photos from almost the same spot at one focal length. The lines follow the roof gutters on both sides of a lane and meet on the same distant building. The second photo also points a little lower, so the point sits higher in it, and it is slightly darker.
+      uk: Два фото майже з одного місця з однаковою фокусною відстанню. Лінії йдуть уздовж ринв обабіч провулка й сходяться на тому самому далекому будинку. На другому фото камера дивиться ще й трохи нижче, тому точка в ньому стоїть вище, і воно трохи темніше.
+  tower:
+    kind: photo
+    image: shot:forest-below-the-tower
+    draw:
+      - line: [0, 0.612, 0.251, 1]
+      - line: [0, 0.057, 0.352, 1]
+      - line: [0.157, 0, 0.41, 1]
+      - line: [0.463, 0, 0.492, 1]
+      - line: [0.557, 0, 0.522, 1]
+      - line: [0.871, 0, 0.608, 1]
+      - line: [1, 0.172, 0.672, 1]
+    caption:
+      en: The camera points steeply down from a high platform. Seven lines follow the upright bars around it. Extended further, they would meet near the middle of the width, below the photo, at a distance of about 40 percent of its height.
+      uk: Камера спрямована круто вниз із високої платформи. Сім ліній ідуть уздовж вертикальних прутів навколо неї. Якби їх продовжити, вони зійшлися б біля середини ширини, нижче від фото, на відстані близько 40 відсотків його висоти.
+  windows:
+    kind: photo
+    image: edit:vanishing-points/courtyard-windows
+    alt: { en: "An enlarged corner of the courtyard with two arched brick windows in boxes. The box on the left wall is tall and narrow, the box on the back wall is shorter and wider.", uk: "Збільшений кут подвір’я з двома арковими цегляними вікнами в рамках. Рамка на лівій стіні висока й вузька, рамка на задній стіні нижча й ширша." }
+    draw: [{ box: [0.071, 0.117, 0.146, 0.49] }, { box: [0.557, 0.38, 0.177, 0.393] }]
+    edit: { en: "a small part of the courtyard photo, cropped out.", uk: "вирізано невелику частину фото з подвір’ям." }
+    caption:
+      en: Two windows of a similar design. The left one is on the wall that runs away from the camera. In the photo it is taller than the other and still narrower. Their real sizes were not measured.
+      uk: Два вікна схожої будови. Ліве розташоване на стіні, що віддаляється від камери. На фото воно вище за друге, але вужче. Їхніх справжніх розмірів не вимірювали.
+sources:
+  - { name: "Vanishing point, Wikipedia", url: "https://en.wikipedia.org/wiki/Vanishing_point" }
+  - { name: "Perspective (graphical), Wikipedia", url: "https://en.wikipedia.org/wiki/Perspective_(graphical)" }
+  - { name: "Perspective distortion, Wikipedia", url: "https://en.wikipedia.org/wiki/Perspective_distortion" }
+  - { name: "Borji, Feng and Lu 2015: Vanishing point attracts eye movements in scene free-viewing, 115 photos", url: "https://ar5iv.labs.arxiv.org/html/1505.03578" }
+  - { name: "Borji and Feng 2015, withdrawn by its author in 2016: Vanishing point attracts gaze", url: "https://arxiv.org/abs/1512.01722" }

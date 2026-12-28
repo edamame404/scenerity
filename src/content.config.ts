@@ -60,4 +60,34 @@ const series = defineCollection({ loader: glob({ pattern: '**/*.json', base: './
 // the Collages page (/collages/) is one album of its own, kept apart from the photo series
 const collages = defineCollection({ loader: glob({ pattern: '**/*.json', base: './src/content/collages' }), schema: album });
 
-export const collections = { thoughts, thoughtsUk, series, collages };
+
+// the handbook: <slug>.yaml holds an article's data and sample figures, en/<slug>.md and uk/<slug>.md its text (see src/content/handbook/README.md)
+const both = z.object({ en: z.string(), uk: z.string() });
+const xy = z.tuple([z.number(), z.number()]), four = z.tuple([z.number(), z.number(), z.number(), z.number()]);
+const shapes = z.array(z.union([
+	z.string(),
+	z.strictObject({ line: four, dash: z.boolean().optional() }), z.strictObject({ path: z.array(xy).min(2), dash: z.boolean().optional() }),
+	z.strictObject({ point: xy }), z.strictObject({ box: four }), z.strictObject({ window: four }),
+]));
+const shot = z.strictObject({ image: z.string(), alt: both.optional(), label: both.optional(), note: both.optional(), draw: shapes.optional() });
+const figure = z.discriminatedUnion('kind', [
+	z.strictObject({ kind: z.literal('photo'), ...shot.omit({ label: true, note: true }).shape, caption: both, edit: both.optional() }),
+	z.strictObject({ kind: z.literal('pair'), items: z.array(shot).length(2), caption: both, edit: both.optional() }),
+	z.strictObject({ kind: z.literal('steps'), steps: z.array(shot.extend({ label: both })).min(2), caption: both, edit: both.optional() }),
+	z.strictObject({ kind: z.literal('compare'), before: shot, after: shot, caption: both, edit: both.optional() }),
+	z.strictObject({ kind: z.literal('turn'), image: z.string(), alt: both.optional(), max: z.number().max(45), draw: shapes.optional(), caption: both, edit: both }),
+]).refine((f) => f.edit || !JSON.stringify(f).includes('"edit:'), 'a figure with an edited sample needs `edit`: what was changed, in both languages');
+const handbook = defineCollection({
+	loader: glob({ pattern: '*.yaml', base: './src/content/handbook' }),
+	schema: z.strictObject({
+		draft: z.boolean().default(false),
+		title: both, summary: both,
+		cover: z.string(),
+		related: z.array(z.string()).default([]),
+		figures: z.record(z.string(), figure),
+		sources: z.array(z.strictObject({ name: z.string(), url: z.url() })).default([]),
+	}),
+});
+const handbookText = defineCollection({ loader: glob({ pattern: '{en,uk}/*.md', base: './src/content/handbook' }), schema: z.object({}) });
+
+export const collections = { thoughts, thoughtsUk, series, collages, handbook, handbookText };

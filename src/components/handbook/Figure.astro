@@ -1,0 +1,77 @@
+---
+// A sample figure of the handbook. Kinds: photo, pair, steps (choose a version), compare (before and after), turn (turn the photo).
+// Everything has a sensible still state without scripts; src/lib/handbook-figures.ts adds the moving parts.
+import Pic from './Pic.astro';
+import { getEntry, type CollectionEntry } from 'astro:content';
+import { langOf, href } from '../../i18n';
+import { albumWords, photoWords } from '../../album-words';
+import { orderPhotos, photoMeta } from '../../lib';
+import { hbLang, hbWords, picture, settingsOf, type Shape } from '../../lib/handbook';
+interface Props { id: string; figure: CollectionEntry<'handbook'>['data']['figures'][string]; eager?: boolean }
+const { id, figure: f, eager = false } = Astro.props;
+const page = langOf(Astro.url.pathname), lang = hbLang(page), W = hbWords(page);
+const shots: { image: string; draw?: Shape[]; label?: { en: string; uk: string } }[] = f.kind === 'pair' ? f.items : f.kind === 'steps' ? f.steps : f.kind === 'compare' ? [f.before, f.after] : [f];
+const drawn = shots.some((s) => s.draw?.length);
+const at = 50;   // where the border of a comparison starts, in percent
+const ratio = (ref: string) => { const p = picture(ref); return p.w / p.h; };
+if (f.kind === 'compare' && Math.abs(ratio(f.before.image) - ratio(f.after.image)) > 0.01) throw new Error(`Handbook figure "${id}": both versions of a comparison need the same shape`);
+// who took what with what: the album says the camera, the lens and the film, the file says the settings if it kept them
+const all = await Promise.all([...new Set(shots.map((s) => picture(s.image).photo))].map(async (ref) => {
+	const read = settingsOf(ref), s = read?.aperture ? read : undefined;
+	const mm = lang === 'uk' ? 'мм' : 'mm', sec = lang === 'uk' ? 'с' : 's';
+	const values = s ? [s.aperture, s.shutter && `${s.shutter} ${sec}`, s.iso && `ISO ${s.iso}`, s.focal && `${s.focal} ${mm}${s.focal35 ? ` (${W.eq(s.focal35)})` : ''}`, s.compensation && W.ev(`${s.compensation > 0 ? '+' : '−'}${Math.abs(s.compensation)}`.replace('.', lang === 'uk' ? ',' : '.'))] : [read ? W.noSettings : W.unknown];
+	// a camera file that is in no album: its settings alone, after the names its versions have in this figure
+	if (ref.startsWith('shot:')) return { url: '', album: '', caption: shots.flatMap((x, i) => (picture(x.image).photo === ref ? [x.label?.[lang] ?? (f.kind === 'compare' ? [W.before, W.after][i] : '')] : [])).filter(Boolean).join(', '), gear: values.filter(Boolean).join(', ') + (read?.raw ? `. ${W.raw}` : '') };
+	const [album, file] = ref.split('/');
+	const entry = (await getEntry('series', album))!, p = entry.data.photos.find((x) => x.file === file)!, m = photoMeta(entry.data, p);
+	return {
+		caption: photoWords(lang, album, p).caption, album: albumWords(lang, entry).title,
+		url: href(lang, `/street-photography/${album}/#${orderPhotos(album, entry.data.photos).findIndex((x) => x.file === file) + 1}`),
+		gear: [m.camera.join(', '), ...(s ? [] : [m.lenses.length === 1 ? m.lenses[0] : '']), m.film.length === 1 ? m.film[0] : '', ...values].filter(Boolean).join(', '),
+	};
+}));
+// versions of one shot with the same settings share a line
+const same = (p: (typeof all)[number]) => all.filter((q) => !q.url && q.gear === p.gear);
+const photos = all.filter((p) => p.url || same(p)[0] === p).map((p) => (p.url ? p : { ...p, caption: same(p).map((q) => q.caption).filter(Boolean).join(', ') }));
+---
+<figure class:list={['hb-fig', `is-${f.kind}`]} data-hb={f.kind} id={`fig-${id}`}>
+	{(f.kind === 'photo') && <Pic image={f.image} alt={f.alt} draw={f.draw} eager={eager} />}
+	{f.kind === 'pair' && (
+		<div class="hb-pair" style={`grid-template-columns:${f.items.map((s) => `minmax(0, ${ratio(s.image).toFixed(4)}fr)`).join(' ')}`}>
+			{f.items.map((s) => <div><Pic image={s.image} alt={s.alt} draw={s.draw} eager={eager} sizes="(max-width: 960px) 60vw, 560px" />{s.label && <span class="hb-tag">{s.label[lang]}</span>}{s.note && <span class="hb-note">{s.note[lang]}</span>}</div>)}
+		</div>
+	)}
+	{f.kind === 'steps' && (
+		<>
+			<fieldset class="hb-steps">
+				<legend>{W.pick}</legend>
+				{f.steps.map((s, i) => <label class="hb-chip"><input type="radio" name={`hb-${id}`} value={i} checked={i === 0} />{s.label[lang]}</label>)}
+			</fieldset>
+			{f.steps.map((s) => <div class="hb-step"><Pic image={s.image} alt={s.alt} draw={s.draw} eager={eager} />{s.note && <span class="hb-note">{s.note[lang]}</span>}</div>)}
+		</>
+	)}
+	{f.kind === 'compare' && (
+		<>
+			<div class="hb-compare" style={`--at:${at}%;--r:${ratio(f.before.image).toFixed(4)}`}>
+				<Pic image={f.before.image} alt={f.before.alt} draw={f.before.draw} eager={eager} />
+				<div class="hb-after"><Pic image={f.after.image} alt={f.after.alt} draw={f.after.draw} eager={eager} /></div>
+				<span class="hb-tag at-left" aria-hidden="true">{(f.before.label?.[lang]) ?? W.before}</span>
+				<span class="hb-tag at-right" aria-hidden="true">{(f.after.label?.[lang]) ?? W.after}</span>
+				<span class="hb-edge" aria-hidden="true"></span>
+			</div>
+			<label class="hb-range"><span>{f.before.label?.[lang] ?? W.before} / {f.after.label?.[lang] ?? W.after}</span><input type="range" min="0" max="100" step="1" value={at} aria-label={`${W.slide}: ${f.before.label?.[lang] ?? W.before}, ${f.after.label?.[lang] ?? W.after}`} data-say={W.shown(-1)} /></label>
+		</>
+	)}
+	{f.kind === 'turn' && (
+		<>
+			<div class="hb-turn"><Pic image={f.image} alt={f.alt} draw={f.draw} eager={eager} /></div>
+			<div class="hb-range"><label><span>{W.angle}</span><input type="range" min={-f.max} max={f.max} step="0.5" value="0" data-say={W.deg('{a}', '{k}')} /></label><output>{W.deg('0', '100')}</output><button type="button" class="hb-chip">{W.reset}</button></div>
+		</>
+	)}
+	{drawn && <label class="hb-lines"><input type="checkbox" checked />{W.lines}</label>}
+	<figcaption>
+		<p>{f.caption[lang]}</p>
+		{(f.edit || drawn) && <p class="hb-made">{f.edit && `${W.edited} ${f.edit[lang]}`}{f.edit && drawn && ' '}{drawn && W.drawn}</p>}
+		{photos.map((p) => <p class="hb-meta">{p.url ? <><a href={p.url}>{p.caption}</a>. </> : photos.length > 1 && p.caption && `${p.caption}: `}{p.gear}.</p>)}
+	</figcaption>
+</figure>

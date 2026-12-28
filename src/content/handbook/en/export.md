@@ -1,0 +1,55 @@
+## What it is
+
+When you finish editing, the program writes a new file for others to see (export). You choose how many pixels it has, how tightly it is packed and its file type. One photo can have a small copy for a message and a large one for paper.
+
+## What changes when you change it
+
+**Size in pixels.** Fewer pixels make a lighter file and leave less detail. On a small screen the loss may not show. It shows when the copy is enlarged or printed.
+
+[[size]]
+
+**Quality.** Most programs have a number for how tightly a JPEG is packed. The published photo of the palm leaf below, 1818 pixels wide, was saved three times for this article:
+
+- quality 95: 1074 KB
+- quality 80: 478 KB
+- quality 10: 84 KB
+
+At 10, small squares covered the wall behind the leaf. The manual of the darktable program keeps 95 for archives and printing, and suggests 90 for the web.
+
+The same number gives different files for different photos.
+
+[[weight]]
+
+**File type.** JPEG opens almost everywhere and throws some detail away. PNG keeps every pixel, and the leaf took 3981 KB in it. WebP and AVIF are often smaller than JPEG at a similar look. Older programs may not open them.
+
+**Colour.** Many screens are set up for the sRGB range of colours. A file saved in [a wider one](handbook:colour-space) can look different in a program that ignores this.
+
+## Size on paper
+
+Pixels per inch (ppi, often called dpi) tie paper size and pixels together. Divide the pixels by that number to get inches. A photo 3000 pixels wide gives 10 inches, about 25 cm, at 300 per inch. At 150 it gives 20 inches, about 51 cm.
+
+Changing only this number in the file does not add or remove pixels. A big print on a wall is seen from further away, so it can manage with fewer per inch than a small one in the hand.
+
+## Sharpness and light on paper
+
+Ink spreads a little on paper, so a print can look softer than the screen. A paper maker, PermaJet, writes that matt paper can need more [sharpening](handbook:sharpening) than glossy. It advises setting the size first, then sharpening.
+
+A screen gives off light, and paper only reflects it. If the screen is very bright while you edit, the print can come out dark.
+
+[[darker]]
+
+## What it costs
+
+- Detail lost in a small or tightly packed copy does not come back when you enlarge it.
+- Each new save of a JPEG can lose a little more. A large file takes longer to send and open.
+- The place where the photo was taken can travel [inside the file](handbook:photo-data). An iPhone includes it when you share a photo, unless you turn Location off under Options.
+
+## What studies found
+
+In one test more than 150 people compared JPEG copies of 50 pictures, saved at every quality from 1 to 100. For most pictures they noticed only 4 to 7 drops in quality along the whole range. More about this test is in [RAW and JPEG](handbook:raw-and-jpeg).
+
+## Things to try
+
+- Save one photo at quality 95, 80, 50 and 20. Compare the file sizes, then look at a plain sky and a thin branch at 100 percent.
+- Work out how large your favourite photo would be on paper at 300 and at 150 pixels per inch.
+- Before a large print, make a small one and look at it in the room where the large one will hang.

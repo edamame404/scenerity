@@ -1,0 +1,52 @@
+title: { en: Shutter speed and movement, uk: Витримка і рух }
+summary:
+  en: How long the camera collects light. A short time stops movement and takes in less light; a long time lets moving things smear.
+  uk: Як довго камера збирає світло. Коротка витримка зупиняє рух і бере менше світла, довга дає рухомим речам розмазатися.
+cover: tuscany/11-wing-mirror
+related: [exposure, camera-shake, long-exposure, shutter-type, burst-and-timer, aperture, iso]
+figures:
+  birds:
+    kind: pair
+    items:
+      - image: edit:shutter-speed/gull-close
+        alt: { en: "A close view of a white gull against a grey sky. The far wing is a soft smear without separate feathers, and the red feet have doubled edges. The eye and the beak are easier to make out.", uk: "Білий мартин зблизька на тлі сірого неба. Дальнє крило стало м’якою смугою без окремих пір’їн, а краї червоних лап подвоєні. Око й дзьоб розрізнити легше." }
+        label: { en: Longer time, uk: Довша витримка }
+      - image: edit:shutter-speed/pigeon-close
+        alt: { en: "A close view of a pigeon in flight with both wings raised. The separate feathers at the edge of the dark wing can be counted.", uk: "Голуб зблизька у польоті з піднятими крилами. Окремі пір’їни на краю темного крила можна порахувати." }
+        label: { en: Shorter time, uk: Коротша витримка }
+    edit: { en: "small parts cut out of two photos; light and colour were not touched.", uk: "вирізано невеликі частини двох фото; світло й колір не змінено." }
+    caption:
+      en: The time on the left is 47 times longer than on the right. The tip of a wing travels further than the body in the same time, so it smears first. These are two different birds at different distances, so the pair does not test the time alone.
+      uk: Витримка ліворуч у 47 разів довша, ніж праворуч. Кінчик крила за той самий час проходить більший шлях, ніж тіло, тому розмазується першим. Це два різні птахи на різній відстані, тож пара не перевіряє саму лише витримку.
+  pond:
+    kind: steps
+    steps:
+      - label: { en: 1/20 second, uk: 1/20 секунди }
+        image: shot:pond-shorter-time
+        alt: { en: "A dark pond with a red fish. Light reflected on the moving water is drawn as many thin, separate lines.", uk: "Темний ставок із червоною рибою. Світло на рухомій воді намальоване безліччю тонких окремих ліній." }
+        note: { en: "The light on the ripples is drawn as many thin lines.", uk: "Світло на брижах намальоване безліччю тонких ліній." }
+      - label: { en: 1/13 second, uk: 1/13 секунди }
+        image: shot:pond-middle-time
+        alt: { en: "The same pond, a little lighter. The lines of reflected light are wider and run together in places.", uk: "Той самий ставок, трохи світліший. Лінії відбитого світла ширші й місцями зливаються." }
+        note: { en: "The lines are wider and begin to run together.", uk: "Лінії ширші й починають зливатися." }
+      - label: { en: 1/4 second, uk: 1/4 секунди }
+        image: shot:pond-longer-time
+        alt: { en: "The same pond, much lighter. The reflections have become white veils with fine loops at their edges. Yellow leaves on the right keep their outline.", uk: "Той самий ставок, набагато світліший. Відблиски стали білими серпанками з тонкими петлями по краях. Жовте листя праворуч зберігає обриси." }
+        note: { en: "The reflections have become white veils. The leaves on the right moved little and keep their outline.", uk: "Відблиски стали білими серпанками. Листя праворуч майже не рухалося й зберегло обриси." }
+    caption:
+      en: One pond, photographed three times within six seconds. Only the time was changed, so each photo is also lighter than the one before. The water, the fish and the framing moved a little between them.
+      uk: Один ставок, знятий тричі за шість секунд. Змінювалася лише витримка, тож кожне наступне фото ще й світліше. Вода, риби й межі кадру між знімками трохи змістилися.
+  mirror:
+    kind: photo
+    image: tuscany/11-wing-mirror
+    caption:
+      en: The camera rides along with the car, so the road and the wall on the right turn into streaks, while the mirror keeps its shape. The tree far away on the left moved less across the frame and is much clearer than the wall.
+      uk: Камера їде разом з автомобілем, тому дорога й стіна праворуч перетворилися на смуги, а дзеркало зберегло форму. Далеке дерево ліворуч менше зсунулося в кадрі, тож воно значно чіткіше за стіну.
+sources:
+  - { name: "Nikon School: teaching notes on shutter speed, blur and panning", url: "https://static.nikonusa.com/pdf/nikonschool/sat.pdf" }
+  - { name: "Panning, Wikipedia", url: "https://en.wikipedia.org/wiki/Panning_(camera)" }
+  - { name: "Intentional camera movement, Wikipedia", url: "https://en.wikipedia.org/wiki/Intentional_camera_movement" }
+  - { name: "Winawer, Huk and Boroditsky 2008: photographs of motion and the motion aftereffect", url: "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_huk_boroditsky2008.pdf" }
+  - { name: "Vaziri-Pashkam and Cavanagh 2008: blurred patterns and apparent speed, 3 people in the blur test", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2792706/" }
+  - { name: "Hacımusaoğlu and Cohn 2025: lines that show speed in drawings, three experiments", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11720975/" }
+  - { name: "Sharan and others 2013: motion blur in a racing game", url: "https://people.csail.mit.edu/lavanya/PDF/sharanetal13_MIG.pdf" }

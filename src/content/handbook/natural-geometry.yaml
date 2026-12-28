@@ -1,0 +1,54 @@
+title: { en: Fractals and the geometry of nature, uk: Фрактали та геометрія природи }
+summary:
+  en: Branches, clouds and seed heads repeat similar shapes at different sizes. In several studies people preferred a middle level of such detail, and one study found something else.
+  uk: Гілки, хмари й суцвіття повторюють схожі форми різного розміру. У кількох дослідженнях людям більше подобався середній рівень такої деталізації, а одне показало інше.
+cover: tuscany/21-fennel-sky
+related: [patterns, spirals, golden-spiral, golden-ratio, curves, negative-space]
+figures:
+  fennel:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: tuscany/21-fennel-sky
+        alt: { en: "Dry fennel against an evening sky. One thick stem divides into side stalks, and each ends in a round seed head. A box marks an area at the lower left with one small head near its middle and part of a larger one at its top.", uk: "Сухий фенхель на тлі вечірнього неба. Товсте стебло розходиться на бічні стебла, і кожне закінчується круглим суцвіттям із насінням. Рамка позначає ділянку внизу ліворуч, близько до її середини є невелике суцвіття, а вгорі частина більшого." }
+        draw: [{ box: [0.125, 0.61, 0.28, 0.28] }]
+        note: { en: "The stem divides into side stalks, and the side stalks end in seed heads. The box marks the part shown in the next step.", uk: "Стебло розходиться на бічні стебла, а ті закінчуються суцвіттями з насінням. Рамка позначає частину, показану на наступному кроці." }
+      - label: { en: One head, closer, uk: Одне суцвіття ближче }
+        image: edit:natural-geometry/fennel-one-head
+        alt: { en: "The same photo cropped to the marked part, with a larger head cut off by the upper edge. In the middle, thin stalks spread from the end of a side stalk, and each carries a small cluster of seeds. A box marks one cluster, above the middle.", uk: "Те саме фото, обрізане до позначеної частини, більше суцвіття зрізане верхнім краєм. Посередині від кінця бічного стебла розходяться тонкі стебельця, і кожне несе маленький пучок насіння. Рамка позначає один пучок, вище середини." }
+        draw: [{ box: [0.42, 0.3, 0.17, 0.125] }]
+        note: { en: "Thin stalks spread from one point. The small cluster in the box is again a fan of still thinner stalks, with a seed at the end of each.", uk: "Тонкі стебельця розходяться з однієї точки. Маленький пучок у рамці теж складається з віяла ще тонших стебелець із насінинами на кінцях." }
+    edit: { en: "one crop, same shape.", uk: "обрізано один раз, формат той самий." }
+    caption:
+      en: The same way of dividing at several sizes. After the smallest stalks come the seeds, and the repetition stops.
+      uk: Той самий спосіб розходитися в кількох розмірах. Після найтонших стебелець іде насіння, і повторення закінчується.
+  branches:
+    kind: photo
+    image: shot:bare-tree-with-coloured-shapes
+    caption:
+      en: The trunk divides into thick branches, and these divide again and again down to thin twigs. The coloured shapes were hung in the tree.
+      uk: Стовбур розходиться на товсті гілки, а ті розгалужуються знову й знову, аж до тонких гілочок. Кольорові фігури на дерево повісили.
+  agave:
+    kind: photo
+    image: cote-d-azur/06-agave
+    alt: { en: "An agave seen from the side, slightly from above. Drawn lines run from the closed bud at the bottom centre to the tips of five leaves, spread like a fan.", uk: "Агава збоку й трохи згори. Намальовані лінії йдуть від закритої бруньки внизу посередині до кінчиків п’яти листків, що розходяться віялом." }
+    draw:
+      - line: [0.495, 0.92, 0.04, 0.612]
+      - line: [0.495, 0.92, 0.183, 0.2]
+      - line: [0.495, 0.92, 0.522, 0.1]
+      - line: [0.495, 0.92, 0.73, 0.155]
+      - line: [0.495, 0.92, 0.99, 0.65]
+    caption:
+      en: The leaves spread from one centre, where the young ones are still folded together. From the side the angle between them cannot be measured, so this page does not say whether it is the golden one.
+      uk: Листки розходяться з одного центра, де молоді ще згорнуті разом. Збоку кут між ними не виміряти, тому ця сторінка не каже, чи він золотий.
+  shoots:
+    kind: photo
+    image: geneva/22-pollarded-tree
+    caption:
+      en: Thin shoots fan out from the end of a thick branch. Against the pale sky each line shows; to the right, in front of the autumn trees, they are harder to follow.
+      uk: Тонкі пагони віялом розходяться від кінця товстої гілки. На світлому небі видно кожну лінію, а праворуч, на тлі осінніх дерев, простежити їх важче.
+sources:
+  - { name: "Taylor, Spehar, Van Donkelaar and Hagerhall 2011, Frontiers in Human Neuroscience: review of studies on fractals", url: "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00060/full" }
+  - { name: "Bies and others 2016, Frontiers in Human Neuroscience: exact fractals, 42 and 18 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4873502" }
+  - { name: "Patterns in nature, Wikipedia", url: "https://en.wikipedia.org/wiki/Patterns_in_nature" }
+  - { name: "Golden angle, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_angle" }

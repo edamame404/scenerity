@@ -1,0 +1,44 @@
+title: { en: Exposure compensation, uk: Корекція експозиції }
+summary:
+  en: You ask the camera for a lighter or darker picture than it would make by itself. It pays for this with one of its other settings.
+  uk: Ви просите камеру зробити знімок світлішим або темнішим, ніж вона зробила б сама. За це вона змінює одне з інших налаштувань.
+cover: geneva/19-runner-at-the-colonnade
+related: [exposure, metering, exposure-modes, histogram-and-clipping, tone-sliders]
+figures:
+  villa:
+    kind: pair
+    items:
+      - image: shot:villa-under-clouds-darker
+        label: { en: Plus 1/3, uk: Плюс 1/3 }
+        note: { en: "The lawn is very dark.", uk: "Газон дуже темний." }
+      - image: shot:villa-under-clouds-lighter
+        label: { en: Plus 2/3, uk: Плюс 2/3 }
+        note: { en: "The grass and the leaves are easier to see.", uk: "Траву й листя видно краще." }
+    caption:
+      en: Two real photos, seconds apart. The second got about two thirds of a stop more light. Compensation asked for about half of that. The rest probably came from the camera's own measurement. The frame moved a little, and the first photo is also less sharp.
+      uk: Два справжні фото з різницею в кілька секунд. Друге отримало приблизно на дві третини ступеня більше світла. Приблизно половину цього додала корекція. Решту, ймовірно, дав вимір самої камери. Кадр трохи змістився, а перше фото ще й менш різке.
+  steps:
+    kind: steps
+    steps:
+      - label: { en: One stop darker, uk: На ступінь темніше }
+        image: edit:exposure-compensation/goal-minus-1
+        alt: { en: "A football goal in an autumn park, darker. The sky is an even grey, and the shadows under the trees are nearly black.", uk: "Футбольні ворота в осінньому парку, темніший варіант. Небо рівно сіре, а тіні під деревами майже чорні." }
+        note: { en: "The sky turns grey, and the shadows lose detail.", uk: "Небо сіріє, а тіні втрачають деталі." }
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/23-goal-in-the-park
+        alt: { en: "The goal in the park as published. The sky is pale, and the grass is a middle green.", uk: "Ворота в парку, як на сайті. Небо бліде, трава середньо-зелена." }
+      - label: { en: One stop lighter, uk: На ступінь світліше }
+        image: edit:exposure-compensation/goal-plus-1
+        alt: { en: "The same park, lighter. The sky is plain white, the grass is bright, and more shows in the dark bushes.", uk: "Той самий парк, світліший варіант. Небо суцільно біле, трава яскрава, а в темних кущах видно більше." }
+        note: { en: "More shows in the bushes, and about a tenth of the photo is almost pure white.", uk: "У кущах видно більше, а близько десятої частини фото стає майже чисто білою." }
+    edit: { en: "the light of the finished photo was halved or doubled.", uk: "світло готового фото зменшено або збільшено вдвічі." }
+    caption:
+      en: An imitation of one stop down and one stop up. In the camera, another time, opening or ISO would do this, and it could change movement, sharpness or noise too.
+      uk: Імітація корекції на ступінь униз і вгору. У камері це зробили б інша витримка, діафрагма чи ISO, а з ними могли б змінитися рух, різкість або шум.
+sources:
+  - { name: "Fujifilm X-T3 manual: exposure compensation", url: "https://fujifilm-dsc.com/en/manual/x-t3/taking_photo/exposure/index.html" }
+  - { name: "Canon EOS R6 Mark II manual: exposure compensation", url: "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-1_0080.html" }
+  - { name: "Canon EOS R6 Mark II manual: manual exposure and ISO Auto", url: "https://cam.start.canon/en/C012/manual/html/UG-03_CustomShooting_0060.html" }
+  - { name: "Apple: camera tools on iPhone", url: "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios" }
+  - { name: "Exposure compensation, Wikipedia", url: "https://en.wikipedia.org/wiki/Exposure_compensation" }
+  - { name: "Martin and others 2008: what people call too dark and too light, 24 people", url: "https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf" }

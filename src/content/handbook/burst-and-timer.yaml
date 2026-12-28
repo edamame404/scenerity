@@ -1,0 +1,34 @@
+title: { en: "One frame, a burst or a timer", uk: "Один кадр, серія чи таймер" }
+summary:
+  en: A burst gives more moments to choose from and more files to sort. A timer lets you let go of the camera.
+  uk: Серія дає більше моментів на вибір і більше файлів для перегляду. Таймер дає змогу відпустити камеру.
+cover: geneva/09-gull-taking-off
+related: [shutter-speed, focus-modes, camera-shake, several-frames]
+figures:
+  gull:
+    kind: pair
+    items:
+      - image: geneva/09-gull-taking-off
+        label: { en: First press, uk: Перше натискання }
+        note: { en: "The gull is just above the sign, and its whole head is in the frame.", uk: "Мартин трохи вище за вивіску, і вся голова в кадрі." }
+      - image: shot:gull-leaving-the-frame
+        label: { en: Second press, uk: Друге натискання }
+        note: { en: "The gull has reached the right edge, which cuts its beak and one wing.", uk: "Мартин уже біля правого краю, який перетинає дзьоб і одне крило." }
+    caption:
+      en: Two frames in a row, less than a second apart. The camera was set to one frame for each press, so this is no burst. The camera turned between them too, which moved the sign. The first is the album version and looks lighter; the second is straight from the camera.
+      uk: Два кадри поспіль, між ними менше секунди. Камеру було налаштовано на один кадр за натискання, тож це не серія. Між кадрами повернулася й камера, тому вивіска змістилася. Перший кадр узято з альбому, і він світліший; другий просто з камери.
+  sparrows:
+    kind: photo
+    image: geneva/13-sparrows-on-a-plate
+    caption:
+      en: Sparrows on a plate that someone left behind. Heads and tails turn from moment to moment, and two frames taken close together can differ. Whether this was one frame or part of a burst is not known.
+      uk: Горобці на залишеній тарілці. Голови й хвости щомиті повертаються, і навіть два сусідні кадри можуть відрізнятися. Чи це був один кадр, чи частина серії, невідомо.
+sources:
+  - { name: "Canon EOS R6 Mark II: specifications, burst speed and length", url: "https://cam.start.canon/en/C012/manual/html/UG-10_Reference_0100.html" }
+  - { name: "Nikon Z6III: specifications, release modes", url: "https://onlinemanual.nikonimglib.com/z6III/en/specifications_396.html" }
+  - { name: "Nikon Z6III manual: release mode", url: "https://onlinemanual.nikonimglib.com/z6III/en/release_mode_39.html" }
+  - { name: "OM System OM-1 Mark II manual: sequential shooting, focus fixed at the fastest speed", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/sequential_self-timer_shooting_111.html" }
+  - { name: "Fujifilm X-T3 manual: drive settings, pre-shot, self-timer, interval timer", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_shooting/shooting_setting/index.html" }
+  - { name: "Sony A7 IV help guide: remaining shots in a burst", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
+  - { name: "Apple: Burst mode on iPhone", url: "https://support.apple.com/guide/iphone/take-burst-mode-shots-ipha42c55cd0/ios" }
+  - { name: "White, Sutherland and Burton, 2017: Choosing face", url: "https://europepmc.org/article/MED/28470036" }

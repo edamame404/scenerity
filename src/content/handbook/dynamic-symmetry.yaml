@@ -1,0 +1,60 @@
+title: { en: Dynamic symmetry and the frame’s own slanting lines, uk: Динамічна симетрія та похилі лінії кадру }
+summary:
+  en: Lines drawn from the corners of the frame meet at places that change with its shape. The claims about its ancient origin have been discredited.
+  uk: Лінії, проведені з кутів кадру, перетинаються в точках, які залежать від його форми. Твердження про античне походження цього методу спростовано.
+cover: vienna/15-dragonfly
+related: [diagonal-method, golden-ratio, golden-spiral, rabatment, rule-of-thirds, aspect-ratio, angles]
+figures:
+  swan:
+    kind: steps
+    steps:
+      - label: { en: Two diagonals, uk: Дві діагоналі }
+        image: geneva/02-swan-under-footbridge
+        alt: { en: "A white swan on black water beside a footbridge, with the two lines from corner to corner. One of them runs through the swan's body, the other passes below the slanting footbridge.", uk: "Білий лебідь на чорній воді біля містка, поверх фото дві лінії з кута в кут. Одна проходить через тіло лебедя, друга йде нижче від похилого містка." }
+        draw: [diagonals]
+        note: { en: "The diagonals slant by 33.7 degrees. The top rail of the footbridge slants by about 31 and the lower edge of its railing by about 40.", uk: "Діагоналі нахилені на 33,7 градуса. Верхній поручень містка нахилений приблизно на 31, нижній край огорожі приблизно на 40." }
+      - label: { en: Dynamic symmetry, uk: Динамічна симетрія }
+        image: geneva/02-swan-under-footbridge
+        alt: { en: "The same photo with the diagonals and four steeper lines that meet them at right angles. The lower left crossing is on the swan, where its body meets the water.", uk: "Те саме фото з діагоналями і чотирма крутішими лініями, які перетинають їх під прямим кутом. Нижній лівий перетин лежить на лебеді, там, де тіло торкається води." }
+        draw: [diagonals, { line: [0, 0, 0.4444, 1] }, { line: [1, 1, 0.5556, 0] }, { line: [0, 1, 0.4444, 0] }, { line: [1, 0, 0.5556, 1] }, { point: [0.3077, 0.6923] }, { point: [0.6923, 0.3077] }, { point: [0.3077, 0.3077] }, { point: [0.6923, 0.6923] }]
+        note: { en: "Four more lines, one from each corner. The circles mark the four eyes. The lower left one is on the swan, at the waterline.", uk: "Ще чотири лінії, по одній з кожного кута. Кружечками позначено чотири «ока». Нижнє ліве лежить на лебеді, біля самої води." }
+      - label: { en: Harmonic armature, uk: Гармонічна арматура }
+        image: geneva/02-swan-under-footbridge
+        alt: { en: "The same photo under a dense net of 14 slanting lines between the corners and the middles of the sides. One of the marked crossings is on the lower part of the swan's body.", uk: "Те саме фото під густою сіткою з 14 похилих ліній між кутами й серединами сторін. Один із позначених перетинів лежить на нижній частині тіла лебедя." }
+        draw: [diagonals, { line: [0, 0, 0.5, 1] }, { line: [0, 0, 1, 0.5] }, { line: [1, 0, 0.5, 1] }, { line: [1, 0, 0, 0.5] }, { line: [0, 1, 0.5, 0] }, { line: [0, 1, 1, 0.5] }, { line: [1, 1, 0.5, 0] }, { line: [1, 1, 0, 0.5] }, { line: [0.5, 0, 1, 0.5] }, { line: [1, 0.5, 0.5, 1] }, { line: [0.5, 1, 0, 0.5] }, { line: [0, 0.5, 0.5, 0] }, { point: [0.3333, 0.6667] }, { point: [0.6667, 0.3333] }, { point: [0.3333, 0.3333] }, { point: [0.6667, 0.6667] }]
+        note: { en: "14 lines between the corners and the middles of the sides. The circles mark crossings that fall on the thirds.", uk: "14 ліній між кутами й серединами сторін. Кружечками позначено перетини, які припадають на третини." }
+    caption:
+      en: One photo under three sets of lines. In the second and in the third, a marked crossing falls on the swan.
+      uk: Одне фото під трьома наборами ліній. У другому і в третьому позначений перетин припадає на лебедя.
+  dragonfly:
+    kind: steps
+    steps:
+      - label: { en: "3:2", uk: "3:2" }
+        image: vienna/15-dragonfly
+        alt: { en: "A red dragonfly on a slanting wooden rail, with one diagonal rising to the right and two lines that cross it at right angles. The diagonal passes through the dragonfly. One marked crossing is on the wood, the other on the blurred reeds.", uk: "Червона бабка на похилому дерев’яному поручні, поверх фото діагональ, що піднімається праворуч, і дві лінії, які перетинають її під прямим кутом. Діагональ проходить через бабку. Один позначений перетин лежить на дереві, другий на розмитому очереті." }
+        draw: [{ line: [0, 1, 1, 0] }, { line: [0, 0, 0.4444, 1] }, { line: [1, 1, 0.5556, 0] }, { point: [0.3077, 0.6923] }, { point: [0.6923, 0.3077] }]
+        note: { en: "The photo as published. The eyes are 30.8 percent of the frame away from the sides.", uk: "Фото, як на сайті. «Очі» віддалені від країв на 30,8 відсотка кадру." }
+      - label: { en: "16:9", uk: "16:9" }
+        image: edit:dynamic-symmetry/dragonfly-16-9
+        alt: { en: "The same dragonfly in a lower frame. The diagonal lies flatter and still passes through the dragonfly, and the two marked crossings are closer to the corners.", uk: "Та сама бабка в нижчому кадрі. Діагональ положистіша і так само проходить через бабку, а два позначені перетини ближчі до кутів." }
+        draw: [{ line: [0, 1, 1, 0] }, { line: [0, 0, 0.3164, 1] }, { line: [1, 1, 0.6836, 0] }, { point: [0.2404, 0.7596] }, { point: [0.7596, 0.2404] }]
+        note: { en: "The eyes move out, to 24 percent from the sides.", uk: "«Очі» відходять до країв, на 24 відсотки від них." }
+      - label: { en: "1:1", uk: "1:1" }
+        image: edit:dynamic-symmetry/dragonfly-square
+        alt: { en: "The same dragonfly in a square. Only two lines are left, from corner to corner, and they cross in the middle of the frame, just above the dragonfly's body.", uk: "Та сама бабка у квадраті. Лишилися тільки дві лінії з кута в кут, вони перетинаються посередині кадру, трохи вище від тіла бабки." }
+        draw: [{ line: [0, 1, 1, 0] }, { line: [0, 0, 1, 1] }, { point: [0.5, 0.5] }]
+        note: { en: "The two shorter lines join into the second diagonal, and both eyes meet in the middle.", uk: "Дві коротші лінії зливаються у другу діагональ, і обидва «ока» сходяться посередині." }
+    edit: { en: "cropped to 16:9, which keeps 84 percent of the published photo, and to a square, which keeps two thirds.", uk: "обрізано до 16:9, лишається 84 відсотки опублікованого фото, і до квадрата, лишаються дві третини." }
+    caption:
+      en: The golden triangle in three frame shapes. The upper edge of the rail slants by about 25 degrees in all three, and the drawn lines turn as the frame changes.
+      uk: Золотий трикутник у трьох форматах. Верхній край поручня в усіх трьох нахилений приблизно на 25 градусів, а намальовані лінії повертаються разом зі зміною кадру.
+sources:
+  - { name: "Jay Hambidge, Wikipedia (Blake 1921, Carpenter 1921, Malone 1979, Quick)", url: "https://en.wikipedia.org/wiki/Jay_Hambidge" }
+  - { name: "Dynamic rectangle, Wikipedia", url: "https://en.wikipedia.org/wiki/Dynamic_rectangle" }
+  - { name: "Golden triangle (composition), Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_triangle_(composition)" }
+  - { name: "Karen Halbert 2025: Condensed dynamic symmetry appendix (reciprocals and eyes)", url: "https://karenhalbert.blogspot.com/2025/05/condensed-dynamic-symmetry-appendix-by.html" }
+  - { name: "Karen Halbert 2022: Armatures with examples from historic paintings (harmonic armature)", url: "https://karenhalbert.blogspot.com/2022/06/armature-examples.html" }
+  - { name: "Webiano: Dynamic symmetry (names of the two diagonals)", url: "https://webiano.digital/knowledge-base/photography/composition/dynamic-symmetry/" }
+  - { name: "Castellotti, Blini, Del Viva and Zaidi 2026: Dynamism in paintings and photographs (summary of a preprint)", url: "https://sciety.org/articles/activity/10.64898/2026.07.22.739875" }
+  - { name: "Apogee Photo: golden ratio compositions (quotes Cartier-Bresson)", url: "https://www.apogeephoto.com/richard-avedon-henri-cartier-bresson-and-golden-ratio-compositions/" }
+  - { name: "Ferg and others, 2011: preference judgment for dynamic symmetry (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.2190/em.29.2.f" }

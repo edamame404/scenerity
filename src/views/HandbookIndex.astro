@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import Tile from '../components/Tile.astro';
+import '../styles/handbook.css';
+import { langOf } from '../i18n';
+import { HANDBOOK_LANGS, handbookHref } from '../lib/handbook-langs';
+import { handbook, hbLang, hbWords, picture } from '../lib/handbook';
+const page = langOf(Astro.url.pathname), lang = hbLang(page), W = hbWords(page);
+const chapters = await handbook();
+---
+<Base title={W.title} description={W.desc} shadows={['fl']} langs={HANDBOOK_LANGS}>
+	<div class="wrap">
+		<div class="lab-head"><h1>{W.title}</h1><p>{W.line}</p></div>
+		<nav aria-label={W.chapters}>
+			<ul class="hb-jump">{chapters.map((c) => <li><a class="hb-chip" href={`#${c.id}`}>{c.title[lang]}</a></li>)}</ul>
+		</nav>
+		{chapters.map((c) => (
+			<section class="hb-chapter" id={c.id} aria-labelledby={`${c.id}-title`}>
+				<h2 id={`${c.id}-title`}>{c.title[lang]}</h2>
+				<p>{c.summary[lang]}</p>
+				<div class="grid">
+					{c.articles.map(({ slug, kind, entry }) => {
+						const cover = picture(entry.data.cover).photo, [album, file] = cover.startsWith('shot:') ? ['handbook/shots', cover.slice(5)] : cover.split('/');
+						return <Tile href={handbookHref(page, slug)} series={album} file={file} plain tag={W.kinds[kind]} title={entry.data.title[lang]} text={entry.data.summary[lang]} />;
+					})}
+				</div>
+			</section>
+		))}
+	</div>
+</Base>

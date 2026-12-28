@@ -1,0 +1,54 @@
+title: { en: "Level, upright and slanting lines", uk: "Горизонтальні, вертикальні й похилі лінії" }
+summary:
+  en: Lines that run level or upright are judged more exactly than slanting ones. In tests slanting arrangements looked less steady and more in motion.
+  uk: Горизонтальні й вертикальні лінії око оцінює точніше, ніж похилі. У дослідах похилі композиції здавалися менш стійкими й рухливішими.
+cover: day-in-bratislava/10-ufo-below
+related: [angles, level-and-tilt, leading-lines, curves, converging-verticals, vanishing-points]
+figures:
+  window:
+    kind: photo
+    image: vienna/32-paper-snowflake
+    draw: [{ line: [0.37, 0.916, 0.707, 0.917] }, { line: [0.368, 0.18, 0.703, 0.191] }, { line: [0.38, 0.199, 0.381, 0.878] }, { line: [0.555, 0.203, 0.557, 0.879] }]
+    caption:
+      en: The sill, the top of the frame and the uprights of the window lie within about 1.5 degrees of level or upright. The grooves in the wall repeat the level direction.
+      uk: Підвіконня, верх рами й вертикальні бруски вікна відхиляються від горизонталі чи вертикалі щонайбільше приблизно на 1,5 градуса. Борозни на стіні повторюють горизонтальний напрямок.
+  tower:
+    kind: photo
+    image: day-in-bratislava/10-ufo-below
+    draw: [{ line: [0.461, 0.379, 0.999, 0.906] }, { line: [0.336, 0.618, 0.481, 0.999] }, { line: [0.002, 0.927, 0.335, 0.618] }, { line: [0.006, 0.874, 0.319, 0.575] }]
+    caption:
+      en: The camera looks up, and nearly every line slants. The wide leg of the tower goes down to the right, the thin cables go down to the left.
+      uk: Камера дивиться вгору, і майже всі лінії похилі. Широка опора вежі спускається праворуч, тонкі троси спускаються ліворуч.
+  planks:
+    kind: photo
+    image: barcelona/27-boardwalk
+    draw: [{ line: [0, 0.042, 0.393, 0.039] }, { line: [0, 0.243, 0.402, 0.235] }, { line: [0, 0.45, 0.412, 0.437] }, { line: [0, 0.78, 0.433, 0.761] }, { path: [[0.393, 0], [0.4, 0.23], [0.412, 0.45], [0.438, 1]], dash: true }]
+    caption:
+      en: The gaps between the planks run almost parallel, from 0.3 degrees of slope at the top to 1.7 at the bottom. The edge of the boardwalk, the dashed line, crosses them.
+      uk: Щілини між дошками майже паралельні, їхній нахил зростає від 0,3 градуса вгорі до 1,7 унизу. Край настилу, штрихова лінія, перетинає їх.
+  steps:
+    kind: photo
+    image: day-in-bratislava/09-stairs
+    draw:
+      - path: [[0.295, 0.678], [0.295, 0.689], [0.337, 0.69], [0.337, 0.7], [0.383, 0.701], [0.383, 0.712], [0.432, 0.712], [0.432, 0.724], [0.485, 0.725], [0.485, 0.737], [0.535, 0.738], [0.535, 0.75], [0.591, 0.753], [0.591, 0.764], [0.65, 0.767], [0.65, 0.78], [0.715, 0.784], [0.715, 0.797], [0.784, 0.801], [0.784, 0.815], [0.856, 0.821], [0.856, 0.834], [0.933, 0.839], [0.933, 0.854]]
+    caption:
+      en: The edge of the shadow goes down the stairs as a zigzag of short level and upright pieces. Seen as a whole, it slants.
+      uk: Край тіні спускається сходами зигзагом із коротких горизонтальних і вертикальних відрізків. Загалом він похилий.
+  turned:
+    kind: pair
+    items:
+      - { image: vienna/32-paper-snowflake, label: { en: As published, uk: Як на сайті }, note: { en: "Level and upright lines, parallel to the edges of the frame.", uk: "Горизонтальні й вертикальні лінії, паралельні краям кадру." } }
+      - { image: "edit:straight-lines/window-turned-45", label: { en: "Turned by 45°", uk: "Повернуто на 45°" }, alt: { en: "The same window turned clockwise by 45 degrees and seen closer. The window frame and the grooves of the wall all run slantwise now.", uk: "Те саме вікно, повернуте за годинниковою стрілкою на 45 градусів і показане ближче. Рама вікна й борозни стіни тепер ідуть навскіс." }, note: { en: "The same lines, all slanting. About 32 percent of the published photo is left.", uk: "Ті самі лінії, усі похилі. Лишилося близько 32 відсотків опублікованого фото." } }
+    edit: { en: "turned clockwise by 45 degrees and cropped to the same shape.", uk: "повернуто за годинниковою стрілкою на 45 градусів і обрізано до того самого формату." }
+    caption:
+      en: One window in two directions. The study of Mondrian's paintings below compared pictures in a similar way.
+      uk: Одне вікно у двох напрямках. Схожим способом порівнювали картини в дослідженні про Мондріана, описаному нижче.
+sources:
+  - { name: "Oblique effect, Wikipedia", url: "https://en.wikipedia.org/wiki/Oblique_effect" }
+  - { name: "Essock and others 2003: slanting patterns seen best in natural content (abstract)", url: "https://europepmc.org/article/MED/12742103" }
+  - { name: "Latto, Brain and Kelly 2000: An oblique effect in aesthetics (abstract)", url: "https://journals.sagepub.com/doi/10.1068/p2352" }
+  - { name: "Castellotti, Blini, Del Viva and Zaidi 2026: Dynamism in paintings and photographs, 250 people (abstract of a preprint)", url: "https://sciety.org/articles/activity/10.64898/2026.07.22.739875" }
+  - { name: "Avrahami, Argaman and Weiss-Chasum 2004: The mysteries of the diagonal (abstract)", url: "https://link.springer.com/article/10.3758/BF03195007" }
+  - { name: "Bertamini and others 2016: curved, angular and straight lines", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975689" }
+  - { name: "Henry Poore 1903: Pictorial Composition", url: "https://gutenberg.org/cache/epub/26638/pg26638-images.html" }
+  - { name: "Composition (visual arts), Wikipedia", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }

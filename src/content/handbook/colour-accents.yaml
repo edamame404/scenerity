@@ -1,0 +1,51 @@
+title: { en: "Colour accents, warm and cool", uk: "Колірні акценти, теплі й холодні кольори" }
+summary:
+  en: A small patch of a different colour can stand out on a quiet background. This article is about its size, its strength, and whether it is warm or cool.
+  uk: Мала пляма іншого кольору може вирізнятися на спокійному тлі. Ця стаття про її розмір, силу і про те, теплий це колір чи холодний.
+cover: cote-d-azur/01-suitcase
+related: [colour-harmony, subject-and-attention, white-balance, colour-sliders, separation, black-and-white]
+figures:
+  suitcase:
+    kind: photo
+    image: cote-d-azur/01-suitcase
+    caption:
+      en: The red suitcase covers a little under 1 percent of the photo. The turquoise dress is a second, cool accent. Around them is mostly grey stone, with yellow walls and blue-grey slabs towards the edges.
+      uk: Червона валіза займає трохи менше ніж 1 відсоток фото. Бірюзова сукня стає другим акцентом, холодним. Навколо них здебільшого сірий камінь, а ближче до країв жовті стіни й сіро-блакитні плити.
+  leaf:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/07-leaf-on-water
+        alt: { en: "A small orange leaf in a wide frame of green water.", uk: "Малий помаранчевий листок у широкому кадрі зеленої води." }
+        note: { en: "The leaf covers about 0.2 percent of the frame.", uk: "Листок займає близько 0,2 відсотка кадру." }
+      - label: { en: Cropped, uk: Обрізано }
+        image: edit:colour-accents/leaf-closer
+        alt: { en: "The same leaf near the middle of a much tighter frame. Its points and folds can be seen, with green water on every side.", uk: "Той самий листок біля середини значно тіснішого кадру. Видно його зубці й згини, а з усіх боків зелена вода." }
+        note: { en: "The leaf covers about 2.3 percent.", uk: "Листок займає близько 2,3 відсотка." }
+    edit: { en: "cropped to 9 percent of the published photo; the colours were left as they are.", uk: "обрізано до 9 відсотків опублікованого фото, кольори лишилися такими, як були." }
+    caption:
+      en: One warm accent on cool green, with two shares of the frame.
+      uk: Один теплий акцент на холодному зеленому з двома частками кадру.
+  fondue:
+    kind: compare
+    before: { image: geneva/14-fondue, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:colour-accents/fondue-paler", label: { en: Paler, uk: Блідіше }, alt: { en: "The same table with much weaker colours. The handle of the pot is a dull brownish red, and the green table is almost grey.", uk: "Той самий стіл зі значно слабшими кольорами. Ручка казанка тьмяна, бурувато-червона, а зелений стіл майже сірий." } }
+    edit: { en: "all colours were reduced to about a third of their strength.", uk: "силу всіх кольорів зменшено приблизно до третини." }
+    caption:
+      en: "The red of the pot covers about 1.4 percent, the visible green of the table about 30, and the warm tones of the food, basket and tray about 40. The handle is darker than most of the table around it. With paler colours, that difference in lightness does more of the work of keeping them apart."
+      uk: "Червоне на казанку займає близько 1,4 відсотка, помітно зелена частина столу близько 30, а теплі тони їжі, кошика й таці близько 40. Ручка темніша за більшу частину столу навколо неї. Коли кольори блідіші, розрізняти їх більше допомагає саме ця різниця у світлості."
+  chairs:
+    kind: photo
+    image: cote-d-azur/17-table-for-two
+    caption:
+      en: Here the accent is cool. Blue-green furniture stands against walls and ground in orange, yellow and pink tones, which cover about half of the photo.
+      uk: Тут акцент холодний. Синьо-зелені меблі стоять на тлі стін і землі в помаранчевих, жовтих і рожевих тонах, які займають близько половини фото.
+sources:
+  - { name: "Schloss and Palmer 2011: colours on coloured backgrounds, 48 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488" }
+  - { name: "Schloss and Palmer 2011: which colour goes on the small square, 48 people", url: "https://palmerlab.berkeley.edu/Schloss&Palmer.PrefAsym.pdf" }
+  - { name: "Poggesi, Schloss and Palmer 2009: the size of a third, accent colour (conference poster)", url: "https://palmerlab.berkeley.edu/pdf/Poggesi-VSS2009.pdf" }
+  - { name: "Hamel and others 2015: colour and eye movements in videos, 37 people, with a summary of studies on photos", url: "https://www.mdpi.com/1995-8692/8/1/4" }
+  - { name: "Dresp-Langley and Reeves 2020: red, blue and the impression of nearness, 10 people", url: "https://arxiv.org/pdf/2011.05215" }
+  - { name: "Bailey, Grimm and Davoli 2006: warm and cool teapots and nearness, 15 people", url: "https://cindygr.github.io/files/tech200617.pdf" }
+  - { name: "Color theory, Wikipedia: warm and cool colours", url: "https://en.wikipedia.org/wiki/Color_theory" }
+  - { name: "Homebuilding & Renovating: the 60-30-10 rule in interiors", url: "https://www.homebuilding.co.uk/home-improvements/60-30-10-rule" }

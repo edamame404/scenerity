@@ -1,0 +1,44 @@
+title: { en: Light through the day and night, uk: Світло протягом дня і вночі }
+summary:
+  en: A low sun gives long shadows and warmer colour, clouds even the light out, and at night lamps take over. Golden hour has no single definition.
+  uk: Низьке сонце дає довгі тіні й тепліший колір, хмари вирівнюють світло, а вночі його дають лампи. Єдиного визначення золотої години немає.
+cover: rome/20-scuola-pontificia
+related: [hard-and-soft-light, light-direction, white-balance, mixed-light, long-exposure]
+figures:
+  shadows:
+    kind: pair
+    items:
+      - image: low-sun-on-the-water/02-glass-shadow
+        label: { en: Longer shadow, uk: Довша тінь }
+        note: { en: "The shadow of the glass runs down the table and out of the frame.", uk: "Тінь келиха тягнеться столом і виходить за кадр." }
+      - image: lviv/32-dog
+        label: { en: Shorter shadow, uk: Коротша тінь }
+        note: { en: "The dog's shadow, on the right, ends within the frame. The dark shape on the left comes from something outside the photo.", uk: "Тінь собаки, праворуч, закінчується в межах кадру. Темну фігуру ліворуч кинуло щось за межами фото." }
+    caption:
+      en: The lower the light stands, the longer the shadow of the same thing. The time of day is not known for either photo.
+      uk: Що нижче стоїть світло, то довша тінь тієї самої речі. Час доби для обох фото невідомий.
+  columns:
+    kind: pair
+    items:
+      - image: rome/31-castor-columns-grey
+        label: { en: Pale sky, uk: Бліде небо }
+        note: { en: "The sky is nearly white, and the columns stand out as a darker shape.", uk: "Небо майже біле, і колони вирізняються як темніша фігура." }
+      - image: rome/33-castor-columns-blue
+        label: { en: Blue sky, uk: Блакитне небо }
+        note: { en: "The sky has a colour of its own, and sun on the stone separates its light and dark parts.", uk: "Небо має власний колір, а сонце на камені розділяє його світлі й темні частини." }
+    caption:
+      en: The same three columns from two places and under two skies.
+      uk: Ті самі три колони з двох місць і під різним небом.
+  lamps:
+    kind: photo
+    image: rome/20-scuola-pontificia
+    caption:
+      en: At night the lamps decide what can be seen. The door and the triangle above it (pediment) are bright, branches show as dark lines, and the rest of the building sinks into the dark.
+      uk: Уночі від ламп залежить, що буде видно. Двері й трикутник над ними (фронтон) яскраві, гілки видно як темні лінії, а решта будівлі тоне в темряві.
+sources:
+  - { name: "Golden hour, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_hour_(photography)" }
+  - { name: "Blue hour, Wikipedia", url: "https://en.wikipedia.org/wiki/Blue_hour" }
+  - { name: "Spitschan and others 2016: outdoor light and the height of the sun", url: "https://www.nature.com/articles/srep26756" }
+  - { name: "Exposure value, Wikipedia (light in common scenes)", url: "https://en.wikipedia.org/wiki/Exposure_value" }
+  - { name: "Canon: white balance presets in kelvin", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0190.html" }
+  - { name: "Smalley and White 2023: sunrise, sunset and weather in landscapes, 2,509 people (abstract read)", url: "https://doi.org/10.1016/j.jenvp.2023.101955" }

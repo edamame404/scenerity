@@ -1,0 +1,53 @@
+title: { en: Several kinds of light at once, uk: Кілька видів світла одночасно }
+summary:
+  en: A lamp and a window in one photo have two colours of light. One white balance setting can suit one of them, or fall somewhere between.
+  uk: Лампа й вікно на одному фото дають світло двох різних кольорів. Одне налаштування балансу білого може підійти до одного з них або опинитися десь посередині.
+cover: warsaw/01-came-barrier
+related: [white-balance, kelvin-and-tint, custom-white-balance, white-balance-in-editing, local-edits, flash, time-of-day]
+figures:
+  door:
+    kind: photo
+    image: lviv/13-kitchen-counter
+    draw: [{ point: [0.28, 0.2] }, { point: [0.28, 0.6] }]
+    caption:
+      en: Two points on one pale cupboard door. The upper one, close to the strips of light on the ceiling, is clearly yellower. The lower one is close to grey, with a little green. Which lamps were on was not recorded, and some of the yellow may be light reflected from the wooden ceiling.
+      uk: Дві точки на одних світлих дверцятах шафи. Верхня, ближча до світлових смуг на стелі, помітно жовтіша. Нижня майже сіра, з легким зеленим відтінком. Які лампи тоді світили, не записано, а частина жовтизни може бути світлом, відбитим від дерев’яної стелі.
+  choice:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: lviv/13-kitchen-counter
+        alt: { en: "A kitchen with a long white counter, two white vases and strips of light on the ceiling. The top of the tall cupboard door on the left is yellowish, its lower part is greyer.", uk: "Кухня з довгою білою стільницею, двома білими вазами й світловими смугами на стелі. Верх високих дверцят шафи ліворуч жовтуватий, нижня частина сіріша." }
+        note: { en: "The top of the door is yellowish, and the counter is close to neutral.", uk: "Верх дверцят жовтуватий, а стільниця майже нейтральна." }
+      - label: { en: Set for the top, uk: За верхом дверцят }
+        image: edit:mixed-light/kitchen-upper-door
+        alt: { en: "The same kitchen, bluer. The top of the cupboard door is now grey, while its lower part, the counter and the vases look blue.", uk: "Та сама кухня, синіша. Верх дверцят шафи тепер сірий, а нижня частина, стільниця й вази здаються синіми." }
+        note: { en: "The top of the door is grey. The lower part, the counter and the vases turn blue.", uk: "Верх дверцят сірий. Нижня частина, стільниця й вази синіють." }
+      - label: { en: Between the two, uk: Посередині }
+        image: edit:mixed-light/kitchen-between
+        alt: { en: "The same kitchen with a setting between the other two. The top of the cupboard door is slightly yellow, and its lower part is slightly blue.", uk: "Та сама кухня з налаштуванням між двома іншими. Верх дверцят шафи трохи жовтий, а нижня частина трохи синя." }
+        note: { en: "The top stays a little yellow, and the lower part is a little blue.", uk: "Верх лишається трохи жовтим, а нижня частина трохи синя." }
+      - label: { en: Set for the lower part, uk: За нижньою частиною }
+        image: edit:mixed-light/kitchen-lower-door
+        alt: { en: "The same kitchen, slightly pinker than the published photo. The lower part of the cupboard door is grey, and its top is yellowish.", uk: "Та сама кухня, трохи рожевіша, ніж фото на сайті. Нижня частина дверцят шафи сіра, а верх жовтуватий." }
+        note: { en: "The lower part is close to grey. The top is yellowish, and the counter leans towards pink.", uk: "Нижня частина майже сіра. Верх жовтуватий, а стільниця відходить у рожеве." }
+    edit: { en: "one change of colour, from blue to orange and from green to pink, applied to the whole photo each time.", uk: "щоразу одна зміна кольору, від синього до помаранчевого і від зеленого до рожевого, для всього фото." }
+    caption:
+      en: An imitation of three white balance settings, made from the finished photo. A camera or a RAW file would give somewhat different colours.
+      uk: Імітація трьох налаштувань балансу білого, зроблена з готового фото. Камера чи файл RAW дали б дещо інші кольори.
+  barrier:
+    kind: photo
+    image: warsaw/01-came-barrier
+    draw: [{ point: [0.5, 0.39] }, { point: [0.5, 0.44] }]
+    caption:
+      en: The same pale cap at two points. The upper one is bluish. The lower one, beside the red light, is pink.
+      uk: Та сама світла кришка у двох точках. Верхня синювата. Нижня, біля червоного вогню, рожева.
+sources:
+  - { name: "Nikon Z8 manual: white balance", url: "https://onlinemanual.nikonimglib.com/z8/en/white_balance_35.html" }
+  - { name: "Canon manual: white balance, several light sources", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0190.html" }
+  - { name: "Nikon: SZ-4TN incandescent filter for a flash", url: "https://www.nikonusa.com/p/sz-4tn-incandescent-filter/4166/overview" }
+  - { name: "Neon sign, Wikipedia", url: "https://en.wikipedia.org/wiki/Neon_sign" }
+  - { name: "Sodium-vapor lamp, Wikipedia", url: "https://en.wikipedia.org/wiki/Sodium-vapor_lamp" }
+  - { name: "darktable manual: color calibration, masks for areas with different light", url: "https://docs.darktable.org/usermanual/4.8/en/module-reference/processing-modules/color-calibration/" }
+  - { name: "Cheng and others 2016: two kinds of light in one photo, studies with 39 and 34 people", url: "https://www.eecs.yorku.ca/~mbrown/pdf/cvpr2016_two_illuminant.pdf" }
+  - { name: "Anku and Farnand 2021: white balance preference under several light sources (abstract)", url: "https://doi.org/10.2352/issn.2169-2629.2021.29.193" }

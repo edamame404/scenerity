@@ -1,0 +1,38 @@
+title: { en: Long exposure, uk: Довга витримка }
+summary:
+  en: Seconds or minutes of light turn moving water smooth and stars into lines. The camera needs a support, and noise can grow.
+  uk: За секунди чи хвилини рухома вода стає гладкою, а зорі перетворюються на лінії. Камері потрібна опора, а шуму може стати більше.
+cover: low-sun-on-the-water/13-breaking-wave
+related: [shutter-speed, filters, camera-shake, time-of-day, several-frames, noise-reduction-and-grain]
+figures:
+  moving:
+    kind: pair
+    items:
+      - image: cote-d-azur/15-wave-rocks
+        label: { en: Drops as dashes, uk: Краплі як риски }
+        note: { en: "Some drops in front of the dark rock are short lines. The rock is clear.", uk: "Деякі краплі на тлі темної скелі стали короткими рисками. Скеля чітка." }
+      - image: malaga/20-small-waterfall
+        label: { en: Water as a thread, uk: Вода як нитка }
+        note: { en: "The falling water is a smooth pale strip. The leaves are clear.", uk: "Вода, що падає, стала гладкою світлою смужкою. Листя чітке." }
+    caption:
+      en: Moving water smeared a little beside things that stood still. A longer time carries the same effect further. These two are not known to be long exposures.
+      uk: Рухома вода трохи змазалася поруч із нерухомими речами. Довший час посилює той самий ефект. Чи знято ці два фото з довгою витримкою, невідомо.
+  pond:
+    kind: photo
+    image: shot:pond-longer-time
+    alt: { en: "Dark pond water with broad white reflections that end in fine loops and threads. Yellow and green leaves on the right keep their outline.", uk: "Темна вода ставка з широкими білими відблисками, які переходять у тонкі петлі й нитки. Жовте й зелене листя праворуч зберігає обриси." }
+    caption:
+      en: Light reflected on moving water became white veils with fine loops at the edges. The leaves on the right are a little soft but keep their shape. This took only a fraction of a second. Over several seconds, many more positions of the water would add up, and single loops would be harder to make out.
+      uk: Світло, відбите від рухомої води, стало білими серпанками з тонкими петлями по краях. Листя праворуч злегка нерізке, але зберігає форму. Це зайняло лише частку секунди. За кілька секунд склалося б разом набагато більше положень води, і окремі петлі було б важче розрізнити.
+sources:
+  - { name: "Canon EOS R6 Mark II manual: bulb exposures", url: "https://cam.start.canon/en/C012/manual/html/UG-03_CustomShooting_0070.html" }
+  - { name: "Canon EOS R6 Mark II manual: long exposure noise reduction", url: "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-1_0290.html" }
+  - { name: "Nikon Z6III manual: bulb and time", url: "https://onlinemanual.nikonimglib.com/z6III/en/exposure_36.html" }
+  - { name: "Fujifilm X-T3 manual: time and bulb", url: "https://fujifilm-dsc.com/en/manual/x-t3/taking_photo/shooting_mode/index.html" }
+  - { name: "Nikon USA: long exposures of moving water", url: "https://www.nikonusa.com/en/learn-and-explore/a/tips-and-techniques/how-to-use-long-exposures-to-create-compelling-photos-of-moving-water.html" }
+  - { name: "Apple: Night mode on iPhone", url: "https://support.apple.com/en-us/102519" }
+  - { name: "Light Stalking 2020: the 500 and NPF rules", url: "https://www.lightstalking.com/npf-rule/" }
+  - { name: "National Parks at Night 2019: the 500, 400 and NPF rules", url: "https://www.nationalparksatnight.com/blog/2019/4/13/new-rule-for-shooting-the-sharpest-stars-in-the-sky" }
+  - { name: "Long-exposure photography, Wikipedia", url: "https://en.wikipedia.org/wiki/Long-exposure_photography" }
+  - { name: "Star trail, Wikipedia", url: "https://en.wikipedia.org/wiki/Star_trail" }
+  - { name: "Neutral-density filter, Wikipedia", url: "https://en.wikipedia.org/wiki/Neutral-density_filter" }

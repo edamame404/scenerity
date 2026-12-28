@@ -1,0 +1,45 @@
+title: { en: Close-up, uk: Зйомка зблизька }
+summary:
+  en: Very near the subject only a thin slice is sharp, and small movements show more.
+  uk: Дуже близько до об’єкта різким лишається тільки тонкий шар, а дрібні рухи стають помітнішими.
+cover: cote-d-azur/20-honesty
+related: [depth-of-field, manual-focus, subject-size, several-frames, camera-shake, cropping]
+figures:
+  pods:
+    kind: photo
+    image: cote-d-azur/20-honesty
+    draw: [{ box: [0.23, 0.44, 0.09, 0.19] }, { box: [0.54, 0.36, 0.14, 0.13] }]
+    caption:
+      en: Seed pods of honesty. In the left box the fine hairs on the stems can be seen. The pod in the right box is at another distance and looks soft.
+      uk: Стручки лунарії. У лівій рамці видно тонкі волоски на стеблах. Стручок у правій рамці на іншій відстані й здається розмитим.
+  bottles:
+    kind: photo
+    image: malaga/01-coffee
+    caption:
+      en: Two similar bottles on a counter. The name on the right one is easy to read, and on the left one it is soft. The edge of the counter and the far wall are softer still.
+      uk: Дві схожі пляшечки на стійці. Напис на правій легко прочитати, а на лівій він розмитий. Край стійки й далека стіна розмиті ще сильніше.
+  dragonfly:
+    kind: pair
+    items:
+      - image: vienna/15-dragonfly
+        label: { en: As published, uk: Як на сайті }
+        alt: { en: "A red dragonfly, small in the frame, on a grey wooden railing. A box around it marks the part that is cut out.", uk: "Червона бабка, маленька в кадрі, на сірих дерев’яних поручнях. Рамка навколо неї позначає частину, яку вирізано." }
+        draw: [{ box: [0.33, 0.37, 0.3, 0.3] }]
+        note: { en: "The box holds 9 percent of the picture.", uk: "У рамці 9 відсотків знімка." }
+      - image: "edit:close-up/dragonfly-cropped"
+        label: { en: Cropped, uk: Обрізано }
+        alt: { en: "Only the part inside the box. The dragonfly takes up about half of the width, and its eyes, legs and the veins of its wings can be seen.", uk: "Лише частина з рамки. Бабка займає близько половини ширини, видно її очі, лапки й жилки на крилах." }
+        note: { en: "The dragonfly is larger, and the pixels are the same ones.", uk: "Бабка більша, а пікселі ті самі." }
+    edit: { en: "one part was cut out. Nothing was sharpened.", uk: "вирізано одну частину. Різкість не підвищено." }
+    caption:
+      en: Cropping makes the subject larger in the frame. It records nothing that the first photo missed.
+      uk: Кадрування збільшує об’єкт у кадрі. Воно не додає нічого, чого не було на першому фото.
+sources:
+  - { name: "Linsen, Leyssen, Sammartino and Palmer 2011: which size in the frame people like", url: "https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf" }
+  - { name: "Bryan, Perona and Adolphs 2012, PLOS ONE: faces photographed from near and far", url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301" }
+  - { name: "Zeiss, H. H. Nasse, 2010: Depth of field and bokeh, section on close-ups", url: "https://lenspire.zeiss.com/photo/app/uploads/2022/02/technical-article-depth-of-field-and-bokeh.pdf" }
+  - { name: "Nikon: NIKKOR Z MC 105mm f/2.8 VR S, a macro lens", url: "https://imaging.nikon.com/imaging/lineup/lens/z-mount/z_mc105mmf28_vr_s/" }
+  - { name: "Fujifilm: XF18-55mmF2.8-4 R LM OIS, specifications", url: "https://www.fujifilm-x.com/global/products/lenses/xf18-55mmf28-4-r-lm-ois/specifications/" }
+  - { name: "Wikipedia: Extension tube", url: "https://en.wikipedia.org/wiki/Extension_tube" }
+  - { name: "Apple: macro photos on iPhone", url: "https://support.apple.com/en-au/guide/iphone/iphfaacf2eb0/27/ios/27" }
+  - { name: "OM System, OM-1 Mark II manual: focus stacking", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/focus_stacking_144.html" }

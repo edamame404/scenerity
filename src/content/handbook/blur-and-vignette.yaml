@@ -1,0 +1,48 @@
+title: { en: Added blur and darker corners, uk: Додане розмиття і темніші кути }
+summary:
+  en: Blur or darker corners quiet the area around the subject. Added blur follows an estimated distance, so edges can look cut out.
+  uk: Розмиття чи темніші кути приглушують простір навколо об’єкта. Додане розмиття спирається на приблизну відстань, тому контури можуть здаватися вирізаними.
+cover: geneva/17-swan-no-smoking
+related: [depth-of-field, separation, local-edits, lens-traits, light-and-dark]
+figures:
+  mask:
+    kind: compare
+    before:
+      image: geneva/17-swan-no-smoking
+      label: { en: As published, uk: Як на сайті }
+      draw: [{ path: [[0.67, 0.551], [0.70, 0.555], [0.711, 0.575], [0.705, 0.62], [0.69, 0.70], [0.725, 0.75], [0.727, 0.775], [0.70, 0.815], [0.66, 0.838], [0.6, 0.845], [0.53, 0.838], [0.505, 0.81], [0.435, 0.79], [0.45, 0.765], [0.48, 0.73], [0.55, 0.708], [0.60, 0.712], [0.628, 0.717], [0.638, 0.65], [0.655, 0.595], [0.62, 0.602], [0.643, 0.563], [0.67, 0.551]] }]
+    after:
+      image: edit:blur-and-vignette/swan-all-blurred
+      label: { en: All of it blurred, uk: Розмито все }
+      alt: { en: "The same photo with everything blurred: the pier, the red sign, the water and the swan. A rough outline is drawn around the swan's body, neck and head. Its legs are outside the outline.", uk: "Те саме фото, на якому розмито все: причал, червоний знак, воду й лебедя. Навколо тіла, шиї й голови лебедя проведено приблизний контур. Ноги лишилися за контуром." }
+      draw: [{ path: [[0.67, 0.551], [0.70, 0.555], [0.711, 0.575], [0.705, 0.62], [0.69, 0.70], [0.725, 0.75], [0.727, 0.775], [0.70, 0.815], [0.66, 0.838], [0.6, 0.845], [0.53, 0.838], [0.505, 0.81], [0.435, 0.79], [0.45, 0.765], [0.48, 0.73], [0.55, 0.708], [0.60, 0.712], [0.628, 0.717], [0.638, 0.65], [0.655, 0.595], [0.62, 0.602], [0.643, 0.563], [0.67, 0.551]] }]
+    edit: { en: "the whole photo was blurred equally.", uk: "усе фото розмито однаково." }
+    caption:
+      en: The two layers behind an added background blur, shown apart. A program takes the inside of an outline from the sharp version and the rest from a blurred one. This rough outline leaves the legs out, so they would go soft.
+      uk: Два шари, з яких складається додане розмиття тла, показані окремо. Усередині контуру програма бере зображення з різкого варіанта, а решту з розмитого. Цей приблизний контур не охоплює ніг, тож вони стали б нерізкими.
+  lens:
+    kind: photo
+    image: vienna/15-dragonfly
+    caption:
+      en: Blur made by a lens. The railing is sharp near the dragonfly and gets softer towards the front, so the blur changes with distance along one thing. An added blur has to estimate each of those distances.
+      uk: Розмиття, яке створив об’єктив. Поручень різкий біля бабки і м’якшає ближче до нас, тобто розмиття змінюється з відстанню вздовж однієї речі. Для доданого розмиття кожну з цих відстаней доводиться визначати приблизно.
+  corners:
+    kind: pair
+    items:
+      - image: lviv/28-turbines-on-the-ridge
+        label: { en: As published, uk: Як на сайті }
+        note: { en: "Lightness out of 100: 49 and 41 in the upper corners, 64 in the middle of the top edge.", uk: "Світлість зі 100: 49 і 41 у верхніх кутах, 64 посередині верхнього краю." }
+        draw: [{ window: [0.15, 0.1, 0.75, 0.75] }]
+      - image: edit:blur-and-vignette/turbines-corners-cut
+        label: { en: Edges cut off, uk: Краї відрізано }
+        alt: { en: "The marked middle of the photo. The upper corners of the sky are still darker than its middle, and the difference is smaller.", uk: "Позначена середня частина фото. Верхні кути неба й далі темніші за його середину, але різниця менша." }
+        note: { en: "The upper corners are now 57 and 50, the middle of the top edge 65.", uk: "Верхні кути тепер мають 57 і 50, середина верхнього краю 65." }
+    edit: { en: "the edges were cut off, and nothing else was changed.", uk: "краї відрізано, більше нічого не змінено." }
+    caption:
+      en: A sky that is darker in the corners. The photo does not tell whether the sky, the lens or later work made it so. Cutting the edges off also cuts off the darkest part.
+      uk: Небо, темніше в кутах. З фото не видно, чи так зробило саме небо, об’єктив чи пізніша обробка. Разом із краями відрізано й найтемнішу частину.
+sources:
+  - { name: "Wadhwa and others 2018: background blur on a phone with one camera", url: "https://ar5iv.labs.arxiv.org/html/1806.04171" }
+  - { name: "Apple: edit Portrait mode photos on iPhone", url: "https://support.apple.com/guide/iphone/edit-portrait-mode-photos-iph310a9a220/ios" }
+  - { name: "darktable manual: vignetting", url: "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/vignetting/" }
+  - { name: "Enns and MacDonald 2013: clarity, blur and the eye (abstract read)", url: "https://doi.org/10.1037/a0029877" }

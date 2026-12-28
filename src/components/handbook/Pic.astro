@@ -1,0 +1,23 @@
+---
+// one sample picture with the lines drawn over it
+import { langOf } from '../../i18n';
+import { getEntry } from 'astro:content';
+import { picture, shotOf, drawing, hbLang, type Shape } from '../../lib/handbook';
+interface Props { image: string; alt?: { en: string; uk: string }; draw?: Shape[]; eager?: boolean; sizes?: string }
+const { image, alt, draw, eager = false, sizes = '(max-width: 960px) 100vw, 920px' } = Astro.props;
+const lang = hbLang(langOf(Astro.url.pathname));
+const p = picture(image);
+async function ownAlt() {
+	if (p.photo.startsWith('shot:')) return shotOf(p.photo).alt[lang];
+	const [album, file] = p.photo.split('/');
+	const own = (await getEntry('series', album))?.data.photos.find((x) => x.file === file);
+	if (!own) throw new Error(`Handbook: "${p.photo}" is in no album of the site`);
+	return (lang === 'uk' ? own.uk?.alt : undefined) ?? own.alt;
+}
+const text = alt?.[lang] ?? (await ownAlt());
+const w = 1000, h = Math.round((1000 * p.h) / p.w);
+---
+<span class="hb-pic" style={`--r:${(p.w / p.h).toFixed(4)}`}>
+	<img src={p.src} srcset={p.srcset} sizes={p.srcset ? sizes : undefined} width={p.w} height={p.h} alt={text} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+	{draw && draw.length > 0 && <svg class="hb-draw" viewBox={`0 0 ${w} ${h}`} aria-hidden="true"><g class="under" set:html={drawing(draw, w, h)} /><g class="over" set:html={drawing(draw, w, h)} /></svg>}
+</span>

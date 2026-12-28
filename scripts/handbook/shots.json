@@ -1,0 +1,328 @@
+{
+	"gull-leaving-the-frame": {
+		"alt": {
+			"en": "A gull with raised wings at the right edge under a grey sky. The edge cuts its beak and one wing. A corner of a yellow sign is at the lower left.",
+			"uk": "Чайка з піднятими крилами біля правого краю під сірим небом. Край перетинає її дзьоб і одне крило. Ліворуч унизу видно кут жовтої вивіски."
+		}
+	},
+	"rooftops-wide": {
+		"alt": {
+			"en": "A view over old tiled roofs from high up, under heavy clouds. On the left are a long church roof and a pale green half dome, on the right chimneys and houses. The city stretches to dark blue hills.",
+			"uk": "Вид згори на старі черепичні дахи під важкими хмарами. Ліворуч довгий дах церкви й блідо-зелена напівкругла баня, праворуч димарі й будинки. Місто тягнеться до темно-синіх пагорбів."
+		}
+	},
+	"rooftops-zoomed-in": {
+		"alt": {
+			"en": "A closer view of the same roofs. The pale green half dome fills the lower left part, with a small round tower beside it. Behind are blocks of flats, a crane and blue hills under clouds.",
+			"uk": "Ближчий вид на ті самі дахи. Блідо-зелена напівкругла баня займає нижню ліву частину, поруч мала кругла вежа. Далі багатоповерхівки, кран і сині пагорби під хмарами."
+		}
+	},
+	"steamer-out-of-focus": {
+		"alt": {
+			"en": "A moored white steamer with a yellow and black funnel under a grey sky. Everything is blurred, and masts and windows are soft patches.",
+			"uk": "Білий пароплав біля причалу з жовто-чорною трубою під сірим небом. Усе розмите, щогли й вікна стали м’якими плямами."
+		}
+	},
+	"steamer-in-focus": {
+		"alt": {
+			"en": "The same white steamer. Ropes, railings, windows and the ripples on the water are clear.",
+			"uk": "Той самий білий пароплав. Троси, поручні, вікна й брижі на воді чіткі."
+		},
+		"peopleChecked": true
+	},
+	"pink-blossom-and-thorns": {
+		"alt": {
+			"en": "Large pink flowers on bare twigs and a thick branch covered in thorns, seen from below against a blue sky with pale cloud.",
+			"uk": "Великі рожеві квіти на голих гілочках і товста гілка, вкрита шипами, знизу на тлі блакитного неба зі світлою хмарою."
+		}
+	},
+	"city-under-cloud-low-horizon": {
+		"alt": {
+			"en": "A wide view over a city under grey and blue cloud. The far hills meet the sky almost three quarters of the way down, and the city is a dark strip at the bottom with a sunlit band across it.",
+			"uk": "Широкий вид на місто під сірими й блакитними хмарами. Далекі пагорби сходяться з небом майже на трьох чвертях висоти згори, а місто лежить темною смугою внизу, упоперек неї тягнеться освітлена сонцем ділянка."
+		}
+	},
+	"city-under-cloud-middle-horizon": {
+		"alt": {
+			"en": "The same city and cloud. The far hills now meet the sky a little below the middle, and more rows of buildings can be seen.",
+			"uk": "Те саме місто й хмари. Далекі пагорби тепер сходяться з небом трохи нижче середини, і видно більше рядів будинків."
+		}
+	},
+	"city-under-cloud-high-horizon": {
+		"alt": {
+			"en": "The same city, lighter. The far hills meet the sky a little over a third of the way down, and streets, roofs and trees fill the rest of the frame.",
+			"uk": "Те саме місто, світліше. Далекі пагорби сходяться з небом трохи нижче третини висоти згори, а решту кадру займають вулиці, дахи й дерева."
+		}
+	},
+	"park-goals-lower-iso": {
+		"alt": {
+			"en": "An autumn park with two small football goals on the grass, bare trees behind them and a path in front. The greens are deep and the trees at the back are dark.",
+			"uk": "Осінній парк: на траві двоє маленьких футбольних воріт, за ними голі дерева, спереду доріжка. Зелень насичена, а дерева позаду темні."
+		}
+	},
+	"park-goals-higher-iso": {
+		"alt": {
+			"en": "The same park, lighter. The grass and the path are pale, more shows between the dark trees, and the sky is almost plain white.",
+			"uk": "Той самий парк, світліший. Трава й доріжка бліді, між темними деревами видно більше, а небо майже суцільно біле."
+		}
+	},
+	"old-roofs-long-time": {
+		"alt": {
+			"en": "Old tiled roofs and a wide city seen from above, light and slightly soft all over.",
+			"uk": "Старі черепичні дахи й широке місто згори, світле фото, злегка нерізке по всій площі."
+		}
+	},
+	"old-roofs-short-time": {
+		"alt": {
+			"en": "The same tiled roofs and city under heavy clouds, darker, with clear edges.",
+			"uk": "Ті самі черепичні дахи й місто під важкими хмарами, темніше фото з чіткими краями."
+		}
+	},
+	"pond-shorter-time": {
+		"alt": {
+			"en": "A dark pond with a red fish. Light reflected on the moving water is drawn as many thin, separate lines.",
+			"uk": "Темний ставок із червоною рибою. Світло на рухомій воді намальоване безліччю тонких окремих ліній."
+		},
+		"peopleChecked": true
+	},
+	"pond-middle-time": {
+		"alt": {
+			"en": "The same pond, a little lighter. The lines of reflected light are wider and run together in places.",
+			"uk": "Той самий ставок, трохи світліший. Лінії відбитого світла ширші й місцями зливаються."
+		},
+		"peopleChecked": true
+	},
+	"pond-longer-time": {
+		"alt": {
+			"en": "The same pond, much lighter. The reflections have become white veils with fine loops at their edges. Yellow leaves on the right keep their outline.",
+			"uk": "Той самий ставок, набагато світліший. Відблиски стали білими серпанками з тонкими петлями по краях. Жовте листя праворуч зберігає обриси."
+		}
+	},
+	"roofs-raw-as-recorded": {
+		"alt": {
+			"en": "Tiled roofs of a city from above, under heavy clouds. The clouds and pale walls are blue, and the hills are deep blue.",
+			"uk": "Черепичні дахи міста згори під важкими хмарами. Хмари й світлі стіни сині, а пагорби темно-сині."
+		}
+	},
+	"roofs-raw-warmer": {
+		"develop": {
+			"temperature": 12000
+		},
+		"alt": {
+			"en": "The same roofs, warmer. The tiles are reddish brown, and the clouds are grey with a little blue.",
+			"uk": "Ті самі дахи, тепліші. Черепиця червонувато-коричнева, а хмари сірі, ледь синюваті."
+		}
+	},
+	"roofs-raw-cooler": {
+		"develop": {
+			"temperature": 4000
+		},
+		"alt": {
+			"en": "The same roofs, cooler. The clouds, the walls and most of the tiles are strongly blue.",
+			"uk": "Ті самі дахи, холодніші. Хмари, стіни й більша частина черепиці насичено-сині."
+		}
+	},
+	"roofs-raw-greener": {
+		"develop": {
+			"tint": -50
+		},
+		"alt": {
+			"en": "The same roofs, greener. The clouds are turquoise, and the tiles are a dull brown.",
+			"uk": "Ті самі дахи, зеленіші. Хмари бірюзові, а черепиця тьмяно-коричнева."
+		}
+	},
+	"roofs-raw-pinker": {
+		"develop": {
+			"tint": 60
+		},
+		"alt": {
+			"en": "The same roofs, pinker. The clouds are violet, and the tiles are purplish.",
+			"uk": "Ті самі дахи, рожевіші. Хмари фіолетові, а черепиця пурпурувата."
+		}
+	},
+	"villa-in-storm-light-raw": {
+		"alt": {
+			"en": "A pale villa in a patch of sun, a dark cedar and a lawn with fallen leaves under heavy blue-grey clouds. The clouds are full of shape, and the lawn, the path and the tree are nearly black.",
+			"uk": "Світла вілла в плямі сонця, темний кедр і газон з опалим листям під важкими сіро-синіми хмарами. Хмари виразні, а газон, доріжка й дерево майже чорні."
+		}
+	},
+	"villa-in-storm-light-raw-lighter": {
+		"alt": {
+			"en": "The same view, much lighter. The lawn is green, leaves show on the path, the cedar has visible branches, and the clouds at the top are nearly white.",
+			"uk": "Той самий краєвид, значно світліший. Газон зелений, на доріжці видно листя, у кедра видно гілки, а хмари вгорі майже білі."
+		},
+		"develop": {
+			"exposure": 2
+		}
+	},
+	"swan-preening-light": {
+		"alt": {
+			"en": "A swan with its neck folded back, seen from above. The water is a light green, and most of the feathers are one even white.",
+			"uk": "Лебідь із загнутою назад шиєю, вигляд згори. Вода світло-зелена, а більшість пір’я зливається в рівний білий."
+		}
+	},
+	"swan-preening-dark": {
+		"alt": {
+			"en": "The same swan with its neck raised. The water is dark green, and the single feathers can be told apart.",
+			"uk": "Той самий лебідь із піднятою шиєю. Вода темно-зелена, а окремі пера можна розрізнити."
+		}
+	},
+	"villa-under-clouds-darker": {
+		"alt": {
+			"en": "A sunlit villa by a lake under heavy clouds. The lawn and the big tree on the left are nearly black, and the villa is not sharp.",
+			"uk": "Освітлена сонцем вілла біля озера під важкими хмарами. Газон і велике дерево ліворуч майже чорні, а вілла нерізка."
+		}
+	},
+	"villa-under-clouds-lighter": {
+		"alt": {
+			"en": "The same villa and park, lighter. The grass is green, the fallen leaves stand out, and the clouds are a paler grey.",
+			"uk": "Та сама вілла і парк, світліше. Трава зелена, опале листя добре видно, а хмари блідо-сірі."
+		}
+	},
+	"prickly-pears-wide": {
+		"alt": {
+			"en": "Large prickly pear cacti on stony ground, with green bushes and a cypress behind. Dark red fruits sit on several of the flat stems, seven of them in a row near the middle.",
+			"uk": "Великі опунції на кам’янистій землі, за ними зелені кущі й кипарис. На кількох пласких стеблах темно-червоні плоди, сім із них стоять у ряд біля середини кадру."
+		}
+	},
+	"prickly-pears-zoomed-in": {
+		"alt": {
+			"en": "A closer view of the same row of seven dark red fruits on a flat green stem. White dots on the fruits and long yellowish spines on the stems are easy to see. The ground is outside the frame.",
+			"uk": "Ближчий вид на той самий ряд із семи темно-червоних плодів на пласкому зеленому стеблі. Добре видно білі цятки на плодах і довгі жовтуваті колючки на стеблах. Землі в кадрі немає."
+		}
+	},
+	"old-roofs-very-light": {
+		"alt": {
+			"en": "Old tiled roofs and a wide city seen from above, very light and blurred. Most of the sky is plain white, and the far houses fade into pale patches.",
+			"uk": "Старі черепичні дахи й широке місто згори, дуже світле й розмите фото. Більша частина неба суцільно біла, а далекі будинки зливаються у бліді плями."
+		}
+	},
+	"plate-from-the-side": {
+		"alt": {
+			"en": "A white plate with oysters and two pieces of lemon on a tray, seen from a low angle. Behind it are small bowls, a glass, two shakers and a window with raindrops and a lake outside.",
+			"uk": "Біла тарілка з устрицями й двома шматками лимона на таці, вигляд під невеликим кутом. За нею мисочки, склянка, дві сільнички й вікно з краплями дощу, за яким видно озеро."
+		}
+	},
+	"bare-tree-with-coloured-shapes": {
+		"alt": {
+			"en": "A bare tree seen from below, dark against a pale blue sky with clouds. The trunk divides into thick branches, and these into thinner and thinner ones. Shiny coloured shapes hang among them, and a house stands behind the lower part.",
+			"uk": "Голе дерево знизу, темне на тлі блідо-блакитного неба з хмарами. Стовбур розходиться на товсті гілки, а ті на дедалі тонші. Серед них висять блискучі кольорові фігури, за нижньою частиною стоїть будинок."
+		}
+	},
+	"lunch-tray-softer-tones": {
+		"alt": {
+			"en": "A lunch tray seen from above: oysters with lemon on a white plate, a basket of bread, potatoes, fruit and a glass of tea. The shaded inside of the basket is dark brown.",
+			"uk": "Таця з обідом, вигляд згори: устриці з лимоном на білій тарілці, кошик із хлібом, картопля, фрукти й склянка чаю. Затінена середина кошика темно-коричнева."
+		}
+	},
+	"lunch-tray-harder-tones": {
+		"alt": {
+			"en": "The same tray with harder tones. The shaded inside of the basket and the knives are darker, and the light table at the right is a little lighter.",
+			"uk": "Та сама таця з жорсткішими тонами. Затінена середина кошика й ножі темніші, а світлий стіл праворуч трохи світліший."
+		}
+	},
+	"park-goals-weaker-colour": {
+		"alt": {
+			"en": "Two football goals on a light green lawn with fallen leaves. The trees behind them are pale orange and yellow, and the sky is almost white.",
+			"uk": "Двоє футбольних воріт на світло-зеленому газоні з опалим листям. Дерева за ними блідо-помаранчеві й жовті, а небо майже біле."
+		}
+	},
+	"park-goals-stronger-colour": {
+		"alt": {
+			"en": "The same view, darker and stronger in colour. The lawn is deep green, the leaves are deep orange, and the bushes are nearly black.",
+			"uk": "Той самий краєвид, темніший і насиченіший. Газон густо-зелений, листя густо-помаранчеве, а кущі майже чорні."
+		}
+	},
+	"gull-on-the-sign": {
+		"alt": {
+			"en": "A gull stands on a yellow sign with the words Genève Pâquis, on a dark post under a cloudy sky. The sign rises a little to the right. Below are a wooded shore and a long hill.",
+			"uk": "Чайка стоїть на жовтій вивісці з написом Genève Pâquis на темному стовпі під хмарним небом. Вивіска трохи піднімається праворуч. Унизу лісистий берег і довгий пагорб."
+		}
+	},
+	"gull-leaving-the-sign": {
+		"alt": {
+			"en": "The same yellow sign, larger and seen from below, rises steeply to the right at the lower left. A gull with raised wings flies at the upper right against grey clouds.",
+			"uk": "Та сама жовта вивіска, більша й знята знизу, круто піднімається праворуч у лівій нижній частині кадру. Угорі праворуч на тлі сірих хмар летить мартин з піднятими крилами."
+		}
+	},
+	"pale-house-raw-as-recorded": {
+		"alt": {
+			"en": "The top of a pale house with a chimney under a cloudy sky. The wall is close to grey, and the sky is nearly white.",
+			"uk": "Верх світлого будинку з димарем під хмарним небом. Стіна майже сіра, а небо майже біле."
+		}
+	},
+	"pale-house-raw-warmer": {
+		"develop": {
+			"temperature": 8500
+		},
+		"alt": {
+			"en": "The same house, warmer. The wall is beige, and the sky is cream.",
+			"uk": "Той самий будинок, тепліший. Стіна бежева, а небо кремове."
+		}
+	},
+	"pale-house-raw-cooler": {
+		"develop": {
+			"temperature": 4000
+		},
+		"alt": {
+			"en": "The same house, cooler. The wall and the sky are blue, and the chimney pots are still orange.",
+			"uk": "Той самий будинок, холодніший. Стіна й небо сині, а труби на димарі й далі помаранчеві."
+		}
+	},
+	"net-raw-lowest-number": {
+		"develop": {
+			"temperature": 3000
+		},
+		"alt": {
+			"en": "A green net and a red rope against clouds. The clouds are a strong blue, and the net is turquoise to blue.",
+			"uk": "Зелена сітка й червона мотузка на тлі хмар. Хмари насичено-сині, а сітка бірюзова, місцями синя."
+		}
+	},
+	"net-raw-low-number": {
+		"develop": {
+			"temperature": 4000
+		},
+		"alt": {
+			"en": "The same view. The clouds are a weaker blue, and the net is a bluish green.",
+			"uk": "Той самий вигляд. Хмари сині, але слабше, а сітка синювато-зелена."
+		}
+	},
+	"net-raw-high-number": {
+		"develop": {
+			"temperature": 6000
+		},
+		"alt": {
+			"en": "The same view. The clouds are grey-blue, and the net is green.",
+			"uk": "Той самий вигляд. Хмари сіро-сині, а сітка зелена."
+		}
+	},
+	"net-raw-highest-number": {
+		"develop": {
+			"temperature": 7000
+		},
+		"alt": {
+			"en": "The same view. The clouds are close to grey, and the net is green.",
+			"uk": "Той самий вигляд. Хмари майже сірі, а сітка зелена."
+		}
+	},
+	"map-in-the-garden-smaller-opening": {
+		"alt": {
+			"en": "Two people in caps read a paper map in a garden. The leaves of the trees behind them have fairly clear edges.",
+			"uk": "Двоє людей у кепках читають паперову мапу в саду. Листя дерев позаду має досить чіткі краї."
+		},
+		"peopleChecked": true
+	},
+	"map-in-the-garden-larger-opening": {
+		"alt": {
+			"en": "The same two people with the map. The trees behind them are softer, and single leaves are harder to tell apart.",
+			"uk": "Ті самі двоє з мапою. Дерева позаду м’якші, окремі листки важче розрізнити."
+		},
+		"peopleChecked": true
+	},
+	"forest-below-the-tower": {
+		"alt": {
+			"en": "A view down from a high platform. Metal bars on both sides fan out towards the top and sides of the frame, around a pointed wooden floor. Far below is a forest with bare, orange and green trees, and a few small people at the lower right.",
+			"uk": "Вид униз із високої платформи. Металеві прути з обох боків розходяться віялом до верхнього й бічних країв кадру, між ними клин дерев’яної підлоги. Далеко внизу ліс із голими, помаранчевими й зеленими деревами, праворуч унизу кілька маленьких людей."
+		}
+	}
+}

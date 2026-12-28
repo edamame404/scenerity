@@ -1,0 +1,60 @@
+title: { en: Frame within a frame, uk: Кадр у кадрі }
+summary:
+  en: A window, an arch or branches surround the subject inside the photo. This hides part of the scene and adds a near layer.
+  uk: Вікно, арка чи гілки оточують об’єкт усередині фото. Це закриває частину сцени й додає ближній план.
+cover: rome/01-lantern-arch
+related: [layers-and-depth, negative-space, shapes, depth-of-field, edges, metering]
+figures:
+  tower:
+    kind: photo
+    image: barcelona/24-castle-tower
+    draw:
+      - path: [[0.007, 1], [0.017, 0.886], [0.023, 0.757], [0.044, 0.735], [0.05, 0.632], [0.048, 0.621], [0.028, 0.593], [0.027, 0.58], [0.04, 0.506], [0.057, 0.447], [0.083, 0.38], [0.11, 0.326], [0.152, 0.271], [0.207, 0.215], [0.307, 0.153], [0.382, 0.127], [0.443, 0.112], [0.502, 0.106], [0.576, 0.11], [0.632, 0.123], [0.683, 0.141], [0.76, 0.182], [0.84, 0.249], [0.884, 0.308], [0.935, 0.402], [0.953, 0.461], [0.966, 0.521], [0.973, 0.578], [0.972, 0.589], [0.954, 0.62], [0.958, 0.727], [0.976, 0.744], [0.98, 0.809], [0.986, 0.909], [0.991, 1]]
+    caption:
+      en: The drawn line follows the inner edge of a dark arch. The view inside it takes about three quarters of the photo, and the top of the mast almost touches the stone.
+      uk: Проведена лінія йде внутрішнім краєм темної арки. Вигляд усередині займає близько трьох чвертей фото, а верхівка щогли майже торкається каменю.
+  forest:
+    kind: pair
+    items:
+      - image: cote-d-azur/24-through-the-wall
+        label: { en: As published, uk: Як на сайті }
+        alt: { en: "A forest, a hillside and a white house seen through a rough opening in a stone wall. The blurred stones surround the view on all four sides.", uk: "Ліс, схил гори й білий будинок видно крізь грубий отвір у кам’яній стіні. Розмите каміння оточує вигляд з усіх чотирьох боків." }
+        note: { en: "The wall shows where the camera stood.", uk: "Стіна показує, звідки знято." }
+      - image: edit:frame-within-a-frame/forest-without-wall
+        label: { en: Without the wall, uk: Без стіни }
+        alt: { en: "Only the view from inside the opening: sky, hillside, forest and the house at the bottom, partly cut by the lower edge. No stone is left.", uk: "Лише вигляд з отвору: небо, схил, ліс і будинок унизу, частково обрізаний нижнім краєм. Каміння не лишилося." }
+        note: { en: "Keeps 42 percent of the published photo.", uk: "Зберігає 42 відсотки опублікованого фото." }
+    edit: { en: "the second version is cropped to the view inside the opening.", uk: "другий варіант обрізано до вигляду всередині отвору." }
+    caption:
+      en: The same forest with its stone frame and without it. Nothing in the second version tells you that there was a wall.
+      uk: Той самий ліс із кам’яною рамою і без неї. У другому варіанті ніщо не каже, що там була стіна.
+  lantern:
+    kind: photo
+    image: rome/01-lantern-arch
+    draw:
+      - path: [[0.111, 1], [0.118, 0.7], [0.127, 0.5], [0.14, 0.39], [0.17, 0.28], [0.215, 0.19], [0.28, 0.115], [0.36, 0.065], [0.47, 0.04], [0.58, 0.055], [0.665, 0.1], [0.73, 0.165], [0.78, 0.25], [0.81, 0.34], [0.822, 0.45], [0.832, 0.7], [0.846, 1]]
+      - path: [[0.284, 0.59], [0.295, 0.545], [0.32, 0.49], [0.355, 0.44], [0.4, 0.408], [0.455, 0.396]]
+      - path: [[0.495, 0.398], [0.52, 0.405], [0.575, 0.435], [0.615, 0.475], [0.64, 0.52], [0.657, 0.59]]
+    caption:
+      en: The lines follow two arches, one behind the other. The near one is in front of the lantern, and the far one opens onto the bright courtyard behind it.
+      uk: Лінії йдуть за двома арками, одна за одною. Ближня розташована перед ліхтарем, а дальша відкриває світлий двір за ним.
+  focus:
+    kind: pair
+    items:
+      - image: cote-d-azur/23-window-to-the-sea
+        label: { en: Sharp frame, uk: Різка рама }
+        alt: { en: "A stone window with every crack visible. Through it a pale sky, a blue sea and a small, soft white boat beside the middle post.", uk: "Кам’яне вікно, на якому видно кожну тріщину. Крізь нього видно бліде небо, синє море й малий розмитий білий човен біля середнього стовпа." }
+        note: { en: "Cracks in the stone are clear, and the boat is soft.", uk: "Тріщини в камені чіткі, а човен розмитий." }
+      - image: cote-d-azur/25-children-on-rocks
+        label: { en: Blurred frame, uk: Розмита рама }
+        alt: { en: "Two children on rocks by the water, seen between two blocks of stone so blurred that they are pale and brown patches. Yellow blur closes the view from below, and the top is open.", uk: "Двоє дітей на скелях біля води, видимі між двома кам’яними брилами, розмитими до світлих і коричневих плям. Знизу вигляд замикає жовта розмита пляма, згори він відкритий." }
+        note: { en: "The stones are patches of colour on three sides, open at the top.", uk: "Каміння стало кольоровими плямами з трьох боків, згори відкрито." }
+    caption:
+      en: Two photos taken past stone. In the first the focus is on the frame, in the second on what lies beyond it.
+      uk: Два фото, зняті повз камінь. На першому фокус на рамі, на другому на тому, що за нею.
+sources:
+  - { name: "Digital Photography School: frame within a frame", url: "https://digital-photography-school.com/frame-within-a-frame-photography/" }
+  - { name: "StudioBinder: what is a frame within a frame", url: "https://www.studiobinder.com/blog/what-is-a-frame-within-a-frame-definition/" }
+  - { name: "Tseng, Chuang, Tang and Wen 2024, SAGE Open: closed frames and eye movements (summary read)", url: "https://ideas.repec.org/a/sae/sagope/v14y2024i4p21582440241290629.html" }
+  - { name: "Shimono and others 2021: a frame at a distance from a photo, 32 and 12 people (summary read)", url: "https://europepmc.org/article/MED/34386881" }
+  - { name: "Enns and MacDonald 2013: clarity and blur in guiding visual attention (summary read)", url: "https://europepmc.org/article/MED/22984991" }

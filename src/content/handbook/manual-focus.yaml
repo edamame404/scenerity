@@ -1,0 +1,49 @@
+title: { en: Focusing by hand, uk: Ручне фокусування }
+summary:
+  en: You turn the ring yourself. The camera can help with a magnified view or coloured outlines, and it takes more time.
+  uk: Ви самі повертаєте кільце. Камера може допомогти збільшенням або кольоровими контурами, але це займає більше часу.
+cover: shot:pink-blossom-and-thorns
+related: [focus-modes, focus-areas, depth-of-field, close-up]
+figures:
+  flowers:
+    kind: photo
+    image: shot:pink-blossom-and-thorns
+    caption:
+      en: Focused by hand, as the camera recorded. The thorny branch and the twigs around the middle are clear, and the leaves on the right are softer. Whether a magnified view or outlines helped is not recorded.
+      uk: Сфокусовано вручну, так записала камера. Гілка з шипами й гілочки біля середини чіткі, а листя праворуч м’якше. Чи допомагали збільшення або контури, не записано.
+  helpers:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: cote-d-azur/27-pebbles
+        alt: { en: "Small pebbles, most of them pale, on a large reddish rock in the sun. The stones far behind are blurred.", uk: "Дрібні, переважно світлі камінці на великому червонуватому камені під сонцем. Каміння далеко позаду розмите." }
+        note: { en: "The pebbles in the middle are clear. The nearest ones are a little soft, and the ground far behind is blurred.", uk: "Камінці посередині чіткі. Найближчі трохи нерізкі, а земля далеко позаду розмита." }
+      - label: { en: Outlines, uk: Контури }
+        image: cote-d-azur/27-pebbles
+        alt: { en: "The same pebbles with coloured lines along the strongest edges of the pebbles and their shadows. There are no lines on the blurred stones behind.", uk: "Ті самі камінці з кольоровими лініями вздовж найсильніших країв камінців і їхніх тіней. На розмитому камінні позаду ліній немає." }
+        draw: [{ path: [[0.366, 0.513], [0.368, 0.523], [0.361, 0.528], [0.368, 0.523], [0.372, 0.528], [0.386, 0.520], [0.397, 0.523], [0.402, 0.530], [0.409, 0.558], [0.408, 0.574], [0.402, 0.586], [0.392, 0.592], [0.371, 0.592], [0.361, 0.579], [0.360, 0.553], [0.356, 0.553], [0.343, 0.569], [0.343, 0.595], [0.347, 0.600], [0.364, 0.604], [0.383, 0.602], [0.397, 0.595], [0.399, 0.604], [0.396, 0.607], [0.392, 0.602], [0.391, 0.609], [0.387, 0.604], [0.389, 0.610], [0.379, 0.609], [0.362, 0.617], [0.362, 0.623], [0.377, 0.640], [0.382, 0.661], [0.396, 0.673], [0.427, 0.666], [0.454, 0.653], [0.468, 0.641], [0.493, 0.660], [0.507, 0.663], [0.533, 0.655], [0.538, 0.660], [0.534, 0.661], [0.537, 0.663], [0.536, 0.653], [0.552, 0.645], [0.560, 0.635], [0.556, 0.592], [0.560, 0.564], [0.521, 0.559], [0.516, 0.554], [0.506, 0.536], [0.523, 0.521], [0.519, 0.523]] }, { path: [[0.587, 0.429], [0.543, 0.442], [0.531, 0.459], [0.524, 0.461], [0.504, 0.451], [0.469, 0.452], [0.463, 0.464], [0.472, 0.475], [0.461, 0.477], [0.462, 0.484], [0.474, 0.487], [0.480, 0.498], [0.476, 0.487], [0.463, 0.484], [0.461, 0.479], [0.472, 0.477], [0.464, 0.467], [0.464, 0.461], [0.470, 0.452], [0.504, 0.451], [0.518, 0.457], [0.527, 0.470], [0.529, 0.505], [0.524, 0.515], [0.518, 0.516], [0.511, 0.508], [0.507, 0.508], [0.507, 0.513], [0.509, 0.515], [0.507, 0.510], [0.511, 0.508], [0.517, 0.516], [0.523, 0.513], [0.531, 0.521], [0.552, 0.516], [0.558, 0.521], [0.570, 0.551], [0.568, 0.584], [0.581, 0.599], [0.581, 0.590], [0.578, 0.592], [0.568, 0.582], [0.570, 0.562]] }, { path: [[0.360, 0.403], [0.357, 0.411], [0.358, 0.418], [0.357, 0.411], [0.360, 0.405], [0.363, 0.406], [0.363, 0.413], [0.372, 0.413], [0.364, 0.421], [0.370, 0.465], [0.376, 0.465], [0.381, 0.452], [0.388, 0.451], [0.391, 0.462], [0.392, 0.459], [0.401, 0.461], [0.393, 0.459], [0.389, 0.451], [0.394, 0.444], [0.400, 0.454], [0.408, 0.456], [0.409, 0.444], [0.416, 0.447], [0.402, 0.441], [0.412, 0.428], [0.419, 0.433], [0.418, 0.447], [0.426, 0.459], [0.418, 0.446], [0.419, 0.431], [0.411, 0.429], [0.404, 0.418], [0.393, 0.423], [0.394, 0.428], [0.402, 0.429], [0.398, 0.438], [0.389, 0.438], [0.399, 0.438], [0.402, 0.433]] }, { path: [[0.451, 0.497], [0.424, 0.512], [0.418, 0.523], [0.417, 0.538], [0.429, 0.539], [0.450, 0.562], [0.472, 0.562], [0.492, 0.549], [0.497, 0.574], [0.471, 0.595], [0.471, 0.589], [0.477, 0.584], [0.473, 0.576], [0.477, 0.582], [0.471, 0.587], [0.470, 0.597], [0.497, 0.576]] }, { path: [[0.268, 0.620], [0.253, 0.633], [0.250, 0.643], [0.252, 0.668], [0.269, 0.702], [0.289, 0.714], [0.302, 0.734], [0.308, 0.735], [0.314, 0.748], [0.314, 0.743], [0.294, 0.719], [0.270, 0.702], [0.262, 0.691], [0.250, 0.661], [0.250, 0.643], [0.254, 0.633]] }, { path: [[0.478, 0.360], [0.469, 0.385], [0.464, 0.382], [0.469, 0.367], [0.463, 0.365], [0.466, 0.385], [0.457, 0.387], [0.458, 0.391], [0.449, 0.391], [0.449, 0.385], [0.444, 0.383], [0.438, 0.395], [0.430, 0.393], [0.418, 0.403], [0.410, 0.403], [0.406, 0.398], [0.392, 0.406], [0.381, 0.403], [0.378, 0.406], [0.392, 0.406], [0.403, 0.400], [0.416, 0.403]] }, { path: [[0.476, 0.378], [0.476, 0.391], [0.480, 0.401], [0.501, 0.416], [0.539, 0.426], [0.588, 0.423], [0.599, 0.413], [0.601, 0.416], [0.597, 0.424]] }, { path: [[0.226, 0.535], [0.222, 0.538], [0.229, 0.548], [0.226, 0.554], [0.216, 0.562], [0.212, 0.556], [0.198, 0.562], [0.193, 0.571], [0.193, 0.579], [0.206, 0.586], [0.200, 0.602], [0.202, 0.607], [0.218, 0.607], [0.222, 0.612], [0.223, 0.609], [0.221, 0.612], [0.218, 0.607], [0.240, 0.597]] }, { path: [[0.532, 0.317], [0.531, 0.322], [0.533, 0.317], [0.536, 0.326], [0.521, 0.329], [0.518, 0.322], [0.517, 0.329], [0.501, 0.334], [0.480, 0.354], [0.472, 0.350], [0.477, 0.345], [0.473, 0.345], [0.471, 0.337], [0.473, 0.334], [0.479, 0.337], [0.472, 0.334], [0.472, 0.352], [0.481, 0.355]] }, { path: [[0.351, 0.536], [0.334, 0.559], [0.317, 0.574], [0.282, 0.574], [0.288, 0.574], [0.293, 0.584], [0.328, 0.604], [0.327, 0.599], [0.324, 0.602], [0.319, 0.599]] }, { path: [[0.352, 0.421], [0.344, 0.426], [0.344, 0.442], [0.350, 0.454], [0.352, 0.474], [0.362, 0.479], [0.368, 0.487], [0.370, 0.500], [0.418, 0.490], [0.426, 0.495], [0.420, 0.490]] }, { path: [[0.462, 0.584], [0.477, 0.625], [0.472, 0.633], [0.464, 0.635], [0.442, 0.627], [0.427, 0.632], [0.411, 0.613]] }]
+        note: { en: "Lines follow strong edges, including the edges of shadows. A few run around the nearest pebbles, which are a little soft.", uk: "Лінії йдуть уздовж виразних країв, зокрема країв тіней. Деякі обводять найближчі камінці, які трохи нерізкі." }
+      - label: { en: Magnified, uk: Збільшення }
+        image: edit:manual-focus/pebbles-magnified
+        alt: { en: "The middle of the same photo, enlarged three times. Grain and cracks on the pebbles can be seen, and the rest of the scene is gone.", uk: "Середина того самого фото, збільшена втричі. Видно зернистість і тріщинки на камінцях, а решти сцени немає." }
+        note: { en: "Small detail is easy to judge, and the frame is out of sight.", uk: "Дрібні деталі легко оцінити, але всього кадру не видно." }
+    edit: { en: "the last step is a part of the photo, cut out and enlarged.", uk: "на останньому кроці вирізано й збільшено частину фото." }
+    caption:
+      en: An imitation of two helpers. The outlines were found on the finished photo by a small program for this article, limited to the pebbles; a camera's own outlines can look different.
+      uk: Імітація двох підказок. Контури знайшла на готовому фото невелика програма для цієї статті, лише в межах камінців; власні контури камери можуть виглядати інакше.
+  mesh:
+    kind: photo
+    image: cote-d-azur/21-through-the-screen
+    caption:
+      en: Leaves behind a fine window mesh. Here the mesh is clear and the leaves are soft. With the ring you could choose either of the two.
+      uk: Листя за дрібною віконною сіткою. Тут сітка чітка, а листя розмите. Кільцем можна вибрати одне або друге.
+sources:
+  - { name: "Canon EOS R6 Mark II manual: manual focus, outlines, focus guide", url: "https://cam.start.canon/en/C012/manual/html/UG-05_AF-Drive_0090.html" }
+  - { name: "Fujifilm X-T3 manual: help for manual focus, depth scale", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_shooting/af_mf_setting/index.html" }
+  - { name: "Nikon Z6III manual: focus peaking", url: "https://onlinemanual.nikonimglib.com/z6III/en/csma_focus_peaking_225.html" }
+  - { name: "OM System OM-1 Mark II manual: manual focus assist", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/mf_assist_74.html" }
+  - { name: "Sony A7 IV help guide: manual focus and direct manual focus", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
+  - { name: "Apple: camera tools on iPhone", url: "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios" }
+  - { name: "Zeiss, H. H. Nasse, 2010: Depth of field and bokeh", url: "https://lenspire.zeiss.com/photo/app/uploads/2022/02/technical-article-depth-of-field-and-bokeh.pdf" }
+  - { name: "Edward Dozier, 2025: Nikon Z8, manual focus at 400 percent zoom against autofocus", url: "https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy" }
+  - { name: "Edward Dozier, 2021: focus peaking accuracy on the Nikon D850", url: "https://www.photoartfromscience.com/single-post/focus-peaking-accuracy-analysis-for-the-nikon-d850" }

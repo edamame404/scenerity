@@ -1,0 +1,61 @@
+title: { en: "Circles, rectangles and other shapes", uk: "Кола, прямокутники та інші фігури" }
+summary:
+  en: A circle seen at a slant becomes an oval, and a rectangle gets uneven corners. In many tests people liked round shapes somewhat more than angular ones, though not in every case.
+  uk: Коло, видиме під кутом, стає овалом, а кути прямокутника стають неоднаковими. У багатьох тестах округлі форми подобалися людям дещо більше за кутасті, але не в кожному випадку.
+cover: tuscany/12-glitter-ring
+related: [curves, triangles, angles, converging-verticals, vanishing-points, patterns]
+figures:
+  round:
+    kind: pair
+    items:
+      - image: geneva/15-oysters
+        label: { en: Seen from above, uk: Вигляд згори }
+        alt: { en: "A white plate with oysters and lemon on a tray, seen from above, with a bread basket and small bowls around it. A line drawn along its rim is close to a circle.", uk: "Біла тарілка з устрицями й лимоном на таці, вигляд згори, довкола кошик із хлібом і мисочки. Лінія, проведена по її краю, близька до кола." }
+        note: { en: "The rim is about as tall as it is wide.", uk: "Висота контуру приблизно дорівнює ширині." }
+        draw: [{ path: [[0.722, 0.879], [0.689, 0.919], [0.65, 0.946], [0.608, 0.959], [0.565, 0.958], [0.522, 0.942], [0.483, 0.913], [0.449, 0.872], [0.421, 0.82], [0.401, 0.761], [0.391, 0.697], [0.39, 0.632], [0.399, 0.569], [0.417, 0.511], [0.444, 0.461], [0.477, 0.421], [0.516, 0.394], [0.558, 0.381], [0.601, 0.382], [0.643, 0.398], [0.683, 0.427], [0.717, 0.468], [0.745, 0.52], [0.764, 0.579], [0.775, 0.643], [0.776, 0.708], [0.767, 0.771], [0.749, 0.829], [0.722, 0.879]] }]
+      - image: shot:plate-from-the-side
+        label: { en: Seen at a slant, uk: Вигляд під кутом }
+        alt: { en: "The same plate from a low angle, with a window behind it. The line drawn along its rim is an oval, wider than it is tall.", uk: "Та сама тарілка під невеликим кутом, позаду вікно. Лінія, проведена по її краю, має форму овалу, ширина якого більша за висоту." }
+        note: { en: "The rim is about three fifths as tall as it is wide.", uk: "Висота контуру становить приблизно три п’ятих ширини." }
+        draw: [{ path: [[0.892, 0.793], [0.883, 0.826], [0.855, 0.857], [0.81, 0.885], [0.751, 0.908], [0.681, 0.926], [0.602, 0.937], [0.519, 0.94], [0.436, 0.937], [0.357, 0.926], [0.286, 0.908], [0.227, 0.885], [0.183, 0.857], [0.155, 0.826], [0.146, 0.793], [0.155, 0.76], [0.183, 0.729], [0.227, 0.701], [0.286, 0.678], [0.357, 0.66], [0.436, 0.649], [0.519, 0.645], [0.602, 0.649], [0.681, 0.66], [0.751, 0.678], [0.81, 0.701], [0.855, 0.729], [0.883, 0.76], [0.892, 0.793]] }]
+    caption:
+      en: One plate in two photos. The second is also upright and takes in the window, and the plate is darker in it.
+      uk: Одна тарілка на двох фото. Друге ще й вертикальне, у кадр потрапило вікно, а сама тарілка на ньому темніша.
+  lilies:
+    kind: photo
+    image: malaga/25-giant-lilies
+    draw: [{ path: [[0.43, 0.52], [0.428, 0.534], [0.422, 0.547], [0.413, 0.559], [0.401, 0.569], [0.386, 0.577], [0.37, 0.581], [0.353, 0.583], [0.336, 0.581], [0.32, 0.577], [0.305, 0.569], [0.293, 0.559], [0.284, 0.547], [0.278, 0.534], [0.276, 0.52], [0.278, 0.506], [0.284, 0.493], [0.293, 0.481], [0.305, 0.471], [0.32, 0.463], [0.336, 0.459], [0.353, 0.457], [0.37, 0.459], [0.386, 0.463], [0.401, 0.471], [0.413, 0.481], [0.422, 0.493], [0.428, 0.506], [0.43, 0.52]] }, { path: [[0.289, 0.15], [0.288, 0.156], [0.283, 0.161], [0.277, 0.165], [0.268, 0.169], [0.257, 0.171], [0.246, 0.172], [0.236, 0.171], [0.225, 0.169], [0.216, 0.165], [0.21, 0.161], [0.205, 0.156], [0.204, 0.15], [0.205, 0.144], [0.21, 0.139], [0.216, 0.135], [0.225, 0.131], [0.236, 0.129], [0.246, 0.128], [0.257, 0.129], [0.268, 0.131], [0.277, 0.135], [0.283, 0.139], [0.288, 0.144], [0.289, 0.15]] }]
+    caption:
+      en: The outlined leaf in front is a little more than half as tall as it is wide. The one far behind it is about a third as tall as it is wide, because the camera sees it at a lower angle.
+      uk: Висота обведеного листка попереду становить трохи більше половини його ширини. У листка далеко за ним це приблизно третина, бо камера бачить його під меншим кутом до води.
+  building:
+    kind: photo
+    image: day-in-bratislava/18-white-building
+    draw:
+      - path: [[0.606, 0.1975], [0.89, 0.162], [0.915, 0.317], [0.613, 0.344], [0.606, 0.1975]]
+      - path: [[0.674, 0.865], [0.672, 0.56], [0.679, 0.548], [0.692, 0.537], [0.712, 0.527], [0.75, 0.5195], [0.795, 0.517], [0.835, 0.52], [0.872, 0.5275], [0.888, 0.536], [0.896, 0.546], [0.931, 0.862]]
+    caption:
+      en: Openings like the upper one are normally built with right angles. From below and from the side its outline has corners of about 99, 86, 91 and 84 degrees. The round tower under it is a cylinder, with two straight sides and a curved top.
+      uk: Такі отвори, як верхній, зазвичай будують із прямими кутами. Знизу і збоку кути його контуру мають приблизно 99, 86, 91 і 84 градуси. Кругла вежа під ним є циліндром із двома прямими боками й заокругленим верхом.
+  barrier:
+    kind: photo
+    image: warsaw/01-came-barrier
+    draw: [{ path: [[0.417, 0.648], [0.447, 0.622], [0.551, 0.632], [0.575, 0.663], [0.576, 0.805], [0.552, 0.826], [0.449, 0.807], [0.419, 0.78], [0.417, 0.648]] }]
+    caption:
+      en: The blue face of this parking barrier has eight corners, like a rectangle with its corners cut off. The side of the box is visible too, so it reads as a solid thing.
+      uk: Синя грань цього шлагбаума має вісім кутів, як прямокутник зі зрізаними кутами. Видно й бік коробки, тому вона сприймається як об’ємна річ.
+  chimneys:
+    kind: photo
+    image: barcelona/01-chimneys
+    draw: [{ path: [[0.793, 0.089], [0.792, 0.105], [0.788, 0.119], [0.783, 0.132], [0.775, 0.143], [0.767, 0.152], [0.757, 0.157], [0.747, 0.158], [0.736, 0.157], [0.726, 0.152], [0.718, 0.143], [0.71, 0.132], [0.705, 0.119], [0.701, 0.105], [0.7, 0.09], [0.701, 0.074], [0.705, 0.06], [0.71, 0.047], [0.718, 0.036], [0.726, 0.027], [0.736, 0.022], [0.747, 0.021], [0.757, 0.022], [0.767, 0.027], [0.775, 0.036], [0.783, 0.047], [0.788, 0.06], [0.792, 0.074], [0.793, 0.089]] }, { path: [[0.204, 0.492], [0.203, 0.505], [0.2, 0.518], [0.195, 0.53], [0.188, 0.54], [0.181, 0.547], [0.172, 0.552], [0.163, 0.553], [0.153, 0.552], [0.144, 0.547], [0.137, 0.54], [0.13, 0.53], [0.125, 0.518], [0.122, 0.505], [0.121, 0.492], [0.122, 0.478], [0.125, 0.465], [0.13, 0.453], [0.137, 0.443], [0.144, 0.436], [0.153, 0.432], [0.163, 0.43], [0.172, 0.432], [0.181, 0.436], [0.188, 0.443], [0.195, 0.453], [0.2, 0.465], [0.203, 0.478], [0.204, 0.492]] }, { line: [0.713, 0.143, 0.619, 0.385] }, { line: [0.777, 0.143, 0.851, 0.385] }]
+    caption:
+      en: The balls look round although the camera is below them. The chimneys narrow towards the top like cones, but flat sides meet along their edges, so they are closer to pyramids.
+      uk: Кулі виглядають круглими, хоча камера нижче від них. Димарі звужуються догори, як конуси, але їхні пласкі боки сходяться на ребрах, тож вони ближчі до пірамід.
+sources:
+  - { name: "Ellipse, Wikipedia: a circle seen from the side", url: "https://en.wikipedia.org/wiki/Ellipse" }
+  - { name: "Perspective, Wikipedia: a ball stretched into an oval", url: "https://en.wikipedia.org/wiki/Perspective_(graphical)" }
+  - { name: "Chuquichambi and others 2022: 61 studies of round and angular shapes", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/" }
+  - { name: "Chuquichambi and others 2025: tables and chairs", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12099157/" }
+  - { name: "Tawil and others 2022: 198 people rate angular and rounded living rooms", url: "https://doi.org/10.3389/fpsyg.2022.933344" }
+  - { name: "Pohlmann and others 2025, Scientific Reports: 196 people furnish a virtual room (summary read)", url: "https://doi.org/10.1038/s41598-025-23543-5" }
+  - { name: "Ćwiek and others 2022: bouba and kiki in 25 languages, 917 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8591387/" }

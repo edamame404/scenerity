@@ -1,0 +1,47 @@
+title: { en: Empty space and simplicity, uk: Порожній простір і простота }
+summary:
+  en: Plain areas around the subject leave few things to look at. They also make the subject small and give less detail.
+  uk: Однорідні ділянки навколо об’єкта лишають у кадрі мало такого, що можна розглядати. Водночас об’єкт стає малим, а деталей менше.
+cover: rome/23-plane
+related: [subject-size, balance, separation, patterns, cropping]
+figures:
+  plane:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: rome/23-plane
+        alt: { en: "A tiny aeroplane near the middle of a wide, soft grey sky.", uk: "Крихітний літак біля середини широкого м’яко-сірого неба." }
+        note: { en: "The plane covers far less than 1 percent of the photo. The rest is sky.", uk: "Літак займає значно менше ніж 1 відсоток фото. Решта є небом." }
+      - label: { en: Half the width, uk: Половина ширини }
+        image: edit:negative-space/plane-half
+        alt: { en: "A closer crop of the same sky. The plane is twice as wide, and its wings and tail are easy to make out.", uk: "Тісніший кадр того самого неба. Літак удвічі ширший, крила й хвіст легко розгледіти." }
+        note: { en: "Keeps 25 percent of the published photo. Less cloud is left around the plane.", uk: "Зберігає 25 відсотків опублікованого фото. Хмар навколо літака менше." }
+      - label: { en: A quarter of the width, uk: Чверть ширини }
+        image: edit:negative-space/plane-quarter
+        alt: { en: "A much closer crop. The plane is four times as wide as in the whole photo, the sky is almost one tone, and the grain is visible.", uk: "Набагато тісніший кадр. Літак учетверо ширший, ніж на всьому фото, небо майже одного тону, видно зерно." }
+        note: { en: "Keeps 6 percent. The shape of the plane is clear, and so is the grain of the photo.", uk: "Зберігає 6 відсотків. Форму літака добре видно, зерно фото теж." }
+    edit:
+      en: two crops around the plane, which stays at the same place in the frame.
+      uk: два обрізані варіанти навколо літака, який лишається на тому самому місці в кадрі.
+    caption:
+      en: One plane with three amounts of sky around it.
+      uk: Один літак із трьома різними кількостями неба навколо.
+  cat:
+    kind: photo
+    image: cote-d-azur/13-cat-on-wall
+    draw: [{ line: [0, 0.515, 1, 0.515], dash: true }]
+    caption:
+      en: Two plain areas, a pale sky and a dark wall, meet at the dashed line. Two ears, the upper part of a head and one thin line are what breaks the edge between them.
+      uk: Дві однорідні ділянки, світле небо й темна стіна, сходяться на штриховій лінії. Межу між ними порушують лише два вуха, верхня частина голови й одна тонка лінія.
+  pond:
+    kind: photo
+    image: malaga/26-ducks
+    caption:
+      en: Here nearly the whole frame is filled with leaves, grass, reflections and birds. The ducks have to be found among them.
+      uk: Тут майже весь кадр заповнений листям, травою, відображеннями й птахами. Качок серед них доводиться шукати.
+sources:
+  - { name: "Negative space, Wikipedia", url: "https://en.wikipedia.org/wiki/Negative_space" }
+  - { name: "Composition (visual arts), Wikipedia: positive and negative space, simplification", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }
+  - { name: "Linsen, Leyssen, Sammartino and Palmer 2011, Perception: size in the frame, three experiments with 23, 84 and 28 people", url: "https://lirias.kuleuven.be/retrieve/173050" }
+  - { name: "Güçlütürk, Jacobs and van Lier 2016, Frontiers in Human Neuroscience: liking and complexity, 30 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/" }
+  - { name: "Technical report EECS-2012-94, University of California, Berkeley: crops of 68 photographs", url: "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html" }

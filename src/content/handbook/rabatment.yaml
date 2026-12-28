@@ -1,0 +1,89 @@
+title: { en: Rabatment, uk: Рабатмент }
+summary:
+  en: A square is fitted into one end of the frame, and its inner side becomes a place for the subject or for an edge. In a 3:2 frame that side falls on a line of thirds.
+  uk: В один кінець кадру вписують квадрат, і його внутрішня сторона стає місцем для об’єкта або межі. У кадрі 3:2 ця сторона збігається з лінією третин.
+cover: barcelona/27-boardwalk
+related: [rule-of-thirds, other-grids, aspect-ratio, diagonal-method, golden-ratio, golden-spiral, cropping]
+figures:
+  squares:
+    kind: steps
+    steps:
+      - label: { en: Right square, uk: Правий квадрат }
+        image: day-in-bratislava/11-frosted-glass
+        alt: { en: "Frosted glass panels in black frames, with a square marked at the right end of the photo. The strip on the left is shaded. The inner side of the square runs along the left black upright.", uk: "Панелі з матового скла в чорних рамах, у правому кінці фото позначено квадрат. Смугу ліворуч затемнено. Внутрішня сторона квадрата йде вздовж лівої чорної стійки." }
+        draw: [{ window: [0.3332, 0, 0.6668, 1] }]
+        note: { en: "Its inner side is a third of the way from the left edge, on the left black upright.", uk: "Його внутрішня сторона на третині ширини від лівого краю, на лівій чорній стійці." }
+      - label: { en: Left square, uk: Лівий квадрат }
+        image: day-in-bratislava/11-frosted-glass
+        alt: { en: "The same panels with a square marked at the left end. The strip on the right is shaded. The inner side of the square runs just to the left of the right black upright.", uk: "Ті самі панелі, квадрат позначено в лівому кінці. Смугу праворуч затемнено. Внутрішня сторона квадрата йде одразу ліворуч від правої чорної стійки." }
+        draw: [{ window: [0, 0, 0.6668, 1] }]
+        note: { en: "Its inner side is two thirds of the way across, just to the left of the other upright.", uk: "Його внутрішня сторона на двох третинах ширини, одразу ліворуч від другої стійки." }
+      - label: { en: Both lines, uk: Обидві лінії }
+        image: day-in-bratislava/11-frosted-glass
+        alt: { en: "The same panels, nothing shaded, with two upright lines at one third and two thirds of the width. They mark the inner sides of the two squares.", uk: "Ті самі панелі без затемнення, з двома вертикальними лініями на третині та двох третинах ширини. Це внутрішні сторони двох квадратів." }
+        draw: [{ line: [0.3332, 0, 0.3332, 1] }, { line: [0.6668, 0, 0.6668, 1] }]
+        note: { en: "The squares overlap, and the middle third belongs to both.", uk: "Квадрати накладаються, і середня третина належить обом." }
+    caption:
+      en: Two squares in a 3:2 photo, one from each end. The black uprights stand at or beside their inner sides.
+      uk: Два квадрати у фото 3:2, по одному з кожного кінця. Чорні стійки стоять на їхніх внутрішніх сторонах або поруч.
+  shapes:
+    kind: steps
+    steps:
+      - label: { en: "4:3", uk: "4:3" }
+        image: geneva/07-leaf-on-water
+        alt: { en: "An orange leaf on pale green water, with a 4:3 frame marked. Two upright lines stand at a quarter and three quarters of that frame, and the right one passes through the leaf.", uk: "Помаранчевий листок на світло-зеленій воді, позначено рамку 4:3. Дві вертикальні лінії стоять на чверті й трьох чвертях цієї рамки, права проходить через листок." }
+        draw: [{ window: [0.0556, 0, 0.8889, 1] }, { line: [0.2778, 0, 0.2778, 1] }, { line: [0.7222, 0, 0.7222, 1] }]
+        note: { en: "The lines are at 25 and 75 percent, the same as quarters.", uk: "Лінії на 25 і 75 відсотках, там само, де чверті." }
+      - label: { en: "3:2", uk: "3:2" }
+        image: geneva/07-leaf-on-water
+        alt: { en: "The whole photo, 3:2. The two lines stand at one third and two thirds of the width, and the leaf is to the right of the right one.", uk: "Усе фото, 3:2. Дві лінії стоять на третині та двох третинах ширини, листок праворуч від правої." }
+        draw: [{ line: [0.3333, 0, 0.3333, 1] }, { line: [0.6667, 0, 0.6667, 1] }]
+        note: { en: "At 33.3 and 66.7 percent, the same as thirds.", uk: "На 33,3 і 66,7 відсотка, там само, де третини." }
+      - label: { en: "16:9", uk: "16:9" }
+        image: geneva/07-leaf-on-water
+        alt: { en: "A 16:9 frame marked across the full width of the photo. The two lines stand close together, on either side of the middle.", uk: "Рамку 16:9 позначено на всю ширину фото. Дві лінії стоять близько одна до одної, обабіч середини." }
+        draw: [{ window: [0, 0.0781, 1, 0.8438] }, { line: [0.4375, 0.0781, 0.4375, 0.9219] }, { line: [0.5625, 0.0781, 0.5625, 0.9219] }]
+        note: { en: "At about 44 and 56 percent, close to the middle.", uk: "Приблизно на 44 і 56 відсотках, близько до середини." }
+      - label: { en: "2:1", uk: "2:1" }
+        image: geneva/07-leaf-on-water
+        alt: { en: "A 2:1 frame marked across the full width of the photo, with one line down its middle.", uk: "Рамку 2:1 позначено на всю ширину фото, посередині одна лінія." }
+        draw: [{ window: [0, 0.125, 1, 0.75] }, { line: [0.5, 0.125, 0.5, 0.875] }]
+        note: { en: "The two squares fill the frame and meet in the middle.", uk: "Два квадрати заповнюють кадр і сходяться посередині." }
+      - label: { en: "65:24", uk: "65:24" }
+        image: geneva/07-leaf-on-water
+        alt: { en: "A long 65:24 frame marked across the full width of the photo. The lines stand at 37 and 63 percent of the width, with a gap between the two squares.", uk: "Довгу рамку 65:24 позначено на всю ширину фото. Лінії стоять на 37 і 63 відсотках ширини, між двома квадратами є проміжок." }
+        draw: [{ window: [0, 0.2231, 1, 0.5538] }, { line: [0.3692, 0.2231, 0.3692, 0.7769] }, { line: [0.6308, 0.2231, 0.6308, 0.7769] }]
+        note: { en: "The squares no longer touch. A strip between them belongs to neither.", uk: "Квадрати вже не торкаються. Смуга між ними не належить жодному." }
+    caption:
+      en: The inner sides of the squares in five shapes of frame. The shaded part is what a crop of that shape would leave out.
+      uk: Внутрішні сторони квадратів у п’яти форматах кадру. Затемнена частина показує, що відрізав би такий формат.
+  boardwalk:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: barcelona/27-boardwalk
+        alt: { en: "A pale boardwalk on the left, dark water and reeds on the right. The line, the inner side of the right square, runs down over the planks, to the left of their edge.", uk: "Світлий дерев’яний настил ліворуч, темна вода й очерет праворуч. Лінія, внутрішня сторона правого квадрата, проходить по дошках, ліворуч від їхнього краю." }
+        draw: [{ line: [0.3245, 0, 0.3245, 1] }]
+        note: { en: "The line is at 32 percent of the width. The edge of the boards goes from 39 percent at the top to 44 at the bottom.", uk: "Лінія на 32 відсотках ширини. Край дощок іде від 39 відсотків угорі до 44 внизу." }
+      - label: { en: Cropped, uk: Обрізано }
+        image: edit:rabatment/boardwalk-square
+        alt: { en: "The same boardwalk in a longer, lower frame. The line now runs along the slanting edge of the boards and crosses it a little above half the height.", uk: "Той самий настил у довшому й нижчому кадрі. Тепер лінія йде вздовж похилого краю дощок і перетинає його трохи вище від половини висоти." }
+        draw: [{ line: [0.415, 0, 0.415, 1] }]
+        note: { en: "The line is at 41.5 percent and crosses the edge of the boards, which slants a little.", uk: "Лінія на 41,5 відсотка й перетинає край дощок, який трохи похилий." }
+    edit:
+      en: strips were cut off the top and the bottom. The crop keeps 87 percent of the published photo.
+      uk: відрізано смуги вгорі та внизу. Кадр зберігає 87 відсотків опублікованого фото.
+    caption:
+      en: The line is the inner side of the square at the right end. A lower frame has a smaller square, so the line moves right, towards the edge of the boards. The water and the reeds fill nearly all of the square.
+      uk: Лінія позначає внутрішню сторону квадрата в правому кінці. У нижчому кадрі квадрат менший, тож лінія зсувається праворуч, до краю дощок. Вода й очерет заповнюють майже весь квадрат.
+  clock:
+    kind: photo
+    image: day-in-bratislava/12-clock
+    draw: [{ line: [0, 0.3332, 1, 0.3332] }, { line: [0, 0.6668, 1, 0.6668] }]
+    alt: { en: "A large clock and rows of small bells on a pale wall above a dark passage. Two level lines are drawn: the upper one just above the seam under the clock, the lower one where the pale wall ends.", uk: "Великий годинник і ряди маленьких дзвонів на світлій стіні над темним проходом. Намальовано дві горизонтальні лінії: верхня трохи вище від шва під годинником, нижня там, де закінчується світла стіна." }
+    caption:
+      en: In an upright photo the squares sit at the top and at the bottom. The upper square ends where the pale wall ends. The lower one begins just above the seam under the clock.
+      uk: У вертикальному фото квадрати лежать угорі та внизу. Верхній квадрат закінчується там, де закінчується світла стіна. Нижній починається трохи вище від шва під годинником.
+sources:
+  - { name: "Rabatment of the rectangle, Wikipedia", url: "https://en.wikipedia.org/wiki/Rabatment_of_the_rectangle" }
+  - { name: "The Art History Project: advanced composition techniques", url: "https://arthistoryproject.com/essays/advanced-composition-techniques" }

@@ -1,0 +1,1979 @@
+{
+	"rule-of-thirds/leaf-on-a-crossing": {
+		"photo": "geneva/07-leaf-on-water",
+		"ops": [
+			[
+				"crop",
+				0.3578,
+				0.355,
+				0.55,
+				0.55
+			]
+		]
+	},
+	"rule-of-thirds/leaf-in-the-middle": {
+		"photo": "geneva/07-leaf-on-water",
+		"ops": [
+			[
+				"crop",
+				0.4495,
+				0.4467,
+				0.55,
+				0.55
+			]
+		]
+	},
+	"golden-spiral/stairs-crop": {
+		"photo": "day-in-bratislava/16-spiral-stairs",
+		"ops": [
+			[
+				"crop",
+				0.188,
+				0.289,
+				0.69,
+				0.69
+			]
+		]
+	},
+	"aspect-ratio/harbour-square": {
+		"photo": "geneva/24-harbour-under-clouds",
+		"ops": [
+			[
+				"crop",
+				0.27,
+				0,
+				0.6667,
+				1
+			]
+		]
+	},
+	"level-and-tilt/boat-turned-2": {
+		"photo": "low-sun-on-the-water/06-boat-at-sunset",
+		"ops": [
+			[
+				"turn",
+				2
+			]
+		]
+	},
+	"light-and-dark/villa-three-tones": {
+		"photo": "geneva/18-villa-in-storm-light",
+		"ops": [
+			[
+				"tones",
+				3
+			]
+		]
+	},
+	"light-and-dark/leaf-lower-contrast": {
+		"photo": "geneva/07-leaf-on-water",
+		"ops": [
+			[
+				"contrast",
+				0.5,
+				51
+			]
+		]
+	},
+	"light-and-dark/leaf-higher-contrast": {
+		"photo": "geneva/07-leaf-on-water",
+		"ops": [
+			[
+				"contrast",
+				2,
+				51
+			]
+		]
+	},
+	"depth-of-field/chandelier-first": {
+		"photo": "vienna/24-chandeliers",
+		"ops": [
+			[
+				"crop",
+				0.5,
+				0.2,
+				0.3,
+				0.3
+			]
+		]
+	},
+	"depth-of-field/chandelier-second": {
+		"photo": "vienna/24-chandeliers",
+		"ops": [
+			[
+				"crop",
+				0.34,
+				0.46,
+				0.3,
+				0.3
+			]
+		]
+	},
+	"depth-of-field/chandelier-last": {
+		"photo": "vienna/24-chandeliers",
+		"ops": [
+			[
+				"crop",
+				0.25,
+				0.7,
+				0.3,
+				0.3
+			]
+		]
+	},
+	"manual-focus/pebbles-magnified": {
+		"photo": "cote-d-azur/27-pebbles",
+		"ops": [
+			[
+				"crop",
+				0.33,
+				0.28,
+				0.33,
+				0.33
+			]
+		]
+	},
+	"iso/gull-some-noise": {
+		"photo": "geneva/09-gull-taking-off",
+		"ops": [
+			[
+				"noise",
+				5
+			]
+		]
+	},
+	"iso/gull-much-noise": {
+		"photo": "geneva/09-gull-taking-off",
+		"ops": [
+			[
+				"noise",
+				13
+			]
+		]
+	},
+	"metering/swan-measured": {
+		"photo": "geneva/06-swan-from-above",
+		"ops": [
+			[
+				"light",
+				-1.67
+			]
+		]
+	},
+	"metering/water-measured": {
+		"photo": "geneva/06-swan-from-above",
+		"ops": [
+			[
+				"light",
+				2.58
+			]
+		]
+	},
+	"exposure-compensation/goal-minus-1": {
+		"photo": "geneva/23-goal-in-the-park",
+		"ops": [
+			[
+				"light",
+				-1
+			]
+		]
+	},
+	"exposure-compensation/goal-plus-1": {
+		"photo": "geneva/23-goal-in-the-park",
+		"ops": [
+			[
+				"light",
+				1
+			]
+		]
+	},
+	"histogram-and-clipping/tree-darker": {
+		"photo": "geneva/22-pollarded-tree",
+		"ops": [
+			[
+				"light",
+				-1.5
+			]
+		]
+	},
+	"histogram-and-clipping/tree-lighter": {
+		"photo": "geneva/22-pollarded-tree",
+		"ops": [
+			[
+				"light",
+				1.5
+			]
+		]
+	},
+	"straight-lines/window-turned-45": {
+		"photo": "vienna/32-paper-snowflake",
+		"ops": [
+			[
+				"turn",
+				45
+			]
+		]
+	},
+	"angles/rings-16-9": {
+		"photo": "day-in-bratislava/22-rings",
+		"ops": [
+			[
+				"crop",
+				0,
+				0.1,
+				1,
+				0.8437
+			]
+		]
+	},
+	"angles/rings-square": {
+		"photo": "day-in-bratislava/22-rings",
+		"ops": [
+			[
+				"crop",
+				0.3331,
+				0,
+				0.6669,
+				1
+			]
+		]
+	},
+	"negative-space/plane-half": {
+		"photo": "rome/23-plane",
+		"ops": [
+			[
+				"crop",
+				0.2345,
+				0.2535,
+				0.5,
+				0.5
+			]
+		]
+	},
+	"negative-space/plane-quarter": {
+		"photo": "rome/23-plane",
+		"ops": [
+			[
+				"crop",
+				0.3518,
+				0.3803,
+				0.25,
+				0.25
+			]
+		]
+	},
+	"edges/gondola-space": {
+		"photo": "vienna/31-gondola",
+		"ops": [
+			[
+				"crop",
+				0.18,
+				0.1,
+				0.64,
+				0.64
+			]
+		]
+	},
+	"edges/gondola-touch": {
+		"photo": "vienna/31-gondola",
+		"ops": [
+			[
+				"crop",
+				0.18,
+				0.203,
+				0.64,
+				0.64
+			]
+		]
+	},
+	"edges/gondola-cut": {
+		"photo": "vienna/31-gondola",
+		"ops": [
+			[
+				"crop",
+				0.18,
+				0.3,
+				0.64,
+				0.64
+			]
+		]
+	},
+	"headroom-and-cuts/angel-much": {
+		"photo": "barcelona/36-praying-angel",
+		"ops": [
+			[
+				"crop",
+				0.281,
+				0,
+				0.5,
+				0.5
+			]
+		]
+	},
+	"headroom-and-cuts/angel-some": {
+		"photo": "barcelona/36-praying-angel",
+		"ops": [
+			[
+				"crop",
+				0.281,
+				0.13,
+				0.5,
+				0.5
+			]
+		]
+	},
+	"headroom-and-cuts/angel-little": {
+		"photo": "barcelona/36-praying-angel",
+		"ops": [
+			[
+				"crop",
+				0.281,
+				0.195,
+				0.5,
+				0.5
+			]
+		]
+	},
+	"separation/dragonfly-grey": {
+		"photo": "vienna/15-dragonfly",
+		"ops": [
+			[
+				"colour",
+				0
+			]
+		]
+	},
+	"separation/fish-grey": {
+		"photo": "malaga/10-pale-fish",
+		"ops": [
+			[
+				"colour",
+				0
+			]
+		]
+	},
+	"frame-within-a-frame/forest-without-wall": {
+		"photo": "cote-d-azur/24-through-the-wall",
+		"ops": [
+			[
+				"crop",
+				0.195,
+				0.14,
+				0.555,
+				0.762
+			]
+		]
+	},
+	"sharpening/swan-plain": {
+		"photo": "geneva/03-swan-by-the-wall",
+		"ops": [
+			[
+				"crop",
+				0.25,
+				0.4,
+				0.55,
+				0.3
+			]
+		]
+	},
+	"sharpening/swan-fine": {
+		"photo": "geneva/03-swan-by-the-wall",
+		"ops": [
+			[
+				"crop",
+				0.25,
+				0.4,
+				0.55,
+				0.3
+			],
+			[
+				"sharpen",
+				1.2,
+				0.0015
+			]
+		]
+	},
+	"sharpening/swan-strong": {
+		"photo": "geneva/03-swan-by-the-wall",
+		"ops": [
+			[
+				"crop",
+				0.25,
+				0.4,
+				0.55,
+				0.3
+			],
+			[
+				"sharpen",
+				3,
+				0.004
+			]
+		]
+	},
+	"sharpening/swan-wide": {
+		"photo": "geneva/03-swan-by-the-wall",
+		"ops": [
+			[
+				"crop",
+				0.25,
+				0.4,
+				0.55,
+				0.3
+			],
+			[
+				"sharpen",
+				1,
+				0.04
+			]
+		]
+	},
+	"sharpening/valley-more-contrast": {
+		"photo": "tuscany/20-valley-view",
+		"ops": [
+			[
+				"contrast",
+				1.45,
+				72
+			]
+		]
+	},
+	"noise-reduction-and-grain/sparrows-plain": {
+		"photo": "geneva/13-sparrows-on-a-plate",
+		"ops": [
+			[
+				"crop",
+				0.08,
+				0.55,
+				0.6,
+				0.27
+			]
+		]
+	},
+	"noise-reduction-and-grain/sparrows-smoother": {
+		"photo": "geneva/13-sparrows-on-a-plate",
+		"ops": [
+			[
+				"crop",
+				0.08,
+				0.55,
+				0.6,
+				0.27
+			],
+			[
+				"blur",
+				0.0013
+			]
+		]
+	},
+	"noise-reduction-and-grain/sparrows-smoothest": {
+		"photo": "geneva/13-sparrows-on-a-plate",
+		"ops": [
+			[
+				"crop",
+				0.08,
+				0.55,
+				0.6,
+				0.27
+			],
+			[
+				"blur",
+				0.0035
+			]
+		]
+	},
+	"noise-reduction-and-grain/green-close": {
+		"photo": "lviv/23-green-blur",
+		"ops": [
+			[
+				"crop",
+				0.05,
+				0.05,
+				0.25,
+				0.25
+			]
+		]
+	},
+	"noise-reduction-and-grain/columns-grain": {
+		"photo": "rome/33-castor-columns-blue",
+		"ops": [
+			[
+				"noise",
+				9
+			]
+		]
+	},
+	"blur-and-vignette/swan-all-blurred": {
+		"photo": "geneva/17-swan-no-smoking",
+		"ops": [
+			[
+				"blur",
+				0.008
+			]
+		]
+	},
+	"blur-and-vignette/turbines-corners-cut": {
+		"photo": "lviv/28-turbines-on-the-ridge",
+		"ops": [
+			[
+				"crop",
+				0.15,
+				0.1,
+				0.75,
+				0.75
+			]
+		]
+	},
+	"local-edits/bench-darker": {
+		"photo": "low-sun-on-the-water/03-bench",
+		"ops": [
+			[
+				"light",
+				-1
+			]
+		]
+	},
+	"editing-order/boats-1-crop": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"crop",
+				0.04,
+				0.08,
+				0.9,
+				0.9
+			]
+		]
+	},
+	"editing-order/boats-2-light": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"crop",
+				0.04,
+				0.08,
+				0.9,
+				0.9
+			],
+			[
+				"light",
+				0.6
+			]
+		]
+	},
+	"editing-order/boats-3-contrast": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"crop",
+				0.04,
+				0.08,
+				0.9,
+				0.9
+			],
+			[
+				"light",
+				0.6
+			],
+			[
+				"contrast",
+				1.25
+			]
+		]
+	},
+	"editing-order/boats-4-colour": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"crop",
+				0.04,
+				0.08,
+				0.9,
+				0.9
+			],
+			[
+				"light",
+				0.6
+			],
+			[
+				"contrast",
+				1.25
+			],
+			[
+				"colour",
+				0.7
+			]
+		]
+	},
+	"editing-order/boats-5-sharp": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"crop",
+				0.04,
+				0.08,
+				0.9,
+				0.9
+			],
+			[
+				"light",
+				0.6
+			],
+			[
+				"contrast",
+				1.25
+			],
+			[
+				"colour",
+				0.7
+			],
+			[
+				"sharpen",
+				0.8,
+				0.001
+			]
+		]
+	},
+	"editing-order/bow-sharp-then-grain": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"crop",
+				0.38,
+				0.42,
+				0.34,
+				0.34
+			],
+			[
+				"sharpen",
+				2.5,
+				0.001
+			],
+			[
+				"noise",
+				5
+			]
+		]
+	},
+	"editing-order/bow-grain-then-sharp": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"crop",
+				0.38,
+				0.42,
+				0.34,
+				0.34
+			],
+			[
+				"noise",
+				5
+			],
+			[
+				"sharpen",
+				2.5,
+				0.001
+			]
+		]
+	},
+	"camera-shake/burners-close": {
+		"photo": "geneva/16-fondue-burners",
+		"ops": [
+			[
+				"crop",
+				0.38,
+				0.6,
+				0.25,
+				0.25
+			]
+		]
+	},
+	"kelvin-and-tint/net-warmer": {
+		"photo": "geneva/27-net-and-rope",
+		"ops": [
+			[
+				"warmth",
+				0.7
+			]
+		]
+	},
+	"kelvin-and-tint/net-cooler": {
+		"photo": "geneva/27-net-and-rope",
+		"ops": [
+			[
+				"warmth",
+				-0.7
+			]
+		]
+	},
+	"kelvin-and-tint/net-greener": {
+		"photo": "geneva/27-net-and-rope",
+		"ops": [
+			[
+				"tint",
+				-0.7
+			]
+		]
+	},
+	"kelvin-and-tint/net-pinker": {
+		"photo": "geneva/27-net-and-rope",
+		"ops": [
+			[
+				"tint",
+				0.7
+			]
+		]
+	},
+	"custom-white-balance/from-the-feathers": {
+		"photo": "geneva/03-swan-by-the-wall",
+		"ops": [
+			[
+				"warmth",
+				-0.28
+			],
+			[
+				"tint",
+				0.12
+			]
+		]
+	},
+	"custom-white-balance/from-the-wall": {
+		"photo": "geneva/03-swan-by-the-wall",
+		"ops": [
+			[
+				"warmth",
+				-0.57
+			],
+			[
+				"tint",
+				0.17
+			]
+		]
+	},
+	"custom-white-balance/from-the-stain": {
+		"photo": "geneva/03-swan-by-the-wall",
+		"ops": [
+			[
+				"warmth",
+				-1.25
+			],
+			[
+				"tint",
+				0.44
+			]
+		]
+	},
+	"picture-styles/goal-strong": {
+		"photo": "geneva/23-goal-in-the-park",
+		"ops": [
+			[
+				"contrast",
+				1.2,
+				50
+			],
+			[
+				"colour",
+				1.45
+			]
+		]
+	},
+	"picture-styles/goal-soft": {
+		"photo": "geneva/23-goal-in-the-park",
+		"ops": [
+			[
+				"contrast",
+				0.7,
+				55
+			],
+			[
+				"colour",
+				0.7
+			]
+		]
+	},
+	"picture-styles/goal-faded": {
+		"photo": "geneva/23-goal-in-the-park",
+		"ops": [
+			[
+				"warmth",
+				0.25
+			],
+			[
+				"contrast",
+				0.85,
+				52
+			],
+			[
+				"colour",
+				0.6
+			],
+			[
+				"noise",
+				5
+			]
+		]
+	},
+	"black-and-white/burners-plain": {
+		"photo": "geneva/16-fondue-burners",
+		"ops": [
+			[
+				"colour",
+				0
+			]
+		]
+	},
+	"black-and-white/burners-red-light": {
+		"photo": "geneva/16-fondue-burners",
+		"ops": [
+			[
+				"light",
+				-3
+			],
+			[
+				"warmth",
+				6
+			],
+			[
+				"colour",
+				0
+			],
+			[
+				"light",
+				3
+			]
+		]
+	},
+	"black-and-white/burners-blue-light": {
+		"photo": "geneva/16-fondue-burners",
+		"ops": [
+			[
+				"light",
+				-3
+			],
+			[
+				"warmth",
+				-6
+			],
+			[
+				"colour",
+				0
+			],
+			[
+				"light",
+				3
+			]
+		]
+	},
+	"in-camera-look/roofs-detail": {
+		"photo": "cote-d-azur/22-roofs-and-sea",
+		"ops": [
+			[
+				"crop",
+				0.55,
+				0.3,
+				0.4,
+				0.4
+			]
+		]
+	},
+	"in-camera-look/roofs-smoothed": {
+		"photo": "cote-d-azur/22-roofs-and-sea",
+		"ops": [
+			[
+				"crop",
+				0.55,
+				0.3,
+				0.4,
+				0.4
+			],
+			[
+				"blur",
+				0.002
+			]
+		]
+	},
+	"in-camera-look/roofs-sharpened": {
+		"photo": "cote-d-azur/22-roofs-and-sea",
+		"ops": [
+			[
+				"crop",
+				0.55,
+				0.3,
+				0.4,
+				0.4
+			],
+			[
+				"sharpen",
+				2.5,
+				0.0025
+			]
+		]
+	},
+	"colour-space/flower-paler": {
+		"photo": "malaga/14-bird-of-paradise",
+		"ops": [
+			[
+				"colour",
+				0.84
+			]
+		]
+	},
+	"colour-space/turbine-ten-steps": {
+		"photo": "lviv/29-turbine-silhouette",
+		"ops": [
+			[
+				"tones",
+				10
+			]
+		]
+	},
+	"colour-space/turbine-ten-steps-smooth": {
+		"photo": "lviv/29-turbine-silhouette",
+		"ops": [
+			[
+				"blur",
+				0.004
+			],
+			[
+				"tones",
+				10
+			]
+		]
+	},
+	"several-frames/window-darker": {
+		"photo": "tuscany/03-window-to-valley",
+		"ops": [
+			[
+				"light",
+				-2
+			]
+		]
+	},
+	"several-frames/window-lighter": {
+		"photo": "tuscany/03-window-to-valley",
+		"ops": [
+			[
+				"light",
+				2.5
+			]
+		]
+	},
+	"subject-and-attention/swan-alone": {
+		"photo": "geneva/17-swan-no-smoking",
+		"ops": [
+			[
+				"crop",
+				0.33,
+				0.5,
+				0.5,
+				0.5
+			]
+		]
+	},
+	"subject-and-attention/sign-alone": {
+		"photo": "geneva/17-swan-no-smoking",
+		"ops": [
+			[
+				"crop",
+				0.05,
+				0.17,
+				0.5,
+				0.5
+			]
+		]
+	},
+	"centre/plane-in-the-middle": {
+		"photo": "rome/23-plane",
+		"ops": [
+			[
+				"crop",
+				0.118,
+				0.157,
+				0.7,
+				0.7
+			]
+		]
+	},
+	"centre/plane-aside": {
+		"photo": "rome/23-plane",
+		"ops": [
+			[
+				"crop",
+				0.293,
+				0.157,
+				0.7,
+				0.7
+			]
+		]
+	},
+	"diagonal-method/gull-eye-on-the-line": {
+		"photo": "rome/28-gull-on-rail",
+		"ops": [
+			[
+				"crop",
+				0,
+				0.015,
+				0.775,
+				0.775
+			]
+		]
+	},
+	"rabatment/boardwalk-square": {
+		"photo": "barcelona/27-boardwalk",
+		"ops": [
+			[
+				"crop",
+				0,
+				0.067,
+				1,
+				0.866
+			]
+		]
+	},
+	"room-ahead/swan-less-ahead": {
+		"photo": "vienna/04-swan",
+		"ops": [
+			[
+				"crop",
+				0.34,
+				0.3,
+				0.66,
+				0.66
+			]
+		]
+	},
+	"room-ahead/swan-more-ahead": {
+		"photo": "vienna/04-swan",
+		"ops": [
+			[
+				"crop",
+				0.1,
+				0.3,
+				0.66,
+				0.66
+			]
+		]
+	},
+	"cropping/cat-close": {
+		"photo": "malaga/08-cat",
+		"ops": [
+			[
+				"crop",
+				0.34,
+				0.5,
+				0.36,
+				0.1592
+			]
+		]
+	},
+	"turning-and-straightening/lake-level": {
+		"photo": "warsaw/05-lake-view",
+		"ops": [
+			[
+				"turn",
+				-1.45
+			]
+		]
+	},
+	"turning-and-straightening/columns-turned": {
+		"photo": "rome/33-castor-columns-blue",
+		"ops": [
+			[
+				"turn",
+				8
+			]
+		]
+	},
+	"tone-sliders/boats-lighter": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"light",
+				1
+			]
+		]
+	},
+	"tone-sliders/boats-highlights-down": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"contrast",
+				0.65,
+				0
+			]
+		]
+	},
+	"tone-sliders/boats-shadows-up": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"contrast",
+				0.65,
+				100
+			]
+		]
+	},
+	"tone-sliders/boats-whites-up": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"contrast",
+				1.35,
+				0
+			]
+		]
+	},
+	"tone-sliders/boats-blacks-down": {
+		"photo": "geneva/29-les-corsaires",
+		"ops": [
+			[
+				"contrast",
+				1.35,
+				100
+			]
+		]
+	},
+	"tone-sliders/dark-corner": {
+		"photo": "geneva/12-pigeon-under-the-table",
+		"ops": [
+			[
+				"crop",
+				0.5,
+				0.6,
+				0.36,
+				0.24
+			]
+		]
+	},
+	"tone-sliders/dark-corner-lifted": {
+		"photo": "geneva/12-pigeon-under-the-table",
+		"ops": [
+			[
+				"crop",
+				0.5,
+				0.6,
+				0.36,
+				0.24
+			],
+			[
+				"light",
+				2.5
+			]
+		]
+	},
+	"curves-and-contrast/hills-steeper": {
+		"photo": "malaga/06-hills",
+		"ops": [
+			[
+				"contrast",
+				1.6,
+				60
+			]
+		]
+	},
+	"curves-and-contrast/hills-flatter": {
+		"photo": "malaga/06-hills",
+		"ops": [
+			[
+				"contrast",
+				0.6,
+				60
+			]
+		]
+	},
+	"curves-and-contrast/hills-faded": {
+		"photo": "malaga/06-hills",
+		"ops": [
+			[
+				"contrast",
+				0.7,
+				100
+			]
+		]
+	},
+	"curves-and-contrast/hills-bent": {
+		"photo": "malaga/06-hills",
+		"ops": [
+			[
+				"light",
+				1
+			]
+		]
+	},
+	"white-balance-in-editing/press-swan": {
+		"photo": "geneva/01-swan-preening",
+		"ops": [
+			[
+				"warmth",
+				-0.223
+			],
+			[
+				"tint",
+				0.149
+			]
+		]
+	},
+	"white-balance-in-editing/press-water": {
+		"photo": "geneva/01-swan-preening",
+		"ops": [
+			[
+				"warmth",
+				-0.055
+			],
+			[
+				"tint",
+				0.899
+			]
+		]
+	},
+	"colour-sliders/hearts-none": {
+		"photo": "day-in-bratislava/15-hearts",
+		"ops": [
+			[
+				"colour",
+				0
+			]
+		]
+	},
+	"colour-sliders/hearts-weaker": {
+		"photo": "day-in-bratislava/15-hearts",
+		"ops": [
+			[
+				"colour",
+				0.5
+			]
+		]
+	},
+	"colour-sliders/hearts-stronger": {
+		"photo": "day-in-bratislava/15-hearts",
+		"ops": [
+			[
+				"colour",
+				2
+			]
+		]
+	},
+	"black-and-white/wall-plain": {
+		"photo": "rome/34-bell-tower",
+		"ops": [
+			[
+				"colour",
+				0
+			]
+		]
+	},
+	"black-and-white/wall-red-light": {
+		"photo": "rome/34-bell-tower",
+		"ops": [
+			[
+				"light",
+				-3
+			],
+			[
+				"warmth",
+				6
+			],
+			[
+				"colour",
+				0
+			],
+			[
+				"light",
+				3
+			]
+		]
+	},
+	"black-and-white/stairs-warm": {
+		"photo": "day-in-bratislava/09-stairs",
+		"ops": [
+			[
+				"warmth",
+				0.5
+			]
+		]
+	},
+	"subject-and-attention/sign-squint": {
+		"photo": "geneva/08-gull-on-the-sign",
+		"ops": [
+			[
+				"blur",
+				0.014
+			]
+		]
+	},
+	"golden-ratio/allium-on-thirds": {
+		"photo": "barcelona/25-allium",
+		"ops": [
+			[
+				"crop",
+				0.1287,
+				0.0787,
+				0.7,
+				0.7
+			]
+		]
+	},
+	"golden-ratio/allium-on-golden": {
+		"photo": "barcelona/25-allium",
+		"ops": [
+			[
+				"crop",
+				0.0946,
+				0.0446,
+				0.7,
+				0.7
+			]
+		]
+	},
+	"in-camera-look/terrace": {
+		"photo": "cote-d-azur/22-roofs-and-sea",
+		"ops": [
+			[
+				"crop",
+				0.72,
+				0.21,
+				0.28,
+				0.28
+			]
+		]
+	},
+	"in-camera-look/terrace-opened": {
+		"photo": "cote-d-azur/22-roofs-and-sea",
+		"ops": [
+			[
+				"crop",
+				0.72,
+				0.21,
+				0.28,
+				0.28
+			],
+			[
+				"contrast",
+				0.6,
+				92
+			]
+		]
+	},
+	"symmetry/window-axis-in-the-middle": {
+		"photo": "barcelona/12-gothic-window",
+		"ops": [
+			[
+				"crop",
+				0.214,
+				0,
+				0.6,
+				1
+			]
+		]
+	},
+	"symmetry/window-axis-to-the-side": {
+		"photo": "barcelona/12-gothic-window",
+		"ops": [
+			[
+				"crop",
+				0.0902,
+				0,
+				0.6,
+				1
+			]
+		]
+	},
+	"mixed-light/kitchen-upper-door": {
+		"photo": "lviv/13-kitchen-counter",
+		"ops": [
+			[
+				"warmth",
+				-0.94
+			],
+			[
+				"tint",
+				0.75
+			]
+		]
+	},
+	"mixed-light/kitchen-between": {
+		"photo": "lviv/13-kitchen-counter",
+		"ops": [
+			[
+				"warmth",
+				-0.53
+			],
+			[
+				"tint",
+				0.6
+			]
+		]
+	},
+	"mixed-light/kitchen-lower-door": {
+		"photo": "lviv/13-kitchen-counter",
+		"ops": [
+			[
+				"warmth",
+				-0.08
+			],
+			[
+				"tint",
+				0.44
+			]
+		]
+	},
+	"room-ahead/swan-equal": {
+		"photo": "vienna/04-swan",
+		"ops": [
+			[
+				"crop",
+				0.226,
+				0.3,
+				0.66,
+				0.66
+			]
+		]
+	},
+	"dynamic-symmetry/dragonfly-16-9": {
+		"photo": "vienna/15-dragonfly",
+		"ops": [
+			[
+				"crop",
+				0,
+				0.08,
+				1,
+				0.8437
+			]
+		]
+	},
+	"dynamic-symmetry/dragonfly-square": {
+		"photo": "vienna/15-dragonfly",
+		"ops": [
+			[
+				"crop",
+				0.13,
+				0,
+				0.6668,
+				1
+			]
+		]
+	},
+	"natural-geometry/fennel-one-head": {
+		"photo": "tuscany/21-fennel-sky",
+		"ops": [
+			[
+				"crop",
+				0.125,
+				0.61,
+				0.28,
+				0.28
+			]
+		]
+	},
+	"editing-order/harbour-same-steps": {
+		"photo": "geneva/24-harbour-under-clouds",
+		"ops": [
+			[
+				"light",
+				0.6
+			],
+			[
+				"contrast",
+				1.25
+			],
+			[
+				"colour",
+				0.7
+			],
+			[
+				"sharpen",
+				0.8,
+				0.001
+			]
+		]
+	},
+	"colour-sliders/rings-detail": {
+		"photo": "geneva/16-fondue-burners",
+		"ops": [
+			[
+				"crop",
+				0.2,
+				0.6,
+				0.4,
+				0.4
+			]
+		]
+	},
+	"colour-sliders/rings-detail-stronger": {
+		"photo": "geneva/16-fondue-burners",
+		"ops": [
+			[
+				"crop",
+				0.2,
+				0.6,
+				0.4,
+				0.4
+			],
+			[
+				"colour",
+				1.8
+			]
+		]
+	},
+	"patterns/bells-only": {
+		"photo": "day-in-bratislava/12-clock",
+		"ops": [
+			[
+				"crop",
+				0.219,
+				0.3395,
+				0.536,
+				0.2265
+			]
+		]
+	},
+	"patterns/leaves-only": {
+		"photo": "cote-d-azur/18-ivy-window",
+		"ops": [
+			[
+				"crop",
+				0,
+				0.115,
+				1,
+				0.215
+			]
+		]
+	},
+	"patterns/leaves-and-window": {
+		"photo": "cote-d-azur/18-ivy-window",
+		"ops": [
+			[
+				"crop",
+				0,
+				0.435,
+				1,
+				0.215
+			]
+		]
+	},
+	"balance/villa-masses": {
+		"photo": "geneva/18-villa-in-storm-light",
+		"ops": [
+			[
+				"colour",
+				0
+			],
+			[
+				"blur",
+				0.02
+			]
+		]
+	},
+	"balance/palm-alone": {
+		"photo": "rome/37-gull-and-palm",
+		"ops": [
+			[
+				"crop",
+				0.28,
+				0,
+				0.72,
+				0.72
+			]
+		]
+	},
+	"balance/gull-far-side": {
+		"photo": "rome/37-gull-and-palm",
+		"ops": [
+			[
+				"crop",
+				0.1,
+				0.18,
+				0.72,
+				0.72
+			]
+		]
+	},
+	"curves/mosaic-lower": {
+		"photo": "day-in-bratislava/23-mosaic",
+		"ops": [
+			[
+				"crop",
+				0.4,
+				0.3,
+				0.6,
+				0.6
+			]
+		]
+	},
+	"colour-harmony/net-half-colour": {
+		"photo": "geneva/27-net-and-rope",
+		"ops": [
+			[
+				"colour",
+				0.5
+			]
+		]
+	},
+	"colour-harmony/net-no-colour": {
+		"photo": "geneva/27-net-and-rope",
+		"ops": [
+			[
+				"colour",
+				0
+			]
+		]
+	},
+	"spirals/scroll-close": {
+		"photo": "lviv/06-latin-lintel",
+		"ops": [
+			[
+				"crop",
+				0.15,
+				0.32,
+				0.2,
+				0.26
+			]
+		]
+	},
+	"exposure/swans-minus-2": {
+		"photo": "geneva/04-three-swans",
+		"ops": [
+			[
+				"light",
+				-2
+			]
+		]
+	},
+	"exposure/swans-minus-1": {
+		"photo": "geneva/04-three-swans",
+		"ops": [
+			[
+				"light",
+				-1
+			]
+		]
+	},
+	"exposure/swans-plus-1": {
+		"photo": "geneva/04-three-swans",
+		"ops": [
+			[
+				"light",
+				1
+			]
+		]
+	},
+	"exposure/swans-plus-2": {
+		"photo": "geneva/04-three-swans",
+		"ops": [
+			[
+				"light",
+				2
+			]
+		]
+	},
+	"shutter-speed/gull-close": {
+		"photo": "geneva/09-gull-taking-off",
+		"ops": [
+			[
+				"crop",
+				0.51,
+				0,
+				0.42,
+				0.42
+			]
+		]
+	},
+	"shutter-speed/pigeon-close": {
+		"photo": "geneva/11-pigeon-and-plaque",
+		"ops": [
+			[
+				"crop",
+				0.06,
+				0.52,
+				0.24,
+				0.24
+			]
+		]
+	},
+	"colour-accents/leaf-closer": {
+		"photo": "geneva/07-leaf-on-water",
+		"ops": [
+			[
+				"crop",
+				0.57,
+				0.57,
+				0.3,
+				0.3
+			]
+		]
+	},
+	"colour-accents/fondue-paler": {
+		"photo": "geneva/14-fondue",
+		"ops": [
+			[
+				"colour",
+				0.35
+			]
+		]
+	},
+	"aperture/oysters-one-step": {
+		"photo": "geneva/15-oysters",
+		"ops": [
+			[
+				"light",
+				-1
+			]
+		]
+	},
+	"aperture/oysters-two-steps": {
+		"photo": "geneva/15-oysters",
+		"ops": [
+			[
+				"light",
+				-2
+			]
+		]
+	},
+	"aperture/branches": {
+		"photo": "geneva/22-pollarded-tree",
+		"ops": [
+			[
+				"crop",
+				0.3,
+				0.2,
+				0.45,
+				0.45
+			]
+		]
+	},
+	"aperture/branches-softer": {
+		"photo": "geneva/22-pollarded-tree",
+		"ops": [
+			[
+				"crop",
+				0.3,
+				0.2,
+				0.45,
+				0.45
+			],
+			[
+				"blur",
+				0.002
+			]
+		]
+	},
+	"flash/blossom-less": {
+		"photo": "lviv/12-night-blossom",
+		"ops": [
+			[
+				"light",
+				-1
+			]
+		]
+	},
+	"flash/blossom-more": {
+		"photo": "lviv/12-night-blossom",
+		"ops": [
+			[
+				"light",
+				1
+			]
+		]
+	},
+	"dynamic-range/villa-flatter": {
+		"photo": "geneva/18-villa-in-storm-light",
+		"ops": [
+			[
+				"contrast",
+				0.55,
+				50
+			]
+		]
+	},
+	"groups/three-hearts": {
+		"photo": "day-in-bratislava/15-hearts",
+		"ops": [
+			[
+				"crop",
+				0.437,
+				0.11,
+				0.46,
+				0.46
+			]
+		]
+	},
+	"groups/two-hearts": {
+		"photo": "day-in-bratislava/15-hearts",
+		"ops": [
+			[
+				"crop",
+				0.2785,
+				0.11,
+				0.46,
+				0.46
+			]
+		]
+	},
+	"layers-and-depth/bay-without-near-plane": {
+		"photo": "low-sun-on-the-water/05-ferry",
+		"ops": [
+			[
+				"crop",
+				0.06,
+				0.08,
+				0.75,
+				0.5
+			]
+		]
+	},
+	"layers-and-depth/near-roof": {
+		"photo": "cote-d-azur/19-bell-tower",
+		"ops": [
+			[
+				"crop",
+				0.39,
+				0.75,
+				0.24,
+				0.24
+			]
+		]
+	},
+	"layers-and-depth/far-houses": {
+		"photo": "cote-d-azur/19-bell-tower",
+		"ops": [
+			[
+				"crop",
+				0.74,
+				0.46,
+				0.24,
+				0.24
+			]
+		]
+	},
+	"vanishing-points/courtyard-windows": {
+		"photo": "dolomites-venice-milan/19-sforza-courtyard",
+		"ops": [
+			[
+				"crop",
+				0.13,
+				0.17,
+				0.3,
+				0.3
+			]
+		]
+	},
+	"lens-traits/flare-circles": {
+		"photo": "low-sun-on-the-water/12-spray-and-flare",
+		"ops": [
+			[
+				"crop",
+				0.15,
+				0.23,
+				0.3,
+				0.24
+			]
+		]
+	},
+	"lens-traits/flare-shape": {
+		"photo": "low-sun-on-the-water/12-spray-and-flare",
+		"ops": [
+			[
+				"crop",
+				0.7,
+				0.3,
+				0.3,
+				0.24
+			],
+			[
+				"light",
+				1.5
+			]
+		]
+	},
+	"export/leaf-detail": {
+		"photo": "cote-d-azur/30-palm-leaf",
+		"ops": [
+			[
+				"crop",
+				0.4,
+				0.15,
+				0.4,
+				0.4
+			]
+		]
+	},
+	"export/leaf-detail-small": {
+		"photo": "cote-d-azur/30-palm-leaf",
+		"ops": [
+			[
+				"crop",
+				0.4,
+				0.15,
+				0.4,
+				0.4
+			],
+			[
+				"blur",
+				0.00234
+			]
+		]
+	},
+	"export/leaf-darker": {
+		"photo": "cote-d-azur/30-palm-leaf",
+		"ops": [
+			[
+				"light",
+				-1
+			]
+		]
+	},
+	"close-up/dragonfly-cropped": {
+		"photo": "vienna/15-dragonfly",
+		"ops": [
+			[
+				"crop",
+				0.33,
+				0.37,
+				0.3,
+				0.3
+			]
+		]
+	},
+	"camera-shake/roofs-longer": {
+		"photo": "shot:old-roofs-long-time",
+		"ops": [
+			[
+				"crop",
+				0.4,
+				0.548,
+				0.24,
+				0.27
+			]
+		]
+	},
+	"camera-shake/roofs-shorter": {
+		"photo": "shot:old-roofs-short-time",
+		"ops": [
+			[
+				"crop",
+				0.475,
+				0.69,
+				0.24,
+				0.27
+			]
+		]
+	},
+	"sharpening/steamer-sharpened": {
+		"photo": "shot:steamer-out-of-focus",
+		"ops": [
+			[
+				"sharpen",
+				2.5,
+				0.006
+			]
+		]
+	},
+	"raw-and-jpeg/villa-jpeg-lighter": {
+		"photo": "shot:villa-under-clouds-darker",
+		"ops": [
+			[
+				"light",
+				2
+			]
+		]
+	}
+}

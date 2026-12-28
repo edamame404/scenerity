@@ -1,0 +1,57 @@
+title: { en: Edges of the frame, uk: Краї кадру }
+summary:
+  en: Something can stay whole, be cut or just touch the edge. The article shows what each does; the usual advice about it is a habit of teaching, and no test was found.
+  uk: Річ може лишитися цілою, бути обрізаною або ледь торкатися краю. Стаття показує, що дає кожен варіант. Звичні поради щодо цього походять із практики навчання, перевірок не знайдено.
+cover: vienna/31-gondola
+related: [cropping, headroom-and-cuts, subject-and-attention, separation, turning-and-straightening]
+figures:
+  gondola:
+    kind: steps
+    steps:
+      - label: { en: Space, uk: Із простором }
+        image: edit:edges/gondola-space
+        alt: { en: "The top cabin of a ferris wheel is whole, with a strip of sky above its roof.", uk: "Верхня кабінка оглядового колеса ціла, над її дахом є смуга неба." }
+        note: { en: "Sky goes all the way round the top.", uk: "Небо оточує верх з усіх боків." }
+      - label: { en: Touching, uk: Дотик }
+        image: edit:edges/gondola-touch
+        alt: { en: "The same wheel. The roof of the top cabin just touches the upper edge of the frame.", uk: "Те саме колесо. Дах верхньої кабінки ледь торкається верхнього краю кадру." }
+        note: { en: "The roof and the edge of the photo meet in one line.", uk: "Дах і край фото сходяться в одну лінію." }
+      - label: { en: Cut, uk: Обрізано }
+        image: edit:edges/gondola-cut
+        alt: { en: "The same wheel. The upper edge of the frame cuts off the roof of the top cabin, and the wheel seems to go on above.", uk: "Те саме колесо. Верхній край кадру відрізає дах верхньої кабінки, і колесо ніби триває вгору." }
+        note: { en: "The roof is gone. Nothing shows how much further up the wheel goes.", uk: "Даху немає. Ніщо не показує, наскільки вище сягає колесо." }
+    edit:
+      en: three crops of the same size, moved down step by step. Each keeps 41 percent of the published photo.
+      uk: три обрізані варіанти однакового розміру, щоразу зсунуті нижче. Кожен зберігає 41 відсоток опублікованого фото.
+    caption:
+      en: Only the place of the crop changes. In all three the lower edge cuts the wheel.
+      uk: Змінюється лише місце рамки. В усіх трьох варіантах нижній край перетинає колесо.
+  gull:
+    kind: pair
+    items:
+      - image: geneva/09-gull-taking-off
+        label: { en: As published, uk: Як на сайті }
+        draw: [{ box: [0.6, 0, 0.29, 0.07] }]
+        note: { en: "The upper edge cuts both wings. The beak and the feet are inside.", uk: "Верхній край перетинає обидва крила. Дзьоб і лапи лишаються в кадрі." }
+      - image: shot:gull-leaving-the-frame
+        label: { en: The next photo, uk: Наступне фото }
+        draw: [{ box: [0.94, 0.34, 0.06, 0.06] }]
+        note: { en: "The right edge cuts the tip of the beak and one wing. The upper edge cuts the other wing.", uk: "Правий край перетинає кінчик дзьоба й одне крило. Верхній край перетинає друге крило." }
+    caption:
+      en: Two photos taken one right after the other. The gull flew on, and the framing changed too, so less of the sign is left in the second. The published one is also lighter.
+      uk: Два фото, зняті одне за одним. Мартин полетів далі, і кадрування теж змінилося, тож на другому лишилося менше вивіски. Опубліковане фото також світліше.
+  rings:
+    kind: photo
+    image: day-in-bratislava/22-rings
+    draw: [{ line: [0.03, 0.02, 1, 0.488] }]
+    caption:
+      en: The bar comes in at the upper left corner and leaves through the right side, about halfway down. Neither end is visible.
+      uk: Перекладина входить у верхньому лівому куті й виходить через правий бік, приблизно посередині висоти. Жодного з її кінців не видно.
+sources:
+  - { name: "Fstoppers: why better edges make better photos", url: "https://fstoppers.com/education/why-better-edges-make-better-photos-571437" }
+  - { name: "Digital Photography School: pushing your composition to the edge", url: "https://digital-photography-school.com/pushing-composition-edge/" }
+  - { name: "Turner Photographics: clean up the frame, on things that touch the edge", url: "https://turnerphotographics.com/2015/02/27/digital-photo-tip-clean-up-the-frame/" }
+  - { name: "Michael Frye: avoiding bright edges", url: "https://michaelfrye.com/?p=16285" }
+  - { name: "Nicolesy: using the corners of the frame", url: "https://nicolesy.com/2015/02/11/photographic-composition-using-corners-frame/" }
+  - { name: "Anderson and others 2021, University of Melbourne: foregrounds and backgrounds that line up, 35 people", url: "https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf" }
+  - { name: "Dickinson and Intraub 2008: how quickly people remember more than the picture showed", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2754043/" }

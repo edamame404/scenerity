@@ -1,0 +1,56 @@
+title: { en: "Brightness, highlights and shadows", uk: "Яскравість, світлі ділянки й тіні" }
+summary:
+  en: Separate controls for the whole photo, its bright parts and its dark parts. Making the shadows lighter also makes their noise easier to see.
+  uk: Окремі регулятори для всього фото, його світлих і його темних частин. Коли тіні світлішають, стає помітнішим і їхній шум.
+cover: geneva/29-les-corsaires
+related: [curves-and-contrast, histogram-and-clipping, dynamic-range, local-edits, noise-reduction-and-grain, raw-and-jpeg]
+figures:
+  sliders:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/29-les-corsaires
+        alt: { en: "Three covered boats on stands by a lake under heavy clouds. The clouds have soft detail, and the opening under the middle cover is almost black.", uk: "Три накриті човни на підставках біля озера під важкими хмарами. У хмарах видно м’які деталі, а отвір під середнім накриттям майже чорний." }
+        note: { en: "Watch two places: the bright cloud above the middle boat and the dark opening under its cover.", uk: "Стежте за двома місцями: світлою хмарою над середнім човном і темним отвором під його накриттям." }
+      - label: { en: Exposure up, uk: Експозиція вгору }
+        image: edit:tone-sliders/boats-lighter
+        alt: { en: "The same boats, lighter everywhere. The brightest clouds and most of the pale cover on the left are plain white.", uk: "Ті самі човни, світліші всюди. Найсвітліші хмари й більша частина світлого накриття ліворуч суцільно білі." }
+        note: { en: "Twice the light. The water and the hulls open up, and about 11 percent of the photo is now white.", uk: "Світла вдвічі більше. Вода й корпуси світлішають, а близько 11 відсотків фото тепер білі." }
+      - label: { en: Highlights down, uk: Світлі ділянки вниз }
+        image: edit:tone-sliders/boats-highlights-down
+        alt: { en: "The same boats under a dim grey sky. The clouds and the pale cover are much darker, and the black opening looks the same.", uk: "Ті самі човни під тьмяним сірим небом. Хмари й світле накриття значно темніші, а чорний отвір такий самий." }
+        note: { en: "The clouds lose the most light. The black opening stays as it was.", uk: "Хмари втрачають найбільше світла. Чорний отвір лишається таким, як був." }
+      - label: { en: Shadows up, uk: Тіні вгору }
+        image: edit:tone-sliders/boats-shadows-up
+        alt: { en: "The same boats with pale, misty darks. The opening under the middle cover is an even dark grey, and the clouds changed little.", uk: "Ті самі човни з блідими, ніби затуманеними темними місцями. Отвір під середнім накриттям рівно темно-сірий, а хмари змінилися мало." }
+        note: { en: "The darks turn grey. Inside the opening there is still nothing to see.", uk: "Темне стає сірим. В отворі, як і раніше, нічого не видно." }
+      - label: { en: Whites up, uk: Білі вгору }
+        image: edit:tone-sliders/boats-whites-up
+        alt: { en: "The same boats with a bright sky. Large parts of the clouds and the pale cover are plain white, and the black opening is still black.", uk: "Ті самі човни зі світлим небом. Великі частини хмар і світле накриття суцільно білі, а чорний отвір і далі чорний." }
+        note: { en: "About 13 percent of the photo is white. The black opening is still black.", uk: "Білі близько 13 відсотків фото. Чорний отвір і далі чорний." }
+      - label: { en: Blacks down, uk: Чорні вниз }
+        image: edit:tone-sliders/boats-blacks-down
+        alt: { en: "The same boats, darker and heavier. The undersides of the boats have joined into large black shapes, the opening is solid black, and the lettering on the left boat is hard to read.", uk: "Ті самі човни, темніші й важчі. Низ човнів злився у великі чорні фігури, отвір суцільно чорний, а напис на лівому човні важко прочитати." }
+        note: { en: "Black grows from about 5 to about 20 percent of the photo, and part of the name on the left boat disappears.", uk: "Чорного стає близько 20 відсотків замість близько 5, а частина назви на лівому човні зникає." }
+    edit: { en: "the light was doubled in one version; in the others the lightness was squeezed or stretched from the black or the white end.", uk: "в одній версії світло подвоєно; в інших світлість стиснуто або розтягнуто від чорного чи білого краю." }
+    caption:
+      en: An imitation of five sliders, made strong so that the difference is easy to see. Sliders in editing programs usually touch the middle tones less than this, and many leave pure black black when the shadows go up.
+      uk: Імітація п’яти повзунків, навмисно сильна, щоб різницю було легко помітити. У програмах для редагування повзунки зазвичай менше зачіпають середні тони, а багато з них лишають чисто чорне чорним, коли тіні світлішають.
+  specks:
+    kind: compare
+    before: { image: "edit:tone-sliders/dark-corner", alt: { en: "A dark detail of a pigeon from behind, with a spread tail. The wing is dim, and its specks are faint.", uk: "Темна деталь: голуб ззаду з розкритим хвостом. Крило тьмяне, цятки на ньому ледь видно." }, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:tone-sliders/dark-corner-lifted", alt: { en: "The same detail, much lighter. Coarse specks cover the wing and the back, and most of the background is still black.", uk: "Та сама деталь, значно світліша. Крило й спину вкривають грубі цятки, а тло здебільшого лишилося чорним." }, label: { en: Lighter, uk: Світліше } }
+    edit: { en: "a dark detail was cut out, and in the second version its light was raised by two and a half stops.", uk: "вирізано темну деталь, а в другій версії її світло піднято на два з половиною ступеня." }
+    caption:
+      en: The feathers become visible together with the specks. Measured on the wing, the specks are about twice as strong. How much of this noise comes from the sensor and how much from later processing is not known.
+      uk: Разом із пір’ям стають видні й цятки. За виміром на крилі вони приблизно вдвічі сильніші. Скільки цього шуму дала матриця, а скільки пізніша обробка, невідомо.
+sources:
+  - { name: "darktable manual: exposure", url: "https://docs.darktable.org/usermanual/4.6/en/module-reference/processing-modules/exposure/" }
+  - { name: "darktable manual: shadows and highlights", url: "https://docs.darktable.org/usermanual/4.6/en/module-reference/processing-modules/shadows-and-highlights/" }
+  - { name: "Nikon NX Studio manual: adjust brightness and color", url: "https://nikonimglib.com/nxstdo/onlinehelp/en/the_adjust_brightness_and_color_tool_29.html" }
+  - { name: "Affinity help: editing tonality in RAW files", url: "https://www.affinity.studio/help/editing-tonality-develop-studio-raw/" }
+  - { name: "GIMP manual: levels (black point and white point)", url: "https://docs.gimp.org/2.10/en/gimp-tool-levels.html" }
+  - { name: "Image noise, Wikipedia", url: "https://en.wikipedia.org/wiki/Image_noise" }
+  - { name: "Bychkovsky and others 2011: 5,000 photos adjusted by five people", url: "https://people.csail.mit.edu/vladb/photoadjust/db_imageadjust.pdf" }
+  - { name: "Čadík and others 2008: natural-looking pictures of high-contrast scenes, 20 people", url: "https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf" }
+  - { name: "Gershoni and Kobayashi 2006: contrast changed in parts of eight photographs, 30 people", url: "https://www.slideshare.net/slideshow/how-we-look-at-photographs-jist-47754094/47754094" }

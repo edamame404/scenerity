@@ -1,0 +1,43 @@
+title: { en: "Hard and soft light, and shadows", uk: "Жорстке й м’яке світло та тіні" }
+summary:
+  en: A small or distant light gives shadows with sharp edges. A large light, such as a cloudy sky, gives soft ones or almost none.
+  uk: Мале або далеке джерело світла дає тіні з чіткими краями. Велике, як-от хмарне небо, дає м’які тіні або майже жодних.
+cover: cote-d-azur/09-bamboo-shadow
+related: [light-direction, time-of-day, light-and-dark, flash]
+figures:
+  soft:
+    kind: pair
+    items:
+      - image: cote-d-azur/10-cafe-table
+        label: { en: Hard light, uk: Жорстке світло }
+        note: { en: "The table throws a dark shadow with a clear border on the ground and on the seat of a chair.", uk: "Стіл кидає темну тінь із чіткою межею на землю й на сидіння стільця." }
+      - image: geneva/17-swan-no-smoking
+        label: { en: Soft light, uk: М’яке світло }
+        note: { en: "The swan stands in shallow water, and no shadow with a clear shape lies beside it.", uk: "Лебідь стоїть на мілині, і поруч немає тіні з чіткою формою." }
+    caption:
+      en: Look at the ground in both photos and compare the shadows.
+      uk: Подивіться на землю на обох фото й порівняйте тіні.
+  edges:
+    kind: pair
+    items:
+      - image: cote-d-azur/09-bamboo-shadow
+        label: { en: Clear edges, uk: Чіткі краї }
+        note: { en: "Many single leaves and even thin stems can be made out. Where leaves overlap, they merge.", uk: "Можна розрізнити багато окремих листків і навіть тонкі стебла. Де листя перекривається, воно зливається." }
+      - image: barcelona/11-palm-shadow
+        label: { en: Soft edges, uk: М’які краї }
+        note: { en: "The narrow parts of the leaves melt into one another, and the edges fade into the wall.", uk: "Вузькі частини листя зливаються, а краї розчиняються на стіні." }
+    caption:
+      en: Two plant shadows on pale walls in sunlight, one crisp and one with fading edges. How far each plant was from its wall is not known.
+      uk: Дві тіні рослин на світлих стінах у сонячному світлі, одна чітка, друга з розмитими краями. Як далеко кожна рослина була від стіни, невідомо.
+  subject:
+    kind: photo
+    image: vienna/08-shadow-on-mat
+    caption:
+      en: The patch of light has straight sides, and the plant is here only as a shadow. The weave of the mat shows in the light and nearly disappears in the dark.
+      uk: Світла пляма має рівні краї, а рослина присутня лише як тінь. Плетіння килимка видно на світлі, а в темряві воно майже зникає.
+sources:
+  - { name: "Hard and soft light, Wikipedia", url: "https://en.wikipedia.org/wiki/Hard_and_soft_light" }
+  - { name: "Angular diameter, Wikipedia (the size of the sun in the sky)", url: "https://en.wikipedia.org/wiki/Angular_diameter" }
+  - { name: "Rademacher 2002: Measuring the perceived visual realism of images (chapters 5 and 7 read)", url: "https://techreports.cs.unc.edu/papers/03-031.pdf" }
+  - { name: "DiMattina and others 2025: how people tell shadows from edges, 67 people", url: "https://europepmc.org/article/PMC/PMC11888429" }
+  - { name: "Štampfl and others 2023: light and shadow in photographs, 31 people", url: "https://doi.org/10.17559/tv-20221014154132" }

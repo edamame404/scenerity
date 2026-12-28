@@ -1,0 +1,48 @@
+title: { en: Contrast and curves, uk: Контраст і криві }
+summary:
+  en: A curve is a line that says how light each tone of a photo becomes. Where it gets steeper, tones move apart, and where it gets flatter, they move closer together.
+  uk: Крива є лінією, яка визначає, наскільки світлим стане кожен тон фото. Де вона крутіша, тони розходяться, а де пологіша, зближуються.
+cover: malaga/06-hills
+related: [tone-sliders, light-and-dark, histogram-and-clipping, black-and-white]
+figures:
+  shapes:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: malaga/06-hills
+        alt: { en: "Apartment blocks and dry grass under hazy hills and a pale cloudy sky. A square chart is drawn on the sky at the upper left, with a straight line from its lower left to its upper right corner.", uk: "Житлові будинки й суха трава, за ними пагорби в серпанку і бліде хмарне небо. На небі вгорі ліворуч накреслено квадратний графік із прямою лінією від нижнього лівого кута до верхнього правого." }
+        draw: [{ box: [0.05, 0.06, 0.2, 0.302] }, { path: [[0.050, 0.362], [0.250, 0.060]] }]
+        note: { en: "The straight line changes nothing. Each tone keeps its lightness.", uk: "Пряма лінія нічого не змінює. Кожен тон зберігає свою світлість." }
+      - label: { en: Steeper, uk: Крутіше }
+        image: edit:curves-and-contrast/hills-steeper
+        alt: { en: "The same view with stronger contrast. The shadows between the buildings are black, and the sky on the right is white. The line on the chart is steeper and runs flat along the bottom and the top.", uk: "Той самий краєвид із сильнішим контрастом. Тіні між будинками чорні, а небо праворуч біле. Лінія на графіку крутіша, а внизу і вгорі йде рівно вздовж краю." }
+        draw: [{ box: [0.05, 0.06, 0.2, 0.302] }, { path: [[0.050, 0.362], [0.250, 0.060]], dash: true }, { path: [[0.050, 0.362], [0.095, 0.362], [0.220, 0.060], [0.250, 0.060]] }]
+        note: { en: "The hills separate more clearly from the sky. About 15 percent of the photo is now almost white, and the darkest shadows have run together.", uk: "Пагорби виразніше відділяються від неба. Близько 15 відсотків фото тепер майже білі, а найтемніші тіні злилися." }
+      - label: { en: Flatter, uk: Пологіше }
+        image: edit:curves-and-contrast/hills-flatter
+        alt: { en: "The same view with weaker contrast. The shadows are dark grey, the sky is an even light grey, and the clouds are faint. The line on the chart is less steep and touches neither the bottom nor the top.", uk: "Той самий краєвид зі слабшим контрастом. Тіні темно-сірі, небо рівне світло-сіре, хмари ледь видно. Лінія на графіку пологіша й не торкається ні низу, ні верху." }
+        draw: [{ box: [0.05, 0.06, 0.2, 0.302] }, { path: [[0.050, 0.362], [0.250, 0.060]], dash: true }, { path: [[0.050, 0.290], [0.250, 0.108]] }]
+        note: { en: "Nothing is black or white any more. The clouds and the hills come closer in tone.", uk: "Чорного й білого вже немає. Хмари й пагорби стають ближчими за тоном." }
+      - label: { en: Lifted, uk: Піднято }
+        image: edit:curves-and-contrast/hills-bent
+        alt: { en: "The same view, lighter. The buildings are bright, most of the sky is white, and the hills on the right almost disappear. The line on the chart lies above the diagonal and reaches the top about three quarters of the way across.", uk: "Той самий краєвид, світліший. Будинки яскраві, більша частина неба біла, а пагорби праворуч майже зникають. Лінія на графіку лежить над діагоналлю й сягає верху приблизно на трьох чвертях ширини." }
+        draw: [{ box: [0.05, 0.06, 0.2, 0.302] }, { path: [[0.050, 0.362], [0.250, 0.060]], dash: true }, { path: [[0.050, 0.362], [0.056, 0.344], [0.062, 0.327], [0.070, 0.311], [0.090, 0.273], [0.120, 0.216], [0.150, 0.159], [0.180, 0.102], [0.202, 0.060], [0.250, 0.060]] }]
+        note: { en: "The streets and the grass get lighter. About 41 percent of the photo is almost white, so the clouds on the right are gone.", uk: "Вулиці й трава світлішають. Близько 41 відсотка фото майже білі, тож хмари праворуч зникли." }
+    edit: { en: "the lightness of the whole finished photo was changed along the line on the chart.", uk: "світлість усього готового фото змінено за лінією на графіку." }
+    caption:
+      en: The chart in the sky shows the line used for each version. The dashed line is the one that changes nothing.
+      uk: Графік на небі показує лінію, за якою зроблено кожну версію. Штрихова лінія нічого не змінює.
+  faded:
+    kind: compare
+    before: { image: malaga/06-hills, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:curves-and-contrast/hills-faded", label: { en: Faded blacks, uk: Вицвіле чорне }, alt: { en: "The same view with lighter shadows. The darkest places between the buildings are dark grey, and the sky is a little paler.", uk: "Той самий краєвид зі світлішими тінями. Найтемніші місця між будинками темно-сірі, а небо трохи блідіше." } }
+    edit: { en: "the darkest end of the line was raised to 30 of 100, and the lightest end stayed in place.", uk: "найтемніший кінець лінії піднято до 30 зі 100, а найсвітліший лишився на місці." }
+    caption:
+      en: The dark places between the buildings change most, the sky least. No place in the edited version is black.
+      uk: Найбільше змінюються темні місця між будинками, а найменше змінюється небо. У зміненій версії немає жодного чорного місця.
+sources:
+  - { name: "GIMP manual: Curves", url: "https://docs.gimp.org/2.10/en/gimp-tool-curves.html" }
+  - { name: "GIMP manual: Levels", url: "https://docs.gimp.org/2.10/en/gimp-tool-levels.html" }
+  - { name: "Cherepkova, Amirshahi and Pedersen 2024: individual contrast preferences, 22 people", url: "https://www.mdpi.com/2313-433X/10/1/25" }
+  - { name: "Calabria 2000: perceived image contrast, thesis (summary read)", url: "https://repository.rit.edu/theses/2919" }
+  - { name: "Cuciurean-Zapan 1997: preferred contrast in prints, thesis (summary read)", url: "https://repository.rit.edu/theses/2856" }

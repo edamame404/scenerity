@@ -1,0 +1,29 @@
+title: { en: "Exposure modes: who chooses what", uk: "Режими експозиції: хто що обирає" }
+summary:
+  en: In automatic modes the camera chooses some or all of the settings. In manual mode you choose them, and the light can change while they stay the same.
+  uk: В автоматичних режимах камера обирає частину налаштувань або всі. У ручному їх обираєте ви, а світло може змінитися, поки вони лишаються тими самими.
+cover: geneva/05-swan-and-flags
+related: [exposure, exposure-compensation, metering, iso, aperture, shutter-speed]
+figures:
+  auto:
+    kind: pair
+    items:
+      - image: geneva/05-swan-and-flags
+        label: { en: Program, uk: Програмний режим }
+        note: { en: "The camera chose the opening and the time.", uk: "Діафрагму й витримку обрала камера." }
+      - image: geneva/29-les-corsaires
+        label: { en: Aperture first, uk: Пріоритет діафрагми }
+        note: { en: "The photographer set the opening, the camera chose the time.", uk: "Діафрагму задано вручну, витримку обрала камера." }
+    caption:
+      en: The mode is recorded in both files. Without that record the photos themselves would not show it.
+      uk: Режим записано в обох файлах. Без цього запису його не було б видно з самих фото.
+  manual:
+    kind: photo
+    image: geneva/13-sparrows-on-a-plate
+    caption:
+      en: Recorded as manual mode. The very short time leaves little room for movement to show in birds or in the hand that holds the camera. No photo with a record of the shutter first mode was found on this site.
+      uk: Записано як ручний режим. За дуже короткої витримки рух птахів чи руки з камерою майже не встигає проявитися. Фото із записом про пріоритет витримки на цьому сайті не знайдено.
+sources:
+  - { name: "Fujifilm X-T3 manual: modes P, S, A and M", url: "https://fujifilm-dsc.com/en/manual/x-t3/taking_photo/shooting_mode/index.html" }
+  - { name: "Canon EOS R6 Mark II manual: manual exposure and ISO Auto", url: "https://cam.start.canon/en/C012/manual/html/UG-03_CustomShooting_0060.html" }
+  - { name: "Mode dial, Wikipedia (scene modes)", url: "https://en.wikipedia.org/wiki/Mode_dial" }

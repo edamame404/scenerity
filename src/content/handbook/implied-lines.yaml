@@ -1,0 +1,40 @@
+title: { en: Lines that are only implied, uk: Уявні лінії }
+summary:
+  en: A look, a pointing arm or several things in a row can act as a line that nobody drew.
+  uk: Погляд, жест рукою чи кілька речей у ряд можуть працювати як лінія, якої ніхто не провів.
+cover: low-sun-on-the-water/09-swimmer-and-buoys
+related: [leading-lines, room-ahead, groups, triangles, curves, subject-and-attention]
+figures:
+  buoys:
+    kind: photo
+    image: low-sun-on-the-water/09-swimmer-and-buoys
+    draw: [{ path: [[0.785, 0.59], [0.719, 0.531], [0.7, 0.5], [0.653, 0.46], [0.588, 0.451], [0.531, 0.442], [0.5, 0.424], [0.478, 0.4]], dash: true }]
+    caption:
+      en: The buoys float apart from each other, and most of them still read as one bent line towards the far shore. The large buoy in front stays outside it.
+      uk: Буї плавають окремо один від одного, та більшість із них усе одно складається в одну вигнуту лінію до далекого берега. Великий буй попереду лишається осторонь.
+  birds:
+    kind: photo
+    image: day-in-bratislava/01-golfer
+    draw: [{ path: [[0.57, 0.354], [0.508, 0.363], [0.45, 0.36], [0.408, 0.353], [0.344, 0.349], [0.299, 0.343], [0.198, 0.307]] }, { path: [[0.198, 0.307], [0.0465, 0.298], [0.0357, 0.2855]], dash: true }]
+    caption:
+      en: Seven cormorants make a row against the open sky. They fly to the left, so the row also has a direction. The dashed part crosses a wider gap to two more birds, half hidden by the leaves.
+      uk: Семеро бакланів утворюють ряд на тлі відкритого неба. Вони летять ліворуч, тож ряд має ще й напрямок. Штрихова частина перетинає ширший проміжок і веде до ще двох птахів, наполовину схованих за листям.
+  gull:
+    kind: photo
+    image: rome/28-gull-on-rail
+    draw: [{ line: [0.665, 0.497, 1, 0.672], dash: true }]
+    caption:
+      en: The beak points to the right and a little down, and the line carries on from there. A gull's eyes sit at the sides of its head, so the beak shows where the head is turned and leaves open what the bird sees.
+      uk: Дзьоб спрямований праворуч і трохи вниз, лінія продовжує цей напрямок. Очі в мартина по боках голови, тому дзьоб показує, куди повернута голова, а що саме бачить птах, лишається невідомим.
+  fisherman:
+    kind: photo
+    image: geneva/25-fisherman-and-cranes
+    draw: [{ line: [0.255, 0.625, 0.545, 0.611] }, { line: [0.545, 0.611, 1, 0.589], dash: true }]
+    caption:
+      en: The rod is a real line that ends over the water. The dashed line continues it to the edge of the frame. The man's face is turned the same way.
+      uk: Вудка є справжньою лінією, що закінчується над водою. Штрихова лінія продовжує її до краю кадру. Обличчя чоловіка повернуте в той самий бік.
+sources:
+  - { name: "Borji, Parks and Itti 2014, Journal of Vision: gaze direction in pictures (abstract)", url: "https://read.qxmd.com/read/25371549/complementary-effects-of-gaze-direction-and-early-saliency-in-guiding-fixations-during-free-viewing" }
+  - { name: "Hattori, Kano and Tomonaga 2010: how people and chimpanzees react to the cues of both species (abstract)", url: "https://europepmc.org/article/MED/20335197" }
+  - { name: "Principles of grouping, Wikipedia", url: "https://en.wikipedia.org/wiki/Principles_of_grouping" }
+  - { name: "Composition (visual arts), Wikipedia", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }

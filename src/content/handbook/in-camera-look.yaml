@@ -1,0 +1,53 @@
+title: { en: "Contrast, sharpness and noise in the camera", uk: "Контраст, різкість і шум у камері" }
+summary:
+  en: The camera can open shadows, sharpen edges and smooth noise before it saves a JPEG. What it smooths away cannot be brought back from that file.
+  uk: Камера може висвітлити тіні, підкреслити контури й згладити шум ще до збереження JPEG. Те, що вона згладила, з цього файлу вже не повернути.
+cover: cote-d-azur/22-roofs-and-sea
+related: [picture-styles, sharpening, noise-reduction-and-grain, dynamic-range, raw-and-jpeg]
+figures:
+  contrast:
+    kind: compare
+    before: { image: "shot:lunch-tray-softer-tones", alt: { en: "A lunch tray seen from above: oysters with lemon on a white plate, a basket of bread, potatoes, fruit and a glass of tea. The shaded inside of the basket is dark brown.", uk: "Таця з обідом, вигляд згори: устриці з лимоном на білій тарілці, кошик із хлібом, картопля, фрукти й склянка чаю. Затінена середина кошика темно-коричнева." }, label: { en: "Softer tones", uk: "М’якші тони" } }
+    after: { image: "shot:lunch-tray-harder-tones", alt: { en: "The same tray with harder tones. The shaded inside of the basket and the knives are darker, and the light table at the right is a little lighter.", uk: "Та сама таця з жорсткішими тонами. Затінена середина кошика й ножі темніші, а світлий стіл праворуч трохи світліший." }, label: { en: "Harder tones", uk: "Жорсткіші тони" } }
+    caption:
+      en: "One photo that the camera saved twice, with other tone settings the second time. Highlight tone went from +1 to +2 and shadow tone from 0 to +1. The shaded basket darkens, the light table gets a little lighter, and the middle tones stay about the same. Both settings changed together, so the pair does not show them apart."
+      uk: "Одне фото, яке камера зберегла двічі, удруге з іншими налаштуваннями тону. Тон світлих ділянок змінено з +1 на +2, тон тіней з 0 на +1. Затінений кошик темнішає, світлий стіл трохи світлішає, а середні тони майже не змінюються. Обидва налаштування змінено разом, тож окремо пара їх не показує."
+  shadows:
+    kind: compare
+    before: { image: "edit:in-camera-look/terrace", alt: { en: "A detail of a photo of roofs by the sea: a terrace with potted plants, a red towel on a drying rack and black chairs lost in deep shadow.", uk: "Деталь фото з дахами біля моря: тераса з рослинами в горщиках, червоний рушник на сушарці й чорні стільці, що губляться в глибокій тіні." }, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:in-camera-look/terrace-opened", alt: { en: "The same terrace with the dark parts made lighter. The chairs and the palm are easier to make out, and the shadows are a flat grey. The white parasol has hardly changed.", uk: "Та сама тераса з висвітленими темними місцями. Стільці й пальму легше розгледіти, а тіні стали рівно-сірими. Біла парасоля майже не змінилася." }, label: { en: Shadows opened, uk: Тіні висвітлено } }
+    edit: { en: "a detail was cut out and its tones were moved closer to white, the dark ones most of all.", uk: "вирізано деталь, а її тони наближено до білого, найдужче темні." }
+    caption:
+      en: An imitation of shadow brightening. The chairs come forward, and the darkest places turn grey without showing anything new. A camera works area by area, and this edit treats every part alike.
+      uk: Імітація висвітлення тіней. Стільці видно краще, а найтемніші місця сіріють і нічого нового не показують. Камера працює окремо з кожною ділянкою, а ця зміна діє всюди однаково.
+  detail:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: edit:in-camera-look/roofs-detail
+        alt: { en: "Another detail of the same photo: rows of old roof tiles with dark stains, and a pale wall with a fine speckle at the lower left.", uk: "Інша деталь того самого фото: ряди старої черепиці з темними плямами, а внизу ліворуч бліда стіна з дрібними цятками." }
+        note: { en: "Look at the stains on the tiles and at the pale wall at the lower left.", uk: "Дивіться на плями на черепиці й на бліду стіну внизу ліворуч." }
+      - label: { en: Smoothed, uk: Згладжено }
+        image: edit:in-camera-look/roofs-smoothed
+        alt: { en: "The same tiles smoothed. The wall is even, the stains are soft smudges, and the thin window bars are blurred.", uk: "Та сама черепиця, згладжена. Стіна рівна, плями розпливлися, а тонкі ґрати на вікні розмиті." }
+        note: { en: "The wall is even. The small stains and the thin window bars went soft with it.", uk: "Стіна рівна. Разом із нею розмилися дрібні плями й тонкі ґрати на вікні." }
+      - label: { en: Strongly sharpened, uk: Сильна різкість }
+        image: edit:in-camera-look/roofs-sharpened
+        alt: { en: "The same tiles strongly sharpened. Each tile has a black gap and a bright rim, and the wall is covered with coarse specks.", uk: "Та сама черепиця із сильною різкістю. Біля кожної черепиці чорна щілина і світлий край, а стіна вкрита грубими цятками." }
+        note: { en: "Every tile gets a bright rim, and the specks on the wall grow coarse.", uk: "У кожної черепиці з’являється світлий край, а цятки на стіні грубшають." }
+    edit: { en: "a detail was cut out, then blurred in one version and sharpened in the other.", uk: "вирізано деталь, а потім в одному варіанті розмито, в іншому додано різкості." }
+    caption:
+      en: An imitation of two camera settings at a strong level. The photo is a scan from film, so the fine specks on the wall are most likely its grain. Noise reduction in a camera tries to keep the edges, and plain blur does not.
+      uk: Імітація двох налаштувань камери на сильному рівні. Фото скановане з плівки, тож дрібні цятки на стіні, найімовірніше, є її зерном. Шумозаглушення в камері намагається зберегти контури, а звичайне розмиття цього не робить.
+sources:
+  - { name: "Canon EOS R5 Mark II manual: sharpness and contrast in picture styles", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0120.html" }
+  - { name: "Canon EOS R5 Mark II manual: clarity", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0160.html" }
+  - { name: "Canon EOS R5 Mark II manual: Auto Lighting Optimizer", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0170.html" }
+  - { name: "Nikon Z 8 guide: Active D-Lighting", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_active_d-lighting_130.html" }
+  - { name: "Nikon Z 8 guide: noise reduction at high ISO", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_high_iso_nr_133.html" }
+  - { name: "Sony A7 IV help guide: Creative Look", url: "https://helpguide.sony.net/ilc/2110/v1/en/contents/TP1000640837.html" }
+  - { name: "Sony A7 IV help guide: D-Range Optimizer, Soft Skin Effect and High ISO NR", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
+  - { name: "Fujifilm X-T5 manual: image quality settings", url: "https://fujifilm-dsc.com/en/manual/x-t5/menu_shooting/image_quality_setting/" }
+  - { name: "Vansteenkiste and others 2006: how people judged pictures after noise reduction", url: "https://new.eurasip.org/Proceedings/Eusipco/Eusipco2006/papers/1568981855.pdf" }
+  - { name: "Khake 2019: contrast, clarity and sharpness in phone photos (summary read)", url: "https://repository.rit.edu/theses/10237" }
+  - { name: "Draper and Taylor 2020: how students rated photos after noise reduction", url: "https://arxiv.org/abs/2012.10472" }

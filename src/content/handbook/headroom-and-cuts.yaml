@@ -1,0 +1,67 @@
+title: { en: Headroom and where a figure is cut, uk: Простір над головою і де обрізати фігуру }
+summary:
+  en: How much space stays above a head, and where the frame cuts a body. Both are teaching habits with no test found.
+  uk: Скільки місця лишається над головою і де край кадру перетинає тіло. Обидва правила походять із практики навчання, перевірок не знайдено.
+cover: barcelona/36-praying-angel
+related: [edges, cropping, subject-size, room-ahead, rule-of-thirds]
+figures:
+  angel:
+    kind: steps
+    steps:
+      - label: { en: A lot of space, uk: Багато місця }
+        image: edit:headroom-and-cuts/angel-much
+        alt: { en: "A stone angel with folded hands, low in the frame. Blue sky fills two fifths of the height above the head, and the lower edge cuts the figure just below the waist.", uk: "Кам’яний янгол зі складеними руками внизу кадру. Над головою дві п’ятих висоти займає синє небо, а нижній край перетинає фігуру трохи нижче пояса." }
+        note: { en: "About 41 percent of the height is above the head.", uk: "Над головою близько 41 відсотка висоти." }
+      - label: { en: Some space, uk: Трохи місця }
+        image: edit:headroom-and-cuts/angel-some
+        alt: { en: "The same angel higher in the frame, with a band of sky above the head. The lower edge cuts the robe further down, over the legs.", uk: "Той самий янгол вище в кадрі, над головою смуга неба. Нижній край перетинає одяг нижче, на рівні ніг." }
+        note: { en: "About 15 percent of the height is above the head.", uk: "Над головою близько 15 відсотків висоти." }
+      - label: { en: Almost none, uk: Майже без місця }
+        image: edit:headroom-and-cuts/angel-little
+        alt: { en: "The same angel with the head almost at the upper edge. More of the robe is visible below.", uk: "Той самий янгол, голова майже біля верхнього краю. Унизу видно більше одягу." }
+        note: { en: "About 2 percent of the height is above the head.", uk: "Над головою близько 2 відсотків висоти." }
+    edit:
+      en: three crops of the same size. Each keeps 25 percent of the published photo.
+      uk: три обрізані варіанти однакового розміру. Кожен зберігає 25 відсотків опублікованого фото.
+    caption:
+      en: A statue stands in for a person here. The angel stays the same size, and only the frame moves down.
+      uk: Замість людини тут статуя. Розмір янгола не змінюється, лише рамка опускається.
+  sizes:
+    kind: steps
+    steps:
+      - label: { en: Full figure, uk: На повний зріст }
+        image: rome/15-giordano-bruno
+        alt: { en: "A hooded bronze statue in a city square. A marked frame holds the whole figure from the hood to the feet, with roofs and houses beside it.", uk: "Бронзова статуя в каптурі на міській площі. Позначена рамка вміщує всю фігуру від каптура до ступень, а поруч дахи й будинки." }
+        draw: [{ window: [0.22, 0.29, 0.56, 0.56] }]
+        note: { en: "The whole figure and much of its surroundings.", uk: "Уся фігура і чимало того, що довкола." }
+      - label: { en: Half figure, uk: По пояс }
+        image: rome/15-giordano-bruno
+        alt: { en: "The same statue. The marked frame is smaller and ends below the hands and the book.", uk: "Та сама статуя. Позначена рамка менша й закінчується нижче рук і книжки." }
+        draw: [{ window: [0.34, 0.3, 0.32, 0.32] }]
+        note: { en: "The hands and the book are still inside.", uk: "Руки й книжка ще в кадрі." }
+      - label: { en: Close, uk: Великий план }
+        image: rome/15-giordano-bruno
+        alt: { en: "The same statue. The marked frame holds only the hood and the shoulders against the sky.", uk: "Та сама статуя. Позначена рамка вміщує лише каптур і плечі на тлі неба." }
+        draw: [{ window: [0.42, 0.325, 0.16, 0.16] }]
+        note: { en: "Only the hood, the shoulders and the sky.", uk: "Лише каптур, плечі та небо." }
+    caption:
+      en: Three possible frames on one photo. The shaded part is what each would leave out.
+      uk: Три можливі рамки на одному фото. Затемнено те, що кожна лишила б за кадром.
+  people:
+    kind: pair
+    items:
+      - image: barcelona/07-pink-cardigan
+        label: { en: Between joints, uk: Між суглобами }
+        note: { en: "The lower edge crosses the upper arms, between the shoulders and the elbows.", uk: "Нижній край перетинає руки вище ліктів, між плечем і ліктем." }
+      - image: barcelona/21-two-friends
+        label: { en: Near a joint, uk: Біля суглоба }
+        note: { en: "On the left, the lower edge meets the shirt cuffs, near the wrists, and the hands are outside. On the right, the folded arms are inside.", uk: "Ліворуч нижній край проходить по манжетах сорочки, біля зап’ястків, і кисті лишилися за кадром. Праворуч складені руки в кадрі." }
+    caption:
+      en: Two published photos, shown whole. The lower edge meets the arms at different places.
+      uk: Два опубліковані фото, показані повністю. Нижній край перетинає руки в різних місцях.
+sources:
+  - { name: "Headroom, Wikipedia", url: "https://en.wikipedia.org/wiki/Headroom_(photographic_framing)" }
+  - { name: "Digital Photography School: how to crop portraits", url: "https://digital-photography-school.com/good-crop-bad-crop-how-to-crop-portraits/" }
+  - { name: "Envato Tuts+: when to crop limbs in a portrait", url: "https://photography.tutsplus.com/tutorials/what-we-expect-to-see-when-to-crop-limbs-in-a-portrait--cms-22349" }
+  - { name: "Blazhenkova 2017, i-Perception: remembering cropped faces, 83 people", url: "https://research.sabanciuniv.edu/id/eprint/34272/1/Boundary_Extension_in_Face_Processing.pdf" }
+  - { name: "Sczesny and Kaufmann 2018, Frontiers in Psychology: how 61 people cropped a portrait", url: "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.02295/full" }

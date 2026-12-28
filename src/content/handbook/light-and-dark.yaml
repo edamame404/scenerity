@@ -1,0 +1,50 @@
+title: { en: "Light, dark and contrast", uk: "Світле, темне й контраст" }
+summary:
+  en: Some photos are mostly dark, some mostly bright, and some stay in between. This article shows how to see the light and dark areas of a photo as simple shapes.
+  uk: Одні фото переважно темні, інші переважно світлі, а деякі тримаються посередині. Ця стаття показує, як побачити світлі й темні ділянки фото як прості фігури.
+cover: vienna/18-pillow
+related: [histogram-and-clipping, balance, curves-and-contrast, light-direction, shapes, separation, black-and-white]
+figures:
+  tones:
+    kind: compare
+    before: { image: geneva/18-villa-in-storm-light, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:light-and-dark/villa-three-tones", alt: { en: "The same view in three flat greys. The ground and the trees are one dark shape, the upper sky and the villa are light, and the lower sky is middle grey.", uk: "Той самий краєвид у трьох рівних сірих тонах. Земля й дерева стали однією темною фігурою, верх неба й вілла світлі, а низ неба середньо-сірий." }, label: { en: Three greys, uk: Три сірі тони } }
+    edit: { en: "colour removed and the lightness reduced to three steps: dark, middle and light.", uk: "колір прибрано, а світлість зведено до трьох ступенів: темного, середнього і світлого." }
+    caption:
+      en: Three steps show the big shapes. Just over half of the photo is in the dark step, about a third in the light one, and the sunlit villa is a small light shape against the dark ground and trees.
+      uk: Три ступені показують великі фігури. Трохи більше ніж половина фото припадає на темний ступінь, близько третини на світлий, а освітлена вілла стає малою світлою фігурою біля темної землі й дерев.
+  range:
+    kind: pair
+    items:
+      - image: vienna/18-pillow
+        label: { en: Two ends, uk: Два краї }
+        note: { en: "47 percent dark, 3 percent middle, 51 percent light.", uk: "47 відсотків темного, 3 середнього, 51 світлого." }
+      - image: cote-d-azur/11-tiled-stairs
+        label: { en: Light and middle, uk: Світле і середнє }
+        note: { en: "13 percent dark, 34 percent middle, 52 percent light.", uk: "13 відсотків темного, 34 середнього, 52 світлого." }
+    caption:
+      en: Two black and white photos with nearly the same share of light, and very different shares of dark. The numbers were measured on the published photos and rounded.
+      uk: Два чорно-білі фото з майже однаковою часткою світлого і дуже різною часткою темного. Числа виміряно на опублікованих фото й заокруглено.
+  contrast:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/07-leaf-on-water
+        alt: { en: "An orange leaf on pale green water with soft ripples.", uk: "Помаранчевий листок на світло-зеленій воді з м’якими брижами." }
+        note: { en: "Nearly all of the photo, 93 percent, lies in the middle step.", uk: "Майже все фото, 93 відсотки, лежить на середньому ступені." }
+      - label: { en: Half the contrast, uk: Контраст удвічі менший }
+        image: edit:light-and-dark/leaf-lower-contrast
+        alt: { en: "The same leaf with half the contrast. The water is an almost even green, and the ripples are faint.", uk: "Той самий листок із контрастом, удвічі меншим. Вода майже рівно зелена, брижі ледь видно." }
+        note: { en: "The ripples nearly disappear, and the leaf stands out mostly by its colour.", uk: "Брижі майже зникають, а листок вирізняється здебільшого кольором." }
+      - label: { en: Twice the contrast, uk: Контраст удвічі більший }
+        image: edit:light-and-dark/leaf-higher-contrast
+        alt: { en: "The same leaf with twice the contrast. The ripples are sharp and dark, and the left edge of the water is nearly black.", uk: "Той самий листок із контрастом, удвічі більшим. Брижі різкі й темні, а лівий край води майже чорний." }
+        note: { en: "The ripples become strong and take more attention next to the leaf.", uk: "Брижі стають виразними й забирають більше уваги поруч із листком." }
+    edit: { en: "only the differences in lightness were made smaller or larger, around the middle tone of this photo.", uk: "змінено лише різницю у світлості, меншу або більшу, навколо середнього тону цього фото." }
+    caption:
+      en: One photo with three amounts of contrast. The colours were left as they are.
+      uk: Одне фото з трьома рівнями контрасту. Кольори лишилися такими, як були.
+sources:
+  - { name: "Rule of thirds, Wikipedia (Reynolds 1783 and Smith 1797 on light and dark)", url: "https://en.wikipedia.org/wiki/Rule_of_thirds" }
+  - { name: "Schloss and Palmer 2011: preference for colour pairs, 48 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488" }
+  - { name: "Judd and others: where people look", url: "https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html" }

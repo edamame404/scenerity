@@ -1,0 +1,49 @@
+title: { en: Where the horizon sits, uk: Де проходить горизонт }
+summary:
+  en: A high horizon gives room to the ground or water, a low one to the sky, and a middle one splits the frame in two.
+  uk: Високий горизонт дає більше місця землі чи воді, низький дає його небу, а горизонт посередині ділить кадр навпіл.
+cover: low-sun-on-the-water/08-swimmer-and-alps
+related: [level-and-tilt, rule-of-thirds, layers-and-depth, symmetry, camera-height, converging-verticals]
+figures:
+  city:
+    kind: steps
+    steps:
+      - label: { en: Low, uk: Низько }
+        image: shot:city-under-cloud-low-horizon
+        alt: { en: "A wide view over a city under grey and blue cloud. The far hills meet the sky almost three quarters of the way down, and the city is a dark strip at the bottom with a sunlit band across it.", uk: "Широкий вид на місто під сірими й блакитними хмарами. Далекі пагорби сходяться з небом майже на трьох чвертях висоти згори, а місто лежить темною смугою внизу, упоперек неї тягнеться освітлена сонцем ділянка." }
+        draw: [{ line: [0, 0.72, 1, 0.72], dash: true }]
+        note: { en: "The line is 72 percent down. The clouds have most of the frame, and the city is a strip below them.", uk: "Лінія на 72 відсотках висоти, якщо рахувати згори. Хмари мають більшу частину кадру, а місто лежить смугою під ними." }
+      - label: { en: Near the middle, uk: Біля середини }
+        image: shot:city-under-cloud-middle-horizon
+        alt: { en: "The same city and cloud. The far hills now meet the sky a little below the middle, and more rows of buildings can be seen.", uk: "Те саме місто й хмари. Далекі пагорби тепер сходяться з небом трохи нижче середини, і видно більше рядів будинків." }
+        draw: [{ line: [0, 0.56, 1, 0.56], dash: true }]
+        note: { en: "The line is 56 percent down. The sky still has a little more room than the land.", uk: "Лінія на 56 відсотках висоти, якщо рахувати згори. Небо все ще має трохи більше місця, ніж земля." }
+      - label: { en: High, uk: Високо }
+        image: shot:city-under-cloud-high-horizon
+        alt: { en: "The same city, lighter. The far hills meet the sky a little over a third of the way down, and streets, roofs and trees fill the rest of the frame.", uk: "Те саме місто, світліше. Далекі пагорби сходяться з небом трохи нижче третини висоти згори, а решту кадру займають вулиці, дахи й дерева." }
+        draw: [{ line: [0, 0.36, 1, 0.36], dash: true }]
+        note: { en: "The line is 36 percent down. Nearly two thirds of the frame show the land, with rows of roofs, streets and trees.", uk: "Лінія на 36 відсотках висоти, якщо рахувати згори. Майже дві третини кадру показують землю з рядами дахів, вулицями й деревами." }
+    caption:
+      en: Three photos of one view, taken within seconds. The dashed line marks where the far hills meet the sky at the left edge; further right a cloud covers them. The camera also turned slightly sideways. The low version is less sharp, and the high one is lighter.
+      uk: Три фото одного краєвиду, зняті за лічені секунди. Штрихова лінія показує, де далекі пагорби сходяться з небом біля лівого краю, а правіше їх закриває хмара. Камера також трохи повернулася вбік. Варіант із низьким горизонтом менш різкий, а з високим світліший.
+  middle:
+    kind: photo
+    image: low-sun-on-the-water/08-swimmer-and-alps
+    draw: [{ line: [0.35, 0.505, 1, 0.505], dash: true }]
+    caption:
+      en: The far shore line lies almost exactly in the middle. The swimmer is in the lower half, the mountains and the sky in the upper one.
+      uk: Лінія далекого берега лежить майже точно посередині. Плавчиня в нижній половині, гори й небо у верхній.
+  wave:
+    kind: photo
+    image: low-sun-on-the-water/13-breaking-wave
+    draw: [{ line: [0, 0.079, 0.7, 0.079], dash: true }]
+    caption:
+      en: Here the far edge of the water is only 8 percent down from the top. Nearly the whole upright frame belongs to the sea.
+      uk: Тут далекий край води лише на 8 відсотках висоти, якщо рахувати згори. Майже весь вертикальний кадр належить морю.
+sources:
+  - { name: "Rule of thirds, Wikipedia (Smith 1797, Field 1845)", url: "https://en.wikipedia.org/wiki/Rule_of_thirds" }
+  - { name: "Composition (visual arts), Wikipedia: the horizon line", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }
+  - { name: "Anderson and others 2021, University of Melbourne: a Monet painting with a lowered horizon, 35 people", url: "https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf" }
+  - { name: "Liu, Xu and Xiao 2024, Current Issues in Tourism: horizon height in travel advertising (summary)", url: "https://econpapers.repec.org/RePEc:taf:rcitxx:v:27:y:2024:i:13:p:2170-2192" }
+  - { name: "Ibarra and others 2017, Frontiers in Psychology: features of scenes and liking, 52 people", url: "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full" }
+  - { name: "Svobodova and others 2014, Journal of Environmental Psychology: golden section and position of the horizon (only the record with the title read)", url: "https://api.openalex.org/works/doi:10.1016/j.jenvp.2014.01.005" }

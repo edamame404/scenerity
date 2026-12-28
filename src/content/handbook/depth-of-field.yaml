@@ -1,0 +1,47 @@
+title: { en: What is in focus and what is soft, uk: "Що у фокусі, а що розмите" }
+summary:
+  en: The part of the scene from near to far that looks sharp. Aperture, distance and focal length change it together.
+  uk: Частина сцени від ближчого до дальшого, яка виглядає різкою. Її разом змінюють діафрагма, відстань і фокусна відстань.
+cover: vienna/24-chandeliers
+related: [aperture, distance-and-focal-length, manual-focus, focus-areas, close-up, separation, blur-and-vignette]
+figures:
+  chandeliers:
+    kind: steps
+    steps:
+      - label: { en: Whole photo, uk: Усе фото }
+        image: vienna/24-chandeliers
+        alt: { en: "A row of crystal chandeliers going back into the dark. Three boxes mark parts of the first, the second and the last ones.", uk: "Ряд кришталевих люстр, що відходить у темряву. Три рамки позначають частини першої, другої та останніх люстр." }
+        draw: [{ box: [0.5, 0.2, 0.3, 0.3] }, { box: [0.34, 0.46, 0.3, 0.3] }, { box: [0.25, 0.7, 0.3, 0.3] }]
+        note: { en: "The boxes show which parts are enlarged in the next three steps.", uk: "Рамки показують, які частини збільшено на трьох наступних кроках." }
+      - label: { en: First, uk: Перша }
+        image: edit:depth-of-field/chandelier-first
+        alt: { en: "Part of the first chandelier, enlarged. The cut crystals and the dark ribs have clear edges.", uk: "Збільшена частина першої люстри. Грановані кришталики й темні ребра мають чіткі краї." }
+        note: { en: "The cut faces of the crystals can be seen.", uk: "Видно грані кришталиків." }
+      - label: { en: Second, uk: Друга }
+        image: edit:depth-of-field/chandelier-second
+        alt: { en: "Part of the second chandelier, enlarged. The crystals are small bright spots with soft edges.", uk: "Збільшена частина другої люстри. Кришталики стали малими світлими плямами з м’якими краями." }
+        note: { en: "The crystals have turned into bright spots.", uk: "Кришталики перетворилися на світлі плями." }
+      - label: { en: Last ones, uk: Останні }
+        image: edit:depth-of-field/chandelier-last
+        alt: { en: "The last chandeliers, enlarged. Bright round discs lie on a brown haze, and the ribs can no longer be seen.", uk: "Збільшені останні люстри. Світлі круглі диски лежать на коричневому серпанку, ребер уже не видно." }
+        note: { en: "The spots are round discs, and the ribs are gone.", uk: "Плями стали круглими дисками, а ребра зникли." }
+    edit: { en: "three parts were cut out, all at the same scale. Nothing was blurred or sharpened.", uk: "вирізано три частини в однаковому масштабі. Нічого не розмито і не підвищено різкість." }
+    caption:
+      en: Each lamp further back is softer than the one before it. In the small version of the whole photo the second chandelier may still look fairly clear.
+      uk: Кожна дальша люстра розмита сильніше за попередню. На малій версії всього фото друга люстра ще може здаватися доволі чіткою.
+  doll:
+    kind: photo
+    image: barcelona/34-doll-altar
+    caption:
+      en: Softness in front of the subject. The ironwork close to the camera spreads into pale shapes, while the doll and the altar behind it keep their detail.
+      uk: Розмиття перед об’єктом. Ґрати близько до камери розпливаються у світлі плями, а лялька й вівтар за ними зберігають деталі.
+  ring:
+    kind: photo
+    image: rome/09-door-ring
+    caption:
+      en: Two rings on one door. The right one is clear and the left one is soft. The photo alone does not show which aperture or distance produced this.
+      uk: Два кільця на одних дверях. Праве чітке, а ліве розмите. Саме фото не показує, яка діафрагма чи відстань дала такий вигляд.
+sources:
+  - { name: "Zeiss, H. H. Nasse, 2010: Depth of field and bokeh", url: "https://lenspire.zeiss.com/photo/app/uploads/2022/02/technical-article-depth-of-field-and-bokeh.pdf" }
+  - { name: "Enns and MacDonald 2013: clarity and blur in guiding visual attention (summary read)", url: "https://europepmc.org/article/MED/22984991" }
+  - { name: "Held and others 2010: using blur to affect perceived distance and size", url: "https://europepmc.org/article/MED/21552429" }

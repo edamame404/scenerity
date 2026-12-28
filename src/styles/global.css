@@ -258,7 +258,10 @@ h1, h2, h3, h4, h5, h6, b, strong, th { font-weight: 400; }
 .lightbox select option { text-transform: none; }
 .site-header .nav { margin-left: auto; margin-right: 18px; }
 @media (max-width: 640px) { .site-header .nav { margin-left: 0; margin-right: 0; width: 100%; order: 3; } }
-@media (max-width: 374px) { .site-header .nav { column-gap: 16px; } .site-header .prefs { gap: 0; } }
+/* four menu items: closer together on phones and tablets, so the longest language still fits one row at 320 px */
+@media (max-width: 640px) { .site-header .nav { gap: 0 10px; } .site-header .nav a { letter-spacing: 0.03em; } }
+@media (min-width: 641px) and (max-width: 1000px) { .site-header .wrap { column-gap: 14px; } .site-header .nav { column-gap: 14px; margin-right: 0; } .site-header .nav a { letter-spacing: 0.05em; } .site-header .prefs { gap: 8px; } }
+@media (max-width: 374px) { .site-header .prefs { gap: 0; } }
 
 /* justified rows: every row fills the width and photos keep their proportions */
 .just { container-type: inline-size; border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); margin-top: 40px; }

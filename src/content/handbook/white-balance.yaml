@@ -1,0 +1,37 @@
+title: { en: White balance, uk: Баланс білого }
+summary:
+  en: Light from a lamp, the sun and the shade has different colours. White balance tells the camera which one to treat as white.
+  uk: Світло лампи, сонця й тіні має різний колір. Баланс білого підказує камері, яке з них вважати білим.
+cover: barcelona/03-orange-lamp
+related: [kelvin-and-tint, custom-white-balance, mixed-light, time-of-day, white-balance-in-editing]
+figures:
+  house:
+    kind: steps
+    steps:
+      - label: { en: As recorded, uk: Як записано }
+        image: shot:pale-house-raw-as-recorded
+        alt: { en: "The top of a pale house with a chimney under a cloudy sky. The wall is close to grey, and the sky is nearly white.", uk: "Верх світлого будинку з димарем під хмарним небом. Стіна майже сіра, а небо майже біле." }
+        note: { en: "The white balance that the camera saved. The wall is close to grey.", uk: "Баланс білого, який зберегла камера. Стіна майже сіра." }
+      - label: { en: Warmer, uk: Тепліше }
+        image: shot:pale-house-raw-warmer
+        alt: { en: "The same house, warmer. The wall is beige, and the sky is cream.", uk: "Той самий будинок, тепліший. Стіна бежева, а небо кремове." }
+        note: { en: "White balance at 8500 K. The wall turns beige and the sky cream.", uk: "Баланс білого 8500 K. Стіна стає бежевою, а небо кремовим." }
+      - label: { en: Cooler, uk: Холодніше }
+        image: shot:pale-house-raw-cooler
+        alt: { en: "The same house, cooler. The wall and the sky are blue, and the chimney pots are still orange.", uk: "Той самий будинок, холодніший. Стіна й небо сині, а труби на димарі й далі помаранчеві." }
+        note: { en: "White balance at 4000 K. The wall and the sky turn blue. The chimney pots stay orange.", uk: "Баланс білого 4000 K. Стіна й небо синіють. Труби на димарі лишаються помаранчевими." }
+    caption:
+      en: One RAW file developed three times. Only the white balance differs, and every colour moves together, the sky as well as the wall. The program's own colours are used here, so a JPEG from the camera would look different.
+      uk: Один файл RAW, проявлений тричі. Відрізняється лише баланс білого, і всі кольори зсуваються разом, і небо, і стіна. Кольори тут дає програма, тож JPEG із камери мав би інший вигляд.
+  lamp:
+    kind: photo
+    image: barcelona/03-orange-lamp
+    caption:
+      en: Orange fills this photo. The picture alone does not tell how much of it comes from the bulb, the shades, the ceiling or the way the photo was processed.
+      uk: Це фото заповнене помаранчевим. Із самого знімка не видно, скільки цього кольору дали лампочка, абажури, стеля чи обробка фото.
+sources:
+  - { name: "Canon EOS R5 Mark II manual: white balance", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0190.html" }
+  - { name: "Nikon Z8 reference guide: white balance", url: "https://onlinemanual.nikonimglib.com/z8/en/white_balance_35.html" }
+  - { name: "Sony help guide for the ILCE-7M4: Priority Set in AWB, Shutter AWB Lock", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
+  - { name: "Afifi and others 2025: time-aware auto white balance, study with 20 people", url: "https://arxiv.org/html/2504.05623v2" }
+  - { name: "Cheng and others 2016: two kinds of light in one photo, study with 39 people", url: "https://openaccess.thecvf.com/content_cvpr_2016/papers/Cheng_Two_Illuminant_Estimation_CVPR_2016_paper.pdf" }

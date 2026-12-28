@@ -1,0 +1,58 @@
+title: { en: Mechanical and electronic shutter, uk: Механічний та електронний затвор }
+summary:
+  en: An electronic shutter can be silent and on some cameras reaches shorter times, and it can bend moving things or show stripes under lamps. A mechanical one makes a sound and wears out.
+  uk: Електронний затвор може бути безшумним, а на деяких камерах дає коротші витримки, але може викривити рухомі речі або дати смуги під лампами. Механічний чути, і він зношується.
+cover: lviv/28-turbines-on-the-ridge
+related: [shutter-speed, flash, burst-and-timer, camera-shake]
+figures:
+  rows:
+    kind: steps
+    steps:
+      - label: { en: First rows, uk: Перші рядки }
+        image: geneva/09-gull-taking-off
+        alt: { en: "A gull above a sign. Only the top fifth of the photo is bright: raised wings, the head and the upper body.", uk: "Мартин над вивіскою. Світлою лишено тільки верхню п’яту частину фото: підняті крила, голова й верх тіла." }
+        draw: [{ window: [0, 0, 1, 0.2] }]
+        note: { en: "The wings and head would be recorded now.", uk: "Крила й голова записалися б тепер." }
+      - label: { en: Middle rows, uk: Середні рядки }
+        image: geneva/09-gull-taking-off
+        alt: { en: "The same photo with only the middle fifth bright: most of the roof and the upper part of the sign, with cloud behind.", uk: "Те саме фото, де світлою лишено тільки середню п’яту частину: більшу частину дашка й верх вивіски на тлі хмар." }
+        draw: [{ window: [0, 0.4, 1, 0.2] }]
+        note: { en: "The roof of the sign comes later. By then the wings have moved on.", uk: "Дашок вивіски записується пізніше. Крила на той час уже змістилися." }
+      - label: { en: Last rows, uk: Останні рядки }
+        image: geneva/09-gull-taking-off
+        alt: { en: "The same photo with only the bottom fifth bright: the lower part of the sign.", uk: "Те саме фото, де світлою лишено тільки нижню п’яту частину: низ вивіски." }
+        draw: [{ window: [0, 0.8, 1, 0.2] }]
+        note: { en: "The bottom of the picture is recorded last in this example.", uk: "У цьому прикладі низ знімка записується останнім." }
+    caption:
+      en: The bright strip shows how an electronic shutter would read a picture row by row, here from the top. It is only a drawing. The file of this photo records the mechanical shutter.
+      uk: Світла смуга показує, як електронний затвор читав би знімок рядок за рядком, тут згори. Це лише схема. У файлі цього фото записано механічний затвор.
+  tower:
+    kind: photo
+    image: rome/34-bell-tower
+    alt: { en: "A brick bell tower against a blue sky. A dashed outline of the same tower leans to the right: it meets the tower at the bottom edge and moves away from it towards the top.", uk: "Цегляна дзвіниця на тлі синього неба. Штриховий контур тієї самої вежі нахилений праворуч: біля нижнього краю він збігається з вежею, а вгорі відходить від неї." }
+    draw: [{ path: [[0.338, 1], [0.422, 0.33], [0.407, 0.305], [0.581, 0.185], [0.723, 0.305], [0.706, 0.33], [0.643, 1]], dash: true }]
+    caption:
+      en: The dashed outline imitates the lean. The tower could look like this if the camera swung to the right while the rows were read from top to bottom. The photo itself is unchanged.
+      uk: Штриховий контур імітує нахил. Такою могла б здаватися вежа, якби камера поверталася праворуч, поки рядки читалися згори вниз. Саме фото не змінено.
+  blades:
+    kind: photo
+    image: lviv/28-turbines-on-the-ridge
+    alt: { en: "A wind turbine with straight blades. Two dashed curves start at its hub: the left one bends below the left blade, the right one bends up above the right blade.", uk: "Вітрова турбіна з прямими лопатями. Від її центра йдуть дві штрихові криві: ліва прогинається нижче лівої лопаті, права загинається вгору над правою." }
+    draw: [{ path: [[0.397, 0.332], [0.372, 0.308], [0.345, 0.287], [0.318, 0.268], [0.29, 0.253], [0.261, 0.239], [0.232, 0.226], [0.203, 0.216], [0.173, 0.206]], dash: true }, { path: [[0.397, 0.332], [0.42, 0.318], [0.442, 0.302], [0.463, 0.282], [0.482, 0.26], [0.5, 0.233], [0.515, 0.201], [0.526, 0.163], [0.532, 0.119]], dash: true }]
+    caption:
+      en: The dashed curves are calculated. They show two blades that turn clockwise by 120 degrees while the picture is read from top to bottom. This turn is exaggerated to make the bend easy to see. The blades in the photo are straight.
+      uk: Штрихові криві обчислено. Вони показують дві лопаті, які повертаються за годинниковою стрілкою на 120 градусів, поки знімок читається згори вниз. Поворот перебільшено, щоб вигин було легко помітити. На самому фото лопаті прямі.
+sources:
+  - { name: "Canon EOS R6 Mark II manual: shutter mode", url: "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-1_0370.html" }
+  - { name: "Canon EOS R6 Mark II: specifications, shutter and flash speeds", url: "https://cam.start.canon/en/C012/manual/html/UG-10_Reference_0100.html" }
+  - { name: "Canon EOS R6 Mark II manual: anti-flicker shooting", url: "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-1_0150.html" }
+  - { name: "Nikon Z6III manual: shutter type", url: "https://onlinemanual.nikonimglib.com/z6III/en/csmd_shutter_type_245.html" }
+  - { name: "Nikon Z6III: specifications, flash with the electronic shutter", url: "https://onlinemanual.nikonimglib.com/z6III/en/specifications_396.html" }
+  - { name: "Nikon Z6III manual: photo flicker reduction", url: "https://onlinemanual.nikonimglib.com/z6III/en/psm_photo_flicker_reduction_148.html" }
+  - { name: "Fujifilm X-T3 manual: shutter type, flicker reduction", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_shooting/shooting_setting/index.html" }
+  - { name: "Fujifilm X-T3: specifications, fastest times", url: "https://fujifilm-dsc.com/en/manual/x-t3/technical_notes/spec/" }
+  - { name: "Panasonic S5II manual: shutter type", url: "https://eww.pavc.panasonic.co.jp/dscoi/DC-S5M2/html/DC-S5M2_DVQP2839_eng/0055.html" }
+  - { name: "Sony A7 IV help guide: shutter type, electronic front curtain, flicker", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
+  - { name: "Canon EOS R System brochure: shutter durability of the EOS R3", url: "https://asia.canon/media/document/2024/01/23/8d7bc5b0e6d54fe892e26e476678bfdc_EOS+R+System+Brochure.pdf" }
+  - { name: "Shrbený and others, 2026: rolling shutter and the speed of meteors (preprint)", url: "https://arxiv.org/abs/2608.28304" }
+  - { name: "Bai and Reibman, 2017: distortions in still pictures from first-person videos, 50 people", url: "https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf" }

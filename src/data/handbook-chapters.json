@@ -1,0 +1,454 @@
+[
+	{
+		"id": "frame",
+		"title": {
+			"en": "What goes in the frame",
+			"uk": "Що потрапляє в кадр"
+		},
+		"summary": {
+			"en": "Where things sit in the picture, how big they are and what surrounds them. Any camera or phone is enough to try it.",
+			"uk": "Де в кадрі розташовані речі, якого вони розміру і що їх оточує. Щоб спробувати, вистачить будь-якої камери чи телефона."
+		},
+		"topics": [
+			{
+				"slug": "subject-and-attention",
+				"kind": "method"
+			},
+			{
+				"slug": "centre",
+				"kind": "method"
+			},
+			{
+				"slug": "rule-of-thirds",
+				"kind": "method"
+			},
+			{
+				"slug": "other-grids",
+				"kind": "method"
+			},
+			{
+				"slug": "golden-ratio",
+				"kind": "method"
+			},
+			{
+				"slug": "golden-spiral",
+				"kind": "method"
+			},
+			{
+				"slug": "dynamic-symmetry",
+				"kind": "method"
+			},
+			{
+				"slug": "diagonal-method",
+				"kind": "method"
+			},
+			{
+				"slug": "rabatment",
+				"kind": "method"
+			},
+			{
+				"slug": "room-ahead",
+				"kind": "method"
+			},
+			{
+				"slug": "subject-size",
+				"kind": "method"
+			},
+			{
+				"slug": "negative-space",
+				"kind": "method"
+			},
+			{
+				"slug": "edges",
+				"kind": "method"
+			},
+			{
+				"slug": "headroom-and-cuts",
+				"kind": "method"
+			},
+			{
+				"slug": "horizon-placement",
+				"kind": "method"
+			},
+			{
+				"slug": "balance",
+				"kind": "method"
+			},
+			{
+				"slug": "groups",
+				"kind": "method"
+			},
+			{
+				"slug": "separation",
+				"kind": "method"
+			},
+			{
+				"slug": "frame-within-a-frame",
+				"kind": "method"
+			},
+			{
+				"slug": "aspect-ratio",
+				"kind": "setting"
+			}
+		]
+	},
+	{
+		"id": "lines",
+		"title": {
+			"en": "Lines, shapes and patterns",
+			"uk": "Лінії, фігури й візерунки"
+		},
+		"summary": {
+			"en": "The geometry that is already in the scene: what it is called, how it is measured and what is known about its effect.",
+			"uk": "Геометрія, яка вже є у сцені: як вона називається, як її виміряти і що відомо про її вплив."
+		},
+		"topics": [
+			{
+				"slug": "straight-lines",
+				"kind": "geometry"
+			},
+			{
+				"slug": "angles",
+				"kind": "geometry"
+			},
+			{
+				"slug": "level-and-tilt",
+				"kind": "geometry"
+			},
+			{
+				"slug": "leading-lines",
+				"kind": "method"
+			},
+			{
+				"slug": "implied-lines",
+				"kind": "method"
+			},
+			{
+				"slug": "curves",
+				"kind": "geometry"
+			},
+			{
+				"slug": "spirals",
+				"kind": "geometry"
+			},
+			{
+				"slug": "triangles",
+				"kind": "geometry"
+			},
+			{
+				"slug": "shapes",
+				"kind": "geometry"
+			},
+			{
+				"slug": "symmetry",
+				"kind": "geometry"
+			},
+			{
+				"slug": "patterns",
+				"kind": "geometry"
+			},
+			{
+				"slug": "natural-geometry",
+				"kind": "geometry"
+			}
+		]
+	},
+	{
+		"id": "depth",
+		"title": {
+			"en": "Depth and where you stand",
+			"uk": "Глибина і точка зйомки"
+		},
+		"summary": {
+			"en": "How a flat photo shows distance, and what changes when you move the camera.",
+			"uk": "Як пласке фото показує відстань і що змінюється, коли рухати камеру."
+		},
+		"topics": [
+			{
+				"slug": "vanishing-points",
+				"kind": "geometry"
+			},
+			{
+				"slug": "distance-and-focal-length",
+				"kind": "setting"
+			},
+			{
+				"slug": "camera-height",
+				"kind": "method"
+			},
+			{
+				"slug": "converging-verticals",
+				"kind": "geometry"
+			},
+			{
+				"slug": "layers-and-depth",
+				"kind": "method"
+			}
+		]
+	},
+	{
+		"id": "light",
+		"title": {
+			"en": "Reading light and colour",
+			"uk": "Як читати світло й колір"
+		},
+		"summary": {
+			"en": "What the light and the colours in a scene are doing, before any setting is changed.",
+			"uk": "Що роблять світло й кольори у сцені ще до того, як змінювати налаштування."
+		},
+		"topics": [
+			{
+				"slug": "light-and-dark",
+				"kind": "light"
+			},
+			{
+				"slug": "light-direction",
+				"kind": "light"
+			},
+			{
+				"slug": "hard-and-soft-light",
+				"kind": "light"
+			},
+			{
+				"slug": "time-of-day",
+				"kind": "light"
+			},
+			{
+				"slug": "colour-harmony",
+				"kind": "light"
+			},
+			{
+				"slug": "colour-accents",
+				"kind": "light"
+			}
+		]
+	},
+	{
+		"id": "exposure",
+		"title": {
+			"en": "How much light the camera takes",
+			"uk": "Скільки світла бере камера"
+		},
+		"summary": {
+			"en": "The settings that make a photo lighter or darker, and what else each one changes.",
+			"uk": "Налаштування, які роблять фото світлішим або темнішим, і що ще змінює кожне з них."
+		},
+		"topics": [
+			{
+				"slug": "exposure",
+				"kind": "setting"
+			},
+			{
+				"slug": "aperture",
+				"kind": "setting"
+			},
+			{
+				"slug": "shutter-speed",
+				"kind": "setting"
+			},
+			{
+				"slug": "iso",
+				"kind": "setting"
+			},
+			{
+				"slug": "exposure-modes",
+				"kind": "setting"
+			},
+			{
+				"slug": "metering",
+				"kind": "setting"
+			},
+			{
+				"slug": "exposure-compensation",
+				"kind": "setting"
+			},
+			{
+				"slug": "histogram-and-clipping",
+				"kind": "light"
+			},
+			{
+				"slug": "dynamic-range",
+				"kind": "setting"
+			},
+			{
+				"slug": "long-exposure",
+				"kind": "setting"
+			},
+			{
+				"slug": "flash",
+				"kind": "setting"
+			}
+		]
+	},
+	{
+		"id": "focus",
+		"title": {
+			"en": "Focus, lens and steadiness",
+			"uk": "Фокус, об’єктив і стійкість"
+		},
+		"summary": {
+			"en": "What comes out sharp, what comes out soft, and why.",
+			"uk": "Що виходить різким, що м’яким і чому."
+		},
+		"topics": [
+			{
+				"slug": "depth-of-field",
+				"kind": "setting"
+			},
+			{
+				"slug": "focus-modes",
+				"kind": "setting"
+			},
+			{
+				"slug": "focus-areas",
+				"kind": "setting"
+			},
+			{
+				"slug": "manual-focus",
+				"kind": "setting"
+			},
+			{
+				"slug": "camera-shake",
+				"kind": "setting"
+			},
+			{
+				"slug": "burst-and-timer",
+				"kind": "setting"
+			},
+			{
+				"slug": "shutter-type",
+				"kind": "setting"
+			},
+			{
+				"slug": "lens-traits",
+				"kind": "setting"
+			},
+			{
+				"slug": "filters",
+				"kind": "setting"
+			},
+			{
+				"slug": "close-up",
+				"kind": "setting"
+			}
+		]
+	},
+	{
+		"id": "colour-and-file",
+		"title": {
+			"en": "Colour settings and the file",
+			"uk": "Налаштування кольору і файл"
+		},
+		"summary": {
+			"en": "How the camera decides what white is, how it develops the picture and what it saves.",
+			"uk": "Як камера визначає, що є білим, як вона проявляє знімок і що зберігає."
+		},
+		"topics": [
+			{
+				"slug": "white-balance",
+				"kind": "setting"
+			},
+			{
+				"slug": "kelvin-and-tint",
+				"kind": "setting"
+			},
+			{
+				"slug": "custom-white-balance",
+				"kind": "setting"
+			},
+			{
+				"slug": "mixed-light",
+				"kind": "setting"
+			},
+			{
+				"slug": "picture-styles",
+				"kind": "setting"
+			},
+			{
+				"slug": "black-and-white",
+				"kind": "setting"
+			},
+			{
+				"slug": "in-camera-look",
+				"kind": "setting"
+			},
+			{
+				"slug": "raw-and-jpeg",
+				"kind": "file"
+			},
+			{
+				"slug": "colour-space",
+				"kind": "file"
+			},
+			{
+				"slug": "several-frames",
+				"kind": "setting"
+			},
+			{
+				"slug": "photo-data",
+				"kind": "file"
+			}
+		]
+	},
+	{
+		"id": "editing",
+		"title": {
+			"en": "Editing, step by step",
+			"uk": "Обробка крок за кроком"
+		},
+		"summary": {
+			"en": "What each editing step changes in a finished photo and what it costs. Every sample is an edit made for the article.",
+			"uk": "Що кожен крок обробки змінює в готовому фото і яку має ціну. Кожен зразок є редагуванням, зробленим для статті."
+		},
+		"topics": [
+			{
+				"slug": "cropping",
+				"kind": "editing"
+			},
+			{
+				"slug": "turning-and-straightening",
+				"kind": "editing"
+			},
+			{
+				"slug": "tone-sliders",
+				"kind": "editing"
+			},
+			{
+				"slug": "curves-and-contrast",
+				"kind": "editing"
+			},
+			{
+				"slug": "white-balance-in-editing",
+				"kind": "editing"
+			},
+			{
+				"slug": "colour-sliders",
+				"kind": "editing"
+			},
+			{
+				"slug": "sharpening",
+				"kind": "editing"
+			},
+			{
+				"slug": "noise-reduction-and-grain",
+				"kind": "editing"
+			},
+			{
+				"slug": "blur-and-vignette",
+				"kind": "editing"
+			},
+			{
+				"slug": "local-edits",
+				"kind": "editing"
+			},
+			{
+				"slug": "editing-order",
+				"kind": "editing"
+			},
+			{
+				"slug": "export",
+				"kind": "editing"
+			}
+		]
+	}
+]

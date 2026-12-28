@@ -1,0 +1,60 @@
+title: { en: White balance after the shot, uk: Баланс білого після зйомки }
+summary:
+  en: The colour of white can be changed later, with two sliders or one press on something grey. A RAW file leaves this open, while a JPEG has less room.
+  uk: Колір білого можна змінити й пізніше, двома повзунками або одним натисканням на щось сіре. RAW лишає цей вибір відкритим, а JPEG має менше запасу.
+cover: geneva/01-swan-preening
+related: [white-balance, kelvin-and-tint, custom-white-balance, mixed-light, raw-and-jpeg, colour-sliders, local-edits]
+figures:
+  sliders:
+    kind: steps
+    steps:
+      - label: { en: As recorded, uk: Як записано }
+        image: shot:roofs-raw-as-recorded
+        alt: { en: "Tiled roofs of a city from above, under heavy clouds. The clouds and pale walls are blue, and the hills are deep blue.", uk: "Черепичні дахи міста згори під важкими хмарами. Хмари й світлі стіни сині, а пагорби темно-сині." }
+        note: { en: "The camera’s own numbers, read here as about 5800 K and tint 6. The clouds and walls are blue.", uk: "Числа самої камери, тут прочитані як близько 5800 K і відтінок 6. Хмари й стіни сині." }
+      - label: { en: Warmer, uk: Тепліше }
+        image: shot:roofs-raw-warmer
+        alt: { en: "The same roofs, warmer. The tiles are reddish brown, and the clouds are grey with a little blue.", uk: "Ті самі дахи, тепліші. Черепиця червонувато-коричнева, а хмари сірі, ледь синюваті." }
+        note: { en: "Temperature at 12,000 K. The tiles turn reddish brown and the clouds almost grey.", uk: "Температура 12 000 K. Черепиця стає червонувато-коричневою, а хмари майже сірими." }
+      - label: { en: Cooler, uk: Холодніше }
+        image: shot:roofs-raw-cooler
+        alt: { en: "The same roofs, cooler. The clouds, the walls and most of the tiles are strongly blue.", uk: "Ті самі дахи, холодніші. Хмари, стіни й більша частина черепиці насичено-сині." }
+        note: { en: "Temperature at 4000 K. The blue reaches the tiles too.", uk: "Температура 4000 K. Синього набуває і черепиця." }
+      - label: { en: Greener, uk: Зеленіше }
+        image: shot:roofs-raw-greener
+        alt: { en: "The same roofs, greener. The clouds are turquoise, and the tiles are a dull brown.", uk: "Ті самі дахи, зеленіші. Хмари бірюзові, а черепиця тьмяно-коричнева." }
+        note: { en: "Tint at −50. The clouds turn turquoise.", uk: "Відтінок −50. Хмари стають бірюзовими." }
+      - label: { en: Pinker, uk: Рожевіше }
+        image: shot:roofs-raw-pinker
+        alt: { en: "The same roofs, pinker. The clouds are violet, and the tiles are purplish.", uk: "Ті самі дахи, рожевіші. Хмари фіолетові, а черепиця пурпурувата." }
+        note: { en: "Tint at 60. The clouds turn violet and the tiles purplish.", uk: "Відтінок 60. Хмари стають фіолетовими, а черепиця пурпуруватою." }
+    caption:
+      en: One RAW file developed five times. Each version after the first changes one slider, and exposure stays the same. Another program may show other numbers for the same colours.
+      uk: Один файл RAW, проявлений п’ять разів. Кожна версія після першої змінює один повзунок, експозиція однакова. Інша програма може показати для тих самих кольорів інші числа.
+  press:
+    kind: pair
+    items:
+      - image: edit:white-balance-in-editing/press-swan
+        draw: [{ point: [0.345, 0.885] }]
+        alt: { en: "A white swan on green water, with a bridge behind. The swan’s side was made neutral, and the water is still green. A point marks the lower part of the swan’s side.", uk: "Білий лебідь на зеленій воді, позаду міст. Бік лебедя зроблено нейтральним, вода досі зелена. Точка позначає нижню частину боку лебедя." }
+        label: { en: Pressed on the swan, uk: Натиснуто на лебедя }
+        note: { en: "A small shift. The slight cream tone of the published photo is gone, and the water stays green.", uk: "Невеликий зсув. Легкий кремовий відтінок опублікованого фото зник, вода лишилася зеленою." }
+      - image: edit:white-balance-in-editing/press-water
+        draw: [{ point: [0.625, 0.475] }]
+        alt: { en: "The same photo with the green water made neutral. The marked patch of water is grey, and the swan and the sky are pink.", uk: "Те саме фото, на якому нейтральною зроблено зелену воду. Позначена ділянка води сіра, а лебідь і небо рожеві." }
+        label: { en: Pressed on the water, uk: Натиснуто на воду }
+        note: { en: "The green patch turns grey, and the swan and the sky turn pink.", uk: "Зелена ділянка стає сірою, а лебідь і небо рожевіють." }
+    edit: { en: "the colour of a small patch around the marked point was measured, and the whole picture was shifted until that patch had no colour.", uk: "виміряно колір невеликої ділянки навколо позначеної точки, і весь знімок зсунуто так, щоб ця ділянка стала безбарвною." }
+    caption:
+      en: An imitation of the picker on the finished picture. The tool treats whatever is marked as grey. White feathers can have a colour of their own, so the left version is a guess as well.
+      uk: Імітація піпетки на готовому знімку. Інструмент вважає сірим усе, що позначили. Біле пір’я може мати власний відтінок, тож ліва версія теж є припущенням.
+sources:
+  - { name: "Nikon Z8 manual: white balance", url: "https://onlinemanual.nikonimglib.com/z8/en/white_balance_35.html" }
+  - { name: "Nikon Z8 manual: image quality and RAW", url: "https://onlinemanual.nikonimglib.com/z8/en/image_area_quality_and_size_30.html" }
+  - { name: "Nikon NX Studio: the white balance tool", url: "https://nikonimglib.com/nxstdo/onlinehelp/en/the_white_balance_tool_25.html" }
+  - { name: "Nikon NX Studio: copying adjustments", url: "https://nikonimglib.com/nxstdo/onlinehelp/en/copying_adjustments_47.html" }
+  - { name: "darktable manual: white balance", url: "https://docs.darktable.org/usermanual/4.6/en/module-reference/processing-modules/white-balance/" }
+  - { name: "Afifi and others 2019: correcting wrongly white-balanced images (abstract read)", url: "https://doi.org/10.1109/cvpr.2019.00163" }
+  - { name: "Bodner, Wang and Farnand 2016: preferred white under eight kinds of light (abstract read)", url: "https://doi.org/10.2352/issn.2470-1173.2016.13.iqsp-219" }
+  - { name: "Fredericks and Rosen 2009: colour correction of photos shown alone and together (abstract read)", url: "https://doi.org/10.2352/cic.2009.17.1.art00037" }
+  - { name: "Anku and Farnand 2021: white balance preference under several lights (abstract read)", url: "https://doi.org/10.2352/issn.2169-2629.2021.29.193" }

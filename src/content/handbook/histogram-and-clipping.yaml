@@ -1,0 +1,51 @@
+title: { en: Histogram and lost detail, uk: Гістограма і втрачені деталі }
+summary:
+  en: A small chart of how many dark, middle and bright points a photo has. It can show when very bright or very dark areas have lost their detail.
+  uk: Малий графік того, скільки у фото темних, середніх і світлих точок. Він може показати, що дуже світлі чи дуже темні ділянки втратили деталі.
+cover: geneva/22-pollarded-tree
+related: [exposure, light-and-dark, dynamic-range, exposure-compensation, curves-and-contrast, raw-and-jpeg]
+figures:
+  tree:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/22-pollarded-tree
+        alt: { en: "A dark tree over a green lawn under a pale sky, with the chart of the photo drawn on the grass. The line has one tall pile near the left edge, sinks towards the right and rises to a second tall pile at the right edge.", uk: "Темне дерево над зеленим газоном під блідим небом, на траві намальовано графік цього фото. Лінія утворює високий стовп біля лівого краю, спадає праворуч і знову піднімається у високий стовп біля правого краю." }
+        draw: [{ box: [0.08, 0.76, 0.6, 0.18] }, { path: [[0.080, 0.940], [0.089, 0.816], [0.108, 0.760], [0.127, 0.764], [0.146, 0.777], [0.164, 0.785], [0.183, 0.795], [0.202, 0.803], [0.221, 0.810], [0.239, 0.816], [0.258, 0.823], [0.277, 0.832], [0.296, 0.842], [0.314, 0.849], [0.333, 0.854], [0.352, 0.859], [0.371, 0.863], [0.389, 0.867], [0.408, 0.867], [0.427, 0.861], [0.446, 0.859], [0.464, 0.879], [0.483, 0.898], [0.502, 0.904], [0.521, 0.905], [0.539, 0.904], [0.558, 0.901], [0.577, 0.895], [0.596, 0.880], [0.614, 0.859], [0.633, 0.834], [0.652, 0.760], [0.671, 0.760], [0.680, 0.940]] }]
+        note: { en: "The sky makes the tall pile at the right edge. About 11 percent of the photo is almost pure white.", uk: "Небо утворює високий стовп біля правого краю. Близько 11 відсотків фото майже чисто білі." }
+      - label: { en: Darker, uk: Темніше }
+        image: edit:histogram-and-clipping/tree-darker
+        alt: { en: "The same tree, darker, under an even grey sky. The line on the chart is pushed to the left, and the right third is empty.", uk: "Те саме дерево, темніше, під рівним сірим небом. Лінію на графіку зсунуто ліворуч, а права третина порожня." }
+        draw: [{ box: [0.08, 0.76, 0.6, 0.18] }, { path: [[0.080, 0.940], [0.089, 0.760], [0.108, 0.760], [0.127, 0.769], [0.146, 0.785], [0.164, 0.799], [0.183, 0.809], [0.202, 0.830], [0.221, 0.845], [0.239, 0.853], [0.258, 0.861], [0.277, 0.866], [0.296, 0.854], [0.314, 0.866], [0.333, 0.899], [0.352, 0.901], [0.371, 0.897], [0.389, 0.885], [0.408, 0.850], [0.427, 0.782], [0.446, 0.760], [0.464, 0.879], [0.483, 0.940], [0.502, 0.940], [0.521, 0.940], [0.539, 0.940], [0.558, 0.940], [0.577, 0.940], [0.596, 0.940], [0.614, 0.940], [0.633, 0.940], [0.652, 0.940], [0.671, 0.940], [0.680, 0.940]] }]
+        note: { en: "The chart moves left. The white sky turns grey, and no new clouds appear in it.", uk: "Графік зсувається ліворуч. Біле небо сіріє, але нових хмар у ньому не з’являється." }
+      - label: { en: Lighter, uk: Світліше }
+        image: edit:histogram-and-clipping/tree-lighter
+        alt: { en: "The same tree, lighter, under a plain white sky. The right edge of the chart is full, and the thin twigs are paler.", uk: "Те саме дерево, світліше, під суцільно білим небом. Правий край графіка заповнений, а тонкі гілочки блідіші." }
+        draw: [{ box: [0.08, 0.76, 0.6, 0.18] }, { path: [[0.080, 0.940], [0.089, 0.928], [0.108, 0.872], [0.127, 0.794], [0.146, 0.760], [0.164, 0.771], [0.183, 0.782], [0.202, 0.785], [0.221, 0.786], [0.239, 0.789], [0.258, 0.794], [0.277, 0.800], [0.296, 0.804], [0.314, 0.810], [0.333, 0.813], [0.352, 0.818], [0.371, 0.822], [0.389, 0.830], [0.408, 0.839], [0.427, 0.845], [0.446, 0.852], [0.464, 0.855], [0.483, 0.858], [0.502, 0.860], [0.521, 0.861], [0.539, 0.863], [0.558, 0.865], [0.577, 0.867], [0.596, 0.867], [0.614, 0.863], [0.633, 0.802], [0.652, 0.760], [0.671, 0.760], [0.680, 0.940]] }]
+        note: { en: "The chart moves right. Now about 32 percent is almost pure white.", uk: "Графік зсувається праворуч. Тепер майже чисто білі близько 32 відсотків." }
+    edit: { en: "the light of the finished photo was changed by one and a half stops down and up.", uk: "світло готового фото змінено на півтора ступеня вниз і вгору." }
+    caption:
+      en: The charts were calculated from these pictures, and the lines are slightly smoothed. The tallest piles are cut off at the top of the frame so that the rest can be seen.
+      uk: Графіки обчислено з цих самих зображень, а лінії трохи згладжено. Найвищі стовпи обрізано по верху рамки, щоб було видно решту.
+  ends:
+    kind: pair
+    items:
+      - image: rome/31-castor-columns-grey
+        alt: { en: "Three ancient columns against a nearly white sky, with the chart of the photo at the lower left. The tall pile stands at the right edge.", uk: "Три античні колони на тлі майже білого неба, внизу ліворуч графік цього фото. Високий стовп стоїть біля правого краю." }
+        draw: [{ box: [0.06, 0.68, 0.4, 0.26] }, { path: [[0.060, 0.940], [0.066, 0.940], [0.079, 0.939], [0.091, 0.923], [0.104, 0.897], [0.116, 0.877], [0.129, 0.884], [0.141, 0.896], [0.154, 0.899], [0.166, 0.903], [0.179, 0.905], [0.191, 0.903], [0.204, 0.899], [0.216, 0.894], [0.229, 0.887], [0.241, 0.882], [0.254, 0.879], [0.266, 0.889], [0.279, 0.902], [0.291, 0.913], [0.304, 0.916], [0.316, 0.916], [0.329, 0.921], [0.341, 0.932], [0.354, 0.938], [0.366, 0.939], [0.379, 0.939], [0.391, 0.938], [0.404, 0.852], [0.416, 0.680], [0.429, 0.680], [0.441, 0.689], [0.454, 0.680], [0.460, 0.940]] }]
+        label: { en: Leaning right, uk: Зсунута праворуч }
+        note: { en: "About 28 percent of the photo is almost pure white.", uk: "Близько 28 відсотків фото майже чисто білі." }
+      - image: vienna/08-shadow-on-mat
+        alt: { en: "A patch of sunlight on a dark mat, with the chart of the photo at the lower left. The tall pile stands at the left edge, with a lower rise near the right.", uk: "Пляма сонця на темному килимку, внизу ліворуч графік цього фото. Високий стовп стоїть біля лівого краю, а ближче до правого є нижче підвищення." }
+        draw: [{ box: [0.06, 0.68, 0.4, 0.26] }, { path: [[0.060, 0.940], [0.066, 0.680], [0.079, 0.680], [0.091, 0.680], [0.104, 0.785], [0.116, 0.846], [0.129, 0.883], [0.141, 0.890], [0.154, 0.916], [0.166, 0.919], [0.179, 0.918], [0.191, 0.923], [0.204, 0.920], [0.216, 0.919], [0.229, 0.916], [0.241, 0.917], [0.254, 0.909], [0.266, 0.905], [0.279, 0.901], [0.291, 0.897], [0.304, 0.895], [0.316, 0.898], [0.329, 0.887], [0.341, 0.878], [0.354, 0.864], [0.366, 0.844], [0.379, 0.802], [0.391, 0.815], [0.404, 0.776], [0.416, 0.791], [0.429, 0.751], [0.441, 0.757], [0.454, 0.917], [0.460, 0.940]] }]
+        label: { en: Leaning left, uk: Зсунута ліворуч }
+        note: { en: "About 40 percent of the photo is almost pure black.", uk: "Близько 40 відсотків фото майже чисто чорні." }
+    caption:
+      en: Two shapes from two scenes. A white sky and a black shadow both make a pile at an edge, whether or not anybody wanted detail there.
+      uk: Дві форми від двох сцен. І біле небо, і чорна тінь утворюють стовп біля краю, незалежно від того, чи хотів хтось бачити там деталі.
+sources:
+  - { name: "Clipping (photography), Wikipedia", url: "https://en.wikipedia.org/wiki/Clipping_(photography)" }
+  - { name: "Exposing to the right, Wikipedia (parts of the page are marked as disputed)", url: "https://en.wikipedia.org/wiki/Exposing_to_the_right" }
+  - { name: "OM System OM-1 Mark II manual: histogram settings", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/histogram_settings_227.html" }
+  - { name: "Zebra patterning, Wikipedia", url: "https://en.wikipedia.org/wiki/Zebra_patterning" }
+  - { name: "Martin and others 2008: what people call too dark and too light, 24 people", url: "https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf" }

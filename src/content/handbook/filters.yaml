@@ -1,0 +1,44 @@
+title: { en: Filters on the lens, uk: Фільтри на об’єктиві }
+summary:
+  en: Glass in front of the lens that changes the light before the camera records it. A polariser cuts some reflections, and a dark filter allows a longer time.
+  uk: Скло перед об’єктивом, яке змінює світло ще до того, як його запише камера. Поляризаційний фільтр прибирає частину відблисків, а темний дає змогу довше тримати затвор відкритим.
+cover: malaga/13-orange-fish
+related: [long-exposure, exposure, shutter-speed, dynamic-range, local-edits, black-and-white, lens-traits, colour-sliders]
+figures:
+  fish:
+    kind: pair
+    items:
+      - image: malaga/10-pale-fish
+        label: { en: Under a reflection, uk: Під відблиском }
+        note: { en: "The bright reflection lies over the fish, and its colour looks pale.", uk: "Світлий відблиск лежить поверх риби, і її колір здається блідим." }
+        draw: [{ box: [0.26, 0.46, 0.27, 0.24] }]
+        alt: { en: "A pale orange fish under water with a bright grey reflection over it. A box marks the fish, left of the middle.", uk: "Блідо-помаранчева риба під водою, поверх якої лежить світло-сірий відблиск. Рамка позначає рибу ліворуч від середини." }
+      - image: malaga/13-orange-fish
+        label: { en: In dark water, uk: У темній воді }
+        note: { en: "Little is reflected over the right fish. The left one runs into a bright patch.", uk: "Над правою рибою відблисків майже немає. Ліва заходить під світлу пляму." }
+        draw: [{ box: [0.75, 0.64, 0.18, 0.21] }, { box: [0.12, 0.39, 0.12, 0.08] }]
+        alt: { en: "Black water with white reflections. One box marks a deep orange fish at the lower right, a smaller box marks part of another at the left, beside a white reflection.", uk: "Чорна вода з білими відблисками. Одна рамка позначає насичено-помаранчеву рибу праворуч унизу, менша позначає частину іншої риби ліворуч, біля білого відблиску." }
+    caption:
+      en: Two photos of fish under water. It is not known whether a filter was used for either. They show what a reflection covers, and they cannot show what a polariser would have removed.
+      uk: Два фото риб під водою. Чи був на об’єктиві фільтр, не відомо. Вони показують, що закриває відблиск, але не можуть показати, що прибрав би поляризаційний фільтр.
+  swan:
+    kind: photo
+    image: geneva/01-swan-preening
+    caption:
+      en: Close to the camera, where the view goes down more steeply, patches of the bottom can be seen. Further away the surface looks greyer and hides more of it. The depth of the water may differ too.
+      uk: Біля камери, де погляд іде вниз крутіше, видно плями дна. Далі поверхня здається сірішою і більше його ховає. Глибина води теж може бути різною.
+  valley:
+    kind: photo
+    image: dolomites-venice-milan/06-clouds-valley
+    draw: [{ line: [0, 0.5, 1, 0.5], dash: true }]
+    caption:
+      en: If a graduated filter changed from dark to clear along this line, the mountain top on the right and part of the slope on the left would be darkened together with the clouds.
+      uk: Якби градієнтний фільтр переходив від темного до прозорого вздовж цієї лінії, разом із хмарами потемніли б вершина праворуч і частина схилу ліворуч.
+sources:
+  - { name: "Canon Academy: polarising filters in practice", url: "https://www.academy.canon-cna.com/en/fundamentals/polarizing-filters-in-practice" }
+  - { name: "Polarizing filter, Wikipedia", url: "https://en.wikipedia.org/wiki/Polarizing_filter_(photography)" }
+  - { name: "Neutral-density filter, Wikipedia", url: "https://en.wikipedia.org/wiki/Neutral-density_filter" }
+  - { name: "Graduated neutral-density filter, Wikipedia", url: "https://en.wikipedia.org/wiki/Graduated_neutral-density_filter" }
+  - { name: "Tiffen: triangle of diffusion, a chart of its filters", url: "https://cdn.shopify.com/s/files/1/2560/2536/files/Tiffen_Triangle_of_Diffusion.pdf" }
+  - { name: "OM System OM-1 Mark II manual: live ND", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/live_nd_shooting_142.html" }
+  - { name: "OM System OM-1 Mark II manual: live GND", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/live_gnd_shooting_143.html" }

@@ -1,0 +1,58 @@
+title: { en: Balance and visual weight, uk: Рівновага і зорова вага }
+summary:
+  en: Large, bright or colourful things seem to pull towards their side of the frame. In tests with simple shapes very lopsided pictures were disliked, but in pictures of everyday things balance explained little.
+  uk: Великі, яскраві чи кольорові речі ніби тягнуть до свого боку кадру. У перевірках із простими фігурами дуже перекошені зображення не подобалися, а в зображеннях звичайних речей рівновага мало що пояснювала.
+cover: malaga/05-pizza-caps
+related: [subject-and-attention, symmetry, groups, negative-space, light-and-dark, cropping]
+figures:
+  caps:
+    kind: photo
+    image: malaga/05-pizza-caps
+    alt: { en: "The lower part of a pizza in its box, and two bottle caps on the grey surface below. A dashed line runs down the middle of the photo. One cap is framed on each side of it, at the same distance.", uk: "Нижня частина піци в коробці, а під нею на сірій поверхні дві кришечки від пляшок. Посередині фото вниз іде штрихова лінія. По обидва боки від неї, на однаковій відстані, рамками обведено по кришечці." }
+    draw:
+      - { line: [0.5, 0, 0.5, 1], dash: true }
+      - { box: [0.273, 0.607, 0.111, 0.173] }
+      - { box: [0.619, 0.596, 0.111, 0.173] }
+    caption:
+      en: The two caps are almost the same size, and the centre of each is about 17 percent of the width from the middle line. The pizza fills the upper part of the frame on both sides of the line.
+      uk: Дві кришечки майже однакові за розміром, а центр кожної лежить приблизно за 17 відсотків ширини від середньої лінії. Піца заповнює верх кадру по обидва боки від лінії.
+  gull:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: rome/37-gull-and-palm
+        alt: { en: "A large dark fan palm at the upper right and a small white gull in the grass at the lower left, each in a drawn frame. The dashed middle line crosses the left part of the palm.", uk: "Велика темна віялова пальма вгорі праворуч і малий білий мартин у траві внизу ліворуч, обидва в намальованих рамках. Штрихова середня лінія перетинає ліву частину пальми." }
+        draw:
+          - { line: [0.5, 0, 0.5, 1], dash: true }
+          - { box: [0.37, 0, 0.63, 0.63] }
+          - { box: [0.15, 0.6, 0.08, 0.11] }
+        note: { en: "The frame around the palm is about 45 times as large as the one around the gull.", uk: "Рамка навколо пальми приблизно в 45 разів більша за рамку навколо мартина." }
+      - label: { en: Without the gull in the grass, uk: Без мартина в траві }
+        image: "edit:balance/palm-alone"
+        alt: { en: "A crop that leaves the gull in the grass outside. The palm fills the middle and the right, and the left side is mostly plain grass. A second gull, small and blurred, flies at the upper left edge.", uk: "Обрізаний варіант, у якому мартин у траві лишився за кадром. Пальма займає середину й правий бік, а ліворуч майже сама трава. Біля верхнього лівого краю летить другий мартин, малий і розмитий." }
+        draw:
+          - { line: [0.5, 0, 0.5, 1], dash: true }
+        note: { en: "The left side is mostly grass. The small blurred shape at the top is another gull, in flight.", uk: "Ліворуч майже сама трава. Мала розмита пляма вгорі є іншим мартином, у польоті." }
+      - label: { en: "Gull kept, palm cut", uk: "Мартин лишився, пальму обрізано" }
+        image: "edit:balance/gull-far-side"
+        alt: { en: "A crop of the same size with the gull close to the left edge. The palm is cut at the top and on the right and takes the upper right part, starting left of the dashed middle line.", uk: "Обрізаний варіант того самого розміру, мартин близько до лівого краю. Пальму обрізано згори й праворуч, вона займає верхню праву частину й починається лівіше від штрихової середньої лінії." }
+        draw:
+          - { line: [0.5, 0, 0.5, 1], dash: true }
+        note: { en: "There is less of the palm, and the gull stands closer to the edge.", uk: "Пальми видно менше, а мартин стоїть ближче до краю." }
+    edit: { en: "cropped in two places, each crop keeps about half of the published photo.", uk: "обрізано у двох місцях, кожен варіант зберігає приблизно половину опублікованого фото." }
+    caption:
+      en: A big dark thing on one side and a small bright one on the other. The two crops change how much of each is left.
+      uk: З одного боку щось велике й темне, з іншого мале й світле. Два обрізані варіанти змінюють те, скільки лишається від кожного.
+  masses:
+    kind: compare
+    before: { image: geneva/18-villa-in-storm-light, draw: [{ line: [0.5, 0, 0.5, 1], dash: true }], label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:balance/villa-masses", draw: [{ line: [0.5, 0, 0.5, 1], dash: true }], alt: { en: "The same view in grey and strongly blurred. A dark mass stands left of the dashed middle line, a small light spot, the villa, stands right of it under a grey smudge of branches, and the ground below is dark on both sides.", uk: "Той самий краєвид, сірий і дуже розмитий. Ліворуч від штрихової середньої лінії стоїть темна маса, праворуч мала світла пляма, тобто вілла, над нею сіра пляма гілок, а земля внизу темна з обох боків." }, label: { en: Grey and blurred, uk: Сіре й розмите } }
+    edit: { en: "colour removed and the whole picture strongly blurred.", uk: "колір прибрано, а все зображення сильно розмито." }
+    caption:
+      en: Without details, a large dark tree is left on one side, and on the other a small light house under a grey smudge of branches. Dark tones cover about 58 percent of the left half of the published photo and 49 percent of the right half.
+      uk: Без деталей з одного боку лишається велике темне дерево, а з іншого малий світлий будинок під сірою плямою гілок. Темні тони займають близько 58 відсотків лівої половини опублікованого фото і 49 відсотків правої.
+sources:
+  - { name: "Composition (visual arts), Wikipedia: balance, small and large elements", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }
+  - { name: "Leyssen, Linsen, Sammartino and Palmer 2012, i-Perception: pairs of objects, and a review of earlier studies of balance", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/" }
+  - { name: "McManus, Stöver and Kim 2011, i-Perception: the balance point of photographs", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801" }
+  - { name: "Abeln and others 2016, Frontiers in Human Neuroscience: where the eye-catching parts of chosen crops lie, with a review of earlier studies of weight by position", url: "https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full" }

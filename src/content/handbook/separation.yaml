@@ -1,0 +1,61 @@
+title: { en: Subject and background, uk: Об’єкт і тло }
+summary:
+  en: A subject stands apart when its light, colour or sharpness differs from what is behind it. When they are alike, it blends in.
+  uk: Об’єкт відокремлюється, коли його світло, колір чи різкість відрізняються від того, що позаду. Коли вони схожі, він зливається з тлом.
+cover: rome/06-gull-in-flight
+related: [subject-and-attention, light-direction, depth-of-field, local-edits, light-and-dark, black-and-white]
+figures:
+  gulls:
+    kind: pair
+    items:
+      - image: rome/06-gull-in-flight
+        label: { en: Dark behind, uk: Темне позаду }
+        note: { en: "Lightness out of 100: about 92 to 97 for the lit body, about 5 to 12 for the dark area.", uk: "Світлість за шкалою від 0 до 100: приблизно від 92 до 97 в освітленого тіла, від 5 до 12 у темної ділянки." }
+        alt: { en: "A white gull in flight. Most of it is in front of a very dark space between columns, and its tail and one wing reach the shaded edge of a stone column on the right.", uk: "Білий мартин у польоті. Більша його частина на тлі дуже темного простору між колонами, а хвіст і одне крило сягають затіненого краю кам’яної колони праворуч." }
+      - image: rome/07-stone-wall-gull
+        label: { en: Light behind, uk: Світле позаду }
+        note: { en: "About 71 to 76 for the shaded underside of the body, about 66 to 79 for the stone around it.", uk: "Приблизно від 71 до 76 у затіненого низу тіла, від 66 до 79 у каменю навколо." }
+        alt: { en: "A white gull flying past a pale, weathered stone wall. The dark tip of one wing is easy to see, and the underside of the white body is close in tone to the stone.", uk: "Білий мартин летить повз світлу вивітрену кам’яну стіну. Темний кінчик крила добре видно, а низ білого тіла за тоном близький до каменю." }
+    caption:
+      en: Two white gulls with different backgrounds. On the pale wall the dark wing tip stands out clearly, and the underside of the body is about as light as the stone. The numbers were measured on small areas of the published photos and rounded.
+      uk: Два білі мартини з різним тлом. На світлій стіні чітко вирізняється темний кінчик крила, а низ тіла приблизно такий самий світлий, як камінь. Числа виміряно на малих ділянках опублікованих фото й заокруглено.
+  fish:
+    kind: compare
+    before:
+      image: malaga/10-pale-fish
+      label: { en: As published, uk: Як на сайті }
+      alt: { en: "A pale fish with an orange patch and an orange fin under rippled water with black and silver reflections.", uk: "Бліда риба з помаранчевою плямою і помаранчевим плавцем під водою з брижами, у чорних і сріблястих відблисках." }
+    after:
+      image: edit:separation/fish-grey
+      label: { en: Without colour, uk: Без кольору }
+      alt: { en: "The same water in greys. The body of the fish merges with the bright reflection, and the fin is left as a small dark mark.", uk: "Та сама вода в сірих тонах. Тіло риби зливається зі світлим відблиском, а від плавця лишається мала темна риска." }
+    edit: { en: "the colour was removed, and the lightness was left as it is.", uk: "колір прибрано, світлість лишилася такою, як була." }
+    caption:
+      en: Here colour does most of the work. The fish and the bright water are nearly equally light, so without colour its outline is hard to find.
+      uk: Тут найбільше працює колір. Риба і світла вода майже однаково світлі, тому без кольору її обриси важко знайти.
+  dragonfly:
+    kind: compare
+    before:
+      image: vienna/15-dragonfly
+      label: { en: As published, uk: Як на сайті }
+      alt: { en: "A small red dragonfly on a pale wooden rail, in front of soft green reeds.", uk: "Мала червона бабка на світлому дерев’яному поручні, позаду розмитий зелений очерет." }
+    after:
+      image: edit:separation/dragonfly-grey
+      label: { en: Without colour, uk: Без кольору }
+      alt: { en: "The same dragonfly in greys. Its dark body still shows against the pale wood, and the reeds are a soft dark area.", uk: "Та сама бабка в сірих тонах. Її темне тіло й далі видно на світлому дереві, а очерет став м’якою темною ділянкою." }
+    edit: { en: "the colour was removed, and the lightness was left as it is.", uk: "колір прибрано, світлість лишилася такою, як була." }
+    caption:
+      en: The red is gone, and two differences remain. The body is darker than the wood, and it is sharp in front of blurred reeds.
+      uk: Червоного вже немає, а дві відмінності лишилися. Тіло темніше за дерево, і воно різке на тлі розмитого очерету.
+  turbine:
+    kind: photo
+    image: lviv/29-turbine-silhouette
+    caption:
+      en: A wind turbine with the bright light behind it. The outline is easy to read, and most of the surface has turned dark. Where the lower blade passes behind the tower, two dark shapes join.
+      uk: Вітрова турбіна, за якою яскраве світло. Обриси легко прочитати, а більша частина поверхні стала темною. Там, де нижня лопать заходить за вежу, дві темні фігури зливаються.
+sources:
+  - { name: "Figure and ground (perception), Wikipedia", url: "https://en.wikipedia.org/wiki/Figure%E2%80%93ground_(perception)" }
+  - { name: "Silhouette, Wikipedia", url: "https://en.wikipedia.org/wiki/Silhouette" }
+  - { name: "’t Hart and others 2013: contrast, spotting things and where people look", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3758209/" }
+  - { name: "Delorme, Richard and Fabre-Thorpe 2000: finding animals and food with and without colour (summary read)", url: "https://pubmed.ncbi.nlm.nih.gov/10878280/" }
+  - { name: "Enns and MacDonald 2013: clarity and blur in guiding visual attention (summary read)", url: "https://pubmed.ncbi.nlm.nih.gov/22984991/" }

@@ -1,0 +1,74 @@
+title: { en: Golden ratio, uk: Золотий перетин }
+summary:
+  en: Each line divides the frame so that the larger part is about 1.6 times the smaller one. The lines stand close to the thirds, and tests of whether people prefer them disagree.
+  uk: Кожна лінія ділить кадр так, що більша частина приблизно в 1,6 раза більша за меншу. Лінії проходять близько до третин, а дослідження про те, чи подобаються вони людям більше, розходяться.
+cover: barcelona/25-allium
+related: [rule-of-thirds, golden-spiral, aspect-ratio, dynamic-symmetry, other-grids, cropping]
+figures:
+  grids:
+    kind: steps
+    steps:
+      - label: { en: Golden ratio, uk: Золотий перетин }
+        image: barcelona/25-allium
+        alt: { en: "A round purple flower on a tall stem against blue sky, with the lines of the golden ratio drawn over the photo. The upper left crossing is at the lower edge of the flower head.", uk: "Кругла фіолетова квітка на високому стеблі на тлі блакитного неба, поверх фото намальовано лінії золотого перетину. Лівий верхній перетин цих ліній лежить біля нижнього краю суцвіття." }
+        draw: [golden-section]
+        note: { en: "Lines at 38.2 and 61.8 percent of the width and the height. The middle strips are narrower than the outer ones.", uk: "Лінії на 38,2 і 61,8 відсотка ширини та висоти. Середні смуги вужчі за крайні." }
+      - label: { en: Thirds, uk: Третини }
+        image: barcelona/25-allium
+        alt: { en: "The same flower with the lines of thirds. The upper left crossing is in the left part of the flower head.", uk: "Та сама квітка з лініями третин. Лівий верхній перетин цих ліній лежить у лівій частині суцвіття." }
+        draw: [thirds]
+        note: { en: "Lines at 33.3 and 66.7 percent. All the strips are equal.", uk: "Лінії на 33,3 і 66,7 відсотка. Усі смуги однакові." }
+      - label: { en: Both, uk: Обидві сітки }
+        image: barcelona/25-allium
+        alt: { en: "The same flower with both grids, the thirds as broken lines. Each golden line runs beside a line of thirds, a little closer to the middle, and the flower head covers the upper left crossing of both.", uk: "Та сама квітка з обома сітками, третини показано штриховими лініями. Кожна лінія золотого перетину йде поруч із лінією третин, трохи ближче до середини, а суцвіття накриває лівий верхній перетин обох сіток." }
+        draw:
+          - golden-section
+          - { line: [0.3333, 0, 0.3333, 1], dash: true }
+          - { line: [0.6667, 0, 0.6667, 1], dash: true }
+          - { line: [0, 0.3333, 1, 0.3333], dash: true }
+          - { line: [0, 0.6667, 1, 0.6667], dash: true }
+        note: { en: "The thirds are the broken lines. The gap is 4.9 percent of the width or the height.", uk: "Третини показано штриховими лініями. Відстань між лініями 4,9 відсотка ширини або висоти." }
+    caption:
+      en: The flower head is wider than the gap between the two grids, so it covers a crossing of each.
+      uk: Суцвіття ширше за відстань між двома сітками, тому воно накриває по одному перетину кожної з них.
+  move:
+    kind: compare
+    before:
+      image: edit:golden-ratio/allium-on-thirds
+      label: { en: On the thirds, uk: На третинах }
+      alt: { en: "The flower in a tighter crop. The middle of its head is on the upper left crossing of the thirds.", uk: "Квітка в тіснішому кадрі. Середина суцвіття лежить там, де перетинаються ліва й верхня лінії третин." }
+      draw: [thirds]
+    after:
+      image: edit:golden-ratio/allium-on-golden
+      label: { en: On the golden ratio, uk: На золотому перетині }
+      alt: { en: "The flower in a crop of the same size. The middle of its head is on the upper left crossing of the golden ratio, slightly lower and further to the right.", uk: "Квітка в кадрі такого самого розміру. Середина суцвіття лежить там, де перетинаються ліва й верхня лінії золотого перетину, трохи нижче й правіше." }
+      draw: [golden-section]
+    edit:
+      en: two crops of the same photo, both of the same size. Each keeps 49 percent of the published photo.
+      uk: два обрізані варіанти одного фото, однакові за розміром. Кожен зберігає 49 відсотків опублікованого фото.
+    caption:
+      en: The same flower at the same size, first on a crossing of the thirds, then on a crossing of the golden ratio.
+      uk: Та сама квітка того самого розміру, спершу на лініях третин, потім на лініях золотого перетину.
+  rectangle:
+    kind: photo
+    image: low-sun-on-the-water/06-boat-at-sunset
+    alt: { en: "A small dark boat on the sea at sunset with a golden rectangle marked over the photo. Thin strips at the top and bottom are shaded. A line down divides the rectangle into a square on the left, with the boat in it, and a narrow upright rectangle on the right.", uk: "Малий темний човен на морі під час заходу сонця, поверх фото позначено золотий прямокутник. Тонкі смуги вгорі та внизу затемнено. Лінія згори вниз ділить прямокутник на квадрат ліворуч, у якому лежить човен, і вузький вертикальний прямокутник праворуч." }
+    draw:
+      - { window: [0, 0.0365, 1, 0.927] }
+      - { line: [0.618, 0.0365, 0.618, 0.9635] }
+    caption:
+      en: The golden rectangle keeps 93 percent of this 3:2 photo. The part to the left of the line is a square. The part to the right is a smaller golden rectangle, standing upright.
+      uk: Золотий прямокутник зберігає 93 відсотки цього фото 3:2. Ліворуч від лінії лежить квадрат. Праворуч менший золотий прямокутник, поставлений вертикально.
+sources:
+  - { name: "Golden ratio, Wikipedia (Fechner, the Parthenon, Dalí, 565 paintings)", url: "https://en.wikipedia.org/wiki/Golden_ratio" }
+  - { name: "Composition (visual arts), Wikipedia", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }
+  - { name: "Christopher Green, 1995: review of research on the golden section (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.1068/p240937" }
+  - { name: "McManus, Cook and Hunt, 2010: preferences for rectangles (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.1037/a0017316" }
+  - { name: "Stieger and Swami, 2015: the golden ratio in art pictures (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.1037/a0038506" }
+  - { name: "Abeln and others, 2016: on cropping photographs (retells the selfie study)", url: "https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full" }
+  - { name: "Bruno and others, 2014: selfies and principles of composition (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.1163/22134913-00002027" }
+  - { name: "Ferg and others, 2011: preference judgment for dynamic symmetry (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.2190/em.29.2.f" }
+  - { name: "Vico-Prieto and others, 2016: the golden proportion in versions of Mondrian paintings", url: "https://www.uv.es/revispsi/articulos2.16/5Vico.pdf" }
+  - { name: "Gjonbalaj and others, 2021: the golden ratio and the appeal of photos (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.47611/jsrhs.v10i1.1346" }
+  - { name: "Fstoppers: crop overlays in Lightroom", url: "https://fstoppers.com/originals/dont-get-stuck-rule-thirds-lightroom-has-lot-more-offer-135275" }
+  - { name: "Sony help guide: Golden Ratio Grid", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }

@@ -1,0 +1,74 @@
+title: { en: "Patterns, rhythm and texture", uk: "Візерунки, ритм і фактура" }
+summary:
+  en: Repeated shapes can fill a frame evenly. One different element breaks the row and draws attention to itself.
+  uk: Повторювані форми можуть рівномірно заповнити кадр. Один інший елемент порушує ряд і притягує увагу.
+cover: rome/02-pantheon-dome
+related: [symmetry, natural-geometry, groups, shapes, negative-space, light-direction]
+figures:
+  dome:
+    kind: photo
+    image: rome/02-pantheon-dome
+    caption:
+      en: Square hollows in rings, one ring above another. In the middle of the photo a hollow in the lowest full ring is nearly twice as wide as one in the highest full ring. The rows also bend, and all of them run past the edges.
+      uk: Квадратні заглибини йдуть кільцями, одне над одним. Посередині фото заглибина в найнижчому повному кільці майже вдвічі ширша, ніж у найвищому. Ряди ще й вигинаються, і всі тягнуться за краї кадру.
+  bells:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: day-in-bratislava/12-clock
+        alt: { en: "A clock on a pale wall, twelve bells in three rows of four below it, and a dark passage at the bottom. Four lines down and three across run through the bells and lie at even distances.", uk: "Годинник на світлій стіні, під ним дванадцять дзвонів у три ряди по чотири, унизу темний прохід. Чотири лінії вниз і три впоперек проходять через дзвони й лежать на рівних відстанях." }
+        draw:
+          - { line: [0.264, 0.342, 0.262, 0.56], dash: true }
+          - { line: [0.411, 0.342, 0.41, 0.56], dash: true }
+          - { line: [0.558, 0.342, 0.558, 0.56], dash: true }
+          - { line: [0.7045, 0.342, 0.7065, 0.56], dash: true }
+          - { line: [0.22, 0.35, 0.75, 0.35], dash: true }
+          - { line: [0.22, 0.427, 0.75, 0.427], dash: true }
+          - { line: [0.22, 0.505, 0.75, 0.505], dash: true }
+        note: { en: "The columns are about 15 percent of the width apart, the rows about 8 percent of the height.", uk: "Між стовпцями близько 15 відсотків ширини, між рядами близько 8 відсотків висоти." }
+      - label: { en: Only the bells, uk: Лише дзвони }
+        image: edit:patterns/bells-only
+        alt: { en: "The twelve bells and their shadows on the pale wall, without the clock, the trees and the passage. The bells differ in size.", uk: "Дванадцять дзвонів та їхні тіні на світлій стіні, без годинника, дерев і проходу. Дзвони різного розміру." }
+        note: { en: "The rows fill the picture. The clock, which said what the wall belongs to, is gone.", uk: "Ряди заповнюють знімок. Годинника, який підказував, що це за стіна, уже немає." }
+    edit: { en: "a crop that keeps about 12 percent of the published photo.", uk: "обрізаний варіант, який зберігає близько 12 відсотків опублікованого фото." }
+    caption:
+      en: The places of the bells repeat evenly, and their sizes do not. A bell hangs on every second panel of the wall.
+      uk: Місця дзвонів повторюються рівномірно, а розміри ні. Дзвін висить на кожній другій панелі стіни.
+  ivy:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: cote-d-azur/18-ivy-window
+        alt: { en: "A wall covered with sunlit leaves. A dark window opens right of the middle, and part of another one shows at the top.", uk: "Стіна, вкрита освітленими листками. Праворуч від середини темніє вікно, угорі видно частину ще одного." }
+        note: { en: "Leaves nearly everywhere, with two dark openings.", uk: "Майже всюди листки, і серед них два темні отвори." }
+      - label: { en: Only leaves, uk: Лише листки }
+        image: edit:patterns/leaves-only
+        alt: { en: "A wide crop from the upper part of the photo. Bright leaves fill it from edge to edge.", uk: "Широкий фрагмент верхньої частини фото. Світлі листки заповнюють його від краю до краю." }
+        note: { en: "Similar shapes from edge to edge, with no single place that differs much.", uk: "Схожі форми від краю до краю, і жодне місце не відрізняється сильно." }
+      - label: { en: Leaves and a window, uk: Листки й вікно }
+        image: edit:patterns/leaves-and-window
+        alt: { en: "A crop of the same size from lower down. Bright leaves on the left and a dark wooden shutter right of the middle.", uk: "Фрагмент такого самого розміру, узятий нижче. Ліворуч світлі листки, праворуч від середини темна дерев’яна віконниця." }
+        note: { en: "The dark window is the largest area without bright leaves.", uk: "Темне вікно тут найбільша ділянка без світлих листків." }
+    edit: { en: "two crops of the same size. Each keeps about 22 percent of the published photo.", uk: "два обрізані варіанти однакового розміру. Кожен зберігає близько 22 відсотків опублікованого фото." }
+    caption:
+      en: The same wall with and without a break in the pattern.
+      uk: Та сама стіна з порушенням візерунка і без нього.
+  stump:
+    kind: photo
+    image: vienna/14-stump-close
+    caption:
+      en: Several textures side by side. The moss is soft and fine, the cut wood has curved lines and cracks, and the outer side of the stump is rough. The grass behind is blurred, so its texture is weaker.
+      uk: Кілька фактур поруч. Мох м’який і дрібний, на зрізі дерева видно вигнуті лінії й тріщини, а зовнішній бік пня шорсткий. Трава позаду розмита, тому її фактура слабша.
+  mesh:
+    kind: photo
+    image: cote-d-azur/21-through-the-screen
+    caption:
+      en: A window mesh is the kind of fine, regular thing that can cause false stripes. None were seen in this photo at full size. If you notice wide bands here, they may come from the way your screen makes the picture smaller.
+      uk: Віконна сітка належить до тих дрібних рівномірних речей, що можуть спричинити хибні смуги. На цьому фото в повному розмірі їх не помічено. Якщо ви бачите тут широкі смуги, вони можуть виникати тоді, коли зображення зменшується для екрана.
+sources:
+  - { name: "Van Geert and Wagemans 2021: preference for neatly organised objects, 421 people (summary read)", url: "https://elinevg.github.io/publications/2021_PACA_NeatlyOrganized.html" }
+  - { name: "Bertamini and Makin 2014: review of brain activity and visual symmetry", url: "https://www.mdpi.com/2073-8994/6/4/975/htm" }
+  - { name: "Visual search, Wikipedia (Treisman and Gelade 1980 and others)", url: "https://en.wikipedia.org/wiki/Visual_search" }
+  - { name: "Nikon: moiré and false colour", url: "https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/moire-false-color" }
+  - { name: "Texture gradient, Wikipedia", url: "https://en.wikipedia.org/wiki/Texture_gradient" }
+  - { name: "Frieze group, Wikipedia", url: "https://en.wikipedia.org/wiki/Frieze_group" }

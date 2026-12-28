@@ -1,0 +1,56 @@
+title: { en: What the eye finds first, uk: Що око знаходить першим }
+summary:
+  en: A photo can be about one thing or several. Faces, text and strong contrast tend to draw the eye, whether or not they are the subject.
+  uk: Фото може бути про одну річ або про кілька. Обличчя, написи й сильний контраст зазвичай притягують погляд, навіть коли знімали не їх.
+cover: geneva/08-gull-on-the-sign
+related: [separation, centre, edges, balance, subject-size, light-and-dark]
+figures:
+  sign:
+    kind: compare
+    before:
+      image: geneva/08-gull-on-the-sign
+      label: { en: As published, uk: Як на сайті }
+      alt: { en: "A gull on a yellow sign that reads Genève Pâquis, under a cloudy sky. One box is drawn around the lettering and one around the gull.", uk: "Мартин на жовтій вивісці з написом Genève Pâquis під хмарним небом. Одну рамку намальовано навколо напису, другу навколо мартина." }
+      draw: [{ box: [0.225, 0.36, 0.28, 0.2] }, { box: [0.205, 0.24, 0.12, 0.12] }]
+    after:
+      image: edit:subject-and-attention/sign-squint
+      label: { en: Blurred, uk: Розмито }
+      alt: { en: "The same photo, strongly blurred. The sign is a dark yellow block on a pale sky, the gull is a small grey spot, and the letters cannot be read.", uk: "Те саме фото, сильно розмите. Вивіска стала темно-жовтим прямокутником на світлому небі, мартин малою сірою плямою, а літер не прочитати." }
+    edit: { en: "the whole photo was blurred equally.", uk: "усе фото розмито однаково." }
+    caption:
+      en: The boxes mark the lettering and the gull, two kinds of things that people often looked at in studies. They were placed by hand; nobody's eyes were measured on this photo. The blurred version leaves only the large differences in light and colour, much as half closed eyes do.
+      uk: Рамки позначають напис і мартина, тобто два види речей, на які люди часто дивилися в дослідженнях. Їх розставлено вручну, рухів очей на цьому фото ніхто не вимірював. Розмитий варіант лишає тільки великі відмінності світла й кольору, приблизно як примружені очі.
+  swan:
+    kind: steps
+    steps:
+      - label: { en: Both, uk: Обидва }
+        image: geneva/17-swan-no-smoking
+        alt: { en: "A white swan stands in shallow water in the lower half of the frame. Above it, a red no smoking sign is painted on a concrete pier.", uk: "Білий лебідь стоїть на мілині в нижній половині кадру. Над ним на бетонному причалі намальовано червоний знак «не курити»." }
+        note: { en: "The published photo, with two things to look at: the swan and the sign.", uk: "Опубліковане фото з двома помітними речами: лебедем і знаком." }
+      - label: { en: The swan, uk: Лебідь }
+        image: edit:subject-and-attention/swan-alone
+        alt: { en: "Only the swan, the water and the foot of the pier. The red sign is outside the frame.", uk: "Лише лебідь, вода й низ причалу. Червоний знак лишився за кадром." }
+        note: { en: "The sign is gone, and with it the link between the two.", uk: "Знака немає, а разом із ним зник і зв’язок між ними." }
+      - label: { en: The sign, uk: Знак }
+        image: edit:subject-and-attention/sign-alone
+        alt: { en: "Only the pier with the red sign on its wall and a second, flattened one on top. The swan is outside the frame.", uk: "Лише причал із червоним знаком на стіні та другим, сплющеним, зверху. Лебідь лишився за кадром." }
+        note: { en: "A second red sign, on top of the pier, is easier to notice here.", uk: "Тут легше помітити другий червоний знак, зверху на причалі." }
+    edit:
+      en: two crops of the same photo. Each keeps a quarter of the published photo.
+      uk: два обрізані варіанти одного фото. Кожен зберігає чверть опублікованого фото.
+    caption:
+      en: One photo with two subjects, and each of them alone. In the full frame the swan is the brightest large thing, and the sign is the largest red one.
+      uk: Одне фото з двома об’єктами і кожен із них окремо. У повному кадрі лебідь є найсвітлішою великою річчю, а знак найбільшою червоною.
+  street:
+    kind: photo
+    image: tuscany/31-vespa
+    draw: [{ path: [[0.264, 0.002], [0.487, 0.002], [0.462, 0.07], [0.44, 0.12], [0.412, 0.155], [0.39, 0.198], [0.352, 0.203], [0.352, 0.262], [0.318, 0.255], [0.32, 0.093], [0.28, 0.083], [0.27, 0.05], [0.264, 0.002]] }]
+    caption:
+      en: The line goes around the strip of sky above the scooter, which reaches the upper edge. On a scale from 0 (black) to 100 (white) the sky measures about 96, and the front of the scooter a little under 60.
+      uk: Лінія обводить смугу неба над скутером, що сягає верхнього краю. За шкалою від 0 (чорне) до 100 (біле) світлість неба близько 96, а передньої частини скутера трохи менша за 60.
+sources:
+  - { name: "Judd and others 2009: where people look, 15 people and 1003 photos", url: "https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf" }
+  - { name: "Cerf and others 2007: faces within the first two stops of the eye (abstract read)", url: "https://proceedings.neurips.cc/paper/2007/hash/708f3cf8100d5e71834b1db77dfa15d6-Abstract.html" }
+  - { name: "Cerf, Frady and Koch 2009: faces and text attract gaze (abstract read)", url: "https://authors.library.caltech.edu/40670" }
+  - { name: "Henderson and Hayes 2017: meaning and contrast in 40 photos", url: "https://viscoglab.ucdavis.edu/sites/g/files/dgvnsk12381/files/inline-files/hendersonhayesnhbreprint.pdf" }
+  - { name: "Abeln and others 2016: which parts of a photo people choose when cropping", url: "https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full" }

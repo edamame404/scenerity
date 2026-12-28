@@ -1,0 +1,42 @@
+title: { en: Camera height and angle, uk: Висота камери та ракурс }
+summary:
+  en: Looking up, level or down changes the background and the shapes. Studies link a low view with strength and a high view with weakness, but the results are mixed.
+  uk: Зйомка знизу, на рівні очей чи згори змінює тло і форми. Дослідження пов’язують нижній ракурс із враженням сили, а верхній зі слабкістю, але результати неоднакові.
+cover: lviv/30-turbine-from-below
+related: [converging-verticals, horizon-placement, distance-and-focal-length, layers-and-depth, leading-lines]
+figures:
+  animals:
+    kind: pair
+    items:
+      - image: lviv/32-dog
+        label: { en: From above, uk: Згори }
+      - image: rome/28-gull-on-rail
+        label: { en: Almost level, uk: Майже на рівні очей }
+    caption:
+      en: Behind the dog there is only the ground, with its stones and shadows. Behind the gull there are blurred stones further away. The upper face of the rail shows, so the camera was probably a little higher than the bird's eye.
+      uk: За собакою видно лише землю з камінням і тінями. За мартином видно розмите каміння вдалині. Верхню грань поручня видно, тож камера, мабуть, була трохи вище за око птаха.
+  turbine:
+    kind: photo
+    image: lviv/30-turbine-from-below
+    draw: [{ line: [0.314, 0.24, 0.379, 0.24] }, { line: [0.046, 0.995, 0.294, 0.995] }]
+    caption:
+      en: From below, the sky is the whole background. At the lower edge of the photo the tower is about four times as wide as at the upper line. The tower itself may also get narrower towards the top, and one photo cannot show how much of the difference comes from distance.
+      uk: Знизу все тло займає небо. Біля нижнього краю фото вежа приблизно вчетверо ширша, ніж біля верхньої лінії. Сама вежа теж може звужуватися догори, і з одного фото не видно, яку частину різниці дає відстань.
+  flowers:
+    kind: photo
+    image: dolomites-venice-milan/14-white-flowers
+    caption:
+      en: The blossoms near the lower edge are large and blurred, which shows that the camera was close to them. The slope with the flowers covers part of the valley, and the mountains stand behind it.
+      uk: Квітки біля нижнього краю великі й розмиті, і з цього видно, що камера була близько до них. Схил із квітами закриває частину долини, а за ним стоять гори.
+  pot:
+    kind: photo
+    image: geneva/14-fondue
+    draw: [{ box: [0.059, 0.048, 0.415, 0.619] }]
+    caption:
+      en: The box touches the rim of the pot on four sides. Its width and height differ by about 1 percent, so the round rim stays almost a circle. How deep the pot is can hardly be seen.
+      uk: Рамка торкається краю казанка з чотирьох боків. Її ширина й висота відрізняються приблизно на 1 відсоток, тож круглий край лишається майже колом. Глибини казанка майже не видно.
+sources:
+  - { name: "StudioBinder: types of camera shot angles", url: "https://www.studiobinder.com/blog/types-of-camera-shot-angles-in-film/" }
+  - { name: "Baranowski and Hecht 2018: camera angle, trust and attractiveness, 34 people", url: "https://experimental.psychologie.uni-mainz.de/files/2024/06/2018BaranowskiHecht_Camera_Angle.pdf" }
+  - { name: "Thomas and Pemstein 2015, Frontiers in Psychology: webcam placement", url: "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00306/full" }
+  - { name: "Jacobs 2017, student thesis: photo angle and food (summary read)", url: "https://digital.sandiego.edu/honors_theses/42" }

@@ -1,0 +1,10 @@
+---
+import { HANDBOOK_LANGS } from '../../../lib/handbook-langs';
+import { articlePaths } from '../../../lib/handbook';
+import View from '../../../views/HandbookArticle.astro';
+export const getStaticPaths = async () => {
+	const slugs = await articlePaths();
+	return HANDBOOK_LANGS.filter((l) => l !== 'en').flatMap((lang) => slugs.map((slug) => ({ params: { lang, slug } })));
+};
+---
+<View slug={Astro.params.slug!} />

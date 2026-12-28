@@ -1,0 +1,56 @@
+title: { en: Curves, uk: Криві }
+summary:
+  en: A curve can bend one way, change direction once like the letter S, or go on as a wave. In many tests people liked curved shapes more than sharp ones, though not with every kind of thing.
+  uk: Крива може вигинатися в один бік, один раз змінити напрямок, як літера S, або тягтися хвилею. У багатьох дослідах заокруглені форми подобалися людям більше за гострі, хоча так було не з усіма речами.
+cover: day-in-bratislava/23-mosaic
+related: [spirals, shapes, straight-lines, leading-lines, lens-traits, natural-geometry]
+figures:
+  shore:
+    kind: photo
+    image: low-sun-on-the-water/07-beach-sanremo
+    draw: [{ path: [[0, 0.59], [0.1, 0.561], [0.15, 0.55], [0.2, 0.541], [0.25, 0.529], [0.3, 0.517], [0.35, 0.503], [0.4, 0.49], [0.5, 0.466], [0.58, 0.449], [0.62, 0.434], [0.66, 0.42], [0.7, 0.403], [0.735, 0.387], [0.755, 0.372], [0.765, 0.36], [0.76, 0.35], [0.74, 0.338], [0.7, 0.33], [0.65, 0.323], [0.6, 0.317], [0.55, 0.313], [0.5, 0.309], [0.46, 0.307]] }]
+    caption:
+      en: The edge of the water bends one way, like a letter C seen in a mirror. The near side is long and slopes gently. The turn itself is short and lies on the right.
+      uk: Край води вигинається в один бік, як літера C у дзеркалі. Ближній бік довгий і пологий. Сам поворот короткий і лежить праворуч.
+  rope:
+    kind: photo
+    image: geneva/27-net-and-rope
+    draw: [{ path: [[0.1276, 0.676], [0.155, 0.683], [0.1786, 0.6856], [0.221, 0.678], [0.2765, 0.657], [0.34, 0.615], [0.404, 0.552], [0.472, 0.4496], [0.5317, 0.36], [0.5955, 0.252], [0.6465, 0.1594], [0.6806, 0.07], [0.704, 0]] }]
+    caption:
+      en: The red rope sags between the knot on the left and a point above the frame. Its lowest place is close to the knot, because the other end is much higher.
+      uk: Червона мотузка провисає між вузлом ліворуч і точкою над кадром. Найнижче місце близько до вузла, бо другий кінець значно вищий.
+  canopy:
+    kind: photo
+    image: malaga/04-white-canopy
+    draw: [{ path: [[0.021, 0.437], [0.0714, 0.4437], [0.107, 0.4518], [0.127, 0.457], [0.2114, 0.4815], [0.296, 0.51], [0.332, 0.521], [0.3805, 0.541], [0.465, 0.556], [0.571, 0.565], [0.634, 0.564], [0.668, 0.5536], [0.702, 0.527], [0.7357, 0.493], [0.765, 0.473], [0.8393, 0.4568], [0.875, 0.4512], [0.9107, 0.4447], [0.96, 0.44]] }]
+    caption:
+      en: The drawn edge goes down slowly, turns up faster and flattens out again. The edges below it bend in a similar way, and together they read as waves.
+      uk: Проведений край повільно опускається, швидше піднімається і знову вирівнюється. Краї під ним вигинаються подібно, і разом вони схожі на хвилі.
+  mosaic:
+    kind: pair
+    items:
+      - label: { en: As published, uk: Як на сайті }
+        image: day-in-bratislava/23-mosaic
+        alt: { en: "A tall dark sculpture covered in mosaic, black and white, two small visitors beside it. A line along its left edge first bulges to the left, then to the right, like the letter S.", uk: "Висока темна скульптура, вкрита мозаїкою, чорно-біле фото, поруч двоє маленьких відвідувачів. Лінія вздовж її лівого краю спершу вигинається ліворуч, потім праворуч, як літера S." }
+        draw: [{ path: [[0.3476, 0], [0.3316, 0.047], [0.338, 0.085], [0.3635, 0.136], [0.4337, 0.2063], [0.504, 0.249], [0.5676, 0.287], [0.612, 0.3275], [0.6505, 0.37], [0.6696, 0.425], [0.6735, 0.489], [0.663, 0.5615], [0.644, 0.6295], [0.612, 0.723], [0.59, 0.774], [0.547, 0.853]] }]
+        note: { en: "The edge bulges to the left at the top and to the right in the middle.", uk: "Угорі край вигинається ліворуч, посередині праворуч." }
+      - label: { en: Lower part only, uk: Лише нижня частина }
+        image: edit:curves/mosaic-lower
+        alt: { en: "The same photo without its top 30 percent, its lowest strip and its left side, where the two visitors stood. The line along the edge of the sculpture now bulges only to the right.", uk: "Те саме фото без верхніх 30 відсотків, без нижньої смуги та без лівого боку, де стояли відвідувачі. Лінія вздовж краю скульптури тепер вигинається лише праворуч." }
+        draw: [{ path: [[0.305, 0], [0.332, 0.024], [0.3533, 0.0458], [0.4175, 0.1167], [0.4493, 0.2083], [0.4558, 0.315], [0.4383, 0.4358], [0.4067, 0.5492], [0.3533, 0.705], [0.3167, 0.79], [0.245, 0.9217]] }]
+        note: { en: "One bend is left. The crop keeps 36 percent of the published photo.", uk: "Лишився один вигин. Обрізаний варіант зберігає 36 відсотків опублікованого фото." }
+    edit: { en: "one crop, same shape.", uk: "обрізано один раз, формат той самий." }
+    caption:
+      en: The left edge of a tall sculpture. With the whole height in the frame it changes direction once, in the cropped version it does not.
+      uk: Лівий край високої скульптури. Коли в кадрі вся висота, він один раз змінює напрямок, а в обрізаному варіанті ні.
+sources:
+  - { name: "William Hogarth 1753: The Analysis of Beauty, chapters 7 and 9", url: "https://www.gutenberg.org/files/51459/51459-h/51459-h.htm" }
+  - { name: "Hübner and Ufken 2022, i-Perception: Hogarth's seven lines rated by 70 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/" }
+  - { name: "Hübner and Ufken 2023: drawn vases and S-shaped lines, 60 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10159058/" }
+  - { name: "Hübner and others 2023: lines taken from the curve of a back, 98 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10011402/" }
+  - { name: "Catenary, Wikipedia", url: "https://en.wikipedia.org/wiki/Catenary" }
+  - { name: "Bar and Neta 2006, Psychological Science: curved and sharp objects (abstract)", url: "https://pubmed.ncbi.nlm.nih.gov/16913943/" }
+  - { name: "Chuquichambi and others 2022: 61 studies on curved shapes together", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/" }
+  - { name: "Chuquichambi and others 2025, i-Perception: tables and chairs", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12099157/" }
+  - { name: "Thömmes and Hübner 2018, Frontiers in Psychology: likes for photographs of buildings", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6024014" }
+  - { name: "Bertamini and others 2016: curved, angular and straight lines", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975689" }

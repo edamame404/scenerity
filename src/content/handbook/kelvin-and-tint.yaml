@@ -1,0 +1,57 @@
+title: { en: "Kelvin, tint and fine shift", uk: "Кельвіни, відтінок і точний зсув" }
+summary:
+  en: "Two scales set the colour of white: from blue to orange and from green to pink. The same step in kelvin changes much at low numbers and little at high ones."
+  uk: "Колір білого задають дві шкали: від синього до помаранчевого і від зеленого до рожевого. Однаковий крок у кельвінах багато змінює на малих числах і мало на великих."
+cover: geneva/27-net-and-rope
+related: [white-balance, custom-white-balance, mixed-light, white-balance-in-editing]
+figures:
+  directions:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/27-net-and-rope
+        alt: { en: "A green net and a red rope against a grey cloudy sky.", uk: "Зелена сітка й червона мотузка на тлі сірого хмарного неба." }
+      - label: { en: Warmer, uk: Тепліше }
+        image: edit:kelvin-and-tint/net-warmer
+        alt: { en: "The same view with a warm shift. The clouds are beige and brownish.", uk: "Той самий вигляд із теплим зсувом. Хмари бежеві й коричнюваті." }
+      - label: { en: Cooler, uk: Холодніше }
+        image: edit:kelvin-and-tint/net-cooler
+        alt: { en: "The same view with a cool shift. The clouds are blue-grey, and the net leans towards turquoise.", uk: "Той самий вигляд із холодним зсувом. Хмари сіро-блакитні, а сітка ближча до бірюзової." }
+      - label: { en: Greener, uk: Зеленіше }
+        image: edit:kelvin-and-tint/net-greener
+        alt: { en: "The same view with a green shift. The clouds are grey-green, close to the colour of the net.", uk: "Той самий вигляд із зеленим зсувом. Хмари сіро-зелені, близькі до кольору сітки." }
+      - label: { en: Pinker, uk: Рожевіше }
+        image: edit:kelvin-and-tint/net-pinker
+        alt: { en: "The same view with a pink shift. The clouds are pinkish purple, and the net looks greyer.", uk: "Той самий вигляд із рожевим зсувом. Хмари рожево-бузкові, а сітка здається сірішою." }
+    edit: { en: "the whole photo was shifted along one scale at a time, by the same amount each way.", uk: "усе фото зсунуто щоразу вздовж однієї шкали, на однакову величину в кожен бік." }
+    caption:
+      en: An imitation, made from the finished photo. The first two shifts run along the kelvin scale and the last two along the tint scale. The grey clouds show each shift most clearly.
+      uk: Імітація, зроблена з готового фото. Перші два зсуви йдуть уздовж шкали кельвінів, останні два вздовж шкали відтінку. Найвиразніше кожен зсув видно на сірих хмарах.
+  thousand:
+    kind: steps
+    steps:
+      - label: { en: 3000 K, uk: 3000 K }
+        image: shot:net-raw-lowest-number
+        alt: { en: "A green net and a red rope against clouds. The clouds are a strong blue, and the net is turquoise to blue.", uk: "Зелена сітка й червона мотузка на тлі хмар. Хмари насичено-сині, а сітка бірюзова, місцями синя." }
+      - label: { en: 4000 K, uk: 4000 K }
+        image: shot:net-raw-low-number
+        alt: { en: "The same view. The clouds are a weaker blue, and the net is a bluish green.", uk: "Той самий вигляд. Хмари сині, але слабше, а сітка синювато-зелена." }
+      - label: { en: 6000 K, uk: 6000 K }
+        image: shot:net-raw-high-number
+        alt: { en: "The same view. The clouds are grey-blue, and the net is green.", uk: "Той самий вигляд. Хмари сіро-сині, а сітка зелена." }
+      - label: { en: 7000 K, uk: 7000 K }
+        image: shot:net-raw-highest-number
+        alt: { en: "The same view. The clouds are close to grey, and the net is green.", uk: "Той самий вигляд. Хмари майже сірі, а сітка зелена." }
+    caption:
+      en: The RAW file of the same photo, developed four times. Only the kelvin number was changed. From 3000 to 4000 K the clouds change much more than from 6000 to 7000 K. The numbers are those of the program used here, and another program or a camera may give other colours for them.
+      uk: Файл RAW того самого фото, проявлений чотири рази. Змінено лише число кельвінів. Від 3000 до 4000 K хмари змінюються значно більше, ніж від 6000 до 7000 K. Це числа програми, використаної тут, а інша програма чи камера може дати для них інші кольори.
+sources:
+  - { name: "Nikon Z8 manual: white balance", url: "https://onlinemanual.nikonimglib.com/z8/en/white_balance_35.html" }
+  - { name: "Nikon Z8 manual: bracketing", url: "https://onlinemanual.nikonimglib.com/z8/en/bracketing_36.html" }
+  - { name: "Canon manual: white balance and colour temperature", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0190.html" }
+  - { name: "Canon manual: white balance correction and bracketing", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0210.html" }
+  - { name: "OM System OM-1 Mark II manual: white balance", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/white_balance_133.html" }
+  - { name: "Fujifilm X-T3 manual: bracketing", url: "https://fujifilm-dsc.com/en/manual/x-t3/taking_photo/bracketing/index.html" }
+  - { name: "Panasonic S5II manual: white balance bracket", url: "https://eww.pavc.panasonic.co.jp/dscoi/DC-S5M2/html/DC-S5M2_DVQP2839_eng/0053.html" }
+  - { name: "Judd 1936: chromaticity differences and nearest color temperature", url: "https://nvlpubs.nist.gov/nistpubs/jres/17/jresv17n5p771_A1b.pdf" }
+  - { name: "Learning Camera-Agnostic White-Balance Preferences, 2025 (appendix A)", url: "https://arxiv.org/html/2507.01342v2" }

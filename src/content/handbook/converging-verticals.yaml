@@ -1,0 +1,53 @@
+title: { en: Leaning walls, uk: "Стіни, що нахиляються" }
+summary:
+  en: When the camera points up or down, upright walls lean together. Software can straighten them and cuts off part of the picture.
+  uk: Коли камера дивиться вгору чи вниз, вертикальні стіни на фото сходяться. Програма може їх вирівняти, але відрізає частину зображення.
+cover: vienna/01-glass-facade
+related: [level-and-tilt, turning-and-straightening, vanishing-points, camera-height, lens-traits]
+figures:
+  facade:
+    kind: photo
+    image: vienna/01-glass-facade
+    draw:
+      - line: [0.266, 0.955, 0.495, 0]
+      - line: [0.574, 0.93, 0.636, 0]
+      - line: [1, 0.527, 0.893, 0]
+      - { line: [0.602, 0.492, 0.897, 0.002], dash: true }
+    caption:
+      en: Three upright edges, drawn on to the top of the frame. The left one leans right by 9 degrees, the middle one by 2.5, and the right one leans left by 8. The dashed line follows the top edge of the glass wall, which runs away from the camera, so it is a different kind of slant.
+      uk: Три вертикальні краї, продовжені до верху кадру. Лівий нахилений праворуч на 9 градусів, середній на 2,5, а правий нахилений ліворуч на 8. Штрихова лінія йде вздовж верхнього краю скляної стіни, що віддаляється від камери, тож це нахил іншого роду.
+  cathedral:
+    kind: photo
+    image: dolomites-venice-milan/24-duomo-facade
+    draw:
+      - line: [0.071, 0.999, 0.115, 0.816]
+      - line: [0.277, 0.622, 0.292, 0.527]
+      - line: [0.474, 0.923, 0.475, 0.793]
+      - line: [0.584, 0.956, 0.575, 0.817]
+      - line: [0.931, 0.848, 0.948, 0.906]
+    caption:
+      en: Five upright edges of one front, from left to right. They lean right by 20, 13 and 0.5 degrees, then left by 5 and 23.
+      uk: П’ять вертикальних країв одного фасаду, зліва направо. Вони нахилені праворуч на 20, 13 і 0,5 градуса, далі ліворуч на 5 і 23.
+  belfry:
+    kind: photo
+    image: cote-d-azur/19-bell-tower
+    draw:
+      - line: [0.271, 0.327, 0.271, 0.412]
+      - line: [0.333, 0.338, 0.334, 0.417]
+    caption:
+      en: This tower was photographed from about its own height, and the sea lies behind its upper part. The two edges marked beside the bell are within 1.5 degrees of upright.
+      uk: Цю вежу знято приблизно з її власної висоти, і за її верхньою частиною видно море. Два позначені краї біля дзвона відхиляються від вертикалі не більш ніж на 1,5 градуса.
+  kept:
+    kind: photo
+    image: dolomites-venice-milan/24-duomo-facade
+    draw:
+      - path: [[0, 1], [0.277, 0], [0.701, 0], [1, 1], [0, 1]]
+    caption:
+      en: The part that could stay after a full correction, worked out from the leaning edges. It is about 71 percent of the published photo. The small spires at the far left and right fall outside, and the right border cuts through the large outer spire. The corrected picture itself was not made for this page.
+      uk: Частина, яка могла б лишитися після повного виправлення, обчислена за нахиленими краями. Це близько 71 відсотка опублікованого фото. Малі шпилі ліворуч і праворуч біля країв кадру лишаються зовні, а права межа перетинає великий крайній шпиль. Самого виправленого знімка для цієї сторінки не зроблено.
+sources:
+  - { name: "Perspective control, Wikipedia", url: "https://en.wikipedia.org/wiki/Perspective_control" }
+  - { name: "darktable manual: rotate and perspective", url: "https://docs.darktable.org/usermanual/4.8/en/module-reference/processing-modules/rotate-perspective/" }
+  - { name: "Bantjes 2014: Vertical Perspective Does Not Exist, a history of converging verticals", url: "https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf" }
+  - { name: "Lee, Shechtman, Wang and Lee 2014: automatic upright adjustment, 50 people", url: "https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf" }
+  - { name: "Kingdom, Yoonessi and Gheorghiu 2007: The Leaning Tower illusion", url: "https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf" }

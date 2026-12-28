@@ -1,0 +1,46 @@
+title: { en: Colour space and bit depth, uk: Колірний простір і глибина кольору }
+summary:
+  en: A colour space says which colours a file can describe, and bit depth says how fine the steps between them are. A program that ignores the space shows other colours.
+  uk: Колірний простір визначає, які кольори може описати файл, а глибина кольору визначає, наскільки дрібні кроки між ними. Програма, яка не враховує простір, покаже інші кольори.
+cover: lviv/29-turbine-silhouette
+related: [raw-and-jpeg, export, picture-styles, colour-sliders, curves-and-contrast, noise-reduction-and-grain]
+figures:
+  flower:
+    kind: compare
+    before: { image: malaga/14-bird-of-paradise, label: { en: As published, uk: Як на сайті } }
+    after:
+      image: "edit:colour-space/flower-paler"
+      alt: { en: "The same bird of paradise flower with weaker colour. The orange petals and the green leaves are a little greyer.", uk: "Та сама квітка стрелітції зі слабшими кольорами. Помаранчеві пелюстки й зелене листя трохи сіріші." }
+      label: { en: Space ignored, uk: Простір не враховано }
+    edit: { en: "the strength of colour was lowered by 16 percent.", uk: "силу кольору зменшено на 16 відсотків." }
+    caption:
+      en: An imitation of an Adobe RGB file in a program that reads it as sRGB. The amount was measured by converting this photo to Adobe RGB and reading its numbers as sRGB, which made the colour in a typical part of the photo about 16 percent weaker.
+      uk: Імітація файлу Adobe RGB у програмі, яка читає його як sRGB. Щоб виміряти величину, це фото перетворили в Adobe RGB, а його числа прочитали як sRGB. У типовій ділянці фото колір став слабшим приблизно на 16 відсотків.
+  bands:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: lviv/29-turbine-silhouette
+        alt: { en: "A dark wind turbine against a bright sky, black and white. The sky fades smoothly from the glow behind the hub to dark grey at the upper right.", uk: "Темний вітряк на тлі світлого неба, чорно-біле фото. Небо плавно темнішає від сяйва за маточиною до темно-сірого вгорі праворуч." }
+        note: { en: "The sky changes smoothly, and film grain covers it.", uk: "Небо змінюється плавно, і його вкриває зерно плівки." }
+      - label: { en: Ten greys, uk: Десять сірих }
+        image: "edit:colour-space/turbine-ten-steps"
+        alt: { en: "The same turbine in ten greys. Rings of flat grey surround the glow, and their borders are ragged and speckled.", uk: "Той самий вітряк у десяти сірих тонах. Навколо сяйва лежать кільця рівного сірого з рваними, крапчастими межами." }
+        note: { en: "Bands appear. The grain breaks up their borders.", uk: "З’являються смуги. Через зерно їхні межі рвані." }
+      - label: { en: "Ten greys, grain smoothed", uk: "Десять сірих, зерно згладжено" }
+        image: "edit:colour-space/turbine-ten-steps-smooth"
+        alt: { en: "The same turbine, blurred and in ten greys. The bands in the sky have clear borders, like height lines on a map.", uk: "Той самий вітряк, розмитий і в десяти сірих тонах. Смуги на небі мають чіткі межі, як лінії висот на карті." }
+        note: { en: "Without the grain the borders are clear.", uk: "Без зерна межі чіткі." }
+    edit: { en: "the tones were reduced to ten greys; in the last version the photo was blurred first.", uk: "тони зведено до десяти сірих; в останній версії фото спершу розмито." }
+    caption:
+      en: Bands made on purpose, with far fewer steps than any camera file has. An 8-bit file has 256.
+      uk: Смуги, зроблені навмисно. Кроків тут набагато менше, ніж у будь-якому файлі з камери. У 8-бітному файлі їх 256.
+sources:
+  - { name: "W3C: CSS Color 4, predefined colour spaces and untagged images", url: "https://www.w3.org/TR/css-color-4/" }
+  - { name: "Canon EOS R5 Mark II manual: colour space", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0150.html" }
+  - { name: "Nikon Z8 reference guide: colour space", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_color_space_129.html" }
+  - { name: "Sony A7 IV help guide: colour space, RAW, bit depth", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
+  - { name: "OM System OM-1 Mark II manual: colour space", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/color_space_138.html" }
+  - { name: "JPEG standard, ITU-T T.81: sample precision", url: "https://www.w3.org/Graphics/JPEG/itu-t81.pdf" }
+  - { name: "Denes, Ash, Fang and Mantiuk: A visual model for predicting chromatic banding artifacts", url: "https://www.cl.cam.ac.uk/~gd355/publications/hvei19_paper.pdf" }
+  - { name: "Tandon, Afonso, Sole and Krasula 2021: CAMBI, contrast-aware multiscale banding index", url: "https://arxiv.org/abs/2102.00079" }

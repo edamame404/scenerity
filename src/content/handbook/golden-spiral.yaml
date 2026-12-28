@@ -1,0 +1,62 @@
+title: { en: Golden spiral, uk: Золота спіраль }
+summary:
+  en: A curve that gets about 1.6 times wider with every quarter turn. The subject goes near its centre. In the one test on photos that was found, it had no advantage.
+  uk: Крива, яка з кожною чвертю оберту стає приблизно в 1,6 раза ширшою. Об’єкт ставлять біля її центра. У єдиній знайденій перевірці на фото вона не мала переваги.
+cover: day-in-bratislava/16-spiral-stairs
+related: [golden-ratio, spirals, rule-of-thirds, natural-geometry, dynamic-symmetry, curves, cropping]
+figures:
+  positions:
+    kind: steps
+    steps:
+      - label: { en: Lower right, uk: Унизу праворуч }
+        image: geneva/07-leaf-on-water
+        alt: { en: "An orange leaf on pale green water, with a golden spiral drawn over it. The spiral winds in at the lower right, on the leaf.", uk: "Помаранчевий листок на світло-зеленій воді, поверх намальовано золоту спіраль. Вона закручується внизу праворуч, на листку." }
+        draw: [spiral-right-bottom]
+        note: { en: "The centre of the spiral is at 72.4 percent of the width and of the height of the published photo. The leaf lies there too.", uk: "Центр спіралі на 72,4 відсотка ширини й висоти опублікованого фото. Там само лежить листок." }
+      - label: { en: Lower left, uk: Унизу ліворуч }
+        image: geneva/07-leaf-on-water
+        alt: { en: "An orange leaf on pale green water, with a golden spiral drawn over it. The spiral winds in at the lower left, on empty water.", uk: "Помаранчевий листок на світло-зеленій воді, поверх намальовано золоту спіраль. Вона закручується внизу ліворуч, на порожній воді." }
+        draw: [spiral-left-bottom]
+        note: { en: "The centre is on the water to the left of the leaf.", uk: "Центр на воді ліворуч від листка." }
+      - label: { en: Upper right, uk: Угорі праворуч }
+        image: geneva/07-leaf-on-water
+        alt: { en: "An orange leaf on pale green water, with a golden spiral drawn over it. The spiral winds in at the upper right, on empty water above the leaf.", uk: "Помаранчевий листок на світло-зеленій воді, поверх намальовано золоту спіраль. Вона закручується вгорі праворуч, на порожній воді над листком." }
+        draw: [spiral-right-top]
+        note: { en: "The centre is on the water above the leaf.", uk: "Центр на воді над листком." }
+      - label: { en: Upper left, uk: Угорі ліворуч }
+        image: geneva/07-leaf-on-water
+        alt: { en: "An orange leaf on pale green water, with a golden spiral drawn over it. The spiral winds in at the upper left, on empty water far from the leaf.", uk: "Помаранчевий листок на світло-зеленій воді, поверх намальовано золоту спіраль. Вона закручується вгорі ліворуч, на порожній воді далеко від листка." }
+        draw: [spiral-left-top]
+        note: { en: "The centre is on the water, far from the leaf in both directions.", uk: "Центр на воді, далеко від листка в обох напрямках." }
+    caption:
+      en: One photo and the four places of the spiral. The centre is near the leaf in the first one only.
+      uk: Одне фото і чотири положення спіралі. Лише в першому центр поруч із листком.
+  stairs:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: day-in-bratislava/16-spiral-stairs
+        alt: { en: "Looking down a turning stair, black and white, with a golden spiral drawn over it. The steps run together below the centre of the spiral.", uk: "Вигляд згори на гвинтові сходи, чорно-біле фото, поверх намальовано золоту спіраль. Сходинки сходяться нижче від її центра." }
+        draw: [spiral-right-top]
+        note: { en: "The steps run together at about half the height of the frame. The centre of the spiral is higher, at 28 percent.", uk: "Сходинки сходяться приблизно на половині висоти кадру. Центр спіралі вищий, на 28 відсотках." }
+      - label: { en: Cropped to the spiral, uk: Обрізано за спіраллю }
+        image: edit:golden-spiral/stairs-crop
+        alt: { en: "The same stair cropped closer. The place where the upper steps meet is at the centre of the spiral, and the pale curved wall at the upper left is gone.", uk: "Ті самі сходи, обрізані тісніше. Місце, де сходяться верхні сходинки, лежить у центрі спіралі, а світлої вигнутої стіни вгорі ліворуч немає." }
+        draw: [spiral-right-top]
+        note: { en: "The crop puts the place where the upper steps meet at the centre of the spiral. It keeps 48 percent of the published photo.", uk: "В обрізаному варіанті місце, де сходяться верхні сходинки, лежить у центрі спіралі. Він зберігає 48 відсотків опублікованого фото." }
+    edit: { en: "one crop, same shape.", uk: "обрізано один раз, формат той самий." }
+    caption:
+      en: Stairs that turn, with the spiral over them. The curve of the stairs was not measured, so this page does not call it golden.
+      uk: Сходи, що закручуються, і спіраль поверх них. Криву самих сходів не вимірювали, тому ця сторінка не називає її золотою.
+  gull:
+    kind: photo
+    image: geneva/08-gull-on-the-sign
+    draw: [spiral-left-top]
+    alt: { en: "A gull standing on a yellow sign that reads Genève Pâquis, with a golden spiral drawn over the photo. The spiral winds in on the gull's folded wing.", uk: "Мартин стоїть на жовтій вивісці з написом Genève Pâquis, поверх фото намальовано золоту спіраль. Вона закручується до складеного крила мартина." }
+    caption:
+      en: The centre of the spiral lies on the gull's folded wing. The outer part of the curve crosses the sky and the far shore, and nothing in the scene follows it there.
+      uk: Центр спіралі лежить на складеному крилі мартина. Зовнішня частина кривої проходить через небо й далекий берег, і ніщо у сцені її там не повторює.
+sources:
+  - { name: "Golden spiral, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_spiral" }
+  - { name: "Golden ratio, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_ratio" }
+  - { name: "Gjonbalaj and others, 2021: the golden ratio and the appeal of photos (abstract, data record at OpenAlex)", url: "https://api.openalex.org/works/doi:10.47611/jsrhs.v10i1.1346" }

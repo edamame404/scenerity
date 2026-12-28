@@ -1,0 +1,47 @@
+title: { en: "Bright sky, dark ground: dynamic range", uk: "Світле небо, темна земля: динамічний діапазон" }
+summary:
+  en: A scene can hold more difference between light and dark than one photo can. Cameras offer several ways to keep both ends, each with its own cost.
+  uk: У сцені може бути більша різниця між світлим і темним, ніж вміщує одне фото. Камери мають кілька способів зберегти обидва краї, і кожен має свою ціну.
+cover: geneva/18-villa-in-storm-light
+related: [histogram-and-clipping, raw-and-jpeg, tone-sliders, several-frames, in-camera-look]
+figures:
+  window:
+    kind: photo
+    image: tuscany/03-window-to-valley
+    draw: [{ point: [0.7, 0.25] }, { point: [0.93, 0.5] }]
+    alt:
+      en: "A window seen from a dark room, black and white. One mark lies on the bright sky in the upper right pane, the other on the dark wall to the right of the window."
+      uk: "Вікно з темної кімнати, чорно-біле фото. Одна позначка лежить на світлому небі у верхній правій шибці, друга на темній стіні праворуч від вікна."
+    caption:
+      en: A bright valley and a dark room. Around the two marks, the sky in this picture is about 76 times as light as the wall, a little over 6 stops. That is measured on the published photo. How large the difference was in the room is not known.
+      uk: Світла долина й темна кімната. Біля двох позначок небо на цьому знімку приблизно в 76 разів світліше за стіну, тобто трохи більше ніж на 6 ступенів. Це виміряно на опублікованому фото. Якою була різниця в самій кімнаті, невідомо.
+  ends:
+    kind: pair
+    items:
+      - image: shot:old-roofs-short-time
+        label: { en: Less exposure, uk: Менша експозиція }
+        note: { en: "The clouds keep their shape, and the roofs are dark. No area is almost white.", uk: "Хмари зберігають форму, а дахи темні. Майже білих ділянок немає." }
+      - image: shot:old-roofs-very-light
+        label: { en: More exposure, uk: Більша експозиція }
+        note: { en: "The roofs are pale, and most of the clouds are gone. About 22 percent of the picture is almost white.", uk: "Дахи бліді, а більшість хмар зникла. Майже білі близько 22 відсотків знімка." }
+    caption:
+      en: Two real exposures of the same roofs, taken almost three minutes apart. By the recorded settings the second is about 2 stops lighter. The time, the opening and the ISO all differ, the second view is a little closer, and it is blurred. Almost white means 250 or more in every colour, on the scale from 0 to 255 that picture files use.
+      uk: Дві справжні експозиції тих самих дахів, зняті з різницею майже в три хвилини. За записаними налаштуваннями друга світліша приблизно на 2 ступені. Відрізняються витримка, діафрагма й ISO, а друге фото зняте трохи ближчим планом і розмите. Майже біле означає 250 або більше в кожному кольорі на шкалі від 0 до 255, якою користуються файли зображень.
+  squeezed:
+    kind: compare
+    before: { image: geneva/18-villa-in-storm-light, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:dynamic-range/villa-flatter", label: { en: Squeezed, uk: Стиснуто }, alt: { en: "The same view with the light and dark parts closer together. The black areas are dark grey, the sky is a more even grey, and the villa stands out less.", uk: "Той самий краєвид, де світле й темне зближено. Чорні ділянки стали темно-сірими, небо стало рівнішим сірим, а вілла менше вирізняється." } }
+    edit: { en: "the differences in lightness were made a little over half as large, around middle grey.", uk: "різницю у світлості зменшено трохи менше ніж удвічі, навколо середнього сірого." }
+    caption:
+      en: An imitation of squeezing a wide range. No area is black or white any more, and the sunlight looks weaker. A camera mode or a real join of several shots would give a different result.
+      uk: Імітація стискання широкого діапазону. Чорних і білих ділянок більше немає, а сонячне світло здається слабшим. Режим камери або справжнє поєднання кількох кадрів дали б інший результат.
+sources:
+  - { name: "Dynamic range, Wikipedia", url: "https://en.wikipedia.org/wiki/Dynamic_range" }
+  - { name: "Fujifilm X-T3: dynamic range and D range priority", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_shooting/image_quality_setting/index.html" }
+  - { name: "Canon: Highlight tone priority", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0180.html" }
+  - { name: "Canon: exposure bracketing", url: "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-1_0070.html" }
+  - { name: "Nikon Z8: Active D-Lighting", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_active_d-lighting_130.html" }
+  - { name: "Nikon Z8: HDR overlay", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_hdr_overlay_152.html" }
+  - { name: "Fujifilm X-T5: HDR", url: "https://fujifilm-dsc.com/en/manual/x-t5/taking_photo/hdr/" }
+  - { name: "Čadík and others, 2008: evaluation of HDR tone mapping methods (also reports the study by Akyüz and others)", url: "https://www.cg.tuwien.ac.at/research/publications/2008/CADIK-2008-EHD/CADIK-2008-EHD-Preprint.pdf" }
+  - { name: "Akyüz and others: project page of the study on HDR displays", url: "https://user.ceng.metu.edu.tr/~akyuz/hdrdisp_eval/hdrdisp_project.html" }

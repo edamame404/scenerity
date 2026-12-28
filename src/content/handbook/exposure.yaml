@@ -1,0 +1,54 @@
+title: { en: Exposure, uk: Експозиція }
+summary:
+  en: How much light the photo gets. Together with ISO it decides how light or dark the picture comes out, and one setting can make up for another.
+  uk: Скільки світла отримує фото. Разом з ISO це визначає, наскільки світлим чи темним вийде знімок, і зміну одного налаштування можна врівноважити іншим.
+cover: geneva/24-harbour-under-clouds
+related: [aperture, shutter-speed, iso, exposure-compensation, histogram-and-clipping, dynamic-range, exposure-modes]
+figures:
+  stops:
+    kind: steps
+    steps:
+      - label: { en: 2 stops darker, uk: На 2 ступені темніше }
+        image: edit:exposure/swans-minus-2
+        alt: { en: "Three swans on a lake in front of a city, much darker. The sky is dark grey, the white swan is grey, and the wall of the left bank is almost black.", uk: "Три лебеді на озері перед містом, набагато темніший варіант. Небо темно-сіре, білий лебідь сірий, а стіна лівого берега майже чорна." }
+        note: { en: "A quarter of the light. The white swan turns grey, and the wall of the left bank is almost black.", uk: "Чверть світла. Білий лебідь стає сірим, а стіна лівого берега майже чорною." }
+      - label: { en: 1 stop darker, uk: На 1 ступінь темніше }
+        image: edit:exposure/swans-minus-1
+        alt: { en: "The same lake, darker. The sky is middle grey, and the white swan is light grey.", uk: "Те саме озеро, темніший варіант. Небо середньо-сіре, а білий лебідь світло-сірий." }
+        note: { en: "Half the light.", uk: "Половина світла." }
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/04-three-swans
+        alt: { en: "The lake as published. The sky is pale with soft grey clouds, one swan is white and two are partly brown.", uk: "Озеро, як на сайті. Небо бліде з м’якими сірими хмарами, один лебідь білий, а два частково коричневі." }
+      - label: { en: 1 stop lighter, uk: На 1 ступінь світліше }
+        image: edit:exposure/swans-plus-1
+        alt: { en: "The same lake, lighter. Most of the sky is plain white, and most of the white swan's body has no detail left.", uk: "Те саме озеро, світліший варіант. Більша частина неба суцільно біла, а на більшій частині тіла білого лебедя вже не видно деталей." }
+        note: { en: "Twice the light. About 17 percent of the photo is almost pure white.", uk: "Удвічі більше світла. Майже чисто білі близько 17 відсотків фото." }
+      - label: { en: 2 stops lighter, uk: На 2 ступені світліше }
+        image: edit:exposure/swans-plus-2
+        alt: { en: "The same lake, much lighter. The sky and much of the water are plain white, and the white swan almost disappears. Stones show in the wall of the left bank.", uk: "Те саме озеро, набагато світліший варіант. Небо й значна частина води суцільно білі, а білий лебідь майже зникає. На стіні лівого берега видно каміння." }
+        note: { en: "Four times the light. About 41 percent is almost pure white, and the white swan nearly disappears.", uk: "Учетверо більше світла. Майже чисто білі близько 41 відсотка, а білий лебідь майже зникає." }
+    edit: { en: "the light of the finished photo was halved or doubled, once or twice.", uk: "світло готового фото зменшено або збільшено вдвічі, один раз чи двічі." }
+    caption:
+      en: An imitation of four other exposures. It shows only the brightness. In the camera, movement, depth or noise could have changed too.
+      uk: Імітація чотирьох інших експозицій. Вона показує лише яскравість. У камері могли б змінитися також рух, глибина різкості або шум.
+  trade:
+    kind: pair
+    items:
+      - image: geneva/05-swan-and-flags
+        label: { en: "Longer time, lower ISO", uk: "Довша витримка, нижче ISO" }
+        note: { en: "Light came in for twice as long.", uk: "Світло надходило вдвічі довше." }
+      - image: geneva/04-three-swans
+        label: { en: "Shorter time, higher ISO", uk: "Коротша витримка, вище ISO" }
+        note: { en: "Half the time, and twice the ISO.", uk: "Удвічі коротша витримка і вдвічі вище ISO." }
+    caption:
+      en: Two photos with the same opening. By the recorded numbers, the time and the ISO cancel each other out, and both sets of settings suit the same amount of light. The published versions may have been edited later.
+      uk: Два фото з однаковою діафрагмою. За записаними числами витримка й ISO врівноважують одне одного, і обидва набори налаштувань розраховані на ту саму кількість світла. Опубліковані версії могли потім редагувати.
+sources:
+  - { name: "Exposure (photography), Wikipedia", url: "https://en.wikipedia.org/wiki/Exposure_(photography)" }
+  - { name: "Exposure value, Wikipedia", url: "https://en.wikipedia.org/wiki/Exposure_value" }
+  - { name: "Sunny 16 rule, Wikipedia", url: "https://en.wikipedia.org/wiki/Sunny_16_rule" }
+  - { name: "Clipping (photography), Wikipedia", url: "https://en.wikipedia.org/wiki/Clipping_(photography)" }
+  - { name: "Exposing to the right, Wikipedia (parts of the page are marked as disputed)", url: "https://en.wikipedia.org/wiki/Exposing_to_the_right" }
+  - { name: "Martin and others 2008: what people call too dark and too light, 24 people", url: "https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf" }
+  - { name: "Li and others 2008: which of five exposures people prefer, 64 scenes (summary read)", url: "https://doi.org/10.1117/12.768438" }
+  - { name: "Roelofs and others 2022: lighting, exposure and faces (summary read)", url: "https://pubmed.ncbi.nlm.nih.gov/34919069/" }

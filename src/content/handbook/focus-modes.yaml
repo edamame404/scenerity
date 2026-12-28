@@ -1,0 +1,40 @@
+title: { en: Focus once or keep following, uk: Одноразовий фокус або стеження }
+summary:
+  en: The camera can focus once and hold, or keep adjusting while the subject moves. Each mode misses in different situations.
+  uk: Камера може сфокусуватися один раз і тримати фокус або підлаштовуватися, поки об’єкт рухається. Кожен режим хибить у різних ситуаціях.
+cover: geneva/11-pigeon-and-plaque
+related: [focus-areas, manual-focus, burst-and-timer, depth-of-field, shutter-speed]
+figures:
+  still:
+    kind: pair
+    items:
+      - image: low-sun-on-the-water/03-bench
+        label: { en: Stays where it is, uk: Стоїть на місці }
+        note: { en: "The distance to the bench changes only when the camera moves.", uk: "Відстань до лави змінюється, лише коли рухається камера." }
+      - image: geneva/11-pigeon-and-plaque
+        label: { en: Moves, uk: Рухається }
+        note: { en: "The distance to a flying bird can change between focusing and the photo.", uk: "Відстань до птаха в польоті може змінитися між фокусуванням і знімком." }
+    caption:
+      en: Two situations that the two modes were made for. Which focus mode was used for these photos is not stated here, and a photo does not show it.
+      uk: Дві ситуації, для яких створено два режими. Який режим фокусування був у цих фото, тут не вказано, і самі знімки цього не показують.
+  runner:
+    kind: photo
+    image: geneva/19-runner-at-the-colonnade
+    draw: [{ box: [0.73, 0.545, 0.09, 0.145] }]
+    caption:
+      en: A runner on a park road, marked with a box. Someone coming towards the camera at 3 metres a second is 60 centimetres nearer after a fifth of a second.
+      uk: Бігун на парковій дорозі, позначений рамкою. Той, хто біжить до камери зі швидкістю 3 метри за секунду, за п’яту частину секунди стає ближчим на 60 сантиметрів.
+  glass:
+    kind: photo
+    image: day-in-bratislava/11-frosted-glass
+    caption:
+      en: Smooth panes, soft shapes behind frosted glass and frames that repeat. Low contrast, glass and repeating patterns are all on one maker's list of things that are hard for autofocus. The black frames do have clear edges.
+      uk: Гладкі шибки, м’які обриси за матовим склом і рами, що повторюються. Малий контраст, скло й повторювані візерунки є в списку одного виробника серед того, що важко дається автофокусу. Чорні рами при цьому мають чіткі краї.
+sources:
+  - { name: "Fujifilm X-T3 manual: focus mode", url: "https://fujifilm-dsc.com/en/manual/x-t3/taking_photo/autofocus/index.html" }
+  - { name: "Fujifilm X-T3 manual: tracking settings, release and focus priority", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_shooting/af_mf_setting/index.html" }
+  - { name: "Canon EOS R6 Mark II manual: AF operation", url: "https://cam.start.canon/en/C012/manual/html/UG-05_AF-Drive_0040.html" }
+  - { name: "Sony A7 IV help guide: focus mode, difficult subjects, tracking sensitivity", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
+  - { name: "Nikon Z6III manual: AF activation", url: "https://onlinemanual.nikonimglib.com/z6III/en/csma_af_activation_219.html" }
+  - { name: "Nikon Z6III manual: focus tracking with lock-on", url: "https://onlinemanual.nikonimglib.com/z6III/en/csma_focus_tracking_with_lock-on_216.html" }
+  - { name: "Edward Dozier, 2025: Nikon Z8, manual focus at 400 percent zoom against autofocus", url: "https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy" }

@@ -1,0 +1,67 @@
+title: { en: Cropping, uk: Кадрування }
+summary:
+  en: Cutting off part of a photo changes its shape, the size of the subject and the space around it. Fewer pixels are left.
+  uk: Коли відрізати частину фото, змінюються його формат, розмір об’єкта й простір навколо нього. Пікселів лишається менше.
+cover: malaga/08-cat
+related: [aspect-ratio, subject-size, edges, turning-and-straightening, rule-of-thirds]
+figures:
+  jetty:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/28-two-on-the-jetty
+        alt: { en: "The whole photo. Two people stand at the end of a jetty, one with a fishing rod. Behind them are the lake, a row of buildings and mountains under clouds.", uk: "Усе фото. Двоє людей стоять на кінці причалу, одна людина тримає вудку. За ними озеро, ряд будівель і гори під хмарами." }
+        note: { en: "The people take up about a quarter of the height.", uk: "Люди займають приблизно чверть висоти." }
+      - label: { en: The people, uk: Люди }
+        image: geneva/28-two-on-the-jetty
+        alt: { en: "The same photo with a small frame marked around the two people, the end of the jetty and two wooden posts. The city, the mountains and most of the water are shaded.", uk: "Те саме фото з позначеною малою рамкою навколо двох людей, кінця причалу й двох дерев’яних стовпів. Місто, гори й більшу частину води затемнено." }
+        draw: [{ window: [0.24, 0.47, 0.34, 0.34] }]
+        note: { en: "Keeps 12 percent. The people would fill about 70 percent of the height, and the city is gone.", uk: "Зберігає 12 відсотків. Люди зайняли б близько 70 відсотків висоти, а міста немає." }
+      - label: { en: The far shore, uk: Далекий берег }
+        image: geneva/28-two-on-the-jetty
+        alt: { en: "The same photo with a long strip marked across the full width, from the clouds down to the foot of the buildings. The people, the jetty and the open water are shaded.", uk: "Те саме фото з позначеною довгою смугою на всю ширину, від хмар до підніжжя будівель. Людей, причал і відкриту воду затемнено." }
+        draw: [{ window: [0, 0.08, 1, 0.375] }]
+        note: { en: "Keeps 38 percent. The people are gone, and the photo is about the city and the mountains.", uk: "Зберігає 38 відсотків. Людей немає, і фото розповідає про місто й гори." }
+      - label: { en: Upright, uk: Вертикально }
+        image: geneva/28-two-on-the-jetty
+        alt: { en: "The same photo with an upright frame marked over its full height. It holds the clouds, part of the city, both people and most of the jetty. A strip on the left and about a third on the right are shaded.", uk: "Те саме фото з позначеною вертикальною рамкою на всю висоту. У ній хмари, частина міста, обоє людей і більша частина причалу. Смугу ліворуч і приблизно третину праворуч затемнено." }
+        draw: [{ window: [0.2, 0, 0.4443, 1] }]
+        note: { en: "Keeps 44 percent. Sky, city, people and jetty stay, one above another. The width of the lake is lost.", uk: "Зберігає 44 відсотки. Небо, місто, люди й причал лишаються одне над одним. Ширина озера зникає." }
+      - label: { en: Room on the right, uk: Місце праворуч }
+        image: geneva/28-two-on-the-jetty
+        alt: { en: "The same photo with a frame marked from just left of the people to near the right edge. The people stand at its left side, with open water to the right. The clouds, the mountains and the left part of the jetty are shaded.", uk: "Те саме фото з позначеною рамкою, що починається трохи лівіше від людей і тягнеться майже до правого краю. Люди стоять у її лівій частині, праворуч відкрита вода. Хмари, гори й ліву частину причалу затемнено." }
+        draw: [{ window: [0.28, 0.28, 0.7, 0.7] }]
+        note: { en: "Keeps 49 percent. The people stand near the left edge, on the side away from the open water.", uk: "Зберігає 49 відсотків. Люди стоять біля лівого краю, а відкрита вода лежить з іншого боку." }
+    caption:
+      en: One photo and four possible crops. The shaded part would be cut off.
+      uk: Одне фото й чотири можливі варіанти кадрування. Затемнену частину було б відрізано.
+  rooftops:
+    kind: pair
+    items:
+      - image: shot:rooftops-wide
+        draw: [{ box: [0.264, 0.232, 0.331, 0.332] }]
+        label: { en: "Wide view, with the frame of a crop", uk: "Широкий вид із рамкою кадрування" }
+      - image: shot:rooftops-zoomed-in
+        label: { en: Zoomed in from the same place, uk: Наближено зумом із того самого місця }
+    caption:
+      en: The frame marks nearly the same part of the view and would keep 11 percent of the pixels. The zoomed photo spends all of its pixels there, and at full size the roof tiles of the small round tower are much clearer. Between the photos the clouds moved and the camera was pointed a little differently.
+      uk: Рамка позначає майже ту саму частину краєвиду і зберегла б 11 відсотків пікселів. На наближеному фото всі пікселі припадають на неї, і в повному розмірі черепицю малої круглої вежі видно значно чіткіше. Між знімками хмари зсунулися, а камеру спрямували трохи інакше.
+  cat:
+    kind: pair
+    items:
+      - image: malaga/08-cat
+        draw: [{ box: [0.34, 0.5, 0.36, 0.1592] }]
+        label: { en: As published, uk: Як на сайті }
+      - image: edit:cropping/cat-close
+        alt: { en: "Only the cat, the top of the pillar and the wall behind are left. The cat fills most of the height. The tower window, the branches above it and the pink flowers are gone.", uk: "Лишилися тільки кіт, верх стовпа й стіна позаду. Кіт займає більшу частину висоти. Вікна вежі, гілок угорі й рожевих квітів немає." }
+        label: { en: Cropped, uk: Обрізано }
+    edit: { en: "everything outside the marked frame was cut off.", uk: "усе поза позначеною рамкою відрізано." }
+    caption:
+      en: The crop keeps 6 percent of the published photo. It is 669 pixels wide, enough for a print less than 6 cm wide at 300 dots per inch. The film grain is enlarged together with the cat.
+      uk: Обрізаний варіант зберігає 6 відсотків опублікованого фото. Його ширина 669 пікселів, цього вистачить на відбиток завширшки менш як 6 см за 300 точок на дюйм. Разом із котом збільшилося й зерно плівки.
+sources:
+  - { name: "McManus and others 2011: the psychometrics of photographic cropping (abstract read)", url: "https://journals.sagepub.com/doi/10.1068/p6700" }
+  - { name: "Abeln and others 2016: preference for well-balanced saliency in details cropped from photographs", url: "https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full" }
+  - { name: "Yee, Tantipongpipat and Mishra 2021: image cropping on Twitter (abstract read)", url: "https://arxiv.org/abs/2105.08667" }
+  - { name: "Nikon NX Studio: cropping pictures", url: "https://nikonimglib.com/nxstdo/onlinehelp/en/cropping_pictures_40.html" }
+  - { name: "darktable manual: sidecar files", url: "https://docs.darktable.org/usermanual/5.8/en/overview/sidecar-files/sidecar/" }

@@ -1,0 +1,59 @@
+title: { en: "Groups, odd numbers and closeness", uk: "Групи, непарна кількість і близькість" }
+summary:
+  en: Things that are close together or look alike are seen as one group. The rule of odd numbers had one large test, with food on a plate, and it was not confirmed there.
+  uk: Речі, які стоять близько або схожі між собою, сприймаються як одна група. Правило непарної кількості перевірили в одному великому дослідженні, з їжею на тарілці, і там воно не підтвердилося.
+cover: low-sun-on-the-water/11-lookout-silhouettes
+related: [balance, patterns, implied-lines, triangles, separation, cropping]
+figures:
+  close:
+    kind: pair
+    items:
+      - image: geneva/04-three-swans
+        label: { en: Three swans, uk: Три лебеді }
+        alt: { en: "Three swans on grey water in front of a bridge and office buildings. One outline is drawn around two brown and white swans close together on the right, another around a white swan far off on the left.", uk: "Три лебеді на сірій воді перед мостом та офісними будинками. Одна рамка намальована навколо двох буро-білих лебедів, що пливуть поруч праворуч, друга навколо білого лебедя далеко ліворуч." }
+        draw: [{ box: [0.55, 0.575, 0.165, 0.24] }, { box: [0.12, 0.49, 0.07, 0.11] }]
+        note: { en: "Two and one. The two near ones are close together and also share their brown feathers.", uk: "Двоє й один. Ближні двоє пливуть поруч, а ще в обох є буре пір’я." }
+      - image: low-sun-on-the-water/11-lookout-silhouettes
+        label: { en: People on a headland, uk: Люди на мисі }
+        alt: { en: "Dark silhouettes of people on a rocky headland at sunset. Three outlines are drawn: around the people at a railing, around two people next to it, and around an adult and a child on the right.", uk: "Темні силуети людей на скелястому мисі на заході сонця. Намальовано три рамки: навколо людей біля поручнів, навколо двох людей поруч і навколо дорослого з дитиною праворуч." }
+        draw: [{ box: [0.085, 0.385, 0.34, 0.215] }, { box: [0.432, 0.395, 0.133, 0.22] }, { box: [0.772, 0.41, 0.128, 0.225] }]
+        note: { en: "All the figures are dark. The gaps between them and the railing make the groups.", uk: "Усі постаті темні. На групи їх ділять проміжки й поручні." }
+    caption:
+      en: The outlines show one way to read each photo. The two groups on the left of the headland stand close to each other, so they can also be read as one.
+      uk: Рамки показують один зі способів прочитати кожне фото. Дві групи ліворуч на мисі стоять близько одна до одної, тож їх можна сприйняти і як одну.
+  chimneys:
+    kind: photo
+    image: barcelona/01-chimneys
+    alt: { en: "Five pointed chimneys covered in broken tiles, each with a round ball on top, against a white sky. A line joins the balls: it rises through the first four and drops to the fifth.", uk: "П’ять гострих димарів, укритих битою плиткою, з круглою кулею на кожному, на тлі білого неба. Лінія з’єднує кулі: вона піднімається через перші чотири й спускається до п’ятої." }
+    draw: [{ path: [[0.161, 0.489], [0.342, 0.36], [0.536, 0.235], [0.747, 0.083], [0.898, 0.279]] }]
+    caption:
+      en: The chimneys differ in size and share a shape and a covering. The first four balls lie almost on one straight line, and the fifth is lower.
+      uk: Димарі різні за розміром, але мають спільну форму й покриття. Перші чотири кулі лежать майже на одній прямій, а п’ята нижче.
+  boats:
+    kind: photo
+    image: geneva/29-les-corsaires
+    caption:
+      en: The small yellow boat and its cover hide part of both larger hulls. The hidden parts are easy to imagine, and the scene is read as three whole boats.
+      uk: Малий жовтий човен і його чохол закривають частину обох більших корпусів. Закриті частини легко уявити, і у сцені видно три цілі човни.
+  hearts:
+    kind: steps
+    steps:
+      - label: { en: Three, uk: Три }
+        image: edit:groups/three-hearts
+        alt: { en: "Three hearts made of small blocks in a row on a grooved wall: cream, blue and red. The blue one is near the middle of the frame.", uk: "Три серця з маленьких кубиків у ряд на рифленій стіні: кремове, синє й червоне. Синє стоїть близько до середини кадру." }
+        note: { en: "One heart is in the middle, with a neighbour on each side.", uk: "Одне серце посередині, і з кожного боку в нього є сусід." }
+      - label: { en: Two, uk: Два }
+        image: edit:groups/two-hearts
+        alt: { en: "The same wall with the frame moved to the left. Only the cream and the blue heart are left, and the blue one is almost at the right edge.", uk: "Та сама стіна, рамку зсунуто ліворуч. Лишилися тільки кремове й синє серця, і синє майже торкається правого краю." }
+        note: { en: "The red heart is outside the frame. The gap between the hearts is small, so the blue one is now almost at the edge.", uk: "Червоне серце поза кадром. Проміжок між серцями малий, тож синє тепер майже біля краю." }
+    edit:
+      en: two crops of the same photo, both of the same size. Each keeps 21 percent of the published photo.
+      uk: два обрізані варіанти одного фото, однакові за розміром. Кожен зберігає 21 відсоток опублікованого фото.
+    caption:
+      en: Three hearts and two. The number is not the only change, because the hearts also move to the right and a piece of wall without hearts appears on the left.
+      uk: Три серця і два. Змінюється не лише кількість, бо серця ще й зсуваються праворуч, а ліворуч з’являється частина стіни без сердець.
+sources:
+  - { name: "Woods, Michel and Spence, 2016: odd and even numbers of food items on a plate", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4734449/" }
+  - { name: "Leyssen, Linsen, Sammartino and Palmer, 2012: pictures with more than one object", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/" }
+  - { name: "Principles of grouping, Wikipedia", url: "https://en.wikipedia.org/wiki/Principles_of_grouping" }
+  - { name: "Composition (visual arts), Wikipedia: rule of odds", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }

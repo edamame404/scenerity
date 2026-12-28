@@ -1,0 +1,37 @@
+title: { en: How big the subject is, uk: Наскільки великий об’єкт }
+summary:
+  en: Going closer fills the frame with detail. Staying far shows the place around. Studies link the size people like in a picture to the real size of the thing.
+  uk: Якщо підійти ближче, кадр заповнять деталі. Якщо лишитися далі, буде видно місце навколо. Дослідження пов’язують розмір, який подобається людям у кадрі, зі справжнім розміром речі.
+cover: vienna/14-stump-close
+related: [negative-space, cropping, distance-and-focal-length, close-up, subject-and-attention]
+figures:
+  stump:
+    kind: pair
+    items:
+      - image: vienna/13-stump
+        label: { en: With the grass around, uk: Із травою навколо }
+        note: { en: "The stump takes a little under half of the width.", uk: "Пень займає трохи менше ніж половину ширини." }
+      - image: vienna/14-stump-close
+        label: { en: Closer, uk: Ближче }
+        note: { en: "It takes nearly nine tenths of the width, and the bottom edge cuts it off.", uk: "Він займає майже дев’ять десятих ширини, а нижній край його обрізає." }
+    caption:
+      en: One stump in two photos. The first shows its foot, the leaves and the grass it stands in. In the second, the cracks and the moss are easier to see, and the foot is outside the frame.
+      uk: Один пень на двох фото. На першому видно його основу, листя і траву, у якій він стоїть. На другому краще видно тріщини й мох, а основа лишилася за кадром.
+  pears:
+    kind: pair
+    items:
+      - image: shot:prickly-pears-wide
+        label: { en: Zoomed out, uk: Без наближення }
+        draw: [{ box: [0.383, 0.333, 0.327, 0.327] }]
+        note: { en: "The seven fruits in a row take about a tenth of the width. The ground and the bushes are in the frame.", uk: "Сім плодів у ряд займають близько десятої частини ширини. У кадрі є земля й кущі." }
+      - image: shot:prickly-pears-zoomed-in
+        label: { en: Zoomed in, uk: Із наближенням }
+        note: { en: "The same seven take nearly a third of the width. Spines and white dots are easier to see, and the ground is outside the frame.", uk: "Ті самі сім плодів займають майже третину ширини. Краще видно колючки й білі цятки, а землі в кадрі немає." }
+    caption:
+      en: One plant photographed twice, with the lens zoomed out and then in. The box shows roughly what the second photo takes in. The camera also points a little further to the right there. The flat stems overlap in much the same way in both.
+      uk: Одна рослина на двох знімках, спершу без наближення, потім із наближенням зумом. Рамка показує приблизно те, що потрапило на друге фото. Камеру там ще й повернуто трохи правіше. Пласкі стебла перекривають одне одного майже однаково на обох.
+sources:
+  - { name: "Konkle and Oliva 2011: the size at which things are drawn, imagined and preferred", url: "https://tkonkle.github.io/Konklab/Papers/Konkle_2011_JEPHPP.pdf" }
+  - { name: "Linsen, Leyssen, Sammartino and Palmer 2011: which size in the frame people like", url: "https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf" }
+  - { name: "Bertamini, Bennett and Bode 2011, Laterality: 357 historical pictures of animals", url: "https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf" }
+  - { name: "Technical report EECS-2012-94, University of California, Berkeley: crops of 68 photographs", url: "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html" }

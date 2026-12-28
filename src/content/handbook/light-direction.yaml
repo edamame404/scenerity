@@ -1,0 +1,47 @@
+title: { en: Where the light comes from, uk: Звідки падає світло }
+summary:
+  en: Light from the front shows colour, light from the side shows texture, and light from behind gives outlines and glowing edges. The shadows tell you which one you have.
+  uk: Світло спереду показує колір, збоку показує фактуру, а ззаду дає силуети й сяйливі контури. Що саме перед вами, підкажуть тіні.
+cover: cote-d-azur/30-palm-leaf
+related: [hard-and-soft-light, time-of-day, light-and-dark, separation, metering, flash]
+figures:
+  sides:
+    kind: steps
+    steps:
+      - label: { en: From the front, uk: Спереду }
+        image: rome/34-bell-tower
+        alt: { en: "A brick bell tower against a blue sky. Both visible walls are in the sun and are mostly an even orange. Shadows lie under the ledges, inside the arches and beside the small metal bars.", uk: "Цегляна дзвіниця на тлі блакитного неба. Обидві видимі стіни на сонці й мають переважно рівний помаранчевий колір. Тіні лежать під карнизами, в арках і біля невеликих металевих стрижнів." }
+        note: { en: "The sun stands on the photographer’s side. Both walls are lit, and the colour of the brick is easy to see.", uk: "Сонце стоїть з боку фотографа. Обидві стіни освітлені, і колір цегли добре видно." }
+      - label: { en: From the side, uk: Збоку }
+        image: rome/39-profile-in-sun
+        alt: { en: "A person in profile, facing left, in a cable-knit sweater. The forehead and the front of the face are bright, the cheek near the ear and the side of the neck are in shade. The two tree trunks behind are also lighter on the left and darker on the right.", uk: "Людина в профіль, повернута ліворуч, у светрі з візерунком із кіс. Лоб і передня частина обличчя світлі, щока ближче до вуха й бічна частина шиї в тіні. Два стовбури позаду теж світліші ліворуч і темніші праворуч." }
+        note: { en: "The sun comes from the left. The left side of the face and of the tree trunks is bright, the rest is in shade. Small shadows show the pattern of the knitting.", uk: "Сонце світить зліва. Лівий бік обличчя і стовбурів світлий, решта в тіні. Дрібні тіні показують візерунок в’язання." }
+      - label: { en: From above, uk: Згори }
+        image: day-in-bratislava/15-hearts
+        alt: { en: "Three hearts made of small blocks on a grooved wall. The upper faces of the blocks are bright, the lower ones dark, and a shadow lies under each heart.", uk: "Три серця з маленьких кубиків на рифленій стіні. Верхні грані кубиків світлі, нижні темні, а під кожним серцем лежить тінь." }
+        note: { en: "The tops of the blocks are bright and their undersides dark. The shadow of each heart lies below it.", uk: "Верх кубиків світлий, низ темний. Тінь кожного серця лежить під ним." }
+      - label: { en: From behind, uk: Ззаду }
+        image: cote-d-azur/30-palm-leaf
+        alt: { en: "A fan-shaped palm leaf glowing bright green in front of a dark, blurred wall and bushes.", uk: "Віялоподібний листок пальми світиться яскраво-зеленим на тлі темної розмитої стіни й кущів." }
+        note: { en: "The leaf is thin, so light passes through it and it glows in front of the darker wall.", uk: "Листок тонкий, тому світло проходить крізь нього, і він сяє на тлі темнішої стіни." }
+    caption:
+      en: Four photos of different subjects, so more than the light changes between them. Look at where the shadows fall in each one.
+      uk: Чотири фото різних об’єктів, тож між ними змінюється не лише світло. Подивіться, куди на кожному падають тіні.
+  behind:
+    kind: pair
+    items:
+      - image: low-sun-on-the-water/11-lookout-silhouettes
+        label: { en: Solid things, uk: Щільні речі }
+        note: { en: "People and rock let no light through and turn into dark shapes.", uk: "Люди й скеля не пропускають світла і стають темними фігурами." }
+      - image: low-sun-on-the-water/13-breaking-wave
+        label: { en: Drops of water, uk: Краплі води }
+        note: { en: "The spray lets light through and scatters it, so it is brighter than most of the sea around it.", uk: "Бризки пропускають і розсіюють світло, тому вони світліші за більшу частину моря навколо." }
+    caption:
+      en: The light comes from behind in both photos. In the first the people are darker than the sky. In the second the sun is near the upper right corner, and the spray shines.
+      uk: На обох фото світло йде ззаду. На першому люди темніші за небо. На другому сонце біля правого верхнього кута, і бризки сяють.
+sources:
+  - { name: "Ho, Landy and Maloney 2006: direction of light and perceived roughness (summary read)", url: "https://europepmc.org/article/PMC/PMC2761220" }
+  - { name: "Roelofs and others 2022: lighting, exposure and rated attractiveness (summary read)", url: "https://europepmc.org/article/MED/34919069" }
+  - { name: "Chen, Chen and Tyler 2013: side light and the perceived depth of faces (summary read)", url: "https://europepmc.org/article/MED/23457484" }
+  - { name: "SLR Lounge: common patterns of portrait light", url: "https://www.slrlounge.com/workshop/5-common-key-light-patterns/" }
+  - { name: "Backlighting, Wikipedia", url: "https://en.wikipedia.org/wiki/Backlighting_(lighting_design)" }

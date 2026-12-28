@@ -1,0 +1,63 @@
+title: { en: What the lens adds, uk: Що додає об’єктив }
+summary:
+  en: A lens can bend straight lines, darken corners, add coloured edges or flare. Corrections remove some of it and can cost detail or add noise.
+  uk: Об’єктив може викривляти прямі лінії, затемнювати кути, додавати кольорові контури чи відблиски. Корекції прибирають частину цього, але можуть забрати трохи деталей або додати шум.
+cover: dolomites-venice-milan/19-sforza-courtyard
+related: [aperture, blur-and-vignette, converging-verticals, straight-lines, filters]
+figures:
+  corners:
+    kind: photo
+    image: dolomites-venice-milan/21-pride-at-the-arch
+    draw: [{ point: [0.03, 0.05] }, { point: [0.5, 0.05] }, { point: [0.97, 0.05] }]
+    caption:
+      en: "Lightness of the sky at the three points, out of 100: 80 on the left, 97 in the middle, 78 on the right. A similar drop on both sides fits a lens. The photo alone does not rule out the light in the sky, the scan of the film or later work."
+      uk: "Світлість неба в трьох точках, зі 100: 80 ліворуч, 97 посередині, 78 праворуч. Схожий спад з обох боків відповідає тому, що робить об’єктив. Саме лише фото не виключає світла в небі, сканування плівки чи пізнішої обробки."
+  bend:
+    kind: steps
+    steps:
+      - label: { en: Straight, uk: Пряма }
+        image: dolomites-venice-milan/19-sforza-courtyard
+        alt: { en: "A courtyard with a brick band across the far wall. A straight line lies along the lower edge of the band.", uk: "Двір із цегляною смугою на дальній стіні. Уздовж нижнього краю смуги лежить пряма лінія." }
+        draw: [{ line: [0.29, 0.4219, 0.77, 0.3992] }]
+        note: { en: "The edge of the brick band follows a straight line to within about 1 pixel in a photo 2800 pixels wide.", uk: "Край цегляної смуги збігається з прямою з точністю близько 1 пікселя на фото завширшки 2800 пікселів." }
+      - label: { en: Barrel, uk: Бочка }
+        image: dolomites-venice-milan/19-sforza-courtyard
+        alt: { en: "The same photo. A drawn curve starts and ends on the edge of the brick band and rises above it in the middle.", uk: "Те саме фото. Проведена крива починається і закінчується на краю цегляної смуги, а посередині піднімається над ним." }
+        draw: [{ path: [[0.29, 0.4219], [0.33, 0.4093], [0.37, 0.3987], [0.41, 0.3900], [0.45, 0.3832], [0.49, 0.3784], [0.53, 0.3755], [0.57, 0.3746], [0.61, 0.3757], [0.65, 0.3786], [0.69, 0.3835], [0.73, 0.3904], [0.77, 0.3992]] }]
+        note: { en: "Barrel distortion would bend a line outwards, away from the middle of the frame.", uk: "Бочкоподібна дисторсія вигнула б лінію назовні, від середини кадру." }
+      - label: { en: Pincushion, uk: Подушка }
+        image: dolomites-venice-milan/19-sforza-courtyard
+        alt: { en: "The same photo. A drawn curve starts and ends on the edge of the brick band and sinks below it in the middle.", uk: "Те саме фото. Проведена крива починається і закінчується на краю цегляної смуги, а посередині опускається під нього." }
+        draw: [{ path: [[0.29, 0.4219], [0.33, 0.4307], [0.37, 0.4376], [0.41, 0.4425], [0.45, 0.4454], [0.49, 0.4465], [0.53, 0.4456], [0.57, 0.4427], [0.61, 0.4379], [0.65, 0.4311], [0.69, 0.4224], [0.73, 0.4118], [0.77, 0.3992]] }]
+        note: { en: "Pincushion distortion would bend it inwards, towards the middle.", uk: "Подушкоподібна дисторсія вигнула б її всередину, до середини." }
+    caption:
+      en: The photo is the same in all three steps. The two curves are drawings, much stronger than a usual bend. Lines near the middle of the frame show little bending, so this band is a weak test of the lens.
+      uk: Фото однакове на всіх трьох кроках. Дві криві намальовані й значно сильніші за звичайне викривлення. Лінії біля середини кадру викривляються мало, тому ця смуга погано підходить для перевірки об’єктива.
+  flare:
+    kind: steps
+    steps:
+      - label: { en: Whole photo, uk: Усе фото }
+        image: low-sun-on-the-water/12-spray-and-flare
+        alt: { en: "Low sun at the top edge, waves and a dark cliff. Three boxes mark two pale red discs over the water and part of a larger shape at the right edge.", uk: "Низьке сонце біля верхнього краю, хвилі й темна скеля. Три рамки позначають два блідо-червоні кружала над водою і частину більшої фігури біля правого краю." }
+        draw: [{ box: [0.255, 0.25, 0.15, 0.095] }, { box: [0.18, 0.37, 0.135, 0.09] }, { box: [0.895, 0.33, 0.105, 0.155] }]
+        note: { en: "The boxes mark three shapes that were not in the scene. The haze and rays around the sun are flare too.", uk: "Рамки позначають три фігури, яких у сцені не було. Імла і промені навколо сонця теж відблиски." }
+      - label: { en: Discs, uk: Кружала }
+        image: edit:lens-traits/flare-circles
+        alt: { en: "The two discs enlarged. Waves show through them, and the water inside is redder and paler.", uk: "Два кружала збільшено. Крізь них видно хвилі, а вода всередині червоніша і блідіша." }
+      - label: { en: Shape with corners, uk: Фігура з кутами }
+        image: edit:lens-traits/flare-shape
+        alt: { en: "The shape at the right edge, enlarged and made lighter. Its outline is made of short, nearly straight sides that meet at blunt corners.", uk: "Фігура біля правого краю, збільшена й освітлена. Її контур складається з коротких, майже прямих сторін, що сходяться під тупими кутами." }
+    edit: { en: "the second and third steps are cut out of the photo, and the third was also made lighter.", uk: "другий і третій кроки вирізано з фото, а третій ще й освітлено." }
+    caption:
+      en: Flare recorded by the camera, with the sun low at the top edge.
+      uk: Відблиски, які записала камера, коли сонце було низько біля верхнього краю.
+sources:
+  - { name: "Canon EOS R5 Mark II manual: lens aberration correction", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0220.html" }
+  - { name: "Nikon Z8 guide: vignette control", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_vignette_control_134.html" }
+  - { name: "OM System OM-1 Mark II manual: shading compensation", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/shading_comp_130.html" }
+  - { name: "Zeiss: depth of field and bokeh (diffraction, page 17)", url: "https://lenspire.zeiss.com/photo/app/uploads/2022/02/technical-article-depth-of-field-and-bokeh.pdf" }
+  - { name: "Distortion in optics, Wikipedia", url: "https://en.wikipedia.org/wiki/Distortion_(optics)" }
+  - { name: "Vignetting, Wikipedia", url: "https://en.wikipedia.org/wiki/Vignetting" }
+  - { name: "Chromatic aberration, Wikipedia", url: "https://en.wikipedia.org/wiki/Chromatic_aberration" }
+  - { name: "Lens flare, Wikipedia", url: "https://en.wikipedia.org/wiki/Lens_flare" }
+  - { name: "Bai and Reibman, 2017: distortions in still pictures from first-person videos, 50 people", url: "https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf" }

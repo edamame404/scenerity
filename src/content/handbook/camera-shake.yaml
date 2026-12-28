@@ -1,0 +1,59 @@
+title: { en: Steady camera, uk: Стійка камера }
+summary:
+  en: Small movements of the hands blur the whole picture. A shorter time, stabilisation or a support reduce this, each at a price.
+  uk: Дрібні рухи рук розмивають увесь знімок. Коротша витримка, стабілізація або опора зменшують це, і кожне має свою ціну.
+cover: geneva/16-fondue-burners
+related: [shutter-speed, focus-modes, burst-and-timer, iso]
+figures:
+  burners:
+    kind: steps
+    steps:
+      - label: { en: As shot, uk: Як знято }
+        image: geneva/16-fondue-burners
+        alt: { en: "Shelves with small metal burners above and stacks of coloured metal rings with cut-out cows and trees below. A box marks a part near the middle.", uk: "Полиці: вгорі маленькі металеві пальники, внизу стоси кольорових металевих кілець із вирізаними коровами й деревами. Рамкою позначено частину ближче до середини." }
+        draw: [{ box: [0.38, 0.6, 0.25, 0.25] }]
+        note: { en: "The box shows the part that is enlarged next.", uk: "Рамка показує частину, збільшену далі." }
+      - label: { en: Enlarged, uk: Збільшено }
+        image: edit:camera-shake/burners-close
+        alt: { en: "A close view of two blue rings, a yellow one and a pink one. The edges of the cut-out cows and trees are clear.", uk: "Два блакитні кільця, жовте й рожеве зблизька. Краї вирізаних корів і дерев чіткі." }
+        note: { en: "The cut edges are clear, with no double lines or trails.", uk: "Вирізані краї чіткі, без подвоєних ліній і слідів." }
+    edit: { en: "the second step is a part of the photo, cut out and enlarged.", uk: "на другому кроці вирізано й збільшено частину фото." }
+    caption:
+      en: A photo with a fairly long time, taken with a wide lens. Enlarging a part is a way to look for shake that a small picture hides.
+      uk: Фото з доволі довгою витримкою, зняте ширококутним об’єктивом. Збільшення частини допомагає знайти змаз, якого не видно на малому зображенні.
+  ways:
+    kind: steps
+    steps:
+      - label: { en: One direction, uk: В один бік }
+        image: geneva/16-fondue-burners
+        alt: { en: "The same shelves with twelve short drawn lines, all slanting the same way and of equal length.", uk: "Ті самі полиці з дванадцятьма короткими намальованими лініями, однаково нахиленими й однаково довгими." }
+        draw: [{ line: [0.100, 0.138, 0.140, 0.162] }, { line: [0.360, 0.138, 0.400, 0.162] }, { line: [0.620, 0.138, 0.660, 0.162] }, { line: [0.860, 0.138, 0.900, 0.162] }, { line: [0.100, 0.488, 0.140, 0.512] }, { line: [0.860, 0.488, 0.900, 0.512] }, { line: [0.100, 0.838, 0.140, 0.862] }, { line: [0.360, 0.838, 0.400, 0.862] }, { line: [0.620, 0.838, 0.660, 0.862] }, { line: [0.860, 0.838, 0.900, 0.862] }, { line: [0.330, 0.488, 0.370, 0.512] }, { line: [0.630, 0.488, 0.670, 0.512] }]
+        note: { en: "The camera swings a little. Every point leaves a trail in the same direction.", uk: "Камера трохи хитнулася. Кожна точка лишає слід в одному напрямку." }
+      - label: { en: Around, uk: По колу }
+        image: geneva/16-fondue-burners
+        alt: { en: "The same shelves with twelve drawn arcs around the middle of the frame. The arcs near the corners are the longest.", uk: "Ті самі полиці з дванадцятьма намальованими дугами навколо середини кадру. Дуги біля кутів найдовші." }
+        draw: [{ path: [[0.106, 0.187], [0.115, 0.163], [0.125, 0.137], [0.135, 0.115]] }, { path: [[0.366, 0.162], [0.375, 0.154], [0.385, 0.146], [0.395, 0.139]] }, { path: [[0.625, 0.137], [0.635, 0.145], [0.645, 0.155], [0.654, 0.164]] }, { path: [[0.865, 0.115], [0.875, 0.137], [0.885, 0.163], [0.894, 0.187]] }, { path: [[0.121, 0.536], [0.120, 0.513], [0.120, 0.487], [0.121, 0.464]] }, { path: [[0.879, 0.464], [0.880, 0.487], [0.880, 0.513], [0.879, 0.536]] }, { path: [[0.135, 0.885], [0.125, 0.863], [0.115, 0.837], [0.106, 0.813]] }, { path: [[0.395, 0.861], [0.385, 0.854], [0.375, 0.846], [0.366, 0.838]] }, { path: [[0.654, 0.836], [0.645, 0.845], [0.635, 0.855], [0.625, 0.863]] }, { path: [[0.894, 0.813], [0.885, 0.837], [0.875, 0.863], [0.865, 0.885]] }, { path: [[0.350, 0.514], [0.350, 0.505], [0.350, 0.495], [0.350, 0.486]] }, { path: [[0.650, 0.486], [0.650, 0.495], [0.650, 0.505], [0.650, 0.514]] }]
+        note: { en: "The camera turns like a steering wheel. The trails are short near the middle and longer at the corners.", uk: "Камера повернулася, як кермо. Біля середини сліди короткі, біля кутів довші." }
+    caption:
+      en: Drawn lines show how points would smear if the camera moved. The photo itself is unchanged and does not have these trails.
+      uk: Намальовані лінії показують, як розмазалися б точки, якби камера рухалася. Саме фото не змінено, і таких слідів на ньому немає.
+  roofs:
+    kind: pair
+    items:
+      - image: edit:camera-shake/roofs-longer
+        alt: { en: "A close view of a tiled roof with two small windows and a chimney. The tiles are smeared into one another, and the edges are soft.", uk: "Черепичний дах із двома віконцями й димарем зблизька. Черепиця розмазана й зливається, а краї м’які." }
+        label: { en: Longer time, uk: Довша витримка }
+      - image: edit:camera-shake/roofs-shorter
+        alt: { en: "The same roof, darker. Single tiles can be told apart, and the window bars have clear edges.", uk: "Той самий дах, темніший. Можна розрізнити окремі черепиці, а рами віконець мають чіткі краї." }
+        label: { en: Shorter time, uk: Коротша витримка }
+    edit: { en: "the same part was cut out of two photos; light and colour were not touched.", uk: "з двох фото вирізано ту саму частину; світло й колір не змінено." }
+    caption:
+      en: The roof stands still, so it did not smear by moving. A camera that moved during the longer time is a likely cause, but how it was held is not known. The opening, the ISO and the framing differ too, and the photo on the left is lighter.
+      uk: Дах нерухомий, тож розмазався не через власний рух. Імовірна причина в тому, що за довшої витримки зрушила камера, але як її тримали, невідомо. Діафрагма, ISO й межі кадру теж різні, а фото ліворуч світліше.
+sources:
+  - { name: "Nikon School: teaching notes on shutter speed and vibration reduction", url: "https://static.nikonusa.com/pdf/nikonschool/sat.pdf" }
+  - { name: "Fujifilm X-T3 manual: automatic shortest time, stabilisation, tripod", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_shooting/shooting_setting/index.html" }
+  - { name: "CIPA DC-X011-2014: how stabilisation is measured", url: "https://www.cipa.jp/image-stabilization/documents_e/DC-X011-2014_E.pdf" }
+  - { name: "Nikon Z6III manual: vibration reduction", url: "https://onlinemanual.nikonimglib.com/z6III/en/psm_vibration_reduction_159.html" }
+  - { name: "Sony A7 IV help guide: SteadyShot and tripods", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
+  - { name: "OM System OM-1 Mark II manual: image stabiliser", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/image_stabilizer_119.html" }

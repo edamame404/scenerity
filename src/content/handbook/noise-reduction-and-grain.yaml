@@ -1,0 +1,54 @@
+title: { en: Noise and grain, uk: Шум і зерно }
+summary:
+  en: Smoothing noise also smooths fine texture. Grain can be added on purpose, and it hides some flaws.
+  uk: Згладжування шуму згладжує і дрібну фактуру. Зерно можна додати навмисно, і воно приховує деякі вади.
+cover: geneva/13-sparrows-on-a-plate
+related: [iso, sharpening, in-camera-look, editing-order]
+figures:
+  smoothing:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: edit:noise-reduction-and-grain/sparrows-plain
+        alt: { en: "A detail of the photo: sparrows on a white plate. Feathers and crumbs are clear, and the grey counter has a fine speckle.", uk: "Деталь фото: горобці на білій тарілці. Пір’я й крихти чіткі, а на сірій стільниці видно дрібні цятки." }
+        note: { en: "Look at the grey counter for specks and at the wings for feathers.", uk: "Цятки шукайте на сірій стільниці, а пір’я на крилах." }
+      - label: { en: Some smoothing, uk: Трохи згладжено }
+        image: edit:noise-reduction-and-grain/sparrows-smoother
+        alt: { en: "The same sparrows a little softer. The counter is even, and the lines between the feathers are weaker.", uk: "Ті самі горобці, трохи м’якші. Стільниця рівна, а лінії між пір’їнами слабші." }
+        note: { en: "The counter is even. The thinnest lines in the feathers have weakened along with the specks.", uk: "Стільниця рівна. Разом із цятками послабшали й найтонші лінії в пір’ї." }
+      - label: { en: Much smoothing, uk: Сильно згладжено }
+        image: edit:noise-reduction-and-grain/sparrows-smoothest
+        alt: { en: "The same sparrows strongly smoothed. The feathers have turned into brown patches, and the crumbs are soft dots.", uk: "Ті самі горобці, сильно згладжені. Пір’я перетворилося на коричневі плями, а крихти на м’які крапки." }
+        note: { en: "Feathers turn into patches, and the crumbs lose their shape.", uk: "Пір’я стає плямами, а крихти втрачають форму." }
+    edit: { en: "a detail was cut out, and the whole of it was blurred a little, then more.", uk: "вирізано деталь і всю її розмито, спершу трохи, потім сильніше." }
+    caption:
+      en: An imitation of noise reduction with plain blur. Real tools try to keep the edges, so they lose less at the same smoothness, and the exchange is of the same kind.
+      uk: Імітація шумозаглушення звичайним розмиттям. Справжні інструменти намагаються зберегти контури, тож за такої самої гладкості втрачають менше, але обмін той самий.
+  strong:
+    kind: pair
+    items:
+      - image: lviv/23-green-blur
+        label: { en: The whole photo, uk: Усе фото }
+        draw: [{ box: [0.05, 0.05, 0.25, 0.25] }]
+      - image: edit:noise-reduction-and-grain/green-close
+        label: { en: The marked part, uk: Позначена частина }
+        alt: { en: "The marked part enlarged. Dense specks of blue, green and yellow cover the soft border between sky and hill.", uk: "Збільшена позначена частина. Густі сині, зелені й жовті цятки вкривають м’яку межу між небом і пагорбом." }
+    edit: { en: "the marked part was cut out.", uk: "вирізано позначену частину." }
+    caption:
+      en: A photo with strong visible grain. From afar the specks merge into green and blue, and up close they differ in both lightness and colour.
+      uk: Фото з дуже помітним зерном. Здалеку цятки зливаються в зелене й синє, а зблизька різняться і світлістю, і кольором.
+  added:
+    kind: compare
+    before: { image: rome/33-castor-columns-blue, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:noise-reduction-and-grain/columns-grain", alt: { en: "The same three columns with added grain. The specks are easy to see in the blue sky and harder to pick out on the weathered stone.", uk: "Ті самі три колони з доданим зерном. На блакитному небі цятки добре видно, а на вивітреному камені їх важче розгледіти." }, label: { en: Grain added, uk: Зерно додано } }
+    edit: { en: "random specks were added to the lightness of the whole photo, equally strong everywhere.", uk: "до світлості всього фото додано випадкові цятки, усюди однаково сильні." }
+    caption:
+      en: The same grain everywhere. It shows clearly in the smooth sky and in the dark underside of the beam, and it is harder to pick out on the rough stone.
+      uk: Зерно всюди однакове. Його добре видно на гладкому небі й на темному споді балки, а на шорсткому камені розгледіти важче.
+sources:
+  - { name: "darktable manual: denoise (profiled)", url: "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/denoise-profiled/" }
+  - { name: "darktable manual: grain", url: "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/grain/" }
+  - { name: "Liang and others 2022: denoising networks that invent detail (abstract read)", url: "https://infoscience.epfl.ch/record/291129" }
+  - { name: "Kurihara and others 2011: noise and sharpness (abstract read)", url: "https://doi.org/10.2352/j.imagingsci.technol.2011.55.3.030504" }
+  - { name: "Analysis of User Preferences for Film Grain Noise, Electronic Imaging 2024 (abstract read)", url: "https://doi.org/10.2352/ei.2024.36.11.hvei-230" }
+  - { name: "World Press Photo: what counts as manipulation", url: "https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation" }

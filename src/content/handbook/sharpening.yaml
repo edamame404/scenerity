@@ -1,0 +1,57 @@
+title: { en: "Sharpening, clarity and haze", uk: "Різкість, чіткість і серпанок" }
+summary:
+  en: Sharpening adds contrast along edges. It makes detail easier to see, brings noise forward and cannot restore a missed focus.
+  uk: Підвищення різкості додає контрасту вздовж контурів. Деталі видно краще, шум стає помітнішим, а втрачений фокус так не повернути.
+cover: geneva/03-swan-by-the-wall
+related: [in-camera-look, noise-reduction-and-grain, export, camera-shake, editing-order]
+figures:
+  swan:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: edit:sharpening/swan-plain
+        alt: { en: "A detail of the photo: a white swan on dark water in front of a dark wall. The edges are soft, and the specks on the wall are faint.", uk: "Деталь фото: білий лебідь на темній воді перед темною стіною. Контури м’які, а цятки на стіні ледь помітні." }
+        note: { en: "The detail with nothing added.", uk: "Деталь, до якої нічого не додано." }
+      - label: { en: Thin and moderate, uk: Тонко й помірно }
+        image: edit:sharpening/swan-fine
+        alt: { en: "The same swan with moderate sharpening along thin edges. The ripples are crisper, and fine specks show on the wall and the feathers.", uk: "Той самий лебідь із помірною різкістю вздовж тонких контурів. Брижі чіткіші, а на стіні й пір’ї видно дрібні цятки." }
+        note: { en: "Ripples and feathers are crisper. Fine specks begin to show on the wall.", uk: "Брижі й пір’я чіткіші. На стіні починають проступати дрібні цятки." }
+      - label: { en: Thin and strong, uk: Тонко й сильно }
+        image: edit:sharpening/swan-strong
+        alt: { en: "The same swan with strong sharpening. The wall and the body are covered with coarse specks, and a bright line runs along the edge of the neck.", uk: "Той самий лебідь із сильною різкістю. Стіна й тіло вкриті грубими цятками, а вздовж краю шиї йде світла лінія." }
+        note: { en: "Specks cover the wall and the body, and a bright line runs along the neck (halo).", uk: "Цятки вкривають стіну й тіло, а вздовж шиї йде світла лінія (ореол)." }
+      - label: { en: Wide, uk: Широко }
+        image: edit:sharpening/swan-wide
+        alt: { en: "The same swan with contrast added over a wide area around the edges. The body is whiter, with less shading, and the dark area beside the head is darker still.", uk: "Той самий лебідь із контрастом, доданим на широкій смузі біля контурів. Тіло біліше, півтонів на ньому менше, а темне місце біля голови ще темніше." }
+        note: { en: "The change reaches far from the edge, as with a clarity slider. The body loses some of its shading, and the dark area near the head gets darker.", uk: "Зміна сягає далеко від контуру, як у повзунка чіткості. Частина півтонів на тілі зникає, а темне місце біля голови темнішає." }
+    edit: { en: "a detail was cut out and contrast was added along its edges, with a different strength and width each time.", uk: "вирізано деталь і додано контраст уздовж її контурів, щоразу з іншою силою й шириною." }
+    caption:
+      en: One detail with three kinds of sharpening. The last one is a simple imitation of a clarity slider.
+      uk: Одна деталь із трьома видами різкості. Останній є простою імітацією повзунка чіткості.
+  valley:
+    kind: compare
+    before: { image: tuscany/20-valley-view, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:sharpening/valley-more-contrast", alt: { en: "The same valley with more contrast. The mountains stand out from the sky, the trees on the right are nearly black, and most of the sky has turned pure white.", uk: "Та сама долина з більшим контрастом. Гори відділяються від неба, дерева праворуч майже чорні, а більша частина неба стала чисто білою." }, label: { en: More contrast, uk: Більше контрасту } }
+    edit: { en: "the contrast of the whole photo was raised around a light tone.", uk: "контраст усього фото підвищено навколо світлого тону." }
+    caption:
+      en: An imitation of haze removal with plain contrast. A dehaze tool works out where the haze is, and this edit treats every part alike. The trees on the right lose detail in the dark, and most of the sky loses its tones.
+      uk: Імітація усунення серпанку звичайним контрастом. Спеціальний інструмент визначає, де саме серпанок, а ця зміна діє всюди однаково. Дерева праворуч втрачають деталі в темряві, а більша частина неба втрачає тони.
+  focus:
+    kind: pair
+    items:
+      - image: shot:steamer-out-of-focus
+        label: { en: Out of focus, uk: Не у фокусі }
+        alt: { en: "A white steamer with a yellow and black funnel, completely out of focus. Masts, windows and ropes are soft patches.", uk: "Білий пароплав із жовто-чорною трубою, зовсім не у фокусі. Щогли, вікна й канати стали м’якими плямами." }
+      - image: edit:sharpening/steamer-sharpened
+        label: { en: Sharpened, uk: Додано різкості }
+        alt: { en: "The same steamer after strong sharpening. The funnel and the windows have harder borders, specks show in the sky, and masts and ropes are still wide soft bands.", uk: "Той самий пароплав після сильного підвищення різкості. Краї труби й вікон жорсткіші, на небі видно цятки, а щогли й канати так і лишилися широкими м’якими смугами." }
+    edit: { en: "the second version of the whole photo was sharpened strongly and widely.", uk: "у другій версії різкість усього фото підвищено сильно й широко." }
+    caption:
+      en: A photo that came out of the camera out of focus. Sharpening makes the borders of the patches harder and brings specks into the sky. The thin lines of the masts and ropes do not come back.
+      uk: Фото, яке вийшло з камери не у фокусі. Після підвищення різкості краї плям жорсткіші, а на небі проступають цятки. Тонкі лінії щогл і канатів не повертаються.
+sources:
+  - { name: "darktable manual: sharpen (radius, amount, threshold)", url: "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/sharpen/" }
+  - { name: "darktable manual: haze removal", url: "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/haze-removal/" }
+  - { name: "darktable manual: diffuse or sharpen (lens deblur)", url: "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/diffuse/" }
+  - { name: "Canon EOS R5 Mark II manual: sharpness in picture styles", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0120.html" }
+  - { name: "Trentacoste, Mantiuk, Heidrich and Dufrot 2012: when halos become a flaw, 15 people", url: "https://www.cl.cam.ac.uk/~rkm38/pdfs/trentacoste12countershading.pdf" }

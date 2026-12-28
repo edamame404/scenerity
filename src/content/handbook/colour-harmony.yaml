@@ -1,0 +1,54 @@
+title: { en: Colours together, uk: Кольори разом }
+summary:
+  en: Some photos hold one colour, some hold neighbours, and some set far-apart colours against each other. This article shows how to read them on a colour wheel, and where studies disagree about harmony.
+  uk: На одних фото один колір, на інших сусідні, а десь зустрічаються далекі один від одного. Ця стаття показує, як читати їх за колірним колом і в чому дослідження гармонії розходяться.
+cover: barcelona/43-mourning-statue
+related: [colour-accents, colour-sliders, black-and-white, light-and-dark, white-balance]
+figures:
+  close:
+    kind: pair
+    items:
+      - image: barcelona/03-orange-lamp
+        label: { en: One colour, uk: Один колір }
+        note: { en: "Nine tenths of the coloured area lies within about 7 degrees of the wheel.", uk: "Дев’ять десятих кольорової площі вміщається приблизно в 7 градусів кола." }
+      - image: barcelona/31-red-room
+        label: { en: Neighbours, uk: Сусідні кольори }
+        note: { en: "Red, orange and yellow. Nine tenths of the coloured area lies within about 34 degrees.", uk: "Червоний, помаранчевий і жовтий. Дев’ять десятих кольорової площі вміщається приблизно в 34 градуси." }
+    caption:
+      en: A narrow and a wider piece of the wheel. The degrees were measured on the published photos, on the wheel used by screens, and rounded.
+      uk: Вузька й ширша частина кола. Градуси виміряно на опублікованих фото за колом, яким користуються екрани, і заокруглено.
+  three:
+    kind: photo
+    image: barcelona/43-mourning-statue
+    draw: [{ point: [0.277, 0.75] }, { point: [0.459, 0.15] }, { point: [0.85, 0.25] }]
+    alt: { en: "A pale stone statue among pink flowers and green pointed leaves under a blue sky. Three points are marked: on a pink flower at the lower left, on a tall leaf above the statue and on the sky at the right.", uk: "Світла кам’яна статуя серед рожевих квітів і гострого зеленого листя під синім небом. Позначено три точки: на рожевій квітці ліворуч унизу, на високому листку над статуєю та на небі праворуч." }
+    caption:
+      en: Pink, green and blue. At the marked points they sit near 344, 135 and 204 degrees, so green and blue are closer to each other than either is to pink. A strict three-colour scheme would have equal gaps of 120.
+      uk: Рожевий, зелений і синій. У позначених точках це приблизно 344, 135 і 204 градуси, тож зелений і синій ближчі один до одного, ніж кожен із них до рожевого. У строгій схемі з трьох кольорів проміжки були б однакові, по 120.
+  strength:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/27-net-and-rope
+        alt: { en: "A dark red rope hangs across a green net under a grey sky.", uk: "Темно-червона мотузка перетинає зелену сітку під сірим небом." }
+        note: { en: "Red against green. The rope is easy to follow across the net.", uk: "Червоне на зеленому. Мотузку легко простежити через усю сітку." }
+      - label: { en: Half the colour, uk: Удвічі менше кольору }
+        image: edit:colour-harmony/net-half-colour
+        alt: { en: "The same view with half the colour. The rope is brownish red and the net a greyish green.", uk: "Той самий кадр, де кольору вдвічі менше. Мотузка бурувато-червона, сітка сірувато-зелена." }
+        note: { en: "The same two colours, both closer to grey.", uk: "Ті самі два кольори, обидва ближчі до сірого." }
+      - label: { en: No colour, uk: Без кольору }
+        image: edit:colour-harmony/net-no-colour
+        alt: { en: "The same view in greys. The rope is dark grey and partly blends into the dark net at the top.", uk: "Той самий кадр у сірих тонах. Мотузка темно-сіра й угорі частково зливається з темною сіткою." }
+        note: { en: "Over the pale part of the net the rope stays clear. Near the top it blends into the dark mesh.", uk: "На світлій частині сітки мотузку добре видно. Угорі вона зливається з темним плетивом." }
+    edit: { en: "only the strength of the colours was reduced, by half and then to zero.", uk: "зменшено лише силу кольорів, спершу вдвічі, а потім до нуля." }
+    caption:
+      en: Red and green with three strengths of colour. The lightness was left as it was.
+      uk: Червоне й зелене з трьома рівнями сили кольору. Світлість лишилася такою, як була.
+sources:
+  - { name: "Schloss and Palmer 2011: colour pairs, preference and harmony, 48 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488" }
+  - { name: "Forni, Darmon and Benzaquen 2026, iScience: colour pairs and landscape pictures, 346 responses (authors’ open copy)", url: "https://arxiv.org/html/2508.15777v3" }
+  - { name: "Palmer, Schloss and Heinemann: colours for album covers (summary on the laboratory’s site)", url: "https://palmerlab.berkeley.edu/Harmony.html" }
+  - { name: "Nishiyama and others 2011: colour harmony and people’s scores for photographs (abstract)", url: "https://mlanthology.org/cvpr/2011/nishiyama2011cvpr-aesthetic/" }
+  - { name: "Naturalness and aesthetics of colors, 2021: paintings and natural scenes with turned colours (abstract)", url: "https://doi.org/10.1016/j.visres.2021.03.010" }
+  - { name: "Harmony (color), Wikipedia: schemes and colour wheels", url: "https://en.wikipedia.org/wiki/Harmony_(color)" }
+  - { name: "Complementary colors, Wikipedia: opposite pairs on two wheels", url: "https://en.wikipedia.org/wiki/Complementary_colors" }

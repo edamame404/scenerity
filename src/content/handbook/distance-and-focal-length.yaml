@@ -1,0 +1,58 @@
+title: { en: Distance and focal length, uk: Відстань і фокусна відстань }
+summary:
+  en: Zooming changes how much of the scene fits in the frame. Walking changes how large near and far things look beside each other.
+  uk: Зум змінює, яка частина сцени потрапляє в кадр. А коли підійти чи відійти, змінюється співвідношення розмірів близьких і далеких речей.
+cover: geneva/04-three-swans
+related: [vanishing-points, subject-size, camera-height, depth-of-field, camera-shake]
+figures:
+  views:
+    kind: steps
+    steps:
+      - label: { en: "18 mm, as shot", uk: "18 мм, як знято" }
+        image: geneva/01-swan-preening
+        alt: { en: "The whole photo. A white swan on green water in the lower left part, a bridge and a row of city buildings along the top.", uk: "Усе фото. Білий лебідь на зеленій воді в нижній лівій частині, угорі міст і ряд міських будівель." }
+        note: { en: "About 66 degrees from side to side.", uk: "Приблизно 66 градусів від краю до краю." }
+      - label: { en: "28 mm", uk: "28 мм" }
+        image: geneva/01-swan-preening
+        alt: { en: "The same photo with a frame marked around the swan, about two thirds as wide. The bridge and the buildings are shaded.", uk: "Те саме фото з рамкою навколо лебедя, завширшки близько двох третин кадру. Міст і будівлі затемнено." }
+        draw: [{ window: [0.05, 0.35, 0.6429, 0.6429] }]
+        note: { en: "Keeps 41 percent of the picture.", uk: "Лишається 41 відсоток знімка." }
+      - label: { en: "35 mm", uk: "35 мм" }
+        image: geneva/01-swan-preening
+        alt: { en: "The same photo with a smaller frame around the swan, about half as wide as the photo. Only water is left around the bird.", uk: "Те саме фото з меншою рамкою навколо лебедя, завширшки близько половини кадру. Навколо птаха лишилася тільки вода." }
+        draw: [{ window: [0.09, 0.48, 0.5143, 0.5143] }]
+        note: { en: "Keeps 26 percent.", uk: "Лишається 26 відсотків." }
+      - label: { en: "55 mm", uk: "55 мм" }
+        image: geneva/01-swan-preening
+        alt: { en: "The same photo with a small frame close around the swan, about a third as wide as the photo.", uk: "Те саме фото з малою рамкою впритул навколо лебедя, завширшки близько третини кадру." }
+        draw: [{ window: [0.18, 0.655, 0.3273, 0.3273] }]
+        note: { en: "Keeps 11 percent. About 24 degrees from side to side.", uk: "Лишається 11 відсотків. Приблизно 24 градуси від краю до краю." }
+    caption:
+      en: The frames are calculated. They show roughly what a longer lens would take in from the same place, on the same camera.
+      uk: Рамки обчислено. Вони показують, скільки приблизно охопив би довший об’єктив із того самого місця на тій самій камері.
+  rooftops:
+    kind: pair
+    items:
+      - image: shot:rooftops-wide
+        draw: [{ box: [0.27, 0.24, 0.325, 0.325] }, { line: [0.3034, 0.5055, 0.3442, 0.5072] }, { line: [0.4346, 0.4957, 0.4559, 0.4957] }]
+        label: { en: "Zoomed out, as shot", uk: "Без наближення, як знято" }
+      - image: shot:rooftops-zoomed-in
+        draw: [{ line: [0.1133, 0.8221, 0.2348, 0.8262] }, { line: [0.5072, 0.7889, 0.5724, 0.7889] }]
+        label: { en: "Zoomed in, as shot", uk: "З наближенням, як знято" }
+    caption:
+      en: Two photos from the same place. The box shows roughly what the second one takes in. The marked roof of the near dormer window is a little under twice as wide as the marked edge of the turret behind it, in both photos. The camera also points in a slightly different direction, and the clouds have moved.
+      uk: Два фото з одного місця. Рамка показує, що приблизно охоплює друге. Позначений дашок ближнього мансардного вікна трохи менш ніж удвічі ширший за позначений край вежки позаду, і так на обох фото. Камера також дивиться трохи в інший бік, а хмари змістилися.
+  harbour:
+    kind: photo
+    image: geneva/24-harbour-under-clouds
+    caption:
+      en: The view here is as narrow as in the last step of the swan above. The boats, the row of buildings and the snowy mountain look stacked one behind the other. The frame holds a narrow slice of the view, and the wide surroundings that would show the distances are left out.
+      uk: Огляд тут такий самий вузький, як на останньому кроці з лебедем вище. Човни, ряд будівель і засніжена гора ніби складені одне за одним. У кадрі лише вузька частина краєвиду, а широкого довкілля, яке показало б відстані, не видно.
+sources:
+  - { name: "Perspective distortion, Wikipedia", url: "https://en.wikipedia.org/wiki/Perspective_distortion" }
+  - { name: "Angle of view (photography), Wikipedia", url: "https://en.wikipedia.org/wiki/Angle_of_view_(photography)" }
+  - { name: "Perspective (graphical), Wikipedia: size and distance, stretched spheres", url: "https://en.wikipedia.org/wiki/Perspective_(graphical)" }
+  - { name: "Bryan, Perona and Adolphs 2012, PLOS ONE: faces photographed from near and far", url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301" }
+  - { name: "Třebický and colleagues 2016, PLOS ONE: portraits at 50, 85 and 105 mm", url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313" }
+  - { name: "Cooper and colleagues 2012: news release on focal length and viewing distance", url: "https://www.eurekalert.org/news-releases/730270" }
+  - { name: "Cooper and Banks 2018: letter on selfies and viewing distance, with a reply", url: "https://escholarship.org/uc/item/0g40g8j8" }

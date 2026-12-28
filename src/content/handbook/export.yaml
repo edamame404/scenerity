@@ -1,0 +1,45 @@
+title: { en: Saving for a screen or for print, uk: Збереження для екрана чи друку }
+summary:
+  en: A smaller file opens faster and loses detail. A screen and a print need different sizes, sharpness and colour.
+  uk: Менший файл відкривається швидше, але втрачає деталі. Для екрана й для друку потрібні різні розмір, різкість і колір.
+cover: malaga/09-palm-frond
+related: [colour-space, sharpening, raw-and-jpeg, photo-data, cropping]
+figures:
+  size:
+    kind: compare
+    before: { image: "edit:export/leaf-detail", alt: { en: "A detail of a palm leaf in front of a stone wall. Thin lines run along the green blades, and fine grain shows on the wall.", uk: "Деталь пальмового листка на тлі кам’яної стіни. Уздовж зелених смуг листка йдуть тонкі лінії, на стіні видно дрібне зерно." }, label: { en: Full size, uk: Повний розмір } }
+    after: { image: "edit:export/leaf-detail-small", alt: { en: "The same detail made softer. The thin lines inside the blades and the grain on the wall are gone, and the outlines of the blades remain.", uk: "Та сама деталь, зроблена м’якшою. Тонких ліній на листку й зерна на стіні вже немає, а обриси листка лишилися." }, label: { en: Small copy enlarged, uk: Збільшена мала копія } }
+    edit: { en: "a detail was cut out, and the second version was blurred slightly.", uk: "вирізано деталь, а другий варіант трохи розмито." }
+    caption:
+      en: An imitation of a copy with a quarter of the pixels across, enlarged again. The amount of blur was matched to such a copy. The outlines stay, and the thin lines on the leaf disappear.
+      uk: Імітація копії, яка має вчетверо менше пікселів завширшки і знову збільшена. Силу розмиття підібрано за такою копією. Обриси лишаються, а тонкі лінії на листку зникають.
+  weight:
+    kind: pair
+    items:
+      - image: cote-d-azur/30-palm-leaf
+        label: { en: "478 KB", uk: "478 КБ" }
+        note: { en: "Many thin edges and grain.", uk: "Багато тонких контурів і зерно." }
+      - image: cote-d-azur/28-catamaran-slit
+        label: { en: "146 KB", uk: "146 КБ" }
+        note: { en: "Large dark areas with little detail.", uk: "Великі темні ділянки, де мало деталей." }
+    caption:
+      en: Both photos measure 1818 by 1228 pixels. The numbers show the size of a test JPEG made from each published photo, with the same program at quality 80.
+      uk: Обидва фото мають 1818 на 1228 пікселів. Числа показують розмір пробного JPEG, зробленого з кожного опублікованого фото тією самою програмою з якістю 80.
+  darker:
+    kind: compare
+    before: { image: cote-d-azur/30-palm-leaf, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:export/leaf-darker", alt: { en: "The same palm leaf with half the light. The green is duller, and the bushes on the right sink into the dark.", uk: "Той самий пальмовий листок, удвічі темніший. Зелений колір тьмяніший, а кущі праворуч тонуть у темряві." }, label: { en: Darker, uk: Темніше } }
+    edit: { en: "the whole photo was darkened by one stop, which is half the light.", uk: "усе фото затемнено на один ступінь, тобто світла вдвічі менше." }
+    caption:
+      en: An imitation of a print that comes out darker than the screen. How large the difference is depends on the screen, the paper and the light in the room.
+      uk: Імітація відбитка, який вийшов темнішим, ніж на екрані. Наскільки велика різниця, залежить від екрана, паперу і світла в кімнаті.
+sources:
+  - { name: "darktable manual: export (size, quality, dpi, location)", url: "https://docs.darktable.org/usermanual/5.8/en/module-reference/utility-modules/shared/export/" }
+  - { name: "darktable manual: display profile", url: "https://docs.darktable.org/usermanual/5.8/en/special-topics/color-management/display-profile/" }
+  - { name: "MDN: image file types", url: "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types" }
+  - { name: "PermaJet: sharpening for inkjet prints", url: "https://www.permajet.com/?p=211097" }
+  - { name: "Imaging Resource: screen brightness and prints", url: "https://www.imaging-resource.com/articles/the-keys-to-perfect-prints-monitor-calibration-and-color-profiles" }
+  - { name: "Apple: share photos and videos on iPhone", url: "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios" }
+  - { name: "Apple: sharing a photo without its location", url: "https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web" }
+  - { name: "MCL-JCI: a test of JPEG quality with more than 150 people", url: "https://mcl.usc.edu/mcl-jci-dataset" }
+  - { name: "Jin and others 2016: how many steps of JPEG quality people see, 50 pictures", url: "https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf" }

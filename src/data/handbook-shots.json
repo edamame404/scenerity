@@ -1,0 +1,622 @@
+{
+	"bare-tree-with-coloured-shapes": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/9",
+		"shutter": "1/52",
+		"iso": 320,
+		"focal": "27.7",
+		"focal35": 42,
+		"compensation": 0.3,
+		"full": true
+	},
+	"city-under-cloud-high-horizon": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/56",
+		"iso": 500,
+		"focal": "37.4",
+		"focal35": 56,
+		"compensation": 0.3,
+		"full": true
+	},
+	"city-under-cloud-low-horizon": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/56",
+		"iso": 320,
+		"focal": "37.4",
+		"focal35": 56,
+		"compensation": 0.3,
+		"full": true
+	},
+	"city-under-cloud-middle-horizon": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/56",
+		"iso": 320,
+		"focal": "37.4",
+		"focal35": 56,
+		"compensation": 0.3,
+		"full": true
+	},
+	"forest-below-the-tower": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/8",
+		"shutter": "1/26",
+		"iso": 800,
+		"focal": "18",
+		"focal35": 27,
+		"compensation": 0.3,
+		"full": true
+	},
+	"gull-leaving-the-frame": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/8",
+		"shutter": "1/170",
+		"iso": 160,
+		"focal": "55",
+		"focal35": 83,
+		"compensation": 0.3,
+		"full": true
+	},
+	"gull-leaving-the-sign": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/8",
+		"shutter": "1/170",
+		"iso": 160,
+		"focal": "55",
+		"focal35": 83,
+		"compensation": 0.3,
+		"full": true
+	},
+	"gull-on-the-sign": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/10",
+		"shutter": "1/160",
+		"iso": 320,
+		"focal": "55",
+		"focal35": 83,
+		"full": true
+	},
+	"lunch-tray-harder-tones": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/2.8",
+		"shutter": "1/8000",
+		"iso": 3200,
+		"focal": "18",
+		"focal35": 27,
+		"compensation": 0.7,
+		"full": true
+	},
+	"lunch-tray-softer-tones": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/2.8",
+		"shutter": "1/8000",
+		"iso": 3200,
+		"focal": "18",
+		"focal35": 27,
+		"compensation": 0.7,
+		"full": true
+	},
+	"map-in-the-garden-larger-opening": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/4",
+		"shutter": "1/180",
+		"iso": 320,
+		"focal": "18",
+		"focal35": 27,
+		"compensation": 0.3,
+		"full": true
+	},
+	"map-in-the-garden-smaller-opening": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/10",
+		"shutter": "1/26",
+		"iso": 400,
+		"focal": "18",
+		"focal35": 27,
+		"compensation": 0.3,
+		"full": true
+	},
+	"net-raw-high-number": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/9",
+		"shutter": "1/80",
+		"iso": 160,
+		"focal": "48.4",
+		"focal35": 73,
+		"full": true,
+		"raw": true
+	},
+	"net-raw-highest-number": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/9",
+		"shutter": "1/80",
+		"iso": 160,
+		"focal": "48.4",
+		"focal35": 73,
+		"full": true,
+		"raw": true
+	},
+	"net-raw-low-number": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/9",
+		"shutter": "1/80",
+		"iso": 160,
+		"focal": "48.4",
+		"focal35": 73,
+		"full": true,
+		"raw": true
+	},
+	"net-raw-lowest-number": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/9",
+		"shutter": "1/80",
+		"iso": 160,
+		"focal": "48.4",
+		"focal35": 73,
+		"full": true,
+		"raw": true
+	},
+	"old-roofs-long-time": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/9",
+		"shutter": "1",
+		"iso": 160,
+		"focal": "18.8",
+		"focal35": 28,
+		"compensation": 0.3,
+		"full": true
+	},
+	"old-roofs-short-time": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/26",
+		"iso": 2500,
+		"focal": "18",
+		"focal35": 27,
+		"full": true
+	},
+	"old-roofs-very-light": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/7.1",
+		"shutter": "1",
+		"iso": 160,
+		"focal": "21.4",
+		"focal35": 32,
+		"compensation": 0.3,
+		"full": true
+	},
+	"pale-house-raw-as-recorded": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/90",
+		"iso": 320,
+		"focal": "55",
+		"focal35": 83,
+		"compensation": 0.3,
+		"full": true,
+		"raw": true
+	},
+	"pale-house-raw-cooler": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/90",
+		"iso": 320,
+		"focal": "55",
+		"focal35": 83,
+		"compensation": 0.3,
+		"full": true,
+		"raw": true
+	},
+	"pale-house-raw-warmer": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/90",
+		"iso": 320,
+		"focal": "55",
+		"focal35": 83,
+		"compensation": 0.3,
+		"full": true,
+		"raw": true
+	},
+	"park-goals-higher-iso": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/52",
+		"iso": 800,
+		"focal": "34.3",
+		"focal35": 51,
+		"full": true
+	},
+	"park-goals-lower-iso": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/52",
+		"iso": 400,
+		"focal": "34.3",
+		"focal35": 51,
+		"full": true
+	},
+	"park-goals-stronger-colour": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/28",
+		"iso": 320,
+		"focal": "18",
+		"focal35": 27,
+		"compensation": 0.3,
+		"full": true
+	},
+	"park-goals-weaker-colour": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/28",
+		"iso": 320,
+		"focal": "18",
+		"focal35": 27,
+		"compensation": 0.3,
+		"full": true
+	},
+	"pink-blossom-and-thorns": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/10",
+		"shutter": "1/140",
+		"iso": 320,
+		"focal": "55",
+		"focal35": 83,
+		"compensation": 0.3,
+		"full": true
+	},
+	"plate-from-the-side": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/4",
+		"shutter": "1/8000",
+		"iso": 3200,
+		"focal": "18",
+		"focal35": 27,
+		"compensation": 0.7,
+		"full": true
+	},
+	"pond-longer-time": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/10",
+		"shutter": "1/4",
+		"iso": 3200,
+		"focal": "39",
+		"focal35": 59,
+		"full": true
+	},
+	"pond-middle-time": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/10",
+		"shutter": "1/13",
+		"iso": 3200,
+		"focal": "39",
+		"focal35": 59,
+		"full": true
+	},
+	"pond-shorter-time": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/10",
+		"shutter": "1/20",
+		"iso": 3200,
+		"focal": "39",
+		"focal35": 59,
+		"full": true
+	},
+	"prickly-pears-wide": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/9",
+		"shutter": "1/26",
+		"iso": 160,
+		"focal": "18",
+		"focal35": 27,
+		"compensation": -0.3,
+		"full": true
+	},
+	"prickly-pears-zoomed-in": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/9",
+		"shutter": "1/80",
+		"iso": 500,
+		"focal": "55",
+		"focal35": 83,
+		"compensation": -0.3,
+		"full": true
+	},
+	"roofs-raw-as-recorded": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/28",
+		"iso": 2500,
+		"focal": "18",
+		"focal35": 27,
+		"full": true,
+		"raw": true
+	},
+	"roofs-raw-cooler": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/28",
+		"iso": 2500,
+		"focal": "18",
+		"focal35": 27,
+		"full": true,
+		"raw": true
+	},
+	"roofs-raw-greener": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/28",
+		"iso": 2500,
+		"focal": "18",
+		"focal35": 27,
+		"full": true,
+		"raw": true
+	},
+	"roofs-raw-pinker": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/28",
+		"iso": 2500,
+		"focal": "18",
+		"focal35": 27,
+		"full": true,
+		"raw": true
+	},
+	"roofs-raw-warmer": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/28",
+		"iso": 2500,
+		"focal": "18",
+		"focal35": 27,
+		"full": true,
+		"raw": true
+	},
+	"rooftops-wide": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/26",
+		"iso": 3200,
+		"focal": "18",
+		"focal35": 27,
+		"full": true
+	},
+	"rooftops-zoomed-in": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/11",
+		"shutter": "1/25",
+		"iso": 3200,
+		"focal": "55",
+		"focal35": 83,
+		"full": true
+	},
+	"steamer-in-focus": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/10",
+		"shutter": "1/80",
+		"iso": 400,
+		"focal": "55",
+		"focal35": 83,
+		"compensation": 0.7,
+		"full": true
+	},
+	"steamer-out-of-focus": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/10",
+		"shutter": "1/80",
+		"iso": 400,
+		"focal": "55",
+		"focal35": 83,
+		"compensation": 0.7,
+		"full": true
+	},
+	"swan-preening-dark": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/5.6",
+		"shutter": "1/210",
+		"iso": 160,
+		"focal": "34.3",
+		"focal35": 51,
+		"compensation": 0.3,
+		"full": true
+	},
+	"swan-preening-light": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/5.6",
+		"shutter": "1/140",
+		"iso": 320,
+		"focal": "34.3",
+		"focal35": 51,
+		"compensation": 0.3,
+		"full": true
+	},
+	"villa-in-storm-light-raw": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/220",
+		"iso": 320,
+		"focal": "24.3",
+		"focal35": 36,
+		"compensation": 0.3,
+		"full": true,
+		"raw": true
+	},
+	"villa-in-storm-light-raw-lighter": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/220",
+		"iso": 320,
+		"focal": "24.3",
+		"focal35": 36,
+		"compensation": 0.3,
+		"full": true,
+		"raw": true
+	},
+	"villa-under-clouds-darker": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/220",
+		"iso": 320,
+		"focal": "24.3",
+		"focal35": 36,
+		"compensation": 0.3,
+		"full": true
+	},
+	"villa-under-clouds-lighter": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/8",
+		"shutter": "1/140",
+		"iso": 320,
+		"focal": "24.3",
+		"focal35": 36,
+		"compensation": 0.7,
+		"full": true
+	}
+}

@@ -1,0 +1,60 @@
+title: { en: Aperture, uk: Діафрагма }
+summary:
+  en: The opening in the lens. A wide one lets in more light and leaves less in focus; a narrow one does the opposite.
+  uk: Отвір в об’єктиві. Широкий пропускає більше світла й лишає різкою меншу частину сцени, вузький діє навпаки.
+cover: low-sun-on-the-water/12-spray-and-flare
+related: [depth-of-field, exposure, shutter-speed, exposure-modes, lens-traits]
+figures:
+  light:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/15-oysters
+        alt: { en: "A tray with bread, potatoes, fruit salad, oysters and a glass of tea, seen from above.", uk: "Таця з хлібом, картоплею, фруктовим салатом, устрицями й склянкою чаю, вигляд згори." }
+        note: { en: "The starting point, with the light as published.", uk: "Відправна точка, світло як на сайті." }
+      - label: { en: One step less, uk: На ступінь менше }
+        image: edit:aperture/oysters-one-step
+        alt: { en: "The same tray with half the light. The bread and the table are darker, and everything can still be seen.", uk: "Та сама таця з удвічі меншою кількістю світла. Хліб і стіл темніші, але все ще видно." }
+        note: { en: "Half the light, as with the next higher number.", uk: "Половина світла, як із наступним більшим числом." }
+      - label: { en: Two steps less, uk: На два ступені менше }
+        image: edit:aperture/oysters-two-steps
+        alt: { en: "The same tray with a quarter of the light. The left side of the table is nearly black, and the white plate is grey.", uk: "Та сама таця з чвертю світла. Лівий бік столу майже чорний, а біла тарілка сіра." }
+        note: { en: "A quarter of the light.", uk: "Чверть світла." }
+    edit: { en: "only the amount of light was lowered, by one and by two steps.", uk: "зменшено лише кількість світла, на один і на два ступені." }
+    caption:
+      en: An imitation of the light only, as if the time and ISO had stayed the same. A real smaller opening would also have made more of the tray sharp.
+      uk: Імітація лише світла, ніби витримка й ISO лишилися тими самими. Справжній менший отвір зробив би різкою ще й більшу частину таці.
+  opening:
+    kind: pair
+    items:
+      - image: shot:map-in-the-garden-smaller-opening
+        label: { en: Smaller opening, uk: Менший отвір }
+        note: { en: "Many leaves behind the people have clear edges.", uk: "Багато листків за людьми мають чіткі краї." }
+      - image: shot:map-in-the-garden-larger-opening
+        label: { en: Larger opening, uk: Більший отвір }
+        note: { en: "The same trees are softer, and small leaves run together.", uk: "Ті самі дерева м’якші, а дрібне листя зливається." }
+    caption:
+      en: Two photos from almost the same place with the same focal length. The people and the framing moved a little, and the ISO differs slightly. The time was longer with the smaller opening, and a moving hand is blurred there. Compare the leaves at the top of the photos.
+      uk: Два фото майже з того самого місця з однаковою фокусною відстанню. Люди й межі кадру трохи змістилися, ISO трохи відрізняється. З меншим отвором витримка була довшою, і рука в русі там розмита. Порівняйте листя вгорі на обох фото.
+  branches:
+    kind: compare
+    before: { image: "edit:aperture/branches", alt: { en: "Part of a photo of a pollarded tree. Thin twigs and the cracks in the bark are clear.", uk: "Частина фото підстриженого дерева. Тонкі гілочки й тріщини кори чіткі." }, label: { en: Part of the photo, uk: Частина фото } }
+    after: { image: "edit:aperture/branches-softer", alt: { en: "The same part, slightly blurred all over. The thinnest twigs fade into the sky and the bark looks smooth.", uk: "Та сама частина, злегка розмита по всій площі. Найтонші гілочки губляться в небі, а кора здається гладкою." }, label: { en: Softened, uk: Пом’якшено } }
+    edit: { en: "a part was cut out, and one copy was blurred evenly.", uk: "вирізано частину, одну копію рівномірно розмито." }
+    caption:
+      en: An imitation of the softness of a very small opening, made strong enough to see on a screen. It was not measured on a lens. No photo here is known to show the real effect.
+      uk: Імітація м’якості від дуже малого отвору, підсилена, щоб її було видно на екрані. Її не виміряно на об’єктиві. Фото, про яке відомо, що воно показує справжній ефект, тут немає.
+  flare:
+    kind: photo
+    image: low-sun-on-the-water/12-spray-and-flare
+    draw: [{ box: [0.885, 0.33, 0.115, 0.15] }]
+    caption:
+      en: Sunlight reflected inside the lens. The reddish spot in the box has straight sides and corners. Wide beams come down from the sun, without the thin rays of a sun star.
+      uk: Сонячне світло, відбите всередині об’єктива. Червонувата пляма в рамці має прямі сторони й кути. Від сонця спускаються широкі смуги, без тонких променів сонячної зірки.
+sources:
+  - { name: "Zeiss, H. H. Nasse, 2010: Depth of field and bokeh", url: "https://lenspire.zeiss.com/photo/app/uploads/2022/02/technical-article-depth-of-field-and-bokeh.pdf" }
+  - { name: "Diffraction spike, Wikipedia (rays and the number of blades)", url: "https://en.wikipedia.org/wiki/Diffraction_spike" }
+  - { name: "Lens flare, Wikipedia (the shape of the spots)", url: "https://en.wikipedia.org/wiki/Lens_flare" }
+  - { name: "Fujifilm X-T3 manual: previewing depth of field", url: "https://fujifilm-dsc.com/en/manual/x-t3/taking_photo/shooting_mode/index.html" }
+  - { name: "Tingting Zhang 2015, doctoral thesis, chapter 5: depth of field and how photos are rated, 339 photos, 32 people", url: "https://repository.tudelft.nl/file/File_c73ead22-e75c-4f1d-8b93-c0add050fbd9" }
+  - { name: "Android developer guide: lens apertures a phone reports", url: "https://developer.android.com/reference/android/hardware/camera2/CameraCharacteristics" }

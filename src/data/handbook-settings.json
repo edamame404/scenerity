@@ -1,0 +1,242 @@
+{
+	"collages/01-parking-lot": {},
+	"collages/02-imprisoned-society": {},
+	"collages/03-do-not-make-america-again": {},
+	"collages/04-lupine-field": {},
+	"collages/05-pouring-clouds": {},
+	"collages/06-paper-sun": {},
+	"geneva/01-swan-preening": {
+		"full": true,
+		"aperture": "f/4",
+		"shutter": "1/150",
+		"iso": 160,
+		"focal": "18",
+		"focal35": 27
+	},
+	"geneva/02-swan-under-footbridge": {
+		"aperture": "f/5.6",
+		"shutter": "1/220",
+		"iso": 320,
+		"focal": "39",
+		"focal35": 59
+	},
+	"geneva/03-swan-by-the-wall": {
+		"aperture": "f/5.6",
+		"shutter": "1/220",
+		"iso": 320,
+		"focal": "39",
+		"focal35": 59
+	},
+	"geneva/04-three-swans": {
+		"full": true,
+		"aperture": "f/5.6",
+		"shutter": "1/300",
+		"iso": 320,
+		"focal": "27.7",
+		"focal35": 42
+	},
+	"geneva/05-swan-and-flags": {
+		"aperture": "f/5.6",
+		"shutter": "1/150",
+		"iso": 160,
+		"focal": "27.7",
+		"focal35": 42
+	},
+	"geneva/06-swan-from-above": {
+		"full": true,
+		"aperture": "f/5.6",
+		"shutter": "1/210",
+		"iso": 160,
+		"focal": "34.3",
+		"focal35": 51
+	},
+	"geneva/07-leaf-on-water": {},
+	"geneva/08-gull-on-the-sign": {},
+	"geneva/09-gull-taking-off": {
+		"full": true,
+		"aperture": "f/8",
+		"shutter": "1/170",
+		"iso": 160,
+		"focal": "55",
+		"focal35": 83
+	},
+	"geneva/11-pigeon-and-plaque": {
+		"aperture": "f/5",
+		"shutter": "1/8000",
+		"iso": 800,
+		"focal": "28.9",
+		"focal35": 43
+	},
+	"geneva/12-pigeon-under-the-table": {
+		"aperture": "f/7.1",
+		"shutter": "1/8000",
+		"iso": 3200,
+		"focal": "27.7",
+		"focal35": 42
+	},
+	"geneva/13-sparrows-on-a-plate": {
+		"aperture": "f/4",
+		"shutter": "1/8000",
+		"iso": 3200,
+		"focal": "48.4",
+		"focal35": 73
+	},
+	"geneva/14-fondue": {
+		"full": true,
+		"aperture": "f/2.8",
+		"shutter": "1/8000",
+		"iso": 3200,
+		"focal": "18",
+		"focal35": 27
+	},
+	"geneva/15-oysters": {
+		"full": true,
+		"aperture": "f/2.8",
+		"shutter": "1/8000",
+		"iso": 3200,
+		"focal": "18",
+		"focal35": 27
+	},
+	"geneva/16-fondue-burners": {
+		"full": true,
+		"aperture": "f/2.8",
+		"shutter": "1/26",
+		"iso": 400,
+		"focal": "18",
+		"focal35": 27
+	},
+	"geneva/17-swan-no-smoking": {
+		"aperture": "f/8",
+		"shutter": "1/125",
+		"iso": 160,
+		"focal": "42.5",
+		"focal35": 64
+	},
+	"geneva/18-villa-in-storm-light": {
+		"full": true,
+		"aperture": "f/8",
+		"shutter": "1/140",
+		"iso": 320,
+		"focal": "24.3",
+		"focal35": 36
+	},
+	"geneva/19-runner-at-the-colonnade": {
+		"aperture": "f/6.4",
+		"shutter": "1/80",
+		"iso": 160,
+		"focal": "32.9",
+		"focal35": 49
+	},
+	"geneva/20-bench-in-the-leaves": {
+		"aperture": "f/6.4",
+		"shutter": "1/56",
+		"iso": 200,
+		"focal": "37.4",
+		"focal35": 56
+	},
+	"geneva/21-four-in-the-wind": {
+		"aperture": "f/7.1",
+		"shutter": "1/80",
+		"iso": 400,
+		"focal": "55",
+		"focal35": 83
+	},
+	"geneva/22-pollarded-tree": {
+		"full": true,
+		"aperture": "f/10",
+		"shutter": "1/26",
+		"iso": 400,
+		"focal": "18",
+		"focal35": 27
+	},
+	"geneva/23-goal-in-the-park": {
+		"full": true,
+		"aperture": "f/8",
+		"shutter": "1/28",
+		"iso": 320,
+		"focal": "18",
+		"focal35": 27
+	},
+	"geneva/24-harbour-under-clouds": {
+		"full": true,
+		"aperture": "f/8",
+		"shutter": "1/110",
+		"iso": 160,
+		"focal": "55",
+		"focal35": 83
+	},
+	"geneva/25-fisherman-and-cranes": {
+		"full": true,
+		"aperture": "f/9",
+		"shutter": "1/60",
+		"iso": 250,
+		"focal": "44.4",
+		"focal35": 67
+	},
+	"geneva/26-fisherman-and-the-far-shore": {
+		"full": true,
+		"aperture": "f/9",
+		"shutter": "1/60",
+		"iso": 160,
+		"focal": "44.4",
+		"focal35": 67
+	},
+	"geneva/27-net-and-rope": {
+		"full": true,
+		"aperture": "f/9",
+		"shutter": "1/80",
+		"iso": 160,
+		"focal": "48.4",
+		"focal35": 73
+	},
+	"geneva/28-two-on-the-jetty": {
+		"aperture": "f/9",
+		"shutter": "1/80",
+		"iso": 400,
+		"focal": "52.7",
+		"focal35": 79
+	},
+	"geneva/29-les-corsaires": {
+		"aperture": "f/9",
+		"shutter": "1/80",
+		"iso": 320,
+		"focal": "52.7",
+		"focal35": 79
+	},
+	"low-sun-on-the-water/08-swimmer-and-alps": {
+		"aperture": "f/10",
+		"shutter": "1/220",
+		"iso": 320,
+		"focal": "55",
+		"focal35": 83
+	},
+	"low-sun-on-the-water/09-swimmer-and-buoys": {
+		"aperture": "f/10",
+		"shutter": "1/125",
+		"iso": 320,
+		"focal": "55",
+		"focal35": 83
+	},
+	"low-sun-on-the-water/11-lookout-silhouettes": {
+		"aperture": "f/10",
+		"shutter": "1/420",
+		"iso": 320,
+		"focal": "40.7",
+		"focal35": 61
+	},
+	"low-sun-on-the-water/12-spray-and-flare": {
+		"aperture": "f/11",
+		"shutter": "1/125",
+		"iso": 320,
+		"focal": "31.5",
+		"focal35": 47
+	},
+	"low-sun-on-the-water/13-breaking-wave": {
+		"aperture": "f/11",
+		"shutter": "1/125",
+		"iso": 320,
+		"focal": "18",
+		"focal35": 27
+	},
+	"malaga/09-palm-frond": {}
+}

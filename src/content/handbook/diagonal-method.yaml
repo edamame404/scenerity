@@ -1,0 +1,46 @@
+title: { en: Diagonal method, uk: Діагональний метод }
+summary:
+  en: A line leaves each corner at 45°, and an important detail, such as an eye, is placed on one of the lines. No independent test of the method was found.
+  uk: З кожного кута проводять лінію під 45° і розміщують на одній із них важливу деталь, наприклад око. Незалежних перевірок цього методу не знайдено.
+cover: rome/28-gull-on-rail
+related: [dynamic-symmetry, angles, rule-of-thirds, rabatment, cropping, aspect-ratio]
+figures:
+  dog:
+    kind: steps
+    steps:
+      - label: { en: Lines at 45°, uk: Лінії під 45° }
+        image: lviv/32-dog
+        alt: { en: "A small white and black dog on sunlit gravel, with four lines leaving the corners at 45 degrees. The line from the lower right corner passes over the dog's forehead, just beside one eye.", uk: "Невеликий білий із чорним пес на освітленому сонцем гравії, з кутів виходять чотири лінії під 45 градусів. Лінія з правого нижнього кута проходить через лоб пса, зовсім поруч з оком." }
+        draw: [{ line: [0, 0, 0.6632, 1] }, { line: [1, 0, 0.3368, 1] }, { line: [0, 1, 0.6632, 0] }, { line: [1, 1, 0.3368, 0] }]
+        note: { en: "Four lines. None of them ends in a corner. One passes just beside an eye.", uk: "Чотири лінії. Жодна не закінчується в куті. Одна проходить зовсім поруч з оком." }
+      - label: { en: Frame diagonals, uk: Діагоналі кадру }
+        image: lviv/32-dog
+        alt: { en: "The same photo with two lines that join opposite corners. They cross in the middle of the frame, and one of them passes over the dog's nose.", uk: "Те саме фото з двома лініями, що з’єднують протилежні кути. Вони перетинаються посередині кадру, одна з них проходить через ніс пса." }
+        draw: [diagonals]
+        note: { en: "Two lines from corner to corner, at about 34° in this frame. One passes over the nose.", uk: "Дві лінії від кута до кута, у цьому кадрі під кутом близько 34°. Одна проходить через ніс." }
+    caption:
+      en: One photo with two sets of lines. The diagonal method uses the first set.
+      uk: Одне фото з двома наборами ліній. Діагональний метод використовує перший.
+  gull:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: rome/28-gull-on-rail
+        alt: { en: "A gull under an iron rail, with four lines leaving the corners at 45 degrees. The tip of the beak almost touches the place where two lines cross, and the eye lies away from all of them.", uk: "Мартин під залізним поруччям, з кутів виходять чотири лінії під 45 градусів. Кінчик дзьоба майже торкається місця, де перетинаються дві лінії, а око лежить осторонь від усіх." }
+        draw: [{ line: [0, 0, 0.6629, 1] }, { line: [1, 0, 0.3371, 1] }, { line: [0, 1, 0.6629, 0] }, { line: [1, 1, 0.3371, 0] }]
+        note: { en: "The tip of the beak is almost on two lines. The eye is about 7 percent of the frame width from the nearest one.", uk: "Кінчик дзьоба майже на двох лініях. Око віддалене від найближчої приблизно на 7 відсотків ширини кадру." }
+      - label: { en: Eye on a line, uk: Око на лінії }
+        image: edit:diagonal-method/gull-eye-on-the-line
+        alt: { en: "The same gull, larger in a tighter crop and further to the right. The line from the upper right corner passes through the pupil of its eye, close to the place where two lines cross.", uk: "Той самий мартин, більший у тіснішому кадрі й ближче до правого краю. Лінія з правого верхнього кута проходить через зіницю його ока, поруч із місцем, де перетинаються дві лінії." }
+        draw: [{ line: [0, 0, 0.6625, 1] }, { line: [1, 0, 0.3375, 1] }, { line: [0, 1, 0.6625, 0] }, { line: [1, 1, 0.3375, 0] }]
+        note: { en: "The line from the upper right corner passes through the pupil. A crossing happens to lie at the edge of the eye. The tip of the beak is off the lines, and the legs are outside the frame.", uk: "Лінія з правого верхнього кута проходить через зіницю. Біля самого краю ока випадково опинився і перетин двох ліній. Кінчик дзьоба вже осторонь від ліній, а ноги лишилися поза кадром." }
+    edit:
+      en: a crop that keeps 60 percent of the published photo.
+      uk: обрізаний варіант, що зберігає 60 відсотків опублікованого фото.
+    caption:
+      en: The published photo and a crop placed so that a line meets the eye. The lines start from the corners, so they move with every crop.
+      uk: Опубліковане фото й варіант, обрізаний так, щоб лінія пройшла через око. Лінії починаються в кутах, тому зсуваються з кожним кадруванням.
+sources:
+  - { name: "Diagonal method, Wikipedia (Westhoff 2007 and 2009, Arnheim 1954)", url: "https://en.wikipedia.org/wiki/Diagonal_method" }
+  - { name: "DPReview: Compositional rules, page 3", url: "https://www.dpreview.com/articles/6426089447/compositional-rules/3" }
+  - { name: "Palmer Lab, University of California, Berkeley: spatial composition", url: "https://palmerlab.berkeley.edu/spatial.html" }

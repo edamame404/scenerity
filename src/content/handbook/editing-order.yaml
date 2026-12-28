@@ -1,0 +1,62 @@
+title: { en: "Working on a copy, step by step", uk: "Робота з копією, крок за кроком" }
+summary:
+  en: Many programs keep the original photo and save a list of changes. The article shows one possible order of steps and what happens when two of them are swapped.
+  uk: Багато програм зберігають оригінал фото і список змін. Стаття показує один можливий порядок кроків і що буде, якщо два з них поміняти місцями.
+cover: vienna/11-cutting-mat
+related: [cropping, tone-sliders, white-balance-in-editing, sharpening, noise-reduction-and-grain, export]
+figures:
+  steps:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/29-les-corsaires
+        alt: { en: "Three covered boats on stands beside a lake, under heavy grey clouds. There is free space around the boats.", uk: "Три накриті човни на підставках біля озера під важкими сірими хмарами. Навколо човнів є вільне місце." }
+        note: { en: "The starting point.", uk: "Початкова точка." }
+      - label: { en: 1. Crop, uk: 1. Кадр }
+        image: edit:editing-order/boats-1-crop
+        alt: { en: "The same boats closer. The left and right boats now reach the edges of the frame.", uk: "Ті самі човни ближче. Лівий і правий човни тепер доходять до країв кадру." }
+        note: { en: "The frame is smaller, and 81 percent of the picture is left.", uk: "Кадр менший, лишився 81 відсоток знімка." }
+      - label: { en: 2. Light, uk: 2. Світло }
+        image: edit:editing-order/boats-2-light
+        alt: { en: "The cropped photo, brighter. The clouds behind the boats and the white cover are pale.", uk: "Обрізане фото, світліше. Хмари за човнами й білий чохол бліді." }
+        note: { en: "Everything is brighter. About 1 percent of the picture is almost pure white.", uk: "Усе світліше. Майже чисто білим став приблизно 1 відсоток знімка." }
+      - label: { en: 3. Contrast, uk: 3. Контраст }
+        image: edit:editing-order/boats-3-contrast
+        alt: { en: "The brighter photo with more contrast. A wide patch of cloud is blank white, and the undersides of the boats are black.", uk: "Світліше фото з більшим контрастом. Широка пляма хмар суцільно біла, а днища човнів чорні." }
+        note: { en: "The almost pure white part grows to about 10 percent. Some detail in the clouds and in the white cover is lost.", uk: "Майже чисто біла частина зростає приблизно до 10 відсотків. Частина деталей у хмарах і на білому чохлі зникає." }
+      - label: { en: 4. Colour, uk: 4. Колір }
+        image: edit:editing-order/boats-4-colour
+        alt: { en: "The same photo with paler colours. The yellow, the red stripe and the blue covers are softer.", uk: "Те саме фото з блідішими кольорами. Жовтий, червона смуга й сині чохли м’якші." }
+        note: { en: "The yellow, red and blue are weaker.", uk: "Жовтий, червоний і синій слабші." }
+      - label: { en: 5. Sharpness, uk: 5. Різкість }
+        image: edit:editing-order/boats-5-sharp
+        alt: { en: "The same photo, sharpened. Ropes, folds and letters are crisper, and fine specks show in the grey clouds.", uk: "Те саме фото з більшою різкістю. Мотузки, складки й літери чіткіші, а в сірих хмарах видно дрібні цятки." }
+        note: { en: "Ropes and folds are crisper, and specks show in the clouds.", uk: "Мотузки й складки чіткіші, а в хмарах видно цятки." }
+    edit: { en: "cropped, made brighter, given more contrast, weaker colours and more sharpness. Each step was added to the ones before it.", uk: "обрізано, зроблено світлішим, додано контрасту, послаблено кольори й підвищено різкість. Кожен крок додано до попередніх." }
+    caption:
+      en: One possible order. Each picture holds all the steps before it, so you can see which step brought which change.
+      uk: Один можливий порядок. Кожен знімок містить усі попередні кроки, тож видно, який крок що змінив.
+  swapped:
+    kind: compare
+    before: { image: "edit:editing-order/bow-sharp-then-grain", alt: { en: "A detail with the top of the middle boat, a hillside and clouds. Fine, faint specks lie over the picture.", uk: "Деталь із верхівкою середнього човна, схилом і хмарами. На знімку лежать дрібні слабкі цятки." }, label: { en: "Sharpness, then grain", uk: "Різкість, потім зерно" } }
+    after: { image: "edit:editing-order/bow-grain-then-sharp", alt: { en: "The same detail with the two steps swapped. The specks are much stronger, most of all in the clouds and on the hull.", uk: "Та сама деталь, де два кроки переставлено. Цятки значно сильніші, найбільше у хмарах і на корпусі." }, label: { en: "Grain, then sharpness", uk: "Зерно, потім різкість" } }
+    edit: { en: "a detail was cut out, then sharpened and given grain. Both versions have the same strengths, in the opposite order.", uk: "вирізано деталь, підвищено різкість і додано зерно. В обох варіантах сила однакова, а порядок протилежний." }
+    caption:
+      en: The same two steps in two orders. When sharpness comes second it also sharpens the grain. The differences between specks in the clouds came out almost three times as strong. Both steps are strong here, so that the difference is easy to see.
+      uk: Ті самі два кроки у двох порядках. Коли різкість іде другою, вона загострює і зерно. Відмінності між цятками у хмарах вийшли майже втричі сильнішими. Обидва кроки тут сильні, щоб різницю було легко побачити.
+  series:
+    kind: compare
+    before: { image: geneva/24-harbour-under-clouds, label: { en: As published, uk: Як на сайті } }
+    after: { image: "edit:editing-order/harbour-same-steps", alt: { en: "The same harbour, brighter and with more contrast. The clouds keep most of their shapes, and the black boat cover in front has lost its folds.", uk: "Та сама гавань, світліша й контрастніша. Хмари здебільшого зберігають форму, а на чорному чохлі човна спереду зникли складки." }, label: { en: With the same steps, uk: З тими самими кроками } }
+    edit: { en: "steps 2 to 5 from the boats, with the same strengths and without the crop.", uk: "кроки 2–5 з фото човнів, з тією самою силою і без кадрування." }
+    caption:
+      en: The list made for the boats, used on another photo. About 3 percent became almost pure white here, and about 11 percent in the photo of the boats.
+      uk: Список, складений для човнів, на іншому фото. Тут майже чисто білими стали близько 3 відсотків, а на фото човнів близько 11.
+sources:
+  - { name: "darktable manual: sidecar files (the original stays untouched, several versions)", url: "https://docs.darktable.org/usermanual/5.8/en/overview/sidecar-files/sidecar/" }
+  - { name: "darktable manual: the pixelpipe and module order", url: "https://docs.darktable.org/usermanual/5.8/en/darkroom/pixelpipe/the-pixelpipe-and-module-order/" }
+  - { name: "darktable manual: copy and paste", url: "https://docs.darktable.org/usermanual/5.8/en/module-reference/utility-modules/shared/copy-paste/" }
+  - { name: "Apple: editing basics in Photos on Mac", url: "https://support.apple.com/en-za/guide/photos/pht304c2ace6" }
+  - { name: "The Lightroom Queen: the order of sliders in Lightroom Classic", url: "https://www.lightroomqueen.com/lightroom-performance-workflow-tweaks/" }
+  - { name: "Computational Photography, online book at MIT CSAIL: noise removal before sharpening", url: "https://people.csail.mit.edu/fredo/comp-photo-book/03-basic-image-processing-and-isp-15-recap-isp-non-destructive-editing.html" }
+  - { name: "Qian and others 2019: the order of steps in image processing (summary read)", url: "https://arxiv.org/abs/1905.02538v3" }

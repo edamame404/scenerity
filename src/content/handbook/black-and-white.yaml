@@ -1,0 +1,60 @@
+title: { en: Black and white, uk: Чорно-біле }
+summary:
+  en: Without colour, only light and dark are left. Two colours can turn into the same grey, and a filter changes which one is lighter.
+  uk: Без кольору лишаються тільки світле й темне. Два кольори можуть стати однаково сірими, а фільтр змінює, який із них світліший.
+cover: day-in-bratislava/09-stairs
+related: [light-and-dark, picture-styles, curves-and-contrast, filters, colour-harmony, white-balance, raw-and-jpeg]
+figures:
+  rings:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/16-fondue-burners
+        alt: { en: "Black fondue burners on a mint green shelf. Below them are stacked metal rings in red, blue, yellow, pink and green.", uk: "Чорні пальники для фондю на м’ятно-зеленій полиці. Під ними складено металеві кільця: червоні, сині, жовті, рожеві й зелене." }
+        note: { en: "Find the red ring near the middle of the bottom edge and the right one of the two pink rings.", uk: "Знайдіть червоне кільце біля середини нижнього краю і праве з двох рожевих." }
+      - label: { en: Plain grey, uk: Просто сіре }
+        image: edit:black-and-white/burners-plain
+        alt: { en: "The same rings without colour. The red and the pink ones are nearly the same middle grey, and the yellow one is close to white.", uk: "Ті самі кільця без кольору. Червоні й рожеві майже однаково середньо-сірі, а жовте близьке до білого." }
+        note: { en: "Lightness out of 100: red 49, pink 50, blue 69, yellow 88.", uk: "Світлість зі 100: червоне 49, рожеве 50, синє 69, жовте 88." }
+      - label: { en: Like a red filter, uk: Як із червоним фільтром }
+        image: edit:black-and-white/burners-red-light
+        alt: { en: "The same rings in grey, with red made to count most. The red, pink and yellow rings are light, and the blue ones are darker than before.", uk: "Ті самі кільця в сірому, де найбільше важить червоне. Червоні, рожеві й жовте кільця світлі, а сині темніші, ніж були." }
+        note: { en: "Red 77, pink 70, blue 59, yellow 98.", uk: "Червоне 77, рожеве 70, синє 59, жовте 98." }
+      - label: { en: Like a blue filter, uk: Як із синім фільтром }
+        image: edit:black-and-white/burners-blue-light
+        alt: { en: "The same rings in grey, with blue made to count more. The red rings are dark, and the blue ones are light.", uk: "Ті самі кільця в сірому, де синє важить більше. Червоні кільця темні, а сині світлі." }
+        note: { en: "Red 26, pink 44, blue 76, yellow 73.", uk: "Червоне 26, рожеве 44, синє 76, жовте 73." }
+    edit: { en: "colour removed; in the last two versions red or blue was first made much stronger than the other colours.", uk: "колір прибрано; у двох останніх версіях перед цим червоне або синє зроблено значно сильнішим за інші кольори." }
+    caption:
+      en: One photo turned grey in three ways. The filters are imitated on the finished photo. The numbers were measured at one spot on one ring of each colour, so other spots differ.
+      uk: Одне фото, переведене в сіре трьома способами. Фільтри імітовано на готовому фото. Числа виміряно в одній точці на одному кільці кожного кольору, тож в інших місцях вони інші.
+  tower:
+    kind: compare
+    before: { image: "edit:black-and-white/wall-plain", label: { en: Plain grey, uk: Просто сіре }, alt: { en: "A brick bell tower against the sky without colour. The sunlit bricks are lighter than the sky.", uk: "Цегляна дзвіниця на тлі неба без кольору. Освітлена цегла світліша за небо." } }
+    after: { image: "edit:black-and-white/wall-red-light", label: { en: Like a red filter, uk: Як із червоним фільтром }, alt: { en: "The same tower with red made to count most. The sunlit bricks are nearly white, and the sky is a darker grey.", uk: "Та сама дзвіниця, де найбільше важить червоне. Освітлена цегла майже біла, а небо темніше сіре." } }
+    edit: { en: "colour removed; in the second version red was first made much stronger than the other colours.", uk: "колір прибрано; у другій версії перед цим червоне зроблено значно сильнішим за інші кольори." }
+    caption:
+      en: An orange brick tower and a blue sky, with a red filter imitated in the second version. At one spot on the bricks the lightness rises from 84 to 95 out of 100. At one spot in the sky on the right it falls from 59 to 52.
+      uk: Дзвіниця з помаранчевої цегли й синє небо; у другій версії імітовано червоний фільтр. В одній точці на цеглі світлість зростає з 84 до 95 зі 100. В одній точці неба праворуч вона падає з 59 до 52.
+  tint:
+    kind: pair
+    items:
+      - image: day-in-bratislava/09-stairs
+        label: { en: As published, uk: Як на сайті }
+        note: { en: "Greys without any colour.", uk: "Сірі тони без жодного кольору." }
+      - image: edit:black-and-white/stairs-warm
+        label: { en: Warm tint, uk: Теплий відтінок }
+        alt: { en: "The same stairs and walls with a light brown tint over the whole photo.", uk: "Ті самі сходи й стіни зі світло-коричневим відтінком на всьому фото." }
+        note: { en: "One brownish colour over everything.", uk: "Один коричнюватий колір на всьому." }
+    edit: { en: "a warm tint was added to the whole photo.", uk: "до всього фото додано теплий відтінок." }
+    caption:
+      en: The shapes of light and shadow are the same in both. Only the tint differs.
+      uk: Фігури світла й тіні в обох однакові. Відрізняється тільки відтінок.
+sources:
+  - { name: "Canon EOS R5 Mark II manual: Picture Style, filter effect and toning effect", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0120.html" }
+  - { name: "Nikon Z8 manual: Picture Controls, filter effects and toning", url: "https://onlinemanual.nikonimglib.com/z8/en/picture_controls_37.html" }
+  - { name: "Fujifilm X-T5 manual: film simulation and monochromatic color", url: "https://fujifilm-dsc.com/en/manual/x-t5/menu_shooting/image_quality_setting/" }
+  - { name: "Gegenfurtner and Rieger 2000: colour and the recognition of natural scenes, 20 people", url: "https://www.allpsych.uni-giessen.de/karl/pdf/31.recog.pdf" }
+  - { name: "Wichmann, Sharpe and Gegenfurtner 2002: colour and memory for scenes (press release)", url: "https://www.eurekalert.org/news-releases/921090" }
+  - { name: "Lin, Mottaghi and Shams 2023: colour, saturation and the enjoyment of real-life images (abstract)", url: "https://doi.org/10.3758/s13423-023-02357-4" }
+  - { name: "Luo and others 2019: three colour schemes in landscape preference tests (abstract)", url: "https://doi.org/10.3846/jeelm.2019.9805" }

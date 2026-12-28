@@ -1,0 +1,48 @@
+title: { en: Metering and locking the exposure, uk: Вимірювання світла і фіксація експозиції }
+summary:
+  en: The camera measures the light in the whole frame or in a small part of it. The part it measures decides how light everything else becomes.
+  uk: Камера вимірює світло в усьому кадрі або в малій його частині. Від цієї частини залежить, наскільки світлим буде все інше.
+cover: geneva/06-swan-from-above
+related: [exposure-compensation, exposure-modes, histogram-and-clipping, light-direction]
+figures:
+  swan:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: geneva/06-swan-from-above
+        alt: { en: "A white swan on dark green water, seen from above. Two small frames are drawn, one on the back of the swan and one on the water at the upper right.", uk: "Білий лебідь на темно-зеленій воді, вигляд згори. Намальовано дві малі рамки: одну на спині лебедя, другу на воді вгорі праворуч." }
+        draw: [{ box: [0.37, 0.62, 0.12, 0.167] }, { box: [0.78, 0.1, 0.12, 0.167] }]
+        note: { en: "Each frame covers 2 percent of the photo.", uk: "Кожна рамка займає 2 відсотки фото." }
+      - label: { en: Swan measured, uk: Виміряно лебедя }
+        image: edit:metering/swan-measured
+        alt: { en: "The same photo much darker. The swan is grey, and the water is almost black. The frame lies on the back of the swan.", uk: "Те саме фото, значно темніше. Лебідь сірий, вода майже чорна. Рамка лежить на спині лебедя." }
+        draw: [{ box: [0.37, 0.62, 0.12, 0.167] }]
+        note: { en: "The white back becomes middle grey, and everything else darkens with it.", uk: "Біла спина стає середньо-сірою, і разом із нею темнішає все інше." }
+      - label: { en: Water measured, uk: Виміряно воду }
+        image: edit:metering/water-measured
+        alt: { en: "The same photo much lighter. The water is a clear green, and most of the swan is plain white without feathers. The frame lies on the water.", uk: "Те саме фото, значно світліше. Вода ясно-зелена, а більша частина лебедя суцільно біла, без пір’я. Рамка лежить на воді." }
+        draw: [{ box: [0.78, 0.1, 0.12, 0.167] }]
+        note: { en: "The dark water becomes a middle tone, and most feathers disappear in white.", uk: "Темна вода стає середнім тоном, а більшість пір’я зникає в білому." }
+    edit: { en: "the whole photo was made darker or lighter until the marked part had a middle tone.", uk: "усе фото затемнено або освітлено так, щоб позначена частина набула середнього тону." }
+    caption:
+      en: An imitation of what measuring one small part does. The original was taken with spot metering, but the file read here does not say where the spot was.
+      uk: Імітація того, що дає вимірювання однієї малої частини. Оригінал знято з точковим виміром, але де саме була точка, з прочитаного файлу невідомо.
+  second-apart:
+    kind: pair
+    items:
+      - image: shot:swan-preening-light
+        label: { en: First, uk: Перше }
+        note: { en: "Many feathers merge into one white.", uk: "Багато пер зливається в суцільний білий." }
+      - image: shot:swan-preening-dark
+        label: { en: A second later, uk: За секунду }
+        note: { en: "The feathers show, and the water is dark.", uk: "Пера видно, а вода темна." }
+    caption:
+      en: Two real photos, both with spot metering. The second is the photo from the figure above, as the camera saved it. By its settings the second is about one and a half stops darker. The swan and the frame moved, and the camera's dynamic range setting differs too. What the spot covered is not recorded.
+      uk: Два справжні фото, обидва з точковим виміром. Друге це фото з попередньої ілюстрації, таке, як його зберегла камера. За налаштуваннями друге приблизно на півтора ступеня темніше. Лебідь і кадр змістилися, і налаштування динамічного діапазону в камері теж інше. Що саме накривала точка, не записано.
+sources:
+  - { name: "Fujifilm X-T3 manual: linking the spot to the focus area", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_shooting/af_mf_setting/index.html" }
+  - { name: "Apple: camera tools on iPhone", url: "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios" }
+  - { name: "Fujifilm X-T3 manual: metering", url: "https://fujifilm-dsc.com/en/manual/x-t3/taking_photo/photometry/index.html" }
+  - { name: "Fujifilm X-T3 manual: exposure and focus lock", url: "https://fujifilm-dsc.com/en/manual/x-t3/taking_photo/ae-af_lock/index.html" }
+  - { name: "Nikon Z6III manual: specifications", url: "https://onlinemanual.nikonimglib.com/z6III/en/specifications_396.html" }
+  - { name: "Light meter, Wikipedia (middle tone, grey card)", url: "https://en.wikipedia.org/wiki/Light_meter" }

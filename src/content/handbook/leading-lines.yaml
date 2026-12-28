@@ -1,0 +1,46 @@
+title: { en: Leading lines, uk: Напрямні лінії }
+summary:
+  en: A path, a wall or a jetty runs towards something in the photo. Studies agree only in part on how much such lines guide the eye.
+  uk: Стежка, стіна чи причал ведуть до чогось на фото. Дослідження лише частково сходяться в тому, наскільки такі лінії спрямовують погляд.
+cover: malaga/11-garden-canal
+related: [vanishing-points, implied-lines, straight-lines, curves, layers-and-depth, level-and-tilt]
+figures:
+  canal:
+    kind: photo
+    image: malaga/11-garden-canal
+    draw:
+      - path: [[0.295, 1], [0.296, 0.8], [0.305, 0.66], [0.325, 0.56], [0.375, 0.51], [0.43, 0.475], [0.475, 0.458]]
+      - path: [[0.585, 1], [0.53, 0.87], [0.475, 0.775], [0.435, 0.68], [0.408, 0.59], [0.43, 0.54], [0.49, 0.5]]
+    caption:
+      en: The two edges of the brick border start wide at the bottom, narrow and bend towards the bright spot at the back.
+      uk: Два краї цегляного бортика внизу широко розставлені, далі звужуються й завертають до світлої плями в глибині.
+  villa:
+    kind: photo
+    image: cote-d-azur/26-villa-garden
+    draw:
+      - line: [0.36, 1, 0.458, 0.6]
+      - line: [0.72, 1, 0.618, 0.6]
+    caption:
+      en: The sides of the long pool draw closer together and end below the villa. On the ground they are parallel; the distance makes them meet in the photo.
+      uk: Боки довгого басейну сходяться і закінчуються під віллою. На землі вони паралельні, а на фото їх зближує відстань.
+  jetty:
+    kind: photo
+    image: geneva/28-two-on-the-jetty
+    draw:
+      - line: [0.075, 0.99, 0.46, 0.77]
+      - { line: [0, 0.468, 1, 0.468], dash: true }
+    caption:
+      en: The edge of the jetty starts near the lower left corner and stops where the two people stand. The dashed line, the far shore, runs across the whole frame without pointing at anything.
+      uk: Край причалу починається біля нижнього лівого кута й закінчується там, де стоять двоє людей. Штрихова лінія, далекий берег, іде через увесь кадр і ні на що не вказує.
+  bridge:
+    kind: photo
+    image: geneva/02-swan-under-footbridge
+    draw: [{ line: [0.446, 0.291, 1, 0.997] }]
+    caption:
+      en: The lower edge of the footbridge starts beside the wall and leaves the frame in the lower right corner. It passes the swan and separates the dark water from the bright bridge.
+      uk: Нижній край містка починається біля стіни й виходить із кадру в нижньому правому куті. Він минає лебедя й відділяє темну воду від світлого містка.
+sources:
+  - { name: "Chuang, Tseng and Chiang 2024, Journal of Eye Movement Research: leading lines, 34 people", url: "https://bop.unibe.ch/JEMR/article/view/11513" }
+  - { name: "Torabi and Teeravarunyou 2021: how experts and beginners look at photos, 30 people", url: "https://soad.kmutt.ac.th/wp-content/uploads/2021/06/2021INTC3.pdf" }
+  - { name: "Judd and others: where people look", url: "https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html" }
+  - { name: "Technical report EECS-2012-94, University of California, Berkeley: crops of 68 photographs", url: "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html" }

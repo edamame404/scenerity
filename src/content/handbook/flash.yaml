@@ -1,0 +1,54 @@
+title: { en: Flash, uk: Спалах }
+summary:
+  en: A flash is a very short burst of light from the camera or from beside it. It lights near things strongly and hardly reaches far ones.
+  uk: Спалах це дуже короткий імпульс світла від камери або збоку від неї. Він сильно освітлює близьке і майже не дістає до далекого.
+cover: lviv/12-night-blossom
+related: [light-direction, hard-and-soft-light, shutter-speed, mixed-light, exposure, shutter-type]
+figures:
+  reach:
+    kind: photo
+    image: lviv/12-night-blossom
+    alt: { en: "Pale pink cherry blossom lit by flash at night. Three boxes are drawn on the left half: the lowest on bright flowers in front, the highest on dimmer flowers behind, and a small one just below that on a black gap.", uk: "Блідо-рожевий цвіт вишні, освітлений спалахом уночі. На лівій половині три рамки: найнижча на яскравих квітах спереду, найвища на темніших квітах позаду, а мала одразу під нею на чорному просвіті." }
+    draw: [{ box: [0.16, 0.72, 0.13, 0.13] }, { box: [0.175, 0.21, 0.085, 0.12] }, { box: [0.185, 0.33, 0.05, 0.07] }]
+    caption:
+      en: "Blossom lit by flash. On a scale from 0 (black) to 100 (white), the flowers in the lowest box have a middle lightness of about 88: half of the box is lighter than that, half darker. The flowers in the highest box, which seem to be further back, have about 43, and the gap below them about 2. The distances are not known."
+      uk: "Цвіт, освітлений спалахом. На шкалі від 0 (чорне) до 100 (біле) квіти в найнижчій рамці мають серединну світлість близько 88: половина рамки світліша, половина темніша. Квіти в найвищій рамці, які, здається, розташовані далі, мають близько 43, а просвіт під ними близько 2. Відстані невідомі."
+  power:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: lviv/12-night-blossom
+        alt: { en: "The blossom as published. The front flowers are pale pink with visible petals, the ones behind are darker.", uk: "Цвіт, як на сайті. Передні квіти блідо-рожеві, пелюстки видно, задні темніші." }
+      - label: { en: Half the light, uk: Удвічі менше світла }
+        image: edit:flash/blossom-less
+        alt: { en: "The same blossom, darker. The front flowers are greyish pink, and the ones in the corners sink into the dark.", uk: "Той самий цвіт, темніший. Передні квіти сірувато-рожеві, а квіти в кутах тонуть у темряві." }
+        note: { en: "Like one stop less flash power, for example 1/8 instead of 1/4.", uk: "Подібно до потужності, меншої на один ступінь, наприклад 1/8 замість 1/4." }
+      - label: { en: Twice the light, uk: Удвічі більше світла }
+        image: edit:flash/blossom-more
+        alt: { en: "The same blossom, brighter. Many front flowers are white patches without petals, and more flowers show behind them.", uk: "Той самий цвіт, світліший. Багато передніх квітів стали білими плямами без пелюсток, а позаду видно більше квітів." }
+        note: { en: "The flowers behind come forward, and many in front turn white and lose their petals.", uk: "Задні квіти проступають, а багато передніх біліють і втрачають пелюстки." }
+    edit: { en: "the whole picture was made one stop darker or one stop lighter.", uk: "усе зображення зроблено на один ступінь темнішим або світлішим." }
+    caption:
+      en: An imitation of flash power. It changes the finished picture evenly, which comes close to a change of power only because almost all the light here seems to come from the flash.
+      uk: Імітація потужності спалаху. Вона рівномірно змінює готове зображення. На зміну потужності це схоже лише тому, що тут майже все світло, здається, дав спалах.
+  daylight:
+    kind: pair
+    items:
+      - image: lviv/10-blossom-and-windows
+        label: { en: By day, uk: Удень }
+      - image: lviv/12-night-blossom
+        label: { en: Flash at night, uk: Спалах уночі }
+    caption:
+      en: Pink blossom in two photos. By day the wall behind the branches is lit too. At night the flash lights the branches, and the gaps between them stay black.
+      uk: Рожевий цвіт на двох фото. Удень освітлена й стіна за гілками. Уночі спалах освітлює гілки, а просвіти між ними лишаються чорними.
+sources:
+  - { name: "Flash (photography), Wikipedia: fill flash, bouncing, loss of reach in high-speed sync", url: "https://en.wikipedia.org/wiki/Flash_(photography)" }
+  - { name: "Inverse-square law, Wikipedia: light and distance", url: "https://en.wikipedia.org/wiki/Inverse-square_law" }
+  - { name: "Nikon Z6III manual: flash modes", url: "https://onlinemanual.nikonimglib.com/z6III/en/flash_modes_115.html" }
+  - { name: "Nikon Z6III manual: flash sync speed", url: "https://onlinemanual.nikonimglib.com/z6III/en/csme_flash_sync_speed_262.html" }
+  - { name: "Fujifilm X-T3 manual: external flash units", url: "https://fujifilm-dsc.com/en/manual/x-t3/peripherals_and_options/external_flash_units/index.html" }
+  - { name: "Fujifilm: how to use high-speed sync flash", url: "https://www.fujifilm-x.com/en-gb/learning-centre/how-to-use-high-speed-sync-flash/" }
+  - { name: "Red-eye effect, Wikipedia", url: "https://en.wikipedia.org/wiki/Red-eye_effect" }
+  - { name: "Roelofs and others 2022: lighting and perceived attractiveness (summary read)", url: "https://pubmed.ncbi.nlm.nih.gov/34919069/" }
+  - { name: "De Brauwer and others 2019: flash photography and fish (summary read)", url: "https://pubmed.ncbi.nlm.nih.gov/30679714/" }
+  - { name: "Huang and others 2011: shutter noise, flash and lizards (summary read)", url: "https://doi.org/10.1093/czoolo/57.1.77" }
