@@ -35,13 +35,11 @@ Das Programm wählt nach der Farbe aus und weiß nicht, was ein Gegenstand ist. 
 
 ## Was darüber bekannt ist
 
-In [einer Studie von 1995](https://doi.org/10.1117/12.207555) bewerteten zehn Personen Fotos von Naturszenen mit veränderten Farben. Wurden die Farbtöne verschoben, sanken die Bewertungen für Qualität und Natürlichkeit, sobald sie vom Original abwichen. Die Farbstärke spielte eine geringere Rolle. Die Leute bevorzugten leicht die farbigeren Fassungen, obwohl diese ihnen etwas unnatürlich vorkamen.
-
-[Eine zweite Studie aus jenem Jahr](https://doi.org/10.2352/cic.1995.3.1.art00037) fand denselben Abstand zwischen Gefallen und Natürlichkeit. Er schrumpfte, wenn die Bilder dunkler waren. [In einer dritten, von 1997](https://pure.tue.nl/ws/files/1539825/621989.pdf), bevorzugten die Leute wiederum etwas mehr Farbe als im Original.
+[Eine Studie von 1995](https://doi.org/10.2352/cic.1995.3.1.art00037) fand einen Abstand zwischen Gefallen und Natürlichkeit: Die Leute bevorzugten farbigere Bilder, obwohl diese ihnen etwas unnatürlich vorkamen. Der Abstand schrumpfte, wenn die Bilder dunkler waren.
 
 In [einer Studie von 2023](https://doi.org/10.3758/s13423-023-02357-4) bewerteten Personen Alltagsfotos in voller Farbe, in Grau und mit halber Farbstärke. Angenehme Fotos wurden in voller Farbe als am angenehmsten bewertet. Unangenehme schnitten in Farbe schlechter ab als in Grau, in voller Farbe aber besser als mit halber.
 
-Von diesen vier Studien wurden nur die Zusammenfassungen gelesen. Vorgaben oder getönte Schatten kommen darin nicht vor.
+Von diesen beiden Studien wurden nur die Zusammenfassungen gelesen. Vorgaben oder getönte Schatten kommen darin nicht vor.
 
 ## Zum Ausprobieren
 

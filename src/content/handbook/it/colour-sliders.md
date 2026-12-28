@@ -35,13 +35,11 @@ Il programma sceglie in base al colore e non sa che cosa sia un oggetto. Una mod
 
 ## Che cosa se ne sa
 
-In [uno studio del 1995](https://doi.org/10.1117/12.207555), dieci persone hanno valutato foto di scene naturali con i colori modificati. Quando si cambiavano le tonalità, i giudizi su qualità e naturalezza scendevano appena ci si allontanava dall’originale. L’intensità del colore contava meno. Le persone preferivano leggermente le versioni più colorate, anche se le trovavano un po’ innaturali.
-
-[Un secondo studio dello stesso anno](https://doi.org/10.2352/cic.1995.3.1.art00037) ha trovato lo stesso divario tra gradimento e naturalezza. Si riduceva quando le immagini erano più scure. [In un terzo, del 1997](https://pure.tue.nl/ws/files/1539825/621989.pdf), le persone hanno di nuovo preferito un po’ più di colore rispetto all’originale.
+[Uno studio del 1995](https://doi.org/10.2352/cic.1995.3.1.art00037) ha trovato un divario tra gradimento e naturalezza: le persone preferivano le immagini più colorate, anche se le trovavano un po’ innaturali. Il divario si riduceva quando le immagini erano più scure.
 
 In [uno studio del 2023](https://doi.org/10.3758/s13423-023-02357-4), le persone hanno valutato foto di vita quotidiana a colori pieni, in grigio e con metà del colore. Le foto piacevoli sono state giudicate più piacevoli a colori pieni. Quelle spiacevoli hanno avuto giudizi peggiori a colori che in grigio, ma migliori a colori pieni che con metà del colore.
 
-Di questi quattro studi sono stati letti solo i riassunti. Non parlano di predefiniti né di ombre colorate.
+Di questi due studi sono stati letti solo i riassunti. Non parlano di predefiniti né di ombre colorate.
 
 ## Da provare
 

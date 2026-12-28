@@ -35,13 +35,11 @@ El programa elige por el color y no sabe qué es cada cosa. Un cambio en los roj
 
 ## Qué se sabe de ello
 
-En [un estudio de 1995](https://doi.org/10.1117/12.207555), diez personas puntuaron fotos de escenas naturales con los colores cambiados. Cuando se giraban los tonos, las notas de calidad y de naturalidad bajaban en cuanto se apartaban del original. La fuerza del color importaba menos. La gente prefería ligeramente las versiones con más color, aunque le parecían algo antinaturales.
-
-[Un segundo estudio de ese año](https://doi.org/10.2352/cic.1995.3.1.art00037) encontró la misma distancia entre lo que gusta y lo que parece natural. Se reducía cuando las imágenes eran más oscuras. [En un tercero, de 1997](https://pure.tue.nl/ws/files/1539825/621989.pdf), la gente volvió a preferir un poco más de color que en el original.
+[Un estudio de 1995](https://doi.org/10.2352/cic.1995.3.1.art00037) encontró una distancia entre lo que gusta y lo que parece natural: la gente prefería las imágenes con más color, aunque le parecían algo antinaturales. Esa distancia se reducía cuando las imágenes eran más oscuras.
 
 En [un estudio de 2023](https://doi.org/10.3758/s13423-023-02357-4), la gente puntuó fotos cotidianas a todo color, en grises y con la mitad de color. Las fotos agradables resultaron más agradables a todo color. Las desagradables recibieron peor nota en color que en grises, pero mejor a todo color que con la mitad.
 
-De estos cuatro estudios solo se han leído los resúmenes. No mencionan los ajustes preestablecidos ni las sombras teñidas.
+De estos dos estudios solo se han leído los resúmenes. No mencionan los ajustes preestablecidos ni las sombras teñidas.
 
 ## Para probar
 
