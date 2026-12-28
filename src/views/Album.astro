@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 	const all = await getCollection('series', (e) => !e.data.draft);
 	return all.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
-// kind 'collages' is the Collages page: one album with no trail, gear list, dates or specimen marks
+// kind 'collages' is the Collages page: one album with no trail, gear list, dates or photo study
 const { entry, kind = 'series' } = Astro.props;
 const art = kind === 'collages';
 const pick = <T,>(opts: T[], key: string) => opts[[...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % opts.length];
@@ -89,7 +89,6 @@ const items = photos.map((p) => ({
 			<div class="bar">
 				<span class="label" id="lb-count"></span>
 				<div class="tools">
-					{!art && <button type="button" id="lb-spec" aria-pressed="false" title={L.specimenHint}>{L.specimen}</button>}
 					<button type="button" id="lb-out" aria-label={L.zoomOut}>-</button>
 					<button type="button" id="lb-in" aria-label={L.zoomIn}>+</button>
 					<button type="button" id="lb-full">{L.fullscreen}</button>
@@ -297,8 +296,7 @@ const items = photos.map((p) => ({
 		});
 	</script>
 	<script>
-		import { attachViewFx, attachTileFx } from '../lib/view-fx';
-		attachViewFx();
+		import { attachTileFx } from '../lib/view-fx';
 		// collages stay as they are: no mark placing and no photo study
 		if (!document.querySelector('.wrap[data-kind="collages"]')) {
 			attachTileFx();

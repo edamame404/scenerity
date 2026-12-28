@@ -1,6 +1,5 @@
-// View modes for the photo viewer. "original" is the plain photo (the site as it always was); every other mode
-// draws the open photo through the ASCII studio engine (src/lib/ascii-studio.ts) with the look below.
-// The header and the viewer bar both list these; the choice is kept in localStorage under 'view'.
+// Looks that draw a photo through the ASCII studio engine (src/lib/ascii-studio.ts), used by the photo tiles and the photo study.
+// "original" is the plain photo.
 import type { Look } from '../lib/ascii-studio';
 
 export type ViewId = 'original' | 'ascii' | 'braille' | 'led' | 'stipple' | 'neon' | 'halftone' | 'lines' | 'dither' | 'glossary' | 'fluted' | 'specimen';
