@@ -1,12 +1,10 @@
-# Search engines are welcome. AI training crawlers are not.
+# Search engines are welcome, and so are the search bots of AI assistants (OAI-SearchBot, ChatGPT-User, PerplexityBot).
+# AI training crawlers are not.
 User-agent: GPTBot
-User-agent: ChatGPT-User
-User-agent: OAI-SearchBot
 User-agent: Google-Extended
 User-agent: ClaudeBot
 User-agent: anthropic-ai
 User-agent: CCBot
-User-agent: PerplexityBot
 User-agent: Bytespider
 User-agent: Applebot-Extended
 User-agent: Amazonbot
