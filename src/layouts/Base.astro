@@ -14,7 +14,6 @@ import social from '../data/social.json';
 import Dapple from '../components/Dapple.astro';
 import LangPicker from '../components/LangPicker.astro';
 import { LANGS, langOf, langInfo, href, swapPath, t, type Lang } from '../i18n';
-import { quotes } from '../data/quotes';
 
 // `langs`: the languages a page exists in, when that is not all of them; the others get no link to it
 interface Props { title?: string; description?: string; shadows?: string[]; langs?: Lang[]; }
@@ -26,8 +25,6 @@ const path = Astro.url.pathname;
 const nav = [
 	[href(lang, '/street-photography/'), L.photographs],
 	[href(lang, '/collages/'), L.collages],
-	// the Quotes page joins the menu once it has quotes (src/data/quotes.txt)
-	...(quotes.length ? [[href(lang, '/quotes/'), L.quotes]] : []),
 	[href(lang, '/about/'), L.about],
 ];
 const site = 'https://scenerity.org';
