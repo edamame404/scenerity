@@ -1,4 +1,4 @@
-## What it is
+## What is a lens filter?
 
 A filter is a piece of glass in front of the lens. It changes the light before it is recorded. Coloured glass is described in [black and white](handbook:black-and-white). Here are four other kinds:
 

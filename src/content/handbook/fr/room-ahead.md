@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que l’espace devant le sujet ?
 
 Un cygne vu de côté a un avant et un arrière. La partie de la photo qui se trouve devant lui, du côté où il regarde ou se déplace, est l’espace devant le sujet. En anglais, on l’appelle « lead room », et souvent « nose room » ou « looking room » quand il s’agit d’un visage. Une habitude courante est de laisser plus d’espace devant que derrière.
 

@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è la messa a fuoco manuale
 
-Con la messa a fuoco manuale (MF) la fotocamera lascia a te la distanza. Giri un anello sull’obiettivo, e la parte nitida della scena si avvicina o si allontana. Su alcuni telefoni un cursore fa la stessa cosa.
+La fotocamera lascia a te la distanza (messa a fuoco manuale, MF). Giri un anello sull’obiettivo, e la parte nitida della scena si avvicina o si allontana. Su alcuni telefoni un cursore fa la stessa cosa.
 
 [[flowers]]
 

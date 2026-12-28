@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist eine Dreieckskomposition?
 
-Ein Dreieck hat drei Ecken und drei gerade Seiten. Auf einem Foto kann es auf zwei Arten entstehen.
+Ein Dreieck hat drei Ecken und drei gerade Seiten. Prägt es den Aufbau eines Fotos, spricht man von einer Dreieckskomposition. Das Dreieck kann auf zwei Arten entstehen.
 
 - **Als Form.** Ein Dach, ein Segel, ein Berg oder ein Stück Himmel hat Kanten, denen Sie folgen können.
 - **Zwischen drei Dingen.** Drei Gesichter, Lampen oder Vögel stehen getrennt voneinander, und das Auge verbindet sie. Die Seiten sind [gedachte Linien](handbook:implied-lines).

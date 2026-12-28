@@ -1,4 +1,4 @@
-## Qué es
+## Qué es la edición no destructiva
 
 Muchos programas de fotografía no tocan el archivo original. Guardan una lista de cambios, como «más clara en esta medida, recortada por aquí», y te muestran la foto con la lista aplicada (edición no destructiva). Un año después puedes quitar uno de los cambios.
 
@@ -20,7 +20,7 @@ Otros programas escriben los cambios en la propia imagen. En ese caso, una copia
 
 [[swapped]]
 
-Una manera de recorrer los pasos va de lo grande a lo pequeño: el [recorte](handbook:cropping), la [luz](handbook:tone-sliders), el [color de la luz](handbook:white-balance-in-editing), y luego los colores sueltos, las partes sueltas y la [nitidez](handbook:sharpening). También puedes empezar por el color, o recortar al final del todo.
+Una manera de recorrer los pasos (flujo de trabajo) va de lo grande a lo pequeño: el [recorte](handbook:cropping), la [luminosidad](handbook:tone-sliders), el [balance de blancos](handbook:white-balance-in-editing), y luego los colores sueltos, las partes sueltas y la [nitidez](handbook:sharpening). También puedes empezar por el color, o recortar al final del todo.
 
 ## Una edición para toda una serie
 
@@ -33,7 +33,7 @@ Puede que algunos cambios no se copien. Fotos, en el Mac, no copia el recorte ni
 ## Lo que cuesta
 
 - La lista suele estar junto a la foto o en la biblioteca del propio programa. Si se pierde, queda el original y desaparece el trabajo.
-- Puede que otro programa no entienda la lista. Para mostrar el resultado en otro sitio, [guardas una imagen terminada](handbook:export).
+- Puede que otro programa no entienda la lista. Para mostrar el resultado en otro sitio, [exportas una imagen terminada](handbook:export).
 
 ## Apuntar por qué lo cambiaste
 

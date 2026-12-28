@@ -1,4 +1,4 @@
-## Qué es
+## Qué es la velocidad de obturación
 
 Una foto recoge luz durante cierto tiempo. Ese tiempo es la velocidad de obturación, o tiempo de exposición. Se escribe en segundos o en fracciones de segundo: 1/500 es corto, 1/4 es largo. En las cámaras suele llevar la marca S o Tv.
 
@@ -8,9 +8,9 @@ Todo lo que se mueve durante ese tiempo deja un rastro en la foto. Si el rastro 
 
 ## Qué cambia cuando la cambias
 
-**Un tiempo más corto.** Las cosas que se mueven se ven más nítidas, y entra menos luz. El material didáctico de Nikon sugiere, por ejemplo, 1/1000 para un ave en vuelo y 1/250 para una persona que camina.
+**Un tiempo más corto (velocidad rápida).** Las cosas que se mueven se ven más nítidas, y entra menos luz. El material didáctico de Nikon sugiere, por ejemplo, 1/1000 para un ave en vuelo y 1/250 para una persona que camina.
 
-**Un tiempo más largo.** Las cosas que se mueven dejan una estela borrosa (desenfoque de movimiento), y entra más luz. Las cosas quietas siguen nítidas si la cámara también está quieta. Cuando se te mueven las manos, sale movida toda la imagen; de eso trata [Cámara estable](handbook:camera-shake).
+**Un tiempo más largo (velocidad lenta).** Las cosas que se mueven dejan una estela borrosa (desenfoque de movimiento), y entra más luz. Las cosas quietas siguen nítidas si la cámara también está quieta. Cuando se te mueven las manos, sale movida toda la imagen; de eso trata [Cámara estable](handbook:camera-shake).
 
 [[pond]]
 

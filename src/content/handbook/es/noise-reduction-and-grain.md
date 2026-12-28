@@ -1,8 +1,8 @@
-## Qué es
+## Qué son el ruido y el grano
 
 Las motas finas que no estaban en la escena se llaman ruido en una foto digital y grano en la película. En las fotos digitales se notan más cuando había poca luz, como explica el artículo sobre la [ISO](handbook:iso).
 
-Hay dos tipos, y los programas suelen tener un control para cada uno:
+Hay dos tipos, y los programas suelen tener un control de reducción de ruido para cada uno:
 
 - **Ruido de luminosidad** (luminancia): motas más claras y más oscuras. Se parece un poco al grano de la película.
 - **Ruido de color** (crominancia): manchas verdes, moradas o rojas, que se ven mejor en las partes oscuras y lisas.

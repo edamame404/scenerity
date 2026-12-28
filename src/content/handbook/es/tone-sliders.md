@@ -1,4 +1,4 @@
-## Qué es
+## Qué son las luces altas y las sombras
 
 Un programa de edición puede aclarar u oscurecer una foto terminada, entera o por partes. La mayoría de los programas ofrecen algunos de estos controles deslizantes:
 
@@ -25,7 +25,7 @@ Los nombres y el sentido del movimiento cambian de un programa a otro. En darkta
 ## Lo que cuesta
 
 - Al aclarar las sombras se ve su ruido. Las motas ya estaban ahí, demasiado oscuras para notarse. También pueden aparecer franjas (bandas).
-- El blanco puro y el negro puro no guardan ningún detalle. Una mancha blanca, al oscurecerla, se convierte en un gris uniforme. Se ve en el artículo sobre el [histograma](handbook:histogram-and-clipping).
+- El blanco puro y el negro puro no guardan ningún detalle. Una mancha blanca, por ejemplo en un cielo quemado, se convierte en un gris uniforme al oscurecerla. Se ve en el artículo sobre el [histograma](handbook:histogram-and-clipping).
 - Un [archivo RAW](handbook:raw-and-jpeg) suele tener más margen para estos cambios que un JPEG.
 - Algunas herramientas dejan un resplandor a lo largo de los bordes cuando se llevan muy lejos (halos). El manual de darktable lo advierte en su herramienta de sombras y luces altas.
 

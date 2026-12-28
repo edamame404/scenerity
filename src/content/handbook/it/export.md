@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa vuol dire esportare una foto
 
-Quando finisci le modifiche, il programma scrive un nuovo file da far vedere agli altri (esportazione). Scegli quanti pixel ha, quanto è compresso e il tipo di file. Della stessa foto puoi avere una copia piccola per un messaggio e una grande per la carta.
+Quando finisci le modifiche, il programma scrive un nuovo file da far vedere agli altri (esportazione). Scegli quanti pixel ha (risoluzione), quanto è compresso e il tipo di file. Della stessa foto puoi avere una copia piccola per un messaggio e una grande per la stampa.
 
 ## Che cosa cambia quando la modifichi
 
@@ -22,7 +22,7 @@ Con lo stesso numero, foto diverse danno file di peso diverso.
 
 **Tipo di file.** Il JPEG si apre quasi ovunque e scarta una parte dei dettagli. Il PNG conserva ogni pixel, e in questo formato la foglia ha occupato 3981 KB. WebP e AVIF sono spesso più piccoli del JPEG con un aspetto simile. I programmi più vecchi possono non aprirli.
 
-**Colore.** Molti schermi sono predisposti per la gamma di colori sRGB. Un file salvato in [una gamma più ampia](handbook:colour-space) può apparire diverso in un programma che non ne tiene conto.
+**Colore.** Molti schermi sono predisposti per la gamma di colori sRGB. Un file salvato in [uno spazio colore più ampio](handbook:colour-space) può apparire diverso in un programma che non ne tiene conto.
 
 ## Dimensioni sulla carta
 
@@ -42,7 +42,7 @@ Uno schermo emette luce, la carta la riflette soltanto. Se lo schermo è molto l
 
 - I dettagli persi in una copia piccola o molto compressa non tornano quando la ingrandisci.
 - Ogni volta che salvi di nuovo un JPEG puoi perdere ancora qualcosa. Un file grande ci mette di più a essere inviato e ad aprirsi.
-- Il luogo in cui è stata scattata la foto può viaggiare [dentro il file](handbook:photo-data). Un iPhone lo include quando condividi una foto, a meno che tu non disattivi Posizione in Opzioni.
+- Il luogo in cui è stata scattata la foto può viaggiare [nei dati EXIF del file](handbook:photo-data). Un iPhone lo include quando condividi una foto, a meno che tu non disattivi Posizione in Opzioni.
 
 ## Che cosa è emerso dagli studi
 

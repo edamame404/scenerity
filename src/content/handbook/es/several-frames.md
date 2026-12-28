@@ -1,6 +1,6 @@
-## Qué es
+## Qué son la doble exposición y el HDR
 
-Una imagen terminada puede estar hecha con dos o más tomas. A veces se ve enseguida, como cuando dos escenas quedan una encima de otra. Muchas veces la cámara o el teléfono une las tomas por su cuenta, y puede que no lo notes.
+Una imagen terminada puede estar hecha con dos o más tomas. A veces se ve enseguida, como cuando dos escenas quedan una encima de otra (doble exposición). Muchas veces la cámara o el teléfono une las tomas por su cuenta, por ejemplo en el HDR, y puede que no lo notes.
 
 [[double]]
 
@@ -16,7 +16,7 @@ Una imagen terminada puede estar hecha con dos o más tomas. A veces se ve enseg
 
 **Más detalle (toma de alta resolución, pixel shift).** La cámara mueve el sensor en pasos diminutos entre una toma y otra. En un modelo, los archivos llegan a 80 megapíxeles con trípode y a 50 a pulso.
 
-**Nitidez de delante hacia atrás (apilado de enfoque).** Cada toma se enfoca a una distancia distinta, y se unen las partes nítidas. Se usa en fotos [de muy cerca](handbook:close-up), donde la zona nítida es muy fina.
+**Nitidez de delante hacia atrás (apilado de enfoque, en inglés focus stacking).** Cada toma se enfoca a una distancia distinta, y se unen las partes nítidas. Se usa en [fotografía macro](handbook:close-up), donde la zona nítida es muy fina.
 
 **Una vista más amplia (panorámica).** Giras la cámara despacio mientras hace muchas tomas y une sus bordes.
 

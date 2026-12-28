@@ -1,12 +1,12 @@
-## Was das ist
+## Was sind Kameraperspektiven?
 
-Die Höhe sagt, wo sich die Kamera befindet: nahe am Boden, auf Hüfthöhe, über Ihrem Kopf. Der Winkel sagt, wohin sie zeigt: nach oben, geradeaus oder nach unten. Auch eine Kamera am Boden kann geradeaus schauen.
+Zu einer Kameraperspektive gehören Höhe und Winkel. Die Höhe sagt, wo sich die Kamera befindet: nahe am Boden, auf Hüfthöhe, über Ihrem Kopf. Der Winkel sagt, wohin sie zeigt: nach oben, geradeaus oder nach unten. Auch eine Kamera am Boden kann geradeaus schauen.
 
 Die üblichen Bezeichnungen gehen vom Motiv aus:
 
 - Augenhöhe: Das Objektiv ist so hoch wie die Augen des Motivs. Bei einem Kind oder einem Hund heißt das, nach unten zu gehen.
-- Untersicht: von unten, mit Blick nach oben.
-- Aufsicht: von oben, mit Blick nach unten.
+- Untersicht (oft Froschperspektive genannt): von unten, mit Blick nach oben.
+- Aufsicht (oft Vogelperspektive genannt): von oben, mit Blick nach unten.
 - Draufsicht: senkrecht nach unten.
 - Bodenhöhe: auf dem Boden oder knapp darüber.
 
@@ -32,7 +32,7 @@ Die üblichen Bezeichnungen gehen vom Motiv aus:
 
 - Ein niedriger Standpunkt kann verdecken, was zwischen nahen und fernen Dingen liegt, und einen hellen Himmel ins Bild bringen, der womöglich eine andere [Belichtung](handbook:exposure) braucht.
 - Senkrecht von oben kann Ihr Schatten ins Bild fallen.
-- Nahe am Boden ist es schwerer, den Bildschirm zu sehen und die Kamera [waagerecht](handbook:level-and-tilt) zu halten.
+- Nahe am Boden ist es schwerer, den Bildschirm zu sehen und die Kamera [waagerecht zu halten](handbook:level-and-tilt).
 
 ## Was Studien ergeben haben
 

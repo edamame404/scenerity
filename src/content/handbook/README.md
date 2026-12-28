@@ -5,14 +5,15 @@ An article is written in English and Ukrainian, three files with one slug from `
 - `src/content/handbook/<slug>.yaml`: title, summary, cover, related topics, sample figures, sources
 - `src/content/handbook/en/<slug>.md` and `uk/<slug>.md`: the text
 
-It appears in the index, in "Related topics" and in previous and next as soon as all languages exist. Until then `HB_PARTIAL=1 npx astro dev` (or `build`) shows it in the languages that are ready; a build without it stops and lists what is missing. `draft: true` in the yaml keeps it out. The build stops when a text, photo, figure or sample is missing. Copy an existing article to start: `level-and-tilt` uses every figure kind but `pair` and `steps`, `aspect-ratio` has those two.
+It appears in the index, in "Related topics" and in previous and next as soon as all languages exist. Until then `HB_PARTIAL=1 npx astro dev` (or `build`) shows it in the languages that are ready; a build without it stops and lists what is missing. `draft: true` in the yaml keeps it out. What Google shows for it, a title and a description, goes into `src/data/search/<lang>.json` (rules in AGENTS.md, Search). The build stops when a text, photo, figure or sample is missing. Copy an existing article to start: `level-and-tilt` uses every figure kind but `pair` and `steps`, `aspect-ratio` has those two.
 
 ## The text
 
-Usual headings, in this order; leave one out when there is nothing true to say: What it is (Що це), What changes when you change it (Що змінюється...), What it costs (Чим за це платять), What studies found or What is known about it (Що показали дослідження / Що про це відомо), Things to try (Що спробувати). Use `##` only.
+Usual headings, in this order; leave one out when there is nothing true to say: the first asks what the topic is and names it (What is the rule of thirds? / Що таке правило третин), What changes when you change it (Що змінюється...), What it costs (Чим за це платять), What studies found or What is known about it (Що показали дослідження / Що про це відомо), Things to try (Що спробувати). Use `##` only.
 
 - A figure stands alone in its paragraph: `[[name]]`. Each figure of the yaml is used once, in the same order in both languages.
-- Link to another topic with `[words](handbook:slug)`. It stays plain text until that article exists.
+- Link to another topic with `[words](handbook:slug)`. It stays plain text until that article exists. The words name the topic, so the link makes sense when it is read on its own.
+- The name people search for (`src/data/search/<lang>.json`) stands in the headline, in the first heading and once near the start of the text, in a normal sentence. More is not needed. No sentence is there only to hold it.
 - `**Words.**` at the start of a paragraph are a run-in heading (lime line under it, no bold type).
 - Both languages say the same, paragraph by paragraph. Everyday words first, the photography term in brackets.
 - Say what a thing does, what changing it does and what it costs. The reader chooses: no best, no scores, no orders dressed as laws, nothing about what the reader's style should be, no criticism of the photos.

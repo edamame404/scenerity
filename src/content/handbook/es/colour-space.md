@@ -1,4 +1,4 @@
-## Qué es
+## Qué son el espacio de color y la profundidad de bits
 
 Un archivo de foto guarda cada color como tres números: rojo, verde y azul. El espacio de color dice a qué colores reales corresponden esos números. Funciona como una caja de pinturas: una caja más grande contiene colores más intensos.
 

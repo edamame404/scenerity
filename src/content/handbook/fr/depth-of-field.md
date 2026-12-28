@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la profondeur de champ ?
 
 Un objectif ne peut faire la mise au point qu’à une seule distance à la fois. Ce qui est un peu plus près ou un peu plus loin paraît encore assez net, puis devient peu à peu flou. La partie qui paraît nette, de son début à sa fin, est la profondeur de champ.
 

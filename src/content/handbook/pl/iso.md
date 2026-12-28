@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest ISO w aparacie
 
 Aparat zbiera światło, a potem ustala, jak jasno pokazać je na zdjęciu. ISO to liczba, która o tym mówi. Z tego samego światła ISO 200 daje plik dwa razy jaśniejszy niż ISO 100, a ISO 400 znowu dwa razy jaśniejszy. Każde podwojenie to jeden stopień.
 
@@ -32,7 +32,7 @@ W Fujifilm X-T3, gdy obie granice są osiągnięte, a zdjęcie nadal byłoby za 
 ## Jakim kosztem
 
 - Przy wysokiej wartości tracisz czystość cieni i część zapasu w jasnych miejscach.
-- Przy niskiej wartości tracisz jasność. W ciemnym pokoju może to oznaczać [dłuższy czas](handbook:shutter-speed) i poruszone zdjęcie.
+- Przy niskiej wartości tracisz jasność. W ciemnym pokoju może to oznaczać dłuższy [czas naświetlania](handbook:shutter-speed) i poruszone zdjęcie.
 - Rozszerzone niskie wartości zmniejszają rozpiętość między ciemnym a jasnym w aparatach Fujifilm X-T3 i OM System OM-1 Mark II. Przy rozszerzonych wysokich instrukcja Fujifilm ostrzega przed szumem w postaci plam.
 - Późniejsze [usuwanie szumu](handbook:noise-reduction-and-grain) usuwa też część drobnych szczegółów.
 

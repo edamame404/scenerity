@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è il micromosso
 
-Nessuno tiene una fotocamera perfettamente ferma. Mentre l’otturatore è aperto, i piccoli movimenti delle mani disegnano ogni punto della scena come una breve scia (mosso dovuto alla fotocamera). Se le scie sono abbastanza lunghe da vedersi, tutta la foto appare poco nitida.
+Nessuno tiene una fotocamera perfettamente ferma. Mentre l’otturatore è aperto, i piccoli movimenti delle mani disegnano ogni punto della scena come una breve scia (mosso dovuto alla fotocamera, o micromosso). Se le scie sono abbastanza lunghe da vedersi, tutta la foto appare poco nitida.
 
 È una cosa diversa da un soggetto che si muove: in quel caso il soggetto lascia una scia e le cose ferme intorno restano nitide. Di questo lato dell’argomento parla [Tempo di scatto e movimento](handbook:shutter-speed).
 

@@ -1,4 +1,4 @@
-## What it is
+## What are cuts and tangents in a photo?
 
 The frame ends somewhere, and each thing near its edge ends up in one of three ways. It stays whole with some space around it. It is cut. Or it just touches the edge (a tangent).
 

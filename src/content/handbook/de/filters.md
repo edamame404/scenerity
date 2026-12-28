@@ -1,9 +1,9 @@
-## Was das ist
+## Was ist ein Filter in der Fotografie?
 
 Ein Filter ist ein Stück Glas vor dem Objektiv. Er verändert das Licht, bevor es aufgezeichnet wird. Um farbiges Glas geht es unter [Schwarz-Weiß](handbook:black-and-white). Hier sind vier andere Arten:
 
 - einer, der manche Spiegelungen abschwächt (Polfilter)
-- einer, der gleichmäßig dunkel ist (Graufilter, ND)
+- einer, der gleichmäßig dunkel ist (Graufilter, ND-Filter)
 - einer, der an einem Ende dunkel und am anderen klar ist (Grauverlaufsfilter)
 - einer, der um helle Stellen einen Lichtschein legt (Mist- oder Diffusionsfilter)
 

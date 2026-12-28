@@ -1,6 +1,6 @@
-## What it is
+## What is a long exposure?
 
-The camera collects light for seconds or minutes, and everything that moves in that time is drawn over itself. Water turns smooth, car lights become lines, and a person who walks through may not show at all. Things that stand still stay clear.
+The camera collects light for seconds or minutes, and everything that moves during this long exposure is drawn over itself. Water turns smooth, car lights become lines, and a person who walks through may not show at all. Things that stand still stay clear.
 
 [[moving]]
 
@@ -30,7 +30,7 @@ Going from 1/125 of a second to 8 seconds lets in about 1000 times more light, w
 
 - The camera needs a tripod or another firm support. A remote or a timer keeps your finger from moving it.
 - Bright specks and other [noise](handbook:noise-reduction-and-grain) can appear.
-- Long exposure noise reduction can take as long again as the photo. On the Canon R6 Mark II you cannot shoot while it works.
+- Long exposure noise reduction can take as long again as the photo. On the Canon EOS R6 Mark II you cannot shoot while it works.
 - Leaves, boats and clouds move too, and they blur along with the water.
 - Phones need support as well. An iPhone in Night mode offers a longer time under Max, and Apple suggests a tripod.
 

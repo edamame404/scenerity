@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest ogniskowa obiektywu
 
 Liczba w milimetrach na obiektywie (ogniskowa) mówi, jak wąski jest jego widok. Mała liczba obejmuje dużą część sceny (szeroki kąt). Duża obejmuje małą część i pokazuje ją większą (teleobiektyw). Obiektyw zmiennoogniskowy (zoom) ma cały zakres takich liczb.
 

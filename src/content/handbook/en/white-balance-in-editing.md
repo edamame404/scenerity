@@ -1,6 +1,6 @@
-## What it is
+## How do you fix white balance after the shot?
 
-Lamps, sun and shade give light of different colours, and the camera decides which to treat as white. That decision is called [white balance](handbook:white-balance). In editing you can make it again.
+Lamps, sun and shade give light of different colours, and the camera decides which to treat as white. That decision is called [white balance](handbook:white-balance). In editing (post-production) you can make it again, for example to fix colours that came out too orange or too blue.
 
 Most programs give two sliders. One goes from blue to orange (temperature), the other from green to pink (tint).
 
@@ -36,7 +36,7 @@ When photos were taken in the same light, you can balance one and copy the setti
 
 A 2019 study by Afifi and others used over 65,000 pairs of wrongly and correctly balanced pictures. Finished pictures are hard to correct, its authors say, because the camera changes the colours again after setting the white balance, unevenly and differently from model to model.
 
-In a 2021 experiment with a person under different lights, what people chose depended on the colour of the background ([mixed light](handbook:mixed-light)). In a 2016 study with eight kinds of light, the white people liked changed with the light and with the subject.
+In a 2021 experiment with a person under different lights, what people chose depended on the colour of the background ([mixed light](handbook:mixed-light)). In a 2016 study with eight kinds of light, the shade of white that viewers liked changed with the light and with the subject.
 
 In a 2009 study people balanced the same photo differently when a second one, taken in other light, was shown beside it. In about 60 percent of 84 responses they then left more of the colour cast in.
 

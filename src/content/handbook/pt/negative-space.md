@@ -1,4 +1,4 @@
-## O que é
+## O que é o espaço negativo
 
 Algumas partes de uma foto têm pouca coisa: um céu limpo, água calma, neblina, uma parede nua. A área lisa em volta de um assunto se chama espaço vazio (espaço negativo). O próprio assunto é, então, o espaço positivo.
 
@@ -10,7 +10,7 @@ Vazio não quer dizer necessariamente branco ou sem nada. Uma parede escura ou n
 
 **O tamanho que o assunto parece ter.** Quanto mais espaço liso há, menor o assunto fica no quadro. Uma coisa pequena em um espaço amplo pode parecer distante, sozinha ou livre. Qual dessas impressões surge depende do assunto e de quem olha.
 
-**Quantas coisas competem.** Cada objeto, ponto claro e linha forte dá ao olhar mais um lugar para ir. Deixar coisas fora do quadro (simplificação) reduz esse número.
+**Quantas coisas competem.** Cada objeto, ponto claro e linha forte dá ao olhar mais um lugar para ir. Deixar coisas fora do quadro (simplificação) reduz esse número, e uma foto em que sobram poucas costuma ser chamada de minimalista.
 
 **A forma do espaço.** O espaço vazio também tem contorno. O vão entre uma asa e uma borda, ou a faixa acima de um muro, é uma forma que você pode alargar ou estreitar.
 

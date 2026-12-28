@@ -1,4 +1,4 @@
-## O que é
+## O que é a fotografia em preto e branco
 
 Uma foto em preto e branco (monocromática) conserva o quanto cada coisa é clara e deixa a cor de fora. A câmera ou o programa de edição precisa decidir em que cinza cada cor se transforma.
 
@@ -30,7 +30,7 @@ Os manuais das câmeras descrevem assim os filtros mais comuns:
 - Uma coisa que só se destacava pela cor pode desaparecer.
 - Mexer muito em uma cor deixa o grão e as manchas em blocos mais fáceis de ver, principalmente em um céu uniforme.
 - Se a câmera salva só um JPEG em preto e branco, as cores se perderam. Você ainda pode dar uma tonalidade a ele ou mudar o contraste, mas um filtro já não tem com que trabalhar.
-- Um [arquivo RAW](handbook:raw-and-jpeg) guarda as cores, então todos os filtros podem ser experimentados depois. Um JPEG em cores também pode ser passado para cinza mais tarde.
+- Um [arquivo RAW](handbook:raw-and-jpeg) guarda as cores, então todos os filtros podem ser experimentados depois. Um JPEG em cores também pode ser convertido para preto e branco mais tarde.
 
 ## O que os estudos encontraram
 

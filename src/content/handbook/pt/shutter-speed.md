@@ -1,4 +1,4 @@
-## O que é
+## O que é a velocidade do obturador
 
 Uma foto recolhe luz durante um certo tempo. Esse tempo é a velocidade do obturador, ou tempo de exposição. Ele é escrito em segundos ou em frações de segundo: 1/500 é curto, 1/4 é longo. Nas câmeras, costuma ser indicado por S ou Tv.
 

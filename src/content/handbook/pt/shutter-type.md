@@ -1,6 +1,6 @@
-## O que é
+## O que são o obturador mecânico e o eletrônico
 
-O obturador começa e termina o registro da luz. Uma câmera pode oferecer vários tipos.
+O obturador começa e termina o registro da luz. Uma câmera pode oferecer um ou vários tipos.
 
 - **Mecânico.** Cortinas na frente do sensor se abrem e se fecham.
 - **Primeira cortina eletrônica.** O sensor começa a foto sozinho, e uma cortina de verdade a termina.
@@ -26,7 +26,7 @@ Um [tempo de exposição](handbook:shutter-speed) mais curto deixa cada linha ma
 
 ## Faixas sob lâmpadas
 
-Muitas lâmpadas ficam mais claras e mais escuras 100 ou 120 vezes por segundo (cintilação). Um obturador eletrônico pode registrar algumas linhas em um momento claro e outras em um escuro (faixas). Com um tempo de leitura de 1/30 de segundo e 100 cintilações por segundo, cabem na foto cerca de três faixas escuras. Com tempos curtos, um obturador mecânico também pode dar uma luminosidade desigual. Não se sabe de nenhuma foto daqui que mostre isso.
+Muitas lâmpadas ficam mais claras e mais escuras 100 ou 120 vezes por segundo (cintilação, em inglês flicker). Um obturador eletrônico pode registrar algumas linhas em um momento claro e outras em um escuro (faixas). Com um tempo de leitura de 1/30 de segundo e 100 cintilações por segundo, cabem na foto cerca de três faixas escuras. Com tempos curtos, um obturador mecânico também pode dar uma luminosidade desigual. Não se sabe de nenhuma foto daqui que mostre isso.
 
 - A 1/100 sob uma lâmpada dessas, cada linha recebe um ciclo completo, e isso iguala a luz.
 - Algumas câmeras conseguem esperar o momento claro (redução de cintilação). Em três modelos verificados, isso não funciona com o obturador eletrônico.

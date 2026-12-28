@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist ISO in der Fotografie?
 
 Die Kamera sammelt Licht und legt dann fest, wie hell es im Foto erscheint. ISO ist die Zahl für diese Festlegung. ISO 200 ergibt aus demselben Licht eine doppelt so helle Datei wie ISO 100, und ISO 400 eine noch einmal doppelt so helle. Jede Verdopplung ist eine Stufe.
 
@@ -32,7 +32,7 @@ Sind bei der Fujifilm X-T3 beide Grenzen erreicht und wäre das Foto immer noch 
 ## Was das kostet
 
 - Ein hoher Wert kostet saubere Schatten und etwas Spielraum in den hellen Bereichen.
-- Ein niedriger Wert kostet Licht. In einem dunklen Raum kann das eine [längere Zeit](handbook:shutter-speed) und ein verwischtes Foto bedeuten.
+- Ein niedriger Wert kostet Licht. In einem dunklen Raum kann das eine [längere Verschlusszeit](handbook:shutter-speed) und ein verwischtes Foto bedeuten.
 - Erweiterte niedrige Werte verkleinern bei der Fujifilm X-T3 und der OM System OM-1 Mark II den Umfang zwischen Dunkel und Hell. Bei den erweiterten hohen warnt das Fujifilm-Handbuch vor fleckigem Rauschen.
 - Wer [Rauschen](handbook:noise-reduction-and-grain) später entfernt, entfernt auch einige feine Einzelheiten.
 

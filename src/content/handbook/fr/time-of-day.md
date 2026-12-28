@@ -1,6 +1,6 @@
-## Ce que c’est
+## De quoi dépend la lumière, de jour comme de nuit ?
 
-La même rue change du matin à la nuit, parce que la lumière change avec la hauteur du soleil, les nuages et les lampes.
+La même rue change du matin à la nuit, en passant par l’heure dorée et l’heure bleue, parce que la lumière change avec la hauteur du soleil, les nuages et les lampes.
 
 La hauteur du soleil se lit facilement sur une ombre. Quand le soleil est à mi-hauteur dans le ciel, à 45 degrés, un poteau et son ombre ont la même longueur. À 30 degrés, l’ombre est 1,7 fois plus longue que le poteau, et à 10 degrés, presque 6 fois.
 
@@ -30,7 +30,7 @@ Un outil de planification la compte à partir d’un soleil à 6 degrés de haut
 
 - La lumière d’un soleil bas change vite. Deux photos prises à dix minutes d’intervalle peuvent ne pas avoir la même couleur ou la même luminosité.
 - La nuit, une rue éclairée peut donner à l’appareil 100 à 250 fois moins de lumière que le plein soleil. La photo demande alors un temps de pose plus long, une ouverture plus grande ou une sensibilité ISO plus élevée.
-- Les appareils s’attendent à une certaine couleur de lumière. Sur un modèle Canon, le réglage lumière du jour correspond à environ 5 200 kelvins (l’unité de la couleur de la lumière), l’ombre à 7 000 et les ampoules ordinaires à 3 200. Plus le nombre est bas, plus la lumière est orange. Quand plusieurs sortes de lumière se rencontrent dans une image, un [seul réglage](handbook:white-balance) ne convient qu’à l’une d’elles.
+- Les appareils s’attendent à une certaine couleur de lumière. Sur un modèle Canon, le réglage lumière du jour correspond à environ 5 200 kelvins (l’unité de la couleur de la lumière), l’ombre à 7 000 et les ampoules ordinaires à 3 200. Plus le nombre est bas, plus la lumière est orange. Quand plusieurs sortes de lumière se rencontrent dans une image, un seul réglage de la [balance des blancs](handbook:white-balance) ne convient qu’à l’une d’elles.
 
 ## Ce que les études ont trouvé
 

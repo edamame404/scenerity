@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest przestrzeń negatywna
 
 W niektórych częściach zdjęcia dzieje się niewiele: czyste niebo, spokojna woda, mgła, goła ściana. Jednolity obszar wokół głównego motywu nazywa się pustą przestrzenią (przestrzenią negatywną). Sam motyw jest wtedy przestrzenią pozytywną.
 

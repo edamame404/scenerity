@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest kompensacja ekspozycji
 
-Aparat [mierzy światło](handbook:metering) i planuje, jak jasne będzie zdjęcie. Kompensacja ekspozycji pozwala mu powiedzieć: „jaśniej niż to” albo „ciemniej niż to”. Służy do tego pokrętło lub przycisk z plusem i minusem. W iPhonie jest to małe słońce obok ramki ostrości.
+Aparat [mierzy światło](handbook:metering) i planuje, jak jasne będzie zdjęcie. Kompensacja ekspozycji, nazywana też korekcją, pozwala mu powiedzieć: „jaśniej niż to” albo „ciemniej niż to”. Służy do tego pokrętło lub przycisk z plusem i minusem. W iPhonie jest to małe słońce obok ramki ostrości.
 
 Liczby oznaczają stopnie (EV). Plus 1 rozjaśnia zdjęcie tak, jak zrobiłoby to dwa razy więcej światła, a minus 1 przyciemnia je tak, jak o połowę mniej światła. W wielu aparatach wartość zmienia się co jedną trzecią: 1/3, 2/3, 1.
 

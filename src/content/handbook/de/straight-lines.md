@@ -1,4 +1,4 @@
-## Was das ist
+## Was sind waagerechte, senkrechte und diagonale Linien?
 
 Eine gerade Linie auf einem Foto ist meist eine Kante: von einer Wand, einer Stufe, einem Schatten, dem Meer. Sie kann waagerecht (horizontal), senkrecht (vertikal) oder schräg (diagonal) verlaufen. Das Wort diagonal wird auf zwei Arten gebraucht. Es kann jede schräge Linie meinen oder nur die Linie von einer Ecke des Bildes zur gegenüberliegenden.
 

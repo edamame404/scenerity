@@ -38,3 +38,10 @@ The list of languages is `LANGUAGES` in `src/i18n.ts`. English has no prefix; ev
 
 - It exists in every language of the site. English and Ukrainian are the originals; the other languages are translated from the English into `src/content/handbook/<lang>/`, and unlike the rest of the site a missing or unfinished translation stops the build. `HB_PARTIAL=1 npx astro build` (or `dev`) leaves unfinished pages out, for trials only.
 - Only finished articles show. Chapters and their order are in `src/data/handbook-chapters.json`; a slug listed there without an article shows nowhere.
+
+## Search
+
+- `src/data/search/<lang>.json` holds what Google shows: `title` and `desc` of the home page, the handbook's front page and every article, one file per language. `term` is the name people search for; it stands in brackets after a headline that does not hold it. `line` is the sentence under the home page's headline, `h1` the headline of the handbook's front page. Without an entry a page shows its headline and summary.
+- A new article needs an entry in all ten files. Title: at most 48 characters (Ukrainian 46, Japanese and Chinese 24), because the page adds " / Scenerity". Description: 110 to 155 characters (Japanese and Chinese 55 to 80). Both only promise what the article holds, and call nothing the best.
+- `src/lib/search.ts` and `src/layouts/Base.astro` write the page's one address (canonical), the picture for sharing and the page data (schema.org). `astro.config.mjs` writes `/sitemap.xml` and one page list per language from the finished pages.
+- After a build: `node scripts/check-search.mjs [dist]` reads every page the way a search engine does and must say "all good".

@@ -1,6 +1,6 @@
-## Ce que c’est
+## Que sont les réglages JPEG de l’appareil ?
 
-Quand un appareil enregistre un JPEG, il a déjà retouché l’image. Il fixe le contraste, renforce les contours et efface les petits points parasites. On peut souvent augmenter ou réduire ces effets dans le menu, parfois à l’intérieur d’un [style d’image](handbook:picture-styles).
+Quand un appareil enregistre un JPEG, il a déjà retouché l’image. Il fixe le contraste, renforce les contours et efface les petits points parasites. On peut souvent augmenter ou réduire ces effets dans le menu (réglages JPEG), parfois à l’intérieur d’un [style d’image](handbook:picture-styles).
 
 - **Le contraste** fixe l’écart entre le sombre et le clair. Les réglages des hautes lumières et des ombres font la même chose séparément pour les parties claires et pour les parties sombres.
 - **L’éclaircissement des ombres** remonte les zones sombres et retient les zones claires, zone par zone. Canon l’appelle Correction auto de luminosité (Auto Lighting Optimizer), Nikon D-Lighting actif et Sony Optimiseur de Dynamique (D-Range Optimizer).
@@ -32,7 +32,7 @@ Quand un appareil enregistre un JPEG, il a déjà retouché l’image. Il fixe l
 - Des ombres éclaircies peuvent montrer plus de bruit. Nikon signale aussi des ombres irrégulières avec certains sujets.
 - Selon Canon, quand l’éclaircissement des ombres est activé, une photo que vous avez assombrie exprès peut quand même sortir claire.
 - La clarté peut laisser des bandes plus sombres ou plus claires le long des contours marqués. Sur un Canon R5 Mark II, l’écran ne montre pas son effet pendant la prise de vue.
-- Même réglé sur Désactivé, un Nikon Z 8 peut réduire un peu le bruit.
+- Même réglé sur Désactivé, un Nikon Z8 peut réduire un peu le bruit.
 
 ## Si vous enregistrez en RAW
 

@@ -2,7 +2,7 @@
 // and the lines drawn over sample photos. How to write an article: src/content/handbook/README.md
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
 import chapters from '../data/handbook-chapters.json';
 import sizes from '../data/photo-sizes.json';
 import samples from '../data/handbook-samples.json';
@@ -10,6 +10,7 @@ import settings from '../data/handbook-settings.json';
 import shotFiles from '../data/handbook-shots.json';
 import shotWords from '../../scripts/handbook/shots.json';
 import { LANGS, type Lang } from '../i18n';
+import { photoWords } from '../album-words';
 import { words, strings, articleProblems, uiProblems } from './handbook-texts.mjs';
 
 /** One text in every language of the site. */
@@ -97,6 +98,14 @@ export function shotOf(ref: string) {
 	const name = ref.slice(5), made = (shotFiles as unknown as Record<string, Recorded & { size: number[] }>)[name], own = (shotWords as unknown as Record<string, { alt: Said }>)[name];
 	if (!made || !own) throw new Error(`Handbook: no shot "${name}". Add it to scripts/handbook/shots.json and run make_shots.py`);
 	return { ...made, alt: { ...Object.fromEntries(OWN.map((l) => [l, files[`${l}/shots`]?.[name] ?? own.alt.en])), ...own.alt } as Said };
+}
+/** What a photo of an album or a shot shows, in one language. */
+export async function altOf(photo: string, lang: Lang) {
+	if (photo.startsWith('shot:')) return shotOf(photo).alt[lang];
+	const [album, file] = photo.split('/');
+	const own = (await getEntry('series', album))?.data.photos.find((x) => x.file === file);
+	if (!own) throw new Error(`Handbook: "${photo}" is in no album of the site`);
+	return photoWords(lang, album, own).alt;
 }
 /** Undefined: no original was read, the settings are not known. An entry without an aperture: the original was read and holds no settings. */
 export const settingsOf = (photo: string): Recorded | undefined => photo.startsWith('shot:') ? shotOf(photo) : (settings as Record<string, Recorded>)[photo];

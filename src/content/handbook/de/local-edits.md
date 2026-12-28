@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist eine Maske in der Bildbearbeitung?
 
 Die meisten Regler verändern das ganze Foto. Eine Maske begrenzt eine Änderung auf einen Bereich, und außerhalb davon geschieht nichts.
 
@@ -12,7 +12,7 @@ Eine Maske lässt sich auf mehrere Arten anlegen:
 - Nach Helligkeit oder Farbe auswählen, zum Beispiel nur die Blautöne.
 - Das Programm den Himmel oder das Motiv suchen lassen, wenn es das kann.
 
-In der Dunkelkammer, vor der Zeit der Computer, blieb ein Teil des Abzugs heller, wenn man Licht von ihm fernhielt (Abwedeln), und er wurde dunkler, wenn man ihm mehr Licht gab (Nachbelichten).
+In der Dunkelkammer, vor der Zeit der Computer, blieb ein Teil des Abzugs heller, wenn man Licht von ihm fernhielt (Abwedeln, englisch „dodge“), und er wurde dunkler, wenn man ihm mehr Licht gab (Nachbelichten, englisch „burn“).
 
 ## Was sich ändert, wenn man es verändert
 
@@ -22,7 +22,7 @@ In der Dunkelkammer, vor der Zeit der Computer, blieb ein Teil des Abzugs heller
 
 **Die Stärke.** Eine schwache Änderung fällt weniger auf. Mehrere schwache können sich summieren.
 
-**Der Bereich.** Ein dunklerer Himmel zeigt mehr Form in den Wolken. Ein helleres Motiv [hebt sich ab](handbook:separation) von dem, was dahinter liegt. Haben zwei Lampen verschiedene Farben, können Sie mit einer Maske jede Seite für sich korrigieren, wie unter [Mischlicht](handbook:mixed-light) beschrieben.
+**Der Bereich.** Ein dunklerer Himmel zeigt mehr Form in den Wolken. Ein helleres Motiv [hebt sich vom Hintergrund ab](handbook:separation). Haben zwei Lampen verschiedene Farben, können Sie mit einer Maske jede Seite für sich korrigieren, wie unter [Mischlicht](handbook:mixed-light) beschrieben.
 
 [[gradient]]
 

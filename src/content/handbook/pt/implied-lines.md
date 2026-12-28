@@ -1,6 +1,6 @@
-## O que é
+## O que são linhas implícitas
 
-Algumas linhas de uma foto não estão lá. Ninguém as desenhou. Você vê três lâmpadas, e seu olhar as liga. Você vê um rosto virado para o lado e quer saber para o que ele está olhando. Uma linha assim se chama linha sugerida.
+Algumas linhas de uma foto não estão lá. Ninguém as desenhou. Você vê três lâmpadas, e seu olhar as liga. Você vê um rosto virado para o lado e quer saber para o que ele está olhando. Uma linha assim se chama sugerida, ou implícita.
 
 Uma [linha-guia](handbook:leading-lines) é um objeto: um caminho, um muro, um corrimão. Quem faz a linha sugerida é a pessoa que olha a foto.
 

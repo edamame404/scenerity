@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la apertura del diafragma
 
-Dentro de casi todos los objetivos hay un orificio que puede hacerse más grande o más pequeño. Es la abertura. Unas láminas finas se cierran a su alrededor.
+Dentro de casi todos los objetivos hay un orificio que puede hacerse más grande o más pequeño. Es la abertura, también llamada apertura. Unas láminas finas (el diafragma) se cierran a su alrededor.
 
 Su tamaño se escribe con un número f: f/2,8, f/8, f/16. Un número pequeño es un orificio grande. El número dice cuántas veces cabe el ancho del orificio en la distancia focal (los milímetros del objetivo), así que f/2 significa la mitad y f/16, una dieciseisava parte.
 
@@ -10,9 +10,9 @@ Los pasos completos habituales son 1,4, 2, 2,8, 4, 5,6, 8, 11, 16 y 22. Cada uno
 
 ## Qué cambia cuando la cambias
 
-**Un orificio más grande (número más bajo).** Entra más luz, así que el [tiempo](handbook:shutter-speed) puede ser más corto o la [ISO](handbook:iso) más baja. De lo cercano a lo lejano, se ve nítida una parte menor de la escena (poca profundidad de campo), y un fondo lejano se difumina más.
+**Un orificio más grande (diafragma abierto, número más bajo).** Entra más luz, así que el [tiempo de exposición](handbook:shutter-speed) puede ser más corto o la [ISO](handbook:iso) más baja. De lo cercano a lo lejano, se ve nítida una parte menor de la escena (poca profundidad de campo), y un fondo lejano se difumina más.
 
-**Un orificio más pequeño (número más alto).** Entra menos luz, y se ve nítida una parte mayor de la escena. De f/5,6 a f/11, la parte nítida suele hacerse más o menos el doble de profunda.
+**Un orificio más pequeño (diafragma cerrado, número más alto).** Entra menos luz, y se ve nítida una parte mayor de la escena. De f/5,6 a f/11, la parte nítida suele hacerse más o menos el doble de profunda.
 
 Cuánto sale nítido depende también de la distancia y de la distancia focal. Las cifras están en [Qué sale nítido y qué sale desenfocado](handbook:depth-of-field).
 

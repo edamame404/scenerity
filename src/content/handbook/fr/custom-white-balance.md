@@ -1,8 +1,8 @@
-## Ce que c’est
+## À quoi sert une charte de gris ?
 
-Vous tenez une carte grise ou blanche à la place du sujet, dans la même lumière, et vous la montrez à l’appareil. Il lit la couleur de la carte et décale toutes les couleurs jusqu’à ce que la carte n’ait plus de teinte. Il applique ensuite le même décalage aux photos suivantes (balance des blancs mesurée).
+Vous tenez une charte de gris, ou une carte blanche, à la place du sujet, dans la même lumière, et vous la montrez à l’appareil. Il lit la couleur de la carte et décale toutes les couleurs jusqu’à ce que la carte n’ait plus de teinte. Il applique ensuite le même décalage aux photos suivantes (balance des blancs manuelle, ou personnalisée).
 
-Une carte grise est faite pour cela : elle n’a pas de couleur propre. Les appareils acceptent aussi un objet blanc. Canon appelle ce réglage Personnalisé, Nikon Pré-réglage manuel et OM System balance des blancs de référence rapide (One-touch WB). Les étapes se ressemblent beaucoup :
+La charte, ou carte grise, est faite pour cela : elle n’a pas de couleur propre. Les appareils acceptent aussi un objet blanc. Canon appelle ce réglage Personnalisé, Nikon Pré-réglage manuel et OM System balance des blancs de référence rapide (One-touch WB). Les étapes se ressemblent beaucoup :
 
 - Remplissez la zone indiquée avec la carte, sans ombre dessus.
 - La carte ne doit être ni très sombre ni très claire. Certains appareils Fujifilm affichent UNDER (trop sombre) ou OVER (trop claire) quand c’est le cas.
@@ -29,14 +29,14 @@ Une charte de couleurs porte de nombreuses cases dont les couleurs sont connues.
 ## Ce que cela coûte
 
 - Il faut une carte, et une nouvelle mesure chaque fois que la lumière change.
-- Une mesure convient à une seule lumière. Avec une lampe et une fenêtre [dans la même image](handbook:mixed-light), l’autre lumière garde sa teinte.
+- Une mesure convient à une seule lumière. Avec une lampe et une fenêtre dans la même image ([lumières mélangées](handbook:mixed-light)), l’autre lumière garde sa teinte.
 - La couleur d’un coucher de soleil ou d’une bougie est supprimée elle aussi. Une autre [balance des blancs](handbook:white-balance) peut la garder.
 
 Avec des [fichiers RAW](handbook:raw-and-jpeg), vous pouvez photographier la carte une fois et cliquer dessus plus tard, à la retouche. Un JPEG laisse moins de marge. Une étude de 2019, dont seul le résumé a été lu ici, explique pourquoi : après la balance des blancs, l’appareil modifie encore les couleurs, et il est difficile de revenir en arrière.
 
 ## Ce que les études ont trouvé
 
-Dans une étude de 2025 [avec 20 personnes](handbook:white-balance), les photos dont la couleur avait été réglée à l’œil ont été jugées plus naturelles que les photos corrigées avec une charte de couleurs dans 72 % des essais.
+Dans une étude de 2025 avec 20 personnes, décrite dans l’article [Balance des blancs](handbook:white-balance), les photos dont la couleur avait été réglée à l’œil ont été jugées plus naturelles que les photos corrigées avec une charte de couleurs dans 72 % des essais.
 
 Pour une étude de 2022, des morceaux de silicone coloré ont été photographiés avec un seul appareil Nikon. Dans une boîte à l’éclairage uniforme (cabine à lumière), les couleurs étaient plus éloignées des couleurs mesurées après un étalonnage avec une carte grise que sans carte. L’article ne dit pas que les photos sans carte utilisaient le mode automatique.
 

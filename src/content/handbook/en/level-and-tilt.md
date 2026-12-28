@@ -1,6 +1,6 @@
-## What it is
+## What is a crooked horizon?
 
-Hold a camera and turn it like a steering wheel. That turn is the tilt of the photo (roll). At zero degrees, a calm sea runs exactly along the edge of the frame. Tip the camera, and the sea slopes the other way.
+Hold a camera and turn it like a steering wheel. That turn is the tilt of the photo (roll). At zero degrees, a calm sea runs exactly along the edge of the frame. Tip the camera, and the sea slopes the other way (a crooked horizon).
 
 [[turn]]
 

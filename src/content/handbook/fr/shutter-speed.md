@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la vitesse d’obturation ?
 
 Une photo recueille la lumière pendant un certain temps. Ce temps s’appelle la vitesse d’obturation, ou temps de pose. Il s’écrit en secondes ou en fractions de seconde : 1/500 est court, 1/4 est long. Sur les appareils, il est souvent noté S ou Tv.
 

@@ -1,4 +1,4 @@
-## O que é
+## O que é a regra dos terços
 
 Imagine duas linhas que atravessam a foto de lado a lado e duas de cima a baixo, a distâncias iguais. Elas cortam o quadro em nove partes do mesmo tamanho. A regra dos terços sugere pôr o assunto em uma dessas linhas ou em um dos quatro lugares onde elas se cruzam (muitas vezes chamados de pontos de ouro). O horizonte pode ficar na linha de cima ou na de baixo.
 

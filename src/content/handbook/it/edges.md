@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa succede ai bordi dell’inquadratura
 
 L’inquadratura finisce da qualche parte, e per ogni cosa vicina al bordo ci sono tre possibilità. Resta intera, con un po’ di spazio intorno. Viene tagliata. Oppure tocca appena il bordo (tangente).
 

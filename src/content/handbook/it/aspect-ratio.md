@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è il rapporto d’aspetto
 
-La forma di un’inquadratura si scrive con due numeri: il lato lungo e il lato corto (rapporto d’aspetto, o formato). In una foto 3:2 il lato lungo è una volta e mezza quello corto. Un quadrato è 1:1. I numeri non dicono niente sulle dimensioni, quindi una foto piccola e una stampa grande possono avere la stessa forma.
+Le proporzioni di un’inquadratura si scrivono con due numeri: il lato lungo e il lato corto (rapporto d’aspetto, o formato). In una foto 3:2 il lato lungo è una volta e mezza quello corto. Un quadrato è 1:1. I numeri non dicono niente sulle dimensioni, quindi una foto piccola e una stampa grande possono avere la stessa forma.
 
 Quando si tiene la fotocamera in verticale, i numeri si scrivono spesso al contrario, per esempio 2:3 o 4:5.
 

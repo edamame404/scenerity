@@ -1,4 +1,4 @@
-## Co to jest
+## Co to są kąty na zdjęciu
 
 Kąt mówi, jak bardzo jedna linia jest odwrócona od drugiej. Mierzy się go w stopniach. Pełny obrót ma ich 360, ćwierć obrotu 90.
 

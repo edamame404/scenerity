@@ -1,6 +1,6 @@
-## Co to jest
+## Na czym polega kadrowanie portretów
 
-Gdy w kadrze pojawia się człowiek, za każdym razem wracają dwa pytania. Ile miejsca zostaje nad głową (po angielsku headroom)? A jeśli nie mieści się cała postać, w którym miejscu przetnie ją krawędź zdjęcia?
+Gdy robisz komuś portret, przy kadrowaniu za każdym razem wracają dwa pytania. Ile miejsca zostaje nad głową (po angielsku headroom)? A jeśli nie mieści się cała postać, w którym miejscu przetnie ją krawędź zdjęcia?
 
 Tam, gdzie ta strona pokazuje różne kadry, ludzi zastępują posągi, żeby na jej potrzeby nie trzeba było przycinać żadnej osoby.
 

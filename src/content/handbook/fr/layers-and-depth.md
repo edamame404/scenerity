@@ -1,6 +1,6 @@
-## Ce que c’est
+## Que sont le premier plan et l’arrière-plan ?
 
-Beaucoup de scènes peuvent se diviser en trois parties selon la distance : ce qui est près (premier plan), ce qui est au milieu (plan intermédiaire) et ce qui est loin (arrière-plan). On appelle ces parties des plans, ou des couches. Une photo peut contenir les trois ou un seul, et c’est vous qui décidez où passent les limites.
+Beaucoup de scènes peuvent se diviser en trois parties selon la distance : ce qui est près (premier plan), ce qui est au milieu (plan intermédiaire, ou second plan) et ce qui est loin (arrière-plan). On appelle ces parties des plans, ou des couches. Une photo peut contenir les trois ou un seul, et c’est vous qui décidez où passent les limites.
 
 [[bay]]
 

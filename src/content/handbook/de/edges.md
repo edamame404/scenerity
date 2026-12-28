@@ -1,6 +1,6 @@
-## Was das ist
+## Was geschieht am Bildrand?
 
-Irgendwo hört das Bild auf, und für jedes Ding nahe am Bildrand gibt es drei Möglichkeiten. Es bleibt ganz und hat etwas Platz um sich. Es wird abgeschnitten. Oder es berührt den Rand gerade eben (Tangente).
+Irgendwo hört das Bild auf, und für jedes Ding nahe am Bildrand gibt es drei Möglichkeiten. Es bleibt ganz und hat etwas Platz um sich. Es wird angeschnitten. Oder es berührt den Rand gerade eben (Tangente).
 
 [[gondola]]
 

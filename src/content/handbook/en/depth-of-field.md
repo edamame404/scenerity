@@ -1,4 +1,4 @@
-## What it is
+## What is depth of field?
 
 A lens can focus on only one distance at a time. Things a little nearer or further still look sharp enough, and then they slowly turn soft. The part that looks sharp, from its near end to its far end, is the depth of field.
 
@@ -28,7 +28,7 @@ Focus far enough away, and everything from half that distance to the horizon loo
 
 - A smaller hole gives more depth and less light. The photo then needs a longer time or a higher ISO.
 - A very small hole softens fine detail everywhere, because light spreads at its edge (diffraction).
-- A thin sharp part leaves little room for a focus error or a small movement.
+- A thin sharp part (shallow depth of field) leaves little room for a focus error or a small movement.
 - Real depth cannot be added later. Blur can be imitated with a mask or a depth map.
 
 [[ring]]

@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest ręczne ustawianie ostrości
 
-Przy ręcznym ustawianiu ostrości (MF) aparat zostawia odległość tobie. Obracasz pierścień na obiektywie, a ostra część sceny przesuwa się bliżej lub dalej. W niektórych telefonach to samo robi suwak.
+Gdy ustawiasz ostrość ręcznie (manual focus, MF), aparat zostawia odległość tobie. Obracasz pierścień na obiektywie, a ostra część sceny przesuwa się bliżej lub dalej. W niektórych telefonach to samo robi suwak.
 
 [[flowers]]
 
@@ -39,7 +39,7 @@ Fujifilm X-T3 ma dwie wersje takiej skali: jedną dla odbitek, drugą do ogląda
 
 ## Co o tym wiadomo
 
-Producenci opisują, co robi każda z tych pomocy. Nie znaleziono badania, które porównuje, jak dokładnie ludzie ustawiają ostrość z konturami, z powiększeniem i na oko.
+Producenci opisują, co robi każda z tych pomocy. Nie znaleziono badania, które porównywałoby, jak dokładnie ludzie ustawiają ostrość z konturami, z powiększeniem i na oko.
 
 Jeden fotograf opublikował dwa testy na nieruchomych tablicach. W Nikonie Z8 zdjęcia z ostrością ustawioną ręcznie przy mocno powiększonym podglądzie wyszły mniej więcej tak samo ostre jak z autofokusem. W Nikonie D850 z obiektywem 85 mm przy f/1,4 kontury obejmowały głębokość około 21 milimetrów na najniższym poziomie i 39 na najwyższym. On sam uznał za ostre tylko około 15.
 

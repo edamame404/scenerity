@@ -1,6 +1,6 @@
-## Was das ist
+## Was sind geschwungene Linien?
 
-Eine Kurve ist eine Linie, die ihre Richtung nach und nach ändert, ohne Ecke. Das kann ein Ufer sein oder eine Straße.
+Eine Kurve ist eine geschwungene Linie: Sie ändert ihre Richtung nach und nach, ohne Ecke. Das kann ein Ufer sein oder eine Straße.
 
 **Ein Bogen.** Die Linie biegt sich auf ganzer Länge zur selben Seite, wie der Buchstabe C. Ein Stück eines Kreises heißt Kreisbogen.
 
@@ -29,7 +29,7 @@ Eine Kurve, die sich um einen Punkt windet, hat einen eigenen Artikel: [Spiralen
 ## Was das kostet
 
 - Eine lange Kurve braucht Platz, der dann dem Motiv fehlt.
-- Manche Objektive biegen gerade Linien nahe am Bildrand. Mehr dazu unter [Was das Objektiv hinzufügt](handbook:lens-traits).
+- Manche Objektive biegen gerade Linien nahe am Bildrand. Mehr dazu unter [Abbildungsfehler](handbook:lens-traits).
 
 ## Was Hogarth schrieb
 

@@ -1,4 +1,4 @@
-## O que é
+## O que é a proporção da imagem
 
 O formato de um quadro se escreve com dois números: o lado maior e o lado menor (proporção da imagem, em inglês aspect ratio). Em uma foto 3:2, o lado maior tem uma vez e meia o comprimento do menor. Um quadrado é 1:1. Os números não dizem nada sobre o tamanho: uma foto pequena e uma impressão grande podem ter o mesmo formato.
 
@@ -18,7 +18,7 @@ Quando a câmera fica na vertical, os números muitas vezes são escritos ao con
 
 ## Na horizontal ou na vertical
 
-Virar a câmera também muda o formato. Isso não custa nenhum pixel, porque o sensor inteiro é usado nas duas posições. Recortar um quadro vertical 4:5 de uma foto horizontal 3:2 conserva só cerca de metade da imagem.
+Virar a câmera também muda o formato, de paisagem para retrato ou o contrário. Isso não custa nenhum pixel, porque o sensor inteiro é usado nas duas posições. Recortar um quadro vertical 4:5 de uma foto horizontal 3:2 conserva só cerca de metade da imagem.
 
 [[turned]]
 

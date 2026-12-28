@@ -1,4 +1,4 @@
-## Was das ist
+## Was passiert beim Schärfen eines Fotos?
 
 Eine Kante im Foto ist die Stelle, an der Dunkel auf Hell trifft. Beim Schärfen wird die dunkle Seite etwas dunkler und die helle etwas heller. Das Auge findet die Kante dann leichter, und das Foto wirkt knackiger. Neue Einzelheiten entstehen dabei nicht.
 

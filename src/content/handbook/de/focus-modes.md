@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist der Unterschied zwischen AF-S und AF-C?
 
 Wenn Sie den Auslöser halb herunterdrücken, misst die Kamera, wie weit das Motiv entfernt ist, und stellt das Objektiv darauf ein. Der Fokusmodus legt fest, was danach geschieht.
 

@@ -1,10 +1,10 @@
-## Co to jest
+## Co to jest akcent kolorystyczny
 
-Akcent kolorystyczny to niewielki obszar, którego kolor wyraźnie różni się od wszystkiego wokół: czerwona walizka na szarym kamieniu, żółty płaszcz we mgle.
+Czerwona walizka na szarym kamieniu, żółty płaszcz we mgle: niewielki obszar, którego kolor wyraźnie różni się od wszystkiego wokół, nazywa się akcentem kolorystycznym.
 
 [[suitcase]]
 
-Kolory dzieli się też na ciepłe i chłodne. Ciepłe to zwykle czerwień, pomarańcz i żółć. Chłodne to zwykle błękit i niebieskozielony. Źródła nie są zgodne co do tego, gdzie dokładnie przebiega granica między tymi grupami.
+Kolory dzieli się też na ciepłe i chłodne (zimne). Ciepłe to zwykle czerwień, pomarańcz i żółć. Chłodne to zwykle błękit i niebieskozielony. Źródła nie są zgodne co do tego, gdzie dokładnie przebiega granica między tymi grupami.
 
 ## Co się zmienia wraz z akcentem
 

@@ -1,8 +1,8 @@
-## Ce que c’est
+## Qu’est-ce qu’une spirale ?
 
 Une spirale tourne autour d’un centre tout en s’en éloignant. Un cercle, lui, reste à la même distance et se referme.
 
-On rencontre des spirales dans les coquillages, les cordes enroulées, les grilles en fer et la pierre sculptée. L’enroulement que l’on voit sur les bâtiments anciens a son propre nom, la volute.
+On rencontre différents types de spirales dans les coquillages, les cordes enroulées, les grilles en fer et la pierre sculptée. L’enroulement que l’on voit sur les bâtiments anciens a son propre nom, la volute.
 
 [[scrolls]]
 

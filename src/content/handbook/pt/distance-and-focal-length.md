@@ -1,4 +1,4 @@
-## O que é
+## O que é a distância focal
 
 O número em milímetros de uma lente (distância focal) diz se a vista dela é ampla ou estreita. Um número pequeno abrange muito da cena (grande-angular). Um número grande abrange uma parte pequena e mostra essa parte maior (teleobjetiva). Uma lente zoom cobre uma faixa de números.
 
@@ -16,7 +16,7 @@ A distância é o lugar onde você está. Tanto aproximar com o zoom quanto cheg
 
 **O próximo e o distante.** Uma coisa duas vezes mais distante parece ter metade do tamanho. Digamos que um amigo esteja a 1 metro de você, e uma árvore, 10 metros atrás dele. A árvore está 11 vezes mais longe que ele. Recue até ficar a 5 metros do amigo, e ela estará só 3 vezes mais longe que ele. Aproxime com o zoom até o amigo ficar do tamanho de antes, e a árvore parecerá bem maior do que parecia.
 
-É por isso que coisas distantes parecem próximas umas das outras em muitas fotos feitas com teleobjetiva (compressão): quem fotografou estava longe. De perto e com uma grande-angular, a coisa mais próxima parece enorme, e o resto, pequeno.
+É por isso que coisas distantes parecem próximas umas das outras em muitas fotos feitas com teleobjetiva (compressão de planos): quem fotografou estava longe. De perto e com uma grande-angular, a coisa mais próxima parece enorme, e o resto, pequeno.
 
 [[harbour]]
 

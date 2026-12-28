@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la ley de la mirada
 
-Un cisne visto de lado tiene una parte de delante y otra de detrás. La zona de la foto que queda delante de él, en el lado hacia el que mira o se mueve, es el espacio delante (aire). Una costumbre extendida es dejar más espacio delante que detrás. Con una cara suele llamarse ley de la mirada.
+Un cisne visto de lado tiene una parte de delante y otra de detrás. La zona de la foto que queda delante de él, en el lado hacia el que mira o se mueve, es el espacio delante (aire). Una costumbre extendida es dejar más espacio delante que detrás. Con una cara suele llamarse ley de la mirada, y con algo que se mueve, ley del movimiento.
 
 Un motivo que está de frente a la cámara no tiene ese lado.
 

@@ -1,6 +1,6 @@
-## Co to jest
+## Co to są linie proste i kompozycja diagonalna
 
-Linia prosta na zdjęciu to zwykle krawędź: ściany, stopnia, cienia, morza. Może biec poziomo, pionowo albo na skos (po przekątnej). Słowa „przekątna” używa się na dwa sposoby. Może ono oznaczać dowolną linię skośną albo tylko linię z jednego rogu kadru do przeciwległego.
+Linia prosta na zdjęciu to zwykle krawędź: ściany, stopnia, cienia, morza. Może biec poziomo, pionowo albo na skos (po przekątnej). Słowa „przekątna” używa się na dwa sposoby. Może ono oznaczać dowolną linię skośną albo tylko linię z jednego rogu kadru do przeciwległego. Gdy na zdjęciu przeważają linie skośne, mówi się o kompozycji diagonalnej.
 
 [[window]]
 

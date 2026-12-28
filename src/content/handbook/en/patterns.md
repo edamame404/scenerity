@@ -1,4 +1,4 @@
-## What it is
+## What are pattern, rhythm and texture?
 
 A pattern is something that repeats: windows, tiles, chairs, leaves. If it repeats in one direction, it makes a row (a frieze). If it repeats in two, it covers a surface, as tiles do.
 
@@ -24,7 +24,7 @@ One thing in the row can differ in colour, shape, size or direction, or be missi
 
 ## Texture and light
 
-Light that slides across a surface [from the side](handbook:light-direction) gives each bump a small shadow, and the texture shows more. A closer view brings out finer detail.
+[Light from the side](handbook:light-direction) slides across a surface and gives each bump a small shadow, so the texture shows more. A closer view brings out finer detail.
 
 [[stump]]
 

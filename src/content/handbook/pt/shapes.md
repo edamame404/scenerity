@@ -1,6 +1,6 @@
-## O que é
+## O que são formas geométricas
 
-Muitas coisas em uma foto se aproximam de uma forma simples. Um prato é um círculo, uma porta é um retângulo, uma placa de “Pare” tem oito lados (um octógono). Uma estrela é uma forma cujos cantos apontam ora para fora, ora para dentro.
+Muitas coisas em uma foto se aproximam de uma forma geométrica simples. Um prato é um círculo, uma porta é um retângulo, uma placa de “Pare” tem oito lados (um octógono). Uma estrela é uma forma cujos cantos apontam ora para fora, ora para dentro.
 
 As coisas com volume também têm formas simples: uma caixa, uma lata (cilindro), um chapéu de aniversário (cone) ou uma bola (esfera).
 

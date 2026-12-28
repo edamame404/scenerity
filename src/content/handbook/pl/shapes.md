@@ -1,4 +1,4 @@
-## Co to jest
+## Jakie kształty widać na zdjęciu
 
 Wiele rzeczy na zdjęciu przypomina prostą figurę. Talerz to koło, drzwi to prostokąt, a znak stop ma osiem boków (ośmiokąt). Gwiazda to figura, której rogi są zwrócone na przemian na zewnątrz i do środka.
 

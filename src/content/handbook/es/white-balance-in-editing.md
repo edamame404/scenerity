@@ -1,6 +1,6 @@
-## Qué es
+## Qué es corregir el balance de blancos
 
-Las lámparas, el sol y la sombra dan luz de distintos colores, y la cámara decide cuál debe tratar como blanca. Esa decisión se llama [balance de blancos](handbook:white-balance). Al editar puedes volver a tomarla.
+Las lámparas, el sol y la sombra dan luz de distintos colores, y la cámara decide cuál debe tratar como blanca. Esa decisión se llama [balance de blancos](handbook:white-balance). Al editar puedes volver a tomarla y corregir los colores.
 
 La mayoría de los programas ofrecen dos controles deslizantes. Uno va del azul al naranja (temperatura), y el otro, del verde al rosa (matiz).
 
@@ -36,7 +36,7 @@ Cuando las fotos se hicieron con la misma luz, puedes equilibrar una y copiar el
 
 En un estudio de 2019, Afifi y otros autores usaron más de 65 000 parejas de imágenes con el balance de blancos mal y bien ajustado. Las imágenes terminadas son difíciles de corregir, dicen los autores, porque la cámara vuelve a cambiar los colores después de ajustar el balance de blancos, de forma desigual y distinta en cada modelo.
 
-En un experimento de 2021 con una persona bajo distintas luces, lo que elegía la gente dependía del color del fondo ([luz mezclada](handbook:mixed-light)). En un estudio de 2016 con ocho tipos de luz, el blanco que gustaba cambiaba con la luz y con el motivo.
+En un experimento de 2021 con una persona bajo distintas luces, lo que elegía la gente dependía del color del fondo ([luz mixta](handbook:mixed-light)). En un estudio de 2016 con ocho tipos de luz, el blanco que gustaba cambiaba con la luz y con el motivo.
 
 En un estudio de 2009, la gente equilibró la misma foto de otra manera cuando se mostraba al lado una segunda, hecha con otra luz. En cerca del 60 % de las 84 respuestas dejaron entonces más dominante de color.
 

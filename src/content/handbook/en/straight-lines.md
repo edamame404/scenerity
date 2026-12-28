@@ -1,4 +1,4 @@
-## What it is
+## What are horizontal, vertical and diagonal lines?
 
 A straight line in a photo is usually an edge: of a wall, a step, a shadow, the sea. It can run level (horizontal), upright (vertical) or at a slant (diagonal). The word diagonal is used in two ways. It can mean any slanting line, or only the line from one corner of the frame to the other.
 

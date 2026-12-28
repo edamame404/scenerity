@@ -1,6 +1,6 @@
-## Qué es
+## Qué es el centro de interés de una foto
 
-El motivo es aquello de lo que trata la foto, y eso lo decide quien la hace. La atención es adónde mira la gente, y en eso la imagen también influye.
+El motivo es aquello de lo que trata la foto, y eso lo decide quien la hace. La atención es adónde mira la gente, y el sitio que la atrae primero es el centro de interés. En eso la imagen también influye.
 
 Algunas cosas suelen atraer la mirada: las caras, las personas, los animales, las palabras y las zonas que se diferencian mucho de lo que las rodea. Un programa de ordenador puede calcular de forma aproximada cuáles son esos sitios y hacer que brillen en una copia de la imagen (mapa de atención o mapa de saliencia).
 

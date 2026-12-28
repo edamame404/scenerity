@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce qu’un cadre dans le cadre ?
 
-Toute photo a déjà un cadre : ses quatre bords. Un deuxième apparaît quand quelque chose, dans la scène, entoure le sujet (cadre secondaire). Ce peut être une fenêtre, une porte ouverte, une arche, une ouverture dans un mur ou les branches d’un arbre.
+Toute photo a déjà un cadre : ses quatre bords. Un deuxième apparaît quand quelque chose, dans la scène, entoure le sujet (surcadrage). Ce peut être une fenêtre, une porte ouverte, une arche, une ouverture dans un mur ou les branches d’un arbre.
 
 Il peut avoir n’importe quelle forme, et il peut rester ouvert. Des branches en haut et un tronc d’un côté forment un cadre partiel.
 
@@ -12,7 +12,7 @@ Il peut avoir n’importe quelle forme, et il peut rester ouvert. Des branches e
 
 **L’endroit où semble se tenir la personne qui regarde.** Une fenêtre ou une ouverture montre que la photo a été prise de derrière quelque chose. Un guide destiné aux cinéastes dit que cela peut donner l’impression d’observer à distance.
 
-**Le nombre de plans.** Un cadre proche et une vue lointaine forment deux [plans](handbook:layers-and-depth). Des guides disent que cela peut ajouter de la profondeur. Quand le cadre et le sujet sont tous deux de simples formes noires, rien ne montre lequel est le plus proche.
+**Le nombre de plans.** Un cadre proche et une vue lointaine forment deux plans ([premier plan et arrière-plan](handbook:layers-and-depth)). Des guides disent que cela peut ajouter de la profondeur. Quand le cadre et le sujet sont tous deux de simples formes noires, rien ne montre lequel est le plus proche.
 
 [[forest]]
 
@@ -43,7 +43,7 @@ L’une a suivi le regard de personnes devant des photos dont la composition ent
 
 Dans une autre, un vrai cadre était placé à une certaine distance d’une photo. Les 32 personnes ont jugé la scène plus profonde que sans lui. Dans un deuxième test, 12 personnes ont vu plus de profondeur avec le cadre devant ou derrière la photo qu’avec le cadre à la même distance qu’elle. Ce cadre était un objet séparé : l’effet d’une arche à l’intérieur d’une photo n’a donc pas été testé ici.
 
-La troisième a trouvé que le regard va plus tôt et plus souvent vers les parties nettes d’une photo que vers les parties floues. Quand il fallait trouver une zone nette ou une zone floue, c’est la floue qui était trouvée le plus vite ([en savoir plus](handbook:blur-and-vignette)).
+La troisième a trouvé que le regard va plus tôt et plus souvent vers les parties nettes d’une photo que vers les parties floues. Quand il fallait trouver une zone nette ou une zone floue, c’est la floue qui était trouvée le plus vite (voir [Flou ajouté et coins plus sombres](handbook:blur-and-vignette)).
 
 ## À essayer
 

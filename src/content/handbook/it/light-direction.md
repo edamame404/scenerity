@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la direzione della luce
 
 La luce arriva su una cosa da una certa parte: dalla tua, da sinistra o da destra, dall’alto, oppure da dietro la cosa stessa. Le ombre vanno nella direzione opposta alla luce. Se l’ombra cade verso di te, la luce è davanti a te. Se si nasconde dietro la cosa, la luce è alle tue spalle.
 

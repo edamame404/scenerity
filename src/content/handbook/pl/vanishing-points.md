@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest perspektywa zbieżna
 
-Im dalej coś jest, tym mniejsze się wydaje (perspektywa). Tak samo maleje odstęp między dwiema ścianami albo dwiema szynami, dlatego równoległe linie, które biegną od ciebie w dal, na zdjęciu zbliżają się do siebie. Jeśli je przedłużysz, spotkają się w jednym punkcie (punkt zbiegu).
+Im dalej coś jest, tym mniejsze się wydaje (perspektywa). Tak samo maleje odstęp między dwiema ścianami albo dwiema szynami, dlatego równoległe linie, które biegną od ciebie w dal, na zdjęciu zbliżają się do siebie (perspektywa zbieżna). Jeśli je przedłużysz, spotkają się w jednym punkcie (punkt zbiegu).
 
 [[street]]
 

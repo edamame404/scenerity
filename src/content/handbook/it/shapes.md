@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono le forme geometriche in una foto
 
-Molte cose in una foto somigliano a una forma semplice. Un piatto è un cerchio, una porta è un rettangolo, il segnale di stop ha otto lati (ottagono). Una stella è una forma con gli angoli che puntano a turno verso l’esterno e verso l’interno.
+Molte cose in una foto somigliano a una forma geometrica semplice. Un piatto è un cerchio, una porta è un rettangolo, il segnale di stop ha otto lati (ottagono). Una stella è una forma con gli angoli che puntano a turno verso l’esterno e verso l’interno.
 
 Anche le cose che hanno una profondità hanno forme semplici: una scatola, una lattina (cilindro), un cappellino da festa (cono) o una palla (sfera).
 

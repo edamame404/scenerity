@@ -1,4 +1,4 @@
-## O que é
+## O que é o rebatimento na composição
 
 Pegue o lado menor de uma foto e deite-o sobre o lado maior. Isso marca um quadrado em uma das pontas do quadro. O lado interno do quadrado é a linha que este método usa. A palavra rebatimento (em inglês, rabatment) dá nome tanto ao gesto de deitar o lado quanto à própria linha.
 
@@ -10,7 +10,7 @@ A linha pode ser usada de duas maneiras. O assunto ou uma divisa que existe na c
 
 ## O que muda com o formato do quadro
 
-Os terços ficam nas mesmas porcentagens em qualquer quadro. Os lados dos quadrados se deslocam com o [formato](handbook:aspect-ratio) e, em alguns formatos, caem nas linhas de outro método:
+Os terços ficam nas mesmas porcentagens em qualquer quadro. Os lados dos quadrados se deslocam com o [formato do quadro](handbook:aspect-ratio) e, em alguns formatos, caem nas linhas de outro método:
 
 - 5:4: nas linhas dos quintos, a 20% e a 80%
 - 4:3: nos [quartos](handbook:other-grids)

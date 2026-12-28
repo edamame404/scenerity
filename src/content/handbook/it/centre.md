@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è un soggetto centrale
 
 Traccia una linea verticale a metà della foto e una orizzontale a metà altezza. Il punto in cui si incrociano è il centro. Un soggetto può stare proprio su questo punto, oppure su una sola delle due linee. In tutti e due i casi si dice spesso che è centrato.
 

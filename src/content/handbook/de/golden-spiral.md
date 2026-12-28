@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist die Goldene Spirale?
 
 Eine Spirale windet sich um einen Punkt und öffnet sich dabei immer mehr. Die Goldene Spirale wächst nach einer festen Regel: Nach jeder Vierteldrehung ist sie etwa 1,618-mal so weit wie zuvor. Diese Zahl heißt Goldener Schnitt.
 

@@ -1,6 +1,6 @@
-## Qué es
+## Qué son los metadatos de una foto
 
-La cámara escribe datos en el archivo, junto a la imagen (metadatos, o EXIF para la parte que rellenan las cámaras). Pueden incluir la velocidad de obturación, la abertura, la sensibilidad ISO, la distancia focal, la cámara, el objetivo, la fecha y la hora. También hay sitio para un lugar, el nombre del autor y una línea sobre los derechos de autor.
+La cámara escribe datos en el archivo, junto a la imagen (metadatos, o EXIF para la parte que rellenan las cámaras). Pueden incluir la velocidad de obturación, la abertura, la sensibilidad ISO, la distancia focal, la cámara, el objetivo, la fecha y la hora. También hay sitio para la ubicación, el nombre del autor y una línea sobre los derechos de autor.
 
 Los fabricantes añaden datos propios, por ejemplo, qué [aspecto de la imagen](handbook:in-camera-look) se eligió en la cámara.
 

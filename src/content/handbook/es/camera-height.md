@@ -1,4 +1,4 @@
-## Qué es
+## Qué son el picado y el contrapicado
 
 La altura es dónde está la cámara: cerca del suelo, a la altura de la cintura, por encima de la cabeza. El ángulo es hacia dónde apunta: hacia arriba, en horizontal o hacia abajo. Una cámara en el suelo también puede mirar recto hacia delante.
 
@@ -32,7 +32,7 @@ Los nombres habituales parten del motivo:
 
 - Una vista baja puede tapar lo que hay entre lo cercano y lo lejano y meter en el encuadre un cielo claro, que puede necesitar otra [exposición](handbook:exposure).
 - En vertical hacia abajo, tu sombra puede caer dentro del encuadre.
-- Cerca del suelo es más difícil ver la pantalla y mantener la cámara [a nivel](handbook:level-and-tilt).
+- Cerca del suelo es más difícil ver la pantalla y mantener [la cámara a nivel](handbook:level-and-tilt).
 
 ## Qué encontraron los estudios
 

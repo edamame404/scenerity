@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que le format d’une photo ?
 
 La forme d’une image s’écrit avec deux nombres : le grand côté et le petit côté (format, ou rapport d’aspect). Dans une photo 3:2, le grand côté mesure une fois et demie le petit. Un carré, c’est 1:1. Ces nombres ne disent rien de la taille : une petite photo et un grand tirage peuvent avoir le même format.
 
@@ -18,7 +18,7 @@ Quand l’appareil est tenu à la verticale, on écrit souvent les nombres dans 
 
 ## Horizontal ou vertical
 
-Tourner l’appareil, c’est aussi changer de format. Cela ne coûte aucun pixel, car tout le capteur est utilisé dans les deux sens. Découper une image verticale 4:5 dans une photo horizontale 3:2 ne garde qu’environ la moitié de l’image.
+Tourner l’appareil, c’est aussi changer de format (paysage ou portrait). Cela ne coûte aucun pixel, car tout le capteur est utilisé dans les deux sens. Découper une image verticale 4:5 dans une photo horizontale 3:2 ne garde qu’environ la moitié de l’image.
 
 [[turned]]
 

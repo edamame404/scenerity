@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono i filtri fotografici
 
-Un filtro è un pezzo di vetro davanti all’obiettivo. Cambia la luce prima che venga registrata. I vetri colorati sono descritti in [bianco e nero](handbook:black-and-white). Qui ci sono altri quattro tipi:
+Un filtro è un pezzo di vetro davanti all’obiettivo. Cambia la luce prima che venga registrata. I vetri colorati sono descritti in [bianco e nero](handbook:black-and-white). Qui ci sono altri quattro tipi di filtri fotografici:
 
 - uno che riduce alcuni riflessi (polarizzatore)
 - uno scuro in modo uniforme (a densità neutra, ND)

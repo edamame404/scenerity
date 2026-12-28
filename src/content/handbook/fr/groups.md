@@ -1,8 +1,8 @@
-## Ce que c’est
+## Que sont les lois de la Gestalt ?
 
-On voit rarement une scène comme une liste de choses séparées. On voit des groupes : un couple, une volée d’oiseaux, une rangée de tasses. Les psychologues appellent principes de groupement (principes de la Gestalt) ce qui réunit ainsi les éléments d’une scène. En voici quatre.
+On voit rarement une scène comme une liste de choses séparées. On voit des groupes : un couple, une volée d’oiseaux, une rangée de tasses. Les psychologues appellent principes de groupement (lois de la Gestalt) ce qui réunit ainsi les éléments d’une scène. En voici quatre, puis la règle des impairs, qui porte sur le nombre de sujets.
 
-**La proximité.** Des choses proches les unes des autres ont l’air de former un seul groupe, même si leur forme et leur taille diffèrent.
+**La proximité.** Des choses proches les unes des autres ont l’air de former un seul groupe, même si leur forme et leur taille diffèrent (loi de proximité).
 
 [[close]]
 
@@ -16,9 +16,9 @@ On voit rarement une scène comme une liste de choses séparées. On voit des gr
 
 [[boats]]
 
-## Les nombres impairs
+## La règle des impairs
 
-La règle des nombres impairs dit que trois ou cinq sujets sont plus intéressants que deux ou quatre. La raison habituelle est qu’un nombre pair se partage en deux moitiés égales, ce qui peut paraître moins naturel dans une scène prise sur le vif. Avec trois sujets en rang, l’un est au milieu et a un voisin de chaque côté.
+Cette règle dit que trois ou cinq sujets sont plus intéressants que deux ou quatre. La raison habituelle est qu’un nombre pair se partage en deux moitiés égales, ce qui peut paraître moins naturel dans une scène prise sur le vif. Avec trois sujets en rang, l’un est au milieu et a un voisin de chaque côté.
 
 [[hearts]]
 

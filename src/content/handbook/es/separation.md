@@ -1,4 +1,4 @@
-## Qué es
+## Qué es la ley de figura y fondo
 
 Cuando miras una escena, ves algunas formas como cosas y el resto como lo que hay detrás de ellas (figura y fondo). Una foto es plana, así que la propia imagen tiene que mostrar dónde termina el motivo.
 
@@ -51,7 +51,7 @@ En un estudio, ocho estudiantes buscaron animales o vehículos en fotos que pasa
 
 En otro, las imágenes se mostraron durante cerca de una trigésima de segundo, y la tarea era detectar un animal o comida. Quitar el color cambió muy poco el resultado medio. Algunas personas acertaron un poco menos, y con la comida se tardó un poco más.
 
-Un tercero encontró que los ojos van antes y más a menudo a las partes nítidas de una foto que a las desenfocadas. Cuando la tarea era encontrar una zona nítida o una desenfocada, la desenfocada se encontraba antes ([más sobre esto](handbook:blur-and-vignette)). De los dos últimos solo se leyeron los resúmenes, y no dicen cuántas personas participaron.
+Un tercero encontró que los ojos van antes y más a menudo a las partes nítidas de una foto que a las desenfocadas. Cuando la tarea era encontrar una zona nítida o una desenfocada, la desenfocada se encontraba antes (más en [desenfoque añadido y viñeta](handbook:blur-and-vignette)). De los dos últimos solo se leyeron los resúmenes, y no dicen cuántas personas participaron.
 
 ## Para probar
 

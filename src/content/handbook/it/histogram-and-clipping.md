@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è l’istogramma
 
 Immagina di mettere in ordine tutti i punti di una foto in base a quanto sono chiari. I punti neri vanno a sinistra, quelli bianchi a destra, gli altri nel mezzo. Dove i punti sono tanti, il mucchio è alto. Questo grafico è l’istogramma. Molte fotocamere lo mostrano sullo schermo, e così la maggior parte dei programmi di fotoritocco.
 

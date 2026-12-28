@@ -1,10 +1,10 @@
-## Ce que c’est
+## Qu’est-ce qu’une touche de couleur ?
 
 Une touche de couleur est une petite surface dont la couleur diffère nettement de tout ce qui l’entoure : une valise rouge sur de la pierre grise, un manteau jaune dans le brouillard.
 
 [[suitcase]]
 
-On dit aussi des couleurs qu’elles sont chaudes ou froides. Les couleurs chaudes sont en général le rouge, l’orange et le jaune. Les couleurs froides sont en général le bleu et le bleu-vert. Les sources ne s’accordent pas sur la limite exacte entre les deux groupes.
+On dit aussi des couleurs qu’elles sont chaudes ou froides, et l’on parle de contraste chaud-froid quand les unes côtoient les autres. Les couleurs chaudes sont en général le rouge, l’orange et le jaune. Les couleurs froides sont en général le bleu et le bleu-vert. Les sources ne s’accordent pas sur la limite exacte entre les deux groupes.
 
 ## Ce qui change quand on la modifie
 

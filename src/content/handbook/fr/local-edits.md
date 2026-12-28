@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que la retouche locale ?
 
-La plupart des curseurs modifient toute la photo. Un masque limite la modification à une zone, et en dehors rien ne se passe.
+La plupart des curseurs modifient toute la photo. Un masque limite la modification à une zone (retouche locale), et en dehors rien ne se passe.
 
 [[sky]]
 
@@ -22,7 +22,7 @@ Au laboratoire, avant les ordinateurs, on retenait la lumière sur une partie du
 
 **La force.** Une modification faible est plus difficile à remarquer. Plusieurs modifications faibles peuvent s’additionner.
 
-**La zone.** Un ciel plus sombre montre mieux la forme des nuages. Un sujet plus clair [se détache](handbook:separation) de ce qui est derrière lui. Quand deux lampes ont des couleurs différentes, un masque permet de corriger chaque côté séparément, comme l’explique l’article sur les [lumières mélangées](handbook:mixed-light).
+**La zone.** Un ciel plus sombre montre mieux la forme des nuages. Un sujet plus clair [se détache du fond](handbook:separation). Quand deux lampes ont des couleurs différentes, un masque permet de corriger chaque côté séparément, comme l’explique l’article sur les [lumières mélangées](handbook:mixed-light).
 
 [[gradient]]
 

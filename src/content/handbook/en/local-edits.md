@@ -1,6 +1,6 @@
-## What it is
+## What is masking in photo editing?
 
-Most sliders change the whole photo. A mask limits a change to one area, and outside it nothing happens.
+Most sliders change the whole photo (a global adjustment). Masking limits a change to one area (a local adjustment), and outside the mask nothing happens.
 
 [[sky]]
 
@@ -22,7 +22,7 @@ In the darkroom, before computers, holding light back from a part of the print k
 
 **The strength.** A weak change is harder to notice. Several weak ones can add up.
 
-**The area.** A darker sky shows more shape in the clouds. A lighter subject [stands apart](handbook:separation) from what is behind it. When two lamps have different colours, a mask lets you correct each side by itself, as [mixed light](handbook:mixed-light) describes.
+**The area.** A darker sky shows more shape in the clouds. A lighter subject [stands apart from what is behind it](handbook:separation). When two lamps have different colours, a mask lets you correct each side by itself, as [mixed light](handbook:mixed-light) describes.
 
 [[gradient]]
 

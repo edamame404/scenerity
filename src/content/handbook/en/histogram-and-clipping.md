@@ -1,4 +1,4 @@
-## What it is
+## What is a histogram?
 
 Imagine sorting every point of a photo by how light it is. Black points go to the left, white ones to the right, and the rest in between. Where there are many points, the pile is high. That chart is the histogram. Many cameras show it on the screen, and so do most editing programs.
 

@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la composición triangular
 
-Un triángulo tiene tres esquinas y tres lados rectos. En una foto puede aparecer de dos maneras.
+Un triángulo tiene tres esquinas y tres lados rectos. En una composición triangular puede aparecer de dos maneras.
 
 - **Como forma.** Un tejado, una vela, una montaña o un trozo de cielo tienen bordes que puedes seguir.
 - **Entre tres cosas.** Tres caras, farolas o pájaros están separados, y el ojo los une. Los lados son [líneas implícitas](handbook:implied-lines).

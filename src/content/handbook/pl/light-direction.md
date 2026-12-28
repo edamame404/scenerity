@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest kierunek światła
 
-Światło zawsze skądś pada: z twojej strony, z lewej lub prawej, z góry albo zza fotografowanej rzeczy. Cienie układają się po stronie przeciwnej do światła. Jeśli cień pada w twoją stronę, światło masz przed sobą. Jeśli chowa się za rzeczą, światło masz za plecami.
+Światło zawsze pada z jakiegoś kierunku: z twojej strony, z lewej lub prawej, z góry albo zza fotografowanej rzeczy. Cienie układają się po stronie przeciwnej do światła. Jeśli cień pada w twoją stronę, światło masz przed sobą. Jeśli chowa się za rzeczą, światło masz za plecami.
 
 [[sides]]
 

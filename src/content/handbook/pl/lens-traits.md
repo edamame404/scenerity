@@ -1,6 +1,6 @@
-## Co to jest
+## Co to są wady optyczne obiektywów
 
-Obiektyw zostawia na zdjęciu własne ślady.
+Obiektyw zostawia na zdjęciu własne ślady, a wady optyczne, które je powodują, mają swoje nazwy.
 
 **Ciemne rogi** (winietowanie). Do brzegów kadru dociera mniej światła niż do środka.
 
@@ -33,7 +33,7 @@ Obiektyw zostawia na zdjęciu własne ślady.
 - W rozjaśnionych rogach może być widać więcej szumu, przed czym ostrzega trzech producentów.
 - Prostowanie wygiętych linii obcina brzegi i trochę zmniejsza widoczną szczegółowość, jak podaje Canon. Korekcja dyfrakcji może dodać szum.
 - Mgiełka flary obniża kontrast i osłabia kolory. Szczegóły pod nią bywa trudno odzyskać.
-- Bez korekcji ciemne rogi zostają. Niektórzy fotografowie chcą je mieć, a nawet [dodają je później](handbook:blur-and-vignette).
+- Bez korekcji ciemne rogi zostają. Niektórzy fotografowie chcą je mieć, a nawet dodają je później ([winieta w obróbce](handbook:blur-and-vignette)).
 
 ## Co o tym wiadomo
 

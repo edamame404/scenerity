@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono i punti e le aree di messa a fuoco
 
 L’area di messa a fuoco è la parte dell’inquadratura in cui la fotocamera può cercare qualcosa da mettere a fuoco. Può essere un punto minuscolo, un riquadro medio (zona) o quasi tutta l’immagine (area ampia o intera).
 

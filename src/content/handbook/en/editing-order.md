@@ -1,6 +1,6 @@
-## What it is
+## What is non-destructive editing?
 
-Many photo programs leave the original file alone. They save a list of changes, such as "brighter by this much, cropped here", and show you the photo with the list applied (non-destructive editing). You can take one change out a year later.
+Many photo programs leave the original file alone. They save a list of changes, such as "brighter by this much, cropped here", and show you the photo with the list applied (non-destructive editing). With this workflow you can take one change out a year later.
 
 Other programs write the changes into the picture itself. Then a copy made before the first change keeps the way back open.
 
@@ -20,7 +20,7 @@ Other programs write the changes into the picture itself. Then a copy made befor
 
 [[swapped]]
 
-One way through the steps goes from large to small: the [crop](handbook:cropping), the [light](handbook:tone-sliders), the [colour of the light](handbook:white-balance-in-editing), then single colours, single parts and [sharpness](handbook:sharpening). You can also start with colour, or crop at the very end.
+One photo editing workflow goes from large to small: the [crop](handbook:cropping), the [brightness](handbook:tone-sliders), the [colour of the light](handbook:white-balance-in-editing), then single colours, single parts and [sharpness](handbook:sharpening). You can also start with colour, or crop at the very end.
 
 ## One edit for a series
 

@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest pomiar światła w aparacie
 
-Zanim powstanie zdjęcie, aparat mierzy, ile światła dociera ze sceny (pomiar światła). Na tej podstawie planuje jasność. Prosty światłomierz nie wie, na co patrzy. Zakłada, że zmierzony fragment ma średni ton, ani jasny, ani ciemny, i do tego dobiera ustawienia.
+Zanim powstanie zdjęcie, aparat mierzy, ile światła dociera ze sceny (pomiar światła). Na tej podstawie planuje jasność, a to, którą część kadru mierzy, zależy od trybu pomiaru. Prosty światłomierz nie wie, na co patrzy. Zakłada, że zmierzony fragment ma średni ton, ani jasny, ani ciemny, i do tego dobiera ustawienia.
 
 W wielu scenach to się sprawdza. Biały łabędź i czarny płaszcz nie mają średniego tonu, więc plan może się nie udać.
 

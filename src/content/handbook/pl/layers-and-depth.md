@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest pierwszy plan, drugi plan i tło
 
-Wiele scen można podzielić według odległości na trzy części: to, co jest blisko (pierwszy plan), to, co pośrodku (plan środkowy), i to, co daleko (dalszy plan, tło). Te części nazywa się planami. Na zdjęciu mogą być wszystkie trzy albo tylko jeden, a o tym, gdzie przebiegają granice, decydujesz ty.
+Wiele scen można podzielić według odległości na trzy części: to, co jest blisko (pierwszy plan), to, co pośrodku (drugi plan, czyli plan środkowy), i to, co daleko (dalszy plan, tło). Te części nazywa się planami. Na zdjęciu mogą być wszystkie trzy albo tylko jeden, a o tym, gdzie przebiegają granice, decydujesz ty.
 
 [[bay]]
 

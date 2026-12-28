@@ -1,6 +1,6 @@
-## O que é
+## O que são os modos P, A, S e M da câmera
 
-Três ajustes decidem se uma foto fica mais clara ou mais escura: a [abertura da lente](handbook:aperture), o [tempo](handbook:shutter-speed) e o [ISO](handbook:iso). O modo de exposição diz quais deles você escolhe e quais a câmera escolhe.
+Três ajustes decidem se uma foto fica mais clara ou mais escura: a [abertura da lente](handbook:aperture), o [tempo de exposição](handbook:shutter-speed) e o [ISO](handbook:iso). O modo de exposição diz quais deles você escolhe e quais a câmera escolhe.
 
 - **Automático (Auto).** A câmera escolhe quase tudo.
 - **Programa (P).** A câmera escolhe a abertura e o tempo. Em muitas câmeras, você pode girar um seletor para obter outro par com a mesma luminosidade.

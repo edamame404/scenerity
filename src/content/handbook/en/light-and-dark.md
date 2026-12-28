@@ -1,11 +1,11 @@
-## What it is
+## What is tonal contrast?
 
 Forget the things in a photo for a moment and look only at how light each part is. Dark areas join into dark shapes, light areas into light ones. A black coat in front of a black wall becomes one shape. A white swan on dark water stays separate.
 
 Two questions describe most of it:
 
 - How much of the photo is dark, how much is light, and how much is in between?
-- How far apart are the lightest and the darkest parts (contrast)?
+- How far apart are the lightest and the darkest parts (tonal contrast)?
 
 [[tones]]
 

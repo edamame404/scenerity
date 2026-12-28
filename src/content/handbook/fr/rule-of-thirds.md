@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la règle des tiers ?
 
 Imaginez deux lignes horizontales et deux lignes verticales, à intervalles égaux, tracées sur la photo. Elles la divisent en neuf parties égales. La règle des tiers propose de placer le sujet sur l’une de ces lignes, ou à l’un des quatre endroits où elles se croisent (souvent appelés points forts). Un horizon peut suivre la ligne du haut ou celle du bas.
 

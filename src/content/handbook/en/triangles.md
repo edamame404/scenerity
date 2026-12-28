@@ -1,6 +1,6 @@
-## What it is
+## What is triangle composition?
 
-A triangle has three corners and three straight sides. In a photo it can come about in two ways.
+A triangle has three corners and three straight sides. Triangle composition means building a photo around one. The triangle can come about in two ways.
 
 - **As a shape.** A roof, a sail, a mountain or a patch of sky has edges you can follow.
 - **Between three things.** Three faces, lamps or birds stand apart, and the eye joins them. The sides are [implied lines](handbook:implied-lines).

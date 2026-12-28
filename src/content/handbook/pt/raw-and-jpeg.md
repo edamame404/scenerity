@@ -1,6 +1,6 @@
-## O que é
+## O que são RAW, JPEG e HEIF
 
-Depois da foto, a câmera pode guardar a imagem em diferentes tipos de arquivo.
+Depois da foto, a câmera pode guardar a imagem em um tipo de arquivo ou em outro.
 
 - **RAW** contém o que o sensor registrou, antes de isso virar uma imagem. Um programa precisa revelá-lo.
 - **JPEG** é a imagem pronta. A câmera já definiu as cores e o contraste e compactou o resultado em um arquivo pequeno. Ele abre em quase todo lugar.
@@ -32,7 +32,7 @@ Muitas câmeras podem salvar dois arquivos de uma só foto, um RAW e um pronto.
 - O HEIF pode dar problemas na hora de compartilhar.
 - Salvar os dois enche o cartão mais depressa e deixa dois arquivos para organizar.
 
-O RAW também tem limites. Onde o sensor ficou completamente cheio de luz, [o detalhe falta](handbook:histogram-and-clipping) nele também.
+O RAW também tem limites. Onde o sensor ficou completamente cheio de luz, há [perda de detalhes](handbook:histogram-and-clipping) nele também.
 
 ## O que os estudos encontraram
 

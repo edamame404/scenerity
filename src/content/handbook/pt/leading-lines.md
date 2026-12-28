@@ -1,6 +1,6 @@
-## O que é
+## O que são linhas-guia
 
-Uma linha-guia é algo comprido na cena que segue em direção ao assunto. Pode ser um caminho, um corrimão, um muro, uma sombra ou a beira da água. Em geral ela começa perto de uma borda do quadro. Pode ser reta ou curva.
+Algo comprido na cena que segue em direção ao assunto se chama linha-guia (ou linha condutora). Pode ser um caminho, um corrimão, um muro, uma sombra ou a beira da água. Em geral ela começa perto de uma borda do quadro. Pode ser reta ou curva.
 
 [[canal]]
 

@@ -1,6 +1,6 @@
-## O que é
+## O que é a harmonia das cores
 
-Curve um arco-íris até formar um anel, com o roxo unindo as duas pontas, e você tem um círculo cromático. Com ele dá para dizer a que distância duas cores estão uma da outra.
+Curve um arco-íris até formar um anel, com o roxo unindo as duas pontas, e você tem um círculo cromático. Com ele dá para dizer a que distância duas cores estão uma da outra e dar nome às harmonias de cores:
 
 - **Uma cor** (monocromático): versões mais claras, mais escuras, mais pálidas e mais fortes da mesma cor.
 - **Vizinhas** (análogas): cores que ficam lado a lado, como vermelho, laranja e amarelo.

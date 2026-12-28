@@ -1,4 +1,4 @@
-## Qué es
+## Qué son la clave alta y la clave baja
 
 Olvida por un momento las cosas que hay en una foto y mira solo lo clara que es cada parte. Las zonas oscuras se unen en formas oscuras, y las claras, en formas claras. Un abrigo negro delante de una pared negra se convierte en una sola forma. Un cisne blanco en agua oscura sigue separado.
 

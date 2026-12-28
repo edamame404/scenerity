@@ -1,16 +1,16 @@
-## Qué es
+## Qué diferencia hay entre saturación e intensidad
 
 Cualquier color de una foto se puede describir con tres datos: qué color es (tono), qué fuerza tiene (saturación) y lo claro que es (luminosidad o claridad). Los controles de color cambian uno o varios de ellos, en toda la foto o en un solo grupo de colores.
 
 **Saturación** hace todos los colores más fuertes o más débiles. Al mínimo, en la mayoría de los programas, la foto se queda en grises.
 
-**Intensidad** (en inglés, vibrance) también actúa en toda la foto, pero da más a los colores pálidos y menos a los que ya son fuertes.
+**Intensidad** (en inglés, vibrance) también actúa en toda la foto. La diferencia entre las dos está en que la intensidad da más a los colores pálidos y menos a los que ya son fuertes.
 
 [[hearts]]
 
 ## Qué cambia cuando lo cambias
 
-**Un solo grupo de colores.** Muchos programas tienen controles separados para los rojos, los amarillos, los verdes, los azules y otros. GIMP tiene seis grupos, y NX Studio, de Nikon, ocho. Cada grupo tiene los mismos tres ajustes:
+**Un solo grupo de colores.** Muchos programas tienen controles separados para los rojos, los amarillos, los verdes, los azules y otros. GIMP tiene seis grupos, y NX Studio, de Nikon, ocho. Cada grupo tiene los mismos tres ajustes (HSL, por sus iniciales en inglés):
 
 - **Tono** desplaza un color hacia sus vecinos, por ejemplo el rojo hacia el naranja o hacia el rosa.
 - **Saturación** hace más fuerte o más débil solo ese grupo.

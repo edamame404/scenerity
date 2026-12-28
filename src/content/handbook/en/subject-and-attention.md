@@ -1,6 +1,6 @@
-## What it is
+## What is the focal point of a photo?
 
-The subject is what the photo is about, and the photographer decides that. Attention is where people look, and the picture has a part in it.
+The subject is what the photo is about, and the photographer decides that. Attention is where people look, and the picture has a part in it. The place they look at first is often called the focal point.
 
 Some things tend to draw the eye: faces, people, animals, words, and spots that differ strongly from what surrounds them. A computer program can guess these places and make them glow in a copy of the picture (an attention map, or saliency map).
 

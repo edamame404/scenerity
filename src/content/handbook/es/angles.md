@@ -1,4 +1,4 @@
-## Qué es
+## Qué es un ángulo y en qué se mide
 
 Un ángulo dice cuánto está girada una línea respecto a otra. Se mide en grados. Una vuelta completa tiene 360, y un cuarto de vuelta, 90.
 
@@ -28,14 +28,14 @@ Una esquina que en la escena es recta solo lo es en la foto cuando la miras de f
 
 ## Los ángulos del encuadre
 
-La línea de esquina a esquina tiene su propio ángulo, que depende del formato:
+La línea de esquina a esquina (diagonal) tiene su propio ángulo, que depende del formato:
 
 - 1:1 son 45 grados
 - 4:3 son 36,9 grados
 - 3:2 son 33,7 grados
 - 16:9 son 29,4 grados
 
-En un encuadre vertical, el lado largo está de pie y la línea es más empinada: 56,3 grados en 2:3. Recortar a otro [formato](handbook:aspect-ratio) cambia este ángulo, y las líneas de la escena conservan el suyo.
+En un encuadre vertical, el lado largo está de pie y la línea es más empinada: 56,3 grados en 2:3. Recortar a otro [formato de encuadre](handbook:aspect-ratio) cambia este ángulo, y las líneas de la escena conservan el suyo.
 
 [[frames]]
 

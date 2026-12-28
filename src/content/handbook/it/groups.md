@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono i principi della Gestalt
 
-È raro che una scena ci appaia come un elenco di cose separate. Vediamo gruppi: una coppia, uno stormo, una fila di tazze. Gli psicologi chiamano principi di raggruppamento (principi della Gestalt) ciò che unisce in questo modo le cose di una scena. Qui ne trovi quattro.
+È raro che una scena ci appaia come un elenco di cose separate. Vediamo gruppi: una coppia, uno stormo, una fila di tazze. Gli psicologi chiamano principi di raggruppamento (principi, o leggi, della Gestalt) ciò che unisce in questo modo le cose di una scena. Qui ne trovi quattro.
 
 **Vicinanza.** Le cose vicine tra loro sembrano un gruppo solo, anche quando hanno forme e grandezze diverse (prossimità).
 
@@ -40,7 +40,7 @@ La regola dei numeri dispari dice che tre o cinque soggetti sono più interessan
 
 La regola dei numeri dispari ha avuto una sola grande verifica, con immagini di capesante su un piatto. Nel primo di sette esperimenti 1816 persone hanno scelto tra tre e quattro. Tre vinceva solo quando le capesante erano in fila verticale su un piatto rotondo. Nella maggior parte degli esperimenti successivi è stato scelto più spesso il quattro. Nell’ultimo, 100 persone hanno visto piatti con un numero di capesante da uno a sei. Tendevano a scegliere il piatto che ne aveva di più, e pari o dispari non faceva differenza. Gli autori non hanno trovato una preferenza costante né per i pari né per i dispari. Non è stata trovata nessuna prova con fotografie di altri soggetti.
 
-A Berkeley si è studiato quanto vicine piace vedere le cose, in piccoli esperimenti con immagini di due oggetti. Nel primo, 18 studenti hanno messo un oggetto accanto a un altro, nel punto che piaceva loro di più. Le cose legate tra loro, come una torta e una bottiglia di vino, venivano messe più vicine di quelle senza legame. Gli oggetti non venivano quasi mai sovrapposti. In un altro esperimento 20 persone hanno scelto tra immagini già pronte. Preferivano vicini gli oggetti legati tra loro. Per gli oggetti senza legame, lo spazio più largo ha vinto in due serie su quattro, e nelle altre due non c’era una preferenza chiara.
+A Berkeley si è studiato quale distanza tra le cose piace di più, in piccoli esperimenti con immagini di due oggetti. Nel primo, 18 studenti hanno messo un oggetto accanto a un altro, nel punto che piaceva loro di più. Le cose legate tra loro, come una torta e una bottiglia di vino, venivano messe più vicine di quelle senza legame. Gli oggetti non venivano quasi mai sovrapposti. In un altro esperimento 20 persone hanno scelto tra immagini già pronte. Preferivano vicini gli oggetti legati tra loro. Per gli oggetti senza legame, lo spazio più largo ha vinto in due serie su quattro, e nelle altre due non c’era una preferenza chiara.
 
 ## Da provare
 

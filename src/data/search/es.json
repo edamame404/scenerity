@@ -1,0 +1,415 @@
+{
+	"home": {
+		"title": "Scenerity: fotografía callejera y ensayos fotográficos",
+		"desc": "Fotografía callejera de Barcelona, Roma, Viena, Leópolis y otros lugares, analógica y digital, y un manual de fotografía con palabras sencillas.",
+		"line": "Álbumes de fotografía callejera de mis viajes, analógica y digital. Algunas de las fotos también sirven de ejemplo en mi [manual de fotografía](handbook)."
+	},
+	"handbook": {
+		"title": "Manual de fotografía: cámara, luz, composición",
+		"desc": "Manual de fotografía en 87 artículos cortos con fotos de ejemplo: composición, luz, ajustes de la cámara, color y edición, con palabras sencillas.",
+		"h1": "Manual de fotografía"
+	},
+	"articles": {
+		"subject-and-attention": {
+			"title": "Centro de interés en fotos: qué atrae la mirada",
+			"desc": "El centro de interés de una foto lo elige quien la hace. Las caras, los textos y el contraste suelen atraer la mirada. Qué midieron los estudios.",
+			"term": "centro de interés"
+		},
+		"centre": {
+			"title": "Composición centrada en fotografía: qué cambia",
+			"desc": "En una composición centrada, el motivo va en el centro o en una línea central. Qué cambia al moverlo y qué sitio gustó más en pruebas con un solo objeto.",
+			"term": "composición centrada"
+		},
+		"rule-of-thirds": {
+			"title": "Regla de los tercios en fotografía: qué se sabe",
+			"desc": "La regla de los tercios divide la foto en nueve partes y pone el motivo sobre una línea o un cruce. Qué cambia en la foto y qué encontraron los estudios."
+		},
+		"other-grids": {
+			"title": "Cuadrícula para fotografía: cuartos y quintos",
+			"desc": "Una cuadrícula para fotografía también puede ir en cuartos, quintos o proporciones musicales. Dónde caen las líneas y qué se sabe de cada forma de dividir.",
+			"term": "cuadrículas de composición"
+		},
+		"golden-ratio": {
+			"title": "Proporción áurea en fotografía: qué se sabe",
+			"desc": "La proporción áurea en fotografía pone las líneas al 38 y al 62 % del encuadre, cerca de los tercios. Cómo se usa y en qué no coinciden los estudios."
+		},
+		"golden-spiral": {
+			"title": "Espiral áurea y de Fibonacci en fotografía",
+			"desc": "La espiral áurea sitúa el motivo cerca de su centro, a un 27,6 % de los lados. Cómo se usa y qué dio la única prueba con fotos que se ha encontrado."
+		},
+		"dynamic-symmetry": {
+			"title": "Simetría dinámica en fotografía: qué es",
+			"desc": "La simetría dinámica traza las diagonales del encuadre y otras líneas que las cortan en ángulo recto. Dónde caen los cruces y qué se sabe de su origen."
+		},
+		"diagonal-method": {
+			"title": "La diagonal en fotografía: el método a 45°",
+			"desc": "El método de las diagonales, de Edwin Westhoff, traza una línea a 45° desde cada esquina de la foto y pone un detalle, como un ojo, sobre una de ellas."
+		},
+		"rabatment": {
+			"title": "Rabatimiento: un cuadrado dentro del encuadre",
+			"desc": "El rabatimiento encaja un cuadrado en un extremo de la foto y usa su lado interior para colocar el motivo. Dónde cae esa línea en 3:2, 4:3 y 5:4."
+		},
+		"room-ahead": {
+			"title": "Ley de la mirada en fotografía: espacio delante",
+			"desc": "La ley de la mirada deja más aire delante del motivo, hacia donde mira o se mueve. Qué cambia con más o menos espacio y qué encontraron los estudios.",
+			"term": "ley de la mirada"
+		},
+		"subject-size": {
+			"title": "Llenar el encuadre: tamaño del motivo en la foto",
+			"desc": "Llenar el encuadre deja ver detalles; un motivo pequeño cuenta más del lugar. Tres maneras de cambiar su tamaño en la foto y qué gustó en las pruebas.",
+			"term": "llenar el encuadre"
+		},
+		"negative-space": {
+			"title": "Espacio negativo en fotografía, con ejemplos",
+			"desc": "El espacio negativo es la zona lisa que rodea al motivo: cielo, agua, niebla, una pared. Maneras de conseguirlo en una foto y qué se pierde.",
+			"term": "espacio negativo"
+		},
+		"edges": {
+			"title": "Bordes del encuadre en fotografía: qué se corta",
+			"desc": "En los bordes del encuadre, cada cosa queda entera, queda cortada o solo los toca. Qué cambia con cada opción y qué mirar en los cuatro lados de la foto."
+		},
+		"headroom-and-cuts": {
+			"title": "Cortes en fotografía de retrato: dónde cortar",
+			"desc": "Por dónde cortan los retratos y cuánto aire queda sobre la cabeza. Para la regla de no cortar por las articulaciones no se ha encontrado ningún estudio.",
+			"term": "aire y cortes en el retrato"
+		},
+		"horizon-placement": {
+			"title": "Ley del horizonte en fotografía: alto o bajo",
+			"desc": "La ley del horizonte aconseja no partir la foto por la mitad. Qué cambia con un horizonte alto, bajo o central, cómo moverlo y qué dicen los estudios.",
+			"term": "ley del horizonte"
+		},
+		"balance": {
+			"title": "Peso visual y equilibrio en fotografía",
+			"desc": "El peso visual es la fuerza con que algo parece atraer la atención hacia su lado de la foto. Equilibrio simétrico, asimétrico y qué mostraron las pruebas."
+		},
+		"groups": {
+			"title": "Regla de los impares en fotografía y Gestalt",
+			"desc": "La regla de los impares prefiere tres o cinco motivos a dos o cuatro. Un estudio con platos de comida no la confirmó. Qué une a un grupo, según la Gestalt.",
+			"term": "regla de los impares"
+		},
+		"separation": {
+			"title": "Figura y fondo en fotografía: separar el motivo",
+			"desc": "Figura y fondo se distinguen en una foto por la luz, el color o la nitidez. Maneras de separar el motivo de lo que tiene detrás y cómo sale una silueta.",
+			"term": "figura y fondo"
+		},
+		"frame-within-a-frame": {
+			"title": "Marco natural en fotografía: ventanas y arcos",
+			"desc": "Un marco natural es una ventana, un arco o unas ramas que rodean el motivo de la foto. Qué tapa, qué añade y qué pasa si sale nítido o desenfocado.",
+			"term": "marco natural"
+		},
+		"aspect-ratio": {
+			"title": "Relación de aspecto de una foto: 3:2, 4:3, 16:9",
+			"desc": "La relación de aspecto de una foto compara su lado largo con el corto. Qué se corta al cambiar de formato y cómo se mueven las líneas de composición.",
+			"term": "relación de aspecto"
+		},
+		"straight-lines": {
+			"title": "Líneas horizontales y verticales en fotografía",
+			"desc": "Líneas horizontales, verticales y diagonales en una foto: qué cambia con la dirección, qué estado de ánimo les atribuyen los libros y qué se ha probado.",
+			"term": "diagonales"
+		},
+		"angles": {
+			"title": "Medir ángulos de una foto: líneas y diagonales",
+			"desc": "Cómo se mide la inclinación de las líneas de una foto, en grados o en porcentaje, y cuántos grados tiene la diagonal en 1:1, 4:3, 3:2 y 16:9."
+		},
+		"level-and-tilt": {
+			"title": "Plano holandés en fotografía y horizonte caído",
+			"desc": "Un horizonte caído suele ser un giro pequeño; el plano holandés inclina la cámara a propósito. En qué línea fijarse y cuánta foto se pierde al enderezarla.",
+			"term": "plano holandés"
+		},
+		"leading-lines": {
+			"title": "Líneas guía en fotografía: qué dicen las pruebas",
+			"desc": "Las líneas guía son caminos, muros o barandillas que llevan hacia algo en la foto. Dónde terminan, qué cambia si te mueves y qué midieron los estudios."
+		},
+		"implied-lines": {
+			"title": "Líneas implícitas en fotografía: mirada y gestos",
+			"desc": "Las líneas implícitas no están dibujadas en la foto: nacen de una mirada, un gesto o varias cosas en fila. Cuándo se debilitan y qué midieron los estudios."
+		},
+		"curves": {
+			"title": "Curva en S y líneas curvas en fotografía",
+			"desc": "La curva en S, los arcos y las ondas en una foto: qué cambia al moverte, qué es la línea de la belleza de Hogarth y qué curvas gustaron en las pruebas.",
+			"term": "líneas en S"
+		},
+		"spirals": {
+			"title": "Espirales en fotografía: tipos y cómo medirlas",
+			"desc": "La espiral de Arquímedes, la logarítmica y las escaleras de caracol, con fotos. Cómo comprobar, midiendo dos vueltas, si una espiral es áurea."
+		},
+		"triangles": {
+			"title": "Composición triangular en fotografía: ejemplos",
+			"desc": "La composición triangular nace de un tejado, una vela o tres cosas que el ojo une. Qué cambia si apunta hacia arriba o hacia abajo y qué se ha probado.",
+			"term": "composición triangular"
+		},
+		"shapes": {
+			"title": "Formas geométricas en fotografía según el ángulo",
+			"desc": "Las formas geométricas cambian en una foto con el ángulo: un círculo se vuelve óvalo, un rectángulo, trapecio. Qué formas gustaron más en las pruebas.",
+			"term": "formas geométricas"
+		},
+		"symmetry": {
+			"title": "Simetría en fotografía: ejemplos y reflejos",
+			"desc": "La simetría en fotografía puede ser de espejo, radial o un reflejo en el agua. Dónde queda el eje, qué cambia al dar un paso a un lado y cuándo gustó más."
+		},
+		"patterns": {
+			"title": "Patrones, ritmo y repetición en fotografía",
+			"desc": "Los patrones repiten ventanas, sillas u hojas en la foto. Cuánto mostrar, qué es el ritmo, qué pasa si algo rompe la fila y de dónde sale el efecto moaré."
+		},
+		"natural-geometry": {
+			"title": "Fractales en la naturaleza: ejemplos en fotos",
+			"desc": "Los fractales repiten su forma a distintos tamaños, como las ramas, los helechos y las nubes. Cómo salen en una foto y cuánto detalle gustó en las pruebas."
+		},
+		"vanishing-points": {
+			"title": "Punto de fuga y perspectiva en fotografía",
+			"desc": "El punto de fuga es donde parecen juntarse las líneas paralelas de una foto. Uno, dos o tres puntos, cómo se mueven al girar la cámara y qué es el escorzo."
+		},
+		"distance-and-focal-length": {
+			"title": "Distancia focal en fotografía: zoom o caminar",
+			"desc": "La distancia focal dice cuánto abarca un objetivo. El zoom cambia lo que cabe en la foto; caminar cambia el tamaño de lo cercano frente a lo lejano."
+		},
+		"camera-height": {
+			"title": "Picado y contrapicado: ángulos en fotografía",
+			"desc": "Picado, contrapicado, cenital y a ras de suelo: qué es cada ángulo de la cámara, cómo cambian el fondo y las formas, y qué encontraron los estudios.",
+			"term": "picado y contrapicado"
+		},
+		"converging-verticals": {
+			"title": "Corregir la perspectiva de una foto de edificios",
+			"desc": "Al apuntar la cámara hacia arriba, las paredes de la foto se inclinan. Cómo evitarlo al disparar, cómo corregir la perspectiva después y qué se pierde.",
+			"term": "verticales convergentes"
+		},
+		"layers-and-depth": {
+			"title": "Profundidad en fotografía y composición en capas",
+			"desc": "Primer plano, plano intermedio y fondo: las capas que dan profundidad a una foto plana. Qué señales lee el ojo: superposición, tamaño, textura y neblina.",
+			"term": "profundidad"
+		},
+		"light-and-dark": {
+			"title": "Clave alta y clave baja en fotografía: contraste",
+			"desc": "Una foto en clave baja es casi toda oscura; en clave alta, casi toda clara. Cómo ver luces y sombras como formas sencillas y qué cambia con el contraste.",
+			"term": "clave alta y clave baja"
+		},
+		"light-direction": {
+			"title": "Dirección de la luz en fotografía y contraluz",
+			"desc": "Luz frontal, lateral, cenital y contraluz: qué muestra cada dirección de la luz en una foto, cómo leerla en las sombras y qué nombres recibe en el retrato.",
+			"term": "dirección de la luz"
+		},
+		"hard-and-soft-light": {
+			"title": "Luz dura y luz suave en fotografía: diferencias",
+			"desc": "La luz dura da sombras de borde nítido y la luz suave las difumina. Depende del tamaño y la distancia de la luz. Cómo suavizarla y qué se pierde."
+		},
+		"time-of-day": {
+			"title": "Hora dorada y hora azul en fotografía: qué son",
+			"desc": "La hora dorada es el rato de sol bajo; la hora azul llega tras la puesta y antes del amanecer. Por qué no tienen un horario único y cómo cambia la luz.",
+			"term": "hora dorada y hora azul"
+		},
+		"colour-harmony": {
+			"title": "Armonía de color y círculo cromático en fotos",
+			"desc": "Armonía de color con el círculo cromático: un color, análogos, complementarios o tríada. Qué cambia con cada relación y en qué no coinciden los estudios.",
+			"term": "armonía de color"
+		},
+		"colour-accents": {
+			"title": "Acento de color en fotografía: cálido o frío",
+			"desc": "Un acento de color es una zona pequeña que se distingue de todo lo demás. Su tamaño, su fuerza, los colores cálidos y fríos y la regla 60-30-10."
+		},
+		"exposure": {
+			"title": "Triángulo de exposición en fotografía: qué es",
+			"desc": "El triángulo de exposición une abertura, velocidad de obturación e ISO. Qué es un paso de luz, cómo se compensan los tres y cómo usar la regla Sunny 16.",
+			"term": "triángulo de exposición"
+		},
+		"aperture": {
+			"title": "Apertura del diafragma en fotografía: número f",
+			"desc": "La apertura del diafragma es el tamaño del orificio del objetivo y se escribe con un número f. Qué cambia en la luz, el fondo y el detalle fino.",
+			"term": "apertura del diafragma"
+		},
+		"shutter-speed": {
+			"title": "Velocidad de obturación en fotografía y barrido",
+			"desc": "La velocidad de obturación dice cuánto tiempo recoge luz la cámara. Con qué tiempos se congela el movimiento, queda una estela o se hace un barrido."
+		},
+		"iso": {
+			"title": "ISO en fotografía: qué es, cómo funciona y ruido",
+			"desc": "La ISO aclara la imagen sin añadir luz. De dónde viene el ruido de una foto, qué cambia al subirla o bajarla y qué límites admite la ISO automática."
+		},
+		"exposure-modes": {
+			"title": "Modos de exposición en fotografía: P, A, S y M",
+			"desc": "Modos de exposición P, A o Av, S o Tv y M: qué elige la cámara y qué eliges tú. Qué pasa cuando cambia la luz y cómo funciona el manual con ISO automática."
+		},
+		"metering": {
+			"title": "Modos de medición en fotografía y bloqueo AE-L",
+			"desc": "Los modos de medición dicen qué parte de la escena mide la cámara: matricial, ponderada o puntual. Cómo bloquear la exposición y usar una tarjeta gris.",
+			"term": "modos de medición"
+		},
+		"exposure-compensation": {
+			"title": "Compensación de exposición en fotografía: qué es",
+			"desc": "La compensación de exposición pide a la cámara una foto más clara o más oscura. Por qué la nieve sale gris y qué ajuste cambia la cámara en cada modo."
+		},
+		"histogram-and-clipping": {
+			"title": "Histograma en fotografía: cómo interpretarlo",
+			"desc": "El histograma muestra cuántos puntos oscuros, medios y claros tiene una foto. Cómo leerlo, cuándo se ha perdido el detalle y qué es exponer a la derecha."
+		},
+		"dynamic-range": {
+			"title": "Rango dinámico en fotografía: cielo y suelo",
+			"desc": "El rango dinámico es la distancia entre lo más oscuro y lo más claro. Maneras de guardar en una foto un cielo claro y un suelo oscuro, y qué se pierde."
+		},
+		"long-exposure": {
+			"title": "Larga exposición en fotografía: agua y estrellas",
+			"desc": "En una foto de larga exposición, el agua se alisa y las estrellas dejan líneas. Tiempos de ejemplo, modo Bulb, filtro ND de día y las reglas del 500 y NPF.",
+			"term": "larga exposición"
+		},
+		"flash": {
+			"title": "Flash en fotografía: de relleno y rebotado",
+			"desc": "El flash ilumina mucho lo cercano y apenas lo lejano. Flash de relleno, rebotado, sincronización lenta o de alta velocidad, y por qué salen los ojos rojos.",
+			"term": "de relleno y rebotado"
+		},
+		"depth-of-field": {
+			"title": "Profundidad de campo en fotografía: qué influye",
+			"desc": "La profundidad de campo es la parte de la escena que se ve nítida. Cómo cambia con la abertura, la distancia y la focal, y qué es la distancia hiperfocal.",
+			"term": "profundidad de campo"
+		},
+		"focus-modes": {
+			"title": "Modos de enfoque en fotografía: AF-S y AF-C",
+			"desc": "AF-S enfoca una vez y mantiene la distancia; AF-C sigue enfocando si el motivo se mueve. En qué falla cada modo y qué es enfocar con el botón trasero.",
+			"term": "AF-S y AF-C"
+		},
+		"focus-areas": {
+			"title": "Puntos de enfoque en fotografía y áreas de AF",
+			"desc": "Un punto de enfoque pequeño te da control; un área amplia deja elegir a la cámara. Cómo busca los ojos y cuánto se desplaza el enfoque al reencuadrar.",
+			"term": "puntos y áreas de enfoque"
+		},
+		"manual-focus": {
+			"title": "Enfoque manual en fotografía y focus peaking",
+			"desc": "En el enfoque manual giras tú el anillo del objetivo. Ayudas de la cámara, como la ampliación o el focus peaking, y cómo fijar la distancia de antemano.",
+			"term": "enfoque manual"
+		},
+		"camera-shake": {
+			"title": "Trepidación en fotografía: fotos movidas a pulso",
+			"desc": "La trepidación emborrona toda la foto cuando la mano mueve la cámara. Tiempos a pulso según la focal, estabilización, apoyos y cómo reconocerla.",
+			"term": "sin trepidación"
+		},
+		"burst-and-timer": {
+			"title": "Modo ráfaga de la cámara, temporizador y mando",
+			"desc": "Modo ráfaga, temporizador, mando a distancia e intervalos: qué hace la cámara con cada modo de disparo, cuántos archivos deja y qué se puede escapar.",
+			"term": "modos de disparo"
+		},
+		"shutter-type": {
+			"title": "Obturador mecánico vs. electrónico: diferencias",
+			"desc": "El obturador electrónico puede ser silencioso, inclinar lo que se mueve y dejar franjas bajo algunas lámparas. El mecánico se oye y se desgasta."
+		},
+		"lens-traits": {
+			"title": "Aberración cromática, viñeteo y distorsión",
+			"desc": "Bordes de color, esquinas oscuras, líneas curvadas y destellos: qué es cada huella que deja el objetivo en la foto y qué se pierde al corregirla.",
+			"term": "aberración cromática y viñeteo"
+		},
+		"filters": {
+			"title": "Filtros en fotografía: polarizador, ND y otros",
+			"desc": "Filtros para el objetivo: el polarizador quita algunos reflejos, el ND deja pasar menos luz y el degradado oscurece el cielo. Qué se pierde con cada uno.",
+			"term": "polarizador y ND"
+		},
+		"close-up": {
+			"title": "Fotografía macro: qué es y cómo acercarse",
+			"desc": "La fotografía macro llega a registrar las cosas a su tamaño natural. Por qué solo queda nítida una franja fina y cómo acercarse, también con el teléfono.",
+			"term": "fotografía macro"
+		},
+		"white-balance": {
+			"title": "Balance de blancos en fotografía: qué es y modos",
+			"desc": "El balance de blancos le dice a la cámara qué luz debe tratar como blanca. Qué hacen Automático, Luz de día, Nublado, Sombra y Tungsteno en la foto."
+		},
+		"kelvin-and-tint": {
+			"title": "Temperatura de color en fotografía y kelvin",
+			"desc": "La temperatura de color se da en kelvin, del naranja de una bombilla al azul de la sombra. Qué cambian el número y el matiz en la foto y qué son los mired.",
+			"term": "temperatura de color"
+		},
+		"custom-white-balance": {
+			"title": "Balance de blancos personalizado: tarjeta gris",
+			"desc": "En el balance de blancos personalizado, la cámara lee una tarjeta gris o blanca con la misma luz. Los pasos y qué cosas parecen grises sin serlo.",
+			"term": "balance de blancos personalizado"
+		},
+		"mixed-light": {
+			"title": "Luz mixta en fotografía: lámpara y ventana",
+			"desc": "Con luz mixta, un solo balance de blancos no iguala lámpara y ventana. Qué cambia con cada ajuste, cómo acercar las dos luces y qué prefirió la gente.",
+			"term": "luz mixta"
+		},
+		"picture-styles": {
+			"title": "Estilos de imagen y simulación de película",
+			"desc": "Un estilo de imagen es una receta de color y contraste que la cámara aplica al JPEG. Cómo lo llaman Canon, Nikon, Sony y Fujifilm, y qué cambia cada tipo.",
+			"term": "simulación de película"
+		},
+		"black-and-white": {
+			"title": "Fotografía en blanco y negro: filtros y grises",
+			"desc": "En la fotografía en blanco y negro, el rojo y el verde pueden dar el mismo gris. Qué aclara u oscurece cada filtro de color y qué guarda un archivo RAW."
+		},
+		"in-camera-look": {
+			"title": "Ajustes JPEG de la cámara: sombras y nitidez",
+			"desc": "Antes de guardar un JPEG, la cámara cambia el contraste, las sombras, la nitidez y el ruido. Qué hace cada ajuste, qué borra y qué deja abierto el RAW.",
+			"term": "ajustes JPEG"
+		},
+		"raw-and-jpeg": {
+			"title": "RAW o JPEG: diferencias, HEIF y edición",
+			"desc": "RAW guarda lo que registró el sensor y hay que revelarlo; JPEG y HEIF salen terminados. Qué se puede cambiar después, cuánto ocupan y qué notó la gente."
+		},
+		"colour-space": {
+			"title": "sRGB o Adobe RGB: espacio de color y bits",
+			"desc": "sRGB es el espacio de color habitual en la web; Adobe RGB y Display P3 abarcan más. Qué cambia en la foto, qué son 8 o 14 bits y de dónde salen las bandas.",
+			"term": "sRGB y Adobe RGB"
+		},
+		"several-frames": {
+			"title": "Doble exposición, HDR y apilado de enfoque",
+			"desc": "Doble exposición, HDR, modo noche, alta resolución, apilado de enfoque y panorámica: qué une cada modo en una foto y qué pasa si algo se mueve.",
+			"term": "doble exposición y HDR"
+		},
+		"photo-data": {
+			"title": "Metadatos de una foto: datos EXIF y ubicación",
+			"desc": "Los metadatos de una foto guardan la cámara, los ajustes, la fecha y a veces el lugar. Dónde verlos, cuáles se pierden al compartir y cómo quitar el lugar.",
+			"term": "metadatos EXIF"
+		},
+		"cropping": {
+			"title": "Recortar una foto: qué cambia y qué se pierde",
+			"desc": "Al recortar una foto cambian su formato, el tamaño del motivo y el espacio que lo rodea, y hay menos píxeles. Qué recortes eligió la gente en los estudios."
+		},
+		"turning-and-straightening": {
+			"title": "Enderezar una foto: girar, nivelar y voltear",
+			"desc": "Al enderezar una foto se cortan las esquinas: con 5 grados, en 3:2 queda alrededor del 79 %. Qué se pierde en cada formato y qué cambia al voltearla."
+		},
+		"tone-sliders": {
+			"title": "Altas luces y sombras al editar una foto",
+			"desc": "Qué mueve cada control al editar una foto: exposición, altas luces, sombras, blancos y negros. Por qué aparece ruido y qué midieron los estudios."
+		},
+		"curves-and-contrast": {
+			"title": "Curva de tonos: contraste, curva en S y niveles",
+			"desc": "La curva de tonos dice lo claro que pasa a ser cada tono de la foto. Qué hacen un tramo empinado, una S y los niveles, y dónde se pierde el detalle.",
+			"term": "curva de tonos"
+		},
+		"white-balance-in-editing": {
+			"title": "Corregir el balance de blancos al editar",
+			"desc": "El balance de blancos se corrige con dos controles, temperatura y matiz, o con un cuentagotas. Qué permite un RAW, qué permite un JPEG y qué se pierde."
+		},
+		"colour-sliders": {
+			"title": "Saturación e intensidad: diferencia y HSL",
+			"desc": "La saturación cambia todos los colores; la intensidad (vibrance), sobre todo los pálidos. Qué hacen los controles HSL y qué le pasa a la piel.",
+			"term": "intensidad y HSL"
+		},
+		"sharpening": {
+			"title": "Nitidez en fotografía, claridad y borrar neblina",
+			"desc": "Aumentar la nitidez da contraste a los bordes, sin añadir detalle. Qué hacen Claridad y Borrar neblina, de dónde salen los halos y qué no se arregla."
+		},
+		"noise-reduction-and-grain": {
+			"title": "Reducir el ruido en fotografía y añadir grano",
+			"desc": "Al reducir el ruido de una foto también se alisa la textura fina. Ruido de luminosidad y de color, herramientas con IA y qué oculta el grano añadido.",
+			"term": "reducción de ruido"
+		},
+		"blur-and-vignette": {
+			"title": "Desenfocar el fondo de una foto y poner viñeta",
+			"desc": "Al desenfocar el fondo de una foto, el programa estima las distancias y a veces falla en el pelo. Qué hace una viñeta y qué se sabe de la mirada.",
+			"term": "viñeta"
+		},
+		"local-edits": {
+			"title": "Máscaras en edición de fotos: cambiar una zona",
+			"desc": "Una máscara limita el cambio a una zona de la foto, como el cielo o el motivo. Maneras de hacerla, qué revela su borde y cómo se quitan las motas de polvo.",
+			"term": "máscaras"
+		},
+		"editing-order": {
+			"title": "Edición no destructiva y orden para editar fotos",
+			"desc": "La edición no destructiva guarda una lista de cambios y no toca la foto original. Un orden posible de los pasos y qué ocurre cuando se intercambian dos.",
+			"term": "edición no destructiva"
+		},
+		"export": {
+			"title": "Exportar fotos para imprimir o para pantalla",
+			"desc": "Al exportar una foto eliges píxeles, calidad JPEG, tipo de archivo y color. Cuánto pesa con cada calidad y qué tamaño da en papel a 300 o a 150 ppp.",
+			"term": "exportar fotos"
+		}
+	}
+}

@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è un angolo e come si misura
 
 Un angolo dice di quanto una linea è ruotata rispetto a un’altra. Si misura in gradi. Un giro completo ne ha 360, un quarto di giro 90.
 

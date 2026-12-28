@@ -1,6 +1,6 @@
-## O que é
+## O que é a composição triangular
 
-Um triângulo tem três cantos e três lados retos. Em uma foto, ele pode surgir de duas maneiras.
+Um triângulo tem três cantos e três lados retos. Em uma foto, ele pode surgir de duas maneiras (composição triangular).
 
 - **Como forma.** Um telhado, uma vela de barco, uma montanha ou um pedaço de céu têm bordas que você pode acompanhar.
 - **Entre três coisas.** Três rostos, lâmpadas ou pássaros estão separados, e o olhar os liga. Os lados são [linhas sugeridas](handbook:implied-lines).

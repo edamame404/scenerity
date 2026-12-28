@@ -1,4 +1,4 @@
-## What it is
+## What are geometric shapes in a photo?
 
 Many things in a photo come close to a simple shape. A plate is a circle, a door is a rectangle, a stop sign has eight sides (an octagon). A star is a shape whose corners point out and in by turns.
 

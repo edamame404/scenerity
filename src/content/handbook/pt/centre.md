@@ -1,6 +1,6 @@
-## O que é
+## O que é a composição centralizada
 
-Trace uma linha de cima a baixo pelo meio da foto e outra de lado a lado. O ponto onde elas se cruzam é o centro. Um assunto pode ficar exatamente nesse ponto ou em apenas uma das duas linhas. Nos dois casos, costuma-se dizer que ele está centralizado.
+Trace uma linha de cima a baixo pelo meio da foto e outra de lado a lado. O ponto onde elas se cruzam é o centro. Um assunto pode ficar exatamente nesse ponto ou em apenas uma das duas linhas. Nos dois casos, costuma-se dizer que a composição é centralizada.
 
 [[angel]]
 
@@ -33,7 +33,7 @@ Um teste de 2023 usou fotos de uma única coisa sobre um fundo liso ou com textu
 
 Outra equipe mediu animais nas gravuras de Thomas Bewick, nas pinturas de George Stubbs e em um bestiário (livro de animais) do século XIII. No conjunto, os animais não estavam deslocados nem para a esquerda nem para a direita. Havia um pouco mais de espaço na frente deles do que atrás, sobretudo quando estavam voltados para a esquerda.
 
-O olhar também vai para o meio. Em [um estudo com 1003 fotos](handbook:subject-and-attention), 40% dos lugares onde 15 pessoas pararam o olhar estavam nos 11% centrais da imagem. Os autores citam dois motivos possíveis: quem olha está sentado diante do meio da tela, e os fotógrafos muitas vezes põem ali o que é interessante.
+O olhar também vai para o meio. Em um estudo com 1003 fotos, descrito em [o que o olho encontra primeiro](handbook:subject-and-attention), 40% dos lugares onde 15 pessoas pararam o olhar estavam nos 11% centrais da imagem. Os autores citam dois motivos possíveis: quem olha está sentado diante do meio da tela, e os fotógrafos muitas vezes põem ali o que é interessante.
 
 ## Para experimentar
 

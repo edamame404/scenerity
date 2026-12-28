@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest fotografia czarno-biała
 
 Zdjęcie czarno-białe (monochromatyczne) zachowuje jasność każdej rzeczy, a pomija jej kolor. Aparat lub program do obróbki musi zdecydować, jaką szarością stanie się każdy kolor.
 

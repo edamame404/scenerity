@@ -1,8 +1,8 @@
-## Was das ist
+## Was sind Muster und Strukturen?
 
 Ein Muster ist etwas, das sich wiederholt: Fenster, Fliesen, Stühle, Blätter. Wiederholt es sich in einer Richtung, entsteht eine Reihe (Fries). Wiederholt es sich in zwei Richtungen, bedeckt es eine Fläche, wie Fliesen es tun.
 
-Rhythmus ist der Abstand: wie weit es von einem Ding zum nächsten ist. Oberflächenstruktur (Textur) ist das Aussehen einer Oberfläche, rau oder glatt, gebildet aus Einzelheiten, die zu klein sind, um sie einzeln zu zählen.
+Rhythmus ist der Abstand: wie weit es von einem Ding zum nächsten ist. Die Struktur einer Oberfläche (Textur) ist ihr Aussehen, rau oder glatt, gebildet aus Einzelheiten, die zu klein sind, um sie einzeln zu zählen.
 
 [[dome]]
 
@@ -24,7 +24,7 @@ Ein Ding in der Reihe kann sich in Farbe, Form, Größe oder Richtung unterschei
 
 ## Oberflächenstruktur und Licht
 
-Licht, das [von der Seite](handbook:light-direction) über eine Oberfläche streift, gibt jeder Unebenheit einen kleinen Schatten, und die Struktur wird deutlicher. Aus der Nähe kommen feinere Einzelheiten zum Vorschein.
+[Licht von der Seite](handbook:light-direction), das über eine Oberfläche streift, gibt jeder Unebenheit einen kleinen Schatten, und die Struktur wird deutlicher. Aus der Nähe kommen feinere Einzelheiten zum Vorschein.
 
 [[stump]]
 

@@ -1,8 +1,8 @@
-## Ce que c’est
+## Qu’est-ce que la correction de la balance des blancs ?
 
 Les lampes, le soleil et l’ombre donnent des lumières de couleurs différentes, et l’appareil décide laquelle traiter comme blanche. Cette décision s’appelle la [balance des blancs](handbook:white-balance). À la retouche, vous pouvez la prendre de nouveau.
 
-La plupart des logiciels proposent deux curseurs. L’un va du bleu à l’orange (température), l’autre du vert au rose (teinte).
+Pour cette correction, la plupart des logiciels proposent deux curseurs. L’un va du bleu à l’orange (température), l’autre du vert au rose (teinte).
 
 [[sliders]]
 

@@ -6,8 +6,9 @@ import Curtain from '../components/Curtain.astro';
 import CurtainCloth from '../components/CurtainCloth.astro';
 import AsciiCurtain from '../components/AsciiCurtain.astro';
 import { fmt, fmtRange, pad } from '../lib';
-import { langOf, href, t } from '../i18n';
-import { albumWords } from '../album-words';
+import { langOf, langInfo, href, t } from '../i18n';
+import { albumWords, photoWords } from '../album-words';
+import { pageWords, person, linked, site } from '../lib/search';
 
 // The cloth curtains are back on the home page; the ASCII curtain stays in the code but is not shown.
 // Set SHOW_CURTAINS to false to show the ASCII curtain again.
@@ -17,7 +18,7 @@ const SHOW_CURTAINS = true;
 interface Props { ascii?: 'braille' | 'chars'; trial?: boolean }
 const { ascii = 'chars', trial = false } = Astro.props;
 const lang = langOf(Astro.url.pathname);
-const L = t(lang);
+const L = t(lang), S = pageWords(lang).home;
 const series = await getCollection('series', (e) => !e.data.draft);
 const thoughts = await getCollection('thoughts', (e) => !e.data.draft);
 const thoughtsUk = await getCollection('thoughtsUk', (e) => !e.data.draft);
@@ -26,15 +27,17 @@ const ukOf = (id: string) => (lang === 'uk' ? thoughtsUk.find((u) => u.id === id
 const all = [
 	...series.map((e) => ({ type: 'photos', date: e.data.date, e })),
 ].sort((a, b) => +b.date - +a.date);
+const first = all.find((x) => x.type === 'photos')?.e as typeof series[number] | undefined;
 ---
-<Base title={L.homeTitle} description={L.homeDesc}>
+<Base title={S?.title ?? L.homeTitle} description={S?.desc ?? L.homeDesc} image={first && `/photos/${first.id}/${first.data.photos[0].file}-tile.webp`}
+	ld={[{ '@type': 'WebSite', '@id': `${site}/#site`, name: 'Scenerity', url: `${site}/`, inLanguage: langInfo(lang).tag, description: S?.desc ?? L.homeDesc, author: person }]}>
 	{ascii && <AsciiCurtain slot="backdrop" style={ascii} trial={trial} hidden={SHOW_CURTAINS} />}
 	{SHOW_CURTAINS && <Curtain slot="backdrop" />}
 	{SHOW_CURTAINS && <CurtainCloth slot="backdrop" />}
 	<div class="wrap">
 		<div class="lab-head">
 			<h1>{L.homeTitle}</h1>
-			<p>{L.homeLine}</p>
+			<p set:html={linked(S?.line ?? L.homeLine, lang)} />
 		</div>
 		<div class="grid">
 			{all.map((x, i) => {
@@ -43,7 +46,8 @@ const all = [
 					const s = x.e as typeof series[number];
 					const w = albumWords(lang, s);
 					return <Tile href={href(lang, `/street-photography/${s.id}/`)} series={s.id} file={s.data.photos[0].file}
-						tag={`${n} ${L.photos}`} tagRight={(w.dateLabel ?? fmtRange(s.data.date, s.data.dateEnd))} title={w.title} text={w.summary} />;
+						tag={`${n} ${L.photos}`} tagRight={(w.dateLabel ?? fmtRange(s.data.date, s.data.dateEnd))} title={w.title} text={w.summary}
+						alt={photoWords(lang, s.id, s.data.photos[0]).alt} eager={i === 0 ? 'first' : i < 3} />;
 				}
 				const s = x.e as typeof thoughts[number];
 				const u = ukOf(s.id);

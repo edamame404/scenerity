@@ -1,8 +1,8 @@
-## Was das ist
+## Was ist hinzugefügte Unschärfe, was eine Vignette?
 
 Zwei Bearbeitungen machen die Umgebung eines Motivs ruhiger.
 
-**Hinzugefügte Unschärfe** macht den Hintergrund nach der Aufnahme weicher. Das Programm findet das Motiv, schätzt, wie weit alles andere entfernt ist (Tiefenkarte), und zeichnet die fernen Teile stärker weich. Manche Programme trennen nur eine Person vom Rest und zeichnen den Rest weich.
+**Hinzugefügte Unschärfe** macht den Hintergrund erst nach der Aufnahme unscharf. Das Programm findet das Motiv, schätzt, wie weit alles andere entfernt ist (Tiefenkarte), und zeichnet die fernen Teile stärker weich. Manche Programme trennen nur eine Person vom Rest und zeichnen den Rest weich.
 
 **Dunklere Ecken** (Vignette) nehmen zu den Bildrändern hin Licht weg. Objektive können das von sich aus tun, wie der Artikel [Was das Objektiv hinzufügt](handbook:lens-traits) erklärt, und ein Bearbeitungsprogramm kann es hinzufügen oder entfernen.
 

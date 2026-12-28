@@ -1,4 +1,4 @@
-## Was das ist
+## Was sind Bildstile?
 
 Die Kamera muss aus dem, was der Sensor aufgezeichnet hat, ein fertiges Bild machen. Ein Bildstil ist ein fertiges Rezept für Farbe, Kontrast und Schärfe. Die Kamera wendet es an, wenn sie ein JPEG speichert.
 

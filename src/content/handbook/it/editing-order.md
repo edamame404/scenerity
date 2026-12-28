@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è la modifica non distruttiva
 
-Molti programmi di fotografia non toccano il file originale. Salvano un elenco di modifiche, per esempio «più luminosa di tanto, ritagliata qui», e ti mostrano la foto con l’elenco applicato (modifica non distruttiva). Puoi togliere una singola modifica anche un anno dopo.
+Molti programmi di post-produzione fotografica non toccano il file originale. Salvano un elenco di modifiche, per esempio «più luminosa di tanto, ritagliata qui», e ti mostrano la foto con l’elenco applicato (modifica non distruttiva). Puoi togliere una singola modifica anche un anno dopo.
 
 Altri programmi scrivono le modifiche nell’immagine stessa. In quel caso è una copia fatta prima della prima modifica a lasciare aperta la strada per tornare indietro.
 
@@ -20,7 +20,7 @@ Altri programmi scrivono le modifiche nell’immagine stessa. In quel caso è un
 
 [[swapped]]
 
-Un percorso possibile va dal grande al piccolo: il [ritaglio](handbook:cropping), la [luce](handbook:tone-sliders), il [colore della luce](handbook:white-balance-in-editing), poi i singoli colori, le singole parti e la [nitidezza](handbook:sharpening). Puoi anche cominciare dal colore, o ritagliare proprio alla fine.
+Un percorso possibile va dal grande al piccolo: il [ritaglio](handbook:cropping), la [luminosità](handbook:tone-sliders), il [bilanciamento del bianco](handbook:white-balance-in-editing), poi i singoli colori, le singole parti e la [nitidezza](handbook:sharpening). Puoi anche cominciare dal colore, o ritagliare proprio alla fine.
 
 ## Una sola modifica per una serie
 

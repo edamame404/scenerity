@@ -1,8 +1,8 @@
-## Co to jest
+## Co to jest czas naświetlania
 
 Zdjęcie zbiera światło przez określony czas. To czas naświetlania, nazywany też czasem otwarcia migawki. Zapisuje się go w sekundach lub ułamkach sekundy: 1/500 to krótko, 1/4 to długo. W aparatach często oznacza go S lub Tv.
 
-Wszystko, co w tym czasie się porusza, zostawia na zdjęciu ślad. Jeśli ślad jest zbyt krótki, żeby go zobaczyć, rzecz wygląda na zatrzymaną w ruchu.
+Wszystko, co w tym czasie się porusza, zostawia na zdjęciu ślad. Jeśli ślad jest zbyt krótki, żeby go zobaczyć, rzecz wygląda na nieruchomą (zamrożenie ruchu).
 
 [[birds]]
 

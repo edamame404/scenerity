@@ -1,8 +1,8 @@
-## Co to jest
+## Co to jest fotografia makro
 
 Podchodzisz tak blisko, że mała rzecz zajmuje dużą część kadru: kwiat, owad, pierścionek. Każdy obiektyw ma najmniejszą odległość, z jakiej potrafi jeszcze ustawić ostrość. Z mniejszej odległości zdjęcie pozostaje miękkie, jakkolwiek obrócisz pierścień.
 
-To, jak duża rzecz zostaje zapisana, można wyrazić liczbą (skala odwzorowania). Przy 1:1, czyli w naturalnej wielkości, chrząszcz długości 1 centymetra zajmuje 1 centymetr także na matrycy. Ten zakres często nazywa się makro. Obiektyw zmiennoogniskowy, którym sfotografowano ważkę poniżej, dochodzi do 0,15 naturalnej wielkości, a obiektyw makro do 1:1.
+To, jak duża rzecz zostaje zapisana, można wyrazić liczbą (skala odwzorowania). Przy 1:1, czyli w naturalnej wielkości, chrząszcz długości 1 centymetra zajmuje 1 centymetr także na matrycy. Ten zakres często nazywa się makro, a robienie takich zdjęć makrofotografią. Obiektyw zmiennoogniskowy, którym sfotografowano ważkę poniżej, dochodzi do 0,15 naturalnej wielkości, a obiektyw makro do 1:1.
 
 [[pods]]
 

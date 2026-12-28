@@ -1,8 +1,8 @@
-## Qué es
+## Qué es la ley del horizonte
 
 El horizonte es la línea donde el cielo parece juntarse con el mar o con una tierra llana. En una foto puede quedar arriba, abajo o por el medio. Cuando lo tapan montañas o casas, el borde lejano del agua o el pie de las montañas suele hacer el mismo papel.
 
-Este artículo trata de su altura. De si está recto se ocupa [Nivel e inclinación](handbook:level-and-tilt).
+Este artículo trata de su altura y del consejo de dar al cielo un tercio o dos tercios de la foto (ley del horizonte). De si está recto se ocupa [Nivel e inclinación](handbook:level-and-tilt).
 
 [[city]]
 

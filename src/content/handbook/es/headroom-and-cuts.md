@@ -1,6 +1,6 @@
-## Qué es
+## Qué son el aire y los cortes en un retrato
 
-Cuando hay una persona en el encuadre surgen dos preguntas. ¿Cuánto espacio queda por encima de la cabeza (aire)? Y si no cabe el cuerpo entero, ¿por dónde lo corta el borde de la foto?
+En un retrato, o en cualquier foto con una persona, surgen dos preguntas. ¿Cuánto espacio queda por encima de la cabeza (aire)? Y si no cabe el cuerpo entero, ¿por dónde lo corta el borde de la foto?
 
 En los ejemplos de esta página con distintos recortes, unas estatuas hacen el papel de las personas. Así no hubo que recortar a nadie.
 

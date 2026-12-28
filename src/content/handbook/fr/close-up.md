@@ -1,8 +1,8 @@
-## Ce que c’est
+## Que sont le gros plan et la macrophotographie ?
 
-Vous vous approchez tellement qu’une petite chose occupe une grande partie du cadre : une fleur, un insecte, une bague. Chaque objectif a une distance minimale à laquelle il peut encore faire la mise au point. Plus près, la photo reste floue, quelle que soit la position de la bague de mise au point.
+Vous vous approchez tellement qu’une petite chose occupe une grande partie du cadre (gros plan) : une fleur, un insecte, une bague. Chaque objectif a une distance minimale à laquelle il peut encore faire la mise au point. Plus près, la photo reste floue, quelle que soit la position de la bague de mise au point.
 
-La taille à laquelle une chose est enregistrée peut s’écrire avec un nombre (grandissement). À 1:1, ou grandeur nature, un scarabée de 1 centimètre occupe aussi 1 centimètre sur le capteur. Le mot macro désigne souvent ces rapports. Le zoom utilisé pour la libellule ci-dessous atteint 0,15 fois la grandeur nature, et un objectif macro atteint 1:1.
+La taille à laquelle une chose est enregistrée peut s’écrire avec un nombre (grandissement). À 1:1, ou grandeur nature, un scarabée de 1 centimètre occupe aussi 1 centimètre sur le capteur. À ces rapports, on parle souvent de macro, ou de macrophotographie. Le zoom utilisé pour la libellule ci-dessous atteint 0,15 fois la grandeur nature, et un objectif macro atteint 1:1.
 
 [[pods]]
 

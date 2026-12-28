@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è una cornice naturale
 
-Ogni foto ha già una cornice: i suoi quattro bordi. Ne compare una seconda quando qualcosa nella scena circonda il soggetto. Può essere una finestra, il vano di una porta, un arco, un’apertura in un muro o i rami di un albero.
+Ogni foto ha già una cornice: i suoi quattro bordi. Ne compare una seconda quando qualcosa nella scena circonda il soggetto (cornice naturale). Può essere una finestra, il vano di una porta, un arco, un’apertura in un muro o i rami di un albero.
 
 Può avere qualsiasi forma, e può restare aperta. Dei rami in alto e un tronco da un lato formano una cornice parziale.
 
@@ -43,7 +43,7 @@ Uno ha seguito gli occhi delle persone su foto in cui la composizione racchiude 
 
 In un altro, una cornice vera è stata messa a una certa distanza da una foto. Le 32 persone hanno giudicato la scena più profonda che senza cornice. In una seconda prova, 12 persone hanno visto più profondità con la cornice davanti o dietro alla foto che con la cornice alla stessa distanza. Quella cornice era un oggetto separato, quindi un arco dentro una foto qui resta non verificato.
 
-Il terzo ha trovato che gli occhi vanno prima e più spesso sulle parti nitide di una foto che su quelle sfocate. Quando il compito era trovare una zona nitida o una sfocata, quella sfocata veniva trovata più in fretta ([per saperne di più](handbook:blur-and-vignette)).
+Il terzo ha trovato che gli occhi vanno prima e più spesso sulle parti nitide di una foto che su quelle sfocate. Quando il compito era trovare una zona nitida o una sfocata, quella sfocata veniva trovata più in fretta ([per saperne di più sulla sfocatura](handbook:blur-and-vignette)).
 
 ## Da provare
 

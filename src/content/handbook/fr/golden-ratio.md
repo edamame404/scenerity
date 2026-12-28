@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que le nombre d’or ?
 
 Partagez une ligne en deux parties inégales, de sorte que la grande soit environ 1,618 fois plus longue que la petite. La ligne entière est alors environ 1,618 fois plus longue que la grande partie. C’est le nombre d’or.
 

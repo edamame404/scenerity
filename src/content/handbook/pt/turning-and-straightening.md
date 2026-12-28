@@ -1,6 +1,6 @@
-## O que é
+## O que é girar e endireitar uma foto
 
-Uma foto pronta pode ser girada alguns graus na tela (rotação). Quando o objetivo é deixar uma linha na horizontal ou na vertical, isso se chama endireitar.
+Uma foto pronta pode ser girada alguns graus na tela (rotação). Quando a foto saiu inclinada e o objetivo é deixar uma linha na horizontal ou na vertical, isso se chama endireitar.
 
 Muitos programas de edição têm um controle deslizante para o ângulo. Alguns também permitem traçar uma linha ao longo de algo que na realidade estava na horizontal ou na vertical, como a moldura de uma janela, e calculam o ângulo sozinhos. O NX Studio, da Nikon, e o darktable, que é gratuito, fazem isso.
 

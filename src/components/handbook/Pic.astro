@@ -1,21 +1,12 @@
 ---
 // one sample picture with the lines drawn over it
 import { langOf } from '../../i18n';
-import { getEntry } from 'astro:content';
-import { photoWords } from '../../album-words';
-import { picture, shotOf, drawing, type Said, type Shape } from '../../lib/handbook';
+import { picture, altOf, drawing, type Said, type Shape } from '../../lib/handbook';
 interface Props { image: string; alt?: Said; draw?: Shape[]; eager?: boolean; sizes?: string }
 const { image, alt, draw, eager = false, sizes = '(max-width: 960px) 100vw, 920px' } = Astro.props;
 const lang = langOf(Astro.url.pathname);
 const p = picture(image);
-async function ownAlt() {
-	if (p.photo.startsWith('shot:')) return shotOf(p.photo).alt[lang];
-	const [album, file] = p.photo.split('/');
-	const own = (await getEntry('series', album))?.data.photos.find((x) => x.file === file);
-	if (!own) throw new Error(`Handbook: "${p.photo}" is in no album of the site`);
-	return photoWords(lang, album, own).alt;
-}
-const text = alt?.[lang] ?? (await ownAlt());
+const text = alt?.[lang] ?? (await altOf(p.photo, lang));
 const w = 1000, h = Math.round((1000 * p.h) / p.w);
 ---
 <span class="hb-pic" style={`--r:${(p.w / p.h).toFixed(4)}`}>

@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist negativer Raum?
 
 In manchen Teilen eines Fotos ist wenig zu sehen: ein klarer Himmel, ruhiges Wasser, Nebel, eine kahle Wand. Die schlichte Fläche um ein Motiv herum heißt leerer Raum (negativer Raum). Das Motiv selbst ist dann der positive Raum.
 

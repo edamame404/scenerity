@@ -1,8 +1,8 @@
-## Was das ist
+## Was sind Gestaltgesetze?
 
 Menschen sehen eine Szene selten als Liste einzelner Dinge. Sie sehen Gruppen: ein Paar, einen Schwarm, eine Reihe Tassen. Was eine Szene auf diese Weise verbindet, nennt die Psychologie Gruppierungsprinzipien (Gestaltgesetze). Vier davon werden hier gezeigt.
 
-**Nähe.** Dinge, die nah beieinander sind, wirken wie eine Gruppe, auch wenn sie sich in Form und Größe unterscheiden.
+**Nähe.** Dinge, die nah beieinander sind, wirken wie eine Gruppe (Gesetz der Nähe), auch wenn sie sich in Form und Größe unterscheiden.
 
 [[close]]
 

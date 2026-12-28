@@ -1,8 +1,8 @@
-## What it is
+## What is a vignette, and what is added blur?
 
 Two edits make the area around a subject quieter.
 
-**Added blur** softens the background after the shot. The program finds the subject, estimates how far away everything else is (depth map) and blurs the far parts more. Some only separate a person from the rest and blur the rest.
+**Added blur** softens the background after the shot (portrait mode on many phones). The program finds the subject, estimates how far away everything else is (depth map) and blurs the far parts more. Some only separate a person from the rest and blur the rest.
 
 **Darker corners** (vignette) lower the light towards the edges of the frame. Lenses can do this by themselves, as [traits of a lens](handbook:lens-traits) explains, and an editor can add it, or take it away.
 

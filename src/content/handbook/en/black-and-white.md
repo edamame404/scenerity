@@ -1,6 +1,6 @@
-## What it is
+## What is black and white photography?
 
-A black and white photo (monochrome) keeps how light each thing is and drops its colour. The camera or the editing program has to decide which grey each colour becomes.
+A black and white photo (monochrome) keeps how light each thing is and drops its colour. The camera or the editing program has to decide which grey each colour becomes, and you can change that by using a coloured filter.
 
 Red and green look very different to most people. In grey they can come out the same, and then only edges, texture and shadows keep them apart.
 

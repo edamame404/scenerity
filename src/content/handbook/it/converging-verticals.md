@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono le linee cadenti
 
-Punta la fotocamera in alto verso un edificio alto, e nella foto i suoi muri si avvicinano verso la cima. Puntala in basso da un balcone, e si avvicinano verso il fondo. In tutti e due i casi i muri sono verticali (verticali convergenti, linee cadenti o effetto trapezio).
+Punta la fotocamera in alto verso un edificio alto, e nella foto i suoi muri si avvicinano verso la cima. Puntala in basso da un balcone, e si avvicinano verso il fondo (verticali convergenti, linee cadenti o effetto trapezio). In tutti e due i casi, nella realtà, i muri sono verticali.
 
 Succede quando il sensore o la pellicola non sono paralleli al muro. L’estremità del muro più lontana lungo la direzione dello sguardo viene più piccola: la cima quando la fotocamera punta in alto, la base quando punta in basso.
 
@@ -26,7 +26,7 @@ Una fotocamera inclinata di lato inclina tutte le linee dello stesso angolo ([in
 
 **Mentre scatti.** Tieni la fotocamera in piano e lascia nell’immagine il terreno in più, poi taglialo via. Alcuni obiettivi possono scorrere verso l’alto mentre la fotocamera resta in piano (obiettivo decentrabile, shift).
 
-**Quando modifichi la foto.** Uno strumento per la prospettiva deforma la foto finché i muri non sono paralleli. Nel programma gratuito darktable puoi tracciare linee lungo i muri, o lasciare che sia il programma a cercarle. Il suo manuale dice che una correzione dell’80 o del 90 per cento a volte può sembrare più naturale.
+**Quando modifichi la foto.** Uno strumento per la correzione della prospettiva deforma la foto finché i muri non sono paralleli. Nel programma gratuito darktable puoi tracciare linee lungo i muri, o lasciare che sia il programma a cercarle. Il suo manuale dice che una correzione dell’80 o del 90 per cento a volte può sembrare più naturale.
 
 ## Che cosa costa
 

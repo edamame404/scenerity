@@ -1,4 +1,4 @@
-## Qué es
+## Qué es llenar el encuadre
 
 Una misma cosa puede ser una mancha pequeña en la foto o cubrirla de borde a borde. Aquí cuenta la parte del encuadre que ocupa. Un escarabajo puede llenar una foto, y una montaña puede verse diminuta.
 

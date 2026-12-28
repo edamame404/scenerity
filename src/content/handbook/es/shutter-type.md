@@ -1,4 +1,4 @@
-## Qué es
+## Qué son el obturador mecánico y el electrónico
 
 El obturador inicia y detiene el registro de la luz. Una cámara puede ofrecer varios tipos.
 

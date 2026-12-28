@@ -1,4 +1,4 @@
-## Qué es
+## Qué es el balance de blancos
 
 La luz tiene color. Una bombilla de las antiguas da una luz anaranjada, y la sombra al aire libre en un día de sol es azulada. Casi nunca lo notas, porque los ojos se adaptan y el papel blanco sigue pareciendo blanco.
 
@@ -17,7 +17,7 @@ A la cámara hay que decírselo, o tiene que adivinarlo. El balance de blancos i
 - Sombra añade más calidez.
 - Tungsteno o Incandescente, para las bombillas antiguas, añade azul.
 
-Estos ajustes también funcionan con una luz para la que no se hicieron. A pleno sol, Sombra da a la foto un aspecto dorado, y Tungsteno la vuelve azul. También puedes indicar la luz [con un número](handbook:kelvin-and-tint) o [medirla](handbook:custom-white-balance) con una tarjeta gris o blanca.
+Estos ajustes también funcionan con una luz para la que no se hicieron. A pleno sol, Sombra da a la foto un aspecto dorado, y Tungsteno la vuelve azul. También puedes indicar la luz con un número, la [temperatura de color](handbook:kelvin-and-tint), o [medirla con una tarjeta gris o blanca](handbook:custom-white-balance).
 
 ## Conservar la luz cálida
 
@@ -31,9 +31,9 @@ En modo automático, las fotos de un mismo lugar pueden tener colores distintos.
 
 ## Lo que cuesta
 
-- Un ajuste sirve para una luz. Con una lámpara y una ventana [en el mismo encuadre](handbook:mixed-light), al menos una de las dos puede conservar una dominante.
+- Un ajuste sirve para una luz. Con [luz mixta](handbook:mixed-light), como la de una lámpara y una ventana en el mismo encuadre, al menos una de las dos puede conservar una dominante.
 - Un ajuste fijo sigue puesto cuando pasas de la calle a una habitación.
-- El color se puede [cambiar después](handbook:white-balance-in-editing). Un archivo RAW deja abierta esta elección, y un JPEG permite menos.
+- El [balance de blancos se puede cambiar después](handbook:white-balance-in-editing). Un archivo RAW deja abierta esta elección, y un JPEG permite menos.
 
 ## Qué encontraron los estudios
 

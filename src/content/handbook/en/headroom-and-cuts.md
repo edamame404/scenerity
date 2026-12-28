@@ -1,4 +1,4 @@
-## What it is
+## What is headroom in a photo?
 
 Two questions come up whenever there is a person in the frame. How much space is left above the head (headroom)? And if the whole body does not fit, where does the edge of the photo cut it?
 
@@ -24,7 +24,7 @@ A full figure shows how someone stands and where they are. A half figure keeps t
 
 ## Where to cut
 
-A common rule says not to cut at a joint: fingers, wrists, elbows, knees, ankles or toes. It suggests cutting between them, for example at the middle of the thigh or across the forearm. The reason given is that a cut at a joint can make a limb look shorter or missing, and a cut between joints lets the limb go on in the mind.
+A common rule for cropping people says not to cut at a joint: fingers, wrists, elbows, knees, ankles or toes. It suggests cutting between them, for example at the middle of the thigh or across the forearm. The reason given is that a cut at a joint can make a limb look shorter or missing, and a cut between joints lets the limb go on in the mind.
 
 [[people]]
 

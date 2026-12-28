@@ -1,6 +1,6 @@
-## What it is
+## What is balance in a photo?
 
-Imagine the photo resting on a point under its middle, like a seesaw. Things on the left pull it one way, things on the right the other. How strongly something seems to pull attention to its side is called its visual weight.
+Imagine the photo balancing on a point under its middle, like a seesaw. Things on the left pull it one way, things on the right the other. How strongly something seems to pull attention to its side is called its visual weight.
 
 Large, dark, bright or colourful things are usually described as heavy. So is anything that stands out from what is around it.
 
@@ -8,7 +8,7 @@ Large, dark, bright or colourful things are usually described as heavy. So is an
 
 [[caps]]
 
-**Uneven balance.** Different things stand on the two sides (informal balance). Something small and bright can face something large and dull.
+**Uneven balance.** Different things stand on the two sides (informal or asymmetrical balance). Something small and bright can face something large and dull.
 
 [[gull]]
 

@@ -1,4 +1,4 @@
-## O que é
+## O que são o contraste e a curva de tons
 
 Contraste é a distância entre os tons claros e os escuros de uma foto. Um controle de contraste muda essa distância em toda parte de uma vez. Uma curva (curva de tons) deixa você escolher quais tons mudam.
 

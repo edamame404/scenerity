@@ -1,4 +1,4 @@
-## O que é
+## O que são os modos de foco
 
 Quando você pressiona o botão do obturador até a metade, a câmera mede a distância até o assunto e move a lente de acordo com ela. O modo de foco define o que acontece em seguida.
 
@@ -26,7 +26,7 @@ A direção também conta. Quem atravessa a cena de um lado a outro fica quase �
 
 ## Foco em um botão separado
 
-Muitas câmeras permitem que um botão na parte de trás acione o foco, e assim o botão do obturador só faz a foto (foco pelo botão traseiro). Segure-o para acompanhar, solte-o para manter a distância. Leva um tempo para se acostumar e, se você esquecer o botão, nada é focado.
+Muitas câmeras permitem que um botão na parte de trás acione o foco, e assim o botão do obturador só faz a foto (foco pelo botão traseiro, em inglês back button focus). Segure-o para acompanhar, solte-o para manter a distância. Leva um tempo para se acostumar e, se você esquecer o botão, nada é focado.
 
 ## O que isso custa
 

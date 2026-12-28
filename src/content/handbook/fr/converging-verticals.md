@@ -1,4 +1,4 @@
-## Ce que c’est
+## Que sont les verticales convergentes ?
 
 Dirigez l’appareil vers le haut d’un grand immeuble : ses murs se rapprochent vers le haut de la photo. Dirigez-le vers le bas depuis un balcon : ils se rapprochent vers le bas. Dans les deux cas, les murs sont verticaux en réalité (verticales convergentes, ou effet trapézoïdal).
 
@@ -26,7 +26,7 @@ Un appareil penché sur le côté incline toutes les lignes du même angle ([niv
 
 **À la prise de vue.** Gardez l’appareil de niveau et laissez dans l’image le sol en trop, puis coupez-le au recadrage. Certains objectifs peuvent coulisser vers le haut pendant que l’appareil reste de niveau (objectif à décentrement).
 
-**À la retouche.** Un outil de perspective étire la photo jusqu’à ce que les murs soient parallèles. Dans le logiciel gratuit darktable, vous pouvez tracer des lignes le long des murs, ou laisser le logiciel les chercher. Selon son manuel, une correction de 80 ou 90 % peut parfois paraître plus naturelle.
+**À la retouche.** Un outil de correction de la perspective étire la photo jusqu’à ce que les murs soient parallèles. Dans le logiciel gratuit darktable, vous pouvez tracer des lignes le long des murs, ou laisser le logiciel les chercher. Selon son manuel, une correction de 80 ou 90 % peut parfois paraître plus naturelle.
 
 ## Ce que cela coûte
 

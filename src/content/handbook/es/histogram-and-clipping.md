@@ -1,8 +1,8 @@
-## Qué es
+## Qué es el histograma de una foto
 
 Imagina que ordenas todos los puntos de una foto según lo claros que son. Los negros van a la izquierda, los blancos a la derecha y los demás en medio. Donde hay muchos puntos, el montón es alto. Ese gráfico es el histograma. Muchas cámaras lo muestran en la pantalla, y también la mayoría de los programas de edición.
 
-Dice qué parte de la foto tiene cada tono. No dice en qué lugar de la foto están esos puntos.
+Se interpreta así: dice qué parte de la foto tiene cada tono. No dice en qué lugar de la foto están esos puntos.
 
 [[tree]]
 

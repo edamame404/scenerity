@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la symétrie dynamique ?
 
 Tracez une ligne d’un coin de la photo au coin opposé. C’est la diagonale de l’image. Une image en a deux. Certains enseignants appellent « baroque » celle qui va d’en bas à gauche jusqu’en haut à droite, et « sinister » (du mot latin qui veut dire « gauche ») celle qui va d’en haut à gauche jusqu’en bas à droite.
 

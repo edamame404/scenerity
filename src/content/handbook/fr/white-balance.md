@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la balance des blancs ?
 
 La lumière a une couleur. Une ampoule à l’ancienne donne une lumière orange, et l’ombre à ciel ouvert, un jour de soleil, est bleutée. On le remarque rarement, parce que les yeux s’adaptent et qu’une feuille blanche continue de paraître blanche.
 
@@ -17,7 +17,7 @@ Un appareil photo a besoin qu’on le lui dise, ou bien il doit deviner. La bala
 - Ombre (ou Ombragé) la réchauffe davantage.
 - Tungstène ou Incandescent, pour les ampoules à l’ancienne, ajoute du bleu.
 
-Un préréglage fonctionne aussi sous une lumière pour laquelle il n’est pas fait. En plein soleil, Ombre donne une photo dorée et Tungstène une photo bleue. Vous pouvez aussi indiquer la lumière [par un nombre](handbook:kelvin-and-tint) ou [la mesurer](handbook:custom-white-balance) avec une carte grise ou blanche.
+Un préréglage fonctionne aussi sous une lumière pour laquelle il n’est pas fait. En plein soleil, Ombre donne une photo dorée et Tungstène une photo bleue. Vous pouvez aussi indiquer la lumière [par un nombre de kelvins](handbook:kelvin-and-tint) ou la mesurer avec une [charte de gris ou une carte blanche](handbook:custom-white-balance).
 
 ## Garder une lumière chaude
 
@@ -31,9 +31,9 @@ En mode automatique, des photos du même endroit peuvent avoir des couleurs diff
 
 ## Ce que cela coûte
 
-- Un réglage convient à une seule lumière. Avec une lampe et une fenêtre [dans la même image](handbook:mixed-light), l’une des deux au moins peut garder une dominante.
+- Un réglage convient à une seule lumière. Avec une lampe et une fenêtre dans la même image ([lumières mélangées](handbook:mixed-light)), l’une des deux au moins peut garder une dominante.
 - Un réglage fixe reste en place quand vous passez de la rue à une pièce.
-- La couleur peut être [modifiée plus tard](handbook:white-balance-in-editing). Un fichier RAW laisse ce choix ouvert, et un JPEG en permet moins.
+- La couleur peut être [corrigée à la retouche](handbook:white-balance-in-editing). Un fichier RAW laisse ce choix ouvert, et un JPEG en permet moins.
 
 ## Ce que les études ont trouvé
 

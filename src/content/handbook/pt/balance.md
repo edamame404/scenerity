@@ -1,4 +1,4 @@
-## O que é
+## O que é o equilíbrio visual
 
 Imagine a foto apoiada em um ponto embaixo do meio dela, como uma gangorra. O que está à esquerda puxa para um lado, o que está à direita puxa para o outro. A força com que algo parece puxar a atenção para o seu lado se chama peso visual.
 

@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la distancia focal
 
-El número en milímetros de un objetivo (distancia focal) indica lo estrecha que es su vista. Un número pequeño abarca mucho de la escena (gran angular). Un número grande abarca una parte pequeña y la muestra más grande (teleobjetivo). Un objetivo zoom cubre un intervalo de números.
+El número en milímetros de un objetivo (distancia focal) indica lo estrecha que es su vista. Un número pequeño abarca mucho de la escena (focal corta, gran angular). Un número grande abarca una parte pequeña y la muestra más grande (focal larga, teleobjetivo). Un objetivo zoom cubre un intervalo de números.
 
 La distancia es dónde te pones. Tanto acercar con el zoom como acercarte andando hacen más grande el motivo.
 
@@ -26,7 +26,7 @@ Un sensor pequeño recoge solo la parte central de lo que proyecta el objetivo, 
 
 ## Lo que cuesta
 
-- Con un teleobjetivo se nota más [el movimiento de la cámara en las manos](handbook:camera-shake).
+- Con un teleobjetivo se nota más el movimiento de la cámara en las manos ([trepidación](handbook:camera-shake)).
 - Una vista amplia mete en el encuadre más cosas que ordenar. Las cosas redondas cercanas a los bordes se estiran hacia fuera. Según el cálculo, en esta cámara una pelota situada en el borde lateral sale alrededor de un 20 % más larga a 18 mm, y un 2 % a 55 mm. Ninguna foto de esta página lo muestra.
 - [Recortar](handbook:cropping) en lugar de usar el zoom cuesta píxeles. De una vista estrecha no se puede sacar una más amplia.
 

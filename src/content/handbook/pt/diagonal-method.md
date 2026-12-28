@@ -1,4 +1,4 @@
-## O que é
+## O que é o método das diagonais
 
 Trace uma linha a partir de cada canto da foto, de modo que ela corte o canto exatamente ao meio, a 45°. São quatro linhas. O método das diagonais sugere pôr um detalhe importante, como um olho ou uma mão, em uma delas.
 

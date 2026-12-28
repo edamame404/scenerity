@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è il rapporto tra figura e sfondo
 
-Quando guardi una scena, vedi alcune forme come cose e il resto come ciò che sta dietro di loro (figura e sfondo). Una foto è piatta, quindi è l’immagine stessa a dover mostrare dove finisce il soggetto.
+Quando guardi una scena, vedi alcune forme come cose e il resto come ciò che sta dietro di loro (rapporto tra figura e sfondo). Una foto è piatta, quindi è l’immagine stessa a dover mostrare dove finisce il soggetto.
 
 Gran parte di questo lavoro la fanno tre differenze:
 
@@ -51,7 +51,7 @@ In uno studio otto studenti dovevano individuare animali o veicoli in foto che p
 
 In un altro studio le immagini venivano mostrate per circa un trentesimo di secondo, e il compito era riconoscere un animale o del cibo. Togliere il colore cambiava pochissimo il risultato medio. Alcune persone diventavano leggermente meno precise, e per il cibo serviva un po’ più di tempo.
 
-Un terzo studio ha trovato che gli occhi vanno prima e più spesso sulle parti nitide di una foto che su quelle sfocate. Quando il compito era trovare una zona nitida o una sfocata, quella sfocata veniva trovata più in fretta ([per saperne di più](handbook:blur-and-vignette)). Degli ultimi due sono stati letti solo i riassunti, che non dicono quante persone hanno partecipato.
+Un terzo studio ha trovato che gli occhi vanno prima e più spesso sulle parti nitide di una foto che su quelle sfocate. Quando il compito era trovare una zona nitida o una sfocata, quella sfocata veniva trovata più in fretta ([per saperne di più sulla sfocatura](handbook:blur-and-vignette)). Degli ultimi due sono stati letti solo i riassunti, che non dicono quante persone hanno partecipato.
 
 ## Da provare
 

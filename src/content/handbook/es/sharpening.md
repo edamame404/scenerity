@@ -1,4 +1,4 @@
-## Qué es
+## Qué es aumentar la nitidez de una foto
 
 En una foto, un borde es el lugar donde lo oscuro se encuentra con lo claro. Aumentar la nitidez oscurece un poco el lado oscuro y aclara un poco el lado claro. Al ojo le cuesta menos encontrar el borde, y la foto parece más nítida. No aparece ningún detalle nuevo.
 
@@ -36,7 +36,7 @@ Tres herramientas hacen algo parecido a distintos tamaños:
 
 El efecto depende del tamaño de la imagen. En una pantalla, mira la foto al 100 %, de modo que un punto de la foto ocupe un punto de la pantalla. Después mírala al tamaño en que se va a ver. Una copia pequeña y una [copia grande en papel](handbook:export) de la misma foto pueden necesitar cantidades distintas.
 
-Muchas cámaras aumentan la nitidez de un JPEG antes de que lo veas. En sus menús hay un ajuste para eso, que se describe en [el aspecto que da la cámara](handbook:in-camera-look).
+Muchas cámaras aumentan la nitidez de un JPEG antes de que lo veas. En sus menús hay un ajuste para eso, que se describe en el artículo sobre los [ajustes JPEG de la cámara](handbook:in-camera-look).
 
 ## Qué se sabe de ello
 

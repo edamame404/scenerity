@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest nieniszcząca obróbka zdjęć
 
-Wiele programów do zdjęć nie rusza oryginalnego pliku. Zapisują listę zmian, na przykład „jaśniej o tyle, przycięte tutaj”, i pokazują zdjęcie z zastosowaną listą (obróbka nieniszcząca). Jedną zmianę można cofnąć nawet po roku.
+Wiele programów do zdjęć nie rusza oryginalnego pliku. Zapisują kolejne zmiany na liście, na przykład „jaśniej o tyle, przycięte tutaj”, i pokazują zdjęcie z zastosowaną listą (obróbka nieniszcząca). Jedną zmianę można cofnąć nawet po roku.
 
 Inne programy zapisują zmiany w samym obrazie. Wtedy drogę powrotu zostawia kopia zrobiona przed pierwszą zmianą.
 
@@ -20,7 +20,7 @@ Inne programy zapisują zmiany w samym obrazie. Wtedy drogę powrotu zostawia ko
 
 [[swapped]]
 
-Jedna z możliwych dróg prowadzi od rzeczy dużych do małych: [przycięcie](handbook:cropping), [światło](handbook:tone-sliders), [kolor światła](handbook:white-balance-in-editing), potem pojedyncze kolory, pojedyncze fragmenty i [ostrość](handbook:sharpening). Można też zacząć od koloru albo przyciąć zdjęcie na samym końcu.
+Jedna z możliwych dróg prowadzi od rzeczy dużych do małych: [przycięcie](handbook:cropping), [jasność](handbook:tone-sliders), [balans bieli](handbook:white-balance-in-editing), potem pojedyncze kolory, pojedyncze fragmenty i [wyostrzanie](handbook:sharpening). Można też zacząć od koloru albo przyciąć zdjęcie na samym końcu.
 
 ## Jedna obróbka dla całej serii
 
@@ -33,7 +33,7 @@ Niektóre zmiany mogą się nie skopiować. Aplikacja Zdjęcia na Macu nie kopiu
 ## Jakim kosztem
 
 - Lista często znajduje się obok zdjęcia albo we własnej bibliotece programu. Jeśli się zgubi, oryginał zostaje, a praca przepada.
-- Inny program może listy nie zrozumieć. Żeby pokazać wynik gdzie indziej, [zapisuje się gotowy obraz](handbook:export).
+- Inny program może listy nie zrozumieć. Żeby pokazać wynik gdzie indziej, zapisuje się gotowy obraz ([eksport zdjęć](handbook:export)).
 
 ## Zapisanie powodu
 

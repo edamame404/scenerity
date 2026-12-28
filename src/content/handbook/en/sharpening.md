@@ -1,4 +1,4 @@
-## What it is
+## What is sharpening?
 
 An edge in a photo is a place where dark meets light. Sharpening makes the dark side a little darker and the light side a little lighter. The eye then finds the edge more easily, and the photo looks crisper. No new detail appears.
 
@@ -36,7 +36,7 @@ Three tools do a similar thing at different sizes:
 
 Sharpening depends on the size of the picture. On a screen, view the photo at 100 percent, so that one dot of the photo takes one dot of the screen. Then look at it at the size at which it will be seen. A small copy and a [large print](handbook:export) of the same photo can need different amounts.
 
-Many cameras sharpen a JPEG before you see it. Their menus have a setting for that, described in [the look made in the camera](handbook:in-camera-look).
+Many cameras sharpen a JPEG before you see it. Their menus have a setting for that, described in [contrast, sharpness and noise in the camera](handbook:in-camera-look).
 
 ## What is known about it
 

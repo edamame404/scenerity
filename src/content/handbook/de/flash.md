@@ -1,4 +1,4 @@
-## Was das ist
+## Was macht ein Blitz beim Fotografieren?
 
 Ein Blitz gibt für den winzigen Bruchteil einer Sekunde eigenes Licht dazu. Er kann auf der Kamera sitzen oder seitlich davon stehen.
 
@@ -16,7 +16,7 @@ Sein Licht wird mit der Entfernung schnell schwächer. Was doppelt so weit weg i
 
 [[daylight]]
 
-**Richtung.** Ein Blitz neben dem Objektiv beleuchtet die Dinge [von vorn](handbook:light-direction) und wirft [harte Schatten](handbook:hard-and-soft-light) dicht hinter sie. Richtet man ihn auf eine weiße Wand oder Decke (indirektes Blitzen), kommt das Licht von einer größeren Fläche, und die Schatten werden weicher.
+**Richtung.** Ein Blitz neben dem Objektiv wirft [Licht von vorn](handbook:light-direction) auf die Dinge und [harte Schatten](handbook:hard-and-soft-light) dicht hinter sie. Richtet man ihn auf eine weiße Wand oder Decke (indirektes Blitzen), kommt das Licht von einer größeren Fläche, und die Schatten werden weicher.
 
 **Der Moment des Blitzes.** Bei einer längeren Belichtung kann der Blitz am Anfang auslösen (erster Verschlussvorhang) oder kurz vor dem Ende (zweiter Verschlussvorhang). Beim zweiten liegt die Lichtspur einer bewegten Lampe hinter ihr.
 

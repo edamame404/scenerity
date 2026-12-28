@@ -1,6 +1,6 @@
-## O que é
+## O que são o disparo contínuo e o temporizador
 
-Este ajuste (modo de disparo) diz o que acontece quando você aperta o botão uma vez. A câmera pode fazer uma foto, continuar fazendo fotos enquanto você segura o botão (disparo contínuo), esperar alguns segundos antes (temporizador automático) ou fazer uma foto de tempos em tempos sozinha (fotografia com intervalo).
+O modo de disparo diz o que acontece quando você aperta o botão uma vez. A câmera pode fazer uma foto, continuar fazendo fotos enquanto você segura o botão (disparo contínuo, ou modo burst), esperar alguns segundos antes (temporizador automático) ou fazer uma foto de tempos em tempos sozinha (fotografia com intervalo).
 
 [[gull]]
 

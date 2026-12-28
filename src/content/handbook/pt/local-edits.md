@@ -1,6 +1,6 @@
-## O que é
+## O que é uma máscara na edição de fotos
 
-A maioria dos controles muda a foto inteira. Uma máscara limita a mudança a uma área, e fora dela nada acontece.
+A maioria dos controles de edição muda a foto inteira. Uma máscara limita a mudança a uma área, e fora dela nada acontece.
 
 [[sky]]
 
@@ -12,7 +12,7 @@ Há várias maneiras de fazer uma máscara:
 - Escolher pela luminosidade ou pela cor, por exemplo, só os azuis.
 - Deixar o programa procurar o céu ou o assunto, se ele souber fazer isso.
 
-No laboratório fotográfico, antes dos computadores, segurar a luz sobre uma parte da cópia em papel deixava essa parte mais clara (dodging), e dar mais luz a uma parte a deixava mais escura (burning).
+No laboratório fotográfico, antes dos computadores, segurar a luz sobre uma parte da cópia em papel deixava essa parte mais clara (dodging), e dar mais luz a uma parte a deixava mais escura (burning, daí o nome dodge and burn).
 
 ## O que muda quando você mexe nisso
 
@@ -22,7 +22,7 @@ No laboratório fotográfico, antes dos computadores, segurar a luz sobre uma pa
 
 **A força.** Uma mudança fraca é mais difícil de notar. Várias fracas podem se somar.
 
-**A área.** Um céu mais escuro mostra melhor a forma das nuvens. Um assunto mais claro [se separa](handbook:separation) do que está atrás dele. Quando duas lâmpadas têm cores diferentes, uma máscara permite corrigir cada lado separadamente, como descreve o artigo sobre [luz mista](handbook:mixed-light).
+**A área.** Um céu mais escuro mostra melhor a forma das nuvens. Um assunto mais claro [se separa do fundo](handbook:separation). Quando duas lâmpadas têm cores diferentes, uma máscara permite corrigir cada lado separadamente, como descreve o artigo sobre [luz mista](handbook:mixed-light).
 
 [[gradient]]
 

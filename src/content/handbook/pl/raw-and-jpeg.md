@@ -1,6 +1,6 @@
-## Co to jest
+## Co to są formaty RAW, JPEG i HEIF
 
-Po zrobieniu zdjęcia aparat może zapisać je w plikach różnego rodzaju.
+Po zrobieniu zdjęcia aparat może zapisać je w różnych formatach.
 
 - **RAW** zawiera to, co zapisała matryca, zanim powstał z tego obraz. Musi go wywołać program.
 - **JPEG** to gotowe zdjęcie. Aparat ustalił kolory i kontrast i spakował wynik w mały plik. Otwiera się prawie wszędzie.
@@ -32,7 +32,7 @@ Wiele aparatów potrafi zapisać z jednego ujęcia dwa pliki: RAW i gotowe zdję
 - HEIF może sprawiać kłopoty przy udostępnianiu.
 - Zapisywanie obu plików szybciej zapełnia kartę i zostawia dwa pliki do uporządkowania.
 
-RAW też ma granice. Tam, gdzie matryca całkowicie zapełniła się światłem, [szczegółów brakuje](handbook:histogram-and-clipping) również w nim.
+RAW też ma granice. Tam, gdzie matryca całkowicie zapełniła się światłem, szczegółów brakuje również w nim ([przepalenie](handbook:histogram-and-clipping)).
 
 ## Co wykazały badania
 

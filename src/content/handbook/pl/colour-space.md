@@ -1,8 +1,8 @@
-## Co to jest
+## Co to jest przestrzeń barw i głębia bitowa
 
 Plik ze zdjęciem zapisuje każdy kolor jako trzy liczby: czerwony, zielony i niebieski. Przestrzeń barw mówi, jakie rzeczywiste kolory oznaczają te liczby. Działa jak pudełko farb: w większym są mocniejsze kolory.
 
-- sRGB to przestrzeń, którą zakłada internet, i którą powszechnie obsługują ekrany, drukarki i programy.
+- sRGB to przestrzeń, którą zakłada internet i którą powszechnie obsługują ekrany, drukarki i programy.
 - Adobe RGB sięga dalej, głównie w zieleni. Wiele aparatów oferuje ją obok sRGB.
 - Display P3 sięga dalej i w zieleni, i w czerwieni. Jest typowa dla nowszych ekranów o szerokim zakresie kolorów.
 

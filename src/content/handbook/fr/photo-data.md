@@ -1,8 +1,8 @@
-## Ce que c’est
+## Que sont les données Exif ?
 
-L’appareil écrit des informations dans le fichier, à côté de l’image (métadonnées, ou Exif pour la partie que remplit l’appareil). On peut y trouver la vitesse d’obturation, l’ouverture, la sensibilité ISO, la focale, l’appareil, l’objectif, la date et l’heure. Il y a aussi de la place pour un lieu, le nom de l’auteur et une ligne sur les droits d’auteur.
+L’appareil écrit des informations dans le fichier, à côté de l’image (métadonnées, ou données Exif pour la partie que remplit l’appareil). On peut y trouver la vitesse d’obturation, l’ouverture, la sensibilité ISO, la focale, l’appareil, l’objectif, la date et l’heure. Il y a aussi de la place pour un lieu, le nom de l’auteur et une ligne sur les droits d’auteur.
 
-Les fabricants ajoutent leurs propres informations, par exemple le [rendu](handbook:in-camera-look) choisi dans l’appareil.
+Les fabricants ajoutent leurs propres informations, par exemple les [réglages JPEG](handbook:in-camera-look) choisis dans l’appareil.
 
 ## Où regarder
 

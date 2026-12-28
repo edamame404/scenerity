@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono i dati EXIF di una foto
 
-Una fotocamera scrive nel file, accanto all’immagine, alcune annotazioni (metadati, o Exif per la parte compilata dalle fotocamere). Possono contenere il tempo di scatto, il diaframma, l’ISO, la lunghezza focale, la fotocamera, l’obiettivo, la data e l’ora. C’è posto anche per un luogo, il nome dell’autore e una riga sul copyright.
+Una fotocamera scrive nel file, accanto all’immagine, alcune annotazioni (metadati, o dati EXIF per la parte compilata dalle fotocamere). Possono contenere il tempo di scatto, il diaframma, l’ISO, la lunghezza focale, la fotocamera, l’obiettivo, la data e l’ora. C’è posto anche per un luogo, il nome dell’autore e una riga sul copyright.
 
 I produttori aggiungono annotazioni proprie, per esempio quale [stile](handbook:in-camera-look) era stato scelto nella fotocamera.
 

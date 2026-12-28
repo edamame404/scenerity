@@ -1,4 +1,4 @@
-## O que é
+## O que é a edição não destrutiva
 
 Muitos programas de fotografia não mexem no arquivo original. Eles salvam uma lista de mudanças, como “mais claro neste tanto, cortada aqui”, e mostram a foto com a lista aplicada (edição não destrutiva). Você pode retirar uma das mudanças um ano depois.
 
@@ -20,7 +20,7 @@ Outros programas gravam as mudanças na própria imagem. Nesse caso, uma cópia 
 
 [[swapped]]
 
-Um dos caminhos vai do grande para o pequeno: o [corte](handbook:cropping), a [luz](handbook:tone-sliders), a [cor da luz](handbook:white-balance-in-editing), depois cores isoladas, partes isoladas e a [nitidez](handbook:sharpening). Também dá para começar pela cor ou cortar só no fim.
+Um dos caminhos vai do grande para o pequeno: o [corte](handbook:cropping), o [brilho](handbook:tone-sliders), a [cor da luz](handbook:white-balance-in-editing), depois cores isoladas, partes isoladas e a [nitidez](handbook:sharpening). Também dá para começar pela cor ou cortar só no fim.
 
 ## Uma edição para uma série
 

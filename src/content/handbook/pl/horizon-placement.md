@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest linia horyzontu
 
 Horyzont to linia, na której niebo wydaje się stykać z morzem albo z płaskim lądem. Na zdjęciu może przebiegać wysoko, nisko albo przez środek. Gdy zasłaniają go wzgórza lub domy, tę samą rolę często pełni daleka krawędź wody albo podnóże wzgórz.
 

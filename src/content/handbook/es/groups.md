@@ -1,12 +1,12 @@
-## Qué es
+## Qué son los principios de la Gestalt
 
-La gente rara vez ve una escena como una lista de cosas separadas. Ve grupos: una pareja, una bandada, una fila de tazas. Los psicólogos llaman principios de agrupación (principios de la Gestalt) a lo que une así una escena. Aquí se muestran cuatro.
+La gente rara vez ve una escena como una lista de cosas separadas. Ve grupos: una pareja, una bandada, una fila de tazas. Los psicólogos llaman principios de agrupación (principios de la Gestalt) a lo que une así una escena. Aquí se muestran cuatro, y después viene la regla de los impares.
 
-**Cercanía.** Las cosas que están cerca unas de otras parecen un solo grupo, aunque sean de distinta forma y tamaño (proximidad).
+**Cercanía.** Las cosas que están cerca unas de otras parecen un solo grupo, aunque sean de distinta forma y tamaño (ley de proximidad).
 
 [[close]]
 
-**Parecido.** Las cosas que comparten un color, una forma o una superficie parecen relacionadas, también cuando hay un hueco entre ellas (semejanza). En esto se basan los [patrones](handbook:patterns).
+**Parecido.** Las cosas que comparten un color, una forma o una superficie parecen relacionadas, también cuando hay un hueco entre ellas (ley de semejanza). En esto se basan los [patrones](handbook:patterns).
 
 **Continuidad.** Las cosas que siguen una misma dirección se ven como una sola línea. El artículo sobre [líneas implícitas](handbook:implied-lines) cuenta más.
 

@@ -1,6 +1,6 @@
-## O que é
+## O que é a longa exposição
 
-A câmera recolhe luz durante segundos ou minutos, e tudo o que se move nesse tempo é desenhado sobre si mesmo. A água fica lisa, as luzes dos carros viram linhas, e uma pessoa que passa andando pode nem aparecer. As coisas paradas continuam nítidas.
+A câmera recolhe luz durante segundos ou minutos, e tudo o que se move nesse tempo é desenhado sobre si mesmo (longa exposição). A água fica lisa, as luzes dos carros viram linhas, e uma pessoa que passa andando pode nem aparecer. As coisas paradas continuam nítidas.
 
 [[moving]]
 

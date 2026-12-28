@@ -1,6 +1,6 @@
-## Qué es
+## Qué son los planos de una foto
 
-Muchas escenas se pueden dividir en tres partes según la distancia: lo que está cerca (primer plano), lo que está en medio (plano intermedio) y lo que está lejos (fondo). Estas partes se llaman planos o capas. Una foto puede tener las tres o solo una, y tú decides dónde están los límites.
+La profundidad de muchas escenas se puede dividir en tres partes según la distancia: lo que está cerca (primer plano), lo que está en medio (plano intermedio) y lo que está lejos (fondo). Estas partes se llaman planos o capas. Una foto puede tener las tres o solo una, y tú decides dónde están los límites.
 
 [[bay]]
 
@@ -16,7 +16,7 @@ Una foto no tiene profundidad propia. El ojo la deduce de señales como estas.
 
 [[roofs]]
 
-**Neblina.** El aire dispersa la luz. Las cosas lejanas se vuelven más pálidas, pierden contraste y color, y a menudo toman un tono azulado (perspectiva aérea).
+**Neblina.** El aire dispersa la luz. Las cosas lejanas se vuelven más pálidas, pierden contraste y color, y a menudo toman un tono azulado (perspectiva aérea o atmosférica).
 
 [[valley]]
 

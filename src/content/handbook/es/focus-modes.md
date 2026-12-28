@@ -1,9 +1,9 @@
-## Qué es
+## Qué son los modos de enfoque AF-S y AF-C
 
 Cuando pulsas el disparador hasta la mitad, la cámara mide a qué distancia está el motivo y mueve el objetivo para ajustarse a ella. El modo de enfoque decide qué pasa después.
 
 - **Enfocar una vez.** La cámara enfoca y mantiene esa distancia mientras el botón siga a medio pulsar. El nombre habitual es AF-S (AF único); Canon lo llama One-Shot.
-- **Seguir enfocando.** La cámara continúa enfocando a medida que cambia la distancia. Es el AF-C (AF continuo), o Servo en Canon.
+- **Seguir enfocando.** La cámara continúa enfocando a medida que cambia la distancia. Es el AF-C (AF continuo); Canon lo llama Servo o AI Servo.
 - **Que decida la cámara.** Empieza con el primero y pasa al segundo cuando algo se mueve (AF-A, AI Focus). No todas las cámaras lo tienen.
 
 [[still]]
@@ -26,7 +26,7 @@ La dirección también cuenta. Quien cruza la escena de un lado a otro se mantie
 
 ## Enfocar con otro botón
 
-Muchas cámaras permiten que un botón de la parte trasera active el enfoque, de modo que el disparador solo haga la foto (enfoque con el botón trasero). Mantenlo pulsado para seguir enfocando y suéltalo para conservar la distancia. Cuesta un poco acostumbrarse, y si te olvidas del botón, no se enfoca nada.
+Muchas cámaras permiten que un botón de la parte trasera active el enfoque, de modo que el disparador solo haga la foto (enfoque con el botón trasero, en inglés back button focus). Mantenlo pulsado para seguir enfocando y suéltalo para conservar la distancia. Cuesta un poco acostumbrarse, y si te olvidas del botón, no se enfoca nada.
 
 ## Lo que cuesta
 

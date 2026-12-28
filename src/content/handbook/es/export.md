@@ -1,6 +1,6 @@
-## Qué es
+## Qué es exportar una foto
 
-Cuando terminas de editar, el programa escribe un archivo nuevo para que lo vean otras personas (exportar). Tú eliges cuántos píxeles tiene, cuánto se comprime y de qué tipo es. De una misma foto puede salir una copia pequeña para un mensaje y otra grande para papel.
+Cuando terminas de editar, el programa escribe un archivo nuevo para que lo vean otras personas (exportar). Tú eliges cuántos píxeles tiene, cuánto se comprime y de qué tipo es. De una misma foto puede salir una copia pequeña para un mensaje y otra grande para imprimir.
 
 ## Qué cambia cuando lo cambias
 
@@ -22,11 +22,11 @@ El mismo número da archivos distintos con fotos distintas.
 
 **El tipo de archivo.** JPEG se abre casi en todas partes y descarta parte del detalle. PNG conserva todos los píxeles, y la hoja ocupó así 3981 KB. WebP y AVIF suelen ocupar menos que JPEG con un aspecto parecido. Puede que los programas antiguos no los abran.
 
-**El color.** Muchas pantallas están preparadas para la gama de colores sRGB. Un archivo guardado en [una más amplia](handbook:colour-space) puede verse distinto en un programa que no lo tenga en cuenta.
+**El color.** Muchas pantallas están preparadas para la gama de colores sRGB. Un archivo guardado en [un espacio de color más amplio](handbook:colour-space) puede verse distinto en un programa que no lo tenga en cuenta.
 
 ## El tamaño en papel
 
-Los píxeles por pulgada (ppp, a menudo llamados dpi) relacionan el tamaño en papel con los píxeles. Divide los píxeles entre ese número y tendrás las pulgadas. Una foto de 3000 píxeles de ancho da 10 pulgadas, unos 25 cm, a 300 por pulgada. A 150 da 20 pulgadas, unos 51 cm.
+La resolución para imprimir se da en píxeles por pulgada (ppp, a menudo llamados dpi) y relaciona el tamaño en papel con los píxeles. Divide los píxeles entre ese número y tendrás las pulgadas. Una foto de 3000 píxeles de ancho da 10 pulgadas, unos 25 cm, a 300 por pulgada. A 150 da 20 pulgadas, unos 51 cm.
 
 Cambiar solo este número en el archivo no añade ni quita píxeles. Una copia grande en la pared se mira desde más lejos, así que puede bastarle con menos píxeles por pulgada que a una pequeña en la mano.
 
@@ -42,7 +42,7 @@ Una pantalla emite luz, y el papel solo la refleja. Si la pantalla está muy bri
 
 - El detalle perdido en una copia pequeña o muy comprimida no vuelve al ampliarla.
 - Cada vez que se guarda de nuevo un JPEG puede perderse un poco más. Un archivo grande tarda más en enviarse y en abrirse.
-- El lugar donde se hizo la foto puede viajar [dentro del archivo](handbook:photo-data). Un iPhone lo incluye cuando compartes una foto, a no ser que desactives Ubicación en Opciones.
+- El lugar donde se hizo la foto puede viajar dentro del archivo, en sus [metadatos](handbook:photo-data). Un iPhone lo incluye cuando compartes una foto, a no ser que desactives Ubicación en Opciones.
 
 ## Qué encontraron los estudios
 

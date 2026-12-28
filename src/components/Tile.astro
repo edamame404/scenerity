@@ -16,10 +16,12 @@ interface Props {
 	style?: string;
 	tags?: string[];
 	plain?: boolean;
+	/** what the picture shows, for search and screen readers; without it the title below has to do */
+	alt?: string;
 	/** in view when the page opens: loaded at once; 'first' is the page's main picture and goes ahead of the rest */
 	eager?: boolean | 'first';
 }
-const { href, series, file, tag, tagRight, title, text, kind, index, natural = false, big = false, style, tags, plain = false, eager = false } = Astro.props;
+const { href, series, file, tag, tagRight, title, text, kind, index, natural = false, big = false, style, tags, plain = false, alt = '', eager = false } = Astro.props;
 const base = series && file ? `/photos/${series}/${file}` : null;
 const dim = natural && series && file ? (sizes as Record<string, number[]>)[`${series}/${file}`] : null;
 const ratio = dim ? `${dim[0]} / ${dim[1]}` : undefined;
@@ -32,7 +34,7 @@ const Tag = href ? 'a' : 'button';
 		<div class="frame" style={ratio ? `aspect-ratio:${ratio}` : undefined}>
 			<picture>
 				{big && <source media="(max-width: 700px)" srcset={`${base}-tile.webp`} />}
-				<img src={`${base}-${big ? 'full' : 'tile'}.webp`} alt="" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager === 'first' ? 'high' : undefined} decoding="async" />
+				<img src={`${base}-${big ? 'full' : 'tile'}.webp`} alt={alt} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager === 'first' ? 'high' : undefined} decoding="async" />
 			</picture>
 			{!big && !plain && <Fx src={`${base}-halftone.webp`} />}
 		</div>

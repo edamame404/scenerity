@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest linia prowadząca
 
-Linia prowadząca to coś długiego w scenie, co biegnie w stronę głównego motywu. Może to być ścieżka, poręcz, mur, cień albo krawędź wody. Zwykle zaczyna się blisko krawędzi kadru. Może być prosta albo wygięta.
+Coś długiego w scenie, co biegnie w stronę głównego motywu, nazywa się linią prowadzącą lub wiodącą. Może to być ścieżka, poręcz, mur, cień albo krawędź wody. Zwykle zaczyna się blisko krawędzi kadru. Może być prosta albo wygięta.
 
 [[canal]]
 

@@ -1,4 +1,4 @@
-## O que é
+## O que é exportar uma foto
 
 Quando você termina a edição, o programa grava um arquivo novo para os outros verem (exportação). Você escolhe quantos pixels ele tem, o quanto é comprimido e de que tipo é. Uma mesma foto pode ter uma cópia pequena para uma mensagem e uma grande para o papel.
 
@@ -22,11 +22,11 @@ O mesmo número dá arquivos diferentes para fotos diferentes.
 
 **Tipo de arquivo.** O JPEG abre em quase todo lugar e joga fora uma parte dos detalhes. O PNG conserva todos os pixels, e nele a folha ocupou 3981 KB. WebP e AVIF costumam ser menores que o JPEG com uma aparência parecida. Programas mais antigos podem não abri-los.
 
-**Cor.** Muitas telas são ajustadas para a gama de cores sRGB. Um arquivo salvo em [uma gama mais ampla](handbook:colour-space) pode parecer diferente em um programa que ignora isso.
+**Cor.** Muitas telas são ajustadas para a gama de cores sRGB. Um arquivo salvo em um [espaço de cor](handbook:colour-space) mais amplo pode parecer diferente em um programa que ignora isso.
 
 ## O tamanho no papel
 
-Os pixels por polegada (ppi, muitas vezes chamados de dpi) ligam o tamanho no papel aos pixels. Divida os pixels por esse número e você terá as polegadas. Uma foto com 3000 pixels de largura dá 10 polegadas, cerca de 25 cm, com 300 por polegada. Com 150, dá 20 polegadas, cerca de 51 cm.
+A resolução para impressão, contada em pixels por polegada (ppi, muitas vezes chamados de dpi), liga o tamanho no papel aos pixels. Divida os pixels por esse número e você terá as polegadas. Uma foto com 3000 pixels de largura dá 10 polegadas, cerca de 25 cm, com 300 por polegada. Com 150, dá 20 polegadas, cerca de 51 cm.
 
 Mudar só esse número no arquivo não acrescenta nem tira pixels. Uma impressão grande na parede é vista de mais longe, por isso pode se virar com menos pixels por polegada do que uma pequena na mão.
 
@@ -42,7 +42,7 @@ Uma tela emite luz, e o papel só a reflete. Se a tela estiver muito clara duran
 
 - Os detalhes perdidos em uma cópia pequena ou muito comprimida não voltam quando você a amplia.
 - Cada vez que um JPEG é salvo de novo, ele pode perder mais um pouco. Um arquivo grande demora mais para ser enviado e aberto.
-- O lugar onde a foto foi tirada pode ir [dentro do arquivo](handbook:photo-data). Um iPhone inclui esse dado quando você compartilha uma foto, a não ser que você desative Localização em Opções.
+- O lugar onde a foto foi tirada pode ir dentro do arquivo, nos [metadados da foto](handbook:photo-data). Um iPhone inclui esse dado quando você compartilha uma foto, a não ser que você desative Localização em Opções.
 
 ## O que os estudos encontraram
 

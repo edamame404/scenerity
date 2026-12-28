@@ -1,6 +1,6 @@
-## O que é
+## O que é a abertura do diafragma
 
-Dentro da maioria das lentes há um orifício que pode ficar maior ou menor. Ele se chama abertura. Lâminas finas se fecham em volta dele.
+Dentro da maioria das lentes há um orifício que pode ficar maior ou menor. Ele se chama abertura. Lâminas finas (o diafragma) se fecham em volta dele.
 
 O tamanho é escrito com um número f: f/2.8, f/8, f/16. Número pequeno quer dizer orifício grande. O número diz quantas vezes a largura do orifício cabe na distância focal (o número em milímetros da lente), então f/2 é um meio, e f/16, um dezesseis avos.
 
@@ -10,7 +10,7 @@ Os pontos inteiros (stops) mais usados são 1.4, 2, 2.8, 4, 5.6, 8, 11, 16 e 22.
 
 ## O que muda quando você mexe nela
 
-**Uma abertura maior (número menor).** Entra mais luz, então o [tempo](handbook:shutter-speed) pode ser mais curto ou o [ISO](handbook:iso), mais baixo. Uma parte menor da cena parece nítida, do mais próximo ao mais distante (pouca profundidade de campo), e um fundo distante se dissolve mais.
+**Uma abertura maior (número menor).** Entra mais luz, então o [tempo de exposição](handbook:shutter-speed) pode ser mais curto ou o [ISO](handbook:iso), mais baixo. Uma parte menor da cena parece nítida, do mais próximo ao mais distante (pouca profundidade de campo), e um fundo distante se dissolve mais.
 
 **Uma abertura menor (número maior).** Entra menos luz, e uma parte maior da cena parece nítida. De f/5.6 para f/11, a parte nítida costuma ficar cerca de duas vezes mais profunda.
 

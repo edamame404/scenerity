@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la plage dynamique ?
 
 Placez-vous dans une pièce sombre et regardez une fenêtre ensoleillée. Vos yeux s’adaptent quand vous passez de l’une à l’autre. Une photo doit faire tenir les deux dans une seule image.
 

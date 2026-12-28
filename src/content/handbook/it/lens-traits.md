@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono aberrazione cromatica, distorsione e flare
 
 Un obiettivo lascia nell’immagine segni suoi.
 
@@ -6,7 +6,7 @@ Un obiettivo lascia nell’immagine segni suoi.
 
 [[corners]]
 
-**Linee curvate** (distorsione). Un muro dritto vicino al bordo si incurva verso l’esterno, come il fianco di un barile, o verso l’interno, come il lato di un cuscino. I muri che si inclinano ma restano dritti sono descritti in [Muri che pendono](handbook:converging-verticals).
+**Linee curvate** (distorsione). Un muro dritto vicino al bordo si incurva verso l’esterno, come il fianco di un barile (distorsione a barilotto), o verso l’interno, come il lato di un cuscino (a cuscinetto). I muri che si inclinano ma restano dritti sono descritti in [Muri che pendono](handbook:converging-verticals).
 
 [[bend]]
 
@@ -33,7 +33,7 @@ Un obiettivo lascia nell’immagine segni suoi.
 - Negli angoli schiariti si può vedere più disturbo, come avvertono tre produttori.
 - Raddrizzare le linee curvate taglia i bordi e riduce leggermente i dettagli visibili, dice Canon. Correggere la diffrazione può aggiungere disturbo.
 - Un velo di riflessi abbassa il contrasto e sbiadisce i colori. I dettagli che copre possono essere difficili da recuperare.
-- Senza correzioni gli angoli scuri restano. Alcuni fotografi li vogliono e perfino [li aggiungono dopo](handbook:blur-and-vignette).
+- Senza correzioni gli angoli scuri restano. Alcuni fotografi li vogliono, e arrivano perfino ad [aggiungere la vignettatura dopo lo scatto](handbook:blur-and-vignette).
 
 ## Che cosa se ne sa
 

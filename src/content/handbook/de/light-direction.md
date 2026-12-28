@@ -1,6 +1,6 @@
-## Was das ist
+## Welche Lichtrichtungen gibt es?
 
-Licht trifft von irgendwoher auf ein Ding: aus Ihrer Richtung, von links oder rechts, von oben oder von hinten. Schatten zeigen vom Licht weg. Fällt der Schatten auf Sie zu, haben Sie das Licht vor sich. Versteckt er sich hinter dem Ding, haben Sie das Licht im Rücken.
+Licht trifft von irgendwoher auf ein Ding: aus Ihrer Richtung, von links oder rechts, von oben oder von hinten. Schatten zeigen vom Licht weg und verraten so die Lichtrichtung. Fällt der Schatten auf Sie zu, haben Sie das Licht vor sich. Versteckt er sich hinter dem Ding, haben Sie das Licht im Rücken.
 
 [[sides]]
 

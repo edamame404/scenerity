@@ -1,4 +1,4 @@
-## Was das ist
+## Was sind stürzende Linien?
 
 Richten Sie die Kamera an einem hohen Gebäude nach oben, laufen seine Wände auf dem Foto zum oberen Rand hin zusammen. Richten Sie sie von einem Balkon nach unten, laufen sie zum unteren Rand hin zusammen. In beiden Fällen stehen die Wände selbst senkrecht (stürzende Linien, auch Keystone-Effekt genannt).
 

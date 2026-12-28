@@ -1,6 +1,6 @@
-## Was das ist
+## Wie lässt sich ein Horizont begradigen?
 
-Ein fertiges Foto lässt sich am Bildschirm um einige Grad drehen (Rotation). Soll dadurch eine Linie waagerecht oder senkrecht werden, spricht man vom Geraderichten.
+Ein fertiges Foto lässt sich am Bildschirm um einige Grad drehen (Rotation). Soll dadurch eine Linie waagerecht oder senkrecht werden, etwa ein schiefer Horizont, spricht man vom Geraderichten oder Begradigen.
 
 Viele Bearbeitungsprogramme haben einen Regler für den Winkel. Bei manchen können Sie auch eine Linie an etwas entlangziehen, das in Wirklichkeit waagerecht oder senkrecht war, etwa an einem Fensterrahmen, und das Programm berechnet den Winkel selbst. NX Studio von Nikon und das kostenlose darktable können das.
 

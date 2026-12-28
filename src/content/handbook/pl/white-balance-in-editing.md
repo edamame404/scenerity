@@ -1,6 +1,6 @@
-## Co to jest
+## Skąd się biorą żółte zdjęcia i jak je naprawić
 
-Lampy, słońce i cień dają światło o różnych kolorach, a aparat decyduje, które traktować jako białe. Ta decyzja nazywa się [balansem bieli](handbook:white-balance). W obróbce możesz podjąć ją jeszcze raz.
+Lampy, słońce i cień dają światło o różnych kolorach, a aparat decyduje, które traktować jako białe. Ta decyzja nazywa się [balansem bieli](handbook:white-balance). W obróbce możesz podjąć ją jeszcze raz i na przykład naprawić zdjęcie, które przy lampie wyszło żółte.
 
 W większości programów służą do tego dwa suwaki. Jeden biegnie od niebieskiego do pomarańczowego (temperatura), drugi od zieleni do różu (odcień).
 

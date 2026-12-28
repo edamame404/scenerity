@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest styl obrazów
 
 Z tego, co zarejestrowała matryca, aparat musi zrobić gotowe zdjęcie. Styl obrazów to gotowy przepis na kolor, kontrast i ostrość. Aparat stosuje go, gdy zapisuje JPEG.
 
@@ -14,7 +14,7 @@ Każdy producent nazywa to po swojemu: Picture Style (Canon), Picture Control (N
 
 **Łagodny i neutralny.** Bledszy kolor i łagodniejszy kontrast. Canon, Nikon i Sony proponują swoje style neutralne do zdjęć, które będą później obrabiane.
 
-**Wygląd kliszy.** Przepisy, które przypominają kliszę albo starą odbitkę. W Fujifilm Velvia jest żywa, Astia łagodniejsza, a Classic Chrome ma stonowany kolor i mocniejszy kontrast w cieniach.
+**Wygląd kliszy.** Przepisy, które przypominają kliszę albo starą odbitkę. Fujifilm nazywa je symulacjami filmu: Velvia jest żywa, Astia łagodniejsza, a Classic Chrome ma stonowany kolor i mocniejszy kontrast w cieniach.
 
 Style bez koloru opisuje artykuł [Zdjęcia czarno-białe](handbook:black-and-white). Ten sam przepis może w różnych scenach wyglądać zupełnie inaczej.
 

@@ -1,8 +1,8 @@
-## Was das ist
+## Was ist eine Spirale?
 
 Eine Spirale dreht sich um einen Mittelpunkt und entfernt sich dabei von ihm. Ein Kreis hält seinen Abstand und schließt sich.
 
-Spiralen begegnen einem in Muscheln, aufgerollten Seilen, Eisentoren und behauenem Stein. Die Schnecke an alten Gebäuden hat einen eigenen Namen: Volute.
+Verschiedene Arten von Spiralen begegnen einem in Muscheln, aufgerollten Seilen, Eisentoren und behauenem Stein. Die Schnecke an alten Gebäuden hat einen eigenen Namen: Volute.
 
 [[scrolls]]
 

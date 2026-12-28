@@ -1,4 +1,4 @@
-## Was das ist
+## Was sind Führungslinien?
 
 Eine Führungslinie ist etwas Langes in der Szene, das auf das Motiv zuläuft. Das kann ein Weg sein, ein Geländer, eine Mauer, ein Schatten oder der Rand des Wassers. Meist beginnt sie nahe an einem Bildrand. Sie kann gerade oder gebogen sein.
 

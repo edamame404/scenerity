@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist ein Fluchtpunkt?
 
 Dinge sehen kleiner aus, wenn sie weiter weg sind (Perspektive). Der Abstand zwischen zwei Mauern oder zwei Schienen schrumpft auf dieselbe Weise. Deshalb laufen parallele Linien, die von Ihnen wegführen, auf einem Foto aufeinander zu. Verlängert man sie, treffen sie sich in einem Punkt (Fluchtpunkt).
 
@@ -8,9 +8,9 @@ Dinge sehen kleiner aus, wenn sie weiter weg sind (Perspektive). Der Abstand zwi
 
 Jede Richtung, die von Ihnen wegführt, hat ihren eigenen Treffpunkt.
 
-**Einer.** Sie schauen gerade eine Straße oder einen Flur entlang. Die Linien, die von Ihnen wegführen, treffen sich, und die, die genau quer verlaufen, bleiben parallel.
+**Einer.** Sie schauen gerade eine Straße oder einen Flur entlang (Zentralperspektive). Die Linien, die von Ihnen wegführen, treffen sich, und die, die genau quer verlaufen, bleiben parallel.
 
-**Zwei.** Sie schauen schräg auf ein Gebäude. Die Linien jeder Wand treffen sich in einem eigenen Punkt, oft weit außerhalb des Bildes.
+**Zwei.** Sie schauen schräg auf ein Gebäude (Zwei-Punkt-Perspektive). Die Linien jeder Wand treffen sich in einem eigenen Punkt, oft weit außerhalb des Bildes.
 
 **Drei.** Sie richten die Kamera außerdem nach oben oder unten. Nun treffen sich auch die senkrechten Linien (siehe [Stürzende Linien](handbook:converging-verticals)).
 

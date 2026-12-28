@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa vuol dire ruotare e raddrizzare una foto
 
-Una foto già fatta si può ruotare di qualche grado sullo schermo (rotazione). Quando lo scopo è rendere una linea orizzontale o verticale, si dice raddrizzare.
+Una foto già fatta si può ruotare di qualche grado sullo schermo (rotazione). Quando la foto è storta e lo scopo è rendere una linea orizzontale o verticale, si dice raddrizzare.
 
 Molti programmi di fotoritocco hanno un cursore per l’angolo. Alcuni permettono anche di tracciare una linea lungo qualcosa che nella realtà era orizzontale o verticale, come il telaio di una finestra, e calcolano l’angolo da soli. Lo fanno sia NX Studio di Nikon sia il programma gratuito darktable.
 
@@ -12,7 +12,7 @@ Molti programmi di fotoritocco hanno un cursore per l’angolo. Alcuni permetton
 
 [[columns]]
 
-Colonne e muri pendono l’uno verso l’altro quando la fotocamera punta in alto o in basso. Per rimetterli tutti in verticale serve un altro strumento, che deforma la foto ([muri che pendono](handbook:converging-verticals)).
+Colonne e muri pendono l’uno verso l’altro quando la fotocamera punta in alto o in basso. Per rimetterli tutti in verticale serve un altro strumento, che deforma la foto ([correzione delle linee cadenti](handbook:converging-verticals)).
 
 **L’inclinazione può anche aumentare.** Lo stesso cursore può inclinare una foto che era in piano ([in piano o inclinata](handbook:level-and-tilt)).
 

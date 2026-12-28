@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest zasada trójpodziału
 
 Wyobraź sobie na zdjęciu dwie linie poziome i dwie pionowe, w równych odstępach. Dzielą kadr na dziewięć równych części. Zasada trójpodziału podpowiada, żeby główny motyw umieścić na jednej z tych linii albo w jednym z czterech miejsc, w których się przecinają (często nazywa się je mocnymi punktami). Horyzont można poprowadzić po górnej lub dolnej linii.
 

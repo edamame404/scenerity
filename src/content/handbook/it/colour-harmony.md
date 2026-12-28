@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono i colori complementari e analoghi
 
 Piega un arcobaleno ad anello, con il viola che ne unisce le due estremità, e hai una ruota dei colori. Ti permette di dire quanto sono distanti due colori.
 

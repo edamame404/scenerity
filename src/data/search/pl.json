@@ -1,0 +1,418 @@
+{
+	"home": {
+		"title": "Scenerity: fotografia uliczna i eseje fotograficzne",
+		"desc": "Fotografia uliczna z Barcelony, Rzymu, Wiednia, Lwowa, Warszawy i innych miejsc, analogowa i cyfrowa, oraz podręcznik fotografii pisany prostym językiem.",
+		"line": "Albumy fotografii ulicznej z moich podróży, analogowe i cyfrowe. Niektóre zdjęcia służą też jako przykłady w moim [podręczniku fotografii](handbook)."
+	},
+	"handbook": {
+		"title": "Podręcznik fotografii: aparat, światło, kadr",
+		"desc": "Podręcznik fotografii w 87 krótkich artykułach ze zdjęciami: kompozycja, światło, ustawienia aparatu, kolor i obróbka, a także wyniki badań.",
+		"h1": "Podręcznik fotografii"
+	},
+	"articles": {
+		"subject-and-attention": {
+			"title": "Co przyciąga wzrok na zdjęciu: twarze i napisy",
+			"desc": "Twarze, napisy i silny kontrast często przyciągają wzrok, nawet gdy nie są głównym motywem. Co pokazały zapisy ruchów oczu przy 1003 zdjęciach."
+		},
+		"centre": {
+			"title": "Kompozycja centralna w fotografii: wyniki badań",
+			"desc": "W kompozycji centralnej główny motyw leży pośrodku kadru. Poradniki często to odradzają, a w badaniach z obrazkami jednego przedmiotu ludzie woleli środek.",
+			"term": "kompozycja centralna"
+		},
+		"rule-of-thirds": {
+			"title": "Zasada trójpodziału w fotografii: wyniki badań",
+			"desc": "Zasada trójpodziału dzieli kadr na dziewięć części i stawia motyw na linii lub w mocnym punkcie. W testach z jednym przedmiotem ludzie woleli środek."
+		},
+		"other-grids": {
+			"title": "Siatka kompozycji: ćwiartki i piąte części",
+			"desc": "Kadr można dzielić na ćwiartki lub piąte części, w proporcjach muzycznych albo według kanonu van de Graafa. Na fotografiach prawie tego nie badano.",
+			"term": "siatki kompozycyjne"
+		},
+		"golden-ratio": {
+			"title": "Złoty podział w fotografii: co mówią badania",
+			"desc": "Złoty podział dzieli kadr w proporcji około 1,618. Gdzie leżą jego linie, czym różni się od trójpodziału i w czym wyniki badań są sprzeczne."
+		},
+		"golden-spiral": {
+			"title": "Złota spirala w fotografii: gdzie leży środek",
+			"desc": "Środek złotej spirali leży bliżej rogu kadru niż przecięcia linii trójpodziału. Jak używa się jej do kadrowania i co pokazał jedyny znaleziony test."
+		},
+		"dynamic-symmetry": {
+			"title": "Złoty trójkąt w fotografii i symetria dynamiczna",
+			"desc": "Złoty trójkąt i symetria dynamiczna to linie poprowadzone z rogów kadru. Gdzie się przecinają w formacie 3:2 i 16:9 i co wiadomo o ich pochodzeniu.",
+			"term": "złoty trójkąt"
+		},
+		"diagonal-method": {
+			"title": "Metoda przekątnych w fotografii i linie 45°",
+			"desc": "Metoda przekątnych Edwina Westhoffa: z rogów kadru biegną linie pod kątem 45°, a na nich leży ważny szczegół. Niezależnego testu nie znaleziono."
+		},
+		"rabatment": {
+			"title": "Rabatment w fotografii: kwadrat wpisany w kadr",
+			"desc": "Rabatment to linia, którą wyznacza kwadrat wpisany w jeden koniec kadru. Gdzie wypada w formatach 3:2, 4:3 i 5:4. Badań tej metody nie znaleziono."
+		},
+		"room-ahead": {
+			"title": "Lead room: miejsce przed motywem w kadrze",
+			"desc": "Lead room to przestrzeń przed kimś, kto patrzy lub idzie w bok. Co się zmienia, gdy jest jej więcej lub mniej, i co pokazały testy na obrazkach.",
+			"term": "lead room, nose room"
+		},
+		"subject-size": {
+			"title": "Rada „wypełnij kadr” i wielkość motywu",
+			"desc": "Z bliska widać szczegóły, z daleka miejsce. Podejście, zoom i przycięcie powiększają motyw, każde inaczej. Co badania mówią o radzie „wypełnij kadr”.",
+			"term": "rada „wypełnij kadr”"
+		},
+		"negative-space": {
+			"title": "Przestrzeń negatywna w fotografii i minimalizm",
+			"desc": "Przestrzeń negatywna to jednolity obszar wokół motywu: niebo, woda, mgła, ściana. Jak ją uzyskać, jak działa na mały motyw i co się przy tym traci.",
+			"term": "przestrzeń negatywna"
+		},
+		"edges": {
+			"title": "Kompozycja otwarta i zamknięta: krawędzie kadru",
+			"desc": "Rzecz przy krawędzi zdjęcia zostaje cała (kompozycja zamknięta), jest ucięta (otwarta) albo tylko jej dotyka. Co to zmienia i co o tym wiadomo.",
+			"term": "kompozycja otwarta i zamknięta"
+		},
+		"headroom-and-cuts": {
+			"title": "Kadrowanie portretów: cięcie i miejsce nad głową",
+			"desc": "Ile miejsca zostawić nad głową i gdzie krawędź kadru może przeciąć ciało. Zasada o stawach pochodzi z nauczania, nie znaleziono badań, które ją sprawdzały.",
+			"term": "kadrowanie portretów"
+		},
+		"horizon-placement": {
+			"title": "Linia horyzontu w fotografii: wysoko i nisko",
+			"desc": "Niska linia horyzontu oddaje kadr niebu, wysoka wodzie lub ziemi. Skąd wzięła się rada o jednej trzeciej i co sprawdzono w badaniach.",
+			"term": "linia horyzontu"
+		},
+		"balance": {
+			"title": "Równowaga na zdjęciu i ciężar wizualny",
+			"desc": "Rzeczy duże, jasne lub kolorowe zdają się ciągnąć zdjęcie w swoją stronę. Czym jest ciężar wizualny i co o równowadze wykazały badania."
+		},
+		"groups": {
+			"title": "Zasady Gestalt w fotografii i liczby nieparzyste",
+			"desc": "Rzeczy położone blisko siebie albo podobne widzi się jako grupę. Cztery zasady Gestalt na zdjęciach i duży test zasady nieparzystej liczby.",
+			"term": "zasady Gestalt"
+		},
+		"separation": {
+			"title": "Figura i tło w fotografii: motyw a otoczenie",
+			"desc": "Główny motyw odcina się od tła jasnością, kolorem albo ostrością. Co zrobić, gdy się z nim zlewa, i co badania mówią o kontraście i rozmyciu.",
+			"term": "figura i tło"
+		},
+		"frame-within-a-frame": {
+			"title": "Kadr w kadrze: ramy w fotografii",
+			"desc": "Okno, łuk lub gałęzie mogą otoczyć główny motyw drugą ramą. Co taka rama zakrywa, co wiadomo o wrażeniu głębi i kiedy rama wychodzi rozmyta."
+		},
+		"aspect-ratio": {
+			"title": "Proporcje zdjęcia: 3:2, 4:3, 16:9 i 1:1",
+			"desc": "Co oznaczają proporcje zdjęcia i co się zmienia między 3:2, 4:3, 16:9 a kwadratem: ile widać po bokach, co znika i skąd biorą się puste paski.",
+			"term": "proporcje zdjęcia"
+		},
+		"straight-lines": {
+			"title": "Kompozycja diagonalna w fotografii: linie skośne",
+			"desc": "Linie poziome i pionowe powtarzają krawędzie kadru, a skośne w jednym z badań dawały wrażenie ruchu. Skąd wzięły się nastroje przypisywane liniom.",
+			"term": "kompozycja diagonalna"
+		},
+		"angles": {
+			"title": "Kąty w fotografii: linie i przekątne kadru",
+			"desc": "Jak mierzy się nachylenie linii na zdjęciu, jakie kąty mają przekątne kadru 3:2, 4:3 i 16:9 i kiedy kąt prosty wychodzi na zdjęciu ostry lub rozwarty."
+		},
+		"level-and-tilt": {
+			"title": "Krzywa linia horyzontu i kąt holenderski",
+			"desc": "Mały przechył łatwo zauważyć na linii morza, a duży może wyglądać na zamierzony (kąt holenderski). Na którą linię patrzeć i ile kadru zabiera prostowanie.",
+			"term": "krzywy horyzont"
+		},
+		"leading-lines": {
+			"title": "Linie prowadzące w fotografii: czy działają",
+			"desc": "Linie prowadzące to ścieżka, mur lub poręcz, które biegną ku głównemu motywowi. Badania ruchów oczu tylko częściowo potwierdzają ich działanie."
+		},
+		"implied-lines": {
+			"title": "Ukryte linie w fotografii: spojrzenie i gest",
+			"desc": "Spojrzenie, wskazująca ręka albo latarnie w rzędzie działają jak linia, której nikt nie narysował. Co badania mówią o podążaniu za spojrzeniem.",
+			"term": "ukryte linie"
+		},
+		"curves": {
+			"title": "Linie krzywe w fotografii: łuk, fala i litera S",
+			"desc": "Łuk, fala i linia w kształcie litery S w kadrze: jak zmieniają się z miejscem, w którym stoisz, i co badania mówią o upodobaniu do krzywych kształtów.",
+			"term": "łuk, fala, litera S"
+		},
+		"spirals": {
+			"title": "Spirala logarytmiczna i Archimedesa na zdjęciach",
+			"desc": "Spirala Archimedesa ma równe odstępy, a logarytmiczna rośnie jak muszla. Jak sprawdzić na zdjęciu, czy spirala jest złota, i jak sfotografować schody.",
+			"term": "logarytmiczna i Archimedesa"
+		},
+		"triangles": {
+			"title": "Kompozycja w trójkącie: trójkąty w fotografii",
+			"desc": "Trzy rzeczy, które się wyróżniają, mogą utworzyć trójkąt. Co daje jego kierunek i szerokość. W badaniu wyżej oceniano narysowane trójkąty zwrócone w górę.",
+			"term": "kompozycja w trójkącie"
+		},
+		"shapes": {
+			"title": "Kształt w fotografii: koła, prostokąty, owale",
+			"desc": "Koło widziane z boku staje się owalem, a prostokąt trapezem. Jak zmienia je miejsce, w którym stoisz, i czy ludzie wolą kształty okrągłe od kanciastych."
+		},
+		"symmetry": {
+			"title": "Symetria w fotografii i odbicia w wodzie",
+			"desc": "Symetria osiowa, obrotowa i odbicie w wodzie: gdzie stanąć, żeby obie połowy pasowały. W dwóch badaniach krajobrazy bardziej podobały się bez symetrii."
+		},
+		"patterns": {
+			"title": "Rytm w fotografii: wzory, faktura i mora",
+			"desc": "Rytm to odstępy między powtarzającymi się rzeczami, faktura to wygląd powierzchni. Co robi przerwany wzór i skąd bierze się mora na zdjęciach tkanin."
+		},
+		"natural-geometry": {
+			"title": "Fraktale w przyrodzie i na zdjęciach",
+			"desc": "Gałęzie, paprocie i chmury powtarzają podobne kształty w różnych wielkościach. Przykłady fraktali w przyrodzie, złoty kąt i badania o tym, co się podoba."
+		},
+		"vanishing-points": {
+			"title": "Perspektywa zbieżna w fotografii i punkt zbiegu",
+			"desc": "Linie, które w scenie są równoległe, na zdjęciu spotykają się w punkcie zbiegu. Jeden, dwa lub trzy punkty, skrót perspektywiczny i ruch aparatu."
+		},
+		"distance-and-focal-length": {
+			"title": "Ogniskowa obiektywu a odległość od motywu",
+			"desc": "Zoom zmienia to, ile sceny mieści się w kadrze. Podejście bliżej zmienia proporcje bliskich i dalekich rzeczy. Co to jest ogniskowa i jej ekwiwalent."
+		},
+		"camera-height": {
+			"title": "Żabia i ptasia perspektywa w fotografii",
+			"desc": "Żabia perspektywa to widok z dołu, ptasia z góry. Co zmieniają w tle i kształtach. Badania nie są zgodne co do tego, czy widok z dołu dodaje postaci siły.",
+			"term": "perspektywa żabia i ptasia"
+		},
+		"converging-verticals": {
+			"title": "Korekcja perspektywy: pochylone budynki",
+			"desc": "Gdy aparat jest skierowany w górę, ściany budynku zbiegają się ku sobie. Jak tego uniknąć przy robieniu zdjęcia i co obcina korekcja perspektywy.",
+			"term": "korekcja perspektywy"
+		},
+		"layers-and-depth": {
+			"title": "Pierwszy plan, drugi plan i tło w fotografii",
+			"desc": "Pierwszy plan, drugi plan i tło pokazują odległość na płaskim zdjęciu. Pomagają zasłanianie, wielkość, faktura i perspektywa powietrzna.",
+			"term": "pierwszy plan, drugi plan, tło"
+		},
+		"light-and-dark": {
+			"title": "High key i low key w fotografii: ton i kontrast",
+			"desc": "High key to zdjęcie w większości jasne, low key w większości ciemne. Jak zobaczyć scenę jako jasne i ciemne kształty i co zmienia większy kontrast.",
+			"term": "high key, low key"
+		},
+		"light-direction": {
+			"title": "Kierunek światła w fotografii: przód, bok, tył",
+			"desc": "Światło z przodu pokazuje kolor, z boku fakturę, a z tyłu daje sylwetki i świecące krawędzie. Co mówi cień i jak nazywa się światła w portrecie.",
+			"term": "kierunek światła"
+		},
+		"hard-and-soft-light": {
+			"title": "Światło miękkie i twarde w fotografii: cienie",
+			"desc": "Małe źródło światła daje twarde cienie, a duże miękkie. Od czego zależy krawędź cienia i jak zmiękczyć światło zasłoną, chmurą lub białą ścianą."
+		},
+		"time-of-day": {
+			"title": "Złota i niebieska godzina w fotografii",
+			"desc": "Złota godzina to czas niskiego słońca, niebieska przypada po zachodzie i przed wschodem. Dlaczego narzędzia podają różne pory i jak wygląda południe i noc.",
+			"term": "złota i niebieska godzina"
+		},
+		"colour-harmony": {
+			"title": "Kolory dopełniające w fotografii i koło barw",
+			"desc": "Jak czytać koło barw: jeden kolor, barwy sąsiednie, kolory dopełniające i triada. Dwa badania o harmonii kolorów wskazują w różnych kierunkach.",
+			"term": "koło barw, kolory dopełniające"
+		},
+		"colour-accents": {
+			"title": "Akcent kolorystyczny na zdjęciu, zasada 60-30-10",
+			"desc": "Akcent kolorystyczny to mała plama innego koloru na spokojnym tle. Co zmieniają jego wielkość i siła, barwy ciepłe i zimne i skąd pochodzi zasada 60-30-10."
+		},
+		"exposure": {
+			"title": "Trójkąt ekspozycji: przysłona, czas i ISO",
+			"desc": "Przysłona, czas i ISO razem decydują o jasności zdjęcia. Jak wyrównać zmianę jednego ustawienia drugim i co mówi zasada słonecznej szesnastki.",
+			"term": "trójkąt ekspozycji"
+		},
+		"aperture": {
+			"title": "Przysłona w aparacie: co oznacza liczba f",
+			"desc": "Przysłona to otwór w obiektywie. Mała liczba f daje więcej światła i mocniej rozmyte tło, a duża daje mniej światła i większą głębię ostrości."
+		},
+		"shutter-speed": {
+			"title": "Czas naświetlania w fotografii a ruch",
+			"desc": "Krótki czas naświetlania zatrzymuje ruch i wpuszcza mniej światła, przy długim ruch się rozmazuje. Czasy dla ptaka w locie, idącej osoby i panoramowania."
+		},
+		"iso": {
+			"title": "ISO w aparacie: co to jest i dlaczego widać szum",
+			"desc": "ISO rozjaśnia zdjęcie, ale nie dodaje światła. Skąd bierze się szum, co tracą jasne miejsca przy wysokiej czułości i jak działa automatyczne ISO."
+		},
+		"exposure-modes": {
+			"title": "Tryby aparatu PASM: co wybierasz ty, a co aparat",
+			"desc": "Tryby aparatu P, A, S i M (Av i Tv w Canonie) różnią się tym, kto wybiera przysłonę i czas: ty czy aparat. Kiedy każdy z nich może zawieść.",
+			"term": "P, A, S, M"
+		},
+		"metering": {
+			"title": "Tryby pomiaru światła w aparacie i blokada AE",
+			"desc": "Pomiar matrycowy obejmuje cały kadr, centralnie ważony głównie środek, a punktowy mały fragment. Od zmierzonego miejsca zależy jasność zdjęcia."
+		},
+		"exposure-compensation": {
+			"title": "Kompensacja ekspozycji: co robią plus i minus",
+			"desc": "Kompensacja ekspozycji każe aparatowi zrobić zdjęcie jaśniejsze lub ciemniejsze. Dlaczego śnieg wychodzi szary i które ustawienie zmienia się przy plusie."
+		},
+		"histogram-and-clipping": {
+			"title": "Jak czytać histogram zdjęcia i przepalenia",
+			"desc": "Histogram pokazuje, ile na zdjęciu jest punktów ciemnych, średnich i jasnych. Co znaczy stos przy krawędzi i dlaczego biel w JPEG traci szczegóły.",
+			"term": "przepalenia"
+		},
+		"dynamic-range": {
+			"title": "Zakres dynamiczny aparatu: niebo i cienie",
+			"desc": "Zakres dynamiczny to odstęp między najciemniejszym a najjaśniejszym miejscem. Co zrobić z jasnym niebem i ciemną ziemią: bracketing, HDR, filtr, RAW."
+		},
+		"long-exposure": {
+			"title": "Długie naświetlanie: woda, światła i gwiazdy",
+			"desc": "Długie naświetlanie wygładza wodę, a światła aut zamienia w linie. Jakie czasy dają jaki efekt, czym są reguła 500 i NPF i co da się zrobić za dnia."
+		},
+		"flash": {
+			"title": "Zdjęcia z lampą błyskową: moc, czas, kierunek",
+			"desc": "Lampa błyskowa mocno oświetla to, co blisko, a tło zostawia ciemne. Co zmieniają moc, czas i odbicie od sufitu i skąd biorą się czerwone oczy."
+		},
+		"depth-of-field": {
+			"title": "Głębia ostrości w fotografii: od czego zależy",
+			"desc": "Głębia ostrości to część sceny, od bliska do daleka, która wygląda ostro. Jak zmieniają ją przysłona, odległość i ogniskowa, z liczbami dla 50 mm.",
+			"term": "głębia ostrości"
+		},
+		"focus-modes": {
+			"title": "Tryby autofokusa: AF-S i AF-C, One-Shot i Servo",
+			"desc": "Tryb AF-S (One-Shot) ustawia ostrość raz, AF-C (Servo) śledzi ruch. Kiedy każdy z nich zawodzi, czym jest priorytet i back button focus.",
+			"term": "tryby autofokusa"
+		},
+		"focus-areas": {
+			"title": "Ustawianie ostrości w aparacie: punkt i obszar",
+			"desc": "Mały punkt ostrości daje kontrolę i wymaga celowania, szeroki obszar zostawia wybór aparatowi. Jak działa wykrywanie oczu i przekadrowanie.",
+			"term": "punkt i obszar AF"
+		},
+		"manual-focus": {
+			"title": "Ręczne ustawianie ostrości i focus peaking",
+			"desc": "Przy ręcznym ustawianiu ostrości obracasz pierścień samodzielnie. Pomagają powiększony podgląd i kolorowe kontury (focus peaking), ale nie dają gwarancji.",
+			"term": "manual focus"
+		},
+		"camera-shake": {
+			"title": "Dlaczego zdjęcia wychodzą nieostre: drżenie rąk",
+			"desc": "Drobne ruchy rąk rozmywają całe zdjęcie. Jak odróżnić poruszenie od nietrafionej ostrości i co dają krótszy czas, stabilizacja obrazu i statyw.",
+			"term": "poruszone i nieostre zdjęcia"
+		},
+		"burst-and-timer": {
+			"title": "Zdjęcia seryjne i samowyzwalacz w aparacie",
+			"desc": "Zdjęcia seryjne dają więcej chwil do wyboru i więcej plików do przejrzenia. Samowyzwalacz pozwala wejść w kadr albo uniknąć drgań od palca.",
+			"term": "zdjęcia seryjne"
+		},
+		"shutter-type": {
+			"title": "Migawka mechaniczna czy elektroniczna: różnice",
+			"desc": "Migawka elektroniczna może działać bezgłośnie, ale też wygiąć rzeczy w ruchu i dać pasy w świetle lamp. Mechaniczną słychać i z czasem się zużywa."
+		},
+		"lens-traits": {
+			"title": "Wady optyczne obiektywów: winieta, flara i inne",
+			"desc": "Ciemne rogi, wygięte linie, kolorowe krawędzie, flara i dyfrakcja: skąd się biorą, kiedy słabną i co zabiera ich korekcja w aparacie lub programie.",
+			"term": "wady optyczne"
+		},
+		"filters": {
+			"title": "Filtry fotograficzne: rodzaje i zastosowanie",
+			"desc": "Filtr polaryzacyjny osłabia odbicia, szary (ND) wydłuża czas, połówkowy przyciemnia niebo, mgiełkowy rozprasza światło. Co daje i co zabiera każdy z nich.",
+			"term": "polaryzacyjny, szary, połówkowy"
+		},
+		"close-up": {
+			"title": "Fotografia makro: skala, ostrość i odległość",
+			"desc": "Czym jest fotografia makro, co znaczy skala 1:1 i dlaczego z bliska ostra jest tylko cienka warstwa. Obiektyw makro, pierścienie pośrednie, telefon.",
+			"term": "fotografia makro"
+		},
+		"white-balance": {
+			"title": "Balans bieli w aparacie: tryby i ustawienia",
+			"desc": "Balans bieli mówi aparatowi, które światło traktować jako białe. Co robią tryb automatyczny, „Cień” i „Światło żarówek” i jak zachować ciepłe światło."
+		},
+		"kelvin-and-tint": {
+			"title": "Temperatura barwowa w fotografii i kelwiny",
+			"desc": "Niskie kelwiny to światło pomarańczowe, wysokie niebieskawe. Dlaczego wyższa liczba w aparacie ociepla zdjęcie i do czego służy odcień.",
+			"term": "temperatura barwowa"
+		},
+		"custom-white-balance": {
+			"title": "Szara karta do balansu bieli: jak działa pomiar",
+			"desc": "Pokazujesz aparatowi szarą kartę w tym samym świetle, a zabarwienie znika. Jak zrobić własny pomiar bieli i kiedy ginie przy tym kolor zachodu słońca.",
+			"term": "szara karta"
+		},
+		"mixed-light": {
+			"title": "Balans bieli w pomieszczeniu: lampa i okno",
+			"desc": "Lampa świeci na pomarańczowo, okno na niebiesko, a balans bieli jest jeden. Jak zbliżyć kolory do siebie i którą wersję ludzie woleli w badaniu.",
+			"term": "światło mieszane"
+		},
+		"picture-styles": {
+			"title": "Style obrazów Canon, Nikon, Sony i Fujifilm",
+			"desc": "Styl obrazów to gotowy przepis na kolor, kontrast i ostrość pliku JPEG. Czym różnią się styl żywy, neutralny i symulacje filmu, a co zostaje w RAW.",
+			"term": "Picture Style, symulacje filmu"
+		},
+		"black-and-white": {
+			"title": "Fotografia czarno-biała: filtry i szarości",
+			"desc": "W fotografii czarno-białej czerwień i zieleń mogą dać tę samą szarość. Jak zmieniają to filtry barwne i kontrast i co daje zapis w pliku RAW."
+		},
+		"in-camera-look": {
+			"title": "Redukcja szumu, ostrość i kontrast w aparacie",
+			"desc": "Zanim aparat zapisze JPEG, zmienia kontrast, wyostrza i wygładza szum. Co robią Active D-Lighting i redukcja szumu, a czego nie da się już cofnąć.",
+			"term": "ustawienia JPEG"
+		},
+		"raw-and-jpeg": {
+			"title": "Format RAW a JPEG i HEIF: czym się różnią",
+			"desc": "RAW zachowuje dane z matrycy i trzeba go wywołać. JPEG i HEIF to gotowe zdjęcia. Co można zmienić później, ile zajmują pliki i kiedy widać różnicę."
+		},
+		"colour-space": {
+			"title": "Przestrzeń barw sRGB czy Adobe RGB: różnice",
+			"desc": "Przestrzeń barw mówi, jakie kolory może opisać plik. Czym różnią się sRGB, Adobe RGB i Display P3, co daje głębia bitowa i skąd biorą się pasy na niebie.",
+			"term": "sRGB, Adobe RGB"
+		},
+		"several-frames": {
+			"title": "Podwójna ekspozycja w fotografii, HDR i panorama",
+			"desc": "Kilka ujęć w jednym pliku: podwójna ekspozycja, HDR, tryb nocny, łączenie ostrości i panorama. Co daje każdy tryb i jakie ślady zostawia ruch.",
+			"term": "podwójna ekspozycja, HDR"
+		},
+		"photo-data": {
+			"title": "Metadane zdjęcia i dane EXIF: co pamięta plik",
+			"desc": "Metadane zdjęcia to data, czas naświetlania, przysłona, ISO, a czasem miejsce. Gdzie je sprawdzić w telefonie i komputerze i jak nie wysłać położenia domu.",
+			"term": "metadane, dane EXIF"
+		},
+		"cropping": {
+			"title": "Kadrowanie zdjęć: co zmienia przycięcie",
+			"desc": "Kadrowanie zdjęć po ich zrobieniu to odcięcie części obrazu. Zmienia wielkość motywu i przestrzeń wokół niego, a przy tym zabiera piksele.",
+			"term": "kadrowanie zdjęć"
+		},
+		"turning-and-straightening": {
+			"title": "Jak wyprostować krzywe zdjęcie i ile się traci",
+			"desc": "Obrót o kilka stopni ustawia linię w poziomie, a rogi zostają odcięte: przy 5 stopniach ginie około jednej piątej kadru 3:2. Także odbicie lustrzane.",
+			"term": "krzywe zdjęcia"
+		},
+		"tone-sliders": {
+			"title": "Jak rozjaśnić zdjęcie: światła, cienie i biele",
+			"desc": "Czym różnią się suwaki ekspozycji, świateł, cieni, bieli i czerni. Dlaczego w rozjaśnionych cieniach widać szum, a biała plama zostaje bez szczegółów.",
+			"term": "rozjaśnianie zdjęć"
+		},
+		"curves-and-contrast": {
+			"title": "Krzywa tonalna: kontrast i kształt litery S",
+			"desc": "Krzywa tonalna mówi, jak jasny stanie się każdy ton zdjęcia. Co robi kształt litery S, czym są poziomy i skąd biorą się pasy na gładkim niebie.",
+			"term": "krzywa tonalna"
+		},
+		"white-balance-in-editing": {
+			"title": "Żółte zdjęcia: jak je naprawić w obróbce",
+			"desc": "Zdjęcie za żółte lub za niebieskie można zmienić suwakami temperatury i odcienia albo pipetą na czymś szarym. RAW daje tu więcej swobody niż JPEG.",
+			"term": "usuwanie dominanty barwnej"
+		},
+		"colour-sliders": {
+			"title": "Jaskrawość a nasycenie: suwaki kolorów w obróbce",
+			"desc": "Nasycenie wzmacnia wszystkie kolory, jaskrawość głównie te blade. Co robią osobne suwaki czerwieni czy błękitu i dlaczego zmienia się przy tym kolor skóry.",
+			"term": "jaskrawość, suwaki kolorów"
+		},
+		"sharpening": {
+			"title": "Wyostrzanie zdjęć: siła, promień i obwódki",
+			"desc": "Wyostrzanie zwiększa kontrast wzdłuż krawędzi, a szczegółów nie dodaje. Czym różni się od przejrzystości i usuwania zamglenia i skąd biorą się obwódki."
+		},
+		"noise-reduction-and-grain": {
+			"title": "Odszumianie zdjęć i dodawanie ziarna",
+			"desc": "Odszumianie wygładza niebo i cienie, ale też pióra, trawę i skórę. Czym różni się szum jasności od szumu koloru i co ukrywa dodane ziarno.",
+			"term": "odszumianie zdjęć"
+		},
+		"blur-and-vignette": {
+			"title": "Rozmycie tła na zdjęciu i winieta w obróbce",
+			"desc": "Jak program lub telefon dodaje rozmycie tła na zdjęciu, dlaczego włosy wyglądają czasem jak wycięte i co robi winieta, czyli ciemniejsze rogi.",
+			"term": "rozmycie tła, winieta"
+		},
+		"local-edits": {
+			"title": "Maski w obróbce zdjęć: zmiana jednej części",
+			"desc": "Maska ogranicza zmianę do jednego obszaru, na przykład nieba. Pędzel, gradient, wybór według koloru oraz to, kiedy krawędź maski staje się widoczna.",
+			"term": "maski"
+		},
+		"editing-order": {
+			"title": "Obróbka zdjęć krok po kroku: kolejność i kopie",
+			"desc": "Jedna z możliwych kolejności obróbki zdjęć: kadr, światło, kolor, fragmenty, ostrość. Co się dzieje, gdy zamienisz kroki, i jak zachować oryginał.",
+			"term": "kolejność obróbki zdjęć"
+		},
+		"export": {
+			"title": "Eksport zdjęć do internetu i do druku",
+			"desc": "Rozmiar w pikselach, jakość JPEG i typ pliku przy eksporcie zdjęć. Jak duża odbitka wychodzi przy 300 i 150 ppi i dlaczego wydruk bywa za ciemny.",
+			"term": "eksport zdjęć"
+		}
+	}
+}

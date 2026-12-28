@@ -1,4 +1,4 @@
-## O que é
+## O que é a profundidade de campo
 
 Uma lente só consegue focar uma distância de cada vez. As coisas um pouco mais próximas ou mais distantes ainda parecem nítidas o bastante, e depois vão ficando suaves aos poucos. A parte que parece nítida, do ponto mais próximo ao mais distante, é a profundidade de campo.
 

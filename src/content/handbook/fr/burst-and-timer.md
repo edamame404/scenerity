@@ -1,6 +1,6 @@
-## Ce que c’est
+## Que sont le mode rafale et le retardateur ?
 
-Ce réglage (mode de déclenchement chez Nikon, mode d’acquisition chez Canon) dit ce que fait une pression sur le déclencheur. L’appareil peut prendre une seule photo, continuer tant que vous appuyez (rafale), attendre d’abord quelques secondes (retardateur) ou prendre tout seul une photo à intervalles réguliers (intervallomètre).
+Ce réglage (mode de déclenchement chez Nikon, mode d’acquisition chez Canon) dit ce que fait une pression sur le déclencheur. L’appareil peut prendre une seule photo, continuer tant que vous appuyez (mode rafale), attendre d’abord quelques secondes (retardateur) ou prendre tout seul une photo à intervalles réguliers (intervallomètre).
 
 [[gull]]
 

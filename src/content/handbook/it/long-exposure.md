@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è la lunga esposizione
 
-La fotocamera raccoglie luce per secondi o minuti, e tutto quello che si muove in quel tempo si sovrappone a sé stesso. L’acqua diventa liscia, i fari delle auto diventano linee, e una persona che attraversa la scena può non comparire affatto. Le cose ferme restano nitide.
+La fotocamera raccoglie luce per secondi o minuti (lunga esposizione), e tutto quello che si muove in quel tempo si sovrappone a sé stesso. L’acqua diventa liscia (effetto seta), i fari delle auto diventano linee, e una persona che attraversa la scena può non comparire affatto. Le cose ferme restano nitide.
 
 [[moving]]
 

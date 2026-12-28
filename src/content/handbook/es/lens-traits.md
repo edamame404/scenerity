@@ -1,4 +1,4 @@
-## Qué es
+## Qué son la aberración cromática y el viñeteo
 
 Un objetivo deja sus propias huellas en la imagen.
 
@@ -12,7 +12,7 @@ Un objetivo deja sus propias huellas en la imagen.
 
 **Bordes de color** (aberración cromática). El cristal desvía cada color de forma un poco distinta. Puede aparecer una línea fina de color donde lo oscuro toca lo claro, como en una rama contra el cielo.
 
-**Destellos del objetivo.** La luz intensa rebota dentro del objetivo. Deja un velo pálido, o manchas y discos que a menudo tienen la forma de la abertura.
+**Destellos del objetivo** (flare). La luz intensa rebota dentro del objetivo. Deja un velo pálido, o manchas y discos que a menudo tienen la forma de la abertura.
 
 [[flare]]
 
@@ -33,7 +33,7 @@ Un objetivo deja sus propias huellas en la imagen.
 - Las esquinas aclaradas pueden mostrar más ruido, como advierten tres fabricantes.
 - Enderezar las líneas curvadas recorta los bordes y reduce un poco el detalle visible, según Canon. Corregir la difracción puede añadir ruido.
 - Un velo de luz baja el contraste y deslava los colores. El detalle que queda debajo puede ser difícil de recuperar.
-- Sin correcciones, las esquinas oscuras permanecen. Algunos fotógrafos las quieren e incluso [las añaden después](handbook:blur-and-vignette).
+- Sin correcciones, las esquinas oscuras permanecen. Algunos fotógrafos las quieren e incluso [añaden una viñeta](handbook:blur-and-vignette) después.
 
 ## Qué se sabe de ello
 

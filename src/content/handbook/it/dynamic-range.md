@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la gamma dinamica
 
 Mettiti in una stanza in penombra e guarda una finestra piena di sole. Gli occhi si adattano mentre passi dall’una all’altra. Una foto deve far stare tutte e due in una sola immagine.
 
@@ -8,7 +8,7 @@ La distanza tra la parte più scura e quella più chiara è la gamma dinamica. S
 
 ## Che cosa cambia a seconda di come fai
 
-**Una sola esposizione.** Più luce schiarisce il terreno scuro e può svuotare il cielo. Meno luce conserva le nuvole e lascia sprofondare il terreno nel buio.
+**Una sola esposizione.** Più luce schiarisce il terreno scuro e può svuotare il cielo (cielo bruciato). Meno luce conserva le nuvole e lascia sprofondare il terreno nel buio.
 
 [[ends]]
 

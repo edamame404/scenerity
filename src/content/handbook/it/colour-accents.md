@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è un accento di colore
 
-Un accento di colore è una zona piccola con un colore nettamente diverso da tutto ciò che la circonda: una valigia rossa sulla pietra grigia, un cappotto giallo nella nebbia.
+Un accento è una zona piccola il cui colore è in netto contrasto con tutto ciò che la circonda: una valigia rossa sulla pietra grigia, un cappotto giallo nella nebbia.
 
 [[suitcase]]
 

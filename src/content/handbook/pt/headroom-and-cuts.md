@@ -1,6 +1,6 @@
-## O que é
+## O que são as regras de corte
 
-Sempre que há uma pessoa no quadro, surgem duas perguntas. Quanto espaço sobra acima da cabeça (em inglês, headroom)? E, se o corpo inteiro não cabe, em que ponto a borda da foto o corta?
+Sempre que há uma pessoa no quadro, surgem duas perguntas. Quanto espaço sobra acima da cabeça (em inglês, headroom)? E, se o corpo inteiro não cabe, em que ponto a borda da foto o corta? As regras de corte tratam da segunda pergunta.
 
 Nos trechos desta página que mostram cortes diferentes, estátuas ficam no lugar de pessoas, para que ninguém precisasse ser cortado para isso.
 

@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è il tempo di scatto
 
 Una foto raccoglie la luce per un certo tempo. Questo è il tempo di scatto, detto anche tempo di posa o di esposizione. Si scrive in secondi o in frazioni di secondo: 1/500 è breve, 1/4 è lungo. Sulle fotocamere è spesso indicato con S o Tv.
 
@@ -10,7 +10,7 @@ Tutto ciò che si muove durante questo tempo lascia una scia nella foto. Se la s
 
 **Un tempo più breve.** Le cose in movimento appaiono più nitide, ed entra meno luce. I materiali didattici di Nikon suggeriscono all’incirca 1/1000 per un uccello in volo e 1/250 per una persona che cammina.
 
-**Un tempo più lungo.** Le cose in movimento lasciano scie (effetto mosso), ed entra più luce. Le cose ferme restano nitide se è ferma anche la fotocamera. Quando si muovono le mani, viene mossa tutta l’immagine: ne parla [Fotocamera ferma](handbook:camera-shake).
+**Un tempo più lungo.** Le cose in movimento lasciano scie (effetto mosso), ed entra più luce. Le cose ferme restano nitide se è ferma anche la fotocamera. Quando si muovono le mani, viene mossa tutta l’immagine: ne parla [Fotocamera ferma (evitare il micromosso)](handbook:camera-shake).
 
 [[pond]]
 

@@ -1,4 +1,4 @@
-## Co to jest
+## Do czego służy szara karta
 
 Trzymasz szarą lub białą kartę tam, gdzie jest główny motyw, w tym samym świetle, i pokazujesz ją aparatowi. Aparat odczytuje kolor karty i przesuwa wszystkie kolory, aż karta straci zabarwienie. Tego samego przesunięcia używa potem w kolejnych zdjęciach (własny balans bieli).
 
@@ -29,14 +29,14 @@ Wzornik barw ma wiele pól o znanych kolorach. Fotografujesz go w tym samym świ
 ## Jakim kosztem
 
 - Potrzebujesz karty i nowego pomiaru za każdym razem, gdy zmieni się światło.
-- Jeden pomiar pasuje do jednego światła. Gdy lampa i okno są [w tym samym kadrze](handbook:mixed-light), drugie światło zachowuje zabarwienie.
+- Jeden pomiar pasuje do jednego światła. Gdy lampa i okno są w tym samym kadrze ([światło mieszane](handbook:mixed-light)), drugie światło zachowuje zabarwienie.
 - Znika także kolor zachodu słońca albo świecy. Inny [balans bieli](handbook:white-balance) może go zachować.
 
 Przy [plikach RAW](handbook:raw-and-jpeg) możesz sfotografować kartę raz i kliknąć ją później w obróbce. JPEG daje mniej swobody. Wyjaśnia to badanie z 2019 roku, z którego przeczytano tu tylko streszczenie: po ustawieniu balansu bieli aparat jeszcze raz zmienia kolory i trudno to cofnąć.
 
 ## Co wykazały badania
 
-W badaniu z 2025 roku [z udziałem 20 osób](handbook:white-balance) zdjęcia z kolorem ustawionym na oko w 72% prób uznano za bardziej naturalne niż zdjęcia skorygowane według wzornika barw.
+W badaniu z 2025 roku z udziałem 20 osób, opisanym w artykule [Balans bieli](handbook:white-balance), zdjęcia z kolorem ustawionym na oko w 72% prób uznano za bardziej naturalne niż zdjęcia skorygowane według wzornika barw.
 
 W badaniu z 2022 roku fotografowano kawałki barwionego silikonu jednym aparatem Nikon. W skrzynce z równomiernym światłem (light box) kolory po kalibracji szarą kartą bardziej odbiegały od zmierzonych niż bez niej. W artykule nie napisano, że zdjęcia bez karty zrobiono w trybie automatycznym.
 

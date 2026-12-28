@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è il peso visivo
 
 Immagina che la foto poggi su un punto sotto il suo centro, come un’altalena a bilico. Le cose a sinistra la tirano da una parte, quelle a destra dall’altra. La forza con cui qualcosa sembra attirare l’attenzione dalla sua parte si chiama peso visivo.
 
@@ -8,7 +8,7 @@ Di solito si descrivono come pesanti le cose grandi, scure, luminose o colorate.
 
 [[caps]]
 
-**Equilibrio disuguale.** Dalle due parti ci sono cose diverse (equilibrio informale). Qualcosa di piccolo e luminoso può stare di fronte a qualcosa di grande e spento.
+**Equilibrio disuguale.** Dalle due parti ci sono cose diverse (equilibrio informale, o asimmetrico). Qualcosa di piccolo e luminoso può stare di fronte a qualcosa di grande e spento.
 
 [[gull]]
 

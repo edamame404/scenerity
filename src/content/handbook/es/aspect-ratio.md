@@ -1,4 +1,4 @@
-## Qué es
+## Qué es la relación de aspecto de una foto
 
 La forma de un encuadre se escribe con dos números: el lado largo y el lado corto (relación de aspecto). En una foto 3:2, el lado largo mide una vez y media lo que el corto. Un cuadrado es 1:1. Los números no dicen nada del tamaño, así que una foto pequeña y una copia grande pueden tener la misma forma.
 

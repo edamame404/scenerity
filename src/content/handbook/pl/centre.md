@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest kompozycja centralna
 
-Poprowadź przez środek zdjęcia jedną linię pionową i jedną poziomą. Punkt, w którym się przecinają, to środek kadru. Główny motyw może leżeć dokładnie w tym punkcie albo tylko na jednej z dwóch linii. Jedno i drugie często nazywa się centrowaniem.
+Poprowadź przez środek zdjęcia jedną linię pionową i jedną poziomą. Punkt, w którym się przecinają, to środek kadru. Główny motyw może leżeć dokładnie w tym punkcie albo tylko na jednej z dwóch linii. Jedno i drugie często nazywa się kompozycją centralną lub centrowaniem.
 
 [[angel]]
 
@@ -14,7 +14,7 @@ Linia pionowa wyznacza lewą i prawą połowę. Linia pozioma wyznacza górną i
 
 **Trochę obok środka** obie strony nie są już równe. Przy dużym motywie trudno to zauważyć. Drzwi albo twarz widziane na wprost mają własny środek, więc jest co porównać ze środkiem kadru.
 
-**Daleko od środka** jedna strona robi się szeroka, a druga wąska. Jeśli motyw patrzy lub porusza się w bok, więcej miejsca może się teraz znaleźć [przed nim](handbook:room-ahead) albo za nim.
+**Daleko od środka** jedna strona robi się szeroka, a druga wąska. Jeśli motyw patrzy lub porusza się w bok, [miejsce przed nim](handbook:room-ahead) może być teraz większe albo mniejsze niż miejsce za nim.
 
 [[plane]]
 
@@ -33,7 +33,7 @@ W badaniu z 2023 roku użyto zdjęć jednej rzeczy na gładkim lub fakturowanym 
 
 Inny zespół zmierzył położenie zwierząt na rycinach Thomasa Bewicka, na obrazach George’a Stubbsa i w XIII-wiecznym bestiariuszu. Razem wzięte, zwierzęta nie były przesunięte ani w lewo, ani w prawo. Przed nimi było trochę więcej miejsca niż za nimi, głównie u zwierząt zwróconych w lewo.
 
-Wzrok też kieruje się ku środkowi. W [badaniu z 1003 zdjęciami](handbook:subject-and-attention) 40% miejsc, na których zatrzymał się wzrok 15 osób, leżało w środkowych 11% powierzchni zdjęcia. Autorzy podają dwa możliwe powody: oglądający siedzą na wprost środka ekranu, a fotografowie często umieszczają tam to, co ciekawe.
+Wzrok też kieruje się ku środkowi. W badaniu z 1003 zdjęciami, opisanym w artykule [Co oko znajduje najpierw](handbook:subject-and-attention), 40% miejsc, na których zatrzymał się wzrok 15 osób, leżało w środkowych 11% powierzchni zdjęcia. Autorzy podają dwa możliwe powody: oglądający siedzą na wprost środka ekranu, a fotografowie często umieszczają tam to, co ciekawe.
 
 ## Co wypróbować
 

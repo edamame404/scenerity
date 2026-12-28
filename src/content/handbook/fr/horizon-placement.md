@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la ligne d’horizon ?
 
 L’horizon est la ligne où le ciel semble rejoindre la mer ou un terrain plat. Sur une photo, il peut passer en haut, en bas ou au milieu. Quand des collines ou des maisons le cachent, le bord lointain de l’eau ou le pied des collines joue souvent le même rôle.
 

@@ -1,4 +1,4 @@
-## Qué es
+## Qué es un filtro fotográfico
 
 Un filtro es una pieza de cristal que se pone delante del objetivo. Cambia la luz antes de que se registre. El cristal de color se describe en [blanco y negro](handbook:black-and-white). Aquí se tratan otros cuatro tipos:
 
@@ -19,7 +19,7 @@ El efecto es más fuerte cuando miras la superficie de forma oblicua, a unos 30 
 
 El cielo azul también puede oscurecerse, sobre todo cuando la cámara apunta a 90 grados del sol.
 
-**Filtro oscuro.** El número dice cuántas veces menos luz pasa. En algunos filtros figura otro número: 0,9 significa lo mismo que ND8. Un paso reduce la luz a la mitad. Si una foto necesitaba 1/125 de segundo, los tiempos pasan a ser:
+**Filtro oscuro (filtro ND).** El número dice cuántas veces menos luz pasa. En algunos filtros figura otro número: 0,9 significa lo mismo que ND8. Un paso reduce la luz a la mitad. Si una foto necesitaba 1/125 de segundo, los tiempos pasan a ser:
 
 - ND8, 3 pasos: alrededor de 1/15
 - ND64, 6 pasos: alrededor de 1/2

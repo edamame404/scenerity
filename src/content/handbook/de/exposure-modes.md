@@ -1,6 +1,6 @@
-## Was das ist
+## Was sind die Kameramodi P, A, S und M?
 
-Drei Einstellungen bestimmen, wie hell ein Foto wird: die [Öffnung des Objektivs](handbook:aperture), die [Zeit](handbook:shutter-speed) und [ISO](handbook:iso). Der Belichtungsmodus legt fest, welche davon Sie wählen und welche die Kamera wählt.
+Drei Einstellungen bestimmen, wie hell ein Foto wird: die Öffnung des Objektivs ([Blende](handbook:aperture)), die [Verschlusszeit](handbook:shutter-speed) und [ISO](handbook:iso). Der Kameramodus (Belichtungsmodus) legt fest, welche davon Sie wählen und welche die Kamera wählt.
 
 - **Vollautomatik (Auto).** Die Kamera wählt fast alles.
 - **Programmautomatik (P).** Die Kamera wählt Blende und Zeit. Bei vielen Kameras können Sie an einem Rad drehen und bekommen ein anderes Paar mit derselben Helligkeit.

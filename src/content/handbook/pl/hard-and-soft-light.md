@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest światło miękkie i twarde
 
 Spójrz na krawędź cienia. Jeśli jest ostra, światło nazywa się twardym. Jeśli cień zanika stopniowo albo prawie go nie widać, światło jest miękkie.
 

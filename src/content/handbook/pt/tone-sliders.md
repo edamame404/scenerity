@@ -1,4 +1,4 @@
-## O que é
+## O que são realces e sombras
 
 Um programa de edição pode deixar uma foto pronta mais clara ou mais escura, inteira ou em partes. A maioria dos programas oferece alguns destes controles:
 
@@ -8,7 +8,7 @@ Um programa de edição pode deixar uma foto pronta mais clara ou mais escura, i
 - **Brancos** define onde as partes mais claras viram branco puro.
 - **Pretos** define onde as partes mais escuras viram preto puro.
 
-O programa encontra essas partes pelo quanto são claras. Uma xícara branca e uma nuvem mudam juntas. Para mudar só uma delas, é preciso uma [edição só dessa parte](handbook:local-edits).
+O programa encontra essas partes pelo quanto são claras. Uma xícara branca e uma nuvem mudam juntas. Para mudar só uma delas, é preciso uma [edição com máscara](handbook:local-edits).
 
 [[sliders]]
 
@@ -25,7 +25,7 @@ Os nomes e os sentidos variam. No darktable, um número maior deixa os realces m
 ## O que isso custa
 
 - Sombras mais claras mostram o ruído que têm. Os pontinhos já estavam lá, escuros demais para serem notados. Também podem aparecer faixas (banding).
-- O branco puro e o preto puro não guardam detalhes. Uma mancha branca, quando escurecida, vira um cinza uniforme. O artigo sobre o [histograma](handbook:histogram-and-clipping) mostra isso.
+- O branco puro e o preto puro não guardam detalhes. Manchas brancas (realces estourados), quando escurecidas, viram um cinza uniforme. O artigo sobre o [histograma](handbook:histogram-and-clipping) mostra isso.
 - Um [arquivo RAW](handbook:raw-and-jpeg) costuma ter mais margem para essas mudanças do que um JPEG.
 - Algumas ferramentas, quando levadas longe demais, deixam um brilho ao longo dos contornos (halos). O manual do darktable avisa sobre isso na ferramenta de sombras e realces.
 

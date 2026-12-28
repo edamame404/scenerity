@@ -1,4 +1,4 @@
-## O que é
+## O que é a simetria dinâmica
 
 Trace uma linha de um canto da foto até o canto oposto. Essa é a diagonal do quadro. Todo quadro tem duas. Alguns professores chamam de diagonal barroca a que vai de baixo, à esquerda, até em cima, à direita, e de diagonal sinistra a que vai de cima, à esquerda, até embaixo, à direita (da palavra latina para “esquerda”).
 

@@ -1,10 +1,10 @@
-## Co to jest
+## Co to jest dodane rozmycie tła i winieta
 
 Dwa zabiegi w obróbce uspokajają otoczenie głównego motywu.
 
-**Dodane rozmycie** zmiękcza tło już po zrobieniu zdjęcia. Program znajduje motyw, szacuje, jak daleko jest wszystko inne (mapa głębi), i mocniej rozmywa dalsze części. Niektóre programy tylko oddzielają osobę od reszty i tę resztę rozmywają.
+**Dodane rozmycie tła** zmiękcza to, co jest za motywem, już po zrobieniu zdjęcia. Program znajduje motyw, szacuje, jak daleko jest wszystko inne (mapa głębi), i mocniej rozmywa dalsze części. Niektóre programy tylko oddzielają osobę od reszty i tę resztę rozmywają.
 
-**Ciemniejsze rogi** (winieta) oznaczają, że ku krawędziom kadru światła jest coraz mniej. Obiektywy potrafią robić to same, co wyjaśnia artykuł [Co dodaje obiektyw](handbook:lens-traits), a w programie do obróbki można taki efekt dodać albo usunąć.
+**Ciemniejsze rogi** (winieta) oznaczają, że ku krawędziom kadru światła jest coraz mniej. Obiektywy potrafią robić to same, co wyjaśnia artykuł o [wadach optycznych](handbook:lens-traits), a w programie do obróbki można taki efekt dodać albo usunąć.
 
 [[mask]]
 
@@ -12,7 +12,7 @@ Dwa zabiegi w obróbce uspokajają otoczenie głównego motywu.
 
 **Mocniejsze rozmycie** ukrywa drobne rzeczy za motywem i oddziela go od tła. Kształty i kolory tła zostają.
 
-**Inne ostre miejsce.** W niektórych telefonach zdjęcie portretowe zachowuje swoją mapę głębi. Na przykład w iPhonie suwak pozwala później zmienić rozmycie, efekt można wyłączyć, a w nowszych modelach można stuknąć inny motyw, żeby to on był ostry.
+**Inne ostre miejsce.** W niektórych telefonach zdjęcie zrobione w trybie portretowym zachowuje swoją mapę głębi. Na przykład w iPhonie suwak pozwala później zmienić rozmycie, efekt można wyłączyć, a w nowszych modelach można stuknąć inny motyw, żeby to on był ostry.
 
 **Ciemniejsze rogi** sprawiają, że krawędzie się cofają, a środek pozostaje jasny. **Jaśniejsze rogi** otwierają kadr i mogą wyglądać jak blada mgiełka.
 

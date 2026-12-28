@@ -1,10 +1,10 @@
-## O que é
+## O que são saturação e vibração
 
 Toda cor em uma foto pode ser descrita por três coisas: que cor ela é (matiz), quanto é forte (saturação) e quanto é clara (luminosidade). Os controles de cor mudam uma ou mais delas, na foto inteira ou em um grupo de cores.
 
 **Saturação** deixa todas as cores mais fortes ou mais fracas. No mínimo, na maioria dos programas, a foto fica cinza.
 
-**Vibração** também age na foto inteira, mas dá mais às cores pálidas e menos às que já são fortes.
+**Vibração** também age na foto inteira. A diferença entre as duas é que esta dá mais às cores pálidas e menos às que já são fortes.
 
 [[hearts]]
 

@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist der Goldene Schnitt?
 
 Teilen Sie eine Strecke so in zwei ungleiche Teile, dass der größere etwa 1,618-mal so lang ist wie der kleinere. Dann ist auch die ganze Strecke etwa 1,618-mal so lang wie der größere Teil. Das ist der Goldene Schnitt.
 
@@ -16,7 +16,7 @@ Ein kleines Motiv kann auf dem einen Gitter liegen und das andere verfehlen. Ein
 
 ## Das Goldene Rechteck
 
-Auch das Bild selbst kann dieses Verhältnis haben: Die lange Seite ist dann 1,618-mal so lang wie die kurze. Schneidet man an einem Ende ein Quadrat ab, hat das übrige Stück wieder dieselbe Form. Durch solche Quadrate wird die [Goldene Spirale](handbook:golden-spiral) gezeichnet. Die Linien bei 38 und 62 Prozent passen in ein Bild von jedem [Format](handbook:aspect-ratio).
+Auch das Bild selbst kann dieses Verhältnis haben: Die lange Seite ist dann 1,618-mal so lang wie die kurze. Schneidet man an einem Ende ein Quadrat ab, hat das übrige Stück wieder dieselbe Form. Durch solche Quadrate wird die [Goldene Spirale](handbook:golden-spiral) gezeichnet. Die Linien bei 38 und 62 Prozent passen in jedes [Bildformat](handbook:aspect-ratio).
 
 [[rectangle]]
 

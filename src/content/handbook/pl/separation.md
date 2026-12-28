@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest figura i tło
 
 Gdy patrzysz na scenę, jedne kształty widzisz jako rzeczy, a resztę jako to, co leży za nimi (figura i tło). Zdjęcie jest płaskie, więc sam obraz musi pokazać, gdzie kończy się główny motyw.
 
@@ -34,7 +34,7 @@ Ustaw motyw na tle czegoś znacznie jaśniejszego, na przykład nieba, i dobierz
 
 - Zrób krok w bok, przykucnij albo podnieś aparat. Za motywem znajdzie się wtedy coś innego.
 - Poczekaj, aż ruchomy motyw znajdzie się na tle czegoś jaśniejszego albo ciemniejszego.
-- Rozmyj tło. Jak to zrobić, wyjaśnia artykuł [Co jest ostre, a co miękkie](handbook:depth-of-field).
+- Rozmyj tło. Jak to zrobić, wyjaśnia artykuł o [głębi ostrości](handbook:depth-of-field).
 - Zmień [kierunek światła](handbook:light-direction). Światło padające z tyłu może narysować jasną krawędź wokół włosów albo liści.
 - Rozjaśnij albo przyciemnij jedną część później, za pomocą [obróbki miejscowej](handbook:local-edits).
 
@@ -51,7 +51,7 @@ W jednym badaniu ośmioro studentów wypatrywało zwierząt albo pojazdów na zd
 
 W innym obrazy pokazywano przez mniej więcej jedną trzydziestą sekundy, a zadaniem było wypatrzyć zwierzę albo jedzenie. Usunięcie koloru bardzo mało zmieniło średni wynik. Niektórzy odpowiadali trochę mniej trafnie, a rozpoznanie jedzenia trwało trochę dłużej.
 
-W trzecim ustalono, że wzrok szybciej i częściej kieruje się na ostre części zdjęcia niż na rozmyte. Gdy zadaniem było znaleźć obszar ostry albo rozmyty, rozmyty znajdowano szybciej ([więcej o tym](handbook:blur-and-vignette)). Z dwóch ostatnich badań przeczytano tylko streszczenia, a nie podano w nich, ile osób wzięło udział.
+W trzecim ustalono, że wzrok szybciej i częściej kieruje się na ostre części zdjęcia niż na rozmyte. Gdy zadaniem było znaleźć obszar ostry albo rozmyty, rozmyty znajdowano szybciej (więcej w artykule o [rozmyciu tła](handbook:blur-and-vignette)). Z dwóch ostatnich badań przeczytano tylko streszczenia, a nie podano w nich, ile osób wzięło udział.
 
 ## Co wypróbować
 

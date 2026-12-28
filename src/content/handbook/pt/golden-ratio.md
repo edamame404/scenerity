@@ -1,4 +1,4 @@
-## O que é
+## O que é a proporção áurea
 
 Divida uma linha em duas partes desiguais, de modo que a maior tenha cerca de 1,618 vez o comprimento da menor. A linha inteira terá então cerca de 1,618 vez o comprimento da parte maior. Essa é a proporção áurea.
 
@@ -16,7 +16,7 @@ Um assunto pequeno pode ficar em uma das grades e fora da outra. Um maior muitas
 
 ## O retângulo áureo
 
-Um quadro também pode ter essa proporção: o lado maior tem 1,618 vez o comprimento do menor. Corte um quadrado de uma das pontas, e o pedaço que sobra tem de novo o mesmo formato. A [espiral áurea](handbook:golden-spiral) é desenhada passando por quadrados assim. As linhas a 38% e a 62% servem para um quadro de qualquer [formato](handbook:aspect-ratio).
+Um quadro também pode ter essa proporção: o lado maior tem 1,618 vez o comprimento do menor. Corte um quadrado de uma das pontas, e o pedaço que sobra tem de novo o mesmo formato. A [espiral áurea](handbook:golden-spiral) é desenhada passando por quadrados assim. As linhas a 38% e a 62% servem para qualquer [formato de quadro](handbook:aspect-ratio).
 
 [[rectangle]]
 

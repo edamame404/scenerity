@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la proporción áurea
 
-Divide una línea en dos partes desiguales, de modo que la mayor mida unas 1,618 veces lo que mide la menor. Entonces la línea entera mide también unas 1,618 veces lo que mide la parte mayor. Eso es la proporción áurea.
+Divide una línea en dos partes desiguales, de modo que la mayor mida unas 1,618 veces lo que mide la menor. Entonces la línea entera mide también unas 1,618 veces lo que mide la parte mayor. Eso es la proporción áurea (o sección áurea).
 
 En una foto salen así dos líneas verticales y dos horizontales, al 38 y al 62 % del ancho y del alto (cuadrícula phi). Igual que con la [regla de los tercios](handbook:rule-of-thirds), el motivo va sobre una línea o donde se cruzan dos.
 
@@ -16,7 +16,7 @@ Un motivo pequeño puede caer en una cuadrícula y no en la otra. Uno más grand
 
 ## El rectángulo áureo
 
-Un encuadre también puede tener esta proporción: su lado largo mide 1,618 veces lo que mide el corto. Corta un cuadrado en un extremo y el trozo que queda vuelve a tener la misma forma. La [espiral áurea](handbook:golden-spiral) se dibuja a través de esos cuadrados. Las líneas al 38 y al 62 % sirven para un encuadre de cualquier [formato](handbook:aspect-ratio).
+Un encuadre también puede tener esta proporción: su lado largo mide 1,618 veces lo que mide el corto. Corta un cuadrado en un extremo y el trozo que queda vuelve a tener la misma forma. La [espiral áurea](handbook:golden-spiral) se dibuja a través de esos cuadrados. Las líneas al 38 y al 62 % sirven para cualquier [formato de encuadre](handbook:aspect-ratio).
 
 [[rectangle]]
 

@@ -1,4 +1,4 @@
-## What it is
+## What are picture styles and film simulations?
 
 The camera has to turn what the sensor recorded into a finished picture. A picture style is a ready recipe for colour, contrast and sharpness. The camera applies it when it saves a JPEG.
 
@@ -22,7 +22,7 @@ Styles without colour are described in [black and white](handbook:black-and-whit
 
 ## Making a recipe of your own
 
-Most styles can be adjusted. Colour strength (saturation) and contrast are the usual controls. Canon numbers both from -4 to +4. Read more about [contrast and sharpness](handbook:in-camera-look). Many cameras can save a changed recipe under its own name or number (preset).
+Most styles can be adjusted. Colour strength (saturation) and contrast are the usual controls. Canon numbers both from −4 to +4. Read more about [contrast and sharpness](handbook:in-camera-look). Many cameras can save a changed recipe under its own name or number (preset).
 
 [[adjusted]]
 

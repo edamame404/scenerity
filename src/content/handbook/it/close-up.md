@@ -1,8 +1,8 @@
-## Che cos’è
+## Che cos’è la macrofotografia
 
 Ti avvicini tanto che una cosa piccola occupa gran parte dell’inquadratura: un fiore, un insetto, un anello. Ogni obiettivo ha una distanza minima a cui riesce ancora a mettere a fuoco. Più vicino di così la foto resta sfocata, comunque giri la ghiera.
 
-Quanto grande viene registrata una cosa si può scrivere con un numero (ingrandimento). A 1:1, cioè a grandezza naturale, un coleottero lungo 1 centimetro occupa 1 centimetro anche sul sensore. Per questo tipo di riprese si usa spesso la parola macro. Lo zoom usato per la libellula qui sotto arriva a 0,15 volte la grandezza naturale, un obiettivo macro arriva a 1:1.
+Quanto grande viene registrata una cosa si può scrivere con un numero (ingrandimento). A 1:1, cioè a grandezza naturale, un coleottero lungo 1 centimetro occupa 1 centimetro anche sul sensore. Per questo tipo di riprese si usano spesso le parole macro e macrofotografia. Lo zoom usato per la libellula qui sotto arriva a 0,15 volte la grandezza naturale, un obiettivo macro arriva a 1:1.
 
 [[pods]]
 

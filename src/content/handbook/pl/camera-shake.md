@@ -1,4 +1,4 @@
-## Co to jest
+## Dlaczego zdjęcia wychodzą nieostre
 
 Nikt nie trzyma aparatu zupełnie nieruchomo. Gdy migawka jest otwarta, drobne ruchy rąk zamieniają każdy punkt sceny w krótką smugę (poruszenie zdjęcia). Jeśli smugi są na tyle długie, że je widać, całe zdjęcie wygląda na nieostre.
 

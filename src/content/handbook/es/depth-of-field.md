@@ -1,4 +1,4 @@
-## Qué es
+## Qué es la profundidad de campo
 
 Un objetivo solo puede enfocar a una distancia cada vez. Lo que está un poco más cerca o un poco más lejos todavía se ve bastante nítido, y a partir de ahí se va desenfocando poco a poco. La parte que se ve nítida, desde su extremo más cercano hasta el más lejano, es la profundidad de campo.
 

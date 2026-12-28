@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist ein Autofokus-Messfeld?
 
-Das Fokusmessfeld ist der Teil des Bildes, in dem die Kamera nach etwas zum Scharfstellen suchen darf. Es kann ein winziger Punkt sein, ein mittelgroßer Kasten (Zone) oder fast das ganze Bild (großes oder automatisches Messfeld).
+Das Messfeld ist der Teil des Bildes, in dem der Autofokus nach etwas zum Scharfstellen suchen darf. Es kann ein winziger Punkt sein, ein mittelgroßer Kasten (Zone) oder fast das ganze Bild (großes oder automatisches Messfeld).
 
 Auf dem Handy tippen Sie auf den Bildschirm, und das Messfeld springt an diese Stelle. Viele Kameras mit Touchscreen können das auch.
 
@@ -18,7 +18,7 @@ Auf dem Handy tippen Sie auf den Bildschirm, und das Messfeld springt an diese S
 
 ## Wenn die Kamera nach Augen sucht
 
-Viele Kameras können nach einem Gesicht, einem Auge, einem Tier oder einem Fahrzeug suchen und den Fokus dorthin legen (Motiverkennung). Sie müssen den Punkt dann nicht selbst verschieben. Was erkannt wird, ist je nach Modell verschieden. Eine ältere Kamera kennt vielleicht nur Gesichter und Augen.
+Viele Kameras können nach einem Gesicht, einem Auge, einem Tier oder einem Fahrzeug suchen und den Fokus dorthin legen (Motiverkennung, bei Augen auch Augen-Autofokus). Sie müssen den Punkt dann nicht selbst verschieben. Was erkannt wird, ist je nach Modell verschieden. Eine ältere Kamera kennt vielleicht nur Gesichter und Augen.
 
 Sie kann auch danebenliegen. Canon nennt Motive, die sehr klein oder sehr groß, sehr hell oder dunkel, teilweise verdeckt oder kaum vom Hintergrund zu unterscheiden sind. Sind mehrere Menschen im Bild, wählt sie vielleicht jemand anderen, als Sie meinen. Oft können Sie durch Antippen oder auf andere Weise wechseln.
 

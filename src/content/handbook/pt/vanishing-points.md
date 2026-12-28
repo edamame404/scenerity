@@ -1,6 +1,6 @@
-## O que é
+## O que são linhas e pontos de fuga
 
-As coisas parecem menores quando estão mais longe (perspectiva). A distância entre duas paredes ou dois trilhos encolhe do mesmo jeito, por isso linhas paralelas que se afastam de você vão se aproximando na foto. Se você as prolonga, elas se encontram em um ponto (o ponto de fuga).
+As coisas parecem menores quando estão mais longe (perspectiva). A distância entre duas paredes ou dois trilhos encolhe do mesmo jeito, por isso linhas paralelas que se afastam de você (linhas de fuga) vão se aproximando na foto. Se você as prolonga, elas se encontram em um ponto (o ponto de fuga).
 
 [[street]]
 

@@ -1,5 +1,5 @@
 {
-	"_source": "aae1f835f7d7",
+	"_source": "bb1ff0f007dd",
 	"title": "色彩空间与位深",
 	"summary": "色彩空间决定文件能描述哪些颜色，位深决定这些颜色之间的级差有多细。忽略色彩空间的软件，会显示出别的颜色。",
 	"figures.flower.before.label": "网站原样",

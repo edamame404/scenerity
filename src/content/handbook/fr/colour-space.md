@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce qu’un espace colorimétrique ?
 
 Un fichier photo enregistre chaque couleur sous la forme de trois nombres : rouge, vert et bleu. L’espace colorimétrique dit à quelles couleurs réelles ces nombres correspondent. C’est un peu comme une boîte de peinture : une boîte plus grande contient des couleurs plus vives.
 

@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono RAW, JPEG e HEIF
 
 Dopo lo scatto, la fotocamera può conservare l’immagine in diversi tipi di file.
 

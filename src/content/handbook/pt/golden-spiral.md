@@ -1,8 +1,8 @@
-## O que é
+## O que é a espiral áurea
 
 Uma espiral dá voltas em torno de um ponto e vai se abrindo. A espiral áurea cresce sempre do mesmo jeito: a cada quarto de volta, a largura dela é multiplicada por cerca de 1,618. Esse número se chama proporção áurea.
 
-Os programas de edição costumam desenhá-la com quartos de círculo dentro de quadrados, como aqui. Essa versão é quase igual à curva exata. O centro fica no mesmo lugar.
+Os programas de edição costumam desenhá-la com quartos de círculo dentro de quadrados, como aqui. Essa versão, muitas vezes chamada de espiral de Fibonacci, é quase igual à curva exata. O centro fica no mesmo lugar.
 
 Como forma de organizar uma foto, ela sugere duas coisas: o assunto fica perto do centro da espiral, e outras linhas da cena acompanham a curva em direção a ele.
 

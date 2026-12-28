@@ -1,8 +1,8 @@
-## Qué es
+## Qué es la fotografía macro
 
-Te acercas tanto que una cosa pequeña ocupa gran parte del encuadre: una flor, un insecto, un anillo. Todo objetivo tiene una distancia mínima a la que todavía puede enfocar. Más cerca, la foto sigue desenfocada por mucho que gires el anillo de enfoque.
+Te acercas tanto que una cosa pequeña, como una flor, un insecto o un anillo, ocupa gran parte del encuadre (fotografía de aproximación). Todo objetivo tiene una distancia mínima a la que todavía puede enfocar. Más cerca, la foto sigue desenfocada por mucho que gires el anillo de enfoque.
 
-El tamaño con que se registra una cosa se puede escribir con un número (ampliación). A 1:1, o tamaño natural, un escarabajo de 1 centímetro de largo ocupa también 1 centímetro en el sensor. Para estos tamaños se suele usar la palabra macro. El zoom con que se fotografió la libélula de más abajo llega a 0,15 del tamaño natural, y un objetivo macro llega a 1:1.
+El tamaño con que se registra una cosa se puede escribir con un número (ampliación). A 1:1, o tamaño natural, un escarabajo de 1 centímetro de largo ocupa también 1 centímetro en el sensor. Para estos tamaños se suele hablar de macrofotografía. El zoom con que se fotografió la libélula de más abajo llega a 0,15 del tamaño natural, y un objetivo macro llega a 1:1.
 
 [[pods]]
 

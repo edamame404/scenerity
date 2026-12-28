@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è l’ISO
 
 La fotocamera raccoglie la luce e poi decide quanto renderla chiara nella foto. L’ISO è il numero che indica questa scelta. Con la stessa luce, ISO 200 dà un file due volte più chiaro di ISO 100, e ISO 400 raddoppia ancora. Ogni raddoppio è uno stop.
 
@@ -31,8 +31,8 @@ Sulla Fujifilm X-T3, quando si raggiungono tutti e due i limiti e la foto sarebb
 
 ## Che cosa costa
 
-- Un valore alto costa la pulizia delle ombre e parte del margine nelle zone chiare.
-- Un valore basso costa luce. In una stanza poco illuminata può voler dire un [tempo più lungo](handbook:shutter-speed) e una foto mossa.
+- Con un valore alto le ombre sono meno pulite e si perde parte del margine nelle zone chiare.
+- Un valore basso costa luce. In una stanza poco illuminata può voler dire un [tempo di scatto più lungo](handbook:shutter-speed) e una foto mossa.
 - I valori bassi estesi riducono l’intervallo tra scuro e chiaro sulla Fujifilm X-T3 e sulla OM System OM-1 Mark II. Il manuale Fujifilm avverte che con quelli alti estesi può comparire un disturbo a chiazze.
 - [Togliere il disturbo](handbook:noise-reduction-and-grain) in seguito toglie anche una parte dei dettagli fini.
 

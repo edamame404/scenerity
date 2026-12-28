@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce qu’un point de fuite ?
 
-Plus les choses sont loin, plus elles paraissent petites (perspective). L’écart entre deux murs ou deux rails rétrécit de la même façon : sur une photo, des lignes parallèles qui s’éloignent de vous se rapprochent donc l’une de l’autre. Si on les prolonge, elles se rejoignent en un point (le point de fuite).
+Plus les choses sont loin, plus elles paraissent petites (perspective). L’écart entre deux murs ou deux rails rétrécit de la même façon : sur une photo, des lignes parallèles qui s’éloignent de vous (lignes de fuite) se rapprochent donc l’une de l’autre. Si on les prolonge, elles se rejoignent en un point (le point de fuite).
 
 [[street]]
 
@@ -28,7 +28,7 @@ Chaque direction qui s’éloigne de vous a son propre point de rencontre.
 
 ## Des lignes qui partent d’un point
 
-On peut suivre les mêmes lignes dans l’autre sens, du point de rencontre vers les bords de l’image. Le point lui-même peut être hors de la photo. Les feuilles d’une couronne de palmier partent vraiment d’un même endroit. Ici, les barreaux sont parallèles, et c’est seulement sur la photo qu’ils s’écartent.
+On peut suivre les mêmes lignes dans l’autre sens, du point de rencontre vers les bords de l’image. Le point lui-même peut être hors de la photo. Les feuilles d’une couronne de palmier partent vraiment d’un même endroit. Les barreaux de la photo ci-dessous, eux, sont parallèles, et c’est seulement sur l’image qu’ils s’écartent.
 
 [[tower]]
 

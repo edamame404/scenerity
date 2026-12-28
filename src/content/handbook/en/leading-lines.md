@@ -1,4 +1,4 @@
-## What it is
+## What are leading lines?
 
 A leading line is something long in the scene that runs towards the subject. It can be a path, a railing, a wall, a shadow or the edge of the water. It usually starts near an edge of the frame. It can be straight or bent.
 

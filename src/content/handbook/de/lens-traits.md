@@ -1,6 +1,6 @@
-## Was das ist
+## Was sind Abbildungsfehler?
 
-Ein Objektiv hinterlässt auf einem Bild eigene Spuren.
+Ein Objektiv hinterlässt auf einem Bild eigene Spuren. Viele davon nennt man Abbildungsfehler.
 
 **Dunkle Ecken** (Vignettierung). An den Bildrändern kommt weniger Licht an als in der Mitte.
 
@@ -33,7 +33,7 @@ Ein Objektiv hinterlässt auf einem Bild eigene Spuren.
 - Aufgehellte Ecken können mehr Rauschen zeigen, davor warnen drei Hersteller.
 - Werden gebogene Linien begradigt, fällt etwas vom Rand weg, und es sind etwas weniger Einzelheiten zu sehen, schreibt Canon. Die Korrektur der Beugung kann Rauschen hinzufügen.
 - Ein Schleier aus Streulicht senkt den Kontrast und lässt Farben verblassen. Einzelheiten darunter sind später unter Umständen schwer zurückzuholen.
-- Ohne Korrektur bleiben dunkle Ecken dunkel. Manche Fotografen wollen sie haben und [fügen sie sogar nachträglich hinzu](handbook:blur-and-vignette).
+- Ohne Korrektur bleiben dunkle Ecken dunkel. Manche Fotografen wollen sie haben und fügen sogar nachträglich [eine Vignette](handbook:blur-and-vignette) hinzu.
 
 ## Was darüber bekannt ist
 

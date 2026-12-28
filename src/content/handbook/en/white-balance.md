@@ -1,4 +1,4 @@
-## What it is
+## What is white balance?
 
 Light has a colour. An old-style light bulb gives orange light, and open shade on a sunny day is bluish. You rarely notice, because your eyes adapt and white paper keeps looking white.
 
@@ -17,7 +17,7 @@ A camera has to be told, or it has to guess. White balance names the light that 
 - Shade adds more warmth.
 - Tungsten or Incandescent, for old-style bulbs, adds blue.
 
-A preset also works in light it was not made for. In sunlight, Shade makes a photo look golden and Tungsten makes it look blue. You can also set the light [as a number](handbook:kelvin-and-tint) or [measure it](handbook:custom-white-balance) with a grey or white card.
+A preset also works in light it was not made for. In sunlight, Shade makes a photo look golden and Tungsten makes it look blue. You can also set the light [as a number in kelvin](handbook:kelvin-and-tint) or [measure it with a grey or white card](handbook:custom-white-balance).
 
 ## Keeping warm light
 
@@ -31,9 +31,9 @@ In automatic mode, photos of the same place may differ in colour. A preset or a 
 
 ## What it costs
 
-- One setting fits one light. With a lamp and a window [in the same frame](handbook:mixed-light), at least one of them can keep a cast.
+- One setting fits one light. With [a lamp and a window in the same frame](handbook:mixed-light), at least one of them can keep a cast.
 - A fixed setting stays when you walk from the street into a room.
-- The colour can be [changed later](handbook:white-balance-in-editing). A RAW file leaves this choice open, and a JPEG allows less.
+- The colour can be [changed later in editing](handbook:white-balance-in-editing). A RAW file leaves this choice open, and a JPEG allows less.
 
 ## What studies found
 

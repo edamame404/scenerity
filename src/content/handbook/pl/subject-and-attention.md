@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest główny motyw i co przyciąga wzrok
 
 To, o czym jest zdjęcie, nazywa się głównym motywem i decyduje o tym fotograf. Uwaga to miejsca, na które ludzie patrzą, a na to ma już wpływ także sam obraz.
 

@@ -1,4 +1,4 @@
-## O que é
+## O que são high key e low key
 
 Esqueça por um momento as coisas que estão na foto e olhe só para o quanto cada parte é clara. As áreas escuras se juntam em formas escuras, as claras em formas claras. Um casaco preto na frente de uma parede preta vira uma forma só. Um cisne branco em água escura continua separado.
 

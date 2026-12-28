@@ -1,10 +1,10 @@
-## Co to jest
+## Co to jest długie naświetlanie
 
 Aparat zbiera światło przez sekundy lub minuty, a wszystko, co się w tym czasie porusza, rysuje się samo na sobie. Woda staje się gładka, światła samochodów zamieniają się w linie, a człowieka, który przejdzie przez kadr, może w ogóle nie być widać. To, co stoi nieruchomo, pozostaje wyraźne.
 
 [[moving]]
 
-W wielu aparatach można ustawić czas do około 30 sekund. Do dłuższych czasów służą dwa ustawienia. W trybie **Bulb** (B) migawka jest otwarta, dopóki trzymasz przycisk. W trybie **Time** (T) w niektórych aparatach jedno naciśnięcie ją otwiera, a drugie zamyka. W innych T pozwala wybrać długi czas pokrętłem.
+W wielu aparatach można ustawić czas naświetlania do około 30 sekund. Do dłuższych czasów służą dwa ustawienia. W trybie **Bulb** (B) migawka jest otwarta, dopóki trzymasz przycisk. W trybie **Time** (T) w niektórych aparatach jedno naciśnięcie ją otwiera, a drugie zamyka. W innych T pozwala wybrać długi czas pokrętłem.
 
 ## Co się zmienia wraz z czasem
 

@@ -1,4 +1,4 @@
-## What it is
+## What is symmetry in a photo?
 
 Fold a picture in half in your mind. If the two halves match, it has mirror symmetry. The fold line is called the axis. In a building it is usually upright. With still water it lies level, where things meet their reflection.
 

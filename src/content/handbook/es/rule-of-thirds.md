@@ -1,4 +1,4 @@
-## Qué es
+## Qué es la regla de los tercios
 
 Imagina dos líneas que cruzan la foto de lado a lado y otras dos de arriba abajo, a distancias iguales. Dividen el encuadre en nueve partes idénticas. La regla de los tercios propone colocar el motivo sobre una de esas líneas o en uno de los cuatro cruces (a menudo llamados puntos fuertes). El horizonte puede ir en la línea de arriba o en la de abajo.
 

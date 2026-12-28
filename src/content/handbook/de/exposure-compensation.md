@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist die Belichtungskorrektur?
 
 Die Kamera [misst das Licht](handbook:metering) und plant, wie hell das Foto wird. Mit der Belichtungskorrektur sagen Sie ihr „heller als das“ oder „dunkler als das“. Sie ist ein Rad oder eine Taste mit Plus und Minus. Auf einem iPhone ist es die kleine Sonne neben dem Fokusrahmen.
 

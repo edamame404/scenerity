@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce qu’une ligne directrice ?
 
-Une ligne directrice est quelque chose de long, dans la scène, qui va vers le sujet. Ce peut être un chemin, une rambarde, un mur, une ombre ou le bord de l’eau. Elle part en général d’un endroit proche du bord de l’image. Elle peut être droite ou courbe.
+C’est quelque chose de long, dans la scène, qui va vers le sujet, par exemple un chemin, une rambarde, un mur, une ombre ou le bord de l’eau. Une ligne directrice part en général d’un endroit proche du bord de l’image. Elle peut être droite ou courbe.
 
 [[canal]]
 

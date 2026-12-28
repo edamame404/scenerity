@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono il contrasto e la curva di viraggio
 
 Il contrasto è la distanza tra i toni chiari e quelli scuri di una foto. Un cursore del contrasto cambia questa distanza dappertutto in una volta. Una curva (curva di viraggio) ti lascia scegliere quali toni spostare.
 

@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest symetria dynamiczna i złoty trójkąt
 
 Poprowadź linię z jednego rogu zdjęcia do przeciwległego. To przekątna kadru. Kadr ma dwie. Niektórzy nauczyciele tę z lewego dolnego rogu do prawego górnego nazywają barokową (baroque diagonal), a tę z lewego górnego do prawego dolnego sinister diagonal (od łacińskiego słowa oznaczającego „lewy”).
 

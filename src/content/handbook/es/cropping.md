@@ -1,6 +1,6 @@
-## Qué es
+## Qué es recortar una foto
 
-Recortar es quitar las partes exteriores de una foto ya hecha. Dibujas un marco dentro de la imagen y solo se queda lo que hay en su interior.
+Recortar (o reencuadrar) es quitar las partes exteriores de una foto ya hecha. Dibujas un marco dentro de la imagen y solo se queda lo que hay en su interior.
 
 El marco se puede mover, hacer más pequeño o cambiar de forma.
 
@@ -18,7 +18,7 @@ El marco se puede mover, hacer más pequeño o cambiar de forma.
 
 ## A mano o con un formato fijo
 
-Con un marco libre, cada lado se mueve por separado. Con un [formato](handbook:aspect-ratio) fijo, como 3:2 o 1:1, los lados se mueven a la vez. Muchos programas dibujan una cuadrícula dentro del marco, a menudo con líneas en los [tercios](handbook:rule-of-thirds). Una forma pausada de mirar es mover un lado cada vez y fijarse en qué llega [al borde](handbook:edges).
+Con un marco libre, cada lado se mueve por separado. Con un [formato de encuadre](handbook:aspect-ratio) fijo, como 3:2 o 1:1, los lados se mueven a la vez. Muchos programas dibujan una cuadrícula dentro del marco, a menudo la de la [regla de los tercios](handbook:rule-of-thirds). Una forma pausada de mirar es mover un lado cada vez y fijarse en qué llega [al borde del encuadre](handbook:edges).
 
 ## Lo que cuesta
 

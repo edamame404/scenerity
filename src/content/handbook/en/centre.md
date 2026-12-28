@@ -1,6 +1,6 @@
-## What it is
+## What is centred composition?
 
-Draw one line down the middle of the photo and one across it. The point where they cross is the centre. A subject can sit right on this point, or on just one of the two lines. Both are often called centring.
+Draw one line down the middle of the photo and one across it. The point where they cross is the centre. A subject can sit right on this point, or on just one of the two lines. Both are often called centred composition.
 
 [[angel]]
 
@@ -33,7 +33,7 @@ A test from 2023 used photos of one thing on a plain or textured background, cro
 
 Another team measured animals in the prints of Thomas Bewick, the paintings of George Stubbs and a 13th-century book of beasts. Taken together, the animals were not shifted to the left or to the right. There was a little more space in front of them than behind, mostly for animals facing left.
 
-The eyes go to the middle too. In [a study with 1003 photos](handbook:subject-and-attention), 40 percent of the places where 15 people rested their eyes lay in the central 11 percent of the picture. The authors name two possible reasons: viewers sit facing the middle of the screen, and photographers often put the interesting thing there.
+The eyes go to the middle too. In [a study of where people look](handbook:subject-and-attention) in 1003 photos, 40 percent of the places where 15 people rested their eyes lay in the central 11 percent of the picture. The authors name two possible reasons: viewers sit facing the middle of the screen, and photographers often put the interesting thing there.
 
 ## Things to try
 

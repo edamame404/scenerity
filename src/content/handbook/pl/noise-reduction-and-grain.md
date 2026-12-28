@@ -1,8 +1,8 @@
-## Co to jest
+## Co to jest szum i ziarno na zdjęciu
 
 Drobne kropki, których nie było w scenie, na zdjęciu cyfrowym nazywają się szumem, a na kliszy ziarnem. Na zdjęciach cyfrowych widać je najbardziej wtedy, gdy było mało światła, co wyjaśnia artykuł o [ISO](handbook:iso).
 
-Są dwa rodzaje szumu i programy często mają osobny suwak dla każdego:
+Są dwa rodzaje szumu, a do odszumiania programy często mają osobny suwak dla każdego z nich:
 
 - **Szum jasności** (luminancji): jaśniejsze i ciemniejsze kropki. Przypomina trochę ziarno kliszy.
 - **Szum koloru** (chrominancji): zielone, fioletowe lub czerwone plamy, najłatwiejsze do zauważenia w ciemnych, gładkich miejscach.

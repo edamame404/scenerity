@@ -1,4 +1,4 @@
-## What it is
+## What are noise and grain?
 
 Fine specks that were not in the scene are called noise in a digital photo and grain on film. In digital photos they show most when there was little light, as the article on [ISO](handbook:iso) explains.
 

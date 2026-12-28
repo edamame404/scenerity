@@ -1,6 +1,6 @@
-## Ce que c’est
+## Que sont la plongée et la contre-plongée ?
 
-La hauteur, c’est l’endroit où se trouve l’appareil : près du sol, à la taille, au-dessus de votre tête. L’angle, c’est la direction dans laquelle il est tourné : vers le haut, à l’horizontale ou vers le bas. Un appareil posé au sol peut quand même regarder droit devant lui.
+La hauteur, c’est l’endroit où se trouve l’appareil : près du sol, à la taille, au-dessus de votre tête. L’angle de prise de vue, c’est la direction dans laquelle il est tourné : vers le haut, à l’horizontale ou vers le bas. Un appareil posé au sol peut quand même regarder droit devant lui.
 
 Les noms courants partent du sujet :
 
@@ -32,7 +32,7 @@ Les noms courants partent du sujet :
 
 - Un point de vue bas peut cacher ce qui se trouve entre le proche et le lointain, et faire entrer un ciel clair, qui peut demander une autre [exposition](handbook:exposure).
 - En vue de dessus, votre ombre peut tomber dans le cadre.
-- Près du sol, il est plus difficile de voir l’écran et de garder l’appareil [de niveau](handbook:level-and-tilt).
+- Près du sol, il est plus difficile de voir l’écran et de [garder l’appareil de niveau](handbook:level-and-tilt).
 
 ## Ce que les études ont trouvé
 

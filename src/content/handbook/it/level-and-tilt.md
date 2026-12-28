@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è un orizzonte storto
 
-Tieni la fotocamera e girala come un volante. Quella rotazione è l’inclinazione della foto (rollio). A zero gradi, un mare calmo corre esattamente parallelo al bordo dell’inquadratura. Se inclini la fotocamera, il mare pende dall’altra parte.
+Tieni la fotocamera e girala come un volante. Quella rotazione è l’inclinazione della foto (rollio). A zero gradi, un mare calmo corre esattamente parallelo al bordo dell’inquadratura. Se inclini la fotocamera, il mare pende dall’altra parte (orizzonte storto).
 
 [[turn]]
 

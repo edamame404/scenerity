@@ -1,6 +1,6 @@
-## O que é
+## O que é a temperatura de cor
 
-A cor da luz pode ser indicada por um número, em kelvin (K). Números baixos correspondem a uma luz alaranjada, como a de uma lâmpada das antigas, com cerca de 3000 K. Números altos correspondem a uma luz azulada, como a da sombra, com 7000 ou 8000 K.
+A cor da luz (temperatura de cor) pode ser indicada por um número, em kelvin (K). Números baixos correspondem a uma luz alaranjada, como a de uma lâmpada das antigas, com cerca de 3000 K. Números altos correspondem a uma luz azulada, como a da sombra, com 7000 ou 8000 K.
 
 No menu de [balanço de brancos](handbook:white-balance), esse número diz à câmera qual luz deve parecer branca. Muitas câmeras oferecem de cerca de 2500 a 10.000 K.
 

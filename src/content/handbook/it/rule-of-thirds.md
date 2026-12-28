@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la regola dei terzi
 
 Immagina due linee che attraversano la foto in orizzontale e due in verticale, a distanze uguali. Dividono l’inquadratura in nove parti identiche. La regola dei terzi suggerisce di mettere il soggetto su una di queste linee, o in uno dei quattro punti in cui si incrociano (spesso chiamati punti di forza). Un orizzonte può stare sulla linea in alto o su quella in basso.
 

@@ -1,8 +1,8 @@
-## O que é
+## O que é o histograma
 
 Imagine separar todos os pontinhos de uma foto (os pixels) pelo quanto são claros. Os pretos vão para a esquerda, os brancos para a direita, e o resto fica entre eles. Onde há muitos pixels, a pilha é alta. Esse gráfico é o histograma. Muitas câmeras o mostram na tela, e a maioria dos programas de edição também.
 
-Ele diz quanto da foto tem cada tom. Não diz em que lugar da foto esses pixels estão.
+Ao ler o histograma, você vê quanto da foto tem cada tom. Ele não diz em que lugar da foto esses pixels estão.
 
 [[tree]]
 

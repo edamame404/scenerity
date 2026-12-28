@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce qu’un horizon penché ?
 
-Tenez un appareil photo et tournez-le comme un volant. Cette rotation est l’inclinaison de la photo (roulis). À zéro degré, une mer calme est exactement parallèle au bord de l’image. Si l’on penche l’appareil, la mer penche dans l’autre sens.
+Tenez un appareil photo et tournez-le comme un volant. Cette rotation est l’inclinaison de la photo (roulis). À zéro degré, une mer calme est exactement parallèle au bord de l’image. Si l’on penche l’appareil, l’horizon penche dans l’autre sens.
 
 [[turn]]
 

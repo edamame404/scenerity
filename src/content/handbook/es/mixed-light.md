@@ -1,8 +1,8 @@
-## Qué es
+## Qué es la luz mixta
 
 Imagina que estás en una habitación al anochecer, con una lámpara encendida y algo de luz azul todavía en la ventana. Una hoja de papel te parece blanca en los dos sitios. En una foto puede salir naranja junto a la lámpara y azul junto a la ventana.
 
-El [balance de blancos](handbook:white-balance) le dice a la cámara qué color de luz debe tratar como blanco, y un solo ajuste vale para todo el encuadre. Cuando se juntan dos tipos de luz (luz mezclada), al menos uno de ellos conserva un tinte.
+El [balance de blancos](handbook:white-balance) le dice a la cámara qué color de luz debe tratar como blanco, y un solo ajuste vale para todo el encuadre. Cuando se juntan dos tipos de luz (luz mixta), al menos uno de ellos conserva un tinte.
 
 [[door]]
 
@@ -29,7 +29,7 @@ Algunas lámparas dan casi un solo color. Bajo una farola antigua de sodio de ba
 - **Quitar una.** Apaga la lámpara o corre la cortina.
 - **Moverse.** Acerca el motivo a una de las luces, para que la otra aporte menos.
 - **Dar color al flash.** El ajuste para flash de Nikon corresponde a unos 5400 kelvin, y el de las bombillas domésticas (incandescente), a unos 3000. Una lámina naranja sobre el [flash](handbook:flash) (gel) acerca su color al de la lámpara.
-- **Editar las zonas por separado.** Algunos programas de edición, entre ellos darktable, pueden ajustar el balance de blancos de una sola [zona seleccionada](handbook:local-edits).
+- **Editar las zonas por separado.** Algunos programas de edición, entre ellos darktable, pueden ajustar el balance de blancos de una sola [zona seleccionada con una máscara](handbook:local-edits).
 
 ## Lo que cuesta
 

@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è il bilanciamento del bianco
 
 La luce ha un colore. Una lampadina di vecchio tipo dà una luce arancione, e l’ombra all’aperto in una giornata di sole è bluastra. Te ne accorgi di rado, perché gli occhi si adattano e un foglio bianco continua a sembrare bianco.
 
@@ -17,7 +17,7 @@ Alla fotocamera bisogna dirlo, oppure deve indovinare. Il bilanciamento del bian
 - Ombra la rende ancora più calda.
 - Tungsteno o Incandescenza, per le lampadine di vecchio tipo, aggiunge blu.
 
-Un’impostazione pronta funziona anche in una luce per cui non è stata pensata. Al sole, Ombra fa sembrare la foto dorata e Tungsteno la fa sembrare blu. Puoi anche indicare la luce [con un numero](handbook:kelvin-and-tint), oppure [misurarla](handbook:custom-white-balance) con un cartoncino grigio o bianco.
+Un’impostazione pronta funziona anche in una luce per cui non è stata pensata. Al sole, Ombra fa sembrare la foto dorata e Tungsteno la fa sembrare blu. Puoi anche indicare la luce [con un numero in kelvin](handbook:kelvin-and-tint), oppure [misurarla con un cartoncino grigio o bianco](handbook:custom-white-balance).
 
 ## Conservare la luce calda
 
@@ -31,9 +31,9 @@ In modalità automatica, le foto dello stesso posto possono avere colori diversi
 
 ## Che cosa costa
 
-- Un’impostazione va bene per una sola luce. Con una lampada e una finestra [nella stessa inquadratura](handbook:mixed-light), almeno una delle due può conservare una dominante.
+- Un’impostazione va bene per una sola luce. Con [una lampada e una finestra nella stessa inquadratura](handbook:mixed-light), almeno una delle due può conservare una dominante.
 - Un’impostazione fissa resta la stessa quando passi dalla strada a una stanza.
-- Il colore si può [cambiare più tardi](handbook:white-balance-in-editing). Un file RAW lascia aperta questa scelta, un JPEG permette meno.
+- Il colore si può [cambiare dopo lo scatto](handbook:white-balance-in-editing). Un file RAW lascia aperta questa scelta, un JPEG permette meno.
 
 ## Che cosa è emerso dagli studi
 

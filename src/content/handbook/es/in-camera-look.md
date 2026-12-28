@@ -1,4 +1,4 @@
-## Qué es
+## Qué son los ajustes JPEG de la cámara
 
 Cuando una cámara guarda un JPEG, ya ha editado la imagen. Ajusta el contraste, refuerza los bordes y borra las motas. Muchas veces puedes subir o bajar todo esto en el menú, a veces dentro de un [estilo de imagen](handbook:picture-styles).
 

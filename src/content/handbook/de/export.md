@@ -1,6 +1,6 @@
-## Was das ist
+## Was heißt es, ein Foto zu exportieren?
 
-Wenn Sie mit der Bearbeitung fertig sind, schreibt das Programm eine neue Datei, die andere ansehen können (Export). Sie wählen, wie viele Pixel sie hat, wie stark sie komprimiert wird und welchen Dateityp sie bekommt. Von einem Foto kann es eine kleine Kopie für eine Nachricht und eine große für Papier geben.
+Wenn Sie ein fertig bearbeitetes Foto exportieren, schreibt das Programm eine neue Datei, die andere ansehen können. Sie wählen, wie viele Pixel sie hat, wie stark sie komprimiert wird und welchen Dateityp sie bekommt. Von einem Foto kann es eine kleine Kopie für eine Nachricht und eine große für Papier geben.
 
 ## Was sich ändert, wenn man es verändert
 
@@ -26,7 +26,7 @@ Dieselbe Zahl ergibt bei verschiedenen Fotos verschieden große Dateien.
 
 ## Größe auf Papier
 
-Pixel pro Zoll (ppi, oft dpi genannt) verbinden die Größe auf Papier mit der Zahl der Pixel. Teilen Sie die Pixel durch diese Zahl, erhalten Sie die Größe in Zoll. Ein 3000 Pixel breites Foto ergibt bei 300 pro Zoll 10 Zoll, etwa 25 cm. Bei 150 sind es 20 Zoll, etwa 51 cm.
+Die Auflösung in Pixeln pro Zoll (ppi, oft dpi genannt) verbindet die Größe auf Papier mit der Zahl der Pixel. Teilen Sie die Pixel durch die Auflösung, erhalten Sie die Größe in Zoll. Ein 3000 Pixel breites Foto ergibt bei 300 pro Zoll 10 Zoll, etwa 25 cm. Bei 150 sind es 20 Zoll, etwa 51 cm.
 
 Wird nur diese Zahl in der Datei geändert, kommen keine Pixel hinzu und es gehen keine verloren. Ein großer Abzug an der Wand wird aus größerer Entfernung betrachtet und kommt deshalb mit weniger Pixeln pro Zoll aus als ein kleiner in der Hand.
 
@@ -42,7 +42,7 @@ Ein Bildschirm leuchtet selbst, Papier wirft Licht nur zurück. Ist der Bildschi
 
 - Einzelheiten, die in einer kleinen oder stark komprimierten Kopie verloren gegangen sind, kommen beim Vergrößern nicht zurück.
 - Mit jedem erneuten Speichern kann ein JPEG noch etwas mehr verlieren. Eine große Datei braucht länger zum Senden und zum Öffnen.
-- Der Aufnahmeort kann [in der Datei](handbook:photo-data) mitreisen. Ein iPhone gibt ihn beim Teilen eines Fotos mit weiter, wenn Sie nicht unter „Optionen“ den Standort ausschalten.
+- Der Aufnahmeort kann in den [Exif-Daten](handbook:photo-data) der Datei mitreisen. Ein iPhone gibt ihn beim Teilen eines Fotos mit weiter, wenn Sie nicht unter „Optionen“ den Standort ausschalten.
 
 ## Was Studien ergeben haben
 

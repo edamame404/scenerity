@@ -1,4 +1,4 @@
-## Was das ist
+## Was sind die JPEG-Einstellungen der Kamera?
 
 Wenn eine Kamera ein JPEG speichert, hat sie das Bild schon bearbeitet. Sie legt den Kontrast fest, schärft die Kanten und entfernt feine Sprenkel. Oft lässt sich das im Menü verstärken oder abschwächen, manchmal innerhalb eines [Bildstils](handbook:picture-styles).
 

@@ -1,8 +1,8 @@
-## Ce que c’est
+## Qu’est-ce que le triangle d’exposition ?
 
 Un appareil photo recueille la lumière un peu comme un seau recueille la pluie. La quantité qui entre dépend de la force de la pluie, de la largeur de l’ouverture et du temps pendant lequel elle reste ouverte. L’exposition est la quantité de lumière que reçoit la photo.
 
-Pour une même scène, trois réglages décident de la luminosité de l’image :
+Pour une même scène, trois réglages décident de la luminosité de l’image (triangle d’exposition) :
 
 - [L’ouverture](handbook:aperture) : la largeur du trou qui laisse passer la lumière dans l’objectif.
 - [La vitesse d’obturation](handbook:shutter-speed) : le temps pendant lequel la lumière entre.

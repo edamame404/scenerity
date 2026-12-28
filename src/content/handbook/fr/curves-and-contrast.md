@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la courbe des tonalités ?
 
 Le contraste est l’écart entre les tons clairs et les tons sombres d’une photo. Un curseur de contraste modifie cet écart partout à la fois. Une courbe (courbe des tonalités) permet de choisir les tons qui se déplacent.
 
@@ -10,7 +10,7 @@ Imaginez un graphique carré. Le long du bas se trouvent les tons tels qu’ils 
 
 **Une partie plus raide** éloigne les uns des autres les tons qui s’y trouvent, et leur contraste augmente. **Une partie plus plate** les rapproche. Entre les deux mêmes coins, une ligne plus raide à un endroit est forcément plus plate à un autre.
 
-**Une forme en S** est raide au milieu et plate aux deux bouts. Les tons moyens gagnent du contraste, les plus sombres et les plus clairs en perdent.
+**Une courbe en S** est raide au milieu et plate aux deux bouts. Les tons moyens gagnent du contraste, les plus sombres et les plus clairs en perdent.
 
 **Monter ou baisser le milieu** rend la photo plus claire ou plus sombre, alors que le noir et le blanc peuvent rester en place.
 

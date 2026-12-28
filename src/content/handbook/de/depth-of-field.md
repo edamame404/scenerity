@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist die Schärfentiefe?
 
-Ein Objektiv kann immer nur auf eine Entfernung scharf stellen. Was ein wenig näher oder weiter weg ist, wirkt noch scharf genug und wird dann langsam unscharf. Der Bereich, der scharf wirkt, von seinem nahen bis zu seinem fernen Ende, ist die Schärfentiefe.
+Ein Objektiv kann immer nur auf eine Entfernung scharf stellen. Was ein wenig näher oder weiter weg ist, wirkt noch scharf genug und wird dann langsam unscharf. Der Bereich, der scharf wirkt, von seinem nahen bis zu seinem fernen Ende, ist die Schärfentiefe, oft auch Tiefenschärfe genannt.
 
 Eine feste Grenze hat er nicht. Die Schärfe nimmt allmählich ab, und wo „scharf“ aufhört, hängt davon ab, wie groß das Foto ist und wie genau Sie hinsehen.
 

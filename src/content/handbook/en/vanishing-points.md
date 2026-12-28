@@ -1,4 +1,4 @@
-## What it is
+## What is a vanishing point?
 
 Things look smaller when they are farther away (perspective). The gap between two walls or two rails shrinks in the same way, so parallel lines that run away from you come closer together in a photo. If you extend them, they meet at one point (the vanishing point).
 
@@ -6,7 +6,7 @@ Things look smaller when they are farther away (perspective). The gap between tw
 
 ## One, two or three points
 
-Each direction that runs away from you has its own meeting point.
+Each direction that runs away from you has its own meeting point, so people speak of one-point, two-point and three-point perspective.
 
 **One.** You look straight along a street or a corridor. The lines that run away from you meet, and those that run straight across stay parallel.
 

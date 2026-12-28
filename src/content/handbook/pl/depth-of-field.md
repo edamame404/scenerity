@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest głębia ostrości
 
 Obiektyw może ustawić ostrość tylko na jedną odległość naraz. Rzeczy trochę bliższe lub dalsze wciąż wyglądają dość ostro, a potem powoli robią się miękkie. Ta część, która wygląda ostro, od bliższego końca do dalszego, to głębia ostrości.
 

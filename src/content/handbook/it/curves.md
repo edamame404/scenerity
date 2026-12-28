@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono le linee curve
 
 Una curva è una linea che cambia direzione a poco a poco, senza spigoli. Può essere una riva o una strada.
 

@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è il punto di fuga
 
-Le cose sembrano più piccole quando sono più lontane (prospettiva). Allo stesso modo si restringe lo spazio tra due muri o due rotaie, perciò nella foto le linee parallele che si allontanano da te si avvicinano tra loro. Se le prolunghi, si incontrano in un punto (punto di fuga).
+Le cose sembrano più piccole quando sono più lontane (prospettiva). Allo stesso modo si restringe lo spazio tra due muri o due rotaie, perciò nella foto le linee parallele che si allontanano da te (linee di fuga) si avvicinano tra loro. Se le prolunghi, si incontrano in un punto (punto di fuga).
 
 [[street]]
 
@@ -8,7 +8,7 @@ Le cose sembrano più piccole quando sono più lontane (prospettiva). Allo stess
 
 Ogni direzione che si allontana da te ha un suo punto d’incontro.
 
-**Uno.** Guardi dritto lungo una strada o un corridoio. Le linee che si allontanano da te si incontrano, e quelle che ti passano davanti da un lato all’altro restano parallele.
+**Uno.** Guardi dritto lungo una strada o un corridoio. Le linee che si allontanano da te si incontrano, e quelle che ti passano davanti da un lato all’altro restano parallele (prospettiva centrale).
 
 **Due.** Guardi un edificio di spigolo. Le linee di ogni muro si incontrano in un punto loro, spesso molto fuori dall’inquadratura.
 

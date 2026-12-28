@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono le linee guida
 
 Una linea guida è qualcosa di lungo, nella scena, che va verso il soggetto. Può essere un sentiero, una ringhiera, un muro, un’ombra o il bordo dell’acqua. Di solito comincia vicino a un bordo dell’inquadratura. Può essere dritta o curva.
 

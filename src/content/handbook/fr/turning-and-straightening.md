@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que redresser une photo ?
 
-À l’écran, on peut faire tourner de quelques degrés une photo déjà prise (rotation). Quand le but est de rendre une ligne horizontale ou verticale, on parle de redresser la photo.
+À l’écran, on peut faire tourner de quelques degrés une photo déjà prise (rotation). Quand elle est penchée et que le but est de rendre une ligne horizontale ou verticale, on parle de redresser la photo.
 
 Beaucoup de logiciels ont un curseur pour l’angle. Certains permettent aussi de tracer un trait le long de quelque chose qui était horizontal ou vertical en réalité, comme un cadre de fenêtre, et calculent l’angle eux-mêmes. C’est le cas de NX Studio, de Nikon, et du logiciel gratuit darktable.
 

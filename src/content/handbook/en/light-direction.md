@@ -1,6 +1,6 @@
-## What it is
+## What are lighting angles?
 
-Light reaches a thing from somewhere: from your side, from the left or right, from above, or from behind the thing. Shadows point away from the light. If the shadow falls towards you, the light is in front of you. If it hides behind the thing, the light is at your back.
+The lighting angle is the direction from which light reaches a thing: from your side, from the left or right, from above, or from behind the thing. Shadows point away from the light. If the shadow falls towards you, the light is in front of you. If it hides behind the thing, the light is at your back.
 
 [[sides]]
 

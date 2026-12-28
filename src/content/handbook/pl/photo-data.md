@@ -1,6 +1,6 @@
-## Co to jest
+## Co to są metadane zdjęcia
 
-Razem z obrazem aparat zapisuje w pliku informacje o nim (metadane, a część, którą wypełnia aparat, to Exif). Mogą to być czas naświetlania, przysłona, ISO, ogniskowa, aparat, obiektyw, data i godzina. Jest też pole na miejsce, nazwisko autora i wiersz o prawach autorskich.
+Razem z obrazem aparat zapisuje w pliku informacje o nim (metadane, a część, którą wypełnia aparat, to dane EXIF). Mogą to być czas naświetlania, przysłona, ISO, ogniskowa, aparat, obiektyw, data i godzina. Jest też pole na miejsce, nazwisko autora i wiersz o prawach autorskich.
 
 Producenci dodają własne zapisy, na przykład o tym, jaki [wygląd zdjęcia](handbook:in-camera-look) wybrano w aparacie.
 

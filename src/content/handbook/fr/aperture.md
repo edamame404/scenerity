@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que l’ouverture en photo ?
 
 Dans la plupart des objectifs, il y a un trou que l’on peut agrandir ou réduire. C’est l’ouverture. De fines lamelles se referment autour d’elle (le diaphragme).
 

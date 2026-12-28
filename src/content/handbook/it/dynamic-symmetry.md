@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la simmetria dinamica
 
 Traccia una linea da un angolo della foto a quello opposto. È la diagonale dell’inquadratura. Ogni inquadratura ne ha due. Alcuni insegnanti chiamano diagonale barocca (baroque) quella che va dal basso a sinistra all’alto a destra, e diagonale sinistra (sinister, dalla parola latina per «sinistra») quella che va dall’alto a sinistra al basso a destra.
 

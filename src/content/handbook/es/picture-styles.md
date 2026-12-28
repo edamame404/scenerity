@@ -1,4 +1,4 @@
-## Qué es
+## Qué son los estilos de imagen
 
 La cámara tiene que convertir lo que registró el sensor en una imagen terminada. Un estilo de imagen es una receta ya preparada de color, contraste y nitidez. La cámara la aplica cuando guarda un JPEG.
 

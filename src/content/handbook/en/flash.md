@@ -1,4 +1,4 @@
-## What it is
+## What is flash photography?
 
 A flash adds its own light for a tiny part of a second. It can be on the camera or stand to the side.
 
@@ -16,7 +16,7 @@ Its light fades quickly with distance. Something twice as far away gets about a 
 
 [[daylight]]
 
-**Direction.** A flash beside the lens lights things [from the front](handbook:light-direction) and puts [hard shadows](handbook:hard-and-soft-light) close behind them. Aimed at a white wall or ceiling (bouncing), it lights from a larger surface and the shadows get softer.
+**Direction.** A flash beside the lens gives [light from the front](handbook:light-direction) and puts [hard shadows](handbook:hard-and-soft-light) close behind things. Aimed at a white wall or ceiling (bouncing), it lights from a larger surface and the shadows get softer.
 
 **The moment of the burst.** During a longer exposure, the flash can fire at the start (first curtain) or just before the end (second or rear curtain). With the second, a moving lamp has its trail behind it.
 

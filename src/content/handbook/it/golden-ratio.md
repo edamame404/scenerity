@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è la sezione aurea
 
-Dividi una linea in due parti disuguali, in modo che la più grande sia lunga circa 1,618 volte la più piccola. Allora tutta la linea è lunga circa 1,618 volte la parte più grande. Questo è il rapporto aureo.
+Dividi una linea in due parti disuguali, in modo che la più grande sia lunga circa 1,618 volte la più piccola. Allora tutta la linea è lunga circa 1,618 volte la parte più grande. Questo è il rapporto aureo, o sezione aurea.
 
 In una foto ne vengono due linee verticali e due orizzontali, al 38 e al 62 per cento della larghezza e dell’altezza (griglia phi). Come nella [regola dei terzi](handbook:rule-of-thirds), il soggetto va su una linea o dove due linee si incrociano.
 

@@ -1,4 +1,4 @@
-## What it is
+## What is dynamic range?
 
 Stand in a dim room and look at a sunny window. Your eyes adapt as you look from one to the other. A photo has to fit both into one picture.
 

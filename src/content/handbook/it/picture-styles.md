@@ -1,8 +1,8 @@
-## Che cos’è
+## Che cosa sono gli stili foto e le simulazioni pellicola
 
 La fotocamera deve trasformare in un’immagine finita quello che il sensore ha registrato. Uno stile foto è una ricetta pronta di colore, contrasto e nitidezza. La fotocamera la applica quando salva un JPEG.
 
-Ogni produttore usa un nome suo: Picture Style (Canon), Picture Control (Nikon), Creative Look (Sony), Film Simulation (Fujifilm). Su iPhone si parla di Stili fotografici (Photographic Styles).
+Ogni produttore usa un nome suo: Picture Style (Canon), Picture Control (Nikon), Creative Look (Sony), Film Simulation o simulazione pellicola (Fujifilm). Su iPhone si parla di Stili fotografici (Photographic Styles).
 
 [[recipes]]
 

@@ -1,6 +1,6 @@
-## What it is
+## What is figure to ground in a photo?
 
-When you look at a scene, you see some shapes as things and the rest as what lies behind them (figure and ground). A photo is flat, so the picture itself has to show where the subject ends.
+When you look at a scene, you see some shapes as things (the figure) and the rest as what lies behind them (the ground). A photo is flat, so the picture itself has to show where the subject ends.
 
 Three differences do much of this work:
 
@@ -51,7 +51,7 @@ In one study eight students watched for animals or vehicles in photos that flash
 
 In another, pictures were shown for about a thirtieth of a second, and the task was to spot an animal or food. Taking the colour away changed the average result very little. Some people became slightly less accurate, and food took slightly longer.
 
-A third found that eyes go sooner and more often to sharp parts of a photo than to blurred ones. When the task was to find a sharp or a blurred area, the blurred one was found faster ([more about it](handbook:blur-and-vignette)). Only the summaries of the last two were read, and they do not say how many people took part.
+A third found that eyes go sooner and more often to sharp parts of a photo than to blurred ones. When the task was to find a sharp or a blurred area, the blurred one was found faster (more in [added blur](handbook:blur-and-vignette)). Only the summaries of the last two were read, and they do not say how many people took part.
 
 ## Things to try
 

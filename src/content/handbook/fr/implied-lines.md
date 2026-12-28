@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce qu’une ligne suggérée ?
 
-Certaines lignes d’une photo n’existent pas. Personne ne les a tracées. Vous voyez trois lampes, et votre œil les relie. Vous voyez un visage tourné de côté, et vous voulez savoir ce qu’il regarde. On parle alors de ligne suggérée.
+Certaines lignes d’une photo n’existent pas. Personne ne les a tracées. Vous voyez trois lampes, et votre œil les relie. Vous voyez un visage tourné de côté, et vous voulez savoir ce qu’il regarde. On parle alors de ligne suggérée, ou de ligne implicite.
 
 Une [ligne directrice](handbook:leading-lines) est un objet : un chemin, un mur, une rambarde. Une ligne suggérée est créée par la personne qui regarde la photo.
 

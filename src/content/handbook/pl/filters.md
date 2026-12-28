@@ -1,6 +1,6 @@
-## Co to jest
+## Co to są filtry fotograficzne
 
-Filtr to kawałek szkła przed obiektywem. Zmienia światło, zanim zostanie ono zapisane. Kolorowe szkła opisuje artykuł [Zdjęcia czarno-białe](handbook:black-and-white). Tutaj są cztery inne rodzaje:
+Przed obiektywem można umieścić kawałek szkła, który zmienia światło, zanim zostanie ono zapisane (filtr fotograficzny). Kolorowe szkła opisuje artykuł [Zdjęcia czarno-białe](handbook:black-and-white). Tutaj są cztery inne rodzaje:
 
 - taki, który usuwa część odbić (filtr polaryzacyjny)
 - taki, który jest równomiernie ciemny (filtr szary, ND)

@@ -1,4 +1,4 @@
-## O que é
+## O que são distorção de lente, vinheta e flare
 
 Uma lente deixa marcas próprias na imagem.
 
@@ -33,7 +33,7 @@ Uma lente deixa marcas próprias na imagem.
 - Cantos clareados podem mostrar mais ruído, como avisam três fabricantes.
 - Endireitar linhas curvadas corta as bordas e reduz um pouco os detalhes visíveis, diz a Canon. Corrigir a difração pode acrescentar ruído.
 - Uma névoa de flare diminui o contraste e desbota as cores. Pode ser difícil recuperar os detalhes debaixo dela.
-- Sem correções, os cantos escuros permanecem. Alguns fotógrafos os querem e até [os acrescentam depois](handbook:blur-and-vignette).
+- Sem correções, os cantos escuros permanecem. Alguns fotógrafos os querem e até [acrescentam uma vinheta](handbook:blur-and-vignette) depois.
 
 ## O que se sabe sobre isso
 

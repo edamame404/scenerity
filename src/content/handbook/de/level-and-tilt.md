@@ -1,6 +1,6 @@
-## Was das ist
+## Wie entsteht ein schiefer Horizont?
 
-Halten Sie eine Kamera und drehen Sie sie wie ein Lenkrad. Diese Drehung ist die seitliche Neigung des Fotos (Rollen). Bei null Grad verläuft ein ruhiges Meer genau parallel zum Bildrand. Kippen Sie die Kamera zur Seite, neigt sich das Meer in die andere Richtung.
+Halten Sie eine Kamera und drehen Sie sie wie ein Lenkrad. Diese Drehung ist die seitliche Neigung des Fotos (Rollen). Bei null Grad verläuft ein ruhiges Meer genau parallel zum Bildrand. Kippen Sie die Kamera zur Seite, neigt sich das Meer in die andere Richtung (schiefer Horizont).
 
 [[turn]]
 

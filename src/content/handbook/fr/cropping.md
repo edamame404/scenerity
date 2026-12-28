@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que recadrer une photo ?
 
-Recadrer, c’est couper les parties extérieures d’une photo déjà prise. On dessine un cadre à l’intérieur de l’image, et seul ce qui s’y trouve est conservé.
+Recadrer, ou rogner, c’est couper les parties extérieures d’une photo déjà prise. On dessine un cadre à l’intérieur de l’image, et seul ce qui s’y trouve est conservé.
 
 Ce cadre peut être déplacé, réduit ou changé de forme.
 
@@ -18,7 +18,7 @@ Ce cadre peut être déplacé, réduit ou changé de forme.
 
 ## À la main ou dans un format fixe
 
-Avec un cadre libre, chaque côté se déplace séparément. Avec un [format](handbook:aspect-ratio) fixe, comme 3:2 ou 1:1, les côtés se déplacent ensemble. Beaucoup de logiciels affichent une grille dans le cadre, souvent avec des lignes aux [tiers](handbook:rule-of-thirds). Pour prendre le temps de regarder, on peut déplacer un seul côté à la fois et observer ce qui touche [le bord](handbook:edges).
+Avec un cadre libre, chaque côté se déplace séparément. Avec un [format](handbook:aspect-ratio) fixe, comme 3:2 ou 1:1, les côtés se déplacent ensemble. Beaucoup de logiciels affichent une grille dans le cadre, souvent avec des lignes aux [tiers](handbook:rule-of-thirds). Pour prendre le temps de regarder, on peut déplacer un seul côté à la fois et observer ce qui touche [le bord de l’image](handbook:edges).
 
 ## Ce que cela coûte
 

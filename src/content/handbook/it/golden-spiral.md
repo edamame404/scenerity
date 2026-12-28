@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la spirale aurea
 
 Una spirale gira intorno a un punto e si allarga man mano. La spirale aurea cresce in modo costante: a ogni quarto di giro diventa circa 1,618 volte più larga. Quel numero si chiama rapporto aureo.
 

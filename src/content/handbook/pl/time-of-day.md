@@ -1,6 +1,6 @@
-## Co to jest
+## Od czego zależy światło w ciągu dnia
 
-Ta sama ulica zmienia się od rana do nocy, bo światło zależy od wysokości słońca, chmur i lamp.
+Ta sama ulica wygląda inaczej w południe, inaczej przy niskim słońcu (złota godzina) i inaczej w nocy, bo światło zależy od wysokości słońca, chmur i lamp.
 
 Wysokość słońca łatwo odczytać z cienia. Gdy słońce stoi w połowie drogi między horyzontem a zenitem, na 45 stopniach, słupek i jego cień są równie długie. Przy 30 stopniach długość cienia to 1,7 długości słupka, a przy 10 stopniach prawie 6 długości.
 
@@ -30,7 +30,7 @@ Jedno z narzędzi do planowania zdjęć liczy ją od chwili, gdy słońce jest 6
 
 - Światło niskiego słońca szybko się zmienia. Dwa zdjęcia zrobione w odstępie dziesięciu minut mogą nie pasować do siebie kolorem lub jasnością.
 - Oświetlona ulica nocą może dać aparatowi od 100 do 250 razy mniej światła niż pełne słońce. Zdjęcie wymaga wtedy dłuższego czasu, szerzej otwartej przysłony albo wyższej czułości ISO.
-- Aparaty zakładają określony kolor światła. W jednym z aparatów Canon ustawienie światła dziennego odpowiada około 5200 kelwinów (kelwin to jednostka barwy światła), cienia 7000, a zwykłych żarówek 3200. Im niższa liczba, tym bardziej pomarańczowe światło. Gdy w jednym kadrze spotyka się kilka rodzajów światła, [jedno ustawienie](handbook:white-balance) pasuje tylko do jednego z nich.
+- Aparaty zakładają określony kolor światła. W jednym z aparatów Canon ustawienie światła dziennego odpowiada około 5200 kelwinów (kelwin to jednostka barwy światła), cienia 7000, a zwykłych żarówek 3200. Im niższa liczba, tym bardziej pomarańczowe światło. Gdy w jednym kadrze spotyka się kilka rodzajów światła, jedno ustawienie [balansu bieli](handbook:white-balance) pasuje tylko do jednego z nich.
 
 ## Co wykazały badania
 

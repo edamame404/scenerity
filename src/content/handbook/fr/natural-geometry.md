@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce qu’une fractale ?
 
 Regardez un arbre. Le tronc se divise en branches, les branches en rameaux. Une petite partie ressemble à l’ensemble. Une forme qui se répète à différentes tailles s’appelle une fractale.
 

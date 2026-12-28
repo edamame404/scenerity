@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist das Seitenverhältnis eines Fotos?
 
 Die Form eines Bildes gibt man mit zwei Zahlen an: der langen und der kurzen Seite (Seitenverhältnis). Bei einem Foto im Format 3:2 ist die lange Seite anderthalbmal so lang wie die kurze. Ein Quadrat hat 1:1. Über die Größe sagen die Zahlen nichts, ein kleines Foto und ein großer Abzug können also dieselbe Form haben.
 

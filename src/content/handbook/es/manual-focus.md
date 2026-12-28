@@ -1,4 +1,4 @@
-## Qué es
+## Qué es el enfoque manual
 
 En el enfoque manual (MF), la cámara te deja a ti la distancia. Giras un anillo del objetivo, y la parte nítida de la escena se acerca o se aleja. En algunos teléfonos, un control deslizante hace lo mismo.
 
@@ -16,7 +16,7 @@ Esto ayuda cuando a la cámara le cuesta elegir: en la oscuridad, a través de u
 
 **Una vista ampliada** muestra muy grande una parte pequeña de la escena. Es más fácil valorar los detalles finos, y mientras tanto pierdes de vista el encuadre.
 
-**Los contornos de color (resalte de contornos o «peaking»)** marcan los bordes que a la cámara le parecen nítidos. Un nivel más alto marca más bordes, también los que están un poco desenfocados. Los contornos responden al contraste, así que una mejilla lisa puede quedarse sin marcas mientras un cartel impreso se llena de ellas. No se guardan en la foto.
+**Los contornos de color (resalte de contornos o «focus peaking»)** marcan los bordes que a la cámara le parecen nítidos. Un nivel más alto marca más bordes, también los que están un poco desenfocados. Los contornos responden al contraste, así que una mejilla lisa puede quedarse sin marcas mientras un cartel impreso se llena de ellas. No se guardan en la foto.
 
 **Flechas e imágenes partidas.** Algunas cámaras indican hacia qué lado girar. Otras dividen el centro de la imagen en franjas que se alinean cuando el enfoque es correcto.
 

@@ -1,8 +1,8 @@
-## Che cos’è
+## Che cos’è l’esposizione
 
 Una fotocamera raccoglie la luce un po’ come un secchio raccoglie la pioggia. Quanta ne entra dipende da quanto piove forte, da quanto è grande l’apertura e da quanto tempo resta aperta. L’esposizione è la quantità di luce che la foto riceve.
 
-Nella stessa scena, sono tre le impostazioni che decidono quanto sarà chiara l’immagine:
+Nella stessa scena, sono tre le impostazioni che decidono quanto sarà chiara l’immagine (triangolo dell’esposizione):
 
 - [Diaframma](handbook:aperture): quanto è grande l’apertura nell’obiettivo.
 - [Tempo di scatto](handbook:shutter-speed): per quanto tempo entra la luce.
@@ -16,7 +16,7 @@ Le variazioni si contano in stop. Uno stop in più è il doppio, uno stop in men
 
 - Da 1/125 a 1/250 di secondo: metà del tempo, metà della luce.
 - Da f/5,6 a f/8: un’apertura più piccola, metà della luce. Più grande è il numero f, più piccola è l’apertura.
-- Da ISO 400 a ISO 200: la stessa luce, un’immagine chiara la metà.
+- Da ISO 400 a ISO 200: la stessa luce, metà della luminosità.
 
 ## Come le tre si compensano
 

@@ -1,6 +1,6 @@
-## What it is
+## What are multiple exposure and HDR?
 
-One finished picture can be built from two or more shots. Sometimes you see that at once, as when two scenes lie over each other. Often the camera or phone joins the shots by itself, and you may not notice.
+One finished picture can be built from two or more shots. Sometimes you see that at once, as when two scenes lie over each other (multiple exposure). Often the camera or phone joins the shots by itself, as in HDR, and you may not notice.
 
 [[double]]
 

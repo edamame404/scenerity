@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest koło barw i czym są kolory dopełniające
 
 Zegnij tęczę w pierścień, połącz jej dwa końce purpurą, a otrzymasz koło barw. Dzięki niemu można powiedzieć, jak daleko od siebie leżą dwa kolory.
 

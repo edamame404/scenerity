@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest zakres dynamiczny
 
 Stań w ciemnawym pokoju i spójrz na słoneczne okno. Oczy przystosowują się, gdy przenosisz wzrok z jednego na drugie. Zdjęcie musi zmieścić jedno i drugie w jednym obrazie.
 

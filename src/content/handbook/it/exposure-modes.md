@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono le modalità di esposizione P, A, S e M
 
-Tre impostazioni decidono quanto sarà chiara una foto: l’[apertura dell’obiettivo](handbook:aperture), il [tempo](handbook:shutter-speed) e l’[ISO](handbook:iso). La modalità di esposizione stabilisce quali scegli tu e quali sceglie la fotocamera.
+Tre impostazioni decidono quanto sarà chiara una foto: l’[apertura dell’obiettivo](handbook:aperture), il [tempo di scatto](handbook:shutter-speed) e l’[ISO](handbook:iso). La modalità di esposizione stabilisce quali scegli tu e quali sceglie la fotocamera.
 
 - **Automatica (Auto).** La fotocamera sceglie quasi tutto.
 - **Programma (P).** La fotocamera sceglie l’apertura e il tempo. Su molte fotocamere puoi girare una ghiera per avere un’altra coppia con la stessa luminosità.

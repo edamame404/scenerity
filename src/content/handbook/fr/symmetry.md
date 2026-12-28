@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la symétrie ?
 
 Pliez une image en deux dans votre tête. Si les deux moitiés coïncident, elle a une symétrie en miroir. La ligne de pliage s’appelle l’axe. Dans un bâtiment, il est en général vertical. Sur une eau calme, il est horizontal, là où les choses rejoignent leur reflet.
 

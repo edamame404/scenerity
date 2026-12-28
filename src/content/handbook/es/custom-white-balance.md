@@ -1,8 +1,8 @@
-## Qué es
+## Qué es el balance de blancos personalizado
 
 Pones una tarjeta gris o blanca donde está el motivo, con la misma luz, y dejas que la cámara la mire. La cámara lee el color de la tarjeta y desplaza todos los colores hasta que la tarjeta queda sin tinte. Después aplica el mismo desplazamiento a las fotos siguientes (balance de blancos personalizado).
 
-La tarjeta gris está hecha para esto: no tiene color propio. Las cámaras también aceptan un objeto blanco. Canon llama a este ajuste Personalizado, Nikon, Preajuste manual, y OM System, WB de un toque. Los pasos se parecen mucho:
+La tarjeta gris (o carta gris) está hecha para esto: no tiene color propio. Las cámaras también aceptan un objeto blanco. Canon llama a este ajuste Personalizado, Nikon, Preajuste manual, y OM System, WB de un toque. Los pasos se parecen mucho:
 
 - Llena la zona marcada con la tarjeta, sin sombras encima.
 - Procura que la tarjeta no salga ni muy oscura ni muy clara. Algunas cámaras Fujifilm muestran UNDER u OVER cuando ocurre.
@@ -29,14 +29,14 @@ Una carta de color tiene muchos cuadros de colores conocidos. La fotografías co
 ## Lo que cuesta
 
 - Necesitas una tarjeta, y una lectura nueva cada vez que cambia la luz.
-- Una lectura sirve para una luz. Con una lámpara y una ventana [en el mismo encuadre](handbook:mixed-light), la otra luz conserva su tinte.
+- Una lectura sirve para una luz. Con [luz mixta](handbook:mixed-light), como la de una lámpara y una ventana en el mismo encuadre, la otra luz conserva su tinte.
 - También se quita el color de una puesta de sol o de una vela. Otro [balance de blancos](handbook:white-balance) puede conservarlo.
 
 Con [archivos RAW](handbook:raw-and-jpeg) puedes fotografiar la tarjeta una vez y hacer clic en ella más tarde, al editar. Un JPEG deja menos margen. Un estudio de 2019, del que aquí solo se leyó el resumen, explica por qué: después del balance de blancos, la cámara vuelve a cambiar los colores, y eso es difícil de deshacer.
 
 ## Qué encontraron los estudios
 
-En un estudio de 2025 [con 20 personas](handbook:white-balance), las fotos con el color ajustado a ojo se consideraron más naturales que las corregidas con una carta de color en el 72 % de las comparaciones.
+En un estudio de 2025 con 20 personas, descrito en [balance de blancos](handbook:white-balance), las fotos con el color ajustado a ojo se consideraron más naturales que las corregidas con una carta de color en el 72 % de las comparaciones.
 
 En un estudio de 2022 se fotografiaron piezas de silicona de colores con una cámara Nikon. En una caja con luz uniforme (caja de luz), los colores quedaron más lejos de los medidos después de calibrar con una tarjeta gris que sin ella. El artículo no dice que las fotos sin tarjeta usaran el modo automático.
 

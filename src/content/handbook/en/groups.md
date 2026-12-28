@@ -1,6 +1,6 @@
-## What it is
+## What are Gestalt principles?
 
-People rarely see a scene as a list of separate things. They see groups: a couple, a flock, a row of cups. Psychologists call the things that join a scene in this way principles of grouping (Gestalt principles). Four of them are shown here.
+People rarely see a scene as a list of separate things. They see groups: a couple, a flock, a row of cups. Psychologists call the things that join a scene in this way principles of grouping (Gestalt principles). Four of them are shown here, followed by the rule of odds, which is about the number of things in a group.
 
 **Closeness.** Things near each other look like one group, even when they differ in shape and size (proximity).
 
@@ -16,9 +16,9 @@ People rarely see a scene as a list of separate things. They see groups: a coupl
 
 [[boats]]
 
-## Odd numbers
+## The rule of odds
 
-The rule of odds says that three or five subjects are more interesting than two or four. The usual reason is that an even number divides into equal halves, which can look less natural in a casual scene. With three in a row, one stands in the middle and has a neighbour on each side.
+The rule says that three or five subjects are more interesting than two or four. The usual reason is that an even number divides into equal halves, which can look less natural in a casual scene. With three in a row, one stands in the middle and has a neighbour on each side.
 
 [[hearts]]
 

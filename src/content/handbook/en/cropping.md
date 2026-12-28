@@ -1,4 +1,4 @@
-## What it is
+## What is cropping?
 
 Cropping means cutting off the outer parts of a finished photo. You draw a frame inside the picture, and only what is inside it stays.
 
@@ -18,7 +18,7 @@ The frame can be moved, made smaller or given another shape.
 
 ## By hand or in a fixed shape
 
-With a free frame, each side moves separately. With a fixed [shape](handbook:aspect-ratio), such as 3:2 or 1:1, the sides move together. Many programs draw a grid inside the frame, often with lines at the [thirds](handbook:rule-of-thirds). A slow way to look is to move one side at a time and watch what meets [the edge](handbook:edges).
+With a free frame, each side moves separately. With a fixed shape ([aspect ratio](handbook:aspect-ratio)), such as 3:2 or 1:1, the sides move together. Many programs draw a grid inside the frame, often with lines at the [thirds](handbook:rule-of-thirds). A slow way to look is to move one side at a time and watch what meets [the edge of the frame](handbook:edges).
 
 ## What it costs
 

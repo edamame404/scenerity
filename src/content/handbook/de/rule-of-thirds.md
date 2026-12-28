@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist die Drittelregel?
 
 Stellen Sie sich zwei waagerechte und zwei senkrechte Linien vor, in gleichen Abständen über das Foto gelegt. Sie teilen das Bild in neun gleich große Felder. Die Drittelregel schlägt vor, das Motiv auf eine dieser Linien zu setzen oder auf einen der vier Punkte, an denen sie sich kreuzen (im Englischen oft „power points“ genannt). Ein Horizont kann auf der oberen oder der unteren Linie liegen.
 

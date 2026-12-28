@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest kontrast i krzywa tonalna
 
 Kontrast to odległość między jasnymi a ciemnymi tonami zdjęcia. Suwak kontrastu zmienia tę odległość wszędzie naraz. Krzywa (krzywa tonalna) pozwala wybrać, które tony się przesuną.
 

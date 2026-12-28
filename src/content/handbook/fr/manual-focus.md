@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que la mise au point manuelle ?
 
-En mise au point manuelle (MF), l’appareil vous laisse régler la distance. Vous tournez une bague sur l’objectif, et la partie nette de la scène se rapproche ou s’éloigne. Sur certains téléphones, un curseur fait la même chose.
+L’appareil vous laisse régler la distance (mise au point manuelle, ou MF). Vous tournez une bague sur l’objectif, et la partie nette de la scène se rapproche ou s’éloigne. Sur certains téléphones, un curseur fait la même chose.
 
 [[flowers]]
 

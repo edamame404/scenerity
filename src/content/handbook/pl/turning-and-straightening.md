@@ -1,6 +1,6 @@
-## Co to jest
+## Jak wyprostować krzywe zdjęcie
 
-Gotowe zdjęcie można na ekranie obrócić o kilka stopni (obrót). Gdy chodzi o to, żeby jakaś linia stała się pozioma albo pionowa, mówi się o prostowaniu.
+Gotowe zdjęcie można na ekranie obrócić o kilka stopni (obrót). Gdy zdjęcie wyszło krzywe i chodzi o to, żeby jakaś linia stała się pozioma albo pionowa, mówi się o prostowaniu.
 
 Wiele programów do obróbki ma suwak kąta. Niektóre pozwalają też narysować linię wzdłuż czegoś, co w rzeczywistości było poziome lub pionowe, na przykład ramy okna, i same obliczają kąt. Potrafią to NX Studio firmy Nikon i darmowy darktable.
 

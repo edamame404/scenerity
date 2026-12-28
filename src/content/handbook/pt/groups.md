@@ -1,6 +1,6 @@
-## O que é
+## O que são os princípios da Gestalt
 
-As pessoas raramente veem uma cena como uma lista de coisas separadas. Elas veem grupos: um casal, um bando, uma fileira de xícaras. Os psicólogos chamam aquilo que une uma cena desse modo de princípios de agrupamento (princípios da Gestalt). Quatro deles aparecem aqui.
+As pessoas raramente veem uma cena como uma lista de coisas separadas. Elas veem grupos: um casal, um bando, uma fileira de xícaras. Os psicólogos chamam aquilo que une uma cena desse modo de princípios de agrupamento (princípios da Gestalt). Quatro deles aparecem aqui, e a regra dos ímpares vem em seguida.
 
 **Proximidade.** Coisas que estão perto umas das outras parecem um grupo só, mesmo quando têm formas e tamanhos diferentes.
 
@@ -16,9 +16,9 @@ As pessoas raramente veem uma cena como uma lista de coisas separadas. Elas veem
 
 [[boats]]
 
-## Números ímpares
+## A regra dos ímpares
 
-A regra dos ímpares diz que três ou cinco assuntos são mais interessantes do que dois ou quatro. A razão mais citada é que um número par se divide em metades iguais, o que pode parecer menos natural em uma cena informal. Com três em fila, um fica no meio e tem um vizinho de cada lado.
+Segundo essa regra, três ou cinco assuntos são mais interessantes do que dois ou quatro. A razão mais citada é que um número par se divide em metades iguais, o que pode parecer menos natural em uma cena informal. Com três em fila, um fica no meio e tem um vizinho de cada lado.
 
 [[hearts]]
 

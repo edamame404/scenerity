@@ -1,4 +1,4 @@
-## O que é
+## O que são filtros de lente
 
 Um filtro é um pedaço de vidro na frente da lente. Ele muda a luz antes que ela seja registrada. Os vidros coloridos são tratados em [preto e branco](handbook:black-and-white). Aqui estão outros quatro tipos:
 

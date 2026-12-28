@@ -1,6 +1,6 @@
-## Che cos’è
+## Perché la luce cambia nel corso della giornata
 
-La stessa strada cambia dal mattino alla notte perché la luce cambia con l’altezza del sole, le nuvole e i lampioni.
+Dal mattino alla notte, passando per l’ora d’oro e l’ora blu, la stessa strada cambia aspetto. La sua luce dipende dall’altezza del sole, dalle nuvole e dai lampioni.
 
 L’altezza del sole si legge facilmente da un’ombra. Con il sole a metà del cielo, a 45 gradi, un palo e la sua ombra sono lunghi uguali. A 30 gradi l’ombra è lunga 1,7 volte il palo, e a 10 gradi quasi 6 volte.
 
@@ -30,7 +30,7 @@ Uno strumento di pianificazione la conta da quando il sole è a 6 gradi di altez
 
 - La luce del sole basso cambia in fretta. Due foto scattate a dieci minuti di distanza possono non corrispondere per colore o luminosità.
 - Una strada illuminata di notte può dare alla fotocamera da 100 a 250 volte meno luce del pieno sole. La foto ha allora bisogno di un tempo più lungo, di un’apertura più grande o di un ISO più alto.
-- Le fotocamere si aspettano un certo colore della luce. Su una Canon l’impostazione per la luce diurna corrisponde a circa 5200 kelvin (l’unità del colore della luce), quella per l’ombra a 7000 e quella per le normali lampadine a 3200. Più basso è il numero, più la luce è arancione. Quando in un’inquadratura si incontrano più tipi di luce, una [sola impostazione](handbook:white-balance) va bene soltanto per uno.
+- Le fotocamere si aspettano un certo colore della luce. Su una Canon l’impostazione per la luce diurna corrisponde a circa 5200 kelvin (l’unità del colore della luce), quella per l’ombra a 7000 e quella per le normali lampadine a 3200. Più basso è il numero, più la luce è arancione. Quando in un’inquadratura si incontrano più tipi di luce, una sola [impostazione del bilanciamento del bianco](handbook:white-balance) va bene soltanto per uno.
 
 ## Che cosa è emerso dagli studi
 

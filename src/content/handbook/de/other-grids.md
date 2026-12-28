@@ -1,8 +1,8 @@
-## Was das ist
+## Welche Bildaufteilungen gibt es außer der Drittelregel?
 
-Die [Drittelregel](handbook:rule-of-thirds) teilt jede Seite des Bildes in drei Teile. Mit anderen kleinen Zahlen geht das genauso.
+Die [Drittelregel](handbook:rule-of-thirds) teilt jede Seite des Bildes in drei Teile. Mit anderen kleinen Zahlen funktioniert diese Bildaufteilung genauso.
 
-**Viertel.** Drei Linien in jeder Richtung, sechzehn gleiche Felder. In jeder Richtung verläuft eine Linie durch [die Mitte](handbook:centre).
+**Viertel.** Drei Linien in jeder Richtung, sechzehn gleiche Felder. In jeder Richtung verläuft eine Linie durch [die Bildmitte](handbook:centre).
 
 **Fünftel.** Vier Linien in jeder Richtung, fünfundzwanzig gleiche Felder. Keine Linie verläuft durch die Mitte.
 
@@ -31,7 +31,7 @@ Auf einem Foto kann der Block zeigen, wo ein großes Motiv Platz finden könnte:
 
 ## Was darüber bekannt ist
 
-Es wurde keine Studie gefunden, die Viertel, Fünftel, musikalische Verhältnisse oder den Seitenkanon an Fotografien geprüft hat. Eine Ausnahme sind die Linien der Oktave, denn sie sind die Drittellinien, und [die wurden getestet](handbook:rule-of-thirds).
+Es wurde keine Studie gefunden, die Viertel, Fünftel, musikalische Verhältnisse oder den Seitenkanon an Fotografien geprüft hat. Eine Ausnahme sind die Linien der Oktave, denn sie sind die Drittellinien, und die [Drittelregel](handbook:rule-of-thirds) wurde getestet.
 
 Zwei japanische Studien verwendeten einfache Figuren, die eine Linie in zwei Teile schneidet; gelesen wurden nur ihre Zusammenfassungen. 1996 brachten 53 Studierende und 49 Kindergartenkinder sechs Teilungen in eine Rangfolge, und beiden Gruppen gefielen gleiche Hälften am besten. Danach folgten bei den Studierenden 1:1,618 und 1:2,098, bei den Kindern 1:3,885. 1997 zogen 63 Studierende und 45 Kinder die Linie selbst, und wieder waren Hälften am häufigsten.
 

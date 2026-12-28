@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è il metodo delle diagonali
 
 Traccia da ogni angolo della foto una linea che divide l’angolo esattamente a metà, cioè a 45°. Ne risultano quattro linee. Il metodo delle diagonali suggerisce di mettere su una di esse un dettaglio importante, per esempio un occhio o una mano.
 

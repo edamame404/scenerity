@@ -1,4 +1,4 @@
-## Co to jest
+## Co znaczy rada „wypełnij kadr”
 
 Ta sama rzecz może być na zdjęciu małym punktem albo zajmować je od krawędzi do krawędzi. Liczy się tu to, jaką część kadru wypełnia. Chrząszcz może zająć całe zdjęcie, a góra może być na nim malutka.
 

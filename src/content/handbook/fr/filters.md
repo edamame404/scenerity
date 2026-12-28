@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce qu’un filtre d’objectif ?
 
 Un filtre est un morceau de verre placé devant l’objectif. Il modifie la lumière avant qu’elle soit enregistrée. Les verres colorés sont décrits dans [noir et blanc](handbook:black-and-white). Voici quatre autres sortes de filtres :
 

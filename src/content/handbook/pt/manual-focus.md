@@ -1,6 +1,6 @@
-## O que é
+## O que é o foco manual
 
-No foco manual (MF), a câmera deixa a distância por sua conta. Você gira um anel na lente, e a parte nítida da cena se aproxima ou se afasta. Em alguns celulares, um controle deslizante faz o mesmo.
+A câmera deixa a distância por sua conta (foco manual, ou MF). Você gira um anel na lente, e a parte nítida da cena se aproxima ou se afasta. Em alguns celulares, um controle deslizante faz o mesmo.
 
 [[flowers]]
 

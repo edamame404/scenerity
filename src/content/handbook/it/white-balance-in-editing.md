@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è il bilanciamento del bianco in post-produzione
 
-Le lampade, il sole e l’ombra danno luci di colore diverso, e la fotocamera decide quale considerare bianca. Questa decisione si chiama [bilanciamento del bianco](handbook:white-balance). Quando modifichi la foto puoi prenderla di nuovo.
+Le lampade, il sole e l’ombra danno luci di colore diverso, e la fotocamera decide quale considerare bianca. Questa decisione si chiama [bilanciamento del bianco](handbook:white-balance). Quando modifichi la foto (post-produzione) puoi prenderla di nuovo.
 
 La maggior parte dei programmi offre due cursori. Uno va dal blu all’arancione (temperatura), l’altro dal verde al rosa (tinta).
 

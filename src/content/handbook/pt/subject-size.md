@@ -1,8 +1,8 @@
-## O que é
+## O que são planos fotográficos
 
 A mesma coisa pode ser uma marca pequena em uma foto ou cobri-la de borda a borda. O que conta aqui é a parte do quadro que ela ocupa. Um besouro pode encher uma foto, e uma montanha pode ficar minúscula em outra.
 
-Um plano aberto mostra o assunto e o lugar. Um plano médio mostra o assunto com um pouco do que está em volta. Um plano fechado mostra principalmente o assunto, ou só uma parte dele. Não há um limite fixo entre eles. O conselho “preencha o quadro” se refere ao plano fechado.
+Um plano aberto mostra o assunto e o lugar. Um plano médio mostra o assunto com um pouco do que está em volta. Um plano fechado mostra principalmente o assunto, ou só uma parte dele. Não há um limite fixo entre esses planos fotográficos. O conselho “preencha o quadro” se refere ao plano fechado.
 
 [[stump]]
 

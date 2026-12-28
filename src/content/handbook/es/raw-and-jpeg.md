@@ -1,4 +1,4 @@
-## Qué es
+## Qué diferencia hay entre RAW, JPEG y HEIF
 
 Después de hacer una foto, la cámara puede guardarla en distintos tipos de archivo.
 
@@ -32,7 +32,7 @@ Muchas cámaras pueden guardar dos archivos de una misma foto, uno RAW y otro te
 - Un HEIF puede dar problemas al compartirlo.
 - Guardar los dos llena antes la tarjeta y deja dos archivos que mantener en orden.
 
-El RAW también tiene límites. Donde el sensor se llenó por completo de luz, [falta el detalle](handbook:histogram-and-clipping) igualmente.
+El RAW también tiene límites. Donde el sensor se llenó por completo de luz, hay igualmente [pérdida de detalle](handbook:histogram-and-clipping).
 
 ## Qué encontraron los estudios
 

@@ -1,6 +1,6 @@
-## What it is
+## What are colour accents and colour contrast?
 
-A colour accent is a small area whose colour differs clearly from everything around it: a red suitcase on grey stone, a yellow coat in fog.
+A colour accent is a small area whose colour differs clearly from everything around it: a red suitcase on grey stone, a yellow coat in fog. This difference is called colour contrast.
 
 [[suitcase]]
 

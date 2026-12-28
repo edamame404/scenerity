@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist Framing in der Fotografie?
 
-Jedes Foto hat schon einen Rahmen: seine vier Ränder. Ein zweiter entsteht, wenn etwas in der Szene das Motiv umgibt. Das kann ein Fenster sein, eine Türöffnung, ein Bogen, eine Lücke in einer Mauer oder die Äste eines Baums.
+Jedes Foto hat schon einen Rahmen: seine vier Ränder. Ein zweiter entsteht, wenn etwas in der Szene das Motiv umgibt (Framing). Das kann ein Fenster sein, eine Türöffnung, ein Bogen, eine Lücke in einer Mauer oder die Äste eines Baums.
 
 Er kann jede Form haben, und er darf offen bleiben. Äste oben und ein Stamm auf einer Seite bilden einen Teilrahmen.
 
@@ -12,7 +12,7 @@ Er kann jede Form haben, und er darf offen bleiben. Äste oben und ein Stamm auf
 
 **Wo man als Betrachter zu stehen scheint.** Ein Fenster oder eine Lücke zeigt, dass die Kamera hinter etwas stand. In einem Ratgeber für Filmschaffende heißt es, das könne sich anfühlen, als beobachte man aus der Ferne.
 
-**Wie viele Ebenen es gibt.** Ein naher Rahmen und eine ferne Ansicht ergeben zwei [Ebenen](handbook:layers-and-depth). Ratgebern zufolge kann das Tiefe hinzufügen. Sind Rahmen und Motiv beide einfache schwarze Formen, zeigt nichts, was davon näher ist.
+**Wie viele Ebenen es gibt.** Ein naher Rahmen und eine ferne Ansicht ergeben zwei Ebenen ([Vordergrund und Hintergrund](handbook:layers-and-depth)). Ratgebern zufolge kann das Tiefe hinzufügen. Sind Rahmen und Motiv beide einfache schwarze Formen, zeigt nichts, was davon näher ist.
 
 [[forest]]
 
@@ -43,7 +43,7 @@ Eine verfolgte die Augenbewegungen von Menschen auf Fotos, bei denen der Bildauf
 
 In einer anderen stand ein echter Rahmen in einigem Abstand zu einem Foto. Die 32 Teilnehmenden bewerteten die Szene als tiefer als ohne ihn. In einem zweiten Test sahen 12 Menschen mehr Tiefe, wenn der Rahmen vor oder hinter dem Foto stand, als wenn er gleich weit entfernt war. Dieser Rahmen war ein eigener Gegenstand, ein Bogen innerhalb eines Fotos ist damit also nicht geprüft.
 
-Die dritte ergab, dass die Augen früher und häufiger zu scharfen Teilen eines Fotos gehen als zu unscharfen. War die Aufgabe, einen scharfen oder einen unscharfen Bereich zu finden, wurde der unscharfe schneller gefunden ([mehr dazu](handbook:blur-and-vignette)).
+Die dritte ergab, dass die Augen früher und häufiger zu scharfen Teilen eines Fotos gehen als zu unscharfen. War die Aufgabe, einen scharfen oder einen unscharfen Bereich zu finden, wurde der unscharfe schneller gefunden (mehr dazu unter [Hinzugefügte Unschärfe](handbook:blur-and-vignette)).
 
 ## Zum Ausprobieren
 

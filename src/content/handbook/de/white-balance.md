@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist der Weißabgleich?
 
 Licht hat eine Farbe. Eine altmodische Glühlampe gibt oranges Licht, und offener Schatten an einem sonnigen Tag ist bläulich. Das fällt Ihnen selten auf, weil sich Ihre Augen anpassen und weißes Papier für Sie weiß bleibt.
 
@@ -17,7 +17,7 @@ Einer Kamera muss man es sagen, oder sie muss raten. Der Weißabgleich legt fest
 - „Schatten“ macht es noch wärmer.
 - „Kunstlicht“ oder „Glühlampe“, für altmodische Glühlampen, fügt Blau hinzu.
 
-Eine Voreinstellung wirkt auch in Licht, für das sie nicht gedacht ist. In der Sonne lässt „Schatten“ ein Foto golden aussehen und „Kunstlicht“ blau. Sie können das Licht auch [als Zahl](handbook:kelvin-and-tint) einstellen oder es mit einer grauen oder weißen Karte [messen](handbook:custom-white-balance).
+Eine Voreinstellung wirkt auch in Licht, für das sie nicht gedacht ist. In der Sonne lässt „Schatten“ ein Foto golden aussehen und „Kunstlicht“ blau. Sie können das Licht auch [als Zahl in Kelvin](handbook:kelvin-and-tint) einstellen oder es [mit einer grauen oder weißen Karte messen](handbook:custom-white-balance).
 
 ## Warmes Licht behalten
 
@@ -31,9 +31,9 @@ Mit der Automatik können Fotos vom selben Ort unterschiedliche Farben haben. Ei
 
 ## Was das kostet
 
-- Eine Einstellung passt zu einem Licht. Sind eine Lampe und ein Fenster [im selben Bild](handbook:mixed-light), kann mindestens eines von beiden einen Farbstich behalten.
+- Eine Einstellung passt zu einem Licht. Sind eine Lampe und ein Fenster im selben Bild ([Mischlicht](handbook:mixed-light)), kann mindestens eines von beiden einen Farbstich behalten.
 - Eine feste Einstellung bleibt bestehen, wenn Sie von der Straße in ein Zimmer gehen.
-- Die Farbe lässt sich [später ändern](handbook:white-balance-in-editing). Eine RAW-Datei lässt diese Wahl offen, ein JPEG erlaubt weniger.
+- Die Farbe lässt sich [in der Bearbeitung ändern](handbook:white-balance-in-editing). Eine RAW-Datei lässt diese Wahl offen, ein JPEG erlaubt weniger.
 
 ## Was Studien ergeben haben
 

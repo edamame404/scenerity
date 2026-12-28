@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce qu’un style d’image ou une simulation de film ?
 
 L’appareil doit transformer ce que le capteur a enregistré en une image terminée. Un style d’image est une recette toute prête de couleur, de contraste et de netteté. L’appareil l’applique quand il enregistre un JPEG.
 

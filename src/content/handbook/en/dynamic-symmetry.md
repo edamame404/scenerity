@@ -1,4 +1,4 @@
-## What it is
+## What is dynamic symmetry?
 
 Draw a line from one corner of the photo to the opposite one. That is the diagonal of the frame. A frame has two. Some teachers call the one from lower left to upper right the baroque diagonal, and the one from upper left to lower right the sinister diagonal (from the Latin word for left).
 

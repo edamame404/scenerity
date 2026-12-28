@@ -1,6 +1,6 @@
-## O que é
+## O que é o balanço de brancos na edição
 
-Lâmpadas, sol e sombra dão luz de cores diferentes, e a câmera decide qual delas tratar como branca. Essa decisão se chama [balanço de brancos](handbook:white-balance). Na edição, você pode tomá-la de novo.
+Lâmpadas, sol e sombra dão luz de cores diferentes, e a câmera decide qual delas tratar como branca. Essa decisão se chama [balanço de brancos](handbook:white-balance). Na edição, você pode tomá-la de novo e corrigir a cor.
 
 A maioria dos programas oferece dois controles deslizantes. Um vai do azul ao laranja (temperatura), o outro, do verde ao rosa (tonalidade).
 
@@ -8,7 +8,7 @@ A maioria dos programas oferece dois controles deslizantes. Um vai do azul ao la
 
 ## O que muda quando você mexe nisso
 
-**Temperatura.** Um número mais alto deixa a foto mais quente, um mais baixo, mais fria. O número é dado em [kelvin](handbook:kelvin-and-tint) e indica a luz que você quer cancelar. Números altos correspondem a uma luz azulada, por isso o programa acrescenta laranja.
+**Temperatura.** Um número mais alto deixa a foto mais quente, um mais baixo, mais fria, o que pode tirar o amarelo que uma lâmpada deixa. O número é dado em [kelvin](handbook:kelvin-and-tint) e indica a luz que você quer cancelar. Números altos correspondem a uma luz azulada, por isso o programa acrescenta laranja.
 
 **Tonalidade.** Este controle serve para um tom verde ou rosa (dominante de cor) que a temperatura não consegue tirar. No NX Studio e no darktable, valores mais altos acrescentam verde. Nos telhados acima, foi o contrário.
 
@@ -25,7 +25,7 @@ Em um JPEG, a escolha já está misturada às cores. A câmera também já aplic
 ## O que isso custa
 
 - Uma cor pode chegar ao limite, e as diferenças dentro dela desaparecem. Na foto publicada do cisne, o vermelho está no limite em cerca de 11% das penas medidas. Em uma cópia de teste mais quente, que não aparece aqui, eram cerca de 78%.
-- Os controles agem sobre a foto inteira. Com uma janela e uma lâmpada no mesmo quadro, uma delas conserva a sua cor, a não ser que você faça uma [edição só dessa parte](handbook:local-edits).
+- Os controles agem sobre a foto inteira. Com uma janela e uma lâmpada no mesmo quadro, uma delas conserva a sua cor, a não ser que você edite só essa parte com uma [máscara](handbook:local-edits).
 - Deixar neutra uma coisa cinza também tira a luz do entardecer ou o brilho de uma lâmpada que você talvez queira manter.
 
 ## Um só ajuste para uma série

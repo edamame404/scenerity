@@ -1,12 +1,12 @@
-## Co to jest
+## Co to są tryby P, A, S i M w aparacie
 
-O tym, jak jasne będzie zdjęcie, decydują trzy ustawienia: [otwór obiektywu](handbook:aperture), [czas](handbook:shutter-speed) i [ISO](handbook:iso). Tryb ekspozycji określa, które z nich wybierasz ty, a które aparat.
+O tym, jak jasne będzie zdjęcie, decydują trzy ustawienia: [otwór obiektywu (przysłona)](handbook:aperture), [czas naświetlania](handbook:shutter-speed) i [ISO](handbook:iso). Tryb ekspozycji określa, które z nich wybierasz ty, a które aparat.
 
 - **Automatyczny (Auto).** Aparat wybiera prawie wszystko.
 - **Program (P).** Aparat wybiera otwór i czas. W wielu aparatach możesz obrócić pokrętło, żeby dostać inną parę o tej samej jasności.
 - **Najpierw przysłona (preselekcja przysłony, A lub Av).** Ty wybierasz otwór, aparat wybiera czas.
 - **Najpierw czas (preselekcja czasu, S lub Tv).** Ty wybierasz czas, aparat wybiera otwór.
-- **Ręczny (M).** Wybierasz jedno i drugie.
+- **Ręczny (manualny, M).** Wybierasz jedno i drugie.
 
 ISO to osobna sprawa. We wszystkich tych trybach oprócz w pełni automatycznego zwykle możesz ustawić je samodzielnie albo zostawić aparatowi.
 

@@ -1,4 +1,4 @@
-## What it is
+## What is ISO?
 
 The camera collects light and then decides how bright to make it in the photo. ISO is the number for that decision. ISO 200 gives a file twice as bright as ISO 100 from the same light, and ISO 400 twice as bright again. Each doubling is one stop.
 
@@ -32,7 +32,7 @@ On the Fujifilm X-T3, when both limits are reached and the photo would still be 
 ## What it costs
 
 - A high value costs clean shadows and some room in the bright parts.
-- A low value costs light. In a dim room this can mean a [longer time](handbook:shutter-speed) and a blurred photo.
+- A low value costs light. In a dim room this can mean a [longer exposure time](handbook:shutter-speed) and a blurred photo.
 - Extended low values reduce the range between dark and bright on the Fujifilm X-T3 and the OM System OM-1 Mark II. The Fujifilm manual warns of mottled noise at the extended high ones.
 - [Removing noise](handbook:noise-reduction-and-grain) later also removes some fine detail.
 

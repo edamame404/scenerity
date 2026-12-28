@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest przysłona
 
 W większości obiektywów jest otwór, który można powiększać i zmniejszać. To przysłona. Otwór zamykają cienkie listki ułożone wokół niego.
 
@@ -10,11 +10,11 @@ Zwykłe pełne stopnie to 1,4, 2, 2,8, 4, 5,6, 8, 11, 16 i 22. Każdy wpuszcza o
 
 ## Co się zmienia wraz z przysłoną
 
-**Większy otwór (mniejsza liczba).** Wpada więcej światła, więc [czas](handbook:shutter-speed) może być krótszy albo [ISO](handbook:iso) niższe. Od bliska do daleka ostra wydaje się mniejsza część sceny (mała głębia ostrości), a odległe tło mocniej się rozpływa.
+**Większy otwór (mniejsza liczba).** Wpada więcej światła, więc [czas naświetlania](handbook:shutter-speed) może być krótszy albo [ISO](handbook:iso) niższe. Od bliska do daleka ostra wydaje się mniejsza część sceny (mała głębia ostrości), a odległe tło mocniej się rozpływa.
 
 **Mniejszy otwór (większa liczba).** Wpada mniej światła, a ostra wydaje się większa część sceny. Od f/5,6 do f/11 ostra część staje się zwykle około dwa razy głębsza.
 
-To, ile będzie ostre, zależy też od odległości i ogniskowej. Liczby są w artykule [Co jest ostre, a co miękkie](handbook:depth-of-field).
+To, ile będzie ostre, zależy też od odległości i ogniskowej. Liczby są w artykule o [głębi ostrości](handbook:depth-of-field).
 
 [[opening]]
 

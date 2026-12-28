@@ -1,4 +1,4 @@
-## Qué es
+## Qué es el espacio negativo
 
 Algunas partes de una foto tienen poco dentro: un cielo despejado, agua en calma, niebla, una pared desnuda. La zona lisa que rodea al motivo se llama espacio vacío (espacio negativo). El propio motivo es entonces el espacio positivo.
 

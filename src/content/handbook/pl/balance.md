@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest równowaga na zdjęciu
 
 Wyobraź sobie, że zdjęcie opiera się na jednym punkcie pod swoim środkiem, jak huśtawka z deski. Rzeczy po lewej ciągną je w jedną stronę, rzeczy po prawej w drugą. To, jak mocno coś zdaje się przyciągać uwagę na swoją stronę, nazywa się ciężarem wizualnym.
 

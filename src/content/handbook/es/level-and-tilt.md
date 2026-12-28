@@ -1,6 +1,6 @@
-## Qué es
+## Qué son la inclinación y el plano holandés
 
-Sujeta una cámara y gírala como un volante. Ese giro es la inclinación de la foto (giro lateral, «roll» en inglés). A cero grados, un mar en calma va exactamente paralelo al borde del encuadre. Inclina la cámara y el mar se inclinará hacia el lado contrario.
+Sujeta una cámara y gírala como un volante. Ese giro es la inclinación de la foto (giro lateral, «roll» en inglés). A cero grados, un mar en calma va exactamente paralelo al borde del encuadre. Inclina la cámara y el mar se inclinará hacia el lado contrario (horizonte caído). Si el giro es grande y buscado, se habla de plano holandés o aberrante.
 
 [[turn]]
 
@@ -8,7 +8,7 @@ Sujeta una cámara y gírala como un volante. Ese giro es la inclinación de la 
 
 **Un giro pequeño** mueve los extremos de una línea larga. Con una inclinación de 1 grado, un extremo de una línea que cruza todo el encuadre queda más alto que el otro: la diferencia es de alrededor del 1,7 % del ancho del encuadre. En una foto de 6000 píxeles de ancho son unos 100 píxeles.
 
-**Un giro grande** cambia toda la imagen. Las cosas verticales se inclinan y el suelo parece deslizarse. En el cine esto se llama plano holandés y se usa para que una escena resulte inquietante.
+**Un giro grande** cambia toda la imagen. Las cosas verticales se inclinan y el suelo parece deslizarse. En el cine, el plano holandés se usa para que una escena resulte inquietante.
 
 [[two]]
 

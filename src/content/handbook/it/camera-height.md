@@ -1,8 +1,8 @@
-## Che cos’è
+## Che cosa sono l’inquadratura dal basso e quella dall’alto
 
 L’altezza è il punto in cui si trova la fotocamera: vicino a terra, all’altezza della vita, sopra la testa. L’angolazione è dove punta: in alto, in piano o in basso. Una fotocamera appoggiata a terra può comunque guardare dritto davanti a sé.
 
-I nomi comuni partono dal soggetto:
+I nomi comuni delle inquadrature partono dal soggetto:
 
 - Altezza degli occhi: l’obiettivo è alto quanto gli occhi del soggetto. Per un bambino o un cane, vuol dire abbassarsi.
 - Dal basso: la fotocamera è più in basso e guarda in su.

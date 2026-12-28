@@ -1,8 +1,8 @@
-## What it is
+## What is aperture?
 
 Inside most camera lenses there is a hole that can be made larger or smaller. This opening is the aperture. Thin blades close around it.
 
-Its size is written as an f-number: f/2.8, f/8, f/16. A small number is a large hole. The number says how many times the width of the hole fits into the focal length (the millimetre number of the lens), so f/2 means one half and f/16 one sixteenth.
+Its size is written as an f-number, or f-stop: f/2.8, f/8, f/16. A small number is a large hole. The number says how many times the width of the hole fits into the focal length (the millimetre number of the lens), so f/2 means one half and f/16 one sixteenth.
 
 The usual full steps (stops) are 1.4, 2, 2.8, 4, 5.6, 8, 11, 16 and 22. Each one lets in half as much light as the one before.
 
@@ -10,7 +10,7 @@ The usual full steps (stops) are 1.4, 2, 2.8, 4, 5.6, 8, 11, 16 and 22. Each one
 
 ## What changes when you change it
 
-**A larger hole (smaller number).** More light comes in, so the [time](handbook:shutter-speed) can be shorter or [ISO](handbook:iso) lower. Less of the scene looks sharp from near to far (a small depth of field), and a distant background dissolves more.
+**A larger hole (smaller number).** More light comes in, so the [exposure time](handbook:shutter-speed) can be shorter or [ISO](handbook:iso) lower. Less of the scene looks sharp from near to far (a small depth of field), and a distant background dissolves more.
 
 **A smaller hole (larger number).** Less light comes in, and more of the scene looks sharp. From f/5.6 to f/11 the sharp part usually becomes about twice as deep.
 

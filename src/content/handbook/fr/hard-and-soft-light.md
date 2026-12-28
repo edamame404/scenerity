@@ -1,4 +1,4 @@
-## Ce que c’est
+## Que sont la lumière dure et la lumière douce ?
 
 Regardez le bord d’une ombre. S’il est net, on parle de lumière dure. Si l’ombre s’efface peu à peu, ou si on la trouve à peine, la lumière est douce.
 

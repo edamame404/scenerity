@@ -1,6 +1,6 @@
-## O que é
+## O que é o enquadramento
 
-O quadro termina em algum lugar, e cada coisa perto da borda acaba de um de três jeitos. Ela fica inteira, com algum espaço em volta. Ela é cortada. Ou ela apenas encosta na borda (tangência).
+Toda foto termina em algum lugar, e é o enquadramento que decide onde. Cada coisa perto da borda acaba de um de três jeitos. Ela fica inteira, com algum espaço em volta. Ela é cortada. Ou ela apenas encosta na borda (tangência).
 
 [[gondola]]
 

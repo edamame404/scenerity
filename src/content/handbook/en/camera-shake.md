@@ -1,4 +1,4 @@
-## What it is
+## What is camera shake?
 
 Nobody holds a camera perfectly still. While the shutter is open, small movements of the hands draw every point of the scene as a short trail (camera shake). If the trails are long enough to see, the whole photo looks soft.
 
@@ -8,7 +8,7 @@ This is a different thing from a moving subject, where the subject smears and th
 
 ## What changes when you change it
 
-**Shorter time.** Less movement fits into the photo. An old habit, taught in Nikon's own class notes, puts one over the focal length: about 1/50 of a second with a 50 mm lens, 1/300 with a 300 mm lens. Long lenses enlarge the scene and the shake with it. On a camera with a smaller sensor, people often use the full frame equivalent of the lens.
+**Shorter time.** Less movement fits into the photo. An old habit, taught in Nikon's own class notes, puts one over the focal length (the reciprocal rule): about 1/50 of a second with a 50 mm lens, 1/300 with a 300 mm lens. Long lenses enlarge the scene and the shake with it. On a camera with a smaller sensor, people often use the full frame equivalent of the lens.
 
 **Stabilisation.** Parts of the lens or the sensor move against the shake (IS, VR, SteadyShot). It allows a longer time by hand. A walking person stays as blurred as before, because it corrects only the camera.
 

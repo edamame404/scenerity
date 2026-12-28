@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono high key e low key
 
 Dimentica per un momento le cose che ci sono in una foto e guarda soltanto quanto è chiara ogni sua parte. Le zone scure si uniscono in forme scure, quelle chiare in forme chiare. Un cappotto nero davanti a un muro nero diventa una forma sola. Un cigno bianco sull’acqua scura resta separato.
 

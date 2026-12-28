@@ -1,8 +1,8 @@
-## Was das ist
+## Was ist das Belichtungsdreieck?
 
 Eine Kamera sammelt Licht ein wenig so, wie ein Eimer Regen sammelt. Wie viel hineinkommt, hängt davon ab, wie stark es regnet, wie weit die Öffnung ist und wie lange sie offen bleibt. Belichtung ist die Lichtmenge, die das Foto bekommt.
 
-Bei ein und derselben Szene bestimmen drei Einstellungen, wie hell das Bild wird:
+Bei ein und derselben Szene bestimmen drei Einstellungen, wie hell das Bild wird. Zusammen nennt man sie Belichtungsdreieck:
 
 - [Blende](handbook:aperture): wie weit die Öffnung im Objektiv ist.
 - [Verschlusszeit](handbook:shutter-speed): wie lange das Licht hereinkommt.

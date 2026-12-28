@@ -1,6 +1,6 @@
-## Qué es
+## Qué son los modos de exposición
 
-Tres ajustes deciden lo clara que queda una foto: la [abertura del objetivo](handbook:aperture), el [tiempo](handbook:shutter-speed) y la [ISO](handbook:iso). El modo de exposición indica cuáles eliges tú y cuáles elige la cámara.
+Tres ajustes deciden lo clara que queda una foto: la [abertura del objetivo](handbook:aperture), el [tiempo de exposición](handbook:shutter-speed) y la [ISO](handbook:iso). El modo de exposición indica cuáles eliges tú y cuáles elige la cámara.
 
 - **Automático (Auto).** La cámara elige casi todo.
 - **Programa (P).** La cámara elige la abertura y el tiempo. En muchas cámaras puedes girar un dial para obtener otra pareja con la misma luminosidad.

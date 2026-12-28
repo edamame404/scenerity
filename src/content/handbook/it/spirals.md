@@ -1,8 +1,8 @@
-## Che cos’è
+## Che cos’è una spirale
 
-Una spirale gira intorno a un centro e intanto se ne allontana. Un cerchio mantiene la distanza e si chiude.
+Una spirale è una curva geometrica che gira intorno a un centro e intanto se ne allontana. Un cerchio mantiene la distanza e si chiude.
 
-Le spirali si incontrano nelle conchiglie, nelle corde arrotolate, nei cancelli di ferro e nella pietra scolpita. Il ricciolo degli edifici antichi ha un nome suo, voluta.
+Spirali di tipi diversi si incontrano nelle conchiglie, nelle corde arrotolate, nei cancelli di ferro e nella pietra scolpita. Il ricciolo degli edifici antichi ha un nome suo, voluta.
 
 [[scrolls]]
 

@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa vuol dire aumentare la nitidezza
 
 In una foto un contorno è il punto in cui lo scuro incontra il chiaro. Aumentare la nitidezza rende un po’ più scuro il lato scuro e un po’ più chiaro il lato chiaro. L’occhio trova il contorno più facilmente, e la foto sembra più incisa. Non compare nessun dettaglio nuovo.
 

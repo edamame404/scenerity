@@ -1,4 +1,4 @@
-## Ce que c’est
+## Que sont la distorsion et l’aberration chromatique ?
 
 Un objectif laisse ses propres marques sur une image.
 
@@ -33,7 +33,7 @@ Un objectif laisse ses propres marques sur une image.
 - Des coins éclaircis peuvent montrer plus de bruit, comme le signalent trois fabricants.
 - Redresser les lignes courbées rogne les bords et réduit légèrement les détails visibles, dit Canon. Corriger la diffraction peut ajouter du bruit.
 - Un voile de lumière réduit le contraste et délave les couleurs. Il peut être difficile de retrouver les détails qu’il recouvre.
-- Sans corrections, les coins sombres restent. Certains photographes les veulent et les [ajoutent même plus tard](handbook:blur-and-vignette).
+- Sans corrections, les coins sombres restent. Certains photographes les veulent et ajoutent même un [vignetage à la retouche](handbook:blur-and-vignette).
 
 ## Ce que l’on en sait
 

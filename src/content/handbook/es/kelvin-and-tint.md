@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la temperatura de color
 
-El color de la luz se puede dar con un número, en kelvin (K). Los números bajos corresponden a una luz anaranjada, como la de una bombilla antigua, de unos 3000 K. Los altos corresponden a una luz azulada, como la de la sombra, de 7000 u 8000 K.
+El color de la luz se puede dar con un número, la temperatura de color, en kelvin (K). Los números bajos corresponden a una luz anaranjada, como la de una bombilla antigua, de unos 3000 K. Los altos corresponden a una luz azulada, como la de la sombra, de 7000 u 8000 K.
 
 En el menú del [balance de blancos](handbook:white-balance), este número le dice a la cámara qué luz debe verse blanca. Muchas cámaras ofrecen más o menos de 2500 a 10 000 K.
 

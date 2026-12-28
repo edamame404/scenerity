@@ -1,4 +1,4 @@
-## What it is
+## What is negative space?
 
 Some parts of a photo have little in them: a clear sky, calm water, fog, a bare wall. The plain area around a subject is called empty space (negative space). The subject itself is then the positive space.
 

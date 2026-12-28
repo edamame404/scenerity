@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono le linee implicite
 
-Alcune linee di una foto non ci sono. Nessuno le ha disegnate. Vedi tre lampioni, e il tuo occhio li unisce. Vedi un volto girato di lato, e vuoi sapere che cosa sta guardando. Una linea così si chiama implicita.
+Alcune linee di una foto non ci sono. Nessuno le ha disegnate. Vedi tre lampioni, e il tuo occhio li unisce. Vedi un volto girato di lato, e vuoi sapere che cosa sta guardando. Una linea così si chiama implicita, e può essere una delle linee di forza di una foto, proprio come una linea visibile.
 
 Una [linea guida](handbook:leading-lines) è un oggetto: un sentiero, un muro, una ringhiera. Una linea implicita la crea chi guarda la foto.
 

@@ -1,4 +1,4 @@
-## What it is
+## What is rabatment?
 
 Take the short side of a photo and lay it along the long side. That marks out a square at one end of the frame. The inner side of the square is the line this method uses. The word rabatment names both the folding down of the side and the line itself.
 
@@ -10,7 +10,7 @@ The line can be used in two ways. The subject or a border in the scene can go on
 
 ## What changes with the shape of the frame
 
-Thirds stay at the same percentages in any frame. The sides of the squares move with its [shape](handbook:aspect-ratio), and in some shapes they land on the lines of another method:
+Thirds stay at the same percentages in any frame. The sides of the squares move with the [shape of the frame](handbook:aspect-ratio), and in some shapes they land on the lines of another method:
 
 - 5:4: on the lines of fifths, at 20 and 80 percent
 - 4:3: on the [quarters](handbook:other-grids)

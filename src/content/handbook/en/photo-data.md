@@ -1,8 +1,8 @@
-## What it is
+## What is EXIF data?
 
-A camera writes notes into the file beside the picture (metadata, or Exif for the part that cameras fill in). They can hold the shutter speed, aperture, ISO, focal length, camera, lens, date and time. There is also room for a place, the name of the author and a line about copyright.
+A camera writes notes into the file beside the picture (metadata, or EXIF data for the part that cameras fill in). They can hold the shutter speed, aperture, ISO, focal length, camera, lens, date and time. There is also room for a place, the name of the author and a line about copyright.
 
-Makers add notes of their own, for example which [look](handbook:in-camera-look) was chosen in the camera.
+Makers add notes of their own, for example which [JPEG settings](handbook:in-camera-look) were chosen in the camera.
 
 ## Where to look
 

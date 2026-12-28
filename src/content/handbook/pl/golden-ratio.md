@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest złoty podział
 
 Podziel odcinek na dwie nierówne części tak, żeby większa była około 1,618 raza dłuższa od mniejszej. Cały odcinek jest wtedy około 1,618 raza dłuższy od większej części. To złota proporcja, a taki podział nazywa się złotym podziałem.
 
@@ -16,7 +16,7 @@ Mały motyw może leżeć na jednej siatce i mijać się z drugą. Większy czę
 
 ## Złoty prostokąt
 
-Kadr też może mieć taką proporcję: jego długi bok jest wtedy 1,618 raza dłuższy od krótkiego. Odetnij z jednego końca kwadrat, a część, która zostanie, znów będzie miała ten sam kształt. Przez takie kwadraty rysuje się [złotą spiralę](handbook:golden-spiral). Linie na 38 i 62% pasują do kadru o dowolnym [formacie](handbook:aspect-ratio).
+Kadr też może mieć taką proporcję: jego długi bok jest wtedy 1,618 raza dłuższy od krótkiego. Odetnij z jednego końca kwadrat, a część, która zostanie, znów będzie miała ten sam kształt. Przez takie kwadraty rysuje się [złotą spiralę](handbook:golden-spiral). Linie na 38 i 62% pasują do każdego [formatu kadru](handbook:aspect-ratio).
 
 [[rectangle]]
 

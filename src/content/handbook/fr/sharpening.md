@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que l’accentuation de la netteté ?
 
 Sur une photo, un contour est un endroit où le sombre rencontre le clair. L’accentuation rend le côté sombre un peu plus sombre et le côté clair un peu plus clair. L’œil trouve alors plus facilement le contour, et la photo paraît plus nette. Aucun détail nouveau n’apparaît.
 

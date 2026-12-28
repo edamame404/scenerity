@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la fotografia in bianco e nero
 
 Una foto in bianco e nero (monocromatica) conserva quanto è chiara ogni cosa e ne elimina il colore. La fotocamera o il programma di fotoritocco deve decidere quale grigio diventa ogni colore.
 

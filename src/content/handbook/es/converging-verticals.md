@@ -1,4 +1,4 @@
-## Qué es
+## Qué son las verticales convergentes
 
 Apunta la cámara hacia arriba, a un edificio alto, y en la foto sus paredes se acercarán entre sí hacia la parte superior. Apúntala hacia abajo desde un balcón y se acercarán hacia la parte inferior. En los dos casos las paredes son verticales (verticales convergentes o efecto trapecio).
 
@@ -26,7 +26,7 @@ Una cámara inclinada hacia un lado inclina todas las líneas el mismo ángulo (
 
 **Al hacer la foto.** Mantén la cámara a nivel, deja en la imagen el suelo que sobra y recórtalo después. Algunos objetivos pueden deslizarse hacia arriba mientras la cámara sigue a nivel (objetivo descentrable).
 
-**Al editar.** Una herramienta de perspectiva estira la foto hasta que las paredes quedan paralelas. En el programa gratuito darktable puedes dibujar líneas a lo largo de las paredes o dejar que el programa las busque. Su manual dice que corregir el 80 o el 90 % puede resultar a veces más natural.
+**Al editar.** Una herramienta para corregir la perspectiva estira la foto hasta que las paredes quedan paralelas. En el programa gratuito darktable puedes dibujar líneas a lo largo de las paredes o dejar que el programa las busque. Su manual dice que corregir el 80 o el 90 % puede resultar a veces más natural.
 
 ## Lo que cuesta
 

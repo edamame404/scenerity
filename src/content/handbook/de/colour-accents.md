@@ -1,10 +1,10 @@
-## Was das ist
+## Was sind Farbakzente, was warme und kalte Farben?
 
 Ein Farbakzent ist eine kleine Fläche, deren Farbe sich deutlich von allem ringsum unterscheidet: ein roter Koffer auf grauem Stein, ein gelber Mantel im Nebel.
 
 [[suitcase]]
 
-Farben werden außerdem warm oder kalt genannt. Mit warm sind meist Rot, Orange und Gelb gemeint, mit kalt meist Blau und Blaugrün. Wo genau die Grenze zwischen den beiden Gruppen verläuft, geben die Quellen unterschiedlich an.
+Außerdem unterscheidet man warme und kalte Farben. Mit warm sind meist Rot, Orange und Gelb gemeint, mit kalt meist Blau und Blaugrün. Wo genau die Grenze zwischen den beiden Gruppen verläuft, geben die Quellen unterschiedlich an.
 
 ## Was sich ändert, wenn man es verändert
 

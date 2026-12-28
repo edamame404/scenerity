@@ -1,4 +1,4 @@
-## Qué es
+## Qué es el método de las diagonales
 
 Traza una línea desde cada esquina de la foto de modo que divida la esquina justo por la mitad, a 45°. Salen cuatro líneas. El método de las diagonales propone colocar un detalle importante, como un ojo o una mano, sobre una de ellas.
 

@@ -1,6 +1,6 @@
-## Qué es
+## Qué son la hora dorada y la hora azul
 
-La misma calle cambia de la mañana a la noche porque la luz cambia con la altura del sol, las nubes y las lámparas.
+La misma calle cambia de la mañana a la noche porque la luz cambia con la altura del sol, las nubes y las lámparas. Con el sol bajo se habla de hora dorada, y con el sol un poco por debajo del horizonte, de hora azul.
 
 La altura del sol se lee fácilmente en una sombra. Con el sol a media altura en el cielo, a 45 grados, un poste y su sombra miden lo mismo. A 30 grados la sombra mide 1,7 veces lo que el poste, y a 10 grados casi 6 veces.
 
@@ -30,7 +30,7 @@ Una herramienta de planificación la cuenta desde que el sol está a 6 grados de
 
 - La luz del sol bajo cambia deprisa. Dos fotos hechas con diez minutos de diferencia pueden no coincidir en color o luminosidad.
 - Una calle iluminada puede dar a la cámara, de noche, entre 100 y 250 veces menos luz que el pleno sol. La foto necesita entonces un tiempo más largo, una abertura mayor o una sensibilidad ISO más alta.
-- Las cámaras cuentan con un determinado color de la luz. En una Canon, el ajuste de luz de día corresponde a unos 5200 kelvin (la unidad del color de la luz); el de sombra, a 7000, y el de bombillas corrientes, a 3200. Cuanto más bajo es el número, más anaranjada es la luz. Cuando varios tipos de luz se juntan en un encuadre, un [único ajuste](handbook:white-balance) solo le va bien a uno de ellos.
+- Las cámaras cuentan con un determinado color de la luz. En una Canon, el ajuste de luz de día corresponde a unos 5200 kelvin (la unidad del color de la luz); el de sombra, a 7000, y el de bombillas corrientes, a 3200. Cuanto más bajo es el número, más anaranjada es la luz. Cuando varios tipos de luz se juntan en un encuadre, un único [balance de blancos](handbook:white-balance) solo le va bien a uno de ellos.
 
 ## Qué encontraron los estudios
 

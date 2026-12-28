@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono le linee orizzontali, verticali e diagonali
 
 In una foto una linea dritta è di solito un bordo: di un muro, di un gradino, di un’ombra, del mare. Può essere orizzontale, verticale o obliqua (diagonale). La parola diagonale si usa in due modi. Può indicare qualsiasi linea obliqua, oppure solo la linea che va da un angolo dell’inquadratura a quello opposto.
 

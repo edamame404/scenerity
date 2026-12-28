@@ -1,6 +1,6 @@
-## Was das ist
+## Worum geht es beim Bildausschnitt eines Porträts?
 
-Sobald ein Mensch im Bild ist, stellen sich zwei Fragen. Wie viel Platz bleibt über dem Kopf (Kopfraum)? Und wenn nicht der ganze Körper hineinpasst, wo schneidet ihn der Bildrand ab?
+Ist ein Mensch im Bild, etwa bei einem Porträt, wirft der Bildausschnitt zwei Fragen auf. Wie viel Platz bleibt über dem Kopf (Kopfraum)? Und wenn nicht der ganze Körper hineinpasst, wo schneidet ihn der Bildrand ab?
 
 Wo diese Seite verschiedene Ausschnitte zeigt, stehen Statuen an der Stelle von Menschen. So musste dafür niemand beschnitten werden.
 

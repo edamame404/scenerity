@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que la température de couleur ?
 
-La couleur de la lumière peut s’exprimer par un nombre, en kelvins (K). Les petits nombres correspondent à une lumière orange, comme celle d’une ampoule à l’ancienne, vers 3000 K. Les grands nombres correspondent à une lumière bleutée, comme celle de l’ombre, à 7000 ou 8000 K.
+La couleur de la lumière peut s’exprimer par un nombre, la température de couleur, en kelvins (K). Les petits nombres correspondent à une lumière orange, comme celle d’une ampoule à l’ancienne, vers 3000 K. Les grands nombres correspondent à une lumière bleutée, comme celle de l’ombre, à 7000 ou 8000 K.
 
 Dans le menu de la [balance des blancs](handbook:white-balance), ce nombre indique à l’appareil quelle lumière doit paraître blanche. Beaucoup d’appareils proposent environ 2500 à 10 000 K.
 

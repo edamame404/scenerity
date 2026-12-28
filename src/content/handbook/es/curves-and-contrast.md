@@ -1,4 +1,4 @@
-## Qué es
+## Qué es la curva de tonos
 
 El contraste es la distancia entre los tonos claros y los oscuros de una foto. Un control de contraste cambia esa distancia en todas partes a la vez. Una curva (curva de tonos) te deja elegir qué tonos se mueven.
 
@@ -10,7 +10,7 @@ Imagina un gráfico cuadrado. Abajo, de lado a lado, están los tonos tal como s
 
 **Un tramo más empinado** separa los tonos de esa parte, que ganan contraste. **Un tramo más plano** los acerca. Entre las mismas dos esquinas, una línea que es más empinada en un sitio tiene que ser más plana en otro.
 
-**Una forma de S** es empinada en el centro y plana en los dos extremos. Los tonos medios ganan contraste, y los más oscuros y los más claros pierden algo.
+**Una curva en S** es empinada en el centro y plana en los dos extremos. Los tonos medios ganan contraste, y los más oscuros y los más claros pierden algo.
 
 **Subir o bajar el centro** aclara u oscurece la foto, mientras el negro y el blanco pueden quedarse en su sitio.
 

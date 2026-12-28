@@ -1,6 +1,6 @@
-## Qué es
+## Qué es el punto de fuga
 
-Las cosas se ven más pequeñas cuanto más lejos están (perspectiva). La separación entre dos muros o dos raíles se reduce de la misma manera, así que las líneas paralelas que se alejan de ti se acercan entre sí en la foto. Si las prolongas, se juntan en un punto (el punto de fuga).
+Las cosas se ven más pequeñas cuanto más lejos están (perspectiva). La separación entre dos muros o dos raíles se reduce de la misma manera, así que las líneas paralelas que se alejan de ti (líneas de fuga) se acercan entre sí en la foto. Si las prolongas, se juntan en un punto (el punto de fuga).
 
 [[street]]
 

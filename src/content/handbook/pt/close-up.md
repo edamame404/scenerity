@@ -1,4 +1,4 @@
-## O que é
+## O que é a fotografia macro
 
 Você chega tão perto que uma coisa pequena ocupa boa parte do quadro: uma flor, um inseto, um anel. Toda lente tem uma distância mínima em que ainda consegue focar. Mais perto que isso, a foto fica sem nitidez, não importa para onde você gire o anel de foco.
 

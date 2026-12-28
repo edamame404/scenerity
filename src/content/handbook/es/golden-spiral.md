@@ -1,4 +1,4 @@
-## Qué es
+## Qué es la espiral áurea
 
 Una espiral da vueltas alrededor de un punto y se ensancha a medida que avanza. La espiral áurea crece siempre al mismo ritmo: con cada cuarto de vuelta se hace unas 1,618 veces más ancha. Ese número se llama número áureo o proporción áurea.
 

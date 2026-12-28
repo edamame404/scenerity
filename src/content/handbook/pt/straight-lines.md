@@ -1,4 +1,4 @@
-## O que é
+## O que são linhas horizontais, verticais e diagonais
 
 Uma linha reta em uma foto costuma ser uma borda: de uma parede, de um degrau, de uma sombra, do mar. Ela pode ser deitada (horizontal), em pé (vertical) ou inclinada (diagonal). A palavra diagonal é usada em dois sentidos. Pode ser qualquer linha inclinada ou só a linha que vai de um canto do quadro ao canto oposto.
 

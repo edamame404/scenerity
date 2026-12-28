@@ -1,6 +1,6 @@
-## O que é
+## O que é uma espiral
 
-Uma espiral gira em torno de um centro e, ao mesmo tempo, se afasta dele. Um círculo mantém a distância e se fecha.
+Uma espiral gira em torno de um centro e, ao mesmo tempo, se afasta dele, por exemplo a passos sempre iguais (espiral de Arquimedes) ou cada vez maiores (espiral logarítmica). Um círculo mantém a distância e se fecha.
 
 Há espirais em conchas, cordas enroladas, portões de ferro e pedra esculpida. O ornamento enrolado dos edifícios antigos tem nome próprio: voluta.
 
@@ -8,9 +8,9 @@ Há espirais em conchas, cordas enroladas, portões de ferro e pedra esculpida. 
 
 ## Dois tipos que você vai encontrar com frequência
 
-**Uniforme.** A distância entre as voltas é sempre a mesma, como em um tapete enrolado ou no sulco de um disco de vinil. Essa se chama espiral de Arquimedes.
+**Uniforme.** A distância entre as voltas é sempre a mesma, como em um tapete enrolado ou no sulco de um disco de vinil. Essa é a espiral de Arquimedes.
 
-**Crescente.** Cada volta é mais larga que a anterior o mesmo número de vezes, mais ou menos como em muitas conchas. Essa se chama espiral logarítmica. A [espiral áurea](handbook:golden-spiral) é dessa família, com um ritmo de crescimento fixo.
+**Crescente.** Cada volta é mais larga que a anterior o mesmo número de vezes, mais ou menos como em muitas conchas. Essa é a espiral logarítmica. A [espiral áurea](handbook:golden-spiral) é dessa família, com um ritmo de crescimento fixo.
 
 ## Como saber se uma espiral é áurea
 

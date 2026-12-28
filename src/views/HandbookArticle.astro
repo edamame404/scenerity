@@ -4,14 +4,18 @@ import { getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Figure from '../components/handbook/Figure.astro';
 import '../styles/handbook.css';
-import { langOf } from '../i18n';
+import { langOf, langInfo } from '../i18n';
 import { handbookHref } from '../lib/handbook-langs';
-import { handbook, articleLangs, hbWords } from '../lib/handbook';
+import { handbook, articleLangs, hbWords, picture } from '../lib/handbook';
+import { pageWords, withTerm, crumbs, person, site } from '../lib/search';
 interface Props { slug: string }
 const { slug } = Astro.props;
 const lang = langOf(Astro.url.pathname), W = hbWords(lang);
 const all = (await handbook(lang)).flatMap((c) => c.articles.map((a) => ({ ...a, chapter: c })));
 const i = all.findIndex((a) => a.slug === slug), { entry, chapter } = all[i], d = entry.data;
+const { articles, handbook: own } = pageWords(lang), S = articles?.[slug], front = own?.h1 ?? W.title;
+const named = (a: { slug: string; entry: typeof entry }) => withTerm(a.entry.data.title[lang], articles?.[a.slug]?.term, lang);   // links to a topic say its name the way its own headline does
+const headline = withTerm(d.title[lang], S?.term, lang), desc = S?.desc ?? d.summary[lang], image = picture(d.cover).src;
 const done = new Map(all.map((a) => [a.slug, a]));
 const html = (await getEntry('handbookText', `${lang}/${slug}`))!.rendered!.html
 	// Markdown does not see the end of **Words。** when a Japanese or Chinese letter follows without a space
@@ -25,22 +29,23 @@ for (const f of Object.keys(d.figures)) if (used.filter((u) => u === f).length !
 const related = d.related.map((r) => done.get(r)).filter((a) => a !== undefined);
 const near = [[all[i - 1], W.prev, 'prev'], [all[i + 1], W.next, 'next']] as const;
 ---
-<Base title={`${d.title[lang]} / ${W.title}`} description={d.summary[lang]} shadows={['w']} langs={await articleLangs(slug)}>
+<Base title={S?.title ?? `${d.title[lang]} / ${W.title}`} description={desc} shadows={['w']} langs={await articleLangs(slug)} image={image}
+	ld={[{ '@type': 'Article', headline, description: desc, image: [site + image], inLanguage: langInfo(lang).tag, mainEntityOfPage: site + handbookHref(lang, slug), author: person, publisher: person, isPartOf: { '@id': `${site + handbookHref(lang)}#page` } }, crumbs(lang, [front, headline], slug)]}>
 	<article class="wrap hb">
 		<div class="lab-head">
 			<div class="label crumb"><a href={handbookHref(lang)}>{W.title}</a> / <a href={`${handbookHref(lang)}#${chapter.id}`}>{chapter.title[lang]}</a></div>
-			<h1>{d.title[lang]}</h1>
+			<h1>{headline}</h1>
 			<p>{d.summary[lang]}</p>
 		</div>
 		<div class="hb-body">
 			{parts.map((part, k) => (k % 2 ? <Figure id={part} figure={d.figures[part]} eager={k === 1} /> : part.trim() && <div class="hb-text" set:html={part} />))}
 		</div>
 		<div class="hb-end">
-			{related.length > 0 && <section><h2>{W.related}</h2><ul>{related.map((a) => <li><a href={handbookHref(lang, a.slug)}>{a.entry.data.title[lang]}</a><p>{a.entry.data.summary[lang]}</p></li>)}</ul></section>}
+			{related.length > 0 && <section><h2>{W.related}</h2><ul>{related.map((a) => <li><a href={handbookHref(lang, a.slug)}>{named(a)}</a><p>{a.entry.data.summary[lang]}</p></li>)}</ul></section>}
 			{d.sources.length > 0 && <section><h2>{W.sources}</h2><ul class="hb-src">{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.name}</a></li>)}</ul></section>}
 		</div>
 		<nav class="hb-near" aria-label={W.nav}>
-			{near.map(([a, word, cls]) => a && <a href={handbookHref(lang, a.slug)} rel={cls} class={cls}><span>{word}</span><b>{a.entry.data.title[lang]}</b></a>)}
+			{near.map(([a, word, cls]) => a && <a href={handbookHref(lang, a.slug)} rel={cls} class={cls}><span>{word}</span><b>{named(a)}</b></a>)}
 		</nav>
 	</article>
 </Base>

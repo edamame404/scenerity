@@ -1,4 +1,4 @@
-## Ce que c’est
+## Que sont le high key et le low key ?
 
 Oubliez un instant ce que montre la photo et regardez seulement à quel point chaque partie est claire. Les zones sombres se rejoignent en formes sombres, les zones claires en formes claires. Un manteau noir devant un mur noir ne fait plus qu’une forme avec lui. Un cygne blanc sur une eau sombre s’en détache.
 

@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la armonía de color
 
-Dobla un arcoíris hasta formar un anillo, con el morado uniendo sus dos extremos, y tendrás un círculo cromático. Sirve para decir a qué distancia están dos colores.
+Dobla un arcoíris hasta formar un anillo, con el morado uniendo sus dos extremos, y tendrás un círculo cromático. Sirve para decir a qué distancia están dos colores, y según esa distancia se habla de distintas armonías de color:
 
 - **Un color** (monocromático): versiones más claras, más oscuras, más pálidas y más intensas del mismo color.
 - **Vecinos** (análogos): colores contiguos, como el rojo, el naranja y el amarillo.

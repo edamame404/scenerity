@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa vuol dire riempire l’inquadratura
 
 La stessa cosa può essere un piccolo segno in una foto oppure coprirla da un bordo all’altro. Qui conta quanta parte dell’inquadratura occupa. Un coleottero può riempire una foto, e una montagna può essere minuscola.
 

@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest symetria na zdjęciu
 
 Złóż w myślach obraz na pół. Jeśli obie połowy do siebie pasują, ma on symetrię osiową, czyli lustrzaną. Linię złożenia nazywa się osią. W budynku jest zwykle pionowa. Przy spokojnej wodzie biegnie poziomo, tam, gdzie rzeczy stykają się ze swoim odbiciem.
 
@@ -10,7 +10,7 @@ Kształt może się też powtarzać, obracając się wokół punktu, jak płatki
 
 ## Co się zmienia wraz z osią i miejscem
 
-**Gdzie leży oś.** Gdy oś jest pośrodku kadru, symetryczne może się stać całe zdjęcie. Gdy jest z boku, symetryczny jest tylko sam obiekt, a reszta pokazuje jego otoczenie.
+**Gdzie leży oś.** Gdy oś jest pośrodku kadru, symetryczne może się stać całe zdjęcie (kompozycja symetryczna). Gdy jest z boku, symetryczny jest tylko sam obiekt, a reszta pokazuje jego otoczenie.
 
 **Gdzie stoisz.** Gdy stoisz naprzeciwko środka fasady, obie jej strony mają na zdjęciu tę samą wielkość. Po kroku w bok bliższa połowa robi się większa, a rzeczy w różnej odległości przesuwają się względem siebie.
 

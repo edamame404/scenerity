@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest złota spirala
 
 Spirala wije się wokół punktu i stopniowo się rozszerza. Złota spirala rośnie w stałym tempie: z każdą ćwiartką obrotu staje się około 1,618 raza szersza. Tę liczbę nazywa się złotą proporcją.
 

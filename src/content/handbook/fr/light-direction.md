@@ -1,6 +1,6 @@
-## Ce que c’est
+## Que sont le contre-jour et la lumière de face ?
 
-La lumière atteint une chose depuis un endroit : de votre côté, de la gauche ou de la droite, d’en haut, ou de derrière la chose. Les ombres s’étendent à l’opposé de la lumière. Si l’ombre vient vers vous, la lumière est devant vous. Si elle se cache derrière la chose, la lumière est dans votre dos.
+La lumière atteint une chose depuis un endroit : de votre côté, de la gauche ou de la droite, d’en haut, ou de derrière la chose. Les ombres s’étendent à l’opposé de la lumière. Si l’ombre vient vers vous, la lumière est devant vous (contre-jour). Si elle se cache derrière la chose, la lumière est dans votre dos (lumière de face).
 
 [[sides]]
 
@@ -18,7 +18,7 @@ La lumière atteint une chose depuis un endroit : de votre côté, de la gauche
 
 ## La lumière sur un visage
 
-Les photographes de portrait ont des noms pour la place de la lampe principale. Droit devant et un peu plus haut, elle donne une petite ombre sous le nez (papillon). À environ 25 à 50 degrés sur un côté, elle met l’ombre du nez sur la joue (loop, « boucle » en anglais). Si la lampe est encore plus sur le côté, l’ombre du nez rejoint celle de la joue la plus éloignée et y laisse un triangle de lumière (Rembrandt). À 90 degrés, une moitié du visage est éclairée (split, « partagé » en anglais). Ces angles viennent de l’enseignement et varient un peu d’un professeur à l’autre. Aucune photo ne montre ici ces éclairages.
+Les photographes de portrait ont des noms pour la place de la lampe principale. Droit devant et un peu plus haut, elle donne une petite ombre sous le nez (papillon). À environ 25 à 50 degrés sur un côté, elle met l’ombre du nez sur la joue (loop, « boucle » en français). Si la lampe est encore plus sur le côté, l’ombre du nez rejoint celle de la joue la plus éloignée et y laisse un triangle de lumière (éclairage Rembrandt). À 90 degrés, une moitié du visage est éclairée (split, « partagé » en français). Ces angles viennent de l’enseignement et varient un peu d’un professeur à l’autre. Aucune photo ne montre ici ces éclairages.
 
 ## Ce que cela coûte
 

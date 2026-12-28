@@ -1,12 +1,12 @@
-## What it is
+## What is a spiral?
 
 A spiral turns around a centre and moves away from it at the same time. A circle keeps its distance and closes.
 
-You meet spirals in shells, coiled ropes, iron gates and carved stone. The scroll on old buildings has its own name, a volute.
+You meet different types of spiral in shells, coiled ropes, iron gates and carved stone. The scroll on old buildings has its own name, a volute.
 
 [[scrolls]]
 
-## Two kinds you will meet often
+## Two types you will meet often
 
 **Even.** The distance between the turns stays the same, as in a rolled carpet or the groove of an old record. This is called an Archimedean spiral.
 

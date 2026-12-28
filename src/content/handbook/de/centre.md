@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist ein zentrierter Bildaufbau?
 
-Ziehen Sie eine Linie senkrecht durch die Mitte des Fotos und eine waagerecht. Wo sie sich kreuzen, ist die Bildmitte. Ein Motiv kann genau auf diesem Punkt liegen oder nur auf einer der beiden Linien. Beides wird oft Zentrieren genannt.
+Ziehen Sie eine Linie senkrecht durch die Mitte des Fotos und eine waagerecht. Wo sie sich kreuzen, ist die Bildmitte. Ein Motiv kann genau auf diesem Punkt liegen oder nur auf einer der beiden Linien. Beides wird oft Zentrieren oder zentrierter Bildaufbau genannt.
 
 [[angel]]
 
@@ -33,7 +33,7 @@ Ein Test von 2023 verwendete Fotos eines einzelnen Gegenstands vor einem einfarb
 
 Ein anderes Team vermaß Tiere in den Druckgrafiken von Thomas Bewick, den Gemälden von George Stubbs und einem Tierbuch aus dem 13. Jahrhundert. Insgesamt waren die Tiere weder nach links noch nach rechts verschoben. Vor ihnen war etwas mehr Platz als hinter ihnen, vor allem bei Tieren, die nach links schauten.
 
-Auch der Blick geht zur Mitte. In [einer Studie mit 1003 Fotos](handbook:subject-and-attention) lagen 40 Prozent der Stellen, an denen der Blick von 15 Menschen haltmachte, in den mittleren 11 Prozent des Bildes. Die Autoren nennen zwei mögliche Gründe: Die Betrachter sitzen vor der Mitte des Bildschirms, und wer fotografiert, setzt das Interessante oft dorthin.
+Auch der Blick geht zur Mitte. In einer Studie mit 1003 Fotos (siehe [Was das Auge zuerst findet](handbook:subject-and-attention)) lagen 40 Prozent der Stellen, an denen der Blick von 15 Menschen haltmachte, in den mittleren 11 Prozent des Bildes. Die Autoren nennen zwei mögliche Gründe: Die Betrachter sitzen vor der Mitte des Bildschirms, und wer fotografiert, setzt das Interessante oft dorthin.
 
 ## Zum Ausprobieren
 

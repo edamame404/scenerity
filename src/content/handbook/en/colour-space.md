@@ -1,4 +1,4 @@
-## What it is
+## What are colour space and bit depth?
 
 A photo file stores every colour as three numbers: red, green and blue. The colour space says which real colours those numbers stand for. It works like a box of paints: a larger box holds stronger colours.
 

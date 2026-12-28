@@ -1,8 +1,8 @@
-## What it is
+## What is mixed lighting?
 
 Stand in a room in the evening with a lamp on and some blue light still in the window. A sheet of paper looks white to you in both places. In a photo it can come out orange beside the lamp and blue beside the window.
 
-[White balance](handbook:white-balance) tells the camera which colour of light to treat as white, and one setting covers the whole frame. When two kinds of light meet (mixed light), at least one of them keeps a tint.
+[White balance](handbook:white-balance) tells the camera which colour of light to treat as white, and one setting covers the whole frame. When two kinds of light meet (mixed lighting), at least one of them keeps a tint.
 
 [[door]]
 
@@ -29,7 +29,7 @@ Some lamps give almost a single colour. Under an old low-pressure sodium street 
 - **Remove one.** Switch off the lamp, or draw the curtain.
 - **Move.** Bring the subject closer to one light, so that the other adds less.
 - **Colour the flash.** Nikon's flash setting stands for about 5400 kelvin, the one for household bulbs (incandescent) for about 3000. An orange sheet over the [flash](handbook:flash) (a gel) brings its colour closer to the lamp.
-- **Edit areas separately.** Some editing programs, darktable among them, can set the white balance of one [selected area](handbook:local-edits) only.
+- **Edit areas separately.** Some editing programs, darktable among them, can set the white balance for just one [area chosen with a mask](handbook:local-edits).
 
 ## What it costs
 

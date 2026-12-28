@@ -1,4 +1,4 @@
-## Ce que c’est
+## Que sont le RAW, le JPEG et le HEIF ?
 
 Après la prise de vue, l’appareil peut garder l’image dans différentes sortes de fichiers.
 
@@ -32,7 +32,7 @@ Beaucoup d’appareils peuvent enregistrer deux fichiers pour une même prise de
 - Le HEIF peut poser des problèmes quand on le partage.
 - Enregistrer les deux remplit la carte plus vite et laisse deux fichiers à classer.
 
-Le RAW a aussi ses limites. Là où le capteur était entièrement saturé de lumière, [les détails manquent](handbook:histogram-and-clipping) également.
+Le RAW a aussi ses limites. Là où le capteur était entièrement saturé de lumière, les [détails sont également perdus](handbook:histogram-and-clipping).
 
 ## Ce que les études ont trouvé
 

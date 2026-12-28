@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la spirale d’or ?
 
 Une spirale tourne autour d’un point en s’élargissant. La spirale d’or grandit toujours dans la même proportion : à chaque quart de tour, elle devient environ 1,618 fois plus large. Ce nombre s’appelle le nombre d’or.
 

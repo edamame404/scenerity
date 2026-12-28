@@ -1,4 +1,4 @@
-## O que é
+## O que são figura e fundo
 
 Quando você olha para uma cena, vê algumas formas como coisas e o resto como o que está atrás delas (figura e fundo). Uma foto é plana, por isso a própria imagem precisa mostrar onde o assunto termina.
 
@@ -51,7 +51,7 @@ Em um estudo, oito estudantes procuraram animais ou veículos em fotos que passa
 
 Em outro, as imagens foram mostradas por cerca de um trigésimo de segundo, e a tarefa era perceber um animal ou comida. Retirar a cor mudou muito pouco o resultado médio. Algumas pessoas ficaram um pouco menos precisas, e reconhecer comida demorou um pouco mais.
 
-Um terceiro concluiu que os olhos vão mais cedo e com mais frequência para as partes nítidas de uma foto do que para as desfocadas. Quando a tarefa era encontrar uma área nítida ou uma desfocada, a desfocada foi encontrada mais depressa ([mais sobre isso](handbook:blur-and-vignette)). Dos dois últimos foram lidos apenas os resumos, e eles não dizem quantas pessoas participaram.
+Um terceiro concluiu que os olhos vão mais cedo e com mais frequência para as partes nítidas de uma foto do que para as desfocadas. Quando a tarefa era encontrar uma área nítida ou uma desfocada, a desfocada foi encontrada mais depressa ([desfoque e vinheta](handbook:blur-and-vignette)). Dos dois últimos foram lidos apenas os resumos, e eles não dizem quantas pessoas participaram.
 
 ## Para experimentar
 

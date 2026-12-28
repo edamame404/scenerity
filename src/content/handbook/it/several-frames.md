@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono le esposizioni multiple e l’HDR
 
-Una foto finita può essere composta da due o più scatti. A volte lo vedi subito, come quando due scene sono sovrapposte. Spesso la fotocamera o il telefono uniscono gli scatti da soli, e può capitare di non accorgersene.
+Una foto finita può essere composta da due o più scatti. A volte lo vedi subito, come quando due scene sono sovrapposte (esposizione multipla). Spesso la fotocamera o il telefono uniscono gli scatti da soli, come nell’HDR, e può capitare di non accorgersene.
 
 [[double]]
 

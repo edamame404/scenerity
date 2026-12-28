@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist ein Winkel?
 
 Ein Winkel gibt an, wie weit eine Linie gegenüber einer anderen gedreht ist. Gemessen wird er in Grad. Eine volle Drehung hat 360 Grad, eine Vierteldrehung 90.
 

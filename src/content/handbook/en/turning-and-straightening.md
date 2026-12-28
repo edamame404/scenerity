@@ -1,6 +1,6 @@
-## What it is
+## How do you straighten a crooked photo?
 
-You can turn a finished photo by a few degrees on the screen (rotation). When the aim is to make a line level or upright, it is called straightening.
+You can turn a finished photo by a few degrees on the screen (rotation). When the aim is to make a crooked line level or upright, it is called straightening.
 
 Many editors have a slider for the angle. Some also let you draw along something that was level or upright in real life, such as a window frame, and work out the angle themselves. NX Studio from Nikon and the free darktable both do this.
 

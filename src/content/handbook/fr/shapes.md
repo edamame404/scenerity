@@ -1,6 +1,6 @@
-## Ce que c’est
+## Quelles formes géométriques voit-on en photo ?
 
-Sur une photo, beaucoup de choses se rapprochent d’une forme simple. Une assiette est un cercle, une porte est un rectangle, un panneau stop a huit côtés (octogone). Une étoile est une forme dont les angles pointent tour à tour vers l’extérieur et vers l’intérieur.
+Sur une photo, beaucoup de choses se rapprochent d’une forme géométrique simple. Une assiette est un cercle, une porte est un rectangle, un panneau stop a huit côtés (octogone). Une étoile est une forme dont les angles pointent tour à tour vers l’extérieur et vers l’intérieur.
 
 Les choses en volume ont aussi des formes simples : une boîte, une canette (cylindre), un chapeau de fête (cône) ou un ballon (sphère).
 

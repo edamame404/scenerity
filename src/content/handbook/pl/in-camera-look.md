@@ -1,4 +1,4 @@
-## Co to jest
+## Co to są ustawienia JPEG w aparacie
 
 Gdy aparat zapisuje JPEG, obraz jest już po obróbce. Aparat ustawia kontrast, wyostrza krawędzie i usuwa drobne kropki. Często można to wzmocnić lub osłabić w menu, czasem wewnątrz [stylu obrazów](handbook:picture-styles).
 

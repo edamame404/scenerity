@@ -1,4 +1,4 @@
-## What it is
+## What are highlights, shadows, whites and blacks?
 
 An editing program can make a finished photo lighter or darker, as a whole or in parts. Most programs offer some of these sliders:
 

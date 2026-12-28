@@ -1,4 +1,4 @@
-## Was das ist
+## Was sind Fraktale in der Natur?
 
 Schauen Sie sich einen Baum an. Der Stamm teilt sich in Äste, die Äste teilen sich in Zweige. Ein kleiner Teil ähnelt dem Ganzen. Eine Form, die sich in verschiedenen Größen wiederholt, heißt Fraktal.
 

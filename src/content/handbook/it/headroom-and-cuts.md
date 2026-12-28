@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa decidere quando inquadri una persona
 
-Ogni volta che nell’inquadratura c’è una persona si presentano due domande. Quanto spazio resta sopra la testa? E se il corpo intero non ci sta, in che punto lo taglia il bordo della foto?
+Ogni volta che nell’inquadratura c’è una persona si presentano due domande. Quanto spazio resta sopra la testa? E se la figura intera non ci sta, in che punto la taglia il bordo della foto (mezzo busto, primo piano)?
 
 Dove questa pagina mostra ritagli diversi, al posto delle persone ci sono delle statue. Così non è stato necessario ritagliare nessuno.
 

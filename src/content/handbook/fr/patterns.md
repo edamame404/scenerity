@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce qu’un motif en photo ?
 
 Un motif est quelque chose qui se répète : des fenêtres, des carreaux, des chaises, des feuilles. S’il se répète dans une seule direction, il forme une rangée (frise). S’il se répète dans deux directions, il couvre une surface, comme un carrelage.
 
@@ -24,7 +24,7 @@ Un élément de la rangée peut être différent par sa couleur, sa forme, sa ta
 
 ## Texture et lumière
 
-Une lumière qui glisse sur une surface [depuis le côté](handbook:light-direction) donne une petite ombre à chaque relief, et la texture se voit davantage. De plus près, des détails plus fins apparaissent.
+Une [lumière de côté](handbook:light-direction) qui glisse sur une surface donne une petite ombre à chaque relief, et la texture se voit davantage. De plus près, des détails plus fins apparaissent.
 
 [[stump]]
 

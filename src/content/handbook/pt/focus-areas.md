@@ -1,4 +1,4 @@
-## O que é
+## O que é a área de foco
 
 A área de foco é a parte do quadro em que a câmera pode procurar algo para focar. Pode ser um ponto minúsculo, um retângulo médio (zona) ou quase a imagem toda (área ampla ou área total).
 

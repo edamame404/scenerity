@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist Farbharmonie?
 
-Biegen Sie einen Regenbogen zu einem Ring und verbinden Sie seine beiden Enden mit Purpur, dann haben Sie einen Farbkreis. An ihm lässt sich ablesen, wie weit zwei Farben auseinanderliegen.
+Biegen Sie einen Regenbogen zu einem Ring und verbinden Sie seine beiden Enden mit Purpur, dann haben Sie einen Farbkreis. An ihm lässt sich ablesen, wie weit zwei Farben auseinanderliegen. Nach diesem Abstand unterscheidet man die üblichen Farbharmonien:
 
 - **Eine Farbe** (monochromatisch): hellere, dunklere, blassere und kräftigere Varianten derselben Farbe.
 - **Nachbarn** (analog): Farben, die nebeneinanderliegen, etwa Rot, Orange und Gelb.
@@ -9,7 +9,7 @@ Biegen Sie einen Regenbogen zu einem Ring und verbinden Sie seine beiden Enden m
 
 [[close]]
 
-Es gibt mehr als einen Farbkreis. In dem der Maler liegt Rot gegenüber von Grün, Blau gegenüber von Orange und Gelb gegenüber von Violett. In dem der Bildschirme liegt Rot gegenüber von Cyan, Grün gegenüber von Magenta und Blau gegenüber von Gelb.
+Es gibt mehr als einen Farbkreis, und jeder ergibt andere Komplementärfarben. In dem der Maler liegt Rot gegenüber von Grün, Blau gegenüber von Orange und Gelb gegenüber von Violett. In dem der Bildschirme liegt Rot gegenüber von Cyan, Grün gegenüber von Magenta und Blau gegenüber von Gelb.
 
 [[three]]
 

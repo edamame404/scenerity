@@ -1,4 +1,4 @@
-## What it is
+## What is exposure compensation?
 
 The camera [measures the light](handbook:metering) and plans how bright the photo will be. Exposure compensation is a way to say "lighter than that" or "darker than that". It is a dial or a button with plus and minus on it. On an iPhone it is the small sun beside the focus frame.
 

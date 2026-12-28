@@ -1,4 +1,4 @@
-## Qué es
+## Qué son los fractales en la naturaleza
 
 Mira un árbol. El tronco se divide en ramas, y las ramas, en ramitas. Una parte pequeña se parece al conjunto. Una forma que se repite a distintos tamaños se llama fractal.
 

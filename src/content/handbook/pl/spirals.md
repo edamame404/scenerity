@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest spirala
 
-Spirala obraca się wokół środka i jednocześnie się od niego oddala. Okrąg zachowuje stałą odległość i się zamyka.
+Spirala obraca się wokół środka i jednocześnie się od niego oddala, na przykład równomiernie (spirala Archimedesa) albo coraz szybciej (spirala logarytmiczna). Okrąg zachowuje stałą odległość i się zamyka.
 
 Spirale spotyka się w muszlach, zwiniętych linach, żelaznych bramach i rzeźbionym kamieniu. Zwój na starych budynkach ma własną nazwę, woluta.
 

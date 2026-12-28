@@ -1,6 +1,6 @@
-## O que é
+## O que é um ângulo
 
-Um ângulo diz o quanto uma linha está girada em relação a outra. Ele é medido em graus. Uma volta completa tem 360, e um quarto de volta tem 90.
+Na matemática, um ângulo diz o quanto uma linha está girada em relação a outra. Ele é medido em graus. Uma volta completa tem 360, e um quarto de volta tem 90.
 
 - Menos de 90 graus: um canto fechado (agudo)
 - Exatamente 90 graus: um canto como o de uma folha de papel (reto)

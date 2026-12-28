@@ -1,4 +1,4 @@
-## What it is
+## What are vibrance and saturation?
 
 Every colour in a photo can be described by three things: which colour it is (hue), how strong it is (saturation) and how light it is (lightness). Colour controls change one or more of them, in the whole photo or in one group of colours.
 
@@ -10,7 +10,7 @@ Every colour in a photo can be described by three things: which colour it is (hu
 
 ## What changes when you change it
 
-**One group of colours.** Many programs have separate controls for reds, yellows, greens, blues and others. GIMP has six groups, and Nikon's NX Studio has eight. Each group has the same three settings:
+**One group of colours.** Many programs have separate controls for reds, yellows, greens, blues and others. GIMP has six groups, and Nikon's NX Studio has eight. Each group has the same three settings (HSL):
 
 - **Hue** turns a colour towards its neighbours, for example red towards orange or towards pink.
 - **Saturation** makes only this group stronger or weaker.

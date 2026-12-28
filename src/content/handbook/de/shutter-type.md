@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist ein mechanischer, was ein elektronischer Verschluss?
 
 Der Verschluss startet und beendet die Aufzeichnung des Lichts. Eine Kamera kann mehrere Arten davon anbieten.
 

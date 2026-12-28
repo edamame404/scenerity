@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono l’otturatore meccanico e quello elettronico
 
 L’otturatore fa iniziare e finire la registrazione della luce. Una fotocamera può offrirne diversi tipi.
 

@@ -1,6 +1,6 @@
-## What it is
+## What is colour harmony?
 
-Bend a rainbow into a ring, with purple joining its two ends, and you have a colour wheel. It lets you say how far apart two colours are.
+Bend a rainbow into a ring, with purple joining its two ends, and you have a colour wheel. It lets you say how far apart two colours are. Advice on which colours go together (colour harmony) often names these schemes:
 
 - **One colour** (monochromatic): lighter, darker, paler and stronger versions of the same colour.
 - **Neighbours** (analogous): colours next to each other, such as red, orange and yellow.

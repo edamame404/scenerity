@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest wyostrzanie zdjęć
 
 Krawędź na zdjęciu to miejsce, w którym ciemne spotyka się z jasnym. Wyostrzanie trochę przyciemnia jej ciemną stronę i trochę rozjaśnia jasną. Oko łatwiej wtedy znajduje krawędź, a zdjęcie wydaje się wyraźniejsze. Nowych szczegółów nie przybywa.
 

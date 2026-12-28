@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest metoda przekątnych
 
 Z każdego rogu zdjęcia poprowadź linię, która dzieli ten róg dokładnie na pół, czyli pod kątem 45°. Powstaną cztery linie. Metoda przekątnych podpowiada, żeby na jednej z nich umieścić ważny szczegół, na przykład oko albo dłoń.
 

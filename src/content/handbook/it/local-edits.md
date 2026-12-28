@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è una maschera nel fotoritocco
 
-La maggior parte dei cursori cambia tutta la foto. Una maschera limita la modifica a una zona, e fuori da quella zona non succede nulla.
+La maggior parte dei cursori cambia tutta la foto. Una maschera limita la modifica a una sola parte (regolazione locale), e fuori da quella zona non succede nulla.
 
 [[sky]]
 
@@ -22,7 +22,7 @@ In camera oscura, prima dei computer, togliere luce a una parte della stampa la 
 
 **L’intensità.** Una modifica debole è più difficile da notare. Più modifiche deboli possono sommarsi.
 
-**La zona.** Un cielo più scuro mostra meglio le forme delle nuvole. Un soggetto più chiaro [si stacca](handbook:separation) da quello che ha dietro. Quando due lampade hanno colori diversi, una maschera ti permette di correggere ogni lato per conto suo, come descrive l’articolo sulla [luce mista](handbook:mixed-light).
+**La zona.** Un cielo più scuro mostra meglio le forme delle nuvole. Un soggetto più chiaro [si stacca dallo sfondo](handbook:separation). Quando due lampade hanno colori diversi, una maschera ti permette di correggere ogni lato per conto suo, come descrive l’articolo sulla [luce mista](handbook:mixed-light).
 
 [[gradient]]
 

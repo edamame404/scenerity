@@ -1,6 +1,6 @@
-## Qué es
+## Qué es un acento de color
 
-Un acento de color es una zona pequeña cuyo color se distingue con claridad de todo lo que la rodea: una maleta roja sobre piedra gris, un abrigo amarillo en la niebla.
+Una maleta roja sobre piedra gris o un abrigo amarillo en la niebla son acentos de color: zonas pequeñas cuyo color se distingue con claridad de todo lo que las rodea.
 
 [[suitcase]]
 

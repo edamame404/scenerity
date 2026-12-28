@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la trepidación
 
-Nadie sujeta una cámara completamente quieta. Mientras el obturador está abierto, los pequeños movimientos de las manos convierten cada punto de la escena en un trazo corto (trepidación). Si los trazos son lo bastante largos para verse, toda la foto parece poco nítida.
+Nadie sujeta una cámara completamente quieta. Mientras el obturador está abierto, los pequeños movimientos de las manos convierten cada punto de la escena en un trazo corto (trepidación). Si los trazos son lo bastante largos para verse, toda la foto sale movida y parece poco nítida.
 
 Es algo distinto de un motivo en movimiento, en el que el motivo sale borroso y las cosas quietas que lo rodean siguen nítidas. Esa parte del tema está en [Velocidad de obturación y movimiento](handbook:shutter-speed).
 
@@ -8,7 +8,7 @@ Es algo distinto de un motivo en movimiento, en el que el motivo sale borroso y 
 
 ## Qué cambia cuando lo cambias
 
-**Un tiempo más corto.** En la foto cabe menos movimiento. Una vieja costumbre, que también enseñan los apuntes de clase de Nikon, consiste en dividir uno entre la distancia focal: alrededor de 1/50 de segundo con un objetivo de 50 mm, 1/300 con uno de 300 mm. Los objetivos largos amplían la escena y, con ella, el movimiento. En una cámara con un sensor más pequeño se suele usar la distancia focal equivalente en formato completo.
+**Un tiempo más corto.** En la foto cabe menos movimiento. Una vieja costumbre (regla de la inversa de la focal), que también enseñan los apuntes de clase de Nikon, consiste en dividir uno entre la distancia focal: alrededor de 1/50 de segundo con un objetivo de 50 mm, 1/300 con uno de 300 mm. Los objetivos largos amplían la escena y, con ella, el movimiento. En una cámara con un sensor más pequeño se suele usar la distancia focal equivalente en formato completo.
 
 **Estabilización.** Unas piezas del objetivo o el sensor se mueven en sentido contrario al movimiento de la cámara (IS, VR, SteadyShot). Permite tiempos más largos a pulso. Una persona que camina sale igual de borrosa que antes, porque solo corrige el movimiento de la cámara.
 

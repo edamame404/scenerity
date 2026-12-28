@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest podwójna ekspozycja i łączenie ujęć
 
-Jedno gotowe zdjęcie może powstać z dwóch lub więcej ujęć. Czasem widać to od razu, na przykład gdy dwie sceny nakładają się na siebie. Często aparat lub telefon sam łączy ujęcia i można tego nie zauważyć.
+Jedno gotowe zdjęcie może powstać z dwóch lub więcej ujęć. Czasem widać to od razu, na przykład gdy dwie sceny nakładają się na siebie (podwójna ekspozycja). Często aparat lub telefon sam łączy ujęcia i można tego nie zauważyć.
 
 [[double]]
 

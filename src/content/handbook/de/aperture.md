@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist die Blende?
 
 In den meisten Kameraobjektiven gibt es ein Loch, das sich größer und kleiner stellen lässt. Diese Öffnung ist die Blende. Dünne Lamellen schließen sich um sie.
 
@@ -10,11 +10,11 @@ Die üblichen ganzen Stufen (Blendenstufen) sind 1.4, 2, 2.8, 4, 5.6, 8, 11, 16 
 
 ## Was sich ändert, wenn man sie verändert
 
-**Ein größeres Loch (kleinere Zahl).** Es kommt mehr Licht herein, die [Zeit](handbook:shutter-speed) kann also kürzer oder der [ISO-Wert](handbook:iso) niedriger sein. Von nah bis fern wirkt weniger von der Szene scharf (geringe Schärfentiefe), und ein weit entfernter Hintergrund verschwimmt stärker.
+**Ein größeres Loch (kleinere Zahl).** Es kommt mehr Licht herein, die [Verschlusszeit](handbook:shutter-speed) kann also kürzer oder der [ISO-Wert](handbook:iso) niedriger sein. Von nah bis fern wirkt weniger von der Szene scharf (geringe Schärfentiefe), und ein weit entfernter Hintergrund verschwimmt stärker.
 
 **Ein kleineres Loch (größere Zahl).** Es kommt weniger Licht herein, und mehr von der Szene wirkt scharf. Von f/5.6 auf f/11 wird der scharfe Bereich meist etwa doppelt so tief.
 
-Wie viel scharf ist, hängt auch von Entfernung und Brennweite ab. Zahlen dazu stehen unter [Was scharf ist und was unscharf](handbook:depth-of-field).
+Wie viel scharf ist, hängt auch von Entfernung und Brennweite ab. Zahlen dazu stehen unter [Schärfentiefe](handbook:depth-of-field).
 
 [[opening]]
 

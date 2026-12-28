@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cos’è il crop di una foto
 
-Ritagliare vuol dire tagliare via le parti esterne di una foto già fatta. Disegni un riquadro dentro l’immagine, e resta solo quello che c’è dentro.
+Ritagliare, o fare un crop, vuol dire tagliare via le parti esterne di una foto già fatta. Disegni un riquadro dentro l’immagine, e resta solo quello che c’è dentro.
 
 Il riquadro si può spostare, rimpicciolire o cambiare di forma.
 
@@ -18,7 +18,7 @@ Il riquadro si può spostare, rimpicciolire o cambiare di forma.
 
 ## A mano libera o in un formato fisso
 
-Con un riquadro libero ogni lato si muove per conto suo. Con un [formato](handbook:aspect-ratio) fisso, come 3:2 o 1:1, i lati si muovono insieme. Molti programmi disegnano una griglia dentro il riquadro, spesso con le linee dei [terzi](handbook:rule-of-thirds). Un modo per guardare con calma è spostare un lato alla volta e osservare che cosa tocca [il bordo](handbook:edges).
+Con un riquadro libero ogni lato si muove per conto suo. Con un [formato](handbook:aspect-ratio) fisso, come 3:2 o 1:1, i lati si muovono insieme. Molti programmi disegnano una griglia dentro il riquadro, spesso con le linee della [regola dei terzi](handbook:rule-of-thirds). Un modo per guardare con calma è spostare un lato alla volta e osservare che cosa tocca [il bordo dell’inquadratura](handbook:edges).
 
 ## Che cosa costa
 

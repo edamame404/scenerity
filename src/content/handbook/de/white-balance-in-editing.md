@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist ein nachträglicher Weißabgleich?
 
-Lampen, Sonne und Schatten geben Licht in unterschiedlichen Farben, und die Kamera entscheidet, welches davon als weiß gilt. Diese Entscheidung heißt [Weißabgleich](handbook:white-balance). In der Bearbeitung können Sie sie noch einmal treffen.
+Lampen, Sonne und Schatten geben Licht in unterschiedlichen Farben, und die Kamera entscheidet, welches davon als weiß gilt. Diese Entscheidung heißt [Weißabgleich](handbook:white-balance). In der Bearbeitung können Sie sie nachträglich ändern.
 
 Die meisten Programme haben dafür zwei Regler. Der eine geht von Blau nach Orange (Temperatur), der andere von Grün nach Rosa (Farbton oder Tönung).
 

@@ -1,8 +1,8 @@
-## Co to jest
+## Co to są siatki kompozycyjne
 
-[Zasada trójpodziału](handbook:rule-of-thirds) dzieli każdy bok kadru na trzy części. Z innymi małymi liczbami działa to tak samo.
+[Zasada trójpodziału](handbook:rule-of-thirds) dzieli każdy bok kadru na trzy części. Inne siatki kompozycyjne działają tak samo, tylko z innymi małymi liczbami.
 
-**Ćwiartki.** Trzy linie w każdym kierunku, szesnaście równych części. W każdym kierunku jedna linia przechodzi przez [środek](handbook:centre).
+**Ćwiartki.** Trzy linie w każdym kierunku, szesnaście równych części. W każdym kierunku jedna linia przechodzi przez [środek kadru](handbook:centre).
 
 **Piąte części.** Cztery linie w każdym kierunku, dwadzieścia pięć równych części. Żadna nie przechodzi przez środek.
 
@@ -31,7 +31,7 @@ Na zdjęciu taki blok może pokazać, gdzie mógłby się znaleźć duży motyw:
 
 ## Co o tym wiadomo
 
-Nie znaleziono badania, które sprawdzałoby na fotografiach ćwiartki, piąte części, proporcje muzyczne lub kanon strony książkowej. Wyjątkiem są linie oktawy, bo to linie trójpodziału, a [te badano](handbook:rule-of-thirds).
+Nie znaleziono badania, które sprawdzałoby na fotografiach ćwiartki, piąte części, proporcje muzyczne lub kanon strony książkowej. Wyjątkiem są linie oktawy, bo to [linie trójpodziału](handbook:rule-of-thirds), a te badano.
 
 W dwóch japońskich badaniach użyto prostych figur przeciętych linią na dwie części; przeczytano tylko ich streszczenia. W 1996 roku 53 studentów i 49 dzieci z przedszkola ustawiało sześć podziałów w kolejności i obu grupom najbardziej podobały się równe połowy. Następne w kolejności były u studentów 1:1,618 i 1:2,098, a u dzieci 1:3,885. W 1997 roku 63 studentów i 45 dzieci samodzielnie rysowało linię i znów najczęściej wychodziły połowy.
 

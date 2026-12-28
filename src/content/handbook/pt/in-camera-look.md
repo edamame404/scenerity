@@ -1,4 +1,4 @@
-## O que é
+## O que a câmera faz com contraste, nitidez e ruído
 
 Quando a câmera salva um JPEG, ela já editou a imagem. Ela define o contraste, reforça os contornos e apaga pontinhos. Muitas vezes dá para aumentar ou diminuir isso no menu, às vezes dentro de um [estilo de imagem](handbook:picture-styles).
 

@@ -1,4 +1,4 @@
-## What it is
+## What are implied lines?
 
 Some lines in a photo are not there. Nobody drew them. You see three lamps, and your eye joins them. You see a face turned to the side, and you want to know what it is looking at. Such a line is called implied.
 

@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la sensibilité ISO ?
 
 L’appareil recueille la lumière, puis décide de la luminosité à lui donner sur la photo. La sensibilité ISO est le nombre qui correspond à cette décision. Avec la même lumière, 200 ISO donnent un fichier deux fois plus lumineux que 100 ISO, et 400 ISO un fichier encore deux fois plus lumineux. Chaque doublement est un cran (IL).
 
@@ -32,7 +32,7 @@ Sur le Fujifilm X-T3, quand les deux limites sont atteintes et que la photo sera
 ## Ce que cela coûte
 
 - Une valeur élevée se paie par des ombres moins propres et un peu de marge en moins dans les parties claires.
-- Une valeur basse se paie en lumière. Dans une pièce sombre, cela peut entraîner un [temps plus long](handbook:shutter-speed) et une photo floue.
+- Une valeur basse se paie en lumière. Dans une pièce sombre, cela peut entraîner un [temps de pose plus long](handbook:shutter-speed) et une photo floue.
 - Les valeurs étendues basses réduisent l’écart possible entre le sombre et le clair sur le Fujifilm X-T3 et l’OM System OM-1 Mark II. Le manuel de Fujifilm prévient que des marbrures (bruit) peuvent apparaître aux valeurs étendues hautes.
 - [Supprimer le bruit](handbook:noise-reduction-and-grain) plus tard supprime aussi une partie des détails fins.
 

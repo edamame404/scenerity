@@ -1,9 +1,9 @@
-## Ce que c’est
+## Quelle est la différence entre AF-S et AF-C ?
 
 Quand vous appuyez à mi-course sur le déclencheur, l’appareil mesure la distance du sujet et règle l’objectif en conséquence. Le mode de mise au point détermine ce qui se passe ensuite.
 
-- **Faire la mise au point une fois.** L’appareil fait la mise au point et garde cette distance tant que le déclencheur reste enfoncé à mi-course. Le nom habituel est AF-S (AF ponctuel) ; Canon l’appelle One-Shot.
-- **Continuer à suivre.** L’appareil ajuste sans cesse la mise au point quand la distance change. C’est l’AF-C (AF continu), ou Servo chez Canon.
+- **Faire la mise au point une fois.** L’appareil fait la mise au point et garde cette distance tant que le déclencheur reste enfoncé à mi-course. Le nom habituel est AF-S (autofocus ponctuel) ; Canon l’appelle One-Shot.
+- **Continuer à suivre.** L’appareil ajuste sans cesse la mise au point quand la distance change. C’est l’AF-C (autofocus continu), ou Servo chez Canon.
 - **Laisser l’appareil décider.** Il commence par le premier mode et passe au second quand quelque chose bouge (AF-A, AI Focus). Tous les appareils ne l’ont pas.
 
 [[still]]

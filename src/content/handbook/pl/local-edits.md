@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest maska w obróbce zdjęć
 
 Większość suwaków zmienia całe zdjęcie. Maska ogranicza zmianę do jednego obszaru, a poza nim nic się nie dzieje.
 
@@ -22,7 +22,7 @@ W ciemni, przed epoką komputerów, przysłonięcie części odbitki przed świa
 
 **Siła.** Słabą zmianę trudniej zauważyć. Kilka słabych może się zsumować.
 
-**Obszar.** Na ciemniejszym niebie lepiej widać kształt chmur. Jaśniejszy główny motyw [odcina się](handbook:separation) od tego, co jest za nim. Gdy dwie lampy świecą różnymi kolorami, maska pozwala skorygować każdą stronę osobno, co opisuje artykuł o [świetle mieszanym](handbook:mixed-light).
+**Obszar.** Na ciemniejszym niebie lepiej widać kształt chmur. Jaśniejszy [główny motyw odcina się od tła](handbook:separation). Gdy dwie lampy świecą różnymi kolorami, maska pozwala skorygować każdą stronę osobno, co opisuje artykuł o [świetle mieszanym](handbook:mixed-light).
 
 [[gradient]]
 

@@ -1,6 +1,6 @@
-## Was das ist
+## Was bedeutet Kelvin beim Weißabgleich?
 
-Die Farbe von Licht lässt sich als Zahl angeben, in Kelvin (K). Niedrige Zahlen stehen für oranges Licht, etwa eine altmodische Glühlampe mit rund 3000 K. Hohe Zahlen stehen für bläuliches Licht, etwa Schatten mit 7000 oder 8000 K.
+Die Farbe von Licht lässt sich als Zahl angeben: als Farbtemperatur in Kelvin (K). Niedrige Zahlen stehen für oranges Licht, etwa eine altmodische Glühlampe mit rund 3000 K. Hohe Zahlen stehen für bläuliches Licht, etwa Schatten mit 7000 oder 8000 K.
 
 Im Menü für den [Weißabgleich](handbook:white-balance) sagt diese Zahl der Kamera, welches Licht weiß aussehen soll. Viele Kameras bieten etwa 2500 bis 10.000 K.
 

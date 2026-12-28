@@ -1,11 +1,11 @@
-## What it is
+## What are the camera modes P, A, S and M?
 
-Three settings decide how bright a photo becomes: the [opening of the lens](handbook:aperture), the [time](handbook:shutter-speed) and [ISO](handbook:iso). The exposure mode says which of them you choose and which the camera chooses.
+Three settings decide how bright a photo becomes: the opening of the lens ([aperture](handbook:aperture)), the time ([shutter speed](handbook:shutter-speed)) and [ISO](handbook:iso). The camera mode (exposure mode) says which of them you choose and which the camera chooses.
 
 - **Automatic (Auto).** The camera chooses nearly everything.
 - **Program (P).** The camera chooses the opening and the time. On many cameras you can turn a dial to get another pair with the same brightness.
-- **Aperture first (A or Av).** You choose the opening, the camera chooses the time.
-- **Shutter first (S or Tv).** You choose the time, the camera chooses the opening.
+- **Aperture first (aperture priority, A or Av).** You choose the opening, the camera chooses the time.
+- **Shutter first (shutter priority, S or Tv).** You choose the time, the camera chooses the opening.
 - **Manual (M).** You choose both.
 
 ISO is separate. In all of these except full automatic you can usually set it yourself or leave it to the camera.

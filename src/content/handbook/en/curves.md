@@ -1,4 +1,4 @@
-## What it is
+## What are S-curves and other curved lines?
 
 A curve is a line that changes direction little by little, without a corner. It can be a shore or a road.
 
@@ -10,7 +10,7 @@ A curve is a line that changes direction little by little, without a corner. It 
 
 [[rope]]
 
-**Two bends and more.** A line that turns one way and then the other looks like the letter S. If it goes on turning back and forth, it is a wave.
+**Two bends and more.** A line that turns one way and then the other looks like the letter S, and guides to composition call it an S-curve. If it goes on turning back and forth, it is a wave.
 
 [[canopy]]
 

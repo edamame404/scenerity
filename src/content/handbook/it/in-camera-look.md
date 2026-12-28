@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono le impostazioni JPEG della fotocamera
 
-Quando una fotocamera salva un JPEG, ha già modificato l’immagine. Regola il contrasto, rende più nitidi i contorni e cancella i puntini. Spesso puoi aumentare o ridurre questi interventi nel menu, a volte all’interno di uno [stile foto](handbook:picture-styles).
+Quando una fotocamera salva un JPEG, ha già modificato l’immagine. Regola il contrasto, rende più nitidi i contorni e cancella i puntini. Spesso puoi aumentare o ridurre questi interventi nelle impostazioni, a volte all’interno di uno [stile foto](handbook:picture-styles).
 
 - Il **contrasto** stabilisce la distanza tra scuro e chiaro. Il tono delle alte luci e quello delle ombre fanno lo stesso separatamente per l’estremo chiaro e per quello scuro.
 - La **schiaritura delle ombre** rende più chiare le zone scure e frena quelle chiare, zona per zona. Canon la chiama Auto Lighting Optimizer, Nikon D-Lighting attivo e Sony D-Range Optimizer.

@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que l’histogramme d’une photo ?
 
 Imaginez que l’on trie tous les points d’une photo selon leur luminosité. Les points noirs vont à gauche, les blancs à droite, et les autres entre les deux. Là où il y a beaucoup de points, le tas est haut. Ce graphique est l’histogramme. Beaucoup d’appareils l’affichent à l’écran, et la plupart des logiciels de retouche aussi.
 

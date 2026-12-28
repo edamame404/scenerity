@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest high key i low key
 
 Zapomnij na chwilę o tym, co jest na zdjęciu, i patrz tylko na to, jak jasna jest każda jego część. Ciemne obszary łączą się w ciemne kształty, jasne w jasne. Czarny płaszcz na tle czarnej ściany staje się z nią jednym kształtem. Biały łabędź na ciemnej wodzie pozostaje osobny.
 

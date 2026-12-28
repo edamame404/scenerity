@@ -1,4 +1,4 @@
-## O que é
+## O que é o balanço de brancos
 
 A luz tem cor. Uma lâmpada das antigas dá uma luz alaranjada, e a sombra aberta (com céu aberto acima) em um dia de sol é azulada. Você raramente percebe, porque os olhos se adaptam e o papel branco continua parecendo branco.
 
@@ -17,7 +17,7 @@ A câmera precisa que alguém lhe diga isso, ou então tem de adivinhar. O balan
 - Sombra a deixa mais quente ainda.
 - Tungstênio ou Incandescente, para lâmpadas das antigas, acrescenta azul.
 
-Um ajuste pronto também funciona em uma luz para a qual não foi feito. Sob o sol, Sombra deixa a foto dourada e Tungstênio a deixa azul. Você também pode indicar a luz [com um número](handbook:kelvin-and-tint) ou [medi-la](handbook:custom-white-balance) com um cartão cinza ou branco.
+Um ajuste pronto também funciona em uma luz para a qual não foi feito. Sob o sol, Sombra deixa a foto dourada e Tungstênio a deixa azul. Você também pode indicar a luz com um [número em kelvin](handbook:kelvin-and-tint) ou medi-la com um cartão cinza ou branco ([bater o branco](handbook:custom-white-balance)).
 
 ## Manter a luz quente
 
@@ -31,9 +31,9 @@ No modo automático, fotos do mesmo lugar podem sair com cores diferentes. Um aj
 
 ## O que isso custa
 
-- Um ajuste serve para uma luz. Com uma lâmpada e uma janela [no mesmo quadro](handbook:mixed-light), pelo menos uma das duas pode ficar com uma dominante de cor.
+- Um ajuste serve para uma luz. Com [luz mista](handbook:mixed-light) (uma lâmpada e uma janela no mesmo quadro), pelo menos uma das duas pode ficar com uma dominante de cor.
 - Um ajuste fixo continua o mesmo quando você sai da rua e entra em uma sala.
-- A cor pode ser [mudada depois](handbook:white-balance-in-editing). Um arquivo RAW deixa essa escolha em aberto, e um JPEG permite menos.
+- A cor pode ser [mudada na edição](handbook:white-balance-in-editing). Um arquivo RAW deixa essa escolha em aberto, e um JPEG permite menos.
 
 ## O que os estudos encontraram
 

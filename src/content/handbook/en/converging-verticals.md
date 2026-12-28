@@ -1,4 +1,4 @@
-## What it is
+## What are converging verticals?
 
 Point the camera up at a tall building and its walls draw together towards the top of the photo. Point it down from a balcony and they draw together towards the bottom. The walls are upright in both cases (converging verticals, or keystone effect).
 
@@ -26,7 +26,7 @@ A camera tipped to one side tilts every line by the same angle ([level and tilt]
 
 **While shooting.** Keep the camera level and leave the extra ground in the picture, then crop it off. Some lenses can slide upwards while the camera stays level (shift lens).
 
-**In editing.** A perspective tool stretches the photo until the walls are parallel. In the free program darktable you can draw lines along the walls, or let the program look for them. Its manual says that correcting 80 or 90 percent can sometimes look more natural.
+**In editing.** A perspective tool stretches the photo until the walls are parallel (keystone correction). In the free program darktable you can draw lines along the walls, or let the program look for them. Its manual says that correcting 80 or 90 percent can sometimes look more natural.
 
 ## What it costs
 

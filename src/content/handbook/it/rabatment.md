@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è il rabatment
 
 Prendi il lato corto di una foto e adagialo lungo il lato lungo. Così segni un quadrato a un’estremità dell’inquadratura. Il lato interno del quadrato è la linea che questo metodo usa. La parola rabatment indica sia il ribaltamento del lato sia la linea stessa.
 

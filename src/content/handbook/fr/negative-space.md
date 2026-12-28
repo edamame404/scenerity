@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que l’espace négatif ?
 
 Certaines parties d’une photo contiennent peu de choses : un ciel dégagé, une eau calme, du brouillard, un mur nu. La zone unie autour d’un sujet s’appelle l’espace vide (espace négatif). Le sujet lui-même est alors l’espace positif.
 
@@ -10,7 +10,7 @@ Vide ne veut pas forcément dire blanc ou sans rien. Un mur sombre ou des nuages
 
 **La taille apparente du sujet.** Plus il y a d’espace uni, plus le sujet devient petit dans l’image. Une petite chose dans un vaste espace peut sembler lointaine, seule ou libre. Cela dépend du sujet et de la personne qui regarde.
 
-**Le nombre de choses qui se disputent l’attention.** Chaque objet, chaque tache claire et chaque ligne marquée donne à l’œil un autre endroit où aller. Laisser des choses hors du cadre (simplification) en réduit le nombre.
+**Le nombre de choses qui se disputent l’attention.** Chaque objet, chaque tache claire et chaque ligne marquée donne à l’œil un autre endroit où aller. Laisser des choses hors du cadre (simplification) en réduit le nombre. Quand il en reste très peu, on parle souvent de photo minimaliste.
 
 **La forme de l’espace.** L’espace vide a lui aussi un contour. L’intervalle entre une aile et un bord, ou la bande au-dessus d’un mur, est une forme que vous pouvez élargir ou rétrécir.
 

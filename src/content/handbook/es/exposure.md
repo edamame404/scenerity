@@ -1,8 +1,8 @@
-## Qué es
+## Qué es el triángulo de exposición
 
 Una cámara recoge luz más o menos como un cubo recoge lluvia. Cuánta entra depende de lo fuerte que llueva, de lo ancha que sea la boca y del tiempo que esté abierta. La exposición es la cantidad de luz que recibe la foto.
 
-En una misma escena, tres ajustes deciden lo clara que sale la imagen:
+En una misma escena, tres ajustes (los lados del triángulo) deciden lo clara que sale la imagen:
 
 - [Abertura](handbook:aperture): lo ancho que es el orificio del objetivo.
 - [Velocidad de obturación](handbook:shutter-speed): cuánto tiempo entra la luz.

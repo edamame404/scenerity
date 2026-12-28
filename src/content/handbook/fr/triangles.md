@@ -1,13 +1,13 @@
-## Ce que c’est
+## Qu’est-ce qu’une composition triangulaire ?
 
-Un triangle a trois coins et trois côtés droits. Sur une photo, il peut apparaître de deux façons.
+Un triangle a trois coins et trois côtés droits. Dans une composition triangulaire, il peut apparaître de deux façons.
 
 - **Comme forme.** Un toit, une voile, une montagne ou un pan de ciel ont des bords que l’on peut suivre.
 - **Entre trois choses.** Trois visages, trois lampes ou trois oiseaux sont séparés, et l’œil les relie. Les côtés sont des [lignes suggérées](handbook:implied-lines).
 
 [[roof]]
 
-Le côté horizontal est souvent appelé la base. Le coin opposé (sommet) montre de quel côté pointe le triangle. Un groupe disposé avec un point haut au milieu et des points plus bas autour est aussi appelé une pyramide.
+Le côté horizontal est souvent appelé la base. Le coin opposé (sommet) montre de quel côté pointe le triangle. Un groupe disposé avec un point haut au milieu et des points plus bas autour est aussi appelé une pyramide (composition pyramidale).
 
 ## Ce qui change quand on le modifie
 

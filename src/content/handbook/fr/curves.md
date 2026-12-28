@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce qu’une ligne courbe ?
 
 Une courbe est une ligne qui change de direction peu à peu, sans former de coin. Ce peut être un rivage ou une route.
 

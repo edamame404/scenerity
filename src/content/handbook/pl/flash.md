@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest lampa błyskowa
 
-Lampa błyskowa dodaje własne światło na maleńki ułamek sekundy. Może być na aparacie albo stać z boku.
+Zdjęcie z lampą błyskową dostaje dodatkowe światło na maleńki ułamek sekundy. Lampa może być na aparacie albo stać z boku.
 
 Jej światło szybko słabnie z odległością. Coś dwa razy dalej dostaje około jednej czwartej światła. Dlatego bliska twarz może być jasna, a pokój za nią ciemny.
 
@@ -16,7 +16,7 @@ Jej światło szybko słabnie z odległością. Coś dwa razy dalej dostaje oko�
 
 [[daylight]]
 
-**Kierunek.** Lampa tuż obok obiektywu oświetla wszystko [od przodu](handbook:light-direction) i rzuca [twarde cienie](handbook:hard-and-soft-light) blisko za przedmiotami. Skierowana na białą ścianę lub sufit (błysk odbity) oświetla z większej powierzchni i cienie stają się bardziej miękkie.
+**Kierunek.** Lampa tuż obok obiektywu daje [światło od przodu](handbook:light-direction) i rzuca [twarde cienie](handbook:hard-and-soft-light) blisko za przedmiotami. Skierowana na białą ścianę lub sufit (błysk odbity) oświetla z większej powierzchni i cienie stają się bardziej miękkie.
 
 **Moment błysku.** Przy dłuższym naświetlaniu lampa może błysnąć na początku (pierwsza kurtyna) albo tuż przed końcem (druga, czyli tylna kurtyna). Przy drugiej kurtynie smuga poruszającej się lampki ciągnie się za nią.
 

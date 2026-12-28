@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce qu’une grille de composition ?
 
-La [règle des tiers](handbook:rule-of-thirds) partage chaque côté de l’image en trois. D’autres petits nombres fonctionnent de la même manière.
+La [règle des tiers](handbook:rule-of-thirds) partage chaque côté de l’image en trois. D’autres grilles de composition font la même chose avec d’autres petits nombres.
 
 **Quarts.** Trois lignes dans chaque sens, seize parties égales. Dans chaque sens, une ligne passe par [le milieu](handbook:centre).
 
@@ -31,7 +31,7 @@ Sur une photo, le bloc peut montrer où placer un grand sujet : un peu en haute
 
 ## Ce que l’on en sait
 
-On n’a trouvé aucune étude qui teste les quarts, les cinquièmes, les rapports musicaux ou le canon de la page sur des photographies. Les lignes de l’octave font exception, car ce sont les lignes des tiers, et [celles-ci ont été testées](handbook:rule-of-thirds).
+On n’a trouvé aucune étude qui teste les quarts, les cinquièmes, les rapports musicaux ou le canon de la page sur des photographies. Les lignes de l’octave font exception, car ce sont celles de la [règle des tiers](handbook:rule-of-thirds), qui a été testée.
 
 Deux études japonaises ont utilisé des figures simples coupées en deux par une ligne ; seuls leurs résumés ont été lus. En 1996, 53 étudiants et 49 enfants d’école maternelle ont classé six partages, et les deux groupes ont préféré les moitiés égales. Venaient ensuite 1:1,618 et 1:2,098 pour les étudiants, et 1:3,885 pour les enfants. En 1997, 63 étudiants et 45 enfants ont tracé la ligne eux-mêmes, et les moitiés ont de nouveau été les plus fréquentes.
 

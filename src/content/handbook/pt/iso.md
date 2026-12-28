@@ -1,4 +1,4 @@
-## O que é
+## O que é o ISO
 
 A câmera recolhe a luz e depois decide quanto vai clareá-la na foto. ISO é o número dessa decisão. Com a mesma luz, ISO 200 dá um arquivo duas vezes mais claro que ISO 100, e ISO 400, um arquivo duas vezes mais claro que ISO 200. Cada duplicação é um ponto (stop).
 

@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest rabatment
 
 Weź krótszy bok zdjęcia i odłóż go na dłuższym. W ten sposób na jednym końcu kadru wyznaczasz kwadrat. Jego wewnętrzny bok to linia, z której korzysta ta metoda. Słowo rabatment oznacza zarówno samo odłożenie boku, jak i tę linię.
 
@@ -10,7 +10,7 @@ Z linii można korzystać na dwa sposoby. Można umieścić na niej główny mot
 
 ## Co się zmienia wraz z formatem kadru
 
-Linie trójpodziału w każdym kadrze leżą na tych samych procentach. Boki kwadratów przesuwają się razem z jego [formatem](handbook:aspect-ratio) i w niektórych formatach trafiają na linie innej metody:
+Linie trójpodziału w każdym kadrze leżą na tych samych procentach. Boki kwadratów przesuwają się razem z [formatem kadru](handbook:aspect-ratio) i w niektórych formatach trafiają na linie innej metody:
 
 - 5:4: na linie podziału na piąte części, na 20% i 80%
 - 4:3: na linie [podziału na ćwiartki](handbook:other-grids)

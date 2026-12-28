@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce qui détache le sujet du fond ?
 
-Quand vous regardez une scène, vous voyez certaines formes comme des choses, et le reste comme ce qui se trouve derrière elles (figure et fond). Une photo est plate : c’est donc l’image elle-même qui doit montrer où finit le sujet.
+Quand vous regardez une scène, vous voyez certaines formes comme des choses, et le reste comme ce qui se trouve derrière elles (figure et fond). Une photo est plate : c’est donc l’image elle-même qui doit montrer où finit le sujet et le détacher du fond.
 
 Trois différences font une grande partie de ce travail :
 
@@ -51,7 +51,7 @@ Dans une étude, huit étudiants cherchaient des animaux ou des véhicules dans 
 
 Dans une autre, des images étaient montrées pendant environ un trentième de seconde, et il fallait repérer un animal ou de la nourriture. Supprimer la couleur changeait très peu le résultat moyen. Certaines personnes devenaient un peu moins précises, et la nourriture demandait un peu plus de temps.
 
-Une troisième a trouvé que le regard va plus tôt et plus souvent vers les parties nettes d’une photo que vers les parties floues. Quand il fallait trouver une zone nette ou une zone floue, c’est la floue qui était trouvée le plus vite ([en savoir plus](handbook:blur-and-vignette)). Seuls les résumés des deux dernières ont été lus, et ils ne disent pas combien de personnes ont participé.
+Une troisième a trouvé que le regard va plus tôt et plus souvent vers les parties nettes d’une photo que vers les parties floues. Quand il fallait trouver une zone nette ou une zone floue, c’est la floue qui était trouvée le plus vite (voir [Flou ajouté et coins plus sombres](handbook:blur-and-vignette)). Seuls les résumés des deux dernières ont été lus, et ils ne disent pas combien de personnes ont participé.
 
 ## À essayer
 

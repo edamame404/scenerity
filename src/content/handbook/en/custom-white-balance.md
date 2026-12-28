@@ -1,4 +1,4 @@
-## What it is
+## How do you use a grey card for white balance?
 
 You hold a grey or white card where your subject is, in the same light, and let the camera look at it. The camera reads the colour of the card and shifts all colours until the card has no tint. It then uses the same shift for the photos that follow (custom white balance).
 
@@ -29,14 +29,14 @@ A colour chart has many patches with known colours. You photograph it in the sam
 ## What it costs
 
 - You need a card, and a new reading each time the light changes.
-- One reading fits one light. With a lamp and a window [in the same frame](handbook:mixed-light), the other light keeps its tint.
+- One reading fits one light. With [a lamp and a window in the same frame](handbook:mixed-light), the other light keeps its tint.
 - The colour of a sunset or a candle is removed as well. Another [white balance](handbook:white-balance) can keep it.
 
 With [RAW files](handbook:raw-and-jpeg) you can photograph the card once and click on it later in editing. A JPEG gives less room. A 2019 study, read here only in summary, explains why: after white balance the camera changes the colours again, and this is hard to undo.
 
 ## What studies found
 
-In a 2025 study [with 20 people](handbook:white-balance), photos whose colour was set by eye were called more natural than photos corrected with a colour chart in 72 percent of the trials.
+In a 2025 [white balance](handbook:white-balance) study with 20 people, photos whose colour was set by eye were called more natural than photos corrected with a colour chart in 72 percent of the trials.
 
 A 2022 study photographed pieces of coloured silicone with one Nikon camera. In a box with even light (light box), the colours were further from the measured ones after calibrating with a grey card than without it. The article does not say that the photos without a card used the automatic mode.
 

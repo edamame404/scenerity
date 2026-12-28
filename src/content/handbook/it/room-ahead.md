@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa vuol dire lead room
 
 Un cigno visto di lato ha un davanti e un dietro. La parte di foto che ha davanti, dal lato verso cui guarda o si muove, è lo spazio davanti al soggetto (in inglese lead room). Per un volto, in inglese si dice spesso nose room o looking room, cioè spazio davanti al naso o allo sguardo. Un’abitudine diffusa è lasciare più spazio davanti che dietro.
 

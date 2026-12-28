@@ -1,6 +1,6 @@
-## What it is
+## What is close-up photography?
 
-You come so near that a small thing takes up much of the frame: a flower, an insect, a ring. Every lens has a shortest distance at which it can still focus. Nearer than that, the photo stays soft wherever you turn the ring.
+For a close-up you come so near that a small thing takes up much of the frame: a flower, an insect, a ring. Every lens has a shortest distance at which it can still focus. Nearer than that, the photo stays soft wherever you turn the ring.
 
 How large a thing is recorded can be written as a number (magnification). At 1:1, or life size, a beetle 1 centimetre long also takes up 1 centimetre on the sensor. The word macro is often used for this range. The zoom lens used for the dragonfly below reaches 0.15 of life size, and a macro lens reaches 1:1.
 

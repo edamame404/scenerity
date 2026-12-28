@@ -1,4 +1,4 @@
-## O que é
+## O que é um estilo de imagem
 
 A câmera precisa transformar em imagem pronta aquilo que o sensor registrou. Um estilo de imagem é uma receita pronta de cor, contraste e nitidez. A câmera a aplica quando salva um JPEG.
 

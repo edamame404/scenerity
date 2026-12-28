@@ -1,6 +1,6 @@
-## Was das ist
+## Was sind Serienaufnahme und Selbstauslöser?
 
-Diese Einstellung (Aufnahmebetriebsart) legt fest, was ein Druck auf den Auslöser bewirkt. Die Kamera kann ein einziges Foto machen, weiter fotografieren, solange Sie den Auslöser gedrückt halten (Serienaufnahme), erst einige Sekunden warten (Selbstauslöser) oder in festen Abständen von selbst fotografieren (Intervallaufnahme).
+Eine Einstellung der Kamera (Aufnahmebetriebsart) legt fest, was ein Druck auf den Auslöser bewirkt. Die Kamera kann ein einziges Foto machen, weiter fotografieren, solange Sie den Auslöser gedrückt halten (Serienaufnahme), erst einige Sekunden warten (Selbstauslöser) oder in festen Abständen von selbst fotografieren (Intervallaufnahme).
 
 [[gull]]
 

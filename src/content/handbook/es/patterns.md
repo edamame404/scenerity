@@ -1,4 +1,4 @@
-## Qué es
+## Qué son los patrones, el ritmo y la textura
 
 Un patrón es algo que se repite: ventanas, baldosas, sillas, hojas. Si se repite en una dirección, forma una fila (un friso). Si se repite en dos, cubre una superficie, como hacen las baldosas.
 
@@ -24,7 +24,7 @@ Una de las cosas de la fila puede tener otro color, otra forma, otro tamaño u o
 
 ## Textura y luz
 
-La luz que roza una superficie [desde un lado](handbook:light-direction) da a cada relieve una pequeña sombra, y la textura se nota más. Desde más cerca aparecen detalles más finos.
+La [luz lateral](handbook:light-direction), que roza una superficie desde un lado, da a cada relieve una pequeña sombra, y la textura se nota más. Desde más cerca aparecen detalles más finos.
 
 [[stump]]
 

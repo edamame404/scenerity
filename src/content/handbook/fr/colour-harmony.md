@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que l’harmonie des couleurs ?
 
-Courbez un arc-en-ciel en anneau, avec du pourpre pour joindre ses deux extrémités, et vous obtenez un cercle chromatique. Il permet de dire à quelle distance deux couleurs se trouvent l’une de l’autre.
+Courbez un arc-en-ciel en anneau, avec du pourpre pour joindre ses deux extrémités, et vous obtenez un cercle chromatique. Il permet de dire à quelle distance deux couleurs se trouvent l’une de l’autre. En harmonie des couleurs, plusieurs combinaisons ont un nom :
 
 - **Une seule couleur** (monochrome) : des versions plus claires, plus sombres, plus pâles et plus intenses de la même couleur.
 - **Des voisines** (analogues) : des couleurs qui se suivent, comme le rouge, l’orange et le jaune.

@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è lo spazio negativo
 
 In alcune parti di una foto c’è poco: un cielo sereno, l’acqua calma, la nebbia, un muro spoglio. La zona uniforme intorno a un soggetto si chiama spazio vuoto (spazio negativo). Il soggetto stesso è allora lo spazio positivo.
 

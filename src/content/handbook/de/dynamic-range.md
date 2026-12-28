@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist der Dynamikumfang?
 
 Stellen Sie sich in ein dämmriges Zimmer und schauen Sie zu einem sonnigen Fenster. Ihre Augen passen sich an, während Sie vom einen zum anderen blicken. Ein Foto muss beides in einem Bild unterbringen.
 
@@ -12,7 +12,7 @@ Der Abstand zwischen dem dunkelsten und dem hellsten Teil ist der Dynamikumfang.
 
 [[ends]]
 
-**Platz für die hellen Teile lassen.** Manche Kameras haben dafür eine Einstellung. Bei der Fujifilm X-T3 heißt sie Dynamikbereich und hat die Werte 100, 200 und 400 Prozent. Bei höheren Werten geht in den hellen Teilen weniger verloren. Canon hat die Tonwert Priorität.
+**Platz für die hellen Teile lassen.** Manche Kameras haben dafür eine Einstellung. Bei der Fujifilm X-T3 heißt sie Dynamikbereich und hat die Werte 100, 200 und 400 Prozent. Bei höheren Werten geht in den hellen Teilen weniger verloren. Canon hat die „Tonwert Priorität“.
 
 **Hell und Dunkel ausgleichen.** Active D-Lighting von Nikon und die D-Bereichspriorität (D Range Priority) der X-T3 sollen Einzelheiten an beiden Enden erhalten.
 

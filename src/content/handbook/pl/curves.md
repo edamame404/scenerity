@@ -1,4 +1,4 @@
-## Co to jest
+## Co to są linie krzywe
 
 Krzywa to linia, która zmienia kierunek stopniowo, bez załamania. Może nią być brzeg albo droga.
 
@@ -29,7 +29,7 @@ Krzywa, która wije się wokół punktu, ma osobny artykuł, [Spirale](handbook:
 ## Jakim kosztem
 
 - Długa krzywa potrzebuje miejsca, którego potem brakuje dla głównego motywu.
-- Niektóre obiektywy wyginają proste linie przy krawędzi kadru. Więcej w artykule [Co dodaje obiektyw](handbook:lens-traits).
+- Niektóre obiektywy wyginają proste linie przy krawędzi kadru. Więcej w artykule o [wadach optycznych](handbook:lens-traits).
 
 ## Co pisał Hogarth
 

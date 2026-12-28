@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce qu’exporter une photo ?
 
-Quand la retouche est terminée, le logiciel écrit un nouveau fichier destiné à être montré (exportation). Vous choisissez son nombre de pixels, son degré de compression et son type. Une même photo peut avoir une petite copie pour un message et une grande pour le papier.
+Quand la retouche est terminée, le logiciel écrit un nouveau fichier destiné à être montré (exportation). Vous choisissez son nombre de pixels, son degré de compression et son type. Une même photo peut avoir une petite copie pour un message et une grande pour l’impression.
 
 ## Ce qui change quand on modifie ces choix
 
@@ -22,7 +22,7 @@ Le même nombre donne des fichiers différents selon les photos.
 
 **Le type de fichier.** Le JPEG s’ouvre presque partout et supprime une partie des détails. Le PNG garde chaque pixel, et la feuille y occupait 3 981 Ko. WebP et AVIF sont souvent plus légers que le JPEG pour un aspect semblable. Les logiciels plus anciens ne les ouvrent pas toujours.
 
-**La couleur.** Beaucoup d’écrans sont réglés pour l’étendue de couleurs sRVB (sRGB). Un fichier enregistré dans [une étendue plus large](handbook:colour-space) peut avoir un aspect différent dans un logiciel qui n’en tient pas compte.
+**La couleur.** Beaucoup d’écrans sont réglés pour l’étendue de couleurs sRVB (sRGB). Un fichier enregistré dans un [espace colorimétrique](handbook:colour-space) plus large peut avoir un aspect différent dans un logiciel qui n’en tient pas compte.
 
 ## La taille sur papier
 
@@ -42,7 +42,7 @@ Un écran émet de la lumière, alors que le papier ne fait que la réfléchir. 
 
 - Les détails perdus dans une copie petite ou très compressée ne reviennent pas quand on l’agrandit.
 - Chaque nouvel enregistrement d’un JPEG peut en perdre encore un peu. Un gros fichier est plus long à envoyer et à ouvrir.
-- Le lieu où la photo a été prise peut voyager [dans le fichier](handbook:photo-data). Un iPhone l’inclut quand vous partagez une photo, sauf si vous désactivez Localisation dans Options.
+- Le lieu où la photo a été prise peut voyager dans les [données Exif](handbook:photo-data) du fichier. Un iPhone l’inclut quand vous partagez une photo, sauf si vous désactivez Localisation dans Options.
 
 ## Ce que les études ont trouvé
 

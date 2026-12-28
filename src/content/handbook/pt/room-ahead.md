@@ -1,6 +1,6 @@
-## O que é
+## O que é a regra do olhar
 
-Um cisne visto de lado tem frente e costas. A parte da foto que fica diante dele, do lado para onde ele olha ou se move, é o espaço à frente (em inglês, lead room). Quando se trata de um rosto, usam-se muito os nomes nose room e looking room, o espaço diante do nariz ou do olhar. Um costume comum é deixar mais espaço na frente do que atrás.
+Um cisne visto de lado tem frente e costas. A parte da foto que fica diante dele, do lado para onde ele olha ou se move, é o espaço à frente (em inglês, lead room). Quando se trata de um rosto, usam-se muito os nomes nose room e looking room, o espaço diante do nariz ou do olhar. Um costume comum é deixar mais espaço na frente do que atrás (regra do olhar).
 
 Um assunto virado para a câmera não tem esse lado.
 

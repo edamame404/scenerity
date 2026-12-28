@@ -1,6 +1,6 @@
-## O que é
+## O que são primeiro plano, segundo plano e fundo
 
-Muitas cenas podem ser divididas em três partes pela distância: o que está perto (primeiro plano), o que está no meio (plano intermediário) e o que está longe (fundo). Essas partes são chamadas de planos ou camadas. Uma foto pode ter as três ou só uma, e é você quem decide onde ficam as divisas.
+Muitas cenas podem ser divididas em três partes pela distância: o que está perto (primeiro plano), o que está no meio (segundo plano, ou plano intermediário) e o que está longe (terceiro plano, ou fundo). Essas partes são chamadas de planos ou camadas. Uma foto pode ter as três ou só uma, e é você quem decide onde ficam as divisas.
 
 [[bay]]
 

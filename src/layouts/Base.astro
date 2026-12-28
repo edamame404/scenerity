@@ -15,13 +15,15 @@ import Dapple from '../components/Dapple.astro';
 import LangPicker from '../components/LangPicker.astro';
 import { LANGS, langOf, langInfo, href, swapPath, t, type Lang } from '../i18n';
 import { handbookHref, HANDBOOK_LANGS } from '../lib/handbook-langs';
+import { site } from '../lib/search';
 
 // `langs`: the languages a page exists in, when that is not all of them; the others get no link to it
-interface Props { title?: string; description?: string; shadows?: string[]; langs?: Lang[]; }
+// `image`: the picture shown when somebody shares the page ('/photos/...'); `ld`: what the page is, for search engines (schema.org)
+interface Props { title?: string; description?: string; shadows?: string[]; langs?: Lang[]; image?: string; ld?: object[]; }
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
-const { title, description = L.homeDesc, shadows = [], langs = LANGS } = Astro.props;
-const full = title ? `${title} / Scenerity` : 'Scenerity';
+const { title, description = L.homeDesc, shadows = [], langs = LANGS, image, ld = [] } = Astro.props;
+const full = !title ? 'Scenerity' : title.startsWith('Scenerity') ? title : `${title} / Scenerity`;
 const path = Astro.url.pathname;
 const nav = [
 	[href(lang, '/street-photography/'), L.photographs],
@@ -29,7 +31,6 @@ const nav = [
 	...(HANDBOOK_LANGS.includes(lang) ? [[handbookHref(lang), L.handbook]] : []),
 	[href(lang, '/about/'), L.about],
 ];
-const site = 'https://scenerity.org';
 const others = LANGS.filter((l) => l !== 'en');
 ---
 <!doctype html>
@@ -44,14 +45,22 @@ const others = LANGS.filter((l) => l !== 'en');
 		<script type="speculationrules" is:inline set:html={JSON.stringify({ prefetch: [{ where: { href_matches: '/*' }, eagerness: 'moderate' }] })}></script>
 		<title>{full}</title>
 		<meta name="description" content={description} />
+		<!-- the one address of this page: www, http and ?theme= open it too -->
+		<link rel="canonical" href={site + path} />
 		<link rel="alternate" type="application/rss+xml" title="Scenerity" href={href(lang, '/rss.xml')} />
 		{langs.map((l) => <link rel="alternate" hreflang={langInfo(l).tag} href={site + swapPath(path, l)} />)}
 		<link rel="alternate" hreflang="x-default" href={site + swapPath(path, 'en')} />
+		<meta property="og:site_name" content="Scenerity" />
+		<meta property="og:type" content={ld.some((x) => (x as any)['@type'] === 'Article') ? 'article' : 'website'} />
+		<meta property="og:url" content={site + path} />
+		{image && <meta property="og:image" content={site + image} />}
+		{image && <meta name="twitter:card" content="summary_large_image" />}
 		<meta property="og:locale" content={langInfo(lang).og} />
 		<meta property="og:title" content={full} />
 		<meta property="og:description" content={description} />
 		<meta name="robots" content="noai, noimageai" />
 		<meta name="generator" content={Astro.generator} />
+		{ld.length > 0 && <script type="application/ld+json" is:inline set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}></script>}
 		{path === '/' && (
 			// someone who picked a language before gets the home page in it; every other address stays as it was opened
 			<script is:inline define:vars={{ others }}>

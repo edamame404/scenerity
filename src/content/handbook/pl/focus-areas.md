@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest punkt i obszar ostrości
 
-Obszar ostrości to część kadru, w której aparat może szukać czegoś, na co ustawi ostrość. Może to być maleńki punkt, średnia ramka (strefa) albo prawie cały obraz (szeroki obszar lub cały kadr).
+Przy automatycznym ustawianiu ostrości aparat szuka w kadrze czegoś, co ma być ostre. Część kadru, w której może szukać, to obszar ostrości (obszar AF). Może to być maleńki punkt, średnia ramka (strefa) albo prawie cały obraz (szeroki obszar lub cały kadr).
 
 W telefonie dotykasz ekranu, a obszar przesuwa się w to miejsce. Wiele aparatów z ekranem dotykowym potrafi to samo.
 

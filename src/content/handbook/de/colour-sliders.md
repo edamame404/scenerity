@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist der Unterschied zwischen Sättigung und Dynamik?
 
 Jede Farbe auf einem Foto lässt sich durch drei Dinge beschreiben: welche Farbe es ist (Farbton), wie kräftig sie ist (Sättigung) und wie hell sie ist (Helligkeit, auch Luminanz). Farbregler verändern eines oder mehrere davon, im ganzen Foto oder in einer Farbgruppe.
 

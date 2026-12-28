@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que le rabattement ?
 
 Prenez le petit côté d’une photo et couchez-le le long du grand côté. Cela délimite un carré à une extrémité de l’image. Le côté intérieur du carré est la ligne qu’utilise cette méthode. Le mot rabattement (en anglais, rabatment) désigne à la fois le fait de rabattre le côté et la ligne elle-même.
 

@@ -1,0 +1,414 @@
+{
+	"home": {
+		"title": "Scenerity : photographie de rue et essais photographiques",
+		"desc": "Photographie de rue à Barcelone, Rome, Vienne, Lviv et ailleurs, en argentique et en numérique, et un manuel de photographie en mots simples.",
+		"line": "Albums de photographie de rue au fil de mes voyages, en argentique et en numérique. Certaines photos servent aussi d’exemples dans mon [manuel de photographie](handbook)."
+	},
+	"handbook": {
+		"title": "Manuel de photographie : lumière, composition",
+		"desc": "Un manuel de photographie en mots simples : composition, lumière, réglages de l’appareil, couleur et retouche, en 87 articles courts avec des photos.",
+		"h1": "Manuel de photographie"
+	},
+	"articles": {
+		"subject-and-attention": {
+			"title": "Centre d’intérêt en photo : ce qui attire l’œil",
+			"desc": "Visages, mots et forts contrastes attirent l’œil, sujet ou pas. Ce qui devient le centre d’intérêt d’une photo, et ce que des études du regard ont mesuré.",
+			"term": "centre d’intérêt"
+		},
+		"centre": {
+			"title": "Composition centrée en photo : sujet au milieu",
+			"desc": "Le sujet au milieu de la photo : ce que change une composition centrée, et des tests où les gens ont le plus souvent choisi cette place.",
+			"term": "composition centrée"
+		},
+		"rule-of-thirds": {
+			"title": "Règle des tiers en photo : ce qu’on en sait",
+			"desc": "Deux lignes horizontales, deux verticales, neuf parties égales : la règle des tiers en photo, son nom qui date de 1797 et des études qui divergent."
+		},
+		"other-grids": {
+			"title": "Grille de composition photo : quarts, cinquièmes",
+			"desc": "Quarts, cinquièmes, rapports musicaux, canon de van de Graaf : d’autres grilles de composition que les tiers, ce qu’elles changent et ce que l’on en sait.",
+			"term": "grilles de composition"
+		},
+		"golden-ratio": {
+			"title": "Nombre d’or en photo : la grille et les tests",
+			"desc": "Le nombre d’or place des lignes à 38 et 62 % de l’image, tout près des tiers. Comment l’utiliser sur une photo, et des études qui se contredisent."
+		},
+		"golden-spiral": {
+			"title": "Spirale d’or en photographie : où est son centre",
+			"desc": "Où se trouve le centre de la spirale d’or, comment y placer un sujet, et le seul test sur des photos que l’on a trouvé : elle n’y avait aucun avantage."
+		},
+		"dynamic-symmetry": {
+			"title": "Symétrie dynamique et triangle d’or en photo",
+			"desc": "Diagonales, réciproques, triangle d’or : comment la symétrie dynamique de Jay Hambidge divise une photo, et pourquoi son origine antique est contestée.",
+			"term": "triangle d’or"
+		},
+		"diagonal-method": {
+			"title": "Méthode des diagonales en photo : lignes à 45°",
+			"desc": "La méthode des diagonales d’Edwin Westhoff trace une ligne à 45° depuis chaque coin de la photo. Ce qu’elle demande, et l’absence de test indépendant."
+		},
+		"rabatment": {
+			"title": "Rabatment ou rabattement : un carré dans l’image",
+			"desc": "Le rabattement, ou rabatment, place un carré à une extrémité de l’image. Son côté sert de ligne de composition : où il tombe en 3:2, 4:3 et 5:4.",
+			"term": "rabatment"
+		},
+		"room-ahead": {
+			"title": "Lead room : l’espace devant le sujet en photo",
+			"desc": "Laisser plus d’espace devant un sujet que derrière lui, c’est le « lead room ». Ce que cela change sur une photo, et ce que des tests ont trouvé.",
+			"term": "lead room"
+		},
+		"subject-size": {
+			"title": "Remplir le cadre en photo ou montrer le lieu",
+			"desc": "Remplir le cadre montre les détails, rester loin montre le lieu. Trois façons d’agrandir un sujet, et des études sur la taille que les gens préfèrent.",
+			"term": "remplir le cadre"
+		},
+		"negative-space": {
+			"title": "Espace négatif en photo : vide et simplicité",
+			"desc": "Ciel, eau calme ou mur nu autour du sujet : ce que l’espace négatif change dans une photo, comment l’obtenir, et des études sur la simplicité des images.",
+			"term": "espace négatif"
+		},
+		"edges": {
+			"title": "Bord de l’image en photo : sujet entier ou coupé",
+			"desc": "Une chose proche du bord de la photo reste entière, est coupée ou le touche tout juste. Ce que change chaque cas, et comment faire le tour du cadre."
+		},
+		"headroom-and-cuts": {
+			"title": "Cadrage portrait en photo : où s’arrête le cadre",
+			"desc": "Combien d’espace laisser au-dessus de la tête, et où le cadre coupe un bras ou une jambe. Les habitudes du cadrage de portrait, et l’absence de tests.",
+			"term": "cadrage portrait"
+		},
+		"horizon-placement": {
+			"title": "Ligne d’horizon en photo : en haut ou en bas",
+			"desc": "Un horizon haut donne de la place au sol, un horizon bas au ciel. Comment déplacer la ligne d’horizon d’une photo, ce que cela coûte et ce qu’on en sait."
+		},
+		"balance": {
+			"title": "Équilibre des masses en photo : ce qu’on en sait",
+			"desc": "Grande, sombre, claire ou colorée, une chose semble tirer la photo de son côté. L’équilibre des masses expliqué, avec des tests aux résultats partagés.",
+			"term": "équilibre des masses"
+		},
+		"groups": {
+			"title": "Règle des impairs en photo et loi de proximité",
+			"desc": "Trois sujets ou quatre ? Un grand test, avec de la nourriture, n’a pas confirmé la règle des impairs. Comment proximité et ressemblance créent un groupe.",
+			"term": "règle des impairs"
+		},
+		"separation": {
+			"title": "Détacher le sujet du fond en photo",
+			"desc": "Lumière, couleur, netteté : trois différences qui détachent le sujet du fond. Comment les modifier sur une photo, et ce qu’une silhouette garde ou perd."
+		},
+		"frame-within-a-frame": {
+			"title": "Cadre dans le cadre en photo, ou surcadrage",
+			"desc": "Une fenêtre, une arche ou des branches entourent le sujet : le cadre dans le cadre cache une partie de la scène, ajoute un plan et prend de la place.",
+			"term": "surcadrage"
+		},
+		"aspect-ratio": {
+			"title": "Format photo 4:3 ou 3:2 : ce qui change",
+			"desc": "3:2, 4:3, 16:9 ou carré : ce que chaque format de photo montre sur les côtés, la pente de sa diagonale et ce que l’on perd en recadrant.",
+			"term": "ratio"
+		},
+		"straight-lines": {
+			"title": "Lignes de force en photo : ce qu’elles changent",
+			"desc": "Lignes horizontales, verticales et obliques : ce qu’elles changent dans une photo, l’humeur que des livres leur prêtent et ce que des tests ont mesuré.",
+			"term": "lignes de force"
+		},
+		"angles": {
+			"title": "Mesurer un angle sur une photo et le nommer",
+			"desc": "Angle droit, aigu ou obtus : comment mesurer la pente d’une ligne sur une photo, et l’angle de la diagonale en 1:1, 4:3, 3:2 et 16:9."
+		},
+		"level-and-tilt": {
+			"title": "Horizon penché en photo et plan débullé",
+			"desc": "Sur une photo de 6 000 pixels de large, un horizon penché de 1 degré monte d’environ 100 pixels. Quelle ligne regarder, et ce que coûte la rotation.",
+			"term": "horizon penché"
+		},
+		"leading-lines": {
+			"title": "Lignes directrices en photo : effets et études",
+			"desc": "Un chemin, un mur ou une rambarde mène vers le sujet. Ce que les lignes directrices changent dans une photo, et des études du regard qui divergent."
+		},
+		"implied-lines": {
+			"title": "Lignes suggérées en photo : regards et rangées",
+			"desc": "Trois lampes en rang, un bras tendu, un regard : l’œil relie ce que personne n’a tracé. D’où viennent ces lignes suggérées, et ce qu’un pas de côté change."
+		},
+		"curves": {
+			"title": "Courbes en photographie : l’arc, le S, la vague",
+			"desc": "Arc, ligne en S ou vague : ce que les lignes courbes font dans une photo, la « ligne de beauté » de Hogarth et des tests sur le goût pour les courbes."
+		},
+		"spirals": {
+			"title": "Types de spirales : Archimède ou logarithmique",
+			"desc": "Spirale d’Archimède, logarithmique ou d’or : comment les distinguer, et mesurer celle d’un coquillage ou d’un escalier en colimaçon sur une photo."
+		},
+		"triangles": {
+			"title": "Composition triangulaire en photo : trois points",
+			"desc": "Un toit, ou trois visages que l’œil relie : la composition en triangle, le sens dans lequel elle pointe et des tests faits avec de simples triangles.",
+			"term": "composition triangulaire"
+		},
+		"shapes": {
+			"title": "Formes géométriques en photo : cercle, rectangle",
+			"desc": "Vu de côté, un cercle devient un ovale et un rectangle peut devenir un trapèze. Les formes géométriques sur une photo, et le goût pour les formes rondes.",
+			"term": "formes géométriques"
+		},
+		"symmetry": {
+			"title": "Symétrie en photo : axe, miroir et reflets",
+			"desc": "Où passe l’axe, ce que devient un reflet quand l’eau bouge. La symétrie en photo, et des tests où elle plaît pour des formes, moins pour des paysages."
+		},
+		"patterns": {
+			"title": "Motifs et répétition en photo : rythme, texture",
+			"desc": "Fenêtres, carreaux, feuilles : ce qu’un motif répété fait à une photo, ce qui arrive quand un élément le rompt, et d’où vient l’effet moiré.",
+			"term": "répétition"
+		},
+		"natural-geometry": {
+			"title": "Fractales dans la nature : exemples en photo",
+			"desc": "Branches, nuages, feuilles : la nature répète des formes à plusieurs tailles. Fractales, angle d’or, et des études sur le niveau de détail préféré."
+		},
+		"vanishing-points": {
+			"title": "Point de fuite en photo : un, deux ou trois",
+			"desc": "Des lignes parallèles semblent se rejoindre au loin, au point de fuite. Ce qu’il devient sur la photo quand vous tournez l’appareil, marchez ou le levez."
+		},
+		"distance-and-focal-length": {
+			"title": "Focale en photo : zoomer ou se rapprocher",
+			"desc": "Zoomer change ce qui entre dans le cadre, se déplacer change la taille du premier plan face au lointain. La focale expliquée, avec l’équivalent 35 mm."
+		},
+		"camera-height": {
+			"title": "Plongée et contre-plongée en photo : les effets",
+			"desc": "Vu d’en haut, d’en bas ou à hauteur des yeux : ce que changent la plongée et la contre-plongée en photo, et des études qui ne s’accordent pas.",
+			"term": "plongée, contre-plongée"
+		},
+		"converging-verticals": {
+			"title": "Corriger la perspective en photo : murs penchés",
+			"desc": "Appareil levé, les murs penchent l’un vers l’autre. D’où vient l’effet, ce qui se passe quand on corrige la perspective, et ce que la photo y perd.",
+			"term": "verticales convergentes"
+		},
+		"layers-and-depth": {
+			"title": "Premier plan, second plan, arrière-plan en photo",
+			"desc": "Chevauchement, taille, texture, brume : les signes qui donnent de la profondeur à une photo plate, du premier plan à l’arrière-plan.",
+			"term": "premier plan, arrière-plan"
+		},
+		"light-and-dark": {
+			"title": "High key et low key en photo : clair et sombre",
+			"desc": "Une photo surtout claire est dite high key, une photo surtout sombre low key. Comment repérer les formes claires et sombres, et ce que change le contraste.",
+			"term": "high key, low key"
+		},
+		"light-direction": {
+			"title": "Contre-jour, lumière de face ou de côté en photo",
+			"desc": "De face, la lumière montre la couleur, de côté la texture, et à contre-jour elle donne des silhouettes. Comment lire sa direction sur une photo.",
+			"term": "contre-jour, lumière de côté"
+		},
+		"hard-and-soft-light": {
+			"title": "Lumière dure ou douce en photo : lire l’ombre",
+			"desc": "Une ombre au bord net, c’est une lumière dure ; une ombre qui s’efface, une lumière douce. D’où vient la différence, et comment adoucir une lumière dure."
+		},
+		"time-of-day": {
+			"title": "Heure dorée, heure bleue en photo : définitions",
+			"desc": "L’heure dorée n’a pas de définition unique : selon l’outil, elle commence avec un soleil à 6 ou 10 degrés de hauteur. La lumière, du plein jour à la nuit.",
+			"term": "heure dorée, heure bleue"
+		},
+		"colour-harmony": {
+			"title": "Harmonie des couleurs en photo : que sait-on ?",
+			"desc": "Couleurs voisines (analogues) ou opposées (complémentaires) : lire l’harmonie des couleurs sur un cercle chromatique, et des études qui se contredisent.",
+			"term": "harmonie des couleurs"
+		},
+		"colour-accents": {
+			"title": "Contraste chaud-froid et couleur vive en photo",
+			"desc": "Une tache rouge sur du gris, du chaud sur du froid : taille et force d’une touche de couleur, règle 60-30-10 et contraste chaud-froid, avec des tests."
+		},
+		"exposure": {
+			"title": "Triangle d’exposition en photo, cran par cran",
+			"desc": "Ouverture, vitesse, ISO : comment un réglage en compense un autre dans le triangle d’exposition, ce que chacun coûte, et la règle du f/16 au soleil.",
+			"term": "triangle d’exposition"
+		},
+		"aperture": {
+			"title": "Ouverture en photo : diaphragme et nombre f/",
+			"desc": "Un petit nombre f/ correspond à un grand trou : plus de lumière, une zone nette plus mince. L’ouverture en photo, ce qu’elle change et ce qu’elle coûte.",
+			"term": "diaphragme"
+		},
+		"shutter-speed": {
+			"title": "Vitesse d’obturation en photo : figer ou étaler",
+			"desc": "Un temps court fige le mouvement, un temps long l’étale et laisse entrer plus de lumière. Vitesse d’obturation, flou de mouvement, filé, avec des exemples."
+		},
+		"iso": {
+			"title": "ISO en photo : sensibilité, bruit et ISO auto",
+			"desc": "Les ISO rendent la photo plus claire sans ajouter de lumière. D’où vient le bruit, ce que coûte une valeur élevée et comment limiter l’ISO auto."
+		},
+		"exposure-modes": {
+			"title": "Modes PASM : priorité ouverture, vitesse, manuel",
+			"desc": "P, A (Av), S (Tv) ou M : qui choisit l’ouverture, le temps et les ISO dans chaque mode photo, et ce qui se passe quand un nuage cache le soleil.",
+			"term": "PASM"
+		},
+		"metering": {
+			"title": "Mesure de lumière en photo : spot, matricielle",
+			"desc": "Matricielle, pondérée centrale ou spot : la partie de l’image mesurée, pourquoi un cygne blanc peut tromper l’appareil et comment mémoriser l’exposition.",
+			"term": "mesure spot, matricielle"
+		},
+		"exposure-compensation": {
+			"title": "Correction d’exposition : comment l’utiliser",
+			"desc": "Sur une photo, la neige sort grise, un cheval noir aussi. Ce que fait la correction d’exposition vers le plus ou le moins, et quel réglage bouge."
+		},
+		"histogram-and-clipping": {
+			"title": "Histogramme photo : lecture et détails perdus",
+			"desc": "À gauche les points sombres, à droite les clairs : comment lire l’histogramme d’une photo, y voir des détails perdus, et ce qu’il ne montre pas."
+		},
+		"dynamic-range": {
+			"title": "Plage dynamique en photo : le ciel ou le sol",
+			"desc": "La plage dynamique est l’écart entre le plus sombre et le plus clair. Réglages, bracketing, HDR, filtre dégradé, retouche : leurs effets et leurs limites."
+		},
+		"long-exposure": {
+			"title": "Pose longue en photo : eau, étoiles, filtre ND",
+			"desc": "Combien de secondes pour lisser l’eau ou garder les étoiles en points : la pose longue avec la règle des 500, la règle NPF et un filtre ND en plein jour."
+		},
+		"flash": {
+			"title": "Photo au flash : puissance, direction, synchro",
+			"desc": "La lumière du flash faiblit vite avec la distance. Photo au flash indirect, fill-in, synchro lente, second rideau : ce que chaque choix change."
+		},
+		"depth-of-field": {
+			"title": "Profondeur de champ en photo : net ou flou",
+			"desc": "Ouverture, distance et focale agissent ensemble sur la profondeur de champ. Des chiffres pour un 50 mm, l’hyperfocale, le bokeh et ce que cela coûte.",
+			"term": "profondeur de champ"
+		},
+		"focus-modes": {
+			"title": "AF-S ou AF-C : mise au point unique ou continue",
+			"desc": "AF-S garde une distance, AF-C suit le sujet (One-Shot et Servo chez Canon). Dans quels cas chacun échoue, et la mise au point sur un bouton séparé.",
+			"term": "AF-S, AF-C"
+		},
+		"focus-areas": {
+			"title": "Collimateur autofocus ou zone AF large",
+			"desc": "Un petit collimateur demande de viser, une grande zone laisse l’appareil choisir. Détection des yeux, et netteté qui se décale quand on recadre ensuite.",
+			"term": "collimateur, zone AF"
+		},
+		"manual-focus": {
+			"title": "Mise au point manuelle et focus peaking en photo",
+			"desc": "Tourner la bague soi-même, avec une vue agrandie ou des contours colorés (focus peaking), ou régler la distance à l’avance : la mise au point manuelle."
+		},
+		"camera-shake": {
+			"title": "Flou de bougé en photo : le voir et le réduire",
+			"desc": "Une traînée fait penser au bougé, une tache ronde à la mise au point. Le flou de bougé et ce qu’y changent un temps court, la stabilisation ou un trépied.",
+			"term": "flou de bougé"
+		},
+		"burst-and-timer": {
+			"title": "Mode rafale et retardateur d’un appareil photo",
+			"desc": "Le mode rafale donne plus d’instants et plus de fichiers à trier. Le retardateur laisse le temps de lâcher l’appareil. Ce que chacun change et coûte."
+		},
+		"shutter-type": {
+			"title": "Obturateur mécanique ou électronique en photo",
+			"desc": "L’obturateur électronique peut être silencieux, déformer ce qui bouge (rolling shutter) et montrer des bandes. Le mécanique s’entend et s’use.",
+			"term": "rolling shutter"
+		},
+		"lens-traits": {
+			"title": "Aberration chromatique, vignetage, distorsion",
+			"desc": "Coins sombres, lignes courbées, contours colorés, reflets : ce qu’un objectif photo ajoute à l’image, ce qui le réduit et ce que coûtent les corrections.",
+			"term": "distorsion, vignetage, flare"
+		},
+		"filters": {
+			"title": "Filtre d’objectif photo : polarisant ou ND",
+			"desc": "Un filtre polarisant affaiblit certains reflets, un filtre ND permet une pose plus longue. À quoi sert chaque filtre d’objectif, et ce que l’on y perd.",
+			"term": "polarisant, ND, dégradé"
+		},
+		"close-up": {
+			"title": "Macrophotographie et gros plan : de très près",
+			"desc": "De tout près, la zone nette peut se réduire à quelques millimètres. Objectif macro, bague-allonge, téléphone : comment s’approcher et ce que l’on y perd.",
+			"term": "macrophotographie"
+		},
+		"white-balance": {
+			"title": "Balance des blancs en photo : auto ou préréglage",
+			"desc": "La balance des blancs dit à l’appareil quelle lumière compter comme blanche. Automatique, Ombre, Tungstène : ce que chaque préréglage change."
+		},
+		"kelvin-and-tint": {
+			"title": "Température de couleur en photo : les kelvins",
+			"desc": "Vers 3000 K, une ampoule à l’ancienne ; à 7000 ou 8000 K, l’ombre. Comment la température de couleur et la teinte agissent sur une photo, en kelvins.",
+			"term": "température de couleur"
+		},
+		"custom-white-balance": {
+			"title": "Charte de gris en photo : mesurer le blanc",
+			"desc": "Montrer une charte de gris à l’appareil enlève la teinte de la lumière, même celle d’un coucher de soleil. Les étapes, et ce qui fausse la mesure.",
+			"term": "charte de gris"
+		},
+		"mixed-light": {
+			"title": "Balance des blancs en intérieur : deux lumières",
+			"desc": "Une lampe et une fenêtre sur la même photo : une seule balance des blancs laisse une teinte. Comment rapprocher les lumières, et des tests de préférence."
+		},
+		"picture-styles": {
+			"title": "Simulation de film et style d’image en photo",
+			"desc": "Style d’image, Picture Control, Creative Look, simulation de film : des recettes que l’appareil applique au JPEG. Leurs effets, et ce que garde un RAW.",
+			"term": "simulation de film"
+		},
+		"black-and-white": {
+			"title": "Photo noir et blanc : que devient la couleur ?",
+			"desc": "En noir et blanc, le rouge et le vert peuvent devenir le même gris. Ce que font à une photo les filtres jaune, orange, rouge et vert, et ce qui se perd."
+		},
+		"in-camera-look": {
+			"title": "Réduction du bruit et netteté dans l’appareil",
+			"desc": "Contraste, netteté, réduction du bruit, D-Lighting actif : ce que l’appareil photo fait à un JPEG avant de l’enregistrer, et ce qui ne se récupère plus.",
+			"term": "réglages JPEG"
+		},
+		"raw-and-jpeg": {
+			"title": "RAW ou JPEG : ce que garde chaque fichier",
+			"desc": "Le RAW garde ce que le capteur a enregistré et doit être développé. Le JPEG est prêt et laisse moins de marge. Avec le HEIF et un test sur la qualité JPEG."
+		},
+		"colour-space": {
+			"title": "sRGB ou Adobe RGB : l’espace colorimétrique",
+			"desc": "sRGB (sRVB), Adobe RGB, Display P3 : quelles couleurs un fichier photo peut décrire, pourquoi elles semblent parfois ternes en ligne, et 8, 10 ou 14 bits.",
+			"term": "sRGB, Adobe RGB"
+		},
+		"several-frames": {
+			"title": "Photo HDR, surimpression, focus stacking",
+			"desc": "Certains modes assemblent plusieurs vues : photo HDR, surimpression, mode nuit, focus stacking, panorama. Ce que chacun montre, et les traces du mouvement.",
+			"term": "HDR, surimpression"
+		},
+		"photo-data": {
+			"title": "Données Exif d’une photo : lire, retirer le lieu",
+			"desc": "Vitesse, ouverture, date, lieu : ce que contiennent les données Exif d’une photo, où les voir sur iPhone ou ordinateur, et comment partager sans le lieu.",
+			"term": "données Exif"
+		},
+		"cropping": {
+			"title": "Recadrer une photo : ce qui reste et ce qui part",
+			"desc": "Recadrer une photo change son format, la taille du sujet et l’espace autour. Un cadre aux côtés deux fois plus courts ne garde qu’un quart des pixels."
+		},
+		"turning-and-straightening": {
+			"title": "Redresser une photo penchée : ce qui est coupé",
+			"desc": "Redresser une photo 3:2 de 5 degrés en garde environ 79 %. L’horizon, les quarts de tour, l’effet miroir, et ce qu’une étude a trouvé sur le redressement.",
+			"term": "horizon, effet miroir"
+		},
+		"tone-sliders": {
+			"title": "Hautes lumières et ombres : régler une photo",
+			"desc": "Exposition, hautes lumières, ombres, blancs, noirs : quelle partie d’une photo bouge avec chaque curseur, et pourquoi éclaircir les ombres montre le bruit."
+		},
+		"curves-and-contrast": {
+			"title": "Courbe des tonalités : contraste et courbe en S",
+			"desc": "Une courbe des tonalités fixe la luminosité que prend chaque ton de la photo. Ce que font une partie raide, un S ou des noirs relevés, et les niveaux.",
+			"term": "courbe des tonalités"
+		},
+		"white-balance-in-editing": {
+			"title": "Correction de la balance des blancs d’une photo",
+			"desc": "Deux curseurs ou une pipette sur du gris : corriger la balance des blancs d’une photo après la prise de vue, et pourquoi un JPEG laisse moins de marge."
+		},
+		"colour-sliders": {
+			"title": "Vibrance ou saturation : ce qui les distingue",
+			"desc": "La saturation renforce toutes les couleurs, la vibrance surtout les pâles. Teinte, saturation et luminosité par couleur, et ce que cela fait à la peau.",
+			"term": "vibrance"
+		},
+		"sharpening": {
+			"title": "Netteté, clarté et correction du voile en photo",
+			"desc": "Accentuer la netteté d’une photo renforce ses contours sans ajouter de détail. Force, rayon, seuil, clarté, correction du voile, et ce que cela coûte."
+		},
+		"noise-reduction-and-grain": {
+			"title": "Bruit numérique en photo : réduction et grain",
+			"desc": "Réduire le bruit lisse aussi la texture fine d’une photo. Bruit de luminance ou de couleur, grain ajouté, outils d’IA : ce que chacun change et efface.",
+			"term": "réduction du bruit"
+		},
+		"blur-and-vignette": {
+			"title": "Ajouter un arrière-plan flou à une photo",
+			"desc": "Flouter l’arrière-plan après coup repose sur une distance estimée : cheveux et lunettes peuvent paraître découpés. Avec le vignetage et ce qu’on en sait.",
+			"term": "arrière-plan flou, vignetage"
+		},
+		"local-edits": {
+			"title": "Retouche locale en photo : masques et dégradés",
+			"desc": "Un masque limite la retouche à une zone, comme le ciel ou le sujet. Bord doux ou net, force, dégradé, poussière : ce que change la retouche locale.",
+			"term": "retouche locale, masques"
+		},
+		"editing-order": {
+			"title": "Étapes de la retouche photo : un ordre possible",
+			"desc": "Recadrage, lumière, couleur, netteté : comment enchaîner les étapes de la retouche photo, sur une copie, et ce qui se passe quand on en inverse deux.",
+			"term": "retouche photo"
+		},
+		"export": {
+			"title": "Exporter une photo pour le web ou l’impression",
+			"desc": "Taille en pixels, qualité JPEG, sRGB, 300 ou 150 dpi : ce que change chaque choix quand vous exportez une photo pour l’écran ou pour l’impression.",
+			"term": "exporter une photo"
+		}
+	}
+}

@@ -1,4 +1,4 @@
-## Qué es
+## Qué es la compensación de exposición
 
 La cámara [mide la luz](handbook:metering) y decide lo clara que será la foto. La compensación de exposición es una manera de decirle «más clara que eso» o «más oscura que eso». Es un dial o un botón con los signos más y menos. En un iPhone es el pequeño sol que aparece junto al recuadro de enfoque.
 

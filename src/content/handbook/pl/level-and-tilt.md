@@ -1,6 +1,6 @@
-## Co to jest
+## Skąd się bierze krzywy horyzont
 
-Weź aparat i obróć go jak kierownicę. Ten obrót to przechył zdjęcia. Przy zerze stopni spokojne morze biegnie dokładnie wzdłuż krawędzi kadru. Gdy przechylisz aparat, morze opadnie w przeciwną stronę.
+Weź aparat i obróć go jak kierownicę. Ten obrót to przechył zdjęcia. Przy zerze stopni spokojne morze biegnie dokładnie wzdłuż krawędzi kadru. Gdy przechylisz aparat, morze opadnie w przeciwną stronę i horyzont na zdjęciu będzie krzywy.
 
 [[turn]]
 

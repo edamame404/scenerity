@@ -1,6 +1,6 @@
-## What it is
+## What changes the light from morning to night?
 
-The same street changes from morning to night because the light changes with the height of the sun, the clouds and the lamps.
+The same street looks different at midday, at golden hour, at blue hour and at night, because the light changes with the height of the sun, the clouds and the lamps.
 
 The height of the sun is easy to read from a shadow. With the sun halfway up the sky, at 45 degrees, a post and its shadow are equally long. At 30 degrees the shadow is 1.7 times as long as the post, and at 10 degrees almost 6 times.
 
@@ -30,7 +30,7 @@ One planning tool counts from a sun 6 degrees up to the moment it touches the ho
 
 - The light of a low sun changes quickly. Two photos taken ten minutes apart may not match in colour or brightness.
 - A lit street at night can give the camera 100 to 250 times less light than full sun. The photo then needs a longer time, a wider aperture or a higher ISO.
-- Cameras expect a certain colour of light. On one Canon the daylight setting stands for about 5200 kelvin (the unit for the colour of light), shade for 7000 and ordinary bulbs for 3200. The lower the number, the more orange the light. When several kinds meet in one frame, a [single setting](handbook:white-balance) fits only one of them.
+- Cameras expect a certain colour of light. On one Canon the daylight setting stands for about 5200 kelvin (the unit for the colour of light), shade for 7000 and ordinary bulbs for 3200. The lower the number, the more orange the light. When several kinds meet in one frame, a single [white balance](handbook:white-balance) setting fits only one of them.
 
 ## What studies found
 

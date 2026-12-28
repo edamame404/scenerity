@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist ein manueller Weißabgleich?
 
-Sie halten eine graue oder weiße Karte dorthin, wo Ihr Motiv ist, ins selbe Licht, und lassen die Kamera darauf schauen. Die Kamera misst die Farbe der Karte und verschiebt alle Farben, bis die Karte keine Tönung mehr hat. Dieselbe Verschiebung verwendet sie dann für die folgenden Fotos (benutzerdefinierter Weißabgleich).
+Sie halten eine graue oder weiße Karte dorthin, wo Ihr Motiv ist, ins selbe Licht, und lassen die Kamera darauf schauen. Die Kamera misst die Farbe der Karte und verschiebt alle Farben, bis die Karte keine Tönung mehr hat. Dieselbe Verschiebung verwendet sie dann für die folgenden Fotos (manueller oder benutzerdefinierter Weißabgleich).
 
 Eine Graukarte ist dafür gemacht: Sie hat keine eigene Farbe. Kameras nehmen auch einen weißen Gegenstand an. Bei Canon heißt die Einstellung „Custom WB“, bei Nikon „Eigener Messwert“ und bei OM System „One-touch WB“. Die Schritte sind sich sehr ähnlich:
 
@@ -29,14 +29,14 @@ Eine Farbkarte hat viele Felder mit bekannten Farben. Sie fotografieren sie im s
 ## Was das kostet
 
 - Sie brauchen eine Karte und jedes Mal eine neue Messung, wenn sich das Licht ändert.
-- Eine Messung passt zu einem Licht. Sind eine Lampe und ein Fenster [im selben Bild](handbook:mixed-light), behält das andere Licht seine Tönung.
+- Eine Messung passt zu einem Licht. Sind eine Lampe und ein Fenster im selben Bild ([Mischlicht](handbook:mixed-light)), behält das andere Licht seine Tönung.
 - Auch die Farbe eines Sonnenuntergangs oder einer Kerze wird entfernt. Ein anderer [Weißabgleich](handbook:white-balance) kann sie erhalten.
 
 Mit [RAW-Dateien](handbook:raw-and-jpeg) können Sie die Karte einmal fotografieren und sie später in der Bearbeitung anklicken. Ein JPEG lässt weniger Spielraum. Eine Studie von 2019, hier nur in der Zusammenfassung gelesen, erklärt den Grund: Nach dem Weißabgleich verändert die Kamera die Farben noch einmal, und das lässt sich schwer rückgängig machen.
 
 ## Was Studien ergeben haben
 
-In einer Studie von 2025 [mit 20 Personen](handbook:white-balance) wurden Fotos, deren Farbe nach Augenmaß eingestellt war, in 72 Prozent der Durchgänge natürlicher genannt als Fotos, die mit einer Farbkarte korrigiert waren.
+In einer Studie von 2025 mit 20 Personen (siehe [Weißabgleich](handbook:white-balance)) wurden Fotos, deren Farbe nach Augenmaß eingestellt war, in 72 Prozent der Durchgänge natürlicher genannt als Fotos, die mit einer Farbkarte korrigiert waren.
 
 Für eine Studie von 2022 wurden Stücke aus farbigem Silikon mit einer Nikon-Kamera fotografiert. In einem Kasten mit gleichmäßigem Licht (Lichtbox) lagen die Farben nach dem Abgleich mit einer Graukarte weiter von den gemessenen entfernt als ohne sie. Dass die Fotos ohne Karte mit der Automatik gemacht wurden, sagt der Artikel nicht.
 

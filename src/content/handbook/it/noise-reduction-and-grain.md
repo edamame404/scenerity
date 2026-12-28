@@ -1,8 +1,8 @@
-## Che cos’è
+## Che cosa sono il rumore digitale e la grana
 
 I puntini fini che nella scena non c’erano si chiamano disturbo (o rumore) in una foto digitale e grana sulla pellicola. Nelle foto digitali si vedono di più quando c’era poca luce, come spiega l’articolo sull’[ISO](handbook:iso).
 
-Ce ne sono due tipi, e spesso i programmi hanno un cursore per ciascuno:
+Ce ne sono due tipi, e i programmi hanno spesso un cursore di riduzione del rumore per ciascuno:
 
 - **Disturbo di luminanza**: puntini più chiari e più scuri. Somiglia un po’ alla grana della pellicola.
 - **Disturbo di colore** (crominanza): chiazze verdi, viola o rosse, più facili da vedere nelle parti scure e uniformi.

@@ -1,8 +1,8 @@
-## Was das ist
+## Was sind Motiv und Blickfang?
 
 Das Motiv ist das, worum es auf dem Foto geht, und das entscheidet, wer fotografiert. Aufmerksamkeit bedeutet, wohin die Leute schauen, und daran hat das Bild seinen Anteil.
 
-Manche Dinge ziehen den Blick eher an: Gesichter, Menschen, Tiere, Wörter und Stellen, die sich stark von ihrer Umgebung unterscheiden. Ein Computerprogramm kann solche Stellen schätzen und sie in einer Kopie des Bildes aufleuchten lassen (Aufmerksamkeitskarte oder Salienzkarte).
+Manche Dinge ziehen den Blick eher an (Blickfang): Gesichter, Menschen, Tiere, Wörter und Stellen, die sich stark von ihrer Umgebung unterscheiden. Ein Computerprogramm kann solche Stellen schätzen und sie in einer Kopie des Bildes aufleuchten lassen (Aufmerksamkeitskarte oder Salienzkarte).
 
 [[sign]]
 

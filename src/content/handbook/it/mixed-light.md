@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la luce mista
 
 Immagina di essere in una stanza la sera, con una lampada accesa e un po’ di luce blu ancora alla finestra. Un foglio di carta ti sembra bianco in entrambi i punti. In una foto può risultare arancione accanto alla lampada e blu accanto alla finestra.
 

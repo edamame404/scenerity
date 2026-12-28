@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è il flash
 
 Un flash aggiunge la sua luce per una minuscola frazione di secondo. Può stare sulla fotocamera oppure di lato.
 
@@ -16,13 +16,13 @@ La sua luce si indebolisce in fretta con la distanza. Una cosa due volte più lo
 
 [[daylight]]
 
-**Direzione.** Un flash accanto all’obiettivo illumina le cose [di fronte](handbook:light-direction) e crea [ombre dure](handbook:hard-and-soft-light) subito dietro di loro. Se lo punti verso una parete o un soffitto bianchi (flash riflesso), la luce arriva da una superficie più grande e le ombre diventano più morbide.
+**Direzione.** Un flash accanto all’obiettivo illumina le cose [con una luce frontale](handbook:light-direction) e crea [ombre dure](handbook:hard-and-soft-light) subito dietro di loro. Se lo punti verso una parete o un soffitto bianchi (flash riflesso, o di rimbalzo), la luce arriva da una superficie più grande e le ombre diventano più morbide.
 
 **Il momento del lampo.** Durante un’esposizione più lunga il flash può scattare all’inizio (prima tendina) o appena prima della fine (seconda tendina, o tendina posteriore). Con la seconda, una lampada in movimento ha la scia dietro di sé.
 
 ## Il tempo di scatto più breve
 
-Molte fotocamere hanno un otturatore a due tendine. Oltre una certa velocità le tendine non lasciano mai scoperto tutto il sensore nello stesso momento, quindi un solo lampo illumina soltanto una parte della foto e lascia una fascia scura. Questo limite (velocità di sincronizzazione del flash) è di 1/200 s sulla Nikon Z6III, e di 1/60 s con il suo otturatore elettronico.
+Molte fotocamere hanno un otturatore a due tendine. Oltre una certa velocità le tendine non lasciano mai scoperto tutto il sensore nello stesso momento, quindi un solo lampo illumina soltanto una parte della foto e lascia una fascia scura. Questo limite (tempo di sincronizzazione del flash) è di 1/200 s sulla Nikon Z6III, e di 1/60 s con il suo otturatore elettronico.
 
 Alcuni flash possono lampeggiare molto velocemente mentre la fessura scorre sul sensore (sincronizzazione ad alta velocità). Allora funzionano anche tempi più brevi, per esempio con un’apertura molto grande in pieno sole.
 

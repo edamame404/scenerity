@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist ein Histogramm?
 
 Stellen Sie sich vor, Sie sortieren alle Punkte eines Fotos nach ihrer Helligkeit. Schwarze Punkte kommen nach links, weiße nach rechts und die übrigen dazwischen. Wo viele Punkte sind, ist der Stapel hoch. Dieses Diagramm ist das Histogramm. Viele Kameras zeigen es auf dem Bildschirm an, die meisten Bearbeitungsprogramme ebenfalls.
 

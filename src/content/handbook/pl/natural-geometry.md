@@ -1,8 +1,8 @@
-## Co to jest
+## Co to są fraktale w przyrodzie
 
 Spójrz na drzewo. Pień dzieli się na gałęzie, a gałęzie na gałązki. Mała część przypomina całość. Kształt, który powtarza się w różnych wielkościach, nazywa się fraktalem.
 
-W matematyce może to trwać bez końca. W przyrodzie kończy się po kilku krokach: na przykład liście paproci powtarzają się na dwóch do czterech poziomów.
+W matematyce może to trwać bez końca. W przyrodzie kończy się po kilku krokach: na przykład kształt liścia paproci powtarza się na dwóch, trzech lub czterech poziomach.
 
 [[fennel]]
 

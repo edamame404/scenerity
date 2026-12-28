@@ -1,10 +1,10 @@
-## Was das ist
+## Was ist dynamische Symmetrie?
 
 Ziehen Sie eine Linie von einer Ecke des Fotos zur gegenüberliegenden. Das ist die Diagonale des Bildes. Jedes Bild hat zwei davon. Manche Lehrende nennen die von links unten nach rechts oben die barocke Diagonale und die von links oben nach rechts unten die sinistre Diagonale (vom lateinischen Wort für links).
 
 Beginnen Sie nun in einer anderen Ecke und ziehen Sie eine Linie, die im rechten Winkel auf eine Diagonale trifft. Sie heißt Reziproke, und die Stelle, an der sich beide kreuzen, heißt Auge. Zwei Diagonalen und vier Reziproken ergeben vier Augen.
 
-Die dynamische Symmetrie schlägt vor, das Motiv auf ein Auge zu setzen oder eine lange Form in der Szene an einer der Linien entlanglaufen zu lassen.
+Die dynamische Symmetrie (englisch „dynamic symmetry“) schlägt vor, das Motiv auf ein Auge zu setzen oder eine lange Form in der Szene an einer der Linien entlanglaufen zu lassen.
 
 [[swan]]
 

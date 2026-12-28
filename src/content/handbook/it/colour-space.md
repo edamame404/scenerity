@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono lo spazio colore e la profondità di bit
 
 Il file di una foto conserva ogni colore come tre numeri: rosso, verde e blu. Lo spazio colore dice a quali colori reali corrispondono quei numeri. Funziona come una scatola di colori: una scatola più grande contiene colori più intensi.
 

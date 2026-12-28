@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono le alte luci e le ombre
 
 Un programma di fotoritocco può rendere più chiara o più scura una foto già finita, tutta intera o solo in alcune parti. La maggior parte dei programmi ha alcuni di questi cursori:
 

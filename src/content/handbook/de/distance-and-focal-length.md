@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist die Brennweite?
 
 Die Zahl in Millimetern auf einem Objektiv (Brennweite) sagt, wie eng sein Blick ist. Eine kleine Zahl erfasst viel von der Szene (Weitwinkel). Eine große Zahl erfasst einen kleinen Teil davon und zeigt diesen Teil größer (Tele). Ein Zoomobjektiv deckt einen Bereich von Zahlen ab.
 

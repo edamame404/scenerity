@@ -1,4 +1,4 @@
-## O que é
+## O que é o alcance dinâmico
 
 Fique em uma sala pouco iluminada e olhe para uma janela ensolarada. Os seus olhos se adaptam quando você passa de uma para a outra. Uma foto precisa fazer as duas caberem em uma só imagem.
 

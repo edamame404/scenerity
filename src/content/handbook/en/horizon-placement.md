@@ -1,4 +1,4 @@
-## What it is
+## What is the horizon line?
 
 The horizon is the line where the sky seems to meet the sea or flat land. In a photo it may run high, low or through the middle. When hills or houses hide it, the far edge of the water or the foot of the hills often does the same job.
 

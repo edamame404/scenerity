@@ -1,4 +1,4 @@
-## Qué es
+## Qué son el desenfoque del fondo y la viñeta
 
 Dos ediciones hacen que lo que rodea al motivo llame menos la atención.
 

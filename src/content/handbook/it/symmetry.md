@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la simmetria in una foto
 
 Piega a metà un’immagine con la mente. Se le due metà coincidono, l’immagine ha una simmetria a specchio. La linea della piega si chiama asse. In un edificio di solito è verticale. Con l’acqua ferma è orizzontale, nel punto in cui le cose incontrano il loro riflesso.
 

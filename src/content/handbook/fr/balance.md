@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que l’équilibre des masses ?
 
-Imaginez que la photo repose sur un point placé sous son milieu, comme une balançoire à bascule. Ce qui est à gauche la tire d’un côté, ce qui est à droite la tire de l’autre. La force avec laquelle une chose semble attirer l’attention de son côté s’appelle son poids visuel.
+Imaginez que la photo repose sur un point placé sous son milieu, comme une balançoire à bascule. Ce qui est à gauche la tire d’un côté, ce qui est à droite la tire de l’autre : ce sont les masses de l’image. La force avec laquelle une chose semble attirer l’attention de son côté s’appelle son poids visuel.
 
 On décrit en général comme lourdes les choses grandes, sombres, très claires ou colorées. C’est aussi le cas de tout ce qui se distingue de ce qui l’entoure.
 

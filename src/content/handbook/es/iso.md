@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la ISO y cómo funciona
 
-La cámara recoge la luz y después decide lo clara que va a quedar en la foto. La ISO es el número de esa decisión. Con la misma luz, ISO 200 da un archivo el doble de claro que ISO 100, e ISO 400, otra vez el doble. Cada vez que se duplica es un paso.
+La cámara recoge la luz y después decide lo clara que va a quedar en la foto. La ISO es el número de esa decisión. Funciona así: con la misma luz, ISO 200 da un archivo el doble de claro que ISO 100, e ISO 400, otra vez el doble. Cada vez que se duplica es un paso.
 
 El valor normal más bajo suele llamarse ISO base. En muchas cámaras es 100, en algunas 160 o 200. Algunas ofrecen también valores por debajo y por encima del intervalo normal (ISO ampliada).
 
@@ -32,7 +32,7 @@ En la Fujifilm X-T3, cuando se alcanzan los dos límites y la foto aun así qued
 ## Lo que cuesta
 
 - Un valor alto cuesta limpieza en las sombras y parte del margen en las zonas claras.
-- Un valor bajo cuesta luz. En una habitación con poca luz, eso puede significar un [tiempo más largo](handbook:shutter-speed) y una foto movida.
+- Un valor bajo cuesta luz. En una habitación con poca luz, eso puede significar un [tiempo de exposición más largo](handbook:shutter-speed) y una foto movida.
 - Los valores bajos ampliados reducen el intervalo entre lo oscuro y lo claro en la Fujifilm X-T3 y en la OM System OM-1 Mark II. El manual de Fujifilm advierte de que con los altos ampliados aparece un ruido moteado.
 - [Quitar el ruido](handbook:noise-reduction-and-grain) después quita también algo de detalle fino.
 

@@ -1,4 +1,4 @@
-## Ce que c’est
+## Que veut dire « remplir le cadre » ?
 
 Une même chose peut être une petite tache dans une photo, ou la couvrir d’un bord à l’autre. Ce qui compte ici, c’est la part de l’image qu’elle occupe. Un scarabée peut remplir une photo, et une montagne peut y être minuscule.
 

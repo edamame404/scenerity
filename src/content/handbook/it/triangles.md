@@ -1,13 +1,13 @@
-## Che cos’è
+## Che cos’è la composizione triangolare
 
-Un triangolo ha tre vertici e tre lati dritti. In una foto può nascere in due modi.
+Un triangolo ha tre vertici e tre lati dritti. In una foto può nascere in due modi (composizione triangolare).
 
 - **Come forma.** Un tetto, una vela, una montagna o un pezzo di cielo hanno bordi che si possono seguire.
 - **Tra tre cose.** Tre volti, lampioni o uccelli sono separati, e l’occhio li unisce. I lati sono [linee implicite](handbook:implied-lines).
 
 [[roof]]
 
-Il lato orizzontale si chiama spesso base. Il vertice opposto (apice) mostra da che parte punta il triangolo. Un gruppo disposto con un punto alto nel mezzo e altri più bassi intorno si chiama anche piramide.
+Il lato orizzontale si chiama spesso base. Il vertice opposto (apice) mostra da che parte punta il triangolo. Un gruppo disposto con un punto alto nel mezzo e altri più bassi intorno si chiama anche piramide (composizione piramidale).
 
 ## Che cosa cambia quando lo modifichi
 

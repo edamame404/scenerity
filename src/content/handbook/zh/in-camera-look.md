@@ -1,6 +1,6 @@
-## 这是什么
+## 什么是 JPEG 直出
 
-相机保存 JPEG 时，已经对画面做过处理。它设定了对比度，锐化了边缘，抹掉了细小的斑点。这些处理往往可以在菜单里加强或减弱，有时放在[照片风格](handbook:picture-styles)里面。
+相机保存 JPEG 时，已经对画面做过处理，不做后期也能直接用（JPEG 直出）。它设定了对比度，锐化了边缘，抹掉了细小的斑点。这些处理往往可以在菜单里加强或减弱，有时放在[照片风格](handbook:picture-styles)里面。
 
 - **对比度**决定暗部和亮部相差多远。高光色调和阴影色调的作用相同，只是分别管亮的一端和暗的一端。
 - **暗部提亮**会把暗的区域调亮，把亮的区域压住，一块一块分别处理。Canon 叫自动亮度优化（Auto Lighting Optimizer），Nikon 叫动态 D-Lighting（Active D-Lighting），Sony 叫动态范围优化（D-Range Optimizer）。

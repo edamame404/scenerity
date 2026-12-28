@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist Schwarz-Weiß-Fotografie?
 
 Ein Schwarz-Weiß-Foto (monochrom) behält, wie hell jedes Ding ist, und lässt seine Farbe weg. Die Kamera oder das Bearbeitungsprogramm muss entscheiden, zu welchem Grau jede Farbe wird.
 

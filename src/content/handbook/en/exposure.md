@@ -1,4 +1,4 @@
-## What it is
+## What is exposure?
 
 A camera collects light a little like a bucket collects rain. How much gets in depends on how hard it rains, how wide the opening is and how long it stays open. Exposure is the amount of light the photo gets.
 
@@ -20,7 +20,7 @@ Changes are counted in stops. One stop up is twice as much, one stop down is hal
 
 ## How the three trade places
 
-If one setting takes a stop away, another can give it back. These give the same brightness (camera numbers are rounded):
+The three settings are often drawn as a triangle (the exposure triangle). If one takes a stop away, another can give it back. These give the same brightness (camera numbers are rounded):
 
 - f/8, 1/125, ISO 200
 - f/5.6, 1/250, ISO 200

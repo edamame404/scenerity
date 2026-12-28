@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist der Unterschied zwischen RAW, JPEG und HEIF?
 
 Nach der Aufnahme kann die Kamera das Bild in verschiedenen Arten von Dateien speichern.
 

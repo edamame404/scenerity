@@ -1,12 +1,12 @@
-## Was das ist
+## Was trennt ein Motiv vom Hintergrund?
 
 Wenn Sie eine Szene betrachten, sehen Sie manche Formen als Dinge und den Rest als das, was dahinter liegt (Figur und Grund). Ein Foto ist flach, deshalb muss das Bild selbst zeigen, wo das Motiv aufhört.
 
-Drei Unterschiede leisten einen großen Teil dieser Arbeit:
+Vor allem drei Unterschiede trennen das Motiv vom Hintergrund:
 
 - **Licht.** Das Motiv ist heller oder dunkler als das, was dahinter liegt.
 - **Farbe.** Es hat eine andere Farbe oder eine kräftigere.
-- **Schärfe.** Es ist scharf und der Hintergrund weich, oder umgekehrt.
+- **Schärfe.** Es ist scharf und der Hintergrund weich (Freistellung), oder umgekehrt.
 
 [[gulls]]
 
@@ -51,7 +51,7 @@ In einer Studie achteten acht Studierende auf Tiere oder Fahrzeuge in Fotos, die
 
 In einer anderen Studie waren Bilder etwa eine Dreißigstelsekunde lang zu sehen, und die Aufgabe war, ein Tier oder etwas Essbares zu entdecken. Ohne Farbe änderte sich das durchschnittliche Ergebnis sehr wenig. Manche Menschen wurden etwas ungenauer, und bei Essbarem dauerte es etwas länger.
 
-Eine dritte ergab, dass die Augen früher und häufiger zu scharfen Teilen eines Fotos gehen als zu unscharfen. War die Aufgabe, einen scharfen oder einen unscharfen Bereich zu finden, wurde der unscharfe schneller gefunden ([mehr dazu](handbook:blur-and-vignette)). Von den beiden letzten wurden nur die Zusammenfassungen gelesen, und darin steht nicht, wie viele Menschen teilnahmen.
+Eine dritte ergab, dass die Augen früher und häufiger zu scharfen Teilen eines Fotos gehen als zu unscharfen. War die Aufgabe, einen scharfen oder einen unscharfen Bereich zu finden, wurde der unscharfe schneller gefunden (mehr dazu unter [Hinzugefügte Unschärfe](handbook:blur-and-vignette)). Von den beiden letzten wurden nur die Zusammenfassungen gelesen, und darin steht nicht, wie viele Menschen teilnahmen.
 
 ## Zum Ausprobieren
 

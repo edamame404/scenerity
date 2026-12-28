@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la dirección de la luz
 
-La luz llega a las cosas desde algún sitio: desde donde estás tú, desde la izquierda o la derecha, desde arriba o desde detrás de la cosa. Las sombras apuntan en sentido contrario a la luz. Si la sombra cae hacia ti, tienes la luz delante. Si se esconde detrás de la cosa, tienes la luz a la espalda.
+La luz llega a las cosas desde alguna dirección: desde donde estás tú, desde la izquierda o la derecha, desde arriba o desde detrás de la cosa. Las sombras apuntan en sentido contrario a la luz. Si la sombra cae hacia ti, tienes la luz delante. Si se esconde detrás de la cosa, tienes la luz a la espalda.
 
 [[sides]]
 

@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono i frattali in natura
 
 Guarda un albero. Il tronco si divide in rami, i rami in ramoscelli. Una piccola parte somiglia all’insieme. Una forma che ripete sé stessa in grandezze diverse si chiama frattale.
 

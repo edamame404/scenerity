@@ -1,4 +1,4 @@
-## What it is
+## What is the golden spiral?
 
 A spiral winds around a point and gets wider as it goes. The golden spiral grows in a fixed way: with every quarter turn it gets about 1.618 times wider. That number is called the golden ratio.
 

@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la medición de la luz
 
-Antes de hacer la foto, la cámara mide cuánta luz llega de la escena (medición). Con ese dato decide lo clara que quedará la foto. Un fotómetro sencillo no sabe qué está mirando. Supone que la parte medida es un tono medio, ni claro ni oscuro, y calcula la exposición para eso.
+Antes de hacer la foto, la cámara mide cuánta luz llega de toda la escena o de una parte de ella, según el modo de medición. Con ese dato decide lo clara que quedará la foto. Un fotómetro sencillo no sabe qué está mirando. Supone que la parte medida es un tono medio, ni claro ni oscuro, y calcula la exposición para eso.
 
 En muchas escenas funciona. Un cisne blanco y un abrigo negro no son tonos medios, así que el cálculo puede fallar.
 

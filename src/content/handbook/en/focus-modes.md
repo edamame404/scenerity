@@ -1,6 +1,6 @@
-## What it is
+## What are AF-S and AF-C?
 
-When you press the shutter button halfway, the camera measures how far away the subject is and moves the lens to match. The focus mode says what happens next.
+When you press the shutter button halfway, the camera measures how far away the subject is and moves the lens to match (autofocus, AF). The focus mode says what happens next.
 
 - **Focus once.** The camera focuses and holds that distance while the button stays halfway down. The usual name is AF-S; Canon calls it One-Shot.
 - **Keep following.** The camera goes on focusing as the distance changes. This is AF-C, or Servo on Canon.

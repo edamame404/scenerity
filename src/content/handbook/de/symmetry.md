@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist Symmetrie?
 
-Falten Sie ein Bild in Gedanken in der Mitte. Passen die beiden Hälften aufeinander, ist es spiegelsymmetrisch. Die Faltlinie heißt Achse. Bei einem Gebäude steht sie meist senkrecht. Bei ruhigem Wasser liegt sie waagerecht, dort, wo die Dinge auf ihr Spiegelbild treffen.
+Falten Sie ein Bild in Gedanken in der Mitte. Passen die beiden Hälften aufeinander, spricht man von Symmetrie, genauer von Spiegelsymmetrie. Die Faltlinie heißt Achse. Bei einem Gebäude steht sie meist senkrecht. Bei ruhigem Wasser liegt sie waagerecht, dort, wo die Dinge auf ihr Spiegelbild treffen.
 
 [[window]]
 

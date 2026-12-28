@@ -1,4 +1,4 @@
-## Qué es
+## Qué es la simetría dinámica
 
 Dibuja una línea desde una esquina de la foto hasta la opuesta. Es la diagonal del encuadre. Un encuadre tiene dos. Hay profesores que llaman diagonal barroca a la que va de abajo a la izquierda a arriba a la derecha, y diagonal siniestra a la que va de arriba a la izquierda a abajo a la derecha (por la palabra latina que significa «izquierda»).
 

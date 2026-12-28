@@ -1,6 +1,6 @@
-## O que é
+## O que é cortar uma foto
 
-Cortar uma foto pronta é tirar as partes de fora dela. Você traça um quadro dentro da imagem, e só fica o que está dentro dele.
+O corte tira as partes de fora de uma foto pronta. Você traça um quadro dentro da imagem, e só fica o que está dentro dele.
 
 Você pode mover esse quadro, diminuí-lo ou dar a ele outro formato.
 
@@ -18,7 +18,7 @@ Você pode mover esse quadro, diminuí-lo ou dar a ele outro formato.
 
 ## À mão livre ou com formato fixo
 
-Com um quadro livre, cada lado se move separadamente. Com um [formato](handbook:aspect-ratio) fixo, como 3:2 ou 1:1, os lados se movem juntos. Muitos programas desenham uma grade dentro do quadro, em geral com linhas nos [terços](handbook:rule-of-thirds). Um jeito lento de olhar é mover um lado de cada vez e ver o que encosta na [borda](handbook:edges).
+Com um quadro livre, cada lado se move separadamente. Com um [formato de quadro](handbook:aspect-ratio) fixo, como 3:2 ou 1:1, os lados se movem juntos. Muitos programas desenham uma grade dentro do quadro, em geral com linhas nos [terços](handbook:rule-of-thirds). Um jeito lento de olhar é mover um lado de cada vez e ver o que encosta na [borda do quadro](handbook:edges).
 
 ## O que isso custa
 
@@ -26,7 +26,7 @@ Cada parte cortada leva os seus pixels embora. Um quadro com lados que medem a m
 
 [[rooftops]]
 
-- Na tela de um celular, a perda pode não aparecer. Em uma impressão ou tela grande, os detalhes finos se esgotam antes.
+- Na tela de um celular, a perda de qualidade pode não aparecer. Em uma impressão ou tela grande, os detalhes finos se esgotam antes.
 - O desfoque, o ruído e o grão do filme aumentam junto com o assunto.
 - Salvar o corte por cima da única cópia do arquivo faz perder o resto. Alguns programas não mexem no original e guardam o corte ao lado dele como uma instrução, então o quadro pode ser mudado de novo.
 

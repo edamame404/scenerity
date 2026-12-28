@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest perspektywa żabia i ptasia
 
 Wysokość to miejsce, w którym jest aparat: przy ziemi, na wysokości pasa, nad głową. Kąt to kierunek, w którym jest zwrócony: w górę, poziomo albo w dół. Aparat stojący na ziemi też może patrzeć prosto przed siebie.
 

@@ -1,4 +1,4 @@
-## What it is
+## What is the diagonal method?
 
 Draw a line from each corner of the photo so that it cuts the corner exactly in half, at 45°. That gives four lines. The diagonal method suggests putting an important detail, such as an eye or a hand, on one of them.
 

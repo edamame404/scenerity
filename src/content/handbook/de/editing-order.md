@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist eine nicht destruktive Bearbeitung?
 
-Viele Bearbeitungsprogramme lassen die Originaldatei unberührt. Sie speichern eine Liste von Änderungen, etwa „um so viel heller, hier zugeschnitten“, und zeigen Ihnen das Foto mit den Änderungen aus der Liste (nicht-destruktive Bearbeitung). Eine einzelne Änderung lässt sich auch ein Jahr später noch herausnehmen.
+Viele Bearbeitungsprogramme lassen die Originaldatei unberührt. Sie speichern eine Liste von Änderungen, etwa „um so viel heller, hier zugeschnitten“, und zeigen Ihnen das Foto mit den Änderungen aus der Liste (nicht destruktive Bearbeitung). Eine einzelne Änderung lässt sich auch ein Jahr später noch herausnehmen.
 
 Andere Programme schreiben die Änderungen in das Bild selbst. Dann hält eine Kopie, die vor der ersten Änderung angelegt wurde, den Rückweg offen.
 
@@ -20,7 +20,7 @@ Andere Programme schreiben die Änderungen in das Bild selbst. Dann hält eine K
 
 [[swapped]]
 
-Ein möglicher Weg führt vom Großen zum Kleinen: der [Zuschnitt](handbook:cropping), das [Licht](handbook:tone-sliders), die [Farbe des Lichts](handbook:white-balance-in-editing), dann einzelne Farben, einzelne Bereiche und die [Schärfe](handbook:sharpening). Sie können auch mit der Farbe beginnen oder erst ganz am Ende zuschneiden.
+Eine mögliche Reihenfolge geht vom Großen zum Kleinen: der [Zuschnitt](handbook:cropping), die [Helligkeit](handbook:tone-sliders), der [Weißabgleich](handbook:white-balance-in-editing), dann einzelne Farben, einzelne Bereiche und die [Schärfe](handbook:sharpening). Sie können auch mit der Farbe beginnen oder erst ganz am Ende zuschneiden.
 
 ## Eine Bearbeitung für eine Serie
 
@@ -33,7 +33,7 @@ Manche Änderungen bleiben dabei unter Umständen zurück. Die App Fotos auf dem
 ## Was das kostet
 
 - Die Liste liegt oft neben dem Foto oder in der Bibliothek des Programms. Geht sie verloren, bleibt das Original, und die Arbeit ist weg.
-- Ein anderes Programm versteht die Liste vielleicht nicht. Um das Ergebnis anderswo zu zeigen, [speichern Sie ein fertiges Bild](handbook:export).
+- Ein anderes Programm versteht die Liste vielleicht nicht. Um das Ergebnis anderswo zu zeigen, [exportieren Sie ein fertiges Bild](handbook:export).
 
 ## Den Grund aufschreiben
 

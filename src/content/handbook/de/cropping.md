@@ -1,4 +1,4 @@
-## Was das ist
+## Was heißt es, ein Foto zuzuschneiden?
 
 Zuschneiden heißt, die äußeren Teile eines fertigen Fotos abzuschneiden. Sie ziehen im Bild einen Rahmen auf, und nur was darin liegt, bleibt.
 
@@ -18,7 +18,7 @@ Der Rahmen lässt sich verschieben, verkleinern oder in ein anderes Format bring
 
 ## Von Hand oder in festem Format
 
-Bei einem freien Rahmen bewegt sich jede Seite einzeln. Bei einem festen [Format](handbook:aspect-ratio) wie 3:2 oder 1:1 bewegen sich die Seiten gemeinsam. Viele Programme zeichnen ein Gitter in den Rahmen, oft mit Linien auf den [Dritteln](handbook:rule-of-thirds). Wer langsam vorgehen möchte, bewegt eine Seite nach der anderen und achtet darauf, was an [den Rand](handbook:edges) stößt.
+Bei einem freien Rahmen bewegt sich jede Seite einzeln. Bei einem festen [Bildformat](handbook:aspect-ratio) wie 3:2 oder 1:1 bewegen sich die Seiten gemeinsam. Viele Programme zeichnen ein Gitter in den Rahmen, oft mit den Linien der [Drittelregel](handbook:rule-of-thirds). Wer langsam vorgehen möchte, bewegt eine Seite nach der anderen und achtet darauf, was an [den Bildrand](handbook:edges) stößt.
 
 ## Was das kostet
 

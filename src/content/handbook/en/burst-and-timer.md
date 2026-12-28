@@ -1,6 +1,6 @@
-## What it is
+## What are drive mode and burst mode?
 
-This setting (drive mode) says what one press of the button does. It can take one photo, go on taking photos while you hold the button (burst), wait a few seconds first (self-timer) or take a photo every so often by itself (interval).
+Drive mode is the setting that says what one press of the button does. It can take one photo, go on taking photos while you hold the button (burst mode), wait a few seconds first (self-timer) or take a photo every so often by itself (interval).
 
 [[gull]]
 

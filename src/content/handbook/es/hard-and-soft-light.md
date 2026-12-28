@@ -1,4 +1,4 @@
-## Qué es
+## Qué son la luz dura y la luz suave
 
 Mira el borde de una sombra. Si es nítido, la luz se llama dura. Si la sombra se desvanece poco a poco, o apenas la encuentras, la luz es suave.
 

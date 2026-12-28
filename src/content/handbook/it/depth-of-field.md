@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la profondità di campo
 
 Un obiettivo può mettere a fuoco una sola distanza alla volta. Le cose un po’ più vicine o un po’ più lontane sembrano ancora abbastanza nitide, poi a poco a poco diventano sfocate. La parte che sembra nitida, dal suo limite vicino a quello lontano, è la profondità di campo.
 

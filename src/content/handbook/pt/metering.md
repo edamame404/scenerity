@@ -1,4 +1,4 @@
-## O que é
+## O que é a fotometria
 
 Antes da foto, a câmera mede quanta luz vem da cena (medição da luz, ou fotometria). Com isso ela planeja o quanto a foto vai ficar clara. Um fotômetro simples não sabe para o que está olhando. Ele supõe que a parte medida tem um tom médio, nem claro nem escuro, e faz o plano para isso.
 

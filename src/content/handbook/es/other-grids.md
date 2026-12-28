@@ -1,6 +1,6 @@
-## Qué es
+## Qué son las cuadrículas de composición
 
-La [regla de los tercios](handbook:rule-of-thirds) divide cada lado del encuadre en tres. Con otros números pequeños funciona igual.
+La [regla de los tercios](handbook:rule-of-thirds) divide cada lado del encuadre en tres. Con otros números pequeños funciona igual, y salen otras cuadrículas de composición.
 
 **Cuartos.** Tres líneas en cada dirección, dieciséis partes iguales. En cada dirección, una de las líneas pasa por [el centro](handbook:centre).
 
@@ -31,7 +31,7 @@ En una foto, el bloque puede mostrar dónde podría ir un motivo grande: un poco
 
 ## Qué se sabe de ellas
 
-No se ha encontrado ningún estudio que probara con fotografías los cuartos, los quintos, las proporciones musicales o el canon de la página. Las líneas de la octava son una excepción, porque son las de los tercios, y [esas sí se han probado](handbook:rule-of-thirds).
+No se ha encontrado ningún estudio que probara con fotografías los cuartos, los quintos, las proporciones musicales o el canon de la página. Las líneas de la octava son una excepción, porque son las de la [regla de los tercios](handbook:rule-of-thirds), y esas sí se han probado.
 
 En dos estudios japoneses se usaron figuras sencillas divididas en dos por una línea; solo se han leído los resúmenes. En 1996, 53 estudiantes y 49 niños de un jardín de infancia ordenaron seis divisiones según sus preferencias, y a los dos grupos les gustaron más las mitades iguales. Después, los estudiantes eligieron 1:1,618 y 1:2,098, y los niños, 1:3,885. En 1997, 63 estudiantes y 45 niños trazaron ellos mismos la línea, y las mitades volvieron a ser lo más frecuente.
 

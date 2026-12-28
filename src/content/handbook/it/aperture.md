@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è il diaframma
 
 Dentro quasi tutti gli obiettivi c’è un foro che si può allargare o restringere. Questa apertura è il diaframma. A chiuderla sono delle lamelle sottili disposte tutto intorno.
 
@@ -10,7 +10,7 @@ I passi interi più comuni (stop) sono 1,4, 2, 2,8, 4, 5,6, 8, 11, 16 e 22. Ognu
 
 ## Che cosa cambia quando lo modifichi
 
-**Un foro più grande (numero più piccolo).** Entra più luce, quindi il [tempo](handbook:shutter-speed) può essere più breve o l’[ISO](handbook:iso) più basso. Da vicino a lontano, una parte minore della scena sembra nitida (profondità di campo ridotta), e uno sfondo distante si scioglie di più.
+**Un foro più grande (numero più piccolo).** Entra più luce, quindi il [tempo di scatto](handbook:shutter-speed) può essere più breve o l’[ISO](handbook:iso) più basso. Da vicino a lontano, una parte minore della scena sembra nitida (profondità di campo ridotta), e uno sfondo distante si scioglie di più.
 
 **Un foro più piccolo (numero più grande).** Entra meno luce, e una parte maggiore della scena sembra nitida. Da f/5,6 a f/11 la parte nitida di solito diventa profonda circa il doppio.
 

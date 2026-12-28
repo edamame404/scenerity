@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest eksport zdjęć
 
 Gdy kończysz obróbkę, program zapisuje nowy plik, który zobaczą inni (eksport). Wybierasz, ile ma mieć pikseli, jak mocno ma być skompresowany i jakiego ma być typu. Jedno zdjęcie może mieć małą kopię do wiadomości i dużą na papier.
 
@@ -22,7 +22,7 @@ Ta sama liczba daje przy różnych zdjęciach różne pliki.
 
 **Typ pliku.** JPEG otwiera się prawie wszędzie i odrzuca część szczegółów. PNG zachowuje każdy piksel, a liść zajął w nim 3981 KB. WebP i AVIF przy podobnym wyglądzie są często mniejsze niż JPEG. Starsze programy mogą ich nie otworzyć.
 
-**Kolor.** Wiele ekranów jest ustawionych na zakres kolorów sRGB. Plik zapisany w [szerszym zakresie](handbook:colour-space) może wyglądać inaczej w programie, który tego nie uwzględnia.
+**Kolor.** Wiele ekranów jest ustawionych na zakres kolorów sRGB. Plik zapisany w [szerszej przestrzeni barw](handbook:colour-space) może wyglądać inaczej w programie, który tego nie uwzględnia.
 
 ## Rozmiar na papierze
 
@@ -42,7 +42,7 @@ Ekran sam świeci, a papier tylko odbija światło. Jeśli podczas obróbki ekra
 
 - Szczegóły utracone w małej lub mocno skompresowanej kopii nie wracają, gdy się ją powiększy.
 - Przy każdym kolejnym zapisie JPEG może stracić jeszcze trochę. Duży plik dłużej się wysyła i otwiera.
-- Miejsce, w którym zrobiono zdjęcie, może podróżować [wewnątrz pliku](handbook:photo-data). iPhone dołącza je, gdy udostępniasz zdjęcie, chyba że w Opcjach wyłączysz położenie.
+- Miejsce, w którym zrobiono zdjęcie, może podróżować wewnątrz pliku ([metadane zdjęcia](handbook:photo-data)). iPhone dołącza je, gdy udostępniasz zdjęcie, chyba że w Opcjach wyłączysz położenie.
 
 ## Co wykazały badania
 

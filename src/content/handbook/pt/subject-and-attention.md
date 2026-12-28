@@ -1,4 +1,4 @@
-## O que é
+## O que é o assunto de uma foto
 
 O assunto é aquilo de que a foto trata, e quem decide isso é o fotógrafo. A atenção é para onde as pessoas olham, e a própria imagem influi nisso.
 
@@ -8,7 +8,7 @@ Algumas coisas costumam atrair o olhar: rostos, pessoas, animais, palavras e pon
 
 ## O que muda quando você mexe nisso
 
-**Um assunto.** Quando uma única coisa se destaca, há pouca dúvida sobre o que a foto mostra.
+**Um assunto.** Quando uma única coisa se destaca (um ponto focal), há pouca dúvida sobre o que a foto mostra.
 
 **Vários assuntos.** Duas coisas no mesmo quadro convidam a comparar. Quem vê a foto pode ligar uma à outra, ou olhar para uma e não perceber a outra.
 

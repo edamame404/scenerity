@@ -1,6 +1,6 @@
-## Qué es
+## Qué es el flash y hasta dónde llega
 
-Un flash añade su propia luz durante una fracción muy pequeña de segundo. Puede ir en la cámara o estar a un lado.
+Un flash añade su propia luz durante una fracción muy pequeña de segundo. Puede ir en la cámara o estar a un lado, y a veces solo aclara las sombras (flash de relleno).
 
 Su luz se debilita deprisa con la distancia. Algo que está al doble de distancia recibe más o menos la cuarta parte de la luz. Por eso una cara cercana puede salir clara mientras la habitación que tiene detrás queda oscura.
 
@@ -12,11 +12,11 @@ Su luz se debilita deprisa con la distancia. Algo que está al doble de distanci
 
 [[power]]
 
-**Velocidad de obturación.** Una foto con flash mezcla dos luces: el destello y la luz que ya había. Una [velocidad de obturación](handbook:shutter-speed) más lenta recoge más de la segunda, así que una habitación oscura o un cielo al anochecer salen más claros. Esto se llama sincronización lenta. De día, un flash puede aclarar una cara cercana que está en sombra (flash de relleno).
+**Velocidad de obturación.** Una foto con flash mezcla dos luces: el destello y la luz que ya había. Una [velocidad de obturación](handbook:shutter-speed) más lenta recoge más de la segunda, así que una habitación oscura o un cielo al anochecer salen más claros. Esto se llama sincronización lenta. De día, el flash de relleno puede aclarar una cara cercana que está en sombra.
 
 [[daylight]]
 
-**Dirección.** Un flash junto al objetivo ilumina las cosas [de frente](handbook:light-direction) y deja [sombras duras](handbook:hard-and-soft-light) justo detrás de ellas. Si lo apuntas a una pared o a un techo blancos (flash rebotado), la luz llega desde una superficie más grande y las sombras se suavizan.
+**Dirección.** Un flash junto al objetivo ilumina las cosas con una [luz frontal](handbook:light-direction) y deja [sombras duras](handbook:hard-and-soft-light) justo detrás de ellas. Si lo apuntas a una pared o a un techo blancos (flash rebotado), la luz llega desde una superficie más grande y las sombras se suavizan.
 
 **El momento del destello.** En una exposición más larga, el flash puede dispararse al principio (primera cortina) o justo antes del final (segunda cortina o cortina trasera). Con la segunda, una lámpara en movimiento lleva la estela detrás.
 
@@ -31,7 +31,7 @@ Algunos flashes pueden parpadear muy rápido mientras la abertura entre las cort
 - La sincronización de alta velocidad acorta mucho el alcance. En un ejemplo publicado, el número que indica el alcance (número guía) baja de 58 a 20.
 - Rebotar la luz exige más potencia, y una pared de color tiñe la luz.
 - Un flash cercano al objetivo puede dejar los ojos rojos, porque su luz vuelve desde el interior del ojo. Ayuda alejar el flash del objetivo o rebotarlo, y también una lámpara que algunas cámaras encienden justo antes de la foto para que las pupilas se hagan más pequeñas.
-- Las cosas cercanas pueden quedar en blanco puro, y el flash y las lámparas pueden tener colores distintos ([luz mezclada](handbook:mixed-light)).
+- Las cosas cercanas pueden quedar en blanco puro, y el flash y las lámparas pueden tener colores distintos ([luz mixta](handbook:mixed-light)).
 
 ## Qué se sabe de ello
 

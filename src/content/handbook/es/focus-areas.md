@@ -1,8 +1,8 @@
-## Qué es
+## Qué son los puntos y las áreas de enfoque
 
-La zona de enfoque es la parte del encuadre en la que la cámara puede buscar algo que enfocar. Puede ser un punto diminuto, un recuadro mediano (zona) o casi toda la imagen (área amplia o completa).
+El área de enfoque es la parte del encuadre en la que la cámara puede buscar algo que enfocar. Puede ser un punto diminuto (punto de enfoque), un recuadro mediano (zona) o casi toda la imagen (área amplia o completa).
 
-En un teléfono tocas la pantalla, y la zona se mueve al lugar que has tocado. Muchas cámaras con pantalla táctil pueden hacer lo mismo.
+En un teléfono tocas la pantalla, y el área se mueve al lugar que has tocado. Muchas cámaras con pantalla táctil pueden hacer lo mismo.
 
 [[swan]]
 
@@ -45,7 +45,7 @@ A varios metros de distancia y con el orificio del objetivo pequeño (una abertu
 
 ## Qué se sabe de ello
 
-Estas descripciones proceden de los manuales de los fabricantes. No se encontró ninguna comparación independiente entre zonas pequeñas y amplias con fotógrafos corrientes.
+Estas descripciones proceden de los manuales de los fabricantes. No se encontró ninguna comparación independiente entre áreas pequeñas y amplias con fotógrafos corrientes.
 
 ## Para probar
 

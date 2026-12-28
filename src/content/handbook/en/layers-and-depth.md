@@ -1,6 +1,6 @@
-## What it is
+## What are foreground, middle ground and background?
 
-Many scenes can be split by distance into three parts: what is near (foreground), what is in the middle (middle ground) and what is far (background). These parts are called planes or layers. A photo can have all three or only one, and you decide where the borders are.
+Many scenes can be split by distance into three parts: what is near (foreground), what is in the middle (middle ground) and what is far (background). These parts are called planes or layers, and they help a flat photo show depth. A photo can have all three or only one, and you decide where the borders are.
 
 [[bay]]
 
@@ -16,7 +16,7 @@ A photo has no depth of its own. The eye works it out from signs like these.
 
 [[roofs]]
 
-**Haze.** Air scatters light. Far things get paler, lose contrast and colour, and often turn bluish (aerial perspective).
+**Haze.** Air scatters light. Far things get paler, lose contrast and colour, and often turn bluish (aerial or atmospheric perspective).
 
 [[valley]]
 

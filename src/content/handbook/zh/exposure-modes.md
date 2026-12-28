@@ -1,6 +1,6 @@
-## 这是什么
+## 什么是 P、A、S、M 档
 
-三个设置决定照片有多亮：[镜头的开口（光圈）](handbook:aperture)、[时间](handbook:shutter-speed)和 [ISO](handbook:iso)。曝光模式说明其中哪些由你选，哪些由相机选。
+三个设置决定照片有多亮：[镜头的开口（光圈）](handbook:aperture)、[曝光时间（快门速度）](handbook:shutter-speed)和 [ISO](handbook:iso)。曝光模式（P、A、S、M 档）说明其中哪些由你选，哪些由相机选。
 
 - **全自动（Auto）。** 几乎一切都由相机选。
 - **程序自动（P）。** 相机选光圈和时间。在许多相机上，你可以转动拨盘，换成亮度相同的另一组数值。

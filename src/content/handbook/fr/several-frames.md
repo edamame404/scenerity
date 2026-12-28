@@ -1,12 +1,12 @@
-## Ce que c’est
+## Que sont la photo HDR et la surimpression ?
 
-Une image terminée peut être construite à partir de deux prises de vue ou plus. Parfois, cela se voit tout de suite, par exemple quand deux scènes se superposent. Souvent, l’appareil ou le téléphone assemble les vues tout seul, et vous pouvez ne pas le remarquer.
+Une image terminée peut être construite à partir de deux prises de vue ou plus. Parfois, cela se voit tout de suite, par exemple quand deux scènes se superposent (surimpression). Souvent, comme pour une photo HDR, l’appareil ou le téléphone assemble les vues tout seul, et vous pouvez ne pas le remarquer.
 
 [[double]]
 
 ## Ce que change chaque mode
 
-**Deux scènes en une (surimpression).** La lumière des vues peut s’additionner, et chacune en reçoit donc en général moins qu’une photo seule. Canon propose un cran de moins pour deux vues. D’autres options font la moyenne des vues, ou ne gardent en chaque point que la plus claire ou la plus sombre.
+**Deux scènes en une (surimpression, ou double exposition).** La lumière des vues peut s’additionner, et chacune en reçoit donc en général moins qu’une photo seule. Canon propose un cran de moins pour deux vues. D’autres options font la moyenne des vues, ou ne gardent en chaque point que la plus claire ou la plus sombre.
 
 **Le clair et le sombre ensemble (HDR).** L’appareil prend la même vue en plus sombre et en plus clair, puis les assemble. Cela peut montrer à la fois une fenêtre lumineuse et une pièce sombre.
 

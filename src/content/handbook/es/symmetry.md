@@ -1,6 +1,6 @@
-## Qué es
+## Qué es la simetría en una foto
 
-Dobla mentalmente una imagen por la mitad. Si las dos mitades coinciden, tiene simetría de espejo. La línea del pliegue se llama eje. En un edificio suele ser vertical. En el agua en calma es horizontal y está donde las cosas se juntan con su reflejo.
+Dobla mentalmente una imagen por la mitad. Si las dos mitades coinciden, tiene simetría de espejo (o de reflexión). La línea del pliegue se llama eje. En un edificio suele ser vertical. En el agua en calma es horizontal y está donde las cosas se juntan con su reflejo.
 
 [[window]]
 

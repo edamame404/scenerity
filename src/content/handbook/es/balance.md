@@ -1,4 +1,4 @@
-## Qué es
+## Qué es el peso visual en una foto
 
 Imagina la foto apoyada en un punto bajo su centro, como un balancín. Lo que está a la izquierda tira de ella hacia un lado, y lo que está a la derecha, hacia el otro. La fuerza con la que algo parece atraer la atención hacia su lado se llama peso visual.
 

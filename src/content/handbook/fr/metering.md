@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la mesure de la lumière ?
 
 Avant la photo, l’appareil mesure la quantité de lumière qui vient de la scène (mesure de la lumière). Il s’en sert pour prévoir la luminosité de l’image. Une cellule simple ne sait pas ce qu’elle regarde. Elle suppose que la partie mesurée est d’un ton moyen, ni clair ni foncé, et prévoit la photo en conséquence.
 

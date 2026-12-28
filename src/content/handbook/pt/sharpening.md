@@ -1,4 +1,4 @@
-## O que é
+## O que é aumentar a nitidez de uma foto
 
 Um contorno, em uma foto, é o lugar onde o escuro encontra o claro. Aumentar a nitidez deixa o lado escuro um pouco mais escuro e o lado claro um pouco mais claro. O olho encontra o contorno com mais facilidade, e a foto parece mais nítida. Não aparece nenhum detalhe novo.
 

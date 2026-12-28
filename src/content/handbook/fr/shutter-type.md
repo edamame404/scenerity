@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce qu’un obturateur mécanique ou électronique ?
 
 L’obturateur commence et arrête l’enregistrement de la lumière. Un appareil peut en proposer plusieurs sortes.
 
@@ -12,7 +12,7 @@ La plupart des obturateurs électroniques lisent le capteur ligne par ligne (rol
 
 ## Ce qui change quand on le modifie
 
-**Le bruit et les vibrations.** L’obturateur électronique peut être silencieux, et aucun rideau ne fait vibrer l’appareil. L’obturateur électronique au premier rideau s’entend, mais il [fait moins vibrer l’appareil](handbook:camera-shake) que l’obturateur mécanique.
+**Le bruit et les vibrations.** L’obturateur électronique peut être silencieux, et aucun rideau ne fait vibrer l’appareil. L’obturateur électronique au premier rideau s’entend, mais il fait moins vibrer l’appareil que l’obturateur mécanique ([flou de bougé](handbook:camera-shake)).
 
 **Le temps le plus court.** Sur cinq appareils vérifiés pour cet article, l’obturateur mécanique s’arrête à 1/8000 de seconde. L’obturateur électronique aussi, sur le Panasonic S5II et le Sony A7 IV. Il atteint 1/16000 sur le Canon R6 Mark II et le Nikon Z6III, et 1/32000 sur le Fujifilm X-T3.
 

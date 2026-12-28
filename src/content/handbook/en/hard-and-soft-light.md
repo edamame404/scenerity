@@ -1,4 +1,4 @@
-## What it is
+## What are hard and soft light?
 
 Look at the edge of a shadow. If it is sharp, the light is called hard. If the shadow fades out slowly, or you can hardly find one, the light is soft.
 
@@ -20,7 +20,7 @@ Hard and soft say nothing about how strong the light is. A small torch can be we
 
 ## Turning hard light into soft light
 
-You can wait for a cloud, move into open shade, or step back from a sunny window to where only light from the sky comes in. A thin white curtain in front of the window becomes the new, larger light. A white wall that sends light back does the same.
+You can wait for a cloud, move into open shade, or step back from a sunny window to where only light from the sky comes in. A thin white curtain in front of the window spreads the light (diffuses it) and becomes the new, larger light. A white wall that sends light back does the same.
 
 ## What it costs
 

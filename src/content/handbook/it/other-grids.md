@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono le regole dei quarti e dei quinti
 
-La [regola dei terzi](handbook:rule-of-thirds) divide ogni lato dell’inquadratura in tre parti. Con altri numeri piccoli funziona allo stesso modo.
+La [regola dei terzi](handbook:rule-of-thirds) divide ogni lato dell’inquadratura in tre parti. Con altri numeri piccoli funziona allo stesso modo (regola dei quarti, regola dei quinti).
 
 **Quarti.** Tre linee per direzione, sedici parti uguali. In ogni direzione una linea passa per [il centro](handbook:centre).
 
@@ -31,7 +31,7 @@ Su una foto il blocco può mostrare dove potrebbe stare un soggetto grande: un p
 
 ## Che cosa se ne sa
 
-Non è stato trovato nessuno studio che abbia messo alla prova su fotografie i quarti, i quinti, i rapporti musicali o il canone della pagina. Le linee dell’ottava fanno eccezione, perché sono le linee dei terzi, e [quelle sono state messe alla prova](handbook:rule-of-thirds).
+Non è stato trovato nessuno studio che abbia messo alla prova su fotografie i quarti, i quinti, i rapporti musicali o il canone della pagina. Le linee dell’ottava fanno eccezione, perché sono le linee dei terzi, e [la regola dei terzi è stata messa alla prova](handbook:rule-of-thirds).
 
 Due studi giapponesi hanno usato semplici figure divise in due da una linea; ne sono stati letti solo i riassunti. Nel 1996, 53 studenti e 49 bambini della scuola dell’infanzia hanno messo in ordine di preferenza sei divisioni, e a tutti e due i gruppi piacevano di più le metà uguali. Le scelte successive degli studenti erano 1:1,618 e 1:2,098, quella dei bambini era 1:3,885. Nel 1997, 63 studenti e 45 bambini hanno tracciato la linea da soli, e le metà sono state di nuovo le più frequenti.
 

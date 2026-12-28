@@ -1,6 +1,6 @@
-## What it is
+## What are lens aberrations, vignetting and flare?
 
-A lens leaves its own marks on a picture.
+A lens leaves its own marks on a picture, and some of them are called aberrations.
 
 **Dark corners** (vignetting). Less light reaches the edges of the frame than the middle.
 
@@ -33,7 +33,7 @@ A lens leaves its own marks on a picture.
 - Brighter corners can show more noise, as three makers warn.
 - Straightening bent lines trims the edges and slightly lowers visible detail, says Canon. Correcting diffraction can add noise.
 - A haze of flare lowers contrast and washes out colours. Detail under it may be hard to bring back.
-- Without corrections, dark corners stay. Some photographers want them and even [add them later](handbook:blur-and-vignette).
+- Without corrections, dark corners stay. Some photographers want them and even [add a vignette later](handbook:blur-and-vignette).
 
 ## What is known about it
 

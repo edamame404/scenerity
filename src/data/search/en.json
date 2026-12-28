@@ -1,0 +1,405 @@
+{
+	"home": {
+		"title": "Scenerity: street photography and photo essays",
+		"desc": "Street photography from Barcelona, Rome, Vienna, Lviv and other places, on film and digital, and a photography handbook in plain words.",
+		"line": "Albums of street photography from my travels, on film and digital. Some of the photos are also samples in my [photography handbook](handbook)."
+	},
+	"handbook": {
+		"title": "Photography handbook: camera, light, composition",
+		"desc": "A photography handbook in plain words: 87 short articles on composition, light, camera settings, colour and editing, with sample photos.",
+		"h1": "Photography handbook"
+	},
+	"articles": {
+		"subject-and-attention": {
+			"title": "Focal point in photography: where people look",
+			"desc": "A focal point is where the eye goes first, often a face, words or strong contrast. What one subject, several or none change, and what eye tracking found.",
+			"term": "focal point"
+		},
+		"centre": {
+			"title": "Centred composition in photos: what tests found",
+			"desc": "Centred composition puts the subject in the middle or on a middle line. What changes a little off it, and tests where people chose the middle most often.",
+			"term": "centred composition"
+		},
+		"rule-of-thirds": {
+			"title": "Rule of thirds in photography: what studies say",
+			"desc": "The rule of thirds puts the subject on a line or crossing of a grid of nine equal parts. Where the name comes from, what it changes, and what tests found."
+		},
+		"other-grids": {
+			"title": "Composition grids in photography: beyond thirds",
+			"desc": "Composition grids of quarters, fifths and musical ratios, and the Van de Graaf canon. How each divides a photo. For most, no test on photographs was found.",
+			"term": "composition grids"
+		},
+		"golden-ratio": {
+			"title": "Golden ratio in photography: what tests found",
+			"desc": "In a photo, the golden ratio gives lines at 38 and 62 percent (phi grid), close to the thirds. What changes when you use it, and tests for and against it."
+		},
+		"golden-spiral": {
+			"title": "Golden spiral in photography: what one test says",
+			"desc": "The golden spiral gets about 1.6 times wider with every quarter turn. Where its centre lies, how a subject is placed near it, and one test on photos."
+		},
+		"dynamic-symmetry": {
+			"title": "Dynamic symmetry in photography: what is known",
+			"desc": "Dynamic symmetry puts the subject where slanting lines drawn from the corners cross. How the grid changes with the frame, and what is known of its origin."
+		},
+		"diagonal-method": {
+			"title": "Diagonal method in photography: lines at 45°",
+			"desc": "The diagonal method draws a line from each corner at 45° and puts a detail, such as an eye, on one of them. No independent test of it was found."
+		},
+		"rabatment": {
+			"title": "Rabatment in photography: a square in the frame",
+			"desc": "Rabatment fits a square into one end of the frame, and its inner side marks a place for the subject. Where that line falls in 3:2, 4:3 and other shapes."
+		},
+		"room-ahead": {
+			"title": "Lead room in photography, also called nose room",
+			"desc": "Lead room is the space in front of a subject that looks or moves to one side. What changes with more or less of it, and what tests with pictures found.",
+			"term": "lead room"
+		},
+		"subject-size": {
+			"title": "Fill the frame in photography: what it changes",
+			"desc": "Fill the frame and the photo shows detail; stay far away and it shows the place. Three ways to make a subject bigger, their costs, and sizes people liked.",
+			"term": "fill the frame"
+		},
+		"negative-space": {
+			"title": "Negative space in photography: ways to get it",
+			"desc": "Negative space is the plain area around a subject, such as sky, water, fog or a bare wall. What it changes in a photo, how to get it, and what it costs.",
+			"term": "negative space"
+		},
+		"edges": {
+			"title": "Tangents in photos and the edges of the frame",
+			"desc": "Near the edge of a photo a thing stays whole, is cut, or just touches it (a tangent). What each does, and the usual advice, for which no test was found.",
+			"term": "cuts and tangents"
+		},
+		"headroom-and-cuts": {
+			"title": "Headroom in photography and where to crop people",
+			"desc": "Headroom is the space above a head. What more or less of it does, where the frame cuts a body, and the rule about joints. No test of either was found."
+		},
+		"horizon-placement": {
+			"title": "Horizon line in photography: high, low or middle",
+			"desc": "A high horizon line gives room to the ground or water, a low one to the sky, a middle one to both. How to move it in a photo, and what a few studies found."
+		},
+		"balance": {
+			"title": "Balance in photography and visual weight",
+			"desc": "Large, bright or colourful things seem to pull a photo to their side. Even and uneven balance in photography, and how little it explained in some tests."
+		},
+		"groups": {
+			"title": "Rule of odds in photography: what one test found",
+			"desc": "The rule of odds favours three or five subjects over two or four. One large test, with food on a plate, did not confirm it. Also, what makes a group.",
+			"term": "rule of odds"
+		},
+		"separation": {
+			"title": "Figure to ground in photography: what stands out",
+			"desc": "Figure to ground is how a subject stands apart from its background: by light, colour or sharpness. Ways to change it, and what happens when both are alike.",
+			"term": "figure to ground"
+		},
+		"frame-within-a-frame": {
+			"title": "Frame within a frame photography: what changes",
+			"desc": "A window, an arch or branches make a frame within a frame around the subject. What it hides, how focus changes it, and what three related studies found."
+		},
+		"aspect-ratio": {
+			"title": "Aspect ratio in photography: 3:2, 4:3, 16:9, 1:1",
+			"desc": "Aspect ratio is the shape of a photo, written as two numbers. What a wide, tall or square frame shows, what a crop cuts off, and where guide lines move.",
+			"term": "aspect ratio"
+		},
+		"straight-lines": {
+			"title": "Lines in photos: horizontal, vertical, diagonal",
+			"desc": "Horizontal and vertical lines repeat the edges of a photo, and diagonal lines do not. What writers say each one means, and what tests found.",
+			"term": "horizontal, vertical, diagonal"
+		},
+		"angles": {
+			"title": "Geometry in photos: angles of lines and frames",
+			"desc": "The geometry of a photo in degrees: the slant of a line, the corner between two lines, and the diagonal of a 1:1, 4:3, 3:2 or 16:9 frame.",
+			"term": "geometry in photos"
+		},
+		"level-and-tilt": {
+			"title": "Crooked horizon in photos, and the Dutch angle",
+			"desc": "A crooked horizon shows most on a long flat line such as the sea. Which line to look at, what straightening cuts off, and when a tilt is a Dutch angle.",
+			"term": "crooked horizon"
+		},
+		"leading-lines": {
+			"title": "Leading lines in photography: what studies found",
+			"desc": "Leading lines are paths, walls or shadows that run towards something in the photo. What changes when you move, and two studies with different answers."
+		},
+		"implied-lines": {
+			"title": "Implied lines in photography: what makes them",
+			"desc": "Implied lines are not there: a look, a pointing arm or things in a row suggest them. What makes such a line weaker, and what studies of gaze found."
+		},
+		"curves": {
+			"title": "S-curve composition: curved lines in photography",
+			"desc": "An S-curve bends one way, then the other, as a road can. How curves change with where you stand, and tests of curved lines. None tested S-curves in photos.",
+			"term": "arcs, waves and the S-curve"
+		},
+		"spirals": {
+			"title": "Types of spirals and how to spot a golden one",
+			"desc": "Two types of spirals: Archimedean, with even gaps, and logarithmic, where each turn is wider. How to measure one in a photo and see whether it is golden."
+		},
+		"triangles": {
+			"title": "Triangle composition in photography: two kinds",
+			"desc": "Triangle composition can be a shape, such as a roof, or three things the eye joins. What changes when it points up or down, and tests of drawn triangles."
+		},
+		"shapes": {
+			"title": "Shapes in photography: circles and rectangles",
+			"desc": "Shapes in photography change with where you stand: a circle becomes an oval, a rectangle gets uneven corners. Also, tests of round and angular shapes."
+		},
+		"symmetry": {
+			"title": "Symmetry in photography and reflections in water",
+			"desc": "Symmetry means halves that match, or a shape repeated around a point. What breaks it, and two studies where people liked mirrored landscapes less."
+		},
+		"patterns": {
+			"title": "Patterns in photography: rhythm, texture, moiré",
+			"desc": "A pattern repeats, rhythm is its spacing, texture is detail too small to count. What a break in the pattern does, and why false stripes (moiré) appear."
+		},
+		"natural-geometry": {
+			"title": "Fractals in nature: trees, ferns, seed heads",
+			"desc": "Fractals in nature repeat a similar shape at smaller sizes, as a tree and its twigs do. What changes when you photograph them, and what studies found."
+		},
+		"vanishing-points": {
+			"title": "Vanishing points in photography: one, two, three",
+			"desc": "A vanishing point is where parallel lines seem to meet. One, two and three point perspective in photography, and how turning the camera moves the point."
+		},
+		"distance-and-focal-length": {
+			"title": "Lens compression: focal length or distance?",
+			"desc": "Lens compression comes from where you stand: from far away, near and far things look close together. What zooming and walking each change, and crop factor.",
+			"term": "lens compression"
+		},
+		"camera-height": {
+			"title": "Camera angles in photography: low, level, high",
+			"desc": "Low angle, high angle, eye level, overhead: what each camera angle changes in a photo, and studies with mixed results on strength, trust and height."
+		},
+		"converging-verticals": {
+			"title": "Converging verticals: why walls lean in photos",
+			"desc": "Upright walls lean together when the camera points up or down (converging verticals). How to keep them upright, how to correct them, and what is cut off.",
+			"term": "converging verticals"
+		},
+		"layers-and-depth": {
+			"title": "Depth in photography: foreground to background",
+			"desc": "A photo is flat, but overlap, size, texture and haze give it depth. Foreground, middle ground and background in photography, and what studies tested.",
+			"term": "depth and layers"
+		},
+		"light-and-dark": {
+			"title": "Tonal contrast in photography, high and low key",
+			"desc": "Tonal contrast is how far apart the lightest and darkest parts of a photo are. High key and low key, and how to see light and dark as simple shapes.",
+			"term": "high key and low key"
+		},
+		"light-direction": {
+			"title": "Photography lighting angles: front, side, back",
+			"desc": "Front light shows colour, side light texture, backlight outlines. How the shadows in a photo tell you the lighting angle, and what each one costs.",
+			"term": "front, side and backlight"
+		},
+		"hard-and-soft-light": {
+			"title": "Hard vs soft light in photography, and shadows",
+			"desc": "Hard light gives shadows with sharp edges, soft light gives blurred ones or almost none. Why the size of the light matters, and ways to soften it."
+		},
+		"time-of-day": {
+			"title": "Golden hour, blue hour and midday in photography",
+			"desc": "How light changes from midday to golden hour, blue hour and night: shadow length, colour and brightness. Golden hour has no single definition.",
+			"term": "golden hour, blue hour"
+		},
+		"colour-harmony": {
+			"title": "Colour harmony in photography: the colour wheel",
+			"desc": "Colour harmony on a colour wheel: one colour, neighbours, opposites or three evenly spaced. How to see it in a photo, and two studies that disagree.",
+			"term": "colour harmony"
+		},
+		"colour-accents": {
+			"title": "Colour contrast in photography: warm and cool",
+			"desc": "Colour contrast can make a small patch stand out in a photo. What its size, its strength and a warm or cool background change, and what tests found.",
+			"term": "colour contrast"
+		},
+		"exposure": {
+			"title": "Exposure in photography: stops and Sunny 16",
+			"desc": "Exposure is how much light a photo gets. How aperture, shutter speed and ISO trade stops (the exposure triangle), and how to guess with the Sunny 16 rule."
+		},
+		"aperture": {
+			"title": "Aperture in photography: what f-numbers change",
+			"desc": "Aperture is the opening in the lens, written as an f-number. What a wide or narrow one does to light and sharpness, and how 32 people rated photos."
+		},
+		"shutter-speed": {
+			"title": "Shutter speed in photography: freeze or blur",
+			"desc": "Shutter speed is how long the camera collects light. What a short or a long time does to movement, how panning works, and what studies found about blur."
+		},
+		"iso": {
+			"title": "ISO in photography: where the noise comes from",
+			"desc": "ISO makes a photo brighter without adding light. Why noise and high ISO go together, what a high or a low value costs, and how Auto ISO chooses."
+		},
+		"exposure-modes": {
+			"title": "Camera modes explained: P, A, S, M and Auto",
+			"desc": "What the letters P, A, S and M on a camera dial mean: who sets the aperture, shutter speed and ISO in each mode, and what happens when the light changes."
+		},
+		"metering": {
+			"title": "Metering modes in photography and exposure lock",
+			"desc": "Metering is how the camera measures the light before a photo. What whole-frame, centre-weighted and spot metering do, and how to lock the exposure."
+		},
+		"exposure-compensation": {
+			"title": "Exposure compensation: what plus and minus do",
+			"desc": "Exposure compensation asks the camera for a lighter or darker photo. Why snow comes out grey, which setting moves, and why manual mode may ignore it."
+		},
+		"histogram-and-clipping": {
+			"title": "Histogram in photography and blown highlights",
+			"desc": "A histogram shows how many dark, middle and bright points a photo has. How to read it, how blown highlights show up on it, and why no shape is a goal."
+		},
+		"dynamic-range": {
+			"title": "Dynamic range in photography: sky and ground",
+			"desc": "Dynamic range is the distance between the darkest and lightest parts of a scene. Ways to keep both a bright sky and dark ground, and what HDR tests found."
+		},
+		"long-exposure": {
+			"title": "Long exposure photography: water, lights, stars",
+			"desc": "A long exposure turns moving water smooth and stars into lines. Times for water, the 500 and NPF rules for stars, and using a dark filter in daylight."
+		},
+		"flash": {
+			"title": "Flash photography: power, bounce, sync speed",
+			"desc": "How flash photography works: reach, power, fill and bounce flash, slow sync and sync speed. Also red eyes, and what studies of fish and lizards found."
+		},
+		"depth-of-field": {
+			"title": "Depth of field in photography: what looks sharp",
+			"desc": "Depth of field is how much of a scene looks sharp from near to far. How aperture, distance and focal length change it, with numbers for a 50 mm lens.",
+			"term": "depth of field"
+		},
+		"focus-modes": {
+			"title": "AF-S vs AF-C: focus once or keep following",
+			"desc": "AF-S focuses once and holds the distance, AF-C keeps following (One-Shot and Servo on Canon). What each does, where both can miss, and back button focus.",
+			"term": "AF-S and AF-C"
+		},
+		"focus-areas": {
+			"title": "AF area modes: small point, zone or wide area",
+			"desc": "AF area modes set where the camera may look for focus. Point, zone, wide area and eye detection, and how far focus and recompose moves the sharp zone.",
+			"term": "AF area modes"
+		},
+		"manual-focus": {
+			"title": "Manual focus: focus peaking and zone focusing",
+			"desc": "In manual focus you turn the ring yourself. What focus peaking and a magnified view show, how zone focusing works, and what one photographer measured.",
+			"term": "manual focus"
+		},
+		"camera-shake": {
+			"title": "Camera shake in photography and how to reduce it",
+			"desc": "Camera shake blurs the whole photo when your hands move. How a shorter exposure, stabilisation or a tripod helps, and how to tell it from missed focus.",
+			"term": "reducing camera shake"
+		},
+		"burst-and-timer": {
+			"title": "Burst mode, self-timer and interval photography",
+			"desc": "What one press of the shutter button does: one photo, a burst, a delay or a photo every few seconds. What burst mode can miss, and when a timer helps.",
+			"term": "drive mode"
+		},
+		"shutter-type": {
+			"title": "Mechanical vs electronic shutter: what changes",
+			"desc": "A mechanical shutter clicks and wears out. An electronic one can be silent, bend moving things and show stripes under lamps. What each does with flash."
+		},
+		"lens-traits": {
+			"title": "Camera lens aberrations, vignetting and flare",
+			"desc": "Lens aberrations and other marks a lens leaves: bent lines, coloured edges, dark corners, flare. What reduces them, and the side effects of corrections.",
+			"term": "distortion, vignetting, flare"
+		},
+		"filters": {
+			"title": "Lens filters explained: polariser, ND and mist",
+			"desc": "What lens filters do to the light before it is recorded: polariser, ND, graduated and mist. Times with ND8, ND64 and ND1000, and the drawbacks of each."
+		},
+		"close-up": {
+			"title": "Close-up photography and macro: what stays sharp",
+			"desc": "In close-up and macro photography only a thin slice is sharp. What life size (1:1) means, and four ways to get closer, from an extension tube to a crop.",
+			"term": "macro photography"
+		},
+		"white-balance": {
+			"title": "White balance in photography: auto or a preset",
+			"desc": "White balance tells the camera which light to treat as white. What automatic and the presets do, how to keep warm light, and what people chose in studies."
+		},
+		"kelvin-and-tint": {
+			"title": "Kelvin white balance, tint and fine shift",
+			"desc": "Kelvin sets white balance from blue to orange, and tint from green to pink. Why a step at 3000 K changes more than one at 6000 K, and what fine shift does."
+		},
+		"custom-white-balance": {
+			"title": "How to use a grey card for white balance",
+			"desc": "Custom white balance lets the camera read a grey or white card in the light of the scene. The steps, why paper may have a tint, and what two studies found.",
+			"term": "custom white balance"
+		},
+		"mixed-light": {
+			"title": "Mixed lighting in photography: lamp and window",
+			"desc": "With mixed lighting, a lamp and a window in one photo have two colours, and one white balance cannot suit both. Ways to handle it, and what studies found.",
+			"term": "mixed lighting"
+		},
+		"picture-styles": {
+			"title": "Film simulation and picture styles in cameras",
+			"desc": "A picture style or film simulation is a ready recipe of colour and contrast for the JPEG. What each maker calls it, and two studies of photo filters.",
+			"term": "film simulation"
+		},
+		"black-and-white": {
+			"title": "Black and white photography and colour filters",
+			"desc": "How colours become greys in black and white photography, what yellow, orange, red and green filters change, and what studies found about memory and liking."
+		},
+		"in-camera-look": {
+			"title": "JPEG settings on a camera: what they change",
+			"desc": "What the JPEG settings on a camera change: contrast, shadows, sharpness, clarity, noise reduction. What cannot be brought back, and what RAW leaves open.",
+			"term": "JPEG settings"
+		},
+		"raw-and-jpeg": {
+			"title": "RAW vs JPEG vs HEIF: what each file keeps",
+			"desc": "A RAW file keeps more data and needs developing. A JPEG is ready at once. A HEIF packs tighter, and fewer programs open it. What that means for editing."
+		},
+		"colour-space": {
+			"title": "sRGB vs Adobe RGB: colour space and bit depth",
+			"desc": "What sRGB, Adobe RGB and Display P3 mean for a photo, why colours can look weaker in a browser, and how too few bits turn a smooth sky into stripes.",
+			"term": "sRGB, Adobe RGB"
+		},
+		"several-frames": {
+			"title": "Multiple exposure photography, HDR, night mode",
+			"desc": "How cameras and phones build one photo from several: multiple exposure, HDR, night mode, focus stacking, panorama. What each does and what can go wrong.",
+			"term": "multiple exposure, HDR"
+		},
+		"photo-data": {
+			"title": "What is EXIF data? Settings, date and place",
+			"desc": "EXIF data is what a camera writes into a photo: shutter speed, aperture, ISO, date, sometimes the place. Where to see it and how to leave the place out.",
+			"term": "EXIF data"
+		},
+		"cropping": {
+			"title": "Cropping in photography: does quality drop?",
+			"desc": "Cropping changes the size of the subject, the space around it and the number of pixels left. When the loss shows, and what studies of cropping found."
+		},
+		"turning-and-straightening": {
+			"title": "How to straighten a crooked photo: what gets cut",
+			"desc": "Straightening turns every line in a photo by the same angle and cuts off the corners. How much is lost at 5 degrees, and what a mirror flip changes."
+		},
+		"tone-sliders": {
+			"title": "Highlights and shadows vs whites and blacks",
+			"desc": "What the exposure, highlights, shadows, whites and blacks sliders do in photo editing, when noise and halos appear, and what studies of edits found."
+		},
+		"curves-and-contrast": {
+			"title": "Tone curve explained: S-curve, levels, contrast",
+			"desc": "A tone curve says how light each tone of a photo becomes. What an S shape, raised blacks, levels and colour curves do, and what studies of contrast found.",
+			"term": "tone curve"
+		},
+		"white-balance-in-editing": {
+			"title": "How to fix white balance in post: RAW and JPEG",
+			"desc": "White balance can be changed in editing with temperature, tint or an eyedropper on something grey. What RAW and JPEG allow, and what can go wrong."
+		},
+		"colour-sliders": {
+			"title": "Vibrance vs saturation and HSL: what each does",
+			"desc": "Saturation changes all colours, vibrance mostly the pale ones, and HSL sliders one group at a time. What strong changes flatten, and what studies found.",
+			"term": "vibrance, HSL"
+		},
+		"sharpening": {
+			"title": "Sharpening photos: sharpness, clarity, dehaze",
+			"desc": "Sharpening a photo adds contrast along its edges and no new detail. What sharpness, clarity and dehaze change, and what makes halos appear."
+		},
+		"noise-reduction-and-grain": {
+			"title": "Noise vs grain in photos, and noise reduction",
+			"desc": "Fine specks are called noise in a digital photo and grain on film. What noise reduction smooths away, why grain is added, and what studies found."
+		},
+		"blur-and-vignette": {
+			"title": "Vignette in photography, and blur added later",
+			"desc": "A vignette darkens the corners of a photo, and added blur softens the background. How both are made, where blur goes wrong, and what studies of blur found.",
+			"term": "vignette"
+		},
+		"local-edits": {
+			"title": "Masking in photo editing: changing one part",
+			"desc": "Masking limits an edit to one part of a photo, such as the sky. Ways to make a mask, soft and sharp edges, dust spots, and how well people notice edits.",
+			"term": "masking"
+		},
+		"editing-order": {
+			"title": "Photo editing workflow: does the order matter?",
+			"desc": "One possible photo editing workflow, from crop to sharpness, and when swapping two steps changes the result. How programs can keep the original untouched.",
+			"term": "photo editing workflow"
+		},
+		"export": {
+			"title": "Resolution for printing photos and for the web",
+			"desc": "What pixel size, JPEG quality and file type do to a saved photo, with measured file sizes, and how to work out print size at 300 or 150 pixels per inch.",
+			"term": "exporting photos"
+		}
+	}
+}

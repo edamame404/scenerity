@@ -1,8 +1,8 @@
-## Was das ist
+## Was sind Bildrauschen und Filmkorn?
 
-Feine Pünktchen, die es in der Szene nicht gab, heißen im digitalen Foto Rauschen und auf Film Korn. In digitalen Fotos fallen sie am meisten auf, wenn wenig Licht da war, wie der Artikel über [ISO](handbook:iso) erklärt.
+Feine Pünktchen, die es in der Szene nicht gab, heißen im digitalen Foto Bildrauschen und auf Film Korn. In digitalen Fotos fallen sie am meisten auf, wenn wenig Licht da war, wie der Artikel über [ISO](handbook:iso) erklärt.
 
-Es gibt zwei Arten, und Programme haben oft für jede einen eigenen Regler:
+Es gibt zwei Arten von Bildrauschen, und zum Entfernen haben Programme oft für jede einen eigenen Regler:
 
 - **Helligkeitsrauschen** (Luminanzrauschen): hellere und dunklere Pünktchen. Es sieht ein wenig wie Filmkorn aus.
 - **Farbrauschen** (Chrominanzrauschen): grüne, violette oder rote Flecken, am leichtesten in dunklen glatten Bereichen zu sehen.
@@ -11,7 +11,7 @@ Es gibt zwei Arten, und Programme haben oft für jede einen eigenen Regler:
 
 ## Was sich ändert, wenn man es verändert
 
-**Mehr Glättung** (Rauschreduzierung) macht Himmel, Wände und Schatten gleichmäßig. Ein Programm muss raten, welche kleinen Punkte Rauschen sind und welche zur Szene gehören. Federn, Gras und Haare sehen für das Programm dem Rauschen sehr ähnlich.
+**Mehr Glättung** (Rauschreduzierung, Entrauschen) macht Himmel, Wände und Schatten gleichmäßig. Ein Programm muss raten, welche kleinen Punkte Rauschen sind und welche zur Szene gehören. Federn, Gras und Haare sehen für das Programm dem Rauschen sehr ähnlich.
 
 **Weniger Glättung** erhält beides, die Pünktchen und die feine Struktur.
 

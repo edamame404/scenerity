@@ -1,4 +1,4 @@
-## O que é
+## O que são ângulos de câmera
 
 A altura é onde a câmera está: perto do chão, na cintura, acima da cabeça. O ângulo é para onde ela aponta: para cima, na horizontal ou para baixo. Uma câmera no chão ainda pode olhar para a frente.
 

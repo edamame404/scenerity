@@ -1,6 +1,6 @@
-## Was das ist
+## Was sind geometrische Formen im Foto?
 
-Vieles auf einem Foto kommt einer einfachen Form nahe. Ein Teller ist ein Kreis, eine Tür ist ein Rechteck, ein Stoppschild hat acht Seiten (Achteck). Ein Stern ist eine Form, deren Ecken abwechselnd nach außen und nach innen zeigen.
+Vieles auf einem Foto kommt einer einfachen geometrischen Form nahe. Ein Teller ist ein Kreis, eine Tür ist ein Rechteck, ein Stoppschild hat acht Seiten (Achteck). Ein Stern ist eine Form, deren Ecken abwechselnd nach außen und nach innen zeigen.
 
 Auch Dinge mit Tiefe haben einfache Formen: eine Schachtel (Quader), eine Dose (Zylinder), ein Partyhut (Kegel) oder ein Ball (Kugel).
 

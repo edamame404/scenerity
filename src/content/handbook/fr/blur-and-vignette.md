@@ -1,8 +1,8 @@
-## Ce que c’est
+## Que sont l’arrière-plan flouté et le vignetage ?
 
 Deux retouches rendent plus calme ce qui entoure un sujet.
 
-**Le flou ajouté** adoucit le fond après la prise de vue. Le logiciel trouve le sujet, estime à quelle distance se trouve tout le reste (carte de profondeur) et rend plus floues les parties lointaines. Certains se contentent de séparer une personne du reste et de rendre ce reste flou.
+**Le flou ajouté** adoucit l’arrière-plan après la prise de vue. Le logiciel trouve le sujet, estime à quelle distance se trouve tout le reste (carte de profondeur) et rend plus floues les parties lointaines. Certains se contentent de séparer une personne du reste et de rendre ce reste flou.
 
 **Les coins plus sombres** (vignetage) réduisent la lumière vers les bords de l’image. Un objectif peut le faire de lui-même, comme l’explique l’article [Ce que l’objectif ajoute](handbook:lens-traits), et un logiciel de retouche peut l’ajouter ou l’enlever.
 

@@ -1,4 +1,4 @@
-## Qué es
+## Qué pasa en los bordes del encuadre
 
 El encuadre acaba en algún sitio, y a cada cosa que está cerca del borde le pasa una de estas tres. Queda entera, con algo de espacio alrededor. Queda cortada. O solo toca el borde (tangencia).
 

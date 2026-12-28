@@ -1,18 +1,18 @@
-## Was das ist
+## Was sind Mehrfachbelichtung und HDR?
 
-Ein fertiges Bild kann aus zwei oder mehr Aufnahmen bestehen. Manchmal sieht man das sofort, etwa wenn zwei Szenen übereinanderliegen. Oft fügt die Kamera oder das Handy die Aufnahmen von selbst zusammen, und Sie bemerken es vielleicht gar nicht.
+Ein fertiges Bild kann aus zwei oder mehr Aufnahmen bestehen. Manchmal sieht man das sofort, etwa wenn zwei Szenen übereinanderliegen (Mehrfachbelichtung). Oft fügt die Kamera oder das Handy die Aufnahmen von selbst zusammen (zum Beispiel bei HDR), und Sie bemerken es vielleicht gar nicht.
 
 [[double]]
 
 ## Was jeder Modus verändert
 
-**Zwei Szenen in einem Bild (Mehrfachbelichtung).** Das Licht der Aufnahmen kann zusammengezählt werden, deshalb bekommt jede meist weniger Licht als ein einzelnes Foto. Canon schlägt für zwei Aufnahmen eine Blendenstufe weniger vor. Andere Einstellungen bilden den Durchschnitt der Aufnahmen oder behalten an jedem Punkt nur die hellste oder die dunkelste.
+**Zwei Szenen in einem Bild (Doppelbelichtung).** Das Licht der Aufnahmen kann zusammengezählt werden, deshalb bekommt jede meist weniger Licht als ein einzelnes Foto. Canon schlägt für zwei Aufnahmen eine Blendenstufe weniger vor. Andere Einstellungen bilden den Durchschnitt der Aufnahmen oder behalten an jedem Punkt nur die hellste oder die dunkelste.
 
 **Hell und Dunkel zusammen (HDR).** Die Kamera nimmt dieselbe Ansicht dunkler und heller auf und fügt die Aufnahmen zusammen. So können ein helles Fenster und ein dämmriges Zimmer zugleich zu erkennen sein.
 
 [[window]]
 
-**Nachtmodus.** Das Handy sammelt länger Licht. 2018 machten die Pixel-Handys von Google aus der Hand bis zu 15 kurze Aufnahmen oder auf dem Stativ 6 längere. Sie werden passend übereinandergelegt und verrechnet, und das verringert das [Rauschen](handbook:iso).
+**Nachtmodus.** Das Handy sammelt länger Licht. 2018 machten die Pixel-Handys von Google aus der Hand bis zu 15 kurze Aufnahmen oder auf dem Stativ 6 längere. Sie werden passend übereinandergelegt und verrechnet, und das verringert das [Bildrauschen](handbook:iso).
 
 **Mehr Einzelheiten (hochauflösende Aufnahme, Pixel-Shift).** Die Kamera verschiebt ihren Sensor zwischen den Aufnahmen um winzige Schritte. Bei einem Modell erreichen die Dateien 80 Megapixel auf dem Stativ und 50 aus der Hand.
 

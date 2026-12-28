@@ -1,4 +1,4 @@
-## O que é
+## O que é a simetria
 
 Dobre uma imagem ao meio na imaginação. Se as duas metades coincidem, ela tem simetria de espelho. A linha da dobra se chama eixo. Em um prédio, ele costuma ser vertical. Em água parada, fica na horizontal, onde as coisas encontram o seu reflexo.
 

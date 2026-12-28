@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce qu’une photo en noir et blanc ?
 
 Une photo en noir et blanc (monochrome) garde la luminosité de chaque chose et abandonne sa couleur. L’appareil ou le logiciel de retouche doit décider quel gris devient chaque couleur.
 

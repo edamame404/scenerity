@@ -1,8 +1,8 @@
-## Was das ist
+## Was sind Exif-Daten?
 
-Eine Kamera schreibt neben dem Bild auch Angaben in die Datei (Metadaten; der Teil, den Kameras ausfüllen, heißt Exif). Das können Verschlusszeit, Blende, ISO, Brennweite, Kamera, Objektiv, Datum und Uhrzeit sein. Es gibt auch Platz für einen Ort, den Namen des Urhebers und eine Zeile zum Urheberrecht.
+Eine Kamera schreibt neben dem Bild auch Angaben in die Datei (Metadaten; den Teil, den Kameras ausfüllen, nennt man Exif-Daten). Das können Verschlusszeit, Blende, ISO, Brennweite, Kamera, Objektiv, Datum und Uhrzeit sein. Es gibt auch Platz für einen Ort, den Namen des Urhebers und eine Zeile zum Urheberrecht.
 
-Die Hersteller fügen eigene Angaben hinzu, zum Beispiel welcher Bildstil [in der Kamera](handbook:in-camera-look) gewählt war.
+Die Hersteller fügen eigene Angaben hinzu, zum Beispiel welcher Bildstil bei den [JPEG-Einstellungen der Kamera](handbook:in-camera-look) gewählt war.
 
 ## Wo man nachsieht
 
@@ -16,7 +16,7 @@ Die Zahlen zeigen, wie ein Foto entstanden ist. Zwei Fotos, die etwas gemeinsam 
 
 [[lunch]]
 
-Beim ersten Foto könnten Sie sich fragen, was 1/1000 Sekunde und ISO 400 ergeben hätten. Das ist das 8-Fache an Licht und ein Achtel der ISO, die Helligkeit bliebe also ungefähr gleich.
+Beim ersten Foto könnten Sie sich fragen, was 1/1000 Sekunde und ISO 400 ergeben hätten. Das ist das 8-Fache an Licht und ein Achtel des ISO-Werts, die Helligkeit bliebe also ungefähr gleich.
 
 Vieles steht nicht in den Angaben: von welcher Seite das Licht kam, was außerhalb des Bildes lag und warum Sie gerade in diesem Moment ausgelöst haben.
 

@@ -1,6 +1,6 @@
-## What it is
+## What are JPEG settings on a camera?
 
-When a camera saves a JPEG, it has already edited the picture. It sets the contrast, sharpens the edges and wipes away specks. You can often turn these up or down in the menu, sometimes inside a [picture style](handbook:picture-styles).
+When a camera saves a JPEG, it has already edited the picture. It sets the contrast, sharpens the edges and wipes away specks. You can often turn these settings up or down in the menu, sometimes inside a [picture style](handbook:picture-styles).
 
 - **Contrast** sets the distance between dark and light. Highlight and shadow tone do the same for the bright and the dark end separately.
 - **Shadow brightening** lifts dark areas and holds back bright ones, area by area. Canon calls it Auto Lighting Optimizer, Nikon Active D-Lighting and Sony D-Range Optimizer.
@@ -32,7 +32,7 @@ When a camera saves a JPEG, it has already edited the picture. It sets the contr
 - Brightened shadows can show more noise. Nikon also warns of uneven shading with some subjects.
 - With shadow brightening on, a photo you darkened on purpose may still come out bright, Canon says.
 - Clarity can leave darker or lighter bands along strong edges. On a Canon R5 Mark II the screen does not show it while you shoot.
-- Even when set to Off, a Nikon Z 8 may reduce some noise.
+- Even when set to Off, a Nikon Z8 may reduce some noise.
 
 ## If you save RAW
 

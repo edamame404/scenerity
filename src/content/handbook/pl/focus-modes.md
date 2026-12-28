@@ -1,6 +1,6 @@
-## Co to jest
+## Co to są tryby autofokusa
 
-Gdy wciskasz spust migawki do połowy, aparat mierzy odległość do głównego motywu i odpowiednio przesuwa soczewki w obiektywie. Tryb ustawiania ostrości mówi, co dzieje się potem.
+Gdy wciskasz spust migawki do połowy, aparat mierzy odległość do głównego motywu i odpowiednio przesuwa soczewki w obiektywie. Tryb ustawiania ostrości (tryb autofokusa) mówi, co dzieje się potem.
 
 - **Ustaw raz.** Aparat ustawia ostrość i trzyma tę odległość, dopóki spust jest wciśnięty do połowy. Zwykle nazywa się to AF-S, u Canona One-Shot.
 - **Śledź dalej.** Aparat wciąż poprawia ostrość, gdy odległość się zmienia. To AF-C, u Canona Servo.
@@ -40,7 +40,7 @@ Nietrafionej ostrości nie da się potem przesunąć. Wyostrzanie wzmacnia kraw�
 
 ## Co o tym wiadomo
 
-Opisy pochodzą z instrukcji producentów, które mówią, do czego stworzono każdy tryb. Nie znaleziono niezależnego badania, które porównuje, jak często oba tryby chybiają, gdy motyw się porusza. Jeden fotograf sprawdził Nikona Z8 na nieruchomej tablicy testowej, robiąc około dziesięciu zdjęć w każdym trybie, i zobaczył niewielką różnicę ostrości między ustawieniem raz a śledzeniem. Wynik zależy od aparatu, obiektywu, światła i szybkości motywu.
+Opisy pochodzą z instrukcji producentów, które mówią, do czego stworzono każdy tryb. Nie znaleziono niezależnego badania, które porównywałoby, jak często oba tryby chybiają, gdy motyw się porusza. Jeden fotograf sprawdził Nikona Z8 na nieruchomej tablicy testowej, robiąc około dziesięciu zdjęć w każdym trybie, i zobaczył niewielką różnicę ostrości między ustawieniem raz a śledzeniem. Wynik zależy od aparatu, obiektywu, światła i szybkości motywu.
 
 ## Co wypróbować
 

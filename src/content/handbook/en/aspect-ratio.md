@@ -1,4 +1,4 @@
-## What it is
+## What is aspect ratio?
 
 The shape of a frame is written as two numbers: the long side and the short side (aspect ratio). In a 3:2 photo the long side is one and a half times the short one. A square is 1:1. The numbers say nothing about size, so a small photo and a large print can have the same shape.
 
@@ -16,9 +16,9 @@ When the camera is held upright, the numbers are often written the other way rou
 
 **The slope of the diagonal.** The line from corner to corner rises at 45 degrees in a square, at about 37 degrees in 4:3, at 34 in 3:2 and at 29 in 16:9. A slanting line in the scene can run along the diagonal in one shape and across it in another.
 
-## Lying or upright
+## Landscape or portrait
 
-Turning the camera is also a change of shape. It costs no pixels, because the whole sensor is used both ways. Cutting an upright 4:5 frame out of a lying 3:2 photo keeps only about half of the picture.
+Turning the camera is also a change of shape, from wide (landscape orientation) to upright (portrait orientation). It costs no pixels, because the whole sensor is used both ways. Cutting a portrait 4:5 frame out of a landscape 3:2 photo keeps only about half of the picture.
 
 [[turned]]
 
@@ -38,5 +38,5 @@ Some shapes are close to a number with a name. 16:10 is about 1 percent away fro
 ## Things to try
 
 - Pick one photo and make a square, a tall and a wide crop of it. Look at what each one is about.
-- Photograph the same thing with the camera lying and upright, without walking anywhere.
+- Photograph the same thing in landscape and in portrait, without walking anywhere.
 - Set the screen of your camera or phone to a square for a day, if it allows that. Notice what you leave out while shooting.

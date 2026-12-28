@@ -1,6 +1,6 @@
-## O que é
+## O que são a inclinação e o ângulo holandês
 
-Segure uma câmera e gire-a como um volante. Esse giro é a inclinação da foto (em inglês, roll). Com zero grau, um mar calmo corre exatamente ao longo da borda do quadro. Incline a câmera, e o mar se inclina para o outro lado.
+Segure uma câmera e gire-a como um volante. Esse giro é a inclinação da foto (em inglês, roll). Com zero grau, um mar calmo corre exatamente ao longo da borda do quadro. Incline a câmera, e o horizonte sai torto, inclinado para o outro lado. Uma inclinação grande e proposital se chama ângulo holandês.
 
 [[turn]]
 
@@ -8,7 +8,7 @@ Segure uma câmera e gire-a como um volante. Esse giro é a inclinação da foto
 
 **Um giro pequeno** desloca as pontas de uma linha comprida. Com uma inclinação de 1 grau, uma ponta de uma linha que atravessa o quadro inteiro fica mais alta que a outra em cerca de 1,7% da largura do quadro. Em uma foto com 6000 pixels de largura, isso dá cerca de 100 pixels.
 
-**Um giro grande** muda a imagem inteira. O que está em pé se inclina, e o chão parece escorregar. No cinema, isso se chama ângulo holandês e é usado para que uma cena cause desconforto.
+**Um giro grande** muda a imagem inteira. O que está em pé se inclina, e o chão parece escorregar. No cinema, isso também se chama plano holandês e é usado para que uma cena cause desconforto.
 
 [[two]]
 

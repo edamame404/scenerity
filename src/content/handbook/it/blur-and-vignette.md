@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa vuol dire sfocare lo sfondo e scurire gli angoli
 
 Due modifiche rendono più tranquilla la zona intorno a un soggetto.
 

@@ -1,8 +1,8 @@
-## What it is
+## What is focal length?
 
 The number in millimetres on a lens (focal length) tells how narrow its view is. A small number takes in a lot of the scene (wide angle). A large number takes in a small part of it and shows that part larger (telephoto). A zoom lens covers a range of numbers.
 
-Distance is where you stand. Zooming in and walking closer both make the subject larger.
+Distance is where you stand. Zooming in and walking closer both make the subject larger. They differ in how close together near and far things seem (lens compression).
 
 [[views]]
 

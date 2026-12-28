@@ -1,4 +1,4 @@
-## O que é
+## O que é o flash
 
 O flash acrescenta luz própria durante uma fração muito pequena de segundo. Ele pode estar na câmera ou ao lado dela.
 
@@ -16,7 +16,7 @@ A luz do flash enfraquece depressa com a distância. Uma coisa duas vezes mais d
 
 [[daylight]]
 
-**Direção.** Um flash ao lado da lente ilumina as coisas [de frente](handbook:light-direction) e projeta [sombras duras](handbook:hard-and-soft-light) logo atrás delas. Apontado para uma parede ou um teto branco (flash rebatido), ele ilumina a partir de uma superfície maior, e as sombras ficam mais suaves.
+**Direção.** Um flash ao lado da lente ilumina as coisas com [luz de frente](handbook:light-direction) e projeta [sombras duras](handbook:hard-and-soft-light) logo atrás delas. Apontado para uma parede ou um teto branco (flash rebatido), ele ilumina a partir de uma superfície maior, e as sombras ficam mais suaves.
 
 **O momento do flash.** Durante uma exposição mais longa, o flash pode disparar no início (cortina dianteira) ou pouco antes do fim (segunda cortina ou cortina traseira). Com a traseira, uma lâmpada em movimento fica com o rastro atrás dela.
 

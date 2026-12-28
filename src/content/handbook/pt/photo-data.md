@@ -1,8 +1,8 @@
-## O que é
+## O que são os metadados de uma foto
 
 A câmera grava anotações no arquivo, junto com a imagem (metadados, ou Exif, no caso da parte que as câmeras preenchem). Elas podem trazer a velocidade do obturador, a abertura, o ISO, a distância focal, a câmera, a lente, a data e a hora. Também há espaço para um lugar, o nome do autor e uma linha sobre direitos autorais.
 
-Os fabricantes acrescentam anotações próprias, por exemplo, qual [aparência](handbook:in-camera-look) foi escolhida na câmera.
+Os fabricantes acrescentam anotações próprias, por exemplo, qual [aparência da imagem](handbook:in-camera-look) foi escolhida na câmera.
 
 ## Onde olhar
 

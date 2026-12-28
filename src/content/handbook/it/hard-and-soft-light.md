@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cosa sono la luce dura e la luce morbida
 
 Guarda il bordo di un’ombra. Se è netto, la luce si chiama dura. Se l’ombra svanisce a poco a poco, o quasi non la trovi, la luce è morbida.
 

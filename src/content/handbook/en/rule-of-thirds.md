@@ -1,4 +1,4 @@
-## What it is
+## What is the rule of thirds?
 
 Imagine two lines across the photo and two lines down, evenly spaced. They cut the frame into nine equal parts. The rule of thirds suggests putting the subject on one of these lines, or on one of the four places where they cross (often called power points). A horizon can go on the upper or the lower line.
 

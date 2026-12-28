@@ -1,4 +1,4 @@
-## Was das ist
+## Was sind Farbraum und Farbtiefe?
 
 Eine Fotodatei speichert jede Farbe als drei Zahlen: Rot, Grün und Blau. Der Farbraum sagt, für welche wirklichen Farben diese Zahlen stehen. Man kann ihn sich wie einen Malkasten vorstellen: In einem größeren Kasten gibt es kräftigere Farben.
 

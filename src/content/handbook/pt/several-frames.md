@@ -1,12 +1,12 @@
-## O que é
+## O que são múltipla exposição e HDR
 
-Uma foto pronta pode ser montada a partir de duas ou mais fotos. Às vezes isso se vê na hora, como quando duas cenas ficam uma sobre a outra. Muitas vezes a câmera ou o celular junta as fotos sozinho, e você pode nem notar.
+Uma foto pronta pode ser montada a partir de duas ou mais fotos. Às vezes isso se vê na hora, como quando duas cenas ficam uma sobre a outra (múltipla exposição). Muitas vezes a câmera ou o celular junta as fotos sozinho, como no HDR, e você pode nem notar.
 
 [[double]]
 
 ## O que cada modo muda
 
-**Duas cenas em uma (múltipla exposição).** A luz das fotos pode ser somada, por isso cada uma costuma receber menos luz do que uma foto única receberia. Para duas fotos, a Canon sugere um ponto a menos. Outras opções fazem a média das fotos ou conservam, em cada lugar da imagem, só a mais clara ou a mais escura delas.
+**Duas cenas em uma (dupla ou múltipla exposição).** A luz das fotos pode ser somada, por isso cada uma costuma receber menos luz do que uma foto única receberia. Para duas fotos, a Canon sugere um ponto a menos. Outras opções fazem a média das fotos ou conservam, em cada lugar da imagem, só a mais clara ou a mais escura delas.
 
 **Claro e escuro juntos (HDR).** A câmera fotografa a mesma vista mais escura e mais clara e junta as fotos. Isso pode mostrar tanto uma janela clara quanto um quarto escuro.
 
@@ -16,7 +16,7 @@ Uma foto pronta pode ser montada a partir de duas ou mais fotos. Às vezes isso 
 
 **Mais detalhe (foto em alta resolução, pixel shift).** A câmera move o sensor em passos minúsculos entre as fotos. Em um modelo, os arquivos chegam a 80 megapixels em um tripé e a 50 na mão.
 
-**Nítido da frente até o fundo (empilhamento de foco).** Cada foto é focada a uma distância diferente, e as partes nítidas são reunidas. Isso é usado em fotos [de perto](handbook:close-up), em que a zona nítida é fina.
+**Nítido da frente até o fundo (empilhamento de foco).** Cada foto é focada a uma distância diferente, e as partes nítidas são reunidas. Isso é usado na [fotografia macro](handbook:close-up), em que a zona nítida é fina.
 
 **Uma vista mais larga (panorâmica).** Você gira a câmera devagar enquanto ela faz muitas fotos e junta as bordas delas.
 

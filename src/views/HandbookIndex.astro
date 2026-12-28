@@ -2,26 +2,29 @@
 import Base from '../layouts/Base.astro';
 import Tile from '../components/Tile.astro';
 import '../styles/handbook.css';
-import { langOf } from '../i18n';
+import { langOf, langInfo } from '../i18n';
 import { HANDBOOK_LANGS, handbookHref } from '../lib/handbook-langs';
-import { handbook, hbWords, picture } from '../lib/handbook';
-const lang = langOf(Astro.url.pathname), W = hbWords(lang);
+import { handbook, hbWords, picture, altOf } from '../lib/handbook';
+import { pageWords, crumbs, person, site } from '../lib/search';
+const lang = langOf(Astro.url.pathname), W = hbWords(lang), S = pageWords(lang).handbook;
 const chapters = await handbook(lang);
 ---
-<Base title={W.title} description={W.desc} shadows={['fl']} langs={HANDBOOK_LANGS}>
+<Base title={S?.title ?? W.title} description={S?.desc ?? W.desc} shadows={['fl']} langs={HANDBOOK_LANGS} image={picture(chapters[0].articles[0].entry.data.cover).src}
+	ld={[{ '@type': 'CollectionPage', '@id': `${site + handbookHref(lang)}#page`, name: S?.h1 ?? W.title, description: S?.desc ?? W.desc, url: site + handbookHref(lang), inLanguage: langInfo(lang).tag, author: person }, crumbs(lang, [S?.h1 ?? W.title])]}>
 	<div class="wrap">
-		<div class="lab-head"><h1>{W.title}</h1><p>{W.line}</p></div>
+		<div class="lab-head"><h1>{S?.h1 ?? W.title}</h1><p>{W.line}</p></div>
 		<nav aria-label={W.chapters}>
 			<ul class="hb-jump">{chapters.map((c) => <li><a class="hb-chip" href={`#${c.id}`}>{c.title[lang]}</a></li>)}</ul>
 		</nav>
-		{chapters.map((c) => (
+		{chapters.map((c, n) => (
 			<section class="hb-chapter" id={c.id} aria-labelledby={`${c.id}-title`}>
 				<h2 id={`${c.id}-title`}>{c.title[lang]}</h2>
 				<p>{c.summary[lang]}</p>
 				<div class="grid">
-					{c.articles.map(({ slug, kind, entry }) => {
+					{c.articles.map(async ({ slug, kind, entry }, i) => {
 						const cover = picture(entry.data.cover).photo, [album, file] = cover.startsWith('shot:') ? ['handbook/shots', cover.slice(5)] : cover.split('/');
-						return <Tile href={handbookHref(lang, slug)} series={album} file={file} plain tag={W.kinds[kind]} title={entry.data.title[lang]} text={entry.data.summary[lang]} />;
+						return <Tile href={handbookHref(lang, slug)} series={album} file={file} plain tag={W.kinds[kind]} title={entry.data.title[lang]} text={entry.data.summary[lang]}
+							alt={await altOf(cover, lang)} eager={n === 0 && i < 3} />;
 					})}
 				</div>
 			</section>

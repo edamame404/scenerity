@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la méthode des diagonales ?
 
 Tracez à partir de chaque coin de la photo une ligne qui coupe ce coin exactement en deux, à 45°. Cela donne quatre lignes. La méthode des diagonales propose de placer un détail important, comme un œil ou une main, sur l’une d’elles.
 

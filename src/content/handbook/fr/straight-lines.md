@@ -1,6 +1,6 @@
-## Ce que c’est
+## Que sont les lignes horizontales, verticales et obliques ?
 
-Une ligne droite sur une photo est en général un bord : celui d’un mur, d’une marche, d’une ombre, de la mer. Elle peut être couchée (horizontale), debout (verticale) ou en biais (diagonale). Le mot diagonale a deux emplois. Il peut désigner n’importe quelle ligne oblique, ou seulement celle qui va d’un coin de l’image au coin opposé.
+Une ligne droite sur une photo est en général un bord : celui d’un mur, d’une marche, d’une ombre, de la mer. Quand elle structure l’image, on parle souvent de ligne de force. Elle peut être couchée (horizontale), debout (verticale) ou en biais (diagonale). Le mot diagonale a deux emplois. Il peut désigner n’importe quelle ligne oblique, ou seulement celle qui va d’un coin de l’image au coin opposé.
 
 [[window]]
 

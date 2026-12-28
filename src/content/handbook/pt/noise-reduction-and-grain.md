@@ -1,8 +1,8 @@
-## O que é
+## O que são o ruído e o grão em uma foto
 
 Os pontinhos finos que não estavam na cena se chamam ruído em uma foto digital e grão no filme. Nas fotos digitais, eles aparecem mais quando havia pouca luz, como explica o artigo sobre [ISO](handbook:iso).
 
-Há dois tipos, e os programas muitas vezes têm um controle deslizante para cada um:
+Há dois tipos, e os programas muitas vezes têm um controle de redução de ruído para cada um:
 
 - **Ruído de luminância** (luminance): pontinhos mais claros e mais escuros. Lembra um pouco o grão do filme.
 - **Ruído de cor** (chroma): manchas verdes, roxas ou vermelhas, mais fáceis de ver em partes lisas e escuras.

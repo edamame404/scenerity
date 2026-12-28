@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce qu’une composition centrée ?
 
-Tracez une ligne de haut en bas au milieu de la photo, et une autre d’un côté à l’autre. Le point où elles se croisent est le centre. Un sujet peut se trouver exactement sur ce point, ou seulement sur l’une des deux lignes. Dans les deux cas, on dit souvent qu’il est centré.
+Tracez une ligne de haut en bas au milieu de la photo, et une autre d’un côté à l’autre. Le point où elles se croisent est le centre. Un sujet peut se trouver exactement sur ce point, ou seulement sur l’une des deux lignes. Dans les deux cas, on parle souvent de composition centrée.
 
 [[angel]]
 
@@ -33,7 +33,7 @@ Un test de 2023 a utilisé des photos d’une seule chose sur un fond uni ou tex
 
 Une autre équipe a mesuré des animaux dans les gravures de Thomas Bewick, les peintures de George Stubbs et un livre d’animaux du XIIIe siècle (bestiaire). Pris ensemble, les animaux n’étaient décalés ni vers la gauche ni vers la droite. Il y avait un peu plus d’espace devant eux que derrière, surtout pour les animaux tournés vers la gauche.
 
-Le regard va lui aussi vers le milieu. Dans [une étude portant sur 1003 photos](handbook:subject-and-attention), 40 % des endroits où s’est arrêté le regard de 15 personnes se trouvaient dans les 11 % du centre de l’image. Les auteurs citent deux raisons possibles : les spectateurs sont assis face au milieu de l’écran, et les photographes y placent souvent ce qui est intéressant.
+Le regard va lui aussi vers le milieu. Dans une étude portant sur 1003 photos (voir [Ce que l’œil trouve en premier](handbook:subject-and-attention)), 40 % des endroits où s’est arrêté le regard de 15 personnes se trouvaient dans les 11 % du centre de l’image. Les auteurs citent deux raisons possibles : les spectateurs sont assis face au milieu de l’écran, et les photographes y placent souvent ce qui est intéressant.
 
 ## À essayer
 

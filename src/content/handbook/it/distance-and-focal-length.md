@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la lunghezza focale
 
 Il numero in millimetri scritto su un obiettivo (lunghezza focale) dice quanto è stretto il campo che inquadra. Un numero piccolo prende gran parte della scena (grandangolo). Un numero grande ne prende una piccola parte e la mostra più grande (teleobiettivo). Uno zoom copre un intervallo di numeri.
 
@@ -16,7 +16,7 @@ La distanza è il punto in cui ti trovi. Il soggetto diventa più grande sia zoo
 
 **Vicino e lontano a confronto.** Una cosa a distanza doppia sembra grande la metà. Metti che un amico stia a 1 metro da te e che ci sia un albero 10 metri dietro di lui. L’albero è 11 volte più lontano. Arretra fino a 5 metri, e sarà solo 3 volte più lontano. Zooma finché il tuo amico è grande come prima, e l’albero sembrerà molto più grande di prima.
 
-Per questo in molte foto fatte con teleobiettivi le cose lontane sembrano vicine tra loro (compressione): chi fotografava era lontano. Da molto vicino con un grandangolo, la cosa più vicina sembra enorme e il resto piccolo.
+Per questo in molte foto fatte con teleobiettivi le cose lontane sembrano vicine tra loro (compressione o schiacciamento dei piani): chi fotografava era lontano. Da molto vicino con un grandangolo, la cosa più vicina sembra enorme e il resto piccolo.
 
 [[harbour]]
 

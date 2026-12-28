@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest kompozycja w trójkącie
 
-Trójkąt ma trzy rogi i trzy proste boki. Na zdjęciu może powstać na dwa sposoby.
+Trójkąt ma trzy rogi i trzy proste boki. Ten, na którym opiera się kompozycja zdjęcia, może powstać na dwa sposoby.
 
 - **Jako kształt.** Dach, żagiel, góra albo skrawek nieba mają krawędzie, za którymi można podążyć wzrokiem.
 - **Między trzema rzeczami.** Trzy twarze, latarnie albo ptaki są osobno, a oko je łączy. Boki to [linie domyślne](handbook:implied-lines).

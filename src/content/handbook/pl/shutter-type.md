@@ -1,6 +1,6 @@
-## Co to jest
+## Czym się różni migawka mechaniczna od elektronicznej
 
-Migawka zaczyna i kończy zapis światła. Aparat może mieć kilka jej rodzajów.
+Migawka zaczyna i kończy zapis światła. Od jej rodzaju zależy, czy robią to kurtyny, czy sama matryca. Jeden aparat może mieć kilka rodzajów migawki.
 
 - **Mechaniczna.** Kurtyny przed matrycą otwierają się i zamykają.
 - **Elektroniczna pierwsza kurtyna.** Matryca sama zaczyna zdjęcie, a kończy je prawdziwa kurtyna.
@@ -12,7 +12,7 @@ Większość migawek elektronicznych odczytuje matrycę rząd po rzędzie (rolli
 
 ## Co się zmienia wraz z rodzajem migawki
 
-**Dźwięk i drgania.** Migawka elektroniczna może działać bezgłośnie i żadna kurtyna nie porusza aparatem. Elektroniczną pierwszą kurtynę słychać, ale [porusza aparatem](handbook:camera-shake) mniej niż migawka mechaniczna.
+**Dźwięk i drgania.** Migawka elektroniczna może działać bezgłośnie i żadna kurtyna nie porusza aparatem. Elektroniczną pierwszą kurtynę słychać, ale [drgania aparatu](handbook:camera-shake) są przy niej mniejsze niż przy migawce mechanicznej.
 
 **Najkrótszy czas.** W pięciu sprawdzonych tu aparatach migawka mechaniczna dochodzi do 1/8000 sekundy. Tak samo elektroniczna w Panasonicu S5II i Sony A7 IV. W Canonie R6 Mark II i Nikonie Z6III dochodzi ona do 1/16000, a w Fujifilm X-T3 do 1/32000.
 

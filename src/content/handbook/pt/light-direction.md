@@ -1,4 +1,4 @@
-## O que é
+## O que é a direção da luz
 
 A luz chega a um objeto vinda de algum lugar: do lado em que você está, da esquerda ou da direita, de cima ou de trás do objeto. As sombras apontam para o lado oposto ao da luz. Se a sombra cai na sua direção, a luz está à sua frente. Se ela se esconde atrás do objeto, a luz está às suas costas.
 

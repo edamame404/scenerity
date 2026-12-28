@@ -1,10 +1,10 @@
-## Qué es
+## Qué es la larga exposición
 
-La cámara recoge luz durante segundos o minutos, y todo lo que se mueve en ese tiempo se dibuja encima de sí mismo. El agua se vuelve lisa, las luces de los coches se convierten en líneas y una persona que cruza la escena puede no aparecer en absoluto. Lo que está quieto sigue viéndose nítido.
+La cámara recoge luz durante segundos o minutos en una sola exposición, y todo lo que se mueve en ese tiempo se dibuja encima de sí mismo. El agua se vuelve lisa (efecto seda), las luces de los coches se convierten en líneas y una persona que cruza la escena puede no aparecer en absoluto. Lo que está quieto sigue viéndose nítido.
 
 [[moving]]
 
-Muchas cámaras permiten ajustar hasta unos 30 segundos. Para tiempos más largos hay dos ajustes. Con **Bulb** (B), el obturador sigue abierto mientras mantienes pulsado el botón. Con **Time** (T), en algunas cámaras, una pulsación lo abre y otra lo cierra. En otras, T permite elegir un tiempo largo con un dial.
+Muchas cámaras permiten ajustar hasta unos 30 segundos. Para tiempos más largos hay dos ajustes. Con el modo **Bulb** (B), el obturador sigue abierto mientras mantienes pulsado el botón. Con **Time** (T), en algunas cámaras, una pulsación lo abre y otra lo cierra. En otras, T permite elegir un tiempo largo con un dial.
 
 ## Qué cambia cuando lo cambias
 
@@ -14,17 +14,17 @@ Muchas cámaras permiten ajustar hasta unos 30 segundos. Para tiempos más largo
 
 **Luces.** Con un tiempo más largo, las líneas de los coches se alargan.
 
-**Estrellas.** La Tierra gira alrededor de un cuarto de grado por minuto, así que las estrellas se convierten poco a poco en líneas cortas. En 15 minutos o más se convierten en arcos. Muchos fotógrafos suman una serie de fotos más cortas en lugar de hacer una sola muy larga.
+**Estrellas.** La Tierra gira aproximadamente un cuarto de grado por minuto, así que las estrellas se convierten poco a poco en líneas cortas. En 15 minutos o más se convierten en arcos. Muchos fotógrafos suman una serie de fotos más cortas en lugar de hacer una sola muy larga.
 
 ## Que las estrellas sigan siendo puntos
 
 La **regla del 500** divide 500 entre la distancia focal (en equivalencia de formato completo). Con un objetivo de 24 mm salen unos 21 segundos. La **regla NPF** también tiene en cuenta la abertura y el tamaño de los píxeles. Para una cámara concreta de formato completo y 24 megapíxeles, con el mismo objetivo a f/2,8, da unos 12 segundos.
 
-El artículo del que sale este ejemplo dice que en una copia muy grande de la foto de 21 segundos se verían algunos trazos. Una opción más estricta de la regla NPF en una aplicación de móvil da más o menos la mitad de tiempo.
+El artículo del que sale este ejemplo dice que en una copia muy grande de la foto de 21 segundos se verían algunos trazos. Una opción más estricta de la regla NPF en una aplicación de teléfono da más o menos la mitad de tiempo.
 
 ## A plena luz del día
 
-Pasar de 1/125 de segundo a 8 segundos deja entrar unas 1000 veces más luz, es decir, diez pasos. Una abertura más pequeña y una [ISO](handbook:iso) baja compensan una parte. Un filtro oscuro (filtro de densidad neutra o ND) puede compensar el resto, y el que lleva la marca ND1000 está hecho para esos diez pasos. Cuesta ver y enfocar a través de él, así que mucha gente encuadra y enfoca antes de ponerlo. Más en [filtros](handbook:filters).
+Pasar de 1/125 de segundo a 8 segundos deja entrar unas 1000 veces más luz, es decir, diez pasos. Una abertura más pequeña y una [ISO](handbook:iso) baja compensan una parte. Un filtro oscuro (filtro de densidad neutra o ND) puede compensar el resto, y el que lleva la marca ND1000 está hecho para esos diez pasos. Cuesta ver y enfocar a través de él, así que mucha gente encuadra y enfoca antes de ponerlo. Más en [filtros en el objetivo](handbook:filters).
 
 ## Lo que cuesta
 

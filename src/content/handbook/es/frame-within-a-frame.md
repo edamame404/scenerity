@@ -1,6 +1,6 @@
-## Qué es
+## Qué es un marco natural
 
-Toda foto tiene ya un marco: sus cuatro bordes. Aparece un segundo marco cuando algo de la escena rodea el motivo. Puede ser una ventana, el hueco de una puerta, un arco, una abertura en un muro o las ramas de un árbol.
+Toda foto tiene ya un marco: sus cuatro bordes. Aparece otro, el marco natural, cuando algo de la escena rodea el motivo. Puede ser una ventana, el hueco de una puerta, un arco, una abertura en un muro o las ramas de un árbol.
 
 Puede tener cualquier forma y puede quedar abierto. Unas ramas arriba y un tronco a un lado forman un marco parcial.
 
@@ -12,7 +12,7 @@ Puede tener cualquier forma y puede quedar abierto. Unas ramas arriba y un tronc
 
 **Dónde parece estar quien mira.** Una ventana o una abertura muestra que la foto se hizo desde detrás de algo. Una guía para cineastas dice que esto puede dar la sensación de observar desde lejos.
 
-**Cuántas capas hay.** Un marco cercano y una vista lejana forman dos [capas](handbook:layers-and-depth). Las guías dicen que esto puede añadir profundidad. Cuando el marco y el motivo son simples formas negras, nada muestra cuál está más cerca.
+**Cuántas capas hay.** Un marco cercano y una vista lejana forman dos capas. Las guías dicen que esto puede añadir [profundidad](handbook:layers-and-depth). Cuando el marco y el motivo son simples formas negras, nada muestra cuál está más cerca.
 
 [[forest]]
 
@@ -43,7 +43,7 @@ Uno siguió la mirada de la gente por fotos en las que la composición encierra 
 
 En otro, se colocó un marco real a cierta distancia de una foto. Las 32 personas valoraron la escena como más profunda que sin él. En una segunda prueba, 12 personas vieron más profundidad con el marco delante o detrás de la foto que a la misma distancia. Ese marco era un objeto aparte, así que un arco dentro de una foto queda aquí sin probar.
 
-El tercero encontró que los ojos van antes y más a menudo a las partes nítidas de una foto que a las desenfocadas. Cuando la tarea era encontrar una zona nítida o una desenfocada, la desenfocada se encontraba antes ([más sobre esto](handbook:blur-and-vignette)).
+El tercero encontró que los ojos van antes y más a menudo a las partes nítidas de una foto que a las desenfocadas. Cuando la tarea era encontrar una zona nítida o una desenfocada, la desenfocada se encontraba antes (más en [desenfoque añadido y viñeta](handbook:blur-and-vignette)).
 
 ## Para probar
 

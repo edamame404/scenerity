@@ -1,4 +1,4 @@
-## Ce que c’est
+## Que se passe-t-il au bord de l’image ?
 
 L’image s’arrête quelque part, et chaque chose proche de son bord se retrouve dans l’un de ces trois cas. Elle reste entière, avec un peu d’espace autour d’elle. Elle est coupée. Ou elle touche tout juste le bord (tangente).
 

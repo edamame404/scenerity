@@ -1,6 +1,6 @@
-## Qué es
+## Qué son las formas geométricas en una foto
 
-Muchas cosas de una foto se parecen a una forma sencilla. Un plato es un círculo, una puerta es un rectángulo, una señal de stop tiene ocho lados (un octógono). Una estrella es una forma cuyas esquinas apuntan alternativamente hacia fuera y hacia dentro.
+Muchas cosas de una foto se parecen a una forma geométrica sencilla. Un plato es un círculo, una puerta es un rectángulo, una señal de stop tiene ocho lados (un octógono). Una estrella es una forma cuyas esquinas apuntan alternativamente hacia fuera y hacia dentro.
 
 Las cosas con volumen también tienen formas sencillas: una caja, una lata (cilindro), un gorro de fiesta (cono) o una pelota (esfera).
 

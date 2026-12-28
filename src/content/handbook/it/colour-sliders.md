@@ -1,4 +1,4 @@
-## Che cos’è
+## Che differenza c’è tra saturazione e vividezza
 
 Ogni colore in una foto si può descrivere con tre cose: che colore è (tonalità), quanto è intenso (saturazione) e quanto è chiaro (chiarezza, o luminosità). I controlli del colore ne cambiano una o più, in tutta la foto o in un solo gruppo di colori.
 

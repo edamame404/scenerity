@@ -1,4 +1,4 @@
-## What it is
+## What are RAW, JPEG and HEIF?
 
 After a shot, the camera can keep the picture in different kinds of files.
 

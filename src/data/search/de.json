@@ -1,0 +1,411 @@
+{
+	"home": {
+		"title": "Scenerity: Straßenfotografie und Fotoessays",
+		"desc": "Straßenfotografie aus Barcelona, Rom, Wien, Lwiw und anderen Orten, analog und digital, dazu ein Handbuch der Fotografie in einfachen Worten.",
+		"line": "Alben mit Straßenfotografie von meinen Reisen, analog und digital aufgenommen. Einige der Fotos sind auch Beispiele in meinem [Handbuch der Fotografie](handbook)."
+	},
+	"handbook": {
+		"title": "Handbuch Fotografie: Kamera, Licht, Bildaufbau",
+		"desc": "87 kurze Artikel mit Beispielfotos zu Bildaufbau, Licht, Kameraeinstellungen, Farbe und Bearbeitung. Grundlagen der Fotografie in einfachen Worten.",
+		"h1": "Handbuch der Fotografie"
+	},
+	"articles": {
+		"subject-and-attention": {
+			"title": "Blickfang im Foto: was das Auge zuerst findet",
+			"desc": "Gesichter, Schrift und starker Kontrast ziehen den Blick auf einem Foto eher an, ob sie nun das Motiv sind oder nicht. Was Messungen der Blicke ergaben.",
+			"term": "Blickfang"
+		},
+		"centre": {
+			"title": "Zentrierter Bildaufbau: das Motiv in der Mitte",
+			"desc": "Das Motiv liegt in der Mitte oder auf einer Mittellinie. Was ein zentrierter Bildaufbau ändert und was Tests dazu ergaben, welche Stelle Menschen gefällt.",
+			"term": "zentrierter Bildaufbau"
+		},
+		"rule-of-thirds": {
+			"title": "Drittelregel in der Fotografie: was Tests zeigen",
+			"desc": "Die Drittelregel teilt das Bild in neun gleiche Felder, und das Motiv kommt auf eine Linie oder einen Schnittpunkt. Woher sie stammt und was Tests ergaben."
+		},
+		"other-grids": {
+			"title": "Bildaufteilung im Foto: Viertel, Fünftel, Oktave",
+			"desc": "Viertel, Fünftel, Oktave, Quinte und Quarte: weitere Arten, ein Bild aufzuteilen. Woher sie kommen; für die meisten wurde kein Test mit Fotos gefunden.",
+			"term": "Bildaufteilung"
+		},
+		"golden-ratio": {
+			"title": "Goldener Schnitt in der Fotografie: die Studien",
+			"desc": "Der Goldene Schnitt teilt das Bild bei etwa 38 und 62 Prozent, nahe an den Dritteln. Ob Menschen diese Linien bevorzugen, darin widersprechen sich Tests."
+		},
+		"golden-spiral": {
+			"title": "Goldene Spirale in der Fotografie: ein Test",
+			"desc": "Nach jeder Vierteldrehung ist die Goldene Spirale etwa 1,6-mal so weit vom Zentrum entfernt. Wo das Zentrum im Bild liegt und was ein Test mit Fotos ergab."
+		},
+		"dynamic-symmetry": {
+			"title": "Dynamische Symmetrie (Dynamic Symmetry) im Foto",
+			"desc": "Dynamische Symmetrie arbeitet mit schrägen Linien aus den Ecken des Bildes. Wie man sie zeichnet und was Kritiker gegen den antiken Ursprung einwandten."
+		},
+		"diagonal-method": {
+			"title": "Diagonalmethode im Foto: Linien mit 45 Grad",
+			"desc": "Bei der Diagonalmethode läuft aus jeder Ecke eine Linie mit 45 Grad, und ein wichtiges Detail kommt darauf. Ein unabhängiger Test wurde nicht gefunden."
+		},
+		"rabatment": {
+			"title": "Rabatment: das Quadrat im Rechteck des Fotos",
+			"desc": "Beim Rabatment wird ein Quadrat an ein Ende des Bildes gelegt, und seine innere Seite wird zum Platz für das Motiv. Bei 3:2 ist das eine Drittellinie."
+		},
+		"room-ahead": {
+			"title": "Blickrichtung in der Fotografie: der Blickraum",
+			"desc": "Wie viel vom Bild vor einem Motiv liegt, das zur Seite schaut oder sich dorthin bewegt. Was der Blickraum ändert und was Tests mit Betrachtern ergaben.",
+			"term": "Blickraum"
+		},
+		"subject-size": {
+			"title": "Größe des Motivs: näher heran oder mit Umgebung",
+			"desc": "Wer näher herangeht, füllt das Bild mit Einzelheiten, wer weiter weg bleibt, zeigt den Ort ringsum. Was Studien zur Größe von Dingen auf Bildern fanden."
+		},
+		"negative-space": {
+			"title": "Negativer Raum in der Fotografie: leere Flächen",
+			"desc": "Negativer Raum ist die leere Fläche um das Motiv. Sie lässt wenig anderes zum Ansehen übrig, macht das Motiv aber klein und zeigt weniger Einzelheiten.",
+			"term": "negativer Raum"
+		},
+		"edges": {
+			"title": "Bildrand im Foto: Platz, Schnitt oder Berührung",
+			"desc": "Etwas kann am Bildrand ganz bleiben, abgeschnitten werden oder ihn gerade eben berühren. Was sich jeweils ändert und was Ratgeber dazu sagen."
+		},
+		"headroom-and-cuts": {
+			"title": "Bildausschnitt beim Porträt: Kopfraum, Anschnitt",
+			"desc": "Wie viel Platz im Porträt über dem Kopf bleibt und wo der Rand den Körper abschneidet, von der ganzen Figur bis nah. Ein Test dazu wurde nicht gefunden.",
+			"term": "Bildausschnitt beim Porträt"
+		},
+		"horizon-placement": {
+			"title": "Horizont im Foto: hoch, tief oder in der Mitte",
+			"desc": "Ein hoher Horizont gibt Boden oder Wasser Platz, ein tiefer dem Himmel, und einer in der Mitte teilt das Foto in zwei Hälften. Mit Beispielen und Studien."
+		},
+		"balance": {
+			"title": "Optisches Gewicht und Gleichgewicht im Bild",
+			"desc": "Große, helle oder farbige Dinge haben im Bild ein optisches Gewicht und scheinen zu ihrer Seite zu ziehen. Was Tests dazu ergaben und was offen blieb."
+		},
+		"groups": {
+			"title": "Gestaltgesetze und ungerade Zahlen im Foto",
+			"desc": "Was nah beieinander liegt oder sich ähnelt, wird als Gruppe gesehen. Dazu die Regel der ungeraden Zahl, die ein Test mit Bildern von Essen nicht stützte.",
+			"term": "Gestaltgesetze"
+		},
+		"separation": {
+			"title": "Motiv vom Hintergrund trennen: Licht und Farbe",
+			"desc": "Ein Motiv hebt sich ab, wenn sich Licht, Farbe oder Schärfe vom Hintergrund unterscheiden. Dazu Silhouetten, unscharfer Hintergrund und die Nachteile.",
+			"term": "Freistellung"
+		},
+		"frame-within-a-frame": {
+			"title": "Rahmen im Bild: Framing in der Fotografie",
+			"desc": "Ein Fenster, ein Bogen oder Äste umgeben das Motiv. So ein Rahmen verdeckt etwas von der Szene und fügt eine nahe Ebene hinzu. Dazu drei verwandte Studien.",
+			"term": "Framing"
+		},
+		"aspect-ratio": {
+			"title": "Seitenverhältnis von Fotos: 3:2, 4:3, 1:1, 16:9",
+			"desc": "Breit, hoch oder quadratisch: was das Seitenverhältnis eines Fotos ändert, wie viel beim Wechsel wegfällt und wohin sich dabei die Hilfslinien verschieben.",
+			"term": "Seitenverhältnis"
+		},
+		"straight-lines": {
+			"title": "Diagonale und waagerechte Linien im Foto",
+			"desc": "Waagerechte und senkrechte Linien werden genauer beurteilt als diagonale. In einer Studie wirkten schräge Anordnungen bewegter und weniger stabil.",
+			"term": "Diagonalen"
+		},
+		"angles": {
+			"title": "Winkel im Foto: Grad, Steigung, Bilddiagonale",
+			"desc": "Wie man den Winkel einer Linie in einem Foto benennt und misst, was Grad und Prozent Steigung bedeuten und welche Winkel das Bildformat selbst hat."
+		},
+		"level-and-tilt": {
+			"title": "Dutch Angle und schiefer Horizont im Foto",
+			"desc": "Eine kleine Neigung fällt am Meer leicht auf, eine große kann nach Absicht aussehen. Dazu Dutch Angle, virtueller Horizont und der Verlust beim Drehen.",
+			"term": "schiefer Horizont, Dutch Angle"
+		},
+		"leading-lines": {
+			"title": "Führungslinien in der Fotografie (Leading Lines)",
+			"desc": "Ein Weg, eine Mauer oder ein Steg läuft im Foto auf etwas zu. Wie stark Führungslinien den Blick lenken, darin stimmen Studien nur zum Teil überein.",
+			"term": "Leading Lines"
+		},
+		"implied-lines": {
+			"title": "Blickführung in Bildern: gedachte Linien",
+			"desc": "Ein Blick, ein zeigender Arm oder Dinge in einer Reihe können wie eine Linie wirken, die niemand gezeichnet hat. Was eine Studie zu Blicken im Bild fand.",
+			"term": "Blickführung"
+		},
+		"curves": {
+			"title": "Geschwungene Linien im Foto: Bogen, S und Welle",
+			"desc": "Bogen, S-Form oder Welle: Arten geschwungener Linien im Foto. In vielen Tests gefielen sie Menschen besser als spitze Formen, aber nicht bei allen Dingen.",
+			"term": "geschwungene Linien"
+		},
+		"spirals": {
+			"title": "Arten von Spiralen und woran man goldene erkennt",
+			"desc": "Eine Spirale dreht sich um einen Mittelpunkt und entfernt sich von ihm. Welche Arten es gibt und wie Sie am Foto prüfen, ob eine Spirale golden ist."
+		},
+		"triangles": {
+			"title": "Dreieckskomposition: Dreiecke im Bildaufbau",
+			"desc": "Drei Dinge, die hervortreten, können im Foto ein Dreieck bilden, auch wenn niemand eines gezeichnet hat. Was eine Studie zu gezeichneten Dreiecken ergab.",
+			"term": "Dreieckskomposition"
+		},
+		"shapes": {
+			"title": "Geometrische Formen in der Fotografie",
+			"desc": "Wie geometrische Formen im Foto aussehen: Ein Kreis wird, schräg gesehen, zum Oval, ein Rechteck bekommt ungleiche Ecken. Was Tests zu Formen ergaben.",
+			"term": "Geometrie im Foto"
+		},
+		"symmetry": {
+			"title": "Symmetrie und Spiegelungen in der Fotografie",
+			"desc": "Zwei Hälften spiegeln einander, eine Form wiederholt sich um einen Punkt, oder Wasser spiegelt das Ufer. Arten der Symmetrie und was Studien fanden."
+		},
+		"patterns": {
+			"title": "Muster und Strukturen in der Fotografie",
+			"desc": "Wiederholte Formen können ein Bild gleichmäßig füllen, und ein einzelnes anderes Element zieht den Blick auf sich. Dazu Rhythmus, Textur und Moiré."
+		},
+		"natural-geometry": {
+			"title": "Fraktale in der Natur: Äste, Wolken, Samenstände",
+			"desc": "Äste, Wolken und Samenstände wiederholen ähnliche Formen in verschiedenen Größen. Was Fraktale sind und wie viele Einzelheiten in Studien gefielen."
+		},
+		"vanishing-points": {
+			"title": "Fluchtpunkt und Perspektive in der Fotografie",
+			"desc": "Linien, die in der Szene parallel sind, scheinen sich im Foto in einem Fluchtpunkt zu treffen. Dazu Bilder mit einem, zwei oder drei Fluchtpunkten."
+		},
+		"distance-and-focal-length": {
+			"title": "Brennweite erklärt: zoomen oder näher gehen",
+			"desc": "Zoomen ändert, wie viel ins Bild passt. Gehen ändert, wie groß Nahes im Vergleich zu Fernem aussieht. Dazu Brennweite, Cropfaktor und Gesichter."
+		},
+		"camera-height": {
+			"title": "Kameraperspektiven: Frosch- und Vogelperspektive",
+			"desc": "Von unten, auf Augenhöhe oder von oben: wie die Kameraperspektive Hintergrund und Formen verändert. Studien zur Wirkung stimmen nur zum Teil überein.",
+			"term": "Frosch- und Vogelperspektive"
+		},
+		"converging-verticals": {
+			"title": "Stürzende Linien im Foto: Ursache und Korrektur",
+			"desc": "Zeigt die Kamera nach oben, neigen sich Hauswände auf dem Foto zueinander. Woher stürzende Linien kommen und was ihre Korrektur vom Bild abschneidet."
+		},
+		"layers-and-depth": {
+			"title": "Vordergrund, Mittelgrund und Hintergrund im Foto",
+			"desc": "Ein Foto ist flach, und doch sieht man, was Vordergrund und was Hintergrund ist. Die Hinweise geben Überlappung, Größe, Oberflächenstruktur und Dunst.",
+			"term": "Vordergrund und Hintergrund"
+		},
+		"light-and-dark": {
+			"title": "High Key und Low Key in der Fotografie",
+			"desc": "High Key heißt überwiegend hell, Low Key überwiegend dunkel. Wie Sie die hellen und dunklen Bereiche eines Fotos als einfache Formen sehen können.",
+			"term": "High Key, Low Key"
+		},
+		"light-direction": {
+			"title": "Lichtrichtungen im Foto: Gegenlicht, Seitenlicht",
+			"desc": "Licht von vorn zeigt Farbe, Seitenlicht zeigt Struktur, Gegenlicht ergibt Umrisse und leuchtende Ränder. Dazu Rembrandt- und Butterfly-Licht im Porträt.",
+			"term": "Gegenlicht, Seitenlicht"
+		},
+		"hard-and-soft-light": {
+			"title": "Hartes und weiches Licht in der Fotografie",
+			"desc": "Eine kleine oder ferne Lichtquelle gibt Schatten mit scharfen Rändern, eine große gibt weiches Licht. Womit sich hartes Licht weicher machen lässt."
+		},
+		"time-of-day": {
+			"title": "Goldene und blaue Stunde in der Fotografie",
+			"desc": "Eine tiefe Sonne gibt lange Schatten und wärmere Farben. Für die goldene Stunde gibt es mehrere Definitionen. Dazu blaue Stunde, Mittag, Wolken und Nacht.",
+			"term": "goldene und blaue Stunde"
+		},
+		"colour-harmony": {
+			"title": "Farbharmonie in der Fotografie: der Farbkreis",
+			"desc": "Eine Farbe, benachbarte oder gegenüberliegende Farben: wie man sie im Foto am Farbkreis abliest und wo sich Studien über Farbharmonie uneinig sind.",
+			"term": "Farbharmonie"
+		},
+		"colour-accents": {
+			"title": "Warme und kalte Farben im Foto: Farbakzente",
+			"desc": "Ein kleiner Fleck in einer anderen Farbe kann sich von einem ruhigen Hintergrund abheben. Was warme und kalte Farben im Foto tun und was Tests ergaben."
+		},
+		"exposure": {
+			"title": "Belichtungsdreieck: Blende, Zeit und ISO",
+			"desc": "Blende, Verschlusszeit und ISO bestimmen, wie hell ein Foto wird, und eine Einstellung kann eine andere ausgleichen. Dazu die Werte der Sunny-16-Regel.",
+			"term": "Belichtungsdreieck"
+		},
+		"aperture": {
+			"title": "Blende in der Fotografie: Licht und Schärfe",
+			"desc": "Die Blende ist die Öffnung im Objektiv. Bei kleiner Blendenzahl kommt viel Licht herein und wenig wird scharf, bei großer umgekehrt. Dazu Beugung."
+		},
+		"shutter-speed": {
+			"title": "Verschlusszeit und Bewegung in der Fotografie",
+			"desc": "Die Verschlusszeit bestimmt, wie lange die Kamera Licht sammelt. Eine kurze Zeit hält Bewegung an, eine lange lässt sie verwischen. Dazu das Mitziehen.",
+			"term": "Belichtungszeit"
+		},
+		"iso": {
+			"title": "ISO und Bildrauschen in der Fotografie",
+			"desc": "ISO macht das Bild heller, ohne dass Licht hinzukommt. Woher das Rauschen kommt, was Basis-ISO heißt und wie Sie der ISO-Automatik Grenzen setzen."
+		},
+		"exposure-modes": {
+			"title": "Kameramodi erklärt: P, A, S, M und Automatik",
+			"desc": "Welche Einstellungen Sie wählen und welche die Kamera: Automatik, P, Zeitautomatik (A), Blendenautomatik (S), manueller Modus und M mit ISO-Automatik.",
+			"term": "P, A, S, M"
+		},
+		"metering": {
+			"title": "Belichtungsmessung der Kamera: Spot oder Matrix",
+			"desc": "Die Kamera misst das Licht im ganzen Bild oder in einem kleinen Teil davon. Was Mehrfeld-, Spot- und mittenbetonte Messung ändern und was AE-L speichert.",
+			"term": "Spot- und Matrixmessung"
+		},
+		"exposure-compensation": {
+			"title": "Belichtungskorrektur: was Plus und Minus ändern",
+			"desc": "Mit der Belichtungskorrektur verlangen Sie ein helleres oder dunkleres Bild. Welche Einstellung die Kamera dafür ändert und warum Schnee sonst grau wird."
+		},
+		"histogram-and-clipping": {
+			"title": "Histogramm in der Fotografie lesen und verstehen",
+			"desc": "Das Histogramm zeigt, wie viele dunkle, mittlere und helle Punkte ein Foto hat. Daran sehen Sie, wo Einzelheiten verloren sein könnten."
+		},
+		"dynamic-range": {
+			"title": "Dynamikumfang der Kamera: heller Himmel im Foto",
+			"desc": "Der Unterschied zwischen Hell und Dunkel kann größer sein als der Dynamikumfang der Kamera. Wege, beide Enden zu erhalten, und ihre Nachteile."
+		},
+		"long-exposure": {
+			"title": "Langzeitbelichtung: Wasser, Sterne, Lichtspuren",
+			"desc": "Eine Langzeitbelichtung macht Wasser glatt und Sterne zu Linien. Erklärt werden Stativ, Bulb, ND-Filter am Tag und die 500er-Regel für Sterne."
+		},
+		"flash": {
+			"title": "Mit Blitz fotografieren: direkt oder indirekt",
+			"desc": "Ein Blitz beleuchtet nahe Dinge stark und erreicht ferne kaum. Erklärt werden Aufhellblitz, indirektes Blitzen, rote Augen und die Blitzsynchronzeit."
+		},
+		"depth-of-field": {
+			"title": "Schärfentiefe (Tiefenschärfe) in der Fotografie",
+			"desc": "Schärfentiefe, oft auch Tiefenschärfe genannt, ist der Bereich, der von nah bis fern scharf wirkt. Wie Blende, Entfernung und Brennweite ihn verändern.",
+			"term": "Schärfentiefe, Tiefenschärfe"
+		},
+		"focus-modes": {
+			"title": "AF-S und AF-C: der Unterschied beim Autofokus",
+			"desc": "Bei AF-S stellt die Kamera einmal scharf und hält den Fokus, bei AF-C passt sie ihn ständig an. Wo jeder Modus danebenliegt, dazu Back-Button-Fokus.",
+			"term": "AF-S, AF-C"
+		},
+		"focus-areas": {
+			"title": "Autofokus-Messfelder: Punkt, Zone oder Auge",
+			"desc": "Ein kleines Autofokus-Messfeld verlangt genaues Zielen, ein großes lässt die Kamera wählen. Dazu Augenerkennung sowie Fokussieren und Verschwenken.",
+			"term": "Autofokus-Messfelder"
+		},
+		"manual-focus": {
+			"title": "Manuell fokussieren: Lupe, Peaking, Zonenfokus",
+			"desc": "Sie drehen den Ring selbst, und die Kamera kann mit vergrößerter Ansicht oder Focus Peaking helfen. Dazu der Zonenfokus mit Zahlen für 35 mm.",
+			"term": "manueller Fokus"
+		},
+		"camera-shake": {
+			"title": "Verwackelte Fotos: Zeit, Stabilisator, Stativ",
+			"desc": "Verwackelte Fotos entstehen durch kleine Bewegungen der Hände. Was die Faustregel 1/Brennweite sagt und was Bildstabilisator und fester Halt ändern.",
+			"term": "verwacklungsfrei fotografieren"
+		},
+		"burst-and-timer": {
+			"title": "Serienaufnahme und Selbstauslöser der Kamera",
+			"desc": "Eine Serienaufnahme bietet mehr Momente und mehr Dateien zum Sortieren. Dazu Selbstauslöser mit 2 oder 10 Sekunden, Fernauslöser und Intervallaufnahme."
+		},
+		"shutter-type": {
+			"title": "Mechanischer oder elektronischer Verschluss",
+			"desc": "Ein elektronischer Verschluss kann lautlos sein, aber Bewegtes verbiegen oder unter Lampen Streifen zeigen. Ein mechanischer ist hörbar und nutzt sich ab."
+		},
+		"lens-traits": {
+			"title": "Abbildungsfehler des Objektivs in der Fotografie",
+			"desc": "Ein Objektiv kann gerade Linien biegen, Ecken abdunkeln und Farbsäume hinzufügen. Dazu, was die Korrektur von Vignettierung und Verzeichnung kostet.",
+			"term": "Abbildungsfehler"
+		},
+		"filters": {
+			"title": "Filter in der Fotografie: Polfilter, ND-Filter",
+			"desc": "Ein Polfilter schwächt manche Spiegelungen ab, ein ND-Filter schluckt Licht und macht längere Zeiten möglich. Dazu Verlaufsfilter und Mist-Filter.",
+			"term": "Polfilter, ND-Filter"
+		},
+		"close-up": {
+			"title": "Makrofotografie und Nahaufnahme: was scharf wird",
+			"desc": "Bei einer Nahaufnahme ist nur eine dünne Schicht scharf, und Bewegungen fallen stärker auf. Dazu Abbildungsmaßstab, Makroobjektiv und Zwischenring.",
+			"term": "Makrofotografie"
+		},
+		"white-balance": {
+			"title": "Weißabgleich in der Fotografie einfach erklärt",
+			"desc": "Das Licht von Lampe, Sonne und Schatten hat verschiedene Farben. Der Weißabgleich legt fest, welches davon als weiß gilt, automatisch oder von Hand."
+		},
+		"kelvin-and-tint": {
+			"title": "Weißabgleich in Kelvin: Werte und Farbton",
+			"desc": "Der Weißabgleich in Kelvin reicht von Blau bis Orange, der Farbton von Grün bis Rosa. Dazu Werte für Glühlampe und Schatten und die Weißabgleichsreihe.",
+			"term": "Farbtemperatur"
+		},
+		"custom-white-balance": {
+			"title": "Manueller Weißabgleich mit Graukarte",
+			"desc": "Für den manuellen Weißabgleich zeigen Sie der Kamera im selben Licht eine Graukarte. Was sich dadurch ändert und welche Tönung weißes Papier haben kann.",
+			"term": "manueller Weißabgleich"
+		},
+		"mixed-light": {
+			"title": "Mischlicht und Weißabgleich in der Fotografie",
+			"desc": "Bei Mischlicht treffen auf einem Foto zwei Lichtfarben zusammen, etwa Lampe und Fenster. Ein Weißabgleich passt zu einer davon oder liegt dazwischen.",
+			"term": "Mischlicht"
+		},
+		"picture-styles": {
+			"title": "Bildstile der Kamera und Filmsimulationen",
+			"desc": "Ein Bildstil ist ein fertiges Rezept für Farbe und Kontrast, das die Kamera auf ihr JPEG anwendet. Dazu Filmsimulationen, eigene Rezepte und RAW."
+		},
+		"black-and-white": {
+			"title": "Schwarz-Weiß-Fotografie: Grautöne und Farbfilter",
+			"desc": "In der Schwarz-Weiß-Fotografie bleiben nur Hell und Dunkel. Wie zwei Farben zum selben Grau werden können und was Gelb-, Orange- und Rotfilter ändern."
+		},
+		"in-camera-look": {
+			"title": "Active D-Lighting und andere JPEG-Einstellungen",
+			"desc": "Kontrast, Schärfe, Rauschreduzierung und Schattenaufhellung wie Active D-Lighting: was die Kamera am JPEG ändert und was eine RAW-Datei offen lässt.",
+			"term": "JPEG-Einstellungen"
+		},
+		"raw-and-jpeg": {
+			"title": "RAW oder JPEG: Unterschiede, auch zu HEIF",
+			"desc": "RAW bewahrt mehr Daten und muss entwickelt werden, JPEG ist sofort fertig und lässt weniger Spielraum. Dazu HEIF, 8 bis 14 Bit und die Namen im Kameramenü."
+		},
+		"colour-space": {
+			"title": "sRGB oder Adobe RGB: Farbraum und Farbtiefe",
+			"desc": "Der Farbraum sagt, welche Farben eine Datei beschreiben kann, die Farbtiefe, wie fein die Stufen sind. Mit sRGB, Adobe RGB, P3 und 8 bis 14 Bit.",
+			"term": "sRGB, Adobe RGB"
+		},
+		"several-frames": {
+			"title": "Mehrfachbelichtung, HDR und Fokus-Stacking",
+			"desc": "Mehrfachbelichtung, HDR, Nachtmodus, Fokus-Stacking und Panorama vereinen mehrere Aufnahmen. Was sich dazwischen bewegt, kann im Bild Spuren hinterlassen.",
+			"term": "HDR, Mehrfachbelichtung"
+		},
+		"photo-data": {
+			"title": "Exif-Daten im Foto: ansehen, Standort entfernen",
+			"desc": "Exif-Daten im Foto können Verschlusszeit, Blende, ISO, Datum und Ort enthalten. Wo Sie die Angaben finden und wie Sie den Standort beim Teilen weglassen.",
+			"term": "Exif-Daten"
+		},
+		"cropping": {
+			"title": "Foto zuschneiden: Pixel, Format, Bildausschnitt",
+			"desc": "Wer ein Foto zuschneidet, ändert Format, Größe des Motivs und Raum darum herum. Wie viele Pixel übrig bleiben und was Studien dazu ergaben."
+		},
+		"turning-and-straightening": {
+			"title": "Horizont begradigen: ein Foto gerade ausrichten",
+			"desc": "Beim Begradigen wird eine Linie im Foto waagerecht, und die Ecken fallen weg. Wie viel bei welchem Winkel verloren geht, dazu 90-Grad-Drehung und Spiegeln.",
+			"term": "Horizont begradigen"
+		},
+		"tone-sliders": {
+			"title": "Lichter und Tiefen: die Regler für Helligkeit",
+			"desc": "Regler für das ganze Foto, seine hellen und seine dunklen Teile: was Belichtung, Lichter, Tiefen, Weiß und Schwarz ändern und wo Rauschen sichtbar wird."
+		},
+		"curves-and-contrast": {
+			"title": "Gradationskurve erklärt: S-Kurve und Kontrast",
+			"desc": "Eine Gradationskurve ist eine Linie, die sagt, wie hell jeder Ton eines Fotos wird. Was steile und flache Stellen tun und was eine S-Kurve ändert."
+		},
+		"white-balance-in-editing": {
+			"title": "Weißabgleich nachträglich ändern: RAW oder JPEG",
+			"desc": "Der Weißabgleich lässt sich nachträglich ändern: mit Temperatur und Tönung oder einem Klick auf etwas Graues. RAW lässt mehr Spielraum als JPEG."
+		},
+		"colour-sliders": {
+			"title": "Dynamik und Sättigung: der Unterschied im Foto",
+			"desc": "Sättigung verstärkt alle Farben, Dynamik die blassen mehr als die kräftigen. Dazu Regler für einzelne Farben und warum sich Hauttöne dabei mitverändern.",
+			"term": "Dynamik"
+		},
+		"sharpening": {
+			"title": "Foto schärfen: Radius, Klarheit, Dunst entfernen",
+			"desc": "Schärfen erhöht den Kontrast an den Kanten. Was Betrag, Radius, Klarheit und „Dunst entfernen“ ändern. Ein unscharf aufgenommenes Foto bleibt unscharf."
+		},
+		"noise-reduction-and-grain": {
+			"title": "Bildrauschen entfernen oder Korn hinzufügen",
+			"desc": "Wer Bildrauschen glättet, glättet auch feine Struktur. Was Rauschreduzierung und KI-Entrauschen tun und wozu manche absichtlich Filmkorn hinzufügen.",
+			"term": "Entrauschen, Filmkorn"
+		},
+		"blur-and-vignette": {
+			"title": "Hintergrund unscharf machen, Vignette hinzufügen",
+			"desc": "Hintergrund nachträglich unscharf machen oder Ecken abdunkeln: wie Porträtmodus und Vignette arbeiten und warum Ränder wie ausgeschnitten wirken können.",
+			"term": "Vignette"
+		},
+		"local-edits": {
+			"title": "Masken in der Bildbearbeitung: Himmel oder Motiv",
+			"desc": "Mit einer Maske wirkt eine Änderung nur auf einen Teil des Fotos, etwa den Himmel. An einem weichen Rand läuft sie aus, an einem scharfen endet sie sofort.",
+			"term": "Masken"
+		},
+		"editing-order": {
+			"title": "Bilder bearbeiten: eine mögliche Reihenfolge",
+			"desc": "Viele Programme behalten das Original und speichern eine Liste von Änderungen. Eine mögliche Reihenfolge und was geschieht, wenn man zwei Schritte tauscht.",
+			"term": "nicht-destruktive Bearbeitung"
+		},
+		"export": {
+			"title": "Auflösung von Bildern für Druck und Bildschirm",
+			"desc": "Wie viele Pixel ein Abzug mit 300 dpi braucht, was die JPEG-Qualität ändert und wie sich Größe, Schärfe und Farben bei Druck und Bildschirm unterscheiden.",
+			"term": "Fotos exportieren"
+		}
+	}
+}

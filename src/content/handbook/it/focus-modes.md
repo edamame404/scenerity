@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono l’AF singolo e l’AF continuo
 
-Quando premi il pulsante di scatto a metà corsa, la fotocamera misura quanto è lontano il soggetto e regola l’obiettivo su quella distanza. La modalità di messa a fuoco decide che cosa succede dopo.
+Quando premi il pulsante di scatto a metà corsa, la fotocamera misura quanto è lontano il soggetto e regola l’obiettivo su quella distanza (autofocus, AF). La modalità di messa a fuoco decide che cosa succede dopo.
 
 - **Mettere a fuoco una volta.** La fotocamera mette a fuoco e mantiene quella distanza finché il pulsante resta premuto a metà. Il nome abituale è AF-S (AF singolo); Canon lo chiama One-Shot.
 - **Continuare a seguire.** La fotocamera continua a mettere a fuoco mentre la distanza cambia. È l’AF-C (AF continuo), o Servo su Canon.

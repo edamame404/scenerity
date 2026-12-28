@@ -1,4 +1,4 @@
-## Ce que c’est
+## Que sont les hautes lumières et les ombres ?
 
 Un logiciel de retouche peut éclaircir ou assombrir une photo terminée, en entier ou par parties. La plupart des logiciels proposent certains de ces curseurs :
 

@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce qu’une photo au flash ?
 
 Un flash ajoute sa propre lumière pendant une infime fraction de seconde. Il peut être fixé sur l’appareil ou placé à côté.
 
@@ -16,7 +16,7 @@ Sa lumière faiblit vite avec la distance. Une chose deux fois plus éloignée r
 
 [[daylight]]
 
-**La direction.** Un flash placé près de l’objectif éclaire les choses [de face](handbook:light-direction) et projette des [ombres dures](handbook:hard-and-soft-light) juste derrière elles. Dirigé vers un mur ou un plafond blanc (flash indirect), il éclaire depuis une surface plus grande, et les ombres s’adoucissent.
+**La direction.** Un flash placé près de l’objectif donne une [lumière de face](handbook:light-direction) et projette des [ombres dures](handbook:hard-and-soft-light) juste derrière les choses. Dirigé vers un mur ou un plafond blanc (flash indirect), il éclaire depuis une surface plus grande, et les ombres s’adoucissent.
 
 **Le moment de l’éclair.** Pendant une pose plus longue, le flash peut se déclencher au début (premier rideau) ou juste avant la fin (second rideau). Avec le second rideau, une lampe en mouvement a sa traînée derrière elle.
 
@@ -37,7 +37,7 @@ Certains flashs peuvent émettre une série d’éclairs très rapides pendant q
 
 Dans une étude, 10 personnes ont été photographiées sous six sortes de lumière, dont un flash intégré. Les observateurs les ont trouvées les plus attirantes avec une lumière placée dans une boîte en tissu (boîte à lumière), en hauteur, à 45 degrés, et les moins attirantes avec une lumière juste au-dessus de la tête. Seul le résumé a été lu, et il ne donne aucun résultat pour le flash.
 
-Une étude sur 14 sortes de poissons a trouvé que les flashs avaient peu d’effet, pas plus que la présence de personnes à proximité. Être manipulés les stressait fortement. Dans une autre étude, le comportement de lézards n’a pas changé après un flash, mais ils s’adressaient moins souvent des signaux après le bruit d’un obturateur. Seuls les résumés ont été lus. On n’a trouvé aucune étude contrôlée de l’effet du flash sur les oiseaux.
+Une étude sur 14 sortes de poissons a trouvé que les flashs avaient peu d’effet, pas plus que la présence de personnes à proximité. Le fait d’être manipulés les stressait fortement. Dans une autre étude, le comportement de lézards n’a pas changé après un flash, mais ils s’adressaient moins souvent des signaux après le bruit d’un obturateur. Seuls les résumés ont été lus. On n’a trouvé aucune étude contrôlée de l’effet du flash sur les oiseaux.
 
 ## À essayer
 

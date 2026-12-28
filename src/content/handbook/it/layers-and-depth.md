@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono i piani e la profondità di una foto
 
-Molte scene si possono dividere in tre parti secondo la distanza: quello che è vicino (primo piano), quello che sta nel mezzo (piano intermedio) e quello che è lontano (sfondo). Queste parti si chiamano piani o livelli. Una foto può averli tutti e tre o uno solo, e i confini li decidi tu.
+Molte scene si possono dividere in tre parti secondo la distanza: quello che è vicino (primo piano), quello che sta nel mezzo (secondo piano, o piano intermedio) e quello che è lontano (sfondo). Queste parti si chiamano piani o livelli, e possono dare alla foto un’impressione di profondità. Una foto può averli tutti e tre o uno solo, e i confini li decidi tu.
 
 [[bay]]
 

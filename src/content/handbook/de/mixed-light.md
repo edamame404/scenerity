@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist Mischlicht?
 
 Stellen Sie sich abends in ein Zimmer, in dem eine Lampe brennt, während im Fenster noch etwas blaues Licht steht. Ein Blatt Papier sieht für Sie an beiden Stellen weiß aus. Auf einem Foto kann es neben der Lampe orange und neben dem Fenster blau werden.
 

@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist der Horizont?
 
 Der Horizont ist die Linie, an der sich der Himmel und das Meer oder flaches Land zu berühren scheinen. Auf einem Foto kann er weit oben, weit unten oder durch die Mitte verlaufen. Verdecken ihn Hügel oder Häuser, übernimmt oft die ferne Kante des Wassers oder der Fuß der Hügel dieselbe Aufgabe.
 

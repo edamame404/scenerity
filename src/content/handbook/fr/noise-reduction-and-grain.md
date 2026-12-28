@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que le bruit numérique ?
 
 De petits points qui n’étaient pas dans la scène s’appellent du bruit sur une photo numérique et du grain sur un film. Sur les photos numériques, ils se voient surtout quand il y avait peu de lumière, comme l’explique l’article sur la [sensibilité ISO](handbook:iso).
 

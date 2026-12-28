@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist die Diagonalmethode?
 
 Ziehen Sie von jeder Ecke des Fotos eine Linie, die den Winkel der Ecke genau halbiert, also mit 45 Grad. Das ergibt vier Linien. Die Diagonalmethode schlägt vor, ein wichtiges Detail, etwa ein Auge oder eine Hand, auf eine dieser Linien zu setzen.
 

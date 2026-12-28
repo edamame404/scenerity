@@ -1,4 +1,4 @@
-## What it is
+## What is shutter speed?
 
 A photo collects light for a certain time. That time is the shutter speed, or exposure time. It is written in seconds or parts of a second: 1/500 is short, 1/4 is long. On cameras it is often marked S or Tv.
 

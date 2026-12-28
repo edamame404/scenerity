@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que la pose longue ?
 
-L’appareil recueille la lumière pendant des secondes ou des minutes, et tout ce qui bouge pendant ce temps se superpose à soi-même. L’eau devient lisse, les phares des voitures deviennent des lignes, et une personne qui traverse la scène peut ne pas apparaître du tout. Ce qui ne bouge pas reste net.
+L’appareil recueille la lumière pendant des secondes ou des minutes, et tout ce qui bouge pendant une pose aussi longue se superpose à soi-même. L’eau devient lisse, les phares des voitures deviennent des lignes, et une personne qui traverse la scène peut ne pas apparaître du tout. Ce qui ne bouge pas reste net.
 
 [[moving]]
 
@@ -14,7 +14,7 @@ Beaucoup d’appareils se règlent jusqu’à environ 30 secondes. Pour des tem
 
 **Les lumières.** Un temps de pose plus long allonge les lignes que tracent les voitures.
 
-**Les étoiles.** La Terre tourne d’environ un quart de degré par minute, et les étoiles deviennent donc peu à peu de courtes lignes. En 15 minutes ou plus, elles deviennent des arcs. Beaucoup de photographes additionnent une série de photos plus courtes au lieu d’en prendre une seule très longue.
+**Les étoiles.** La Terre tourne d’environ un quart de degré par minute, et les étoiles deviennent donc peu à peu de courtes lignes. En 15 minutes ou plus, elles deviennent des arcs (filé d’étoiles). Beaucoup de photographes additionnent une série de photos plus courtes au lieu d’en prendre une seule très longue.
 
 ## Garder les étoiles en points
 

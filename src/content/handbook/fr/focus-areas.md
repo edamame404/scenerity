@@ -1,6 +1,6 @@
-## Ce que c’est
+## Que sont la zone AF et le collimateur autofocus ?
 
-La zone de mise au point (zone AF) est la partie de l’image où l’appareil peut chercher sur quoi faire la mise au point. Ce peut être un point minuscule, un cadre de taille moyenne (zone) ou presque toute l’image (zone large ou zone entière).
+La zone de mise au point (zone AF) est la partie de l’image où l’appareil peut chercher sur quoi faire la mise au point. Ce peut être un point minuscule (collimateur autofocus), un cadre de taille moyenne (zone) ou presque toute l’image (zone large ou zone entière).
 
 Sur un téléphone, vous touchez l’écran, et la zone se place là où vous avez touché. Beaucoup d’appareils à écran tactile peuvent faire de même.
 

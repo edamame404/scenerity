@@ -1,4 +1,4 @@
-## Was das ist
+## Was sind High Key und Low Key?
 
 Vergessen Sie für einen Moment die Dinge auf einem Foto und achten Sie nur darauf, wie hell jeder Teil ist. Dunkle Bereiche verbinden sich zu dunklen Formen, helle zu hellen. Ein schwarzer Mantel vor einer schwarzen Wand wird mit ihr zu einer einzigen Form. Ein weißer Schwan auf dunklem Wasser bleibt für sich.
 

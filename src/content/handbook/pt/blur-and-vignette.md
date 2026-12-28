@@ -1,4 +1,4 @@
-## O que é
+## O que são o desfoque de fundo e a vinheta na edição
 
 Duas edições deixam mais calma a área em volta do assunto.
 

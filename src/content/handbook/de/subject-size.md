@@ -1,8 +1,8 @@
-## Was das ist
+## Was ist mit der Größe des Motivs gemeint?
 
-Dasselbe Ding kann auf einem Foto ein kleiner Punkt sein oder es von Rand zu Rand ausfüllen. Hier zählt, welchen Anteil am Bild es hat. Ein Käfer kann ein Foto füllen, und ein Berg kann darauf winzig sein.
+Dasselbe Ding kann auf einem Foto ein kleiner Punkt sein oder es von Rand zu Rand ausfüllen. Für die Größe des Motivs zählt hier, welchen Anteil am Bild es hat. Ein Käfer kann ein Foto füllen, und ein Berg kann darauf winzig sein.
 
-Eine weite Ansicht zeigt das Motiv und den Ort. Eine mittlere zeigt das Motiv mit etwas Umgebung. Eine nahe zeigt vor allem das Motiv oder nur einen Teil davon. Feste Grenzen gibt es dazwischen nicht. Mit dem Rat „Füllen Sie das Bild“ (fill the frame) ist die nahe Ansicht gemeint.
+Eine weite Ansicht zeigt das Motiv und den Ort. Eine mittlere zeigt das Motiv mit etwas Umgebung. Eine nahe zeigt vor allem das Motiv oder nur einen Teil davon. Feste Grenzen gibt es dazwischen nicht. Mit dem Rat, formatfüllend zu fotografieren (fill the frame), ist die nahe Ansicht gemeint.
 
 [[stump]]
 

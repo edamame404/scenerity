@@ -1,6 +1,6 @@
-## Ce que c’est
+## Que sont les lumières mélangées ?
 
-Placez-vous le soir dans une pièce, avec une lampe allumée et encore un peu de lumière bleue à la fenêtre. Une feuille de papier vous paraît blanche aux deux endroits. Sur une photo, elle peut sortir orange près de la lampe et bleue près de la fenêtre.
+Placez-vous le soir à l’intérieur, avec une lampe allumée et encore un peu de lumière bleue à la fenêtre. Une feuille de papier vous paraît blanche aux deux endroits. Sur une photo, elle peut sortir orange près de la lampe et bleue près de la fenêtre.
 
 La [balance des blancs](handbook:white-balance) indique à l’appareil quelle couleur de lumière traiter comme blanche, et un seul réglage vaut pour toute l’image. Quand deux sortes de lumière se rencontrent (lumières mélangées), l’une des deux au moins garde une teinte.
 
@@ -29,7 +29,7 @@ Certaines lampes donnent une lumière presque d’une seule couleur. Sous un anc
 - **En supprimer une.** Éteignez la lampe, ou tirez le rideau.
 - **Se déplacer.** Rapprochez le sujet d’une des lumières, pour que l’autre compte moins.
 - **Colorer le flash.** Chez Nikon, le réglage Flash correspond à environ 5400 kelvins, celui des ampoules domestiques (Incandescent) à environ 3000. Une feuille orange placée sur le [flash](handbook:flash) (une gélatine) rapproche sa couleur de celle de la lampe.
-- **Retoucher les zones séparément.** Certains logiciels de retouche, dont darktable, peuvent régler la balance des blancs d’une seule [zone sélectionnée](handbook:local-edits).
+- **Retoucher les zones séparément.** Certains logiciels de retouche, dont darktable, peuvent régler la balance des blancs d’une seule zone sélectionnée ([retouche locale](handbook:local-edits)).
 
 ## Ce que cela coûte
 

@@ -1,6 +1,6 @@
-## Co to jest
+## Co to są ukryte linie
 
-Niektórych linii na zdjęciu tak naprawdę nie ma. Nikt ich nie narysował. Widzisz trzy latarnie, a oko je łączy. Widzisz twarz zwróconą w bok i chcesz wiedzieć, na co patrzy. Taką linię nazywa się domyślną.
+Niektórych linii na zdjęciu tak naprawdę nie ma. Nikt ich nie narysował. Widzisz trzy latarnie, a oko je łączy. Widzisz twarz zwróconą w bok i chcesz wiedzieć, na co patrzy. Taką linię nazywa się domyślną lub ukrytą.
 
 [Linia prowadząca](handbook:leading-lines) to przedmiot: ścieżka, mur, poręcz. Linię domyślną tworzy ten, kto ogląda zdjęcie.
 

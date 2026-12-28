@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest kadr w kadrze
 
-Każde zdjęcie ma już swoją ramę: cztery krawędzie. Druga pojawia się wtedy, gdy główny motyw otacza coś, co jest w samej scenie. Może to być okno, otwór drzwiowy, łuk, wyłom w murze albo gałęzie drzewa.
+Każde zdjęcie ma już swoją ramę: cztery krawędzie. Druga pojawia się wtedy, gdy rolę ramy wokół głównego motywu pełni coś, co jest w samej scenie (kadr w kadrze). Może to być okno, otwór drzwiowy, łuk, wyłom w murze albo gałęzie drzewa.
 
 Taka rama może mieć dowolny kształt i może pozostać otwarta. Gałęzie u góry i pień z jednej strony tworzą ramę częściową.
 
@@ -43,7 +43,7 @@ W jednym śledzono wzrok ludzi oglądających zdjęcia, na których kompozycja o
 
 W innym prawdziwą ramę ustawiano w pewnej odległości od zdjęcia. Scena wydawała się 32 badanym głębsza niż bez ramy. W drugim teście 12 osób widziało więcej głębi, gdy rama była przed zdjęciem albo za nim, niż gdy była w tej samej odległości co ono. Ta rama była osobnym przedmiotem, więc łuk na samym zdjęciu pozostaje tu niesprawdzony.
 
-W trzecim ustalono, że wzrok szybciej i częściej kieruje się na ostre części zdjęcia niż na rozmyte. Gdy zadaniem było znaleźć obszar ostry albo rozmyty, rozmyty znajdowano szybciej ([więcej o tym](handbook:blur-and-vignette)).
+W trzecim ustalono, że wzrok szybciej i częściej kieruje się na ostre części zdjęcia niż na rozmyte. Gdy zadaniem było znaleźć obszar ostry albo rozmyty, rozmyty znajdowano szybciej (więcej w artykule o [rozmyciu tła](handbook:blur-and-vignette)).
 
 ## Co wypróbować
 

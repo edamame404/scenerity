@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que le cadrage d’un portrait ?
 
-Deux questions se posent dès qu’il y a une personne dans le cadre. Combien d’espace reste-t-il au-dessus de la tête ? Et si le corps entier n’entre pas dans l’image, à quel endroit le bord de la photo le coupe-t-il ?
+Dans un portrait, de près ou en pied, le cadrage répond à deux questions. Combien d’espace reste-t-il au-dessus de la tête ? Et si le corps entier n’entre pas dans l’image, à quel endroit le bord de la photo le coupe-t-il ?
 
 Quand cette page montre plusieurs recadrages, des statues remplacent les personnes : personne n’a eu à être recadré pour l’article.
 

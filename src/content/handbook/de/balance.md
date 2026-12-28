@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist optisches Gewicht?
 
 Stellen Sie sich vor, das Foto liegt unter seiner Mitte auf einem Punkt auf, wie eine Wippe. Was links ist, zieht es in die eine Richtung, was rechts ist, in die andere. Wie stark etwas die Aufmerksamkeit auf seine Seite zu ziehen scheint, nennt man sein optisches Gewicht.
 

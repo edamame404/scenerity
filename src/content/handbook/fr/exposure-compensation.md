@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que la correction d’exposition ?
 
-L’appareil [mesure la lumière](handbook:metering) et prévoit la luminosité de la photo. La correction d’exposition est une façon de lui dire « plus clair que cela » ou « plus sombre que cela ». C’est une molette ou une touche marquée d’un plus et d’un moins. Sur un iPhone, c’est le petit soleil à côté du cadre de mise au point.
+L’appareil [mesure la lumière](handbook:metering) et prévoit la luminosité de la photo. La correction (ou compensation) d’exposition est une façon de lui dire « plus clair que cela » ou « plus sombre que cela ». C’est une molette ou une touche marquée d’un plus et d’un moins. Sur un iPhone, c’est le petit soleil à côté du cadre de mise au point.
 
 Les nombres sont des crans (IL). À +1, la photo devient aussi claire qu’avec deux fois plus de lumière ; à −1, aussi claire qu’avec deux fois moins. Beaucoup d’appareils avancent par tiers : 1/3, 2/3, 1.
 

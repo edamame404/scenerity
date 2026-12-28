@@ -1,4 +1,4 @@
-## O que é
+## O que é a linha do horizonte
 
 O horizonte é a linha em que o céu parece encontrar o mar ou uma terra plana. Em uma foto, ele pode passar no alto, embaixo ou pelo meio. Quando morros ou casas o escondem, a borda distante da água ou o pé dos morros muitas vezes faz o mesmo papel.
 

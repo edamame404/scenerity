@@ -1,6 +1,6 @@
-## Qué es
+## Qué son las líneas implícitas
 
-Algunas líneas de una foto no están ahí. Nadie las dibujó. Ves tres farolas y tu ojo las une. Ves una cara vuelta hacia un lado y quieres saber qué mira. A una línea así se la llama implícita.
+Algunas líneas de una foto no están ahí. Nadie las dibujó. Ves tres farolas y tu ojo las une. Ves una cara vuelta hacia un lado y quieres saber qué mira. A una línea así se la llama implícita o imaginaria.
 
 Una [línea guía](handbook:leading-lines) es un objeto: un camino, un muro, una barandilla. Una línea implícita la crea quien mira la foto.
 

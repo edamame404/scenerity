@@ -1,8 +1,8 @@
-## Che cos’è
+## Che cosa sono i motivi, il ritmo e la trama
 
-Un motivo è qualcosa che si ripete: finestre, piastrelle, sedie, foglie. Se si ripete in una direzione forma una fila (fregio). Se si ripete in due copre una superficie, come fanno le piastrelle.
+Un motivo (pattern) è qualcosa che si ripete: finestre, piastrelle, sedie, foglie. Se si ripete in una direzione forma una fila (fregio). Se si ripete in due copre una superficie, come fanno le piastrelle.
 
-Il ritmo è la spaziatura: quanto c’è da una cosa alla successiva. La trama è l’aspetto di una superficie, ruvida o liscia, fatto di dettagli troppo piccoli per contarli uno a uno.
+Il ritmo è la spaziatura: quanto c’è da una cosa alla successiva. La trama (texture) è l’aspetto di una superficie, ruvida o liscia, fatto di dettagli troppo piccoli per contarli uno a uno.
 
 [[dome]]
 
@@ -24,7 +24,7 @@ Una cosa della fila può essere diversa per colore, forma, grandezza o direzione
 
 ## Trama e luce
 
-Una luce che scorre [di lato](handbook:light-direction) su una superficie dà a ogni sporgenza una piccola ombra, e la trama si vede di più. Da più vicino emergono dettagli più fini.
+Una [luce laterale](handbook:light-direction) che scorre su una superficie dà a ogni sporgenza una piccola ombra, e la trama si vede di più. Da più vicino emergono dettagli più fini.
 
 [[stump]]
 

@@ -1,6 +1,6 @@
-## Qué es
+## Qué son las líneas horizontales, verticales y diagonales
 
-Una línea recta en una foto suele ser un borde: el de una pared, un escalón, una sombra, el mar. Puede ir a nivel (horizontal), de arriba abajo (vertical) o inclinada (diagonal). La palabra diagonal se usa de dos maneras. Puede referirse a cualquier línea inclinada, o solo a la que va de una esquina del encuadre a la opuesta.
+Una línea recta en una foto suele ser un borde: el de una pared, un escalón, una sombra, el mar. Puede ir a nivel (horizontal), de arriba abajo (vertical) o inclinada (oblicua o diagonal). La palabra diagonal se usa de dos maneras. Puede referirse a cualquier línea inclinada, o solo a la que va de una esquina del encuadre a la opuesta.
 
 [[window]]
 

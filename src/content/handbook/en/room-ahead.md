@@ -1,4 +1,4 @@
-## What it is
+## What is lead room?
 
 A swan seen from the side has a front and a back. The part of the photo in front of it, on the side where it looks or moves, is the room ahead (lead room). With a face it is often called nose room or looking room. A common habit is to leave more space in front than behind.
 

@@ -1,4 +1,4 @@
-## Was das ist
+## Was sind Vordergrund, Mittelgrund und Hintergrund?
 
 Viele Szenen lassen sich nach Entfernung in drei Teile gliedern: was nah ist (Vordergrund), was in der Mitte liegt (Mittelgrund) und was weit weg ist (Hintergrund). Diese Teile nennt man Ebenen. Ein Foto kann alle drei haben oder nur eine, und wo die Grenzen verlaufen, entscheiden Sie.
 

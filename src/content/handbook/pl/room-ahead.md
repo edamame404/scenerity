@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest lead room, czyli miejsce przed motywem
 
 Łabędź widziany z boku ma przód i tył. Część zdjęcia przed nim, po tej stronie, w którą patrzy lub się porusza, to miejsce przed motywem (po angielsku lead room). Gdy chodzi o twarz, mówi się też o miejscu na spojrzenie (nose room, looking room). Często zostawia się więcej miejsca z przodu niż z tyłu.
 
@@ -10,7 +10,7 @@ Motyw zwrócony do aparatu nie ma takiej strony.
 
 **Więcej miejsca z przodu.** Motyw jest zwrócony do wnętrza zdjęcia. Widać miejsce, na które patrzy albo do którego zmierza.
 
-**Tyle samo po obu stronach.** Motyw jest [pośrodku](handbook:centre) i żadna strona nie ma więcej.
+**Tyle samo po obu stronach.** Motyw jest w [środku kadru](handbook:centre) i żadna strona nie ma więcej.
 
 **Mniej miejsca z przodu.** Motyw jest zwrócony do bliższej krawędzi, a większą część zajmuje przestrzeń za nim. Może się wydawać, że wychodzi z kadru albo że coś go zatrzymuje. Ślad na wodzie lub droga za nim mogą pokazać, z której strony przybył.
 

@@ -1,8 +1,8 @@
-## What it is
+## What are camera angles?
 
 Height is where the camera is: near the ground, at your waist, above your head. Angle is where it points: up, level or down. A camera on the ground can still look straight ahead.
 
-The common names start from the subject:
+The common names for camera angles start from the subject:
 
 - Eye level: the lens is as high as the subject's eyes. For a child or a dog, that means going down.
 - Low angle: from below, looking up.

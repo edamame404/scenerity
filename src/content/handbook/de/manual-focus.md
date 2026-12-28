@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist der manuelle Fokus?
 
 Beim manuellen Fokus (MF) überlässt die Kamera Ihnen die Entfernung. Sie drehen einen Ring am Objektiv, und der scharfe Teil der Szene rückt näher oder weiter weg. Auf manchen Handys macht ein Schieberegler dasselbe.
 

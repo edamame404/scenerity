@@ -1,4 +1,4 @@
-## O que é
+## O que são padrões, ritmo e textura
 
 Um padrão é algo que se repete: janelas, azulejos, cadeiras, folhas. Quando se repete em uma direção, forma uma fileira (um friso). Quando se repete em duas, cobre uma superfície, como fazem os azulejos.
 
@@ -24,7 +24,7 @@ Uma coisa na fileira pode ter outra cor, forma, tamanho ou direção, ou pode es
 
 ## Textura e luz
 
-A luz que passa rente a uma superfície, [vinda de lado](handbook:light-direction), dá a cada saliência uma pequena sombra, e a textura aparece mais. Uma vista mais próxima revela detalhes mais finos.
+A luz que passa rente a uma superfície ([luz de lado](handbook:light-direction)) dá a cada saliência uma pequena sombra, e a textura aparece mais. Uma vista mais próxima revela detalhes mais finos.
 
 [[stump]]
 

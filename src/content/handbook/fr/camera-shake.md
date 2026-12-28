@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que le flou de bougé ?
 
 Personne ne tient un appareil parfaitement immobile. Pendant que l’obturateur est ouvert, les petits mouvements des mains dessinent chaque point de la scène comme une courte traînée (flou de bougé). Si les traînées sont assez longues pour se voir, toute la photo paraît floue.
 

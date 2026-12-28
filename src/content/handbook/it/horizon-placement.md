@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è la linea dell’orizzonte
 
 L’orizzonte è la linea dove il cielo sembra incontrare il mare o la pianura. In una foto può stare in alto, in basso o attraversare il centro. Quando le colline o le case lo nascondono, spesso fanno lo stesso lavoro il bordo lontano dell’acqua o i piedi delle colline.
 

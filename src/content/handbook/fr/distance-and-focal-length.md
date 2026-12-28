@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce que la focale d’un objectif ?
 
 Le nombre en millimètres inscrit sur un objectif (focale) indique à quel point son champ est étroit. Un petit nombre fait entrer une grande partie de la scène (grand angle). Un grand nombre n’en prend qu’une petite partie et la montre plus grande (téléobjectif). Un zoom couvre toute une plage de nombres.
 

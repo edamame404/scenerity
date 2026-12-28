@@ -1,4 +1,4 @@
-## O que é
+## O que é a luz mista
 
 Fique em uma sala ao anoitecer, com uma lâmpada acesa e ainda um pouco de luz azul na janela. Uma folha de papel parece branca para você nos dois lugares. Em uma foto, ela pode sair laranja perto da lâmpada e azul perto da janela.
 
@@ -29,7 +29,7 @@ Algumas lâmpadas dão quase uma cor só. Sob uma antiga lâmpada de rua de sód
 - **Tire uma delas.** Apague a lâmpada ou feche a cortina.
 - **Mude de lugar.** Leve o assunto para mais perto de uma das luzes, para que a outra conte menos.
 - **Ponha cor no flash.** O ajuste da Nikon para flash corresponde a cerca de 5400 kelvin, e o de lâmpadas domésticas (incandescente), a cerca de 3000. Uma folha laranja sobre o [flash](handbook:flash) (uma gelatina) aproxima a cor dele da cor da lâmpada.
-- **Edite as áreas separadamente.** Alguns programas de edição, entre eles o darktable, conseguem ajustar o balanço de brancos só de uma [área selecionada](handbook:local-edits).
+- **Edite as áreas separadamente.** Alguns programas de edição, entre eles o darktable, conseguem ajustar o balanço de brancos só de uma [área selecionada com máscara](handbook:local-edits).
 
 ## O que isso custa
 

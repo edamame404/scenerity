@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist hartes und was weiches Licht?
 
 Schauen Sie sich den Rand eines Schattens an. Ist er scharf, nennt man das Licht hart. Läuft der Schatten allmählich aus oder ist er kaum zu finden, ist das Licht weich.
 

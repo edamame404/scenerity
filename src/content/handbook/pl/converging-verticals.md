@@ -1,8 +1,8 @@
-## Co to jest
+## Dlaczego budynki na zdjęciu się pochylają
 
 Skieruj aparat w górę, na wysoki budynek, a jego ściany zbliżą się na zdjęciu do siebie ku górze. Skieruj go w dół z balkonu, a zbliżą się do siebie ku dołowi. W obu przypadkach same ściany są pionowe (zbiegające się piony, po angielsku także keystone effect).
 
-Dzieje się tak, gdy matryca lub klisza nie jest równoległa do ściany. Ten koniec ściany, który jest dalej wzdłuż kierunku patrzenia, wychodzi mniejszy: góra, gdy aparat jest skierowany w górę, a dół, gdy jest skierowany w dół.
+Dzieje się tak, gdy matryca lub klisza nie jest równoległa do ściany. Ten koniec ściany, który jest dalej wzdłuż kierunku patrzenia, wychodzi mniejszy: góra, gdy aparat jest skierowany w górę, a dół, gdy jest skierowany w dół. Ściany można później wyprostować w programie (korekcja perspektywy).
 
 [[facade]]
 

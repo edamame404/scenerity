@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist Rabatment?
 
 Nehmen Sie die kurze Seite eines Fotos und legen Sie sie an der langen Seite an. So entsteht an einem Ende des Bildes ein Quadrat. Die innere Seite dieses Quadrats ist die Linie, mit der diese Methode arbeitet. Das Wort Rabatment bezeichnet beides, das Umklappen der Seite und die Linie selbst.
 

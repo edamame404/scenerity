@@ -1,4 +1,4 @@
-## Co to jest
+## Jakimi suwakami rozjaśnić zdjęcie
 
 W programie do obróbki gotowe zdjęcie można rozjaśnić lub przyciemnić, w całości albo częściami. Większość programów ma przynajmniej niektóre z tych suwaków:
 

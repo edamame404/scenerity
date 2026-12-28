@@ -1,8 +1,8 @@
-## Co to jest
+## Co to jest ekspozycja i trójkąt ekspozycji
 
 Aparat zbiera światło trochę tak, jak wiadro zbiera deszcz. To, ile go wpadnie, zależy od tego, jak mocno pada, jak szeroki jest otwór i jak długo pozostaje otwarty. Ekspozycja to ilość światła, która trafia na zdjęcie.
 
-W tej samej scenie o jasności zdjęcia decydują trzy ustawienia:
+W tej samej scenie o jasności zdjęcia decydują trzy ustawienia (trójkąt ekspozycji):
 
 - [Przysłona](handbook:aperture): jak szeroki jest otwór w obiektywie.
 - [Czas naświetlania](handbook:shutter-speed): jak długo wpada światło.

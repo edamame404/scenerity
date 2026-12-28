@@ -1,4 +1,4 @@
-## What it is
+## What are fractals in nature?
 
 Look at a tree. The trunk divides into branches, the branches into twigs. A small part resembles the whole. A shape that repeats itself at different sizes is called a fractal.
 

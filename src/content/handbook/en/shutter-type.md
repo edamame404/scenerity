@@ -1,6 +1,6 @@
-## What it is
+## What are mechanical and electronic shutters?
 
-The shutter starts and stops the recording of light. A camera may offer several kinds.
+The shutter starts and stops the recording of light. A camera may offer several kinds, each with its pros and cons.
 
 - **Mechanical.** Curtains in front of the sensor open and close.
 - **Electronic first curtain.** The sensor starts the photo by itself, and a real curtain ends it.
@@ -14,7 +14,7 @@ Most electronic shutters read the sensor row by row (rolling shutter), so the to
 
 **Sound and shaking.** The electronic shutter can be silent, and no curtain shakes the camera. The electronic first curtain is heard, but [shakes the camera](handbook:camera-shake) less than the mechanical one.
 
-**Fastest time.** On five cameras checked here, the mechanical shutter stops at 1/8000 of a second. So does the electronic one on the Panasonic S5II and Sony A7 IV. It reaches 1/16000 on the Canon R6 Mark II and Nikon Z6III, and 1/32000 on the Fujifilm X-T3.
+**Fastest time.** On five cameras checked here, the mechanical shutter stops at 1/8000 of a second. So does the electronic one on the Panasonic S5II and Sony A7 IV. It reaches 1/16000 on the Canon EOS R6 Mark II and Nikon Z6III, and 1/32000 on the Fujifilm X-T3.
 
 **Moving things.** While the rows are read, a fast subject moves on, so it can lean, stretch or bend. A still building can lean too when the camera swings.
 

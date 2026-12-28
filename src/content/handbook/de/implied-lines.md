@@ -1,6 +1,6 @@
-## Was das ist
+## Was sind gedachte Linien?
 
-Manche Linien auf einem Foto sind gar nicht da. Niemand hat sie gezeichnet. Sie sehen drei Lampen, und Ihr Auge verbindet sie. Sie sehen ein zur Seite gewandtes Gesicht und möchten wissen, worauf es schaut. So eine Linie heißt gedachte Linie.
+Manche Linien auf einem Foto sind gar nicht da. Niemand hat sie gezeichnet. Sie sehen drei Lampen, und Ihr Auge verbindet sie. Sie sehen ein zur Seite gewandtes Gesicht und möchten wissen, worauf es schaut. So eine Linie heißt gedachte Linie und gilt als Mittel, den Blick zu lenken (Blickführung).
 
 Eine [Führungslinie](handbook:leading-lines) ist ein Gegenstand: ein Weg, eine Mauer, ein Geländer. Eine gedachte Linie entsteht erst durch den Menschen, der das Foto betrachtet.
 

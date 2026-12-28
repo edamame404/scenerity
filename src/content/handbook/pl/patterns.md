@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest wzór, rytm i faktura na zdjęciu
 
 Wzór to coś, co się powtarza: okna, płytki, krzesła, liście. Jeśli powtarza się w jednym kierunku, tworzy rząd (fryz). Jeśli w dwóch, pokrywa powierzchnię, tak jak płytki.
 
@@ -24,7 +24,7 @@ Jedna rzecz w rzędzie może się różnić kolorem, kształtem, wielkością lu
 
 ## Faktura i światło
 
-Światło, które ślizga się po powierzchni [z boku](handbook:light-direction), daje każdej nierówności mały cień i fakturę widać wyraźniej. Zdjęcie z bliższa wydobywa drobniejsze szczegóły.
+[Światło z boku](handbook:light-direction), które ślizga się po powierzchni, daje każdej nierówności mały cień i fakturę widać wyraźniej. Zdjęcie z bliższa wydobywa drobniejsze szczegóły.
 
 [[stump]]
 

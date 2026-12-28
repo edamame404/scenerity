@@ -1,8 +1,8 @@
-## Co to jest
+## Co to jest histogram zdjęcia
 
 Wyobraź sobie, że wszystkie punkty zdjęcia układasz według jasności. Czarne trafiają na lewo, białe na prawo, a reszta pomiędzy. Tam, gdzie punktów jest dużo, stos jest wysoki. Taki wykres to histogram. Pokazuje go na ekranie wiele aparatów, a także większość programów do obróbki.
 
-Mówi, jaka część zdjęcia ma dany ton. Nie mówi, w którym miejscu zdjęcia leżą te punkty.
+Czyta się go od lewej do prawej, od czerni do bieli: wysokość stosu mówi, jaka część zdjęcia ma dany ton. Wykres nie mówi, w którym miejscu zdjęcia leżą te punkty.
 
 [[tree]]
 

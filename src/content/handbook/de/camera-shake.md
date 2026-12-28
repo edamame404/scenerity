@@ -1,6 +1,6 @@
-## Was das ist
+## Wie entstehen verwackelte Fotos?
 
-Niemand hält eine Kamera völlig ruhig. Während der Verschluss offen ist, ziehen kleine Bewegungen der Hände jeden Punkt der Szene zu einer kurzen Spur (Verwacklung). Sind die Spuren lang genug, um sichtbar zu werden, wirkt das ganze Foto unscharf.
+Niemand hält eine Kamera völlig ruhig. Während der Verschluss offen ist, ziehen kleine Bewegungen der Hände jeden Punkt der Szene zu einer kurzen Spur (Verwacklung). Sind die Spuren lang genug, um sichtbar zu werden, ist das Foto verwackelt und wirkt als Ganzes unscharf.
 
 Bei einem bewegten Motiv ist das anders: Dort verwischt das Motiv, und die unbewegten Dinge ringsum bleiben klar. Darum geht es in [Verschlusszeit und Bewegung](handbook:shutter-speed).
 

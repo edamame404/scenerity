@@ -1,4 +1,4 @@
-## Co to jest
+## Co to są proporcje zdjęcia
 
 Kształt kadru zapisuje się dwiema liczbami: długi bok i krótki bok (proporcje boków). Na zdjęciu 3:2 długi bok jest półtora raza dłuższy od krótkiego. Kwadrat to 1:1. Te liczby nic nie mówią o wielkości, więc małe zdjęcie i duża odbitka mogą mieć ten sam kształt.
 
@@ -18,7 +18,7 @@ Gdy aparat trzyma się pionowo, liczby często zapisuje się odwrotnie, na przyk
 
 ## Poziomo czy pionowo
 
-Obrócenie aparatu to także zmiana kształtu. Nie kosztuje ani jednego piksela, bo w obu położeniach pracuje cała matryca. Pionowy kadr 4:5 wycięty z poziomego zdjęcia 3:2 zachowuje tylko około połowy obrazu.
+Obrócenie aparatu z orientacji poziomej na pionową to także zmiana kształtu. Nie kosztuje ani jednego piksela, bo w obu położeniach pracuje cała matryca. Pionowy kadr 4:5 wycięty z poziomego zdjęcia 3:2 zachowuje tylko około połowy obrazu.
 
 [[turned]]
 

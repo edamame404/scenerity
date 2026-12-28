@@ -1,6 +1,6 @@
-## Che cos’è
+## Che cosa sono lo scatto a raffica e l’autoscatto
 
-Questa impostazione (modalità drive o di avanzamento) stabilisce che cosa succede quando premi una volta il pulsante. La fotocamera può fare una sola foto, continuare a scattare finché tieni premuto (raffica), aspettare prima qualche secondo (autoscatto) o fare da sola una foto ogni tanto (scatto a intervalli).
+Questa impostazione (modalità drive o di avanzamento) stabilisce che cosa succede quando premi una volta il pulsante. La fotocamera può fare una sola foto, continuare a scattare finché tieni premuto (scatto a raffica, o continuo), aspettare prima qualche secondo (autoscatto) o fare da sola una foto ogni tanto (scatto a intervalli).
 
 [[gull]]
 

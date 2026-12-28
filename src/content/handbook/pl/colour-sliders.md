@@ -1,4 +1,4 @@
-## Co to jest
+## Czym się różni jaskrawość od nasycenia
 
 Każdy kolor na zdjęciu można opisać trzema cechami: jaki to kolor (barwa, hue), jak jest silny (nasycenie) i jak jest jasny (jasność). Suwaki kolorów zmieniają jedną lub kilka z tych cech, na całym zdjęciu albo w jednej grupie kolorów.
 

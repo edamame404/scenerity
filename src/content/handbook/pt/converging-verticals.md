@@ -1,6 +1,6 @@
-## O que é
+## O que são verticais convergentes
 
-Aponte a câmera para cima, para um prédio alto, e as paredes dele se aproximam em direção ao alto da foto. Aponte-a para baixo, de uma sacada, e elas se aproximam em direção à parte de baixo. Nos dois casos, as paredes estão na vertical (verticais convergentes, ou efeito trapézio).
+Aponte a câmera para cima, para um prédio alto, e as paredes dele se aproximam em direção ao alto da foto. Aponte-a para baixo, de uma sacada, e elas se aproximam em direção à parte de baixo. Nos dois casos, as paredes estão na vertical, e só na foto as linhas delas convergem (verticais convergentes, ou efeito trapézio).
 
 Isso acontece quando o sensor ou o filme não está paralelo à parede. A ponta da parede que está mais longe, na direção em que a câmera aponta, sai menor: o alto quando a câmera aponta para cima, o pé quando ela aponta para baixo.
 
@@ -26,7 +26,7 @@ Uma câmera tombada para um lado inclina todas as linhas no mesmo ângulo ([nív
 
 **Ao fotografar.** Mantenha a câmera nivelada, deixe o chão a mais entrar na foto e depois corte essa parte. Algumas lentes podem deslizar para cima enquanto a câmera continua nivelada (lente shift, ou de deslocamento).
 
-**Na edição.** Uma ferramenta de perspectiva estica a foto até as paredes ficarem paralelas. No programa gratuito darktable, você pode desenhar linhas ao longo das paredes ou deixar que o programa as procure. O manual dele diz que corrigir 80 ou 90% às vezes pode parecer mais natural.
+**Na edição.** Uma ferramenta para corrigir a perspectiva estica a foto até as paredes ficarem paralelas. No programa gratuito darktable, você pode desenhar linhas ao longo das paredes ou deixar que o programa as procure. O manual dele diz que corrigir 80 ou 90% às vezes pode parecer mais natural.
 
 ## O que isso custa
 

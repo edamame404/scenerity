@@ -1,6 +1,6 @@
-## What it is
+## What are AF area modes?
 
-The focus area is the part of the frame where the camera may look for something to focus on. It can be a tiny point, a medium box (zone) or almost the whole picture (wide or whole area).
+The focus area is the part of the frame where the camera may look for something to focus on. The AF area mode sets its size: a tiny point, a medium box (zone) or almost the whole picture (wide or whole area).
 
 On a phone you tap the screen, and the area moves to where you tapped. Many cameras with a touch screen can do the same.
 

@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest światło mieszane
 
 Stań wieczorem w pokoju, w którym świeci lampa, a w oknie jest jeszcze trochę niebieskiego światła. Kartka papieru w obu miejscach wydaje ci się biała. Na zdjęciu może wyjść pomarańczowa przy lampie i niebieska przy oknie.
 
@@ -29,7 +29,7 @@ Niektóre lampy dają prawie jeden kolor. Pod starą niskoprężną lampą sodow
 - **Usuń jedno.** Zgaś lampę albo zasłoń okno.
 - **Zmień miejsce.** Przysuń główny motyw do jednego światła, żeby drugie dodawało mniej.
 - **Zabarw błysk.** U Nikona ustawienie dla lampy błyskowej odpowiada około 5400 kelwinom, a ustawienie dla domowych żarówek około 3000. Pomarańczowa folia na [lampie błyskowej](handbook:flash) (filtr żelowy) zbliża kolor błysku do koloru żarówki.
-- **Obrób obszary osobno.** Niektóre programy do obróbki, między innymi darktable, potrafią ustawić balans bieli tylko dla jednego [zaznaczonego obszaru](handbook:local-edits).
+- **Obrób obszary osobno.** Niektóre programy do obróbki, między innymi darktable, potrafią ustawić balans bieli tylko dla jednego zaznaczonego obszaru ([maska](handbook:local-edits)).
 
 ## Jakim kosztem
 

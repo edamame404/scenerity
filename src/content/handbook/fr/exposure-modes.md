@@ -1,6 +1,6 @@
-## Ce que c’est
+## Que sont les modes d’exposition PASM ?
 
-Trois réglages décident de la luminosité d’une photo : [l’ouverture de l’objectif](handbook:aperture), le [temps](handbook:shutter-speed) et la [sensibilité ISO](handbook:iso). Le mode d’exposition indique lesquels vous choisissez et lesquels l’appareil choisit.
+Trois réglages décident de la luminosité d’une photo : [l’ouverture de l’objectif](handbook:aperture), le [temps de pose](handbook:shutter-speed) et la [sensibilité ISO](handbook:iso). Le mode d’exposition indique lesquels vous choisissez et lesquels l’appareil choisit (modes PASM, d’après les lettres P, A, S et M).
 
 - **Automatique (Auto).** L’appareil choisit presque tout.
 - **Auto programmé (P).** L’appareil choisit l’ouverture et le temps. Sur beaucoup d’appareils, on peut tourner une molette pour obtenir une autre paire qui donne la même luminosité.

@@ -1,6 +1,6 @@
-## O que é
+## O que é um quadro dentro do quadro
 
-Toda foto já tem um quadro: as suas quatro bordas. Um segundo quadro, como uma moldura, aparece quando algo na cena envolve o assunto. Pode ser uma janela, um vão de porta, um arco, uma abertura em um muro ou os galhos de uma árvore.
+Toda foto já tem um quadro: as suas quatro bordas. Um segundo quadro dentro dele, uma moldura natural, aparece quando algo na cena envolve o assunto. Pode ser uma janela, um vão de porta, um arco, uma abertura em um muro ou os galhos de uma árvore.
 
 Essa moldura pode ter qualquer forma e pode ficar aberta. Galhos em cima e um tronco de um lado formam uma moldura parcial.
 
@@ -43,7 +43,7 @@ Um acompanhou os olhos das pessoas em fotos nas quais a composição envolve o o
 
 Em outro, uma moldura de verdade foi colocada a certa distância de uma foto. As 32 pessoas acharam a cena mais profunda do que sem ela. Em um segundo teste, 12 pessoas viram mais profundidade com a moldura na frente ou atrás da foto do que à mesma distância dela. Essa moldura era um objeto separado, portanto um arco dentro de uma foto continua sem teste aqui.
 
-O terceiro concluiu que os olhos vão mais cedo e com mais frequência para as partes nítidas de uma foto do que para as desfocadas. Quando a tarefa era encontrar uma área nítida ou uma desfocada, a desfocada foi encontrada mais depressa ([mais sobre isso](handbook:blur-and-vignette)).
+O terceiro concluiu que os olhos vão mais cedo e com mais frequência para as partes nítidas de uma foto do que para as desfocadas. Quando a tarefa era encontrar uma área nítida ou uma desfocada, a desfocada foi encontrada mais depressa ([desfoque e vinheta](handbook:blur-and-vignette)).
 
 ## Para experimentar
 

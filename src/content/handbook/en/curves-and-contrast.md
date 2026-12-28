@@ -1,4 +1,4 @@
-## What it is
+## What is a tone curve?
 
 Contrast is the distance between the light and the dark tones of a photo. A contrast slider changes that distance everywhere at once. A curve (tone curve) lets you choose which tones move.
 
@@ -10,7 +10,7 @@ Picture a square chart. Along the bottom are the tones as they are now, from bla
 
 **A steeper part** moves the tones there further apart, so they gain contrast. **A flatter part** brings them closer together. Between the same two corners, a line that is steeper in one place has to be flatter in another.
 
-**An S shape** is steep in the middle and flat at both ends. The middle tones gain contrast, the darkest and the lightest lose some.
+**An S shape** (S-curve) is steep in the middle and flat at both ends. The middle tones gain contrast, the darkest and the lightest lose some.
 
 **Lifting or lowering the middle** makes the photo lighter or darker while black and white can stay in place.
 
@@ -24,7 +24,7 @@ Levels do part of the same work with three controls. One sets which tone becomes
 
 ## Colour curves
 
-Many programs also have a separate line for red, green and blue. Raise the blue line at its dark end, and the shadows turn bluish. Lower it at the light end, and the bright parts turn yellowish. [White balance](handbook:white-balance-in-editing) shifts the whole photo.
+Many programs also have a separate line for red, green and blue (RGB curves). Raise the blue line at its dark end, and the shadows turn bluish. Lower it at the light end, and the bright parts turn yellowish. [White balance](handbook:white-balance-in-editing) shifts the whole photo.
 
 ## What it costs
 

@@ -1,6 +1,6 @@
-## Co to jest
+## Co to są zdjęcia seryjne i samowyzwalacz
 
-To ustawienie (tryb wyzwalania migawki) mówi, co robi jedno naciśnięcie spustu. Aparat może zrobić jedno zdjęcie, robić je dalej, dopóki trzymasz spust (zdjęcia seryjne), najpierw odczekać kilka sekund (samowyzwalacz) albo sam robić zdjęcie co pewien czas (zdjęcia z interwałem).
+W aparacie można ustawić, co robi jedno naciśnięcie spustu (tryb wyzwalania migawki). Aparat może zrobić jedno zdjęcie, robić je dalej, dopóki trzymasz spust (zdjęcia seryjne), najpierw odczekać kilka sekund (samowyzwalacz) albo sam robić zdjęcie co pewien czas (zdjęcia z interwałem).
 
 [[gull]]
 

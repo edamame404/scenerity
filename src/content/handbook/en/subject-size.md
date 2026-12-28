@@ -1,4 +1,4 @@
-## What it is
+## What does it mean to fill the frame?
 
 The same thing can be a small mark in a photo or cover it from edge to edge. What counts here is its share of the frame. A beetle can fill a photo, and a mountain can be tiny in one.
 
@@ -10,7 +10,7 @@ A wide view shows the subject and the place. A middle view shows the subject wit
 
 **Bigger.** Texture and small details become visible. Fewer other things in the frame compete with the subject.
 
-**Smaller.** The photo tells more about the place. A viewer can compare the subject with the things around it and guess how large it really is. With plain surroundings, a small subject gets a lot of [empty space](handbook:negative-space).
+**Smaller.** The photo tells more about the place. A viewer can compare the subject with the things around it and guess how large it really is (sense of scale). With plain surroundings, a small subject gets a lot of [empty space](handbook:negative-space).
 
 ## Three ways to make it bigger
 

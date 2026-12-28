@@ -1,4 +1,4 @@
-## Qué es
+## Qué es una espiral
 
 Una espiral gira alrededor de un centro y al mismo tiempo se aleja de él. Un círculo mantiene la distancia y se cierra.
 

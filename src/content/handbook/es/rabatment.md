@@ -1,4 +1,4 @@
-## Qué es
+## Qué es el rabatimiento
 
 Toma el lado corto de una foto y tiéndelo sobre el lado largo. Así queda marcado un cuadrado en un extremo del encuadre. El lado interior de ese cuadrado es la línea que usa este método. La palabra rabatimiento designa tanto la acción de abatir el lado como la propia línea.
 
@@ -10,11 +10,11 @@ La línea se puede usar de dos maneras. El motivo o un límite de la escena pued
 
 ## Qué cambia con el formato del encuadre
 
-Los tercios están en los mismos porcentajes en cualquier encuadre. Los lados de los cuadrados se desplazan según el [formato](handbook:aspect-ratio), y en algunos formatos caen sobre las líneas de otro método:
+Los tercios están en los mismos porcentajes en cualquier encuadre. Los lados de los cuadrados se desplazan según la [relación de aspecto](handbook:aspect-ratio), y en algunos formatos caen sobre las líneas de otro método:
 
 - 5:4: sobre las líneas de los quintos, al 20 % y al 80 %
-- 4:3: sobre los [cuartos](handbook:other-grids)
-- 3:2: sobre los [tercios](handbook:rule-of-thirds)
+- 4:3: sobre las líneas de la [cuadrícula de cuartos](handbook:other-grids)
+- 3:2: sobre las líneas de la [regla de los tercios](handbook:rule-of-thirds)
 - un rectángulo áureo: sobre las líneas de la [proporción áurea](handbook:golden-ratio)
 
 Una foto cuadrada no tiene esta línea, porque el cuadrado es todo el encuadre.

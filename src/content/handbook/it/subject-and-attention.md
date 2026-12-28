@@ -1,4 +1,4 @@
-## Che cos’è
+## Che cos’è il soggetto fotografico
 
 Il soggetto è ciò di cui parla la foto, e lo decide chi fotografa. L’attenzione è dove guardano le persone, e in questo anche l’immagine ha la sua parte.
 

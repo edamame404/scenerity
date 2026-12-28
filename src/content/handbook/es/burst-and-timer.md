@@ -1,6 +1,6 @@
-## Qué es
+## Qué es el modo de disparo
 
-Este ajuste (modo de disparo) decide qué hace una pulsación del botón. La cámara puede hacer una foto, seguir haciendo fotos mientras mantienes pulsado el botón (ráfaga), esperar antes unos segundos (disparador automático) o hacer una foto cada cierto tiempo por sí sola (disparo a intervalos).
+Este ajuste decide qué hace una pulsación del botón. La cámara puede hacer una foto, seguir haciendo fotos mientras mantienes pulsado el botón (modo ráfaga), esperar antes unos segundos (disparador automático o temporizador) o hacer una foto cada cierto tiempo por sí sola (disparo a intervalos).
 
 [[gull]]
 
@@ -8,7 +8,7 @@ Este ajuste (modo de disparo) decide qué hace una pulsación del botón. La cá
 
 **Una sola foto.** El momento lo eliges tú. Hay un solo archivo, y la cámara vuelve a estar lista enseguida.
 
-**Una ráfaga.** Obtienes varios momentos muy seguidos. La velocidad va de 1 a 120 fotos por segundo, más o menos, según la cámara y sus ajustes. Algunas de las más rápidas usan el [obturador electrónico](handbook:shutter-type), guardan archivos más pequeños o mantienen fijo el enfoque.
+**Una ráfaga (disparo continuo).** Obtienes varios momentos muy seguidos. La velocidad va de 1 a 120 fotos por segundo, más o menos, según la cámara y sus ajustes. Algunas de las más rápidas usan el [obturador electrónico](handbook:shutter-type), guardan archivos más pequeños o mantienen fijo el enfoque.
 
 En una ráfaga también hay huecos. A 12 fotos por segundo y 1/500, el obturador está abierto alrededor del 2 % del tiempo. El instante en que la pelota toca el bate puede caer entre dos fotos.
 

@@ -1,6 +1,6 @@
-## Qué es
+## Qué es una foto en blanco y negro
 
-Una foto en blanco y negro (monocroma) conserva lo clara que es cada cosa y prescinde de su color. La cámara o el programa de edición tiene que decidir en qué gris se convierte cada color.
+En blanco y negro, la foto conserva lo clara que es cada cosa y prescinde de su color (imagen monocroma). La cámara o el programa de edición tiene que decidir en qué gris se convierte cada color.
 
 El rojo y el verde son muy distintos para la mayoría de la gente. En gris pueden salir iguales, y entonces solo los separan los bordes, la textura y las sombras.
 
@@ -8,7 +8,7 @@ El rojo y el verde son muy distintos para la mayoría de la gente. En gris puede
 
 ## Qué cambia cuando lo cambias
 
-**El filtro.** Un filtro de color decide qué colores se vuelven claros y cuáles oscuros. Deja pasar su propio color y frena los opuestos. Quienes fotografían con película ponen un cristal de color delante del objetivo. De otros tipos de cristal se habla en [filtros](handbook:filters). Muchas cámaras digitales imitan ese cristal de color en el menú, y los programas de edición suelen tener un control aparte para cada color.
+**El filtro.** Un filtro de color decide qué colores se vuelven claros y cuáles oscuros. Deja pasar su propio color y frena los opuestos. Quienes fotografían con película ponen un cristal de color delante del objetivo. De otros tipos de cristal se habla en [filtros en el objetivo](handbook:filters). Muchas cámaras digitales imitan ese cristal de color en el menú, y los programas de edición suelen tener un control aparte para cada color.
 
 Los manuales de las cámaras describen así los filtros habituales:
 
@@ -30,7 +30,7 @@ Los manuales de las cámaras describen así los filtros habituales:
 - Una cosa que destacaba solo por su color puede desaparecer.
 - Si fuerzas mucho un color, se ven más el grano y las manchas en forma de bloques, sobre todo en un cielo uniforme.
 - Si la cámara guarda solo un JPEG en blanco y negro, los colores ya no están. Todavía puedes teñirlo o cambiar su contraste, pero a un filtro no le queda nada con lo que trabajar.
-- Un [archivo RAW](handbook:raw-and-jpeg) conserva los colores, así que todos los filtros se pueden probar más tarde. Un JPEG en color también se puede pasar a gris más tarde.
+- Un [archivo RAW](handbook:raw-and-jpeg) conserva los colores, así que todos los filtros se pueden probar más tarde. Un JPEG en color también se puede pasar a blanco y negro más tarde.
 
 ## Qué encontraron los estudios
 

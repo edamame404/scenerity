@@ -1,4 +1,4 @@
-## What it is
+## What is manual focus?
 
 In manual focus (MF) the camera leaves the distance to you. You turn a ring on the lens, and the sharp part of the scene moves nearer or further. On some phones a slider does the same.
 
@@ -16,7 +16,7 @@ This helps when the camera has trouble choosing: in the dark, through a fence or
 
 **A magnified view** shows a small part of the scene very large. Fine detail is easier to judge, and you lose sight of the frame meanwhile.
 
-**Coloured outlines (peaking)** mark edges that look sharp to the camera. A higher level marks more edges, also those a little out of focus. The outlines react to contrast, so a smooth cheek may stay plain while a printed poster lights up. They are not saved in the photo.
+**Coloured outlines (focus peaking)** mark edges that look sharp to the camera. A higher level marks more edges, also those a little out of focus. The outlines react to contrast, so a smooth cheek may stay plain while a printed poster lights up. They are not saved in the photo.
 
 **Arrows and split pictures.** Some cameras show which way to turn. Others split the middle of the view into strips that line up when the focus fits.
 

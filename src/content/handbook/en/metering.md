@@ -1,6 +1,6 @@
-## What it is
+## What is metering?
 
-Before the photo, the camera measures how much light comes from the scene (metering). It uses this to plan the brightness. A simple meter does not know what it is looking at. It assumes that the measured part is a middle tone, neither light nor dark, and plans for that.
+Before the photo, the camera measures how much light comes from the scene (metering). It uses this to plan the brightness, and the metering mode says which part of the scene counts. A simple meter does not know what it is looking at. It assumes that the measured part is a middle tone, neither light nor dark, and plans for that.
 
 This works for many scenes. A white swan and a black coat are not middle tones, so the plan can miss.
 

@@ -1,6 +1,6 @@
-## Qué es
+## Qué son las líneas guía
 
-Una línea guía es algo alargado de la escena que va hacia el motivo. Puede ser un camino, una barandilla, un muro, una sombra o el borde del agua. Suele empezar cerca de un borde del encuadre. Puede ser recta o curva.
+Cuando algo alargado de la escena va hacia el motivo, se habla de línea guía o conductora. Puede ser un camino, una barandilla, un muro, una sombra o el borde del agua. Suele empezar cerca de un borde del encuadre. Puede ser recta o curva.
 
 [[canal]]
 

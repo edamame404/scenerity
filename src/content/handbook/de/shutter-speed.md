@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist die Verschlusszeit?
 
 Ein Foto sammelt eine bestimmte Zeit lang Licht. Diese Zeit heißt Verschlusszeit oder Belichtungszeit. Sie wird in Sekunden oder Bruchteilen einer Sekunde angegeben: 1/500 ist kurz, 1/4 ist lang. An Kameras steht dafür oft S oder Tv.
 

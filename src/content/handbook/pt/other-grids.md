@@ -1,8 +1,8 @@
-## O que é
+## O que são grades de composição
 
-A [regra dos terços](handbook:rule-of-thirds) divide cada lado do quadro em três. Outros números pequenos funcionam do mesmo jeito.
+A [regra dos terços](handbook:rule-of-thirds) divide cada lado do quadro em três. Do mesmo jeito, outros números pequenos dão outras grades de composição.
 
-**Quartos.** Três linhas em cada direção, dezesseis partes iguais. Uma linha de cada direção passa pelo [meio](handbook:centre).
+**Quartos.** Três linhas em cada direção, dezesseis partes iguais. Uma linha de cada direção passa pelo [centro do quadro](handbook:centre).
 
 **Quintos.** Quatro linhas em cada direção, vinte e cinco partes iguais. Nenhuma passa pelo meio.
 
@@ -31,7 +31,7 @@ Em uma foto, o bloco pode mostrar onde um assunto grande poderia ficar: um pouco
 
 ## O que se sabe sobre isso
 
-Não foi encontrado nenhum estudo que testasse quartos, quintos, proporções musicais ou o cânone da página em fotografias. As linhas da oitava são uma exceção, porque são as linhas dos terços, e [essas foram testadas](handbook:rule-of-thirds).
+Não foi encontrado nenhum estudo que testasse quartos, quintos, proporções musicais ou o cânone da página em fotografias. As linhas da oitava são uma exceção, porque são as linhas da [regra dos terços](handbook:rule-of-thirds), e essas foram testadas.
 
 Dois estudos japoneses usaram figuras simples cortadas em duas por uma linha; só os resumos foram lidos. Em 1996, 53 estudantes e 49 crianças da educação infantil puseram seis divisões em ordem de preferência, e os dois grupos gostaram mais das metades iguais. As escolhas seguintes dos estudantes foram 1:1,618 e 1:2,098; a das crianças foi 1:3,885. Em 1997, 63 estudantes e 45 crianças traçaram a linha por conta própria, e as metades foram outra vez as mais comuns.
 

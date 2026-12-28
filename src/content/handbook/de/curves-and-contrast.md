@@ -1,4 +1,4 @@
-## Was das ist
+## Was ist eine Gradationskurve?
 
 Kontrast ist der Abstand zwischen den hellen und den dunklen Tönen eines Fotos. Ein Kontrastregler verändert diesen Abstand überall zugleich. Mit einer Kurve (Gradationskurve) wählen Sie, welche Töne sich verschieben.
 
@@ -24,7 +24,7 @@ Die Tonwertkorrektur erledigt einen Teil derselben Arbeit mit drei Reglern. Eine
 
 ## Farbkurven
 
-Viele Programme haben außerdem je eine eigene Linie für Rot, Grün und Blau. Heben Sie die blaue Linie am dunklen Ende an, werden die Schatten bläulich. Senken Sie sie am hellen Ende, werden die hellen Teile gelblich. Der [Weißabgleich](handbook:white-balance-in-editing) verschiebt das ganze Foto.
+Viele Programme haben außerdem je eine eigene Linie für Rot, Grün und Blau. Heben Sie die blaue Linie am dunklen Ende an, werden die Schatten bläulich. Senken Sie sie am hellen Ende, werden die hellen Teile gelblich. Der [Weißabgleich in der Bearbeitung](handbook:white-balance-in-editing) verschiebt das ganze Foto.
 
 ## Was das kostet
 

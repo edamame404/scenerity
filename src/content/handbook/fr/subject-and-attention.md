@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que le centre d’intérêt d’une photo ?
 
-Le sujet, c’est ce dont parle la photo, et c’est le photographe qui en décide. L’attention, c’est l’endroit où les gens regardent, et l’image y est pour quelque chose.
+Le sujet, c’est ce dont parle la photo, et c’est le photographe qui en décide. L’attention, c’est l’endroit où les gens regardent (centre d’intérêt), et l’image y est pour quelque chose.
 
 Certaines choses ont tendance à attirer l’œil : les visages, les personnes, les animaux, les mots et les endroits très différents de ce qui les entoure. Un programme informatique peut deviner ces endroits et les faire briller sur une copie de l’image (carte d’attention, ou carte de saillance).
 

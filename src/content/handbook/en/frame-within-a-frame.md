@@ -1,6 +1,6 @@
-## What it is
+## What is a frame within a frame?
 
-Every photo already has a frame: its four edges. A second one appears when something in the scene surrounds the subject. It can be a window, a doorway, an arch, a gap in a wall or the branches of a tree.
+Every photo already has a frame: its four edges. A second frame appears within it when something in the scene surrounds the subject. It can be a window, a doorway, an arch, a gap in a wall or the branches of a tree.
 
 It can have any shape, and it can stay open. Branches above and a trunk on one side form a partial frame.
 
@@ -43,7 +43,7 @@ One followed people's eyes over photos in which the composition encloses the mai
 
 In another, a real frame was placed at a distance from a photo. The 32 people rated the scene as deeper than without it. In a second test, 12 people saw more depth with the frame in front of or behind the photo than at the same distance. That frame was a separate object, so an arch inside a photo remains untested here.
 
-The third found that eyes go sooner and more often to sharp parts of a photo than to blurred ones. When the task was to find a sharp or a blurred area, the blurred one was found faster ([more about it](handbook:blur-and-vignette)).
+The third found that eyes go sooner and more often to sharp parts of a photo than to blurred ones. When the task was to find a sharp or a blurred area, the blurred one was found faster (more in [added blur](handbook:blur-and-vignette)).
 
 ## Things to try
 

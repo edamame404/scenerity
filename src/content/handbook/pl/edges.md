@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest kompozycja otwarta i zamknięta
 
-Kadr gdzieś się kończy, a z każdą rzeczą blisko jego krawędzi dzieje się jedno z trzech. Zostaje cała i ma wokół siebie trochę miejsca. Jest ucięta. Albo tylko dotyka krawędzi (styczność).
+Kadr gdzieś się kończy, a z każdą rzeczą blisko jego krawędzi dzieje się jedno z trzech. Zostaje cała i ma wokół siebie trochę miejsca. Jest ucięta. Albo tylko dotyka krawędzi (styczność). Gdy wszystko, co ważne, mieści się w kadrze, mówi się o kompozycji zamkniętej. Gdy krawędź ucina coś ważnego i scena ciągnie się dalej poza zdjęciem, mówi się o otwartej.
 
 [[gondola]]
 

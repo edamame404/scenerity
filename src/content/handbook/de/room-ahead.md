@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist der Blickraum?
 
-Ein Schwan, den man von der Seite sieht, hat ein Vorn und ein Hinten. Der Teil des Fotos vor ihm, auf der Seite, zu der er schaut oder sich bewegt, ist der Raum vor dem Motiv. Bei einem Gesicht spricht man oft von Blickraum. Eine verbreitete Gewohnheit ist es, vorn mehr Platz zu lassen als hinten.
+Ein Schwan, den man von der Seite sieht, hat ein Vorn und ein Hinten. Der Teil des Fotos vor ihm, in Blickrichtung oder Bewegungsrichtung, ist der Raum vor dem Motiv. Bei einem Gesicht spricht man oft von Blickraum. Eine verbreitete Gewohnheit ist es, vorn mehr Platz zu lassen als hinten.
 
 Ein Motiv, das in die Kamera schaut, hat keine solche Seite.
 

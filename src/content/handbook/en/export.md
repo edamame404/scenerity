@@ -1,4 +1,4 @@
-## What it is
+## What does it mean to export a photo?
 
 When you finish editing, the program writes a new file for others to see (export). You choose how many pixels it has, how tightly it is packed and its file type. One photo can have a small copy for a message and a large one for paper.
 
@@ -22,11 +22,11 @@ The same number gives different files for different photos.
 
 **File type.** JPEG opens almost everywhere and throws some detail away. PNG keeps every pixel, and the leaf took 3981 KB in it. WebP and AVIF are often smaller than JPEG at a similar look. Older programs may not open them.
 
-**Colour.** Many screens are set up for the sRGB range of colours. A file saved in [a wider one](handbook:colour-space) can look different in a program that ignores this.
+**Colour.** Many screens are set up for the sRGB range of colours. A file saved in [a wider colour space](handbook:colour-space) can look different in a program that ignores this.
 
-## Size on paper
+## Resolution and size on paper
 
-Pixels per inch (ppi, often called dpi) tie paper size and pixels together. Divide the pixels by that number to get inches. A photo 3000 pixels wide gives 10 inches, about 25 cm, at 300 per inch. At 150 it gives 20 inches, about 51 cm.
+Resolution in pixels per inch (ppi, often called dpi) ties paper size and pixels together. Divide the pixels by that number to get inches. A photo 3000 pixels wide gives 10 inches, about 25 cm, at 300 per inch. At 150 it gives 20 inches, about 51 cm.
 
 Changing only this number in the file does not add or remove pixels. A big print on a wall is seen from further away, so it can manage with fewer per inch than a small one in the hand.
 
@@ -42,7 +42,7 @@ A screen gives off light, and paper only reflects it. If the screen is very brig
 
 - Detail lost in a small or tightly packed copy does not come back when you enlarge it.
 - Each new save of a JPEG can lose a little more. A large file takes longer to send and open.
-- The place where the photo was taken can travel [inside the file](handbook:photo-data). An iPhone includes it when you share a photo, unless you turn Location off under Options.
+- The place where the photo was taken can travel [inside the file as EXIF data](handbook:photo-data). An iPhone includes it when you share a photo, unless you turn Location off under Options.
 
 ## What studies found
 

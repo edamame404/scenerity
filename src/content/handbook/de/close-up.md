@@ -1,8 +1,8 @@
-## Was das ist
+## Was ist eine Nahaufnahme, was Makrofotografie?
 
-Sie gehen so nah heran, dass etwas Kleines einen großen Teil des Bildes einnimmt: eine Blüte, ein Insekt, ein Ring. Jedes Objektiv hat eine kürzeste Entfernung, auf die es noch scharf stellen kann (Naheinstellgrenze). Noch näher bleibt das Foto unscharf, egal wie Sie den Ring drehen.
+Bei einer Nahaufnahme gehen Sie so nah heran, dass etwas Kleines einen großen Teil des Bildes einnimmt: eine Blüte, ein Insekt, ein Ring. Jedes Objektiv hat eine kürzeste Entfernung, auf die es noch scharf stellen kann (Naheinstellgrenze). Noch näher bleibt das Foto unscharf, egal wie Sie den Ring drehen.
 
-Wie groß etwas aufgenommen wird, lässt sich als Zahl angeben (Abbildungsmaßstab). Bei 1:1, also in Lebensgröße, nimmt ein 1 Zentimeter langer Käfer auch auf dem Sensor 1 Zentimeter ein. Für diesen Bereich wird oft das Wort Makro verwendet. Das Zoomobjektiv, mit dem die Libelle weiter unten aufgenommen ist, erreicht das 0,15-Fache der Lebensgröße, ein Makroobjektiv erreicht 1:1.
+Wie groß etwas aufgenommen wird, lässt sich als Zahl angeben (Abbildungsmaßstab). Bei 1:1, also in Lebensgröße, nimmt ein 1 Zentimeter langer Käfer auch auf dem Sensor 1 Zentimeter ein. In diesem Bereich spricht man oft von Makrofotografie, kurz Makro. Das Zoomobjektiv, mit dem die Libelle weiter unten aufgenommen ist, erreicht das 0,15-Fache der Lebensgröße, ein Makroobjektiv erreicht 1:1.
 
 [[pods]]
 

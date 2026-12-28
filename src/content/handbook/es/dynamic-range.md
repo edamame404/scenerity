@@ -1,4 +1,4 @@
-## Qué es
+## Qué es el rango dinámico
 
 Ponte en una habitación en penumbra y mira una ventana soleada. Los ojos se adaptan al pasar de una a otra. Una foto tiene que meter las dos en una sola imagen.
 
@@ -8,7 +8,7 @@ La distancia entre la parte más oscura y la más clara es el rango dinámico. S
 
 ## Qué cambia cuando lo cambias
 
-**Una sola exposición.** Con más luz se ve el suelo oscuro, pero el cielo puede quedar vacío. Con menos luz se conservan las nubes y el suelo se hunde en la sombra.
+**Una sola exposición.** Con más luz se ve el suelo oscuro, pero el cielo puede quedar blanco y vacío. Con menos luz se conservan las nubes y el suelo se hunde en la sombra.
 
 [[ends]]
 
@@ -16,9 +16,9 @@ La distancia entre la parte más oscura y la más clara es el rango dinámico. S
 
 **Igualar lo claro y lo oscuro.** El D-Lighting activo de Nikon y la Prioridad rango D (D Range Priority) de la X-T3 buscan conservar el detalle en los dos extremos.
 
-**Varias exposiciones seguidas (horquillado).** La cámara hace la misma vista más oscura y más clara. Un modelo de Canon hace tres fotos, separadas hasta 3 pasos de la central. Puedes elegir una o unirlas después.
+**Varias exposiciones seguidas (horquillado de exposición).** La cámara hace la misma vista más oscura y más clara. Un modelo de Canon hace tres fotos, separadas hasta 3 pasos de la central. Puedes elegir una o unirlas después.
 
-**Unirlas (HDR).** La cámara o un programa toma las partes claras de una foto y las oscuras de otra. Hay más en [varias tomas en una foto](handbook:several-frames).
+**Unirlas (HDR, alto rango dinámico).** La cámara o un programa toma las partes claras de una foto y las oscuras de otra. Hay más en [varias tomas en una foto](handbook:several-frames).
 
 **Un filtro oscuro por un lado (filtro degradado).** Frena la luz del cielo antes de que llegue a la cámara.
 

@@ -1,6 +1,6 @@
-## Co to jest
+## Co to jest kadrowanie zdjęć
 
-Przycięcie polega na odcięciu zewnętrznych części gotowego zdjęcia. Rysujesz ramkę wewnątrz obrazu i zostaje tylko to, co jest w środku.
+Przy kadrowaniu gotowego zdjęcia odcinasz jego zewnętrzne części (przycięcie). Rysujesz ramkę wewnątrz obrazu i zostaje tylko to, co jest w środku.
 
 Ramkę można przesunąć, zmniejszyć albo nadać jej inny kształt.
 
@@ -18,7 +18,7 @@ Ramkę można przesunąć, zmniejszyć albo nadać jej inny kształt.
 
 ## Swobodnie albo w stałym formacie
 
-Przy swobodnej ramce każdy bok przesuwa się osobno. Przy stałym [formacie](handbook:aspect-ratio), na przykład 3:2 albo 1:1, boki poruszają się razem. Wiele programów rysuje wewnątrz ramki siatkę, często z liniami [trójpodziału](handbook:rule-of-thirds). Można przyglądać się powoli: przesuwać po jednym boku i patrzeć, co spotyka się z [krawędzią](handbook:edges).
+Przy swobodnej ramce każdy bok przesuwa się osobno. Przy stałym [formacie kadru](handbook:aspect-ratio), na przykład 3:2 albo 1:1, boki poruszają się razem. Wiele programów rysuje wewnątrz ramki siatkę, często z liniami [trójpodziału](handbook:rule-of-thirds). Można przyglądać się powoli: przesuwać po jednym boku i patrzeć, co spotyka się z [krawędzią kadru](handbook:edges).
 
 ## Jakim kosztem
 

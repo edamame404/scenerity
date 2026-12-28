@@ -1,4 +1,4 @@
-## What it is
+## What is the golden ratio?
 
 Divide a line into two unequal parts so that the larger one is about 1.618 times as long as the smaller one. The whole line is then about 1.618 times as long as the larger part. This is the golden ratio.
 
@@ -16,7 +16,7 @@ A small subject can sit on one grid and miss the other. A larger one often touch
 
 ## The golden rectangle
 
-A frame can have this ratio too: its long side is 1.618 times the short one. Cut a square off one end, and the piece that is left has the same shape again. The [golden spiral](handbook:golden-spiral) is drawn through such squares. The lines at 38 and 62 percent fit a frame of any [shape](handbook:aspect-ratio).
+A frame can have this ratio too: its long side is 1.618 times the short one. Cut a square off one end, and the piece that is left has the same shape again. The [golden spiral](handbook:golden-spiral) is drawn through such squares. The lines at 38 and 62 percent fit any [frame shape](handbook:aspect-ratio).
 
 [[rectangle]]
 

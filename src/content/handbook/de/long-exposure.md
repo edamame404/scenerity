@@ -1,6 +1,6 @@
-## Was das ist
+## Was ist eine Langzeitbelichtung?
 
-Die Kamera sammelt sekunden- oder minutenlang Licht, und alles, was sich in dieser Zeit bewegt, wird über sich selbst gezeichnet. Wasser wird glatt, Autolichter werden zu Linien, und ein Mensch, der durchs Bild geht, ist vielleicht gar nicht zu sehen. Was stillsteht, bleibt klar.
+Bei einer Langzeitbelichtung sammelt die Kamera sekunden- oder minutenlang Licht, und alles, was sich in dieser Zeit bewegt, wird über sich selbst gezeichnet. Wasser wird glatt, Autolichter werden zu Linien, und ein Mensch, der durchs Bild geht, ist vielleicht gar nicht zu sehen. Was stillsteht, bleibt klar.
 
 [[moving]]
 
@@ -24,7 +24,7 @@ In dem Artikel mit diesem Beispiel steht, dass ein sehr großer Abzug des Fotos 
 
 ## Bei Tageslicht
 
-Der Schritt von 1/125 Sekunde auf 8 Sekunden lässt etwa 1000-mal so viel Licht herein, das sind zehn Blendenstufen. Eine kleinere Öffnung und ein niedriger [ISO-Wert](handbook:iso) nehmen einen Teil davon zurück. Den Rest kann ein dunkler Filter (Graufilter, ND) übernehmen, und einer mit der Aufschrift ND1000 ist für genau diese zehn Stufen gemacht. Durch ihn ist schwer etwas zu sehen und schwer scharf zu stellen, deshalb legen viele zuerst den Bildausschnitt und den Fokus fest. Siehe [Filter](handbook:filters).
+Der Schritt von 1/125 Sekunde auf 8 Sekunden lässt etwa 1000-mal so viel Licht herein, das sind zehn Blendenstufen. Eine kleinere Öffnung und ein niedriger [ISO-Wert](handbook:iso) nehmen einen Teil davon zurück. Den Rest kann ein dunkler Filter (Graufilter, ND) übernehmen, und einer mit der Aufschrift ND1000 ist für genau diese zehn Stufen gemacht. Durch ihn ist schwer etwas zu sehen und schwer scharf zu stellen, deshalb legen viele zuerst den Bildausschnitt und den Fokus fest. Siehe [Filter vor dem Objektiv](handbook:filters).
 
 ## Was das kostet
 

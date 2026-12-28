@@ -1,6 +1,6 @@
-## Ce que c’est
+## Qu’est-ce que la retouche non destructive ?
 
-Beaucoup de logiciels photo ne touchent pas au fichier d’origine. Ils enregistrent une liste de modifications, comme « plus clair de tant, recadré ici », et montrent la photo avec cette liste appliquée (retouche non destructive). Un an plus tard, on peut encore retirer une seule modification.
+Beaucoup de logiciels de retouche photo ne touchent pas au fichier d’origine. Ils enregistrent une liste de modifications, comme « plus clair de tant, recadré ici », et montrent la photo avec cette liste appliquée (retouche non destructive). Un an plus tard, on peut encore retirer une seule modification.
 
 D’autres logiciels écrivent les modifications dans l’image elle-même. Une copie faite avant la première modification permet alors de revenir en arrière.
 
@@ -20,7 +20,7 @@ D’autres logiciels écrivent les modifications dans l’image elle-même. Une 
 
 [[swapped]]
 
-Une façon de procéder va du plus grand au plus petit : le [recadrage](handbook:cropping), la [lumière](handbook:tone-sliders), la [couleur de la lumière](handbook:white-balance-in-editing), puis les couleurs une à une, les parties de l’image une à une et la [netteté](handbook:sharpening). On peut aussi commencer par la couleur, ou recadrer tout à la fin.
+Un ordre possible des étapes va du plus grand au plus petit : le [recadrage](handbook:cropping), la [luminosité](handbook:tone-sliders), la [balance des blancs](handbook:white-balance-in-editing), puis les couleurs une à une, les parties de l’image une à une et la [netteté](handbook:sharpening). On peut aussi commencer par la couleur, ou recadrer tout à la fin.
 
 ## Une même retouche pour une série
 
@@ -33,7 +33,7 @@ Certaines modifications peuvent ne pas suivre. Sur Mac, Photos ne copie ni le re
 ## Ce que cela coûte
 
 - La liste se trouve souvent à côté de la photo ou dans la bibliothèque du logiciel. Si elle est perdue, l’original reste, mais le travail a disparu.
-- Un autre logiciel peut ne pas comprendre la liste. Pour montrer le résultat ailleurs, on [enregistre une image terminée](handbook:export).
+- Un autre logiciel peut ne pas comprendre la liste. Pour montrer le résultat ailleurs, on [exporte une image terminée](handbook:export).
 
 ## Noter la raison
 

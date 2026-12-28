@@ -1,4 +1,4 @@
-## Co to jest
+## Co to jest balans bieli
 
 Światło ma kolor. Tradycyjna żarówka świeci na pomarańczowo, a w cieniu w słoneczny dzień światło jest niebieskawe. Rzadko to zauważasz, bo oczy się przyzwyczajają i biała kartka nadal wygląda na białą.
 
@@ -17,7 +17,7 @@ Aparat musi się tego dowiedzieć od ciebie albo zgadnąć. Balans bieli wskazuj
 - „Cień” ociepla je mocniej.
 - „Światło żarówek” jest do tradycyjnych żarówek i dodaje niebieskiego.
 
-Gotowe ustawienie działa także w świetle, do którego nie powstało. W słońcu „Cień” daje zdjęcie złociste, a „Światło żarówek” niebieskie. Światło możesz też określić [liczbą](handbook:kelvin-and-tint) albo [zmierzyć](handbook:custom-white-balance) za pomocą szarej lub białej karty.
+Gotowe ustawienie działa także w świetle, do którego nie powstało. W słońcu „Cień” daje zdjęcie złociste, a „Światło żarówek” niebieskie. Światło możesz też określić [liczbą w kelwinach](handbook:kelvin-and-tint) albo zmierzyć za pomocą [szarej lub białej karty](handbook:custom-white-balance).
 
 ## Jak zachować ciepłe światło
 
@@ -31,9 +31,9 @@ W trybie automatycznym zdjęcia tego samego miejsca mogą różnić się kolorem
 
 ## Jakim kosztem
 
-- Jedno ustawienie pasuje do jednego światła. Gdy lampa i okno są [w tym samym kadrze](handbook:mixed-light), przynajmniej jedno z nich może zachować zabarwienie.
+- Jedno ustawienie pasuje do jednego światła. Gdy lampa i okno są w tym samym kadrze ([światło mieszane](handbook:mixed-light)), przynajmniej jedno z nich może zachować zabarwienie.
 - Stałe ustawienie nie zmieni się samo, gdy wejdziesz z ulicy do pokoju.
-- Kolor można [zmienić później](handbook:white-balance-in-editing). Plik RAW zostawia ten wybór otwarty, a JPEG pozwala na mniej.
+- Kolor można zmienić później ([balans bieli w obróbce](handbook:white-balance-in-editing)). Plik RAW zostawia ten wybór otwarty, a JPEG pozwala na mniej.
 
 ## Co wykazały badania
 

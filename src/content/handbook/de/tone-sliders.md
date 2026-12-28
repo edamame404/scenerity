@@ -1,4 +1,4 @@
-## Was das ist
+## Was sind Lichter und Tiefen?
 
 Ein Bearbeitungsprogramm kann ein fertiges Foto heller oder dunkler machen, im Ganzen oder in Teilen. Die meisten Programme bieten einige dieser Regler an:
 

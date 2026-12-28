@@ -1,6 +1,6 @@
-## Qué es
+## Qué es una composición centrada
 
-Dibuja una línea de arriba abajo por la mitad de la foto y otra de lado a lado. El punto donde se cruzan es el centro. El motivo puede estar justo en ese punto o solo en una de las dos líneas. En los dos casos se suele hablar de centrar.
+Dibuja una línea de arriba abajo por la mitad de la foto y otra de lado a lado. El punto donde se cruzan es el centro. El motivo puede estar justo en ese punto o solo en una de las dos líneas. En los dos casos se suele hablar de composición centrada.
 
 [[angel]]
 

@@ -1,6 +1,6 @@
-## O que é
+## De que depende a luz de cada hora do dia
 
-A mesma rua muda da manhã à noite porque a luz muda com a altura do sol, as nuvens e as lâmpadas.
+A mesma rua muda da manhã à noite, passando pela hora dourada e pela hora azul, porque a luz muda com a altura do sol, as nuvens e as lâmpadas.
 
 É fácil ler a altura do sol em uma sombra. Com o sol a meio caminho do alto do céu, a 45 graus, um poste e a sombra dele têm o mesmo comprimento. A 30 graus, a sombra tem 1,7 vez o comprimento do poste, e a 10 graus, quase 6 vezes.
 
@@ -30,7 +30,7 @@ Uma ferramenta de planejamento conta desde o sol a 6 graus de altura até o mome
 
 - A luz do sol baixo muda depressa. Duas fotos feitas com dez minutos de diferença podem não combinar na cor ou na luminosidade.
 - Uma rua iluminada à noite pode dar à câmera de 100 a 250 vezes menos luz do que o sol pleno. A foto precisa então de um tempo mais longo, de uma abertura maior ou de um ISO mais alto.
-- As câmeras esperam uma certa cor de luz. Em uma Canon, o ajuste de luz do dia corresponde a cerca de 5200 kelvin (a unidade da cor da luz), o de sombra, a 7000, e o de lâmpadas comuns, a 3200. Quanto menor o número, mais alaranjada é a luz. Quando vários tipos se encontram em um mesmo quadro, um [ajuste único](handbook:white-balance) serve só para um deles.
+- As câmeras esperam uma certa cor de luz. Em uma Canon, o ajuste de luz do dia corresponde a cerca de 5200 kelvin (a unidade da cor da luz), o de sombra, a 7000, e o de lâmpadas comuns, a 3200. Quanto menor o número, mais alaranjada é a luz. Quando vários tipos se encontram em um mesmo quadro, um único ajuste de [balanço de brancos](handbook:white-balance) serve só para um deles.
 
 ## O que os estudos encontraram
 

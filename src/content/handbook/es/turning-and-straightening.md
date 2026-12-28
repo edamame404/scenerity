@@ -1,4 +1,4 @@
-## Qué es
+## Qué es enderezar una foto
 
 En la pantalla puedes girar unos grados una foto ya hecha (rotación). Cuando se busca que una línea quede horizontal o vertical, se habla de enderezar.
 
@@ -22,7 +22,7 @@ Un rectángulo girado ya no encaja en su encuadre anterior, y aparecen cuatro es
 
 [[corners]]
 
-La pérdida depende del ángulo y del [formato](handbook:aspect-ratio). Si el formato se mantiene, después de un giro de 5 grados queda esto:
+La pérdida depende del ángulo y del [formato del encuadre](handbook:aspect-ratio). Si el formato se mantiene, después de un giro de 5 grados queda esto:
 
 - Cuadrado: alrededor del 85 %
 - 3:2: alrededor del 79 %

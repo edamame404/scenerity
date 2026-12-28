@@ -1,6 +1,6 @@
-## O que é
+## O que são cores quentes, frias e de destaque
 
-Um acento de cor é uma área pequena cuja cor é claramente diferente de tudo o que está em volta: uma mala vermelha sobre pedra cinza, um casaco amarelo na neblina.
+Um acento de cor (ou cor de destaque) é uma área pequena cuja cor é claramente diferente de tudo o que está em volta: uma mala vermelha sobre pedra cinza, um casaco amarelo na neblina.
 
 [[suitcase]]
 
@@ -22,7 +22,7 @@ As cores também são chamadas de quentes ou frias. Quentes costumam ser o verme
 
 [[chairs]]
 
-## A proporção 60-30-10
+## A regra 60-30-10
 
 Esse conselho vem da decoração de interiores. Cerca de 60% de um cômodo recebe a cor principal, 30% uma segunda cor e 10% o acento. Uma designer citada na fonte chama isso de “uma estrutura, mais do que uma fórmula”. Não foi encontrado nenhum teste dessa proporção com fotografias.
 

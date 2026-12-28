@@ -1,6 +1,6 @@
-## What it is
+## What is an angle in a photo?
 
-An angle says how far one line is turned away from another. It is measured in degrees. A full turn has 360, a quarter turn 90.
+Angle is meant here as in geometry: how far one line is turned away from another. It is measured in degrees. A full turn has 360, a quarter turn 90.
 
 - Less than 90 degrees: a sharp corner (acute)
 - Exactly 90 degrees: a square corner (right)

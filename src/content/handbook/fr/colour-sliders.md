@@ -1,4 +1,4 @@
-## Ce que c’est
+## Quelle est la différence entre vibrance et saturation ?
 
 Trois choses suffisent à décrire chaque couleur d’une photo : de quelle couleur il s’agit (teinte), sa force (saturation) et sa luminosité. Les réglages de couleur modifient une ou plusieurs d’entre elles, dans toute la photo ou dans un seul groupe de couleurs.
 

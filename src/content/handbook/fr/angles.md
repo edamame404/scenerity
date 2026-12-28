@@ -1,4 +1,4 @@
-## Ce que c’est
+## Qu’est-ce qu’un angle ?
 
 Un angle dit de combien une ligne est tournée par rapport à une autre. Il se mesure en degrés. Un tour complet en compte 360, un quart de tour 90.
 

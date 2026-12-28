@@ -1,6 +1,6 @@
-## Was das ist
+## Wovon hängt das Licht bei Tag und Nacht ab?
 
-Dieselbe Straße sieht am Morgen anders aus als in der Nacht, weil sich das Licht mit dem Sonnenstand, den Wolken und den Lampen ändert.
+Dieselbe Straße sieht in der goldenen Stunde, etwa kurz nach Sonnenaufgang, anders aus als in der Nacht, weil sich das Licht mit dem Sonnenstand, den Wolken und den Lampen ändert.
 
 Wie hoch die Sonne steht, lässt sich leicht an einem Schatten ablesen. Steht sie auf halber Höhe am Himmel, bei 45 Grad, sind ein Pfosten und sein Schatten gleich lang. Bei 30 Grad ist der Schatten 1,7-mal so lang wie der Pfosten, bei 10 Grad fast 6-mal.
 
@@ -30,7 +30,7 @@ Ein Planungsprogramm rechnet von einem Sonnenstand von 6 Grad bis zu dem Moment,
 
 - Das Licht einer tiefen Sonne ändert sich schnell. Zwei Fotos im Abstand von zehn Minuten passen in Farbe oder Helligkeit vielleicht nicht zusammen.
 - Eine beleuchtete Straße bei Nacht kann der Kamera 100- bis 250-mal weniger Licht geben als volle Sonne. Das Foto braucht dann eine längere Verschlusszeit, eine weiter geöffnete Blende oder einen höheren ISO-Wert.
-- Kameras gehen von einer bestimmten Lichtfarbe aus. Bei einer Canon steht die Einstellung für Tageslicht für etwa 5200 Kelvin (die Einheit für die Farbe des Lichts), die für Schatten für 7000 und die für gewöhnliche Glühlampen für 3200. Je niedriger die Zahl, desto stärker geht das Licht ins Orange. Treffen in einem Bild mehrere Arten von Licht zusammen, passt eine [einzelne Einstellung](handbook:white-balance) nur zu einer davon.
+- Kameras gehen von einer bestimmten Lichtfarbe aus. Bei einer Canon steht die Einstellung für Tageslicht für etwa 5200 Kelvin (die Einheit für die Farbe des Lichts), die für Schatten für 7000 und die für gewöhnliche Glühlampen für 3200. Je niedriger die Zahl, desto stärker geht das Licht ins Orange. Treffen in einem Bild mehrere Arten von Licht zusammen, passt ein einzelner [Weißabgleich](handbook:white-balance) nur zu einer davon.
 
 ## Was Studien ergeben haben
 
