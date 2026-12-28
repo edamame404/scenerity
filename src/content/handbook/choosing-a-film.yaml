@@ -1,0 +1,40 @@
+title: { en: Choosing a film, uk: Як обрати плівку }
+summary:
+  en: A roll of film settles colour or black and white, the kind of light and the speed for all its frames. The size depends on the camera.
+  uk: Котушка плівки визначає для всіх своїх кадрів колір чи чорно-біле, вид світла і чутливість. Розмір залежить від камери.
+cover: lviv/14-lamp
+related: [film-speed, black-and-white, film-and-digital, how-film-works, white-balance, first-roll]
+figures:
+  tables:
+    kind: pair
+    items:
+      - image: cote-d-azur/17-table-for-two
+        label: { en: Colour negative film, uk: Кольорова негативна плівка }
+        note: { en: "Kodak Portra 160.", uk: "Kodak Portra 160." }
+      - image: cote-d-azur/10-cafe-table
+        label: { en: Black and white film, uk: Чорно-біла плівка }
+        note: { en: "Ilford HP5 Plus 400.", uk: "Ilford HP5 Plus 400." }
+    caption:
+      en: Folding chairs and a small table in a sunny lane, on two films. On the left the chairs stand out from the wall by colour too. On the right only light and dark separate things. The place of the camera differs, so this is no exact test of the films.
+      uk: Складані стільці й маленький столик у сонячному провулку на двох плівках. Ліворуч стільці відрізняються від стіни ще й кольором. Праворуч речі розділяє лише світле й темне. Камера стояла по-різному, тож це не точне порівняння плівок.
+  lamp:
+    kind: photo
+    image: lviv/14-lamp
+    caption:
+      en: Kodak Portra 800, a film made for daylight, in a room lit by a lamp. The lit wall and table look yellow and orange. The album does not say which bulb it was, or whether the colours were changed after scanning.
+      uk: Kodak Portra 800, плівка для денного світла, у кімнаті з лампою. Освітлені стіна й стіл виглядають жовтими й помаранчевими. В альбомі не вказано, яка це була лампочка і чи змінювали кольори після сканування.
+sources:
+  - { name: "Miller and Segur 1999, Kodak: prints from film and digital cameras, 108 people", url: "https://www.imaging.org/common/uploaded%20files/pdfs/Papers/1999/PICS-0-42/1013.pdf" }
+  - { name: "Sawyer and Lunt 2002, Eastman Kodak patent US 6,447,986: colour negative film, test with 600 people", url: "https://patents.google.com/patent/US6447986B1/en" }
+  - { name: "Kodak Alaris, January 2025: Portra 800 data sheet E-4040", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4040_Kodak_Portra_800.pdf" }
+  - { name: "Kodak Alaris, January 2025: Portra 400 data sheet E-4050", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf" }
+  - { name: "Kodak Alaris, August 2018: Ektachrome E100 data sheet E-4000", url: "https://cdn.shopify.com/s/files/1/0339/5113/files/e4000_ektachrome_100.pdf" }
+  - { name: "Kodak Alaris, June 2023: Gold 200 data sheet E-7022", url: "https://www.kodakprofessional.com/sites/default/files/wysiwyg/pro/resources/E7022%20Gold%20tech%20sheet.pdf" }
+  - { name: "Ilford, June 2010: XP2 Super data sheet (copy at a shop)", url: "https://www.freestylephoto.com/pdf/product_pdfs/ilford/Ilford_XP2.pdf" }
+  - { name: "Ilford, October 2003: processing your first black and white film", url: "https://www.ilfordphoto.com/wp/wp-content/uploads/2017/04/Processing-your-first-black-and-white-film.pdf" }
+  - { name: "Kodak: Vision3 500T, a cinema film for lamp light", url: "https://www.kodak.com/en/motion/product/camera-films/500t-5219-7219/" }
+  - { name: "135 film, Wikipedia: frame size and length of a roll", url: "https://en.wikipedia.org/wiki/135_film" }
+  - { name: "Hasselblad: number of pictures on 120 film", url: "https://store-na.hasselblad.com/blogs/medium-format/medium-format-photography-for-beginners" }
+  - { name: "Digital Camera World, January 2025: kinds of instant film", url: "https://www.digitalcameraworld.com/features/what-type-of-instant-film-do-i-need" }
+  - { name: "Eastman Kodak: still films, read on 28 December 2026", url: "https://www.kodak.com/en/still-film/products/" }
+  - { name: "Fujifilm Japan: negative and slide films, read on 28 December 2026", url: "https://www.fujifilm.com/jp/ja/consumer/films/negative-and-reversal" }

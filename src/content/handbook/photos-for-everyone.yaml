@@ -1,0 +1,39 @@
+title: { en: Photos for people who see differently, uk: "Фото для тих, хто бачить інакше" }
+summary:
+  en: How to check whether a photo still works for someone who confuses red and green, and how to write one useful sentence for someone who cannot see it.
+  uk: Як перевірити, чи зрозуміле фото тому, хто плутає червоне й зелене, і як написати одне корисне речення для того, хто його не бачить.
+cover: dolomites-venice-milan/18-alpenrose-lake
+related: [separation, colour-accents, black-and-white, reading-a-photo, export, photographing-strangers]
+figures:
+  flowers:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: dolomites-venice-milan/18-alpenrose-lake
+        alt: { en: "Pink-red alpenrose flowers and a few yellow ones in a green meadow by a dark lake. The red stands out clearly from the green.", uk: "Рожево-червоні квіти рододендрона й кілька жовтих на зеленому лузі біля темного озера. Червоне чітко виділяється на зеленому." }
+        note: { en: "Red and green differ strongly in colour.", uk: "Червоне й зелене дуже різняться кольором." }
+      - label: { en: Only lightness, uk: Лише світлота }
+        image: edit:photos-for-everyone/alpenrose-grey
+        alt: { en: "The same meadow in shades of grey. The red flowers have almost the same grey as the leaves and are hard to find. The yellow ones are nearly white and easy to see.", uk: "Той самий луг у відтінках сірого. Червоні квіти майже такі самі сірі, як листя, і їх важко знайти. Жовті майже білі, і їх легко побачити." }
+        note: { en: "The red flowers sink into the leaves. The yellow ones stay visible, because they are lighter.", uk: "Червоні квіти губляться в листі. Жовті лишаються помітними, бо вони світліші." }
+    edit: { en: "the colour was removed.", uk: "прибрано колір." }
+    caption:
+      en: The grey version is a check of lightness. It does not show how a colour-blind person sees the meadow, because most of them see some colours.
+      uk: Сіра версія перевіряє світлоту. Вона не показує, як бачить цей луг людина з порушенням кольорового зору, бо більшість таких людей розрізняє частину кольорів.
+  cat:
+    kind: photo
+    image: cote-d-azur/32-cat-in-window
+    caption:
+      en: "One photo, two pages. In a story about animals: “A grey cat asleep on a windowsill, its head on the ledge”. In an article about old houses: “A window with white louvred shutters and a deep moulded sill”."
+      uk: "Одне фото, дві сторінки. У розповіді про тварин: «Сірий кіт спить на підвіконні, поклавши голову на край». У статті про старі будинки: «Вікно з білими жалюзійними віконницями й широким профільованим підвіконням»."
+sources:
+  - { name: "MedlinePlus: color vision deficiency", url: "https://medlineplus.gov/genetics/condition/color-vision-deficiency/" }
+  - { name: "W3C: understanding the rule on use of color", url: "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html" }
+  - { name: "W3C: alt decision tree", url: "https://www.w3.org/WAI/tutorials/images/decision-tree/" }
+  - { name: "W3C: informative images", url: "https://www.w3.org/WAI/tutorials/images/informative/" }
+  - { name: "Stangl, Morris and Gurari, 2020: what people with vision impairments want in image descriptions", url: "https://home.cs.colorado.edu/~DrG/publications/2020-CHI-StanglMorrisGurari.pdf" }
+  - { name: "Gleason and others, 2019: image descriptions on Twitter", url: "https://microsoft.com/en-us/research/uploads/prod/2019/02/SocialMediaAltText_WWW2019_access.pdf" }
+  - { name: "Brédart, Cornet and Rakic, 2014: memory for coloured and black-and-white scenes (abstract)", url: "https://ideas.repec.org/a/plo/pone00/0098757.html" }
+  - { name: "Apple: display settings on iPhone, colour filters", url: "https://support.apple.com/guide/iphone/customize-the-display-iph3e2e1fb0/ios" }
+  - { name: "Apple: turn on and practice VoiceOver on iPhone", url: "https://support.apple.com/guide/iphone/turn-on-and-practice-voiceover-iph3e2e415f/ios" }
+  - { name: "Sim Daltonism, a colour blindness simulator", url: "https://apps.apple.com/au/app/sim-daltonism/id1050503579" }

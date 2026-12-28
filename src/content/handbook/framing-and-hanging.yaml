@@ -1,0 +1,32 @@
+title: { en: Framing and hanging, uk: Рама і місце на стіні }
+summary:
+  en: What the parts of a frame do, why a photo is kept away from the glass, what light does behind it, and how galleries work out the height.
+  uk: Для чого потрібні частини рами, чому фото не має торкатися скла, що робить світло за склом і як галереї вираховують висоту.
+cover: day-in-bratislava/04-embrace
+related: [how-long-prints-last, getting-a-print, kinds-of-print, screen-and-print, aspect-ratio]
+figures:
+  sheets:
+    kind: photo
+    image: day-in-bratislava/04-embrace
+    alt: { en: "A glossy white sculpture of two embracing figures in front of two soft-coloured pictures on a gallery wall. On the right picture an outer line marks the edge of a clear sheet, and an inner line marks the picture.", uk: "Глянцева біла скульптура двох постатей в обіймах перед двома картинами м’яких кольорів на стіні галереї. На правій зовнішня лінія позначає край прозорого листа, а внутрішня край зображення." }
+    draw: [{ box: [0.673, 0.065, 0.314, 0.702] }, { box: [0.695, 0.1, 0.268, 0.63] }]
+    caption:
+      en: Behind the sculpture hang two pictures without a usual frame. Each is covered by a clear sheet with small dots along its edges, and a pale margin runs around it. How far the sheet is from the picture cannot be seen.
+      uk: За скульптурою висять дві картини без звичної рами. Кожну вкриває прозорий лист із дрібними цятками вздовж країв, а навколо зображення є світле поле. Яка відстань між листом і зображенням, не видно.
+  reflections:
+    kind: photo
+    image: vienna/19-swan-wing
+    caption:
+      en: A large framed charcoal drawing of a wing. Around the white feathers, the dark parts show the room and the people in it. On the white parts reflections are hard to see.
+      uk: Великий малюнок крила вугіллям, у рамі. Навколо білого пір’я темні ділянки показують залу й людей у ній. На білому відбиття майже не помітно.
+  window:
+    kind: photo
+    image: tuscany/05-chair-and-curtains
+    caption:
+      en: Sun falls through curtains, and small bright patches reach the chair and the floor. During the day such patches move, and one may reach a wall that is in shade in the morning.
+      uk: Сонце світить крізь штори, і маленькі яскраві плями лягають на стілець і підлогу. Упродовж дня такі плями рухаються і можуть дійти до стіни, яка вранці була в тіні.
+sources:
+  - { name: "Image Permanence Institute, 2010: guide to framing and display, made with support from the glass maker Tru Vue", url: "https://s3.cad.rit.edu/ipi-assets/publications/framing_guide.pdf" }
+  - { name: "Library of Congress: framing photographs", url: "https://ask.loc.gov/preservation/faq/338795" }
+  - { name: "McMaster Museum of Art, 2020: hanging pictures at home", url: "https://museum.mcmaster.ca/preptip1/" }
+  - { name: "Alberta University of the Arts: hanging work step by step", url: "https://auarts.ca/sites/default/files/2021-10/Gallery%20Standard%20Hanging.pdf" }

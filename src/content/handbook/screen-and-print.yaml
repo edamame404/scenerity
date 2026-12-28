@@ -1,0 +1,42 @@
+title: { en: Why screen and print look different, uk: "Чому фото на екрані й на папері різні" }
+summary:
+  en: A screen shines and paper only returns the light that falls on it. Screen brightness, room light and a preview made for the paper bring the two closer.
+  uk: Екран світиться сам, а папір лише відбиває світло, яке на нього падає. Наблизити їх допомагають яскравість екрана, світло в кімнаті й попередній перегляд для вибраного паперу.
+cover: vienna/34-letter-box
+related: [getting-a-print, export, colour-space, kinds-of-print, light-and-dark, histogram-and-clipping]
+figures:
+  light:
+    kind: photo
+    image: vienna/08-shadow-on-mat
+    caption:
+      en: Printed cards and torn paper on a mat, partly in sun and partly in shade. The paper at the lower left runs from sun into shade, and one sheet looks nearly white at one end and nearly black at the other.
+      uk: Надруковані листівки й рваний папір на килимку, частково на сонці, частково в тіні. Папір унизу ліворуч тягнеться із сонця в тінь, і той самий аркуш з одного кінця здається майже білим, а з іншого майже чорним.
+  steps:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: vienna/34-letter-box
+        alt: { en: "A bright yellow letter box on a grey wall, with strong orange stripes of wall on the right.", uk: "Яскраво-жовта поштова скринька на сірій стіні, праворуч насичені помаранчеві смуги стіни." }
+        note: { en: "The colours and tones of the photo on this site.", uk: "Кольори й тони фото на цьому сайті." }
+      - label: { en: Smaller range, uk: Менший діапазон }
+        image: edit:screen-and-print/letter-box-smaller-range
+        alt: { en: "The same letter box with paler yellow and orange. The black post is dark grey, and the white sky is light grey.", uk: "Та сама скринька з блідішими жовтим і помаранчевим. Чорний стовпчик став темно-сірим, а біле небо світло-сірим." }
+        note: { en: "Black is lighter, white is darker, and strong colours are weaker.", uk: "Чорне світліше, біле темніше, насичені кольори слабші." }
+      - label: { en: And less light, uk: І менше світла }
+        image: edit:screen-and-print/letter-box-dim-room
+        alt: { en: "The paler version, now darker as a whole. The sky is middle grey, and the white cars in the distance are grey.", uk: "Блідіша версія, тепер темніша загалом. Небо середньо-сіре, а білі машини вдалині стали сірими." }
+        note: { en: "The same version with half the light.", uk: "Та сама версія, світла вдвічі менше." }
+    edit: { en: "contrast and strength of colour were lowered by 22 percent; the last version was also darkened by one stop.", uk: "контраст і силу кольору зменшено на 22 відсотки; останню версію також затемнено на один ступінь." }
+    caption:
+      en: An imitation, with amounts chosen so that the difference shows. No paper was measured, and a real print can differ less or in another way.
+      uk: Імітація. Величини вибрано так, щоб різницю було видно. Жодного паперу не вимірювали, і справжній відбиток може відрізнятися менше або інакше.
+sources:
+  - { name: "EIZO: matching screen and print", url: "https://www.eizo.com/library/management/matching/calibration/step2_cn.html" }
+  - { name: "Imaging Resource: screen brightness, profiles and prints", url: "https://www.imaging-resource.com/articles/the-keys-to-perfect-prints-monitor-calibration-and-color-profiles" }
+  - { name: "BenQ, Glyn Dewis 2018: calibration before soft proofing", url: "https://www.benq.com/en-au/knowledge-center/knowledge/get-your-monitor-calibrated-and-icc-profiles-before-soft-proofing.html" }
+  - { name: "International Color Consortium: display calibration", url: "https://www.color.org/displaycalibration/" }
+  - { name: "International Color Consortium, White Paper 2: rendering intents", url: "https://archive.color.org/files/ICC_white_paper_2_Perceptual_rendering_use_cases.pdf" }
+  - { name: "International Color Consortium, White Paper 40: black point compensation", url: "https://archive.color.org/files/WP40-Black_Point_Compensation_2010-07-27.pdf" }
+  - { name: "ISO 3664:2025, viewing conditions (free preview of the first pages)", url: "https://cdn.standards.iteh.ai/samples/sist/sist-iso-3664-2025/26206354bc324a728692eb2b712de351/sist-iso-3664-2025.pdf" }
+  - { name: "WhiteWall: paper profiles, soft proof and test prints", url: "https://www.whitewall.com/us/magazine/guides/digital-image/image-optimizations" }
+  - { name: "Frey and others 2010: print versus screen (abstract)", url: "https://repository.rit.edu/books/88" }

@@ -1,0 +1,43 @@
+title: { en: "Animals, wild and at home", uk: "Тварини, дикі й домашні" }
+summary:
+  en: How close to go, how low to hold the camera, and how to see that an animal has had enough. Why photographers keep quiet about nests.
+  uk: Наскільки близько підійти, як низько тримати камеру і як помітити, що тварині вже досить. Чому про гнізда не розповідають.
+cover: malaga/24-garden-cat
+related: [camera-height, focus-areas, subject-size, shutter-speed, room-ahead, burst-and-timer]
+figures:
+  ducks:
+    kind: pair
+    items:
+      - image: vienna/12-ducks
+        label: { en: Small in the frame, uk: Малі в кадрі }
+        alt: { en: "Seven ducks spread over a green pond. Tall grass hangs over the bank behind them.", uk: "Сім качок розпливлися по зеленому ставку. За ними над берегом нависає висока трава." }
+        note: { en: "The pond, the grass and the distances between the birds can be seen.", uk: "Видно ставок, траву й відстані між птахами." }
+      - image: vienna/38-duck-on-the-bank
+        label: { en: Large in the frame, uk: Велика в кадрі }
+        alt: { en: "One duck on rippled water, about a third of the frame wide, black and white. Blurred grass runs along the lower edge.", uk: "Одна качка на брижистій воді, завширшки приблизно з третину кадру, чорно-біле фото. Уздовж нижнього краю розмита трава." }
+        note: { en: "Single feathers can be seen, and little of the place.", uk: "Видно окремі пір’їни, а місця видно мало." }
+    caption:
+      en: The two photos were taken with different cameras and lenses. The second was taken with a long lens, which makes a bird larger in the frame from the same distance. How far away it was is not recorded.
+      uk: Ці два фото зняті різними камерами й об’єктивами. Друге знято довгофокусним об’єктивом, а він із тієї самої відстані показує птаха більшим. Відстань до птаха не записана.
+  cow:
+    kind: photo
+    image: dolomites-venice-milan/10-cow-by-the-lake
+    draw:
+      - { line: [0, 0.262, 1, 0.255] }
+    caption:
+      en: The line follows the far shore. It passes above the cow's back, so the camera was higher than the animal. Held at the height of its eye, the camera would have put the shore behind its head.
+      uk: Лінія йде вздовж дальнього берега. Вона проходить над спиною корови, отже камера була вище за тварину. Якби камеру тримали на висоті її ока, берег опинився б за її головою.
+  cat:
+    kind: photo
+    image: malaga/24-garden-cat
+    caption:
+      en: The cat is seen past leaves, which became part of the picture. They leave its face uncovered.
+      uk: Кота видно повз листя, яке стало частиною кадру. Морди воно не затуляє.
+sources:
+  - { name: "Audubon: guide to ethical bird photography", url: "https://www.audubon.org/photography/awards/audubons-guide-ethical-bird-photography-and-videography" }
+  - { name: "Dogs Trust: signs your dog may be stressed", url: "https://www.dogstrust.org.uk/help-advice/behaviour/signs-your-dog-may-be-stressed" }
+  - { name: "RSPCA: understanding your cat's behaviour", url: "https://www.rspca.org.uk/adviceandwelfare/pets/cats/behaviour/understanding" }
+  - { name: "Wildlife and Countryside Act 1981, section 1 (checked 28 December 2026)", url: "https://www.legislation.gov.uk/ukpga/1981/69/section/1" }
+  - { name: "Directive 2009/147/EC, Article 5, copy as of the end of 2020 (checked 28 December 2026)", url: "https://www.legislation.gov.uk/eudr/2009/147/article/5" }
+  - { name: "Slater and others 2019: bird photographers and how birds react, summary", url: "https://doi.org/10.1016/j.biocon.2019.07.016" }
+  - { name: "Uchida, Burkle and Blumstein 2022: cameras and marmots", url: "https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2022/10/Uchida_etal_2022_JZool.pdf" }

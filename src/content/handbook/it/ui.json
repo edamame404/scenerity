@@ -14,7 +14,8 @@
 		"geometry": "Geometria",
 		"light": "Luce",
 		"editing": "Modifica",
-		"file": "File"
+		"file": "File",
+		"guide": "Guida"
 	},
 	"lines": "Mostra le linee",
 	"before": "Prima",
@@ -66,6 +67,26 @@
 		"editing": {
 			"title": "Modificare le foto, passo per passo",
 			"summary": "Che cosa cambia ogni passaggio della modifica in una foto finita e che cosa costa. Ogni esempio è una modifica fatta per l’articolo."
+		},
+		"subjects": {
+			"title": "Persone e soggetti",
+			"summary": "Che cosa cambia quando davanti alla fotocamera c’è una persona, un oggetto o un luogo."
+		},
+		"film": {
+			"title": "Pellicola e digitale",
+			"summary": "Che cosa hanno in comune la pellicola e il sensore, in che cosa sono diversi e come si lavora con un rullino."
+		},
+		"cameras": {
+			"title": "Fotocamere",
+			"summary": "Di che cosa è fatta una fotocamera, quali tipi esistono, come ci si guarda attraverso e come c’è chi se la costruisce da sé."
+		},
+		"prints": {
+			"title": "Stampe",
+			"summary": "Come una foto arriva sulla carta, perché lì ha un altro aspetto e quanto dura."
+		},
+		"looking": {
+			"title": "Guardare, scegliere e conservare",
+			"summary": "Come leggere le foto, sceglierle, conservarle al sicuro e condividerle."
 		}
 	}
 }

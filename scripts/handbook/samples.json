@@ -1975,5 +1975,787 @@
 				2
 			]
 		]
+	},
+	"kinds-of-print/print-surface": {
+		"photo": "vienna/11-cutting-mat",
+		"ops": [
+			[
+				"crop",
+				0.44,
+				0.33,
+				0.21,
+				0.21
+			]
+		]
+	},
+	"how-long-prints-last/faded-in-light": {
+		"photo": "cote-d-azur/17-table-for-two",
+		"ops": [
+			[
+				"contrast",
+				0.65,
+				78
+			],
+			[
+				"colour",
+				0.7
+			],
+			[
+				"warmth",
+				0.35
+			],
+			[
+				"tint",
+				-0.12
+			]
+		]
+	},
+	"how-long-prints-last/faded-in-the-dark": {
+		"photo": "cote-d-azur/17-table-for-two",
+		"ops": [
+			[
+				"contrast",
+				0.7,
+				75
+			],
+			[
+				"colour",
+				0.6
+			],
+			[
+				"warmth",
+				0.35
+			],
+			[
+				"tint",
+				0.5
+			]
+		]
+	},
+	"how-film-works/wall-and-branches": {
+		"photo": "cote-d-azur/10-cafe-table",
+		"ops": [
+			[
+				"crop",
+				0.05,
+				0.03,
+				0.25,
+				0.1117
+			]
+		]
+	},
+	"what-a-camera-is/compact-closer": {
+		"photo": "vienna/09-japanese-design",
+		"ops": [
+			[
+				"crop",
+				0.34,
+				0.49,
+				0.33,
+				0.33
+			]
+		]
+	},
+	"viewfinders/two-openings": {
+		"photo": "vienna/35-o-product-book",
+		"ops": [
+			[
+				"crop",
+				0.13,
+				0.24,
+				0.38,
+				0.38
+			]
+		]
+	},
+	"viewfinders/courtyard-square": {
+		"photo": "lviv/07-courtyard-tower",
+		"ops": [
+			[
+				"crop",
+				0.05,
+				0,
+				0.6632,
+				1
+			]
+		]
+	},
+	"viewfinders/courtyard-half-turn": {
+		"photo": "lviv/07-courtyard-tower",
+		"ops": [
+			[
+				"crop",
+				0.05,
+				0,
+				0.6632,
+				1
+			],
+			[
+				"turn",
+				90
+			],
+			[
+				"turn",
+				90
+			]
+		]
+	},
+	"film-speed/sky-160": {
+		"photo": "cote-d-azur/19-bell-tower",
+		"ops": [
+			[
+				"crop",
+				0.55,
+				0.04,
+				0.16,
+				0.16
+			]
+		]
+	},
+	"film-speed/sky-800": {
+		"photo": "lviv/22-opera-house",
+		"ops": [
+			[
+				"crop",
+				0.55,
+				0.04,
+				0.16,
+				0.16
+			]
+		]
+	},
+	"screen-and-print/letter-box-smaller-range": {
+		"photo": "vienna/34-letter-box",
+		"ops": [
+			[
+				"contrast",
+				0.78,
+				50
+			],
+			[
+				"colour",
+				0.78
+			]
+		]
+	},
+	"screen-and-print/letter-box-dim-room": {
+		"photo": "vienna/34-letter-box",
+		"ops": [
+			[
+				"contrast",
+				0.78,
+				50
+			],
+			[
+				"colour",
+				0.78
+			],
+			[
+				"light",
+				-1
+			]
+		]
+	},
+	"reading-a-photo/windscreen": {
+		"photo": "vienna/33-drivers",
+		"ops": [
+			[
+				"crop",
+				0.18,
+				0.42,
+				0.5,
+				0.5
+			]
+		]
+	},
+	"scanning-negatives/flowers-lighter-warmer": {
+		"photo": "cote-d-azur/02-crochet-flowers",
+		"ops": [
+			[
+				"light",
+				0.35
+			],
+			[
+				"warmth",
+				0.35
+			]
+		]
+	},
+	"scanning-negatives/flowers-harder-cooler": {
+		"photo": "cote-d-azur/02-crochet-flowers",
+		"ops": [
+			[
+				"warmth",
+				-0.35
+			],
+			[
+				"contrast",
+				1.3
+			]
+		]
+	},
+	"scanning-negatives/flowers-fine-detail": {
+		"photo": "cote-d-azur/02-crochet-flowers",
+		"ops": [
+			[
+				"crop",
+				0.4,
+				0.3,
+				0.2,
+				0.2
+			]
+		]
+	},
+	"scanning-negatives/flowers-less-detail": {
+		"photo": "cote-d-azur/02-crochet-flowers",
+		"ops": [
+			[
+				"crop",
+				0.4,
+				0.3,
+				0.2,
+				0.2
+			],
+			[
+				"blur",
+				0.0045
+			]
+		]
+	},
+	"camera-gadgets/dog-grey": {
+		"photo": "lviv/32-dog",
+		"ops": [
+			[
+				"crop",
+				0.2,
+				0.1,
+				0.6,
+				0.72
+			]
+		]
+	},
+	"camera-gadgets/dog-one-limit": {
+		"photo": "lviv/32-dog",
+		"ops": [
+			[
+				"crop",
+				0.2,
+				0.1,
+				0.6,
+				0.72
+			],
+			[
+				"tones",
+				2
+			],
+			[
+				"contrast",
+				1.25
+			]
+		]
+	},
+	"camera-gadgets/dog-dots": {
+		"photo": "lviv/32-dog",
+		"ops": [
+			[
+				"crop",
+				0.2,
+				0.1,
+				0.6,
+				0.72
+			],
+			[
+				"noise",
+				100
+			],
+			[
+				"blur",
+				0.001
+			],
+			[
+				"tones",
+				2
+			],
+			[
+				"contrast",
+				1.25
+			]
+		]
+	},
+	"how-a-sensor-works/fruit-row": {
+		"photo": "malaga/23-prickly-pears",
+		"ops": [
+			[
+				"crop",
+				0.16,
+				0.34,
+				0.5,
+				0.32
+			]
+		]
+	},
+	"how-a-sensor-works/fruit-row-grey": {
+		"photo": "malaga/23-prickly-pears",
+		"ops": [
+			[
+				"crop",
+				0.16,
+				0.34,
+				0.5,
+				0.32
+			],
+			[
+				"colour",
+				0
+			]
+		]
+	},
+	"how-a-sensor-works/one-fruit": {
+		"photo": "malaga/23-prickly-pears",
+		"ops": [
+			[
+				"crop",
+				0.555,
+				0.445,
+				0.1,
+				0.15
+			]
+		]
+	},
+	"inside-a-lens/front-ring": {
+		"photo": "low-sun-on-the-water/02-glass-shadow",
+		"ops": [
+			[
+				"crop",
+				0.1473,
+				0.25,
+				0.2276,
+				0.1518
+			],
+			[
+				"turn",
+				90
+			],
+			[
+				"turn",
+				90
+			],
+			[
+				"light",
+				4.2
+			],
+			[
+				"contrast",
+				1.9,
+				10
+			]
+		]
+	},
+	"inside-a-lens/window-reflection": {
+		"photo": "rome/16-statue-in-window",
+		"ops": [
+			[
+				"crop",
+				0.35,
+				0.56,
+				0.3,
+				0.3
+			]
+		]
+	},
+	"film-and-sensor-sizes/lantern-half": {
+		"photo": "lviv/20-lantern",
+		"ops": [
+			[
+				"crop",
+				0.36,
+				0.24,
+				0.5,
+				0.5
+			]
+		]
+	},
+	"film-and-sensor-sizes/lantern-quarter": {
+		"photo": "lviv/20-lantern",
+		"ops": [
+			[
+				"crop",
+				0.485,
+				0.365,
+				0.25,
+				0.25
+			]
+		]
+	},
+	"real-edited-or-generated/wall-grey": {
+		"photo": "vienna/30-painted-windows",
+		"ops": [
+			[
+				"colour",
+				0
+			]
+		]
+	},
+	"real-edited-or-generated/wall-shifted": {
+		"photo": "vienna/30-painted-windows",
+		"ops": [
+			[
+				"tint",
+				0.7
+			],
+			[
+				"warmth",
+				-0.6
+			],
+			[
+				"colour",
+				1.5
+			]
+		]
+	},
+	"real-edited-or-generated/wall-cropped": {
+		"photo": "vienna/30-painted-windows",
+		"ops": [
+			[
+				"crop",
+				0.555,
+				0.02,
+				0.3,
+				0.3
+			]
+		]
+	},
+	"developing-film/wheel-as-negative": {
+		"photo": "vienna/27-riesenrad",
+		"ops": [
+			[
+				"contrast",
+				-1
+			]
+		]
+	},
+	"pinhole-camera/light-on-the-path": {
+		"photo": "tuscany/04-pergola-path",
+		"ops": [
+			[
+				"crop",
+				0.4,
+				0.8,
+				0.45,
+				0.2
+			]
+		]
+	},
+	"pinhole-camera/car-small-hole": {
+		"photo": "tuscany/06-fiat-500",
+		"ops": [
+			[
+				"blur",
+				0.0021
+			]
+		]
+	},
+	"pinhole-camera/car-large-hole": {
+		"photo": "tuscany/06-fiat-500",
+		"ops": [
+			[
+				"blur",
+				0.007
+			]
+		]
+	},
+	"bright-and-dark-on-film/stripes-more-light": {
+		"photo": "day-in-bratislava/05-light-stripes",
+		"ops": [
+			[
+				"light",
+				1
+			]
+		]
+	},
+	"printed-and-kit-cameras/leak-left": {
+		"photo": "warsaw/05-lake-view",
+		"ops": [
+			[
+				"crop",
+				0,
+				0.67,
+				0.33,
+				0.33
+			]
+		]
+	},
+	"printed-and-kit-cameras/leak-right": {
+		"photo": "warsaw/05-lake-view",
+		"ops": [
+			[
+				"crop",
+				0.67,
+				0.67,
+				0.33,
+				0.33
+			]
+		]
+	},
+	"keeping-film/house-fogged": {
+		"photo": "tuscany/22-yellow-house",
+		"ops": [
+			[
+				"contrast",
+				0.72,
+				92
+			],
+			[
+				"colour",
+				0.8
+			],
+			[
+				"noise",
+				3
+			]
+		]
+	},
+	"old-lenses-new-camera/duck-smaller-sensor": {
+		"photo": "vienna/38-duck-on-the-bank",
+		"ops": [
+			[
+				"crop",
+				0.1736,
+				0.175,
+				0.6528,
+				0.65
+			]
+		]
+	},
+	"telling-film-from-digital/ducks-with-grain": {
+		"photo": "vienna/12-ducks",
+		"ops": [
+			[
+				"crop",
+				0.3,
+				0.48,
+				0.46,
+				0.46
+			],
+			[
+				"colour",
+				0
+			],
+			[
+				"contrast",
+				1.1,
+				45
+			],
+			[
+				"noise",
+				3
+			]
+		]
+	},
+	"lens-traits/film-glow": {
+		"photo": "lviv/11-dominican-church",
+		"ops": [
+			[
+				"crop",
+				0.07,
+				0.58,
+				0.16,
+				0.2
+			]
+		]
+	},
+	"photo-paper/lighter-black": {
+		"photo": "cote-d-azur/15-wave-rocks",
+		"ops": [
+			[
+				"contrast",
+				0.78,
+				100
+			]
+		]
+	},
+	"photo-paper/yellower-white": {
+		"photo": "cote-d-azur/15-wave-rocks",
+		"ops": [
+			[
+				"contrast",
+				0.96,
+				0
+			],
+			[
+				"warmth",
+				0.26
+			],
+			[
+				"tint",
+				-0.2
+			]
+		]
+	},
+	"first-darkroom-print/strip-2s": {
+		"photo": "cote-d-azur/11-tiled-stairs",
+		"ops": [
+			[
+				"light",
+				2
+			]
+		]
+	},
+	"first-darkroom-print/strip-4s": {
+		"photo": "cote-d-azur/11-tiled-stairs",
+		"ops": [
+			[
+				"light",
+				1
+			]
+		]
+	},
+	"first-darkroom-print/strip-16s": {
+		"photo": "cote-d-azur/11-tiled-stairs",
+		"ops": [
+			[
+				"light",
+				-1
+			]
+		]
+	},
+	"first-darkroom-print/soft": {
+		"photo": "tuscany/03-window-to-valley",
+		"ops": [
+			[
+				"contrast",
+				0.6
+			]
+		]
+	},
+	"first-darkroom-print/hard": {
+		"photo": "tuscany/03-window-to-valley",
+		"ops": [
+			[
+				"contrast",
+				1.7
+			]
+		]
+	},
+	"blueprints-and-photograms/shadow-in-blue": {
+		"photo": "day-in-bratislava/19-gravel-shadow",
+		"ops": [
+			[
+				"colour",
+				0
+			],
+			[
+				"contrast",
+				-1.0
+			],
+			[
+				"contrast",
+				0.6,
+				50
+			],
+			[
+				"warmth",
+				-1
+			],
+			[
+				"warmth",
+				-0.7
+			],
+			[
+				"contrast",
+				2.1,
+				66
+			]
+		]
+	},
+	"short-history/garden-grey": {
+		"photo": "cote-d-azur/26-villa-garden",
+		"ops": [
+			[
+				"colour",
+				0
+			]
+		]
+	},
+	"photos-for-everyone/alpenrose-grey": {
+		"photo": "dolomites-venice-milan/18-alpenrose-lake",
+		"ops": [
+			[
+				"colour",
+				0
+			]
+		]
+	},
+	"learning-to-see/lion-and-number": {
+		"photo": "tuscany/27-number-23",
+		"ops": [
+			[
+				"crop",
+				0.4,
+				0.6,
+				0.4,
+				0.4
+			]
+		]
+	},
+	"talking-about-photos/gap-without-wall": {
+		"photo": "warsaw/02-window-slit",
+		"ops": [
+			[
+				"crop",
+				0.18,
+				0,
+				0.44,
+				1
+			]
+		]
+	},
+	"shadows/one-stop": {
+		"photo": "tuscany/31-vespa",
+		"ops": [
+			[
+				"light",
+				1
+			]
+		]
+	},
+	"shadows/two-stops": {
+		"photo": "tuscany/31-vespa",
+		"ops": [
+			[
+				"light",
+				2
+			]
+		]
+	},
+	"shadows/two-borders": {
+		"photo": "tuscany/31-vespa",
+		"ops": [
+			[
+				"crop",
+				0,
+				0.75,
+				0.6,
+				0.25
+			]
+		]
+	},
+	"light-and-dark/gap-darker": {
+		"photo": "warsaw/02-window-slit",
+		"ops": [
+			[
+				"light",
+				-1
+			]
+		]
+	},
+	"light-and-dark/gap-lighter": {
+		"photo": "warsaw/02-window-slit",
+		"ops": [
+			[
+				"light",
+				2
+			]
+		]
 	}
 }

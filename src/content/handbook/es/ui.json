@@ -14,7 +14,8 @@
 		"geometry": "Geometría",
 		"light": "Luz",
 		"editing": "Edición",
-		"file": "Archivo"
+		"file": "Archivo",
+		"guide": "Guía"
 	},
 	"lines": "Mostrar las líneas",
 	"before": "Antes",
@@ -66,6 +67,26 @@
 		"editing": {
 			"title": "Edición, paso a paso",
 			"summary": "Qué cambia cada paso de la edición en una foto terminada y qué cuesta. Todos los ejemplos son ediciones hechas para el artículo."
+		},
+		"subjects": {
+			"title": "Personas y motivos",
+			"summary": "Qué cambia cuando delante de la cámara hay una persona, un objeto o un lugar."
+		},
+		"film": {
+			"title": "Fotografía analógica y digital",
+			"summary": "Qué tienen en común la película y el sensor, en qué se diferencian y cómo se trabaja con un carrete."
+		},
+		"cameras": {
+			"title": "Cámaras",
+			"summary": "De qué se compone una cámara, qué tipos hay, cómo se mira a través de ellas y cómo hay quien se construye la suya."
+		},
+		"prints": {
+			"title": "Copias en papel",
+			"summary": "Cómo llega una foto al papel, por qué allí se ve distinta y cuánto dura."
+		},
+		"looking": {
+			"title": "Mirar, elegir y conservar",
+			"summary": "Cómo leer las fotos, elegir entre ellas, guardarlas a salvo y compartirlas."
 		}
 	}
 }

@@ -1,0 +1,19 @@
+{
+	"_source": "304c4124322c",
+	"title": "Digitalizar negativos",
+	"summary": "Um laboratório, um scanner de mesa, um scanner de filme ou uma câmera podem transformar filme em arquivos. O número na caixa do scanner promete mais detalhe do que os testes encontraram no arquivo.",
+	"figures.detail.items.0.label": "Um pedaço da foto",
+	"figures.detail.items.0.alt": "Flores de crochê em fileiras, cortadas da foto. Dá para ver as bordas das pétalas e os pontinhos finos do grão.",
+	"figures.detail.items.1.label": "Os mesmos pixels",
+	"figures.detail.items.1.alt": "As mesmas flores, desfocadas. As cores continuam, mas as bordas das pétalas estão suaves, e o grão sumiu.",
+	"figures.detail.edit": "as duas são o mesmo pedaço cortado da foto, e a segunda foi desfocada.",
+	"figures.detail.caption": "Uma imitação. As duas imagens têm o mesmo número de pixels. Nenhum scanner foi comparado aqui.",
+	"figures.finish.steps.0.label": "Como no site",
+	"figures.finish.steps.0.alt": "Fileiras de flores de crochê penduradas na frente de um arco de pedra gasto, com flores vermelhas e um céu azul-claro acima.",
+	"figures.finish.steps.1.label": "Mais clara e mais quente",
+	"figures.finish.steps.1.alt": "O mesmo arco, mais claro e mais alaranjado. O azul do céu quase sumiu.",
+	"figures.finish.steps.2.label": "Mais fria",
+	"figures.finish.steps.2.alt": "O mesmo arco com a pedra mais branca e sombras mais profundas embaixo dele. O céu é de um azul mais claro e um pouco mais esverdeado.",
+	"figures.finish.edit": "a luminosidade, o calor das cores e o contraste foram mudados no arquivo publicado.",
+	"figures.finish.caption": "Uma foto em filme negativo colorido. As duas outras versões imitam decisões diferentes depois de uma digitalização. O negativo não foi digitalizado de novo para elas."
+}

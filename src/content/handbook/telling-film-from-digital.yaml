@@ -1,0 +1,27 @@
+title: { en: "Telling film from digital: can people see it?", uk: "Плівка чи цифра: чи видно це на око" }
+summary:
+  en: What tests with cinema audiences, prints and eye pictures measured, and what one small online quiz with photos found.
+  uk: Що виміряли досліди з глядачами кіно, відбитками й знімками ока і що показала одна невелика онлайн-вікторина з фотографіями.
+cover: vienna/37-two-ducks
+related: [film-and-digital, noise-reduction-and-grain, picture-styles, black-and-white, scanning-negatives, real-edited-or-generated]
+figures:
+  ducks:
+    kind: pair
+    items:
+      - image: vienna/37-two-ducks
+        label: { en: Film, uk: Плівка }
+        note: { en: "Ilford HP5 Plus 400, unedited here", uk: "Ilford HP5 Plus 400, тут без змін" }
+      - image: edit:telling-film-from-digital/ducks-with-grain
+        label: { en: Digital with added specks, uk: Цифра з доданими цятками }
+        note: { en: "A colour file, edited for this article", uk: "Кольоровий файл, змінений для цієї статті" }
+        alt: { en: "Two mallards swimming to the right on rippled water, black and white, with fine even specks over the whole picture.", uk: "Дві качки (крижні) пливуть праворуч по брижах води, чорно-біле фото з дрібними рівномірними цятками по всьому кадру." }
+    edit: { en: "the right-hand photo was cropped, turned to black and white, given a little more contrast and covered with random specks.", uk: "праве фото обрізано, зроблено чорно-білим, трохи додано контрасту й накладено випадкові цятки." }
+    caption:
+      en: The right-hand picture is an imitation. Its specks are spread evenly and do not copy the grain of a real film. The place, the light and the lens differ too, so the pair is no test of the two materials.
+      uk: Праве фото є імітацією. Цятки на ньому розсипано рівномірно, вони не повторюють зерна справжньої плівки. Місце, світло й об’єктив теж різні, тож ця пара не є перевіркою двох матеріалів.
+sources:
+  - { name: "EMULSIVE: online quiz with Tri-X 400 film and a digital imitation (one author's test)", url: "https://emulsive.org/articles/experiments/is-there-really-a-difference-between-real-and-simulated-film-photographs" }
+  - { name: "Loertscher and others, 2016: viewers of film and digital cinema recordings (accepted manuscript)", url: "https://zenodo.org/records/3571103" }
+  - { name: "Iseli and others, 2017: mechanical and digital projection", url: "https://www.simifilm.ch/pdf/Iseli.C2017NostalgiaforFilm.pdf" }
+  - { name: "Miller and Segur, Eastman Kodak, 1999: ratings of prints from film and digital cameras", url: "https://www.imaging.org/common/uploaded%20files/pdfs/Papers/1999/PICS-0-42/1013.pdf" }
+  - { name: "Stone and others, 2010: digital pictures of the eye and 35 mm slides (summary read)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3061503/" }

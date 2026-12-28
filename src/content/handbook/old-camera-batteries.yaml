@@ -1,0 +1,28 @@
+title: { en: "Old camera, new battery", uk: "Стара камера, нова батарейка" }
+summary:
+  en: Many light meters of the 1960s and 1970s were made for a mercury battery that is no longer sold. This article compares what can replace it, and what each choice costs.
+  uk: Багато експонометрів 1960-х і 1970-х розраховані на ртутну батарейку, якої вже не продають. Ця стаття порівнює, чим її можна замінити і чим за це платять.
+cover: vienna/23-chandelier-flat
+related: [light-without-preview, metering, exposure, first-roll, film-speed]
+figures:
+  two-lights:
+    kind: pair
+    items:
+      - image: cote-d-azur/31-statue-and-yachts
+        label: { en: Bright light, uk: Яскраве світло }
+        note: { en: "A sunny bay.", uk: "Сонячна затока." }
+      - image: vienna/23-chandelier-flat
+        label: { en: Dim light, uk: Тьмяне світло }
+        note: { en: "A chandelier in the dark.", uk: "Люстра в темряві." }
+    caption:
+      en: Two photos from one model, the Olympus OM-1n, on the same kind of film. With a battery of the wrong voltage, a meter can be off by a different amount in bright light and in dim light. The photos do not show such an error, and the battery in the camera is not recorded.
+      uk: Два фото, зняті однією моделлю, Olympus OM-1n, на однакову плівку. З батарейкою не тієї напруги експонометр може помилятися по-різному за яскравого і за тьмяного світла. Самі фото цієї похибки не показують, а яка батарейка стояла в камері, не записано.
+sources:
+  - { name: "Olympus OM-1 manual, scan: the battery and the meter", url: "https://www.cameramanuals.org/olympus_pdf/olympus_om-1.pdf" }
+  - { name: "Photographic Historical Society of New England: mercury camera batteries", url: "https://phsne.org/mercury-camera-battery-issues-and-solutions/" }
+  - { name: "United States, Public Law 104-142, 1996: mercury batteries, section 205", url: "https://www.govinfo.gov/content/pkg/PLAW-104publ142/html/PLAW-104publ142.htm" }
+  - { name: "European Union, Regulation 2023/1542 on batteries, Annex I (copy at FAO, version of July 2025)", url: "https://faolex.fao.org/docs/pdf/eur223915.pdf" }
+  - { name: "Digital Camera World: Olympus OM-1 and OM-1N", url: "https://www.digitalcameraworld.com/reviews/olympus-om-1-and-om-1n-review-classic-film-cameras-revisited" }
+  - { name: "Kamerastore, a camera shop: how to use the Olympus OM-1", url: "https://kamerastore.com/en-ca/blogs/posts/how-to-use-olympus-om-1" }
+  - { name: "US Environmental Protection Agency: mercury in batteries", url: "https://www.epa.gov/mercury/mercury-batteries" }
+  - { name: "Poison Control, United States: swallowed button batteries", url: "https://www.poison.org/battery" }

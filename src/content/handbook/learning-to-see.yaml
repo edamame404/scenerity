@@ -1,0 +1,45 @@
+title: { en: Learning to see, uk: Як навчитися бачити }
+summary:
+  en: Noticing can be practised, with a camera or without one. Small exercises for one photo, one street and one window, and what studies say about looking and remembering.
+  uk: Помічати можна вчитися, з камерою і без неї. Невеликі вправи для одного фото, однієї вулиці й одного вікна, а також що кажуть дослідження про погляд і пам’ять.
+cover: rome/10-scooter-mirror
+related: [reading-a-photo, subject-and-attention, talking-about-photos, working-with-a-limit, camera-height, making-a-series]
+figures:
+  door:
+    kind: steps
+    steps:
+      - label: { en: First look, uk: Перший погляд }
+        image: tuscany/27-number-23
+        alt: { en: "The whole photo: a dark arched doorway with an iron grille on the left, and a bright patch of light on a yellow wall to the right of it.", uk: "Ціле фото: ліворуч темний арочний вхід із залізною решіткою, праворуч від нього яскрава пляма світла на жовтій стіні." }
+        note: { en: "An arch, a grille and a bright patch on the wall.", uk: "Арка, решітка і яскрава пляма на стіні." }
+      - label: { en: Small things, uk: Дрібниці }
+        image: edit:learning-to-see/lion-and-number
+        alt: { en: "The same photo cropped to its lower middle: a small carved lion head in the dark door frame on the left, and a white plate with the number 23 on the wall.", uk: "Те саме фото, обрізане до середини внизу: ліворуч у темному обрамленні дверей мала різьблена голова лева, а на стіні біла табличка з номером 23." }
+        note: { en: "A lion head looks out of the dark frame. The house number is 23, and a small label is fixed to the wall above it.", uk: "Із темного обрамлення дивиться голова лева. Номер будинку 23, а вище на стіні закріплено маленьку табличку." }
+      - label: { en: The light, uk: Світло }
+        image: tuscany/27-number-23
+        draw: [{ box: [0.555, 0.13, 0.44, 0.73] }]
+        alt: { en: "The whole photo again, with a box drawn around the patch of light. Darker bands cross the patch like the bars of a window.", uk: "Знову ціле фото, навколо плями світла намальовано рамку. Пляму перетинають темніші смуги, схожі на перекладини вікна." }
+        note: { en: "The patch has the shape of a window with bars. The window itself is not in the picture.", uk: "Пляма має форму вікна з перекладинами. Самого вікна на фото немає." }
+    edit: { en: "in the second step the photo is cropped to its lower middle part.", uk: "на другому кроці фото обрізано до середньої частини внизу." }
+    caption:
+      en: One doorway in Florence, looked at three times. Each time the question is different.
+      uk: Один вхід у Флоренції, на який подивилися тричі. Щоразу запитання інше.
+  updown:
+    kind: pair
+    items:
+      - image: barcelona/32-dreamcatchers
+        label: { en: Up, uk: Угору }
+        note: { en: "Two dreamcatchers hang behind the bars of a balcony.", uk: "За ґратами балкона висять два ловці снів." }
+      - image: day-in-bratislava/19-gravel-shadow
+        label: { en: Down, uk: Униз }
+        note: { en: "The shadow of a branch lies on fine gravel.", uk: "На дрібному гравії лежить тінь гілки." }
+    caption:
+      en: Two photos taken with the camera pointing away from eye level, one up and one down.
+      uk: Два фото, для яких камеру спрямували не прямо перед собою, а вгору й униз.
+sources:
+  - { name: "Harvard Project Zero: Looking, ten times two", url: "https://pz.harvard.edu/sites/default/files/2026-05/Looking%20Ten%20Times%20Two%20.pdf" }
+  - { name: "Barasch and others, 2017: taking photos and what people remember", url: "https://faculty.wharton.upenn.edu/wp-content/uploads/2017/02/Barasch-Diehl-Silverman-Zauberman-Photographic-Memory-Psych-Science.pdf" }
+  - { name: "Henkel 2014: photographing objects in a museum (abstract)", url: "https://digitalcommons.fairfield.edu/psychology-facultypubs/26/" }
+  - { name: "Gurwin and others, 2018: art observation training, 36 medical students (abstract)", url: "https://pubmed.ncbi.nlm.nih.gov/28781219/" }
+  - { name: "Vogt and Magnussen, 2007: how nine artists and nine other people look at pictures (abstract)", url: "https://pubmed.ncbi.nlm.nih.gov/17357707/" }

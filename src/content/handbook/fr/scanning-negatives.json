@@ -1,0 +1,19 @@
+{
+	"_source": "304c4124322c",
+	"title": "Numériser des négatifs",
+	"summary": "Un laboratoire, un scanner à plat, un scanner de film ou un appareil photo peuvent transformer une pellicule en fichiers. Le nombre inscrit sur la boîte du scanner promet plus de détails que les tests n’en ont trouvé dans le fichier.",
+	"figures.detail.items.0.label": "Un morceau de la photo",
+	"figures.detail.items.0.alt": "Des fleurs au crochet en rangées, découpées dans la photo. On voit le bord des pétales et de fins points de grain.",
+	"figures.detail.items.1.label": "Autant de pixels",
+	"figures.detail.items.1.alt": "Les mêmes fleurs, floues. Les couleurs restent, mais le bord des pétales est mou et le grain a disparu.",
+	"figures.detail.edit": "les deux images sont le même morceau découpé dans la photo, et la seconde a été rendue floue.",
+	"figures.detail.caption": "Une imitation. Les deux images ont le même nombre de pixels. Aucun scanner n’a été comparé ici.",
+	"figures.finish.steps.0.label": "Version publiée",
+	"figures.finish.steps.0.alt": "Des rangées de fleurs au crochet sont suspendues devant une arche en pierre usée, avec des fleurs rouges et un ciel bleu clair au-dessus.",
+	"figures.finish.steps.1.label": "Plus claire et plus chaude",
+	"figures.finish.steps.1.alt": "La même arche, plus claire et plus orange. Le bleu du ciel a presque disparu.",
+	"figures.finish.steps.2.label": "Plus froide",
+	"figures.finish.steps.2.alt": "La même arche, avec une pierre plus blanche et des ombres plus profondes sous la voûte. Le ciel est d’un bleu plus clair et légèrement plus vert.",
+	"figures.finish.edit": "la luminosité, la chaleur des couleurs et le contraste ont été modifiés dans le fichier publié.",
+	"figures.finish.caption": "Une photo sur pellicule négative couleur. Les deux autres versions imitent d’autres choix possibles après un scan. Le négatif n’a pas été scanné de nouveau pour elles."
+}

@@ -6,7 +6,7 @@
 	},
 	"handbook": {
 		"title": "Photography handbook: camera, light, composition",
-		"desc": "A photography handbook in plain words: 87 short articles on composition, light, camera settings, colour and editing, with sample photos.",
+		"desc": "A photography handbook in plain words: 149 short articles on composition, light, camera settings, colour and editing, with sample photos.",
 		"h1": "Photography handbook"
 	},
 	"articles": {
@@ -188,6 +188,10 @@
 		"hard-and-soft-light": {
 			"title": "Hard vs soft light in photography, and shadows",
 			"desc": "Hard light gives shadows with sharp edges, soft light gives blurred ones or almost none. Why the size of the light matters, and ways to soften it."
+		},
+		"shadows": {
+			"title": "Shadows in photography: edge, length, colour",
+			"desc": "Shadows in photography: why they have a pale border, why they look bluish outdoors, how long they get, and how to open one up or let it go black."
 		},
 		"time-of-day": {
 			"title": "Golden hour, blue hour and midday in photography",
@@ -400,6 +404,280 @@
 			"title": "Resolution for printing photos and for the web",
 			"desc": "What pixel size, JPEG quality and file type do to a saved photo, with measured file sizes, and how to work out print size at 300 or 150 pixels per inch.",
 			"term": "exporting photos"
+		},
+		"photographing-a-person": {
+			"term": "portrait photography",
+			"title": "Portrait photography: distance, window, group",
+			"desc": "Portrait photography without a studio: why a face changes with distance, how window light falls, how to work with a person, and what studies found."
+		},
+		"light-you-set-up": {
+			"term": "studio lighting",
+			"title": "Studio lighting with one lamp or a window",
+			"desc": "Studio lighting in plain words: one lamp at six places, distances in numbers, a white card, a second lamp and its ratio, shine on glasses, lamp safety."
+		},
+		"war-photography": {
+			"title": "War photography: history, disputes, ethics",
+			"desc": "War photography from 1855 on: what a picture can prove, which famous ones are disputed, the work of Colvin and Gellhorn, and what the law says."
+		},
+		"ukrainian-war-photographers": {
+			"title": "Ukrainian war photographers and their work",
+			"desc": "Evgeniy Maloletka and fifteen other Ukrainian war photographers: what each recorded, which awards are confirmed and where to see the pictures."
+		},
+		"objects-on-a-table": {
+			"term": "still life photography",
+			"title": "Still life photography: food, glass, metal",
+			"desc": "Still life photography in plain words: why metal shows the room, how to light clear glass, white on white, food from three angles and things for sale."
+		},
+		"landscape-and-weather": {
+			"term": "landscape photography",
+			"title": "Landscape photography: fog, rain and snow",
+			"desc": "Landscape photography in changing weather: where to stand, when to come, how to plan for fog, rain, rainbows and snow, and how to stay safe in a storm."
+		},
+		"buildings-and-rooms": {
+			"term": "architectural photography",
+			"title": "Architectural photography: fronts and rooms",
+			"desc": "Architectural photography in plain words: where to stand, light on a front, bright windows and mixed lamps in rooms, and when rights may matter."
+		},
+		"street-and-travel": {
+			"term": "street photography",
+			"title": "Street photography and travel: how to begin",
+			"desc": "Street photography and travel: waiting in one place or going along, asking or staying unnoticed, and showing a place beyond its best-known view."
+		},
+		"animals": {
+			"term": "animal photography",
+			"title": "Animal photography: pets, birds and distance",
+			"desc": "Animal photography at home and outdoors: how close to go, how low to hold the camera, signs of stress in birds, dogs and cats, and why nests stay secret."
+		},
+		"telling-what-happened": {
+			"term": "documentary photography",
+			"title": "Documentary photography: tell what happened",
+			"desc": "Documentary photography for a family event or a long record: wide, middle and near views, what a caption adds, and what to say about posed scenes."
+		},
+		"photographing-strangers": {
+			"title": "Photographing strangers: what the laws say",
+			"desc": "Photographing strangers in public: taking, publishing and advertising are separate questions. What law texts of eleven countries say, checked in late 2026."
+		},
+		"film-and-digital": {
+			"term": "film vs digital photography",
+			"title": "Film vs digital photography: how they differ",
+			"desc": "What film and digital photography share, where they part in colour, bright light, grain and price per photo, and what two studies measured."
+		},
+		"film-to-digital-and-back": {
+			"title": "From film to digital photography, and back",
+			"desc": "Going from film to digital, or back: which habits stay and which change. Bright skies, shadows, white balance, ISO, old lenses and airport scanners."
+		},
+		"how-film-works": {
+			"title": "How film works: crystals, colour, negatives",
+			"desc": "How photographic film works in plain words: silver crystals, the hidden picture, colour layers, why negatives are orange, and how slides differ."
+		},
+		"choosing-a-film": {
+			"term": "types of camera film",
+			"title": "Types of camera film: how to choose a roll",
+			"desc": "Colour negative, slide or black and white, daylight or lamp light, speed and size: what each choice fixes for the whole roll of film, and what it costs."
+		},
+		"film-speed": {
+			"title": "Film speed: ISO, ASA, DIN and pushing film",
+			"desc": "What the number on a film box means, how ISO, ASA and DIN fit together, and what pushing a film by developing it for longer costs in shadows and grain."
+		},
+		"first-roll": {
+			"term": "loading film",
+			"title": "Loading film in a 35mm camera, step by step",
+			"desc": "Loading film in a 35mm camera step by step: fix the leader, check that the film really moves, rewind it, and open the back without spoiling photos."
+		},
+		"light-without-preview": {
+			"term": "light meter for film",
+			"title": "Exposure on film: light table and old meter",
+			"desc": "How to measure light when there is no preview: Kodak's daylight table, the needle of an old light meter, and a second frame to be safe."
+		},
+		"old-camera-batteries": {
+			"term": "mercury battery replacement",
+			"title": "Mercury battery replacement for old cameras",
+			"desc": "What can replace the 1.35 volt PX625 mercury battery in an old camera: zinc-air, Wein cell, adapter or 1.5 volts, and what each one costs."
+		},
+		"automatic-film-cameras": {
+			"term": "point-and-shoot camera",
+			"title": "Point-and-shoot film camera: what you control",
+			"desc": "What a point-and-shoot film camera decides, what stays yours, how to lock the focus, and how far a small flash reaches at ISO 100 and ISO 400."
+		},
+		"scanning-negatives": {
+			"title": "Scanning negatives: lab, scanner or camera",
+			"desc": "Scanning negatives with a lab, a flatbed, a film scanner or a camera: how many pixels to ask for, what tests found, dust, and turning the colours back."
+		},
+		"how-a-sensor-works": {
+			"title": "How a camera sensor works: light and colour",
+			"desc": "How a camera sensor works in plain words: points that count light, tiny colour filters, the colours that are calculated, and why waves appear."
+		},
+		"bright-and-dark-on-film": {
+			"title": "Bright and dark on film and on a sensor",
+			"desc": "Why film fades gently into white while a sensor stops at a limit, what toe and shoulder mean, and why figures for dynamic range in stops disagree."
+		},
+		"film-and-sensor-sizes": {
+			"title": "Film and sensor sizes: 35 mm to medium format",
+			"desc": "What 35 mm, full frame, APS-C and medium format mean in millimetres, and why a larger negative or sensor shows fewer specks in the same print."
+		},
+		"keeping-film": {
+			"title": "Storing film: fridge, expiry date and airport",
+			"desc": "How cool to keep photographic film, how long to let it warm up after the fridge, what a passed date means and what airport CT scanners do to it."
+		},
+		"developing-film": {
+			"title": "Developing film: at a lab or at home",
+			"desc": "Developing film in plain words: C-41, E-6 and black and white, the steps at home, what a lab costs, and safety with chemicals and their waste."
+		},
+		"telling-film-from-digital": {
+			"title": "Telling film from digital: can people see it?",
+			"desc": "Can people see whether a photo is film or digital? What an online quiz, cinema audiences and a print test showed, and what nobody seems to have tested."
+		},
+		"what-a-camera-is": {
+			"title": "Types of cameras: what each one lets you do",
+			"desc": "Types of cameras in plain words: compact, mirror, mirrorless, phone, instant, action and box. What they share, what you look at and how much you can set."
+		},
+		"viewfinders": {
+			"title": "Viewfinder types: what each one shows or hides",
+			"desc": "A viewfinder can be a window, a mirror, ground glass or a screen. What each one shows, what it hides, and why the photo can differ from what you saw."
+		},
+		"camera-gadgets": {
+			"title": "Camera gadgets: toy, thermal and home-made",
+			"desc": "What is inside a small digital camera, playful cameras sold now, cameras people build themselves, and how a thermal printer makes a photo from dots."
+		},
+		"inside-a-lens": {
+			"title": "What the numbers on a camera lens mean",
+			"desc": "What is inside a camera lens, how to read the numbers for focal length, widest opening and filter size, and what the thin coating on the glass does."
+		},
+		"old-lenses-new-camera": {
+			"title": "Old lenses on a new camera: what fits and why",
+			"desc": "Why many film camera lenses fit a mirrorless camera with a plain adapter ring, why the view can get narrower, and facts about lenses with thorium glass."
+		},
+		"pinhole-camera": {
+			"title": "Pinhole camera: how to make one",
+			"desc": "How to make a pinhole camera from a box or tin: the steps, the size of the hole for each distance, how long to expose, and what it costs."
+		},
+		"months-in-one-picture": {
+			"title": "Solargraphy: the sun’s path in one picture",
+			"desc": "Solargraphy in plain words: how a can with a pinhole and photo paper records the sun for months, how to make one, and how to keep eyes and cameras safe."
+		},
+		"printed-and-kit-cameras": {
+			"title": "3D-printed cameras and camera kits",
+			"desc": "Film cameras you can print or build from a kit: what each one asks of you, how to keep light out of the body, and what the licences of free files allow."
+		},
+		"checking-a-used-camera": {
+			"title": "Checking a used camera, film or digital",
+			"desc": "How to check a used camera before you pay: body, lens, shutter, light seals, sensor dust and shutter count, for film and digital cameras."
+		},
+		"camera-care": {
+			"title": "Camera care: cleaning, damp and storage",
+			"desc": "How makers advise cleaning a camera body, lens and sensor, what to do when you come in from the cold, and how to store a camera for months."
+		},
+		"what-a-phone-does": {
+			"term": "computational photography",
+			"title": "Computational photography: what phones change",
+			"desc": "Computational photography in plain words: how a phone joins frames, adds blur, and changes faces, skies and the Moon, and what you can switch off."
+		},
+		"around-the-camera": {
+			"term": "camera accessories",
+			"title": "Camera accessories: tripod, card, strap, bag",
+			"desc": "How to set up a tripod so that it stands firmly, what V30, U3 and UHS-II mean on a memory card, and what is known about straps and bags."
+		},
+		"short-history": {
+			"title": "A short history of photography, with dates",
+			"desc": "A short history of photography from 1827 to the camera phone: what each step let people do, what was first shown, what was first sold and what is disputed."
+		},
+		"kinds-of-print": {
+			"title": "Types of photo prints: silver, dye, pigment",
+			"desc": "Types of photo prints in plain words: silver, dye, pigment and toner. How to recognise each one with a magnifier, and what light, damp and air do to it."
+		},
+		"getting-a-print": {
+			"term": "printing photos",
+			"title": "Printing photos: 300 ppi, trimming and tests",
+			"desc": "How large a photo can be printed, where 300 pixels per inch comes from, what a lab may cut off at the edges, and how a small test print is made."
+		},
+		"screen-and-print": {
+			"term": "prints darker than screen",
+			"title": "Why prints look darker than your screen",
+			"desc": "Why a photo looks different on paper: screen brightness in numbers, the light in the room, paper profiles and a preview of the print (soft proofing)."
+		},
+		"how-long-prints-last": {
+			"title": "How long do photo prints last? Light and damp",
+			"desc": "How long photo prints last depends on ink, paper, light, damp and air. How archives store them, and why tests give such different numbers of years."
+		},
+		"photo-paper": {
+			"title": "Photo paper: gloss, matt and baryta",
+			"desc": "Photo paper in plain words: what gloss and matt do to blacks and reflections, what baryta is, and why white paper with brighteners can turn yellower."
+		},
+		"first-darkroom-print": {
+			"title": "Darkroom print: your first one, step by step",
+			"desc": "How to make a first black and white darkroom print: test strip, developer, stop bath and fixer, contrast filters, dodging and burning, and safety."
+		},
+		"blueprints-and-photograms": {
+			"term": "cyanotype",
+			"title": "Cyanotype and photograms: printing with light",
+			"desc": "Cyanotype and photograms in plain words: how a blue print is made with sun and water, what brown and platinum prints are, and how to handle the chemicals."
+		},
+		"photobook-or-zine": {
+			"term": "how to make a photobook",
+			"title": "How to make a photobook or a zine",
+			"desc": "How to make a photobook or a zine: facing pages, what the fold hides, what the cut takes away, staples or glue, and why a proof copy is printed first."
+		},
+		"framing-and-hanging": {
+			"term": "framing a photo",
+			"title": "Framing a photo: mat, glass, light and height",
+			"desc": "Framing a photo step by step: what a mat and spacers do, why a print can stick to the glass, what light does behind it, and how high galleries hang."
+		},
+		"editions-and-signatures": {
+			"term": "limited edition print",
+			"title": "Limited edition print: what 2/20 and AP mean",
+			"desc": "What a limited edition print is: how to read 2/20 and AP, what vintage means, what a certificate holds, and what laws in three places say about it."
+		},
+		"reading-a-photo": {
+			"term": "photo analysis",
+			"title": "Photo analysis: how to read a photograph",
+			"desc": "Photo analysis in three questions: what is there, what may it mean, who made it and for whom. One photo read step by step, and a test of titles."
+		},
+		"making-a-series": {
+			"term": "photo series",
+			"title": "Photo series: how to plan, choose and order",
+			"desc": "A photo series is a small group of pictures seen together. How to plan it, choose with a contact sheet and set an order, and what studies found."
+		},
+		"breaking-the-rules": {
+			"title": "Breaking the rules of photography: 7 examples",
+			"desc": "Seven known photographers who broke the rules of photography: which rule, in which picture and what for, with links to the works and their sources."
+		},
+		"keeping-your-photos": {
+			"term": "photo backup",
+			"title": "Photo backup: how to sort and keep photos",
+			"desc": "A photo backup is a second copy that survives a loss. How to sort photos, the 3-2-1 rule for copies, and how to store negatives and old film."
+		},
+		"who-owns-a-photo": {
+			"term": "photo copyright",
+			"title": "Photo copyright: who owns a photo",
+			"desc": "Photo copyright in plain words: who holds the rights, how long they last in four countries, and what the six Creative Commons licences allow."
+		},
+		"real-edited-or-generated": {
+			"term": "AI-generated image",
+			"title": "AI-generated image, edit or real photo?",
+			"desc": "AI-generated image or real photo? What news and contest rules allow, what a file can prove, what EU law asks, and how often people guess right."
+		},
+		"learning-to-see": {
+			"term": "the art of seeing",
+			"title": "The art of seeing: exercises for noticing",
+			"desc": "The art of seeing in photography is noticing before you press the button. Small exercises with and without a camera, and what studies on memory found."
+		},
+		"working-with-a-limit": {
+			"title": "Working with a limit in photography",
+			"desc": "A roll of 24 or 36 frames, one lens or no screen: what each limit changes while you photograph, what it costs, and what studies say about memory."
+		},
+		"talking-about-photos": {
+			"term": "photo critique",
+			"title": "Photo critique: how to ask and how to answer",
+			"desc": "Photo critique without marks: questions that bring useful answers, a talk in four steps, and what studies on comments, grades and advice found."
+		},
+		"photos-for-everyone": {
+			"term": "alt text and colour blindness",
+			"title": "Alt text and colour blindness in photos",
+			"desc": "Alt text and colour blindness for photographers: check colours by their lightness, and write one useful sentence for someone who cannot see the picture."
+		},
+		"books-about-photography": {
+			"title": "Photography books: a short choice by subject",
+			"desc": "Photography books in seven subjects, from first steps to law. What each covers, and which can be read in Ukrainian or for free. The order is no ranking."
 		}
 	}
 }

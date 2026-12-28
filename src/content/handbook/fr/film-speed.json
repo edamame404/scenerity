@@ -1,0 +1,14 @@
+{
+	"_source": "9935362dcb77",
+	"title": "Sensibilité d’une pellicule",
+	"summary": "Le nombre sur la boîte dit de combien de lumière une pellicule a besoin. On peut régler l’appareil sur un nombre plus élevé et développer la pellicule plus longtemps, ce qui coûte des détails dans les ombres.",
+	"figures.night.caption": "Une église éclairée la nuit par des projecteurs, sur Kodak Portra 800. Les colonnes éclairées se voient nettement, les statues sont presque d’un blanc uni, et une grande partie du reste est proche du noir. Un nombre plus élevé demande moins de lumière, mais une scène sombre peut quand même dépasser ce que la pellicule enregistre.",
+	"figures.skies.items.0.label": "Pellicule moins sensible",
+	"figures.skies.items.0.note": "Kodak Portra 160.",
+	"figures.skies.items.0.alt": "Un petit morceau de ciel pâle et brumeux, agrandi. De fins points se devinent.",
+	"figures.skies.items.1.label": "Pellicule plus sensible",
+	"figures.skies.items.1.note": "Kodak Portra 800.",
+	"figures.skies.items.1.alt": "Un petit morceau de ciel bleu avec de légers nuages, agrandi. Les petits points se voient facilement, surtout dans le bleu plus sombre.",
+	"figures.skies.edit": "un morceau de ciel a été découpé dans chacune des deux photos, 16 % de la largeur et de la hauteur.",
+	"figures.skies.caption": "Le ciel de deux photos sur pellicule 35 mm. Les petits points sont plus marqués dans la seconde. La pellicule n’est qu’une raison possible, car la lumière, la luminosité du ciel et peut-être la numérisation diffèrent aussi."
+}

@@ -1,0 +1,19 @@
+{
+	"_source": "304c4124322c",
+	"title": "Scansione dei negativi",
+	"summary": "Un laboratorio, uno scanner piano, uno scanner per pellicola o una fotocamera possono trasformare la pellicola in file. Il numero sulla scatola dello scanner promette più dettagli di quanti le prove ne abbiano trovati nel file.",
+	"figures.detail.items.0.label": "Un pezzo della foto",
+	"figures.detail.items.0.alt": "File di fiori all’uncinetto, ritagliate dalla foto. Si vedono i bordi dei petali e i puntini fini della grana.",
+	"figures.detail.items.1.label": "Stessi pixel",
+	"figures.detail.items.1.alt": "Gli stessi fiori, sfocati. I colori restano, ma i bordi dei petali sono sfumati e la grana è sparita.",
+	"figures.detail.edit": "le due immagini sono lo stesso pezzo ritagliato dalla foto, e la seconda è stata sfocata.",
+	"figures.detail.caption": "Un’imitazione. Le due immagini hanno lo stesso numero di pixel. Qui non sono stati confrontati scanner.",
+	"figures.finish.steps.0.label": "Come sul sito",
+	"figures.finish.steps.0.alt": "File di fiori all’uncinetto appese davanti a un arco di pietra consumata, con fiori rossi e un cielo azzurro chiaro in alto.",
+	"figures.finish.steps.1.label": "Più chiara e più calda",
+	"figures.finish.steps.1.alt": "Lo stesso arco, più chiaro e più arancione. L’azzurro del cielo è quasi scomparso.",
+	"figures.finish.steps.2.label": "Più fredda",
+	"figures.finish.steps.2.alt": "Lo stesso arco, con la pietra più bianca e ombre più profonde sotto l’arco. Il cielo è di un azzurro più chiaro e leggermente più verde.",
+	"figures.finish.edit": "nel file pubblicato sono stati cambiati la chiarezza, il calore dei colori e il contrasto.",
+	"figures.finish.caption": "Una foto su pellicola negativa a colori. Le altre due versioni imitano decisioni diverse prese dopo una scansione. Per farle il negativo non è stato scansionato di nuovo."
+}

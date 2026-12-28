@@ -1,0 +1,14 @@
+{
+	"_source": "8f7efc947d79",
+	"title": "Wie ein Kamerasensor funktioniert",
+	"summary": "Ein Sensor misst Licht an Millionen von Punkten und kann von sich aus keine Farbe sehen. Winzige Filter und eine Berechnung bringen sie hinzu.",
+	"figures.grey.before.label": "Mit Farbe",
+	"figures.grey.before.alt": "Eine Reihe roter Kaktusfeigen am Rand eines grünen Kaktusblatts. Eine Markierung liegt auf einer Frucht im linken Teil der Reihe, die andere auf dem grünen Blatt darunter.",
+	"figures.grey.after.label": "Nur Helligkeit",
+	"figures.grey.after.alt": "Derselbe Ausschnitt in Grautönen. An den beiden Markierungen haben die Frucht und das Blatt fast dasselbe dunkle Grau.",
+	"figures.grey.edit": "ein Stück wurde ausgeschnitten, und in der zweiten Fassung wurde die Farbe entfernt.",
+	"figures.grey.caption": "Eine Nachahmung von Licht ohne Farbe, aus dem fertigen Foto gemacht. An den beiden Markierungen hat die rote Frucht eine Helligkeit von 38 auf einer Skala bis 100 und das grüne Blatt von 37. Ein Sensor ohne Filter würde etwas andere Grautöne liefern.",
+	"figures.mosaic.alt": "Eine rote Frucht auf einem grünen Kaktusblatt unter einem Raster aus sechs mal sechs Quadraten. Kreise markieren jedes zweite Quadrat in jeder zweiten Reihe, insgesamt neun.",
+	"figures.mosaic.edit": "ein kleines Stück wurde ausgeschnitten und wird vergrößert gezeigt.",
+	"figures.mosaic.caption": "Eine Zeichnung des üblichen Musters mit Quadraten, die viel größer sind als die wirklichen. Die neun Kreise stehen für rote Filter. Von den übrigen Quadraten wären 18 grün und 9 blau. Dieses Foto stammt aus einer Fujifilm X-T3, deren eigenes Muster anders ist."
+}

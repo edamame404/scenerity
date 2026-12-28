@@ -1,0 +1,46 @@
+title: { en: "Photo paper: gloss, matt, baryta and white", uk: "Фотопапір: глянець, мат, барит і білизна" }
+summary:
+  en: What the surface of the paper does to blacks and reflections, what baryta is, and why some white papers turn yellower with time.
+  uk: Як поверхня паперу впливає на чорне й відблиски, що таке барит і чому деякі білі папери з часом жовтіють.
+cover: day-in-bratislava/20-cd
+related: [kinds-of-print, screen-and-print, how-long-prints-last, getting-a-print, first-darkroom-print, export]
+figures:
+  shine:
+    kind: photo
+    image: day-in-bratislava/20-cd
+    caption:
+      en: Paper under glass, a sheet of small drawings and the booklet of a music disc. The pale, blurred streaks along the lower edge look like a reflection in the glass. How much the paper itself shines cannot be told from here.
+      uk: Папір під склом, аркуш із маленькими малюнками і буклет музичного диска. Світлі розмиті смуги вздовж нижнього краю схожі на відблиск у склі. Наскільки блищить сам папір, звідси не видно.
+  gloss:
+    kind: photo
+    image: day-in-bratislava/04-embrace
+    caption:
+      en: A thing that is not paper shows the same difference. The glossy sculpture returns the light in small bright spots, and the wall behind it spreads the light evenly.
+      uk: Ту саму різницю видно і не на папері. Глянцева скульптура повертає світло маленькими яскравими плямами, а стіна позаду розсіює його рівномірно.
+  wave:
+    kind: steps
+    steps:
+      - image: cote-d-azur/15-wave-rocks
+        label: { en: As published, uk: Як на сайті }
+        alt: { en: "A wave breaks into white foam against a dark rock, black and white. The gaps in the rock are close to black, the foam is close to white.", uk: "Хвиля розбивається білою піною об темну скелю, чорно-біле фото. Заглибини в скелі майже чорні, піна майже біла." }
+      - image: "edit:photo-paper/lighter-black"
+        label: { en: Lighter black, uk: Світліше чорне }
+        alt: { en: "The same wave. The darkest gaps in the rock are now dark grey, and the foam is as white as before.", uk: "Та сама хвиля. Найтемніші заглибини в скелі тепер темно-сірі, а піна така ж біла, як була." }
+      - image: "edit:photo-paper/yellower-white"
+        label: { en: Yellower white, uk: Жовтіше біле }
+        alt: { en: "The same wave with a yellowish tone. The foam is cream, and the grey of the rock and the water is slightly brown.", uk: "Та сама хвиля з жовтуватим відтінком. Піна кремова, а сірий колір скелі й води трохи коричневий." }
+    edit: { en: "in one version the dark tones were made lighter, in the other the whole picture was shifted towards yellow and made slightly darker.", uk: "в одному варіанті темні тони зроблено світлішими, в іншому все зображення зсунуто до жовтого й трохи затемнено." }
+    caption:
+      en: An imitation of two things paper can do, a weaker black and a white that has yellowed. The strength was chosen by eye. No print was measured for it.
+      uk: Імітація двох властивостей паперу, слабшого чорного і пожовклого білого. Силу змін підібрано на око. Відбитків для неї не вимірювали.
+sources:
+  - { name: "Canon: kinds of photo paper (maker's manual)", url: "https://ij.manual.canon/ij/webmanual/ProfessionalPrintLayout/All/1.2/EN/DPPG/dppg_f-03.html" }
+  - { name: "PermaJet: matt and gloss inkjet paper (sells paper)", url: "https://www.permajet.com/?p=170559" }
+  - { name: "Epson: matte black and photo black ink", url: "https://epson.com/faq/SPT_SP9880K3~faq-103064" }
+  - { name: "University of Illinois, PSAP: baryta and resin-coated paper", url: "https://psap.library.illinois.edu/format-id-guide/photoprint" }
+  - { name: "NEDCC leaflet 5.4, revised 2019: inkjet papers and their coatings", url: "https://nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.4-creating-long-lasting-inkjet-prints" }
+  - { name: "Hahnemühle: Photo Rag Matt Baryta (maker's page)", url: "https://www.hahnemuehle.com/en/digital-papers/hahnemuehle-photo/p/Product/show/37/1319.html" }
+  - { name: "Image Permanence Institute: why prints turn yellow", url: "https://www.rit.edu/ipi/dp3/yellowing" }
+  - { name: "Connors-Rowe, Whitmore and Morris, 2007: brighteners in black and white papers, abstract", url: "https://resources.culturalheritage.org/pmgtopics/2007-volume-twelve/12_04_Connors-Rowe.html" }
+  - { name: "Aardenburg Imaging: yellowing of papers with brighteners", url: "https://www.aardenburg-imaging.com/tracking-lilis/" }
+  - { name: "Silvia and others, 2021: glossy and matt photos", url: "https://www.mdpi.com/2076-328X/11/4/44" }

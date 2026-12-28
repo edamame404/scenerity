@@ -1,0 +1,18 @@
+{
+	"_source": "d5ff5fdff64b",
+	"title": "胶片和传感器尺寸",
+	"summary": "35mm、中画幅、全画幅和 APS-C 是什么意思，以及为什么印成同样大小的照片时，底片越大，颗粒越不明显。",
+	"figures.sensor.alt": "蓝天下斗兽场外墙的上面几层，由砖和浅色石头砌成。中间的方框约占宽度和高度的三分之二。左边大部分天空和下方一排拱门都在框外。",
+	"figures.sensor.caption": "用 35mm 胶片和 50mm 镜头拍摄。方框是计算出来的。它表示从同一个位置、用同一支镜头，23.5 × 15.6mm 的 APS-C 传感器会拍到的范围，前提是网站上的照片就是整格胶片。",
+	"figures.enlarged.steps.0.label": "整格画面",
+	"figures.enlarged.steps.0.note": "36 × 24mm 的胶片。",
+	"figures.enlarged.steps.0.alt": "一盏带金色装饰的黑色路灯，旁边是浅色的柱子，后面有一座楼，背景是有薄云的蓝天。天空看起来几乎是平滑的。",
+	"figures.enlarged.steps.1.label": "一半宽",
+	"figures.enlarged.steps.1.note": "18 × 12mm。",
+	"figures.enlarged.steps.1.alt": "路灯的大部分、楼的一条边和右边的天空，放大到两倍。天空里能看到细小的斑点。",
+	"figures.enlarged.steps.2.label": "四分之一宽",
+	"figures.enlarged.steps.2.note": "9 × 6mm。",
+	"figures.enlarged.steps.2.alt": "路灯的右边缘和天空，放大到四倍。天空和玻璃上布满斑点，边缘也更柔和。",
+	"figures.enlarged.edit": "裁出局部，放大显示。",
+	"figures.enlarged.caption": "用 Kodak Portra 800 拍的一张照片。同样大的画面用到的胶片越少，每个斑点看起来就越大。毫米数的前提是网站上的照片就是整格画面。扫描也会影响斑点的样子。"
+}

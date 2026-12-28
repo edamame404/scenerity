@@ -1,0 +1,25 @@
+title: { en: "Working with a limit: few frames, one lens", uk: "Робота з обмеженням: мало кадрів, один об’єктив" }
+summary:
+  en: What a roll of 36 frames, a single focal length or a dark screen changes while you photograph, and what studies say about photos and memory.
+  uk: Що змінюють під час зйомки котушка на 36 кадрів, одна фокусна відстань чи вимкнений екран і що кажуть дослідження про фото й пам’ять.
+cover: vienna/02-steel-petals
+related: [learning-to-see, burst-and-timer, distance-and-focal-length, light-without-preview, making-a-series, film-and-digital, camera-height]
+figures:
+  one-lens:
+    kind: pair
+    items:
+      - image: vienna/02-steel-petals
+        label: { en: Looking up outdoors, uk: Погляд угору надворі }
+      - image: vienna/03-stucco-ceiling
+        label: { en: Looking up indoors, uk: Погляд угору в приміщенні }
+    caption:
+      en: Both were taken with the Olympus O-Product, whose one built-in 35 mm lens does not zoom. How many frames were taken of each is not recorded.
+      uk: Обидва знято камерою Olympus O-Product з одним вбудованим об’єктивом 35 мм без зуму. Скільки кадрів зробили в кожному місці, не записано.
+sources:
+  - { name: "Ilford HP5 Plus: technical sheet, older edition (roll lengths)", url: "https://mail.kennethleegallery.com/pdf/HP5Plus.pdf" }
+  - { name: "Olympus O-Product, instructions (scan of the maker's booklet)", url: "https://cameramanuals.org/olympus_pdf/olympus_o_product.pdf" }
+  - { name: "Niforatos and others, 2017: limited, unlimited and automatic picture taking (summary read)", url: "https://doi.org/10.1145/3090086" }
+  - { name: "Barasch and others, 2017: free photo taking and memory", url: "https://faculty.wharton.upenn.edu/wp-content/uploads/2017/02/Barasch-Diehl-Silverman-Zauberman-Photographic-Memory-Psych-Science.pdf" }
+  - { name: "Henkel, 2013: photographing museum objects, report by the Association for Psychological Science", url: "https://www.psychologicalscience.org/news/releases/no-pictures-please-taking-photos-may-impede-memory-of-museum-tour.html" }
+  - { name: "Soares and Storm, 2022: one photo, five photos and memory", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9296013" }
+  - { name: "Acar and others, 2019: review of limits and creativity (summary read)", url: "https://doi.org/10.1177/0149206318805832" }

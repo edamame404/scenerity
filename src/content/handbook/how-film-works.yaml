@@ -1,0 +1,41 @@
+title: { en: How film works, uk: Як працює фотоплівка }
+summary:
+  en: Light leaves a hidden picture in tiny silver crystals, and chemicals make it visible. Colour comes from three kinds of layer, and the result is a negative or a slide.
+  uk: Світло лишає прихований знімок у крихітних кристалах срібла, а хімія робить його видимим. Колір дають шари трьох видів, а виходить негатив або слайд.
+cover: cote-d-azur/10-cafe-table
+related: [film-and-digital, choosing-a-film, film-speed, scanning-negatives, black-and-white, noise-reduction-and-grain]
+figures:
+  grain:
+    kind: pair
+    items:
+      - image: cote-d-azur/10-cafe-table
+        draw: [{ box: [0.05, 0.03, 0.25, 0.1117] }]
+        label: { en: As published, uk: Як на сайті }
+        alt: { en: "A small white cafe table and folding chairs in a sunlit stepped lane, black and white. A box marks a piece of wall with branches at the upper left.", uk: "Білий столик кафе і складані стільці на сонячній вуличці зі сходами, чорно-біле фото. Рамка позначає шматок стіни з гілками вгорі ліворуч." }
+      - image: edit:how-film-works/wall-and-branches
+        label: { en: The piece in the box, uk: Шматок у рамці }
+        alt: { en: "The marked piece enlarged. Fine grey specks cover the pale wall behind the thin branches and the drainpipes.", uk: "Позначений шматок, збільшено. Світлу стіну за тонкими гілками й водостічними трубами вкривають дрібні сірі цятки." }
+    edit: { en: "a small piece was cut out and is shown larger.", uk: "вирізано маленький шматок, його показано більшим." }
+    caption:
+      en: Black and white film. The specks on the wall are grain, as far as this file shows it. One crystal is far too small to see here.
+      uk: Чорно-біла плівка. Цятки на стіні є зерном, наскільки його передає цей файл. Окремий кристал надто малий, щоб побачити його тут.
+  films:
+    kind: pair
+    items:
+      - image: vienna/36-duck-reflections
+        label: { en: Black and white negative film, uk: Чорно-біла негативна плівка }
+        note: { en: "On the negative, silver forms the picture.", uk: "На негативі зображення складається зі срібла." }
+      - image: vienna/04-swan
+        label: { en: Colour negative film, uk: Кольорова негативна плівка }
+        note: { en: "On the negative, dyes in three kinds of layer form it.", uk: "На негативі його утворюють барвники у шарах трьох видів." }
+    caption:
+      en: Two water birds on two films. Both photos are shown as positives, with light and dark the right way round. The negatives themselves are not shown.
+      uk: Два водоплавні птахи на двох плівках. Обидва фото показано як позитиви, зі світлим і темним на своїх місцях. Самих негативів тут немає.
+sources:
+  - { name: "Eastman Kodak: The Essential Reference Guide for Filmmakers", url: "https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf" }
+  - { name: "Tadaaki Tani, Physics of the photographic latent image, Physics Today, 1989", url: "https://aip.brightspotcdn.com/PTO.v42.i9.36_1.online.pdf" }
+  - { name: "Brian Pritchard: masking in colour negatives", url: "https://brianpritchard.com/wp/?p=6105" }
+  - { name: "Kodak Professional Portra 400, technical data, 2025", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf" }
+  - { name: "Kodak Professional Ektachrome E100, technical data, 2018", url: "https://cdn.shopify.com/s/files/1/0339/5113/files/e4000_ektachrome_100.pdf" }
+  - { name: "E-6 process, Wikipedia", url: "https://en.wikipedia.org/wiki/E-6_process" }
+  - { name: "Image Permanence Institute: Media Storage Quick Reference", url: "https://s3.cad.rit.edu/ipi-assets/publications/msqr.pdf" }

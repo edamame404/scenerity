@@ -34,6 +34,26 @@
 		"editing": {
 			"title": "La retouche, étape par étape",
 			"summary": "Ce que chaque étape de retouche change dans une photo terminée, et ce qu’elle coûte. Chaque exemple est une retouche faite pour l’article."
+		},
+		"subjects": {
+			"title": "Personnes et sujets",
+			"summary": "Ce qui change quand une personne, un objet ou un lieu se trouve devant l’appareil."
+		},
+		"film": {
+			"title": "Argentique et numérique",
+			"summary": "Ce que la pellicule et le capteur ont en commun, ce qui les sépare, et comment travailler avec une pellicule."
+		},
+		"cameras": {
+			"title": "Appareils photo",
+			"summary": "De quoi un appareil photo est fait, quelles sortes existent, comment on regarde à travers et comment des gens construisent le leur."
+		},
+		"prints": {
+			"title": "Tirages",
+			"summary": "Comment une photo arrive sur le papier, pourquoi elle y paraît différente et combien de temps elle dure."
+		},
+		"looking": {
+			"title": "Regarder, choisir et conserver",
+			"summary": "Comment lire des photos, choisir parmi elles, les garder en sécurité et les partager."
 		}
 	},
 	"related": "Sujets liés",
@@ -47,7 +67,8 @@
 		"geometry": "Géométrie",
 		"light": "Lumière",
 		"editing": "Retouche",
-		"file": "Fichier"
+		"file": "Fichier",
+		"guide": "Guide"
 	},
 	"lines": "Afficher les lignes",
 	"before": "Avant",

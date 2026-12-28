@@ -1,0 +1,11 @@
+{
+	"_source": "8551e49d717c",
+	"title": "Pomiar światła bez podglądu",
+	"summary": "Aparat na kliszę nie pokazuje obrazu po zrobieniu zdjęcia. Ten artykuł objaśnia tabelę światła z karty danych kliszy, wskazówkę starego światłomierza i drugą klatkę zrobioną na wszelki wypadek.",
+	"figures.shadows.items.0.label": "Wyraźne cienie",
+	"figures.shadows.items.0.note": "Kamienie rzucają ciemne cienie z ostrymi krawędziami.",
+	"figures.shadows.items.1.label": "Bez wyraźnych cieni",
+	"figures.shadows.items.1.note": "Gałęzie przed ścianą nie rzucają na nią widocznego cienia.",
+	"figures.shadows.caption": "Dwa zdjęcia na kliszy Kodak Portra 400. W tabeli Kodaka dla tej kliszy światło po lewej pasuje do wiersza o słońcu z wyraźnymi cieniami, a światło po prawej do jednego z wierszy o pochmurnym niebie lub otwartym cieniu. Nie zapisano, jak zmierzono światło do tych zdjęć.",
+	"figures.bright-centre.caption": "Środek tego zdjęcia leży na jasnej wodzie, a wokół niej jest ciemniejszy kamień. Światłomierz, w którym najbardziej liczy się środek, uwzględnia tu głównie wodę. Skierowany na kamień domagałby się więcej światła."
+}

@@ -8,6 +8,7 @@ import sizes from '../data/photo-sizes.json';
 import samples from '../data/handbook-samples.json';
 import settings from '../data/handbook-settings.json';
 import shotFiles from '../data/handbook-shots.json';
+import works from '../data/handbook-works.json';
 import shotWords from '../../scripts/handbook/shots.json';
 import { LANGS, type Lang } from '../i18n';
 import { photoWords } from '../album-words';
@@ -75,6 +76,7 @@ const marked = (path: string) => {
 };
 
 /** A picture of the handbook: 'album/file' is a photo of the site, 'edit:<name>' a sample made by scripts/handbook/make_samples.py,
+ *  'work:<name>' a work by somebody else that is free to show, with its credit in src/data/handbook-works.json,
  *  'shot:<name>' a camera file that is in no album, made by make_shots.py. `photo` is the photo behind it: 'album/file' or 'shot:<name>'. */
 export function picture(ref: string) {
 	if (ref.startsWith('edit:')) {
@@ -85,6 +87,10 @@ export function picture(ref: string) {
 	if (ref.startsWith('shot:')) {
 		const name = ref.slice(5), [w, h] = shotOf(ref).size, src = `/photos/handbook/shots/${name}`;
 		return { src: marked(`${src}-tile.webp`), srcset: `${marked(`${src}-tile.webp`)} ${Math.min(900, w)}w, ${marked(`${src}-full.webp`)} ${w}w`, w, h, photo: ref, edit: false };
+	}
+	if (ref.startsWith('work:')) {
+		const [w, h] = workOf(ref).size, src = `/photos/handbook/works/${ref.slice(5)}`;
+		return { src: marked(`${src}-tile.webp`), srcset: `${marked(`${src}-tile.webp`)} 900w, ${marked(`${src}-full.webp`)} ${w}w`, w, h, photo: ref, edit: false };
 	}
 	const d = (sizes as Record<string, number[]>)[ref];
 	if (!d) throw new Error(`Handbook: no photo "${ref}" on the site`);
@@ -99,9 +105,16 @@ export function shotOf(ref: string) {
 	if (!made || !own) throw new Error(`Handbook: no shot "${name}". Add it to scripts/handbook/shots.json and run make_shots.py`);
 	return { ...made, alt: { ...Object.fromEntries(OWN.map((l) => [l, files[`${l}/shots`]?.[name] ?? own.alt.en])), ...own.alt } as Said };
 }
+/** A work by somebody else: who made it, when, who keeps it and on what terms. */
+export function workOf(ref: string) {
+	const work = (works as Record<string, { size: number[]; by: string; title: string; year: number; credit: string; licence: string; url: string }>)[ref.slice(5)];
+	if (!work) throw new Error(`Handbook: no work "${ref.slice(5)}" in src/data/handbook-works.json`);
+	return work;
+}
 /** What a photo of an album or a shot shows, in one language. */
 export async function altOf(photo: string, lang: Lang) {
 	if (photo.startsWith('shot:')) return shotOf(photo).alt[lang];
+	if (photo.startsWith('work:')) throw new Error(`Handbook: "${photo}" needs its own alt in the figure`);
 	const [album, file] = photo.split('/');
 	const own = (await getEntry('series', album))?.data.photos.find((x) => x.file === file);
 	if (!own) throw new Error(`Handbook: "${photo}" is in no album of the site`);

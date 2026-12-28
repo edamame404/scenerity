@@ -1,0 +1,66 @@
+title: { en: "Viewfinder: looking through the camera", uk: "Видошукач: погляд крізь камеру" }
+summary:
+  en: A separate window, a mirror, a sheet of ground glass and a small screen each show the scene in their own way. Each can also hide something that the photo will have.
+  uk: Окреме віконце, дзеркало, матове скло й маленький екран показують сцену кожне по-своєму. І кожне може сховати щось, що буде на фото.
+cover: vienna/22-gallery-mirror
+related: [what-a-camera-is, manual-focus, aperture, close-up, edges, exposure-compensation, focus-areas]
+figures:
+  openings:
+    kind: photo
+    image: "edit:viewfinders/two-openings"
+    alt: { en: "A small metal camera from above, lying on an open book, with a paler picture of the same camera behind it. One box marks a dark round window, a second one just below marks the pale disc over the lens.", uk: "Маленька металева камера згори, на розкритій книзі, за нею блідіше зображення такої самої камери. Одна рамка позначає темне кругле віконце, друга просто під ним позначає світлий диск над об’єктивом." }
+    draw: [{ box: [0.398, 0.295, 0.139, 0.17] }, { box: [0.355, 0.468, 0.126, 0.162] }]
+    edit: { en: "the part with the camera was cut out and enlarged.", uk: "вирізано й збільшено частину з камерою." }
+    caption:
+      en: An Olympus O-Product. The upper box marks the window for the eye, the lower one the lens behind its closed cover. The two see the scene from slightly different places. The photo is a double exposure, and the second camera at the top comes from a page of the book.
+      uk: Olympus O-Product. Верхня рамка позначає віконце для ока, нижня об’єктив за закритою кришкою. Вони бачать сцену з трохи різних місць. Фото є подвійною експозицією, друга камера вгорі зі сторінки книги.
+  coverage:
+    kind: steps
+    steps:
+      - label: { en: The photo, uk: Фото }
+        image: lviv/06-latin-lintel
+        alt: { en: "Carved stonework around a small barred window on an orange wall. The house number 28 is in the lower right corner, close to the edge.", uk: "Різьблене кам’яне обрамлення маленького заґратованого вікна на помаранчевій стіні. У нижньому правому куті, близько до краю, номер будинку 28." }
+        note: { en: "The whole published photo, with both digits of the house number.", uk: "Усе опубліковане фото, видно обидві цифри номера." }
+      - label: { en: "84 percent", uk: "84 відсотки" }
+        image: lviv/06-latin-lintel
+        alt: { en: "The same photo with a narrow border shaded on all sides. The 2 of the house number is inside, the 8 is in the shaded border.", uk: "Те саме фото з вузькою затемненою смугою з усіх боків. Двійка з номера будинку всередині, вісімка в затемненій смузі." }
+        draw: [{ window: [0.0417, 0.0417, 0.9165, 0.9165] }]
+        note: { en: "The 8 falls into the shaded border.", uk: "Вісімка потрапляє в затемнену смугу." }
+    caption:
+      en: Taken with a Canon Prima Mini II, whose finder shows 84 percent of the picture. The border is a drawing made for this article. It assumes that the 84 percent are a share of the area and lie in the middle, and that the published photo shows the full frame.
+      uk: Знято камерою Canon Prima Mini II, видошукач якої показує 84 відсотки знімка. Смугу намальовано для цієї статті. Тут припущено, що 84 відсотки є часткою площі й лежать посередині, а опубліковане фото показує весь кадр.
+  mirror:
+    kind: photo
+    image: vienna/22-gallery-mirror
+    caption:
+      en: The photographer in a gallery window, with the Olympus OM-1n at her eye. Its mirror was up while the film recorded this, so the finder was dark at that moment.
+      uk: Фотографка у вікні галереї з Olympus OM-1n біля ока. Поки плівка записувала цей кадр, дзеркало було підняте, тож у видошукачі тоді було темно.
+  glass:
+    kind: steps
+    steps:
+      - label: { en: The scene, uk: Сцена }
+        image: "edit:viewfinders/courtyard-square"
+        alt: { en: "An old courtyard, cut to a square. A green church tower stands above the walls, and bare branches reach in from the upper left.", uk: "Старе подвір’я, обрізане до квадрата. Над стінами видно зелену церковну вежу, а зліва вгорі тягнуться голі гілки." }
+        note: { en: "The branches are at the upper left.", uk: "Гілки вгорі ліворуч." }
+      - label: { en: On ground glass, uk: На матовому склі }
+        image: "edit:viewfinders/courtyard-half-turn"
+        alt: { en: "The same square turned by half a circle. The tower hangs down, the sky is at the bottom, and the branches are at the lower right.", uk: "Той самий квадрат, повернутий на пів оберту. Вежа звисає вниз, небо внизу, а гілки внизу праворуч." }
+        note: { en: "Up is down and left is right. The branches are now at the lower right.", uk: "Верх став низом, а ліве правим. Гілки тепер унизу праворуч." }
+    edit: { en: "a square was cut out of the photo, and in the second step it was turned by half a circle.", uk: "з фото вирізано квадрат, а на другому кроці його повернуто на пів оберту." }
+    caption:
+      en: An imitation of the view on ground glass. A real one is often dim as well. This photo was taken with a compact camera.
+      uk: Імітація зображення на матовому склі. Справжнє часто ще й тьмяне. Це фото знято компактною камерою.
+sources:
+  - { name: "Viewfinder, Wikipedia", url: "https://en.wikipedia.org/wiki/Viewfinder" }
+  - { name: "Rangefinder camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Rangefinder_camera" }
+  - { name: "35mmc: what a rangefinder camera is", url: "https://www.35mmc.com/18/03/2018/rangefinder-camera/" }
+  - { name: "Canon Camera Museum: Prima Mini II", url: "https://global.canon/en/c-museum/product/film187.html" }
+  - { name: "Fujifilm: instax mini 12 specifications", url: "https://instax.com/mini_12/en/spec/" }
+  - { name: "Olympus O-Product manual (scan)", url: "https://cameramanuals.org/olympus_pdf/olympus_o_product.pdf" }
+  - { name: "Olympus OM-1 manual (scan)", url: "https://cameramanuals.org/olympus_pdf/olympus_om-1.pdf" }
+  - { name: "Single-lens reflex camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Single-lens_reflex_camera" }
+  - { name: "View camera, Wikipedia", url: "https://en.wikipedia.org/wiki/View_camera" }
+  - { name: "Waist-level finder, Wikipedia", url: "https://en.wikipedia.org/wiki/Waist-level_finder" }
+  - { name: "Electronic viewfinder, Wikipedia", url: "https://en.wikipedia.org/wiki/Electronic_viewfinder" }
+  - { name: "Fujifilm: X-T3", url: "https://www.fujifilm-x.com/en-nz/products/cameras/x-t3/" }
+  - { name: "Fujifilm X-T3 manual: screen settings", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_setup/screen_set-up/index.html" }

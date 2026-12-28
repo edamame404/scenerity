@@ -6,7 +6,7 @@
 	},
 	"handbook": {
 		"title": "Podręcznik fotografii: aparat, światło, kadr",
-		"desc": "Podręcznik fotografii w 87 krótkich artykułach ze zdjęciami: kompozycja, światło, ustawienia aparatu, kolor i obróbka, a także wyniki badań.",
+		"desc": "Podręcznik fotografii w 149 krótkich artykułach ze zdjęciami: kompozycja, światło, ustawienia aparatu, kolor i obróbka, a także wyniki badań.",
 		"h1": "Podręcznik fotografii"
 	},
 	"articles": {
@@ -192,6 +192,10 @@
 		"hard-and-soft-light": {
 			"title": "Światło miękkie i twarde w fotografii: cienie",
 			"desc": "Małe źródło światła daje twarde cienie, a duże miękkie. Od czego zależy krawędź cienia i jak zmiękczyć światło zasłoną, chmurą lub białą ścianą."
+		},
+		"shadows": {
+			"title": "Cienie w fotografii: krawędź, długość, kolor",
+			"desc": "Cienie w fotografii: skąd ich blada granica, czemu na dworze są niebieskawe, jak długie się robią i jak rozjaśnić cień albo pozwolić mu sczernieć."
 		},
 		"time-of-day": {
 			"title": "Złota i niebieska godzina w fotografii",
@@ -413,6 +417,280 @@
 			"title": "Eksport zdjęć do internetu i do druku",
 			"desc": "Rozmiar w pikselach, jakość JPEG i typ pliku przy eksporcie zdjęć. Jak duża odbitka wychodzi przy 300 i 150 ppi i dlaczego wydruk bywa za ciemny.",
 			"term": "eksport zdjęć"
+		},
+		"photographing-a-person": {
+			"term": "fotografia portretowa",
+			"title": "Fotografia portretowa: odległość, okno, grupa",
+			"desc": "Fotografia portretowa bez studia: dlaczego twarz zmienia się z odległością, jak pada światło z okna, jak pracować z drugą osobą i co wykazały badania."
+		},
+		"light-you-set-up": {
+			"term": "oświetlenie studyjne",
+			"title": "Oświetlenie studyjne: jedna lampa albo okno",
+			"desc": "Oświetlenie studyjne prostym językiem: jedna lampa w sześciu miejscach, odległości w liczbach, biały karton, druga lampa, odblask na okularach."
+		},
+		"war-photography": {
+			"title": "Fotografia wojenna: historia, spory, etyka",
+			"desc": "Fotografia wojenna od 1855 roku: czego może dowieść zdjęcie, które słynne kadry są sporne, czym zajmowały się Colvin i Gellhorn i co mówi prawo."
+		},
+		"ukrainian-war-photographers": {
+			"title": "Ukraińscy fotografowie wojenni i ich prace",
+			"desc": "Evgeniy Maloletka i piętnaście innych osób: co dokumentują ukraińscy fotografowie wojenni, które nagrody potwierdzono i gdzie obejrzeć zdjęcia."
+		},
+		"objects-on-a-table": {
+			"term": "martwa natura w fotografii",
+			"title": "Martwa natura w fotografii: jedzenie i szkło",
+			"desc": "Martwa natura w fotografii prostymi słowami: dlaczego metal pokazuje pokój, jak oświetlić szkło, białe na białym, jedzenie i rzeczy na sprzedaż."
+		},
+		"landscape-and-weather": {
+			"term": "fotografia krajobrazowa",
+			"title": "Fotografia krajobrazowa: mgła, deszcz i śnieg",
+			"desc": "Fotografia krajobrazowa przy zmiennej pogodzie: gdzie stanąć, kiedy przyjść, jak zaplanować mgłę, deszcz, tęczę i śnieg i co robić podczas burzy."
+		},
+		"buildings-and-rooms": {
+			"term": "fotografia architektury",
+			"title": "Fotografia architektury: fasady i wnętrza",
+			"desc": "Fotografia architektury prostymi słowami: gdzie stanąć, jakie światło pada na fasadę, co zrobić z jasnym oknem w pokoju i kiedy liczą się prawa."
+		},
+		"street-and-travel": {
+			"term": "fotografia uliczna",
+			"title": "Fotografia uliczna i podróże: jak zacząć",
+			"desc": "Fotografia uliczna i podróże: czekać w jednym miejscu czy iść za wydarzeniami, pytać czy nie rzucać się w oczy, jak pokazać miejsce mniej znane."
+		},
+		"animals": {
+			"term": "fotografia zwierząt",
+			"title": "Fotografia zwierząt: dom, ptaki i odległość",
+			"desc": "Fotografia zwierząt w domu i na dworze: jak blisko podejść, jak nisko trzymać aparat, oznaki stresu ptaków, psów i kotów i czemu nie mówi się o gniazdach."
+		},
+		"telling-what-happened": {
+			"term": "fotografia dokumentalna",
+			"title": "Fotografia dokumentalna: zapis wydarzeń",
+			"desc": "Fotografia dokumentalna na rodzinnej uroczystości i przez lata: ujęcie szerokie, średnie i z bliska, rola podpisu i co mówić o scenach pozowanych."
+		},
+		"photographing-strangers": {
+			"title": "Fotografowanie nieznajomych: co mówi prawo",
+			"desc": "Fotografowanie nieznajomych w miejscach publicznych: zrobienie zdjęcia, publikacja i reklama. Co mówią przepisy jedenastu krajów, stan na koniec 2026 roku."
+		},
+		"film-and-digital": {
+			"term": "fotografia analogowa i cyfrowa",
+			"title": "Fotografia analogowa a cyfrowa: różnice i koszty",
+			"desc": "Co łączy fotografię analogową i cyfrową, czym się różnią: kolor, jasne miejsca, ziarno i cena jednego zdjęcia. Do tego wyniki dwóch badań."
+		},
+		"film-to-digital-and-back": {
+			"title": "Z kliszy na cyfrę i z powrotem: co zmienić",
+			"desc": "Przejście z kliszy na cyfrę i odwrotnie: które nawyki zostają, a które zmienić. Jasne niebo, cienie, balans bieli, ISO, stare obiektywy i lotniska."
+		},
+		"how-film-works": {
+			"title": "Jak działa klisza fotograficzna: srebro i kolor",
+			"desc": "Jak działa klisza fotograficzna, prostymi słowami: kryształki srebra, ukryty obraz, warstwy koloru, pomarańczowy negatyw i czym różni się slajd."
+		},
+		"choosing-a-film": {
+			"term": "rodzaje klisz fotograficznych",
+			"title": "Rodzaje klisz fotograficznych: jak wybrać",
+			"desc": "Klisza kolorowa, slajdowa czy czarno-biała, do światła dziennego czy do lamp, czułość i format: o czym przesądza wybór rolki i jakim kosztem."
+		},
+		"film-speed": {
+			"title": "Czułość kliszy: ISO, ASA, DIN i forsowanie",
+			"desc": "Co oznacza liczba na pudełku kliszy, jak mają się do siebie ISO, ASA i DIN i co forsowanie, czyli dłuższe wywoływanie, zmienia w cieniach i ziarnie."
+		},
+		"first-roll": {
+			"term": "jak założyć kliszę do aparatu",
+			"title": "Jak założyć kliszę do aparatu krok po kroku",
+			"desc": "Jak założyć kliszę 35 mm do aparatu krok po kroku: zaczepić końcówkę, sprawdzić, czy się przesuwa, zwinąć ją i otworzyć aparat bez utraty zdjęć."
+		},
+		"light-without-preview": {
+			"term": "światłomierz do aparatu na kliszę",
+			"title": "Światłomierz i tabela światła: zdjęcia na kliszy",
+			"desc": "Jak zmierzyć światło do zdjęć na kliszy, gdy nie ma podglądu: tabela światła dziennego Kodaka, wskazówka starego światłomierza i druga klatka."
+		},
+		"old-camera-batteries": {
+			"term": "zamiennik baterii rtęciowej",
+			"title": "Zamiennik baterii rtęciowej PX625 do aparatu",
+			"desc": "Czym zastąpić baterię rtęciową PX625 1,35 V w starym aparacie: cynkowo-powietrzna, ogniwo Wein, adapter czy 1,5 V, i jakim kosztem."
+		},
+		"automatic-film-cameras": {
+			"term": "małpka na kliszę",
+			"title": "Małpka na kliszę: co ustawia sama, a co ty",
+			"desc": "O czym decyduje małpka na kliszę, a co zostaje dla ciebie. Jak zablokować ostrość i jak daleko sięga mała lampa błyskowa przy ISO 100 i ISO 400."
+		},
+		"scanning-negatives": {
+			"title": "Skanowanie negatywów: laboratorium czy skaner",
+			"desc": "Skanowanie negatywów w laboratorium, skanerem lub aparatem: o ile pikseli poprosić, co wykazały testy, jak radzić sobie z kurzem i odwrócić kolory."
+		},
+		"how-a-sensor-works": {
+			"title": "Jak działa matryca w aparacie: światło i kolor",
+			"desc": "Jak działa matryca w aparacie, prostymi słowami: punkty zliczające światło, maleńkie filtry, obliczane kolory i skąd biorą się kolorowe fale."
+		},
+		"bright-and-dark-on-film": {
+			"title": "Jasne i ciemne na kliszy i na matrycy",
+			"desc": "Dlaczego klisza łagodnie przechodzi w biel, a matryca zatrzymuje się na granicy, co to jest krzywa charakterystyczna i czemu liczby stopni się różnią."
+		},
+		"film-and-sensor-sizes": {
+			"title": "Rozmiary klisz i matryc: 35 mm, APS-C, 6×6",
+			"desc": "Co oznaczają w milimetrach 35 mm, pełna klatka, APS-C i średni format i dlaczego większy negatyw lub matryca pokazuje mniej kropek na tej samej odbitce."
+		},
+		"keeping-film": {
+			"title": "Przechowywanie kliszy: lodówka i lotnisko",
+			"desc": "Przechowywanie kliszy: w jakiej temperaturze ją trzymać, jak długo ogrzewać po lodówce, co znaczy miniony termin i co robią z nią skanery na lotnisku."
+		},
+		"developing-film": {
+			"title": "Wywoływanie kliszy: w laboratorium czy w domu",
+			"desc": "Wywoływanie kliszy prostymi słowami: C-41, E-6 i proces czarno-biały, kroki w domu, ceny laboratorium, bezpieczna praca z chemikaliami i ich odpady."
+		},
+		"telling-film-from-digital": {
+			"title": "Klisza czy cyfra: czy widać to na zdjęciu",
+			"desc": "Klisza czy cyfra: czy ludzie widzą różnicę na zdjęciu? Co wykazały internetowy quiz, testy z widzami w kinie i z odbitkami, a czego chyba nie zbadano."
+		},
+		"what-a-camera-is": {
+			"term": "rodzaje aparatów fotograficznych",
+			"title": "Rodzaje aparatów fotograficznych i ich różnice",
+			"desc": "Rodzaje aparatów fotograficznych prostym językiem: kompakt, lustrzanka, bezlusterkowiec, telefon, aparat natychmiastowy. Co je łączy, a co różni."
+		},
+		"viewfinders": {
+			"title": "Wizjer w aparacie: co pokazuje, a co ukrywa",
+			"desc": "Wizjer w aparacie to okienko, lustro, matówka albo ekran. Co każdy z nich pokazuje, co ukrywa i dlaczego zdjęcie może się różnić od tego, co było widać."
+		},
+		"camera-gadgets": {
+			"title": "Aparaty gadżety: zabawne, z drukarką i domowe",
+			"desc": "Aparaty gadżety: co jest w środku małego aparatu, jakie zabawne modele można kupić, co ludzie budują sami i jak drukarka termiczna robi zdjęcie z kropek."
+		},
+		"inside-a-lens": {
+			"title": "Oznaczenia na obiektywie: co znaczą liczby",
+			"desc": "Oznaczenia na obiektywie: jak odczytać ogniskową, największy otwór i rozmiar filtra, co jest w środku obiektywu i co robi cienka powłoka na szkle."
+		},
+		"old-lenses-new-camera": {
+			"title": "Stare obiektywy na nowym aparacie: co pasuje",
+			"desc": "Dlaczego wiele starych obiektywów pasuje do bezlusterkowca przez zwykły pierścień, czemu widok może się zwęzić i co wiadomo o obiektywach z torem w szkle."
+		},
+		"pinhole-camera": {
+			"title": "Aparat otworkowy: jak go zrobić",
+			"desc": "Jak zrobić aparat otworkowy z pudełka albo puszki: kolejne kroki, wielkość dziurki dla każdej odległości, czas naświetlania i jakim kosztem to działa."
+		},
+		"months-in-one-picture": {
+			"title": "Solarigrafia: droga słońca na jednym zdjęciu",
+			"desc": "Solarigrafia prostymi słowami: jak puszka z dziurką i papier fotograficzny miesiącami zapisują słońce, jak ją zrobić i jak chronić oczy oraz aparat."
+		},
+		"printed-and-kit-cameras": {
+			"title": "Aparaty z drukarki 3D i zestawy do składania",
+			"desc": "Aparaty z drukarki 3D i z zestawu: czego wymaga każdy z nich, jak nie wpuścić światła do środka i na co pozwalają licencje darmowych plików."
+		},
+		"checking-a-used-camera": {
+			"title": "Jak sprawdzić używany aparat przed zakupem",
+			"desc": "Jak sprawdzić używany aparat, zanim zapłacisz: obudowa, obiektyw, migawka, uszczelki, kurz na matrycy i przebieg migawki, na kliszę i cyfrowy."
+		},
+		"camera-care": {
+			"title": "Jak dbać o aparat: czyszczenie i wilgoć",
+			"desc": "Jak dbać o aparat według producentów: czyszczenie obudowy, obiektywu i matrycy, powrót z zimna do ciepła i przechowywanie przez kilka miesięcy."
+		},
+		"what-a-phone-does": {
+			"term": "fotografia obliczeniowa",
+			"title": "Fotografia obliczeniowa: co zmienia telefon",
+			"desc": "Fotografia obliczeniowa prostymi słowami: jak telefon łączy klatki, dodaje rozmycie, zmienia twarze, niebo i Księżyc i co z tego można wyłączyć."
+		},
+		"around-the-camera": {
+			"term": "akcesoria fotograficzne",
+			"title": "Akcesoria fotograficzne: statyw, karta, pasek",
+			"desc": "Akcesoria fotograficzne prostym językiem: jak stabilnie rozstawić statyw, co znaczą V30, U3 i UHS-II na karcie pamięci i co wiadomo o paskach i torbach."
+		},
+		"short-history": {
+			"title": "Krótka historia fotografii z datami",
+			"desc": "Historia fotografii od 1827 roku do telefonu z aparatem: co umożliwił każdy krok, co najpierw pokazano, co sprzedano i które pierwszeństwa są sporne."
+		},
+		"kinds-of-print": {
+			"title": "Rodzaje odbitek fotograficznych i wydruków",
+			"desc": "Rodzaje odbitek fotograficznych: srebro, barwnik, pigment i toner. Jak rozpoznać je pod lupą i co im szkodzi: światło, wilgoć, powietrze czy tarcie."
+		},
+		"getting-a-print": {
+			"term": "drukowanie zdjęć",
+			"title": "Drukowanie zdjęć: 300 ppi, przycinanie i próba",
+			"desc": "Drukowanie zdjęć w laboratorium: jak duża może być odbitka, skąd się wzięło 300 pikseli na cal, ile może zniknąć przy krawędziach i jak zrobić próbę."
+		},
+		"screen-and-print": {
+			"term": "wydruk ciemniejszy niż na ekranie",
+			"title": "Dlaczego wydruk jest ciemniejszy niż na ekranie",
+			"desc": "Dlaczego wydruk zdjęcia jest ciemniejszy niż na ekranie: jasność monitora w liczbach, światło w pokoju, profil papieru i podgląd odbitki na ekranie."
+		},
+		"how-long-prints-last": {
+			"term": "trwałość odbitek",
+			"title": "Trwałość odbitek: ile lat wytrzyma zdjęcie",
+			"desc": "Trwałość odbitek zależy od tuszu, papieru, światła, wilgoci i powietrza. Jak przechowywać zdjęcia na papierze i dlaczego testy podają różne liczby lat."
+		},
+		"photo-paper": {
+			"title": "Papier fotograficzny: błyszczący, matowy, baryt",
+			"desc": "Papier fotograficzny prostymi słowami: co połysk i mat robią z czernią i odbiciami, co to jest baryt i dlaczego biały papier z rozjaśniaczami żółknie."
+		},
+		"first-darkroom-print": {
+			"title": "Odbitka w ciemni: pierwsza, krok po kroku",
+			"desc": "Pierwsza czarno-biała odbitka w ciemni: pasek próbny, wywoływacz, przerywacz i utrwalacz, filtry kontrastu, rozjaśnianie i ściemnianie, bezpieczeństwo."
+		},
+		"blueprints-and-photograms": {
+			"title": "Cyjanotypia i fotogramy: odbitki ze światła",
+			"desc": "Cyjanotypia i fotogramy prostymi słowami: jak słońcem i wodą zrobić niebieską odbitkę, czym są odbitki brązowe i platynowe i jak obchodzić się z chemią."
+		},
+		"photobook-or-zine": {
+			"term": "jak zrobić fotoksiążkę",
+			"title": "Jak zrobić fotoksiążkę albo zin",
+			"desc": "Jak zrobić fotoksiążkę albo zin: strony naprzeciw siebie, co chowa zgięcie, co zabiera cięcie, zszywki czy klej i po co drukuje się egzemplarz próbny."
+		},
+		"framing-and-hanging": {
+			"title": "Oprawa zdjęcia: szkło, światło i wysokość",
+			"desc": "Oprawa zdjęcia krok po kroku: po co passe-partout i listewki, dlaczego odbitka może przykleić się do szkła, co robi światło i jak wysoko wieszają galerie."
+		},
+		"editions-and-signatures": {
+			"term": "edycja limitowana",
+			"title": "Edycja limitowana zdjęcia: co znaczą 2/20 i AP",
+			"desc": "Co to jest edycja limitowana zdjęcia: jak czytać 2/20 i AP, co znaczy vintage, co zawiera certyfikat i co mówią o tym przepisy w trzech miejscach."
+		},
+		"reading-a-photo": {
+			"term": "analiza fotografii",
+			"title": "Analiza fotografii: jak czytać zdjęcie",
+			"desc": "Analiza fotografii w trzech pytaniach: co na niej jest, co to może znaczyć, kto ją zrobił i dla kogo. Przykład na jednym zdjęciu i badanie o tytułach."
+		},
+		"making-a-series": {
+			"term": "cykl fotograficzny",
+			"title": "Cykl fotograficzny: plan, wybór i kolejność",
+			"desc": "Cykl fotograficzny to mała grupa zdjęć oglądanych razem. Jak go zaplanować, wybrać zdjęcia ze stykówki, ułożyć kolejność i co wykazały badania."
+		},
+		"breaking-the-rules": {
+			"title": "Zasady fotografii i 7 przykładów ich łamania",
+			"desc": "Siedmioro znanych fotografów, którzy złamali zasady fotografii: którą zasadę, na jakim zdjęciu i po co, z odnośnikami do prac i źródeł."
+		},
+		"keeping-your-photos": {
+			"term": "kopia zapasowa zdjęć",
+			"title": "Kopia zapasowa zdjęć: porządek i przechowywanie",
+			"desc": "Kopia zapasowa zdjęć to drugi egzemplarz na wypadek straty. Jak porządkować zdjęcia, czym jest zasada 3-2-1 i jak przechowywać negatywy i stare klisze."
+		},
+		"who-owns-a-photo": {
+			"term": "prawa autorskie do zdjęć",
+			"title": "Prawa autorskie do zdjęć: do kogo należą",
+			"desc": "Prawa autorskie do zdjęć prostymi słowami: kto je ma, jak długo trwają w czterech krajach i na co pozwala sześć licencji Creative Commons."
+		},
+		"real-edited-or-generated": {
+			"term": "obraz wygenerowany przez AI",
+			"title": "Obraz wygenerowany przez AI czy zdjęcie?",
+			"desc": "Obraz wygenerowany przez AI czy zdjęcie? Co dopuszczają agencje i konkursy, czego dowodzi plik, czego wymaga prawo UE i jak często ludzie zgadują trafnie."
+		},
+		"learning-to-see": {
+			"term": "sztuka widzenia",
+			"title": "Sztuka widzenia: ćwiczenia dla fotografów",
+			"desc": "Sztuka widzenia w fotografii to umiejętność zauważania, zanim naciśniesz spust. Małe ćwiczenia z aparatem i bez niego oraz wyniki badań nad pamięcią."
+		},
+		"working-with-a-limit": {
+			"title": "Praca z ograniczeniem w fotografii",
+			"desc": "Praca z ograniczeniem: rolka z 24 lub 36 klatkami, jeden obiektyw albo brak ekranu. Co zmienia każde z nich, jakim kosztem i co badania mówią o pamięci."
+		},
+		"talking-about-photos": {
+			"term": "krytyka zdjęć",
+			"title": "Krytyka zdjęć: jak pytać i odpowiadać",
+			"desc": "Krytyka zdjęć bez ocen: pytania, które przynoszą przydatne odpowiedzi, rozmowa w czterech krokach i wyniki badań o komentarzach, ocenach i radach."
+		},
+		"photos-for-everyone": {
+			"term": "tekst alternatywny i daltonizm",
+			"title": "Tekst alternatywny i daltonizm a zdjęcia",
+			"desc": "Tekst alternatywny i daltonizm: jak sprawdzić kolory zdjęcia po ich jasności i napisać jedno przydatne zdanie dla osoby, która go nie widzi."
+		},
+		"books-about-photography": {
+			"title": "Książki o fotografii: wybór według tematów",
+			"desc": "Książki o fotografii w siedmiu tematach, od pierwszych kroków po prawo. Co obejmuje każda i które są bezpłatne albo po ukraińsku. To nie ranking."
 		}
 	}
 }

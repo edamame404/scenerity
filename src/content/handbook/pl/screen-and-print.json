@@ -1,0 +1,17 @@
+{
+	"_source": "7ffc4ea3b497",
+	"title": "Dlaczego ekran i odbitka wyglądają inaczej",
+	"summary": "Ekran świeci, a papier tylko odbija światło, które na niego pada. Jasność ekranu, światło w pokoju i podgląd przygotowany dla danego papieru zbliżają je do siebie.",
+	"figures.light.caption": "Drukowane kartki i podarty papier na macie, częściowo w słońcu, częściowo w cieniu. Papier w lewym dolnym rogu przechodzi ze słońca w cień, a jeden arkusz wygląda na jednym końcu na prawie biały, a na drugim na prawie czarny.",
+	"figures.steps.steps.0.label": "Jak na stronie",
+	"figures.steps.steps.0.alt": "Jaskrawożółta skrzynka na listy na szarej ścianie, po prawej mocno pomarańczowe pasy ściany.",
+	"figures.steps.steps.0.note": "Kolory i tony zdjęcia z tej strony.",
+	"figures.steps.steps.1.label": "Mniejszy zakres",
+	"figures.steps.steps.1.alt": "Ta sama skrzynka z bledszą żółcią i pomarańczem. Czarny słupek jest ciemnoszary, a białe niebo jasnoszare.",
+	"figures.steps.steps.1.note": "Czerń jest jaśniejsza, biel ciemniejsza, a mocne kolory słabsze.",
+	"figures.steps.steps.2.label": "I mniej światła",
+	"figures.steps.steps.2.alt": "Bledsza wersja, teraz cała ciemniejsza. Niebo jest średnio szare, a białe samochody w oddali są szare.",
+	"figures.steps.steps.2.note": "Ta sama wersja przy połowie światła.",
+	"figures.steps.edit": "kontrast i siłę kolorów zmniejszono o 22%, a ostatnią wersję dodatkowo przyciemniono o jeden stopień.",
+	"figures.steps.caption": "Imitacja, z wartościami dobranymi tak, żeby różnica była widoczna. Nie mierzono żadnego papieru, a prawdziwa odbitka może różnić się mniej albo inaczej."
+}

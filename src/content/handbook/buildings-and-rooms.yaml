@@ -1,0 +1,43 @@
+title: { en: Buildings and rooms, uk: Будівлі та кімнати }
+summary:
+  en: Where to stand for a front or a corner, what to do with bright windows and mixed lamps, and when rights in a building may matter.
+  uk: Де стати, щоб зняти фасад або ріг будинку, що робити з яскравими вікнами й різними лампами і коли можуть мати значення права на будівлю.
+cover: rome/13-church-facade
+related: [converging-verticals, dynamic-range, mixed-light, vanishing-points, who-owns-a-photo, time-of-day]
+figures:
+  street:
+    kind: photo
+    image: rome/13-church-facade
+    alt: { en: "A pale church front with columns and a triangular gable at the end of a street. Houses run towards it on both sides, and the one on the right covers part of the front and the dome.", uk: "Світлий фасад церкви з колонами і трикутним фронтоном у кінці вулиці. Обабіч до нього тягнуться будинки, і правий затуляє частину фасаду й купола." }
+    caption:
+      en: Two views in one photo. The church is seen almost straight on. The pale house on the left is seen along its wall, so its rows of windows get smaller and draw together. The house on the right hides part of the church.
+      uk: Два ракурси на одному фото. Церкву видно майже прямо. Світлий будинок ліворуч видно вздовж стіни, тож ряди його вікон меншають і сходяться. Будинок праворуч затуляє частину церкви.
+  window:
+    kind: photo
+    image: tuscany/05-chair-and-curtains
+    alt: { en: "A dark chair in front of a tall window with thin, brightly lit curtains, black and white. The rest of the room is almost black. Two boxes are drawn, on the bright curtain and on the back of the chair.", uk: "Темний стілець перед високим вікном із тонкими яскраво освітленими завісами, чорно-біле фото. Решта кімнати майже чорна. Намальовано дві рамки: на яскравій завісі та на спинці стільця." }
+    draw: [{ box: [0.3, 0.3, 0.12, 0.04] }, { box: [0.46, 0.55, 0.12, 0.05] }]
+    caption:
+      en: "The weave of the curtain can be seen, and the room is nearly black. On a scale from 0 (black) to 100 (white), the middle lightness is about 85 on the bright curtain and 14 on the back of the chair."
+      uk: "Видно плетіння завіси, а кімната майже чорна. На шкалі від 0 (чорне) до 100 (біле) серединна світлість яскравої завіси близько 85, а спинки стільця близько 14."
+  ceiling:
+    kind: photo
+    image: vienna/03-stucco-ceiling
+    alt: { en: "A ceiling with pale plaster ornament and a skylight, seen from below. Lines are drawn along the two long sides of the skylight; they come closer together towards the bottom of the photo.", uk: "Стеля зі світлою ліпниною та скляним ліхтарем, вигляд знизу. Уздовж двох довгих боків ліхтаря проведено лінії, які зближуються до низу фото." }
+    draw: [{ line: [0.24, 0.4745, 0.337, 0.834] }, { line: [0.7836, 0.4795, 0.671, 0.835] }]
+    caption:
+      en: The lower end of the skylight is about 60 percent as wide as the upper one. If the skylight is a rectangle, its lower end was further from the camera.
+      uk: Нижній край скляного ліхтаря має близько 60 відсотків ширини верхнього. Якщо ліхтар прямокутний, то нижній край був далі від камери.
+sources:
+  - { name: "Historic England, 2015: ten tips by its lead photographer", url: "https://heritagecalling.com/2015/10/08/tips-for-photographing-buildings/" }
+  - { name: "Department for Communities, Northern Ireland: notes for surveyors on photographing historic buildings", url: "https://www.communities-ni.gov.uk/articles/photographing-historic-buildings-notes-surveyors" }
+  - { name: "Tural and Tural 2024: how spacious rooms look, 35 students", url: "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1473520/full" }
+  - { name: "Germany, Copyright Act § 59 (in German)", url: "https://www.gesetze-im-internet.de/urhg/__59.html" }
+  - { name: "Spain, Copyright Act, Art. 35 (in Spanish)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930" }
+  - { name: "Poland, Copyright Act, Art. 33 (in Polish)", url: "https://api.sejm.gov.pl/eli/acts/DU/2025/24/text.pdf" }
+  - { name: "France, law as adopted in 2016, Art. 39 (in French)", url: "https://www.senat.fr/leg/tas15-185.html" }
+  - { name: "Ukraine, Law 2811-IX, Art. 22, version of 31 July 2026 (in Ukrainian)", url: "https://zakon.rada.gov.ua/laws/show/2811-20" }
+  - { name: "Italy, Law 633/1941, Art. 2 (in Italian)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art2" }
+  - { name: "Italy, Law 633/1941, Art. 13 (in Italian)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art13" }
+  - { name: "Italy, Law 633/1941, Art. 70 (in Italian)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art70" }
+  - { name: "Italy, Legislative Decree 42/2004, Art. 108 (in Italian)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2004-01-22;42~art108" }

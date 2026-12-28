@@ -1,0 +1,41 @@
+title: { en: Automatic film cameras, uk: Автоматичні плівкові камери }
+summary:
+  en: A small film camera can set the exposure, the focus and the flash for you. This is what still depends on you, and how far the flash reaches.
+  uk: Невелика плівкова камера може сама встановити експозицію, фокус і спалах. Що лишається за вами і як далеко дістає спалах.
+cover: vienna/09-japanese-design
+related: [first-roll, flash, focus-areas, exposure-modes, film-speed, choosing-a-film]
+figures:
+  camera:
+    kind: photo
+    image: vienna/09-japanese-design
+    caption:
+      en: An Olympus O-Product with its flash, photographed with the other camera of this article, a Canon Prima Mini II. The flash is a separate part that can be taken off.
+      uk: Olympus O-Product зі спалахом, знятий другою камерою з цієї статті, Canon Prima Mini II. Спалах тут окремий, його можна від’єднати.
+  focus:
+    kind: pair
+    items:
+      - image: dolomites-venice-milan/17-soft-flowers
+        label: { en: Flowers soft, uk: Квіти нерізкі }
+      - image: dolomites-venice-milan/18-alpenrose-lake
+        label: { en: Flowers sharp, uk: Квіти різкі }
+    caption:
+      en: The same flowers by the same lake, both taken with the Canon. In the first photo everything from the front leaves to the far shore is soft. In the second the flowers and the leaves are sharp. Why the first came out this way is not recorded.
+      uk: Ті самі квіти біля того самого озера, обидва фото зроблено камерою Canon. На першому все нерізке, від листя спереду до далекого берега. На другому квіти й листя різкі. Чому перше вийшло таким, не записано.
+  reach:
+    kind: pair
+    items:
+      - image: tuscany/26-pasta-table
+        label: { en: Near, uk: Близько }
+        alt: { en: "Boards of fresh pasta and small toasts on a dark table, people in aprons behind it with no faces in view. One box is drawn on the bright floury pasta in front, another on the greyer pasta at the back.", uk: "Дошки зі свіжою пастою й маленькими тостами на темному столі, за ним люди у фартухах, облич не видно. Одна рамка на яскравій пасті в борошні спереду, друга на сірішій пасті позаду." }
+        draw: [{ box: [0.3, 0.62, 0.2, 0.15] }, { box: [0.12, 0.17, 0.2, 0.1] }]
+      - image: lviv/11-dominican-church
+        label: { en: Far, uk: Далеко }
+    caption:
+      en: "Left, a table taken with the O-Product. The light looks like flash, although the album does not record it. On a scale from 0 (black) to 100 (white), the pasta in the front box has a middle lightness of about 95, the pasta in the back box about 69. The flour on the pasta may add to the difference. Right, a church taken with the Canon. Its own floodlights light it, and judging by the picture it stands far beyond the reach of a small flash."
+      uk: "Ліворуч стіл, знятий камерою O-Product. Світло схоже на спалах, хоча в альбомі це не записано. На шкалі від 0 (чорне) до 100 (біле) паста в передній рамці має серединну світлість близько 95, а в задній близько 69. Частину різниці може давати борошно. Праворуч церква, знята камерою Canon. Її освітлюють власні прожектори, і, судячи зі знімка, стоїть вона далеко за межами дії малого спалаху."
+sources:
+  - { name: "Canon Camera Museum: Sure Shot Sleek, sold in Europe as Prima Mini II", url: "https://global.canon/en/c-museum/product/film187.html" }
+  - { name: "Olympus O-Product, instructions (scan of the maker's booklet)", url: "https://cameramanuals.org/olympus_pdf/olympus_o_product.pdf" }
+  - { name: "35mmc, 2016: review of the Canon Sure Shot Sleek / Prima Mini II (dial and focus lock)", url: "https://www.35mmc.com/17/11/2016/canon-sure-shot-sleekprima-mini-ii-review/" }
+  - { name: "DX encoding, Wikipedia: the pattern on the film cassette", url: "https://en.wikipedia.org/wiki/DX_encoding" }
+  - { name: "Guide number, Wikipedia: flash reach and film speed", url: "https://en.wikipedia.org/wiki/Guide_number" }

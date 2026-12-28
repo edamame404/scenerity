@@ -1,0 +1,23 @@
+{
+	"_source": "a1c328692ff8",
+	"title": "Lire une photo",
+	"summary": "Trois questions pour n’importe quelle photo. Qu’y a-t-il dessus, qu’est-ce que cela peut vouloir dire, qui l’a faite et pour qui ? Une seule image montre comment les réponses changent.",
+	"figures.look.steps.0.label": "Premier regard",
+	"figures.look.steps.0.alt": "La photo entière : un camion rouge avec une bâche claire, devant des immeubles, sous un ciel nuageux.",
+	"figures.look.steps.0.note": "Un camion rouge occupe la plus grande partie du cadre. Au-dessus se trouvent des branches nues et un ciel nuageux.",
+	"figures.look.steps.1.label": "De plus près",
+	"figures.look.steps.1.alt": "La même photo recadrée sur le pare-brise. Un ours en peluche avec un nœud bleu pâle est assis à gauche, une petite peluche claire à droite, et un rang de perles avec une croix et une petite étiquette en forme d’arbre pendent entre les deux.",
+	"figures.look.steps.1.note": "Deux peluches sont assises derrière la vitre. Un rang de perles avec une croix pend entre elles. On ne voit aucun conducteur.",
+	"figures.look.steps.2.label": "Avec son titre",
+	"figures.look.steps.2.alt": "De nouveau la photo entière, avec un rectangle dessiné autour de chacune des deux peluches derrière le pare-brise.",
+	"figures.look.steps.2.note": "Le titre est « Chauffeurs ». On peut y voir une allusion aux deux peluches, comme si c’était leur métier.",
+	"figures.look.edit": "à la deuxième étape, la photo est recadrée sur le pare-brise.",
+	"figures.look.caption": "Une photo regardée trois fois. L’image est la même à la première et à la dernière étape, et le titre s’y ajoute.",
+	"figures.company.items.0.label": "Le camion",
+	"figures.company.items.0.alt": "Le camion rouge à la bâche claire. Un ours en peluche et une petite peluche claire sont assis derrière le pare-brise.",
+	"figures.company.items.0.note": "Parmi des photos d’une ville, on peut y voir une petite plaisanterie de rue.",
+	"figures.company.items.1.label": "Dans la série",
+	"figures.company.items.1.alt": "Trois grands ours en peluche, deux clairs et un rose, suspendus derrière la vitre de machines à pince éclairées au néon rose.",
+	"figures.company.items.1.note": "De grands ours en peluche sont suspendus derrière la vitre de machines à pince.",
+	"figures.company.caption": "Le camion figure dans deux albums de ce site. L’un montre Vienne. L’autre est une série sur une enfance que la guerre a mise hors d’atteinte, et il y est montré avec d’autres peluches derrière une vitre."
+}

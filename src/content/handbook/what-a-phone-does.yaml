@@ -1,0 +1,33 @@
+title: { en: What a phone does by itself, uk: Що телефон робить сам }
+summary:
+  en: Before you see the photo, a phone may have joined several frames, blurred the background, and changed a face or the sky. What makers say about it, and what you can switch off.
+  uk: Перш ніж ви побачите фото, телефон міг поєднати кілька кадрів, розмити тло, змінити обличчя чи небо. Що про це кажуть виробники і що можна вимкнути.
+cover: rome/12-courtyard-palm
+related: [several-frames, real-edited-or-generated, blur-and-vignette, dynamic-range, what-a-camera-is, local-edits]
+figures:
+  courtyard:
+    kind: photo
+    image: rome/12-courtyard-palm
+    caption:
+      en: A bright yard between dark doorposts, in an album shot on film. In a scene like this a phone may join darker and lighter frames.
+      uk: Світлий дворик між темними одвірками, фото з альбому, знятого на плівку. У такій сцені телефон може поєднати темніші й світліші кадри.
+  poodle:
+    kind: photo
+    image: lviv/04-poodle
+    draw: [{ box: [0.57, 0.0, 0.22, 0.56] }]
+    alt:
+      en: "A curly apricot poodle looks up while a hand strokes its head, with blue jeans in front. A box marks the right side of its head, where loose curls meet a chair leg and the carpet."
+      uk: "Кучерявий абрикосовий пудель дивиться вгору, рука гладить його по голові, спереду сині джинси. Рамка позначає правий бік голови, де пухкі кучері межують із ніжкою стільця й килимом."
+    caption:
+      en: A photo from a film camera, without added blur. In the box, soft curls meet a chair leg and the carpet. To blur only the background, a program would have to decide here which spot is dog and which is floor.
+      uk: Фото з плівкової камери, без доданого розмиття. У рамці м’які кучері межують із ніжкою стільця й килимом. Щоб розмити лише тло, програма мала б вирішити, де тут собака, а де підлога.
+sources:
+  - { name: "Google Research, 2021: HDR+ with bracketing on Pixel phones", url: "https://research.google/blog/hdr-with-bracketing-on-pixel-phones/" }
+  - { name: "Google Research, 2019: astrophotography with Night Sight", url: "https://research.google/blog/astrophotography-with-night-sight-on-pixel-phones/" }
+  - { name: "Apple: take portraits with your iPhone camera", url: "https://support.apple.com/guide/iphone/take-portraits-iphd7d3a91a2/ios" }
+  - { name: "Apple: adjust HDR camera settings", url: "https://support.apple.com/guide/iphone/adjust-hdr-camera-settings-iph2cafe2ebc/ios" }
+  - { name: "Apple Machine Learning Research: on-device panoptic segmentation for camera", url: "https://machinelearning.apple.com/research/panoptic-segmentation" }
+  - { name: "Samsung UK: how the phone camera uses AI for photos of the Moon", url: "https://www.samsung.com/uk/support/mobile-devices/how-galaxy-cameras-combine-super-resolution-technologies-with-ai-to-produce-high-quality-images-of-the-moon/" }
+  - { name: "Google, 2020: more controls for selfies", url: "https://blog.google/outreach-initiatives/digital-wellbeing/more-controls-selfie-filters" }
+  - { name: "Google, 2025: camera features of the Pixel 10", url: "https://blog.google/products/pixel/pixel-10-camera-features" }
+  - { name: "Digital Camera World, 2026: report on the YouGov survey for OPPO", url: "https://www.digitalcameraworld.com/tech/phones/57-percent-of-uk-adults-say-their-smartphone-images-look-nothing-like-reality-and-46-percent-only-noticed-the-difference-when-it-was-already-too-late-to-retake-the-shot" }

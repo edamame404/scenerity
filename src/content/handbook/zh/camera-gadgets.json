@@ -1,0 +1,18 @@
+{
+	"_source": "c0555a1e91c6",
+	"title": "创意相机：怎样构成，买得到什么，怎样自制",
+	"summary": "小型数码相机里面有什么，现在有哪些好玩的相机在卖，人们自己做些什么，以及小票打印机怎样用黑点画出一张照片。",
+	"figures.booth.alt": "一间黄色的自助拍照亭，外面贴满了印好的照片条。小方框标出中间的黑色圆镜头，大方框标出下面的深色屏幕。",
+	"figures.booth.caption": "巴塞罗那的一间自助拍照亭，在一个大外壳里能看到其中两个部件。小方框标出镜头，大方框标出屏幕，屏幕上可以选择打印。这间拍照亭用什么方式打印，并不清楚。",
+	"figures.dots.steps.0.label": "灰色",
+	"figures.dots.steps.0.alt": "阳光照着的碎石地上，一只带深色斑块的白狗，从亮到暗都是平滑的灰。",
+	"figures.dots.steps.0.note": "经过裁剪，其他与网站原样相同。",
+	"figures.dots.steps.1.label": "一条界限",
+	"figures.dots.steps.1.alt": "同一只狗，只有纯黑和纯白。影子是一整块黑色，狗的浅色皮毛没有深浅变化。",
+	"figures.dots.steps.1.note": "比中间值暗的都是黑，其余都是白。",
+	"figures.dots.steps.2.label": "点",
+	"figures.dots.steps.2.alt": "同一只狗，由黑色小点组成。小点在影子里挤在一起，在碎石上分得很开，碎石看起来是灰的。",
+	"figures.dots.steps.2.note": "小点多看起来暗，小点少看起来亮。",
+	"figures.dots.edit": "先裁剪，再变成纯黑和纯白，一次用一条界限，一次用随机的小点。",
+	"figures.dots.caption": "模拟打印出来的点，在电脑上制作。没有使用热敏打印机，真正的热敏打印机会把点排成整齐的行。"
+}

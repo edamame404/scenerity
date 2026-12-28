@@ -1,0 +1,12 @@
+{
+	"_source": "2f2e0ee4e644",
+	"title": "Le clair et le sombre sur pellicule et sur capteur",
+	"summary": "La pellicule réagit de plus en plus lentement à la lumière forte, alors qu’un capteur s’arrête à une limite. Pourquoi il en est ainsi, et pourquoi les chiffres en crans ne concordent pas.",
+	"figures.curves.alt": "Le soleil sur une chaise et un tapis rayé dans une pièce sombre, en noir et blanc. Un graphique sur le mur sombre a deux lignes. La ligne continue est d’abord presque plate, monte au milieu et se courbe jusqu’à redevenir presque plate. La ligne en tirets monte tout droit, puis devient horizontale à un angle net.",
+	"figures.curves.caption": "Un croquis des deux sortes de réaction, sans valeurs mesurées. La lumière augmente de gauche à droite, et la trace qu’elle laisse augmente vers le haut. La ligne continue représente la pellicule négative, celle en tirets un capteur. La photo sous le graphique a été prise sur pellicule négative noir et blanc.",
+	"figures.stop.before.label": "Version publiée",
+	"figures.stop.after.label": "Deux fois plus de lumière",
+	"figures.stop.after.alt": "La même pièce, plus claire. Les bandes de soleil sur le sol sont d’un blanc uni, et la ligne pâle qui traverse la plus basse a presque disparu. On voit encore les ombres des feuilles.",
+	"figures.stop.edit": "toute la photo terminée a été éclaircie d’un cran, et ce qui dépassait le blanc a été coupé.",
+	"figures.stop.caption": "Une imitation d’une limite brutale, faite à partir d’une photo numérique terminée. Dans la seconde version, environ 26 % de l’image sont presque blancs. La ligne pâle qui traverse la bande la plus basse a presque disparu. Nous n’avons pas ici de paire qui montre la courbure douce de la pellicule."
+}

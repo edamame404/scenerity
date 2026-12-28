@@ -1,0 +1,37 @@
+title: { en: Objects on a table, uk: Предмети на столі }
+summary:
+  en: Food, things for sale, shiny metal, clear glass and white on white. What each surface shows the camera, and what you can move to change it.
+  uk: Їжа, речі на продаж, блискучий метал, прозоре скло і біле на білому. Що кожна поверхня показує камері і що можна пересунути, щоб це змінити.
+cover: warsaw/04-cantucci
+related: [light-you-set-up, hard-and-soft-light, close-up, exposure-compensation, camera-height, separation]
+figures:
+  box:
+    kind: photo
+    image: warsaw/04-cantucci
+    alt: { en: "A pale carton of biscuits with its top open stands on a pale shelf, between a blurred glass jar and a dark cup. Three small boxes are drawn: on the carton, on the grey band of wall beside it and on the brighter wall above.", uk: "Світла коробка печива з відкритим верхом стоїть на світлій полиці між розмитою скляною банкою і темною чашкою. Намальовано три рамки: на коробці, на сірій смузі стіни поруч і на світлішій стіні вище." }
+    draw: [{ box: [0.43, 0.45, 0.08, 0.08] }, { box: [0.3, 0.5, 0.08, 0.08] }, { box: [0.3, 0.1, 0.08, 0.08] }]
+    caption:
+      en: "A pale carton in pale surroundings. On a scale from 0 (black) to 100 (white), its side has a middle lightness of about 87. The grey band beside it has 65 and the wall above 82, so the carton's edge is easiest to see against the band."
+      uk: "Світла коробка у світлому оточенні. На шкалі від 0 (чорне) до 100 (біле) її бік має серединну світлість близько 87. Сіра смуга поруч має 65, а стіна вище 82, тож край коробки найлегше побачити на тлі смуги."
+  bottles:
+    kind: photo
+    image: malaga/01-coffee
+    alt: { en: "Two small glass bottles of ground coffee with brass-coloured funnels, among paper bags on a cafe counter. The metal tubes carry thin light and dark stripes.", uk: "Дві скляні пляшечки меленої кави з лійками латунного кольору серед паперових пакетів на стійці кав’ярні. На металевих трубках видно тонкі світлі й темні смужки." }
+    caption:
+      en: Three surfaces in one photo. The paper bags pass gently from light to dark, the bent metal tubes carry thin light and dark stripes, and the glass shows mostly the coffee inside and a few bright reflections.
+      uk: Три поверхні на одному фото. Паперові пакети плавно переходять від світлого до темного, на вигнутих металевих трубках видно тонкі світлі й темні смужки, а скло показує переважно каву всередині й кілька яскравих відблисків.
+  bread:
+    kind: photo
+    image: tuscany/08-focaccia
+    alt: { en: "Slabs of focaccia and small pizzas on a counter, seen from above at a slant, black and white. A hand reaches in at the top.", uk: "Пласти фокачі й маленькі піци на прилавку, видно навскоси згори, чорно-біле фото. Угорі тягнеться чиясь рука." }
+    caption:
+      en: Flat bread seen at a slant from above. The view shows the tops of the slabs and also some of their front edges.
+      uk: Плаский хліб, знятий навскоси згори. Видно верх пластів і частково їхні передні краї.
+sources:
+  - { name: "Sekonic: white-line and black-line lighting for glass", url: "https://sekonic.com/classroom/whiteline-and-blackline-lighting/" }
+  - { name: "Metalsmith, 1992: interview with Sheldan Collins, former photographer at the Metropolitan Museum of Art", url: "https://ganoksin.com/article/photographing-small-art-objects" }
+  - { name: "American Cinematographer: polarising filters and metal", url: "https://theasc.com/article/shot-craft-understanding-polarizing-filters/" }
+  - { name: "Jacobs 2017, University of San Diego: photo angle and food (summary read)", url: "https://digital.sandiego.edu/honors_theses/42" }
+  - { name: "Ohio State University, 2022: colour and distance in food photos (news release read)", url: "https://news.osu.edu/how-color-in-photos-can-make-food-look-tastier/" }
+  - { name: "Rodriguez, Masuko and Yamanaka 2022: what makes food photos look delicious (summary read)", url: "https://www.jstage.jst.go.jp/article/ijae/21/1/21_TJSKE-D-20-00076/_article" }
+  - { name: "Maier and Dost 2018: backgrounds in product photos (summary read)", url: "https://econpapers.repec.org/RePEc:eee:joreco:v:45:y:2018:i:c:p:207-220" }

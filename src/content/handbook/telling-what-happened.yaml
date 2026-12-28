@@ -1,0 +1,50 @@
+title: { en: Telling what happened, uk: Як розповісти про подію }
+summary:
+  en: How a wide, a middle and a near view tell one event together, what a caption adds, and what to say when a scene was set up.
+  uk: Як загальний, середній і крупний плани разом розповідають про одну подію, що додає підпис і що сказати, коли сцену влаштували для камери.
+cover: tuscany/26-pasta-table
+related: [making-a-series, subject-size, reading-a-photo, photographing-a-person, photographing-strangers, photo-data]
+figures:
+  class:
+    kind: steps
+    steps:
+      - label: { en: Wide, uk: Загальний }
+        image: tuscany/23-cooking-class
+        alt: { en: "Wide view: about twenty people, most of them in aprons, stand around a long wooden table with pasta and snacks. Most look towards the camera. A large ornate mirror hangs on the wall.", uk: "Загальний план: близько двадцяти людей, більшість у фартухах, стоять навколо довгого дерев’яного столу з пастою й закусками. Більшість дивиться в бік камери. На стіні висить велике пишне дзеркало." }
+        note: { en: "Who was there, and in what room.", uk: "Хто там був і в якій кімнаті." }
+      - label: { en: Middle, uk: Середній }
+        image: tuscany/24-cheers-kitchen
+        alt: { en: "Middle view: several people in aprons reach across the frame and touch wine glasses. Bottles stand on the table, and the same mirror is behind them.", uk: "Середній план: кілька людей у фартухах простягають руки через кадр і цокаються келихами. На столі пляшки, позаду те саме дзеркало." }
+        note: { en: "What people did.", uk: "Що люди робили." }
+      - label: { en: Near, uk: Крупний }
+        image: tuscany/26-pasta-table
+        alt: { en: "Near view: boards of floured pasta and small toasts with tomato on the wooden table. Behind it are aprons and hands, and no face.", uk: "Крупний план: дошки з пастою в борошні й маленькі тости з помідорами на дерев’яному столі. За ним видно фартухи й руки, без облич." }
+        note: { en: "What was on the table. No face is needed for this part.", uk: "Що було на столі. Для цієї частини облич не потрібно." }
+    caption:
+      en: One cooking class in three photos. The mirror links the first two, and the boards on the table link the first and the third.
+      uk: Один кулінарний майстер-клас на трьох фото. Перші два пов’язує дзеркало, а перше й третє пов’язують дошки на столі.
+  words:
+    kind: steps
+    steps:
+      - label: { en: No words, uk: Без слів }
+        image: occupied-childhood/04-chalk-hearts
+        alt: { en: "Chalk drawings of a cat, two hearts and a star on grey paving stones, with dry leaves and a black shoe.", uk: "Крейдяні малюнки кота, двох сердець і зірки на сірій бруківці, поруч сухе листя й чорний черевик." }
+        note: { en: "Chalk drawings, dry leaves, a shoe.", uk: "Малюнки крейдою, сухе листя, черевик." }
+      - label: { en: Caption, uk: Підпис }
+        image: occupied-childhood/04-chalk-hearts
+        alt: { en: "The same photo, now read with its caption, Chalk on the pavement, Odesa.", uk: "Те саме фото, тепер із підписом «Крейда на тротуарі», Одеса." }
+        note: { en: "“Chalk on the pavement”, Odesa. Now there is a place.", uk: "«Крейда на тротуарі», Одеса. Тепер відомо місце." }
+      - label: { en: Album, uk: Альбом }
+        image: occupied-childhood/04-chalk-hearts
+        alt: { en: "The same photo, now read with the title of its album, Occupied Childhood, and the album’s summary about war.", uk: "Те саме фото, тепер із назвою альбому «Окуповане дитинство» і його описом, у якому йдеться про війну." }
+        note: { en: "The album is called “Occupied Childhood”. Its summary speaks of a childhood that war has put out of reach.", uk: "Альбом називається «Окуповане дитинство». У його описі йдеться про дитинство, яке війна зробила недосяжним." }
+    caption:
+      en: The photo is the same three times. Only the words from this site change.
+      uk: Тричі те саме фото. Змінюються лише слова, взяті з цього сайту.
+sources:
+  - { name: "Georgia State University, 2016: wide, medium and close-up shots (student sheet)", url: "https://sites.gsu.edu/assignmedia/files/2016/08/StuDoc_Photo-Composition_82016-scp431.pdf" }
+  - { name: "World Press Photo: what is required in captions, 2027 contest", url: "https://www.worldpressphoto.org/contest/what-is-required-in-captions" }
+  - { name: "World Press Photo: what counts as manipulation, 2027 contest", url: "https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation" }
+  - { name: "Associated Press: telling the story, rules for its journalists", url: "https://www.ap.org/about/news-values-and-principles/telling-the-story/" }
+  - { name: "US National Park Service: glaciers photographed again from the same place", url: "https://www.nps.gov/glac/learn/nature/glacier-repeat-photos.htm" }
+  - { name: "Azeem and others, 2022: captions and feelings towards people in photos", url: "https://mprcenter.org/review/?p=2185" }

@@ -111,6 +111,13 @@
 		],
 		"photo": "rome/34-bell-tower"
 	},
+	"blueprints-and-photograms/shadow-in-blue": {
+		"size": [
+			1600,
+			1066
+		],
+		"photo": "day-in-bratislava/19-gravel-shadow"
+	},
 	"blur-and-vignette/swan-all-blurred": {
 		"size": [
 			1067,
@@ -124,6 +131,34 @@
 			1061
 		],
 		"photo": "lviv/28-turbines-on-the-ridge"
+	},
+	"bright-and-dark-on-film/stripes-more-light": {
+		"size": [
+			1600,
+			1067
+		],
+		"photo": "day-in-bratislava/05-light-stripes"
+	},
+	"camera-gadgets/dog-dots": {
+		"size": [
+			1600,
+			1273
+		],
+		"photo": "lviv/32-dog"
+	},
+	"camera-gadgets/dog-grey": {
+		"size": [
+			1600,
+			1273
+		],
+		"photo": "lviv/32-dog"
+	},
+	"camera-gadgets/dog-one-limit": {
+		"size": [
+			1600,
+			1273
+		],
+		"photo": "lviv/32-dog"
 	},
 	"camera-shake/burners-close": {
 		"size": [
@@ -335,6 +370,13 @@
 		],
 		"photo": "vienna/24-chandeliers"
 	},
+	"developing-film/wheel-as-negative": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "vienna/27-riesenrad"
+	},
 	"diagonal-method/gull-eye-on-the-line": {
 		"size": [
 			1600,
@@ -503,6 +545,69 @@
 		],
 		"photo": "geneva/04-three-swans"
 	},
+	"film-and-sensor-sizes/lantern-half": {
+		"size": [
+			1400,
+			928
+		],
+		"photo": "lviv/20-lantern"
+	},
+	"film-and-sensor-sizes/lantern-quarter": {
+		"size": [
+			700,
+			464
+		],
+		"photo": "lviv/20-lantern"
+	},
+	"film-speed/sky-160": {
+		"size": [
+			448,
+			305
+		],
+		"photo": "cote-d-azur/19-bell-tower"
+	},
+	"film-speed/sky-800": {
+		"size": [
+			448,
+			297
+		],
+		"photo": "lviv/22-opera-house"
+	},
+	"first-darkroom-print/hard": {
+		"size": [
+			1073,
+			1600
+		],
+		"photo": "tuscany/03-window-to-valley"
+	},
+	"first-darkroom-print/soft": {
+		"size": [
+			1073,
+			1600
+		],
+		"photo": "tuscany/03-window-to-valley"
+	},
+	"first-darkroom-print/strip-16s": {
+		"size": [
+			1073,
+			1600
+		],
+		"photo": "cote-d-azur/11-tiled-stairs"
+	},
+	"first-darkroom-print/strip-2s": {
+		"size": [
+			1073,
+			1600
+		],
+		"photo": "cote-d-azur/11-tiled-stairs"
+	},
+	"first-darkroom-print/strip-4s": {
+		"size": [
+			1073,
+			1600
+		],
+		"photo": "cote-d-azur/11-tiled-stairs"
+	},
 	"flash/blossom-less": {
 		"size": [
 			1600,
@@ -594,6 +699,48 @@
 		],
 		"photo": "geneva/22-pollarded-tree"
 	},
+	"how-a-sensor-works/fruit-row": {
+		"size": [
+			1400,
+			597
+		],
+		"photo": "malaga/23-prickly-pears"
+	},
+	"how-a-sensor-works/fruit-row-grey": {
+		"size": [
+			1400,
+			597
+		],
+		"photo": "malaga/23-prickly-pears"
+	},
+	"how-a-sensor-works/one-fruit": {
+		"size": [
+			280,
+			280
+		],
+		"photo": "malaga/23-prickly-pears"
+	},
+	"how-film-works/wall-and-branches": {
+		"size": [
+			469,
+			313
+		],
+		"photo": "cote-d-azur/10-cafe-table"
+	},
+	"how-long-prints-last/faded-in-light": {
+		"size": [
+			1089,
+			1600
+		],
+		"photo": "cote-d-azur/17-table-for-two"
+	},
+	"how-long-prints-last/faded-in-the-dark": {
+		"size": [
+			1089,
+			1600
+		],
+		"photo": "cote-d-azur/17-table-for-two"
+	},
 	"in-camera-look/roofs-detail": {
 		"size": [
 			1120,
@@ -629,6 +776,20 @@
 		],
 		"photo": "cote-d-azur/22-roofs-and-sea"
 	},
+	"inside-a-lens/front-ring": {
+		"size": [
+			425,
+			425
+		],
+		"photo": "low-sun-on-the-water/02-glass-shadow"
+	},
+	"inside-a-lens/window-reflection": {
+		"size": [
+			840,
+			557
+		],
+		"photo": "rome/16-statue-in-window"
+	},
 	"iso/gull-much-noise": {
 		"size": [
 			1600,
@@ -642,6 +803,13 @@
 			1067
 		],
 		"photo": "geneva/09-gull-taking-off"
+	},
+	"keeping-film/house-fogged": {
+		"size": [
+			1089,
+			1600
+		],
+		"photo": "tuscany/22-yellow-house"
 	},
 	"kelvin-and-tint/net-cooler": {
 		"size": [
@@ -671,6 +839,13 @@
 		],
 		"photo": "geneva/27-net-and-rope"
 	},
+	"kinds-of-print/print-surface": {
+		"size": [
+			588,
+			390
+		],
+		"photo": "vienna/11-cutting-mat"
+	},
 	"layers-and-depth/bay-without-near-plane": {
 		"size": [
 			1400,
@@ -691,6 +866,20 @@
 			457
 		],
 		"photo": "cote-d-azur/19-bell-tower"
+	},
+	"learning-to-see/lion-and-number": {
+		"size": [
+			1120,
+			762
+		],
+		"photo": "tuscany/27-number-23"
+	},
+	"lens-traits/film-glow": {
+		"size": [
+			448,
+			371
+		],
+		"photo": "lviv/11-dominican-church"
 	},
 	"lens-traits/flare-circles": {
 		"size": [
@@ -839,6 +1028,13 @@
 		],
 		"photo": "geneva/13-sparrows-on-a-plate"
 	},
+	"old-lenses-new-camera/duck-smaller-sensor": {
+		"size": [
+			1600,
+			1069
+		],
+		"photo": "vienna/38-duck-on-the-bank"
+	},
 	"patterns/bells-only": {
 		"size": [
 			1001,
@@ -859,6 +1055,27 @@
 			506
 		],
 		"photo": "cote-d-azur/18-ivy-window"
+	},
+	"photo-paper/lighter-black": {
+		"size": [
+			1600,
+			1073
+		],
+		"photo": "cote-d-azur/15-wave-rocks"
+	},
+	"photo-paper/yellower-white": {
+		"size": [
+			1600,
+			1073
+		],
+		"photo": "cote-d-azur/15-wave-rocks"
+	},
+	"photos-for-everyone/alpenrose-grey": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "dolomites-venice-milan/18-alpenrose-lake"
 	},
 	"picture-styles/goal-faded": {
 		"size": [
@@ -881,6 +1098,41 @@
 		],
 		"photo": "geneva/23-goal-in-the-park"
 	},
+	"pinhole-camera/car-large-hole": {
+		"size": [
+			1073,
+			1600
+		],
+		"photo": "tuscany/06-fiat-500"
+	},
+	"pinhole-camera/car-small-hole": {
+		"size": [
+			1073,
+			1600
+		],
+		"photo": "tuscany/06-fiat-500"
+	},
+	"pinhole-camera/light-on-the-path": {
+		"size": [
+			844,
+			560
+		],
+		"photo": "tuscany/04-pergola-path"
+	},
+	"printed-and-kit-cameras/leak-left": {
+		"size": [
+			924,
+			613
+		],
+		"photo": "warsaw/05-lake-view"
+	},
+	"printed-and-kit-cameras/leak-right": {
+		"size": [
+			924,
+			613
+		],
+		"photo": "warsaw/05-lake-view"
+	},
 	"rabatment/boardwalk-square": {
 		"size": [
 			1600,
@@ -894,6 +1146,34 @@
 			1600
 		],
 		"photo": "shot:villa-under-clouds-darker"
+	},
+	"reading-a-photo/windscreen": {
+		"size": [
+			1400,
+			928
+		],
+		"photo": "vienna/33-drivers"
+	},
+	"real-edited-or-generated/wall-cropped": {
+		"size": [
+			840,
+			557
+		],
+		"photo": "vienna/30-painted-windows"
+	},
+	"real-edited-or-generated/wall-grey": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "vienna/30-painted-windows"
+	},
+	"real-edited-or-generated/wall-shifted": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "vienna/30-painted-windows"
 	},
 	"room-ahead/swan-equal": {
 		"size": [
@@ -929,6 +1209,48 @@
 			1027
 		],
 		"photo": "geneva/07-leaf-on-water"
+	},
+	"scanning-negatives/flowers-fine-detail": {
+		"size": [
+			560,
+			371
+		],
+		"photo": "cote-d-azur/02-crochet-flowers"
+	},
+	"scanning-negatives/flowers-harder-cooler": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "cote-d-azur/02-crochet-flowers"
+	},
+	"scanning-negatives/flowers-less-detail": {
+		"size": [
+			560,
+			371
+		],
+		"photo": "cote-d-azur/02-crochet-flowers"
+	},
+	"scanning-negatives/flowers-lighter-warmer": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "cote-d-azur/02-crochet-flowers"
+	},
+	"screen-and-print/letter-box-dim-room": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "vienna/34-letter-box"
+	},
+	"screen-and-print/letter-box-smaller-range": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "vienna/34-letter-box"
 	},
 	"separation/dragonfly-grey": {
 		"size": [
@@ -1000,6 +1322,13 @@
 		],
 		"photo": "tuscany/20-valley-view"
 	},
+	"short-history/garden-grey": {
+		"size": [
+			1081,
+			1600
+		],
+		"photo": "cote-d-azur/26-villa-garden"
+	},
 	"shutter-speed/gull-close": {
 		"size": [
 			1176,
@@ -1062,6 +1391,20 @@
 			1228
 		],
 		"photo": "barcelona/12-gothic-window"
+	},
+	"talking-about-photos/gap-without-wall": {
+		"size": [
+			1061,
+			1600
+		],
+		"photo": "warsaw/02-window-slit"
+	},
+	"telling-film-from-digital/ducks-with-grain": {
+		"size": [
+			1288,
+			859
+		],
+		"photo": "vienna/12-ducks"
 	},
 	"tone-sliders/boats-blacks-down": {
 		"size": [
@@ -1133,6 +1476,34 @@
 		],
 		"photo": "dolomites-venice-milan/19-sforza-courtyard"
 	},
+	"viewfinders/courtyard-half-turn": {
+		"size": [
+			1600,
+			1600
+		],
+		"photo": "lviv/07-courtyard-tower"
+	},
+	"viewfinders/courtyard-square": {
+		"size": [
+			1600,
+			1600
+		],
+		"photo": "lviv/07-courtyard-tower"
+	},
+	"viewfinders/two-openings": {
+		"size": [
+			1064,
+			714
+		],
+		"photo": "vienna/35-o-product-book"
+	},
+	"what-a-camera-is/compact-closer": {
+		"size": [
+			924,
+			613
+		],
+		"photo": "vienna/09-japanese-design"
+	},
 	"white-balance-in-editing/press-swan": {
 		"size": [
 			1600,
@@ -1146,5 +1517,40 @@
 			1067
 		],
 		"photo": "geneva/01-swan-preening"
+	},
+	"shadows/one-stop": {
+		"size": [
+			1089,
+			1600
+		],
+		"photo": "tuscany/31-vespa"
+	},
+	"shadows/two-stops": {
+		"size": [
+			1089,
+			1600
+		],
+		"photo": "tuscany/31-vespa"
+	},
+	"shadows/two-borders": {
+		"size": [
+			1143,
+			700
+		],
+		"photo": "tuscany/31-vespa"
+	},
+	"light-and-dark/gap-darker": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "warsaw/02-window-slit"
+	},
+	"light-and-dark/gap-lighter": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "warsaw/02-window-slit"
 	}
 }

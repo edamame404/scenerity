@@ -1,0 +1,58 @@
+title: { en: How a camera sensor works, uk: Як працює матриця камери }
+summary:
+  en: A sensor counts light at millions of points and cannot see colour by itself. Tiny filters and arithmetic add it.
+  uk: Матриця рахує світло в мільйонах точок, але сама кольору не бачить. Його додають крихітні фільтри й обчислення.
+cover: malaga/23-prickly-pears
+related: [how-film-works, film-and-digital, bright-and-dark-on-film, raw-and-jpeg, patterns, colour-space, iso, noise-reduction-and-grain]
+figures:
+  grey:
+    kind: compare
+    before:
+      image: edit:how-a-sensor-works/fruit-row
+      label: { en: With colour, uk: З кольором }
+      alt: { en: "A row of red prickly pears along the edge of a green cactus pad. One mark lies on a fruit in the left part of the row, the other on the green pad below.", uk: "Ряд червоних плодів опунції на краю зеленого листка кактуса. Одна позначка лежить на плоді в лівій частині ряду, друга на зеленому листку нижче." }
+      draw: [{ point: [0.248, 0.422] }, { point: [0.48, 0.609] }]
+    after:
+      image: edit:how-a-sensor-works/fruit-row-grey
+      label: { en: Lightness only, uk: Лише світлість }
+      alt: { en: "The same piece in greys. At the two marks the fruit and the pad have almost the same dark grey.", uk: "Той самий шматок у сірих тонах. Біля двох позначок плід і листок мають майже однаковий темно-сірий тон." }
+      draw: [{ point: [0.248, 0.422] }, { point: [0.48, 0.609] }]
+    edit: { en: "a piece was cut out, and in the second version the colour was removed.", uk: "вирізано шматок, а в другій версії прибрано колір." }
+    caption:
+      en: An imitation of light without colour, made from the finished photo. At the two marks the red fruit has a lightness of 38 out of 100 and the green pad 37. A sensor without filters would give somewhat different greys.
+      uk: Імітація світла без кольору, зроблена з готового фото. Біля двох позначок червоний плід має світлість 38 зі 100, а зелений листок 37. Матриця без фільтрів дала б дещо інші сірі тони.
+  mosaic:
+    kind: photo
+    image: edit:how-a-sensor-works/one-fruit
+    alt: { en: "One red fruit on a green pad under a grid of six by six squares. Circles mark every second square in every second row, nine in all.", uk: "Один червоний плід на зеленому листку під сіткою шість на шість квадратів. Кружечки позначають кожен другий квадрат у кожному другому рядку, разом дев’ять." }
+    draw:
+      - { box: [0, 0, 1, 1] }
+      - { line: [0.1667, 0, 0.1667, 1] }
+      - { line: [0.3333, 0, 0.3333, 1] }
+      - { line: [0.5, 0, 0.5, 1] }
+      - { line: [0.6667, 0, 0.6667, 1] }
+      - { line: [0.8333, 0, 0.8333, 1] }
+      - { line: [0, 0.1667, 1, 0.1667] }
+      - { line: [0, 0.3333, 1, 0.3333] }
+      - { line: [0, 0.5, 1, 0.5] }
+      - { line: [0, 0.6667, 1, 0.6667] }
+      - { line: [0, 0.8333, 1, 0.8333] }
+      - { point: [0.25, 0.0833] }
+      - { point: [0.5833, 0.0833] }
+      - { point: [0.9167, 0.0833] }
+      - { point: [0.25, 0.4167] }
+      - { point: [0.5833, 0.4167] }
+      - { point: [0.9167, 0.4167] }
+      - { point: [0.25, 0.75] }
+      - { point: [0.5833, 0.75] }
+      - { point: [0.9167, 0.75] }
+    edit: { en: "a small piece was cut out and is shown larger.", uk: "вирізано маленький шматок, його показано більшим." }
+    caption:
+      en: A drawing of the common pattern, with squares far larger than real ones. The nine circles stand for red filters. Of the other squares, 18 would be green and 9 blue. This photo comes from a Fujifilm X-T3, whose own pattern is different.
+      uk: Малюнок поширеного візерунка, квадрати на ньому значно більші за справжні. Дев’ять кружечків позначають червоні фільтри. З решти квадратів 18 були б зеленими, а 9 синіми. Це фото знято на Fujifilm X-T3, у якої візерунок інший.
+sources:
+  - { name: "Canon Science Lab: CMOS sensors", url: "https://global.canon/en/technology/s_labo/light/003/05.html" }
+  - { name: "Li, Gunturk and Zhang: Image demosaicing, a systematic survey", url: "https://www4.comp.polyu.edu.hk/~cslzhang/paper/conf/demosaicing_survey.pdf" }
+  - { name: "Fstoppers, October 2026: Fujifilm's X-Trans sensor (a magazine article)", url: "https://fstoppers.com/gear/fujifilms-x-trans-sensor-rebel-design-solved-one-problem-and-created-others-904208" }
+  - { name: "Sigma: specifications of the sd Quattro", url: "https://www.sigma-global.com/en/cameras/sd-quattro/" }
+  - { name: "Fujifilm X-T3 manual: specifications", url: "https://fujifilm-dsc.com/en/manual/x-t3/technical_notes/spec/" }

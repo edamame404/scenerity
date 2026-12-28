@@ -1,0 +1,14 @@
+{
+	"_source": "8f7efc947d79",
+	"title": "Cómo funciona el sensor de una cámara",
+	"summary": "Un sensor cuenta la luz en millones de puntos y por sí solo no ve el color. Lo añaden unos filtros diminutos y unos cálculos.",
+	"figures.grey.before.label": "Con color",
+	"figures.grey.before.alt": "Una hilera de higos chumbos rojos en el borde de la pala verde de una chumbera. Una marca está sobre un fruto en la parte izquierda de la hilera, y la otra, más abajo, sobre la pala verde.",
+	"figures.grey.after.label": "Solo la claridad",
+	"figures.grey.after.alt": "El mismo trozo en grises. En las dos marcas, el fruto y la pala tienen casi el mismo gris oscuro.",
+	"figures.grey.edit": "se recortó un trozo, y en la segunda versión se quitó el color.",
+	"figures.grey.caption": "Una imitación de la luz sin color, hecha a partir de la foto terminada. En las dos marcas, el fruto rojo tiene una claridad de 38 sobre 100, y la pala verde, de 37. Un sensor sin filtros daría unos grises algo distintos.",
+	"figures.mosaic.alt": "Un fruto rojo sobre una pala verde, debajo de una cuadrícula de seis por seis cuadrados. Unos círculos marcan uno de cada dos cuadrados en una de cada dos filas, nueve en total.",
+	"figures.mosaic.edit": "se recortó un trozo pequeño y se muestra más grande.",
+	"figures.mosaic.caption": "Un dibujo del patrón habitual, con cuadrados mucho más grandes que los de verdad. Los nueve círculos representan los filtros rojos. De los demás cuadrados, 18 serían verdes y 9 azules. Esta foto es de una Fujifilm X-T3, cuyo propio patrón es distinto."
+}

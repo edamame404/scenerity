@@ -15,7 +15,8 @@
 		"geometry": "Geometrie",
 		"light": "Licht",
 		"editing": "Bearbeitung",
-		"file": "Datei"
+		"file": "Datei",
+		"guide": "Leitfaden"
 	},
 	"lines": "Linien anzeigen",
 	"before": "Vorher",
@@ -66,6 +67,26 @@
 		"editing": {
 			"title": "Bearbeitung Schritt für Schritt",
 			"summary": "Was jeder Bearbeitungsschritt an einem fertigen Foto verändert und was er kostet. Jedes Beispiel ist eine Bearbeitung, die für den Artikel gemacht wurde."
+		},
+		"subjects": {
+			"title": "Menschen und Motive",
+			"summary": "Was sich ändert, wenn ein Mensch, ein Gegenstand oder ein Ort vor der Kamera ist."
+		},
+		"film": {
+			"title": "Film und digital",
+			"summary": "Was Film und Sensor gemeinsam haben, worin sie sich unterscheiden und wie man mit einem Film arbeitet."
+		},
+		"cameras": {
+			"title": "Kameras",
+			"summary": "Woraus eine Kamera besteht, welche Arten es gibt, wie man hindurchschaut und wie Menschen eigene bauen."
+		},
+		"prints": {
+			"title": "Abzüge",
+			"summary": "Wie ein Foto auf Papier kommt, warum es dort anders aussieht und wie lange es hält."
+		},
+		"looking": {
+			"title": "Ansehen, auswählen, aufbewahren",
+			"summary": "Wie man Fotos liest, unter ihnen auswählt, sie sicher aufbewahrt und mit anderen teilt."
 		}
 	}
 }

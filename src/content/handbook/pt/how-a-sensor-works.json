@@ -1,0 +1,14 @@
+{
+	"_source": "8f7efc947d79",
+	"title": "Como funciona o sensor da câmera",
+	"summary": "Um sensor conta a luz em milhões de pontos e não consegue ver a cor sozinho. Filtros minúsculos e cálculos a acrescentam.",
+	"figures.grey.before.label": "Com cor",
+	"figures.grey.before.alt": "Uma fileira de figos-da-índia vermelhos na borda de uma palma verde de cacto. Uma marca fica sobre um fruto na parte esquerda da fileira, a outra, sobre a palma verde abaixo.",
+	"figures.grey.after.label": "Só o claro e o escuro",
+	"figures.grey.after.alt": "O mesmo trecho em tons de cinza. Nas duas marcas, o fruto e a palma têm quase o mesmo cinza-escuro.",
+	"figures.grey.edit": "um trecho foi recortado e, na segunda versão, a cor foi retirada.",
+	"figures.grey.caption": "Uma imitação da luz sem cor, feita a partir da foto pronta. Nas duas marcas, o fruto vermelho tem luminosidade 38 em 100, e a palma verde, 37. Um sensor sem filtros daria cinzas um pouco diferentes.",
+	"figures.mosaic.alt": "Um fruto vermelho em uma palma verde, sob uma grade de seis por seis quadrados. Círculos marcam um quadrado sim, outro não, em linhas alternadas, nove ao todo.",
+	"figures.mosaic.edit": "um trecho pequeno foi recortado e aparece ampliado.",
+	"figures.mosaic.caption": "Um desenho do padrão comum, com quadrados muito maiores do que os reais. Os nove círculos representam filtros vermelhos. Dos outros quadrados, 18 seriam verdes e 9, azuis. Esta foto vem de uma Fujifilm X-T3, cujo próprio padrão é diferente."
+}

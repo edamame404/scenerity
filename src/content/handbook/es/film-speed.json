@@ -1,0 +1,14 @@
+{
+	"_source": "9935362dcb77",
+	"title": "Sensibilidad de la película",
+	"summary": "El número de la caja dice cuánta luz necesita una película. Puedes poner en la cámara uno más alto y revelar durante más tiempo, y eso cuesta detalle en las sombras.",
+	"figures.night.caption": "Una iglesia iluminada con focos por la noche, en Kodak Portra 800. Las columnas iluminadas se ven con claridad, las estatuas son casi de un blanco liso y buena parte del resto está cerca del negro. Un número más alto necesita menos luz, pero una escena oscura puede superar aun así lo que registra la película.",
+	"figures.skies.items.0.label": "Película menos sensible",
+	"figures.skies.items.0.note": "Kodak Portra 160.",
+	"figures.skies.items.0.alt": "Un trozo pequeño de cielo pálido y brumoso, ampliado. Se distinguen apenas unas motas finas.",
+	"figures.skies.items.1.label": "Película más sensible",
+	"figures.skies.items.1.note": "Kodak Portra 800.",
+	"figures.skies.items.1.alt": "Un trozo pequeño de cielo azul con nubes finas, ampliado. Las motas se ven con facilidad, sobre todo en el azul más oscuro.",
+	"figures.skies.edit": "de cada una de las dos fotos se recortó un trozo de cielo, el 16 % del ancho y del alto.",
+	"figures.skies.caption": "Cielo de dos fotos en película de 35 mm. En la segunda, las motas son más fuertes. La película es solo una de las causas posibles, porque también son distintas la luz, la luminosidad del cielo y quizá el escaneo."
+}

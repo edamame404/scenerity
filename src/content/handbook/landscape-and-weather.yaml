@@ -1,0 +1,36 @@
+title: { en: Landscape and weather, uk: Пейзаж і погода }
+summary:
+  en: A mountain stays where it is. What you choose is the place you stand, the hour and the weather. How to plan for fog, rain and snow, and when to leave.
+  uk: Гора нікуди не рухається. Ви обираєте, де стати, о котрій годині та за якої погоди знімати. Як планувати зйомку в туман, дощ і сніг і коли краще піти.
+cover: dolomites-venice-milan/04-storm-meadow
+related: [horizon-placement, layers-and-depth, time-of-day, light-direction, exposure-compensation, shutter-speed]
+figures:
+  massif:
+    kind: pair
+    items:
+      - image: dolomites-venice-milan/03-dolomites-village
+        label: { en: Broken cloud, uk: Хмари з просвітами }
+        alt: { en: "A long rock massif under a blue sky with white clouds. Cloud covers the highest part. Dark trees stand in front, and a green slope with houses is at the lower left.", uk: "Довгий скелястий масив під блакитним небом із білими хмарами. Найвища частина в хмарі. Попереду темні дерева, ліворуч унизу зелений схил із будинками." }
+        note: { en: "Blue sky is visible. Cloud hides the highest part of the ridge.", uk: "Видно блакитне небо. Найвищу частину хребта закриває хмара." }
+      - image: dolomites-venice-milan/04-storm-meadow
+        label: { en: Closed cloud, uk: Суцільні хмари }
+        alt: { en: "The same massif under a sky almost full of grey cloud. More of the ridge can be seen. A wide meadow with small white flowers fills the foreground.", uk: "Той самий масив під небом, майже повністю вкритим сірими хмарами. Хребта видно більше. Передній план займає широкий луг із дрібними білими квітами." }
+        note: { en: "Grey cloud fills almost the whole sky, and more of the ridge is in view.", uk: "Сірі хмари заповнюють майже все небо, а хребта видно більше." }
+    caption:
+      en: One massif, two skies and two places to stand. In the first photo trees fill the front, in the second an open meadow does.
+      uk: Один масив, два різні стани неба і дві точки зйомки. На першому фото попереду дерева, на другому відкритий луг.
+  peak:
+    kind: photo
+    image: dolomites-venice-milan/01-foggy-peak
+    caption:
+      en: Cloud touches the upper left side of the rock and hides its edge there. The right edge stands out sharply, and the green branches in front keep their colour.
+      uk: Хмара торкається скелі вгорі ліворуч і ховає там її край. Правий край видно чітко, а зелені гілки попереду зберігають колір.
+sources:
+  - { name: "Met Office: what is fog", url: "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog" }
+  - { name: "US National Weather Service: rainbows", url: "https://www.weather.gov/fgz/Rainbow" }
+  - { name: "US National Weather Service: lightning safety outdoors", url: "https://www.weather.gov/safety/lightning-outdoors" }
+  - { name: "Adobe: rain photography", url: "https://www.adobe.com/creativecloud/photography/type/rain-photography.html" }
+  - { name: "Sony help guide: moisture condensation", url: "https://helpguide.sony.net/cam/1640/v1/en/contents/TP0000912320.html" }
+  - { name: "US National Park Service, Mount Rainier: wildflowers and trails", url: "https://www.nps.gov/mora/planyourvisit/wildflower-status.htm" }
+  - { name: "Tasser and others 2023: clouds in landscape photographs", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10381034/" }
+  - { name: "University of Exeter: study of sunrise, sunset and rarer weather", url: "https://news.exeter.ac.uk/?p=771" }

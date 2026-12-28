@@ -1,0 +1,83 @@
+title: { en: Shadows in photography, uk: Тіні у фотографії }
+summary:
+  en: A shadow is a place where a thing keeps light away. Its edge, length and colour tell about the light, and its shape tells about things, also those outside the picture.
+  uk: Тінь виникає там, куди річ не пускає світло. Її край, довжина й колір розповідають про світло, а форма про речі, навіть ті, яких немає в кадрі.
+cover: day-in-bratislava/19-gravel-shadow
+related: [hard-and-soft-light, light-direction, time-of-day, light-and-dark, light-you-set-up]
+figures:
+  kinds:
+    kind: pair
+    items:
+      - image: barcelona/35-cemetery-columns
+        label: { en: Its own shadow, uk: Власна тінь }
+        draw: [{ box: [0.78, 0.45, 0.11, 0.3] }]
+        note: { en: "The right side of the round column is turned away from the light and gets darker, so the column looks round.", uk: "Правий бік круглої колони повернений від світла й темнішає, тож колона здається круглою." }
+      - image: cote-d-azur/06-agave
+        label: { en: A thrown shadow, uk: Падаюча тінь }
+        draw: [{ path: [[0.76, 0.68], [0.745, 0.75], [0.72, 0.8], [0.68, 0.845], [0.63, 0.88], [0.585, 0.9]] }]
+        note: { en: "The line follows the clear border of a shadow that lies across a leaf in the sun.", uk: "Лінія йде вздовж чіткої межі тіні, що лежить поперек листка на сонці." }
+    caption:
+      en: Two ways a part of a thing gets dark. The light never reaches the far side of the column directly. On the leaf, something stands in its way.
+      uk: Два способи, у які частина речі темнішає. На дальній бік колони світло не потрапляє прямо. На листку щось стоїть у нього на шляху.
+  borders:
+    kind: photo
+    image: edit:shadows/two-borders
+    alt: { en: "The lower left part of the photo with the scooter: pale paving in the sun, the scooter's shadow with clear edges, and a wide bluish shade on the right with a blurred border", uk: "Нижня ліва частина фото зі скутером: світла бруківка на сонці, тінь скутера з чіткими краями і широка синювата тінь праворуч із розмитою межею" }
+    edit: { en: cut to the lower left part, uk: вирізано нижню ліву частину }
+    caption:
+      en: The scooter's shadow on the ground has clear edges. The border of the wide shade on the right is soft, which fits something that stands further away. What throws it is outside the picture. The same kind of stone looks warm in the sun and bluish in the shade. The film and its scan may add to that.
+      uk: Тінь скутера на землі має чіткі краї. Межа широкої тіні праворуч м’яка, і це схоже на річ, що стоїть далі. Що саме кидає цю тінь, на фото не видно. Такий самий камінь на сонці здається теплим, а в тіні синюватим. Плівка та її сканування теж могли на це вплинути.
+  gap:
+    kind: pair
+    items:
+      - image: day-in-bratislava/06-lizard
+        label: { en: Touching and apart, uk: Разом і окремо }
+        draw: [{ box: [0.21, 0.5, 0.08, 0.25] }]
+        note: { en: "Under the body the shadow meets the lizard. The tail hangs over the edge of the kerb, and its shadow (in the box) lies beside it.", uk: "Під тілом тінь сходиться з ящіркою. Хвіст звисає з краю бордюру, і його тінь (у рамці) лежить поруч." }
+      - image: tuscany/12-glitter-ring
+        label: { en: Well apart, uk: Далеко одне від одного }
+        draw: [{ box: [0.18, 0.45, 0.36, 0.37] }]
+        note: { en: "The ring floats, and its shadow (in the box) lies lower down in the pool. The shadow keeps the turquoise of the water.", uk: "Круг плаває, а його тінь (у рамці) лежить нижче, у басейні. Тінь зберігає бірюзовий колір води." }
+    caption:
+      en: A gap between a thing and its shadow is a sign that the thing does not touch the surface there.
+      uk: Проміжок між річчю та її тінню є ознакою того, що в цьому місці річ не торкається поверхні.
+  outside:
+    kind: photo
+    image: day-in-bratislava/19-gravel-shadow
+    caption:
+      en: The branch itself is outside the picture. Its shadow shows how it forks, and the single stones are easy to see in the light and hard to see in the dark.
+      uk: Самої гілки на фото немає. Її тінь показує, як вона розгалужується, а окремі камінці легко розгледіти на світлі й важко в темряві.
+  opened:
+    kind: steps
+    steps:
+      - image: tuscany/31-vespa
+        label: { en: As published, uk: Як на сайті }
+        alt: { en: "A scooter in a narrow street, the paving on the right in deep shade, the sunny wall on the left pale with its texture still visible", uk: "Скутер на вузькій вулиці, бруківка праворуч у глибокій тіні, сонячна стіна ліворуч світла, її фактуру ще видно" }
+      - image: edit:shadows/one-stop
+        label: { en: One stop lighter, uk: На ступінь світліше }
+        alt: { en: "The same photo lighter: the stones in the shade are clearer, much of the sunny wall and the sky is white", uk: "Те саме фото, світліше: камені в тіні видно краще, велика частина сонячної стіни й небо білі" }
+      - image: edit:shadows/two-stops
+        label: { en: Two stops lighter, uk: На два ступені світліше }
+        alt: { en: "The same photo lighter still: the shaded street is clear, most of the sunny wall, the windscreen and the lit paving has turned white and lost its detail", uk: "Те саме фото ще світліше: вулицю в тіні добре видно, а сонячна стіна, вітрове скло й освітлена бруківка здебільшого побіліли і втратили деталі" }
+    edit: { en: "the whole picture made lighter by one stop and by two", uk: "усе фото зроблено світлішим на один і на два ступені" }
+    caption:
+      en: The shade opens step by step, and the sunny parts turn white. This imitates a longer exposure. A file with more detail in the bright parts would keep more of them.
+      uk: Тінь крок за кроком відкривається, а сонячні місця біліють. Це імітація довшої експозиції. Файл, у якому більше деталей у світлих місцях, зберіг би їх краще.
+sources:
+  - { name: "Shadow, Wikipedia", url: "https://en.wikipedia.org/wiki/Shadow" }
+  - { name: "University of Illinois: umbras and penumbras", url: "https://van.physics.illinois.edu/ask/listing/2068" }
+  - { name: "Stony Brook University: the geometry of sunlight (a student project)", url: "https://www.stonybrook.edu/laser/_mar/spring12/report/index.html" }
+  - { name: "Churma 1994: Blue shadows (summary read)", url: "https://opg.optica.org/ao/abstract.cfm?URI=AO-33-21-4719" }
+  - { name: "Datacolor: natural daylight measured", url: "https://www.datacolor.com/spyder/blog/how-to-simulate-natural-daylight-with-video-lights-indoors/" }
+  - { name: "Holdrege 2022: Shadows and the sun", url: "https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun" }
+  - { name: "NASA: eclipse in the shade", url: "https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/" }
+  - { name: "NASA: eclipse safety", url: "https://science.nasa.gov/eclipses/safety/" }
+  - { name: "Victoria and Albert Museum: Paul Strand, Abstraction, Porch Shadows", url: "https://collections.vam.ac.uk/item/O1458182/abstraction-porch-shadows-photograph-paul-strand" }
+  - { name: "Museum of Modern Art: Robert Slifkin on Lee Friedlander", url: "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf" }
+  - { name: "Cleveland Museum of Art: Edward Hopper, Night Shadows", url: "https://clevelandart.org/art/1959.298" }
+  - { name: "Digital Photography School: portraits in the shade", url: "https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/" }
+  - { name: "Nikon: high speed sync", url: "https://www.nikonusa.com/learn-and-explore/a/tips-and-techniques/high-speed-sync-a-flash-technique-to-add-a-pro-touch-to-your-photographs.html" }
+  - { name: "Kersten Lab, University of Minnesota: moving shadows and depth", url: "https://kerstenlab.psych.umn.edu/demos/shadows" }
+  - { name: "Kersten and Mamassian: Cast shadow illusions (parts read)", url: "https://kerstenlab.psych.umn.edu/fulltext/Kersten2016.pdf" }
+  - { name: "Cavanagh, Casati and Elder 2021: Scaling depth from shadow offset (summary read)", url: "https://digitalcommons.dartmouth.edu/facoa/4144" }
+  - { name: "Rensink and Cavanagh 2004: shadows in visual search", url: "https://www.cs.ubc.ca/~rensink/publications/download/Rensink&Cavanagh-04.pdf" }

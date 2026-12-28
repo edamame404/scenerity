@@ -1,0 +1,17 @@
+{
+	"_source": "7ffc4ea3b497",
+	"title": "屏幕和纸上为什么不一样",
+	"summary": "屏幕会发光，纸只反射照在上面的光。屏幕亮度、房间里的光，以及针对纸张的预览，能让两者更接近。",
+	"figures.light.caption": "垫子上的印刷卡片和撕下的纸，一部分在阳光里，一部分在阴影里。左下方的纸从阳光伸进阴影，其中一张一头看起来近乎白色，另一头近乎黑色。",
+	"figures.steps.steps.0.label": "网站原样",
+	"figures.steps.steps.0.alt": "灰墙上一个亮黄色的信箱，右边的墙上有浓烈的橙色条纹。",
+	"figures.steps.steps.0.note": "这个网站上照片的颜色和影调。",
+	"figures.steps.steps.1.label": "范围变小",
+	"figures.steps.steps.1.alt": "同一个信箱，黄色和橙色更淡。黑色的柱子成了深灰，白色的天空成了浅灰。",
+	"figures.steps.steps.1.note": "黑变亮了，白变暗了，浓烈的颜色变弱了。",
+	"figures.steps.steps.2.label": "光也变少",
+	"figures.steps.steps.2.alt": "更淡的那个版本，整体又变暗了。天空是中灰，远处的白色汽车成了灰色。",
+	"figures.steps.steps.2.note": "同一个版本，光减少一半。",
+	"figures.steps.edit": "对比度和颜色浓度降低了 22%，最后一个版本还调暗了一挡。",
+	"figures.steps.caption": "这是模仿的效果，幅度选得能看出差别。没有测量过任何纸张，真实的照片差别可能更小，也可能是另一种样子。"
+}

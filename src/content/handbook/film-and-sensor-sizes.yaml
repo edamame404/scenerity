@@ -1,0 +1,44 @@
+title: { en: Film and sensor sizes, uk: Розміри плівки й матриці }
+summary:
+  en: What 35 mm, medium format, full frame and APS-C mean, and why a larger negative shows less grain in a print of the same size.
+  uk: Що означають 35 мм, середній формат, повний кадр і APS-C і чому на відбитку того самого розміру більший негатив показує менше зерна.
+cover: rome/26-colosseum-wall
+related: [distance-and-focal-length, choosing-a-film, noise-reduction-and-grain, depth-of-field, film-to-digital-and-back, aspect-ratio]
+figures:
+  sensor:
+    kind: photo
+    image: rome/26-colosseum-wall
+    alt: { en: "The upper levels of the Colosseum wall in brick and pale stone under a blue sky. A box around the middle covers about two thirds of the width and of the height. It leaves out most of the sky on the left and the arches along the bottom.", uk: "Верхні яруси стіни Колізею з цегли й світлого каменю під блакитним небом. Рамка посередині охоплює близько двох третин ширини й висоти. Поза нею лишилися більша частина неба ліворуч і арки вздовж нижнього краю." }
+    draw: [{ box: [0.1736, 0.175, 0.6528, 0.65] }]
+    caption:
+      en: Taken on 35 mm film with a 50 mm lens. The box is calculated. It shows what an APS-C sensor of 23.5 by 15.6 mm would take in through the same lens from the same place, if the published photo is the whole film frame.
+      uk: Знято на плівку 35 мм об’єктивом 50 мм. Рамку обчислено. Вона показує, що охопила б матриця APS-C розміром 23,5 на 15,6 мм із тим самим об’єктивом і з того самого місця, якщо опубліковане фото є цілим кадром плівки.
+  enlarged:
+    kind: steps
+    steps:
+      - image: lviv/20-lantern
+        label: { en: Whole frame, uk: Увесь кадр }
+        note: { en: "36 by 24 mm of film.", uk: "36 на 24 мм плівки." }
+        alt: { en: "A black lantern with gold ornament beside a pale column, a building behind it, against a blue sky with thin clouds. The sky looks almost smooth.", uk: "Чорний ліхтар із золотим оздобленням біля світлої колони, за ним будівля, на тлі блакитного неба з тонкими хмарами. Небо виглядає майже гладким." }
+      - image: "edit:film-and-sensor-sizes/lantern-half"
+        label: { en: Half the width, uk: Половина ширини }
+        note: { en: "18 by 12 mm.", uk: "18 на 12 мм." }
+        alt: { en: "Most of the lantern, a strip of the building and the sky on the right, shown twice as large. Fine specks can be seen in the sky.", uk: "Більша частина ліхтаря, смужка будівлі й небо праворуч, удвічі більші. У небі видно дрібні цятки." }
+      - image: "edit:film-and-sensor-sizes/lantern-quarter"
+        label: { en: A quarter of the width, uk: Чверть ширини }
+        note: { en: "9 by 6 mm.", uk: "9 на 6 мм." }
+        alt: { en: "The right edge of the lantern and the sky, shown four times as large. Specks cover the sky and the glass, and edges are softer.", uk: "Правий край ліхтаря й небо, збільшені вчетверо. Небо і скло вкриті цятками, а краї м’якші." }
+    edit: { en: "pieces were cut out and are shown larger.", uk: "вирізано шматки, їх показано більшими." }
+    caption:
+      en: One photo on Kodak Portra 800. The less film is spread over the same picture, the larger each speck looks. The millimetres assume that the published photo is the whole frame. The scan also affects how the specks look.
+      uk: Одне фото на плівці Kodak Portra 800. Що менший шматок плівки розтягнуто на те саме зображення, то більшою виглядає кожна цятка. Міліметри пораховано так, ніби опубліковане фото є цілим кадром. На вигляд цяток впливає і сканування.
+sources:
+  - { name: "Kodak Alaris, January 2025: Portra 400 data sheet E-4050, grain in prints from three negative sizes", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf" }
+  - { name: "135 film, Wikipedia: the 24 by 36 mm frame", url: "https://en.wikipedia.org/wiki/135_film" }
+  - { name: "120 film, Wikipedia: frame sizes", url: "https://en.wikipedia.org/wiki/120_film" }
+  - { name: "Karen Nakamura, photoethnography.com: film formats, frames per roll, half-frame", url: "https://www.photoethnography.com/ClassicCameras/filmformats" }
+  - { name: "Crop factor, Wikipedia: sizes of digital sensors", url: "https://en.wikipedia.org/wiki/Crop_factor" }
+  - { name: "Fujifilm X-T3 manual: specifications (sensor size)", url: "https://fujifilm-dsc.com/en/manual/x-t3/technical_notes/spec/" }
+  - { name: "Advanced Photo System, Wikipedia: the film that gave APS-C its name", url: "https://en.wikipedia.org/wiki/Advanced_Photo_System" }
+  - { name: "Image sensor format, Wikipedia: sensor size, noise and depth of field", url: "https://en.wikipedia.org/wiki/Image_sensor_format" }
+  - { name: "Roger Clark, Clarkvision: film in megapixels, one author's estimate", url: "https://clarkvision.com/articles/film.vs.digital.summary1/" }

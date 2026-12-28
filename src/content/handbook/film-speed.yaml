@@ -1,0 +1,40 @@
+title: { en: Film speed, uk: Чутливість плівки }
+summary:
+  en: The number on the box says how much light a film needs. You can set the camera to a higher one and develop the film for longer, and that costs detail in the shadows.
+  uk: Число на коробці каже, скільки світла потрібно плівці. На камері можна поставити більше, а плівку проявляти довше, але за це платять деталями в тінях.
+cover: lviv/11-dominican-church
+related: [iso, choosing-a-film, exposure, noise-reduction-and-grain, how-film-works, light-without-preview]
+figures:
+  night:
+    kind: photo
+    image: lviv/11-dominican-church
+    caption:
+      en: A church lit by floodlights at night, on Kodak Portra 800. The lit columns show clearly, the statues are almost plain white, and much of the rest is close to black. A higher number needs less light, but a dark scene can still go beyond what the film records.
+      uk: Церква в нічному підсвічуванні, плівка Kodak Portra 800. Освітлені колони добре видно, статуї майже суцільно білі, а значна частина решти кадру майже чорна. Більшому числу треба менше світла, але темна сцена однаково може вийти за межі того, що плівка здатна записати.
+  skies:
+    kind: pair
+    items:
+      - image: edit:film-speed/sky-160
+        label: { en: Slower film, uk: Менш чутлива плівка }
+        note: { en: "Kodak Portra 160.", uk: "Kodak Portra 160." }
+        alt: { en: "A small piece of pale, hazy sky, enlarged. Fine specks are faintly visible.", uk: "Збільшений шматочок блідого, імлистого неба. Дрібні цятки ледь помітні." }
+      - image: edit:film-speed/sky-800
+        label: { en: Faster film, uk: Чутливіша плівка }
+        note: { en: "Kodak Portra 800.", uk: "Kodak Portra 800." }
+        alt: { en: "A small piece of blue sky with thin cloud, enlarged. The specks are easy to see, most of all in the darker blue.", uk: "Збільшений шматочок синього неба з тонкими хмарами. Цятки добре видно, найбільше в темнішому синьому." }
+    edit: { en: "a piece of sky was cut out of each of two photos, 16 percent of the width and of the height.", uk: "з кожного з двох фото вирізано шматочок неба, 16 відсотків ширини й висоти." }
+    caption:
+      en: Sky from two photos on 35 mm film. The specks are stronger in the second. The film is only one possible reason, because the light, the brightness of the sky and perhaps the scan differ too.
+      uk: Небо з двох фото на плівці 35 мм. На другому цятки помітніші. Плівка є лише однією з можливих причин, бо різняться також світло, яскравість неба і, можливо, сканування.
+sources:
+  - { name: "Film speed, Wikipedia: ASA, DIN and ISO", url: "https://en.wikipedia.org/wiki/Film_speed" }
+  - { name: "Ilford, April 2010: HP5 Plus data sheet (copy at a gallery)", url: "https://mail.kennethleegallery.com/pdf/HP5Plus.pdf" }
+  - { name: "Ilford, 2015: film processing chart, the same times for HP5 Plus", url: "https://www.ilfordphoto.com/wp/wp-content/uploads/2017/03/Film-processing-chart-.pdf" }
+  - { name: "Ilford, October 2003: processing your first black and white film", url: "https://www.ilfordphoto.com/wp/wp-content/uploads/2017/04/Processing-your-first-black-and-white-film.pdf" }
+  - { name: "Kodak Alaris, 2016: T-MAX 400 data sheet F-4043", url: "https://kodakprofessional.com/sites/default/files/wysiwyg/pro/resources/f4043_TMax_400.pdf" }
+  - { name: "Kodak Alaris, August 2018: Ektachrome E100 data sheet E-4000", url: "https://cdn.shopify.com/s/files/1/0339/5113/files/e4000_ektachrome_100.pdf" }
+  - { name: "Kodak: push and pull processing of cinema film", url: "https://www.kodak.com/en/motion/page/push-pull-processing" }
+  - { name: "Kodak Alaris, January 2025: Portra 160 data sheet E-4051", url: "https://www.kodakprofessional.com/sites/default/files/2025-07/e4051.pdf" }
+  - { name: "Kodak Alaris, January 2025: Portra 400 data sheet E-4050", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf" }
+  - { name: "Kodak Alaris, January 2025: Portra 800 data sheet E-4040", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4040_Kodak_Portra_800.pdf" }
+  - { name: "Kodak Alaris, June 2023: Gold 200 data sheet E-7022", url: "https://www.kodakprofessional.com/sites/default/files/wysiwyg/pro/resources/E7022%20Gold%20tech%20sheet.pdf" }

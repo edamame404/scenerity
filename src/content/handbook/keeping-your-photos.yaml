@@ -1,0 +1,30 @@
+title: { en: Keeping your photos, uk: Як зберегти свої фото }
+summary:
+  en: How to sort photos so that you find them again, how many copies to keep and where, and how to store negatives.
+  uk: Як упорядкувати фото, щоб потім їх знайти, скільки копій мати й де, і як зберігати негативи.
+cover: lviv/05-family-photos
+related: [photo-data, making-a-series, how-long-prints-last, scanning-negatives, keeping-film, export]
+figures:
+  backs:
+    kind: photo
+    image: lviv/19-canvas-backs
+    alt: { en: "The backs of seven painted canvases hanging in two rows at a street market. A few handwritten lines stand in the upper part of each.", uk: "Звороти семи полотен, що висять у два ряди на вуличному ринку. Угорі на кожному кілька рядків від руки." }
+    caption:
+      en: Titles, a name and years, written by hand on the backs of paintings. The same few words on a sleeve or in a folder name help with photos.
+      uk: Назви, ім’я й роки, написані від руки на звороті картин. Ті самі кілька слів на конверті чи в назві папки допоможуть і з фото.
+  wall:
+    kind: photo
+    image: lviv/05-family-photos
+    alt: { en: "A pale wall with many old black and white photos in black frames beside a mirror that shows some of them again. Below are cushions and a dark skirt.", uk: "Світла стіна з багатьма старими чорно-білими фото в чорних рамках, поруч дзеркало, у якому видно частину з них. Нижче подушки й темна спідниця." }
+    caption:
+      en: Framed old photos on a wall. No names or years can be read in this view.
+      uk: Старі фото в рамках на стіні. На цьому знімку не видно ні імен, ні років.
+sources:
+  - { name: "US-CERT, 2012: data backup options", url: "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf" }
+  - { name: "Apple: set up and use iCloud Photos", url: "https://support.apple.com/en-us/108782" }
+  - { name: "Center for Jewish History, 2014: your digital family album", url: "https://blog.cjh.org/?p=1653" }
+  - { name: "Whittaker and others, 2010: finding family photos again, 18 parents", url: "https://eprints.whiterose.ac.uk/10334/1/Clough_10334.pdf" }
+  - { name: "Kodak Alaris, CIS-2017-1: storage and care of photographic materials", url: "https://kodakprofessional.com/sites/default/files/wysiwyg/pro/CIS_E30.pdf" }
+  - { name: "Image Permanence Institute: media storage quick reference", url: "https://s3.cad.rit.edu/ipi-assets/publications/msqr.pdf" }
+  - { name: "NEDCC leaflet 5.1: film base materials, nitrate and acetate", url: "https://www.nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.1-a-short-guide-to-film-base-photographic-materials-identification,-care,-and-duplication" }
+  - { name: "US National Archives: handling and storing photographs", url: "https://www.archives.gov/preservation/holdings-maintenance/photographs" }

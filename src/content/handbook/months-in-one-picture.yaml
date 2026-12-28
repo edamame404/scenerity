@@ -1,0 +1,30 @@
+title: { en: "Months in one picture: solargraphy", uk: "Місяці в одному знімку: соларографія" }
+summary:
+  en: A can with a tiny hole and a sheet of photo paper can record the sun’s path for days or months. How it works, how to make one, and how to keep your eyes and a digital camera safe.
+  uk: Бляшанка з крихітним отвором і аркушем фотопаперу може записувати шлях сонця днями або місяцями. Як це працює, як її зробити і як уберегти очі та цифрову камеру.
+cover: day-in-bratislava/05-light-stripes
+related: [pinhole-camera, long-exposure, time-of-day, what-a-camera-is, scanning-negatives, how-film-works]
+figures:
+  moment:
+    kind: photo
+    image: low-sun-on-the-water/04-silhouettes
+    draw: [{ box: [0.462, 0.412, 0.052, 0.084] }]
+    alt: { en: "Two dark figures walk over rocks by the sea, in black and white. A box marks the sun, a white disc beside the head of the figure on the right.", uk: "Дві темні постаті йдуть по скелях біля моря, чорно-біле фото. Рамка позначає сонце, білий диск біля голови правої постаті." }
+    caption:
+      en: This is an ordinary photo of one moment. The box marks the sun, which has one place here. Over a day in a can it would draw a line, and the walkers would leave no trace.
+      uk: Це звичайне фото однієї миті. Рамка позначає сонце, яке має тут одне місце. За день у бляшанці сонце накреслило б лінію, а перехожі не лишили б сліду.
+  floor:
+    kind: photo
+    image: day-in-bratislava/05-light-stripes
+    draw: [{ line: [0.8445, 0.654, 0.809, 0.878], dash: true }]
+    alt: { en: "Sunlight from a glass door lies in four pale bands on a dark floor, in black and white. A dashed line runs along the far end of the widest band, at the lower right.", uk: "Сонячне світло із засклених дверей лежить чотирма світлими смугами на темній підлозі, чорно-біле фото. Штрихова лінія йде вздовж дальнього кінця найширшої смуги, праворуч унизу." }
+    caption:
+      en: Sunlight on a floor, with a dashed line along the far end of the widest band. As the sun moves, such an edge moves too. Marking it every hour shows the sun’s path without looking at the sun.
+      uk: Сонячне світло на підлозі, штрихова лінія йде вздовж дальнього кінця найширшої смуги. Коли рухається сонце, рухається й такий край. Якщо позначати його щогодини, видно шлях сонця, і на саме сонце дивитися не треба.
+sources:
+  - { name: "Solarigraphy, Wikipedia", url: "https://en.wikipedia.org/wiki/Solarigraphy" }
+  - { name: "BBC Sky at Night Magazine, 2026: make a pinhole camera and trace the sun", url: "https://www.skyatnightmagazine.com/advice/skills/how-to-make-a-pinhole-camera" }
+  - { name: "NASA, Astronomy Picture of the Day, 2012: Days in the Sun", url: "https://apod.nasa.gov/apod/ap120121.html" }
+  - { name: "University of Hertfordshire, 2020: eight years in a beer can (archived page)", url: "https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can" }
+  - { name: "Canon PowerShot V10 manual: do not point the camera at the sun", url: "https://cam.start.canon/en/C014/manual/html/UG-02_Shooting_0250.html" }
+  - { name: "NASA: looking at the sun safely", url: "https://science.nasa.gov/eclipses/safety/" }

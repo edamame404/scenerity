@@ -1,0 +1,46 @@
+title: { en: "Real, edited or generated", uk: "Справжнє, відредаговане чи згенероване" }
+summary:
+  en: Between a plain camera record and a picture made by a program there are many steps. What news and contest rules allow, what a file can prove, and how often people guess right.
+  uk: Між простим записом камери і зображенням, яке зробила програма, є багато сходинок. Що дозволяють правила новин і конкурсів, що може довести файл і як часто люди вгадують.
+cover: lviv/21-river-plaque
+related: [local-edits, photo-data, cropping, reading-a-photo, telling-what-happened, who-owns-a-photo]
+figures:
+  plaque:
+    kind: photo
+    image: lviv/21-river-plaque
+    caption:
+      en: The plaque says in Ukrainian that a river flows here which does not really exist. Below, somebody added “lie”. The photo cannot settle whether there is a river.
+      uk: На табличці написано, що тут тече річка, якої насправді не існує. Нижче хтось дописав «брехня». Чи є там річка, з фото не дізнатися.
+  wall:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: vienna/30-painted-windows
+        alt: { en: "A pale facade with real windows. A balcony with figures, a narrow window with a vase of flowers and a cat are painted on the wall.", uk: "Світлий фасад зі справжніми вікнами. Балкон із постатями, вузьке вікно з вазою квітів і кіт намальовані на стіні." }
+        note: { en: "The balcony, the window with the vase and the cat are paint.", uk: "Балкон, вікно з вазою і кіт намальовані." }
+      - label: { en: Black and white, uk: Чорно-біле }
+        image: edit:real-edited-or-generated/wall-grey
+        alt: { en: "The same facade in shades of grey. The painted figures on the balcony are harder to notice.", uk: "Той самий фасад у відтінках сірого. Намальовані постаті на балконі важче помітити." }
+        note: { en: "Both rule books allow this.", uk: "Обидва зводи правил це дозволяють." }
+      - label: { en: Other colours, uk: Інші кольори }
+        image: edit:real-edited-or-generated/wall-shifted
+        alt: { en: "The same facade with stronger, shifted colours. The pale wall has turned light violet.", uk: "Той самий фасад із сильнішими, зсунутими кольорами. Світла стіна стала світло-фіолетовою." }
+        note: { en: "The contest does not permit colours far from the original ones. Its jury decides what is too far.", uk: "Конкурс не дозволяє кольорів, далеких від початкових. Де межа, вирішує журі." }
+      - label: { en: Cropped, uk: Обрізане }
+        image: edit:real-edited-or-generated/wall-cropped
+        alt: { en: "Only two windows are left. On the left the painted one with a vase, on the right a real one with reflected branches and dry leaves on the sill.", uk: "Лишилося тільки два вікна. Ліворуч намальоване з вазою, праворуч справжнє з відбитими гілками й сухим листям на зовнішньому підвіконні." }
+        note: { en: "Both allow cropping, the contest to take away extra details. Fewer signs are left that one window is painted.", uk: "Обрізати дозволяють обидва, конкурс для того, щоб прибрати зайві деталі. Лишилося менше ознак, що одне вікно намальоване." }
+    edit: { en: "the second has no colour, the third has shifted and stronger colours, the fourth is cropped.", uk: "на другому прибрано колір, на третьому кольори зсунуто й посилено, четверте обрізано." }
+    caption:
+      en: One photo and three edits, compared with the rules of Associated Press and World Press Photo. No object was added or painted out.
+      uk: Одне фото і три редагування поруч із правилами Associated Press і World Press Photo. Жодного предмета не додано й не замальовано.
+sources:
+  - { name: "Associated Press: news values, telling the story", url: "https://www.ap.org/about/news-values-and-principles/telling-the-story/" }
+  - { name: "World Press Photo: what counts as manipulation, 2027 contest", url: "https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation" }
+  - { name: "C2PA: explainer of Content Credentials, version 2.2", url: "https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html" }
+  - { name: "European Commission: AI Act, Article 50", url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50" }
+  - { name: "European Commission: AI Act, Article 3 (definitions)", url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-3" }
+  - { name: "European Commission: AI Act, Article 113 (dates)", url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113" }
+  - { name: "Kamali and others, 2025: telling generated images from real ones (abstract)", url: "https://arxiv.org/abs/2502.11989" }
+  - { name: "Kellogg Insight, 2025: report on the same test", url: "https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes" }
+  - { name: "Pavão 2025: 120 hard cases, preprint (abstract)", url: "https://arxiv.org/abs/2512.22236" }

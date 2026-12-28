@@ -1,0 +1,27 @@
+title: { en: Talking about photos, uk: Як говорити про фото }
+summary:
+  en: How to ask about a photo so that the answer helps, and how to answer without marks. Four steps for a talk, questions to copy, and what studies on comments found.
+  uk: Як запитати про фото, щоб відповідь допомогла, і як відповісти без оцінок. Чотири кроки розмови, готові запитання й те, що показали дослідження про коментарі.
+cover: warsaw/02-window-slit
+related: [reading-a-photo, making-a-series, learning-to-see, cropping, subject-and-attention, breaking-the-rules]
+figures:
+  gap:
+    kind: pair
+    items:
+      - image: warsaw/02-window-slit
+        label: { en: As published, uk: Як на сайті }
+        note: { en: "A dark surface fills the right half of the frame.", uk: "Праву половину кадру займає темна поверхня." }
+      - image: edit:talking-about-photos/gap-without-wall
+        label: { en: Cropped, uk: Обрізано }
+        alt: { en: "The same photo cropped to a narrow upright strip: the gap with the roof and the tower, the blurred leaves above it, and less of the dark surface on the right.", uk: "Те саме фото, обрізане до вузької вертикальної смуги: щілина з дахом і вежею, розмите листя над нею і менше темної поверхні праворуч." }
+        note: { en: "Most of the dark is gone, and the gap takes up more of the picture.", uk: "Більшу частину темряви відрізано, а щілина займає більшу частину знімка." }
+    edit: { en: "the second version is cropped on the left and on the right.", uk: "другий варіант обрізано ліворуч і праворуч." }
+    caption:
+      en: 'Two versions make a question easy to answer: "What does the dark part do for you, and what changes without it?"'
+      uk: "Коли є два варіанти, на запитання легко відповісти: «Що для вас робить темна частина і що змінюється без неї?»"
+sources:
+  - { name: "Liz Lerman: Critical Response Process", url: "https://lizlerman.com/critical-response-process" }
+  - { name: "Purdue University: the four steps, with an example of a neutral question", url: "https://owl.purdue.edu/owl/subject_specific_writing/creative_writing/teachers/workshop_creative_writing_guide/liz_lerman_critical_response_process.html" }
+  - { name: "Butler 1987: comments, grades and praise, 200 pupils", url: "https://mrbartonmaths.com/resourcesnew/8.%20Research/Marking%20and%20Feedback/Task-Involving%20and%20Ego-Involving%20Properties%20of%20Evaluation.pdf" }
+  - { name: "Kluger and DeNisi, 1996: review of feedback studies (abstract)", url: "https://mrbartonmaths.com/resourcesnew/8.%20Research/Marking%20and%20Feedback/The%20effects%20of%20feedback%20interventions.pdf" }
+  - { name: "Blunden and others, 2025: asking for advice or for feedback (abstract)", url: "https://doi.org/10.1287/mnsc.2022.03207" }

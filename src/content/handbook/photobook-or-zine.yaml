@@ -1,0 +1,67 @@
+title: { en: A photobook or a zine, uk: Фотокнига або зін }
+summary:
+  en: How photos become pages. Facing pictures, the fold in the middle, the cut at the edges, staples or glue, and a proof copy before the rest.
+  uk: Як фото стають сторінками. Знімки поруч, згин посередині, обрізані краї, скоби або клей і пробний примірник перед рештою.
+cover: warsaw/03-perfektionismus
+related: [making-a-series, getting-a-print, kinds-of-print, edges, aspect-ratio, export]
+figures:
+  stack:
+    kind: photo
+    image: warsaw/03-perfektionismus
+    caption:
+      en: A stack of magazines on a shelf. The edges facing the camera are layers of thin pages. How they are held together cannot be seen from here.
+      uk: Стос журналів на полиці. Краї, повернені до камери, складаються з багатьох тонких сторінок. Як їх скріплено, звідси не видно.
+  facing:
+    kind: pair
+    items:
+      - image: warsaw/02-window-slit
+        label: { en: One page, uk: Одна сторінка }
+        note: { en: "Black and white. A bright gap with roofs and a tower, dark on both sides.", uk: "Чорно-біле. Світла щілина з дахами й вежею, обабіч темно." }
+      - image: cote-d-azur/28-catamaran-slit
+        label: { en: The page facing it, uk: Сторінка навпроти }
+        note: { en: "Colour. A bright gap with a white boat, dark on both sides.", uk: "Кольорове. Світла щілина з білим човном, обабіч темно." }
+    caption:
+      en: Two photos from different albums, put side by side for this article. The upright strip of light is in both, and the place, the colour and the distance differ.
+      uk: Два фото з різних альбомів, поставлені поруч для цієї статті. Вертикальна смуга світла є на обох, а місце, колір і відстань різні.
+  spread:
+    kind: steps
+    steps:
+      - label: { en: Whole photo, uk: Усе фото }
+        image: dolomites-venice-milan/09-two-cows
+        alt: { en: "Two brown cows lying on grass by a green lake, their heads close together near the middle of the photo.", uk: "Дві бурі корови лежать на траві біля зеленого озера, їхні голови близько одна до одної біля середини фото." }
+        note: { en: "The two heads meet near the middle.", uk: "Дві голови сходяться біля середини." }
+      - label: { en: The cut, uk: Обріз }
+        image: dolomites-venice-milan/09-two-cows
+        alt: { en: "The same photo with a very thin strip shaded along all four edges.", uk: "Те саме фото, вздовж усіх чотирьох країв затемнено дуже тонку смужку." }
+        draw: [{ window: [0.0102, 0.0152, 0.9796, 0.9697] }]
+        note: { en: "The shaded strip, an eighth of an inch, is cut off.", uk: "Затемнену смужку, восьму частину дюйма, зрізають." }
+      - label: { en: Kept clear, uk: Відступ від краю }
+        image: dolomites-venice-milan/09-two-cows
+        alt: { en: "The same photo with a wider shaded strip along the edges. The small person by the fence at the left edge lies in it, both heads are far from it.", uk: "Те саме фото, вздовж країв затемнено ширшу смугу. У ній опинилася маленька постать біля огорожі ліворуч, обидві голови далеко від неї." }
+        draw: [{ window: [0.051, 0.0758, 0.898, 0.8484] }]
+        note: { en: "The cut and half an inch more, the margin Ingram asks for.", uk: "Обріз і ще пів дюйма, відступ, який просить Ingram." }
+      - label: { en: The fold, uk: Згин }
+        image: dolomites-venice-milan/09-two-cows
+        alt: { en: "The same photo with a dashed upright line in the middle and a band marked around it. The line crosses the muzzle of the left cow, and the band holds its eye and most of the head of the right cow.", uk: "Те саме фото з вертикальною пунктирною лінією посередині й позначеною смугою навколо неї. Лінія перетинає морду лівої корови, а в смугу потрапляють її око й більша частина голови правої." }
+        draw: [{ line: [0.5, 0, 0.5, 1], dash: true }, { box: [0.4388, 0, 0.1224, 1] }]
+        note: { en: "In a book that does not lie flat, the marked band sinks towards the fold.", uk: "У книзі, яка не розкривається рівно, позначена смуга западає до згину." }
+    caption:
+      en: One photo laid across two pages, worked out for pages of 6 by 8 inches, about 15 by 20 cm. The width of the last band follows the album maker RedTree, three quarters of an inch on each page.
+      uk: Одне фото на двох сторінках, обчислено для сторінок 6 на 8 дюймів, близько 15 на 20 см. Ширину останньої смуги взято в майстерні альбомів RedTree, три чверті дюйма на кожній сторінці.
+  booklet:
+    kind: photo
+    image: day-in-bratislava/20-cd
+    caption:
+      en: An open booklet of a music disc, seen upside down under glass. The orange picture runs across the fold and ends in a narrow strip on the next page.
+      uk: Розгорнутий буклет музичного диска під склом, його видно догори дриґом. Помаранчеве зображення переходить через згин і закінчується вузькою смугою на сусідній сторінці.
+sources:
+  - { name: "Ingram, 2021: colour pages, cut and margins", url: "https://marketing.ingramcontent.com/mrkng/documents/publishers/color-interior-specs.pdf" }
+  - { name: "Blurb: a book from a PDF", url: "https://www.blurb.com/pdf-to-book" }
+  - { name: "Lulu: book creation guide", url: "https://assets.lulu.com/media/guides/en/lulu-book-creation-guide.pdf" }
+  - { name: "Amazon KDP: page size, bleed and margins", url: "https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6" }
+  - { name: "RedTree Albums: trimming and the fold", url: "https://redtreealbums.helpscoutdocs.com/article/60-trim-gutter-and-file-size" }
+  - { name: "PrestoPhoto: cutting, spreads and proofs", url: "https://www.prestophoto.com/help/Cropping+And+Bleed" }
+  - { name: "4over4: why stapled booklets go in fours", url: "https://v2.4over4.com/guide/booklet-page-counts-multiples-of-four-and-creep-explained" }
+  - { name: "School of the Art Institute of Chicago: stapled books", url: "https://sites.saic.edu/servicebureau/home/services/saddle-stitch-books/" }
+  - { name: "Colberg 2016: photography and narrative, part 2 (essay)", url: "https://cphmag.com/narrative-2/" }
+  - { name: "Farnand, Frey and Rodriguez Adames, 2011: how ordinary viewers valued photobooks and prints (abstract)", url: "https://repository.rit.edu/books/92" }

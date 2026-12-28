@@ -1,0 +1,14 @@
+{
+	"_source": "8f7efc947d79",
+	"title": "Come funziona il sensore di una fotocamera",
+	"summary": "Un sensore misura la luce in milioni di punti e da solo non vede il colore. Lo aggiungono filtri minuscoli e un calcolo.",
+	"figures.grey.before.label": "Con il colore",
+	"figures.grey.before.alt": "Una fila di fichi d’India rossi lungo il bordo di una pala verde di cactus. Un segno sta su un frutto nella parte sinistra della fila, l’altro sulla pala verde più in basso.",
+	"figures.grey.after.label": "Solo la chiarezza",
+	"figures.grey.after.alt": "Lo stesso dettaglio in grigio. Nei due punti segnati il frutto e la pala hanno quasi lo stesso grigio scuro.",
+	"figures.grey.edit": "è stato ritagliato un dettaglio, e nella seconda versione è stato tolto il colore.",
+	"figures.grey.caption": "Un’imitazione della luce senza colore, ricavata dalla foto finita. Nei due punti segnati il frutto rosso ha una chiarezza di 38 su 100 e la pala verde di 37. Un sensore senza filtri darebbe grigi un po’ diversi.",
+	"figures.mosaic.alt": "Un frutto rosso su una pala verde sotto una griglia di sei quadrati per sei. Dei cerchi segnano un quadrato ogni due in una riga ogni due, nove in tutto.",
+	"figures.mosaic.edit": "è stato ritagliato un piccolo dettaglio, mostrato più grande.",
+	"figures.mosaic.caption": "Un disegno dello schema più comune, con quadrati molto più grandi di quelli veri. I nove cerchi indicano i filtri rossi. Degli altri quadrati, 18 sarebbero verdi e 9 blu. Questa foto viene da una Fujifilm X-T3, che ha uno schema diverso."
+}

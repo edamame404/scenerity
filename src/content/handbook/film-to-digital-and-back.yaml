@@ -1,0 +1,27 @@
+title: { en: From film to digital and back, uk: З плівки на цифру і назад }
+summary:
+  en: Which habits carry over when you change from film to digital or the other way, and which ones need changing.
+  uk: Які звички лишаються, коли ви переходите з плівки на цифру чи навпаки, а які доведеться змінити.
+cover: malaga/18-umbrella-pine
+related: [film-and-digital, histogram-and-clipping, dynamic-range, white-balance, raw-and-jpeg, light-without-preview]
+figures:
+  skies:
+    kind: pair
+    items:
+      - image: rome/35-cypresses
+        label: { en: Film, uk: Плівка }
+      - image: malaga/18-umbrella-pine
+        label: { en: Digital, uk: Цифра }
+    caption:
+      en: Trees against a bright sky, one photo on film and one digital. In both, much of the sky is white or nearly white. The published photos cannot show whether the negative or the original file still holds something there.
+      uk: Дерева на тлі яскравого неба, одне фото на плівці, друге цифрове. На обох небо здебільшого біле або майже біле. З опублікованих фото не видно, чи лишилося там щось на негативі або в початковому файлі.
+sources:
+  - { name: "Kodak Gold 200, data sheet E-7022: how much too little or too much light it takes", url: "https://www.kodakprofessional.com/sites/default/files/wysiwyg/pro/resources/E7022%20Gold%20tech%20sheet.pdf" }
+  - { name: "Kodak T-MAX 400, data sheet F-4043: what too little light does to shadows", url: "https://kodakprofessional.com/sites/default/files/wysiwyg/pro/resources/f4043_TMax_400.pdf" }
+  - { name: "Cao and others, DxO Labs, 2012: how film and a sensor react to bright light", url: "https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf" }
+  - { name: "Flange focal distance, Wikipedia: from lens mount to film or sensor", url: "https://en.wikipedia.org/wiki/Flange_focal_distance" }
+  - { name: "Fujifilm X-T3 manual: specifications (sensor size)", url: "https://fujifilm-dsc.com/en/manual/x-t3/technical_notes/spec/" }
+  - { name: "US-CERT, 2012: data backup options (three copies)", url: "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf" }
+  - { name: "Kodak Alaris: CT scanners and film", url: "https://kodakprofessional.com/photographers/resources/ct-scanning-x-ray-technology-and-film" }
+  - { name: "Fujifilm: how the Classic Chrome setting was made", url: "https://www.fujifilm-x.com/en-gb/stories/film-simulation-classic-chrome/" }
+  - { name: "Miller and Segur, Eastman Kodak, 1999: how 108 people judged prints", url: "https://www.imaging.org/common/uploaded%20files/pdfs/Papers/1999/PICS-0-42/1013.pdf" }

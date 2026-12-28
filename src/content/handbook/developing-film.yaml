@@ -1,0 +1,42 @@
+title: { en: "Developing film: a lab or your home", uk: "Проявлення плівки: лабораторія чи дім" }
+summary:
+  en: The main processes, the steps for a black and white film, what a lab and a home kit cost, and how to handle the chemicals and their waste.
+  uk: Основні процеси, кроки для чорно-білої плівки, скільки коштують лабораторія і домашній набір та як поводитися з хімікатами й відходами.
+cover: vienna/27-riesenrad
+related: [how-film-works, choosing-a-film, film-speed, first-roll, scanning-negatives, film-and-digital]
+figures:
+  processes:
+    kind: pair
+    items:
+      - image: vienna/17-freud-door
+        label: { en: Ilford HP5 Plus, uk: Ilford HP5 Plus }
+        note: { en: "Black and white process", uk: "Чорно-білий процес" }
+      - image: cote-d-azur/04-green-shutter
+        label: { en: Kodak Gold 200, uk: Kodak Gold 200 }
+        note: { en: "C-41, the process for colour negatives", uk: "C-41, процес для кольорових негативів" }
+    caption:
+      en: Two films that need different chemicals. The notes name the process each film is made for. Who developed these rolls, and how, is not recorded.
+      uk: Дві плівки, яким потрібні різні хімікати. У підписах названо процес, для якого зроблено кожну. Хто і як проявляв ці котушки, не записано.
+  negative:
+    kind: compare
+    before:
+      image: vienna/27-riesenrad
+      label: { en: As published, uk: Як на сайті }
+      alt: { en: "Part of a large Ferris wheel with cabins against a cloudy sky, black and white. The right edge of the frame is black.", uk: "Частина великого оглядового колеса з кабінами на тлі хмарного неба, чорно-біле фото. Правий край кадру чорний." }
+    after:
+      image: edit:developing-film/wheel-as-negative
+      label: { en: Light and dark swapped, uk: Світле й темне навпаки }
+      alt: { en: "The same wheel with light and dark swapped. The cabins and most of the steel beams are pale, the sky at the left is almost black, and the right edge is white.", uk: "Те саме колесо, де світле й темне поміняно місцями. Кабіни й більшість сталевих балок світлі, небо ліворуч майже чорне, а правий край білий." }
+    edit: { en: "light and dark were swapped.", uk: "світле й темне поміняно місцями." }
+    caption:
+      en: An imitation of what comes out of the tank. On a real strip the white parts would be clear film. The negative of this photo is not shown.
+      uk: Імітація того, що виймають із бачка. На справжній стрічці білі ділянки були б прозорою плівкою. Самого негатива цього фото тут немає.
+sources:
+  - { name: "Ilford: Processing your first black and white film, leaflet, 2003", url: "https://pages.physics.wisc.edu/instructional/phys109/yoshi/Photography_Lab/ILFORD_Info/ILFORD_First_Film_Processing.pdf" }
+  - { name: "C-41 process, Wikipedia", url: "https://en.wikipedia.org/wiki/C-41_process" }
+  - { name: "Kodak Z-119, chapter 10: process E-6 in rotary-tube processors", url: "https://125px.com/docs/unsorted/kodak/z119-10.pdf" }
+  - { name: "Kodak: processing motion picture films, module 7, process ECN-2", url: "https://www.kodak.com/content/products-brochures/Film/Processing-KODAK-Motion-Picture-Films-Module-7.pdf" }
+  - { name: "Brooklyn Film Camera, 2026: getting film developed (sells this service)", url: "https://brooklynfilmcamera.com/blogs/guides/the-complete-guide-to-getting-film-developed-in-2026" }
+  - { name: "Kodak C-41 developer replenisher: safety data sheet", url: "https://cdn.shopify.com/s/files/1/0339/5113/files/C41_RA_US_SDS_C41_Kit.pdf" }
+  - { name: "Kodak Rapid Fixer: safety data sheet", url: "https://web.faa.illinois.edu/app/uploads/sites/6/2021/05/KODAK-%E2%80%93-Rapid-Fixer-Part-A.pdf" }
+  - { name: "oesterreich.gv.at: hazardous household waste in Austria (in German)", url: "https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/abfall/problemstoffe" }

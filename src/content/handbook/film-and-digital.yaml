@@ -1,0 +1,24 @@
+title: { en: Film and digital, uk: Плівка й цифра }
+summary:
+  en: The light, the lens, the opening and the time work the same way in both. The difference starts where the picture is kept.
+  uk: Світло, об’єктив, діафрагма й витримка працюють однаково в обох. Різниця починається там, де знімок зберігається.
+cover: malaga/03-jacaranda
+related: [how-film-works, film-to-digital-and-back, choosing-a-film, exposure, raw-and-jpeg, noise-reduction-and-grain]
+figures:
+  trees:
+    kind: pair
+    items:
+      - image: malaga/03-jacaranda
+        label: { en: Film, uk: Плівка }
+      - image: malaga/19-palm-crown
+        label: { en: Digital, uk: Цифра }
+    caption:
+      en: Jacarandas on film and a palm on digital, from one album. The place, the light and the lens differ, so the pair does not compare the two materials. The colours also depend on how the film was scanned and how the file was processed.
+      uk: Жакаранди на плівці й пальма на цифрі, з одного альбому. Місце, світло й об’єктив різні, тож ця пара не порівнює самі матеріали. Кольори залежать ще й від того, як плівку сканували і як обробили файл.
+sources:
+  - { name: "ISO 12232:2019 (free preview): how ISO of digital cameras relates to film", url: "https://cdn.standards.iteh.ai/samples/73758/8c9a7566274849628646a50275693c0f/ISO-12232-2019.pdf" }
+  - { name: "Cao and others, DxO Labs, 2012: film and sensor measured side by side", url: "https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf" }
+  - { name: "Li, Gunturk and Zhang, 2008: survey of how missing colours are filled in", url: "https://www4.comp.polyu.edu.hk/~cslzhang/paper/conf/demosaicing_survey.pdf" }
+  - { name: "Loertscher and others, 2016: viewers of film and digital cinema recordings", url: "https://zenodo.org/records/3571103" }
+  - { name: "Camera Dojo, 28 October 2026: prices of 35 mm film in US shops", url: "https://cameradojo.com/film/where-to-buy-35mm-film/" }
+  - { name: "Brooklyn Film Camera, 2026: price of developing and scanning a roll", url: "https://brooklynfilmcamera.com/blogs/guides/the-complete-guide-to-getting-film-developed-in-2026" }

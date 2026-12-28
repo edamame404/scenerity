@@ -1,0 +1,44 @@
+title: { en: Make a pinhole camera, uk: Як зробити пінхол-камеру }
+summary:
+  en: A dark box, a tiny hole and a sheet of photo paper make a camera without a lens. The size of the hole and the time are the two things you choose.
+  uk: Темна коробка, крихітний отвір і аркуш фотопаперу утворюють камеру без об’єктива. Ви обираєте дві речі, розмір отвору і час.
+cover: tuscany/04-pergola-path
+related: [what-a-camera-is, months-in-one-picture, aperture, long-exposure, depth-of-field, developing-film]
+figures:
+  leaves:
+    kind: pair
+    items:
+      - image: tuscany/04-pergola-path
+        draw: [{ box: [0.4, 0.8, 0.45, 0.2] }]
+        label: { en: As published, uk: Як на сайті }
+        alt: { en: "A garden path under a pergola of climbing plants, black and white. A box marks light spots on the shaded path at the bottom.", uk: "Садова доріжка під перголою з виткими рослинами, чорно-біле фото. Рамка внизу позначає світлі плями на затіненій доріжці." }
+      - image: edit:pinhole-camera/light-on-the-path
+        label: { en: The piece in the box, uk: Шматок у рамці }
+        alt: { en: "The marked piece enlarged. Many small light spots lie on the dark path. Several are oval with soft edges, others run together.", uk: "Позначений шматок, збільшено. На темній доріжці багато малих світлих плям. Деякі овальні з м’якими краями, інші зливаються." }
+    edit: { en: "a piece was cut out and is shown larger.", uk: "вирізано шматок, його показано більшим." }
+    caption:
+      en: Small gaps between leaves can work as pinholes and throw round pictures of the sun, which look oval on a path seen at an angle. Larger gaps give patches of their own shape. Which spots here are pictures of the sun is not known. This photo was taken with a lens.
+      uk: Малі просвіти між листям можуть діяти як пінхоли й давати круглі зображення сонця. На доріжці, видній під кутом, вони здаються овальними. Більші просвіти дають плями власної форми. Які з плям тут є зображеннями сонця, невідомо. Це фото знято об’єктивом.
+  holes:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: tuscany/06-fiat-500
+        alt: { en: "A small old car behind a stone wall, a hedge and hills beyond, black and white. The stones and the leaves are clear.", uk: "Маленьке старе авто за кам’яним муром, далі живопліт і пагорби, чорно-біле фото. Камені й листя видно чітко." }
+      - label: { en: Small hole, uk: Малий отвір }
+        image: edit:pinhole-camera/car-small-hole
+        alt: { en: "The same scene, slightly soft everywhere. The car and the wall are easy to make out, single leaves are not.", uk: "Та сама сцена, всюди трохи м’яка. Авто й мур легко розпізнати, а окремі листки вже ні." }
+      - label: { en: Hole three times as wide, uk: Утричі ширший отвір }
+        image: edit:pinhole-camera/car-large-hole
+        alt: { en: "The same scene, strongly blurred everywhere. The car is a dark shape, and the houses have melted into the hill.", uk: "Та сама сцена, всюди сильно розмита. Авто стало темною формою, а будинки злилися з пагорбом." }
+    edit: { en: "the whole photo was blurred, a little and about three times as much.", uk: "усе фото розмито, трохи і приблизно втричі сильніше." }
+    caption:
+      en: An imitation. The wall in front and the hills behind soften by the same amount. No photo on this site is recorded as taken with a pinhole camera.
+      uk: Імітація. Мур попереду й пагорби позаду стають м’якими однаково. Для жодного фото на цьому сайті не записано, що його знято пінхол-камерою.
+sources:
+  - { name: "George Eastman Museum: instructions for making a pinhole camera", url: "https://eastman.org/sites/default/files/GEM-EDU-PinholeCamera-InstructionsFinal.pdf" }
+  - { name: "Kodak: How to make and use a pinhole camera (copy on a private site)", url: "https://ataridogdaze.com/bio/camera/Kodak/pinholeCanBox.shtml" }
+  - { name: "Mielenz, 1999: On the diffraction limit for lensless imaging, NIST", url: "https://nvlpubs.nist.gov/nistpubs/jres/104/5/j45mie.pdf" }
+  - { name: "Pinhole camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Pinhole_camera" }
+  - { name: "Kodak F-4017, Tri-X films, 2021: long exposures", url: "https://kodakprofessional.com/sites/default/files/wysiwyg/film/f4017_trix_320400.pdf" }
+  - { name: "NASA: eye safety and the Sun", url: "https://science.nasa.gov/eclipses/safety/" }

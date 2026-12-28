@@ -1,0 +1,45 @@
+title: { en: Scanning negatives, uk: Сканування негативів }
+summary:
+  en: A lab, a flatbed scanner, a film scanner or a camera can turn film into files. The number on the scanner’s box promises more detail than tests found in the file.
+  uk: Перетворити плівку на файли може лабораторія, планшетний сканер, плівковий сканер або камера. Число на коробці сканера обіцяє більше деталей, ніж тести знайшли у файлі.
+cover: cote-d-azur/02-crochet-flowers
+related: [how-film-works, export, colour-space, close-up, curves-and-contrast, local-edits]
+figures:
+  detail:
+    kind: pair
+    items:
+      - image: edit:scanning-negatives/flowers-fine-detail
+        label: { en: A piece of the photo, uk: Шматок фото }
+        alt: { en: "Crocheted flowers in rows, cut from the photo. The edges of the petals and fine specks of grain can be seen.", uk: "Ряди в’язаних гачком квітів, шматок фото. Видно краї пелюсток і дрібні цятки зерна." }
+      - image: edit:scanning-negatives/flowers-less-detail
+        label: { en: Same pixels, less detail, uk: Пікселів стільки ж, деталей менше }
+        alt: { en: "The same flowers, blurred. The colours stay, but the edges of the petals are soft and the grain is gone.", uk: "Ті самі квіти, розмиті. Кольори лишилися, але краї пелюсток м’які, а зерна немає." }
+    edit: { en: "both are the same piece cut from the photo, and the second was blurred.", uk: "обидва є тим самим вирізаним шматком фото, другий розмито." }
+    caption:
+      en: An imitation. Both pictures have the same number of pixels. No scanners were compared here.
+      uk: Імітація. Обидва зображення мають однакову кількість пікселів. Сканерів тут не порівнювали.
+  finish:
+    kind: steps
+    steps:
+      - label: { en: As published, uk: Як на сайті }
+        image: cote-d-azur/02-crochet-flowers
+        alt: { en: "Rows of crocheted flowers hang in front of a worn stone arch, red blossom and a light blue sky above.", uk: "Ряди в’язаних гачком квітів звисають перед старою кам’яною аркою, угорі червоний цвіт і світло-блакитне небо." }
+      - label: { en: Lighter and warmer, uk: Світліше й тепліше }
+        image: edit:scanning-negatives/flowers-lighter-warmer
+        alt: { en: "The same arch, lighter and more orange. The blue of the sky has almost gone.", uk: "Та сама арка, світліша й більш помаранчева. Синяви в небі майже не лишилося." }
+      - label: { en: Cooler, more contrast, uk: Холодніше, більше контрасту }
+        image: edit:scanning-negatives/flowers-harder-cooler
+        alt: { en: "The same arch with whiter stone and deeper shadows under the arch. The sky is a lighter, slightly greener blue.", uk: "Та сама арка з білішим каменем і глибшими тінями під нею. Небо світліше, блакить трохи зеленкувата." }
+    edit: { en: "lightness, warmth and contrast were changed in the published file.", uk: "у файлі з сайту змінено світлість, теплоту й контраст." }
+    caption:
+      en: A photo on colour negative film. The two other versions imitate different decisions after a scan. The negative was not scanned again for them.
+      uk: Фото на кольоровій негативній плівці. Дві інші версії імітують різні рішення після сканування. Негатив для них заново не сканували.
+sources:
+  - { name: "FADGI: Technical Guidelines for Digitizing Cultural Heritage Materials, third edition, 2023", url: "https://www.digitizationguidelines.gov/guidelines/HIGHLIGHTED_Technical%20Guidelines%20for%20Digitizing%20Cultural%20Heritage%20Materials_3rd%20Edition_05092023.pdf" }
+  - { name: "filmscanner.info: test of the Epson V850 Pro", url: "https://www.filmscanner.info/en/EpsonPerfectionV850Pro.html" }
+  - { name: "filmscanner.info: test of the Plustek OpticFilm 8200i", url: "https://www.filmscanner.info/en/PlustekOpticFilm8200i.html" }
+  - { name: "Library of Congress blog, 2014: the basics of scanning", url: "https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/" }
+  - { name: "Casual Photophile, 2020: camera, flatbed and lab scans compared", url: "https://casualphotophile.com/2020/08/14/digitizing-negatives-at-home-a-comparison-of-methods-and-results-dslr-vs-flatbed-vs-lab-scans/" }
+  - { name: "Epson: guide to the Perfection V500 Photo, dust removal", url: "https://files.support.epson.com/htmldocs/prv5ph/prv5phug/projs_3.htm" }
+  - { name: "Harman Photo: questions and answers", url: "https://harmanphoto.co.uk/faq" }
+  - { name: "US National Archives: handling photographs", url: "https://www.archives.gov/preservation/holdings-maintenance/photographs" }

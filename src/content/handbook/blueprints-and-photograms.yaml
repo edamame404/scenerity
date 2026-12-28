@@ -1,0 +1,37 @@
+title: { en: "Blueprints, photograms and other hand prints", uk: "Синьодрук, фотограми та інший ручний друк" }
+summary:
+  en: Pictures made by laying things on light-sensitive paper, blue prints made with sun and water, and what to know before touching the chemicals.
+  uk: Зображення від речей, покладених на світлочутливий папір, сині відбитки за допомогою сонця й води і що треба знати, перш ніж братися за хімікати.
+cover: barcelona/11-palm-shadow
+related: [first-darkroom-print, photo-paper, kinds-of-print, how-long-prints-last, pinhole-camera, hard-and-soft-light]
+figures:
+  shadow:
+    kind: photo
+    image: barcelona/11-palm-shadow
+    caption:
+      en: The wall works here like the paper of a photogram, only it keeps nothing. The palm stands away from the wall, so the edges of its shadow are soft. A leaf pressed flat on paper gives sharper ones.
+      uk: Стіна тут працює як папір для фотограми, тільки нічого не зберігає. Пальма стоїть не впритул до стіни, тому краї тіні м’які. Листок, притиснутий до паперу, дає різкіші.
+  blue:
+    kind: compare
+    before:
+      image: day-in-bratislava/19-gravel-shadow
+      label: { en: As published, uk: Як на сайті }
+      alt: { en: "The dark shadow of a branch spreads across grey gravel, black and white.", uk: "Темна тінь гілки розходиться по сірому гравію, чорно-біле фото." }
+    after:
+      image: edit:blueprints-and-photograms/shadow-in-blue
+      label: { en: Swapped and blue, uk: Навпаки і в синьому }
+      alt: { en: "The same shadow is now a light blue shape on dark blue gravel.", uk: "Та сама тінь тепер світло-блакитна на темно-синьому гравії." }
+    edit: { en: "light and dark were swapped, the contrast was raised and the picture was tinted blue.", uk: "світле й темне поміняно місцями, контраст посилено, зображення тоновано в синій." }
+    caption:
+      en: An imitation of the logic of a blue photogram. What was in shadow stays pale, and what was lit turns blue. No real blueprint is shown in this article.
+      uk: Імітація того, як влаштована синя фотограма. Що було в тіні, лишається світлим, а що було на світлі, синіє. Справжнього синього відбитка в цій статті немає.
+sources:
+  - { name: "V&A: cameraless photography", url: "https://www.vam.ac.uk/articles/cameraless-photography" }
+  - { name: "Jacquard: cyanotype kit, instruction booklet (maker's leaflet)", url: "https://static1.squarespace.com/static/5ac4eb022971149bb6d709d3/t/65f464dcc0b6002f9553d9e4/1710515428118/Cyanotype+Kit+-+INSTRUCTION+BOOKLET.pdf" }
+  - { name: "University of Illinois, PSAP: cyanotype, salt, platinum and carbon prints", url: "https://psap.library.illinois.edu/format-id-guide/photoprint" }
+  - { name: "George Eastman Museum: glossary of photographic processes", url: "https://www.eastman.org/sites/default/files/GEM-Glossary%20of%20photographic%20processes-UPDATE.pdf" }
+  - { name: "AlternativePhotography.com: Vandyke brown", url: "https://www.alternativephotography.com/a-non-silver-manual-vandyke-brown/" }
+  - { name: "International Chemical Safety Card 1132: potassium ferricyanide", url: "https://www.inchem.org/documents/icsc/icsc/eics1132.htm" }
+  - { name: "University of Utah: safety in black and white photo processing", url: "https://www.ehs.utah.edu/guidelines/arts-safety-black-and-white-photographic-processing/" }
+  - { name: "LabChem: potassium dichromate, safety data sheet, 2014", url: "https://www2.pcad.edu/Facilities/health_safety/SDS/Photography/Alternate%20Processes/Bostick%20&%20Sullivan/potassium%20dichromate.pdf" }
+  - { name: "Fotospeed: cyanotype sensitiser, safety data sheet, 2013", url: "https://www.freestylephoto.com/static/pdf/msds/fotospeed/Fotospeed_-_Cyanotype_Sensitiser_-_MSDS.pdf" }

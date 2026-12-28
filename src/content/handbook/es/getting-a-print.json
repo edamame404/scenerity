@@ -1,0 +1,18 @@
+{
+	"_source": "83a1b1435e2b",
+	"title": "Encargar una copia en papel",
+	"summary": "El tamaño al que se puede imprimir una foto depende de sus píxeles y de lo cerca que se ponga la gente. Además, un laboratorio puede cortar una tira estrecha de los bordes, y una prueba pequeña muestra el resultado antes que la copia grande.",
+	"figures.wing.caption": "Un dibujo grande al carboncillo en la pared de una galería, visto de lejos, con una persona borrosa que pasa por delante. Desde aquí se abarca la imagen entera. Quien se ponga justo delante puede buscar las líneas más finas.",
+	"figures.trim.steps.0.label": "Foto entera",
+	"figures.trim.steps.0.alt": "Una lámpara naranja de pantallas redondas superpuestas, vista desde abajo. Una tira muy fina de techo separa la pantalla más grande del borde superior de la foto.",
+	"figures.trim.steps.0.note": "La pantalla más grande termina justo debajo del borde superior.",
+	"figures.trim.steps.1.label": "Ampliada un 2 %",
+	"figures.trim.steps.1.alt": "La misma lámpara con una tira fina sombreada a lo largo de los cuatro bordes. El límite de la tira sombreada toca la parte alta de la pantalla más grande.",
+	"figures.trim.steps.1.note": "Se va alrededor de un 1 % por cada lado. La tira de encima de la lámpara ha desaparecido, y la pantalla toca el borde.",
+	"figures.trim.steps.2.label": "Con margen",
+	"figures.trim.steps.2.alt": "La misma lámpara con una tira sombreada más ancha a lo largo de los bordes. La parte alta de la pantalla más grande y la parte baja del pequeño disco inferior quedan en la tira sombreada.",
+	"figures.trim.steps.2.note": "Un cuarto de pulgada, unos 6 mm, en una copia de 4 por 6 pulgadas. La parte alta y la parte baja de la lámpara entran en él.",
+	"figures.trim.caption": "Las tiras sombreadas siguen los números de un laboratorio, WHCC. El segundo paso supone que la foto se amplía por igual desde el centro.",
+	"figures.piece.alt": "Una red verde y una cuerda roja contra un cielo gris. Un pequeño marco en el centro señala un trozo con la esquina de la red, parte de la cuerda y algo de nube lisa.",
+	"figures.piece.caption": "Si esta foto se imprime con 60 cm de ancho, el trozo marcado llena una copia de 10 por 15 cm. Contiene la malla fina de la red y una parte lisa de la nube."
+}

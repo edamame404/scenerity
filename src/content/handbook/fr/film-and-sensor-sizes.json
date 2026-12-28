@@ -1,0 +1,18 @@
+{
+	"_source": "d5ff5fdff64b",
+	"title": "Tailles de film et de capteur",
+	"summary": "Ce que veulent dire 35 mm, moyen format, plein format et APS-C, et pourquoi un négatif plus grand montre moins de grain dans un tirage de même taille.",
+	"figures.sensor.alt": "Les niveaux supérieurs du mur du Colisée, en brique et en pierre claire, sous un ciel bleu. Un cadre au milieu couvre environ deux tiers de la largeur et de la hauteur. Il laisse de côté la plus grande partie du ciel à gauche et les arches en bas.",
+	"figures.sensor.caption": "Prise sur film 35 mm avec un objectif de 50 mm. Le cadre est calculé. Il montre ce qu’un capteur APS-C de 23,5 mm sur 15,6 capterait à travers le même objectif depuis le même endroit, si la photo publiée est l’image entière du film.",
+	"figures.enlarged.steps.0.label": "Image entière",
+	"figures.enlarged.steps.0.note": "36 mm sur 24 de film.",
+	"figures.enlarged.steps.0.alt": "Une lanterne noire à ornements dorés à côté d’une colonne claire, un bâtiment derrière, devant un ciel bleu avec de fins nuages. Le ciel paraît presque lisse.",
+	"figures.enlarged.steps.1.label": "La moitié de la largeur",
+	"figures.enlarged.steps.1.note": "18 mm sur 12.",
+	"figures.enlarged.steps.1.alt": "La plus grande partie de la lanterne, une bande du bâtiment et le ciel à droite, montrés deux fois plus grands. De fins petits points se voient dans le ciel.",
+	"figures.enlarged.steps.2.label": "Un quart de la largeur",
+	"figures.enlarged.steps.2.note": "9 mm sur 6.",
+	"figures.enlarged.steps.2.alt": "Le bord droit de la lanterne et le ciel, montrés quatre fois plus grands. De petits points couvrent le ciel et le verre, et les contours sont plus doux.",
+	"figures.enlarged.edit": "des parties ont été découpées et sont montrées en plus grand.",
+	"figures.enlarged.caption": "Une photo sur Kodak Portra 800. Moins il y a de film pour une image de même taille, plus chaque petit point paraît gros. Les millimètres supposent que la photo publiée est l’image entière. Le scan joue aussi sur l’aspect des petits points."
+}

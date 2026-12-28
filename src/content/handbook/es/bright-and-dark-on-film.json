@@ -1,0 +1,12 @@
+{
+	"_source": "2f2e0ee4e644",
+	"title": "Lo claro y lo oscuro en la película y en el sensor",
+	"summary": "La película reacciona cada vez más despacio a la luz intensa, mientras que un sensor se detiene en un límite. Por qué ocurre y por qué no coinciden las cifras en pasos.",
+	"figures.curves.alt": "La luz del sol sobre una silla y una alfombra de rayas en una habitación oscura, en blanco y negro. Una gráfica en la pared oscura tiene dos líneas. La continua es casi plana al principio, sube en la parte media y se dobla hasta quedar otra vez casi plana. La discontinua sube recta y luego se vuelve horizontal en una esquina brusca.",
+	"figures.curves.caption": "Un esquema de las dos formas de reaccionar, sin valores medidos. La luz crece de izquierda a derecha, y la huella que deja crece hacia arriba. La línea continua representa la película negativa, y la discontinua, un sensor. La foto que hay debajo de la gráfica se hizo con película negativa en blanco y negro.",
+	"figures.stop.before.label": "Como se publicó",
+	"figures.stop.after.label": "El doble de luz",
+	"figures.stop.after.alt": "La misma habitación, más clara. Las franjas de sol del suelo son de un blanco liso, y la línea pálida que cruza la de más abajo casi ha desaparecido. Las sombras de las hojas todavía se ven.",
+	"figures.stop.edit": "se aclaró un paso toda la foto terminada, y se cortó lo que pasaba del blanco.",
+	"figures.stop.caption": "Una imitación de un límite tajante, hecha a partir de una foto digital terminada. En la segunda versión, alrededor del 26 % de la imagen es casi blanco. La línea pálida que cruza la franja de más abajo casi ha desaparecido. No tenemos aquí ninguna pareja de fotos que muestre la curva suave de la película."
+}

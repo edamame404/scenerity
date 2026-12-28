@@ -1,0 +1,14 @@
+{
+	"_source": "8f7efc947d79",
+	"title": "Jak działa matryca w aparacie",
+	"summary": "Matryca zlicza światło w milionach punktów i sama nie widzi koloru. Dodają go maleńkie filtry i obliczenia.",
+	"figures.grey.before.label": "Z kolorem",
+	"figures.grey.before.alt": "Rząd czerwonych owoców opuncji na brzegu zielonego członu kaktusa. Jeden znacznik leży na owocu w lewej części rzędu, drugi na zielonym członie poniżej.",
+	"figures.grey.after.label": "Tylko jasność",
+	"figures.grey.after.alt": "Ten sam fragment w szarościach. W obu zaznaczonych miejscach owoc i człon mają prawie ten sam ciemnoszary ton.",
+	"figures.grey.edit": "wycięto fragment, a w drugiej wersji usunięto kolor.",
+	"figures.grey.caption": "Imitacja światła bez koloru, zrobiona z gotowego zdjęcia. W zaznaczonych miejscach czerwony owoc ma jasność 38 na 100, a zielony człon 37. Matryca bez filtrów dałaby trochę inne szarości.",
+	"figures.mosaic.alt": "Jeden czerwony owoc na zielonym członie kaktusa pod siatką sześć na sześć kwadratów. Kółka oznaczają co drugi kwadrat w co drugim rzędzie, razem dziewięć.",
+	"figures.mosaic.edit": "wycięto mały fragment i pokazano go w powiększeniu.",
+	"figures.mosaic.caption": "Rysunek najczęstszego układu, z kwadratami znacznie większymi niż prawdziwe. Dziewięć kółek oznacza filtry czerwone. Z pozostałych kwadratów 18 byłoby zielonych, a 9 niebieskich. To zdjęcie pochodzi z aparatu Fujifilm X-T3, który sam ma inny układ."
+}

@@ -1,0 +1,19 @@
+{
+	"_source": "304c4124322c",
+	"title": "Skanowanie negatywów",
+	"summary": "Laboratorium, skaner płaski, skaner do klisz albo aparat mogą zamienić kliszę w pliki. Liczba na pudełku skanera obiecuje więcej szczegółów, niż w testach znaleziono w pliku.",
+	"figures.detail.items.0.label": "Fragment zdjęcia",
+	"figures.detail.items.0.alt": "Szydełkowe kwiaty w rzędach, wycięte ze zdjęcia. Widać krawędzie płatków i drobne punkciki ziarna.",
+	"figures.detail.items.1.label": "Tyle samo pikseli",
+	"figures.detail.items.1.alt": "Te same kwiaty, rozmyte. Kolory zostały, ale krawędzie płatków są miękkie, a ziarno zniknęło.",
+	"figures.detail.edit": "oba obrazy to ten sam fragment wycięty ze zdjęcia, drugi rozmyto.",
+	"figures.detail.caption": "Imitacja. Oba obrazy mają tyle samo pikseli. Nie porównywano tu skanerów.",
+	"figures.finish.steps.0.label": "Jak na stronie",
+	"figures.finish.steps.0.alt": "Rzędy szydełkowych kwiatów wiszą przed zniszczonym kamiennym łukiem, nad nimi czerwone kwiaty i jasnoniebieskie niebo.",
+	"figures.finish.steps.1.label": "Jaśniej i cieplej",
+	"figures.finish.steps.1.alt": "Ten sam łuk, jaśniejszy i bardziej pomarańczowy. Błękit nieba prawie zniknął.",
+	"figures.finish.steps.2.label": "Chłodniej",
+	"figures.finish.steps.2.alt": "Ten sam łuk z bielszym kamieniem i głębszymi cieniami pod spodem. Niebo jest jaśniejsze, a jego błękit lekko zielonkawy.",
+	"figures.finish.edit": "w opublikowanym pliku zmieniono jasność, ciepło barw i kontrast.",
+	"figures.finish.caption": "Zdjęcie na kolorowej kliszy negatywowej. Dwie pozostałe wersje imitują różne decyzje po skanowaniu. Negatywu nie skanowano dla nich ponownie."
+}

@@ -1,0 +1,38 @@
+title: { en: Street and travel, uk: Вулиця й подорожі }
+summary:
+  en: In street and travel photography the scene is not yours to arrange. Waiting or going along, asking or staying unnoticed, and showing a place beyond its best-known view.
+  uk: На вулиці й у подорожах сцену влаштовуєте не ви. Чекати чи йти за подіями, питати чи лишатися непомітним і як показати місце не лише в найвідомішому вигляді.
+cover: barcelona/30-view-of-sagrada
+related: [photographing-strangers, photographing-a-person, manual-focus, layers-and-depth, time-of-day, making-a-series, reading-a-photo]
+figures:
+  stage:
+    kind: photo
+    image: vienna/25-eyes
+    alt: { en: "Black and white. A huge pair of eyes fills the upper half. Below it, dark shapes of visitors stand in front of pictures on a wall, one with a raised hand.", uk: "Чорно-біле фото. Верхню половину займає величезна пара очей. Під нею темні постаті відвідувачів перед картинами на стіні, одна з піднятою рукою." }
+    caption:
+      en: The large eyes make the background, and visitors stand below as dark shapes. Whether the photographer waited here is not recorded.
+      uk: Великі очі утворюють тло, а відвідувачі під ними видно темними силуетами. Чи чекала тут фотографка, не записано.
+  colosseum:
+    kind: pair
+    items:
+      - image: rome/26-colosseum-wall
+        label: { en: The building, uk: Споруда }
+        note: { en: "Wall and sky, stone, brick and holes.", uk: "Стіна й небо, камінь, цегла й отвори." }
+      - image: rome/25-street-to-colosseum
+        label: { en: The street, uk: Вулиця }
+        note: { en: "Shutters, lamps and signs come first. The Colosseum closes the street far behind.", uk: "Спершу віконниці, ліхтарі й знаки. Колізей замикає вулицю далеко позаду." }
+    caption:
+      en: One photo is about how the Colosseum is built, the other about the city around it.
+      uk: Одне фото про те, як збудований Колізей, друге про місто навколо.
+  behind:
+    kind: photo
+    image: barcelona/30-view-of-sagrada
+    caption:
+      en: The Sagrada Família is small and pale in the distance. A stone figure with a pigeon on its head takes the front.
+      uk: Саграда Фамілія мала й бліда вдалині. На передньому плані кам’яна постать із голубом на голові.
+sources:
+  - { name: "Magnum Photos: The joy of seeing, on street photography", url: "https://www.magnumphotos.com/theory-and-practice/the-joy-of-seeing-magnum-street-photography/" }
+  - { name: "Digital Camera World: ten steps by the street photographer Craig Reilly", url: "https://www.digitalcameraworld.com/tutorials/10-steps-for-stunning-street-images" }
+  - { name: "Fujifilm: Street smarts, advice from a street photographer", url: "https://www.fujifilm-x.com/global/stories/street-smarts/" }
+  - { name: "National Geographic: travel photography tips", url: "https://www.nationalgeographic.com/photography/article/travel-photography-tips" }
+  - { name: "Cornell Chronicle 2009: 35 million Flickr photos", url: "https://news.cornell.edu/stories/2009/04/analysis-flickr-could-lead-online-travel-books" }

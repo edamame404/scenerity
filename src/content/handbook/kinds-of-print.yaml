@@ -1,0 +1,31 @@
+title: { en: Types of photo prints, uk: Види фотодруку }
+summary:
+  en: Silver, dye, pigment or toner. What the picture on the paper is made of, how to recognise it, and what harms each kind.
+  uk: Срібло, барвник, пігмент або тонер. З чого складається зображення на папері, як це розпізнати і що шкодить кожному виду.
+cover: barcelona/44-wall-print
+related: [how-long-prints-last, getting-a-print, screen-and-print, export, colour-space, black-and-white]
+figures:
+  wall:
+    kind: photo
+    image: barcelona/44-wall-print
+    caption:
+      en: A picture set in a stone wall, with a black and white part and a coloured part. How it was made is not recorded, and a photo of it does not show that.
+      uk: Зображення у кам’яній стіні, одна частина чорно-біла, друга кольорова. Як його виготовлено, не записано, і з фото цього не видно.
+  surface:
+    kind: photo
+    image: "edit:kinds-of-print/print-surface"
+    alt:
+      en: A close detail of a blurred black and white print. Fine level lines run across the grey parts. On the right is the edge of the print and the grid of the cutting mat under it.
+      uk: Збільшена деталь розмитого чорно-білого відбитка. Через сірі ділянки йдуть тонкі горизонтальні лінії. Праворуч видно край відбитка і сітку килимка для різання під ним.
+    edit: { en: "a detail was cut out.", uk: "вирізано деталь." }
+    caption:
+      en: Fine lines run across the grey parts of this print. They may come from the printer or from the paper, and a detail like this does not settle it. How the print was made is not recorded.
+      uk: Через сірі ділянки цього відбитка йдуть тонкі лінії. Вони можуть бути від принтера або від паперу, і сама деталь цього не показує. Як зроблено відбиток, не записано.
+sources:
+  - { name: "University of Illinois, PSAP: guide to photographic prints", url: "https://psap.library.illinois.edu/format-id-guide/photoprint" }
+  - { name: "NEDCC leaflet 5.2.2, 2020: colour photographs", url: "https://www.nedcc.org/assets/media/documents/Preservation%20Leaflets/5_2_2_PhotosColor_2020.pdf" }
+  - { name: "NEDCC leaflet 5.2.3, 2019: digital prints and how to recognise them", url: "https://www.nedcc.org/assets/media/documents/Preservation%20Leaflets/5_2_3_photos_Digital_2019.pdf" }
+  - { name: "NEDCC leaflet 5.4, revised 2019: inkjet inks and papers", url: "https://nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.4-creating-long-lasting-inkjet-prints" }
+  - { name: "Image Permanence Institute: summaries of its tests on digital prints", url: "https://www.rit.edu/ipi/dp3/experimental-results" }
+  - { name: "Image Permanence Institute: handling digital prints", url: "https://www.rit.edu/ipi/dp3/tips-handling" }
+  - { name: "The Photographers' Gallery, 2020: names of prints", url: "https://printsales.thephotographersgallery.org.uk/news/4-a-glossary-of-terms/" }

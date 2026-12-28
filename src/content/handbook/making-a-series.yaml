@@ -1,0 +1,62 @@
+title: { en: Making a series, uk: Як скласти серію }
+summary:
+  en: How to get from many photos to a few that belong together. An idea, a first choice on small copies, and an order, shown with eight photos of gulls from one city.
+  uk: Як із багатьох фото дійти до кількох, що тримаються разом. Ідея, перший вибір на малих копіях і порядок на прикладі восьми фото з мартинами з одного міста.
+cover: rome/36-two-gulls
+related: [reading-a-photo, editing-order, separation, patterns, groups, cropping]
+figures:
+  near:
+    kind: pair
+    items:
+      - image: rome/06-gull-in-flight
+        label: { en: More of the gull, uk: Більше мартина }
+        note: { en: "The gull is larger, with its wings up. A pink house shows between the columns on the left.", uk: "Мартин більший, крила підняті. Ліворуч між колонами видно рожевий будинок." }
+      - image: rome/07-stone-wall-gull
+        label: { en: More of the wall, uk: Більше стіни }
+        note: { en: "The gull is smaller, with its wings down. The pale wall takes up nearly the whole frame.", uk: "Мартин менший, крила опущені. Світла стіна займає майже весь кадр." }
+    caption:
+      en: Two photos from one place. The same broken patch in the stone is in both, at the lower right on the first and at the lower left on the second.
+      uk: Два фото з одного місця. На обох є те саме вибоїсте місце в камені, на першому внизу праворуч, на другому внизу ліворуч.
+  eight:
+    kind: steps
+    steps:
+      - label: { en: "1", uk: "1" }
+        image: rome/30-statues-on-roof
+        alt: { en: "First photo: two pale statues on the corner of a roof against a blue sky with a large cloud, a gull on the head of the left one.", uk: "Перше фото: дві світлі статуї на розі даху на тлі синього неба з великою хмарою, на голові лівої стоїть мартин." }
+        note: { en: "The gull is small and easy to miss. It stands on a head.", uk: "Мартин малий, його легко не помітити. Він стоїть на голові статуї." }
+      - label: { en: "2", uk: "2" }
+        image: rome/17-gulls-on-statue
+        alt: { en: "Second photo: a stone sculpture against a grey and pink sky, with two gulls standing on it.", uk: "Друге фото: кам’яна скульптура на тлі сіро-рожевого неба, на ній стоять два мартини." }
+        note: { en: "Statues again. Now there are two gulls.", uk: "Знову статуї. Тепер мартинів два." }
+      - label: { en: "3", uk: "3" }
+        image: rome/07-stone-wall-gull
+        alt: { en: "Third photo: a gull flying past a pale, worn stone wall.", uk: "Третє фото: мартин пролітає повз світлу вивітрену кам’яну стіну." }
+        note: { en: "The stone stays and the sky is gone. The gull flies.", uk: "Камінь лишається, неба вже немає. Мартин летить." }
+      - label: { en: "4", uk: "4" }
+        image: rome/06-gull-in-flight
+        alt: { en: "Fourth photo: a larger gull with raised wings in front of deep shadow and the same stone wall.", uk: "Четверте фото: більший мартин із піднятими крилами на тлі глибокої тіні й тієї самої кам’яної стіни." }
+        note: { en: "The same wall, and the gull is larger.", uk: "Та сама стіна, а мартин більший." }
+      - label: { en: "5", uk: "5" }
+        image: rome/32-gull-and-temple
+        alt: { en: "Fifth photo: a white gull standing on a grey metal roof in front of ancient columns with a church facade above them.", uk: "П’яте фото: білий мартин стоїть на сірому металевому даху перед давніми колонами, над якими височіє фасад церкви." }
+        note: { en: "This gull stands still, as upright as the columns.", uk: "Цей мартин стоїть так само прямо, як колони." }
+      - label: { en: "6", uk: "6" }
+        image: rome/28-gull-on-rail
+        alt: { en: "Sixth photo: a gull seen from close by under an iron rail, the background blurred.", uk: "Шосте фото: мартин зблизька під залізним поручнем, тло розмите." }
+        note: { en: "The only close view. Everything behind the gull is a blur.", uk: "Єдине фото зблизька. Усе позаду мартина розмите." }
+      - label: { en: "7", uk: "7" }
+        image: rome/36-two-gulls
+        alt: { en: "Seventh photo: two gulls on green grass, with ruins and a bare tree behind them.", uk: "Сьоме фото: два мартини на зеленій траві, за ними руїни й голе дерево." }
+        note: { en: "Green appears. There are two gulls, as in the second photo.", uk: "З’являється зелень. Мартинів два, як на другому фото." }
+      - label: { en: "8", uk: "8" }
+        image: rome/37-gull-and-palm
+        alt: { en: "Eighth photo: a grassy slope and a fan palm, with only the head and neck of a gull showing above the grass on the left. A second gull, small and blurred, flies at the top edge.", uk: "Восьме фото: трав’яний схил і віялова пальма, ліворуч над травою видно лише голову й шию мартина. Біля верхнього краю летить другий мартин, малий і розмитий." }
+        note: { en: "The gull is small again, and little more than its head and neck shows. Another one flies far behind.", uk: "Мартин знову малий, видно майже саму голову й шию. Далеко позаду летить ще один." }
+    caption:
+      en: Eight photos of gulls from one album, going roughly from the roofs down to the grass. The order was made for this article and is one of many possible.
+      uk: Вісім фото з мартинами з одного альбому, приблизно від дахів униз до трави. Порядок складено для цієї статті, і він один із багатьох можливих.
+sources:
+  - { name: "Becker 1998: how sequences of photographs are read (essay)", url: "https://sites.middlebury.edu/visualsociology/files/2015/09/Becker-1998-Visual_Anthropology_Review.pdf" }
+  - { name: "Photography: What, How, Why, City University of New York: contact sheets", url: "https://pressbooks.cuny.edu/photographywhathowwhy/chapter/printing-the-negative-2/" }
+  - { name: "Sadeghi and others, 2015: choosing and ordering holiday photos", url: "https://www.cs.ubc.ca/~lsigal/Publications/wacv2015sadeghi.pdf" }
+  - { name: "Chang and others, 2016: choosing among similar photos", url: "https://pixl.cs.princeton.edu/pubs/Chang_2016_ATF/chang2016-triage-preprint.pdf" }

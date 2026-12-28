@@ -1,0 +1,63 @@
+title: { en: "Cameras as gadgets: how they are built, bought and home-made", uk: "Камери як гаджети: будова, іграшкові моделі й саморобки" }
+summary:
+  en: What is inside a small digital camera, which playful ones are sold now, what people build themselves, and how a receipt printer draws a photo with black dots.
+  uk: Що всередині маленької цифрової камери, які грайливі моделі продають зараз, що люди збирають самі і як чековий принтер малює фото чорними крапками.
+cover: barcelona/17-photo-booth
+related: [what-a-camera-is, viewfinders, shutter-type, kinds-of-print, how-long-prints-last, flash]
+figures:
+  booth:
+    kind: photo
+    image: barcelona/17-photo-booth
+    draw: [{ box: [0.449, 0.583, 0.084, 0.058] }, { box: [0.236, 0.668, 0.527, 0.214] }]
+    alt: { en: "A yellow photo booth covered in printed photo strips. A small box marks the round black lens in the middle, a larger box the dark screen below it.", uk: "Жовта фотобудка, обліплена надрукованими смужками фото. Мала рамка позначає круглий чорний об’єктив посередині, більша темний екран під ним." }
+    caption:
+      en: A photo booth in Barcelona shows two of these parts in a large case. The small box marks the lens and the large one the screen, which offers printing. How this booth prints is not known.
+      uk: У фотобудки в Барселоні видно дві з цих частин у великому корпусі. Мала рамка позначає об’єктив, велика екран, на якому можна вибрати друк. Яким способом друкує ця будка, невідомо.
+  dots:
+    kind: steps
+    steps:
+      - label: { en: Greys, uk: Сірі тони }
+        image: "edit:camera-gadgets/dog-grey"
+        alt: { en: "A white dog with dark patches on sunlit gravel, in smooth greys from light to dark.", uk: "Білий пес із темними плямами на освітленому сонцем гравії, у плавних сірих тонах від світлого до темного." }
+        note: { en: "Cropped, otherwise as published.", uk: "Обрізано, решта як на сайті." }
+      - label: { en: One limit, uk: Одна межа }
+        image: "edit:camera-gadgets/dog-one-limit"
+        alt: { en: "The same dog in pure black and white. The shadow is one solid black shape, and the dog’s light coat has no shading.", uk: "Той самий пес лише чорним і білим. Тінь стала суцільною чорною плямою, а на світлій шерсті немає переходів." }
+        note: { en: "Everything darker than the middle is black, the rest is white.", uk: "Усе, що темніше за середину, чорне, решта біле." }
+      - label: { en: Dots, uk: Крапки }
+        image: "edit:camera-gadgets/dog-dots"
+        alt: { en: "The same dog made of black specks. They crowd together in the shadow and lie far apart on the gravel, which looks grey.", uk: "Той самий пес із чорних цяток. У тіні вони збиті густо, на гравії лежать рідко, і він здається сірим." }
+        note: { en: "Many specks look dark, few look light.", uk: "Де цяток багато, там темніше, де мало, там світліше." }
+    edit: { en: "cropped, then turned into pure black and white, once with one limit and once with random specks.", uk: "обрізано, потім переведено в чисто чорне й біле: раз за однією межею і раз із випадковими цятками." }
+    caption:
+      en: An imitation of printed dots, made on a computer. No thermal printer was used, and a real one places its dots in neat rows.
+      uk: Імітація надрукованих крапок, зроблена на комп’ютері. Термопринтера тут не було, а справжній ставить крапки рівними рядами.
+sources:
+  - { name: "iFixit, 2026: teardown of a small digital camera", url: "https://www.ifixit.com/Teardown/Small+Digital+Camera+Teardown/214079" }
+  - { name: "iFixit: teardown of the Sony DSC-W120", url: "https://www.ifixit.com/Teardown/Sony+Cyber-Shot+DSC-W120+Teardown/1243" }
+  - { name: "Canon Science Lab: CMOS sensors", url: "https://global.canon/en/technology/s_labo/light/003/05.html" }
+  - { name: "University of Colorado Boulder: camera flash capacitor", url: "https://physicslabs.colorado.edu/demos/electricity-and-magnetism/capacitance/energy-stored-in-a-capacitor/camera-flash/" }
+  - { name: "DesignWanted, 2026: Twogather DA1", url: "https://designwanted.com/market-news/twogather-da1-camera/" }
+  - { name: "myFirst: Camera Insta Wi", url: "https://myfirst.tech/myfirst-camera-insta-wi/" }
+  - { name: "Kodak: Charmera", url: "https://www.kodak.com/en/consumer/product/cameras/digital/charmera-keychain-digital-camera/" }
+  - { name: "Kodak Charmera, Wikipedia", url: "https://en.wikipedia.org/wiki/Kodak_Charmera" }
+  - { name: "Yashica: Funtastic Keychain Camera", url: "https://www.yashica.com/funtastic-keychain-camera" }
+  - { name: "Yashica: figures for one version", url: "https://www.yashica.com/product-page/yashica-x-peanuts-funtastic-keychain-camera-snoopy-s-summit" }
+  - { name: "Godox: C100", url: "https://godox.com/product-e/C100.html" }
+  - { name: "RedShark News: Godox C100", url: "https://www.redsharknews.com/godox-c100-transparent-display-camera" }
+  - { name: "Fujifilm, 2026: instax mini Evo Cinema", url: "https://www.fujifilm.com/uk/en/news/Fujifilm-Introduces-instax-mini-Evo-Cinema-Hybrid-Instant-Camera" }
+  - { name: "Adafruit: MEMENTO with a cat printer", url: "https://learn.adafruit.com/ble-cat-thermal-printer-with-memento" }
+  - { name: "Poetry Camera, building guide", url: "https://github.com/bokito-studio/poetry-camera-rpi" }
+  - { name: "Matt Richardson: Descriptive Camera, 2012", url: "https://mattrichardson.com/descriptive-camera/" }
+  - { name: "Poetry Camera, licence", url: "https://github.com/bokito-studio/poetry-camera-rpi/blob/main/LICENSE.md" }
+  - { name: "Hackaday, 2012: a camera that describes a picture", url: "https://hackaday.com/2012/04/25/a-camera-that-describes-a-picture-for-you/" }
+  - { name: "Raphaël Boichot: DashBoy Camera", url: "https://github.com/Raphael-Boichot/Mitsubishi-M64282FP-dashcam" }
+  - { name: "Kaloyan Kolev: reFrame", url: "https://github.com/kaloyaan/reframe" }
+  - { name: "Bjørn Karmann, 2023: Paragraphica", url: "https://bjoernkarmann.dk/project/paragraphica" }
+  - { name: "fruchti: inverse thermal camera", url: "https://25120.org/post/inverse_thermal_camera/" }
+  - { name: "C. A. Bouman, Purdue University: digital halftoning", url: "https://charlesbouman.org/ece637/notes/pdf/Halftoning.pdf" }
+  - { name: "Australian Archives, 1989: thermal paper", url: "https://cool.culturalheritage.org/byorg/abbey/an/an13/an13-8/an13-802.html" }
+  - { name: "University of Illinois: thermal copies", url: "https://psap.library.illinois.edu/advanced-help/paper-unbound-officecopy-thermal" }
+  - { name: "Ricoh: care of thermal paper", url: "https://www.rei.ricoh.com/technical-support/special-care-for-thermal-paper/" }
+  - { name: "BfR, 2026: bisphenol A (in German)", url: "https://www.bfr.bund.de/de/bisphenol_a-7195.html" }
+  - { name: "Health Canada: lithium-ion batteries", url: "https://www.canada.ca/en/health-canada/services/toy-safety/battery-safety/lithium-ion.html" }

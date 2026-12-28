@@ -1,0 +1,47 @@
+title: { en: How long prints last, uk: Скільки живе відбиток }
+summary:
+  en: What light, damp and air do to a print, how archives store them, and why two tests can give very different numbers of years.
+  uk: Що роблять із відбитком світло, вологість і повітря, як його зберігають архіви і чому два тести можуть дати зовсім різну кількість років.
+cover: vienna/08-shadow-on-mat
+related: [kinds-of-print, getting-a-print, screen-and-print, export, hard-and-soft-light]
+figures:
+  sun:
+    kind: photo
+    image: vienna/08-shadow-on-mat
+    caption:
+      en: A patch of sun lies on some of the cards, and the rest are in shadow. The cards in the sun take in far more light in the same time.
+      uk: Пляма сонця лежить на кількох картках, решта в тіні. Картки на сонці за той самий час отримують значно більше світла.
+  fading:
+    kind: steps
+    steps:
+      - image: cote-d-azur/17-table-for-two
+        label: { en: As published, uk: Як на сайті }
+        alt: { en: "Three turquoise folding chairs and a small table in a sunlit lane under a flowering shrub. The shadows are deep, the sky is pale blue.", uk: "Три бірюзові складані стільці й столик у залитому сонцем провулку під квітучим кущем. Тіні глибокі, небо блідо-блакитне." }
+      - image: "edit:how-long-prints-last/faded-in-light"
+        label: { en: Faded in light, uk: Вицвіло на світлі }
+        alt: { en: "The same lane, paler and slightly yellow. The shadows are grey-brown, and the bright ground is cream.", uk: "Той самий провулок, блідіший і трохи жовтий. Тіні сіро-коричневі, а світла земля кремова." }
+      - image: "edit:how-long-prints-last/faded-in-the-dark"
+        label: { en: Faded in the dark, uk: Вицвіло в темряві }
+        alt: { en: "The same lane, paler and pink. The bright ground is pink, the sky is a pinkish lilac, and the green leaves are greyer.", uk: "Той самий провулок, блідіший і рожевий. Світла земля рожева, небо рожево-бузкове, а зелене листя сіріше." }
+    edit: { en: "in two versions the contrast and the strength of colour were lowered, and the whole picture was shifted towards yellow or towards pink.", uk: "у двох варіантах зменшено контраст і насиченість, а все зображення зсунуто до жовтого або до рожевого." }
+    caption:
+      en: An imitation of two ways in which a colour print on light-sensitive paper can fade. The strength was chosen by eye. No faded print was photographed or measured for it.
+      uk: Імітація двох способів, якими може вицвісти кольоровий відбиток на світлочутливому папері. Силу змін підібрано на око. Справжній вицвілий відбиток для неї не знімали й не вимірювали.
+  frame:
+    kind: photo
+    image: vienna/19-swan-wing
+    caption:
+      en: A large framed charcoal drawing on a gallery wall. The dark parts reflect the room. The photo does not show what covers the drawing.
+      uk: Великий малюнок вугіллям у рамі на стіні галереї. У темних місцях відбивається зала. Чим вкрито малюнок, з цього фото не видно.
+sources:
+  - { name: "Wilhelm Imaging Research, January 2023: pigment ink prints, paid for by Epson", url: "http://www.wilhelm-research.com/epson/WIR_Epson_SureColor_P700_and_P900_Printers_2023_01_25.pdf" }
+  - { name: "Wilhelm Imaging Research, February 2025: dye ink prints, paid for by Epson", url: "http://www.wilhelm-research.com/epson/WIR_Epson_EcoTank_Photo_ET-8500_and_ET-8550_Printers_2025-02-01.pdf" }
+  - { name: "NEDCC leaflet 5.4, revised 2019: inkjet prints and how to store them", url: "https://nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.4-creating-long-lasting-inkjet-prints" }
+  - { name: "NEDCC leaflet 5.2.2, 2020: how colour photographs fade", url: "https://www.nedcc.org/assets/media/documents/Preservation%20Leaflets/5_2_2_PhotosColor_2020.pdf" }
+  - { name: "University of Illinois, PSAP: signs of fading in colour prints", url: "https://psap.library.illinois.edu/format-id-guide/photoprint" }
+  - { name: "Image Permanence Institute: summaries of its tests on digital prints", url: "https://www.rit.edu/ipi/dp3/experimental-results" }
+  - { name: "Image Permanence Institute: digital prints on display", url: "https://www.rit.edu/ipi/dp3/display-precautions" }
+  - { name: "Image Permanence Institute: why prints turn yellow", url: "https://www.rit.edu/ipi/dp3/yellowing" }
+  - { name: "US National Archives: handling and storing photographs", url: "https://www.archives.gov/preservation/holdings-maintenance/photographs" }
+  - { name: "Library of Congress: framing photographs", url: "https://ask.loc.gov/preservation/faq/338795" }
+  - { name: "Aardenburg Imaging, 2008: one ink on two papers", url: "https://www.aardenburg-imaging.com/the-new-light-fade-report-format-and-some-actual-test-results/" }

@@ -1,0 +1,18 @@
+{
+	"_source": "c0555a1e91c6",
+	"title": "Aparaty gadżety: jak są zbudowane, co można kupić, a co zrobić w domu",
+	"summary": "Co jest w środku małego aparatu cyfrowego, jakie zabawne modele są teraz w sprzedaży, co ludzie budują sami i jak drukarka do paragonów rysuje zdjęcie czarnymi kropkami.",
+	"figures.booth.alt": "Żółta budka fotograficzna oklejona paskami wydrukowanych zdjęć. Mała ramka zaznacza okrągły czarny obiektyw pośrodku, większa ciemny ekran pod nim.",
+	"figures.booth.caption": "Budka fotograficzna w Barcelonie pokazuje dwie z tych części w dużej obudowie. Mała ramka zaznacza obiektyw, a duża ekran, na którym proponuje się wydruk. Nie wiadomo, w jaki sposób ta budka drukuje.",
+	"figures.dots.steps.0.label": "Szarości",
+	"figures.dots.steps.0.alt": "Biały pies z ciemnymi łatami na nasłonecznionym żwirze, w płynnych szarościach od jasnych do ciemnych.",
+	"figures.dots.steps.0.note": "Przycięte, poza tym jak na stronie.",
+	"figures.dots.steps.1.label": "Jedna granica",
+	"figures.dots.steps.1.alt": "Ten sam pies w czystej czerni i bieli. Cień to jeden jednolity czarny kształt, a na jasnej sierści psa nie ma żadnych półtonów.",
+	"figures.dots.steps.1.note": "Wszystko, co jest ciemniejsze od środka skali, jest czarne, reszta biała.",
+	"figures.dots.steps.2.label": "Kropki",
+	"figures.dots.steps.2.alt": "Ten sam pies złożony z czarnych kropek. W cieniu się tłoczą, a na żwirze, który wygląda na szary, leżą daleko od siebie.",
+	"figures.dots.steps.2.note": "Dużo kropek wygląda na ciemne, mało na jasne.",
+	"figures.dots.edit": "przycięto, a potem zamieniono na czystą czerń i biel, raz z jedną granicą i raz z losowymi kropkami.",
+	"figures.dots.caption": "Imitacja drukowanych kropek, zrobiona na komputerze. Nie użyto drukarki termicznej, a prawdziwa układa kropki w równych rzędach."
+}

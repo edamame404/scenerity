@@ -1,0 +1,36 @@
+title: { en: Photographing a person, uk: Як фотографувати людину }
+summary:
+  en: How far away you stand, where the window is and what you say all change a portrait. A group adds the question of who stands where.
+  uk: Портрет змінюють відстань до людини, місце біля вікна і те, що ви кажете. У групі додається ще й питання, хто де стоїть.
+cover: lviv/25-two-in-the-kitchen
+related: [light-you-set-up, light-direction, headroom-and-cuts, distance-and-focal-length, camera-height, focus-areas, groups]
+figures:
+  window:
+    kind: photo
+    image: lviv/25-two-in-the-kitchen
+    alt: { en: "Two women at a wooden kitchen table. A bright opening is at the left edge. The side of each face that is turned towards it is lighter, and the kitchen behind them is dim.", uk: "Дві жінки за дерев’яним кухонним столом. Біля лівого краю світлий отвір. Бік кожного обличчя, повернутий до нього, світліший, а кухня позаду напівтемна." }
+    caption:
+      en: The light seems to come from the bright opening at the left edge. The nearer woman's face is light on that side, and the far cheek is darker. No white card or second lamp can be seen in the frame.
+      uk: Світло, здається, падає зі світлого отвору біля лівого краю. Обличчя ближчої жінки з того боку світле, а дальша щока темніша. Білого картону чи другої лампи в кадрі не видно.
+  group:
+    kind: pair
+    items:
+      - image: tuscany/32-sunglasses
+        label: { en: Further back, uk: Здалеку }
+        alt: { en: "Five people in black sunglasses, most with crossed arms, in front of a large window. Wall and part of a mirror frame are visible on the right.", uk: "П’ятеро людей у чорних окулярах, більшість зі схрещеними руками, перед великим вікном. Праворуч видно стіну й частину рами дзеркала." }
+        note: { en: "The whole width of the window is in the frame.", uk: "Вікно вміщується в кадр на всю ширину." }
+      - image: tuscany/35-sunglasses-closer
+        label: { en: Closer, uk: Ближче }
+        alt: { en: "The same five people in the same places, larger in the frame. The mirror is no longer visible, and the top of the window is cut off.", uk: "Ті самі п’ятеро людей на тих самих місцях, більші в кадрі. Дзеркала вже не видно, а верх вікна обрізано." }
+        note: { en: "The glasses are about a fifth wider in the frame, and the mirror is gone.", uk: "Окуляри в кадрі приблизно на п’яту частину ширші, а дзеркало зникло." }
+    caption:
+      en: Five people in two rows. The heads are at different heights, so all five faces are in view in both photos. The expressions differ a little from one photo to the other.
+      uk: П’ятеро людей у два ряди. Голови на різній висоті, тож на обох фото видно всі п’ять облич. Вирази облич на двох фото трохи різні.
+sources:
+  - { name: "Ward and others 2018: nose size and camera distance, a calculation", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876805/" }
+  - { name: "Fujifilm: shooting window light portraits", url: "https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/" }
+  - { name: "New York Institute of Photography: making photo subjects comfortable", url: "https://www.nyip.edu/photo-articles/archive/five-tips-for-making-photo-subjects-comfortable" }
+  - { name: "Omni Calculator: blink-free photos, after Svenson and Barnes", url: "https://www.omnicalculator.com/other/blink-free-photos" }
+  - { name: "Todorov and Porter 2014: different photos of the same person", url: "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/f/3051/files/2021/02/TodorovPorter_PS2014.pdf" }
+  - { name: "White, Sutherland and Burton 2017: choosing profile photos", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5391387/" }
+  - { name: "Berger and Barasch 2018: candid and posed photos", url: "http://www.stern.nyu.edu/sites/default/files/assets/documents/BergerandBarasch2018SPPS.pdf" }

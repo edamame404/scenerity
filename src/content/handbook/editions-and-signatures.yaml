@@ -1,0 +1,30 @@
+title: { en: "Editions, signatures and certificates", uk: "Наклад, підпис і сертифікат" }
+summary:
+  en: What 2/20, AP, vintage and a certificate mean on a photo print, who gives the promise behind the number, and what some laws say about it.
+  uk: Що означають 2/20, AP, «вінтажний» і сертифікат на фотовідбитку, хто стоїть за обіцянкою в цьому числі і що кажуть про це деякі закони.
+cover: rome/11-posters
+related: [who-owns-a-photo, getting-a-print, kinds-of-print, framing-and-hanging, how-long-prints-last]
+figures:
+  posters:
+    kind: photo
+    image: rome/11-posters
+    caption:
+      en: Two printed sheets pasted on a wall. Nothing on them says how many copies there are. The letters under the heart may be a signature, but the photo does not tell.
+      uk: Два надруковані аркуші, наклеєні на стіну. Ніщо на них не каже, скільки існує примірників. Літери під серцем можуть бути підписом, але з фото цього не дізнатися.
+  backs:
+    kind: photo
+    image: lviv/19-canvas-backs
+    caption:
+      en: The backs of paintings at a street market. Each has a title, a name and a year by hand, and some also name the materials. Paintings like these are usually single works, so no number of copies is needed. On a photo print the number is added.
+      uk: Звороти картин на вуличному ринку. На кожному від руки написано назву, ім’я та рік, а на деяких ще й матеріали. Такі картини зазвичай існують в одному примірнику, тож числа не потрібно. На фотовідбитку додають і його.
+sources:
+  - { name: "Tate: edition", url: "https://www.tate.org.uk/art/art-terms/e/edition" }
+  - { name: "The Photographers’ Gallery, 2020: a glossary of terms", url: "https://printsales.thephotographersgallery.org.uk/news/4-a-glossary-of-terms/" }
+  - { name: "Society of American Archivists: vintage print", url: "https://dictionary.archivists.org/entry/vintage-print.html" }
+  - { name: "Michna-Bales 2026: how photographers number their prints (Lenscratch)", url: "https://lenscratch.com/2026/01/beyond-the-photograph-editioning-photographic-work/" }
+  - { name: "California Civil Code, section 1742 (private copy of the law)", url: "https://california.public.law/codes/civil_code_section_1742" }
+  - { name: "California Civil Code, section 1744 (private copy of the law)", url: "https://california.public.law/codes/civil_code_section_1744" }
+  - { name: "New York Arts and Cultural Affairs Law, section 15.03 (private copy of the law)", url: "https://newyork.public.law/laws/n.y._arts_and_cultural_affairs_law_section_15.03" }
+  - { name: "New York Arts and Cultural Affairs Law, section 15.13 (private copy of the law)", url: "https://newyork.public.law/laws/n.y._arts_and_cultural_affairs_law_section_15.13" }
+  - { name: "French tax office, version of March 2024: art photographs and VAT (in French)", url: "https://bofip.impots.gouv.fr/bofip/1279-PGP.html/identifiant=BOI-TVA-SECT-90-10-20240320" }
+  - { name: "Center for Art Law, 2013: Sobel v. Eggleston", url: "https://itsartlaw.org/art-law/in-sobel-v-eggleston-limited-edition-is-no-limit-to-subsequent-editions/" }

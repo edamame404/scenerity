@@ -1,0 +1,31 @@
+title: { en: "Old lenses on a new camera", uk: "Старі об’єктиви на новій камері" }
+summary:
+  en: Many lenses from film cameras fit a mirrorless camera with a plain ring. The view can get narrower, and you focus by hand. A few old lenses contain slightly radioactive glass.
+  uk: Багато об’єктивів від плівкових камер стають на бездзеркальну через просте кільце. Огляд може звузитися, а фокусувати треба вручну. У деяких старих об’єктивах є слабко радіоактивне скло.
+cover: vienna/38-duck-on-the-bank
+related: [inside-a-lens, manual-focus, distance-and-focal-length, film-to-digital-and-back, film-and-sensor-sizes, lens-traits, what-a-camera-is]
+figures:
+  duck:
+    kind: steps
+    steps:
+      - label: { en: On film, uk: На плівці }
+        image: vienna/38-duck-on-the-bank
+        alt: { en: "A duck on rippling water beside a grassy bank, black and white. It takes up about a third of the width. A frame in the middle marks the part that a smaller sensor would catch.", uk: "Качка на воді з брижами біля трав’янистого берега, чорно-біле фото. Вона займає близько третини ширини. Рамка посередині позначає частину, яку впіймала б менша матриця." }
+        draw: [{ window: [0.1736, 0.175, 0.6528, 0.65] }]
+      - label: { en: Smaller sensor, uk: Менша матриця }
+        image: "edit:old-lenses-new-camera/duck-smaller-sensor"
+        alt: { en: "The middle of the same photo. The duck now takes up half of the width, and only a strip of grass is left at the bottom.", uk: "Середина того самого фото. Качка тепер займає половину ширини, а від трави внизу лишилася смужка." }
+    edit: { en: "the second step is the middle of the photo, cut out to the size of the smaller sensor.", uk: "другий крок є серединою фото, вирізаною за розміром меншої матриці." }
+    caption:
+      en: An imitation made from a film photo taken with a 180mm lens. The duck fills more of the frame, and the surroundings are lost. The cut is worked out for the sensor of the X-T3, as if the photo showed the whole film frame.
+      uk: Імітація з плівкового фото, знятого об’єктивом 180mm. Качка займає більшу частину кадру, а те, що навколо, зникає. Розмір вирізаної частини обчислено для матриці X-T3, ніби на фото весь кадр плівки.
+sources:
+  - { name: "Flange focal distance, Wikipedia", url: "https://en.wikipedia.org/wiki/Flange_focal_distance" }
+  - { name: "Brian Smith: flange focal distance guide", url: "https://briansmith.com/flange-focal-distance-guide/" }
+  - { name: "Digital Photography School: what the numbers on your lens mean (aperture ring)", url: "https://digital-photography-school.com/what-the-numbers-on-your-lens-mean/" }
+  - { name: "Fujifilm X-T3 manual: button and dial settings (shoot without lens)", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_setup/button-dial_setting/index.html" }
+  - { name: "Fujifilm X-T3 manual: shooting settings (mount adapter)", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_shooting/shooting_setting/index.html" }
+  - { name: "Fujifilm X-T3 manual: specifications", url: "https://fujifilm-dsc.com/en/manual/x-t3/technical_notes/spec/index.html" }
+  - { name: "ORAU Museum of Radiation and Radioactivity: thoriated camera lens", url: "https://orau.org/health-physics-museum/collection/consumer/products-containing-thorium/camera-lens.html" }
+  - { name: "Thoriated glass, Wikipedia", url: "https://en.wikipedia.org/wiki/Thoriated_glass" }
+  - { name: "US Environmental Protection Agency: radiation sources and doses", url: "https://www.epa.gov/radiation/radiation-sources-and-doses" }

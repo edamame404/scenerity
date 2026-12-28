@@ -118,7 +118,7 @@ for (const slug of asked.length ? asked : have) {
 		for (const p of photos) if (p?.startsWith('shot:') && !settings[p]) bad.push(`${id}: no shot "${p.slice(5)}", add it to shots.json and run make_shots.py`);
 		for (const s of shots) {
 			const name = `${id}${s.label ? ` "${s.label.en}"` : ''}`;
-			if ((f.kind === 'steps' || s.image.startsWith('edit:')) && !(s.alt?.en && s.alt?.uk)) bad.push(`${name}: needs its own alt in both languages, saying what is different in this version`);
+			if ((f.kind === 'steps' || s.image.startsWith('edit:') || s.image.startsWith('work:')) && !(s.alt?.en && s.alt?.uk)) bad.push(`${name}: needs its own alt in both languages, saying what is different in this version`);
 			for (const d of s.draw ?? []) { const m = typeof d === 'string' && d.match(/^spiral-(left|right)-(top|bottom)$/); if (m) notes.push(`${name}: the spiral centre is at ${m[1] === 'left' ? 27.6 : 72.4}% across and ${m[2] === 'top' ? 27.6 : 72.4}% down; mark it on the photo and see what is there`); }
 		}
 		for (const l of ['en', 'uk']) {

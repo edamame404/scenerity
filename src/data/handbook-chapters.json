@@ -210,6 +210,10 @@
 				"kind": "light"
 			},
 			{
+				"slug": "shadows",
+				"kind": "light"
+			},
+			{
 				"slug": "time-of-day",
 				"kind": "light"
 			},
@@ -448,6 +452,315 @@
 			{
 				"slug": "export",
 				"kind": "editing"
+			}
+		]
+	},
+	{
+		"id": "subjects",
+		"title": {
+			"en": "People and subjects",
+			"uk": "Люди й сюжети"
+		},
+		"summary": {
+			"en": "What changes when a person, an object or a place stands in front of the camera.",
+			"uk": "Що змінюється, коли перед камерою людина, річ або місце."
+		},
+		"topics": [
+			{
+				"slug": "photographing-a-person",
+				"kind": "guide"
+			},
+			{
+				"slug": "light-you-set-up",
+				"kind": "guide"
+			},
+			{
+				"slug": "war-photography",
+				"kind": "guide"
+			},
+			{
+				"slug": "ukrainian-war-photographers",
+				"kind": "guide"
+			},
+			{
+				"slug": "objects-on-a-table",
+				"kind": "guide"
+			},
+			{
+				"slug": "landscape-and-weather",
+				"kind": "guide"
+			},
+			{
+				"slug": "buildings-and-rooms",
+				"kind": "guide"
+			},
+			{
+				"slug": "street-and-travel",
+				"kind": "guide"
+			},
+			{
+				"slug": "animals",
+				"kind": "guide"
+			},
+			{
+				"slug": "telling-what-happened",
+				"kind": "guide"
+			},
+			{
+				"slug": "photographing-strangers",
+				"kind": "guide"
+			}
+		]
+	},
+	{
+		"id": "film",
+		"title": {
+			"en": "Film and digital",
+			"uk": "Плівка й цифра"
+		},
+		"summary": {
+			"en": "What film and a sensor share, where they differ, and how to work with a roll of film.",
+			"uk": "Що спільного в плівки й сенсора, чим вони різняться і як працювати з плівкою."
+		},
+		"topics": [
+			{
+				"slug": "film-and-digital",
+				"kind": "guide"
+			},
+			{
+				"slug": "film-to-digital-and-back",
+				"kind": "guide"
+			},
+			{
+				"slug": "how-film-works",
+				"kind": "guide"
+			},
+			{
+				"slug": "choosing-a-film",
+				"kind": "guide"
+			},
+			{
+				"slug": "film-speed",
+				"kind": "guide"
+			},
+			{
+				"slug": "first-roll",
+				"kind": "guide"
+			},
+			{
+				"slug": "light-without-preview",
+				"kind": "guide"
+			},
+			{
+				"slug": "old-camera-batteries",
+				"kind": "guide"
+			},
+			{
+				"slug": "automatic-film-cameras",
+				"kind": "guide"
+			},
+			{
+				"slug": "scanning-negatives",
+				"kind": "guide"
+			},
+			{
+				"slug": "how-a-sensor-works",
+				"kind": "guide"
+			},
+			{
+				"slug": "bright-and-dark-on-film",
+				"kind": "guide"
+			},
+			{
+				"slug": "film-and-sensor-sizes",
+				"kind": "guide"
+			},
+			{
+				"slug": "keeping-film",
+				"kind": "guide"
+			},
+			{
+				"slug": "developing-film",
+				"kind": "guide"
+			},
+			{
+				"slug": "telling-film-from-digital",
+				"kind": "guide"
+			}
+		]
+	},
+	{
+		"id": "cameras",
+		"title": {
+			"en": "Cameras",
+			"uk": "Камери"
+		},
+		"summary": {
+			"en": "What a camera is made of, which kinds there are, how you look through them and how people build their own.",
+			"uk": "З чого складається камера, які вони бувають, як крізь них дивляться і як люди роблять власні."
+		},
+		"topics": [
+			{
+				"slug": "what-a-camera-is",
+				"kind": "guide"
+			},
+			{
+				"slug": "viewfinders",
+				"kind": "guide"
+			},
+			{
+				"slug": "camera-gadgets",
+				"kind": "guide"
+			},
+			{
+				"slug": "inside-a-lens",
+				"kind": "guide"
+			},
+			{
+				"slug": "old-lenses-new-camera",
+				"kind": "guide"
+			},
+			{
+				"slug": "pinhole-camera",
+				"kind": "guide"
+			},
+			{
+				"slug": "months-in-one-picture",
+				"kind": "guide"
+			},
+			{
+				"slug": "printed-and-kit-cameras",
+				"kind": "guide"
+			},
+			{
+				"slug": "checking-a-used-camera",
+				"kind": "guide"
+			},
+			{
+				"slug": "camera-care",
+				"kind": "guide"
+			},
+			{
+				"slug": "what-a-phone-does",
+				"kind": "guide"
+			},
+			{
+				"slug": "around-the-camera",
+				"kind": "guide"
+			},
+			{
+				"slug": "short-history",
+				"kind": "guide"
+			}
+		]
+	},
+	{
+		"id": "prints",
+		"title": {
+			"en": "Prints",
+			"uk": "Відбитки"
+		},
+		"summary": {
+			"en": "How a photo gets onto paper, why it looks different there and how long it lasts.",
+			"uk": "Як фото потрапляє на папір, чому там воно інше і скільки живе."
+		},
+		"topics": [
+			{
+				"slug": "kinds-of-print",
+				"kind": "guide"
+			},
+			{
+				"slug": "getting-a-print",
+				"kind": "guide"
+			},
+			{
+				"slug": "screen-and-print",
+				"kind": "guide"
+			},
+			{
+				"slug": "how-long-prints-last",
+				"kind": "guide"
+			},
+			{
+				"slug": "photo-paper",
+				"kind": "guide"
+			},
+			{
+				"slug": "first-darkroom-print",
+				"kind": "guide"
+			},
+			{
+				"slug": "blueprints-and-photograms",
+				"kind": "guide"
+			},
+			{
+				"slug": "photobook-or-zine",
+				"kind": "guide"
+			},
+			{
+				"slug": "framing-and-hanging",
+				"kind": "guide"
+			},
+			{
+				"slug": "editions-and-signatures",
+				"kind": "guide"
+			}
+		]
+	},
+	{
+		"id": "looking",
+		"title": {
+			"en": "Looking, choosing and keeping",
+			"uk": "Дивитися, обирати, зберігати"
+		},
+		"summary": {
+			"en": "How to read photos, choose among them, keep them safe and share them.",
+			"uk": "Як читати фото, обирати з них, надійно зберігати й ділитися ними."
+		},
+		"topics": [
+			{
+				"slug": "reading-a-photo",
+				"kind": "guide"
+			},
+			{
+				"slug": "making-a-series",
+				"kind": "guide"
+			},
+			{
+				"slug": "breaking-the-rules",
+				"kind": "guide"
+			},
+			{
+				"slug": "keeping-your-photos",
+				"kind": "guide"
+			},
+			{
+				"slug": "who-owns-a-photo",
+				"kind": "guide"
+			},
+			{
+				"slug": "real-edited-or-generated",
+				"kind": "guide"
+			},
+			{
+				"slug": "learning-to-see",
+				"kind": "guide"
+			},
+			{
+				"slug": "working-with-a-limit",
+				"kind": "guide"
+			},
+			{
+				"slug": "talking-about-photos",
+				"kind": "guide"
+			},
+			{
+				"slug": "photos-for-everyone",
+				"kind": "guide"
+			},
+			{
+				"slug": "books-about-photography",
+				"kind": "guide"
 			}
 		]
 	}

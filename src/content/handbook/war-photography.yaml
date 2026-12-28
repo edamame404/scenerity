@@ -1,0 +1,60 @@
+title: { en: War photography, uk: Воєнна фотографія }
+summary:
+  en: How photographers began to record war, what a picture can and cannot show, which famous ones are disputed, and why writers such as Marie Colvin and Martha Gellhorn belong to the story.
+  uk: Як фотографи почали фіксувати війну, що знімок може показати, а що ні, навколо яких відомих кадрів точаться суперечки і чому до цієї історії належать письмові репортерки Марі Колвін і Марта Геллгорн.
+cover: occupied-childhood/02-window-snowflake
+related: [ukrainian-war-photographers, telling-what-happened, real-edited-or-generated, reading-a-photo, photographing-strangers]
+figures:
+  window:
+    kind: photo
+    image: occupied-childhood/02-window-snowflake
+    alt: { en: "A white window in a grey stone wall. A paper snowflake is on the right pane, and below it hangs a small dark heart.", uk: "Біле вікно в сірій кам’яній стіні. На правій шибці паперова сніжинка, а нижче темніє маленьке серце." }
+    caption:
+      en: This is no war photo. It shows a window in Vienna, from the series Occupied Childhood on this site, about a childhood that war has put out of reach. The picture alone does not tell you that. The words of the series do.
+      uk: Це не воєнне фото. На ньому вікно у Відні, знімок із серії «Окуповане дитинство» на цьому сайті, про дитинство, яке війна зробила недосяжним. Сам знімок цього не каже. Про це кажуть слова серії.
+sources:
+  - { name: "Library of Congress 2017: Roger Fenton's photographs of the Crimean War", url: "https://blogs.loc.gov/picturethis/2017/03/witness-to-history-roger-fentons-photographs-of-the-crimean-war/" }
+  - { name: "Harry Ransom Center 2010: Fenton's van and long exposures", url: "https://sites.utexas.edu/ransomcentermagazine/2010/11/02/fighting-heat-dust-and-glare-roger-fenton-and-the-first-photographic-documentation-during-the-crimean-war" }
+  - { name: "Harry Ransom Center 2012: Fenton's two pictures of one road", url: "https://sites.utexas.edu/ransomcentermagazine/2012/03/15/morris-crimea/" }
+  - { name: "Public Domain Review: Valley of the Shadow of Death, which picture came first", url: "https://publicdomainreview.org/collection/roger-fenton-valley-of-the-shadow-of-death/" }
+  - { name: "US National Park Service: photography at Antietam", url: "https://www.nps.gov/anti/learn/historyculture/photography.htm" }
+  - { name: "US National Archives 2013: the Gettysburg sharpshooter", url: "https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter/" }
+  - { name: "International Center of Photography: Gerda Taro", url: "https://www.icp.org/browse/archive/constituents/gerda-taro" }
+  - { name: "Magnum Photos: Gerda Taro", url: "https://www.magnumphotos.com/newsroom/politics/gerda-taro-first-woman-war-photographer-to-die-in-the-field/" }
+  - { name: "Magnum Photos: Robert Capa", url: "https://www.magnumphotos.com/photographer/robert-capa/" }
+  - { name: "Lee Miller Archives: biography", url: "https://www.leemiller.co.uk/artists/lee-miller/" }
+  - { name: "Victoria and Albert Museum: Lee Miller", url: "https://www.vam.ac.uk/articles/everything-you-need-to-know-about-lee-miller" }
+  - { name: "Missouri School of Journalism: Catherine Leroy", url: "https://journalism.missouri.edu/honor-medal-winner/catherine-leroy/" }
+  - { name: "Los Angeles Times 2006: Catherine Leroy", url: "https://www.latimes.com/archives/la-xpm-2006-jul-11-me-leroy11-story.html" }
+  - { name: "New Zealand Herald: where The Falling Soldier was taken", url: "https://www.nzherald.co.nz/world/battlelines-redrawn-over-war-photo/6QUGVWPHAYLNXWZ3W7RLAONOYQ/" }
+  - { name: "Sebastiaan Faber 2009: the debate about The Falling Soldier", url: "https://www2.oberlin.edu/faculty/sfaber/FallingSoldier.pdf" }
+  - { name: "World Press Photo 2025: attribution of The Terror of War suspended", url: "https://www.worldpressphoto.org/news/2025/authorship-attribution-suspended-for-the-terror-of-war" }
+  - { name: "Associated Press at NY1, 2025: the credit stays with Nick Ut", url: "https://ny1.com/nyc/all-boroughs/ap-top-news/2025/05/06/associated-press-finds-no-definitive-evidence-to-change-credit-for-famous-vietnam-war-photo" }
+  - { name: "OSCE expert mission 2022: report on Ukraine, the Mariupol hospital", url: "https://www.osce.org/files/f/documents/f/a/515868.pdf" }
+  - { name: "StopFake, Ukraine, 2022: check of the claims about the hospital photos", url: "https://www.stopfake.org/en/fake-victims-of-russian-shelling-of-mariupol-maternity-hospital-staged/" }
+  - { name: "FactCheck.org, United States, 2022: the two pregnant women in the photos", url: "https://www.factcheck.org/2022/03/social-media-posts-misrepresent-victims-of-hospital-bombed-in-mariupol/" }
+  - { name: "St Bride's Church 2010: Marie Colvin's address, full text", url: "https://www.stbrides.com/truth-at-all-costs/" }
+  - { name: "Center for Justice and Accountability: Marie Colvin", url: "https://cja.org/what-we-do/litigation/colvin-v-syria/marie-colvin/" }
+  - { name: "Jon Swain, Columbia Journalism Review: Marie Colvin", url: "https://www.cjr.org/on_the_job/an_unflinching_witness.php" }
+  - { name: "The Conversation: Colvin and Tom Stoddart in Beirut", url: "https://theconversation.com/marie-colvin-lindsey-hilsums-revealing-biography-of-courageous-war-reporter-is-compelling-stuff-106516" }
+  - { name: "Street Roots 2013: interview with Paul Conroy", url: "https://www.streetroots.org/news-stories/2013/07/02/bearing-witness-war-correspondent-marie-colvin/" }
+  - { name: "Committee to Protect Journalists 2019: interview with Paul Conroy", url: "https://cpj.org/2019/05/paul-conroy-photojournalist-safety-syria-under-the-wire/" }
+  - { name: "Press Gazette 2026: Paul Conroy", url: "https://pressgazette.co.uk/the-wire/obituaries/paul-conroy-a-decent-man-who-ran-toward-the-truth-when-others-ran-from-it/" }
+  - { name: "Journalists' Charity 2026: Paul Conroy", url: "https://journalistscharity.org.uk/journalists-charity-special-award-winner-paul-conroy-dies/" }
+  - { name: "Committee to Protect Journalists: Rémi Ochlik", url: "https://cpj.org/data/people/remi-ochlik/" }
+  - { name: "Committee to Protect Journalists: Rami al-Sayed", url: "https://cpj.org/data/people/rami-al-sayed/" }
+  - { name: "Reporters Without Borders 2012: journalists killed in Homs", url: "https://rsf.org/en/news/trapped-journalists-killed-hell-homs-bombardment" }
+  - { name: "US District Court 2019: opinion in Colvin v. Syrian Arab Republic", url: "https://www.justsecurity.org/wp-content/uploads/2019/02/Colvin-v-Syria-Judgment-Redacted-Public-2019.01.30.pdf" }
+  - { name: "Reporters Without Borders and SIRAJ 2026: investigation of the attack in Homs", url: "https://rsf.org/en/shot-target-new-investigation-international-crime-killed-journalists-marie-colvin-and-r%C3%A9mi" }
+  - { name: "International Press Institute 2016: Assad's statements about Colvin", url: "https://ipi.media/ipi-denounces-syrian-presidents-statements-on-journalists-death/" }
+  - { name: "National Endowment for the Humanities: Martha Gellhorn", url: "https://www.neh.gov/article/married-her-writing" }
+  - { name: "HistoryNet: Martha Gellhorn in her letters", url: "https://historynet.com/martha-gellhorn-writer-warrior-witness/" }
+  - { name: "American Heritage 2024: Gellhorn and the Normandy landing", url: "https://www.americanheritage.com/martha-gellhorn-gets-her-story-d-day" }
+  - { name: "Irish Times 1998: Martha Gellhorn", url: "https://www.irishtimes.com/news/steeped-in-war-1.137140" }
+  - { name: "World Press Photo: code of ethics", url: "https://www.worldpressphoto.org/contest/code-of-ethics" }
+  - { name: "Additional Protocol I to the Geneva Conventions, Article 79", url: "https://treaties.un.org/doc/publication/unts/volume%201125/volume-1125-i-17512-english.pdf" }
+  - { name: "Third Geneva Convention, Article 13", url: "https://avalon.law.yale.edu/20th_century/geneva03.asp" }
+  - { name: "British government and British Red Cross: images of prisoners of war", url: "https://www.gov.uk/government/publications/public-curiosity-in-the-1949-geneva-conventions-uk-government-and-british-red-cross-interpretation/public-curiosity-in-the-1949-geneva-conventions-the-interpretation-developed-by-the-government-of-the-united-kingdom-of-great-britain-and-northern" }
+  - { name: "Slovic and others 2017: gifts after one photo", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5278443/" }
+  - { name: "Domke and others 2002: news photos and earlier beliefs (abstract)", url: "https://doi.org/10.1177/146488490200300211" }
+  - { name: "Feinstein and others 2002: war journalists and stress (abstract)", url: "https://doi.org/10.1176/appi.ajp.159.9.1570" }

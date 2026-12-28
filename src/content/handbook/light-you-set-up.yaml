@@ -1,0 +1,63 @@
+title: { en: Light you set up yourself, uk: Світло, яке ви ставите самі }
+summary:
+  en: One lamp, a window, a white card or a second lamp. What happens to the shadows and the background when you move them, what often goes wrong, and how to work safely with hot lamps.
+  uk: Одна лампа, вікно, білий картон або друга лампа. Що стається з тінями й тлом, коли їх рухати, що часто йде не так і як безпечно працювати з гарячими лампами.
+cover: rome/16-statue-in-window
+related: [light-direction, hard-and-soft-light, shadows, time-of-day, photographing-a-person, flash, mixed-light, light-and-dark]
+figures:
+  low:
+    kind: photo
+    image: rome/16-statue-in-window
+    alt: { en: "A pale statue of a seated woman in a niche, seen through a window with dark bars. Its shadow on the back of the niche reaches well above its head.", uk: "Світла статуя жінки, що сидить у ніші, знята крізь вікно з темними рамами. Її тінь на задній стіні ніші сягає значно вище голови." }
+    caption:
+      en: The shadow on the wall is larger than the statue and reaches above it, so a lamp seems to stand low in front. The blue patches at the bottom look like reflections in the glass.
+      uk: Тінь на стіні більша за статую і сягає вище від неї, тож лампа, здається, стоїть низько спереду. Сині плями внизу схожі на відбиття у склі.
+  jar:
+    kind: photo
+    image: warsaw/04-cantucci
+    alt: { en: "A blurred glass jar, an open biscuit box and a dark cup on a pale table by a wall, in black and white. One box is drawn on the shadow to the right of the jar, another on the wall further right.", uk: "Розмита скляна банка, відкрита коробка печива й темна чашка на світлому столі біля стіни, чорно-біле фото. Одну рамку намальовано на тіні праворуч від банки, другу на стіні ще правіше." }
+    draw: [{ box: [0.205, 0.58, 0.02, 0.06] }, { box: [0.3, 0.58, 0.04, 0.06] }]
+    caption:
+      en: "The jar throws its shadow to the right, so the main light came from the left, outside the frame. The border of the shadow is soft, and the photo is also out of focus there. On a scale from 0 (black) to 100 (white), the shadow has a middle lightness of about 28 and the wall beside it 64."
+      uk: "Банка кидає тінь праворуч, тож головне світло йшло зліва, з-поза кадру. Межа тіні м’яка, до того ж це місце фото не у фокусі. На шкалі від 0 (чорне) до 100 (біле) тінь має серединну світлість близько 28, а стіна поруч 64."
+  falloff:
+    kind: photo
+    image: lviv/14-lamp
+    alt: { en: "A glowing woven table lamp beside a round vase of dried grass, in a dim room. Two boxes are drawn on the curtain behind, one close to the lamp and one near the right edge. Two more are on the vase, one on the side facing the lamp and one on the far side.", uk: "Плетена настільна лампа світиться поруч із круглою вазою сухої трави в напівтемній кімнаті. На завісі позаду намальовано дві рамки: одну біля лампи, другу біля правого краю. Ще дві на вазі: на боці, повернутому до лампи, і на дальшому." }
+    draw: [{ box: [0.45, 0.45, 0.05, 0.1] }, { box: [0.88, 0.45, 0.05, 0.1] }, { box: [0.572, 0.58, 0.035, 0.09] }, { box: [0.69, 0.58, 0.035, 0.09] }]
+    caption:
+      en: "The only lamp in view. On a scale from 0 (black) to 100 (white), the curtain has a middle lightness of about 44 near the lamp and 16 near the right edge. On the vase it is about 20 on the side facing the lamp and 6 on the far side. Distance is only one of the reasons: the shade covers part of the light, and the far side of the vase faces away from the lamp."
+      uk: "Єдина лампа, яку видно в кадрі. На шкалі від 0 (чорне) до 100 (біле) завіса має серединну світлість близько 44 біля лампи і 16 біля правого краю. На вазі це близько 20 з боку лампи і 6 з дальшого. Відстань лише одна з причин: абажур затуляє частину світла, а дальший бік вази відвернутий від лампи."
+  globe:
+    kind: photo
+    image: malaga/02-oat-milk
+    alt: { en: "Stacked cartons of milk under a wooden shelf. On the shelf, at the top right, a large lamp glows: a dome of milky glass on a base like a mirror. A box is drawn on the shadow that a black paper bag throws on the wall, to the right of the bag.", uk: "Складені пакети молока під дерев’яною полицею. На полиці вгорі праворуч світиться велика лампа: купол з молочного скла на дзеркальній основі. Рамку намальовано на тіні, яку чорний паперовий пакет кидає на стіну, праворуч від пакета." }
+    draw: [{ box: [0.358, 0.115, 0.03, 0.06] }]
+    caption:
+      en: "The whole glass dome shines. Yet the black bag throws its shadow to the right, towards the lamp, so the stronger light came from the left, outside the frame. Near the lamp the wall looks yellower than on the left."
+      uk: "Світиться весь скляний купол. Проте чорний пакет кидає тінь праворуч, у бік лампи, тож сильніше світло йшло зліва, з-поза кадру. Біля лампи стіна здається жовтішою, ніж ліворуч."
+  red:
+    kind: photo
+    image: barcelona/31-red-room
+    alt: { en: "A blurred red room with pale covered shapes on a rail. The wall glows yellow at the bottom and turns to deep red higher up. Two points are drawn on the wall, one low in the yellow part and one high in the red.", uk: "Розмита червона кімната зі світлими накритими фігурами на стійці. Унизу стіна світиться жовтим, а вище переходить у густий червоний. На стіні намальовано дві точки: одну внизу, у жовтій частині, другу вгорі, у червоній." }
+    draw: [{ point: [0.485, 0.94] }, { point: [0.485, 0.27] }]
+    caption:
+      en: "The wall is yellow at the lower point and red at the upper one, and the pale covers have a yellowish tint in places. The lamp is outside the frame. One photo cannot tell how much of the colour belongs to the lamp and how much to the walls."
+      uk: "У нижній точці стіна жовта, у верхній червона, а світлі накриття місцями мають жовтуватий відтінок. Лампа лишилася поза кадром. З одного фото не дізнатися, яка частина кольору від лампи, а яка від стін."
+sources:
+  - { name: "Broncolor: distance, walls and shadow contrast", url: "https://broncolor.swiss/news/famous-five-what-is-coverage-edge-transfer-shadow-definition-shadow-contrast-highlights" }
+  - { name: "Fill light, Wikipedia: main light, fill and reflectors", url: "https://en.wikipedia.org/wiki/Fill_light" }
+  - { name: "Adobe: white, silver and gold reflectors", url: "https://www.adobe.com/creativecloud/photography/hub/guides/how-to-use-photo-reflectors.html" }
+  - { name: "Profoto ProTungsten Air user guide: safety with a hot photo lamp", url: "https://profoto.com/globalassets/support/user-guides/discontinued-products/protungsten-air/profoto-protungsten-user-guide_en.pdf" }
+  - { name: "Oregon State University: halogen lamp hazards", url: "https://ehs.oregonstate.edu/sites/ehs.oregonstate.edu/files/pdf/si/halogen_lamp_hazards_si058.pdf" }
+  - { name: "University of California: lighting safety on stage", url: "https://ucop.edu/safety-and-loss-prevention/environmental/program-resources/performing-arts/lighting.html" }
+  - { name: "Wisessing and others 2020: light on animated characters (summary read)", url: "https://history.siggraph.org/learning/enlighten-me-importance-of-brightness-and-shadow-for-character-emotion-and-appeal-by-wisessing-zibrek-cunningham-dingliana-and-mcdonnell/" }
+  - { name: "Fujifilm: portraits by window light", url: "https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/" }
+  - { name: "Nikon: a tip from Cliff Mautner on window light and shadows", url: "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/using-shadows-and-light-in-your-photographs" }
+  - { name: "Nikon: indoor light, reflectors and walls", url: "https://www.nikon.ie/en_IE/learn-and-explore/magazine/tips-and-tricks/how-to-photograph-with-indoor-light" }
+  - { name: "Nikon D850 lessons: one flash, bounced or straight", url: "https://imaging.nikon.com/support/digitutor/d850/techniques/201701_15_01_sl.html" }
+  - { name: "Sekonic, after Bill Hurter: ratio between the sides of a face", url: "https://sekonic.com/classroom/lighting-ratios-for-small-flash-photography/" }
+  - { name: "Sekonic, Jim Zuckerman: ratio between two lamps", url: "https://sekonic.com/classroom/studio-lighting-understanding-ratios/" }
+  - { name: "Photofocus: shine on glasses", url: "https://photofocus.com/2017/12/27/portrait-tips-how-do-you-photograph-people-with-glasses/" }
+  - { name: "Fstoppers on a test by Karl Taylor: a large light near and far from glasses", url: "https://fstoppers.com/education/why-moving-your-light-closer-kills-glasses-glare-904388" }
+  - { name: "te Pas and others 2017: how people notice that one thing is lit differently (summary read)", url: "https://doi.org/10.1167/17.8.2" }

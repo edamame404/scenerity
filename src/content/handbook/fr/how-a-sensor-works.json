@@ -1,0 +1,14 @@
+{
+	"_source": "8f7efc947d79",
+	"title": "Comment fonctionne un capteur photo",
+	"summary": "Un capteur compte la lumière en des millions de points et ne voit pas la couleur par lui-même. Ce sont de minuscules filtres et des calculs qui l’ajoutent.",
+	"figures.grey.before.label": "Avec la couleur",
+	"figures.grey.before.alt": "Une rangée de figues de Barbarie rouges le long du bord d’une raquette de cactus verte. Un repère est posé sur un fruit dans la partie gauche de la rangée, l’autre sur la raquette verte en dessous.",
+	"figures.grey.after.label": "Luminosité seule",
+	"figures.grey.after.alt": "Le même morceau en gris. Aux deux repères, le fruit et la raquette ont presque le même gris foncé.",
+	"figures.grey.edit": "un morceau a été découpé et, dans la seconde version, la couleur a été supprimée.",
+	"figures.grey.caption": "Une imitation de la lumière sans la couleur, faite à partir de la photo terminée. Aux deux repères, le fruit rouge a une luminosité de 38 sur 100 et la raquette verte de 37. Un capteur sans filtres donnerait des gris un peu différents.",
+	"figures.mosaic.alt": "Un fruit rouge sur une raquette verte, sous une grille de six carrés sur six. Des cercles marquent un carré sur deux, une rangée sur deux, neuf en tout.",
+	"figures.mosaic.edit": "un petit morceau a été découpé et est montré en plus grand.",
+	"figures.mosaic.caption": "Un dessin du motif courant, avec des carrés bien plus grands que les vrais. Les neuf cercles représentent des filtres rouges. Parmi les autres carrés, 18 seraient verts et 9 bleus. Cette photo vient d’un Fujifilm X-T3, dont le motif est différent."
+}

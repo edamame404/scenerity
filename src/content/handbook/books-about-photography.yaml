@@ -1,0 +1,19 @@
+title: { en: Books about photography, uk: Книжки про фотографію }
+summary:
+  en: Nineteen books in seven subjects, with a line on what each one covers. Marked are those that can be read in Ukrainian or for free.
+  uk: Дев’ятнадцять книжок на сім тем і кілька слів про те, що є в кожній. Позначено ті, які можна прочитати українською або безкоштовно.
+cover: rome/40-reading
+related: [reading-a-photo, learning-to-see, talking-about-photos, making-a-series, how-film-works, who-owns-a-photo]
+figures:
+  book:
+    kind: photo
+    image: vienna/35-o-product-book
+    caption:
+      en: A design book open at the page about the Olympus O-Product, with the camera itself lying on it. Two exposures overlap on the film, so a second page shows through on the right.
+      uk: Книжка про дизайн, розгорнута на сторінці про Olympus O-Product, а на ній сама камера. Два знімки на плівці накладаються, тому праворуч проступає друга сторінка.
+sources:
+  - { name: "Library of Congress catalogue: record of Sontag, On Photography", url: "https://lccn.loc.gov/77011916" }
+  - { name: "Libris, the catalogue of Swedish libraries: years of first editions", url: "https://libris.kb.se/" }
+  - { name: "ArtHuss: books about photography in Ukrainian", url: "https://www.arthuss.com.ua/" }
+  - { name: "MOKSOP, Museum of the Kharkiv School of Photography: books", url: "https://moksop.org/" }
+  - { name: "Project Gutenberg: The Pencil of Nature and its licence", url: "https://www.gutenberg.org/ebooks/33447" }

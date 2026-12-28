@@ -6,7 +6,7 @@
 	},
 	"handbook": {
 		"title": "Manual de fotografia: câmera, luz, composição",
-		"desc": "Manual de fotografia com 87 artigos curtos sobre composição, luz, ajustes da câmera, cor e edição, com fotos de exemplo e o que os estudos dizem.",
+		"desc": "Manual de fotografia com 149 artigos curtos sobre composição, luz, ajustes da câmera, cor e edição, com fotos de exemplo e o que os estudos dizem.",
 		"h1": "Manual de fotografia"
 	},
 	"articles": {
@@ -192,6 +192,10 @@
 		"hard-and-soft-light": {
 			"title": "Luz dura e luz suave na fotografia: a diferença",
 			"desc": "A luz dura vem de uma fonte pequena ou distante e dá sombras nítidas; a luz suave vem de uma fonte grande. Como passar de uma para a outra."
+		},
+		"shadows": {
+			"title": "Sombras na fotografia: borda, comprimento, cor",
+			"desc": "Sombras na fotografia: por que têm uma borda pálida, por que parecem azuladas ao ar livre, que comprimento têm e como abrir uma ou deixá-la preta."
 		},
 		"time-of-day": {
 			"title": "Hora dourada, hora azul e noite na fotografia",
@@ -407,6 +411,279 @@
 			"title": "Resolução de fotos para impressão e para a tela",
 			"desc": "Resolução para impressão: com 300 pixels por polegada, 3000 pixels dão cerca de 25 cm. O tamanho, a qualidade do JPEG e a cor na hora de exportar.",
 			"term": "exportar foto"
+		},
+		"photographing-a-person": {
+			"term": "fotografia de retrato",
+			"title": "Fotografia de retrato: distância, janela, grupo",
+			"desc": "Fotografia de retrato sem estúdio: por que o rosto muda com a distância, como cai a luz da janela, como lidar com a pessoa e o que dizem os estudos."
+		},
+		"light-you-set-up": {
+			"term": "iluminação de estúdio",
+			"title": "Iluminação de estúdio: uma lâmpada ou janela",
+			"desc": "Iluminação de estúdio em palavras simples: uma lâmpada em seis lugares, distâncias em números, cartão branco, segunda lâmpada, óculos e segurança."
+		},
+		"war-photography": {
+			"title": "Fotografia de guerra: história e ética",
+			"desc": "Fotografia de guerra desde 1855: o que uma imagem pode provar, quais fotos famosas são contestadas, o trabalho de Colvin e Gellhorn e o que diz a lei."
+		},
+		"ukrainian-war-photographers": {
+			"title": "Fotógrafos de guerra ucranianos e suas obras",
+			"desc": "Evgeniy Maloletka e outros quinze fotógrafos de guerra ucranianos: o que cada um registrou, quais prêmios estão confirmados e onde ver as imagens."
+		},
+		"objects-on-a-table": {
+			"term": "fotografia de still life",
+			"title": "Fotografia de still life: comida, vidro, metal",
+			"desc": "Fotografia de still life em palavras simples: por que o metal mostra o cômodo, como iluminar vidro, branco sobre branco, comida e coisas à venda."
+		},
+		"landscape-and-weather": {
+			"term": "fotografia de paisagem",
+			"title": "Fotografia de paisagem: neblina, chuva e neve",
+			"desc": "Fotografia de paisagem com o tempo mudando: onde ficar, quando ir, como se planejar para neblina, chuva, arco-íris e neve, e o que fazer na trovoada."
+		},
+		"buildings-and-rooms": {
+			"term": "fotografia de arquitetura",
+			"title": "Fotografia de arquitetura: fachadas e cômodos",
+			"desc": "Fotografia de arquitetura em palavras simples: onde ficar, a luz na fachada, janelas claras e luz mista nos cômodos, e quando os direitos podem importar."
+		},
+		"street-and-travel": {
+			"term": "fotografia de rua",
+			"title": "Fotografia de rua e viagem: como começar",
+			"desc": "Fotografia de rua e de viagem: esperar em um lugar ou ir junto, perguntar ou passar despercebido, e mostrar um lugar além da vista mais conhecida."
+		},
+		"animals": {
+			"term": "fotografia de animais",
+			"title": "Fotografia de animais: pets, aves e distância",
+			"desc": "Fotografia de animais em casa e ao ar livre: até onde se aproximar, a altura da câmera, sinais de estresse e por que não se conta onde ficam os ninhos."
+		},
+		"telling-what-happened": {
+			"term": "fotografia documental",
+			"title": "Fotografia documental: contar o que aconteceu",
+			"desc": "Fotografia documental de uma festa de família ou ao longo de anos: planos amplo, médio e próximo, o que a legenda acrescenta e como falar de cenas posadas."
+		},
+		"photographing-strangers": {
+			"title": "Fotografar desconhecidos: o que dizem as leis",
+			"desc": "Fotografar desconhecidos em público: fazer, publicar e usar em publicidade são coisas separadas. O que dizem as leis de onze países, lidas no fim de 2026."
+		},
+		"film-and-digital": {
+			"term": "fotografia analógica e digital",
+			"title": "Fotografia analógica e digital: as diferenças",
+			"desc": "O que a fotografia analógica e a digital têm em comum e onde se separam: cor, luz forte, grão e preço por foto. E o que dois estudos mediram."
+		},
+		"film-to-digital-and-back": {
+			"title": "Do filme para o digital e de volta: o que muda",
+			"desc": "Do filme para o digital ou o contrário: que hábitos ficam e quais mudam. Céu claro, sombras, balanço de brancos, ISO, lentes antigas e aeroporto."
+		},
+		"how-film-works": {
+			"title": "Como funciona o filme fotográfico: prata e cor",
+			"desc": "Como funciona o filme fotográfico: cristais de prata, imagem latente, camadas de cor, por que o negativo é alaranjado e em que o slide é diferente."
+		},
+		"choosing-a-film": {
+			"term": "tipos de filme fotográfico",
+			"title": "Tipos de filme fotográfico: como escolher",
+			"desc": "Negativo colorido, slide ou preto e branco, luz do dia ou de lâmpada, ISO e tamanho: o que cada tipo de filme fotográfico define e o que custa."
+		},
+		"film-speed": {
+			"title": "Sensibilidade do filme: ISO, ASA, DIN e push",
+			"desc": "O que significa o número na caixa do filme, como ISO, ASA e DIN se relacionam e o que custa puxar o filme: menos detalhe nas sombras e mais grão."
+		},
+		"first-roll": {
+			"term": "colocar filme na câmera",
+			"title": "Como colocar filme na câmera e tirar depois",
+			"desc": "Como colocar filme na câmera de 35 mm passo a passo: prender a ponta, ver se o filme avança, rebobinar e abrir a tampa sem estragar as fotos."
+		},
+		"light-without-preview": {
+			"term": "fotômetro para câmera analógica",
+			"title": "Fotômetro para câmera analógica e tabela de luz",
+			"desc": "Como medir a luz quando não dá para ver a foto na hora: a tabela da Kodak para a luz do dia, o ponteiro de um fotômetro antigo e uma segunda foto."
+		},
+		"old-camera-batteries": {
+			"term": "substituto da bateria de mercúrio",
+			"title": "Bateria de mercúrio PX625: o que usar no lugar",
+			"desc": "O que pode substituir a bateria de mercúrio PX625 de 1,35 volt em uma câmera antiga: zinco-ar, célula Wein, adaptador ou 1,5 volt, e o que custa."
+		},
+		"automatic-film-cameras": {
+			"title": "Câmera analógica automática: o que você decide",
+			"desc": "O que uma câmera analógica automática decide, o que fica com você, como travar o foco e até onde chega um flash pequeno em ISO 100 e ISO 400."
+		},
+		"scanning-negatives": {
+			"title": "Digitalizar negativos: scanner ou câmera",
+			"desc": "Digitalizar negativos no laboratório, com scanner ou com câmera: quantos pixels pedir, o que os testes encontraram, a poeira e como inverter as cores."
+		},
+		"how-a-sensor-works": {
+			"title": "Como funciona o sensor da câmera: luz e cor",
+			"desc": "Como funciona o sensor da câmera em palavras simples: pontos que contam a luz, pequenos filtros de cor, cores calculadas e de onde vêm as ondas."
+		},
+		"bright-and-dark-on-film": {
+			"title": "Claro e escuro no filme e no sensor",
+			"desc": "Por que o filme passa ao branco aos poucos e o sensor para em um limite, o que é a curva característica e por que os números em pontos não coincidem."
+		},
+		"film-and-sensor-sizes": {
+			"title": "Tamanhos de filme e de sensor: 35 mm, APS-C",
+			"desc": "O que significam 35 mm, full frame, APS-C e médio formato em milímetros, e por que um negativo ou sensor maior mostra menos pontinhos em cópias iguais."
+		},
+		"keeping-film": {
+			"title": "Como guardar filme fotográfico e viajar com ele",
+			"desc": "Como guardar filme fotográfico: a que temperatura, quanto esperar depois da geladeira, o que significa a data vencida e o que o scanner CT faz com ele."
+		},
+		"developing-film": {
+			"title": "Revelar filme: no laboratório ou em casa",
+			"desc": "Revelar filme em palavras simples: C-41, E-6 e preto e branco, os passos em casa, o preço do laboratório, a segurança com os químicos e os resíduos."
+		},
+		"telling-film-from-digital": {
+			"title": "Filme ou digital: dá para ver a diferença?",
+			"desc": "Filme ou digital: dá para saber olhando a foto? O que mostraram um teste na internet, o público do cinema e cópias em papel, e o que falta testar."
+		},
+		"what-a-camera-is": {
+			"title": "Tipos de câmeras: o que cada uma permite",
+			"desc": "Tipos de câmeras em palavras simples: compacta, reflex, mirrorless, celular, instantânea, de ação e box. O que têm em comum e quanto dá para ajustar."
+		},
+		"viewfinders": {
+			"title": "Visor da câmera: o que cada tipo mostra",
+			"desc": "O visor da câmera pode ser uma janelinha, um espelho, um vidro fosco ou uma tela. O que cada um mostra e esconde, e por que a foto pode sair diferente."
+		},
+		"camera-gadgets": {
+			"term": "mini câmera digital",
+			"title": "Mini câmera digital, térmica ou feita em casa",
+			"desc": "O que há dentro de uma mini câmera digital, que câmeras divertidas estão à venda, o que se monta em casa e como a impressora térmica faz uma foto."
+		},
+		"inside-a-lens": {
+			"title": "O que significam os números da lente da câmera",
+			"desc": "O que há dentro da lente da câmera, como ler nos números da lente a distância focal, a maior abertura e o filtro, e o que faz o tratamento do vidro."
+		},
+		"old-lenses-new-camera": {
+			"title": "Lentes antigas em uma câmera nova: o que serve",
+			"desc": "Por que muitas lentes de filme servem em uma câmera mirrorless com um anel adaptador simples, por que a vista se estreita e o que é o vidro com tório."
+		},
+		"pinhole-camera": {
+			"title": "Câmera pinhole: como fazer uma",
+			"desc": "Como fazer uma câmera pinhole com uma caixa ou lata: os passos, o tamanho do furo para cada distância, quanto tempo expor e o que isso custa."
+		},
+		"months-in-one-picture": {
+			"title": "Solarigrafia: o caminho do sol em uma imagem",
+			"desc": "Solarigrafia em palavras simples: como uma lata com um furo e papel fotográfico registra o sol por meses, como fazer uma e como proteger os olhos."
+		},
+		"printed-and-kit-cameras": {
+			"title": "Câmeras impressas em 3D e kits de câmera",
+			"desc": "Câmeras de filme que você imprime ou monta com um kit: o que cada uma pede, como não deixar a luz entrar e o que as licenças dos arquivos permitem."
+		},
+		"checking-a-used-camera": {
+			"title": "Câmera usada: o que conferir antes de pagar",
+			"desc": "Como examinar uma câmera usada antes de pagar: corpo, lente, obturador, vedações de luz, poeira no sensor e número de disparos, de filme ou digital."
+		},
+		"camera-care": {
+			"title": "Cuidados com a câmera: limpeza e umidade",
+			"desc": "Como os fabricantes aconselham limpar o corpo, a lente e o sensor da câmera, o que fazer ao chegar do frio e como guardá-la durante meses."
+		},
+		"what-a-phone-does": {
+			"term": "fotografia computacional",
+			"title": "Fotografia computacional: o que o celular muda",
+			"desc": "Fotografia computacional em palavras simples: como o celular une fotos, acrescenta desfoque, muda rostos, o céu e a Lua, e o que você pode desligar."
+		},
+		"around-the-camera": {
+			"term": "acessórios para câmera",
+			"title": "Acessórios para câmera: tripé, cartão, alça",
+			"desc": "Como montar um tripé para que fique firme, o que querem dizer V30, U3 e UHS-II em um cartão de memória e o que se sabe sobre alças e bolsas."
+		},
+		"short-history": {
+			"title": "História da fotografia: resumo com datas",
+			"desc": "História da fotografia de 1827 ao celular com câmera: o que cada passo permitiu fazer, o que foi mostrado e vendido primeiro e o que é discutido."
+		},
+		"kinds-of-print": {
+			"title": "Tipos de impressão fotográfica: qual é qual",
+			"desc": "Tipos de impressão fotográfica: prata, corante, pigmento e toner. Como reconhecer cada um com uma lupa e o que a luz, a umidade e o ar fazem com ele."
+		},
+		"getting-a-print": {
+			"term": "impressão de fotos",
+			"title": "Impressão de fotos: 300 ppi, corte e teste",
+			"desc": "Impressão de fotos no laboratório: até que tamanho dá para ir, de onde vêm os 300 pixels por polegada, o que se corta nas bordas e como fazer um teste."
+		},
+		"screen-and-print": {
+			"term": "foto impressa mais escura que na tela",
+			"title": "Foto impressa mais escura que na tela: por quê",
+			"desc": "Por que a foto impressa fica mais escura que na tela: o brilho da tela em números, a luz do cômodo, os perfis de papel e a prévia da impressão."
+		},
+		"how-long-prints-last": {
+			"term": "quanto tempo dura uma foto impressa",
+			"title": "Quanto tempo dura uma foto impressa",
+			"desc": "Quanto tempo dura uma foto impressa depende da tinta, do papel, da luz, da umidade e do ar. Como guardá-la e por que os testes dão anos tão diferentes."
+		},
+		"photo-paper": {
+			"title": "Papel fotográfico: brilhante, fosco e barita",
+			"desc": "Papel fotográfico em palavras simples: o que o brilhante e o fosco fazem com pretos e reflexos, o que é barita e por que alguns papéis brancos amarelam."
+		},
+		"first-darkroom-print": {
+			"title": "Laboratório fotográfico: a primeira cópia",
+			"desc": "Laboratório fotográfico em casa: como fazer a primeira cópia em preto e branco, com tira de teste, revelador, fixador, filtros de contraste e segurança."
+		},
+		"blueprints-and-photograms": {
+			"title": "Cianotipia e fotogramas: imagens feitas com luz",
+			"desc": "Cianotipia e fotogramas em palavras simples: como fazer uma cópia azul com sol e água, o que são Van Dyke e platina e como lidar com os produtos."
+		},
+		"photobook-or-zine": {
+			"term": "como fazer um fotolivro",
+			"title": "Como fazer um fotolivro ou um zine",
+			"desc": "Como fazer um fotolivro ou um zine: páginas frente a frente, o que a dobra esconde, o que o corte tira, grampos ou cola e para que serve uma prova."
+		},
+		"framing-and-hanging": {
+			"title": "Como emoldurar uma foto: vidro, luz e altura",
+			"desc": "Como emoldurar uma foto: para que servem passe-partout e espaçadores, por que ela pode grudar no vidro, o que a luz faz e a que altura pendurar."
+		},
+		"editions-and-signatures": {
+			"term": "edição limitada",
+			"title": "Foto em edição limitada: o que são 2/20 e AP",
+			"desc": "O que é uma foto em edição limitada: como ler 2/20 e AP, o que vintage quer dizer, o que um certificado traz e o que dizem as leis de três lugares."
+		},
+		"reading-a-photo": {
+			"term": "análise fotográfica",
+			"title": "Análise fotográfica: como ler uma foto",
+			"desc": "Análise fotográfica em três perguntas: o que há na foto, o que pode significar, quem a fez e para quem. Uma foto lida passo a passo e um teste de títulos."
+		},
+		"making-a-series": {
+			"term": "série fotográfica",
+			"title": "Série fotográfica: planejar, escolher, ordenar",
+			"desc": "Uma série fotográfica é um grupo pequeno de fotos vistas juntas. Como planejá-la, escolher com uma folha de contato e ordenar, e o que dizem os estudos."
+		},
+		"breaking-the-rules": {
+			"title": "Quebrar as regras da fotografia: 7 exemplos",
+			"desc": "Sete fotógrafos conhecidos que quebraram as regras da fotografia: que regra, em que imagem e para quê, com links para as obras e as fontes."
+		},
+		"keeping-your-photos": {
+			"term": "backup de fotos",
+			"title": "Backup de fotos: como organizar e guardar",
+			"desc": "Backup de fotos é uma segunda cópia que sobrevive a uma perda. Como organizar as fotos, a regra 3-2-1 e como guardar negativos e filmes antigos."
+		},
+		"who-owns-a-photo": {
+			"term": "direitos autorais de fotos",
+			"title": "Direitos autorais de fotos: de quem é a foto",
+			"desc": "Direitos autorais de fotos em palavras simples: quem tem direitos, quanto tempo duram em quatro países e o que permitem as seis licenças Creative Commons."
+		},
+		"real-edited-or-generated": {
+			"term": "imagem gerada por IA",
+			"title": "Imagem gerada por IA, edição ou foto real?",
+			"desc": "Imagem gerada por IA ou foto real? O que permitem as regras de jornais e concursos, o que um arquivo prova, o que a lei da UE pede e quanto se acerta."
+		},
+		"learning-to-see": {
+			"term": "a arte de ver",
+			"title": "A arte de ver: exercícios para perceber mais",
+			"desc": "A arte de ver na fotografia é perceber antes de apertar o botão. Pequenos exercícios com e sem câmera, e o que os estudos sobre memória encontraram."
+		},
+		"working-with-a-limit": {
+			"title": "Trabalhar com um limite na fotografia",
+			"desc": "Um rolo de 24 ou 36 fotos, uma lente só ou nenhuma tela: o que cada limite muda enquanto você fotografa, o que ele custa e o que se sabe da memória."
+		},
+		"talking-about-photos": {
+			"term": "crítica fotográfica",
+			"title": "Crítica fotográfica: perguntar e responder",
+			"desc": "Crítica fotográfica sem notas: perguntas que trazem respostas úteis, uma conversa em quatro etapas e o que mostram estudos sobre comentários e notas."
+		},
+		"photos-for-everyone": {
+			"term": "texto alternativo e daltonismo",
+			"title": "Texto alternativo e daltonismo na fotografia",
+			"desc": "Texto alternativo e daltonismo para quem fotografa: conferir as cores pela luminosidade e escrever uma frase útil para quem não pode ver a imagem."
+		},
+		"books-about-photography": {
+			"title": "Livros de fotografia: uma seleção por tema",
+			"desc": "Livros de fotografia em sete temas, dos primeiros passos ao direito. O que cada um traz e quais há em ucraniano ou de graça. A ordem não é um ranking."
 		}
 	}
 }

@@ -1,0 +1,56 @@
+title: { en: A first darkroom print, uk: Перший відбиток у фотолабораторії }
+summary:
+  en: How a black and white negative becomes a print, from the test strip and contrast filters to holding back light, with safety notes for the chemicals.
+  uk: Як чорно-білий негатив стає відбитком, від пробних смуг і фільтрів контрасту до затінення частини кадру, і як безпечно працювати з хімікатами.
+cover: tuscany/05-chair-and-curtains
+related: [developing-film, how-film-works, photo-paper, kinds-of-print, local-edits, curves-and-contrast, blueprints-and-photograms]
+figures:
+  strip:
+    kind: steps
+    steps:
+      - image: "edit:first-darkroom-print/strip-2s"
+        label: { en: 2 seconds, uk: 2 секунди }
+        alt: { en: "A narrow tiled staircase, black and white. The walls and the lowest steps have almost disappeared into white.", uk: "Вузькі сходи з плиткою, чорно-біле фото. Стіни й найнижчі сходинки майже зникли в білому." }
+      - image: "edit:first-darkroom-print/strip-4s"
+        label: { en: 4 seconds, uk: 4 секунди }
+        alt: { en: "The same stairs, one stop darker. All the steps can be seen, and most of the walls are still plain white.", uk: "Ті самі сходи, на один ступінь темніші. Видно всі сходинки, а більша частина стін ще суцільно біла." }
+      - image: cote-d-azur/11-tiled-stairs
+        label: { en: "8 seconds, as published", uk: "8 секунд, як на сайті" }
+        alt: { en: "The same stairs as published. The pale walls have some tone, and the pattern of the tiles is clear.", uk: "Ті самі сходи, як на сайті. У світлих стін з’явився тон, візерунок плитки чіткий." }
+      - image: "edit:first-darkroom-print/strip-16s"
+        label: { en: 16 seconds, uk: 16 секунд }
+        alt: { en: "The same stairs, darker again. The walls are grey, and the top of the stairs is close to black.", uk: "Ті самі сходи, ще темніші. Стіни сірі, а верх сходів майже чорний." }
+    edit: { en: "three versions were made lighter or darker in steps of one stop.", uk: "три варіанти зроблено світлішими або темнішими з кроком в один ступінь." }
+    caption:
+      en: An imitation of the four strips of a test sheet, each shown as a whole picture. The seconds are those of Ilford's example. The published photo was simply given the place of 8 seconds, and no such sheet was made from this negative.
+      uk: Імітація чотирьох смуг пробного аркуша, кожну показано як цілий кадр. Секунди взято з прикладу Ilford. Фото з сайту просто поставлено на місце 8 секунд, пробного аркуша з цього негатива не робили.
+  contrast:
+    kind: steps
+    steps:
+      - image: "edit:first-darkroom-print/soft"
+        label: { en: Softer, uk: М’якше }
+        alt: { en: "A tall window with a valley beyond it, black and white. The window frame is dark grey, and the sky is light grey.", uk: "Високе вікно, за ним долина, чорно-біле фото. Віконна рама темно-сіра, небо світло-сіре." }
+      - image: tuscany/03-window-to-valley
+        label: { en: As published, uk: Як на сайті }
+        alt: { en: "The same window as published. The frame is close to black, the sky is pale, and the trees have many greys.", uk: "Те саме вікно, як на сайті. Рама майже чорна, небо світле, у деревах багато відтінків сірого." }
+      - image: "edit:first-darkroom-print/hard"
+        label: { en: Harder, uk: Жорсткіше }
+        alt: { en: "The same window. The room is solid black, the sky and the patch of sun below are solid white.", uk: "Те саме вікно. Кімната суцільно чорна, небо й сонячна пляма внизу суцільно білі." }
+    edit: { en: "the contrast was lowered in one version and raised in another.", uk: "в одному варіанті контраст зменшено, в іншому збільшено." }
+    caption:
+      en: An imitation of a low and a high filter number. The strength was chosen by eye and matches no particular filter.
+      uk: Імітація фільтра з малим номером і фільтра з великим. Силу змін підібрано на око, вона не відповідає жодному конкретному фільтру.
+  areas:
+    kind: photo
+    image: tuscany/05-chair-and-curtains
+    draw: [{ box: [0.19, 0, 0.65, 0.64] }, { box: [0.38, 0.5, 0.29, 0.34] }]
+    alt: { en: "A chair stands dark in front of a bright window with thin curtains, black and white. One box marks the window, a smaller one below it marks the chair.", uk: "Темний стілець стоїть перед яскравим вікном із тонкими шторами, чорно-біле фото. Одна рамка позначає вікно, менша під нею стілець." }
+    caption:
+      en: Two areas a printer could treat separately. More light on the window would darken it, and less light on the chair would leave it lighter. Whether anything like that was done to this photo is not recorded.
+      uk: Дві ділянки, які під час друку можна обробити окремо. Більше світла на вікно зробило б його темнішим, менше світла на стілець лишило б його світлішим. Чи робили щось таке з цим фото, не записано.
+sources:
+  - { name: "Ilford: Making your first black and white print, June 2010", url: "https://www.ilfordphoto.com/wp/wp-content/uploads/2017/04/Making-your-first-print.pdf" }
+  - { name: "Ilford: washing film and papers with little water, April 2015", url: "https://www.ilfordphoto.com/wp/wp-content/uploads/2017/03/Reducing-Wash-Water.pdf" }
+  - { name: "Ilford: MULTIGRADE IV FB Fiber, technical sheet, 2010", url: "https://www.freestylephoto.com/pdf/product_pdfs/ilford/Ilford_MGIVFB.pdf" }
+  - { name: "University of Utah: safety in black and white photo processing", url: "https://www.ehs.utah.edu/guidelines/arts-safety-black-and-white-photographic-processing/" }
+  - { name: "oesterreich.gv.at: hazardous household waste in Austria (in German)", url: "https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/abfall/problemstoffe" }

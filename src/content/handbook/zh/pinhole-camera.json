@@ -1,0 +1,19 @@
+{
+	"_source": "bacd56841a21",
+	"title": "自己做一台针孔相机",
+	"summary": "一个暗盒、一个极小的孔和一张相纸，就是一台没有镜头的相机。孔的大小和曝光时间，是由你选的两件事。",
+	"figures.leaves.items.0.label": "网站原样",
+	"figures.leaves.items.0.alt": "黑白照片，爬满藤蔓的棚架下的一条花园小路。方框标出下方有树荫的路面上的光斑。",
+	"figures.leaves.items.1.label": "方框里的部分",
+	"figures.leaves.items.1.alt": "标出的部分，放大显示。暗的路面上有许多小光斑。有几个是边缘柔和的椭圆形，其他的连成一片。",
+	"figures.leaves.edit": "裁出一个局部，放大显示。",
+	"figures.leaves.caption": "树叶之间的小缝隙可以像针孔一样，投出圆形的太阳影像；斜着看路面时，它们显得是椭圆的。较大的缝隙投出的光斑，是缝隙自己的形状。这里哪些光斑是太阳的影像，并不清楚。这张照片是用镜头拍的。",
+	"figures.holes.steps.0.label": "网站原样",
+	"figures.holes.steps.0.alt": "黑白照片，石墙后面停着一辆小小的老汽车，远处是树篱和山丘。石头和树叶都很清楚。",
+	"figures.holes.steps.1.label": "小孔",
+	"figures.holes.steps.1.alt": "同一个场景，到处都稍微柔和。汽车和墙很容易认出来，单片的树叶认不出来。",
+	"figures.holes.steps.2.label": "三倍宽的孔",
+	"figures.holes.steps.2.alt": "同一个场景，到处都很模糊。汽车是一个暗的形状，房子和山丘融成了一片。",
+	"figures.holes.edit": "整张照片都加了模糊，一次较轻，一次约为它的三倍。",
+	"figures.holes.caption": "这是模拟。前面的墙和后面的山丘，变柔和的程度相同。本网站上没有哪张照片记录为用针孔相机拍摄。"
+}

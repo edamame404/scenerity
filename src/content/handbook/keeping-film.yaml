@@ -1,0 +1,38 @@
+title: { en: Storing film, uk: Як зберігати плівку }
+summary:
+  en: What heat, damp and time do to a roll, how long it warms up after the fridge, and what airport scanners do to undeveloped film.
+  uk: Що роблять із плівкою тепло, вологість і час, скільки вона гріється після холодильника і що сканери в аеропорту роблять із непроявленою плівкою.
+cover: tuscany/06-fiat-500
+related: [choosing-a-film, first-roll, how-film-works, film-speed, keeping-your-photos, how-long-prints-last]
+figures:
+  car:
+    kind: photo
+    image: tuscany/06-fiat-500
+    caption:
+      en: A car parked in the sun, on black and white film. Kodak Alaris names the glove compartment, the boot and the back window among the places that get very hot in a sunny car on a warm day.
+      uk: Автомобіль, припаркований на сонці, чорно-біла плівка. Серед місць, які теплого дня в автомобілі на сонці дуже нагріваються, Kodak Alaris називає речову скриньку, багажник і місце біля заднього скла.
+  fog:
+    kind: compare
+    before:
+      image: tuscany/22-yellow-house
+      label: { en: As published, uk: Як на сайті }
+      alt: { en: "A yellow house with barred windows beside a road at low sun. The road in front lies in shadow and is almost black.", uk: "Жовтий будинок із ґратами на вікнах біля дороги, сонце низько. Дорога попереду лежить у тіні й майже чорна." }
+    after:
+      image: "edit:keeping-film/house-fogged"
+      label: { en: Fog imitated, uk: Імітація вуалі }
+      alt: { en: "The same house. The road is dark grey, the colours are weaker, and fine specks cover the sky.", uk: "Той самий будинок. Дорога темно-сіра, кольори слабші, а небо вкрите дрібними цятками." }
+    edit: { en: "dark parts were made lighter, the colours weaker, and specks were added.", uk: "темні місця зроблено світлішими, кольори слабшими і додано цятки." }
+    caption:
+      en: An imitation of fogged film, with a strength chosen by eye. This roll is not known to have been harmed, and no scanned film was measured for it.
+      uk: Імітація завуальованої плівки, силу підібрано на око. Про пошкодження цієї плівки нічого не відомо, а плівку після сканера для неї не вимірювали.
+sources:
+  - { name: "Kodak Alaris, October 2019: storage and care before and after processing, CIS-2017-1", url: "https://kodakprofessional.com/sites/default/files/wysiwyg/pro/CIS_E30.pdf" }
+  - { name: "Foma: catalogue of black and white films, storage", url: "https://foma.cz/en/catalogue_bw_photo_materials_and_developing_information" }
+  - { name: "Ilford, April 2010: HP5 Plus data sheet (copy at a gallery)", url: "https://mail.kennethleegallery.com/pdf/HP5Plus.pdf" }
+  - { name: "Film Photography Project, 2019: expired Kodak film", url: "https://filmphotographyproject.com/?p=16900" }
+  - { name: "EMULSIVE, 2020: against the rule of one stop per decade", url: "https://emulsive.org/featured/how-to-shoot-expired-film-or-no-you-do-not-need-to-add-one-stop-per-decade" }
+  - { name: "Kodak Alaris: CT scanners and film", url: "https://kodakprofessional.com/photographers/resources/ct-scanning-x-ray-technology-and-film" }
+  - { name: "DIYPhotography: Kodak Alaris's report on its test at JFK airport", url: "https://www.diyphotography.net/kodak-posts-advisory-on-how-to-travel-with-film-through-new-airport-ct-scanners/" }
+  - { name: "US Transportation Security Administration: film", url: "https://www.tsa.gov/travel/security-screening/whatcanibring/items/film" }
+  - { name: "Dublin Airport: questions about security", url: "https://www.dublinairport.com/at-the-airport/security/security-faqs" }
+  - { name: "Vienna Airport, July 2026: CT scanners at all central checkpoints", url: "https://viennaairport.com/jart/prj3/news_press/uploads/db-con_def-uploads/va-news/E-30_2026.pdf" }

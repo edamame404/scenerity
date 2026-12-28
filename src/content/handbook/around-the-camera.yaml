@@ -1,0 +1,28 @@
+title: { en: Things around the camera, uk: Речі навколо камери }
+summary:
+  en: What a tripod, a memory card, a strap and a bag do, what the signs on a card mean, and where reliable information ends.
+  uk: Що дають штатив, картка пам’яті, ремінь і сумка, що означають позначки на картці та де закінчуються надійні відомості.
+cover: shot:old-roofs-long-time
+related: [camera-shake, long-exposure, burst-and-timer, camera-care, keeping-your-photos]
+figures:
+  roofs:
+    kind: pair
+    items:
+      - image: shot:old-roofs-long-time
+        label: { en: Longer time, uk: Довша витримка }
+        note: { en: "Enlarged, the roofs are soft all over.", uk: "Якщо збільшити, дахи нерізкі по всьому кадру." }
+      - image: shot:old-roofs-short-time
+        label: { en: Shorter time, uk: Коротша витримка }
+        note: { en: "The edges are clear.", uk: "Краї чіткі." }
+    caption:
+      en: The same roofs, which do not move. A camera that moved during the longer time is a likely cause of the soft edges, and a support works against that. How the camera was held is not known. The other settings and the framing differ too.
+      uk: Ті самі дахи, і вони не рухаються. Імовірна причина м’яких країв у тому, що за довшої витримки зрушила камера, а опора цьому заважає. Як тримали камеру, невідомо. Інші параметри й межі кадру теж різні.
+sources:
+  - { name: "Benro: manual for A and C series tripods", url: "https://benrousa.com/content/pdf-manuals/benro_ex_tripod_manual.pdf" }
+  - { name: "Canon Asia: setting up a tripod", url: "https://asia.canon/en/support/8202710400" }
+  - { name: "SD Association: speed classes", url: "https://www.sdcard.org/developers/sd-standard-overview/speed-class/" }
+  - { name: "SD Association: choosing a speed class", url: "https://www.sdcard.org/press/thoughtleadership/the-more-you-know-choosing-the-sd-speed-class-thats-right-for-you/" }
+  - { name: "Wikipedia: SD card, speed classes and UHS-II", url: "https://en.wikipedia.org/wiki/SD_card" }
+  - { name: "Fujifilm X-T3 manual: memory cards", url: "https://fujifilm-dsc.com/en/manual/x-t3/first_step/insert_card/index.html" }
+  - { name: "Fujifilm X-T3 manual: attaching the strap", url: "https://fujifilm-dsc.com/en/manual/x-t3/first_step/attach_strap/index.html" }
+  - { name: "Olympus OM-1 manual, scan: care and storage, cases", url: "https://www.cameramanuals.org/olympus_pdf/olympus_om-1.pdf" }

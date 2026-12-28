@@ -1,0 +1,30 @@
+title: { en: Camera care, uk: Догляд за камерою }
+summary:
+  en: How makers advise cleaning the body, the lens and the sensor, and what damp, salt and a warm room after the cold can do.
+  uk: Як виробники радять чистити корпус, об’єктив і матрицю та що можуть зробити вогкість, сіль і тепла кімната після морозу.
+cover: malaga/20-small-waterfall
+related: [checking-a-used-camera, inside-a-lens, old-camera-batteries, keeping-film, around-the-camera]
+figures:
+  water:
+    kind: pair
+    items:
+      - image: cote-d-azur/15-wave-rocks
+        label: { en: By the sea, uk: Біля моря }
+        note: { en: "Spray and salt in the air.", uk: "Бризки й сіль у повітрі." }
+      - image: malaga/20-small-waterfall
+        label: { en: By a waterfall, uk: Біля водоспаду }
+        note: { en: "Water runs down a mossy wall.", uk: "Вода стікає по стіні, вкритій мохом." }
+    caption:
+      en: Two places where a camera meets water in the air. The first photo was taken on film, the second with a digital camera. How the cameras were cleaned afterwards is not recorded.
+      uk: Два місця, де камера має справу з водою в повітрі. Перше фото зроблено на плівку, друге цифровою камерою. Як камери потім чистили, не записано.
+sources:
+  - { name: "Fujifilm X-T3 manual: product care", url: "https://fujifilm-dsc.com/en/manual/x-t3/technical_notes/care/index.html" }
+  - { name: "Fujifilm X-T3 manual: cleaning the image sensor", url: "https://fujifilm-dsc.com/en/manual/x-t3/technical_notes/sensor_cleaning/index.html" }
+  - { name: "Fujifilm X-T3 manual: sensor cleaning in the setup menu", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_setup/user_setting/index.html" }
+  - { name: "Fujifilm X-T3 manual: attaching and removing lenses", url: "https://fujifilm-dsc.com/en/manual/x-t3/first_step/attach_lens/index.html" }
+  - { name: "Nikon Z6III manual: caring for the camera", url: "https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_394.html" }
+  - { name: "Nikon Z6III manual: caring for the camera and battery, cautions", url: "https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html" }
+  - { name: "Olympus OM-1 manual, scan: care and storage", url: "https://www.cameramanuals.org/olympus_pdf/olympus_om-1.pdf" }
+  - { name: "Sony help guide for three action cameras: moisture condensation", url: "https://helpguide.sony.net/cam/1640/v1/en/contents/TP0000912320.html" }
+  - { name: "Canadian Conservation Institute: incorrect relative humidity", url: "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html" }
+  - { name: "Wikipedia: lens fungus", url: "https://en.wikipedia.org/wiki/Lens_fungus" }

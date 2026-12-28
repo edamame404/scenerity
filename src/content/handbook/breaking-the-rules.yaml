@@ -1,0 +1,45 @@
+title: { en: Breaking the rules of photography, uk: Як порушують правила фотографії }
+summary:
+  en: Seven photographers, from 1867 to 1994. Which rule each of them left aside, in which picture, and what they wanted to gain.
+  uk: Сім фотографів, від 1867 до 1994 року. Яке правило кожен із них відклав, на якому знімку і чого хотів досягти.
+cover: dolomites-venice-milan/17-soft-flowers
+related: [manual-focus, shutter-speed, separation, level-and-tilt, several-frames, noise-reduction-and-grain, subject-and-attention]
+figures:
+  herschel:
+    kind: photo
+    image: work:cameron-herschel
+    alt: { en: "An old man with white dishevelled hair looks to the side from a dark background. Light falls on his forehead, nose and hair, and his dark clothes merge with the shadow.", uk: "Літній чоловік із білим скуйовдженим волоссям дивиться вбік на темному тлі. Світло падає на чоло, ніс і волосся, а темний одяг зливається з тінню." }
+    caption:
+      en: Cameron's portrait of the astronomer John Herschel. The outlines of the face and the hair are soft. The museum allows anyone to copy and share this picture.
+      uk: Портрет астронома Джона Гершеля роботи Камерон. Обриси обличчя й волосся м’які. Музей дозволяє всім копіювати це зображення й ділитися ним.
+  soft:
+    kind: photo
+    image: dolomites-venice-milan/17-soft-flowers
+    alt: { en: "Pink and yellow flowers in the grass in front of a small dark green lake. Nothing in the photo is sharp.", uk: "Рожеві й жовті квіти в траві перед маленьким темно-зеленим озером. На фото немає нічого різкого." }
+    caption:
+      en: A photo from this site in which nothing is sharp. The flowers, the grass and the water can still be told apart by shape and colour.
+      uk: Фото з цього сайту, на якому немає нічого різкого. Квіти, траву й воду все одно можна розрізнити за формою та кольором.
+  gull:
+    kind: photo
+    image: geneva/09-gull-taking-off
+    alt: { en: "A gull above a yellow sign. Its wings are blurred by movement and cut off by the top edge of the frame.", uk: "Мартин над жовтою табличкою. Його крила змазані рухом, їх обрізає верхній край кадру." }
+    caption:
+      en: Another photo from this site. The letters on the sign are clear, the far wing is a smear, and the top edge cuts both wings.
+      uk: Ще одне фото з цього сайту. Літери на табличці чіткі, дальнє крило змазане, а верхній край обрізає обидва крила.
+sources:
+  - { name: "Robinson 1869: Pictorial Effect in Photography", url: "https://archive.org/stream/pictorialeffecti00robi/pictorialeffecti00robi_djvu.txt" }
+  - { name: "Eastman Kodak: How to Make Good Pictures, 1922 copy", url: "https://archive.org/stream/howtomakegoodpic00eastiala/howtomakegoodpic00eastiala_djvu.txt" }
+  - { name: "Cleveland Museum of Art: Cameron, Sir John Herschel", url: "https://www.clevelandart.org/art/1996.345" }
+  - { name: "MACK: essay on Cameron and her first reviews", url: "https://mackbooks.co.uk/blogs/news/her-mistakes-were-her-successes" }
+  - { name: "Ernst Haas Estate: essays with his own words", url: "https://ernst-haas.com/essays-on-haas/" }
+  - { name: "Ernst Haas Estate: La Suerte de Capa, 1956", url: "https://ernst-haas.com/classic-color-motion/" }
+  - { name: "Los Angeles County Museum of Art: Baldessari, Wrong", url: "https://collections.lacma.org/object/28875" }
+  - { name: "Denver Art Museum: Winogrand, Los Angeles", url: "https://www.denverartmuseum.org/en/node/10004" }
+  - { name: "Winogrand in conversation with Bill Moyers, 1982, excerpts", url: "https://americansuburbx.com/2009/06/interview-garry-winogrand-excerpts-with.html" }
+  - { name: "Museum of Kharkiv School of Photography: conversations with Boris Mikhailov", url: "https://moksop.org/en/borys-mykhaylov-z-rozmov-pro-fotohrafiiu/" }
+  - { name: "Kharkiv School of Photography research site: Boris Mikhailov, Overlays", url: "https://ksp.ui.org.ua/fr/artists/boris-mikhailov/" }
+  - { name: "Yokohama Museum of Art: Ishiuchi, Yokosuka Story", url: "https://inventory.yokohama.art.museum/eng/7599" }
+  - { name: "International Center of Photography: William Klein", url: "https://www.icp.org/browse/archive/constituents/william-klein" }
+  - { name: "Whitney Museum: Barth, Ground #42", url: "https://whitney.org/collection/works/10067" }
+  - { name: "Getty podcast: Uta Barth", url: "https://www.getty.edu/podcasts/art-and-ideas/uta-barth-atmospheric-photographs/" }
+  - { name: "Interview with Uta Barth, Journal of Contemporary Art", url: "https://jca-online.com/barth.html" }

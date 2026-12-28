@@ -1,0 +1,30 @@
+title: { en: Who owns a photo, uk: Кому належить фото }
+summary:
+  en: A photo can be on your wall while its rights belong to somebody else. What copyright covers, how rules differ by country, and what the six Creative Commons licences allow.
+  uk: Фото може висіти на вашій стіні, а права на нього належати комусь іншому. Що охоплює авторське право, чим різняться правила країн і що дозволяють шість ліцензій Creative Commons.
+cover: lviv/19-canvas-backs
+related: [photo-data, photographing-strangers, keeping-your-photos, getting-a-print, real-edited-or-generated]
+figures:
+  canvases:
+    kind: photo
+    image: lviv/19-canvas-backs
+    caption:
+      en: Backs of seven paintings at a street market in Lviv, each with a title, a name and a year. A buyer takes the canvas home, and the name on it stays.
+      uk: Звороти семи картин на вуличному ринку у Львові, на кожному назва, ім’я та рік. Покупець забирає полотно додому, а ім’я на ньому лишається.
+  cans:
+    kind: photo
+    image: barcelona/20-me-bailo
+    caption:
+      en: Somebody painted letters on cans on a wall in Barcelona, and somebody else took the photo. Whether such a work counts as permanent was not checked.
+      uk: Хтось намалював літери на банках на стіні в Барселоні, а хтось інший зробив фото. Чи вважається такий твір постійним, не перевірено.
+sources:
+  - { name: "WIPO: Creative Expression, an introduction to copyright (publication 918)", url: "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-918-23-en-creative-expression.pdf" }
+  - { name: "Creative Commons: the six licences", url: "https://creativecommons.org/cc-licenses/" }
+  - { name: "Creative Commons: CC BY 4.0 in short", url: "https://creativecommons.org/licenses/by/4.0/deed.en" }
+  - { name: "Creative Commons: questions and answers", url: "https://creativecommons.org/faq/" }
+  - { name: "Ukraine, intellectual property office: leaflet on photography, 2025 (in Ukrainian)", url: "https://nipo.gov.ua/wp-content/uploads/2025/08/ip-tips-AP-v-foto-tvorchosti-3.pdf" }
+  - { name: "Germany, Copyright Act § 72 (in German)", url: "https://www.gesetze-im-internet.de/urhg/__72.html" }
+  - { name: "Germany, Copyright Act § 59 (in German)", url: "https://www.gesetze-im-internet.de/urhg/__59.html" }
+  - { name: "Italy, Law 633/1941, Art. 92 (in Italian)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art92" }
+  - { name: "Spain, Copyright Act, Art. 26, 35 and 128 (in Spanish)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930" }
+  - { name: "Brazil, Law 9.610, Art. 44 and 79 (in Portuguese)", url: "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm" }

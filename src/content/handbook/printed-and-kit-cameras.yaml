@@ -1,0 +1,43 @@
+title: { en: "3D-printed cameras and camera kits", uk: "3D-друковані камери й набори для складання" }
+summary:
+  en: Which film cameras you can print or put together yourself, what skills they ask for, how to keep light out, and what “free files” do and do not allow.
+  uk: Які плівкові камери можна надрукувати або скласти самому, яких навичок вони вимагають, як не впустити світла і що дозволяють, а чого не дозволяють «безкоштовні файли».
+cover: warsaw/05-lake-view
+related: [what-a-camera-is, camera-gadgets, pinhole-camera, months-in-one-picture, first-roll, developing-film]
+figures:
+  leaks:
+    kind: steps
+    steps:
+      - label: { en: Whole photo, uk: Усе фото }
+        image: warsaw/05-lake-view
+        draw: [{ box: [0, 0.67, 0.33, 0.33] }, { box: [0.67, 0.67, 0.33, 0.33] }]
+        alt: { en: "A lake with bright sun on the water and dark ground in front, in black and white. Two boxes mark the lower left and lower right corners, where pale patches lie over the ground.", uk: "Озеро з яскравим сонцем на воді й темною землею попереду, чорно-біле фото. Дві рамки позначають лівий нижній і правий нижній кути, де поверх землі лежать світлі плями." }
+        note: { en: "The two boxes are the parts shown next.", uk: "Дві рамки позначають частини, показані далі." }
+      - label: { en: Left corner, uk: Лівий кут }
+        image: "edit:printed-and-kit-cameras/leak-left"
+        alt: { en: "The lower left corner enlarged. A solid white patch stands at the left edge, and a grey haze covers the rocks along the bottom.", uk: "Збільшений лівий нижній кут. Біля лівого краю суцільна біла пляма, а вздовж низу каміння вкриває сіра імла." }
+        note: { en: "A white patch at the side and a grey haze along the bottom.", uk: "Біла пляма збоку і сіра імла вздовж низу." }
+      - label: { en: Right corner, uk: Правий кут }
+        image: "edit:printed-and-kit-cameras/leak-right"
+        alt: { en: "The lower right corner enlarged. A small white patch touches the bottom edge, with soft grey clouds beside it over dark ground.", uk: "Збільшений правий нижній кут. Мала біла пляма торкається нижнього краю, поруч над темною землею м’які сірі хмарки." }
+        note: { en: "A smaller patch at the bottom edge, with soft clouds beside it.", uk: "Менша пляма біля нижнього краю, поруч м’які хмарки." }
+    edit: { en: "two corners cut out and enlarged.", uk: "вирізано й збільшено два кути." }
+    caption:
+      en: Taken with a Canon Prima Mini II, a factory-made camera, on Kodak Double-X film. The pale patches are not part of the scene. Light that gets into a camera can leave marks like these. What caused them here is not recorded.
+      uk: Знято камерою Canon Prima Mini II, виготовленою на заводі, на плівку Kodak Double-X. Світлі плями не належать до сцени. Такі сліди може лишити світло, що потрапило в камеру. Що спричинило їх тут, не записано.
+sources:
+  - { name: "Pioneer: the maker’s build guide", url: "https://docs.google.com/document/d/1h_saau3nZSRm7ZZ_lUzXm2Tu1kNPLZ__q81J6M7dE1Y" }
+  - { name: "Pioneer: the maker’s licence file", url: "https://docs.google.com/document/d/1J1EDPdC7ej2X1h-kA9uQd8E8JVA0hZQAaIsOj2oVge8" }
+  - { name: "Hackaday, 2025: Pioneer", url: "https://hackaday.com/2025/02/13/a-3d-printed-camera-you-can-now-download-shutter-and-all/" }
+  - { name: "Creative Commons: BY-NC-SA 4.0 in short", url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en" }
+  - { name: "IDENTIDEM.design: MRF2", url: "https://github.com/acornelissen/IDENTIDEM.design-MRF2" }
+  - { name: "GNU General Public License, version 3", url: "https://www.gnu.org/licenses/gpl-3.0.html" }
+  - { name: "Dora Goodman: terms and conditions", url: "https://doragoodman.com/terms-conditions/" }
+  - { name: "Dora Goodman: Goodlab, the files", url: "https://doragoodman.com/goodlab/" }
+  - { name: "Standard Cameras: Standard 4x5", url: "https://standardcameras.com/" }
+  - { name: "Digital Camera World, 2022: Konstruktor F review", url: "https://www.digitalcameraworld.com/reviews/lomography-konstruktor-f-review" }
+  - { name: "Open Source Hardware Association: definition", url: "https://oshwa.org/resources/open-source-hardware-definition/" }
+  - { name: "Raspberry Pi Official Magazine: print yourself a large format camera", url: "https://magazine.raspberrypi.com/articles/print-yourself-a-large-format-camera" }
+  - { name: "Prusa: PLA plastic", url: "https://help.prusa3d.com/article/pla_2062" }
+  - { name: "MIT, 2026: safety considerations for 3D printing", url: "https://ehs.mit.edu/wp-content/uploads/EHS_0240.pdf" }
+  - { name: "University of Pennsylvania, 2021: 3D printing fact sheet", url: "https://ehrs.upenn.edu/sites/default/files/2021-03/3D%20Printng%20Fact%20Sheet%20js3-21.pdf" }

@@ -1,0 +1,63 @@
+title: { en: Ukrainian war photographers, uk: Українські воєнні фотографи }
+summary:
+  en: Evgeniy Maloletka and fifteen other photographers who record Russia's war against Ukraine. What each of them made, and where to see the work.
+  uk: Євген Малолєтка та ще п’ятнадцятеро фотографів, які фіксують війну росії проти України. Що зробив кожен із них і де побачити ці роботи.
+cover: occupied-childhood/04-chalk-hearts
+related: [war-photography, reading-a-photo, making-a-series, telling-what-happened, photographing-strangers]
+figures:
+  chalk:
+    kind: photo
+    image: occupied-childhood/04-chalk-hearts
+    alt: { en: "Chalk drawings on grey paving stones: a cat, two hearts and a star. Dry leaves lie around them, and a black shoe stands at the lower edge.", uk: "Крейдяні малюнки на сірій бруківці: кіт, два серця й зірка. Навколо лежить сухе листя, а біля нижнього краю видно чорний черевик." }
+    caption:
+      en: This is no war photo, and none of the people in this article took it. It is a picture of chalk drawings on a pavement in Odesa from the series Occupied Childhood on this site, about a childhood that war has put out of reach.
+      uk: Це не воєнне фото, і зробив його не хтось із людей, про яких ця стаття. На знімку крейдяні малюнки на тротуарі в Одесі. Він належить до серії «Окуповане дитинство» на цьому сайті, про дитинство, яке війна зробила недосяжним.
+sources:
+  - { name: "World Press Photo 2023: Photo of the Year, Evgeniy Maloletka", url: "https://www.worldpressphoto.org/collection/photo-contest/2023/Evgeniy-Maloletka-POY/1" }
+  - { name: "Evgeniy Maloletka: about", url: "http://www.evgenymaloletka.com/about" }
+  - { name: "International Center for Journalists: Maloletka, Stepanenko and Chernov", url: "https://www.icfj.org/about/profiles/evgeniy-maloletka-vasilisa-stepanenko-mstyslav-chernov" }
+  - { name: "PBS Frontline: interview with Mstyslav Chernov", url: "https://www.pbs.org/wgbh/frontline/article/20-days-in-mariupol-filmmaker-q-and-a/" }
+  - { name: "Chernov's account for the Associated Press, translated by Ukrinform (in Ukrainian)", url: "https://www.ukrinform.ua/rubric-ato/3436835-20-dniv-u-mariupoli-komanda-so-zadokumentuvala-agoniu-mista.html" }
+  - { name: "LB.ua 2022: interview with Maloletka (in Ukrainian)", url: "https://lb.ua/culture/2022/11/20/536109_ievgen_malolietka_mi_plakali_koli.html" }
+  - { name: "LB.ua 2026: interview with Maloletka (in Ukrainian)", url: "https://lb.ua/society/2026/04/06/730762_ievgen_malolietka_vpershe.html" }
+  - { name: "Bird in Flight 2023: the Pulitzer Prizes", url: "https://birdinflight.com/en/news/20230509-pulitzer-prize-2023.html" }
+  - { name: "Bayeux Calvados-Normandy Award: winners of 2022", url: "https://www.prixbayeux.org/en/archives-2/2022-archives/" }
+  - { name: "Ukrinform 2025: the book by Maloletka (in Ukrainian)", url: "https://www.ukrinform.ua/rubric-culture/4061137-fotoreporter-evgena-maloletki-napisav-knizku-obloga-mariupola.html" }
+  - { name: "OSCE expert mission 2022: report on Ukraine, the hospital on printed pages 46 and 47", url: "https://www.osce.org/files/f/documents/f/a/515868.pdf" }
+  - { name: "StopFake, Ukraine, 2022: check of the claims about the hospital photos", url: "https://www.stopfake.org/en/fake-victims-of-russian-shelling-of-mariupol-maternity-hospital-staged/" }
+  - { name: "FactCheck.org, United States, 2022: the two pregnant women in the photos", url: "https://www.factcheck.org/2022/03/social-media-posts-misrepresent-victims-of-hospital-bombed-in-mariupol/" }
+  - { name: "Kyiv Independent 2026: Chernov's films and awards", url: "https://kyivindependent.com/mstyslav-chernovs-film-2-000-meters-to-andriivka-wins-directors-guild-of-america-award/" }
+  - { name: "Journalists at War: Efrem Lukatsky", url: "https://journalistsatwar.gongadzeprize.com.ua/en/efrem-lukatsky" }
+  - { name: "UNITED24 Media 2026: Lukatsky's story on the Veterans Theatre", url: "https://united24media.com/latest-news/ukrainian-photojournalist-yefrem-lukatsky-wins-february-2026-ap-photo-contest-for-news-photography-16847" }
+  - { name: "Ukrainian Association of Professional Photographers: The Road to Kyiv, Roman Pilipey", url: "https://www.ukrainianphotographers.com/en/uni-story/road-to-kyiv-pilipey" }
+  - { name: "Ukrainian Association of Professional Photographers 2026: international awards", url: "https://www.ukrainianphotographers.com/en/uni-story/ukrayinski-fotografi----peremozhci-nayprestizhnishih-svitovih-konkursiv" }
+  - { name: "UNITED24 Media 2026: Pilipey's award", url: "https://united24media.com/culture/ukrainian-photographer-roman-pilipey-named-us-national-photojournalist-of-the-year-20759" }
+  - { name: "Ukrinform 2020: interview with Oleksandr Glyadyelov (in Ukrainian)", url: "https://www.ukrinform.ua/rubric-culture/2897085-oleksandr-gladelov-fotograf-laureat-sevcenkivskoi-premii.html" }
+  - { name: "Institute of Mass Information 2014: Glyadyelov wounded in Ilovaisk", url: "https://old.imi.org.ua/en/news/during-fight-in-ilovaysk-photographer-oleksander-hliadelov-and-blogger-dmytro-riznychenko-sustained-i24918" }
+  - { name: "Blind Magazine: Glyadyelov's book War", url: "https://www.blind-magazine.com/news/from-one-war-to-the-next-photos-by-oleksandr-glyadyelov/" }
+  - { name: "World Press Photo 2024: War Is Personal, Julia Kochetova", url: "https://www.worldpressphoto.org/collection/photo-contest/2024/Julia-Kochetova-OPFA/1" }
+  - { name: "Institute of Mass Information 2024: Kochetova on her project", url: "https://imi.org.ua/en/news/wpp-winner-julia-kochetova-i-wanted-to-give-names-and-faces-to-this-war-i60407" }
+  - { name: "FotoEvidence 2025: Love Letters to Donbas, Serhii Korovayny", url: "https://fotoevidence.com/books/love-letters-to-donbas-by-serhii-korovayny" }
+  - { name: "Ukrainian Association of Professional Photographers: the book by Korovayny (in Ukrainian)", url: "https://www.ukrainianphotographers.com/uni-story/fotokniga-donbas-kray-pekla-ta-lyubovi" }
+  - { name: "FotoEvidence: interview with Korovayny", url: "https://fotoevidence.com/fotowitness-interview/serhii-korovayny-by-david-stuart" }
+  - { name: "Bayeux Calvados-Normandy Award: winners of 2024", url: "https://www.prixbayeux.org/en/archives-2/2024-archives/" }
+  - { name: "Euronews 2026: interview with Vlada Liberova", url: "https://www.euronews.com/2026/12/18/i-remember-all-of-them-a-ukrainian-photographer-on-five-years-of-war" }
+  - { name: "LB.ua 2022: interview with Mykhaylo Palinchak (in Ukrainian)", url: "https://lb.ua/culture/2022/07/02/521839_mihaylo_palinchak_yakshcho_vasha.html" }
+  - { name: "Albertina 2022: Goya and the Present, press kit", url: "https://albertina.at/site/assets/files/18833/presskit_war_goya_en.pdf" }
+  - { name: "Institute for Human Sciences: Palinchak's Occupation Diaries", url: "https://www.iwm.at/documenting-ukraine/grantees/mykhaylo-palinchak" }
+  - { name: "International Center of Photography 2025: War Threads, Oksana Parafeniuk", url: "https://www.icp.org/interviews/war-threads-oksana-parafeniuks-exhibition-combines-photography-and-embroidery-family" }
+  - { name: "Kyiv Post 2026: interview with Alena Grom", url: "https://www.kyivpost.com/interviews/75212" }
+  - { name: "Ukrinform 2026: winners of the Shevchenko Prize (in Ukrainian)", url: "https://www.ukrinform.ua/rubric-culture/4099761-stali-vidomi-lavreati-sevcenkivskoi-premii.html" }
+  - { name: "PhMuseum: Stolen Spring, Alena Grom", url: "https://phmuseum.com/projects/stolen-spring" }
+  - { name: "Hariban Award 2022: Yana Kononova", url: "https://www.benrido.co.jp/haribanaward/portfolio_page/yana-kononova/" }
+  - { name: "Hariban Award 2022: all winners", url: "https://benrido.co.jp/haribanaward/haribanaward2022-winners" }
+  - { name: "Institute for Human Sciences: Yana Kononova", url: "https://www.iwm.at/documenting-ukraine/grantees/yana-kononova" }
+  - { name: "e-flux: on Elena Subach", url: "https://www.e-flux.com/criticism/6782299/on-elena-subach" }
+  - { name: "Over Journal: Hidden, Elena Subach", url: "https://www.overjournal.org/article/hidden" }
+  - { name: "Institute of Mass Information 2025: Kostiantyn Huzenko", url: "https://imi.org.ua/en/news/photographer-serviceman-kostyantyn-huzenko-killed-in-action-updated" }
+  - { name: "Kyiv Independent 2025: Kostiantyn Huzenko", url: "https://kyivindependent.com/ukrainian-photographer-and-soldier-huzenko-killed-in-russian-strike-in-eastern-ukraine/" }
+  - { name: "Committee to Protect Journalists: Maks Levin", url: "https://cpj.org/data/people/maks-levin/" }
+  - { name: "Reporters Without Borders 2022: investigation into the death of Maks Levin", url: "https://rsf.org/en/exclusive-rsf-investigation-death-maks-levin-information-and-evidence-collected-indicates" }
+  - { name: "LB.ua 2024: Levin's exhibition and the project After Ilovaisk", url: "https://en.lb.ua/news/2024/07/02/30378_exhibition_deceased.html" }
+  - { name: "Institute of Mass Information 2025: list of media workers killed since 2014", url: "https://imi.org.ua/en/monitorings/113-media-workers-deceased-in-ukraine-since-the-start-of-the-russo-ukrainian-war-i68745" }
+  - { name: "Institute of Mass Information 2026: media workers killed", url: "https://imi.org.ua/en/monitorings/za-chotiri-roki-j-pyat-misyacziv-velikoyi-vijni-rf-skoyila-966-zlochiniv-proti-media-i-zhurnalistiv-v-ukrayini" }

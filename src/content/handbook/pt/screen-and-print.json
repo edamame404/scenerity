@@ -1,0 +1,17 @@
+{
+	"_source": "7ffc4ea3b497",
+	"title": "Por que a tela e a impressão parecem diferentes",
+	"summary": "Uma tela emite luz, e o papel só devolve a que cai sobre ele. O brilho da tela, a luz do cômodo e uma prévia feita para o papel aproximam as duas.",
+	"figures.light.caption": "Cartões impressos e papel rasgado sobre uma esteira, em parte ao sol e em parte na sombra. O papel embaixo, à esquerda, vai do sol para a sombra, e uma mesma folha parece quase branca em uma ponta e quase preta na outra.",
+	"figures.steps.steps.0.label": "Como no site",
+	"figures.steps.steps.0.alt": "Uma caixa de correio amarelo-viva em uma parede cinza, com faixas de parede de um laranja forte à direita.",
+	"figures.steps.steps.0.note": "As cores e os tons da foto neste site.",
+	"figures.steps.steps.1.label": "Gama menor",
+	"figures.steps.steps.1.alt": "A mesma caixa de correio com amarelo e laranja mais pálidos. O poste preto está cinza-escuro, e o céu branco, cinza-claro.",
+	"figures.steps.steps.1.note": "O preto está mais claro, o branco, mais escuro, e as cores fortes, mais fracas.",
+	"figures.steps.steps.2.label": "E menos luz",
+	"figures.steps.steps.2.alt": "A versão mais pálida, agora toda mais escura. O céu é cinza médio, e os carros brancos ao longe estão cinza.",
+	"figures.steps.steps.2.note": "A mesma versão com metade da luz.",
+	"figures.steps.edit": "o contraste e a força das cores foram reduzidos em 22%; a última versão também foi escurecida em um ponto.",
+	"figures.steps.caption": "Uma imitação, com valores escolhidos para que a diferença apareça. Nenhum papel foi medido, e uma impressão de verdade pode diferir menos ou de outro jeito."
+}

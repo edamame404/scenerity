@@ -1,0 +1,12 @@
+{
+	"_source": "2f2e0ee4e644",
+	"title": "Jasne i ciemne na kliszy i na matrycy",
+	"summary": "Klisza reaguje na jasne światło coraz wolniej, a matryca zatrzymuje się na granicy. Dlaczego tak jest i czemu liczby podawane w stopniach się nie zgadzają.",
+	"figures.curves.alt": "Światło słońca na krześle i dywanie w paski w ciemnym pokoju, zdjęcie czarno-białe. Na ciemnej ścianie jest wykres z dwiema liniami. Ciągła jest z początku prawie płaska, w środku się wznosi i zagina, aż znowu staje się prawie płaska. Przerywana wznosi się prosto, a potem ostrym załamaniem przechodzi w poziomą.",
+	"figures.curves.caption": "Szkic dwóch rodzajów reakcji, bez zmierzonych wartości. Światła przybywa od lewej do prawej, a ślad, który zostawia, rośnie ku górze. Linia ciągła oznacza kliszę negatywową, przerywana matrycę. Zdjęcie pod wykresem zrobiono na czarno-białej kliszy negatywowej.",
+	"figures.stop.before.label": "Jak na stronie",
+	"figures.stop.after.label": "Dwa razy więcej światła",
+	"figures.stop.after.alt": "Ten sam pokój, jaśniejszy. Oświetlone słońcem pasy na podłodze są czysto białe, a jasna linia w poprzek najniższego prawie zniknęła. Cienie liści nadal widać.",
+	"figures.stop.edit": "całe gotowe zdjęcie rozjaśniono o jeden stopień, a to, co przekroczyło biel, obcięto.",
+	"figures.stop.caption": "Imitacja twardej granicy, zrobiona z gotowego zdjęcia cyfrowego. W drugiej wersji około 26% obrazu jest prawie białe. Jasna linia w poprzek najniższego pasa prawie zniknęła. Nie ma tu pary zdjęć, która pokazywałaby łagodne zagięcie kliszy."
+}

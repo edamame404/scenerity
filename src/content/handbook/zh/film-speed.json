@@ -1,0 +1,14 @@
+{
+	"_source": "9935362dcb77",
+	"title": "胶片感光度",
+	"summary": "盒子上的数字说明胶片需要多少光。你可以把相机设得更高，再把胶片冲洗得久一些，代价是暗部的细节。",
+	"figures.night.caption": "夜里被泛光灯照亮的教堂，用 Kodak Portra 800 拍摄。被照亮的柱子很清楚，雕像几乎是纯白，其余很大一部分接近黑色。数字更高，需要的光更少，但暗的场景仍然可能超出胶片能记录的范围。",
+	"figures.skies.items.0.label": "感光度较低的胶片",
+	"figures.skies.items.0.note": "Kodak Portra 160。",
+	"figures.skies.items.0.alt": "一小块浅色、有薄雾的天空，经过放大。隐约能看到细小的斑点。",
+	"figures.skies.items.1.label": "感光度较高的胶片",
+	"figures.skies.items.1.note": "Kodak Portra 800。",
+	"figures.skies.items.1.alt": "一小块带薄云的蓝天，经过放大。斑点很容易看到，在较深的蓝色里最明显。",
+	"figures.skies.edit": "从两张照片里各切出一块天空，宽和高都是原照片的 16%。",
+	"figures.skies.caption": "两张 35mm 胶片照片里的天空。第二张的斑点更明显。胶片只是可能的原因之一，因为光线、天空的亮度，也许还有扫描方式，都不一样。"
+}

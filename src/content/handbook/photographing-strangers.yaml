@@ -1,0 +1,41 @@
+title: { en: Photographing strangers, uk: Як фотографувати незнайомців }
+summary:
+  en: Taking a photo of someone you do not know, publishing it and advertising with it are three questions. What the law texts of eleven countries say, with the date they were read.
+  uk: Сфотографувати незнайому людину, опублікувати фото і рекламувати ним щось є трьома різними питаннями. Що кажуть тексти законів одинадцяти країн, із датою перевірки.
+cover: low-sun-on-the-water/04-silhouettes
+related: [street-and-travel, photographing-a-person, who-owns-a-photo, separation]
+figures:
+  distance:
+    kind: pair
+    items:
+      - image: dolomites-venice-milan/20-park-and-arch
+        label: { en: People in a place, uk: Люди в місці }
+        alt: { en: "A wide lawn between dark trees with an arch far behind. About twenty small figures sit, lie or stand on the grass and the path.", uk: "Широка галявина між темними деревами, далеко позаду арка. На траві й доріжці сидять, лежать або стоять близько двадцяти маленьких постатей." }
+        note: { en: "The figures are tiny. No single person stands out.", uk: "Постаті крихітні. Ніхто окремо не виділяється." }
+      - image: low-sun-on-the-water/04-silhouettes
+        label: { en: People as the subject, uk: Люди як головне }
+        alt: { en: "Two walkers in caps on dark rocks, both completely dark against the low sun and the sea.", uk: "Двоє в кепках ідуть темними скелями, обидва зовсім темні на тлі низького сонця й моря." }
+        note: { en: "The light behind them leaves their faces black.", uk: "Світло позаду лишає їхні обличчя чорними." }
+    caption:
+      en: Two ways to show people without a readable face. How a law treats either photo depends on the country and the use.
+      uk: Два способи показати людей так, щоб облич не було видно. Як закон поставиться до кожного з цих фото, залежить від країни й від використання.
+sources:
+  - { name: "Ukraine: Civil Code, Art. 307 and 308 (in Ukrainian)", url: "https://zakon.rada.gov.ua/laws/show/435-15" }
+  - { name: "Ukraine: draft Civil Code No. 15150, parliament's card (in Ukrainian)", url: "https://itd.rada.gov.ua/billInfo/Bills/Card/69837" }
+  - { name: "Austria: Copyright Act § 78, private copy (in German)", url: "https://www.jusline.at/gesetz/urhg/paragraf/78" }
+  - { name: "Austria: Supreme Court, 4 Ob 192/12g, 2012 (in German)", url: "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/recht-am-eigenen-bild/" }
+  - { name: "Germany: KunstUrhG § 22 (in German)", url: "https://www.gesetze-im-internet.de/kunsturhg/__22.html" }
+  - { name: "Germany: KunstUrhG § 23 (in German)", url: "https://www.gesetze-im-internet.de/kunsturhg/__23.html" }
+  - { name: "Germany: Criminal Code § 201a (in German)", url: "https://www.gesetze-im-internet.de/stgb/__201a.html" }
+  - { name: "France: state information page on the right to one's image, 2022 (in French)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F32103" }
+  - { name: "France: minister's answer No. 73644, 2015 (in French)", url: "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE73644.pdf" }
+  - { name: "Italy: Law 633/1941, Art. 96 (in Italian)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941%2D04-22;633~art96" }
+  - { name: "Italy: Law 633/1941, Art. 97 (in Italian)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941%2D04-22;633~art97" }
+  - { name: "Spain: Organic Law 1/1982, Art. 2, 7 and 8 (in Spanish)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196" }
+  - { name: "Poland: Copyright Act, Art. 81 (in Polish)", url: "https://api.sejm.gov.pl/eli/acts/DU/2025/24/text.pdf" }
+  - { name: "Portugal: Civil Code, Art. 79 (in Portuguese)", url: "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075" }
+  - { name: "Brazil: Civil Code, Art. 20 (in Portuguese)", url: "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm" }
+  - { name: "Japan: Supreme Court, 10 November 2005 (English summary)", url: "https://www.courts.go.jp/english/Judgments/search/783/index.html" }
+  - { name: "China: Civil Code, Art. 1018 to 1020 (English translation)", url: "http://en.npc.gov.cn.cdurl.cn/pdf/civilcodeofthepeoplesrepublicofchina.pdf" }
+  - { name: "Fujifilm: Street smarts, advice from a street photographer", url: "https://www.fujifilm-x.com/global/stories/street-smarts/" }
+  - { name: "Denning, Dehlawi and Kohno 2014: bystanders and camera glasses", url: "https://www2.cs.utah.edu/~tdenning/files/papers/denning-chi2014-pn2112.pdf" }

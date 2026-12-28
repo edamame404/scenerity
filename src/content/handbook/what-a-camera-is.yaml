@@ -1,0 +1,59 @@
+title: { en: "What a camera is, and types of cameras", uk: "Що таке фотоапарат і які є види фотоапаратів" }
+summary:
+  en: Every camera is a dark box with an opening and something inside that records light. The types differ in what you look at while you shoot and in how much you set yourself.
+  uk: Кожен фотоапарат є темною коробкою з отвором і чимось усередині, що записує світло. Види різняться тим, куди ви дивитеся під час зйомки і скільки налаштовуєте самі.
+cover: lviv/15-mirror-selfie-red
+related: [viewfinders, exposure, aperture, shutter-type, film-and-digital, automatic-film-cameras, distance-and-focal-length]
+figures:
+  parts:
+    kind: steps
+    steps:
+      - label: { en: Lens, uk: Об’єктив }
+        image: "edit:what-a-camera-is/compact-closer"
+        alt: { en: "A small metal camera seen from the front, with a round flash at its side. A box marks the pale disc in the middle, the closed cover over the lens.", uk: "Маленька металева камера спереду, збоку круглий спалах. Рамка позначає світлий диск посередині, закриту кришку об’єктива." }
+        draw: [{ box: [0.322, 0.43, 0.114, 0.164] }]
+        note: { en: "The lens is behind this round cover, which is closed here. The knob lower down, in its slot, opens it.", uk: "Об’єктив схований за цією круглою кришкою, тут вона закрита. Її відкриває ручка нижче, у прорізі." }
+      - label: { en: Viewfinder, uk: Видошукач }
+        image: "edit:what-a-camera-is/compact-closer"
+        alt: { en: "The same camera. The box is now around the largest of three dark round windows, just above the lens cover.", uk: "Та сама камера. Тепер рамка стоїть навколо найбільшого з трьох темних круглих віконець, просто над кришкою об’єктива." }
+        draw: [{ box: [0.372, 0.245, 0.12, 0.187] }]
+        note: { en: "The window you look through. It is separate from the lens.", uk: "Віконце, крізь яке дивляться. Воно окреме від об’єктива." }
+      - label: { en: Release button, uk: Кнопка спуску }
+        image: "edit:what-a-camera-is/compact-closer"
+        alt: { en: "The same camera. The box is around a pale round button to the left of the lens cover.", uk: "Та сама камера. Рамка стоїть навколо світлої круглої кнопки ліворуч від кришки об’єктива." }
+        draw: [{ box: [0.2, 0.442, 0.104, 0.15] }]
+        note: { en: "Pressing it opens the shutter. On this camera it sits on the front.", uk: "Натиск відкриває затвор. На цій камері кнопка стоїть спереду." }
+      - label: { en: Flash, uk: Спалах }
+        image: "edit:what-a-camera-is/compact-closer"
+        alt: { en: "The same camera. The box is around the round glass reflector of the flash, to the right of the body.", uk: "Та сама камера. Рамка стоїть навколо круглого скляного відбивача спалаху праворуч від корпусу." }
+        draw: [{ box: [0.607, 0.098, 0.238, 0.332] }]
+        note: { en: "A lamp for one short burst of light. Here it can be taken off.", uk: "Лампа для одного короткого спалаху світла. Тут її можна зняти." }
+    edit: { en: "the part with the camera was cut out and enlarged.", uk: "вирізано й збільшено частину з камерою." }
+    caption:
+      en: An Olympus O-Product, a compact film camera from 1988. The names of the parts come from its manual.
+      uk: Olympus O-Product, компактна плівкова камера 1988 року. Назви частин узято з її інструкції.
+  mirrors:
+    kind: pair
+    items:
+      - image: lviv/15-mirror-selfie-red
+        label: { en: Mirror camera, uk: Дзеркальна камера }
+      - image: tuscany/07-mirror
+        label: { en: Compact camera, uk: Компактна камера }
+    caption:
+      en: Two film cameras photographing themselves in a mirror. The Olympus OM-1n in the first photo shows its user the view through its lens. The Olympus O-Product in the second, turned on its side, has a separate window.
+      uk: Дві плівкові камери знімають самі себе в дзеркалі. Olympus OM-1n на першому фото показує сцену крізь власний об’єктив. Olympus O-Product на другому, повернута набік, має окреме віконце.
+sources:
+  - { name: "Camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Camera" }
+  - { name: "Pinhole camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Pinhole_camera" }
+  - { name: "Box camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Box_camera" }
+  - { name: "Mirrorless camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Mirrorless_camera" }
+  - { name: "Point-and-shoot camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Point-and-shoot_camera" }
+  - { name: "Olympus O-Product manual (scan)", url: "https://cameramanuals.org/olympus_pdf/olympus_o_product.pdf" }
+  - { name: "OM Digital Solutions: O-Product", url: "https://www.om-digitalsolutions.com/en/product-history/oproduct/" }
+  - { name: "Olympus OM-1 manual (scan)", url: "https://cameramanuals.org/olympus_pdf/olympus_om-1.pdf" }
+  - { name: "Canon Camera Museum: Prima Mini II", url: "https://global.canon/en/c-museum/product/film187.html" }
+  - { name: "Fujifilm X-T3 manual: specifications", url: "https://fujifilm-dsc.com/en/manual/x-t3/technical_notes/spec/index.html" }
+  - { name: "Fujifilm: instax mini 12 specifications", url: "https://instax.com/mini_12/en/spec/" }
+  - { name: "Action camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Action_camera" }
+  - { name: "GoPro: cameras", url: "https://gopro.com/en/us/shop/cameras" }
+  - { name: "Apple: HDR on iPhone", url: "https://support.apple.com/guide/iphone/adjust-hdr-camera-settings-iph2cafe2ebc/ios" }

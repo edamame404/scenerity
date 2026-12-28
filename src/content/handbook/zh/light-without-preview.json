@@ -1,0 +1,11 @@
+{
+	"_source": "8551e49d717c",
+	"title": "没有预览时怎样测光",
+	"summary": "胶片相机拍完后看不到画面。这篇文章讲胶片说明资料里的光线表、老测光表的指针，以及为保险起见再拍的一张。",
+	"figures.shadows.items.0.label": "影子清楚",
+	"figures.shadows.items.0.note": "石头投下边缘清晰的深色影子。",
+	"figures.shadows.items.1.label": "没有清楚的影子",
+	"figures.shadows.items.1.note": "墙前的树枝，没有在墙上投下看得见的影子。",
+	"figures.shadows.caption": "两张用 Kodak Portra 400 拍的照片。在 Kodak 为这种胶片做的表里，左边的光线符合“有阳光，影子清楚”那一行，右边的符合多云或露天阴影处的某一行。这两张照片当时怎样测光，没有记录。",
+	"figures.bright-centre.caption": "这张照片的中间是明亮的水面，周围是较暗的石头。最看重中央的测光表，在这里主要测的是水。如果对准石头，它会要求更多的光。"
+}

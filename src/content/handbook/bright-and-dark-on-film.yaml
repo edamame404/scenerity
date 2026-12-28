@@ -1,0 +1,33 @@
+title: { en: Bright and dark on film and on a sensor, uk: Світле й темне на плівці та матриці }
+summary:
+  en: Film reacts more and more slowly to bright light, while a sensor stops at a limit. Why that is, and why figures in stops disagree.
+  uk: Плівка реагує на яскраве світло дедалі повільніше, а матриця зупиняється на межі. Чому це так і чому цифри у ступенях не збігаються.
+cover: tuscany/02-sun-on-floor
+related: [dynamic-range, film-to-digital-and-back, how-film-works, how-a-sensor-works, curves-and-contrast, histogram-and-clipping]
+figures:
+  curves:
+    kind: photo
+    image: tuscany/02-sun-on-floor
+    alt: { en: "Sunlight on a chair and a striped rug in a dark room, black and white. A chart on the dark wall has two lines. The solid one is nearly flat at first, climbs in the middle and bends until it is almost flat again. The dashed one climbs straight and then turns level at a sharp corner.", uk: "Сонячне світло на кріслі й смугастому килимку в темній кімнаті, чорно-біле фото. На графіку на темній стіні дві лінії. Суцільна спершу майже рівна, посередині піднімається і знову вигинається, доки стає майже рівною. Штрихова піднімається прямо, а потім під різким кутом стає рівною." }
+    draw:
+      - { box: [0.3, 0.05, 0.64, 0.27] }
+      - { path: [[0.3, 0.29], [0.332, 0.289], [0.364, 0.286], [0.396, 0.283], [0.428, 0.278], [0.46, 0.271], [0.492, 0.26], [0.524, 0.247], [0.556, 0.23], [0.588, 0.21], [0.62, 0.188], [0.652, 0.166], [0.684, 0.145], [0.716, 0.128], [0.748, 0.115], [0.78, 0.105], [0.812, 0.098], [0.844, 0.093], [0.876, 0.089], [0.908, 0.087], [0.94, 0.085]] }
+      - { path: [[0.3, 0.312], [0.722, 0.104], [0.94, 0.104]], dash: true }
+    caption:
+      en: A sketch of the two kinds of reaction, without measured values. Light grows from left to right, and the trace it leaves grows upwards. The solid line stands for negative film, the dashed one for a sensor. The photo under the chart was taken on black and white negative film.
+      uk: Схема двох видів реакції, без виміряних значень. Зліва направо зростає світло, знизу вгору зростає слід, який воно лишає. Суцільна лінія позначає негативну плівку, штрихова матрицю. Фото під графіком знято на чорно-білу негативну плівку.
+  stop:
+    kind: compare
+    before: { image: day-in-bratislava/05-light-stripes, label: { en: As published, uk: Як на сайті } }
+    after:
+      image: edit:bright-and-dark-on-film/stripes-more-light
+      label: { en: Twice the light, uk: Удвічі більше світла }
+      alt: { en: "The same room, lighter. The sunlit stripes on the floor are plain white, and the pale line across the lowest one has almost vanished. The shadows of leaves can still be seen.", uk: "Та сама кімната, світліша. Освітлені смуги на підлозі суцільно білі, а бліда лінія на найнижчій майже зникла. Тіні листя ще видно." }
+    edit: { en: "the whole finished photo was made one stop brighter, and what passed white was cut off.", uk: "усе готове фото зроблено на один ступінь світлішим, а те, що перейшло за біле, відрізано." }
+    caption:
+      en: An imitation of a hard limit, made from a finished digital photo. In the second version about 26 percent of the picture is almost white. The pale line across the lowest stripe has almost vanished. We have no pair here that shows the gentle bend of film.
+      uk: Імітація різкої межі, зроблена з готового цифрового фото. У другій версії майже білі близько 26 відсотків знімка. Бліда лінія на найнижчій смузі майже зникла. Пари, яка показала б плавний вигин плівки, у нас тут немає.
+sources:
+  - { name: "Cao and others, DxO Labs, 2012: film and sensors measured with one method", url: "https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf" }
+  - { name: "Eastman Kodak: The Essential Reference Guide for Filmmakers (the characteristic curve)", url: "https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf" }
+  - { name: "Roger N. Clark, 2004 to 2005: dynamic range of a digital camera and two films", url: "https://clarkvision.com/articles/dynamicrange2/" }

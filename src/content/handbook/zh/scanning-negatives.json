@@ -1,0 +1,19 @@
+{
+	"_source": "304c4124322c",
+	"title": "底片扫描",
+	"summary": "冲印店、平板扫描仪、胶片扫描仪或相机，都能把胶片变成文件。扫描仪包装上的数字所承诺的细节，比测试在文件里找到的要多。",
+	"figures.detail.items.0.label": "照片的一小块",
+	"figures.detail.items.0.alt": "从照片里裁出的几排钩针花。能看清花瓣的边缘和细小的颗粒。",
+	"figures.detail.items.1.label": "像素一样多",
+	"figures.detail.items.1.alt": "同样的花，变模糊了。颜色还在，但花瓣边缘柔和，颗粒不见了。",
+	"figures.detail.edit": "两张都是从照片里裁出的同一块，第二张做了模糊处理。",
+	"figures.detail.caption": "这是模仿的效果。两张图的像素数相同。这里没有比较扫描仪。",
+	"figures.finish.steps.0.label": "网站原样",
+	"figures.finish.steps.0.alt": "一座斑驳的石拱门前挂着一排排钩针花，上方是红色的花和浅蓝色的天空。",
+	"figures.finish.steps.1.label": "更亮、更暖",
+	"figures.finish.steps.1.alt": "同一座拱门，更亮，也更偏橙。天空的蓝色几乎没有了。",
+	"figures.finish.steps.2.label": "更冷",
+	"figures.finish.steps.2.alt": "同一座拱门，石头更白，拱门下的阴影更深。天空是更浅、稍微偏绿的蓝色。",
+	"figures.finish.edit": "在网站上的文件里改动了亮度、冷暖和对比度。",
+	"figures.finish.caption": "一张用彩色负片拍的照片。另外两个版本模仿扫描之后的不同决定，没有为此重新扫描底片。"
+}

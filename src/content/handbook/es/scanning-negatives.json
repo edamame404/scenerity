@@ -1,0 +1,19 @@
+{
+	"_source": "304c4124322c",
+	"title": "Escanear negativos",
+	"summary": "Un laboratorio, un escáner plano, un escáner de película o una cámara pueden convertir la película en archivos. El número que figura en la caja del escáner promete más detalle del que las pruebas encontraron en el archivo.",
+	"figures.detail.items.0.label": "Un trozo de la foto",
+	"figures.detail.items.0.alt": "Flores de ganchillo en filas, recortadas de la foto. Se distinguen los bordes de los pétalos y los puntitos finos del grano.",
+	"figures.detail.items.1.label": "Los mismos píxeles",
+	"figures.detail.items.1.alt": "Las mismas flores, desenfocadas. Los colores siguen ahí, pero los bordes de los pétalos se ven blandos y el grano ha desaparecido.",
+	"figures.detail.edit": "las dos son el mismo trozo recortado de la foto, y la segunda se desenfocó.",
+	"figures.detail.caption": "Una imitación. Las dos imágenes tienen el mismo número de píxeles. Aquí no se compararon escáneres.",
+	"figures.finish.steps.0.label": "Como se publicó",
+	"figures.finish.steps.0.alt": "Filas de flores de ganchillo cuelgan delante de un arco de piedra desgastado, con flores rojas y un cielo azul claro arriba.",
+	"figures.finish.steps.1.label": "Más clara y cálida",
+	"figures.finish.steps.1.alt": "El mismo arco, más claro y más anaranjado. El azul del cielo casi ha desaparecido.",
+	"figures.finish.steps.2.label": "Más fría",
+	"figures.finish.steps.2.alt": "El mismo arco con la piedra más blanca y sombras más profundas debajo. El cielo es de un azul más claro y un poco más verdoso.",
+	"figures.finish.edit": "se cambiaron la claridad, la calidez y el contraste en el archivo publicado.",
+	"figures.finish.caption": "Una foto en película negativa en color. Las otras dos versiones imitan decisiones distintas después de un escaneo. Para hacerlas no se volvió a escanear el negativo."
+}

@@ -1,0 +1,18 @@
+{
+	"_source": "83a1b1435e2b",
+	"title": "Faire tirer une photo",
+	"summary": "La taille à laquelle on peut imprimer une photo dépend de ses pixels et de la distance à laquelle on la regarde. Un laboratoire peut aussi couper une étroite bande sur les bords, et un petit tirage d’essai montre le résultat avant le grand.",
+	"figures.wing.caption": "Un grand dessin au fusain au mur d’une galerie, vu de loin, avec une personne floue qui passe devant. D’ici, on voit toute l’image d’un coup d’œil. Quelqu’un qui se tient juste devant peut y chercher les lignes les plus fines.",
+	"figures.trim.steps.0.label": "Photo entière",
+	"figures.trim.steps.0.alt": "Une lampe orange faite d’abat-jour ronds superposés, vue d’en bas. Une bande de plafond très mince sépare le plus grand abat-jour du bord supérieur de la photo.",
+	"figures.trim.steps.0.note": "Le plus grand abat-jour s’arrête juste au-dessous du bord supérieur.",
+	"figures.trim.steps.1.label": "Agrandie de 2 %",
+	"figures.trim.steps.1.alt": "La même lampe avec une mince bande ombrée le long des quatre bords. La limite de la bande ombrée touche le haut du plus grand abat-jour.",
+	"figures.trim.steps.1.note": "Environ 1 % disparaît de chaque côté. La bande au-dessus de la lampe n’est plus là, et l’abat-jour touche le bord.",
+	"figures.trim.steps.2.label": "Une marge",
+	"figures.trim.steps.2.alt": "La même lampe avec une bande ombrée plus large le long des bords. Le haut du plus grand abat-jour et le bas du petit disque inférieur se trouvent dans la bande ombrée.",
+	"figures.trim.steps.2.note": "Un quart de pouce, environ 6 mm, sur un tirage de 4 × 6 pouces. Le haut et le bas de la lampe entrent dans cette marge.",
+	"figures.trim.caption": "Les bandes ombrées suivent les nombres d’un laboratoire, WHCC. La deuxième étape suppose que la photo est agrandie de façon égale à partir de son centre.",
+	"figures.piece.alt": "Un filet vert et une corde rouge devant un ciel gris. Un petit cadre au milieu marque un morceau avec le coin du filet, une partie de la corde et un peu de nuage uni.",
+	"figures.piece.caption": "Si cette photo est imprimée sur 60 cm de large, le morceau marqué remplit un tirage de 10 × 15 cm. Il contient les mailles fines du filet et une partie unie du nuage."
+}

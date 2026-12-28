@@ -1,0 +1,27 @@
+title: { en: Checking a used camera, uk: Перевірка вживаної камери }
+summary:
+  en: What to look at, listen to and try on a second-hand film or digital camera, and which faults show only in a finished photo.
+  uk: Що оглянути, послухати й випробувати на вживаній плівковій чи цифровій камері та які вади видно лише на готовому фото.
+cover: rome/37-gull-and-palm
+related: [camera-care, inside-a-lens, old-camera-batteries, first-roll, automatic-film-cameras]
+figures:
+  leak:
+    kind: photo
+    image: rome/37-gull-and-palm
+    draw: [{ box: [0.86, 0.57, 0.14, 0.2] }]
+    caption:
+      en: The box marks a red patch at the right edge, and the corner below it is pale. The album describes it as a light leak. Sun shining into the lens could leave a patch too, and the cause here was not recorded.
+      uk: Рамка позначає червону пляму біля правого краю, а кут під нею блідий. В альбомі її описано як засвіт. Пляму могло лишити й сонце, що світило в об’єктив, а справжню причину тут не записано.
+  outside:
+    kind: photo
+    image: vienna/35-o-product-book
+    caption:
+      en: An Olympus O-Product, a film camera from the 1980s, in a double exposure. A photo like this shows the outside, such as the screws, the front and the flash. It does not show the seals, the shutter or the inside of the battery compartment.
+      uk: Olympus O-Product, плівкова камера 1980-х, на знімку з подвійною експозицією. Таке фото показує камеру зовні, наприклад гвинти, передню панель і спалах. Ущільнювачів, затвора й батарейного відсіку зсередини на ньому не видно.
+sources:
+  - { name: "Japan Camera Hunter, a camera dealer: camera inspection checklist", url: "https://www.japancamerahunter.com/wp-content/uploads/2012/02/JCH-Camera-Inspection-Guide.pdf" }
+  - { name: "iFixit: new light seals for an Olympus OM-2n", url: "https://www.ifixit.com/News/48036/fixing-an-old-film-camera-part-3-fixing-the-light-seals-and-shooting" }
+  - { name: "Fujifilm X-HF1 manual: shutter count", url: "https://fujifilm-dsc.com/en/manual/x-hf1/menu_setup/user_setting/" }
+  - { name: "Fujifilm X-T3 manual: product care, dust on the sensor", url: "https://fujifilm-dsc.com/en/manual/x-t3/technical_notes/care/index.html" }
+  - { name: "Fujifilm X-T3 manual: cleaning the image sensor", url: "https://fujifilm-dsc.com/en/manual/x-t3/technical_notes/sensor_cleaning/index.html" }
+  - { name: "Philips: cleaning up after leaking alkaline batteries", url: "https://www.philips.sa/en/c-f/XC000012119/how-to-clean-up-leaking-alkaline-batteries" }

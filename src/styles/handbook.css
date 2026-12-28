@@ -28,6 +28,9 @@ html[lang='ja'] :is(.hb, .hb-chapter) :is(h1, h2, h3) { word-break: auto-phrase;
 html[lang='zh-Hans'] :is(.hb, .hb-chapter) { --ui: 'Chinese Quotes', 'Inconsolata Variable', var(--cjk); --prose: 'Chinese Quotes', 'Lekton', 'Inconsolata Variable', var(--cjk); }
 .hb-text p { margin: 0 0 1.2em; }
 .hb-text ul { margin: 0 0 1.2em; padding-left: 1.3em; }
+.hb-text table { display: block; max-width: 100%; overflow-x: auto; margin: 0 0 1.4em; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.hb-text th, .hb-text td { padding: 8px 18px 8px 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.hb-text th { font-weight: 600; }
 .hb-text li { margin: 0 0 0.5em; }
 .hb-text h2, .hb-end h2 { font: 400 20px/1.35 var(--ui); color: var(--ink); margin: 2em 0 0.7em; }
 

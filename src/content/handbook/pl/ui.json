@@ -14,7 +14,8 @@
 		"geometry": "Geometria",
 		"light": "Światło",
 		"editing": "Obróbka",
-		"file": "Plik"
+		"file": "Plik",
+		"guide": "Poradnik"
 	},
 	"lines": "Pokaż linie",
 	"before": "Przed",
@@ -66,6 +67,26 @@
 		"editing": {
 			"title": "Obróbka krok po kroku",
 			"summary": "Co każdy krok obróbki zmienia w gotowym zdjęciu i jakim kosztem. Każdy przykład to edycja wykonana na potrzeby artykułu."
+		},
+		"subjects": {
+			"title": "Ludzie i inne motywy",
+			"summary": "Co się zmienia, gdy przed aparatem jest człowiek, rzecz albo miejsce."
+		},
+		"film": {
+			"title": "Klisza i cyfra",
+			"summary": "Co łączy kliszę i matrycę, czym się różnią i jak pracować z rolką kliszy."
+		},
+		"cameras": {
+			"title": "Aparaty",
+			"summary": "Z czego składa się aparat, jakie są rodzaje aparatów, jak się przez nie patrzy i jak ludzie budują własne."
+		},
+		"prints": {
+			"title": "Odbitki",
+			"summary": "Jak zdjęcie trafia na papier, dlaczego wygląda tam inaczej i jak długo przetrwa."
+		},
+		"looking": {
+			"title": "Oglądanie, wybieranie i przechowywanie",
+			"summary": "Jak czytać zdjęcia, wybierać spośród nich, bezpiecznie je przechowywać i się nimi dzielić."
 		}
 	}
 }

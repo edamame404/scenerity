@@ -1,0 +1,27 @@
+title: { en: Your first roll of film, uk: Ваша перша плівка }
+summary:
+  en: How to put a film into the camera, see that it really moves, and take it out without letting light in.
+  uk: Як вставити плівку в камеру, переконатися, що вона справді рухається, і вийняти її, не впустивши світла.
+cover: lviv/16-coffee-table
+related: [automatic-film-cameras, choosing-a-film, film-speed, how-film-works, light-without-preview, old-camera-batteries]
+figures:
+  light:
+    kind: photo
+    image: lviv/16-coffee-table
+    alt: { en: "A round table with three red mugs of black coffee, a glass bottle of water, glasses and plates. An orange-red streak runs down the left edge. A dashed upright line at about two thirds of the width marks where the picture turns into plain white, which fills the rest of the frame.", uk: "Круглий стіл із трьома червоними горнятками чорної кави, скляною пляшкою води, склянками й тарілками. Уздовж лівого краю тягнеться помаранчево-червона смуга. Штрихова вертикальна лінія приблизно на двох третинах ширини позначає, де зображення переходить у суцільне біле, яке займає решту кадру." }
+    draw: [{ line: [0.69, 0, 0.69, 1], dash: true }]
+    caption:
+      en: Taken with an Olympus OM-1n on colour film. To the right of the dashed line the film got so much light that no picture is left. Film that lay in the light while the camera was open can look like this. Where on the roll this frame was, and how the light got in, is not recorded.
+      uk: Знято камерою Olympus OM-1n на кольорову плівку. Праворуч від штрихової лінії на плівку потрапило стільки світла, що зображення не лишилося. Так може виглядати плівка, яка лежала на світлі, поки камера була відкрита. На якому місці плівки був цей кадр і звідки взялося світло, не записано.
+  double:
+    kind: photo
+    image: vienna/35-o-product-book
+    caption:
+      en: Two pictures on one piece of film, also from the OM-1n. The OM-1 booklet explains how to do this on purpose, by holding the film still while the lever is wound. How this photo was made is not recorded.
+      uk: Два знімки на одному відрізку плівки, теж з OM-1n. Інструкція до OM-1 пояснює, як зробити це навмисно, утримуючи плівку на місці, поки взводиться важіль. Як зроблено це фото, не записано.
+sources:
+  - { name: "Olympus OM-1, instructions (scan of the maker's booklet): pages 7 to 10, 31 and 32", url: "https://www.cameramanuals.org/olympus_pdf/olympus_om-1.pdf" }
+  - { name: "Olympus O-Product, instructions (scan of the maker's booklet)", url: "https://cameramanuals.org/olympus_pdf/olympus_o_product.pdf" }
+  - { name: "Canon Camera Museum: Sure Shot Sleek / Prima Mini II, loading and rewinding", url: "https://global.canon/en/c-museum/product/film187.html" }
+  - { name: "Kodak E-4050, Portra 400: load and unload in subdued light", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf" }
+  - { name: "135 film, Wikipedia: cassette, leader and rewinding", url: "https://en.wikipedia.org/wiki/135_film" }

@@ -1,0 +1,55 @@
+title: { en: "Inside a camera lens, and what its numbers mean", uk: "Що всередині об’єктива і що означають його цифри" }
+summary:
+  en: A camera lens is a stack of shaped pieces of glass around an adjustable hole. The numbers on it name its view, its widest opening and the filters that fit.
+  uk: Об’єктив складається з кількох лінз і отвору, розмір якого можна змінювати. Цифри на ньому називають його огляд, найбільший отвір і розмір фільтрів, які підійдуть.
+cover: low-sun-on-the-water/02-glass-shadow
+related: [distance-and-focal-length, aperture, lens-traits, filters, close-up, old-lenses-new-camera, what-a-camera-is]
+figures:
+  ring:
+    kind: steps
+    steps:
+      - label: { en: Whole photo, uk: Усе фото }
+        image: low-sun-on-the-water/02-glass-shadow
+        alt: { en: "A table in low sun with a wine glass, a tumbler and a camcorder lying on the left. A box marks the round front of its lens.", uk: "Стіл у низькому сонці, на ньому келих, склянка й відеокамера ліворуч. Рамка позначає круглий передній край її об’єктива." }
+        draw: [{ box: [0.13, 0.215, 0.25, 0.185] }]
+        note: { en: "The box marks the front of a camcorder’s lens.", uk: "Рамка позначає передню частину об’єктива відеокамери." }
+      - label: { en: Focal length, uk: Фокусна відстань }
+        image: "edit:inside-a-lens/front-ring"
+        alt: { en: "The front ring of the lens, enlarged, turned upright and made lighter. A box marks the small lettering 3.0-30 mm on the inner ring.", uk: "Переднє кільце об’єктива, збільшене, повернуте й освітлене. Рамка позначає дрібний напис 3.0-30 mm на внутрішньому кільці." }
+        draw: [{ box: [0.225, 0.325, 0.2, 0.235] }]
+        note: { en: "3.0-30 mm: two numbers, so this lens zooms.", uk: "3.0-30 mm: чисел два, отже, це зум." }
+      - label: { en: Widest opening, uk: Найбільший отвір }
+        image: "edit:inside-a-lens/front-ring"
+        alt: { en: "The same ring. The box is now around the next group of figures, 1:1.8.", uk: "Те саме кільце. Тепер рамка стоїть навколо наступної групи цифр, 1:1.8." }
+        draw: [{ box: [0.41, 0.24, 0.115, 0.105] }]
+        note: { en: "1:1.8 is another way to write the f-number 1.8.", uk: "1:1.8 є іншим записом діафрагмового числа 1,8." }
+      - label: { en: Zoom range, uk: Кратність зуму }
+        image: "edit:inside-a-lens/front-ring"
+        alt: { en: "The same ring. The box is around the words 10x optical zoom at the upper right.", uk: "Те саме кільце. Рамка стоїть навколо слів 10x optical zoom угорі праворуч." }
+        draw: [{ box: [0.55, 0.2, 0.315, 0.125] }]
+        note: { en: "10x: the largest focal length is ten times the smallest, 30 against 3.", uk: "10x: найбільша фокусна відстань у десять разів довша за найменшу, 30 проти 3." }
+    edit: { en: "in the last three steps the front of the lens was cut out, turned by half a circle, made lighter and given more contrast.", uk: "на останніх трьох кроках передню частину об’єктива вирізано, повернуто на пів оберту, освітлено, а контраст посилено." }
+    caption:
+      en: The lettering is tiny and dark in the photo, so it was made lighter to be read. The millimetre numbers are this small because the camcorder’s sensor is small.
+      uk: На фото напис крихітний і темний, тому його освітлено, щоб можна було прочитати. Числа в міліметрах такі малі, бо матриця відеокамери мала.
+  reflection:
+    kind: steps
+    steps:
+      - label: { en: Whole photo, uk: Усе фото }
+        image: rome/16-statue-in-window
+        alt: { en: "A statue in a lit niche behind a window with dark bars. A box marks bluish-white patches across the foot of the niche.", uk: "Статуя в освітленій ніші за вікном із темними перегородками. Рамка позначає блакитно-білі плями внизу ніші." }
+        draw: [{ box: [0.39, 0.61, 0.18, 0.17] }]
+      - label: { en: Reflection, uk: Відбиття }
+        image: "edit:inside-a-lens/window-reflection"
+        alt: { en: "The marked part, enlarged. Blue and white lights and a line of blurred white letters lie over the stone, which still shows through.", uk: "Позначена частина, збільшена. Поверх каменю лежать сині й білі вогні та рядок розмитих білих літер, а сам камінь просвічує." }
+    edit: { en: "the second step is a part of the photo, cut out and enlarged.", uk: "на другому кроці вирізано й збільшено частину фото." }
+    caption:
+      en: Window glass lets the statue through and also sends back some light from the photographer’s side. Bare lens glass does the same at each surface.
+      uk: Віконне скло пропускає зображення статуї і водночас відбиває частину світла з боку фотографа. Непокрите скло лінзи робить те саме на кожній поверхні.
+sources:
+  - { name: "Camera lens, Wikipedia", url: "https://en.wikipedia.org/wiki/Camera_lens" }
+  - { name: "Canon Camera Museum: Prima Mini II", url: "https://global.canon/en/c-museum/product/film187.html" }
+  - { name: "Fujifilm: XF18-55mm lens, specifications", url: "https://www.fujifilm-x.com/global/products/lenses/xf18-55mmf28-4-r-lm-ois/specifications/" }
+  - { name: "Digital Photography School: what the numbers on your lens mean", url: "https://digital-photography-school.com/what-the-numbers-on-your-lens-mean/" }
+  - { name: "ExpertPhotography: numbers and letters on lenses", url: "https://expertphotography.com/what-do-the-numbers-and-letters-on-lenses-mean" }
+  - { name: "Zeiss, V. Blahnik and B. Voelker: About the reduction of reflections for camera lenses", url: "https://lenspire.zeiss.com/photo/app/uploads/2022/02/technical-article-about-the-reduction-of-reflections-for-camera-lenses.pdf" }

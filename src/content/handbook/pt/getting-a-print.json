@@ -1,0 +1,18 @@
+{
+	"_source": "83a1b1435e2b",
+	"title": "Mandar imprimir uma foto",
+	"summary": "O tamanho em que uma foto pode ser impressa depende dos pixels dela e da distância de quem olha. Um laboratório também pode cortar uma faixa estreita das bordas, e uma impressão de teste pequena mostra o resultado antes da grande.",
+	"figures.wing.caption": "Um desenho grande a carvão na parede de uma galeria, visto de longe, com uma pessoa borrada passando na frente. Daqui se vê a imagem inteira. Quem está bem na frente dele pode procurar as linhas mais finas.",
+	"figures.trim.steps.0.label": "Foto inteira",
+	"figures.trim.steps.0.alt": "Um lustre laranja de cúpulas redondas empilhadas, visto de baixo. Uma faixa muito fina de teto separa a cúpula maior da borda de cima da foto.",
+	"figures.trim.steps.0.note": "A cúpula maior termina logo abaixo da borda de cima.",
+	"figures.trim.steps.1.label": "Ampliada em 2%",
+	"figures.trim.steps.1.alt": "O mesmo lustre com uma faixa fina sombreada ao longo das quatro bordas. O limite da faixa sombreada encosta no topo da cúpula maior.",
+	"figures.trim.steps.1.note": "Cerca de 1% se perde de cada lado. A faixa acima do lustre sumiu, e a cúpula encosta na borda.",
+	"figures.trim.steps.2.label": "Espaço de sobra",
+	"figures.trim.steps.2.alt": "O mesmo lustre com uma faixa sombreada mais larga ao longo das bordas. O topo da cúpula maior e a parte de baixo do disco pequeno, o mais baixo, ficam na faixa sombreada.",
+	"figures.trim.steps.2.note": "Um quarto de polegada, cerca de 6 mm, em uma impressão de 4 por 6 polegadas. O topo e a parte de baixo do lustre entram nele.",
+	"figures.trim.caption": "As faixas sombreadas seguem os números de um laboratório, a WHCC. O segundo passo supõe que a foto seja ampliada por igual a partir do centro.",
+	"figures.piece.alt": "Uma rede verde e uma corda vermelha contra um céu cinza. Uma moldura pequena no meio marca um pedaço com o canto da rede, parte da corda e um pouco de nuvem lisa.",
+	"figures.piece.caption": "Se esta foto for impressa com 60 cm de largura, o pedaço marcado enche uma impressão de 10 por 15 cm. Ele contém a malha fina da rede e uma parte lisa da nuvem."
+}

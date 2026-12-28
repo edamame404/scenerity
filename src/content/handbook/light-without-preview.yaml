@@ -1,0 +1,32 @@
+title: { en: Measuring light without a preview, uk: Як виміряти світло без попереднього перегляду }
+summary:
+  en: A film camera shows no picture after the photo. This article explains the light table on a film's data sheet, the needle of an old meter, and a second frame taken to be safe.
+  uk: Плівкова камера не показує знімок одразу. Ця стаття пояснює таблицю світла в технічному описі плівки, стрілку старого експонометра і другий кадр про запас.
+cover: vienna/30-painted-windows
+related: [exposure, metering, exposure-compensation, film-speed, first-roll, old-camera-batteries, choosing-a-film]
+figures:
+  shadows:
+    kind: pair
+    items:
+      - image: cote-d-azur/27-pebbles
+        label: { en: Distinct shadows, uk: Чіткі тіні }
+        note: { en: "The stones throw dark shadows with clear edges.", uk: "Камінці кидають темні тіні з чіткими краями." }
+      - image: vienna/30-painted-windows
+        label: { en: No clear shadows, uk: Без чітких тіней }
+        note: { en: "The branches in front of the wall throw no visible shadow on it.", uk: "Гілки перед стіною не кидають на неї помітної тіні." }
+    caption:
+      en: Two photos on Kodak Portra 400. In Kodak's table for this film, the light on the left fits the line for sun with distinct shadows, and the light on the right fits one of the lines for a cloudy sky or open shade. How the light was measured for these photos is not recorded.
+      uk: Два фото на плівці Kodak Portra 400. У таблиці Kodak для цієї плівки світло ліворуч відповідає рядку про сонце з чіткими тінями. Праворуч воно відповідає одному з рядків про хмарне небо або відкриту тінь. Як вимірювали світло для цих фото, не записано.
+  bright-centre:
+    kind: photo
+    image: cote-d-azur/29-water-through-stone
+    draw: [{ point: [0.5, 0.5] }]
+    caption:
+      en: The middle of this photo lies on bright water, with darker stone around it. A meter that gives the centre the most weight counts mainly the water here. Pointed at the stone, it would ask for more light.
+      uk: Середина цього фото припадає на яскраву воду, а камінь довкола темніший. Експонометр, для якого центр важить найбільше, зважатиме тут переважно на воду. Якщо навести його на камінь, він попросить більше світла.
+sources:
+  - { name: "Kodak Alaris, January 2025: Portra 400 data sheet E-4050", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf" }
+  - { name: "Kodak Alaris, August 2018: Ektachrome E100 data sheet E-4000", url: "https://cdn.shopify.com/s/files/1/0339/5113/files/e4000_ektachrome_100.pdf" }
+  - { name: "Kodak Alaris, June 2023: Gold 200 data sheet E-7022", url: "https://www.kodakprofessional.com/sites/default/files/wysiwyg/pro/resources/E7022%20Gold%20tech%20sheet.pdf" }
+  - { name: "Kodak Alaris, February 2016: T-MAX 400 data sheet F-4043", url: "https://kodakprofessional.com/sites/default/files/wysiwyg/pro/resources/f4043_TMax_400.pdf" }
+  - { name: "Olympus OM-1 manual, scan: the meter and light from behind", url: "https://www.cameramanuals.org/olympus_pdf/olympus_om-1.pdf" }

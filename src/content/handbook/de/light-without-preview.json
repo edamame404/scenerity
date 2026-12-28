@@ -1,0 +1,11 @@
+{
+	"_source": "8551e49d717c",
+	"title": "Licht messen ohne Vorschau",
+	"summary": "Eine Filmkamera zeigt nach der Aufnahme kein Bild. Dieser Artikel erklärt die Lichttabelle auf dem Datenblatt eines Films, die Nadel eines alten Belichtungsmessers und ein zweites Bild zur Sicherheit.",
+	"figures.shadows.items.0.label": "Deutliche Schatten",
+	"figures.shadows.items.0.note": "Die Steine werfen dunkle Schatten mit klaren Kanten.",
+	"figures.shadows.items.1.label": "Keine klaren Schatten",
+	"figures.shadows.items.1.note": "Die Zweige vor der Wand werfen keinen sichtbaren Schatten auf sie.",
+	"figures.shadows.caption": "Zwei Fotos auf Kodak Portra 400. In Kodaks Tabelle für diesen Film passt das Licht links zur Zeile für Sonne mit deutlichen Schatten und das Licht rechts zu einer der Zeilen für bewölkten Himmel oder offenen Schatten. Wie das Licht für diese Fotos gemessen wurde, ist nicht vermerkt.",
+	"figures.bright-centre.caption": "Die Mitte dieses Fotos liegt auf hellem Wasser, ringsum ist dunklerer Stein. Ein Belichtungsmesser, der der Mitte das größte Gewicht gibt, zählt hier vor allem das Wasser. Auf den Stein gerichtet, würde er mehr Licht verlangen."
+}

@@ -1,0 +1,51 @@
+title: { en: Getting a print made, uk: Як замовити друк фото }
+summary:
+  en: How large a photo can be printed depends on its pixels and on how close people stand. A lab may also cut a narrow strip from the edges, and a small test print shows the result before the large one.
+  uk: Наскільки великим можна надрукувати фото, залежить від його пікселів і від того, як близько стоятимуть люди. Лабораторія може також зрізати вузьку смугу по краях, а малий пробний відбиток покаже результат ще до великого.
+cover: vienna/19-swan-wing
+related: [screen-and-print, kinds-of-print, export, aspect-ratio, edges, sharpening, how-long-prints-last]
+figures:
+  wing:
+    kind: photo
+    image: vienna/19-swan-wing
+    caption:
+      en: A large charcoal drawing on a gallery wall, seen from a distance, with a blurred person passing in front. From here a viewer takes in the whole picture. Someone standing right in front of it can look for the finest lines.
+      uk: Великий малюнок вугіллям на стіні галереї, знятий здалеку, перед ним проходить розмита постать. Звідси глядач бачить усе зображення. Той, хто стоїть просто перед ним, може роздивлятися найтонші лінії.
+  trim:
+    kind: steps
+    steps:
+      - label: { en: Whole photo, uk: Усе фото }
+        image: barcelona/03-orange-lamp
+        alt: { en: "An orange lamp of stacked round shades, seen from below. A very thin strip of ceiling separates the largest shade from the upper edge of the photo.", uk: "Помаранчева лампа з кількох круглих абажурів, вид знизу. Найбільший абажур відділяє від верхнього краю фото дуже тонка смужка стелі." }
+        note: { en: "The largest shade ends just below the upper edge.", uk: "Найбільший абажур закінчується одразу під верхнім краєм." }
+      - label: { en: Enlarged by 2 percent, uk: Збільшено на 2 відсотки }
+        image: barcelona/03-orange-lamp
+        alt: { en: "The same lamp with a thin strip shaded along all four edges. The border of the shaded strip touches the top of the largest shade.", uk: "Та сама лампа, вздовж усіх чотирьох країв затемнено тонку смугу. Межа затемненої смуги торкається верху найбільшого абажура." }
+        draw: [{ window: [0.0098, 0.0098, 0.9804, 0.9804] }]
+        note: { en: "About 1 percent goes on each side. The strip above the lamp is gone, and the shade touches the edge.", uk: "З кожного боку зникає близько 1 відсотка. Смужки над лампою вже немає, і абажур торкається краю." }
+      - label: { en: Room to spare, uk: Із запасом }
+        image: barcelona/03-orange-lamp
+        alt: { en: "The same lamp with a wider strip shaded along the edges. The top of the largest shade and the bottom of the small lowest disc lie in the shaded strip.", uk: "Та сама лампа, вздовж країв затемнено ширшу смугу. Верх найбільшого абажура і низ малого нижнього диска лежать у затемненій смузі." }
+        draw: [{ window: [0.0417, 0.0625, 0.9166, 0.875] }]
+        note: { en: "A quarter of an inch, about 6 mm, on a print of 4 by 6 inches. The top and the bottom of the lamp reach into it.", uk: "Чверть дюйма, близько 6 мм, на відбитку 4 на 6 дюймів. Верх і низ лампи заходять у цю смугу." }
+    caption:
+      en: The shaded strips follow the numbers of one lab, WHCC. The second step assumes that the photo is enlarged evenly from its centre.
+      uk: Затемнені смуги відповідають числам однієї лабораторії, WHCC. На другому кроці припущено, що фото збільшують рівномірно від центру.
+  piece:
+    kind: photo
+    image: geneva/27-net-and-rope
+    alt: { en: "A green net and a red rope against a grey sky. A small frame in the middle marks a piece with the corner of the net, part of the rope and some plain cloud.", uk: "Зелена сітка й червона мотузка на тлі сірого неба. Невелика рамка посередині позначає шматок із кутом сітки, частиною мотузки та рівною хмарою." }
+    draw: [{ box: [0.42, 0.4, 0.25, 0.25] }]
+    caption:
+      en: If this photo is printed 60 cm wide, the marked piece fills a print of 10 by 15 cm. It holds the fine mesh of the net and a plain part of the cloud.
+      uk: Якщо надрукувати це фото завширшки 60 см, позначений шматок займе відбиток 10 на 15 см. На ньому є дрібні вічка сітки й рівна частина хмари.
+sources:
+  - { name: "WhiteWall: image quality for printing (300 and 200 pixels per inch)", url: "https://www.whitewall.com/us/magazine/guides/digital-image/image-quality-requirements-for-printing" }
+  - { name: "WhiteWall: preparing images (enlarging, test prints)", url: "https://www.whitewall.com/us/magazine/guides/digital-image/image-optimizations" }
+  - { name: "Pro Lab: file resolution and file types", url: "https://prolab.helpkit.so/design--editing-help/7NLx2KPdNGGEV6vqCjvyM4/file-resolution--quality-requirements-dpi-pixels--print-quality/7NLx2KPdNLtcCGPBH2Mcpz" }
+  - { name: "WHCC: print guidelines (edges and trimming)", url: "https://www.whcc.com/help/file-prep/print-guidelines/" }
+  - { name: "FinerWorks: borderless prints", url: "https://support.finerworks.com/help-my-prints/3-important-tips-for-borderless-prints-and-cards/" }
+  - { name: "SLR Lounge: how much resolution is needed, worked out from eyesight", url: "https://www.slrlounge.com/how-much-resolution-do-you-really-need/" }
+  - { name: "Adobe forum: users on 300 pixels per inch and printing presses", url: "https://community.adobe.com/t5/indesign-discussions/300-dpi-ppi-standard-and-resampling/m-p/15086626" }
+  - { name: "Ctein 2010: a home test of print sharpness, with a reader's test of 14 people in the comments", url: "https://ctein.com/TOP_Archives/Blog%20120%20-%20How%20Sharp%20Is%20Your%20Printer%3f%20How%20Sharp%20Are%20Your%20Eyes%3f/The%20Online%20Photographer%20How%20Sharp%20Is%20Your%20Printer%20How%20Sharp%20Are%20Your%20Eyes%20.html" }
+  - { name: "Ashraf, Chapiro and Mantiuk 2025: the resolution limit of the eye, 18 people (project page)", url: "https://www.cl.cam.ac.uk/research/rainbow/projects/resolution_limit/" }

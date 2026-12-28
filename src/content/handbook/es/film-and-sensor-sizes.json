@@ -1,0 +1,18 @@
+{
+	"_source": "d5ff5fdff64b",
+	"title": "Tamaños de película y de sensor",
+	"summary": "Qué significan 35 mm, formato medio, fotograma completo y APS-C, y por qué un negativo más grande muestra menos grano en una copia del mismo tamaño.",
+	"figures.sensor.alt": "Los pisos superiores del muro del Coliseo, de ladrillo y piedra clara, bajo un cielo azul. Un recuadro en el centro abarca unos dos tercios del ancho y de la altura. Deja fuera casi todo el cielo de la izquierda y los arcos de la parte de abajo.",
+	"figures.sensor.caption": "Hecha en película de 35 mm con un objetivo de 50 mm. El recuadro está calculado. Muestra lo que abarcaría un sensor APS-C de 23,5 por 15,6 mm con el mismo objetivo desde el mismo sitio, si la foto publicada es el fotograma entero.",
+	"figures.enlarged.steps.0.label": "Fotograma entero",
+	"figures.enlarged.steps.0.note": "36 por 24 mm de película.",
+	"figures.enlarged.steps.0.alt": "Un farol negro con adornos dorados junto a una columna clara, con un edificio detrás, contra un cielo azul con nubes finas. El cielo parece casi liso.",
+	"figures.enlarged.steps.1.label": "La mitad del ancho",
+	"figures.enlarged.steps.1.note": "18 por 12 mm.",
+	"figures.enlarged.steps.1.alt": "La mayor parte del farol, una franja del edificio y el cielo a la derecha, al doble de tamaño. En el cielo se ven motas finas.",
+	"figures.enlarged.steps.2.label": "Un cuarto del ancho",
+	"figures.enlarged.steps.2.note": "9 por 6 mm.",
+	"figures.enlarged.steps.2.alt": "El borde derecho del farol y el cielo, cuatro veces más grandes. Las motas cubren el cielo y el cristal, y los bordes son menos nítidos.",
+	"figures.enlarged.edit": "se recortaron trozos y se muestran más grandes.",
+	"figures.enlarged.caption": "Una foto en Kodak Portra 800. Cuanta menos película se reparte en la misma imagen, más grande se ve cada mota. Los milímetros dan por supuesto que la foto publicada es el fotograma entero. El escaneo también influye en el aspecto de las motas."
+}

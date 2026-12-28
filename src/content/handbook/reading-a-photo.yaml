@@ -1,0 +1,48 @@
+title: { en: Reading a photo, uk: Як читати фото }
+summary:
+  en: Three questions for any photo. What is in it, what may it mean, and who made it and for whom? One picture shows how the answers change.
+  uk: Три запитання до будь-якого фото. Що на ньому є, що це може означати, хто і для кого його зробив? На одному знімку видно, як змінюються відповіді.
+cover: vienna/33-drivers
+related: [making-a-series, subject-and-attention, cropping, photo-data, edges, groups]
+figures:
+  look:
+    kind: steps
+    steps:
+      - label: { en: First look, uk: Перший погляд }
+        image: vienna/33-drivers
+        alt: { en: "The whole photo: a red truck with a pale canvas cover, standing in front of buildings under a cloudy sky.", uk: "Ціле фото: червона вантажівка зі світлим тентом стоїть перед будинками під хмарним небом." }
+        note: { en: "A red truck takes up most of the frame. Bare branches and a cloudy sky are above it.", uk: "Червона вантажівка займає більшу частину кадру. Над нею голі гілки й хмарне небо." }
+      - label: { en: Closer, uk: Ближче }
+        image: edit:reading-a-photo/windscreen
+        alt: { en: "The same photo cropped to the windscreen. A teddy bear with a pale blue bow sits on the left, a small pale soft toy on the right, and a string of beads with a cross and a small tree-shaped tag hang between them.", uk: "Те саме фото, обрізане до лобового скла. Ліворуч сидить плюшевий ведмедик із блідо-блакитним бантом, праворуч мала світла м’яка іграшка, а між ними висять нитка намистин із хрестиком і маленька пласка ялинка." }
+        note: { en: "Two soft toys sit behind the glass. A string of beads with a cross hangs between them. No driver can be seen.", uk: "За склом сидять дві м’які іграшки. Між ними висить нитка намистин із хрестиком. Водія не видно." }
+      - label: { en: With its title, uk: Із назвою }
+        image: vienna/33-drivers
+        draw: [{ box: [0.266, 0.578, 0.08, 0.129] }, { box: [0.505, 0.645, 0.058, 0.075] }]
+        alt: { en: "The whole photo again, with a box drawn around each of the two soft toys behind the windscreen.", uk: "Знову ціле фото, навколо кожної з двох м’яких іграшок за лобовим склом намальовано рамку." }
+        note: { en: "The title is Drivers. It can be read as pointing to the two toys, as if the job were theirs.", uk: "Фото називається «Водії». Можна прочитати це так, ніби назва вказує на дві іграшки й вони тут за водіїв." }
+    edit: { en: "in the second step the photo is cropped to the windscreen.", uk: "на другому кроці фото обрізано до лобового скла." }
+    caption:
+      en: One photo looked at three times. The picture stays the same in the first and the last step, and the title is added.
+      uk: Одне фото, на яке подивилися тричі. На першому й останньому кроці знімок той самий, додалася лише назва.
+  company:
+    kind: pair
+    items:
+      - image: occupied-childhood/06-red-truck
+        label: { en: The truck, uk: Вантажівка }
+        alt: { en: "The red truck with the pale canvas cover. A teddy bear and a small pale soft toy sit behind its windscreen.", uk: "Червона вантажівка зі світлим тентом. За її лобовим склом сидять плюшевий ведмедик і мала світла м’яка іграшка." }
+        note: { en: "Among photos of a city, it can be read as a small joke in the street.", uk: "Серед фото міста її можна прочитати як маленький вуличний жарт." }
+      - image: occupied-childhood/05-bears
+        label: { en: From the series, uk: Із серії }
+        alt: { en: "Three large teddy bears, two pale and one pink, hanging behind the glass of prize machines with pink neon light.", uk: "Троє великих плюшевих ведмедів, двоє світлих і один рожевий, висять за склом призових автоматів із рожевим неоновим світлом." }
+        note: { en: "Large teddy bears hang behind the glass of prize machines.", uk: "Великі плюшеві ведмеді висять за склом призових автоматів." }
+    caption:
+      en: The truck is in two albums on this site. One shows Vienna. The other is a series about a childhood that war has put out of reach, and there it is shown with other soft toys behind glass.
+      uk: Вантажівка є у двох альбомах цього сайту. Один показує Відень. Другий є серією про дитинство, яке війна зробила недосяжним, і там її показано разом з іншими м’якими іграшками за склом.
+sources:
+  - { name: "Getty Museum: lesson on describing, reflecting and analysing photographs", url: "https://www.getty.edu/education/teachers/classroom_resources/curricula/exploring_photographs/lesson01.html" }
+  - { name: "Library of Congress: questions for photographs and prints (copy on the National Park Service site)", url: "https://www.nps.gov/common/uploads/teachers/lessonplans/Analyzing_Photographs_and_Prints.pdf" }
+  - { name: "US National Archives: worksheet for a photograph", url: "https://www.archives.gov/education/lessons/worksheets/photo.html" }
+  - { name: "Barrett 1986: a theory of interpreting photographs", url: "https://monoskop.org/images/9/9f/Barrett_A_Theoretical_Construct_for_Interpreting_Photographs_1986.pdf" }
+  - { name: "Thömmes and Hübner: the effect of titles on photographs, 62 people", url: "https://www.cogpsych.uni-konstanz.de/pdf/Thomes&Hubner_2014.pdf" }
+  - { name: "Davies and others, 2017: descriptions before paintings and eye movements, 42 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7141085/" }

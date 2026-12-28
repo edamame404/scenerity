@@ -1,0 +1,18 @@
+{
+	"_source": "c0555a1e91c6",
+	"title": "Appareils photo gadgets : comment ils sont construits, vendus et faits maison",
+	"summary": "Ce que contient un petit appareil numérique, quels modèles ludiques sont vendus aujourd’hui, ce que les gens construisent eux-mêmes, et comment une imprimante à tickets dessine une photo avec des points noirs.",
+	"figures.booth.alt": "Une cabine photo jaune couverte de bandes de photos imprimées. Un petit cadre marque l’objectif rond et noir au milieu, un cadre plus grand l’écran sombre en dessous.",
+	"figures.booth.caption": "Une cabine photo à Barcelone montre deux de ces éléments dans un grand boîtier. Le petit cadre marque l’objectif et le grand l’écran, qui propose l’impression. On ne sait pas comment cette cabine imprime.",
+	"figures.dots.steps.0.label": "Gris",
+	"figures.dots.steps.0.alt": "Un chien blanc à taches sombres sur du gravier au soleil, en gris continus du clair au sombre.",
+	"figures.dots.steps.0.note": "Recadrée, sinon identique à la version publiée.",
+	"figures.dots.steps.1.label": "Une seule limite",
+	"figures.dots.steps.1.alt": "Le même chien en noir et blanc purs. L’ombre est une seule forme noire pleine, et le pelage clair du chien n’a aucune nuance.",
+	"figures.dots.steps.1.note": "Tout ce qui est plus sombre que le milieu est noir, le reste est blanc.",
+	"figures.dots.steps.2.label": "Points",
+	"figures.dots.steps.2.alt": "Le même chien fait de petits points noirs. Ils se serrent dans l’ombre et s’écartent sur le gravier, qui paraît gris.",
+	"figures.dots.steps.2.note": "Beaucoup de points paraissent sombres, peu de points paraissent clairs.",
+	"figures.dots.edit": "photo recadrée, puis transformée en noir et blanc purs, une fois avec une seule limite et une fois avec des points placés au hasard.",
+	"figures.dots.caption": "Une imitation de points imprimés, faite par ordinateur. Aucune imprimante thermique n’a été utilisée, et une vraie place ses points en rangées nettes."
+}

@@ -1,0 +1,43 @@
+title: { en: A short history of photography, uk: Коротка історія фотографії }
+summary:
+  en: From a metal plate that needed days of sun to a camera inside a phone. What each step let people do, when things were first shown and when they were first sold.
+  uk: Від металевої пластини, якій були потрібні дні сонця, до камери в телефоні. Що дав людям кожен крок, коли речі вперше показали і коли вперше продали.
+cover: tuscany/03-window-to-valley
+related: [what-a-camera-is, how-film-works, how-a-sensor-works, pinhole-camera, film-and-digital, black-and-white]
+figures:
+  window:
+    kind: photo
+    image: tuscany/03-window-to-valley
+    caption:
+      en: A view from a window on black and white film, from 2026. Niépce's plate of 1827 also shows what could be seen from a window, a yard with outbuildings and trees.
+      uk: Вид з вікна на чорно-білій плівці, 2026 рік. На пластині Ньєпса 1827 року теж видно те, що було за вікном, двір із будівлями й деревами.
+  garden:
+    kind: steps
+    steps:
+      - label: { en: Without colour, uk: Без кольору }
+        image: edit:short-history/garden-grey
+        alt: { en: "A villa at the end of a garden path with a fountain, all in shades of grey. The red flower beds are as dark as the leaves beside them, and the white flowers stand out.", uk: "Вілла в кінці садової доріжки з фонтаном, усе у відтінках сірого. Червоні клумби такі самі темні, як листя поруч, а білі квіти виділяються." }
+        note: { en: "The daguerreotype and the calotype did not record the colours of the scene.", uk: "Дагеротип і калотип не передавали кольорів сцени." }
+      - label: { en: As published, uk: Як на сайті }
+        image: cote-d-azur/26-villa-garden
+        alt: { en: "The same view in colour. The villa is pale pink, the flower beds are red, pink and white, and the hill is blue-green.", uk: "Той самий вид у кольорі. Вілла блідо-рожева, клумби червоні, рожеві й білі, а пагорб синьо-зелений." }
+        note: { en: "Present-day colour film.", uk: "Сучасна кольорова плівка." }
+    edit: { en: "the colour was removed.", uk: "прибрано колір." }
+    caption:
+      en: One photo on colour film, with and without its colour. The grey version only stands for a picture without colour. It does not imitate the look of an early process.
+      uk: Одне фото на кольоровій плівці, з кольором і без нього. Сіра версія лише показує зображення без кольору. Вигляду ранніх способів вона не імітує.
+sources:
+  - { name: "Harry Ransom Center: the Niépce Heliograph", url: "https://www.hrc.utexas.edu/niepce-heliograph/" }
+  - { name: "Victoria and Albert Museum: photographic processes", url: "https://www.vam.ac.uk/articles/photographic-processes/" }
+  - { name: "Victoria and Albert Museum: colour photography", url: "https://www.vam.ac.uk/articles/colour-photography" }
+  - { name: "Collodion process, Wikipedia", url: "https://en.wikipedia.org/wiki/Collodion_process" }
+  - { name: "Kodak: George Eastman history", url: "https://www.kodak.com/en/company/page/george-eastman-history/" }
+  - { name: "National Science and Media Museum: B is for Brownie", url: "https://blog.scienceandmediamuseum.org.uk/a-z-photography-collection-b-is-for-brownie/" }
+  - { name: "Leica: the history of the Leica I", url: "https://leica-camera.com/en-int/photography/100-years/the-history-of-the-leica-I" }
+  - { name: "Harvard Business School, Baker Library: Polaroid, impact of the new medium", url: "https://www.library.hbs.edu/hc/polaroid/taking-the-product-to-market/impact-of-the-new-medium" }
+  - { name: "IEEE Spectrum: the first digital camera was the size of a toaster", url: "https://spectrum.ieee.org/first-digital-camera-history" }
+  - { name: "Digital Camera Museum: list of world's firsts", url: "https://www.digitalkameramuseum.de/en/worlds-firsts" }
+  - { name: "Digital camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Digital_camera" }
+  - { name: "Science Museum Group: Kyocera Visualphone VP210", url: "https://collection.sciencemuseumgroup.org.uk/objects/co8710801/kyocera-visualphone-vp210-mobile-video-phone-mobile-telephone" }
+  - { name: "J-SH04, Wikipedia", url: "https://en.wikipedia.org/wiki/J-SH04" }
+  - { name: "Timeline of photography technology, Wikipedia", url: "https://en.wikipedia.org/wiki/Timeline_of_photography_technology" }
