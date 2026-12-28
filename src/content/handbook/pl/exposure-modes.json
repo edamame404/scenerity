@@ -1,0 +1,11 @@
+{
+	"_source": "190ba04b77bd",
+	"title": "Tryby ekspozycji: kto co wybiera",
+	"summary": "W trybach automatycznych aparat wybiera część ustawień albo wszystkie. W trybie ręcznym wybierasz je ty, a światło może się zmieniać, choć one pozostają takie same.",
+	"figures.auto.items.0.label": "Program",
+	"figures.auto.items.0.note": "Aparat wybrał otwór i czas.",
+	"figures.auto.items.1.label": "Najpierw przysłona",
+	"figures.auto.items.1.note": "Otwór ustawiono ręcznie, czas wybrał aparat.",
+	"figures.auto.caption": "Tryb jest zapisany w obu plikach. Bez tego zapisu z samych zdjęć nie dałoby się go odczytać.",
+	"figures.manual.caption": "Zapisany jest tryb ręczny. Przy bardzo krótkim czasie ruch ptaków lub ręki trzymającej aparat ma niewiele miejsca, żeby się pokazać. Na tej stronie nie znaleziono zdjęcia z zapisanym trybem preselekcji czasu."
+}

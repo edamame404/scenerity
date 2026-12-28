@@ -3,14 +3,16 @@
 // Everything has a sensible still state without scripts; src/lib/handbook-figures.ts adds the moving parts.
 import Pic from './Pic.astro';
 import { getEntry, type CollectionEntry } from 'astro:content';
-import { langOf, href } from '../../i18n';
+import { langOf, langInfo, href } from '../../i18n';
 import { albumWords, photoWords } from '../../album-words';
 import { orderPhotos, photoMeta } from '../../lib';
-import { hbLang, hbWords, picture, settingsOf, type Shape } from '../../lib/handbook';
+import { hbWords, picture, settingsOf, type Said, type Shape } from '../../lib/handbook';
 interface Props { id: string; figure: CollectionEntry<'handbook'>['data']['figures'][string]; eager?: boolean }
 const { id, figure: f, eager = false } = Astro.props;
-const page = langOf(Astro.url.pathname), lang = hbLang(page), W = hbWords(page);
-const shots: { image: string; draw?: Shape[]; label?: { en: string; uk: string } }[] = f.kind === 'pair' ? f.items : f.kind === 'steps' ? f.steps : f.kind === 'compare' ? [f.before, f.after] : [f];
+const lang = langOf(Astro.url.pathname), W = hbWords(lang);
+const [stop, gap] = lang === 'ja' || lang === 'zh' ? ['。', ''] : ['. ', ' '];   // between sentences
+const tag = langInfo(lang).tag;
+const shots: { image: string; draw?: Shape[]; label?: Said }[] = f.kind === 'pair' ? f.items : f.kind === 'steps' ? f.steps : f.kind === 'compare' ? [f.before, f.after] : [f];
 const drawn = shots.some((s) => s.draw?.length);
 const at = 50;   // where the border of a comparison starts, in percent
 const ratio = (ref: string) => { const p = picture(ref); return p.w / p.h; };
@@ -19,9 +21,9 @@ if (f.kind === 'compare' && Math.abs(ratio(f.before.image) - ratio(f.after.image
 const all = await Promise.all([...new Set(shots.map((s) => picture(s.image).photo))].map(async (ref) => {
 	const read = settingsOf(ref), s = read?.aperture ? read : undefined;
 	const mm = lang === 'uk' ? 'мм' : 'mm', sec = lang === 'uk' ? 'с' : 's';
-	const values = s ? [s.aperture, s.shutter && `${s.shutter} ${sec}`, s.iso && `ISO ${s.iso}`, s.focal && `${s.focal} ${mm}${s.focal35 ? ` (${W.eq(s.focal35)})` : ''}`, s.compensation && W.ev(`${s.compensation > 0 ? '+' : '−'}${Math.abs(s.compensation)}`.replace('.', lang === 'uk' ? ',' : '.'))] : [read ? W.noSettings : W.unknown];
+	const values = s ? [s.aperture, s.shutter && `${s.shutter}\u00a0${sec}`, s.iso && `ISO\u00a0${s.iso}`, s.focal && `${Number(s.focal).toLocaleString(tag)}\u00a0${mm}${s.focal35 ? ` (${W.eq.replace('{n}', String(s.focal35))})` : ''}`, s.compensation && W.ev.replace('{v}', `${s.compensation > 0 ? '+' : '−'}${Math.abs(s.compensation).toLocaleString(tag)}`)] : [read ? W.noSettings : W.unknown];
 	// a camera file that is in no album: its settings alone, after the names its versions have in this figure
-	if (ref.startsWith('shot:')) return { url: '', album: '', caption: shots.flatMap((x, i) => (picture(x.image).photo === ref ? [x.label?.[lang] ?? (f.kind === 'compare' ? [W.before, W.after][i] : '')] : [])).filter(Boolean).join(', '), gear: values.filter(Boolean).join(', ') + (read?.raw ? `. ${W.raw}` : '') };
+	if (ref.startsWith('shot:')) return { url: '', album: '', caption: shots.flatMap((x, i) => (picture(x.image).photo === ref ? [x.label?.[lang] ?? (f.kind === 'compare' ? [W.before, W.after][i] : '')] : [])).filter(Boolean).join(', '), gear: values.filter(Boolean).join(', ') + (read?.raw ? stop + W.raw : '') };
 	const [album, file] = ref.split('/');
 	const entry = (await getEntry('series', album))!, p = entry.data.photos.find((x) => x.file === file)!, m = photoMeta(entry.data, p);
 	return {
@@ -59,19 +61,19 @@ const photos = all.filter((p) => p.url || same(p)[0] === p).map((p) => (p.url ? 
 				<span class="hb-tag at-right" aria-hidden="true">{(f.after.label?.[lang]) ?? W.after}</span>
 				<span class="hb-edge" aria-hidden="true"></span>
 			</div>
-			<label class="hb-range"><span>{f.before.label?.[lang] ?? W.before} / {f.after.label?.[lang] ?? W.after}</span><input type="range" min="0" max="100" step="1" value={at} aria-label={`${W.slide}: ${f.before.label?.[lang] ?? W.before}, ${f.after.label?.[lang] ?? W.after}`} data-say={W.shown(-1)} /></label>
+			<label class="hb-range"><span>{f.before.label?.[lang] ?? W.before} / {f.after.label?.[lang] ?? W.after}</span><input type="range" min="0" max="100" step="1" value={at} aria-label={`${W.slide}: ${f.before.label?.[lang] ?? W.before}, ${f.after.label?.[lang] ?? W.after}`} data-say={W.shown} /></label>
 		</>
 	)}
 	{f.kind === 'turn' && (
 		<>
 			<div class="hb-turn"><Pic image={f.image} alt={f.alt} draw={f.draw} eager={eager} /></div>
-			<div class="hb-range"><label><span>{W.angle}</span><input type="range" min={-f.max} max={f.max} step="0.5" value="0" data-say={W.deg('{a}', '{k}')} /></label><output>{W.deg('0', '100')}</output><button type="button" class="hb-chip">{W.reset}</button></div>
+			<div class="hb-range"><label><span>{W.angle}</span><input type="range" min={-f.max} max={f.max} step="0.5" value="0" data-say={W.deg} /></label><output>{W.deg.replace('{a}', '0').replace('{k}', '100')}</output><button type="button" class="hb-chip">{W.reset}</button></div>
 		</>
 	)}
 	{drawn && <label class="hb-lines"><input type="checkbox" checked />{W.lines}</label>}
 	<figcaption>
 		<p>{f.caption[lang]}</p>
-		{(f.edit || drawn) && <p class="hb-made">{f.edit && `${W.edited} ${f.edit[lang]}`}{f.edit && drawn && ' '}{drawn && W.drawn}</p>}
-		{photos.map((p) => <p class="hb-meta">{p.url ? <><a href={p.url}>{p.caption}</a>. </> : photos.length > 1 && p.caption && `${p.caption}: `}{p.gear}.</p>)}
+		{(f.edit || drawn) && <p class="hb-made">{f.edit && `${W.edited}${gap}${f.edit[lang]}`}{f.edit && drawn && gap}{drawn && W.drawn}</p>}
+		{photos.map((p) => <p class="hb-meta">{p.url ? <><a href={p.url}>{p.caption}</a>{stop}</> : photos.length > 1 && p.caption && `${p.caption}: `}{p.gear}{stop.trim()}</p>)}
 	</figcaption>
 </figure>

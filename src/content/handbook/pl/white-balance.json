@@ -1,0 +1,16 @@
+{
+	"_source": "872a6bdc3be5",
+	"title": "Balans bieli",
+	"summary": "Światło lampy, słońca i cienia ma różne kolory. Balans bieli mówi aparatowi, które z nich traktować jako białe.",
+	"figures.house.steps.0.label": "Jak zapisał aparat",
+	"figures.house.steps.0.alt": "Górna część jasnego domu z kominem pod pochmurnym niebem. Ściana jest prawie szara, a niebo niemal białe.",
+	"figures.house.steps.0.note": "Balans bieli zapisany przez aparat. Ściana jest prawie szara.",
+	"figures.house.steps.1.label": "Cieplej",
+	"figures.house.steps.1.alt": "Ten sam dom w cieplejszych kolorach. Ściana jest beżowa, a niebo kremowe.",
+	"figures.house.steps.1.note": "Balans bieli 8500 K. Ściana robi się beżowa, a niebo kremowe.",
+	"figures.house.steps.2.label": "Chłodniej",
+	"figures.house.steps.2.alt": "Ten sam dom w chłodniejszych kolorach. Ściana i niebo są niebieskie, a nasady komina nadal pomarańczowe.",
+	"figures.house.steps.2.note": "Balans bieli 4000 K. Ściana i niebo robią się niebieskie. Nasady komina pozostają pomarańczowe.",
+	"figures.house.caption": "Jeden plik RAW wywołany trzy razy. Różni się tylko balans bieli, a wszystkie kolory przesuwają się razem, zarówno niebo, jak i ściana. Użyto tu kolorów samego programu, więc JPEG z aparatu wyglądałby inaczej.",
+	"figures.lamp.caption": "To zdjęcie wypełnia kolor pomarańczowy. Z samego obrazu nie da się odczytać, ile go pochodzi od żarówki, kloszy, sufitu, a ile z obróbki zdjęcia."
+}

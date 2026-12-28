@@ -1,0 +1,21 @@
+{
+	"title": "Plusieurs sortes de lumière à la fois",
+	"summary": "Une lampe et une fenêtre sur la même photo ont deux couleurs de lumière. Un seul réglage de la balance des blancs peut convenir à l’une d’elles, ou se situer quelque part entre les deux.",
+	"figures.door.caption": "Deux points sur une même porte de placard claire. Celui du haut, proche des bandes lumineuses du plafond, est nettement plus jaune. Celui du bas est proche du gris, avec un peu de vert. On n’a pas noté quelles lampes étaient allumées, et une partie du jaune peut être de la lumière renvoyée par le plafond en bois.",
+	"figures.choice.steps.0.label": "Version publiée",
+	"figures.choice.steps.0.alt": "Une cuisine avec un long plan de travail blanc, deux vases blancs et des bandes lumineuses au plafond. Le haut de la grande porte de placard, à gauche, est jaunâtre, et sa partie basse est plus grise.",
+	"figures.choice.steps.0.note": "Le haut de la porte est jaunâtre, et le plan de travail est presque neutre.",
+	"figures.choice.steps.1.label": "Réglée pour le haut",
+	"figures.choice.steps.1.alt": "La même cuisine, plus bleue. Le haut de la porte de placard est maintenant gris, tandis que sa partie basse, le plan de travail et les vases paraissent bleus.",
+	"figures.choice.steps.1.note": "Le haut de la porte est gris. La partie basse, le plan de travail et les vases deviennent bleus.",
+	"figures.choice.steps.2.label": "Entre les deux",
+	"figures.choice.steps.2.alt": "La même cuisine avec un réglage situé entre les deux autres. Le haut de la porte de placard est légèrement jaune, et sa partie basse légèrement bleue.",
+	"figures.choice.steps.2.note": "Le haut reste un peu jaune, et la partie basse est un peu bleue.",
+	"figures.choice.steps.3.label": "Réglée pour le bas",
+	"figures.choice.steps.3.alt": "La même cuisine, légèrement plus rose que la photo publiée. La partie basse de la porte de placard est grise, et le haut est jaunâtre.",
+	"figures.choice.steps.3.note": "La partie basse est proche du gris. Le haut est jaunâtre, et le plan de travail tire vers le rose.",
+	"figures.choice.edit": "un seul changement de couleur, du bleu à l’orange et du vert au rose, appliqué chaque fois à toute la photo.",
+	"figures.choice.caption": "Une imitation de trois réglages de la balance des blancs, faite à partir de la photo terminée. Un appareil photo ou un fichier RAW donnerait des couleurs un peu différentes.",
+	"figures.barrier.caption": "Le même capot clair en deux points. Celui du haut est bleuté. Celui du bas, à côté de la lumière rouge, est rose.",
+	"_source": "383352ae3b04"
+}

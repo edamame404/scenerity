@@ -1,0 +1,13 @@
+{
+	"_source": "cc27c1bd59b9",
+	"title": "Lo que recuerda el archivo",
+	"summary": "Una foto puede llevar consigo su velocidad de obturación, abertura, sensibilidad ISO, fecha y lugar. Los datos muestran cómo se hizo, y el lugar puede ser algo que quieras mantener en privado.",
+	"figures.lunch.items.0.label": "Velocidad de obturación rápida",
+	"figures.lunch.items.1.label": "Velocidad de obturación más lenta",
+	"figures.lunch.caption": "Compara los datos que hay debajo de las dos fotos. La distancia focal y la abertura son las mismas. El tiempo de exposición de la primera es unas 300 veces más corto, y su sensibilidad ISO es 8 veces más alta.",
+	"figures.kept.items.0.label": "Quedan algunos datos",
+	"figures.kept.items.0.note": "Están la velocidad de obturación, la abertura y la sensibilidad ISO. Los datos propios del fabricante han desaparecido.",
+	"figures.kept.items.1.label": "No quedan datos de la cámara",
+	"figures.kept.items.1.note": "El archivo contiene la imagen, sin ningún ajuste de la cámara.",
+	"figures.kept.caption": "Dos fotos del mismo modelo de cámara. Los archivos leídos para este artículo tienen menos píxeles de los que registra esta cámara y les faltan datos, así que probablemente se guardaron de nuevo después de hacer la foto. No conservaron lo mismo."
+}

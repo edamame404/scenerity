@@ -1,0 +1,16 @@
+{
+	"_source": "5f1859b67421",
+	"title": "ISO感度とノイズ",
+	"summary": "ISO感度は、光を増やさずに写真を明るくします。高くすると、ふつうは細かいざらつき（ノイズ）が目立つようになり、明るい部分の余裕が減ります。",
+	"figures.park.items.0.label": "低いISO感度",
+	"figures.park.items.1.label": "2倍のISO感度",
+	"figures.park.caption": "同じ公園を、数秒の間をおいて、同じ時間と同じ絞りで撮りました。変えたのはISO感度だけで、差は1段です。2枚目のほうが明るくなっています。カメラの位置と向きも少し動きました。この差ではノイズの違いは見えにくく、カメラが両方の写真に弱い粒状感の効果も加えています。",
+	"figures.noise.steps.0.label": "掲載時のまま",
+	"figures.noise.steps.0.alt": "灰色の曇り空を背に、黄色い標識の上にいるカモメ。",
+	"figures.noise.steps.1.label": "少しのノイズ",
+	"figures.noise.steps.1.alt": "同じカモメに細かいノイズを加えたもの。主に空で目立つ。",
+	"figures.noise.steps.2.label": "多くのノイズ",
+	"figures.noise.steps.2.alt": "同じカモメに強いノイズを加えたもの。空は砂のようにざらつき、標識の小さな模様は見えにくい。",
+	"figures.noise.edit": "写真全体に、不規則な細かい点を均等に加えました。",
+	"figures.noise.caption": "ノイズをまねたものです。実際のノイズにはむらがあり、暗い部分で目立ちやすく、色のついた点が混じることもあります。"
+}

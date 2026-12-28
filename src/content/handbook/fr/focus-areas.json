@@ -1,0 +1,20 @@
+{
+	"_source": "2c8a3b1ceac4",
+	"title": "Où l’appareil fait la mise au point",
+	"summary": "Un petit point vous laisse le contrôle et demande de bien viser. Une zone large est rapide et laisse l’appareil choisir sur quoi faire la mise au point.",
+	"figures.swan.steps.0.label": "Point",
+	"figures.swan.steps.0.alt": "Un cygne blanc sur une eau sombre, près d’une passerelle grillagée. Un petit cadre est dessiné autour de la tête du cygne.",
+	"figures.swan.steps.0.note": "La tête et un peu du cou sont à l’intérieur. Un petit écart suffit pour que le cadre tombe sur le mur ou sur l’eau.",
+	"figures.swan.steps.1.label": "Zone",
+	"figures.swan.steps.1.alt": "La même photo avec un cadre moyen qui contient tout le cygne, un peu d’eau et une partie du mur.",
+	"figures.swan.steps.1.note": "L’oiseau tient en entier dans le cadre, avec un peu de mur et d’eau. L’appareil choisit l’endroit à l’intérieur.",
+	"figures.swan.steps.2.label": "Zone large",
+	"figures.swan.steps.2.alt": "La même photo avec un cadre autour de presque toute l’image. Le cygne, le mur, l’eau et le grillage sont tous à l’intérieur.",
+	"figures.swan.steps.2.note": "L’oiseau, le mur et le grillage de la passerelle sont tous des cibles possibles.",
+	"figures.swan.caption": "Trois tailles de zone de mise au point, dessinées pour cet article. Elles ne montrent pas où l’appareil a fait la mise au point quand la photo a été prise.",
+	"figures.slit.caption": "Un bateau au loin entre deux murs proches. Une petite zone sur le bateau laisse les murs en dehors. Une zone sur toute l’image contiendrait le bateau et les murs, et l’appareil devrait choisir.",
+	"figures.steamer.items.0.label": "Point sur le ciel",
+	"figures.steamer.items.1.label": "Point sur le bateau",
+	"figures.steamer.caption": "Deux photos prises à neuf secondes d’intervalle avec les mêmes réglages. L’appareil a enregistré où se trouvait son point AF : sur la première, dans le ciel uni en haut à gauche ; sur la seconde, sur le bateau. La première est entièrement floue. Le cadrage a un peu bougé.",
+	"figures.cat.caption": "Seul le haut d’une tête sombre dépasse du mur, et les yeux se distinguent mal. Les sujets en partie cachés et les sujets sombres figurent tous deux sur la liste, établie par un fabricant, de ce que son appareil peut ne pas détecter."
+}

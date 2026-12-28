@@ -1,0 +1,18 @@
+{
+	"_source": "e6674da15639",
+	"title": "Ruotare e raddrizzare",
+	"summary": "Ruotare una foto rende orizzontale una linea o la inclina di più. Gli angoli vengono tagliati via, e più l’angolo di rotazione è grande, più si perde.",
+	"figures.lake.before.label": "Come sul sito",
+	"figures.lake.after.label": "Ruotata di 1,45°",
+	"figures.lake.after.alt": "Lo stesso lago ruotato di 1,45 gradi in senso antiorario. La linea disegnata lungo la riva lontana a sinistra ora è orizzontale, e ai bordi mancano strisce sottili.",
+	"figures.lake.edit": "ruotata di 1,45 gradi in senso antiorario e ritagliata nello stesso formato.",
+	"figures.lake.caption": "La linea segue il bordo lontano dell’acqua a sinistra. Nella foto pubblicata scende verso destra di circa 1,5 gradi. Dopo la rotazione è orizzontale con uno scarto di meno di 0,1 gradi, e resta circa il 93 per cento dell’immagine.",
+	"figures.columns.edit": "il tuo browser ruota la foto e la ingrandisce quanto basta per non lasciare angoli vuoti.",
+	"figures.columns.caption": "Sposta il cursore e confronta ogni colonna con le linee verticali tratteggiate, che restano ferme. Nella foto pubblicata la colonna di sinistra si scosta dalla verticale di non più di 2 gradi circa, e quella di destra pende verso sinistra di 4-8 gradi. Una delle due si può rimettere in verticale, e allora pende l’altra.",
+	"figures.corners.items.0.label": "Come sul sito, con la parte che resta",
+	"figures.corners.items.1.label": "Ruotata di 8°",
+	"figures.corners.items.1.alt": "Le stesse colonne ruotate di 8 gradi in senso orario e ingrandite. La colonna di destra è quasi verticale, quella di sinistra pende verso destra, e dell’uccello si vede solo la punta sul bordo inferiore.",
+	"figures.corners.edit": "ruotata di 8 gradi in senso orario e ritagliata nello stesso formato.",
+	"figures.corners.caption": "Tutto ciò che sta fuori dal riquadro disegnato va perso, e resta circa il 69 per cento dell’immagine. L’uccello in volo si trova sul lato inferiore del riquadro, quindi la rotazione lo taglia.",
+	"figures.letters.caption": "Questa foto non è ribaltata. Un ribaltamento a specchio porterebbe il gabbiano e il lampione sul lato destro, e la parola si leggerebbe al contrario."
+}

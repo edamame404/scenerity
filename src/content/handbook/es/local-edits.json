@@ -1,0 +1,18 @@
+{
+	"_source": "e16bec97e686",
+	"title": "Cambiar solo una parte",
+	"summary": "Con una máscara, un cambio afecta a una sola zona, como el cielo o el motivo. Un borde suave disimula el cambio; uno nítido puede dejar un límite visible.",
+	"figures.sky.items.0.label": "Exposición sin cambios",
+	"figures.sky.items.0.alt": "Una villa pálida, un cedro oscuro y un césped con hojas caídas bajo nubes densas. En las nubes se ven muy bien las formas, y el césped y el camino son muy oscuros. Una línea sigue el borde inferior del cielo.",
+	"figures.sky.items.0.note": "Claridad sobre 100: 55 en las nubes de la parte de arriba, 10 en el centro del césped.",
+	"figures.sky.items.1.label": "Dos pasos más clara",
+	"figures.sky.items.1.alt": "La misma vista, mucho más clara. El césped es verde, las hojas del camino se ven con facilidad y las nubes de arriba son pálidas. La misma línea sigue el borde inferior del cielo.",
+	"figures.sky.items.1.note": "Los mismos dos sitios están ahora en 91 y 33.",
+	"figures.sky.caption": "Un mismo archivo RAW revelado dos veces, cambiando solo el valor de exposición. El programa aclaró el césped oscuro más de dos pasos, y las nubes, un poco menos. La línea es un contorno aproximado del cielo. Con ella como máscara, el cielo podría venir de la primera versión y todo lo que hay debajo, de la segunda. La mayoría de las ramas desnudas quedan por encima de la línea, así que seguirían tan oscuras como en la primera versión.",
+	"figures.edge.before.label": "Como se publicó",
+	"figures.edge.after.alt": "El mismo banco y la misma pared con la mitad de luz en todas partes. La pared amarilla al sol se ve apagada, y el rincón en sombra es casi negro.",
+	"figures.edge.after.label": "Más oscura",
+	"figures.edge.edit": "la luz de toda la foto se redujo a la mitad.",
+	"figures.edge.caption": "El límite que mueves funciona como una máscara de borde nítido. En el centro pasa junto al borde de la sombra en la parte alta de la pared, y allí cuesta verlo, mientras que en el suelo soleado se nota como un escalón. Muévelo hacia la derecha y el escalón aparece también en la pared.",
+	"figures.gradient.caption": "Dónde podría ir un degradado. El cambio tendría toda su fuerza por encima de la línea continua y se apagaría hasta desaparecer en la discontinua. La copa del árbol oscuro y la mayoría de las ramas desnudas quedan entre las dos líneas, así que cambiarían junto con el cielo. Las puntas de la parte más alta recibirían el cambio completo."
+}

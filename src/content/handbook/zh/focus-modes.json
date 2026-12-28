@@ -1,0 +1,12 @@
+{
+	"_source": "03b7f761fcfe",
+	"title": "对焦一次，还是持续跟随",
+	"summary": "相机可以对焦一次然后保持，也可以在主体移动时不断调整。两种模式会在不同的情况下失误。",
+	"figures.still.items.0.label": "停在原处",
+	"figures.still.items.0.note": "只有相机移动时，到长椅的距离才会变化。",
+	"figures.still.items.1.label": "在移动",
+	"figures.still.items.1.note": "从对焦到拍下，到飞鸟的距离可能已经变了。",
+	"figures.still.caption": "两种模式各自针对的两种情况。这里没有说明这两张照片用的是哪种对焦模式，从照片上也看不出来。",
+	"figures.runner.caption": "公园路上一个跑步的人，用方框标出。以每秒 3 米的速度朝相机跑来的人，五分之一秒后就近了 60 厘米。",
+	"figures.glass.caption": "光滑的玻璃，磨砂玻璃后柔和的形状，还有重复的窗框。低对比度、玻璃和重复的图案，都在一家厂家列出的自动对焦难题之中。黑色窗框的边缘倒是清楚的。"
+}

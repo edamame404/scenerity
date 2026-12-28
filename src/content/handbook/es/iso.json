@@ -1,0 +1,16 @@
+{
+	"_source": "5f1859b67421",
+	"title": "ISO y ruido",
+	"summary": "La ISO hace más clara la imagen sin añadir luz. Cuando es alta, las motas finas (ruido) suelen notarse más, y queda menos margen para las partes claras.",
+	"figures.park.items.0.label": "ISO más baja",
+	"figures.park.items.1.label": "El doble de ISO",
+	"figures.park.caption": "El mismo parque con unos segundos de diferencia, con el mismo tiempo y la misma abertura. Solo se cambió la ISO, un paso, y la segunda foto es más clara. Además, la cámara se movió y se giró un poco. Con este paso cuesta ver una diferencia en el ruido, y la cámara añadió a las dos fotos un efecto de grano débil.",
+	"figures.noise.steps.0.label": "Como se publicó",
+	"figures.noise.steps.0.alt": "Una gaviota sobre un cartel amarillo contra un cielo gris y nublado.",
+	"figures.noise.steps.1.label": "Algo de ruido",
+	"figures.noise.steps.1.alt": "La misma gaviota con un ruido fino añadido. Se nota sobre todo en el cielo.",
+	"figures.noise.steps.2.label": "Mucho ruido",
+	"figures.noise.steps.2.alt": "La misma gaviota con un ruido fuerte añadido. El cielo parece arenoso, y cuesta más ver las marcas pequeñas del cartel.",
+	"figures.noise.edit": "se añadieron motas al azar, repartidas por igual en toda la imagen.",
+	"figures.noise.caption": "Una imitación del ruido. El ruido real es irregular, tiende a notarse más en las partes oscuras y puede tener motas de color."
+}

@@ -1,0 +1,18 @@
+{
+	"_source": "caede901f156",
+	"title": "Dodane rozmycie i ciemniejsze rogi",
+	"summary": "Rozmycie lub ciemniejsze rogi uspokajają otoczenie głównego motywu. Dodane rozmycie opiera się na oszacowanej odległości, więc krawędzie mogą wyglądać jak wycięte.",
+	"figures.mask.before.label": "Jak na stronie",
+	"figures.mask.after.label": "Rozmyta całość",
+	"figures.mask.after.alt": "To samo zdjęcie, na którym rozmyto wszystko: molo, czerwony znak, wodę i łabędzia. Wokół tułowia, szyi i głowy łabędzia narysowano zgrubny obrys. Nogi są poza obrysem.",
+	"figures.mask.edit": "całe zdjęcie rozmyto równomiernie.",
+	"figures.mask.caption": "Dwie warstwy, z których powstaje dodane rozmycie tła, pokazane osobno. Program bierze wnętrze obrysu z wersji ostrej, a resztę z rozmytej. Ten zgrubny obrys pomija nogi, więc stałyby się nieostre.",
+	"figures.lens.caption": "Rozmycie z obiektywu. Poręcz jest ostra przy ważce i coraz bardziej miękka ku przodowi, więc rozmycie zmienia się wraz z odległością w obrębie jednej rzeczy. Przy dodanym rozmyciu każdą z tych odległości trzeba oszacować.",
+	"figures.corners.items.0.label": "Jak na stronie",
+	"figures.corners.items.0.note": "Jasność w skali do 100: 49 i 41 w górnych rogach, 64 pośrodku górnej krawędzi.",
+	"figures.corners.items.1.label": "Odcięte krawędzie",
+	"figures.corners.items.1.alt": "Zaznaczona środkowa część zdjęcia. Górne rogi nieba są nadal ciemniejsze niż jego środek, a różnica jest mniejsza.",
+	"figures.corners.items.1.note": "Górne rogi mają teraz 57 i 50, a środek górnej krawędzi 65.",
+	"figures.corners.edit": "odcięto krawędzie i niczego więcej nie zmieniono.",
+	"figures.corners.caption": "Niebo ciemniejsze w rogach. Ze zdjęcia nie wynika, czy to sprawa nieba, obiektywu, czy późniejszej obróbki. Razem z krawędziami odcięto też najciemniejszą część."
+}

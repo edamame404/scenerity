@@ -1,0 +1,23 @@
+{
+	"_source": "a9494ae9c133",
+	"title": "Złoty podział",
+	"summary": "Każda linia dzieli kadr tak, że większa część jest około 1,6 raza większa od mniejszej. Linie leżą blisko linii trójpodziału, a badania nad tym, czy ludzie je wolą, dają sprzeczne wyniki.",
+	"figures.grids.steps.0.label": "Złoty podział",
+	"figures.grids.steps.0.alt": "Okrągły fioletowy kwiat na wysokiej łodydze na tle niebieskiego nieba, na zdjęciu narysowano linie złotego podziału. Lewe górne przecięcie leży przy dolnym brzegu kwiatostanu.",
+	"figures.grids.steps.0.note": "Linie na 38,2% i 61,8% szerokości i wysokości. Środkowe pasy są węższe od zewnętrznych.",
+	"figures.grids.steps.1.label": "Trójpodział",
+	"figures.grids.steps.1.alt": "Ten sam kwiat z liniami trójpodziału. Lewe górne przecięcie leży w lewej części kwiatostanu.",
+	"figures.grids.steps.1.note": "Linie na 33,3% i 66,7%. Wszystkie pasy są równe.",
+	"figures.grids.steps.2.label": "Obie siatki",
+	"figures.grids.steps.2.alt": "Ten sam kwiat z obiema siatkami, linie trójpodziału są przerywane. Każda linia złotego podziału biegnie obok linii trójpodziału, trochę bliżej środka, a kwiatostan zakrywa lewe górne przecięcie obu siatek.",
+	"figures.grids.steps.2.note": "Linie trójpodziału są przerywane. Odstęp wynosi 4,9% szerokości lub wysokości.",
+	"figures.grids.caption": "Kwiatostan jest szerszy niż odstęp między siatkami, więc zakrywa po jednym przecięciu z każdej.",
+	"figures.move.before.label": "Na przecięciu trójpodziału",
+	"figures.move.before.alt": "Kwiat w ciaśniejszym kadrze. Środek kwiatostanu leży na lewym górnym przecięciu linii trójpodziału.",
+	"figures.move.after.label": "Na przecięciu złotego podziału",
+	"figures.move.after.alt": "Kwiat w przyciętym kadrze tej samej wielkości. Środek kwiatostanu leży na lewym górnym przecięciu linii złotego podziału, trochę niżej i bardziej na prawo.",
+	"figures.move.edit": "dwa przycięte kadry z tego samego zdjęcia, oba tej samej wielkości. Każdy zachowuje 49% opublikowanego zdjęcia.",
+	"figures.move.caption": "Ten sam kwiat tej samej wielkości, najpierw na przecięciu linii trójpodziału, potem na przecięciu linii złotego podziału.",
+	"figures.rectangle.alt": "Mała ciemna łódź na morzu o zachodzie słońca, na zdjęciu zaznaczono złoty prostokąt. Cienkie pasy u góry i u dołu są przyciemnione. Pionowa linia dzieli prostokąt na kwadrat po lewej, w którym jest łódź, i wąski pionowy prostokąt po prawej.",
+	"figures.rectangle.caption": "Złoty prostokąt zachowuje 93% tego zdjęcia w formacie 3:2. Część na lewo od linii to kwadrat. Część na prawo to mniejszy złoty prostokąt, ustawiony pionowo."
+}

@@ -1,0 +1,12 @@
+{
+	"_source": "03b7f761fcfe",
+	"title": "Enfocar una vez o seguir enfocando",
+	"summary": "La cámara puede enfocar una vez y mantener el enfoque, o seguir ajustándolo mientras el motivo se mueve. Cada modo falla en situaciones distintas.",
+	"figures.still.items.0.label": "Se queda en su sitio",
+	"figures.still.items.0.note": "La distancia al banco solo cambia cuando se mueve la cámara.",
+	"figures.still.items.1.label": "Se mueve",
+	"figures.still.items.1.note": "La distancia a un ave en vuelo puede cambiar entre el enfoque y la foto.",
+	"figures.still.caption": "Dos situaciones para las que se crearon los dos modos. Aquí no se indica qué modo de enfoque se usó en estas fotos, y una foto no lo muestra.",
+	"figures.runner.caption": "Una persona que corre por un camino de un parque, marcada con un recuadro. Alguien que viene hacia la cámara a 3 metros por segundo está 60 centímetros más cerca al cabo de una quinta parte de segundo.",
+	"figures.glass.caption": "Cristales lisos, formas difusas detrás de un vidrio esmerilado y marcos que se repiten. El poco contraste, el cristal y los patrones repetidos están en la lista de un fabricante de cosas difíciles para el enfoque automático. Los marcos negros sí tienen bordes definidos."
+}

@@ -1,0 +1,19 @@
+{
+	"_source": "85712ce3a92d",
+	"title": "Obturador mecânico e eletrônico",
+	"summary": "Um obturador eletrônico pode ser silencioso e, em algumas câmeras, chega a tempos mais curtos. Ele também pode curvar coisas em movimento ou mostrar faixas sob lâmpadas. O mecânico faz som e se desgasta.",
+	"figures.rows.steps.0.label": "Primeiras linhas",
+	"figures.rows.steps.0.alt": "Uma gaivota acima de uma placa. Só o quinto superior da foto está claro: as asas erguidas, a cabeça e a parte de cima do corpo.",
+	"figures.rows.steps.0.note": "As asas e a cabeça seriam registradas agora.",
+	"figures.rows.steps.1.label": "Linhas do meio",
+	"figures.rows.steps.1.alt": "A mesma foto só com o quinto do meio claro: a maior parte do telhado e a parte de cima da placa, com nuvens atrás.",
+	"figures.rows.steps.1.note": "O telhado da placa vem mais tarde. Até lá, as asas já se moveram.",
+	"figures.rows.steps.2.label": "Últimas linhas",
+	"figures.rows.steps.2.alt": "A mesma foto só com o quinto inferior claro: a parte de baixo da placa.",
+	"figures.rows.steps.2.note": "Neste exemplo, a parte de baixo da imagem é registrada por último.",
+	"figures.rows.caption": "A faixa clara mostra como um obturador eletrônico leria uma imagem linha por linha, aqui de cima para baixo. É só um desenho. O arquivo desta foto registra o obturador mecânico.",
+	"figures.tower.alt": "Uma torre de sino de tijolos contra um céu azul. Um contorno tracejado da mesma torre se inclina para a direita: ele coincide com a torre na borda de baixo e se afasta dela em direção ao topo.",
+	"figures.tower.caption": "O contorno tracejado imita a inclinação. A torre poderia ficar assim se a câmera girasse para a direita enquanto as linhas eram lidas de cima para baixo. A foto em si não foi alterada.",
+	"figures.blades.alt": "Uma turbina eólica com pás retas. Duas curvas tracejadas saem do centro do rotor: a da esquerda se curva abaixo da pá esquerda, e a da direita se curva para cima, acima da pá direita.",
+	"figures.blades.caption": "As curvas tracejadas foram calculadas. Elas mostram duas pás que giram 120 graus no sentido horário enquanto a imagem é lida de cima para baixo. Esse giro é exagerado para que a curvatura seja fácil de ver. As pás na foto são retas."
+}

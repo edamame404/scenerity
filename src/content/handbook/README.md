@@ -1,11 +1,11 @@
 # Writing a handbook article
 
-An article is three files with one slug from `src/data/handbook-chapters.json`:
+An article is written in English and Ukrainian, three files with one slug from `src/data/handbook-chapters.json`, and then translated into the other languages of the site (see Translating):
 
 - `src/content/handbook/<slug>.yaml`: title, summary, cover, related topics, sample figures, sources
 - `src/content/handbook/en/<slug>.md` and `uk/<slug>.md`: the text
 
-It appears in the index, in "Related topics" and in previous and next as soon as all three exist. `draft: true` in the yaml keeps it out. The build stops when a text, photo, figure or sample is missing. Copy an existing article to start: `level-and-tilt` uses every figure kind but `pair` and `steps`, `aspect-ratio` has those two.
+It appears in the index, in "Related topics" and in previous and next as soon as all languages exist. Until then `HB_PARTIAL=1 npx astro dev` (or `build`) shows it in the languages that are ready; a build without it stops and lists what is missing. `draft: true` in the yaml keeps it out. The build stops when a text, photo, figure or sample is missing. Copy an existing article to start: `level-and-tilt` uses every figure kind but `pair` and `steps`, `aspect-ratio` has those two.
 
 ## The text
 
@@ -82,6 +82,21 @@ A raw file is developed with what macOS has. `"develop": { "temperature": 4000, 
 
 A picture in which macOS finds a face or a figure, also a small one, is refused. Only the owner of the photos sets `"peopleChecked": true`; a writer or an agent never does. Such a shot can be shown, but not edited. The search can miss somebody, so look at the full picture.
 
+## Translating
+
+Every language but English and Ukrainian has a folder, `src/content/handbook/<lang>/`. Translate from the English.
+
+- `<slug>.md`: the text, with the same paragraphs, headings, list items, `[[figure]]` lines and `handbook:` links as `en/<slug>.md`, in the same order. Inside a paragraph links may change places when the grammar asks for it.
+- `<slug>.json`: the strings of `<slug>.yaml`, one entry for each `{ en, uk }` value, under its path (`"figures.turned.steps.0.label"`). `node scripts/handbook/check.mjs --keys <slug>` prints the whole file with the English values in it. The yaml itself is not touched.
+- `"_source"` in that file is a fingerprint of the English article. When the English changes, the check says so in every language: compare, correct the translation, then write the new fingerprint it prints.
+- `ui.json`: the words around the articles (`words.en` in `src/lib/handbook-texts.mjs`; keep `{n}`, `{a}`, `{k}`, `{v}`), `handbook` as in the menu (`src/locales/<lang>/ui.json`), and `chapters` with `title` and `summary` by chapter id. The word "Chapters" itself is `chaptersLabel`.
+- `shots.json`: one description (`alt`) by name for every shot in `scripts/handbook/shots.json`, for example `"path-in-the-park": "..."`. Needed as soon as there are shots.
+- `glossary.md`: which term was chosen for which English one, and why. Read it first and keep to it. The site does not show it.
+
+Numbers are written the way the language writes them (`1,6` in German, a space before `%` in French). f-numbers stay as `f/2.8`. Japanese and Chinese use their own punctuation, and `**言葉。**` needs no space after it.
+
+`node scripts/handbook/check.mjs <slug> <lang>` checks one translation, without a slug all of a language, without anything everything.
+
 ## Before it is done
 
-`node scripts/handbook/check.mjs <slug>`: `FIX` lines stop it; read every `look` line and check it by hand (missing evidence, spiral centres, last sentences). A script cannot tell whether a caption is true. Then a build, then look at the page in both languages, both themes and at phone width. Open the full photo to see that it shows what the caption says, and measure before drawing a line or giving a number.
+`node scripts/handbook/check.mjs <slug>`: `FIX` lines stop it; read every `look` line and check it by hand (missing evidence, spiral centres, last sentences). A script cannot tell whether a caption is true. The translations count: a slug is done when every language is. Then a build, then look at the page in several languages, Japanese and German among them, both themes and at phone width. Open the full photo to see that it shows what the caption says, and measure before drawing a line or giving a number.

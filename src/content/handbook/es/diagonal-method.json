@@ -1,0 +1,20 @@
+{
+	"_source": "17ca5c628c2c",
+	"title": "Método de las diagonales",
+	"summary": "De cada esquina sale una línea a 45°, y un detalle importante, como un ojo, se coloca sobre una de ellas. No se ha encontrado ninguna prueba independiente del método.",
+	"figures.dog.steps.0.label": "Líneas a 45°",
+	"figures.dog.steps.0.alt": "Un perro pequeño blanco y negro sobre grava iluminada por el sol, con cuatro líneas que salen de las esquinas a 45 grados. La línea de la esquina inferior derecha pasa por la frente del perro, justo al lado de un ojo.",
+	"figures.dog.steps.0.note": "Cuatro líneas. Ninguna termina en una esquina. Una pasa justo al lado de un ojo.",
+	"figures.dog.steps.1.label": "Diagonales del encuadre",
+	"figures.dog.steps.1.alt": "La misma foto con dos líneas que unen esquinas opuestas. Se cruzan en el centro del encuadre, y una de ellas pasa por la nariz del perro.",
+	"figures.dog.steps.1.note": "Dos líneas de esquina a esquina, a unos 34° en este encuadre. Una pasa por la nariz.",
+	"figures.dog.caption": "Una foto con dos juegos de líneas. El método de las diagonales usa el primero.",
+	"figures.gull.steps.0.label": "Como se publicó",
+	"figures.gull.steps.0.alt": "Una gaviota debajo de una barandilla de hierro, con cuatro líneas que salen de las esquinas a 45 grados. La punta del pico casi toca el punto donde se cruzan dos líneas, y el ojo queda lejos de todas.",
+	"figures.gull.steps.0.note": "La punta del pico está casi sobre dos líneas. El ojo queda a alrededor de un 7 % del ancho del encuadre de la más cercana.",
+	"figures.gull.steps.1.label": "El ojo sobre una línea",
+	"figures.gull.steps.1.alt": "La misma gaviota, más grande en un recorte más cerrado y más a la derecha. La línea de la esquina superior derecha pasa por la pupila, cerca del punto donde se cruzan dos líneas.",
+	"figures.gull.steps.1.note": "La línea de la esquina superior derecha pasa por la pupila. Da la casualidad de que hay un cruce en el borde del ojo. La punta del pico queda fuera de las líneas, y las patas, fuera del encuadre.",
+	"figures.gull.edit": "un recorte que conserva el 60 % de la foto publicada.",
+	"figures.gull.caption": "La foto publicada y un recorte colocado para que una línea pase por el ojo. Las líneas salen de las esquinas, así que se mueven con cada recorte."
+}

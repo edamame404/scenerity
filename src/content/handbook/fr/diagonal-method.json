@@ -1,0 +1,20 @@
+{
+	"_source": "17ca5c628c2c",
+	"title": "Méthode des diagonales",
+	"summary": "Une ligne part de chaque coin à 45°, et un détail important, comme un œil, se place sur l’une des lignes. On n’a trouvé aucun test indépendant de cette méthode.",
+	"figures.dog.steps.0.label": "Lignes à 45°",
+	"figures.dog.steps.0.alt": "Un petit chien blanc et noir sur du gravier au soleil, avec quatre lignes qui partent des coins à 45 degrés. La ligne venue du coin en bas à droite passe sur le front du chien, juste à côté d’un œil.",
+	"figures.dog.steps.0.note": "Quatre lignes. Aucune ne finit dans un coin. L’une passe juste à côté d’un œil.",
+	"figures.dog.steps.1.label": "Diagonales de l’image",
+	"figures.dog.steps.1.alt": "La même photo avec deux lignes qui relient les coins opposés. Elles se croisent au milieu de l’image, et l’une d’elles passe sur la truffe du chien.",
+	"figures.dog.steps.1.note": "Deux lignes d’un coin à l’autre, à environ 34° dans cette image. L’une passe sur la truffe.",
+	"figures.dog.caption": "Une photo avec deux jeux de lignes. La méthode des diagonales utilise le premier.",
+	"figures.gull.steps.0.label": "Version publiée",
+	"figures.gull.steps.0.alt": "Un goéland sous une rambarde en fer, avec quatre lignes qui partent des coins à 45 degrés. Le bout du bec touche presque l’endroit où deux lignes se croisent, et l’œil est à l’écart de toutes les lignes.",
+	"figures.gull.steps.0.note": "Le bout du bec est presque sur deux lignes. L’œil est à environ 7 % de la largeur de l’image de la ligne la plus proche.",
+	"figures.gull.steps.1.label": "L’œil sur une ligne",
+	"figures.gull.steps.1.alt": "Le même goéland, plus grand dans un cadrage plus serré et plus à droite. La ligne venue du coin en haut à droite passe par la pupille de son œil, tout près de l’endroit où deux lignes se croisent.",
+	"figures.gull.steps.1.note": "La ligne venue du coin en haut à droite passe par la pupille. Il se trouve qu’un croisement tombe au bord de l’œil. Le bout du bec n’est plus sur les lignes, et les pattes sont hors du cadre.",
+	"figures.gull.edit": "un recadrage qui garde 60 % de la photo publiée.",
+	"figures.gull.caption": "La photo publiée et un recadrage placé de façon qu’une ligne passe par l’œil. Les lignes partent des coins, et se déplacent donc à chaque recadrage."
+}

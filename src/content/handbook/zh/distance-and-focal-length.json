@@ -1,0 +1,22 @@
+{
+	"_source": "37f194faceed",
+	"title": "距离与焦距",
+	"summary": "变焦改变场景有多少进入画面。走动改变近处和远处的东西看起来谁大谁小、相差多少。",
+	"figures.views.steps.0.label": "18mm，原始画幅",
+	"figures.views.steps.0.alt": "整张照片。左下部分的绿色水面上有一只白天鹅，上方是一座桥和一排城市建筑。",
+	"figures.views.steps.0.note": "从左到右约 66 度。",
+	"figures.views.steps.1.label": "28mm",
+	"figures.views.steps.1.alt": "同一张照片，天鹅周围标出一个框，宽约为照片的三分之二。桥和建筑被遮暗。",
+	"figures.views.steps.1.note": "保留画面的 41%。",
+	"figures.views.steps.2.label": "35mm",
+	"figures.views.steps.2.alt": "同一张照片，天鹅周围的框更小，宽约为照片的一半。鸟的四周只剩下水。",
+	"figures.views.steps.2.note": "保留 26%。",
+	"figures.views.steps.3.label": "55mm",
+	"figures.views.steps.3.alt": "同一张照片，一个小框紧紧围着天鹅，宽约为照片的三分之一。",
+	"figures.views.steps.3.note": "保留 11%。从左到右约 24 度。",
+	"figures.views.caption": "这些框是计算出来的，大致表示在同一位置、用同一台相机，更长焦距的镜头会拍进什么。",
+	"figures.rooftops.items.0.label": "变焦拉远，原始画幅",
+	"figures.rooftops.items.1.label": "变焦拉近，原始画幅",
+	"figures.rooftops.caption": "在同一位置拍的两张照片。方框大致表示第二张拍进的范围。近处老虎窗上标出的窗顶，宽度比后面小尖塔上标出的边的两倍略小，两张照片里都是这样。相机的朝向也稍有不同，云也移动了。",
+	"figures.harbour.caption": "这里的视角和上面天鹅的最后一步一样窄。船、一排建筑和雪山看起来一层叠着一层。画面只取了景色中窄窄的一条，能显示距离的宽阔周围没有拍进来。"
+}

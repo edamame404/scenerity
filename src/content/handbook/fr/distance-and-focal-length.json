@@ -1,0 +1,22 @@
+{
+	"_source": "37f194faceed",
+	"title": "Distance et focale",
+	"summary": "Zoomer change la part de la scène qui entre dans le cadre. Se déplacer change la taille apparente des choses proches par rapport aux choses lointaines.",
+	"figures.views.steps.0.label": "18 mm, cadre d’origine",
+	"figures.views.steps.0.alt": "La photo entière. Un cygne blanc sur une eau verte, en bas à gauche, avec un pont et une rangée d’immeubles le long du haut de l’image.",
+	"figures.views.steps.0.note": "Environ 66 degrés d’un côté à l’autre.",
+	"figures.views.steps.1.label": "28 mm",
+	"figures.views.steps.1.alt": "La même photo avec un cadre tracé autour du cygne, large d’environ deux tiers de la photo. Le pont et les immeubles sont assombris.",
+	"figures.views.steps.1.note": "Garde 41 % de l’image.",
+	"figures.views.steps.2.label": "35 mm",
+	"figures.views.steps.2.alt": "La même photo avec un cadre plus petit autour du cygne, large d’environ la moitié de la photo. Il ne reste que de l’eau autour de l’oiseau.",
+	"figures.views.steps.2.note": "Garde 26 %.",
+	"figures.views.steps.3.label": "55 mm",
+	"figures.views.steps.3.alt": "La même photo avec un petit cadre serré autour du cygne, large d’environ un tiers de la photo.",
+	"figures.views.steps.3.note": "Garde 11 %. Environ 24 degrés d’un côté à l’autre.",
+	"figures.views.caption": "Les cadres sont calculés. Ils montrent à peu près ce qu’une focale plus longue prendrait depuis le même endroit, avec le même appareil.",
+	"figures.rooftops.items.0.label": "Zoom au plus large, cadre d’origine",
+	"figures.rooftops.items.1.label": "Zoom rapproché, cadre d’origine",
+	"figures.rooftops.caption": "Deux photos prises du même endroit. Le cadre montre à peu près ce que prend la seconde. Sur les deux photos, le toit marqué de la lucarne proche est un peu moins de deux fois plus large que le bord marqué de la tourelle derrière elle. L’appareil est aussi dirigé un peu différemment, et les nuages ont bougé.",
+	"figures.harbour.caption": "Le champ est ici aussi étroit qu’à la dernière étape du cygne, plus haut. Les bateaux, la rangée d’immeubles et la montagne enneigée semblent empilés l’un derrière l’autre. L’image ne contient qu’une tranche étroite de la vue, et les larges alentours qui montreraient les distances n’y sont pas."
+}

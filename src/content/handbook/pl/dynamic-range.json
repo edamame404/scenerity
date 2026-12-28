@@ -1,0 +1,17 @@
+{
+	"_source": "40e8a3460736",
+	"title": "Jasne niebo, ciemna ziemia: zakres dynamiczny",
+	"summary": "Różnica między światłem a cieniem w scenie może być większa, niż zmieści jedno zdjęcie. Aparaty dają kilka sposobów na zachowanie obu końców, każdy ma swój koszt.",
+	"figures.window.alt": "Okno widziane z ciemnego pokoju, zdjęcie czarno-białe. Jeden znacznik leży na jasnym niebie w prawej górnej szybie, drugi na ciemnej ścianie na prawo od okna.",
+	"figures.window.caption": "Jasna dolina i ciemny pokój. Wokół dwóch znaczników niebo na tym zdjęciu jest około 76 razy jaśniejsze niż ściana, czyli o trochę ponad 6 stopni. Zmierzono to na opublikowanym zdjęciu. Nie wiadomo, jak duża była ta różnica w samym pokoju.",
+	"figures.ends.items.0.label": "Mniejsza ekspozycja",
+	"figures.ends.items.0.note": "Chmury zachowują kształt, a dachy są ciemne. Żaden obszar nie jest prawie biały.",
+	"figures.ends.items.1.label": "Większa ekspozycja",
+	"figures.ends.items.1.note": "Dachy są blade, a większość chmur zniknęła. Około 22% obrazu jest prawie białe.",
+	"figures.ends.caption": "Dwie prawdziwe ekspozycje tych samych dachów, zrobione w odstępie prawie trzech minut. Według zapisanych ustawień druga jest jaśniejsza o około 2 stopnie. Różnią się czas, przysłona i czułość ISO, drugi widok jest trochę bliższy i rozmyty. „Prawie białe” oznacza wartość 250 lub więcej w każdym kolorze, w skali od 0 do 255 używanej w plikach ze zdjęciami.",
+	"figures.squeezed.before.label": "Jak na stronie",
+	"figures.squeezed.after.label": "Ściśnięte",
+	"figures.squeezed.after.alt": "Ten sam widok, w którym jasne i ciemne miejsca są sobie bliższe. Czarne obszary są ciemnoszare, niebo ma bardziej jednolitą szarość, a willa mniej się wyróżnia.",
+	"figures.squeezed.edit": "różnice jasności zmniejszono do trochę ponad połowy, względem średniej szarości.",
+	"figures.squeezed.caption": "Imitacja ściskania szerokiego zakresu. Żaden obszar nie jest już czarny ani biały, a światło słońca wygląda na słabsze. Tryb w aparacie albo prawdziwe połączenie kilku zdjęć dałyby inny wynik."
+}

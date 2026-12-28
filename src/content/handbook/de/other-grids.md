@@ -1,0 +1,44 @@
+## Was das ist
+
+Die [Drittelregel](handbook:rule-of-thirds) teilt jede Seite des Bildes in drei Teile. Mit anderen kleinen Zahlen geht das genauso.
+
+**Viertel.** Drei Linien in jeder Richtung, sechzehn gleiche Felder. In jeder Richtung verläuft eine Linie durch [die Mitte](handbook:centre).
+
+**Fünftel.** Vier Linien in jeder Richtung, fünfundzwanzig gleiche Felder. Keine Linie verläuft durch die Mitte.
+
+**Musikalische Verhältnisse.** Zwei Saiten, die sich nur in der Länge unterscheiden, klingen gut zusammen, wenn ihre Längen in einem einfachen Verhältnis stehen: 1:2 (Oktave), 2:3 (Quinte) oder 3:4 (Quarte). Im 15. Jahrhundert schlug Leon Battista Alberti dieselben Verhältnisse für Gebäude vor. Hier wird jede Seite in diesem Verhältnis in zwei Teile geteilt. Die Quinte und ein Fünftel des Bildes sind verschiedene Dinge, auch wenn der Name Quinte vom lateinischen Wort für „die Fünfte“ kommt.
+
+[[jetty]]
+
+## Der Seitenkanon
+
+Dieser Kanon kommt aus dem Buchdruck. 1946 beschrieb J. A. van de Graaf, wie sich der Textblock (Satzspiegel) auf einer Seite von beliebigem Format platzieren lässt. Die Ränder betragen oben und am Bund ein Neuntel der Seite, unten und außen zwei Neuntel. Der Block hat dieselbe Form wie die Seite und bedeckt vier Neuntel davon.
+
+Auf einem Foto kann der Block zeigen, wo ein großes Motiv Platz finden könnte: etwas nach oben und zu einer Seite gerückt, mit Raum ringsum. In der Quelle geht es nur um Bücher.
+
+[[page]]
+
+## Was sich ändert, wenn man sie anwendet
+
+- Die äußeren Fünftellinien setzen das Motiv oder den Horizont nahe an einen Rand, jenseits davon liegen 80 Prozent der Seitenlänge.
+- Ein Verhältnis kann auch das ganze Bild beschreiben. Ein Foto im Format 3:2 hat das Verhältnis der Quinte, eines im Format 4:3 das der Quarte. Siehe [Bildformat](handbook:aspect-ratio).
+
+## Was das kostet
+
+- Je mehr Linien, desto mehr Dinge berühren zufällig eine davon. Das Gitter der Fünftel hat 16 Schnittpunkte, das der Drittel 4.
+- Die Gitter liegen dicht beieinander. Die Linie bei 40 Prozent ist etwa 2 Prozent des Bildes vom [Goldenen Schnitt](handbook:golden-ratio) entfernt, das ist weniger als die Breite einer Person auf dem Steg.
+- Vielleicht müssen Sie die Linien nach Augenmaß schätzen. Zwei Anleitungen zu den Hilfslinien des Zuschneidewerkzeugs in Lightroom, die für diese Seite gelesen wurden, nennen weder Viertel noch Fünftel; neuere Versionen wurden nicht geprüft.
+
+## Was darüber bekannt ist
+
+Es wurde keine Studie gefunden, die Viertel, Fünftel, musikalische Verhältnisse oder den Seitenkanon an Fotografien geprüft hat. Eine Ausnahme sind die Linien der Oktave, denn sie sind die Drittellinien, und [die wurden getestet](handbook:rule-of-thirds).
+
+Zwei japanische Studien verwendeten einfache Figuren, die eine Linie in zwei Teile schneidet; gelesen wurden nur ihre Zusammenfassungen. 1996 brachten 53 Studierende und 49 Kindergartenkinder sechs Teilungen in eine Rangfolge, und beiden Gruppen gefielen gleiche Hälften am besten. Danach folgten bei den Studierenden 1:1,618 und 1:2,098, bei den Kindern 1:3,885. 1997 zogen 63 Studierende und 45 Kinder die Linie selbst, und wieder waren Hälften am häufigsten.
+
+Charles Bouleau schrieb, dass Maler der Renaissance, unter ihnen Botticelli, Albertis Verhältnisse in Bildern verwendeten. So deutet er die Gemälde; gelesen wurden nur ein Auszug aus seinem Buch und ein Essay, der es zitiert. Auch van de Graafs Kanon ist eine Rekonstruktion, nämlich davon, wie frühe Drucker gearbeitet haben könnten.
+
+## Zum Ausprobieren
+
+- Fotografieren Sie denselben Horizont dreimal: auf einem Fünftel, einem Viertel und einem Drittel der Höhe. Vergleichen Sie, wie viel Platz der Himmel einnimmt.
+- Legen Sie zwei dieser Gitter über ein Foto, das Sie schon haben, und notieren Sie, was jedes berührt.
+- Lassen Sie auf einer Seite eines großen Motivs einen schmalen Rand und auf der anderen einen doppelt so breiten. Vertauschen Sie die beiden dann.

@@ -1,0 +1,18 @@
+{
+	"_source": "e6674da15639",
+	"title": "Girar y enderezar",
+	"summary": "Al girar una foto, una línea queda a nivel o se inclina más. Las esquinas se cortan, y con un ángulo mayor se pierde más.",
+	"figures.lake.before.label": "Como se publicó",
+	"figures.lake.after.label": "Girada 1,45°",
+	"figures.lake.after.alt": "El mismo lago girado 1,45 grados en sentido contrario a las agujas del reloj. La línea dibujada a lo largo de la orilla lejana, a la izquierda, está ahora a nivel, y han desaparecido unas franjas estrechas en los bordes.",
+	"figures.lake.edit": "girada 1,45 grados en sentido contrario a las agujas del reloj y recortada con el mismo formato.",
+	"figures.lake.caption": "La línea sigue el borde lejano del agua, a la izquierda. En la foto publicada baja hacia la derecha alrededor de 1,5 grados. Después del giro se desvía como mucho 0,1 grados de la horizontal, y queda alrededor del 93 % de la imagen.",
+	"figures.columns.edit": "tu navegador gira la foto y la amplía lo justo para que no queden esquinas vacías.",
+	"figures.columns.caption": "Mueve el control y compara cada columna con las líneas verticales discontinuas, que no se mueven. En la foto publicada, la columna izquierda se desvía como mucho unos 2 grados de la vertical, y la derecha se inclina entre 4 y 8 hacia la izquierda. Se puede poner vertical una de las dos, y entonces se inclina la otra.",
+	"figures.corners.items.0.label": "Como se publicó, con la parte que queda",
+	"figures.corners.items.1.label": "Girada 8°",
+	"figures.corners.items.1.alt": "Las mismas columnas giradas 8 grados en el sentido de las agujas del reloj y ampliadas. La columna derecha está casi vertical, la izquierda se inclina hacia la derecha, y en el borde inferior solo asoma la punta del pájaro.",
+	"figures.corners.edit": "girada 8 grados en el sentido de las agujas del reloj y recortada con el mismo formato.",
+	"figures.corners.caption": "Se pierde todo lo que queda fuera del marco dibujado, y se conserva alrededor del 69 % de la imagen. El pájaro que vuela está sobre el borde inferior de ese marco, así que el giro lo corta.",
+	"figures.letters.caption": "Esta foto se muestra sin voltear. Al voltearla, la gaviota y la farola pasarían al lado derecho, y la palabra se leería del revés."
+}

@@ -1,0 +1,22 @@
+{
+	"_source": "37f194faceed",
+	"title": "距離と焦点距離",
+	"summary": "ズームすると、場面のどれだけが画面に入るかが変わります。歩くと、近くのものと遠くのものを並べて見たときの大きさの比が変わります。",
+	"figures.views.steps.0.label": "18mm、撮影時のまま",
+	"figures.views.steps.0.alt": "写真の全体。左下のほうに緑色の水に浮かぶ白い白鳥、上のほうに橋と街の建物の列がある。",
+	"figures.views.steps.0.note": "左右の画角は約66度です。",
+	"figures.views.steps.1.label": "28mm",
+	"figures.views.steps.1.alt": "同じ写真で、白鳥のまわりが枠で囲まれている。枠の幅は写真の約3分の2。橋と建物は枠の外で、暗くしてある。",
+	"figures.views.steps.1.note": "写真の41%が残ります。",
+	"figures.views.steps.2.label": "35mm",
+	"figures.views.steps.2.alt": "同じ写真で、白鳥のまわりの枠が小さくなり、幅は写真の約半分。鳥のまわりには水だけが残る。",
+	"figures.views.steps.2.note": "26%が残ります。",
+	"figures.views.steps.3.label": "55mm",
+	"figures.views.steps.3.alt": "同じ写真で、小さな枠が白鳥のすぐまわりを囲んでいる。枠の幅は写真の約3分の1。",
+	"figures.views.steps.3.note": "11%が残ります。左右の画角は約24度です。",
+	"figures.views.caption": "枠は計算で求めました。同じ場所から同じカメラで、もっと焦点距離の長いレンズを使ったときに入る、おおよその範囲を示しています。",
+	"figures.rooftops.items.0.label": "広い側、撮影時のまま",
+	"figures.rooftops.items.1.label": "ズームで寄る、撮影時のまま",
+	"figures.rooftops.caption": "同じ場所から撮った2枚です。枠は、2枚目に入るおおよその範囲を示します。線で示した手前の屋根窓の屋根の幅は、どちらの写真でも、その奥の小塔に線で示した縁の幅の2倍弱です。2枚はカメラの向きも少し違い、雲は動いています。",
+	"figures.harbour.caption": "ここに写る範囲は、上の白鳥の最後の段階と同じ狭さです。船、建物の列、雪をかぶった山が、前後に積み重なったように見えます。画面に入っているのは景色の狭い一部分で、距離を伝えるはずの広いまわりは入っていません。"
+}

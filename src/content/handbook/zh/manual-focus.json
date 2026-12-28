@@ -1,0 +1,18 @@
+{
+	"_source": "95d5e64efda8",
+	"title": "手动对焦",
+	"summary": "由你自己转动对焦环。相机可以用放大显示或彩色轮廓线来帮忙，不过要花更多时间。",
+	"figures.flowers.caption": "根据相机的记录，这张是手动对焦的。带刺的树枝和中间附近的细枝是清晰的，右边的叶子柔和一些。有没有用放大显示或轮廓线，没有记录。",
+	"figures.helpers.steps.0.label": "网站原样",
+	"figures.helpers.steps.0.alt": "阳光下，一块大大的红色岩石上有一些小卵石，大多颜色浅。远处后面的石头是模糊的。",
+	"figures.helpers.steps.0.note": "中间的卵石是清晰的。最近的几颗有点虚，后面远处的地面是模糊的。",
+	"figures.helpers.steps.1.label": "轮廓线",
+	"figures.helpers.steps.1.alt": "同样的卵石，沿着卵石和影子最强的边缘画着彩色线条。后面模糊的石头上没有线条。",
+	"figures.helpers.steps.1.note": "线条沿着强烈的边缘走，影子的边缘也包括在内。有几条围着最近的卵石，而这些卵石有点虚。",
+	"figures.helpers.steps.2.label": "放大",
+	"figures.helpers.steps.2.alt": "同一张照片的中间部分，放大到三倍。能看到卵石上的颗粒和裂纹，场景的其余部分不见了。",
+	"figures.helpers.steps.2.note": "细节很容易判断，但看不到整个画面。",
+	"figures.helpers.edit": "最后一步是从照片中裁出并放大的一部分。",
+	"figures.helpers.caption": "对两种辅助功能的模仿。轮廓线是一个为这篇文章写的小程序在成品照片上找出来的，只限于卵石；相机自己的轮廓线可能看起来不同。",
+	"figures.mesh.caption": "细密的窗纱后面的叶子。这里窗纱清晰，叶子模糊。转动对焦环，两者之中可以任选其一。"
+}

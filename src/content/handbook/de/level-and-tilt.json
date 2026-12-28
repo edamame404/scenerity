@@ -1,0 +1,14 @@
+{
+	"_source": "19b985f52e11",
+	"title": "Waagerecht und geneigt",
+	"summary": "Wie weit die Kamera zur Seite gedreht war. Eine kleine Neigung fällt an einer langen waagerechten Linie wie dem Meer leicht auf, eine große kann nach Absicht aussehen.",
+	"figures.turn.edit": "Ihr Browser dreht das Foto und vergrößert es gerade so weit, dass keine leeren Ecken bleiben.",
+	"figures.turn.caption": "Bewegen Sie den Regler, um das Foto zu drehen. Die gestrichelte Linie bleibt waagerecht. Die Zahl zeigt, wie viel vom Bild übrig ist, wenn die Ecken abgeschnitten sind.",
+	"figures.two.before.label": "Wie veröffentlicht",
+	"figures.two.after.alt": "Dasselbe Boot und dasselbe Ufer, um 2 Grad im Uhrzeigersinn gedreht. Die Uferlinie fällt jetzt nach rechts ab.",
+	"figures.two.after.label": "Um 2° gedreht",
+	"figures.two.edit": "um 2 Grad im Uhrzeigersinn gedreht und auf dasselbe Format zugeschnitten.",
+	"figures.two.caption": "Dasselbe Ufer, wie veröffentlicht und um 2 Grad gedreht. An der Grenze zwischen beiden sehen Sie, wie weit sich die Linie verschiebt.",
+	"figures.shore.caption": "Zwei Kanten am fernen Ufer, auf dem Foto gemessen. Sie weichen 0,3 und 0,2 Grad von der Waagerechten ab.",
+	"figures.beams.caption": "Die Balken sind hier um 10 bis 11 Grad geneigt, und der Pfosten weicht weniger als 1 Grad von der Senkrechten ab. Schräge Linien allein zeigen nicht, ob eine Kamera geneigt war."
+}

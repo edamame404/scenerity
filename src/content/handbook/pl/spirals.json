@@ -1,0 +1,18 @@
+{
+	"_source": "e642546b5edf",
+	"title": "Spirale",
+	"summary": "Krzywa, która obraca się wokół środka i jednocześnie się od niego oddala. Jest kilka rodzajów spiral, a jedno ze zdjęć pokazuje, jak sprawdzić, czy spirala jest złota.",
+	"figures.scrolls.caption": "Dwie rzeźbione woluty, każda z małą spiralą u góry i większą u dołu. Każda spirala ma po drugiej stronie okna swój odpowiednik, który kręci się w przeciwną stronę.",
+	"figures.kinds.steps.0.label": "Rzeźba",
+	"figures.kinds.steps.0.alt": "Lewa woluta z bliska. Linia biegnie wzdłuż wypukłej krawędzi dolnej spirali, prawie dwa obroty od zewnątrz do małej gałki pośrodku.",
+	"figures.kinds.steps.0.note": "Linia biegnie wzdłuż wyrzeźbionej krawędzi. Po jednym pełnym obrocie jest od 2 do 3,5 raza dalej od środka.",
+	"figures.kinds.steps.1.label": "Równomierna",
+	"figures.kinds.steps.1.alt": "Ta sama woluta ze spiralą równomierną narysowaną od tego samego punktu na zewnątrz do tego samego środka. Po lewej biegnie na zewnątrz wyrzeźbionej krawędzi, nad ciemnym rowkiem i poza nim.",
+	"figures.kinds.steps.1.note": "Spirala równomierna o dwóch obrotach. Odstęp między jej zwojami jest stały, a ona sama przechodzi na zewnątrz wyrzeźbionej krawędzi.",
+	"figures.kinds.steps.2.label": "Złota",
+	"figures.kinds.steps.2.alt": "Ta sama woluta ze złotą spiralą narysowaną od tego samego punktu na zewnątrz. Po lewej przecina rzeźbioną wstęgę i po jednym obrocie jest blisko środka.",
+	"figures.kinds.steps.2.note": "Złota spirala. Jeden obrót przybliża ją do środka prawie siedmiokrotnie, więc przecina rzeźbę.",
+	"figures.kinds.edit": "jedno przycięcie. Narysowane spirale spłaszczono do owalu, bo zdjęcie zrobiono z dołu.",
+	"figures.kinds.caption": "Lewa dolna spirala z tego samego zdjęcia i trzy nałożone na nią krzywe. Owal dopasowano do rzeźby, więc narysowane krzywe są przybliżone.",
+	"figures.stairs.caption": "Linia biegnie wzdłuż zewnętrznej krawędzi schodów, a kółko oznacza miejsce, w którym zbiegają się górne stopnie. W kadrze jest mniej niż jeden obrót, za mało, żeby rozpoznać rodzaj krzywej."
+}

@@ -1,0 +1,14 @@
+{
+	"_source": "19b985f52e11",
+	"title": "In piano o inclinata",
+	"summary": "Di quanto la fotocamera era girata di lato. Un’inclinazione piccola si vede facilmente su una linea lunga e piatta come il mare; una grande può sembrare una scelta.",
+	"figures.turn.edit": "il tuo browser ruota la foto e la ingrandisce quanto basta per non lasciare angoli vuoti.",
+	"figures.turn.caption": "Muovi il cursore per ruotare la foto. La linea tratteggiata resta orizzontale. Il numero indica quanta parte dell’immagine resta dopo il taglio degli angoli.",
+	"figures.two.before.label": "Come sul sito",
+	"figures.two.after.alt": "La stessa barca e la stessa riva ruotate di 2 gradi in senso orario. Ora la linea della riva scende verso destra.",
+	"figures.two.after.label": "Ruotata di 2°",
+	"figures.two.edit": "ruotata di 2 gradi in senso orario e ritagliata nello stesso formato.",
+	"figures.two.caption": "La stessa riva, come sul sito e ruotata di 2 gradi. Sul confine tra le due versioni si vede di quanto si sposta la linea.",
+	"figures.shore.caption": "Due bordi sulla riva lontana, misurati sulla foto. Si scostano dall’orizzontale di 0,3 e 0,2 gradi.",
+	"figures.beams.caption": "Qui le travi hanno una pendenza da 10 a 11 gradi, e il montante si scosta dalla verticale di meno di 1 grado. Le linee inclinate da sole non mostrano se la fotocamera era inclinata."
+}

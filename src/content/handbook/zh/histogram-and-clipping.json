@@ -1,0 +1,23 @@
+{
+	"_source": "2f3c751b2b86",
+	"title": "直方图与细节丢失",
+	"summary": "一张小图，显示照片里暗的、中间的和亮的点各有多少。很亮或很暗的区域丢失了细节时，它可能会显示出来。",
+	"figures.tree.steps.0.label": "网站原样",
+	"figures.tree.steps.0.alt": "浅色天空下，绿色草坪上的一棵深色的树，草地上画着这张照片的直方图。线条在左边缘附近有一个高峰，向右逐渐下降，到右边缘又升成第二个高峰。",
+	"figures.tree.steps.0.note": "右边缘的高峰来自天空。照片约有 11% 接近纯白。",
+	"figures.tree.steps.1.label": "更暗",
+	"figures.tree.steps.1.alt": "同一棵树，画面较暗，天空是均匀的灰色。直方图的线条被推向左边，右边三分之一是空的。",
+	"figures.tree.steps.1.note": "图形向左移。白色的天空变灰，里面没有出现新的云。",
+	"figures.tree.steps.2.label": "更亮",
+	"figures.tree.steps.2.alt": "同一棵树，画面较亮，天空是纯白。直方图的右边缘堆满了，细小的树枝颜色更淡。",
+	"figures.tree.steps.2.note": "图形向右移。现在约有 32% 接近纯白。",
+	"figures.tree.edit": "把成品照片的光分别减少和增加了一挡半。",
+	"figures.tree.caption": "直方图是根据这几张图片计算的，线条稍作平滑。最高的峰在图框顶端被截掉，这样才能看清其余部分。",
+	"figures.ends.items.0.alt": "近乎白色的天空前有三根古代石柱，左下方是这张照片的直方图。高峰在右边缘。",
+	"figures.ends.items.0.label": "偏右",
+	"figures.ends.items.0.note": "照片约有 28% 接近纯白。",
+	"figures.ends.items.1.alt": "深色垫子上的一块阳光，左下方是这张照片的直方图。高峰在左边缘，靠近右边有一处较低的隆起。",
+	"figures.ends.items.1.label": "偏左",
+	"figures.ends.items.1.note": "照片约有 40% 接近纯黑。",
+	"figures.ends.caption": "两个场景，两种形状。白色的天空和黑色的阴影都会在边缘形成高峰，不管有没有人想在那里看到细节。"
+}

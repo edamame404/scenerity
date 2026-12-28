@@ -1,0 +1,21 @@
+{
+	"_source": "4a9201a8db74",
+	"title": "Speichern für Bildschirm oder Druck",
+	"summary": "Eine kleinere Datei öffnet sich schneller und verliert Einzelheiten. Bildschirm und Druck brauchen unterschiedliche Größen, Schärfe und Farben.",
+	"figures.size.before.alt": "Ein Ausschnitt eines Palmblatts vor einer Steinmauer. Dünne Linien laufen an den grünen Blattstreifen entlang, und auf der Mauer ist feines Korn zu sehen.",
+	"figures.size.before.label": "Volle Größe",
+	"figures.size.after.alt": "Derselbe Ausschnitt, weichgezeichnet. Die dünnen Linien in den Blattstreifen und das Korn auf der Mauer sind weg, die Umrisse der Blattstreifen bleiben.",
+	"figures.size.after.label": "Kleine Kopie, vergrößert",
+	"figures.size.edit": "ein Ausschnitt wurde herausgeschnitten und die zweite Fassung leicht weichgezeichnet.",
+	"figures.size.caption": "Eine Nachahmung einer Kopie, die in der Breite ein Viertel der Pixel hat und wieder vergrößert wurde. Die Stärke der Unschärfe wurde an eine solche Kopie angepasst. Die Umrisse bleiben, und die dünnen Linien auf dem Blatt verschwinden.",
+	"figures.weight.items.0.label": "478 KB",
+	"figures.weight.items.0.note": "Viele dünne Kanten und Korn.",
+	"figures.weight.items.1.label": "146 KB",
+	"figures.weight.items.1.note": "Große dunkle Flächen mit wenig Einzelheiten.",
+	"figures.weight.caption": "Beide Fotos messen 1818 mal 1228 Pixel. Die Zahlen geben die Größe eines Test-JPEGs an, das aus dem jeweiligen veröffentlichten Foto mit demselben Programm in Qualität 80 erstellt wurde.",
+	"figures.darker.before.label": "Wie veröffentlicht",
+	"figures.darker.after.alt": "Dasselbe Palmblatt mit halb so viel Licht. Das Grün ist matter, und die Büsche rechts versinken im Dunkeln.",
+	"figures.darker.after.label": "Dunkler",
+	"figures.darker.edit": "das ganze Foto wurde um eine Blendenstufe abgedunkelt, das ist die Hälfte des Lichts.",
+	"figures.darker.caption": "Eine Nachahmung eines Drucks, der dunkler ausfällt als das Bild auf dem Bildschirm. Wie groß der Unterschied ist, hängt vom Bildschirm, vom Papier und vom Licht im Raum ab."
+}

@@ -28,13 +28,13 @@ The list of languages is `LANGUAGES` in `src/i18n.ts`. English has no prefix; ev
 - English and Ukrainian texts live in `src/i18n.ts`, `src/data/glossary.ts` and next to each photo in `src/content/`.
 - Every other language lives in `src/locales/<code>/`: `ui.json` (interface, About page, place names), `glossary.json`, `study.json` (labels of the Study tool in the photo viewer) and `albums/<album>.json` with a title, a summary and, per photo file, `alt` and `caption`.
 - A missing text shows in English and breaks nothing. After adding photos, albums, places or interface words, run `node scripts/check-locales.mjs` and fill in what it lists, in every language.
-- To add a language: one line in `LANGUAGES` and a new folder in `src/locales/`.
+- To add a language: one line in `LANGUAGES`, a new folder in `src/locales/` and the handbook in `src/content/handbook/<code>/`.
 - A page that does not exist in every language passes `langs={['en', 'uk']}` to `Base`, so the switch and the hreflang tags leave the others out.
 - The switch itself is `src/components/LangPicker.astro`; `/lab/languages/` (dev only) shows its variants side by side.
 
 ## Handbook
 
-`/handbook/` and `/uk/handbook/`: one article per camera setting, composition method, light reading and editing step, with the site's own photos as samples. How to write one: `src/content/handbook/README.md`. Check with `node scripts/handbook/check.mjs`.
+`/handbook/`, `/uk/handbook/`, `/de/handbook/` and so on: one article per camera setting, composition method, light reading and editing step, with the site's own photos as samples. How to write one: `src/content/handbook/README.md`. Check with `node scripts/handbook/check.mjs`.
 
-- It exists in English and Ukrainian (`HANDBOOK_LANGS` in `src/lib/handbook-langs.ts`); the menu item shows only in these.
+- It exists in every language of the site. English and Ukrainian are the originals; the other languages are translated from the English into `src/content/handbook/<lang>/`, and unlike the rest of the site a missing or unfinished translation stops the build. `HB_PARTIAL=1 npx astro build` (or `dev`) leaves unfinished pages out, for trials only.
 - Only finished articles show. Chapters and their order are in `src/data/handbook-chapters.json`; a slug listed there without an article shows nowhere.

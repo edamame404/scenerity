@@ -1,0 +1,21 @@
+{
+	"_source": "4a9201a8db74",
+	"title": "Salvar para a tela ou para a impressão",
+	"summary": "Um arquivo menor abre mais rápido e perde detalhes. Uma tela e uma impressão precisam de tamanho, nitidez e cor diferentes.",
+	"figures.size.before.alt": "Um detalhe de uma folha de palmeira na frente de uma parede de pedra. Linhas finas correm ao longo das tiras verdes da folha, e um grão fino aparece na parede.",
+	"figures.size.before.label": "Tamanho original",
+	"figures.size.after.alt": "O mesmo detalhe, menos nítido. As linhas finas dentro das tiras da folha e o grão da parede sumiram, e os contornos das tiras continuam.",
+	"figures.size.after.label": "Cópia pequena ampliada",
+	"figures.size.edit": "um detalhe foi recortado, e a segunda versão foi levemente desfocada.",
+	"figures.size.caption": "Uma imitação de uma cópia com um quarto dos pixels na largura, ampliada de novo. A quantidade de desfoque foi ajustada para corresponder a uma cópia assim. Os contornos ficam, e as linhas finas da folha somem.",
+	"figures.weight.items.0.label": "478 KB",
+	"figures.weight.items.0.note": "Muitos contornos finos e grão.",
+	"figures.weight.items.1.label": "146 KB",
+	"figures.weight.items.1.note": "Grandes áreas escuras com poucos detalhes.",
+	"figures.weight.caption": "As duas fotos medem 1818 por 1228 pixels. Os números mostram o tamanho de um JPEG de teste feito de cada foto publicada, com o mesmo programa e qualidade 80.",
+	"figures.darker.before.label": "Como no site",
+	"figures.darker.after.alt": "A mesma folha de palmeira com metade da luz. O verde está mais apagado, e os arbustos à direita somem no escuro.",
+	"figures.darker.after.label": "Mais escura",
+	"figures.darker.edit": "a foto inteira foi escurecida em um ponto, o que equivale a metade da luz.",
+	"figures.darker.caption": "Uma imitação de uma impressão que sai mais escura que a tela. O tamanho da diferença depende da tela, do papel e da luz do ambiente."
+}

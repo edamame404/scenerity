@@ -1,0 +1,23 @@
+{
+	"_source": "966c71fd1a47",
+	"title": "Regola dei terzi",
+	"summary": "Due linee orizzontali e due verticali dividono l’inquadratura in nove parti uguali, e il soggetto va su una linea o dove due linee si incrociano.",
+	"figures.swan.steps.0.label": "Terzi",
+	"figures.swan.steps.0.alt": "Un cigno bianco sull’acqua nera accanto a una passerella, con le linee dei terzi disegnate sulla foto. L’incrocio in basso a sinistra cade vicino al corpo del cigno.",
+	"figures.swan.steps.0.note": "Linee al 33,3 e al 66,7 per cento della larghezza e dell’altezza.",
+	"figures.swan.steps.1.label": "Sezione aurea",
+	"figures.swan.steps.1.alt": "Lo stesso cigno con le linee della sezione aurea, che stanno un po’ più vicine al centro. L’incrocio in basso a sinistra è ancora vicino al cigno.",
+	"figures.swan.steps.1.note": "Linee al 38,2 e al 61,8 per cento, un po’ più vicine al centro.",
+	"figures.swan.caption": "In tutte e due le griglie il corpo del cigno si trova intorno all’incrocio in basso a sinistra. Tra una griglia e l’altra c’è circa il 5 per cento dell’inquadratura, meno della grandezza dell’uccello.",
+	"figures.leaf.steps.0.label": "Come sul sito",
+	"figures.leaf.steps.0.alt": "Una piccola foglia arancione su acqua verde chiaro, un po’ più in basso e più a destra dell’incrocio dei terzi in basso a destra.",
+	"figures.leaf.steps.0.note": "La foglia è un po’ più all’esterno dell’incrocio in basso a destra, al 72 per cento della larghezza e dell’altezza della foto pubblicata.",
+	"figures.leaf.steps.1.label": "Su un incrocio",
+	"figures.leaf.steps.1.alt": "La stessa foglia, più grande in un ritaglio più stretto, proprio sull’incrocio dei terzi in basso a destra.",
+	"figures.leaf.steps.1.note": "La foglia sta sull’incrocio, e alla sua sinistra c’è circa il doppio dell’acqua che c’è alla sua destra.",
+	"figures.leaf.steps.2.label": "Al centro",
+	"figures.leaf.steps.2.alt": "La stessa foglia al centro di un ritaglio della stessa grandezza, dentro la parte centrale della griglia.",
+	"figures.leaf.steps.2.note": "La stessa quantità d’acqua da ogni lato.",
+	"figures.leaf.edit": "due ritagli della stessa foto, tutti e due della stessa grandezza. Ognuno conserva il 30 per cento della foto pubblicata.",
+	"figures.leaf.caption": "Una foglia in tre posizioni. Tra i due ritagli cambia solo il posto della foglia; la sua grandezza resta la stessa."
+}

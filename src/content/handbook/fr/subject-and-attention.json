@@ -1,0 +1,23 @@
+{
+	"title": "Ce que l’œil trouve en premier",
+	"summary": "Une photo peut parler d’une seule chose ou de plusieurs. Les visages, le texte et un fort contraste ont tendance à attirer l’œil, qu’ils soient ou non le sujet.",
+	"figures.sign.before.label": "Version publiée",
+	"figures.sign.before.alt": "Une mouette sur un panneau jaune où l’on lit « Genève Pâquis », sous un ciel nuageux. Un cadre est dessiné autour des lettres et un autre autour de la mouette.",
+	"figures.sign.after.label": "Floue",
+	"figures.sign.after.alt": "La même photo, très floue. Le panneau est un bloc jaune foncé sur un ciel pâle, la mouette est une petite tache grise, et on ne peut pas lire les lettres.",
+	"figures.sign.edit": "toute la photo a été rendue floue de façon égale.",
+	"figures.sign.caption": "Les cadres marquent les lettres et la mouette, deux sortes de choses que les gens ont souvent regardées dans les études. Ils ont été placés à la main ; le regard de personne n’a été mesuré sur cette photo. La version floue ne garde que les grandes différences de lumière et de couleur, un peu comme quand on ferme les yeux à moitié.",
+	"figures.swan.steps.0.label": "Les deux",
+	"figures.swan.steps.0.alt": "Un cygne blanc debout dans une eau peu profonde, dans la moitié basse de l’image. Au-dessus de lui, un panneau rouge d’interdiction de fumer est peint sur une jetée en béton.",
+	"figures.swan.steps.0.note": "La photo publiée, avec deux choses à regarder : le cygne et le panneau.",
+	"figures.swan.steps.1.label": "Le cygne",
+	"figures.swan.steps.1.alt": "Seulement le cygne, l’eau et le pied de la jetée. Le panneau rouge est hors du cadre.",
+	"figures.swan.steps.1.note": "Le panneau a disparu, et avec lui le lien entre les deux.",
+	"figures.swan.steps.2.label": "Le panneau",
+	"figures.swan.steps.2.alt": "Seulement la jetée, avec le panneau rouge sur son mur et un second, aplati, sur le dessus. Le cygne est hors du cadre.",
+	"figures.swan.steps.2.note": "Un second panneau rouge, sur le dessus de la jetée, se remarque plus facilement ici.",
+	"figures.swan.edit": "deux recadrages de la même photo. Chacun garde un quart de la photo publiée.",
+	"figures.swan.caption": "Une photo avec deux sujets, puis chacun d’eux seul. Dans l’image entière, le cygne est la plus claire des grandes choses, et le panneau la plus grande des choses rouges.",
+	"figures.street.caption": "La ligne entoure la bande de ciel au-dessus du scooter, qui va jusqu’au bord supérieur. Sur une échelle de 0 (noir) à 100 (blanc), le ciel est à environ 96, et l’avant du scooter un peu au-dessous de 60.",
+	"_source": "5adfaab377c3"
+}

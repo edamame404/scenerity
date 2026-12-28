@@ -1,0 +1,17 @@
+{
+	"title": "La place de l’horizon",
+	"summary": "Un horizon haut donne de la place au sol ou à l’eau, un horizon bas au ciel, et un horizon au milieu partage l’image en deux.",
+	"figures.city.steps.0.label": "Bas",
+	"figures.city.steps.0.alt": "Une vue large sur une ville, sous des nuages gris et bleus. Les collines lointaines rejoignent le ciel presque aux trois quarts de la hauteur en partant du haut, et la ville est une bande sombre en bas, traversée par une bande de soleil.",
+	"figures.city.steps.0.note": "La ligne est à 72 % de la hauteur en partant du haut. Les nuages occupent la plus grande partie de l’image, et la ville est une bande au-dessous.",
+	"figures.city.steps.1.label": "Près du milieu",
+	"figures.city.steps.1.alt": "La même ville et les mêmes nuages. Les collines lointaines rejoignent maintenant le ciel un peu au-dessous du milieu, et l’on voit davantage de rangées de bâtiments.",
+	"figures.city.steps.1.note": "La ligne est à 56 % de la hauteur en partant du haut. Le ciel a encore un peu plus de place que la terre.",
+	"figures.city.steps.2.label": "Haut",
+	"figures.city.steps.2.alt": "La même ville, plus claire. Les collines lointaines rejoignent le ciel à un peu plus d’un tiers de la hauteur en partant du haut, et des rues, des toits et des arbres remplissent le reste de l’image.",
+	"figures.city.steps.2.note": "La ligne est à 36 % de la hauteur en partant du haut. Près des deux tiers de l’image montrent la terre, avec des rangées de toits, des rues et des arbres.",
+	"figures.city.caption": "Trois photos d’une même vue, prises à quelques secondes d’intervalle. La ligne en pointillé marque l’endroit où les collines lointaines rejoignent le ciel, au bord gauche ; plus à droite, un nuage les couvre. L’appareil a aussi un peu tourné sur le côté. La version basse est moins nette, et la version haute est plus claire.",
+	"figures.middle.caption": "La ligne de la rive lointaine passe presque exactement au milieu. La personne qui nage est dans la moitié du bas, les montagnes et le ciel dans celle du haut.",
+	"figures.wave.caption": "Ici, le bord lointain de l’eau n’est qu’à 8 % de la hauteur en partant du haut. Presque toute l’image verticale appartient à la mer.",
+	"_source": "fbdc2cef1e0b"
+}

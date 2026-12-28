@@ -1,0 +1,14 @@
+{
+	"_source": "19b985f52e11",
+	"title": "水平与倾斜",
+	"summary": "相机向一侧转了多少。在海面这样又长又平的线上，小倾斜很容易看出来；大倾斜则可能像是有意为之。",
+	"figures.turn.edit": "由浏览器旋转照片，并放大到刚好没有空白角。",
+	"figures.turn.caption": "移动滑块来旋转照片。虚线始终保持水平。数字表示裁掉四角之后，画面还剩多少。",
+	"figures.two.before.label": "网站原样",
+	"figures.two.after.alt": "同一艘小船和同一道岸线，顺时针转了 2 度。岸线现在向右下方倾斜。",
+	"figures.two.after.label": "转了 2°",
+	"figures.two.edit": "顺时针旋转 2 度，并裁成原来的形状。",
+	"figures.two.caption": "同一道岸线，一边是网站原样，一边转了 2 度。在两者的交界处，可以看到线移动了多少。",
+	"figures.shore.caption": "远处岸上的两条边，是在照片上量出来的。它们与水平线相差 0.3 度和 0.2 度。",
+	"figures.beams.caption": "这里的横梁倾斜 10 到 11 度，而立柱与竖直方向相差不到 1 度。光凭斜线，看不出相机有没有倾斜。"
+}

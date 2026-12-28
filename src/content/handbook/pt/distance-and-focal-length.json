@@ -1,0 +1,22 @@
+{
+	"_source": "37f194faceed",
+	"title": "Distância e distância focal",
+	"summary": "O zoom muda quanto da cena cabe no quadro. Andar muda o tamanho que as coisas próximas e distantes parecem ter umas ao lado das outras.",
+	"figures.views.steps.0.label": "18 mm, como foi tirada",
+	"figures.views.steps.0.alt": "A foto inteira. Um cisne branco em água verde, na parte inferior esquerda, e uma ponte e uma fileira de prédios da cidade ao longo do alto.",
+	"figures.views.steps.0.note": "Cerca de 66 graus de um lado ao outro.",
+	"figures.views.steps.1.label": "28 mm",
+	"figures.views.steps.1.alt": "A mesma foto com um quadro marcado em volta do cisne, com cerca de dois terços da largura dela. A ponte e os prédios estão escurecidos.",
+	"figures.views.steps.1.note": "Conserva 41% da imagem.",
+	"figures.views.steps.2.label": "35 mm",
+	"figures.views.steps.2.alt": "A mesma foto com um quadro menor em volta do cisne, com cerca de metade da largura da foto. Só resta água em volta da ave.",
+	"figures.views.steps.2.note": "Conserva 26%.",
+	"figures.views.steps.3.label": "55 mm",
+	"figures.views.steps.3.alt": "A mesma foto com um quadro pequeno bem próximo do cisne, com cerca de um terço da largura da foto.",
+	"figures.views.steps.3.note": "Conserva 11%. Cerca de 24 graus de um lado ao outro.",
+	"figures.views.caption": "Os quadros foram calculados. Eles mostram mais ou menos o que uma distância focal maior abrangeria do mesmo lugar, na mesma câmera.",
+	"figures.rooftops.items.0.label": "Zoom aberto, como foi tirada",
+	"figures.rooftops.items.1.label": "Zoom fechado, como foi tirada",
+	"figures.rooftops.caption": "Duas fotos do mesmo lugar. A caixa mostra mais ou menos o que a segunda abrange. O telhadinho marcado da janela de mansarda próxima tem um pouco menos que o dobro da largura da borda marcada da torrinha atrás dela, nas duas fotos. A câmera também aponta em uma direção um pouco diferente, e as nuvens se moveram.",
+	"figures.harbour.caption": "A vista aqui é tão estreita quanto no último passo do cisne, acima. Os barcos, a fileira de prédios e a montanha com neve parecem empilhados um atrás do outro. O quadro contém uma fatia estreita da vista, e o entorno amplo, que mostraria as distâncias, ficou de fora."
+}

@@ -1,0 +1,23 @@
+{
+	"title": "D’où vient la lumière",
+	"summary": "La lumière de face montre la couleur, la lumière de côté montre la texture, et la lumière de derrière donne des silhouettes et des bords lumineux. Les ombres vous disent à laquelle vous avez affaire.",
+	"figures.sides.steps.0.label": "De face",
+	"figures.sides.steps.0.alt": "Un clocher de briques devant un ciel bleu. Les deux murs visibles sont au soleil et presque partout d’un orange uniforme. Il y a des ombres sous les corniches, à l’intérieur des arcs et à côté des petites barres de métal.",
+	"figures.sides.steps.0.note": "Le soleil est du côté du photographe. Les deux murs sont éclairés, et la couleur de la brique se voit bien.",
+	"figures.sides.steps.1.label": "De côté",
+	"figures.sides.steps.1.alt": "Une personne de profil, tournée vers la gauche, en pull à torsades. Le front et l’avant du visage sont clairs, la joue près de l’oreille et le côté du cou sont dans l’ombre. Les deux troncs d’arbre derrière elle sont aussi plus clairs à gauche et plus sombres à droite.",
+	"figures.sides.steps.1.note": "Le soleil vient de la gauche. Le côté gauche du visage et des troncs est clair, le reste est dans l’ombre. De petites ombres dessinent le motif du tricot.",
+	"figures.sides.steps.2.label": "D’en haut",
+	"figures.sides.steps.2.alt": "Trois cœurs faits de petits blocs sur un mur rainuré. Les faces supérieures des blocs sont claires, celles du bas sont sombres, et une ombre s’étend sous chaque cœur.",
+	"figures.sides.steps.2.note": "Le dessus des blocs est clair et le dessous sombre. L’ombre de chaque cœur se trouve sous lui.",
+	"figures.sides.steps.3.label": "De derrière",
+	"figures.sides.steps.3.alt": "Une feuille de palmier en éventail, d’un vert vif et lumineux, devant un mur et des buissons sombres et flous.",
+	"figures.sides.steps.3.note": "La feuille est fine : la lumière la traverse, et elle s’illumine devant le mur plus sombre.",
+	"figures.sides.caption": "Quatre photos de sujets différents : la lumière n’est donc pas la seule chose qui change de l’une à l’autre. Regardez dans chacune où tombent les ombres.",
+	"figures.behind.items.0.label": "Choses opaques",
+	"figures.behind.items.0.note": "Les personnes et la roche ne laissent pas passer la lumière et deviennent des formes sombres.",
+	"figures.behind.items.1.label": "Gouttes d’eau",
+	"figures.behind.items.1.note": "Les embruns laissent passer la lumière et la dispersent. Ils sont donc plus clairs que la plus grande partie de la mer autour d’eux.",
+	"figures.behind.caption": "Sur les deux photos, la lumière vient de derrière. Sur la première, les personnes sont plus sombres que le ciel. Sur la seconde, le soleil est près du coin supérieur droit, et les embruns brillent.",
+	"_source": "5d7c45f5ab34"
+}

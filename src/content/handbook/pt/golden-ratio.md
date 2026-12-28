@@ -1,0 +1,44 @@
+## O que é
+
+Divida uma linha em duas partes desiguais, de modo que a maior tenha cerca de 1,618 vez o comprimento da menor. A linha inteira terá então cerca de 1,618 vez o comprimento da parte maior. Essa é a proporção áurea.
+
+Em uma foto, isso dá duas linhas verticais e duas horizontais, a 38% e a 62% da largura e da altura (em inglês, phi grid). Como na [regra dos terços](handbook:rule-of-thirds), o assunto vai em uma linha ou onde duas linhas se cruzam.
+
+[[grids]]
+
+## O que muda quando você usa a proporção
+
+O assunto sai do meio, mas um pouco menos do que com os terços. Cada linha fica cerca de 5% do quadro mais perto do centro.
+
+Um assunto pequeno pode ficar em uma das grades e fora da outra. Um maior muitas vezes encosta nas duas.
+
+[[move]]
+
+## O retângulo áureo
+
+Um quadro também pode ter essa proporção: o lado maior tem 1,618 vez o comprimento do menor. Corte um quadrado de uma das pontas, e o pedaço que sobra tem de novo o mesmo formato. A [espiral áurea](handbook:golden-spiral) é desenhada passando por quadrados assim. As linhas a 38% e a 62% servem para um quadro de qualquer [formato](handbook:aspect-ratio).
+
+[[rectangle]]
+
+## O que isso custa
+
+- O Lightroom tem essa grade entre as sobreposições da ferramenta de corte, e algumas câmeras podem mostrá-la enquanto você fotografa.
+- Mudar o assunto de lugar em uma foto pronta significa cortar.
+- As duas grades são tão próximas que o lugar de um assunto raramente mostra qual delas foi usada, se é que alguma foi.
+
+## O que os estudos encontraram
+
+**Na história.** Salvador Dalí usou a proporção de propósito, em uma pintura da Última Ceia. A afirmação de que o Partenon foi construído com base nela está, em grande parte, desacreditada. Um estudo de 1999 com 565 pinturas concluiu que o lado maior da tela tinha, em média, 1,34 vez o comprimento do menor. Às vezes se diz que os terços são uma proporção áurea simplificada, mas não foi encontrada nenhuma prova disso.
+
+**Em testes com retângulos.** Por volta de 1876, Gustav Fechner observou que as pessoas preferiam retângulos próximos desse formato. Uma revisão de 1995 concluiu que parece haver, sim, efeitos reais, facilmente perturbados por métodos descuidados. Em 2010, 79 pessoas tiveram, como grupo, apenas preferências fracas, enquanto cada pessoa em separado tinha preferências fortes e muito diferentes das demais.
+
+**Em imagens.** Em 2015, as pessoas não mostraram preferência clara por imagens de arte com o objeto principal na proporção áurea em relação a imagens com ele no centro ou a três quartos. Em 2016, 104 estudantes na Espanha escolheram entre versões alteradas de pinturas de Mondrian. Eles preferiram a proporção áurea a uma divisão em um sexto, mas não a uma divisão ao meio. Um estudo de 2011 relata uma preferência consistente por imagens com essa proporção em relação às mesmas imagens esticadas ou comprimidas.
+
+**Em fotos.** Em uma pesquisa on-line de 2021 com nove pares de fotos, feita por autores de uma escola de ensino médio, a proporção áurea não teve vantagem no conjunto. A grade mostrada aqui e a espiral áurea também não tiveram; outra disposição baseada na proporção foi escolhida com mais frequência. Um estudo sobre selfies de não profissionais encontrou pouco apoio para a proporção áurea ou para os terços.
+
+Dos estudos de 1995, 2010, 2011, 2015 e 2021 e do estudo sobre selfies, só os resumos foram lidos. A história e o resultado de Fechner vêm da Wikipédia.
+
+## Para experimentar
+
+- Corte uma foto duas vezes, com o assunto em uma linha dos terços e depois em uma linha áurea. Olhe para as duas no dia seguinte, sem as grades.
+- Pegue uma foto com um assunto pequeno e outra com um grande. Ligue cada uma das grades e veja em quais linhas eles encostam.

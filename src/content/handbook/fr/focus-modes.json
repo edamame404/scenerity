@@ -1,0 +1,12 @@
+{
+	"_source": "03b7f761fcfe",
+	"title": "Mise au point unique ou suivi continu",
+	"summary": "L’appareil peut faire la mise au point une fois et la garder, ou continuer à l’ajuster pendant que le sujet bouge. Chaque mode échoue dans des situations différentes.",
+	"figures.still.items.0.label": "Reste en place",
+	"figures.still.items.0.note": "La distance jusqu’au banc ne change que si l’appareil bouge.",
+	"figures.still.items.1.label": "Bouge",
+	"figures.still.items.1.note": "La distance jusqu’à un oiseau en vol peut changer entre la mise au point et la photo.",
+	"figures.still.caption": "Deux situations pour lesquelles les deux modes ont été conçus. Le mode de mise au point utilisé pour ces photos n’est pas indiqué ici, et une photo ne le montre pas.",
+	"figures.runner.caption": "Un coureur sur l’allée d’un parc, signalé par un cadre. Une personne qui vient vers l’appareil à 3 mètres par seconde est plus proche de 60 centimètres au bout d’un cinquième de seconde.",
+	"figures.glass.caption": "Des vitres lisses, des formes floues derrière du verre dépoli et des châssis qui se répètent. Le faible contraste, le verre et les motifs répétés figurent tous sur la liste, établie par un fabricant, de ce qui est difficile pour l’autofocus. Les châssis noirs, eux, ont des contours nets."
+}

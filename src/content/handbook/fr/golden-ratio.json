@@ -1,0 +1,23 @@
+{
+	"title": "Nombre d’or",
+	"summary": "Chaque ligne divise l’image de sorte que la grande partie mesure environ 1,6 fois la petite. Les lignes sont proches des tiers, et les tests qui cherchent à savoir si les gens les préfèrent se contredisent.",
+	"figures.grids.steps.0.label": "Nombre d’or",
+	"figures.grids.steps.0.alt": "Une fleur ronde et violette sur une longue tige devant un ciel bleu, avec les lignes du nombre d’or dessinées sur la photo. L’intersection en haut à gauche est au bord inférieur de la tête de la fleur.",
+	"figures.grids.steps.0.note": "Lignes à 38,2 et 61,8 % de la largeur et de la hauteur. Les bandes du milieu sont plus étroites que celles des bords.",
+	"figures.grids.steps.1.label": "Tiers",
+	"figures.grids.steps.1.alt": "La même fleur avec les lignes des tiers. L’intersection en haut à gauche est dans la partie gauche de la tête de la fleur.",
+	"figures.grids.steps.1.note": "Lignes à 33,3 et 66,7 %. Toutes les bandes sont égales.",
+	"figures.grids.steps.2.label": "Les deux",
+	"figures.grids.steps.2.alt": "La même fleur avec les deux grilles, les tiers en pointillé. Chaque ligne du nombre d’or longe une ligne des tiers, un peu plus près du milieu, et la tête de la fleur couvre l’intersection en haut à gauche des deux grilles.",
+	"figures.grids.steps.2.note": "Les tiers sont les lignes en pointillé. L’écart est de 4,9 % de la largeur ou de la hauteur.",
+	"figures.grids.caption": "La tête de la fleur est plus large que l’écart entre les deux grilles : elle couvre donc une intersection de chacune.",
+	"figures.move.before.label": "Sur les tiers",
+	"figures.move.before.alt": "La fleur dans un cadrage plus serré. Le milieu de sa tête est sur l’intersection des tiers en haut à gauche.",
+	"figures.move.after.label": "Sur le nombre d’or",
+	"figures.move.after.alt": "La fleur dans un recadrage de même taille. Le milieu de sa tête est sur l’intersection du nombre d’or en haut à gauche, légèrement plus bas et plus à droite.",
+	"figures.move.edit": "deux recadrages de la même photo, de même taille. Chacun garde 49 % de la photo publiée.",
+	"figures.move.caption": "La même fleur à la même taille, d’abord sur une intersection des tiers, puis sur une intersection du nombre d’or.",
+	"figures.rectangle.alt": "Un petit bateau sombre sur la mer au coucher du soleil, avec un rectangle d’or marqué sur la photo. De fines bandes en haut et en bas sont assombries. Une ligne verticale divise le rectangle en un carré à gauche, où se trouve le bateau, et un rectangle étroit et vertical à droite.",
+	"figures.rectangle.caption": "Le rectangle d’or garde 93 % de cette photo 3:2. La partie à gauche de la ligne est un carré. La partie à droite est un rectangle d’or plus petit, à la verticale.",
+	"_source": "a9494ae9c133"
+}

@@ -1,0 +1,15 @@
+{
+	"_source": "48acce1eedfe",
+	"title": "RAW、JPEG、HEIF",
+	"summary": "RAWファイルは多くのデータを残しますが、現像が必要です。JPEGはすぐに使えますが、あとから変えられる余地は少なくなります。",
+	"figures.two-files.steps.0.label": "カメラのJPEG",
+	"figures.two-files.steps.0.alt": "重い灰色の雲の下、日の当たる湖畔の邸宅。色は落ち着いて暖かみがあり、芝生、小道、左の木はほとんど黒い。",
+	"figures.two-files.steps.1.label": "明るくしたJPEG",
+	"figures.two-files.steps.1.alt": "JPEGを明るくしたもの。芝生と小道がくすんだ色で見え、空の上のほうの大部分は真っ白になっている。",
+	"figures.two-files.steps.2.label": "現像したRAW",
+	"figures.two-files.steps.2.alt": "同じ撮影のRAWファイル。雲は青みのある灰色で、草の緑はより鮮やかだが、芝生、小道、木はやはりとても暗い。",
+	"figures.two-files.steps.3.label": "明るくしたRAW",
+	"figures.two-files.steps.3.alt": "RAWファイルを明るめに現像したもの。草は明るい緑で、木の枝がはっきり見え、上のほうには淡い雲がまだ残っている。",
+	"figures.two-files.edit": "JPEGを2段明るくしました。光の量で4倍にあたります。",
+	"figures.two-files.caption": "1回の撮影を、カメラが2つのファイルで保存したものです。色が違うのは、JPEGにはカメラの色の設定が混ざっていて、RAWを現像したソフトはそれを使わなかったためです。明るくした版は、どちらも2段明るくする設定にしました。JPEGはちょうどその分だけ明るくなり、写真の約5分の1が真っ白になりました。RAWのソフトは、それ以上のことを自動で行います。芝生と小道は約2.6段明るくなり、いちばん明るい部分は抑えられました。そのため、地面と空に見える違いは、ファイルの違いだけによるものではありません。"
+}

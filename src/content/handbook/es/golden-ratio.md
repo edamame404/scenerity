@@ -1,0 +1,44 @@
+## Qué es
+
+Divide una línea en dos partes desiguales, de modo que la mayor mida unas 1,618 veces lo que mide la menor. Entonces la línea entera mide también unas 1,618 veces lo que mide la parte mayor. Eso es la proporción áurea.
+
+En una foto salen así dos líneas verticales y dos horizontales, al 38 y al 62 % del ancho y del alto (cuadrícula phi). Igual que con la [regla de los tercios](handbook:rule-of-thirds), el motivo va sobre una línea o donde se cruzan dos.
+
+[[grids]]
+
+## Qué cambia cuando la usas
+
+El motivo sale del centro, aunque un poco menos que con los tercios. Cada línea está alrededor de un 5 % del encuadre más cerca del centro.
+
+Un motivo pequeño puede caer en una cuadrícula y no en la otra. Uno más grande suele tocar las dos.
+
+[[move]]
+
+## El rectángulo áureo
+
+Un encuadre también puede tener esta proporción: su lado largo mide 1,618 veces lo que mide el corto. Corta un cuadrado en un extremo y el trozo que queda vuelve a tener la misma forma. La [espiral áurea](handbook:golden-spiral) se dibuja a través de esos cuadrados. Las líneas al 38 y al 62 % sirven para un encuadre de cualquier [formato](handbook:aspect-ratio).
+
+[[rectangle]]
+
+## Lo que cuesta
+
+- Lightroom tiene esta cuadrícula entre las guías de su herramienta de recorte, y algunas cámaras pueden mostrarla mientras haces la foto.
+- Mover el motivo en una foto ya hecha significa recortar.
+- Las dos cuadrículas están tan cerca que la posición de un motivo rara vez revela cuál se usó, si es que se usó alguna.
+
+## Qué encontraron los estudios
+
+**En la historia.** Salvador Dalí usó la proporción a propósito en un cuadro de la Última Cena. La afirmación de que el Partenón se construyó con ella está en gran parte desacreditada. Un estudio de 1999 sobre 565 cuadros encontró que el lado largo del lienzo medía de media 1,34 veces lo que el corto. A veces se dice que los tercios son una proporción áurea simplificada, pero no se ha encontrado ninguna prueba de ello.
+
+**En pruebas con rectángulos.** Hacia 1876, Gustav Fechner encontró que la gente prefería rectángulos de forma cercana a esta. Una revisión de 1995 concluyó que sí parece haber efectos reales, que se alteran con facilidad si el método es descuidado. En 2010, 79 personas mostraron como grupo solo preferencias débiles, mientras que cada persona por separado las tenía fuertes y muy distintas de las de otras.
+
+**En imágenes.** En 2015, la gente no mostró una preferencia clara por las imágenes artísticas con el objeto principal en la proporción áurea frente a las que lo tenían en el centro o a tres cuartos. En 2016, 104 estudiantes en España eligieron entre versiones modificadas de cuadros de Mondrian. Prefirieron la proporción áurea a una división a un sexto, pero no a una división por la mitad. Un estudio de 2011 informa de una preferencia fiable por las imágenes con esta proporción frente a las mismas imágenes estiradas o comprimidas.
+
+**En fotos.** En una encuesta en línea de 2021 con nueve parejas de fotos, hecha por autores de un instituto de secundaria, la proporción áurea no tuvo ventaja en conjunto. Tampoco la tuvieron la cuadrícula que se muestra aquí ni la espiral áurea; otro esquema basado en la proporción se eligió más a menudo. Un estudio de selfis hechos por personas no profesionales encontró poco respaldo para la proporción áurea o los tercios.
+
+De los estudios de 1995, 2010, 2011, 2015 y 2021 y del de los selfis solo se han leído los resúmenes. La parte de historia y el resultado de Fechner vienen de Wikipedia.
+
+## Para probar
+
+- Recorta una foto dos veces, con el motivo sobre una línea de los tercios y luego sobre una línea áurea. Mira las dos un día después, sin las cuadrículas.
+- Haz una foto con un motivo pequeño y otra con uno grande. Activa cada cuadrícula y mira qué líneas tocan.

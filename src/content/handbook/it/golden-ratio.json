@@ -1,0 +1,23 @@
+{
+	"_source": "a9494ae9c133",
+	"title": "Sezione aurea",
+	"summary": "Ogni linea divide l’inquadratura in modo che la parte più grande sia circa 1,6 volte la più piccola. Le linee sono vicine ai terzi, e le prove per capire se le persone le preferiscono danno risultati discordanti.",
+	"figures.grids.steps.0.label": "Sezione aurea",
+	"figures.grids.steps.0.alt": "Un fiore viola rotondo su uno stelo alto contro il cielo azzurro, con le linee della sezione aurea disegnate sulla foto. L’incrocio in alto a sinistra è al bordo inferiore del fiore.",
+	"figures.grids.steps.0.note": "Linee al 38,2 e al 61,8 per cento della larghezza e dell’altezza. Le strisce di mezzo sono più strette di quelle esterne.",
+	"figures.grids.steps.1.label": "Terzi",
+	"figures.grids.steps.1.alt": "Lo stesso fiore con le linee dei terzi. L’incrocio in alto a sinistra è nella parte sinistra del fiore.",
+	"figures.grids.steps.1.note": "Linee al 33,3 e al 66,7 per cento. Tutte le strisce sono uguali.",
+	"figures.grids.steps.2.label": "Tutte e due",
+	"figures.grids.steps.2.alt": "Lo stesso fiore con tutte e due le griglie, i terzi con linee tratteggiate. Ogni linea aurea corre accanto a una linea dei terzi, un po’ più vicina al centro, e il fiore copre l’incrocio in alto a sinistra di tutte e due.",
+	"figures.grids.steps.2.note": "I terzi sono le linee tratteggiate. La distanza è il 4,9 per cento della larghezza o dell’altezza.",
+	"figures.grids.caption": "Il fiore è più largo della distanza tra le due griglie, quindi copre un incrocio di ciascuna.",
+	"figures.move.before.label": "Sui terzi",
+	"figures.move.before.alt": "Il fiore in un ritaglio più stretto. Il suo centro è sull’incrocio dei terzi in alto a sinistra.",
+	"figures.move.after.label": "Sulla sezione aurea",
+	"figures.move.after.alt": "Il fiore in un ritaglio della stessa grandezza. Il suo centro è sull’incrocio della sezione aurea in alto a sinistra, leggermente più in basso e più a destra.",
+	"figures.move.edit": "due ritagli della stessa foto, tutti e due della stessa grandezza. Ognuno conserva il 49 per cento della foto pubblicata.",
+	"figures.move.caption": "Lo stesso fiore alla stessa grandezza, prima su un incrocio dei terzi, poi su un incrocio della sezione aurea.",
+	"figures.rectangle.alt": "Una piccola barca scura sul mare al tramonto, con un rettangolo aureo segnato sulla foto. In alto e in basso due strisce sottili sono scurite. Una linea verticale divide il rettangolo in un quadrato a sinistra, con dentro la barca, e uno stretto rettangolo verticale a destra.",
+	"figures.rectangle.caption": "Il rettangolo aureo conserva il 93 per cento di questa foto 3:2. La parte a sinistra della linea è un quadrato. La parte a destra è un rettangolo aureo più piccolo, in verticale."
+}

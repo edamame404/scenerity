@@ -1,0 +1,15 @@
+{
+	"_source": "b2c59b8f71d5",
+	"title": "Várias fotos em uma",
+	"summary": "Alguns modos juntam várias fotos: para mostrar as partes claras e as escuras ao mesmo tempo, fotografar à noite, obter mais detalhe ou sobrepor imagens. O que se move entre uma foto e outra pode deixar rastros.",
+	"figures.double.alt": "Uma câmera sobre um livro aberto, em dupla exposição em filme preto e branco. Uma linha vertical tracejada, um pouco à direita do meio, marca uma borda. À direita dela, dobras de tecido aparecem através da página, e uma segunda vista do livro está deitada de lado.",
+	"figures.double.caption": "Uma dupla exposição em filme. A linha tracejada segue uma borda visível na foto. À esquerda dela, vê-se uma só vista. À direita, duas vistas ficam uma sobre a outra, e por isso as dobras de um tecido atravessam a página e a ilustração dela.",
+	"figures.window.steps.0.label": "Mais escura",
+	"figures.window.steps.0.alt": "Uma janela vista de um quarto escuro, em versão mais escura. O céu é de um cinza uniforme com uma nuvem tênue, e a parede em volta da janela é quase preta.",
+	"figures.window.steps.1.label": "Como no site",
+	"figures.window.steps.1.alt": "A mesma janela como no site. Lá fora, as árvores e uma casa se veem bem, o céu é muito claro, e a parede de dentro é muito escura.",
+	"figures.window.steps.2.label": "Mais clara",
+	"figures.window.steps.2.alt": "A mesma janela em versão mais clara. Dá para ver a parede áspera ao lado dela, enquanto o céu e a parede da casa lá fora ficaram totalmente brancos.",
+	"figures.window.edit": "a imagem inteira foi escurecida em 2 pontos e clareada em 2,5 pontos.",
+	"figures.window.caption": "Uma imitação das fotos separadas que um modo HDR faz. As duas edições vêm de uma única foto, por isso não têm nenhum detalhe que ela não tivesse. Em fotos reais, cada uma registraria luz nova."
+}

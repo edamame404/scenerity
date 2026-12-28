@@ -1,0 +1,20 @@
+{
+	"_source": "2c8a3b1ceac4",
+	"title": "Onde a câmera foca",
+	"summary": "Um ponto pequeno dá controle e pede pontaria. Uma área ampla é rápida e deixa a câmera escolher onde focar.",
+	"figures.swan.steps.0.label": "Ponto",
+	"figures.swan.steps.0.alt": "Um cisne branco em água escura ao lado de uma passarela com grade de tela metálica. Há um retângulo pequeno desenhado em volta da cabeça do cisne.",
+	"figures.swan.steps.0.note": "A cabeça e um pouco do pescoço estão dentro. Um pequeno desvio leva o retângulo para a parede ou para a água.",
+	"figures.swan.steps.1.label": "Zona",
+	"figures.swan.steps.1.alt": "A mesma foto com um retângulo médio que contém o cisne inteiro, um pouco de água e uma parte da parede.",
+	"figures.swan.steps.1.note": "A ave inteira cabe dentro, com um pouco de parede e de água. A câmera escolhe o ponto ali dentro.",
+	"figures.swan.steps.2.label": "Área ampla",
+	"figures.swan.steps.2.alt": "A mesma foto com um retângulo em volta de quase todo o quadro. O cisne, a parede, a água e a tela metálica estão todos dentro.",
+	"figures.swan.steps.2.note": "A ave, a parede e a tela metálica da passarela são todas alvos possíveis.",
+	"figures.swan.caption": "Três tamanhos de área de foco, desenhados para este artigo. Eles não mostram onde a câmera focou quando a foto foi feita.",
+	"figures.slit.caption": "Um barco distante entre duas paredes próximas. Uma área pequena sobre o barco deixa as paredes de fora. Uma área do tamanho do quadro inteiro conteria o barco e as paredes, e a câmera teria de escolher.",
+	"figures.steamer.items.0.label": "Ponto no céu",
+	"figures.steamer.items.1.label": "Ponto no navio",
+	"figures.steamer.caption": "Duas fotos feitas com nove segundos de diferença e os mesmos ajustes. A câmera registrou onde estava o ponto de foco: na primeira, no céu liso, no alto à esquerda; na segunda, no navio. A primeira saiu toda desfocada. O enquadramento mudou um pouco.",
+	"figures.cat.caption": "Só a parte de cima de uma cabeça escura aparece acima do muro, e é difícil distinguir os olhos. Assuntos parcialmente escondidos e assuntos escuros estão, os dois, na lista de um fabricante com o que a câmera dele pode não detectar."
+}

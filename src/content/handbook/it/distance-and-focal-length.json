@@ -1,0 +1,22 @@
+{
+	"_source": "37f194faceed",
+	"title": "Distanza e lunghezza focale",
+	"summary": "Lo zoom cambia quanta parte della scena sta nell’inquadratura. Camminare cambia quanto sembrano grandi, una rispetto all’altra, le cose vicine e quelle lontane.",
+	"figures.views.steps.0.label": "18 mm, come scattata",
+	"figures.views.steps.0.alt": "La foto intera. Un cigno bianco sull’acqua verde nella parte in basso a sinistra, un ponte e una fila di edifici della città lungo il lato alto.",
+	"figures.views.steps.0.note": "Circa 66 gradi da un lato all’altro.",
+	"figures.views.steps.1.label": "28 mm",
+	"figures.views.steps.1.alt": "La stessa foto con un riquadro segnato intorno al cigno, largo circa due terzi della foto. Il ponte e gli edifici sono scuriti.",
+	"figures.views.steps.1.note": "Conserva il 41 per cento dell’immagine.",
+	"figures.views.steps.2.label": "35 mm",
+	"figures.views.steps.2.alt": "La stessa foto con un riquadro più piccolo intorno al cigno, largo circa metà della foto. Intorno all’uccello resta solo acqua.",
+	"figures.views.steps.2.note": "Conserva il 26 per cento.",
+	"figures.views.steps.3.label": "55 mm",
+	"figures.views.steps.3.alt": "La stessa foto con un piccolo riquadro stretto intorno al cigno, largo circa un terzo della foto.",
+	"figures.views.steps.3.note": "Conserva l’11 per cento. Circa 24 gradi da un lato all’altro.",
+	"figures.views.caption": "I riquadri sono calcolati. Mostrano all’incirca che cosa prenderebbe un obiettivo più lungo dallo stesso punto, sulla stessa fotocamera.",
+	"figures.rooftops.items.0.label": "Focale più corta, come scattata",
+	"figures.rooftops.items.1.label": "Focale più lunga, come scattata",
+	"figures.rooftops.caption": "Due foto dallo stesso punto. Il riquadro mostra all’incirca che cosa prende la seconda. Il tetto segnato dell’abbaino vicino è largo un po’ meno del doppio del bordo segnato della torretta dietro, in tutte e due le foto. Inoltre la fotocamera punta in una direzione leggermente diversa, e le nuvole si sono spostate.",
+	"figures.harbour.caption": "Qui il campo inquadrato è stretto come nell’ultimo passaggio del cigno, più sopra. Le barche, la fila di edifici e la montagna innevata sembrano ammassate una dietro l’altra. L’inquadratura contiene una fetta stretta della veduta, e resta fuori l’ampio spazio intorno, che farebbe capire le distanze."
+}

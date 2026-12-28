@@ -1,0 +1,21 @@
+{
+	"title": "Mesurer le blanc soi-même",
+	"summary": "Vous montrez à l’appareil une carte grise ou blanche dans la même lumière. Les choses grises sortent sans teinte, et la couleur chaude d’une lampe ou d’un coucher de soleil disparaît aussi.",
+	"figures.swan.steps.0.label": "Version publiée",
+	"figures.swan.steps.0.alt": "Un cygne blanc sur une eau sombre, au pied d’un mur de béton taché. Trois points sont marqués : sur les plumes, sur le haut clair du mur et sur une tache brune.",
+	"figures.swan.steps.0.note": "Les trois endroits utilisés dans les étapes suivantes. Tous tirent vers le jaune, la tache plus que les autres.",
+	"figures.swan.steps.1.label": "Plumes comme gris",
+	"figures.swan.steps.1.alt": "La même photo, légèrement décalée vers le bleu. Les plumes n’ont pas de teinte, et le mur est encore un peu jaune. Le point marqué est sur le corps du cygne.",
+	"figures.swan.steps.1.note": "Les plumes perdent leur teinte. Le mur garde un peu de jaune.",
+	"figures.swan.steps.2.label": "Mur comme gris",
+	"figures.swan.steps.2.alt": "La même photo, un peu plus froide. La partie claire du mur est d’un gris neutre, et les plumes sont légèrement bleues. Le point marqué est sur la partie claire du mur.",
+	"figures.swan.steps.2.note": "Le béton clair devient d’un gris neutre. Les plumes deviennent légèrement bleues.",
+	"figures.swan.steps.3.label": "Tache comme gris",
+	"figures.swan.steps.3.alt": "La même photo, nettement bleue. La tache marquée est grise, tandis que le mur clair, la rambarde et les plumes paraissent bleus.",
+	"figures.swan.steps.3.note": "La tache brune devient grise, et tout ce qui est clair devient bleu.",
+	"figures.swan.edit": "le rouge, le vert et le bleu ont été renforcés ou affaiblis dans toute l’image, jusqu’à ce que l’endroit marqué n’ait plus de teinte.",
+	"figures.swan.caption": "Une imitation de la mesure à trois endroits, faite à partir de la photo terminée. Elle ne montre pas ce que l’appareil aurait mesuré sur place.",
+	"figures.canopy.alt": "Un auvent blanc à plusieurs couches, vu d’en bas devant un ciel nuageux. Un point est marqué sur sa face avant plate, un autre sur le dessous courbe, à droite.",
+	"figures.canopy.caption": "Deux points sur un même auvent blanc. Sur la photo publiée, la face avant est presque exactement grise, et le dessous tire vers le jaune. La photo ne dit pas si la différence vient de la lumière ou de la surface.",
+	"_source": "2a10e227b5b5"
+}

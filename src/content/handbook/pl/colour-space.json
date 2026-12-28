@@ -1,0 +1,21 @@
+{
+	"_source": "aae1f835f7d7",
+	"title": "Przestrzeń barw i głębia bitowa",
+	"summary": "Przestrzeń barw mówi, jakie kolory może opisać plik, a głębia bitowa, jak drobne są stopnie między nimi. Program, który pomija przestrzeń, pokazuje inne kolory.",
+	"figures.flower.before.label": "Jak na stronie",
+	"figures.flower.after.alt": "Ten sam kwiat strelicji ze słabszym kolorem. Pomarańczowe płatki i zielone liście są trochę bardziej szare.",
+	"figures.flower.after.label": "Przestrzeń pominięta",
+	"figures.flower.edit": "siłę koloru zmniejszono o 16%.",
+	"figures.flower.caption": "Imitacja pliku Adobe RGB w programie, który odczytuje go jako sRGB. Wielkość zmiany zmierzono, zamieniając to zdjęcie na Adobe RGB i odczytując jego liczby jako sRGB, przez co kolor w typowej części zdjęcia osłabł o około 16%.",
+	"figures.bands.steps.0.label": "Jak na stronie",
+	"figures.bands.steps.0.alt": "Ciemna turbina wiatrowa na tle jasnego nieba, zdjęcie czarno-białe. Niebo przechodzi płynnie od poświaty za piastą do ciemnej szarości w prawym górnym rogu.",
+	"figures.bands.steps.0.note": "Niebo zmienia się płynnie i pokrywa je ziarno kliszy.",
+	"figures.bands.steps.1.label": "Dziesięć szarości",
+	"figures.bands.steps.1.alt": "Ta sama turbina w dziesięciu szarościach. Poświatę otaczają pierścienie jednolitej szarości o poszarpanych, nakrapianych granicach.",
+	"figures.bands.steps.1.note": "Pojawiają się pasy. Ziarno rozbija ich granice.",
+	"figures.bands.steps.2.label": "Dziesięć szarości, ziarno wygładzone",
+	"figures.bands.steps.2.alt": "Ta sama turbina, rozmyta i w dziesięciu szarościach. Pasy na niebie mają wyraźne granice, jak poziomice na mapie.",
+	"figures.bands.steps.2.note": "Bez ziarna granice są wyraźne.",
+	"figures.bands.edit": "tony sprowadzono do dziesięciu szarości, a w ostatniej wersji zdjęcie najpierw rozmyto.",
+	"figures.bands.caption": "Pasy zrobione celowo, przy znacznie mniejszej liczbie stopni, niż ma jakikolwiek plik z aparatu. Plik 8-bitowy ma ich 256."
+}

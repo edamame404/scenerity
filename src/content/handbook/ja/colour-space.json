@@ -1,0 +1,21 @@
+{
+	"_source": "aae1f835f7d7",
+	"title": "色空間とビット深度",
+	"summary": "色空間は、ファイルがどの色を表せるかを決めます。ビット深度は、その間の段階の細かさを決めます。色空間を無視するソフトでは、違う色で表示されます。",
+	"figures.flower.before.label": "掲載時のまま",
+	"figures.flower.after.alt": "同じ極楽鳥花で、色が薄くなったもの。オレンジ色の花びらと緑の葉が、少しグレーがかっている。",
+	"figures.flower.after.label": "色空間を無視",
+	"figures.flower.edit": "色の鮮やかさを16%下げました。",
+	"figures.flower.caption": "Adobe RGBのファイルを、sRGBとして読むソフトで開いた状態をまねたものです。下げる量は、この写真をAdobe RGBに変換し、その数字をsRGBとして読んで測りました。写真の標準的な部分では、色が約16%薄くなりました。",
+	"figures.bands.steps.0.label": "掲載時のまま",
+	"figures.bands.steps.0.alt": "明るい空を背にした暗い風力発電機、モノクロ。空は、回転の中心の後ろの輝きから右上の濃いグレーまで、なめらかに変わっている。",
+	"figures.bands.steps.0.note": "空はなめらかに変化し、フィルムの粒子に覆われています。",
+	"figures.bands.steps.1.label": "10段階のグレー",
+	"figures.bands.steps.1.alt": "同じ風力発電機を10段階のグレーにしたもの。輝きのまわりを一様なグレーの輪が囲み、輪の境目はぎざぎざで、細かい点が散っている。",
+	"figures.bands.steps.1.note": "しまが現れます。境目は粒子で崩れています。",
+	"figures.bands.steps.2.label": "10段階のグレー、粒子なし",
+	"figures.bands.steps.2.alt": "同じ風力発電機をぼかし、10段階のグレーにしたもの。空のしまには、地図の等高線のようにはっきりした境目がある。",
+	"figures.bands.steps.2.note": "粒子がないと、境目がはっきりします。",
+	"figures.bands.edit": "明るさを10段階のグレーに減らしました。最後の版では、その前に写真をぼかしています。",
+	"figures.bands.caption": "しまをわざと作ったもので、段階の数は、どんなカメラのファイルよりもはるかに少なくしてあります。8ビットのファイルには256段階あります。"
+}

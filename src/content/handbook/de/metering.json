@@ -1,0 +1,21 @@
+{
+	"_source": "9c791e31b917",
+	"title": "Belichtung messen und speichern",
+	"summary": "Die Kamera misst das Licht im ganzen Bild oder in einem kleinen Teil davon. Der gemessene Teil entscheidet, wie hell alles andere wird.",
+	"figures.swan.steps.0.label": "Wie veröffentlicht",
+	"figures.swan.steps.0.alt": "Ein weißer Schwan auf dunkelgrünem Wasser, von oben gesehen. Zwei kleine Rahmen sind eingezeichnet, einer auf dem Rücken des Schwans und einer auf dem Wasser oben rechts.",
+	"figures.swan.steps.0.note": "Jeder Rahmen umfasst 2 Prozent des Fotos.",
+	"figures.swan.steps.1.label": "Schwan gemessen",
+	"figures.swan.steps.1.alt": "Dasselbe Foto, viel dunkler. Der Schwan ist grau und das Wasser fast schwarz. Der Rahmen liegt auf dem Rücken des Schwans.",
+	"figures.swan.steps.1.note": "Der weiße Rücken wird mittelgrau, und alles andere wird mit ihm dunkler.",
+	"figures.swan.steps.2.label": "Wasser gemessen",
+	"figures.swan.steps.2.alt": "Dasselbe Foto, viel heller. Das Wasser ist klar grün, und der Schwan ist größtenteils rein weiß, ohne Federn. Der Rahmen liegt auf dem Wasser.",
+	"figures.swan.steps.2.note": "Das dunkle Wasser wird zu einem mittleren Ton, und die meisten Federn verschwinden im Weiß.",
+	"figures.swan.edit": "das ganze Foto wurde dunkler oder heller gemacht, bis der markierte Teil einen mittleren Ton hatte.",
+	"figures.swan.caption": "Eine Nachahmung dessen, was die Messung eines kleinen Teils bewirkt. Das Original wurde mit Spotmessung aufgenommen, aber in der hier gelesenen Datei steht nicht, wo der Messfleck lag.",
+	"figures.second-apart.items.0.label": "Zuerst",
+	"figures.second-apart.items.0.note": "Viele Federn verschmelzen zu einem einzigen Weiß.",
+	"figures.second-apart.items.1.label": "Eine Sekunde später",
+	"figures.second-apart.items.1.note": "Die Federn sind zu sehen, und das Wasser ist dunkel.",
+	"figures.second-apart.caption": "Zwei echte Fotos, beide mit Spotmessung. Das zweite ist das Foto aus der Abbildung oben, so wie die Kamera es gespeichert hat. Nach seinen Einstellungen ist das zweite etwa eineinhalb Blendenstufen dunkler. Der Schwan und der Bildausschnitt haben sich verschoben, und auch die Einstellung der Kamera für den Dynamikumfang ist eine andere. Was der Messfleck erfasst hat, ist nicht aufgezeichnet."
+}

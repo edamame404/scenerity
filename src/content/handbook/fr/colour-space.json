@@ -1,0 +1,21 @@
+{
+	"_source": "aae1f835f7d7",
+	"title": "Espace colorimétrique et profondeur de couleur",
+	"summary": "L’espace colorimétrique dit quelles couleurs un fichier peut décrire, et la profondeur de couleur à quel point les niveaux entre elles sont fins. Un logiciel qui ignore l’espace montre d’autres couleurs.",
+	"figures.flower.before.label": "Version publiée",
+	"figures.flower.after.alt": "La même fleur d’oiseau de paradis avec des couleurs plus faibles. Les pétales orange et les feuilles vertes sont un peu plus gris.",
+	"figures.flower.after.label": "Espace ignoré",
+	"figures.flower.edit": "l’intensité des couleurs a été réduite de 16 %.",
+	"figures.flower.caption": "Une imitation d’un fichier Adobe RVB dans un logiciel qui le lit comme du sRVB. Pour mesurer l’écart, cette photo a été convertie en Adobe RVB et ses nombres ont été lus comme du sRVB : dans une partie typique de la photo, la couleur est devenue environ 16 % plus faible.",
+	"figures.bands.steps.0.label": "Version publiée",
+	"figures.bands.steps.0.alt": "Une éolienne sombre sur un ciel lumineux, en noir et blanc. Le ciel passe progressivement de la lueur derrière le moyeu au gris foncé en haut à droite.",
+	"figures.bands.steps.0.note": "Le ciel change progressivement, et le grain de la pellicule le recouvre.",
+	"figures.bands.steps.1.label": "Dix gris",
+	"figures.bands.steps.1.alt": "La même éolienne en dix gris. Des anneaux de gris uni entourent la lueur, avec des limites irrégulières et mouchetées.",
+	"figures.bands.steps.1.note": "Des bandes apparaissent. Le grain rend leurs limites irrégulières.",
+	"figures.bands.steps.2.label": "Dix gris, grain lissé",
+	"figures.bands.steps.2.alt": "La même éolienne, floue et en dix gris. Les bandes du ciel ont des limites nettes, comme les courbes de niveau d’une carte.",
+	"figures.bands.steps.2.note": "Sans le grain, les limites sont nettes.",
+	"figures.bands.edit": "les tons ont été réduits à dix gris ; dans la dernière version, la photo a d’abord été rendue floue.",
+	"figures.bands.caption": "Des bandes créées exprès, avec beaucoup moins de niveaux que dans n’importe quel fichier d’appareil photo. Un fichier en 8 bits en a 256."
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "aae1f835f7d7",
+	"title": "Spazio colore e profondità di bit",
+	"summary": "Lo spazio colore dice quali colori un file può descrivere, la profondità di bit quanto sono fini i gradini tra l’uno e l’altro. Un programma che ignora lo spazio mostra altri colori.",
+	"figures.flower.before.label": "Come sul sito",
+	"figures.flower.after.alt": "Lo stesso fiore di strelitzia (uccello del paradiso) con colori più deboli. I petali arancioni e le foglie verdi sono un po’ più grigi.",
+	"figures.flower.after.label": "Spazio ignorato",
+	"figures.flower.edit": "l’intensità del colore è stata ridotta del 16 per cento.",
+	"figures.flower.caption": "Un’imitazione di un file Adobe RGB in un programma che lo legge come sRGB. La quantità è stata misurata convertendo questa foto in Adobe RGB e leggendone i numeri come sRGB: in una parte tipica della foto il colore è diventato più debole di circa il 16 per cento.",
+	"figures.bands.steps.0.label": "Come sul sito",
+	"figures.bands.steps.0.alt": "Una turbina eolica scura contro un cielo luminoso, in bianco e nero. Il cielo sfuma in modo uniforme dal bagliore dietro il mozzo al grigio scuro in alto a destra.",
+	"figures.bands.steps.0.note": "Il cielo cambia in modo graduale, e lo ricopre la grana della pellicola.",
+	"figures.bands.steps.1.label": "Dieci grigi",
+	"figures.bands.steps.1.alt": "La stessa turbina in dieci grigi. Anelli di grigio uniforme circondano il bagliore, e i loro confini sono irregolari e punteggiati.",
+	"figures.bands.steps.1.note": "Compaiono le bande. La grana ne spezza i confini.",
+	"figures.bands.steps.2.label": "Dieci grigi, grana attenuata",
+	"figures.bands.steps.2.alt": "La stessa turbina, sfocata e in dieci grigi. Le bande nel cielo hanno confini netti, come le curve di livello su una mappa.",
+	"figures.bands.steps.2.note": "Senza la grana i confini sono netti.",
+	"figures.bands.edit": "i toni sono stati ridotti a dieci grigi; nell’ultima versione la foto è stata prima sfocata.",
+	"figures.bands.caption": "Bande create apposta, con molti meno gradini di quanti ne abbia il file di qualsiasi fotocamera. Un file a 8 bit ne ha 256."
+}

@@ -1,0 +1,18 @@
+{
+	"title": "Centre",
+	"summary": "Le sujet se trouve au milieu ou sur une ligne du milieu. Dans des tests avec des images d’un seul objet, c’est la place que les gens ont choisie le plus souvent.",
+	"figures.angel.caption": "La ligne verticale du milieu traverse la statue et longe un côté de la tête. Les mains jointes sont un peu à droite de la ligne, à 53 % de la largeur.",
+	"figures.tower.caption": "L’arête avant du clocher se trouve juste à gauche de la ligne verticale du milieu. À mi-hauteur, le ciel occupe 34 % de la largeur à gauche et 37 % à droite.",
+	"figures.plane.steps.0.label": "Version publiée",
+	"figures.plane.steps.0.alt": "Un avion minuscule dans un ciel gris et doux, un peu à gauche de l’intersection des deux lignes du milieu et juste au-dessous d’elle.",
+	"figures.plane.steps.0.note": "L’avion est à 47 % de la largeur et à 51 % de la hauteur.",
+	"figures.plane.steps.1.label": "Au milieu",
+	"figures.plane.steps.1.alt": "Le même avion dans un cadrage plus serré, exactement là où les deux lignes du milieu se croisent.",
+	"figures.plane.steps.1.note": "Presque autant de ciel devant l’avion que derrière.",
+	"figures.plane.steps.2.label": "Sur le côté",
+	"figures.plane.steps.2.alt": "Un recadrage de même taille, avec l’avion sur la ligne horizontale du milieu, à mi-chemin entre le bord gauche et le milieu. Son nez pointe vers la droite, vers la partie large du ciel.",
+	"figures.plane.steps.2.note": "L’avion est à 25 % de la largeur. Il y a environ trois fois plus de ciel devant lui que derrière.",
+	"figures.plane.edit": "deux recadrages de la même photo, de même taille. Chacun garde 49 % de la photo publiée.",
+	"figures.plane.caption": "Un avion à trois endroits. Entre les deux recadrages, seule sa place dans la largeur de l’image change.",
+	"_source": "0518cada0255"
+}

@@ -1,0 +1,20 @@
+{
+	"_source": "4c386b6b1d65",
+	"title": "Flash",
+	"summary": "Un flash è un lampo di luce molto breve che parte dalla fotocamera o da un punto accanto. Illumina molto le cose vicine e raggiunge appena quelle lontane.",
+	"figures.reach.alt": "Fiori di ciliegio rosa pallido illuminati dal flash di notte. Sulla metà sinistra sono disegnati tre riquadri: il più basso su fiori chiari davanti, il più alto su fiori meno luminosi dietro, e uno piccolo appena sotto quest’ultimo su uno spazio nero.",
+	"figures.reach.caption": "Fiori illuminati dal flash. Su una scala da 0 (nero) a 100 (bianco), i fiori nel riquadro più basso hanno una chiarezza mediana di circa 88: metà del riquadro è più chiara, metà più scura. I fiori nel riquadro più alto, che sembrano più lontani, arrivano a circa 43, e lo spazio sotto di loro a circa 2. Le distanze non sono note.",
+	"figures.power.steps.0.label": "Come sul sito",
+	"figures.power.steps.0.alt": "I fiori come sul sito. Quelli davanti sono rosa pallido e se ne vedono i petali, quelli dietro sono più scuri.",
+	"figures.power.steps.1.label": "Metà luce",
+	"figures.power.steps.1.alt": "Gli stessi fiori, più scuri. Quelli davanti sono di un rosa grigiastro, e quelli negli angoli sprofondano nel buio.",
+	"figures.power.steps.1.note": "Come uno stop in meno di potenza del flash, per esempio 1/8 al posto di 1/4.",
+	"figures.power.steps.2.label": "Doppia luce",
+	"figures.power.steps.2.alt": "Gli stessi fiori, più chiari. Molti di quelli davanti sono macchie bianche senza petali, e dietro si vedono più fiori.",
+	"figures.power.steps.2.note": "I fiori dietro emergono, e molti di quelli davanti diventano bianchi e perdono i petali.",
+	"figures.power.edit": "tutta l’immagine è stata resa più scura o più chiara di uno stop.",
+	"figures.power.caption": "Un’imitazione della potenza del flash. Cambia in modo uniforme l’immagine finita, e si avvicina a un cambio di potenza solo perché qui quasi tutta la luce sembra venire dal flash.",
+	"figures.daylight.items.0.label": "Di giorno",
+	"figures.daylight.items.1.label": "Flash di notte",
+	"figures.daylight.caption": "Fiori rosa in due foto. Di giorno è illuminato anche il muro dietro i rami. Di notte il flash illumina i rami, e gli spazi tra l’uno e l’altro restano neri."
+}

@@ -1,0 +1,22 @@
+{
+	"_source": "81b6b3555bef",
+	"title": "Czas naświetlania i ruch",
+	"summary": "Jak długo aparat zbiera światło. Krótki czas zatrzymuje ruch i wpuszcza mniej światła, a przy długim to, co się porusza, się rozmazuje.",
+	"figures.birds.items.0.alt": "Biała mewa z bliska na tle szarego nieba. Dalsze skrzydło jest miękką smugą bez oddzielnych piór, a czerwone nogi mają podwojone krawędzie. Oko i dziób łatwiej rozpoznać.",
+	"figures.birds.items.0.label": "Dłuższy czas",
+	"figures.birds.items.1.alt": "Gołąb w locie z bliska, z oboma skrzydłami uniesionymi. Na skraju ciemnego skrzydła można policzyć pojedyncze pióra.",
+	"figures.birds.items.1.label": "Krótszy czas",
+	"figures.birds.edit": "małe fragmenty wycięte z dwóch zdjęć; światła i koloru nie zmieniano.",
+	"figures.birds.caption": "Czas po lewej jest 47 razy dłuższy niż po prawej. Koniec skrzydła pokonuje w tym samym czasie dłuższą drogę niż tułów, więc rozmazuje się pierwszy. To dwa różne ptaki w różnej odległości, więc ta para nie sprawdza samego czasu.",
+	"figures.pond.steps.0.label": "1/20 sekundy",
+	"figures.pond.steps.0.alt": "Ciemny staw z czerwoną rybą. Światło odbite w poruszającej się wodzie rysuje wiele cienkich, oddzielnych linii.",
+	"figures.pond.steps.0.note": "Światło na zmarszczkach wody rysuje wiele cienkich linii.",
+	"figures.pond.steps.1.label": "1/13 sekundy",
+	"figures.pond.steps.1.alt": "Ten sam staw, trochę jaśniejszy. Linie odbitego światła są szersze i miejscami się zlewają.",
+	"figures.pond.steps.1.note": "Linie są szersze i zaczynają się zlewać.",
+	"figures.pond.steps.2.label": "1/4 sekundy",
+	"figures.pond.steps.2.alt": "Ten sam staw, znacznie jaśniejszy. Odbicia zamieniły się w białe welony z drobnymi pętelkami na brzegach. Żółte liście po prawej zachowują kontur.",
+	"figures.pond.steps.2.note": "Odbicia zamieniły się w białe welony. Liście po prawej prawie się nie poruszyły i zachowują kontur.",
+	"figures.pond.caption": "Jeden staw sfotografowany trzy razy w ciągu sześciu sekund. Zmieniano tylko czas, więc każde zdjęcie jest też jaśniejsze od poprzedniego. Woda, ryba i ustawienie kadru trochę się między nimi zmieniły.",
+	"figures.mirror.caption": "Aparat jedzie razem z samochodem, więc droga i mur po prawej zamieniają się w smugi, a lusterko zachowuje kształt. Drzewo daleko po lewej mniej przesunęło się w kadrze i jest znacznie wyraźniejsze niż mur."
+}

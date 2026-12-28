@@ -5,17 +5,19 @@ import Base from '../layouts/Base.astro';
 import Figure from '../components/handbook/Figure.astro';
 import '../styles/handbook.css';
 import { langOf } from '../i18n';
-import { HANDBOOK_LANGS, handbookHref } from '../lib/handbook-langs';
-import { handbook, hbLang, hbWords } from '../lib/handbook';
+import { handbookHref } from '../lib/handbook-langs';
+import { handbook, articleLangs, hbWords } from '../lib/handbook';
 interface Props { slug: string }
 const { slug } = Astro.props;
-const page = langOf(Astro.url.pathname), lang = hbLang(page), W = hbWords(page);
-const all = (await handbook()).flatMap((c) => c.articles.map((a) => ({ ...a, chapter: c })));
+const lang = langOf(Astro.url.pathname), W = hbWords(lang);
+const all = (await handbook(lang)).flatMap((c) => c.articles.map((a) => ({ ...a, chapter: c })));
 const i = all.findIndex((a) => a.slug === slug), { entry, chapter } = all[i], d = entry.data;
 const done = new Map(all.map((a) => [a.slug, a]));
 const html = (await getEntry('handbookText', `${lang}/${slug}`))!.rendered!.html
+	// Markdown does not see the end of **Words。** when a Japanese or Chinese letter follows without a space
+	.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
 	// [words](handbook:slug) links to a finished article and stays plain words until that article exists
-	.replace(/<a href="handbook:([\w-]+)">(.*?)<\/a>/g, (_, to, text) => (done.has(to) ? `<a href="${handbookHref(page, to)}">${text}</a>` : text));
+	.replace(/<a href="handbook:([\w-]+)">(.*?)<\/a>/g, (_, to, text) => (done.has(to) ? `<a href="${handbookHref(lang, to)}">${text}</a>` : text));
 const parts = html.split(/<p>\[\[([\w-]+)\]\]<\/p>/);   // text, figure name, text, ...
 const used = parts.filter((_, k) => k % 2);
 for (const f of used) if (!d.figures[f]) throw new Error(`Handbook: ${lang}/${slug}.md asks for the figure "${f}", which ${slug}.yaml does not have`);
@@ -23,10 +25,10 @@ for (const f of Object.keys(d.figures)) if (used.filter((u) => u === f).length !
 const related = d.related.map((r) => done.get(r)).filter((a) => a !== undefined);
 const near = [[all[i - 1], W.prev, 'prev'], [all[i + 1], W.next, 'next']] as const;
 ---
-<Base title={`${d.title[lang]} / ${W.title}`} description={d.summary[lang]} shadows={['w']} langs={HANDBOOK_LANGS}>
+<Base title={`${d.title[lang]} / ${W.title}`} description={d.summary[lang]} shadows={['w']} langs={await articleLangs(slug)}>
 	<article class="wrap hb">
 		<div class="lab-head">
-			<div class="label crumb"><a href={handbookHref(page)}>{W.title}</a> / <a href={`${handbookHref(page)}#${chapter.id}`}>{chapter.title[lang]}</a></div>
+			<div class="label crumb"><a href={handbookHref(lang)}>{W.title}</a> / <a href={`${handbookHref(lang)}#${chapter.id}`}>{chapter.title[lang]}</a></div>
 			<h1>{d.title[lang]}</h1>
 			<p>{d.summary[lang]}</p>
 		</div>
@@ -34,11 +36,11 @@ const near = [[all[i - 1], W.prev, 'prev'], [all[i + 1], W.next, 'next']] as con
 			{parts.map((part, k) => (k % 2 ? <Figure id={part} figure={d.figures[part]} eager={k === 1} /> : part.trim() && <div class="hb-text" set:html={part} />))}
 		</div>
 		<div class="hb-end">
-			{related.length > 0 && <section><h2>{W.related}</h2><ul>{related.map((a) => <li><a href={handbookHref(page, a.slug)}>{a.entry.data.title[lang]}</a><p>{a.entry.data.summary[lang]}</p></li>)}</ul></section>}
+			{related.length > 0 && <section><h2>{W.related}</h2><ul>{related.map((a) => <li><a href={handbookHref(lang, a.slug)}>{a.entry.data.title[lang]}</a><p>{a.entry.data.summary[lang]}</p></li>)}</ul></section>}
 			{d.sources.length > 0 && <section><h2>{W.sources}</h2><ul class="hb-src">{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.name}</a></li>)}</ul></section>}
 		</div>
 		<nav class="hb-near" aria-label={W.nav}>
-			{near.map(([a, word, cls]) => a && <a href={handbookHref(page, a.slug)} rel={cls} class={cls}><span>{word}</span><b>{a.entry.data.title[lang]}</b></a>)}
+			{near.map(([a, word, cls]) => a && <a href={handbookHref(lang, a.slug)} rel={cls} class={cls}><span>{word}</span><b>{a.entry.data.title[lang]}</b></a>)}
 		</nav>
 	</article>
 </Base>

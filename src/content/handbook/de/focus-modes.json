@@ -1,0 +1,12 @@
+{
+	"title": "Einmal fokussieren oder nachführen",
+	"summary": "Die Kamera kann einmal scharf stellen und den Fokus halten oder ihn ständig anpassen, während sich das Motiv bewegt. Jeder Modus liegt in anderen Situationen daneben.",
+	"figures.still.items.0.label": "Bleibt, wo sie ist",
+	"figures.still.items.0.note": "Die Entfernung zur Bank ändert sich nur, wenn sich die Kamera bewegt.",
+	"figures.still.items.1.label": "Bewegt sich",
+	"figures.still.items.1.note": "Die Entfernung zu einem fliegenden Vogel kann sich zwischen Scharfstellen und Foto ändern.",
+	"figures.still.caption": "Zwei Situationen, für die die beiden Modi gemacht wurden. Welcher Fokusmodus bei diesen Fotos verwendet wurde, ist hier nicht angegeben, und einem Foto sieht man es nicht an.",
+	"figures.runner.caption": "Ein Läufer auf einer Parkstraße, mit einem Kasten markiert. Wer mit 3 Metern pro Sekunde auf die Kamera zukommt, ist nach einer Fünftelsekunde 60 Zentimeter näher.",
+	"figures.glass.caption": "Glatte Scheiben, weiche Formen hinter Milchglas und Rahmen, die sich wiederholen. Geringer Kontrast, Glas und sich wiederholende Muster stehen alle auf der Liste eines Herstellers mit Dingen, die für den Autofokus schwierig sind. Die schwarzen Rahmen haben allerdings klare Kanten.",
+	"_source": "03b7f761fcfe"
+}

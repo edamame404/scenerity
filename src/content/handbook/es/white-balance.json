@@ -1,0 +1,16 @@
+{
+	"_source": "872a6bdc3be5",
+	"title": "Balance de blancos",
+	"summary": "La luz de una lámpara, la del sol y la de la sombra tienen colores distintos. El balance de blancos le dice a la cámara cuál debe tratar como blanca.",
+	"figures.house.steps.0.label": "Tal como se registró",
+	"figures.house.steps.0.alt": "La parte alta de una casa clara con una chimenea bajo un cielo nublado. La pared es casi gris, y el cielo, casi blanco.",
+	"figures.house.steps.0.note": "El balance de blancos que guardó la cámara. La pared es casi gris.",
+	"figures.house.steps.1.label": "Más cálida",
+	"figures.house.steps.1.alt": "La misma casa, más cálida. La pared es beis, y el cielo, de color crema.",
+	"figures.house.steps.1.note": "Balance de blancos a 8500 K. La pared se vuelve beis, y el cielo, crema.",
+	"figures.house.steps.2.label": "Más fría",
+	"figures.house.steps.2.alt": "La misma casa, más fría. La pared y el cielo son azules, y los remates de la chimenea siguen siendo naranjas.",
+	"figures.house.steps.2.note": "Balance de blancos a 4000 K. La pared y el cielo se vuelven azules. Los remates de la chimenea siguen naranjas.",
+	"figures.house.caption": "Un archivo RAW revelado tres veces. Solo cambia el balance de blancos, y todos los colores se desplazan juntos, tanto el del cielo como el de la pared. Aquí se usan los colores propios del programa, así que un JPEG de la cámara tendría otro aspecto.",
+	"figures.lamp.caption": "El naranja llena esta foto. La imagen por sí sola no dice qué parte viene de la bombilla, de las pantallas, del techo o de la forma en que se procesó la foto."
+}

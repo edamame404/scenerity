@@ -1,0 +1,23 @@
+{
+	"_source": "2f3c751b2b86",
+	"title": "Istogramma e dettagli persi",
+	"summary": "Un piccolo grafico che mostra quanti punti scuri, medi e chiari ha una foto. Può indicare quando le zone molto chiare o molto scure hanno perso i dettagli.",
+	"figures.tree.steps.0.label": "Come sul sito",
+	"figures.tree.steps.0.alt": "Un albero scuro su un prato verde sotto un cielo pallido, con il grafico della foto disegnato sull’erba. La linea ha un mucchio alto vicino al bordo sinistro, scende verso destra e risale in un secondo mucchio alto al bordo destro.",
+	"figures.tree.steps.0.note": "Il mucchio alto al bordo destro è il cielo. Circa l’11 per cento della foto è bianco quasi puro.",
+	"figures.tree.steps.1.label": "Più scura",
+	"figures.tree.steps.1.alt": "Lo stesso albero, più scuro, sotto un cielo grigio uniforme. La linea del grafico è spinta verso sinistra, e il terzo destro è vuoto.",
+	"figures.tree.steps.1.note": "Il grafico si sposta a sinistra. Il cielo bianco diventa grigio, e non vi compaiono nuove nuvole.",
+	"figures.tree.steps.2.label": "Più chiara",
+	"figures.tree.steps.2.alt": "Lo stesso albero, più chiaro, sotto un cielo bianco uniforme. Il bordo destro del grafico è pieno, e i rami sottili sono più pallidi.",
+	"figures.tree.steps.2.note": "Il grafico si sposta a destra. Ora circa il 32 per cento è bianco quasi puro.",
+	"figures.tree.edit": "la luce della foto finita è stata cambiata di uno stop e mezzo in meno e in più.",
+	"figures.tree.caption": "I grafici sono stati calcolati da queste immagini, e le linee sono leggermente smussate. I mucchi più alti sono tagliati al bordo superiore del riquadro, perché si possa vedere il resto.",
+	"figures.ends.items.0.alt": "Tre colonne antiche contro un cielo quasi bianco, con il grafico della foto in basso a sinistra. Il mucchio alto si trova al bordo destro.",
+	"figures.ends.items.0.label": "Pende a destra",
+	"figures.ends.items.0.note": "Circa il 28 per cento della foto è bianco quasi puro.",
+	"figures.ends.items.1.alt": "Una macchia di sole su una stuoia scura, con il grafico della foto in basso a sinistra. Il mucchio alto si trova al bordo sinistro, con un rialzo più basso verso destra.",
+	"figures.ends.items.1.label": "Pende a sinistra",
+	"figures.ends.items.1.note": "Circa il 40 per cento della foto è nero quasi puro.",
+	"figures.ends.caption": "Due forme da due scene. Un cielo bianco e un’ombra nera formano tutti e due un mucchio a un bordo, che qualcuno volesse o no dei dettagli in quel punto."
+}

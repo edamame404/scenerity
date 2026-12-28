@@ -1,0 +1,23 @@
+{
+	"_source": "e9039890e713",
+	"title": "Cores juntas",
+	"summary": "Algumas fotos têm uma cor só, outras têm cores vizinhas, e outras põem frente a frente cores distantes. Este artigo mostra como lê-las em um círculo cromático e em que os estudos discordam sobre a harmonia.",
+	"figures.close.items.0.label": "Uma cor",
+	"figures.close.items.0.note": "Nove décimos da área colorida ficam dentro de cerca de 7 graus do círculo.",
+	"figures.close.items.1.label": "Vizinhas",
+	"figures.close.items.1.note": "Vermelho, laranja e amarelo. Nove décimos da área colorida ficam dentro de cerca de 34 graus.",
+	"figures.close.caption": "Um pedaço estreito e um mais largo do círculo. Os graus foram medidos nas fotos publicadas, no círculo usado pelas telas, e arredondados.",
+	"figures.three.alt": "Uma estátua de pedra clara entre flores cor-de-rosa e folhas verdes pontudas, sob um céu azul. Três pontos estão marcados: em uma flor rosa embaixo à esquerda, em uma folha alta acima da estátua e no céu à direita.",
+	"figures.three.caption": "Rosa, verde e azul. Nos pontos marcados, eles ficam perto de 344, 135 e 204 graus, portanto o verde e o azul estão mais próximos um do outro do que qualquer um deles está do rosa. Um esquema exato de três cores teria intervalos iguais de 120.",
+	"figures.strength.steps.0.label": "Como no site",
+	"figures.strength.steps.0.alt": "Uma corda vermelho-escura atravessa uma rede verde sob um céu cinza.",
+	"figures.strength.steps.0.note": "Vermelho contra verde. É fácil acompanhar a corda ao longo da rede.",
+	"figures.strength.steps.1.label": "Metade da cor",
+	"figures.strength.steps.1.alt": "A mesma vista com metade da cor. A corda é de um vermelho amarronzado e a rede, de um verde acinzentado.",
+	"figures.strength.steps.1.note": "As mesmas duas cores, ambas mais perto do cinza.",
+	"figures.strength.steps.2.label": "Sem cor",
+	"figures.strength.steps.2.alt": "A mesma vista em tons de cinza. A corda é cinza-escura e se confunde em parte com a rede escura no alto.",
+	"figures.strength.steps.2.note": "Sobre a parte clara da rede, a corda continua bem visível. Perto do alto, ela se confunde com a malha escura.",
+	"figures.strength.edit": "só a força das cores foi reduzida, pela metade e depois a zero.",
+	"figures.strength.caption": "Vermelho e verde com três intensidades de cor. A luminosidade ficou como estava."
+}

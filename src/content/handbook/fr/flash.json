@@ -1,0 +1,20 @@
+{
+	"_source": "4c386b6b1d65",
+	"title": "Flash",
+	"summary": "Un flash est un éclair de lumière très bref, émis depuis l’appareil ou à côté de lui. Il éclaire fortement ce qui est proche et n’atteint presque pas ce qui est loin.",
+	"figures.reach.alt": "Des fleurs de cerisier rose pâle éclairées au flash, la nuit. Trois cadres sont dessinés sur la moitié gauche : le plus bas sur des fleurs claires au premier plan, le plus haut sur des fleurs moins éclairées derrière, et un petit juste au-dessous de celui-ci, sur un vide noir.",
+	"figures.reach.caption": "Des fleurs éclairées au flash. Sur une échelle de 0 (noir) à 100 (blanc), les fleurs du cadre le plus bas ont une luminosité médiane d’environ 88 : la moitié du cadre est plus claire, l’autre moitié plus sombre. Les fleurs du cadre le plus haut, qui semblent plus éloignées, sont à environ 43, et le vide au-dessous d’elles à environ 2. Les distances ne sont pas connues.",
+	"figures.power.steps.0.label": "Version publiée",
+	"figures.power.steps.0.alt": "Les fleurs dans la version publiée. Celles de devant sont rose pâle, avec des pétales visibles ; celles de derrière sont plus sombres.",
+	"figures.power.steps.1.label": "Moitié moins de lumière",
+	"figures.power.steps.1.alt": "Les mêmes fleurs, plus sombres. Celles de devant sont d’un rose grisâtre, et celles des coins se perdent dans le noir.",
+	"figures.power.steps.1.note": "Comme avec un flash moins puissant d’un cran, par exemple 1/8 au lieu de 1/4.",
+	"figures.power.steps.2.label": "Deux fois plus de lumière",
+	"figures.power.steps.2.alt": "Les mêmes fleurs, plus claires. Beaucoup de fleurs de devant sont des taches blanches sans pétales, et davantage de fleurs apparaissent derrière elles.",
+	"figures.power.steps.2.note": "Les fleurs de derrière ressortent, et beaucoup de celles de devant deviennent blanches et perdent leurs pétales.",
+	"figures.power.edit": "toute l’image a été assombrie ou éclaircie d’un cran.",
+	"figures.power.caption": "Une imitation de la puissance du flash. Elle modifie l’image terminée de façon uniforme, ce qui se rapproche d’un changement de puissance seulement parce que presque toute la lumière semble ici venir du flash.",
+	"figures.daylight.items.0.label": "De jour",
+	"figures.daylight.items.1.label": "Au flash, la nuit",
+	"figures.daylight.caption": "Des fleurs roses sur deux photos. De jour, le mur derrière les branches est éclairé lui aussi. La nuit, le flash éclaire les branches, et les vides entre elles restent noirs."
+}

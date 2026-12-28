@@ -1,0 +1,16 @@
+{
+	"_source": "036f86b10da6",
+	"title": "昼と夜の光",
+	"summary": "太陽が低いと影が長く、色が暖かくなります。雲は光をむらなく広げ、夜は明かりが主役になります。ゴールデンアワーの定義は1つではありません。",
+	"figures.shadows.items.0.label": "長めの影",
+	"figures.shadows.items.0.note": "グラスの影がテーブルの上を伸び、画面の外まで続いています。",
+	"figures.shadows.items.1.label": "短めの影",
+	"figures.shadows.items.1.note": "右にある犬の影は、画面の中で終わっています。左の暗い形は、写真の外にある何かの影です。",
+	"figures.shadows.caption": "同じものでも、光源が低いほど影は長くなります。どちらの写真も、撮った時刻はわかりません。",
+	"figures.columns.items.0.label": "淡い色の空",
+	"figures.columns.items.0.note": "空はほとんど白く、円柱はそれより暗い形として浮かび上がっています。",
+	"figures.columns.items.1.label": "青い空",
+	"figures.columns.items.1.note": "空にも色があり、石に当たる日の光が、明るい部分と暗い部分を分けています。",
+	"figures.columns.caption": "同じ3本の円柱を、2つの場所から、2通りの空の下で撮ったものです。",
+	"figures.lamps.caption": "夜は、何が見えるかを明かりが決めます。扉とその上の三角形の部分（ペディメント）は明るく、枝は暗い線として見え、建物のほかの部分は闇に沈んでいます。"
+}

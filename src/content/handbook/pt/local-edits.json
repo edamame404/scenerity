@@ -1,0 +1,18 @@
+{
+	"_source": "e16bec97e686",
+	"title": "Mudar só uma parte",
+	"summary": "Com uma máscara, a mudança atinge só uma área, como o céu ou o assunto. Uma borda suave esconde a mudança; uma borda dura pode deixar uma divisa visível.",
+	"figures.sky.items.0.label": "Exposição sem mudança",
+	"figures.sky.items.0.alt": "Um casarão claro, um cedro escuro e um gramado com folhas caídas sob nuvens pesadas. As nuvens têm formas bem marcadas, e o gramado e o caminho estão muito escuros. Uma linha acompanha o limite de baixo do céu.",
+	"figures.sky.items.0.note": "Luminosidade, de 0 a 100: 55 nas nuvens perto do alto, 10 no meio do gramado.",
+	"figures.sky.items.1.label": "Dois pontos mais clara",
+	"figures.sky.items.1.alt": "A mesma vista, muito mais clara. O gramado é verde, as folhas no caminho são fáceis de ver, e as nuvens no alto são pálidas. A mesma linha acompanha o limite de baixo do céu.",
+	"figures.sky.items.1.note": "Os mesmos dois lugares agora têm 91 e 33.",
+	"figures.sky.caption": "Um arquivo RAW revelado duas vezes, mudando só o valor da exposição. O programa clareou o gramado escuro em mais de dois pontos e as nuvens em um pouco menos. A linha é um contorno aproximado do céu. Com ela como máscara, o céu poderia vir da primeira versão, e tudo abaixo dele, da segunda. A maioria dos galhos sem folhas está acima da linha, por isso eles continuariam tão escuros quanto na primeira versão.",
+	"figures.edge.before.label": "Como no site",
+	"figures.edge.after.alt": "O mesmo banco e a mesma parede com metade da luz em toda parte. A parede amarela ao sol está apagada, e o canto na sombra é quase preto.",
+	"figures.edge.after.label": "Mais escuro",
+	"figures.edge.edit": "a luz da foto inteira foi reduzida à metade.",
+	"figures.edge.caption": "A divisa que você move funciona como uma máscara de borda dura. No meio, ela passa ao lado do limite da sombra na parte de cima da parede e ali é difícil de ver, enquanto no chão ensolarado aparece como um degrau. Mova-a para a direita, e o degrau aparece também na parede.",
+	"figures.gradient.caption": "Onde um gradiente poderia ficar. A mudança teria a força total acima da linha contínua e diminuiria até sumir na tracejada. O alto da árvore escura e a maioria dos galhos sem folhas estão entre as linhas, por isso mudariam junto com o céu. As pontas bem no alto receberiam a mudança inteira."
+}

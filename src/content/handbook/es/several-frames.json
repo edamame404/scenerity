@@ -1,0 +1,15 @@
+{
+	"_source": "b2c59b8f71d5",
+	"title": "Varias tomas en una foto",
+	"summary": "Algunos modos unen varias tomas: para mostrar juntas las partes claras y las oscuras, para fotografiar de noche, para obtener más detalle o para superponer imágenes. Lo que se mueve entre una toma y otra puede dejar rastros.",
+	"figures.double.alt": "Una cámara sobre un libro abierto, en una doble exposición en película en blanco y negro. Una línea vertical discontinua, un poco a la derecha del centro, marca un borde. A su derecha se ven pliegues de tela a través de la página, y una segunda vista del libro aparece tumbada de lado.",
+	"figures.double.caption": "Una doble exposición en película. La línea discontinua sigue un borde de la foto. A su izquierda se ve una sola vista. A su derecha hay dos superpuestas, y por eso los pliegues de una tela cruzan la página y su ilustración.",
+	"figures.window.steps.0.label": "Más oscura",
+	"figures.window.steps.0.alt": "Una ventana vista desde una habitación oscura, oscurecida. El cielo es de un gris uniforme con una nube tenue, y la pared que rodea la ventana es casi negra.",
+	"figures.window.steps.1.label": "Como se publicó",
+	"figures.window.steps.1.alt": "La misma ventana como se publicó. Fuera se distinguen bien unos árboles y una casa, el cielo es muy claro y la pared interior es muy oscura.",
+	"figures.window.steps.2.label": "Más clara",
+	"figures.window.steps.2.alt": "La misma ventana, aclarada. Se ve la pared rugosa que hay al lado, mientras que el cielo y la fachada de la casa de fuera se han vuelto de un blanco liso.",
+	"figures.window.edit": "toda la imagen se oscureció 2 pasos en una versión y se aclaró 2,5 pasos en la otra.",
+	"figures.window.caption": "Una imitación de las tomas separadas que hace un modo HDR. Las dos ediciones salen de una sola foto, así que no contienen ningún detalle que la foto no tuviera. Cada toma real registraría luz nueva."
+}

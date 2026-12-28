@@ -1,0 +1,16 @@
+{
+	"_source": "f59d2dc30a04",
+	"title": "Linee orizzontali, verticali e oblique",
+	"summary": "Le linee orizzontali o verticali vengono valutate con più precisione di quelle oblique. Nelle prove le disposizioni oblique sembravano meno stabili e più in movimento.",
+	"figures.window.caption": "Il davanzale, il lato superiore del telaio e i montanti della finestra si scostano al massimo di circa 1,5 gradi dall’orizzontale o dalla verticale. Le scanalature del muro ripetono la direzione orizzontale.",
+	"figures.tower.caption": "La fotocamera guarda verso l’alto, e quasi tutte le linee sono oblique. La larga gamba della torre scende verso destra, i cavi sottili scendono verso sinistra.",
+	"figures.planks.caption": "Le fessure tra le assi corrono quasi parallele, con una pendenza che va da 0,3 gradi in alto a 1,7 in basso. Il bordo della passerella, la linea tratteggiata, le attraversa.",
+	"figures.steps.caption": "Il bordo dell’ombra scende lungo la scalinata a zigzag, in brevi tratti orizzontali e verticali. Nel suo insieme è obliquo.",
+	"figures.turned.items.0.label": "Come sul sito",
+	"figures.turned.items.0.note": "Linee orizzontali e verticali, parallele ai bordi dell’inquadratura.",
+	"figures.turned.items.1.label": "Ruotata di 45°",
+	"figures.turned.items.1.alt": "La stessa finestra ruotata di 45 gradi in senso orario e vista più da vicino. Ora il telaio della finestra e le scanalature del muro sono tutti obliqui.",
+	"figures.turned.items.1.note": "Le stesse linee, tutte oblique. Resta circa il 32 per cento della foto pubblicata.",
+	"figures.turned.edit": "ruotata di 45 gradi in senso orario e ritagliata nello stesso formato.",
+	"figures.turned.caption": "Una finestra in due direzioni. Lo studio sui quadri di Mondrian, più avanti, confrontava le immagini in modo simile."
+}

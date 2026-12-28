@@ -1,0 +1,18 @@
+{
+	"title": "Hinzugefügte Unschärfe und dunklere Ecken",
+	"summary": "Unschärfe oder dunklere Ecken machen die Umgebung des Motivs ruhiger. Hinzugefügte Unschärfe richtet sich nach einer geschätzten Entfernung, deshalb können Ränder wie ausgeschnitten aussehen.",
+	"figures.mask.before.label": "Wie veröffentlicht",
+	"figures.mask.after.label": "Alles unscharf",
+	"figures.mask.after.alt": "Dasselbe Foto, ganz unscharf: die Kaimauer, das rote Verbotszeichen, das Wasser und der Schwan. Um Körper, Hals und Kopf des Schwans ist ein grober Umriss gezeichnet. Seine Beine liegen außerhalb des Umrisses.",
+	"figures.mask.edit": "das ganze Foto wurde gleichmäßig weichgezeichnet.",
+	"figures.mask.caption": "Die zwei Ebenen, aus denen eine hinzugefügte Hintergrundunschärfe entsteht, einzeln gezeigt. Ein Programm nimmt das Innere eines Umrisses aus der scharfen Fassung und den Rest aus einer unscharfen. Dieser grobe Umriss lässt die Beine aus, sie würden also unscharf.",
+	"figures.lens.caption": "Unschärfe, die ein Objektiv erzeugt hat. Das Geländer ist bei der Libelle scharf und wird nach vorn weicher, die Unschärfe ändert sich also mit der Entfernung entlang eines einzigen Gegenstands. Eine hinzugefügte Unschärfe muss jede dieser Entfernungen schätzen.",
+	"figures.corners.items.0.label": "Wie veröffentlicht",
+	"figures.corners.items.0.note": "Helligkeit auf einer Skala bis 100: 49 und 41 in den oberen Ecken, 64 in der Mitte des oberen Randes.",
+	"figures.corners.items.1.label": "Ränder abgeschnitten",
+	"figures.corners.items.1.alt": "Der markierte mittlere Teil des Fotos. Die oberen Ecken des Himmels sind immer noch dunkler als seine Mitte, der Unterschied ist aber kleiner.",
+	"figures.corners.items.1.note": "Die oberen Ecken haben jetzt 57 und 50, die Mitte des oberen Randes 65.",
+	"figures.corners.edit": "die Ränder wurden abgeschnitten, sonst wurde nichts verändert.",
+	"figures.corners.caption": "Ein Himmel, der in den Ecken dunkler ist. Dem Foto ist nicht anzusehen, ob der Himmel, das Objektiv oder die spätere Bearbeitung ihn so gemacht hat. Mit den Rändern fällt auch der dunkelste Teil weg.",
+	"_source": "caede901f156"
+}

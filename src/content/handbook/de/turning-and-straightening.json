@@ -1,0 +1,18 @@
+{
+	"_source": "e6674da15639",
+	"title": "Drehen und gerade richten",
+	"summary": "Durch Drehen wird eine Linie im Foto waagerecht oder noch schräger. Die Ecken werden abgeschnitten, und je größer der Winkel, desto mehr geht verloren.",
+	"figures.lake.before.label": "Wie veröffentlicht",
+	"figures.lake.after.label": "Um 1,45° gedreht",
+	"figures.lake.after.alt": "Derselbe See, um 1,45 Grad gegen den Uhrzeigersinn gedreht. Die eingezeichnete Linie am fernen Ufer links ist jetzt waagerecht, und schmale Streifen an den Rändern fehlen.",
+	"figures.lake.edit": "um 1,45 Grad gegen den Uhrzeigersinn gedreht und auf dasselbe Format zugeschnitten.",
+	"figures.lake.caption": "Die Linie folgt links dem fernen Rand des Wassers. Wie veröffentlicht fällt sie um etwa 1,5 Grad nach rechts ab. Nach der Drehung weicht sie höchstens 0,1 Grad von der Waagerechten ab, und etwa 93 Prozent des Bildes sind übrig.",
+	"figures.columns.edit": "Ihr Browser dreht das Foto und vergrößert es gerade so weit, dass keine leeren Ecken bleiben.",
+	"figures.columns.caption": "Bewegen Sie den Regler und vergleichen Sie jede Säule mit den gestrichelten senkrechten Linien, die stehen bleiben. Wie veröffentlicht weicht die linke Säule höchstens etwa 2 Grad von der Senkrechten ab, und die rechte neigt sich um 4 bis 8 Grad nach links. Eine von beiden lässt sich senkrecht stellen, dann steht die andere schräg.",
+	"figures.corners.items.0.label": "Wie veröffentlicht, mit dem Teil, der bleibt",
+	"figures.corners.items.1.label": "Um 8° gedreht",
+	"figures.corners.items.1.alt": "Dieselben Säulen, um 8 Grad im Uhrzeigersinn gedreht und vergrößert. Die rechte Säule steht fast senkrecht, die linke neigt sich nach rechts, und vom Vogel ist am unteren Rand nur noch die Spitze zu sehen.",
+	"figures.corners.edit": "um 8 Grad im Uhrzeigersinn gedreht und auf dasselbe Format zugeschnitten.",
+	"figures.corners.caption": "Alles außerhalb des eingezeichneten Rahmens geht verloren, und etwa 69 Prozent des Bildes bleiben. Der fliegende Vogel liegt auf der unteren Kante dieses Rahmens, deshalb wird er bei der Drehung angeschnitten.",
+	"figures.letters.caption": "Dieses Foto ist ungespiegelt zu sehen. Beim Spiegeln würden die Möwe und die Lampe auf die rechte Seite rücken, und das Wort wäre spiegelverkehrt."
+}

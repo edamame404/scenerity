@@ -1,0 +1,20 @@
+{
+	"_source": "2c8a3b1ceac4",
+	"title": "相机对焦在哪里",
+	"summary": "小的点让你自己控制，也要求你对得准。大的区域很快，由相机来选择对焦在什么上面。",
+	"figures.swan.steps.0.label": "点",
+	"figures.swan.steps.0.alt": "金属网步行桥旁，深色水面上一只白天鹅。天鹅头部周围画了一个小框。",
+	"figures.swan.steps.0.note": "框里有头和一小段脖子。稍微一偏，框就会落到墙上或水上。",
+	"figures.swan.steps.1.label": "区",
+	"figures.swan.steps.1.alt": "同一张照片，一个中等大小的框围住整只天鹅、一些水面和一部分墙。",
+	"figures.swan.steps.1.note": "整只鸟都在框里，还有一些墙和水。具体对在哪里，由相机在框内选择。",
+	"figures.swan.steps.2.label": "广域",
+	"figures.swan.steps.2.alt": "同一张照片，框几乎围住整个画面。天鹅、墙、水和金属网都在里面。",
+	"figures.swan.steps.2.note": "鸟、墙和桥的金属网都可能成为目标。",
+	"figures.swan.caption": "三种大小的对焦区域，是为这篇文章画的。它们并不表示拍这张照片时相机对焦在哪里。",
+	"figures.slit.caption": "两面近墙之间，远处的一艘船。把小区域放在船上，墙就不在其中。覆盖整个画面的区域会把墙和船都包含在内，相机就得作出选择。",
+	"figures.steamer.items.0.label": "点在天空上",
+	"figures.steamer.items.1.label": "点在船上",
+	"figures.steamer.caption": "两张照片相隔九秒，设置相同。相机记录了对焦点的位置：第一张在左上方单调的天空上，第二张在船上。第一张整个都是模糊的。取景略有移动。",
+	"figures.cat.caption": "墙头上只露出一个深色脑袋的上半部分，眼睛很难看清。被遮住一部分的主体和深色的主体，都在一家厂家列出的相机可能检测不到的情况之中。"
+}

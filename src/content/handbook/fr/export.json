@@ -1,0 +1,21 @@
+{
+	"title": "Enregistrer pour l’écran ou pour l’impression",
+	"summary": "Un fichier plus léger s’ouvre plus vite et perd des détails. Un écran et un tirage demandent une taille, une netteté et des couleurs différentes.",
+	"figures.size.before.alt": "Un détail d’une feuille de palmier devant un mur de pierre. De fines lignes courent le long des lames vertes, et un grain fin est visible sur le mur.",
+	"figures.size.before.label": "Taille réelle",
+	"figures.size.after.alt": "Le même détail, adouci. Les fines lignes à l’intérieur des lames et le grain du mur ont disparu, et les contours des lames restent.",
+	"figures.size.after.label": "Petite copie agrandie",
+	"figures.size.edit": "un détail a été découpé, et la seconde version a été légèrement floutée.",
+	"figures.size.caption": "Une imitation d’une copie quatre fois moins large en pixels, puis agrandie. Le flou a été dosé pour correspondre à une telle copie. Les contours restent, et les fines lignes de la feuille disparaissent.",
+	"figures.weight.items.0.label": "478 Ko",
+	"figures.weight.items.0.note": "Beaucoup de contours fins et de grain.",
+	"figures.weight.items.1.label": "146 Ko",
+	"figures.weight.items.1.note": "De grandes zones sombres avec peu de détails.",
+	"figures.weight.caption": "Les deux photos mesurent 1 818 pixels sur 1 228. Les nombres indiquent le poids d’un JPEG d’essai tiré de chaque photo publiée, avec le même logiciel, à la qualité 80.",
+	"figures.darker.before.label": "Version publiée",
+	"figures.darker.after.alt": "La même feuille de palmier avec deux fois moins de lumière. Le vert est plus terne, et les buissons à droite se fondent dans l’obscurité.",
+	"figures.darker.after.label": "Plus sombre",
+	"figures.darker.edit": "toute la photo a été assombrie d’un cran (1 IL), soit deux fois moins de lumière.",
+	"figures.darker.caption": "Une imitation d’un tirage qui sort plus sombre que l’écran. L’ampleur de la différence dépend de l’écran, du papier et de la lumière de la pièce.",
+	"_source": "4a9201a8db74"
+}

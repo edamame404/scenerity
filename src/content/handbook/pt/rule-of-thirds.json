@@ -1,0 +1,23 @@
+{
+	"_source": "966c71fd1a47",
+	"title": "Regra dos terços",
+	"summary": "Duas linhas na horizontal e duas na vertical dividem o quadro em nove partes iguais, e o assunto fica em uma linha ou onde duas linhas se cruzam.",
+	"figures.swan.steps.0.label": "Terços",
+	"figures.swan.steps.0.alt": "Um cisne branco em água preta ao lado de uma passarela, com as linhas dos terços desenhadas sobre a foto. O cruzamento inferior esquerdo fica perto do corpo do cisne.",
+	"figures.swan.steps.0.note": "Linhas a 33,3% e a 66,7% da largura e da altura.",
+	"figures.swan.steps.1.label": "Seção áurea",
+	"figures.swan.steps.1.alt": "O mesmo cisne com as linhas da seção áurea, que ficam um pouco mais perto do meio. O cruzamento inferior esquerdo continua perto do cisne.",
+	"figures.swan.steps.1.note": "Linhas a 38,2% e a 61,8%, um pouco mais perto do meio.",
+	"figures.swan.caption": "Nas duas grades, o corpo do cisne fica em torno do cruzamento inferior esquerdo. A distância entre as duas grades é de cerca de 5% do quadro, menos que o tamanho da ave.",
+	"figures.leaf.steps.0.label": "Como no site",
+	"figures.leaf.steps.0.alt": "Uma folha laranja pequena em água verde-clara, um pouco abaixo e à direita do cruzamento inferior direito dos terços.",
+	"figures.leaf.steps.0.note": "A folha está um pouco para fora do cruzamento inferior direito, a 72% da largura e da altura da foto publicada.",
+	"figures.leaf.steps.1.label": "Em um cruzamento",
+	"figures.leaf.steps.1.alt": "A mesma folha, maior em um corte mais fechado, exatamente no cruzamento inferior direito dos terços.",
+	"figures.leaf.steps.1.note": "A folha está no cruzamento, e há cerca de duas vezes mais água à esquerda dela do que à direita.",
+	"figures.leaf.steps.2.label": "No meio",
+	"figures.leaf.steps.2.alt": "A mesma folha no meio de um corte do mesmo tamanho, dentro da parte central da grade.",
+	"figures.leaf.steps.2.note": "A mesma quantidade de água de cada lado.",
+	"figures.leaf.edit": "dois cortes da mesma foto, do mesmo tamanho. Cada um conserva 30% da foto publicada.",
+	"figures.leaf.caption": "Uma folha em três lugares. Entre os dois cortes, só o lugar da folha muda; o tamanho dela continua o mesmo."
+}

@@ -1,0 +1,20 @@
+{
+	"_source": "17ca5c628c2c",
+	"title": "对角线法",
+	"summary": "从每个角以 45 度引出一条线，把眼睛这样的重要细节放在其中一条线上。没有找到对这种方法的独立检验。",
+	"figures.dog.steps.0.label": "45° 线",
+	"figures.dog.steps.0.alt": "阳光照着的砾石地上，一只黑白相间的小狗，照片上有四条线从四个角以 45 度伸出。从右下角出发的线经过狗的额头，就在一只眼睛旁边。",
+	"figures.dog.steps.0.note": "四条线，没有一条在角上结束。其中一条就从一只眼睛旁边经过。",
+	"figures.dog.steps.1.label": "画面对角线",
+	"figures.dog.steps.1.alt": "同一张照片，两条线连接相对的角。它们在画面正中相交，其中一条经过狗的鼻子。",
+	"figures.dog.steps.1.note": "两条从角到角的线，在这个画面里约为 34 度。其中一条经过鼻子。",
+	"figures.dog.caption": "同一张照片，两组线。对角线法用的是第一组。",
+	"figures.gull.steps.0.label": "网站原样",
+	"figures.gull.steps.0.alt": "铁栏杆下的一只海鸥，照片上有四条线从四个角以 45 度伸出。喙尖几乎碰到两条线相交的地方，眼睛则不在任何一条线上。",
+	"figures.gull.steps.0.note": "喙尖几乎同时在两条线上。眼睛离最近的线约为画面宽度的 7%。",
+	"figures.gull.steps.1.label": "眼睛在线上",
+	"figures.gull.steps.1.alt": "同一只海鸥，裁剪得更紧，海鸥更大，也更靠右。从右上角出发的线穿过它的瞳孔，离两条线相交的地方很近。",
+	"figures.gull.steps.1.note": "从右上角出发的线穿过瞳孔。眼睛边缘恰好有一个交叉点。喙尖不在线上，腿在画面外。",
+	"figures.gull.edit": "裁剪，保留网站上那张照片的 60%。",
+	"figures.gull.caption": "网站上的照片，和一张让线对准眼睛的裁剪。线从四个角出发，所以每次裁剪都会跟着移动。"
+}

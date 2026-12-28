@@ -1,0 +1,18 @@
+{
+	"_source": "e6674da15639",
+	"title": "Obracanie i prostowanie",
+	"summary": "Obrót zdjęcia ustawia linię w poziomie albo przechyla ją jeszcze bardziej. Rogi zostają odcięte, a im większy kąt, tym więcej się traci.",
+	"figures.lake.before.label": "Jak na stronie",
+	"figures.lake.after.label": "Obrót o 1,45°",
+	"figures.lake.after.alt": "To samo jezioro obrócone o 1,45 stopnia w lewo. Linia narysowana wzdłuż drugiego brzegu po lewej jest teraz pozioma, a wąskie paski przy krawędziach zniknęły.",
+	"figures.lake.edit": "obrócono o 1,45 stopnia w lewo i przycięto do tego samego formatu.",
+	"figures.lake.caption": "Linia biegnie wzdłuż dalekiej krawędzi wody po lewej. Na opublikowanym zdjęciu opada w prawo o około 1,5 stopnia. Po obrocie odchyla się od poziomu o nie więcej niż 0,1 stopnia, a z obrazu zostaje około 93%.",
+	"figures.columns.edit": "twoja przeglądarka obraca zdjęcie i powiększa je tylko tyle, żeby nie było pustych rogów.",
+	"figures.columns.caption": "Przesuwaj suwak i porównuj każdą kolumnę z przerywanymi liniami pionowymi, które się nie ruszają. Na opublikowanym zdjęciu lewa kolumna odchyla się od pionu o nie więcej niż około 2 stopnie, a prawa pochyla się w lewo o 4 do 8 stopni. Jedną z nich można ustawić pionowo, a wtedy druga się pochyla.",
+	"figures.corners.items.0.label": "Jak na stronie, z zaznaczoną częścią, która zostaje",
+	"figures.corners.items.1.label": "Obrót o 8°",
+	"figures.corners.items.1.alt": "Te same kolumny obrócone o 8 stopni w prawo i powiększone. Prawa kolumna stoi prawie pionowo, lewa pochyla się w prawo, a przy dolnej krawędzi widać tylko czubek ptaka.",
+	"figures.corners.edit": "obrócono o 8 stopni w prawo i przycięto do tego samego formatu.",
+	"figures.corners.caption": "Wszystko poza narysowaną ramką przepada, a z obrazu zostaje około 69%. Lecący ptak znajduje się na dolnym boku tej ramki, więc obrót go ucina.",
+	"figures.letters.caption": "To zdjęcie pokazano bez odbicia. Odbicie lustrzane przeniosłoby mewę i lampę na prawą stronę, a napis czytałoby się wspak."
+}

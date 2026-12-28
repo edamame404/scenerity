@@ -1,0 +1,16 @@
+{
+	"_source": "5f1859b67421",
+	"title": "Sensibilité ISO et bruit",
+	"summary": "La sensibilité ISO rend l’image plus claire sans ajouter de lumière. Quand elle est élevée, de petits points (bruit) se voient en général davantage, et il reste moins de marge pour les parties claires.",
+	"figures.park.items.0.label": "ISO plus bas",
+	"figures.park.items.1.label": "Valeur ISO doublée",
+	"figures.park.caption": "Le même parc à quelques secondes d’intervalle, avec le même temps et la même ouverture. Seule la sensibilité ISO a été modifiée, d’un cran, et la deuxième photo est plus claire. L’appareil a aussi été un peu déplacé et tourné. Une différence de bruit est difficile à voir pour un tel écart, et l’appareil a ajouté aux deux photos son propre effet de grain, faible.",
+	"figures.noise.steps.0.label": "Version publiée",
+	"figures.noise.steps.0.alt": "Une mouette au-dessus d’un panneau jaune, sur un ciel gris et nuageux.",
+	"figures.noise.steps.1.label": "Un peu de bruit",
+	"figures.noise.steps.1.alt": "La même mouette avec un bruit fin ajouté. Il se voit surtout dans le ciel.",
+	"figures.noise.steps.2.label": "Beaucoup de bruit",
+	"figures.noise.steps.2.alt": "La même mouette avec un bruit fort ajouté. Le ciel a l’air sablonneux, et les petites marques du panneau sont plus difficiles à voir.",
+	"figures.noise.edit": "des points aléatoires ont été ajoutés de façon égale sur toute l’image.",
+	"figures.noise.caption": "Une imitation du bruit. Le vrai bruit est irrégulier, se voit en général davantage dans les parties sombres et peut comporter des points colorés."
+}

@@ -1,0 +1,16 @@
+{
+	"_source": "f59d2dc30a04",
+	"title": "水平线、竖直线与斜线",
+	"summary": "与斜线相比，人们判断水平线和竖直线更准。在测试中，斜着排列的图形看起来没那么稳定，更有动感。",
+	"figures.window.caption": "窗台、窗框上沿和窗户的竖框，与水平或竖直方向的偏差都在 1.5 度左右以内。墙上的凹槽重复着水平方向。",
+	"figures.tower.caption": "相机朝上拍，几乎每条线都是斜的。塔身宽宽的支柱向右下方延伸，细细的缆索向左下方延伸。",
+	"figures.planks.caption": "木板之间的缝隙几乎平行，倾斜角度从最上面的 0.3 度到最下面的 1.7 度。木栈道的边缘，也就是虚线，与它们交叉。",
+	"figures.steps.caption": "影子的边缘沿着台阶往下，由一小段一小段的水平线和竖直线连成锯齿形。整体来看，它是斜的。",
+	"figures.turned.items.0.label": "网站原样",
+	"figures.turned.items.0.note": "水平线和竖直线，与画面边缘平行。",
+	"figures.turned.items.1.label": "旋转 45°",
+	"figures.turned.items.1.alt": "同一扇窗，顺时针旋转了 45 度，看起来更近。窗框和墙上的凹槽现在都是斜的。",
+	"figures.turned.items.1.note": "同样的线，全都斜了。网站上那张照片还剩大约 32%。",
+	"figures.turned.edit": "顺时针旋转 45 度，并裁剪成同样的形状。",
+	"figures.turned.caption": "同一扇窗，两个方向。下面提到的蒙德里安画作研究，用类似的方式比较了图片。"
+}

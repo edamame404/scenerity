@@ -1,0 +1,21 @@
+{
+	"_source": "9c791e31b917",
+	"title": "测光与曝光锁定",
+	"summary": "相机可以测量整个画面的光，也可以只测量一小部分。测的是哪一部分，决定了其他一切有多亮。",
+	"figures.swan.steps.0.label": "网站原样",
+	"figures.swan.steps.0.alt": "从上方看，深绿色水面上的一只白天鹅。画了两个小框，一个在天鹅背上，一个在右上方的水面上。",
+	"figures.swan.steps.0.note": "每个框占照片的 2%。",
+	"figures.swan.steps.1.label": "测量天鹅",
+	"figures.swan.steps.1.alt": "同一张照片，暗了很多。天鹅是灰色的，水面几乎是黑的。框在天鹅背上。",
+	"figures.swan.steps.1.note": "白色的背变成中灰，其他一切也跟着变暗。",
+	"figures.swan.steps.2.label": "测量水面",
+	"figures.swan.steps.2.alt": "同一张照片，亮了很多。水是清楚的绿色，天鹅大部分是纯白，看不到羽毛。框在水面上。",
+	"figures.swan.steps.2.note": "深色的水变成中间调，大部分羽毛消失在白色里。",
+	"figures.swan.edit": "把整张照片调暗或调亮，直到标出的部分成为中间调。",
+	"figures.swan.caption": "模仿只测量一小部分时的效果。原照片是用点测光拍的，但这里读取的文件没有说明测光点在哪里。",
+	"figures.second-apart.items.0.label": "第一张",
+	"figures.second-apart.items.0.note": "许多羽毛融成一片白。",
+	"figures.second-apart.items.1.label": "一秒之后",
+	"figures.second-apart.items.1.note": "羽毛看得出来，水很暗。",
+	"figures.second-apart.caption": "两张真实的照片，都用了点测光。第二张就是上面图里的那张照片，这里是相机保存的样子。按设置计算，第二张大约暗一挡半。天鹅和取景都移动了，相机的动态范围设置也不同。测光点落在什么上面，没有记录。"
+}

@@ -1,0 +1,23 @@
+{
+	"_source": "a9494ae9c133",
+	"title": "Proporção áurea",
+	"summary": "Cada linha divide o quadro de modo que a parte maior tenha cerca de 1,6 vez o tamanho da menor. As linhas ficam perto dos terços, e os testes sobre se as pessoas as preferem não concordam entre si.",
+	"figures.grids.steps.0.label": "Proporção áurea",
+	"figures.grids.steps.0.alt": "Uma flor roxa e redonda em uma haste longa contra o céu azul, com as linhas da proporção áurea desenhadas sobre a foto. O cruzamento superior esquerdo está na borda de baixo da flor.",
+	"figures.grids.steps.0.note": "Linhas a 38,2% e a 61,8% da largura e da altura. As faixas do meio são mais estreitas que as de fora.",
+	"figures.grids.steps.1.label": "Terços",
+	"figures.grids.steps.1.alt": "A mesma flor com as linhas dos terços. O cruzamento superior esquerdo está na parte esquerda da flor.",
+	"figures.grids.steps.1.note": "Linhas a 33,3% e a 66,7%. Todas as faixas são iguais.",
+	"figures.grids.steps.2.label": "As duas",
+	"figures.grids.steps.2.alt": "A mesma flor com as duas grades, os terços em linhas tracejadas. Cada linha áurea corre ao lado de uma linha dos terços, um pouco mais perto do meio, e a flor cobre o cruzamento superior esquerdo das duas grades.",
+	"figures.grids.steps.2.note": "Os terços são as linhas tracejadas. A distância é de 4,9% da largura ou da altura.",
+	"figures.grids.caption": "A flor é mais larga que a distância entre as duas grades, por isso cobre um cruzamento de cada uma.",
+	"figures.move.before.label": "Nos terços",
+	"figures.move.before.alt": "A flor em um corte mais fechado. O meio dela está no cruzamento superior esquerdo dos terços.",
+	"figures.move.after.label": "Na proporção áurea",
+	"figures.move.after.alt": "A flor em um corte do mesmo tamanho. O meio dela está no cruzamento superior esquerdo da proporção áurea, um pouco mais abaixo e mais à direita.",
+	"figures.move.edit": "dois cortes da mesma foto, do mesmo tamanho. Cada um conserva 49% da foto publicada.",
+	"figures.move.caption": "A mesma flor no mesmo tamanho, primeiro em um cruzamento dos terços, depois em um cruzamento da proporção áurea.",
+	"figures.rectangle.alt": "Um barco pequeno e escuro no mar ao pôr do sol, com um retângulo áureo marcado sobre a foto. Faixas finas em cima e embaixo estão escurecidas. Uma linha vertical divide o retângulo em um quadrado à esquerda, com o barco dentro, e um retângulo vertical estreito à direita.",
+	"figures.rectangle.caption": "O retângulo áureo conserva 93% desta foto 3:2. A parte à esquerda da linha é um quadrado. A parte à direita é um retângulo áureo menor, na vertical."
+}

@@ -1,0 +1,18 @@
+{
+	"_source": "e642546b5edf",
+	"title": "Espirais",
+	"summary": "Uma curva que gira em torno de um centro enquanto se afasta dele. Há vários tipos, e uma das fotos daqui mostra como testar se uma espiral é áurea.",
+	"figures.scrolls.caption": "Duas volutas esculpidas, cada uma com uma espiral pequena no alto e uma maior embaixo. Cada espiral tem um par do outro lado da janela, que gira no sentido contrário.",
+	"figures.kinds.steps.0.label": "A escultura",
+	"figures.kinds.steps.0.alt": "A voluta da esquerda, de perto. A linha acompanha a borda em relevo da espiral de baixo, quase duas voltas, de fora até o pequeno botão no meio.",
+	"figures.kinds.steps.0.note": "A linha acompanha a borda esculpida. Depois de uma volta completa, ela está de 2 a 3,5 vezes mais longe do centro.",
+	"figures.kinds.steps.1.label": "Uniforme",
+	"figures.kinds.steps.1.alt": "A mesma voluta com uma espiral uniforme desenhada do mesmo ponto externo até o mesmo centro. À esquerda, ela passa por fora da borda esculpida, sobre o sulco escuro e além dele.",
+	"figures.kinds.steps.1.note": "Uma espiral uniforme com duas voltas. A distância entre as voltas é sempre a mesma, e ela passa por fora da borda esculpida.",
+	"figures.kinds.steps.2.label": "Áurea",
+	"figures.kinds.steps.2.alt": "A mesma voluta com uma espiral áurea desenhada a partir do mesmo ponto externo. Ela corta a faixa esculpida à esquerda e, depois de uma volta, está perto do centro.",
+	"figures.kinds.steps.2.note": "Uma espiral áurea. Uma volta a deixa quase sete vezes mais perto do centro, por isso ela corta a escultura.",
+	"figures.kinds.edit": "um corte. As espirais desenhadas foram achatadas em uma oval, porque a foto foi tirada de baixo.",
+	"figures.kinds.caption": "A espiral inferior esquerda da mesma foto com três curvas sobre ela. A oval foi ajustada à escultura, portanto as curvas desenhadas são aproximadas.",
+	"figures.stairs.caption": "A linha acompanha a borda externa da escada, e o círculo marca onde os degraus de cima se juntam. O quadro mostra menos de uma volta, o que é pouco para dizer qual é o tipo de curva."
+}

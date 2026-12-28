@@ -1,0 +1,21 @@
+{
+	"_source": "9c791e31b917",
+	"title": "Pomiar światła i blokada ekspozycji",
+	"summary": "Aparat mierzy światło w całym kadrze albo w jego małym fragmencie. Od zmierzonego miejsca zależy, jak jasna będzie cała reszta.",
+	"figures.swan.steps.0.label": "Jak na stronie",
+	"figures.swan.steps.0.alt": "Biały łabędź na ciemnozielonej wodzie, widziany z góry. Na zdjęciu narysowano dwie małe ramki, jedną na grzbiecie łabędzia, drugą na wodzie w prawej górnej części.",
+	"figures.swan.steps.0.note": "Każda ramka obejmuje 2% zdjęcia.",
+	"figures.swan.steps.1.label": "Pomiar na łabędziu",
+	"figures.swan.steps.1.alt": "To samo zdjęcie, dużo ciemniejsze. Łabędź jest szary, a woda prawie czarna. Ramka leży na grzbiecie łabędzia.",
+	"figures.swan.steps.1.note": "Biały grzbiet staje się średnio szary, a razem z nim ciemnieje cała reszta.",
+	"figures.swan.steps.2.label": "Pomiar na wodzie",
+	"figures.swan.steps.2.alt": "To samo zdjęcie, dużo jaśniejsze. Woda jest wyraźnie zielona, a większa część łabędzia to jednolita biel bez piór. Ramka leży na wodzie.",
+	"figures.swan.steps.2.note": "Ciemna woda przybiera średni ton, a większość piór ginie w bieli.",
+	"figures.swan.edit": "całe zdjęcie przyciemniano lub rozjaśniano, aż zaznaczony fragment miał średni ton.",
+	"figures.swan.caption": "Imitacja tego, co daje pomiar jednego małego fragmentu. Oryginał powstał z pomiarem punktowym, ale w odczytanym pliku nie zapisano, gdzie leżał punkt.",
+	"figures.second-apart.items.0.label": "Pierwsze",
+	"figures.second-apart.items.0.note": "Wiele piór zlewa się w jedną biel.",
+	"figures.second-apart.items.1.label": "Sekundę później",
+	"figures.second-apart.items.1.note": "Pióra są widoczne, a woda jest ciemna.",
+	"figures.second-apart.caption": "Dwa prawdziwe zdjęcia, oba z pomiarem punktowym. Drugie to zdjęcie z ilustracji powyżej, w postaci zapisanej przez aparat. Sądząc po ustawieniach, drugie jest o około półtora stopnia ciemniejsze. Łabędź i kadr się przesunęły, inne jest też ustawienie zakresu dynamicznego w aparacie. Nie zapisano, co obejmował punkt pomiaru."
+}

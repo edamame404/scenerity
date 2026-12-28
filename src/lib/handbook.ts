@@ -2,56 +2,68 @@
 // and the lines drawn over sample photos. How to write an article: src/content/handbook/README.md
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { getCollection, getEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
 import chapters from '../data/handbook-chapters.json';
 import sizes from '../data/photo-sizes.json';
 import samples from '../data/handbook-samples.json';
 import settings from '../data/handbook-settings.json';
 import shotFiles from '../data/handbook-shots.json';
 import shotWords from '../../scripts/handbook/shots.json';
-import type { Lang } from '../i18n';
+import { LANGS, type Lang } from '../i18n';
+import { words, strings, articleProblems, uiProblems } from './handbook-texts.mjs';
 
-export type HbLang = 'en' | 'uk';
-export const hbLang = (lang: Lang): HbLang => (lang === 'uk' ? 'uk' : 'en');
+/** One text in every language of the site. */
+export type Said = Record<Lang, string>;
+type Ui = Partial<typeof words.en> & { chaptersLabel?: string; chapters?: Record<string, { title: string; summary: string }> };
+/** The strings of the languages that have files of their own: 'de/ui', 'de/aspect-ratio' and so on. */
+const files = Object.fromEntries(Object.entries(import.meta.glob<any>('../content/handbook/*/*.json', { eager: true, import: 'default' })).map(([f, v]) => [f.slice('../content/handbook/'.length, -'.json'.length), v]));
+const OWN = LANGS.filter((l) => l !== 'en' && l !== 'uk');
+/** HB_PARTIAL=1, for trial builds only: pages without a finished translation are left out and missing words show in English. */
+const PARTIAL = process.env.HB_PARTIAL === '1';
 
-const words = {
-	en: {
-		title: 'Handbook',
-		line: 'Camera settings, composition, light and editing, one topic at a time: what it is, what changes when you change it, and what that costs. The samples are my own photos. What suits a photo is for you to decide.',
-		desc: 'A photography handbook in plain words, with sample photos: camera settings, composition, light and editing.',
-		chapters: 'Chapters', related: 'Related topics', sources: 'Sources', prev: 'Previous', next: 'Next', nav: 'More articles',
-		kinds: { method: 'Method', setting: 'Setting', geometry: 'Geometry', light: 'Light', editing: 'Editing', file: 'File' },
-		lines: 'Show the lines', before: 'Before', after: 'After', slide: 'Move the border between the two versions', shown: (n: number) => `${n}% of the first version`,
-		pick: 'Choose a version', angle: 'Turn the photo', deg: (a: string, k: string) => `${a}°, ${k}% of the photo stays`, reset: 'As published',
-		drawn: 'Lines drawn for this article.', edited: 'Edit made for this article, the original photo is unchanged:', from: 'Album',
-		ev: (v: string) => `exposure compensation ${v} EV`, raw: 'Developed from the raw file for this article',
-		noSettings: 'exposure settings not recorded', unknown: 'exposure settings not known', eq: (n: number) => `${n} mm in 35 mm terms`,
-	},
-	uk: {
-		title: 'Довідник',
-		line: 'Налаштування камери, композиція, світло й редагування, по одній темі за раз: що це, що змінюється, коли його змінити, і чим за це платять. Приклади взято з моїх фото. Що личить знімку, вирішуєте ви.',
-		desc: 'Довідник із фотографії простими словами, з прикладами на фото: налаштування камери, композиція, світло й редагування.',
-		chapters: 'Розділи', related: 'Пов’язані теми', sources: 'Джерела', prev: 'Попередня', next: 'Наступна', nav: 'Інші статті',
-		kinds: { method: 'Метод', setting: 'Налаштування', geometry: 'Геометрія', light: 'Світло', editing: 'Редагування', file: 'Файл' },
-		lines: 'Показати лінії', before: 'До', after: 'Після', slide: 'Пересуньте межу між двома версіями', shown: (n: number) => `${n}% першої версії`,
-		pick: 'Виберіть версію', angle: 'Поверніть фото', deg: (a: string, k: string) => `${a}°, лишається ${k}% фото`, reset: 'Як на сайті',
-		drawn: 'Лінії намальовано для цієї статті.', edited: 'Редагування зроблено для цієї статті, оригінал не змінено:', from: 'Альбом',
-		ev: (v: string) => `корекція експозиції ${v} EV`, raw: 'Проявлено з raw-файлу для цієї статті',
-		noSettings: 'параметри зйомки не записано', unknown: 'параметри зйомки невідомі', eq: (n: number) => `${n} мм у перерахунку на 35 мм`,
-	},
+export const hbWords = (lang: Lang): typeof words.en => {
+	if (lang === 'en' || lang === 'uk') return words[lang];
+	const own: Ui = files[`${lang}/ui`] ?? {};
+	return { ...words.en, ...own, chapters: own.chaptersLabel ?? words.en.chapters };
 };
-export const hbWords = (lang: Lang) => words[hbLang(lang)];
 
-/** Chapters with their finished articles only, in handbook order. An article needs its .yaml file and both texts. */
-export async function handbook() {
-	const entries = new Map((await getCollection('handbook', (e) => !e.data.draft)).map((e) => [e.id, e]));
+/** All finished articles with their texts in every language, and the pages there are ('de/aspect-ratio'). An article needs its .yaml file and every language. */
+async function read() {
+	const entries = new Map((await getCollection('handbook', (e) => !e.data.draft)).map((e) => [e.id, { ...e, data: structuredClone(e.data) }]));
 	const known = new Set(chapters.flatMap((c) => c.topics.map((t) => t.slug)));
 	for (const id of entries.keys()) if (!known.has(id)) throw new Error(`Handbook: "${id}" is not in src/data/handbook-chapters.json`);
-	const out = chapters.map((c) => ({ ...c, articles: c.topics.filter((t) => entries.has(t.slug)).map((t) => ({ slug: t.slug, kind: t.kind as keyof typeof words.en.kinds, entry: entries.get(t.slug)! })) })).filter((c) => c.articles.length);
-	for (const id of entries.keys()) for (const l of ['en', 'uk'] as const) if (!(await getEntry('handbookText', `${l}/${id}`))) throw new Error(`Handbook: src/content/handbook/${l}/${id}.md is missing`);
-	return out;
+	const texts = new Map((await getCollection('handbookText')).map((e) => [e.id, e.body ?? '']));
+	const pages = new Set<string>(), bad: string[] = [];
+	for (const lang of OWN) bad.push(...uiProblems(files[`${lang}/ui`], chapters).map((p) => `${lang}/ui.json: ${p}`));
+	for (const lang of OWN) for (const name of Object.keys(shotWords)) if (!files[`${lang}/shots`]?.[name]) bad.push(`${lang}/shots.json: no description of the shot "${name}"`);
+	for (const [id, { data }] of entries) {
+		for (const l of ['en', 'uk']) { if (!texts.has(`${l}/${id}`)) throw new Error(`Handbook: src/content/handbook/${l}/${id}.md is missing`); pages.add(`${l}/${id}`); }
+		const said = strings(data);
+		for (const lang of OWN) {
+			const page = `${lang}/${id}`, own = files[page], found = articleProblems(texts.get(`en/${id}`)!, data, texts.get(page), own);
+			if (found.length) { bad.push(`${page}: ${found.join('; ')}`); continue; }
+			for (const [k, v] of Object.entries(said)) v[lang] = own[k];
+			pages.add(page);
+		}
+	}
+	if (bad.length && !PARTIAL) throw new Error(`Handbook: ${bad.length} translations are not finished. HB_PARTIAL=1 leaves these pages out of a trial build.\n  ${bad.slice(0, 40).join('\n  ')}${bad.length > 40 ? '\n  and more: node scripts/handbook/check.mjs lists all' : ''}`);
+	const named = chapters.map((c) => {
+		const say = (part: 'title' | 'summary') => Object.fromEntries(LANGS.map((l) => [l, l === 'en' || l === 'uk' ? c[part][l] : ((files[`${l}/ui`] as Ui)?.chapters?.[c.id]?.[part] ?? c[part].en)])) as Said;
+		return { ...c, title: say('title'), summary: say('summary') };
+	});
+	return { entries, pages, named };
 }
-export const articlePaths = async () => (await handbook()).flatMap((c) => c.articles.map((a) => a.slug));
+let once: ReturnType<typeof read> | undefined;   // a build reads the files once, the dev server again for every page
+const all = () => (import.meta.env.PROD ? (once ??= read()) : read());
+
+/** The chapters in one language, with their finished articles only, in handbook order. */
+export async function handbook(lang: Lang) {
+	const { entries, pages, named } = await all();
+	return named.map((c) => ({ ...c, articles: c.topics.filter((t) => pages.has(`${lang}/${t.slug}`)).map((t) => ({ slug: t.slug, kind: t.kind as keyof typeof words.en.kinds, entry: entries.get(t.slug)! })) })).filter((c) => c.articles.length);
+}
+export const articlePaths = async (lang: Lang) => (await handbook(lang)).flatMap((c) => c.articles.map((a) => a.slug));
+/** The languages an article can be read in: all of them, except in a trial build. */
+export const articleLangs = async (slug: string) => { const { pages } = await all(); return LANGS.filter((l) => pages.has(`${l}/${slug}`)); };
 
 // A photo keeps its file name when its crop changes, and browsers keep photos for a day. The mark makes the address new
 // together with the picture, so lines are never drawn over an older crop.
@@ -82,9 +94,9 @@ export function picture(ref: string) {
 export type Recorded = { shutter?: string; aperture?: string; iso?: number; focal?: string; focal35?: number; full?: boolean; compensation?: number; raw?: boolean };
 /** A shot of scripts/handbook/shots.json: its size, recorded settings and description. */
 export function shotOf(ref: string) {
-	const name = ref.slice(5), made = (shotFiles as unknown as Record<string, Recorded & { size: number[] }>)[name], own = (shotWords as unknown as Record<string, { alt: { en: string; uk: string } }>)[name];
+	const name = ref.slice(5), made = (shotFiles as unknown as Record<string, Recorded & { size: number[] }>)[name], own = (shotWords as unknown as Record<string, { alt: Said }>)[name];
 	if (!made || !own) throw new Error(`Handbook: no shot "${name}". Add it to scripts/handbook/shots.json and run make_shots.py`);
-	return { ...made, alt: own.alt };
+	return { ...made, alt: { ...Object.fromEntries(OWN.map((l) => [l, files[`${l}/shots`]?.[name] ?? own.alt.en])), ...own.alt } as Said };
 }
 /** Undefined: no original was read, the settings are not known. An entry without an aperture: the original was read and holds no settings. */
 export const settingsOf = (photo: string): Recorded | undefined => photo.startsWith('shot:') ? shotOf(photo) : (settings as Record<string, Recorded>)[photo];

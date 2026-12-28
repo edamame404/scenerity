@@ -1,0 +1,23 @@
+{
+	"_source": "5adfaab377c3",
+	"title": "眼睛先看到什么",
+	"summary": "一张照片可以只讲一样东西，也可以讲几样。脸、文字和强烈的反差往往会吸引眼睛，不管它们是不是主体。",
+	"figures.sign.before.label": "网站原样",
+	"figures.sign.before.alt": "多云的天空下，一只海鸥站在写着 Genève Pâquis 的黄色牌子上。照片上画了两个方框，一个框住文字，一个框住海鸥。",
+	"figures.sign.after.label": "模糊后",
+	"figures.sign.after.alt": "同一张照片，模糊得很厉害。牌子成了浅色天空前的一块深黄色，海鸥成了一个灰色小点，字已经认不出来。",
+	"figures.sign.edit": "整张照片做了同等程度的模糊。",
+	"figures.sign.caption": "方框标出了文字和海鸥，研究中人们常看的就有这两类东西。方框是手工画的，没有人在看这张照片时接受过眼动测量。模糊后的版本只留下光线和色彩的大差别，和眯起眼睛看差不多。",
+	"figures.swan.steps.0.label": "两者都有",
+	"figures.swan.steps.0.alt": "画面下半部，一只白天鹅站在浅水里。它上方的混凝土堤岸上，漆着一个红色的禁烟标志。",
+	"figures.swan.steps.0.note": "网站上的照片，有两样东西可看：天鹅和标志。",
+	"figures.swan.steps.1.label": "天鹅",
+	"figures.swan.steps.1.alt": "只有天鹅、水和堤岸的底部。红色标志在画面外。",
+	"figures.swan.steps.1.note": "标志不见了，两者之间的联系也随之消失。",
+	"figures.swan.steps.2.label": "标志",
+	"figures.swan.steps.2.alt": "只有堤岸，侧壁上有红色标志，顶面上还有一个看上去压扁了的标志。天鹅在画面外。",
+	"figures.swan.steps.2.note": "堤岸顶面上还有第二个红色标志，在这里更容易注意到。",
+	"figures.swan.edit": "同一张照片的两种裁剪，各保留网站上那张照片的四分之一。",
+	"figures.swan.caption": "一张照片有两个主体，再各自单独出现。在完整的画面里，天鹅是大块东西中最亮的，标志是红色东西中最大的。",
+	"figures.street.caption": "线条圈出了踏板车上方的一条天空，它一直延伸到画面上边缘。按从 0（黑）到 100（白）的刻度测量，天空约为 96，踏板车的正面略低于 60。"
+}

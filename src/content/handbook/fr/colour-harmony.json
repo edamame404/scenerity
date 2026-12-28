@@ -1,0 +1,23 @@
+{
+	"_source": "e9039890e713",
+	"title": "Les couleurs ensemble",
+	"summary": "Certaines photos contiennent une seule couleur, d’autres des couleurs voisines, et d’autres opposent des couleurs éloignées. Cet article montre comment les lire sur un cercle chromatique, et où les études se contredisent au sujet de l’harmonie.",
+	"figures.close.items.0.label": "Une seule couleur",
+	"figures.close.items.0.note": "Neuf dixièmes de la surface colorée tiennent dans environ 7 degrés du cercle.",
+	"figures.close.items.1.label": "Des voisines",
+	"figures.close.items.1.note": "Rouge, orange et jaune. Neuf dixièmes de la surface colorée tiennent dans environ 34 degrés.",
+	"figures.close.caption": "Un morceau étroit du cercle et un morceau plus large. Les degrés ont été mesurés sur les photos publiées, sur le cercle utilisé par les écrans, puis arrondis.",
+	"figures.three.alt": "Une statue de pierre pâle parmi des fleurs roses et des feuilles vertes pointues, sous un ciel bleu. Trois points sont marqués : sur une fleur rose en bas à gauche, sur une longue feuille au-dessus de la statue et sur le ciel à droite.",
+	"figures.three.caption": "Rose, vert et bleu. Aux points marqués, ils se situent près de 344, 135 et 204 degrés : le vert et le bleu sont donc plus proches l’un de l’autre que chacun ne l’est du rose. Une combinaison stricte de trois couleurs aurait des écarts égaux de 120 degrés.",
+	"figures.strength.steps.0.label": "Version publiée",
+	"figures.strength.steps.0.alt": "Une corde rouge foncé pend devant un filet vert, sous un ciel gris.",
+	"figures.strength.steps.0.note": "Du rouge contre du vert. La corde est facile à suivre sur le filet.",
+	"figures.strength.steps.1.label": "Moitié moins de couleur",
+	"figures.strength.steps.1.alt": "La même vue avec deux fois moins de couleur. La corde est d’un rouge brunâtre et le filet d’un vert grisâtre.",
+	"figures.strength.steps.1.note": "Les deux mêmes couleurs, toutes deux plus proches du gris.",
+	"figures.strength.steps.2.label": "Sans couleur",
+	"figures.strength.steps.2.alt": "La même vue en gris. La corde est gris foncé et se confond en partie avec le filet sombre en haut.",
+	"figures.strength.steps.2.note": "Devant la partie pâle du filet, la corde reste nette. Près du haut, elle se confond avec les mailles sombres.",
+	"figures.strength.edit": "seule l’intensité des couleurs a été réduite, de moitié puis à zéro.",
+	"figures.strength.caption": "Du rouge et du vert avec trois intensités de couleur. La luminosité a été laissée telle quelle."
+}

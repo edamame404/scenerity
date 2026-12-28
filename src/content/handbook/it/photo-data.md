@@ -1,0 +1,53 @@
+## Che cos’è
+
+Una fotocamera scrive nel file, accanto all’immagine, alcune annotazioni (metadati, o Exif per la parte compilata dalle fotocamere). Possono contenere il tempo di scatto, il diaframma, l’ISO, la lunghezza focale, la fotocamera, l’obiettivo, la data e l’ora. C’è posto anche per un luogo, il nome dell’autore e una riga sul copyright.
+
+I produttori aggiungono annotazioni proprie, per esempio quale [stile](handbook:in-camera-look) era stato scelto nella fotocamera.
+
+## Dove guardare
+
+- **Su un iPhone**, apri la foto e scorri verso l’alto. Lì compaiono data, fotocamera, obiettivo, tempo di scatto e luogo, se il file li contiene.
+- **Sulla fotocamera**, cerca un’opzione di visualizzazione con i dati di scatto durante la riproduzione.
+- **Su un computer**, cerca le informazioni o le proprietà del file.
+
+## Che cosa ci puoi imparare
+
+I numeri mostrano come è stata fatta una foto. Due foto che hanno qualcosa in comune sono facili da confrontare.
+
+[[lunch]]
+
+Guardando la prima foto, potresti chiederti che cosa avrebbero dato 1/1000 di secondo e ISO 400. Sarebbe 8 volte la luce e un ottavo dell’ISO, quindi la luminosità resterebbe più o meno la stessa.
+
+Le annotazioni tralasciano molto: da che lato veniva la luce, che cosa c’era fuori dall’inquadratura e perché hai premuto il pulsante proprio allora.
+
+## Che cosa va perso
+
+Ogni volta che un programma salva una copia, può conservare tutte le annotazioni, alcune o nessuna.
+
+[[kept]]
+
+Il file del cigno ha circa un quinto dei pixel che questa fotocamera registra. È stato ritagliato o rimpicciolito, e le sue annotazioni non dicono quale delle due cose. Le foto negli album di questo sito portano solo il nome dell’autrice, una riga di copyright e l’indirizzo del sito.
+
+## Che cosa costa
+
+**Il luogo.** Una foto scattata a casa può portare fino a casa. La guida di Sony avverte che condividere file online può rivelare ad altri un luogo memorizzato.
+
+**Toglierlo.** Su un iPhone puoi lasciare fuori il luogo quando condividi: tocca Opzioni e disattiva Posizione. Si può anche impostare l’app Fotocamera in modo che non lo salvi. L’immagine stessa può comunque mostrare il nome di una via o un edificio conosciuto.
+
+**Il nome.** Alcune fotocamere possono scrivere l’autore e una riga di copyright in ogni nuova foto. Nikon consiglia di disattivare questa funzione e di cancellare i nomi prima di prestare la fotocamera.
+
+**Un orologio sbagliato.** La data è esatta solo quanto l’orologio della fotocamera.
+
+## Che cosa se ne sa
+
+Nel 2010 due ricercatori hanno raccolto 68.729 foto collegate ad annunci di vendita nella zona di San Francisco. Circa il 48 per cento aveva ancora le annotazioni della fotocamera, e circa l’1,3 per cento conteneva un luogo. In una prova con un telefono dell’epoca, il luogo memorizzato nella foto di una bicicletta li ha portati a circa un metro da essa.
+
+Nel 2019 l’IPTC, l’organizzazione che cura gli standard per la stampa, ha messo alla prova 16 siti e servizi. Alcuni restituivano il file con le sue annotazioni, alcuni ne conservavano una parte, altri le toglievano, e due non offrivano una copia da controllare. Oggi può essere diverso.
+
+Non è stato trovato nessuno studio che dica se leggere le impostazioni aiuta a imparare più in fretta la fotografia. La ricerca è stata breve.
+
+## Da provare
+
+- Apri dieci foto che ti piacciono e annota il tempo di scatto di ognuna.
+- Mandati una foto nei modi in cui le condividi di solito. Guarda che cosa ricorda ancora ogni copia.
+- Controlla se la tua ultima foto fatta a casa contiene un luogo.

@@ -1,0 +1,19 @@
+{
+	"_source": "85712ce3a92d",
+	"title": "Obturateur mécanique et électronique",
+	"summary": "Un obturateur électronique peut être silencieux et, sur certains appareils, atteindre des temps plus courts ; il peut aussi courber ce qui bouge ou montrer des bandes sous les lampes. Un obturateur mécanique fait du bruit et s’use.",
+	"figures.rows.steps.0.label": "Premières lignes",
+	"figures.rows.steps.0.alt": "Une mouette au-dessus d’un panneau. Seul le cinquième supérieur de la photo est clair : les ailes levées, la tête et le haut du corps.",
+	"figures.rows.steps.0.note": "Les ailes et la tête seraient enregistrées maintenant.",
+	"figures.rows.steps.1.label": "Lignes du milieu",
+	"figures.rows.steps.1.alt": "La même photo, où seul le cinquième du milieu est clair : la plus grande partie du petit toit et le haut du panneau, avec des nuages derrière.",
+	"figures.rows.steps.1.note": "Le petit toit du panneau vient plus tard. À ce moment-là, les ailes ont déjà bougé.",
+	"figures.rows.steps.2.label": "Dernières lignes",
+	"figures.rows.steps.2.alt": "La même photo, où seul le cinquième inférieur est clair : le bas du panneau.",
+	"figures.rows.steps.2.note": "Dans cet exemple, le bas de l’image est enregistré en dernier.",
+	"figures.rows.caption": "La bande claire montre comment un obturateur électronique lirait une image ligne par ligne, ici à partir du haut. Ce n’est qu’un schéma. Le fichier de cette photo indique l’obturateur mécanique.",
+	"figures.tower.alt": "Un clocher en brique sur un ciel bleu. Un contour en pointillé de la même tour penche vers la droite : il rejoint la tour au bord inférieur et s’en éloigne vers le haut.",
+	"figures.tower.caption": "Le contour en pointillé imite l’inclinaison. La tour pourrait avoir cet aspect si l’appareil pivotait vers la droite pendant la lecture des lignes de haut en bas. La photo elle-même n’est pas modifiée.",
+	"figures.blades.alt": "Une éolienne aux pales droites. Deux courbes en pointillé partent de son moyeu : celle de gauche s’incurve sous la pale gauche, celle de droite remonte au-dessus de la pale droite.",
+	"figures.blades.caption": "Les courbes en pointillé sont calculées. Elles montrent deux pales qui tournent de 120 degrés dans le sens des aiguilles d’une montre pendant que l’image est lue de haut en bas. Cette rotation est exagérée pour que la courbure se voie bien. Sur la photo, les pales sont droites."
+}

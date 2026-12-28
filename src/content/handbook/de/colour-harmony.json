@@ -1,0 +1,23 @@
+{
+	"_source": "e9039890e713",
+	"title": "Farben im Zusammenspiel",
+	"summary": "Manche Fotos enthalten eine Farbe, manche benachbarte, und manche stellen weit auseinanderliegende Farben gegeneinander. Dieser Artikel zeigt, wie man sie am Farbkreis abliest und wo sich Studien über Harmonie uneinig sind.",
+	"figures.close.items.0.label": "Eine Farbe",
+	"figures.close.items.0.note": "Neun Zehntel der farbigen Fläche liegen innerhalb von etwa 7 Grad des Farbkreises.",
+	"figures.close.items.1.label": "Nachbarn",
+	"figures.close.items.1.note": "Rot, Orange und Gelb. Neun Zehntel der farbigen Fläche liegen innerhalb von etwa 34 Grad.",
+	"figures.close.caption": "Ein schmales und ein breiteres Stück des Farbkreises. Die Gradzahlen wurden an den veröffentlichten Fotos gemessen, im Farbkreis der Bildschirme, und gerundet.",
+	"figures.three.alt": "Eine helle Steinstatue zwischen rosa Blüten und grünen spitzen Blättern unter blauem Himmel. Drei Punkte sind markiert: auf einer rosa Blüte unten links, auf einem hohen Blatt über der Statue und auf dem Himmel rechts.",
+	"figures.three.caption": "Rosa, Grün und Blau. An den markierten Punkten liegen sie bei etwa 344, 135 und 204 Grad, Grün und Blau sind sich also näher als jedes von beiden dem Rosa. Ein strenges Schema aus drei Farben hätte gleiche Abstände von 120 Grad.",
+	"figures.strength.steps.0.label": "Wie veröffentlicht",
+	"figures.strength.steps.0.alt": "Ein dunkelrotes Seil hängt vor einem grünen Netz unter grauem Himmel.",
+	"figures.strength.steps.0.note": "Rot gegen Grün. Dem Seil kann man über das Netz hinweg leicht folgen.",
+	"figures.strength.steps.1.label": "Halbe Farbstärke",
+	"figures.strength.steps.1.alt": "Dieselbe Ansicht mit halber Farbstärke. Das Seil ist bräunlich rot, das Netz graugrün.",
+	"figures.strength.steps.1.note": "Dieselben zwei Farben, beide näher an Grau.",
+	"figures.strength.steps.2.label": "Keine Farbe",
+	"figures.strength.steps.2.alt": "Dieselbe Ansicht in Grautönen. Das Seil ist dunkelgrau und geht oben teilweise im dunklen Netz unter.",
+	"figures.strength.steps.2.note": "Vor dem hellen Teil des Netzes bleibt das Seil deutlich. Weiter oben geht es in den dunklen Maschen unter.",
+	"figures.strength.edit": "nur die Farbstärke wurde verringert, erst auf die Hälfte und dann auf null.",
+	"figures.strength.caption": "Rot und Grün mit drei Stufen der Farbstärke. Die Helligkeit blieb, wie sie war."
+}

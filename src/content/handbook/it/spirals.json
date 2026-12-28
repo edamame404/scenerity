@@ -1,0 +1,18 @@
+{
+	"_source": "e642546b5edf",
+	"title": "Spirali",
+	"summary": "Una curva che gira intorno a un centro e intanto se ne allontana. Ce ne sono diversi tipi, e una foto qui mostra come verificare se una spirale è aurea.",
+	"figures.scrolls.caption": "Due volute scolpite, ognuna con una spirale piccola in alto e una più grande in basso. Ogni spirale ha una compagna dall’altra parte della finestra che gira nel verso opposto.",
+	"figures.kinds.steps.0.label": "La scultura",
+	"figures.kinds.steps.0.alt": "La voluta di sinistra, da vicino. La linea segue il bordo in rilievo della spirale in basso, per quasi due giri dall’esterno fino al piccolo bottone al centro.",
+	"figures.kinds.steps.0.note": "La linea segue il bordo scolpito. Dopo un giro completo è da 2 a 3,5 volte più lontana dal centro.",
+	"figures.kinds.steps.1.label": "Regolare",
+	"figures.kinds.steps.1.alt": "La stessa voluta con una spirale regolare disegnata dallo stesso punto esterno allo stesso centro. A sinistra passa fuori dal bordo scolpito, sopra il solco scuro e oltre.",
+	"figures.kinds.steps.1.note": "Una spirale regolare con due giri. La distanza tra i giri resta la stessa, e la linea passa fuori dal bordo scolpito.",
+	"figures.kinds.steps.2.label": "Aurea",
+	"figures.kinds.steps.2.alt": "La stessa voluta con una spirale aurea disegnata dallo stesso punto esterno. A sinistra taglia la fascia scolpita, e dopo un giro è vicina al centro.",
+	"figures.kinds.steps.2.note": "Una spirale aurea. Un giro la porta quasi sette volte più vicina al centro, quindi attraversa la scultura.",
+	"figures.kinds.edit": "un ritaglio. Le spirali disegnate sono schiacciate in un ovale, perché la foto è stata scattata dal basso.",
+	"figures.kinds.caption": "La spirale in basso a sinistra della stessa foto, con tre curve sopra. L’ovale è stato adattato alla scultura, quindi le curve disegnate sono approssimative.",
+	"figures.stairs.caption": "La linea segue il bordo esterno della scala, e il cerchio segna il punto in cui i gradini più alti si riuniscono. L’inquadratura mostra meno di un giro, troppo poco per capire di che tipo di curva si tratta."
+}

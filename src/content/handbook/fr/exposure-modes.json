@@ -1,0 +1,11 @@
+{
+	"_source": "190ba04b77bd",
+	"title": "Modes d’exposition : qui choisit quoi",
+	"summary": "Dans les modes automatiques, l’appareil choisit une partie des réglages ou tous. En mode manuel, c’est vous qui les choisissez, et la lumière peut changer alors qu’ils restent les mêmes.",
+	"figures.auto.items.0.label": "Auto programmé",
+	"figures.auto.items.0.note": "L’appareil a choisi l’ouverture et le temps.",
+	"figures.auto.items.1.label": "Priorité à l’ouverture",
+	"figures.auto.items.1.note": "La photographe a réglé l’ouverture, l’appareil a choisi le temps.",
+	"figures.auto.caption": "Le mode est enregistré dans les deux fichiers. Sans cette information, les photos elles-mêmes ne le montreraient pas.",
+	"figures.manual.caption": "Enregistrée en mode manuel. Le temps très court laisse peu de place à un mouvement visible, celui des oiseaux ou celui de la main qui tient l’appareil. Sur ce site, on n’a trouvé aucune photo dont le fichier indique le mode priorité à la vitesse."
+}

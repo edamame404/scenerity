@@ -1,0 +1,15 @@
+{
+	"_source": "b2c59b8f71d5",
+	"title": "Plusieurs vues en une seule image",
+	"summary": "Certains modes assemblent plusieurs vues : pour montrer ensemble des parties claires et sombres, pour photographier la nuit, pour obtenir plus de détails ou pour superposer des images. Ce qui bouge entre les vues peut laisser des traces.",
+	"figures.double.alt": "Un appareil photo sur un livre ouvert, en double exposition sur pellicule noir et blanc. Une ligne verticale en pointillé, un peu à droite du milieu, marque une limite. À sa droite, les plis d’un tissu se voient à travers la page, et une deuxième vue du livre est couchée sur le côté.",
+	"figures.double.caption": "Une double exposition sur pellicule. La ligne en pointillé suit une limite visible sur la photo. À sa gauche, on voit une seule vue. À sa droite, deux vues se superposent, et les plis d’un tissu traversent donc la page et son illustration.",
+	"figures.window.steps.0.label": "Plus sombre",
+	"figures.window.steps.0.alt": "Une fenêtre vue d’une pièce sombre, en version assombrie. Le ciel est d’un gris uniforme avec un nuage à peine visible, et le mur autour de la fenêtre est presque noir.",
+	"figures.window.steps.1.label": "Version publiée",
+	"figures.window.steps.1.alt": "La même fenêtre dans la version publiée. Dehors, on voit bien des arbres et une maison, le ciel est très clair, et le mur intérieur est très sombre.",
+	"figures.window.steps.2.label": "Plus claire",
+	"figures.window.steps.2.alt": "La même fenêtre, éclaircie. On voit le mur rugueux à côté d’elle, tandis que le ciel et le mur de la maison, dehors, sont devenus d’un blanc uni.",
+	"figures.window.edit": "l’image entière a été assombrie de 2 crans dans une version et éclaircie de 2,5 crans dans l’autre.",
+	"figures.window.caption": "Une imitation des vues séparées que prend un mode HDR. Les deux retouches viennent d’une seule photo et ne contiennent donc aucun détail que la photo n’avait pas. De vraies prises de vue enregistreraient chacune une nouvelle lumière."
+}

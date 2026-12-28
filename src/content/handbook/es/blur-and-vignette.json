@@ -1,0 +1,18 @@
+{
+	"_source": "caede901f156",
+	"title": "Desenfoque añadido y esquinas más oscuras",
+	"summary": "El desenfoque o unas esquinas más oscuras hacen que la zona que rodea al motivo llame menos la atención. El desenfoque añadido sigue una distancia estimada, así que los bordes pueden parecer recortados.",
+	"figures.mask.before.label": "Como se publicó",
+	"figures.mask.after.label": "Todo desenfocado",
+	"figures.mask.after.alt": "La misma foto con todo desenfocado: el muelle, la señal roja, el agua y el cisne. Un contorno aproximado rodea el cuerpo, el cuello y la cabeza del cisne. Las patas quedan fuera del contorno.",
+	"figures.mask.edit": "se desenfocó toda la foto por igual.",
+	"figures.mask.caption": "Las dos capas que hay detrás de un desenfoque de fondo añadido, por separado. El programa toma de la versión nítida lo que está dentro de un contorno y de una desenfocada todo lo demás. Este contorno aproximado deja fuera las patas, así que quedarían desenfocadas.",
+	"figures.lens.caption": "Desenfoque hecho por un objetivo. La barandilla es nítida cerca de la libélula y se vuelve más borrosa hacia delante, de modo que el desenfoque cambia con la distancia a lo largo de una misma cosa. Un desenfoque añadido tiene que estimar cada una de esas distancias.",
+	"figures.corners.items.0.label": "Como se publicó",
+	"figures.corners.items.0.note": "Claridad sobre 100: 49 y 41 en las esquinas superiores, 64 en el centro del borde superior.",
+	"figures.corners.items.1.label": "Bordes recortados",
+	"figures.corners.items.1.alt": "La parte central marcada de la foto. Las esquinas superiores del cielo siguen siendo más oscuras que su centro, y la diferencia es menor.",
+	"figures.corners.items.1.note": "Ahora las esquinas superiores tienen 57 y 50, y el centro del borde superior, 65.",
+	"figures.corners.edit": "se cortaron los bordes y no se cambió nada más.",
+	"figures.corners.caption": "Un cielo más oscuro en las esquinas. La foto no permite saber si se debe al cielo, al objetivo o a un trabajo posterior. Al cortar los bordes se corta también la parte más oscura."
+}

@@ -1,0 +1,23 @@
+{
+	"_source": "e9039890e713",
+	"title": "Colori insieme",
+	"summary": "Alcune foto contengono un solo colore, altre colori vicini, altre ancora mettono l’uno contro l’altro colori lontani. Questo articolo mostra come leggerli su una ruota dei colori, e dove gli studi sull’armonia non sono d’accordo.",
+	"figures.close.items.0.label": "Un colore",
+	"figures.close.items.0.note": "Nove decimi della superficie colorata stanno entro circa 7 gradi della ruota.",
+	"figures.close.items.1.label": "Vicini",
+	"figures.close.items.1.note": "Rosso, arancione e giallo. Nove decimi della superficie colorata stanno entro circa 34 gradi.",
+	"figures.close.caption": "Uno spicchio stretto e uno più largo della ruota. I gradi sono stati misurati sulle foto pubblicate, sulla ruota usata dagli schermi, e arrotondati.",
+	"figures.three.alt": "Una statua di pietra chiara tra fiori rosa e foglie verdi appuntite, sotto un cielo blu. Sono segnati tre punti: su un fiore rosa in basso a sinistra, su una foglia alta sopra la statua e sul cielo a destra.",
+	"figures.three.caption": "Rosa, verde e blu. Nei punti segnati si trovano intorno a 344, 135 e 204 gradi, quindi il verde e il blu sono più vicini tra loro di quanto ciascuno dei due lo sia al rosa. In uno schema rigoroso a tre colori le distanze sarebbero tutte di 120 gradi.",
+	"figures.strength.steps.0.label": "Come sul sito",
+	"figures.strength.steps.0.alt": "Una corda rosso scuro pende davanti a una rete verde, sotto un cielo grigio.",
+	"figures.strength.steps.0.note": "Rosso contro verde. La corda si segue facilmente lungo la rete.",
+	"figures.strength.steps.1.label": "Metà colore",
+	"figures.strength.steps.1.alt": "La stessa veduta con metà del colore. La corda è di un rosso che tende al marrone, la rete di un verde grigiastro.",
+	"figures.strength.steps.1.note": "Gli stessi due colori, tutti e due più vicini al grigio.",
+	"figures.strength.steps.2.label": "Senza colore",
+	"figures.strength.steps.2.alt": "La stessa veduta in toni di grigio. La corda è grigio scuro e in alto si confonde in parte con la rete scura.",
+	"figures.strength.steps.2.note": "Sulla parte chiara della rete la corda resta ben visibile. Verso l’alto si confonde con le maglie scure.",
+	"figures.strength.edit": "è stata ridotta solo l’intensità dei colori, prima a metà e poi a zero.",
+	"figures.strength.caption": "Rosso e verde con tre intensità di colore. La chiarezza è rimasta com’era."
+}

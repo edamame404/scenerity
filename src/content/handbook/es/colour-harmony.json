@@ -1,0 +1,23 @@
+{
+	"_source": "e9039890e713",
+	"title": "Colores juntos",
+	"summary": "Algunas fotos tienen un solo color, otras reúnen colores vecinos y otras enfrentan colores muy alejados. Este artículo muestra cómo leerlos en un círculo cromático y en qué no coinciden los estudios sobre la armonía.",
+	"figures.close.items.0.label": "Un color",
+	"figures.close.items.0.note": "Nueve décimas partes de la zona con color caben en unos 7 grados del círculo.",
+	"figures.close.items.1.label": "Vecinos",
+	"figures.close.items.1.note": "Rojo, naranja y amarillo. Nueve décimas partes de la zona con color caben en unos 34 grados.",
+	"figures.close.caption": "Un trozo estrecho del círculo y otro más ancho. Los grados se midieron en las fotos publicadas, en el círculo que usan las pantallas, y se redondearon.",
+	"figures.three.alt": "Una estatua de piedra clara entre flores rosas y hojas verdes puntiagudas, bajo un cielo azul. Hay tres puntos marcados: en una flor rosa abajo a la izquierda, en una hoja alta por encima de la estatua y en el cielo a la derecha.",
+	"figures.three.caption": "Rosa, verde y azul. En los puntos marcados están cerca de 344, 135 y 204 grados, así que el verde y el azul están más cerca entre sí que cualquiera de ellos del rosa. Un esquema estricto de tres colores tendría separaciones iguales de 120.",
+	"figures.strength.steps.0.label": "Como se publicó",
+	"figures.strength.steps.0.alt": "Una cuerda de color rojo oscuro cuelga por delante de una red verde bajo un cielo gris.",
+	"figures.strength.steps.0.note": "Rojo contra verde. La cuerda se sigue fácilmente a lo largo de la red.",
+	"figures.strength.steps.1.label": "La mitad de color",
+	"figures.strength.steps.1.alt": "La misma vista con la mitad de color. La cuerda es de un rojo parduzco y la red, de un verde grisáceo.",
+	"figures.strength.steps.1.note": "Los mismos dos colores, ambos más cerca del gris.",
+	"figures.strength.steps.2.label": "Sin color",
+	"figures.strength.steps.2.alt": "La misma vista en grises. La cuerda es gris oscuro y se confunde en parte con la zona oscura de la red en lo alto.",
+	"figures.strength.steps.2.note": "Sobre la parte pálida de la red, la cuerda se sigue viendo bien. Cerca de la parte superior se confunde con la malla oscura.",
+	"figures.strength.edit": "solo se redujo la intensidad de los colores, primero a la mitad y luego a cero.",
+	"figures.strength.caption": "Rojo y verde con tres intensidades de color. La claridad se dejó como estaba."
+}

@@ -1,0 +1,22 @@
+{
+	"_source": "81b6b3555bef",
+	"title": "Velocidad de obturación y movimiento",
+	"summary": "Cuánto tiempo recoge luz la cámara. Un tiempo corto detiene el movimiento y deja entrar menos luz; con uno largo, las cosas que se mueven dejan una estela borrosa.",
+	"figures.birds.items.0.alt": "Una gaviota blanca vista de cerca contra un cielo gris. El ala más alejada es una mancha suave en la que no se separan las plumas, y las patas rojas tienen los bordes dobles. El ojo y el pico se distinguen mejor.",
+	"figures.birds.items.0.label": "Tiempo más largo",
+	"figures.birds.items.1.alt": "Una paloma en vuelo vista de cerca, con las dos alas levantadas. Se pueden contar las plumas sueltas en el borde del ala oscura.",
+	"figures.birds.items.1.label": "Tiempo más corto",
+	"figures.birds.edit": "partes pequeñas recortadas de dos fotos; la luz y el color no se tocaron.",
+	"figures.birds.caption": "El tiempo de la izquierda es 47 veces más largo que el de la derecha. La punta de un ala recorre más distancia que el cuerpo en el mismo tiempo, por eso es lo primero que sale movido. Son dos aves distintas a distancias distintas, así que la pareja no pone a prueba solo el tiempo.",
+	"figures.pond.steps.0.label": "1/20 de segundo",
+	"figures.pond.steps.0.alt": "Un estanque oscuro con un pez rojo. La luz reflejada en el agua en movimiento se dibuja como muchas líneas finas y separadas.",
+	"figures.pond.steps.0.note": "La luz sobre las ondas se dibuja como muchas líneas finas.",
+	"figures.pond.steps.1.label": "1/13 de segundo",
+	"figures.pond.steps.1.alt": "El mismo estanque, un poco más claro. Las líneas de luz reflejada son más anchas y en algunos sitios se juntan.",
+	"figures.pond.steps.1.note": "Las líneas son más anchas y empiezan a juntarse.",
+	"figures.pond.steps.2.label": "1/4 de segundo",
+	"figures.pond.steps.2.alt": "El mismo estanque, mucho más claro. Los reflejos se han convertido en velos blancos con lazos finos en los bordes. Unas hojas amarillas a la derecha conservan su contorno.",
+	"figures.pond.steps.2.note": "Los reflejos se han convertido en velos blancos. Las hojas de la derecha se movieron poco y conservan su contorno.",
+	"figures.pond.caption": "Un mismo estanque, fotografiado tres veces en seis segundos. Solo se cambió el tiempo, así que cada foto es también más clara que la anterior. El agua, el pez y el encuadre se movieron un poco entre una y otra.",
+	"figures.mirror.caption": "La cámara viaja con el coche, así que la carretera y el muro de la derecha se convierten en franjas, mientras que el espejo conserva su forma. El árbol lejano de la izquierda se desplazó menos por el encuadre y se ve mucho más nítido que el muro."
+}

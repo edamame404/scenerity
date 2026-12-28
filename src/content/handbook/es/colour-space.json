@@ -1,0 +1,21 @@
+{
+	"_source": "aae1f835f7d7",
+	"title": "Espacio de color y profundidad de bits",
+	"summary": "El espacio de color dice qué colores puede describir un archivo, y la profundidad de bits, lo finos que son los escalones entre ellos. Un programa que no tiene en cuenta el espacio muestra otros colores.",
+	"figures.flower.before.label": "Como se publicó",
+	"figures.flower.after.alt": "La misma flor de ave del paraíso con colores más débiles. Los pétalos naranjas y las hojas verdes son un poco más grises.",
+	"figures.flower.after.label": "Espacio ignorado",
+	"figures.flower.edit": "la intensidad del color se redujo un 16 %.",
+	"figures.flower.caption": "Una imitación de un archivo Adobe RGB en un programa que lo lee como sRGB. La cantidad se midió convirtiendo esta foto a Adobe RGB y leyendo sus números como sRGB, lo que debilitó alrededor de un 16 % el color en una parte típica de la foto.",
+	"figures.bands.steps.0.label": "Como se publicó",
+	"figures.bands.steps.0.alt": "Un aerogenerador oscuro contra un cielo claro, en blanco y negro. El cielo pasa suavemente del resplandor que hay detrás del centro del rotor al gris oscuro de arriba a la derecha.",
+	"figures.bands.steps.0.note": "El cielo cambia suavemente, y lo cubre el grano de la película.",
+	"figures.bands.steps.1.label": "Diez grises",
+	"figures.bands.steps.1.alt": "El mismo aerogenerador en diez grises. Unos anillos de gris plano rodean el resplandor, con límites irregulares y moteados.",
+	"figures.bands.steps.1.note": "Aparecen bandas. El grano rompe sus límites.",
+	"figures.bands.steps.2.label": "Diez grises, grano suavizado",
+	"figures.bands.steps.2.alt": "El mismo aerogenerador, desenfocado y en diez grises. Las bandas del cielo tienen límites claros, como las curvas de nivel de un mapa.",
+	"figures.bands.steps.2.note": "Sin el grano, los límites son claros.",
+	"figures.bands.edit": "los tonos se redujeron a diez grises; en la última versión, la foto se desenfocó antes.",
+	"figures.bands.caption": "Bandas hechas a propósito, con muchos menos escalones de los que tiene cualquier archivo de cámara. Un archivo de 8 bits tiene 256."
+}

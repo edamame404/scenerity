@@ -1,0 +1,48 @@
+## Co to jest
+
+Światło ma kolor. Tradycyjna żarówka świeci na pomarańczowo, a w cieniu w słoneczny dzień światło jest niebieskawe. Rzadko to zauważasz, bo oczy się przyzwyczajają i biała kartka nadal wygląda na białą.
+
+Aparat musi się tego dowiedzieć od ciebie albo zgadnąć. Balans bieli wskazuje światło, które ma uchodzić za białe. Aparat przesuwa wtedy wszystkie kolory tak, żeby białe i szare rzeczy w tym świetle wyszły bez zabarwienia. Zabarwienie, które mimo to zostaje, nazywa się dominantą barwną (zafarbem).
+
+[[house]]
+
+## Co się zmienia wraz z balansem bieli
+
+**Tryb automatyczny** (AWB). Aparat zgaduje na podstawie sceny. Na każdym kolejnym zdjęciu może zgadnąć inaczej.
+
+**Gotowe ustawienie dla jednego światła.** Wybierasz rodzaj światła, a aparat usuwa jego kolor:
+
+- „Światło dzienne” jest do pełnego słońca.
+- „Pochmurny dzień” trochę ociepla kolory.
+- „Cień” ociepla je mocniej.
+- „Światło żarówek” jest do tradycyjnych żarówek i dodaje niebieskiego.
+
+Gotowe ustawienie działa także w świetle, do którego nie powstało. W słońcu „Cień” daje zdjęcie złociste, a „Światło żarówek” niebieskie. Światło możesz też określić [liczbą](handbook:kelvin-and-tint) albo [zmierzyć](handbook:custom-white-balance) za pomocą szarej lub białej karty.
+
+## Jak zachować ciepłe światło
+
+Przy lampach dokładna korekcja może odebrać wieczorowi złoty kolor. Kilku producentów oferuje więcej niż jeden tryb automatyczny. Canon ma tryb Ambience priority (priorytet atmosfery), który zostawia więcej ciepła, i White priority (priorytet bieli), który zostawia go mniej. Nikon ma trzy stopnie, od Keep white (zachowaj biel) do Keep warm lighting colors (zachowaj ciepłe kolory światła). U Sony trzy tryby nazywają się Standard, Ambience (nastrój) i White (biały).
+
+[[lamp]]
+
+## Jak utrzymać go w całej serii
+
+W trybie automatycznym zdjęcia tego samego miejsca mogą różnić się kolorem. Gotowe ustawienie albo liczba pozostają takie same na każdym zdjęciu. Niektóre aparaty potrafią też zablokować wartość wybraną automatycznie. W Sony A7 IV może się ona utrzymywać, gdy spust migawki jest wciśnięty do połowy, i podczas zdjęć seryjnych.
+
+## Jakim kosztem
+
+- Jedno ustawienie pasuje do jednego światła. Gdy lampa i okno są [w tym samym kadrze](handbook:mixed-light), przynajmniej jedno z nich może zachować zabarwienie.
+- Stałe ustawienie nie zmieni się samo, gdy wejdziesz z ulicy do pokoju.
+- Kolor można [zmienić później](handbook:white-balance-in-editing). Plik RAW zostawia ten wybór otwarty, a JPEG pozwala na mniej.
+
+## Co wykazały badania
+
+W badaniu zdjęć z telefonów z 2025 roku 20 osób porównywało pary. Jedną wersję skorygowano według wzornika barw. W drugiej fotograf ustawił kolor na oko, tak żeby wyglądał naturalnie i był bliski temu, co widział. W 72% prób za naturalniejszą uznano wersję fotografa. Do badania wybrano 100 zdjęć spośród tych, na których obie wersje różniły się najbardziej.
+
+W starszym badaniu zdjęć, na których [światło z wnętrza spotyka się ze światłem z zewnątrz](handbook:mixed-light), 39 osób przeważnie wolało wersję skorygowaną pod światło z zewnątrz, w której światło we wnętrzu pozostawało ciepłe.
+
+## Co wypróbować
+
+- Postaw jeden przedmiot przy oknie i zrób pięć zdjęć: w trybie automatycznym oraz z ustawieniami „Światło dzienne”, „Pochmurny dzień”, „Cień” i „Światło żarówek”. Porównaj je obok siebie.
+- W pokoju oświetlonym lampami wypróbuj ciepły i biały tryb automatyczny, jeśli twój aparat ma oba. Który jest bliższy temu, jak odbierasz ten pokój?
+- Zrób dziesięć zdjęć jednego miejsca w trybie automatycznym, a potem dziesięć z gotowym ustawieniem. Przyjrzyj się szarościom w obu seriach.

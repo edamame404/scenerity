@@ -1,0 +1,18 @@
+{
+	"_source": "95d5e64efda8",
+	"title": "Mise au point manuelle",
+	"summary": "Vous tournez la bague vous-même. L’appareil peut vous aider avec une vue agrandie ou des contours colorés, et cela prend plus de temps.",
+	"figures.flowers.caption": "Mise au point faite à la main, d’après ce que l’appareil a enregistré. La branche épineuse et les brindilles autour du milieu sont nettes, et les feuilles à droite sont plus floues. Rien n’indique si une vue agrandie ou des contours ont aidé.",
+	"figures.helpers.steps.0.label": "Version publiée",
+	"figures.helpers.steps.0.alt": "De petits galets, pâles pour la plupart, sur un gros rocher rougeâtre au soleil. Les pierres loin derrière sont floues.",
+	"figures.helpers.steps.0.note": "Les galets du milieu sont nets. Les plus proches sont un peu flous, et le sol loin derrière est flou.",
+	"figures.helpers.steps.1.label": "Contours",
+	"figures.helpers.steps.1.alt": "Les mêmes galets avec des lignes colorées le long des bords les plus marqués des galets et de leurs ombres. Il n’y a aucune ligne sur les pierres floues derrière.",
+	"figures.helpers.steps.1.note": "Les lignes suivent les bords marqués, y compris ceux des ombres. Quelques-unes entourent les galets les plus proches, qui sont un peu flous.",
+	"figures.helpers.steps.2.label": "Vue agrandie",
+	"figures.helpers.steps.2.alt": "Le milieu de la même photo, agrandi trois fois. On voit le grain et les fissures des galets, et le reste de la scène a disparu.",
+	"figures.helpers.steps.2.note": "Les petits détails sont faciles à juger, et le cadre entier n’est plus visible.",
+	"figures.helpers.edit": "la dernière étape est une partie de la photo, découpée et agrandie.",
+	"figures.helpers.caption": "Une imitation de deux aides. Les contours ont été détectés sur la photo terminée par un petit programme fait pour cet article, et seulement sur les galets ; ceux d’un appareil peuvent avoir un autre aspect.",
+	"figures.mesh.caption": "Des feuilles derrière une fine moustiquaire de fenêtre. Ici, la moustiquaire est nette et les feuilles sont floues. Avec la bague, on pourrait choisir l’une ou les autres."
+}

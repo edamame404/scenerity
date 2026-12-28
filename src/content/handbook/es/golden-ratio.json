@@ -1,0 +1,23 @@
+{
+	"_source": "a9494ae9c133",
+	"title": "Proporción áurea",
+	"summary": "Cada línea divide el encuadre de modo que la parte mayor mide unas 1,6 veces lo que la menor. Las líneas quedan cerca de los tercios, y las pruebas sobre si la gente las prefiere no coinciden.",
+	"figures.grids.steps.0.label": "Proporción áurea",
+	"figures.grids.steps.0.alt": "Una flor morada y redonda en un tallo alto, contra el cielo azul, con las líneas de la proporción áurea dibujadas sobre la foto. El cruce superior izquierdo está en el borde inferior de la cabeza de la flor.",
+	"figures.grids.steps.0.note": "Líneas al 38,2 y al 61,8 % del ancho y del alto. Las franjas centrales son más estrechas que las exteriores.",
+	"figures.grids.steps.1.label": "Tercios",
+	"figures.grids.steps.1.alt": "La misma flor con las líneas de los tercios. El cruce superior izquierdo está en la parte izquierda de la cabeza de la flor.",
+	"figures.grids.steps.1.note": "Líneas al 33,3 y al 66,7 %. Todas las franjas son iguales.",
+	"figures.grids.steps.2.label": "Las dos",
+	"figures.grids.steps.2.alt": "La misma flor con las dos cuadrículas, los tercios en líneas discontinuas. Cada línea áurea va al lado de una de los tercios, un poco más cerca del centro, y la cabeza de la flor cubre el cruce superior izquierdo de ambas cuadrículas.",
+	"figures.grids.steps.2.note": "Los tercios son las líneas discontinuas. La separación es del 4,9 % del ancho o del alto.",
+	"figures.grids.caption": "La cabeza de la flor es más ancha que la separación entre las dos cuadrículas, así que cubre un cruce de cada una.",
+	"figures.move.before.label": "En los tercios",
+	"figures.move.before.alt": "La flor en un recorte más cerrado. El centro de la cabeza está en el cruce superior izquierdo de los tercios.",
+	"figures.move.after.label": "En la proporción áurea",
+	"figures.move.after.alt": "La flor en un recorte del mismo tamaño. El centro de la cabeza está en el cruce superior izquierdo de la proporción áurea, un poco más abajo y más a la derecha.",
+	"figures.move.edit": "dos recortes de la misma foto, ambos del mismo tamaño. Cada uno conserva el 49 % de la foto publicada.",
+	"figures.move.caption": "La misma flor con el mismo tamaño, primero en un cruce de los tercios y luego en un cruce de la proporción áurea.",
+	"figures.rectangle.alt": "Un barco pequeño y oscuro en el mar al atardecer, con un rectángulo áureo marcado sobre la foto. Unas franjas finas arriba y abajo están sombreadas. Una línea vertical divide el rectángulo en un cuadrado a la izquierda, con el barco dentro, y un rectángulo vertical y estrecho a la derecha.",
+	"figures.rectangle.caption": "El rectángulo áureo conserva el 93 % de esta foto 3:2. La parte a la izquierda de la línea es un cuadrado. La parte a la derecha es un rectángulo áureo más pequeño, en vertical."
+}

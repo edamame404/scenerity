@@ -1,0 +1,22 @@
+{
+	"_source": "81b6b3555bef",
+	"title": "Vitesse d’obturation et mouvement",
+	"summary": "Le temps pendant lequel l’appareil recueille la lumière. Un temps court arrête le mouvement et laisse entrer moins de lumière ; un temps long laisse s’étaler ce qui bouge.",
+	"figures.birds.items.0.alt": "Vue rapprochée d’une mouette blanche sur un ciel gris. L’aile la plus éloignée est une tache floue et douce où l’on ne distingue pas les plumes, et les pattes rouges ont des contours dédoublés. L’œil et le bec se distinguent mieux.",
+	"figures.birds.items.0.label": "Temps plus long",
+	"figures.birds.items.1.alt": "Vue rapprochée d’un pigeon en vol, les deux ailes levées. On peut compter les plumes une à une au bord de l’aile sombre.",
+	"figures.birds.items.1.label": "Temps plus court",
+	"figures.birds.edit": "petites parties découpées dans deux photos ; la lumière et les couleurs n’ont pas été modifiées.",
+	"figures.birds.caption": "Le temps de la photo de gauche est 47 fois plus long que celui de la photo de droite. Le bout d’une aile parcourt plus de chemin que le corps dans le même temps, et devient donc flou en premier. Ce sont deux oiseaux différents, à des distances différentes : la paire ne teste donc pas le temps à lui seul.",
+	"figures.pond.steps.0.label": "1/20 de seconde",
+	"figures.pond.steps.0.alt": "Un bassin sombre avec un poisson rouge. La lumière reflétée par l’eau en mouvement dessine beaucoup de lignes fines et séparées.",
+	"figures.pond.steps.0.note": "La lumière sur les rides de l’eau dessine beaucoup de lignes fines.",
+	"figures.pond.steps.1.label": "1/13 de seconde",
+	"figures.pond.steps.1.alt": "Le même bassin, un peu plus clair. Les lignes de lumière reflétée sont plus larges et se rejoignent par endroits.",
+	"figures.pond.steps.1.note": "Les lignes sont plus larges et commencent à se rejoindre.",
+	"figures.pond.steps.2.label": "1/4 de seconde",
+	"figures.pond.steps.2.alt": "Le même bassin, beaucoup plus clair. Les reflets sont devenus des voiles blancs, avec de fines boucles sur leurs bords. À droite, des feuilles jaunes gardent leur contour.",
+	"figures.pond.steps.2.note": "Les reflets sont devenus des voiles blancs. Les feuilles de droite ont peu bougé et gardent leur contour.",
+	"figures.pond.caption": "Un même bassin, photographié trois fois en six secondes. Seul le temps a été modifié, et chaque photo est donc aussi plus claire que la précédente. L’eau, le poisson et le cadrage ont un peu bougé de l’une à l’autre.",
+	"figures.mirror.caption": "L’appareil avance avec la voiture : la route et le mur de droite se transforment en traînées, tandis que le rétroviseur garde sa forme. L’arbre, loin à gauche, s’est moins déplacé dans le cadre et il est beaucoup plus net que le mur."
+}

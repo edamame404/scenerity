@@ -1,0 +1,20 @@
+{
+	"_source": "17ca5c628c2c",
+	"title": "Método das diagonais",
+	"summary": "Uma linha sai de cada canto a 45°, e um detalhe importante, como um olho, é colocado em uma dessas linhas. Não foi encontrado nenhum teste independente do método.",
+	"figures.dog.steps.0.label": "Linhas a 45°",
+	"figures.dog.steps.0.alt": "Um cachorro pequeno, branco e preto, sobre cascalho iluminado pelo sol, com quatro linhas que saem dos cantos a 45 graus. A linha do canto inferior direito passa pela testa do cachorro, bem ao lado de um olho.",
+	"figures.dog.steps.0.note": "Quatro linhas. Nenhuma delas termina em um canto. Uma passa bem ao lado de um olho.",
+	"figures.dog.steps.1.label": "Diagonais do quadro",
+	"figures.dog.steps.1.alt": "A mesma foto com duas linhas que unem cantos opostos. Elas se cruzam no meio do quadro, e uma delas passa pelo nariz do cachorro.",
+	"figures.dog.steps.1.note": "Duas linhas de canto a canto, a cerca de 34° neste quadro. Uma passa pelo nariz.",
+	"figures.dog.caption": "Uma foto com dois conjuntos de linhas. O método das diagonais usa o primeiro.",
+	"figures.gull.steps.0.label": "Como no site",
+	"figures.gull.steps.0.alt": "Uma gaivota embaixo de uma barra de ferro, com quatro linhas que saem dos cantos a 45 graus. A ponta do bico quase toca o lugar onde duas linhas se cruzam, e o olho está longe de todas elas.",
+	"figures.gull.steps.0.note": "A ponta do bico está quase em cima de duas linhas. A distância do olho até a linha mais próxima é de cerca de 7% da largura do quadro.",
+	"figures.gull.steps.1.label": "Olho na linha",
+	"figures.gull.steps.1.alt": "A mesma gaivota, maior em um corte mais fechado e mais à direita. A linha do canto superior direito passa pela pupila, perto do lugar onde duas linhas se cruzam.",
+	"figures.gull.steps.1.note": "A linha do canto superior direito passa pela pupila. Por acaso, um cruzamento fica na borda do olho. A ponta do bico está fora das linhas, e as pernas, fora do quadro.",
+	"figures.gull.edit": "um corte que conserva 60% da foto publicada.",
+	"figures.gull.caption": "A foto publicada e um corte posicionado para que uma linha encontre o olho. As linhas partem dos cantos, por isso mudam de lugar a cada corte."
+}

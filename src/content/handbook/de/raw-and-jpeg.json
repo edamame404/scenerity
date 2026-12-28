@@ -1,0 +1,15 @@
+{
+	"_source": "48acce1eedfe",
+	"title": "RAW, JPEG und HEIF",
+	"summary": "Eine RAW-Datei bewahrt mehr Daten und muss entwickelt werden. Ein JPEG ist sofort fertig und lässt weniger Spielraum für Änderungen.",
+	"figures.two-files.steps.0.label": "JPEG aus der Kamera",
+	"figures.two-files.steps.0.alt": "Eine sonnenbeschienene Villa an einem See unter schweren grauen Wolken. Die Farben sind gedämpft und warm, und der Rasen, der Weg und der Baum links sind fast schwarz.",
+	"figures.two-files.steps.1.label": "JPEG aufgehellt",
+	"figures.two-files.steps.1.alt": "Das JPEG, heller gemacht. Der Rasen und der Weg sind in matten Farben zu sehen, und der obere Himmel ist größtenteils rein weiß.",
+	"figures.two-files.steps.2.label": "RAW entwickelt",
+	"figures.two-files.steps.2.alt": "Die RAW-Datei derselben Aufnahme. Die Wolken sind blaugrau und das Gras ist kräftiger grün, aber der Rasen, der Weg und der Baum sind wieder sehr dunkel.",
+	"figures.two-files.steps.3.label": "RAW aufgehellt",
+	"figures.two-files.steps.3.alt": "Die RAW-Datei, heller entwickelt. Das Gras ist leuchtend grün, die Äste des Baumes treten hervor, und oben sind noch blasse Wolken zu sehen.",
+	"figures.two-files.edit": "das JPEG wurde um zwei Blendenstufen aufgehellt, das ist viermal so viel Licht.",
+	"figures.two-files.caption": "Eine Aufnahme, von der Kamera in zwei Dateien gespeichert. Die Farben unterscheiden sich, weil die Farbeinstellungen der Kamera in das JPEG eingerechnet sind und das Programm, das die RAW-Datei entwickelt hat, sie nicht angewendet hat. Für beide aufgehellten Fassungen wurden zwei Blendenstufen mehr eingestellt. Das JPEG bekam genau das, und etwa ein Fünftel davon wurde rein weiß. Das RAW-Programm tut von sich aus mehr. Bei ihm wurden der Rasen und der Weg um etwa 2,6 Blendenstufen heller, und die hellsten Teile wurden abgemildert. Die Unterschiede am Boden und im Himmel kommen also nicht allein von den Dateien."
+}

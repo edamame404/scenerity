@@ -16,7 +16,7 @@ for (const fig of document.querySelectorAll<HTMLElement>('[data-hb]')) {
 	if (!range) continue;
 	if (fig.dataset.hb === 'compare') {
 		const stage = fig.querySelector<HTMLElement>('.hb-compare')!;
-		const set = () => { stage.style.setProperty('--at', range.value + '%'); range.setAttribute('aria-valuetext', range.dataset.say!.replace('-1', range.value)); };
+		const set = () => { stage.style.setProperty('--at', range.value + '%'); range.setAttribute('aria-valuetext', range.dataset.say!.replace('{n}', range.value)); };
 		const to = (e: PointerEvent) => { const r = stage.getBoundingClientRect(); range.value = String(Math.round(((e.clientX - r.left) / r.width) * 100)); set(); };
 		let held = false, from: number | null = null;   // `from`: where a finger came down, until it has clearly moved sideways
 		// a finger that moves up or down still scrolls the page (touch-action: pan-y), sideways it moves the border

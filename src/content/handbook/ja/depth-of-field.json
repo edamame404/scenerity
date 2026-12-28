@@ -1,0 +1,21 @@
+{
+	"_source": "f146ec325ffb",
+	"title": "ピントが合って見える範囲（被写界深度）",
+	"summary": "手前から奥までのうち、くっきり見える部分のことです。絞り、距離、焦点距離が一緒になって、その範囲を変えます。",
+	"figures.chandeliers.steps.0.label": "写真全体",
+	"figures.chandeliers.steps.0.alt": "暗がりの奥へ連なるクリスタルのシャンデリア。3つの枠が、1つ目、2つ目、いちばん奥のシャンデリアの一部を示している。",
+	"figures.chandeliers.steps.0.note": "枠は、次の3枚で拡大する部分を示しています。",
+	"figures.chandeliers.steps.1.label": "1つ目",
+	"figures.chandeliers.steps.1.alt": "1つ目のシャンデリアの一部を拡大したもの。カットされたクリスタルと暗い骨組みの輪郭がはっきりしている。",
+	"figures.chandeliers.steps.1.note": "クリスタルのカット面が見えます。",
+	"figures.chandeliers.steps.2.label": "2つ目",
+	"figures.chandeliers.steps.2.alt": "2つ目のシャンデリアの一部を拡大したもの。クリスタルは、縁のやわらかい小さな明るい点になっている。",
+	"figures.chandeliers.steps.2.note": "クリスタルは明るい点に変わっています。",
+	"figures.chandeliers.steps.3.label": "いちばん奥",
+	"figures.chandeliers.steps.3.alt": "いちばん奥のシャンデリアを拡大したもの。茶色いもやの上に明るい丸が並び、骨組みはもう見えない。",
+	"figures.chandeliers.steps.3.note": "点は丸く広がり、骨組みは消えています。",
+	"figures.chandeliers.edit": "3つの部分を、すべて同じ倍率で切り出しました。ぼかしもシャープネスも加えていません。",
+	"figures.chandeliers.caption": "奥のシャンデリアほど、手前のものよりぼけています。写真全体を小さく表示したときは、2つ目もかなりはっきり見えるかもしれません。",
+	"figures.doll.caption": "被写体より手前のぼけです。カメラに近い鉄細工は淡い形になって広がり、その奥の人形と祭壇には細部が残っています。",
+	"figures.ring.caption": "1つの扉についた2つの輪です。右の輪ははっきり写り、左の輪はぼけています。どの絞り値や距離でこうなったのかは、写真だけではわかりません。"
+}

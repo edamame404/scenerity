@@ -1,0 +1,19 @@
+{
+	"title": "Symétrie et reflets",
+	"summary": "Deux moitiés se répondent comme dans un miroir, une forme se répète en tournant, ou l’eau répète ce qui est au-dessus d’elle. Dans deux études, les gens ont préféré les paysages originaux aux paysages en miroir.",
+	"figures.window.steps.0.label": "Version publiée",
+	"figures.window.steps.0.alt": "Une haute fenêtre à cadre vert avec un balcon, dans un mur de pierre. Une ligne verticale en pointillé passe par le milieu du décor sculpté, du cadre de la fenêtre et du balcon, près du milieu de la photo.",
+	"figures.window.steps.0.note": "L’axe de la fenêtre est à 51 % de la largeur. Le mur est différent des deux côtés.",
+	"figures.window.steps.1.label": "Axe au milieu",
+	"figures.window.steps.1.alt": "Un recadrage plus étroit de la même fenêtre. L’axe en pointillé est au milieu de l’image, avec des bandes semblables de brique pâle des deux côtés.",
+	"figures.window.steps.1.note": "Les deux moitiés de l’image sont maintenant presque semblables.",
+	"figures.window.steps.2.label": "Axe sur le côté",
+	"figures.window.steps.2.alt": "Un recadrage de même taille, avec la fenêtre à droite. L’axe en pointillé est à 71 % de la largeur, et le mur de brique remplit la partie gauche.",
+	"figures.window.steps.2.note": "La fenêtre est toujours symétrique, l’image ne l’est pas.",
+	"figures.window.edit": "deux recadrages de la même photo, de même taille. Chacun garde 60 % de la photo publiée.",
+	"figures.window.caption": "La ligne en pointillé est l’axe de la fenêtre. De part et d’autre, le décor sculpté, le cadre de la fenêtre et le balcon se répondent comme dans un miroir. La colonne derrière la vitre se trouve à droite de l’axe.",
+	"figures.flower.caption": "Trois lignes relient les trous opposés et se croisent sur le trou rond ou juste à côté. L’angle entre deux lignes voisines va de 56 à 64 degrés. Dans une fleur parfaite à six pétales, chacun de ces angles serait de 60 degrés.",
+	"figures.swan.caption": "La ligne en pointillé marque l’endroit où le cou du cygne rejoint l’eau. Le cou et la tête réapparaissent au-dessous, plus sombres et brisés par les rides.",
+	"figures.cat.caption": "Les deux extrémités de l’appui de fenêtre, ainsi que les crochets des volets des deux côtés, sont à égale distance de la ligne en pointillé. Le chat n’a pas de pendant, et la plus grande partie de son corps est à gauche de la ligne.",
+	"_source": "ce8919133b9e"
+}

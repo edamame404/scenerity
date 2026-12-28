@@ -1,0 +1,9 @@
+{
+	"_source": "c1c5376efc88",
+	"title": "Paredes inclinadas",
+	"summary": "Quando a câmera aponta para cima ou para baixo, as paredes verticais se inclinam umas para as outras. Um programa pode endireitá-las, e isso corta uma parte da imagem.",
+	"figures.facade.caption": "Três bordas verticais, prolongadas até o alto do quadro. A da esquerda se inclina 9 graus para a direita, a do meio, 2,5, e a da direita se inclina 8 graus para a esquerda. A linha tracejada segue a borda de cima da parede de vidro, que se afasta da câmera, então é outro tipo de inclinação.",
+	"figures.cathedral.caption": "Cinco bordas verticais de uma mesma fachada, da esquerda para a direita. Elas se inclinam 20, 13 e 0,5 graus para a direita, depois 5 e 23 para a esquerda.",
+	"figures.belfry.caption": "Esta torre foi fotografada mais ou menos da altura dela, e o mar fica atrás da parte de cima. As duas bordas marcadas ao lado do sino estão a no máximo 1,5 grau da vertical.",
+	"figures.kept.caption": "A parte que poderia ficar depois de uma correção completa, calculada a partir das bordas inclinadas. Ela é cerca de 71% da foto publicada. As torrezinhas pontudas nos extremos esquerdo e direito ficam de fora, e a borda direita corta a torre pontuda grande desse lado. A imagem corrigida em si não foi feita para esta página."
+}

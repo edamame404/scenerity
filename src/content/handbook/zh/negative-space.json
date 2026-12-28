@@ -1,0 +1,18 @@
+{
+	"_source": "78818c8ad9a8",
+	"title": "空白与简洁",
+	"summary": "主体周围的单纯区域，让画面里可看的东西变少。它也会让主体变小，细节变少。",
+	"figures.plane.steps.0.label": "网站原样",
+	"figures.plane.steps.0.alt": "柔和的灰色天空很宽阔，一架很小的飞机在接近正中的位置。",
+	"figures.plane.steps.0.note": "飞机占照片的面积远不到 1%。其余都是天空。",
+	"figures.plane.steps.1.label": "一半宽度",
+	"figures.plane.steps.1.alt": "同一片天空，裁剪得更紧。飞机宽了一倍，机翼和尾翼很容易辨认。",
+	"figures.plane.steps.1.note": "保留网站上那张照片的 25%。飞机周围的云少了。",
+	"figures.plane.steps.2.label": "四分之一宽度",
+	"figures.plane.steps.2.alt": "一张裁得紧得多的版本。飞机的宽度是整张照片里的四倍，天空几乎只有一种影调，能看到颗粒。",
+	"figures.plane.steps.2.note": "保留 6%。飞机的形状很清楚，照片的颗粒也很清楚。",
+	"figures.plane.edit": "围绕飞机的两种裁剪，飞机在画面里的位置不变。",
+	"figures.plane.caption": "一架飞机，周围的天空有三种大小。",
+	"figures.cat.caption": "浅色的天空和深色的墙，两块单纯的区域在虚线处相接。打破这条分界的，是两只耳朵、头的上半部分和一条细线。",
+	"figures.pond.caption": "这里几乎整个画面都是叶子、草、倒影和鸟。要在其中找一找，才能看到鸭子。"
+}

@@ -1,0 +1,23 @@
+{
+	"_source": "e9039890e713",
+	"title": "Kolory razem",
+	"summary": "Na jednych zdjęciach jest jeden kolor, na innych kolory sąsiednie, a jeszcze inne zestawiają kolory odległe od siebie. Ten artykuł pokazuje, jak odczytać je na kole barw i w czym badania harmonii są ze sobą niezgodne.",
+	"figures.close.items.0.label": "Jeden kolor",
+	"figures.close.items.0.note": "Dziewięć dziesiątych kolorowej powierzchni mieści się w obrębie około 7 stopni koła.",
+	"figures.close.items.1.label": "Sąsiedzi",
+	"figures.close.items.1.note": "Czerwony, pomarańczowy i żółty. Dziewięć dziesiątych kolorowej powierzchni mieści się w obrębie około 34 stopni.",
+	"figures.close.caption": "Węższy i szerszy wycinek koła. Stopnie zmierzono na opublikowanych zdjęciach, na kole używanym przez ekrany, i zaokrąglono.",
+	"figures.three.alt": "Jasny kamienny posąg wśród różowych kwiatów i zielonych spiczastych liści, pod niebieskim niebem. Zaznaczono trzy punkty: na różowym kwiecie w lewym dolnym rogu, na wysokim liściu nad posągiem i na niebie po prawej.",
+	"figures.three.caption": "Różowy, zielony i niebieski. W zaznaczonych punktach leżą blisko 344, 135 i 204 stopni, więc zielony i niebieski są bliżej siebie niż którykolwiek z nich różowego. Ścisły układ trzech kolorów miałby równe odstępy po 120.",
+	"figures.strength.steps.0.label": "Jak na stronie",
+	"figures.strength.steps.0.alt": "Ciemnoczerwona lina zwisa na tle zielonej siatki pod szarym niebem.",
+	"figures.strength.steps.0.note": "Czerwony na tle zielonego. Linę łatwo prześledzić na tle siatki.",
+	"figures.strength.steps.1.label": "Połowa koloru",
+	"figures.strength.steps.1.alt": "Ten sam widok z kolorem osłabionym o połowę. Lina jest brązowoczerwona, a siatka szarozielona.",
+	"figures.strength.steps.1.note": "Te same dwa kolory, oba bliższe szarości.",
+	"figures.strength.steps.2.label": "Bez koloru",
+	"figures.strength.steps.2.alt": "Ten sam widok w szarościach. Lina jest ciemnoszara i u góry częściowo zlewa się z ciemną siatką.",
+	"figures.strength.steps.2.note": "Na jasnej części siatki lina pozostaje wyraźna. U góry zlewa się z ciemnymi oczkami.",
+	"figures.strength.edit": "zmniejszono tylko siłę kolorów, najpierw o połowę, a potem do zera.",
+	"figures.strength.caption": "Czerwony i zielony przy trzech poziomach siły koloru. Jasność pozostawiono bez zmian."
+}

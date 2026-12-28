@@ -1,0 +1,22 @@
+{
+	"_source": "37f194faceed",
+	"title": "Entfernung und Brennweite",
+	"summary": "Zoomen ändert, wie viel von der Szene ins Bild passt. Gehen ändert, wie groß nahe und ferne Dinge im Vergleich zueinander aussehen.",
+	"figures.views.steps.0.label": "18 mm, wie aufgenommen",
+	"figures.views.steps.0.alt": "Das ganze Foto. Ein weißer Schwan auf grünem Wasser im unteren linken Teil, am oberen Rand eine Brücke und eine Reihe von Stadthäusern.",
+	"figures.views.steps.0.note": "Etwa 66 Grad von Seite zu Seite.",
+	"figures.views.steps.1.label": "28 mm",
+	"figures.views.steps.1.alt": "Dasselbe Foto mit einem eingezeichneten Rahmen um den Schwan, etwa zwei Drittel so breit wie das Foto. Die Brücke und die Häuser sind abgedunkelt.",
+	"figures.views.steps.1.note": "Behält 41 Prozent des Bildes.",
+	"figures.views.steps.2.label": "35 mm",
+	"figures.views.steps.2.alt": "Dasselbe Foto mit einem kleineren Rahmen um den Schwan, etwa halb so breit wie das Foto. Um den Vogel herum bleibt nur Wasser.",
+	"figures.views.steps.2.note": "Behält 26 Prozent.",
+	"figures.views.steps.3.label": "55 mm",
+	"figures.views.steps.3.alt": "Dasselbe Foto mit einem kleinen Rahmen dicht um den Schwan, etwa ein Drittel so breit wie das Foto.",
+	"figures.views.steps.3.note": "Behält 11 Prozent. Etwa 24 Grad von Seite zu Seite.",
+	"figures.views.caption": "Die Rahmen sind berechnet. Sie zeigen ungefähr, was ein längeres Objektiv vom selben Standort aus an derselben Kamera erfassen würde.",
+	"figures.rooftops.items.0.label": "Herausgezoomt, wie aufgenommen",
+	"figures.rooftops.items.1.label": "Herangezoomt, wie aufgenommen",
+	"figures.rooftops.caption": "Zwei Fotos vom selben Standort. Der Rahmen zeigt ungefähr, was das zweite erfasst. Das markierte Dach der nahen Dachgaube ist auf beiden Fotos etwas weniger als doppelt so breit wie die markierte Kante des Türmchens dahinter. Außerdem zeigt die Kamera in eine etwas andere Richtung, und die Wolken sind weitergezogen.",
+	"figures.harbour.caption": "Der Blick ist hier so eng wie im letzten Schritt beim Schwan oben. Die Boote, die Häuserreihe und der verschneite Berg sehen aus wie hintereinandergestapelt. Das Bild enthält einen schmalen Teil der Aussicht, und die weite Umgebung, an der man die Entfernungen erkennen würde, fehlt."
+}

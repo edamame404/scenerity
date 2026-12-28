@@ -1,0 +1,71 @@
+{
+	"title": "Manuale",
+	"line": "Impostazioni della fotocamera, composizione, luce e modifica delle foto, un argomento alla volta: che cos’è, che cosa cambia quando lo modifichi e che cosa costa. Gli esempi sono foto mie. Che cosa si addice a una foto lo decidi tu.",
+	"desc": "Un manuale di fotografia in parole semplici, con foto di esempio: impostazioni della fotocamera, composizione, luce e modifica delle foto.",
+	"chaptersLabel": "Capitoli",
+	"related": "Argomenti collegati",
+	"sources": "Fonti",
+	"prev": "Precedente",
+	"next": "Successivo",
+	"nav": "Altri articoli",
+	"kinds": {
+		"method": "Metodo",
+		"setting": "Impostazione",
+		"geometry": "Geometria",
+		"light": "Luce",
+		"editing": "Modifica",
+		"file": "File"
+	},
+	"lines": "Mostra le linee",
+	"before": "Prima",
+	"after": "Dopo",
+	"slide": "Sposta il confine tra le due versioni",
+	"shown": "{n}% della prima versione",
+	"pick": "Scegli una versione",
+	"angle": "Ruota la foto",
+	"deg": "{a}°, parte di foto che resta: {k}%",
+	"reset": "Come sul sito",
+	"drawn": "Linee disegnate per questo articolo.",
+	"edited": "Modifica fatta per questo articolo, la foto originale è rimasta invariata:",
+	"from": "Album",
+	"ev": "compensazione dell’esposizione {v} EV",
+	"raw": "Sviluppata dal file RAW per questo articolo",
+	"noSettings": "dati di scatto non registrati",
+	"unknown": "dati di scatto non noti",
+	"eq": "{n} mm equivalenti nel formato 35 mm",
+	"handbook": "Manuale",
+	"chapters": {
+		"frame": {
+			"title": "Che cosa entra nell’inquadratura",
+			"summary": "Dove stanno le cose nell’immagine, quanto sono grandi e che cosa le circonda. Per provare basta una fotocamera o un telefono qualsiasi."
+		},
+		"lines": {
+			"title": "Linee, forme e motivi",
+			"summary": "La geometria che c’è già nella scena: come si chiama, come si misura e che cosa si sa del suo effetto."
+		},
+		"depth": {
+			"title": "La profondità e il punto di ripresa",
+			"summary": "Come una foto piatta mostra la distanza, e che cosa cambia quando sposti la fotocamera."
+		},
+		"light": {
+			"title": "Leggere la luce e il colore",
+			"summary": "Che cosa fanno la luce e i colori in una scena, prima di cambiare qualsiasi impostazione."
+		},
+		"exposure": {
+			"title": "Quanta luce prende la fotocamera",
+			"summary": "Le impostazioni che rendono una foto più chiara o più scura, e che cos’altro cambia con ciascuna."
+		},
+		"focus": {
+			"title": "Messa a fuoco, obiettivo e stabilità",
+			"summary": "Che cosa viene nitido, che cosa viene sfocato e perché."
+		},
+		"colour-and-file": {
+			"title": "Impostazioni del colore e file",
+			"summary": "Come la fotocamera decide che cos’è il bianco, come sviluppa l’immagine e che cosa salva."
+		},
+		"editing": {
+			"title": "Modificare le foto, passo per passo",
+			"summary": "Che cosa cambia ogni passaggio della modifica in una foto finita e che cosa costa. Ogni esempio è una modifica fatta per l’articolo."
+		}
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"_source": "48acce1eedfe",
+	"title": "RAW、JPEG 与 HEIF",
+	"summary": "RAW 文件保留更多数据，需要冲洗。JPEG 马上就能用，留给改动的余地较小。",
+	"figures.two-files.steps.0.label": "相机直出的 JPEG",
+	"figures.two-files.steps.0.alt": "湖边一座阳光照亮的别墅，上方是厚重的灰云。颜色柔和偏暖，左边的草坪、小路和树几乎全黑。",
+	"figures.two-files.steps.1.label": "调亮的 JPEG",
+	"figures.two-files.steps.1.alt": "调亮后的 JPEG。能看到草坪和小路，颜色暗淡，上方的天空大部分是纯白。",
+	"figures.two-files.steps.2.label": "冲洗后的 RAW",
+	"figures.two-files.steps.2.alt": "同一次拍摄的 RAW 文件。云是蓝灰色，草的绿色更浓，但草坪、小路和树同样非常暗。",
+	"figures.two-files.steps.3.label": "调亮的 RAW",
+	"figures.two-files.steps.3.alt": "RAW 文件，冲洗得更亮。草是鲜绿色，树枝很清楚，上方仍能看到淡淡的云。",
+	"figures.two-files.edit": "JPEG 调亮了两挡，也就是四倍的光。",
+	"figures.two-files.caption": "同一次拍摄，由相机存成两个文件。颜色不同，是因为相机自己的色彩设置已经混进了 JPEG，而冲洗 RAW 的软件没有应用这些设置。两个调亮的版本都设为亮两挡。JPEG 就只亮了两挡，约五分之一变成了纯白。RAW 软件自己还多做了一些：草坪和小路实际亮了约 2.6 挡，最亮的部分被压得更柔和。所以地面和天空的差别并不全是由文件本身造成的。"
+}

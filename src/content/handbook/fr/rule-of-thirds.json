@@ -1,0 +1,23 @@
+{
+	"_source": "966c71fd1a47",
+	"title": "Règle des tiers",
+	"summary": "Deux lignes horizontales et deux verticales divisent l’image en neuf parties égales. Le sujet se place sur une ligne, ou là où deux lignes se croisent.",
+	"figures.swan.steps.0.label": "Tiers",
+	"figures.swan.steps.0.alt": "Un cygne blanc sur une eau noire, près d’une passerelle, avec les lignes des tiers dessinées sur la photo. L’intersection en bas à gauche se trouve près du corps du cygne.",
+	"figures.swan.steps.0.note": "Lignes à 33,3 et 66,7 % de la largeur et de la hauteur.",
+	"figures.swan.steps.1.label": "Section d’or",
+	"figures.swan.steps.1.alt": "Le même cygne avec les lignes de la section d’or, un peu plus proches du milieu. L’intersection en bas à gauche est encore près du cygne.",
+	"figures.swan.steps.1.note": "Lignes à 38,2 et 61,8 %, un peu plus près du milieu.",
+	"figures.swan.caption": "Dans les deux grilles, le corps du cygne se trouve autour de l’intersection en bas à gauche. L’écart entre les deux grilles est d’environ 5 % de l’image, moins que la taille de l’oiseau.",
+	"figures.leaf.steps.0.label": "Version publiée",
+	"figures.leaf.steps.0.alt": "Une petite feuille orange sur une eau vert pâle, un peu plus bas et plus à droite que l’intersection des tiers en bas à droite.",
+	"figures.leaf.steps.0.note": "La feuille est un peu plus loin du milieu que l’intersection en bas à droite, à 72 % de la largeur et de la hauteur de la photo publiée.",
+	"figures.leaf.steps.1.label": "Sur une intersection",
+	"figures.leaf.steps.1.alt": "La même feuille, plus grande dans un cadrage plus serré, exactement sur l’intersection des tiers en bas à droite.",
+	"figures.leaf.steps.1.note": "La feuille est sur l’intersection, et il y a environ deux fois plus d’eau à sa gauche qu’à sa droite.",
+	"figures.leaf.steps.2.label": "Au milieu",
+	"figures.leaf.steps.2.alt": "La même feuille au milieu d’un recadrage de même taille, dans la partie centrale de la grille.",
+	"figures.leaf.steps.2.note": "La même quantité d’eau de chaque côté.",
+	"figures.leaf.edit": "deux recadrages de la même photo, de même taille. Chacun garde 30 % de la photo publiée.",
+	"figures.leaf.caption": "Une feuille à trois endroits. Entre les deux recadrages, seule la place de la feuille change ; sa taille reste la même."
+}

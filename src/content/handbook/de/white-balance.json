@@ -1,0 +1,16 @@
+{
+	"_source": "872a6bdc3be5",
+	"title": "Weißabgleich",
+	"summary": "Das Licht einer Lampe, der Sonne und im Schatten hat unterschiedliche Farben. Der Weißabgleich sagt der Kamera, welches davon sie als weiß behandeln soll.",
+	"figures.house.steps.0.label": "Wie aufgezeichnet",
+	"figures.house.steps.0.alt": "Der obere Teil eines hellen Hauses mit Schornstein unter bewölktem Himmel. Die Wand ist fast grau und der Himmel nahezu weiß.",
+	"figures.house.steps.0.note": "Der Weißabgleich, den die Kamera gespeichert hat. Die Wand ist fast grau.",
+	"figures.house.steps.1.label": "Wärmer",
+	"figures.house.steps.1.alt": "Dasselbe Haus, wärmer. Die Wand ist beige und der Himmel cremefarben.",
+	"figures.house.steps.1.note": "Weißabgleich bei 8500 K. Die Wand wird beige und der Himmel cremefarben.",
+	"figures.house.steps.2.label": "Kälter",
+	"figures.house.steps.2.alt": "Dasselbe Haus, kälter. Wand und Himmel sind blau, die Schornsteinaufsätze sind weiterhin orange.",
+	"figures.house.steps.2.note": "Weißabgleich bei 4000 K. Wand und Himmel werden blau. Die Schornsteinaufsätze bleiben orange.",
+	"figures.house.caption": "Eine RAW-Datei, dreimal entwickelt. Nur der Weißabgleich ist anders, und alle Farben verschieben sich gemeinsam, der Himmel ebenso wie die Wand. Hier wurden die programmeigenen Farben verwendet, ein JPEG aus der Kamera sähe also anders aus.",
+	"figures.lamp.caption": "Orange füllt dieses Foto. Das Bild allein verrät nicht, wie viel davon von der Glühlampe, den Lampenschirmen, der Decke oder der Verarbeitung des Fotos kommt."
+}

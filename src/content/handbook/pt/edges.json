@@ -1,0 +1,22 @@
+{
+	"_source": "57310ea5de30",
+	"title": "Bordas do quadro",
+	"summary": "Uma coisa pode ficar inteira, ser cortada ou apenas encostar na borda. O artigo mostra o que cada caso faz; o conselho habitual sobre isso é um costume de ensino, e não foi encontrado nenhum teste.",
+	"figures.gondola.steps.0.label": "Espaço",
+	"figures.gondola.steps.0.alt": "A cabine mais alta de uma roda-gigante está inteira, com uma faixa de céu acima do teto.",
+	"figures.gondola.steps.0.note": "O céu contorna toda a parte de cima.",
+	"figures.gondola.steps.1.label": "Encostando",
+	"figures.gondola.steps.1.alt": "A mesma roda-gigante. O teto da cabine mais alta apenas encosta na borda superior do quadro.",
+	"figures.gondola.steps.1.note": "O teto e a borda da foto se encontram em uma só linha.",
+	"figures.gondola.steps.2.label": "Cortada",
+	"figures.gondola.steps.2.alt": "A mesma roda-gigante. A borda superior do quadro corta o teto da cabine mais alta, e a roda parece continuar para cima.",
+	"figures.gondola.steps.2.note": "O teto sumiu. Nada mostra até onde a roda ainda sobe.",
+	"figures.gondola.edit": "três cortes do mesmo tamanho, deslocados para baixo passo a passo. Cada um conserva 41% da foto publicada.",
+	"figures.gondola.caption": "Só o lugar do corte muda. Nos três, a borda inferior corta a roda.",
+	"figures.gull.items.0.label": "Como no site",
+	"figures.gull.items.0.note": "A borda superior corta as duas asas. O bico e os pés estão dentro.",
+	"figures.gull.items.1.label": "A foto seguinte",
+	"figures.gull.items.1.note": "A borda direita corta a ponta do bico e uma asa. A borda superior corta a outra asa.",
+	"figures.gull.caption": "Duas fotos feitas uma logo depois da outra. A gaivota seguiu voando, e o enquadramento também mudou, por isso sobra menos da placa na segunda. A publicada também é mais clara.",
+	"figures.rings.caption": "A barra entra pelo canto superior esquerdo e sai pelo lado direito, mais ou menos na metade da altura. Nenhuma das pontas está visível."
+}

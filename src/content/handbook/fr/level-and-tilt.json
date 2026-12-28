@@ -1,0 +1,14 @@
+{
+	"_source": "19b985f52e11",
+	"title": "Niveau et inclinaison",
+	"summary": "De combien l’appareil était tourné sur le côté. Une petite inclinaison se voit facilement sur une longue ligne plate comme la mer ; une grande peut sembler voulue.",
+	"figures.turn.edit": "votre navigateur fait pivoter la photo et l’agrandit juste assez pour ne pas laisser de coins vides.",
+	"figures.turn.caption": "Déplacez le curseur pour faire pivoter la photo. La ligne en pointillé reste horizontale. Le nombre indique la part de l’image qui reste une fois les coins coupés.",
+	"figures.two.before.label": "Version publiée",
+	"figures.two.after.alt": "Le même bateau et la même rive, tournés de 2 degrés dans le sens des aiguilles d’une montre. La ligne de la rive descend maintenant vers la droite.",
+	"figures.two.after.label": "Tournée de 2°",
+	"figures.two.edit": "photo tournée de 2 degrés dans le sens des aiguilles d’une montre et recadrée au même format.",
+	"figures.two.caption": "La même rive, dans la version publiée et tournée de 2 degrés. À la limite entre les deux, on voit de combien la ligne se déplace.",
+	"figures.shore.caption": "Deux bords de la rive lointaine, mesurés sur la photo. Ils s’écartent de l’horizontale de 0,3 et 0,2 degré.",
+	"figures.beams.caption": "Ici, les poutres ont une pente de 10 à 11 degrés, et le poteau est à moins de 1 degré de la verticale. Des lignes obliques ne suffisent pas à montrer si l’appareil était incliné."
+}

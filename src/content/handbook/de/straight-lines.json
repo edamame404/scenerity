@@ -1,0 +1,16 @@
+{
+	"title": "Waagerechte, senkrechte und schräge Linien",
+	"summary": "Waagerechte und senkrechte Linien werden genauer beurteilt als schräge. In Tests wirkten schräge Anordnungen weniger stabil und bewegter.",
+	"figures.window.caption": "Die Fensterbank, die Oberkante des Rahmens und die senkrechten Teile des Fensters weichen höchstens etwa 1,5 Grad von der Waagerechten oder der Senkrechten ab. Die Rillen in der Wand wiederholen die waagerechte Richtung.",
+	"figures.tower.caption": "Die Kamera blickt nach oben, und fast jede Linie ist schräg. Das breite Bein des Turms verläuft nach rechts unten, die dünnen Seile verlaufen nach links unten.",
+	"figures.planks.caption": "Die Fugen zwischen den Brettern verlaufen fast parallel, mit einer Neigung von 0,3 Grad oben bis 1,7 Grad unten. Die Kante des Stegs, die gestrichelte Linie, kreuzt sie.",
+	"figures.steps.caption": "Die Kante des Schattens läuft die Treppe als Zickzack aus kurzen waagerechten und senkrechten Stücken hinunter. Als Ganzes gesehen ist sie schräg.",
+	"figures.turned.items.0.label": "Wie veröffentlicht",
+	"figures.turned.items.0.note": "Waagerechte und senkrechte Linien, parallel zu den Rändern des Bildes.",
+	"figures.turned.items.1.label": "Um 45° gedreht",
+	"figures.turned.items.1.alt": "Dasselbe Fenster, um 45 Grad im Uhrzeigersinn gedreht und näher zu sehen. Der Fensterrahmen und die Rillen der Wand verlaufen jetzt alle schräg.",
+	"figures.turned.items.1.note": "Dieselben Linien, alle schräg. Etwa 32 Prozent des veröffentlichten Fotos sind übrig.",
+	"figures.turned.edit": "um 45 Grad im Uhrzeigersinn gedreht und auf dasselbe Format zugeschnitten.",
+	"figures.turned.caption": "Ein Fenster in zwei Richtungen. Die Studie zu Mondrians Gemälden weiter unten verglich Bilder auf ähnliche Weise.",
+	"_source": "f59d2dc30a04"
+}

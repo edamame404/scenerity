@@ -16,7 +16,16 @@
 .hb-body { padding-top: 26px; }
 .hb-text { max-width: 62ch; font: 400 18px/1.75 var(--prose); color: var(--body-ink); overflow-wrap: break-word; }
 [data-theme='dark'] .hb-text { -webkit-text-stroke: 0.3px currentColor; }
-html[lang='uk'] :is(.hb-text, .hb .lab-head p) { font-size: 16px; }
+html:is([lang='uk'], [lang='ja'], [lang='zh-Hans']) :is(.hb-text, .hb .lab-head p) { font-size: 16px; }
+/* long words: German breaks at syllables on a phone, every language breaks a word that is wider than the page */
+.hb, .hb-chapter { overflow-wrap: break-word; }
+@media (max-width: 640px) { html[lang='de'] :is(.hb, .hb-chapter) { hyphens: auto; hyphenate-limit-chars: 10 4 4; } }
+/* Japanese: no small kana or long-vowel mark at the start of a line, headings break between phrases where the browser can */
+html[lang='ja'] :is(.hb, .hb-chapter) { line-break: strict; }
+html[lang='ja'] :is(.hb, .hb-chapter) :is(h1, h2, h3) { word-break: auto-phrase; }
+/* Chinese: its quotation marks are as wide as a character, the ones of the Latin face are not */
+@font-face { font-family: 'Chinese Quotes'; src: local('PingFangSC-Regular'), local('PingFang SC'), local('Microsoft YaHei'), local('Noto Sans SC'); unicode-range: U+201C-201D; }
+html[lang='zh-Hans'] :is(.hb, .hb-chapter) { --ui: 'Chinese Quotes', 'Inconsolata Variable', var(--cjk); --prose: 'Chinese Quotes', 'Lekton', 'Inconsolata Variable', var(--cjk); }
 .hb-text p { margin: 0 0 1.2em; }
 .hb-text ul { margin: 0 0 1.2em; padding-left: 1.3em; }
 .hb-text li { margin: 0 0 0.5em; }

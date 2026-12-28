@@ -1,0 +1,19 @@
+{
+	"_source": "85712ce3a92d",
+	"title": "Obturador mecánico y electrónico",
+	"summary": "Un obturador electrónico puede ser silencioso y en algunas cámaras alcanza tiempos más cortos, y puede curvar lo que se mueve o dejar franjas bajo las lámparas. Uno mecánico se oye y se desgasta.",
+	"figures.rows.steps.0.label": "Primeras filas",
+	"figures.rows.steps.0.alt": "Una gaviota encima de un letrero. Solo está clara la quinta parte superior de la foto: las alas levantadas, la cabeza y la parte alta del cuerpo.",
+	"figures.rows.steps.0.note": "Las alas y la cabeza se registrarían ahora.",
+	"figures.rows.steps.1.label": "Filas centrales",
+	"figures.rows.steps.1.alt": "La misma foto con solo la quinta parte central clara: casi todo el tejadillo y la parte alta del letrero, con nubes detrás.",
+	"figures.rows.steps.1.note": "El tejadillo del letrero llega más tarde. Para entonces las alas ya se han movido.",
+	"figures.rows.steps.2.label": "Últimas filas",
+	"figures.rows.steps.2.alt": "La misma foto con solo la quinta parte inferior clara: la parte baja del letrero.",
+	"figures.rows.steps.2.note": "En este ejemplo, la parte de abajo de la imagen se registra al final.",
+	"figures.rows.caption": "La franja clara muestra cómo leería un obturador electrónico una imagen fila a fila, aquí desde arriba. Es solo un dibujo. Según el archivo de esta foto, se hizo con el obturador mecánico.",
+	"figures.tower.alt": "Un campanario de ladrillo contra un cielo azul. Un contorno discontinuo de la misma torre se inclina hacia la derecha: coincide con la torre en el borde inferior y se separa de ella hacia arriba.",
+	"figures.tower.caption": "El contorno discontinuo imita la inclinación. La torre podría verse así si la cámara girara hacia la derecha mientras las filas se leen de arriba abajo. La foto en sí no ha cambiado.",
+	"figures.blades.alt": "Un aerogenerador de palas rectas. Dos curvas discontinuas parten del centro del rotor: la izquierda se curva por debajo de la pala izquierda, y la derecha sube por encima de la pala derecha.",
+	"figures.blades.caption": "Las curvas discontinuas están calculadas. Muestran dos palas que giran 120 grados en el sentido de las agujas del reloj mientras la imagen se lee de arriba abajo. El giro está exagerado para que la curvatura se vea con facilidad. Las palas de la foto son rectas."
+}

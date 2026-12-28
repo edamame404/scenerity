@@ -1,0 +1,22 @@
+{
+	"_source": "81b6b3555bef",
+	"title": "Verschlusszeit und Bewegung",
+	"summary": "Wie lange die Kamera Licht sammelt. Eine kurze Zeit hält Bewegung an und nimmt weniger Licht auf, eine lange lässt Bewegtes verwischen.",
+	"figures.birds.items.0.alt": "Nahansicht einer weißen Möwe vor grauem Himmel. Der hintere Flügel ist weich verwischt, einzelne Federn sind nicht zu erkennen, und die roten Füße haben doppelte Kanten. Auge und Schnabel sind besser zu erkennen.",
+	"figures.birds.items.0.label": "Längere Zeit",
+	"figures.birds.items.1.alt": "Nahansicht einer fliegenden Taube mit beiden Flügeln nach oben. Die einzelnen Federn am Rand des dunklen Flügels lassen sich zählen.",
+	"figures.birds.items.1.label": "Kürzere Zeit",
+	"figures.birds.edit": "kleine Teile aus zwei Fotos ausgeschnitten; Licht und Farbe wurden nicht verändert.",
+	"figures.birds.caption": "Die Zeit links ist 47-mal so lang wie rechts. Eine Flügelspitze legt in derselben Zeit einen weiteren Weg zurück als der Körper, deshalb verwischt sie zuerst. Es sind zwei verschiedene Vögel in verschiedener Entfernung, das Paar prüft also nicht allein die Zeit.",
+	"figures.pond.steps.0.label": "1/20 Sekunde",
+	"figures.pond.steps.0.alt": "Ein dunkler Teich mit einem roten Fisch. Licht, das sich auf dem bewegten Wasser spiegelt, erscheint als viele dünne, getrennte Linien.",
+	"figures.pond.steps.0.note": "Das Licht auf den kleinen Wellen erscheint als viele dünne Linien.",
+	"figures.pond.steps.1.label": "1/13 Sekunde",
+	"figures.pond.steps.1.alt": "Derselbe Teich, etwas heller. Die Linien des gespiegelten Lichts sind breiter und laufen stellenweise ineinander.",
+	"figures.pond.steps.1.note": "Die Linien sind breiter und beginnen ineinanderzulaufen.",
+	"figures.pond.steps.2.label": "1/4 Sekunde",
+	"figures.pond.steps.2.alt": "Derselbe Teich, viel heller. Die Spiegelungen sind zu weißen Schleiern mit feinen Schleifen an den Rändern geworden. Gelbe Blätter rechts behalten ihren Umriss.",
+	"figures.pond.steps.2.note": "Die Spiegelungen sind zu weißen Schleiern geworden. Die Blätter rechts haben sich wenig bewegt und behalten ihren Umriss.",
+	"figures.pond.caption": "Ein Teich, innerhalb von sechs Sekunden dreimal fotografiert. Verändert wurde nur die Zeit, daher ist jedes Foto auch heller als das vorige. Das Wasser, die Fische und der Bildausschnitt haben sich dazwischen ein wenig verschoben.",
+	"figures.mirror.caption": "Die Kamera fährt im Auto mit, deshalb werden die Straße und die Mauer rechts zu Streifen, während der Spiegel seine Form behält. Der weit entfernte Baum links hat sich im Bild weniger verschoben und ist viel klarer als die Mauer."
+}

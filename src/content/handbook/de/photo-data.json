@@ -1,0 +1,13 @@
+{
+	"_source": "cc27c1bd59b9",
+	"title": "Was die Datei sich merkt",
+	"summary": "Ein Foto kann Verschlusszeit, Blende, ISO, Datum und Ort enthalten. Die Angaben zeigen, wie es entstanden ist, und den Ort möchte man vielleicht für sich behalten.",
+	"figures.lunch.items.0.label": "Kurze Verschlusszeit",
+	"figures.lunch.items.1.label": "Längere Verschlusszeit",
+	"figures.lunch.caption": "Vergleichen Sie die Angaben unter den beiden Fotos. Brennweite und Blende sind gleich. Die Verschlusszeit des ersten ist etwa 300-mal kürzer und seine ISO 8-mal so hoch.",
+	"figures.kept.items.0.label": "Einige Angaben sind übrig",
+	"figures.kept.items.0.note": "Verschlusszeit, Blende und ISO sind da. Die eigenen Angaben des Herstellers fehlen.",
+	"figures.kept.items.1.label": "Keine Kameraangaben mehr",
+	"figures.kept.items.1.note": "Die Datei enthält das Bild, aber keine Kameraeinstellungen.",
+	"figures.kept.caption": "Zwei Fotos vom gleichen Kameramodell. Die Dateien, die für diesen Artikel gelesen wurden, haben weniger Pixel, als diese Kamera aufzeichnet, und ihnen fehlen Angaben. Wahrscheinlich wurden sie also nach der Aufnahme noch einmal gespeichert. Dabei blieb unterschiedlich viel erhalten."
+}

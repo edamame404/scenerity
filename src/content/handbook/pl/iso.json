@@ -1,0 +1,16 @@
+{
+	"_source": "5f1859b67421",
+	"title": "ISO i szum",
+	"summary": "ISO rozjaśnia zdjęcie, ale nie dodaje światła. Gdy jest wysokie, zwykle bardziej widać drobne kropki (szum), a dla jasnych miejsc zostaje mniej zapasu.",
+	"figures.park.items.0.label": "Niższe ISO",
+	"figures.park.items.1.label": "Dwa razy wyższe ISO",
+	"figures.park.caption": "Ten sam park w odstępie kilku sekund, przy tym samym czasie i otworze przysłony. Zmieniono tylko ISO, o jeden stopień, i drugie zdjęcie jest jaśniejsze. Aparat został też trochę przesunięty i obrócony. Przy takiej zmianie różnicę w szumie trudno dostrzec, a do obu zdjęć aparat dodał własny słaby efekt ziarna.",
+	"figures.noise.steps.0.label": "Jak na stronie",
+	"figures.noise.steps.0.alt": "Mewa nad żółtą tablicą na tle szarego, zachmurzonego nieba.",
+	"figures.noise.steps.1.label": "Trochę szumu",
+	"figures.noise.steps.1.alt": "Ta sama mewa z dodanym drobnym szumem. Widać go głównie na niebie.",
+	"figures.noise.steps.2.label": "Dużo szumu",
+	"figures.noise.steps.2.alt": "Ta sama mewa z dodanym silnym szumem. Niebo wygląda jak posypane piaskiem, a drobne ślady na tablicy trudniej dostrzec.",
+	"figures.noise.edit": "na całym zdjęciu równomiernie dodano przypadkowe kropki.",
+	"figures.noise.caption": "Imitacja szumu. Prawdziwy szum jest nierównomierny, zwykle bardziej widać go w ciemnych miejscach i może zawierać kolorowe kropki."
+}

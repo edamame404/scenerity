@@ -1,0 +1,22 @@
+{
+	"_source": "81b6b3555bef",
+	"title": "Velocidade do obturador e movimento",
+	"summary": "Por quanto tempo a câmera recolhe luz. Um tempo curto congela o movimento e deixa entrar menos luz; um tempo longo deixa borrado o que se move.",
+	"figures.birds.items.0.alt": "Uma gaivota branca vista de perto contra um céu cinza. A asa mais distante é um borrão suave, sem penas separadas, e os pés vermelhos têm contornos duplos. O olho e o bico se distinguem melhor.",
+	"figures.birds.items.0.label": "Tempo mais longo",
+	"figures.birds.items.1.alt": "Um pombo em voo visto de perto, com as duas asas erguidas. Dá para contar as penas separadas na borda da asa escura.",
+	"figures.birds.items.1.label": "Tempo mais curto",
+	"figures.birds.edit": "pequenas partes recortadas de duas fotos; a luz e a cor não foram alteradas.",
+	"figures.birds.caption": "O tempo da esquerda é 47 vezes mais longo que o da direita. No mesmo tempo, a ponta de uma asa percorre uma distância maior que o corpo, por isso sai borrada primeiro. São duas aves diferentes a distâncias diferentes, portanto o par não testa só o tempo.",
+	"figures.pond.steps.0.label": "1/20 de segundo",
+	"figures.pond.steps.0.alt": "Um lago escuro e pequeno com um peixe vermelho. A luz refletida na água em movimento aparece desenhada como muitas linhas finas e separadas.",
+	"figures.pond.steps.0.note": "A luz nas ondulações aparece desenhada como muitas linhas finas.",
+	"figures.pond.steps.1.label": "1/13 de segundo",
+	"figures.pond.steps.1.alt": "O mesmo lago, um pouco mais claro. As linhas de luz refletida são mais largas e se juntam em alguns lugares.",
+	"figures.pond.steps.1.note": "As linhas são mais largas e começam a se juntar.",
+	"figures.pond.steps.2.label": "1/4 de segundo",
+	"figures.pond.steps.2.alt": "O mesmo lago, muito mais claro. Os reflexos viraram véus brancos com laços finos nas bordas. Folhas amarelas à direita conservam o contorno.",
+	"figures.pond.steps.2.note": "Os reflexos viraram véus brancos. As folhas à direita se moveram pouco e conservam o contorno.",
+	"figures.pond.caption": "Um lago pequeno, fotografado três vezes em seis segundos. Só o tempo foi mudado, por isso cada foto é também mais clara que a anterior. A água, os peixes e o enquadramento mudaram um pouco de uma para outra.",
+	"figures.mirror.caption": "A câmera vai junto com o carro, por isso a estrada e o muro à direita viram riscos, enquanto o espelho conserva a forma. A árvore ao longe, à esquerda, se deslocou menos no quadro e está muito mais nítida que o muro."
+}

@@ -1,0 +1,20 @@
+{
+	"title": "Wo die Kamera scharf stellt",
+	"summary": "Ein kleiner Punkt gibt Ihnen Kontrolle und verlangt genaues Zielen. Ein großes Messfeld ist schnell und lässt die Kamera wählen, worauf sie scharf stellt.",
+	"figures.swan.steps.0.label": "Punkt",
+	"figures.swan.steps.0.alt": "Ein weißer Schwan auf dunklem Wasser neben einem Fußgängersteg mit Gittergeländer. Um den Kopf des Schwans ist ein kleiner Kasten gezeichnet.",
+	"figures.swan.steps.0.note": "Der Kopf und ein wenig vom Hals liegen darin. Schon ein kleines Verrutschen bringt den Kasten auf die Mauer oder aufs Wasser.",
+	"figures.swan.steps.1.label": "Zone",
+	"figures.swan.steps.1.alt": "Dasselbe Foto mit einem mittelgroßen Kasten, der den ganzen Schwan, etwas Wasser und einen Teil der Mauer enthält.",
+	"figures.swan.steps.1.note": "Der ganze Vogel passt hinein, dazu etwas Mauer und Wasser. Die Stelle darin wählt die Kamera.",
+	"figures.swan.steps.2.label": "Großes Messfeld",
+	"figures.swan.steps.2.alt": "Dasselbe Foto mit einem Kasten um fast das ganze Bild. Schwan, Mauer, Wasser und Gitter liegen alle darin.",
+	"figures.swan.steps.2.note": "Der Vogel, die Mauer und das Gitter des Stegs kommen alle als Ziel infrage.",
+	"figures.swan.caption": "Drei Größen des Fokusmessfelds, für diesen Artikel gezeichnet. Sie zeigen nicht, wo die Kamera bei der Aufnahme scharf gestellt hat.",
+	"figures.slit.caption": "Ein fernes Boot zwischen zwei nahen Wänden. Ein kleines Messfeld auf dem Boot lässt die Wände außen vor. Ein Messfeld über das ganze Bild würde beides enthalten, und die Kamera müsste wählen.",
+	"figures.steamer.items.0.label": "Punkt auf dem Himmel",
+	"figures.steamer.items.1.label": "Punkt auf dem Schiff",
+	"figures.steamer.caption": "Zwei Fotos im Abstand von neun Sekunden mit denselben Einstellungen. Die Kamera hat aufgezeichnet, wo ihr Fokuspunkt lag: beim ersten auf leerem Himmel oben links, beim zweiten auf dem Schiff. Das erste wurde überall unscharf. Der Bildausschnitt hat sich ein wenig verschoben.",
+	"figures.cat.caption": "Über der Mauer ist nur der obere Teil eines dunklen Kopfes zu sehen, und die Augen sind kaum zu erkennen. Teilweise verdeckte und dunkle Motive stehen beide auf der Liste eines Herstellers mit Dingen, die seine Kamera möglicherweise nicht erkennt.",
+	"_source": "2c8a3b1ceac4"
+}

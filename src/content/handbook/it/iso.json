@@ -1,0 +1,16 @@
+{
+	"_source": "5f1859b67421",
+	"title": "ISO e disturbo",
+	"summary": "L’ISO rende l’immagine più chiara senza aggiungere luce. Quando è alto, di solito si vedono di più i puntini fini (disturbo, o rumore), e resta meno margine per le parti chiare.",
+	"figures.park.items.0.label": "ISO più basso",
+	"figures.park.items.1.label": "Il doppio dell’ISO",
+	"figures.park.caption": "Lo stesso parco a pochi secondi di distanza, con lo stesso tempo e la stessa apertura. È stato cambiato solo l’ISO, di uno stop, e la seconda foto è più chiara. Anche la fotocamera è stata spostata e girata un po’. Con questo passo è difficile vedere una differenza nel disturbo, e la fotocamera ha aggiunto a tutte e due un suo leggero effetto grana.",
+	"figures.noise.steps.0.label": "Come sul sito",
+	"figures.noise.steps.0.alt": "Un gabbiano sopra un cartello giallo contro un cielo grigio e nuvoloso.",
+	"figures.noise.steps.1.label": "Un po’ di disturbo",
+	"figures.noise.steps.1.alt": "Lo stesso gabbiano con un disturbo fine aggiunto. Si nota soprattutto nel cielo.",
+	"figures.noise.steps.2.label": "Molto disturbo",
+	"figures.noise.steps.2.alt": "Lo stesso gabbiano con un disturbo forte aggiunto. Il cielo sembra sabbioso, e i piccoli segni sul cartello si vedono peggio.",
+	"figures.noise.edit": "sono stati aggiunti puntini casuali in modo uniforme su tutta l’immagine.",
+	"figures.noise.caption": "Un’imitazione del disturbo. Il disturbo vero è irregolare, tende a vedersi di più nelle parti scure e può avere puntini colorati."
+}

@@ -1,0 +1,19 @@
+{
+	"_source": "85712ce3a92d",
+	"title": "Mechanischer und elektronischer Verschluss",
+	"summary": "Ein elektronischer Verschluss kann lautlos sein und erreicht an manchen Kameras kürzere Zeiten. Er kann auch bewegte Dinge verbiegen oder unter Lampen Streifen zeigen. Ein mechanischer ist zu hören und nutzt sich ab.",
+	"figures.rows.steps.0.label": "Erste Zeilen",
+	"figures.rows.steps.0.alt": "Eine Möwe über einem Schild. Nur das oberste Fünftel des Fotos ist hell: erhobene Flügel, der Kopf und der Oberkörper.",
+	"figures.rows.steps.0.note": "Jetzt würden die Flügel und der Kopf aufgezeichnet.",
+	"figures.rows.steps.1.label": "Mittlere Zeilen",
+	"figures.rows.steps.1.alt": "Dasselbe Foto, nur das mittlere Fünftel ist hell: der größte Teil des Daches und der obere Teil des Schildes, dahinter Wolken.",
+	"figures.rows.steps.1.note": "Das Dach des Schildes kommt später an die Reihe. Bis dahin haben sich die Flügel weiterbewegt.",
+	"figures.rows.steps.2.label": "Letzte Zeilen",
+	"figures.rows.steps.2.alt": "Dasselbe Foto, nur das unterste Fünftel ist hell: der untere Teil des Schildes.",
+	"figures.rows.steps.2.note": "Der untere Teil des Bildes wird in diesem Beispiel zuletzt aufgezeichnet.",
+	"figures.rows.caption": "Der helle Streifen zeigt, wie ein elektronischer Verschluss ein Bild Zeile für Zeile auslesen würde, hier von oben her. Das ist nur eine Zeichnung. In der Datei dieses Fotos ist der mechanische Verschluss vermerkt.",
+	"figures.tower.alt": "Ein Glockenturm aus Ziegeln vor blauem Himmel. Ein gestrichelter Umriss desselben Turms neigt sich nach rechts: Am unteren Bildrand trifft er auf den Turm, nach oben hin entfernt er sich von ihm.",
+	"figures.tower.caption": "Der gestrichelte Umriss ahmt die Schräge nach. So könnte der Turm aussehen, wenn die Kamera nach rechts schwenkt, während die Zeilen von oben nach unten ausgelesen werden. Das Foto selbst ist unverändert.",
+	"figures.blades.alt": "Ein Windrad mit geraden Rotorblättern. An der Nabe beginnen zwei gestrichelte Kurven: Die linke biegt sich unter das linke Blatt, die rechte biegt sich nach oben über das rechte Blatt.",
+	"figures.blades.caption": "Die gestrichelten Kurven sind berechnet. Sie zeigen zwei Rotorblätter, die sich um 120 Grad im Uhrzeigersinn drehen, während das Bild von oben nach unten ausgelesen wird. Diese Drehung ist übertrieben, damit die Biegung gut zu sehen ist. Die Blätter auf dem Foto sind gerade."
+}

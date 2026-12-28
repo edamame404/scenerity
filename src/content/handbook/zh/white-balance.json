@@ -1,0 +1,16 @@
+{
+	"_source": "872a6bdc3be5",
+	"title": "白平衡",
+	"summary": "灯光、阳光和阴影处的光，颜色各不相同。白平衡告诉相机，把哪一种当作白色。",
+	"figures.house.steps.0.label": "按相机记录",
+	"figures.house.steps.0.alt": "阴天下一座浅色房子的顶部，有一根烟囱。墙接近灰色，天空几乎是白的。",
+	"figures.house.steps.0.note": "相机保存的白平衡。墙接近灰色。",
+	"figures.house.steps.1.label": "更暖",
+	"figures.house.steps.1.alt": "同一座房子，颜色更暖。墙是米黄色，天空是奶油色。",
+	"figures.house.steps.1.note": "白平衡设为 8500 K。墙变成米黄色，天空变成奶油色。",
+	"figures.house.steps.2.label": "更冷",
+	"figures.house.steps.2.alt": "同一座房子，颜色更冷。墙和天空是蓝的，烟囱顶上的陶管仍是橙色。",
+	"figures.house.steps.2.note": "白平衡设为 4000 K。墙和天空变蓝，烟囱顶上的陶管仍是橙色。",
+	"figures.house.caption": "同一个 RAW 文件转换了三次。不同的只有白平衡，所有颜色一起移动，天空和墙都是如此。这里用的是软件自己的色彩，所以相机直接生成的 JPEG 看起来会不一样。",
+	"figures.lamp.caption": "橙色充满了这张照片。只看画面，分不清有多少来自灯泡、灯罩、天花板，又有多少来自照片的处理方式。"
+}

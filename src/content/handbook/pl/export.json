@@ -1,0 +1,21 @@
+{
+	"_source": "4a9201a8db74",
+	"title": "Zapis na ekran i do druku",
+	"summary": "Mniejszy plik otwiera się szybciej i traci szczegóły. Ekran i wydruk potrzebują innego rozmiaru, innej ostrości i innego koloru.",
+	"figures.size.before.alt": "Fragment liścia palmy na tle kamiennej ściany. Wzdłuż zielonych pasm liścia biegną cienkie linie, a na ścianie widać drobne ziarno.",
+	"figures.size.before.label": "Pełny rozmiar",
+	"figures.size.after.alt": "Ten sam fragment, mniej ostry. Cienkie linie wewnątrz pasm liścia i ziarno na ścianie zniknęły, a zarysy pasm zostały.",
+	"figures.size.after.label": "Powiększona mała kopia",
+	"figures.size.edit": "wycięto fragment, a drugą wersję lekko rozmyto.",
+	"figures.size.caption": "Imitacja kopii, która ma na szerokość jedną czwartą pikseli i została z powrotem powiększona. Siłę rozmycia dobrano do takiej kopii. Zarysy zostają, a cienkie linie na liściu znikają.",
+	"figures.weight.items.0.label": "478 KB",
+	"figures.weight.items.0.note": "Dużo cienkich krawędzi i ziarno.",
+	"figures.weight.items.1.label": "146 KB",
+	"figures.weight.items.1.note": "Duże ciemne obszary z małą ilością szczegółów.",
+	"figures.weight.caption": "Oba zdjęcia mają 1818 na 1228 pikseli. Liczby pokazują wielkość próbnego pliku JPEG, utworzonego z każdego z opublikowanych zdjęć w tym samym programie z jakością 80.",
+	"figures.darker.before.label": "Jak na stronie",
+	"figures.darker.after.alt": "Ten sam liść palmy przy o połowę mniejszej ilości światła. Zieleń jest bardziej matowa, a krzewy po prawej toną w ciemności.",
+	"figures.darker.after.label": "Ciemniej",
+	"figures.darker.edit": "całe zdjęcie przyciemniono o jeden stopień (EV), czyli o połowę światła.",
+	"figures.darker.caption": "Imitacja wydruku, który wychodzi ciemniejszy niż obraz na ekranie. Wielkość różnicy zależy od ekranu, papieru i światła w pokoju."
+}

@@ -1,0 +1,18 @@
+{
+	"_source": "e642546b5edf",
+	"title": "Espirales",
+	"summary": "Una curva que gira alrededor de un centro mientras se aleja de él. Hay varios tipos, y una de las fotos muestra cómo comprobar si una espiral es áurea.",
+	"figures.scrolls.caption": "Dos volutas talladas, cada una con una espiral pequeña arriba y otra más grande abajo. Cada espiral tiene su pareja al otro lado de la ventana, que gira en sentido contrario.",
+	"figures.kinds.steps.0.label": "La talla",
+	"figures.kinds.steps.0.alt": "La voluta izquierda, de cerca. La línea sigue el borde en relieve de la espiral inferior, casi dos vueltas desde fuera hasta el pequeño botón del centro.",
+	"figures.kinds.steps.0.note": "La línea sigue el borde tallado. Después de una vuelta completa está entre 2 y 3,5 veces más lejos del centro.",
+	"figures.kinds.steps.1.label": "Uniforme",
+	"figures.kinds.steps.1.alt": "La misma voluta con una espiral uniforme dibujada desde el mismo punto exterior hasta el mismo centro. A la izquierda va por fuera del borde tallado, sobre el surco oscuro y más allá de él.",
+	"figures.kinds.steps.1.note": "Una espiral uniforme de dos vueltas. La distancia entre sus vueltas es siempre la misma, y pasa por fuera del borde tallado.",
+	"figures.kinds.steps.2.label": "Áurea",
+	"figures.kinds.steps.2.alt": "La misma voluta con una espiral áurea dibujada desde el mismo punto exterior. Corta la banda tallada a la izquierda y ya está cerca del centro después de una vuelta.",
+	"figures.kinds.steps.2.note": "Una espiral áurea. Una vuelta la deja casi siete veces más cerca del centro, por eso corta la talla.",
+	"figures.kinds.edit": "un recorte. Las espirales dibujadas están aplastadas en forma de óvalo, porque la foto se hizo desde abajo.",
+	"figures.kinds.caption": "La espiral inferior izquierda de la misma foto con tres curvas encima. El óvalo se ajustó a la talla, así que las curvas dibujadas son aproximadas.",
+	"figures.stairs.caption": "La línea sigue el borde exterior de la escalera, y el círculo marca dónde se juntan los peldaños de arriba. En el encuadre se ve menos de una vuelta, demasiado poco para saber qué tipo de curva es."
+}

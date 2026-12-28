@@ -1,0 +1,18 @@
+{
+	"_source": "e16bec97e686",
+	"title": "Modificare una sola parte",
+	"summary": "Con una maschera la modifica tocca solo una zona, come il cielo o il soggetto. Un bordo morbido nasconde la modifica; uno netto può lasciare un confine visibile.",
+	"figures.sky.items.0.label": "Esposizione invariata",
+	"figures.sky.items.0.alt": "Una villa chiara, un cedro scuro e un prato con foglie cadute sotto nuvole pesanti. Le nuvole sono piene di forme, e il prato e il sentiero sono molto scuri. Una linea segue il margine inferiore del cielo.",
+	"figures.sky.items.0.note": "Chiarezza su 100: 55 nelle nuvole vicino al bordo superiore, 10 al centro del prato.",
+	"figures.sky.items.1.label": "Due stop più chiara",
+	"figures.sky.items.1.alt": "La stessa veduta, molto più chiara. Il prato è verde, le foglie sul sentiero si vedono bene, e le nuvole in alto sono pallide. La stessa linea segue il margine inferiore del cielo.",
+	"figures.sky.items.1.note": "Gli stessi due punti ora sono a 91 e 33.",
+	"figures.sky.caption": "Un file RAW sviluppato due volte, cambiando solo il valore dell’esposizione. Il programma ha schiarito il prato scuro di più di due stop e le nuvole di un po’ meno. La linea è un contorno approssimativo del cielo. Usandola come maschera, il cielo potrebbe venire dalla prima versione e tutto quello che sta sotto dalla seconda. La maggior parte dei rami spogli si trova sopra la linea, quindi resterebbe scura come nella prima versione.",
+	"figures.edge.before.label": "Come sul sito",
+	"figures.edge.after.alt": "La stessa panchina e lo stesso muro con metà della luce dappertutto. Il muro giallo al sole è spento, e l’angolo in ombra è quasi nero.",
+	"figures.edge.after.label": "Più scura",
+	"figures.edge.edit": "la luce di tutta la foto è stata dimezzata.",
+	"figures.edge.caption": "Il confine che sposti funziona come una maschera dal bordo netto. A metà corre accanto al bordo dell’ombra sulla parte alta del muro e lì si vede poco, mentre sul terreno al sole si nota come uno scalino. Spostalo a destra, e lo scalino compare anche sul muro.",
+	"figures.gradient.caption": "Dove potrebbe stare una sfumatura. La modifica sarebbe alla massima intensità sopra la linea continua e si ridurrebbe a zero fino a quella tratteggiata. La cima dell’albero scuro e la maggior parte dei rami spogli sono tra le due linee, quindi cambierebbero insieme al cielo. Le punte più in alto riceverebbero la modifica intera."
+}

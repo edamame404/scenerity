@@ -1,0 +1,21 @@
+{
+	"_source": "aae1f835f7d7",
+	"title": "Farbraum und Farbtiefe",
+	"summary": "Der Farbraum sagt, welche Farben eine Datei beschreiben kann, und die Farbtiefe, wie fein die Stufen dazwischen sind. Ein Programm, das den Farbraum nicht beachtet, zeigt andere Farben.",
+	"figures.flower.before.label": "Wie veröffentlicht",
+	"figures.flower.after.alt": "Dieselbe Strelitzie (Paradiesvogelblume) mit schwächeren Farben. Die orangefarbenen Blütenblätter und die grünen Laubblätter sind etwas grauer.",
+	"figures.flower.after.label": "Farbraum nicht beachtet",
+	"figures.flower.edit": "die Farbstärke wurde um 16 Prozent verringert.",
+	"figures.flower.caption": "Eine Nachahmung einer Datei in Adobe RGB in einem Programm, das sie als sRGB liest. Um die Stärke zu messen, wurde dieses Foto in Adobe RGB umgewandelt, und seine Zahlen wurden als sRGB gelesen. Dadurch wurde die Farbe in einem typischen Teil des Fotos etwa 16 Prozent schwächer.",
+	"figures.bands.steps.0.label": "Wie veröffentlicht",
+	"figures.bands.steps.0.alt": "Ein dunkles Windrad vor hellem Himmel, schwarz-weiß. Der Himmel geht vom Leuchten hinter der Nabe sanft in Dunkelgrau oben rechts über.",
+	"figures.bands.steps.0.note": "Der Himmel verändert sich gleichmäßig, und Filmkorn liegt darüber.",
+	"figures.bands.steps.1.label": "Zehn Grautöne",
+	"figures.bands.steps.1.alt": "Dasselbe Windrad in zehn Grautönen. Ringe aus gleichmäßigem Grau umgeben das Leuchten, ihre Grenzen sind ausgefranst und gesprenkelt.",
+	"figures.bands.steps.1.note": "Streifen erscheinen. Das Korn löst ihre Grenzen auf.",
+	"figures.bands.steps.2.label": "Zehn Grautöne, Korn geglättet",
+	"figures.bands.steps.2.alt": "Dasselbe Windrad, weichgezeichnet und in zehn Grautönen. Die Streifen im Himmel haben klare Grenzen, wie Höhenlinien auf einer Landkarte.",
+	"figures.bands.steps.2.note": "Ohne das Korn sind die Grenzen klar.",
+	"figures.bands.edit": "die Töne wurden auf zehn Grautöne verringert; in der letzten Fassung wurde das Foto vorher weichgezeichnet.",
+	"figures.bands.caption": "Absichtlich erzeugte Streifen, mit viel weniger Stufen als in jeder Kameradatei. Eine Datei mit 8 Bit hat 256."
+}

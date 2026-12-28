@@ -1,0 +1,21 @@
+{
+	"_source": "aae1f835f7d7",
+	"title": "Espaço de cor e profundidade de bits",
+	"summary": "O espaço de cor diz que cores um arquivo pode descrever, e a profundidade de bits diz como são finos os degraus entre elas. Um programa que ignora o espaço mostra outras cores.",
+	"figures.flower.before.label": "Como no site",
+	"figures.flower.after.alt": "A mesma flor ave-do-paraíso (estrelícia) com cores mais fracas. As pétalas laranja e as folhas verdes estão um pouco mais acinzentadas.",
+	"figures.flower.after.label": "Espaço ignorado",
+	"figures.flower.edit": "a força das cores foi reduzida em 16%.",
+	"figures.flower.caption": "Uma imitação de um arquivo Adobe RGB em um programa que o lê como sRGB. A quantidade foi medida convertendo esta foto para Adobe RGB e lendo os números dela como sRGB, o que deixou a cor em uma parte típica da foto cerca de 16% mais fraca.",
+	"figures.bands.steps.0.label": "Como no site",
+	"figures.bands.steps.0.alt": "Uma turbina eólica escura contra um céu claro, em preto e branco. O céu passa suavemente do brilho atrás do centro do rotor ao cinza-escuro no canto superior direito.",
+	"figures.bands.steps.0.note": "O céu muda suavemente, e o grão do filme o cobre.",
+	"figures.bands.steps.1.label": "Dez cinzas",
+	"figures.bands.steps.1.alt": "A mesma turbina em dez cinzas. Anéis de cinza liso cercam o brilho, com limites irregulares e salpicados.",
+	"figures.bands.steps.1.note": "Aparecem faixas. O grão quebra os limites delas.",
+	"figures.bands.steps.2.label": "Dez cinzas, grão suavizado",
+	"figures.bands.steps.2.alt": "A mesma turbina, desfocada e em dez cinzas. As faixas no céu têm limites claros, como as curvas de nível de um mapa.",
+	"figures.bands.steps.2.note": "Sem o grão, os limites ficam claros.",
+	"figures.bands.edit": "os tons foram reduzidos a dez cinzas; na última versão, a foto foi desfocada antes.",
+	"figures.bands.caption": "Faixas feitas de propósito, com muito menos degraus do que qualquer arquivo de câmera tem. Um arquivo de 8 bits tem 256."
+}

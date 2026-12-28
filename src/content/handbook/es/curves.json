@@ -1,0 +1,16 @@
+{
+	"_source": "40daae5ba233",
+	"title": "Curvas",
+	"summary": "Una curva puede girar hacia un solo lado, cambiar de dirección una vez como la letra S o seguir como una onda. En muchas pruebas, las formas curvas gustaron más que las angulosas, aunque no con todo tipo de cosas.",
+	"figures.shore.caption": "El borde del agua se curva hacia un solo lado, como una letra C vista en un espejo. El lado cercano es largo y de pendiente suave. El giro en sí es corto y está a la derecha.",
+	"figures.rope.caption": "La cuerda roja cuelga entre el nudo de la izquierda y un punto por encima del encuadre. Su parte más baja está cerca del nudo, porque el otro extremo queda mucho más alto.",
+	"figures.canopy.caption": "El borde dibujado baja despacio, sube más deprisa y vuelve a aplanarse. Los bordes de debajo se curvan de manera parecida, y juntos se leen como ondas.",
+	"figures.mosaic.items.0.label": "Como se publicó",
+	"figures.mosaic.items.0.alt": "Una escultura alta y oscura cubierta de mosaico, en blanco y negro, con dos visitantes pequeños al lado. Una línea sobre su borde izquierdo se abomba primero hacia la izquierda y luego hacia la derecha, como la letra S.",
+	"figures.mosaic.items.0.note": "El borde se abomba hacia la izquierda arriba y hacia la derecha en el medio.",
+	"figures.mosaic.items.1.label": "Solo la parte inferior",
+	"figures.mosaic.items.1.alt": "La misma foto sin el 30 % superior, sin la franja más baja y sin el lado izquierdo, donde estaban los dos visitantes. La línea sobre el borde de la escultura se abomba ahora solo hacia la derecha.",
+	"figures.mosaic.items.1.note": "Queda una sola curva. El recorte conserva el 36 % de la foto publicada.",
+	"figures.mosaic.edit": "un recorte, con el mismo formato.",
+	"figures.mosaic.caption": "El borde izquierdo de una escultura alta. Con toda la altura en el encuadre cambia de dirección una vez; en la versión recortada no cambia."
+}

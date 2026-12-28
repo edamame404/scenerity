@@ -1,0 +1,44 @@
+## Co to jest
+
+Podziel odcinek na dwie nierówne części tak, żeby większa była około 1,618 raza dłuższa od mniejszej. Cały odcinek jest wtedy około 1,618 raza dłuższy od większej części. To złota proporcja, a taki podział nazywa się złotym podziałem.
+
+Na zdjęciu daje to dwie linie pionowe i dwie poziome, na 38 i 62% szerokości i wysokości (siatka phi, phi grid). Tak jak w [zasadzie trójpodziału](handbook:rule-of-thirds), główny motyw trafia na linię albo w miejsce, gdzie dwie linie się przecinają.
+
+[[grids]]
+
+## Co się zmienia, gdy go stosujesz
+
+Główny motyw odsuwa się od środka, choć trochę mniej niż przy trójpodziale. Każda linia leży o około 5% kadru bliżej środka.
+
+Mały motyw może leżeć na jednej siatce i mijać się z drugą. Większy często dotyka obu.
+
+[[move]]
+
+## Złoty prostokąt
+
+Kadr też może mieć taką proporcję: jego długi bok jest wtedy 1,618 raza dłuższy od krótkiego. Odetnij z jednego końca kwadrat, a część, która zostanie, znów będzie miała ten sam kształt. Przez takie kwadraty rysuje się [złotą spiralę](handbook:golden-spiral). Linie na 38 i 62% pasują do kadru o dowolnym [formacie](handbook:aspect-ratio).
+
+[[rectangle]]
+
+## Jakim kosztem
+
+- Lightroom ma tę siatkę wśród nakładek narzędzia kadrowania, a niektóre aparaty potrafią ją wyświetlać podczas fotografowania.
+- Przesunięcie motywu na gotowym zdjęciu oznacza przycięcie.
+- Obie siatki leżą tak blisko siebie, że położenie motywu rzadko zdradza, której z nich użyto i czy w ogóle którejś użyto.
+
+## Co wykazały badania
+
+**W historii.** Salvador Dalí świadomie użył tej proporcji w obrazie przedstawiającym Ostatnią Wieczerzę. Twierdzenie, że zbudowano według niej Partenon, zostało w dużej mierze podważone. W badaniu 565 obrazów z 1999 roku długi bok płótna był średnio 1,34 raza dłuższy od krótkiego. Trójpodział nazywa się czasem uproszczonym złotym podziałem, ale nie znaleziono na to dowodów.
+
+**W testach z prostokątami.** Około 1876 roku Gustav Fechner stwierdził, że ludzie wolą prostokąty o kształcie bliskim temu. W przeglądzie badań z 1995 roku uznano, że rzeczywiste efekty wydają się istnieć, ale łatwo je zakłócić niedbałą metodą. W 2010 roku 79 osób miało jako grupa tylko słabe upodobania, a poszczególne osoby silne i bardzo różne.
+
+**W obrazach.** W 2015 roku badani nie przedkładali wyraźnie obrazów artystycznych z głównym obiektem w miejscu złotego podziału nad te, na których leżał on pośrodku lub na trzech czwartych. W 2016 roku 104 studentów w Hiszpanii wybierało między zmienionymi wersjami obrazów Mondriana. Woleli złoty podział od podziału w jednej szóstej, ale nie od podziału na pół. Badanie z 2011 roku donosi, że ludzie konsekwentnie woleli obrazy o tej proporcji od tych samych obrazów rozciągniętych lub ściśniętych.
+
+**W fotografii.** W ankiecie internetowej z 2021 roku z dziewięcioma parami zdjęć, której autorzy byli związani ze szkołą średnią, złoty podział nie miał ogólnie przewagi. Nie miały jej też pokazana tu siatka ani złota spirala; częściej wybierano jeden inny układ oparty na tej proporcji. W badaniu selfie robionych przez osoby, które nie zajmują się fotografią zawodowo, znaleziono niewiele potwierdzenia dla złotego podziału i trójpodziału.
+
+Z badań z lat 1995, 2010, 2011, 2015 i 2021 oraz z badania o selfie przeczytano tylko streszczenia. Informacje historyczne i wynik Fechnera pochodzą z Wikipedii.
+
+## Co wypróbować
+
+- Przytnij jedno zdjęcie na dwa sposoby: raz z motywem na linii trójpodziału, raz na linii złotego podziału. Obejrzyj oba następnego dnia, bez siatek.
+- Zrób jedno zdjęcie z małym motywem i jedno z dużym. Włącz po kolei każdą siatkę i zobacz, których linii dotykają motywy.

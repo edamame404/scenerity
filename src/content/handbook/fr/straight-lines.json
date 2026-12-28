@@ -1,0 +1,16 @@
+{
+	"title": "Lignes horizontales, verticales et obliques",
+	"summary": "On évalue avec plus de précision les lignes horizontales ou verticales que les lignes obliques. Dans des tests, les compositions obliques semblaient moins stables et plus en mouvement.",
+	"figures.window.caption": "L’appui, le haut du cadre et les montants de la fenêtre sont à environ 1,5 degré près horizontaux ou verticaux. Les rainures du mur répètent la direction horizontale.",
+	"figures.tower.caption": "L’appareil est dirigé vers le haut, et presque toutes les lignes sont obliques. Le large pied de la tour descend vers la droite, les câbles fins descendent vers la gauche.",
+	"figures.planks.caption": "Les espaces entre les planches sont presque parallèles, avec une pente de 0,3 degré en haut et de 1,7 degré en bas. Le bord de la passerelle, la ligne en pointillé, les croise.",
+	"figures.steps.caption": "Le bord de l’ombre descend l’escalier en zigzag, par courts segments horizontaux et verticaux. Dans son ensemble, il est oblique.",
+	"figures.turned.items.0.label": "Version publiée",
+	"figures.turned.items.0.note": "Des lignes horizontales et verticales, parallèles aux bords de l’image.",
+	"figures.turned.items.1.label": "Pivotée de 45°",
+	"figures.turned.items.1.alt": "La même fenêtre, tournée de 45 degrés dans le sens des aiguilles d’une montre et vue de plus près. Le cadre de la fenêtre et les rainures du mur sont maintenant tous obliques.",
+	"figures.turned.items.1.note": "Les mêmes lignes, toutes obliques. Il reste environ 32 % de la photo publiée.",
+	"figures.turned.edit": "photo tournée de 45 degrés dans le sens des aiguilles d’une montre et recadrée au même format.",
+	"figures.turned.caption": "Une fenêtre dans deux directions. L’étude sur les tableaux de Mondrian, plus bas, comparait des images d’une façon semblable.",
+	"_source": "f59d2dc30a04"
+}

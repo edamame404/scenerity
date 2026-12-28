@@ -1,0 +1,18 @@
+{
+	"_source": "95d5e64efda8",
+	"title": "Ręczne ustawianie ostrości",
+	"summary": "Pierścień obracasz samodzielnie. Aparat może pomóc powiększonym podglądem lub kolorowymi konturami, a całość zajmuje więcej czasu.",
+	"figures.flowers.caption": "Ostrość ustawiona ręcznie, tak zapisał aparat. Ciernista gałąź i gałązki w okolicy środka są wyraźne, a liście po prawej bardziej miękkie. Nie zapisano, czy pomógł powiększony podgląd lub kontury.",
+	"figures.helpers.steps.0.label": "Jak na stronie",
+	"figures.helpers.steps.0.alt": "Małe kamyki, w większości jasne, na dużej czerwonawej skale w słońcu. Kamienie daleko z tyłu są rozmyte.",
+	"figures.helpers.steps.0.note": "Kamyki pośrodku są wyraźne. Najbliższe są trochę nieostre, a grunt daleko z tyłu jest rozmyty.",
+	"figures.helpers.steps.1.label": "Kontury",
+	"figures.helpers.steps.1.alt": "Te same kamyki z kolorowymi liniami wzdłuż najsilniejszych krawędzi kamyków i ich cieni. Na rozmytych kamieniach z tyłu nie ma linii.",
+	"figures.helpers.steps.1.note": "Linie biegną wzdłuż silnych krawędzi, także krawędzi cieni. Kilka otacza najbliższe kamyki, które są trochę nieostre.",
+	"figures.helpers.steps.2.label": "Powiększenie",
+	"figures.helpers.steps.2.alt": "Środek tego samego zdjęcia, powiększony trzykrotnie. Widać ziarnistość i pęknięcia kamyków, a reszta sceny zniknęła.",
+	"figures.helpers.steps.2.note": "Drobne szczegóły łatwo ocenić, ale nie widać całego kadru.",
+	"figures.helpers.edit": "ostatni krok to fragment zdjęcia, wycięty i powiększony.",
+	"figures.helpers.caption": "Imitacja dwóch pomocy. Kontury znalazł na gotowym zdjęciu mały program przygotowany na potrzeby tego artykułu, tylko w obrębie kamyków; kontury w aparacie mogą wyglądać inaczej.",
+	"figures.mesh.caption": "Liście za drobną siatką w oknie. Tutaj siatka jest wyraźna, a liście miękkie. Pierścieniem można wybrać jedno albo drugie."
+}

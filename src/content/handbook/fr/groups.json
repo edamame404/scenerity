@@ -1,0 +1,23 @@
+{
+	"title": "Groupes, nombres impairs et proximité",
+	"summary": "Des choses proches ou semblables sont vues comme un seul groupe. La règle des nombres impairs a fait l’objet d’un grand test, avec de la nourriture dans une assiette, et n’y a pas été confirmée.",
+	"figures.close.items.0.label": "Trois cygnes",
+	"figures.close.items.0.alt": "Trois cygnes sur une eau grise, devant un pont et des immeubles de bureaux. Un contour est dessiné autour de deux cygnes brun et blanc, proches l’un de l’autre, à droite, et un second autour d’un cygne blanc, loin à gauche.",
+	"figures.close.items.0.note": "Deux et un. Les deux plus proches de nous sont côte à côte et ont aussi en commun leurs plumes brunes.",
+	"figures.close.items.1.label": "Des gens sur un promontoire",
+	"figures.close.items.1.alt": "Silhouettes sombres de personnes sur un promontoire rocheux au coucher du soleil. Trois contours sont dessinés : autour des personnes près d’un garde-corps, autour de deux personnes à côté, et autour d’un adulte et d’un enfant à droite.",
+	"figures.close.items.1.note": "Toutes les figures sont sombres. Ce sont les écarts entre elles et le garde-corps qui forment les groupes.",
+	"figures.close.caption": "Les contours montrent une façon de lire chaque photo. Les deux groupes à gauche du promontoire sont proches l’un de l’autre, et on peut donc aussi les voir comme un seul.",
+	"figures.chimneys.alt": "Cinq cheminées pointues couvertes de carreaux cassés, chacune surmontée d’une boule ronde, sur un ciel blanc. Une ligne relie les boules : elle monte en passant par les quatre premières et redescend vers la cinquième.",
+	"figures.chimneys.caption": "Les cheminées diffèrent par la taille et ont en commun une forme et un revêtement. Les quatre premières boules sont presque sur une même ligne droite, et la cinquième est plus basse.",
+	"figures.boats.caption": "Le petit bateau jaune et sa bâche cachent une partie des deux coques plus grandes. Les parties cachées sont faciles à imaginer, et l’on voit dans la scène trois bateaux entiers.",
+	"figures.hearts.steps.0.label": "Trois",
+	"figures.hearts.steps.0.alt": "Trois cœurs faits de petits blocs, en rang sur un mur rainuré : crème, bleu et rouge. Le bleu est près du milieu de l’image.",
+	"figures.hearts.steps.0.note": "Un cœur est au milieu, avec un voisin de chaque côté.",
+	"figures.hearts.steps.1.label": "Deux",
+	"figures.hearts.steps.1.alt": "Le même mur, avec le cadre déplacé vers la gauche. Il ne reste que le cœur crème et le bleu, et le bleu est presque au bord droit.",
+	"figures.hearts.steps.1.note": "Le cœur rouge est hors du cadre. L’écart entre les cœurs est petit, et le bleu se trouve donc maintenant presque au bord.",
+	"figures.hearts.edit": "deux recadrages de la même photo, de même taille. Chacun garde 21 % de la photo publiée.",
+	"figures.hearts.caption": "Trois cœurs, puis deux. Le nombre n’est pas le seul changement : les cœurs se déplacent aussi vers la droite, et un morceau de mur sans cœur apparaît à gauche.",
+	"_source": "7a59f6967d16"
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "2a10e227b5b5",
+	"title": "自己测量白色",
+	"summary": "在同样的光线里，让相机看一张灰卡或白卡。灰色的东西不再带颜色，灯光或日落的暖色也会一起消失。",
+	"figures.swan.steps.0.label": "网站原样",
+	"figures.swan.steps.0.alt": "深色水面上一只白天鹅，后面是带污渍的混凝土墙。照片上标了三个点：羽毛上、墙面上方的浅色部分、一块褐色污渍上。",
+	"figures.swan.steps.0.note": "后面几步用到的三个位置。它们都偏黄，污渍偏得最多。",
+	"figures.swan.steps.1.label": "把羽毛当作灰色",
+	"figures.swan.steps.1.alt": "同一张照片，略微往蓝色移动。羽毛不带颜色，墙仍有些偏黄。标出的点在天鹅身上。",
+	"figures.swan.steps.1.note": "羽毛不再带颜色，墙还留着一些黄色。",
+	"figures.swan.steps.2.label": "把墙当作灰色",
+	"figures.swan.steps.2.alt": "同一张照片，稍冷一些。墙的浅色部分是纯灰色，羽毛略微发蓝。标出的点在墙的浅色部分。",
+	"figures.swan.steps.2.note": "浅色混凝土变成纯灰色，羽毛略微发蓝。",
+	"figures.swan.steps.3.label": "把污渍当作灰色",
+	"figures.swan.steps.3.alt": "同一张照片，明显偏蓝。标出的污渍是灰色，浅色的墙、栏杆和羽毛看起来是蓝的。",
+	"figures.swan.steps.3.note": "褐色污渍变成灰色，所有浅色的东西都变蓝。",
+	"figures.swan.edit": "在整张图片上加强或减弱红、绿、蓝，直到标出的位置不带颜色。",
+	"figures.swan.caption": "模仿从三个位置测量的效果，是用成品照片做的。它不能说明相机在现场会测出什么。",
+	"figures.canopy.alt": "从下方仰望一座层层叠叠的白色顶棚，背后是多云的天空。一个点标在平整的正面，另一个点标在右边弯曲的底面。",
+	"figures.canopy.caption": "同一座白色顶棚上的两个点。在网站上的照片里，正面几乎正好是灰色，底面偏黄。从照片上看不出，这个差别来自光线还是来自表面。"
+}

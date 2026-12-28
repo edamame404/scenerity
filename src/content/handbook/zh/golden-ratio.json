@@ -1,0 +1,23 @@
+{
+	"_source": "a9494ae9c133",
+	"title": "黄金比例",
+	"summary": "每条线都把画面分成两部分，大的约为小的 1.6 倍。这些线离三分线很近。人们是否更喜欢它们，各项测试的结果并不一致。",
+	"figures.grids.steps.0.label": "黄金比例",
+	"figures.grids.steps.0.alt": "蓝天前，高高的花茎上一朵圆形的紫色花，照片上画了黄金比例的线。左上方的交叉点在花球的下边缘。",
+	"figures.grids.steps.0.note": "线位于宽度和高度的 38.2% 和 61.8% 处。中间的条带比外侧的窄。",
+	"figures.grids.steps.1.label": "三分线",
+	"figures.grids.steps.1.alt": "同一朵花，画了三分线。左上方的交叉点在花球的左半部。",
+	"figures.grids.steps.1.note": "线位于 33.3% 和 66.7% 处。所有条带一样宽。",
+	"figures.grids.steps.2.label": "两者都有",
+	"figures.grids.steps.2.alt": "同一朵花，两种网格都画了出来，三分线是虚线。每条黄金分割线都在一条三分线旁边，离正中稍近一些。花球盖住了两种网格左上方的交叉点。",
+	"figures.grids.steps.2.note": "虚线是三分线。两者的间距是宽度或高度的 4.9%。",
+	"figures.grids.caption": "花球比两种网格的间距更宽，所以两种网格各有一个交叉点被它盖住。",
+	"figures.move.before.label": "在三分线上",
+	"figures.move.before.alt": "裁剪得更紧的花。花球的中心在三分线左上方的交叉点上。",
+	"figures.move.after.label": "在黄金比例上",
+	"figures.move.after.alt": "同样大小的裁剪里的花。花球的中心在黄金比例左上方的交叉点上，位置稍低，也更靠右一点。",
+	"figures.move.edit": "同一张照片的两种裁剪，大小相同，各保留网站上那张照片的 49%。",
+	"figures.move.caption": "同一朵花，大小相同，先在三分线的交叉点上，再在黄金比例的交叉点上。",
+	"figures.rectangle.alt": "日落时海上一条深色的小船，照片上标出了一个黄金矩形。上下两条窄边被压暗。一条竖线把矩形分成两部分：左边是正方形，小船在里面；右边是窄长的竖矩形。",
+	"figures.rectangle.caption": "黄金矩形保留了这张 3:2 照片的 93%。竖线左边是正方形。右边是一个较小的黄金矩形，竖着放。"
+}

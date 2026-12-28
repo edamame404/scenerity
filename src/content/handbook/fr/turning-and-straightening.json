@@ -1,0 +1,18 @@
+{
+	"title": "Faire pivoter et redresser",
+	"summary": "Faire pivoter une photo remet une ligne à l’horizontale ou l’incline davantage. Les coins sont coupés, et la perte augmente avec l’angle.",
+	"figures.lake.before.label": "Version publiée",
+	"figures.lake.after.label": "Tournée de 1,45°",
+	"figures.lake.after.alt": "Le même lac, tourné de 1,45 degré dans le sens inverse des aiguilles d’une montre. La ligne dessinée le long de la rive opposée, à gauche, est maintenant horizontale, et d’étroites bandes ont disparu aux bords.",
+	"figures.lake.edit": "tournée de 1,45 degré dans le sens inverse des aiguilles d’une montre et recadrée au même format.",
+	"figures.lake.caption": "La ligne suit la limite de l’eau sur la rive opposée, à gauche. Dans la version publiée, elle descend vers la droite d’environ 1,5 degré. Après la rotation, elle est horizontale à 0,1 degré près, et il reste environ 93 % de l’image.",
+	"figures.columns.edit": "votre navigateur fait pivoter la photo et l’agrandit juste assez pour ne laisser aucun coin vide.",
+	"figures.columns.caption": "Déplacez le curseur et comparez chaque colonne avec les lignes verticales en pointillé, qui restent immobiles. Dans la version publiée, la colonne de gauche est verticale à 2 degrés près environ, et celle de droite penche vers la gauche de 4 à 8 degrés. On peut rendre l’une des deux verticale, et c’est alors l’autre qui penche.",
+	"figures.corners.items.0.label": "Version publiée, avec la partie qui reste",
+	"figures.corners.items.1.label": "Tournée de 8°",
+	"figures.corners.items.1.alt": "Les mêmes colonnes, tournées de 8 degrés dans le sens des aiguilles d’une montre et agrandies. La colonne de droite est presque verticale, celle de gauche penche vers la droite, et seule l’extrémité de l’oiseau apparaît au bord inférieur.",
+	"figures.corners.edit": "tournée de 8 degrés dans le sens des aiguilles d’une montre et recadrée au même format.",
+	"figures.corners.caption": "Tout ce qui est hors du cadre dessiné est perdu, et il reste environ 69 % de l’image. L’oiseau en vol se trouve sur le bord inférieur de ce cadre : la rotation le coupe donc.",
+	"figures.letters.caption": "Cette photo est montrée sans effet miroir. En miroir, la mouette et le réverbère passeraient à droite, et le mot se lirait à l’envers.",
+	"_source": "e6674da15639"
+}

@@ -1,0 +1,15 @@
+{
+	"title": "Gros plan",
+	"summary": "Très près du sujet, seule une mince tranche est nette, et les petits mouvements se voient davantage.",
+	"figures.pods.caption": "Des fruits de monnaie-du-pape. Dans le rectangle de gauche, on voit les fins poils des tiges. Le fruit dans le rectangle de droite est à une autre distance et paraît flou.",
+	"figures.bottles.caption": "Deux flacons semblables sur un comptoir. Le nom se lit facilement sur celui de droite, et il est flou sur celui de gauche. Le bord du comptoir et le mur du fond sont encore plus flous.",
+	"figures.dragonfly.items.0.label": "Version publiée",
+	"figures.dragonfly.items.0.alt": "Une libellule rouge, petite dans le cadre, sur une rambarde en bois gris. Un rectangle autour d’elle marque la partie découpée.",
+	"figures.dragonfly.items.0.note": "Le rectangle contient 9 % de l’image.",
+	"figures.dragonfly.items.1.label": "Recadrée",
+	"figures.dragonfly.items.1.alt": "Seulement la partie située dans le rectangle. La libellule occupe environ la moitié de la largeur, et on voit ses yeux, ses pattes et les nervures de ses ailes.",
+	"figures.dragonfly.items.1.note": "La libellule est plus grande, et les pixels sont les mêmes.",
+	"figures.dragonfly.edit": "une partie a été découpée. La netteté n’a pas été accentuée.",
+	"figures.dragonfly.caption": "Le recadrage agrandit le sujet dans le cadre. Il n’enregistre rien de ce qui manquait à la première photo.",
+	"_source": "bd9a296f7fc1"
+}

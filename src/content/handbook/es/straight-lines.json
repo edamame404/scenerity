@@ -1,0 +1,16 @@
+{
+	"_source": "f59d2dc30a04",
+	"title": "Líneas horizontales, verticales e inclinadas",
+	"summary": "Las líneas horizontales o verticales se juzgan con más exactitud que las inclinadas. En las pruebas, las composiciones inclinadas parecían menos estables y con más movimiento.",
+	"figures.window.caption": "El alféizar, la parte de arriba del marco y los montantes de la ventana se desvían como mucho unos 1,5 grados de la horizontal o de la vertical. Las ranuras de la pared repiten la dirección horizontal.",
+	"figures.tower.caption": "La cámara mira hacia arriba, y casi todas las líneas están inclinadas. La pata ancha de la torre baja hacia la derecha, y los cables finos bajan hacia la izquierda.",
+	"figures.planks.caption": "Los huecos entre las tablas van casi paralelos, con una inclinación de 0,3 grados arriba y de 1,7 abajo. El borde de la pasarela, la línea discontinua, los cruza.",
+	"figures.steps.caption": "El borde de la sombra baja por la escalera en zigzag, con tramos cortos horizontales y verticales. Visto en conjunto, está inclinado.",
+	"figures.turned.items.0.label": "Como se publicó",
+	"figures.turned.items.0.note": "Líneas horizontales y verticales, paralelas a los bordes del encuadre.",
+	"figures.turned.items.1.label": "Girada 45°",
+	"figures.turned.items.1.alt": "La misma ventana girada 45 grados en el sentido de las agujas del reloj y vista más de cerca. El marco de la ventana y las ranuras de la pared van ahora inclinados.",
+	"figures.turned.items.1.note": "Las mismas líneas, todas inclinadas. Queda alrededor del 32 % de la foto publicada.",
+	"figures.turned.edit": "girada 45 grados en el sentido de las agujas del reloj y recortada con el mismo formato.",
+	"figures.turned.caption": "Una ventana en dos direcciones. El estudio sobre los cuadros de Mondrian, más abajo, comparó imágenes de una forma parecida."
+}

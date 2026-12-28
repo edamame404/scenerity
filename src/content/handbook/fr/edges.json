@@ -1,0 +1,22 @@
+{
+	"_source": "57310ea5de30",
+	"title": "Bords de l’image",
+	"summary": "Une chose peut rester entière, être coupée ou toucher tout juste le bord. L’article montre l’effet de chaque cas ; les conseils habituels à ce sujet sont une habitude d’enseignement, et l’on n’a trouvé aucun test.",
+	"figures.gondola.steps.0.label": "De l’espace",
+	"figures.gondola.steps.0.alt": "La nacelle la plus haute d’une grande roue est entière, avec une bande de ciel au-dessus de son toit.",
+	"figures.gondola.steps.0.note": "Le ciel fait tout le tour du haut.",
+	"figures.gondola.steps.1.label": "Contact",
+	"figures.gondola.steps.1.alt": "La même roue. Le toit de la nacelle la plus haute touche tout juste le bord supérieur de l’image.",
+	"figures.gondola.steps.1.note": "Le toit et le bord de la photo se rejoignent en une seule ligne.",
+	"figures.gondola.steps.2.label": "Coupée",
+	"figures.gondola.steps.2.alt": "La même roue. Le bord supérieur de l’image coupe le toit de la nacelle la plus haute, et la roue semble continuer au-dessus.",
+	"figures.gondola.steps.2.note": "Le toit a disparu. Rien ne montre jusqu’où la roue continue vers le haut.",
+	"figures.gondola.edit": "trois recadrages de même taille, déplacés vers le bas étape par étape. Chacun garde 41 % de la photo publiée.",
+	"figures.gondola.caption": "Seule la place du recadrage change. Dans les trois, le bord inférieur coupe la roue.",
+	"figures.gull.items.0.label": "Version publiée",
+	"figures.gull.items.0.note": "Le bord supérieur coupe les deux ailes. Le bec et les pattes sont dans l’image.",
+	"figures.gull.items.1.label": "La photo suivante",
+	"figures.gull.items.1.note": "Le bord droit coupe le bout du bec et une aile. Le bord supérieur coupe l’autre aile.",
+	"figures.gull.caption": "Deux photos prises l’une juste après l’autre. La mouette a continué son vol, et le cadrage a changé aussi : il reste donc moins du panneau sur la seconde. La version publiée est aussi plus claire.",
+	"figures.rings.caption": "La barre entre par le coin en haut à gauche et sort par le côté droit, à peu près à mi-hauteur. Aucune de ses extrémités n’est visible."
+}

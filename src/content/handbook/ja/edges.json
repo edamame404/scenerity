@@ -1,0 +1,22 @@
+{
+	"_source": "57310ea5de30",
+	"title": "画面の端",
+	"summary": "端にあるものは、全体が入るか、切れるか、ちょうど触れるかのどれかです。この記事では、それぞれで写真がどう変わるかを見ていきます。端についてよく聞く助言は教える側の習慣から来たもので、検証した研究は見つかりませんでした。",
+	"figures.gondola.steps.0.label": "空間がある",
+	"figures.gondola.steps.0.alt": "観覧車のいちばん上のゴンドラの全体が写り、屋根の上に帯状の空がある。",
+	"figures.gondola.steps.0.note": "いちばん上のまわりを、空がぐるりと囲んでいます。",
+	"figures.gondola.steps.1.label": "触れている",
+	"figures.gondola.steps.1.alt": "同じ観覧車。いちばん上のゴンドラの屋根が、画面の上端にちょうど触れている。",
+	"figures.gondola.steps.1.note": "屋根と写真の端が、1本の線で出会っています。",
+	"figures.gondola.steps.2.label": "切れている",
+	"figures.gondola.steps.2.alt": "同じ観覧車。いちばん上のゴンドラの屋根が画面の上端で切れ、観覧車がさらに上へ続いているように見える。",
+	"figures.gondola.steps.2.note": "屋根はなくなりました。観覧車がどのくらい上まで続くのかを示すものはありません。",
+	"figures.gondola.edit": "同じ大きさで3通りにトリミングし、位置を少しずつ下げました。どれも掲載写真の41%を残しています。",
+	"figures.gondola.caption": "変わるのは、切り取る位置だけです。3枚とも、観覧車は下の端で切れています。",
+	"figures.gull.items.0.label": "掲載時のまま",
+	"figures.gull.items.0.note": "両方の翼が上の端で切れています。くちばしと足は画面の中にあります。",
+	"figures.gull.items.1.label": "次の1枚",
+	"figures.gull.items.1.note": "くちばしの先と片方の翼が、右の端で切れています。もう片方の翼は、上の端で切れています。",
+	"figures.gull.caption": "続けて撮った2枚です。カモメが飛び進み、写す範囲も変わったので、2枚目では標識の写っている部分が少なくなっています。掲載写真のほうは、明るさも上がっています。",
+	"figures.rings.caption": "棒は左上の角から入り、右の辺の真ん中あたりから出ていきます。どちらの端も見えません。"
+}

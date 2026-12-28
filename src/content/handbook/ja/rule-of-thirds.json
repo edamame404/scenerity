@@ -1,0 +1,23 @@
+{
+	"_source": "966c71fd1a47",
+	"title": "三分割法",
+	"summary": "横2本、縦2本の線で画面を9等分し、被写体を線の上か、線が交わるところに置く方法です。",
+	"figures.swan.steps.0.label": "三分割",
+	"figures.swan.steps.0.alt": "歩道橋のそば、黒い水に浮かぶ白鳥。写真の上に三分割の線が引かれ、左下の交点が白鳥の体の近くにある。",
+	"figures.swan.steps.0.note": "線の位置は、幅と高さの33.3%と66.7%です。",
+	"figures.swan.steps.1.label": "黄金分割",
+	"figures.swan.steps.1.alt": "同じ白鳥に、三分割より少し中央寄りの黄金分割の線を引いたもの。左下の交点は、ここでも白鳥の近くにある。",
+	"figures.swan.steps.1.note": "線の位置は38.2%と61.8%で、少し中央寄りです。",
+	"figures.swan.caption": "どちらの格子でも、左下の交点のあたりに白鳥の体があります。2つの格子のずれは画面の約5%で、白鳥の大きさより小さい幅です。",
+	"figures.leaf.steps.0.label": "掲載時のまま",
+	"figures.leaf.steps.0.alt": "淡い緑色の水に浮かぶ小さなオレンジ色の葉。三分割の右下の交点より、少し下、少し右にある。",
+	"figures.leaf.steps.0.note": "葉は右下の交点の少し外側、掲載写真の幅と高さのどちらでも72%の位置にあります。",
+	"figures.leaf.steps.1.label": "交点の上",
+	"figures.leaf.steps.1.alt": "同じ葉を狭い範囲で切り取り、大きく見せたもの。葉は三分割の右下の交点にぴったり重なっている。",
+	"figures.leaf.steps.1.note": "葉は交点の上にあり、左側の水は右側の約2倍の広さです。",
+	"figures.leaf.steps.2.label": "真ん中",
+	"figures.leaf.steps.2.alt": "同じ大きさで切り取り、同じ葉を真ん中に置いたもの。葉は格子の中央のマスの中にある。",
+	"figures.leaf.steps.2.note": "葉のまわりの水は、どの側も同じ広さです。",
+	"figures.leaf.edit": "同じ写真を同じ大きさで2通りにトリミングしました。どちらも掲載写真の30%を残しています。",
+	"figures.leaf.caption": "1枚の葉を3つの位置に置いた例です。トリミングした2枚の間で変わるのは葉の位置だけで、葉の大きさは同じです。"
+}

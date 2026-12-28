@@ -1,0 +1,21 @@
+{
+	"_source": "4a9201a8db74",
+	"title": "画面用とプリント用の保存",
+	"summary": "ファイルを小さくすると早く開けますが、細部は失われます。画面とプリントでは、必要な大きさ、シャープネス、色が違います。",
+	"figures.size.before.alt": "石の壁の前にあるヤシの葉の一部。緑の細長い葉に沿って細い線が走り、壁には細かい粒状感が見える。",
+	"figures.size.before.label": "元の大きさ",
+	"figures.size.after.alt": "同じ部分を甘くしたもの。葉の中の細い線と壁の粒状感は消え、葉の輪郭は残っている。",
+	"figures.size.after.label": "小さなコピーを拡大",
+	"figures.size.edit": "写真の一部を切り出し、2つ目の版を少しぼかしました。",
+	"figures.size.caption": "横のピクセル数を4分の1にしたコピーを、もう一度拡大した状態をまねたものです。ぼかしの強さは、そのようなコピーに合わせました。輪郭は残り、葉の細い線は消えています。",
+	"figures.weight.items.0.label": "478KB",
+	"figures.weight.items.0.note": "細い輪郭がたくさんあり、粒状感もあります。",
+	"figures.weight.items.1.label": "146KB",
+	"figures.weight.items.1.note": "細部の少ない、広く暗い部分があります。",
+	"figures.weight.caption": "2枚とも大きさは1818×1228ピクセルです。数字は、それぞれの掲載写真から同じソフトで画質80のJPEGを試しに作ったときの、ファイルの大きさです。",
+	"figures.darker.before.label": "掲載時のまま",
+	"figures.darker.after.alt": "同じヤシの葉を、半分の光にしたもの。緑はくすみ、右の茂みは暗がりに沈んでいる。",
+	"figures.darker.after.label": "暗くしたもの",
+	"figures.darker.edit": "写真全体を1段暗くしました。光の量では半分です。",
+	"figures.darker.caption": "画面より暗く仕上がったプリントをまねたものです。違いがどのくらい大きいかは、画面、紙、部屋の明るさによって変わります。"
+}

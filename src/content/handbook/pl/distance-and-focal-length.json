@@ -1,0 +1,22 @@
+{
+	"_source": "37f194faceed",
+	"title": "Odległość i ogniskowa",
+	"summary": "Zoom zmienia to, jaka część sceny mieści się w kadrze. Gdy podchodzisz lub się oddalasz, zmienia się to, jak duże wydają się obok siebie bliskie i dalekie rzeczy.",
+	"figures.views.steps.0.label": "18 mm, pełny kadr z aparatu",
+	"figures.views.steps.0.alt": "Całe zdjęcie. Biały łabędź na zielonej wodzie w lewej dolnej części, wzdłuż górnej krawędzi most i rząd miejskich budynków.",
+	"figures.views.steps.0.note": "Około 66 stopni od boku do boku.",
+	"figures.views.steps.1.label": "28 mm",
+	"figures.views.steps.1.alt": "To samo zdjęcie z ramką zaznaczoną wokół łabędzia, szeroką na około dwie trzecie zdjęcia. Most i budynki są przyciemnione.",
+	"figures.views.steps.1.note": "Zostaje 41% obrazu.",
+	"figures.views.steps.2.label": "35 mm",
+	"figures.views.steps.2.alt": "To samo zdjęcie z mniejszą ramką wokół łabędzia, szeroką na około połowę zdjęcia. Wokół ptaka została tylko woda.",
+	"figures.views.steps.2.note": "Zostaje 26%.",
+	"figures.views.steps.3.label": "55 mm",
+	"figures.views.steps.3.alt": "To samo zdjęcie z małą ramką ciasno wokół łabędzia, szeroką na około jedną trzecią zdjęcia.",
+	"figures.views.steps.3.note": "Zostaje 11%. Około 24 stopni od boku do boku.",
+	"figures.views.caption": "Ramki są obliczone. Pokazują w przybliżeniu, co dłuższy obiektyw objąłby z tego samego miejsca, na tym samym aparacie.",
+	"figures.rooftops.items.0.label": "Bez przybliżenia, pełny kadr z aparatu",
+	"figures.rooftops.items.1.label": "Z przybliżeniem, pełny kadr z aparatu",
+	"figures.rooftops.caption": "Dwa zdjęcia z tego samego miejsca. Ramka pokazuje w przybliżeniu, co obejmuje drugie. Na obu zdjęciach zaznaczony daszek bliskiej lukarny jest trochę mniej niż dwa razy szerszy od zaznaczonej krawędzi wieżyczki za nią. Aparat jest też skierowany w trochę inną stronę, a chmury się przesunęły.",
+	"figures.harbour.caption": "Widok jest tu tak wąski jak w ostatnim kroku z łabędziem powyżej. Łodzie, rząd budynków i ośnieżona góra wyglądają, jakby były ustawione tuż jedno za drugim. Kadr obejmuje wąski wycinek widoku, a szerokie otoczenie, które pokazałoby odległości, zostało poza nim."
+}

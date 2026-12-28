@@ -1,0 +1,20 @@
+{
+	"_source": "dec51f0652aa",
+	"title": "Compensación de exposición",
+	"summary": "Le pides a la cámara una foto más clara o más oscura de la que haría por sí sola. Ella lo paga con alguno de sus otros ajustes.",
+	"figures.villa.items.0.label": "Más 1/3",
+	"figures.villa.items.0.note": "El césped está muy oscuro.",
+	"figures.villa.items.1.label": "Más 2/3",
+	"figures.villa.items.1.note": "La hierba y las hojas se ven con más facilidad.",
+	"figures.villa.caption": "Dos fotos reales, con segundos de diferencia. La segunda recibió unos dos tercios de paso más de luz. La compensación pedía más o menos la mitad de eso. El resto vino probablemente de la propia medición de la cámara. El encuadre se movió un poco, y además la primera foto es menos nítida.",
+	"figures.steps.steps.0.label": "Un paso más oscura",
+	"figures.steps.steps.0.alt": "Una portería de fútbol en un parque en otoño, más oscura. El cielo es de un gris uniforme, y las sombras bajo los árboles son casi negras.",
+	"figures.steps.steps.0.note": "El cielo se vuelve gris, y las sombras pierden detalle.",
+	"figures.steps.steps.1.label": "Como se publicó",
+	"figures.steps.steps.1.alt": "La portería en el parque, como se publicó. El cielo es pálido, y la hierba es de un verde medio.",
+	"figures.steps.steps.2.label": "Un paso más clara",
+	"figures.steps.steps.2.alt": "El mismo parque, más claro. El cielo es de un blanco liso, la hierba es clara, y se ve más en los arbustos oscuros.",
+	"figures.steps.steps.2.note": "Se ve más en los arbustos, y alrededor de una décima parte de la foto es de un blanco casi puro.",
+	"figures.steps.edit": "se redujo a la mitad o se duplicó la luz de la foto terminada.",
+	"figures.steps.caption": "Una imitación de un paso menos y un paso más. En la cámara, esto se haría con otro tiempo, otra abertura u otra ISO, y también podrían cambiar el movimiento, la nitidez o el ruido."
+}

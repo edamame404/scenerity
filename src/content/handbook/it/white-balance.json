@@ -1,0 +1,16 @@
+{
+	"_source": "872a6bdc3be5",
+	"title": "Bilanciamento del bianco",
+	"summary": "La luce di una lampada, quella del sole e quella dell’ombra hanno colori diversi. Il bilanciamento del bianco dice alla fotocamera quale considerare bianca.",
+	"figures.house.steps.0.label": "Come registrata",
+	"figures.house.steps.0.alt": "La parte alta di una casa chiara con un camino, sotto un cielo nuvoloso. Il muro è quasi grigio e il cielo è quasi bianco.",
+	"figures.house.steps.0.note": "Il bilanciamento del bianco salvato dalla fotocamera. Il muro è quasi grigio.",
+	"figures.house.steps.1.label": "Più calda",
+	"figures.house.steps.1.alt": "La stessa casa, più calda. Il muro è beige e il cielo è color crema.",
+	"figures.house.steps.1.note": "Bilanciamento del bianco a 8500 K. Il muro diventa beige e il cielo color crema.",
+	"figures.house.steps.2.label": "Più fredda",
+	"figures.house.steps.2.alt": "La stessa casa, più fredda. Il muro e il cielo sono blu, e i comignoli sono ancora arancioni.",
+	"figures.house.steps.2.note": "Bilanciamento del bianco a 4000 K. Il muro e il cielo diventano blu. I comignoli restano arancioni.",
+	"figures.house.caption": "Un solo file RAW sviluppato tre volte. Cambia soltanto il bilanciamento del bianco, e tutti i colori si spostano insieme, quelli del cielo come quelli del muro. Qui si vedono i colori propri del programma, quindi un JPEG della fotocamera avrebbe un aspetto diverso.",
+	"figures.lamp.caption": "L’arancione riempie questa foto. La sola immagine non dice quanto venga dalla lampadina, dai paralumi, dal soffitto o dal modo in cui la foto è stata elaborata."
+}

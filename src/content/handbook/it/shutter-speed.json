@@ -1,0 +1,22 @@
+{
+	"_source": "81b6b3555bef",
+	"title": "Tempo di scatto e movimento",
+	"summary": "Per quanto tempo la fotocamera raccoglie la luce. Un tempo breve ferma il movimento e lascia entrare meno luce; con un tempo lungo le cose in movimento lasciano scie.",
+	"figures.birds.items.0.alt": "Un gabbiano bianco visto da vicino contro un cielo grigio. L’ala più lontana è una scia morbida in cui non si distinguono le piume, e le zampe rosse hanno i contorni sdoppiati. L’occhio e il becco si distinguono meglio.",
+	"figures.birds.items.0.label": "Tempo più lungo",
+	"figures.birds.items.1.alt": "Un piccione in volo visto da vicino, con tutte e due le ali alzate. Lungo il bordo dell’ala scura si possono contare le singole penne.",
+	"figures.birds.items.1.label": "Tempo più breve",
+	"figures.birds.edit": "piccole parti ritagliate da due foto; luce e colore non sono stati toccati.",
+	"figures.birds.caption": "Il tempo a sinistra è 47 volte più lungo di quello a destra. Nello stesso tempo la punta di un’ala percorre più strada del corpo, quindi viene mossa per prima. Sono due uccelli diversi a distanze diverse, perciò la coppia non mette alla prova soltanto il tempo.",
+	"figures.pond.steps.0.label": "1/20 di secondo",
+	"figures.pond.steps.0.alt": "Uno stagno scuro con un pesce rosso. La luce riflessa sull’acqua in movimento è disegnata come tante linee sottili e separate.",
+	"figures.pond.steps.0.note": "La luce sulle increspature è disegnata come tante linee sottili.",
+	"figures.pond.steps.1.label": "1/13 di secondo",
+	"figures.pond.steps.1.alt": "Lo stesso stagno, un po’ più chiaro. Le linee di luce riflessa sono più larghe e in alcuni punti si uniscono.",
+	"figures.pond.steps.1.note": "Le linee sono più larghe e cominciano a unirsi.",
+	"figures.pond.steps.2.label": "1/4 di secondo",
+	"figures.pond.steps.2.alt": "Lo stesso stagno, molto più chiaro. I riflessi sono diventati veli bianchi con anelli sottili lungo i bordi. A destra le foglie gialle conservano il loro contorno.",
+	"figures.pond.steps.2.note": "I riflessi sono diventati veli bianchi. Le foglie a destra si sono mosse poco e conservano il loro contorno.",
+	"figures.pond.caption": "Uno stagno fotografato tre volte nel giro di sei secondi. È stato cambiato solo il tempo, perciò ogni foto è anche più chiara della precedente. Tra una e l’altra l’acqua, i pesci e l’inquadratura si sono spostati un po’.",
+	"figures.mirror.caption": "La fotocamera viaggia insieme all’auto, quindi la strada e il muro a destra si trasformano in strisce, mentre lo specchietto conserva la sua forma. L’albero lontano a sinistra si è spostato meno nell’inquadratura ed è molto più nitido del muro."
+}

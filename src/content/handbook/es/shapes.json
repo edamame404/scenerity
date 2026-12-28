@@ -1,0 +1,16 @@
+{
+	"_source": "329990540679",
+	"title": "Círculos, rectángulos y otras formas",
+	"summary": "Un círculo visto en ángulo se convierte en un óvalo, y las esquinas de un rectángulo se vuelven desiguales. En muchas pruebas las formas redondeadas gustaron algo más que las angulosas, aunque no siempre.",
+	"figures.round.items.0.label": "Visto desde arriba",
+	"figures.round.items.0.alt": "Un plato blanco con ostras y limón en una bandeja, visto desde arriba, con una cesta de pan y cuencos pequeños alrededor. La línea dibujada a lo largo del borde es casi un círculo.",
+	"figures.round.items.0.note": "El borde es más o menos igual de alto que de ancho.",
+	"figures.round.items.1.label": "Visto en ángulo",
+	"figures.round.items.1.alt": "El mismo plato desde un ángulo bajo, con una ventana detrás. La línea dibujada a lo largo del borde es un óvalo, más ancho que alto.",
+	"figures.round.items.1.note": "La altura del borde es de unos tres quintos de su anchura.",
+	"figures.round.caption": "Un mismo plato en dos fotos. La segunda, además, es vertical e incluye la ventana, y en ella el plato se ve más oscuro.",
+	"figures.lilies.caption": "La altura de la hoja marcada de delante es algo más de la mitad de su anchura. La de la hoja marcada que está mucho más atrás es alrededor de un tercio de su anchura, porque la cámara la ve desde un ángulo más bajo.",
+	"figures.building.caption": "Los huecos como el de arriba suelen construirse con ángulos rectos. Desde abajo y desde un lado, su contorno tiene esquinas de unos 99, 86, 91 y 84 grados. La torre redonda que hay debajo es un cilindro, con dos lados rectos y la parte de arriba curva.",
+	"figures.barrier.caption": "La cara azul de esta barrera de aparcamiento tiene ocho esquinas, como un rectángulo con las puntas cortadas. También se ve el lateral de la caja, así que se percibe como un cuerpo con volumen.",
+	"figures.chimneys.caption": "Las bolas se ven redondas aunque la cámara está más abajo. Las chimeneas se estrechan hacia arriba como conos, pero tienen lados planos que se juntan en aristas, así que se parecen más a pirámides."
+}

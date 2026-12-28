@@ -1,0 +1,23 @@
+{
+	"_source": "5adfaab377c3",
+	"title": "Co oko znajduje najpierw",
+	"summary": "Zdjęcie może być o jednej rzeczy albo o kilku. Twarze, tekst i silny kontrast zwykle przyciągają wzrok, niezależnie od tego, czy są głównym motywem.",
+	"figures.sign.before.label": "Jak na stronie",
+	"figures.sign.before.alt": "Mewa na żółtym szyldzie z napisem „Genève Pâquis” pod zachmurzonym niebem. Jedna ramka otacza napis, a druga mewę.",
+	"figures.sign.after.label": "Rozmyte",
+	"figures.sign.after.alt": "To samo zdjęcie, mocno rozmyte. Szyld to ciemnożółta bryła na tle bladego nieba, mewa to mała szara plama, a liter nie da się odczytać.",
+	"figures.sign.edit": "całe zdjęcie rozmyto w równym stopniu.",
+	"figures.sign.caption": "Ramki zaznaczają napis i mewę, czyli dwa rodzaje rzeczy, na które ludzie w badaniach często patrzyli. Ustawiono je ręcznie, a ruchu oczu na tym zdjęciu nikt nie mierzył. W wersji rozmytej zostają tylko duże różnice światła i koloru, podobnie jak przy zmrużonych oczach.",
+	"figures.swan.steps.0.label": "Oba motywy",
+	"figures.swan.steps.0.alt": "Biały łabędź stoi w płytkiej wodzie w dolnej połowie kadru. Nad nim na betonowym molu namalowano czerwony znak zakazu palenia.",
+	"figures.swan.steps.0.note": "Opublikowane zdjęcie, na którym są dwie rzeczy do oglądania: łabędź i znak.",
+	"figures.swan.steps.1.label": "Łabędź",
+	"figures.swan.steps.1.alt": "Tylko łabędź, woda i dolna część mola. Czerwony znak jest poza kadrem.",
+	"figures.swan.steps.1.note": "Znak zniknął, a z nim związek między łabędziem a znakiem.",
+	"figures.swan.steps.2.label": "Znak",
+	"figures.swan.steps.2.alt": "Tylko molo z czerwonym znakiem na ścianie i drugim, spłaszczonym, na wierzchu. Łabędź jest poza kadrem.",
+	"figures.swan.steps.2.note": "Drugi czerwony znak, na wierzchu mola, łatwiej tu zauważyć.",
+	"figures.swan.edit": "dwa przycięte kadry z tego samego zdjęcia. Każdy zachowuje jedną czwartą opublikowanego zdjęcia.",
+	"figures.swan.caption": "Jedno zdjęcie z dwoma motywami i każdy z nich osobno. W pełnym kadrze łabędź jest najjaśniejszą z dużych rzeczy, a znak największą z czerwonych.",
+	"figures.street.caption": "Linia otacza pas nieba nad skuterem, który sięga górnej krawędzi. W skali od 0 (czerń) do 100 (biel) niebo ma około 96, a przód skutera trochę poniżej 60."
+}

@@ -1,0 +1,49 @@
+## Was das ist
+
+Wenn Sie den Auslöser halb herunterdrücken, misst die Kamera, wie weit das Motiv entfernt ist, und stellt das Objektiv darauf ein. Der Fokusmodus legt fest, was danach geschieht.
+
+- **Einmal fokussieren.** Die Kamera stellt scharf und hält diese Entfernung, solange der Auslöser halb gedrückt bleibt. Der übliche Name ist AF-S (Einzel-AF), Canon nennt es One-Shot.
+- **Weiter nachführen.** Die Kamera stellt immer wieder neu scharf, wenn sich die Entfernung ändert. Das ist AF-C (kontinuierlicher AF), bei Canon Servo.
+- **Die Kamera entscheiden lassen.** Sie beginnt mit dem ersten Modus und wechselt zum zweiten, wenn sich etwas bewegt (AF-A, AI Focus). Nicht jede Kamera hat das.
+
+[[still]]
+
+## Was sich ändert, wenn man ihn verändert
+
+**Einmal fokussieren** erlaubt es, scharf zu stellen, den Auslöser zu halten und den Bildausschnitt zu verschieben, bevor Sie das Foto machen. Kommen Sie oder das Motiv in diesem Moment näher oder entfernen sich, bleibt der Fokus auf der alten Entfernung.
+
+**Nachführen** folgt einer Änderung der Entfernung. Es gibt keinen festen Punkt, der gehalten wird. Verschieben Sie den Bildausschnitt, kann der Fokus also auf etwas anderes springen. Von Bild zu Bild kann die Schärfe ein wenig schwanken.
+
+Auch die Richtung zählt. Wer quer durchs Bild geht, bleibt fast in derselben Entfernung. Wer auf Sie zukommt, nicht.
+
+[[runner]]
+
+## Zwei weitere Einstellungen
+
+**Erst Fokus oder erst Foto (Priorität).** Hat der Fokus Vorrang, wartet die Kamera, bis sie so weit ist, und ein Moment kann vorübergehen. Hat das Auslösen Vorrang, gibt jeder Druck ein Foto, und manche davon können unscharf sein. Bei vielen Kameras lässt sich das für jeden Modus einstellen.
+
+**Bleiben oder wechseln (Empfindlichkeit der Motivverfolgung).** Schiebt sich etwas vor das Motiv, kann die Kamera abwarten oder auf das Neue springen. Abwarten hilft bei Zweigen und Passanten. Springen hilft, wenn Sie das Motiv wechseln möchten. Die Zahlen bedeuten Verschiedenes: 5 ist bei einer Sony A7 IV die schnellste Reaktion und bei einer Nikon Z6III die langsamste.
+
+## Fokus auf einer eigenen Taste
+
+Bei vielen Kameras kann eine Taste auf der Rückseite den Fokus starten, sodass der Auslöser nur noch das Foto macht (Back-Button-Fokus). Halten Sie die Taste gedrückt, um nachzuführen, und lassen Sie sie los, um die Entfernung beizubehalten. Daran muss man sich gewöhnen, und wenn Sie die Taste vergessen, wird nichts scharf gestellt.
+
+## Was das kostet
+
+- Beim einmaligen Fokussieren gehen Motive verloren, die sich danach noch bewegen.
+- Beim Nachführen wird keine Entfernung für Sie gehalten, während Sie den Bildausschnitt verschieben.
+- Beides kann bei dunklen, glänzenden oder kontrastarmen Dingen versagen, hinter Glas und bei Mustern, die sich wiederholen.
+
+[[glass]]
+
+Ein verfehlter Fokus lässt sich nachträglich nicht verschieben. Schärfen macht Kanten kräftiger und bringt keine Einzelheiten zurück, die nie aufgezeichnet wurden.
+
+## Was darüber bekannt ist
+
+Die Beschreibungen hier stammen aus den Handbüchern der Hersteller, in denen steht, wofür jeder Modus gedacht ist. Es wurde keine unabhängige Studie gefunden, die vergleicht, wie oft die beiden Modi bei bewegten Motiven danebenliegen. Ein Fotograf testete eine Nikon Z8 an einer unbewegten Testtafel, mit etwa zehn Fotos je Modus, und sah zwischen einmaligem Fokussieren und Nachführen kaum einen Unterschied in der Schärfe. Das Ergebnis hängt von der Kamera, dem Objektiv, dem Licht und der Geschwindigkeit des Motivs ab.
+
+## Zum Ausprobieren
+
+- Bitten Sie jemanden, auf Sie zuzugehen. Machen Sie mit jedem Modus zehn Fotos und zählen Sie die, auf denen die Augen scharf sind.
+- Fokussieren Sie einmal auf eine Tasse, halten Sie den Auslöser halb gedrückt und gehen Sie einen Schritt zurück. Schauen Sie sich die Tasse auf dem Foto an.
+- Benutzen Sie auf einem Spaziergang nur die Taste auf der Rückseite. Suchen Sie danach die Fotos, bei denen Sie sie vergessen haben.

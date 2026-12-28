@@ -1,0 +1,20 @@
+{
+	"_source": "4c386b6b1d65",
+	"title": "Flash",
+	"summary": "O flash é um clarão muito curto que vem da câmera ou do lado dela. Ele ilumina com força o que está perto e quase não chega ao que está longe.",
+	"figures.reach.alt": "Flores de cerejeira rosa-claras iluminadas por flash à noite. Há três retângulos desenhados na metade esquerda: o mais baixo sobre flores claras na frente, o mais alto sobre flores mais apagadas atrás e um pequeno, logo abaixo deste, sobre um vão preto.",
+	"figures.reach.caption": "Flores iluminadas por flash. Em uma escala de 0 (preto) a 100 (branco), as flores do retângulo mais baixo têm luminosidade mediana de cerca de 88: metade do retângulo é mais clara que isso, metade é mais escura. As flores do retângulo mais alto, que parecem estar mais atrás, têm cerca de 43, e o vão abaixo delas, cerca de 2. As distâncias não são conhecidas.",
+	"figures.power.steps.0.label": "Como no site",
+	"figures.power.steps.0.alt": "As flores como no site. As da frente são rosa-claras, com pétalas visíveis, e as de trás são mais escuras.",
+	"figures.power.steps.1.label": "Metade da luz",
+	"figures.power.steps.1.alt": "As mesmas flores, mais escuras. As da frente são de um rosa acinzentado, e as dos cantos somem no escuro.",
+	"figures.power.steps.1.note": "Como um ponto a menos de potência do flash, por exemplo 1/8 em vez de 1/4.",
+	"figures.power.steps.2.label": "O dobro da luz",
+	"figures.power.steps.2.alt": "As mesmas flores, mais claras. Muitas das flores da frente são manchas brancas sem pétalas, e atrás delas aparecem mais flores.",
+	"figures.power.steps.2.note": "As flores de trás aparecem mais, e muitas da frente ficam brancas e perdem as pétalas.",
+	"figures.power.edit": "a imagem inteira foi escurecida ou clareada em um ponto.",
+	"figures.power.caption": "Uma imitação da potência do flash. Ela muda a imagem pronta por igual, e isso só se aproxima de uma mudança de potência porque quase toda a luz aqui parece vir do flash.",
+	"figures.daylight.items.0.label": "De dia",
+	"figures.daylight.items.1.label": "Flash à noite",
+	"figures.daylight.caption": "Flores cor-de-rosa em duas fotos. De dia, a parede atrás dos galhos também está iluminada. À noite, o flash ilumina os galhos, e os vãos entre eles continuam pretos."
+}

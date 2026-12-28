@@ -1,0 +1,15 @@
+{
+	"_source": "b2c59b8f71d5",
+	"title": "Kilka ujęć w jednym zdjęciu",
+	"summary": "Niektóre tryby łączą kilka ujęć: żeby pokazać razem jasne i ciemne części, fotografować nocą, uzyskać więcej szczegółów albo nałożyć obrazy na siebie. Rzeczy, które poruszą się między ujęciami, mogą zostawić ślady.",
+	"figures.double.alt": "Aparat na otwartej książce, dwa ujęcia na jednej klatce czarno-białej kliszy. Przerywana pionowa linia, trochę na prawo od środka, zaznacza krawędź. Na prawo od niej przez stronę prześwitują fałdy tkaniny, a drugi widok książki leży bokiem.",
+	"figures.double.caption": "Ekspozycja wielokrotna na kliszy, tu z dwóch ujęć. Przerywana linia biegnie wzdłuż krawędzi widocznej na zdjęciu. Na lewo od niej widać jedno ujęcie. Na prawo dwa nakładają się na siebie, więc fałdy tkaniny przechodzą przez stronę i ilustrację na niej.",
+	"figures.window.steps.0.label": "Ciemniej",
+	"figures.window.steps.0.alt": "Okno widziane z ciemnego pokoju, wersja przyciemniona. Niebo jest równomiernie szare, ze słabo widoczną chmurą, a ściana wokół okna prawie czarna.",
+	"figures.window.steps.1.label": "Jak na stronie",
+	"figures.window.steps.1.alt": "To samo okno jak na stronie. Drzewa i dom na zewnątrz są wyraźne, niebo bardzo jasne, a ściana wewnątrz bardzo ciemna.",
+	"figures.window.steps.2.label": "Jaśniej",
+	"figures.window.steps.2.alt": "To samo okno, wersja rozjaśniona. Widać chropowatą ścianę obok niego, a niebo i ściana domu na zewnątrz stały się czysto białe.",
+	"figures.window.edit": "całe zdjęcie przyciemniono o 2 stopnie i rozjaśniono o 2,5 stopnia.",
+	"figures.window.caption": "Imitacja osobnych ujęć, które robi tryb HDR. Obie edycje pochodzą z jednego zdjęcia, więc nie ma w nich szczegółów, których na nim nie było. Każde prawdziwe ujęcie zapisałoby nowe światło."
+}

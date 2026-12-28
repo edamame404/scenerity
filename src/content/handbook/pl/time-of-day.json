@@ -1,0 +1,16 @@
+{
+	"_source": "036f86b10da6",
+	"title": "Światło w ciągu dnia i nocy",
+	"summary": "Niskie słońce daje długie cienie i cieplejszy kolor, chmury wyrównują światło, a nocą jego rolę przejmują lampy. Złota godzina nie ma jednej definicji.",
+	"figures.shadows.items.0.label": "Dłuższy cień",
+	"figures.shadows.items.0.note": "Cień kieliszka biegnie w dół stołu i wychodzi poza kadr.",
+	"figures.shadows.items.1.label": "Krótszy cień",
+	"figures.shadows.items.1.note": "Cień psa, po prawej, kończy się w kadrze. Ciemny kształt po lewej pochodzi od czegoś spoza zdjęcia.",
+	"figures.shadows.caption": "Im niżej znajduje się światło, tym dłuższy cień tej samej rzeczy. Dla żadnego z tych zdjęć nie jest znana pora dnia.",
+	"figures.columns.items.0.label": "Blade niebo",
+	"figures.columns.items.0.note": "Niebo jest prawie białe, a kolumny odcinają się od niego jako ciemniejszy kształt.",
+	"figures.columns.items.1.label": "Niebieskie niebo",
+	"figures.columns.items.1.note": "Niebo ma własny kolor, a słońce na kamieniu oddziela jego jasne części od ciemnych.",
+	"figures.columns.caption": "Te same trzy kolumny z dwóch miejsc i przy dwóch rodzajach nieba.",
+	"figures.lamps.caption": "Nocą to lampy decydują o tym, co widać. Drzwi i trójkąt nad nimi (fronton) są jasne, gałęzie rysują się jako ciemne linie, a reszta budynku tonie w ciemności."
+}

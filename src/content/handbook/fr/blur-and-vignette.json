@@ -1,0 +1,18 @@
+{
+	"title": "Flou ajouté et coins plus sombres",
+	"summary": "Du flou ou des coins plus sombres rendent plus calme ce qui entoure le sujet. Le flou ajouté suit une distance estimée : les bords peuvent donc paraître découpés.",
+	"figures.mask.before.label": "Version publiée",
+	"figures.mask.after.label": "Tout est flou",
+	"figures.mask.after.alt": "La même photo où tout est flou : la jetée, le panneau rouge, l’eau et le cygne. Un contour approximatif est tracé autour du corps, du cou et de la tête du cygne. Ses pattes sont en dehors du contour.",
+	"figures.mask.edit": "toute la photo a été rendue floue, partout de la même façon.",
+	"figures.mask.caption": "Les deux couches qui servent à ajouter un flou d’arrière-plan, montrées séparément. Un logiciel prend l’intérieur d’un contour dans la version nette et le reste dans une version floue. Ce contour approximatif laisse les pattes dehors : elles deviendraient donc floues.",
+	"figures.lens.caption": "Un flou produit par un objectif. La rambarde est nette près de la libellule et devient plus floue vers l’avant : le flou change donc avec la distance le long d’un même objet. Un flou ajouté doit estimer chacune de ces distances.",
+	"figures.corners.items.0.label": "Version publiée",
+	"figures.corners.items.0.note": "Luminosité sur 100 : 49 et 41 dans les coins du haut, 64 au milieu du bord supérieur.",
+	"figures.corners.items.1.label": "Bords coupés",
+	"figures.corners.items.1.alt": "La partie centrale encadrée de la photo. Les coins supérieurs du ciel restent plus sombres que son milieu, mais l’écart est plus faible.",
+	"figures.corners.items.1.note": "Les coins du haut sont maintenant à 57 et 50, le milieu du bord supérieur à 65.",
+	"figures.corners.edit": "les bords ont été coupés, et rien d’autre n’a été modifié.",
+	"figures.corners.caption": "Un ciel plus sombre dans les coins. La photo ne dit pas si cela vient du ciel, de l’objectif ou d’un travail fait plus tard. Couper les bords enlève aussi la partie la plus sombre.",
+	"_source": "caede901f156"
+}

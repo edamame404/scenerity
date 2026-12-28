@@ -1,0 +1,18 @@
+{
+	"_source": "caede901f156",
+	"title": "Sfocatura aggiunta e angoli più scuri",
+	"summary": "La sfocatura o gli angoli più scuri rendono più tranquilla la zona intorno al soggetto. La sfocatura aggiunta segue una distanza stimata, quindi i contorni possono sembrare ritagliati.",
+	"figures.mask.before.label": "Come sul sito",
+	"figures.mask.after.label": "Tutta sfocata",
+	"figures.mask.after.alt": "La stessa foto con tutto sfocato: il molo, il segnale rosso, l’acqua e il cigno. Un contorno approssimativo è disegnato intorno al corpo, al collo e alla testa del cigno. Le zampe restano fuori dal contorno.",
+	"figures.mask.edit": "tutta la foto è stata sfocata in modo uguale.",
+	"figures.mask.caption": "I due livelli che stanno dietro a una sfocatura aggiunta dello sfondo, mostrati separati. Un programma prende l’interno di un contorno dalla versione nitida e il resto da una sfocata. Questo contorno approssimativo lascia fuori le zampe, che quindi verrebbero sfocate.",
+	"figures.lens.caption": "Sfocatura creata da un obiettivo. La ringhiera è nitida vicino alla libellula e diventa più sfocata verso chi guarda, quindi la sfocatura cambia con la distanza lungo uno stesso oggetto. Una sfocatura aggiunta deve stimare ognuna di quelle distanze.",
+	"figures.corners.items.0.label": "Come sul sito",
+	"figures.corners.items.0.note": "Chiarezza su una scala fino a 100: 49 e 41 negli angoli in alto, 64 al centro del bordo superiore.",
+	"figures.corners.items.1.label": "Bordi tagliati",
+	"figures.corners.items.1.alt": "La parte centrale segnata della foto. Gli angoli alti del cielo sono ancora più scuri del suo centro, e la differenza è minore.",
+	"figures.corners.items.1.note": "Gli angoli in alto ora sono a 57 e 50, il centro del bordo superiore a 65.",
+	"figures.corners.edit": "sono stati tagliati i bordi, e non è stato cambiato nient’altro.",
+	"figures.corners.caption": "Un cielo più scuro negli angoli. La foto non dice se a renderlo così siano stati il cielo, l’obiettivo o un intervento successivo. Tagliare i bordi elimina anche la parte più scura."
+}

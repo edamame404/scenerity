@@ -1,0 +1,23 @@
+{
+	"_source": "e9039890e713",
+	"title": "色の組み合わせ",
+	"summary": "1つの色でできた写真、隣どうしの色が並ぶ写真、離れた色がぶつかる写真があります。この記事では、それを色の輪（色相環）で読み取る方法と、調和について研究の結果が分かれているところを紹介します。",
+	"figures.close.items.0.label": "1つの色",
+	"figures.close.items.0.note": "色のある部分の9割が、色相環の約7度の範囲に収まっています。",
+	"figures.close.items.1.label": "隣どうしの色",
+	"figures.close.items.1.note": "赤、オレンジ、黄です。色のある部分の9割が、約34度の範囲に収まっています。",
+	"figures.close.caption": "色相環の狭い範囲と、それより広い範囲の例です。角度は、掲載写真を画面表示の色相環で測り、四捨五入しました。",
+	"figures.three.alt": "青空の下、ピンクの花と緑のとがった葉に囲まれた淡い色の石像。3つの点に印がある。左下のピンクの花、石像の上に伸びる葉、右の空。",
+	"figures.three.caption": "ピンク、緑、青です。印を付けた点の色は、およそ344度、135度、204度にあります。緑と青の間は、どちらかとピンクの間よりも近くなっています。厳密な3色の配色なら、間隔はどれも120度です。",
+	"figures.strength.steps.0.label": "掲載時のまま",
+	"figures.strength.steps.0.alt": "灰色の空の下、緑の網の前に垂れる暗い赤のロープ。",
+	"figures.strength.steps.0.note": "緑を背にした赤です。網の上を通るロープを、目で簡単にたどれます。",
+	"figures.strength.steps.1.label": "色の強さ半分",
+	"figures.strength.steps.1.alt": "同じ景色で、色の強さを半分にしたもの。ロープは茶色がかった赤、網は灰色がかった緑。",
+	"figures.strength.steps.1.note": "同じ2つの色が、どちらも灰色に近づいています。",
+	"figures.strength.steps.2.label": "色なし",
+	"figures.strength.steps.2.alt": "同じ景色をグレーだけで表したもの。ロープは暗いグレーで、上のほうでは一部が暗い網に紛れている。",
+	"figures.strength.steps.2.note": "網の淡い部分では、ロープははっきり見えます。上端の近くでは、暗い網目に紛れます。",
+	"figures.strength.edit": "色の強さだけを、半分に、次にゼロに下げました。",
+	"figures.strength.caption": "赤と緑を、3通りの色の強さで並べました。明るさはそのままです。"
+}

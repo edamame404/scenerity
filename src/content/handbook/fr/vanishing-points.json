@@ -1,0 +1,18 @@
+{
+	"title": "Perspective et points de fuite",
+	"summary": "Des lignes parallèles dans la scène semblent se rejoindre au loin. Le point de rencontre peut être dans l’image ou en dehors.",
+	"figures.street.caption": "Quatre lignes suivent des bords de toit, un appui de fenêtre et une rangée de pierres des deux côtés de la rue. Elles se rejoignent sur la partie basse du Colisée, à 87 % de la hauteur de l’image en partant du haut.",
+	"figures.courtyard.caption": "Les bords des murs de gauche et de droite se rejoignent en un point sous la dernière arche à droite. Les lignes en pointillé suivent le mur du fond. Elles se rapprochent si lentement qu’elles se rejoindraient à gauche de la photo, à une distance d’environ trois fois la largeur de l’image.",
+	"figures.roofs.items.0.label": "Appareil tourné vers la gauche",
+	"figures.roofs.items.0.alt": "De vieux toits vus de haut, avec le long toit d’une église à gauche. Deux lignes, le long de la gouttière de l’église et de celle de la maison de l’autre côté de la ruelle, se rejoignent à droite du milieu, sur un immeuble lointain.",
+	"figures.roofs.items.0.note": "Le point est à 59 % de la largeur.",
+	"figures.roofs.items.1.label": "Appareil tourné vers la droite",
+	"figures.roofs.items.1.alt": "Les mêmes toits, avec moins de l’église et plus de la ville à droite. Les deux mêmes lignes se rejoignent sur le même immeuble lointain, maintenant à gauche du milieu.",
+	"figures.roofs.items.1.note": "Le point est à 36 % de la largeur.",
+	"figures.roofs.caption": "Deux photos prises presque du même endroit, à la même focale. Les lignes suivent les gouttières des deux côtés d’une ruelle et se rejoignent sur le même bâtiment lointain. Pour la seconde photo, l’appareil est aussi dirigé un peu plus bas : le point s’y trouve donc plus haut. Elle est aussi légèrement plus sombre.",
+	"figures.tower.caption": "L’appareil est dirigé fortement vers le bas, depuis une plateforme en hauteur. Sept lignes suivent les barreaux verticaux qui l’entourent. Prolongées, elles se rejoindraient près du milieu de la largeur, sous la photo, à une distance d’environ 40 % de sa hauteur.",
+	"figures.windows.alt": "Un coin agrandi de la cour, avec deux fenêtres en arc, en brique, entourées chacune d’un rectangle. Le rectangle sur le mur de gauche est haut et étroit, celui sur le mur du fond est plus bas et plus large.",
+	"figures.windows.edit": "une petite partie de la photo de la cour, recadrée.",
+	"figures.windows.caption": "Deux fenêtres de dessin semblable. Celle de gauche est sur le mur qui s’éloigne de l’appareil. Sur la photo, elle est plus haute que l’autre et pourtant plus étroite. Leurs vraies dimensions n’ont pas été mesurées.",
+	"_source": "911400084a61"
+}

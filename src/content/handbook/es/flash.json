@@ -1,0 +1,20 @@
+{
+	"_source": "4c386b6b1d65",
+	"title": "Flash",
+	"summary": "Un flash es un destello de luz muy corto que sale de la cámara o de un lado de ella. Ilumina mucho las cosas cercanas y apenas llega a las lejanas.",
+	"figures.reach.alt": "Flores de cerezo de color rosa pálido iluminadas con flash de noche. En la mitad izquierda hay tres recuadros dibujados: el más bajo, sobre flores claras de delante; el más alto, sobre flores más apagadas de detrás, y uno pequeño justo debajo de este, sobre un hueco negro.",
+	"figures.reach.caption": "Flores iluminadas con flash. En una escala de 0 (negro) a 100 (blanco), las flores del recuadro más bajo tienen una claridad central de alrededor de 88: la mitad del recuadro es más clara y la otra mitad, más oscura. Las flores del recuadro más alto, que parecen estar más atrás, tienen alrededor de 43, y el hueco de debajo, alrededor de 2. Las distancias no se conocen.",
+	"figures.power.steps.0.label": "Como se publicó",
+	"figures.power.steps.0.alt": "Las flores como se publicaron. Las de delante son de color rosa pálido y se les ven los pétalos; las de detrás son más oscuras.",
+	"figures.power.steps.1.label": "La mitad de luz",
+	"figures.power.steps.1.alt": "Las mismas flores, más oscuras. Las de delante son de un rosa grisáceo, y las de las esquinas se pierden en la oscuridad.",
+	"figures.power.steps.1.note": "Como un paso menos de potencia del flash, por ejemplo 1/8 en lugar de 1/4.",
+	"figures.power.steps.2.label": "El doble de luz",
+	"figures.power.steps.2.alt": "Las mismas flores, más claras. Muchas de las de delante son manchas blancas sin pétalos, y detrás se ven más flores.",
+	"figures.power.steps.2.note": "Las flores de detrás se hacen visibles, y muchas de las de delante se vuelven blancas y pierden los pétalos.",
+	"figures.power.edit": "toda la imagen se hizo un paso más oscura o un paso más clara.",
+	"figures.power.caption": "Una imitación de la potencia del flash. Cambia por igual toda la imagen terminada, y eso se parece a un cambio de potencia solo porque aquí casi toda la luz parece venir del flash.",
+	"figures.daylight.items.0.label": "De día",
+	"figures.daylight.items.1.label": "Flash de noche",
+	"figures.daylight.caption": "Flores rosas en dos fotos. De día también está iluminada la pared que hay detrás de las ramas. De noche el flash ilumina las ramas, y los huecos entre ellas quedan negros."
+}

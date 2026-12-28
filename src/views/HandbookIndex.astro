@@ -4,9 +4,9 @@ import Tile from '../components/Tile.astro';
 import '../styles/handbook.css';
 import { langOf } from '../i18n';
 import { HANDBOOK_LANGS, handbookHref } from '../lib/handbook-langs';
-import { handbook, hbLang, hbWords, picture } from '../lib/handbook';
-const page = langOf(Astro.url.pathname), lang = hbLang(page), W = hbWords(page);
-const chapters = await handbook();
+import { handbook, hbWords, picture } from '../lib/handbook';
+const lang = langOf(Astro.url.pathname), W = hbWords(lang);
+const chapters = await handbook(lang);
 ---
 <Base title={W.title} description={W.desc} shadows={['fl']} langs={HANDBOOK_LANGS}>
 	<div class="wrap">
@@ -21,7 +21,7 @@ const chapters = await handbook();
 				<div class="grid">
 					{c.articles.map(({ slug, kind, entry }) => {
 						const cover = picture(entry.data.cover).photo, [album, file] = cover.startsWith('shot:') ? ['handbook/shots', cover.slice(5)] : cover.split('/');
-						return <Tile href={handbookHref(page, slug)} series={album} file={file} plain tag={W.kinds[kind]} title={entry.data.title[lang]} text={entry.data.summary[lang]} />;
+						return <Tile href={handbookHref(lang, slug)} series={album} file={file} plain tag={W.kinds[kind]} title={entry.data.title[lang]} text={entry.data.summary[lang]} />;
 					})}
 				</div>
 			</section>

@@ -1,0 +1,17 @@
+{
+	"_source": "40e8a3460736",
+	"title": "Cielo chiaro, terreno scuro: la gamma dinamica",
+	"summary": "In una scena la differenza tra chiaro e scuro può essere più grande di quella che una foto riesce a contenere. Le fotocamere offrono diversi modi per conservare tutti e due gli estremi, ciascuno con il suo costo.",
+	"figures.window.alt": "Una finestra vista da una stanza buia, in bianco e nero. Un segno si trova sul cielo chiaro nel vetro in alto a destra, l’altro sulla parete scura a destra della finestra.",
+	"figures.window.caption": "Una valle luminosa e una stanza buia. Intorno ai due segni, il cielo di questa immagine è circa 76 volte più chiaro della parete, poco più di 6 stop. La misura è stata fatta sulla foto pubblicata. Quanto fosse grande la differenza nella stanza non si sa.",
+	"figures.ends.items.0.label": "Meno esposizione",
+	"figures.ends.items.0.note": "Le nuvole conservano la loro forma, e i tetti sono scuri. Nessuna zona è quasi bianca.",
+	"figures.ends.items.1.label": "Più esposizione",
+	"figures.ends.items.1.note": "I tetti sono pallidi, e la maggior parte delle nuvole è sparita. Circa il 22 per cento dell’immagine è quasi bianco.",
+	"figures.ends.caption": "Due esposizioni reali degli stessi tetti, scattate a quasi tre minuti di distanza. In base alle impostazioni registrate, la seconda è più chiara di circa 2 stop. Il tempo, il diaframma e l’ISO sono tutti diversi, la seconda veduta è un po’ più ravvicinata e non è nitida. Quasi bianco vuol dire 250 o più in ogni colore, sulla scala da 0 a 255 usata dai file di immagine.",
+	"figures.squeezed.before.label": "Come sul sito",
+	"figures.squeezed.after.label": "Compressa",
+	"figures.squeezed.after.alt": "La stessa veduta con le parti chiare e scure più vicine tra loro. Le zone nere sono grigio scuro, il cielo è di un grigio più uniforme, e la villa risalta meno.",
+	"figures.squeezed.edit": "le differenze di chiarezza sono state ridotte a poco più della metà, intorno al grigio medio.",
+	"figures.squeezed.caption": "Un’imitazione di una gamma ampia che viene compressa. Nessuna zona è più nera o bianca, e la luce del sole sembra più debole. Una modalità della fotocamera o una vera unione di più scatti darebbe un risultato diverso."
+}

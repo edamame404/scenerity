@@ -1,0 +1,15 @@
+{
+	"_source": "48acce1eedfe",
+	"title": "RAW, JPEG y HEIF",
+	"summary": "Un archivo RAW conserva más datos y hay que revelarlo. Un JPEG está listo enseguida y deja menos margen para los cambios.",
+	"figures.two-files.steps.0.label": "JPEG de la cámara",
+	"figures.two-files.steps.0.alt": "Una villa iluminada por el sol junto a un lago, bajo nubes grises y densas. Los colores son apagados y cálidos, y el césped, el camino y el árbol de la izquierda son casi negros.",
+	"figures.two-files.steps.1.label": "JPEG aclarado",
+	"figures.two-files.steps.1.alt": "El JPEG aclarado. El césped y el camino se ven en colores apagados, y casi toda la parte alta del cielo es de un blanco liso.",
+	"figures.two-files.steps.2.label": "RAW revelado",
+	"figures.two-files.steps.2.alt": "El archivo RAW de la misma foto. Las nubes son de un gris azulado y la hierba es de un verde más intenso, pero el césped, el camino y el árbol vuelven a ser muy oscuros.",
+	"figures.two-files.steps.3.label": "RAW aclarado",
+	"figures.two-files.steps.3.alt": "El archivo RAW revelado más claro. La hierba es de un verde vivo, las ramas del árbol se distinguen bien y arriba todavía se ven nubes pálidas.",
+	"figures.two-files.edit": "el JPEG se aclaró dos pasos, cuatro veces más luz.",
+	"figures.two-files.caption": "Una sola foto, guardada por la cámara en dos archivos. Los colores son distintos porque los ajustes de color de la propia cámara están mezclados con el JPEG, y el programa que reveló el RAW no los aplicó. Las dos versiones aclaradas se ajustaron dos pasos más claras. El JPEG recibió exactamente eso, y alrededor de una quinta parte se volvió de un blanco liso. El programa del RAW hace más cosas por su cuenta. En esa versión, el césped y el camino salieron unos 2,6 pasos más claros, y las partes más claras se suavizaron. Así que las diferencias en el suelo y en el cielo no se deben solo a los archivos."
+}

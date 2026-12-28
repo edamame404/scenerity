@@ -1,0 +1,23 @@
+{
+	"_source": "2f3c751b2b86",
+	"title": "Histograma y pérdida de detalle",
+	"summary": "Un pequeño gráfico de cuántos puntos oscuros, medios y claros tiene una foto. Puede mostrar cuándo las zonas muy claras o muy oscuras han perdido el detalle.",
+	"figures.tree.steps.0.label": "Como se publicó",
+	"figures.tree.steps.0.alt": "Un árbol oscuro sobre un césped verde bajo un cielo pálido, con el gráfico de la foto dibujado sobre la hierba. La línea tiene un montón alto cerca del borde izquierdo, baja hacia la derecha y sube hasta un segundo montón alto en el borde derecho.",
+	"figures.tree.steps.0.note": "El cielo forma el montón alto del borde derecho. Alrededor del 11 % de la foto es de un blanco casi puro.",
+	"figures.tree.steps.1.label": "Más oscura",
+	"figures.tree.steps.1.alt": "El mismo árbol, más oscuro, bajo un cielo de un gris uniforme. La línea del gráfico está desplazada a la izquierda, y el tercio derecho está vacío.",
+	"figures.tree.steps.1.note": "El gráfico se desplaza a la izquierda. El cielo blanco se vuelve gris, y no aparecen nubes nuevas en él.",
+	"figures.tree.steps.2.label": "Más clara",
+	"figures.tree.steps.2.alt": "El mismo árbol, más claro, bajo un cielo de un blanco liso. El borde derecho del gráfico está lleno, y las ramas finas son más pálidas.",
+	"figures.tree.steps.2.note": "El gráfico se desplaza a la derecha. Ahora alrededor del 32 % es de un blanco casi puro.",
+	"figures.tree.edit": "se cambió la luz de la foto terminada un paso y medio hacia abajo y hacia arriba.",
+	"figures.tree.caption": "Los gráficos se calcularon a partir de estas imágenes, y las líneas están ligeramente suavizadas. Los montones más altos están cortados en la parte superior del recuadro para que se vea el resto.",
+	"figures.ends.items.0.alt": "Tres columnas antiguas contra un cielo casi blanco, con el gráfico de la foto abajo a la izquierda. El montón alto está en el borde derecho.",
+	"figures.ends.items.0.label": "Inclinado a la derecha",
+	"figures.ends.items.0.note": "Alrededor del 28 % de la foto es de un blanco casi puro.",
+	"figures.ends.items.1.alt": "Una mancha de sol sobre una estera oscura, con el gráfico de la foto abajo a la izquierda. El montón alto está en el borde izquierdo, y hay una subida más baja cerca del derecho.",
+	"figures.ends.items.1.label": "Inclinado a la izquierda",
+	"figures.ends.items.1.note": "Alrededor del 40 % de la foto es de un negro casi puro.",
+	"figures.ends.caption": "Dos formas de dos escenas. Un cielo blanco y una sombra negra forman ambos un montón en un borde, tanto si alguien quería detalle ahí como si no."
+}

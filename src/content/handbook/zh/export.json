@@ -1,0 +1,21 @@
+{
+	"_source": "4a9201a8db74",
+	"title": "为屏幕或打印保存照片",
+	"summary": "文件越小，打开越快，细节也越少。屏幕和打印需要不同的尺寸、锐度和颜色。",
+	"figures.size.before.alt": "石墙前一片棕榈叶的局部。绿色的叶片上有一道道细线，墙上能看到细小的颗粒。",
+	"figures.size.before.label": "原始大小",
+	"figures.size.after.alt": "同一处局部，变得更柔和。叶片里的细线和墙上的颗粒不见了，叶片的轮廓还在。",
+	"figures.size.after.label": "小图放大后",
+	"figures.size.edit": "截取一处局部，第二个版本稍作模糊。",
+	"figures.size.caption": "这是模仿的效果：一份横向像素只有四分之一的小图，再放大回来。模糊的程度是对照这样的小图调整的。轮廓还在，叶子上的细线消失了。",
+	"figures.weight.items.0.label": "478 KB",
+	"figures.weight.items.0.note": "有许多细小的边缘和颗粒。",
+	"figures.weight.items.1.label": "146 KB",
+	"figures.weight.items.1.note": "大片暗部，细节很少。",
+	"figures.weight.caption": "两张照片都是 1818 × 1228 像素。数字是测试用 JPEG 的文件大小，由网站上的照片用同一个软件以质量 80 生成。",
+	"figures.darker.before.label": "网站原样",
+	"figures.darker.after.alt": "同一片棕榈叶，光线只有一半。绿色更暗沉，右边的灌木没入暗处。",
+	"figures.darker.after.label": "更暗",
+	"figures.darker.edit": "整张照片调暗了一挡，也就是只剩一半的光。",
+	"figures.darker.caption": "模仿打印出来比屏幕上更暗的照片。差别有多大，取决于屏幕、纸张和房间里的光线。"
+}

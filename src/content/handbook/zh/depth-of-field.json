@@ -1,0 +1,21 @@
+{
+	"_source": "f146ec325ffb",
+	"title": "哪里清晰，哪里柔和",
+	"summary": "场景中从近到远看起来清晰的那段范围，也就是景深。光圈、距离和焦距共同改变它。",
+	"figures.chandeliers.steps.0.label": "整张照片",
+	"figures.chandeliers.steps.0.alt": "一排水晶吊灯向暗处延伸。三个方框分别标出第一盏、第二盏和最后几盏的局部。",
+	"figures.chandeliers.steps.0.note": "方框标出后面三步里放大的部分。",
+	"figures.chandeliers.steps.1.label": "第一盏",
+	"figures.chandeliers.steps.1.alt": "第一盏吊灯的局部，已放大。切割水晶和深色骨架的边缘很清楚。",
+	"figures.chandeliers.steps.1.note": "能看见水晶上的切面。",
+	"figures.chandeliers.steps.2.label": "第二盏",
+	"figures.chandeliers.steps.2.alt": "第二盏吊灯的局部，已放大。水晶成了边缘柔和的小亮点。",
+	"figures.chandeliers.steps.2.note": "水晶变成了亮点。",
+	"figures.chandeliers.steps.3.label": "最后几盏",
+	"figures.chandeliers.steps.3.alt": "最后几盏吊灯，已放大。明亮的圆盘浮在一片棕色的朦胧上，骨架已经看不见了。",
+	"figures.chandeliers.steps.3.note": "亮点成了圆盘，骨架消失了。",
+	"figures.chandeliers.edit": "裁出了三个局部，放大比例相同。没有做模糊或锐化。",
+	"figures.chandeliers.caption": "越往后，每盏灯都比前一盏更柔和。在整张照片的小图里，第二盏吊灯可能看起来还相当清楚。",
+	"figures.doll.caption": "主体前面的柔和。靠近相机的铁艺化成了浅色的形状，玩偶和它身后的祭坛则保留着细节。",
+	"figures.ring.caption": "同一扇大门上的两个门环。右边的清楚，左边的柔和。只看照片，看不出这是什么光圈、什么距离造成的。"
+}

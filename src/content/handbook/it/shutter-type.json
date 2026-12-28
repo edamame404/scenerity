@@ -1,0 +1,19 @@
+{
+	"_source": "85712ce3a92d",
+	"title": "Otturatore meccanico ed elettronico",
+	"summary": "Un otturatore elettronico può essere silenzioso e su alcune fotocamere arriva a tempi più brevi, ma può piegare le cose in movimento o mostrare strisce sotto le lampade. Quello meccanico fa rumore e si consuma.",
+	"figures.rows.steps.0.label": "Prime righe",
+	"figures.rows.steps.0.alt": "Un gabbiano sopra un cartello. Solo il quinto superiore della foto è chiaro: le ali alzate, la testa e la parte alta del corpo.",
+	"figures.rows.steps.0.note": "Le ali e la testa verrebbero registrate adesso.",
+	"figures.rows.steps.1.label": "Righe centrali",
+	"figures.rows.steps.1.alt": "La stessa foto con solo il quinto centrale chiaro: quasi tutto il tettuccio e la parte alta del cartello, con le nuvole dietro.",
+	"figures.rows.steps.1.note": "Il tettuccio del cartello arriva più tardi. Nel frattempo le ali si sono già spostate.",
+	"figures.rows.steps.2.label": "Ultime righe",
+	"figures.rows.steps.2.alt": "La stessa foto con solo il quinto inferiore chiaro: la parte bassa del cartello.",
+	"figures.rows.steps.2.note": "In questo esempio la parte bassa dell’immagine viene registrata per ultima.",
+	"figures.rows.caption": "La striscia chiara mostra come un otturatore elettronico leggerebbe un’immagine riga per riga, qui a partire dall’alto. È solo un disegno. Nel file di questa foto è registrato l’otturatore meccanico.",
+	"figures.tower.alt": "Un campanile di mattoni contro un cielo blu. Un contorno tratteggiato dello stesso campanile pende verso destra: coincide con il campanile al bordo inferiore e se ne allontana salendo.",
+	"figures.tower.caption": "Il contorno tratteggiato imita l’inclinazione. Il campanile potrebbe apparire così se la fotocamera girasse verso destra mentre le righe vengono lette dall’alto in basso. La foto in sé è rimasta invariata.",
+	"figures.blades.alt": "Una turbina eolica con le pale dritte. Dal mozzo partono due curve tratteggiate: quella di sinistra si piega sotto la pala sinistra, quella di destra si piega verso l’alto sopra la pala destra.",
+	"figures.blades.caption": "Le curve tratteggiate sono calcolate. Mostrano due pale che girano di 120 gradi in senso orario mentre l’immagine viene letta dall’alto in basso. La rotazione è esagerata, perché la piega si veda bene. Nella foto le pale sono dritte."
+}

@@ -1,0 +1,13 @@
+{
+	"_source": "cc27c1bd59b9",
+	"title": "文件记得什么",
+	"summary": "照片里可以带有快门速度、光圈、ISO、日期和地点。这些记录说明照片是怎样拍的，而地点可能是你不想公开的。",
+	"figures.lunch.items.0.label": "较短的快门速度",
+	"figures.lunch.items.1.label": "较长的快门速度",
+	"figures.lunch.caption": "比较两张照片下方的记录。焦距和光圈相同。第一张的曝光时间约为第二张的三百分之一，ISO 则是 8 倍。",
+	"figures.kept.items.0.label": "还留有一些记录",
+	"figures.kept.items.0.note": "快门速度、光圈和 ISO 都在。厂商自己的记录没有了。",
+	"figures.kept.items.1.label": "没有留下相机记录",
+	"figures.kept.items.1.note": "文件里有照片，没有任何相机设置。",
+	"figures.kept.caption": "两张照片用同一型号的相机拍摄。为这篇文章读取的文件，像素比这台相机所记录的少，记录也不全，所以很可能在拍摄之后又保存过。两个文件保留的内容多少不同。"
+}

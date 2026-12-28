@@ -1,0 +1,16 @@
+{
+	"_source": "5f1859b67421",
+	"title": "ISO und Bildrauschen",
+	"summary": "ISO macht das Bild heller, ohne dass Licht hinzukommt. Ist der Wert hoch, sind feine Pünktchen (Rauschen) meist deutlicher zu sehen, und für die hellen Bereiche bleibt weniger Spielraum.",
+	"figures.park.items.0.label": "Niedrigerer ISO-Wert",
+	"figures.park.items.1.label": "Doppelter ISO-Wert",
+	"figures.park.caption": "Derselbe Park im Abstand von wenigen Sekunden, mit gleicher Zeit und gleicher Blende. Verändert wurde nur der ISO-Wert, um eine Stufe, und das zweite Foto ist heller. Auch die Kamera wurde ein wenig verschoben und gedreht. Ein Unterschied im Rauschen ist bei diesem Schritt schwer zu sehen, und die Kamera hat beiden Fotos einen eigenen schwachen Korneffekt hinzugefügt.",
+	"figures.noise.steps.0.label": "Wie veröffentlicht",
+	"figures.noise.steps.0.alt": "Eine Möwe über einem gelben Schild vor einem grauen, bewölkten Himmel.",
+	"figures.noise.steps.1.label": "Etwas Rauschen",
+	"figures.noise.steps.1.alt": "Dieselbe Möwe mit hinzugefügtem feinem Rauschen. Zu sehen ist es vor allem im Himmel.",
+	"figures.noise.steps.2.label": "Viel Rauschen",
+	"figures.noise.steps.2.alt": "Dieselbe Möwe mit hinzugefügtem starkem Rauschen. Der Himmel sieht sandig aus, und die kleinen Zeichen auf dem Schild sind schwerer zu erkennen.",
+	"figures.noise.edit": "dem ganzen Bild wurden gleichmäßig zufällige Pünktchen hinzugefügt.",
+	"figures.noise.caption": "Eine Nachahmung von Rauschen. Echtes Rauschen ist ungleichmäßig, zeigt sich meist stärker in dunklen Bereichen und kann farbige Pünktchen haben."
+}

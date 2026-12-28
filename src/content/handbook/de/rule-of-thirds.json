@@ -1,0 +1,23 @@
+{
+	"_source": "966c71fd1a47",
+	"title": "Drittelregel",
+	"summary": "Zwei waagerechte und zwei senkrechte Linien teilen das Bild in neun gleiche Felder, und das Motiv kommt auf eine Linie oder dorthin, wo sich zwei Linien kreuzen.",
+	"figures.swan.steps.0.label": "Drittel",
+	"figures.swan.steps.0.alt": "Ein weißer Schwan auf schwarzem Wasser neben einem Fußgängersteg, darüber sind die Drittellinien gezeichnet. Der Schnittpunkt unten links liegt nahe am Körper des Schwans.",
+	"figures.swan.steps.0.note": "Linien bei 33,3 und 66,7 Prozent der Breite und der Höhe.",
+	"figures.swan.steps.1.label": "Goldener Schnitt",
+	"figures.swan.steps.1.alt": "Derselbe Schwan mit den Linien des Goldenen Schnitts, die etwas näher an der Mitte liegen. Der Schnittpunkt unten links ist immer noch nahe am Schwan.",
+	"figures.swan.steps.1.note": "Linien bei 38,2 und 61,8 Prozent, etwas näher an der Mitte.",
+	"figures.swan.caption": "Der Körper des Schwans liegt in beiden Gittern um den Schnittpunkt unten links. Die beiden Gitter sind etwa 5 Prozent des Bildes voneinander entfernt, das ist weniger als die Größe des Vogels.",
+	"figures.leaf.steps.0.label": "Wie veröffentlicht",
+	"figures.leaf.steps.0.alt": "Ein kleines orangefarbenes Blatt auf blassgrünem Wasser, etwas unterhalb und rechts vom unteren rechten Schnittpunkt der Drittel.",
+	"figures.leaf.steps.0.note": "Das Blatt liegt etwas weiter außen als der untere rechte Schnittpunkt, bei 72 Prozent der Breite und der Höhe des veröffentlichten Fotos.",
+	"figures.leaf.steps.1.label": "Auf einem Schnittpunkt",
+	"figures.leaf.steps.1.alt": "Dasselbe Blatt, größer in einem engeren Ausschnitt, genau auf dem unteren rechten Schnittpunkt der Drittel.",
+	"figures.leaf.steps.1.note": "Das Blatt liegt auf dem Schnittpunkt, links von ihm ist etwa doppelt so viel Wasser wie rechts.",
+	"figures.leaf.steps.2.label": "In der Mitte",
+	"figures.leaf.steps.2.alt": "Dasselbe Blatt in der Mitte eines gleich großen Ausschnitts, im mittleren Feld des Gitters.",
+	"figures.leaf.steps.2.note": "Auf jeder Seite gleich viel Wasser.",
+	"figures.leaf.edit": "zwei Ausschnitte aus demselben Foto, beide gleich groß. Jeder behält 30 Prozent des veröffentlichten Fotos.",
+	"figures.leaf.caption": "Ein Blatt an drei Stellen. Zwischen den beiden Ausschnitten ändert sich nur der Ort des Blatts, seine Größe bleibt gleich."
+}

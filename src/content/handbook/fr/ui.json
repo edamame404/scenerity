@@ -1,0 +1,71 @@
+{
+	"title": "Manuel",
+	"line": "Réglages de l’appareil, composition, lumière et retouche, un sujet à la fois : ce que c’est, ce qui change quand on le modifie et ce que cela coûte. Les exemples sont mes propres photos. Ce qui convient à une photo, c’est à vous d’en décider.",
+	"desc": "Un manuel de photographie en mots simples, avec des photos d’exemple : réglages de l’appareil, composition, lumière et retouche.",
+	"chapters": {
+		"frame": {
+			"title": "Ce qui entre dans le cadre",
+			"summary": "Où les choses se placent dans l’image, quelle taille elles ont et ce qui les entoure. N’importe quel appareil ou téléphone suffit pour essayer."
+		},
+		"lines": {
+			"title": "Lignes, formes et motifs",
+			"summary": "La géométrie déjà présente dans la scène : comment elle s’appelle, comment on la mesure et ce que l’on sait de son effet."
+		},
+		"depth": {
+			"title": "La profondeur et l’endroit où l’on se place",
+			"summary": "Comment une photo plate montre la distance, et ce qui change quand on déplace l’appareil."
+		},
+		"light": {
+			"title": "Lire la lumière et la couleur",
+			"summary": "Ce que font la lumière et les couleurs d’une scène, avant de modifier le moindre réglage."
+		},
+		"exposure": {
+			"title": "La quantité de lumière que reçoit l’appareil",
+			"summary": "Les réglages qui rendent une photo plus claire ou plus sombre, et ce que chacun change d’autre."
+		},
+		"focus": {
+			"title": "Mise au point, objectif et stabilité",
+			"summary": "Ce qui sort net, ce qui sort flou, et pourquoi."
+		},
+		"colour-and-file": {
+			"title": "Réglages de couleur et fichier",
+			"summary": "Comment l’appareil décide ce qui est blanc, comment il développe l’image et ce qu’il enregistre."
+		},
+		"editing": {
+			"title": "La retouche, étape par étape",
+			"summary": "Ce que chaque étape de retouche change dans une photo terminée, et ce qu’elle coûte. Chaque exemple est une retouche faite pour l’article."
+		}
+	},
+	"related": "Sujets liés",
+	"sources": "Sources",
+	"prev": "Précédent",
+	"next": "Suivant",
+	"nav": "Autres articles",
+	"kinds": {
+		"method": "Méthode",
+		"setting": "Réglage",
+		"geometry": "Géométrie",
+		"light": "Lumière",
+		"editing": "Retouche",
+		"file": "Fichier"
+	},
+	"lines": "Afficher les lignes",
+	"before": "Avant",
+	"after": "Après",
+	"slide": "Déplacer la limite entre les deux versions",
+	"shown": "{n} % de la première version",
+	"pick": "Choisir une version",
+	"angle": "Faire pivoter la photo",
+	"deg": "{a}°, il reste {k} % de la photo",
+	"reset": "Version publiée",
+	"drawn": "Lignes dessinées pour cet article.",
+	"edited": "Retouche faite pour cet article, la photo d’origine est inchangée :",
+	"from": "Album",
+	"ev": "correction d’exposition {v} IL",
+	"raw": "Développée à partir du fichier RAW pour cet article",
+	"noSettings": "réglages d’exposition non enregistrés",
+	"unknown": "réglages d’exposition inconnus",
+	"eq": "{n} mm en équivalent 35 mm",
+	"handbook": "Manuel",
+	"chaptersLabel": "Chapitres"
+}

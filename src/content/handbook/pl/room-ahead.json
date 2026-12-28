@@ -1,0 +1,19 @@
+{
+	"_source": "eeac83fb14eb",
+	"title": "Miejsce przed motywem",
+	"summary": "Ile kadru leży przed motywem, który patrzy lub porusza się w bok, a ile za nim.",
+	"figures.swan.caption": "Linia ciągła to miejsce przed dziobem, 38% szerokości. Linia przerywana to miejsce za ogonem, 27%.",
+	"figures.places.steps.0.label": "Więcej z przodu",
+	"figures.places.steps.0.alt": "Biały łabędź zwrócony w lewo znajduje się w prawej części kadru. Lewą stronę wypełnia woda, a ogon prawie sięga prawej krawędzi.",
+	"figures.places.steps.0.note": "Przed dziobem jest około 43% szerokości, a za ogonem 5%.",
+	"figures.places.steps.1.label": "Po równo",
+	"figures.places.steps.1.alt": "Ten sam łabędź, tej samej wielkości, w połowie szerokości kadru. Przed dziobem jest tyle samo wody co za ogonem.",
+	"figures.places.steps.1.note": "Około 24% szerokości z każdej strony.",
+	"figures.places.steps.2.label": "Mniej z przodu",
+	"figures.places.steps.2.alt": "Ten sam łabędź, tej samej wielkości, w lewej części kadru. Dziób jest blisko lewej krawędzi, a za ogonem rozciąga się pusta woda.",
+	"figures.places.steps.2.note": "Przed dziobem jest około 6% szerokości, a za ogonem 41%.",
+	"figures.places.edit": "trzy przycięte kadry tej samej wielkości. Każdy zachowuje około 44% opublikowanego zdjęcia.",
+	"figures.places.caption": "Łabędź zachowuje wielkość i wysokość w kadrze. Między kolejnymi wersjami tylko kadr przesuwa się w prawo.",
+	"figures.ducks.caption": "Dwie kaczki są zwrócone w przeciwne strony, więc każda ma przed sobą własne miejsce. Ta z przodu ma przed dziobem 37% szerokości, ta z tyłu 39%.",
+	"figures.gull.caption": "Mewa jest zwrócona do bliższej krawędzi. Przed jej dziobem jest około 18% szerokości, a za ogonem 57%. Jest też wysoko w kadrze, a pod nią widać tablicę."
+}

@@ -1,0 +1,20 @@
+{
+	"title": "Blitz",
+	"summary": "Ein Blitz ist ein sehr kurzer Lichtstoß aus der Kamera oder von einer Stelle neben ihr. Er beleuchtet nahe Dinge stark und erreicht ferne kaum.",
+	"figures.reach.alt": "Blassrosa Kirschblüten, nachts vom Blitz beleuchtet. Auf der linken Hälfte sind drei Kästen eingezeichnet: der unterste auf hellen Blüten vorn, der oberste auf dunkleren Blüten dahinter und ein kleiner knapp darunter auf einer schwarzen Lücke.",
+	"figures.reach.caption": "Blüten im Blitzlicht. Auf einer Skala von 0 (Schwarz) bis 100 (Weiß) haben die Blüten im untersten Kasten eine mittlere Helligkeit von etwa 88: Die Hälfte des Kastens ist heller, die andere dunkler. Die Blüten im obersten Kasten, die weiter hinten zu liegen scheinen, haben etwa 43 und die Lücke darunter etwa 2. Die Entfernungen sind nicht bekannt.",
+	"figures.power.steps.0.label": "Wie veröffentlicht",
+	"figures.power.steps.0.alt": "Die Blüten wie veröffentlicht. Die vorderen sind blassrosa mit erkennbaren Blütenblättern, die dahinter sind dunkler.",
+	"figures.power.steps.1.label": "Halb so viel Licht",
+	"figures.power.steps.1.alt": "Dieselben Blüten, dunkler. Die vorderen sind graurosa, und die in den Ecken versinken im Dunkeln.",
+	"figures.power.steps.1.note": "Wie eine Stufe weniger Blitzleistung, zum Beispiel 1/8 statt 1/4.",
+	"figures.power.steps.2.label": "Doppelt so viel Licht",
+	"figures.power.steps.2.alt": "Dieselben Blüten, heller. Viele der vorderen sind weiße Flecken ohne Blütenblätter, und dahinter werden mehr Blüten sichtbar.",
+	"figures.power.steps.2.note": "Die hinteren Blüten treten hervor, und viele der vorderen werden weiß und verlieren ihre Blütenblätter.",
+	"figures.power.edit": "das ganze Bild wurde um eine Blendenstufe dunkler oder heller gemacht.",
+	"figures.power.caption": "Eine Nachahmung der Blitzleistung. Sie verändert das fertige Bild gleichmäßig. Einer anderen Leistung kommt das nur deshalb nahe, weil hier fast alles Licht vom Blitz zu stammen scheint.",
+	"figures.daylight.items.0.label": "Am Tag",
+	"figures.daylight.items.1.label": "Blitz bei Nacht",
+	"figures.daylight.caption": "Rosa Blüten auf zwei Fotos. Am Tag ist auch die Wand hinter den Zweigen beleuchtet. In der Nacht beleuchtet der Blitz die Zweige, und die Lücken dazwischen bleiben schwarz.",
+	"_source": "4c386b6b1d65"
+}

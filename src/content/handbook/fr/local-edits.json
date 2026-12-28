@@ -1,0 +1,18 @@
+{
+	"title": "Modifier une seule partie",
+	"summary": "Un masque permet à une modification de ne toucher qu’une zone, comme le ciel ou le sujet. Un bord doux cache la modification ; un bord net peut laisser une limite visible.",
+	"figures.sky.items.0.label": "Exposition inchangée",
+	"figures.sky.items.0.alt": "Une villa claire, un cèdre sombre et une pelouse couverte de feuilles mortes, sous de lourds nuages. Les nuages ont beaucoup de relief, et la pelouse et l’allée sont très sombres. Une ligne suit le bord inférieur du ciel.",
+	"figures.sky.items.0.note": "Luminosité sur 100 : 55 dans les nuages près du haut, 10 au milieu de la pelouse.",
+	"figures.sky.items.1.label": "Deux crans plus clair",
+	"figures.sky.items.1.alt": "La même vue, beaucoup plus claire. La pelouse est verte, les feuilles sur l’allée se voient bien, et les nuages du haut sont pâles. La même ligne suit le bord inférieur du ciel.",
+	"figures.sky.items.1.note": "Les deux mêmes endroits sont maintenant à 91 et 33.",
+	"figures.sky.caption": "Un seul fichier RAW développé deux fois, en ne changeant que la valeur d’exposition. Le logiciel a éclairci la pelouse sombre de plus de deux crans et les nuages d’un peu moins. La ligne est un contour approximatif du ciel. Si elle servait de masque, le ciel pourrait venir de la première version et tout ce qui est en dessous de la seconde. La plupart des branches nues se trouvent au-dessus de la ligne et resteraient donc aussi sombres que dans la première version.",
+	"figures.edge.before.label": "Version publiée",
+	"figures.edge.after.alt": "Le même banc et le même mur avec deux fois moins de lumière partout. Le mur jaune au soleil est terne, et le coin à l’ombre est presque noir.",
+	"figures.edge.after.label": "Plus sombre",
+	"figures.edge.edit": "la lumière de toute la photo a été divisée par deux.",
+	"figures.edge.caption": "La limite que vous déplacez agit comme un masque à bord net. Au milieu, elle passe à côté du bord de l’ombre en haut du mur et s’y voit mal, alors que sur le sol au soleil elle forme une cassure. Déplacez-la vers la droite, et la cassure apparaît aussi sur le mur.",
+	"figures.gradient.caption": "Un endroit où l’on pourrait poser un dégradé. Une modification aurait toute sa force au-dessus de la ligne continue et s’effacerait jusqu’à disparaître à la ligne en pointillé. Le haut de l’arbre sombre et la plupart des branches nues se trouvent entre les lignes et changeraient donc avec le ciel. Les extrémités des branches, tout en haut, recevraient la modification entière.",
+	"_source": "e16bec97e686"
+}

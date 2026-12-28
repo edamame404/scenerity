@@ -1,0 +1,18 @@
+{
+	"_source": "e642546b5edf",
+	"title": "Spirales",
+	"summary": "Une courbe qui tourne autour d’un centre tout en s’en éloignant. Il en existe plusieurs types, et une photo montre ici comment vérifier si une spirale est une spirale d’or.",
+	"figures.scrolls.caption": "Deux volutes sculptées, chacune avec une petite spirale en haut et une plus grande en bas. Chaque spirale a son pendant de l’autre côté de la fenêtre, qui tourne dans l’autre sens.",
+	"figures.kinds.steps.0.label": "La sculpture",
+	"figures.kinds.steps.0.alt": "La volute de gauche, de près. La ligne suit le bord en relief de la spirale du bas, sur presque deux tours, de l’extérieur jusqu’au petit bouton du milieu.",
+	"figures.kinds.steps.0.note": "La ligne suit le bord sculpté. Après un tour complet, elle est entre 2 et 3,5 fois plus loin du centre.",
+	"figures.kinds.steps.1.label": "Régulière",
+	"figures.kinds.steps.1.alt": "La même volute avec une spirale régulière dessinée du même point extérieur jusqu’au même centre. À gauche, elle passe à l’extérieur du bord sculpté, sur le creux sombre et au-delà.",
+	"figures.kinds.steps.1.note": "Une spirale régulière de deux tours. L’écart entre ses tours reste le même, et elle passe à l’extérieur du bord sculpté.",
+	"figures.kinds.steps.2.label": "Spirale d’or",
+	"figures.kinds.steps.2.alt": "La même volute avec une spirale d’or dessinée à partir du même point extérieur. Elle coupe la bande sculptée à gauche et se trouve près du centre après un tour.",
+	"figures.kinds.steps.2.note": "Une spirale d’or. En un tour, elle se retrouve presque sept fois plus près du centre, et elle coupe donc la sculpture.",
+	"figures.kinds.edit": "un recadrage. Les spirales dessinées sont aplaties en ovale, car la photo a été prise d’en bas.",
+	"figures.kinds.caption": "La spirale en bas à gauche de la même photo, avec trois courbes superposées. L’ovale a été ajusté à la sculpture : les courbes dessinées sont donc approximatives.",
+	"figures.stairs.caption": "La ligne suit le bord extérieur de l’escalier, et le cercle marque l’endroit où les marches du haut se rejoignent. Le cadre montre moins d’un tour, trop peu pour déterminer le type de courbe."
+}

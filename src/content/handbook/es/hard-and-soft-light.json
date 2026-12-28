@@ -1,0 +1,16 @@
+{
+	"_source": "d5168903ecf5",
+	"title": "Luz dura, luz suave y sombras",
+	"summary": "Una luz pequeña o lejana da sombras de bordes nítidos. Una luz grande, como un cielo nublado, las da suaves o casi no las da.",
+	"figures.soft.items.0.label": "Luz dura",
+	"figures.soft.items.0.note": "La mesa proyecta una sombra oscura de borde bien definido en el suelo y en el asiento de una silla.",
+	"figures.soft.items.1.label": "Luz suave",
+	"figures.soft.items.1.note": "El cisne está en agua poco profunda, y a su lado no hay ninguna sombra de forma definida.",
+	"figures.soft.caption": "Mira el suelo en las dos fotos y compara las sombras.",
+	"figures.edges.items.0.label": "Bordes nítidos",
+	"figures.edges.items.0.note": "Se distinguen muchas hojas sueltas e incluso tallos finos. Donde las hojas se superponen, se funden.",
+	"figures.edges.items.1.label": "Bordes suaves",
+	"figures.edges.items.1.note": "Las partes estrechas de las hojas se funden unas con otras, y los bordes se desvanecen en la pared.",
+	"figures.edges.caption": "Las sombras de dos plantas en paredes claras al sol, una nítida y otra con los bordes difuminados. No se sabe a qué distancia de la pared estaba cada planta.",
+	"figures.subject.caption": "La mancha de luz tiene los lados rectos, y de la planta solo aparece la sombra. El tejido de la estera se ve en la luz y casi desaparece en lo oscuro."
+}

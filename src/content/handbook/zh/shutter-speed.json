@@ -1,0 +1,22 @@
+{
+	"_source": "81b6b3555bef",
+	"title": "快门速度与运动",
+	"summary": "相机用多长时间收集光。时间短，运动会凝固，进来的光也少；时间长，移动的东西会拖出模糊的痕迹。",
+	"figures.birds.items.0.alt": "灰色天空前一只白色海鸥的近景。远侧的翅膀是一片柔和的拖影，分不出一根根羽毛，红色的脚有双重边缘。眼睛和喙比较容易看清。",
+	"figures.birds.items.0.label": "时间更长",
+	"figures.birds.items.1.alt": "一只飞行中的鸽子的近景，双翅抬起。深色翅膀边缘的羽毛一根根分开，可以数清。",
+	"figures.birds.items.1.label": "时间更短",
+	"figures.birds.edit": "从两张照片里各裁出一小部分，没有改动光线和颜色。",
+	"figures.birds.caption": "左边的时间是右边的 47 倍。在同样的时间里，翅膀尖移动的距离比身体更长，所以最先模糊。这是两只不同的鸟，距离也不同，所以这组对比检验的不只是时间。",
+	"figures.pond.steps.0.label": "1/20 秒",
+	"figures.pond.steps.0.alt": "深色的池塘里有一条红鱼。流动水面上的反光画成了许多分开的细线。",
+	"figures.pond.steps.0.note": "水波上的光画成了许多细线。",
+	"figures.pond.steps.1.label": "1/13 秒",
+	"figures.pond.steps.1.alt": "同一个池塘，稍亮一些。反光的线条更宽，有些地方连在了一起。",
+	"figures.pond.steps.1.note": "线条变宽，开始连在一起。",
+	"figures.pond.steps.2.label": "1/4 秒",
+	"figures.pond.steps.2.alt": "同一个池塘，亮了很多。反光变成了白色的薄纱，边缘有细小的圈。右边的黄叶仍然轮廓清楚。",
+	"figures.pond.steps.2.note": "反光变成了白色的薄纱。右边的叶子移动很少，轮廓还在。",
+	"figures.pond.caption": "同一个池塘，六秒之内拍了三次。只改变了时间，所以每一张也都比前一张更亮。三张之间，水、鱼和取景都稍有移动。",
+	"figures.mirror.caption": "相机随着汽车一起前进，所以路面和右边的墙变成了条纹，后视镜则保持原来的形状。左边远处的树在画面里移动得较少，比墙清楚得多。"
+}

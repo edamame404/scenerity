@@ -1,0 +1,23 @@
+{
+	"_source": "2f3c751b2b86",
+	"title": "Histogramm und verlorene Einzelheiten",
+	"summary": "Ein kleines Diagramm, das zeigt, wie viele dunkle, mittlere und helle Punkte ein Foto hat. Daran lässt sich erkennen, wann sehr helle oder sehr dunkle Bereiche ihre Einzelheiten verloren haben könnten.",
+	"figures.tree.steps.0.label": "Wie veröffentlicht",
+	"figures.tree.steps.0.alt": "Ein dunkler Baum auf einem grünen Rasen unter blassem Himmel, auf das Gras ist das Diagramm des Fotos gezeichnet. Die Linie hat einen hohen Stapel nahe am linken Rand, fällt nach rechts ab und steigt am rechten Rand zu einem zweiten hohen Stapel an.",
+	"figures.tree.steps.0.note": "Der Himmel ergibt den hohen Stapel am rechten Rand. Etwa 11 Prozent des Fotos sind fast rein weiß.",
+	"figures.tree.steps.1.label": "Dunkler",
+	"figures.tree.steps.1.alt": "Derselbe Baum, dunkler, unter gleichmäßig grauem Himmel. Die Linie im Diagramm ist nach links geschoben, das rechte Drittel ist leer.",
+	"figures.tree.steps.1.note": "Das Diagramm rückt nach links. Der weiße Himmel wird grau, und es erscheinen keine neuen Wolken darin.",
+	"figures.tree.steps.2.label": "Heller",
+	"figures.tree.steps.2.alt": "Derselbe Baum, heller, unter rein weißem Himmel. Der rechte Rand des Diagramms ist voll, und die dünnen Zweige sind blasser.",
+	"figures.tree.steps.2.note": "Das Diagramm rückt nach rechts. Jetzt sind etwa 32 Prozent fast rein weiß.",
+	"figures.tree.edit": "das Licht des fertigen Fotos wurde um eineinhalb Blendenstufen verringert und erhöht.",
+	"figures.tree.caption": "Die Diagramme wurden aus diesen Bildern berechnet, die Linien sind leicht geglättet. Die höchsten Stapel sind oben am Rahmen abgeschnitten, damit der Rest zu sehen ist.",
+	"figures.ends.items.0.alt": "Drei antike Säulen vor einem fast weißen Himmel, unten links das Diagramm des Fotos. Der hohe Stapel steht am rechten Rand.",
+	"figures.ends.items.0.label": "Neigt nach rechts",
+	"figures.ends.items.0.note": "Etwa 28 Prozent des Fotos sind fast rein weiß.",
+	"figures.ends.items.1.alt": "Ein Sonnenfleck auf einer dunklen Matte, unten links das Diagramm des Fotos. Der hohe Stapel steht am linken Rand, ein niedrigerer Anstieg liegt nahe am rechten.",
+	"figures.ends.items.1.label": "Neigt nach links",
+	"figures.ends.items.1.note": "Etwa 40 Prozent des Fotos sind fast rein schwarz.",
+	"figures.ends.caption": "Zwei Formen aus zwei Szenen. Ein weißer Himmel und ein schwarzer Schatten ergeben beide einen Stapel am Rand, ob dort nun jemand Einzelheiten haben wollte oder nicht."
+}

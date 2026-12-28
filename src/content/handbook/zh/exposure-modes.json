@@ -1,0 +1,11 @@
+{
+	"_source": "190ba04b77bd",
+	"title": "曝光模式：哪些由谁来选",
+	"summary": "在自动模式下，相机选择部分或全部设置。在手动曝光模式下，设置由你来选，光线可能变了，设置却保持不变。",
+	"figures.auto.items.0.label": "程序自动",
+	"figures.auto.items.0.note": "光圈和时间由相机选择。",
+	"figures.auto.items.1.label": "光圈优先",
+	"figures.auto.items.1.note": "光圈由拍摄者设定，时间由相机选择。",
+	"figures.auto.caption": "两个文件里都记录了模式。没有这条记录，从照片本身看不出来。",
+	"figures.manual.caption": "记录为手动曝光模式。时间很短，鸟的动作和拿相机的手的晃动都很难显出来。在这个网站上，没有找到记录为快门优先模式的照片。"
+}

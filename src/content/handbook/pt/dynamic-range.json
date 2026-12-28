@@ -1,0 +1,17 @@
+{
+	"_source": "40e8a3460736",
+	"title": "Céu claro, chão escuro: alcance dinâmico",
+	"summary": "Uma cena pode ter mais diferença entre claro e escuro do que cabe em uma foto. As câmeras oferecem vários modos de conservar os dois extremos, cada um com o seu custo.",
+	"figures.window.alt": "Uma janela vista de uma sala escura, em preto e branco. Uma marca fica no céu claro, no vidro superior direito, e a outra na parede escura à direita da janela.",
+	"figures.window.caption": "Um vale claro e uma sala escura. Em torno das duas marcas, o céu desta imagem é cerca de 76 vezes mais claro que a parede, pouco mais de 6 pontos. Isso foi medido na foto publicada. Não se sabe qual era a diferença na própria sala.",
+	"figures.ends.items.0.label": "Menos exposição",
+	"figures.ends.items.0.note": "As nuvens conservam a forma, e os telhados estão escuros. Nenhuma área é quase branca.",
+	"figures.ends.items.1.label": "Mais exposição",
+	"figures.ends.items.1.note": "Os telhados estão pálidos, e a maior parte das nuvens sumiu. Cerca de 22% da imagem é quase branca.",
+	"figures.ends.caption": "Duas exposições reais dos mesmos telhados, feitas com quase três minutos de diferença. Pelos ajustes registrados, a segunda é cerca de 2 pontos mais clara. O tempo, a abertura e o ISO são todos diferentes, a segunda vista é um pouco mais próxima e está borrada. Quase branco quer dizer 250 ou mais em cada cor, na escala de 0 a 255 que os arquivos de imagem usam.",
+	"figures.squeezed.before.label": "Como no site",
+	"figures.squeezed.after.label": "Comprimida",
+	"figures.squeezed.after.alt": "A mesma vista com as partes claras e escuras mais próximas entre si. As áreas pretas estão cinza-escuras, o céu é de um cinza mais uniforme, e o casarão se destaca menos.",
+	"figures.squeezed.edit": "as diferenças de luminosidade foram reduzidas a pouco mais da metade, em torno do cinza médio.",
+	"figures.squeezed.caption": "Uma imitação de um alcance grande comprimido. Nenhuma área é mais preta nem branca, e a luz do sol parece mais fraca. Um modo da câmera ou uma junção real de várias fotos daria um resultado diferente."
+}

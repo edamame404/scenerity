@@ -1,0 +1,15 @@
+{
+	"_source": "48acce1eedfe",
+	"title": "RAW, JPEG et HEIF",
+	"summary": "Un fichier RAW garde plus de données et doit être développé. Un JPEG est prêt tout de suite et laisse moins de marge pour les modifications.",
+	"figures.two-files.steps.0.label": "JPEG de l’appareil",
+	"figures.two-files.steps.0.alt": "Une villa au soleil au bord d’un lac, sous de lourds nuages gris. Les couleurs sont sourdes et chaudes, et la pelouse, l’allée et l’arbre de gauche sont presque noirs.",
+	"figures.two-files.steps.1.label": "JPEG éclairci",
+	"figures.two-files.steps.1.alt": "Le JPEG éclairci. La pelouse et l’allée se voient, dans des couleurs ternes, et la plus grande partie du haut du ciel est d’un blanc uni.",
+	"figures.two-files.steps.2.label": "RAW développé",
+	"figures.two-files.steps.2.alt": "Le fichier RAW de la même prise de vue. Les nuages sont gris-bleu et l’herbe est d’un vert plus soutenu, mais la pelouse, l’allée et l’arbre sont là encore très sombres.",
+	"figures.two-files.steps.3.label": "RAW éclairci",
+	"figures.two-files.steps.3.alt": "Le fichier RAW développé en plus clair. L’herbe est d’un vert vif, les branches de l’arbre ressortent, et des nuages pâles se voient encore en haut.",
+	"figures.two-files.edit": "le JPEG a été éclairci de deux crans, soit quatre fois plus de lumière.",
+	"figures.two-files.caption": "Une seule prise de vue, enregistrée par l’appareil en deux fichiers. Les couleurs diffèrent parce que les réglages de couleur de l’appareil sont mêlés au JPEG, et que le logiciel qui a développé le RAW ne les a pas appliqués. Les deux versions éclaircies ont été réglées deux crans plus clair. Le JPEG a reçu exactement cela, et environ un cinquième de sa surface est devenu d’un blanc uni. Le logiciel RAW en fait davantage de lui-même : la pelouse et l’allée y sont sorties plus claires d’environ 2,6 crans, et les parties les plus claires ont été adoucies. Les différences au sol et dans le ciel ne viennent donc pas seulement des fichiers."
+}

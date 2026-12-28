@@ -1,0 +1,20 @@
+{
+	"_source": "4c386b6b1d65",
+	"title": "Lampa błyskowa",
+	"summary": "Lampa błyskowa daje bardzo krótki błysk światła z aparatu albo z boku. Mocno oświetla to, co blisko, a do dalekich rzeczy prawie nie dociera.",
+	"figures.reach.alt": "Bladoróżowe kwiaty wiśni oświetlone nocą lampą błyskową. Na lewej połowie narysowano trzy ramki: najniższą na jasnych kwiatach z przodu, najwyższą na ciemniejszych kwiatach z tyłu, a małą tuż pod nią, na czarnym prześwicie.",
+	"figures.reach.caption": "Kwiaty oświetlone lampą błyskową. W skali od 0 (czerń) do 100 (biel) środkowa wartość jasności kwiatów w najniższej ramce to około 88: połowa ramki jest jaśniejsza, połowa ciemniejsza. Dla kwiatów w najwyższej ramce, które wydają się położone dalej, to około 43, a dla prześwitu pod nimi około 2. Odległości nie są znane.",
+	"figures.power.steps.0.label": "Jak na stronie",
+	"figures.power.steps.0.alt": "Kwiaty wiśni jak na stronie. Te z przodu są bladoróżowe i widać ich płatki, te z tyłu są ciemniejsze.",
+	"figures.power.steps.1.label": "Połowa światła",
+	"figures.power.steps.1.alt": "Te same kwiaty, ciemniejsze. Te z przodu są szaroróżowe, a te w rogach toną w ciemności.",
+	"figures.power.steps.1.note": "Jak przy mocy lampy mniejszej o jeden stopień, na przykład 1/8 zamiast 1/4.",
+	"figures.power.steps.2.label": "Dwa razy więcej światła",
+	"figures.power.steps.2.alt": "Te same kwiaty, jaśniejsze. Wiele kwiatów z przodu to białe plamy bez płatków, a za nimi widać więcej kwiatów.",
+	"figures.power.steps.2.note": "Kwiaty z tyłu stają się widoczne, a wiele tych z przodu bieleje i traci płatki.",
+	"figures.power.edit": "całe zdjęcie przyciemniono lub rozjaśniono o jeden stopień.",
+	"figures.power.caption": "Imitacja zmiany mocy lampy. Zmienia gotowe zdjęcie równomiernie, a zmianę mocy przypomina tylko dlatego, że prawie całe światło wydaje się tu pochodzić z lampy.",
+	"figures.daylight.items.0.label": "W dzień",
+	"figures.daylight.items.1.label": "Z lampą w nocy",
+	"figures.daylight.caption": "Różowe kwiaty na dwóch zdjęciach. W dzień oświetlona jest także ściana za gałęziami. W nocy lampa oświetla gałęzie, a prześwity między nimi pozostają czarne."
+}

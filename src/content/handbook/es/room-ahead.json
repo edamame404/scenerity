@@ -1,0 +1,19 @@
+{
+	"_source": "eeac83fb14eb",
+	"title": "Espacio delante del motivo",
+	"summary": "Qué parte del encuadre queda delante de un motivo que mira o se mueve hacia un lado, y qué parte queda detrás.",
+	"figures.swan.caption": "La línea continua es el espacio que hay delante del pico, el 38 % del ancho. La línea discontinua es el que hay detrás de la cola, el 27 %.",
+	"figures.places.steps.0.label": "Más delante",
+	"figures.places.steps.0.alt": "Un cisne blanco que mira a la izquierda está en la parte derecha del encuadre. El agua llena el lado izquierdo, y la cola llega casi al borde derecho.",
+	"figures.places.steps.0.note": "Alrededor del 43 % del ancho queda delante del pico, y el 5 %, detrás de la cola.",
+	"figures.places.steps.1.label": "Igual",
+	"figures.places.steps.1.alt": "El mismo cisne, del mismo tamaño, en mitad del ancho, con tanta agua delante del pico como detrás de la cola.",
+	"figures.places.steps.1.note": "Alrededor del 24 % del ancho a cada lado.",
+	"figures.places.steps.2.label": "Menos delante",
+	"figures.places.steps.2.alt": "El mismo cisne, del mismo tamaño, en la parte izquierda del encuadre. El pico está cerca del borde izquierdo, y detrás de la cola hay agua despejada.",
+	"figures.places.steps.2.note": "Alrededor del 6 % del ancho queda delante del pico, y el 41 %, detrás de la cola.",
+	"figures.places.edit": "tres recortes del mismo tamaño. Cada uno conserva alrededor del 44 % de la foto publicada.",
+	"figures.places.caption": "El cisne mantiene su tamaño y su altura en el encuadre. De una versión a la siguiente, solo el encuadre se desplaza hacia la derecha.",
+	"figures.ducks.caption": "Dos patos miran hacia lados opuestos, así que cada uno tiene su propio espacio delante. El que está más cerca tiene el 37 % del ancho delante del pico, y el de atrás, el 39 %.",
+	"figures.gull.caption": "La gaviota mira hacia el borde cercano. Alrededor del 18 % del ancho queda delante del pico, y el 57 %, detrás de la cola. Además está en la parte alta del encuadre, con el cartel debajo."
+}

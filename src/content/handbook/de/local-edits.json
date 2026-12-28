@@ -1,0 +1,18 @@
+{
+	"_source": "e16bec97e686",
+	"title": "Nur einen Teil verändern",
+	"summary": "Mit einer Maske wirkt eine Änderung nur auf einen Bereich, etwa den Himmel oder das Motiv. Ein weicher Rand verbirgt die Änderung, ein scharfer kann eine sichtbare Grenze hinterlassen.",
+	"figures.sky.items.0.label": "Belichtung unverändert",
+	"figures.sky.items.0.alt": "Eine helle Villa, eine dunkle Zeder und ein Rasen mit Herbstlaub unter schweren Wolken. Die Wolken sind voller Formen, der Rasen und der Weg sind sehr dunkel. Eine Linie folgt dem unteren Rand des Himmels.",
+	"figures.sky.items.0.note": "Helligkeit auf einer Skala bis 100: 55 in den Wolken nahe dem oberen Rand, 10 in der Mitte des Rasens.",
+	"figures.sky.items.1.label": "Zwei Blendenstufen heller",
+	"figures.sky.items.1.alt": "Dieselbe Ansicht, viel heller. Der Rasen ist grün, das Laub auf dem Weg ist leicht zu erkennen, und die Wolken oben sind blass. Dieselbe Linie folgt dem unteren Rand des Himmels.",
+	"figures.sky.items.1.note": "Dieselben beiden Stellen haben jetzt 91 und 33.",
+	"figures.sky.caption": "Eine RAW-Datei, zweimal entwickelt, nur der Belichtungswert wurde geändert. Das Programm hellte den dunklen Rasen um mehr als zwei Blendenstufen auf und die Wolken um etwas weniger. Die Linie ist ein grober Umriss des Himmels. Mit ihr als Maske könnte der Himmel aus der ersten Fassung stammen und alles darunter aus der zweiten. Die meisten kahlen Äste liegen über der Linie, sie blieben also so dunkel wie in der ersten Fassung.",
+	"figures.edge.before.label": "Wie veröffentlicht",
+	"figures.edge.after.alt": "Dieselbe Bank und dieselbe Mauer, überall mit halb so viel Licht. Die sonnenbeschienene gelbe Mauer ist matt, und die schattige Ecke ist fast schwarz.",
+	"figures.edge.after.label": "Dunkler",
+	"figures.edge.edit": "Das Licht des ganzen Fotos wurde halbiert.",
+	"figures.edge.caption": "Die Grenze, die Sie verschieben, wirkt wie eine Maske mit scharfem Rand. In der Mitte verläuft sie neben der Schattenkante auf dem oberen Teil der Mauer und ist dort schwer zu sehen, während sie auf dem sonnigen Boden als Stufe erscheint. Schieben Sie sie nach rechts, dann erscheint die Stufe auch auf der Mauer.",
+	"figures.gradient.caption": "Wo ein Verlauf liegen könnte. Eine Änderung hätte über der durchgezogenen Linie ihre volle Stärke und liefe bis zur gestrichelten auf null aus. Die Spitze des dunklen Baums und die meisten kahlen Äste liegen zwischen den Linien, sie würden sich also mit dem Himmel verändern. Die Zweigspitzen ganz oben bekämen die volle Änderung."
+}

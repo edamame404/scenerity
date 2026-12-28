@@ -1,0 +1,19 @@
+{
+	"_source": "eeac83fb14eb",
+	"title": "前方空间",
+	"summary": "主体看向或移向一侧时，画面有多少在它前面，有多少在它后面。",
+	"figures.swan.caption": "实线是喙前面的空间，占宽度的 38%。虚线是尾巴后面的空间，占 27%。",
+	"figures.places.steps.0.label": "前面更多",
+	"figures.places.steps.0.alt": "一只朝左的白天鹅，在画面的右侧部分。左边全是水面，尾巴几乎碰到右边缘。",
+	"figures.places.steps.0.note": "喙前面约占宽度的 43%，尾巴后面占 5%。",
+	"figures.places.steps.1.label": "两边相等",
+	"figures.places.steps.1.alt": "同一只天鹅，大小不变，在左右正中，喙前面的水面和尾巴后面的一样多。",
+	"figures.places.steps.1.note": "两边各约占宽度的 24%。",
+	"figures.places.steps.2.label": "前面更少",
+	"figures.places.steps.2.alt": "同一只天鹅，大小不变，在画面的左侧部分。喙靠近左边缘，尾巴后面是开阔的水面。",
+	"figures.places.steps.2.note": "喙前面约占宽度的 6%，尾巴后面占 41%。",
+	"figures.places.edit": "三种裁剪，大小相同，各保留网站上那张照片的约 44%。",
+	"figures.places.caption": "天鹅在画面里的大小和高低都没有变。从一个版本到下一个版本，只有画面往右移。",
+	"figures.ducks.caption": "两只鸭子朝着相反的方向，所以各有自己的前方空间。前面那只的喙前占宽度的 37%，后面那只占 39%。",
+	"figures.gull.caption": "海鸥朝向离它近的边缘。喙前面约占宽度的 18%，尾巴后面占 57%。它在画面里的位置也很高，下方是招牌。"
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "4a9201a8db74",
+	"title": "Salvare per lo schermo o per la stampa",
+	"summary": "Un file più piccolo si apre più in fretta e perde dettagli. Uno schermo e una stampa richiedono dimensioni, nitidezza e colore diversi.",
+	"figures.size.before.alt": "Un dettaglio di una foglia di palma davanti a un muro di pietra. Linee sottili corrono lungo le strisce verdi della foglia, e sul muro si vede una grana fine.",
+	"figures.size.before.label": "Dimensioni piene",
+	"figures.size.after.alt": "Lo stesso dettaglio reso meno nitido. Le linee sottili dentro le strisce e la grana sul muro sono sparite, e restano i contorni delle strisce.",
+	"figures.size.after.label": "Copia piccola ingrandita",
+	"figures.size.edit": "è stato ritagliato un dettaglio, e la seconda versione è stata leggermente sfocata.",
+	"figures.size.caption": "Un’imitazione di una copia larga un quarto dei pixel, ingrandita di nuovo. La sfocatura è stata regolata in base a una copia di questo tipo. I contorni restano, e le linee sottili sulla foglia spariscono.",
+	"figures.weight.items.0.label": "478 KB",
+	"figures.weight.items.0.note": "Molti bordi sottili e grana.",
+	"figures.weight.items.1.label": "146 KB",
+	"figures.weight.items.1.note": "Grandi zone scure con pochi dettagli.",
+	"figures.weight.caption": "Tutte e due le foto misurano 1818 per 1228 pixel. I numeri indicano il peso di un JPEG di prova ricavato da ciascuna foto pubblicata, con lo stesso programma e qualità 80.",
+	"figures.darker.before.label": "Come sul sito",
+	"figures.darker.after.alt": "La stessa foglia di palma con metà della luce. Il verde è più spento, e i cespugli a destra sprofondano nel buio.",
+	"figures.darker.after.label": "Più scura",
+	"figures.darker.edit": "tutta la foto è stata scurita di uno stop, cioè metà della luce.",
+	"figures.darker.caption": "Un’imitazione di una stampa che viene più scura dello schermo. Quanto è grande la differenza dipende dallo schermo, dalla carta e dalla luce nella stanza."
+}

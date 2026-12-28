@@ -1,0 +1,20 @@
+{
+	"_source": "17ca5c628c2c",
+	"title": "Diagonalmethode",
+	"summary": "Aus jeder Ecke läuft eine Linie mit 45 Grad, und ein wichtiges Detail, etwa ein Auge, kommt auf eine dieser Linien. Es wurde kein unabhängiger Test der Methode gefunden.",
+	"figures.dog.steps.0.label": "Linien mit 45 Grad",
+	"figures.dog.steps.0.alt": "Ein kleiner weiß-schwarzer Hund auf sonnigem Kies, darüber vier Linien, die mit 45 Grad aus den Ecken kommen. Die Linie aus der unteren rechten Ecke läuft über die Stirn des Hundes, knapp neben einem Auge.",
+	"figures.dog.steps.0.note": "Vier Linien. Keine davon endet in einer Ecke. Eine läuft knapp neben einem Auge vorbei.",
+	"figures.dog.steps.1.label": "Bilddiagonalen",
+	"figures.dog.steps.1.alt": "Dasselbe Foto mit zwei Linien, die gegenüberliegende Ecken verbinden. Sie kreuzen sich in der Bildmitte, und eine von ihnen läuft über die Nase des Hundes.",
+	"figures.dog.steps.1.note": "Zwei Linien von Ecke zu Ecke, in diesem Bild mit etwa 34 Grad. Eine läuft über die Nase.",
+	"figures.dog.caption": "Ein Foto mit zwei Arten von Linien. Die Diagonalmethode verwendet die ersten.",
+	"figures.gull.steps.0.label": "Wie veröffentlicht",
+	"figures.gull.steps.0.alt": "Eine Möwe unter einem Eisengeländer, darüber vier Linien, die mit 45 Grad aus den Ecken kommen. Die Schnabelspitze berührt fast die Stelle, an der sich zwei Linien kreuzen, das Auge liegt abseits von allen.",
+	"figures.gull.steps.0.note": "Die Schnabelspitze liegt fast auf zwei Linien. Das Auge ist von der nächsten Linie etwa 7 Prozent der Bildbreite entfernt.",
+	"figures.gull.steps.1.label": "Auge auf einer Linie",
+	"figures.gull.steps.1.alt": "Dieselbe Möwe, größer in einem engeren Ausschnitt und weiter rechts. Die Linie aus der oberen rechten Ecke läuft durch die Pupille, nahe der Stelle, an der sich zwei Linien kreuzen.",
+	"figures.gull.steps.1.note": "Die Linie aus der oberen rechten Ecke läuft durch die Pupille. Zufällig liegt am Rand des Auges auch eine Kreuzung. Die Schnabelspitze liegt nicht mehr auf den Linien, und die Beine sind außerhalb des Bildes.",
+	"figures.gull.edit": "ein Ausschnitt, der 60 Prozent des veröffentlichten Fotos behält.",
+	"figures.gull.caption": "Das veröffentlichte Foto und ein Ausschnitt, der so gelegt ist, dass eine Linie auf das Auge trifft. Die Linien gehen von den Ecken aus und verschieben sich deshalb mit jedem Zuschnitt."
+}

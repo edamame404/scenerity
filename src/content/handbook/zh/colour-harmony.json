@@ -1,0 +1,23 @@
+{
+	"_source": "e9039890e713",
+	"title": "颜色的搭配",
+	"summary": "有的照片只有一种颜色，有的是几种相邻的颜色，有的让相距很远的颜色形成对照。这篇文章讲怎样在色轮上看懂它们，以及关于和谐的研究在哪里意见不一。",
+	"figures.close.items.0.label": "一种颜色",
+	"figures.close.items.0.note": "有颜色的面积中，十分之九落在色轮上约 7 度的范围内。",
+	"figures.close.items.1.label": "相邻的颜色",
+	"figures.close.items.1.note": "红、橙、黄。有颜色的面积中，十分之九落在约 34 度的范围内。",
+	"figures.close.caption": "色轮上较窄和较宽的一段。度数是在网站上的照片上，按屏幕用的色轮测量的，经过四舍五入。",
+	"figures.three.alt": "蓝天下，粉色花朵和绿色尖叶之间的一座浅色石雕像。标出了三个点：左下方的一朵粉花、雕像上方的一片高叶子和右边的天空。",
+	"figures.three.caption": "粉、绿、蓝。在标出的点上，它们大约位于 344 度、135 度和 204 度，所以绿和蓝彼此的距离，比它们各自到粉色的距离都近。严格的三色搭配，间隔应该都是 120 度。",
+	"figures.strength.steps.0.label": "网站原样",
+	"figures.strength.steps.0.alt": "灰色天空下，一根深红色绳子横过绿色的网。",
+	"figures.strength.steps.0.note": "红色衬着绿色。绳子横过网面的走向很容易看清。",
+	"figures.strength.steps.1.label": "一半颜色",
+	"figures.strength.steps.1.alt": "同一画面，颜色减半。绳子是偏褐的红色，网是偏灰的绿色。",
+	"figures.strength.steps.1.note": "还是那两种颜色，都更接近灰色。",
+	"figures.strength.steps.2.label": "没有颜色",
+	"figures.strength.steps.2.alt": "同一画面，只有灰色。绳子是深灰色，在上方与深色的网部分融合。",
+	"figures.strength.steps.2.note": "在网的浅色部分，绳子仍然清楚。靠近上方时，它融进了深色的网眼里。",
+	"figures.strength.edit": "只降低了颜色的浓度，先减半，再降到零。",
+	"figures.strength.caption": "三种颜色浓度下的红与绿。明度保持原样。"
+}

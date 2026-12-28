@@ -1,0 +1,22 @@
+{
+	"_source": "57310ea5de30",
+	"title": "画面边缘",
+	"summary": "东西可以完整保留，可以被切断，也可以刚好碰到边缘。文章展示每一种会带来什么；关于它的常见建议是教学中的习惯，没有找到相关的检验。",
+	"figures.gondola.steps.0.label": "有空间",
+	"figures.gondola.steps.0.alt": "摩天轮最上面的座舱是完整的，舱顶上方有一条天空。",
+	"figures.gondola.steps.0.note": "顶部四周都是天空。",
+	"figures.gondola.steps.1.label": "刚好碰到",
+	"figures.gondola.steps.1.alt": "同一座摩天轮。最上面座舱的舱顶刚好碰到画面的上边缘。",
+	"figures.gondola.steps.1.note": "舱顶和照片的边缘并成了一条线。",
+	"figures.gondola.steps.2.label": "切断",
+	"figures.gondola.steps.2.alt": "同一座摩天轮。画面的上边缘切掉了最上面座舱的舱顶，摩天轮好像还在往上延伸。",
+	"figures.gondola.steps.2.note": "舱顶不见了。看不出摩天轮往上还有多高。",
+	"figures.gondola.edit": "三张同样大小的裁剪，位置一步一步下移。每张保留网站上那张照片的 41%。",
+	"figures.gondola.caption": "只有裁剪的位置在变。三张照片里，摩天轮都被下边缘切断。",
+	"figures.gull.items.0.label": "网站原样",
+	"figures.gull.items.0.note": "上边缘切断了两只翅膀。喙和脚都在画面里。",
+	"figures.gull.items.1.label": "下一张照片",
+	"figures.gull.items.1.note": "右边缘切掉了喙尖，也切断了一只翅膀。上边缘切断了另一只翅膀。",
+	"figures.gull.caption": "前后紧接着拍的两张照片。海鸥往前飞了，取景也变了，所以第二张里的牌子剩得更少。网站上的那张也更亮一些。",
+	"figures.rings.caption": "横杆从左上角进来，在右边大约一半高的地方出去。两端都看不到。"
+}

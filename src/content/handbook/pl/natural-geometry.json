@@ -1,0 +1,17 @@
+{
+	"_source": "a6cece34bd44",
+	"title": "Fraktale i geometria przyrody",
+	"summary": "Gałęzie, chmury i baldachy z nasionami powtarzają podobne kształty w różnych wielkościach. W kilku badaniach ludzie woleli średnią ilość takich szczegółów, a w jednym wyszło coś innego.",
+	"figures.fennel.steps.0.label": "Jak na stronie",
+	"figures.fennel.steps.0.alt": "Suchy koper włoski na tle wieczornego nieba. Jedna gruba łodyga dzieli się na boczne, a każda z nich kończy się okrągłym baldachem z nasionami. Ramka zaznacza obszar po lewej stronie u dołu, z jednym małym baldachem blisko środka i częścią większego u góry.",
+	"figures.fennel.steps.0.note": "Łodyga dzieli się na boczne, a boczne kończą się baldachami z nasionami. Ramka zaznacza część pokazaną w następnym kroku.",
+	"figures.fennel.steps.1.label": "Jeden baldach",
+	"figures.fennel.steps.1.alt": "To samo zdjęcie przycięte do zaznaczonej części, z większym baldachem uciętym przez górną krawędź. Pośrodku z końca bocznej łodygi rozchodzą się cienkie szypułki, a na każdej jest mały pęczek nasion. Ramka zaznacza jeden pęczek, powyżej środka.",
+	"figures.fennel.steps.1.note": "Cienkie szypułki rozchodzą się z jednego punktu. Mały pęczek w ramce to znowu wachlarz, z jeszcze cieńszych szypułek, każda z nasionem na końcu.",
+	"figures.fennel.edit": "jedno przycięcie, format bez zmian.",
+	"figures.fennel.caption": "Ten sam sposób dzielenia się w kilku wielkościach. Po najmniejszych szypułkach są już nasiona i powtarzanie się kończy.",
+	"figures.branches.caption": "Pień dzieli się na grube gałęzie, a te dzielą się znowu i znowu, aż do cienkich gałązek. Kolorowe kształty ktoś zawiesił na drzewie.",
+	"figures.agave.alt": "Agawa widziana z boku, trochę z góry. Narysowane linie biegną od zamkniętego pąka pośrodku u dołu do czubków pięciu liści, rozłożonych jak wachlarz.",
+	"figures.agave.caption": "Liście rozchodzą się z jednego środka, w którym młode są jeszcze złożone razem. Z boku nie da się zmierzyć kąta między nimi, więc ta strona nie mówi, czy jest to złoty kąt.",
+	"figures.shoots.caption": "Cienkie pędy rozchodzą się wachlarzem z końca grubej gałęzi. Na tle jasnego nieba widać każdą linię, a po prawej, na tle jesiennych drzew, trudniej je śledzić."
+}

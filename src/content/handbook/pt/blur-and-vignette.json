@@ -1,0 +1,18 @@
+{
+	"_source": "caede901f156",
+	"title": "Desfoque acrescentado e cantos mais escuros",
+	"summary": "O desfoque ou os cantos mais escuros acalmam a área em volta do assunto. O desfoque acrescentado segue uma distância estimada, por isso os contornos podem parecer recortados.",
+	"figures.mask.before.label": "Como no site",
+	"figures.mask.after.label": "Tudo desfocado",
+	"figures.mask.after.alt": "A mesma foto com tudo desfocado: o píer, o sinal vermelho, a água e o cisne. Um contorno aproximado está desenhado em volta do corpo, do pescoço e da cabeça do cisne. As pernas estão fora do contorno.",
+	"figures.mask.edit": "a foto inteira foi desfocada por igual.",
+	"figures.mask.caption": "As duas camadas por trás de um desfoque de fundo acrescentado, mostradas em separado. O programa tira da versão nítida o que está dentro do contorno e o resto de uma versão desfocada. Este contorno aproximado deixa as pernas de fora, então elas ficariam desfocadas.",
+	"figures.lens.caption": "Desfoque feito por uma lente. O corrimão está nítido perto da libélula e vai perdendo nitidez em direção à frente: o desfoque muda com a distância ao longo de uma mesma coisa. Um desfoque acrescentado precisa estimar cada uma dessas distâncias.",
+	"figures.corners.items.0.label": "Como no site",
+	"figures.corners.items.0.note": "Luminosidade de 0 a 100: 49 e 41 nos cantos de cima, 64 no meio da borda de cima.",
+	"figures.corners.items.1.label": "Bordas cortadas",
+	"figures.corners.items.1.alt": "A parte central marcada da foto. Os cantos de cima do céu ainda estão mais escuros que o meio dele, e a diferença é menor.",
+	"figures.corners.items.1.note": "Os cantos de cima agora têm 57 e 50, e o meio da borda de cima, 65.",
+	"figures.corners.edit": "as bordas foram cortadas, e nada mais foi mudado.",
+	"figures.corners.caption": "Um céu mais escuro nos cantos. A foto não diz se foi o céu, a lente ou um trabalho posterior que o deixou assim. Cortar as bordas elimina também a parte mais escura."
+}

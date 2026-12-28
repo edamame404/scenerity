@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import type { Lang } from './i18n';
 
 const uk = z.object({ title: z.string(), summary: z.string(), text: z.array(z.string()).optional(), dateLabel: z.string().optional() });
 
@@ -61,8 +62,8 @@ const series = defineCollection({ loader: glob({ pattern: '**/*.json', base: './
 const collages = defineCollection({ loader: glob({ pattern: '**/*.json', base: './src/content/collages' }), schema: album });
 
 
-// the handbook: <slug>.yaml holds an article's data and sample figures, en/<slug>.md and uk/<slug>.md its text (see src/content/handbook/README.md)
-const both = z.object({ en: z.string(), uk: z.string() });
+// the handbook: <slug>.yaml holds an article's data and sample figures, <lang>/<slug>.md its text, <lang>/<slug>.json the yaml's strings in the languages other than en and uk (see src/content/handbook/README.md)
+const both = z.object({ en: z.string(), uk: z.string() }) as unknown as z.ZodType<Record<Lang, string>>;   // src/lib/handbook.ts adds the other languages
 const xy = z.tuple([z.number(), z.number()]), four = z.tuple([z.number(), z.number(), z.number(), z.number()]);
 const shapes = z.array(z.union([
 	z.string(),
@@ -88,6 +89,6 @@ const handbook = defineCollection({
 		sources: z.array(z.strictObject({ name: z.string(), url: z.url() })).default([]),
 	}),
 });
-const handbookText = defineCollection({ loader: glob({ pattern: '{en,uk}/*.md', base: './src/content/handbook' }), schema: z.object({}) });
+const handbookText = defineCollection({ loader: glob({ pattern: ['*/*.md', '!*/glossary.md'], base: './src/content/handbook' }), schema: z.object({}) });
 
 export const collections = { thoughts, thoughtsUk, series, collages, handbook, handbookText };

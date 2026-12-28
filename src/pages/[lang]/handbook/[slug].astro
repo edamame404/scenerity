@@ -3,8 +3,8 @@ import { HANDBOOK_LANGS } from '../../../lib/handbook-langs';
 import { articlePaths } from '../../../lib/handbook';
 import View from '../../../views/HandbookArticle.astro';
 export const getStaticPaths = async () => {
-	const slugs = await articlePaths();
-	return HANDBOOK_LANGS.filter((l) => l !== 'en').flatMap((lang) => slugs.map((slug) => ({ params: { lang, slug } })));
+	const all = await Promise.all(HANDBOOK_LANGS.filter((l) => l !== 'en').map(async (lang) => (await articlePaths(lang)).map((slug) => ({ params: { lang, slug } }))));
+	return all.flat();
 };
 ---
 <View slug={Astro.params.slug!} />

@@ -1,0 +1,21 @@
+{
+	"title": "Ce qui est net et ce qui est flou",
+	"summary": "La partie de la scène qui paraît nette, du plus près au plus loin. L’ouverture, la distance et la focale la modifient ensemble.",
+	"figures.chandeliers.steps.0.label": "Photo entière",
+	"figures.chandeliers.steps.0.alt": "Une rangée de lustres en cristal qui s’éloigne dans l’obscurité. Trois rectangles marquent des parties du premier, du deuxième et des derniers.",
+	"figures.chandeliers.steps.0.note": "Les rectangles montrent les parties agrandies dans les trois étapes suivantes.",
+	"figures.chandeliers.steps.1.label": "Premier",
+	"figures.chandeliers.steps.1.alt": "Une partie du premier lustre, agrandie. Les cristaux taillés et l’armature sombre ont des contours nets.",
+	"figures.chandeliers.steps.1.note": "On voit les facettes des cristaux.",
+	"figures.chandeliers.steps.2.label": "Deuxième",
+	"figures.chandeliers.steps.2.alt": "Une partie du deuxième lustre, agrandie. Les cristaux sont de petites taches claires aux contours flous.",
+	"figures.chandeliers.steps.2.note": "Les cristaux sont devenus des taches claires.",
+	"figures.chandeliers.steps.3.label": "Derniers",
+	"figures.chandeliers.steps.3.alt": "Les derniers lustres, agrandis. Des disques ronds et clairs se détachent sur une brume brune, et on ne voit plus l’armature.",
+	"figures.chandeliers.steps.3.note": "Les taches sont des disques ronds, et l’armature a disparu.",
+	"figures.chandeliers.edit": "trois parties ont été découpées, toutes à la même échelle. Rien n’a été rendu flou ni plus net.",
+	"figures.chandeliers.caption": "Chaque lustre est plus flou que celui qui le précède. Sur la petite version de la photo entière, le deuxième peut encore paraître assez net.",
+	"figures.doll.caption": "Du flou devant le sujet. La grille en fer forgé, tout près de l’appareil, s’étale en formes pâles, tandis que la poupée et l’autel derrière elle gardent leurs détails.",
+	"figures.ring.caption": "Deux anneaux sur une même porte. Celui de droite est net, celui de gauche est flou. La photo seule ne dit pas quelle ouverture ni quelle distance ont donné ce résultat.",
+	"_source": "f146ec325ffb"
+}

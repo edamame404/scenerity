@@ -1,0 +1,15 @@
+{
+	"_source": "48acce1eedfe",
+	"title": "RAW, JPEG e HEIF",
+	"summary": "Un file RAW conserva più dati e va sviluppato. Un JPEG è pronto subito e lascia meno margine per le modifiche.",
+	"figures.two-files.steps.0.label": "JPEG della fotocamera",
+	"figures.two-files.steps.0.alt": "Una villa al sole in riva a un lago, sotto pesanti nuvole grigie. I colori sono spenti e caldi, e il prato, il vialetto e l’albero a sinistra sono quasi neri.",
+	"figures.two-files.steps.1.label": "JPEG schiarito",
+	"figures.two-files.steps.1.alt": "Il JPEG reso più chiaro. Il prato e il vialetto si vedono, in colori smorti, e gran parte della zona alta del cielo è bianco uniforme.",
+	"figures.two-files.steps.2.label": "RAW sviluppato",
+	"figures.two-files.steps.2.alt": "Il file RAW dello stesso scatto. Le nuvole sono grigio-azzurre e l’erba è di un verde più intenso, ma il prato, il vialetto e l’albero sono ancora molto scuri.",
+	"figures.two-files.steps.3.label": "RAW schiarito",
+	"figures.two-files.steps.3.alt": "Il file RAW sviluppato più chiaro. L’erba è verde brillante, i rami dell’albero risaltano e in alto si vedono ancora nuvole pallide.",
+	"figures.two-files.edit": "il JPEG è stato schiarito di due stop, cioè quattro volte la luce.",
+	"figures.two-files.caption": "Uno scatto, salvato dalla fotocamera in due file. I colori sono diversi perché nel JPEG sono già mescolate le impostazioni di colore della fotocamera, che il programma usato per sviluppare il RAW non ha applicato. Tutte e due le versioni schiarite sono state impostate su due stop in più. Il JPEG ha ricevuto esattamente questo, e circa un quinto è diventato bianco uniforme. Il programma per il RAW fa altro da solo: il prato e il vialetto sono risultati più chiari di circa 2,6 stop, e le parti più chiare sono state attenuate. Quindi le differenze nel terreno e nel cielo non dipendono solo dai file."
+}

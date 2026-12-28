@@ -1,0 +1,23 @@
+{
+	"_source": "2f3c751b2b86",
+	"title": "Histograma e perda de detalhes",
+	"summary": "Um pequeno gráfico de quantos pixels escuros, médios e claros uma foto tem. Ele pode mostrar quando áreas muito claras ou muito escuras perderam os detalhes.",
+	"figures.tree.steps.0.label": "Como no site",
+	"figures.tree.steps.0.alt": "Uma árvore escura sobre um gramado verde, sob um céu pálido, com o gráfico da foto desenhado sobre a grama. A linha tem uma pilha alta perto da borda esquerda, desce em direção à direita e sobe até uma segunda pilha alta na borda direita.",
+	"figures.tree.steps.0.note": "O céu forma a pilha alta na borda direita. Cerca de 11% da foto é branco quase puro.",
+	"figures.tree.steps.1.label": "Mais escura",
+	"figures.tree.steps.1.alt": "A mesma árvore, mais escura, sob um céu de cinza uniforme. A linha do gráfico foi empurrada para a esquerda, e o terço direito está vazio.",
+	"figures.tree.steps.1.note": "O gráfico vai para a esquerda. O céu branco fica cinza, e nenhuma nuvem nova aparece nele.",
+	"figures.tree.steps.2.label": "Mais clara",
+	"figures.tree.steps.2.alt": "A mesma árvore, mais clara, sob um céu branco liso. A borda direita do gráfico está cheia, e os galhos finos estão mais pálidos.",
+	"figures.tree.steps.2.note": "O gráfico vai para a direita. Agora cerca de 32% é branco quase puro.",
+	"figures.tree.edit": "a luz da foto pronta foi mudada em um ponto e meio de exposição, para menos e para mais.",
+	"figures.tree.caption": "Os gráficos foram calculados a partir destas imagens, e as linhas estão levemente suavizadas. As pilhas mais altas foram cortadas no alto da área do gráfico para que o resto possa ser visto.",
+	"figures.ends.items.0.alt": "Três colunas antigas contra um céu quase branco, com o gráfico da foto embaixo à esquerda. A pilha alta fica na borda direita.",
+	"figures.ends.items.0.label": "Pende para a direita",
+	"figures.ends.items.0.note": "Cerca de 28% da foto é branco quase puro.",
+	"figures.ends.items.1.alt": "Uma mancha de sol sobre uma esteira escura, com o gráfico da foto embaixo à esquerda. A pilha alta fica na borda esquerda, e há uma elevação mais baixa perto da direita.",
+	"figures.ends.items.1.label": "Pende para a esquerda",
+	"figures.ends.items.1.note": "Cerca de 40% da foto é preto quase puro.",
+	"figures.ends.caption": "Duas formas de duas cenas. Um céu branco e uma sombra preta fazem, os dois, uma pilha em uma borda, quer alguém quisesse detalhes ali, quer não."
+}

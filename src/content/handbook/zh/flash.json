@@ -1,0 +1,20 @@
+{
+	"_source": "4c386b6b1d65",
+	"title": "闪光灯",
+	"summary": "闪光灯是从相机或相机旁边发出的一道极短的光。它把近处的东西照得很亮，几乎照不到远处。",
+	"figures.reach.alt": "夜里被闪光灯照亮的淡粉色樱花。左半边画了三个框：最低的框在前面明亮的花上，最高的框在后面较暗的花上，紧挨它下方的小框在一处黑色空隙上。",
+	"figures.reach.caption": "被闪光灯照亮的樱花。以 0（黑）到 100（白）为标尺，最低的框里，花的明度中位数约为 88：框里一半比它亮，一半比它暗。最高的框里，花看起来更靠后，约为 43，它下方的空隙约为 2。实际距离不详。",
+	"figures.power.steps.0.label": "网站原样",
+	"figures.power.steps.0.alt": "网站原样的樱花。前面的花是淡粉色，看得清花瓣，后面的花较暗。",
+	"figures.power.steps.1.label": "一半的光",
+	"figures.power.steps.1.alt": "同样的樱花，更暗。前面的花变成灰粉色，角落里的花隐入黑暗。",
+	"figures.power.steps.1.note": "相当于闪光强度减少一挡，比如从 1/4 变为 1/8。",
+	"figures.power.steps.2.label": "两倍的光",
+	"figures.power.steps.2.alt": "同样的樱花，更亮。前面许多花成了看不出花瓣的白块，它们后面露出了更多的花。",
+	"figures.power.steps.2.note": "后面的花显现出来，前面许多花变白，失去了花瓣的细节。",
+	"figures.power.edit": "整张图片调暗一挡，或调亮一挡。",
+	"figures.power.caption": "对闪光强度的模仿。它均匀地改变已经完成的图片。这之所以接近改变闪光强度，只是因为这里几乎所有的光看起来都来自闪光灯。",
+	"figures.daylight.items.0.label": "白天",
+	"figures.daylight.items.1.label": "夜里用闪光灯",
+	"figures.daylight.caption": "两张照片里的粉色樱花。白天，枝条后面的墙也被照亮。夜里，闪光灯照亮枝条，枝条之间的空隙仍是黑的。"
+}

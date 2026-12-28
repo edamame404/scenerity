@@ -1,0 +1,21 @@
+{
+	"_source": "aae1f835f7d7",
+	"title": "色彩空间与位深",
+	"summary": "色彩空间决定文件能描述哪些颜色，位深决定这些颜色之间的级差有多细。忽略色彩空间的软件，会显示出别的颜色。",
+	"figures.flower.before.label": "网站原样",
+	"figures.flower.after.alt": "同一朵鹤望兰，颜色淡了一些。橙色的花瓣和绿色的叶子都稍微偏灰。",
+	"figures.flower.after.label": "忽略色彩空间",
+	"figures.flower.edit": "颜色的浓度降低了 16%。",
+	"figures.flower.caption": "模拟一个 Adobe RGB 文件被软件当作 sRGB 读取的样子。降低多少是测量出来的：把这张照片转换成 Adobe RGB，再把它的数字当作 sRGB 读取，照片里有代表性的部分颜色淡了约 16%。",
+	"figures.bands.steps.0.label": "网站原样",
+	"figures.bands.steps.0.alt": "明亮天空前一台深色的风力发电机，黑白照片。天空从轮毂后面的光亮处，平滑地过渡到右上方的深灰。",
+	"figures.bands.steps.0.note": "天空的变化很平滑，上面布满胶片颗粒。",
+	"figures.bands.steps.1.label": "十级灰",
+	"figures.bands.steps.1.alt": "同一台风力发电机，只有十级灰。一圈圈均匀的灰色围着光亮处，边界参差不齐，布满斑点。",
+	"figures.bands.steps.1.note": "出现了色带。颗粒打散了它们的边界。",
+	"figures.bands.steps.2.label": "十级灰，颗粒已抹平",
+	"figures.bands.steps.2.alt": "同一台风力发电机，经过模糊，只有十级灰。天空里的色带边界清楚，像地图上的等高线。",
+	"figures.bands.steps.2.note": "没有了颗粒，边界很清楚。",
+	"figures.bands.edit": "影调减少到十级灰；最后一个版本先做了模糊。",
+	"figures.bands.caption": "特意做出来的色带，级数比任何相机文件都少得多。8 位文件有 256 级。"
+}

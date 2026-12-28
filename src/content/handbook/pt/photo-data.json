@@ -1,0 +1,13 @@
+{
+	"_source": "cc27c1bd59b9",
+	"title": "O que o arquivo guarda",
+	"summary": "Uma foto pode levar consigo a velocidade do obturador, a abertura, o ISO, a data e o lugar. As anotações mostram como ela foi feita, e o lugar pode ser algo que se queira manter privado.",
+	"figures.lunch.items.0.label": "Tempo curto",
+	"figures.lunch.items.1.label": "Tempo mais longo",
+	"figures.lunch.caption": "Compare as anotações embaixo das duas fotos. A distância focal e a abertura são as mesmas. O tempo de exposição da primeira é cerca de 300 vezes mais curto, e o ISO dela é 8 vezes mais alto.",
+	"figures.kept.items.0.label": "Restam algumas anotações",
+	"figures.kept.items.0.note": "A velocidade do obturador, a abertura e o ISO estão lá. As anotações próprias do fabricante sumiram.",
+	"figures.kept.items.1.label": "Não resta nenhuma anotação da câmera",
+	"figures.kept.items.1.note": "O arquivo contém a imagem, sem nenhum ajuste da câmera.",
+	"figures.kept.caption": "Duas fotos do mesmo modelo de câmera. Os arquivos lidos para este artigo têm menos pixels do que essa câmera registra, e faltam anotações neles, por isso provavelmente foram salvos de novo depois da foto. O que cada um conservou é diferente."
+}

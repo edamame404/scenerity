@@ -1,0 +1,16 @@
+{
+	"_source": "5f1859b67421",
+	"title": "ISO e ruído",
+	"summary": "O ISO deixa a imagem mais clara sem acrescentar luz. Quando ele é alto, pontinhos finos (ruído) costumam aparecer mais, e sobra menos margem para as partes claras.",
+	"figures.park.items.0.label": "ISO mais baixo",
+	"figures.park.items.1.label": "O dobro do ISO",
+	"figures.park.caption": "O mesmo parque com poucos segundos de diferença, com o mesmo tempo e a mesma abertura. Só o ISO foi mudado, em um ponto, e a segunda foto é mais clara. A câmera também foi deslocada e girada um pouco. Com essa diferença de ISO, é difícil ver uma mudança no ruído, e a própria câmera acrescentou um leve efeito de grão às duas.",
+	"figures.noise.steps.0.label": "Como no site",
+	"figures.noise.steps.0.alt": "Uma gaivota acima de uma placa amarela contra um céu cinza e nublado.",
+	"figures.noise.steps.1.label": "Um pouco de ruído",
+	"figures.noise.steps.1.alt": "A mesma gaivota com ruído fino acrescentado. Ele aparece sobretudo no céu.",
+	"figures.noise.steps.2.label": "Muito ruído",
+	"figures.noise.steps.2.alt": "A mesma gaivota com ruído forte acrescentado. O céu parece arenoso, e as marcas pequenas da placa são mais difíceis de ver.",
+	"figures.noise.edit": "pontinhos aleatórios foram acrescentados por igual em toda a imagem.",
+	"figures.noise.caption": "Uma imitação de ruído. O ruído real é irregular, tende a aparecer mais nas partes escuras e pode ter pontinhos coloridos."
+}

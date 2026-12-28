@@ -1,0 +1,14 @@
+{
+	"_source": "19b985f52e11",
+	"title": "Nível e inclinação",
+	"summary": "O quanto a câmera foi girada para um lado. Uma inclinação pequena é fácil de ver em uma linha comprida e plana, como o mar; uma grande pode parecer uma escolha.",
+	"figures.turn.edit": "o seu navegador gira a foto e a amplia só o bastante para não deixar cantos vazios.",
+	"figures.turn.caption": "Mova o controle para girar a foto. A linha tracejada continua na horizontal. O número mostra quanto da imagem sobra depois que os cantos são cortados.",
+	"figures.two.before.label": "Como no site",
+	"figures.two.after.alt": "O mesmo barco e o mesmo litoral girados 2 graus no sentido horário. A linha do litoral agora desce para a direita.",
+	"figures.two.after.label": "Girada 2°",
+	"figures.two.edit": "girada 2 graus no sentido horário e cortada no mesmo formato.",
+	"figures.two.caption": "O mesmo litoral, como no site e girado 2 graus. Na divisa entre as duas dá para ver o quanto a linha se desloca.",
+	"figures.shore.caption": "Duas bordas na margem distante, medidas na foto. Elas estão a 0,3 e a 0,2 grau da horizontal.",
+	"figures.beams.caption": "Aqui as vigas têm uma inclinação de 10 a 11 graus, e o poste está a menos de 1 grau da vertical. Linhas inclinadas, sozinhas, não mostram se a câmera estava inclinada."
+}

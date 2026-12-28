@@ -1,0 +1,71 @@
+{
+	"handbook": "Handbuch",
+	"title": "Handbuch",
+	"line": "Kameraeinstellungen, Bildaufbau, Licht und Bearbeitung, ein Thema nach dem anderen: was es ist, was sich ändert, wenn man es verändert, und was das kostet. Die Beispiele sind meine eigenen Fotos. Was zu einem Foto passt, entscheiden Sie.",
+	"desc": "Ein Fotografie-Handbuch in einfachen Worten, mit Beispielfotos: Kameraeinstellungen, Bildaufbau, Licht und Bearbeitung.",
+	"chaptersLabel": "Kapitel",
+	"related": "Verwandte Themen",
+	"sources": "Quellen",
+	"prev": "Vorheriger Artikel",
+	"next": "Nächster Artikel",
+	"nav": "Weitere Artikel",
+	"kinds": {
+		"method": "Methode",
+		"setting": "Einstellung",
+		"geometry": "Geometrie",
+		"light": "Licht",
+		"editing": "Bearbeitung",
+		"file": "Datei"
+	},
+	"lines": "Linien anzeigen",
+	"before": "Vorher",
+	"after": "Nachher",
+	"slide": "Grenze zwischen den beiden Fassungen verschieben",
+	"shown": "{n} % der ersten Fassung",
+	"pick": "Fassung wählen",
+	"angle": "Foto drehen",
+	"deg": "{a}°, {k} % des Fotos bleiben",
+	"reset": "Wie veröffentlicht",
+	"drawn": "Linien für diesen Artikel gezeichnet.",
+	"edited": "Für diesen Artikel bearbeitet, das Originalfoto ist unverändert:",
+	"from": "Album",
+	"ev": "Belichtungskorrektur {v} EV",
+	"raw": "Für diesen Artikel aus der RAW-Datei entwickelt",
+	"noSettings": "Aufnahmedaten nicht aufgezeichnet",
+	"unknown": "Aufnahmedaten nicht bekannt",
+	"eq": "{n} mm bezogen auf Kleinbild",
+	"chapters": {
+		"frame": {
+			"title": "Was ins Bild kommt",
+			"summary": "Wo die Dinge im Bild liegen, wie groß sie sind und was sie umgibt. Zum Ausprobieren reicht jede Kamera und jedes Handy."
+		},
+		"lines": {
+			"title": "Linien, Formen und Muster",
+			"summary": "Die Geometrie, die schon in der Szene steckt: wie sie heißt, wie man sie misst und was über ihre Wirkung bekannt ist."
+		},
+		"depth": {
+			"title": "Tiefe und Standort",
+			"summary": "Wie ein flaches Foto Entfernung zeigt und was sich ändert, wenn Sie die Kamera bewegen."
+		},
+		"light": {
+			"title": "Licht und Farbe lesen",
+			"summary": "Was Licht und Farben in einer Szene tun, noch bevor eine Einstellung geändert wird."
+		},
+		"exposure": {
+			"title": "Wie viel Licht die Kamera aufnimmt",
+			"summary": "Die Einstellungen, die ein Foto heller oder dunkler machen, und was jede von ihnen sonst noch verändert."
+		},
+		"focus": {
+			"title": "Fokus, Objektiv und ruhige Kamera",
+			"summary": "Was scharf wird, was weich wird und warum."
+		},
+		"colour-and-file": {
+			"title": "Farbeinstellungen und die Datei",
+			"summary": "Wie die Kamera festlegt, was Weiß ist, wie sie das Bild entwickelt und was sie speichert."
+		},
+		"editing": {
+			"title": "Bearbeitung Schritt für Schritt",
+			"summary": "Was jeder Bearbeitungsschritt an einem fertigen Foto verändert und was er kostet. Jedes Beispiel ist eine Bearbeitung, die für den Artikel gemacht wurde."
+		}
+	}
+}

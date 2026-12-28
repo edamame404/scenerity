@@ -1,0 +1,12 @@
+{
+	"_source": "03b7f761fcfe",
+	"title": "Focar uma vez ou continuar acompanhando",
+	"summary": "A câmera pode focar uma vez e manter o foco, ou continuar ajustando enquanto o assunto se move. Cada modo erra em situações diferentes.",
+	"figures.still.items.0.label": "Fica onde está",
+	"figures.still.items.0.note": "A distância até o banco só muda quando a câmera se move.",
+	"figures.still.items.1.label": "Move-se",
+	"figures.still.items.1.note": "A distância até uma ave em voo pode mudar entre o foco e a foto.",
+	"figures.still.caption": "Duas situações para as quais os dois modos foram feitos. Não se informa aqui qual modo de foco foi usado nestas fotos, e uma foto não mostra isso.",
+	"figures.runner.caption": "Um corredor em um caminho de parque, marcado com um retângulo. Quem vem na direção da câmera a 3 metros por segundo está 60 centímetros mais perto depois de um quinto de segundo.",
+	"figures.glass.caption": "Vidros lisos, formas suaves atrás de vidro fosco e caixilhos que se repetem. Pouco contraste, vidro e padrões repetidos estão todos na lista de um fabricante com coisas difíceis para o foco automático. Já os caixilhos pretos têm contornos bem definidos."
+}

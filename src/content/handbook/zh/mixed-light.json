@@ -1,0 +1,21 @@
+{
+	"_source": "383352ae3b04",
+	"title": "几种光同时出现",
+	"summary": "一张照片里既有灯又有窗，就有两种颜色的光。一个白平衡设置可以适合其中一种，或者落在两者之间。",
+	"figures.door.caption": "同一扇浅色柜门上的两个点。上面的点靠近天花板上的灯带，明显更黄。下面的点接近灰色，略带绿色。当时开着哪些灯没有记录，有些黄色也可能是木质天花板反射的光。",
+	"figures.choice.steps.0.label": "网站原样",
+	"figures.choice.steps.0.alt": "一间厨房，有长长的白色台面、两只白花瓶和天花板上的灯带。左边高柜门的上部偏黄，下部更灰。",
+	"figures.choice.steps.0.note": "柜门上部偏黄，台面接近没有偏色。",
+	"figures.choice.steps.1.label": "按上部设定",
+	"figures.choice.steps.1.alt": "同一间厨房，更蓝。柜门上部现在是灰色，下部、台面和花瓶看起来是蓝的。",
+	"figures.choice.steps.1.note": "柜门上部是灰色。下部、台面和花瓶变蓝。",
+	"figures.choice.steps.2.label": "两者之间",
+	"figures.choice.steps.2.alt": "同一间厨房，设置介于另外两种之间。柜门上部略微发黄，下部略微发蓝。",
+	"figures.choice.steps.2.note": "上部还有一点黄，下部有一点蓝。",
+	"figures.choice.steps.3.label": "按下部设定",
+	"figures.choice.steps.3.alt": "同一间厨房，比网站上的照片略粉。柜门下部是灰色，上部偏黄。",
+	"figures.choice.steps.3.note": "下部接近灰色。上部偏黄，台面偏粉。",
+	"figures.choice.edit": "每次对整张照片做一种颜色调整，沿蓝到橙、绿到粉两个方向移动。",
+	"figures.choice.caption": "模仿三种白平衡设置，是用成品照片做的。用相机或 RAW 文件，得到的颜色会有些不同。",
+	"figures.barrier.caption": "同一个浅色顶盖上的两个点。上面的点偏蓝。下面的点在红灯旁边，是粉色的。"
+}

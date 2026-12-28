@@ -1,0 +1,18 @@
+{
+	"_source": "95d5e64efda8",
+	"title": "Focar à mão",
+	"summary": "Você mesmo gira o anel. A câmera pode ajudar com uma imagem ampliada ou contornos coloridos, e isso leva mais tempo.",
+	"figures.flowers.caption": "Foco feito à mão, como a câmera registrou. O galho com espinhos e os raminhos em torno do meio estão nítidos, e as folhas à direita, menos. Não está registrado se uma imagem ampliada ou contornos ajudaram.",
+	"figures.helpers.steps.0.label": "Como no site",
+	"figures.helpers.steps.0.alt": "Pedrinhas, a maioria clara, sobre uma grande rocha avermelhada ao sol. As pedras bem mais atrás estão desfocadas.",
+	"figures.helpers.steps.0.note": "As pedrinhas do meio estão nítidas. As mais próximas estão um pouco menos nítidas, e o chão bem mais atrás está desfocado.",
+	"figures.helpers.steps.1.label": "Contornos",
+	"figures.helpers.steps.1.alt": "As mesmas pedrinhas com linhas coloridas ao longo das bordas mais fortes delas e de suas sombras. Não há linhas nas pedras desfocadas de trás.",
+	"figures.helpers.steps.1.note": "As linhas seguem as bordas fortes, inclusive as das sombras. Algumas contornam as pedrinhas mais próximas, que estão um pouco menos nítidas.",
+	"figures.helpers.steps.2.label": "Ampliada",
+	"figures.helpers.steps.2.alt": "O meio da mesma foto, ampliado três vezes. Dá para ver os grãos e as rachaduras das pedrinhas, e o resto da cena sumiu.",
+	"figures.helpers.steps.2.note": "É fácil avaliar os detalhes pequenos, e o quadro fica fora de vista.",
+	"figures.helpers.edit": "a última etapa é uma parte da foto, cortada e ampliada.",
+	"figures.helpers.caption": "Uma imitação de dois recursos de ajuda. Os contornos foram encontrados na foto pronta por um pequeno programa feito para este artigo e limitados às pedrinhas; os contornos de uma câmera podem ter outra aparência.",
+	"figures.mesh.caption": "Folhas atrás de uma tela fina de janela. Aqui a tela está nítida, e as folhas, desfocadas. Com o anel, você poderia escolher qualquer uma das duas."
+}

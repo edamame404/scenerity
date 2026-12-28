@@ -1,0 +1,23 @@
+{
+	"title": "Équilibre et poids visuel",
+	"summary": "Les choses grandes, claires ou colorées semblent tirer l’image de leur côté. Dans des tests avec des formes simples, les images très déséquilibrées déplaisaient, mais pour des images de choses de tous les jours, l’équilibre expliquait peu.",
+	"figures.caps.alt": "Le bas d’une pizza dans sa boîte et, au-dessous, deux capsules de bouteille sur une surface grise. Une ligne en pointillé descend au milieu de la photo. De chaque côté, à la même distance, une capsule est entourée d’un cadre.",
+	"figures.caps.caption": "Les deux capsules ont presque la même taille, et le centre de chacune est à environ 17 % de la largeur de la ligne du milieu. La pizza remplit le haut de l’image des deux côtés de la ligne.",
+	"figures.gull.steps.0.label": "Version publiée",
+	"figures.gull.steps.0.alt": "Un grand palmier sombre aux feuilles en éventail en haut à droite et une petite mouette blanche dans l’herbe en bas à gauche, chacun dans un cadre dessiné. La ligne du milieu, en pointillé, traverse la partie gauche du palmier.",
+	"figures.gull.steps.0.note": "Le cadre autour du palmier est environ 45 fois plus grand que celui qui entoure la mouette.",
+	"figures.gull.steps.1.label": "Sans la mouette dans l’herbe",
+	"figures.gull.steps.1.alt": "Un recadrage qui laisse la mouette de l’herbe hors de l’image. Le palmier remplit le milieu et la droite, et le côté gauche est surtout de l’herbe unie. Une deuxième mouette, petite et floue, vole au bord, en haut à gauche.",
+	"figures.gull.steps.1.note": "Le côté gauche est surtout de l’herbe. La petite forme floue en haut est une autre mouette, en vol.",
+	"figures.gull.steps.2.label": "Mouette gardée, palmier coupé",
+	"figures.gull.steps.2.alt": "Un recadrage de même taille, avec la mouette près du bord gauche. Le palmier est coupé en haut et à droite et occupe la partie en haut à droite, à partir d’un point situé à gauche de la ligne du milieu, en pointillé.",
+	"figures.gull.steps.2.note": "On voit moins le palmier, et la mouette est plus près du bord.",
+	"figures.gull.edit": "deux recadrages à des endroits différents, chacun garde environ la moitié de la photo publiée.",
+	"figures.gull.caption": "Une grande chose sombre d’un côté, une petite chose claire de l’autre. Les deux recadrages changent ce qu’il reste de chacune.",
+	"figures.masses.before.label": "Version publiée",
+	"figures.masses.after.alt": "La même vue en gris et très floue. Une masse sombre se trouve à gauche de la ligne du milieu, en pointillé ; à droite, une petite tache claire, la villa, sous une traînée grise de branches. En bas, le sol est sombre des deux côtés.",
+	"figures.masses.after.label": "Gris et flou",
+	"figures.masses.edit": "couleur supprimée et image entière rendue très floue.",
+	"figures.masses.caption": "Sans les détails, il reste d’un côté un grand arbre sombre, et de l’autre une petite maison claire sous une traînée grise de branches. Les tons sombres couvrent environ 58 % de la moitié gauche de la photo publiée et 49 % de la moitié droite.",
+	"_source": "bd4ad2f6b07d"
+}

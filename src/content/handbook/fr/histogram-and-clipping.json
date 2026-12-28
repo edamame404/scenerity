@@ -1,0 +1,23 @@
+{
+	"_source": "2f3c751b2b86",
+	"title": "Histogramme et détails perdus",
+	"summary": "Un petit graphique qui indique combien de points sombres, moyens et clairs contient une photo. Il peut montrer que des zones très claires ou très sombres ont perdu leurs détails.",
+	"figures.tree.steps.0.label": "Version publiée",
+	"figures.tree.steps.0.alt": "Un arbre sombre au-dessus d’une pelouse verte, sous un ciel pâle, avec le graphique de la photo dessiné sur l’herbe. La ligne forme un tas haut près du bord gauche, descend vers la droite et remonte en un second tas haut au bord droit.",
+	"figures.tree.steps.0.note": "Le ciel forme le tas haut au bord droit. Environ 11 % de la photo est d’un blanc presque pur.",
+	"figures.tree.steps.1.label": "Plus sombre",
+	"figures.tree.steps.1.alt": "Le même arbre, en plus sombre, sous un ciel d’un gris uniforme. La ligne du graphique est repoussée vers la gauche, et le tiers droit est vide.",
+	"figures.tree.steps.1.note": "Le graphique se déplace vers la gauche. Le ciel blanc devient gris, et aucun nouveau nuage n’y apparaît.",
+	"figures.tree.steps.2.label": "Plus clair",
+	"figures.tree.steps.2.alt": "Le même arbre, en plus clair, sous un ciel d’un blanc uni. Le bord droit du graphique est plein, et les fines branches sont plus pâles.",
+	"figures.tree.steps.2.note": "Le graphique se déplace vers la droite. Environ 32 % de la photo est maintenant d’un blanc presque pur.",
+	"figures.tree.edit": "la lumière de la photo terminée a été modifiée d’un cran et demi, en moins et en plus.",
+	"figures.tree.caption": "Les graphiques ont été calculés à partir de ces images, et les lignes sont légèrement lissées. Les tas les plus hauts sont coupés en haut du cadre pour que le reste soit visible.",
+	"figures.ends.items.0.alt": "Trois colonnes antiques devant un ciel presque blanc, avec le graphique de la photo en bas à gauche. Le tas haut se trouve au bord droit.",
+	"figures.ends.items.0.label": "Penché à droite",
+	"figures.ends.items.0.note": "Environ 28 % de la photo est d’un blanc presque pur.",
+	"figures.ends.items.1.alt": "Une tache de soleil sur un tapis sombre, avec le graphique de la photo en bas à gauche. Le tas haut se trouve au bord gauche, avec une bosse plus basse près du bord droit.",
+	"figures.ends.items.1.label": "Penché à gauche",
+	"figures.ends.items.1.note": "Environ 40 % de la photo est d’un noir presque pur.",
+	"figures.ends.caption": "Deux formes issues de deux scènes. Un ciel blanc et une ombre noire forment tous deux un tas contre un bord, que l’on ait voulu ou non des détails à cet endroit."
+}

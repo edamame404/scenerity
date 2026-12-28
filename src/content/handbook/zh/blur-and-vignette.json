@@ -1,0 +1,18 @@
+{
+	"_source": "caede901f156",
+	"title": "添加模糊与暗角",
+	"summary": "模糊或暗角会让主体周围的区域不那么抢眼。添加的模糊依据估计的距离，所以边缘可能像是剪出来的。",
+	"figures.mask.before.label": "网站原样",
+	"figures.mask.after.label": "全部模糊",
+	"figures.mask.after.alt": "同一张照片，所有东西都模糊了：码头、红色标志、水和天鹅。天鹅的身体、脖子和头周围画了一条粗略的轮廓线。它的腿在轮廓线外面。",
+	"figures.mask.edit": "整张照片做了同样程度的模糊。",
+	"figures.mask.caption": "添加背景模糊时用到的两层，这里分开来看。软件从清晰的版本里取轮廓线以内的部分，其余部分取自模糊的版本。这条粗略的轮廓线没有包括腿，所以腿会变模糊。",
+	"figures.lens.caption": "镜头造成的模糊。栏杆在蜻蜓附近是清晰的，越往前越柔和，所以在同一件东西上，模糊也随距离变化。添加的模糊则需要估计其中每一处的距离。",
+	"figures.corners.items.0.label": "网站原样",
+	"figures.corners.items.0.note": "亮度（满值 100）：上方两角是 49 和 41，上边缘中间是 64。",
+	"figures.corners.items.1.label": "裁掉边缘",
+	"figures.corners.items.1.alt": "照片中间标出的部分。天空的上方两角仍然比中间暗，但差别变小了。",
+	"figures.corners.items.1.note": "上方两角现在是 57 和 50，上边缘中间是 65。",
+	"figures.corners.edit": "裁掉了边缘，其他什么都没有改动。",
+	"figures.corners.caption": "四角较暗的天空。从照片本身看不出，这是天空、镜头还是后来的处理造成的。裁掉边缘，也就裁掉了最暗的部分。"
+}

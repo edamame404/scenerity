@@ -1,0 +1,20 @@
+{
+	"_source": "17ca5c628c2c",
+	"title": "Metoda przekątnych",
+	"summary": "Z każdego rogu wychodzi linia pod kątem 45°, a na jednej z tych linii umieszcza się ważny szczegół, na przykład oko. Nie znaleziono żadnego niezależnego testu tej metody.",
+	"figures.dog.steps.0.label": "Linie pod kątem 45°",
+	"figures.dog.steps.0.alt": "Mały biało-czarny pies na żwirze w słońcu i cztery linie wychodzące z rogów pod kątem 45 stopni. Linia z prawego dolnego rogu przechodzi przez czoło psa, tuż obok jednego oka.",
+	"figures.dog.steps.0.note": "Cztery linie. Żadna nie kończy się w rogu. Jedna przechodzi tuż obok oka.",
+	"figures.dog.steps.1.label": "Przekątne kadru",
+	"figures.dog.steps.1.alt": "To samo zdjęcie z dwiema liniami łączącymi przeciwległe rogi. Krzyżują się pośrodku kadru, a jedna z nich przechodzi przez nos psa.",
+	"figures.dog.steps.1.note": "Dwie linie z rogu do rogu, w tym kadrze pod kątem około 34°. Jedna przechodzi przez nos.",
+	"figures.dog.caption": "Jedno zdjęcie z dwoma zestawami linii. Metoda przekątnych korzysta z pierwszego.",
+	"figures.gull.steps.0.label": "Jak na stronie",
+	"figures.gull.steps.0.alt": "Mewa pod żelazną poręczą i cztery linie wychodzące z rogów pod kątem 45 stopni. Czubek dzioba prawie dotyka miejsca, w którym krzyżują się dwie linie, a oko leży z dala od wszystkich.",
+	"figures.gull.steps.0.note": "Czubek dzioba leży prawie na dwóch liniach. Oko od najbliższej dzieli około 7% szerokości kadru.",
+	"figures.gull.steps.1.label": "Oko na linii",
+	"figures.gull.steps.1.alt": "Ta sama mewa, większa w ciaśniejszym kadrze i przesunięta w prawo. Linia z prawego górnego rogu przechodzi przez źrenicę jej oka, blisko miejsca, w którym krzyżują się dwie linie.",
+	"figures.gull.steps.1.note": "Linia z prawego górnego rogu przechodzi przez źrenicę. Przypadkiem na skraju oka leży też przecięcie linii. Czubek dzioba jest poza liniami, a nogi poza kadrem.",
+	"figures.gull.edit": "przycięty kadr, który zachowuje 60% opublikowanego zdjęcia.",
+	"figures.gull.caption": "Opublikowane zdjęcie i kadr przycięty tak, żeby linia trafiła w oko. Linie zaczynają się w rogach, więc przesuwają się przy każdym przycięciu."
+}

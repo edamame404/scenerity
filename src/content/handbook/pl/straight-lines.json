@@ -1,0 +1,16 @@
+{
+	"_source": "f59d2dc30a04",
+	"title": "Linie poziome, pionowe i skośne",
+	"summary": "Kierunek linii poziomych i pionowych ludzie oceniają dokładniej niż kierunek skośnych. W testach układy skośne sprawiały wrażenie mniej stabilnych i bardziej ruchomych.",
+	"figures.window.caption": "Parapet, góra ramy i pionowe części okna odchylają się od poziomu lub pionu najwyżej o około 1,5 stopnia. Rowki w ścianie powtarzają kierunek poziomy.",
+	"figures.tower.caption": "Aparat jest skierowany w górę i prawie każda linia biegnie na skos. Szeroka noga wieży schodzi w prawo, a cienkie liny w lewo.",
+	"figures.planks.caption": "Szczeliny między deskami biegną prawie równolegle, z nachyleniem od 0,3 stopnia u góry do 1,7 u dołu. Przecina je krawędź pomostu, czyli linia przerywana.",
+	"figures.steps.caption": "Krawędź cienia schodzi po stopniach zygzakiem z krótkich odcinków poziomych i pionowych. Jako całość biegnie na skos.",
+	"figures.turned.items.0.label": "Jak na stronie",
+	"figures.turned.items.0.note": "Linie poziome i pionowe, równoległe do krawędzi kadru.",
+	"figures.turned.items.1.label": "Obrócone o 45°",
+	"figures.turned.items.1.alt": "To samo okno obrócone o 45 stopni zgodnie z ruchem wskazówek zegara i pokazane z bliska. Rama okna i rowki w ścianie biegną teraz na skos.",
+	"figures.turned.items.1.note": "Te same linie, wszystkie skośne. Zostaje około 32% opublikowanego zdjęcia.",
+	"figures.turned.edit": "obrócono o 45 stopni zgodnie z ruchem wskazówek zegara i przycięto do tego samego formatu.",
+	"figures.turned.caption": "Jedno okno w dwóch położeniach. W opisanym niżej badaniu obrazów Mondriana porównywano obrazy w podobny sposób."
+}

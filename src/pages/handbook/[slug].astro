@@ -1,6 +1,6 @@
 ---
 import { articlePaths } from '../../lib/handbook';
 import View from '../../views/HandbookArticle.astro';
-export const getStaticPaths = async () => (await articlePaths()).map((slug) => ({ params: { slug } }));
+export const getStaticPaths = async () => (await articlePaths('en')).map((slug) => ({ params: { slug } }));
 ---
 <View slug={Astro.params.slug!} />

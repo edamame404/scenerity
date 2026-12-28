@@ -1,0 +1,71 @@
+{
+	"title": "Podręcznik",
+	"line": "Ustawienia aparatu, kompozycja, światło i obróbka, po jednym temacie: co to jest, co się zmienia, gdy to zmienisz, i jakim kosztem. Przykłady to moje własne zdjęcia. Co pasuje do zdjęcia, decydujesz ty.",
+	"desc": "Podręcznik fotografii napisany prostym językiem, z przykładowymi zdjęciami: ustawienia aparatu, kompozycja, światło i obróbka.",
+	"chaptersLabel": "Rozdziały",
+	"related": "Powiązane tematy",
+	"sources": "Źródła",
+	"prev": "Poprzedni",
+	"next": "Następny",
+	"nav": "Więcej artykułów",
+	"kinds": {
+		"method": "Metoda",
+		"setting": "Ustawienie",
+		"geometry": "Geometria",
+		"light": "Światło",
+		"editing": "Obróbka",
+		"file": "Plik"
+	},
+	"lines": "Pokaż linie",
+	"before": "Przed",
+	"after": "Po",
+	"slide": "Przesuń granicę między dwiema wersjami",
+	"shown": "{n}% pierwszej wersji",
+	"pick": "Wybierz wersję",
+	"angle": "Obróć zdjęcie",
+	"deg": "{a}°, zostaje {k}% zdjęcia",
+	"reset": "Jak na stronie",
+	"drawn": "Linie narysowane na potrzeby tego artykułu.",
+	"edited": "Edycja wykonana na potrzeby tego artykułu, oryginalne zdjęcie pozostaje bez zmian:",
+	"from": "Album",
+	"ev": "kompensacja ekspozycji {v} EV",
+	"raw": "Wywołane z pliku RAW na potrzeby tego artykułu",
+	"noSettings": "ustawienia ekspozycji niezapisane",
+	"unknown": "ustawienia ekspozycji nieznane",
+	"eq": "{n} mm w przeliczeniu na 35 mm",
+	"handbook": "Podręcznik",
+	"chapters": {
+		"frame": {
+			"title": "Co trafia do kadru",
+			"summary": "Gdzie na zdjęciu znajdują się rzeczy, jak są duże i co je otacza. Do prób wystarczy dowolny aparat lub telefon."
+		},
+		"lines": {
+			"title": "Linie, kształty i wzory",
+			"summary": "Geometria, która już jest w scenie: jak się nazywa, jak się ją mierzy i co wiadomo o jej działaniu."
+		},
+		"depth": {
+			"title": "Głębia i miejsce, w którym stoisz",
+			"summary": "Jak płaskie zdjęcie pokazuje odległość i co się zmienia, gdy przesuwasz aparat."
+		},
+		"light": {
+			"title": "Jak czytać światło i kolor",
+			"summary": "Co robią światło i kolory w scenie, zanim zmienisz jakiekolwiek ustawienie."
+		},
+		"exposure": {
+			"title": "Ile światła wpuszcza aparat",
+			"summary": "Ustawienia, które rozjaśniają lub przyciemniają zdjęcie, i co jeszcze zmienia każde z nich."
+		},
+		"focus": {
+			"title": "Ostrość, obiektyw i stabilność",
+			"summary": "Co wychodzi ostre, co miękkie i dlaczego."
+		},
+		"colour-and-file": {
+			"title": "Ustawienia koloru i plik",
+			"summary": "Jak aparat ustala, co jest białe, jak wywołuje obraz i co zapisuje."
+		},
+		"editing": {
+			"title": "Obróbka krok po kroku",
+			"summary": "Co każdy krok obróbki zmienia w gotowym zdjęciu i jakim kosztem. Każdy przykład to edycja wykonana na potrzeby artykułu."
+		}
+	}
+}

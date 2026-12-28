@@ -1,0 +1,19 @@
+{
+	"title": "L’espace devant le sujet",
+	"summary": "Quelle part de l’image se trouve devant un sujet qui regarde ou se déplace d’un côté, et quelle part se trouve derrière lui.",
+	"figures.swan.caption": "La ligne continue est l’espace devant le bec, 38 % de la largeur. La ligne en pointillé est l’espace derrière la queue, 27 %.",
+	"figures.places.steps.0.label": "Plus d’espace devant",
+	"figures.places.steps.0.alt": "Un cygne blanc tourné vers la gauche se trouve dans la partie droite de l’image. L’eau remplit le côté gauche, et la queue touche presque le bord droit.",
+	"figures.places.steps.0.note": "Environ 43 % de la largeur se trouvent devant le bec, et 5 % derrière la queue.",
+	"figures.places.steps.1.label": "Autant des deux côtés",
+	"figures.places.steps.1.alt": "Le même cygne, à la même taille, au milieu de la largeur, avec autant d’eau devant le bec que derrière la queue.",
+	"figures.places.steps.1.note": "Environ 24 % de la largeur de chaque côté.",
+	"figures.places.steps.2.label": "Moins d’espace devant",
+	"figures.places.steps.2.alt": "Le même cygne, à la même taille, dans la partie gauche de l’image. Le bec est près du bord gauche, et l’eau s’étend derrière la queue.",
+	"figures.places.steps.2.note": "Environ 6 % de la largeur se trouvent devant le bec, et 41 % derrière la queue.",
+	"figures.places.edit": "trois recadrages de même taille. Chacun garde environ 44 % de la photo publiée.",
+	"figures.places.caption": "Le cygne garde sa taille et sa hauteur dans l’image. D’une version à l’autre, seul le cadre se déplace vers la droite.",
+	"figures.ducks.caption": "Deux canards sont tournés vers des côtés opposés, et chacun a donc son propre espace devant lui. Celui de devant a 37 % de la largeur devant le bec, celui de derrière 39 %.",
+	"figures.gull.caption": "La mouette est tournée vers le bord le plus proche. Environ 18 % de la largeur se trouvent devant son bec et 57 % derrière sa queue. Elle est aussi placée haut dans l’image, avec le panneau au-dessous.",
+	"_source": "eeac83fb14eb"
+}

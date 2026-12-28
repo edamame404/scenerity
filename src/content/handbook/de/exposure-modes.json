@@ -1,0 +1,11 @@
+{
+	"_source": "190ba04b77bd",
+	"title": "Belichtungsmodi: wer was wählt",
+	"summary": "In den automatischen Modi wählt die Kamera einige oder alle Einstellungen. Im manuellen Modus wählen Sie sie, und das Licht kann sich ändern, während sie gleich bleiben.",
+	"figures.auto.items.0.label": "Programmautomatik",
+	"figures.auto.items.0.note": "Die Kamera wählte Blende und Zeit.",
+	"figures.auto.items.1.label": "Blende zuerst (Zeitautomatik)",
+	"figures.auto.items.1.note": "Die Blende wurde von Hand eingestellt, die Kamera wählte die Zeit.",
+	"figures.auto.caption": "Der Modus ist in beiden Dateien aufgezeichnet. Ohne diesen Eintrag wäre er an den Fotos selbst nicht zu erkennen.",
+	"figures.manual.caption": "Als manueller Modus aufgezeichnet. Die sehr kurze Zeit lässt wenig Raum dafür, dass Bewegungen der Vögel oder der Hand mit der Kamera sichtbar werden. Ein Foto, für das die Blendenautomatik (Zeit zuerst) aufgezeichnet ist, wurde auf dieser Website nicht gefunden."
+}

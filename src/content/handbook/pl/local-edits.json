@@ -1,0 +1,18 @@
+{
+	"_source": "e16bec97e686",
+	"title": "Zmiana tylko jednej części",
+	"summary": "Dzięki masce zmiana obejmuje tylko jeden obszar, na przykład niebo albo główny motyw. Miękka krawędź ukrywa zmianę, a ostra może zostawić widoczną granicę.",
+	"figures.sky.items.0.label": "Ekspozycja bez zmian",
+	"figures.sky.items.0.alt": "Jasna willa, ciemny cedr i trawnik z opadłymi liśćmi pod ciężkimi chmurami. Chmury mają wyraźne kształty, a trawnik i ścieżka są bardzo ciemne. Wzdłuż dolnej krawędzi nieba biegnie linia.",
+	"figures.sky.items.0.note": "Jasność w skali do 100: 55 w chmurach blisko górnej krawędzi, 10 na środku trawnika.",
+	"figures.sky.items.1.label": "O dwa stopnie jaśniej",
+	"figures.sky.items.1.alt": "Ten sam widok, znacznie jaśniejszy. Trawnik jest zielony, liście na ścieżce dobrze widać, a chmury u góry są blade. Ta sama linia biegnie wzdłuż dolnej krawędzi nieba.",
+	"figures.sky.items.1.note": "W tych samych dwóch miejscach jest teraz 91 i 33.",
+	"figures.sky.caption": "Jeden plik RAW wywołany dwa razy, zmieniono tylko wartość ekspozycji. Program rozjaśnił ciemny trawnik o ponad dwa stopnie, a chmury o trochę mniej. Linia to przybliżony obrys nieba. Gdyby posłużyła za maskę, niebo mogłoby pochodzić z pierwszej wersji, a wszystko poniżej z drugiej. Większość nagich gałęzi leży nad linią, więc zostałyby tak ciemne jak w pierwszej wersji.",
+	"figures.edge.before.label": "Jak na stronie",
+	"figures.edge.after.alt": "Ta sama ławka i ściana, wszędzie o połowę mniej światła. Nasłoneczniona żółta ściana jest przygaszona, a zacieniony kąt prawie czarny.",
+	"figures.edge.after.label": "Ciemniej",
+	"figures.edge.edit": "ilość światła na całym zdjęciu zmniejszono o połowę.",
+	"figures.edge.caption": "Granica, którą przesuwasz, działa jak maska z ostrą krawędzią. Pośrodku biegnie obok krawędzi cienia na górnej części ściany i trudno ją tam dostrzec, a na nasłonecznionej ziemi widać ją jako uskok. Przesuń ją w prawo, a uskok pojawi się też na ścianie.",
+	"figures.gradient.caption": "Tak mógłby przebiegać gradient. Powyżej linii ciągłej zmiana działałaby z pełną siłą, a przy przerywanej zanikałaby do zera. Czubek ciemnego drzewa i większość nagich gałęzi leżą między liniami, więc zmieniałyby się razem z niebem. Same końce gałęzi u góry objęłaby pełna zmiana."
+}

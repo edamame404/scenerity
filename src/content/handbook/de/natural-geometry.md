@@ -1,0 +1,53 @@
+## Was das ist
+
+Schauen Sie sich einen Baum an. Der Stamm teilt sich in Äste, die Äste teilen sich in Zweige. Ein kleiner Teil ähnelt dem Ganzen. Eine Form, die sich in verschiedenen Größen wiederholt, heißt Fraktal.
+
+In der Mathematik kann das endlos weitergehen. In der Natur hört es nach wenigen Schritten auf: Bei Farnblättern zum Beispiel wiederholt sich die Form auf zwei bis vier Stufen.
+
+[[fennel]]
+
+## Andere Formen, die sich in der Natur wiederholen
+
+**Verzweigungen.** Eine dicke Linie teilt sich in dünnere. So wachsen Bäume.
+
+[[branches]]
+
+**Blätter um eine Mitte.** Bei manchen Pflanzen wächst jeder neue Teil etwa 137,5 Grad weiter herum als der vorige. Das nennt man den Goldenen Winkel, und das übliche Beispiel sind die Kerne einer Sonnenblume. Er hängt mit dem [Goldenen Schnitt](handbook:golden-ratio) zusammen.
+
+[[agave]]
+
+**Risse und Zellen.** In dehnbarem Material treffen sich oft drei Risse in Winkeln von 120 Grad. In starrem Material stoßen neue Risse eher im rechten Winkel auf alte. Trocknender Schlamm kann beide Muster zeigen. Die Zellen einer Bienenwabe haben sechs Seiten. Auf den Fotos hier ist das nicht zu sehen.
+
+## Was sich auf dem Foto ändert
+
+**Wie nah Sie sind.** Aus der Ferne sehen Sie den Umriss des Ganzen. Näher dran füllt ein Teil das Bild, und seine eigenen kleineren Teile werden sichtbar.
+
+**Was dahinter ist.** Feine Linien sind vor einem ruhigen Hintergrund mit anderer Helligkeit gut zu sehen. Vor anderen feinen Einzelheiten vermischen sie sich mit ihnen.
+
+**Wo Sie stehen.** Genau von oben sehen Blätter um eine Mitte wie ein Stern oder ein Rad aus. Von der Seite sehen sie wie ein Fächer aus.
+
+[[shoots]]
+
+## Was das kostet
+
+- Feine Einzelheiten können verschwinden, wenn das Foto klein gezeigt wird.
+- In einem Bild, das gleichmäßig mit Einzelheiten gefüllt ist, findet das Auge womöglich keinen klaren Anfang.
+- Wind bewegt dünne Zweige und Blätter, sie brauchen deshalb eventuell eine kürzere Verschlusszeit.
+
+## Was Studien ergeben haben
+
+Forschende beschreiben die Menge an feinen Einzelheiten mit einer Zahl, der fraktalen Dimension. Bei einem Umriss steht 1 für eine glatte Linie. Nahe 2 ist die Linie so zerklüftet, dass sie die Fläche fast füllt. Für Wolken wurden etwa 1,3 gemessen, für Bäume 1,28 bis 1,9. Die Fotos hier wurden nicht gemessen.
+
+Eine Übersichtsarbeit von 2011 beschreibt eine Studie mit 220 Menschen, die Naturbilder, Computerbilder und Gemälde verglichen. Am häufigsten wählten sie Werte zwischen 1,3 und 1,5. Bei 119 Menschen, die Horizontlinien aus Landschaftsfotos betrachteten, lag der beliebteste Wert bei 1,3. Einige der Autoren dieser Übersichtsarbeit haben die Studien selbst durchgeführt.
+
+Eine spätere Studie prüfte Fraktale, die sich exakt wiederholen, mit 42 und dann mit 18 Menschen. Den meisten gefielen mehr Einzelheiten, bis zu Werten nahe 2. Etwa ein Viertel der ersten Gruppe bevorzugte weniger.
+
+Die Übersichtsarbeit berichtet auch von 24 Menschen, die vor einem Bild Denkaufgaben lösten. Ihr Stress stieg bei einem Muster mit dem Wert 1,4 am wenigsten. Die Autoren nennen ihre Experimente vorläufig.
+
+Es wurde keine Studie dazu gefunden, ob Menschen den Goldenen Winkel oder Wabenformen auf Fotos mögen.
+
+## Zum Ausprobieren
+
+- Fotografieren Sie einen Baum aus großer Entfernung, dann einen Ast, dann einen Zweig. Vergleichen Sie die drei Umrisse.
+- Fotografieren Sie eine Pflanze, deren Blätter um eine Mitte wachsen, genau von oben und von der Seite.
+- Fotografieren Sie kahle Äste vor dem Himmel, dann vor einer Wand oder vor anderen Bäumen.

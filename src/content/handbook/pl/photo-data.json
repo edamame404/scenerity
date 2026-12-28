@@ -1,0 +1,13 @@
+{
+	"_source": "cc27c1bd59b9",
+	"title": "Co pamięta plik",
+	"summary": "Zdjęcie może nieść ze sobą czas naświetlania, przysłonę, ISO, datę i miejsce. Dane pokazują, jak je zrobiono, a miejsce może być czymś, co wolisz zachować dla siebie.",
+	"figures.lunch.items.0.label": "Krótki czas naświetlania",
+	"figures.lunch.items.1.label": "Dłuższy czas naświetlania",
+	"figures.lunch.caption": "Porównaj dane pod obydwoma zdjęciami. Ogniskowa i przysłona są takie same. Czas naświetlania pierwszego jest około 300 razy krótszy, a jego ISO 8 razy wyższe.",
+	"figures.kept.items.0.label": "Część danych została",
+	"figures.kept.items.0.note": "Są czas naświetlania, przysłona i ISO. Własnych zapisów producenta już nie ma.",
+	"figures.kept.items.1.label": "Danych z aparatu już nie ma",
+	"figures.kept.items.1.note": "Plik zawiera obraz, bez żadnych ustawień aparatu.",
+	"figures.kept.caption": "Dwa zdjęcia z tego samego modelu aparatu. Pliki odczytane na potrzeby tego artykułu mają mniej pikseli, niż zapisuje ten aparat, i brakuje w nich danych, więc prawdopodobnie po zrobieniu zdjęcia zapisano je ponownie. Zachowały różną ilość danych."
+}

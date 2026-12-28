@@ -1,0 +1,23 @@
+{
+	"_source": "2f3c751b2b86",
+	"title": "Histogram i utrata szczegółów",
+	"summary": "Mały wykres, który pokazuje, ile na zdjęciu jest punktów ciemnych, średnich i jasnych. Może zdradzić, że bardzo jasne lub bardzo ciemne obszary straciły szczegóły.",
+	"figures.tree.steps.0.label": "Jak na stronie",
+	"figures.tree.steps.0.alt": "Ciemne drzewo nad zielonym trawnikiem pod bladym niebem, na trawie narysowano wykres tego zdjęcia. Linia ma jeden wysoki stos przy lewej krawędzi, opada ku prawej stronie i wznosi się w drugi wysoki stos przy prawej krawędzi.",
+	"figures.tree.steps.0.note": "Wysoki stos przy prawej krawędzi tworzy niebo. Około 11% zdjęcia jest prawie czysto białe.",
+	"figures.tree.steps.1.label": "Ciemniej",
+	"figures.tree.steps.1.alt": "To samo drzewo, ciemniejsze, pod jednolicie szarym niebem. Linia wykresu jest przesunięta w lewo, a prawa jedna trzecia jest pusta.",
+	"figures.tree.steps.1.note": "Wykres przesuwa się w lewo. Białe niebo szarzeje i nie pojawiają się na nim żadne nowe chmury.",
+	"figures.tree.steps.2.label": "Jaśniej",
+	"figures.tree.steps.2.alt": "To samo drzewo, jaśniejsze, pod jednolicie białym niebem. Prawa krawędź wykresu jest pełna, a cienkie gałązki są bledsze.",
+	"figures.tree.steps.2.note": "Wykres przesuwa się w prawo. Teraz prawie czysto białe jest około 32% zdjęcia.",
+	"figures.tree.edit": "ilość światła w gotowym zdjęciu zmieniono o półtora stopnia w dół i w górę.",
+	"figures.tree.caption": "Wykresy obliczono z tych obrazów, a linie lekko wygładzono. Najwyższe stosy ucięto u góry ramki, żeby było widać resztę.",
+	"figures.ends.items.0.alt": "Trzy starożytne kolumny na tle prawie białego nieba, w lewym dolnym rogu wykres zdjęcia. Wysoki stos stoi przy prawej krawędzi.",
+	"figures.ends.items.0.label": "Przewaga po prawej",
+	"figures.ends.items.0.note": "Około 28% zdjęcia jest prawie czysto białe.",
+	"figures.ends.items.1.alt": "Plama słońca na ciemnej macie, w lewym dolnym rogu wykres zdjęcia. Wysoki stos stoi przy lewej krawędzi, a niższe wzniesienie blisko prawej.",
+	"figures.ends.items.1.label": "Przewaga po lewej",
+	"figures.ends.items.1.note": "Około 40% zdjęcia jest prawie czysto czarne.",
+	"figures.ends.caption": "Dwa kształty z dwóch scen. Białe niebo i czarny cień tworzą stos przy krawędzi niezależnie od tego, czy ktoś chciał mieć tam szczegóły."
+}

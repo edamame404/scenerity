@@ -1,0 +1,16 @@
+{
+	"_source": "329990540679",
+	"title": "Cercles, rectangles et autres formes",
+	"summary": "Un cercle vu de biais devient un ovale, et les angles d’un rectangle deviennent inégaux. Dans de nombreux tests, les gens ont un peu mieux aimé les formes rondes que les formes anguleuses, mais pas dans tous les cas.",
+	"figures.round.items.0.label": "Vue de dessus",
+	"figures.round.items.0.alt": "Une assiette blanche avec des huîtres et du citron sur un plateau, vue de dessus, entourée d’une corbeille à pain et de petits bols. La ligne tracée le long de son bord est proche d’un cercle.",
+	"figures.round.items.0.note": "Le bord est à peu près aussi haut que large.",
+	"figures.round.items.1.label": "Vue de biais",
+	"figures.round.items.1.alt": "La même assiette vue d’un angle bas, avec une fenêtre derrière elle. La ligne tracée le long de son bord est un ovale, plus large que haut.",
+	"figures.round.items.1.note": "La hauteur du bord fait environ trois cinquièmes de sa largeur.",
+	"figures.round.caption": "Une même assiette sur deux photos. La seconde est aussi verticale et laisse entrer la fenêtre dans le cadre, et l’assiette y est plus sombre.",
+	"figures.lilies.caption": "La hauteur de la feuille entourée au premier plan fait un peu plus de la moitié de sa largeur. Pour celle qui se trouve loin derrière, c’est environ un tiers, car l’appareil la voit sous un angle plus rasant.",
+	"figures.building.caption": "Une ouverture comme celle du haut est normalement construite à angles droits. Vue d’en bas et de côté, elle a un contour dont les angles font environ 99, 86, 91 et 84 degrés. La tour ronde au-dessous est un cylindre, avec deux côtés droits et un sommet courbe.",
+	"figures.barrier.caption": "La face bleue de cette barrière de parking a huit angles, comme un rectangle aux coins coupés. On voit aussi le côté de cette boîte, qui apparaît donc comme un objet en volume.",
+	"figures.chimneys.caption": "Les boules paraissent rondes, même si l’appareil est plus bas qu’elles. Les cheminées se resserrent vers le haut comme des cônes, mais des faces planes se rejoignent le long de leurs arêtes : elles sont donc plus proches de pyramides."
+}

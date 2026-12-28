@@ -1,0 +1,20 @@
+{
+	"_source": "2c8a3b1ceac4",
+	"title": "Dónde enfoca la cámara",
+	"summary": "Un punto pequeño te da control y exige puntería. Un área amplia es rápida y deja que la cámara elija qué enfocar.",
+	"figures.swan.steps.0.label": "Punto",
+	"figures.swan.steps.0.alt": "Un cisne blanco en agua oscura junto a una pasarela de malla. Hay un recuadro pequeño dibujado alrededor de la cabeza del cisne.",
+	"figures.swan.steps.0.note": "Dentro quedan la cabeza y un poco del cuello. Con un pequeño desvío, el recuadro cae sobre la pared o sobre el agua.",
+	"figures.swan.steps.1.label": "Zona",
+	"figures.swan.steps.1.alt": "La misma foto con un recuadro mediano que contiene el cisne entero, algo de agua y una parte de la pared.",
+	"figures.swan.steps.1.note": "Cabe el ave entera, con algo de pared y de agua. La cámara elige el punto dentro del recuadro.",
+	"figures.swan.steps.2.label": "Área amplia",
+	"figures.swan.steps.2.alt": "La misma foto con un recuadro alrededor de casi todo el encuadre. El cisne, la pared, el agua y la malla quedan dentro.",
+	"figures.swan.steps.2.note": "El enfoque puede ir al ave, a la pared o a la malla de la pasarela.",
+	"figures.swan.caption": "Tres tamaños de zona de enfoque, dibujados para este artículo. No muestran dónde enfocó la cámara al hacer la foto.",
+	"figures.slit.caption": "Un barco lejano entre dos paredes cercanas. Una zona pequeña sobre el barco deja fuera las paredes. Un área que ocupara todo el encuadre incluiría ambas cosas, y la cámara tendría que elegir.",
+	"figures.steamer.items.0.label": "Punto en el cielo",
+	"figures.steamer.items.1.label": "Punto en el barco",
+	"figures.steamer.caption": "Dos fotos hechas con nueve segundos de diferencia y los mismos ajustes. La cámara registró dónde estaba su punto de enfoque: en la primera, en el cielo liso, arriba a la izquierda; en la segunda, en el barco. La primera salió desenfocada por completo. El encuadre se movió un poco.",
+	"figures.cat.caption": "Por encima del muro solo asoma la parte superior de una cabeza oscura, y cuesta distinguir los ojos. Los motivos tapados en parte y los oscuros están en la lista de un fabricante de lo que su cámara puede no detectar."
+}

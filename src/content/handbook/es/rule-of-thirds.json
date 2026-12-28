@@ -1,0 +1,23 @@
+{
+	"_source": "966c71fd1a47",
+	"title": "Regla de los tercios",
+	"summary": "Dos líneas de lado a lado y dos de arriba abajo dividen el encuadre en nueve partes iguales, y el motivo va sobre una línea o donde se cruzan dos.",
+	"figures.swan.steps.0.label": "Tercios",
+	"figures.swan.steps.0.alt": "Un cisne blanco en agua negra junto a una pasarela, con las líneas de los tercios dibujadas sobre la foto. El cruce inferior izquierdo queda cerca del cuerpo del cisne.",
+	"figures.swan.steps.0.note": "Líneas al 33,3 % y al 66,7 % del ancho y del alto.",
+	"figures.swan.steps.1.label": "Sección áurea",
+	"figures.swan.steps.1.alt": "El mismo cisne con las líneas de la sección áurea, que están un poco más cerca del centro. El cruce inferior izquierdo sigue estando cerca del cisne.",
+	"figures.swan.steps.1.note": "Líneas al 38,2 % y al 61,8 %, un poco más cerca del centro.",
+	"figures.swan.caption": "El cuerpo del cisne queda en torno al cruce inferior izquierdo en las dos cuadrículas. Entre una y otra hay alrededor de un 5 % del encuadre, menos que el tamaño del ave.",
+	"figures.leaf.steps.0.label": "Como se publicó",
+	"figures.leaf.steps.0.alt": "Una hoja naranja pequeña en agua verde pálido, un poco por debajo y a la derecha del cruce inferior derecho de los tercios.",
+	"figures.leaf.steps.0.note": "La hoja está un poco más allá del cruce inferior derecho, al 72 % del ancho y del alto de la foto publicada.",
+	"figures.leaf.steps.1.label": "En un cruce",
+	"figures.leaf.steps.1.alt": "La misma hoja, más grande en un recorte más cerrado, justo en el cruce inferior derecho de los tercios.",
+	"figures.leaf.steps.1.note": "La hoja está en el cruce, y a su izquierda hay más o menos el doble de agua que a su derecha.",
+	"figures.leaf.steps.2.label": "En el centro",
+	"figures.leaf.steps.2.alt": "La misma hoja en el centro de un recorte del mismo tamaño, dentro de la parte central de la cuadrícula.",
+	"figures.leaf.steps.2.note": "La misma cantidad de agua a cada lado.",
+	"figures.leaf.edit": "dos recortes de la misma foto, ambos del mismo tamaño. Cada uno conserva el 30 % de la foto publicada.",
+	"figures.leaf.caption": "Una hoja en tres sitios. Entre los dos recortes solo cambia la posición de la hoja; su tamaño es el mismo."
+}

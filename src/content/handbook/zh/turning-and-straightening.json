@@ -1,0 +1,18 @@
+{
+	"_source": "e6674da15639",
+	"title": "旋转与拉直",
+	"summary": "旋转照片，可以让一条线变水平，也可以让它更斜。四角会被裁掉，角度越大，损失越多。",
+	"figures.lake.before.label": "网站原样",
+	"figures.lake.after.label": "转了 1.45°",
+	"figures.lake.after.alt": "同一片湖，逆时针转了 1.45 度。沿左侧远处湖岸画的线现在是水平的，四边各少了窄窄一条。",
+	"figures.lake.edit": "逆时针旋转 1.45 度，并裁成原来的形状。",
+	"figures.lake.caption": "线沿着左侧水面的远端。在网站原样里，它向右下方倾斜约 1.5 度。旋转之后，它与水平线相差不到 0.1 度，画面还剩约 93%。",
+	"figures.columns.edit": "由浏览器旋转照片，并放大到刚好没有空白角。",
+	"figures.columns.caption": "移动滑块，把每根柱子和竖直的虚线比较，虚线始终不动。在网站原样里，左边的柱子与竖直方向相差约 2 度以内，右边的柱子向左歪 4 到 8 度。可以把其中一根扶正，这时另一根就歪了。",
+	"figures.corners.items.0.label": "网站原样，标出会留下的部分",
+	"figures.corners.items.1.label": "转了 8°",
+	"figures.corners.items.1.alt": "同样的柱子，顺时针转了 8 度并放大。右边的柱子接近竖直，左边的向右歪，下边缘只露出鸟的一点尖端。",
+	"figures.corners.edit": "顺时针旋转 8 度，并裁成原来的形状。",
+	"figures.corners.caption": "画出的框以外的部分全都没有了，画面还剩约 69%。那只飞鸟正好在框的下边缘上，所以旋转会把它切掉一部分。",
+	"figures.letters.caption": "这张照片没有翻转。如果做镜像翻转，海鸥和灯会移到右边，字也会变成反的。"
+}

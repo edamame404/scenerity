@@ -1,0 +1,15 @@
+{
+	"_source": "b2c59b8f71d5",
+	"title": "Mehrere Aufnahmen in einem Bild",
+	"summary": "Manche Modi fügen mehrere Aufnahmen zusammen: um Helles und Dunkles zugleich zu zeigen, nachts zu fotografieren, mehr Einzelheiten zu bekommen oder Bilder übereinanderzulegen. Was sich zwischen den Aufnahmen bewegt, kann Spuren hinterlassen.",
+	"figures.double.alt": "Eine Kamera auf einem aufgeschlagenen Buch, doppelt belichtet auf Schwarz-Weiß-Film. Eine gestrichelte senkrechte Linie etwas rechts der Mitte markiert eine Kante. Rechts davon scheinen Stofffalten durch die Buchseite, und eine zweite Ansicht des Buches liegt quer.",
+	"figures.double.caption": "Eine Doppelbelichtung auf Film. Die gestrichelte Linie folgt einer Kante im Foto. Links davon ist eine Ansicht zu sehen. Rechts liegen zwei Ansichten übereinander, deshalb laufen die Falten eines Stoffes über die Buchseite und ihr Bild.",
+	"figures.window.steps.0.label": "Dunkler",
+	"figures.window.steps.0.alt": "Ein Fenster, von einem dunklen Zimmer aus gesehen, dunkler gemacht. Der Himmel ist gleichmäßig grau mit einer schwach sichtbaren Wolke, und die Wand um das Fenster ist fast schwarz.",
+	"figures.window.steps.1.label": "Wie veröffentlicht",
+	"figures.window.steps.1.alt": "Dasselbe Fenster wie veröffentlicht. Draußen sind Bäume und ein Haus klar zu sehen, der Himmel ist sehr hell, und die Wand innen ist sehr dunkel.",
+	"figures.window.steps.2.label": "Heller",
+	"figures.window.steps.2.alt": "Dasselbe Fenster, heller gemacht. Die raue Wand daneben ist zu erkennen, der Himmel und die Hauswand draußen sind rein weiß geworden.",
+	"figures.window.edit": "das ganze Bild um 2 Blendenstufen abgedunkelt und um 2,5 Blendenstufen aufgehellt.",
+	"figures.window.caption": "Eine Nachahmung der einzelnen Aufnahmen, die ein HDR-Modus macht. Beide Bearbeitungen stammen aus einem Foto und enthalten deshalb keine Einzelheiten, die dieses Foto nicht hatte. Echte Aufnahmen würden jedes Mal neues Licht aufzeichnen."
+}

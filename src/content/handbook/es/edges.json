@@ -1,0 +1,22 @@
+{
+	"_source": "57310ea5de30",
+	"title": "Los bordes del encuadre",
+	"summary": "Una cosa puede quedar entera, cortada o solo tocar el borde. El artículo muestra qué hace cada opción; los consejos habituales sobre ello son una costumbre de la enseñanza, y no se ha encontrado ninguna prueba.",
+	"figures.gondola.steps.0.label": "Con espacio",
+	"figures.gondola.steps.0.alt": "La cabina más alta de una noria está entera, con una franja de cielo por encima del techo.",
+	"figures.gondola.steps.0.note": "El cielo rodea toda la parte superior.",
+	"figures.gondola.steps.1.label": "Tocando",
+	"figures.gondola.steps.1.alt": "La misma noria. El techo de la cabina más alta toca justo el borde superior del encuadre.",
+	"figures.gondola.steps.1.note": "El techo y el borde de la foto se encuentran en una línea.",
+	"figures.gondola.steps.2.label": "Cortada",
+	"figures.gondola.steps.2.alt": "La misma noria. El borde superior del encuadre corta el techo de la cabina más alta, y la noria parece seguir hacia arriba.",
+	"figures.gondola.steps.2.note": "El techo ya no está. Nada indica hasta dónde sigue la noria.",
+	"figures.gondola.edit": "tres recortes del mismo tamaño, cada uno un poco más abajo que el anterior. Cada uno conserva el 41 % de la foto publicada.",
+	"figures.gondola.caption": "Solo cambia la posición del recorte. En los tres, el borde inferior corta la noria.",
+	"figures.gull.items.0.label": "Como se publicó",
+	"figures.gull.items.0.note": "El borde superior corta las dos alas. El pico y las patas están dentro.",
+	"figures.gull.items.1.label": "La foto siguiente",
+	"figures.gull.items.1.note": "El borde derecho corta la punta del pico y un ala. El borde superior corta la otra ala.",
+	"figures.gull.caption": "Dos fotos hechas una justo después de la otra. La gaviota siguió volando y el encuadre también cambió, así que en la segunda queda menos parte del letrero. La publicada es además más clara.",
+	"figures.rings.caption": "La barra entra por la esquina superior izquierda y sale por el lado derecho, más o menos a media altura. No se ve ninguno de sus extremos."
+}

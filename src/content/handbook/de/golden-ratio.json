@@ -1,0 +1,23 @@
+{
+	"_source": "a9494ae9c133",
+	"title": "Goldener Schnitt",
+	"summary": "Jede Linie teilt das Bild so, dass der größere Teil etwa 1,6-mal so groß ist wie der kleinere. Die Linien liegen nahe an den Dritteln, und Tests dazu, ob Menschen sie bevorzugen, widersprechen sich.",
+	"figures.grids.steps.0.label": "Goldener Schnitt",
+	"figures.grids.steps.0.alt": "Eine runde violette Blüte auf einem hohen Stiel vor blauem Himmel, über das Foto sind die Linien des Goldenen Schnitts gezeichnet. Der Schnittpunkt oben links liegt am unteren Rand des Blütenkopfs.",
+	"figures.grids.steps.0.note": "Linien bei 38,2 und 61,8 Prozent der Breite und der Höhe. Die mittleren Streifen sind schmaler als die äußeren.",
+	"figures.grids.steps.1.label": "Drittel",
+	"figures.grids.steps.1.alt": "Dieselbe Blüte mit den Drittellinien. Der Schnittpunkt oben links liegt im linken Teil des Blütenkopfs.",
+	"figures.grids.steps.1.note": "Linien bei 33,3 und 66,7 Prozent. Alle Streifen sind gleich breit.",
+	"figures.grids.steps.2.label": "Beide",
+	"figures.grids.steps.2.alt": "Dieselbe Blüte mit beiden Gittern, die Drittel als gestrichelte Linien. Jede Linie des Goldenen Schnitts verläuft neben einer Drittellinie, etwas näher an der Mitte, und der Blütenkopf verdeckt bei beiden den Schnittpunkt oben links.",
+	"figures.grids.steps.2.note": "Die Drittel sind die gestrichelten Linien. Der Abstand beträgt 4,9 Prozent der Breite oder der Höhe.",
+	"figures.grids.caption": "Der Blütenkopf ist breiter als der Abstand zwischen den beiden Gittern, deshalb liegt er auf je einem Schnittpunkt von beiden.",
+	"figures.move.before.label": "Auf den Dritteln",
+	"figures.move.before.alt": "Die Blüte in einem engeren Ausschnitt. Die Mitte des Blütenkopfs liegt auf dem Schnittpunkt der Drittel oben links.",
+	"figures.move.after.label": "Im Goldenen Schnitt",
+	"figures.move.after.alt": "Die Blüte in einem gleich großen Ausschnitt. Die Mitte des Blütenkopfs liegt auf dem Schnittpunkt des Goldenen Schnitts oben links, etwas tiefer und weiter rechts.",
+	"figures.move.edit": "zwei Ausschnitte aus demselben Foto, beide gleich groß. Jeder behält 49 Prozent des veröffentlichten Fotos.",
+	"figures.move.caption": "Dieselbe Blüte in derselben Größe, erst auf einem Schnittpunkt der Drittel, dann auf einem Schnittpunkt des Goldenen Schnitts.",
+	"figures.rectangle.alt": "Ein kleines dunkles Boot auf dem Meer bei Sonnenuntergang, auf dem Foto ist ein Goldenes Rechteck markiert. Schmale Streifen oben und unten sind abgedunkelt. Eine senkrechte Linie teilt das Rechteck in ein Quadrat links, in dem das Boot liegt, und ein schmales hochkant stehendes Rechteck rechts.",
+	"figures.rectangle.caption": "Das Goldene Rechteck behält 93 Prozent dieses Fotos im Format 3:2. Der Teil links von der Linie ist ein Quadrat. Der Teil rechts davon ist ein kleineres Goldenes Rechteck, das hochkant steht."
+}

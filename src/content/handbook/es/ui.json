@@ -1,0 +1,71 @@
+{
+	"title": "Manual",
+	"line": "Ajustes de la cámara, composición, luz y edición, tema a tema: qué es, qué cambia cuando lo cambias y qué cuesta ese cambio. Los ejemplos son fotos mías. Lo que le va bien a una foto lo decides tú.",
+	"desc": "Un manual de fotografía con palabras sencillas y fotos de ejemplo: ajustes de la cámara, composición, luz y edición.",
+	"chaptersLabel": "Capítulos",
+	"related": "Temas relacionados",
+	"sources": "Fuentes",
+	"prev": "Anterior",
+	"next": "Siguiente",
+	"nav": "Más artículos",
+	"kinds": {
+		"method": "Método",
+		"setting": "Ajuste",
+		"geometry": "Geometría",
+		"light": "Luz",
+		"editing": "Edición",
+		"file": "Archivo"
+	},
+	"lines": "Mostrar las líneas",
+	"before": "Antes",
+	"after": "Después",
+	"slide": "Mueve el límite entre las dos versiones",
+	"shown": "{n} % de la primera versión",
+	"pick": "Elige una versión",
+	"angle": "Gira la foto",
+	"deg": "{a}°, queda el {k} % de la foto",
+	"reset": "Como se publicó",
+	"drawn": "Líneas dibujadas para este artículo.",
+	"edited": "Edición hecha para este artículo; la foto original no ha cambiado:",
+	"from": "Álbum",
+	"ev": "compensación de exposición {v} EV",
+	"raw": "Revelada a partir del archivo RAW para este artículo",
+	"noSettings": "ajustes de exposición no registrados",
+	"unknown": "ajustes de exposición desconocidos",
+	"eq": "{n} mm en equivalencia de 35 mm",
+	"handbook": "Manual",
+	"chapters": {
+		"frame": {
+			"title": "Qué entra en el encuadre",
+			"summary": "Dónde están las cosas en la imagen, qué tamaño tienen y qué las rodea. Para probarlo basta cualquier cámara o teléfono."
+		},
+		"lines": {
+			"title": "Líneas, formas y patrones",
+			"summary": "La geometría que ya está en la escena: cómo se llama, cómo se mide y qué se sabe de su efecto."
+		},
+		"depth": {
+			"title": "La profundidad y el lugar desde donde miras",
+			"summary": "Cómo muestra la distancia una foto plana y qué cambia cuando mueves la cámara."
+		},
+		"light": {
+			"title": "Leer la luz y el color",
+			"summary": "Qué hacen la luz y los colores de una escena, antes de cambiar ningún ajuste."
+		},
+		"exposure": {
+			"title": "Cuánta luz recoge la cámara",
+			"summary": "Los ajustes que hacen una foto más clara o más oscura, y qué más cambia cada uno."
+		},
+		"focus": {
+			"title": "Enfoque, objetivo y estabilidad",
+			"summary": "Qué sale nítido, qué sale desenfocado y por qué."
+		},
+		"colour-and-file": {
+			"title": "Ajustes de color y el archivo",
+			"summary": "Cómo decide la cámara qué es blanco, cómo revela la imagen y qué guarda."
+		},
+		"editing": {
+			"title": "Edición, paso a paso",
+			"summary": "Qué cambia cada paso de la edición en una foto terminada y qué cuesta. Todos los ejemplos son ediciones hechas para el artículo."
+		}
+	}
+}

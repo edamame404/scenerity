@@ -1,0 +1,16 @@
+{
+	"_source": "40daae5ba233",
+	"title": "Courbes",
+	"summary": "Une courbe peut tourner dans un seul sens, en changer une fois comme la lettre S, ou continuer en vague. Dans de nombreux tests, les gens ont préféré les formes courbes aux formes anguleuses, mais pas pour tous les types d’objets.",
+	"figures.shore.caption": "Le bord de l’eau tourne dans un seul sens, comme une lettre C vue dans un miroir. Le côté proche est long et en pente douce. Le virage lui-même est court et se trouve à droite.",
+	"figures.rope.caption": "La corde rouge pend entre le nœud, à gauche, et un point situé au-dessus du cadre. Son point le plus bas est près du nœud, car l’autre extrémité est beaucoup plus haute.",
+	"figures.canopy.caption": "Le bord tracé descend lentement, remonte plus vite, puis s’aplatit de nouveau. Les bords situés au-dessous se courbent de façon semblable, et ensemble ils se lisent comme des vagues.",
+	"figures.mosaic.items.0.label": "Version publiée",
+	"figures.mosaic.items.0.alt": "Une haute sculpture sombre couverte de mosaïque, en noir et blanc, avec deux petits visiteurs à côté. Une ligne le long de son bord gauche se bombe d’abord vers la gauche, puis vers la droite, comme la lettre S.",
+	"figures.mosaic.items.0.note": "Le bord se bombe vers la gauche en haut et vers la droite au milieu.",
+	"figures.mosaic.items.1.label": "La partie basse seule",
+	"figures.mosaic.items.1.alt": "La même photo sans ses 30 % du haut, sans la bande tout en bas et sans le côté gauche, où se tenaient les deux visiteurs. La ligne le long du bord de la sculpture ne se bombe plus que vers la droite.",
+	"figures.mosaic.items.1.note": "Il reste une seule courbure. Le recadrage garde 36 % de la photo publiée.",
+	"figures.mosaic.edit": "un recadrage, au même format.",
+	"figures.mosaic.caption": "Le bord gauche d’une haute sculpture. Quand toute la hauteur est dans le cadre, il change de sens une fois ; dans la version recadrée, il n’en change pas."
+}

@@ -1,0 +1,16 @@
+{
+	"_source": "5f1859b67421",
+	"title": "ISO 感光度与噪点",
+	"summary": "ISO 让照片变亮，但不增加光。ISO 高时，细小的斑点（噪点）通常更明显，留给亮部的余地也更少。",
+	"figures.park.items.0.label": "ISO 更低",
+	"figures.park.items.1.label": "ISO 是两倍",
+	"figures.park.caption": "同一个公园，前后相隔几秒，时间和光圈相同。设置里只有 ISO 改变了一挡，第二张更亮。相机也稍微移动和转动了一点。只差一挡，很难看出噪点的差别，而且相机给两张照片都加了自带的轻微颗粒效果。",
+	"figures.noise.steps.0.label": "网站原样",
+	"figures.noise.steps.0.alt": "灰色多云的天空前，一只海鸥在黄色牌子上方。",
+	"figures.noise.steps.1.label": "一些噪点",
+	"figures.noise.steps.1.alt": "同一只海鸥，加了细小的噪点，主要在天空里看得出来。",
+	"figures.noise.steps.2.label": "很多噪点",
+	"figures.noise.steps.2.alt": "同一只海鸥，加了很强的噪点。天空像撒了沙子，牌子上的小标记更难看清。",
+	"figures.noise.edit": "在整张照片上均匀地加了随机的斑点。",
+	"figures.noise.caption": "对噪点的模拟。真实的噪点并不均匀，往往在暗部更明显，还可能带有彩色斑点。"
+}

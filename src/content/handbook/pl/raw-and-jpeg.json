@@ -1,0 +1,15 @@
+{
+	"_source": "48acce1eedfe",
+	"title": "RAW, JPEG i HEIF",
+	"summary": "Plik RAW zachowuje więcej danych i trzeba go wywołać. JPEG jest gotowy od razu i zostawia mniej miejsca na zmiany.",
+	"figures.two-files.steps.0.label": "JPEG z aparatu",
+	"figures.two-files.steps.0.alt": "Oświetlona słońcem willa nad jeziorem pod ciężkimi szarymi chmurami. Kolory są przygaszone i ciepłe, a trawnik, ścieżka i drzewo po lewej prawie czarne.",
+	"figures.two-files.steps.1.label": "JPEG rozjaśniony",
+	"figures.two-files.steps.1.alt": "JPEG w jaśniejszej wersji. Trawnik i ścieżkę widać w matowych kolorach, a większość górnej części nieba jest czysto biała.",
+	"figures.two-files.steps.2.label": "RAW wywołany",
+	"figures.two-files.steps.2.alt": "Plik RAW z tego samego ujęcia. Chmury są niebieskoszare, a trawa mocniej zielona, ale trawnik, ścieżka i drzewo znów są bardzo ciemne.",
+	"figures.two-files.steps.3.label": "RAW rozjaśniony",
+	"figures.two-files.steps.3.alt": "Plik RAW wywołany jaśniej. Trawa jest jasnozielona, gałęzie drzewa się wyróżniają, a u góry nadal widać blade chmury.",
+	"figures.two-files.edit": "JPEG rozjaśniono o dwa stopnie, czyli światła jest cztery razy więcej.",
+	"figures.two-files.caption": "Jedno ujęcie, zapisane przez aparat w dwóch plikach. Kolory się różnią, bo ustawienia koloru z aparatu są wmieszane w JPEG, a program, który wywołał RAW, ich nie zastosował. Obie rozjaśnione wersje ustawiono o dwa stopnie jaśniej. JPEG dostał dokładnie tyle i około jednej piątej zdjęcia stało się czysto białe. Program do plików RAW robi więcej sam z siebie. W jego wersji trawnik i ścieżka wyszły jaśniejsze o około 2,6 stopnia, a najjaśniejsze części zostały złagodzone. Różnice na ziemi i na niebie nie wynikają więc z samych plików."
+}

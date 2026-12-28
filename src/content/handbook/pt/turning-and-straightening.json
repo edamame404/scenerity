@@ -1,0 +1,18 @@
+{
+	"_source": "e6674da15639",
+	"title": "Girar e endireitar",
+	"summary": "Girar uma foto põe uma linha na horizontal ou a inclina ainda mais. Os cantos são cortados, e quanto maior o ângulo, maior a perda.",
+	"figures.lake.before.label": "Como no site",
+	"figures.lake.after.label": "Girada 1,45°",
+	"figures.lake.after.alt": "O mesmo lago girado 1,45 grau no sentido anti-horário. A linha desenhada ao longo da margem distante, à esquerda, agora está na horizontal, e faixas estreitas nas bordas sumiram.",
+	"figures.lake.edit": "girada 1,45 grau no sentido anti-horário e cortada no mesmo formato.",
+	"figures.lake.caption": "A linha segue a borda distante da água, à esquerda. Na foto publicada, ela desce para a direita cerca de 1,5 grau. Depois do giro, está a no máximo 0,1 grau da horizontal, e sobram cerca de 93% da imagem.",
+	"figures.columns.edit": "o seu navegador gira a foto e a amplia só o bastante para não deixar cantos vazios.",
+	"figures.columns.caption": "Mova o controle e compare cada coluna com as linhas verticais tracejadas, que ficam paradas. Na foto publicada, a coluna da esquerda está a no máximo cerca de 2 graus da vertical, e a da direita se inclina de 4 a 8 graus para a esquerda. Uma delas pode ficar na vertical, e então a outra se inclina.",
+	"figures.corners.items.0.label": "Como no site, com a parte que fica",
+	"figures.corners.items.1.label": "Girada 8°",
+	"figures.corners.items.1.alt": "As mesmas colunas giradas 8 graus no sentido horário e ampliadas. A coluna da direita está quase na vertical, a da esquerda se inclina para a direita, e só a ponta do pássaro aparece na borda de baixo.",
+	"figures.corners.edit": "girada 8 graus no sentido horário e cortada no mesmo formato.",
+	"figures.corners.caption": "Tudo o que está fora do quadro desenhado se perde, e ficam cerca de 69% da imagem. O pássaro em voo está sobre a borda de baixo desse quadro, então o giro o corta.",
+	"figures.letters.caption": "Esta foto é mostrada sem espelhar. Espelhada, ela teria a gaivota e o poste de luz do lado direito, e a palavra ficaria ao contrário."
+}

@@ -1,0 +1,19 @@
+{
+	"_source": "85712ce3a92d",
+	"title": "Migawka mechaniczna i elektroniczna",
+	"summary": "Migawka elektroniczna może działać bezgłośnie, a w niektórych aparatach pozwala na krótsze czasy. Może też wygiąć rzeczy w ruchu albo dać pasy w świetle lamp. Mechaniczną słychać i z czasem się zużywa.",
+	"figures.rows.steps.0.label": "Pierwsze rzędy",
+	"figures.rows.steps.0.alt": "Mewa nad szyldem. Jasna jest tylko górna jedna piąta zdjęcia: uniesione skrzydła, głowa i górna część tułowia.",
+	"figures.rows.steps.0.note": "Teraz zapisałyby się skrzydła i głowa.",
+	"figures.rows.steps.1.label": "Środkowe rzędy",
+	"figures.rows.steps.1.alt": "To samo zdjęcie, jasna jest tylko środkowa jedna piąta: większość daszka i górna część szyldu, za nimi chmury.",
+	"figures.rows.steps.1.note": "Daszek szyldu zapisuje się później. Skrzydła są już wtedy w innym miejscu.",
+	"figures.rows.steps.2.label": "Ostatnie rzędy",
+	"figures.rows.steps.2.alt": "To samo zdjęcie, jasna jest tylko dolna jedna piąta: dolna część szyldu.",
+	"figures.rows.steps.2.note": "W tym przykładzie dół obrazu zapisuje się na końcu.",
+	"figures.rows.caption": "Jasny pas pokazuje, jak migawka elektroniczna odczytywałaby obraz rząd po rzędzie, tutaj od góry. To tylko rysunek. W pliku tego zdjęcia zapisano migawkę mechaniczną.",
+	"figures.tower.alt": "Ceglana dzwonnica na tle błękitnego nieba. Przerywany obrys tej samej wieży pochyla się w prawo: przy dolnej krawędzi styka się z wieżą, a ku górze się od niej oddala.",
+	"figures.tower.caption": "Przerywany obrys naśladuje pochylenie. Wieża mogłaby tak wyglądać, gdyby aparat obracał się w prawo, a rzędy były odczytywane z góry na dół. Samo zdjęcie pozostaje bez zmian.",
+	"figures.blades.alt": "Turbina wiatrowa z prostymi łopatami. Od jej piasty odchodzą dwie przerywane krzywe: lewa wygina się poniżej lewej łopaty, prawa w górę, ponad prawą łopatę.",
+	"figures.blades.caption": "Przerywane krzywe obliczono. Pokazują dwie łopaty, które podczas odczytu obrazu z góry na dół obracają się o 120 stopni zgodnie z ruchem wskazówek zegara. Ten obrót jest przesadzony, żeby wygięcie było dobrze widać. Łopaty na zdjęciu są proste."
+}

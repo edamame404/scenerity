@@ -1,0 +1,21 @@
+{
+	"_source": "9c791e31b917",
+	"title": "Mesurer la lumière et mémoriser l’exposition",
+	"summary": "L’appareil mesure la lumière dans toute l’image ou dans une petite partie. La partie mesurée détermine à quel point tout le reste sera clair.",
+	"figures.swan.steps.0.label": "Version publiée",
+	"figures.swan.steps.0.alt": "Un cygne blanc sur une eau vert foncé, vu d’en haut. Deux petits cadres sont dessinés, l’un sur le dos du cygne, l’autre sur l’eau en haut à droite.",
+	"figures.swan.steps.0.note": "Chaque cadre couvre 2 % de la photo.",
+	"figures.swan.steps.1.label": "Mesure sur le cygne",
+	"figures.swan.steps.1.alt": "La même photo, beaucoup plus sombre. Le cygne est gris et l’eau est presque noire. Le cadre se trouve sur le dos du cygne.",
+	"figures.swan.steps.1.note": "Le dos blanc devient gris moyen, et tout le reste s’assombrit avec lui.",
+	"figures.swan.steps.2.label": "Mesure sur l’eau",
+	"figures.swan.steps.2.alt": "La même photo, beaucoup plus claire. L’eau est d’un vert bien visible, et la plus grande partie du cygne est d’un blanc uni, sans plumes. Le cadre se trouve sur l’eau.",
+	"figures.swan.steps.2.note": "L’eau sombre devient un ton moyen, et la plupart des plumes disparaissent dans le blanc.",
+	"figures.swan.edit": "toute la photo a été assombrie ou éclaircie jusqu’à ce que la partie marquée soit d’un ton moyen.",
+	"figures.swan.caption": "Une imitation de ce que fait la mesure d’une seule petite partie. L’original a été pris en mesure spot, mais le fichier lu ici ne dit pas où se trouvait la zone mesurée.",
+	"figures.second-apart.items.0.label": "La première",
+	"figures.second-apart.items.0.note": "Beaucoup de plumes se fondent en un seul blanc.",
+	"figures.second-apart.items.1.label": "Une seconde plus tard",
+	"figures.second-apart.items.1.note": "Les plumes se voient, et l’eau est sombre.",
+	"figures.second-apart.caption": "Deux vraies photos, toutes deux en mesure spot. La seconde est la photo de la figure précédente, telle que l’appareil l’a enregistrée. D’après ses réglages, elle est plus sombre d’environ un cran et demi. Le cygne et le cadre ont bougé, et le réglage de plage dynamique de l’appareil est différent aussi. Ce que couvrait la zone de mesure n’est pas enregistré."
+}

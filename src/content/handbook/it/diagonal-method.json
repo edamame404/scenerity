@@ -1,0 +1,20 @@
+{
+	"_source": "17ca5c628c2c",
+	"title": "Metodo delle diagonali",
+	"summary": "Da ogni angolo parte una linea a 45°, e un dettaglio importante, per esempio un occhio, va su una di queste linee. Non è stata trovata nessuna verifica indipendente del metodo.",
+	"figures.dog.steps.0.label": "Linee a 45°",
+	"figures.dog.steps.0.alt": "Un piccolo cane bianco e nero sulla ghiaia al sole, con quattro linee che partono dagli angoli a 45 gradi. La linea dall’angolo in basso a destra passa sulla fronte del cane, proprio accanto a un occhio.",
+	"figures.dog.steps.0.note": "Quattro linee. Nessuna finisce in un angolo. Una passa proprio accanto a un occhio.",
+	"figures.dog.steps.1.label": "Diagonali dell’inquadratura",
+	"figures.dog.steps.1.alt": "La stessa foto con due linee che uniscono gli angoli opposti. Si incrociano al centro dell’inquadratura, e una passa sul naso del cane.",
+	"figures.dog.steps.1.note": "Due linee da angolo ad angolo, a circa 34° in questa inquadratura. Una passa sul naso.",
+	"figures.dog.caption": "Una foto con due gruppi di linee. Il metodo delle diagonali usa il primo.",
+	"figures.gull.steps.0.label": "Come sul sito",
+	"figures.gull.steps.0.alt": "Un gabbiano sotto una ringhiera di ferro, con quattro linee che partono dagli angoli a 45 gradi. La punta del becco tocca quasi il punto in cui due linee si incrociano, e l’occhio è lontano da tutte.",
+	"figures.gull.steps.0.note": "La punta del becco è quasi su due linee. L’occhio dista dalla linea più vicina circa il 7 per cento della larghezza dell’inquadratura.",
+	"figures.gull.steps.1.label": "Occhio su una linea",
+	"figures.gull.steps.1.alt": "Lo stesso gabbiano, più grande in un ritaglio più stretto e più a destra. La linea dall’angolo in alto a destra passa per la pupilla, vicino al punto in cui due linee si incrociano.",
+	"figures.gull.steps.1.note": "La linea dall’angolo in alto a destra passa per la pupilla. Per caso un incrocio cade sul bordo dell’occhio. La punta del becco è fuori dalle linee, e le zampe sono fuori dall’inquadratura.",
+	"figures.gull.edit": "un ritaglio che conserva il 60 per cento della foto pubblicata.",
+	"figures.gull.caption": "La foto pubblicata e un ritaglio scelto in modo che una linea incontri l’occhio. Le linee partono dagli angoli, quindi si spostano a ogni ritaglio."
+}
