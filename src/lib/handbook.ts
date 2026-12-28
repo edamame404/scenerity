@@ -1,5 +1,7 @@
 // The handbook: chapters and their order (data/handbook-chapters.json), the finished articles, the words around them,
 // and the lines drawn over sample photos. How to write an article: src/content/handbook/README.md
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { getCollection, getEntry } from 'astro:content';
 import chapters from '../data/handbook-chapters.json';
 import sizes from '../data/photo-sizes.json';
@@ -51,23 +53,31 @@ export async function handbook() {
 }
 export const articlePaths = async () => (await handbook()).flatMap((c) => c.articles.map((a) => a.slug));
 
+// A photo keeps its file name when its crop changes, and browsers keep photos for a day. The mark makes the address new
+// together with the picture, so lines are never drawn over an older crop.
+const marks = new Map<string, string>();
+const marked = (path: string) => {
+	if (!marks.has(path)) marks.set(path, createHash('sha1').update(readFileSync(`public${path}`)).digest('hex').slice(0, 8));
+	return `${path}?v=${marks.get(path)}`;
+};
+
 /** A picture of the handbook: 'album/file' is a photo of the site, 'edit:<name>' a sample made by scripts/handbook/make_samples.py,
  *  'shot:<name>' a camera file that is in no album, made by make_shots.py. `photo` is the photo behind it: 'album/file' or 'shot:<name>'. */
 export function picture(ref: string) {
 	if (ref.startsWith('edit:')) {
 		const name = ref.slice(5), s = (samples as unknown as Record<string, { size: number[]; photo: string }>)[name];
 		if (!s) throw new Error(`Handbook: no sample "${name}". Add it to scripts/handbook/samples.json and run make_samples.py`);
-		return { src: `/photos/handbook/${name}.webp`, srcset: undefined, w: s.size[0], h: s.size[1], photo: s.photo, edit: true };
+		return { src: marked(`/photos/handbook/${name}.webp`), srcset: undefined, w: s.size[0], h: s.size[1], photo: s.photo, edit: true };
 	}
 	if (ref.startsWith('shot:')) {
 		const name = ref.slice(5), [w, h] = shotOf(ref).size, src = `/photos/handbook/shots/${name}`;
-		return { src: `${src}-tile.webp`, srcset: `${src}-tile.webp ${Math.min(900, w)}w, ${src}-full.webp ${w}w`, w, h, photo: ref, edit: false };
+		return { src: marked(`${src}-tile.webp`), srcset: `${marked(`${src}-tile.webp`)} ${Math.min(900, w)}w, ${marked(`${src}-full.webp`)} ${w}w`, w, h, photo: ref, edit: false };
 	}
 	const d = (sizes as Record<string, number[]>)[ref];
 	if (!d) throw new Error(`Handbook: no photo "${ref}" on the site`);
 	// tiles are 900 px wide; the full files have 2800 px on the long side
 	const full = Math.round(d[0] >= d[1] ? Math.min(d[0], 2800) : Math.min(d[1], 2800) * (d[0] / d[1]));
-	return { src: `/photos/${ref}-tile.webp`, srcset: `/photos/${ref}-tile.webp 900w, /photos/${ref}-full.webp ${full}w`, w: d[0], h: d[1], photo: ref, edit: false };
+	return { src: marked(`/photos/${ref}-tile.webp`), srcset: `${marked(`/photos/${ref}-tile.webp`)} 900w, ${marked(`/photos/${ref}-full.webp`)} ${full}w`, w: d[0], h: d[1], photo: ref, edit: false };
 }
 export type Recorded = { shutter?: string; aperture?: string; iso?: number; focal?: string; focal35?: number; full?: boolean; compensation?: number; raw?: boolean };
 /** A shot of scripts/handbook/shots.json: its size, recorded settings and description. */
