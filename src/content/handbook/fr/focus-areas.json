@@ -1,5 +1,5 @@
 {
-	"_source": "880735d294d4",
+	"_source": "9dc11cba5140",
 	"title": "Où l’appareil fait la mise au point",
 	"summary": "Un petit point vous laisse le contrôle et demande de bien viser. Une zone large est rapide et laisse l’appareil choisir sur quoi faire la mise au point.",
 	"figures.swan.steps.0.label": "Point",
@@ -16,5 +16,8 @@
 	"figures.steamer.items.0.label": "Point sur le ciel",
 	"figures.steamer.items.1.label": "Point sur le bateau",
 	"figures.steamer.caption": "Deux photos prises à neuf secondes d’intervalle avec les mêmes réglages. L’appareil a enregistré où se trouvait son point AF : sur la première, dans le ciel uni en haut à gauche ; sur la seconde, sur le bateau. La première est entièrement floue. Le cadrage a un peu bougé.",
+	"figures.statue.items.0.label": "Mise au point sur la rive lointaine",
+	"figures.statue.items.1.label": "Mise au point sur la statue",
+	"figures.statue.caption": "Sur la première photo, la statue est floue, et les fines branches de la rive lointaine sont nettes. Sur la seconde, les plis et les détails sculptés de la statue sont nets, et les branches sont un peu floues. On ne sait pas quelle zone de mise au point a été utilisée.",
 	"figures.cat.caption": "Seul le haut d’une tête sombre dépasse du mur, et les yeux se distinguent mal. Les sujets en partie cachés et les sujets sombres figurent tous deux sur la liste, établie par un fabricant, de ce que son appareil peut ne pas détecter."
 }

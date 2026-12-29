@@ -8,7 +8,9 @@ Er kann jede Form haben, und er darf offen bleiben. Äste oben und ein Stamm auf
 
 ## Was sich ändert, wenn man einen nutzt
 
-**Wie viel von der Szene zu sehen ist.** Der Rahmen verdeckt, was hinter ihm liegt. Eine dunkle Mauer kann einen Parkplatz, eine Straße oder einen leeren Himmel verstecken.
+**Wie viel von der Szene zu sehen ist.** Der Rahmen verdeckt, was hinter ihm liegt. Eine dunkle Mauer kann einen Parkplatz, eine Straße oder einen leeren Himmel verstecken. Eine halb offene Tür lässt nur einen Streifen des Zimmers sehen.
+
+[[desk]]
 
 **Wo man als Betrachter zu stehen scheint.** Ein Fenster oder eine Lücke zeigt, dass die Kamera hinter etwas stand. In einem Ratgeber für Filmschaffende heißt es, das könne sich anfühlen, als beobachte man aus der Ferne.
 
@@ -21,6 +23,10 @@ Er kann jede Form haben, und er darf offen bleiben. Äste oben und ein Stamm auf
 Der Rahmen kann auch hinter dem Motiv liegen, zum Beispiel eine Türöffnung hinter einer Person.
 
 [[lantern]]
+
+Auch wer in einem Durchgang steht, befindet sich zwischen zwei Rändern, einem vorderen und einem hinteren.
+
+[[archway]]
 
 ## Scharf oder unscharf
 

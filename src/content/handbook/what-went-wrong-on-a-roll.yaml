@@ -1,0 +1,75 @@
+title: { en: "Film negative problems: what went wrong on this roll?", uk: "Дефекти плівки: що пішло не так?" }
+summary:
+  en: Pale, dark, streaked and cloudy negatives, what usually causes them, and how the numbers along the edge help to find out.
+  uk: Бліді, темні, смугасті й каламутні негативи, від чого вони зазвичай бувають і як у цьому допомагають цифри на краю плівки.
+cover: shot:leak-beside-a-tree
+related: [developing-film, first-roll, how-film-works, keeping-film, light-without-preview, scanning-negatives]
+figures:
+  reversed:
+    kind: compare
+    before:
+      image: cote-d-azur/15-wave-rocks
+      label: { en: As published, uk: Як на сайті }
+      alt: { en: "A wave breaks into white foam beside a dark rock on a pebble shore, black and white.", uk: "Хвиля розбивається білою піною біля темної скелі на гальковому березі, чорно-біле фото." }
+    after:
+      image: edit:what-went-wrong-on-a-roll/wave-as-negative
+      label: { en: Light and dark swapped, uk: Світле й темне навпаки }
+      alt: { en: "The same view with light and dark swapped. The foam is almost black, and the pebbles and much of the rock are pale.", uk: "Той самий вид, де світле й темне поміняно місцями. Піна майже чорна, а галька й значна частина скелі світлі." }
+    edit: { en: "light and dark were swapped.", uk: "світле й темне поміняно місцями." }
+    caption:
+      en: An imitation of a negative without faults. Dark places on the film become light in the picture. The negative of this photo is not shown.
+      uk: Імітація негатива без вад. Темні місця на плівці стають світлими на знімку. Самого негатива цього фото тут немає.
+  blank:
+    kind: pair
+    items:
+      - image: shot:black-frame-with-glow
+        label: { en: Black with glow, uk: Чорний із сяйвом }
+        alt: { en: "A black frame without a scene. White glow lies along the bottom, a pale patch with hard edges is above the centre, a fan of light at the upper right and a round grey blur at the lower right.", uk: "Чорний кадр без зображення. Уздовж низу біле сяйво, над центром бліда пляма з чіткими краями, праворуч угорі віяло світла, а праворуч унизу кругла сіра розмита пляма." }
+      - image: shot:grey-frame-with-grain
+        label: { en: Grey with grain, uk: Сірий із зерном }
+        alt: { en: "A dark grey frame covered in grain, a little lighter at the bottom, with no scene at all.", uk: "Темно-сірий кадр, укритий зерном, трохи світліший унизу, без жодного зображення." }
+    caption:
+      en: Two black and white frames without a scene. In the first, pale marks show where light reached the film. The second shows little but grain. The scans leave out the edge of the film, so the numbers cannot be checked here.
+      uk: Два чорно-білі кадри без зображення. На першому бліді сліди показують, де на плівку потрапило світло. На другому майже саме зерно. Краю плівки на сканах немає, тож цифр тут не перевірити.
+  leaks:
+    kind: steps
+    steps:
+      - image: shot:leak-beside-a-tree
+        label: { en: Beside a tree, uk: Біля дерева }
+        alt: { en: "A blue sky with a tree on the left, then a red and orange border, and pure white over more than half of the frame.", uk: "Ліворуч синє небо з деревом, далі червоно-помаранчева межа, а більша частина кадру зовсім біла." }
+      - image: shot:leak-over-breakfast
+        label: { en: Over breakfast, uk: Поверх сніданку }
+        alt: { en: "More than half of the frame on the left is pure white, then come blue and black bands. Two plates of food can be made out on the right.", uk: "Більша частина кадру ліворуч зовсім біла, далі сині й чорні смуги. Праворуч можна розгледіти дві тарілки з їжею." }
+      - image: shot:leak-over-a-whole-room
+        label: { en: Over a whole room, uk: Поверх усієї кімнати }
+        alt: { en: "A wide white band stands in the middle, with red, orange and violet around it. The room is barely visible.", uk: "Посередині широка біла смуга, довкола червоне, помаранчеве й фіолетове. Кімнату ледь видно." }
+    caption:
+      en: Three frames of one colour film. Light lies on several frames in a row, these among them. The white areas got the most light. The borders are red and orange in two frames, blue in the third. How the light got in is not known.
+      uk: Три кадри з однієї кольорової плівки. Світло потрапило на кілька кадрів поспіль, серед них і ці. Найбільше світла отримали білі ділянки. У двох кадрах межі червоні й помаранчеві, у третьому сині. Як потрапило світло, невідомо.
+  streaks:
+    kind: pair
+    items:
+      - image: shot:streaks-over-a-beach
+        label: { en: Over a beach, uk: Поверх пляжу }
+      - image: shot:streaks-over-a-city
+        label: { en: Over a city, uk: Поверх міста }
+    caption:
+      en: Streaks run along the short side of both frames, from top to bottom. Over the city they are faint in the bright sky and clear on the dark trees. The scans do not prove what caused them.
+      uk: В обох кадрах смуги йдуть уздовж короткої сторони, згори донизу. Над містом вони ледь помітні на світлому небі й добре видні на темних деревах. Скани не доводять, від чого вони з’явилися.
+  hair:
+    kind: pair
+    items:
+      - image: shot:red-table-with-a-hair
+        draw: [{ box: [0.915, 0.682, 0.08, 0.112] }]
+        label: { en: On the ground, uk: На землі }
+        alt: { en: "A round red table with a small plant, and pale chair slats below. A box at the lower right marks a thin dark curved line on the ground.", uk: "Круглий червоний стіл із невеликою рослиною, внизу світлі планки стільця. Рамка праворуч унизу позначає тонку темну криву лінію на землі." }
+      - image: shot:blue-water-with-a-hair
+        draw: [{ box: [0.915, 0.682, 0.08, 0.112] }]
+        label: { en: On the water, uk: На воді }
+        alt: { en: "Dark blue water with pale specks and blurred yellow-brown shapes on the left. A box at the lower right marks the same thin dark curved line.", uk: "Темно-синя вода зі світлими цятками, ліворуч розмиті жовто-коричневі обриси. Рамка праворуч унизу позначає ту саму тонку темну криву лінію." }
+    caption:
+      en: Two frames of one film. Both boxes have the same position and size, and the same curved line lies in each, a little higher on the water.
+      uk: Два кадри з однієї плівки. Обидві рамки однакові за місцем і розміром, і в кожній та сама крива лінія, на воді трохи вище.
+sources:
+  - { name: "Evident (formerly Olympus): faults in black and white film processing", url: "https://evidentscientific.com/en/microscope-resource/knowledge-hub/photomicrography/bwprocessingerrors" }
+  - { name: "Evident (formerly Olympus): faults in colour negative processing", url: "https://evidentscientific.com/en/microscope-resource/knowledge-hub/photomicrography/colornegprocerrors" }

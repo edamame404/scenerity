@@ -36,12 +36,18 @@ figures:
     caption:
       en: One pond, photographed three times within six seconds. Only the time was changed, so each photo is also lighter than the one before. The water, the fish and the framing moved a little between them.
       uk: Один ставок, знятий тричі за шість секунд. Змінювалася лише витримка, тож кожне наступне фото ще й світліше. Вода, риби й межі кадру між знімками трохи змістилися.
+  dog:
+    kind: photo
+    image: shot:dog-shaking-its-head
+    caption:
+      en: One photo, one time for everything in it. The head is smeared sideways, while the curls on the chest and front legs can still be made out.
+      uk: Одне фото, одна витримка для всього в кадрі. Голова розмазана вбік, а кучері на грудях і передніх лапах ще можна розгледіти.
   mirror:
     kind: photo
-    image: tuscany/11-wing-mirror
+    image: shot:road-and-wing-mirror
     caption:
-      en: The camera rides along with the car, so the road and the wall on the right turn into streaks, while the mirror keeps its shape. The tree far away on the left moved less across the frame and is much clearer than the wall.
-      uk: Камера їде разом з автомобілем, тому дорога й стіна праворуч перетворилися на смуги, а дзеркало зберегло форму. Далеке дерево ліворуч менше зсунулося в кадрі, тож воно значно чіткіше за стіну.
+      en: The camera rides along with the car, so the road and the wall on the right turn into streaks, while the mirror keeps its shape. The power pylon and the road sign on the left are further away and moved less across the frame. The bars of the pylon and the number on the sign can be made out.
+      uk: Камера їде разом з автомобілем, тому дорога й стіна праворуч перетворилися на смуги, а дзеркало зберегло форму. Опора лінії електропередачі й дорожній знак ліворуч стоять далі від камери й менше зсунулися в кадрі. Можна розгледіти перекладини опори й число на знаку.
 sources:
   - { name: "Nikon School: teaching notes on shutter speed, blur and panning", url: "https://static.nikonusa.com/pdf/nikonschool/sat.pdf" }
   - { name: "Panning, Wikipedia", url: "https://en.wikipedia.org/wiki/Panning_(camera)" }

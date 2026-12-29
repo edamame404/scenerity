@@ -1,5 +1,5 @@
 {
-	"_source": "d45280359940",
+	"_source": "c067789ca393",
 	"title": "Jasne niebo, ciemna ziemia: zakres dynamiczny",
 	"summary": "Różnica między światłem a cieniem w scenie może być większa, niż zmieści jedno zdjęcie. Aparaty dają kilka sposobów na zachowanie obu końców, każdy ma swój koszt.",
 	"figures.window.alt": "Okno widziane z ciemnego pokoju, zdjęcie czarno-białe. Jeden znacznik leży na jasnym niebie w prawej górnej szybie, drugi na ciemnej ścianie na prawo od okna.",
@@ -9,6 +9,7 @@
 	"figures.ends.items.1.label": "Większa ekspozycja",
 	"figures.ends.items.1.note": "Dachy są blade, a większość chmur zniknęła. Około 22% obrazu jest prawie białe.",
 	"figures.ends.caption": "Dwie prawdziwe ekspozycje tych samych dachów, zrobione w odstępie prawie trzech minut. Według zapisanych ustawień druga jest jaśniejsza o około 2 stopnie. Różnią się czas, przysłona i czułość ISO, drugi widok jest trochę bliższy i rozmyty. „Prawie białe” oznacza wartość 250 lub więcej w każdym kolorze, w skali od 0 do 255 używanej w plikach ze zdjęciami.",
+	"figures.wall.caption": "Mur jest prawie czarny i ledwie widać jego kamienie. W prześwicie drzewa zachowują zieleń, a wiele budynków jest bliskich bieli.",
 	"figures.squeezed.before.label": "Jak na stronie",
 	"figures.squeezed.after.label": "Ściśnięte",
 	"figures.squeezed.after.alt": "Ten sam widok, w którym jasne i ciemne miejsca są sobie bliższe. Czarne obszary są ciemnoszare, niebo ma bardziej jednolitą szarość, a willa mniej się wyróżnia.",

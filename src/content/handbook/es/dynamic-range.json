@@ -1,5 +1,5 @@
 {
-	"_source": "d45280359940",
+	"_source": "c067789ca393",
 	"title": "Cielo claro, suelo oscuro: rango dinámico",
 	"summary": "Una escena puede tener más diferencia entre lo claro y lo oscuro de la que cabe en una foto. Las cámaras ofrecen varias formas de conservar los dos extremos, cada una con su propio coste.",
 	"figures.window.alt": "Una ventana vista desde una habitación oscura, en blanco y negro. Una marca está sobre el cielo claro, en el cristal superior derecho, y la otra sobre la pared oscura a la derecha de la ventana.",
@@ -9,6 +9,7 @@
 	"figures.ends.items.1.label": "Más exposición",
 	"figures.ends.items.1.note": "Los tejados son pálidos, y la mayoría de las nubes han desaparecido. Alrededor del 22 % de la imagen es casi blanco.",
 	"figures.ends.caption": "Dos exposiciones reales de los mismos tejados, hechas con casi tres minutos de diferencia. Según los ajustes registrados, la segunda es unos 2 pasos más clara. El tiempo, la abertura y la ISO son distintos, la segunda vista es un poco más cercana y además está borrosa. Casi blanco significa 250 o más en cada color, en la escala de 0 a 255 que usan los archivos de imagen.",
+	"figures.wall.caption": "El muro es casi negro, y sus piedras apenas se distinguen. En el hueco, los árboles conservan el verde, mientras que muchos de los edificios son casi blancos.",
 	"figures.squeezed.before.label": "Como se publicó",
 	"figures.squeezed.after.label": "Comprimida",
 	"figures.squeezed.after.alt": "La misma vista con las partes claras y oscuras más próximas entre sí. Las zonas negras son gris oscuro, el cielo es de un gris más uniforme y la villa destaca menos.",

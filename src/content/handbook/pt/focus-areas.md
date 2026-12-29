@@ -16,6 +16,10 @@ No celular, você toca na tela, e a área vai para onde você tocou. Muitas câm
 
 [[slit]]
 
+Quando coisas próximas e distantes dividem o quadro, o foco pode cair em umas ou em outras. As duas fotos abaixo mostram quase a mesma vista.
+
+[[statue]]
+
 ## Quando a câmera procura os olhos
 
 Muitas câmeras conseguem procurar um rosto, um olho, um animal ou um veículo e pôr o foco ali (detecção de assunto). Isso poupa você de mover o ponto. O que pode ser encontrado varia de um modelo para outro. Uma câmera mais antiga talvez só conheça rostos e olhos.

@@ -1,5 +1,5 @@
 {
-	"_source": "92dacb69cfef",
+	"_source": "c37c1f182a10",
 	"title": "Mesurer la lumière et mémoriser l’exposition",
 	"summary": "L’appareil mesure la lumière dans toute l’image ou dans une petite partie. La partie mesurée détermine à quel point tout le reste sera clair.",
 	"figures.swan.steps.0.label": "Version publiée",
@@ -17,5 +17,6 @@
 	"figures.second-apart.items.0.note": "Beaucoup de plumes se fondent en un seul blanc.",
 	"figures.second-apart.items.1.label": "Une seconde plus tard",
 	"figures.second-apart.items.1.note": "Les plumes se voient, et l’eau est sombre.",
-	"figures.second-apart.caption": "Deux vraies photos, toutes deux en mesure spot. La seconde est la photo de la figure précédente, telle que l’appareil l’a enregistrée. D’après ses réglages, elle est plus sombre d’environ un cran et demi. Le cygne et le cadre ont bougé, et le réglage de plage dynamique de l’appareil est différent aussi. Ce que couvrait la zone de mesure n’est pas enregistré."
+	"figures.second-apart.caption": "Deux vraies photos, toutes deux en mesure spot. La seconde est la photo de la figure précédente, telle que l’appareil l’a enregistrée. D’après ses réglages, elle est plus sombre d’environ un cran et demi. Le cygne et le cadre ont bougé, et le réglage de plage dynamique de l’appareil est différent aussi. Ce que couvrait la zone de mesure n’est pas enregistré.",
+	"figures.against-window.caption": "Deux personnes devant une fenêtre lumineuse. Dehors, on distingue la forme des nuages, tandis que les visages et les manteaux sont presque noirs. Les données enregistrées n’indiquent pas quelle partie de la scène a été mesurée."
 }

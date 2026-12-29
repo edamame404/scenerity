@@ -21,6 +21,10 @@ W iPhonie i wielu innych telefonach miejsce pomiaru wybiera się dotknięciem ek
 
 [[second-apart]]
 
+Częsty przypadek to osoba na tle jasnego okna. Gdy zmierzysz światło na oknie, twarz wyjdzie ciemna. Gdy zmierzysz je na twarzy, wyjdzie jaśniejsza, ale widok za oknem może zrobić się biały.
+
+[[against-window]]
+
 ## Blokowanie pomiaru
 
 Możesz zmierzyć światło w jednym miejscu, a potem skierować aparat na inne. Przycisk, często oznaczony AE-L (blokada ekspozycji), zachowuje zmierzoną wartość. W wielu aparatach tak samo działa przytrzymanie spustu migawki wciśniętego do połowy. W wielu telefonach dłuższe przytrzymanie palca na ekranie blokuje jednocześnie światło i ostrość.

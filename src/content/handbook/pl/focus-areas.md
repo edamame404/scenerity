@@ -16,6 +16,10 @@ W telefonie dotykasz ekranu, a obszar przesuwa się w to miejsce. Wiele aparató
 
 [[slit]]
 
+Gdy w kadrze są rzeczy bliskie i dalekie, ostrość może trafić na jedne albo na drugie. Dwa zdjęcia poniżej pokazują prawie ten sam widok.
+
+[[statue]]
+
 ## Gdy aparat szuka oczu
 
 Wiele aparatów potrafi szukać twarzy, oka, zwierzęcia albo pojazdu i tam ustawić ostrość (wykrywanie obiektu). Nie musisz wtedy przesuwać punktu. To, co da się wykryć, zależy od modelu. Starszy aparat może znać tylko twarze i oczy.

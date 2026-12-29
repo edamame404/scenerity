@@ -16,6 +16,8 @@ Everything that moves during this time leaves a trail in the photo. If the trail
 
 The same time can freeze one thing and smear another. The trail gets longer when the subject is faster, closer or enlarged by a long lens. Something crossing the frame leaves a longer trail than something coming straight at you.
 
+[[dog]]
+
 ## Moving the camera too
 
 **Following the subject (panning).** Turn the camera along with a cyclist while the shutter is open. The cyclist keeps some detail, and the background turns into streaks. The time depends on the speed: about 1/250 may be enough for a racing car, while a runner may need about 1/40.

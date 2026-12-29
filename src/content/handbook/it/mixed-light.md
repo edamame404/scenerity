@@ -1,6 +1,8 @@
 ## Che cos’è la luce mista
 
-Immagina di essere in una stanza la sera, con una lampada accesa e un po’ di luce blu ancora alla finestra. Un foglio di carta ti sembra bianco in entrambi i punti. In una foto può risultare arancione accanto alla lampada e blu accanto alla finestra.
+Immagina di essere in una stanza la sera, con una lampada accesa e un po’ di luce blu ancora alla finestra. Un foglio di carta ti sembra bianco in entrambi i punti. In una foto può risultare arancione accanto alla lampada e blu accanto alla finestra. Una persona illuminata dalla lampada può risultare di un tono caldo mentre la finestra dietro sembra fredda.
+
+[[curtain]]
 
 Il [bilanciamento del bianco](handbook:white-balance) dice alla fotocamera quale colore di luce considerare bianco, e una sola impostazione vale per tutta l’inquadratura. Quando si incontrano due tipi di luce (luce mista), almeno uno dei due conserva una dominante.
 
@@ -10,7 +12,9 @@ Il [bilanciamento del bianco](handbook:white-balance) dice alla fotocamera quale
 
 **Regolato sulla lampada.** Le cose illuminate dalla lampada sembrano semplicemente bianche. Quelle illuminate dalla finestra diventano blu.
 
-**Regolato sulla finestra.** La luce del giorno sembra neutra, e la lampada splende gialla o arancione.
+**Regolato sulla finestra.** La luce del giorno sembra neutra, e la lampada splende gialla o arancione. All’aperto lo si può vedere quando le lampade sono accese e il cielo è ancora chiaro.
+
+[[fountain]]
 
 **Regolato a metà strada.** Restano entrambe le dominanti, ognuna più debole.
 

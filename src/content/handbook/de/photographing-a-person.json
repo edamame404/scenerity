@@ -1,7 +1,12 @@
 {
-	"_source": "7a2390ce93e3",
+	"_source": "39c024b1d3f3",
 	"title": "Einen Menschen fotografieren",
 	"summary": "Wie weit weg Sie stehen, wo das Fenster ist und was Sie sagen: All das verändert ein Porträt. Bei einer Gruppe kommt die Frage hinzu, wer wo steht.",
+	"figures.bench.items.0.label": "Von der Taille aufwärts",
+	"figures.bench.items.0.note": "Der Kopf nimmt etwa die Hälfte der Breite ein. Dahinter sind unscharfe Büsche und blasser Himmel.",
+	"figures.bench.items.1.label": "Fast ganz",
+	"figures.bench.items.1.note": "Der Kopf nimmt etwa ein Siebtel der Breite ein. Die Bank, die Hecke und ein Blumentopf sind mit im Bild.",
+	"figures.bench.caption": "Dieselbe Person auf einer Bank auf zwei Fotos. Auf dem ersten ist das Gesicht groß. Das zweite zeigt auch die Haltung, eine Hand auf der Bank und einen Teil des Gartens.",
 	"figures.window.alt": "Zwei Frauen an einem Küchentisch aus Holz. Am linken Rand ist eine helle Öffnung. Die Gesichtsseite, die ihr zugewandt ist, ist bei beiden heller, und die Küche hinter ihnen liegt im Halbdunkel.",
 	"figures.window.caption": "Das Licht scheint aus der hellen Öffnung am linken Rand zu kommen. Das Gesicht der näheren Frau ist auf dieser Seite hell, die abgewandte Wange ist dunkler. Ein weißer Karton oder eine zweite Lampe ist im Bild nicht zu sehen.",
 	"figures.group.items.0.label": "Weiter weg",

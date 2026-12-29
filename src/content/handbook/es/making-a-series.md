@@ -8,6 +8,10 @@ El trabajo tiene tres partes: planear, elegir y ordenar. También pueden ir en s
 
 Un límite ayuda a decidir qué entra. Puede ser una calle, una hora, un color o un objetivo. También ayuda una frase: «gaviotas y piedras viejas en una ciudad». Mientras haces las fotos, anota lo que aún falta, por ejemplo una vista amplia, una cercana o una imagen tranquila entre dos muy llenas.
 
+Un lugar pequeño también puede mantener unidas unas cuantas fotos. En las fotos de abajo, los escalones se mantienen, mientras que el agua, la distancia y el ángulo cambian.
+
+[[steps]]
+
 ## Elegir
 
 Míralo todo en pequeño y a la vez. Quienes fotografían con película copian un carrete entero en una hoja, con cada imagen tan pequeña como su negativo (hoja de contactos). Las miniaturas en una pantalla o unas copias pequeñas y baratas sirven para lo mismo.

@@ -1,5 +1,5 @@
 {
-	"_source": "e8a6cd26bab0",
+	"_source": "44223263ac52",
 	"title": "Balance des blancs",
 	"summary": "La lumière d’une lampe, celle du soleil et celle de l’ombre ont des couleurs différentes. La balance des blancs indique à l’appareil laquelle traiter comme blanche.",
 	"figures.house.steps.0.label": "Telle qu’enregistrée",
@@ -12,5 +12,10 @@
 	"figures.house.steps.2.alt": "La même maison, plus froide. Le mur et le ciel sont bleus, et les conduits de la cheminée sont toujours orange.",
 	"figures.house.steps.2.note": "Balance des blancs à 4000 K. Le mur et le ciel deviennent bleus. Les conduits de la cheminée restent orange.",
 	"figures.house.caption": "Un même fichier RAW développé trois fois. Seule la balance des blancs diffère, et toutes les couleurs se décalent ensemble, celles du ciel comme celles du mur. Les couleurs sont ici celles du logiciel : un JPEG de l’appareil aurait un autre aspect.",
+	"figures.cast.items.0.label": "Un T-shirt à l’ombre",
+	"figures.cast.items.0.note": "Le T-shirt est nettement bleu. C’est la balance des blancs enregistrée par l’appareil.",
+	"figures.cast.items.1.label": "Une nappe sur une table",
+	"figures.cast.items.1.note": "La nappe est bleu pâle, et le bois reste chaud.",
+	"figures.cast.caption": "Deux photos où un tissu clair paraît bleu. La première est un fichier RAW, et le logiciel qui l’a développé joue aussi un rôle dans la couleur. La seconde est le scan d’une photo sur pellicule. Son bleu peut venir de l’ombre, de la pellicule ou du scan, et la nappe est peut-être elle-même légèrement bleue.",
 	"figures.lamp.caption": "L’orange remplit cette photo. L’image seule ne dit pas quelle part vient de l’ampoule, des abat-jour, du plafond ou de la façon dont la photo a été traitée."
 }

@@ -20,6 +20,8 @@ Es algo distinto de un motivo en movimiento, en el que el motivo sale borroso y 
 
 Mira un punto pequeño y brillante o un borde fino a tamaño completo. Un trazo o un borde doble apuntan a movimiento. Una mancha redonda y difusa apunta al enfoque. Muchas veces las dos cosas se mezclan, y una sola foto puede no bastar para saberlo.
 
+[[flower]]
+
 El tamaño también cuenta. Una foto que se ve nítida en un teléfono puede mostrar trepidación en una copia grande. Más megapíxeles no añaden trepidación, pero te permiten ampliar más y encontrarla.
 
 [[roofs]]

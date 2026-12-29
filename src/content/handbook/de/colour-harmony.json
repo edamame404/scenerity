@@ -1,5 +1,5 @@
 {
-	"_source": "05f9520e564a",
+	"_source": "a777bb846f6c",
 	"title": "Farben im Zusammenspiel",
 	"summary": "Manche Fotos enthalten eine Farbe, manche benachbarte, und manche stellen weit auseinanderliegende Farben gegeneinander. Dieser Artikel zeigt, wie man sie am Farbkreis abliest und wo sich Studien über Harmonie uneinig sind.",
 	"figures.close.items.0.label": "Eine Farbe",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Nachbarn",
 	"figures.close.items.1.note": "Rot, Orange und Gelb. Neun Zehntel der farbigen Fläche liegen innerhalb von etwa 34 Grad.",
 	"figures.close.caption": "Ein schmales und ein breiteres Stück des Farbkreises. Die Gradzahlen wurden an den veröffentlichten Fotos gemessen, im Farbkreis der Bildschirme, und gerundet.",
+	"figures.opposite.alt": "Eine Person in einer hellblauen Jeansjacke vor einem leuchtend gelben Metallschrank, dahinter eine graublaue Wand. Drei Punkte sind markiert: auf dem Schrank, auf der Jacke und auf der Wand.",
+	"figures.opposite.caption": "Gelb mit zweierlei Blau. An den markierten Punkten liegt der Schrank bei etwa 51 Grad, die Jacke bei etwa 202 und die Wand bei etwa 212. Gelb und die Jacke liegen rund 150 Grad auseinander, bei genau gegenüberliegenden Farben wären es 180.",
 	"figures.three.alt": "Eine helle Steinstatue zwischen rosa Blüten und grünen spitzen Blättern unter blauem Himmel. Drei Punkte sind markiert: auf einer rosa Blüte unten links, auf einem hohen Blatt über der Statue und auf dem Himmel rechts.",
 	"figures.three.caption": "Rosa, Grün und Blau. An den markierten Punkten liegen sie bei etwa 344, 135 und 204 Grad, Grün und Blau sind sich also näher als jedes von beiden dem Rosa. Ein strenges Schema aus drei Farben hätte gleiche Abstände von 120 Grad.",
 	"figures.strength.steps.0.label": "Wie veröffentlicht",

@@ -22,6 +22,10 @@ Ein Ding in der Reihe kann sich in Farbe, Form, Größe oder Richtung unterschei
 
 [[ivy]]
 
+Ein Ding kann auch genauso aussehen wie alle anderen und abseits ihrer Reihe stehen.
+
+[[bottle]]
+
 ## Oberflächenstruktur und Licht
 
 [Licht von der Seite](handbook:light-direction), das über eine Oberfläche streift, gibt jeder Unebenheit einen kleinen Schatten, und die Struktur wird deutlicher. Aus der Nähe kommen feinere Einzelheiten zum Vorschein.

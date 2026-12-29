@@ -1,5 +1,5 @@
 {
-	"_source": "da07d5dc7215",
+	"_source": "c0ae904b3891",
 	"title": "画面の形",
 	"summary": "写真には横長、縦長、正方形があります。形を変えると、どこかが切り落とされるか、構図を取り直すことになり、目安の線の位置も動きます。",
 	"figures.shapes.steps.0.label": "3:2、撮影時のまま",
@@ -22,8 +22,10 @@
 	"figures.shapes.steps.5.note": "パノラマでは55%が残ります。フィルムカメラのHasselblad XPanがこの形でした。",
 	"figures.shapes.caption": "暗くした部分は、その形にトリミングしたときに外れるところです。どの枠も動かすことができ、動かすと残るものも変わります。",
 	"figures.turned.items.0.label": "横位置",
+	"figures.turned.items.0.note": "横に延びる棟が、端の塔まで入っています。いちばん高い尖塔は、画面の上の端に届きそうです。",
 	"figures.turned.items.1.label": "縦位置",
-	"figures.turned.caption": "同じブラインドを撮った2枚で、どちらも3:2です。横位置では、斜めの梁を右のほうまで追えます。縦位置では、ブラインドと影が縦に長く入ります。",
+	"figures.turned.items.1.note": "いちばん高い尖塔の上に、画面の高さの5分の1を少し超える空があります。下の草地は、いちばん高いところで画面の高さの3分の1を占めています。",
+	"figures.turned.caption": "同じ宮殿を、ほぼ同じ場所から撮った2枚で、どちらも3:2です。横位置では建物の右のほうまで入り、縦位置では尖塔の上の空と下の草地が多く入ります。",
 	"figures.square.items.0.label": "3:2、撮影時のまま",
 	"figures.square.items.1.alt": "同じ港の写真を正方形にトリミングしたもの。高いマストが真ん中近くに立ち、両側の船はなくなっている。",
 	"figures.square.items.1.label": "1:1、トリミング後",

@@ -2,6 +2,10 @@
 
 Un objetivo solo puede enfocar a una distancia cada vez. Lo que está un poco más cerca o un poco más lejos todavía se ve bastante nítido, y a partir de ahí se va desenfocando poco a poco. La parte que se ve nítida, desde su extremo más cercano hasta el más lejano, es la profundidad de campo.
 
+Si enfocas algo más cercano o más lejano, la parte nítida se mueve con el enfoque.
+
+[[cars]]
+
 No tiene un límite marcado. La nitidez se pierde poco a poco, y dónde acaba lo «nítido» depende de lo grande que sea la foto y de lo cerca que la mires.
 
 [[chandeliers]]
@@ -15,6 +19,10 @@ Tres cosas actúan a la vez. Las cifras de este apartado se calcularon para un o
 **La distancia.** Si te acercas, la parte nítida se estrecha. A f/8 tiene unos 0,2 metros de profundidad desde 1 metro de distancia, y unos 3,5 metros desde 4 metros de distancia.
 
 **La distancia focal.** Desde el mismo sitio, un objetivo más largo da una parte nítida más estrecha. A f/8, uno de 100 mm deja unos 0,2 metros. Si retrocedes hasta que el motivo se vea tan grande como antes, la profundidad vuelve a ser casi la misma, pero el fondo lejano sigue viéndose más desenfocado con el objetivo más largo.
+
+Las partes desenfocadas pueden estar detrás de la parte nítida, delante de ella o a ambos lados.
+
+[[sides]]
 
 [[doll]]
 

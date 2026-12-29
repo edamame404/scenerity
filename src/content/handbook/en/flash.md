@@ -4,6 +4,10 @@ A flash adds its own light for a tiny part of a second. It can be on the camera 
 
 Its light fades quickly with distance. Something twice as far away gets about a quarter of the light. So a near face can be bright while the room behind it is dark.
 
+[[night]]
+
+Smaller differences in distance can show too, and this seems to be so in the blossom below.
+
 [[reach]]
 
 ## What changes when you change it
@@ -16,7 +20,9 @@ Its light fades quickly with distance. Something twice as far away gets about a 
 
 [[daylight]]
 
-**Direction.** A flash beside the lens gives [light from the front](handbook:light-direction) and puts [hard shadows](handbook:hard-and-soft-light) close behind things. Aimed at a white wall or ceiling (bouncing), it lights from a larger surface and the shadows get softer.
+**Direction.** A flash beside the lens gives [light from the front](handbook:light-direction) and puts [hard shadows](handbook:hard-and-soft-light) close behind things. Aimed at a white wall or ceiling (bouncing), it lights from a larger surface and the shadows get softer. Light from the front also reaches sides that lamps above leave dark.
+
+[[front]]
 
 **The moment of the burst.** During a longer exposure, the flash can fire at the start (first curtain) or just before the end (second or rear curtain). With the second, a moving lamp has its trail behind it.
 

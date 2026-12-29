@@ -27,6 +27,12 @@ figures:
     caption:
       en: Two real exposures of the same roofs, taken almost three minutes apart. By the recorded settings the second is about 2 stops lighter. The time, the opening and the ISO all differ, the second view is a little closer, and it is blurred. Almost white means 250 or more in every colour, on the scale from 0 to 255 that picture files use.
       uk: Дві справжні експозиції тих самих дахів, зняті з різницею майже в три хвилини. За записаними налаштуваннями друга світліша приблизно на 2 ступені. Відрізняються витримка, діафрагма й ISO, а друге фото зняте трохи ближчим планом і розмите. Майже біле означає 250 або більше в кожному кольорі на шкалі від 0 до 255, якою користуються файли зображень.
+  wall:
+    kind: photo
+    image: shot:view-through-a-battlement
+    caption:
+      en: The wall is nearly black, and its stones can hardly be made out. In the gap the trees keep their green, while many of the buildings are close to white.
+      uk: Стіна майже чорна, і окремі камені в ній ледь видно. У просвіті дерева лишаються зеленими, а багато будинків майже білі.
   squeezed:
     kind: compare
     before: { image: geneva/18-villa-in-storm-light, label: { en: As published, uk: Як на сайті } }

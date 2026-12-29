@@ -21,6 +21,10 @@ Auf einem iPhone und vielen anderen Handys wählen Sie die Messstelle, indem Sie
 
 [[second-apart]]
 
+Ein Mensch vor einem hellen Fenster ist ein häufiger Fall. Messen Sie das Fenster, wird das Gesicht dunkel. Messen Sie das Gesicht, wird es heller, aber die Aussicht draußen kann weiß werden.
+
+[[against-window]]
+
 ## Die Messung speichern
 
 Sie können eine Stelle messen und dann einen anderen Bildausschnitt wählen. Eine Taste, die oft mit AE-L beschriftet ist (Belichtungsspeicherung), hält den gemessenen Wert fest. Bei vielen Kameras geht das auch, indem man den Auslöser halb gedrückt hält. Auf vielen Handys speichert ein langer Druck auf den Bildschirm Helligkeit und Fokus zusammen.

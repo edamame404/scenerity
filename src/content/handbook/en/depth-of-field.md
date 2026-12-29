@@ -2,6 +2,10 @@
 
 A lens can focus on only one distance at a time. Things a little nearer or further still look sharp enough, and then they slowly turn soft. The part that looks sharp, from its near end to its far end, is the depth of field.
 
+Focus on something nearer or further, and the sharp part moves with it.
+
+[[cars]]
+
 It has no hard border. Sharpness fades little by little, and where "sharp" ends depends on how large the photo is and how closely you look.
 
 [[chandeliers]]
@@ -15,6 +19,10 @@ Three things work together. The numbers here were calculated for a 50 mm lens on
 **Distance.** Move closer and the sharp part gets thinner. At f/8 it is about 0.2 metres deep from 1 metre away, and about 3.5 metres deep from 4 metres away.
 
 **Focal length.** From the same place, a longer lens gives a thinner sharp part. At f/8 a 100 mm lens leaves about 0.2 metres. If you step back until the subject is as large as before, the depth becomes nearly the same again, but the far background still looks more blurred with the longer lens.
+
+Soft parts can lie behind the sharp part, in front of it, or on both sides.
+
+[[sides]]
 
 [[doll]]
 

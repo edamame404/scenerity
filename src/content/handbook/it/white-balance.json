@@ -1,5 +1,5 @@
 {
-	"_source": "e8a6cd26bab0",
+	"_source": "44223263ac52",
 	"title": "Bilanciamento del bianco",
 	"summary": "La luce di una lampada, quella del sole e quella dell’ombra hanno colori diversi. Il bilanciamento del bianco dice alla fotocamera quale considerare bianca.",
 	"figures.house.steps.0.label": "Come registrata",
@@ -12,5 +12,10 @@
 	"figures.house.steps.2.alt": "La stessa casa, più fredda. Il muro e il cielo sono blu, e i comignoli sono ancora arancioni.",
 	"figures.house.steps.2.note": "Bilanciamento del bianco a 4000 K. Il muro e il cielo diventano blu. I comignoli restano arancioni.",
 	"figures.house.caption": "Un solo file RAW sviluppato tre volte. Cambia soltanto il bilanciamento del bianco, e tutti i colori si spostano insieme, quelli del cielo come quelli del muro. Qui si vedono i colori propri del programma, quindi un JPEG della fotocamera avrebbe un aspetto diverso.",
+	"figures.cast.items.0.label": "Una maglietta all’ombra",
+	"figures.cast.items.0.note": "La maglietta è chiaramente blu. Qui il bilanciamento del bianco è quello salvato dalla fotocamera.",
+	"figures.cast.items.1.label": "Una tovaglia su un tavolo",
+	"figures.cast.items.1.note": "La tovaglia è azzurro pallido, e il legno resta caldo.",
+	"figures.cast.caption": "Due foto in cui una stoffa chiara sembra blu. La prima è un file RAW, e sul colore ha influito anche il programma che l’ha sviluppato. La seconda è la scansione di una foto su pellicola. Il suo blu può venire dall’ombra, dalla pellicola o dalla scansione, e la tovaglia stessa può essere leggermente azzurra.",
 	"figures.lamp.caption": "L’arancione riempie questa foto. La sola immagine non dice quanto venga dalla lampadina, dai paralumi, dal soffitto o dal modo in cui la foto è stata elaborata."
 }

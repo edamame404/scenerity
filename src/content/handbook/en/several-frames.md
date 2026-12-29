@@ -8,6 +8,10 @@ One finished picture can be built from two or more shots. Sometimes you see that
 
 **Two scenes in one (multiple exposure).** The light of the shots can be added up, so each one usually gets less light than a single photo would. Canon suggests one stop less for two shots. Other choices average the shots, or keep only the brightest or the darkest of them at each point.
 
+In the two photos below, each scene shows most clearly where the other one is dark, and fades where the other one is very light.
+
+[[layers]]
+
 **Bright and dark together (HDR).** The camera takes the same view darker and lighter and joins them. This can show both a bright window and a dim room.
 
 [[window]]

@@ -8,7 +8,9 @@ Può avere qualsiasi forma, e può restare aperta. Dei rami in alto e un tronco 
 
 ## Che cosa cambia quando ne usi una
 
-**Quanto si vede della scena.** La cornice copre tutto quello che ha dietro. Un muro scuro può nascondere un parcheggio, una strada o un cielo vuoto.
+**Quanto si vede della scena.** La cornice copre tutto quello che ha dietro. Un muro scuro può nascondere un parcheggio, una strada o un cielo vuoto. Una porta socchiusa lascia vedere solo una striscia della stanza.
+
+[[desk]]
 
 **Dove sembra trovarsi chi guarda.** Una finestra o un’apertura mostra che la foto è stata scattata da dietro qualcosa. Una guida per chi gira film dice che può dare la sensazione di osservare da lontano.
 
@@ -21,6 +23,10 @@ Può avere qualsiasi forma, e può restare aperta. Dei rami in alto e un tronco 
 La cornice può anche stare dietro al soggetto, come il vano di una porta alle spalle di una persona.
 
 [[lantern]]
+
+Anche una persona in un passaggio sta tra due bordi, uno davanti e uno dietro.
+
+[[archway]]
 
 ## Nitida o sfocata
 

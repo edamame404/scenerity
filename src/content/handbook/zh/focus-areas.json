@@ -1,5 +1,5 @@
 {
-	"_source": "880735d294d4",
+	"_source": "9dc11cba5140",
 	"title": "相机对焦在哪里",
 	"summary": "小的点让你自己控制，也要求你对得准。大的区域很快，由相机来选择对焦在什么上面。",
 	"figures.swan.steps.0.label": "点",
@@ -16,5 +16,8 @@
 	"figures.steamer.items.0.label": "点在天空上",
 	"figures.steamer.items.1.label": "点在船上",
 	"figures.steamer.caption": "两张照片相隔九秒，设置相同。相机记录了对焦点的位置：第一张在左上方单调的天空上，第二张在船上。第一张整个都是模糊的。取景略有移动。",
+	"figures.statue.items.0.label": "对焦在远岸",
+	"figures.statue.items.1.label": "对焦在雕像",
+	"figures.statue.caption": "第一张照片里，雕像是模糊的，远岸的细树枝很清楚。第二张里，雕像的衣褶和雕刻很清楚，树枝则略微柔和。用的是哪种对焦区域，不得而知。",
 	"figures.cat.caption": "墙头上只露出一个深色脑袋的上半部分，眼睛很难看清。被遮住一部分的主体和深色的主体，都在一家厂家列出的相机可能检测不到的情况之中。"
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "92dacb69cfef",
+	"_source": "c37c1f182a10",
 	"title": "Belichtung messen und speichern",
 	"summary": "Die Kamera misst das Licht im ganzen Bild oder in einem kleinen Teil davon. Der gemessene Teil entscheidet, wie hell alles andere wird.",
 	"figures.swan.steps.0.label": "Wie veröffentlicht",
@@ -17,5 +17,6 @@
 	"figures.second-apart.items.0.note": "Viele Federn verschmelzen zu einem einzigen Weiß.",
 	"figures.second-apart.items.1.label": "Eine Sekunde später",
 	"figures.second-apart.items.1.note": "Die Federn sind zu sehen, und das Wasser ist dunkel.",
-	"figures.second-apart.caption": "Zwei echte Fotos, beide mit Spotmessung. Das zweite ist das Foto aus der Abbildung oben, so wie die Kamera es gespeichert hat. Nach seinen Einstellungen ist das zweite etwa eineinhalb Blendenstufen dunkler. Der Schwan und der Bildausschnitt haben sich verschoben, und auch die Einstellung der Kamera für den Dynamikumfang ist eine andere. Was der Messfleck erfasst hat, ist nicht aufgezeichnet."
+	"figures.second-apart.caption": "Zwei echte Fotos, beide mit Spotmessung. Das zweite ist das Foto aus der Abbildung oben, so wie die Kamera es gespeichert hat. Nach seinen Einstellungen ist das zweite etwa eineinhalb Blendenstufen dunkler. Der Schwan und der Bildausschnitt haben sich verschoben, und auch die Einstellung der Kamera für den Dynamikumfang ist eine andere. Was der Messfleck erfasst hat, ist nicht aufgezeichnet.",
+	"figures.against-window.caption": "Zwei Personen vor einem hellen Fenster. Draußen sind die Formen von Wolken zu sehen, während die Gesichter und Mäntel fast schwarz sind. Welcher Teil der Szene gemessen wurde, ist nicht aufgezeichnet."
 }

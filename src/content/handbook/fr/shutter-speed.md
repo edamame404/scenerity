@@ -16,6 +16,8 @@ Tout ce qui bouge pendant ce temps laisse une traînée sur la photo. Si la tra�
 
 Un même temps peut figer une chose et en étaler une autre. La traînée s’allonge quand le sujet est plus rapide, plus proche ou agrandi par une longue focale. Ce qui traverse le cadre laisse une traînée plus longue que ce qui vient droit vers vous.
 
+[[dog]]
+
 ## Bouger aussi l’appareil
 
 **Suivre le sujet (filé).** Tournez l’appareil en même temps qu’un cycliste pendant que l’obturateur est ouvert. Le cycliste garde une partie de ses détails, et le fond se transforme en traînées. Le temps dépend de la vitesse du sujet : environ 1/250 peut suffire pour une voiture de course, alors qu’il faudra peut-être environ 1/40 pour un coureur à pied.

@@ -5,6 +5,24 @@ summary:
 cover: rome/36-two-gulls
 related: [reading-a-photo, editing-order, separation, patterns, groups, cropping]
 figures:
+  steps:
+    kind: steps
+    steps:
+      - label: { en: Wave, uk: Хвиля }
+        image: shot:sea-steps-wave-low
+        alt: { en: "Black and white. Metal steps lead down from stone ones to the sea. A wave runs over the lowest step in view and covers most of the ground in front of it.", uk: "Чорно-біле фото. Від кам’яних сходинок до моря спускаються металеві. Хвиля накриває найнижчу з видимих сходинок і більшу частину землі перед нею." }
+        note: { en: "The stone steps above are in view too. The water in front is a soft blur.", uk: "Видно й кам’яні сходинки вгорі. Вода спереду м’яко розмита." }
+      - label: { en: Foam, uk: Піна }
+        image: shot:sea-steps-wave-high
+        alt: { en: "The same metal steps from closer and more from above. Foam runs over the two lowest steps in view and across the pebbles.", uk: "Ті самі металеві сходи ближче й більше згори. Піна стікає по двох найнижчих із видимих сходинок і по гальці." }
+        note: { en: "Closer, and seen more from above. Pebbles show through the thin water.", uk: "Ближче й більше згори. Крізь тонкий шар води видно гальку." }
+      - label: { en: Pebbles, uk: Галька }
+        image: shot:sea-steps-water-gone
+        alt: { en: "The same steps with dark pebbles all around the lower ones. The water and foam are only on the left.", uk: "Ті самі сходи, довкола нижніх сходинок темна галька. Вода й піна лише ліворуч." }
+        note: { en: "The water is only on the left. Pebbles lie on the lower steps.", uk: "Вода лише ліворуч. На нижніх сходинках лежить галька." }
+    caption:
+      en: Three black and white photos of the same steps by the sea. The order was made for this article and does not show which was taken first.
+      uk: Три чорно-білі фото тих самих сходів біля моря. Порядок складено для цієї статті, і він не показує, яке фото зняли першим.
   near:
     kind: pair
     items:

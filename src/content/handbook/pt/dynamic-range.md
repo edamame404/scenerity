@@ -24,7 +24,9 @@ A distância entre a parte mais escura e a mais clara é o alcance dinâmico. El
 
 **Edição.** [Os controles para as partes claras e escuras](handbook:tone-sliders) podem trazer de volta o que o arquivo ainda guarda. Um [arquivo RAW](handbook:raw-and-jpeg) costuma guardar mais.
 
-Você também pode deixar que uma forma escura contra um céu claro continue escura e usar uma só exposição.
+Você também pode deixar que uma forma escura contra um céu claro continue escura e usar uma só exposição. O muro abaixo virou uma forma assim.
+
+[[wall]]
 
 ## O que isso custa
 

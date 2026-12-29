@@ -10,6 +10,10 @@ A shiny spoon shows the room, the lamp and you. A white card beside it puts a br
 
 [A former museum photographer](https://ganoksin.com/article/photographing-small-art-objects) suggests hiding behind white paper with a small hole for the lens. A filter that reduces reflections on glass (polarising filter) [does not work on bare metal](https://theasc.com/article/shot-craft-understanding-polarizing-filters/).
 
+**Glazed cups and plates.** Glaze is a thin glassy layer. You see the colour of the cup and, on top of it, reflections of the lamp or window. When you move the light or the camera, these bright spots shift on the cup.
+
+[[cup]]
+
 ## Clear glass
 
 You see clear glass mainly by its edges. How they look depends on what stands behind, says [a maker of light meters](https://sekonic.com/classroom/whiteline-and-blackline-lighting/).

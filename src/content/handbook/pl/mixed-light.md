@@ -1,6 +1,8 @@
 ## Co to jest światło mieszane
 
-Stań wieczorem w pokoju, w którym świeci lampa, a w oknie jest jeszcze trochę niebieskiego światła. Kartka papieru w obu miejscach wydaje ci się biała. Na zdjęciu może wyjść pomarańczowa przy lampie i niebieska przy oknie.
+Stań wieczorem w pokoju, w którym świeci lampa, a w oknie jest jeszcze trochę niebieskiego światła. Kartka papieru w obu miejscach wydaje ci się biała. Na zdjęciu może wyjść pomarańczowa przy lampie i niebieska przy oknie. Osoba oświetlona lampą może mieć na zdjęciu ciepły kolor, a okno za nią chłodny.
+
+[[curtain]]
 
 [Balans bieli](handbook:white-balance) mówi aparatowi, jaki kolor światła traktować jako biały, a jedno ustawienie obejmuje cały kadr. Gdy spotykają się dwa rodzaje światła (światło mieszane), przynajmniej jedno z nich zachowuje zabarwienie.
 
@@ -10,7 +12,9 @@ Stań wieczorem w pokoju, w którym świeci lampa, a w oknie jest jeszcze troch�
 
 **Ustawienie pod lampę.** Rzeczy oświetlone lampą wyglądają po prostu na białe. Rzeczy oświetlone od okna robią się niebieskie.
 
-**Ustawienie pod okno.** Światło dzienne wygląda zwyczajnie, a lampa świeci na żółto lub pomarańczowo.
+**Ustawienie pod okno.** Światło dzienne wygląda zwyczajnie, a lampa świeci na żółto lub pomarańczowo. Na dworze można to zobaczyć, gdy lampy już się palą, a niebo jest jeszcze jasne.
+
+[[fountain]]
 
 **Ustawienie pośrednie.** Oba zabarwienia zostają, każde słabsze.
 

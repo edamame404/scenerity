@@ -1,5 +1,5 @@
 {
-	"_source": "304c4124322c",
+	"_source": "158c96567cd8",
 	"title": "Skanowanie negatywów",
 	"summary": "Laboratorium, skaner płaski, skaner do klisz albo aparat mogą zamienić kliszę w pliki. Liczba na pudełku skanera obiecuje więcej szczegółów, niż w testach znaleziono w pliku.",
 	"figures.detail.items.0.label": "Fragment zdjęcia",
@@ -15,5 +15,10 @@
 	"figures.finish.steps.2.label": "Chłodniej",
 	"figures.finish.steps.2.alt": "Ten sam łuk z bielszym kamieniem i głębszymi cieniami pod spodem. Niebo jest jaśniejsze, a jego błękit lekko zielonkawy.",
 	"figures.finish.edit": "w opublikowanym pliku zmieniono jasność, ciepło barw i kontrast.",
-	"figures.finish.caption": "Zdjęcie na kolorowej kliszy negatywowej. Dwie pozostałe wersje imitują różne decyzje po skanowaniu. Negatywu nie skanowano dla nich ponownie."
+	"figures.finish.caption": "Zdjęcie na kolorowej kliszy negatywowej. Dwie pozostałe wersje imitują różne decyzje po skanowaniu. Negatywu nie skanowano dla nich ponownie.",
+	"figures.neighbours.items.0.label": "Jedna klatka",
+	"figures.neighbours.items.0.note": "Jaśniejsza. Większa część ściany jest żółtobrązowa.",
+	"figures.neighbours.items.1.label": "Klatka obok",
+	"figures.neighbours.items.1.note": "Ciemniejsza. Większa część ściany jest czerwonobrązowa, a cienie wydają się niebieskawe.",
+	"figures.neighbours.caption": "Dwie sąsiednie klatki z jednej kliszy, na obu ta sama ściana. Różnica mogła powstać przez ekspozycję, przez skanowanie albo przez jedno i drugie."
 }

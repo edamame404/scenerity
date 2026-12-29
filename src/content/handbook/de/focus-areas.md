@@ -16,6 +16,10 @@ Auf dem Handy tippen Sie auf den Bildschirm, und das Messfeld springt an diese S
 
 [[slit]]
 
+Sind nahe und ferne Dinge zusammen im Bild, kann der Fokus auf den einen oder den anderen landen. Die beiden Fotos unten zeigen fast dieselbe Ansicht.
+
+[[statue]]
+
 ## Wenn die Kamera nach Augen sucht
 
 Viele Kameras können nach einem Gesicht, einem Auge, einem Tier oder einem Fahrzeug suchen und den Fokus dorthin legen (Motiverkennung, bei Augen auch Augen-Autofokus). Sie müssen den Punkt dann nicht selbst verschieben. Was erkannt wird, ist je nach Modell verschieden. Eine ältere Kamera kennt vielleicht nur Gesichter und Augen.

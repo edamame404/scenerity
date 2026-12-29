@@ -1,5 +1,5 @@
 {
-	"_source": "96d8cac834e8",
+	"_source": "da2f71068c61",
 	"title": "De dónde viene la luz",
 	"summary": "La luz de frente muestra el color, la de lado muestra la textura y la que llega desde detrás da contornos y bordes que brillan. Las paredes, el agua y la nieve devuelven luz desde otros lados. Las sombras te dicen cuál tienes.",
 	"figures.sides.steps.0.label": "De frente",
@@ -23,5 +23,8 @@
 	"figures.behind.caption": "En las dos fotos la luz viene de detrás. En la primera, las personas son más oscuras que el cielo. En la segunda, el sol está cerca de la esquina superior derecha, y las salpicaduras brillan.",
 	"figures.hull.caption": "Líneas claras y finas en el costado del barco, en la parte marcada. Son luz que las ondas mandan hacia arriba desde el agua.",
 	"figures.detour.caption": "En una pared que por lo demás está en sombra hay una mancha clara con barras borrosas. Su forma hace pensar en una ventana. La foto no permite saber si el sol pasó a través de una o rebotó en ella.",
+	"figures.outline.caption": "El poste, el muelle y la persona con la caña de pescar se ven oscuros delante de un mar gris y un cielo nublado. La persona está de perfil, y hasta la caña, tan fina, se sigue con facilidad.",
+	"figures.rim.caption": "El pelo recibe luz en lo alto de la cabeza y en el hombro. La cara y la mayor parte de la chaqueta están oscuras, y el cielo de detrás es casi blanco.",
+	"figures.face.caption": "Una luz intensa viene del lado derecho de la imagen. Ese lado de la cara está claro, y la mayor parte del otro queda en sombra. El límite baja por la frente, la nariz y la barbilla.",
 	"figures.eyes.caption": "Los dos ojos reflejan algo luminoso. El punto del ojo de la izquierda es pequeño y nítido, y el del ojo de la derecha, más ancho y mucho más tenue. La foto no permite saber qué los produjo."
 }

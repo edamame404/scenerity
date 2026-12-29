@@ -1,5 +1,5 @@
 {
-	"_source": "0a075188490e",
+	"_source": "cfdf4e1e3b63",
 	"title": "Stabilité de l’appareil",
 	"summary": "De petits mouvements des mains rendent toute l’image floue. Un temps de pose plus court, la stabilisation ou un appui réduisent cet effet, chacun avec un coût.",
 	"figures.burners.steps.0.label": "Cadre d’origine",
@@ -17,6 +17,9 @@
 	"figures.ways.steps.1.alt": "Les mêmes étagères avec douze arcs dessinés autour du milieu de l’image. Les arcs proches des coins sont les plus longs.",
 	"figures.ways.steps.1.note": "L’appareil tourne comme un volant. Les traînées sont courtes près du milieu et plus longues dans les coins.",
 	"figures.ways.caption": "Les lignes dessinées montrent comment les points s’étaleraient si l’appareil bougeait. La photo elle-même n’est pas modifiée et n’a pas ces traînées.",
+	"figures.flower.items.0.label": "Feuilles nettes derrière",
+	"figures.flower.items.1.label": "Traînées derrière",
+	"figures.flower.caption": "La fleur est floue sur les deux photos. Sur la première, les petites feuilles derrière elle sont nettes, ce qui fait plutôt penser à un problème de mise au point. Sur la seconde, les taches claires derrière elle s’étirent en traits courts, presque verticaux à gauche et obliques en bas, comme s’ils étaient posés sur des cercles. Un appareil qui a tourné comme un volant pourrait laisser de telles traînées, mais on ne sait pas comment il était tenu.",
 	"figures.roofs.items.0.alt": "Une vue rapprochée d’un toit de tuiles avec deux petites fenêtres et une cheminée. Les tuiles se fondent les unes dans les autres, et les bords sont flous.",
 	"figures.roofs.items.0.label": "Temps plus long",
 	"figures.roofs.items.1.alt": "Le même toit, plus sombre. On distingue les tuiles une à une, et les croisillons des fenêtres ont des bords nets.",

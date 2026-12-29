@@ -60,6 +60,24 @@ figures:
     caption:
       en: A bright patch with blurred bars lies on a wall that is otherwise in shade. Its shape suggests a window. Whether the sun came through one or was sent back by one cannot be told from the photo.
       uk: Яскрава пляма з розмитими смугами лежить на стіні, решта якої в тіні. Її форма нагадує вікно. З фото не видно, чи сонце пройшло крізь вікно, чи відбилося від нього.
+  outline:
+    kind: photo
+    image: shot:dark-post-and-angler
+    caption:
+      en: The post, the pier and the person with the fishing rod are dark in front of a grey sea and a cloudy sky. The person is seen from the side, and even the thin rod is easy to follow.
+      uk: Стовп, пірс і людина з вудкою темні на тлі сірого моря й хмарного неба. Людину видно збоку, і навіть тонку вудку легко простежити.
+  rim:
+    kind: photo
+    image: shot:person-against-the-sun
+    caption:
+      en: The hair catches light at the top of the head and on the shoulder. The face and most of the jacket are dark, and the sky behind is nearly white.
+      uk: Волосся ловить світло на маківці й на плечі. Обличчя й більша частина куртки темні, а небо позаду майже біле.
+  face:
+    kind: photo
+    image: shot:face-in-side-light
+    caption:
+      en: Strong light comes from the right side of the picture. That side of the face is bright, and most of the other side is in shade. The border runs down the forehead, the nose and the chin.
+      uk: Сильне світло йде з правого боку знімка. Цей бік обличчя світлий, а більша частина другого в тіні. Межа йде вниз по лобі, носі й підборіддю.
   eyes:
     kind: photo
     image: lviv/04-poodle

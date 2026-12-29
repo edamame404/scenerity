@@ -16,6 +16,8 @@ Tutto ciò che si muove durante questo tempo lascia una scia nella foto. Se la s
 
 Lo stesso tempo può congelare una cosa e lasciare mossa un’altra. La scia si allunga quando il soggetto è più veloce, più vicino o ingrandito da un teleobiettivo. Qualcosa che attraversa l’inquadratura lascia una scia più lunga di qualcosa che viene dritto verso di te.
 
+[[dog]]
+
 ## Muovere anche la fotocamera
 
 **Seguire il soggetto (panning).** Gira la fotocamera insieme a un ciclista mentre l’otturatore è aperto. Il ciclista conserva parte dei dettagli, e lo sfondo si trasforma in strisce. Il tempo dipende dalla velocità: per un’auto da corsa può bastare circa 1/250, mentre per chi corre a piedi può servire circa 1/40.

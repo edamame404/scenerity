@@ -1,8 +1,10 @@
 {
-	"_source": "5b244bb0e4e6",
+	"_source": "d0da06384fb5",
 	"title": "Pellicola e digitale",
 	"summary": "La luce, l’obiettivo, l’apertura e il tempo funzionano allo stesso modo in tutti e due. La differenza comincia dove l’immagine viene conservata.",
-	"figures.trees.items.0.label": "Pellicola",
-	"figures.trees.items.1.label": "Digitale",
-	"figures.trees.caption": "Alberi di jacaranda su pellicola e una palma in digitale, dallo stesso album. Il luogo, la luce e l’obiettivo sono diversi, quindi la coppia non mette a confronto i due materiali. I colori dipendono anche da come è stata scansionata la pellicola e da come è stato elaborato il file."
+	"figures.table.items.0.label": "Pellicola",
+	"figures.table.items.0.note": "La parte della tovaglia sul piano del tavolo è di un bianco quasi puro. L’angolo in basso a sinistra è quasi nero.",
+	"figures.table.items.1.label": "Digitale",
+	"figures.table.items.1.note": "Sul piano del tavolo la stessa tovaglia è di un grigio chiaro bluastro, e se ne vedono le pieghe.",
+	"figures.table.caption": "Un tavolo con le stesse quattro persone, su pellicola e in un file digitale. Sono diversi anche il momento e l’inquadratura, e non è registrato quale fotocamera abbia prodotto il file digitale. L’immagine su pellicola è una scansione, quindi la sua luminosità e i suoi colori dipendono anche da come è stata scansionata."
 }

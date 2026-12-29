@@ -2757,5 +2757,14 @@
 				2
 			]
 		]
+	},
+	"what-went-wrong-on-a-roll/wave-as-negative": {
+		"photo": "cote-d-azur/15-wave-rocks",
+		"ops": [
+			[
+				"contrast",
+				-1
+			]
+		]
 	}
 }

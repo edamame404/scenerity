@@ -10,6 +10,10 @@ Un cucchiaio lucido mostra la stanza, la lampada e te. Un cartoncino bianco lì 
 
 [Un ex fotografo di museo](https://ganoksin.com/article/photographing-small-art-objects) suggerisce di nascondersi dietro un foglio di carta bianca con un piccolo foro per l’obiettivo. Un filtro che riduce i riflessi sul vetro (filtro polarizzatore) [non funziona sul metallo nudo](https://theasc.com/article/shot-craft-understanding-polarizing-filters/).
 
+**Tazze e piatti smaltati.** Lo smalto è uno strato sottile simile al vetro. Vedi il colore della tazza e, sopra, i riflessi della lampada o della finestra. Quando sposti la luce o la fotocamera, questi punti luminosi cambiano posto sulla tazza.
+
+[[cup]]
+
 ## Vetro trasparente
 
 Il vetro trasparente si vede soprattutto dai bordi. Il loro aspetto dipende da quello che c’è dietro, dice [un produttore di esposimetri](https://sekonic.com/classroom/whiteline-and-blackline-lighting/).

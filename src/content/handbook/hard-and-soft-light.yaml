@@ -29,6 +29,13 @@ figures:
     caption:
       en: Two plant shadows on pale walls in sunlight, one crisp and one with fading edges. How far each plant was from its wall is not known.
       uk: Дві тіні рослин на світлих стінах у сонячному світлі, одна чітка, друга з розмитими краями. Як далеко кожна рослина була від стіни, невідомо.
+  glass:
+    kind: photo
+    image: shot:glass-in-a-patch-of-light
+    draw: [{ box: [0.595, 0.565, 0.17, 0.2] }]
+    caption:
+      en: In the marked part, the straight side of the glass's shadow has a clear edge. The border of the light patch beside it is softer, which fits something that stands further away. What makes that border is outside the picture.
+      uk: У позначеній частині прямий бік тіні від склянки має чіткий край. Межа світлої плями поруч м’якша, як буває, коли річ стоїть далі. Що саме дає цю межу, на фото не видно.
   statues:
     kind: pair
     items:
@@ -56,6 +63,12 @@ figures:
     caption:
       en: The thin curtains glow across the width of the window. Two small bright streaks with clear edges, one on the seat and one on the floor, are light that came past the cloth, probably through a gap.
       uk: Тонкі завіси світяться на всю ширину вікна. Дві малі яскраві смужки з чіткими краями, на сидінні й на підлозі, це світло, що пройшло повз тканину, імовірно крізь щілину.
+  chairs:
+    kind: photo
+    image: shot:folding-chairs-in-hard-sun
+    caption:
+      en: The sunny ground by the chairs is nearly white, and the upper part of the doorway behind the leaves is nearly black. At the bottom a clear border separates sun from shade.
+      uk: Освітлена земля біля стільців майже біла, а верхня частина дверного отвору за листям майже чорна. Унизу сонце від тіні відділяє чітка межа.
   subject:
     kind: photo
     image: vienna/08-shadow-on-mat

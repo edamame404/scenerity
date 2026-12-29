@@ -9,7 +9,9 @@ Zegnij tęczę w pierścień, połącz jej dwa końce purpurą, a otrzymasz koł
 
 [[close]]
 
-Istnieje więcej niż jedno koło. Na kole malarzy naprzeciw czerwonego leży zielony, naprzeciw niebieskiego pomarańczowy, a naprzeciw żółtego fioletowy. Na kole ekranów naprzeciw czerwonego leży cyjan, naprzeciw zielonego magenta, a naprzeciw niebieskiego żółty.
+Istnieje więcej niż jedno koło. Na kole malarzy naprzeciw czerwonego leży zielony, naprzeciw niebieskiego pomarańczowy, a naprzeciw żółtego fioletowy. Na kole ekranów naprzeciw czerwonego leży cyjan, naprzeciw zielonego magenta, a naprzeciw niebieskiego żółty. Kolory kurtki i szafy na następnym zdjęciu są zbliżone do tej ostatniej pary.
+
+[[opposite]]
 
 [[three]]
 

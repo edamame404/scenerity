@@ -1,5 +1,5 @@
 {
-	"_source": "05f9520e564a",
+	"_source": "a777bb846f6c",
 	"title": "Colores juntos",
 	"summary": "Algunas fotos tienen un solo color, otras reúnen colores vecinos y otras enfrentan colores muy alejados. Este artículo muestra cómo leerlos en un círculo cromático y en qué no coinciden los estudios sobre la armonía.",
 	"figures.close.items.0.label": "Un color",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Vecinos",
 	"figures.close.items.1.note": "Rojo, naranja y amarillo. Nueve décimas partes de la zona con color caben en unos 34 grados.",
 	"figures.close.caption": "Un trozo estrecho del círculo y otro más ancho. Los grados se midieron en las fotos publicadas, en el círculo que usan las pantallas, y se redondearon.",
+	"figures.opposite.alt": "Una persona con una chaqueta vaquera azul claro delante de un armario metálico de un amarillo vivo, con una pared azul grisácea detrás. Hay tres puntos marcados: en el armario, en la chaqueta y en la pared.",
+	"figures.opposite.caption": "Amarillo con dos azules. En los puntos marcados, el armario está cerca de 51 grados, la chaqueta cerca de 202 y la pared cerca de 212. Entre el amarillo y la chaqueta hay unos 150 grados, y entre dos opuestos exactos habría 180.",
 	"figures.three.alt": "Una estatua de piedra clara entre flores rosas y hojas verdes puntiagudas, bajo un cielo azul. Hay tres puntos marcados: en una flor rosa abajo a la izquierda, en una hoja alta por encima de la estatua y en el cielo a la derecha.",
 	"figures.three.caption": "Rosa, verde y azul. En los puntos marcados están cerca de 344, 135 y 204 grados, así que el verde y el azul están más cerca entre sí que cualquiera de ellos del rosa. Un esquema estricto de tres colores tendría separaciones iguales de 120.",
 	"figures.strength.steps.0.label": "Como se publicó",

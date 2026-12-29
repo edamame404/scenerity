@@ -25,9 +25,11 @@ Più la cosa è lontana dalla superficie, più il bordo è largo. I numeri per i
 
 [[gap]]
 
-**Che aspetto ha la cosa dalla parte della luce.** Un’ombra è il contorno visto dal punto in cui sta la luce. Una mano può proiettare la sagoma di un uccello, e una tazza illuminata a picco dall’alto proietta un disco tondo.
+**Che aspetto ha la cosa dalla parte della luce.** Un’ombra è il contorno visto dal punto in cui sta la luce. Una mano può proiettare la sagoma di un uccello, e una tazza illuminata a picco dall’alto proietta un disco tondo. Una colonna verticale proietta su un muro una striscia verticale.
 
-**Che cosa c’è fuori dall’immagine.** Un albero, una ringhiera o una persona possono essere presenti solo come ombra.
+[[stripes]]
+
+**Che cosa c’è fuori dall’immagine.** Un albero, una ringhiera o una persona possono essere presenti solo come ombra. A seconda di quanta ombra entra nell’inquadratura, la si può scambiare per cose diverse.
 
 [[outside]]
 
@@ -59,6 +61,10 @@ Ci sono altre cose che colorano un’ombra. Qualunque cosa vicina può mandarvi 
 Persiane, ringhiere, foglie e pizzi stendono un disegno su quello che hanno dietro. Il disegno segue la forma di un volto o di un divano, e può anche nasconderla. Nel 1916 [Paul Strand fotografò](https://collections.vam.ac.uk/item/O1458182/abstraction-porch-shadows-photograph-paul-strand) poco più delle ombre della ringhiera di una veranda su quello che sembra un tavolo inclinato.
 
 Sotto gli alberi le macchie di luce sono spesso rotonde, benché gli spazi tra le foglie non lo siano. Ogni piccolo spazio funziona come il foro di una [fotocamera a foro stenopeico](handbook:pinhole-camera), e [ogni macchia è un’immagine del sole](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). Su una superficie inclinata diventa un ovale. Durante un’eclissi parziale le macchie [diventano falci](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Uno spazio a 5 metri di altezza dà una macchia di circa 7 centimetri per 9 su un terreno in piano con il sole a 45 gradi (calcolo nostro per uno spazio minuscolo). Il sole si sposta della propria larghezza in circa due minuti, e le macchie si spostano con lui.
+
+Le aperture più grandi, come i vetri di una finestra, conservano di più la propria forma quando il muro è vicino.
+
+[[patterns]]
 
 ## Un’ombra su un volto, e la tua
 

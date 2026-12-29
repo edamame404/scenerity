@@ -22,6 +22,10 @@ Jedna rzecz w rzędzie może się różnić kolorem, kształtem, wielkością lu
 
 [[ivy]]
 
+Rzecz może też wyglądać tak jak wszystkie inne, a stać poza ich rzędem.
+
+[[bottle]]
+
 ## Faktura i światło
 
 [Światło z boku](handbook:light-direction), które ślizga się po powierzchni, daje każdej nierówności mały cień i fakturę widać wyraźniej. Zdjęcie z bliższa wydobywa drobniejsze szczegóły.

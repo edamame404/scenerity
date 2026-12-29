@@ -1,5 +1,5 @@
 {
-	"_source": "5349e76d6c9b",
+	"_source": "12a168feb0cd",
 	"title": "Czas naświetlania i ruch",
 	"summary": "Jak długo aparat zbiera światło. Krótki czas zatrzymuje ruch i wpuszcza mniej światła, a przy długim to, co się porusza, się rozmazuje.",
 	"figures.birds.items.0.alt": "Biała mewa z bliska na tle szarego nieba. Dalsze skrzydło jest miękką smugą bez oddzielnych piór, a czerwone nogi mają podwojone krawędzie. Oko i dziób łatwiej rozpoznać.",
@@ -18,5 +18,6 @@
 	"figures.pond.steps.2.alt": "Ten sam staw, znacznie jaśniejszy. Odbicia zamieniły się w białe welony z drobnymi pętelkami na brzegach. Żółte liście po prawej zachowują kontur.",
 	"figures.pond.steps.2.note": "Odbicia zamieniły się w białe welony. Liście po prawej prawie się nie poruszyły i zachowują kontur.",
 	"figures.pond.caption": "Jeden staw sfotografowany trzy razy w ciągu sześciu sekund. Zmieniano tylko czas, więc każde zdjęcie jest też jaśniejsze od poprzedniego. Woda, ryba i ustawienie kadru trochę się między nimi zmieniły.",
-	"figures.mirror.caption": "Aparat jedzie razem z samochodem, więc droga i mur po prawej zamieniają się w smugi, a lusterko zachowuje kształt. Drzewo daleko po lewej mniej przesunęło się w kadrze i jest znacznie wyraźniejsze niż mur."
+	"figures.dog.caption": "Jedno zdjęcie i jeden czas dla wszystkiego, co na nim jest. Głowa jest rozmazana na boki, a loki na piersi i przednich łapach wciąż można rozróżnić.",
+	"figures.mirror.caption": "Aparat jedzie razem z samochodem, więc droga i mur po prawej zamieniają się w smugi, a lusterko zachowuje kształt. Słup wysokiego napięcia i znak drogowy po lewej są dalej i mniej przesunęły się w kadrze. Można rozróżnić pręty słupa i liczbę na znaku."
 }

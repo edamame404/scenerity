@@ -67,6 +67,10 @@ Für eine Silhouette muss der Hintergrund viel heller sein als das Ding davor. D
 - Stellen Sie auf den Rand des Dings scharf, wo der Unterschied groß ist.
 - Sehen Sie nach, ob eine Einstellung von selbst Schatten aufhellt, denn sie arbeitet gegen die dunkle Form. Bei Nikon heißt sie Active D-Lighting.
 
+Auch ein bewölkter Himmel kann dafür hell genug sein.
+
+[[outline]]
+
 ## Ein heller Rand, Schritt für Schritt
 
 - Bringen Sie das Licht hinter das Ding und ein wenig zur Seite oder nach oben, außerhalb des Bildes.
@@ -75,11 +79,15 @@ Für eine Silhouette muss der Hintergrund viel heller sein als das Ding davor. D
 - Entscheiden Sie, wie hell die Seite sein soll, die zu Ihnen zeigt. Stellen Sie auf diese Seite ein, kann der Rand weiß werden. Stellen Sie auf den Rand ein, wird der Rest dunkel.
 - Scheint die Sonne ins Objektiv, kann ein Baum oder ein Gebäude sie verdecken. Durch ein Objektiv in die Sonne zu schauen ist gefährlich (zum Schutz der Augen siehe [Licht bei Tag und Nacht](handbook:time-of-day)).
 
-Kein Foto hier zeigt einen sauberen hellen Rand um einen festen Gegenstand.
+Kein Foto hier zeigt einen sauberen hellen Rand, der ganz um einen festen Gegenstand herumläuft. Auf dem nächsten erscheint der Rand nur stellenweise, vor allem an den Haaren.
+
+[[rim]]
 
 ## Licht auf einem Gesicht
 
-In der Porträtfotografie gibt es Namen dafür, wo die Hauptlampe steht. Genau von vorn und etwas erhöht entsteht ein kleiner Schatten unter der Nase (Butterfly). Etwa 25 bis 50 Grad zur Seite, und der Nasenschatten fällt auf die Wange (Loop). Noch weiter zur Seite trifft der Nasenschatten auf den Schatten der abgewandten Wange und lässt dort ein Dreieck aus Licht frei (Rembrandt). Bei 90 Grad ist eine Hälfte des Gesichts beleuchtet (Split). Die Winkel stammen aus der Unterrichtspraxis und unterscheiden sich von Lehrer zu Lehrer ein wenig. Kein Foto hier zeigt diese Aufbauten.
+In der Porträtfotografie gibt es Namen dafür, wo die Hauptlampe steht. Genau von vorn und etwas erhöht entsteht ein kleiner Schatten unter der Nase (Butterfly). Etwa 25 bis 50 Grad zur Seite, und der Nasenschatten fällt auf die Wange (Loop). Noch weiter zur Seite trifft der Nasenschatten auf den Schatten der abgewandten Wange und lässt dort ein Dreieck aus Licht frei (Rembrandt). Bei 90 Grad ist eine Hälfte des Gesichts beleuchtet (Split). Die Winkel stammen aus der Unterrichtspraxis und unterscheiden sich von Lehrer zu Lehrer ein wenig. Von keinem Foto hier ist sicher, dass es einen dieser Aufbauten zeigt. Das nächste kommt dem zuletzt genannten nahe, aber der Winkel wurde nicht gemessen.
+
+[[face]]
 
 **Licht in den Augen.** Augen sind glatt und feucht, deshalb spiegeln sich Lampen, Fenster und Himmel darin als kleine helle Punkte (Augenlichter, englisch Catchlights). [Eine klare Mittagssonne ergibt einen winzigen Punkt](https://digital-photography-school.com/catchlights-in-portraiture/), ein bewölkter Himmel oder ein großes Fenster in der Nähe einen großen, matteren Fleck. Auf einem fertigen Foto können die Punkte andeuten, wo das Licht stand, wie groß es war und wie viele Lichtquellen es gab. Wendet sich ein Mensch dem Licht zu oder hebt er das Kinn, wandern die Punkte oder verschwinden.
 

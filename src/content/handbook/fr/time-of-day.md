@@ -32,7 +32,9 @@ Entre des maisons ou des collines, le soleil quitte d’abord le sol et en derni
 
 [[street]]
 
-**Après le coucher du soleil.** Le ciel donne encore de la lumière, surtout bleue. C’est l’heure bleue, et elle revient avant le lever du soleil. Ce bleu profond a [une cause à lui](https://www.timeanddate.com/astronomy/blue-hour.html) : l’ozone, haut dans l’air, retient la lumière rouge. Les ombres n’ont alors plus de bords nets. Aucune photo de cette page ne montre l’heure bleue avec certitude.
+**Après le coucher du soleil.** Le ciel donne encore de la lumière, surtout bleue. C’est l’heure bleue, et elle revient avant le lever du soleil. Ce bleu profond a [une cause à lui](https://www.timeanddate.com/astronomy/blue-hour.html) : l’ozone, haut dans l’air, retient la lumière rouge. Les ombres n’ont alors plus de bords nets. La photo suivante montre peut-être l’heure bleue.
+
+[[blue]]
 
 La lumière baisse ensuite vite. Quand le soleil est à 6 degrés sous l’horizon, le sol reçoit environ 130 fois moins de lumière qu’au coucher. À Lviv, fin mars, cela prend 32 minutes : la lumière diminue donc de moitié toutes les 4 à 5 minutes environ. Fin juin, cela prend 44 minutes. Ce sont nos calculs à partir du même tableau pour un ciel dégagé.
 
@@ -45,6 +47,10 @@ Des nuages que le soleil atteint encore par en dessous peuvent éclairer une rue
 **Nuit.** Les lampes sont petites et proches, chacune n’éclaire que son propre coin, et leurs couleurs diffèrent.
 
 [[lamps]]
+
+Les lampes peuvent aussi être elles-mêmes le sujet, et deux couleurs de lumière peuvent alors se trouver côte à côte.
+
+[[fair]]
 
 ## Que font les nuages ?
 

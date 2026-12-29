@@ -1,5 +1,5 @@
 {
-	"_source": "da07d5dc7215",
+	"_source": "c0ae904b3891",
 	"title": "Format kadru",
 	"summary": "Zdjęcie może być szerokie, wysokie albo kwadratowe. Zmiana formatu coś odcina albo wymaga innego kadrowania, a przy tym przesuwa linie pomocnicze.",
 	"figures.shapes.steps.0.label": "3:2, pełny kadr z aparatu",
@@ -22,8 +22,10 @@
 	"figures.shapes.steps.5.note": "Panorama zachowuje 55%. Tego formatu używał aparat na kliszę Hasselblad XPan.",
 	"figures.shapes.caption": "Przyciemniona część to ta, którą odcięłoby kadrowanie do danego formatu. Każdą ramkę można też przesunąć, a wtedy zostałoby coś innego.",
 	"figures.turned.items.0.label": "Kadr poziomy",
+	"figures.turned.items.0.note": "Boczne skrzydło widać aż po wieżę na jego końcu. Najwyższa iglica prawie sięga górnej krawędzi.",
 	"figures.turned.items.1.label": "Kadr pionowy",
-	"figures.turned.caption": "Te same rolety na dwóch zdjęciach, oba w formacie 3:2. Kadr poziomy podąża za skośnymi belkami dalej w prawo. Pionowy daje więcej wysokości roletom i cieniowi.",
+	"figures.turned.items.1.note": "Nad najwyższą iglicą niebo zajmuje trochę ponad jedną piątą wysokości. Trawa u dołu zajmuje do jednej trzeciej wysokości.",
+	"figures.turned.caption": "Ten sam pałac z prawie tego samego miejsca, oba zdjęcia w formacie 3:2. Kadr poziomy pokazuje więcej budynku po prawej, a pionowy więcej nieba nad iglicami i więcej trawy u dołu.",
 	"figures.square.items.0.label": "3:2, pełny kadr z aparatu",
 	"figures.square.items.1.alt": "Ten sam port przycięty do kwadratu. Wysoki maszt stoi blisko środka, a łodzi po obu stronach już nie ma.",
 	"figures.square.items.1.label": "1:1, przycięte",

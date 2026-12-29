@@ -1,5 +1,5 @@
 {
-	"_source": "0a075188490e",
+	"_source": "cfdf4e1e3b63",
 	"title": "Fotocamera ferma",
 	"summary": "I piccoli movimenti delle mani rendono mossa tutta l’immagine. Un tempo più breve, la stabilizzazione o un appoggio riducono il mosso, ognuno con un suo costo.",
 	"figures.burners.steps.0.label": "Come scattata",
@@ -17,6 +17,9 @@
 	"figures.ways.steps.1.alt": "Gli stessi scaffali con dodici archi disegnati intorno al centro dell’inquadratura. Gli archi vicino agli angoli sono i più lunghi.",
 	"figures.ways.steps.1.note": "La fotocamera gira come un volante. Le scie sono corte vicino al centro e più lunghe verso gli angoli.",
 	"figures.ways.caption": "Le linee disegnate mostrano come i punti lascerebbero una scia se la fotocamera si muovesse. La foto è rimasta invariata e non ha queste scie.",
+	"figures.flower.items.0.label": "Foglie nitide dietro",
+	"figures.flower.items.1.label": "Scie dietro",
+	"figures.flower.caption": "Il fiore è poco nitido in tutte e due le foto. Nella prima le foglioline dietro sono nitide, e questo fa pensare alla messa a fuoco. Nella seconda i punti chiari dietro sono allungati in brevi tratti, quasi verticali a sinistra e obliqui in basso, come se stessero su dei cerchi. Una fotocamera che ruota come un volante potrebbe lasciare scie così, ma non si sa come fosse tenuta.",
 	"figures.roofs.items.0.alt": "Una vista ravvicinata di un tetto di tegole con due piccole finestre e un camino. Le tegole si impastano l’una nell’altra, e i bordi sono poco nitidi.",
 	"figures.roofs.items.0.label": "Tempo più lungo",
 	"figures.roofs.items.1.alt": "Lo stesso tetto, più scuro. Le singole tegole si distinguono, e le barre delle finestre hanno bordi netti.",

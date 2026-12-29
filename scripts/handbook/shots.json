@@ -324,5 +324,421 @@
 			"en": "A view down from a high platform. Metal bars on both sides fan out towards the top and sides of the frame, around a pointed wooden floor. Far below is a forest with bare, orange and green trees, and a few small people at the lower right.",
 			"uk": "Вид униз із високої платформи. Металеві прути з обох боків розходяться віялом до верхнього й бічних країв кадру, між ними клин дерев’яної підлоги. Далеко внизу ліс із голими, помаранчевими й зеленими деревами, праворуч унизу кілька маленьких людей."
 		}
+	},
+	"person-under-leaf-shadows": {
+		"alt": {
+			"en": "Black and white. A person stands on a park path in strong sun. Leaf shadows with small bright round spots cover the path in front, and the person's own short shadow lies beside the feet.",
+			"uk": "Чорно-біле фото. Людина стоїть на доріжці парку під яскравим сонцем. На доріжці спереду тіні листя з дрібними світлими круглими плямами, а коротка тінь самої людини лежить біля ніг."
+		},
+		"peopleChecked": true
+	},
+	"person-in-high-sun": {
+		"alt": {
+			"en": "Black and white. A person in dark glasses stands on a paved square. A short, sharp shadow lies close to the feet.",
+			"uk": "Чорно-біле фото. Людина в темних окулярах стоїть на мощеній площі. Коротка чітка тінь лежить біля самих ніг."
+		},
+		"peopleChecked": true
+	},
+	"person-in-low-sun": {
+		"alt": {
+			"en": "A person in a dark jacket stands on a wide park path between stone statues. A long shadow stretches from the feet to the right.",
+			"uk": "Людина в темній куртці стоїть на широкій доріжці парку між кам’яними статуями. Довга тінь тягнеться від ніг праворуч."
+		},
+		"peopleChecked": true
+	},
+	"face-in-side-light": {
+		"alt": {
+			"en": "A person in glasses and a red top stands by a window high above a city. Strong warm light falls on one side of the face, and most of the other side is in shadow. There are green streaks over the picture on the left.",
+			"uk": "Людина в окулярах і червоній кофті стоїть біля вікна високо над містом. Сильне тепле світло падає на один бік обличчя, більша частина другого в тіні. Ліворуч на знімку зелені смуги."
+		},
+		"peopleChecked": true
+	},
+	"person-against-the-sun": {
+		"alt": {
+			"en": "A person in dark clothes and dark glasses stands at a railing with a nearly white sky behind. The hair has a light rim at the top of the head and on the shoulder, the face and jacket are dark. The colours are muted and brownish.",
+			"uk": "Людина в темному одязі й темних окулярах стоїть біля поруччя, позаду майже біле небо. Волосся має світлий край на маківці й на плечі, обличчя й куртка темні. Кольори приглушені й коричнюваті."
+		},
+		"peopleChecked": true
+	},
+	"warm-face-cool-window": {
+		"alt": {
+			"en": "A person in glasses in front of a curtained window. The face and the orange shirt are warm in colour, the curtain behind is pale and bluish.",
+			"uk": "Людина в окулярах перед вікном із завісою. Обличчя й помаранчева кофта теплого кольору, завіса позаду бліда й блакитнувата."
+		},
+		"peopleChecked": true
+	},
+	"two-people-against-a-window": {
+		"alt": {
+			"en": "Black and white. Two people in front of a wide window, with a blurred city far below the clouds. The sky outside is bright, and the faces and coats are nearly black.",
+			"uk": "Чорно-біле фото. Двоє людей перед широким вікном, за яким під хмарами видно розмите місто. Небо надворі світле, а обличчя й куртки майже чорні."
+		},
+		"peopleChecked": true
+	},
+	"bench-portrait-near": {
+		"alt": {
+			"en": "A person in a pale top on a bench, from the waist up. The bushes and the sky behind are soft and bright.",
+			"uk": "Людина у світлій майці на лавці, від пояса й вище. Кущі й небо позаду розмиті та світлі."
+		},
+		"peopleChecked": true
+	},
+	"bench-portrait-further": {
+		"alt": {
+			"en": "The same person on a long green bench, smaller in the frame and almost whole. The hedge, the paving and a pot with red flowers can be seen too.",
+			"uk": "Та сама людина на довгій зеленій лавці, менша в кадрі, майже на повен зріст. Видно також живопліт, бруківку й горщик із червоними квітами."
+		},
+		"peopleChecked": true
+	},
+	"long-table-on-film": {
+		"alt": {
+			"en": "Four people sit at a long wooden table in a yard, in a wide picture. More guests sit further back on both sides.",
+			"uk": "Четверо людей сидять за довгим дерев’яним столом у дворі, горизонтальний знімок. Далі з обох боків сидять інші гості."
+		},
+		"peopleChecked": true
+	},
+	"long-table-digital": {
+		"alt": {
+			"en": "The same table and the same four people in an upright picture. The table reaches further towards the viewer, and there is less of the yard at the sides.",
+			"uk": "Той самий стіл і ті самі четверо людей на вертикальному знімку. Стіл ближче тягнеться до глядача, а з боків двору видно менше."
+		},
+		"peopleChecked": true
+	},
+	"two-pictures-person-and-plants": {
+		"alt": {
+			"en": "Black and white, two pictures on top of each other. A person in dark glasses, with a climbing plant, the edge of a tiled roof and a drainpipe showing through the head and the dark shirt.",
+			"uk": "Чорно-біле фото, два знімки один поверх одного. Людина в темних окулярах, а крізь голову й темну футболку проступають витка рослина, край черепичного даху й водостічна труба."
+		},
+		"peopleChecked": true
+	},
+	"two-pictures-profile-and-leaves": {
+		"alt": {
+			"en": "Black and white, two pictures on top of each other. A head in profile in the middle, and the long pointed leaves of a plant spreading over it.",
+			"uk": "Чорно-біле фото, два знімки один поверх одного. У центрі голова в профіль, а поверх неї розходиться довге гостре листя рослини."
+		},
+		"peopleChecked": true
+	},
+	"road-and-wing-mirror": {
+		"alt": {
+			"en": "Black and white, from a moving car. The road and the wall on the right are smeared into streaks. The oval mirror in the middle keeps its shape and shows a person with a camera. On the left a power pylon and a road sign are much clearer.",
+			"uk": "Чорно-біле фото з машини в русі. Дорога й стіна праворуч розмазані в смуги. Овальне дзеркало посередині зберегло форму, у ньому видно людину з камерою. Ліворуч опора лінії електропередачі й дорожній знак значно чіткіші."
+		},
+		"peopleChecked": true
+	},
+	"flash-in-the-dark": {
+		"alt": {
+			"en": "Black and white, at night. The face and arms of a person lighting something to smoke are very bright. A post behind is dark grey, a tree and a fence are darker still, and much of the rest is almost black.",
+			"uk": "Чорно-біле фото, ніч. Обличчя й руки людини, яка щось прикурює, дуже світлі. Стовп позаду темно-сірий, дерево й паркан ще темніші, а багато чого довкола майже чорне."
+		},
+		"peopleChecked": true
+	},
+	"reading-a-menu-camera-picture": {
+		"alt": {
+			"en": "A person in a pale shirt reads a menu in a dim restaurant. The wall is reddish brown, with the shadow of a round grid on it.",
+			"uk": "Людина у світлій футболці читає меню в напівтемному ресторані. Стіна червонувато-коричнева, на ній тінь круглої решітки."
+		},
+		"peopleChecked": true
+	},
+	"reading-a-menu-raw": {
+		"alt": {
+			"en": "The RAW file of the same shot. The wall is yellowish brown, the light parts of the shirt are closer to white, and the red on the menu is stronger.",
+			"uk": "Файл RAW того самого кадру. Стіна жовтувато-коричнева, світлі місця футболки ближчі до білого, а червоне на меню насиченіше."
+		},
+		"peopleChecked": true
+	},
+	"white-shirt-in-shade": {
+		"alt": {
+			"en": "A person in a deckchair on a lawn, in the shade, with a laptop. The white shirt looks clearly blue.",
+			"uk": "Людина в шезлонгу на газоні, у тіні, з ноутбуком. Біла футболка здається помітно синьою."
+		},
+		"peopleChecked": true
+	},
+	"denim-and-yellow": {
+		"alt": {
+			"en": "A person in a pale blue denim jacket in front of a bright yellow metal cabinet. Behind it is a grey-blue wall, and on the cabinet are two signs with red flames.",
+			"uk": "Людина в блідо-блакитній джинсовій куртці перед яскраво-жовтою металевою шафою. Позаду сіро-синя стіна, на шафі два знаки з червоним полум’ям."
+		},
+		"peopleChecked": true
+	},
+	"figure-in-an-archway": {
+		"alt": {
+			"en": "Black and white. A narrow street leads under a house. A dark figure stands in the arch, with bright sunlight behind.",
+			"uk": "Чорно-біле фото. Вузька вулиця проходить під будинком. В арці стоїть темна постать, позаду яскраве сонячне світло."
+		},
+		"peopleChecked": true
+	},
+	"desk-through-a-door": {
+		"alt": {
+			"en": "A half-open door in a dark hall, blurred like the door frame. In the light room behind it a person in a white T-shirt sits at a desk, with a large lamp above.",
+			"uk": "Прочинені двері в темному коридорі, розмиті, як і одвірок. У світлій кімнаті за ними людина в білій футболці сидить за столом, над яким велика лампа."
+		},
+		"peopleChecked": true
+	},
+	"dark-post-and-angler": {
+		"alt": {
+			"en": "A dark upright post in front of a grey sea under a cloudy sky, with a wave breaking beside it. On the right a small dark figure with a long fishing rod stands behind the railing of a pier, seen from the side.",
+			"uk": "Темний вертикальний стовп на тлі сірого моря під хмарним небом, поруч розбивається хвиля. Праворуч за поруччям пірса стоїть невелика темна постать із довгою вудкою, її видно збоку."
+		},
+		"peopleChecked": true
+	},
+	"apples-on-a-blue-cloth": {
+		"alt": {
+			"en": "Three green apples, a grey mug, glasses with grey see-through frames and a glass of water on a wooden table. The pale cloth on it looks light blue. Behind the table are the hands and the white shirt of a person.",
+			"uk": "Три зелені яблука, сіре горнятко, окуляри в сірій прозорій оправі й склянка води на дерев’яному столі. Світла скатертина на ньому здається блідо-блакитною. За столом видно руки й білу футболку людини."
+		},
+		"peopleChecked": true
+	},
+	"dog-shaking-its-head": {
+		"alt": {
+			"en": "A curly brown dog sits on a grey carpet. Its head is smeared sideways, while the curls on its chest and front legs and the stripes on its collar can be made out. A leg in jeans and a white shoe are at the lower left.",
+			"uk": "Кучерявий коричневий пес сидить на сірому килимі. Голова розмазана вбік, а кучері на грудях і передніх лапах та смужки на нашийнику можна розгледіти. Ліворуч унизу нога в джинсах і біле взуття."
+		},
+		"peopleChecked": true
+	},
+	"cup-in-front-of-a-book": {
+		"alt": {
+			"en": "A hand holds a green cup with a plant pattern sunk into its side. The cup is sharp, the open book behind it is soft.",
+			"uk": "Рука тримає зелену чашку із заглибленим візерунком рослини. Чашка різка, розгорнута книжка за нею розмита."
+		},
+		"peopleChecked": true
+	},
+	"deer-and-big-wheel-lamps": {
+		"alt": {
+			"en": "A fair at night. On the left a deer made of small orange lamps, on the right a big wheel with white lamps. A small tree of green lamps stands at the lower left, and the sky is black.",
+			"uk": "Нічний ярмарок. Ліворуч олень із дрібних помаранчевих лампочок, праворуч оглядове колесо з білими лампами. Ліворуч унизу невелика ялинка із зелених лампочок, небо чорне."
+		},
+		"peopleChecked": true
+	},
+	"statue-soft-trees-sharp": {
+		"alt": {
+			"en": "A stone statue on a tall base in front of a lake. The statue is soft, the bare trees and the striped chimneys on the far shore are sharp.",
+			"uk": "Кам’яна статуя на високому постаменті перед озером. Статуя нерізка, а голі дерева й смугасті димарі на дальньому березі різкі."
+		},
+		"peopleChecked": true
+	},
+	"statue-sharp-trees-soft": {
+		"alt": {
+			"en": "Nearly the same view. Now the statue is sharp, and the trees and chimneys are a little soft.",
+			"uk": "Майже той самий вид. Тепер різка статуя, а дерева й димарі трохи розмиті."
+		},
+		"peopleChecked": true
+	},
+	"leak-over-a-whole-room": {
+		"alt": {
+			"en": "A film frame with a wide white band in the middle and red, orange and violet around it. The room is barely visible.",
+			"uk": "Кадр плівки з широкою білою смугою посередині, довкола червоне, помаранчеве й фіолетове. Кімнату ледь видно."
+		}
+	},
+	"leak-over-breakfast": {
+		"alt": {
+			"en": "A film frame. More than half on the left is pure white, then come blue and black bands. Two plates of food can be made out on the right.",
+			"uk": "Кадр плівки. Більша частина ліворуч зовсім біла, далі сині й чорні смуги. Праворуч можна розгледіти дві тарілки з їжею."
+		}
+	},
+	"leak-beside-a-tree": {
+		"alt": {
+			"en": "A film frame. A dark blue sky with a tree on the left, then a red and orange border, and pure white over the rest.",
+			"uk": "Кадр плівки. Ліворуч темно-синє небо з деревом, далі червоно-помаранчева межа, а решта зовсім біла."
+		}
+	},
+	"black-frame-with-glow": {
+		"alt": {
+			"en": "A black frame without a scene. White glow lies along the bottom, a pale patch with hard edges is above the centre, a fan of light at the upper right and a round grey blur at the lower right.",
+			"uk": "Чорний кадр без зображення. Уздовж низу біле сяйво, над центром бліда пляма з чіткими краями, праворуч угорі віяло світла, а праворуч унизу кругла сіра розмита пляма."
+		}
+	},
+	"grey-frame-with-grain": {
+		"alt": {
+			"en": "A dark grey frame covered in grain, with no scene at all.",
+			"uk": "Темно-сірий кадр, укритий зерном, без жодного зображення."
+		}
+	},
+	"streaks-over-a-beach": {
+		"alt": {
+			"en": "A beach with foam and letters drawn in the sand. Upright green and purple-brown streaks cross the whole frame.",
+			"uk": "Пляж із піною й літерами, накресленими на піску. Увесь кадр перетинають вертикальні зелені й пурпурово-коричневі смуги."
+		}
+	},
+	"streaks-over-a-city": {
+		"alt": {
+			"en": "A city at low sun under a pale sky. Green and white upright streaks lie over it, strongest in the dark lower half.",
+			"uk": "Місто при низькому сонці під блідим небом. Поверх нього вертикальні зелені й білі смуги, найсильніші в темній нижній половині."
+		}
+	},
+	"red-table-with-a-hair": {
+		"alt": {
+			"en": "A round red table with a small plant in front of a pale wall, white chair slats below. A thin dark curved line lies on the ground at the lower right.",
+			"uk": "Круглий червоний стіл із невеликою рослиною біля світлої стіни, внизу білі планки стільця. На землі праворуч унизу тонка темна крива лінія."
+		}
+	},
+	"blue-water-with-a-hair": {
+		"alt": {
+			"en": "Dark blue water with pale specks, and blurred yellow-brown shapes on the left. A thin dark curved line is clear on the blue at the right.",
+			"uk": "Темно-синя вода зі світлими цятками, ліворуч розмиті жовто-коричневі обриси. Праворуч на синьому добре видно тонку темну криву лінію."
+		}
+	},
+	"sun-patches-in-a-church": {
+		"alt": {
+			"en": "A dark church interior. Slanting patches of sun lie on the wall beside a tall window, and a carved child figure stands out of the dark on the left.",
+			"uk": "Темний інтер’єр церкви. На стіні біля високого вікна косі плями сонця, ліворуч із темряви виступає різьблена фігура дитини."
+		}
+	},
+	"shadow-of-a-rope-net": {
+		"alt": {
+			"en": "Black and white. Pale posts and a rope ladder on chains stand on the gravel of a playground. The shadow of a rope net spreads over the ground, with thick straight shadows running through it. The net itself is not in the picture.",
+			"uk": "Чорно-біле фото. На гравії дитячого майданчика стоять світлі стовпи й мотузяна драбина на ланцюгах. По землі розкинулася тінь мотузяної сітки, крізь неї йдуть товсті прямі тіні. Самої сітки на фото немає."
+		}
+	},
+	"folding-chairs-in-hard-sun": {
+		"alt": {
+			"en": "Black and white, upright. Folding chairs and a small table stand in strong sun by a house, with shadows of leaves and of a chair on the wall. The sunny ground is nearly white, the upper part of the doorway behind the leaves is nearly black, and the ground at the bottom lies in shade.",
+			"uk": "Чорно-біле вертикальне фото. Розкладні стільці й столик стоять на яскравому сонці біля будинку, на стіні тіні листя і стільця. Освітлена земля майже біла, верхня частина дверного отвору за листям майже чорна, а земля внизу лежить у тіні."
+		}
+	},
+	"column-shadows-on-a-wall": {
+		"alt": {
+			"en": "Grey marble columns above brick steps in the sun. Broad dark upright stripes lie on the wall behind them.",
+			"uk": "Сірі мармурові колони над цегляними сходами на сонці. На стіні за ними широкі темні вертикальні смуги."
+		}
+	},
+	"glass-in-a-patch-of-light": {
+		"alt": {
+			"en": "A ribbed glass of water on a wooden table in one patch of light. Everything around it is almost black.",
+			"uk": "Ребриста склянка води на дерев’яному столі в одній плямі світла. Довкола майже все чорне."
+		}
+	},
+	"sculpted-head-and-round-lamp": {
+		"alt": {
+			"en": "Black and white. A sculpted head with a glowing round lamp at its mouth, in a dark room. The chin beside the lamp, the lower edge of the nose and the parts just under the brows are bright, the forehead and the temple are nearly black.",
+			"uk": "Чорно-біле фото. Скульптурна голова в темній кімнаті, біля її рота світиться кругла лампа. Підборіддя біля лампи, нижній край носа й місця одразу під бровами світлі, чоло й скроня майже чорні."
+		},
+		"peopleChecked": true
+	},
+	"view-through-a-battlement": {
+		"alt": {
+			"en": "A stone wall, almost black, with a gap that is open at the top. Through the gap a bright view of trees and pale buildings under a pale sky. Dark branches fill the upper right corner.",
+			"uk": "Кам’яна стіна, майже чорна, із просвітом, відкритим угорі. Крізь нього видно яскравий краєвид із деревами й світлими будинками під блідим небом. Верхній правий кут заповнюють темні гілки."
+		}
+	},
+	"street-lights-blue-evening": {
+		"alt": {
+			"en": "A street in the evening. Strings of small lamps with stars hang across a deep blue sky. The houses and bare trees are nearly black.",
+			"uk": "Вулиця ввечері. На тлі насиченого синього неба висять гірлянди лампочок із зірками. Будинки й голі дерева майже чорні."
+		}
+	},
+	"fountain-with-a-yellow-lamp": {
+		"alt": {
+			"en": "A fountain lit yellow from inside stands in front of pale stone columns. Small lamps are on, and the sky above is still light.",
+			"uk": "Фонтан, підсвічений зсередини жовтим, стоїть перед світлими кам’яними колонами. Горять невеликі лампи, а небо вгорі ще світле."
+		}
+	},
+	"three-candles-by-a-record-player": {
+		"alt": {
+			"en": "Three burning candles on a round holder. The wall and table near them are orange, the record player on the right is mostly in the dark.",
+			"uk": "Три запалені свічки на круглому свічнику. Стіна й стіл біля них помаранчеві, програвач праворуч здебільшого в темряві."
+		}
+	},
+	"pastry-window-bright": {
+		"alt": {
+			"en": "A pastry display with rows of coloured macarons. The gift boxes above are bright, the round ends of the rows are lit, and the plates below look warmer in colour.",
+			"uk": "Вітрина кондитерської з рядами кольорового печива макарон. Подарункові коробки вгорі яскраві, круглі торці рядів освітлені, а тарілки внизу мають тепліший колір."
+		}
+	},
+	"pastry-window-warm": {
+		"alt": {
+			"en": "The same display, framed a little closer. The rows of macarons are lit from above with warm yellow light, their round ends are dark, and the top of the picture is almost black.",
+			"uk": "Та сама вітрина, трохи ближчим планом. Ряди печива макарон освітлені згори теплим жовтим світлом, їхні круглі торці темні, а верх знімка майже чорний."
+		}
+	},
+	"two-cars-railing-one": {
+		"alt": {
+			"en": "Two parked cars at the left and right, a black railing and the sea with a ship between them. The ship is sharp, the car mirrors are soft. Red patches lie over the cars.",
+			"uk": "Дві припарковані машини ліворуч і праворуч, між ними чорне поруччя й море з кораблем. Корабель різкий, дзеркала машин розмиті. На машинах червоні плями."
+		}
+	},
+	"two-cars-railing-two": {
+		"alt": {
+			"en": "Nearly the same view of the two cars, the railing and the sea. Now the car mirrors are sharp and the ship is soft.",
+			"uk": "Майже той самий вид: дві машини, поруччя й море. Тепер дзеркала машин різкі, а корабель розмитий."
+		}
+	},
+	"pale-flower-one": {
+		"alt": {
+			"en": "Black and white. A large pale flower, out of focus, in front of dark leaves with small bright spots. The small leaves behind it are clear.",
+			"uk": "Чорно-біле фото. Велика світла квітка не у фокусі на тлі темного листя з дрібними яскравими плямками. Дрібне листя позаду неї чітке."
+		},
+		"peopleChecked": true
+	},
+	"pale-flower-two": {
+		"alt": {
+			"en": "The same flower, again soft. The bright spots behind it are drawn out into short strokes, nearly upright at the left and slanting at the bottom.",
+			"uk": "Та сама квітка, знову нерізка. Яскраві плямки позаду неї витягнуті в короткі риски, майже прямовисні ліворуч і похилі внизу."
+		}
+	},
+	"chimneys-behind-lamps": {
+		"alt": {
+			"en": "Mosaic chimneys with round tops under a grey cloudy sky. Two strings of lamps in front of them, most of them glowing, are soft.",
+			"uk": "Мозаїчні димарі з круглими верхівками під сірим хмарним небом. Дві гірлянди ламп перед ними, більшість із яких світиться, розмиті."
+		}
+	},
+	"many-hanging-lanterns": {
+		"alt": {
+			"en": "Many lit metal lanterns hang from a dark ceiling. The near ones are big, the far ones small.",
+			"uk": "Багато засвічених металевих ліхтарів висить під темною стелею. Ближні великі, дальні малі."
+		}
+	},
+	"opera-relief-yellow": {
+		"alt": {
+			"en": "A carved relief with the word OPERA in a gold-coloured frame, yellow-brown and light, with an out-of-focus statue in front.",
+			"uk": "Різьблений рельєф зі словом OPERA в рамі золотого кольору, жовто-коричневий і світлий, перед ним нерізка статуя."
+		},
+		"peopleChecked": true
+	},
+	"opera-relief-red": {
+		"alt": {
+			"en": "Almost the same view, darker, with mostly red-brown walls and bluish shadows.",
+			"uk": "Майже той самий вид, темніший, зі здебільшого червоно-коричневими стінами й синюватими тінями."
+		},
+		"peopleChecked": true
+	},
+	"palace-upright": {
+		"alt": {
+			"en": "Black and white, upright. A palace with pointed towers on a grassy hill, with a lot of sky above and grass below. A pale blurred patch is in the lower left corner.",
+			"uk": "Чорно-біле вертикальне фото. Палац із гострими вежами на трав’яному пагорбі, багато неба вгорі й трави внизу. У лівому нижньому куті світла розмита пляма."
+		}
+	},
+	"palace-wide": {
+		"alt": {
+			"en": "Black and white, wide. The same palace with its long side wing, a tower at the far end and a stone railing on the right.",
+			"uk": "Чорно-біле горизонтальне фото. Той самий палац із довгим бічним крилом, вежею на дальньому кінці й кам’яною балюстрадою праворуч."
+		}
+	},
+	"sea-steps-wave-low": {
+		"alt": {
+			"en": "Black and white. Metal steps lead down from stone ones to the sea. A wave runs over the lowest step in view and covers most of the ground in front of it.",
+			"uk": "Чорно-біле фото. Від кам’яних сходинок до моря спускаються металеві. Хвиля накриває найнижчу з видимих сходинок і більшу частину землі перед нею."
+		}
+	},
+	"sea-steps-wave-high": {
+		"alt": {
+			"en": "The same metal steps from closer and more from above. Foam runs over the two lowest steps in view and across the pebbles.",
+			"uk": "Ті самі металеві сходи ближче й більше згори. Піна стікає по двох найнижчих із видимих сходинок і по гальці."
+		}
+	},
+	"sea-steps-water-gone": {
+		"alt": {
+			"en": "The same steps with dark pebbles all around the lower ones. The water and foam are only on the left.",
+			"uk": "Ті самі сходи, довкола нижніх сходинок темна галька. Вода й піна лише ліворуч."
+		}
+	},
+	"one-bottle-in-front": {
+		"alt": {
+			"en": "Rows of small dark bottles on brightly lit shelves. One bottle stands alone in front, on a dark counter.",
+			"uk": "Ряди темних пляшечок на яскраво освітлених полицях. Одна пляшечка стоїть окремо спереду, на темній стійці."
+		}
+	},
+	"shiny-cup-on-cloth": {
+		"alt": {
+			"en": "A green glazed cup with a plant pattern sunk into its side lies on pale cloth. A long white reflection runs along it, and its pale base has no shine.",
+			"uk": "Зелена чашка, вкрита глазур’ю, із заглибленим візерунком рослини лежить на світлій тканині. Уздовж неї тягнеться довгий білий відблиск, а світле денце не блищить."
+		}
 	}
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "5349e76d6c9b",
+	"_source": "12a168feb0cd",
 	"title": "Verschlusszeit und Bewegung",
 	"summary": "Wie lange die Kamera Licht sammelt. Eine kurze Zeit hält Bewegung an und nimmt weniger Licht auf, eine lange lässt Bewegtes verwischen.",
 	"figures.birds.items.0.alt": "Nahansicht einer weißen Möwe vor grauem Himmel. Der hintere Flügel ist weich verwischt, einzelne Federn sind nicht zu erkennen, und die roten Füße haben doppelte Kanten. Auge und Schnabel sind besser zu erkennen.",
@@ -18,5 +18,6 @@
 	"figures.pond.steps.2.alt": "Derselbe Teich, viel heller. Die Spiegelungen sind zu weißen Schleiern mit feinen Schleifen an den Rändern geworden. Gelbe Blätter rechts behalten ihren Umriss.",
 	"figures.pond.steps.2.note": "Die Spiegelungen sind zu weißen Schleiern geworden. Die Blätter rechts haben sich wenig bewegt und behalten ihren Umriss.",
 	"figures.pond.caption": "Ein Teich, innerhalb von sechs Sekunden dreimal fotografiert. Verändert wurde nur die Zeit, daher ist jedes Foto auch heller als das vorige. Das Wasser, die Fische und der Bildausschnitt haben sich dazwischen ein wenig verschoben.",
-	"figures.mirror.caption": "Die Kamera fährt im Auto mit, deshalb werden die Straße und die Mauer rechts zu Streifen, während der Spiegel seine Form behält. Der weit entfernte Baum links hat sich im Bild weniger verschoben und ist viel klarer als die Mauer."
+	"figures.dog.caption": "Ein Foto, eine Verschlusszeit für alles darauf. Der Kopf ist seitlich verwischt, während die Locken an Brust und Vorderbeinen noch zu erkennen sind.",
+	"figures.mirror.caption": "Die Kamera fährt im Auto mit, deshalb werden die Straße und die Mauer rechts zu Streifen, während der Spiegel seine Form behält. Der Strommast und das Verkehrsschild links sind weiter entfernt und haben sich im Bild weniger verschoben. Die Streben des Masts und die Zahl auf dem Schild sind zu erkennen."
 }

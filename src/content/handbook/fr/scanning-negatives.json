@@ -1,5 +1,5 @@
 {
-	"_source": "304c4124322c",
+	"_source": "158c96567cd8",
 	"title": "Numériser des négatifs",
 	"summary": "Un laboratoire, un scanner à plat, un scanner de film ou un appareil photo peuvent transformer une pellicule en fichiers. Le nombre inscrit sur la boîte du scanner promet plus de détails que les tests n’en ont trouvé dans le fichier.",
 	"figures.detail.items.0.label": "Un morceau de la photo",
@@ -15,5 +15,10 @@
 	"figures.finish.steps.2.label": "Plus froide",
 	"figures.finish.steps.2.alt": "La même arche, avec une pierre plus blanche et des ombres plus profondes sous la voûte. Le ciel est d’un bleu plus clair et légèrement plus vert.",
 	"figures.finish.edit": "la luminosité, la chaleur des couleurs et le contraste ont été modifiés dans le fichier publié.",
-	"figures.finish.caption": "Une photo sur pellicule négative couleur. Les deux autres versions imitent d’autres choix possibles après un scan. Le négatif n’a pas été scanné de nouveau pour elles."
+	"figures.finish.caption": "Une photo sur pellicule négative couleur. Les deux autres versions imitent d’autres choix possibles après un scan. Le négatif n’a pas été scanné de nouveau pour elles.",
+	"figures.neighbours.items.0.label": "Une vue",
+	"figures.neighbours.items.0.note": "Plus claire. Le mur est en grande partie brun-jaune.",
+	"figures.neighbours.items.1.label": "La vue voisine",
+	"figures.neighbours.items.1.note": "Plus sombre. Le mur est en grande partie brun-rouge, et les ombres paraissent bleutées.",
+	"figures.neighbours.caption": "Deux vues voisines d’une même pellicule, qui montrent le même mur. La différence peut venir de l’exposition, du scan ou des deux."
 }

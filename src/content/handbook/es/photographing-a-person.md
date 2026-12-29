@@ -8,6 +8,10 @@ Desde muy cerca, la nariz está mucho más próxima a la cámara que las orejas,
 
 Para llenar el encuadre desde más atrás, acerca con el zoom o recorta. En [distancia y distancia focal](handbook:distance-and-focal-length) hay dos estudios sobre caras fotografiadas de cerca y de lejos.
 
+Cuanto más se ve de la persona, más suele entrar en la foto del lugar que la rodea.
+
+[[bench]]
+
 ## Junto a una ventana
 
 Sienta a la persona con [un lado hacia la ventana](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/). El lado de la cara más cercano queda claro, y el otro, más oscuro.

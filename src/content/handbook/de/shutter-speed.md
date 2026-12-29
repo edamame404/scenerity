@@ -16,6 +16,8 @@ Alles, was sich während dieser Zeit bewegt, hinterlässt auf dem Foto eine Spur
 
 Dieselbe Zeit kann das eine einfrieren und das andere verwischen. Die Spur wird länger, wenn das Motiv schneller oder näher ist oder von einem Teleobjektiv vergrößert wird. Was quer durchs Bild läuft, hinterlässt eine längere Spur als etwas, das direkt auf Sie zukommt.
 
+[[dog]]
+
 ## Wenn sich auch die Kamera bewegt
 
 **Dem Motiv folgen (Mitziehen).** Drehen Sie die Kamera mit einem Radfahrer mit, während der Verschluss offen ist. Am Radfahrer bleiben einige Einzelheiten erhalten, und der Hintergrund wird zu Streifen. Die Zeit hängt von der Geschwindigkeit ab: Für einen Rennwagen kann etwa 1/250 genügen, für einen Läufer braucht es vielleicht etwa 1/40.

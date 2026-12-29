@@ -1,7 +1,8 @@
 {
-	"_source": "3c2b94cf6e29",
+	"_source": "326c21259051",
 	"title": "Flash",
 	"summary": "Un flash est un éclair de lumière très bref, émis depuis l’appareil ou à côté de lui. Il éclaire fortement ce qui est proche et n’atteint presque pas ce qui est loin.",
+	"figures.night.caption": "Le visage et les bras de la personne au premier plan sont très clairs. Le poteau derrière est gris foncé, l’arbre et la clôture sont encore plus sombres, et une grande partie du reste est presque noire. Cela ressemble à un flash près de l’appareil, mais les données enregistrées ne le disent pas.",
 	"figures.reach.alt": "Des fleurs de cerisier rose pâle éclairées au flash, la nuit. Trois cadres sont dessinés sur la moitié gauche : le plus bas sur des fleurs claires au premier plan, le plus haut sur des fleurs moins éclairées derrière, et un petit juste au-dessous de celui-ci, sur un vide noir.",
 	"figures.reach.caption": "Des fleurs éclairées au flash. Sur une échelle de 0 (noir) à 100 (blanc), les fleurs du cadre le plus bas ont une luminosité médiane d’environ 88 : la moitié du cadre est plus claire, l’autre moitié plus sombre. Les fleurs du cadre le plus haut, qui semblent plus éloignées, sont à environ 43, et le vide au-dessous d’elles à environ 2. Les distances ne sont pas connues.",
 	"figures.power.steps.0.label": "Version publiée",
@@ -16,5 +17,10 @@
 	"figures.power.caption": "Une imitation de la puissance du flash. Elle modifie l’image terminée de façon uniforme, ce qui se rapproche d’un changement de puissance seulement parce que presque toute la lumière semble ici venir du flash.",
 	"figures.daylight.items.0.label": "De jour",
 	"figures.daylight.items.1.label": "Au flash, la nuit",
-	"figures.daylight.caption": "Des fleurs roses sur deux photos. De jour, le mur derrière les branches est éclairé lui aussi. La nuit, le flash éclaire les branches, et les vides entre elles restent noirs."
+	"figures.daylight.caption": "Des fleurs roses sur deux photos. De jour, le mur derrière les branches est éclairé lui aussi. La nuit, le flash éclaire les branches, et les vides entre elles restent noirs.",
+	"figures.front.items.0.label": "Avec une lumière de face",
+	"figures.front.items.0.note": "Les extrémités rondes des rangées sont éclairées, tout comme la barre au-dessus.",
+	"figures.front.items.1.label": "Avec une lumière d’en haut",
+	"figures.front.items.1.note": "Les rangées sont claires sur le dessus, et leurs extrémités rondes sont sombres.",
+	"figures.front.caption": "Une même vitrine de pâtisseries sur deux photos, cadrées un peu différemment. Sur la première, un flash près de l’appareil a très probablement ajouté une lumière de face. C’est l’aspect de la photo qui le fait penser, les données enregistrées ne le disent pas. Sur la seconde, la lumière semble venir surtout des lampes chaudes de la vitrine elle-même."
 }

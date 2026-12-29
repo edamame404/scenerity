@@ -67,6 +67,10 @@ Sylwetka potrzebuje tła dużo jaśniejszego niż rzecz, która jest przed nim. 
 - Ustaw ostrość na brzeg rzeczy, tam, gdzie różnica jest duża.
 - Poszukaj ustawień, które same rozjaśniają cienie, bo działają przeciwko ciemnemu kształtowi. W aparatach Nikon to Active D-Lighting.
 
+Zachmurzone niebo też może być do tego wystarczająco jasne.
+
+[[outline]]
+
 ## Jasny brzeg krok po kroku
 
 - Umieść światło za rzeczą, trochę z boku albo wyżej, poza kadrem.
@@ -75,11 +79,15 @@ Sylwetka potrzebuje tła dużo jaśniejszego niż rzecz, która jest przed nim. 
 - Zdecyduj, jak jasna ma być strona zwrócona do ciebie. Jeśli ustawisz ekspozycję na nią, brzeg może się zrobić biały. Jeśli na brzeg, reszta ściemnieje.
 - Gdy słońce świeci w obiektyw, może je zasłonić drzewo albo budynek. Patrzenie na słońce przez obiektyw jest niebezpieczne ([bezpieczeństwo oczu](handbook:time-of-day)).
 
-Żadne z tutejszych zdjęć nie pokazuje czystego jasnego brzegu wokół nieprzezroczystej rzeczy.
+Żadne z tutejszych zdjęć nie pokazuje czystego jasnego brzegu dookoła całej nieprzezroczystej rzeczy. Na następnym brzeg pojawia się tylko miejscami, głównie na włosach.
+
+[[rim]]
 
 ## Światło na twarzy
 
-Fotografowie portretowi mają nazwy na położenie głównej lampy. Gdy stoi na wprost i trochę wyżej, pod nosem powstaje mały cień (butterfly, „motyl”). Około 25 do 50 stopni w bok cień nosa pada na policzek (loop, „pętla”). Gdy lampa odsunie się jeszcze dalej, cień nosa łączy się z cieniem na dalszym policzku i zostawia na nim trójkąt światła (światło rembrandtowskie). Przy 90 stopniach oświetlona jest jedna połowa twarzy (split, „podział”). Kąty pochodzą z praktyki nauczania i trochę się różnią u różnych nauczycieli. Żadne z tutejszych zdjęć nie pokazuje tych ustawień.
+Fotografowie portretowi mają nazwy na położenie głównej lampy. Gdy stoi na wprost i trochę wyżej, pod nosem powstaje mały cień (butterfly, „motyl”). Około 25 do 50 stopni w bok cień nosa pada na policzek (loop, „pętla”). Gdy lampa odsunie się jeszcze dalej, cień nosa łączy się z cieniem na dalszym policzku i zostawia na nim trójkąt światła (światło rembrandtowskie). Przy 90 stopniach oświetlona jest jedna połowa twarzy (split, „podział”). Kąty pochodzą z praktyki nauczania i trochę się różnią u różnych nauczycieli. O żadnym z tutejszych zdjęć nie da się powiedzieć na pewno, że pokazuje jedno z tych ustawień. Następne jest bliskie ostatniemu z nich, ale kąta nie zmierzono.
+
+[[face]]
 
 **Światło w oczach.** Oczy są gładkie i wilgotne, więc lampy, okna i niebo odbijają się w nich jako małe jasne punkty (catchlights). [Czyste południowe słońce daje maleńką kropkę](https://digital-photography-school.com/catchlights-in-portraiture/), a zachmurzone niebo albo duże okno w pobliżu dużą, mniej jasną plamę. Na gotowym zdjęciu te punkty mogą podpowiadać, gdzie było światło, jak było duże i ile było źródeł. Gdy człowiek obraca się ku światłu albo unosi brodę, punkty się przesuwają lub znikają.
 

@@ -2,9 +2,13 @@
 
 La lumière a une couleur. Une ampoule à l’ancienne donne une lumière orange, et l’ombre à ciel ouvert, un jour de soleil, est bleutée. On le remarque rarement, parce que les yeux s’adaptent et qu’une feuille blanche continue de paraître blanche.
 
-Un appareil photo a besoin qu’on le lui dise, ou bien il doit deviner. La balance des blancs désigne la lumière qui doit compter comme blanche. L’appareil décale alors toutes les couleurs pour que les choses blanches et grises, sous cette lumière, sortent sans teinte. Une teinte qui reste s’appelle une dominante de couleur.
+Un appareil photo a besoin qu’on le lui dise, ou bien il doit deviner. La balance des blancs désigne la lumière qui doit compter comme blanche. L’appareil décale alors toutes les couleurs pour que les choses blanches et grises, sous cette lumière, sortent sans teinte.
 
 [[house]]
+
+Une teinte qui reste s’appelle une dominante de couleur. Elle se remarque facilement sur les choses que l’on a l’habitude de voir blanches, comme un T-shirt ou une nappe.
+
+[[cast]]
 
 ## Ce qui change quand on la modifie
 

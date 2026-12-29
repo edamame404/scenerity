@@ -1,5 +1,5 @@
 {
-	"_source": "880735d294d4",
+	"_source": "9dc11cba5140",
 	"title": "Dónde enfoca la cámara",
 	"summary": "Un punto pequeño te da control y exige puntería. Un área amplia es rápida y deja que la cámara elija qué enfocar.",
 	"figures.swan.steps.0.label": "Punto",
@@ -16,5 +16,8 @@
 	"figures.steamer.items.0.label": "Punto en el cielo",
 	"figures.steamer.items.1.label": "Punto en el barco",
 	"figures.steamer.caption": "Dos fotos hechas con nueve segundos de diferencia y los mismos ajustes. La cámara registró dónde estaba su punto de enfoque: en la primera, en el cielo liso, arriba a la izquierda; en la segunda, en el barco. La primera salió desenfocada por completo. El encuadre se movió un poco.",
+	"figures.statue.items.0.label": "Orilla lejana enfocada",
+	"figures.statue.items.1.label": "Estatua enfocada",
+	"figures.statue.caption": "En la primera foto, la estatua está desenfocada, y las ramas finas de la orilla lejana se ven nítidas. En la segunda se ven nítidos los pliegues y la talla de la estatua, y las ramas están un poco desenfocadas. No se sabe qué área de enfoque se usó.",
 	"figures.cat.caption": "Por encima del muro solo asoma la parte superior de una cabeza oscura, y cuesta distinguir los ojos. Los motivos tapados en parte y los oscuros están en la lista de un fabricante de lo que su cámara puede no detectar."
 }

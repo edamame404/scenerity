@@ -21,6 +21,10 @@ Sur un iPhone et sur beaucoup d’autres téléphones, on touche l’écran pour
 
 [[second-apart]]
 
+Une personne devant une fenêtre lumineuse est un cas courant. Mesurez la fenêtre, et le visage devient sombre. Mesurez le visage, et il devient plus clair, mais la vue au-dehors peut devenir blanche.
+
+[[against-window]]
+
 ## Mémoriser la mesure
 
 On peut mesurer un endroit, puis en cadrer un autre. Une touche souvent marquée AE-L (mémorisation de l’exposition) garde la valeur mesurée. Sur beaucoup d’appareils, maintenir le déclencheur enfoncé à mi-course fait la même chose. Sur beaucoup de téléphones, un appui long sur l’écran verrouille à la fois la lumière et la mise au point.

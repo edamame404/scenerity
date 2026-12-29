@@ -1,5 +1,5 @@
 {
-	"_source": "0a075188490e",
+	"_source": "cfdf4e1e3b63",
 	"title": "Stabilny aparat",
 	"summary": "Drobne ruchy rąk rozmywają całe zdjęcie. Krótszy czas, stabilizacja lub podparcie to ograniczają, a każde z nich ma swoją cenę.",
 	"figures.burners.steps.0.label": "Pełny kadr z aparatu",
@@ -17,6 +17,9 @@
 	"figures.ways.steps.1.alt": "Te same półki z dwunastoma narysowanymi łukami wokół środka kadru. Łuki przy rogach są najdłuższe.",
 	"figures.ways.steps.1.note": "Aparat obraca się jak kierownica. Smugi są krótkie blisko środka, a dłuższe w rogach.",
 	"figures.ways.caption": "Narysowane linie pokazują, jak rozmazałyby się punkty, gdyby aparat się poruszył. Samo zdjęcie jest niezmienione i nie ma na nim takich smug.",
+	"figures.flower.items.0.label": "Wyraźne liście z tyłu",
+	"figures.flower.items.1.label": "Smugi z tyłu",
+	"figures.flower.caption": "Kwiat jest nieostry na obu zdjęciach. Na pierwszym małe liście za nim są wyraźne, co wskazuje na ustawienie ostrości. Na drugim jasne plamki za nim są rozciągnięte w krótkie kreski, po lewej prawie pionowe, a u dołu skośne, jakby leżały na okręgach. Takie smugi mógłby zostawić aparat, który obrócił się jak kierownica, ale nie wiadomo, jak go trzymano.",
 	"figures.roofs.items.0.alt": "Zbliżenie dachu krytego dachówką, z dwoma małymi oknami i kominem. Dachówki zlewają się ze sobą, a krawędzie są miękkie.",
 	"figures.roofs.items.0.label": "Dłuższy czas",
 	"figures.roofs.items.1.alt": "Ten sam dach, ciemniejszy. Można odróżnić pojedyncze dachówki, a szczebliny okien mają wyraźne krawędzie.",

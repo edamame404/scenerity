@@ -10,6 +10,10 @@ Ein glänzender Löffel zeigt das Zimmer, die Lampe und Sie. Ein weißer Karton 
 
 [Ein ehemaliger Museumsfotograf](https://ganoksin.com/article/photographing-small-art-objects) schlägt vor, sich hinter weißem Papier mit einem kleinen Loch für das Objektiv zu verstecken. Ein Filter, der Spiegelungen auf Glas verringert (Polfilter), [wirkt bei blankem Metall nicht](https://theasc.com/article/shot-craft-understanding-polarizing-filters/).
 
+**Glasierte Tassen und Teller.** Eine Glasur ist eine dünne, glasartige Schicht. Sie sehen die Farbe der Tasse und darüber Spiegelungen der Lampe oder des Fensters. Bewegen Sie das Licht oder die Kamera, wandern diese hellen Flecken über die Tasse.
+
+[[cup]]
+
 ## Klares Glas
 
 Klares Glas sieht man vor allem an seinen Kanten. Wie sie aussehen, hängt davon ab, was dahinter steht, sagt [ein Hersteller von Belichtungsmessern](https://sekonic.com/classroom/whiteline-and-blackline-lighting/).

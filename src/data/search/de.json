@@ -6,7 +6,7 @@
 	},
 	"handbook": {
 		"title": "Handbuch Fotografie: Kamera, Licht, Bildaufbau",
-		"desc": "149 kurze Artikel mit Beispielfotos zu Bildaufbau, Licht, Kameraeinstellungen, Farbe und Bearbeitung. Grundlagen der Fotografie in einfachen Worten.",
+		"desc": "150 kurze Artikel mit Beispielfotos zu Bildaufbau, Licht, Kameraeinstellungen, Farbe und Bearbeitung. Grundlagen der Fotografie in einfachen Worten.",
 		"h1": "Handbuch der Fotografie"
 	},
 	"articles": {
@@ -2206,6 +2206,20 @@
 				"bildbände",
 				"susan sontag",
 				"roland barthes"
+			]
+		},
+		"what-went-wrong-on-a-roll": {
+			"title": "Fehler auf Negativen und ihre Ursachen",
+			"desc": "Fehler auf Negativen: blass, dunkel, streifig, zerkratzt oder trüb. Wahrscheinliche Ursachen in Kamera und Entwicklung und was die Zahlen am Rand verraten.",
+			"find": [
+				"lichteinfall film",
+				"film belichtet licht",
+				"leerer film",
+				"kratzer negativ",
+				"streifen auf dem film",
+				"fussel auf dem foto",
+				"film ist schwarz",
+				"filmfehler analog"
 			]
 		}
 	}

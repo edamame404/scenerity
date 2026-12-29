@@ -4,9 +4,11 @@ Fotografia analógica e digital começam do mesmo jeito. A luz passa por uma len
 
 Os números também foram pensados para coincidir. A norma internacional do ISO digital foi escrita para corresponder ao filme: o mesmo número deve levar a mais ou menos os mesmos ajustes. Ela acrescenta que a correspondência não pode ser exata.
 
-[[trees]]
-
 ## Onde elas se separam
+
+As duas fotos abaixo mostram uma mesma mesa, uma vez em filme e outra em digital. A toalha branca e as partes escuras têm aparência diferente em cada uma. Duas imagens não bastam para dizer quanto disso vem do próprio filme.
+
+[[table]]
 
 **O que a luz deixa.** No filme, ela altera cristais minúsculos, e um banho químico torna a alteração visível. [Como funciona o filme](handbook:how-film-works) explica essa etapa. Na câmera digital, um chip (sensor) mede a luz em milhões de pontos, e a câmera anota os resultados em números.
 

@@ -1,7 +1,8 @@
 {
-	"_source": "3c2b94cf6e29",
+	"_source": "326c21259051",
 	"title": "Lampa błyskowa",
 	"summary": "Lampa błyskowa daje bardzo krótki błysk światła z aparatu albo z boku. Mocno oświetla to, co blisko, a do dalekich rzeczy prawie nie dociera.",
+	"figures.night.caption": "Twarz i ręce osoby na pierwszym planie są bardzo jasne. Słup z tyłu jest ciemnoszary, drzewo i ogrodzenie jeszcze ciemniejsze, a duża część reszty prawie czarna. Wygląda to na lampę błyskową przy aparacie, choć tego nie zapisano.",
 	"figures.reach.alt": "Bladoróżowe kwiaty wiśni oświetlone nocą lampą błyskową. Na lewej połowie narysowano trzy ramki: najniższą na jasnych kwiatach z przodu, najwyższą na ciemniejszych kwiatach z tyłu, a małą tuż pod nią, na czarnym prześwicie.",
 	"figures.reach.caption": "Kwiaty oświetlone lampą błyskową. W skali od 0 (czerń) do 100 (biel) środkowa wartość jasności kwiatów w najniższej ramce to około 88: połowa ramki jest jaśniejsza, połowa ciemniejsza. Dla kwiatów w najwyższej ramce, które wydają się położone dalej, to około 43, a dla prześwitu pod nimi około 2. Odległości nie są znane.",
 	"figures.power.steps.0.label": "Jak na stronie",
@@ -16,5 +17,10 @@
 	"figures.power.caption": "Imitacja zmiany mocy lampy. Zmienia gotowe zdjęcie równomiernie, a zmianę mocy przypomina tylko dlatego, że prawie całe światło wydaje się tu pochodzić z lampy.",
 	"figures.daylight.items.0.label": "W dzień",
 	"figures.daylight.items.1.label": "Z lampą w nocy",
-	"figures.daylight.caption": "Różowe kwiaty na dwóch zdjęciach. W dzień oświetlona jest także ściana za gałęziami. W nocy lampa oświetla gałęzie, a prześwity między nimi pozostają czarne."
+	"figures.daylight.caption": "Różowe kwiaty na dwóch zdjęciach. W dzień oświetlona jest także ściana za gałęziami. W nocy lampa oświetla gałęzie, a prześwity między nimi pozostają czarne.",
+	"figures.front.items.0.label": "Ze światłem od przodu",
+	"figures.front.items.0.note": "Okrągłe końce rzędów są oświetlone, podobnie jak listwa nad nimi.",
+	"figures.front.items.1.label": "Ze światłem z góry",
+	"figures.front.items.1.note": "Rzędy są jasne od góry, a ich okrągłe końce ciemne.",
+	"figures.front.caption": "Jedna witryna z ciastkami na dwóch zdjęciach, trochę inaczej skadrowanych. Na pierwszym światło od przodu dodała najprawdopodobniej lampa błyskowa przy aparacie. To ocena na podstawie wyglądu, nie zapisano tego. Na drugim światło zdaje się pochodzić głównie z ciepłych lamp samej witryny."
 }

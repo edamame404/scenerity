@@ -1,7 +1,12 @@
 {
-	"_source": "7a2390ce93e3",
+	"_source": "39c024b1d3f3",
 	"title": "Photographier une personne",
 	"summary": "La distance à laquelle vous vous placez, la position de la fenêtre et ce que vous dites changent un portrait. Avec un groupe, il faut aussi décider qui se met où.",
+	"figures.bench.items.0.label": "À partir de la taille",
+	"figures.bench.items.0.note": "La tête occupe environ la moitié de la largeur. Derrière elle, on voit des buissons flous et un ciel pâle.",
+	"figures.bench.items.1.label": "Presque en entier",
+	"figures.bench.items.1.note": "La tête occupe environ un septième de la largeur. Le banc, la haie et un pot de fleurs sont dans le cadre.",
+	"figures.bench.caption": "La même personne sur un banc, sur deux photos. Sur la première, le visage est grand. La seconde montre aussi la pose, une main sur le banc et une partie du jardin.",
 	"figures.window.alt": "Deux femmes à une table de cuisine en bois. Une ouverture lumineuse se trouve au bord gauche. Le côté de chaque visage tourné vers elle est plus clair, et la cuisine derrière elles est sombre.",
 	"figures.window.caption": "La lumière semble venir de l’ouverture lumineuse au bord gauche. Le visage de la femme la plus proche est clair de ce côté, et l’autre joue est plus sombre. On ne voit dans le cadre ni carton blanc ni seconde lampe.",
 	"figures.group.items.0.label": "De plus loin",

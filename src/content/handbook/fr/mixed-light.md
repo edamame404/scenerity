@@ -1,6 +1,8 @@
 ## Que sont les lumières mélangées ?
 
-Placez-vous le soir à l’intérieur, avec une lampe allumée et encore un peu de lumière bleue à la fenêtre. Une feuille de papier vous paraît blanche aux deux endroits. Sur une photo, elle peut sortir orange près de la lampe et bleue près de la fenêtre.
+Placez-vous le soir à l’intérieur, avec une lampe allumée et encore un peu de lumière bleue à la fenêtre. Une feuille de papier vous paraît blanche aux deux endroits. Sur une photo, elle peut sortir orange près de la lampe et bleue près de la fenêtre. Une personne éclairée par la lampe peut avoir des couleurs chaudes alors que la fenêtre derrière elle paraît froide.
+
+[[curtain]]
 
 La [balance des blancs](handbook:white-balance) indique à l’appareil quelle couleur de lumière traiter comme blanche, et un seul réglage vaut pour toute l’image. Quand deux sortes de lumière se rencontrent (lumières mélangées), l’une des deux au moins garde une teinte.
 
@@ -10,7 +12,9 @@ La [balance des blancs](handbook:white-balance) indique à l’appareil quelle c
 
 **Réglée pour la lampe.** Ce que la lampe éclaire paraît d’un blanc neutre. Ce que la fenêtre éclaire devient bleu.
 
-**Réglée pour la fenêtre.** La lumière du jour paraît neutre, et la lampe brille en jaune ou en orange.
+**Réglée pour la fenêtre.** La lumière du jour paraît neutre, et la lampe brille en jaune ou en orange. Dehors, cela peut se voir quand les lampes sont allumées et que le ciel est encore clair.
+
+[[fountain]]
 
 **Réglée entre les deux.** Les deux teintes restent, chacune plus faible.
 

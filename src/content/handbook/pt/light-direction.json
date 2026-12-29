@@ -1,5 +1,5 @@
 {
-	"_source": "96d8cac834e8",
+	"_source": "da2f71068c61",
 	"title": "De onde vem a luz",
 	"summary": "A luz de frente mostra a cor, a luz de lado mostra a textura, e a luz de trás dá silhuetas e bordas que brilham. Paredes, água e neve devolvem luz a partir de outros lados. As sombras dizem qual dessas luzes você tem.",
 	"figures.sides.steps.0.label": "De frente",
@@ -23,5 +23,8 @@
 	"figures.behind.caption": "Nas duas fotos, a luz vem de trás. Na primeira, as pessoas estão mais escuras que o céu. Na segunda, o sol está perto do canto superior direito, e os respingos brilham.",
 	"figures.hull.caption": "Linhas claras e finas no costado do barco, na parte marcada. São luz que as ondulações mandam da água para cima.",
 	"figures.detour.caption": "Uma mancha clara com barras desfocadas está em uma parede que, no resto, fica na sombra. A forma dela sugere uma janela. Pela foto, não dá para saber se o sol passou por uma janela ou foi devolvido por uma.",
+	"figures.outline.caption": "O poste, o píer e a pessoa com a vara de pescar estão escuros na frente de um mar cinza e de um céu nublado. A pessoa é vista de lado, e até a vara fina é fácil de acompanhar.",
+	"figures.rim.caption": "O cabelo recebe luz no alto da cabeça e no ombro. O rosto e a maior parte da jaqueta estão escuros, e o céu atrás é quase branco.",
+	"figures.face.caption": "Uma luz forte vem do lado direito da imagem. Esse lado do rosto está claro, e a maior parte do outro está na sombra. A divisa desce pela testa, pelo nariz e pelo queixo.",
 	"figures.eyes.caption": "Os dois olhos espelham algo claro. O ponto no olho da esquerda é pequeno e nítido, e o do olho da direita é mais largo e bem mais fraco. Pela foto, não dá para saber o que os produziu."
 }

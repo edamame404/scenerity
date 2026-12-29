@@ -2,6 +2,10 @@
 
 Un objectif ne peut faire la mise au point qu’à une seule distance à la fois. Ce qui est un peu plus près ou un peu plus loin paraît encore assez net, puis devient peu à peu flou. La partie qui paraît nette, de son début à sa fin, est la profondeur de champ.
 
+Faites la mise au point sur quelque chose de plus proche ou de plus lointain, et la partie nette se déplace avec elle.
+
+[[cars]]
+
 Elle n’a pas de limite franche. La netteté diminue petit à petit, et l’endroit où s’arrête le « net » dépend de la taille de la photo et de l’attention avec laquelle on la regarde.
 
 [[chandeliers]]
@@ -15,6 +19,10 @@ Trois choses agissent ensemble. Les chiffres donnés ici ont été calculés pou
 **La distance.** Quand on se rapproche, la zone nette devient plus mince. À f/8, elle fait environ 0,2 mètre de profondeur à 1 mètre de distance, et environ 3,5 mètres à 4 mètres.
 
 **La focale.** Depuis le même endroit, une focale plus longue donne une zone nette plus mince. À f/8, un objectif de 100 mm laisse environ 0,2 mètre. Si vous reculez jusqu’à ce que le sujet retrouve la même taille, la profondeur redevient presque la même, mais le fond éloigné paraît toujours plus flou avec la focale la plus longue.
+
+Les parties floues peuvent se trouver derrière la partie nette, devant elle ou des deux côtés.
+
+[[sides]]
 
 [[doll]]
 

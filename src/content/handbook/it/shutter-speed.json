@@ -1,5 +1,5 @@
 {
-	"_source": "5349e76d6c9b",
+	"_source": "12a168feb0cd",
 	"title": "Tempo di scatto e movimento",
 	"summary": "Per quanto tempo la fotocamera raccoglie la luce. Un tempo breve ferma il movimento e lascia entrare meno luce; con un tempo lungo le cose in movimento lasciano scie.",
 	"figures.birds.items.0.alt": "Un gabbiano bianco visto da vicino contro un cielo grigio. L’ala più lontana è una scia morbida in cui non si distinguono le piume, e le zampe rosse hanno i contorni sdoppiati. L’occhio e il becco si distinguono meglio.",
@@ -18,5 +18,6 @@
 	"figures.pond.steps.2.alt": "Lo stesso stagno, molto più chiaro. I riflessi sono diventati veli bianchi con anelli sottili lungo i bordi. A destra le foglie gialle conservano il loro contorno.",
 	"figures.pond.steps.2.note": "I riflessi sono diventati veli bianchi. Le foglie a destra si sono mosse poco e conservano il loro contorno.",
 	"figures.pond.caption": "Uno stagno fotografato tre volte nel giro di sei secondi. È stato cambiato solo il tempo, perciò ogni foto è anche più chiara della precedente. Tra una e l’altra l’acqua, i pesci e l’inquadratura si sono spostati un po’.",
-	"figures.mirror.caption": "La fotocamera viaggia insieme all’auto, quindi la strada e il muro a destra si trasformano in strisce, mentre lo specchietto conserva la sua forma. L’albero lontano a sinistra si è spostato meno nell’inquadratura ed è molto più nitido del muro."
+	"figures.dog.caption": "Una sola foto, un solo tempo per tutto quello che contiene. La testa è mossa in senso laterale, mentre i riccioli sul petto e sulle zampe anteriori si distinguono ancora.",
+	"figures.mirror.caption": "La fotocamera viaggia insieme all’auto, quindi la strada e il muro a destra si trasformano in strisce, mentre lo specchietto conserva la sua forma. Il traliccio dell’alta tensione e il cartello stradale a sinistra sono più lontani e si sono spostati meno nell’inquadratura. Si distinguono le sbarre del traliccio e il numero sul cartello."
 }

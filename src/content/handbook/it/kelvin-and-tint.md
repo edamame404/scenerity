@@ -1,6 +1,8 @@
 ## Che cos’è la temperatura colore
 
-Il colore della luce si può indicare con un numero in kelvin (K), la temperatura colore. I numeri bassi corrispondono a una luce arancione, come quella di una lampadina di vecchio tipo, intorno a 3000 K. I numeri alti corrispondono a una luce bluastra, come quella dell’ombra, a 7000 o 8000 K.
+Il colore della luce si può indicare con un numero in kelvin (K), la temperatura colore. I numeri bassi corrispondono a una luce arancione, come quella di una lampadina di vecchio tipo, intorno a 3000 K. I numeri alti corrispondono a una luce bluastra, come quella dell’ombra, a 7000 o 8000 K. Le candele stanno all’estremità arancione della scala.
+
+[[candles]]
 
 Nel menu del [bilanciamento del bianco](handbook:white-balance) questo numero dice alla fotocamera quale luce deve sembrare bianca. Molte fotocamere offrono valori da circa 2500 a 10.000 K.
 

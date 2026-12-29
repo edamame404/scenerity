@@ -6,7 +6,7 @@
 	},
 	"handbook": {
 		"title": "Podręcznik fotografii: aparat, światło, kadr",
-		"desc": "Podręcznik fotografii w 149 krótkich artykułach ze zdjęciami: kompozycja, światło, ustawienia aparatu, kolor i obróbka, a także wyniki badań.",
+		"desc": "Podręcznik fotografii w 150 krótkich artykułach ze zdjęciami: kompozycja, światło, ustawienia aparatu, kolor i obróbka, a także wyniki badań.",
 		"h1": "Podręcznik fotografii"
 	},
 	"articles": {
@@ -2146,6 +2146,19 @@
 				"światło obrazu",
 				"sposoby widzenia",
 				"ansel adams"
+			]
+		},
+		"what-went-wrong-on-a-roll": {
+			"title": "Wady negatywów i ich prawdopodobne przyczyny",
+			"desc": "Wady negatywów: blade, ciemne, porysowane, mętne albo ze smugami. Prawdopodobne przyczyny w aparacie i przy wywoływaniu oraz co mówią cyfry na brzegu.",
+			"find": [
+				"prześwietlona klisza",
+				"zaświetlony film",
+				"pusta klisza",
+				"rysy na negatywie",
+				"smugi na kliszy",
+				"włos na zdjęciu",
+				"nieszczelny aparat"
 			]
 		}
 	}

@@ -20,6 +20,8 @@ C’est autre chose qu’un sujet qui bouge : dans ce cas, le sujet s’étale 
 
 Regardez un petit point clair ou un bord fin en taille réelle. Une traînée ou un bord double fait penser à un mouvement. Une tache ronde et floue fait penser à la mise au point. Souvent, les deux se mélangent, et une seule photo peut ne pas suffire pour le dire.
 
+[[flower]]
+
 La taille compte aussi. Une photo qui paraît nette sur un téléphone peut montrer du bougé sur un grand tirage. Davantage de mégapixels n’ajoute pas de bougé, mais permet d’agrandir plus et de le découvrir.
 
 [[roofs]]

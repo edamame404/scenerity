@@ -1,5 +1,5 @@
 {
-	"_source": "d45280359940",
+	"_source": "c067789ca393",
 	"title": "Heller Himmel, dunkler Boden: Dynamikumfang",
 	"summary": "In einer Szene kann der Unterschied zwischen Hell und Dunkel größer sein, als ein Foto ihn fassen kann. Kameras bieten mehrere Wege, beide Enden zu erhalten, und jeder hat seinen eigenen Preis.",
 	"figures.window.alt": "Ein Fenster, aus einem dunklen Zimmer gesehen, in Schwarz-Weiß. Eine Markierung liegt auf dem hellen Himmel in der oberen rechten Scheibe, die andere auf der dunklen Wand rechts vom Fenster.",
@@ -9,6 +9,7 @@
 	"figures.ends.items.1.label": "Mehr Belichtung",
 	"figures.ends.items.1.note": "Die Dächer sind blass, und die meisten Wolken sind verschwunden. Etwa 22 Prozent des Bildes sind fast weiß.",
 	"figures.ends.caption": "Zwei echte Belichtungen derselben Dächer, im Abstand von fast drei Minuten aufgenommen. Nach den aufgezeichneten Einstellungen ist die zweite etwa 2 Blendenstufen heller. Zeit, Öffnung und ISO-Wert sind alle verschieden, die zweite Ansicht ist etwas näher, und sie ist verwischt. Fast weiß bedeutet 250 oder mehr in jeder Farbe, auf der Skala von 0 bis 255, die Bilddateien verwenden.",
+	"figures.wall.caption": "Die Mauer ist fast schwarz, und ihre Steine sind kaum zu erkennen. In der Lücke behalten die Bäume ihr Grün, während viele der Gebäude fast weiß sind.",
 	"figures.squeezed.before.label": "Wie veröffentlicht",
 	"figures.squeezed.after.label": "Zusammengepresst",
 	"figures.squeezed.after.alt": "Dieselbe Ansicht, helle und dunkle Teile liegen näher beieinander. Die schwarzen Bereiche sind dunkelgrau, der Himmel ist gleichmäßiger grau, und die Villa hebt sich weniger ab.",

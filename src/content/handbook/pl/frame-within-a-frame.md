@@ -8,7 +8,9 @@ Taka rama może mieć dowolny kształt i może pozostać otwarta. Gałęzie u g�
 
 ## Co się zmienia, gdy z niej korzystasz
 
-**Ile sceny widać.** Rama zakrywa wszystko, co leży za nią. Ciemna ściana może ukryć parking, drogę albo puste niebo.
+**Ile sceny widać.** Rama zakrywa wszystko, co leży za nią. Ciemna ściana może ukryć parking, drogę albo puste niebo. Uchylone drzwi zostawiają z pokoju tylko wąski pas.
+
+[[desk]]
 
 **Gdzie zdaje się stać oglądający.** Okno albo szczelina zdradza, że zdjęcie zrobiono zza czegoś. Poradnik dla filmowców mówi, że może to przypominać obserwowanie z dystansu.
 
@@ -21,6 +23,10 @@ Taka rama może mieć dowolny kształt i może pozostać otwarta. Gałęzie u g�
 Rama może też znajdować się za motywem, na przykład otwór drzwiowy za człowiekiem.
 
 [[lantern]]
+
+Osoba w przejściu też stoi między dwiema krawędziami, jedną z przodu i jedną z tyłu.
+
+[[archway]]
 
 ## Ostra czy rozmyta
 

@@ -12,6 +12,8 @@ Una foto no tiene profundidad propia. El ojo la deduce de señales como estas.
 
 **Tamaño.** De dos cosas que en la realidad miden lo mismo, la que sale más pequeña en la foto parece más lejana.
 
+[[lanterns]]
+
 **Textura.** Las tejas, la hierba o los guijarros se ven más pequeños y más juntos con la distancia, hasta que se funden (gradiente de textura).
 
 [[roofs]]

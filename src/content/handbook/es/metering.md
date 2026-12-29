@@ -21,6 +21,10 @@ En un iPhone y en muchos otros teléfonos, el lugar que se mide se elige tocando
 
 [[second-apart]]
 
+Una persona delante de una ventana luminosa es un caso frecuente. Mide la ventana y la cara se oscurece. Mide la cara y se aclara, pero lo que se ve fuera puede quedar blanco.
+
+[[against-window]]
+
 ## Bloquear la medición
 
 Puedes medir un sitio y después encuadrar otro. Un botón que a menudo lleva la marca AE-L (bloqueo de exposición) conserva el valor medido. En muchas cámaras se consigue lo mismo manteniendo el disparador pulsado hasta la mitad. En muchos teléfonos, una pulsación larga en la pantalla bloquea a la vez la luz y el enfoque.

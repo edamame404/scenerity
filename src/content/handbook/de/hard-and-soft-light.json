@@ -1,5 +1,5 @@
 {
-	"_source": "f3b8a48ad569",
+	"_source": "ecf871e79ee8",
 	"title": "Hartes und weiches Licht",
 	"summary": "Eine kleine oder weit entfernte Lichtquelle gibt Schatten mit scharfen Rändern. Eine große, etwa ein bewölkter Himmel, gibt weiche oder fast gar keine.",
 	"figures.soft.items.0.label": "Hartes Licht",
@@ -12,6 +12,7 @@
 	"figures.edges.items.1.label": "Weiche Ränder",
 	"figures.edges.items.1.note": "Die schmalen Teile der Blätter gehen ineinander über, und die Ränder laufen auf der Wand aus.",
 	"figures.edges.caption": "Zwei Pflanzenschatten auf hellen Wänden im Sonnenlicht, einer gestochen scharf und einer mit auslaufenden Rändern. Wie weit die Pflanzen jeweils von der Wand entfernt waren, ist nicht bekannt.",
+	"figures.glass.caption": "Im markierten Teil hat die gerade Seite des Glasschattens einen klaren Rand. Die Grenze des Lichtflecks daneben ist weicher, was zu etwas passt, das weiter entfernt ist. Wodurch diese Grenze entsteht, liegt außerhalb des Bildes.",
 	"figures.statues.items.0.label": "Sonne",
 	"figures.statues.items.0.note": "Über Brust und Seite der knienden Figur läuft ein Schatten mit klarer Grenze.",
 	"figures.statues.items.1.label": "Bewölkter Himmel",
@@ -19,5 +20,6 @@
 	"figures.statues.caption": "Zwei Statuen unter zwei verschiedenen Himmeln. Auch Stein, Ort und Form sind verschieden, und die dunklen Flecken auf der zweiten gehören zu ihrer Oberfläche. Das Paar zeigt also zwei Bildwirkungen und ist kein Test.",
 	"figures.parasol.caption": "Die Sonne beleuchtet den Stoff von oben, und von unten gesehen leuchtet der größte Teil davon. Im Garten dahinter hinterlässt dieselbe Sonne tiefe, dunkle Schatten neben hellem Gras.",
 	"figures.curtains.caption": "Die dünnen Vorhänge leuchten über die ganze Breite des Fensters. Zwei kleine helle Streifen mit klaren Rändern, einer auf der Sitzfläche und einer auf dem Boden, sind Licht, das am Stoff vorbeikam, wahrscheinlich durch einen Spalt.",
+	"figures.chairs.caption": "Der sonnige Boden bei den Stühlen ist fast weiß, und der obere Teil des Eingangs hinter den Blättern ist fast schwarz. Unten trennt eine klare Grenze Sonne und Schatten.",
 	"figures.subject.caption": "Der Lichtfleck hat gerade Seiten, und die Pflanze ist hier nur als Schatten zu sehen. Das Geflecht der Matte zeigt sich im Licht und verschwindet im Dunkeln fast."
 }

@@ -12,6 +12,8 @@ Beaucoup d’appareils peuvent enregistrer deux fichiers pour une même prise de
 
 **Des choix remis à plus tard.** Dans un fichier RAW, on peut encore choisir la [balance des blancs](handbook:white-balance-in-editing), le [style d’image](handbook:picture-styles) et la netteté comme si c’était la première fois. Dans un JPEG, ils sont déjà mêlés à l’image, et la retouche part de là. La mise au point, le flou de mouvement et la lumière qui a atteint le capteur sont fixés dans les deux.
 
+[[menu]]
+
 **Les niveaux entre le sombre et le clair.** Un JPEG a en général 256 niveaux pour chaque couleur (8 bits). Les fichiers RAW en ont souvent 4 096 ou 16 384 (12 ou 14 bits), et les fichiers HEIF de certains appareils 1 024 (10 bits). Sans retouche, la différence se voit difficilement. Quand on éclaircit beaucoup les parties sombres, les quelques niveaux qui s’y trouvent s’écartent les uns des autres.
 
 [[two-files]]

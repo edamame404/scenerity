@@ -26,6 +26,12 @@ figures:
     caption:
       en: The lines follow the borders between the three planes. The second version keeps only the middle and the far one.
       uk: Лінії позначають межі між трьома планами. У другій версії лишилися тільки середній і дальній.
+  lanterns:
+    kind: photo
+    image: shot:many-hanging-lanterns
+    caption:
+      en: Lanterns that look alike, at many distances. The lit part of the large one just right of the middle is roughly three times as wide as that of the small ones at the lower right. The small ones are also softer.
+      uk: Схожі між собою ліхтарі на різних відстанях. Світла частина великого ліхтаря одразу праворуч від середини приблизно втричі ширша, ніж у малих унизу праворуч. Малі до того ж менш різкі.
   roofs:
     kind: steps
     steps:

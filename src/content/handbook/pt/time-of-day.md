@@ -32,7 +32,9 @@ Entre casas ou morros, o sol deixa primeiro o chão e por último os telhados.
 
 [[street]]
 
-**Depois do pôr do sol.** O céu ainda dá luz, na maior parte azul. É a hora azul, e ela volta antes do nascer do sol. O azul profundo tem [uma causa própria](https://www.timeanddate.com/astronomy/blue-hour.html): o ozônio, no alto do ar, retira a luz vermelha. As sombras já não têm bordas nítidas. Não é certo que alguma foto daqui mostre a hora azul.
+**Depois do pôr do sol.** O céu ainda dá luz, na maior parte azul. É a hora azul, e ela volta antes do nascer do sol. O azul profundo tem [uma causa própria](https://www.timeanddate.com/astronomy/blue-hour.html): o ozônio, no alto do ar, retira a luz vermelha. As sombras já não têm bordas nítidas. A próxima foto talvez mostre a hora azul.
+
+[[blue]]
 
 Depois a luz enfraquece depressa. Quando o sol está 6 graus abaixo do horizonte, o chão recebe cerca de 130 vezes menos luz do que no pôr do sol. Em Lviv, no fim de março, isso leva 32 minutos, ou seja, a luz cai pela metade a cada 4 a 5 minutos. No fim de junho, leva 44 minutos. São cálculos nossos a partir da mesma tabela para céu limpo.
 
@@ -45,6 +47,10 @@ Nuvens que o sol ainda alcança por baixo podem iluminar uma rua depois que ele 
 **Noite.** As lâmpadas são pequenas e estão perto, cada uma ilumina só o próprio pedaço, e as cores delas são diferentes.
 
 [[lamps]]
+
+As lâmpadas também podem ser o próprio assunto, e então duas cores de luz podem ficar lado a lado.
+
+[[fair]]
 
 ## O que fazem as nuvens?
 

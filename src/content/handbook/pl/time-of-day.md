@@ -32,7 +32,9 @@ Między domami albo wzgórzami słońce najpierw znika z ziemi, a na końcu z da
 
 [[street]]
 
-**Po zachodzie słońca.** Niebo nadal daje światło, głównie niebieskie. To niebieska godzina, która pojawia się także przed wschodem słońca. Głęboki niebieski ma [własną przyczynę](https://www.timeanddate.com/astronomy/blue-hour.html): ozon wysoko w powietrzu zabiera czerwone światło. Cienie nie mają już ostrych krawędzi. O żadnym z tutejszych zdjęć nie da się powiedzieć na pewno, że ją pokazuje.
+**Po zachodzie słońca.** Niebo nadal daje światło, głównie niebieskie. To niebieska godzina, która pojawia się także przed wschodem słońca. Głęboki niebieski ma [własną przyczynę](https://www.timeanddate.com/astronomy/blue-hour.html): ozon wysoko w powietrzu zabiera czerwone światło. Cienie nie mają już ostrych krawędzi. Następne zdjęcie może pokazywać niebieską godzinę.
+
+[[blue]]
 
 Potem światło szybko słabnie. Gdy słońce jest 6 stopni poniżej horyzontu, na ziemię pada około 130 razy mniej światła niż w chwili zachodu. We Lwowie pod koniec marca mijają do tego momentu 32 minuty, więc światła ubywa o połowę mniej więcej co 4 do 5 minut. Pod koniec czerwca trwa to 44 minuty. To nasze obliczenia na podstawie tej samej tabeli dla czystego nieba.
 
@@ -45,6 +47,10 @@ Chmury, do których słońce wciąż dociera od spodu, mogą oświetlać ulicę,
 **Noc.** Lampy są małe i bliskie, każda oświetla tylko swój kawałek, a ich kolory się różnią.
 
 [[lamps]]
+
+Lampy mogą też same być głównym motywem i wtedy dwa kolory światła mogą znaleźć się obok siebie.
+
+[[fair]]
 
 ## Co robią chmury
 

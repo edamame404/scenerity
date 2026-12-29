@@ -1,6 +1,8 @@
 ## Qué es la luz mixta
 
-Imagina que estás en una habitación al anochecer, con una lámpara encendida y algo de luz azul todavía en la ventana. Una hoja de papel te parece blanca en los dos sitios. En una foto puede salir naranja junto a la lámpara y azul junto a la ventana.
+Imagina que estás en una habitación al anochecer, con una lámpara encendida y algo de luz azul todavía en la ventana. Una hoja de papel te parece blanca en los dos sitios. En una foto puede salir naranja junto a la lámpara y azul junto a la ventana. Una persona iluminada por la lámpara puede salir en tonos cálidos mientras la ventana de detrás se ve fría.
+
+[[curtain]]
 
 El [balance de blancos](handbook:white-balance) le dice a la cámara qué color de luz debe tratar como blanco, y un solo ajuste vale para todo el encuadre. Cuando se juntan dos tipos de luz (luz mixta), al menos uno de ellos conserva un tinte.
 
@@ -10,7 +12,9 @@ El [balance de blancos](handbook:white-balance) le dice a la cámara qué color 
 
 **Ajustado para la lámpara.** Lo que ilumina la lámpara se ve de un blanco neutro. Lo que ilumina la ventana se vuelve azul.
 
-**Ajustado para la ventana.** La luz del día se ve neutra, y la lámpara brilla en amarillo o naranja.
+**Ajustado para la ventana.** La luz del día se ve neutra, y la lámpara brilla en amarillo o naranja. Al aire libre esto se puede ver cuando las lámparas están encendidas y el cielo todavía está claro.
+
+[[fountain]]
 
 **Ajustado entre las dos.** Quedan los dos tintes, cada uno más débil.
 

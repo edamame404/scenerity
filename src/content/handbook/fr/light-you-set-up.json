@@ -1,5 +1,5 @@
 {
-	"_source": "35e8d92a8efa",
+	"_source": "76bd20d1c9bc",
 	"title": "La lumière que vous installez vous-même",
 	"summary": "Une lampe, une fenêtre, un carton blanc ou une seconde lampe. Ce que deviennent les ombres et le fond quand vous les déplacez, ce qui pose souvent problème, et comment travailler sans danger avec des lampes chaudes.",
 	"figures.low.alt": "Une statue pâle de femme assise dans une niche, vue à travers une fenêtre aux barreaux sombres. Son ombre au fond de la niche monte bien plus haut que sa tête.",
@@ -8,6 +8,7 @@
 	"figures.jar.caption": "Le bocal projette son ombre vers la droite : la lumière principale venait donc de la gauche, hors du cadre. La limite de l’ombre est douce, et la photo est aussi floue à cet endroit. Sur une échelle de 0 (noir) à 100 (blanc), l’ombre a une luminosité médiane d’environ 28 et le mur à côté d’elle de 64.",
 	"figures.falloff.alt": "Une lampe de table tressée, allumée, à côté d’un vase rond d’herbes sèches, dans une pièce sombre. Deux cadres sont dessinés sur le rideau du fond, l’un près de la lampe et l’autre près du bord droit. Deux autres sont sur le vase, l’un du côté tourné vers la lampe et l’autre du côté opposé.",
 	"figures.falloff.caption": "La seule lampe visible. Sur une échelle de 0 (noir) à 100 (blanc), la luminosité médiane du rideau est d’environ 44 près de la lampe et de 16 près du bord droit. Sur le vase, elle est d’environ 20 du côté tourné vers la lampe et de 6 du côté opposé. La distance n’est qu’une des raisons : l’abat-jour cache une partie de la lumière, et l’autre côté du vase est tourné à l’opposé de la lampe.",
+	"figures.head.caption": "Une tête sculptée, avec une lampe ronde allumée devant la bouche. Le menton à côté de la lampe, le bord inférieur du nez et les parties situées juste sous les sourcils sont clairs : la lumière semble donc venir de la lampe, d’en bas. Le front et la tempe sont presque noirs.",
 	"figures.globe.alt": "Des briques de lait empilées sous une étagère en bois. Sur l’étagère, en haut à droite, brille une grosse lampe : un dôme en verre opalin sur un pied qui reflète comme un miroir. Un cadre est dessiné sur l’ombre qu’un sachet en papier noir projette sur le mur, à droite du sachet.",
 	"figures.globe.caption": "Tout le dôme de verre est lumineux. Pourtant, le sachet noir projette son ombre vers la droite, du côté de la lampe : la lumière la plus forte venait donc de la gauche, hors du cadre. Près de la lampe, le mur paraît plus jaune qu’à gauche.",
 	"figures.red.alt": "Une pièce rouge, floue, avec des formes pâles sous des housses sur un portant. En bas, le mur est d’un jaune lumineux, puis il passe plus haut à un rouge profond. Deux points sont dessinés sur le mur, l’un en bas dans la partie jaune, l’autre en haut dans le rouge.",

@@ -34,6 +34,10 @@ It says that a scan cannot show the one correct colour of a negative. The orange
 
 [[finish]]
 
+Two frames that lie side by side on one film can also end up as files with different brightness and colour.
+
+[[neighbours]]
+
 ## What it costs
 
 - **Time.** In the same tests one frame took the Plustek about 1.5 minutes at 3600 ppi, and over 9 at 7200 with dust removal. A film of 36 frames took the Epson about 2 hours, also with dust removal.

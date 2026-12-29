@@ -1,5 +1,5 @@
 {
-	"_source": "e8a6cd26bab0",
+	"_source": "44223263ac52",
 	"title": "Weißabgleich",
 	"summary": "Lampenlicht, Sonnenlicht und das Licht im Schatten haben unterschiedliche Farben. Der Weißabgleich sagt der Kamera, welches davon sie als weiß behandeln soll.",
 	"figures.house.steps.0.label": "Wie aufgezeichnet",
@@ -12,5 +12,10 @@
 	"figures.house.steps.2.alt": "Dasselbe Haus, kälter. Wand und Himmel sind blau, die Schornsteinaufsätze sind weiterhin orange.",
 	"figures.house.steps.2.note": "Weißabgleich bei 4000 K. Wand und Himmel werden blau. Die Schornsteinaufsätze bleiben orange.",
 	"figures.house.caption": "Eine RAW-Datei, dreimal entwickelt. Nur der Weißabgleich ist anders, und alle Farben verschieben sich gemeinsam, der Himmel ebenso wie die Wand. Hier wurden die programmeigenen Farben verwendet, ein JPEG aus der Kamera sähe also anders aus.",
+	"figures.cast.items.0.label": "Ein Shirt im Schatten",
+	"figures.cast.items.0.note": "Das Shirt ist deutlich blau. Das ist der Weißabgleich, den die Kamera gespeichert hat.",
+	"figures.cast.items.1.label": "Ein Tuch auf einem Tisch",
+	"figures.cast.items.1.note": "Das Tuch ist blassblau, und das Holz bleibt warm.",
+	"figures.cast.caption": "Zwei Fotos, auf denen heller Stoff blau aussieht. Das erste ist eine RAW-Datei, und auch das Programm, das sie entwickelt hat, hat einen Anteil an der Farbe. Das zweite ist der Scan eines Filmfotos. Sein Blau kann vom Schatten, vom Film oder vom Scan kommen, und das Tuch kann selbst leicht blau sein.",
 	"figures.lamp.caption": "Orange füllt dieses Foto. Das Bild allein verrät nicht, wie viel davon von der Glühlampe, den Lampenschirmen, der Decke oder der Verarbeitung des Fotos kommt."
 }

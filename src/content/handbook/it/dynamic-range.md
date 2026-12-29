@@ -24,7 +24,9 @@ La distanza tra la parte più scura e quella più chiara è la gamma dinamica. S
 
 **La modifica della foto.** I [cursori per le parti chiare e scure](handbook:tone-sliders) possono recuperare quello che il file contiene ancora. Un [file RAW](handbook:raw-and-jpeg) di solito ne contiene di più.
 
-Puoi anche lasciare scura una forma scura contro un cielo chiaro, e usare una sola esposizione.
+Puoi anche lasciare scura una forma scura contro un cielo chiaro, e usare una sola esposizione. Il muro qui sotto è diventato una forma di questo tipo.
+
+[[wall]]
 
 ## Che cosa costa
 

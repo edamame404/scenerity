@@ -8,6 +8,10 @@ Z bardzo bliska nos jest dużo bliżej aparatu niż uszy, więc na tle reszty tw
 
 Żeby wypełnić kadr z większej odległości, użyj zoomu albo przytnij zdjęcie. W artykule [Odległość i ogniskowa](handbook:distance-and-focal-length) są dwa badania twarzy fotografowanych z bliska i z daleka.
 
+Im większą część postaci obejmuje kadr, tym więcej otoczenia zwykle trafia na zdjęcie.
+
+[[bench]]
+
 ## Przy oknie
 
 Posadź tę osobę [bokiem do okna](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/). Bliższa oknu strona twarzy będzie jasna, a dalsza ciemniejsza.

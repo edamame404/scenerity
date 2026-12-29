@@ -10,6 +10,10 @@
 
 [博物館で撮影をしていた写真家](https://ganoksin.com/article/photographing-small-art-objects)は、レンズ用の小さな穴を開けた白い紙の後ろに隠れることを提案しています。ガラスの反射を減らすフィルター（偏光フィルター）は、[むき出しの金属には効きません](https://theasc.com/article/shot-craft-understanding-polarizing-filters/)。
 
+**釉薬のかかったカップや皿。** 釉薬（うわぐすり）は、ガラスのような薄い層です。カップの色が見え、その上に照明や窓の映り込みが重なります。照明やカメラを動かすと、この明るい部分がカップの上で移動します。
+
+[[cup]]
+
 ## 透明なガラス
 
 透明なガラスは、おもに輪郭で見えます。その輪郭がどう見えるかは、後ろに何があるかで決まる、と[露出計のメーカー](https://sekonic.com/classroom/whiteline-and-blackline-lighting/)は説明しています。

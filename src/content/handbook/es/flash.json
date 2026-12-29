@@ -1,7 +1,8 @@
 {
-	"_source": "3c2b94cf6e29",
+	"_source": "326c21259051",
 	"title": "Flash",
 	"summary": "Un flash es un destello de luz muy corto que sale de la cámara o de un lado de ella. Ilumina mucho las cosas cercanas y apenas llega a las lejanas.",
+	"figures.night.caption": "La cara y los brazos de la persona que está delante son muy claros. El poste de detrás es gris oscuro, el árbol y la valla son aún más oscuros, y gran parte del resto es casi negra. Parece un flash situado en la cámara, aunque eso no consta.",
 	"figures.reach.alt": "Flores de cerezo de color rosa pálido iluminadas con flash de noche. En la mitad izquierda hay tres recuadros dibujados: el más bajo, sobre flores claras de delante; el más alto, sobre flores más apagadas de detrás, y uno pequeño justo debajo de este, sobre un hueco negro.",
 	"figures.reach.caption": "Flores iluminadas con flash. En una escala de 0 (negro) a 100 (blanco), las flores del recuadro más bajo tienen una claridad central de alrededor de 88: la mitad del recuadro es más clara y la otra mitad, más oscura. Las flores del recuadro más alto, que parecen estar más atrás, tienen alrededor de 43, y el hueco de debajo, alrededor de 2. Las distancias no se conocen.",
 	"figures.power.steps.0.label": "Como se publicó",
@@ -16,5 +17,10 @@
 	"figures.power.caption": "Una imitación de la potencia del flash. Cambia por igual toda la imagen terminada, y eso se parece a un cambio de potencia solo porque aquí casi toda la luz parece venir del flash.",
 	"figures.daylight.items.0.label": "De día",
 	"figures.daylight.items.1.label": "Flash de noche",
-	"figures.daylight.caption": "Flores rosas en dos fotos. De día también está iluminada la pared que hay detrás de las ramas. De noche el flash ilumina las ramas, y los huecos entre ellas quedan negros."
+	"figures.daylight.caption": "Flores rosas en dos fotos. De día también está iluminada la pared que hay detrás de las ramas. De noche el flash ilumina las ramas, y los huecos entre ellas quedan negros.",
+	"figures.front.items.0.label": "Con luz frontal",
+	"figures.front.items.0.note": "Los extremos redondos de las hileras están iluminados, y también la barra que hay encima.",
+	"figures.front.items.1.label": "Con luz desde arriba",
+	"figures.front.items.1.note": "Las hileras son claras por arriba, y sus extremos redondos quedan oscuros.",
+	"figures.front.caption": "Un mismo expositor de dulces en dos fotos, con un encuadre algo distinto. En la primera, lo más probable es que un flash situado en la cámara añadiera luz frontal. Se deduce del aspecto y no consta. En la segunda, la luz parece venir sobre todo de las lámparas cálidas del propio expositor."
 }

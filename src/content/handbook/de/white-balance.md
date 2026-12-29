@@ -2,9 +2,13 @@
 
 Licht hat eine Farbe. Eine altmodische Glühlampe gibt oranges Licht, und offener Schatten an einem sonnigen Tag ist bläulich. Das fällt Ihnen selten auf, weil sich Ihre Augen anpassen und weißes Papier für Sie weiß bleibt.
 
-Einer Kamera muss man es sagen, oder sie muss raten. Der Weißabgleich legt fest, welches Licht als weiß gelten soll. Die Kamera verschiebt dann alle Farben so, dass Weißes und Graues in diesem Licht ohne Tönung erscheint. Bleibt eine Tönung übrig, nennt man sie Farbstich.
+Einer Kamera muss man es sagen, oder sie muss raten. Der Weißabgleich legt fest, welches Licht als weiß gelten soll. Die Kamera verschiebt dann alle Farben so, dass Weißes und Graues in diesem Licht ohne Tönung erscheint.
 
 [[house]]
+
+Bleibt eine Tönung übrig, nennt man sie Farbstich. Er fällt leicht an Dingen auf, die man weiß kennt, etwa an einem Shirt oder einer Tischdecke.
+
+[[cast]]
 
 ## Was sich ändert, wenn man ihn verändert
 

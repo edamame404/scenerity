@@ -32,7 +32,9 @@ Zwischen Häusern oder Hügeln verlässt die Sonne zuerst den Boden und zuletzt 
 
 [[street]]
 
-**Nach Sonnenuntergang.** Der Himmel gibt noch Licht, überwiegend blaues. Das ist die blaue Stunde, und vor Sonnenaufgang gibt es sie noch einmal. Das tiefe Blau hat [eine eigene Ursache](https://www.timeanddate.com/astronomy/blue-hour.html): Ozon hoch in der Luft nimmt rotes Licht heraus. Schatten haben jetzt keine scharfen Ränder. Von keinem Foto hier ist sicher, dass es sie zeigt.
+**Nach Sonnenuntergang.** Der Himmel gibt noch Licht, überwiegend blaues. Das ist die blaue Stunde, und vor Sonnenaufgang gibt es sie noch einmal. Das tiefe Blau hat [eine eigene Ursache](https://www.timeanddate.com/astronomy/blue-hour.html): Ozon hoch in der Luft nimmt rotes Licht heraus. Schatten haben jetzt keine scharfen Ränder. Das nächste Foto zeigt vielleicht die blaue Stunde.
+
+[[blue]]
 
 Danach schwindet das Licht schnell. Steht die Sonne 6 Grad unter dem Horizont, bekommt der Boden etwa 130-mal weniger Licht als bei Sonnenuntergang. In Lwiw dauert das Ende März 32 Minuten, das Licht halbiert sich also etwa alle 4 bis 5 Minuten. Ende Juni dauert es 44 Minuten. Das sind unsere Berechnungen nach derselben Tabelle für klaren Himmel.
 
@@ -45,6 +47,10 @@ Wolken, die die Sonne von unten noch erreicht, können eine Straße beleuchten, 
 **Nacht.** Lampen sind klein und nah, jede beleuchtet nur ihren eigenen Fleck, und ihre Farben unterscheiden sich.
 
 [[lamps]]
+
+Lampen können auch selbst das Motiv sein, und dann können zwei Lichtfarben nebeneinanderstehen.
+
+[[fair]]
 
 ## Was machen Wolken?
 

@@ -12,6 +12,8 @@ Muitas câmeras podem salvar dois arquivos de uma só foto, um RAW e um pronto.
 
 **Escolhas deixadas para depois.** Em um arquivo RAW, o [balanço de brancos](handbook:white-balance-in-editing), o [estilo de imagem](handbook:picture-styles) e a nitidez ainda podem ser escolhidos como se fosse a primeira vez. Em um JPEG, eles já estão misturados à imagem, e a edição parte daí. O foco, o borrão de movimento e a luz que chegou ao sensor já estão definidos nos dois.
 
+[[menu]]
+
 **Degraus entre o escuro e o claro.** Um JPEG costuma ter 256 degraus para cada cor (8 bits). Os arquivos RAW têm muitas vezes 4.096 ou 16.384 (12 ou 14 bits), e os arquivos HEIF de algumas câmeras têm 1.024 (10 bits). Sem edição, é difícil ver a diferença. Quando partes escuras são muito clareadas, os poucos degraus que há ali se afastam uns dos outros.
 
 [[two-files]]

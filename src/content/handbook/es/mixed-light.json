@@ -1,8 +1,10 @@
 {
-	"_source": "5c13b9060847",
+	"_source": "b75837f12145",
 	"title": "Varios tipos de luz a la vez",
 	"summary": "Una lámpara y una ventana en una misma foto tienen dos colores de luz. Un solo ajuste del balance de blancos puede ir bien para una de ellas o quedar en algún punto intermedio.",
+	"figures.curtain.caption": "La cara y la camiseta se ven cálidas, y la cortina de la ventana es blanca con un poco de azul. Lo que iluminó la cara está fuera del encuadre. Puede que la piel y la camiseta ya sean de color cálido, así que la foto no muestra cuánto de esa calidez se debe a la luz.",
 	"figures.door.caption": "Dos puntos de una misma puerta de armario clara. El de arriba, cerca de las tiras de luz del techo, es claramente más amarillo. El de abajo es casi gris, con un poco de verde. No se anotó qué lámparas estaban encendidas, y parte del amarillo puede ser luz reflejada por el techo de madera.",
+	"figures.fountain.caption": "El interior iluminado de la fuente es de un amarillo intenso. Las columnas de la izquierda son de un beige grisáceo pálido, y el cielo de arriba es casi blanco. Es un escaneo de una foto en película. La película no tiene ajuste de balance de blancos, y los colores dependen también de la película y del escaneo.",
 	"figures.choice.steps.0.label": "Como se publicó",
 	"figures.choice.steps.0.alt": "Una cocina con una encimera blanca y larga, dos jarrones blancos y tiras de luz en el techo. La parte de arriba de la puerta del armario alto de la izquierda es amarillenta, y la de abajo, más gris.",
 	"figures.choice.steps.0.note": "La parte de arriba de la puerta es amarillenta, y la encimera es casi neutra.",

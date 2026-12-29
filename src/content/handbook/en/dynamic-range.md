@@ -24,7 +24,9 @@ The distance between the darkest and the lightest part is the dynamic range. It 
 
 **Editing.** [Sliders for light and dark parts](handbook:tone-sliders) can bring back what the file still holds. A [RAW file](handbook:raw-and-jpeg) usually holds more.
 
-You can also let a dark shape against a bright sky stay dark, and use one exposure.
+You can also let a dark shape against a bright sky stay dark, and use one exposure. The wall below has turned into such a shape.
+
+[[wall]]
 
 ## What it costs
 

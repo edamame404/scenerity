@@ -32,7 +32,9 @@ Tra le case o tra le colline il sole lascia prima il terreno e per ultimi i tett
 
 [[street]]
 
-**Dopo il tramonto.** Il cielo dà ancora luce, soprattutto blu. È l’ora blu, che torna prima dell’alba. Il blu profondo ha [una causa propria](https://www.timeanddate.com/astronomy/blue-hour.html): l’ozono in alto nell’aria toglie la luce rossa. Le ombre ora non hanno bordi netti. Di nessuna foto qui si può dire con certezza che la mostri.
+**Dopo il tramonto.** Il cielo dà ancora luce, soprattutto blu. È l’ora blu, che torna prima dell’alba. Il blu profondo ha [una causa propria](https://www.timeanddate.com/astronomy/blue-hour.html): l’ozono in alto nell’aria toglie la luce rossa. Le ombre ora non hanno bordi netti. La prossima foto potrebbe mostrare l’ora blu.
+
+[[blue]]
 
 Poi la luce cala in fretta. Quando il sole è 6 gradi sotto l’orizzonte, il terreno riceve circa 130 volte meno luce che al tramonto. A Leopoli a fine marzo ci vogliono 32 minuti, quindi la luce si dimezza circa ogni 4 o 5 minuti. A fine giugno ci vogliono 44 minuti. Sono calcoli nostri, dalla stessa tabella per un cielo sereno.
 
@@ -45,6 +47,10 @@ Le nuvole che il sole raggiunge ancora da sotto possono illuminare una strada do
 **Notte.** Le luci artificiali sono piccole e vicine, ognuna illumina solo la sua zona, e i loro colori sono diversi.
 
 [[lamps]]
+
+Le lampade possono anche essere loro stesse il soggetto, e allora due colori di luce possono stare fianco a fianco.
+
+[[fair]]
 
 ## Che cosa fanno le nuvole
 

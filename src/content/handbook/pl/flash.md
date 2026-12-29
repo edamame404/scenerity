@@ -4,6 +4,10 @@ Zdjęcie z lampą błyskową dostaje dodatkowe światło na maleńki ułamek sek
 
 Jej światło szybko słabnie z odległością. Coś dwa razy dalej dostaje około jednej czwartej światła. Dlatego bliska twarz może być jasna, a pokój za nią ciemny.
 
+[[night]]
+
+Mniejsze różnice odległości też mogą być widoczne i wydaje się, że tak jest z kwiatami poniżej.
+
 [[reach]]
 
 ## Co się zmienia wraz z ustawieniami lampy
@@ -16,7 +20,9 @@ Jej światło szybko słabnie z odległością. Coś dwa razy dalej dostaje oko�
 
 [[daylight]]
 
-**Kierunek.** Lampa tuż obok obiektywu daje [światło od przodu](handbook:light-direction) i rzuca [twarde cienie](handbook:hard-and-soft-light) blisko za przedmiotami. Skierowana na białą ścianę lub sufit (błysk odbity) oświetla z większej powierzchni i cienie stają się bardziej miękkie.
+**Kierunek.** Lampa tuż obok obiektywu daje [światło od przodu](handbook:light-direction) i rzuca [twarde cienie](handbook:hard-and-soft-light) blisko za przedmiotami. Skierowana na białą ścianę lub sufit (błysk odbity) oświetla z większej powierzchni i cienie stają się bardziej miękkie. Światło od przodu dociera też do tych stron rzeczy, które lampy świecące z góry zostawiają ciemne.
+
+[[front]]
 
 **Moment błysku.** Przy dłuższym naświetlaniu lampa może błysnąć na początku (pierwsza kurtyna) albo tuż przed końcem (druga, czyli tylna kurtyna). Przy drugiej kurtynie smuga poruszającej się lampki ciągnie się za nią.
 

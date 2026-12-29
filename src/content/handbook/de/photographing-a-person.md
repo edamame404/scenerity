@@ -8,6 +8,10 @@ Aus großer Nähe ist die Nase der Kamera viel näher als die Ohren und wirkt de
 
 Um das Bild von weiter hinten zu füllen, zoomen Sie heran oder schneiden das Foto zu. Unter [Entfernung und Brennweite](handbook:distance-and-focal-length) stehen zwei Studien zu Gesichtern, die von nah und von fern aufgenommen wurden.
 
+Je mehr von der Person Sie zeigen, desto mehr von ihrer Umgebung kommt meist mit ins Bild.
+
+[[bench]]
+
 ## Neben einem Fenster
 
 Setzen Sie die Person so, dass sie [eine Seite dem Fenster zuwendet](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/). Die nahe Seite des Gesichts ist hell, die abgewandte dunkler.

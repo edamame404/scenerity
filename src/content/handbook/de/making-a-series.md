@@ -8,6 +8,10 @@ Die Arbeit hat drei Teile: planen, auswählen und ordnen. Es geht auch rückwär
 
 Eine Grenze hilft bei der Entscheidung, was dazugehört. Das kann eine Straße sein, eine Stunde, eine Farbe oder ein Objektiv. Auch ein Satz hilft: „Möwen und alte Steine in einer Stadt“. Notieren Sie beim Fotografieren, was noch fehlt, etwa eine weite Ansicht, eine nahe oder ein ruhiges Bild zwischen zwei unruhigen.
 
+Auch ein kleiner Ort kann ein paar Fotos zusammenhalten. Unten bleibt die Treppe, während sich Wasser, Entfernung und Blickwinkel ändern.
+
+[[steps]]
+
 ## Auswählen
 
 Schauen Sie alles klein und auf einmal an. Wer auf Film fotografiert, belichtet einen ganzen Film auf ein einziges Blatt, jedes Bild so klein wie sein Negativ (Kontaktabzug). Miniaturbilder auf dem Bildschirm oder billige kleine Abzüge leisten dasselbe.

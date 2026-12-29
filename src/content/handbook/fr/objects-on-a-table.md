@@ -10,6 +10,10 @@ Une cuillère brillante montre la pièce, la lampe et vous. Un carton blanc pos�
 
 [Un ancien photographe de musée](https://ganoksin.com/article/photographing-small-art-objects) suggère de se cacher derrière du papier blanc percé d’un petit trou pour l’objectif. Un filtre qui réduit les reflets sur le verre (filtre polarisant) [n’a pas d’effet sur le métal nu](https://theasc.com/article/shot-craft-understanding-polarizing-filters/).
 
+**Les tasses et assiettes en céramique émaillée.** L’émail est une fine couche qui ressemble à du verre. On voit la couleur de la tasse et, par-dessus, les reflets de la lampe ou de la fenêtre. Quand vous déplacez la lumière ou l’appareil, ces taches claires changent de place sur la tasse.
+
+[[cup]]
+
 ## Le verre transparent
 
 On voit le verre transparent surtout par ses bords. Leur aspect dépend de ce qui se trouve derrière, dit [un fabricant de posemètres](https://sekonic.com/classroom/whiteline-and-blackline-lighting/).

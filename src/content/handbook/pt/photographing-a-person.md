@@ -8,6 +8,10 @@ De muito perto, o nariz fica bem mais próximo da câmera do que as orelhas, por
 
 Para preencher o quadro ficando mais longe, use o zoom ou corte a foto. O artigo [Distância e distância focal](handbook:distance-and-focal-length) traz dois estudos sobre rostos fotografados de perto e de longe.
 
+Quanto mais da pessoa você inclui, mais do lugar em volta dela costuma entrar na foto.
+
+[[bench]]
+
 ## Ao lado de uma janela
 
 Peça à pessoa que se sente com [um lado voltado para a janela](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/). O lado do rosto que está perto dela fica claro, e o outro, mais escuro.

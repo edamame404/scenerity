@@ -1,7 +1,8 @@
 {
-	"_source": "fa5a56bde54c",
+	"_source": "bc036032eaa9",
 	"title": "Kelvin, matiz y ajuste de precisión",
 	"summary": "Dos escalas fijan el color del blanco: del azul al naranja y del verde al rosa. Un mismo paso en kelvin cambia mucho con números bajos y poco con números altos.",
+	"figures.candles.caption": "La pared y la mesa son naranjas cerca de las velas, y las llamas mismas son casi blancas. Es un escaneo de una foto en película. La intensidad del naranja depende también de la película, del escaneo y del color de la propia pared.",
 	"figures.directions.steps.0.label": "Como se publicó",
 	"figures.directions.steps.0.alt": "Una red verde y una cuerda roja contra un cielo gris y nublado.",
 	"figures.directions.steps.1.label": "Más cálida",

@@ -16,7 +16,7 @@ figures:
     before:
       image: day-in-bratislava/19-gravel-shadow
       label: { en: As published, uk: Як на сайті }
-      alt: { en: "The dark shadow of a branch spreads across grey gravel, black and white.", uk: "Темна тінь гілки розходиться по сірому гравію, чорно-біле фото." }
+      alt: { en: "The dark shadow of a rope net spreads across grey gravel, black and white.", uk: "Темна тінь мотузяної сітки розкинулася по сірому гравію, чорно-біле фото." }
     after:
       image: edit:blueprints-and-photograms/shadow-in-blue
       label: { en: Swapped and blue, uk: Навпаки і в синьому }

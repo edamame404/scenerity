@@ -1,5 +1,5 @@
 {
-	"_source": "304c4124322c",
+	"_source": "158c96567cd8",
 	"title": "Scansione dei negativi",
 	"summary": "Un laboratorio, uno scanner piano, uno scanner per pellicola o una fotocamera possono trasformare la pellicola in file. Il numero sulla scatola dello scanner promette più dettagli di quanti le prove ne abbiano trovati nel file.",
 	"figures.detail.items.0.label": "Un pezzo della foto",
@@ -15,5 +15,10 @@
 	"figures.finish.steps.2.label": "Più fredda",
 	"figures.finish.steps.2.alt": "Lo stesso arco, con la pietra più bianca e ombre più profonde sotto l’arco. Il cielo è di un azzurro più chiaro e leggermente più verde.",
 	"figures.finish.edit": "nel file pubblicato sono stati cambiati la chiarezza, il calore dei colori e il contrasto.",
-	"figures.finish.caption": "Una foto su pellicola negativa a colori. Le altre due versioni imitano decisioni diverse prese dopo una scansione. Per farle il negativo non è stato scansionato di nuovo."
+	"figures.finish.caption": "Una foto su pellicola negativa a colori. Le altre due versioni imitano decisioni diverse prese dopo una scansione. Per farle il negativo non è stato scansionato di nuovo.",
+	"figures.neighbours.items.0.label": "Un fotogramma",
+	"figures.neighbours.items.0.note": "Più chiaro. La maggior parte della parete è giallo-bruna.",
+	"figures.neighbours.items.1.label": "Il fotogramma accanto",
+	"figures.neighbours.items.1.note": "Più scuro. La maggior parte della parete è rosso-bruna, e le ombre sembrano bluastre.",
+	"figures.neighbours.caption": "Due fotogrammi vicini della stessa pellicola, con la stessa parete. La differenza può venire dall’esposizione, dalla scansione o da tutte e due."
 }

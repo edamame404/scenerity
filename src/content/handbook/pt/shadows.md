@@ -25,9 +25,11 @@ Quanto mais longe a coisa está da superfície, mais larga é a borda. Os númer
 
 [[gap]]
 
-**Como a coisa é vista do lado da luz.** Uma sombra é o contorno visto de onde está a luz. Uma mão pode projetar um pássaro, e uma xícara iluminada bem de cima projeta um disco.
+**Como a coisa é vista do lado da luz.** Uma sombra é o contorno visto de onde está a luz. Uma mão pode projetar um pássaro, e uma xícara iluminada bem de cima projeta um disco. Uma coluna em pé projeta uma faixa vertical em uma parede.
 
-**O que está fora da imagem.** Uma árvore, uma grade ou uma pessoa pode estar presente só como sombra.
+[[stripes]]
+
+**O que está fora da imagem.** Uma árvore, uma grade ou uma pessoa pode estar presente só como sombra. Dependendo de quanto da sombra está no quadro, ela pode ser tomada por coisas diferentes.
 
 [[outside]]
 
@@ -59,6 +61,10 @@ Outras coisas também dão cor a uma sombra. O que está por perto pode mandar p
 Persianas, grades, folhas e rendas põem um padrão sobre o que está atrás delas. Ele acompanha a forma de um rosto ou de um sofá e também pode escondê-la. Em 1916, [Paul Strand fotografou](https://collections.vam.ac.uk/item/O1458182/abstraction-porch-shadows-photograph-paul-strand) pouco mais que as sombras da grade de uma varanda sobre o que parece ser uma mesa tombada.
 
 Embaixo das árvores, as manchas de luz muitas vezes são redondas, embora os vãos entre as folhas não sejam. Cada vão pequeno funciona como o furo de uma [câmera pinhole](handbook:pinhole-camera), e [cada mancha é uma imagem do sol](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). Em uma superfície inclinada, ela vira uma oval. Durante um eclipse parcial, as manchas [viram meias-luas](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Um vão a 5 metros de altura dá uma mancha de cerca de 7 por 9 centímetros em chão plano, com o sol a 45 graus (cálculo nosso para um vão minúsculo). O sol avança a própria largura em cerca de dois minutos, e as manchas andam com ele.
+
+Vãos maiores, como os vidros de uma janela, conservam mais da própria forma quando a parede está perto.
+
+[[patterns]]
 
 ## Uma sombra no rosto, e a sua própria
 

@@ -1,7 +1,10 @@
 {
-	"_source": "1ec17fd5bf22",
+	"_source": "7aec366b1a3b",
 	"title": "Was scharf ist und was unscharf",
 	"summary": "Der Teil der Szene, der von nah bis fern scharf wirkt. Blende, Entfernung und Brennweite verändern ihn gemeinsam.",
+	"figures.cars.items.0.label": "In der Ferne scharf",
+	"figures.cars.items.1.label": "In der Nähe scharf",
+	"figures.cars.caption": "Zweimal fast dieselbe Ansicht. Auf dem ersten Foto sind das Schiff und die kleinen Wellen auf dem Meer klar, und die Spiegel der Autos haben weiche Kanten. Auf dem zweiten sind die Spiegel klar, und das Schiff ist eine verschwommene Form.",
 	"figures.chandeliers.steps.0.label": "Ganzes Foto",
 	"figures.chandeliers.steps.0.alt": "Eine Reihe von Kristallleuchtern, die sich ins Dunkel hineinzieht. Drei Kästen markieren Teile des ersten, des zweiten und der letzten Leuchter.",
 	"figures.chandeliers.steps.0.note": "Die Kästen zeigen, welche Teile in den nächsten drei Schritten vergrößert sind.",
@@ -16,6 +19,9 @@
 	"figures.chandeliers.steps.3.note": "Die Flecken sind runde Scheiben, und die Streben sind verschwunden.",
 	"figures.chandeliers.edit": "drei Teile wurden ausgeschnitten, alle im selben Maßstab. Nichts wurde weichgezeichnet oder geschärft.",
 	"figures.chandeliers.caption": "Jeder Leuchter weiter hinten ist unschärfer als der davor. In der kleinen Ansicht des ganzen Fotos kann der zweite noch recht klar aussehen.",
+	"figures.sides.items.0.label": "Dahinter unscharf",
+	"figures.sides.items.1.label": "Davor unscharf",
+	"figures.sides.caption": "Auf dem ersten Foto ist die Pflanze auf dem Becher klar, und die Karte im Buch dahinter ist verschwommen. Auf dem zweiten sind die kleinen Fliesen der Schornsteine klar, und die Lampen und Kabel davor sind unscharf.",
 	"figures.doll.caption": "Unschärfe vor dem Motiv. Das Eisengitter dicht vor der Kamera zerfließt zu blassen Formen, während die Puppe und der Altar dahinter ihre Einzelheiten behalten.",
 	"figures.ring.caption": "Zwei Ringe an einer Tür. Der rechte ist klar, der linke unscharf. Aus dem Foto allein geht nicht hervor, welche Blende oder Entfernung das bewirkt hat."
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "e8a6cd26bab0",
+	"_source": "44223263ac52",
 	"title": "Balance de blancos",
 	"summary": "La luz de una lámpara, la del sol y la de la sombra tienen colores distintos. El balance de blancos le dice a la cámara cuál debe tratar como blanca.",
 	"figures.house.steps.0.label": "Tal como se registró",
@@ -12,5 +12,10 @@
 	"figures.house.steps.2.alt": "La misma casa, más fría. La pared y el cielo son azules, y los remates de la chimenea siguen siendo naranjas.",
 	"figures.house.steps.2.note": "Balance de blancos a 4000 K. La pared y el cielo se vuelven azules. Los remates de la chimenea siguen naranjas.",
 	"figures.house.caption": "Un archivo RAW revelado tres veces. Solo cambia el balance de blancos, y todos los colores se desplazan juntos, tanto el del cielo como el de la pared. Aquí se usan los colores propios del programa, así que un JPEG de la cámara tendría otro aspecto.",
+	"figures.cast.items.0.label": "Una camiseta a la sombra",
+	"figures.cast.items.0.note": "La camiseta es claramente azul. Este es el balance de blancos que guardó la cámara.",
+	"figures.cast.items.1.label": "Un mantel en una mesa",
+	"figures.cast.items.1.note": "El mantel es azul pálido, y la madera sigue viéndose cálida.",
+	"figures.cast.caption": "Dos fotos en las que una tela clara se ve azul. La primera es un archivo RAW, y el programa que lo reveló también influye en el color. La segunda es un escaneo de una foto en película. Su azul puede venir de la sombra, de la película o del escaneo, y puede que el propio mantel sea algo azul.",
 	"figures.lamp.caption": "El naranja llena esta foto. La imagen por sí sola no dice qué parte viene de la bombilla, de las pantallas, del techo o de la forma en que se procesó la foto."
 }

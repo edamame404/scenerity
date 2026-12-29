@@ -12,6 +12,8 @@ Une photo n’a pas de profondeur propre. L’œil la déduit de signes comme ce
 
 **La taille.** De deux choses de même taille dans la réalité, celle qui est plus petite sur la photo paraît plus éloignée.
 
+[[lanterns]]
+
 **La texture.** Avec la distance, les tuiles, l’herbe ou les galets deviennent plus petits et plus serrés, jusqu’à se confondre (gradient de texture).
 
 [[roofs]]

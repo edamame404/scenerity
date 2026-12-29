@@ -1,8 +1,10 @@
 {
-	"_source": "5b244bb0e4e6",
+	"_source": "d0da06384fb5",
 	"title": "Filme e digital",
 	"summary": "A luz, a lente, a abertura e o tempo funcionam do mesmo jeito nos dois. A diferença começa onde a imagem fica guardada.",
-	"figures.trees.items.0.label": "Filme",
-	"figures.trees.items.1.label": "Digital",
-	"figures.trees.caption": "Jacarandás em filme e uma palmeira em digital, do mesmo álbum. O lugar, a luz e a lente são diferentes, então o par não compara os dois materiais. As cores também dependem de como o filme foi digitalizado e de como o arquivo foi processado."
+	"figures.table.items.0.label": "Filme",
+	"figures.table.items.0.note": "A parte de cima da toalha está quase totalmente branca. O canto inferior esquerdo está perto do preto.",
+	"figures.table.items.1.label": "Digital",
+	"figures.table.items.1.note": "Em cima, a mesma toalha é de um cinza-claro azulado, e dá para ver as dobras dela.",
+	"figures.table.caption": "Uma mesa com as mesmas quatro pessoas, em filme e em arquivo digital. O momento e o enquadramento também são diferentes, e não há registro de qual câmera fez o arquivo digital. A foto em filme foi digitalizada, por isso a luminosidade e as cores dela dependem também da digitalização."
 }

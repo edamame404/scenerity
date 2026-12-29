@@ -25,9 +25,11 @@ Je weiter das Ding von der Fläche entfernt ist, desto breiter ist der Rand. Zah
 
 [[gap]]
 
-**Wie das Ding von der Lichtseite aussieht.** Ein Schatten ist der Umriss, den man von der Lichtquelle aus sähe. Eine Hand kann einen Vogel werfen, und eine Tasse, die senkrecht von oben beleuchtet wird, wirft eine runde Scheibe.
+**Wie das Ding von der Lichtseite aussieht.** Ein Schatten ist der Umriss, den man von der Lichtquelle aus sähe. Eine Hand kann einen Vogel werfen, und eine Tasse, die senkrecht von oben beleuchtet wird, wirft eine runde Scheibe. Eine senkrechte Säule wirft einen senkrechten Streifen auf eine Wand.
 
-**Was außerhalb des Bildes ist.** Ein Baum, ein Geländer oder ein Mensch kann nur als Schatten anwesend sein.
+[[stripes]]
+
+**Was außerhalb des Bildes ist.** Ein Baum, ein Geländer oder ein Mensch kann nur als Schatten anwesend sein. Wofür man ihn halten kann, hängt davon ab, wie viel vom Schatten im Bild ist.
 
 [[outside]]
 
@@ -59,6 +61,10 @@ Auch anderes färbt einen Schatten. Was in der Nähe steht, kann [Licht in seine
 Jalousien, Geländer, Blätter und Spitze legen ein Muster über alles, was dahinter liegt. Es folgt der Form eines Gesichts oder eines Sofas und kann sie auch verbergen. 1916 [fotografierte Paul Strand](https://collections.vam.ac.uk/item/O1458182/abstraction-porch-shadows-photograph-paul-strand) kaum mehr als die Schatten eines Verandageländers auf etwas, das wie ein gekippter Tisch aussieht.
 
 Unter Bäumen sind die Lichtflecken oft rund, obwohl die Lücken zwischen den Blättern es nicht sind. Jede kleine Lücke wirkt wie das Loch einer [Lochkamera](handbook:pinhole-camera), und [jeder Fleck ist ein Bild der Sonne](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). Auf einer schrägen Fläche wird er zum Oval. Bei einer teilweisen Sonnenfinsternis [werden die Flecken zu Sicheln](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Eine Lücke in 5 Metern Höhe ergibt bei einer Sonnenhöhe von 45 Grad auf ebenem Boden einen Fleck von etwa 7 mal 9 Zentimetern (unsere Berechnung für eine winzige Lücke). In etwa zwei Minuten wandert die Sonne um ihre eigene Breite weiter, und die Flecken wandern mit.
+
+Größere Öffnungen, etwa Fensterscheiben, behalten mehr von ihrer eigenen Form, wenn die Wand nah ist.
+
+[[patterns]]
 
 ## Ein Schatten auf dem Gesicht und Ihr eigener
 

@@ -4,9 +4,11 @@ Analoge und digitale Fotografie beginnen auf dieselbe Weise. Licht fällt eine b
 
 Auch die Zahlen sollen zusammenpassen. Die internationale Norm für digitales ISO wurde so geschrieben, dass sie zum Film passt: Dieselbe Zahl soll zu ungefähr denselben Einstellungen führen. Eine genaue Übereinstimmung, heißt es darin auch, ist nicht möglich.
 
-[[trees]]
-
 ## Wo unterscheiden sie sich?
+
+Die beiden Fotos unten zeigen denselben Tisch, einmal auf Film und einmal digital. Das weiße Tuch und die dunklen Stellen sehen darauf verschieden aus. Zwei Bilder können nicht zeigen, wie viel davon vom Film selbst kommt.
+
+[[table]]
 
 **Was das Licht hinterlässt.** Im Film verändert es winzige Kristalle, und ein chemisches Bad macht die Veränderung sichtbar. Diesen Schritt erklärt [Wie Film funktioniert](handbook:how-film-works). In einer Digitalkamera misst ein Chip (Sensor) das Licht an Millionen von Punkten, und die Kamera schreibt die Ergebnisse als Zahlen auf.
 

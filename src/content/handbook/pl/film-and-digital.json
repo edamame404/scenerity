@@ -1,8 +1,10 @@
 {
-	"_source": "5b244bb0e4e6",
+	"_source": "d0da06384fb5",
 	"title": "Klisza i cyfra",
 	"summary": "Światło, obiektyw, przysłona i czas działają w obu tak samo. Różnica zaczyna się tam, gdzie zapisuje się obraz.",
-	"figures.trees.items.0.label": "Klisza",
-	"figures.trees.items.1.label": "Cyfra",
-	"figures.trees.caption": "Jakarandy na kliszy i palma na zdjęciu cyfrowym, z jednego albumu. Miejsce, światło i obiektyw są różne, więc ta para nie porównuje obu materiałów. Kolory zależą też od tego, jak zeskanowano kliszę i jak obrobiono plik."
+	"figures.table.items.0.label": "Klisza",
+	"figures.table.items.0.note": "Górna część obrusa jest prawie czysto biała. Lewy dolny róg jest bliski czerni.",
+	"figures.table.items.1.label": "Cyfra",
+	"figures.table.items.1.note": "Ten sam obrus jest u góry jasnoszary z niebieskawym odcieniem i widać jego fałdy.",
+	"figures.table.caption": "Jeden stół i te same cztery osoby, na kliszy i w pliku cyfrowym. Różnią się też chwila i ustawienie kadru. Nie zapisano, jakim aparatem zrobiono plik cyfrowy. Zdjęcie z kliszy to skan, więc jego jasność i kolory zależą także od skanowania."
 }

@@ -1,7 +1,12 @@
 {
-	"_source": "7a2390ce93e3",
+	"_source": "39c024b1d3f3",
 	"title": "Fotografowanie człowieka",
 	"summary": "Portret zmienia się w zależności od tego, jak daleko stoisz, gdzie jest okno i co mówisz. Przy grupie dochodzi pytanie, kto gdzie stoi.",
+	"figures.bench.items.0.label": "Od pasa w górę",
+	"figures.bench.items.0.note": "Głowa zajmuje około połowy szerokości. Za nią widać rozmyte krzewy i blade niebo.",
+	"figures.bench.items.1.label": "Prawie cała postać",
+	"figures.bench.items.1.note": "Głowa zajmuje około jednej siódmej szerokości. W kadrze są ławka, żywopłot i doniczka z kwiatami.",
+	"figures.bench.caption": "Ta sama osoba na ławce na dwóch zdjęciach. Na pierwszym twarz jest duża. Na drugim widać też pozę, dłoń na ławce i część ogrodu.",
 	"figures.window.alt": "Dwie kobiety przy drewnianym kuchennym stole. Przy lewej krawędzi jest jasny otwór. Strona każdej twarzy zwrócona w jego kierunku jest jaśniejsza, a kuchnia za nimi jest w półmroku.",
 	"figures.window.caption": "Światło zdaje się padać z jasnego otworu przy lewej krawędzi. Twarz bliższej kobiety jest z tej strony jasna, a dalszy policzek ciemniejszy. W kadrze nie widać białego kartonu ani drugiej lampy.",
 	"figures.group.items.0.label": "Dalej",

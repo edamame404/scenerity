@@ -13,6 +13,12 @@ figures:
     caption:
       en: The drawn line follows the inner edge of a dark arch. The view inside it takes about three quarters of the photo, and the top of the mast almost touches the stone.
       uk: Проведена лінія йде внутрішнім краєм темної арки. Вигляд усередині займає близько трьох чвертей фото, а верхівка щогли майже торкається каменю.
+  desk:
+    kind: photo
+    image: shot:desk-through-a-door
+    caption:
+      en: The blurred door and door frame leave a strip about half as wide as the photo. The door covers the left end of the desk, and the rest of the room stays hidden.
+      uk: Розмиті двері й одвірок лишають смугу завширшки близько половини фото. Двері закривають лівий край стола, а решти кімнати не видно.
   forest:
     kind: pair
     items:
@@ -38,6 +44,16 @@ figures:
     caption:
       en: The lines follow two arches, one behind the other. The near one is in front of the lantern, and the far one opens onto the bright courtyard behind it.
       uk: Лінії йдуть за двома арками, одна за одною. Ближня розташована перед ліхтарем, а дальша відкриває світлий двір за ним.
+  archway:
+    kind: photo
+    image: shot:figure-in-an-archway
+    draw:
+      - path: [[0.183, 0.59], [0.194, 0.57], [0.224, 0.522], [0.257, 0.492], [0.298, 0.468], [0.358, 0.443], [0.418, 0.43], [0.477, 0.426], [0.507, 0.425], [0.567, 0.432], [0.626, 0.443], [0.671, 0.458], [0.716, 0.477], [0.746, 0.495], [0.776, 0.522], [0.805, 0.56], [0.82, 0.585]]
+      - path: [[0.298, 0.59], [0.301, 0.56], [0.309, 0.535], [0.324, 0.517], [0.347, 0.502], [0.38, 0.491], [0.433, 0.484], [0.485, 0.481], [0.522, 0.484], [0.567, 0.495], [0.604, 0.51], [0.63, 0.527], [0.647, 0.542]]
+    alt: { en: "Black and white. A narrow street leads under a house, and a dark figure stands in the passage. One line follows the near stone arch, another the far end of the passage, which opens onto a bright street.", uk: "Чорно-біле фото. Вузька вулиця проходить під будинком, у проході стоїть темна постать. Одна лінія йде за ближньою кам’яною аркою, друга за дальнім кінцем проходу, що виходить на світлу вулицю." }
+    caption:
+      en: The lines follow the near and the far edge of the passage. The dark head and shoulders are seen against the bright street beyond.
+      uk: Лінії йдуть за ближнім і дальнім краями проходу. Темну голову й плечі видно на тлі світлої вулиці позаду.
   focus:
     kind: pair
     items:

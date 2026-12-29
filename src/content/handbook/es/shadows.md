@@ -25,9 +25,11 @@ Cuanto más lejos está la cosa de la superficie, más ancho es el borde. Las ci
 
 [[gap]]
 
-**Cómo es la cosa vista desde el lado de la luz.** Una sombra es el contorno que se ve desde donde está la luz. Una mano puede proyectar un pájaro, y una taza iluminada justo desde arriba proyecta un disco redondo.
+**Cómo es la cosa vista desde el lado de la luz.** Una sombra es el contorno que se ve desde donde está la luz. Una mano puede proyectar un pájaro, y una taza iluminada justo desde arriba proyecta un disco redondo. Una columna vertical proyecta una franja vertical en una pared.
 
-**Qué hay fuera de la imagen.** Un árbol, una barandilla o una persona pueden estar presentes solo como sombra.
+[[stripes]]
+
+**Qué hay fuera de la imagen.** Un árbol, una barandilla o una persona pueden estar presentes solo como sombra. Según cuánta sombra entre en el encuadre, se puede tomar por una cosa o por otra.
 
 [[outside]]
 
@@ -59,6 +61,10 @@ Hay más cosas que dan color a una sombra. Lo que está cerca puede mandarle [lu
 Las persianas, las barandillas, las hojas y los encajes ponen un dibujo sobre lo que tienen detrás. El dibujo sigue la forma de una cara o de un sofá, y también puede ocultarla. En 1916, [Paul Strand fotografió](https://collections.vam.ac.uk/item/O1458182/abstraction-porch-shadows-photograph-paul-strand) poco más que las sombras de las barandillas de un porche sobre lo que parece una mesa volcada.
 
 Bajo los árboles, las manchas de luz son a menudo redondas, aunque los huecos entre las hojas no lo sean. Cada hueco pequeño funciona como el agujero de una [cámara estenopeica](handbook:pinhole-camera), y [cada mancha es una imagen del sol](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). En una superficie inclinada se convierte en un óvalo. Durante un eclipse parcial, las manchas [se vuelven medias lunas](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Un hueco a 5 metros de altura da, en un suelo llano y con el sol a 45 grados, una mancha de unos 7 por 9 centímetros (cálculo nuestro para un hueco diminuto). El sol avanza su propio ancho en unos dos minutos, y las manchas se mueven con él.
+
+Las aberturas más grandes, como los cristales de una ventana, conservan más de su propia forma cuando la pared está cerca.
+
+[[patterns]]
 
 ## Una sombra sobre una cara, y la tuya
 

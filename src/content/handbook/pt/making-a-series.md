@@ -8,6 +8,10 @@ O trabalho tem três partes: planejar, escolher e ordenar. Elas também podem an
 
 Um limite ajuda a decidir o que faz parte. Pode ser uma rua, uma hora, uma cor ou uma lente. Uma frase ajuda: “gaivotas e pedras antigas em uma cidade”. Enquanto fotografa, anote o que ainda falta, como uma vista ampla, uma próxima ou uma imagem calma entre duas agitadas.
 
+Um lugar pequeno também pode unir algumas fotos. Abaixo, os degraus são sempre os mesmos, enquanto a água, a distância e o ângulo mudam.
+
+[[steps]]
+
 ## Escolher
 
 Olhe para tudo em tamanho pequeno e de uma vez. Quem fotografa com filme imprime um rolo inteiro em uma folha, cada imagem do tamanho do negativo (folha de contato). Miniaturas na tela ou impressões pequenas e baratas fazem o mesmo trabalho.

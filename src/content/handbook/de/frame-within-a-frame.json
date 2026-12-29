@@ -2,6 +2,7 @@
 	"title": "Rahmen im Bild",
 	"summary": "Ein Fenster, ein Bogen oder Äste umgeben das Motiv innerhalb des Fotos. Das verdeckt einen Teil der Szene und fügt eine nahe Ebene hinzu.",
 	"figures.tower.caption": "Die eingezeichnete Linie folgt der Innenkante eines dunklen Bogens. Die Ansicht darin nimmt etwa drei Viertel des Fotos ein, und die Spitze des Masts berührt fast den Stein.",
+	"figures.desk.caption": "Die unscharfe Tür und der Türrahmen lassen einen Streifen frei, der etwa halb so breit ist wie das Foto. Die Tür verdeckt das linke Ende des Schreibtischs, und der Rest des Zimmers bleibt verborgen.",
 	"figures.forest.items.0.label": "Wie veröffentlicht",
 	"figures.forest.items.0.alt": "Ein Wald, ein Hang und ein weißes Haus, gesehen durch eine grobe Öffnung in einer Steinmauer. Die unscharfen Steine umgeben die Ansicht auf allen vier Seiten.",
 	"figures.forest.items.0.note": "Die Mauer zeigt, wo die Kamera stand.",
@@ -11,6 +12,8 @@
 	"figures.forest.edit": "die zweite Fassung ist auf die Ansicht innerhalb der Öffnung zugeschnitten.",
 	"figures.forest.caption": "Derselbe Wald mit seinem steinernen Rahmen und ohne ihn. Nichts in der zweiten Fassung verrät, dass da eine Mauer war.",
 	"figures.lantern.caption": "Die Linien folgen zwei Bögen, einer hinter dem anderen. Der nahe liegt vor der Laterne, der ferne öffnet sich zum hellen Hof dahinter.",
+	"figures.archway.alt": "Schwarz-weiß. Eine schmale Straße führt unter einem Haus hindurch, und im Durchgang steht eine dunkle Gestalt. Eine Linie folgt dem nahen Steinbogen, eine andere dem fernen Ende des Durchgangs, der sich zu einer hellen Straße öffnet.",
+	"figures.archway.caption": "Die Linien folgen dem nahen und dem fernen Rand des Durchgangs. Der dunkle Kopf und die Schultern sind vor der hellen Straße dahinter zu sehen.",
 	"figures.focus.items.0.label": "Scharfer Rahmen",
 	"figures.focus.items.0.alt": "Ein Fenster aus Stein, an dem jeder Riss zu sehen ist. Dahinter ein blasser Himmel, ein blaues Meer und ein kleines, weiches weißes Boot neben dem mittleren Pfosten.",
 	"figures.focus.items.0.note": "Die Risse im Stein sind deutlich, das Boot ist weich.",
@@ -18,5 +21,5 @@
 	"figures.focus.items.1.alt": "Zwei Kinder auf Felsen am Wasser, gesehen zwischen zwei Steinblöcken, die so unscharf sind, dass sie zu hellen und braunen Flecken werden. Gelbe Unschärfe schließt die Ansicht unten ab, oben ist sie offen.",
 	"figures.focus.items.1.note": "Die Steine sind Farbflecken auf drei Seiten, oben ist es offen.",
 	"figures.focus.caption": "Zwei Fotos, an Stein vorbei aufgenommen. Beim ersten liegt der Fokus auf dem Rahmen, beim zweiten auf dem, was dahinter liegt.",
-	"_source": "482cf3cf4e4b"
+	"_source": "46a557bccd92"
 }

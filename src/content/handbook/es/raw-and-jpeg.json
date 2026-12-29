@@ -1,7 +1,12 @@
 {
-	"_source": "84c589e04184",
+	"_source": "6ddefcb3a78c",
 	"title": "RAW, JPEG y HEIF",
 	"summary": "Un archivo RAW conserva más datos y hay que revelarlo. Un JPEG está listo enseguida y deja menos margen para los cambios.",
+	"figures.menu.before.label": "JPEG de la cámara",
+	"figures.menu.before.alt": "Una persona con una camiseta clara lee la carta en un restaurante en penumbra. La pared es de un marrón rojizo y la camiseta, de color crema.",
+	"figures.menu.after.label": "RAW revelado",
+	"figures.menu.after.alt": "El archivo RAW de la misma foto. La pared es de un marrón amarillento, las partes claras de la camiseta se acercan más al blanco y el rojo de la carta es más intenso.",
+	"figures.menu.caption": "Una toma, dos archivos. La pared es de un marrón rojizo en el JPEG de la cámara y de un marrón amarillento en el archivo RAW, que un programa reveló sin ningún cambio hecho a mano. Las dos imágenes no coinciden del todo al superponerlas, y las fotos no permiten saber qué colores se acercaban más a los del local.",
 	"figures.two-files.steps.0.label": "JPEG de la cámara",
 	"figures.two-files.steps.0.alt": "Una villa iluminada por el sol junto a un lago, bajo nubes grises y densas. Los colores son apagados y cálidos, y el césped, el camino y el árbol de la izquierda son casi negros.",
 	"figures.two-files.steps.1.label": "JPEG aclarado",

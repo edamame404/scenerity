@@ -67,6 +67,10 @@ Una silueta necesita un fondo mucho más luminoso que la cosa que tiene delante.
 - Enfoca el borde de la cosa, donde la diferencia es grande.
 - Busca los ajustes que aclaran las sombras por su cuenta, porque trabajan en contra de la forma oscura. En las cámaras Nikon es D-Lighting activo.
 
+Un cielo nublado también puede ser lo bastante luminoso para esto.
+
+[[outline]]
+
 ## Un borde luminoso, paso a paso
 
 - Pon la luz detrás de la cosa y un poco hacia un lado o hacia arriba, fuera del encuadre.
@@ -75,11 +79,15 @@ Una silueta necesita un fondo mucho más luminoso que la cosa que tiene delante.
 - Decide lo claro que debe quedar el lado que mira hacia ti. Si ajustas para ese lado, el borde puede quedar blanco. Si ajustas para el borde, el resto se oscurece.
 - Si el sol entra en el objetivo, un árbol o un edificio pueden taparlo. Mirar al sol a través de un objetivo es peligroso ([cómo cuidar los ojos](handbook:time-of-day)).
 
-Ninguna foto de este artículo muestra un borde luminoso limpio alrededor de una cosa maciza.
+Ninguna foto de este artículo muestra un borde luminoso limpio que rodee por completo una cosa maciza. En la siguiente, el borde aparece solo en algunos sitios, sobre todo en el pelo.
+
+[[rim]]
 
 ## La luz en una cara
 
-Los fotógrafos de retrato tienen nombres para el sitio donde se pone la lámpara principal. De frente y un poco más alta, da una sombra pequeña bajo la nariz (mariposa). Entre unos 25 y 50 grados hacia un lado, la sombra de la nariz cae en la mejilla (loop, «bucle»). Más hacia el lado, la sombra de la nariz se une con la de la mejilla más alejada y deja en ella un triángulo de luz (Rembrandt). A 90 grados queda iluminada la mitad de la cara (luz partida o split). Los ángulos vienen de la práctica de la enseñanza y varían un poco de un profesor a otro. Ninguna foto de este artículo muestra estos esquemas.
+Los fotógrafos de retrato tienen nombres para el sitio donde se pone la lámpara principal. De frente y un poco más alta, da una sombra pequeña bajo la nariz (mariposa). Entre unos 25 y 50 grados hacia un lado, la sombra de la nariz cae en la mejilla (loop, «bucle»). Más hacia el lado, la sombra de la nariz se une con la de la mejilla más alejada y deja en ella un triángulo de luz (Rembrandt). A 90 grados queda iluminada la mitad de la cara (luz partida o split). Los ángulos vienen de la práctica de la enseñanza y varían un poco de un profesor a otro. No es seguro que alguna foto de este artículo muestre uno de estos esquemas. La siguiente se acerca al último de ellos, pero el ángulo no se midió.
+
+[[face]]
 
 **La luz en los ojos.** Los ojos son lisos y húmedos, así que reflejan las lámparas, las ventanas y el cielo como pequeños puntos brillantes (en inglés, catchlights). [El sol de un mediodía despejado da un punto diminuto](https://digital-photography-school.com/catchlights-in-portraiture/), y un cielo nublado o una ventana grande y cercana, una mancha grande y más tenue. En una foto ya hecha, los puntos pueden dar una idea de dónde estaba la luz, lo grande que era y cuántas luces había. Cuando una persona se gira hacia la luz o levanta la barbilla, los puntos se mueven o desaparecen.
 

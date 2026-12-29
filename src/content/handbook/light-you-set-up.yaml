@@ -28,6 +28,12 @@ figures:
     caption:
       en: "The only lamp in view. On a scale from 0 (black) to 100 (white), the curtain has a middle lightness of about 44 near the lamp and 16 near the right edge. On the vase it is about 20 on the side facing the lamp and 6 on the far side. Distance is only one of the reasons: the shade covers part of the light, and the far side of the vase faces away from the lamp."
       uk: "Єдина лампа, яку видно в кадрі. На шкалі від 0 (чорне) до 100 (біле) завіса має серединну світлість близько 44 біля лампи і 16 біля правого краю. На вазі це близько 20 з боку лампи і 6 з дальшого. Відстань лише одна з причин: абажур затуляє частину світла, а дальший бік вази відвернутий від лампи."
+  head:
+    kind: photo
+    image: shot:sculpted-head-and-round-lamp
+    caption:
+      en: "A sculpted head with a glowing round lamp at its mouth. The chin beside the lamp, the lower edge of the nose and the parts just under the brows are bright, so the light seems to come from the lamp, from below. The forehead and the temple are nearly black."
+      uk: "Скульптурна голова, біля рота якої світиться кругла лампа. Підборіддя біля лампи, нижній край носа й місця одразу під бровами світлі, тож світло, здається, йде від лампи, знизу. Чоло й скроня майже чорні."
   globe:
     kind: photo
     image: malaga/02-oat-milk

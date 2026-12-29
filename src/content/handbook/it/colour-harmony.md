@@ -9,7 +9,9 @@ Piega un arcobaleno ad anello, con il viola che ne unisce le due estremità, e h
 
 [[close]]
 
-Di ruote ce n’è più di una. Su quella dei pittori il rosso sta di fronte al verde, il blu all’arancione e il giallo al viola. Su quella degli schermi il rosso sta di fronte al ciano, il verde al magenta e il blu al giallo.
+Di ruote ce n’è più di una. Su quella dei pittori il rosso sta di fronte al verde, il blu all’arancione e il giallo al viola. Su quella degli schermi il rosso sta di fronte al ciano, il verde al magenta e il blu al giallo. Il giubbotto e l’armadio della prossima foto si avvicinano a quest’ultima coppia.
+
+[[opposite]]
 
 [[three]]
 

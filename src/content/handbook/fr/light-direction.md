@@ -67,6 +67,10 @@ Une silhouette demande un fond beaucoup plus lumineux que la chose placée devan
 - Faites la mise au point sur le bord de la chose, là où l’écart de luminosité est grand.
 - Cherchez les réglages qui éclaircissent les ombres d’eux-mêmes, car ils agissent contre la forme sombre. Sur les appareils Nikon, c’est le D-Lighting actif.
 
+Un ciel nuageux peut être assez lumineux pour cela aussi.
+
+[[outline]]
+
 ## Un bord lumineux, étape par étape
 
 - Placez la lumière derrière la chose, un peu sur le côté ou au-dessus, hors du cadre.
@@ -75,11 +79,15 @@ Une silhouette demande un fond beaucoup plus lumineux que la chose placée devan
 - Décidez à quel point le côté tourné vers vous doit être clair. Si vous réglez pour ce côté, le bord peut devenir blanc. Si vous réglez pour le bord, le reste devient sombre.
 - Si le soleil donne dans l’objectif, un arbre ou un bâtiment peut le cacher. Regarder le soleil à travers un objectif est dangereux ([protéger ses yeux du soleil](handbook:time-of-day)).
 
-Aucune photo ne montre ici un bord lumineux bien net autour d’une chose opaque.
+Aucune photo ne montre ici un bord lumineux bien net tout autour d’une chose opaque. Sur la suivante, le bord n’apparaît que par endroits, surtout sur les cheveux.
+
+[[rim]]
 
 ## La lumière sur un visage
 
-Les photographes de portrait ont des noms pour la place de la lampe principale. Droit devant et un peu plus haut, elle donne une petite ombre sous le nez (papillon). À environ 25 à 50 degrés sur un côté, elle met l’ombre du nez sur la joue (loop, « boucle » en français). Si la lampe est encore plus sur le côté, l’ombre du nez rejoint celle de la joue la plus éloignée et y laisse un triangle de lumière (éclairage Rembrandt). À 90 degrés, une moitié du visage est éclairée (split, « partagé » en français). Ces angles viennent de l’enseignement et varient un peu d’un professeur à l’autre. Aucune photo ne montre ici ces éclairages.
+Les photographes de portrait ont des noms pour la place de la lampe principale. Droit devant et un peu plus haut, elle donne une petite ombre sous le nez (papillon). À environ 25 à 50 degrés sur un côté, elle met l’ombre du nez sur la joue (loop, « boucle » en français). Si la lampe est encore plus sur le côté, l’ombre du nez rejoint celle de la joue la plus éloignée et y laisse un triangle de lumière (éclairage Rembrandt). À 90 degrés, une moitié du visage est éclairée (split, « partagé » en français). Ces angles viennent de l’enseignement et varient un peu d’un professeur à l’autre. Aucune photo ne montre ici l’un de ces éclairages avec certitude. La suivante est proche du dernier, mais l’angle n’a pas été mesuré.
+
+[[face]]
 
 **La lumière dans les yeux.** Les yeux sont lisses et humides : ils reflètent les lampes, les fenêtres et le ciel en petits points brillants (catchlights). [Le soleil de midi par temps clair donne un point minuscule](https://digital-photography-school.com/catchlights-in-portraiture/), un ciel nuageux ou une grande fenêtre proche une tache plus grande et moins vive. Sur une photo terminée, ces points peuvent donner une idée de la place de la lumière, de sa taille et du nombre de sources. Quand une personne se tourne vers la lumière ou lève le menton, les points se déplacent ou disparaissent.
 

@@ -34,6 +34,10 @@ Dice anche che una scansione non può mostrare l’unico colore giusto di un neg
 
 [[finish]]
 
+Anche due fotogrammi che stanno uno accanto all’altro sulla stessa pellicola possono diventare file con luminosità e colore diversi.
+
+[[neighbours]]
+
 ## Che cosa costa
 
 - **Tempo.** Nelle stesse prove il Plustek ha impiegato per un fotogramma circa 1,5 minuti a 3600 ppi, e più di 9 a 7200 con la rimozione della polvere. Per un rullino di 36 fotogrammi l’Epson ha impiegato circa 2 ore, sempre con la rimozione della polvere.

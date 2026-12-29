@@ -16,6 +16,10 @@ Różnica bierze się z tego, jak duże wydaje się źródło światła z miejsc
 
 [[edges]]
 
+Na jednym zdjęciu wyraźna krawędź i bardziej miękka mogą znaleźć się obok siebie.
+
+[[glass]]
+
 Słowa „twarde” i „miękkie” nic nie mówią o tym, jak silne jest światło. Mała latarka może dawać światło słabe i twarde, a jasne, zachmurzone niebo daje silne i miękkie.
 
 Nie mówią też, jak ciemny jest cień. To zależy od światła, które dociera z innych stron. W czarnym albo bardzo dużym studiu [cienie pozostają czarne](https://broncolor.swiss/news/famous-five-what-is-coverage-edge-transfer-shadow-definition-shadow-contrast-highlights) wszędzie tam, gdzie nic ich nie oświetla, a w małym jasnym pokoju światło odsyłają w nie ściany. Jak rozjaśnić cień albo pozwolić mu sczernieć, opisuje artykuł o [cieniach](handbook:shadows).
@@ -77,6 +81,10 @@ Liczy się to, jak duża część tkaniny jest oświetlona. Jeśli lampa stoi tu
 - Miękkie światło daje niewiele wyraźnych cieni, więc płaskie rzeczy mogą wyglądać na jeszcze bardziej płaskie. Trudniej też dostrzec [kierunek światła](handbook:light-direction).
 - Tkanina przed lampą lub słońcem zabiera część światła. Ta z [tej lekcji](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) zabrała dwa stopnie, czyli zostawiła jedną czwartą. Zdjęcie wymaga wtedy dłuższego czasu, szerzej otwartej przysłony albo wyższej czułości ISO.
 - Suwaki w obróbce rozjaśniają lub przyciemniają cienie, a ich kształt i krawędź zostawiają takie, jakie zostały zapisane. Malowanie na zdjęciu może zmienić jedno i drugie. Na odbitkach Billa Brandta [muzeum znalazło](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) czarną farbę, która pogłębiała cienie, a miejscami tworzyła je tam, gdzie ich nie było.
+
+Na następnym zdjęciu bardzo jasne i bardzo ciemne miejsca leżą blisko siebie.
+
+[[chairs]]
 
 ## Cień jako główny motyw
 

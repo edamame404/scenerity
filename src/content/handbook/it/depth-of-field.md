@@ -2,6 +2,10 @@
 
 Un obiettivo può mettere a fuoco una sola distanza alla volta. Le cose un po’ più vicine o un po’ più lontane sembrano ancora abbastanza nitide, poi a poco a poco diventano sfocate. La parte che sembra nitida, dal suo limite vicino a quello lontano, è la profondità di campo.
 
+Metti a fuoco qualcosa di più vicino o di più lontano, e la parte nitida si sposta con la messa a fuoco.
+
+[[cars]]
+
 Non ha un confine netto. La nitidezza cala poco per volta, e il punto in cui finisce il «nitido» dipende da quanto è grande la foto e da quanto la guardi da vicino.
 
 [[chandeliers]]
@@ -15,6 +19,10 @@ Tre cose agiscono insieme. I numeri qui sono calcolati per un obiettivo da 50 mm
 **La distanza.** Avvicinati, e la parte nitida si assottiglia. A f/8 è profonda circa 0,2 metri da 1 metro di distanza, e circa 3,5 metri da 4 metri di distanza.
 
 **La lunghezza focale.** Dallo stesso punto, un obiettivo più lungo dà una parte nitida più sottile. A f/8 un obiettivo da 100 mm lascia circa 0,2 metri. Se arretri finché il soggetto è grande come prima, la profondità torna a essere quasi la stessa, ma con l’obiettivo più lungo lo sfondo lontano sembra comunque più sfocato.
+
+Le parti sfocate possono stare dietro a quella nitida, davanti, o sia dietro sia davanti.
+
+[[sides]]
 
 [[doll]]
 

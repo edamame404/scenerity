@@ -17,6 +17,14 @@ figures:
     caption:
       en: A narrow and a wider piece of the wheel. The degrees were measured on the published photos, on the wheel used by screens, and rounded.
       uk: Вузька й ширша частина кола. Градуси виміряно на опублікованих фото за колом, яким користуються екрани, і заокруглено.
+  opposite:
+    kind: photo
+    image: shot:denim-and-yellow
+    draw: [{ point: [0.7, 0.35] }, { point: [0.6, 0.7] }, { point: [0.06, 0.5] }]
+    alt: { en: "A person in a pale blue denim jacket in front of a bright yellow metal cabinet, with a grey-blue wall behind. Three points are marked: on the cabinet, on the jacket and on the wall.", uk: "Людина в блідо-блакитній джинсовій куртці перед яскраво-жовтою металевою шафою, позаду сіро-синя стіна. Позначено три точки: на шафі, на куртці й на стіні." }
+    caption:
+      en: Yellow with two blues. At the marked points the cabinet sits near 51 degrees, the jacket near 202 and the wall near 212. Yellow and the jacket are about 150 degrees apart, and exact opposites would be 180 apart.
+      uk: Жовтий і два сині. У позначених точках шафа має приблизно 51 градус, куртка 202, а стіна 212. Між жовтим і курткою близько 150 градусів, а між точно протилежними кольорами було б 180.
   three:
     kind: photo
     image: barcelona/43-mourning-statue

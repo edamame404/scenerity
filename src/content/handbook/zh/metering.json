@@ -1,5 +1,5 @@
 {
-	"_source": "92dacb69cfef",
+	"_source": "c37c1f182a10",
 	"title": "测光与曝光锁定",
 	"summary": "相机可以测量整个画面的光，也可以只测量一小部分。测的是哪一部分，决定了其他一切有多亮。",
 	"figures.swan.steps.0.label": "网站原样",
@@ -17,5 +17,6 @@
 	"figures.second-apart.items.0.note": "许多羽毛融成一片白。",
 	"figures.second-apart.items.1.label": "一秒之后",
 	"figures.second-apart.items.1.note": "羽毛看得出来，水很暗。",
-	"figures.second-apart.caption": "两张真实的照片，都用了点测光。第二张就是上面图里的那张照片，这里是相机保存的样子。按设置计算，第二张大约暗一挡半。天鹅和取景都移动了，相机的动态范围设置也不同。测光点落在什么上面，没有记录。"
+	"figures.second-apart.caption": "两张真实的照片，都用了点测光。第二张就是上面图里的那张照片，这里是相机保存的样子。按设置计算，第二张大约暗一挡半。天鹅和取景都移动了，相机的动态范围设置也不同。测光点落在什么上面，没有记录。",
+	"figures.against-window.caption": "明亮的窗前有两个人。窗外看得出云的形状，脸和外套却几乎是黑的。测量的是场景的哪一部分，没有记录。"
 }

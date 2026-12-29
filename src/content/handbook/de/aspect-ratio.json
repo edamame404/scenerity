@@ -21,12 +21,14 @@
 	"figures.shapes.steps.5.note": "Ein Panorama behält 55 Prozent. Die analoge Kamera Hasselblad XPan verwendete dieses Format.",
 	"figures.shapes.caption": "Der abgedunkelte Teil ist das, was ein Zuschnitt in diesem Format weglassen würde. Jeder Rahmen ließe sich auch verschieben, dann bliebe etwas anderes übrig.",
 	"figures.turned.items.0.label": "Querformat",
+	"figures.turned.items.0.note": "Der Seitenflügel ist bis zu dem Turm an seinem Ende zu sehen. Die höchste Turmspitze reicht fast bis an den oberen Rand.",
 	"figures.turned.items.1.label": "Hochformat",
-	"figures.turned.caption": "Dieselben Rollos auf zwei Fotos, beide 3:2. Das Querformat folgt den schrägen Balken weiter nach rechts. Das Hochformat gibt den Rollos und dem Schatten mehr Höhe.",
+	"figures.turned.items.1.note": "Über der höchsten Turmspitze füllt der Himmel etwas mehr als ein Fünftel der Höhe. Das Gras unten nimmt bis zu einem Drittel der Höhe ein.",
+	"figures.turned.caption": "Derselbe Palast von fast derselben Stelle aus, beide Fotos 3:2. Das Querformat zeigt rechts mehr vom Gebäude, das Hochformat mehr Himmel über den Turmspitzen und unten mehr Gras.",
 	"figures.square.items.0.label": "3:2, wie aufgenommen",
 	"figures.square.items.1.alt": "Derselbe Hafen, quadratisch zugeschnitten. Der hohe Mast steht nahe der Mitte, und die Boote an beiden Seiten sind weg.",
 	"figures.square.items.1.label": "1:1, zugeschnitten",
 	"figures.square.edit": "die Seiten wurden abgeschnitten, damit ein Quadrat entsteht.",
 	"figures.square.caption": "Die Drittellinien wandern mit den Rändern. Der hohe Mast steht erst neben der rechten Linie und dann in der Bildmitte, obwohl sich im Hafen nichts bewegt hat.",
-	"_source": "da07d5dc7215"
+	"_source": "c0ae904b3891"
 }

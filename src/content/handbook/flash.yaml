@@ -5,6 +5,12 @@ summary:
 cover: lviv/12-night-blossom
 related: [light-direction, hard-and-soft-light, shutter-speed, mixed-light, exposure, shutter-type]
 figures:
+  night:
+    kind: photo
+    image: shot:flash-in-the-dark
+    caption:
+      en: "The face and arms of the person in front are very bright. The post behind is dark grey, the tree and the fence are darker still, and much of the rest is almost black. It looks like a flash at the camera, though that is not recorded."
+      uk: "Обличчя й руки людини спереду дуже світлі. Стовп позаду темно-сірий, дерево й паркан ще темніші, а багато чого довкола майже чорне. Схоже на спалах біля камери, хоча це не записано."
   reach:
     kind: photo
     image: lviv/12-night-blossom
@@ -41,6 +47,18 @@ figures:
     caption:
       en: Pink blossom in two photos. By day the wall behind the branches is lit too. At night the flash lights the branches, and the gaps between them stay black.
       uk: Рожевий цвіт на двох фото. Удень освітлена й стіна за гілками. Уночі спалах освітлює гілки, а просвіти між ними лишаються чорними.
+  front:
+    kind: pair
+    items:
+      - image: shot:pastry-window-bright
+        label: { en: With light from the front, uk: Зі світлом спереду }
+        note: { en: "The round ends of the rows are lit, and so is the bar above them.", uk: "Круглі торці рядів освітлені, планка над ними теж." }
+      - image: shot:pastry-window-warm
+        label: { en: With light from above, uk: Зі світлом згори }
+        note: { en: "The rows are bright on top, and their round ends are dark.", uk: "Ряди світлі зверху, а їхні круглі торці темні." }
+    caption:
+      en: One pastry display in two photos, framed a little differently. In the first, a flash at the camera most likely added light from the front. This is judged from the look and is not recorded. In the second, the light seems to come mostly from the display's own warm lamps.
+      uk: Одна вітрина з випічкою на двох фото, кадри трохи різняться. На першому світло спереду, найімовірніше, додав спалах біля камери. Так здається з вигляду фото, це не записано. На другому світло, здається, йде переважно від теплих ламп самої вітрини.
 sources:
   - { name: "Flash (photography), Wikipedia: fill flash, bouncing, loss of reach in high-speed sync", url: "https://en.wikipedia.org/wiki/Flash_(photography)" }
   - { name: "Inverse-square law, Wikipedia: light and distance", url: "https://en.wikipedia.org/wiki/Inverse-square_law" }

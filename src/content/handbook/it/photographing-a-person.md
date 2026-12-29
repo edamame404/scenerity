@@ -8,6 +8,10 @@ Da molto vicino, il naso è parecchio più vicino alla fotocamera delle orecchie
 
 Per riempire l’inquadratura da più indietro, usa lo zoom o ritaglia. In [distanza e lunghezza focale](handbook:distance-and-focal-length) trovi due studi su volti ripresi da vicino e da lontano.
 
+Quanto più della persona includi, tanto più di solito entra nella foto anche il luogo che ha intorno.
+
+[[bench]]
+
 ## Accanto a una finestra
 
 Fai sedere la persona con [un lato verso la finestra](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/). La parte del volto più vicina è chiara, quella più lontana è più scura.

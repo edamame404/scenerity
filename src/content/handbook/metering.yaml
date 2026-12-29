@@ -39,6 +39,12 @@ figures:
     caption:
       en: Two real photos, both with spot metering. The second is the photo from the figure above, as the camera saved it. By its settings the second is about one and a half stops darker. The swan and the frame moved, and the camera's dynamic range setting differs too. What the spot covered is not recorded.
       uk: Два справжні фото, обидва з точковим виміром. Друге це фото з попередньої ілюстрації, таке, як його зберегла камера. За налаштуваннями друге приблизно на півтора ступеня темніше. Лебідь і кадр змістилися, і налаштування динамічного діапазону в камері теж інше. Що саме накривала точка, не записано.
+  against-window:
+    kind: photo
+    image: shot:two-people-against-a-window
+    caption:
+      en: Two people in front of a bright window. Outside, the shapes of clouds can be seen, while the faces and coats are nearly black. Which part of the scene was measured is not recorded.
+      uk: Двоє людей перед світлим вікном. Надворі видно обриси хмар, а обличчя й куртки майже чорні. Яку частину сцени виміряно, не записано.
 sources:
   - { name: "Fujifilm X-T3 manual: linking the spot to the focus area", url: "https://fujifilm-dsc.com/en/manual/x-t3/menu_shooting/af_mf_setting/index.html" }
   - { name: "Apple: camera tools on iPhone", url: "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios" }

@@ -1,5 +1,5 @@
 {
-	"_source": "da07d5dc7215",
+	"_source": "c0ae904b3891",
 	"title": "Formato do quadro",
 	"summary": "Uma foto pode ser larga, alta ou quadrada. Mudar o formato corta alguma coisa ou pede outro enquadramento, e desloca as linhas de referência.",
 	"figures.shapes.steps.0.label": "3:2, como foi tirada",
@@ -22,8 +22,10 @@
 	"figures.shapes.steps.5.note": "A panorâmica conserva 55%. A câmera de filme Hasselblad XPan usava esse formato.",
 	"figures.shapes.caption": "A parte escurecida é o que um corte nesse formato deixaria de fora. Cada quadro também poderia ser deslocado, e então ficaria outra coisa.",
 	"figures.turned.items.0.label": "Quadro horizontal",
+	"figures.turned.items.0.note": "A ala lateral aparece até a torre na ponta dela. O pináculo mais alto quase chega à borda de cima.",
 	"figures.turned.items.1.label": "Quadro vertical",
-	"figures.turned.caption": "As mesmas persianas em duas fotos, ambas 3:2. O quadro horizontal acompanha as vigas inclinadas mais para a direita. O vertical dá mais altura às persianas e à sombra.",
+	"figures.turned.items.1.note": "Acima do pináculo mais alto, o céu ocupa um pouco mais de um quinto da altura. Embaixo, a grama ocupa até um terço da altura.",
+	"figures.turned.caption": "O mesmo palácio, visto quase do mesmo lugar, em duas fotos 3:2. O quadro horizontal mostra mais do prédio à direita, e o vertical, mais céu acima dos pináculos e mais grama embaixo.",
 	"figures.square.items.0.label": "3:2, como foi tirada",
 	"figures.square.items.1.alt": "O mesmo porto cortado em um quadrado. O mastro alto está perto do meio, e os barcos dos dois lados sumiram.",
 	"figures.square.items.1.label": "1:1, cortada",

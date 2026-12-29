@@ -9,7 +9,9 @@ Curve um arco-íris até formar um anel, com o roxo unindo as duas pontas, e voc
 
 [[close]]
 
-Existe mais de um círculo. No dos pintores, o vermelho fica de frente para o verde, o azul para o laranja e o amarelo para o roxo. No das telas, o vermelho fica de frente para o ciano, o verde para o magenta e o azul para o amarelo.
+Existe mais de um círculo. No dos pintores, o vermelho fica de frente para o verde, o azul para o laranja e o amarelo para o roxo. No das telas, o vermelho fica de frente para o ciano, o verde para o magenta e o azul para o amarelo. A jaqueta e o armário da próxima foto ficam perto desse último par.
+
+[[opposite]]
 
 [[three]]
 

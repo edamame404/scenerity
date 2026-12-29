@@ -4,9 +4,11 @@ Film and digital photography start the same way. Light passes through a lens and
 
 The numbers are meant to agree too. The international standard for digital ISO was written to match film: the same number should lead to about the same settings. It adds that the match cannot be exact.
 
-[[trees]]
-
 ## Where do they part?
+
+The two photos below show one table, once on film and once on digital. The white cloth and the dark parts look different in them. Two pictures cannot tell how much of that comes from the film itself.
+
+[[table]]
 
 **What the light leaves.** On film it changes tiny crystals, and a chemical bath makes the change visible. [How film works](handbook:how-film-works) explains this step. In a digital camera a chip (sensor) measures the light at millions of points, and the camera writes the results down as numbers.
 

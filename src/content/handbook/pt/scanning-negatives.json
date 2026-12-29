@@ -1,5 +1,5 @@
 {
-	"_source": "304c4124322c",
+	"_source": "158c96567cd8",
 	"title": "Digitalizar negativos",
 	"summary": "Um laboratório, um scanner de mesa, um scanner de filme ou uma câmera podem transformar filme em arquivos. O número na caixa do scanner promete mais detalhe do que os testes encontraram no arquivo.",
 	"figures.detail.items.0.label": "Um pedaço da foto",
@@ -15,5 +15,10 @@
 	"figures.finish.steps.2.label": "Mais fria",
 	"figures.finish.steps.2.alt": "O mesmo arco com a pedra mais branca e sombras mais profundas embaixo dele. O céu é de um azul mais claro e um pouco mais esverdeado.",
 	"figures.finish.edit": "a luminosidade, o calor das cores e o contraste foram mudados no arquivo publicado.",
-	"figures.finish.caption": "Uma foto em filme negativo colorido. As duas outras versões imitam decisões diferentes depois de uma digitalização. O negativo não foi digitalizado de novo para elas."
+	"figures.finish.caption": "Uma foto em filme negativo colorido. As duas outras versões imitam decisões diferentes depois de uma digitalização. O negativo não foi digitalizado de novo para elas.",
+	"figures.neighbours.items.0.label": "Uma foto",
+	"figures.neighbours.items.0.note": "Mais clara. A maior parte da parede é marrom-amarelada.",
+	"figures.neighbours.items.1.label": "A foto ao lado dela",
+	"figures.neighbours.items.1.note": "Mais escura. A maior parte da parede é marrom-avermelhada, e as sombras parecem azuladas.",
+	"figures.neighbours.caption": "Duas fotos vizinhas de um mesmo filme, que mostram a mesma parede. A diferença pode ter vindo da exposição, da digitalização ou das duas."
 }

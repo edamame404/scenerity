@@ -4,9 +4,11 @@ La photo argentique et la photo numérique commencent de la même façon. La lum
 
 Les nombres sont aussi faits pour concorder. La norme internationale de la sensibilité ISO numérique a été écrite pour correspondre à la pellicule : le même nombre doit conduire à peu près aux mêmes réglages. Elle ajoute que la correspondance ne peut pas être exacte.
 
-[[trees]]
-
 ## Où se séparent-elles ?
+
+Les deux photos ci-dessous montrent une même table, une fois en argentique et une fois en numérique. Le tissu blanc et les parties sombres n’y ont pas le même aspect. Deux images ne permettent pas de dire quelle part de cette différence vient de la pellicule elle-même.
+
+[[table]]
 
 **Ce que laisse la lumière.** Sur la pellicule, elle modifie de minuscules cristaux, et un bain chimique rend ce changement visible. L’article [Comment fonctionne la pellicule](handbook:how-film-works) explique cette étape. Dans un appareil numérique, une puce (capteur) mesure la lumière en des millions de points, et l’appareil note les résultats sous forme de nombres.
 

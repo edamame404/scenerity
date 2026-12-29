@@ -1,5 +1,5 @@
 {
-	"_source": "d45280359940",
+	"_source": "c067789ca393",
 	"title": "Cielo chiaro, terreno scuro: la gamma dinamica",
 	"summary": "In una scena la differenza tra chiaro e scuro può essere più grande di quella che una foto riesce a contenere. Le fotocamere offrono diversi modi per conservare tutti e due gli estremi, ciascuno con il suo costo.",
 	"figures.window.alt": "Una finestra vista da una stanza buia, in bianco e nero. Un segno si trova sul cielo chiaro nel vetro in alto a destra, l’altro sulla parete scura a destra della finestra.",
@@ -9,6 +9,7 @@
 	"figures.ends.items.1.label": "Più esposizione",
 	"figures.ends.items.1.note": "I tetti sono pallidi, e la maggior parte delle nuvole è sparita. Circa il 22 per cento dell’immagine è quasi bianco.",
 	"figures.ends.caption": "Due esposizioni reali degli stessi tetti, scattate a quasi tre minuti di distanza. In base alle impostazioni registrate, la seconda è più chiara di circa 2 stop. Il tempo, il diaframma e l’ISO sono tutti diversi, la seconda veduta è un po’ più ravvicinata e non è nitida. Quasi bianco vuol dire 250 o più in ogni colore, sulla scala da 0 a 255 usata dai file di immagine.",
+	"figures.wall.caption": "Il muro è quasi nero, e le sue pietre si distinguono a fatica. Nell’apertura gli alberi conservano il loro verde, mentre molti degli edifici sono quasi bianchi.",
 	"figures.squeezed.before.label": "Come sul sito",
 	"figures.squeezed.after.label": "Compressa",
 	"figures.squeezed.after.alt": "La stessa veduta con le parti chiare e scure più vicine tra loro. Le zone nere sono grigio scuro, il cielo è di un grigio più uniforme, e la villa risalta meno.",

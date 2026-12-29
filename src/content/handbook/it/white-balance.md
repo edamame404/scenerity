@@ -2,9 +2,13 @@
 
 La luce ha un colore. Una lampadina di vecchio tipo dà una luce arancione, e l’ombra all’aperto in una giornata di sole è bluastra. Te ne accorgi di rado, perché gli occhi si adattano e un foglio bianco continua a sembrare bianco.
 
-Alla fotocamera bisogna dirlo, oppure deve indovinare. Il bilanciamento del bianco indica quale luce va considerata bianca. La fotocamera sposta poi tutti i colori in modo che le cose bianche e grigie, in quella luce, risultino senza sfumature di colore. Se una sfumatura resta, si chiama dominante di colore.
+Alla fotocamera bisogna dirlo, oppure deve indovinare. Il bilanciamento del bianco indica quale luce va considerata bianca. La fotocamera sposta poi tutti i colori in modo che le cose bianche e grigie, in quella luce, risultino senza sfumature di colore.
 
 [[house]]
+
+Una sfumatura che resta si chiama dominante di colore. Si nota facilmente sulle cose che di solito vedi bianche, come una maglietta o una tovaglia.
+
+[[cast]]
 
 ## Che cosa cambia quando lo modifichi
 

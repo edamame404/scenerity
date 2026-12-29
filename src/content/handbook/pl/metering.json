@@ -1,5 +1,5 @@
 {
-	"_source": "92dacb69cfef",
+	"_source": "c37c1f182a10",
 	"title": "Pomiar światła i blokada ekspozycji",
 	"summary": "Aparat mierzy światło w całym kadrze albo w jego małym fragmencie. Od zmierzonego miejsca zależy, jak jasna będzie cała reszta.",
 	"figures.swan.steps.0.label": "Jak na stronie",
@@ -17,5 +17,6 @@
 	"figures.second-apart.items.0.note": "Wiele piór zlewa się w jedną biel.",
 	"figures.second-apart.items.1.label": "Sekundę później",
 	"figures.second-apart.items.1.note": "Pióra są widoczne, a woda jest ciemna.",
-	"figures.second-apart.caption": "Dwa prawdziwe zdjęcia, oba z pomiarem punktowym. Drugie to zdjęcie z ilustracji powyżej, w postaci zapisanej przez aparat. Sądząc po ustawieniach, drugie jest o około półtora stopnia ciemniejsze. Łabędź i kadr się przesunęły, inne jest też ustawienie zakresu dynamicznego w aparacie. Nie zapisano, co obejmował punkt pomiaru."
+	"figures.second-apart.caption": "Dwa prawdziwe zdjęcia, oba z pomiarem punktowym. Drugie to zdjęcie z ilustracji powyżej, w postaci zapisanej przez aparat. Sądząc po ustawieniach, drugie jest o około półtora stopnia ciemniejsze. Łabędź i kadr się przesunęły, inne jest też ustawienie zakresu dynamicznego w aparacie. Nie zapisano, co obejmował punkt pomiaru.",
+	"figures.against-window.caption": "Dwie osoby na tle jasnego okna. Na zewnątrz widać kształty chmur, a twarze i płaszcze są prawie czarne. Nie zapisano, którą część sceny zmierzono."
 }

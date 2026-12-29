@@ -1,4 +1,10 @@
 {
+	"apples-on-a-blue-cloth": {
+		"size": [
+			2000,
+			1326
+		]
+	},
 	"bare-tree-with-coloured-shapes": {
 		"size": [
 			2000,
@@ -11,6 +17,36 @@
 		"focal35": 42,
 		"compensation": 0.3,
 		"full": true
+	},
+	"bench-portrait-further": {
+		"size": [
+			2000,
+			1361
+		]
+	},
+	"bench-portrait-near": {
+		"size": [
+			1361,
+			2000
+		]
+	},
+	"black-frame-with-glow": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"blue-water-with-a-hair": {
+		"size": [
+			1361,
+			2000
+		]
+	},
+	"chimneys-behind-lamps": {
+		"size": [
+			1818,
+			1228
+		]
 	},
 	"city-under-cloud-high-horizon": {
 		"size": [
@@ -51,6 +87,72 @@
 		"compensation": 0.3,
 		"full": true
 	},
+	"column-shadows-on-a-wall": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"cup-in-front-of-a-book": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"dark-post-and-angler": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"deer-and-big-wheel-lamps": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"denim-and-yellow": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"desk-through-a-door": {
+		"size": [
+			1361,
+			2000
+		]
+	},
+	"dog-shaking-its-head": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"face-in-side-light": {
+		"size": [
+			1818,
+			1228
+		]
+	},
+	"figure-in-an-archway": {
+		"size": [
+			1341,
+			2000
+		]
+	},
+	"flash-in-the-dark": {
+		"size": [
+			2000,
+			1341
+		]
+	},
+	"folding-chairs-in-hard-sun": {
+		"size": [
+			1341,
+			2000
+		]
+	},
 	"forest-below-the-tower": {
 		"size": [
 			2000,
@@ -63,6 +165,24 @@
 		"focal35": 27,
 		"compensation": 0.3,
 		"full": true
+	},
+	"fountain-with-a-yellow-lamp": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"glass-in-a-patch-of-light": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"grey-frame-with-grain": {
+		"size": [
+			2000,
+			1326
+		]
 	},
 	"gull-leaving-the-frame": {
 		"size": [
@@ -102,6 +222,36 @@
 		"focal35": 83,
 		"full": true
 	},
+	"leak-beside-a-tree": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"leak-over-a-whole-room": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"leak-over-breakfast": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"long-table-digital": {
+		"size": [
+			960,
+			1280
+		]
+	},
+	"long-table-on-film": {
+		"size": [
+			2000,
+			1326
+		]
+	},
 	"lunch-tray-harder-tones": {
 		"size": [
 			2000,
@@ -127,6 +277,12 @@
 		"focal35": 27,
 		"compensation": 0.7,
 		"full": true
+	},
+	"many-hanging-lanterns": {
+		"size": [
+			2000,
+			1326
+		]
 	},
 	"map-in-the-garden-larger-opening": {
 		"size": [
@@ -244,6 +400,48 @@
 		"compensation": 0.3,
 		"full": true
 	},
+	"one-bottle-in-front": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"opera-relief-red": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"opera-relief-yellow": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"palace-upright": {
+		"size": [
+			1326,
+			2000
+		]
+	},
+	"palace-wide": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"pale-flower-one": {
+		"size": [
+			2000,
+			1341
+		]
+	},
+	"pale-flower-two": {
+		"size": [
+			2000,
+			1341
+		]
+	},
 	"pale-house-raw-as-recorded": {
 		"size": [
 			1333,
@@ -336,6 +534,42 @@
 		"compensation": 0.3,
 		"full": true
 	},
+	"pastry-window-bright": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"pastry-window-warm": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"person-against-the-sun": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"person-in-high-sun": {
+		"size": [
+			1326,
+			2000
+		]
+	},
+	"person-in-low-sun": {
+		"size": [
+			1818,
+			1228
+		]
+	},
+	"person-under-leaf-shadows": {
+		"size": [
+			1326,
+			2000
+		]
+	},
 	"pink-blossom-and-thorns": {
 		"size": [
 			2000,
@@ -423,6 +657,43 @@
 		"focal35": 83,
 		"compensation": -0.3,
 		"full": true
+	},
+	"reading-a-menu-camera-picture": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/3.2",
+		"shutter": "1/28",
+		"iso": 1600,
+		"focal": "20.5",
+		"focal35": 31,
+		"full": true
+	},
+	"reading-a-menu-raw": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/3.2",
+		"shutter": "1/28",
+		"iso": 1600,
+		"focal": "20.5",
+		"focal35": 31,
+		"full": true,
+		"raw": true
+	},
+	"red-table-with-a-hair": {
+		"size": [
+			1361,
+			2000
+		]
+	},
+	"road-and-wing-mirror": {
+		"size": [
+			2000,
+			1341
+		]
 	},
 	"roofs-raw-as-recorded": {
 		"size": [
@@ -513,6 +784,60 @@
 		"focal35": 83,
 		"full": true
 	},
+	"sculpted-head-and-round-lamp": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"sea-steps-water-gone": {
+		"size": [
+			1341,
+			2000
+		]
+	},
+	"sea-steps-wave-high": {
+		"size": [
+			1341,
+			2000
+		]
+	},
+	"sea-steps-wave-low": {
+		"size": [
+			1341,
+			2000
+		]
+	},
+	"shadow-of-a-rope-net": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/8",
+		"shutter": "1/2000",
+		"iso": 400,
+		"focal": "37.4",
+		"focal35": 56,
+		"full": true
+	},
+	"shiny-cup-on-cloth": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"statue-sharp-trees-soft": {
+		"size": [
+			1818,
+			1228
+		]
+	},
+	"statue-soft-trees-sharp": {
+		"size": [
+			1818,
+			1228
+		]
+	},
 	"steamer-in-focus": {
 		"size": [
 			1333,
@@ -539,6 +864,38 @@
 		"compensation": 0.7,
 		"full": true
 	},
+	"streaks-over-a-beach": {
+		"size": [
+			1818,
+			1228
+		]
+	},
+	"streaks-over-a-city": {
+		"size": [
+			1818,
+			1228
+		]
+	},
+	"street-lights-blue-evening": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"sun-patches-in-a-church": {
+		"size": [
+			1333,
+			2000
+		],
+		"aperture": "f/5",
+		"shutter": "1/110",
+		"iso": 640,
+		"focal": "55",
+		"focal35": 83,
+		"compensation": 1,
+		"full": true,
+		"raw": true
+	},
 	"swan-preening-dark": {
 		"size": [
 			2000,
@@ -564,6 +921,48 @@
 		"focal35": 51,
 		"compensation": 0.3,
 		"full": true
+	},
+	"three-candles-by-a-record-player": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"two-cars-railing-one": {
+		"size": [
+			2000,
+			1361
+		]
+	},
+	"two-cars-railing-two": {
+		"size": [
+			2000,
+			1361
+		]
+	},
+	"two-people-against-a-window": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"two-pictures-person-and-plants": {
+		"size": [
+			1341,
+			2000
+		]
+	},
+	"two-pictures-profile-and-leaves": {
+		"size": [
+			1341,
+			2000
+		]
+	},
+	"view-through-a-battlement": {
+		"size": [
+			1818,
+			1228
+		]
 	},
 	"villa-in-storm-light-raw": {
 		"size": [
@@ -618,5 +1017,24 @@
 		"focal35": 36,
 		"compensation": 0.7,
 		"full": true
+	},
+	"warm-face-cool-window": {
+		"size": [
+			2000,
+			1326
+		]
+	},
+	"white-shirt-in-shade": {
+		"size": [
+			2000,
+			1333
+		],
+		"aperture": "f/5.6",
+		"shutter": "1/400",
+		"iso": 400,
+		"focal": "35.8",
+		"focal35": 54,
+		"full": true,
+		"raw": true
 	}
 }

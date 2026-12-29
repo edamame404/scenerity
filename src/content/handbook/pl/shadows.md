@@ -25,9 +25,11 @@ Im dalej rzecz jest od powierzchni, tym szersza ta granica. Liczby dla słońca 
 
 [[gap]]
 
-**Jak rzecz wygląda od strony światła.** Cień to kontur widziany z miejsca, w którym jest światło. Dłoń może rzucić cień ptaka, a kubek oświetlony dokładnie z góry cień w kształcie koła.
+**Jak rzecz wygląda od strony światła.** Cień to kontur widziany z miejsca, w którym jest światło. Dłoń może rzucić cień ptaka, a kubek oświetlony dokładnie z góry cień w kształcie koła. Pionowa kolumna rzuca na ścianę pionowy pas cienia.
 
-**Co jest poza zdjęciem.** Drzewo, balustrada albo człowiek mogą być obecni tylko jako cień.
+[[stripes]]
+
+**Co jest poza zdjęciem.** Drzewo, balustrada albo człowiek mogą być obecni tylko jako cień. Od tego, jak duża część cienia jest w kadrze, zależy, za co można go wziąć.
 
 [[outside]]
 
@@ -59,6 +61,10 @@ Cień barwią też inne rzeczy. Wszystko, co stoi w pobliżu, może wysłać w n
 Żaluzje, balustrady, liście i koronki kładą wzór na wszystkim, co jest za nimi. Wzór podąża za formą twarzy albo kanapy, a może ją też ukryć. W 1916 roku [Paul Strand sfotografował](https://collections.vam.ac.uk/item/O1458182/abstraction-porch-shadows-photograph-paul-strand) niewiele więcej niż cienie balustrady werandy na czymś, co wygląda na przechylony stół.
 
 Pod drzewami plamki światła są często okrągłe, choć prześwity między liśćmi takie nie są. Każdy mały prześwit działa jak otwór w [aparacie otworkowym](handbook:pinhole-camera), a [każda plamka jest obrazem słońca](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). Na pochyłej powierzchni zmienia się w owal. Podczas częściowego zaćmienia plamki [przybierają kształt sierpów](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Prześwit na wysokości 5 metrów daje na poziomej ziemi, przy słońcu na 45 stopniach, plamkę około 7 na 9 centymetrów (nasze obliczenie dla maleńkiego prześwitu). Słońce przesuwa się o własną szerokość w około dwie minuty, a plamki razem z nim.
+
+Większe otwory, na przykład szyby w oknie, zachowują więcej z własnego kształtu, gdy ściana jest blisko.
+
+[[patterns]]
 
 ## Cień na twarzy i twój własny cień
 

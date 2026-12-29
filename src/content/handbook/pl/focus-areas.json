@@ -1,5 +1,5 @@
 {
-	"_source": "880735d294d4",
+	"_source": "9dc11cba5140",
 	"title": "Gdzie aparat ustawia ostrość",
 	"summary": "Mały punkt daje kontrolę i wymaga celowania. Szeroki obszar jest szybki i pozwala aparatowi wybrać, na co ustawić ostrość.",
 	"figures.swan.steps.0.label": "Punkt",
@@ -16,5 +16,8 @@
 	"figures.steamer.items.0.label": "Punkt na niebie",
 	"figures.steamer.items.1.label": "Punkt na statku",
 	"figures.steamer.caption": "Dwa zdjęcia zrobione w odstępie dziewięciu sekund z tymi samymi ustawieniami. Aparat zapisał, gdzie był punkt ostrości: na pierwszym na gładkim niebie u góry po lewej, na drugim na statku. Pierwsze wyszło całe rozmyte. Kadr trochę się przesunął.",
+	"figures.statue.items.0.label": "Ostrość na dalekim brzegu",
+	"figures.statue.items.1.label": "Ostrość na posągu",
+	"figures.statue.caption": "Na pierwszym zdjęciu posąg jest rozmyty, a cienkie gałęzie na dalekim brzegu są wyraźne. Na drugim wyraźne są fałdy i rzeźbienia posągu, a gałęzie są trochę nieostre. Nie wiadomo, jakiego obszaru ostrości użyto.",
 	"figures.cat.caption": "Nad murem widać tylko górną część ciemnej głowy, a oczy trudno dostrzec. Obiekty częściowo zasłonięte i ciemne są na liście producenta wśród tych, których jego aparat może nie wykryć."
 }

@@ -24,7 +24,9 @@ L’écart entre la partie la plus sombre et la partie la plus claire est la pla
 
 **La retouche.** Les [curseurs des parties claires et sombres](handbook:tone-sliders) peuvent faire revenir ce que le fichier contient encore. Un [fichier RAW](handbook:raw-and-jpeg) en contient en général davantage.
 
-On peut aussi laisser sombre une forme sombre devant un ciel clair, et n’utiliser qu’une exposition.
+On peut aussi laisser sombre une forme sombre devant un ciel clair, et n’utiliser qu’une exposition. Le mur ci-dessous est devenu une forme de ce genre.
+
+[[wall]]
 
 ## Ce que cela coûte
 

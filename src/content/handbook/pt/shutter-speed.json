@@ -1,5 +1,5 @@
 {
-	"_source": "5349e76d6c9b",
+	"_source": "12a168feb0cd",
 	"title": "Velocidade do obturador e movimento",
 	"summary": "Por quanto tempo a câmera recolhe luz. Um tempo curto congela o movimento e deixa entrar menos luz; um tempo longo deixa borrado o que se move.",
 	"figures.birds.items.0.alt": "Uma gaivota branca vista de perto contra um céu cinza. A asa mais distante é um borrão suave, sem penas separadas, e os pés vermelhos têm contornos duplos. O olho e o bico se distinguem melhor.",
@@ -18,5 +18,6 @@
 	"figures.pond.steps.2.alt": "O mesmo lago, muito mais claro. Os reflexos viraram véus brancos com laços finos nas bordas. Folhas amarelas à direita conservam o contorno.",
 	"figures.pond.steps.2.note": "Os reflexos viraram véus brancos. As folhas à direita se moveram pouco e conservam o contorno.",
 	"figures.pond.caption": "Um lago pequeno, fotografado três vezes em seis segundos. Só o tempo foi mudado, por isso cada foto é também mais clara que a anterior. A água, os peixes e o enquadramento mudaram um pouco de uma para outra.",
-	"figures.mirror.caption": "A câmera vai junto com o carro, por isso a estrada e o muro à direita viram riscos, enquanto o espelho conserva a forma. A árvore ao longe, à esquerda, se deslocou menos no quadro e está muito mais nítida que o muro."
+	"figures.dog.caption": "Uma foto, um mesmo tempo para tudo o que está nela. A cabeça saiu borrada para os lados, enquanto ainda dá para distinguir os cachos do peito e das patas da frente.",
+	"figures.mirror.caption": "A câmera vai junto com o carro, por isso a estrada e o muro à direita viram riscos, enquanto o espelho conserva a forma. A torre de energia e a placa de trânsito à esquerda estão mais longe e se deslocaram menos no quadro. Dá para distinguir as barras da torre e o número na placa."
 }

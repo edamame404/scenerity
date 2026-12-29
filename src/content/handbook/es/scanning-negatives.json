@@ -1,5 +1,5 @@
 {
-	"_source": "304c4124322c",
+	"_source": "158c96567cd8",
 	"title": "Escanear negativos",
 	"summary": "Un laboratorio, un escáner plano, un escáner de película o una cámara pueden convertir la película en archivos. El número que figura en la caja del escáner promete más detalle del que las pruebas encontraron en el archivo.",
 	"figures.detail.items.0.label": "Un trozo de la foto",
@@ -15,5 +15,10 @@
 	"figures.finish.steps.2.label": "Más fría",
 	"figures.finish.steps.2.alt": "El mismo arco con la piedra más blanca y sombras más profundas debajo. El cielo es de un azul más claro y un poco más verdoso.",
 	"figures.finish.edit": "se cambiaron la claridad, la calidez y el contraste en el archivo publicado.",
-	"figures.finish.caption": "Una foto en película negativa en color. Las otras dos versiones imitan decisiones distintas después de un escaneo. Para hacerlas no se volvió a escanear el negativo."
+	"figures.finish.caption": "Una foto en película negativa en color. Las otras dos versiones imitan decisiones distintas después de un escaneo. Para hacerlas no se volvió a escanear el negativo.",
+	"figures.neighbours.items.0.label": "Un fotograma",
+	"figures.neighbours.items.0.note": "Más claro. La mayor parte de la pared es de un marrón amarillento.",
+	"figures.neighbours.items.1.label": "El fotograma de al lado",
+	"figures.neighbours.items.1.note": "Más oscuro. La mayor parte de la pared es de un marrón rojizo, y las sombras se ven azuladas.",
+	"figures.neighbours.caption": "Dos fotogramas contiguos de una misma película, con la misma pared. La diferencia puede deberse a la exposición, al escaneo o a ambas cosas."
 }

@@ -20,6 +20,8 @@ This is a different thing from a moving subject, where the subject smears and th
 
 Look at a small bright dot or a thin edge at full size. A trail or a double edge points to movement. A soft round patch points to focus. Often the two are mixed, and one photo may not be enough to tell.
 
+[[flower]]
+
 Size matters too. A photo that looks clear on a phone can show shake on a large print. More megapixels do not add shake, but they let you enlarge further and find it.
 
 [[roofs]]

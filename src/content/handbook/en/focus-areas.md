@@ -16,6 +16,10 @@ On a phone you tap the screen, and the area moves to where you tapped. Many came
 
 [[slit]]
 
+When near and far things share the frame, the focus can land on either. The two photos below show nearly the same view.
+
+[[statue]]
+
 ## When the camera looks for eyes
 
 Many cameras can search for a face, an eye, an animal or a vehicle, and put the focus there (subject detection). It saves you moving the point. What can be found differs by model. An older camera may know only faces and eyes.

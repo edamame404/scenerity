@@ -24,7 +24,9 @@ Der Abstand zwischen dem dunkelsten und dem hellsten Teil ist der Dynamikumfang.
 
 **Bearbeitung.** [Regler für helle und dunkle Teile](handbook:tone-sliders) können zurückholen, was die Datei noch enthält. Eine [RAW-Datei](handbook:raw-and-jpeg) enthält meist mehr.
 
-Sie können eine dunkle Form vor hellem Himmel auch dunkel lassen und mit einer Belichtung auskommen.
+Sie können eine dunkle Form vor hellem Himmel auch dunkel lassen und mit einer Belichtung auskommen. Die Mauer unten ist zu einer solchen Form geworden.
+
+[[wall]]
 
 ## Was das kostet
 

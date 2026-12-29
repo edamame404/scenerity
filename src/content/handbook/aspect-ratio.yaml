@@ -43,13 +43,15 @@ figures:
   turned:
     kind: pair
     items:
-      - image: day-in-bratislava/14-shade-and-light
+      - image: shot:palace-wide
         label: { en: Lying frame, uk: Горизонтальний кадр }
-      - image: day-in-bratislava/21-blinds
+        note: { en: "The side wing is in view as far as the tower at its end. The tallest spire almost reaches the top edge.", uk: "Бічне крило видно аж до вежі на його кінці. Найвищий шпиль майже сягає верхнього краю." }
+      - image: shot:palace-upright
         label: { en: Upright frame, uk: Вертикальний кадр }
+        note: { en: "Above the tallest spire, sky fills a little over a fifth of the height. The grass takes up to a third of the height at the bottom.", uk: "Над найвищим шпилем небо займає трохи більше ніж п’яту частину висоти. Трава внизу займає до третини висоти." }
     caption:
-      en: The same blinds in two photos, both 3:2. The lying frame follows the slanting beams further to the right. The upright one gives more height to the blinds and the shadow.
-      uk: Ті самі жалюзі на двох фото, обидва 3:2. Горизонтальний кадр далі йде праворуч за скісними балками. Вертикальний дає більше висоти жалюзі й тіні.
+      en: The same palace from nearly the same place, both photos 3:2. The lying frame shows more of the building to the right, and the upright one more sky above the spires and more grass below.
+      uk: Той самий палац майже з того самого місця, обидва фото 3:2. На горизонтальному видно більше будівлі праворуч, на вертикальному більше неба над шпилями й більше трави внизу.
   square:
     kind: pair
     items:

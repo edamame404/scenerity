@@ -8,7 +8,9 @@ Il peut avoir n’importe quelle forme, et il peut rester ouvert. Des branches e
 
 ## Ce qui change quand on en utilise un
 
-**La part de la scène que l’on voit.** Le cadre couvre tout ce qui se trouve derrière lui. Un mur sombre peut cacher un parking, une route ou un ciel vide.
+**La part de la scène que l’on voit.** Le cadre couvre tout ce qui se trouve derrière lui. Un mur sombre peut cacher un parking, une route ou un ciel vide. Une porte entrouverte ne laisse voir qu’une bande de la pièce.
+
+[[desk]]
 
 **L’endroit où semble se tenir la personne qui regarde.** Une fenêtre ou une ouverture montre que la photo a été prise de derrière quelque chose. Un guide destiné aux cinéastes dit que cela peut donner l’impression d’observer à distance.
 
@@ -21,6 +23,10 @@ Il peut avoir n’importe quelle forme, et il peut rester ouvert. Des branches e
 Le cadre peut aussi se trouver derrière le sujet, comme une porte ouverte derrière une personne.
 
 [[lantern]]
+
+Une personne dans un passage se trouve aussi entre deux bords, l’un devant elle et l’autre derrière.
+
+[[archway]]
 
 ## Net ou flou
 

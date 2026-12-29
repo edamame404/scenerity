@@ -16,6 +16,8 @@ Wszystko, co w tym czasie się porusza, zostawia na zdjęciu ślad. Jeśli ślad
 
 Ten sam czas może zatrzymać jedną rzecz, a rozmazać inną. Ślad jest dłuższy, gdy motyw porusza się szybciej, jest bliżej albo powiększa go długi obiektyw. To, co przecina kadr w poprzek, zostawia dłuższy ślad niż to, co zmierza prosto na ciebie.
 
+[[dog]]
+
 ## Gdy porusza się też aparat
 
 **Podążanie za motywem (panoramowanie).** Obracaj aparat za rowerzystą, gdy migawka jest otwarta. Rowerzysta zachowuje część szczegółów, a tło zamienia się w smugi. Czas zależy od prędkości: dla samochodu wyścigowego może wystarczyć około 1/250, a dla biegacza może być potrzebne około 1/40.

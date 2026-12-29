@@ -1,7 +1,8 @@
 {
-	"_source": "3c2b94cf6e29",
+	"_source": "326c21259051",
 	"title": "Flash",
 	"summary": "Un flash è un lampo di luce molto breve che parte dalla fotocamera o da un punto accanto. Illumina molto le cose vicine e raggiunge appena quelle lontane.",
+	"figures.night.caption": "Il volto e le braccia della persona in primo piano sono molto chiari. Il palo dietro è grigio scuro, l’albero e la recinzione sono ancora più scuri, e gran parte del resto è quasi nera. Sembra un flash vicino alla fotocamera, anche se questo non è registrato.",
 	"figures.reach.alt": "Fiori di ciliegio rosa pallido illuminati dal flash di notte. Sulla metà sinistra sono disegnati tre riquadri: il più basso su fiori chiari davanti, il più alto su fiori meno luminosi dietro, e uno piccolo appena sotto quest’ultimo su uno spazio nero.",
 	"figures.reach.caption": "Fiori illuminati dal flash. Su una scala da 0 (nero) a 100 (bianco), i fiori nel riquadro più basso hanno una chiarezza mediana di circa 88: metà del riquadro è più chiara, metà più scura. I fiori nel riquadro più alto, che sembrano più lontani, arrivano a circa 43, e lo spazio sotto di loro a circa 2. Le distanze non sono note.",
 	"figures.power.steps.0.label": "Come sul sito",
@@ -16,5 +17,10 @@
 	"figures.power.caption": "Un’imitazione della potenza del flash. Cambia in modo uniforme l’immagine finita, e si avvicina a un cambio di potenza solo perché qui quasi tutta la luce sembra venire dal flash.",
 	"figures.daylight.items.0.label": "Di giorno",
 	"figures.daylight.items.1.label": "Flash di notte",
-	"figures.daylight.caption": "Fiori rosa in due foto. Di giorno è illuminato anche il muro dietro i rami. Di notte il flash illumina i rami, e gli spazi tra l’uno e l’altro restano neri."
+	"figures.daylight.caption": "Fiori rosa in due foto. Di giorno è illuminato anche il muro dietro i rami. Di notte il flash illumina i rami, e gli spazi tra l’uno e l’altro restano neri.",
+	"figures.front.items.0.label": "Con luce frontale",
+	"figures.front.items.0.note": "Le estremità rotonde delle file sono illuminate, e così anche la barra che le sovrasta.",
+	"figures.front.items.1.label": "Con luce dall’alto",
+	"figures.front.items.1.note": "Le file sono chiare sopra, e le loro estremità rotonde sono scure.",
+	"figures.front.caption": "La stessa vetrina di dolci in due foto, con inquadrature un po’ diverse. Nella prima, molto probabilmente un flash vicino alla fotocamera ha aggiunto luce frontale. Lo si deduce dall’aspetto della foto, e non è registrato. Nella seconda la luce sembra venire soprattutto dalle lampade a luce calda della vetrina stessa."
 }

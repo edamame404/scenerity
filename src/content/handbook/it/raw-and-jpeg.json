@@ -1,7 +1,12 @@
 {
-	"_source": "84c589e04184",
+	"_source": "6ddefcb3a78c",
 	"title": "RAW, JPEG e HEIF",
 	"summary": "Un file RAW conserva più dati e va sviluppato. Un JPEG è pronto subito e lascia meno margine per le modifiche.",
+	"figures.menu.before.label": "JPEG della fotocamera",
+	"figures.menu.before.alt": "Una persona con una maglietta chiara legge un menu in un ristorante in penombra. La parete è bruno-rossastra e la maglietta è color crema.",
+	"figures.menu.after.label": "RAW sviluppato",
+	"figures.menu.after.alt": "Il file RAW dello stesso scatto. La parete è bruno-giallastra, le parti chiare della maglietta sono più vicine al bianco e il rosso sul menu è più intenso.",
+	"figures.menu.caption": "Uno scatto, due file. La parete è bruno-rossastra nel JPEG della fotocamera e bruno-giallastra nel file RAW, che un programma ha sviluppato senza modifiche fatte a mano. Le due immagini non coincidono esattamente, e le foto non dicono quali colori fossero più vicini a quelli della sala.",
 	"figures.two-files.steps.0.label": "JPEG della fotocamera",
 	"figures.two-files.steps.0.alt": "Una villa al sole in riva a un lago, sotto pesanti nuvole grigie. I colori sono spenti e caldi, e il prato, il vialetto e l’albero a sinistra sono quasi neri.",
 	"figures.two-files.steps.1.label": "JPEG schiarito",

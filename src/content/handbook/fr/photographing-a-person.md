@@ -8,6 +8,10 @@ De très près, le nez est bien plus proche de l’appareil que les oreilles, et
 
 Pour remplir le cadre de plus loin, zoomez ou recadrez. L’article [Distance et focale](handbook:distance-and-focal-length) présente deux études sur des visages photographiés de près et de loin.
 
+Plus la part de la personne que vous montrez est grande, plus le lieu qui l’entoure entre en général dans la photo.
+
+[[bench]]
+
 ## À côté d’une fenêtre
 
 Installez la personne avec [un côté vers la fenêtre](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/). Le côté proche du visage est clair, l’autre est plus sombre.

@@ -22,6 +22,10 @@ One thing in the row can differ in colour, shape, size or direction, or be missi
 
 [[ivy]]
 
+A thing can also look like all the others and stand apart from their row.
+
+[[bottle]]
+
 ## Texture and light
 
 [Light from the side](handbook:light-direction) slides across a surface and gives each bump a small shadow, so the texture shows more. A closer view brings out finer detail.

@@ -12,6 +12,8 @@ Many cameras can save two files from one shot, a RAW and a finished one.
 
 **Choices left for later.** In a RAW file, [white balance](handbook:white-balance-in-editing), the [picture style](handbook:picture-styles) and sharpness can still be chosen as if for the first time. In a JPEG they are already mixed into the picture, and edits start from there. Focus, movement blur and the light that reached the sensor are fixed in both.
 
+[[menu]]
+
 **Steps between dark and light.** A JPEG usually has 256 steps for each colour (8 bits). RAW files often have 4,096 or 16,384 (12 or 14 bits), and HEIF files from some cameras have 1,024 (10 bits). Without edits the difference is hard to see. When dark parts are made much brighter, the few steps there are pulled apart.
 
 [[two-files]]

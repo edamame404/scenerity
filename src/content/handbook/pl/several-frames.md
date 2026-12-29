@@ -8,6 +8,10 @@ Jedno gotowe zdjęcie może powstać z dwóch lub więcej ujęć. Czasem widać 
 
 **Dwie sceny w jednej (ekspozycja wielokrotna).** Światło ujęć może się sumować, więc każde dostaje zwykle mniej światła niż pojedyncze zdjęcie. Canon podpowiada o jeden stopień mniej przy dwóch ujęciach. Inne opcje uśredniają ujęcia albo zostawiają w każdym punkcie tylko najjaśniejsze lub najciemniejsze z nich.
 
+Na dwóch zdjęciach poniżej każdą scenę widać najwyraźniej tam, gdzie druga jest ciemna, a najsłabiej tam, gdzie druga jest bardzo jasna.
+
+[[layers]]
+
 **Jasne i ciemne razem (HDR).** Aparat fotografuje ten sam widok ciemniej i jaśniej, a potem łączy ujęcia. Dzięki temu może być widać i jasne okno, i ciemny pokój.
 
 [[window]]

@@ -1,5 +1,5 @@
 {
-	"_source": "05f9520e564a",
+	"_source": "a777bb846f6c",
 	"title": "Kolory razem",
 	"summary": "Na jednych zdjęciach jest jeden kolor, na innych kolory sąsiednie, a jeszcze inne zestawiają kolory odległe od siebie. Ten artykuł pokazuje, jak odczytać je na kole barw i w czym badania harmonii są ze sobą niezgodne.",
 	"figures.close.items.0.label": "Jeden kolor",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Sąsiedzi",
 	"figures.close.items.1.note": "Czerwony, pomarańczowy i żółty. Dziewięć dziesiątych kolorowej powierzchni mieści się w obrębie około 34 stopni.",
 	"figures.close.caption": "Węższy i szerszy wycinek koła. Stopnie zmierzono na opublikowanych zdjęciach, na kole używanym przez ekrany, i zaokrąglono.",
+	"figures.opposite.alt": "Osoba w bladoniebieskiej kurtce dżinsowej przed jaskrawożółtą metalową szafą, za nią szaroniebieska ściana. Zaznaczono trzy punkty: na szafie, na kurtce i na ścianie.",
+	"figures.opposite.caption": "Żółty i dwa odcienie niebieskiego. W zaznaczonych punktach szafa leży blisko 51 stopni, kurtka blisko 202, a ściana blisko 212. Żółty i kolor kurtki dzieli około 150 stopni, a dokładne przeciwieństwa dzieliłoby 180.",
 	"figures.three.alt": "Jasny kamienny posąg wśród różowych kwiatów i zielonych spiczastych liści, pod niebieskim niebem. Zaznaczono trzy punkty: na różowym kwiecie w lewym dolnym rogu, na wysokim liściu nad posągiem i na niebie po prawej.",
 	"figures.three.caption": "Różowy, zielony i niebieski. W zaznaczonych punktach leżą blisko 344, 135 i 204 stopni, więc zielony i niebieski są bliżej siebie niż którykolwiek z nich różowego. Ścisły układ trzech kolorów miałby równe odstępy po 120.",
 	"figures.strength.steps.0.label": "Jak na stronie",

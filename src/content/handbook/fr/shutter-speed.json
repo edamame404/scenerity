@@ -1,5 +1,5 @@
 {
-	"_source": "5349e76d6c9b",
+	"_source": "12a168feb0cd",
 	"title": "Vitesse d’obturation et mouvement",
 	"summary": "Le temps pendant lequel l’appareil recueille la lumière. Un temps court arrête le mouvement et laisse entrer moins de lumière ; un temps long laisse s’étaler ce qui bouge.",
 	"figures.birds.items.0.alt": "Vue rapprochée d’une mouette blanche sur un ciel gris. L’aile la plus éloignée est une tache floue et douce où l’on ne distingue pas les plumes, et les pattes rouges ont des contours dédoublés. L’œil et le bec se distinguent mieux.",
@@ -18,5 +18,6 @@
 	"figures.pond.steps.2.alt": "Le même bassin, beaucoup plus clair. Les reflets sont devenus des voiles blancs, avec de fines boucles sur leurs bords. À droite, des feuilles jaunes gardent leur contour.",
 	"figures.pond.steps.2.note": "Les reflets sont devenus des voiles blancs. Les feuilles de droite ont peu bougé et gardent leur contour.",
 	"figures.pond.caption": "Un même bassin, photographié trois fois en six secondes. Seul le temps a été modifié, et chaque photo est donc aussi plus claire que la précédente. L’eau, le poisson et le cadrage ont un peu bougé de l’une à l’autre.",
-	"figures.mirror.caption": "L’appareil avance avec la voiture : la route et le mur de droite se transforment en traînées, tandis que le rétroviseur garde sa forme. L’arbre, loin à gauche, s’est moins déplacé dans le cadre et il est beaucoup plus net que le mur."
+	"figures.dog.caption": "Une seule photo, un seul temps pour tout ce qu’elle contient. La tête s’étale sur le côté, alors que l’on distingue encore les boucles du poitrail et des pattes avant.",
+	"figures.mirror.caption": "L’appareil avance avec la voiture : la route et le mur de droite se transforment en traînées, tandis que le rétroviseur garde sa forme. Le pylône électrique et le panneau routier, à gauche, sont plus loin et se sont moins déplacés dans le cadre. On distingue les barres du pylône et le nombre inscrit sur le panneau."
 }

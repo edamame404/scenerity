@@ -1,5 +1,5 @@
 {
-	"_source": "da07d5dc7215",
+	"_source": "c0ae904b3891",
 	"title": "Formato del encuadre",
 	"summary": "Una foto puede ser ancha, alta o cuadrada. Cambiar el formato corta algo o pide otro encuadre, y mueve las líneas de composición.",
 	"figures.shapes.steps.0.label": "3:2, tal como se hizo",
@@ -22,8 +22,10 @@
 	"figures.shapes.steps.5.note": "Una panorámica conserva el 55 %. La cámara de película Hasselblad XPan usaba este formato.",
 	"figures.shapes.caption": "La parte sombreada es lo que dejaría fuera un recorte de ese formato. Cada encuadre también podría moverse, y entonces se quedaría otra cosa.",
 	"figures.turned.items.0.label": "Encuadre horizontal",
+	"figures.turned.items.0.note": "El ala lateral se ve hasta la torre de su extremo. La aguja más alta casi llega al borde superior.",
 	"figures.turned.items.1.label": "Encuadre vertical",
-	"figures.turned.caption": "Las mismas cortinas enrollables en dos fotos, ambas 3:2. El encuadre horizontal sigue las vigas inclinadas más hacia la derecha. El vertical da más altura a las cortinas y a la sombra.",
+	"figures.turned.items.1.note": "Por encima de la aguja más alta, el cielo ocupa algo más de una quinta parte del alto. Abajo, la hierba ocupa hasta un tercio del alto.",
+	"figures.turned.caption": "El mismo palacio casi desde el mismo sitio, en dos fotos 3:2. El encuadre horizontal muestra más del edificio hacia la derecha, y el vertical, más cielo sobre las agujas y más hierba abajo.",
 	"figures.square.items.0.label": "3:2, tal como se hizo",
 	"figures.square.items.1.alt": "El mismo puerto recortado en un cuadrado. El mástil alto queda cerca del centro, y los barcos de ambos lados ya no aparecen.",
 	"figures.square.items.1.label": "1:1, recortada",

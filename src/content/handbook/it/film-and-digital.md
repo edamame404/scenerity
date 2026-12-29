@@ -4,9 +4,11 @@ La fotografia analogica (su pellicola) e digitale cominciano allo stesso modo. L
 
 Anche i numeri sono pensati per corrispondere. La norma internazionale per l’ISO digitale è stata scritta in modo da accordarsi con la pellicola: lo stesso numero dovrebbe portare più o meno alle stesse impostazioni. La norma aggiunge che la corrispondenza non può essere esatta.
 
-[[trees]]
-
 ## In che cosa sono diverse
+
+Le due foto qui sotto mostrano lo stesso tavolo, una volta su pellicola e una in digitale. La tovaglia bianca e le parti scure hanno un aspetto diverso. Due immagini non bastano per dire quanto di questo dipenda dalla pellicola stessa.
+
+[[table]]
 
 **Che cosa lascia la luce.** Sulla pellicola la luce cambia cristalli minuscoli, e un bagno chimico rende visibile il cambiamento. [Come funziona la pellicola](handbook:how-film-works) spiega questo passaggio. In una fotocamera digitale un chip (sensore) misura la luce in milioni di punti, e la fotocamera scrive i risultati come numeri.
 

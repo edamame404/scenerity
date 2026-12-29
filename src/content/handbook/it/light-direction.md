@@ -67,6 +67,10 @@ Per una sagoma serve uno sfondo molto più luminoso della cosa che gli sta davan
 - Metti a fuoco sul bordo della cosa, dove la differenza è grande.
 - Cerca le impostazioni che schiariscono le ombre da sole, perché lavorano contro la forma scura. Sulle fotocamere Nikon è Active D-Lighting.
 
+Anche un cielo nuvoloso può essere abbastanza luminoso per questo.
+
+[[outline]]
+
 ## Un bordo luminoso, passo per passo
 
 - Metti la luce dietro la cosa e un po’ di lato o più in alto, fuori dall’inquadratura.
@@ -75,11 +79,15 @@ Per una sagoma serve uno sfondo molto più luminoso della cosa che gli sta davan
 - Decidi quanto deve essere chiaro il lato rivolto verso di te. Se regoli per quel lato, il bordo può diventare bianco. Se regoli per il bordo, il resto diventa scuro.
 - Se il sole entra nell’obiettivo, un albero o un edificio possono nasconderlo. Guardare il sole attraverso un obiettivo è pericoloso ([sicurezza degli occhi](handbook:time-of-day)).
 
-Nessuna foto qui mostra un bordo luminoso pulito intorno a una cosa compatta.
+Nessuna foto qui mostra un bordo luminoso pulito tutto intorno a una cosa compatta. Nella prossima il bordo compare solo in alcuni punti, soprattutto sui capelli.
+
+[[rim]]
 
 ## La luce su un volto
 
-I fotografi ritrattisti hanno dei nomi per le posizioni della lampada principale. Di fronte e un po’ più in alto, dà una piccola ombra sotto il naso (butterfly, farfalla). Spostata di circa 25-50 gradi da un lato, porta l’ombra del naso sulla guancia (loop). Se la giri ancora, l’ombra del naso si unisce a quella sulla guancia più lontana e vi lascia un triangolo di luce (Rembrandt). A 90 gradi è illuminata una metà del volto (split). Gli angoli vengono dalla pratica dell’insegnamento e variano un po’ da un insegnante all’altro. Nessuna foto qui mostra questi schemi.
+I fotografi ritrattisti hanno dei nomi per le posizioni della lampada principale. Di fronte e un po’ più in alto, dà una piccola ombra sotto il naso (butterfly, farfalla). Spostata di circa 25-50 gradi da un lato, porta l’ombra del naso sulla guancia (loop). Se la giri ancora, l’ombra del naso si unisce a quella sulla guancia più lontana e vi lascia un triangolo di luce (Rembrandt). A 90 gradi è illuminata una metà del volto (split). Gli angoli vengono dalla pratica dell’insegnamento e variano un po’ da un insegnante all’altro. Di nessuna foto qui si può dire con certezza che mostri uno di questi schemi. La prossima è vicina all’ultimo, ma l’angolo non è stato misurato.
+
+[[face]]
 
 **La luce negli occhi.** Gli occhi sono lisci e umidi, quindi riflettono lampade, finestre e cielo come piccoli punti luminosi (catchlight). [Un sole limpido di mezzogiorno dà un puntino minuscolo](https://digital-photography-school.com/catchlights-in-portraiture/), un cielo nuvoloso o una grande finestra vicina danno una macchia grande e meno intensa. In una foto finita questi punti possono far intuire dov’era la luce, quanto era grande e quante luci c’erano. Quando una persona si gira verso la luce o alza il mento, i punti si spostano o scompaiono.
 

@@ -67,6 +67,10 @@ A silhouette needs a background much brighter than the thing in front of it. The
 - Focus on the edge of the thing, where the difference is large.
 - Look for settings that lighten shadows by themselves, because they work against the dark shape. On Nikon cameras this is Active D-Lighting.
 
+A cloudy sky can be bright enough for this too.
+
+[[outline]]
+
 ## A bright edge, step by step
 
 - Put the light behind the thing and a little to one side or above, outside the frame.
@@ -75,11 +79,15 @@ A silhouette needs a background much brighter than the thing in front of it. The
 - Decide how bright the side facing you is to be. Set for that side, and the edge may turn white. Set for the edge, and the rest gets dark.
 - If the sun shines into the lens, a tree or a building can hide it. Looking at the sun through a lens is dangerous ([eye safety](handbook:time-of-day)).
 
-No photo here shows a clean bright edge around a solid thing.
+No photo here shows a clean bright edge all the way round a solid thing. In the next one the edge appears only in places, mostly on the hair.
+
+[[rim]]
 
 ## Light on a face
 
-Portrait photographers have names for where the main lamp stands. Straight ahead and slightly higher gives a small shadow under the nose (butterfly). About 25 to 50 degrees to one side puts the nose shadow on the cheek (loop). Turned further, the nose shadow meets the shadow on the far cheek and leaves a triangle of light there (Rembrandt). At 90 degrees one half of the face is lit (split). The angles come from teaching practice and differ a little from one teacher to another. No photo here shows these set-ups.
+Portrait photographers have names for where the main lamp stands. Straight ahead and slightly higher gives a small shadow under the nose (butterfly). About 25 to 50 degrees to one side puts the nose shadow on the cheek (loop). Turned further, the nose shadow meets the shadow on the far cheek and leaves a triangle of light there (Rembrandt). At 90 degrees one half of the face is lit (split). The angles come from teaching practice and differ a little from one teacher to another. No photo here is certain to show one of these set-ups. The next one is close to the last of them, but the angle was not measured.
+
+[[face]]
 
 **Light in the eyes.** Eyes are smooth and wet, so they mirror lamps, windows and sky as small bright spots (catchlights). [A clear midday sun gives a tiny dot](https://digital-photography-school.com/catchlights-in-portraiture/), and a cloudy sky or a large window nearby gives a large, dimmer patch. In a finished photo the spots can hint at where the light stood, how large it was and how many lights there were. When a person turns towards the light or lifts the chin, the spots move or disappear.
 

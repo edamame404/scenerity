@@ -1,5 +1,5 @@
 {
-	"_source": "05f9520e564a",
+	"_source": "a777bb846f6c",
 	"title": "Colori insieme",
 	"summary": "Alcune foto contengono un solo colore, altre colori vicini, altre ancora mettono l’uno contro l’altro colori lontani. Questo articolo mostra come leggerli su una ruota dei colori, e dove gli studi sull’armonia non sono d’accordo.",
 	"figures.close.items.0.label": "Un colore",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Vicini",
 	"figures.close.items.1.note": "Rosso, arancione e giallo. Nove decimi della superficie colorata stanno entro circa 34 gradi.",
 	"figures.close.caption": "Uno spicchio stretto e uno più largo della ruota. I gradi sono stati misurati sulle foto pubblicate, sulla ruota usata dagli schermi, e arrotondati.",
+	"figures.opposite.alt": "Una persona con un giubbotto di jeans azzurro pallido davanti a un armadio di metallo giallo vivo, con un muro grigio-blu dietro. Sono segnati tre punti: sull’armadio, sul giubbotto e sul muro.",
+	"figures.opposite.caption": "Giallo con due blu. Nei punti segnati l’armadio si trova intorno a 51 gradi, il giubbotto intorno a 202 e il muro intorno a 212. Tra il giallo e il giubbotto ci sono circa 150 gradi, mentre tra due opposti esatti ce ne sarebbero 180.",
 	"figures.three.alt": "Una statua di pietra chiara tra fiori rosa e foglie verdi appuntite, sotto un cielo blu. Sono segnati tre punti: su un fiore rosa in basso a sinistra, su una foglia alta sopra la statua e sul cielo a destra.",
 	"figures.three.caption": "Rosa, verde e blu. Nei punti segnati si trovano intorno a 344, 135 e 204 gradi, quindi il verde e il blu sono più vicini tra loro di quanto ciascuno dei due lo sia al rosa. In uno schema rigoroso a tre colori le distanze sarebbero tutte di 120 gradi.",
 	"figures.strength.steps.0.label": "Come sul sito",

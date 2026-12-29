@@ -9,7 +9,9 @@ Bend a rainbow into a ring, with purple joining its two ends, and you have a col
 
 [[close]]
 
-There is more than one wheel. On the painters' wheel, red faces green, blue faces orange and yellow faces purple. On the wheel of screens, red faces cyan, green faces magenta and blue faces yellow.
+There is more than one wheel. On the painters' wheel, red faces green, blue faces orange and yellow faces purple. On the wheel of screens, red faces cyan, green faces magenta and blue faces yellow. The jacket and the cabinet in the next photo are close to that last pair.
+
+[[opposite]]
 
 [[three]]
 

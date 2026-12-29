@@ -1,5 +1,5 @@
 {
-	"_source": "d45280359940",
+	"_source": "c067789ca393",
 	"title": "Ciel clair, sol sombre : la plage dynamique",
 	"summary": "L’écart entre le clair et le sombre peut être plus grand dans une scène que ce qu’une photo peut contenir. Les appareils offrent plusieurs façons de garder les deux extrémités, et chacune a son coût.",
 	"figures.window.alt": "Une fenêtre vue depuis une pièce sombre, en noir et blanc. Un repère se trouve sur le ciel clair, dans le carreau en haut à droite, l’autre sur le mur sombre à droite de la fenêtre.",
@@ -9,6 +9,7 @@
 	"figures.ends.items.1.label": "Plus d’exposition",
 	"figures.ends.items.1.note": "Les toits sont pâles, et la plupart des nuages ont disparu. Environ 22 % de l’image est presque blanche.",
 	"figures.ends.caption": "Deux vraies expositions des mêmes toits, prises à presque trois minutes d’écart. D’après les réglages enregistrés, la seconde est plus claire d’environ 2 crans. Le temps de pose, l’ouverture et la sensibilité ISO diffèrent tous, la seconde vue est un peu plus rapprochée, et elle est floue. « Presque blanc » veut dire 250 ou plus dans chaque couleur, sur l’échelle de 0 à 255 qu’utilisent les fichiers image.",
+	"figures.wall.caption": "Le mur est presque noir, et on distingue à peine ses pierres. Dans l’ouverture, les arbres gardent leur vert, tandis que beaucoup de bâtiments sont proches du blanc.",
 	"figures.squeezed.before.label": "Version publiée",
 	"figures.squeezed.after.label": "Plage comprimée",
 	"figures.squeezed.after.alt": "La même vue, avec des parties claires et sombres plus proches les unes des autres. Les zones noires sont gris foncé, le ciel est d’un gris plus uniforme, et la villa ressort moins.",

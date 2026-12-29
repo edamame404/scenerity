@@ -8,7 +8,9 @@ Puede tener cualquier forma y puede quedar abierto. Unas ramas arriba y un tronc
 
 ## Qué cambia cuando usas uno
 
-**Cuánto se ve de la escena.** El marco tapa lo que tiene detrás. Un muro oscuro puede ocultar un aparcamiento, una carretera o un cielo vacío.
+**Cuánto se ve de la escena.** El marco tapa lo que tiene detrás. Un muro oscuro puede ocultar un aparcamiento, una carretera o un cielo vacío. Una puerta entreabierta deja ver solo una franja de la habitación.
+
+[[desk]]
 
 **Dónde parece estar quien mira.** Una ventana o una abertura muestra que la foto se hizo desde detrás de algo. Una guía para cineastas dice que esto puede dar la sensación de observar desde lejos.
 
@@ -21,6 +23,10 @@ Puede tener cualquier forma y puede quedar abierto. Unas ramas arriba y un tronc
 El marco también puede estar detrás del motivo, como el hueco de una puerta detrás de una persona.
 
 [[lantern]]
+
+Una persona en un pasaje también está entre dos bordes, uno delante y otro detrás.
+
+[[archway]]
 
 ## Nítido o desenfocado
 

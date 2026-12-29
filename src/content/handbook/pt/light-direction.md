@@ -67,6 +67,10 @@ Uma silhueta precisa de um fundo muito mais claro que a coisa à frente dele. Es
 - Foque na borda da coisa, onde a diferença é grande.
 - Procure ajustes que clareiam as sombras sozinhos, porque eles trabalham contra a forma escura. Nas câmeras Nikon, é o Active D-Lighting.
 
+Um céu nublado também pode ser claro o bastante para isso.
+
+[[outline]]
+
 ## Uma borda clara, passo a passo
 
 - Deixe a luz atrás da coisa, um pouco para o lado ou para cima, fora do quadro.
@@ -75,11 +79,15 @@ Uma silhueta precisa de um fundo muito mais claro que a coisa à frente dele. Es
 - Decida o quanto o lado voltado para você deve ficar claro. Se você ajustar para esse lado, a borda pode ficar branca. Se ajustar para a borda, o resto escurece.
 - Se o sol bater na lente, uma árvore ou um prédio pode escondê-lo. Olhar para o sol através de uma lente é perigoso ([segurança dos olhos](handbook:time-of-day)).
 
-Nenhuma foto daqui mostra uma borda clara bem definida em volta de uma coisa maciça.
+Nenhuma foto daqui mostra uma borda clara bem definida em toda a volta de uma coisa maciça. Na próxima, a borda aparece só em alguns lugares, principalmente no cabelo.
+
+[[rim]]
 
 ## A luz em um rosto
 
-Os fotógrafos de retrato têm nomes para o lugar da lâmpada principal. Bem na frente e um pouco mais alta, ela faz uma sombra pequena embaixo do nariz (borboleta). Com a lâmpada cerca de 25 a 50 graus para um lado, a sombra do nariz cai na bochecha (loop). Com a lâmpada ainda mais para o lado, a sombra do nariz encontra a sombra da bochecha mais distante da luz e deixa ali um triângulo de luz (Rembrandt). A 90 graus, uma metade do rosto fica iluminada (luz dividida). Os ângulos vêm da prática de ensino e variam um pouco de um professor para outro. Nenhuma foto daqui mostra esses esquemas.
+Os fotógrafos de retrato têm nomes para o lugar da lâmpada principal. Bem na frente e um pouco mais alta, ela faz uma sombra pequena embaixo do nariz (borboleta). Com a lâmpada cerca de 25 a 50 graus para um lado, a sombra do nariz cai na bochecha (loop). Com a lâmpada ainda mais para o lado, a sombra do nariz encontra a sombra da bochecha mais distante da luz e deixa ali um triângulo de luz (Rembrandt). A 90 graus, uma metade do rosto fica iluminada (luz dividida). Os ângulos vêm da prática de ensino e variam um pouco de um professor para outro. Não é certo que alguma foto daqui mostre um desses esquemas. A próxima chega perto do último deles, mas o ângulo não foi medido.
+
+[[face]]
 
 **A luz nos olhos.** Os olhos são lisos e úmidos, por isso espelham lâmpadas, janelas e o céu como pequenos pontos claros (catchlights). [O sol do meio-dia em céu limpo dá um pontinho minúsculo](https://digital-photography-school.com/catchlights-in-portraiture/), e um céu nublado ou uma janela grande por perto, uma mancha maior e mais fraca. Em uma foto pronta, esses pontos podem dar pistas de onde estava a luz, de que tamanho era e de quantas luzes havia. Quando a pessoa se vira para a luz ou levanta o queixo, eles mudam de lugar ou somem.
 

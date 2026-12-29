@@ -2,6 +2,10 @@
 
 Uma lente só consegue focar uma distância de cada vez. As coisas um pouco mais próximas ou mais distantes ainda parecem nítidas o bastante, e depois vão ficando suaves aos poucos. A parte que parece nítida, do ponto mais próximo ao mais distante, é a profundidade de campo.
 
+Foque em algo mais próximo ou mais distante, e a parte nítida se desloca junto.
+
+[[cars]]
+
 Ela não tem um limite exato. A nitidez diminui pouco a pouco, e o ponto em que o “nítido” acaba depende do tamanho da foto e de quão de perto você olha.
 
 [[chandeliers]]
@@ -15,6 +19,10 @@ Três coisas agem juntas. Os números daqui foram calculados para uma lente de 5
 **Distância.** Chegue mais perto, e a parte nítida fica mais fina. Em f/8, ela tem cerca de 0,2 metro de profundidade a 1 metro do assunto e cerca de 3,5 metros a 4 metros dele.
 
 **Distância focal.** Do mesmo lugar, uma lente de distância focal maior dá uma parte nítida mais fina. Em f/8, uma lente de 100 mm deixa cerca de 0,2 metro. Se você recuar até o assunto ficar do tamanho de antes, a profundidade volta a ser quase a mesma, mas o fundo distante continua parecendo mais desfocado com essa lente.
+
+As partes suaves podem ficar atrás da parte nítida, na frente dela ou dos dois lados.
+
+[[sides]]
 
 [[doll]]
 

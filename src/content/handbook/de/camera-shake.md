@@ -20,6 +20,8 @@ Bei einem bewegten Motiv ist das anders: Dort verwischt das Motiv, und die unbew
 
 Schauen Sie sich einen kleinen hellen Punkt oder eine dünne Kante in voller Größe an. Eine Spur oder eine doppelte Kante deutet auf Bewegung hin. Ein weicher runder Fleck deutet auf den Fokus hin. Oft kommt beides zusammen, und ein einzelnes Foto reicht vielleicht nicht, um es zu unterscheiden.
 
+[[flower]]
+
 Auch die Größe zählt. Ein Foto, das auf dem Handy klar wirkt, kann auf einem großen Abzug Verwacklung zeigen. Mehr Megapixel verstärken die Verwacklung nicht, aber man kann damit weiter vergrößern und sie entdecken.
 
 [[roofs]]

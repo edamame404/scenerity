@@ -32,7 +32,9 @@ Between houses or hills the sun leaves the ground first and the roofs last.
 
 [[street]]
 
-**After sunset.** The sky still gives light, mostly blue. This is blue hour, and it comes again before sunrise. The deep blue has [a cause of its own](https://www.timeanddate.com/astronomy/blue-hour.html): ozone high in the air takes out red light. Shadows have no sharp edges now. No photo here is certain to show it.
+**After sunset.** The sky still gives light, mostly blue. This is blue hour, and it comes again before sunrise. The deep blue has [a cause of its own](https://www.timeanddate.com/astronomy/blue-hour.html): ozone high in the air takes out red light. Shadows have no sharp edges now. The next photo may show blue hour.
+
+[[blue]]
 
 The light then fades fast. When the sun is 6 degrees below the horizon, the ground gets about 130 times less light than at sunset. In Lviv in late March that takes 32 minutes, so the light halves about every 4 to 5 minutes. In late June it takes 44 minutes. These are our calculations from the same table for a clear sky.
 
@@ -45,6 +47,10 @@ Clouds that the sun still reaches from below can light a street after the sun ha
 **Night.** Lamps are small and close, each one lights only its own patch, and their colours differ.
 
 [[lamps]]
+
+Lamps can also be the subject themselves, and then two colours of light can stand side by side.
+
+[[fair]]
 
 ## What do clouds do?
 

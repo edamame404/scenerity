@@ -5,6 +5,12 @@ summary:
 cover: warsaw/01-came-barrier
 related: [white-balance, kelvin-and-tint, custom-white-balance, white-balance-in-editing, local-edits, flash, time-of-day]
 figures:
+  curtain:
+    kind: photo
+    image: shot:warm-face-cool-window
+    caption:
+      en: The face and the shirt look warm, and the curtain at the window is white with a little blue. What lit the face is outside the frame. Skin and the shirt may be warm in colour themselves, so the photo does not show how much of the warmth is light.
+      uk: Обличчя й кофта мають теплий колір, а завіса на вікні біла з легким синім відтінком. Що освітлювало обличчя, у кадр не потрапило. Шкіра й кофта можуть і самі бути теплого кольору, тож із фото не видно, скільки цього тепла дало світло.
   door:
     kind: photo
     image: lviv/13-kitchen-counter
@@ -12,6 +18,12 @@ figures:
     caption:
       en: Two points on one pale cupboard door. The upper one, close to the strips of light on the ceiling, is clearly yellower. The lower one is close to grey, with a little green. Which lamps were on was not recorded, and some of the yellow may be light reflected from the wooden ceiling.
       uk: Дві точки на одних світлих дверцятах шафи. Верхня, ближча до світлових смуг на стелі, помітно жовтіша. Нижня майже сіра, з легким зеленим відтінком. Які лампи тоді світили, не записано, а частина жовтизни може бути світлом, відбитим від дерев’яної стелі.
+  fountain:
+    kind: photo
+    image: shot:fountain-with-a-yellow-lamp
+    caption:
+      en: The lit inside of the fountain is strong yellow. The columns on the left are a pale greyish beige, and the sky above is nearly white. This is a scan of a film photo. Film has no white balance setting, and the colours depend on the film and the scan too.
+      uk: Підсвічена середина фонтана насичено-жовта. Колони ліворуч світлі, сірувато-бежеві, а небо вгорі майже біле. Це скан плівкового фото. На плівці балансу білого не налаштовують, а кольори залежать ще й від самої плівки та сканування.
   choice:
     kind: steps
     steps:

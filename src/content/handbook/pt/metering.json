@@ -1,5 +1,5 @@
 {
-	"_source": "92dacb69cfef",
+	"_source": "c37c1f182a10",
 	"title": "Medição da luz e trava de exposição",
 	"summary": "A câmera mede a luz no quadro inteiro ou em uma parte pequena dele. A parte medida decide o quanto todo o resto vai ficar claro.",
 	"figures.swan.steps.0.label": "Como no site",
@@ -17,5 +17,6 @@
 	"figures.second-apart.items.0.note": "Muitas penas se juntam em um branco só.",
 	"figures.second-apart.items.1.label": "Um segundo depois",
 	"figures.second-apart.items.1.note": "As penas aparecem, e a água está escura.",
-	"figures.second-apart.caption": "Duas fotos reais, as duas com medição pontual. A segunda é a foto da figura acima, como a câmera a salvou. Pelos ajustes, ela é cerca de um ponto e meio mais escura. O cisne e o quadro se moveram, e o ajuste de alcance dinâmico da câmera também é diferente. O que a área medida cobria não ficou registrado."
+	"figures.second-apart.caption": "Duas fotos reais, as duas com medição pontual. A segunda é a foto da figura acima, como a câmera a salvou. Pelos ajustes, ela é cerca de um ponto e meio mais escura. O cisne e o quadro se moveram, e o ajuste de alcance dinâmico da câmera também é diferente. O que a área medida cobria não ficou registrado.",
+	"figures.against-window.caption": "Duas pessoas na frente de uma janela clara. Lá fora, dá para ver as formas das nuvens, enquanto os rostos e os casacos estão quase pretos. Não ficou registrado qual parte da cena foi medida."
 }

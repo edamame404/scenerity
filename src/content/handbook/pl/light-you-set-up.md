@@ -44,7 +44,11 @@ Bliższa lampa jest też większa z punktu widzenia motywu, więc jej cienie maj
 
 ## Domowa lampa
 
-Goła żarówka jest mała i daje wyraźne cienie. Abażur albo klosz z mlecznego szkła świeci całą powierzchnią, więc cienie mają bardziej miękkie krawędzie, a część światła przepada. Lampa, która stoi w kadrze, może też mieć mniejszy wpływ na zdjęcie, niż się wydaje.
+Goła żarówka jest mała i daje wyraźne cienie. Abażur albo klosz z mlecznego szkła świeci całą powierzchnią, więc cienie mają bardziej miękkie krawędzie, a część światła przepada. Tuż obok motywu taki klosz oświetla części, które są do niego zwrócone, a reszta może pozostać ciemna.
+
+[[head]]
+
+Lampa, która stoi w kadrze, może też mieć mniejszy wpływ na zdjęcie, niż się wydaje.
 
 [[globe]]
 

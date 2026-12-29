@@ -1,7 +1,8 @@
 {
-	"_source": "3c2b94cf6e29",
+	"_source": "326c21259051",
 	"title": "Flash",
 	"summary": "O flash é um clarão muito curto que vem da câmera ou do lado dela. Ele ilumina com força o que está perto e quase não chega ao que está longe.",
+	"figures.night.caption": "O rosto e os braços da pessoa na frente estão muito claros. O poste atrás é cinza-escuro, a árvore e a cerca são ainda mais escuras, e boa parte do resto é quase preta. Parece um flash junto à câmera, mas isso não ficou registrado.",
 	"figures.reach.alt": "Flores de cerejeira rosa-claras iluminadas por flash à noite. Há três retângulos desenhados na metade esquerda: o mais baixo sobre flores claras na frente, o mais alto sobre flores mais apagadas atrás e um pequeno, logo abaixo deste, sobre um vão preto.",
 	"figures.reach.caption": "Flores iluminadas por flash. Em uma escala de 0 (preto) a 100 (branco), as flores do retângulo mais baixo têm luminosidade mediana de cerca de 88: metade do retângulo é mais clara que isso, metade é mais escura. As flores do retângulo mais alto, que parecem estar mais atrás, têm cerca de 43, e o vão abaixo delas, cerca de 2. As distâncias não são conhecidas.",
 	"figures.power.steps.0.label": "Como no site",
@@ -16,5 +17,10 @@
 	"figures.power.caption": "Uma imitação da potência do flash. Ela muda a imagem pronta por igual, e isso só se aproxima de uma mudança de potência porque quase toda a luz aqui parece vir do flash.",
 	"figures.daylight.items.0.label": "De dia",
 	"figures.daylight.items.1.label": "Flash à noite",
-	"figures.daylight.caption": "Flores cor-de-rosa em duas fotos. De dia, a parede atrás dos galhos também está iluminada. À noite, o flash ilumina os galhos, e os vãos entre eles continuam pretos."
+	"figures.daylight.caption": "Flores cor-de-rosa em duas fotos. De dia, a parede atrás dos galhos também está iluminada. À noite, o flash ilumina os galhos, e os vãos entre eles continuam pretos.",
+	"figures.front.items.0.label": "Com luz de frente",
+	"figures.front.items.0.note": "As pontas redondas das fileiras estão iluminadas, e a barra acima delas também.",
+	"figures.front.items.1.label": "Com luz de cima",
+	"figures.front.items.1.note": "As fileiras estão claras em cima, e as pontas redondas delas estão escuras.",
+	"figures.front.caption": "Uma mesma vitrine de doces em duas fotos, com enquadramentos um pouco diferentes. Na primeira, o mais provável é que um flash junto à câmera tenha acrescentado luz de frente. Isso é deduzido da aparência e não ficou registrado. Na segunda, a luz parece vir principalmente das lâmpadas quentes da própria vitrine."
 }

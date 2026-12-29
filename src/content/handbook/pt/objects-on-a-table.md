@@ -10,6 +10,10 @@ Uma colher brilhante mostra o cômodo, a lâmpada e você. Um cartão branco ao 
 
 [Um ex-fotógrafo de museu](https://ganoksin.com/article/photographing-small-art-objects) sugere se esconder atrás de um papel branco com um furo pequeno para a lente. Um filtro que diminui os reflexos no vidro (filtro polarizador) [não funciona em metal sem revestimento](https://theasc.com/article/shot-craft-understanding-polarizing-filters/).
 
+**Xícaras e pratos de cerâmica vitrificada.** O esmalte da cerâmica é uma camada fina, parecida com vidro. Você vê a cor da xícara e, por cima dela, reflexos da lâmpada ou da janela. Quando você move a luz ou a câmera, esses pontos claros mudam de lugar na xícara.
+
+[[cup]]
+
 ## Vidro transparente
 
 O que se vê do vidro transparente são principalmente as bordas. A aparência delas depende do que está atrás, diz [um fabricante de fotômetros](https://sekonic.com/classroom/whiteline-and-blackline-lighting/).

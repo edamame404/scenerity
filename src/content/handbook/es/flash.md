@@ -4,6 +4,10 @@ Un flash añade su propia luz durante una fracción muy pequeña de segundo. Pue
 
 Su luz se debilita deprisa con la distancia. Algo que está al doble de distancia recibe más o menos la cuarta parte de la luz. Por eso una cara cercana puede salir clara mientras la habitación que tiene detrás queda oscura.
 
+[[night]]
+
+También se pueden notar diferencias de distancia más pequeñas, y eso parece ocurrir en las flores de abajo.
+
 [[reach]]
 
 ## Qué cambia cuando lo cambias
@@ -16,7 +20,9 @@ Su luz se debilita deprisa con la distancia. Algo que está al doble de distanci
 
 [[daylight]]
 
-**Dirección.** Un flash junto al objetivo ilumina las cosas con una [luz frontal](handbook:light-direction) y deja [sombras duras](handbook:hard-and-soft-light) justo detrás de ellas. Si lo apuntas a una pared o a un techo blancos (flash rebotado), la luz llega desde una superficie más grande y las sombras se suavizan.
+**Dirección.** Un flash junto al objetivo ilumina las cosas con una [luz frontal](handbook:light-direction) y deja [sombras duras](handbook:hard-and-soft-light) justo detrás de ellas. Si lo apuntas a una pared o a un techo blancos (flash rebotado), la luz llega desde una superficie más grande y las sombras se suavizan. La luz frontal también llega a los lados que las lámparas de arriba dejan oscuros.
+
+[[front]]
 
 **El momento del destello.** En una exposición más larga, el flash puede dispararse al principio (primera cortina) o justo antes del final (segunda cortina o cortina trasera). Con la segunda, una lámpara en movimiento lleva la estela detrás.
 

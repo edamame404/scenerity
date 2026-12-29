@@ -1,6 +1,8 @@
 ## What is kelvin in white balance?
 
-The colour of light can be given as a number, the colour temperature, in kelvin (K). Low numbers stand for orange light, such as an old-style bulb at about 3000 K. High numbers stand for bluish light, such as shade at 7000 or 8000 K.
+The colour of light can be given as a number, the colour temperature, in kelvin (K). Low numbers stand for orange light, such as an old-style bulb at about 3000 K. High numbers stand for bluish light, such as shade at 7000 or 8000 K. Candles are at the orange end of the scale.
+
+[[candles]]
 
 Setting the [white balance](handbook:white-balance) in kelvin tells the camera which light should look white. Many cameras offer about 2500 to 10000 K.
 

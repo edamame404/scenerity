@@ -1,7 +1,10 @@
 {
-	"_source": "1ec17fd5bf22",
+	"_source": "7aec366b1a3b",
 	"title": "Co jest ostre, a co miękkie",
 	"summary": "Ta część sceny, od bliska do daleka, która wygląda ostro (głębia ostrości). Przysłona, odległość i ogniskowa wpływają na nią razem.",
+	"figures.cars.items.0.label": "Ostrość daleko",
+	"figures.cars.items.1.label": "Ostrość blisko",
+	"figures.cars.caption": "Prawie ten sam widok dwa razy. Na pierwszym zdjęciu statek i zmarszczki na morzu są wyraźne, a lusterka samochodów mają miękkie krawędzie. Na drugim wyraźne są lusterka, a statek ma miękki, rozmyty kształt.",
 	"figures.chandeliers.steps.0.label": "Całe zdjęcie",
 	"figures.chandeliers.steps.0.alt": "Rząd kryształowych żyrandoli ciągnący się w głąb ciemności. Trzy ramki zaznaczają fragmenty pierwszego, drugiego i ostatnich.",
 	"figures.chandeliers.steps.0.note": "Ramki pokazują, które fragmenty są powiększone w trzech następnych krokach.",
@@ -16,6 +19,9 @@
 	"figures.chandeliers.steps.3.note": "Plamki są okrągłymi krążkami, a żebra zniknęły.",
 	"figures.chandeliers.edit": "wycięto trzy fragmenty, wszystkie w tej samej skali. Niczego nie rozmyto ani nie wyostrzono.",
 	"figures.chandeliers.caption": "Każdy dalszy żyrandol jest bardziej miękki niż poprzedni. Na małej wersji całego zdjęcia drugi może nadal wyglądać dość wyraźnie.",
+	"figures.sides.items.0.label": "Nieostro z tyłu",
+	"figures.sides.items.1.label": "Nieostro z przodu",
+	"figures.sides.caption": "Na pierwszym zdjęciu roślina na kubku jest wyraźna, a kartka włożona do książki za nim rozmyta. Na drugim wyraźne są małe płytki na kominach, a lampki i przewody przed nimi są nieostre.",
 	"figures.doll.caption": "Miękkość przed głównym motywem. Metalowa krata blisko aparatu rozpływa się w blade kształty, a lalka i ołtarz za nią zachowują szczegóły.",
 	"figures.ring.caption": "Dwa pierścienie na jednych drzwiach. Prawy jest wyraźny, a lewy miękki. Z samego zdjęcia nie da się odczytać, jaka przysłona lub odległość to dała."
 }

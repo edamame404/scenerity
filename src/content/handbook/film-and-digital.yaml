@@ -5,16 +5,18 @@ summary:
 cover: malaga/03-jacaranda
 related: [how-film-works, film-to-digital-and-back, choosing-a-film, exposure, raw-and-jpeg, noise-reduction-and-grain]
 figures:
-  trees:
+  table:
     kind: pair
     items:
-      - image: malaga/03-jacaranda
+      - image: shot:long-table-on-film
         label: { en: Film, uk: Плівка }
-      - image: malaga/19-palm-crown
+        note: { en: "The top of the cloth is almost pure white. The lower left corner is close to black.", uk: "Зверху скатертина майже зовсім біла. Лівий нижній кут близький до чорного." }
+      - image: shot:long-table-digital
         label: { en: Digital, uk: Цифра }
+        note: { en: "The same cloth is a bluish light grey on top, and its folds show.", uk: "Та сама скатертина зверху блакитнувато-сіра, і на ній видно складки." }
     caption:
-      en: Jacarandas on film and a palm on digital, from one album. The place, the light and the lens differ, so the pair does not compare the two materials. The colours also depend on how the film was scanned and how the file was processed.
-      uk: Жакаранди на плівці й пальма на цифрі, з одного альбому. Місце, світло й об’єктив різні, тож ця пара не порівнює самі матеріали. Кольори залежать ще й від того, як плівку сканували і як обробили файл.
+      en: One table with the same four people, on film and as a digital file. The moment and the framing differ too, and which camera made the digital file is not recorded. The film picture is a scan, so its brightness and colours also depend on the scanning.
+      uk: Один стіл і ті самі четверо людей, на плівці та в цифровому файлі. Момент і кадрування теж різні, а якою камерою зроблено цифровий файл, не записано. Плівковий знімок відскановано, тож його яскравість і кольори залежать ще й від сканування.
 sources:
   - { name: "ISO 12232:2019 (free preview): how ISO of digital cameras relates to film", url: "https://cdn.standards.iteh.ai/samples/73758/8c9a7566274849628646a50275693c0f/ISO-12232-2019.pdf" }
   - { name: "Cao and others, DxO Labs, 2012: film and sensor measured side by side", url: "https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf" }

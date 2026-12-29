@@ -1,7 +1,12 @@
 {
-	"_source": "84c589e04184",
+	"_source": "6ddefcb3a78c",
 	"title": "RAW, JPEG i HEIF",
 	"summary": "Plik RAW zachowuje więcej danych i trzeba go wywołać. JPEG jest gotowy od razu i zostawia mniej miejsca na zmiany.",
+	"figures.menu.before.label": "JPEG z aparatu",
+	"figures.menu.before.alt": "Osoba w jasnej koszuli czyta menu w półmroku restauracji. Ściana jest czerwonobrązowa, a koszula kremowa.",
+	"figures.menu.after.label": "RAW wywołany",
+	"figures.menu.after.alt": "Plik RAW z tego samego ujęcia. Ściana jest żółtobrązowa, jasne części koszuli są bliższe bieli, a czerwień na menu jest mocniejsza.",
+	"figures.menu.caption": "Jedno ujęcie, dwa pliki. Ściana jest czerwonobrązowa w pliku JPEG z aparatu, a żółtobrązowa w pliku RAW, który program wywołał bez ręcznych zmian. Obrazy nie pokrywają się dokładnie, a ze zdjęć nie wynika, które kolory były bliższe temu, jak wyglądało wnętrze.",
 	"figures.two-files.steps.0.label": "JPEG z aparatu",
 	"figures.two-files.steps.0.alt": "Oświetlona słońcem willa nad jeziorem pod ciężkimi szarymi chmurami. Kolory są przygaszone i ciepłe, a trawnik, ścieżka i drzewo po lewej prawie czarne.",
 	"figures.two-files.steps.1.label": "JPEG rozjaśniony",

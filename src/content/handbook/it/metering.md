@@ -21,6 +21,10 @@ Su un iPhone e su molti altri telefoni scegli dove misurare toccando lo schermo.
 
 [[second-apart]]
 
+Una persona davanti a una finestra luminosa è un caso frequente. Se misuri la finestra, il volto diventa scuro. Se misuri il volto, diventa più chiaro, ma quello che si vede fuori può diventare bianco.
+
+[[against-window]]
+
 ## Bloccare la misurazione
 
 Puoi misurare un punto e poi inquadrare altro. Un pulsante spesso indicato con AE-L (blocco dell’esposizione) conserva il valore misurato. Su molte fotocamere tenere premuto a metà il pulsante di scatto fa la stessa cosa. Su molti telefoni una pressione prolungata sullo schermo blocca insieme luce e messa a fuoco.

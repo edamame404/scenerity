@@ -21,6 +21,10 @@ On an iPhone and many other phones a tap on the screen picks the place to measur
 
 [[second-apart]]
 
+A person in front of a bright window is a common case. Measure the window, and the face gets dark. Measure the face, and it gets lighter, but the view outside can turn white.
+
+[[against-window]]
+
 ## Locking the measurement
 
 You can measure one place and then frame another. A button often marked AE-L (exposure lock) keeps the measured value. On many cameras, holding the shutter button halfway does the same. On many phones a long press on the screen locks light and focus together.

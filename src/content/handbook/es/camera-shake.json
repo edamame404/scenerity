@@ -1,5 +1,5 @@
 {
-	"_source": "0a075188490e",
+	"_source": "cfdf4e1e3b63",
 	"title": "Cámara estable",
 	"summary": "Los pequeños movimientos de las manos emborronan toda la imagen. Un tiempo más corto, la estabilización o un apoyo reducen el efecto, cada uno a cambio de algo.",
 	"figures.burners.steps.0.label": "Tal como se hizo",
@@ -17,6 +17,9 @@
 	"figures.ways.steps.1.alt": "Los mismos estantes con doce arcos dibujados alrededor del centro del encuadre. Los arcos cercanos a las esquinas son los más largos.",
 	"figures.ways.steps.1.note": "La cámara gira como un volante. Los trazos son cortos cerca del centro y más largos en las esquinas.",
 	"figures.ways.caption": "Las líneas dibujadas muestran cómo se correrían los puntos si la cámara se moviera. La foto en sí no ha cambiado y no tiene estos trazos.",
+	"figures.flower.items.0.label": "Hojas nítidas detrás",
+	"figures.flower.items.1.label": "Trazos detrás",
+	"figures.flower.caption": "La flor se ve poco nítida en las dos fotos. En la primera, las hojas pequeñas de detrás son nítidas, y eso apunta al enfoque. En la segunda, los puntos brillantes de detrás se alargan en trazos cortos, casi verticales a la izquierda e inclinados abajo, como si siguieran unos círculos. Una cámara que girara como un volante podría dejar trazos así, pero no se sabe cómo se sujetó.",
 	"figures.roofs.items.0.alt": "Vista de cerca de un tejado con dos ventanas pequeñas y una chimenea. Las tejas se funden unas con otras, y los bordes son difusos.",
 	"figures.roofs.items.0.label": "Tiempo más largo",
 	"figures.roofs.items.1.alt": "El mismo tejado, más oscuro. Se distinguen las tejas una a una, y los travesaños de las ventanas tienen bordes nítidos.",

@@ -6,7 +6,7 @@
 	},
 	"handbook": {
 		"title": "Manuale di fotografia: fotocamera, luce, colore",
-		"desc": "Manuale di fotografia in 149 articoli brevi, anche per principianti: composizione, luce, fotocamera, colore e fotoritocco, con foto di esempio.",
+		"desc": "Manuale di fotografia in 150 articoli brevi, anche per principianti: composizione, luce, fotocamera, colore e fotoritocco, con foto di esempio.",
 		"h1": "Manuale di fotografia"
 	},
 	"articles": {
@@ -2185,6 +2185,19 @@
 				"consigli di lettura",
 				"ebook di fotografia gratis",
 				"libri di fotografia per iniziare"
+			]
+		},
+		"what-went-wrong-on-a-roll": {
+			"title": "Difetti dei negativi e le loro cause probabili",
+			"desc": "Difetti dei negativi pallidi, scuri, striati, graffiati o torbidi: cause probabili nella fotocamera o nello sviluppo, e che cosa dicono i numeri sul bordo.",
+			"find": [
+				"infiltrazioni di luce pellicola",
+				"rullino bruciato",
+				"rullino vuoto",
+				"graffi sul negativo",
+				"righe sulla pellicola",
+				"pelo sulla foto",
+				"pellicola velata"
 			]
 		}
 	}

@@ -21,12 +21,14 @@
 	"figures.shapes.steps.5.note": "Un panorama garde 55 %. L’appareil argentique Hasselblad XPan utilisait ce format.",
 	"figures.shapes.caption": "La partie assombrie est ce qu’un recadrage dans ce format laisserait de côté. Chaque cadre pourrait aussi être déplacé, et autre chose resterait alors.",
 	"figures.turned.items.0.label": "Image horizontale",
+	"figures.turned.items.0.note": "L’aile latérale est visible jusqu’à la tour qui la termine. La flèche la plus haute touche presque le bord supérieur.",
 	"figures.turned.items.1.label": "Image verticale",
-	"figures.turned.caption": "Les mêmes stores sur deux photos, toutes deux en 3:2. L’image horizontale suit les poutres obliques plus loin vers la droite. L’image verticale donne plus de hauteur aux stores et à l’ombre.",
+	"figures.turned.items.1.note": "Au-dessus de la flèche la plus haute, le ciel remplit un peu plus d’un cinquième de la hauteur. En bas, l’herbe occupe jusqu’à un tiers de la hauteur.",
+	"figures.turned.caption": "Le même palais, presque du même endroit, sur deux photos en 3:2. L’image horizontale montre une plus grande partie du bâtiment vers la droite, l’image verticale plus de ciel au-dessus des flèches et plus d’herbe en bas.",
 	"figures.square.items.0.label": "3:2, cadre d’origine",
 	"figures.square.items.1.alt": "Le même port recadré en carré. Le grand mât est proche du milieu, et les bateaux des deux côtés ont disparu.",
 	"figures.square.items.1.label": "1:1, recadré",
 	"figures.square.edit": "les côtés ont été coupés pour obtenir un carré.",
 	"figures.square.caption": "Les lignes des tiers se déplacent avec les bords. Le grand mât, d’abord à côté de la ligne de droite, se retrouve au milieu de l’image, alors que rien n’a bougé dans le port.",
-	"_source": "da07d5dc7215"
+	"_source": "c0ae904b3891"
 }

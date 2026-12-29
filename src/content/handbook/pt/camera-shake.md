@@ -20,6 +20,8 @@ Com um assunto em movimento é diferente: o assunto fica borrado, e as coisas pa
 
 Olhe para um ponto claro e pequeno ou para uma borda fina em tamanho real. Um rastro ou uma borda dupla indica movimento. Uma mancha redonda e suave indica foco. Muitas vezes os dois se misturam, e uma foto só pode não bastar para saber.
 
+[[flower]]
+
 O tamanho também conta. Uma foto que parece nítida no celular pode mostrar trepidação em uma impressão grande. Mais megapixels não aumentam a trepidação, mas permitem ampliar mais e encontrá-la.
 
 [[roofs]]

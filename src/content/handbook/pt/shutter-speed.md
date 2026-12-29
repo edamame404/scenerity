@@ -16,6 +16,8 @@ Tudo o que se move durante esse tempo deixa um rastro na foto. Se o rastro é cu
 
 O mesmo tempo pode congelar uma coisa e borrar outra. O rastro fica mais comprido quando o assunto é mais rápido, está mais perto ou é ampliado por uma teleobjetiva. Algo que atravessa o quadro deixa um rastro mais comprido do que algo que vem direto na sua direção.
 
+[[dog]]
+
 ## Mover também a câmera
 
 **Acompanhar o assunto (panning).** Gire a câmera junto com um ciclista enquanto o obturador está aberto. O ciclista conserva algum detalhe, e o fundo vira riscos. O tempo depende da velocidade: cerca de 1/250 pode bastar para um carro de corrida, enquanto um corredor a pé pode exigir cerca de 1/40.

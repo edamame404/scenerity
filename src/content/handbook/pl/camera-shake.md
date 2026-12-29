@@ -20,6 +20,8 @@ To coś innego niż ruch motywu: wtedy rozmazuje się motyw, a nieruchome rzeczy
 
 Obejrzyj w pełnym rozmiarze mały jasny punkt albo cienką krawędź. Smuga lub podwójna krawędź wskazuje na ruch. Miękka okrągła plamka wskazuje na nietrafioną ostrość. Często jedno miesza się z drugim i jedno zdjęcie może nie wystarczyć, żeby to rozstrzygnąć.
 
+[[flower]]
+
 Liczy się też wielkość. Zdjęcie, które na telefonie wygląda wyraźnie, na dużej odbitce może ujawnić poruszenie. Więcej megapikseli nie zwiększa drgań, ale pozwala powiększyć zdjęcie bardziej i je znaleźć.
 
 [[roofs]]

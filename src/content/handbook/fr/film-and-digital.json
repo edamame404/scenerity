@@ -1,8 +1,10 @@
 {
-	"_source": "5b244bb0e4e6",
+	"_source": "d0da06384fb5",
 	"title": "Argentique et numérique",
 	"summary": "La lumière, l’objectif, l’ouverture et le temps agissent de la même façon dans les deux cas. La différence commence là où l’image est conservée.",
-	"figures.trees.items.0.label": "Argentique",
-	"figures.trees.items.1.label": "Numérique",
-	"figures.trees.caption": "Des jacarandas en argentique et un palmier en numérique, dans un même album. Le lieu, la lumière et l’objectif diffèrent : ces deux photos ne comparent donc pas les deux supports. Les couleurs dépendent aussi de la façon dont la pellicule a été numérisée et dont le fichier a été traité."
+	"figures.table.items.0.label": "Argentique",
+	"figures.table.items.0.note": "Le haut du tissu est presque d’un blanc pur. Le coin inférieur gauche est proche du noir.",
+	"figures.table.items.1.label": "Numérique",
+	"figures.table.items.1.note": "Le même tissu est d’un gris clair bleuté en haut, et l’on voit ses plis.",
+	"figures.table.caption": "Une même table avec les quatre mêmes personnes, en argentique et en fichier numérique. Le moment et le cadrage diffèrent aussi, et l’on n’a pas noté quel appareil a produit le fichier numérique. La photo argentique est un scan : sa luminosité et ses couleurs dépendent donc aussi de la numérisation."
 }

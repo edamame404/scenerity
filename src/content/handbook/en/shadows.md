@@ -25,9 +25,11 @@ The further the thing is from the surface, the wider the border. Numbers for the
 
 [[gap]]
 
-**What the thing looks like from the light's side.** A shadow is the outline seen from where the light stands. A hand can throw a bird, and a cup lit from straight above throws a round disc.
+**What the thing looks like from the light's side.** A shadow is the outline seen from where the light stands. A hand can throw a bird, and a cup lit from straight above throws a round disc. An upright column throws an upright stripe on a wall.
 
-**What is outside the picture.** A tree, a railing or a person can be present only as a shadow.
+[[stripes]]
+
+**What is outside the picture.** A tree, a railing or a person can be present only as a shadow. How much of the shadow is in the frame changes what it can be taken for.
 
 [[outside]]
 
@@ -59,6 +61,10 @@ Other things colour a shadow too. Whatever stands nearby can send [light of its 
 Blinds, railings, leaves and lace lay a pattern over whatever is behind them. It follows the form of a face or a sofa and can hide it as well. In 1916 [Paul Strand photographed](https://collections.vam.ac.uk/item/O1458182/abstraction-porch-shadows-photograph-paul-strand) little more than the shadows of porch railings on what seems to be a tipped table.
 
 Under trees the spots of light are often round, although the gaps between the leaves are not. Each small gap works like the hole of a [pinhole camera](handbook:pinhole-camera), and [each spot is a picture of the sun](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). On a slanting surface it becomes an oval. During a partial eclipse the spots [turn into crescents](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). A gap 5 metres up gives a spot about 7 by 9 centimetres on level ground with the sun at 45 degrees (our calculation for a tiny gap). The sun moves on by its own width in about two minutes, and the spots move with it.
+
+Larger openings, such as window panes, keep more of their own shape when the wall is near.
+
+[[patterns]]
 
 ## A shadow over a face, and your own
 

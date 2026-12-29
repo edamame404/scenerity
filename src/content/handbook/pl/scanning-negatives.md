@@ -34,6 +34,10 @@ Według nich skan nie może pokazać jedynego właściwego koloru negatywu. Poma
 
 [[finish]]
 
+Dwie klatki, które leżą obok siebie na jednej kliszy, też mogą po zeskanowaniu różnić się jasnością i kolorami.
+
+[[neighbours]]
+
 ## Jakim kosztem
 
 - **Czas.** W tych samych testach jedna klatka zajmowała Plustekowi około 1,5 minuty przy 3600 ppi, a ponad 9 przy 7200 z usuwaniem kurzu. Epson potrzebował na kliszę z 36 klatkami około 2 godzin, także z usuwaniem kurzu.

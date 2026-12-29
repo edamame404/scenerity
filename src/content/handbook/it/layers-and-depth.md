@@ -12,6 +12,8 @@ Una foto non ha una profondità propria. L’occhio la ricava da segni come ques
 
 **Grandezza.** Di due cose che nella realtà sono grandi uguali, quella più piccola nella foto sembra più lontana.
 
+[[lanterns]]
+
 **Trama.** Con la distanza le tegole, l’erba o i ciottoli diventano più piccoli e più fitti, finché si fondono (gradiente di tessitura).
 
 [[roofs]]

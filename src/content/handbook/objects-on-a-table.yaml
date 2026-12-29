@@ -13,6 +13,12 @@ figures:
     caption:
       en: "A pale carton in pale surroundings. On a scale from 0 (black) to 100 (white), its side has a middle lightness of about 87. The grey band beside it has 65 and the wall above 82, so the carton's edge is easiest to see against the band."
       uk: "Світла коробка у світлому оточенні. На шкалі від 0 (чорне) до 100 (біле) її бік має серединну світлість близько 87. Сіра смуга поруч має 65, а стіна вище 82, тож край коробки найлегше побачити на тлі смуги."
+  cup:
+    kind: photo
+    image: shot:shiny-cup-on-cloth
+    caption:
+      en: A glazed cup on cloth. White reflections run along its side and cover the green there. The cloth and the pale base of the cup show no such bright spots.
+      uk: Чашка, вкрита глазур’ю, на тканині. Уздовж її боку тягнуться білі відблиски й закривають там зелений колір. На тканині та світлому денці чашки таких яскравих плям немає.
   bottles:
     kind: photo
     image: malaga/01-coffee

@@ -1,5 +1,5 @@
 {
-	"_source": "f3b8a48ad569",
+	"_source": "ecf871e79ee8",
 	"title": "Światło twarde i miękkie",
 	"summary": "Małe lub odległe źródło światła daje cienie o ostrych krawędziach. Duże, na przykład zachmurzone niebo, daje cienie miękkie albo prawie żadnych.",
 	"figures.soft.items.0.label": "Światło twarde",
@@ -12,6 +12,7 @@
 	"figures.edges.items.1.label": "Miękkie krawędzie",
 	"figures.edges.items.1.note": "Wąskie części liści zlewają się ze sobą, a krawędzie zanikają na ścianie.",
 	"figures.edges.caption": "Cienie dwóch roślin na jasnych ścianach w słońcu, jeden ostry, drugi o zanikających krawędziach. Nie wiadomo, jak daleko od ściany była każda z roślin.",
+	"figures.glass.caption": "W zaznaczonej części prosty bok cienia szklanki ma wyraźną krawędź. Granica plamy światła obok jest bardziej miękka, co pasuje do czegoś, co stoi dalej. To, co tworzy tę granicę, jest poza zdjęciem.",
 	"figures.statues.items.0.label": "Słońce",
 	"figures.statues.items.0.note": "Cień o wyraźnej granicy biegnie w dół po piersi i boku klęczącej postaci.",
 	"figures.statues.items.1.label": "Zachmurzone niebo",
@@ -19,5 +20,6 @@
 	"figures.statues.caption": "Dwie rzeźby pod dwoma rodzajami nieba. Różnią się też kamień, miejsce i forma, a ciemne zacieki na drugiej należą do jej powierzchni, więc ta para pokazuje dwa wyglądy i nie jest testem.",
 	"figures.parasol.caption": "Słońce oświetla tkaninę z góry, a oglądana od dołu w większości świeci. W ogrodzie z tyłu to samo słońce zostawia głęboki, ciemny cień obok jasnej trawy.",
 	"figures.curtains.caption": "Cienkie zasłony świecą na całej szerokości okna. Dwie małe jasne smugi o wyraźnych krawędziach, jedna na siedzisku, druga na podłodze, to światło, które ominęło tkaninę, prawdopodobnie przez szczelinę.",
+	"figures.chairs.caption": "Nasłoneczniona ziemia przy krzesłach jest prawie biała, a górna część wejścia za liśćmi prawie czarna. Na dole wyraźna granica oddziela słońce od cienia.",
 	"figures.subject.caption": "Plama światła ma proste boki, a roślina jest tu obecna tylko jako cień. Splot maty widać w świetle, a w ciemności prawie znika."
 }

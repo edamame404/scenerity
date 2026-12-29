@@ -2,7 +2,11 @@
 
 Obiektyw może ustawić ostrość tylko na jedną odległość naraz. Rzeczy trochę bliższe lub dalsze wciąż wyglądają dość ostro, a potem powoli robią się miękkie. Ta część, która wygląda ostro, od bliższego końca do dalszego, to głębia ostrości.
 
-Nie ma ona wyraźnej granicy. Ostrość zanika stopniowo, a to, gdzie kończy się „ostre”, zależy od wielkości zdjęcia i od tego, jak uważnie patrzysz.
+Gdy ustawisz ostrość na coś bliższego lub dalszego, przesunie się też ostra część.
+
+[[cars]]
+
+Głębia ostrości nie ma wyraźnej granicy. Ostrość zanika stopniowo, a to, gdzie kończy się „ostre”, zależy od wielkości zdjęcia i od tego, jak uważnie patrzysz.
 
 [[chandeliers]]
 
@@ -15,6 +19,10 @@ Działają tu razem trzy rzeczy. Podane liczby obliczono dla obiektywu 50 mm na 
 **Odległość.** Gdy podchodzisz bliżej, ostra część robi się cieńsza. Przy f/8 ma około 0,2 metra głębokości z odległości 1 metra i około 3,5 metra z odległości 4 metrów.
 
 **Ogniskowa.** Z tego samego miejsca dłuższy obiektyw daje cieńszą ostrą część. Przy f/8 obiektyw 100 mm zostawia około 0,2 metra. Jeśli cofniesz się tak, żeby główny motyw był tej samej wielkości co przedtem, głębia znów będzie prawie taka sama, ale dalekie tło z dłuższym obiektywem nadal będzie wyglądać na bardziej rozmyte.
+
+Nieostre części mogą leżeć za ostrą, przed nią albo po obu jej stronach.
+
+[[sides]]
 
 [[doll]]
 

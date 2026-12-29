@@ -2,9 +2,13 @@
 
 Light has a colour. An old-style light bulb gives orange light, and open shade on a sunny day is bluish. You rarely notice, because your eyes adapt and white paper keeps looking white.
 
-A camera has to be told, or it has to guess. White balance names the light that should count as white. The camera then shifts all colours so that white and grey things in that light come out without a tint. A tint that remains is called a colour cast.
+A camera has to be told, or it has to guess. White balance names the light that should count as white. The camera then shifts all colours so that white and grey things in that light come out without a tint.
 
 [[house]]
+
+A tint that remains is called a colour cast. It is easy to notice on things you are used to seeing white, such as a shirt or a tablecloth.
+
+[[cast]]
 
 ## What changes when you change it
 

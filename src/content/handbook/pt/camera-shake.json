@@ -1,5 +1,5 @@
 {
-	"_source": "0a075188490e",
+	"_source": "cfdf4e1e3b63",
 	"title": "Câmera firme",
 	"summary": "Pequenos movimentos das mãos borram a imagem inteira. Um tempo mais curto, a estabilização ou um apoio reduzem isso, e cada um tem seu custo.",
 	"figures.burners.steps.0.label": "Como foi tirada",
@@ -17,6 +17,9 @@
 	"figures.ways.steps.1.alt": "As mesmas prateleiras com doze arcos desenhados em volta do meio do quadro. Os arcos perto dos cantos são os mais longos.",
 	"figures.ways.steps.1.note": "A câmera gira como um volante. Os rastros são curtos perto do meio e mais longos nos cantos.",
 	"figures.ways.caption": "As linhas desenhadas mostram como os pontos ficariam borrados se a câmera se movesse. A foto em si não foi alterada e não tem esses rastros.",
+	"figures.flower.items.0.label": "Folhas nítidas atrás",
+	"figures.flower.items.1.label": "Rastros atrás",
+	"figures.flower.caption": "A flor está pouco nítida nas duas fotos. Na primeira, as folhas pequenas atrás dela estão nítidas, o que indica foco. Na segunda, os pontos claros atrás dela viraram traços curtos, quase verticais à esquerda e inclinados embaixo, como se estivessem sobre círculos. Uma câmera que girasse como um volante poderia deixar rastros assim, mas não se sabe como ela foi segurada.",
 	"figures.roofs.items.0.alt": "Um telhado com duas janelas pequenas e uma chaminé, visto de perto. As telhas se misturam em um borrão, e as bordas são pouco nítidas.",
 	"figures.roofs.items.0.label": "Tempo mais longo",
 	"figures.roofs.items.1.alt": "O mesmo telhado, mais escuro. Dá para distinguir cada telha, e as divisões das janelas têm bordas nítidas.",

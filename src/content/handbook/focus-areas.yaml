@@ -43,6 +43,16 @@ figures:
     caption:
       en: Two photos taken nine seconds apart with the same settings. The camera recorded where its focus point was, in the first on plain sky at the upper left, in the second on the ship. The first came out blurred all over. The framing moved a little.
       uk: Два фото, зроблені з різницею в дев’ять секунд з однаковими налаштуваннями. Камера записала, де була точка фокусування, на першому на рівному небі вгорі ліворуч, на другому на пароплаві. Перше вийшло розмитим повністю. Кадр трохи змістився.
+  statue:
+    kind: pair
+    items:
+      - image: shot:statue-soft-trees-sharp
+        label: { en: Far shore in focus, uk: У фокусі дальній берег }
+      - image: shot:statue-sharp-trees-soft
+        label: { en: Statue in focus, uk: У фокусі статуя }
+    caption:
+      en: In the first photo the statue is blurred, and the thin branches on the far shore are clear. In the second the folds and the carving of the statue are clear, and the branches are a little soft. Which focus area was used is not known.
+      uk: На першому фото статуя розмита, а тонкі гілки на дальньому березі чіткі. На другому чіткі складки й різьблення статуї, а гілки трохи розмиті. Яку зону фокусування використано, невідомо.
   cat:
     kind: photo
     image: cote-d-azur/13-cat-on-wall

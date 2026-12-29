@@ -1,7 +1,9 @@
 {
 	"title": "Plusieurs sortes de lumière à la fois",
 	"summary": "Une lampe et une fenêtre sur la même photo ont deux couleurs de lumière. Un seul réglage de la balance des blancs peut convenir à l’une d’elles, ou se situer quelque part entre les deux.",
+	"figures.curtain.caption": "Le visage et le haut que porte la personne ont une couleur chaude, et le rideau de la fenêtre est blanc avec un peu de bleu. Ce qui éclairait le visage est hors du cadre. La peau et le vêtement peuvent être eux-mêmes de couleur chaude : la photo ne montre donc pas quelle part de cette chaleur vient de la lumière.",
 	"figures.door.caption": "Deux points sur une même porte de placard claire. Celui du haut, proche des bandes lumineuses du plafond, est nettement plus jaune. Celui du bas est proche du gris, avec un peu de vert. On n’a pas noté quelles lampes étaient allumées, et une partie du jaune peut être de la lumière renvoyée par le plafond en bois.",
+	"figures.fountain.caption": "L’intérieur éclairé de la fontaine est d’un jaune intense. Les colonnes de gauche sont d’un beige pâle un peu gris, et le ciel, en haut, est presque blanc. C’est le scan d’une photo sur pellicule. Une pellicule n’a pas de réglage de balance des blancs, et les couleurs dépendent aussi de la pellicule et du scan.",
 	"figures.choice.steps.0.label": "Version publiée",
 	"figures.choice.steps.0.alt": "Une cuisine avec un long plan de travail blanc, deux vases blancs et des bandes lumineuses au plafond. Le haut de la grande porte de placard, à gauche, est jaunâtre, et sa partie basse est plus grise.",
 	"figures.choice.steps.0.note": "Le haut de la porte est jaunâtre, et le plan de travail est presque neutre.",
@@ -17,5 +19,5 @@
 	"figures.choice.edit": "un seul changement de couleur, du bleu à l’orange et du vert au rose, appliqué chaque fois à toute la photo.",
 	"figures.choice.caption": "Une imitation de trois réglages de la balance des blancs, faite à partir de la photo terminée. Un appareil photo ou un fichier RAW donnerait des couleurs un peu différentes.",
 	"figures.barrier.caption": "Le même capot clair en deux points. Celui du haut est bleuté. Celui du bas, à côté de la lumière rouge, est rose.",
-	"_source": "5c13b9060847"
+	"_source": "b75837f12145"
 }

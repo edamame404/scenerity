@@ -1,6 +1,8 @@
 ## What is mixed lighting?
 
-Stand in a room in the evening with a lamp on and some blue light still in the window. A sheet of paper looks white to you in both places. In a photo it can come out orange beside the lamp and blue beside the window.
+Stand in a room in the evening with a lamp on and some blue light still in the window. A sheet of paper looks white to you in both places. In a photo it can come out orange beside the lamp and blue beside the window. A person lit by the lamp can come out warm while the window behind looks cool.
+
+[[curtain]]
 
 [White balance](handbook:white-balance) tells the camera which colour of light to treat as white, and one setting covers the whole frame. When two kinds of light meet (mixed lighting), at least one of them keeps a tint.
 
@@ -10,7 +12,9 @@ Stand in a room in the evening with a lamp on and some blue light still in the w
 
 **Set for the lamp.** Things lit by the lamp look plain white. Things lit by the window turn blue.
 
-**Set for the window.** Daylight looks plain, and the lamp glows yellow or orange.
+**Set for the window.** Daylight looks plain, and the lamp glows yellow or orange. Outdoors this can be seen when lamps are on and the sky is still light.
+
+[[fountain]]
 
 **Set between them.** Both tints stay, each weaker.
 

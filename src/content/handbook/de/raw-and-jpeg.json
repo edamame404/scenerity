@@ -1,7 +1,12 @@
 {
-	"_source": "84c589e04184",
+	"_source": "6ddefcb3a78c",
 	"title": "RAW, JPEG und HEIF",
 	"summary": "Eine RAW-Datei bewahrt mehr Daten und muss entwickelt werden. Ein JPEG ist sofort fertig und lässt weniger Spielraum für Änderungen.",
+	"figures.menu.before.label": "JPEG aus der Kamera",
+	"figures.menu.before.alt": "Eine Person in einem hellen Shirt liest in einem schummrigen Restaurant eine Speisekarte. Die Wand ist rötlich braun und das Shirt cremefarben.",
+	"figures.menu.after.label": "RAW entwickelt",
+	"figures.menu.after.alt": "Die RAW-Datei derselben Aufnahme. Die Wand ist gelblich braun, die hellen Teile des Shirts sind näher an Weiß, und das Rot auf der Speisekarte ist kräftiger.",
+	"figures.menu.caption": "Eine Aufnahme, zwei Dateien. Die Wand ist im JPEG aus der Kamera rötlich braun und in der RAW-Datei, die ein Programm ohne Änderungen von Hand entwickelt hat, gelblich braun. Die beiden Bilder decken sich nicht genau, und an den Fotos lässt sich nicht erkennen, welche Farben näher an denen im Raum waren.",
 	"figures.two-files.steps.0.label": "JPEG aus der Kamera",
 	"figures.two-files.steps.0.alt": "Eine sonnenbeschienene Villa an einem See unter schweren grauen Wolken. Die Farben sind gedämpft und warm, und der Rasen, der Weg und der Baum links sind fast schwarz.",
 	"figures.two-files.steps.1.label": "JPEG aufgehellt",

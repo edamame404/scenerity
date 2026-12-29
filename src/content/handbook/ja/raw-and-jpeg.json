@@ -1,7 +1,12 @@
 {
-	"_source": "84c589e04184",
+	"_source": "6ddefcb3a78c",
 	"title": "RAW、JPEG、HEIF",
 	"summary": "RAWファイルは多くのデータを残しますが、現像が必要です。JPEGはすぐに使えますが、あとから変えられる余地は少なくなります。",
+	"figures.menu.before.label": "カメラのJPEG",
+	"figures.menu.before.alt": "薄暗いレストランで、淡い色のシャツを着た人がメニューを読んでいる。壁は赤みがかった茶色で、シャツはクリーム色。",
+	"figures.menu.after.label": "現像したRAW",
+	"figures.menu.after.alt": "同じ撮影のRAWファイル。壁は黄色みがかった茶色で、シャツの明るい部分はより白に近く、メニューの赤はより濃い。",
+	"figures.menu.caption": "1回の撮影でできた、2つのファイルです。壁は、カメラのJPEGでは赤みがかった茶色、ソフトが手動の調整なしで現像したRAWファイルでは黄色みがかった茶色です。2つの画像はぴったりとは重なりません。どちらの色が実際の部屋に近かったかは、写真からはわかりません。",
 	"figures.two-files.steps.0.label": "カメラのJPEG",
 	"figures.two-files.steps.0.alt": "重い灰色の雲の下、日の当たる湖畔の邸宅。色は落ち着いて暖かみがあり、芝生、小道、左の木はほとんど黒い。",
 	"figures.two-files.steps.1.label": "明るくしたJPEG",

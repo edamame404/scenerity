@@ -34,6 +34,10 @@ Er sagt auch, dass ein Scan nicht die eine richtige Farbe eines Negativs zeigen 
 
 [[finish]]
 
+Auch zwei Bilder, die auf einem Film nebeneinanderliegen, können zu Dateien mit unterschiedlicher Helligkeit und Farbe werden.
+
+[[neighbours]]
+
 ## Was das kostet
 
 - **Zeit.** In denselben Tests brauchte der Plustek für ein Bild etwa 1,5 Minuten bei 3600 ppi und über 9 bei 7200 mit Staubentfernung. Für einen Film mit 36 Bildern brauchte der Epson etwa 2 Stunden, ebenfalls mit Staubentfernung.

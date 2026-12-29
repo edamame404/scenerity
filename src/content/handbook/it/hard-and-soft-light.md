@@ -16,6 +16,10 @@ La differenza dipende da quanto appare grande la luce dal punto in cui si trova 
 
 [[edges]]
 
+Una sola foto può contenere, fianco a fianco, un bordo netto e uno più morbido.
+
+[[glass]]
+
 Dura e morbida non dicono nulla su quanto è forte la luce. La luce di una piccola torcia può essere debole e dura, e quella di un cielo nuvoloso e luminoso è forte e morbida.
 
 Non dicono nemmeno quanto è scura un’ombra. Questo dipende dalla luce che arriva da altre parti. In uno studio nero o molto grande [le ombre restano nere](https://broncolor.swiss/news/famous-five-what-is-coverage-edge-transfer-shadow-definition-shadow-contrast-highlights) dove niente le illumina, mentre in una stanza piccola e chiara i muri vi mandano luce. I modi per aprire un’ombra o lasciarla diventare nera sono nell’articolo sulle [ombre](handbook:shadows).
@@ -77,6 +81,10 @@ Conta quanta parte della stoffa è illuminata. Se la lampada le sta subito dietr
 - La luce morbida dà poche ombre nette, quindi le cose piatte possono sembrare ancora più piatte. Anche la [direzione della luce](handbook:light-direction) si riconosce meno.
 - Un telo davanti a una lampada o al sole toglie una parte della luce. Quello di [questa lezione](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) ha tolto due stop, cioè ne ha lasciato un quarto. La foto ha allora bisogno di un tempo più lungo, di un’apertura più grande o di un ISO più alto.
 - Quando modifichi la foto, i cursori rendono le ombre più chiare o più scure e ne lasciano la forma e il bordo come sono stati registrati. Dipingere sull’immagine può cambiare l’una e l’altro. Nelle stampe di Bill Brandt [un museo ha trovato](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) della pittura nera che rendeva le ombre più dense, e in alcuni punti ne creava dove non ce n’erano.
+
+La prossima foto ha parti molto chiare e parti molto scure vicine tra loro.
+
+[[chairs]]
 
 ## L’ombra come soggetto
 

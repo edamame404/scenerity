@@ -53,6 +53,12 @@ figures:
     caption:
       en: The same wall with and without a break in the pattern.
       uk: Та сама стіна з порушенням візерунка і без нього.
+  bottle:
+    kind: photo
+    image: shot:one-bottle-in-front
+    caption:
+      en: Rows of bottles with nearly the same shape. The one on the counter has that shape too, but it stands apart from the rows, looks larger and has sharper edges than the bottles on the left.
+      uk: Ряди пляшечок майже однакової форми. Та, що на стійці, має таку саму форму, але стоїть окремо від рядів, здається більшою і має різкіші краї, ніж пляшечки ліворуч.
   stump:
     kind: photo
     image: vienna/14-stump-close

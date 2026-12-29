@@ -16,6 +16,10 @@ La différence vient de la taille que semble avoir la source de lumière depuis 
 
 [[edges]]
 
+Une même photo peut contenir côte à côte un bord net et un bord plus doux.
+
+[[glass]]
+
 Dure et douce ne disent rien de la force de la lumière. Une petite lampe de poche peut être faible et dure, et un ciel nuageux lumineux donne une lumière forte et douce.
 
 Ces mots ne disent pas non plus à quel point une ombre est sombre. Cela dépend de la lumière qui arrive d’ailleurs. Dans un studio noir ou très grand, [les ombres restent noires](https://broncolor.swiss/news/famous-five-what-is-coverage-edge-transfer-shadow-definition-shadow-contrast-highlights) partout où rien ne les éclaire ; dans une petite pièce claire, les murs y envoient de la lumière. Les façons d’éclaircir une ombre ou de la laisser devenir noire sont dans [les ombres en photographie](handbook:shadows).
@@ -77,6 +81,10 @@ Ce qui compte, c’est l’étendue de tissu éclairée. Si la lampe est juste d
 - La lumière douce donne peu d’ombres nettes, et les choses plates peuvent donc paraître encore plus plates. La [direction de la lumière](handbook:light-direction) est aussi plus difficile à voir.
 - Un tissu devant une lampe ou devant le soleil retient une partie de la lumière. Celui de [cette leçon](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) retenait deux crans, ce qui laisse un quart. La photo demande alors un temps de pose plus long, une ouverture plus grande ou une sensibilité ISO plus élevée.
 - Les curseurs de retouche éclaircissent ou assombrissent les ombres et laissent leur forme et leur bord tels qu’ils ont été enregistrés. Peindre sur une image peut changer les deux. Sur des tirages de Bill Brandt, [un musée a trouvé](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) de la peinture noire qui rendait des ombres plus denses, et des ombres peintes là où il n’y en avait pas.
+
+La photo suivante a des parties très claires et des parties très sombres proches les unes des autres.
+
+[[chairs]]
 
 ## L’ombre comme sujet
 

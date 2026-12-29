@@ -12,6 +12,8 @@ Viele Kameras können von einer Aufnahme zwei Dateien speichern, eine RAW-Datei 
 
 **Was sich später noch wählen lässt.** In einer RAW-Datei können Sie [Weißabgleich](handbook:white-balance-in-editing), [Bildstil](handbook:picture-styles) und Schärfung noch wählen, als wäre es das erste Mal. In einem JPEG sind sie schon ins Bild eingerechnet, und jede Bearbeitung geht davon aus. Der Fokus, die Bewegungsunschärfe und das Licht, das den Sensor erreicht hat, stehen in beiden fest.
 
+[[menu]]
+
 **Abstufungen zwischen Dunkel und Hell.** Ein JPEG hat meist 256 Stufen für jede Farbe (8 Bit). RAW-Dateien haben oft 4096 oder 16.384 (12 oder 14 Bit), und HEIF-Dateien mancher Kameras haben 1024 (10 Bit). Ohne Bearbeitung ist der Unterschied schwer zu sehen. Werden dunkle Teile stark aufgehellt, rücken die wenigen Stufen dort auseinander.
 
 [[two-files]]

@@ -8,6 +8,10 @@ Praca składa się z trzech części: planu, wyboru i ułożenia kolejności. Mo
 
 Ograniczenie pomaga zdecydować, co należy do cyklu. Może to być jedna ulica, jedna godzina, jeden kolor albo jeden obiektyw. Pomaga też zdanie: „mewy i stare kamienie w jednym mieście”. Podczas fotografowania notuj, czego jeszcze brakuje, na przykład szerokiego widoku, zbliżenia albo spokojnego obrazu między dwoma pełnymi szczegółów.
 
+Kilka zdjęć może też połączyć jedno małe miejsce. Na zdjęciach poniżej schody pozostają te same, a zmieniają się woda, odległość i kąt.
+
+[[steps]]
+
 ## Wybór
 
 Obejrzyj wszystko w małym rozmiarze i naraz. Fotografowie pracujący na kliszy robią odbitkę całej rolki na jednym arkuszu, każde zdjęcie w wielkości swojego negatywu (stykówka). To samo dają miniatury na ekranie albo tanie małe odbitki.

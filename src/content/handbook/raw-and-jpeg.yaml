@@ -5,6 +5,19 @@ summary:
 cover: tuscany/31-vespa
 related: [histogram-and-clipping, colour-space, white-balance-in-editing, export, picture-styles]
 figures:
+  menu:
+    kind: compare
+    before:
+      image: shot:reading-a-menu-camera-picture
+      label: { en: JPEG from the camera, uk: JPEG з камери }
+      alt: { en: "A person in a pale shirt reads a menu in a dim restaurant. The wall is reddish brown and the shirt is cream.", uk: "Людина у світлій футболці читає меню в напівтемному ресторані. Стіна червонувато-коричнева, а футболка кремова." }
+    after:
+      image: shot:reading-a-menu-raw
+      label: { en: RAW developed, uk: RAW проявлено }
+      alt: { en: "The RAW file of the same shot. The wall is yellowish brown, the light parts of the shirt are closer to white, and the red on the menu is stronger.", uk: "Файл RAW того самого кадру. Стіна жовтувато-коричнева, світлі місця футболки ближчі до білого, а червоне на меню насиченіше." }
+    caption:
+      en: One shot, two files. The wall is reddish brown in the camera's JPEG and yellowish brown in the RAW file, which a program developed with no changes made by hand. The two do not line up exactly, and the photos do not tell which colours were closer to the room.
+      uk: Один кадр, два файли. У JPEG з камери стіна червонувато-коричнева, а у файлі RAW, який програма проявила без ручних змін, жовтувато-коричнева. Обидва зображення збігаються не зовсім точно, і з них не видно, де кольори ближчі до тих, що були в залі.
   two-files:
     kind: steps
     steps:

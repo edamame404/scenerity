@@ -1,5 +1,5 @@
 {
-	"_source": "0a075188490e",
+	"_source": "cfdf4e1e3b63",
 	"title": "Ruhige Kamera",
 	"summary": "Kleine Bewegungen der Hände machen das ganze Bild unscharf. Eine kürzere Zeit, ein Bildstabilisator oder fester Halt verringern das, und alles hat seinen Preis.",
 	"figures.burners.steps.0.label": "Wie aufgenommen",
@@ -17,6 +17,9 @@
 	"figures.ways.steps.1.alt": "Dieselben Regale mit zwölf gezeichneten Bögen um die Bildmitte. Die Bögen nahe den Ecken sind am längsten.",
 	"figures.ways.steps.1.note": "Die Kamera dreht sich wie ein Lenkrad. Die Spuren sind nahe der Mitte kurz und an den Ecken länger.",
 	"figures.ways.caption": "Gezeichnete Linien zeigen, wie Punkte verwischen würden, wenn sich die Kamera bewegte. Das Foto selbst ist unverändert und hat diese Spuren nicht.",
+	"figures.flower.items.0.label": "Klare Blätter dahinter",
+	"figures.flower.items.1.label": "Spuren dahinter",
+	"figures.flower.caption": "Die Blüte ist auf beiden Fotos unscharf. Auf dem ersten sind die kleinen Blätter dahinter klar, und das deutet auf den Fokus hin. Auf dem zweiten sind die hellen Punkte dahinter zu kurzen Strichen gezogen, links fast senkrecht und unten schräg, als lägen sie auf Kreisen. Eine Kamera, die sich wie ein Lenkrad gedreht hat, könnte solche Spuren hinterlassen, aber wie sie gehalten wurde, ist nicht bekannt.",
 	"figures.roofs.items.0.alt": "Ein Ziegeldach mit zwei kleinen Fenstern und einem Schornstein aus der Nähe. Die Ziegel sind ineinander verwischt, und die Kanten sind weich.",
 	"figures.roofs.items.0.label": "Längere Zeit",
 	"figures.roofs.items.1.alt": "Dasselbe Dach, dunkler. Einzelne Ziegel lassen sich unterscheiden, und die Fenstersprossen haben klare Kanten.",

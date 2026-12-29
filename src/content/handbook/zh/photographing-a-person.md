@@ -8,6 +8,10 @@
 
 站得远一些又想让人填满画面，可以变焦，也可以裁剪。[距离与焦距](handbook:distance-and-focal-length)里有两项研究，比较了从近处和远处拍的脸。
 
+人拍进来得越多，周围的环境通常也会拍进来得越多。
+
+[[bench]]
+
 ## 在窗边
 
 让人坐下，[一侧朝着窗户](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/)。脸上靠窗的一边亮，另一边暗一些。

@@ -44,7 +44,11 @@ A nearer lamp is also larger from the subject's point of view, so its shadows ge
 
 ## A lamp from home
 
-A bare bulb is small and gives clear shadows. A shade or a globe of milky glass shines with its whole surface, so the shadows get softer edges, and part of the light is lost. A lamp that stands in the picture may also do less than it seems.
+A bare bulb is small and gives clear shadows. A shade or a globe of milky glass shines with its whole surface, so the shadows get softer edges, and part of the light is lost. Right beside a subject, such a globe lights the parts that face it, and the rest can stay dark.
+
+[[head]]
+
+A lamp that stands in the picture may also do less than it seems.
 
 [[globe]]
 

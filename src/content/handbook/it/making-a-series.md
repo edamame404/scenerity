@@ -8,6 +8,10 @@ Il lavoro ha tre parti: progettare, scegliere e ordinare. Si possono fare anche 
 
 Un limite aiuta a decidere che cosa ne fa parte. Può essere una sola strada, un’ora, un colore o un obiettivo. Aiuta anche una frase: «gabbiani e vecchie pietre in una città». Mentre scatti, annota che cosa manca ancora, per esempio una veduta ampia, una ravvicinata o un’immagine tranquilla tra due affollate.
 
+Anche un solo piccolo luogo può tenere insieme alcune foto. Nelle foto qui sotto i gradini restano gli stessi, mentre cambiano l’acqua, la distanza e l’angolazione.
+
+[[steps]]
+
 ## Scegliere
 
 Guarda tutto in piccolo e tutto insieme. Chi fotografa su pellicola stampa un intero rullino su un solo foglio, con ogni immagine piccola quanto il suo negativo (provino a contatto). Le miniature su uno schermo o piccole stampe economiche fanno lo stesso lavoro.

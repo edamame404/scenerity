@@ -1,6 +1,8 @@
 ## Was ist Mischlicht?
 
-Stellen Sie sich abends in ein Zimmer, in dem eine Lampe brennt, während im Fenster noch etwas blaues Licht steht. Ein Blatt Papier sieht für Sie an beiden Stellen weiß aus. Auf einem Foto kann es neben der Lampe orange und neben dem Fenster blau werden.
+Stellen Sie sich abends in ein Zimmer, in dem eine Lampe brennt, während im Fenster noch etwas blaues Licht steht. Ein Blatt Papier sieht für Sie an beiden Stellen weiß aus. Auf einem Foto kann es neben der Lampe orange und neben dem Fenster blau werden. Ein Mensch im Licht der Lampe kann warm wirken, während das Fenster dahinter kalt aussieht.
+
+[[curtain]]
 
 Der [Weißabgleich](handbook:white-balance) sagt der Kamera, welche Lichtfarbe sie als weiß behandeln soll, und eine Einstellung gilt für das ganze Bild. Treffen zwei Arten von Licht zusammen (Mischlicht), behält mindestens eine davon eine Tönung.
 
@@ -10,7 +12,9 @@ Der [Weißabgleich](handbook:white-balance) sagt der Kamera, welche Lichtfarbe s
 
 **Auf die Lampe abgestimmt.** Was die Lampe beleuchtet, sieht einfach weiß aus. Was vom Fenster beleuchtet wird, wird blau.
 
-**Auf das Fenster abgestimmt.** Das Tageslicht wirkt neutral, und die Lampe leuchtet gelb oder orange.
+**Auf das Fenster abgestimmt.** Das Tageslicht wirkt neutral, und die Lampe leuchtet gelb oder orange. Draußen ist das zu sehen, wenn Lampen brennen und der Himmel noch hell ist.
+
+[[fountain]]
 
 **Dazwischen.** Beide Tönungen bleiben, jede etwas schwächer.
 

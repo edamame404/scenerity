@@ -1,5 +1,5 @@
 {
-	"_source": "e8a6cd26bab0",
+	"_source": "44223263ac52",
 	"title": "Balans bieli",
 	"summary": "Światło lampy, słońca i cienia ma różne kolory. Balans bieli mówi aparatowi, które z nich traktować jako białe.",
 	"figures.house.steps.0.label": "Jak zapisał aparat",
@@ -12,5 +12,10 @@
 	"figures.house.steps.2.alt": "Ten sam dom w chłodniejszych kolorach. Ściana i niebo są niebieskie, a nasady komina nadal pomarańczowe.",
 	"figures.house.steps.2.note": "Balans bieli 4000 K. Ściana i niebo robią się niebieskie. Nasady komina pozostają pomarańczowe.",
 	"figures.house.caption": "Jeden plik RAW wywołany trzy razy. Różni się tylko balans bieli, a wszystkie kolory przesuwają się razem, zarówno niebo, jak i ściana. Użyto tu kolorów samego programu, więc JPEG z aparatu wyglądałby inaczej.",
+	"figures.cast.items.0.label": "Koszula w cieniu",
+	"figures.cast.items.0.note": "Koszula jest wyraźnie niebieska. To balans bieli zapisany przez aparat.",
+	"figures.cast.items.1.label": "Tkanina na stole",
+	"figures.cast.items.1.note": "Tkanina jest bladoniebieska, a drewno zachowuje ciepły kolor.",
+	"figures.cast.caption": "Dwa zdjęcia, na których jasna tkanina wygląda na niebieską. Pierwsze to plik RAW i na jego kolor miał też wpływ program, który go wywołał. Drugie to skan zdjęcia na kliszy. Niebieski może tu pochodzić od cienia, kliszy albo skanu, a sama tkanina może być lekko niebieska.",
 	"figures.lamp.caption": "To zdjęcie wypełnia kolor pomarańczowy. Z samego obrazu nie da się odczytać, ile go pochodzi od żarówki, kloszy, sufitu, a ile z obróbki zdjęcia."
 }

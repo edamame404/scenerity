@@ -6,7 +6,7 @@
 	},
 	"handbook": {
 		"title": "Photography handbook: camera, light, composition",
-		"desc": "A photography handbook in plain words: 149 short articles on composition, light, camera settings, colour and editing, with sample photos.",
+		"desc": "A photography handbook in plain words: 150 short articles on composition, light, camera settings, colour and editing, with sample photos.",
 		"h1": "Photography handbook"
 	},
 	"articles": {
@@ -2368,6 +2368,22 @@
 				"free photography ebooks",
 				"ways of seeing",
 				"ansel adams"
+			]
+		},
+		"what-went-wrong-on-a-roll": {
+			"title": "Film negative problems and their likely causes",
+			"desc": "Pale, dark, streaked, scratched or cloudy negatives: likely causes in the camera or in developing, and what the numbers along the film's edge tell you.",
+			"find": [
+				"light leak on film",
+				"film light leaks",
+				"blank film roll",
+				"film came out blank",
+				"scratches on negatives",
+				"lines on film photos",
+				"hair on film photos",
+				"streaks on film",
+				"foggy film",
+				"why is my film black"
 			]
 		}
 	}

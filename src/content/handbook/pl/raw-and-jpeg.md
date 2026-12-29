@@ -12,6 +12,8 @@ Wiele aparatów potrafi zapisać z jednego ujęcia dwa pliki: RAW i gotowe zdję
 
 **Wybory odłożone na później.** W pliku RAW [balans bieli](handbook:white-balance-in-editing), [styl obrazów](handbook:picture-styles) i wyostrzenie można nadal wybrać tak, jakby robiło się to po raz pierwszy. W pliku JPEG są już wmieszane w obraz i obróbka zaczyna się od tego miejsca. Ustawienie ostrości, rozmycie ruchu i światło, które dotarło do matrycy, są w obu plikach przesądzone.
 
+[[menu]]
+
 **Stopnie między ciemnym a jasnym.** JPEG ma zwykle 256 stopni na każdy kolor (8 bitów). Pliki RAW często mają ich 4096 lub 16 384 (12 lub 14 bitów), a pliki HEIF z niektórych aparatów 1024 (10 bitów). Bez obróbki różnicę trudno zobaczyć. Gdy ciemne części mocno się rozjaśnia, nieliczne stopnie, które tam są, oddalają się od siebie.
 
 [[two-files]]

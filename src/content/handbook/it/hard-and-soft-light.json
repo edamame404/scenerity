@@ -1,5 +1,5 @@
 {
-	"_source": "f3b8a48ad569",
+	"_source": "ecf871e79ee8",
 	"title": "Luce dura e luce morbida",
 	"summary": "Una luce piccola o lontana dà ombre con bordi netti. Una luce grande, come un cielo nuvoloso, dà ombre morbide o quasi nessuna.",
 	"figures.soft.items.0.label": "Luce dura",
@@ -12,6 +12,7 @@
 	"figures.edges.items.1.label": "Bordi morbidi",
 	"figures.edges.items.1.note": "Le parti strette delle foglie si fondono l’una nell’altra, e i bordi sfumano nel muro.",
 	"figures.edges.caption": "Due ombre di piante su muri chiari al sole, una nitida e una con i bordi che sfumano. Non si sa quanto fosse lontana dal muro ciascuna pianta.",
+	"figures.glass.caption": "Nella parte segnata, il lato dritto dell’ombra del bicchiere ha un bordo netto. Il confine della macchia di luce accanto è più morbido, come succede con una cosa più lontana. Ciò che forma quel confine è fuori dall’immagine.",
 	"figures.statues.items.0.label": "Sole",
 	"figures.statues.items.0.note": "Un’ombra dal contorno netto scende lungo il petto e il fianco della figura in ginocchio.",
 	"figures.statues.items.1.label": "Cielo nuvoloso",
@@ -19,5 +20,6 @@
 	"figures.statues.caption": "Due statue sotto due cieli. Anche la pietra, il luogo e la forma sono diversi, e le macchie scure sulla seconda appartengono alla sua superficie, quindi la coppia mostra due aspetti e non è una prova.",
 	"figures.parasol.caption": "Il sole illumina la tela dall’alto, e vista da sotto è quasi tutta luminosa. Nel giardino dietro, lo stesso sole lascia un’ombra fitta e scura accanto all’erba chiara.",
 	"figures.curtains.caption": "Le tende sottili sono luminose per tutta la larghezza della finestra. Due piccole strisce chiare dai bordi netti, una sul sedile e una sul pavimento, sono luce passata oltre la stoffa, probabilmente da una fessura.",
+	"figures.chairs.caption": "Il terreno al sole vicino alle sedie è quasi bianco, e la parte alta del vano della porta dietro le foglie è quasi nera. In basso un confine netto separa il sole dall’ombra.",
 	"figures.subject.caption": "La macchia di luce ha i lati dritti, e la pianta è presente solo come ombra. L’intreccio della stuoia si vede nella luce e quasi scompare nel buio."
 }

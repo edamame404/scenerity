@@ -2,6 +2,7 @@
 	"title": "Un cadre dans le cadre",
 	"summary": "Une fenêtre, une arche ou des branches entourent le sujet à l’intérieur de la photo. Cela cache une partie de la scène et ajoute un plan proche.",
 	"figures.tower.caption": "La ligne dessinée suit le bord intérieur d’une arche sombre. La vue à l’intérieur occupe environ les trois quarts de la photo, et le haut du mât touche presque la pierre.",
+	"figures.desk.caption": "La porte et son encadrement, flous, laissent une bande environ deux fois moins large que la photo. La porte couvre l’extrémité gauche du bureau, et le reste de la pièce demeure caché.",
 	"figures.forest.items.0.label": "Version publiée",
 	"figures.forest.items.0.alt": "Une forêt, un versant et une maison blanche, vus par une ouverture irrégulière dans un mur de pierre. Les pierres floues entourent la vue des quatre côtés.",
 	"figures.forest.items.0.note": "Le mur montre où se trouvait l’appareil.",
@@ -11,6 +12,8 @@
 	"figures.forest.edit": "la deuxième version est recadrée sur la vue à l’intérieur de l’ouverture.",
 	"figures.forest.caption": "La même forêt avec son cadre de pierre et sans lui. Rien, dans la deuxième version, n’indique qu’il y avait un mur.",
 	"figures.lantern.caption": "Les lignes suivent deux arches, l’une derrière l’autre. La plus proche est devant la lanterne, et la plus lointaine s’ouvre sur la cour claire, derrière la lanterne.",
+	"figures.archway.alt": "Noir et blanc. Une rue étroite passe sous une maison, et une silhouette sombre se tient dans le passage. Une ligne suit l’arche de pierre la plus proche, une autre l’extrémité lointaine du passage, qui s’ouvre sur une rue claire.",
+	"figures.archway.caption": "Les lignes suivent le bord proche et le bord lointain du passage. La tête et les épaules sombres se voient sur le fond clair de la rue, au-delà.",
 	"figures.focus.items.0.label": "Cadre net",
 	"figures.focus.items.0.alt": "Une fenêtre de pierre dont on voit chaque fissure. Au travers, un ciel pâle, une mer bleue et un petit bateau blanc un peu flou, à côté du montant du milieu.",
 	"figures.focus.items.0.note": "Les fissures de la pierre sont nettes, et le bateau est un peu flou.",
@@ -18,5 +21,5 @@
 	"figures.focus.items.1.alt": "Deux enfants sur des rochers au bord de l’eau, vus entre deux blocs de pierre si flous qu’ils ne sont plus que des taches pâles et brunes. Un flou jaune ferme la vue en bas, et le haut est ouvert.",
 	"figures.focus.items.1.note": "Les pierres sont des taches de couleur sur trois côtés, et le haut est ouvert.",
 	"figures.focus.caption": "Deux photos prises à travers de la pierre. Dans la première, la mise au point est sur le cadre, dans la seconde sur ce qui se trouve au-delà.",
-	"_source": "482cf3cf4e4b"
+	"_source": "46a557bccd92"
 }

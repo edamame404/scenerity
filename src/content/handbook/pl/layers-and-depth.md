@@ -12,6 +12,8 @@ Samo zdjęcie nie ma głębi. Oko odczytuje ją z takich oznak jak te.
 
 **Wielkość.** Z dwóch rzeczy, które w rzeczywistości są tej samej wielkości, ta mniejsza na zdjęciu wydaje się dalsza.
 
+[[lanterns]]
+
 **Faktura.** Dachówki, trawa czy kamyki wraz z odległością stają się coraz mniejsze i gęstsze, aż zlewają się ze sobą (gradient faktury).
 
 [[roofs]]

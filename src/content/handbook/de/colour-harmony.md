@@ -9,7 +9,9 @@ Biegen Sie einen Regenbogen zu einem Ring und verbinden Sie seine beiden Enden m
 
 [[close]]
 
-Es gibt mehr als einen Farbkreis, und jeder ergibt andere Komplementärfarben. In dem der Maler liegt Rot gegenüber von Grün, Blau gegenüber von Orange und Gelb gegenüber von Violett. In dem der Bildschirme liegt Rot gegenüber von Cyan, Grün gegenüber von Magenta und Blau gegenüber von Gelb.
+Es gibt mehr als einen Farbkreis, und jeder ergibt andere Komplementärfarben. In dem der Maler liegt Rot gegenüber von Grün, Blau gegenüber von Orange und Gelb gegenüber von Violett. In dem der Bildschirme liegt Rot gegenüber von Cyan, Grün gegenüber von Magenta und Blau gegenüber von Gelb. Die Jacke und der Schrank auf dem nächsten Foto kommen diesem letzten Paar nahe.
+
+[[opposite]]
 
 [[three]]
 

@@ -12,6 +12,8 @@ Uma foto não tem profundidade própria. O olho a deduz de sinais como estes.
 
 **Tamanho.** De duas coisas que têm o mesmo tamanho na vida real, a menor na foto parece mais distante.
 
+[[lanterns]]
+
 **Textura.** Telhas, grama ou pedrinhas ficam menores e mais juntas com a distância, até se fundirem (gradiente de textura).
 
 [[roofs]]

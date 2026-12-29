@@ -6,7 +6,7 @@
 	},
 	"handbook": {
 		"title": "Manual de fotografía: cámara, luz, composición",
-		"desc": "Manual de fotografía en 149 artículos cortos con fotos de ejemplo: composición, luz, ajustes de la cámara, color y edición, con palabras sencillas.",
+		"desc": "Manual de fotografía en 150 artículos cortos con fotos de ejemplo: composición, luz, ajustes de la cámara, color y edición, con palabras sencillas.",
 		"h1": "Manual de fotografía"
 	},
 	"articles": {
@@ -2259,6 +2259,19 @@
 				"el ojo del fotógrafo",
 				"modos de ver",
 				"susan sontag"
+			]
+		},
+		"what-went-wrong-on-a-roll": {
+			"title": "Defectos en los negativos y sus causas probables",
+			"desc": "Negativos pálidos, oscuros, con rayas, arañados o turbios: causas probables en la cámara o en el revelado, y qué indican los números del borde.",
+			"find": [
+				"entrada de luz en la película",
+				"velado de carrete",
+				"carrete velado",
+				"carrete en blanco",
+				"rayas en el negativo",
+				"pelo en la foto",
+				"negativos rayados"
 			]
 		}
 	}

@@ -41,12 +41,38 @@ figures:
     caption:
       en: A gap between a thing and its shadow is a sign that the thing does not touch the surface there.
       uk: Проміжок між річчю та її тінню є ознакою того, що в цьому місці річ не торкається поверхні.
-  outside:
+  stripes:
     kind: photo
-    image: day-in-bratislava/19-gravel-shadow
+    image: shot:column-shadows-on-a-wall
+    draw: [{ box: [0.69, 0, 0.105, 0.715] }]
     caption:
-      en: The branch itself is outside the picture. Its shadow shows how it forks, and the single stones are easy to see in the light and hard to see in the dark.
-      uk: Самої гілки на фото немає. Її тінь показує, як вона розгалужується, а окремі камінці легко розгледіти на світлі й важко в темряві.
+      en: Round columns stand in the sun, and broad dark stripes lie on the wall behind them. The marked stripe can be seen in its full width. Others are partly hidden by the columns.
+      uk: Круглі колони стоять на сонці, а на стіні за ними лежать широкі темні смуги. Позначену смугу видно на всю ширину. Інші частково закриті колонами.
+  outside:
+    kind: pair
+    items:
+      - image: day-in-bratislava/19-gravel-shadow
+        label: { en: Close, uk: Зблизька }
+        alt: { en: "Black and white. Dark lines of a shadow on fine gravel: one thick slanting line with thinner ones that branch off it and join into a wide mesh", uk: "Чорно-біле фото. Темні лінії тіні на дрібному гравії: одна товста коса лінія, а від неї відходять тонші й сплітаються у велику сітку" }
+        note: { en: "One thick line with thinner ones running off it can be taken for a branch.", uk: "Товсту лінію, від якої відходять тонші, можна сприйняти за гілку." }
+      - image: shot:shadow-of-a-rope-net
+        label: { en: More of the place, uk: Видно більше місця }
+        note: { en: "The mesh goes on across the ground, and beside it stand posts and a rope ladder.", uk: "Сітка тягнеться далі по землі, а поруч стоять стовпи й мотузяна драбина." }
+    caption:
+      en: The same shadow in two photos. Its mesh looks like that of a rope net. The net itself is outside both pictures.
+      uk: Та сама тінь на двох фото. Її візерунок схожий на мотузяну сітку. Самої сітки немає на жодному з них.
+  patterns:
+    kind: pair
+    items:
+      - image: shot:person-under-leaf-shadows
+        label: { en: Through leaves, uk: Крізь листя }
+        note: { en: "Many of the small spots of light on the path are rounded. The person's own shadow, on the right, is one dark shape with a clear edge.", uk: "Багато дрібних плям світла на доріжці заокруглені. Власна тінь людини, праворуч, є суцільною темною фігурою з чітким краєм." }
+      - image: shot:sun-patches-in-a-church
+        label: { en: Through a window, uk: Крізь вікно }
+        note: { en: "The brightest patches on the wall have mostly straight sides, with dark lines between them. The window on the right has panes and bars of a similar kind.", uk: "Найяскравіші плями на стіні мають здебільшого прямі краї, а між ними лежать темні лінії. Вікно праворуч має схожі шибки й рами." }
+    caption:
+      en: Two patterns of light and shadow, one on a path and one on a wall.
+      uk: Два візерунки зі світла й тіні, один на доріжці, другий на стіні.
   opened:
     kind: steps
     steps:

@@ -1,7 +1,10 @@
 {
-	"_source": "1ec17fd5bf22",
+	"_source": "7aec366b1a3b",
 	"title": "哪里清晰，哪里柔和",
 	"summary": "场景中从近到远看起来清晰的那段范围，也就是景深。光圈、距离和焦距共同改变它。",
+	"figures.cars.items.0.label": "远处清晰",
+	"figures.cars.items.1.label": "近处清晰",
+	"figures.cars.caption": "几乎同样的景色拍了两次。第一张里，船和海面的波纹很清楚，汽车后视镜的边缘是柔和的。第二张里，后视镜很清楚，船成了一个柔和的形状。",
 	"figures.chandeliers.steps.0.label": "整张照片",
 	"figures.chandeliers.steps.0.alt": "一排水晶吊灯向暗处延伸。三个方框分别标出第一盏、第二盏和最后几盏的局部。",
 	"figures.chandeliers.steps.0.note": "方框标出后面三步里放大的部分。",
@@ -16,6 +19,9 @@
 	"figures.chandeliers.steps.3.note": "亮点成了圆盘，骨架消失了。",
 	"figures.chandeliers.edit": "裁出了三个局部，放大比例相同。没有做模糊或锐化。",
 	"figures.chandeliers.caption": "越往后，每盏灯都比前一盏更柔和。在整张照片的小图里，第二盏吊灯可能看起来还相当清楚。",
+	"figures.sides.items.0.label": "后面柔和",
+	"figures.sides.items.1.label": "前面柔和",
+	"figures.sides.caption": "第一张照片里，杯子上的植物很清楚，后面书里的卡片是模糊的。第二张里，烟囱上的小瓷砖很清楚，前面的灯和电线是柔和的。",
 	"figures.doll.caption": "主体前面的柔和。靠近相机的铁艺化成了浅色的形状，玩偶和它身后的祭坛则保留着细节。",
 	"figures.ring.caption": "同一扇大门上的两个门环。右边的清楚，左边的柔和。只看照片，看不出这是什么光圈、什么距离造成的。"
 }

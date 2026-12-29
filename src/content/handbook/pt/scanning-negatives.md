@@ -34,6 +34,10 @@ Ele diz que uma digitalização não consegue mostrar a única cor correta de um
 
 [[finish]]
 
+Duas fotos que ficam lado a lado em um mesmo filme também podem virar arquivos com luminosidade e cor diferentes.
+
+[[neighbours]]
+
 ## O que isso custa
 
 - **Tempo.** Nos mesmos testes, uma foto levou cerca de 1,5 minuto no Plustek em 3600 ppi, e mais de 9 em 7200 com remoção de poeira. Um filme de 36 fotos levou cerca de 2 horas no Epson, também com remoção de poeira.

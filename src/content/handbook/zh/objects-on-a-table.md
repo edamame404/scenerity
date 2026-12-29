@@ -10,6 +10,10 @@
 
 [一位曾在博物馆工作的摄影师](https://ganoksin.com/article/photographing-small-art-objects)建议，躲在一张白纸后面拍，纸上开一个小孔给镜头。有一种滤镜能减弱玻璃上的反光（偏振镜），但它[对裸露的金属不起作用](https://theasc.com/article/shot-craft-understanding-polarizing-filters/)。
 
+**上釉的杯子和盘子。** 釉是一层薄薄的、像玻璃的东西。你会看到杯子的颜色，上面还叠着灯或窗户的反光。移动灯光或相机时，这些亮斑会在杯子上移动。
+
+[[cup]]
+
 ## 透明的玻璃
 
 透明的玻璃，你主要是靠它的边缘看到的。[一家测光表厂商](https://sekonic.com/classroom/whiteline-and-blackline-lighting/)说，边缘是什么样子，取决于后面有什么。

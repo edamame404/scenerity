@@ -1,5 +1,5 @@
 {
-	"_source": "96d8cac834e8",
+	"_source": "da2f71068c61",
 	"title": "Woher das Licht kommt",
 	"summary": "Licht von vorn zeigt Farbe, Licht von der Seite zeigt Oberflächenstruktur, und Licht von hinten ergibt Umrisse und leuchtende Ränder. Wände, Wasser und Schnee werfen Licht von anderen Seiten zurück. An den Schatten erkennen Sie, welches Licht Sie gerade haben.",
 	"figures.sides.steps.0.label": "Von vorn",
@@ -23,5 +23,8 @@
 	"figures.behind.caption": "Auf beiden Fotos kommt das Licht von hinten. Auf dem ersten sind die Menschen dunkler als der Himmel. Auf dem zweiten steht die Sonne nahe der oberen rechten Ecke, und die Gischt leuchtet.",
 	"figures.hull.caption": "Dünne helle Linien an der Bootswand, im markierten Teil. Sie sind Licht, das die kleinen Wellen vom Wasser nach oben werfen.",
 	"figures.detour.caption": "Auf einer Wand, die sonst im Schatten liegt, ist ein heller Fleck mit unscharfen Streifen. Seine Form lässt an ein Fenster denken. Ob die Sonne durch ein Fenster kam oder von einem zurückgeworfen wurde, lässt sich am Foto nicht erkennen.",
+	"figures.outline.caption": "Der Pfosten, der Pier und die Person mit der Angel sind dunkel vor einem grauen Meer und einem bewölkten Himmel. Die Person ist von der Seite zu sehen, und selbst der dünnen Angelrute kann man mit dem Auge leicht folgen.",
+	"figures.rim.caption": "Die Haare fangen oben am Kopf und an der Schulter Licht ein. Das Gesicht und der größte Teil der Jacke sind dunkel, und der Himmel dahinter ist fast weiß.",
+	"figures.face.caption": "Starkes Licht kommt von der rechten Bildseite. Diese Seite des Gesichts ist hell, und der größte Teil der anderen liegt im Schatten. Die Grenze läuft über Stirn, Nase und Kinn nach unten.",
 	"figures.eyes.caption": "In beiden Augen spiegelt sich etwas Helles. Der Punkt im linken Auge ist klein und klar, der im rechten breiter und viel matter. Wodurch sie entstanden sind, lässt sich am Foto nicht ablesen."
 }

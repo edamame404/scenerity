@@ -32,7 +32,9 @@ Entre casas o colinas, el sol abandona primero el suelo y al final los tejados.
 
 [[street]]
 
-**Después de la puesta de sol.** El cielo todavía da luz, sobre todo azul. Es la hora azul, y se repite antes del amanecer. El azul profundo tiene [una causa propia](https://www.timeanddate.com/astronomy/blue-hour.html): el ozono de las capas altas del aire quita luz roja. Las sombras ya no tienen bordes nítidos. No es seguro que alguna de las fotos de esta página muestre la hora azul.
+**Después de la puesta de sol.** El cielo todavía da luz, sobre todo azul. Es la hora azul, y se repite antes del amanecer. El azul profundo tiene [una causa propia](https://www.timeanddate.com/astronomy/blue-hour.html): el ozono de las capas altas del aire quita luz roja. Las sombras ya no tienen bordes nítidos. Puede que la foto siguiente muestre la hora azul.
+
+[[blue]]
 
 Después la luz se apaga deprisa. Cuando el sol está 6 grados por debajo del horizonte, el suelo recibe unas 130 veces menos luz que en el momento de la puesta. En Leópolis, a finales de marzo, eso tarda 32 minutos, así que la luz se reduce a la mitad más o menos cada 4 o 5 minutos. A finales de junio tarda 44 minutos. Son cálculos nuestros a partir de la misma tabla para cielo despejado.
 
@@ -45,6 +47,10 @@ Las nubes a las que el sol todavía llega desde abajo pueden iluminar una calle 
 **Noche.** Las lámparas son pequeñas y están cerca, cada una ilumina solo su trozo y sus colores son distintos.
 
 [[lamps]]
+
+Las propias lámparas también pueden ser el motivo, y entonces pueden quedar juntos dos colores de luz.
+
+[[fair]]
 
 ## Qué hacen las nubes
 

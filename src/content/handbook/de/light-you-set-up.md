@@ -44,7 +44,11 @@ Vom Motiv aus gesehen ist eine nähere Lampe auch größer, deshalb bekommen ihr
 
 ## Eine Lampe aus der Wohnung
 
-Eine nackte Glühbirne ist klein und gibt klare Schatten. Ein Lampenschirm oder eine Kugel aus Milchglas leuchtet mit der ganzen Oberfläche, deshalb bekommen die Schatten weichere Ränder, und ein Teil des Lichts geht verloren. Eine Lampe, die im Bild steht, bewirkt vielleicht auch weniger, als es scheint.
+Eine nackte Glühbirne ist klein und gibt klare Schatten. Ein Lampenschirm oder eine Kugel aus Milchglas leuchtet mit der ganzen Oberfläche, deshalb bekommen die Schatten weichere Ränder, und ein Teil des Lichts geht verloren. Steht eine solche Kugel direkt neben einem Motiv, beleuchtet sie die Teile, die ihr zugewandt sind, und der Rest kann dunkel bleiben.
+
+[[head]]
+
+Eine Lampe, die im Bild steht, bewirkt vielleicht auch weniger, als es scheint.
 
 [[globe]]
 

@@ -8,6 +8,10 @@ Ein fertiges Bild kann aus zwei oder mehr Aufnahmen bestehen. Manchmal sieht man
 
 **Zwei Szenen in einem Bild (Doppelbelichtung).** Das Licht der Aufnahmen kann zusammengezählt werden, deshalb bekommt jede meist weniger Licht als ein einzelnes Foto. Canon schlägt für zwei Aufnahmen eine Blendenstufe weniger vor. Andere Einstellungen bilden den Durchschnitt der Aufnahmen oder behalten an jedem Punkt nur die hellste oder die dunkelste.
 
+Auf den beiden Fotos unten ist jede Szene dort am deutlichsten zu sehen, wo die andere dunkel ist, und sie verblasst, wo die andere sehr hell ist.
+
+[[layers]]
+
 **Hell und Dunkel zusammen (HDR).** Die Kamera nimmt dieselbe Ansicht dunkler und heller auf und fügt die Aufnahmen zusammen. So können ein helles Fenster und ein dämmriges Zimmer zugleich zu erkennen sein.
 
 [[window]]

@@ -15,6 +15,18 @@ figures:
     caption:
       en: A double exposure on film. The dashed line follows an edge in the photo. To the left of it one view is visible. To the right two views lie over each other, so the folds of a cloth run across the page and its picture.
       uk: Подвійна експозиція на плівці. Штрихова лінія йде вздовж краю, помітного на фото. Ліворуч від неї видно один кадр. Праворуч накладено два, тому складки тканини проходять по сторінці та її ілюстрації.
+  layers:
+    kind: pair
+    items:
+      - image: shot:two-pictures-person-and-plants
+        label: { en: A person and a climbing plant, uk: Людина й витка рослина }
+        note: { en: "The plant is easy to see on the dark shirt. In the white area just right of the neck it is almost lost.", uk: "На темній футболці рослину добре видно. У білій ділянці одразу праворуч від шиї вона майже зникає." }
+      - image: shot:two-pictures-profile-and-leaves
+        label: { en: A head and long leaves, uk: Голова й довге листя }
+        note: { en: "The pale leaves stand out on the dark hair. On the light strip at the left edge they are faint.", uk: "Світле листя виділяється на темному волоссі. На світлій смузі біля лівого краю його ледь видно." }
+    caption:
+      en: Two photos on black and white film, each with two pictures on one piece of film. Whether this was planned is not known.
+      uk: Два фото на чорно-білій плівці, на кожному два знімки на одному відрізку плівки. Чи так було задумано, невідомо.
   window:
     kind: steps
     steps:

@@ -1,6 +1,7 @@
 {
 	"title": "Blitz",
 	"summary": "Ein Blitz ist ein sehr kurzer Lichtstoß aus der Kamera oder von einer Stelle neben ihr. Er beleuchtet nahe Dinge stark und erreicht ferne kaum.",
+	"figures.night.caption": "Das Gesicht und die Arme der Person vorn sind sehr hell. Der Pfosten dahinter ist dunkelgrau, der Baum und der Zaun sind noch dunkler, und vieles vom Rest ist fast schwarz. Es sieht nach einem Blitz an der Kamera aus, aufgezeichnet ist das aber nicht.",
 	"figures.reach.alt": "Blassrosa Kirschblüten, nachts vom Blitz beleuchtet. Auf der linken Hälfte sind drei Kästen eingezeichnet: der unterste auf hellen Blüten vorn, der oberste auf dunkleren Blüten dahinter und ein kleiner knapp darunter auf einer schwarzen Lücke.",
 	"figures.reach.caption": "Blüten im Blitzlicht. Auf einer Skala von 0 (Schwarz) bis 100 (Weiß) haben die Blüten im untersten Kasten eine mittlere Helligkeit von etwa 88: Die Hälfte des Kastens ist heller, die andere dunkler. Die Blüten im obersten Kasten, die weiter hinten zu liegen scheinen, haben etwa 43 und die Lücke darunter etwa 2. Die Entfernungen sind nicht bekannt.",
 	"figures.power.steps.0.label": "Wie veröffentlicht",
@@ -16,5 +17,10 @@
 	"figures.daylight.items.0.label": "Am Tag",
 	"figures.daylight.items.1.label": "Blitz bei Nacht",
 	"figures.daylight.caption": "Rosa Blüten auf zwei Fotos. Am Tag ist auch die Wand hinter den Zweigen beleuchtet. In der Nacht beleuchtet der Blitz die Zweige, und die Lücken dazwischen bleiben schwarz.",
-	"_source": "3c2b94cf6e29"
+	"figures.front.items.0.label": "Mit Licht von vorn",
+	"figures.front.items.0.note": "Die runden Enden der Reihen sind beleuchtet, ebenso die Leiste darüber.",
+	"figures.front.items.1.label": "Mit Licht von oben",
+	"figures.front.items.1.note": "Die Reihen sind oben hell, und ihre runden Enden sind dunkel.",
+	"figures.front.caption": "Eine Gebäckvitrine auf zwei Fotos mit etwas verschiedenem Bildausschnitt. Beim ersten kam das Licht von vorn höchstwahrscheinlich von einem Blitz an der Kamera. Das ist aus dem Aussehen geschlossen und nicht aufgezeichnet. Beim zweiten scheint das Licht überwiegend von den warmen Lampen der Vitrine selbst zu kommen.",
+	"_source": "326c21259051"
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "35e8d92a8efa",
+	"_source": "76bd20d1c9bc",
 	"title": "La luz que colocas tú",
 	"summary": "Una lámpara, una ventana, una cartulina blanca o una segunda lámpara. Qué pasa con las sombras y el fondo cuando las mueves, qué suele salir mal y cómo trabajar con seguridad con lámparas que queman.",
 	"figures.low.alt": "Una estatua clara de una mujer sentada en una hornacina, vista a través de una ventana con barrotes oscuros. Su sombra en el fondo de la hornacina llega muy por encima de su cabeza.",
@@ -8,6 +8,7 @@
 	"figures.jar.caption": "El tarro proyecta la sombra hacia la derecha, así que la luz principal venía de la izquierda, de fuera del encuadre. El borde de la sombra es suave, y además la foto está desenfocada en esa parte. En una escala de 0 (negro) a 100 (blanco), el valor central de la claridad de la sombra es de alrededor de 28, y el de la pared de al lado, de 64.",
 	"figures.falloff.alt": "Una lámpara de mesa de rejilla, encendida, junto a un jarrón redondo con hierbas secas, en una habitación en penumbra. En la cortina de detrás hay dos recuadros dibujados, uno cerca de la lámpara y otro cerca del borde derecho. En el jarrón hay otros dos, uno en el lado que mira a la lámpara y otro en el lado opuesto.",
 	"figures.falloff.caption": "La única lámpara que se ve. En una escala de 0 (negro) a 100 (blanco), el valor central de la claridad de la cortina es de alrededor de 44 cerca de la lámpara y de 16 cerca del borde derecho. En el jarrón es de alrededor de 20 en el lado que mira a la lámpara y de 6 en el opuesto. La distancia es solo una de las causas: la pantalla tapa parte de la luz, y el lado opuesto del jarrón no mira hacia la lámpara.",
+	"figures.head.caption": "Una cabeza esculpida con una lámpara redonda encendida junto a la boca. La barbilla, al lado de la lámpara, el borde inferior de la nariz y las partes que quedan justo debajo de las cejas se ven claros, así que la luz parece venir de la lámpara, desde abajo. La frente y la sien son casi negras.",
 	"figures.globe.alt": "Cajas de leche apiladas bajo un estante de madera. En el estante, arriba a la derecha, brilla una lámpara grande: una cúpula de cristal opalino sobre una base que parece un espejo. Un recuadro marca la sombra que una bolsa de papel negra proyecta en la pared, a la derecha de la bolsa.",
 	"figures.globe.caption": "Brilla toda la cúpula de cristal. Sin embargo, la bolsa negra proyecta la sombra hacia la derecha, hacia la lámpara, así que la luz más fuerte venía de la izquierda, de fuera del encuadre. Cerca de la lámpara la pared se ve más amarilla que a la izquierda.",
 	"figures.red.alt": "Una habitación roja y desenfocada con formas claras y tapadas que cuelgan de una barra. La pared brilla en amarillo abajo y pasa a un rojo intenso más arriba. En la pared hay dos puntos dibujados, uno abajo, en la parte amarilla, y otro arriba, en la roja.",

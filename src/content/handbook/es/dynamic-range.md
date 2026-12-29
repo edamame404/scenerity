@@ -24,7 +24,9 @@ La distancia entre la parte más oscura y la más clara es el rango dinámico. S
 
 **Edición.** Los [controles de luces altas y sombras](handbook:tone-sliders) pueden recuperar lo que el archivo todavía guarda. Un [archivo RAW](handbook:raw-and-jpeg) suele guardar más.
 
-También puedes dejar oscura una forma oscura contra un cielo claro y usar una sola exposición.
+También puedes dejar oscura una forma oscura contra un cielo claro y usar una sola exposición. El muro de abajo se ha convertido en una forma así.
+
+[[wall]]
 
 ## Lo que cuesta
 

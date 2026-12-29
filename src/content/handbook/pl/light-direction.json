@@ -1,5 +1,5 @@
 {
-	"_source": "96d8cac834e8",
+	"_source": "da2f71068c61",
 	"title": "Skąd pada światło",
 	"summary": "Światło z przodu pokazuje kolor, światło z boku fakturę, a światło z tyłu daje sylwetki i świecące krawędzie. Ściany, woda i śnieg odbijają światło z innych stron. Cienie mówią, z którym światłem masz do czynienia.",
 	"figures.sides.steps.0.label": "Z przodu",
@@ -23,5 +23,8 @@
 	"figures.behind.caption": "Na obu zdjęciach światło pada z tyłu. Na pierwszym ludzie są ciemniejsi niż niebo. Na drugim słońce jest blisko prawego górnego rogu, a rozbryzgana woda błyszczy.",
 	"figures.hull.caption": "Cienkie jasne linie na burcie łodzi, w zaznaczonej części. To światło, które zmarszczki na wodzie odsyłają w górę.",
 	"figures.detour.caption": "Na ścianie, która poza tym jest w cieniu, leży jasna plama z rozmytymi pasami. Jej kształt przypomina okno. Ze zdjęcia nie da się odczytać, czy słońce przeszło przez okno, czy się od niego odbiło.",
+	"figures.outline.caption": "Słup, molo i osoba z wędką są ciemne na tle szarego morza i zachmurzonego nieba. Osobę widać z boku, a nawet cienką wędkę łatwo prześledzić wzrokiem.",
+	"figures.rim.caption": "Włosy łapią światło na czubku głowy i na ramieniu. Twarz i większa część kurtki są ciemne, a niebo z tyłu jest prawie białe.",
+	"figures.face.caption": "Mocne światło pada z prawej strony zdjęcia. Ta strona twarzy jest jasna, a większa część drugiej jest w cieniu. Granica biegnie w dół przez czoło, nos i podbródek.",
 	"figures.eyes.caption": "W obu oczach odbija się coś jasnego. Punkt w oku po lewej jest mały i wyraźny, ten po prawej szerszy i dużo słabszy. Ze zdjęcia nie da się odczytać, skąd się wzięły."
 }

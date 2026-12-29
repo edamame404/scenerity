@@ -12,6 +12,8 @@ Molte fotocamere possono salvare due file da un solo scatto, un RAW e uno finito
 
 **Scelte rimandate a dopo.** In un file RAW il [bilanciamento del bianco](handbook:white-balance-in-editing), lo [stile foto](handbook:picture-styles) e la nitidezza si possono ancora scegliere come se fosse la prima volta. In un JPEG sono già mescolati nell’immagine, e le modifiche partono da lì. La messa a fuoco, il mosso e la luce arrivata al sensore sono fissati in entrambi.
 
+[[menu]]
+
 **Gradini tra scuro e chiaro.** Un JPEG ha di solito 256 gradini per ogni colore (8 bit). I file RAW ne hanno spesso 4096 o 16.384 (12 o 14 bit), e i file HEIF di alcune fotocamere 1024 (10 bit). Senza modifiche la differenza si vede a fatica. Quando le parti scure vengono schiarite molto, i pochi gradini che contengono si allontanano tra loro.
 
 [[two-files]]

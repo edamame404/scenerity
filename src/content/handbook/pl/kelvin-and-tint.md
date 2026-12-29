@@ -1,6 +1,8 @@
 ## Co to jest temperatura barwowa
 
-Kolor światła (temperaturę barwową) można podać liczbą, w kelwinach (K). Niskie liczby oznaczają światło pomarańczowe, na przykład tradycyjną żarówkę, około 3000 K. Wysokie oznaczają światło niebieskawe, na przykład cień, 7000 lub 8000 K.
+Kolor światła (temperaturę barwową) można podać liczbą, w kelwinach (K). Niskie liczby oznaczają światło pomarańczowe, na przykład tradycyjną żarówkę, około 3000 K. Wysokie oznaczają światło niebieskawe, na przykład cień, 7000 lub 8000 K. Świece są na pomarańczowym końcu skali.
+
+[[candles]]
 
 W menu [balansu bieli](handbook:white-balance) ta liczba mówi aparatowi, które światło ma wyglądać na białe. W wielu aparatach zakres wynosi mniej więcej od 2500 do 10 000 K.
 

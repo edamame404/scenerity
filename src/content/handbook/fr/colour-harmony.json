@@ -1,5 +1,5 @@
 {
-	"_source": "05f9520e564a",
+	"_source": "a777bb846f6c",
 	"title": "Les couleurs ensemble",
 	"summary": "Certaines photos contiennent une seule couleur, d’autres des couleurs voisines, et d’autres opposent des couleurs éloignées. Cet article montre comment les lire sur un cercle chromatique, et où les études se contredisent au sujet de l’harmonie.",
 	"figures.close.items.0.label": "Une seule couleur",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Des voisines",
 	"figures.close.items.1.note": "Rouge, orange et jaune. Neuf dixièmes de la surface colorée tiennent dans environ 34 degrés.",
 	"figures.close.caption": "Un morceau étroit du cercle et un morceau plus large. Les degrés ont été mesurés sur les photos publiées, sur le cercle utilisé par les écrans, puis arrondis.",
+	"figures.opposite.alt": "Une personne en veste de jean bleu pâle devant une armoire métallique jaune vif, avec un mur gris-bleu derrière. Trois points sont marqués : sur l’armoire, sur la veste et sur le mur.",
+	"figures.opposite.caption": "Du jaune avec deux bleus. Aux points marqués, l’armoire se situe près de 51 degrés, la veste près de 202 et le mur près de 212. Le jaune et la veste sont à environ 150 degrés l’un de l’autre, et des couleurs exactement opposées seraient à 180 degrés.",
 	"figures.three.alt": "Une statue de pierre pâle parmi des fleurs roses et des feuilles vertes pointues, sous un ciel bleu. Trois points sont marqués : sur une fleur rose en bas à gauche, sur une longue feuille au-dessus de la statue et sur le ciel à droite.",
 	"figures.three.caption": "Rose, vert et bleu. Aux points marqués, ils se situent près de 344, 135 et 204 degrés : le vert et le bleu sont donc plus proches l’un de l’autre que chacun ne l’est du rose. Une combinaison stricte de trois couleurs aurait des écarts égaux de 120 degrés.",
 	"figures.strength.steps.0.label": "Version publiée",

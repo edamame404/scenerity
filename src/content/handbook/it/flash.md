@@ -4,6 +4,10 @@ Un flash aggiunge la sua luce per una minuscola frazione di secondo. Può stare 
 
 La sua luce si indebolisce in fretta con la distanza. Una cosa due volte più lontana riceve circa un quarto della luce. Così un volto vicino può essere chiaro mentre la stanza alle sue spalle è scura.
 
+[[night]]
+
+Si possono notare anche differenze di distanza più piccole, e sembra che sia così nei fiori qui sotto.
+
 [[reach]]
 
 ## Che cosa cambia quando lo modifichi
@@ -16,7 +20,9 @@ La sua luce si indebolisce in fretta con la distanza. Una cosa due volte più lo
 
 [[daylight]]
 
-**Direzione.** Un flash accanto all’obiettivo illumina le cose [con una luce frontale](handbook:light-direction) e crea [ombre dure](handbook:hard-and-soft-light) subito dietro di loro. Se lo punti verso una parete o un soffitto bianchi (flash riflesso, o di rimbalzo), la luce arriva da una superficie più grande e le ombre diventano più morbide.
+**Direzione.** Un flash accanto all’obiettivo illumina le cose [con una luce frontale](handbook:light-direction) e crea [ombre dure](handbook:hard-and-soft-light) subito dietro di loro. Se lo punti verso una parete o un soffitto bianchi (flash riflesso, o di rimbalzo), la luce arriva da una superficie più grande e le ombre diventano più morbide. Una luce frontale raggiunge anche i lati che le lampade in alto lasciano scuri.
+
+[[front]]
 
 **Il momento del lampo.** Durante un’esposizione più lunga il flash può scattare all’inizio (prima tendina) o appena prima della fine (seconda tendina, o tendina posteriore). Con la seconda, una lampada in movimento ha la scia dietro di sé.
 

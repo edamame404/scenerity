@@ -9,7 +9,9 @@ Dobla un arcoíris hasta formar un anillo, con el morado uniendo sus dos extremo
 
 [[close]]
 
-Hay más de un círculo. En el de los pintores, el rojo está frente al verde, el azul frente al naranja y el amarillo frente al morado. En el de las pantallas, el rojo está frente al cian, el verde frente al magenta y el azul frente al amarillo.
+Hay más de un círculo. En el de los pintores, el rojo está frente al verde, el azul frente al naranja y el amarillo frente al morado. En el de las pantallas, el rojo está frente al cian, el verde frente al magenta y el azul frente al amarillo. La chaqueta y el armario de la foto siguiente se acercan a esta última pareja.
+
+[[opposite]]
 
 [[three]]
 

@@ -8,6 +8,10 @@ Una foto finita può essere composta da due o più scatti. A volte lo vedi subit
 
 **Due scene in una (esposizione multipla).** La luce degli scatti si può sommare, perciò ognuno di solito riceve meno luce di una foto singola. Per due scatti Canon suggerisce uno stop in meno. Altre opzioni fanno la media degli scatti, oppure in ogni punto tengono solo il più chiaro o il più scuro.
 
+Nelle due foto qui sotto ogni scena si vede meglio dove l’altra è scura, e svanisce dove l’altra è molto chiara.
+
+[[layers]]
+
 **Chiaro e scuro insieme (HDR).** La fotocamera riprende la stessa veduta più scura e più chiara e unisce gli scatti. Così si possono vedere sia una finestra luminosa sia una stanza in penombra.
 
 [[window]]

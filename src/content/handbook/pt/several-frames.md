@@ -8,6 +8,10 @@ Uma foto pronta pode ser montada a partir de duas ou mais fotos. Às vezes isso 
 
 **Duas cenas em uma (dupla ou múltipla exposição).** A luz das fotos pode ser somada, por isso cada uma costuma receber menos luz do que uma foto única receberia. Para duas fotos, a Canon sugere um ponto a menos. Outras opções fazem a média das fotos ou conservam, em cada lugar da imagem, só a mais clara ou a mais escura delas.
 
+Nas duas fotos abaixo, cada cena aparece com mais clareza onde a outra é escura e fica mais apagada onde a outra é muito clara.
+
+[[layers]]
+
 **Claro e escuro juntos (HDR).** A câmera fotografa a mesma vista mais escura e mais clara e junta as fotos. Isso pode mostrar tanto uma janela clara quanto um quarto escuro.
 
 [[window]]

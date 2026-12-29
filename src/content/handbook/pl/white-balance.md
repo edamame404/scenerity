@@ -2,9 +2,13 @@
 
 Światło ma kolor. Tradycyjna żarówka świeci na pomarańczowo, a w otwartym cieniu w słoneczny dzień światło jest niebieskawe. Rzadko to zauważasz, bo oczy się przyzwyczajają i biała kartka nadal wygląda na białą.
 
-Aparat musi się tego dowiedzieć od ciebie albo zgadnąć. Balans bieli wskazuje światło, które ma uchodzić za białe. Aparat przesuwa wtedy wszystkie kolory tak, żeby białe i szare rzeczy w tym świetle wyszły bez zabarwienia. Zabarwienie, które mimo to zostaje, nazywa się dominantą barwną (zafarbem).
+Aparat musi się tego dowiedzieć od ciebie albo zgadnąć. Balans bieli wskazuje światło, które ma uchodzić za białe. Aparat przesuwa wtedy wszystkie kolory tak, żeby białe i szare rzeczy w tym świetle wyszły bez zabarwienia.
 
 [[house]]
+
+Zabarwienie, które mimo to zostaje, nazywa się dominantą barwną (zafarbem). Łatwo ją zauważyć na rzeczach, które zwykle widujesz jako białe, na przykład na koszuli albo obrusie.
+
+[[cast]]
 
 ## Co się zmienia wraz z balansem bieli
 

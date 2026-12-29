@@ -6,7 +6,7 @@
 	},
 	"handbook": {
 		"title": "Manuel de photographie : lumière, composition",
-		"desc": "Un manuel de photographie en mots simples : composition, lumière, réglages de l’appareil, couleur et retouche, en 149 articles courts avec des photos.",
+		"desc": "Un manuel de photographie en mots simples : composition, lumière, réglages de l’appareil, couleur et retouche, en 150 articles courts avec des photos.",
 		"h1": "Manuel de photographie"
 	},
 	"articles": {
@@ -2237,6 +2237,18 @@
 				"susan sontag",
 				"roland barthes",
 				"ansel adams"
+			]
+		},
+		"what-went-wrong-on-a-roll": {
+			"title": "Défauts des négatifs : les causes probables",
+			"desc": "Négatifs pâles, sombres, striés, rayés ou troubles : les causes probables, dans l’appareil ou au développement, et ce que disent les chiffres du bord.",
+			"find": [
+				"fuite de lumière argentique",
+				"pellicule voilée",
+				"pellicule vierge après développement",
+				"rayures sur négatif",
+				"poil sur la photo",
+				"traces sur pellicule"
 			]
 		}
 	}

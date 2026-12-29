@@ -5,6 +5,12 @@ summary:
 cover: geneva/27-net-and-rope
 related: [white-balance, custom-white-balance, mixed-light, white-balance-in-editing]
 figures:
+  candles:
+    kind: photo
+    image: shot:three-candles-by-a-record-player
+    caption:
+      en: The wall and the table near the candles are orange, and the flames themselves are almost white. This is a scan of a film photo. How strong the orange looks also depends on the film, the scan and the colour of the wall itself.
+      uk: Стіна й стіл біля свічок помаранчеві, а саме полум’я майже біле. Це скан плівкового фото. Те, наскільки сильним здається помаранчевий, залежить також від плівки, сканування й кольору самої стіни.
   directions:
     kind: steps
     steps:

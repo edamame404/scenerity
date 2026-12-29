@@ -1,5 +1,5 @@
 {
-	"_source": "da07d5dc7215",
+	"_source": "c0ae904b3891",
 	"title": "Formato dell’inquadratura",
 	"summary": "Una foto può essere larga, alta o quadrata. Cambiare il formato taglia via qualcosa o richiede un’altra inquadratura, e sposta le linee della griglia.",
 	"figures.shapes.steps.0.label": "3:2, come scattata",
@@ -22,8 +22,10 @@
 	"figures.shapes.steps.5.note": "Una panoramica conserva il 55 per cento. La fotocamera a pellicola Hasselblad XPan usava questo formato.",
 	"figures.shapes.caption": "La parte scurita è quella che un ritaglio di quel formato lascerebbe fuori. Ogni riquadro si potrebbe anche spostare, e allora resterebbe qualcos’altro.",
 	"figures.turned.items.0.label": "Inquadratura orizzontale",
+	"figures.turned.items.0.note": "L’ala laterale si vede fino alla torre alla sua estremità. La guglia più alta arriva quasi al bordo superiore.",
 	"figures.turned.items.1.label": "Inquadratura verticale",
-	"figures.turned.caption": "Le stesse tende in due foto, tutte e due 3:2. L’inquadratura orizzontale segue più a lungo verso destra le travi inclinate. Quella verticale dà più altezza alle tende e all’ombra.",
+	"figures.turned.items.1.note": "Sopra la guglia più alta il cielo occupa poco più di un quinto dell’altezza. In basso l’erba arriva a occupare fino a un terzo dell’altezza.",
+	"figures.turned.caption": "Lo stesso palazzo quasi dallo stesso punto, in due foto, entrambe 3:2. L’inquadratura orizzontale mostra una parte maggiore dell’edificio verso destra, quella verticale più cielo sopra le guglie e più erba sotto.",
 	"figures.square.items.0.label": "3:2, come scattata",
 	"figures.square.items.1.alt": "Lo stesso porto ritagliato in un quadrato. L’albero alto della barca sta vicino al centro, e le barche ai due lati non ci sono più.",
 	"figures.square.items.1.label": "1:1, ritagliata",

@@ -21,6 +21,10 @@ No iPhone e em muitos outros celulares, um toque na tela escolhe o lugar a medir
 
 [[second-apart]]
 
+Uma pessoa na frente de uma janela clara é um caso comum. Meça a janela, e o rosto escurece. Meça o rosto, e ele fica mais claro, mas a vista lá fora pode virar branco.
+
+[[against-window]]
+
 ## Como travar a medição
 
 Você pode medir um lugar e depois enquadrar outro. Um botão que costuma ter a marca AE-L (trava de exposição) guarda o valor medido. Em muitas câmeras, manter o botão do obturador pressionado até a metade faz o mesmo. Em muitos celulares, um toque longo na tela trava a luz e o foco juntos.

@@ -8,7 +8,9 @@ Essa moldura pode ter qualquer forma e pode ficar aberta. Galhos em cima e um tr
 
 ## O que muda quando você usa uma
 
-**Quanto da cena aparece.** A moldura cobre o que está atrás dela. Uma parede escura pode esconder um estacionamento, uma rua ou um céu vazio.
+**Quanto da cena aparece.** A moldura cobre o que está atrás dela. Uma parede escura pode esconder um estacionamento, uma rua ou um céu vazio. Uma porta entreaberta deixa ver só uma faixa do cômodo.
+
+[[desk]]
 
 **Onde quem olha parece estar.** Uma janela ou uma abertura mostra que a foto foi tirada de trás de alguma coisa. Um guia para quem faz filmes diz que isso pode dar a sensação de observar à distância.
 
@@ -21,6 +23,10 @@ Essa moldura pode ter qualquer forma e pode ficar aberta. Galhos em cima e um tr
 A moldura também pode estar atrás do assunto, como um vão de porta atrás de uma pessoa.
 
 [[lantern]]
+
+Uma pessoa em uma passagem também está entre duas bordas, uma na frente e outra atrás.
+
+[[archway]]
 
 ## Nítida ou desfocada
 

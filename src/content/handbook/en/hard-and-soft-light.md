@@ -16,6 +16,10 @@ The difference comes from how large the light looks from where the subject stand
 
 [[edges]]
 
+One photo can hold a clear edge and a softer one side by side.
+
+[[glass]]
+
 Hard and soft say nothing about how strong the light is. A small torch can be weak and hard, and a bright cloudy sky is strong and soft.
 
 They also do not say how dark a shadow is. That depends on light arriving from elsewhere. In a black or very large studio [shadows stay black](https://broncolor.swiss/news/famous-five-what-is-coverage-edge-transfer-shadow-definition-shadow-contrast-highlights) wherever nothing lights them, and in a small bright room the walls send light into them. Ways to open a shadow or let it go black are in [shadows](handbook:shadows).
@@ -77,6 +81,10 @@ What counts is how much of the cloth is lit. If the lamp stands close behind it 
 - Soft light gives few clear shadows, so flat things can look flatter still. The [direction of the light](handbook:light-direction) is harder to see as well.
 - A cloth in front of a lamp or the sun takes some of the light away. The one in [this lesson](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) took two stops, which leaves a quarter. The photo then needs a longer time, a wider aperture or a higher ISO.
 - Sliders in editing make shadows lighter or darker and leave their shape and edge as recorded. Painting on a picture can change both. In prints by Bill Brandt, [a museum found](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) black paint that made shadows denser, and some where there had been none.
+
+The next photo has very bright and very dark parts close together.
+
+[[chairs]]
 
 ## The shadow as the subject
 

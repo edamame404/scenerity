@@ -8,6 +8,10 @@ The work has three parts: planning, choosing and ordering. They can also run bac
 
 A limit helps to decide what belongs. It can be one street, one hour, one colour, or one lens. A sentence helps: "gulls and old stones in one city". While you shoot, note what is still missing, such as a wide view, a close one, or a quiet picture between two busy ones.
 
+One small place can also hold a few photos together. Below, the steps stay, while the water, the distance and the angle change.
+
+[[steps]]
+
 ## Choosing
 
 Look at everything small and at once. Film photographers print a whole roll on one sheet, each picture as small as its negative (a contact sheet). Thumbnails on a screen or cheap small prints do the same job.

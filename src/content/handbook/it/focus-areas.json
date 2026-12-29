@@ -1,5 +1,5 @@
 {
-	"_source": "880735d294d4",
+	"_source": "9dc11cba5140",
 	"title": "Dove mette a fuoco la fotocamera",
 	"summary": "Un punto piccolo ti dà il controllo e ti chiede di mirare. Un’area ampia è veloce e lascia scegliere alla fotocamera che cosa mettere a fuoco.",
 	"figures.swan.steps.0.label": "Punto",
@@ -16,5 +16,8 @@
 	"figures.steamer.items.0.label": "Punto sul cielo",
 	"figures.steamer.items.1.label": "Punto sul battello",
 	"figures.steamer.caption": "Due foto scattate a nove secondi di distanza con le stesse impostazioni. La fotocamera ha registrato dov’era il punto di messa a fuoco: nella prima sul cielo uniforme in alto a sinistra, nella seconda sul battello. La prima è venuta tutta sfocata. L’inquadratura si è spostata un po’.",
+	"figures.statue.items.0.label": "A fuoco la riva opposta",
+	"figures.statue.items.1.label": "A fuoco la statua",
+	"figures.statue.caption": "Nella prima foto la statua è sfocata, e i rami sottili sulla riva opposta sono nitidi. Nella seconda sono nitidi le pieghe e i dettagli scolpiti della statua, e i rami sono un po’ sfocati. Non si sa quale area di messa a fuoco sia stata usata.",
 	"figures.cat.caption": "Sopra il muro si vede solo la parte alta di una testa scura, e gli occhi si distinguono a fatica. I soggetti nascosti in parte e quelli scuri sono tutti e due nell’elenco di un produttore di ciò che la sua fotocamera può non riuscire a rilevare."
 }

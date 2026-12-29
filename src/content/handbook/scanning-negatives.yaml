@@ -34,6 +34,18 @@ figures:
     caption:
       en: A photo on colour negative film. The two other versions imitate different decisions after a scan. The negative was not scanned again for them.
       uk: Фото на кольоровій негативній плівці. Дві інші версії імітують різні рішення після сканування. Негатив для них заново не сканували.
+  neighbours:
+    kind: pair
+    items:
+      - image: shot:opera-relief-yellow
+        label: { en: One frame, uk: Один кадр }
+        note: { en: "Lighter. Most of the wall is yellow-brown.", uk: "Світліший. Стіна здебільшого жовто-коричнева." }
+      - image: shot:opera-relief-red
+        label: { en: The frame next to it, uk: Сусідній кадр }
+        note: { en: "Darker. Most of the wall is red-brown, and the shadows look bluish.", uk: "Темніший. Стіна здебільшого червоно-коричнева, а тіні синюваті." }
+    caption:
+      en: Two neighbouring frames of one film, showing the same wall. The exposure, the scan or both may have made the difference.
+      uk: Два сусідні кадри однієї плівки з тією самою стіною. Різниця могла виникнути через експозицію, через сканування або через те й інше.
 sources:
   - { name: "FADGI: Technical Guidelines for Digitizing Cultural Heritage Materials, third edition, 2023", url: "https://www.digitizationguidelines.gov/guidelines/HIGHLIGHTED_Technical%20Guidelines%20for%20Digitizing%20Cultural%20Heritage%20Materials_3rd%20Edition_05092023.pdf" }
   - { name: "filmscanner.info: test of the Epson V850 Pro", url: "https://www.filmscanner.info/en/EpsonPerfectionV850Pro.html" }

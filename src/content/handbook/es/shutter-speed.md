@@ -16,6 +16,8 @@ Todo lo que se mueve durante ese tiempo deja un rastro en la foto. Si el rastro 
 
 Un mismo tiempo puede congelar una cosa y dejar movida otra. El rastro se alarga cuando el motivo va más rápido, está más cerca o se ve ampliado por un teleobjetivo. Algo que cruza el encuadre deja un rastro más largo que algo que viene de frente hacia ti.
 
+[[dog]]
+
 ## Mover también la cámara
 
 **Seguir al motivo (barrido).** Gira la cámara acompañando a un ciclista mientras el obturador está abierto. El ciclista conserva parte del detalle, y el fondo se convierte en franjas. El tiempo depende de la velocidad: para un coche de carreras puede bastar alrededor de 1/250, mientras que un corredor puede necesitar alrededor de 1/40.

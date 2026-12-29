@@ -1,8 +1,10 @@
 {
-	"_source": "5b244bb0e4e6",
+	"_source": "d0da06384fb5",
 	"title": "胶片和数码",
 	"summary": "光、镜头、光圈和时间，在两者那里的作用是一样的。差别从保存画面的地方开始。",
-	"figures.trees.items.0.label": "胶片",
-	"figures.trees.items.1.label": "数码",
-	"figures.trees.caption": "胶片拍的蓝花楹和数码拍的棕榈树，来自同一个影集。地点、光线和镜头都不同，所以这两张不能用来比较两种材料。颜色还取决于胶片怎样扫描，文件怎样处理。"
+	"figures.table.items.0.label": "胶片",
+	"figures.table.items.0.note": "桌布的上部几乎是纯白的。左下角接近黑色。",
+	"figures.table.items.1.label": "数码",
+	"figures.table.items.1.note": "同一块桌布，上部是略带蓝色的浅灰，能看到褶皱。",
+	"figures.table.caption": "同一张桌子，同样的四个人，一张用胶片拍，一张是数码文件。拍摄的瞬间和取景也不同，数码文件是用哪台相机拍的，没有记录。胶片那张是扫描件，所以它的亮度和颜色还取决于扫描。"
 }

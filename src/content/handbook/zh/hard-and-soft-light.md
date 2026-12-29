@@ -16,6 +16,10 @@
 
 [[edges]]
 
+一张照片里，清楚的边缘和较柔和的边缘可以并排出现。
+
+[[glass]]
+
 硬和柔说的不是光有多强。小手电筒的光可以又弱又硬，明亮的阴天天空则又强又柔。
 
 硬和柔也没有说明影子有多暗。那取决于从别处照来的光。在黑色的或很大的影棚里，没有光照到的[影子始终是黑的](https://broncolor.swiss/news/famous-five-what-is-coverage-edge-transfer-shadow-definition-shadow-contrast-highlights)；在明亮的小房间里，墙会把光送进影子。怎样让影子变亮，或者让它变成全黑，见[摄影中的影子](handbook:shadows)。
@@ -77,6 +81,10 @@
 - 柔光下清楚的影子很少，本来就平的东西可能显得更平。[光的方向](handbook:light-direction)也更难看出来。
 - 在灯或太阳前挂一块布，会挡掉一部分光。[这篇教程](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/)里的布挡掉了两挡，也就是只剩四分之一。这时照片需要更长的曝光时间、更大的光圈或更高的 ISO。
 - 后期的滑块可以把影子变亮或变暗，影子的形状和边缘仍然是拍下来时的样子。在画面上涂画则两样都能改变。在比尔·布兰特（Bill Brandt）的照片上，[一家博物馆发现](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf)了黑色颜料，它让影子更浓，有几处还在原本没有影子的地方添上了影子。
+
+下一张照片里，很亮和很暗的部分紧挨在一起。
+
+[[chairs]]
 
 ## 影子作为主体
 

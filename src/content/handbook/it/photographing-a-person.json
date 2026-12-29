@@ -1,7 +1,12 @@
 {
-	"_source": "7a2390ce93e3",
+	"_source": "39c024b1d3f3",
 	"title": "Fotografare una persona",
 	"summary": "La distanza a cui stai, il punto in cui si trova la finestra e quello che dici cambiano un ritratto. Con un gruppo bisogna anche decidere chi sta dove.",
+	"figures.bench.items.0.label": "Dalla vita in su",
+	"figures.bench.items.0.note": "La testa occupa circa metà della larghezza. Dietro ci sono cespugli sfocati e un cielo pallido.",
+	"figures.bench.items.1.label": "Quasi per intero",
+	"figures.bench.items.1.note": "La testa occupa circa un settimo della larghezza. Nell’inquadratura ci sono la panchina, la siepe e un vaso di fiori.",
+	"figures.bench.caption": "La stessa persona su una panchina in due foto. Nella prima il volto è grande. La seconda mostra anche la posa, una mano sulla panchina e una parte del giardino.",
 	"figures.window.alt": "Due donne a un tavolo di legno in cucina. Al bordo sinistro c’è un’apertura luminosa. Il lato di ogni volto rivolto verso l’apertura è più chiaro, e la cucina alle loro spalle è in penombra.",
 	"figures.window.caption": "La luce sembra venire dall’apertura luminosa al bordo sinistro. Il volto della donna più vicina è chiaro da quel lato, e la guancia più lontana è più scura. Nell’inquadratura non si vedono né un cartoncino bianco né una seconda lampada.",
 	"figures.group.items.0.label": "Più indietro",

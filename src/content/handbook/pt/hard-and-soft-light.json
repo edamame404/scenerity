@@ -1,5 +1,5 @@
 {
-	"_source": "f3b8a48ad569",
+	"_source": "ecf871e79ee8",
 	"title": "Luz dura e luz suave",
 	"summary": "Uma luz pequena ou distante dá sombras com bordas nítidas. Uma luz grande, como um céu nublado, dá sombras suaves ou quase nenhuma.",
 	"figures.soft.items.0.label": "Luz dura",
@@ -12,6 +12,7 @@
 	"figures.edges.items.1.label": "Bordas suaves",
 	"figures.edges.items.1.note": "As partes estreitas das folhas se misturam umas com as outras, e as bordas se dissolvem na parede.",
 	"figures.edges.caption": "Duas sombras de plantas em paredes claras ao sol, uma bem nítida e outra com bordas que se dissolvem. Não se sabe a que distância cada planta estava da parede.",
+	"figures.glass.caption": "Na parte marcada, o lado reto da sombra do copo tem a borda nítida. A borda da mancha de luz ao lado é mais suave, o que combina com algo que está mais longe. O que produz essa borda está fora da imagem.",
 	"figures.statues.items.0.label": "Sol",
 	"figures.statues.items.0.note": "Uma sombra de contorno nítido desce pelo peito e pela lateral da figura ajoelhada.",
 	"figures.statues.items.1.label": "Céu nublado",
@@ -19,5 +20,6 @@
 	"figures.statues.caption": "Duas estátuas sob dois céus. A pedra, o lugar e a forma também são diferentes, e as manchas escuras da segunda são da própria superfície, por isso o par mostra duas aparências e não é um teste.",
 	"figures.parasol.caption": "O sol ilumina o tecido por cima e, visto de baixo, quase todo ele brilha. No jardim atrás, o mesmo sol deixa uma sombra funda e escura ao lado da grama clara.",
 	"figures.curtains.caption": "As cortinas finas brilham em toda a largura da janela. Dois riscos claros, pequenos e de bordas nítidas, um no assento e outro no chão, são luz que passou ao lado do tecido, provavelmente por uma fresta.",
+	"figures.chairs.caption": "O chão ao sol perto das cadeiras é quase branco, e a parte de cima do vão da porta, atrás das folhas, é quase preta. Embaixo, uma divisa nítida separa o sol da sombra.",
 	"figures.subject.caption": "A mancha de luz tem lados retos, e a planta só está aqui como sombra. A trama da esteira aparece na luz e quase some no escuro."
 }

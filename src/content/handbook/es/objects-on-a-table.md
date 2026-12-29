@@ -10,6 +10,10 @@ Una cuchara brillante muestra la habitación, la lámpara y a ti. Una cartulina 
 
 [Un antiguo fotógrafo de museo](https://ganoksin.com/article/photographing-small-art-objects) propone esconderse detrás de un papel blanco con un agujero pequeño para el objetivo. Un filtro que reduce los reflejos en el vidrio (filtro polarizador) [no funciona con el metal desnudo](https://theasc.com/article/shot-craft-understanding-polarizing-filters/).
 
+**Tazas y platos esmaltados.** El esmalte es una capa fina y vítrea. Ves el color de la taza y, encima, los reflejos de la lámpara o de la ventana. Cuando mueves la luz o la cámara, esos puntos brillantes se desplazan por la taza.
+
+[[cup]]
+
 ## Vidrio transparente
 
 El vidrio transparente se ve sobre todo por sus bordes. El aspecto que tienen depende de lo que hay detrás, dice [un fabricante de fotómetros](https://sekonic.com/classroom/whiteline-and-blackline-lighting/).

@@ -1,5 +1,5 @@
 {
-	"_source": "0a075188490e",
+	"_source": "cfdf4e1e3b63",
 	"title": "拿稳相机",
 	"summary": "手的细小动作会让整张照片变模糊。更短的时间、防抖或支撑可以减轻它，每一种都有代价。",
 	"figures.burners.steps.0.label": "原始画幅",
@@ -17,6 +17,9 @@
 	"figures.ways.steps.1.alt": "同样的架子，上面画了十二条弧线，围绕着画面中心。靠近四角的弧线最长。",
 	"figures.ways.steps.1.note": "相机像方向盘一样转动。痕迹在中间附近较短，在四角较长。",
 	"figures.ways.caption": "画上去的线表示：如果相机移动了，各个点会怎样拖出痕迹。照片本身没有改动，也没有这些痕迹。",
+	"figures.flower.items.0.label": "后面的叶子清楚",
+	"figures.flower.items.1.label": "后面有拖痕",
+	"figures.flower.caption": "两张照片里的花都是柔和的。第一张里，花后面的小叶子很清楚，这说明原因可能在对焦。第二张里，花后面的亮点被拖成短短的线条，左边的接近竖直，底部的倾斜，好像排在一个个圆圈上。相机像方向盘一样转动，就可能留下这样的痕迹，但当时相机是怎么拿的，不得而知。",
 	"figures.roofs.items.0.alt": "近看一片瓦屋顶，有两扇小窗和一个烟囱。瓦片糊成一片，边缘柔和。",
 	"figures.roofs.items.0.label": "时间较长",
 	"figures.roofs.items.1.alt": "同一片屋顶，更暗。能分辨出一片片瓦，窗格的边缘清晰。",

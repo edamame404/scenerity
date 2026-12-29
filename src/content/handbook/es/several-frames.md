@@ -8,6 +8,10 @@ Una imagen terminada puede estar hecha con dos o más tomas. A veces se ve enseg
 
 **Dos escenas en una (exposición múltiple).** La luz de las tomas se puede sumar, así que cada una suele recibir menos luz que una foto única. Canon sugiere un paso menos para dos tomas. Otras opciones calculan la media de las tomas o conservan en cada punto solo la más clara o la más oscura.
 
+En las dos fotos siguientes, cada escena se ve con más claridad donde la otra es oscura, y se desvanece donde la otra es muy clara.
+
+[[layers]]
+
 **Lo claro y lo oscuro juntos (HDR).** La cámara fotografía la misma vista más oscura y más clara, y une las tomas. Así se pueden ver a la vez una ventana luminosa y una habitación en penumbra.
 
 [[window]]

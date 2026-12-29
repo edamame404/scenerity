@@ -5,6 +5,18 @@ summary:
 cover: lviv/25-two-in-the-kitchen
 related: [light-you-set-up, light-direction, headroom-and-cuts, distance-and-focal-length, camera-height, focus-areas, groups]
 figures:
+  bench:
+    kind: pair
+    items:
+      - image: shot:bench-portrait-near
+        label: { en: From the waist up, uk: Від пояса й вище }
+        note: { en: "The head takes about half of the width. Behind it are blurred bushes and pale sky.", uk: "Голова займає близько половини ширини. За нею розмиті кущі й світле небо." }
+      - image: shot:bench-portrait-further
+        label: { en: Almost whole, uk: Майже на повен зріст }
+        note: { en: "The head takes about a seventh of the width. The bench, the hedge and a flower pot are in the frame.", uk: "Голова займає близько сьомої частини ширини. У кадрі лавка, живопліт і горщик із квітами." }
+    caption:
+      en: The same person on a bench in two photos. In the first the face is large. The second also shows the pose, a hand on the bench and part of the garden.
+      uk: Та сама людина на лавці на двох фото. На першому обличчя велике. На другому видно також позу, руку на лавці й частину саду.
   window:
     kind: photo
     image: lviv/25-two-in-the-kitchen

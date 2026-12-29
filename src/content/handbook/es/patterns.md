@@ -22,6 +22,10 @@ Una de las cosas de la fila puede tener otro color, otra forma, otro tamaño u o
 
 [[ivy]]
 
+Una cosa también puede ser igual que las demás y estar separada de su fila.
+
+[[bottle]]
+
 ## Textura y luz
 
 La [luz lateral](handbook:light-direction), que roza una superficie desde un lado, da a cada relieve una pequeña sombra, y la textura se nota más. Desde más cerca aparecen detalles más finos.

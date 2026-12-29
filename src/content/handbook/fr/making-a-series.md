@@ -8,6 +8,10 @@ Le travail comprend trois parties : concevoir, choisir et ordonner. On peut aus
 
 Une limite aide à décider ce qui a sa place. Ce peut être une rue, une heure, une couleur ou un objectif. Une phrase aide : « des goélands et de vieilles pierres dans une seule ville ». Pendant que vous photographiez, notez ce qui manque encore, comme une vue large, une vue de près ou une image calme entre deux images chargées.
 
+Un petit lieu peut aussi relier quelques photos. Ci-dessous, les marches restent, tandis que l’eau, la distance et l’angle changent.
+
+[[steps]]
+
 ## Choisir
 
 Regardez tout en petit et en même temps. En argentique, les photographes tirent toute une pellicule sur une seule feuille, chaque image à la taille de son négatif (planche-contact). Des vignettes à l’écran ou de petits tirages bon marché rendent le même service.

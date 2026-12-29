@@ -1,7 +1,12 @@
 {
-	"_source": "84c589e04184",
+	"_source": "6ddefcb3a78c",
 	"title": "RAW、JPEG 与 HEIF",
 	"summary": "RAW 文件保留更多数据，需要冲洗。JPEG 马上就能用，留给改动的余地较小。",
+	"figures.menu.before.label": "相机直出的 JPEG",
+	"figures.menu.before.alt": "一个穿浅色 T 恤的人，在昏暗的餐厅里看菜单。墙是红褐色，T 恤是奶油色。",
+	"figures.menu.after.label": "冲洗后的 RAW",
+	"figures.menu.after.alt": "同一次拍摄的 RAW 文件。墙是黄褐色，T 恤的明亮部分更接近白色，菜单上的红色更浓。",
+	"figures.menu.caption": "一次拍摄，两个文件。在相机的 JPEG 里，墙是红褐色；在 RAW 文件里是黄褐色，它由软件冲洗，没有手动调整。两张图没有完全对齐，从照片上也看不出哪一张的颜色更接近当时的餐厅。",
 	"figures.two-files.steps.0.label": "相机直出的 JPEG",
 	"figures.two-files.steps.0.alt": "湖边一座阳光照亮的别墅，上方是厚重的灰云。颜色柔和偏暖，左边的草坪、小路和树几乎全黑。",
 	"figures.two-files.steps.1.label": "调亮的 JPEG",

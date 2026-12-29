@@ -1,5 +1,5 @@
 {
-	"_source": "304c4124322c",
+	"_source": "158c96567cd8",
 	"title": "Negative scannen",
 	"summary": "Ein Labor, ein Flachbettscanner, ein Filmscanner oder eine Kamera kann aus Film Dateien machen. Die Zahl auf der Schachtel des Scanners verspricht mehr Einzelheiten, als Tests in der Datei gefunden haben.",
 	"figures.detail.items.0.label": "Ein Stück des Fotos",
@@ -15,5 +15,10 @@
 	"figures.finish.steps.2.label": "Kühler",
 	"figures.finish.steps.2.alt": "Derselbe Bogen mit weißerem Stein und tieferen Schatten unter dem Bogen. Der Himmel ist heller und sein Blau etwas grünlicher.",
 	"figures.finish.edit": "Helligkeit, Wärme und Kontrast wurden in der veröffentlichten Datei verändert.",
-	"figures.finish.caption": "Ein Foto auf Farbnegativfilm. Die beiden anderen Fassungen ahmen andere Entscheidungen nach einem Scan nach. Das Negativ wurde dafür nicht noch einmal gescannt."
+	"figures.finish.caption": "Ein Foto auf Farbnegativfilm. Die beiden anderen Fassungen ahmen andere Entscheidungen nach einem Scan nach. Das Negativ wurde dafür nicht noch einmal gescannt.",
+	"figures.neighbours.items.0.label": "Ein Bild",
+	"figures.neighbours.items.0.note": "Heller. Der größte Teil der Wand ist gelbbraun.",
+	"figures.neighbours.items.1.label": "Das Bild daneben",
+	"figures.neighbours.items.1.note": "Dunkler. Der größte Teil der Wand ist rotbraun, und die Schatten wirken bläulich.",
+	"figures.neighbours.caption": "Zwei benachbarte Bilder eines Films, die dieselbe Wand zeigen. Der Unterschied kann durch die Belichtung, durch den Scan oder durch beides entstanden sein."
 }

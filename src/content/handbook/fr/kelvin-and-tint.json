@@ -1,6 +1,7 @@
 {
 	"title": "Kelvins, teinte et réglage précis",
 	"summary": "Deux échelles règlent la couleur du blanc : du bleu à l’orange et du vert au rose. Un même écart en kelvins change beaucoup la photo dans les petits nombres et peu dans les grands.",
+	"figures.candles.caption": "Le mur et la table près des bougies sont orange, et les flammes elles-mêmes sont presque blanches. C’est le scan d’une photo sur pellicule. L’intensité de l’orange dépend aussi de la pellicule, du scan et de la couleur du mur lui-même.",
 	"figures.directions.steps.0.label": "Version publiée",
 	"figures.directions.steps.0.alt": "Un filet vert et une corde rouge devant un ciel gris et nuageux.",
 	"figures.directions.steps.1.label": "Plus chaude",
@@ -22,5 +23,5 @@
 	"figures.thousand.steps.3.label": "7000 K",
 	"figures.thousand.steps.3.alt": "La même vue. Les nuages sont proches du gris, et le filet est vert.",
 	"figures.thousand.caption": "Le fichier RAW de la même photo, développé quatre fois. Seul le nombre de kelvins a changé. De 3000 à 4000 K, les nuages changent beaucoup plus que de 6000 à 7000 K. Les nombres sont ceux du logiciel utilisé ici : un autre logiciel ou un appareil photo peut leur associer d’autres couleurs.",
-	"_source": "fa5a56bde54c"
+	"_source": "bc036032eaa9"
 }

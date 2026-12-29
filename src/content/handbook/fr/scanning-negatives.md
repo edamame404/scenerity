@@ -34,6 +34,10 @@ Il précise qu’un scan ne peut pas montrer la seule couleur juste d’un néga
 
 [[finish]]
 
+Deux vues qui se suivent sur une même pellicule peuvent aussi donner des fichiers de luminosité et de couleur différentes.
+
+[[neighbours]]
+
 ## Ce que cela coûte
 
 - **Du temps.** Dans les mêmes tests, il fallait au Plustek environ 1,5 minute par vue à 3 600 ppp, et plus de 9 minutes à 7 200 avec l’élimination des poussières. Pour une pellicule de 36 vues, il fallait à l’Epson environ 2 heures, elles aussi avec l’élimination des poussières.

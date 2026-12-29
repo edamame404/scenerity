@@ -8,6 +8,10 @@ Une image terminée peut être construite à partir de deux prises de vue ou plu
 
 **Deux scènes en une (surimpression, ou double exposition).** La lumière des vues peut s’additionner, et chacune en reçoit donc en général moins qu’une photo seule. Canon propose un cran de moins pour deux vues. D’autres options font la moyenne des vues, ou ne gardent en chaque point que la plus claire ou la plus sombre.
 
+Sur les deux photos ci-dessous, chaque scène se voit le mieux là où l’autre est sombre, et s’efface là où l’autre est très claire.
+
+[[layers]]
+
 **Le clair et le sombre ensemble (HDR).** L’appareil prend la même vue en plus sombre et en plus clair, puis les assemble. Cela peut montrer à la fois une fenêtre lumineuse et une pièce sombre.
 
 [[window]]

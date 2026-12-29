@@ -16,6 +16,10 @@ Sur un téléphone, vous touchez l’écran, et la zone se place là où vous av
 
 [[slit]]
 
+Quand des choses proches et lointaines sont dans le même cadre, la mise au point peut se faire sur les unes ou sur les autres. Les deux photos ci-dessous montrent presque la même vue.
+
+[[statue]]
+
 ## Quand l’appareil cherche les yeux
 
 Beaucoup d’appareils peuvent chercher un visage, un œil, un animal ou un véhicule, et y placer la mise au point (détection du sujet). Cela vous évite de déplacer le point. Ce qui peut être détecté varie selon le modèle. Un appareil plus ancien ne connaît peut-être que les visages et les yeux.

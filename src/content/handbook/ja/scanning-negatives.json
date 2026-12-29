@@ -1,5 +1,5 @@
 {
-	"_source": "304c4124322c",
+	"_source": "158c96567cd8",
 	"title": "ネガフィルムのスキャン",
 	"summary": "ラボ、フラットベッドスキャナー、フィルムスキャナー、カメラのどれでも、フィルムを画像ファイルにできます。スキャナーの箱に書かれた数字は、テストでファイルの中に見つかった細部より多くを約束しています。",
 	"figures.detail.items.0.label": "写真の一部",
@@ -15,5 +15,10 @@
 	"figures.finish.steps.2.label": "冷たく",
 	"figures.finish.steps.2.alt": "同じアーチで、石は白っぽく、アーチの下の影は深くなったもの。空は、より明るく、わずかに緑がかった青。",
 	"figures.finish.edit": "掲載したファイルの明るさ、色の暖かさ、コントラストを変えました。",
-	"figures.finish.caption": "カラーネガフィルムで撮った写真です。ほかの2枚は、スキャンのあとで違う判断をした場合を再現したものです。そのためにネガをスキャンし直してはいません。"
+	"figures.finish.caption": "カラーネガフィルムで撮った写真です。ほかの2枚は、スキャンのあとで違う判断をした場合を再現したものです。そのためにネガをスキャンし直してはいません。",
+	"figures.neighbours.items.0.label": "あるコマ",
+	"figures.neighbours.items.0.note": "明るめです。壁の大部分は黄色っぽい茶色です。",
+	"figures.neighbours.items.1.label": "その隣のコマ",
+	"figures.neighbours.items.1.note": "暗めです。壁の大部分は赤っぽい茶色で、影は青みがかって見えます。",
+	"figures.neighbours.caption": "1本のフィルムで隣り合う2コマで、同じ壁が写っています。違いの原因は、露出か、スキャンか、その両方かもしれません。"
 }

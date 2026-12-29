@@ -8,6 +8,10 @@ From very near, the nose is much closer to the camera than the ears, so it looks
 
 To fill the frame from further back, zoom in or crop. [Distance and focal length](handbook:distance-and-focal-length) has two studies of faces taken from near and far.
 
+The more of the person you include, the more of the place around them usually comes into the photo.
+
+[[bench]]
+
 ## Beside a window
 
 Seat the person with [one side to the window](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/). The near side of the face is light and the far side darker.

@@ -44,7 +44,11 @@ Una lampada più vicina è anche più grande vista dal soggetto, quindi le sue o
 
 ## Una lampada di casa
 
-Una lampadina nuda è piccola e dà ombre nette. Un paralume o un globo di vetro opalino è luminoso su tutta la superficie, quindi le ombre hanno bordi più morbidi e una parte della luce va persa. Una lampada che si vede nell’immagine può anche contare meno di quanto sembri.
+Una lampadina nuda è piccola e dà ombre nette. Un paralume o un globo di vetro opalino è luminoso su tutta la superficie, quindi le ombre hanno bordi più morbidi e una parte della luce va persa. Proprio accanto a un soggetto, un globo così illumina le parti che gli sono rivolte, e il resto può rimanere scuro.
+
+[[head]]
+
+Una lampada che si vede nell’immagine può anche contare meno di quanto sembri.
 
 [[globe]]
 

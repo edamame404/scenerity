@@ -1,5 +1,5 @@
 {
-	"_source": "304c4124322c",
+	"_source": "158c96567cd8",
 	"title": "底片扫描",
 	"summary": "冲印店、平板扫描仪、胶片扫描仪或相机，都能把胶片变成文件。扫描仪包装上的数字所承诺的细节，比测试在文件里找到的要多。",
 	"figures.detail.items.0.label": "照片的一小块",
@@ -15,5 +15,10 @@
 	"figures.finish.steps.2.label": "更冷",
 	"figures.finish.steps.2.alt": "同一座拱门，石头更白，拱门下的阴影更深。天空是更浅、稍微偏绿的蓝色。",
 	"figures.finish.edit": "在网站上的文件里改动了亮度、冷暖和对比度。",
-	"figures.finish.caption": "一张用彩色负片拍的照片。另外两个版本模仿扫描之后的不同决定，没有为此重新扫描底片。"
+	"figures.finish.caption": "一张用彩色负片拍的照片。另外两个版本模仿扫描之后的不同决定，没有为此重新扫描底片。",
+	"figures.neighbours.items.0.label": "一格",
+	"figures.neighbours.items.0.note": "更亮。墙大部分是黄褐色。",
+	"figures.neighbours.items.1.label": "相邻的一格",
+	"figures.neighbours.items.1.note": "更暗。墙大部分是红褐色，阴影看起来偏蓝。",
+	"figures.neighbours.caption": "同一卷胶片上相邻的两格，拍的是同一面墙。差别可能来自曝光，可能来自扫描，也可能两者都有。"
 }

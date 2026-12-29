@@ -44,7 +44,11 @@ Una lámpara más cercana es además más grande vista desde el motivo, de modo 
 
 ## Una lámpara de casa
 
-Una bombilla desnuda es pequeña y da sombras definidas. Una pantalla o un globo de cristal opalino brillan con toda su superficie, así que las sombras tienen bordes más suaves y se pierde parte de la luz. Una lámpara que aparece en la imagen también puede influir menos de lo que parece.
+Una bombilla desnuda es pequeña y da sombras definidas. Una pantalla o un globo de cristal opalino brillan con toda su superficie, así que las sombras tienen bordes más suaves y se pierde parte de la luz. Justo al lado de un motivo, un globo así ilumina las partes que miran hacia él, y el resto puede quedar oscuro.
+
+[[head]]
+
+Una lámpara que aparece en la imagen también puede influir menos de lo que parece.
 
 [[globe]]
 

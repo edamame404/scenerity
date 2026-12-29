@@ -1,7 +1,10 @@
 {
-	"_source": "1ec17fd5bf22",
+	"_source": "7aec366b1a3b",
 	"title": "O que está em foco e o que fica suave",
 	"summary": "A parte da cena que parece nítida, do mais próximo ao mais distante. A abertura, a distância e a distância focal a mudam juntas.",
+	"figures.cars.items.0.label": "Parte distante nítida",
+	"figures.cars.items.1.label": "Parte próxima nítida",
+	"figures.cars.caption": "Quase a mesma vista duas vezes. Na primeira foto, o navio e as ondulações do mar estão nítidos, e os retrovisores dos carros têm bordas suaves. Na segunda, os retrovisores estão nítidos, e o navio é uma forma suave.",
 	"figures.chandeliers.steps.0.label": "Foto inteira",
 	"figures.chandeliers.steps.0.alt": "Uma fila de lustres de cristal que se afasta no escuro. Três retângulos marcam partes do primeiro, do segundo e dos últimos.",
 	"figures.chandeliers.steps.0.note": "Os retângulos mostram as partes ampliadas nas três etapas seguintes.",
@@ -16,6 +19,9 @@
 	"figures.chandeliers.steps.3.note": "Os pontos são discos redondos, e as hastes sumiram.",
 	"figures.chandeliers.edit": "três partes foram recortadas, todas na mesma escala. Nada foi desfocado nem teve a nitidez aumentada.",
 	"figures.chandeliers.caption": "Cada lustre mais ao fundo é mais suave que o anterior. Na versão pequena da foto inteira, o segundo lustre ainda pode parecer razoavelmente nítido.",
+	"figures.sides.items.0.label": "Parte suave atrás",
+	"figures.sides.items.1.label": "Parte suave na frente",
+	"figures.sides.caption": "Na primeira foto, a planta na xícara está nítida, e o cartão no livro atrás dela está desfocado. Na segunda, os pequenos cacos de azulejo das chaminés estão nítidos, e as lâmpadas e os fios na frente delas estão suaves.",
 	"figures.doll.caption": "Desfoque na frente do assunto. A grade de ferro perto da câmera se espalha em formas claras, enquanto a boneca e o altar, atrás da grade, conservam os detalhes.",
 	"figures.ring.caption": "Duas argolas em uma mesma porta. A da direita está nítida, e a da esquerda, suave. A foto, sozinha, não mostra que abertura ou que distância produziu isso."
 }

@@ -12,6 +12,8 @@ Muchas cámaras pueden guardar dos archivos de una misma foto, uno RAW y otro te
 
 **Decisiones que quedan para después.** En un archivo RAW, el [balance de blancos](handbook:white-balance-in-editing), el [estilo de imagen](handbook:picture-styles) y la nitidez se pueden elegir todavía como si fuera la primera vez. En un JPEG ya están mezclados con la imagen, y la edición parte de ahí. El enfoque, el desenfoque de movimiento y la luz que llegó al sensor quedan fijados en los dos.
 
+[[menu]]
+
 **Escalones entre lo oscuro y lo claro.** Un JPEG suele tener 256 escalones para cada color (8 bits). Los archivos RAW tienen a menudo 4096 o 16 384 (12 o 14 bits), y los HEIF de algunas cámaras, 1024 (10 bits). Sin edición cuesta ver la diferencia. Cuando se aclaran mucho las partes oscuras, los pocos escalones que hay en ellas se separan.
 
 [[two-files]]

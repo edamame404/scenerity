@@ -22,6 +22,10 @@ Uma coisa na fileira pode ter outra cor, forma, tamanho ou direção, ou pode es
 
 [[ivy]]
 
+Uma coisa também pode ter a mesma aparência de todas as outras e ficar separada da fileira.
+
+[[bottle]]
+
 ## Textura e luz
 
 A luz que passa rente a uma superfície ([luz de lado](handbook:light-direction)) dá a cada saliência uma pequena sombra, e a textura aparece mais. Uma vista mais próxima revela detalhes mais finos.

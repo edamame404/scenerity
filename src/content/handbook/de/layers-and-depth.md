@@ -12,6 +12,8 @@ Ein Foto hat selbst keine Tiefe. Das Auge erschließt sie aus Hinweisen wie dies
 
 **Größe.** Von zwei Dingen, die in Wirklichkeit gleich groß sind, wirkt das auf dem Foto kleinere weiter entfernt.
 
+[[lanterns]]
+
 **Oberflächenstruktur.** Ziegel, Gras oder Kiesel werden mit der Entfernung kleiner und rücken enger zusammen, bis sie ineinander übergehen (Texturgradient).
 
 [[roofs]]

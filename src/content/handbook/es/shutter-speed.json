@@ -1,5 +1,5 @@
 {
-	"_source": "5349e76d6c9b",
+	"_source": "12a168feb0cd",
 	"title": "Velocidad de obturación y movimiento",
 	"summary": "Cuánto tiempo recoge luz la cámara. Un tiempo corto detiene el movimiento y deja entrar menos luz; con uno largo, las cosas que se mueven dejan una estela borrosa.",
 	"figures.birds.items.0.alt": "Una gaviota blanca vista de cerca contra un cielo gris. El ala más alejada es una mancha suave en la que no se separan las plumas, y las patas rojas tienen los bordes dobles. El ojo y el pico se distinguen mejor.",
@@ -18,5 +18,6 @@
 	"figures.pond.steps.2.alt": "El mismo estanque, mucho más claro. Los reflejos se han convertido en velos blancos con lazos finos en los bordes. Unas hojas amarillas a la derecha conservan su contorno.",
 	"figures.pond.steps.2.note": "Los reflejos se han convertido en velos blancos. Las hojas de la derecha se movieron poco y conservan su contorno.",
 	"figures.pond.caption": "Un mismo estanque, fotografiado tres veces en seis segundos. Solo se cambió el tiempo, así que cada foto es también más clara que la anterior. El agua, el pez y el encuadre se movieron un poco entre una y otra.",
-	"figures.mirror.caption": "La cámara viaja con el coche, así que la carretera y el muro de la derecha se convierten en franjas, mientras que el espejo conserva su forma. El árbol lejano de la izquierda se desplazó menos por el encuadre y se ve mucho más nítido que el muro."
+	"figures.dog.caption": "Una sola foto, un mismo tiempo para todo lo que hay en ella. La cabeza sale movida hacia los lados, mientras que los rizos del pecho y de las patas delanteras todavía se distinguen.",
+	"figures.mirror.caption": "La cámara viaja con el coche, así que la carretera y el muro de la derecha se convierten en franjas, mientras que el retrovisor conserva su forma. La torre eléctrica y la señal de tráfico de la izquierda están más lejos y se desplazaron menos por el encuadre. Se distinguen las barras de la torre y el número de la señal."
 }

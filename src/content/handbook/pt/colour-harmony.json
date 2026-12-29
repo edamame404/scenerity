@@ -1,5 +1,5 @@
 {
-	"_source": "05f9520e564a",
+	"_source": "a777bb846f6c",
 	"title": "Cores juntas",
 	"summary": "Algumas fotos têm uma cor só, outras têm cores vizinhas, e outras põem frente a frente cores distantes. Este artigo mostra como lê-las em um círculo cromático e em que os estudos discordam sobre a harmonia.",
 	"figures.close.items.0.label": "Uma cor",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Vizinhas",
 	"figures.close.items.1.note": "Vermelho, laranja e amarelo. Nove décimos da área colorida ficam dentro de cerca de 34 graus.",
 	"figures.close.caption": "Um pedaço estreito e um mais largo do círculo. Os graus foram medidos nas fotos publicadas, no círculo usado pelas telas, e arredondados.",
+	"figures.opposite.alt": "Uma pessoa de jaqueta jeans azul-clara na frente de um armário de metal amarelo vivo, com uma parede azul-acinzentada atrás. Três pontos estão marcados: no armário, na jaqueta e na parede.",
+	"figures.opposite.caption": "Amarelo com dois azuis. Nos pontos marcados, o armário fica perto de 51 graus, a jaqueta, perto de 202, e a parede, perto de 212. O amarelo e a jaqueta estão a cerca de 150 graus um do outro, e cores exatamente opostas estariam a 180.",
 	"figures.three.alt": "Uma estátua de pedra clara entre flores cor-de-rosa e folhas verdes pontudas, sob um céu azul. Três pontos estão marcados: em uma flor rosa embaixo à esquerda, em uma folha alta acima da estátua e no céu à direita.",
 	"figures.three.caption": "Rosa, verde e azul. Nos pontos marcados, eles ficam perto de 344, 135 e 204 graus, portanto o verde e o azul estão mais próximos um do outro do que qualquer um deles está do rosa. Um esquema exato de três cores teria intervalos iguais de 120.",
 	"figures.strength.steps.0.label": "Como no site",

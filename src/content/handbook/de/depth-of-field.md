@@ -2,6 +2,10 @@
 
 Ein Objektiv kann immer nur auf eine Entfernung scharf stellen. Was ein wenig näher oder weiter weg ist, wirkt noch scharf genug und wird dann langsam unscharf. Der Bereich, der scharf wirkt, von seinem nahen bis zu seinem fernen Ende, ist die Schärfentiefe, oft auch Tiefenschärfe genannt.
 
+Stellen Sie auf etwas Näheres oder Ferneres scharf, wandert der scharfe Bereich mit.
+
+[[cars]]
+
 Eine feste Grenze hat er nicht. Die Schärfe nimmt allmählich ab, und wo „scharf“ aufhört, hängt davon ab, wie groß das Foto ist und wie genau Sie hinsehen.
 
 [[chandeliers]]
@@ -15,6 +19,10 @@ Drei Dinge wirken zusammen. Die Zahlen hier sind für ein 50-mm-Objektiv an eine
 **Entfernung.** Gehen Sie näher heran, wird der scharfe Bereich schmaler. Bei f/8 ist er aus 1 Meter Entfernung etwa 0,2 Meter tief und aus 4 Metern etwa 3,5 Meter.
 
 **Brennweite.** Von derselben Stelle aus ergibt ein längeres Objektiv einen schmaleren scharfen Bereich. Bei f/8 bleiben mit einem 100-mm-Objektiv etwa 0,2 Meter. Gehen Sie so weit zurück, dass das Motiv wieder so groß ist wie vorher, wird die Tiefe fast wieder dieselbe, aber der ferne Hintergrund sieht mit dem längeren Objektiv trotzdem unschärfer aus.
+
+Unscharfes kann hinter dem scharfen Bereich liegen, davor oder auf beiden Seiten.
+
+[[sides]]
 
 [[doll]]
 

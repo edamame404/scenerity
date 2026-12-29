@@ -1,7 +1,10 @@
 {
-	"_source": "1ec17fd5bf22",
+	"_source": "7aec366b1a3b",
 	"title": "Qué sale nítido y qué sale desenfocado",
 	"summary": "La parte de la escena que se ve nítida, de lo cercano a lo lejano. La abertura, la distancia y la distancia focal la cambian entre las tres.",
+	"figures.cars.items.0.label": "Lo lejano, nítido",
+	"figures.cars.items.1.label": "Lo cercano, nítido",
+	"figures.cars.caption": "Casi la misma vista dos veces. En la primera foto, el barco y las ondas del mar se ven nítidos, y los retrovisores de los coches tienen los bordes suaves. En la segunda, los retrovisores se ven nítidos, y el barco es una forma difusa.",
 	"figures.chandeliers.steps.0.label": "Foto entera",
 	"figures.chandeliers.steps.0.alt": "Una hilera de lámparas de araña de cristal que se aleja hacia la oscuridad. Tres recuadros marcan partes de la primera, de la segunda y de las últimas.",
 	"figures.chandeliers.steps.0.note": "Los recuadros muestran qué partes se amplían en los tres pasos siguientes.",
@@ -16,6 +19,9 @@
 	"figures.chandeliers.steps.3.note": "Los puntos son discos redondos, y las varillas han desaparecido.",
 	"figures.chandeliers.edit": "se recortaron tres partes, todas a la misma escala. No se desenfocó nada ni se aumentó la nitidez.",
 	"figures.chandeliers.caption": "Cada lámpara es menos nítida que la que tiene delante. En la versión pequeña de la foto entera, la segunda puede parecer todavía bastante nítida.",
+	"figures.sides.items.0.label": "Desenfoque detrás",
+	"figures.sides.items.1.label": "Desenfoque delante",
+	"figures.sides.caption": "En la primera foto, la planta de la taza se ve nítida, y la tarjeta que hay detrás, en el libro, es una mancha. En la segunda se ven nítidas las teselas de las chimeneas, y las bombillas y los cables que tienen delante están desenfocados.",
 	"figures.doll.caption": "Desenfoque delante del motivo. La reja cercana a la cámara se deshace en formas pálidas, mientras que la muñeca y el altar que tiene detrás conservan el detalle.",
 	"figures.ring.caption": "Dos aros en una misma puerta. El de la derecha se ve nítido y el de la izquierda, desenfocado. La foto por sí sola no dice qué abertura o qué distancia produjo esto."
 }

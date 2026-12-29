@@ -20,6 +20,8 @@ Nessuno tiene una fotocamera perfettamente ferma. Mentre l’otturatore è apert
 
 Guarda a grandezza piena un puntino chiaro o un bordo sottile. Una scia o un bordo doppio fa pensare al movimento. Una macchia rotonda e sfumata fa pensare alla messa a fuoco. Spesso le due cose si mescolano, e una sola foto può non bastare per capirlo.
 
+[[flower]]
+
 Conta anche la grandezza. Una foto che sembra nitida su un telefono può mostrare il mosso in una stampa grande. Più megapixel non aggiungono mosso, ma ti permettono di ingrandire di più e di trovarlo.
 
 [[roofs]]

@@ -22,6 +22,10 @@ Una cosa della fila può essere diversa per colore, forma, grandezza o direzione
 
 [[ivy]]
 
+Una cosa può anche avere lo stesso aspetto di tutte le altre e stare separata dalla loro fila.
+
+[[bottle]]
+
 ## Trama e luce
 
 Una [luce laterale](handbook:light-direction) che scorre su una superficie dà a ogni sporgenza una piccola ombra, e la trama si vede di più. Da più vicino emergono dettagli più fini.

@@ -1,5 +1,5 @@
 {
-	"_source": "e8a6cd26bab0",
+	"_source": "44223263ac52",
 	"title": "Balanço de brancos",
 	"summary": "A luz de uma lâmpada, a do sol e a da sombra têm cores diferentes. O balanço de brancos diz à câmera qual delas tratar como branca.",
 	"figures.house.steps.0.label": "Como foi registrada",
@@ -12,5 +12,10 @@
 	"figures.house.steps.2.alt": "A mesma casa, mais fria. A parede e o céu estão azuis, e os tubos da chaminé continuam laranja.",
 	"figures.house.steps.2.note": "Balanço de brancos em 4000 K. A parede e o céu ficam azuis. Os tubos da chaminé continuam laranja.",
 	"figures.house.caption": "Um arquivo RAW revelado três vezes. Só o balanço de brancos é diferente, e todas as cores se deslocam juntas, as do céu e as da parede. As cores aqui são as do próprio programa, por isso um JPEG da câmera teria outra aparência.",
+	"figures.cast.items.0.label": "Uma camiseta na sombra",
+	"figures.cast.items.0.note": "A camiseta está claramente azul. Este é o balanço de brancos que a câmera salvou.",
+	"figures.cast.items.1.label": "Uma toalha em uma mesa",
+	"figures.cast.items.1.note": "A toalha é azul-clara, e a madeira continua em tons quentes.",
+	"figures.cast.caption": "Duas fotos em que um tecido claro parece azul. A primeira é um arquivo RAW, e o programa que o revelou também tem parte na cor. A segunda é a digitalização de uma foto em filme. O azul dela pode vir da sombra, do filme ou da digitalização, e a própria toalha pode ser um pouco azul.",
 	"figures.lamp.caption": "O laranja toma conta desta foto. Só pela imagem não dá para saber quanto dele vem da lâmpada, das cúpulas, do teto ou do modo como a foto foi processada."
 }

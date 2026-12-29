@@ -1,8 +1,10 @@
 {
-	"_source": "5c13b9060847",
+	"_source": "b75837f12145",
 	"title": "Vários tipos de luz ao mesmo tempo",
 	"summary": "Uma lâmpada e uma janela na mesma foto têm duas cores de luz. Um único ajuste de balanço de brancos pode servir para uma delas ou ficar em algum ponto entre as duas.",
+	"figures.curtain.caption": "O rosto e a blusa parecem quentes, e a cortina da janela é branca com um pouco de azul. O que iluminou o rosto está fora do quadro. A pele e a blusa podem já ter uma cor quente, por isso a foto não mostra quanto desse tom quente é luz.",
 	"figures.door.caption": "Dois pontos de uma mesma porta clara de armário. O de cima, perto das faixas de luz do teto, é claramente mais amarelo. O de baixo é quase cinza, com um pouco de verde. Não ficou registrado quais lâmpadas estavam acesas, e parte do amarelo pode ser luz refletida pelo teto de madeira.",
+	"figures.fountain.caption": "A parte de dentro da fonte, iluminada, é de um amarelo forte. As colunas à esquerda são de um bege claro e acinzentado, e o céu acima é quase branco. Esta é a digitalização de uma foto em filme. O filme não tem ajuste de balanço de brancos, e as cores dependem também do filme e da digitalização.",
 	"figures.choice.steps.0.label": "Como no site",
 	"figures.choice.steps.0.alt": "Uma cozinha com uma longa bancada branca, dois vasos brancos e faixas de luz no teto. Na porta alta do armário à esquerda, o topo é amarelado, e a parte de baixo é mais cinza.",
 	"figures.choice.steps.0.note": "O alto da porta é amarelado, e a bancada é quase neutra.",

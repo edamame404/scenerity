@@ -6,7 +6,7 @@
 	},
 	"handbook": {
 		"title": "Manual de fotografia: câmera, luz, composição",
-		"desc": "Manual de fotografia com 149 artigos curtos sobre composição, luz, ajustes da câmera, cor e edição, com fotos de exemplo e o que os estudos dizem.",
+		"desc": "Manual de fotografia com 150 artigos curtos sobre composição, luz, ajustes da câmera, cor e edição, com fotos de exemplo e o que os estudos dizem.",
 		"h1": "Manual de fotografia"
 	},
 	"articles": {
@@ -2223,6 +2223,19 @@
 				"o olho do fotógrafo",
 				"modos de ver",
 				"susan sontag"
+			]
+		},
+		"what-went-wrong-on-a-roll": {
+			"title": "Problemas no negativo e as causas prováveis",
+			"desc": "Negativos pálidos, escuros, riscados ou turvos: causas prováveis na câmera ou na revelação, e o que dizem os números na borda do filme.",
+			"find": [
+				"entrada de luz no filme",
+				"filme velado",
+				"filme queimado",
+				"filme em branco",
+				"riscos no negativo",
+				"manchas no filme",
+				"pelo na foto"
 			]
 		}
 	}

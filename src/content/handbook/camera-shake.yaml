@@ -37,6 +37,16 @@ figures:
     caption:
       en: Drawn lines show how points would smear if the camera moved. The photo itself is unchanged and does not have these trails.
       uk: Намальовані лінії показують, як розмазалися б точки, якби камера рухалася. Саме фото не змінено, і таких слідів на ньому немає.
+  flower:
+    kind: pair
+    items:
+      - image: shot:pale-flower-one
+        label: { en: Clear leaves behind, uk: Чітке листя позаду }
+      - image: shot:pale-flower-two
+        label: { en: Trails behind, uk: Сліди позаду }
+    caption:
+      en: The flower is soft in both photos. In the first the small leaves behind it are clear, which points to focus. In the second the bright spots behind it are drawn into short strokes, nearly upright at the left and slanting at the bottom, as if they lay on circles. A camera that turned like a steering wheel could leave such trails, but how it was held is not known.
+      uk: Квітка нерізка на обох фото. На першому дрібне листя позаду неї чітке, і це вказує на фокус. На другому яскраві плямки позаду витягнуті в короткі риски, майже прямовисні ліворуч і похилі внизу, ніби вони лежать на колах. Такі сліди могла б лишити камера, що повернулася, як кермо, але як її тримали, невідомо.
   roofs:
     kind: pair
     items:

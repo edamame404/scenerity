@@ -8,7 +8,9 @@ It can have any shape, and it can stay open. Branches above and a trunk on one s
 
 ## What changes when you use one
 
-**How much of the scene is visible.** The frame covers whatever lies behind it. A dark wall can hide a car park, a road or an empty sky.
+**How much of the scene is visible.** The frame covers whatever lies behind it. A dark wall can hide a car park, a road or an empty sky. A half-open door leaves only a strip of the room.
+
+[[desk]]
 
 **Where the viewer seems to stand.** A window or a gap shows that the photo was taken from behind something. A guide for film makers says this can feel like watching from a distance.
 
@@ -21,6 +23,10 @@ It can have any shape, and it can stay open. Branches above and a trunk on one s
 The frame can also be behind the subject, such as a doorway behind a person.
 
 [[lantern]]
+
+A person in a passage also stands between two edges, one in front and one behind.
+
+[[archway]]
 
 ## Sharp or blurred
 

@@ -16,6 +16,10 @@ Su un telefono tocchi lo schermo, e l’area si sposta dove hai toccato. Molte f
 
 [[slit]]
 
+Quando nell’inquadratura ci sono cose vicine e cose lontane, la messa a fuoco può cadere sulle une o sulle altre. Le due foto qui sotto mostrano quasi la stessa veduta.
+
+[[statue]]
+
 ## Quando la fotocamera cerca gli occhi
 
 Molte fotocamere sanno cercare un volto, un occhio, un animale o un veicolo e mettere lì la messa a fuoco (rilevamento del soggetto). Ti evita di spostare il punto. Che cosa si può trovare cambia da un modello all’altro. Una fotocamera meno recente può conoscere solo i volti e gli occhi.

@@ -1,5 +1,5 @@
 {
-	"_source": "880735d294d4",
+	"_source": "9dc11cba5140",
 	"title": "Onde a câmera foca",
 	"summary": "Um ponto pequeno dá controle e pede pontaria. Uma área ampla é rápida e deixa a câmera escolher onde focar.",
 	"figures.swan.steps.0.label": "Ponto",
@@ -16,5 +16,8 @@
 	"figures.steamer.items.0.label": "Ponto no céu",
 	"figures.steamer.items.1.label": "Ponto no navio",
 	"figures.steamer.caption": "Duas fotos feitas com nove segundos de diferença e os mesmos ajustes. A câmera registrou onde estava o ponto de foco: na primeira, no céu liso, no alto à esquerda; na segunda, no navio. A primeira saiu toda desfocada. O enquadramento mudou um pouco.",
+	"figures.statue.items.0.label": "Foco na margem distante",
+	"figures.statue.items.1.label": "Foco na estátua",
+	"figures.statue.caption": "Na primeira foto, a estátua está desfocada, e os galhos finos na margem distante estão nítidos. Na segunda, as dobras e os entalhes da estátua estão nítidos, e os galhos, um pouco suaves. Não se sabe qual área de foco foi usada.",
 	"figures.cat.caption": "Só a parte de cima de uma cabeça escura aparece acima do muro, e é difícil distinguir os olhos. Assuntos parcialmente escondidos e assuntos escuros estão, os dois, na lista de um fabricante com o que a câmera dele pode não detectar."
 }

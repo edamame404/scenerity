@@ -22,6 +22,10 @@ Un élément de la rangée peut être différent par sa couleur, sa forme, sa ta
 
 [[ivy]]
 
+Une chose peut aussi ressembler à toutes les autres et se trouver à l’écart de leur rangée.
+
+[[bottle]]
+
 ## Texture et lumière
 
 Une [lumière de côté](handbook:light-direction) qui glisse sur une surface donne une petite ombre à chaque relief, et la texture se voit davantage. De plus près, des détails plus fins apparaissent.

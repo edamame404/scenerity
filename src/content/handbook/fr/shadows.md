@@ -25,9 +25,11 @@ Plus la chose est loin de la surface, plus la bordure est large. Les nombres pou
 
 [[gap]]
 
-**À quoi ressemble la chose vue depuis la lumière.** Une ombre est le contour vu de l’endroit où se trouve la lumière. Une main peut projeter un oiseau, et une tasse éclairée juste d’en haut projette un disque rond.
+**À quoi ressemble la chose vue depuis la lumière.** Une ombre est le contour vu de l’endroit où se trouve la lumière. Une main peut projeter un oiseau, et une tasse éclairée juste d’en haut projette un disque rond. Une colonne verticale projette une bande verticale sur un mur.
 
-**Ce qui est en dehors de l’image.** Un arbre, une balustrade ou une personne peuvent n’être présents que par leur ombre.
+[[stripes]]
+
+**Ce qui est en dehors de l’image.** Un arbre, une balustrade ou une personne peuvent n’être présents que par leur ombre. Selon la part de l’ombre qui entre dans le cadre, on peut la prendre pour autre chose.
 
 [[outside]]
 
@@ -59,6 +61,10 @@ D’autres choses colorent aussi une ombre. Tout ce qui se trouve à côté peut
 Les stores, les balustrades, les feuilles et la dentelle posent un motif sur ce qui se trouve derrière. Il suit la forme d’un visage ou d’un canapé, et peut aussi la cacher. En 1916, [Paul Strand a photographié](https://collections.vam.ac.uk/item/O1458182/abstraction-porch-shadows-photograph-paul-strand) presque uniquement les ombres de la balustrade d’une véranda, sur ce qui semble être une table basculée.
 
 Sous les arbres, les taches de lumière sont souvent rondes, alors que les trous entre les feuilles ne le sont pas. Chaque petit trou agit comme celui d’un [sténopé](handbook:pinhole-camera), et [chaque tache est une image du soleil](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). Sur une surface inclinée, elle devient un ovale. Pendant une éclipse partielle, les taches [se changent en croissants](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Un trou à 5 mètres de hauteur donne une tache d’environ 7 centimètres sur 9 sur un sol horizontal, avec le soleil à 45 degrés (notre calcul pour un trou minuscule). Le soleil avance de sa propre largeur en deux minutes environ, et les taches se déplacent avec lui.
+
+Les ouvertures plus grandes, comme les carreaux d’une fenêtre, gardent davantage leur propre forme quand le mur est proche.
+
+[[patterns]]
 
 ## Une ombre sur un visage, et la vôtre
 

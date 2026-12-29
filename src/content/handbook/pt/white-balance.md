@@ -2,9 +2,13 @@
 
 A luz tem cor. Uma lâmpada das antigas dá uma luz alaranjada, e a sombra aberta (com céu aberto acima) em um dia de sol é azulada. Você raramente percebe, porque os olhos se adaptam e o papel branco continua parecendo branco.
 
-Já a câmera precisa ser informada sobre a cor da luz, ou então tem de adivinhar. O balanço de brancos indica qual luz deve contar como branca. A câmera então desloca todas as cores para que as coisas brancas e cinza sob essa luz saiam sem nenhum tom de cor. O tom que ainda sobra é chamado de dominante de cor.
+Já a câmera precisa ser informada sobre a cor da luz, ou então tem de adivinhar. O balanço de brancos indica qual luz deve contar como branca. A câmera então desloca todas as cores para que as coisas brancas e cinza sob essa luz saiam sem nenhum tom de cor.
 
 [[house]]
+
+O tom que ainda sobra é chamado de dominante de cor. É fácil percebê-lo em coisas que você costuma ver brancas, como uma camiseta ou uma toalha de mesa.
+
+[[cast]]
 
 ## O que muda quando você mexe nisso
 

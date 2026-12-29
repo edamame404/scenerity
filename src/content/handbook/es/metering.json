@@ -1,5 +1,5 @@
 {
-	"_source": "92dacb69cfef",
+	"_source": "c37c1f182a10",
 	"title": "Medir la luz y bloquear la exposición",
 	"summary": "La cámara mide la luz en todo el encuadre o en una parte pequeña. La parte que mide decide lo claro que queda todo lo demás.",
 	"figures.swan.steps.0.label": "Como se publicó",
@@ -17,5 +17,6 @@
 	"figures.second-apart.items.0.note": "Muchas plumas se funden en un solo blanco.",
 	"figures.second-apart.items.1.label": "Un segundo después",
 	"figures.second-apart.items.1.note": "Se ven las plumas, y el agua es oscura.",
-	"figures.second-apart.caption": "Dos fotos reales, ambas con medición puntual. La segunda es la foto de la figura anterior, tal como la guardó la cámara. Según sus ajustes, la segunda es aproximadamente un paso y medio más oscura. El cisne y el encuadre se movieron, y también es distinto el ajuste de rango dinámico de la cámara. No quedó registrado qué abarcaba la medición puntual."
+	"figures.second-apart.caption": "Dos fotos reales, ambas con medición puntual. La segunda es la foto de la figura anterior, tal como la guardó la cámara. Según sus ajustes, la segunda es aproximadamente un paso y medio más oscura. El cisne y el encuadre se movieron, y también es distinto el ajuste de rango dinámico de la cámara. No quedó registrado qué abarcaba la medición puntual.",
+	"figures.against-window.caption": "Dos personas delante de una ventana luminosa. Fuera se distinguen las formas de las nubes, mientras que las caras y los abrigos son casi negros. No consta qué parte de la escena se midió."
 }

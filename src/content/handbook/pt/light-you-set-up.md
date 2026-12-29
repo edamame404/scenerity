@@ -44,7 +44,11 @@ Vista do assunto, uma lâmpada mais próxima também é maior, por isso as sombr
 
 ## Uma lâmpada de casa
 
-Uma lâmpada sem cúpula é pequena e dá sombras nítidas. Uma cúpula ou um globo de vidro leitoso brilha com a superfície inteira, por isso as sombras ganham bordas mais suaves, e parte da luz se perde. Uma lâmpada que aparece na imagem também pode fazer menos do que parece.
+Uma lâmpada sem cúpula é pequena e dá sombras nítidas. Uma cúpula ou um globo de vidro leitoso brilha com a superfície inteira, por isso as sombras ganham bordas mais suaves, e parte da luz se perde. Bem ao lado do assunto, um globo assim ilumina as partes voltadas para ele, e o resto pode continuar escuro.
+
+[[head]]
+
+Uma lâmpada que aparece na imagem também pode fazer menos do que parece.
 
 [[globe]]
 

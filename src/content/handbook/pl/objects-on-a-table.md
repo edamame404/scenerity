@@ -10,6 +10,10 @@ Błyszcząca łyżka pokazuje pokój, lampę i ciebie. Biały karton obok niej t
 
 [Były fotograf muzealny](https://ganoksin.com/article/photographing-small-art-objects) radzi schować się za białym papierem z małym otworem na obiektyw. Filtr, który osłabia odbicia na szkle (filtr polaryzacyjny), [nie działa na goły metal](https://theasc.com/article/shot-craft-understanding-polarizing-filters/).
 
+**Szkliwione kubki i talerze.** Szkliwo to cienka szklista warstwa. Widać kolor kubka, a na nim odbicia lampy lub okna. Gdy przesuwasz światło albo aparat, te jasne plamy wędrują po kubku.
+
+[[cup]]
+
 ## Przezroczyste szkło
 
 Przezroczyste szkło widać głównie dzięki jego krawędziom. Ich wygląd zależy od tego, co stoi z tyłu, pisze [producent światłomierzy](https://sekonic.com/classroom/whiteline-and-blackline-lighting/).

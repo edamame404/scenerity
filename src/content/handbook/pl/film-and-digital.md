@@ -4,9 +4,11 @@ Fotografia analogowa i cyfrowa zaczynają się tak samo. Światło przechodzi pr
 
 Liczby też mają się zgadzać. Międzynarodową normę ISO dla aparatów cyfrowych napisano tak, żeby pasowała do kliszy: ta sama liczba ma prowadzić do mniej więcej tych samych ustawień. Norma dodaje, że zgodność nie może być dokładna.
 
-[[trees]]
-
 ## Czym się różnią
+
+Dwa zdjęcia poniżej pokazują jeden stół, raz na kliszy i raz cyfrowo. Biały obrus i ciemne miejsca wyglądają na nich inaczej. Na podstawie dwóch zdjęć nie da się stwierdzić, ile z tego bierze się z samej kliszy.
+
+[[table]]
 
 **Ślad światła.** Na kliszy światło zmienia maleńkie kryształki, a kąpiel chemiczna sprawia, że tę zmianę widać. Ten etap wyjaśnia artykuł [Jak działa klisza](handbook:how-film-works). W aparacie cyfrowym układ elektroniczny (matryca) mierzy światło w milionach punktów, a aparat zapisuje wyniki jako liczby.
 

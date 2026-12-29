@@ -44,7 +44,11 @@ Une lampe plus proche est aussi plus grande vue depuis le sujet, et ses ombres o
 
 ## Une lampe de la maison
 
-Une ampoule nue est petite et donne des ombres nettes. Un abat-jour ou un globe en verre opalin éclaire par toute sa surface : les ombres ont des bords plus doux, et une partie de la lumière est perdue. Une lampe présente dans l’image peut aussi faire moins qu’il n’y paraît.
+Une ampoule nue est petite et donne des ombres nettes. Un abat-jour ou un globe en verre opalin éclaire par toute sa surface : les ombres ont des bords plus doux, et une partie de la lumière est perdue. Juste à côté d’un sujet, un tel globe éclaire les parties tournées vers lui, et le reste peut rester sombre.
+
+[[head]]
+
+Une lampe présente dans l’image peut aussi faire moins qu’il n’y paraît.
 
 [[globe]]
 

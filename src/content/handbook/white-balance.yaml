@@ -23,6 +23,18 @@ figures:
     caption:
       en: One RAW file developed three times. Only the white balance differs, and every colour moves together, the sky as well as the wall. The program's own colours are used here, so a JPEG from the camera would look different.
       uk: Один файл RAW, проявлений тричі. Відрізняється лише баланс білого, і всі кольори зсуваються разом, і небо, і стіна. Кольори тут дає програма, тож JPEG із камери мав би інший вигляд.
+  cast:
+    kind: pair
+    items:
+      - image: shot:white-shirt-in-shade
+        label: { en: A shirt in the shade, uk: Футболка в тіні }
+        note: { en: "The shirt is clearly blue. This is the white balance that the camera saved.", uk: "Футболка помітно синя. Це баланс білого, який зберегла камера." }
+      - image: shot:apples-on-a-blue-cloth
+        label: { en: A cloth on a table, uk: Скатертина на столі }
+        note: { en: "The cloth is pale blue, and the wood stays warm.", uk: "Скатертина блідо-блакитна, а дерево лишається теплим." }
+    caption:
+      en: Two photos where pale cloth looks blue. The first is a RAW file, and the program that developed it also has a part in the colour. The second is a scan of a film photo. Its blue may come from shade, from the film or from the scan, and the cloth may be slightly blue itself.
+      uk: Два фото, на яких світла тканина здається синьою. Перше зроблено з файлу RAW, і програма, що його проявила, теж вплинула на колір. Друге є сканом плівкового фото. Синява на ньому може походити від тіні, плівки або сканування, а скатертина може й сама бути трохи блакитною.
   lamp:
     kind: photo
     image: barcelona/03-orange-lamp

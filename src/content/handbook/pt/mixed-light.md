@@ -1,6 +1,8 @@
 ## O que é a luz mista
 
-Fique em uma sala ao anoitecer, com uma lâmpada acesa e ainda um pouco de luz azul na janela. Uma folha de papel parece branca para você nos dois lugares. Em uma foto, ela pode sair laranja perto da lâmpada e azul perto da janela.
+Fique em uma sala ao anoitecer, com uma lâmpada acesa e ainda um pouco de luz azul na janela. Uma folha de papel parece branca para você nos dois lugares. Em uma foto, ela pode sair laranja perto da lâmpada e azul perto da janela. Uma pessoa iluminada pela lâmpada pode sair em tons quentes, enquanto a janela atrás dela parece fria.
+
+[[curtain]]
 
 O [balanço de brancos](handbook:white-balance) diz à câmera qual cor de luz tratar como branca, e um único ajuste vale para o quadro inteiro. Quando dois tipos de luz se encontram (luz mista), pelo menos um deles conserva um tom de cor.
 
@@ -10,7 +12,9 @@ O [balanço de brancos](handbook:white-balance) diz à câmera qual cor de luz t
 
 **Ajuste para a lâmpada.** As coisas iluminadas pela lâmpada parecem simplesmente brancas. As iluminadas pela janela ficam azuis.
 
-**Ajuste para a janela.** A luz do dia parece neutra, e a lâmpada brilha em amarelo ou laranja.
+**Ajuste para a janela.** A luz do dia parece neutra, e a lâmpada brilha em amarelo ou laranja. Ao ar livre, dá para ver isso quando há lâmpadas acesas e o céu ainda está claro.
+
+[[fountain]]
 
 **Ajuste entre os dois.** Os dois tons continuam, cada um mais fraco.
 

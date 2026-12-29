@@ -2,9 +2,13 @@
 
 La luz tiene color. Una bombilla de las antiguas da una luz anaranjada, y la sombra al aire libre en un día de sol es azulada. Casi nunca lo notas, porque los ojos se adaptan y el papel blanco sigue pareciendo blanco.
 
-A la cámara hay que decírselo, o tiene que adivinarlo. El balance de blancos indica qué luz debe contar como blanca. La cámara desplaza entonces todos los colores para que las cosas blancas y grises salgan sin teñir con esa luz. Si queda un tinte, se llama dominante de color.
+A la cámara hay que decírselo, o tiene que adivinarlo. El balance de blancos indica qué luz debe contar como blanca. La cámara desplaza entonces todos los colores para que las cosas blancas y grises salgan sin teñir con esa luz.
 
 [[house]]
+
+Si queda un tinte, se llama dominante de color. Se nota con facilidad en las cosas que sueles ver blancas, como una camiseta o un mantel.
+
+[[cast]]
 
 ## Qué cambia cuando lo cambias
 

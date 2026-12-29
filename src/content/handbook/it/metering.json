@@ -1,5 +1,5 @@
 {
-	"_source": "92dacb69cfef",
+	"_source": "c37c1f182a10",
 	"title": "Misurare e bloccare l’esposizione",
 	"summary": "La fotocamera misura la luce in tutta l’inquadratura o in una sua piccola parte. Dalla parte che misura dipende quanto sarà chiaro tutto il resto.",
 	"figures.swan.steps.0.label": "Come sul sito",
@@ -17,5 +17,6 @@
 	"figures.second-apart.items.0.note": "Molte piume si fondono in un unico bianco.",
 	"figures.second-apart.items.1.label": "Un secondo dopo",
 	"figures.second-apart.items.1.note": "Le piume si vedono, e l’acqua è scura.",
-	"figures.second-apart.caption": "Due foto reali, tutte e due con la misurazione spot. La seconda è la foto della figura qui sopra, così come l’ha salvata la fotocamera. In base alle impostazioni, la seconda è più scura di circa uno stop e mezzo. Il cigno e l’inquadratura si sono spostati, ed è diversa anche l’impostazione della gamma dinamica della fotocamera. Che cosa coprisse il punto misurato non è registrato."
+	"figures.second-apart.caption": "Due foto reali, tutte e due con la misurazione spot. La seconda è la foto della figura qui sopra, così come l’ha salvata la fotocamera. In base alle impostazioni, la seconda è più scura di circa uno stop e mezzo. Il cigno e l’inquadratura si sono spostati, ed è diversa anche l’impostazione della gamma dinamica della fotocamera. Che cosa coprisse il punto misurato non è registrato.",
+	"figures.against-window.caption": "Due persone davanti a una finestra luminosa. Fuori si distinguono le forme delle nuvole, mentre i volti e le giacche sono quasi neri. Non è registrato quale parte della scena sia stata misurata."
 }

@@ -24,7 +24,9 @@ Odstęp między najciemniejszym a najjaśniejszym miejscem to zakres dynamiczny 
 
 **Obróbka.** [Suwaki świateł i cieni](handbook:tone-sliders) mogą wydobyć to, co wciąż jest w pliku. [Plik RAW](handbook:raw-and-jpeg) zwykle zawiera więcej.
 
-Możesz też pozwolić, żeby ciemny kształt na tle jasnego nieba pozostał ciemny, i użyć jednej ekspozycji.
+Możesz też pozwolić, żeby ciemny kształt na tle jasnego nieba pozostał ciemny, i użyć jednej ekspozycji. Mur poniżej zamienił się w taki kształt.
+
+[[wall]]
 
 ## Jakim kosztem
 

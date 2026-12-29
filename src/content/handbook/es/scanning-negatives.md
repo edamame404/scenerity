@@ -34,6 +34,10 @@ Dice que un escaneo no puede mostrar el único color correcto de un negativo. El
 
 [[finish]]
 
+Dos fotogramas contiguos de una misma película también pueden acabar como archivos con distinta claridad y distinto color.
+
+[[neighbours]]
+
 ## Lo que cuesta
 
 - **Tiempo.** En las mismas pruebas, el Plustek tardó alrededor de 1,5 minutos por fotograma a 3600 ppp, y más de 9 a 7200 con eliminación de polvo. Un carrete de 36 fotogramas le llevó al Epson unas 2 horas, también con eliminación de polvo.

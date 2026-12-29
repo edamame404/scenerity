@@ -16,6 +16,10 @@ En un teléfono tocas la pantalla, y el área se mueve al lugar que has tocado. 
 
 [[slit]]
 
+Cuando en el encuadre hay cosas cercanas y lejanas, el enfoque puede caer en unas o en otras. Las dos fotos siguientes muestran casi la misma vista.
+
+[[statue]]
+
 ## Cuando la cámara busca los ojos
 
 Muchas cámaras pueden buscar una cara, un ojo, un animal o un vehículo y enfocar ahí (detección de motivos). Así no tienes que mover el punto. Lo que pueden encontrar varía según el modelo. Una cámara más antigua quizá solo reconozca caras y ojos.

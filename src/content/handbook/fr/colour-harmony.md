@@ -9,7 +9,9 @@ Courbez un arc-en-ciel en anneau, avec du pourpre pour joindre ses deux extrémi
 
 [[close]]
 
-Il existe plusieurs cercles. Sur celui des peintres, le rouge fait face au vert, le bleu à l’orange et le jaune au violet. Sur celui des écrans, le rouge fait face au cyan, le vert au magenta et le bleu au jaune.
+Il existe plusieurs cercles. Sur celui des peintres, le rouge fait face au vert, le bleu à l’orange et le jaune au violet. Sur celui des écrans, le rouge fait face au cyan, le vert au magenta et le bleu au jaune. Sur la photo suivante, la veste et l’armoire sont proches de cette dernière paire.
+
+[[opposite]]
 
 [[three]]
 

@@ -1,5 +1,5 @@
 {
-	"_source": "96d8cac834e8",
+	"_source": "da2f71068c61",
 	"title": "D’où vient la lumière",
 	"summary": "La lumière de face montre la couleur, la lumière de côté la texture, et la lumière de derrière donne des silhouettes et des bords lumineux. Les murs, l’eau et la neige renvoient la lumière depuis d’autres côtés. Les ombres vous disent à laquelle vous avez affaire.",
 	"figures.sides.steps.0.label": "De face",
@@ -23,5 +23,8 @@
 	"figures.behind.caption": "Sur les deux photos, la lumière vient de derrière. Sur la première, les personnes sont plus sombres que le ciel. Sur la seconde, le soleil est près du coin supérieur droit, et les embruns brillent.",
 	"figures.hull.caption": "De fines lignes claires sur le flanc du bateau, dans la partie marquée. C’est de la lumière que les rides de l’eau renvoient vers le haut.",
 	"figures.detour.caption": "Une tache claire aux barreaux flous se trouve sur un mur qui, pour le reste, est à l’ombre. Sa forme fait penser à une fenêtre. La photo ne permet pas de dire si le soleil est passé à travers une fenêtre ou s’il a été renvoyé par une fenêtre.",
+	"figures.outline.caption": "Le poteau, la jetée et la personne avec la canne à pêche sont sombres devant une mer grise et un ciel nuageux. La personne est vue de profil, et même la canne, pourtant fine, se suit facilement des yeux.",
+	"figures.rim.caption": "Les cheveux accrochent la lumière au sommet de la tête et sur l’épaule. Le visage et la plus grande partie de la veste sont sombres, et le ciel derrière est presque blanc.",
+	"figures.face.caption": "Une lumière forte vient du côté droit de l’image. Ce côté du visage est clair, et la plus grande partie de l’autre est dans l’ombre. La limite descend le long du front, du nez et du menton.",
 	"figures.eyes.caption": "Les deux yeux reflètent quelque chose de lumineux. Le point dans l’œil de gauche est petit et net, celui de droite est plus large et beaucoup moins vif. La photo ne dit pas ce qui les a produits."
 }

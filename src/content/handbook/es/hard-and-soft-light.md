@@ -16,6 +16,10 @@ La diferencia depende de lo grande que se ve la luz desde donde está el motivo.
 
 [[edges]]
 
+Una misma foto puede tener un borde nítido y otro más suave, uno al lado del otro.
+
+[[glass]]
+
 Que la luz sea dura o suave no dice nada de su intensidad. Una linterna pequeña puede ser débil y dura, y un cielo nublado y luminoso da una luz intensa y suave.
 
 Tampoco dice lo oscura que es una sombra. Eso depende de la luz que llega de otros sitios. En un estudio negro o muy grande, [las sombras se quedan negras](https://broncolor.swiss/news/famous-five-what-is-coverage-edge-transfer-shadow-definition-shadow-contrast-highlights) allí donde nada las ilumina, y en una habitación pequeña y clara las paredes les mandan luz. Cómo abrir una sombra o dejar que se quede negra se cuenta en el artículo sobre las [sombras](handbook:shadows).
@@ -77,6 +81,10 @@ Lo que cuenta es cuánta tela está iluminada. Si la lámpara está muy cerca po
 - La luz suave da pocas sombras definidas, así que las cosas planas pueden parecer aún más planas. También cuesta más ver la [dirección de la luz](handbook:light-direction).
 - Una tela delante de una lámpara o del sol quita parte de la luz. La de [esta lección](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) quitaba dos pasos, así que dejaba una cuarta parte. La foto necesita entonces un tiempo más largo, una abertura mayor o una sensibilidad ISO más alta.
 - Los controles de la edición aclaran u oscurecen las sombras y dejan su forma y su borde como se registraron. Pintar sobre una imagen puede cambiar las dos cosas. En copias de Bill Brandt, [un museo encontró](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) pintura negra que hacía más densas las sombras, y también algunas sombras pintadas donde no las había.
+
+En la foto siguiente hay partes muy claras y muy oscuras, unas junto a otras.
+
+[[chairs]]
 
 ## La sombra como motivo
 

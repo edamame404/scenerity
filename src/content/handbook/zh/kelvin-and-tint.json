@@ -1,7 +1,8 @@
 {
-	"_source": "fa5a56bde54c",
+	"_source": "bc036032eaa9",
 	"title": "开尔文、色调偏移与微调",
 	"summary": "白色由两条刻度决定：一条从蓝到橙，一条从绿到粉。同样大小的开尔文变化，在数字小时影响很大，在数字大时影响很小。",
+	"figures.candles.caption": "蜡烛附近的墙和桌子是橙色的，火焰本身几乎是白的。这是胶片照片的扫描件。橙色看起来有多浓，也取决于胶片、扫描和墙本身的颜色。",
 	"figures.directions.steps.0.label": "网站原样",
 	"figures.directions.steps.0.alt": "灰色多云的天空前，一张绿网和一根红绳。",
 	"figures.directions.steps.1.label": "更暖",

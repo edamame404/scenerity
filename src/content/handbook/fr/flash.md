@@ -4,6 +4,10 @@ Un flash ajoute sa propre lumière pendant une infime fraction de seconde. Il pe
 
 Sa lumière faiblit vite avec la distance. Une chose deux fois plus éloignée reçoit environ un quart de la lumière. Un visage proche peut donc être clair alors que la pièce derrière lui est sombre.
 
+[[night]]
+
+Des écarts de distance plus petits peuvent se voir aussi, et cela semble être le cas pour les fleurs ci-dessous.
+
 [[reach]]
 
 ## Ce qui change quand on le modifie
@@ -16,7 +20,9 @@ Sa lumière faiblit vite avec la distance. Une chose deux fois plus éloignée r
 
 [[daylight]]
 
-**La direction.** Un flash placé près de l’objectif donne une [lumière de face](handbook:light-direction) et projette des [ombres dures](handbook:hard-and-soft-light) juste derrière les choses. Dirigé vers un mur ou un plafond blanc (flash indirect), il éclaire depuis une surface plus grande, et les ombres s’adoucissent.
+**La direction.** Un flash placé près de l’objectif donne une [lumière de face](handbook:light-direction) et projette des [ombres dures](handbook:hard-and-soft-light) juste derrière les choses. Dirigé vers un mur ou un plafond blanc (flash indirect), il éclaire depuis une surface plus grande, et les ombres s’adoucissent. La lumière de face atteint aussi des côtés que les lampes placées au-dessus laissent sombres.
+
+[[front]]
 
 **Le moment de l’éclair.** Pendant une pose plus longue, le flash peut se déclencher au début (premier rideau) ou juste avant la fin (second rideau). Avec le second rideau, une lampe en mouvement a sa traînée derrière elle.
 

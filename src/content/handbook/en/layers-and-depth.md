@@ -12,6 +12,8 @@ A photo has no depth of its own. The eye works it out from signs like these.
 
 **Size.** Of two things that are the same size in life, the smaller one in the photo looks further away.
 
+[[lanterns]]
+
 **Texture.** Tiles, grass or pebbles get smaller and closer together with distance, until they merge (texture gradient).
 
 [[roofs]]
