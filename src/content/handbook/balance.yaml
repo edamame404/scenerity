@@ -49,8 +49,8 @@ figures:
     after: { image: "edit:balance/villa-masses", draw: [{ line: [0.5, 0, 0.5, 1], dash: true }], alt: { en: "The same view in grey and strongly blurred. A dark mass stands left of the dashed middle line, a small light spot, the villa, stands right of it under a grey smudge of branches, and the ground below is dark on both sides.", uk: "Той самий краєвид, сірий і дуже розмитий. Ліворуч від штрихової середньої лінії стоїть темна маса, праворуч мала світла пляма, тобто вілла, над нею сіра пляма гілок, а земля внизу темна з обох боків." }, label: { en: Grey and blurred, uk: Сіре й розмите } }
     edit: { en: "colour removed and the whole picture strongly blurred.", uk: "колір прибрано, а все зображення сильно розмито." }
     caption:
-      en: Without details, a large dark tree is left on one side, and on the other a small light house under a grey smudge of branches. Dark tones cover about 58 percent of the left half of the published photo and 49 percent of the right half.
-      uk: Без деталей з одного боку лишається велике темне дерево, а з іншого малий світлий будинок під сірою плямою гілок. Темні тони займають близько 58 відсотків лівої половини опублікованого фото і 49 відсотків правої.
+      en: Without details, a large dark tree is left on one side, and on the other a small light house under a grey smudge of branches. Dark tones cover about 55 percent of the left half of the published photo and 41 percent of the right half.
+      uk: Без деталей з одного боку лишається велике темне дерево, а з іншого малий світлий будинок під сірою плямою гілок. Темні тони займають близько 55 відсотків лівої половини опублікованого фото і 41 відсоток правої.
   balance-point:
     kind: photo
     image: work:chantilly-viaduct

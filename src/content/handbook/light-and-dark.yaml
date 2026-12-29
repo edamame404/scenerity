@@ -11,8 +11,8 @@ figures:
     after: { image: "edit:light-and-dark/villa-three-tones", alt: { en: "The same view in three flat greys. The ground and the trees are one dark shape, the upper sky and the villa are light, and the lower sky is middle grey.", uk: "Той самий краєвид у трьох рівних сірих тонах. Земля й дерева стали однією темною фігурою, верх неба й вілла світлі, а низ неба середньо-сірий." }, label: { en: Three greys, uk: Три сірі тони } }
     edit: { en: "colour removed and the lightness reduced to three steps: dark, middle and light.", uk: "колір прибрано, а світлість зведено до трьох ступенів: темного, середнього і світлого." }
     caption:
-      en: Three steps show the big shapes. Just over half of the photo is in the dark step, about a third in the light one, and the sunlit villa is a small light shape against the dark ground and trees.
-      uk: Три ступені показують великі фігури. Трохи більше ніж половина фото припадає на темний ступінь, близько третини на світлий, а освітлена вілла стає малою світлою фігурою біля темної землі й дерев.
+      en: Three steps show the big shapes. Almost half of the photo is in the dark step, about a third in the light one, and the sunlit villa is a small light shape against the dark ground and trees.
+      uk: Три ступені показують великі фігури. Майже половина фото припадає на темний ступінь, близько третини на світлий, а освітлена вілла стає малою світлою фігурою біля темної землі й дерев.
   range:
     kind: pair
     items:
