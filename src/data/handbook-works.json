@@ -4771,5 +4771,229 @@
 		},
 		"licence": "Public domain",
 		"url": "https://commons.wikimedia.org/wiki/File:Valley_of_the_Shadow_of_Death.jpg"
+	},
+	"rules-palm": {
+		"size": [
+			1800,
+			660
+		],
+		"by": {
+			"en": "John Baldessari",
+			"uk": "Джон Бальдессарі",
+			"de": "John Baldessari",
+			"es": "John Baldessari",
+			"fr": "John Baldessari",
+			"it": "John Baldessari",
+			"pl": "John Baldessari",
+			"pt": "John Baldessari",
+			"ja": "ジョン・バルデッサリ",
+			"zh": "约翰·巴尔代萨里"
+		},
+		"title": {
+			"en": "Wrong",
+			"uk": "Wrong («Неправильно»)",
+			"de": "Wrong (Falsch)",
+			"es": "Wrong (Mal)",
+			"fr": "Wrong (Faux)",
+			"it": "Wrong (Sbagliato)",
+			"pl": "Wrong (Źle)",
+			"pt": "Wrong (Errado)",
+			"ja": "Wrong（まちがい）",
+			"zh": "Wrong（错误）"
+		},
+		"year": "1966–1968",
+		"credit": {
+			"en": "Los Angeles County Museum of Art",
+			"uk": "Музей мистецтв округу Лос-Анджелес",
+			"de": "Los Angeles County Museum of Art",
+			"es": "Los Angeles County Museum of Art",
+			"fr": "Los Angeles County Museum of Art",
+			"it": "Los Angeles County Museum of Art",
+			"pl": "Los Angeles County Museum of Art",
+			"pt": "Los Angeles County Museum of Art",
+			"ja": "ロサンゼルス・カウンティ美術館",
+			"zh": "洛杉矶县艺术博物馆"
+		},
+		"licence": {
+			"en": "The work is under copyright, so only its idea is drawn here",
+			"uk": "Роботу захищає авторське право, тому тут намальовано лише її ідею",
+			"de": "Das Werk ist urheberrechtlich geschützt, deshalb ist hier nur seine Idee gezeichnet",
+			"es": "La obra está protegida por derechos de autor, así que aquí solo se dibuja su idea",
+			"fr": "L’œuvre est protégée par le droit d’auteur, seule son idée est donc dessinée ici",
+			"it": "L’opera è protetta dal diritto d’autore, quindi qui è disegnata solo la sua idea",
+			"pl": "Dzieło jest chronione prawem autorskim, dlatego rysunek pokazuje tu tylko jego pomysł",
+			"pt": "A obra é protegida por direitos autorais, por isso aqui aparece só um desenho da ideia",
+			"ja": "作品は著作権で保護されているため、ここでは考え方だけを図にしています",
+			"zh": "该作品受版权保护，因此这里只画出它的构思"
+		},
+		"url": "https://collections.lacma.org/object/28875"
+	},
+	"rules-tilt": {
+		"size": [
+			1800,
+			660
+		],
+		"by": {
+			"en": "Garry Winogrand",
+			"uk": "Гаррі Віногранд",
+			"de": "Garry Winogrand",
+			"es": "Garry Winogrand",
+			"fr": "Garry Winogrand",
+			"it": "Garry Winogrand",
+			"pl": "Garry Winogrand",
+			"pt": "Garry Winogrand",
+			"ja": "ゲイリー・ウィノグランド",
+			"zh": "加里·维诺格兰德"
+		},
+		"title": {
+			"en": "Los Angeles",
+			"uk": "Los Angeles",
+			"de": "Los Angeles",
+			"es": "Los Angeles",
+			"fr": "Los Angeles",
+			"it": "Los Angeles",
+			"pl": "Los Angeles",
+			"pt": "Los Angeles",
+			"ja": "Los Angeles",
+			"zh": "洛杉矶（Los Angeles）"
+		},
+		"year": 1969,
+		"credit": {
+			"en": "Denver Art Museum",
+			"uk": "Денверський художній музей",
+			"de": "Denver Art Museum",
+			"es": "Denver Art Museum",
+			"fr": "Denver Art Museum",
+			"it": "Denver Art Museum",
+			"pl": "Denver Art Museum",
+			"pt": "Denver Art Museum",
+			"ja": "デンバー美術館",
+			"zh": "丹佛艺术博物馆"
+		},
+		"licence": {
+			"en": "The work is under copyright, so only its idea is drawn here",
+			"uk": "Роботу захищає авторське право, тому тут намальовано лише її ідею",
+			"de": "Das Werk ist urheberrechtlich geschützt, deshalb ist hier nur seine Idee gezeichnet",
+			"es": "La obra está protegida por derechos de autor, así que aquí solo se dibuja su idea",
+			"fr": "L’œuvre est protégée par le droit d’auteur, seule son idée est donc dessinée ici",
+			"it": "L’opera è protetta dal diritto d’autore, quindi qui è disegnata solo la sua idea",
+			"pl": "Dzieło jest chronione prawem autorskim, dlatego rysunek pokazuje tu tylko jego pomysł",
+			"pt": "A obra é protegida por direitos autorais, por isso aqui aparece só um desenho da ideia",
+			"ja": "作品は著作権で保護されているため、ここでは考え方だけを図にしています",
+			"zh": "该作品受版权保护，因此这里只画出它的构思"
+		},
+		"url": "https://www.denverartmuseum.org/en/node/10004"
+	},
+	"rules-slides": {
+		"size": [
+			1799,
+			430
+		],
+		"by": {
+			"en": "Boris Mikhailov",
+			"uk": "Борис Михайлов",
+			"de": "Boris Mikhailov",
+			"es": "Boris Mikhailov",
+			"fr": "Boris Mikhaïlov",
+			"it": "Boris Mikhailov",
+			"pl": "Borys Mychajłow",
+			"pt": "Boris Mikhailov",
+			"ja": "ボリス・ミハイロウ",
+			"zh": "鲍里斯·米哈伊洛夫"
+		},
+		"title": {
+			"en": "Yesterday’s Sandwich",
+			"uk": "Вчорашній бутерброд",
+			"de": "Yesterday’s Sandwich (Das Sandwich von gestern)",
+			"es": "Yesterday’s Sandwich (El sándwich de ayer)",
+			"fr": "Yesterday’s Sandwich (Le Sandwich d’hier)",
+			"it": "Yesterday’s Sandwich (Il panino di ieri)",
+			"pl": "Yesterday’s Sandwich (Wczorajsza kanapka)",
+			"pt": "Yesterday’s Sandwich (O sanduíche de ontem)",
+			"ja": "昨日のサンドイッチ（Yesterday’s Sandwich）",
+			"zh": "昨日的三明治（Yesterday’s Sandwich）"
+		},
+		"year": {
+			"en": "late 1960s to 1970s",
+			"uk": "кінець 1960-х і 1970-ті",
+			"de": "Ende der 1960er bis in die 1970er Jahre",
+			"es": "finales de los años 60 y años 70",
+			"fr": "fin des années 1960 et années 1970",
+			"it": "fine anni Sessanta e anni Settanta",
+			"pl": "koniec lat 60. i lata 70.",
+			"pt": "fim dos anos 1960 e anos 1970",
+			"ja": "1960年代末～1970年代",
+			"zh": "1960年代末至1970年代"
+		},
+		"credit": {
+			"en": "Museum of Kharkiv School of Photography",
+			"uk": "Музей Харківської школи фотографії",
+			"de": "Museum der Charkiwer Schule der Fotografie",
+			"es": "Museo de la Escuela de Fotografía de Járkiv",
+			"fr": "Musée de l’école de photographie de Kharkiv",
+			"it": "Museo della Scuola di fotografia di Kharkiv",
+			"pl": "Muzeum Charkowskiej Szkoły Fotografii",
+			"pt": "Museu da Escola de Fotografia de Kharkiv",
+			"ja": "ハルキウ写真派美術館（Museum of Kharkiv School of Photography）",
+			"zh": "哈尔科夫摄影学派博物馆"
+		},
+		"licence": {
+			"en": "The work is under copyright, so only its idea is drawn here",
+			"uk": "Роботу захищає авторське право, тому тут намальовано лише її ідею",
+			"de": "Das Werk ist urheberrechtlich geschützt, deshalb ist hier nur seine Idee gezeichnet",
+			"es": "La obra está protegida por derechos de autor, así que aquí solo se dibuja su idea",
+			"fr": "L’œuvre est protégée par le droit d’auteur, seule son idée est donc dessinée ici",
+			"it": "L’opera è protetta dal diritto d’autore, quindi qui è disegnata solo la sua idea",
+			"pl": "Dzieło jest chronione prawem autorskim, dlatego rysunek pokazuje tu tylko jego pomysł",
+			"pt": "A obra é protegida por direitos autorais, por isso aqui aparece só um desenho da ideia",
+			"ja": "作品は著作権で保護されているため、ここでは考え方だけを図にしています",
+			"zh": "该作品受版权保护，因此这里只画出它的构思"
+		},
+		"url": "https://moksop.org/en/borys-mykhaylov-z-rozmov-pro-fotohrafiiu/"
+	},
+	"rules-empty": {
+		"size": [
+			1800,
+			660
+		],
+		"by": {
+			"en": "Uta Barth",
+			"uk": "Ута Барт",
+			"de": "Uta Barth",
+			"es": "Uta Barth",
+			"fr": "Uta Barth",
+			"it": "Uta Barth",
+			"pl": "Uta Barth",
+			"pt": "Uta Barth",
+			"ja": "ウタ・バース",
+			"zh": "乌塔·巴特"
+		},
+		"title": "Ground #42",
+		"year": 1994,
+		"credit": {
+			"en": "Whitney Museum of American Art, New York",
+			"uk": "Музей американського мистецтва Вітні, Нью-Йорк",
+			"de": "Whitney Museum of American Art, New York",
+			"es": "Whitney Museum of American Art, New York",
+			"fr": "Whitney Museum of American Art, New York",
+			"it": "Whitney Museum of American Art, New York",
+			"pl": "Whitney Museum of American Art, New York",
+			"pt": "Whitney Museum of American Art, New York",
+			"ja": "ホイットニー美術館、ニューヨーク",
+			"zh": "惠特尼美国艺术博物馆，纽约"
+		},
+		"licence": {
+			"en": "The work is under copyright, so only its idea is drawn here",
+			"uk": "Роботу захищає авторське право, тому тут намальовано лише її ідею",
+			"de": "Das Werk ist urheberrechtlich geschützt, deshalb ist hier nur seine Idee gezeichnet",
+			"es": "La obra está protegida por derechos de autor, así que aquí solo se dibuja su idea",
+			"fr": "L’œuvre est protégée par le droit d’auteur, seule son idée est donc dessinée ici",
+			"it": "L’opera è protetta dal diritto d’autore, quindi qui è disegnata solo la sua idea",
+			"pl": "Dzieło jest chronione prawem autorskim, dlatego rysunek pokazuje tu tylko jego pomysł",
+			"pt": "A obra é protegida por direitos autorais, por isso aqui aparece só um desenho da ideia",
+			"ja": "作品は著作権で保護されているため、ここでは考え方だけを図にしています",
+			"zh": "该作品受版权保护，因此这里只画出它的构思"
+		},
+		"url": "https://whitney.org/collection/works/10067"
 	}
 }

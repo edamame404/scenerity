@@ -1,7 +1,7 @@
 title: { en: Breaking the rules of photography, uk: Як порушують правила фотографії }
 summary:
-  en: Seven photographers, from 1867 to 1994. Which rule each of them left aside, in which picture, and what they wanted to gain.
-  uk: Сім фотографів, від 1867 до 1994 року. Яке правило кожен із них відклав, на якому знімку і чого хотів досягти.
+  en: Nine photographers, from 1867 to 1994. What each rule is good for, who broke it, in which picture, and what they wanted to gain.
+  uk: Дев’ять фотографів, від 1867 до 1994 року. Для чого потрібне кожне правило, хто від нього відступив, на якому знімку і чого хотів досягти.
 cover: dolomites-venice-milan/17-soft-flowers
 related: [manual-focus, shutter-speed, separation, level-and-tilt, several-frames, noise-reduction-and-grain, subject-and-attention]
 figures:
@@ -17,15 +17,15 @@ figures:
     image: work:cameron-herschel
     alt: { en: "An old man with white dishevelled hair looks to the side from a dark background. Light falls on his forehead, nose and hair, and his dark clothes merge with the shadow.", uk: "Літній чоловік із білим скуйовдженим волоссям дивиться вбік на темному тлі. Світло падає на чоло, ніс і волосся, а темний одяг зливається з тінню." }
     caption:
-      en: Cameron's portrait of the astronomer John Herschel. The outlines of the face and the hair are soft. The museum allows anyone to copy and share this picture.
-      uk: Портрет астронома Джона Гершеля роботи Камерон. Обриси обличчя й волосся м’які. Музей дозволяє всім копіювати це зображення й ділитися ним.
-  sadness:
+      en: Cameron's portrait of the astronomer John Herschel. The lines on the forehead are still easy to see, while the hair at the sides, the cap and the clothes are soft. The museum allows anyone to copy and share this picture.
+      uk: Портрет астронома Джона Гершеля роботи Камерон. Зморшки на чолі ще добре видно, а волосся з боків, шапочка й одяг м’які. Музей дозволяє всім копіювати це зображення й ділитися ним.
+  onions:
     kind: photo
-    image: work:cameron-sadness
-    alt: { en: "An oval portrait of a young woman with lowered eyes. She leans her head against patterned wallpaper and holds her necklace. Low in the middle a large dark area with a jagged edge takes the place of part of her dress and arm.", uk: "Овальний портрет молодої жінки з опущеними очима. Вона схилила голову до стіни зі шпалерами у візерунок і тримається за намисто. Унизу посередині на місці частини сукні й руки велика темна ділянка з рваним краєм." }
+    image: work:davison-onion-field
+    alt: { en: "An old brownish photo. Broad leaves grow in front, behind them is a field of tall onions with round flower heads. Further back stand low farm buildings with steep roofs and dark trees under a hazy sky. No part has sharp edges.", uk: "Старе коричнювате фото. Попереду росте широке листя, за ним поле високої цибулі з круглими суцвіттями. Далі стоять низькі будівлі ферми зі стрімкими дахами й темні дерева під імлистим небом. Різких країв немає ніде." }
     caption:
-      en: Another portrait by Cameron, from 1864. Low in the middle a part of the picture is missing, because the light-sensitive layer peeled off the glass negative, as the museum explains. No source read here says that the journal meant this print.
-      uk: Ще один портрет роботи Камерон, 1864 рік. Унизу посередині частини зображення немає, бо світлочутливий шар відшарувався від скляного негатива, пояснює музей. У прочитаних джерелах не сказано, що журнал мав на увазі саме цей відбиток.
+      en: Davison's picture of 1890, here as it was printed in a magazine in 1907. It won a medal, and a photographic journal objected that people normally see distinctly.
+      uk: Знімок Девісона 1890 року, тут у вигляді, у якому його надрукував журнал 1907 року. Він отримав медаль, а фотографічний журнал заперечив, що люди зазвичай бачать чітко.
   soft:
     kind: photo
     image: dolomites-venice-milan/17-soft-flowers
@@ -36,25 +36,75 @@ figures:
   gull:
     kind: photo
     image: geneva/09-gull-taking-off
-    alt: { en: "A gull above a yellow sign. Its wings are blurred by movement and cut off by the top edge of the frame.", uk: "Мартин над жовтою табличкою. Його крила змазані рухом, їх обрізає верхній край кадру." }
+    alt: { en: "A gull above a yellow sign. Its far wing is blurred by movement, the feathers of the near one can still be seen, and the top edge of the frame cuts off both.", uk: "Мартин над жовтою табличкою. Дальнє крило змазане рухом, на ближньому ще видно пір’я, а верхній край кадру обрізає обидва." }
     caption:
       en: Another photo from this site. The letters on the sign are clear, the far wing is a smear, and the top edge cuts both wings.
       uk: Ще одне фото з цього сайту. Літери на табличці чіткі, дальнє крило змазане, а верхній край обрізає обидва крила.
+  palm:
+    kind: photo
+    image: work:rules-palm
+    alt: { en: "Two drawings side by side. On the left a person stands next to a palm tree. On the right the same person stands in front of it, and the trunk with its leaves rises straight from the top of the head.", uk: "Два малюнки поруч. Ліворуч людина стоїть збоку від пальми. Праворуч та сама людина стоїть перед нею, і стовбур із листям здіймається просто з маківки." }
+    caption:
+      en: The rule is kept on the left and broken on the right.
+      uk: Ліворуч правила дотримано, праворуч від нього відступили.
+  shark:
+    kind: photo
+    image: vienna/20-shark-jaws
+    caption:
+      en: A photo from this site. The photographer is reflected with the camera held to the face, right inside the open mouth of the shark.
+      uk: Фото з цього сайту. Відображення фотографки з камерою біля обличчя видно просто в розкритій пащі акули.
+  tilt:
+    kind: photo
+    image: work:rules-tilt
+    alt: { en: "Two drawings of one street with four houses and a person. On the left the ground runs level. On the right the frame is tilted, the ground climbs to the right, and the houses and the person lean to the left.", uk: "Два малюнки однієї вулиці з чотирма будинками й людиною. Ліворуч земля рівна. Праворуч кадр нахилено, земля підіймається вправо, а будинки й людина хиляться вліво." }
+    caption:
+      en: One street with a level camera and with a tilted one. The drawing does not copy the houses in Winogrand's photo.
+      uk: Одна вулиця, знята рівною і нахиленою камерою. Малюнок не повторює будинків із фото Віногранда.
+  slides:
+    kind: photo
+    image: work:rules-slides
+    alt: { en: "Three drawings in a row. The first shows a person, the second a skyline of dark and light towers, the third both at once, with the towers showing through the person.", uk: "Три малюнки в ряд. На першому людина, на другому ряд темних і світлих веж, на третьому і те, й інше разом, і вежі видно крізь людину." }
+    caption:
+      en: One slide, another slide, and the two laid over each other. The person and the towers are invented for this drawing.
+      uk: Один слайд, другий слайд і обидва, накладені один на одного. Людину й вежі вигадано для цього малюнка.
+  grain:
+    kind: photo
+    image: lviv/23-green-blur
+    caption:
+      en: A photo from this site with strong grain and strong blur. The green hill has no detail left, and its colour and its soft edge against the sky remain.
+      uk: Фото з цього сайту із сильним зерном і сильним розмиттям. На зеленому пагорбі не лишилося деталей, видно тільки його колір і м’яку межу з небом.
+  empty:
+    kind: photo
+    image: work:rules-empty
+    alt: { en: "Two drawings of a room with two blurred pictures on the wall. On the left a sharply drawn person stands in the middle. On the right the person is gone, and the wall is just as blurred.", uk: "Два малюнки кімнати з двома розмитими картинами на стіні. Ліворуч посередині стоїть чітко намальована людина. Праворуч людини вже немає, а стіна так само розмита." }
+    caption:
+      en: The focus stays where the person stood. When the person steps away, only the blurred room is left.
+      uk: Фокус лишається там, де стояла людина. Коли вона відходить, видно тільки розмиту кімнату.
 sources:
   - { name: "Robinson 1869: Pictorial Effect in Photography", url: "https://archive.org/stream/pictorialeffecti00robi/pictorialeffecti00robi_djvu.txt" }
   - { name: "Eastman Kodak: How to Make Good Pictures, 1922 copy", url: "https://archive.org/stream/howtomakegoodpic00eastiala/howtomakegoodpic00eastiala_djvu.txt" }
   - { name: "Cleveland Museum of Art: Cameron, Sir John Herschel", url: "https://www.clevelandart.org/art/1996.345" }
-  - { name: "J. Paul Getty Museum: Cameron, Sadness", url: "https://www.getty.edu/art/collection/object/104G0A" }
   - { name: "MACK: essay on Cameron and her first reviews", url: "https://mackbooks.co.uk/blogs/news/her-mistakes-were-her-successes" }
+  - { name: "Cleveland Museum of Art: Davison, The Onion Field", url: "https://www.clevelandart.org/art/1995.199.18.a" }
+  - { name: "Science and Media Museum: George Davison", url: "https://blog.scienceandmediamuseum.org.uk/a-z-of-photography-george-davison-pictorialism-vs-straight-photography/" }
+  - { name: "The Art of the Photogravure: Davison, The Onion Field", url: "https://photogravure.com/collection/the-onion-field/" }
   - { name: "Ernst Haas Estate: essays with his own words", url: "https://ernst-haas.com/essays-on-haas/" }
   - { name: "Ernst Haas Estate: La Suerte de Capa, 1956", url: "https://ernst-haas.com/classic-color-motion/" }
+  - { name: "Ernst Haas Estate: chronology", url: "https://ernst-haas.com/site/chronology2.html" }
   - { name: "Los Angeles County Museum of Art: Baldessari, Wrong", url: "https://collections.lacma.org/object/28875" }
+  - { name: "Los Angeles County Museum of Art: Friedlander, Shadow", url: "https://collections.lacma.org/object/95632" }
+  - { name: "Museum of Modern Art, course essay by Robert Slifkin on Friedlander", url: "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf" }
+  - { name: "Artbook: Friedlander, Self Portrait", url: "https://www.artbook.com/0870703382.html" }
+  - { name: "International Center of Photography: Lee Friedlander", url: "https://www.icp.org/browse/archive/constituents/lee-friedlander" }
   - { name: "Denver Art Museum: Winogrand, Los Angeles", url: "https://www.denverartmuseum.org/en/node/10004" }
   - { name: "Winogrand in conversation with Bill Moyers, 1982, excerpts", url: "https://americansuburbx.com/2009/06/interview-garry-winogrand-excerpts-with.html" }
   - { name: "Museum of Kharkiv School of Photography: conversations with Boris Mikhailov", url: "https://moksop.org/en/borys-mykhaylov-z-rozmov-pro-fotohrafiiu/" }
   - { name: "Kharkiv School of Photography research site: Boris Mikhailov, Overlays", url: "https://ksp.ui.org.ua/fr/artists/boris-mikhailov/" }
   - { name: "Yokohama Museum of Art: Ishiuchi, Yokosuka Story", url: "https://inventory.yokohama.art.museum/eng/7599" }
+  - { name: "J. Paul Getty Museum: Ishiuchi Miyako", url: "https://www.getty.edu/art/exhibitions/ishiuchi/" }
   - { name: "International Center of Photography: William Klein", url: "https://www.icp.org/browse/archive/constituents/william-klein" }
+  - { name: "International Center of Photography: Robert Frank", url: "https://www.icp.org/browse/archive/constituents/robert-frank" }
+  - { name: "Fred Ritchin: The Americans and the comments of Popular Photography, 1960", url: "https://fredritchin.substack.com/p/the-americans" }
   - { name: "Whitney Museum: Barth, Ground #42", url: "https://whitney.org/collection/works/10067" }
   - { name: "Getty podcast: Uta Barth", url: "https://www.getty.edu/podcasts/art-and-ideas/uta-barth-atmospheric-photographs/" }
   - { name: "Interview with Uta Barth, Journal of Contemporary Art", url: "https://jca-online.com/barth.html" }
