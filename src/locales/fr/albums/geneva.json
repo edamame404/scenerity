@@ -1,6 +1,6 @@
 {
-	"title": "Genève",
-	"summary": "Une journée grise de novembre à Genève : des cygnes sur l’eau verte, des oiseaux aux Bains des Pâquis, une fondue, un parc sous les feuilles mortes et des nuages d’orage au-dessus du port.",
+	"title": "Novembre en Suisse",
+	"summary": "Un mois de novembre gris à Genève et à Zurich. À Genève, des cygnes sur l’eau verte, des oiseaux aux Bains des Pâquis, une fondue, un parc sous les feuilles mortes et des nuages d’orage au-dessus du port. À Zurich, la ville vue d’en haut, des rayons de soleil sur la vallée et de la neige sur les montagnes.",
 	"photos": {
 		"29-les-corsaires": {
 			"alt": "Trois bateaux sur cales vus de face, deux bâchés et marqués « Les Corsaires », un petit jaune entre eux, des nuages sombres au-dessus du lac",
@@ -117,6 +117,30 @@
 		"28-two-on-the-jetty": {
 			"alt": "Deux personnes pêchant au bout d’un ponton avec une glacière bleue, les immeubles du quai et des montagnes couvertes de nuages de l’autre côté du lac",
 			"caption": "Deux sur le ponton"
+		},
+		"32-tree-in-the-window": {
+			"alt": "Des branches nues et quelques feuilles reflétées dans une vitre qui traverse l’image en diagonale, un sol sombre au-dessus et les ailettes floues d’un radiateur blanc dans le coin",
+			"caption": "Arbre dans la fenêtre"
+		},
+		"33-branch-over-the-valley": {
+			"alt": "Une branche épineuse avec trois feuilles sombres devant une vallée dorée et brumeuse, des rayons de soleil sur des collines boisées et des toits mouillés qui brillent en bas",
+			"caption": "Branche sur la vallée"
+		},
+		"34-light-over-the-valley": {
+			"alt": "Le soleil bas perce les nuages au-dessus d’une vallée brumeuse, des rayons tombent sur des collines boisées, une fine branche à gauche et des pins sombres à droite",
+			"caption": "Lumière sur la vallée"
+		},
+		"35-village-and-mountains": {
+			"alt": "Un village de maisons blanches entre des bois sombres et des champs verts, des montagnes enneigées à l’horizon sous un ciel lourd de nuages gris et roses",
+			"caption": "Village et montagnes"
+		},
+		"36-zurich-in-the-sun": {
+			"alt": "Zurich vue d’en haut sous un nuage gris et bas, une bande d’immeubles dorée par le soleil, de la fumée sortant de deux cheminées et des toits rouges dans l’ombre",
+			"caption": "Une bande de soleil sur Zurich"
+		},
+		"37-light-across-the-hills": {
+			"alt": "Un long rayon de lumière oblique sur des collines sombres, derrière lui des montagnes enneigées et un vaste ciel de nuages gris-bleu",
+			"caption": "Lumière sur les collines"
 		}
 	}
 }

@@ -1,6 +1,6 @@
 {
-  "title": "Genewa",
-  "summary": "Szary listopadowy dzień w Genewie: łabędzie na zielonej wodzie, ptaki w Bains des Pâquis, fondue, park pod opadłymi liśćmi i burzowe chmury nad portem.",
+  "title": "Listopad w Szwajcarii",
+  "summary": "Szary listopad w Genewie i Zurychu. W Genewie łabędzie na zielonej wodzie, ptaki w Bains des Pâquis, fondue, park pod opadłymi liśćmi i burzowe chmury nad portem. W Zurychu miasto z góry, promienie słońca nad doliną i śnieg w górach.",
   "photos": {
     "29-les-corsaires": {
       "alt": "Trzy łodzie na stojakach widziane od dziobu, dwie przykryte, z napisem „Les Corsaires”, między nimi mała żółta, ciemne chmury nad jeziorem",
@@ -117,6 +117,30 @@
     "28-two-on-the-jetty": {
       "alt": "Dwie osoby łowią ryby na końcu pomostu, obok niebieska lodówka turystyczna, po drugiej stronie jeziora budynki przy nabrzeżu i góry w chmurach",
       "caption": "Dwoje na pomoście"
+    },
+    "32-tree-in-the-window": {
+      "alt": "Nagie gałęzie z kilkoma liśćmi odbite w szybie, która przecina kadr po skosie, nad nią ciemna ziemia, w rogu rozmyte żebra białego grzejnika",
+      "caption": "Drzewo w oknie"
+    },
+    "33-branch-over-the-valley": {
+      "alt": "Kolczasta gałąź z trzema ciemnymi liśćmi na tle złotej, zamglonej doliny, promienie słońca nad zalesionymi wzgórzami, w dole błyszczą mokre dachy",
+      "caption": "Gałąź nad doliną"
+    },
+    "34-light-over-the-valley": {
+      "alt": "Niskie słońce przebija się przez chmury nad zamgloną doliną, promienie padają na zalesione wzgórza, po lewej cienka gałąź, po prawej ciemne sosny",
+      "caption": "Światło nad doliną"
+    },
+    "35-village-and-mountains": {
+      "alt": "Wieś z białymi domami wśród ciemnych lasów i zielonych pól, na horyzoncie ośnieżone góry pod ciężkim niebem z szarych i różowych chmur",
+      "caption": "Wieś i góry"
+    },
+    "36-zurich-in-the-sun": {
+      "alt": "Zurych z góry pod niską szarą chmurą, jeden pas budynków złoty od słońca, dym z dwóch kominów i czerwone dachy w cieniu",
+      "caption": "Pas słońca nad Zurychem"
+    },
+    "37-light-across-the-hills": {
+      "alt": "Długi ukośny promień światła nad ciemnymi wzgórzami, za nim ośnieżone góry i szerokie niebo z niebieskoszarymi chmurami",
+      "caption": "Światło nad wzgórzami"
     }
   }
 }

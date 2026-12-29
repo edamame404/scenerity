@@ -218,7 +218,7 @@ const countries: Record<string, string> = {
 };
 const places: Record<string, string> = {
 	Barcelona: 'Барселона', Bratislava: 'Братислава', "Cap d'Antibes": 'Мис Антіб', "Côte d'Azur": 'Лазурний берег', Dolomites: 'Доломіти',
-	Florence: 'Флоренція', Geneva: 'Женева', Lviv: 'Львів', Malaga: 'Малага', Menton: 'Ментона', Milan: 'Мілан', Monaco: 'Монако',
+	Florence: 'Флоренція', Geneva: 'Женева', Zurich: 'Цюрих', Lviv: 'Львів', Malaga: 'Малага', Menton: 'Ментона', Milan: 'Мілан', Monaco: 'Монако',
 	Nice: 'Ніцца', Odesa: 'Одеса', Rome: 'Рим', 'Roquebrune-Cap-Martin': 'Рокбрюн-Кап-Мартен', Sanremo: 'Сан-Ремо',
 	Truskavets: 'Трускавець', Tuscany: 'Тоскана', Venice: 'Венеція', Vienna: 'Відень', 'Villefranche-sur-Mer': 'Вільфранш-сюр-Мер',
 	Warsaw: 'Варшава',

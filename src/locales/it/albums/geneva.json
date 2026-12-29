@@ -1,6 +1,6 @@
 {
-  "title": "Ginevra",
-  "summary": "Una grigia giornata di novembre a Ginevra: cigni sull’acqua verde, uccelli ai Bains des Pâquis, fonduta, un parco coperto di foglie cadute e nuvole di tempesta sul porto.",
+  "title": "Novembre in Svizzera",
+  "summary": "Un novembre grigio a Ginevra e Zurigo. A Ginevra cigni sull’acqua verde, uccelli ai Bains des Pâquis, fonduta, un parco coperto di foglie cadute e nuvole di tempesta sul porto. A Zurigo la città dall’alto, raggi di sole sulla valle e neve sulle montagne.",
   "photos": {
     "29-les-corsaires": {
       "alt": "Tre barche su cavalletti viste di prua, due coperte con la scritta «Les Corsaires» e in mezzo una piccola gialla, nuvole scure sul lago",
@@ -117,6 +117,30 @@
     "28-two-on-the-jetty": {
       "alt": "Due persone pescano in fondo a un pontile con una borsa frigo azzurra, dall’altra parte del lago i palazzi del lungolago e le montagne coperte di nuvole",
       "caption": "In due sul pontile"
+    },
+    "32-tree-in-the-window": {
+      "alt": "Rami spogli con poche foglie riflessi nel vetro di una finestra che taglia l’immagine in diagonale, terreno scuro sopra e gli elementi sfocati di un termosifone bianco nell’angolo",
+      "caption": "Albero nella finestra"
+    },
+    "33-branch-over-the-valley": {
+      "alt": "Un ramo spinoso con tre foglie scure davanti a una valle dorata e velata dalla foschia, raggi di sole su colline boscose e tetti bagnati che brillano in basso",
+      "caption": "Ramo sulla valle"
+    },
+    "34-light-over-the-valley": {
+      "alt": "Il sole basso filtra tra le nuvole sopra una valle velata dalla foschia, i raggi cadono su colline boscose, un ramo sottile a sinistra e pini scuri a destra",
+      "caption": "Luce sulla valle"
+    },
+    "35-village-and-mountains": {
+      "alt": "Un paese di case bianche tra boschi scuri e campi verdi, montagne innevate all’orizzonte sotto un cielo pesante di nuvole grigie e rosa",
+      "caption": "Paese e montagne"
+    },
+    "36-zurich-in-the-sun": {
+      "alt": "Zurigo dall’alto sotto una nuvola grigia e bassa, una striscia di edifici dorata dal sole, fumo da due ciminiere e tetti rossi in ombra",
+      "caption": "Una striscia di sole su Zurigo"
+    },
+    "37-light-across-the-hills": {
+      "alt": "Un lungo raggio di luce obliquo su colline scure, dietro montagne innevate e un ampio cielo di nuvole grigio-azzurre",
+      "caption": "Luce sulle colline"
     }
   }
 }

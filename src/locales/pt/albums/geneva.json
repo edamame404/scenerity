@@ -1,6 +1,6 @@
 {
- "title": "Genebra",
- "summary": "Um dia cinzento de novembro em Genebra: cisnes na água verde, pássaros nos Bains des Pâquis, fondue, um parque sob folhas caídas e nuvens de tempestade sobre o porto.",
+ "title": "Novembro na Suíça",
+ "summary": "Um novembro cinzento em Genebra e Zurique. Em Genebra, cisnes na água verde, pássaros nos Bains des Pâquis, fondue, um parque sob folhas caídas e nuvens de tempestade sobre o porto. Em Zurique, a cidade vista do alto, raios de sol sobre o vale e neve nas montanhas.",
  "photos": {
   "29-les-corsaires": {
    "alt": "Três barcos sobre suportes vistos de proa, dois cobertos e com o nome Les Corsaires e um pequeno, amarelo, entre eles, nuvens escuras sobre o lago",
@@ -117,6 +117,30 @@
   "28-two-on-the-jetty": {
    "alt": "Duas pessoas pescando na ponta de um píer com uma caixa térmica azul, os prédios da orla e montanhas cobertas de nuvens do outro lado do lago",
    "caption": "Dois no píer"
+  },
+  "32-tree-in-the-window": {
+   "alt": "Galhos nus com poucas folhas refletidos no vidro de uma janela que corta a imagem na diagonal, chão escuro acima e as aletas desfocadas de um aquecedor branco no canto",
+   "caption": "Árvore na janela"
+  },
+  "33-branch-over-the-valley": {
+   "alt": "Um galho espinhoso com três folhas escuras diante de um vale dourado e enevoado, raios de sol sobre colinas cobertas de mata e telhados molhados brilhando embaixo",
+   "caption": "Galho sobre o vale"
+  },
+  "34-light-over-the-valley": {
+   "alt": "O sol baixo atravessa as nuvens sobre um vale enevoado, os raios caem em colinas cobertas de mata, um galho fino à esquerda e pinheiros escuros à direita",
+   "caption": "Luz sobre o vale"
+  },
+  "35-village-and-mountains": {
+   "alt": "Uma vila de casas brancas entre bosques escuros e campos verdes, montanhas nevadas no horizonte sob um céu pesado de nuvens cinzentas e rosadas",
+   "caption": "Vila e montanhas"
+  },
+  "36-zurich-in-the-sun": {
+   "alt": "Zurique vista do alto sob uma nuvem cinza e baixa, uma faixa de prédios dourada pelo sol, fumaça saindo de duas chaminés e telhados vermelhos na sombra",
+   "caption": "Uma faixa de sol sobre Zurique"
+  },
+  "37-light-across-the-hills": {
+   "alt": "Um longo raio de luz inclinado sobre colinas escuras, atrás dele montanhas nevadas e um céu amplo de nuvens cinza-azuladas",
+   "caption": "Luz sobre as colinas"
   }
  }
 }

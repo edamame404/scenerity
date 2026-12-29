@@ -1,24 +1,26 @@
 {
-	"title": "Geneva",
+	"title": "November in Switzerland",
 	"date": "2026-11-20",
-	"place": "Geneva",
+	"dateEnd": "2026-11-21",
+	"place": "Geneva, Zurich",
 	"countries": [
 		"Switzerland"
 	],
-	"summary": "A grey November day in Geneva: swans on green water, birds at the Bains des Pâquis, fondue, a park under fallen leaves and storm clouds over the harbour.",
+	"summary": "A grey November in Geneva and Zurich. In Geneva, swans on green water, birds at the Bains des Pâquis, fondue, a park under fallen leaves and storm clouds over the harbour. In Zurich, the city from above, sun rays over the valley and snow on the mountains.",
 	"camera": "Fujifilm X-T3",
 	"lenses": [
 		"Fujinon 18-55mm f/2.8-4"
 	],
 	"uk": {
-		"title": "Женева",
-		"summary": "Сірий листопадовий день у Женеві: лебеді на зеленій воді, птахи в Бен-де-Пакі, фондю, парк під опалим листям і грозові хмари над гаванню."
+		"title": "Листопад у Швейцарії",
+		"summary": "Сірий листопад у Женеві й Цюриху. У Женеві лебеді на зеленій воді, птахи в Бен-де-Пакі, фондю, парк під опалим листям і грозові хмари над гаванню. У Цюриху місто з висоти, промені сонця над долиною і сніг на горах."
 	},
 	"photos": [
 		{
 			"file": "29-les-corsaires",
 			"alt": "Three boats on stands seen bow-on, two covered and marked Les Corsaires and a small yellow one between them, dark clouds over the lake",
 			"caption": "Les Corsaires",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Три човни на підставках носом до камери, два накриті з написом Les Corsaires і маленький жовтий між ними, над озером темні хмари",
 				"caption": "Les Corsaires"
@@ -28,6 +30,7 @@
 			"file": "01-swan-preening",
 			"alt": "A white swan preening in clear turquoise water in the foreground, a low road bridge and a row of office buildings behind it under a grey sky",
 			"caption": "Swan and the bridge",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Білий лебідь чистить пір’я в прозорій бірюзовій воді на передньому плані, позаду низький міст і ряд офісних будівель під сірим небом",
 				"caption": "Лебідь і міст"
@@ -37,6 +40,7 @@
 			"file": "02-swan-under-footbridge",
 			"alt": "A white swan on black water beside a stained concrete wall, a metal mesh footbridge crossing the frame diagonally",
 			"caption": "Under the footbridge",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Білий лебідь на чорній воді біля бетонної стіни з патьоками, кадр по діагоналі перетинає місток із металевої сітки",
 				"caption": "Під містком"
@@ -46,6 +50,7 @@
 			"file": "04-three-swans",
 			"alt": "Two young brown and white swans and one white swan on grey water, a bridge and bank buildings behind them, an orange tree on the left",
 			"caption": "Three swans on the Rhône",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Два молоді буро-білі лебеді й один білий на сірій воді, позаду міст і будівлі банків, ліворуч дерево з помаранчевим листям",
 				"caption": "Три лебеді на Роні"
@@ -55,6 +60,7 @@
 			"file": "05-swan-and-flags",
 			"alt": "A swan swimming toward the camera on grey-green water, a bridge lined with coloured flags and a bare tree hung with light bulbs behind it",
 			"caption": "Flags on the bridge",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Лебідь пливе до камери сіро-зеленою водою, позаду міст із кольоровими прапорами й голе дерево з гірляндою лампочок",
 				"caption": "Прапори на мості"
@@ -64,6 +70,7 @@
 			"file": "06-swan-from-above",
 			"alt": "A swan seen from above on dark green water, its wings lifted and its neck curved back over its body",
 			"caption": "Swan from above",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Лебідь згори на темно-зеленій воді, крила підняті, шия вигнута назад над тулубом",
 				"caption": "Лебідь згори"
@@ -73,6 +80,7 @@
 			"file": "07-leaf-on-water",
 			"alt": "A single orange plane leaf floating on pale green clear water",
 			"caption": "One leaf",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Один помаранчевий листок платана пливе світло-зеленою прозорою водою",
 				"caption": "Один листок"
@@ -82,6 +90,7 @@
 			"file": "08-gull-on-the-sign",
 			"alt": "A gull standing on a yellow sign that reads Genève Pâquis, a low mountain under cloud in the distance",
 			"caption": "Genève Pâquis",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Мартин стоїть на жовтій табличці з написом Genève Pâquis, вдалині низька гора під хмарами",
 				"caption": "Genève Pâquis"
@@ -91,6 +100,7 @@
 			"file": "09-gull-taking-off",
 			"alt": "A gull with red legs lifting off above the yellow Genève Pâquis sign against a grey sky, its wings blurred",
 			"caption": "Take-off",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Мартин із червоними лапами злітає над жовтою табличкою Genève Pâquis на тлі сірого неба, крила розмиті",
 				"caption": "Зліт"
@@ -100,6 +110,7 @@
 			"file": "11-pigeon-and-plaque",
 			"alt": "A pigeon in flight beside a white wall with a brass plaque and a blue paste-up of two old men and fish, a turquoise table in front of it",
 			"caption": "Hommage à Raymond",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Голуб у польоті біля білої стіни з латунною табличкою й синім паперовим колажем із двома літніми чоловіками й рибами, перед нею бірюзовий стіл",
 				"caption": "Hommage à Raymond"
@@ -109,6 +120,7 @@
 			"file": "12-pigeon-under-the-table",
 			"alt": "A pigeon with spread wings landing beside a mint green table, a paste-up of two men holding a fish on the wall behind",
 			"caption": "Landing",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Голуб із розкритими крилами сідає біля м’ятно-зеленого столу, на стіні позаду паперовий колаж із двома чоловіками, що тримають рибу",
 				"caption": "Посадка"
@@ -118,6 +130,7 @@
 			"file": "13-sparrows-on-a-plate",
 			"alt": "Three sparrows eating leftovers from a white plate on a steel counter, a white bucket beside them",
 			"caption": "Leftovers",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Троє горобців доїдають залишки з білої тарілки на сталевій стільниці, поруч біле відро",
 				"caption": "Залишки"
@@ -127,6 +140,7 @@
 			"file": "14-fondue",
 			"alt": "A red pot of cheese fondue seen from above on a mint green table, next to a tray with a basket of bread, potatoes and oysters",
 			"caption": "Fondue",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Червоний казанок сирного фондю згори на м’ятно-зеленому столі, поруч таця з кошиком хліба, картоплею та устрицями",
 				"caption": "Фондю"
@@ -136,6 +150,7 @@
 			"file": "15-oysters",
 			"alt": "A lunch tray seen from above: a basket of bread, a bowl of potatoes, fruit salad, a plate of five oysters with lemon, tea, salt and pepper",
 			"caption": "Oysters, bread, potatoes",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Таця з обідом згори: кошик хліба, миска картоплі, фруктовий салат, тарілка з п’ятьма устрицями й лимоном, чай, сіль і перець",
 				"caption": "Устриці, хліб, картопля"
@@ -145,6 +160,7 @@
 			"file": "16-fondue-burners",
 			"alt": "Rows of black fondue burners on a mint green shelf, and below them stacked metal rings in red, blue, yellow, pink and green with cut-out cows and fir trees",
 			"caption": "Fondue burners",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Ряди чорних пальників для фондю на м’ятно-зеленій полиці, під ними складені металеві кільця червоного, синього, жовтого, рожевого й зеленого кольорів із вирізаними коровами та ялинками",
 				"caption": "Пальники для фондю"
@@ -154,6 +170,7 @@
 			"file": "17-swan-no-smoking",
 			"alt": "A swan standing in shallow water in front of a concrete pier with a red no smoking sign painted on it",
 			"caption": "No smoking",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Лебідь стоїть на мілководді перед бетонним пірсом із намальованим червоним знаком «не курити»",
 				"caption": "Не курити"
@@ -163,6 +180,7 @@
 			"file": "30-gull-on-the-clock",
 			"alt": "A gull standing on top of a round outdoor clock with Roman numerals behind a wire grid, a pale wall below and heavy grey clouds",
 			"caption": "Gull on the clock",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Мартин стоїть на круглому вуличному годиннику з римськими цифрами за дротяною сіткою, унизу світла стіна, у небі важкі сірі хмари",
 				"caption": "Мартин на годиннику"
@@ -172,6 +190,7 @@
 			"file": "31-yellow-boat",
 			"alt": "A yellow boat marked Genava II and GE 999 moored beside a jetty, dark water in front, the city, red market stalls and Swiss flags across the lake",
 			"caption": "Genava II",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Жовтий катер із написами Genava II і GE 999 пришвартований біля помосту, спереду темна вода, через озеро місто, червоні ярмаркові будиночки й швейцарські прапори",
 				"caption": "Genava II"
@@ -181,6 +200,7 @@
 			"file": "18-villa-in-storm-light",
 			"alt": "A pale villa lit by the sun under a dark storm sky, a large cedar on the left, the lake between them and fallen leaves on the lawn",
 			"caption": "Light before the rain",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Світла вілла, освітлена сонцем, під темним грозовим небом, ліворуч великий кедр, між ними озеро, на газоні опале листя",
 				"caption": "Світло перед дощем"
@@ -190,6 +210,7 @@
 			"file": "19-runner-at-the-colonnade",
 			"alt": "A runner in a white top and yellow shorts on a park road beside a stone colonnade, bare branches with a few brown leaves overhead",
 			"caption": "Runner",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Бігун у білій кофті й жовтих шортах на парковій дорозі біля кам’яної колонади, над ним голі гілки з кількома бурими листками",
 				"caption": "Бігун"
@@ -199,6 +220,7 @@
 			"file": "20-bench-in-the-leaves",
 			"alt": "Two people with a small dog standing by green park benches, a lawn covered in orange leaves in the foreground",
 			"caption": "By the bench",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Двоє людей із маленьким собакою стоять біля зелених паркових лав, на передньому плані газон під помаранчевим листям",
 				"caption": "Біля лави"
@@ -208,6 +230,7 @@
 			"file": "21-four-in-the-wind",
 			"alt": "Four people walking up a wide green lawn against the wind, one behind a checked umbrella, a balustrade and the lake behind them",
 			"caption": "Four in the wind",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Четверо людей ідуть угору широким зеленим газоном проти вітру, одна постать за картатою парасолею, позаду балюстрада й озеро",
 				"caption": "Четверо на вітрі"
@@ -217,6 +240,7 @@
 			"file": "22-pollarded-tree",
 			"alt": "A dark pollarded tree with thin new shoots fanning out over a green lawn, orange trees along the far edge",
 			"caption": "Pollarded tree",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Темне дерево з обрізаною кроною й тонкими молодими пагонами, що розходяться віялом над зеленим газоном, уздовж дальнього краю помаранчеві дерева",
 				"caption": "Обрізане дерево"
@@ -226,6 +250,7 @@
 			"file": "23-goal-in-the-park",
 			"alt": "Two small football goals on a park lawn scattered with leaves, yellow and orange trees behind them",
 			"caption": "Empty goal",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Двоє маленьких футбольних воріт на парковому газоні з розсипаним листям, позаду жовті й помаранчеві дерева",
 				"caption": "Порожні ворота"
@@ -235,6 +260,7 @@
 			"file": "24-harbour-under-clouds",
 			"alt": "Covered boats and bare masts in a harbour, a row of city buildings behind and a snowy peak showing through heavy dark clouds",
 			"caption": "Harbour under the clouds",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Накриті човни й голі щогли в гавані, позаду ряд міських будівель і засніжена вершина, що проглядає крізь важкі темні хмари",
 				"caption": "Гавань під хмарами"
@@ -244,6 +270,7 @@
 			"file": "25-fisherman-and-cranes",
 			"alt": "A man fishing from a wooden jetty on choppy grey-green water, three mooring posts beside him, cranes and storm clouds over the far shore",
 			"caption": "Fisherman",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Чоловік рибалить із дерев’яного помосту на неспокійній сіро-зеленій воді, поруч три швартові палі, над дальнім берегом крани й грозові хмари",
 				"caption": "Рибалка"
@@ -253,6 +280,7 @@
 			"file": "26-fisherman-and-the-far-shore",
 			"alt": "A fisherman on a jetty looking toward the camera, mooring posts in the water, dozens of dark water birds and the city waterfront behind him",
 			"caption": "Line in the water",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Рибалка на помості дивиться в бік камери, у воді швартові палі, позаду десятки темних водних птахів і міська набережна",
 				"caption": "Волосінь у воді"
@@ -262,6 +290,7 @@
 			"file": "27-net-and-rope",
 			"alt": "A green net and a red rope with a knot and a metal clip hanging against a grey cloudy sky",
 			"caption": "Net and rope",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Зелена сітка й червона мотузка з вузлом і металевим карабіном на тлі сірого хмарного неба",
 				"caption": "Сітка й мотузка"
@@ -271,9 +300,70 @@
 			"file": "28-two-on-the-jetty",
 			"alt": "Two people fishing from the end of a jetty with a blue cooler box, the waterfront buildings and cloud-covered mountains across the lake",
 			"caption": "Two on the jetty",
+			"place": "Geneva",
 			"uk": {
 				"alt": "Двоє людей рибалять на краю помосту з блакитною сумкою-холодильником, через озеро будівлі набережної й гори в хмарах",
 				"caption": "Двоє на помості"
+			}
+		},
+		{
+			"file": "32-tree-in-the-window",
+			"alt": "Bare branches and a few leaves reflected in a window pane that cuts the frame diagonally, dark ground above it and the blurred ribs of a white radiator in the corner",
+			"caption": "Tree in the window",
+			"place": "Zurich",
+			"uk": {
+				"alt": "Голі гілки з поодинокими листками відбиваються у віконній шибці, яка перетинає кадр по діагоналі, над нею темна земля, у кутку розмиті ребра білого радіатора",
+				"caption": "Дерево у вікні"
+			}
+		},
+		{
+			"file": "33-branch-over-the-valley",
+			"alt": "A thorny branch with three dark leaves against a hazy golden valley, sun rays falling over wooded hills and wet roofs shining below",
+			"caption": "Branch over the valley",
+			"place": "Zurich",
+			"uk": {
+				"alt": "Колюча гілка з трьома темними листками на тлі золотавої долини в імлі, промені сонця падають на лісисті пагорби, унизу блищать мокрі дахи",
+				"caption": "Гілка над долиною"
+			}
+		},
+		{
+			"file": "34-light-over-the-valley",
+			"alt": "Low sun breaking through clouds over a hazy valley, rays falling on wooded hills, a thin branch on the left and dark pines on the right",
+			"caption": "Light over the valley",
+			"place": "Zurich",
+			"uk": {
+				"alt": "Низьке сонце пробивається крізь хмари над долиною в імлі, промені падають на лісисті пагорби, ліворуч тонка гілка, праворуч темні сосни",
+				"caption": "Світло над долиною"
+			}
+		},
+		{
+			"file": "35-village-and-mountains",
+			"alt": "A village of white houses among dark woods and green fields, a snow-covered mountain range on the horizon under a heavy sky of grey and pink clouds",
+			"caption": "Village and mountains",
+			"place": "Zurich",
+			"uk": {
+				"alt": "Село з білими будинками серед темних лісів і зелених полів, на обрії засніжені гори під важким небом із сірих і рожевих хмар",
+				"caption": "Село й гори"
+			}
+		},
+		{
+			"file": "36-zurich-in-the-sun",
+			"alt": "Zurich from above under a low grey cloud, one strip of buildings lit gold by the sun, smoke rising from two chimneys and red roofs in the shade",
+			"caption": "A strip of sun over Zurich",
+			"place": "Zurich",
+			"uk": {
+				"alt": "Цюрих із висоти під низькою сірою хмарою, одна смуга будинків золота від сонця, з двох труб іде дим, червоні дахи в тіні",
+				"caption": "Смуга сонця над Цюрихом"
+			}
+		},
+		{
+			"file": "37-light-across-the-hills",
+			"alt": "A long slanting beam of light over dark hills, snow-covered mountains behind it and a wide sky of blue-grey clouds",
+			"caption": "Light across the hills",
+			"place": "Zurich",
+			"uk": {
+				"alt": "Довгий похилий промінь світла над темними пагорбами, за ним засніжені гори й широке небо із синьо-сірими хмарами",
+				"caption": "Світло над пагорбами"
 			}
 		}
 	]

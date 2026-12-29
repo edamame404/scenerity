@@ -1,6 +1,6 @@
 {
-	"title": "Ginebra",
-	"summary": "Un día gris de noviembre en Ginebra: cisnes en agua verde, pájaros en los Bains des Pâquis, fondue, un parque bajo las hojas caídas y nubes de tormenta sobre el puerto.",
+	"title": "Noviembre en Suiza",
+	"summary": "Un noviembre gris en Ginebra y Zúrich. En Ginebra, cisnes en agua verde, pájaros en los Bains des Pâquis, fondue, un parque bajo las hojas caídas y nubes de tormenta sobre el puerto. En Zúrich, la ciudad desde lo alto, rayos de sol sobre el valle y nieve en las montañas.",
 	"photos": {
 		"29-les-corsaires": {
 			"alt": "Tres barcos sobre soportes vistos de proa, dos cubiertos y con el nombre «Les Corsaires» y uno pequeño y amarillo entre ellos, con nubes oscuras sobre el lago",
@@ -117,6 +117,30 @@
 		"28-two-on-the-jetty": {
 			"alt": "Dos personas pescan en el extremo de un muelle con una nevera portátil azul, con los edificios de la orilla y montañas cubiertas de nubes al otro lado del lago",
 			"caption": "Dos en el muelle"
+		},
+		"32-tree-in-the-window": {
+			"alt": "Ramas desnudas con unas pocas hojas reflejadas en un cristal que cruza la imagen en diagonal, suelo oscuro arriba y las aletas borrosas de un radiador blanco en la esquina",
+			"caption": "Árbol en la ventana"
+		},
+		"33-branch-over-the-valley": {
+			"alt": "Una rama con espinas y tres hojas oscuras ante un valle dorado y brumoso, rayos de sol sobre colinas boscosas y tejados mojados que brillan abajo",
+			"caption": "Rama sobre el valle"
+		},
+		"34-light-over-the-valley": {
+			"alt": "El sol bajo asoma entre las nubes sobre un valle brumoso, los rayos caen sobre colinas boscosas, una rama fina a la izquierda y pinos oscuros a la derecha",
+			"caption": "Luz sobre el valle"
+		},
+		"35-village-and-mountains": {
+			"alt": "Un pueblo de casas blancas entre bosques oscuros y campos verdes, montañas nevadas en el horizonte bajo un cielo cargado de nubes grises y rosadas",
+			"caption": "Pueblo y montañas"
+		},
+		"36-zurich-in-the-sun": {
+			"alt": "Zúrich desde lo alto bajo una nube gris y baja, una franja de edificios dorada por el sol, humo de dos chimeneas y tejados rojos en sombra",
+			"caption": "Una franja de sol sobre Zúrich"
+		},
+		"37-light-across-the-hills": {
+			"alt": "Un largo rayo de luz inclinado sobre colinas oscuras, detrás montañas nevadas y un cielo amplio de nubes azul grisáceo",
+			"caption": "Luz sobre las colinas"
 		}
 	}
 }
