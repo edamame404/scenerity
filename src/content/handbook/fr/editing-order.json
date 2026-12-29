@@ -9,10 +9,10 @@
 	"figures.steps.steps.1.note": "Le cadre est plus petit, et il reste 81 % de l’image.",
 	"figures.steps.steps.2.label": "2. Lumière",
 	"figures.steps.steps.2.alt": "La photo recadrée, plus claire. Les nuages derrière les bateaux et la bâche blanche sont pâles.",
-	"figures.steps.steps.2.note": "Tout est plus clair. Environ 1 % de l’image est d’un blanc presque pur.",
+	"figures.steps.steps.2.note": "Tout est plus clair. Moins de 1 % de l’image est d’un blanc presque pur.",
 	"figures.steps.steps.3.label": "3. Contraste",
 	"figures.steps.steps.3.alt": "La photo éclaircie, avec plus de contraste. Une large zone de nuages est toute blanche, et le dessous des bateaux est noir.",
-	"figures.steps.steps.3.note": "La partie d’un blanc presque pur passe à environ 10 %. Une partie des détails des nuages et de la bâche blanche est perdue.",
+	"figures.steps.steps.3.note": "La partie d’un blanc presque pur passe à environ 7 %. Une partie des détails des nuages et de la bâche blanche est perdue.",
 	"figures.steps.steps.4.label": "4. Couleur",
 	"figures.steps.steps.4.alt": "La même photo avec des couleurs plus pâles. Le jaune, la bande rouge et les bâches bleues sont plus doux.",
 	"figures.steps.steps.4.note": "Le jaune, le rouge et le bleu sont plus faibles.",
@@ -32,5 +32,5 @@
 	"figures.series.after.label": "Avec les mêmes étapes",
 	"figures.series.edit": "les étapes 2 à 5 de la photo des bateaux, avec les mêmes intensités et sans le recadrage.",
 	"figures.series.caption": "La liste faite pour les bateaux, appliquée à une autre photo. Ici, environ 3 % de l’image sont devenus d’un blanc presque pur, contre environ 11 % sur la photo des bateaux.",
-	"_source": "7c1fb5a7c724"
+	"_source": "625e710240d1"
 }

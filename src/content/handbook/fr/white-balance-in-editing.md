@@ -24,7 +24,7 @@ Dans un JPEG, ce choix est déjà mêlé aux couleurs. L’appareil a aussi modi
 
 ## Ce que cela coûte
 
-- Une couleur peut atteindre sa limite, et les différences y disparaissent. Sur la photo publiée du cygne, le rouge est à sa limite sur environ 11 % des plumes mesurées. Sur une copie d’essai plus chaude, qui n’est pas montrée ici, c’était environ 78 %.
+- Une couleur peut atteindre sa limite, et les différences y disparaissent. Sur la photo publiée du cygne, le rouge est à sa limite sur environ 10 % des plumes mesurées. Sur une copie d’essai plus chaude, qui n’est pas montrée ici, c’était environ 78 %.
 - Les curseurs agissent sur toute la photo. Avec une fenêtre et une lampe dans la même image, l’une des deux garde sa couleur, sauf si vous faites une [retouche locale](handbook:local-edits).
 - Rendre neutre une chose grise supprime aussi la lumière du soir ou la lueur d’une lampe, que vous voudrez peut-être garder.
 

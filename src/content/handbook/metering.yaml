@@ -11,17 +11,17 @@ figures:
       - label: { en: As published, uk: Як на сайті }
         image: geneva/06-swan-from-above
         alt: { en: "A white swan on dark green water, seen from above. Two small frames are drawn, one on the back of the swan and one on the water at the upper right.", uk: "Білий лебідь на темно-зеленій воді, вигляд згори. Намальовано дві малі рамки: одну на спині лебедя, другу на воді вгорі праворуч." }
-        draw: [{ box: [0.37, 0.62, 0.12, 0.167] }, { box: [0.78, 0.1, 0.12, 0.167] }]
+        draw: [{ box: [0.3478, 0.6253, 0.12, 0.167] }, { box: [0.7737, 0.085, 0.12, 0.167] }]
         note: { en: "Each frame covers 2 percent of the photo.", uk: "Кожна рамка займає 2 відсотки фото." }
       - label: { en: Swan measured, uk: Виміряно лебедя }
         image: edit:metering/swan-measured
         alt: { en: "The same photo much darker. The swan is grey, and the water is almost black. The frame lies on the back of the swan.", uk: "Те саме фото, значно темніше. Лебідь сірий, вода майже чорна. Рамка лежить на спині лебедя." }
-        draw: [{ box: [0.37, 0.62, 0.12, 0.167] }]
+        draw: [{ box: [0.3478, 0.6253, 0.12, 0.167] }]
         note: { en: "The white back becomes middle grey, and everything else darkens with it.", uk: "Біла спина стає середньо-сірою, і разом із нею темнішає все інше." }
       - label: { en: Water measured, uk: Виміряно воду }
         image: edit:metering/water-measured
         alt: { en: "The same photo much lighter. The water is a clear green, and most of the swan is plain white without feathers. The frame lies on the water.", uk: "Те саме фото, значно світліше. Вода ясно-зелена, а більша частина лебедя суцільно біла, без пір’я. Рамка лежить на воді." }
-        draw: [{ box: [0.78, 0.1, 0.12, 0.167] }]
+        draw: [{ box: [0.7737, 0.085, 0.12, 0.167] }]
         note: { en: "The dark water becomes a middle tone, and most feathers disappear in white.", uk: "Темна вода стає середнім тоном, а більшість пір’я зникає в білому." }
     edit: { en: "the whole photo was made darker or lighter until the marked part had a middle tone.", uk: "усе фото затемнено або освітлено так, щоб позначена частина набула середнього тону." }
     caption:

@@ -24,7 +24,7 @@ In einem JPEG ist die Wahl schon in die Farben eingerechnet. Außerdem hat die K
 
 ## Was das kostet
 
-- Eine Farbe kann ihren Höchstwert erreichen, und Unterschiede in ihr verschwinden. Im veröffentlichten Schwanenfoto ist Rot auf etwa 11 Prozent der gemessenen Federfläche am Höchstwert. In einer wärmeren Testkopie, die hier nicht gezeigt wird, waren es etwa 78 Prozent.
+- Eine Farbe kann ihren Höchstwert erreichen, und Unterschiede in ihr verschwinden. Im veröffentlichten Schwanenfoto ist Rot auf etwa 10 Prozent der gemessenen Federfläche am Höchstwert. In einer wärmeren Testkopie, die hier nicht gezeigt wird, waren es etwa 78 Prozent.
 - Die Regler wirken auf das ganze Foto. Sind ein Fenster und eine Lampe in einem Bild, behält eines von beiden seine Farbe, es sei denn, Sie [bearbeiten einen Bereich für sich](handbook:local-edits).
 - Wer etwas Graues neutral macht, entfernt auch Abendlicht oder Lampenschein, den man vielleicht behalten möchte.
 

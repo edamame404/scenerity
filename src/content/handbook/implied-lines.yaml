@@ -29,7 +29,7 @@ figures:
   fisherman:
     kind: photo
     image: geneva/25-fisherman-and-cranes
-    draw: [{ line: [0.255, 0.625, 0.545, 0.611] }, { line: [0.545, 0.611, 1, 0.589], dash: true }]
+    draw: [{ line: [0.1833, 0.5559, 0.5561, 0.5379] }, { line: [0.5561, 0.5379, 1, 0.5164], dash: true }]
     caption:
       en: The rod is a real line that ends over the water. The dashed line continues it to the edge of the frame. The man's face is turned the same way.
       uk: Вудка є справжньою лінією, що закінчується над водою. Штрихова лінія продовжує її до краю кадру. Обличчя чоловіка повернуте в той самий бік.

@@ -31,7 +31,7 @@ figures:
   pot:
     kind: photo
     image: geneva/14-fondue
-    draw: [{ box: [0.059, 0.048, 0.415, 0.619] }]
+    draw: [{ box: [0.017, 0.0122, 0.4335, 0.6466] }]
     caption:
       en: The box touches the rim of the pot on four sides. Its width and height differ by about 1 percent, so the round rim stays almost a circle. How deep the pot is can hardly be seen.
       uk: Рамка торкається краю казанка з чотирьох боків. Її ширина й висота відрізняються приблизно на 1 відсоток, тож круглий край лишається майже колом. Глибини казанка майже не видно.

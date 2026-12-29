@@ -19,11 +19,11 @@ figures:
       - label: { en: 2. Light, uk: 2. Світло }
         image: edit:editing-order/boats-2-light
         alt: { en: "The cropped photo, brighter. The clouds behind the boats and the white cover are pale.", uk: "Обрізане фото, світліше. Хмари за човнами й білий чохол бліді." }
-        note: { en: "Everything is brighter. About 1 percent of the picture is almost pure white.", uk: "Усе світліше. Майже чисто білим став приблизно 1 відсоток знімка." }
+        note: { en: "Everything is brighter. Less than 1 percent of the picture is almost pure white.", uk: "Усе світліше. Майже чисто білим став менш ніж 1 відсоток знімка." }
       - label: { en: 3. Contrast, uk: 3. Контраст }
         image: edit:editing-order/boats-3-contrast
         alt: { en: "The brighter photo with more contrast. A wide patch of cloud is blank white, and the undersides of the boats are black.", uk: "Світліше фото з більшим контрастом. Широка пляма хмар суцільно біла, а днища човнів чорні." }
-        note: { en: "The almost pure white part grows to about 10 percent. Some detail in the clouds and in the white cover is lost.", uk: "Майже чисто біла частина зростає приблизно до 10 відсотків. Частина деталей у хмарах і на білому чохлі зникає." }
+        note: { en: "The almost pure white part grows to about 7 percent. Some detail in the clouds and in the white cover is lost.", uk: "Майже чисто біла частина зростає приблизно до 7 відсотків. Частина деталей у хмарах і на білому чохлі зникає." }
       - label: { en: 4. Colour, uk: 4. Колір }
         image: edit:editing-order/boats-4-colour
         alt: { en: "The same photo with paler colours. The yellow, the red stripe and the blue covers are softer.", uk: "Те саме фото з блідішими кольорами. Жовтий, червона смуга й сині чохли м’якші." }

@@ -1,5 +1,5 @@
 {
-	"_source": "591f17b0fff2",
+	"_source": "c92f93809f50",
 	"title": "Kompensacja ekspozycji",
 	"summary": "Prosisz aparat o zdjęcie jaśniejsze lub ciemniejsze niż to, które zrobiłby sam. Aparat płaci za to jednym z pozostałych ustawień.",
 	"figures.villa.items.0.label": "Plus 1/3",
@@ -14,7 +14,7 @@
 	"figures.steps.steps.1.alt": "Bramka w parku w wersji opublikowanej. Niebo jest blade, a trawa średnio zielona.",
 	"figures.steps.steps.2.label": "O stopień jaśniej",
 	"figures.steps.steps.2.alt": "Ten sam park, jaśniejsza wersja. Niebo jest jednolicie białe, trawa jasna, a w ciemnych krzewach widać więcej.",
-	"figures.steps.steps.2.note": "W krzewach widać więcej, a około jednej dziesiątej zdjęcia jest prawie czysto białe.",
+	"figures.steps.steps.2.note": "W krzewach widać więcej, a około jednej dwudziestej zdjęcia jest prawie czysto białe.",
 	"figures.steps.edit": "ilość światła w gotowym zdjęciu zmniejszono o połowę lub podwojono.",
 	"figures.steps.caption": "Imitacja zmiany o jeden stopień w dół i o jeden w górę. W aparacie zrobiłyby to inny czas, inna przysłona albo inna czułość ISO, a przy tym mogłyby się zmienić także ruch, ostrość lub szum."
 }

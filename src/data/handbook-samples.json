@@ -205,14 +205,14 @@
 	"colour-accents/fondue-paler": {
 		"size": [
 			1600,
-			1067
+			1066
 		],
 		"photo": "geneva/14-fondue"
 	},
 	"colour-accents/leaf-closer": {
 		"size": [
 			840,
-			560
+			561
 		],
 		"photo": "geneva/07-leaf-on-water"
 	},
@@ -1030,22 +1030,22 @@
 	},
 	"noise-reduction-and-grain/sparrows-plain": {
 		"size": [
-			1121,
-			756
+			1580,
+			1066
 		],
 		"photo": "geneva/13-sparrows-on-a-plate"
 	},
 	"noise-reduction-and-grain/sparrows-smoother": {
 		"size": [
-			1121,
-			756
+			1580,
+			1066
 		],
 		"photo": "geneva/13-sparrows-on-a-plate"
 	},
 	"noise-reduction-and-grain/sparrows-smoothest": {
 		"size": [
-			1121,
-			756
+			1580,
+			1066
 		],
 		"photo": "geneva/13-sparrows-on-a-plate"
 	},
@@ -1387,8 +1387,8 @@
 	},
 	"shutter-speed/pigeon-close": {
 		"size": [
-			672,
-			448
+			669,
+			446
 		],
 		"photo": "geneva/11-pigeon-and-plaque"
 	},
@@ -1408,8 +1408,8 @@
 	},
 	"subject-and-attention/sign-alone": {
 		"size": [
-			883,
-			1323
+			934,
+			1400
 		],
 		"photo": "geneva/17-swan-no-smoking"
 	},
@@ -1422,8 +1422,8 @@
 	},
 	"subject-and-attention/swan-alone": {
 		"size": [
-			883,
-			1323
+			934,
+			1400
 		],
 		"photo": "geneva/17-swan-no-smoking"
 	},

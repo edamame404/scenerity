@@ -24,7 +24,7 @@ En un JPEG, la elección ya está mezclada con los colores. Además, la cámara 
 
 ## Lo que cuesta
 
-- Un color puede llegar a su límite, y entonces desaparecen las diferencias dentro de él. En la foto publicada del cisne, el rojo está en su límite en cerca del 11 % de las plumas medidas. En una copia de prueba más cálida, que no se muestra aquí, era cerca del 78 %.
+- Un color puede llegar a su límite, y entonces desaparecen las diferencias dentro de él. En la foto publicada del cisne, el rojo está en su límite en cerca del 10 % de las plumas medidas. En una copia de prueba más cálida, que no se muestra aquí, era cerca del 78 %.
 - Los controles actúan sobre toda la foto. Con una ventana y una lámpara en el mismo encuadre, una de las dos conserva su color, salvo que hagas una [edición por zonas](handbook:local-edits).
 - Al volver neutra una cosa gris también se quita la luz del atardecer o el resplandor de una lámpara que quizá quieras conservar.
 

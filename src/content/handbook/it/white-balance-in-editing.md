@@ -24,7 +24,7 @@ In un JPEG la scelta è già mescolata ai colori. La fotocamera ha anche piegato
 
 ## Che cosa costa
 
-- Un colore può arrivare al suo limite, e allora le differenze al suo interno scompaiono. Nella foto pubblicata del cigno, il rosso è al limite in circa l’11 per cento delle piume misurate. In una copia di prova più calda, che qui non si vede, lo era in circa il 78 per cento.
+- Un colore può arrivare al suo limite, e allora le differenze al suo interno scompaiono. Nella foto pubblicata del cigno, il rosso è al limite in circa il 10 per cento delle piume misurate. In una copia di prova più calda, che qui non si vede, lo era in circa il 78 per cento.
 - I cursori agiscono su tutta la foto. Con una finestra e una lampada nella stessa inquadratura, una delle due conserva il suo colore, a meno che tu non faccia una [modifica locale](handbook:local-edits).
 - Rendere neutra una cosa grigia toglie anche la luce della sera o il chiarore di una lampada, che forse vorresti conservare.
 

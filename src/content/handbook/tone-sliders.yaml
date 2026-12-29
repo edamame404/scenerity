@@ -15,7 +15,7 @@ figures:
       - label: { en: Exposure up, uk: Експозиція вгору }
         image: edit:tone-sliders/boats-lighter
         alt: { en: "The same boats, lighter everywhere. The brightest clouds and most of the pale cover on the left are plain white.", uk: "Ті самі човни, світліші всюди. Найсвітліші хмари й більша частина світлого накриття ліворуч суцільно білі." }
-        note: { en: "Twice the light. The water and the hulls open up, and about 11 percent of the photo is now white.", uk: "Світла вдвічі більше. Вода й корпуси світлішають, а близько 11 відсотків фото тепер білі." }
+        note: { en: "Twice the light. The water and the hulls open up, and about 7 percent of the photo is now white.", uk: "Світла вдвічі більше. Вода й корпуси світлішають, а близько 7 відсотків фото тепер білі." }
       - label: { en: Highlights down, uk: Світлі ділянки вниз }
         image: edit:tone-sliders/boats-highlights-down
         alt: { en: "The same boats under a dim grey sky. The clouds and the pale cover are much darker, and the black opening looks the same.", uk: "Ті самі човни під тьмяним сірим небом. Хмари й світле накриття значно темніші, а чорний отвір такий самий." }
@@ -27,11 +27,11 @@ figures:
       - label: { en: Whites up, uk: Білі вгору }
         image: edit:tone-sliders/boats-whites-up
         alt: { en: "The same boats with a bright sky. Large parts of the clouds and the pale cover are plain white, and the black opening is still black.", uk: "Ті самі човни зі світлим небом. Великі частини хмар і світле накриття суцільно білі, а чорний отвір і далі чорний." }
-        note: { en: "About 13 percent of the photo is white. The black opening is still black.", uk: "Білі близько 13 відсотків фото. Чорний отвір і далі чорний." }
+        note: { en: "About 10 percent of the photo is white. The black opening is still black.", uk: "Білі близько 10 відсотків фото. Чорний отвір і далі чорний." }
       - label: { en: Blacks down, uk: Чорні вниз }
         image: edit:tone-sliders/boats-blacks-down
         alt: { en: "The same boats, darker and heavier. The undersides of the boats have joined into large black shapes, the opening is solid black, and the lettering on the left boat is hard to read.", uk: "Ті самі човни, темніші й важчі. Низ човнів злився у великі чорні фігури, отвір суцільно чорний, а напис на лівому човні важко прочитати." }
-        note: { en: "Black grows from about 5 to about 20 percent of the photo, and part of the name on the left boat disappears.", uk: "Чорного стає близько 20 відсотків замість близько 5, а частина назви на лівому човні зникає." }
+        note: { en: "Black grows from about 4 to about 17 percent of the photo, and part of the name on the left boat disappears.", uk: "Чорного стає близько 17 відсотків замість близько 4, а частина назви на лівому човні зникає." }
     edit: { en: "the light was doubled in one version; in the others the lightness was squeezed or stretched from the black or the white end.", uk: "в одній версії світло подвоєно; в інших світлість стиснуто або розтягнуто від чорного чи білого краю." }
     caption:
       en: An imitation of five sliders, made strong so that the difference is easy to see. Sliders in editing programs usually touch the middle tones less than this, and many leave pure black black when the shadows go up.

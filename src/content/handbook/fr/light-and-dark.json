@@ -1,5 +1,5 @@
 {
-	"_source": "716c1d9bcf98",
+	"_source": "b7068cb6112c",
 	"title": "Clair, sombre et contraste",
 	"summary": "Certaines photos sont surtout sombres, d’autres surtout claires, et d’autres restent entre les deux. Cet article montre comment voir le clair et le sombre comme des formes simples, quel écart sépare le soleil et l’ombre, et quelle partie d’une photo garde ses détails.",
 	"figures.tones.before.label": "Version publiée",
@@ -14,7 +14,7 @@
 	"figures.range.caption": "Deux photos en noir et blanc avec presque la même part de clair, et des parts de sombre très différentes. Les nombres ont été mesurés sur les photos publiées, puis arrondis.",
 	"figures.contrast.steps.0.label": "Version publiée",
 	"figures.contrast.steps.0.alt": "Une feuille orange sur une eau vert pâle aux rides douces.",
-	"figures.contrast.steps.0.note": "Presque toute la photo, 93 %, est au niveau moyen.",
+	"figures.contrast.steps.0.note": "Presque toute la photo, 95 %, est au niveau moyen.",
 	"figures.contrast.steps.1.label": "Contraste divisé par deux",
 	"figures.contrast.steps.1.alt": "La même feuille avec un contraste deux fois plus faible. L’eau est d’un vert presque uniforme, et les rides se voient à peine.",
 	"figures.contrast.steps.1.note": "Les rides de l’eau disparaissent presque, et la feuille ressort surtout par sa couleur.",

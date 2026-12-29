@@ -11,7 +11,7 @@ figures:
       - image: geneva/04-three-swans
         label: { en: Three swans, uk: Три лебеді }
         alt: { en: "Three swans on grey water in front of a bridge and office buildings. One outline is drawn around two brown and white swans close together on the right, another around a white swan far off on the left.", uk: "Три лебеді на сірій воді перед мостом та офісними будинками. Одна рамка намальована навколо двох буро-білих лебедів, що пливуть поруч праворуч, друга навколо білого лебедя далеко ліворуч." }
-        draw: [{ box: [0.55, 0.575, 0.165, 0.24] }, { box: [0.12, 0.49, 0.07, 0.11] }]
+        draw: [{ box: [0.5802, 0.5792, 0.1741, 0.2532] }, { box: [0.1266, 0.4895, 0.0738, 0.1161] }]
         note: { en: "Two and one. The two near ones are close together and also share their brown feathers.", uk: "Двоє й один. Ближні двоє пливуть поруч, а ще в обох є буре пір’я." }
       - image: low-sun-on-the-water/11-lookout-silhouettes
         label: { en: People on a headland, uk: Люди на мисі }

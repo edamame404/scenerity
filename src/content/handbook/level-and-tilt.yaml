@@ -32,7 +32,7 @@ figures:
   shore:
     kind: photo
     image: geneva/26-fisherman-and-the-far-shore
-    draw: [{ line: [0, 0.38, 0.206, 0.3815] }, { line: [0.454, 0.328, 0.543, 0.3285] }]
+    draw: [{ line: [0, 0.3852, 0.195, 0.3867] }, { line: [0.4465, 0.3325, 0.5367, 0.333] }]
     caption:
       en: Two edges on the far shore, measured on the photo. They lie 0.3 and 0.2 degrees from level.
       uk: Два краї на далекому березі, виміряні на фото. Вони відхиляються від рівня на 0,3 і 0,2 градуса.

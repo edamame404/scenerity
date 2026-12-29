@@ -30,7 +30,7 @@ figures:
       - label: { en: One stop lighter, uk: На ступінь світліше }
         image: edit:exposure-compensation/goal-plus-1
         alt: { en: "The same park, lighter. The sky is plain white, the grass is bright, and more shows in the dark bushes.", uk: "Той самий парк, світліший варіант. Небо суцільно біле, трава яскрава, а в темних кущах видно більше." }
-        note: { en: "More shows in the bushes, and about a tenth of the photo is almost pure white.", uk: "У кущах видно більше, а близько десятої частини фото стає майже чисто білою." }
+        note: { en: "More shows in the bushes, and about a twentieth of the photo is almost pure white.", uk: "У кущах видно більше, а близько двадцятої частини фото стає майже чисто білою." }
     edit: { en: "the light of the finished photo was halved or doubled.", uk: "світло готового фото зменшено або збільшено вдвічі." }
     caption:
       en: An imitation of one stop down and one stop up. In the camera, another time, opening or ISO would do this, and it could change movement, sharpness or noise too.

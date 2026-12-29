@@ -24,7 +24,7 @@ W pliku JPEG ten wybór jest już wmieszany w kolory. Aparat zmienił też tony 
 
 ## Jakim kosztem
 
-- Jeden z kolorów może dojść do granicy i różnice w nim znikają. Na opublikowanym zdjęciu łabędzia czerwony jest na granicy na około 11% zmierzonych piór. W cieplejszej kopii próbnej, której tu nie pokazano, było to około 78%.
+- Jeden z kolorów może dojść do granicy i różnice w nim znikają. Na opublikowanym zdjęciu łabędzia czerwony jest na granicy na około 10% zmierzonych piór. W cieplejszej kopii próbnej, której tu nie pokazano, było to około 78%.
 - Suwaki działają na całe zdjęcie. Gdy okno i lampa są w jednym kadrze, jedno z nich zachowuje swój kolor, chyba że zrobisz [obróbkę miejscową](handbook:local-edits).
 - Neutralizacja szarej rzeczy usuwa też wieczorne światło lub blask lampy, które być może chcesz zachować.
 

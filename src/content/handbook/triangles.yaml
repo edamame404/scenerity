@@ -33,12 +33,12 @@ figures:
     steps:
       - label: { en: Three posts, uk: Три стовпи }
         image: geneva/26-fisherman-and-the-far-shore
-        draw: [{ path: [[0.394, 0.462], [0.655, 0.515], [0.485, 0.554], [0.394, 0.462]], dash: true }]
+        draw: [{ path: [[0.3856, 0.4683], [0.6502, 0.522], [0.4779, 0.5615], [0.3856, 0.4683]], dash: true }]
         alt: { en: "A fisherman on a jetty beside three posts in the water. A dashed triangle joins the tops of the three posts, and the man stays outside it.", uk: "Рибалка на помості біля трьох стовпів у воді. Штриховий трикутник з’єднує верхівки трьох стовпів, чоловік лишається поза ним." }
         note: { en: "The corners are the tops of the posts.", uk: "Вершини трикутника на верхівках стовпів." }
       - label: { en: The man and two posts, uk: Чоловік і два стовпи }
         image: geneva/26-fisherman-and-the-far-shore
-        draw: [{ path: [[0.279, 0.445], [0.655, 0.515], [0.485, 0.554], [0.279, 0.445]], dash: true }]
+        draw: [{ path: [[0.2691, 0.4511], [0.6502, 0.522], [0.4779, 0.5615], [0.2691, 0.4511]], dash: true }]
         alt: { en: "The same photo. The dashed triangle now joins the man's face and the tops of the two nearer posts. It is wider than before.", uk: "Те саме фото. Тепер штриховий трикутник з’єднує обличчя чоловіка й верхівки двох ближчих стовпів. Він ширший, ніж був." }
         note: { en: "One corner has moved to the man's face.", uk: "Одна вершина перейшла на обличчя чоловіка." }
     caption:
@@ -47,7 +47,7 @@ figures:
   swans:
     kind: photo
     image: geneva/04-three-swans
-    draw: [{ path: [[0.155, 0.565], [0.645, 0.65], [0.63, 0.75], [0.155, 0.565]], dash: true }]
+    draw: [{ path: [[0.1635, 0.5687], [0.6804, 0.6583], [0.6646, 0.7639], [0.1635, 0.5687]], dash: true }]
     caption:
       en: Two swans are close together and the third is far away, so the triangle is long and narrow. The two on the right can also be read as a pair, with one bird apart.
       uk: Два лебеді поруч, а третій далеко, тому трикутник довгий і вузький. Двох праворуч можна сприйняти і як пару, а третього як окремого птаха.

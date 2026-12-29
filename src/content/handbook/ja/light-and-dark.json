@@ -1,5 +1,5 @@
 {
-	"_source": "716c1d9bcf98",
+	"_source": "b7068cb6112c",
 	"title": "明るさ、暗さ、コントラスト",
 	"summary": "全体に暗い写真、全体に明るい写真、その中間の写真があります。この記事では、明るい部分と暗い部分を単純な形として見る方法、日なたと日陰の明るさがどれだけ離れているか、写真のどの部分に細部が残るかを説明します。",
 	"figures.tones.before.label": "掲載時のまま",
@@ -14,7 +14,7 @@
 	"figures.range.caption": "明るい部分の割合はほぼ同じで、暗い部分の割合が大きく違う2枚のモノクロ写真です。数字は掲載写真で測り、四捨五入しました。",
 	"figures.contrast.steps.0.label": "掲載時のまま",
 	"figures.contrast.steps.0.alt": "やわらかなさざ波の立つ淡い緑色の水に浮かぶ、オレンジ色の葉。",
-	"figures.contrast.steps.0.note": "写真のほとんど、93%が中間の段階に入ります。",
+	"figures.contrast.steps.0.note": "写真のほとんど、95%が中間の段階に入ります。",
 	"figures.contrast.steps.1.label": "コントラスト半分",
 	"figures.contrast.steps.1.alt": "同じ葉で、コントラストを半分にしたもの。水はほぼ一様な緑色で、さざ波はかすかにしか見えない。",
 	"figures.contrast.steps.1.note": "さざ波はほとんど消え、葉は主に色で目立っています。",

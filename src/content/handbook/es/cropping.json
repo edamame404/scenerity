@@ -1,5 +1,5 @@
 {
-	"_source": "e1e8ad9c017b",
+	"_source": "470b50f8f72e",
 	"title": "Recorte",
 	"summary": "Cortar una parte de la foto cambia su formato, el tamaño del motivo y el espacio que lo rodea. Quedan menos píxeles.",
 	"figures.jetty.steps.0.label": "Como se publicó",
@@ -12,7 +12,7 @@
 	"figures.jetty.steps.2.alt": "La misma foto con una franja larga marcada a todo lo ancho, desde las nubes hasta el pie de los edificios. Las personas, el muelle y el agua abierta están sombreados.",
 	"figures.jetty.steps.2.note": "Conserva el 38 %. Las personas desaparecen, y la foto trata de la ciudad y las montañas.",
 	"figures.jetty.steps.3.label": "Vertical",
-	"figures.jetty.steps.3.alt": "La misma foto con un marco vertical que ocupa toda su altura. Contiene las nubes, parte de la ciudad, a las dos personas y casi todo el muelle. Están sombreadas una franja a la izquierda y alrededor de un tercio a la derecha.",
+	"figures.jetty.steps.3.alt": "La misma foto con un marco vertical que ocupa toda su altura. Contiene las nubes, parte de la ciudad, a las dos personas y casi todo el muelle. Están sombreadas una franja a la izquierda y alrededor de dos quintas partes a la derecha.",
 	"figures.jetty.steps.3.note": "Conserva el 44 %. Quedan el cielo, la ciudad, las personas y el muelle, unos encima de otros. Se pierde la anchura del lago.",
 	"figures.jetty.steps.4.label": "Espacio a la derecha",
 	"figures.jetty.steps.4.alt": "La misma foto con un marco que va desde justo a la izquierda de las personas hasta cerca del borde derecho. Las personas están en su lado izquierdo, con agua abierta a la derecha. Las nubes, las montañas y la parte izquierda del muelle están sombreadas.",

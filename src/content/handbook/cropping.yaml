@@ -15,22 +15,22 @@ figures:
       - label: { en: The people, uk: Люди }
         image: geneva/28-two-on-the-jetty
         alt: { en: "The same photo with a small frame marked around the two people, the end of the jetty and two wooden posts. The city, the mountains and most of the water are shaded.", uk: "Те саме фото з позначеною малою рамкою навколо двох людей, кінця причалу й двох дерев’яних стовпів. Місто, гори й більшу частину води затемнено." }
-        draw: [{ window: [0.24, 0.47, 0.34, 0.34] }]
+        draw: [{ window: [0.148, 0.509, 0.34, 0.34] }]
         note: { en: "Keeps 12 percent. The people would fill about 70 percent of the height, and the city is gone.", uk: "Зберігає 12 відсотків. Люди зайняли б близько 70 відсотків висоти, а міста немає." }
       - label: { en: The far shore, uk: Далекий берег }
         image: geneva/28-two-on-the-jetty
         alt: { en: "The same photo with a long strip marked across the full width, from the clouds down to the foot of the buildings. The people, the jetty and the open water are shaded.", uk: "Те саме фото з позначеною довгою смугою на всю ширину, від хмар до підніжжя будівель. Людей, причал і відкриту воду затемнено." }
-        draw: [{ window: [0, 0.08, 1, 0.375] }]
+        draw: [{ window: [0, 0.116, 1, 0.375] }]
         note: { en: "Keeps 38 percent. The people are gone, and the photo is about the city and the mountains.", uk: "Зберігає 38 відсотків. Людей немає, і фото розповідає про місто й гори." }
       - label: { en: Upright, uk: Вертикально }
         image: geneva/28-two-on-the-jetty
-        alt: { en: "The same photo with an upright frame marked over its full height. It holds the clouds, part of the city, both people and most of the jetty. A strip on the left and about a third on the right are shaded.", uk: "Те саме фото з позначеною вертикальною рамкою на всю висоту. У ній хмари, частина міста, обоє людей і більша частина причалу. Смугу ліворуч і приблизно третину праворуч затемнено." }
-        draw: [{ window: [0.2, 0, 0.4443, 1] }]
+        alt: { en: "The same photo with an upright frame marked over its full height. It holds the clouds, part of the city, both people and most of the jetty. A strip on the left and about two fifths on the right are shaded.", uk: "Те саме фото з позначеною вертикальною рамкою на всю висоту. У ній хмари, частина міста, обоє людей і більша частина причалу. Смугу ліворуч і приблизно дві п’яті праворуч затемнено." }
+        draw: [{ window: [0.155, 0, 0.4443, 1] }]
         note: { en: "Keeps 44 percent. Sky, city, people and jetty stay, one above another. The width of the lake is lost.", uk: "Зберігає 44 відсотки. Небо, місто, люди й причал лишаються одне над одним. Ширина озера зникає." }
       - label: { en: Room on the right, uk: Місце праворуч }
         image: geneva/28-two-on-the-jetty
         alt: { en: "The same photo with a frame marked from just left of the people to near the right edge. The people stand at its left side, with open water to the right. The clouds, the mountains and the left part of the jetty are shaded.", uk: "Те саме фото з позначеною рамкою, що починається трохи лівіше від людей і тягнеться майже до правого краю. Люди стоять у її лівій частині, праворуч відкрита вода. Хмари, гори й ліву частину причалу затемнено." }
-        draw: [{ window: [0.28, 0.28, 0.7, 0.7] }]
+        draw: [{ window: [0.2, 0.3, 0.7, 0.7] }]
         note: { en: "Keeps 49 percent. The people stand near the left edge, on the side away from the open water.", uk: "Зберігає 49 відсотків. Люди стоять біля лівого краю, а відкрита вода лежить з іншого боку." }
     caption:
       en: One photo and four possible crops. The shaded part would be cut off.

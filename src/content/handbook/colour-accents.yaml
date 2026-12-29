@@ -32,8 +32,8 @@ figures:
     after: { image: "edit:colour-accents/fondue-paler", label: { en: Paler, uk: Блідіше }, alt: { en: "The same table with much weaker colours. The handle of the pot is a dull brownish red, and the green table is almost grey.", uk: "Той самий стіл зі значно слабшими кольорами. Ручка казанка тьмяна, бурувато-червона, а зелений стіл майже сірий." } }
     edit: { en: "all colours were reduced to about a third of their strength.", uk: "силу всіх кольорів зменшено приблизно до третини." }
     caption:
-      en: "The red of the pot covers about 1.4 percent, the visible green of the table about 30, and the warm tones of the food, basket and tray about 40. The handle is darker than most of the table around it. With paler colours, that difference in lightness does more of the work of keeping them apart."
-      uk: "Червоне на казанку займає близько 1,4 відсотка, помітно зелена частина столу близько 30, а теплі тони їжі, кошика й таці близько 40. Ручка темніша за більшу частину столу навколо неї. Коли кольори блідіші, розрізняти їх більше допомагає саме ця різниця у світлості."
+      en: "The red of the pot covers about 1.5 percent, the visible green of the table about 26, and the warm tones of the food, basket and tray about 44. The handle is darker than most of the table around it. With paler colours, that difference in lightness does more of the work of keeping them apart."
+      uk: "Червоне на казанку займає близько 1,5 відсотка, помітно зелена частина столу близько 26, а теплі тони їжі, кошика й таці близько 44. Ручка темніша за більшу частину столу навколо неї. Коли кольори блідіші, розрізняти їх більше допомагає саме ця різниця у світлості."
   chairs:
     kind: photo
     image: cote-d-azur/17-table-for-two

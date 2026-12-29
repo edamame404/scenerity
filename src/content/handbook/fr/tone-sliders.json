@@ -6,7 +6,7 @@
 	"figures.sliders.steps.0.note": "Observez deux endroits : le nuage clair au-dessus du bateau du milieu et l’ouverture sombre sous sa bâche.",
 	"figures.sliders.steps.1.label": "Exposition augmentée",
 	"figures.sliders.steps.1.alt": "Les mêmes bateaux, plus clairs partout. Les nuages les plus clairs et la plus grande partie de la bâche pâle à gauche sont d’un blanc uni.",
-	"figures.sliders.steps.1.note": "Deux fois plus de lumière. L’eau et les coques s’éclaircissent, et environ 11 % de la photo est maintenant blanche.",
+	"figures.sliders.steps.1.note": "Deux fois plus de lumière. L’eau et les coques s’éclaircissent, et environ 7 % de la photo est maintenant blanche.",
 	"figures.sliders.steps.2.label": "Hautes lumières baissées",
 	"figures.sliders.steps.2.alt": "Les mêmes bateaux sous un ciel gris et terne. Les nuages et la bâche pâle sont beaucoup plus sombres, et l’ouverture noire n’a pas changé d’aspect.",
 	"figures.sliders.steps.2.note": "Ce sont les nuages qui perdent le plus de lumière. L’ouverture noire reste comme elle était.",
@@ -15,10 +15,10 @@
 	"figures.sliders.steps.3.note": "Les parties sombres deviennent grises. Dans l’ouverture, il n’y a toujours rien à voir.",
 	"figures.sliders.steps.4.label": "Blancs augmentés",
 	"figures.sliders.steps.4.alt": "Les mêmes bateaux avec un ciel lumineux. De grandes parties des nuages et de la bâche pâle sont d’un blanc uni, et l’ouverture noire est toujours noire.",
-	"figures.sliders.steps.4.note": "Environ 13 % de la photo est blanche. L’ouverture noire est toujours noire.",
+	"figures.sliders.steps.4.note": "Environ 10 % de la photo est blanche. L’ouverture noire est toujours noire.",
 	"figures.sliders.steps.5.label": "Noirs baissés",
 	"figures.sliders.steps.5.alt": "Les mêmes bateaux, plus sombres et plus massifs. Les dessous des bateaux se sont réunis en grandes formes noires, l’ouverture est d’un noir uni, et l’inscription sur le bateau de gauche est difficile à lire.",
-	"figures.sliders.steps.5.note": "Le noir passe d’environ 5 % à environ 20 % de la photo, et une partie du nom disparaît sur le bateau de gauche.",
+	"figures.sliders.steps.5.note": "Le noir passe d’environ 4 % à environ 17 % de la photo, et une partie du nom disparaît sur le bateau de gauche.",
 	"figures.sliders.edit": "la lumière a été doublée dans une version ; dans les autres, la luminosité a été resserrée ou étirée à partir du noir ou du blanc.",
 	"figures.sliders.caption": "Une imitation de cinq curseurs, volontairement forte pour que la différence se voie bien. Dans les logiciels de retouche, les curseurs touchent en général moins les tons moyens, et beaucoup laissent noir le noir pur quand on éclaircit les ombres.",
 	"figures.specks.before.alt": "Un détail sombre d’un pigeon vu de dos, la queue déployée. L’aile est peu éclairée, et ses petits points se voient à peine.",
@@ -27,5 +27,5 @@
 	"figures.specks.after.label": "Plus clair",
 	"figures.specks.edit": "un détail sombre a été découpé, et dans la seconde version sa lumière a été augmentée de deux crans et demi.",
 	"figures.specks.caption": "Les plumes deviennent visibles en même temps que les petits points. Mesurés sur l’aile, ceux-ci sont environ deux fois plus forts. On ne sait pas quelle part de ce bruit vient du capteur et quelle part vient du traitement qui a suivi.",
-	"_source": "c535cf8b73ae"
+	"_source": "bae168fe090d"
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "591f17b0fff2",
+	"_source": "c92f93809f50",
 	"title": "曝光补偿",
 	"summary": "你要求相机拍得比它自己决定的更亮或更暗。为此，它要改动另一个设置作为代价。",
 	"figures.villa.items.0.label": "加 1/3",
@@ -14,7 +14,7 @@
 	"figures.steps.steps.1.alt": "公园里的球门，网站原样。天空很淡，草是中等深浅的绿色。",
 	"figures.steps.steps.2.label": "亮一挡",
 	"figures.steps.steps.2.alt": "同一个公园，画面较亮。天空是纯白，草很亮，深色的灌木丛里能看到更多东西。",
-	"figures.steps.steps.2.note": "灌木丛里能看到更多东西，照片约有十分之一接近纯白。",
+	"figures.steps.steps.2.note": "灌木丛里能看到更多东西，照片约有二十分之一接近纯白。",
 	"figures.steps.edit": "把成品照片的光减少一半或增加一倍。",
 	"figures.steps.caption": "模仿减少一挡和增加一挡的效果。在相机里，这要靠改变曝光时间、光圈或 ISO 感光度来实现，运动的样子、清晰程度或噪点也可能随之改变。"
 }

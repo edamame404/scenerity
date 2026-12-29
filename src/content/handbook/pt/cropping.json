@@ -1,5 +1,5 @@
 {
-	"_source": "e1e8ad9c017b",
+	"_source": "470b50f8f72e",
 	"title": "Cortar a foto",
 	"summary": "Cortar uma parte da foto muda o formato dela, o tamanho do assunto e o espaço em volta dele. Sobram menos pixels.",
 	"figures.jetty.steps.0.label": "Como no site",
@@ -12,7 +12,7 @@
 	"figures.jetty.steps.2.alt": "A mesma foto com uma faixa comprida marcada em toda a largura, das nuvens até a base dos prédios. As pessoas, o píer e a água aberta estão escurecidos.",
 	"figures.jetty.steps.2.note": "Conserva 38%. As pessoas somem, e a foto passa a ser sobre a cidade e as montanhas.",
 	"figures.jetty.steps.3.label": "Na vertical",
-	"figures.jetty.steps.3.alt": "A mesma foto com um quadro vertical marcado em toda a altura. Ele contém as nuvens, parte da cidade, as duas pessoas e a maior parte do píer. Uma faixa à esquerda e cerca de um terço à direita estão escurecidos.",
+	"figures.jetty.steps.3.alt": "A mesma foto com um quadro vertical marcado em toda a altura. Ele contém as nuvens, parte da cidade, as duas pessoas e a maior parte do píer. Uma faixa à esquerda e cerca de dois quintos à direita estão escurecidos.",
 	"figures.jetty.steps.3.note": "Conserva 44%. Céu, cidade, pessoas e píer ficam, um acima do outro. A largura do lago se perde.",
 	"figures.jetty.steps.4.label": "Espaço à direita",
 	"figures.jetty.steps.4.alt": "A mesma foto com um quadro marcado que começa logo à esquerda das pessoas e vai até perto da borda direita. As pessoas estão no lado esquerdo dele, com água aberta à direita. As nuvens, as montanhas e a parte esquerda do píer estão escurecidas.",

@@ -11,7 +11,7 @@
 	"figures.jetty.steps.2.alt": "La même photo avec une longue bande tracée sur toute la largeur, des nuages jusqu’au pied des bâtiments. Les personnes, le ponton et l’eau libre sont assombris.",
 	"figures.jetty.steps.2.note": "Garde 38 %. Les personnes ont disparu, et la photo parle de la ville et des montagnes.",
 	"figures.jetty.steps.3.label": "Vertical",
-	"figures.jetty.steps.3.alt": "La même photo avec un cadre vertical tracé sur toute sa hauteur. Il contient les nuages, une partie de la ville, les deux personnes et presque tout le ponton. Une bande à gauche et environ un tiers à droite sont assombris.",
+	"figures.jetty.steps.3.alt": "La même photo avec un cadre vertical tracé sur toute sa hauteur. Il contient les nuages, une partie de la ville, les deux personnes et presque tout le ponton. Une bande à gauche et environ deux cinquièmes à droite sont assombris.",
 	"figures.jetty.steps.3.note": "Garde 44 %. Le ciel, la ville, les personnes et le ponton restent, les uns au-dessus des autres. La largeur du lac est perdue.",
 	"figures.jetty.steps.4.label": "De l’espace à droite",
 	"figures.jetty.steps.4.alt": "La même photo avec un cadre qui commence juste à gauche des personnes et va presque jusqu’au bord droit. Les personnes sont du côté gauche du cadre, avec l’eau libre à droite. Les nuages, les montagnes et la partie gauche du ponton sont assombris.",
@@ -25,5 +25,5 @@
 	"figures.cat.items.1.label": "Recadrée",
 	"figures.cat.edit": "tout ce qui se trouvait hors du cadre tracé a été coupé.",
 	"figures.cat.caption": "Le recadrage garde 6 % de la photo publiée. Il fait 669 pixels de large, de quoi faire un tirage de moins de 6 cm de large à 300 points par pouce. Le grain de la pellicule est agrandi en même temps que le chat.",
-	"_source": "e1e8ad9c017b"
+	"_source": "470b50f8f72e"
 }

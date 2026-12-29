@@ -1,5 +1,5 @@
 {
-	"_source": "e1e8ad9c017b",
+	"_source": "470b50f8f72e",
 	"title": "Ritagliare",
 	"summary": "Tagliare via una parte della foto ne cambia il formato, la grandezza del soggetto e lo spazio che lo circonda. Restano meno pixel.",
 	"figures.jetty.steps.0.label": "Come sul sito",
@@ -12,7 +12,7 @@
 	"figures.jetty.steps.2.alt": "La stessa foto con una lunga striscia segnata su tutta la larghezza, dalle nuvole fino alla base degli edifici. Le persone, il pontile e l’acqua aperta sono scuriti.",
 	"figures.jetty.steps.2.note": "Conserva il 38 per cento. Le persone non ci sono più, e la foto parla della città e delle montagne.",
 	"figures.jetty.steps.3.label": "Verticale",
-	"figures.jetty.steps.3.alt": "La stessa foto con un riquadro verticale segnato su tutta l’altezza. Contiene le nuvole, una parte della città, le due persone e quasi tutto il pontile. Una striscia a sinistra e circa un terzo a destra sono scuriti.",
+	"figures.jetty.steps.3.alt": "La stessa foto con un riquadro verticale segnato su tutta l’altezza. Contiene le nuvole, una parte della città, le due persone e quasi tutto il pontile. Una striscia a sinistra e circa due quinti a destra sono scuriti.",
 	"figures.jetty.steps.3.note": "Conserva il 44 per cento. Cielo, città, persone e pontile restano, uno sopra l’altro. L’ampiezza del lago va persa.",
 	"figures.jetty.steps.4.label": "Spazio a destra",
 	"figures.jetty.steps.4.alt": "La stessa foto con un riquadro che va da poco a sinistra delle persone fin quasi al bordo destro. Le persone stanno sul lato sinistro del riquadro, con l’acqua aperta a destra. Le nuvole, le montagne e la parte sinistra del pontile sono scurite.",

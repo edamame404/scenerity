@@ -8,24 +8,24 @@ figures:
   views:
     kind: steps
     steps:
-      - label: { en: "18 mm, as shot", uk: "18 мм, як знято" }
+      - label: { en: "18 mm, as published", uk: "18 мм, як на сайті" }
         image: geneva/01-swan-preening
         alt: { en: "The whole photo. A white swan on green water in the lower left part, a bridge and a row of city buildings along the top.", uk: "Усе фото. Білий лебідь на зеленій воді в нижній лівій частині, угорі міст і ряд міських будівель." }
-        note: { en: "About 66 degrees from side to side.", uk: "Приблизно 66 градусів від краю до краю." }
+        note: { en: "About 65 degrees from side to side.", uk: "Приблизно 65 градусів від краю до краю." }
       - label: { en: "28 mm", uk: "28 мм" }
         image: geneva/01-swan-preening
         alt: { en: "The same photo with a frame marked around the swan, about two thirds as wide. The bridge and the buildings are shaded.", uk: "Те саме фото з рамкою навколо лебедя, завширшки близько двох третин кадру. Міст і будівлі затемнено." }
-        draw: [{ window: [0.05, 0.35, 0.6429, 0.6429] }]
-        note: { en: "Keeps 41 percent of the picture.", uk: "Лишається 41 відсоток знімка." }
+        draw: [{ window: [0.0226, 0.3312, 0.6614, 0.6615] }]
+        note: { en: "Keeps 44 percent of the picture.", uk: "Лишається 44 відсотки знімка." }
       - label: { en: "35 mm", uk: "35 мм" }
         image: geneva/01-swan-preening
         alt: { en: "The same photo with a smaller frame around the swan, about half as wide as the photo. Only water is left around the bird.", uk: "Те саме фото з меншою рамкою навколо лебедя, завширшки близько половини кадру. Навколо птаха лишилася тільки вода." }
-        draw: [{ window: [0.09, 0.48, 0.5143, 0.5143] }]
-        note: { en: "Keeps 26 percent.", uk: "Лишається 26 відсотків." }
+        draw: [{ window: [0.0638, 0.465, 0.5291, 0.5292] }]
+        note: { en: "Keeps 28 percent.", uk: "Лишається 28 відсотків." }
       - label: { en: "55 mm", uk: "55 мм" }
         image: geneva/01-swan-preening
         alt: { en: "The same photo with a small frame close around the swan, about a third as wide as the photo.", uk: "Те саме фото з малою рамкою впритул навколо лебедя, завширшки близько третини кадру." }
-        draw: [{ window: [0.18, 0.655, 0.3273, 0.3273] }]
+        draw: [{ window: [0.1564, 0.6451, 0.3367, 0.3368] }]
         note: { en: "Keeps 11 percent. About 24 degrees from side to side.", uk: "Лишається 11 відсотків. Приблизно 24 градуси від краю до краю." }
     caption:
       en: The frames are calculated. They show roughly what a longer lens would take in from the same place, on the same camera.

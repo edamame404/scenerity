@@ -20,12 +20,12 @@ figures:
     steps:
       - label: { en: Quarters, uk: Чверті }
         image: geneva/28-two-on-the-jetty
-        alt: { en: "Two people at the end of a jetty, one of them fishing with a rod, with lines at the quarters. The middle line across runs just below the far shore, the lowest one at the feet of the person with the rod.", uk: "Двоє людей на кінці причалу, одна з вудкою; поверх намальовано лінії чвертей. Середня горизонтальна лінія проходить трохи нижче далекого берега, найнижча біля ніг людини з вудкою." }
+        alt: { en: "Two people at the end of a jetty, one of them fishing with a rod, with lines at the quarters. The middle line across runs along the far shore, the lowest one across the legs of both people.", uk: "Двоє людей на кінці причалу, одна з вудкою; поверх намальовано лінії чвертей. Середня горизонтальна лінія проходить уздовж далекого берега, найнижча перетинає ноги обох людей." }
         draw: [quarters]
-        note: { en: "Lines at 25, 50 and 75 percent. Both people stand between the left line and the middle one.", uk: "Лінії на 25, 50 і 75 відсотках. Обоє стоять між лівою лінією та середньою." }
+        note: { en: "Lines at 25, 50 and 75 percent. The left one runs through the person with the backpack.", uk: "Лінії на 25, 50 і 75 відсотках. Ліва проходить через людину з рюкзаком." }
       - label: { en: Fifths, uk: П’яті частини }
         image: geneva/28-two-on-the-jetty
-        alt: { en: "The same jetty with lines at the fifths. The second line down the frame runs through the person with the rod. No line passes through the middle.", uk: "Той самий причал із лініями п’ятих частин. Друга зліва вертикальна лінія проходить через людину з вудкою. Через середину жодна лінія не йде." }
+        alt: { en: "The same jetty with lines at the fifths. The second line down the frame runs through the wooden post to the right of the people. No line passes through the middle.", uk: "Той самий причал із лініями п’ятих частин. Друга зліва вертикальна лінія проходить через дерев’яний стовп праворуч від людей. Через середину жодна лінія не йде." }
         draw:
           - { line: [0.2, 0, 0.2, 1] }
           - { line: [0.4, 0, 0.4, 1] }
@@ -35,15 +35,15 @@ figures:
           - { line: [0, 0.4, 1, 0.4] }
           - { line: [0, 0.6, 1, 0.6] }
           - { line: [0, 0.8, 1, 0.8] }
-        note: { en: "Lines at 20, 40, 60 and 80 percent. One of them runs through the person with the rod.", uk: "Лінії на 20, 40, 60 і 80 відсотках. Одна з них проходить через людину з вудкою." }
+        note: { en: "Lines at 20, 40, 60 and 80 percent. One of them runs through the post on the right.", uk: "Лінії на 20, 40, 60 і 80 відсотках. Одна з них проходить через стовп праворуч." }
       - label: { en: "Octave, 1:2", uk: "Октава, 1:2" }
         image: geneva/28-two-on-the-jetty
-        alt: { en: "The same jetty with lines that split each side one to two. The left line runs through the person with the backpack.", uk: "Той самий причал із лініями, що ділять кожну сторону як один до двох. Ліва лінія проходить через людину з рюкзаком." }
+        alt: { en: "The same jetty with lines that split each side one to two. The left line runs by the reel of the rod.", uk: "Той самий причал із лініями, що ділять кожну сторону як один до двох. Ліва лінія проходить біля котушки вудки." }
         draw: [thirds]
         note: { en: "One part to two, counted from either end. These are the lines of thirds.", uk: "Одна частина до двох, рахуючи з будь-якого краю. Це лінії третин." }
       - label: { en: "Fifth, 2:3", uk: "Квінта, 2:3" }
         image: geneva/28-two-on-the-jetty
-        alt: { en: "The same jetty with lines that split each side two to three. The left line runs through the person with the rod, the lower one crosses both people near the shoulders.", uk: "Той самий причал із лініями, що ділять кожну сторону як два до трьох. Ліва лінія проходить через людину з вудкою, нижня перетинає обох біля плечей." }
+        alt: { en: "The same jetty with lines that split each side two to three. The left line runs through the wooden post to the right of the people, the lower one crosses both heads.", uk: "Той самий причал із лініями, що ділять кожну сторону як два до трьох. Ліва лінія проходить через дерев’яний стовп праворуч від людей, нижня перетинає обидві голови." }
         draw:
           - { line: [0.4, 0, 0.4, 1] }
           - { line: [0.6, 0, 0.6, 1] }
@@ -52,7 +52,7 @@ figures:
         note: { en: "Lines at 40 and 60 percent, the two inner lines of the fifths.", uk: "Лінії на 40 і 60 відсотках, тобто дві внутрішні лінії п’ятих частин." }
       - label: { en: "Fourth, 3:4", uk: "Кварта, 3:4" }
         image: geneva/28-two-on-the-jetty
-        alt: { en: "The same jetty with lines that split each side three to four, close to the middle. The left line runs by the reel of the rod, the lower one crosses both heads.", uk: "Той самий причал із лініями, що ділять кожну сторону як три до чотирьох, близько до середини. Ліва лінія проходить біля котушки вудки, нижня перетинає обидві голови." }
+        alt: { en: "The same jetty with lines that split each side three to four, close to the middle. The left line runs over open water, a little to the right of the post, and the lower one passes just above both heads.", uk: "Той самий причал із лініями, що ділять кожну сторону як три до чотирьох, близько до середини. Ліва лінія проходить над відкритою водою, трохи правіше від стовпа, а нижня йде трохи вище обох голів." }
         draw:
           - { line: [0.4286, 0, 0.4286, 1] }
           - { line: [0.5714, 0, 0.5714, 1] }

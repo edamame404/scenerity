@@ -24,7 +24,7 @@ Em um JPEG, a escolha já está misturada às cores. A câmera também já aplic
 
 ## O que isso custa
 
-- Uma cor pode chegar ao limite, e as diferenças dentro dela desaparecem. Na foto publicada do cisne, o vermelho está no limite em cerca de 11% das penas medidas. Em uma cópia de teste mais quente, que não aparece aqui, eram cerca de 78%.
+- Uma cor pode chegar ao limite, e as diferenças dentro dela desaparecem. Na foto publicada do cisne, o vermelho está no limite em cerca de 10% das penas medidas. Em uma cópia de teste mais quente, que não aparece aqui, eram cerca de 78%.
 - Os controles agem sobre a foto inteira. Com uma janela e uma lâmpada no mesmo quadro, uma delas conserva a sua cor, a não ser que você edite só essa parte com uma [máscara](handbook:local-edits).
 - Deixar neutra uma coisa cinza também tira a luz do entardecer ou o brilho de uma lâmpada que você talvez queira manter.
 

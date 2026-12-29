@@ -24,7 +24,7 @@ In a JPEG the choice is already mixed into the colours. The camera has also bent
 
 ## What it costs
 
-- One colour can reach its limit, and differences in it disappear. In the published swan photo, red is at its limit on about 11 percent of the measured feathers. In a warmer test copy, not shown here, it was about 78 percent.
+- One colour can reach its limit, and differences in it disappear. In the published swan photo, red is at its limit on about 10 percent of the measured feathers. In a warmer test copy, not shown here, it was about 78 percent.
 - The sliders act on the whole photo. With a window and a lamp in one frame, one of them keeps its colour, unless you make a [local edit](handbook:local-edits).
 - Making a grey thing neutral also removes evening light or lamp glow you may want to keep.
 

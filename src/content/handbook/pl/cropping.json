@@ -1,5 +1,5 @@
 {
-	"_source": "e1e8ad9c017b",
+	"_source": "470b50f8f72e",
 	"title": "Przycinanie",
 	"summary": "Odcięcie części zdjęcia zmienia jego format, wielkość głównego motywu i przestrzeń wokół niego. Zostaje mniej pikseli.",
 	"figures.jetty.steps.0.label": "Jak na stronie",
@@ -12,7 +12,7 @@
 	"figures.jetty.steps.2.alt": "To samo zdjęcie z zaznaczonym długim pasem na całą szerokość, od chmur po podstawę budynków. Ludzie, pomost i otwarta woda są przyciemnione.",
 	"figures.jetty.steps.2.note": "Zostaje 38% zdjęcia. Ludzie znikają, a zdjęcie opowiada o mieście i górach.",
 	"figures.jetty.steps.3.label": "Pionowo",
-	"figures.jetty.steps.3.alt": "To samo zdjęcie z pionową ramką na całą wysokość. Mieszczą się w niej chmury, część miasta, obie osoby i większość pomostu. Pas po lewej i około jednej trzeciej zdjęcia po prawej są przyciemnione.",
+	"figures.jetty.steps.3.alt": "To samo zdjęcie z pionową ramką na całą wysokość. Mieszczą się w niej chmury, część miasta, obie osoby i większość pomostu. Pas po lewej i około dwóch piątych zdjęcia po prawej są przyciemnione.",
 	"figures.jetty.steps.3.note": "Zostaje 44% zdjęcia. Niebo, miasto, ludzie i pomost są nadal widoczne, jedno nad drugim. Znika szerokość jeziora.",
 	"figures.jetty.steps.4.label": "Miejsce po prawej",
 	"figures.jetty.steps.4.alt": "To samo zdjęcie z ramką, która zaczyna się tuż na lewo od ludzi i sięga prawie do prawej krawędzi. Ludzie stoją przy jej lewym boku, a po prawej jest otwarta woda. Chmury, góry i lewa część pomostu są przyciemnione.",

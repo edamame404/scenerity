@@ -27,8 +27,8 @@ figures:
     kind: photo
     image: geneva/28-two-on-the-jetty
     draw:
-      - line: [0.075, 0.99, 0.46, 0.77]
-      - { line: [0, 0.468, 1, 0.468], dash: true }
+      - line: [0.056, 0.99, 0.369, 0.811]
+      - { line: [0, 0.507, 1, 0.507], dash: true }
     caption:
       en: The edge of the jetty starts near the lower left corner and stops where the two people stand. The dashed line, the far shore, runs across the whole frame without pointing at anything.
       uk: Край причалу починається біля нижнього лівого кута й закінчується там, де стоять двоє людей. Штрихова лінія, далекий берег, іде через увесь кадр і ні на що не вказує.
