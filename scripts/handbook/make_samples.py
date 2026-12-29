@@ -91,7 +91,9 @@ sizes = {k: v for k, v in (json.loads(SIZES.read_text()) if SIZES.exists() else 
 for name in wanted:
     r = recipes[name]
     if r["photo"] in refused: raise SystemExit(f"{name}: {r['photo']} shows a recognisable person and is not used for edits")
-    a = np.asarray(Image.open(PHOTOS / f"{r['photo'].replace('shot:', 'handbook/shots/')}-full.webp").convert("RGB"), np.float32) / 255
+    ref = r["photo"].replace("shot:", "handbook/shots/")
+    if (PHOTOS / f"handbook/kept/{ref}-full.webp").exists(): ref = f"handbook/kept/{ref}"  # the version the article was written about
+    a = np.asarray(Image.open(PHOTOS / f"{ref}-full.webp").convert("RGB"), np.float32) / 255
     crops = [o for o in r["ops"] if o[0] in ("crop", "turn")]
     if r["ops"][:len(crops)] != crops: raise SystemExit(f"{name}: put crop and turn first")
     for op in crops: a = step(a, op[0], op[1:], 0)

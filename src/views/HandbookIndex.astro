@@ -5,7 +5,7 @@ import Find from '../components/handbook/Find.astro';
 import '../styles/handbook.css';
 import { langOf, langInfo } from '../i18n';
 import { HANDBOOK_LANGS, handbookHref } from '../lib/handbook-langs';
-import { handbook, hbWords, picture, altOf } from '../lib/handbook';
+import { handbook, hbWords, kept, picture, altOf } from '../lib/handbook';
 import { pageWords, crumbs, person, site } from '../lib/search';
 const lang = langOf(Astro.url.pathname), W = hbWords(lang), S = pageWords(lang).handbook;
 const chapters = await handbook(lang);
@@ -33,7 +33,7 @@ const chapters = await handbook(lang);
 				<p>{c.summary[lang]}</p>
 				<div class="grid">
 					{c.articles.map(async ({ slug, kind, entry }, i) => {
-						const cover = picture(entry.data.cover).photo, [album, file] = cover.startsWith('shot:') ? ['handbook/shots', cover.slice(5)] : cover.split('/');
+						const cover = picture(entry.data.cover).photo, [album, file] = cover.startsWith('shot:') ? ['handbook/shots', cover.slice(5)] : kept(cover).split(/\/(?=[^/]+$)/);
 						return <Tile href={handbookHref(lang, slug)} series={album} file={file} plain tag={W.kinds[kind]} title={entry.data.title[lang]} text={entry.data.summary[lang]}
 							alt={await altOf(cover, lang)} eager={n === 0 && (i === 0 ? 'first' : i < 3)} />;
 					})}

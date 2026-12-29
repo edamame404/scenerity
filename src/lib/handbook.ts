@@ -1,5 +1,6 @@
 // The handbook: chapters and their order (data/handbook-chapters.json), the finished articles, the words around them,
 // and the lines drawn over sample photos. How to write an article: src/content/handbook/README.md
+import { existsSync } from 'node:fs';
 import { getCollection, getEntry } from 'astro:content';
 import chapters from '../data/handbook-chapters.json';
 import sizes from '../data/photo-sizes.json';
@@ -67,6 +68,8 @@ export const articlePaths = async (lang: Lang) => (await handbook(lang)).flatMap
 /** The languages an article can be read in: all of them, except in a trial build. */
 export const articleLangs = async (slug: string) => { const { pages } = await all(); return LANGS.filter((l) => pages.has(`${l}/${slug}`)); };
 
+/** The articles keep the version of a photo they were written about: when the album gets a new edit, the version before it stays in public/photos/handbook/kept/<album>. */
+export const kept = (ref: string) => (existsSync(`public/photos/handbook/kept/${ref}-full.webp`) ? `handbook/kept/${ref}` : ref);
 /** A picture of the handbook: 'album/file' is a photo of the site, 'edit:<name>' a sample made by scripts/handbook/make_samples.py,
  *  'work:<name>' a work by somebody else that is free to show, with its credit in src/data/handbook-works.json,
  *  'shot:<name>' a camera file that is in no album, made by make_shots.py. `photo` is the photo behind it: 'album/file' or 'shot:<name>'. */
@@ -88,7 +91,8 @@ export function picture(ref: string) {
 	if (!d) throw new Error(`Handbook: no photo "${ref}" on the site`);
 	// tiles are 900 px wide; the full files have 2800 px on the long side
 	const full = Math.round(d[0] >= d[1] ? Math.min(d[0], 2800) : Math.min(d[1], 2800) * (d[0] / d[1]));
-	return { src: photoUrl(`/photos/${ref}-tile.webp`), srcset: `${photoUrl(`/photos/${ref}-tile.webp`)} 900w, ${photoUrl(`/photos/${ref}-full.webp`)} ${full}w`, w: d[0], h: d[1], photo: ref, edit: false };
+	const at = `/photos/${kept(ref)}`;
+	return { src: photoUrl(`${at}-tile.webp`), srcset: `${photoUrl(`${at}-tile.webp`)} 900w, ${photoUrl(`${at}-full.webp`)} ${full}w`, w: d[0], h: d[1], photo: ref, edit: false };
 }
 export type Recorded = { shutter?: string; aperture?: string; iso?: number; focal?: string; focal35?: number; full?: boolean; compensation?: number; raw?: boolean };
 /** A shot of scripts/handbook/shots.json: its size, recorded settings and description. */
