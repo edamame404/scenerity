@@ -11,9 +11,11 @@ import { moreText } from '../lib/analyser/grids-compare/strings';
 import '../lib/analyser/face-finder/face-finder.css';
 import '../lib/analyser/grids-compare/grids-compare.css';
 import '../lib/analyser/vanishing/vanishing.css';
+import { editText } from '../lib/analyser/edit/strings';
 import '../lib/analyser/tones/tones.css';
 import '../lib/analyser/freecrop/freecrop.css';
-const lang = langOf(Astro.url.pathname), T = text(lang), C = chooserText(lang);
+import '../lib/analyser/edit/edit.css';
+const lang = langOf(Astro.url.pathname), T = text(lang), C = chooserText(lang), E = editText(lang === 'uk' ? 'uk' : 'en');
 const MODEL = '/analyser/u2netp.onnx';
 /** The files of the readings a visitor can switch on, with their sizes, in the order of the list. */
 const MORE = Object.fromEntries(Object.entries({ press: ['edgetam-encoder.onnx', 'edgetam-decoder.onnx'], names: ['rfdetr-nano-int8.1.bin', 'rfdetr-nano-int8.2.bin'], faceboxes: ['yunet-2026may.onnx'], forms: ['teed.onnx'], gaze: ['unisal-int8.onnx'], lean: ['geocalib-int6.onnx.gz'], depth: ['depth-anything-3-small-int6.onnx.gz'] }).map(([k, files]) => [k, files.map((f) => [`/analyser/${f}`, statSync(join(process.cwd(), 'public/analyser', f)).size])]));
@@ -30,8 +32,10 @@ const model = statSync(join(process.cwd(), 'public', MODEL)).size, runtime = sta
 			<input type="file" id="an-file" accept="image/*" multiple class="sr-only" /><label for="an-file" class="an-main an-choose">{T.choose}</label> <input type="file" id="an-folder" webkitdirectory multiple class="sr-only" /><label for="an-folder" class="an-main an-second">{C.list.folder}</label> <span class="an-cam-host"></span> <span class="an-drop">{T.drop}</span>
 			<div class="an-cam-room"></div>
 			<p class="an-status" role="status"></p><progress class="an-load" max="100" value="0" aria-label={T.title} hidden></progress>
-			<p class="an-small">{T.stays} {T.weight((model + runtime) / 1e6)}</p>
-			<p class="an-small">{C.list.folderNote}</p>
+			<div class="an-before">
+				<p class="an-small">{T.stays} {T.weight((model + runtime) / 1e6)}</p>
+				<p class="an-small">{C.list.folderNote}</p>
+			</div>
 		</div>
 		<div class="an-desk">
 		<section class="an-films" aria-labelledby="an-h-films" hidden>
@@ -76,6 +80,7 @@ const model = statSync(join(process.cwd(), 'public', MODEL)).size, runtime = sta
 						<details class="an-wb-sure an-small" hidden><summary>{C.balance.sure}</summary><div></div></details>
 						<div class="an-wb-now"></div>
 					</details>
+					<details class="an-ed"><summary>{E.title}</summary><p class="an-small">{E.line}</p><div class="an-ed-host"></div></details>
 					<p class="an-heard sr-only" role="status"></p>
 					<h2 id="an-crops">{C.title}</h2>
 					<p class="an-small">{T.crops}</p>
@@ -112,6 +117,7 @@ const model = statSync(join(process.cwd(), 'public', MODEL)).size, runtime = sta
 	.an h3 { font: 400 18px/1.4 var(--ui); margin: 0 0 4px; }
 	.an b { font-weight: 400; color: var(--ink); }
 	.an-small { color: var(--mute); font-size: 13px; margin: 8px 0; max-width: 70ch; }
+	.an-ahead { margin: 10px 0; max-width: 70ch; }
 	.an-open { padding: 26px 0 10px; }
 	.an-open .an-drop { margin-left: 12px; color: var(--mute); }
 	.an-status { margin: 16px 0 0; min-height: 1.6em; }
@@ -169,7 +175,7 @@ const model = statSync(join(process.cwd(), 'public', MODEL)).size, runtime = sta
 	.an .an-seek { stroke: #fff; stroke-width: 2px; animation: an-seek 0.8s ease-in-out infinite alternate; } @keyframes an-seek { from { stroke-opacity: 0.25; } } @media (prefers-reduced-motion: reduce) { .an .an-seek { animation: none; } }
 	.an-map[hidden] { display: none !important; }
 	/* the parts a visitor can open: each is one closed line, and all look the same */
-	.an-closer, .an-tone-box, .an-vp-box, .an-wb, .an-compare { margin-top: 12px; border-top: 1px solid var(--rule); padding-top: 14px; } .an-closer { margin-top: 0; padding-top: 0; border-top: 0; } .an-compare { margin-top: 34px; } :is(.an-closer, .an-tone-box, .an-vp-box, .an-wb, .an-compare) summary { cursor: pointer; padding: 5px 0; } .an-closer ul { list-style: none; margin: 14px 0 0; padding: 0; } .an-closer li { margin: 0 0 14px; } .an-closer li p { margin: 6px 0 0; }
+	.an-closer, .an-tone-box, .an-vp-box, .an-wb, .an-ed, .an-compare { margin-top: 12px; border-top: 1px solid var(--rule); padding-top: 14px; } .an-closer { margin-top: 0; padding-top: 0; border-top: 0; } .an-compare { margin-top: 34px; } :is(.an-closer, .an-tone-box, .an-vp-box, .an-wb, .an-ed, .an-compare) summary { cursor: pointer; padding: 5px 0; } .an-closer ul { list-style: none; margin: 14px 0 0; padding: 0; } .an-closer li { margin: 0 0 14px; } .an-closer li p { margin: 6px 0 0; }
 	.an .an-rule { stroke: #fff; stroke-width: 1px; }
 	/* white balance: a part of the same kind. While it waits for a press, the boxes on the photo let the press through */
 	.an-wb-hand { margin-top: 18px; } .an-wb-hand .an-slide { grid-template-columns: minmax(0, 1fr); } .an-wb-hand .an-words { text-align: left; }       /* the numbers have a line of their own, so a longer one never pushes the slider down */
@@ -278,7 +284,7 @@ const model = statSync(join(process.cwd(), 'public', MODEL)).size, runtime = sta
 	/* a small phone or large text: while something grey is asked for, the words and the way out stay at the bottom of the screen */
 	@media (max-width: 559px) and (max-height: 38em) {
 		.an-stage:has(.an-asks) .an-under { position: fixed; left: 0; right: 0; bottom: 0; z-index: 3; padding: 10px 16px; background: var(--paper); border-top: 1px solid var(--ink); }
-		.an-stage:has(.an-asks) .an-bar :is(p, .an-chip:not([data-k='wb-stop']), .an-about) { display: none; }
+		.an-stage:has(.an-asks) .an-bar :is(p, .an-chip:not([data-k='wb-stop'], [data-k='ed-stop']), .an-about) { display: none; }
 	}
 	/* contrast themes replace backgrounds and drop shadows, so what is chosen gets the theme's own highlight */
 	@media (forced-colors: active) {

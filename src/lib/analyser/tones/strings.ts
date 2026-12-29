@@ -22,7 +22,7 @@ const en = {
 	flat: (lo: number, hi: number) => `Everything here falls into one tone at this setting. After softening, the brightness of the whole photo runs from ${half(lo)} to ${half(hi)}.`,
 	one: (v: number) => `After softening, the whole photo has one brightness, about ${half(v)}. No threshold can split it into a darker and a lighter tone.`,
 	shot: (l: Split) => `The photo as shot, not rotated or cropped, in ${l} tones.`, chosen: (l: Split) => `With your choices, in ${l} tones.`, cropKey: 'The white frame marks the crop you chose.',
-	back: 'The photo is shown in its own colours.', toPress: 'The photo is back in its own colours, so that you can find something grey on it.', opened: 'The tones are read from the photo as it was opened, before the white balance you chose.',
+	back: 'The photo is shown in its own colours.', toPress: 'The photo is back in its own colours, so that you can find something grey on it.', opened: 'The tones are read from the photo as it was opened, before any change of white balance, light or colour.',
 	toBalance: 'The tones are switched off, so that you can see the white balance on the photo.',
 	resting: (name: string, place: string) => `The straight lines are hidden over the tones. The button “${name}” under “${place}” brings them back.`,
 	// only one picture lies over the photo at a time; `x` is the name of the reading that was there
@@ -42,7 +42,7 @@ const uk: typeof en = {
 	flat: (lo, hi) => `За такого налаштування все тут потрапляє в один тон. Після розмиття яскравість усього фото лежить у межах від ${comma(lo)} до ${comma(hi)}.`,
 	one: (v) => `Після розмиття все фото має однакову яскравість, приблизно ${comma(v)}. Жоден поріг не може розділити його на темніший і світліший тони.`,
 	shot: (l) => `Фото як знято, без повороту й обрізання, ${l === 'two' ? 'у двох тонах' : 'у трьох тонах'}.`, chosen: (l) => `Як ви обрали, ${l === 'two' ? 'у двох тонах' : 'у трьох тонах'}.`, cropKey: 'Біла рамка показує обраний вами варіант.',
-	back: 'Фото показано у власних кольорах.', toPress: 'Фото знову у власних кольорах, щоб на ньому можна було знайти щось сіре.', opened: 'Тони визначено за фото в тому вигляді, у якому ви його відкрили, до обраного вами балансу білого.',
+	back: 'Фото показано у власних кольорах.', toPress: 'Фото знову у власних кольорах, щоб на ньому можна було знайти щось сіре.', opened: 'Тони визначено за фото в тому вигляді, у якому ви його відкрили, до будь-яких змін балансу білого, світла чи кольору.',
 	toBalance: 'Тони вимкнено, щоб на фото було видно баланс білого.',
 	resting: (name, place) => `Прямі лінії приховано, поки показано тони. Їх знову покаже кнопка «${name}» у групі «${place}».`,
 	instead: (x) => `Вимкнено: «${x}». На фото видно або тони, або це вимірювання, по черзі.`, gone: (x) => `Фото знову у власних кольорах, щоб показати на ньому «${x}». Тони й це вимірювання показуються по черзі.`,

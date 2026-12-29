@@ -27,11 +27,11 @@ const nothing = (): Balance => ({ settings: null, hand: null, touched: false, pl
 export interface Tools {
 	el(tag: string, props?: Record<string, unknown>, ...kids: Kid[]): HTMLElement;
 	fill(where: string, ...kids: Kid[]): void;
-	slider(where: string, k: string, label: string, range: [min: number, max: number, step: number], moved: (v: number) => void): { set(v: number, says: string): void };
+	slider(where: string, k: string, label: string, range: [min: number, max: number, step: number], moved: (v: number) => void): { set(v: number, says: string): void; input: HTMLInputElement; box: HTMLElement };
 	tell(words: string): void;
 }
 /** What this part asks of the page: `draw` the photo and the line under it, draw everything again because the picture `changed`, or get ready because the next press on the photo is for this part, or no longer is (`asks`). `opened` tells it that the part was opened or closed. */
-export interface Page { draw(): void; changed(): void; asks(): void; opened(open: boolean): void }
+export interface Page { draw(): void; changed(): void; asks(): void; opened(open: boolean): void; /** Light or colour is changed too. Then edit/part.ts works out one picture from the photo as shot and both sets of settings, and none is made here. */ mixed(): boolean }
 
 const SMALL = 480, SKETCH = 1200;       // long sides: the copy that is measured (and the grid of single pixels that lost detail is counted on), and the one that follows a moving slider
 const DOUBLE = 500;       // ms after a press that was read in which the second half of a double click counts for nothing
@@ -85,13 +85,15 @@ export function balancePart(box: HTMLDetailsElement, lang: Lang, { el, fill, sli
 	}
 	/** Works out the picture for the settings in force: the quick form at once, the exact one in the worker after `wait` ms. */
 	function redo(wait: number) {
-		const me = ++job, s = now.settings; clearTimeout(timer); tone = null; moving = !!wait; if (!s) { picture = null; exact = true; if (wait) timer = window.setTimeout(rest, wait); return; }
+		const me = ++job, s = now.settings; clearTimeout(timer); tone = null; moving = !!wait; if (!s || page.mixed()) { if (s) free(); picture = null; exact = true; if (wait) timer = window.setTimeout(rest, wait); return; }
 		sketch ??= copyOf(SKETCH); const im = new ImageData(sketch.from.data.slice(), sketch.from.width); balanceQuick(im.data, quickTable(s)); sketch.g.putImageData(im, 0, 0); picture = sketch.g.canvas; exact = false;
 		timer = window.setTimeout(async () => {
 			rest(); full ??= copyOf(Infinity); const { g, from } = full, done = await far('look', from.data, s, measured!); if (me !== job) return;
 			g.putImageData(new ImageData(done.px, from.width), 0, 0); picture = g.canvas; exact = true; tone = done.tone; page.changed();
 		}, wait);
 	}
+	/** Gives the memory of the large copies back. They are made again when they are needed. */
+	const free = () => { for (const x of [sketch, full]) if (x) x.g.canvas.width = 0; sketch = full = null; };
 	const rest = () => { if (moving) { moving = false; paint(); } };
 
 	// ---------- what a version costs ----------
@@ -180,12 +182,14 @@ export function balancePart(box: HTMLDetailsElement, lang: Lang, { el, fill, sli
 	return {
 		/** Another photo is on the page. `rgb` is the copy the analyser measures, `mine` says that it is the visitor's own and can be saved, and `was` is what the visitor did with this photo before. */
 		open(p: Opened, rgb: Rgb, mine: boolean, was?: Balance) {
-			cancelAnimationFrame(frame); photo = p; measured = rgb; own = mine; now = was ?? nothing(); for (const x of [sketch, full]) if (x) x.g.canvas.width = 0; little = reader = sketch = full = picture = singles = tried = null; known.clear(); pictures.clear(); costs.clear(); asks = frame = 0; why = never = drawn = '';
+			cancelAnimationFrame(frame); photo = p; measured = rgb; own = mine; now = was ?? nothing(); free(); little = reader = picture = singles = tried = null; known.clear(); pictures.clear(); costs.clear(); asks = frame = 0; why = never = drawn = '';
 			redo(0); paint();
 		},
 		state: () => now, settings: () => now.settings, words: W,
 		/** The photo to draw. While it is not `exact`, it is a smaller sketch. */
 		picture: () => picture ?? photo!.view, exact: () => exact,
+		/** The picture is needed here again, or no longer. */
+		again: () => redo(0),
 		/** Light and colour in numbers for the chosen balance, once they are measured. */
 		tone: () => tone,
 		/** Whether the next press on the photo is for this part, and what the page says meanwhile. */

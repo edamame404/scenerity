@@ -5,7 +5,9 @@ import { langOf, type Lang } from '../../i18n';
 import type { AnswerMore, AskMore, Extra, Pressed, Readings } from './closer.ts';
 import { aboutCrop, advise, keptAfterTurn, roomOf, together, type Advice, type Box, type Result, type Spot, type Subject } from './core.ts';
 import { alike, effect, entriesFor, guides, hitsOf, METHODS, onLines, placesOf, SHAPES, startOf, tighter, type Crop, type Entry, type Method, type On, type SpotId, type Target } from './crops.ts';
-import { canvas, draw, frameOf, fromFrame, open, pixelsOf, save, toFrame, type Opened } from './cut.ts';
+import { canvas, draw, frameOf, fromFrame, open, pixelsOf, preview, save, toFrame, type Opened } from './cut.ts';
+import type { Look } from './edit/adjust.ts';
+import { editPart, settingsOf, withCopied, type History } from './edit/part.ts';
 import { readExif, type Exif } from './exif.ts';
 import { freeCrop, type Saved } from './freecrop/layer.ts';
 import { chosen, dropped, folderOf, photosOf, type Found } from './files.ts';
@@ -192,6 +194,16 @@ function think(): Now {
 	return { list, subject, level, using, t, cards, mine: lost ? null : card, crops: card && !lost ? card.crops : pick ? [] : cropper.crops(), lost, adrift };
 }
 const rect = (): Box => now.crops[0]?.rect ?? [0, 0, 1, 1];
+/** The space on both sides of the subject, or of the marked point, in the crop on screen. `words` says why there is none. */
+function sides(): { left: number; right: number; from: number; to: number; y: number; box: Box } | { words: string } | null {
+	const r = rect(), t = now.t, box = now.subject?.box; if (!now.using || t.line) return null;
+	if (!box && now.using === 'middle') return { words: C.aheadNone };
+	if (box && !(shared(r, box) > 0)) return { words: C.aheadOut };
+	const b: Box = box ?? [t.x, t.y, t.x, t.y], [from, to] = [b[0], b[2]].map((v) => within(v, r[0], r[2])), w = r[2] - r[0];
+	return { left: (from - r[0]) / w, right: (r[2] - to) / w, from, to, y: (Math.max(b[1], r[1]) + Math.min(b[3], r[3])) / 2, box: b };
+}
+/** What the page writes under Left and Right. */
+function aheadWords(): string { const s = sides(); return !s || !faces ? '' : 'words' in s ? s.words : faces === 'left' ? C.ahead(s.left, s.right) : C.ahead(s.right, s.left); }
 const names = (m: Method[]) => m.map((x) => C.methods[x].name).join(', ');
 /** What a crop does to the subjects, in words. Empty when it keeps all of them whole and leaves out all it should. */
 function does(r: Box): string[] {
@@ -210,7 +222,7 @@ function placeNow(c: Crop) {
 const seated = (c: Crop) => { if (!hitsOf(c.spot).length) return spotName(c, c.spot as SpotId); const l = onLines(c, now.t, W(), H()); return l.length ? C.onLines(l.join(', ')) : C.noneOnLines; };
 const pixels = (r: Box) => { const [, , w, h] = pixelsOf(r, W(), H()); return C.px(w, h); };
 /** What a saved copy is made from. A message about one copy is shown only while the page still shows the same thing. */
-const key = () => [opening, turn, pick?.method, pick?.spot, shape, size, ...rect().map((v) => v.toFixed(4)), balanceKey(wb.settings())].join('|'), balanceKey = (b: BalanceSettings) => (b ? `${b.temperature}/${b.tint}` : '');
+const key = () => [opening, turn, pick?.method, pick?.spot, shape, size, ...rect().map((v) => v.toFixed(4)), coloursKey(wb.settings(), ed.settings())].join('|'), coloursKey = (b: BalanceSettings, l: Look | null) => (b ? `${b.temperature}/${b.tint}` : '') + (l ? `|${JSON.stringify(l)}` : '');
 
 // ---------- choosing ----------
 /** Picks a place. A method that lacks it in this shape starts from its usual one. */
@@ -222,6 +234,16 @@ function setShape(id: string) { shape = id; if (pick) choose(pick.method, pick.s
 function setOn(v: On) { on = v; if (pick) choose(pick.method); paint(); }
 function drop() { cropper.clear(); pick = null; only = false; paint(); }
 
+// ---------- white balance, light and colour together ----------
+/** Two parts change the colours of the photo, and one picture comes out of both. The part Light and colour works it out as soon as something is changed there; until then the white balance does. */
+const recoloured = () => !!wb.settings() || ed.on(), finished = () => (ed.on() ? ed.picture() : wb.picture()), exactNow = () => (ed.on() ? ed.exact() : wb.exact());
+/** What the photo shows: the picture of the choices, or the colours as shot while “Before” is on. */
+const onScreen = () => (ed.before() ? photo!.view : finished());
+/** One of the two waits for a press on the photo. */
+const asking = () => wb.asks() || ed.asks();
+/** The changes of colour in words, for the line under the photo and for the list. */
+const colourRow = (b: BalanceSettings, l: Look | null) => [wb.words.row(b), l && ed.words.page.row].filter(Boolean).join(', ');
+
 // ---------- the photo and the lines on it ----------
 const haloed = (d: string, cls: string) => [svg('path', { d, class: cls.includes('an-soft') ? 'an-halo an-soft' : 'an-halo' }), svg('path', { d, class: cls })];
 const boxPath = ([x0, y0, x1, y1]: Box) => `M${x0} ${y0}H${x1}V${y1}H${x0}Z`;
@@ -231,14 +253,14 @@ function guidePath(c: Crop, o: Box) {
 	return g.lines.map((l) => `M${X(l[0])} ${Y(l[1])}L${X(l[2])} ${Y(l[3])}`).join('') + (g.path.length ? 'M' + g.path.map((p) => `${X(p[0])} ${Y(p[1])}`).join('L') : '');
 }
 const lineShare = (l: number[]) => l[4] / Math.hypot(res!.w, res!.h);
-/** The green lines cover the colours, so they are hidden from the moment White balance is opened or asks for a place. Their switch tells the truth and brings them back; closing the part does too. */
-let bare = false;
+/** The green lines cover the colours, so they are hidden from the moment White balance is opened or asks for a place, or Light and colour is opened. Their switch tells the truth and brings them back; closing the part does too. */
+let bare = false; const partOpen = (x: 'wb' | 'ed') => $<HTMLDetailsElement>(`.an-${x}`).open;
 /** Over the tones the straight lines have a switch position of their own, off at first, because many short lines would hide the shapes. */
 let linesToo = false; const linesOn = () => (tones.on() ? linesToo : !bare && shown.has('lines'));
 function paintPhoto() {
 	const crops = now.crops, r: Box = crops.length && only ? rect() : [0, 0, 1, 1], w = W(), h = H(), cw = (r[2] - r[0]) * w, ch = (r[3] - r[1]) * h, out = $<HTMLCanvasElement>('.an-photo canvas'), k = Math.min(1, 1600 / Math.max(cw, ch)), box = $('.an-photo');
-	box.style.setProperty('--r', String(cw / ch)); box.classList.toggle('an-draw', !shut() || wb.asks()); box.classList.toggle('an-asks', wb.asks()); box.classList.toggle('an-toned', tones.on());
-	out.width = Math.round(cw * k); out.height = Math.round(ch * k); draw(out, wb.picture(), photo!.w, photo!.h, turn, r);
+	box.style.setProperty('--r', String(cw / ch)); box.classList.toggle('an-draw', !shut() || asking()); box.classList.toggle('an-asks', asking()); box.classList.toggle('an-toned', tones.on());
+	out.width = Math.round(cw * k); out.height = Math.round(ch * k); draw(out, onScreen(), photo!.w, photo!.h, turn, r);
 	const over1 = $<HTMLCanvasElement>('.an-map'), dark = veil(); over1.hidden = !dark; if (dark) { const fine = tones.picture() ? 1 : 2; over1.width = Math.round(cw * k / fine); over1.height = Math.round(ch * k / fine); draw(over1, dark, photo!.w, photo!.h, turn, r); }
 	const o = $<SVGSVGElement>('.an-photo svg'), kids: Node[] = [], last: Node[] = [], u = cw / (o.clientWidth || 800);       // `u`: one screen pixel in photo pixels
 	o.setAttribute('viewBox', `${r[0] * w} ${r[1] * h} ${cw} ${ch}`);
@@ -250,8 +272,8 @@ function paintPhoto() {
 		if (linesOn()) kids.push(...haloed(res.lines.filter((l) => lineShare(l) >= least).map(seg).join(''), crops.length ? 'an-lines an-soft' : 'an-lines'));
 		if (shown.has('horizon') && res.horizon) kids.push(...haloed(seg(res.horizon), 'an-horizon'));
 	}
-	if (!wb.asks()) for (const [d, cls] of vanish.paths(w, h)) kids.push(...haloed(d, cls));       // these give way as well, with the grid
-	kids.push(...extraLines(u)); if (seeking) last.push(...haloed(ringAt(onFrame(seeking.at), 9 * u), 'an-seek')); last.push(...greyPlaces(u));
+	if (!asking()) for (const [d, cls] of vanish.paths(w, h)) kids.push(...haloed(d, cls));       // these give way as well, with the grid
+	kids.push(...extraLines(u)); if (seeking) last.push(...haloed(ringAt(onFrame(seeking.at), 9 * u), 'an-seek')); last.push(...greyPlaces(u)); { const b = ed.mark(); if (b) last.push(...haloed(trace([[b[0], b[1]], [b[2], b[1]], [b[2], b[3]], [b[0], b[3]]], true), 'an-mark')); }
 	if (crops.length) {
 		if (!only && !cropper.open()) kids.push(...haloed(boxPath(frame), 'an-crop'));
 		if (guide && !now.mine && !cropper.open()) { const d = cropper.lines(frame); if (d) kids.push(...haloed(d, 'an-guide')); }
@@ -278,10 +300,11 @@ function paintPhoto() {
 	// a cross marks what the crops place: every subject, the middle of all of them, or the marked point
 	const T0 = now.t, marks: XY[] = !now.using || T0.line || (now.using !== 'point' && !looking && !shown.has('subject')) ? [] : T0.each ? T0.parts.map((p) => [p.x, p.y]) : [[T0.x, T0.y]];
 	for (const [x, y] of marks) { kids.push(...cross(x * w, y * h)); labels.push([x * w - 9 * u, y * h - 9 * u, x * w + 9 * u, y * h + 9 * u]); }
+	if (!asking() && !shut()) last.push(...aheadMarks(u));
 	kids.push(...faceLook.numbers(facesNow(), w, h, u, r, labels));       // over the lines of the crop, because the words name a face by its number
 	o.replaceChildren(...kids, ...last);
-	const toned = tones.caption(!!crops.length || !!turn, !!crops.length && !only, !!wb.settings()), rests = !!res?.lines.length && !stale && shown.has('lines') && !linesToo;
-	const cap = toned ? toned + (rests ? ` ${toneText(lang).resting(T.key.lines, C.layers)}` : '') : [wb.settings() ? C.balance.caption : crops.length || turn ? `${T.chosen}.` : [T.noChoice, T.marks(linesOn() && !!res?.lines.length, shown.has('subject') && !!counted(now.list).length)].filter(Boolean).join(' '), crops.length && !only && (dark ? T.cropFrame : T.cropKey), dark && T.veiled(D.names[isOn('depth') ? 'depth' : 'gaze']), bare && shown.has('lines') && !!res?.lines.length && C.balance.bare].filter(Boolean).join(' ');
+	const toned = tones.caption(!!crops.length || !!turn, !!crops.length && !only, recoloured()), rests = !!res?.lines.length && !stale && shown.has('lines') && !linesToo;
+	const cap = toned ? toned + (rests ? ` ${toneText(lang).resting(T.key.lines, C.layers)}` : '') : [ed.before() ? ed.words.said.before : ed.on() ? (wb.settings() ? ed.words.page.captionBoth : ed.words.page.caption) : wb.settings() ? C.balance.caption : crops.length || turn ? `${T.chosen}.` : [T.noChoice, T.marks(linesOn() && !!res?.lines.length, shown.has('subject') && !!counted(now.list).length)].filter(Boolean).join(' '), crops.length && !only && (dark ? T.cropFrame : T.cropKey), dark && T.veiled(D.names[isOn('depth') ? 'depth' : 'gaze']), bare && shown.has('lines') && !!res?.lines.length && (partOpen('wb') || !partOpen('ed') ? C.balance.bare : ed.words.page.bare)].filter(Boolean).join(' ');
 	$('.an-cap').textContent = cap; out.setAttribute('aria-label', cap);
 }
 /** The places the visitor pressed for the white balance, with their numbers when there are two, and the one the place sliders stand on. */
@@ -294,6 +317,20 @@ function greyPlaces(u: number): Node[] {
 	if (new1) { const [x, y] = onFrame(new1); kids.push(...haloed(`${ringAt([x, y], 10 * u)}M${x - 16 * u} ${y}h${32 * u}M${x} ${y - 16 * u}v${32 * u}`, 'an-mark')); }
 	return kids;
 }
+/** The space ahead of the subject and behind it: a line from the subject to each side of the crop, with its share of the width. */
+function aheadMarks(u: number): Node[] {
+	const m = faces && sides(); if (!m || 'words' in m) return [];
+	const w = W(), h = H(), r = rect(), y = m.y * h, kids: Node[] = [], laid: Box[] = [], s = 18 * u, k = 5 * u, top = r[1] * h, end = r[3] * h;
+	([['left', r[0] * w, m.from * w, m.left], ['right', m.to * w, r[2] * w, m.right]] as ['left' | 'right', number, number, number][]).forEach(([side, a, b, share]) => {
+		if (b - a > 3 * k) kids.push(...haloed(`M${a + k / 2} ${y}H${b - k / 2}M${a + k / 2} ${y - k}V${y + k}M${b - k / 2} ${y - k}V${y + k}`, 'an-mark'));
+		// a space too narrow for its words has them under the subject, or over it when there is no room below
+		const says = `${side === faces ? C.aheadTag : C.behindTag} ${Math.round(share * 100)}%`, wide = Math.min((says.length * 0.62 + 0.8) * s * 0.7, (r[2] - r[0]) * w), fits = b - a > wide + 2 * k, low = m.box[3] * h + 8 * u, high = m.box[1] * h - 27 * u - s;
+		const x = within((a + b) / 2 - wide / 2, r[0] * w, r[2] * w - wide), first = within(fits ? y - s - 7 * u : low + s <= end ? low : high >= top ? high : y - s / 2, top, end - s);
+		const other = laid.find((o) => o[0] < x + wide && x < o[2] && o[1] < first + s && first < o[3]), at = !other ? first : other[3] + 3 * u + s <= end ? other[3] + 3 * u : other[1] - 3 * u - s; laid.push([x, at, x + wide, at + s]);
+		kids.push(svg('rect', { x, y: at, width: wide, height: s, class: 'an-tag' }), svg('text', { x: x + wide / 2, y: at + s * 0.74, 'font-size': s * 0.7, 'text-anchor': 'middle', class: 'an-num' }, says));
+	});
+	return kids;
+}
 /** The photo takes no boxes while only the crop is on screen. */
 const shut = () => only && !!now.crops.length;
 /** What the photo shows of the boxes: the ones the crops follow, and the suggestions while the visitor is busy with the list. */
@@ -304,20 +341,20 @@ const corners = (b: Box): XY[] => [[b[0], b[1]], [b[2], b[1]], [b[0], b[3]], [b[
 
 /** The line under the photo: what is on screen, and the buttons that act on it. */
 function paintBar() {
-	const r = rect(), c = now.crops[0], other = wb.words.row(wb.settings()), shot = !c && !turn && !other, cam = liveCam.original(here?.file), byHand = cropper.open(), aside = cropper.news(); if (aside) note = { key: key(), words: aside };
+	const r = rect(), c = now.crops[0], other = colourRow(wb.settings(), ed.settings()), shot = !c && !turn && !other, cam = liveCam.original(here?.file), byHand = cropper.open(), aside = cropper.news(); if (aside) note = { key: key(), words: aside };
 	const title = c && !now.mine ? cropper.words.title : c ? `${names(now.mine!.methods)}, ${titled(shape)}` : turn ? C.whole : other ? lead(other) : T.asShot, more = [c && now.mine?.methods.length === 1 && seated(c), (c || turn) && C.kept((c?.kept ?? 1) * stays()), (c || turn) && other, pixels(r)].filter(Boolean).join(', ');
-	// on a phone the buttons of a changed photo stand above the sliders of White balance. Their place is kept free while that part is open, or the first move would push the slider away from the finger
-	const room = (label: string, of: string): Kid => (shot && !wb.asks() && $<HTMLDetailsElement>('.an-wb').open ? el('span', { class: 'an-chip an-room', 'aria-hidden': 'true', 'data-room': of }, label) : null);
+	// on a phone the buttons of a changed photo stand above the sliders of White balance and of Light and colour. Their place is kept free while that part is open, or the first move would push the slider away from the finger
+	const room = (label: string, of: string): Kid => (shot && !asking() && (partOpen('wb') || partOpen('ed')) ? el('span', { class: 'an-chip an-room', 'aria-hidden': 'true', 'data-room': of }, label) : null);
 	fill('.an-bar', el('p', {}, el('b', {}, `${title}${more ? ':' : ''}`), ` ${more} `, !!now.mine && el('a', { href: '#an-about', class: 'an-about', 'data-k': 'about' }, C.about)),
 		el('div', { class: 'an-chips' }, !shot && mine && el('button', { type: 'button', class: 'an-chip an-save', 'data-k': 'save', 'aria-disabled': String(saving || stale), onclick: keep }, saving ? C.saving : C.save),
-			mine && room(C.save, 'save'), room(C.clear, 'clear'), wb.asks() && act('wb-stop', C.balance.stop, () => wb.stop()),
+			mine && room(C.save, 'save'), room(C.clear, 'clear'), wb.asks() && act('wb-stop', C.balance.stop, () => wb.stop()), ed.asks() && act('ed-stop', ed.words.full.stop, () => ed.stop()),
 			byHand ? el('button', { type: 'button', class: 'an-chip an-save', 'data-k': 'byhand', onclick: () => cropper.done() }, cropper.words.done) : !!c && !now.mine && act('byhand', cropper.words.edit, startByHand),
 			cropper.aside() && act('handback', c && !now.mine ? cropper.words.other : cropper.words.back, () => { pick = null; only = false; cropper.back(); paint(); $('[data-k="byhand"]')?.focus({ preventScroll: true }); }),
 			cam && act('orig', cam.label, cam.save),
-			!shot && act('clear', C.clear, (e) => { cropper.clear(); pick = null; only = false; wb.drop(); if (turn) setTurn(0); else { shrinkIt(); paint(); } $('[data-k="c-shot"]')?.focus({ preventScroll: e.detail > 0 }); }),
+			!shot && act('clear', C.clear, (e) => { cropper.clear(); pick = null; only = false; wb.drop(); ed.drop(); if (turn) setTurn(0); else { shrinkIt(); paint(); } $('[data-k="c-shot"]')?.focus({ preventScroll: e.detail > 0 }); }),
 			!!c && !byHand && chip('only', C.only, only, () => { only = !only; paint(); }), !!c && !byHand && (!!now.mine || !!cropper.lines(r)) && chip('guide', C.guides, guide, () => { guide = !guide; paint(); })));
 	if (cam) $('.an-bar').append(el('p', { class: 'an-small' }, cam.words));
-	const said = [wb.prompt(), now.lost && C.missing(C.methods[pick!.method].name, now.lost), now.using && aim !== 'group' && now.using !== aim && (now.using !== 'middle' || (aim !== 'point' && !!now.mine)) && (aim !== 'line' && aim !== 'meet' && now.list.some((p) => !p.on && !p.out) ? C.insteadNone(thingOf(now.using)) : C.instead(aim === 'line' ? C.line : aim === 'meet' ? vanish.words.target : C.subject, thingOf(now.using))), note?.key === key() && note.words].filter(Boolean).join(' ');
+	const said = [wb.prompt(), ed.asks() && ed.words.full.asks, now.lost && C.missing(C.methods[pick!.method].name, now.lost), now.using && aim !== 'group' && now.using !== aim && (now.using !== 'middle' || (aim !== 'point' && !!now.mine)) && (aim !== 'line' && aim !== 'meet' && now.list.some((p) => !p.on && !p.out) ? C.insteadNone(thingOf(now.using)) : C.instead(aim === 'line' ? C.line : aim === 'meet' ? vanish.words.target : C.subject, thingOf(now.using))), note?.key === key() && note.words].filter(Boolean).join(' ');
 	const line = $('.an-note'); if (line.textContent !== said) line.textContent = said;
 }
 function paintKeys() {
@@ -336,7 +373,7 @@ function setTurn(v: number, wait = 0) {
 	if (!turn) res = first; else timer = window.setTimeout(() => ask({ id: ++job, turn }), wait);
 	shrinkIt(); paint();
 }
-function shrinkIt() { cropper.turned({ w: photo!.w, h: photo!.h, turn }); const k = Math.min(1, 700 / Math.max(W(), H())); small = canvas(W() * k, H() * k); draw(small, wb.picture(), photo!.w, photo!.h, turn); }
+function shrinkIt() { cropper.turned({ w: photo!.w, h: photo!.h, turn }); const k = Math.min(1, 700 / Math.max(W(), H())); small = canvas(W() * k, H() * k); draw(small, ed.on() ? ed.plainEdges() : wb.picture(), photo!.w, photo!.h, turn); }
 function paintTurn() {
 	const level = first?.leanFrom && Math.abs(first.lean) >= 0.5 ? first.lean : 0, e = isOn('lean') && known.lean?.known ? Math.round(known.lean.lean * 10) / 10 : 0, guess = Math.abs(e) >= 1 && Math.abs(e) <= 10 && Math.abs(e - level) >= 1 ? e : 0;       // one reading in ten is off by more than half a degree
 	fill('.an-turns', group(C.rotation, chip('t0', T.keepLean, !turn, () => setTurn(0)), !!level && chip('t1', C.rotateBy(-level, keptAfterTurn(photo!.w, photo!.h, level)), Math.abs(turn - level) < 0.05, () => setTurn(level)),
@@ -376,10 +413,10 @@ function make(b: Box, out: boolean) {
 	const p: Piece = { id: --lastOwn, out, on: true, n: freeOf(out) }; setBox(p, b); pieces.push(p); gone = null; take1(p); return p;
 }
 /** The photo takes one kind of press at a time: a crop made by hand, a place for the white balance, or the boxes and the marked point. Whatever begins ends the others. */
-function freePhoto() { cropper.done(); wb.stop(); }
+function freePhoto() { cropper.done(); wb.stop(); ed.stop(); }
 /** Begins the crop made by hand, from the crop of the picked method if there is one. */
 function startByHand() {
-	wb.stop(); seeking = null; const was = pick, from = now.mine && was ? now.mine.crops[now.mine.methods.indexOf(was.method)] : null; held = drag = null; only = false; pick = null; $('.an-more').scrollTop = 0;
+	wb.stop(); ed.stop(); seeking = null; const was = pick, from = now.mine && was ? now.mine.crops[now.mine.methods.indexOf(was.method)] : null; held = drag = null; only = false; pick = null; $('.an-more').scrollTop = 0;
 	// closed without a change, the method's crop comes back, as long as it is still the same
 	cropper.start({ w: photo!.w, h: photo!.h, turn }, from, shape, () => { pick = was; const m = think().mine; if (from && m?.crops[m.methods.indexOf(was!.method)]?.rect.every((v, i) => v === from.rect[i])) return true; pick = null; return false; });
 }
@@ -451,8 +488,8 @@ const apart = (p: XY, q: XY) => { const b = sheet.getBoundingClientRect(); retur
 addEventListener('pointerdown', (e) => { onPhoto = sheet.contains(e.target as Node); }, true); addEventListener('focusin', () => { onPhoto = false; });
 sheet.addEventListener('pointerdown', (e) => {
 	if (e.isPrimary) drag = null;       // the end of an earlier press can get lost, and must not block the next one
-	if (!photo || !res || !now || e.button || drag || (shut() && !wb.asks()) || wb.justRead()) return;
-	const p = place(e), touch = e.pointerType === 'touch' || wb.asks(), h = heldNow(), inside = !!h && holds(h.box, p);
+	if (!photo || !res || !now || e.button || drag || (shut() && !asking()) || wb.justRead() || ed.justRead()) return;
+	const p = place(e), touch = e.pointerType === 'touch' || asking(), h = heldNow(), inside = !!h && holds(h.box, p);
 	// inside a small box the corners give way to its middle, so it can still be moved
 	const corner = h && corners(h.box).map((c, i) => ({ i, c, d: apart(p, c) })).filter((k) => k.d <= (touch ? 24 : 10) && (!inside || (Math.abs(p[0] - k.c[0]) <= (h.box[2] - h.box[0]) / 4 && Math.abs(p[1] - k.c[1]) <= (h.box[3] - h.box[1]) / 4))).sort((x, y) => x.d - y.d)[0];
 	// a finger moves only the box in hand, so the page still scrolls from every other place on the photo
@@ -486,7 +523,7 @@ function pull() {
 }
 /** A press without a drag: marks the point the visitor is asked for, takes the next box under the pointer in hand, adds a suggestion, or puts the box in hand down. With the press tool on, every press asks what stands there, also inside a box. */
 function press(p: XY, fresh: boolean) {
-	if (wb.asks()) { wb.press(fromFrame(p, photo!.w, photo!.h, turn)); return; }
+	if (asking()) { (ed.asks() ? ed : wb).press(fromFrame(p, photo!.w, photo!.h, turn)); return; }
 	if (aim === 'point') mark = fromFrame(p, photo!.w, photo!.h, turn);
 	else if (pressable()) return seek(p);
 	else if (!fresh) { const all = under(p), on1 = all.filter((x) => x.on), next = on1[(on1.findIndex((x) => x.id === held) + 1) % on1.length] ?? all[0]; if (next) take1(pieceOf(next.id)!); else held = null; }
@@ -502,7 +539,7 @@ const letGo = (e: PointerEvent, done: boolean) => {
 addEventListener('pointerup', (e) => letGo(e, true)); addEventListener('pointercancel', (e) => letGo(e, false));
 // on the document, because the drawing itself cannot hold the keyboard focus
 addEventListener('keydown', (e) => {
-	if (e.key === 'Escape' && now && (wb.asks() || cropper.open())) { freePhoto(); return; }
+	if (e.key === 'Escape' && now && (asking() || cropper.open())) { freePhoto(); return; }
 	if (held === null || drag || !now || e.ctrlKey || e.metaKey || e.altKey) return;
 	if (e.key === 'Escape') { const id = held; held = null; paintThen(`w-${id}`, 'new'); } else if ((e.key === 'Delete' || e.key === 'Backspace') && heldNow() && (onPhoto || who.contains(e.target as Node)) && !(e.target as Element).closest('input, textarea, select')) { e.preventDefault(); remove(held); }
 });
@@ -527,7 +564,7 @@ function paintCards() {
 	fill('.an-shapes', cropper.open() ? el('p', { class: 'an-small' }, cropper.words.shapesWait) : group(C.shape, ...SHAPES.map((s) => chip(`s-${s.id}`, lead(shapeName(s.id)), shape === s.id, () => setShape(s.id)))));
 	const middle = now.using === 'middle' && aim !== 'point';
 	fill('.an-hint', middle ? el('p', { class: 'an-small' }, C.needs) : !now.using && el('p', { class: 'an-small' }, C.pointOut), middle && el('div', { class: 'an-chips' }, act('h-box', C.addSubject, (e) => { add(false); who.querySelector<HTMLElement>(`[data-k="w-${held}"]`)?.focus({ preventScroll: e.detail > 0 }); show('.an-photo'); }), act('h-point', C.markPoint, (e) => { freePhoto(); aim = 'point'; paint(); $('[data-k="a-point"]').focus({ preventScroll: e.detail > 0 }); show('.an-photo'); })));
-	fill('.an-cards', card('c-shot', turn ? C.whole : wb.settings() ? C.balance.whole : T.asShot, [], null, !now.crops.length, drop), ...now.cards.map((e) => {
+	fill('.an-cards', card('c-shot', turn ? C.whole : ed.on() ? ed.words.page.whole : wb.settings() ? C.balance.whole : T.asShot, [], null, !now.crops.length, drop), ...now.cards.map((e) => {
 		return card(`c-${e.methods[0]}`, names(e.methods), e.crops, e.why && (e.why === 'noTarget' ? C.noTarget : C.why[e.why]), e === now.mine, (ev) => { const m = e.methods[0]; if (e === now.mine) drop(); else { cropper.clear(); pick = { method: m, spot: e.crops[0].spot, early: stale }; $('.an-more').scrollTop = 0; paint(); }
 			// the pressed card may have joined another one that now shows the same crop; a key press also brings it into view
 			if (document.activeElement === document.body) $(`[data-k="c-${now.cards.find((c) => c.methods.includes(m))!.methods[0]}"]`)?.focus({ preventScroll: ev.detail > 0 });
@@ -542,7 +579,7 @@ function paintBuild() {
 	points.forEach((s, i) => { s.box.hidden = aim !== 'point'; s.set(Math.round((mark?.[i] ?? 0.5) * 100), whole(mark?.[i] ?? 0.5)); });
 	fill('.an-on', group(C.on, chip('on-cross', C.cross, on === 'cross', () => setOn('cross')), chip('on-line', C.single, on === 'line', () => setOn('line'))), el('p', { class: 'an-small' }, C.onHint));
 	scale.set(Math.round(size * 100), whole(size));
-	fill('.an-faces', !!now.using && !now.t.line && group(C.faces, ...([[null, C.noFace], ['left', C.faceLeft], ['right', C.faceRight]] as ['left' | 'right' | null, string][]).map(([f, name]) => chip(`f-${f}`, name, faces === f, () => { faces = f; paint(); }))), !!now.using && !now.t.line && el('p', { class: 'an-small' }, C.aheadFound));
+	fill('.an-faces', !!now.using && !now.t.line && group(C.faces, ...([[null, C.noFace], ['left', C.faceLeft], ['right', C.faceRight]] as ['left' | 'right' | null, string][]).map(([f, name]) => chip(`f-${f}`, name, faces === f, () => { faces = f; paint(); if (f) tell(aheadWords()); }))), !!now.using && !now.t.line && el('p', { class: aheadWords() ? 'an-ahead' : 'an-small' }, aheadWords() || C.aheadHow), !!now.using && !now.t.line && el('p', { class: 'an-small' }, C.aheadFound));
 }
 
 /** Everything about the crop the visitor picked: each method on the card, its places, and the same method in the other shapes. */
@@ -563,12 +600,10 @@ function paintPick() {
 		const d = does(r), e = effect(r, t); if (d.length) kids.push(el('p', {}, d.map((x) => `${lead(x)}.`).join(' ')));
 		if (now.subject && !e.cut.length && !e.gone.length) kids.push(el('p', {}, C.size(now.subject.share, within(now.subject.share / now.crops[0].kept), now.subject.parts > 1)));
 	}
-	if (faces && now.using && !t.line && (!now.subject || shared(r, now.subject.box) > 0)) {
-		const [a, b] = [now.subject?.box[0] ?? t.x, now.subject?.box[2] ?? t.x].map((v) => within((v - r[0]) / (r[2] - r[0]))), left = a, right = 1 - b;
-		kids.push(el('p', {}, faces === 'left' ? C.ahead(left, right) : C.ahead(right, left)));
-	}
+	{ const s = faces && sides(); if (s && !('words' in s)) kids.push(el('p', {}, aheadWords())); }
+
 	if (cropper.rect() && !now.mine) { const d = does(r); if (d.length) kids.push(el('p', {}, d.map((x) => `${lead(x)}.`).join(' '))); }
-	if (now.crops.length || turn || wb.settings()) kids.push(el('p', { class: 'an-small' }, mine ? C.saveNote(!!wb.settings()) : C.siteNote));
+	if (now.crops.length || turn || recoloured()) kids.push(el('p', { class: 'an-small' }, mine ? C.saveNote(recoloured()) + (ed.on() ? ` ${ed.words.page.save}` : '') : C.siteNote));
 	if (now.mine && pick) {
 		const m = pick.method, spot = pick.spot;
 		kids.push(el('h3', { class: 'an-each' }, C.shapes(C.methods[m].name)), el('div', { class: 'an-minis' }, ...SHAPES.map((s) => {
@@ -579,12 +614,12 @@ function paintPick() {
 	fill('.an-pick', ...kids);
 }
 /** The end of a saved copy's name: its method and shape, and what else was changed. */
-const tagOf = () => [!now.mine && cropper.rect() && cropper.tag(), now.mine && `${now.mine.methods.join('-')}-${shape.replace(':', 'x')}`, turn && 'rotated', wb.words.fileTag(wb.settings())].filter(Boolean).join('-');
+const tagOf = () => [!now.mine && cropper.rect() && cropper.tag(), now.mine && `${now.mine.methods.join('-')}-${shape.replace(':', 'x')}`, turn && 'rotated', wb.words.fileTag(wb.settings())].filter(Boolean).join('-'), tagged = (tag: string, l: Look | null) => [tag, l && ed.words.page.fileTag].filter(Boolean).join('-');
 async function keep() {
 	if (!photo || saving || stale) return;
 	catchUp(); const r = rect(), p = photo, was = key(), s = here, cut = copy(s?.cut ?? null); saving = true; paintBar(); let words = C.saveFailed;
 	try {
-		const f = await save(p, turn, r, tagOf(), wb.settings()); give(f.blob, f.name); if (s) s.got = cut;
+		const f = await save(p, turn, r, tagged(tagOf(), ed.settings()), wb.settings(), ed.settings()); give(f.blob, f.name); if (s) s.got = cut;
 		words = C.saved(f.w, f.h) + (f.smaller ? ` ${C.smaller}` : '');
 	} catch { /* the words already say so */ }
 	saving = false; note = { key: was, words }; if (res) paintBar(); if (words === C.saveFailed) seeNote();
@@ -593,22 +628,22 @@ async function keep() {
 // ---------- the photo as shot beside the choice, the readings, the two lists ----------
 let pairOf = '';
 function paintPair() {
-	const box = $('.an-pair'), k = key(); box.hidden = !now.crops.length && !turn && !wb.settings(); if (box.hidden) { pairOf = ''; return; } if (k === pairOf) return; pairOf = k;
+	const box = $('.an-pair'), k = key(); box.hidden = !now.crops.length && !turn && !recoloured(); if (box.hidden) { pairOf = ''; return; } if (k === pairOf) return; pairOf = k;
 	const one = (cap: string, from: HTMLCanvasElement, tn: number, r: Box) => {
 		const f = frameOf(photo!.w, photo!.h, tn), w = (r[2] - r[0]) * f.w, h = (r[3] - r[1]) * f.h, k = 900 / Math.max(w, h), out = canvas(w * k, h * k);
 		draw(out, from, photo!.w, photo!.h, tn, r); out.setAttribute('role', 'img'); out.setAttribute('aria-label', cap);
 		return el('figure', {}, out, el('figcaption', {}, cap));
 	};
-	box.replaceChildren(one(T.asShot, photo!.view, 0, [0, 0, 1, 1]), one(wb.settings() ? C.balance.caption.slice(0, -1) : T.chosen, wb.picture(), turn, rect()));
+	box.replaceChildren(one(T.asShot, photo!.view, 0, [0, 0, 1, 1]), one(ed.on() ? (wb.settings() ? ed.words.page.captionBoth : ed.words.page.caption).slice(0, -1) : wb.settings() ? C.balance.caption.slice(0, -1) : T.chosen, finished(), turn, rect()));
 }
 /** The photo as shot, with the subject the visitor has settled on. */
 const shot = () => { const f = first!; return { w: photo!.w, h: photo!.h, lean: f.lean, leanFrom: f.leanFrom, horizonY: f.horizonY, tone: f.tone, subject: together(counted(areas(f, 0))) }; };
 function paintLists() {
 	const base = advise(shot(), exif, turn, nearEdge(now.list)), more = now.crops.length ? aboutCrop(rect(), W() / photo!.w, H() / photo!.h) : { post: [], shoot: [] }, list = (a: Advice[]) => (a.length ? el('ul', {}, ...a.map((x) => el('li', {}, say(lang, x)))) : el('p', {}, T.nothing));
-	fill('.an-lists', el('section', { id: 'an-edit' }, el('h2', {}, T.post), !!wb.settings() && el('p', { class: 'an-small' }, C.balance.notes), list([...base.post, ...more.post])), el('section', { id: 'an-next' }, el('h2', {}, T.shoot), list([...base.shoot, ...more.shoot])));
+	fill('.an-lists', el('section', { id: 'an-edit' }, el('h2', {}, T.post), recoloured() && el('p', { class: 'an-small' }, ed.on() ? ed.words.page.notes : C.balance.notes), list([...base.post, ...more.post])), el('section', { id: 'an-next' }, el('h2', {}, T.shoot), list([...base.shoot, ...more.shoot])));
 }
 function paintFound() {
-	const r = res!, s = now.subject, R = C.rows, other = wb.settings(), again = wb.tone(), cam = C.camera(exif.shutter, exif.iso, exif.focal), n = r.lines.length;
+	const r = res!, s = now.subject, R = C.rows, other = recoloured(), again = ed.on() ? ed.tone() : wb.tone(), cam = C.camera(exif.shutter, exif.iso, exif.focal), n = r.lines.length;
 	const light = (o: Result['tone']): [string, string][] => [[R.light, C.of100(o.mean)], [R.tones, C.range(o.p5, o.p95)], [R.white, C.share(o.blown)], [R.black, C.share(o.crushed)], [R.colour, C.colourOf(o.saturation)], [R.grey, C.tint(o.castA, o.castB)]];
 	const table = (list: [string, string][]) => el('dl', {}, ...list.map(([a, b]) => el('div', {}, el('dt', {}, a), el('dd', {}, b))));
 	const rows: [string, string][] = [
@@ -619,22 +654,22 @@ function paintFound() {
 		...(cam ? [[R.camera, cam] as [string, string]] : []),
 		...(Object.keys(EXTRAS) as Extra[]).filter((x) => x !== 'press' && isOn(x) && known[x]).map((x) => [D.names[x], saysOf(x)] as [string, string]),
 	];
-	// with another white balance, light and colour are measured a second time, and both results say what they belong to
-	fill('.an-found', el('h2', { id: 'an-measured' }, T.found), table(rows), ...(other ? [el('h3', {}, wb.words.numbers.first.visitor), table(light(first!.tone)), el('h3', {}, wb.words.numbers.chosen), again ? table(light(again)) : el('p', { class: 'an-small' }, C.balance.working), el('p', { class: 'an-small' }, wb.words.numbers.rest)] : []));
+	// with another white balance or other settings, light and colour are measured a second time, and both results say what they belong to
+	fill('.an-found', el('h2', { id: 'an-measured' }, T.found), table(rows), ...(other ? [el('h3', {}, wb.words.numbers.first.visitor), table(light(first!.tone)), el('h3', {}, ed.on() ? ed.words.page.numbers : wb.words.numbers.chosen), again ? table(light(again)) : el('p', { class: 'an-small' }, C.balance.working), el('p', { class: 'an-small' }, ed.on() ? ed.words.page.rest : wb.words.numbers.rest)] : []));
 }
 /** Draws the whole page again from the choices. Sliders are only set, never replaced. */
-function paint() { if (!photo || !res || !first) return; now = think(); if (moved) { moved = false; note = { key: key(), words: C.movedPlace(C.methods[pick!.method].name) }; } tones.frame(turn, rect(), !!now.crops.length); paintTurn(); paintWho(); paintPhoto(); paintBar(); paintKeys(); paintCards(); paintBuild(); paintPick(); paintPair(); paintLists(); paintFound(); paintMore(); vanish.paint(); noteCut(); balanceSeen = balanceKey(wb.settings()); }
+function paint() { if (!photo || !res || !first) return; now = think(); if (moved) { moved = false; note = { key: key(), words: C.movedPlace(C.methods[pick!.method].name) }; } tones.frame(turn, rect(), !!now.crops.length); ed.frame(turn, rect()); paintTurn(); paintWho(); paintPhoto(); paintBar(); paintKeys(); paintCards(); paintBuild(); paintPick(); paintPair(); paintLists(); paintFound(); paintMore(); vanish.paint(); noteCut(); seen = seenNow(); }
 
 // while the crop moves, the line under the photo and the entry in the list follow; the rest waits until it has come to rest
 const cropper = freeCrop($('.an-photo'), lang, (live) => { if (!photo || !res || !first) return; if (live) { now.crops = cropper.crops(); paintBar(); noteCut(); faceLook.follow(facesNow()); } else paint(); }, () => $<HTMLElement>('[data-k="byhand"]'));
 $('.an-free').append(cropper.panel);
 // the tones and the pictures of the readings share one place over the photo, so each switches the others off and the page says so
-const tones = toneView($('.an-tone'), lang, () => { wb.stop(); const on = (['gaze', 'depth'] as Extra[]).filter(isOn); on.forEach(toggleExtra); if (on.length) note = { key: key(), words: toneText(lang).instead(on.map((x) => D.names[x]).join(', ')), tones: true }; else if (note?.tones) note = null; }, (switched) => { if (!photo || !res || !first) return; paintPhoto(); if (switched) { paintBar(); paintKeys(); } });
-/** A white balance does not show in the tones. So when the visitor changes it, the photo takes its own colours back, and the line under it says so for as long as a slider moves. */
-let balanceSeen = '';
-function showBalance() { const k = balanceKey(wb.settings()), words = toneText(lang).toBalance; if (k && k !== balanceSeen && tones.off()) note = { key: key(), words, tones: true }; else if (note?.words === words) note.key = key(); balanceSeen = k; }
+const tones = toneView($('.an-tone'), lang, () => { wb.stop(); ed.stop(); const on = (['gaze', 'depth'] as Extra[]).filter(isOn); on.forEach(toggleExtra); if (on.length) note = { key: key(), words: toneText(lang).instead(on.map((x) => D.names[x]).join(', ')), tones: true }; else if (note?.tones) note = null; }, (switched) => { if (!photo || !res || !first) return; paintPhoto(); if (switched) { paintBar(); paintKeys(); } });
+/** Changed colours do not show in the tones. So when the visitor changes them, the photo takes its own colours back, and the line under it says so for as long as a slider moves. */
+const seenNow = () => [coloursKey(wb.settings(), null), coloursKey(null, ed.settings())]; let seen = ['', ''];
+function showColours() { const k = seenNow(), light = k[1] !== seen[1], new1 = k.some((v, i) => v && v !== seen[i]), both = [toneText(lang).toBalance, ed.words.page.tonesOff]; if (new1 && tones.off()) note = { key: key(), words: both[light ? 1 : 0], tones: true }; else if (note && both.includes(note.words)) note.key = key(); seen = k; }
 // the handle rests while something else has the photo: the crop alone on the screen, or a crop that is being made by hand
-const vanish = vanishView($('.an-photo'), $('.an-vanish'), lang, () => photo && res && first && { w: photo.w, h: photo.h, turn, lines: stale ? null : res.lines, lw: res.w, lh: res.h, free: !shut() && !wb.asks() && !cropper.open() }, () => { if (aim === 'meet' && !vanish.point()) aim = 'subject'; paint(); }, () => { freePhoto(); only = false; });
+const vanish = vanishView($('.an-photo'), $('.an-vanish'), lang, () => photo && res && first && { w: photo.w, h: photo.h, turn, lines: stale ? null : res.lines, lw: res.w, lh: res.h, free: !shut() && !asking() && !cropper.open() }, () => { if (aim === 'meet' && !vanish.point()) aim = 'subject'; paint(); }, () => { freePhoto(); only = false; });
 const gridList = gridPanel($('.an-grids'), lang, () => { camLines = false; paintPhoto(); });
 const hand = slider('.an-turn', 'turn', C.byHand, [-10, 10, 0.1], (v) => setTurn(-v, 260));
 const boxes = ([[C.boxX, 0], [C.boxY, 1], [C.boxW, 2], [C.boxH, 3]] as [string, number][]).map(([name, i]) => slider('.an-who-box > div', `b${i}`, name, i < 2 ? [0, 100, 1] : [2, 100, 1], (v) => resize(i, v)));
@@ -645,12 +680,29 @@ const short = slider('.an-short', 'least', C.least, [1.5, 50, 0.5], (v) => { lea
 // ---------- white balance ----------
 /** On a phone the photo and its buttons stand above White balance. When they grow or shrink because of something done there, the page scrolls along, so nothing moves away from the finger. */
 function steady(run: () => void) { const title = $('.an-wb > summary'), y = title.getBoundingClientRect().top; run(); if (y < innerHeight) scrollBy(0, title.getBoundingClientRect().top - y); }       // a title below the screen has nothing on the screen to hold still
+/** While a slider moves only the photo and the line under it follow. The rest of the page comes when the picture is worked out. */
+const redrawn = () => { if (photo && res && now) steady(() => { showColours(); paintPhoto(); paintBar(); }); }, renewed = () => { if (photo) steady(() => { if (res && now) showColours(); pairOf = ''; shrinkIt(); paint(); }); };
 /** This part has a file of its own. The page gives it the photo and hands it the presses it asks for. Everything that draws, saves or describes the photo asks it for the picture and the settings. */
 const wb = balancePart($<HTMLDetailsElement>('.an-wb'), lang, { el, fill, slider, tell }, {
-	draw() { if (photo && res && now) steady(() => { showBalance(); paintPhoto(); paintBar(); }); },
-	changed() { if (photo) steady(() => { if (res && now) showBalance(); pairOf = ''; shrinkIt(); paint(); }); },
-	asks() { held = drag = null; if (wb.asks()) { cropper.done(); seeking = null; steady(() => { note = tones.off() ? { key: key(), words: toneText(lang).toPress, tones: true } : null; bare = true; paint(); }); show('.an-photo'); } else { if (note?.tones) note = null; steady(paint); } },
-	opened(open) { bare = open; if (photo && res && now) steady(() => { paintPhoto(); paintBar(); paintKeys(); }); },
+	draw() { ed.balanced(200); redrawn(); }, changed() { ed.balanced(0); renewed(); }, mixed: () => ed.on(),
+	asks() { held = drag = null; if (wb.asks()) { ed.stop(); cropper.done(); seeking = null; steady(() => { note = tones.off() ? { key: key(), words: toneText(lang).toPress, tones: true } : null; bare = true; paint(); }); show('.an-photo'); } else { if (note?.tones) note = null; steady(paint); } },
+	opened(open) { bare = open || partOpen('ed'); if (photo && res && now) steady(() => { paintPhoto(); paintBar(); paintKeys(); }); },
+});
+// ---------- light and colour ----------
+/** The second part that changes the colours. It asks the white balance for its settings and puts both into one calculation. */
+const ed = editPart($<HTMLDetailsElement>('.an-ed'), lang, { el, fill, slider, tell }, {
+	draw: redrawn, changed: renewed, swap: () => wb.again(), balance: () => wb.settings(),
+	asks() { held = drag = null; if (ed.asks()) { wb.stop(); cropper.done(); seeking = null; steady(paint); show('.an-photo'); } else steady(paint); },
+	opened(open) { bare = open || partOpen('wb'); if (photo && res && now) steady(() => { paintPhoto(); paintBar(); paintKeys(); }); },
+	centre() { if (!photo || !res || !first || !now) return null; const b = now.subject?.box; return b ? fromFrame([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], photo.w, photo.h, turn) : [0.5, 0.5]; },
+	others: () => (here && many() ? shots.filter((s) => s !== here && !s.bad).map((s) => ({ key: s.key, name: s.name, has: !!settingsOf(s.light) })) : []),
+	copy(keys1, set) {
+		for (const s of shots) if (s !== here && keys1.includes(s.key)) {
+			s.light = withCopied(s.light, set); const look = settingsOf(s.light); s.cut = s.cut || look ? { ...(s.cut ?? { turn: 0, rect: [0, 0, 1, 1], balance: null, tag: '', words: '' }), look } : null;
+			s.shown = ''; peeper.unobserve(s.row); peeper.observe(s.row);       // its small picture is made again when its row is in view
+		}
+		markRows(); paintGet();
+	},
 });
 
 // ---------- looking closer ----------
@@ -817,7 +869,7 @@ $('.an-closer').addEventListener('toggle', () => { if (photo && res && now) pain
 /** The picture a reading lays over the photo: darker where eyes go less, or darker with every step into the distance. Kept with the reading, so it is made once. */
 const veils = new WeakMap<object, HTMLCanvasElement>();
 function veil(): HTMLCanvasElement | null {
-	if (wb.asks()) return null;       // while something grey is looked for, the photo shows its own colours
+	if (asking()) return null;       // while a place is looked for, the photo shows its own colours
 	const t = tones.picture(); if (t) return t;
 	const g = isOn('gaze') ? known.gaze : null, d = isOn('depth') && !known.depth?.flat ? known.depth : null, from = g ?? d; if (!from) return null;
 	let c = veils.get(from);
@@ -844,22 +896,22 @@ function extraLines(u: number): Node[] {
 // ---------- several photos ----------
 /** What the visitor chose for one photo. It is put away when they go to another one and comes back with it. */
 type Choice = { turn: number; pieces: Piece[]; aim: Aim; mark: XY | null; faces: 'left' | 'right' | null; shape: string; on: On; size: number; pick: Pick1 | null; balance: Balance; tones: ToneState; hand: Saved | null; meet: VanishSaved | null };
-/** What a saved copy of a photo would be right now; without a crop, a turn or another white balance there is none. */
-interface Cut { turn: number; rect: Box; balance: BalanceSettings; tag: string; words: string }
-/** One photo of the list. Only the file, a small picture and the choices are kept; the photo itself is opened when the visitor goes to it. `got` is the copy that was downloaded last. */
-interface Shot { key: number; file: File; name: string; path: string; w: number; h: number; known: Known; mask: Uint8Array | null; first: Result | null; choice: Choice | null; cut: Cut | null; got: string; was: string; bad: string; art: HTMLCanvasElement; row: HTMLElement; shown: string }
+/** What a saved copy of a photo would be right now; without a crop, a turn, another white balance or other light and colour there is none. `tag` and `words` leave light and colour out, because those can also be copied here from another photo. */
+interface Cut { turn: number; rect: Box; balance: BalanceSettings; look: Look | null; tag: string; words: string }
+/** One photo of the list. Only the file, a small picture and the choices are kept; the photo itself is opened when the visitor goes to it. `got` is the copy that was downloaded last. `light` holds the steps of Light and colour, which a photo can get from another one before it was ever opened. */
+interface Shot { key: number; file: File; name: string; path: string; w: number; h: number; known: Known; mask: Uint8Array | null; first: Result | null; choice: Choice | null; light: History | null; cut: Cut | null; got: string; was: string; bad: string; art: HTMLCanvasElement; row: HTMLElement; shown: string }
 let shots: Shot[] = [], here: Shot | null = null, going: Shot | null = null, also = false, packing = '', halt = false, told = '', toldBad = 0;       // `toldBad`: the line under the list says why a photo did not open, and stays there for this many photos that do
-const L = C.list, many = () => shots.length > 1, copy = (c: Cut | null) => (c ? `${c.turn}|${c.rect.map((v) => v.toFixed(4))}|${balanceKey(c.balance)}` : '');
+const L = C.list, many = () => shots.length > 1, copy = (c: Cut | null) => (c ? `${c.turn}|${c.rect.map((v) => v.toFixed(4))}|${coloursKey(c.balance, c.look)}` : ''), didOf = (s: Shot) => [s.cut?.words, s.cut?.look && ed.words.page.row].filter(Boolean).join(', ');
 
 const leftOut = new Set<string>();       // the other files that came along, counted once each
 function putAway() {
 	if (!here || !res || !first) return;
-	catchUp(); here.first = first; here.mask = maskNow; here.choice = { turn, pieces, aim, mark, faces, shape, on, size, pick, balance: wb.state(), tones: tones.state(), hand: cropper.state(), meet: vanish.state() };
-	if (stale && JSON.stringify(here.choice) !== here.was) noteCut(true);       // left before the turned photo was measured: what was on the screen counts, unless nothing was changed since the last time
+	catchUp(); here.first = first; here.mask = maskNow; here.choice = { turn, pieces, aim, mark, faces, shape, on, size, pick, balance: wb.state(), tones: tones.state(), hand: cropper.state(), meet: vanish.state() }; here.light = ed.state();
+	if (stale && JSON.stringify([here.choice, here.light]) !== here.was) noteCut(true);       // left before the turned photo was measured: what was on the screen counts, unless nothing was changed since the last time
 }
 /** The choices of a photo the visitor comes back to. Its readings are known, so only a turned one is measured again. */
 function bringBack(s: Shot) {
-	const c = s.choice!; s.was = JSON.stringify(c); res = first = s.first; maskNow = s.mask; startAll(); ({ turn, pieces, aim, mark, faces, shape, on, size, pick } = c); vanish.put(c.meet); cropper.put({ w: photo!.w, h: photo!.h, turn }, c.hand); joinFinds(); if (turn) shrinkIt(); settle(!!turn); if (turn) setTurn(turn);
+	const c = s.choice!; s.was = JSON.stringify([c, s.light]); res = first = s.first; maskNow = s.mask; startAll(); ({ turn, pieces, aim, mark, faces, shape, on, size, pick } = c); vanish.put(c.meet); cropper.put({ w: photo!.w, h: photo!.h, turn }, c.hand); joinFinds(); if (turn) shrinkIt(); settle(!!turn); if (turn) setTurn(turn);
 }
 /** Adds photos to the list and goes to the first new one that opens. */
 async function addShots(found: Found[]) {
@@ -868,7 +920,7 @@ async function addShots(found: Found[]) {
 	for (const { file, path } of photos) {
 		const old = shots.find((s) => (s.path === path || (s.name === file.name && (!folderOf(s.path) || !folderOf(path)))) && s.file.size === file.size && s.file.lastModified === file.lastModified);
 		if (old) { fresh.push(old); continue; }
-		const s = { key: ++keys, file, name: file.name, path, w: 0, h: 0, known: {}, mask: null, first: null, choice: null, cut: null, got: '', was: '', bad: '', art: canvas(1, 1), shown: '' } as unknown as Shot;
+		const s = { key: ++keys, file, name: file.name, path, w: 0, h: 0, known: {}, mask: null, first: null, choice: null, light: null, cut: null, got: '', was: '', bad: '', art: canvas(1, 1), shown: '' } as unknown as Shot;
 		s.row = el('li', {}, el('button', { type: 'button', class: 'an-film', onclick: () => { trying++; void goTo(s); } }, el('span', { class: 'an-art' }, s.art), el('b', { title: path }, el('span', {}, s.name.slice(0, -10)), s.name.slice(-10)), el('span', { class: 'an-did' }))); shots.push(s); fresh.push(s);
 	}
 	for (const o of others) leftOut.add(o); paintList();
@@ -897,13 +949,13 @@ function paintList() {
 }
 const prev = el('button', { type: 'button', class: 'an-chip', 'data-k': 'prev', 'aria-label': L.prev, onclick: () => void step(-1) }, '‹') as HTMLButtonElement, next = el('button', { type: 'button', class: 'an-chip', 'data-k': 'next', 'aria-label': L.next, onclick: () => void step(1) }, '›') as HTMLButtonElement, nth1 = el('span'); $('.an-step').append(prev, nth1, next);
 /** The comparison is there as soon as two photos can be compared. It takes over the list every time, so a photo that cannot be opened leaves it at once. */
-function offerCompare() { comparison.list(); $('.an-compare').hidden = $('.an-to-compare').hidden = shots.filter((s) => !s.bad).length < 2; }
+function offerCompare() { ed.listed(); comparison.list(); $('.an-compare').hidden = $('.an-to-compare').hidden = shots.filter((s) => !s.bad).length < 2; }
 /** Which photo is open, and what was chosen for each. Only the open one can be reached with Tab; the arrow keys go to the others. */
 function markRows() {
 	offerCompare(); if (!many()) return;
 	const now1 = going ?? here;
 	for (const s of shots) {
-		const b = s.row.querySelector('.an-film')!, words = s.bad || s.cut?.words || L.asShot, did = b.querySelector('.an-did')!; b.classList.toggle('an-cut', !!s.cut); b.classList.toggle('an-bad', !!s.bad);
+		const b = s.row.querySelector('.an-film')!, words = s.bad || didOf(s) || L.asShot, did = b.querySelector('.an-did')!; b.classList.toggle('an-cut', !!s.cut); b.classList.toggle('an-bad', !!s.bad);
 		if (did.textContent !== words) did.textContent = words;
 		b.setAttribute('aria-label', `${s.name}, ${words}`);       // the name stands in two pieces on the button, so that its end is never cut off
 		if (s === now1) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
@@ -918,13 +970,13 @@ function markRows() {
 /** After every change: what a copy of the open photo would be now, and its small picture. */
 function noteCut(rough = false) {
 	if (!here || !first || (stale && !rough)) return;       // a turned photo is noted once it is measured
-	const c = now.crops[0], s = here, balance = wb.settings(); s.cut = c || turn || balance ? { turn, rect: rect(), balance, tag: tagOf(), words: [c && (now.mine ? `${names(now.mine.methods)}, ${titled(shape)}` : cropper.words.title), turn && L.turned, wb.words.row(balance)].filter(Boolean).join(', ') } : null;
+	const c = now.crops[0], s = here, balance = wb.settings(), look = ed.settings(); s.cut = c || turn || recoloured() ? { turn, rect: rect(), balance, look, tag: tagOf(), words: [c && (now.mine ? `${names(now.mine.methods)}, ${titled(shape)}` : cropper.words.title), turn && L.turned, wb.words.row(balance)].filter(Boolean).join(', ') } : null;
 	if (!many()) return;
-	const k = `${copy(s.cut)}|${s.key}|${wb.exact()}`; if (s.shown !== k) { s.shown = k; const r = rect(); film(s, small!, r[0] * small!.width, r[1] * small!.height, (r[2] - r[0]) * small!.width, (r[3] - r[1]) * small!.height); }
+	const k = `${copy(s.cut)}|${s.key}|${exactNow()}`; if (s.shown !== k) { s.shown = k; const r = rect(); if (look?.vignette) { const c1 = canvas((r[2] - r[0]) * small!.width, (r[3] - r[1]) * small!.height); draw(c1, ed.picture(), photo!.w, photo!.h, turn, r); film(s, c1, 0, 0, c1.width, c1.height); } else film(s, small!, r[0] * small!.width, r[1] * small!.height, (r[2] - r[0]) * small!.width, (r[3] - r[1]) * small!.height); }
 	markRows(); paintGet();
 }
-/** Notes the choice again when a slider of the white balance has moved since the last redraw. */
-function catchUp() { if (here && now && balanceKey(here.cut?.balance ?? null) !== balanceKey(wb.settings())) noteCut(); }
+/** Notes the choice again when a slider of the white balance or of light and colour has moved since the last redraw. */
+function catchUp() { if (here && now && coloursKey(here.cut?.balance ?? null, here.cut?.look ?? null) !== coloursKey(wb.settings(), ed.settings())) noteCut(); }
 function film(s: Shot, from: CanvasImageSource, x: number, y: number, w: number, h: number) {
 	const k = Math.min(1, 280 / w, 200 / h); s.art.width = Math.max(1, Math.round(w * k)); s.art.height = Math.max(1, Math.round(h * k)); const g = s.art.getContext('2d')!; g.imageSmoothingQuality = 'high'; g.drawImage(from, x, y, w, h, 0, 0, s.art.width, s.art.height);
 }
@@ -935,7 +987,9 @@ async function drawNext() {
 	if (drawing) return; drawing = true;
 	for (let s = queue.shift(); s; s = queue.shift()) {
 		if (s.shown || s.bad) continue;
-		try { const b = await createImageBitmap(s.file, { resizeHeight: 200, resizeQuality: 'medium' }); if (!s.shown) { film(s, b, 0, 0, b.width, b.height); s.shown = 'as shot'; } b.close(); } catch { s.bad = L.bad; markRows(); paintGet(); }
+		// a photo that got its light and colour from another one shows them here too
+		const cut = s.cut; if (cut) { try { const c = await preview(s.file, cut.turn, cut.rect, cut.balance, cut.look); if (s.cut !== cut) queue.push(s); else if (!s.shown) { film(s, c, 0, 0, c.width, c.height); s.shown = 'changed'; } c.width = 0; } catch { s.shown = 'as before'; } continue; }
+		try { const b = await createImageBitmap(s.file, { resizeHeight: 200, resizeQuality: 'medium' }); if (s.cut) queue.push(s); else if (!s.shown) { film(s, b, 0, 0, b.width, b.height); s.shown = 'as shot'; } b.close(); } catch { s.bad = L.bad; markRows(); paintGet(); }
 	}
 	drawing = false;
 }
@@ -964,7 +1018,7 @@ async function getAll() {
 	for (const [i, { s, cut }] of list.entries()) {
 		if (halt) break; packing = L.saving(i + 1, list.length); paintGet();
 		try {
-			const f = cut ? await save({ blob: s.file, name: s.name, w: s.w, h: s.h }, cut.turn, cut.rect, cut.tag, cut.balance) : { blob: s.file as Blob, name: s.name, smaller: false };
+			const f = cut ? await save({ blob: s.file, name: s.name }, cut.turn, cut.rect, tagged(cut.tag, cut.look), cut.balance, cut.look) : { blob: s.file as Blob, name: s.name, smaller: false };
 			if (halt) break;
 			if (zips.at(-1)!.count && zips.at(-1)!.size + f.blob.size > HALF) zips.push(new Zip());
 			await zips.at(-1)!.add(folderOf(s.path) + f.name, f.blob); if (f.smaller) less.push(s.name); done.push([s, copy(cut)]);
@@ -1017,7 +1071,7 @@ function fail(s: string, other = false) {       // `other`: another file did not
 /** Another photo of the list has opened and is being measured: it shows at once, and everything around it rests until the readings are in. */
 function wait() {
 	const out = $<HTMLCanvasElement>('.an-photo canvas'), k = Math.min(1, 1600 / Math.max(photo!.w, photo!.h)); $('.an-work').inert = true; root.classList.add('an-wait');
-	$('.an-photo').style.setProperty('--r', String(photo!.w / photo!.h)); out.width = Math.round(photo!.w * k); out.height = Math.round(photo!.h * k); draw(out, wb.picture(), photo!.w, photo!.h, 0); $('.an-photo svg').replaceChildren(); $('.an-map').hidden = true;
+	$('.an-photo').style.setProperty('--r', String(photo!.w / photo!.h)); out.width = Math.round(photo!.w * k); out.height = Math.round(photo!.h * k); draw(out, onScreen(), photo!.w, photo!.h, 0); $('.an-photo svg').replaceChildren(); $('.an-map').hidden = true;
 }
 /** New readings are in: everything that depends on them is drawn again. */
 function settle(still = false) {
@@ -1040,8 +1094,9 @@ async function take(blob: Blob, name: string, own: boolean, turn0 = ++opening, s
 			if (me < taken) return true;
 		}
 		// from here on the page belongs to the new photo; until now an earlier one stayed usable. It gives way to a photo chosen after it only when that one has opened
-		taken = me; liveCam.close(blob); clearTimeout(timer); if (last()) loading = false; cropper.done(); putAway(); cropper.put({ w: next.w, h: next.h, turn: 0 }, null); here = shot; { const w = wished.get(blob); if (w) layWished(w); } if (shot) { shot.w = next.w; shot.h = next.h; shot.bad = ''; } if (toldBad && !--toldBad) { told = ''; paintGet(); } photo = next; known = shot?.known ?? {}; raw = { ...next.rgb, d: next.rgb.d.slice() }; maskNow = null; seeking = null; askExtras(); exif = data; mine = own; res = first = null; stale = false; turn = 0; pieces = []; held = null; gone = null; pick = null; only = false; note = null; tell(''); mark = null; faces = null; aim = 'subject'; size = 1; drag = null; pairOf = ''; vanish.put(null); wb.open(next, raw, own, shot?.choice?.balance); tones.open({ rgb: raw, w: next.w, h: next.h }, shot?.choice?.tones); shrinkIt();
+		taken = me; liveCam.close(blob); clearTimeout(timer); if (last()) loading = false; cropper.done(); putAway(); cropper.put({ w: next.w, h: next.h, turn: 0 }, null); here = shot; { const w = wished.get(blob); if (w) layWished(w); } if (shot) { shot.w = next.w; shot.h = next.h; shot.bad = ''; } if (toldBad && !--toldBad) { told = ''; paintGet(); } photo = next; known = shot?.known ?? {}; raw = { ...next.rgb, d: next.rgb.d.slice() }; maskNow = null; seeking = null; askExtras(); exif = data; mine = own; res = first = null; stale = false; turn = 0; pieces = []; held = null; gone = null; pick = null; only = false; note = null; tell(''); mark = null; faces = null; aim = 'subject'; size = 1; drag = null; pairOf = ''; vanish.put(null); ed.open(next, raw, own, shot?.light); wb.open(next, raw, own, shot?.choice?.balance); ed.start(); tones.open({ rgb: raw, w: next.w, h: next.h }, shot?.choice?.tones); shrinkIt();
 		if (many() && !$('.an-work').hidden) wait(); else $('.an-work').hidden = true;
+		$('.an-before').hidden = true;       // what a visitor needs to know before the first photo makes way for the photo
 		$('.an-work').classList.toggle('frame', !own);       // the site blocks the right-click menu on its own photos
 		$('.an-choose').textContent = T.another; $('.an-second').textContent = L.another; if (last()) { trouble = false; busy(true); status(T.working); }
 		const seenIt = !!shot?.first && !!shot.choice; ask({ id: ++job, wasm: wasmUrl, photo: next.rgb, key: shot?.key ?? -1, known: seenIt, model: root.dataset.model!, bytes: [Number(root.dataset.runtime), Number(root.dataset.bytes)] });
@@ -1075,7 +1130,7 @@ narrow.addEventListener('change', lay); lay();
 // when the photo and its buttons would take most of the screen (large text, a small phone), only the photo stays and the buttons scroll away
 /** A phone on its side has the photo and its buttons next to each other, so their heights do not add up. The same condition stands in Analyser.astro. */
 const side = matchMedia('(min-width: 560px) and (max-width: 860px) and (max-height: 480px)');
-const cover = () => { const a = $('.an-photo').offsetHeight, b = $('.an-under').offsetHeight, tall = narrow.matches && !side.matches && a + b > innerHeight * (wb.asks() ? 0.8 : 0.62); root.classList.toggle('an-loose', tall); root.style.setProperty('--stage', `${!narrow.matches ? 0 : tall ? a + 8 : side.matches ? Math.max(a, b) + 17 : a + b + 17}px`); }, sized = new ResizeObserver(cover); sized.observe($('.an-photo')); sized.observe($('.an-under')); addEventListener('resize', cover);
+const cover = () => { const a = $('.an-photo').offsetHeight, b = $('.an-under').offsetHeight, tall = narrow.matches && !side.matches && a + b > innerHeight * (asking() ? 0.8 : 0.62); root.classList.toggle('an-loose', tall); root.style.setProperty('--stage', `${!narrow.matches ? 0 : tall ? a + 8 : side.matches ? Math.max(a, b) + 17 : a + b + 17}px`); }, sized = new ResizeObserver(cover); sized.observe($('.an-photo')); sized.observe($('.an-under')); addEventListener('resize', cover);
 let drawn = 0; new ResizeObserver(() => { const w = sheet.clientWidth; if (w && Math.abs(w - drawn) > 2) { drawn = w; if (photo && res && now) paintPhoto(); } }).observe(sheet);
 
 // a photo opened from the site's own viewer comes by address, and only from the site's photo folder; the way back goes to a page of this site
