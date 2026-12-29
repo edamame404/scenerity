@@ -1,5 +1,5 @@
 // @ts-check
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import { nofollowDir } from './scripts/nofollow.mjs';
@@ -35,11 +35,19 @@ const outside = {
 	hooks: { 'astro:build:done': ({ dir }) => void nofollowDir(fileURLToPath(dir)) },
 };
 
+// The names of the style and script files of this build, so that the next upload can keep them (scripts/keep-old.mjs).
+/** @type {import('astro').AstroIntegration} */
+const list = {
+	name: 'list',
+	hooks: { 'astro:build:done': ({ dir }) => writeFileSync(new URL('_a/files.txt', dir), readdirSync(new URL('_a/', dir)).filter((f) => f !== 'files.txt').join('\n') + '\n') },
+};
+
 // https://astro.build/config
 export default defineConfig({
-	integrations: [sitemap, outside],
+	integrations: [sitemap, outside, list],
+	build: { assets: '_a' },
 	// Safari before 16.4 skips width rules written as (width<=640px), and older iPhones would get the desktop page. 128 is MediaRangeSyntax in lightningcss 1.33:
-	// it keeps max-width and min-width. After an update of Vite or Astro no '(width<=' may stand in dist/_astro/*.css
+	// it keeps max-width and min-width. After an update of Vite or Astro no '(width<=' may stand in dist/_a/*.css
 	vite: { css: { lightningcss: { include: 128 } } },
 	// the photographs section moved to /street-photography/; old links keep working
 	redirects: {

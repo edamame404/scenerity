@@ -8,6 +8,10 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Upload
+
+After `npx astro build` run `node scripts/keep-old.mjs`, then `npx wrangler deploy`. A new version reaches Cloudflare's servers one by one, so for a minute or two a page and its style files can come from different versions. Three things keep a page whole: the files of the version before stay in the upload (`keep-old.mjs`), a missing file is answered with `no-store` (`worker/index.js`), and a page that misses a style or script file opens again by itself (`Base.astro`). Wait two minutes before checking the live site.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build

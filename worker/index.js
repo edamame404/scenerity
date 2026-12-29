@@ -1,7 +1,9 @@
 // Static assets do not answer byte-range requests, and Safari will not play a
 // video without them. This Worker runs only for /portfolio/video/* (see
 // run_worker_first in wrangler.jsonc) and cuts the requested range from the
-// asset. Every other request is served straight from the assets.
+// asset. A request for a file that does not exist comes here too: its answer must
+// not be kept by a browser, or a page opened during an upload stays without its
+// style for a year. Every other request is served straight from the assets.
 
 const NOINDEX = 'noindex, nofollow, noarchive';
 
@@ -9,6 +11,11 @@ export default {
 	async fetch(request, env) {
 		const url = new URL(request.url);
 		const res = await env.ASSETS.fetch(request);
+		if (res.status === 404) {
+			const headers = new Headers(res.headers);
+			headers.set('Cache-Control', 'no-store');
+			return new Response(res.body, { status: 404, headers });
+		}
 		if (!url.pathname.startsWith('/portfolio/video/') || res.status !== 200) return res;
 
 		const headers = new Headers(res.headers);

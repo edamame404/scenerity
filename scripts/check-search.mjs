@@ -3,7 +3,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 const dist = process.argv[2] ?? 'dist', site = 'https://scenerity.org', bad = [], say = (...x) => bad.push(x.join(' '));
-const files = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? (/^(photos|_astro|portfolio)$/.test(f) ? [] : files(p)) : p.endsWith('.html') ? [p] : []; });
+const files = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? (/^(photos|_a|_astro|portfolio)$/.test(f) ? [] : files(p)) : p.endsWith('.html') ? [p] : []; });
 const plain = (s) => s.replace(/<[^>]*>/g, '').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(n)).replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
 const pages = new Map();
 for (const f of files(dist)) {

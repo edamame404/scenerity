@@ -40,6 +40,19 @@ const others = LANGS.filter((l) => l !== 'en');
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		{/* a new version of the site reaches Cloudflare's servers one by one: when a style or script file is not there yet, the page opens again a little later, twice at most */}
+		<script is:inline>
+			addEventListener('error', function (e) {
+				var n = e.target, u = n && (n.src || n.href);
+				if (!u || !/^(LINK|SCRIPT)$/.test(n.tagName) || u.indexOf(location.origin + '/_a/') || window.again) return;
+				try {
+					var k = 'again', was = JSON.parse(sessionStorage.getItem(k) || '[]').filter(function (t) { return Date.now() - t < 120000; });
+					if (was.length > 1) return;
+					sessionStorage.setItem(k, JSON.stringify(was.concat(Date.now())));
+					window.again = setTimeout(function () { location.reload(); }, was.length ? 8000 : 2000);
+				} catch (x) {}
+			}, true);
+		</script>
 		<link rel="preload" href={incUrl} as="font" type="font/woff2" crossorigin />
 		<link rel="preload" href={lekUrl} as="font" type="font/woff2" crossorigin />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />

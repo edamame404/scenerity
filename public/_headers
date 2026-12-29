@@ -1,4 +1,10 @@
-# Files under /_astro carry a hash of their content in the name, so a browser may keep them for a year without asking again.
+# Files under /_a carry a hash of their content in the name, so a browser may keep them for a year without asking again.
+# The same rule reaches the answer for a missing file: worker/index.js takes it off there. /_astro is where these files were until 29 December 2026.
+/_a/*
+  Cache-Control: public, max-age=31536000, immutable
+/_a/files.txt
+  ! Cache-Control
+  Cache-Control: no-store
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
