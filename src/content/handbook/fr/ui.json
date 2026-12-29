@@ -88,5 +88,12 @@
 	"unknown": "réglages d’exposition inconnus",
 	"eq": "{n} mm en équivalent 35 mm",
 	"handbook": "Manuel",
-	"chaptersLabel": "Chapitres"
+	"chaptersLabel": "Chapitres",
+	"find": "Chercher dans le manuel",
+	"found": "Articles trouvés : {n}",
+	"none": "Aucun article trouvé pour « {q} ». Essayez un autre mot ou parcourez les chapitres ci-dessous.",
+	"near": "Aucun résultat pour « {q} ». Articles contenant un mot proche : {n}",
+	"part": "La recherche n’a porté que sur les titres et les résumés, car le reste ne s’est pas chargé.",
+	"clear": "Effacer",
+	"more": "Afficher les {n} articles"
 }

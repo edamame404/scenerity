@@ -3,6 +3,7 @@
 import { getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Figure from '../components/handbook/Figure.astro';
+import Find from '../components/handbook/Find.astro';
 import '../styles/handbook.css';
 import { langOf, langInfo } from '../i18n';
 import { handbookHref } from '../lib/handbook-langs';
@@ -33,6 +34,7 @@ const near = [[all[i - 1], W.prev, 'prev'], [all[i + 1], W.next, 'next']] as con
 	ld={[{ '@type': 'Article', headline, description: desc, image: [site + image], inLanguage: langInfo(lang).tag, mainEntityOfPage: site + handbookHref(lang, slug), author: person, publisher: person, isPartOf: { '@id': `${site + handbookHref(lang)}#page` } }, crumbs(lang, [front, headline], slug)]}>
 	<article class="wrap hb">
 		<div class="lab-head">
+			<Find lang={lang} small />
 			<div class="label crumb"><a href={handbookHref(lang)}>{W.title}</a> / <a href={`${handbookHref(lang)}#${chapter.id}`}>{chapter.title[lang]}</a></div>
 			<h1>{headline}</h1>
 			<p>{d.summary[lang]}</p>

@@ -88,5 +88,12 @@
 			"title": "Oglądanie, wybieranie i przechowywanie",
 			"summary": "Jak czytać zdjęcia, wybierać spośród nich, bezpiecznie je przechowywać i się nimi dzielić."
 		}
-	}
+	},
+	"find": "Szukaj w podręczniku",
+	"found": "Znalezione artykuły: {n}",
+	"none": "Nie znaleziono artykułu dla „{q}”. Spróbuj innego słowa albo przejrzyj rozdziały poniżej.",
+	"near": "Nic nie znaleziono dla „{q}”. Artykuły z podobnym słowem: {n}",
+	"part": "Przeszukano tylko nagłówki i streszczenia, bo reszta się nie wczytała.",
+	"clear": "Wyczyść",
+	"more": "Pokaż wszystkie ({n})"
 }

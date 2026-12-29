@@ -15,6 +15,7 @@ export const words = {
 		drawn: 'Lines drawn for this article.', edited: 'Edit made for this article, the original photo is unchanged:', from: 'Album',
 		ev: 'exposure compensation {v} EV', raw: 'Developed from the raw file for this article',
 		noSettings: 'exposure settings not recorded', unknown: 'exposure settings not known', eq: '{n} mm in 35 mm terms',
+		find: 'Search the handbook', found: 'Articles found: {n}', none: 'No articles found for “{q}”. Try another word, or look through the chapters below.', near: 'Nothing found for “{q}”. Articles with a similar word: {n}', part: 'Only headlines and summaries were searched, because the rest did not load.', clear: 'Clear', more: 'Show all {n}',
 	},
 	uk: {
 		title: 'Довідник',
@@ -27,6 +28,7 @@ export const words = {
 		drawn: 'Лінії намальовано для цієї статті.', edited: 'Редагування зроблено для цієї статті, оригінал не змінено:', from: 'Альбом',
 		ev: 'корекція експозиції {v} EV', raw: 'Проявлено з raw-файлу для цієї статті',
 		noSettings: 'параметри зйомки не записано', unknown: 'параметри зйомки невідомі', eq: '{n} мм у перерахунку на 35 мм',
+		find: 'Пошук у довіднику', found: 'Знайдено статей: {n}', none: 'За запитом «{q}» нічого не знайдено. Спробуйте інше слово або перегляньте розділи нижче.', near: 'За запитом «{q}» нічого не знайдено. Статей зі схожим словом: {n}', part: 'Пошук охопив лише заголовки й короткі описи, бо решта тексту не завантажилася.', clear: 'Очистити', more: 'Показати всі {n}',
 	},
 };
 

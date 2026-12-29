@@ -1,0 +1,11 @@
+/* The place where lines meet. Chips, sliders, thin lines and halos are the analyser's own classes. */
+.an .an-vp-line { stroke: #ff9ae0; stroke-width: 2.5px; } .an .an-vp-ray { stroke-dasharray: 3 4; }
+.an-vp-box [role='status'] { margin: 10px 0 0; font-size: 13.5px; } .an-vp-box [role='status']:empty { display: none; }
+.an-vp { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; }
+.an-vp:active { cursor: grabbing; } .an-vp[hidden], .an-vp-box [hidden] { display: none; }
+.an-vp::before { content: ''; position: absolute; inset: 11px; border: 3px solid #fff; border-radius: 50%; box-shadow: 0 0 0 2px #000, inset 0 0 0 2px #000; }
+.an-vp:focus-visible { outline: 2px dashed #fff; outline-offset: -2px; box-shadow: inset 0 0 0 1px #000; }
+/* outside the photo: a square with a dashed side stands at the nearest edge */
+.an-vp:not([data-where='inside'])::before { border-radius: 0; border-style: dashed; }
+/* a crop that is being made by hand has the photo to itself */
+.an-photo:has(.fc-layer:not([hidden])) .an-vp { display: none; }

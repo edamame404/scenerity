@@ -88,5 +88,12 @@
 			"title": "Ansehen, auswählen, aufbewahren",
 			"summary": "Wie man Fotos liest, unter ihnen auswählt, sie sicher aufbewahrt und mit anderen teilt."
 		}
-	}
+	},
+	"find": "Im Handbuch suchen",
+	"found": "Gefundene Artikel: {n}",
+	"none": "Kein Artikel zu „{q}“ gefunden. Versuchen Sie es mit einem anderen Wort oder sehen Sie sich die Kapitel unten an.",
+	"near": "Nichts zu „{q}“ gefunden. Artikel mit einem ähnlichen Wort: {n}",
+	"part": "Durchsucht wurden nur Überschriften und Kurztexte, weil der Rest nicht geladen werden konnte.",
+	"clear": "Löschen",
+	"more": "Alle {n} anzeigen"
 }

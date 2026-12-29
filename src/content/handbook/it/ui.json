@@ -88,5 +88,12 @@
 			"title": "Guardare, scegliere e conservare",
 			"summary": "Come leggere le foto, sceglierle, conservarle al sicuro e condividerle."
 		}
-	}
+	},
+	"find": "Cerca nel manuale",
+	"found": "Articoli trovati: {n}",
+	"none": "Nessun articolo trovato per «{q}». Prova con un’altra parola o guarda i capitoli qui sotto.",
+	"near": "Nessun risultato per «{q}». Articoli con una parola simile: {n}",
+	"part": "La ricerca ha riguardato solo titoli e riassunti, perché il resto non si è caricato.",
+	"clear": "Cancella",
+	"more": "Mostra tutti ({n})"
 }

@@ -127,7 +127,23 @@ dialog.lightbox.idle .bar > *, dialog.lightbox.idle .foot > * { pointer-events: 
 .lightbox button:hover { background: var(--ink); color: var(--paper); }
 .lightbox button[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
 .lightbox .cap { font: 400 13px/1.5 var(--ui); background: var(--paper); padding: 6px 10px; border-radius: 3px; }
-.lightbox #lb-count { background: var(--paper); padding: 6px 10px; border-radius: 3px; color: var(--ink); }
+.lightbox #lb-count { background: var(--paper); padding: 6px 10px; border-radius: 3px; color: var(--ink); white-space: nowrap; }
+
+/* the analyser's logo (src/components/AnalyserLogo.astro): a black tile in both themes. In the viewer its name shows under it on pointing */
+.an-logo { position: relative; display: inline-block; flex: none; width: 52px; height: 32px; border: 1px solid var(--ink); border-radius: 3px; background: #000; color: var(--ink); text-decoration: none; }
+.an-logo::after { content: ''; position: absolute; inset: -7px -3px; }
+.an-logo > svg { position: absolute; inset: -1px; width: 52px; height: 32px; overflow: hidden; }
+.an-logo > span { position: absolute; z-index: 1; top: calc(100% + 8px); left: 0; padding: 7px 9px; font: 400 12px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; background: var(--paper); border: 1px solid var(--ink); border-radius: 3px; opacity: 0; pointer-events: none; }
+.an-logo:is(:hover, :focus-visible) > span { opacity: 1; }
+.an-logo path { fill: none; stroke: var(--accent); stroke-width: 2; } .an-logo rect { fill: #f4ffd6; }
+.an-logo :is(path, rect, .m) { transition: transform 0.22s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.16s linear; }
+.an-logo .c { opacity: 0; transform: translateX(9px); }
+.an-logo:is(:hover, :focus-visible) .o1 { transform: translateX(-2px); } .an-logo:is(:hover, :focus-visible) .o2 { transform: translateX(-3px); } .an-logo:is(:hover, :focus-visible) .o3 { transform: translateX(-5px); } .an-logo:is(:hover, :focus-visible) rect { transform: translateX(-11px); }
+.an-logo:is(:hover, :focus-visible) .c { opacity: 1; transform: none; } .an-logo:is(:hover, :focus-visible) .c2 { transition-delay: 0.06s; } .an-logo:is(:hover, :focus-visible) .c1 { transition-delay: 0.12s; }
+@media (prefers-reduced-motion: reduce) { .an-logo :is(path, rect, .m) { transition: none !important; } }
+/* a line over the opened photo says that it scrolls; it hangs above the caption's row, so it fades with it and leaves when the journey begins */
+.lightbox .lb-go { position: absolute; left: 50%; bottom: 100%; translate: -50% 0; width: max-content; max-width: calc(100vw - 32px); margin: 0; padding: 6px 10px; font: 400 12px/1.4 var(--ui); text-align: center; color: var(--ink); background: var(--paper); border-radius: 3px; pointer-events: none; }
+.lightbox .pic.zoomed ~ .foot .lb-go { visibility: hidden; }       /* zoomed in, scrolling only zooms out again */
 
 /* photo study: the sheet under the opened photo (src/lib/photo-study.ts) */
 .lightbox .study { position: absolute; inset: 0; z-index: 1; background: transparent; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; visibility: hidden; }
@@ -184,6 +200,8 @@ dialog.lightbox.deep .bar > *, dialog.lightbox.deep .foot > * { pointer-events: 
 .study .st-fx { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; transform-origin: 0 0; will-change: transform, opacity; }
 .study .st-hud { position: absolute; inset: 0; pointer-events: none; font: 400 11px/1.3 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; }
 .study .st-top { position: absolute; top: max(14px, env(safe-area-inset-top)); left: var(--gutter); right: var(--gutter); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+/* the colour key follows the row of name and buttons, however many lines that row takes */
+.study .st-top, .study .st-key { position: static; } .study .st-top { margin: max(14px, env(safe-area-inset-top)) var(--gutter) 6px; } .study .st-key { width: fit-content; max-width: calc(100% - 2 * var(--gutter)); margin-left: var(--gutter); }
 .study .st-name, .study .st-read, .study .st-go { background: #0b0b0b; color: #fff; padding: 6px 8px; }
 .study .st-go { width: fit-content; margin-inline: auto; }
 .study .st-num { color: #fff; text-shadow: 0 2px 24px rgba(0, 0, 0, 0.55), 0 0 2px rgba(0, 0, 0, 0.6); }
@@ -258,10 +276,12 @@ h1, h2, h3, h4, h5, h6, b, strong, th { font-weight: 400; }
 .lightbox select option { text-transform: none; }
 .site-header .nav { margin-left: auto; margin-right: 18px; }
 @media (max-width: 640px) { .site-header .nav { margin-left: 0; margin-right: 0; width: 100%; order: 3; } }
-/* four menu items: closer together on phones and tablets, so the longest language still fits one row at 320 px */
+/* closer together on phones and tablets: four menu items fit one row at 320 px in every language, five (English and Ukrainian, with the analyser) from 320 and 360 px */
 @media (max-width: 640px) { .site-header .nav { gap: 0 10px; } .site-header .nav a { letter-spacing: 0.03em; } }
 @media (min-width: 641px) and (max-width: 1000px) { .site-header .wrap { column-gap: 14px; } .site-header .nav { column-gap: 14px; margin-right: 0; } .site-header .nav a { letter-spacing: 0.05em; } .site-header .prefs { gap: 8px; } }
+@media (min-width: 641px) and (max-width: 820px) { .site-header .wrap:has(.nav a:nth-child(5)) { column-gap: 8px; } .site-header .nav:has(a:nth-child(5)) { column-gap: 9px; } .site-header .nav:has(a:nth-child(5)) a { letter-spacing: 0; } }
 @media (max-width: 374px) { .site-header .prefs { gap: 0; } }
+@media (max-width: 389px) { .site-header .nav:has(a:nth-child(5)) { column-gap: 6px; } .site-header .nav:has(a:nth-child(5)) a { letter-spacing: 0; } }
 
 /* justified rows: every row fills the width and photos keep their proportions */
 .just { container-type: inline-size; border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); margin-top: 40px; }
@@ -353,9 +373,9 @@ main { position: relative; z-index: 2; }
 	-webkit-mask-image: linear-gradient(to bottom, transparent 0, transparent 130px, rgba(0, 0, 0, .1) 38%, rgba(0, 0, 0, .42) 68%, #000000 100%);
 	mask-image: linear-gradient(to bottom, transparent 0, transparent 130px, rgba(0, 0, 0, .1) 38%, rgba(0, 0, 0, .42) 68%, #000000 100%); }
 @keyframes wf-drift { from { transform: translateX(calc(var(--amp) * -1)); } to { transform: translateX(var(--amp)); } }
-@media (prefers-reduced-motion: reduce) { .wf-row { animation: none; } }
 .wf-row { white-space: nowrap; flex: none; width: max-content; margin-left: -150px; animation: wf-drift var(--dur) ease-in-out var(--delay) infinite alternate; will-change: transform; }
 .wf-row.rev { animation-direction: alternate-reverse; }
+@media (prefers-reduced-motion: reduce) { .wf-row, .wf-row.rev { animation: none; } }
 .wf-row .hi { opacity: 1.9; color: var(--ink); }
 @media print { .wordfield { display: none; } }
 /* watermark meanings: click a word to read what it means */

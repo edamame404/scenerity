@@ -5,6 +5,31 @@
 .hb-chip:is(:focus-visible, :has(:focus-visible)) { outline: 2px solid var(--ink); outline-offset: 2px; }
 .hb-chip:has(:checked) { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 @media (pointer: coarse) { .hb-chip { min-height: 44px; } }
+/* the search (components/handbook/Find.astro) */
+.hb-find { position: relative; scroll-margin-top: 16px; margin: 22px 0 0; max-width: 560px; background: var(--paper); }
+.hb-find input { display: block; box-sizing: border-box; width: 100%; height: 44px; margin: 0; padding: 0 44px 0 12px; border: 1px solid var(--mute); border-radius: 0; background: var(--card); color: var(--ink); font: 400 16px/1.3 var(--ui); -webkit-appearance: none; appearance: none; }
+.hb-find input::placeholder { color: var(--mute); opacity: 1; }
+.hb-find input:hover { border-color: var(--ink); }
+.hb-find input:focus-visible { outline: 2px solid var(--ink); outline-offset: 0; border-color: var(--ink); }
+.hb-find input::-webkit-search-cancel-button { display: none; }
+.hb-clear { all: unset; position: absolute; right: 0; top: 0; width: 44px; height: 44px; display: grid; place-items: center; font: 400 22px/1 var(--ui); color: var(--ink); cursor: pointer; }
+.hb-clear[hidden] { display: none; }
+.hb-clear:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
+.hb-found { margin: 14px 0 0; max-width: 70ch; color: var(--mute); background: var(--paper); overflow-wrap: anywhere; }
+.hb-found:empty { margin: 0; }
+/* the frame around the card with the keyboard's focus lies over its neighbours */
+:is(.hb-results, .hb-chapter) a.tile:focus-visible { position: relative; z-index: 1; }
+.hb-asked :is(.hb-chapter, .hb-chapters) { display: none; }
+.hb-asked .hb-found:empty { margin: 14px 0 0; }
+.hb-asked .hb-found:empty::before { content: '\00a0'; }
+.hb-asked .hb-results[hidden] { display: block; min-height: 100vh; }
+.hb-results .grid { margin-top: 14px; background: var(--paper); }
+.hb-results .hb-chip { margin-top: 16px; }
+.hb-results .hb-chip[hidden], .hb-chapters[hidden], .hb-chapter[hidden] { display: none; }
+.hb-hit { background: #ecffb0; color: inherit; }
+[data-theme='dark'] .hb-hit { background: #334100; }
+.tile .hb-quote { color: var(--body-ink); padding-left: 10px; border-left: 3px solid var(--accent); }
+.hb-find.small { margin: 0 0 18px; max-width: 320px; }
 .hb-chapter { margin-top: 56px; scroll-margin-top: 16px; }
 .hb-chapter > * { background: var(--paper); }
 .hb-chapter h2 { font: 400 20px/1.35 var(--ui); margin: 0; }
@@ -18,14 +43,14 @@
 [data-theme='dark'] .hb-text { -webkit-text-stroke: 0.3px currentColor; }
 html:is([lang='uk'], [lang='ja'], [lang='zh-Hans']) :is(.hb-text, .hb .lab-head p) { font-size: 16px; }
 /* long words: German breaks at syllables on a phone, every language breaks a word that is wider than the page */
-.hb, .hb-chapter { overflow-wrap: break-word; }
-@media (max-width: 640px) { html[lang='de'] :is(.hb, .hb-chapter) { hyphens: auto; hyphenate-limit-chars: 10 4 4; } }
+.hb, .hb-chapter, .hb-results { overflow-wrap: break-word; }
+@media (max-width: 640px) { html[lang='de'] :is(.hb, .hb-chapter, .hb-results) { hyphens: auto; hyphenate-limit-chars: 10 4 4; } }
 /* Japanese: no small kana or long-vowel mark at the start of a line, headings break between phrases where the browser can */
-html[lang='ja'] :is(.hb, .hb-chapter) { line-break: strict; }
-html[lang='ja'] :is(.hb, .hb-chapter) :is(h1, h2, h3) { word-break: auto-phrase; }
+html[lang='ja'] :is(.hb, .hb-chapter, .hb-results) { line-break: strict; }
+html[lang='ja'] :is(.hb, .hb-chapter, .hb-results) :is(h1, h2, h3) { word-break: auto-phrase; }
 /* Chinese: its quotation marks are as wide as a character, the ones of the Latin face are not */
 @font-face { font-family: 'Chinese Quotes'; src: local('PingFangSC-Regular'), local('PingFang SC'), local('Microsoft YaHei'), local('Noto Sans SC'); unicode-range: U+201C-201D; }
-html[lang='zh-Hans'] :is(.hb, .hb-chapter) { --ui: 'Chinese Quotes', 'Inconsolata Variable', var(--cjk); --prose: 'Chinese Quotes', 'Lekton', 'Inconsolata Variable', var(--cjk); }
+html[lang='zh-Hans'] :is(.hb, .hb-chapter, .hb-results) { --ui: 'Chinese Quotes', 'Inconsolata Variable', var(--cjk); --prose: 'Chinese Quotes', 'Lekton', 'Inconsolata Variable', var(--cjk); }
 .hb-text p { margin: 0 0 1.2em; }
 .hb-text ul { margin: 0 0 1.2em; padding-left: 1.3em; }
 .hb-text table { display: block; max-width: 100%; overflow-x: auto; margin: 0 0 1.4em; border-collapse: collapse; font-variant-numeric: tabular-nums; }

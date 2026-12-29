@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Tile from '../components/Tile.astro';
+import Find from '../components/handbook/Find.astro';
 import '../styles/handbook.css';
 import { langOf, langInfo } from '../i18n';
 import { HANDBOOK_LANGS, handbookHref } from '../lib/handbook-langs';
@@ -13,7 +14,17 @@ const chapters = await handbook(lang);
 	ld={[{ '@type': 'CollectionPage', '@id': `${site + handbookHref(lang)}#page`, name: S?.h1 ?? W.title, description: S?.desc ?? W.desc, url: site + handbookHref(lang), inLanguage: langInfo(lang).tag, author: person }, crumbs(lang, [S?.h1 ?? W.title])]}>
 	<div class="wrap">
 		<div class="lab-head"><h1>{S?.h1 ?? W.title}</h1><p>{W.line}</p></div>
-		<nav aria-label={W.chapters}>
+		<Find lang={lang} />
+		<p id="hb-found" class="hb-found"></p>
+		<p id="hb-said" class="sr-only" role="status"></p>
+		{/* a page opened with a search in its address starts with the results: no chapters first */}
+		<script is:inline>if (/^#q=./.test(location.hash)) { const c = document.documentElement.classList; c.add('hb-asked'); setTimeout(() => c.remove('hb-asked'), 4000); }</script>
+		<div id="hb-results" class="hb-results" hidden>
+			<h2 class="sr-only">{W.find}</h2>
+			<div class="grid"></div>
+			<button type="button" class="hb-chip" hidden></button>
+		</div>
+		<nav class="hb-chapters" aria-label={W.chapters}>
 			<ul class="hb-jump">{chapters.map((c) => <li><a class="hb-chip" href={`#${c.id}`}>{c.title[lang]}</a></li>)}</ul>
 		</nav>
 		{chapters.map((c, n) => (

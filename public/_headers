@@ -6,6 +6,34 @@
 /photos/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
 
+# The analyser's models: files that keep their names and do not change. A new model gets a new name.
+/analyser/depth-anything-3-small-int6.onnx.gz
+  Cache-Control: public, max-age=31536000, immutable
+/analyser/edgetam-decoder.onnx
+  Cache-Control: public, max-age=31536000, immutable
+/analyser/edgetam-encoder.onnx
+  Cache-Control: public, max-age=31536000, immutable
+/analyser/geocalib-int6.onnx.gz
+  Cache-Control: public, max-age=31536000, immutable
+/analyser/rfdetr-nano-int8.1.bin
+  Cache-Control: public, max-age=31536000, immutable
+/analyser/rfdetr-nano-int8.2.bin
+  Cache-Control: public, max-age=31536000, immutable
+/analyser/teed.onnx
+  Cache-Control: public, max-age=31536000, immutable
+/analyser/u2netp.onnx
+  Cache-Control: public, max-age=31536000, immutable
+/analyser/unisal-int8.onnx
+  Cache-Control: public, max-age=31536000, immutable
+/analyser/yunet-2026may.onnx
+  Cache-Control: public, max-age=31536000, immutable
+
 # The portfolio is shared by link only: keep it and its files out of search results.
 /portfolio/*
   X-Robots-Tag: noindex, nofollow, noarchive
+
+# The word lists of the handbook's own search are for the page, not for search engines.
+/handbook/search.json
+  X-Robots-Tag: noindex
+/:lang/handbook/search.json
+  X-Robots-Tag: noindex

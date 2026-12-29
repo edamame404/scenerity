@@ -11,8 +11,9 @@ interface File {
 	home?: Words & { line: string };
 	/** `h1`: the headline of the handbook's front page */
 	handbook?: Words & { h1: string };
-	/** `term`: the name people search for, shown in brackets after a headline that does not hold it */
-	articles?: Record<string, Words & { term?: string }>;
+	/** `term`: the name people search for, shown in brackets after a headline that does not hold it.
+	 *  `find`: more names and questions for the topic, read by the handbook's own search and shown nowhere */
+	articles?: Record<string, Words & { term?: string; find?: string[] }>;
 }
 const files = Object.fromEntries(Object.entries(import.meta.glob<File>('../data/search/*.json', { eager: true, import: 'default' })).map(([f, v]) => [f.slice('../data/search/'.length, -'.json'.length), v]));
 export const pageWords = (lang: Lang): File => files[lang] ?? {};

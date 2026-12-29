@@ -13,671 +13,2179 @@
 		"subject-and-attention": {
 			"title": "Soggetto fotografico: che cosa attira lo sguardo",
 			"desc": "Il soggetto fotografico è ciò di cui parla la foto, ma lo sguardo può andare prima altrove. Volti, scritte e contrasti forti: che cosa dicono gli studi.",
-			"term": "soggetto fotografico"
+			"term": "soggetto fotografico",
+			"find": [
+				"soggetto fotografico",
+				"soggetto fotografico significato",
+				"cosa attira lo sguardo in una foto",
+				"punto focale fotografia",
+				"eye tracking fotografia"
+			]
 		},
 		"centre": {
 			"title": "Soggetto centrale in una foto: guide e studi",
 			"desc": "Un soggetto centrale ha lo stesso spazio dai due lati. Le guide lo sconsigliano spesso, ma nelle prove con un solo oggetto il centro è stato scelto di più.",
-			"term": "soggetto centrale"
+			"term": "soggetto centrale",
+			"find": [
+				"soggetto centrale",
+				"soggetto al centro della foto",
+				"composizione centrale fotografia",
+				"soggetto fuori dal centro",
+				"dove mettere il soggetto",
+				"soggetto in mezzo",
+				"persona in mezzo alla foto"
+			]
 		},
 		"rule-of-thirds": {
 			"title": "Regola dei terzi in fotografia: griglia e studi",
-			"desc": "La regola dei terzi divide la foto in nove parti e mette il soggetto su una linea o un incrocio. Nelle prove con un solo oggetto si è preferito il centro."
+			"desc": "La regola dei terzi divide la foto in nove parti e mette il soggetto su una linea o un incrocio. Nelle prove con un solo oggetto si è preferito il centro.",
+			"find": [
+				"regola dei terzi fotografia",
+				"come funziona la regola dei terzi in fotografia",
+				"regola dei terzi griglia",
+				"regola dei terzi esempi",
+				"regola dei terzi a cosa serve",
+				"dove mettere il soggetto",
+				"soggetto decentrato"
+			]
 		},
 		"other-grids": {
 			"title": "Regola dei quinti e dei quarti in fotografia",
-			"desc": "Quarti, quinti e rapporti musicali: altre griglie per dividere una foto oltre alla regola dei terzi. Per quasi tutte non si è trovata una verifica su foto."
+			"desc": "Quarti, quinti e rapporti musicali: altre griglie per dividere una foto oltre alla regola dei terzi. Per quasi tutte non si è trovata una verifica su foto.",
+			"find": [
+				"regola dei quinti fotografia",
+				"regola dei quarti",
+				"griglie di composizione fotografica",
+				"canone di van de graaf"
+			]
 		},
 		"golden-ratio": {
 			"title": "Sezione aurea in fotografia: griglia phi e studi",
-			"desc": "La sezione aurea in fotografia mette le linee al 38 e al 62 per cento, vicino ai terzi. Le prove per capire se piace di più danno risultati discordanti."
+			"desc": "La sezione aurea in fotografia mette le linee al 38 e al 62 per cento, vicino ai terzi. Le prove per capire se piace di più danno risultati discordanti.",
+			"find": [
+				"sezione aurea fotografia",
+				"regola della sezione aurea fotografia",
+				"composizione fotografica sezione aurea",
+				"regola dei terzi e sezione aurea"
+			]
 		},
 		"golden-spiral": {
 			"title": "Spirale aurea e di Fibonacci in fotografia",
-			"desc": "Dove sta il centro della spirale aurea in una foto e come si usa la griglia a spirale. Nell’unica prova trovata su foto non ha avuto alcun vantaggio."
+			"desc": "Dove sta il centro della spirale aurea in una foto e come si usa la griglia a spirale. Nell’unica prova trovata su foto non ha avuto alcun vantaggio.",
+			"find": [
+				"spirale aurea fotografia",
+				"spirale di fibonacci in fotografia",
+				"spirale aurea composizione fotografica",
+				"composizione fotografica spirale",
+				"spirale di fibonacci e sezione aurea"
+			]
 		},
 		"dynamic-symmetry": {
 			"title": "Simmetria dinamica in fotografia: le diagonali",
-			"desc": "Simmetria dinamica: diagonali e reciproche, diagonale barocca, triangolo aureo. Come si tracciano e perché l’idea di un’origine antica è stata screditata."
+			"desc": "Simmetria dinamica: diagonali e reciproche, diagonale barocca, triangolo aureo. Come si tracciano e perché l’idea di un’origine antica è stata screditata.",
+			"find": [
+				"simmetria dinamica fotografia",
+				"simmetria dinamica",
+				"diagonale barocca fotografia",
+				"triangolo aureo fotografia",
+				"armatura armonica composizione"
+			]
 		},
 		"diagonal-method": {
 			"title": "Metodo delle diagonali in fotografia (Westhoff)",
-			"desc": "Il metodo delle diagonali di Edwin Westhoff mette un dettaglio importante, come un occhio, su una linea a 45°. Non si sono trovate verifiche indipendenti."
+			"desc": "Il metodo delle diagonali di Edwin Westhoff mette un dettaglio importante, come un occhio, su una linea a 45°. Non si sono trovate verifiche indipendenti.",
+			"find": [
+				"metodo delle diagonali fotografia",
+				"composizione fotografica diagonale",
+				"metodo delle diagonali Westhoff",
+				"linee a 45 gradi fotografia"
+			]
 		},
 		"rabatment": {
 			"title": "Rabatment in fotografia: il quadrato nella foto",
-			"desc": "Il rabatment inserisce un quadrato a un’estremità della foto e usa il suo lato interno come linea. Nel 3:2 coincide con i terzi. Non si sono trovati studi."
+			"desc": "Il rabatment inserisce un quadrato a un’estremità della foto e usa il suo lato interno come linea. Nel 3:2 coincide con i terzi. Non si sono trovati studi.",
+			"find": [
+				"rabatment",
+				"rabatment photography",
+				"rabatment of rectangle",
+				"rabatment in art",
+				"ribaltamento del lato corto"
+			]
 		},
 		"room-ahead": {
 			"title": "Lead room: lo spazio davanti al soggetto",
 			"desc": "Lead room è lo spazio davanti a un soggetto che guarda o si muove verso un lato. Che cosa cambia se lo spazio resta dietro, e che cosa dicono gli studi.",
-			"term": "lead room"
+			"term": "lead room",
+			"find": [
+				"lead room",
+				"lead room photography",
+				"lead room meaning",
+				"spazio davanti al soggetto",
+				"spazio davanti allo sguardo ritratto",
+				"persona che guarda fuori dalla foto",
+				"da che parte deve guardare la persona",
+				"da che lato deve guardare",
+				"persona che guarda di lato",
+				"spazio davanti al viso"
+			]
 		},
 		"subject-size": {
 			"title": "Riempire l’inquadratura o mostrare il luogo",
-			"desc": "Riempire l’inquadratura mostra i dettagli del soggetto, restare lontano mostra il luogo. Avvicinarsi, zoomare o ritagliare: che cosa cambia nella foto."
+			"desc": "Riempire l’inquadratura mostra i dettagli del soggetto, restare lontano mostra il luogo. Avvicinarsi, zoomare o ritagliare: che cosa cambia nella foto.",
+			"find": [
+				"riempire l'inquadratura",
+				"quanto deve essere grande il soggetto nella foto",
+				"avvicinarsi al soggetto o usare lo zoom",
+				"soggetto piccolo nella foto"
+			]
 		},
 		"negative-space": {
 			"title": "Spazio negativo e minimalismo in fotografia",
 			"desc": "Lo spazio negativo è la zona uniforme intorno al soggetto: cielo, acqua, nebbia, un muro. Che cosa cambia in una foto minimalista e che cosa si perde.",
-			"term": "spazio negativo"
+			"term": "spazio negativo",
+			"find": [
+				"spazio negativo fotografia",
+				"fotografia minimalista",
+				"minimalismo nella fotografia",
+				"spazio negativo significato",
+				"spazio negativo foto",
+				"sfondo disordinato",
+				"sfondo confuso",
+				"troppe cose nella foto"
+			]
 		},
 		"edges": {
 			"title": "Bordi dell’inquadratura: tagli e tangenti",
-			"desc": "Vicino ai bordi dell’inquadratura una cosa può restare intera, essere tagliata o toccare appena il margine (tangente). Che effetto fa ciascun caso."
+			"desc": "Vicino ai bordi dell’inquadratura una cosa può restare intera, essere tagliata o toccare appena il margine (tangente). Che effetto fa ciascun caso.",
+			"find": [
+				"bordi dell'inquadratura",
+				"tangenti in fotografia",
+				"soggetto tagliato nella foto",
+				"elementi di disturbo ai bordi della foto"
+			]
 		},
 		"headroom-and-cuts": {
 			"title": "Primo piano, mezzo busto, figura intera: i tagli",
 			"desc": "Primo piano, mezzo busto o figura intera: quanto spazio lasciare sopra la testa e dove tagliare il corpo. Non si sono trovati studi su queste abitudini.",
-			"term": "primo piano, figura intera"
+			"term": "primo piano, figura intera",
+			"find": [
+				"primo piano mezzo busto figura intera",
+				"foto primo piano mezzo busto e figura intera",
+				"piani fotografici",
+				"ritaglio foto ritratto",
+				"headroom cinema",
+				"dove tagliare un ritratto",
+				"persone tagliate",
+				"testa tagliata",
+				"piedi e gambe tagliati"
+			]
 		},
 		"horizon-placement": {
 			"title": "Linea dell’orizzonte in fotografia: alta o bassa",
-			"desc": "La linea dell’orizzonte in alto dà spazio al terreno, in basso al cielo, a metà divide la foto in due. Come si sposta e che cosa dicono alcuni studi."
+			"desc": "La linea dell’orizzonte in alto dà spazio al terreno, in basso al cielo, a metà divide la foto in due. Come si sposta e che cosa dicono alcuni studi.",
+			"find": [
+				"linea dell orizzonte in fotografia",
+				"linea orizzonte foto",
+				"linea orizzonte alta",
+				"linea dell orizzonte sul mare",
+				"orizzonte alto o basso",
+				"troppo cielo",
+				"cielo o terra"
+			]
 		},
 		"balance": {
 			"title": "Peso visivo ed equilibrio in fotografia",
-			"desc": "Peso visivo ed equilibrio in una foto: perché le cose grandi, chiare o colorate sembrano tirare da una parte, e che cosa hanno trovato gli studi."
+			"desc": "Peso visivo ed equilibrio in una foto: perché le cose grandi, chiare o colorate sembrano tirare da una parte, e che cosa hanno trovato gli studi.",
+			"find": [
+				"peso visivo fotografia",
+				"equilibrio asimmetrico fotografia",
+				"peso visivo significato",
+				"peso visivo dei colori"
+			]
 		},
 		"groups": {
 			"title": "Gestalt e fotografia: vicinanza e numeri dispari",
 			"desc": "I principi della Gestalt in fotografia: le cose vicine o simili si vedono come un gruppo. E che cosa ha trovato l’unica grande prova sui numeri dispari.",
-			"term": "Gestalt"
+			"term": "Gestalt",
+			"find": [
+				"gestalt e fotografia",
+				"legge della vicinanza gestalt",
+				"regola dei dispari",
+				"principi della gestalt",
+				"legge della vicinanza esempi",
+				"regola dei numeri dispari fotografia",
+				"foto di gruppo",
+				"foto di famiglia",
+				"gruppo di persone",
+				"bella foto di gruppo"
+			]
 		},
 		"separation": {
 			"title": "Rapporto tra figura e sfondo in fotografia",
-			"desc": "Il rapporto tra figura e sfondo in una foto: il soggetto si stacca per luce, colore o nitidezza. Come cambiarlo e come nasce una silhouette."
+			"desc": "Il rapporto tra figura e sfondo in una foto: il soggetto si stacca per luce, colore o nitidezza. Come cambiarlo e come nasce una silhouette.",
+			"find": [
+				"rapporto tra figura e sfondo",
+				"figura e sfondo",
+				"silhouette fotografia tecnica",
+				"come fare silhouette fotografia",
+				"staccare il soggetto dallo sfondo",
+				"sfondo che distrae",
+				"soggetto che non risalta"
+			]
 		},
 		"frame-within-a-frame": {
 			"title": "Cornice naturale in fotografia: finestre e archi",
 			"desc": "Una cornice naturale è una finestra, un arco o dei rami intorno al soggetto: che cosa nasconde e che cosa aggiunge. Non si sono trovati studi diretti.",
-			"term": "cornice naturale"
+			"term": "cornice naturale",
+			"find": [
+				"cornice naturale in fotografia",
+				"cornice naturale foto",
+				"una cornice nella cornice",
+				"framing foto"
+			]
 		},
 		"aspect-ratio": {
 			"title": "Rapporto d’aspetto in fotografia: 3:2, 4:3, 1:1",
 			"desc": "Il rapporto d’aspetto confronta il lato lungo e il lato corto di una foto: 3:2, 4:3, 16:9 o 1:1. Che cosa si perde passando da un formato all’altro.",
-			"term": "rapporto d’aspetto"
+			"term": "rapporto d’aspetto",
+			"find": [
+				"rapporto d aspetto fotografia",
+				"rapporto d aspetto 3 2",
+				"rapporto d'aspetto 16 9",
+				"proporzioni foto orizzontale",
+				"proporzioni foto verticale",
+				"foto verticale o orizzontale",
+				"stampa 10x15",
+				"formato foto per Instagram",
+				"dimensioni foto Instagram",
+				"formato storie Instagram"
+			]
 		},
 		"straight-lines": {
 			"title": "Linee diagonali e orizzontali in fotografia",
 			"desc": "Linee orizzontali, verticali e diagonali nella foto: che cosa cambia quando ti sposti. In una prova quelle oblique sembravano più in movimento.",
-			"term": "diagonali"
+			"term": "diagonali",
+			"find": [
+				"linee diagonali fotografia",
+				"linee orizzontali fotografia",
+				"foto con linee diagonali",
+				"linee oblique significato",
+				"linee diagonali foto"
+			]
 		},
 		"angles": {
 			"title": "Angoli in fotografia: gradi, linee e diagonali",
-			"desc": "Gli angoli in fotografia: come si misura la pendenza di una linea, che pendenza ha la diagonale in 3:2, 4:3 e 16:9 e che cosa cambia quando ti sposti."
+			"desc": "Gli angoli in fotografia: come si misura la pendenza di una linea, che pendenza ha la diagonale in 3:2, 4:3 e 16:9 e che cosa cambia quando ti sposti.",
+			"find": [
+				"angoli fotografia",
+				"geometria fotografia",
+				"angolo della diagonale 3:2 e 16:9",
+				"pendenza 45 gradi in percentuale"
+			]
 		},
 		"level-and-tilt": {
 			"title": "Foto con orizzonte storto e angolo olandese",
 			"desc": "Un orizzonte storto di poco si nota facilmente, un’inclinazione grande (angolo olandese) può sembrare una scelta. Quanto si perde a raddrizzare la foto.",
-			"term": "orizzonte storto"
+			"term": "orizzonte storto",
+			"find": [
+				"foto orizzonte storto",
+				"angolo olandese",
+				"inquadratura angolo olandese",
+				"tecnica dell angolo olandese",
+				"angolo olandese cinema",
+				"foto non dritta"
+			]
 		},
 		"leading-lines": {
 			"title": "Linee guida in fotografia: leading lines e studi",
 			"desc": "Le linee guida in fotografia sono sentieri, muri o ringhiere che vanno verso il soggetto. Guidano davvero l’occhio? Gli studi concordano solo in parte.",
-			"term": "leading lines"
+			"term": "leading lines",
+			"find": [
+				"linee guida in fotografia",
+				"linee guida foto",
+				"leading lines photography",
+				"linee guida fotografia",
+				"linee che portano al soggetto",
+				"strade e sentieri"
+			]
 		},
 		"implied-lines": {
 			"title": "Linee di forza in fotografia: quelle implicite",
-			"desc": "Alcune linee di forza di una foto non sono disegnate: uno sguardo, un braccio che indica, più cose in fila. Come nascono e quanto le segue chi guarda."
+			"desc": "Alcune linee di forza di una foto non sono disegnate: uno sguardo, un braccio che indica, più cose in fila. Come nascono e quanto le segue chi guarda.",
+			"find": [
+				"linee di forza fotografia",
+				"linee di forza foto",
+				"linee di forza immagine",
+				"linee implicite fotografia",
+				"direzione dello sguardo in una foto"
+			]
 		},
 		"curves": {
 			"title": "Linee curve in fotografia: la S e gli studi",
-			"desc": "Una linea curva può essere un arco, una S o un’onda. La linea della bellezza di Hogarth, e che cosa hanno trovato gli studi su forme curve e forme a punta."
+			"desc": "Una linea curva può essere un arco, una S o un’onda. La linea della bellezza di Hogarth, e che cosa hanno trovato gli studi su forme curve e forme a punta.",
+			"find": [
+				"linee curve in fotografia",
+				"linea serpentina hogarth",
+				"linee curve foto",
+				"curve in foto",
+				"linea della bellezza hogarth"
+			]
 		},
 		"spirals": {
 			"title": "Tipi di spirali geometriche: Archimede e aurea",
-			"desc": "Due tipi di spirali: quella di Archimede, con giri a distanza uguale, e quella logaritmica, che cresce. Come misurare in una foto se una spirale è aurea."
+			"desc": "Due tipi di spirali: quella di Archimede, con giri a distanza uguale, e quella logaritmica, che cresce. Come misurare in una foto se una spirale è aurea.",
+			"find": [
+				"tipi di spirali geometriche",
+				"spirale di archimede in natura",
+				"spirale logaritmica in natura",
+				"spirale logaritmica e sezione aurea",
+				"cosa sono le spirali in natura",
+				"come capire se una spirale è aurea"
+			]
 		},
 		"triangles": {
 			"title": "Composizione triangolare: i triangoli nelle foto",
 			"desc": "Nella composizione triangolare tre cose che risaltano formano un triangolo immaginario. Che cosa dicono gli studi sulla punta in alto o in basso.",
-			"term": "composizione triangolare"
+			"term": "composizione triangolare",
+			"find": [
+				"composizione triangolare",
+				"composizione piramidale significato",
+				"composizione piramidale",
+				"composizione su base triangolare"
+			]
 		},
 		"shapes": {
 			"title": "Forme geometriche in fotografia: cerchi e ovali",
-			"desc": "Forme geometriche nelle foto: un cerchio visto di sbieco diventa un ovale. In molte prove le forme rotonde sono piaciute un po’ più di quelle spigolose."
+			"desc": "Forme geometriche nelle foto: un cerchio visto di sbieco diventa un ovale. In molte prove le forme rotonde sono piaciute un po’ più di quelle spigolose.",
+			"find": [
+				"forme geometriche fotografia",
+				"forme fotografia",
+				"cerchi in fotografia",
+				"cerchio che diventa ovale prospettiva"
+			]
 		},
 		"symmetry": {
 			"title": "Simmetria nella fotografia e riflessi nell’acqua",
-			"desc": "La simmetria nella fotografia: due metà a specchio, forme che girano, riflessi nell’acqua. In due studi piacevano di più i paesaggi non specchiati."
+			"desc": "La simmetria nella fotografia: due metà a specchio, forme che girano, riflessi nell’acqua. In due studi piacevano di più i paesaggi non specchiati.",
+			"find": [
+				"simmetria nella fotografia",
+				"regola della simmetria fotografia",
+				"fotografare i riflessi",
+				"simmetria in una foto"
+			]
 		},
 		"patterns": {
 			"title": "Ritmo, pattern e texture in fotografia",
 			"desc": "Un pattern è qualcosa che si ripete, il ritmo è la spaziatura, la texture è la superficie. Che effetto fa un elemento diverso, e da dove viene il moiré.",
-			"term": "pattern, texture"
+			"term": "pattern, texture",
+			"find": [
+				"ritmo fotografia",
+				"pattern significato in fotografia",
+				"texture significato in fotografia",
+				"effetto moiré fotografia",
+				"effetto moire foto",
+				"ripetizione in fotografia"
+			]
 		},
 		"natural-geometry": {
 			"title": "Frattali in natura: esempi, forme e foto",
-			"desc": "I frattali in natura sono forme che si ripetono in grandezze diverse: rami, felci, nuvole. Quanto dettaglio piace alle persone, secondo diversi studi."
+			"desc": "I frattali in natura sono forme che si ripetono in grandezze diverse: rami, felci, nuvole. Quanto dettaglio piace alle persone, secondo diversi studi.",
+			"find": [
+				"frattali in natura",
+				"frattali in natura esempi",
+				"cosa sono i frattali in natura",
+				"geometria frattale in natura",
+				"forme frattali in natura",
+				"angolo aureo girasole"
+			]
 		},
 		"vanishing-points": {
 			"title": "Punto di fuga nelle foto: uno, due o tre punti",
-			"desc": "Il punto di fuga è dove sembrano incontrarsi le linee parallele. Prospettiva con uno, due o tre punti, e che cosa cambia se giri la fotocamera o cammini."
+			"desc": "Il punto di fuga è dove sembrano incontrarsi le linee parallele. Prospettiva con uno, due o tre punti, e che cosa cambia se giri la fotocamera o cammini.",
+			"find": [
+				"punto di fuga foto",
+				"linee di fuga fotografia",
+				"cos è la prospettiva in fotografia",
+				"prospettiva centrale foto",
+				"punto di fuga prospettiva",
+				"linee convergenti fotografia",
+				"binari del treno",
+				"corridoio lungo"
+			]
 		},
 		"distance-and-focal-length": {
 			"title": "Lunghezza focale in fotografia: zoom o distanza",
-			"desc": "La lunghezza focale cambia quanta scena entra nella foto, la distanza cambia i rapporti tra vicino e lontano. Da dove viene lo schiacciamento dei piani."
+			"desc": "La lunghezza focale cambia quanta scena entra nella foto, la distanza cambia i rapporti tra vicino e lontano. Da dove viene lo schiacciamento dei piani.",
+			"find": [
+				"lunghezza focale fotografia",
+				"schiacciamento dei piani fotografia",
+				"compressione dei piani fotografia",
+				"lunghezza focale cos'è",
+				"lunghezza focale equivalente 35mm",
+				"fattore di crop fotografia",
+				"grandangolo e teleobiettivo",
+				"che obiettivo comprare",
+				"quale lente scegliere",
+				"naso grande nei primi piani",
+				"viso deformato nei selfie",
+				"85 mm",
+				"24-70 mm",
+				"obbiettivo",
+				"50 mm",
+				"obiettivo 50 mm"
+			]
 		},
 		"camera-height": {
 			"title": "Inquadratura dal basso e dall’alto: gli effetti",
 			"desc": "L’inquadratura dal basso o dall’alto cambia lo sfondo e le forme. Dà davvero forza o debolezza a chi è ritratto? Gli studi lo confermano solo in parte.",
-			"term": "dal basso e dall’alto"
+			"term": "dal basso e dall’alto",
+			"find": [
+				"inquadratura dal basso",
+				"inquadratura dall'alto",
+				"inquadratura dal basso significato",
+				"inquadratura dal basso verso l'alto",
+				"inquadratura dall'alto verso il basso",
+				"inquadratura dall'alto come si chiama",
+				"flat lay",
+				"cibo dall'alto",
+				"foto a bambini e animali",
+				"bimbi",
+				"fotografare bambini in casa",
+				"foto di un neonato"
+			]
 		},
 		"converging-verticals": {
 			"title": "Linee cadenti in fotografia: raddrizzare i muri",
 			"desc": "Le linee cadenti compaiono quando punti la fotocamera in alto o in basso e i muri pendono. Come evitarle mentre scatti e che cosa si perde correggendole.",
-			"term": "linee cadenti"
+			"term": "linee cadenti",
+			"find": [
+				"linee cadenti fotografia",
+				"correzione linee cadenti",
+				"raddrizzare linee cadenti fotografia",
+				"linee cadenti prospettiva",
+				"distorsione prospettica foto",
+				"correzione prospettiva foto",
+				"palazzi storti",
+				"edifici inclinati"
+			]
 		},
 		"layers-and-depth": {
 			"title": "Profondità nelle foto: primo piano e sfondo",
 			"desc": "Una foto piatta può mostrare la profondità: primo piano, secondo piano e sfondo, sovrapposizione, grandezza, trama e foschia (prospettiva aerea).",
-			"term": "profondità nelle foto"
+			"term": "profondità nelle foto",
+			"find": [
+				"profondità foto",
+				"primo piano secondo piano sfondo",
+				"paesaggio primo piano secondo piano sfondo",
+				"prospettiva aerea fotografia",
+				"dare profondità a una foto",
+				"foto piatta"
+			]
 		},
 		"light-and-dark": {
 			"term": "high key e low key",
 			"title": "High key e low key: il contrasto dei toni",
-			"desc": "High key e low key in fotografia: come vedere chiaro e scuro come forme, quanti stop separano sole e ombra e quale parte della foto conserva i dettagli."
+			"desc": "High key e low key in fotografia: come vedere chiaro e scuro come forme, quanti stop separano sole e ombra e quale parte della foto conserva i dettagli.",
+			"find": [
+				"high key low key fotografia",
+				"high key fotografia",
+				"high key significato",
+				"low key foto",
+				"contrasto nella fotografia",
+				"foto cupa",
+				"foto luminosa e chiara"
+			]
 		},
 		"light-direction": {
 			"term": "controluce, luce laterale",
 			"title": "Direzione della luce: controluce, luce laterale",
-			"desc": "Controluce, luce frontale, laterale, dall’alto e dal basso: come fare una silhouette passo per passo e come trovare da dove viene la luce in una foto."
+			"desc": "Controluce, luce frontale, laterale, dall’alto e dal basso: come fare una silhouette passo per passo e come trovare da dove viene la luce in una foto.",
+			"find": [
+				"direzione della luce",
+				"luce laterale foto",
+				"luce rembrandt fotografia",
+				"come fare una foto in controluce",
+				"controluce foto",
+				"sole alle spalle del soggetto",
+				"viso in ombra"
+			]
 		},
 		"hard-and-soft-light": {
 			"title": "Luce dura e luce morbida in fotografia",
-			"desc": "Luce dura e luce morbida: la prima dà ombre nette, la seconda le sfuma. Le luci di ogni giorno in numeri e quanto la luce cala con la distanza."
+			"desc": "Luce dura e luce morbida: la prima dà ombre nette, la seconda le sfuma. Le luci di ogni giorno in numeri e quanto la luce cala con la distanza.",
+			"find": [
+				"luce dura e luce morbida",
+				"differenza tra luce dura e luce morbida",
+				"luce dura fotografia",
+				"luce morbida foto",
+				"sole forte",
+				"cielo nuvoloso",
+				"ombre sul viso",
+				"luce della finestra"
+			]
 		},
 		"shadows": {
 			"title": "Ombre in fotografia: bordo, lunghezza, colore",
-			"desc": "Ombre in fotografia: perché hanno un bordo chiaro, perché all’aperto sembrano azzurre, quanto sono lunghe e come schiarirle o lasciarle nere."
+			"desc": "Ombre in fotografia: perché hanno un bordo chiaro, perché all’aperto sembrano azzurre, quanto sono lunghe e come schiarirle o lasciarle nere.",
+			"find": [
+				"la mia ombra nella foto",
+				"perché le ombre sono blu",
+				"giochi di luce e ombra",
+				"luce tra le foglie",
+				"ombre di notte",
+				"foto di ombre",
+				"sagoma dell'ombra",
+				"penombra"
+			]
 		},
 		"time-of-day": {
 			"term": "ora d’oro, ora blu",
 			"title": "Ora d’oro, ora blu e mezzogiorno in fotografia",
-			"desc": "Ora d’oro e ora blu in fotografia: come cambia la luce da mezzogiorno alla notte, quanto sale il sole nelle stagioni e come sapere dove si troverà."
+			"desc": "Ora d’oro e ora blu in fotografia: come cambia la luce da mezzogiorno alla notte, quanto sale il sole nelle stagioni e come sapere dove si troverà.",
+			"find": [
+				"ora d oro fotografia",
+				"ora blu fotografia",
+				"golden hour cos'è",
+				"ora blu cos'è",
+				"ora blu significato",
+				"ora d'oro significato",
+				"tramonto",
+				"alba",
+				"mezzogiorno",
+				"giornata nuvolosa",
+				"crepuscolo",
+				"foto di sera",
+				"sorgere del sole"
+			]
 		},
 		"colour-harmony": {
 			"title": "Colori complementari nelle foto: ruota e armonia",
 			"desc": "Colori complementari, analoghi o uno solo: come leggere una foto sulla ruota dei colori, e perché gli studi sull’armonia non sono d’accordo.",
-			"term": "armonia dei colori"
+			"term": "armonia dei colori",
+			"find": [
+				"colori complementari foto",
+				"armonia dei colori",
+				"ruota dei colori complementari",
+				"ruota dei colori",
+				"colori analoghi fotografia",
+				"colori che stanno bene insieme",
+				"abbinare i colori"
+			]
 		},
 		"colour-accents": {
 			"title": "Contrasto di colori nelle foto: caldi e freddi",
-			"desc": "Una macchia di colore può risaltare su uno sfondo tranquillo. Il contrasto tra colori caldi e freddi, la proporzione 60-30-10 e che cosa dicono gli studi."
+			"desc": "Una macchia di colore può risaltare su uno sfondo tranquillo. Il contrasto tra colori caldi e freddi, la proporzione 60-30-10 e che cosa dicono gli studi.",
+			"find": [
+				"foto contrasto di colori",
+				"colori caldi e freddi quali sono",
+				"contrasto di colori significato",
+				"colori caldi e freddi",
+				"regola 60 30 10 fotografia"
+			]
 		},
 		"exposure": {
 			"title": "Triangolo dell’esposizione: stop e regola del 16",
-			"desc": "Il triangolo dell’esposizione: diaframma, tempo e ISO decidono quanto è chiara la foto, e uno compensa l’altro. Con esempi in stop e la regola del 16."
+			"desc": "Il triangolo dell’esposizione: diaframma, tempo e ISO decidono quanto è chiara la foto, e uno compensa l’altro. Con esempi in stop e la regola del 16.",
+			"find": [
+				"triangolo dell'esposizione",
+				"triangolo dell'esposizione fotografia",
+				"esposizione fotografica cos è",
+				"come funziona il triangolo dell esposizione",
+				"stop fotografia",
+				"regola del 16 fotografia",
+				"foto troppo scura",
+				"foto scure",
+				"foto troppo chiara",
+				"foto troppo chiare",
+				"sottoesposta",
+				"sovraesposta",
+				"foto con troppa luce",
+				"foto buia",
+				"sovraesposizione",
+				"foto tutta bianca",
+				"foto tutta nera",
+				"foto troppo luminosa"
+			]
 		},
 		"aperture": {
 			"title": "Diaframma in fotografia: i numeri f spiegati",
-			"desc": "Il diaframma è l’apertura dentro l’obiettivo. Che cosa vogliono dire f/2,8 e f/16, e che cosa cambia nella luce, nello sfondo e nella nitidezza."
+			"desc": "Il diaframma è l’apertura dentro l’obiettivo. Che cosa vogliono dire f/2,8 e f/16, e che cosa cambia nella luce, nello sfondo e nella nitidezza.",
+			"find": [
+				"diaframma fotografia",
+				"diaframma fotografia come funziona",
+				"apertura diaframma e profondità di campo",
+				"fotografia diaframma aperto e chiuso",
+				"scala diaframma fotografia",
+				"diaframma fotografia cos è",
+				"sfondo sfocato"
+			]
 		},
 		"shutter-speed": {
 			"title": "Tempo di scatto in fotografia: mosso e panning",
-			"desc": "Il tempo di scatto dice per quanto la fotocamera raccoglie la luce: se è breve ferma il movimento, se è lungo lascia scie. Tempi indicativi e panning."
+			"desc": "Il tempo di scatto dice per quanto la fotocamera raccoglie la luce: se è breve ferma il movimento, se è lungo lascia scie. Tempi indicativi e panning.",
+			"find": [
+				"tempo di scatto fotografia",
+				"tempi di scatto fotografia",
+				"tempi di scatto in movimento",
+				"tecnica panning fotografia",
+				"velocità otturatore in fotografia",
+				"tempo di scatto lento",
+				"tempo di esposizione fotografia",
+				"persone mosse",
+				"sport e azione",
+				"uccelli in volo",
+				"bambini che corrono",
+				"bimbi",
+				"cane in movimento",
+				"bambino mosso",
+				"figli sempre sfocati",
+				"fotografia sportiva"
+			]
 		},
 		"iso": {
 			"title": "ISO in fotografia: significato e rumore",
 			"desc": "In fotografia l’ISO rende l’immagine più chiara senza aggiungere luce. Perché con ISO alti si vede di più il rumore, e come funziona l’ISO automatico.",
-			"term": "rumore digitale"
+			"term": "rumore digitale",
+			"find": [
+				"iso fotografia",
+				"iso fotografia significato",
+				"iso cosa sono fotografia",
+				"rumore digitale iso",
+				"iso alti o bassi",
+				"iso nella fotografia",
+				"poca luce",
+				"stanza buia",
+				"foto sgranata",
+				"iso in casa",
+				"foto sgranate di notte",
+				"foto granulosa",
+				"foto brutte di sera"
+			]
 		},
 		"exposure-modes": {
 			"title": "Modalità PASM: priorità di diaframma e manuale",
 			"desc": "Programma, priorità di diaframma, priorità dei tempi, manuale: che cosa scegli tu e che cosa sceglie la fotocamera, e che cosa succede se cambia la luce.",
-			"term": "P, A, S, M"
+			"term": "P, A, S, M",
+			"find": [
+				"priorità di diaframma",
+				"modalità pasm",
+				"priorità di diaframma cosa significa",
+				"quando usare la priorità di diaframma",
+				"modalità manuale macchina fotografica",
+				"priorita dei tempi",
+				"modalità automatica"
+			]
 		},
 		"metering": {
 			"title": "Misurazione dell’esposizione: spot e matrix",
 			"desc": "Nella misurazione dell’esposizione la fotocamera legge tutta la scena (matrix), il centro o un punto (spot). Che cosa cambia e come si blocca il valore.",
-			"term": "misurazione esposimetrica"
+			"term": "misurazione esposimetrica",
+			"find": [
+				"misurazione dell esposizione",
+				"misurazione spot fotografia",
+				"misurazione esposimetrica spot",
+				"misurazione esposimetrica matrix",
+				"blocco esposizione",
+				"cartoncino grigio 18",
+				"toccare lo schermo per la luminosità",
+				"AEL"
+			]
 		},
 		"exposure-compensation": {
 			"title": "Compensazione dell’esposizione: come funziona",
-			"desc": "Con la compensazione dell’esposizione chiedi una foto più chiara o più scura. Perché la neve viene grigia, quale impostazione cambia e che cosa fa in M."
+			"desc": "Con la compensazione dell’esposizione chiedi una foto più chiara o più scura. Perché la neve viene grigia, quale impostazione cambia e che cosa fa in M.",
+			"find": [
+				"compensazione esposizione",
+				"come funziona la compensazione dell'esposizione",
+				"quando usare la compensazione dell'esposizione",
+				"cos è la compensazione dell esposizione",
+				"compensazione esposizione in manuale",
+				"ghiera compensazione esposizione",
+				"la foto viene troppo scura",
+				"foto troppo chiara",
+				"foto troppo chiare",
+				"sottoesposta",
+				"sovraesposta",
+				"viso scuro",
+				"EV",
+				"foto buia",
+				"sovraesposizione"
+			]
 		},
 		"histogram-and-clipping": {
 			"title": "Istogramma in fotografia: come leggerlo",
-			"desc": "Come leggere l’istogramma di una foto: ombre a sinistra, luci a destra. Quando un mucchio contro il bordo segnala alte luci bruciate o neri senza dettagli."
+			"desc": "Come leggere l’istogramma di una foto: ombre a sinistra, luci a destra. Quando un mucchio contro il bordo segnala alte luci bruciate o neri senza dettagli.",
+			"find": [
+				"istogramma fotografia",
+				"come leggere istogramma fotografia",
+				"istogramma fotografia digitale",
+				"alte luci bruciate",
+				"istogramma rgb fotografia",
+				"clipping fotografia",
+				"grafico della luminosità",
+				"foto bruciata",
+				"cielo tutto bianco"
+			]
 		},
 		"dynamic-range": {
 			"title": "Gamma dinamica in fotografia: cielo e terreno",
-			"desc": "La gamma dinamica è la distanza tra la parte più scura e la più chiara. I modi per fotografare un cielo chiaro su un terreno scuro, e che cosa costano."
+			"desc": "La gamma dinamica è la distanza tra la parte più scura e la più chiara. I modi per fotografare un cielo chiaro su un terreno scuro, e che cosa costano.",
+			"find": [
+				"gamma dinamica in fotografia",
+				"gamma dinamica cos è",
+				"gamma dinamica fotocamere",
+				"cielo bruciato nelle foto",
+				"cielo bianco",
+				"cielo troppo chiaro",
+				"AEB"
+			]
 		},
 		"long-exposure": {
 			"title": "Lunga esposizione: foto di acqua, stelle e luci",
-			"desc": "Nella lunga esposizione l’acqua diventa liscia e le stelle diventano linee. Tempi per l’acqua e per il cielo, regola del 500, filtri ND e treppiede."
+			"desc": "Nella lunga esposizione l’acqua diventa liscia e le stelle diventano linee. Tempi per l’acqua e per il cielo, regola del 500, filtri ND e treppiede.",
+			"find": [
+				"lunga esposizione foto",
+				"effetto seta acqua foto",
+				"regola del 500 fotografia",
+				"foto lunga esposizione stelle",
+				"foto lunga esposizione di giorno",
+				"tempo di scatto bulb",
+				"cascata",
+				"via lattea",
+				"cielo stellato",
+				"scie luminose delle auto",
+				"astrofotografia"
+			]
 		},
 		"flash": {
 			"title": "Flash in fotografia: tempi, rimbalzo, ombre",
-			"desc": "Il flash illumina molto le cose vicine e poco quelle lontane. Luce di rimbalzo, seconda tendina, tempo di sincronizzazione e che cosa costa ogni scelta."
+			"desc": "Il flash illumina molto le cose vicine e poco quelle lontane. Luce di rimbalzo, seconda tendina, tempo di sincronizzazione e che cosa costa ogni scelta.",
+			"find": [
+				"flash fotografia",
+				"tempo di sincronizzazione flash",
+				"sincronizzare flash sulla seconda tendina",
+				"tempi di scatto con flash",
+				"flash di rimbalzo",
+				"compensazione esposizione flash",
+				"occhi rossi",
+				"flash esterno"
+			]
 		},
 		"depth-of-field": {
 			"title": "Profondità di campo in fotografia: come cambia",
 			"desc": "La profondità di campo è la parte della scena che sembra nitida. Esempi in metri di come la cambiano il diaframma, la distanza e la lunghezza focale.",
-			"term": "profondità di campo"
+			"term": "profondità di campo",
+			"find": [
+				"profondità di campo fotografia",
+				"cos è la profondità di campo in fotografia",
+				"profondità di campo e diaframma",
+				"profondità di campo e lunghezza focale",
+				"iperfocale cos è",
+				"profondità di campo esempi",
+				"sfondo sfocato",
+				"tutto nitido",
+				"foto di gruppo nitida",
+				"tutti a fuoco",
+				"foto di gruppo sfocata",
+				"due persone a fuoco"
+			]
 		},
 		"focus-modes": {
 			"title": "AF singolo o continuo: AF-S, AF-C e Servo",
 			"desc": "L’AF singolo (AF-S, One-Shot) mette a fuoco una volta, l’AF continuo (AF-C, Servo) segue il soggetto. In quali situazioni sbaglia ciascuna modalità.",
-			"term": "AF-S e AF-C"
+			"term": "AF-S e AF-C",
+			"find": [
+				"af singolo o continuo",
+				"autofocus singolo o continuo",
+				"af-s af-c sony",
+				"af s af c nikon",
+				"autofocus continuo",
+				"one shot o servo canon",
+				"afs o afc",
+				"foto fuori fuoco",
+				"soggetto in movimento"
+			]
 		},
 		"focus-areas": {
 			"title": "Punti di messa a fuoco: area, zona, occhi",
 			"desc": "Con un punto di messa a fuoco piccolo decidi tu, con un’area ampia sceglie la fotocamera. Come funziona la ricerca degli occhi e quando può sbagliare.",
-			"term": "punti di messa a fuoco"
+			"term": "punti di messa a fuoco",
+			"find": [
+				"punti di messa a fuoco",
+				"cosa sono i punti di messa a fuoco",
+				"punti di messa a fuoco canon",
+				"punti di messa a fuoco nikon",
+				"messa a fuoco sugli occhi",
+				"mettere a fuoco e ricomporre",
+				"foto fuori fuoco",
+				"messa a fuoco sbagliata",
+				"riconoscimento del volto",
+				"soggetto sfocato e sfondo nitido"
+			]
 		},
 		"manual-focus": {
 			"title": "Messa a fuoco manuale e focus peaking",
 			"desc": "Con la messa a fuoco manuale giri tu l’anello. Come aiutano la vista ingrandita e i contorni colorati (focus peaking), e che cosa può andare storto.",
-			"term": "messa a fuoco manuale"
+			"term": "messa a fuoco manuale",
+			"find": [
+				"messa a fuoco manuale",
+				"focus peaking cos'è",
+				"messa a fuoco manuale o automatica",
+				"focus peaking",
+				"messa a fuoco a zona",
+				"la fotocamera non mette a fuoco",
+				"fotografia di strada",
+				"foto di strada"
+			]
 		},
 		"camera-shake": {
 			"title": "Micromosso in fotografia: come riconoscerlo",
 			"desc": "Il micromosso nasce dai piccoli movimenti delle mani. Come riconoscerlo in una foto e che cosa fanno un tempo più breve, lo stabilizzatore e un appoggio.",
-			"term": "evitare il micromosso"
+			"term": "evitare il micromosso",
+			"find": [
+				"micromosso fotografia",
+				"evitare il micromosso",
+				"tempo di scatto per evitare mosso",
+				"tempo di scatto e lunghezza focale",
+				"stabilizzatore immagine fotocamera",
+				"foto mosse",
+				"le foto vengono sfocate",
+				"mani che tremano",
+				"cavalletto",
+				"foto sfocate di sera",
+				"come impugnare la macchina fotografica",
+				"tenere ferma la macchina fotografica",
+				"tenere fermo il telefono",
+				"non muoversi quando si scatta"
+			]
 		},
 		"burst-and-timer": {
 			"title": "Scatto a raffica, scatto singolo e autoscatto",
-			"desc": "Lo scatto a raffica dà più momenti tra cui scegliere e più file da guardare. Quando servono l’autoscatto di 2 o 10 secondi e lo scatto a intervalli."
+			"desc": "Lo scatto a raffica dà più momenti tra cui scegliere e più file da guardare. Quando servono l’autoscatto di 2 o 10 secondi e lo scatto a intervalli.",
+			"find": [
+				"scatto a raffica",
+				"autoscatto",
+				"scatto continuo macchina fotografica",
+				"scatto a intervalli time-lapse",
+				"timelapse",
+				"farsi una foto da soli"
+			]
 		},
 		"shutter-type": {
 			"title": "Otturatore elettronico o meccanico: differenze",
 			"desc": "L’otturatore elettronico può essere silenzioso, ma può piegare le cose in movimento (rolling shutter) o dare strisce. Il meccanico fa rumore e si consuma.",
-			"term": "rolling shutter"
+			"term": "rolling shutter",
+			"find": [
+				"otturatore elettronico o meccanico",
+				"differenza tra otturatore elettronico e meccanico",
+				"otturatore elettronico prima tendina",
+				"otturatore elettronico svantaggi",
+				"rolling shutter fotografia",
+				"banding otturatore elettronico",
+				"scatto silenzioso",
+				"strisce con le luci led"
+			]
 		},
 		"lens-traits": {
 			"title": "Aberrazione cromatica e flare in fotografia",
 			"desc": "Bordi colorati (aberrazione cromatica), linee curvate, angoli scuri, flare: che cosa aggiunge l’obiettivo a una foto e che cosa costano le correzioni.",
-			"term": "aberrazione cromatica, flare"
+			"term": "aberrazione cromatica, flare",
+			"find": [
+				"aberrazione cromatica fotografia",
+				"distorsione obiettivo fotografico",
+				"vignettatura in fotografia",
+				"flare fotografia cos è",
+				"distorsione a barilotto e cuscinetto",
+				"aberrazione cromatica cos'è",
+				"difetti della lente",
+				"frange viola",
+				"angoli scuri nella foto",
+				"obbiettivo"
+			]
 		},
 		"filters": {
 			"title": "Filtri fotografici: polarizzatore, ND, mist",
 			"desc": "A che cosa servono i filtri fotografici: il polarizzatore attenua certi riflessi, l’ND toglie luce, il digradante scurisce il cielo, il mist crea un alone.",
-			"term": "polarizzatore, ND"
+			"term": "polarizzatore, ND",
+			"find": [
+				"filtri fotografici",
+				"filtro polarizzatore a cosa serve",
+				"filtro nd a cosa serve",
+				"filtro polarizzatore come funziona",
+				"filtro nd 1000 a cosa serve",
+				"filtro nd variabile a cosa serve",
+				"togliere i riflessi dal vetro",
+				"fotografare attraverso una finestra"
+			]
 		},
 		"close-up": {
 			"title": "Macrofotografia: obiettivi e tubi di prolunga",
 			"desc": "Nella macrofotografia è nitida solo una fetta sottile del soggetto. Che cosa vuol dire 1:1, come avvicinarsi e perché i piccoli movimenti si vedono di più.",
-			"term": "macrofotografia"
+			"term": "macrofotografia",
+			"find": [
+				"macrofotografia",
+				"fotografia macro cos'è",
+				"fotografia macro",
+				"macrofotografia significato",
+				"macrofotografia attrezzatura",
+				"macrofotografia obiettivi",
+				"fiori",
+				"insetti",
+				"gioielli",
+				"oggetti piccoli"
+			]
 		},
 		"white-balance": {
 			"title": "Bilanciamento del bianco in fotografia: cos’è",
-			"desc": "Il bilanciamento del bianco dice alla fotocamera quale luce considerare bianca. Che cosa fanno Automatico, Nuvoloso, Ombra e Tungsteno."
+			"desc": "Il bilanciamento del bianco dice alla fotocamera quale luce considerare bianca. Che cosa fanno Automatico, Nuvoloso, Ombra e Tungsteno.",
+			"find": [
+				"bilanciamento del bianco fotografia",
+				"cos è il bilanciamento del bianco in fotografia",
+				"bilanciamento del bianco macchina fotografica",
+				"bilanciamento del bianco canon",
+				"bilanciamento del bianco automatico",
+				"bilanciamento bianco",
+				"foto troppo gialla",
+				"foto troppo blu",
+				"foto arancioni in casa",
+				"colori sbagliati",
+				"WB",
+				"foto azzurrina",
+				"foto troppo fredda",
+				"foto arancione",
+				"viso arancione"
+			]
 		},
 		"kelvin-and-tint": {
 			"title": "Temperatura colore in fotografia: kelvin e tinta",
 			"desc": "La temperatura colore si indica in kelvin: numeri bassi per la luce arancione, alti per quella blu. Che cosa fa la tinta e perché i passi non sono uguali.",
-			"term": "temperatura colore"
+			"term": "temperatura colore",
+			"find": [
+				"temperatura colore fotografia",
+				"gradi kelvin foto",
+				"temperatura colore gradi kelvin",
+				"scala temperatura colore kelvin",
+				"temperatura colore luce naturale"
+			]
 		},
 		"custom-white-balance": {
 			"title": "Bilanciamento del bianco con cartoncino grigio",
 			"desc": "Il bilanciamento del bianco con un cartoncino grigio, passo per passo: che cosa misura la fotocamera, e perché sparisce anche il colore di un tramonto.",
-			"term": "cartoncino grigio"
+			"term": "cartoncino grigio",
+			"find": [
+				"bilanciamento del bianco con cartoncino grigio",
+				"bilanciamento del bianco personalizzato",
+				"bilanciamento del bianco manuale",
+				"cartoncino grigio per fotografia",
+				"bilanciamento del bianco personalizzato canon",
+				"cartoncino grigio medio fotografia"
+			]
 		},
 		"mixed-light": {
 			"title": "Luce mista in fotografia: lampada e finestra",
 			"desc": "Luce mista: una lampada e una finestra nella stessa foto hanno due colori. Che cosa hanno scelto le persone negli studi, e come avvicinare le due luci.",
-			"term": "luce mista"
+			"term": "luce mista",
+			"find": [
+				"luce mista fotografia",
+				"bilanciamento del bianco con luce mista",
+				"foto gialle in casa",
+				"luce calda e fredda nella stessa foto",
+				"luce gialla della lampada"
+			]
 		},
 		"picture-styles": {
 			"title": "Simulazioni pellicola Fujifilm e stili foto",
-			"desc": "Simulazioni pellicola Fujifilm, Picture Style, Picture Control, Creative Look: ricette di colore e contrasto per il JPEG. Il RAW conserva i dati originali."
+			"desc": "Simulazioni pellicola Fujifilm, Picture Style, Picture Control, Creative Look: ricette di colore e contrasto per il JPEG. Il RAW conserva i dati originali.",
+			"find": [
+				"simulazioni pellicola fujifilm",
+				"picture style canon",
+				"picture control nikon",
+				"stili fotografici iphone",
+				"simulazioni pellicola",
+				"filtri per le foto",
+				"effetto vintage"
+			]
 		},
 		"black-and-white": {
 			"title": "Fotografia in bianco e nero: filtri e contrasto",
-			"desc": "Nella fotografia in bianco e nero restano solo chiaro e scuro. Che cosa fanno i filtri giallo, rosso e verde, e perché due colori danno lo stesso grigio."
+			"desc": "Nella fotografia in bianco e nero restano solo chiaro e scuro. Che cosa fanno i filtri giallo, rosso e verde, e perché due colori danno lo stesso grigio.",
+			"find": [
+				"fotografia in bianco e nero",
+				"filtro rosso foto bianco e nero",
+				"convertire foto in bianco e nero",
+				"fotografia in bianco e nero caratteristiche",
+				"fotografia digitale in bianco e nero",
+				"bn",
+				"b/n",
+				"foto grigia"
+			]
 		},
 		"in-camera-look": {
 			"title": "Impostazioni JPEG della fotocamera: cosa fanno",
-			"desc": "Le impostazioni JPEG della fotocamera: contrasto, nitidezza, schiaritura delle ombre, riduzione del rumore. Che cosa non si può più recuperare dal file."
+			"desc": "Le impostazioni JPEG della fotocamera: contrasto, nitidezza, schiaritura delle ombre, riduzione del rumore. Che cosa non si può più recuperare dal file.",
+			"find": [
+				"impostazioni jpeg della fotocamera",
+				"active d-lighting nikon",
+				"riduzione rumore iso elevati fotocamera",
+				"chiarezza e nitidezza nella fotocamera"
+			]
 		},
 		"raw-and-jpeg": {
 			"title": "RAW o JPEG: differenze, HEIF e peso dei file",
-			"desc": "RAW o JPEG: il RAW conserva più dati e va sviluppato, il JPEG è pronto subito e lascia meno margine. Che cosa cambia con l’HEIF e con la qualità JPEG."
+			"desc": "RAW o JPEG: il RAW conserva più dati e va sviluppato, il JPEG è pronto subito e lascia meno margine. Che cosa cambia con l’HEIF e con la qualità JPEG.",
+			"find": [
+				"raw o jpeg",
+				"raw o jpeg differenze",
+				"formato heif o jpeg",
+				"file raw cos'è",
+				"scattare in raw o jpeg",
+				"heif o raw",
+				"heic",
+				"aprire un file raw",
+				"jpg"
+			]
 		},
 		"colour-space": {
 			"title": "sRGB o Adobe RGB: lo spazio colore nelle foto",
 			"desc": "Lo spazio colore, sRGB o Adobe RGB, dice quali colori può descrivere un file. La profondità di bit dice quanto sono fini i gradini tra un colore e l’altro.",
-			"term": "sRGB, Adobe RGB"
+			"term": "sRGB, Adobe RGB",
+			"find": [
+				"srgb o adobe rgb",
+				"spazio colore srgb o adobe rgb",
+				"scattare in srgb o adobe rgb",
+				"profondità di bit fotografia",
+				"cos è la profondità di bit",
+				"colori diversi su un altro schermo"
+			]
 		},
 		"several-frames": {
 			"title": "Esposizione multipla, HDR e focus stacking",
 			"desc": "Esposizione multipla, HDR, modalità notte, focus stacking, panorama: come più scatti diventano una foto sola, e che cosa succede a quello che si muove.",
-			"term": "HDR, esposizione multipla"
+			"term": "HDR, esposizione multipla",
+			"find": [
+				"esposizione multipla",
+				"hdr fotografia cos è",
+				"bracketing fotografia",
+				"focus stacking",
+				"pixel shift cos'è",
+				"esposizione multipla fotografia",
+				"doppia esposizione",
+				"foto notturne con il cellulare",
+				"foto con lo smartphone",
+				"unire più foto"
+			]
 		},
 		"photo-data": {
 			"title": "Dati EXIF delle foto: data, luogo, impostazioni",
 			"desc": "Nei dati EXIF una foto può portare tempo di scatto, diaframma, ISO, data e posizione. Dove si leggono e come lasciare fuori il luogo quando la condividi.",
-			"term": "dati EXIF"
+			"term": "dati EXIF",
+			"find": [
+				"dati exif foto",
+				"dati exif foto cosa sono",
+				"metadati foto",
+				"metadati foto posizione",
+				"togliere posizione foto iphone",
+				"metadati foto come vederli",
+				"gps",
+				"nascondere la posizione",
+				"dove è stata scattata una foto"
+			]
 		},
 		"cropping": {
 			"title": "Crop in fotografia: significato e pixel persi",
 			"desc": "Crop vuol dire ritaglio: tagli via una parte della foto. Cambiano il formato, la grandezza del soggetto e lo spazio intorno, e restano meno pixel.",
-			"term": "crop"
+			"term": "crop",
+			"find": [
+				"crop fotografia significato",
+				"ritagliare foto",
+				"ritagliare immagini senza perdere qualità",
+				"crop in foto",
+				"effetto crop fotografia",
+				"tagliare una foto"
+			]
 		},
 		"turning-and-straightening": {
 			"title": "Raddrizzare una foto storta: quanto si perde",
-			"desc": "Raddrizzare una foto storta vuol dire ruotarla e tagliarne gli angoli: con 5 gradi, di una 3:2 resta circa il 79 per cento. E il ribaltamento a specchio."
+			"desc": "Raddrizzare una foto storta vuol dire ruotarla e tagliarne gli angoli: con 5 gradi, di una 3:2 resta circa il 79 per cento. E il ribaltamento a specchio.",
+			"find": [
+				"raddrizzare foto storta",
+				"ruotare foto di pochi gradi",
+				"raddrizzare foto",
+				"ruotare foto a specchio",
+				"raddrizzare orizzonte lightroom",
+				"capovolgere una foto",
+				"foto girata di lato",
+				"foto al contrario",
+				"selfie al contrario"
+			]
 		},
 		"tone-sliders": {
 			"title": "Alte luci e ombre: che cosa sono nelle foto",
-			"desc": "Le alte luci sono le parti chiare di una foto. Che cosa fanno i cursori Luci, Ombre, Bianchi e Neri, e perché nelle ombre schiarite si vede più rumore."
+			"desc": "Le alte luci sono le parti chiare di una foto. Che cosa fanno i cursori Luci, Ombre, Bianchi e Neri, e perché nelle ombre schiarite si vede più rumore.",
+			"find": [
+				"alte luci cosa sono",
+				"alte luci fotografia",
+				"alte luci lightroom",
+				"alte luci significato",
+				"schiarire foto",
+				"foto troppo scura",
+				"schiarire foto scure",
+				"scurire una foto"
+			]
 		},
 		"curves-and-contrast": {
 			"title": "Curva di viraggio: come cambia il contrasto",
 			"desc": "La curva di viraggio dice quanto diventa chiaro ogni tono di una foto. Che cosa fanno la forma a S, i neri sbiaditi e i livelli, e che cosa si perde.",
-			"term": "curva di viraggio"
+			"term": "curva di viraggio",
+			"find": [
+				"curva di viraggio",
+				"curva di viraggio lightroom",
+				"curve photoshop",
+				"curve lightroom",
+				"curva a s contrasto foto",
+				"livelli e curve foto",
+				"foto sbiadita",
+				"foto spenta"
+			]
 		},
 		"white-balance-in-editing": {
 			"title": "Bilanciamento del bianco in post-produzione",
 			"desc": "Il bilanciamento del bianco in post-produzione: i cursori temperatura e tinta, il clic su qualcosa di grigio, e perché un RAW lascia più margine del JPEG.",
-			"term": "post-produzione"
+			"term": "post-produzione",
+			"find": [
+				"bilanciamento del bianco post produzione",
+				"bilanciamento del bianco lightroom",
+				"bilanciamento del bianco camera raw",
+				"togliere dominante di colore da una foto",
+				"temperatura e tinta foto",
+				"foto troppo gialla",
+				"foto troppo blu"
+			]
 		},
 		"colour-sliders": {
 			"title": "Saturazione e vividezza: che differenza c’è",
 			"desc": "La saturazione cambia tutti i colori, la vividezza dà di più a quelli pallidi. Che cosa succede alla pelle e ai dettagli quando si spinge molto un colore.",
-			"term": "vividezza"
+			"term": "vividezza",
+			"find": [
+				"differenza saturazione e vividezza",
+				"saturazione foto cos è",
+				"tonalità saturazione luminosità foto",
+				"colori spenti",
+				"colori troppo forti"
+			]
 		},
 		"sharpening": {
 			"title": "Aumentare la nitidezza di una foto: cosa cambia",
-			"desc": "Aumentare la nitidezza di una foto rafforza contorni e rumore e non recupera una messa a fuoco sbagliata. In più: chiarezza e rimozione della foschia."
+			"desc": "Aumentare la nitidezza di una foto rafforza contorni e rumore e non recupera una messa a fuoco sbagliata. In più: chiarezza e rimozione della foschia.",
+			"find": [
+				"aumentare nitidezza foto",
+				"nitidezza foto cos'è",
+				"aumentare nitidezza foto sfocata",
+				"nitidezza foto",
+				"chiarezza fotografia",
+				"rimuovi foschia",
+				"recuperare una foto sfocata",
+				"maschera di contrasto"
+			]
 		},
 		"noise-reduction-and-grain": {
 			"title": "Riduzione del rumore e grana nelle foto",
 			"desc": "La riduzione del rumore leviga i puntini e, con loro, la trama fine. Rumore di luminanza e di colore, e che cosa fa la grana aggiunta di proposito.",
-			"term": "riduzione del rumore"
+			"term": "riduzione del rumore",
+			"find": [
+				"riduzione rumore foto",
+				"togliere rumore dalle foto",
+				"aggiungere grana alle foto",
+				"effetto grana foto",
+				"riduzione rumore digitale",
+				"grana fotografica",
+				"foto sgranata"
+			]
 		},
 		"blur-and-vignette": {
 			"title": "Sfocare lo sfondo di una foto o scurire i bordi",
 			"desc": "Sfocare lo sfondo di una foto dopo lo scatto, o scurirne gli angoli (vignettatura): come funziona e perché i contorni possono sembrare ritagliati.",
-			"term": "vignettatura"
+			"term": "vignettatura",
+			"find": [
+				"sfocare lo sfondo di una foto",
+				"effetto vignettatura foto",
+				"vignettatura foto",
+				"sfocare lo sfondo foto iphone",
+				"sfocatura sfondo foto"
+			]
 		},
 		"local-edits": {
 			"title": "Modificare solo una parte della foto: maschere",
 			"desc": "Per modificare solo una parte della foto, come il cielo o il soggetto, si usa una maschera. Che cosa fa un bordo morbido e quando la modifica si nota.",
-			"term": "maschere"
+			"term": "maschere",
+			"find": [
+				"modificare solo una parte della foto",
+				"come modificare solo una parte della foto",
+				"maschera fotoritocco",
+				"schiarire solo una parte della foto",
+				"regolazioni locali foto",
+				"togliere persone da una foto",
+				"rimuovere persone",
+				"cancellare oggetti",
+				"ritocco"
+			]
 		},
 		"editing-order": {
 			"title": "Post-produzione fotografica: un ordine possibile",
 			"desc": "Un ordine possibile per la post-produzione fotografica: ritaglio, luce, colore, nitidezza. Che cosa succede se scambi due passaggi e come tornare indietro.",
-			"term": "post-produzione fotografica"
+			"term": "post-produzione fotografica",
+			"find": [
+				"post produzione fotografica",
+				"cos è la post produzione fotografica",
+				"tecniche di post produzione fotografica",
+				"ordine delle modifiche in lightroom",
+				"modifica non distruttiva foto",
+				"annullare le modifiche",
+				"copia di sicurezza",
+				"backup"
+			]
 		},
 		"export": {
 			"title": "Risoluzione foto per stampa e web: pixel e dpi",
 			"desc": "La risoluzione di una foto per la stampa e per il web: come passare dai pixel ai centimetri, che cosa sono i dpi e che cosa toglie la qualità JPEG.",
-			"term": "risoluzione, dpi"
+			"term": "risoluzione, dpi",
+			"find": [
+				"risoluzione foto per stampa",
+				"come esportare foto per stampa",
+				"dpi stampa fotografica",
+				"risoluzione minima per stampa foto",
+				"esportare foto per stampa lightroom",
+				"qualità jpeg per il web",
+				"rimpicciolire una foto",
+				"ridimensionare una foto",
+				"file troppo pesante",
+				"condividere foto online",
+				"foto sgranata in stampa",
+				"jpg"
+			]
 		},
 		"photographing-a-person": {
 			"term": "fotografia di ritratto",
 			"title": "Fotografia di ritratto: distanza, luce, gruppo",
-			"desc": "Fotografia di ritratto senza studio: perché un volto cambia con la distanza, come cade la luce da una finestra e che cosa è emerso dagli studi."
+			"desc": "Fotografia di ritratto senza studio: perché un volto cambia con la distanza, come cade la luce da una finestra e che cosa è emerso dagli studi.",
+			"find": [
+				"ritrattistica",
+				"ritratto con luce naturale",
+				"fare foto alle persone",
+				"occhi chiusi nelle foto",
+				"scegliere la foto profilo",
+				"foto in posa o spontanea",
+				"come far posare una persona",
+				"fotografare un amico",
+				"cosa fare con le mani in foto",
+				"foto di mia figlia"
+			]
 		},
 		"light-you-set-up": {
 			"term": "luci da studio",
 			"title": "Luci da studio: una lampada o una finestra",
-			"desc": "Luci da studio in parole semplici: una lampada in sei posizioni, le distanze in numeri, un cartoncino bianco, i riflessi sugli occhiali e la sicurezza."
+			"desc": "Luci da studio in parole semplici: una lampada in sei posizioni, le distanze in numeri, un cartoncino bianco, i riflessi sugli occhiali e la sicurezza.",
+			"find": [
+				"pannello riflettente",
+				"schemi di luce",
+				"luce di riempimento",
+				"key light e fill light",
+				"studio fotografico in casa",
+				"luce artificiale",
+				"illuminazione fotografica",
+				"luci per ritratto",
+				"occhiali che riflettono",
+				"pelle lucida nelle foto"
+			]
 		},
 		"war-photography": {
 			"title": "Fotografia di guerra: storia, dispute, etica",
-			"desc": "La fotografia di guerra dal 1855: che cosa può provare una foto, quali immagini famose sono contestate, il lavoro di Colvin e Gellhorn e la legge."
+			"desc": "La fotografia di guerra dal 1855: che cosa può provare una foto, quali immagini famose sono contestate, il lavoro di Colvin e Gellhorn e la legge.",
+			"find": [
+				"fotoreporter",
+				"bambina del napalm",
+				"napalm girl",
+				"reporter di guerra",
+				"inviato di guerra",
+				"miliziano colpito a morte",
+				"prima guerra fotografata",
+				"fotografi di guerra famosi"
+			]
 		},
 		"ukrainian-war-photographers": {
 			"title": "Fotografi di guerra ucraini e i loro lavori",
-			"desc": "Evgeniy Maloletka e altri quindici fotografi di guerra ucraini: che cosa ha documentato ciascuno, quali premi sono confermati e dove vedere le immagini."
+			"desc": "Evgeniy Maloletka e altri quindici fotografi di guerra ucraini: che cosa ha documentato ciascuno, quali premi sono confermati e dove vedere le immagini.",
+			"find": [
+				"fotogiornalisti ucraini",
+				"fotografe ucraine",
+				"foto dal fronte",
+				"invasione dell'ucraina",
+				"foto premiate sulla guerra",
+				"fotografi morti in guerra",
+				"20 giorni a mariupol",
+				"guerra in ucraina immagini"
+			]
 		},
 		"objects-on-a-table": {
 			"term": "fotografia still life",
 			"title": "Fotografia still life: cibo, vetro, metallo",
-			"desc": "Fotografia still life in parole semplici: perché il metallo mostra la stanza, come illuminare il vetro, il bianco su bianco, il cibo e le cose in vendita."
+			"desc": "Fotografia still life in parole semplici: perché il metallo mostra la stanza, come illuminare il vetro, il bianco su bianco, il cibo e le cose in vendita.",
+			"find": [
+				"foto di prodotto",
+				"food photography",
+				"fotografare il cibo",
+				"foto per ecommerce",
+				"foto per vendere online",
+				"foto per annunci",
+				"sfondo bianco",
+				"foto di un piatto",
+				"fotografare una bottiglia",
+				"fotografare gioielli"
+			]
 		},
 		"landscape-and-weather": {
 			"term": "fotografia di paesaggio",
 			"title": "Fotografia di paesaggio: nebbia, pioggia, neve",
-			"desc": "Fotografia di paesaggio con ogni tempo: dove mettersi, quando venire, come prepararsi a nebbia, pioggia e neve, e che cosa fare in un temporale."
+			"desc": "Fotografia di paesaggio con ogni tempo: dove mettersi, quando venire, come prepararsi a nebbia, pioggia e neve, e che cosa fare in un temporale.",
+			"find": [
+				"brutto tempo",
+				"maltempo",
+				"panorami",
+				"foto in montagna con la neve",
+				"fotografare durante un temporale",
+				"gocce di pioggia",
+				"fotografare la natura",
+				"bosco nella nebbia"
+			]
 		},
 		"buildings-and-rooms": {
 			"term": "fotografia di architettura",
 			"title": "Fotografia di architettura: facciate e stanze",
-			"desc": "Fotografia di architettura in parole semplici: dove mettersi, la luce su una facciata, finestre luminose e lampade miste, e quando contano i diritti."
+			"desc": "Fotografia di architettura in parole semplici: dove mettersi, la luce su una facciata, finestre luminose e lampade miste, e quando contano i diritti.",
+			"find": [
+				"fotografia di interni",
+				"foto di una stanza",
+				"fotografare un appartamento",
+				"fotografare la casa",
+				"finestra bruciata",
+				"fotografare palazzi",
+				"fotografare monumenti",
+				"libertà di panorama",
+				"foto immobiliari"
+			]
 		},
 		"street-and-travel": {
 			"term": "street photography",
 			"title": "Street photography e viaggi: come cominciare",
-			"desc": "Street photography e viaggi: aspettare in un posto o seguire gli eventi, chiedere o passare inosservati, e mostrare un luogo oltre la veduta più nota."
+			"desc": "Street photography e viaggi: aspettare in un posto o seguire gli eventi, chiedere o passare inosservati, e mostrare un luogo oltre la veduta più nota.",
+			"find": [
+				"foto in vacanza",
+				"foto di viaggio",
+				"foto da turista",
+				"foto in città",
+				"foto di nascosto",
+				"candid",
+				"fotografare i passanti",
+				"paura di fotografare la gente",
+				"chiedere il permesso di fotografare"
+			]
 		},
 		"animals": {
 			"term": "fotografia di animali",
 			"title": "Fotografia di animali: cani, gatti e uccelli",
-			"desc": "Fotografia di animali in casa e all’aperto: quanto avvicinarsi, quanto in basso tenere la fotocamera, i segni di stress e perché non si parla dei nidi."
+			"desc": "Fotografia di animali in casa e all’aperto: quanto avvicinarsi, quanto in basso tenere la fotocamera, i segni di stress e perché non si parla dei nidi.",
+			"find": [
+				"birdwatching",
+				"caccia fotografica",
+				"wildlife",
+				"cucciolo",
+				"cagnolino",
+				"gattino",
+				"fotografare il cane",
+				"fotografare il gatto",
+				"fotografare uccelli",
+				"cane che non sta fermo"
+			]
 		},
 		"telling-what-happened": {
 			"term": "fotografia documentaria",
 			"title": "Fotografia documentaria: raccontare un evento",
-			"desc": "Fotografia documentaria per una festa di famiglia o un lavoro di anni: vedute ampie, medie e ravvicinate, didascalie e che cosa dire delle scene preparate."
+			"desc": "Fotografia documentaria per una festa di famiglia o un lavoro di anni: vedute ampie, medie e ravvicinate, didascalie e che cosa dire delle scene preparate.",
+			"find": [
+				"reportage",
+				"reportage fotografico",
+				"fotoreportage",
+				"fotogiornalismo",
+				"storytelling",
+				"raccontare una storia con le foto",
+				"fotocronaca",
+				"testo sotto la foto",
+				"foto di festa"
+			]
 		},
 		"photographing-strangers": {
 			"title": "Fotografare sconosciuti: che cosa dice la legge",
-			"desc": "Fotografare sconosciuti in pubblico: scattare, pubblicare e fare pubblicità sono questioni diverse. I testi di legge di undici paesi, letti a fine 2026."
+			"desc": "Fotografare sconosciuti in pubblico: scattare, pubblicare e fare pubblicità sono questioni diverse. I testi di legge di undici paesi, letti a fine 2026.",
+			"find": [
+				"serve la liberatoria",
+				"diritto all'immagine",
+				"pubblicare foto di bambini",
+				"foto senza consenso",
+				"fotografare la gente per strada",
+				"legge sulle foto",
+				"foto di estranei",
+				"mi hanno fotografato senza permesso",
+				"pubblicare foto di minorenni",
+				"mettere online foto di altri"
+			]
 		},
 		"film-and-digital": {
 			"term": "fotografia analogica e digitale",
 			"title": "Fotografia analogica e digitale: le differenze",
-			"desc": "Che cosa hanno in comune fotografia analogica e digitale e in che cosa sono diverse: colore, luce forte, grana e prezzo per foto, con due studi."
+			"desc": "Che cosa hanno in comune fotografia analogica e digitale e in che cosa sono diverse: colore, luce forte, grana e prezzo per foto, con due studi.",
+			"find": [
+				"pro e contro della pellicola",
+				"perché usare la pellicola",
+				"differenze tra pellicola e digitale",
+				"foto vecchio stile",
+				"conviene la pellicola",
+				"costo di un rullino con sviluppo",
+				"macchina analogica o digitale"
+			]
 		},
 		"film-to-digital-and-back": {
 			"title": "Dalla pellicola al digitale e ritorno",
-			"desc": "Passare dalla pellicola al digitale o viceversa: quali abitudini restano e quali cambiano. Cieli chiari, ombre, ISO, vecchi obiettivi e aeroporti."
+			"desc": "Passare dalla pellicola al digitale o viceversa: quali abitudini restano e quali cambiano. Cieli chiari, ombre, ISO, vecchi obiettivi e aeroporti.",
+			"find": [
+				"passare dall'analogico al digitale",
+				"tornare all'analogico",
+				"iniziare con l'analogico",
+				"tornare alla pellicola",
+				"esporre per le ombre",
+				"esporre per le alte luci",
+				"dal digitale all'analogico"
+			]
 		},
 		"how-film-works": {
 			"title": "Come funziona la pellicola fotografica",
-			"desc": "Come funziona la pellicola fotografica: cristalli d’argento, immagine latente, strati di colore, perché i negativi sono arancioni e le diapositive no."
+			"desc": "Come funziona la pellicola fotografica: cristalli d’argento, immagine latente, strati di colore, perché i negativi sono arancioni e le diapositive no.",
+			"find": [
+				"come è fatta la pellicola fotografica",
+				"emulsione fotografica",
+				"sali d'argento",
+				"cos'è un negativo",
+				"perché i negativi sono arancioni",
+				"perché il negativo è al contrario",
+				"cosa c'è dentro un rullino",
+				"chimica della fotografia"
+			]
 		},
 		"choosing-a-film": {
 			"term": "tipi di pellicola",
 			"title": "Tipi di pellicola fotografica: come scegliere",
-			"desc": "Negativa a colori, per diapositive o in bianco e nero, luce diurna o lampade, ISO e formato: che cosa decide ogni tipo di pellicola e che cosa costa."
+			"desc": "Negativa a colori, per diapositive o in bianco e nero, luce diurna o lampade, ISO e formato: che cosa decide ogni tipo di pellicola e che cosa costa.",
+			"find": [
+				"che rullino scegliere",
+				"quale rullino per iniziare",
+				"marche di rullini",
+				"rullini kodak",
+				"rullino 35 mm",
+				"portra 400",
+				"kodak gold o portra",
+				"quante foto in un rullino",
+				"rullino per diapositive",
+				"polaroid o instax"
+			]
 		},
 		"film-speed": {
 			"title": "Sensibilità della pellicola: ISO, ASA, DIN, push",
-			"desc": "Che cosa dice il numero sulla scatola di una pellicola, come si legano ISO, ASA e DIN, e che cosa costa lo sviluppo push in ombre e grana."
+			"desc": "Che cosa dice il numero sulla scatola di una pellicola, come si legano ISO, ASA e DIN, e che cosa costa lo sviluppo push in ombre e grana.",
+			"find": [
+				"rullino 100 o 400",
+				"tirare il rullino",
+				"rullino iso 800",
+				"rullino con poca luce",
+				"numero sulla scatola del rullino",
+				"tiraggio della pellicola",
+				"indice di esposizione",
+				"pellicola rapida"
+			]
 		},
 		"first-roll": {
 			"term": "caricare il rullino",
 			"title": "Caricare il rullino da 35 mm, passo per passo",
-			"desc": "Come caricare il rullino da 35 mm: fissare la linguetta, controllare che la pellicola avanzi, riavvolgerla e aprire il dorso senza rovinare le foto."
+			"desc": "Come caricare il rullino da 35 mm: fissare la linguetta, controllare che la pellicola avanzi, riavvolgerla e aprire il dorso senza rovinare le foto.",
+			"find": [
+				"inserire la pellicola nella macchina fotografica",
+				"rullino bloccato",
+				"caricare macchina analogica",
+				"ho aperto la macchina fotografica con il rullino dentro",
+				"ho finito il rullino e adesso",
+				"agganciare la pellicola",
+				"il rullino ha preso luce"
+			]
 		},
 		"light-without-preview": {
 			"title": "Misurare la luce su pellicola: tabella, lancetta",
-			"desc": "Come misurare la luce senza anteprima: la tabella di Kodak per la luce del giorno, la lancetta di un vecchio esposimetro e un secondo scatto."
+			"desc": "Come misurare la luce senza anteprima: la tabella di Kodak per la luce del giorno, la lancetta di un vecchio esposimetro e un secondo scatto.",
+			"find": [
+				"esposimetro",
+				"fotografare senza esposimetro",
+				"esposizione con la pellicola",
+				"esposizione analogica",
+				"tabella di esposizione",
+				"come esporre un rullino",
+				"foto analogiche troppo scure",
+				"l'esposimetro non funziona",
+				"ago dell'esposimetro"
+			]
 		},
 		"old-camera-batteries": {
 			"term": "pila al mercurio PX625",
 			"title": "Pila al mercurio PX625: con che cosa sostituirla",
-			"desc": "Con che cosa sostituire la pila al mercurio PX625 da 1,35 volt in una vecchia fotocamera: zinco-aria, Wein, adattatore o 1,5 volt, e che cosa costa."
+			"desc": "Con che cosa sostituire la pila al mercurio PX625 da 1,35 volt in una vecchia fotocamera: zinco-aria, Wein, adattatore o 1,5 volt, e che cosa costa.",
+			"find": [
+				"batteria introvabile",
+				"batteria per vecchia macchina fotografica",
+				"batteria esposimetro",
+				"batteria olympus om-1",
+				"pila per apparecchi acustici",
+				"pile fuori produzione",
+				"pila 625",
+				"batteria macchina fotografica anni 70"
+			]
 		},
 		"automatic-film-cameras": {
 			"term": "compatta a pellicola",
 			"title": "Compatta a pellicola: che cosa decidi tu",
-			"desc": "Che cosa sceglie da sola una compatta a pellicola e che cosa resta a te. Come bloccare la messa a fuoco e fin dove arriva il flash a ISO 100 e 400."
+			"desc": "Che cosa sceglie da sola una compatta a pellicola e che cosa resta a te. Come bloccare la messa a fuoco e fin dove arriva il flash a ISO 100 e 400.",
+			"find": [
+				"macchinetta a rullino",
+				"macchinetta fotografica",
+				"macchina fotografica a rullino",
+				"compatta analogica",
+				"punta e scatta",
+				"macchina fotografica automatica",
+				"numero guida",
+				"portata del flash",
+				"macchina fotografica facile a pellicola"
+			]
 		},
 		"scanning-negatives": {
 			"title": "Scansione dei negativi: scanner o fotocamera",
-			"desc": "Scansione dei negativi in laboratorio, con uno scanner o con la fotocamera: quanti pixel chiedere, che cosa dicono le prove, polvere e colori da invertire."
+			"desc": "Scansione dei negativi in laboratorio, con uno scanner o con la fotocamera: quanti pixel chiedere, che cosa dicono le prove, polvere e colori da invertire.",
+			"find": [
+				"digitalizzazione",
+				"digitalizzare rullini",
+				"scannerizzare rullino",
+				"digitalizzare diapositive",
+				"scanner per pellicole",
+				"negativo in positivo",
+				"convertire negativi in digitale",
+				"vecchi negativi di famiglia"
+			]
 		},
 		"how-a-sensor-works": {
 			"title": "Come funziona il sensore di una fotocamera",
-			"desc": "Come funziona il sensore di una fotocamera, in parole semplici: punti che misurano la luce, piccoli filtri colorati, colori calcolati ed effetto moiré."
+			"desc": "Come funziona il sensore di una fotocamera, in parole semplici: punti che misurano la luce, piccoli filtri colorati, colori calcolati ed effetto moiré.",
+			"find": [
+				"sensore fotografico",
+				"sensore immagine",
+				"mosaico di colori",
+				"cos'è un pixel",
+				"demosaicizzazione",
+				"come vede i colori la fotocamera",
+				"chip della fotocamera",
+				"rosso verde blu"
+			]
 		},
 		"bright-and-dark-on-film": {
 			"title": "Chiari e scuri su pellicola e su sensore",
-			"desc": "Perché la pellicola sfuma verso il bianco e un sensore si ferma a un limite, che cosa sono piede e spalla, e perché i numeri in stop non concordano."
+			"desc": "Perché la pellicola sfuma verso il bianco e un sensore si ferma a un limite, che cosa sono piede e spalla, e perché i numeri in stop non concordano.",
+			"find": [
+				"latitudine di posa",
+				"latitudine della pellicola",
+				"curva caratteristica",
+				"curva sensitometrica",
+				"pellicola sovraesposta",
+				"gamma dinamica della pellicola",
+				"quanti stop ha la pellicola",
+				"alte luci sulla pellicola"
+			]
 		},
 		"film-and-sensor-sizes": {
 			"title": "Formati di pellicola e sensore: 35 mm, APS-C",
-			"desc": "Quanti millimetri misurano 35 mm, full frame, APS-C e medio formato, e perché un negativo o un sensore più grande mostra meno puntini nella stessa stampa."
+			"desc": "Quanti millimetri misurano 35 mm, full frame, APS-C e medio formato, e perché un negativo o un sensore più grande mostra meno puntini nella stessa stampa.",
+			"find": [
+				"6x6",
+				"6x7",
+				"4x5",
+				"mezzo formato",
+				"half frame",
+				"dimensioni del sensore",
+				"sensore grande o piccolo",
+				"crop sensor",
+				"dimensione del negativo"
+			]
 		},
 		"keeping-film": {
 			"title": "Conservare le pellicole: frigo e aeroporto",
-			"desc": "Come conservare le pellicole fotografiche: a che temperatura, quanto farle scaldare dopo il frigo, che cosa dice la scadenza e gli scanner in aeroporto."
+			"desc": "Come conservare le pellicole fotografiche: a che temperatura, quanto farle scaldare dopo il frigo, che cosa dice la scadenza e gli scanner in aeroporto.",
+			"find": [
+				"rullino in aereo",
+				"rullini in valigia",
+				"scadenza rullino",
+				"quanto dura un rullino",
+				"dove tenere i rullini",
+				"rullino trovato in casa",
+				"rullino dimenticato",
+				"vecchio rullino mai sviluppato",
+				"pellicola nel bagaglio a mano"
+			]
 		},
 		"developing-film": {
 			"title": "Sviluppare la pellicola a casa o in laboratorio",
-			"desc": "Sviluppare la pellicola in parole semplici: C-41, E-6 e bianco e nero, i passaggi a casa, i prezzi di un laboratorio, la sicurezza e i rifiuti chimici."
+			"desc": "Sviluppare la pellicola in parole semplici: C-41, E-6 e bianco e nero, i passaggi a casa, i prezzi di un laboratorio, la sicurezza e i rifiuti chimici.",
+			"find": [
+				"sviluppare un rullino",
+				"dove sviluppare un rullino",
+				"quanto costa sviluppare un rullino",
+				"quanto tempo ci vuole a sviluppare un rullino",
+				"sviluppo rullini",
+				"sviluppare un rullino da soli",
+				"rivelatore e fissaggio",
+				"kit di sviluppo",
+				"e-6"
+			]
 		},
 		"telling-film-from-digital": {
 			"title": "Pellicola o digitale: si vede la differenza?",
-			"desc": "Si vede se una foto è su pellicola o digitale? Che cosa hanno mostrato un quiz online, il cinema e una prova con stampe, e che cosa resta da provare."
+			"desc": "Si vede se una foto è su pellicola o digitale? Che cosa hanno mostrato un quiz online, il cinema e una prova con stampe, e che cosa resta da provare.",
+			"find": [
+				"riconoscere una foto analogica",
+				"sembra una foto analogica",
+				"come capire se una foto è analogica",
+				"finto analogico",
+				"distinguere pellicola e digitale",
+				"si nota la differenza"
+			]
 		},
 		"what-a-camera-is": {
 			"title": "Tipi di fotocamere: che cosa ti fanno fare",
-			"desc": "Tipi di fotocamere in parole semplici: compatta, reflex, mirrorless, telefono, istantanea, action camera e box. Che cosa guardi e quanto puoi impostare."
+			"desc": "Tipi di fotocamere in parole semplici: compatta, reflex, mirrorless, telefono, istantanea, action camera e box. Che cosa guardi e quanto puoi impostare.",
+			"find": [
+				"macchina fotografica",
+				"tipi di macchine fotografiche",
+				"differenza tra reflex e mirrorless",
+				"parti della macchina fotografica",
+				"come è fatta una macchina fotografica",
+				"reflex",
+				"mirrorless",
+				"compatta",
+				"action cam"
+			]
 		},
 		"viewfinders": {
 			"title": "Mirino della fotocamera: che cosa mostra",
-			"desc": "Il mirino può essere una finestrella, uno specchio, un vetro smerigliato o uno schermo. Che cosa mostra e nasconde ognuno, e perché la foto può cambiare."
+			"desc": "Il mirino può essere una finestrella, uno specchio, un vetro smerigliato o uno schermo. Che cosa mostra e nasconde ognuno, e perché la foto può cambiare.",
+			"find": [
+				"pentaprisma",
+				"rangefinder",
+				"oculare",
+				"evf o ovf",
+				"schermo della fotocamera",
+				"inquadratura non corrisponde",
+				"guardare nell'oculare"
+			]
 		},
 		"camera-gadgets": {
 			"title": "Fotocamere gadget: in vendita e fatte in casa",
-			"desc": "Che cosa c’è dentro una piccola fotocamera digitale, quali fotocamere gadget si vendono, quali si costruiscono in casa e come funziona la stampa termica."
+			"desc": "Che cosa c’è dentro una piccola fotocamera digitale, quali fotocamere gadget si vendono, quali si costruiscono in casa e come funziona la stampa termica.",
+			"find": [
+				"fotocamera per bambini",
+				"macchina fotografica per bambini",
+				"mini fotocamera",
+				"fotocamera portachiavi",
+				"fotocamera che stampa",
+				"fotocamera fai da te",
+				"fotocamera strana",
+				"macchina fotografica giocattolo",
+				"gadget fotografici"
+			]
 		},
 		"inside-a-lens": {
 			"title": "Che cosa significano i numeri su un obiettivo",
-			"desc": "Che cosa c’è dentro un obiettivo fotografico, come leggere i numeri di focale, apertura massima e diametro del filtro, e che cosa fa l’antiriflesso."
+			"desc": "Che cosa c’è dentro un obiettivo fotografico, come leggere i numeri di focale, apertura massima e diametro del filtro, e che cosa fa l’antiriflesso.",
+			"find": [
+				"sigle degli obiettivi",
+				"come è fatto un obiettivo",
+				"lenti dell'obiettivo",
+				"schema ottico",
+				"elementi e gruppi",
+				"focale fissa o zoom",
+				"coating",
+				"misura del filtro",
+				"che cosa vuol dire mm sull'obiettivo",
+				"riflessi viola sull'obiettivo"
+			]
 		},
 		"old-lenses-new-camera": {
 			"title": "Vecchi obiettivi su mirrorless: quali vanno bene",
-			"desc": "Perché molti obiettivi per pellicola si montano su una mirrorless con un anello adattatore, perché la veduta si stringe e che cosa si sa del torio."
+			"desc": "Perché molti obiettivi per pellicola si montano su una mirrorless con un anello adattatore, perché la veduta si stringe e che cosa si sa del torio.",
+			"find": [
+				"obiettivi vintage",
+				"lenti vintage",
+				"obiettivi analogici su digitale",
+				"obiettivi manuali",
+				"flangia",
+				"obiettivi del nonno",
+				"la fotocamera non riconosce l'obiettivo",
+				"adattatore nikon sony"
+			]
 		},
 		"pinhole-camera": {
 			"title": "Foro stenopeico: costruire una fotocamera",
-			"desc": "Costruire una fotocamera a foro stenopeico con una scatola o una latta: i passaggi, la misura del foro per ogni distanza, i tempi di posa e i limiti."
+			"desc": "Costruire una fotocamera a foro stenopeico con una scatola o una latta: i passaggi, la misura del foro per ogni distanza, i tempi di posa e i limiti.",
+			"find": [
+				"macchina fotografica con scatola di scarpe",
+				"macchina fotografica di cartone",
+				"macchina fotografica fatta in casa",
+				"fotografia senza obiettivo",
+				"esperimento con la luce",
+				"lavoretto fotografico",
+				"dimensione del foro",
+				"camera obscura"
+			]
 		},
 		"months-in-one-picture": {
 			"title": "Solarigrafia: il percorso del sole in una foto",
-			"desc": "Solarigrafia in parole semplici: come una lattina con un foro e carta fotografica registra il sole per mesi, come farla e come proteggere gli occhi."
+			"desc": "Solarigrafia in parole semplici: come una lattina con un foro e carta fotografica registra il sole per mesi, come farla e come proteggere gli occhi.",
+			"find": [
+				"scia del sole",
+				"traiettoria del sole",
+				"arco del sole",
+				"movimento del sole nel cielo",
+				"esposizione di mesi",
+				"esposizione lunghissima",
+				"foto di un anno",
+				"esposizione di otto anni"
+			]
 		},
 		"printed-and-kit-cameras": {
 			"title": "Fotocamere stampate in 3D e kit di montaggio",
-			"desc": "Fotocamere a pellicola da stampare in 3D o montare da un kit: quali abilità chiedono, come tenere fuori la luce e che cosa permettono le licenze dei file."
+			"desc": "Fotocamere a pellicola da stampare in 3D o montare da un kit: quali abilità chiedono, come tenere fuori la luce e che cosa permettono le licenze dei file.",
+			"find": [
+				"costruire una macchina fotografica",
+				"macchina fotografica autocostruita",
+				"stampare una macchina fotografica",
+				"assemblare una fotocamera",
+				"infiltrazioni di luce",
+				"file per stampante 3d",
+				"macchina fotografica in kit"
+			]
 		},
 		"checking-a-used-camera": {
 			"title": "Controllare una fotocamera usata prima di pagare",
-			"desc": "Come controllare una fotocamera usata, a pellicola o digitale: corpo, obiettivo, otturatore, guarnizioni, polvere sul sensore e numero di scatti."
+			"desc": "Come controllare una fotocamera usata, a pellicola o digitale: corpo, obiettivo, otturatore, guarnizioni, polvere sul sensore e numero di scatti.",
+			"find": [
+				"comprare usato",
+				"comprare una reflex usata",
+				"macchina fotografica di seconda mano",
+				"mercatino dell'usato",
+				"macchina fotografica del nonno",
+				"macchina fotografica trovata in soffitta",
+				"vecchia macchina fotografica",
+				"numero di scatti",
+				"shutter count",
+				"otturatore bloccato"
+			]
 		},
 		"camera-care": {
 			"title": "Cura della fotocamera: pulizia e umidità",
-			"desc": "Come i produttori consigliano di pulire corpo, obiettivo e sensore, che cosa fare quando arrivi dal freddo e come riporre la fotocamera per mesi."
+			"desc": "Come i produttori consigliano di pulire corpo, obiettivo e sensore, che cosa fare quando arrivi dal freddo e come riporre la fotocamera per mesi.",
+			"find": [
+				"manutenzione della macchina fotografica",
+				"macchina fotografica sporca",
+				"macchie nelle foto",
+				"puntini scuri nelle foto",
+				"macchina fotografica al mare",
+				"obiettivo appannato",
+				"appannamento",
+				"macchie sul sensore",
+				"riporre la fotocamera"
+			]
 		},
 		"what-a-phone-does": {
 			"term": "fotografia computazionale",
 			"title": "Fotografia computazionale: cosa fa il telefono",
-			"desc": "La fotografia computazionale in parole semplici: come il telefono unisce scatti, sfoca, cambia volti, cielo e Luna, e che cosa puoi disattivare."
+			"desc": "La fotografia computazionale in parole semplici: come il telefono unisce scatti, sfoca, cambia volti, cielo e Luna, e che cosa puoi disattivare.",
+			"find": [
+				"cellulare",
+				"smartphone",
+				"fotocamera del cellulare",
+				"fotocamera iphone",
+				"modalità ritratto",
+				"filtro bellezza",
+				"sfocatura finta",
+				"foto troppo elaborate",
+				"pelle liscia",
+				"la foto del telefono è diversa dalla realtà"
+			]
 		},
 		"around-the-camera": {
 			"term": "accessori per fotocamere",
 			"title": "Accessori per fotocamere: treppiede e scheda SD",
-			"desc": "Come montare un treppiede perché stia ben saldo, che cosa significano V30, U3 e UHS-II su una scheda di memoria e che cosa si sa di tracolle e borse."
+			"desc": "Come montare un treppiede perché stia ben saldo, che cosa significano V30, U3 e UHS-II su una scheda di memoria e che cosa si sa di tracolle e borse.",
+			"find": [
+				"attrezzatura fotografica",
+				"cavalletto fotografico",
+				"borsa fotografica",
+				"sd",
+				"scheda per video",
+				"aprire il treppiede",
+				"cosa serve oltre alla macchina fotografica",
+				"cinghia della macchina fotografica",
+				"memory card"
+			]
 		},
 		"short-history": {
 			"title": "Storia della fotografia in breve, con le date",
-			"desc": "Breve storia della fotografia dal 1827 al telefono: che cosa ha permesso ogni passo, che cosa fu mostrato o venduto per primo e che cosa si discute."
+			"desc": "Breve storia della fotografia dal 1827 al telefono: che cosa ha permesso ogni passo, che cosa fu mostrato o venduto per primo e che cosa si discute.",
+			"find": [
+				"chi ha inventato la fotografia",
+				"chi ha inventato la macchina fotografica",
+				"inventore della fotografia",
+				"in che anno è stata inventata la fotografia",
+				"quando è nata la fotografia",
+				"prima macchina fotografica",
+				"prima fotocamera digitale",
+				"prima foto a colori",
+				"autocromia",
+				"la foto più antica"
+			]
 		},
 		"kinds-of-print": {
 			"title": "Tipi di stampa fotografica: argento e inchiostri",
-			"desc": "Tipi di stampa fotografica in parole semplici: argento, coloranti, pigmenti e toner. Come riconoscerli con una lente e che effetto hanno luce e umidità."
+			"desc": "Tipi di stampa fotografica in parole semplici: argento, coloranti, pigmenti e toner. Come riconoscerli con una lente e che effetto hanno luce e umidità.",
+			"find": [
+				"stampa inkjet",
+				"c-print",
+				"stampa laser",
+				"stampa digitale",
+				"stampa chimica",
+				"stampante fotografica",
+				"riconoscere una stampa",
+				"punti nella stampa"
+			]
 		},
 		"getting-a-print": {
 			"title": "Stampare foto: 300 ppi, bordi tagliati e prove",
-			"desc": "Stampare foto in laboratorio: quanto può essere grande, da dove vengono i 300 pixel per pollice, che cosa si taglia ai bordi e come si fa una prova."
+			"desc": "Stampare foto in laboratorio: quanto può essere grande, da dove vengono i 300 pixel per pollice, che cosa si taglia ai bordi e come si fa una prova.",
+			"find": [
+				"gigantografia",
+				"poster",
+				"stampare foto online",
+				"prova di stampa",
+				"ingrandimento foto",
+				"quanto posso ingrandire una foto",
+				"300 dpi",
+				"stampare le foto del telefono",
+				"la stampa taglia i bordi",
+				"distanza di visione",
+				"stampare foto A3"
+			]
 		},
 		"screen-and-print": {
 			"term": "stampe più scure dello schermo",
 			"title": "Stampe più scure dello schermo: perché",
-			"desc": "Perché una foto cambia sulla carta: la luminosità dello schermo in numeri, la luce della stanza, i profili della carta e la prova colore a schermo."
+			"desc": "Perché una foto cambia sulla carta: la luminosità dello schermo in numeri, la luce della stanza, i profili della carta e la prova colore a schermo.",
+			"find": [
+				"monitor",
+				"calibrare il monitor",
+				"luminosità del monitor",
+				"calibratore",
+				"profilo icc",
+				"prova colore",
+				"colori sbagliati in stampa",
+				"stampa scura"
+			]
 		},
 		"how-long-prints-last": {
 			"title": "Quanto durano le foto stampate? Luce e umidità",
-			"desc": "Quanto durano le foto stampate dipende da inchiostro, carta, luce, umidità e aria. Come le conservano gli archivi e perché le prove danno anni diversi."
+			"desc": "Quanto durano le foto stampate dipende da inchiostro, carta, luce, umidità e aria. Come le conservano gli archivi e perché le prove danno anni diversi.",
+			"find": [
+				"foto sbiadite",
+				"foto scolorite",
+				"foto ingiallite",
+				"le foto si scoloriscono",
+				"foto rovinate dal sole",
+				"quanto dura una foto stampata",
+				"inchiostro che sbiadisce",
+				"vetro anti uv",
+				"durata delle stampe"
+			]
 		},
 		"photo-paper": {
 			"title": "Carta fotografica: lucida, opaca o baritata",
-			"desc": "Carta fotografica in parole semplici: che cosa cambia tra lucida e opaca, che cos’è la carta baritata e perché una carta con sbiancanti può ingiallire."
+			"desc": "Carta fotografica in parole semplici: che cosa cambia tra lucida e opaca, che cos’è la carta baritata e perché una carta con sbiancanti può ingiallire.",
+			"find": [
+				"semilucida",
+				"luster",
+				"carta fotografica quale scegliere",
+				"carta fotografica per inkjet",
+				"carta liscia o ruvida",
+				"carta che non riflette",
+				"foglio lucido",
+				"foto lucide o opache"
+			]
 		},
 		"first-darkroom-print": {
 			"title": "Stampa in camera oscura: la prima, passo passo",
-			"desc": "Come fare la prima stampa in camera oscura in bianco e nero: striscia di prova, rivelatore, arresto, fissaggio, filtri di contrasto e sicurezza."
+			"desc": "Come fare la prima stampa in camera oscura in bianco e nero: striscia di prova, rivelatore, arresto, fissaggio, filtri di contrasto e sicurezza.",
+			"find": [
+				"luce rossa in camera oscura",
+				"luce inattinica",
+				"multigrade",
+				"provino a scalare",
+				"mascheratura e bruciatura",
+				"filtri di contrasto",
+				"ingrandire un negativo",
+				"stampa analogica",
+				"stampare foto in analogico",
+				"stampare da un negativo"
+			]
 		},
 		"blueprints-and-photograms": {
 			"title": "Cianotipia e fotogrammi: stampare con la luce",
-			"desc": "Cianotipia e fotogrammi in parole semplici: come si fa una stampa blu con sole e acqua, che cosa sono Van Dyke e platino, e come usare i prodotti chimici."
+			"desc": "Cianotipia e fotogrammi in parole semplici: come si fa una stampa blu con sole e acqua, che cosa sono Van Dyke e platino, e come usare i prodotti chimici.",
+			"find": [
+				"cianografia",
+				"rayogramma",
+				"foto senza macchina fotografica",
+				"fotografia senza fotocamera",
+				"impronte di foglie",
+				"stampa alternativa",
+				"tecniche di stampa antiche",
+				"lavoretto con le foglie",
+				"carta blu"
+			]
 		},
 		"photobook-or-zine": {
 			"term": "come fare un fotolibro",
 			"title": "Come fare un fotolibro o una zine",
-			"desc": "Come fare un fotolibro o una zine: pagine affiancate, che cosa nasconde la piega, che cosa porta via il taglio, punti metallici o colla, copia di prova."
+			"desc": "Come fare un fotolibro o una zine: pagine affiancate, che cosa nasconde la piega, che cosa porta via il taglio, punti metallici o colla, copia di prova.",
+			"find": [
+				"libro fotografico",
+				"libro di foto",
+				"fare un libro con le foto",
+				"album fotografico",
+				"album fotografico stampato",
+				"rilegatura",
+				"graffette o colla",
+				"autoproduzione",
+				"foto persa nella piega",
+				"doppia pagina"
+			]
 		},
 		"framing-and-hanging": {
 			"title": "Incorniciare una foto: vetro, luce e altezza",
-			"desc": "Incorniciare una foto passo passo: a che cosa servono passe-partout e distanziatori, perché una stampa può aderire al vetro e a che altezza appenderla."
+			"desc": "Incorniciare una foto passo passo: a che cosa servono passe-partout e distanziatori, perché una stampa può aderire al vetro e a che altezza appenderla.",
+			"find": [
+				"passepartout",
+				"a che altezza appendere i quadri",
+				"appendere quadri",
+				"appendere foto al muro",
+				"foto alla parete",
+				"cornici per foto",
+				"vetro o plexiglass",
+				"altezza quadri",
+				"foto incollata al vetro"
+			]
 		},
 		"editions-and-signatures": {
 			"term": "tiratura limitata",
 			"title": "Tiratura limitata: che cosa sono 2/20 e AP",
-			"desc": "Che cos’è una foto a tiratura limitata: come leggere 2/20 e AP, che cosa significa vintage, che cosa contiene un certificato e le leggi di tre luoghi."
+			"desc": "Che cos’è una foto a tiratura limitata: come leggere 2/20 e AP, che cosa significa vintage, che cosa contiene un certificato e le leggi di tre luoghi.",
+			"find": [
+				"stampe numerate",
+				"numerazione stampe",
+				"edizione limitata",
+				"firmare una foto",
+				"collezionare fotografie",
+				"comprare una fotografia d'autore",
+				"vendere le proprie stampe",
+				"vendere fotografie",
+				"stampa vintage",
+				"certificato di autenticità"
+			]
 		},
 		"reading-a-photo": {
 			"term": "analisi di una fotografia",
 			"title": "Analisi di una fotografia: come leggerla",
-			"desc": "Analisi di una fotografia in tre domande: che cosa c’è, che cosa può significare, chi l’ha fatta e per chi. Una foto letta passo per passo e due studi."
+			"desc": "Analisi di una fotografia in tre domande: che cosa c’è, che cosa può significare, chi l’ha fatta e per chi. Una foto letta passo per passo e due studi.",
+			"find": [
+				"come analizzare una foto",
+				"lettura della fotografia",
+				"significato di una foto",
+				"che cosa vuol dire questa foto",
+				"spiegare una foto",
+				"commentare un'immagine",
+				"messaggio di una foto",
+				"capire una foto",
+				"scheda di lettura di una foto"
+			]
 		},
 		"making-a-series": {
 			"term": "serie fotografica",
 			"title": "Serie fotografica: idea, scelta e ordine",
-			"desc": "Una serie fotografica è un gruppo di foto viste insieme. Come progettarla, sceglierla con i provini a contatto e ordinarla, e che cosa dicono gli studi."
+			"desc": "Una serie fotografica è un gruppo di foto viste insieme. Come progettarla, sceglierla con i provini a contatto e ordinarla, e che cosa dicono gli studi.",
+			"find": [
+				"sequenza di foto",
+				"selezione foto",
+				"scegliere le foto migliori",
+				"quali foto tenere",
+				"ordine delle foto",
+				"progetto fotografico",
+				"racconto fotografico",
+				"provino a contatto"
+			]
 		},
 		"breaking-the-rules": {
 			"title": "Infrangere le regole della fotografia: 7 esempi",
-			"desc": "Sette fotografi noti che hanno infranto le regole della fotografia: quale regola, in quale immagine e perché, con i link alle opere e alle loro fonti."
+			"desc": "Sette fotografi noti che hanno infranto le regole della fotografia: quale regola, in quale immagine e perché, con i link alle opere e alle loro fonti.",
+			"find": [
+				"fotografia sperimentale",
+				"fotografia creativa",
+				"fotografi famosi",
+				"foto sfocata voluta",
+				"foto strane",
+				"foto sbagliate ma belle",
+				"rompere le regole",
+				"errori in fotografia",
+				"palma sulla testa"
+			]
 		},
 		"keeping-your-photos": {
 			"term": "backup delle foto",
 			"title": "Backup delle foto: come ordinarle e conservarle",
-			"desc": "Un backup delle foto è una seconda copia che resta se perdi la prima. Come ordinare le foto, la regola 3-2-1 e come conservare negativi e pellicole."
+			"desc": "Un backup delle foto è una seconda copia che resta se perdi la prima. Come ordinare le foto, la regola 3-2-1 e come conservare negativi e pellicole.",
+			"find": [
+				"dove salvare le foto",
+				"organizzare le foto",
+				"mettere in ordine le foto",
+				"archivio fotografico",
+				"hard disk",
+				"cloud",
+				"ho perso le foto",
+				"troppe foto sul telefono",
+				"conservare i negativi"
+			]
 		},
 		"who-owns-a-photo": {
 			"term": "diritto d’autore sulle foto",
 			"title": "Diritto d’autore sulle foto: di chi sono",
-			"desc": "Il diritto d’autore sulle foto in parole semplici: chi ha i diritti, quanto durano in quattro paesi e che cosa permettono le sei licenze Creative Commons."
+			"desc": "Il diritto d’autore sulle foto in parole semplici: chi ha i diritti, quanto durano in quattro paesi e che cosa permettono le sei licenze Creative Commons.",
+			"find": [
+				"usare foto prese da internet",
+				"posso pubblicare la foto del fotografo",
+				"nome del fotografo",
+				"foto gratis da usare",
+				"registrare una foto",
+				"foto scattate per lavoro"
+			]
 		},
 		"real-edited-or-generated": {
 			"term": "immagine generata dall’IA",
 			"title": "Immagine generata dall’IA, ritocco o foto vera?",
-			"desc": "Immagine generata dall’IA o foto vera? Che cosa vietano agenzie e concorsi, che cosa prova un file, che cosa chiede la legge UE e quanto si indovina."
+			"desc": "Immagine generata dall’IA o foto vera? Che cosa vietano agenzie e concorsi, che cosa prova un file, che cosa chiede la legge UE e quanto si indovina.",
+			"find": [
+				"riconoscere foto ai",
+				"foto create con l'ia",
+				"come capire se una foto è vera",
+				"verificare una foto",
+				"foto finta",
+				"foto fake",
+				"foto photoshoppata",
+				"foto ritoccata",
+				"manipolazione delle foto",
+				"come riconoscere una foto falsa"
+			]
 		},
 		"learning-to-see": {
 			"term": "occhio fotografico",
 			"title": "Occhio fotografico: esercizi per allenarlo",
-			"desc": "Avere occhio fotografico vuol dire accorgersi delle cose prima di scattare. Piccoli esercizi con e senza fotocamera, e gli studi sulla memoria."
+			"desc": "Avere occhio fotografico vuol dire accorgersi delle cose prima di scattare. Piccoli esercizi con e senza fotocamera, e gli studi sulla memoria.",
+			"find": [
+				"ispirazione",
+				"idee per fotografare",
+				"non so cosa fotografare",
+				"soggetti da fotografare",
+				"spirito di osservazione",
+				"allenare l'occhio",
+				"migliorare in fotografia",
+				"guardare meglio",
+				"sguardo fotografico",
+				"cosa fotografare a casa",
+				"niente da fotografare"
+			]
 		},
 		"working-with-a-limit": {
 			"title": "Lavorare con un limite in fotografia",
-			"desc": "Lavorare con un limite: un rullino da 24 o 36 scatti, un solo obiettivo o niente schermo. Che cosa cambia, che cosa costa e che cosa dicono gli studi."
+			"desc": "Lavorare con un limite: un rullino da 24 o 36 scatti, un solo obiettivo o niente schermo. Che cosa cambia, che cosa costa e che cosa dicono gli studi.",
+			"find": [
+				"sfida fotografica",
+				"challenge fotografica",
+				"fare meno foto",
+				"faccio troppe foto",
+				"fotografare con calma",
+				"36 scatti al giorno",
+				"fotografare con un solo obiettivo",
+				"fotografare senza guardare lo schermo"
+			]
 		},
 		"talking-about-photos": {
 			"term": "critica fotografica",
 			"title": "Critica fotografica: come chiedere e rispondere",
-			"desc": "La critica fotografica senza voti: domande che portano risposte utili, una conversazione in quattro passi e gli studi su commenti, voti e consigli."
+			"desc": "La critica fotografica senza voti: domande che portano risposte utili, una conversazione in quattro passi e gli studi su commenti, voti e consigli.",
+			"find": [
+				"fotoclub",
+				"giudicare una foto",
+				"valutare una foto",
+				"parere sulle mie foto",
+				"consigli sulle mie foto",
+				"la mia foto è bella",
+				"discutere di fotografia",
+				"dire che una foto è brutta"
+			]
 		},
 		"photos-for-everyone": {
 			"term": "testo alternativo e daltonismo",
 			"title": "Testo alternativo e daltonismo nelle foto",
-			"desc": "Testo alternativo e daltonismo per chi fotografa: controllare i colori dalla chiarezza e scrivere una frase utile per chi non può vedere l’immagine."
+			"desc": "Testo alternativo e daltonismo per chi fotografa: controllare i colori dalla chiarezza e scrivere una frase utile per chi non può vedere l’immagine.",
+			"find": [
+				"discromatopsia",
+				"non vedenti",
+				"confondere rosso e verde",
+				"foto accessibili",
+				"colori per daltonici",
+				"descrizione delle immagini per ciechi",
+				"testo alt"
+			]
 		},
 		"books-about-photography": {
 			"title": "Libri di fotografia: una scelta per argomento",
-			"desc": "Libri di fotografia in sette argomenti, dai primi passi al diritto. Che cosa tratta ognuno e quali si leggono in ucraino o gratis. Non è una classifica."
+			"desc": "Libri di fotografia in sette argomenti, dai primi passi al diritto. Che cosa tratta ognuno e quali si leggono in ucraino o gratis. Non è una classifica.",
+			"find": [
+				"manuale di fotografia",
+				"libri per imparare a fotografare",
+				"la camera chiara",
+				"questione di sguardi",
+				"ansel adams",
+				"saggi sulla fotografia",
+				"consigli di lettura",
+				"ebook di fotografia gratis",
+				"libri di fotografia per iniziare"
+			]
 		}
 	}
 }

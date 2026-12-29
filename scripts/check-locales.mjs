@@ -16,7 +16,7 @@ const { HIGHLIGHTS } = await vite.ssrLoadModule('/src/data/highlights.ts');
 const albums = ['series', 'collages'].flatMap((dir) => readdirSync(join(ROOT, 'src/content', dir)).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), read(`src/content/${dir}/${f}`)]));
 const places = new Set(albums.flatMap(([, d]) => [d.place, ...(d.countries ?? []), ...d.photos.flatMap((p) => [p.place, p.spot, p.country])]).filter(Boolean).flatMap((x) => x.split(', ')));
 const en = t('en');
-// the Study tool in the photo viewer keeps its words in src/lib/photo-study.ts; every language file has to cover the same keys
+// the scroll journey in the photo viewer keeps its words in src/lib/photo-study.ts; every language file has to cover the same keys
 const studySource = readFileSync(join(ROOT, 'src/lib/photo-study.ts'), 'utf8');
 const studyKeys = studySource.match(/interface Words \{(.*?)fx:/s)[1].match(/\w+(?=: string)/g);
 const studyFx = [...studySource.match(/const FXS[\s\S]*?\n\];/)[0].matchAll(/\{ id: '([\w-]+)'|\(\[([^\]]+)\]/g)].flatMap((m) => (m[1] ? [m[1]] : m[2].match(/[\w-]+/g)));

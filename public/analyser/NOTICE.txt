@@ -1,0 +1,71 @@
+Software and model behind the photo analyser of scenerity.org
+
+1. The subject model: u2netp.onnx
+U-2-Net small (U2NETP) by Xuebin Qin, Zichen Zhang, Chenyang Huang, Masood Dehghan, Osmar R. Zaiane and Martin Jagersand.
+https://github.com/xuebinqin/U-2-Net
+Licence: Apache License 2.0, full text in licences/U-2-Net-LICENSE.txt
+Changes: converted from PyTorch to ONNX, as published by the rembg project (https://github.com/danielgatis/rembg, release v0.0.0).
+Copied from https://huggingface.co/BritishWerewolf/U-2-Netp. No changes were made for this site.
+SHA-256: 309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8
+
+2. The program that runs the model: ONNX Runtime Web 1.31.1
+Copyright (c) Microsoft Corporation. https://github.com/microsoft/onnxruntime
+Licence: MIT, full text in licences/onnxruntime-LICENSE.txt
+It contains third-party software, among it ONNX, Abseil, Protocol Buffers, RE2 and Eigen.
+Their notices are in licences/onnxruntime-ThirdPartyNotices.txt
+Eigen is under the Mozilla Public License 2.0. Its source code: https://gitlab.com/libeigen/eigen
+
+3. Models a visitor can switch on under "Look closer". Each is downloaded only then, from this site.
+
+Press a thing to add it: edgetam-encoder.onnx, edgetam-decoder.onnx
+EdgeTAM by Meta Reality Labs, S-Lab at Nanyang Technological University, the University of Hong Kong and Feeling AI.
+https://github.com/facebookresearch/EdgeTAM
+Licence: Apache License 2.0, full text in licences/EdgeTAM-LICENSE.txt
+ONNX files by onnx-community, from https://huggingface.co/onnx-community/EdgeTAM-ONNX (made from yonigozlan/EdgeTAM-hf), Apache License 2.0.
+Changes: the numbers inside are stored in 8 bits, or in 16 bits where that lost quality, and one table of the decoder is worked out while loading.
+
+Names of things: rfdetr-nano-int8.1.bin, rfdetr-nano-int8.2.bin
+RF-DETR Nano, Copyright 2025 Roboflow, Inc.
+https://github.com/roboflow/rf-detr
+Licence: Apache License 2.0, full text in licences/RF-DETR-LICENSE.txt
+ONNX file by onnx-community, from https://huggingface.co/onnx-community/rfdetr_nano-ONNX, Apache License 2.0.
+Changes: the file is cut into two parts, which the page joins again. Nothing else was changed.
+
+Faces: yunet-2026may.onnx
+YuNet by Shiqi Yu and others, as published in the OpenCV Zoo (face_detection_yunet_2026may.onnx).
+https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet
+Licence: MIT, Copyright (c) 2020 Shiqi Yu, full text in licences/YuNet-LICENSE.txt
+Training photos: the model was trained on WIDER Face, a set of photos that is listed for non-commercial research. None of those photos are part of this site.
+Changes: none, only the file name is shorter.
+SHA-256: ebafce4e3c118d6554634be5c27ab333b4c047a9a8c3faf1d7cf93101c22f0f0
+
+Round shapes and curves: teed.onnx
+TEED, Copyright (c) 2022 Xavier Soria Poma.
+https://github.com/xavysp/TEED
+Licence: MIT, full text in licences/TEED-LICENSE.txt
+Changes: converted from PyTorch to ONNX.
+
+Where eyes often go first: unisal-int8.onnx
+UniSal by Richard Droste, Jianbo Jiao and J. Alison Noble ("Unified Image and Video Saliency Modeling", ECCV 2020).
+https://github.com/rdroste/unisal
+Licence: Apache License 2.0, full text in licences/UniSal-LICENSE.txt
+Taken from the LiteRT file at https://huggingface.co/litert-community/UniSal-Saliency-LiteRT, Apache License 2.0.
+Changes: rewritten as ONNX, the prior maps became an input, the last blur works on the small map, any photo shape is accepted, wide layers are stored in 8 bits.
+
+Tilt without a horizon: geocalib-int6.onnx.gz
+GeoCalib by Alexander Veicht, Paul-Edouard Sarlin, Philipp Lindenberger and Marc Pollefeys (ECCV 2024). Copyright 2024 ETH Zurich.
+https://github.com/cvg/GeoCalib
+Licence of the weights: Creative Commons Attribution 4.0 International, full text in licences/GeoCalib-weights-LICENSE.txt
+ONNX file by ivamic, from https://huggingface.co/ivamic/geocalib-pinhole-onnx, CC BY 4.0.
+Changes: the optimiser is left out, the weights are rounded to 6 bits and packed with gzip. The fit of the camera was written for this site.
+
+Near and far: depth-anything-3-small-int6.onnx.gz
+Depth Anything 3 Small by ByteDance Seed.
+https://github.com/ByteDance-Seed/Depth-Anything-3
+Licence: Apache License 2.0, full text in licences/Depth-Anything-3-LICENSE.txt
+ONNX file by onnx-community, from https://huggingface.co/onnx-community/depth-anything-v3-small.
+Changes: the camera outputs were removed, the weights are rounded to 6 bits and packed with gzip.
+
+4. Everything else
+The line finder, the readings of light and colour, the crops and the page were written for this site.
+The line finder follows published methods (Canny 1986, Devernay 1995, Ramer 1972, Douglas and Peucker 1973, Pearson 1901) and uses no code of another line detector.

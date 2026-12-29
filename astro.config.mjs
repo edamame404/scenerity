@@ -38,6 +38,9 @@ const outside = {
 // https://astro.build/config
 export default defineConfig({
 	integrations: [sitemap, outside],
+	// Safari before 16.4 skips width rules written as (width<=640px), and older iPhones would get the desktop page. 128 is MediaRangeSyntax in lightningcss 1.33:
+	// it keeps max-width and min-width. After an update of Vite or Astro no '(width<=' may stand in dist/_astro/*.css
+	vite: { css: { lightningcss: { include: 128 } } },
 	// the photographs section moved to /street-photography/; old links keep working
 	redirects: {
 		'/photographs': '/street-photography/',

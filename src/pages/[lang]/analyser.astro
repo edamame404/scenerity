@@ -1,0 +1,7 @@
+---
+// the analyser is written in the languages of PAGE_LANGS (src/lib/analyser/strings.ts); the others link to the English page
+import { PAGE_LANGS } from '../../lib/analyser/strings';
+import View from '../../views/Analyser.astro';
+export const getStaticPaths = () => PAGE_LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }));
+---
+<View />

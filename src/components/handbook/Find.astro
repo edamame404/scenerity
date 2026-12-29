@@ -1,0 +1,16 @@
+---
+// The handbook's search field. On the front page the results take the place of the chapters (lib/handbook-find.ts);
+// on an article it leads to the front page with the words after a #, so nothing typed is sent anywhere.
+import { handbookHref } from '../../lib/handbook-langs';
+import { hbWords } from '../../lib/handbook';
+import type { Lang } from '../../i18n';
+interface Props { lang: Lang; small?: boolean }
+const { lang, small = false } = Astro.props, W = hbWords(lang), home = handbookHref(lang);
+---
+<form class:list={['hb-find', { small }]} role="search" action={home} onsubmit="const q = this[0].value.trim(); if (q) location.href = this.action + '#q=' + encodeURIComponent(q); return false" data-home={home} data-found={W.found} data-title={W.find} data-none={W.none} data-near={W.near} data-part={W.part} data-more={W.more}>
+	<label class="sr-only" for="hb-q">{W.find}</label>
+	<input id="hb-q" type="search" placeholder={W.find} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" maxlength="120" />
+	<button type="button" class="hb-clear" aria-label={W.clear} hidden>×</button>
+</form>
+<noscript><style is:inline>.hb-find { display: none !important; }</style></noscript>
+<script>import '../../lib/handbook-find';</script>

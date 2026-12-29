@@ -88,5 +88,12 @@
 			"title": "Olhar, escolher e guardar",
 			"summary": "Como ler fotos, escolher entre elas, guardá-las em segurança e compartilhá-las."
 		}
-	}
+	},
+	"find": "Buscar no manual",
+	"found": "Artigos encontrados: {n}",
+	"none": "Nenhum artigo encontrado para “{q}”. Tente outra palavra ou veja os capítulos abaixo.",
+	"near": "Nada encontrado para “{q}”. Artigos com uma palavra parecida: {n}",
+	"part": "A busca foi feita só nos títulos e resumos, porque o resto não carregou.",
+	"clear": "Limpar",
+	"more": "Mostrar todos os {n}"
 }

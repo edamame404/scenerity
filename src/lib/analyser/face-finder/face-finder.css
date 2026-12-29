@@ -1,0 +1,5 @@
+/* The outlines around faces, their numbers, and the closed line with what the finder can miss. The halo, the tag and its letters are the analyser's own classes. */
+.an .an-fbox { stroke: #ffe27a; stroke-width: 1.5px; } .an .an-fbox-cut { stroke-width: 3px; stroke-dasharray: 5 4; }
+/* the numbers lie over the lines of a crop, so they are darker than the other tags, and the box under them can still be taken hold of */
+.an .an-ftag { pointer-events: none; } .an .an-ftag.an-tag { fill-opacity: 0.86; }
+.an-closer li .an-fmore { margin: 4px 0 0; }

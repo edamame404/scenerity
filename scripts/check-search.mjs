@@ -30,7 +30,7 @@ for (const [path, p] of pages) {
 	for (const m of p.html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) try {
 		for (const x of JSON.parse(m[1])['@graph']) { if (x['@type'] === 'Article' && plain(x.headline) !== p.h1[0]) say(path, 'page data has another headline'); for (const s of x.itemListElement ?? []) if (!pages.has(local(s.item))) say(path, 'the way to the page leads nowhere:', s.item); }
 	} catch (e) { say(path, 'page data can not be read:', e.message); }
-	for (const m of p.html.matchAll(/<a [^>]*href="(\/[^"]*|#[^"]*)"/g)) { const to = m[1].startsWith('#') ? path : local(m[1]); if (!pages.has(to) && !existsSync(join(dist, to)) ) say(path, 'link leads nowhere:', m[1]); const id = m[1].split('#')[1]; if (id && !/^\d+$/.test(id) /* #16 opens photo 16 of an album */ && pages.has(to) && !pages.get(to).html.includes(`id="${id}"`)) say(path, 'link to a missing part:', m[1]); }
+	for (const m of p.html.matchAll(/<a [^>]*href="(\/[^"]*|#[^"]*)"/g)) { const to = m[1].startsWith('#') ? path : local(m[1]); if (!pages.has(to) && !existsSync(join(dist, to)) ) say(path, 'link leads nowhere:', m[1]); const id = m[1].split('#')[1]; if (id && !/^\d+$/.test(id) /* #16 opens photo 16 of an album */ && pages.has(to) && !pages.get(to).html.includes(`id="${id}"`) && !(m[1].startsWith('#an-') && path.endsWith('/analyser/')) /* parts that the analyser adds once a photo is open */) say(path, 'link to a missing part:', m[1]); }
 }
 const listed = readdirSync(dist).filter((f) => /^sitemap-.+\.xml$/.test(f)).flatMap((f) => [...readFileSync(join(dist, f), 'utf8').matchAll(/<loc>([^<]+)/g)].map((m) => local(m[1])));
 for (const p of pages.keys()) if (!listed.includes(p)) say(p, 'is not in the sitemap');

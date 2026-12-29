@@ -1,0 +1,289 @@
+---
+// The photo analyser: a page where a photo is measured in the browser and never sent anywhere. Logic in src/lib/analyser/.
+import { statSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { join } from 'node:path';
+import Base from '../layouts/Base.astro';
+import AnalyserLogo from '../components/AnalyserLogo.astro';
+import { href, langOf } from '../i18n';
+import { chooserText, PAGE_LANGS, text } from '../lib/analyser/strings';
+import { moreText } from '../lib/analyser/grids-compare/strings';
+import '../lib/analyser/face-finder/face-finder.css';
+import '../lib/analyser/grids-compare/grids-compare.css';
+import '../lib/analyser/vanishing/vanishing.css';
+import '../lib/analyser/tones/tones.css';
+import '../lib/analyser/freecrop/freecrop.css';
+const lang = langOf(Astro.url.pathname), T = text(lang), C = chooserText(lang);
+const MODEL = '/analyser/u2netp.onnx';
+/** The files of the readings a visitor can switch on, with their sizes, in the order of the list. */
+const MORE = Object.fromEntries(Object.entries({ press: ['edgetam-encoder.onnx', 'edgetam-decoder.onnx'], names: ['rfdetr-nano-int8.1.bin', 'rfdetr-nano-int8.2.bin'], faceboxes: ['yunet-2026may.onnx'], forms: ['teed.onnx'], gaze: ['unisal-int8.onnx'], lean: ['geocalib-int6.onnx.gz'], depth: ['depth-anything-3-small-int6.onnx.gz'] }).map(([k, files]) => [k, files.map((f) => [`/analyser/${f}`, statSync(join(process.cwd(), 'public/analyser', f)).size])]));
+const model = statSync(join(process.cwd(), 'public', MODEL)).size, runtime = statSync(createRequire(join(process.cwd(), 'package.json')).resolve('onnxruntime-web/ort-wasm-simd-threaded.wasm')).size;
+---
+<Base title={T.title} description={T.desc} langs={PAGE_LANGS} image="/photos/geneva/02-swan-under-footbridge-tile.webp">
+	<div class="wrap an" id="an" data-model={MODEL} data-bytes={model} data-runtime={runtime} data-more={JSON.stringify(MORE)}>
+		<div class="lab-head">
+			<p class="an-back" hidden><a href="/">{T.back}</a></p>
+			<div class="an-title"><a class="an-logo" href={href(lang, '/analyser/')} aria-label={T.title}><AnalyserLogo /></a><h1 class="display">{T.title}</h1></div>
+			<p>{T.line}</p>
+		</div>
+		<div class="an-open">
+			<input type="file" id="an-file" accept="image/*" multiple class="sr-only" /><label for="an-file" class="an-main an-choose">{T.choose}</label> <input type="file" id="an-folder" webkitdirectory multiple class="sr-only" /><label for="an-folder" class="an-main an-second">{C.list.folder}</label> <span class="an-cam-host"></span> <span class="an-drop">{T.drop}</span>
+			<div class="an-cam-room"></div>
+			<p class="an-status" role="status"></p><progress class="an-load" max="100" value="0" aria-label={T.title} hidden></progress>
+			<p class="an-small">{T.stays} {T.weight((model + runtime) / 1e6)}</p>
+			<p class="an-small">{C.list.folderNote}</p>
+		</div>
+		<div class="an-desk">
+		<section class="an-films" aria-labelledby="an-h-films" hidden>
+			<h2 id="an-h-films">{C.list.title}</h2>
+			<div class="an-step"></div>
+			<ul class="an-reel"></ul>
+			<div class="an-get"></div><p class="an-got an-small" role="status"></p>
+		</section>
+		<div class="an-work" hidden>
+			<div class="an-cols">
+				<div class="an-left">
+					<div class="an-stage" id="an-photo">
+						<div class="an-photo"><canvas role="img"></canvas><canvas class="an-map" aria-hidden="true" hidden></canvas><svg preserveAspectRatio="none" aria-hidden="true"></svg></div>
+						<div class="an-under"><div class="an-bar"></div><p class="an-note an-small" role="status"></p></div>
+					</div>
+					<div class="an-more">
+						<div class="an-free"></div>
+						<p class="an-cap an-small"></p>
+						<nav class="an-jump an-small" aria-label={T.jump}><a href="#an-crops">{C.title}</a> <a href="#an-edit">{T.post}</a> <a href="#an-next">{T.shoot}</a> <a href="#an-measured">{T.found}</a> <a href="#an-compare" class="an-to-compare" hidden>{moreText(lang).compare.title}</a></nav>
+						<div class="an-pick" id="an-about"></div>
+						<div class="an-keys"><div class="an-toggles"></div><div class="an-short"></div><div class="an-grids"></div></div>
+					</div>
+				</div>
+				<div class="an-right">
+					<div class="an-turn"><div class="an-turns"></div></div>
+					<section class="an-who" aria-labelledby="an-h-who">
+						<h2 id="an-h-who">{C.who}</h2>
+						<div class="an-who-top"></div>
+						<div class="an-other"></div>
+						<details class="an-who-box an-small" hidden><summary class="an-who-name"></summary><div></div></details>
+					</section>
+					<h2>{C.closer.group}</h2>
+					<details class="an-closer"><summary>{C.closer.title}</summary><p class="an-small">{C.closer.line}</p><ul></ul></details>
+					<div class="an-vanish"></div>
+					<div class="an-tone"></div>
+					<details class="an-wb"><summary>{C.balance.title}</summary><p class="an-small">{C.balance.line}</p>
+						<div class="an-wb-hand"><span class="label">{C.balance.byHand}</span></div><div class="an-wb-says"></div>
+						<div class="an-wb-press"></div>
+						<details class="an-wb-keys an-small" hidden><summary>{C.balance.keys}</summary><div></div></details>
+						<div class="an-wb-whole"></div>
+						<div class="an-wb-list"></div>
+						<details class="an-wb-sure an-small" hidden><summary>{C.balance.sure}</summary><div></div></details>
+						<div class="an-wb-now"></div>
+					</details>
+					<p class="an-heard sr-only" role="status"></p>
+					<h2 id="an-crops">{C.title}</h2>
+					<p class="an-small">{T.crops}</p>
+					<div class="an-hand an-chips"></div>
+					<div class="an-shapes"></div>
+					<div class="an-hint"></div>
+					<div class="an-cards"></div><a class="an-skip an-small" href="#an-photo">{C.toSave}</a>
+					<h2>{C.more}</h2>
+					<div class="an-target"></div><div class="an-point"></div>
+					<div class="an-on"></div>
+					<div class="an-size"></div><p class="an-small">{C.tightHint}</p>
+					<div class="an-faces"></div>
+					<div class="an-slot"></div>
+				</div>
+			</div>
+			<div class="an-pair" hidden></div>
+			<div class="an-lists"></div>
+			<div class="an-found"></div>
+		</div>
+		</div>
+		<details class="an-compare" hidden></details>
+		<div class="an-sources"></div>
+	</div>
+</Base>
+<script>import '../lib/analyser/page.ts';</script>
+<style is:global>
+	/* the title block of the site, with the logo in place of the > before its other headings and without the blinking _ after them */
+	.an-title { display: flex; align-items: center; gap: 20px; width: fit-content; max-width: 100%; margin-bottom: 14px; padding: 7px 22px 9px 14px; background: var(--ink); color: var(--paper); }
+	.an-title .an-logo:focus-visible { outline-color: var(--paper); }
+	.an-title h1 { min-width: 0; overflow-wrap: anywhere; margin: 0; padding: 0; background: none; font-size: 34px; } .an-title h1::before, .an-title h1::after { content: none; }
+	@media (max-width: 420px) { .an-title { gap: 14px; padding: 9px 14px 11px 12px; } .an-title h1 { font-size: clamp(22px, 8vw, 32px); } }
+	.an-back { margin: 0 0 14px !important; font-size: 13px; }
+	.an h2 { font: 400 12px/1.4 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; margin: 34px 0 10px; padding-top: 14px; border-top: 1px solid var(--rule); }
+	.an h3 { font: 400 18px/1.4 var(--ui); margin: 0 0 4px; }
+	.an b { font-weight: 400; color: var(--ink); }
+	.an-small { color: var(--mute); font-size: 13px; margin: 8px 0; max-width: 70ch; }
+	.an-open { padding: 26px 0 10px; }
+	.an-open .an-drop { margin-left: 12px; color: var(--mute); }
+	.an-status { margin: 16px 0 0; min-height: 1.6em; }
+	.an-load { display: block; width: min(100%, 320px); height: 8px; margin: 6px 0 10px; accent-color: var(--ink); }
+	.an-load[hidden] { display: none; }
+	.an-main { display: inline-block; font: 400 12px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; padding: 14px 18px; border: 1px solid var(--ink); background: var(--ink); color: var(--paper); cursor: pointer; border-radius: 3px; }
+	.an-main:hover { background: var(--paper); color: var(--ink); }
+	.an-main.an-second { background: var(--paper); color: var(--ink); margin-left: 8px; } .an-main.an-second:hover { background: var(--ink); color: var(--paper); }
+	:is(#an-file, #an-folder):focus-visible + .an-main { outline: 2px solid var(--ink); outline-offset: 3px; }
+	.an.an-over .an-open { outline: 1px dashed var(--ink); outline-offset: 8px; }
+	.an-work { min-width: 0; padding-top: 10px; } .an-desk { scroll-margin-top: 8px; }
+	/* several photos: the list stands to the left and stays in view, with its own scrolling, and the download is always under it */
+	.an-films h2 { margin: 0 0 8px; padding: 0; border: 0; }
+	.an-step { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; font-size: 13px; color: var(--mute); } .an-step .an-chip { padding: 6px 12px; font-size: 16px; line-height: 1; }
+	.an-reel { list-style: none; margin: 0; padding: 0; }
+	.an-film { display: flex; flex-direction: column; gap: 1px; width: 100%; font: 400 12px/1.45 var(--ui); text-align: left; color: var(--mute); background: transparent; border: 1px solid transparent; border-radius: 2px; padding: 6px; cursor: pointer; overflow: hidden; overflow-wrap: anywhere; } .an-did { max-width: 100%; }
+	.an-dir { display: block; font-size: 12px; color: var(--mute); padding: 10px 6px 2px; overflow-wrap: anywhere; }
+	.an-film b { display: flex; color: var(--ink); white-space: pre; max-width: 100%; } .an-film b span { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+	.an-film:hover { border-color: var(--rule); } .an-film[aria-current] { border-color: var(--ink); } .an-film.an-cut .an-did { color: var(--ink); } .an-film.an-bad .an-art { opacity: 0.5; } .an-film:focus-visible { outline-offset: -3px; }
+	.an-art { display: flex; align-items: center; justify-content: center; height: 92px; background: color-mix(in srgb, var(--rule) 45%, transparent); margin-bottom: 4px; } .an-art canvas { max-width: 100%; max-height: 92px; }
+	.an-get { padding-top: 10px; } .an-get > [hidden] { display: none; } .an-get .an-chip { width: 100%; } .an-get p { margin: 8px 0 0; } .an-also { display: flex; gap: 8px; align-items: flex-start; cursor: pointer; } .an-also input { accent-color: var(--ink); margin: 3px 0 0; flex: none; } .an-get + .an-got:empty { margin: 0; }
+	.an-wait .an-work > *, .an-wait .an-cols > .an-right, .an-wait .an-left > :not(.an-stage), .an-wait .an-under { opacity: 0.3; } .an-wait .an-work > .an-cols { opacity: 1; }
+	@media (min-width: 861px) {
+		.wrap.an-many { max-width: calc(var(--page) + 190px); } .an-many .an-desk { display: grid; grid-template-columns: 156px minmax(0, 1fr); gap: 0 34px; align-items: start; }
+		.an-films { position: sticky; top: 12px; max-height: calc(100vh - 24px); display: flex; flex-direction: column; padding-top: 10px; overflow-y: auto; scrollbar-width: thin; } .an-films > * { flex: none; } .an-films[hidden] { display: none; }
+		.an-films > .an-reel { flex: 1 1 auto; min-height: 120px; overflow-y: auto; border-block: 1px solid var(--rule); scrollbar-width: thin; }
+	}
+	.an-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 36px; align-items: start; }
+	/* the photo and the buttons under it stay in view while the crops scroll past; the notes under them scroll on their own */
+	.an-left { position: sticky; top: 12px; max-height: calc(100vh - 24px); display: flex; flex-direction: column; }
+	.an-more { flex: 1 1 auto; min-height: 0; overflow-y: auto; margin: 0 0 0 -6px; padding: 0 10px 34px 6px; scroll-padding: 8px 0 40px; mask-image: linear-gradient(#000 calc(100% - 32px), transparent); }
+	.an-more::-webkit-scrollbar { width: 6px; } .an-more::-webkit-scrollbar-track { background: var(--rule); } .an-more::-webkit-scrollbar-thumb { background: var(--ink); }
+	.an-turns .an-group { margin-top: 0; }
+	/* the photo is as large as the column and the window allow, in its own shape */
+	.an-photo { --mh: 50vh; position: relative; width: min(100%, calc(var(--mh) * var(--r, 1.5))); aspect-ratio: var(--r, 1.5); overflow: hidden; }
+	.an-photo canvas, .an-photo svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+	.an-draw svg { cursor: crosshair; touch-action: pan-y pinch-zoom; }
+	.an-grab { fill: transparent; cursor: move; } .an-grab.an-plus, .an-grab.an-gone { cursor: pointer; }
+	.an path { fill: none; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+	.an .an-halo { stroke: #000; stroke-opacity: 0.55; stroke-width: 3.5px; }
+	.an .an-dim { fill: #000; fill-opacity: 0.62; }
+	.an .an-lines, .an .an-guide { stroke: var(--accent); }
+	.an .an-soft { stroke-opacity: 0.5; } .an .an-halo.an-soft { stroke-opacity: 0.2; }
+	.an .an-horizon, .an .an-crop { stroke: #fff; stroke-width: 2px; }
+	.an .an-subject { stroke: #fff; stroke-dasharray: 6 4; }
+	.an .an-left-out { stroke: #fff; stroke-opacity: 0.85; stroke-width: 1px; stroke-dasharray: 2 4; }
+	.an .an-held { stroke-dasharray: none; stroke-width: 2px; }
+	.an .an-x { stroke: #000; stroke-width: 2px; }
+	.an .an-tag { fill: #000; fill-opacity: 0.7; } .an .an-tag.on { fill: #fff; fill-opacity: 1; } .an .an-tag.out { fill: #ff9d2e; fill-opacity: 1; }
+	.an .an-num { fill: #fff; font-family: var(--ui); } .an .an-num:is(.on, .out) { fill: #000; }
+	.an .an-knob { fill: #fff; stroke: #000; stroke-width: 1px; vector-effect: non-scaling-stroke; } .an-knob.an-nw { cursor: nwse-resize; } .an-knob.an-ne { cursor: nesw-resize; }
+	.an .an-spot, .an .an-out { stroke: #ff9d2e; } .an .an-thin { stroke-width: 1px; stroke-opacity: 0.8; }
+	.an .an-mark { stroke: #fff; stroke-width: 2px; }
+	.an .an-form { stroke: #6fd3ff; stroke-width: 2px; } .an .an-outline { stroke: #fff; stroke-width: 2px; }
+	.an .an-seek { stroke: #fff; stroke-width: 2px; animation: an-seek 0.8s ease-in-out infinite alternate; } @keyframes an-seek { from { stroke-opacity: 0.25; } } @media (prefers-reduced-motion: reduce) { .an .an-seek { animation: none; } }
+	.an-map[hidden] { display: none !important; }
+	/* the parts a visitor can open: each is one closed line, and all look the same */
+	.an-closer, .an-tone-box, .an-vp-box, .an-wb, .an-compare { margin-top: 12px; border-top: 1px solid var(--rule); padding-top: 14px; } .an-closer { margin-top: 0; padding-top: 0; border-top: 0; } .an-compare { margin-top: 34px; } :is(.an-closer, .an-tone-box, .an-vp-box, .an-wb, .an-compare) summary { cursor: pointer; padding: 5px 0; } .an-closer ul { list-style: none; margin: 14px 0 0; padding: 0; } .an-closer li { margin: 0 0 14px; } .an-closer li p { margin: 6px 0 0; }
+	.an .an-rule { stroke: #fff; stroke-width: 1px; }
+	/* white balance: a part of the same kind. While it waits for a press, the boxes on the photo let the press through */
+	.an-wb-hand { margin-top: 18px; } .an-wb-hand .an-slide { grid-template-columns: minmax(0, 1fr); } .an-wb-hand .an-words { text-align: left; }       /* the numbers have a line of their own, so a longer one never pushes the slider down */
+	.an-wb-press, .an-wb-whole, .an-wb-list { margin-top: 26px; } .an-wb-sure { margin-top: 14px; } .an-wb :is(button, summary) { scroll-margin-block: 14px; } .an-wb-sure > div { margin-left: 1.2em; } :is(.an-wb-keys, .an-wb-sure)[hidden] { display: none; } .an-wb-cards canvas { max-width: 100%; max-height: 100%; }
+	.an-asks svg { cursor: crosshair; } .an-asks :is(.an-grab, .an-knob) { pointer-events: none; }
+	.an-swatch { width: 24px; height: 10px; margin-right: 7px; background: #000; border-radius: 1px; vertical-align: -1px; }
+	.an-under { padding-top: 8px; font-size: 13.5px; }
+	.an-bar p { margin: 0 0 6px; color: var(--mute); }
+	.an-bar .an-about { display: none; white-space: nowrap; }
+	.an-note { margin: 6px 0 0; color: var(--ink); }
+	.an-note:empty { margin: 0; }       /* the empty line stays in the page, so that screen readers notice when something is written there */
+	/* seen only by those who reach it with the keyboard: the way from the crops back to the photo and its buttons */
+	.an-skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } .an-skip:focus { display: inline-block; margin-top: 12px; color: var(--ink); }
+	.an-jump { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+	.an-group { margin: 16px 0 0; }
+	.an-group .label { display: block; margin-bottom: 7px; }
+	.an-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+	.an-do { margin-top: 10px; } .an-hand { margin: 14px 0 4px; } .an-hand:empty { display: none; }
+	.an-chip { font: 400 13px/1.2 var(--ui); color: var(--ink); background: transparent; border: 1px solid var(--rule); border-radius: 2px; padding: 7px 10px; cursor: pointer; text-align: left; }
+	.an-chip:hover { border-color: var(--ink); }
+	.an-chip[aria-pressed='true'], .an-chip.an-save:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+	.an-chip.an-save { border-color: var(--ink); } .an-chip.an-room { display: none; }
+	.an-chip:disabled { color: var(--mute); border-style: dashed; cursor: default; }
+	.an-chip[aria-disabled='true'] { opacity: 0.55; }
+	/* one box of the list: its picture and name take it in hand, the cross removes it */
+	.an-item { display: inline-flex; } .an-item > .an-chip:last-child { border-left: 0; padding: 0 11px; font-size: 17px; line-height: 1; } .an-item > .an-chip:first-child { border-color: var(--ink); } .an-item > .an-chip:last-child { border-color: var(--ink); } .an-item > .an-chip:last-child:hover { background: var(--ink); color: var(--paper); }
+	.an-chip:has(canvas) { display: inline-flex; align-items: center; gap: 9px; padding: 3px 10px 3px 3px; } .an-chip canvas { height: 30px; flex: none; border-radius: 1px; }
+	.an-maybe { border-style: dashed; border-color: var(--mute); }
+	.an-slide { display: grid; grid-template-columns: minmax(0, 1fr) auto; overflow-wrap: anywhere; gap: 2px 12px; margin-top: 12px; font-size: 13px; }
+	.an-slide[hidden] { display: none; }
+	.an-slide input { grid-column: 1 / -1; width: 100%; min-width: 0; height: 24px; margin: 0; accent-color: var(--ink); }
+	.an-words { color: var(--mute); text-align: right; }
+	.an-who-box { margin-top: 14px; } .an-who-box summary { cursor: pointer; padding: 5px 0; } .an-who-box > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 22px; }
+	.an-cards, .an-wb-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); margin-top: 18px; } .an-wb-cards { margin-top: 0; }
+	.an-card { display: flex; flex-direction: column; gap: 2px; font: 400 12px/1.45 var(--ui); color: var(--mute); text-align: left; background: var(--paper); border: 0; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); border-radius: 0; padding: 12px; cursor: pointer; min-width: 0; overflow-wrap: anywhere; }
+	.an-card b { font-size: 14px; }
+	.an-card:hover b, .an-mini:hover b { text-decoration: underline; text-underline-offset: 3px; }
+	/* picked: a frame inside the card; reached by the keyboard: an outline around it. Both can show at once */
+	.an-card[aria-pressed='true'], .an-mini[aria-pressed='true'] { box-shadow: inset 0 0 0 3px var(--ink); }
+	.an-card:focus-visible, .an-mini:focus-visible { outline: 2px dashed var(--ink); outline-offset: 2px; z-index: 1; position: relative; }
+	.an-none { cursor: default; }
+	.an-none:hover b { text-decoration: none; }
+	.an-frame { display: flex; align-items: flex-end; height: 132px; margin-bottom: 8px; }
+	.an-none .an-frame { border: 1px dashed var(--rule); }
+	.an-thumb { position: relative; display: block; max-width: 100%; flex: none; }
+	.an-thumb canvas, .an-thumb svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+	.an .an-thumb path { stroke-width: 1px; }
+	.an .an-thumb .an-halo { stroke-width: 2.5px; }
+	.an-minis { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 2px; }
+	.an-mini { display: flex; flex-direction: column; font: 400 11.5px/1.4 var(--ui); color: var(--mute); text-align: left; background: transparent; border: 0; border-radius: 0; padding: 6px; cursor: pointer; min-width: 0; }
+	.an-mini b { font-size: 12.5px; }
+	.an-mini .an-frame { height: 64px; margin-bottom: 5px; }
+	.an-pick { margin-top: 10px; font-size: 13.5px; }
+	.an-pick:empty { display: none; }
+	.an-pick p { margin: 6px 0; max-width: 70ch; }
+	.an-each { margin-top: 18px !important; font-size: 15px !important; }
+	.an-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px 36px; align-items: end; margin-top: 40px; }
+	.an-pair[hidden] { display: none; }
+	.an-pair figure { margin: 0; }
+	.an-pair canvas { display: block; max-width: 100%; max-height: 60vh; }
+	.an-pair figcaption { margin-top: 8px; color: var(--mute); font-size: 13px; }
+	.an-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 36px; margin-top: 12px; }
+	.an-lists ul, .an-sources ul { margin: 0; padding: 0 0 0 1.2em; }
+	.an-lists li { margin: 0 0 10px; }
+	.an-lists p { margin: 0; color: var(--mute); }
+	/* the site's faint words drift behind the page: long texts get plain paper under them */
+	.an-lists, .an-found, .an-compare, .an-sources, .an-left, .an-right { background: var(--paper); }
+	.an-found dl { margin: 0; }
+	.an-found dl > div { display: grid; grid-template-columns: minmax(130px, 230px) 1fr; gap: 4px 20px; padding: 7px 0; border-bottom: 1px solid var(--rule); }
+	.an-found h3 { margin: 26px 0 4px; font-size: 15px; }
+	.an-found dt { color: var(--mute); }
+	.an-found dd { margin: 0; }
+	.an-sources { margin-top: 20px; color: var(--mute); font-size: 13px; }
+	/* a wide but low window, as at 200% zoom: the photo and its notes scroll with the page, or the notes would have one line of room */
+	@media (min-width: 861px) and (max-height: 599px) { .an-left { position: static; max-height: none; } .an-more { overflow: visible; mask-image: none; } }
+	@media (max-width: 860px) {
+		/* one column in the order of the page itself: photo, notes, choices, crops, then the picked crop */
+		.an-cols { display: flex; flex-direction: column; align-items: stretch; }
+		.an-left { display: contents; }
+		.an-more { overflow: visible; mask-image: none; margin: 0; padding: 0 0 18px; } .an-short .an-slide { grid-template-columns: minmax(0, 1fr); } .an-short .an-words { text-align: left; }
+		/* the list of photos lies above the photo and scrolls sideways */
+		.an-films { padding-bottom: 14px; } .an-step { justify-content: flex-start; } .an-reel { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 6px; } .an-reel li { flex: none; width: 122px; display: flex; flex-direction: column; justify-content: flex-end; } .an-art { height: 78px; } .an-art canvas { max-height: 78px; } .an-get .an-chip { width: auto; }
+		.an-main.an-second { margin-left: 0; margin-top: 8px; } .an-open .an-drop { margin-left: 0; display: block; margin-top: 10px; } @media (pointer: coarse) { .an-open .an-drop { display: none; } }
+		.an-stage { position: sticky; top: 0; z-index: 2; background: var(--paper); padding: 8px 0; border-bottom: 1px solid var(--rule); }
+		.an-photo { --mh: 34vh; margin: 0 auto; }
+		/* large text or a small phone: only the photo stays in view, with plain paper on both sides of it */
+		.an-loose .an-stage { display: contents; } .an-loose .an-photo { position: sticky; top: 8px; z-index: 2; flex: none; box-shadow: 0 0 0 100vmax var(--paper); clip-path: inset(-8px -100vmax); }
+		.an-bar .an-about { display: inline; }
+		.an-right :is(button, a, input, h2, p, label, summary), .an-pick, .an-jump a, .an-more button, .an-more input, .an-loose .an-under :is(button, a) { scroll-margin-top: calc(var(--stage, 0px) + 14px); }
+		.an-cards, .an-wb-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+		.an-chip { padding: 10px 12px; }
+		.an-bar .an-chips { align-items: center; } .an-bar .an-chip { white-space: nowrap; flex: none; padding: 8px 10px; } .an-bar .an-chip:is([data-k='clear'], [data-room='clear']) { max-width: 190px; white-space: normal; } .an-chip.an-room { display: inline-block; visibility: hidden; }
+		.an-slot { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--rule); }
+		.an-who-box > div { grid-template-columns: minmax(0, 1fr); }
+		.an-chip:has(canvas) { padding: 5px 12px 5px 5px; } .an-item > .an-chip:last-child { padding: 0 15px; }
+		.an-found dl > div { grid-template-columns: 1fr; gap: 0; }
+	}
+	/* a phone on its side: the photo and its buttons stand next to each other */
+	@media (min-width: 560px) and (max-width: 860px) and (max-height: 480px) {
+		.an-stage { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 16px; align-items: start; }
+		.an-photo { --mh: 44vh; width: calc(var(--mh) * var(--r, 1.5)); max-width: 54vw; margin: 0; }
+		.an-under { padding-top: 0; max-height: 72vh; overflow-y: auto; }       /* with very large text the buttons scroll in their own place */
+	}
+	/* narrow and low, as at 400% zoom or on a split screen: the photo scrolls away with the page, or it would cover everything */
+	@media (max-width: 559px) and (max-height: 480px) { .an { --stage: 0px !important; } .an-stage { position: static; } .an-loose .an-photo { position: relative; top: 0; box-shadow: none; clip-path: none; } }
+	/* a small phone or large text: while something grey is asked for, the words and the way out stay at the bottom of the screen */
+	@media (max-width: 559px) and (max-height: 38em) {
+		.an-stage:has(.an-asks) .an-under { position: fixed; left: 0; right: 0; bottom: 0; z-index: 3; padding: 10px 16px; background: var(--paper); border-top: 1px solid var(--ink); }
+		.an-stage:has(.an-asks) .an-bar :is(p, .an-chip:not([data-k='wb-stop']), .an-about) { display: none; }
+	}
+	/* contrast themes replace backgrounds and drop shadows, so what is chosen gets the theme's own highlight */
+	@media (forced-colors: active) {
+		.an-chip[aria-pressed='true'] { background: Highlight; color: HighlightText; border-color: Highlight; forced-color-adjust: none; }
+		.an-card[aria-pressed='true'], .an-mini[aria-pressed='true'] { outline: 3px solid Highlight; outline-offset: -3px; } :is(.an-card, .an-mini):focus-visible { outline: 3px dashed CanvasText; outline-offset: 2px; }
+		.an-film { border-color: Canvas; } .an-film[aria-current] { border: 2px solid Highlight; }
+	}
+</style>

@@ -1,0 +1,7 @@
+	.an-tones { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 10px 0 0; font-size: 13.5px; }
+	.an-tones span { white-space: nowrap; }
+	.an-tones i { display: inline-block; width: 14px; height: 14px; margin-right: 6px; border: 1px solid var(--mute); border-radius: 1px; vertical-align: -2px; }
+	/* a contrast theme would paint the squares in its own colour, and they say which grey is which */
+	@media (forced-colors: active) { .an-tones i { forced-color-adjust: none; border-color: CanvasText; } }
+	/* the shade around a crop would add greys that are no tones, so over the tones the white frame alone marks the crop */
+	.an-toned .an-dim { display: none; }

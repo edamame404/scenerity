@@ -1,4 +1,4 @@
-// Photo study: a sheet under the opened photo (src/views/Album.astro). Scroll down in the viewer, or press Study, and the
+// The scroll journey: a sheet under the opened photo (src/views/Album.astro). Scroll down in the viewer and the
 // photo comes apart into pieces: a cut around each specimen mark, each in its own size and look. The small photo on the
 // side is a map: every piece has its outline there, a loupe follows the cursor over it, and a click cuts a new piece.
 // A piece can be dragged to move its cut, scrolled to zoom, clicked to change its look, or opened in the big photo.
@@ -47,6 +47,8 @@ const T = own
 	: uk
 	? { study: 'Етюд', back: 'До фото', shuffle: 'Перемішати', loupe: 'Лупа', hint: 'Клацніть на фото, щоб вирізати новий фрагмент. Фрагмент можна тягнути, гортати над ним для масштабу і клацати, щоб змінити вигляд.', open: 'Відкрити у фото', rm: 'Прибрати', save: 'Зберегти', copy: 'Копіювати', saveAll: 'Зберегти колаж', copyAll: 'Копіювати колаж', saved: 'Збережено', copied: 'Скопійовано', go: 'Гортайте, щоб мандрувати фотографією.' + (hover ? ' Ведіть курсором, щоб зазирнути крізь ефект.' : ''), pieces: 'Фрагменти', lines: 'Лінії', depth: 'Глибина', kLine: 'Прямі', kVp: 'До точки сходу', kNear: 'Найближче', kCurve: 'Криві', kForm: 'Форми' }
 	: { study: 'Study', back: 'Back to photo', shuffle: 'Shuffle', loupe: 'Loupe', hint: 'Click the photo to cut a new piece. Drag a piece to move it, scroll over it to zoom, click it to change its look.', open: 'Open in photo', rm: 'Remove', save: 'Save', copy: 'Copy', saveAll: 'Save collage', copyAll: 'Copy collage', saved: 'Saved', copied: 'Copied', go: 'Scroll to travel through the photo.' + (hover ? ' Move the cursor to look through the effect.' : ''), pieces: 'Pieces', lines: 'Lines', depth: 'Depth', kLine: 'Straight lines', kVp: 'To the vanishing point', kNear: 'Nearest subject', kCurve: 'Curves', kForm: 'Forms' };
+/** The first sentence alone, for the line over the opened photo. */
+const GO = own ? own.go : uk ? 'Гортайте, щоб мандрувати фотографією.' : 'Scroll to travel through the photo.';
 const nameOf = (id: FxId) => { const f = FXS.find((x) => x.id === id); return own?.fx[id] ?? (f ? (uk ? f.uk : f.en) : id); };
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 const ss = (a: number, b: number, t: number) => { const x = clamp((t - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); };
@@ -77,8 +79,7 @@ export function attachStudy() {
 	const stage = dlg?.querySelector<HTMLElement>('.stage');
 	const pic = document.getElementById('lb-pic');
 	const img = document.getElementById('lb-img') as HTMLImageElement | null;
-	const tools = dlg?.querySelector('.bar .tools');
-	if (!dlg || !stage || !pic || !img || !tools) return;
+	if (!dlg || !stage || !pic || !img) return;
 
 	const sheet = document.createElement('div');
 	sheet.className = 'study';
@@ -89,7 +90,7 @@ export function attachStudy() {
 			<canvas class="st-fx"></canvas>
 			<canvas class="st-lines"></canvas>
 			<div class="st-hud">
-				<div class="st-top"><span class="st-name"></span><span class="st-right"><button type="button" class="st-tog" data-t="lines" aria-pressed="true">${T.lines}</button><button type="button" class="st-tog" data-t="depth" aria-pressed="false">${T.depth}</button><span class="st-pct">0.0%</span><button type="button" class="st-back">${T.back}</button></span></div>
+				<div class="st-top"><span class="st-name"></span><span class="st-right"><button type="button" class="st-tog" data-t="lines" aria-pressed="true">${T.lines}</button><span class="st-pct">0.0%</span><button type="button" class="st-back">${T.back}</button></span></div>
 				<div class="st-key"><span><i style="background:#fff"></i>${T.kLine}</span><span><i style="background:#c6ff00"></i>${T.kVp}</span><span><i style="background:#ff6ad5"></i>${T.kNear}</span><span><i style="background:#ff8a1f"></i>${T.kCurve}</span><span><i style="background:#d3c2ff"></i>${T.kForm}</span></div>
 				<div class="st-num"><b></b><i></i></div>
 				<p class="st-read"></p>
@@ -114,6 +115,7 @@ export function attachStudy() {
 			</div>
 			<div class="st-grid"></div>
 		</div>`;
+	const hint = document.createElement('p'); hint.className = 'lb-go'; hint.textContent = GO; stage.querySelector('.foot')!.append(hint);
 	stage.appendChild(sheet);
 	const title = sheet.querySelector<HTMLElement>('.st-title')!, grid = sheet.querySelector<HTMLElement>('.st-grid')!;
 	const map = sheet.querySelector<HTMLElement>('.st-map')!, mapImg = map.querySelector('img')!, rects = sheet.querySelector<HTMLElement>('.st-rects')!;
@@ -122,10 +124,6 @@ export function attachStudy() {
 	for (const id of FX) lfx.add(new Option(nameOf(id), id));
 	const slug = () => key.replace(/^.*\/photos\//, '').replace(/-full\.webp$/, '').replace(/\//g, '-') || 'scenerity';
 	lfx.value = 'dither';
-
-	const open = document.createElement('button');
-	open.type = 'button'; open.id = 'lb-study'; open.textContent = T.study;
-	tools.insertBefore(open, tools.firstChild);
 
 	let on = false, key = '', src = '', pieces: Piece[] = [], count = 0;
 	const fullOf = (s: string) => s.replace(/-tile\.webp$/, '-full.webp');
@@ -348,8 +346,8 @@ export function attachStudy() {
 	// that run to the vanishing point are lime and carry on to it.
 	const dc = sheet.querySelector<HTMLCanvasElement>('.st-depth')!, lc = sheet.querySelector<HTMLCanvasElement>('.st-lines')!, lg = lc.getContext('2d')!;
 	const gl = dc.getContext('webgl2', { alpha: true, premultipliedAlpha: true });
-	let geo: Geo | null = null, linesOn = true, depthOn = false, showD = 0, depthFor = '', depthPx: { w: number; h: number; d: Uint8ClampedArray } | null = null;
-	let texP: WebGLTexture | null = null, texD: WebGLTexture | null = null, uR: WebGLUniformLocation | null = null, uS: WebGLUniformLocation | null = null, uH: WebGLUniformLocation | null = null, uShow: WebGLUniformLocation | null = null;
+	let geo: Geo | null = null, linesOn = true, depthFor = '', depthPx: { w: number; h: number; d: Uint8ClampedArray } | null = null;
+	let texP: WebGLTexture | null = null, texD: WebGLTexture | null = null, uR: WebGLUniformLocation | null = null, uS: WebGLUniformLocation | null = null, uH: WebGLUniformLocation | null = null;
 	const par = { x: 0, y: 0, u: 0.5, v: 0.5 };
 	if (gl) {
 		const sh = (type: number, code: string) => { const o = gl.createShader(type)!; gl.shaderSource(o, code); gl.compileShader(o); return o; };
@@ -357,7 +355,7 @@ export function attachStudy() {
 		gl.attachShader(prog, sh(gl.VERTEX_SHADER, '#version 300 es\nvoid main(){ vec2 p = vec2(float((gl_VertexID << 1) & 2), float(gl_VertexID & 2)); gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0); }'));
 		gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, `#version 300 es
 precision highp float;
-uniform sampler2D P, D; uniform vec4 R; uniform vec2 S; uniform float H, show; out vec4 o;
+uniform sampler2D P, D; uniform vec4 R; uniform vec2 S; uniform float H; out vec4 o;
 void main() {
 	vec2 uv = (vec2(gl_FragCoord.x, H - gl_FragCoord.y) - R.xy) / R.zw;
 	if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) { o = vec4(0.0); return; }
@@ -365,12 +363,12 @@ void main() {
 	vec2 q = uv + S * (d - 0.5);
 	d = texture(D, q).r;
 	q = clamp(uv + S * (d - 0.5), 0.0, 1.0);
-	o = vec4(mix(texture(P, q).rgb, vec3(texture(D, q).r), show), 1.0);
+	o = vec4(texture(P, q).rgb, 1.0);
 }`));
 		gl.linkProgram(prog);
 		if (gl.getProgramParameter(prog, gl.LINK_STATUS)) {
 			gl.useProgram(prog);
-			uR = gl.getUniformLocation(prog, 'R'); uS = gl.getUniformLocation(prog, 'S'); uH = gl.getUniformLocation(prog, 'H'); uShow = gl.getUniformLocation(prog, 'show');
+			uR = gl.getUniformLocation(prog, 'R'); uS = gl.getUniformLocation(prog, 'S'); uH = gl.getUniformLocation(prog, 'H');
 			gl.uniform1i(gl.getUniformLocation(prog, 'P'), 0); gl.uniform1i(gl.getUniformLocation(prog, 'D'), 1);
 			texP = gl.createTexture(); texD = gl.createTexture();
 		}
@@ -428,14 +426,13 @@ void main() {
 		const W = view.clientWidth, H = view.clientHeight, dpr = Math.min(window.devicePixelRatio || 1, touch ? 1.5 : 2), cw = Math.round(W * dpr), ch = Math.round(H * dpr);
 		for (const c of [dc, lc]) if (c.width !== cw || c.height !== ch) { c.width = cw; c.height = ch; }
 		// depth
-		showD += ((depthOn ? full : 0) - showD) * (still ? 1 : 0.14);
 		if (gl && texP && depthFor === src) {
 			const vx = (cam.u - par.u) * r.w, vy = (cam.v - par.v) * r.h; par.u = cam.u; par.v = cam.v;
 			par.x += ((mouse.in ? (0.5 - mouse.x) * 44 : 0) + clamp(vx * 3.5, -60, 60) - par.x) * 0.1;
 			par.y += ((mouse.in ? (0.5 - mouse.y) * 44 : 0) + clamp(vy * 3.5, -60, 60) - par.y) * 0.1;
-			const k = still ? 0 : 1 - op * (1 - showD);
+			const k = still ? 0 : 1 - op;
 			gl.viewport(0, 0, cw, ch); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
-			gl.uniform4f(uR, r.x * dpr, r.y * dpr, r.w * dpr, r.h * dpr); gl.uniform2f(uS, (par.x * k) / r.w, (par.y * k) / r.h); gl.uniform1f(uH, ch); gl.uniform1f(uShow, showD);
+			gl.uniform4f(uR, r.x * dpr, r.y * dpr, r.w * dpr, r.h * dpr); gl.uniform2f(uS, (par.x * k) / r.w, (par.y * k) / r.h); gl.uniform1f(uH, ch);
 			gl.drawArrays(gl.TRIANGLES, 0, 3);
 			dc.style.opacity = '1';
 		}
@@ -580,7 +577,7 @@ void main() {
 	sheet.querySelectorAll<HTMLButtonElement>('.st-tog').forEach((b) => b.addEventListener('click', () => {
 		const on2 = b.getAttribute('aria-pressed') !== 'true';
 		b.setAttribute('aria-pressed', String(on2));
-		if (b.dataset.t === 'lines') { linesOn = on2; key4.hidden = !on2 || !geo; } else depthOn = on2;
+		linesOn = on2; key4.hidden = !on2 || !geo;
 		b.blur();
 	}));
 	let lastTxt = '';
@@ -591,7 +588,7 @@ void main() {
 		const H = sheet.clientHeight, range = trip.offsetHeight - H, segs = keys.length - 1;
 		if (segs < 1 || range <= 0 || sheet.scrollTop > trip.offsetHeight || !plain.naturalWidth) return;
 		const p = clamp(sheet.scrollTop / range, 0, 1), s = Math.min(Math.floor(p * segs), segs - 1), t = p * segs - s, a = keys[s], b = keys[s + 1];
-		// the whole photo holds still at both ends of the journey: that is where its lines and depth are read
+		// the whole photo holds still at both ends of the journey: that is where its lines are read
 		const tt = !a.w && b.w ? clamp((t - 0.4) / 0.6, 0, 1) : a.w && !b.w ? clamp(t / 0.6, 0, 1) : t, e = tt * tt * tt * (tt * (tt * 6 - 15) + 10);
 		// between two marks the camera pulls back a little, then dives again
 		const dip = a.w && b.w ? 1 - 0.52 * Math.sin(Math.PI * e) : 1;
@@ -618,12 +615,12 @@ void main() {
 		if (off && (!shot || (op > 0.01 && now - shotAt > SHOT_GAP))) { shot = { ...r }; shotAt = now; tripStudio?.refit(); }
 		const sk = shot ? r.w / shot.w : 1, sx = shot ? r.x - shot.x * sk : 0, sy = shot ? r.y - shot.y * sk : 0;
 		fxc.style.transform = `${turn ? `translate(${W2 / 2}px, ${H / 2}px) ${turn} translate(${-W2 / 2}px, ${-H / 2}px) ` : ''}translate(${sx.toFixed(2)}px, ${sy.toFixed(2)}px) scale(${sk.toFixed(5)})`;
-		// lines and depth belong to the whole photo: they draw in over it at the start, wait at the end, and leave as the camera dives
+		// lines belong to the whole photo: they draw in over it at the start, wait at the end, and leave as the camera dives
 		const full = 1 - ss(1.03, 1.3, cam.z), lp = s === 0 && b.w ? 0.17 * clamp(t / 0.34, 0, 1) : 1;
 		layers(r, lp, op, full);
 		togs.forEach((el) => { el.style.opacity = full.toFixed(3); el.style.pointerEvents = full > 0.5 ? '' : 'none'; });
 		key4.style.opacity = full.toFixed(3);
-		fxc.style.opacity = (op * (1 - showD)).toFixed(3);
+		fxc.style.opacity = op.toFixed(3);
 		// the cursor is a round window onto the plain photo
 		// it follows the cursor softly and fades in and out
 		lens.x += (mouse.px - lens.x) * (still ? 1 : 0.12); lens.y += (mouse.py - lens.y) * (still ? 1 : 0.12); lens.a += ((mouse.in ? 1 : 0) - lens.a) * (still ? 1 : 0.08);
@@ -662,7 +659,6 @@ void main() {
 		(pic as HTMLElement).focus({ preventScroll: true });
 	}
 	const lead = () => { show(); sheet.scrollTo({ top: segH() * 0.36, behavior: still ? 'auto' : 'smooth' }); };
-	open.addEventListener('click', lead);
 	dlg.addEventListener('close', () => { close(); pieces.forEach(drop); pieces = []; key = ''; });
 	dlg.addEventListener('cancel', (e) => { if (on) { e.preventDefault(); close(); } });
 	// The journey starts with the first scroll down on the photo at its fit size: nothing slides in, the photo stays where it is
