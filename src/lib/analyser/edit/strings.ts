@@ -2,9 +2,12 @@
 // Every control says what it does and what it costs. The page shows what is possible, suggests no value, and the visitor chooses.
 // Names are at most 28 characters, so that a name and its number fit side by side on a phone 320 px wide. strings.ts of the page takes the names from here, so the tips and the sliders always agree.
 import type { Way, Why } from './match.ts';
+import type { BandKnob, ZoneKnob } from './colours.ts';
+import { partWords } from './colour-words.ts';
+import type { Thing } from './things.ts';
 export type Lang = 'en' | 'uk';
-/** The twelve sliders in the order of the page, then the three controls under "More". White balance has its own part with its own words. */
-export type Slider = 'exposure' | 'brightness' | 'contrast' | 'highlights' | 'shadows' | 'saturation' | 'vibrance' | 'sharpness' | 'definition' | 'noise' | 'vignette' | 'grain' | 'white' | 'black';
+/** The twelve sliders in the order of the page, then the three controls under "More", then the sliders for the tint of dark, middle and bright parts and for single colours (colours.ts). White balance has its own part with its own words. */
+export type Slider = 'exposure' | 'brightness' | 'contrast' | 'highlights' | 'shadows' | 'saturation' | 'vibrance' | 'sharpness' | 'definition' | 'noise' | 'vignette' | 'grain' | 'white' | 'black' | ZoneKnob | BandKnob;
 export type Control = Slider | 'curve';
 export interface Words { name: string; does: string; costs: string }
 /** Shares of the photo (0 to 1) as shot and now, and what `greys` counts. */
@@ -38,7 +41,8 @@ const en = {
 		white: { name: 'White point', does: 'Sets how bright the brightest parts are. To the right, light grey becomes white. To the left, white becomes light grey.', costs: 'To the right: everything lighter than the new white loses its detail. To the left: the photo no longer reaches white, so there are fewer shades between dark and light. Detail that is missing in white parts does not come back.' },
 		black: { name: 'Black point', does: 'Sets how dark the darkest parts are. To the right, black becomes dark grey, like a thin haze over the photo. To the left, dark grey becomes black.', costs: 'To the right: the photo no longer reaches black, so there are fewer shades between dark and light. To the left: everything darker than the new black loses its detail.' },
 		curve: { name: 'Curve', does: 'The bottom of the graph goes from black on the left to white on the right, as in the photo just before this step. The height of the line shows how bright each of these shades becomes. Five points can be moved up (lighter) or down (darker), on the graph or with the sliders under it.', costs: 'Where the line is steep, shades move apart, so there is more contrast. Where it is nearly level, shades get closer together and detail fades. Where it falls from left to right, dark and light change places.' },
-	} as Record<Control, Words>,
+		...partWords.en.controls,
+	} as Record<Control, Words>, parts: partWords.en,
 	points: ['Black', 'Dark parts', 'Middle', 'Light parts', 'White'], graph: 'Graph of the curve. The same five points are in the sliders below.',
 	/** The curve in the list of steps: the heights of its five points. */
 	curveAt: (y: number[]) => (y.every((v, i) => v === i * 25) ? 'straight' : y.join(', ')),
@@ -62,7 +66,7 @@ const en = {
 	steps: {
 		title: 'Your steps', none: 'No changes yet. Each change appears here, and any of them can be left out later.', out: 'Leave out', back: 'Put back', isOut: 'left out', isBack: 'put back', replaced: 'a later step on the same control replaces it', copied: 'copied from another photo', why: 'Why you made this change (optional)',
 		told: (name: string, was: string, now: string) => `${name}: ${was} → ${now}`, toldLong: (name: string, was: string, now: string) => `${name}: from ${was} to ${now}`,
-		order: 'The changes are always worked out in one order, whatever order you made them in: noise reduction, white balance, exposure, brightness, dark and bright parts, contrast, white point, black point, curve, definition, colours, sharpness, vignette, grain.',
+		order: 'The changes are always worked out in one order, whatever order you made them in: noise reduction, white balance, exposure, brightness, dark and bright parts, contrast, white point, black point, curve, definition, single colours, pale colours, all colours, tint of dark and bright parts, sharpness, vignette, grain.',
 		kept: 'The steps and your reasons stay on this page until you close or reload it. They are not written into the saved copy.',
 	},
 	copy: {
@@ -80,7 +84,7 @@ const en = {
 		kept: 'Presets are kept in this browser on this device and are sent nowhere. Another browser or device does not have them. They are lost when you clear the data of this site, and Safari can delete them after seven days of use without a visit here.',
 	},
 	match: {
-		title: 'Match the look of the other photos to this one', line: 'The open photo, as it looks now, is the model. For every other photo of your list the page works out four versions that come closer to it. Press the one you want, for each photo or for all at once. Nothing changes until you press “Use”.',
+		title: 'Match the look of the other photos to this one', line: 'The open photo, as it looks now, is the model. For every other photo of your list the page works out seven versions that come closer to it. Press the one you want, for each photo or for all at once. Nothing changes until you press “Use”.',
 		go: 'Show what is possible', again: 'Work it out again', halt: 'Stop', now: 'As it is now', all: 'For all photos', none: 'Leave all as they are', strength: 'Strength', strengthNote: 'At 100% a photo comes as close to the model as this way can bring it. At 0% it is as it was when the versions were worked out.',
 		about: 'What each way does and costs',
 		ways: {
@@ -88,17 +92,25 @@ const en = {
 			light: { name: 'Light', does: 'Also brings the dark and the bright parts closer. It moves Exposure, Contrast, Bright parts and Dark parts. The colours are not matched.', costs: 'a photo taken in different light can look flatter or harder than it was, and grain (noise) in dark parts can show more.' },
 			tint: { name: 'Light and tint', does: 'Does the same with light, and then gives the greys of the photo the tint they have in the model. It also moves the white balance.', costs: 'all colours shift a little with the greys. Something that is slightly coloured in real life can be taken for grey.' },
 			colour: { name: 'All colours', does: 'Does the same with light, and brings the average colour of the whole photo and its strength closer to the model. It also moves the white balance and All colours (saturation).', costs: 'the page cannot tell the colour of the light from the colour of the things. Autumn leaves or green water can lose their colour next to a grey model.' },
+			zones: { name: 'Tint by brightness', does: 'Does the same with light, and then gives the dark, the middle and the bright parts a tint of their own, as in the model. So cool shadows and warm bright parts can both come over. It moves the six sliders under “Tint of dark and bright parts”.', costs: 'a tint that belongs to a thing, such as green water or a brick wall, can be taken for the colour of the light, though strong colours count less.' },
+			bands: { name: 'Colour by colour', does: 'Does the same as “Tint by brightness”, and then brings each colour that both photos have closer to the same colour in the model: greens to greens, blues to blues. Colours that only one of the photos has stay as they are. It also moves the sliders under “One colour at a time”.', costs: 'the page knows the colour and not the thing, so green water can follow the green of leaves. This way moves many sliders.' },
+			things: { name: 'Like with like', does: 'Recognises sky, water, plants, people, ground, buildings and mountains in both photos and compares each with its own kind: sky with sky, water with water. Light and colours are worked out only from what both photos have, so a swan or a boat that is in one photo has no say in the tint. It moves the same sliders as “Colour by colour”.', costs: 'the page can take one thing for another, for example dark green water for grass. It names what it compared, so you can check. The sliders change the whole photo, so other things of the same colour change too.' },
 		} as Record<Way, Words>,
 		limits: 'The sliders move only within limits, so photos that are very different come closer without becoming alike. The whole photo is read, without your crop. Film grain, sharpness, noise reduction, definition and vignette are not matched and stay as they are.',
 		kept: 'Crop and rotation stay as they are. In each photo the change is one step under “Your steps”. To take its light and colour back, open the photo and press Undo at the top of this part. Its white balance is changed back in the White balance part.',
 		balance: { temperature: 'White balance, warmth', tint: 'White balance, tint' },
-		started: 'The photos are being read.', working: (i: number, n: number) => `Reading photo ${i} of ${n}.`, stopped: (n: number) => (n ? `Stopped. The photos read so far are here: ${n}.` : 'Stopped.'), done: (n: number) => `Four versions are ready for ${n} ${n === 1 ? 'photo' : 'photos'}.`, bad: (names: string) => `These could not be opened: ${names}.`,
+		things: { sky: 'sky', water: 'water', plants: 'plants', people: 'people', ground: 'ground', buildings: 'buildings', mountains: 'mountains' } as Record<Thing, string>, compared: (list: string[]) => `Compared: ${list.join(', ')}.`, bringing: (n: number) => `The part that recognises sky, water and plants is loading, ${n}% of 5 MB. This happens once, and your photos stay on your device.`,
+		started: 'The photos are being read.', working: (i: number, n: number) => `Reading photo ${i} of ${n}.`, stopped: (n: number) => (n ? `Stopped. The photos read so far are here: ${n}.` : 'Stopped.'), done: (n: number) => `Seven versions are ready for ${n} ${n === 1 ? 'photo' : 'photos'}.`, bad: (names: string) => `These could not be opened: ${names}.`,
 		stale: 'The model has changed, so the versions were taken away. Work them out again to see them for the photo as it is now.', choose: 'No version is chosen yet.', nothing: 'Choose a version for at least one photo first.',
 		allNow: (way: string, n: number) => `${way} is chosen for ${n} ${n === 1 ? 'photo' : 'photos'}.`, noneNow: 'All photos stay as they are.', use: (n: number) => (n ? `Use on ${n} ${n === 1 ? 'photo' : 'photos'}` : 'Use'), used: (n: number) => `Used on ${n} ${n === 1 ? 'photo' : 'photos'}. Open a photo to change its sliders further.`,
 		back: 'Take the last matching back', returned: (n: number) => `Taken back on ${n} ${n === 1 ? 'photo' : 'photos'}.`, changed: (n: number) => `Changed since then and left as they are: ${n}.`,
-		same: 'This version has the same settings as the photo now.', white: (a: number, b: number) => `White or almost white: ${enPct(a)} now, ${enPct(b)} then.`, black: (a: number, b: number) => `Black or almost black: ${enPct(a)} now, ${enPct(b)} then.`,
-		why: { few: 'There is too little grey in this photo or in the model to compare a tint, so only the light is matched.', mono: 'This photo is black and white, so only its light is matched.', plain: 'The model is black and white, so it has no tint to compare, and only the light is matched.', far: 'A slider reached its limit here, so the photo stays further from the model.' } as Record<Why, string>,
+		more: (n: number) => `and ${n} more`, same: 'This version has the same settings as the photo now.', white: (a: number, b: number) => `White or almost white: ${enPct(a)} now, ${enPct(b)} then.`, black: (a: number, b: number) => `Black or almost black: ${enPct(a)} now, ${enPct(b)} then.`,
+		why: { few: 'There is too little grey in this photo or in the model to compare a tint, so only the light is matched.', mono: 'This photo is black and white, so only its light is matched.', plain: 'The model is black and white, so it has no tint to compare, and only the light is matched.', far: 'A slider reached its limit here, so the photo stays further from the model.', apart: 'The page found nothing of the same kind in both photos, so only the light is matched.', unseen: 'The part that recognises things could not be loaded, so only the light is matched. Press “Work it out again” to try once more.' } as Record<Why, string>,
 		step: (name: string) => `to match ${name}`,
+		view: {
+			open: 'Full screen', openOf: (name: string) => `${name}: look at it full screen`, openWay: (name: string, way: string) => `${name}, ${way}: look at it full screen`, title: 'The photo now and in one version', line: 'The line between the photo as it is now and the version', share: (n: number) => `${n}% as it is now, ${100 - n}% the version`,
+			hint: 'Move the cursor or a finger across the photo. Left of the line it is as it is now, right of the line it is this version.', prev: 'Photo before', next: 'Next photo', nth: (i: number, n: number) => `${i} of ${n}`, ways: 'The version you see', take: 'Choose this version', beside: 'Model beside it', model: 'Model', close: 'Close', wait: 'The photo is being prepared.',
+		},
 	},
 	/** For the page around the part. */
 	page: {
@@ -135,7 +147,9 @@ const uk: EditText = {
 		white: { name: 'Точка білого', does: 'Визначає, наскільки світлим є найсвітліше. Праворуч світло-сіре стає білим. Ліворуч біле стає світло-сірим.', costs: 'Праворуч: усе, що світліше за нове біле, втрачає деталі. Ліворуч: фото вже не доходить до білого, тому відтінків між темним і світлим стає менше. Деталі, яких немає в білих місцях, не повертаються.' },
 		black: { name: 'Точка чорного', does: 'Визначає, наскільки темним є найтемніше. Праворуч чорне стає темно-сірим, наче на фото лягла легка димка. Ліворуч темно-сіре стає чорним.', costs: 'Праворуч: фото вже не доходить до чорного, тому відтінків між темним і світлим стає менше. Ліворуч: усе, що темніше за нове чорне, втрачає деталі.' },
 		curve: { name: 'Крива', does: 'Низ графіка йде від чорного ліворуч до білого праворуч, як на фото безпосередньо перед цим кроком. Висота лінії показує, наскільки світлим стає кожен із цих відтінків. П’ять точок можна зсувати вгору (світліше) або вниз (темніше), на графіку або повзунками під ним.', costs: 'Де лінія крута, відтінки віддаляються один від одного, тому контраст більший. Де вона майже горизонтальна, відтінки зближуються й деталі слабшають. Де вона опускається зліва направо, темне й світле міняються місцями.' },
-	},
+		...partWords.uk.controls,
+	}, parts: partWords.uk,
+
 	points: ['Чорне', 'Темні місця', 'Середина', 'Світлі місця', 'Біле'], graph: 'Графік кривої. Ті самі п’ять точок є в повзунках нижче.',
 	curveAt: (y) => (y.every((v, i) => v === i * 25) ? 'пряма' : y.join(', ')),
 	bar: { undo: 'Скасувати', redo: 'Повторити', before: 'До змін', reset: 'Скинути', resetOf: (name) => `Скинути на 0: ${name}`, curveOf: 'Зробити криву прямою', clear: 'Усе на 0' },
@@ -156,7 +170,7 @@ const uk: EditText = {
 	steps: {
 		title: 'Ваші кроки', none: 'Змін ще немає. Кожна зміна з’явиться тут, і будь-яку можна буде потім вилучити.', out: 'Вилучити', back: 'Повернути', isOut: 'вилучено', isBack: 'повернуто', replaced: 'її замінює пізніша зміна того самого повзунка', copied: 'скопійовано з іншого фото', why: 'Чому ви це змінили (необов’язково)',
 		told: (name, was, now) => `${name}: ${was} → ${now}`, toldLong: (name, was, now) => `${name}: було ${was}, стало ${now}`,
-		order: 'Зміни завжди обчислюються в одному порядку, хоч би в якому порядку ви їх робили: зменшення шуму, баланс білого, експозиція, яскравість, темні й світлі місця, контраст, точка білого, точка чорного, крива, чіткість, кольори, різкість, віньєтка, зерно.',
+		order: 'Зміни завжди обчислюються в одному порядку, хоч би в якому порядку ви їх робили: зменшення шуму, баланс білого, експозиція, яскравість, темні й світлі місця, контраст, точка білого, точка чорного, крива, чіткість, окремі кольори, бліді кольори, усі кольори, відтінок темних і світлих місць, різкість, віньєтка, зерно.',
 		kept: 'Кроки й ваші причини залишаються на цій сторінці, доки ви її не закриєте або не перезавантажите. У збережену копію вони не записуються.',
 	},
 	copy: {
@@ -174,7 +188,7 @@ const uk: EditText = {
 		kept: 'Пресети зберігаються в цьому браузері на цьому пристрої й нікуди не надсилаються. В іншому браузері чи на іншому пристрої їх немає. Вони зникнуть, якщо очистити дані цього сайту, а Safari може видалити їх після семи днів користування без відвідин цієї сторінки.',
 	},
 	match: {
-		title: 'Зробити інші фото схожими на це', line: 'Зразком стає відкрите фото, яким воно є зараз. Для кожного іншого фото зі списку сторінка підбирає чотири варіанти, ближчі до нього. Натисніть потрібний: для кожного фото окремо або для всіх одразу. Нічого не зміниться, доки ви не натиснете «Застосувати».',
+		title: 'Зробити інші фото схожими на це', line: 'Зразком стає відкрите фото, яким воно є зараз. Для кожного іншого фото зі списку сторінка підбирає сім варіантів, ближчих до нього. Натисніть потрібний: для кожного фото окремо або для всіх одразу. Нічого не зміниться, доки ви не натиснете «Застосувати».',
 		go: 'Показати можливі варіанти', again: 'Підібрати ще раз', halt: 'Зупинити', now: 'Як зараз', all: 'Для всіх фото', none: 'Залишити всі як є', strength: 'Сила', strengthNote: 'На 100% фото наближається до зразка настільки, наскільки може цей спосіб. На 0% воно таке, яким було, коли сторінка підбирала варіанти.',
 		about: 'Що робить кожен спосіб і чого це коштує',
 		ways: {
@@ -182,17 +196,25 @@ const uk: EditText = {
 			light: { name: 'Світло', does: 'Наближає ще й темні та світлі місця. Рухає повзунки «Експозиція», «Контраст», «Світлі місця» й «Темні місця». Кольори не підбирає.', costs: 'фото, зняте за іншого світла, може стати пласкішим або різкішим за контрастом, а в темних частинах може бути помітніше зерно (шум).' },
 			tint: { name: 'Світло й відтінок', does: 'Робить те саме зі світлом, а потім дає сірим місцям фото той відтінок, який вони мають у зразку. Змінює ще й баланс білого.', costs: 'разом із сірим трохи зсуваються всі кольори. Те, що насправді має легкий колір, сторінка може прийняти за сіре.' },
 			colour: { name: 'Усі кольори', does: 'Робить те саме зі світлом і наближає до зразка середній колір усього фото та його силу. Змінює ще й баланс білого та насиченість усіх кольорів.', costs: 'сторінка не відрізняє колір світла від кольору речей. Поруч із сірим зразком осіннє листя чи зелена вода можуть втратити колір.' },
+			zones: { name: 'Відтінок за яскравістю', does: 'Робить те саме зі світлом, а потім дає темним, середнім і світлим місцям власний відтінок, як у зразку. Тож холодні тіні й теплі світлі місця можуть перейти разом. Рухає шість повзунків у розділі «Відтінок темних і світлих місць».', costs: 'відтінок самої речі, наприклад зеленої води чи цегляної стіни, сторінка може прийняти за колір світла, хоча сильні кольори враховує менше.' },
+			bands: { name: 'Колір за кольором', does: 'Робить те саме, що й «Відтінок за яскравістю», а потім наближає кожен колір, який є на обох фото, до такого самого кольору зразка: зелений до зеленого, синій до синього. Кольори, які є лише на одному з фото, залишаються як є. Рухає ще й повзунки в розділі «Кожен колір окремо».', costs: 'сторінка знає колір, а не річ, тому зелена вода може змінитися вслід за зеленню листя. Цей спосіб рухає багато повзунків.' },
+			things: { name: 'Подібне з подібним', does: 'Розпізнає на обох фото небо, воду, рослини, людей, землю, будівлі й гори та порівнює кожне зі своїм: небо з небом, воду з водою. Світло й кольори підбирає лише за тим, що є на обох фото, тому лебідь чи човен, який є тільки на одному, не впливає на відтінок. Рухає ті самі повзунки, що й «Колір за кольором».', costs: 'сторінка може сплутати речі, наприклад прийняти темно-зелену воду за траву. Вона пише, що саме порівняла, тож це можна перевірити. Повзунки змінюють усе фото, тому інші речі такого самого кольору теж зміняться.' },
 		},
 		limits: 'Повзунки рухаються лише в певних межах, тому дуже різні фото стають ближчими, але не однаковими. Сторінка читає все фото, без вашого обрізання. Плівкове зерно, різкість, зменшення шуму, чіткість і віньєтку вона не підбирає, вони залишаються як є.',
 		kept: 'Обрізання й поворот не змінюються. У кожному фото ця зміна стоїть одним кроком у списку «Ваші кроки». Щоб повернути світло й колір, відкрийте фото й натисніть «Скасувати» вгорі цього розділу. Баланс білого повертають у його власному розділі.',
 		balance: { temperature: 'Баланс білого, теплота', tint: 'Баланс білого, відтінок' },
-		started: 'Сторінка читає фото.', working: (i, n) => `Читаю фото ${i} з ${n}.`, stopped: (n) => (n ? `Зупинено. Уже прочитані фото: ${n}.` : 'Зупинено.'), done: (n) => `Чотири варіанти готові. Фото: ${n}.`, bad: (names) => `Не вдалося відкрити: ${names}.`,
+		things: { sky: 'небо', water: 'вода', plants: 'рослини', people: 'люди', ground: 'земля', buildings: 'будівлі', mountains: 'гори' }, compared: (list) => `Порівняно: ${list.join(', ')}.`, bringing: (n) => `Завантажується частина, яка розпізнає небо, воду й рослини: ${n}% із 5 МБ. Це відбувається один раз, а ваші фото залишаються на вашому пристрої.`,
+		started: 'Сторінка читає фото.', working: (i, n) => `Читаю фото ${i} з ${n}.`, stopped: (n) => (n ? `Зупинено. Уже прочитані фото: ${n}.` : 'Зупинено.'), done: (n) => `Сім варіантів готові. Фото: ${n}.`, bad: (names) => `Не вдалося відкрити: ${names}.`,
 		stale: 'Зразок змінився, тому варіанти прибрано. Підберіть їх ще раз для фото, яким воно є зараз.', choose: 'Жодного варіанта ще не обрано.', nothing: 'Спершу оберіть варіант хоча б для одного фото.',
 		allNow: (way, n) => `Обрано «${way}». Фото: ${n}.`, noneNow: 'Усі фото залишаються як є.', use: (n) => (n ? `Застосувати (фото: ${n})` : 'Застосувати'), used: (n) => `Застосовано. Фото: ${n}. Відкрийте фото, щоб змінити його повзунки далі.`,
 		back: 'Скасувати останнє застосування', returned: (n) => `Повернуто як було. Фото: ${n}.`, changed: (n) => `Змінені після того й залишені як є: ${n}.`,
-		same: 'У цьому варіанті ті самі налаштування, що й зараз.', white: (a, b) => `Біле або майже біле: зараз ${ukPct(a)}, стане ${ukPct(b)}.`, black: (a, b) => `Чорне або майже чорне: зараз ${ukPct(a)}, стане ${ukPct(b)}.`,
-		why: { few: 'У цьому фото або в зразку замало сірого, щоб порівняти відтінок, тому підібрано лише світло.', mono: 'Це фото чорно-біле, тому підібрано лише його світло.', plain: 'Зразок чорно-білий, тому відтінку для порівняння в ньому немає, і підібрано лише світло.', far: 'Повзунок дійшов до межі, тому фото залишилося далі від зразка.' },
+		more: (n) => `і ще ${n}`, same: 'У цьому варіанті ті самі налаштування, що й зараз.', white: (a, b) => `Біле або майже біле: зараз ${ukPct(a)}, стане ${ukPct(b)}.`, black: (a, b) => `Чорне або майже чорне: зараз ${ukPct(a)}, стане ${ukPct(b)}.`,
+		why: { few: 'У цьому фото або в зразку замало сірого, щоб порівняти відтінок, тому підібрано лише світло.', mono: 'Це фото чорно-біле, тому підібрано лише його світло.', plain: 'Зразок чорно-білий, тому відтінку для порівняння в ньому немає, і підібрано лише світло.', far: 'Повзунок дійшов до межі, тому фото залишилося далі від зразка.', apart: 'На обох фото не знайшлося нічого однакового, тому підібрано лише світло.', unseen: 'Частина, яка розпізнає речі, не завантажилася, тому підібрано лише світло. Щоб спробувати ще раз, натисніть «Підібрати ще раз».' },
 		step: (name) => `щоб було схоже на ${name}`,
+		view: {
+			open: 'На весь екран', openOf: (name) => `${name}: відкрити на весь екран`, openWay: (name, way) => `${name}, «${way}»: відкрити на весь екран`, title: 'Фото зараз і в одному з варіантів', line: 'Лінія між фото, яким воно є зараз, і варіантом', share: (n) => `${n}% як зараз, ${100 - n}% варіант`,
+			hint: 'Ведіть по фото курсором або пальцем. Ліворуч від лінії воно таке, як зараз, праворуч таке, як у цьому варіанті.', prev: 'Попереднє фото', next: 'Наступне фото', nth: (i, n) => `${i} з ${n}`, ways: 'Варіант, який ви бачите', take: 'Обрати цей варіант', beside: 'Зразок поруч', model: 'Зразок', close: 'Закрити', wait: 'Готую фото.',
+		},
 	},
 	page: {
 		caption: 'Світло й колір змінено за вашим вибором.', captionBoth: 'Світло, колір і баланс білого змінено за вашим вибором.', whole: 'Усе фото',

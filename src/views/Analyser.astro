@@ -20,10 +20,12 @@ const lang = langOf(Astro.url.pathname), T = text(lang), C = chooserText(lang), 
 const MODEL = '/analyser/u2netp.onnx';
 /** The files of the readings a visitor can switch on, with their sizes, in the order of the list. */
 const MORE = Object.fromEntries(Object.entries({ press: ['edgetam-encoder.onnx', 'edgetam-decoder.onnx'], names: ['rfdetr-nano-int8.1.bin', 'rfdetr-nano-int8.2.bin'], faceboxes: ['yunet-2026may.onnx'], forms: ['teed.onnx'], gaze: ['unisal-int8.onnx'], lean: ['geocalib-int6.onnx.gz'], depth: ['depth-anything-3-small-int6.onnx.gz'] }).map(([k, files]) => [k, files.map((f) => [`/analyser/${f}`, statSync(join(process.cwd(), 'public/analyser', f)).size])]));
+/** The model of the matching of looks (edit/things.ts). It comes when a visitor starts a matching. */
+const THINGS = ['/analyser/efficientvit-seg-b1-int8.onnx', statSync(join(process.cwd(), 'public/analyser/efficientvit-seg-b1-int8.onnx')).size];
 const model = statSync(join(process.cwd(), 'public', MODEL)).size, runtime = statSync(createRequire(join(process.cwd(), 'package.json')).resolve('onnxruntime-web/ort-wasm-simd-threaded.wasm')).size;
 ---
 <Base title={T.title} description={T.desc} langs={PAGE_LANGS} image="/photos/geneva/02-swan-under-footbridge-tile.webp">
-	<div class="wrap an" id="an" data-model={MODEL} data-bytes={model} data-runtime={runtime} data-more={JSON.stringify(MORE)}>
+	<div class="wrap an" id="an" data-model={MODEL} data-bytes={model} data-runtime={runtime} data-more={JSON.stringify(MORE)} data-things={JSON.stringify(THINGS)}>
 		<div class="lab-head">
 			<p class="an-back" hidden><a href="/">{T.back}</a></p>
 			<div class="an-title"><a class="an-logo" href={href(lang, '/editor/')} aria-label={T.title}><AnalyserLogo /></a><h1 class="display">{T.title}</h1></div>

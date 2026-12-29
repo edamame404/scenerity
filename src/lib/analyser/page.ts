@@ -5,6 +5,7 @@ import { langOf, type Lang } from '../../i18n';
 import type { AnswerMore, AskMore, Extra, Pressed, Readings } from './closer.ts';
 import { aboutCrop, advise, keptAfterTurn, roomOf, together, type Advice, type Box, type Result, type Spot, type Subject } from './core.ts';
 import { alike, effect, entriesFor, guides, hitsOf, METHODS, onLines, placesOf, SHAPES, startOf, tighter, type Crop, type Entry, type Method, type On, type SpotId, type Target } from './crops.ts';
+import type { Things } from './edit/things.ts';
 import { canvas, draw, frameOf, fromFrame, glance, open, pixelsOf, preview, save, toFrame, type Opened } from './cut.ts';
 import type { Look } from './edit/adjust.ts';
 import { editPart, settingsOf, withCopied, type History } from './edit/part.ts';
@@ -855,7 +856,7 @@ const ed = editPart($<HTMLDetailsElement>('.an-ed'), lang, { el, fill, slider, t
 		markRows(); paintGet();
 	},
 	list: {
-		glance: (key1) => glance(shots.find((s) => s.key === key1)!.file), lookOf: (key1) => { const s = shots.find((x) => x.key === key1); return lookWith(s ? settingsOf(s.light) : null, s ? balanceOf(s) : null); }, keptOf: (key1) => { const c = shots.find((x) => x.key === key1)?.cut; return c ? { turn: c.turn, rect: c.rect } : undefined; },
+		glance: (key1) => glance(key1 === null ? photo!.blob : shots.find((s) => s.key === key1)!.file), things: seeThings, thingsDone, lookOf: (key1) => { const s = shots.find((x) => x.key === key1); return lookWith(s ? settingsOf(s.light) : null, s ? balanceOf(s) : null); }, fileOf: (key1) => shots.find((s) => s.key === key1)!.file, open: () => ({ file: photo!.blob, kept: { turn, rect: rect() }, name: here!.name }), keptOf: (key1) => { const c = shots.find((x) => x.key === key1)?.cut; return c ? { turn: c.turn, rect: c.rect } : undefined; },
 		match(list1) {
 			const before = new Map<Shot, Before>(); for (const { key: k, set, balance } of list1) { const s = shots.find((x) => x.key === k); if (!s || s === here) continue; const was = { light: s.light, choice: s.choice?.balance, balance: s.balance }; s.light = withCopied(s.light, set, { model: here!.name }); if (coloursKey(balanceOf(s), null) !== coloursKey(balance, null)) setBalance(s, { ...(s.choice?.balance ?? s.balance ?? { places: [], whole: null }), settings: balance, hand: balance, touched: true }); before.set(s, { ...was, now: stamp(s) }); dress(s); }
 			lastMatch = { model: here!, before }; markRows(); paintGet();
@@ -887,6 +888,18 @@ function bring(url: string, at: (n: number) => void) {
 }
 /** The compiled runtime comes from the worker that measures, with the first photo. */
 let gotRuntime: (m: WebAssembly.Module) => void; const runtime = new Promise<WebAssembly.Module>((r) => { gotRuntime = r; });
+/** The model that recognises sky, water, plants and so on for the matching of looks. It comes with the first matching. One worker reads all photos of a matching, one after another, and is closed after the last. */
+const THINGS_FILE = JSON.parse(root.dataset.things!) as [url: string, bytes: number]; let eye: { w: Worker; n: number; stop: (why: unknown) => void } | null = null;
+async function seeThings(rgb: Rgb, at: (share: number) => void): Promise<Things> {
+	const file = await bring(THINGS_FILE[0], (n) => at(n / THINGS_FILE[1])), wasm = await Promise.race([runtime, new Promise<never>((_, no) => setTimeout(() => no(new Error('runtime')), 20000))]);
+	if (!eye) { const w = helperWorker(); eye = { w, n: 0, stop: () => {} }; w.postMessage({ open: 'things', wasm, files: [file] } satisfies AskMore); }
+	const mine = eye, key = ++mine.n; return new Promise((good, bad) => {
+		mine.stop = (why) => { mine.w.terminate(); if (eye === mine) eye = null; bad(why); }; mine.w.onerror = (e) => mine.stop(e.message || 'worker');
+		mine.w.onmessage = ({ data }: MessageEvent<AnswerMore>) => { if ('failed' in data) mine.stop(data.failed); else if ('things' in data && data.key === key) good(data.things); };
+		mine.w.postMessage({ key, photo: rgb, mask: new Uint8Array() } satisfies AskMore);
+	});
+}
+function thingsDone() { eye?.stop('closed'); }
 const helperWorker = () => new Worker(new URL('./closer.ts', import.meta.url), { type: 'module' });
 function closeExtra(h: Helper) { h.worker?.terminate(); h.hand?.terminate(); h.worker = h.hand = null; h.sees = NaN; }
 function toggleExtra(x: Extra) {

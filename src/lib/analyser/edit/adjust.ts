@@ -8,8 +8,9 @@
 //
 // The order, always the same, whatever order the sliders were moved in:
 //   1. noise reduction   2. white balance   3. exposure   4. brightness   5. the light part of tone.ts (shadows and highlights, contrast, white point, black point, curve)
-//   6. definition   7. vibrance and saturation   8. colours that do not fit into sRGB become paler until they do   9. sharpness   10. vignette   11. grain   12. one rounding
-// With brightness, vibrance, definition, sharpness, noise, vignette and grain at 0 this is apply(plan(look)) of develop.ts, byte for byte.
+//   6. definition   7. single colours (hue, strength, light), vibrance, saturation, then the tint of dark, middle and bright parts, so a black and white photo can be toned (colours.ts)
+//   8. colours that do not fit into sRGB become paler until they do   9. sharpness   10. vignette   11. grain   12. one rounding
+// With the settings of `NEW` at 0 this is apply(plan(look)) of develop.ts, byte for byte.
 //
 // Every length here is counted in pixels of the ORIGINAL photo or in shares of it, never in pixels of the copy at hand. So a reduced preview shows the definition, the vignette and
 // the grain of the full-size file, and next to nothing of the sharpness and the noise reduction, whose size is that of single pixels.
@@ -18,15 +19,17 @@ import { decode, encode, KB, KG, KR, LINEAR } from '../shared/colour.ts';
 import { apply, asShot, plan, RANGE, SLIDERS, type Settings } from '../shared/develop.ts';
 import { isWhite } from '../shared/limits.ts';
 import { isStraight, toneOf } from '../shared/tone.ts';
+import { BAND_KNOBS, bandTable, fromOklab, PALE, toOklab, ZN, ZONE_KNOBS, zoneTable, type Parts } from './colours.ts';
 
-export interface Look extends Settings { brightness: number; vibrance: number; definition: number; sharpness: number; noise: number; vignette: number; grain: number }
+export interface Look extends Settings, Parts { brightness: number; vibrance: number; definition: number; sharpness: number; noise: number; vignette: number; grain: number }
 export type Knob = Exclude<keyof Look, 'curve'>;
-const NEW = ['brightness', 'vibrance', 'definition', 'sharpness', 'noise', 'vignette', 'grain'] as const;
+const NEW = ['brightness', 'vibrance', 'definition', 'sharpness', 'noise', 'vignette', 'grain', ...ZONE_KNOBS, ...BAND_KNOBS] as const;
 export const LOOK_RANGE: Record<Knob, [lo: number, hi: number, step: number]> = {
 	...RANGE, brightness: [-100, 100, 1], vibrance: [-100, 100, 1], definition: [-100, 100, 1], sharpness: [0, 100, 1], noise: [0, 100, 1], vignette: [-100, 100, 1], grain: [0, 100, 1],
+	...(Object.fromEntries([...ZONE_KNOBS, ...BAND_KNOBS].map((k) => [k, [-100, 100, 1]])) as Record<keyof Parts, [number, number, number]>),
 };
 /** The photo as shot. */
-export const plain = (): Look => ({ ...asShot(), brightness: 0, vibrance: 0, definition: 0, sharpness: 0, noise: 0, vignette: 0, grain: 0 });
+export const plain = (): Look => ({ ...asShot(), brightness: 0, vibrance: 0, definition: 0, sharpness: 0, noise: 0, vignette: 0, grain: 0, ...(Object.fromEntries([...ZONE_KNOBS, ...BAND_KNOBS].map((k) => [k, 0])) as Parts) });
 export const isPlain = (l: Look): boolean => SLIDERS.every((k) => !l[k]) && NEW.every((k) => !l[k]) && isStraight(l.curve);
 
 export interface Pixels4 { w: number; h: number; d: Uint8ClampedArray }
@@ -230,6 +233,7 @@ export function adjust(px: Pixels4, look: Look, place: Place, around: Around | n
 
 	// 2. to 8. each pixel by itself
 	const define = around && look.definition ? look.definition / 100 : 0, force = define * (define > 0 ? DEFINE : SOFTEN), vib = look.vibrance / 100, sat = p.sat, ax = at.x, ay = at.y;
+	const bands = bandTable(look), zones = zoneTable(look, enc), lab = new Float64Array(3);
 	const brighter = look.vignette > 0, lost = brighter ? new Uint8Array(size) : null; let paler = 0;
 	for (let y = 0, i = 0, j = 0; y < h; y++) {
 		const counted = y >= inside[1] && y < inside[3], row = y + r0;
@@ -247,6 +251,14 @@ export function adjust(px: Pixels4, look: Look, place: Place, around: Around | n
 				// strongest in the middle tones, and a large difference grows less than a small one
 				const s = dec(V + force * 4 * V * (1 - V) * away / (1 + 4 * (away < 0 ? -away : away))) / Y; R *= s; G *= s; B *= s; Y *= s;
 			}
+			if (bands && Y > 0) {
+				toOklab(R, G, B, lab); const a = lab[1], b = lab[2], C = Math.sqrt(a * a + b * b);
+				if (C > 1e-5) {
+					let h = Math.atan2(b, a) * 57.29577951308232; if (h < 0) h += 360; const n = h | 0, t = h - n, o = 4 * n, c = bands[o] + (bands[o + 4] - bands[o]) * t, s = bands[o + 1] + (bands[o + 5] - bands[o + 1]) * t, q = bands[o + 2] + (bands[o + 6] - bands[o + 2]) * t, up = bands[o + 3] + (bands[o + 7] - bands[o + 3]) * t;
+					lab[1] = (a * c - b * s) * q; lab[2] = (a * s + b * c) * q; fromOklab(lab); const now = KR * lab[0] + KG * lab[1] + KB * lab[2];
+					if (up) Y *= 2 ** (up * C * C / (C * C + PALE * PALE)); if (now > 0) { const f = Y / now; R = lab[0] * f; G = lab[1] * f; B = lab[2] * f; }
+				}
+			}
 			if (vib) {
 				// how strong the colour is, 0 grey to 1 pure, on about the scale of the file; and how close it is to the orange of skin
 				const hi = R > G ? (R > B ? R : B) : G > B ? G : B, lo = R < G ? (R < B ? R : B) : G < B ? G : B, pale = Math.sqrt(((lo > 0 ? lo : 0) + 0.002) / ((hi > 0 ? hi : 0) + 0.002));
@@ -259,6 +271,10 @@ export function adjust(px: Pixels4, look: Look, place: Place, around: Around | n
 				const now = KR * R + KG * G + KB * B; if (now > 0 && Y > 0) { const q = Y / now; R *= q; G *= q; B *= q; }
 			}
 			if (sat !== 1) { R = Y + (R - Y) * sat; G = Y + (G - Y) * sat; B = Y + (B - Y) * sat; }
+			if (zones && Y > 0 && Y < 1) {
+				const s = Math.sqrt(Y) * ZN, n = s | 0, t = s - n, o = 3 * n, r = R * (zones[o] + (zones[o + 3] - zones[o]) * t), g = G * (zones[o + 1] + (zones[o + 4] - zones[o + 1]) * t), b = B * (zones[o + 2] + (zones[o + 5] - zones[o + 2]) * t), f = Y / (KR * r + KG * g + KB * b);
+				if (f > 0) { R = r * f; G = g * f; B = b * f; }
+			}
 			// 8. the same rule as in develop.ts
 			const hi = R > G ? (R > B ? R : B) : G > B ? G : B, lo = R < G ? (R < B ? R : B) : G < B ? G : B; let gone = false;
 			if (Y >= 1) { gone = hi - lo > 0.05 * hi; R = G = B = 1; }

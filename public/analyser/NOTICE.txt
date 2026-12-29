@@ -66,6 +66,13 @@ Licence: Apache License 2.0, full text in licences/Depth-Anything-3-LICENSE.txt
 ONNX file by onnx-community, from https://huggingface.co/onnx-community/depth-anything-v3-small.
 Changes: the camera outputs were removed, the weights are rounded to 6 bits and packed with gzip.
 
+Sky, water, plants and other things, for matching the look of photos: efficientvit-seg-b1-int8.onnx
+EfficientViT by Han Cai, Junyan Li, Muyan Hu, Chuang Gan and Song Han ("EfficientViT: Lightweight Multi-Scale Attention for High-Resolution Dense Prediction", ICCV 2023).
+https://github.com/mit-han-lab/efficientvit
+Licence: Apache License 2.0, full text in licences/EfficientViT-LICENSE.txt
+Weights: efficientvit_seg_b1_ade20k.pt from https://huggingface.co/han-cai/efficientvit-seg, Apache License 2.0.
+Changes: converted from PyTorch to ONNX, the preparation of the photo is part of the file, the 150 kinds of things are added up into seven groups, the weights are stored in 8 bits.
+
 4. Everything else
 The line finder, the readings of light and colour, the crops and the page were written for this site.
 The line finder follows published methods (Canny 1986, Devernay 1995, Ramer 1972, Douglas and Peucker 1973, Pearson 1901) and uses no code of another line detector.

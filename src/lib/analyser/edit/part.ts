@@ -13,6 +13,7 @@ import { farWhile } from '../whitebalance-far.ts';
 import type { BalanceSettings } from '../whitebalance-read.ts';
 import { adjust, isPlain, LOOK_RANGE, plain, surroundings, type Around, type Look } from './adjust.ts';
 import { beforeCurve, measure } from './facts.ts';
+import { BANDS, ZONE_KNOBS, type Band } from './colours.ts';
 import { add, begin, canRedo, canUndo, clear, lookOf, reason, REASON_MAX, redo, replaced, stepsOf, toggle, undo, type Change, type History, type Origin, type Step } from './steps.ts';
 import { matchPart, type MatchPage } from './match-part.ts';
 import { dropPreset, keepPreset, NAME_MAX, onPresets, readPresets, sameName, tidy, type Preset } from './presets.ts';
@@ -24,7 +25,7 @@ export type { History, Change };
 export interface Other { key: number; name: string; has: boolean }
 /** What this part asks of the page, besides what the white balance asks too. `swap`: light and colour began to differ from the photo as shot, or no longer do, so the other part draws or rests.
  *  `centre` is where the window at full size starts, in shares of the photo as shot, and null while the photo is being measured. `copy` gives a change to other photos. */
-export interface Page extends Omit<BalancePage, 'mixed'> { swap(): void; balance(): BalanceSettings; setBalance(s: BalanceSettings): void; centre(): XY | null; others(): Other[]; copy(keys: number[], set: Change): void; list: Pick<MatchPage, 'glance' | 'lookOf' | 'match' | 'matched' | 'unmatch'> }
+export interface Page extends Omit<BalancePage, 'mixed'> { swap(): void; balance(): BalanceSettings; setBalance(s: BalanceSettings): void; centre(): XY | null; others(): Other[]; copy(keys: number[], set: Change): void; list: Pick<MatchPage, 'glance' | 'things' | 'thingsDone' | 'fileOf' | 'open' | 'keptOf' | 'lookOf' | 'match' | 'matched' | 'unmatch'> }
 
 const SMALL = 480, SKETCH = 1200, DRAFT = 640, CARD = 700;      // long sides: the grid of single pixels that is counted, the copy that follows a moving slider, the one for a slow device, and the one the small pictures are cut from
 const THUMB = 220;       // long side of the small picture of a preset
@@ -188,14 +189,17 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 		part('.an-ed-host').append(
 			el('div', { class: 'an-ed-bar an-chips' }, chip('ed-undo', E.bar.undo, back), chip('ed-redo', E.bar.redo, forth), peek), el('div', { class: 'an-chips an-ed-all' }, chip('ed-clear', E.bar.clear, wipe)), el('p', { class: 'an-ed-line an-small' }), el('p', { class: 'an-small an-ed-site' }, E.page.site),
 			fold('an-ed-presets', E.presets.title, tipBox(E.presets.line, lang).box, el('div', { class: 'an-ed-save' }, el('label', { for: 'an-ed-pname', class: 'an-small' }, E.presets.name), nameBox, el('label', { class: 'an-also an-ed-pwb' }, withBalance, el('span', {}, E.presets.balance, el('span', { class: 'an-small' }, ` ${E.presets.balanceNote}`))), el('div', { class: 'an-chips' }, chip('ed-psave', E.presets.save, savePreset)), el('p', { class: 'an-small an-ed-pnote' })), el('div', { class: 'an-ed-plist' }), tipBox(E.presets.kept, lang).box),
-				group('light'), group('colour'), el('h3', { class: 'an-ed-full' }, E.full.title), tipBox(E.full.line, lang).box, el('div', { class: 'an-ed-near' }, ...window1, group('detail'), group('finish')),
+				group('light'), group('colour'),
+			fold('an-ed-zones', E.parts.zones, tipBox(E.parts.zonesLine, lang).box, el('div', { class: 'an-ed-zone' })),
+			fold('an-ed-bands', E.parts.bands, tipBox(E.parts.bandsLine, lang).box, el('div', { class: 'an-chips an-ed-hues', role: 'group', 'aria-label': E.parts.which }, ...BANDS.map((b) => chip(`ed-b-${b}`, '', () => { band = b; paintBands(); }))), ...BANDS.map((b) => el('div', { class: `an-ed-band an-ed-b-${b}`, role: 'group', 'aria-label': E.parts.names[b] }))),
+			el('h3', { class: 'an-ed-full' }, E.full.title), tipBox(E.full.line, lang).box, el('div', { class: 'an-ed-near' }, ...window1, group('detail'), group('finish')),
 			fold('an-ed-more', E.groups.more, el('div', { class: 'an-ed-ends', role: 'group', 'aria-label': `${E.controls.white.name}, ${E.controls.black.name}` }), el('div', { class: 'an-ed-bend', role: 'group', 'aria-label': E.controls.curve.name }, el('h4', {}, E.controls.curve.name), foot('curve'), makeCurve() as unknown as HTMLElement)),
 			fold('an-ed-costs', F.title, el('div', { class: 'an-ed-table' }, table), small(F.lost), small(F.bits)),
 			fold('an-ed-steps', E.steps.title, el('p', { class: 'an-small an-ed-none' }, E.steps.none), el('ol', {}), small(E.steps.order), small(E.steps.kept)),
 			matching.box,
 			fold('an-ed-copy', E.copy.title, small(E.copy.line), el('div', { class: 'an-ed-photos' }), small(E.copy.differ)));
 		const make = (where: string, k: Slider) => { const s = slider(where, `ed-${k}`, E.controls[k].name, LOOK_RANGE[k], (v) => move({ [k]: v })); s.input.addEventListener('change', () => settle(k)); s.box.append(foot(k)); sliders.set(k, s); };
-		for (const [g, list] of GROUPS) for (const k of list) make(`.an-ed-${g}`, k); for (const k of ['white', 'black'] as const) make('.an-ed-ends', k);
+		for (const [g, list] of GROUPS) for (const k of list) make(`.an-ed-${g}`, k); for (const k of ['white', 'black'] as const) make('.an-ed-ends', k); for (const k of ZONE_KNOBS) make('.an-ed-zone', k); for (const b of BANDS) for (const w of ['Hue', 'Sat', 'Light'] as const) make(`.an-ed-b-${b}`, `${b}${w}`);
 		points = CURVE_AT.map((x, i) => { const s = slider('.an-ed-bend', `ed-c${i}`, `${E.points[i]} (${x * 100})`, [0, 100, 1], (v) => bend(i, v / 100)); s.input.addEventListener('change', () => settle('curve')); return s; });
 		across = slider('.an-ed-where', 'ed-x', E.full.across, [0, 100, 1], (v) => goTo([v / 100, spot?.[1] ?? 0.5], 150)); down = slider('.an-ed-where', 'ed-y', E.full.down, [0, 100, 1], (v) => goTo([spot?.[0] ?? 0.5, v / 100], 150));
 		part('.an-ed-more').addEventListener('toggle', drawCurve); part('.an-ed-presets').addEventListener('toggle', () => { shown = ''; paintPresets(); }); onPresets(paintPresets); part('.an-ed-copy').addEventListener('toggle', () => { listed = ''; paintCopy(); });
@@ -213,8 +217,11 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 		for (const r of box.querySelectorAll<HTMLElement>('[data-row]')) { const c = cells[r.dataset.row!] ?? ['', '']; r.children[1].textContent = c[0]; r.children[2].textContent = c[1]; }
 		drawCurve();
 	}
+	/** The colour whose three sliders are shown. A dot marks the colours that were changed, and screen readers hear it. */
+	let band: Band = 'red';
+	function paintBands() { for (const b of BANDS) { const c = part(`[data-k="ed-b-${b}"]`), is = (['Hue', 'Sat', 'Light'] as const).some((w) => live[`${b}${w}`]), name = E.parts.names[b]; c.setAttribute('aria-pressed', String(b === band)); const words = is ? `${name} •` : name; if (c.textContent !== words) c.textContent = words; c.setAttribute('aria-label', is ? E.parts.moved(name) : name); part(`.an-ed-b-${b}`).hidden = b !== band; } }
 	/** What follows a slider while it moves. */
-	function paintNow() { if (!built || !box.open) return; for (const [k, s] of sliders) { s.set(live[k], E.value(k, live[k])); idle(`ed-0-${k}`, !live[k]); } idle('ed-0-curve', isStraight(live.curve)); paintBar(); if (!frame) { paintFacts(); paintWindow(); } else drawCurve(); }
+	function paintNow() { if (!built || !box.open) return; for (const [k, s] of sliders) { s.set(live[k], E.value(k, live[k])); idle(`ed-0-${k}`, !live[k]); } idle('ed-0-curve', isStraight(live.curve)); paintBands(); paintBar(); if (!frame) { paintFacts(); paintWindow(); } else drawCurve(); }
 	function paint() { if (!photo || !box.open) return; if (!built) build(); part('.an-ed-site').hidden = own; paintNow(); paintSteps(); paintPresets(); paintCopy(); matching.paint(); want(); }
 
 	// ---------- the steps ----------
@@ -264,7 +271,7 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 	// ---------- other photos ----------
 	const matching = matchPart(E, lang, { el, slider, tell }, {
 		...page.list, others: () => page.others(), modelKey: () => JSON.stringify([photo?.name, live, page.balance()]),
-		model: async () => ({ singles: await singlePixels(photo!.blob, SMALL), look: all() }),
+		model: async () => ({ singles: await singlePixels(photo!.blob, SMALL), look: all() }), modelLook: all,
 	});
 	const ticked = new Set<number>(); let listed = '', copied = '';
 	/** The photos that can get these settings. None is ticked until the visitor ticks it. */

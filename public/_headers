@@ -20,6 +20,8 @@
   Cache-Control: public, max-age=31536000, immutable
 /analyser/edgetam-encoder.onnx
   Cache-Control: public, max-age=31536000, immutable
+/analyser/efficientvit-seg-b1-int8.onnx
+  Cache-Control: public, max-age=31536000, immutable
 /analyser/geocalib-int6.onnx.gz
   Cache-Control: public, max-age=31536000, immutable
 /analyser/rfdetr-nano-int8.1.bin

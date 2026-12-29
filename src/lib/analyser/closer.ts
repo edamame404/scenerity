@@ -11,6 +11,7 @@ import { contours, encode, outline, type Encoded, type Outline as Shape } from '
 import type { Box } from './core.ts';
 import { useCompiled } from './run.ts';
 import { split } from './split.ts';
+import { thingsIn, type Things } from './edit/things.ts';
 
 /** A thing with its name, as a number of the list in object-names.ts. */
 export interface Named { name: number; box: Box }
@@ -20,12 +21,13 @@ export interface Readings { press: true; names: Named[]; forms: Forms; gaze: Gaz
 export type Extra = keyof Readings;
 /** What the first half of the press tool hands to the second. */
 export interface Sight { w: number; h: number; feeds: { name: string; dims: number[]; data: Float32Array<ArrayBuffer> }[] }
-export type AskMore = { open: Extra | 'sight'; wasm: WebAssembly.Module; files: ArrayBuffer[] } | { key: number; photo: Rgb; mask: Uint8Array } | { key: number; sight: Sight } | { id: number; key: number; at: [number, number] } | { id: number; key: number; box: Box };
-export type AnswerMore = { key: number; found: Readings[Extra] } | { key: number; sight: Sight } | { id: number; key: number; pressed: Pressed[] } | { failed: string; key: number };
+/** 'things' belongs to the matching of looks (edit/match-part.ts). It reads many photos one after another, so its worker stays open until the page closes it. */
+export type AskMore = { open: Extra | 'sight' | 'things'; wasm: WebAssembly.Module; files: ArrayBuffer[] } | { key: number; photo: Rgb; mask: Uint8Array } | { key: number; sight: Sight } | { id: number; key: number; at: [number, number] } | { id: number; key: number; box: Box };
+export type AnswerMore = { key: number; things: Things } | { key: number; found: Readings[Extra] } | { key: number; sight: Sight } | { id: number; key: number; pressed: Pressed[] } | { failed: string; key: number };
 
 const send = (a: AnswerMore, over: Transferable[] = []) => (self as unknown as Worker).postMessage(a, over);
 const float = (d: Float32Array, dims: readonly number[]) => new ort.Tensor('float32', d, dims);
-let kind: Extra | 'sight', nets: ort.InferenceSession[] = [], newest = 0, seen: { key: number; photo: Encoded } | null = null;
+let kind: Extra | 'sight' | 'things', nets: ort.InferenceSession[] = [], newest = 0, seen: { key: number; photo: Encoded } | null = null;
 
 /** Some files are packed with gzip. A server may already have unpacked them on the way. */
 async function unpacked(b: ArrayBuffer) {
@@ -41,7 +43,7 @@ const eye = () => ({ encoder: nets[0], decoder: nets[0], Tensor: ort.Tensor }) a
 async function read(photo: Rgb, mask: Uint8Array): Promise<Readings[Extra]> {
 	const [net] = nets;
 	switch (kind) {
-		case 'sight': case 'press': return true;
+		case 'sight': case 'press': case 'things': return true;
 		case 'names': return (await findObjects(photo, net, ort.Tensor as never)).filter((f) => nameOf(f) !== null).map(({ name, box }) => ({ name, box }));
 		case 'faceboxes': return findFaces(photo, net, ort.Tensor as never);
 		case 'forms': return findForms(photo, await drawOutlines(photo, net as never, float as never));
@@ -65,6 +67,7 @@ self.onmessage = ({ data }: MessageEvent<AskMore>) => {
 			const e = await encode(eye(), data.photo), feeds = Object.entries(e.feeds).map(([name, t]) => ({ name, dims: [...t.dims], data: Float32Array.from(t.data as Float32Array) }));
 			return send({ key, sight: { w: e.w, h: e.h, feeds } }, feeds.map((f) => f.data.buffer));
 		}
+		if ('photo' in data && kind === 'things') { const things = await thingsIn(data.photo, nets[0] as never, ort.Tensor as never); return send({ key, things }, [things.p.buffer as ArrayBuffer]); }
 		if ('photo' in data) return send({ key, found: await read(data.photo, data.mask) });
 		if (seen?.key !== key) return;
 		const o = await outline(eye(), seen.photo, 'box' in data ? { box: data.box } : { points: [{ x: data.at[0], y: data.at[1] }] });

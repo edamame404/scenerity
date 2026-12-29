@@ -1,9 +1,10 @@
 // Canvas work of the analyser page: open a photo, turn it, cut a crop, save it. All of it happens in the browser.
+import type { Things } from './edit/things.ts';
 import { turnedFrame, shrinkStrips, type Rgb } from './maps.ts';
 import { LONG, type Box } from './core.ts';
 import { far } from './whitebalance-far.ts';
 import type { BalanceSettings } from './whitebalance-read.ts';
-import { margin, type Look } from './edit/adjust.ts';
+import { margin, type Look, type Place } from './edit/adjust.ts';
 
 const VIEW = 2048;       // long side of the copy the page draws
 const STRIP = 512;       // rows read at a time
@@ -66,13 +67,13 @@ export function singlePixels(blob: Blob, longest: number): Promise<Rgb> {
 }
 let counted: { blob: Blob; longest: number; got: Promise<Rgb> } | null = null;
 /** A photo of the list in small, from one reading of its file: single pixels to measure and count on, and a picture to look at. Kept for as long as the file is, because the visitor may come back to it. */
-export interface Glance { w: number; h: number; singles: Rgb; art: ImageData }
+export interface Glance { w: number; h: number; singles: Rgb; art: ImageData; /** A softer copy for the model that recognises things. It is taken away once that has read it. */ wide?: Rgb; things?: Things }
 const glances = new WeakMap<Blob, Promise<Glance>>();
 export function glance(blob: Blob): Promise<Glance> {
 	let g = glances.get(blob); if (g) return g;
 	g = inTurn(async () => {
-		const bmp = await createImageBitmap(blob), { width: w, height: h } = bmp, small = (long: number, smooth: boolean) => { const k = Math.min(1, long / Math.max(w, h)), c = canvas(w * k, h * k), p = pen(c, true); p.imageSmoothingEnabled = smooth; p.drawImage(bmp, 0, 0, c.width, c.height); const im = p.getImageData(0, 0, c.width, c.height); c.width = 0; return im; };
-		try { return { w, h, singles: opaque(small(320, false)), art: small(220, true) }; } finally { bmp.close(); }
+		const bmp = await createImageBitmap(blob), { width: w, height: h } = bmp, small = (long: number, smooth: boolean) => { const k = Math.min(1, long / Math.max(w, h)), c = canvas(w * k, h * k), p = pen(c, true); p.imageSmoothingEnabled = smooth; p.imageSmoothingQuality = 'high'; p.drawImage(bmp, 0, 0, c.width, c.height); const im = p.getImageData(0, 0, c.width, c.height); c.width = 0; return im; };
+		try { return { w, h, singles: opaque(small(320, false)), art: small(220, true), wide: opaque(small(576, true)) }; } finally { bmp.close(); }
 	});
 	glances.set(blob, g); g.catch(() => glances.delete(blob)); return g;
 }
@@ -143,6 +144,12 @@ export const preview = (blob: Blob, turn: number, rect: Box, balance: BalanceSet
 		const done = all ? await far('piece', d, c.width, c.height, all, { w, h, x: f.x0 + rect[0] * f.w, y: f.y0 + rect[1] * f.h, k: c.width / cw, turned: turn, kept: { turn, rect } }, around) : balance ? await far('strip', d, balance) : null;
 		if (done) g.putImageData(new ImageData(done.px, c.width), 0, 0); return c;
 	} finally { bmp.close(); }
+});
+/** A photo of the list with its crop, in the size of a screen and with the colours as shot. `place` says where its pixels lie and `small` is what the definition reads, so adjust.ts gives them the look they will have when they are saved. */
+export interface Large { px: ImageData; place: Place; small: Rgb }
+export const large = (blob: Blob, turn: number, rect: readonly [number, number, number, number], longest: number, needed: () => boolean): Promise<Large> => inTurn(async () => {
+	if (!needed()) throw new Error('passed'); const bmp = await createImageBitmap(blob), { width: w, height: h } = bmp, part = [...rect] as Box, f = frameOf(w, h, turn), cw = (part[2] - part[0]) * f.w, ch = (part[3] - part[1]) * f.h, c = canvas(cw * Math.min(1, longest / Math.max(cw, ch)), ch * Math.min(1, longest / Math.max(cw, ch)));
+	try { pen(c, true).imageSmoothingQuality = 'high'; draw(c, bmp, w, h, turn, part); return { px: pen(c, true).getImageData(0, 0, c.width, c.height), place: { w, h, x: f.x0 + part[0] * f.w, y: f.y0 + part[1] * f.h, k: c.width / cw, turned: turn, kept: { turn, rect: part } }, small: await averaged(bmp) }; } finally { bmp.close(); c.width = 0; }
 });
 /** Cuts the crop out of the original file at full size. Without a turn the pixels are copied as they are, from whole pixel to whole pixel. A browser that cannot hold that many pixels gets a smaller copy, and `smaller` says so.
  *  With `balance` and `look` null the colours are not touched at all. A photo of the list that was never opened has no size yet, so the size is read from the file. */
