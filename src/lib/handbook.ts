@@ -105,12 +105,14 @@ export function shotOf(ref: string) {
 	if (!made || !own) throw new Error(`Handbook: no shot "${name}". Add it to scripts/handbook/shots.json and run make_shots.py`);
 	return { ...made, alt: { ...Object.fromEntries(OWN.map((l) => [l, files[`${l}/shots`]?.[name] ?? own.alt.en])), ...own.alt } as Said };
 }
-/** A work by somebody else: who made it, when, who keeps it and on what terms. */
+/** A work by somebody else: who made it, when, who keeps it and on what terms. Names that differ from language to language are written as { en, uk, de, ... }. */
 export function workOf(ref: string) {
-	const work = (works as Record<string, { size: number[]; by: string; title: string; year: number; credit: string; licence: string; url: string }>)[ref.slice(5)];
+	const work = (works as Record<string, { size: number[]; by: string | Said; title: string | Said; year: number | Said; credit: string | Said; licence: string; url: string }>)[ref.slice(5)];
 	if (!work) throw new Error(`Handbook: no work "${ref.slice(5)}" in src/data/handbook-works.json`);
 	return work;
 }
+/** "Public domain" as each language says it; the names of licences (CC0, CC BY 4.0) stay as they are. */
+export const FREE: Said = { en: 'Public domain', uk: 'Суспільне надбання', de: 'Gemeinfrei', es: 'Dominio público', fr: 'Domaine public', it: 'Pubblico dominio', pl: 'Domena publiczna', pt: 'Domínio público', ja: 'パブリックドメイン', zh: '公有领域' };
 /** What a photo of an album or a shot shows, in one language. */
 export async function altOf(photo: string, lang: Lang) {
 	if (photo.startsWith('shot:')) return shotOf(photo).alt[lang];

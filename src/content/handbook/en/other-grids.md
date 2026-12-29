@@ -10,6 +10,18 @@ A grid of lines can divide the frame and guide the composition. The [rule of thi
 
 [[jetty]]
 
+## Alberti's ratios in Botticelli's paintings
+
+A ratio can be used twice in a row. 2:3 taken twice gives 4:6:9, because 4 to 6 and 6 to 9 are both 2:3. 3:4 taken twice gives 9:12:16. Charles Bouleau, who wrote about geometry in paintings, read both rows of numbers in two works by Sandro Botticelli.
+
+**4:6:9 in Primavera.** The width is counted as nine parts, with a line at the fourth and one at the sixth.
+
+[[primavera]]
+
+**9:12:16 in The Birth of Venus.** The width is counted as sixteen parts. The point at nine is counted from the left on the top edge and from the right on the bottom edge, so the line between them slants.
+
+[[venus]]
+
 ## The page canon
 
 This one comes from books. In 1946 J. A. van de Graaf described a way to place the block of text on a page of any shape. The margins are one ninth of the page at the top and the binding, two ninths at the bottom and the outer edge. The block has the shape of the page and covers four ninths of it.
@@ -35,7 +47,7 @@ No study was found that tested quarters, fifths, musical ratios or the page cano
 
 Two Japanese studies used plain figures cut in two by a line; only their summaries were read. [In 1996, 53 students](https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en) and 49 kindergarten children ranked six divisions, and both groups liked equal halves most. The students' next choices were 1:1.618 and 1:2.098, the children's was 1:3.885. [In 1997, 63 students](https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en) and 45 children drew the line themselves, and halves were again the most common.
 
-Charles Bouleau wrote that Renaissance painters, Botticelli among them, used Alberti's ratios in pictures. This is his reading of the paintings; only an extract of his book and an essay that cites it were read. Van de Graaf's canon is a reconstruction too, of how early printers may have worked.
+Charles Bouleau wrote that Renaissance painters, Botticelli among them, used Alberti's ratios in pictures. This is his reading of the paintings; only an extract of his book was read, and an essay and a teaching text that cite it. The teaching text adds that it is still open whether such readings are right. The photos of the two paintings are one to two percent narrower than the sizes the Uffizi gives, so the lines can be off by about that much. Van de Graaf's canon is a reconstruction too, of how early printers may have worked.
 
 ## Things to try
 

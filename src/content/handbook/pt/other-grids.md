@@ -10,6 +10,18 @@ A [regra dos terços](handbook:rule-of-thirds) divide cada lado do quadro em tr�
 
 [[jetty]]
 
+## As proporções de Alberti nas pinturas de Botticelli
+
+Uma proporção pode ser usada duas vezes seguidas. 2:3 duas vezes dá 4:6:9, porque 4 para 6 e 6 para 9 são ambos 2:3. 3:4 duas vezes dá 9:12:16. Charles Bouleau, que escreveu sobre a geometria na pintura, leu as duas séries de números em duas obras de Sandro Botticelli.
+
+**4:6:9 em A Primavera.** A largura é contada em nove partes, com uma linha na quarta e outra na sexta.
+
+[[primavera]]
+
+**9:12:16 em O Nascimento de Vênus.** A largura é contada em dezesseis partes. O ponto nove é contado a partir da esquerda na borda superior e a partir da direita na inferior, por isso a linha entre eles fica inclinada.
+
+[[venus]]
+
 ## O cânone da página
 
 Este vem dos livros. Em 1946, J. A. van de Graaf descreveu um modo de posicionar o bloco de texto em uma página de qualquer formato. As margens têm um nono da página em cima e junto à encadernação, e dois nonos embaixo e na borda externa. O bloco tem o mesmo formato da página e cobre quatro nonos dela.
@@ -35,7 +47,7 @@ Não foi encontrado nenhum estudo que testasse quartos, quintos, proporções mu
 
 Dois estudos japoneses usaram figuras simples cortadas em duas por uma linha; só os resumos foram lidos. [Em 1996, 53 estudantes](https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en) e 49 crianças da educação infantil puseram seis divisões em ordem de preferência, e os dois grupos gostaram mais das metades iguais. As escolhas seguintes dos estudantes foram 1:1,618 e 1:2,098; a das crianças foi 1:3,885. [Em 1997, 63 estudantes](https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en) e 45 crianças traçaram a linha por conta própria, e as metades foram outra vez as mais comuns.
 
-Charles Bouleau escreveu que pintores do Renascimento, entre eles Botticelli, usaram as proporções de Alberti em suas obras. Essa é a leitura que ele faz das pinturas; só foram lidos um trecho do livro dele e um ensaio que o cita. O cânone de Van de Graaf também é uma reconstrução, de como os primeiros impressores podem ter trabalhado.
+Charles Bouleau escreveu que pintores do Renascimento, entre eles Botticelli, usaram as proporções de Alberti em suas obras. Essa é a leitura que ele faz das pinturas; só foram lidos um trecho do livro dele, e um ensaio e um texto didático que o citam. O texto didático acrescenta que ainda está em aberto se essas leituras estão corretas. As fotos das duas pinturas são de um a dois por cento mais estreitas do que as medidas informadas pela Galeria Uffizi, então as linhas podem estar deslocadas mais ou menos nessa proporção. O cânone de Van de Graaf também é uma reconstrução, de como os primeiros impressores podem ter trabalhado.
 
 ## Para experimentar
 

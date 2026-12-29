@@ -6,7 +6,7 @@ import { getEntry, type CollectionEntry } from 'astro:content';
 import { langOf, langInfo, href } from '../../i18n';
 import { albumWords, photoWords } from '../../album-words';
 import { orderPhotos, photoMeta } from '../../lib';
-import { hbWords, picture, settingsOf, workOf, type Said, type Shape } from '../../lib/handbook';
+import { FREE, hbWords, picture, settingsOf, workOf, type Said, type Shape } from '../../lib/handbook';
 interface Props { id: string; figure: CollectionEntry<'handbook'>['data']['figures'][string]; eager?: boolean }
 const { id, figure: f, eager = false } = Astro.props;
 const lang = langOf(Astro.url.pathname), W = hbWords(lang);
@@ -19,7 +19,7 @@ const ratio = (ref: string) => { const p = picture(ref); return p.w / p.h; };
 if (f.kind === 'compare' && Math.abs(ratio(f.before.image) - ratio(f.after.image)) > 0.01) throw new Error(`Handbook figure "${id}": both versions of a comparison need the same shape`);
 // who took what with what: the album says the camera, the lens and the film, the file says the settings if it kept them
 const all = await Promise.all([...new Set(shots.map((s) => picture(s.image).photo))].map(async (ref) => {
-	if (ref.startsWith('work:')) { const k = workOf(ref); return { url: k.url, album: '', caption: `${k.by}, ${k.title}, ${k.year}`, gear: `${k.credit}. ${k.licence}` }; }
+	if (ref.startsWith('work:')) { const k = workOf(ref), say = (v: string | number | Said) => (typeof v === 'object' ? v[lang] : v); return { url: k.url, album: '', caption: [k.by, k.title, k.year].map(say).join(lang === 'zh' ? '，' : lang === 'ja' ? '、' : ', '), gear: `${say(k.credit)}${stop}${k.licence === FREE.en ? FREE[lang] : k.licence}` }; }
 	const read = settingsOf(ref), s = read?.aperture ? read : undefined;
 	const mm = lang === 'uk' ? 'мм' : 'mm', sec = lang === 'uk' ? 'с' : 's';
 	const values = s ? [s.aperture, s.shutter && `${s.shutter}\u00a0${sec}`, s.iso && `ISO\u00a0${s.iso}`, s.focal && `${Number(s.focal).toLocaleString(tag)}\u00a0${mm}${s.focal35 ? ` (${W.eq.replace('{n}', String(s.focal35))})` : ''}`, s.compensation && W.ev.replace('{v}', `${s.compensation > 0 ? '+' : '−'}${Math.abs(s.compensation).toLocaleString(tag)}`)] : [read ? W.noSettings : W.unknown];

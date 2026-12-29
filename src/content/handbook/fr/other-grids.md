@@ -10,6 +10,18 @@ La [règle des tiers](handbook:rule-of-thirds) partage chaque côté de l’imag
 
 [[jetty]]
 
+## Les rapports d’Alberti dans les tableaux de Botticelli
+
+Un rapport peut servir deux fois de suite. 2:3 pris deux fois donne 4:6:9, car 4 sur 6 et 6 sur 9 valent tous deux 2:3. 3:4 pris deux fois donne 9:12:16. Charles Bouleau, qui a écrit sur la géométrie dans la peinture, a lu ces deux suites de nombres dans deux œuvres de Sandro Botticelli.
+
+**4:6:9 dans Le Printemps.** La largeur est comptée en neuf parties, avec une ligne à la quatrième et une à la sixième.
+
+[[primavera]]
+
+**9:12:16 dans La Naissance de Vénus.** La largeur est comptée en seize parties. Le point neuf est compté depuis la gauche sur le bord supérieur et depuis la droite sur le bord inférieur, si bien que la ligne qui les relie est inclinée.
+
+[[venus]]
+
 ## Le canon de la page
 
 Celui-ci vient des livres. En 1946, J. A. van de Graaf a décrit une façon de placer le bloc de texte sur une page de n’importe quel format. Les marges mesurent un neuvième de la page en haut et du côté de la reliure, deux neuvièmes en bas et du côté extérieur. Le bloc a la même forme que la page et en couvre les quatre neuvièmes.
@@ -35,7 +47,7 @@ On n’a trouvé aucune étude qui teste les quarts, les cinquièmes, les rappor
 
 Deux études japonaises ont utilisé des figures simples coupées en deux par une ligne ; seuls leurs résumés ont été lus. [En 1996, 53 étudiants](https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en) et 49 enfants d’école maternelle ont classé six partages, et les deux groupes ont préféré les moitiés égales. Venaient ensuite 1:1,618 et 1:2,098 pour les étudiants, et 1:3,885 pour les enfants. [En 1997, 63 étudiants](https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en) et 45 enfants ont tracé la ligne eux-mêmes, et les moitiés ont de nouveau été les plus fréquentes.
 
-Charles Bouleau a écrit que des peintres de la Renaissance, dont Botticelli, utilisaient les rapports d’Alberti dans leurs tableaux. C’est sa lecture des tableaux ; seuls un extrait de son livre et un essai qui le cite ont été lus. Le canon de van de Graaf est lui aussi une reconstitution, celle de la façon dont les premiers imprimeurs ont pu travailler.
+Charles Bouleau a écrit que des peintres de la Renaissance, dont Botticelli, utilisaient les rapports d’Alberti dans leurs tableaux. C’est sa lecture des tableaux ; seuls un extrait de son livre, un essai et un texte d’enseignement qui le citent ont été lus. Le texte d’enseignement ajoute que la justesse de telles lectures reste une question ouverte. Les photos des deux tableaux sont de un à deux pour cent plus étroites que les dimensions données par les Offices ; les lignes peuvent donc être décalées d’à peu près autant. Le canon de van de Graaf est lui aussi une reconstitution, celle de la façon dont les premiers imprimeurs ont pu travailler.
 
 ## À essayer
 

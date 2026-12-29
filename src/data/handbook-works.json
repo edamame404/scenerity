@@ -10,5 +10,117 @@
 		"credit": "Cleveland Museum of Art, Gift of Mr. and Mrs. Thomas A. Mann, 1996.345",
 		"licence": "CC0",
 		"url": "https://www.clevelandart.org/art/1996.345"
+	},
+	"botticelli-primavera": {
+		"size": [
+			1800,
+			1183
+		],
+		"by": {
+			"en": "Sandro Botticelli",
+			"uk": "Сандро Боттічеллі",
+			"de": "Sandro Botticelli",
+			"es": "Sandro Botticelli",
+			"fr": "Sandro Botticelli",
+			"it": "Sandro Botticelli",
+			"pl": "Sandro Botticelli",
+			"pt": "Sandro Botticelli",
+			"ja": "サンドロ・ボッティチェリ",
+			"zh": "桑德罗·波提切利"
+		},
+		"title": {
+			"en": "Primavera (Spring)",
+			"uk": "Весна",
+			"de": "Primavera (Der Frühling)",
+			"es": "La primavera",
+			"fr": "Le Printemps",
+			"it": "La Primavera",
+			"pl": "Primavera (Wiosna)",
+			"pt": "A Primavera",
+			"ja": "プリマヴェーラ（春）",
+			"zh": "春"
+		},
+		"year": {
+			"en": "about 1480",
+			"uk": "близько 1480",
+			"de": "um 1480",
+			"es": "hacia 1480",
+			"fr": "vers 1480",
+			"it": "1480 circa",
+			"pl": "około 1480",
+			"pt": "por volta de 1480",
+			"ja": "1480年頃",
+			"zh": "约1480年"
+		},
+		"credit": {
+			"en": "Uffizi, Florence. Photo: Google Arts & Culture",
+			"uk": "Галерея Уффіці, Флоренція. Фото: Google Arts & Culture",
+			"de": "Uffizien, Florenz. Foto: Google Arts & Culture",
+			"es": "Galería Uffizi, Florencia. Foto: Google Arts & Culture",
+			"fr": "Galerie des Offices, Florence. Photo : Google Arts & Culture",
+			"it": "Uffizi, Firenze. Foto: Google Arts & Culture",
+			"pl": "Galeria Uffizi, Florencja. Zdjęcie: Google Arts & Culture",
+			"pt": "Galeria Uffizi, Florença. Foto: Google Arts & Culture",
+			"ja": "ウフィツィ美術館（フィレンツェ）。写真：Google Arts & Culture",
+			"zh": "乌菲兹美术馆，佛罗伦萨。照片：Google Arts & Culture"
+		},
+		"licence": "Public domain",
+		"url": "https://www.uffizi.it/en/artworks/botticelli-spring"
+	},
+	"botticelli-birth-of-venus": {
+		"size": [
+			1800,
+			1131
+		],
+		"by": {
+			"en": "Sandro Botticelli",
+			"uk": "Сандро Боттічеллі",
+			"de": "Sandro Botticelli",
+			"es": "Sandro Botticelli",
+			"fr": "Sandro Botticelli",
+			"it": "Sandro Botticelli",
+			"pl": "Sandro Botticelli",
+			"pt": "Sandro Botticelli",
+			"ja": "サンドロ・ボッティチェリ",
+			"zh": "桑德罗·波提切利"
+		},
+		"title": {
+			"en": "The Birth of Venus",
+			"uk": "Народження Венери",
+			"de": "Die Geburt der Venus",
+			"es": "El nacimiento de Venus",
+			"fr": "La Naissance de Vénus",
+			"it": "La nascita di Venere",
+			"pl": "Narodziny Wenus",
+			"pt": "O Nascimento de Vênus",
+			"ja": "ヴィーナスの誕生",
+			"zh": "维纳斯的诞生"
+		},
+		"year": {
+			"en": "about 1485",
+			"uk": "близько 1485",
+			"de": "um 1485",
+			"es": "hacia 1485",
+			"fr": "vers 1485",
+			"it": "1485 circa",
+			"pl": "około 1485",
+			"pt": "por volta de 1485",
+			"ja": "1485年頃",
+			"zh": "约1485年"
+		},
+		"credit": {
+			"en": "Uffizi, Florence. Photo: Google Arts & Culture",
+			"uk": "Галерея Уффіці, Флоренція. Фото: Google Arts & Culture",
+			"de": "Uffizien, Florenz. Foto: Google Arts & Culture",
+			"es": "Galería Uffizi, Florencia. Foto: Google Arts & Culture",
+			"fr": "Galerie des Offices, Florence. Photo : Google Arts & Culture",
+			"it": "Uffizi, Firenze. Foto: Google Arts & Culture",
+			"pl": "Galeria Uffizi, Florencja. Zdjęcie: Google Arts & Culture",
+			"pt": "Galeria Uffizi, Florença. Foto: Google Arts & Culture",
+			"ja": "ウフィツィ美術館（フィレンツェ）。写真：Google Arts & Culture",
+			"zh": "乌菲兹美术馆，佛罗伦萨。照片：Google Arts & Culture"
+		},
+		"licence": "Public domain",
+		"url": "https://www.uffizi.it/en/artworks/birth-of-venus"
 	}
 }

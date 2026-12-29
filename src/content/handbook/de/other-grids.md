@@ -10,6 +10,18 @@ Die [Drittelregel](handbook:rule-of-thirds) teilt jede Seite des Bildes in drei 
 
 [[jetty]]
 
+## Albertis Verhältnisse in Botticellis Gemälden
+
+Ein Verhältnis lässt sich zweimal hintereinander anwenden. 2:3 zweimal ergibt 4:6:9, denn 4 zu 6 und 6 zu 9 sind beide 2:3. 3:4 zweimal ergibt 9:12:16. Charles Bouleau, der über Geometrie in Gemälden schrieb, sah beide Zahlenreihen in zwei Werken von Sandro Botticelli.
+
+**4:6:9 in Primavera.** Die Breite wird in neun Teilen gezählt, mit einer Linie beim vierten und einer beim sechsten.
+
+[[primavera]]
+
+**9:12:16 in Die Geburt der Venus.** Die Breite wird in sechzehn Teilen gezählt. Der Punkt bei neun wird am oberen Rand von links und am unteren Rand von rechts gezählt, deshalb verläuft die Linie dazwischen schräg.
+
+[[venus]]
+
 ## Der Seitenkanon
 
 Dieser Kanon kommt aus dem Buchdruck. 1946 beschrieb J. A. van de Graaf, wie sich der Textblock (Satzspiegel) auf einer Seite von beliebigem Format platzieren lässt. Die Ränder betragen oben und am Bund ein Neuntel der Seite, unten und außen zwei Neuntel. Der Block hat dieselbe Form wie die Seite und bedeckt vier Neuntel davon.
@@ -35,7 +47,7 @@ Es wurde keine Studie gefunden, die Viertel, Fünftel, musikalische Verhältniss
 
 Zwei japanische Studien verwendeten einfache Figuren, die eine Linie in zwei Teile schneidet; gelesen wurden nur ihre Zusammenfassungen. [1996 brachten 53 Studierende](https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en) und 49 Kindergartenkinder sechs Teilungen in eine Rangfolge, und beiden Gruppen gefielen gleiche Hälften am besten. Danach folgten bei den Studierenden 1:1,618 und 1:2,098, bei den Kindern 1:3,885. [1997 zogen 63 Studierende](https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en) und 45 Kinder die Linie selbst, und wieder waren Hälften am häufigsten.
 
-Charles Bouleau schrieb, dass Maler der Renaissance, unter ihnen Botticelli, Albertis Verhältnisse in Bildern verwendeten. So deutet er die Gemälde; gelesen wurden nur ein Auszug aus seinem Buch und ein Essay, der es zitiert. Auch van de Graafs Kanon ist eine Rekonstruktion, nämlich davon, wie frühe Drucker gearbeitet haben könnten.
+Charles Bouleau schrieb, dass Maler der Renaissance, unter ihnen Botticelli, Albertis Verhältnisse in Bildern verwendeten. So deutet er die Gemälde; gelesen wurden nur ein Auszug aus seinem Buch sowie ein Essay und ein Lehrtext, die es zitieren. Der Lehrtext ergänzt, es sei noch offen, ob solche Deutungen zutreffen. Die Fotos der beiden Gemälde sind ein bis zwei Prozent schmaler als die Maße, die die Uffizien angeben, die Linien können also um etwa so viel verschoben sein. Auch van de Graafs Kanon ist eine Rekonstruktion, nämlich davon, wie frühe Drucker gearbeitet haben könnten.
 
 ## Zum Ausprobieren
 

@@ -83,6 +83,14 @@ A raw file is developed with what macOS has. `"develop": { "temperature": 4000, 
 
 A picture in which macOS finds a face or a figure, also a small one, is refused. Only the owner of the photos sets `"peopleChecked": true`; a writer or an agent never does. Such a shot can be shown, but not edited. The search can miss somebody, so look at the full picture.
 
+## Works by others
+
+A picture or an artist the text mentions is shown (Kristina's rule of 29 December 2026: "Always add pictures that are mentioned or find samples of artist works"). Only works that are free to show: the artist died in 1955 or earlier, and the photo or scan is free too. A protected work gets a link to the museum's page instead. Nothing russian.
+
+- Files: `public/photos/handbook/works/<name>-full.webp` (1800 px wide, or as wide as the source) and `<name>-tile.webp` (900 px).
+- `src/data/handbook-works.json`: `size` of the full file, `by`, `title`, `year`, `credit` (who keeps it, whose photo), `licence` ("Public domain" is translated, names of licences stay), `url` (the museum's own page). A value that differs from language to language is written as `{ "en": …, "uk": …, … }` with all ten.
+- In the yaml: `image: work:<name>` with its own `alt`. Zoom in and look before a line is drawn or a caption says what it crosses.
+
 ## Translating
 
 Every language but English and Ukrainian has a folder, `src/content/handbook/<lang>/`. Translate from the English.

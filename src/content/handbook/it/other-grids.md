@@ -10,6 +10,18 @@ La [regola dei terzi](handbook:rule-of-thirds) divide ogni lato dell’inquadrat
 
 [[jetty]]
 
+## I rapporti di Alberti nei dipinti di Botticelli
+
+Un rapporto si può usare due volte di seguito. 2:3 per due volte dà 4:6:9, perché 4 a 6 e 6 a 9 sono entrambi 2:3. 3:4 per due volte dà 9:12:16. Charles Bouleau, che ha scritto della geometria nei dipinti, ha letto entrambe le serie di numeri in due opere di Sandro Botticelli.
+
+**4:6:9 nella Primavera.** La larghezza è contata in nove parti, con una linea alla quarta e una alla sesta.
+
+[[primavera]]
+
+**9:12:16 nella Nascita di Venere.** La larghezza è contata in sedici parti. Il punto nove è contato da sinistra sul bordo superiore e da destra su quello inferiore, perciò la linea che li unisce è inclinata.
+
+[[venus]]
+
 ## Il canone della pagina
 
 Questo metodo viene dai libri. Nel 1946 J. A. van de Graaf descrisse un modo di collocare il blocco di testo su una pagina di qualsiasi formato. I margini sono un nono della pagina in alto e dal lato della rilegatura, due noni in basso e verso il bordo esterno. Il blocco ha la stessa forma della pagina e ne occupa quattro noni.
@@ -35,7 +47,7 @@ Non è stato trovato nessuno studio che abbia messo alla prova su fotografie i q
 
 Due studi giapponesi hanno usato semplici figure divise in due da una linea; ne sono stati letti solo i riassunti. [Nel 1996, 53 studenti](https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en) e 49 bambini della scuola dell’infanzia hanno messo in ordine di preferenza sei divisioni, e a tutti e due i gruppi piacevano di più le metà uguali. Le scelte successive degli studenti erano 1:1,618 e 1:2,098, quella dei bambini era 1:3,885. [Nel 1997, 63 studenti](https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en) e 45 bambini hanno tracciato la linea da soli, e le metà sono state di nuovo le più frequenti.
 
-Charles Bouleau scrisse che i pittori del Rinascimento, tra cui Botticelli, usavano i rapporti di Alberti nei quadri. È la sua lettura dei dipinti; sono stati letti solo un estratto del suo libro e un saggio che lo cita. Anche il canone di Van de Graaf è una ricostruzione, di come potrebbero aver lavorato i primi stampatori.
+Charles Bouleau scrisse che i pittori del Rinascimento, tra cui Botticelli, usavano i rapporti di Alberti nei quadri. È la sua lettura dei dipinti; sono stati letti solo un estratto del suo libro, e un saggio e un testo didattico che lo citano. Il testo didattico aggiunge che resta aperta la questione se queste letture siano corrette. Le foto dei due dipinti sono dall’uno al due per cento più strette delle misure indicate dagli Uffizi, quindi le linee possono essere spostate all’incirca di altrettanto. Anche il canone di Van de Graaf è una ricostruzione, di come potrebbero aver lavorato i primi stampatori.
 
 ## Da provare
 

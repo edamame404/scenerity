@@ -52,6 +52,25 @@ figures:
     caption:
       en: One photo under five grids. The photo stays the same; what lies on a line changes with the grid.
       uk: Одне фото під п’ятьма сітками. Саме фото не змінюється, а на лінії кожної сітки потрапляє щось інше.
+  primavera:
+    kind: photo
+    image: work:botticelli-primavera
+    alt: { en: "A painting of nine figures in a dark orange grove. A drawn line at four ninths of the width falls between three women dancing in a ring and Venus in the middle. A second line at six ninths runs through a woman in a flowered dress.", uk: "Картина з дев’ятьма постатями в темному апельсиновому гаю. Намальована лінія на чотирьох дев’ятих ширини проходить між трьома жінками, що танцюють у колі, і Венерою посередині. Друга лінія, на шести дев’ятих, проходить через жінку в квітчастій сукні." }
+    draw:
+      - { line: [0.4444, 0, 0.4444, 1] }
+      - { line: [0.6667, 0, 0.6667, 1] }
+    caption:
+      en: Primavera with lines at four and six ninths of the width. Four figures stand to the left of the first line. Venus and Cupid, who flies above her, are between the lines. The second line runs through the woman in the flowered dress; counted with the right side, she makes three there.
+      uk: «Весна» з лініями на чотирьох і шести дев’ятих ширини. Ліворуч від першої лінії стоять чотири постаті. Між лініями Венера й Купідон, що летить над нею. Друга лінія проходить через жінку в квітчастій сукні; якщо рахувати її з правою частиною, там три постаті.
+  venus:
+    kind: photo
+    image: work:botticelli-birth-of-venus
+    alt: { en: "A painting of Venus standing on a large shell on the sea, two winds on the left and a woman with a cloak on the right. A drawn line slants from the top edge, right of the middle, to the bottom edge, left of the middle, along the body of Venus.", uk: "Картина: Венера стоїть на великій мушлі посеред моря, ліворуч два вітри, праворуч жінка з плащем. Намальована лінія йде навскоси від верхнього краю, правіше від середини, до нижнього, лівіше від середини, уздовж тіла Венери." }
+    draw:
+      - { line: [0.5625, 0, 0.4375, 1] }
+    caption:
+      en: The Birth of Venus with a line from nine sixteenths of the top edge, counted from the left, to nine sixteenths of the bottom edge, counted from the right. It crosses her cheek, neck, raised hand, hip and knee, and reaches the shell between her feet. The teaching text connects this slanted axis with her pose.
+      uk: «Народження Венери» з лінією від дев’яти шістнадцятих верхнього краю, рахуючи зліва, до дев’яти шістнадцятих нижнього, рахуючи справа. Вона перетинає щоку, шию, підняту руку, стегно й коліно Венери та доходить до мушлі між її ступнями. Навчальний текст пов’язує цю похилу вісь із її позою.
   page:
     kind: steps
     steps:
@@ -71,6 +90,9 @@ figures:
 sources:
   - { name: "Bouleau, The Painter's Secret Geometry: extract on the musical consonances and Alberti", url: "https://perlego.com/book/112982/the-painters-secret-geometry-a-study-of-composition-in-art-pdf" }
   - { name: "The Art History Project: advanced composition techniques (Alberti, Botticelli)", url: "https://arthistoryproject.com/essays/advanced-composition-techniques" }
+  - { name: "Mathematics and the visual arts, chapter 1: Bouleau on Primavera and The Birth of Venus (teaching text, PDF)", url: "https://www.coffeytalk.com/wp-content/uploads/2016/01/Frameworks.pdf" }
+  - { name: "Uffizi: Botticelli, Spring", url: "https://www.uffizi.it/en/artworks/botticelli-spring" }
+  - { name: "Uffizi: Botticelli, Birth of Venus", url: "https://www.uffizi.it/en/artworks/birth-of-venus" }
   - { name: "Canons of page construction, Wikipedia (Van de Graaf)", url: "https://en.wikipedia.org/wiki/Canons_of_page_construction" }
   - { name: "Yogo, Hama and Matsuyama, 1996: preferences for figures divided into two parts (summary)", url: "https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en" }
   - { name: "Yogo, Hama and Matsuyama, 1997: drawing the preferred dividing line (summary)", url: "https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en" }

@@ -1,4 +1,5 @@
 {
+	"_source": "b32fe56c8bf5",
 	"title": "Quarts, cinquièmes et rapports musicaux",
 	"summary": "D’autres façons de diviser une image en parties égales ou simples. Pour la plupart, on n’a trouvé aucun test sur des photographies.",
 	"figures.jetty.steps.0.label": "Quarts",
@@ -17,12 +18,15 @@
 	"figures.jetty.steps.4.alt": "Le même ponton avec des lignes qui partagent chaque côté dans le rapport trois à quatre, près du milieu. La ligne de gauche passe à côté du moulinet de la canne, celle du bas traverse les deux têtes.",
 	"figures.jetty.steps.4.note": "Lignes à environ 43 et 57 %, la paire la plus proche du milieu.",
 	"figures.jetty.caption": "Une photo sous cinq grilles. La photo reste la même ; ce qui se trouve sur une ligne change avec la grille.",
+	"figures.primavera.alt": "Un tableau avec neuf personnages dans une orangeraie sombre. Une ligne tracée aux quatre neuvièmes de la largeur passe entre trois femmes qui dansent en ronde et Vénus, au milieu. Une deuxième ligne, aux six neuvièmes, traverse une femme en robe fleurie.",
+	"figures.primavera.caption": "Le Printemps avec des lignes aux quatre et aux six neuvièmes de la largeur. Quatre personnages se tiennent à gauche de la première ligne. Entre les lignes se trouvent Vénus et Cupidon, qui vole au-dessus d’elle. La deuxième ligne traverse la femme en robe fleurie ; si on la compte avec le côté droit, cela y fait trois personnages.",
+	"figures.venus.alt": "Un tableau : Vénus debout sur une grande coquille en mer, deux vents à gauche et une femme avec un manteau à droite. Une ligne tracée descend en biais du bord supérieur, à droite du milieu, au bord inférieur, à gauche du milieu, le long du corps de Vénus.",
+	"figures.venus.caption": "La Naissance de Vénus avec une ligne qui va des neuf seizièmes du bord supérieur, comptés depuis la gauche, aux neuf seizièmes du bord inférieur, comptés depuis la droite. Elle croise la joue, le cou, la main levée, la hanche et le genou de Vénus et arrive à la coquille entre ses pieds. Le texte d’enseignement rapproche cet axe incliné de sa pose.",
 	"figures.page.steps.0.label": "Page de droite",
 	"figures.page.steps.0.alt": "Un poème écrit à la main dans une niche blanche sur un mur rose. Un bloc dessiné se trouve plus haut et plus à gauche que le milieu, et le poème entier est à l’intérieur.",
 	"figures.page.steps.0.note": "La marge étroite est à gauche, du côté où le livre est relié.",
 	"figures.page.steps.1.label": "Page de gauche",
 	"figures.page.steps.1.alt": "Le même poème avec le bloc inversé comme dans un miroir : il se trouve plus haut et plus à droite que le milieu. Le poème entier est de nouveau à l’intérieur.",
 	"figures.page.steps.1.note": "Le même bloc en miroir, avec la marge étroite à droite.",
-	"figures.page.caption": "Le bloc de texte du canon de la page, posé sur la photo d’un poème écrit sur un mur. Le texte tient dans les deux blocs. Le bord blanc de la niche continue au-dessous d’eux.",
-	"_source": "d944cd166abd"
+	"figures.page.caption": "Le bloc de texte du canon de la page, posé sur la photo d’un poème écrit sur un mur. Le texte tient dans les deux blocs. Le bord blanc de la niche continue au-dessous d’eux."
 }
