@@ -1,4 +1,5 @@
 ---
+import { photoUrl } from '../lib/photo-url';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Tile from '../components/Tile.astro';
@@ -36,8 +37,8 @@ photos.forEach((p, i) => {
 });
 if (cur.length) rows.push(cur);
 const items = photos.map((p) => ({
-	src: `/photos/${entry.id}/${p.file}-full.webp`,
-	tile: `/photos/${entry.id}/${p.file}-tile.webp`,
+	src: photoUrl(`/photos/${entry.id}/${p.file}-full.webp`),
+	tile: photoUrl(`/photos/${entry.id}/${p.file}-tile.webp`),
 	...photoWords(lang, entry.id, p),
 	place: art ? '' : (() => { const m = photoMeta(s, p); return [tr(lang, p.spot), tr(lang, p.place ?? m.city[0]), m.camera.join(', '), m.lenses.join(', '), m.film.join(', '), m.year.join(', ')].filter(Boolean).join(' / '); })(),
 }));

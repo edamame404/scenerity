@@ -1,4 +1,5 @@
 ---
+import { photoUrl } from '../lib/photo-url';
 import Base from '../layouts/Base.astro';
 import { getEntry } from 'astro:content';
 import { langOf, langInfo, href, t, highlightWord } from '../i18n';
@@ -9,7 +10,7 @@ const lang = langOf(Astro.url.pathname);
 const L = t(lang);
 const S = pageWords(lang).about!, page = site + href(lang, '/about/');
 const ld = [
-	{ '@type': 'ProfilePage', '@id': `${page}#page`, url: page, name: L.about, inLanguage: langInfo(lang).tag, mainEntity: { ...person, alternateName: 'shkriabina', description: S.desc, image: [`${site}/photos/author-800.webp`] } },
+	{ '@type': 'ProfilePage', '@id': `${page}#page`, url: page, name: L.about, inLanguage: langInfo(lang).tag, mainEntity: { ...person, alternateName: 'shkriabina', description: S.desc, image: [site + photoUrl('/photos/author-800.webp')] } },
 	crumbsTo(lang, L.about, '/about/'),
 ];
 const albums = { lviv: (await getEntry('series', 'lviv'))!.data, vienna: (await getEntry('series', 'vienna'))!.data };
@@ -34,13 +35,13 @@ const mark = (t: string) => HIGHLIGHTS.reduce((out, h) => {
 		<div class="label meta">{L.about}</div>
 		<h1>{L.about}</h1>
 		<div class="body">
-			<figure class="me"><img src="/photos/vienna/10-pizza-tile.webp" width="900" height="597" alt={L.aboutPhotoAlt} fetchpriority="high" /></figure>
+			<figure class="me"><img src={photoUrl('/photos/vienna/10-pizza-tile.webp')} width="900" height="597" alt={L.aboutPhotoAlt} fetchpriority="high" /></figure>
 			{L.aboutParas.map((para, i) => i === 1 ? (
 				<div class="note-wrap">
 					<p set:html={mark(para)} />
 					<div class="notes">
 						{pair.map(([album, f, side, key]) => (
-							<figure class={`note ${side}`} data-for={key}><img src={`/photos/${album}/${f}-tile.webp`} width="900" height="597" alt={altOf(album, f)} loading={key === 'oprod' ? 'lazy' : 'eager'} /></figure>
+							<figure class={`note ${side}`} data-for={key}><img src={photoUrl(`/photos/${album}/${f}-tile.webp`)} width="900" height="597" alt={altOf(album, f)} loading={key === 'oprod' ? 'lazy' : 'eager'} /></figure>
 						))}
 					</div>
 				</div>

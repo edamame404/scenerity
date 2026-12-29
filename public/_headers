@@ -9,6 +9,7 @@
   Cache-Control: public, max-age=31536000, immutable
 
 # Photos and their line and depth files keep their names: kept for a day, then shown from the cache while a fresh copy is fetched.
+# A replaced photo is seen at once because the pages ask for it with a new mark (?v=..., src/lib/photo-url.ts).
 /photos/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
 

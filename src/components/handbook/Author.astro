@@ -1,6 +1,7 @@
 ---
 // Who wrote the article. `small`: the line under the headline, with the date; otherwise the profile at the end of the article:
 // a framed box beside the photo on wide screens, a large photo with the text below it on phones.
+import { photoUrl } from '../../lib/photo-url';
 import { href, langInfo, type Lang } from '../../i18n';
 import { hbWords } from '../../lib/handbook';
 import { person } from '../../lib/search';
@@ -11,13 +12,13 @@ const day = changed && new Date(changed).toLocaleDateString(langInfo(lang).tag, 
 ---
 {small ? (
 	<div class="hb-by">
-		<a class="pic" href={about} tabindex="-1" aria-hidden="true"><img src="/photos/author-320.webp" width="320" height="320" alt={person.name} /></a>
+		<a class="pic" href={about} tabindex="-1" aria-hidden="true"><img src={photoUrl('/photos/author-320.webp')} width="320" height="320" alt={person.name} /></a>
 		<div><a href={about} rel="author">{person.name}</a>{day && <time datetime={changed}>{W.updated.replace('{d}', day)}</time>}</div>
 	</div>
 ) : (
 	<section class="hb-author">
 		<h2>{W.author}</h2>
-		<a class="pic" href={about}><img src="/photos/author-320.webp" srcset="/photos/author-320.webp 320w, /photos/author-800.webp 800w" sizes="(max-width: 640px) 92vw, 136px" width="320" height="320" alt={person.name} loading="lazy" decoding="async" /></a>
+		<a class="pic" href={about}><img src={photoUrl('/photos/author-320.webp')} srcset={`${photoUrl('/photos/author-320.webp')} 320w, ${photoUrl('/photos/author-800.webp')} 800w`} sizes="(max-width: 640px) 92vw, 136px" width="320" height="320" alt={person.name} loading="lazy" decoding="async" /></a>
 		<p class="name">{person.name}</p>
 		<div class="text"><p>{W.bio}</p><p><a href={about}>{W.aboutMore}</a></p></div>
 	</section>

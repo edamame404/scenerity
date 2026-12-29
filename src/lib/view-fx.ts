@@ -8,7 +8,7 @@ import AUTO_MARKS from '../data/specimen-marks-auto.json';
 // Specimen marks: the ones placed by hand (data/specimen-marks.ts), else the prepared set for every photo
 // (data/specimen-marks-auto.json, `npm run marks`). In the local preview, marks placed in the browser (localStorage 'photo-marks') come first,
 // so they can be tried before they are pasted into src/data/specimen-marks.ts.
-const photoKey = (src: string) => (/\/photos\/(.+)-(?:tile|full)\.webp$/.exec(src)?.[1] ?? '');
+const photoKey = (src: string) => (/\/photos\/(.+)-(?:tile|full)\.webp(?:$|\?)/.exec(src)?.[1] ?? '');
 let localMarks: Record<string, string> = {};
 if (import.meta.env.DEV) try { localMarks = JSON.parse(localStorage.getItem('photo-marks') || '{}'); } catch {}
 export const marksFor = (src: string) => { const k = photoKey(src); return localMarks[k] ?? SPECIMEN_MARKS[k] ?? (AUTO_MARKS as Record<string, string>)[k] ?? ''; };

@@ -1,4 +1,5 @@
 ---
+import { photoUrl } from '../lib/photo-url';
 import '@fontsource-variable/inconsolata/wght.css';
 import '@fontsource/lekton/400.css';
 import '@fontsource/ibm-plex-mono/cyrillic-400.css';
@@ -68,7 +69,7 @@ const others = LANGS.filter((l) => l !== 'en');
 		<meta property="og:site_name" content="Scenerity" />
 		<meta property="og:type" content={ld.some((x) => (x as any)['@type'] === 'Article') ? 'article' : 'website'} />
 		<meta property="og:url" content={site + path} />
-		{image && <meta property="og:image" content={site + image} />}
+		{image && <meta property="og:image" content={site + photoUrl(image)} />}
 		{image && <meta name="twitter:card" content="summary_large_image" />}
 		<meta property="og:locale" content={langInfo(lang).og} />
 		<meta property="og:title" content={full} />

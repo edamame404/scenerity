@@ -122,11 +122,11 @@ export function attachStudy() {
 	const loupe = sheet.querySelector<HTMLElement>('.st-loupe')!, loupeCanvas = loupe.querySelector('canvas')!;
 	const lfx = sheet.querySelector<HTMLSelectElement>('.st-lfx')!;
 	for (const id of FX) lfx.add(new Option(nameOf(id), id));
-	const slug = () => key.replace(/^.*\/photos\//, '').replace(/-full\.webp$/, '').replace(/\//g, '-') || 'scenerity';
+	const slug = () => key.replace(/^.*\/photos\//, '').replace(/-full\.webp(\?.*)?$/, '').replace(/\//g, '-') || 'scenerity';
 	lfx.value = 'dither';
 
 	let on = false, key = '', src = '', pieces: Piece[] = [], count = 0;
-	const fullOf = (s: string) => s.replace(/-tile\.webp$/, '-full.webp');
+	const fullOf = (s: string) => s.replace(/-tile\.webp(?=$|\?)/, '-full.webp');
 	const aspect = () => (mapImg.naturalWidth ? [mapImg.naturalWidth, mapImg.naturalHeight] : [3, 2]);
 
 	// ---- the map: one outline per piece
@@ -210,7 +210,7 @@ export function attachStudy() {
 		if (!s || k === key) return;
 		key = k; src = k;
 		pieces.forEach(drop); pieces = []; count = 0;
-		mapImg.src = s.replace(/-full\.webp$/, '-tile.webp');
+		mapImg.src = s.replace(/-full\.webp(?=$|\?)/, '-tile.webp');
 		title.textContent = `${T.pieces} / ${document.getElementById('lb-cap')?.textContent ?? ''}`;
 		tname.textContent = `${T.study} / ${document.getElementById('lb-cap')?.textContent ?? ''}`;
 		const pts = marksFor(s).split(';').map((p) => p.split(',').map(Number)).filter((p) => p.length === 2 && p.every((n) => n >= 0 && n <= 1));
@@ -320,7 +320,7 @@ export function attachStudy() {
 	function tripBuild(s: string, pts: number[][]) {
 		const whole: Key = { u: 0.5, v: 0.5, z: 1, w: 0, fx: '' };
 		keys = [whole, ...pts.map(([u, v], i) => ({ u, v, z: TRIP_Z[i % TRIP_Z.length], w: 1, fx: TRIP_FX[i % TRIP_FX.length] })), whole];
-		plain.src = src; miniImg.src = s.replace(/-full\.webp$/, '-tile.webp');
+		plain.src = src; miniImg.src = s.replace(/-full\.webp(?=$|\?)/, '-tile.webp');
 		geoLoad();
 		depthLoad();
 		tripFx = keys[1].fx;
@@ -379,7 +379,7 @@ void main() {
 	function geoLoad() {
 		geo = null; edges = []; corners = []; key4.hidden = true; drawn = '';
 		const want = src;
-		fetch(src.replace(/-full\.webp$/, '-geo.json')).then((r) => (r.ok ? r.json() : null)).then((g: Geo | null) => {
+		fetch(src.replace(/-full\.webp(?=$|\?)/, '-geo.json')).then((r) => (r.ok ? r.json() : null)).then((g: Geo | null) => {
 			if (want !== src || !g) return;
 			geo = g;
 			const asp = g.a || 1.5;
@@ -405,7 +405,7 @@ void main() {
 		depthFor = ''; depthPx = null; dc.style.opacity = '0';
 		if (!gl || !texP) return;
 		const want = src;
-		Promise.all([pic2(want), pic2(want.replace(/-full\.webp$/, '-depth.webp'))]).then(([a, b]) => {
+		Promise.all([pic2(want), pic2(want.replace(/-full\.webp(?=$|\?)/, '-depth.webp'))]).then(([a, b]) => {
 			if (want !== src) return;
 			const put = (unit: number, tex: WebGLTexture, im: HTMLImageElement, mip: boolean) => {
 				gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, tex);

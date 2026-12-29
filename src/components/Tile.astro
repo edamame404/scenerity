@@ -1,4 +1,5 @@
 ---
+import { photoUrl } from '../lib/photo-url';
 import Fx from './Fx.astro';
 import sizes from '../data/photo-sizes.json';
 interface Props {
@@ -33,10 +34,10 @@ const Tag = href ? 'a' : 'button';
 	{base && (
 		<div class="frame" style={ratio ? `aspect-ratio:${ratio}` : undefined}>
 			<picture>
-				{big && <source media="(max-width: 700px)" srcset={`${base}-tile.webp`} />}
-				<img src={`${base}-${big ? 'full' : 'tile'}.webp`} alt={alt} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager === 'first' ? 'high' : undefined} decoding="async" />
+				{big && <source media="(max-width: 700px)" srcset={photoUrl(`${base}-tile.webp`)} />}
+				<img src={photoUrl(`${base}-${big ? 'full' : 'tile'}.webp`)} alt={alt} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager === 'first' ? 'high' : undefined} decoding="async" />
 			</picture>
-			{!big && !plain && <Fx src={`${base}-halftone.webp`} />}
+			{!big && !plain && <Fx src={photoUrl(`${base}-halftone.webp`)} />}
 		</div>
 	)}
 	<h3>{title}</h3>
