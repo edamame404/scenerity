@@ -1,0 +1,115 @@
+// “Match the look of the other photos”: the open photo is the model, and every other photo of the list gets a row with itself as it is now and four versions that come closer to the model.
+// The rule of the app holds here too: nothing is chosen until the visitor chooses it, the four ways always stand in one order from few sliders to many, and none is called better. The numbers come from match.ts.
+import type { Lang } from '../../../i18n';
+import { tipBox } from '../tip.ts';
+import { canvas, type Glance } from '../cut.ts';
+import type { Tools } from '../whitebalance-part.ts';
+import { far } from '../whitebalance-far.ts';
+import type { BalanceSettings } from '../whitebalance-read.ts';
+import { adjust, plain, surroundings, type Look, type Place } from './adjust.ts';
+import { measure } from './facts.ts';
+import { KNOBS, mixOf, readingOf, WAYS, type Match, type MatchKnob, type Settings, type Way } from './match.ts';
+import type { Change } from './steps.ts';
+import type { EditText } from './strings.ts';
+import type { Other } from './part.ts';
+
+/** What one photo gets: the sliders of this part, and the white balance that goes with them. */
+export interface Matched { key: number; set: Change; balance: BalanceSettings }
+export interface MatchPage {
+	others(): Other[];
+	/** A small copy of a photo of the list, read from its file. */
+	glance(key: number): Promise<Glance>;
+	/** All settings a photo of the list has now, white balance too. */
+	lookOf(key: number): Look;
+	/** The turn and the crop of a photo of the list, which its vignette follows. */
+	keptOf(key: number): Place['kept'];
+	match(list: Matched[]): void;
+	/** Whether the last matching was made with the open photo as the model and can be taken back. */
+	matched(): boolean;
+	/** Takes the last matching back. Photos that were changed since keep what they have (`kept`). */
+	unmatch(): { back: number; kept: number };
+	/** The open photo as it looks now: single pixels of its file, all its settings. */
+	model(): Promise<{ singles: Glance['singles']; look: Look }>; modelKey(): string;
+}
+/** One photo of the list. `from` is what it had when the row was made, and the strength counts from there. */
+interface Row { key: number; name: string; got: Glance; from: Look; ways: Record<Way, Match>; pick: Way | null; box: HTMLElement; seen: boolean; drawn: string; told: string }
+const ALL = KNOBS.colour, LEAST = 0.005;       // LEAST: a change of the white or black share that is worth a line
+
+export function matchPart(E: EditText, lang: Lang, { el, slider, tell }: Pick<Tools, 'el' | 'slider' | 'tell'>, page: MatchPage) {
+	const M = E.match, small = (words: string) => el('p', { class: 'an-small' }, words), chip = (k: string, label: string, run: () => void) => el('button', { type: 'button', class: 'an-chip', 'data-k': k, onclick: run }, label);
+	const box = el('details', { class: 'an-ed-fold an-ed-match', hidden: true }, el('summary', {}, M.title)) as HTMLDetailsElement;
+	let rows: Row[] = [], bad: string[] = [], strength = 1, job = 0, running = '', said = '', of = '', built = false, frame = 0;
+	const start = chip('ed-mgo', M.go, () => { if (running) stop(); else void run(); }), line = el('p', { class: 'an-small an-ed-mline' }), list = el('div', { class: 'an-ed-mrows' }), every = el('div', { class: 'an-chips', role: 'group', 'aria-label': M.all }), use = chip('ed-muse', M.use(0), give), back = chip('ed-mback', M.back, takeBack), head = el('div', { class: 'an-ed-mhead', hidden: true }), foot = el('div', { class: 'an-ed-mfoot' }, el('div', { class: 'an-chips' }, use, back), line);
+	let force: ReturnType<Tools['slider']> | null = null;
+	function build() {
+		built = true; box.append(tipBox(M.line, lang).box, el('div', { class: 'an-chips' }, start), head, list, foot,
+			el('details', { class: 'an-ed-mabout' }, el('summary', {}, M.about), ...WAYS.map((w) => el('p', {}, el('b', {}, `${M.ways[w].name}. `), `${M.ways[w].does} `, el('b', {}, `${E.costs}: `), M.ways[w].costs)), small(M.limits), small(M.kept)));
+		head.append(el('span', { class: 'label' }, M.all), every); every.append(...WAYS.map((w) => chip(`ed-mall-${w}`, M.ways[w].name, () => pickAll(w))), chip('ed-mall-none', M.none, () => pickAll(null)));
+		force = slider('.an-ed-mhead', 'ed-mforce', M.strength, [0, 100, 1], (v) => { strength = v / 100; said = ''; frame ||= requestAnimationFrame(() => { frame = 0; paint(); }); }); head.append(small(M.strengthNote));
+	}
+
+	// ---------- working it out ----------
+	const watch = new IntersectionObserver((seen) => { for (const x of seen) { const r = rows.find((y) => y.box === x.target); if (r) { r.seen = x.isIntersecting; if (r.seen) draw(r); } } }, { rootMargin: '200px' });
+	/** The rows belong to one state of the open photo. When it changes, they are taken away, because they would show a match with something that is no longer there. */
+	function forget(words = '') { job++; running = ''; watch.disconnect(); for (const r of rows) for (const c of r.box.querySelectorAll('canvas')) c.width = 0; rows = []; bad = []; list.replaceChildren(); said = words; }
+	function stop() { job++; running = ''; said = M.stopped(rows.length); paint(); tell(said); }
+	async function run() {
+		forget(); const me = job, photos = page.others(); of = page.modelKey(); running = M.working(1, photos.length); paint(); tell(M.started);
+		try {
+			const m = await page.model(); if (me !== job) return; const reading = readingOf(m.singles, m.look);
+			for (const [i, { key, name }] of photos.entries()) {
+				running = M.working(i + 1, photos.length); paint();
+				try { const got = await page.glance(key); if (me !== job) return; const from = page.lookOf(key), ways = await far('match', got.singles, from, reading); if (me !== job) return; add({ key, name, got, from, ways, pick: null, box: null!, seen: false, drawn: '', told: '' }); }
+				catch { if (me !== job) return; bad.push(name); }
+			}
+			running = ''; said = [M.done(rows.length), bad.length && M.bad(bad.join(', '))].filter(Boolean).join(' ');
+		} catch { if (me !== job) return; running = ''; said = E.said.failed; }
+		paint(); tell(said);
+	}
+	function add(r: Row) {
+		const cell = (k: Way | null) => el('button', { type: 'button', class: 'an-ed-mcell', 'data-way': k ?? 'now', 'data-k': `ed-m${r.key}-${k ?? 'now'}`, 'aria-label': `${r.name}: ${k ? M.ways[k].name : M.now}`, onclick: () => { r.pick = r.pick === k ? null : k; said = ''; paint(); if (r.pick) tell(says(r)); } }, el('span', { class: 'an-ed-mpic' }, canvas(1, 1)), el('span', {}, k ? M.ways[k].name : M.now));
+		r.box = el('div', { class: 'an-ed-mrow', role: 'group', 'aria-label': r.name }, el('b', { title: r.name }, r.name), el('div', { class: 'an-ed-mcells' }, cell(null), ...WAYS.map(cell)), el('p', { class: 'an-small' })); rows.push(r); list.append(r.box); watch.observe(r.box);
+	}
+
+	// ---------- choosing ----------
+	/** The photo in one way at the chosen strength. Sliders this way leaves alone go back to what the photo had when the row was made, so a second try does not keep anything from the first. */
+	const settings = (r: Row, w: Way): Settings => ({ ...Object.fromEntries(ALL.map((k) => [k, r.from[k]])), ...mixOf(r.from, r.ways[w].set, strength) });
+	const lookIn = (r: Row, w: Way): Look => ({ ...page.lookOf(r.key), ...settings(r, w) });
+	function pickAll(w: Way | null) { for (const r of rows) r.pick = w; said = ''; paint(); tell(w ? M.allNow(M.ways[w].name, rows.length) : M.noneNow); }
+	function give() {
+		const chosen = rows.filter((r) => r.pick); if (!chosen.length) { said = M.nothing; paint(); tell(said); return; }
+		page.match(chosen.map((r) => { const { temperature = 0, tint = 0, ...set } = settings(r, r.pick!); return { key: r.key, set, balance: temperature || tint ? { temperature, tint } : null }; }));
+		for (const r of chosen) r.pick = null; said = M.used(chosen.length); paint(); tell(said);
+	}
+	function takeBack() { const { back: n, kept } = page.unmatch(); said = [M.returned(n), kept && M.changed(kept)].filter(Boolean).join(' '); paint(); tell(said); (use.hidden ? start : use).focus({ preventScroll: true }); }
+
+	// ---------- on the page ----------
+	/** What the definition has to know about the whole photo. */
+	const around = (r: Row, l: Look) => surroundings({ w: r.got.art.width, h: r.got.art.height, d: r.got.art.data }, l);
+	/** The settings of the version that is chosen in this row, what they do to white and black, and why the way could not do all of its work. */
+	function says(r: Row): string {
+		if (!r.pick) return ''; const l = lookIn(r, r.pick), was = page.lookOf(r.key), moved = ALL.filter((k) => l[k] !== was[k]), m = measure(r.got.singles, r.got.w, r.got.h, l, around(r, l)), before = measure(r.got.singles, r.got.w, r.got.h, was, around(r, was)), name = (k: MatchKnob) => (k === 'temperature' || k === 'tint' ? M.balance[k] : E.controls[k].name), value = (k: MatchKnob) => E.value(k === 'exposure' ? 'exposure' : 'contrast', l[k]);
+		return [moved.length ? `${moved.map((k) => `${name(k)} ${value(k)}`).join(', ')}.` : M.same, Math.abs(m.white[1] - before.white[1]) > LEAST && M.white(before.white[1], m.white[1]), Math.abs(m.black[1] - before.black[1]) > LEAST && M.black(before.black[1], m.black[1]), ...(strength ? r.ways[r.pick].why.filter((w) => w !== 'far' || strength === 1) : []).map((w) => M.why[w])].filter(Boolean).join(' ');
+	}
+	function draw(r: Row) {
+		const now = page.lookOf(r.key), kept = page.keptOf(r.key), like = JSON.stringify([strength, now, kept]), told = `${r.pick}|${like}`; if (told !== r.told) { r.told = told; r.box.querySelector('p')!.textContent = says(r); }
+		if (like === r.drawn) return; r.drawn = like; const { art } = r.got;
+		for (const b of r.box.querySelectorAll<HTMLElement>('.an-ed-mcell')) {
+			const w = b.dataset.way as Way | 'now', l = w === 'now' ? now : lookIn(r, w), im = new ImageData(art.data.slice(), art.width), c = b.querySelector('canvas')!;
+			adjust({ w: im.width, h: im.height, d: im.data }, { ...l, sharpness: 0, noise: 0 }, { w: r.got.w, h: r.got.h, x: 0, y: 0, k: im.width / r.got.w, kept }, around(r, l)); if (c.width !== im.width || c.height !== im.height) { c.width = im.width; c.height = im.height; } c.getContext('2d')!.putImageData(im, 0, 0);
+		}
+	}
+	function paint() {
+		const others = page.others(); box.hidden = !others.length; if (!box.open || !others.length) return; if (!built) build();
+		if (of && of !== page.modelKey()) { const had = rows.length || running; of = ''; forget(had ? M.stale : ''); }
+		const n = rows.filter((r) => r.pick).length; start.textContent = running ? M.halt : rows.length ? M.again : M.go; head.hidden = !rows.length; foot.classList.toggle('an-ed-mready', !!rows.length); use.hidden = !rows.length; back.hidden = !page.matched(); use.textContent = M.use(n); use.setAttribute('aria-disabled', String(!n));
+		for (const b of every.children as HTMLCollectionOf<HTMLElement>) { const w = b.dataset.k!.slice(8); b.setAttribute('aria-pressed', String(rows.length > 0 && rows.every((r) => (r.pick ?? 'none') === w))); }
+		const words = running || said || (rows.length && !n ? M.choose : ''); if (line.textContent !== words) line.textContent = words; force?.set(Math.round(strength * 100), `${Math.round(strength * 100)}%`); for (const r of rows) {
+			for (const b of r.box.querySelectorAll<HTMLElement>('.an-ed-mcell')) b.setAttribute('aria-pressed', String((b.dataset.way === 'now' ? null : b.dataset.way) === r.pick)); if (r.seen) draw(r);
+		}
+	}
+	box.addEventListener('toggle', () => { if (box.open) paint(); else if (running) stop(); });
+	return { box, paint, /** Another photo is open. */ reset() { forget(); of = ''; } };
+}
+/** The settings of `l` without anything at 0, for a photo of the list that has none yet. */
+export const lookWith = (l: Look | null, b: BalanceSettings): Look => ({ ...(l ?? plain()), temperature: b?.temperature ?? 0, tint: b?.tint ?? 0 });

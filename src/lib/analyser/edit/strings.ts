@@ -1,6 +1,7 @@
 // Every word of the part "Light and colour", in English and Ukrainian. Everyday words first, the photography term in brackets.
 // Every control says what it does and what it costs. The page shows what is possible, suggests no value, and the visitor chooses.
 // Names are at most 28 characters, so that a name and its number fit side by side on a phone 320 px wide. strings.ts of the page takes the names from here, so the tips and the sliders always agree.
+import type { Way, Why } from './match.ts';
 export type Lang = 'en' | 'uk';
 /** The twelve sliders in the order of the page, then the three controls under "More". White balance has its own part with its own words. */
 export type Slider = 'exposure' | 'brightness' | 'contrast' | 'highlights' | 'shadows' | 'saturation' | 'vibrance' | 'sharpness' | 'definition' | 'noise' | 'vignette' | 'grain' | 'white' | 'black';
@@ -69,6 +70,36 @@ const en = {
 		which: 'Photos', has: 'has its own settings', every: 'Tick all', nobody: 'Untick all', go: (n: number) => (n ? `Copy to ${n} ${n === 1 ? 'photo' : 'photos'}` : 'Copy'), none: 'No photo is ticked yet.', nothing: 'All settings are at 0 here, so there is nothing to copy yet.', done: (n: number) => `Copied to ${n} ${n === 1 ? 'photo' : 'photos'}.`,
 		differ: 'The same numbers can look different on another photo, because its light and colours are different.',
 	},
+	presets: {
+		title: 'Your presets', line: 'A preset keeps your settings under a name, so you can use them on another photo with one press. It holds all sliders of this part and the curve, and the white balance if you tick it. Crop, rotation, subjects and your reasons are not in it.',
+		name: 'Name of the preset', save: 'Save as a preset', replace: 'Replace this preset', balance: 'Keep the white balance in it too', balanceNote: 'White balance fits the light a photo was taken in. In other light the same numbers can add a tint.',
+		nothing: 'All settings are at 0 here, so there is nothing to save yet.', noName: 'Type a name for the preset first.', twin: (name: string) => `There is already a preset called “${name}”. Saving puts the new settings in its place.`,
+		list: 'Saved presets', small: 'The small pictures show this photo with each preset.', use: (name: string) => `Use the preset ${name}`, has: 'with white balance', remove: 'Delete', removeOf: (name: string) => `Delete the preset ${name}`, back: (name: string) => `Bring “${name}” back`,
+		saved: (name: string) => `The preset “${name}” is saved.`, used: (name: string) => `The preset “${name}” is on the photo. It took the place of the settings that were here. Undo brings them back.`, usedBalance: (name: string) => `The preset “${name}” is on the photo, with its white balance. Undo brings the light and colour settings back. The white balance is changed back in its own part.`, removed: (name: string) => `The preset “${name}” is deleted. Photos that use its settings stay as they are.`, returned: (name: string) => `The preset “${name}” is back.`,
+		failed: 'This browser does not let the page keep presets. That can happen in a private window or when its storage is full.', step: (name: string) => `from the preset “${name}”`,
+		kept: 'Presets are kept in this browser on this device and are sent nowhere. Another browser or device does not have them. They are lost when you clear the data of this site, and Safari can delete them after seven days of use without a visit here.',
+	},
+	match: {
+		title: 'Match the look of the other photos to this one', line: 'The open photo, as it looks now, is the model. For every other photo of your list the page works out four versions that come closer to it. Press the one you want, for each photo or for all at once. Nothing changes until you press “Use”.',
+		go: 'Show what is possible', again: 'Work it out again', halt: 'Stop', now: 'As it is now', all: 'For all photos', none: 'Leave all as they are', strength: 'Strength', strengthNote: 'At 100% a photo comes as close to the model as this way can bring it. At 0% it is as it was when the versions were worked out.',
+		about: 'What each way does and costs',
+		ways: {
+			bright: { name: 'Brightness', does: 'Brings the middle brightness of the photo as close to that of the model as Exposure can here. It moves only Exposure.', costs: 'dark and bright parts move along, so a bright sky can turn fully white.' },
+			light: { name: 'Light', does: 'Also brings the dark and the bright parts closer. It moves Exposure, Contrast, Bright parts and Dark parts. The colours are not matched.', costs: 'a photo taken in different light can look flatter or harder than it was, and grain (noise) in dark parts can show more.' },
+			tint: { name: 'Light and tint', does: 'Does the same with light, and then gives the greys of the photo the tint they have in the model. It also moves the white balance.', costs: 'all colours shift a little with the greys. Something that is slightly coloured in real life can be taken for grey.' },
+			colour: { name: 'All colours', does: 'Does the same with light, and brings the average colour of the whole photo and its strength closer to the model. It also moves the white balance and All colours (saturation).', costs: 'the page cannot tell the colour of the light from the colour of the things. Autumn leaves or green water can lose their colour next to a grey model.' },
+		} as Record<Way, Words>,
+		limits: 'The sliders move only within limits, so photos that are very different come closer without becoming alike. The whole photo is read, without your crop. Film grain, sharpness, noise reduction, definition and vignette are not matched and stay as they are.',
+		kept: 'Crop and rotation stay as they are. In each photo the change is one step under “Your steps”. To take its light and colour back, open the photo and press Undo at the top of this part. Its white balance is changed back in the White balance part.',
+		balance: { temperature: 'White balance, warmth', tint: 'White balance, tint' },
+		started: 'The photos are being read.', working: (i: number, n: number) => `Reading photo ${i} of ${n}.`, stopped: (n: number) => (n ? `Stopped. The photos read so far are here: ${n}.` : 'Stopped.'), done: (n: number) => `Four versions are ready for ${n} ${n === 1 ? 'photo' : 'photos'}.`, bad: (names: string) => `These could not be opened: ${names}.`,
+		stale: 'The model has changed, so the versions were taken away. Work them out again to see them for the photo as it is now.', choose: 'No version is chosen yet.', nothing: 'Choose a version for at least one photo first.',
+		allNow: (way: string, n: number) => `${way} is chosen for ${n} ${n === 1 ? 'photo' : 'photos'}.`, noneNow: 'All photos stay as they are.', use: (n: number) => (n ? `Use on ${n} ${n === 1 ? 'photo' : 'photos'}` : 'Use'), used: (n: number) => `Used on ${n} ${n === 1 ? 'photo' : 'photos'}. Open a photo to change its sliders further.`,
+		back: 'Take the last matching back', returned: (n: number) => `Taken back on ${n} ${n === 1 ? 'photo' : 'photos'}.`, changed: (n: number) => `Changed since then and left as they are: ${n}.`,
+		same: 'This version has the same settings as the photo now.', white: (a: number, b: number) => `White or almost white: ${enPct(a)} now, ${enPct(b)} then.`, black: (a: number, b: number) => `Black or almost black: ${enPct(a)} now, ${enPct(b)} then.`,
+		why: { few: 'There is too little grey in this photo or in the model to compare a tint, so only the light is matched.', mono: 'This photo is black and white, so only its light is matched.', plain: 'The model is black and white, so it has no tint to compare, and only the light is matched.', far: 'A slider reached its limit here, so the photo stays further from the model.' } as Record<Why, string>,
+		step: (name: string) => `to match ${name}`,
+	},
 	/** For the page around the part. */
 	page: {
 		caption: 'With your choices, light and colour changed.', captionBoth: 'With your choices, light, colour and white balance changed.', whole: 'Whole photo',
@@ -132,6 +163,36 @@ const uk: EditText = {
 		title: 'Застосувати до інших фото', line: 'Позначте фото, які отримають такі самі налаштування світла й кольору. Якщо вони вже мають налаштування в цьому розділі, їх буде замінено. Обрізання, поворот і баланс білого цих фото залишаться без змін.',
 		which: 'Фото', has: 'має власні налаштування', every: 'Позначити всі', nobody: 'Зняти позначки', go: (n) => (n ? `Скопіювати (фото: ${n})` : 'Скопіювати'), none: 'Жодного фото ще не позначено.', nothing: 'Тут усі налаштування на 0, тому копіювати ще нічого.', done: (n) => `Скопійовано. Фото: ${n}.`,
 		differ: 'Ті самі числа можуть дати інший вигляд на іншому фото, бо там інші світло й кольори.',
+	},
+	presets: {
+		title: 'Ваші пресети', line: 'Пресет зберігає ваші налаштування під назвою, щоб застосувати їх до іншого фото одним натисканням. У ньому всі повзунки цього розділу та крива, а також баланс білого, якщо ви його позначите. Обрізання, поворот, об’єкти й ваші причини до нього не входять.',
+		name: 'Назва пресету', save: 'Зберегти як пресет', replace: 'Замінити цей пресет', balance: 'Зберегти в ньому й баланс білого', balanceNote: 'Баланс білого відповідає світлу, у якому знято фото. За іншого світла ті самі числа можуть додати відтінок.',
+		nothing: 'Тут усі налаштування на 0, тому зберігати ще нічого.', noName: 'Спершу введіть назву пресету.', twin: (name) => `Пресет «${name}» уже є. Якщо зберегти, нові налаштування замінять старі.`,
+		list: 'Збережені пресети', small: 'Маленькі зображення показують це фото з кожним пресетом.', use: (name) => `Застосувати пресет ${name}`, has: 'з балансом білого', remove: 'Видалити', removeOf: (name) => `Видалити пресет ${name}`, back: (name) => `Повернути «${name}»`,
+		saved: (name) => `Пресет «${name}» збережено.`, used: (name) => `Пресет «${name}» застосовано до фото. Він замінив налаштування, які тут були. Кнопка «Скасувати» поверне їх.`, usedBalance: (name) => `Пресет «${name}» застосовано до фото разом із балансом білого. Кнопка «Скасувати» поверне налаштування світла й кольору. Баланс білого можна змінити назад у його власному розділі.`, removed: (name) => `Пресет «${name}» видалено. Фото з його налаштуваннями залишаються без змін.`, returned: (name) => `Пресет «${name}» знову у списку.`,
+		failed: 'Цей браузер не дає сторінці зберігати пресети. Так буває в приватному вікні або коли його сховище заповнене.', step: (name) => `з пресету «${name}»`,
+		kept: 'Пресети зберігаються в цьому браузері на цьому пристрої й нікуди не надсилаються. В іншому браузері чи на іншому пристрої їх немає. Вони зникнуть, якщо очистити дані цього сайту, а Safari може видалити їх після семи днів користування без відвідин цієї сторінки.',
+	},
+	match: {
+		title: 'Зробити інші фото схожими на це', line: 'Зразком стає відкрите фото, яким воно є зараз. Для кожного іншого фото зі списку сторінка підбирає чотири варіанти, ближчі до нього. Натисніть потрібний: для кожного фото окремо або для всіх одразу. Нічого не зміниться, доки ви не натиснете «Застосувати».',
+		go: 'Показати можливі варіанти', again: 'Підібрати ще раз', halt: 'Зупинити', now: 'Як зараз', all: 'Для всіх фото', none: 'Залишити всі як є', strength: 'Сила', strengthNote: 'На 100% фото наближається до зразка настільки, наскільки може цей спосіб. На 0% воно таке, яким було, коли сторінка підбирала варіанти.',
+		about: 'Що робить кожен спосіб і чого це коштує',
+		ways: {
+			bright: { name: 'Яскравість', does: 'Наближає середню яскравість фото до яскравості зразка, наскільки дозволяє межа експозиції. Рухає лише повзунок «Експозиція».', costs: 'темні й світлі частини змінюються разом із нею, тому світле небо може стати зовсім білим.' },
+			light: { name: 'Світло', does: 'Наближає ще й темні та світлі місця. Рухає повзунки «Експозиція», «Контраст», «Світлі місця» й «Темні місця». Кольори не підбирає.', costs: 'фото, зняте за іншого світла, може стати пласкішим або різкішим за контрастом, а в темних частинах може бути помітніше зерно (шум).' },
+			tint: { name: 'Світло й відтінок', does: 'Робить те саме зі світлом, а потім дає сірим місцям фото той відтінок, який вони мають у зразку. Змінює ще й баланс білого.', costs: 'разом із сірим трохи зсуваються всі кольори. Те, що насправді має легкий колір, сторінка може прийняти за сіре.' },
+			colour: { name: 'Усі кольори', does: 'Робить те саме зі світлом і наближає до зразка середній колір усього фото та його силу. Змінює ще й баланс білого та насиченість усіх кольорів.', costs: 'сторінка не відрізняє колір світла від кольору речей. Поруч із сірим зразком осіннє листя чи зелена вода можуть втратити колір.' },
+		},
+		limits: 'Повзунки рухаються лише в певних межах, тому дуже різні фото стають ближчими, але не однаковими. Сторінка читає все фото, без вашого обрізання. Плівкове зерно, різкість, зменшення шуму, чіткість і віньєтку вона не підбирає, вони залишаються як є.',
+		kept: 'Обрізання й поворот не змінюються. У кожному фото ця зміна стоїть одним кроком у списку «Ваші кроки». Щоб повернути світло й колір, відкрийте фото й натисніть «Скасувати» вгорі цього розділу. Баланс білого повертають у його власному розділі.',
+		balance: { temperature: 'Баланс білого, теплота', tint: 'Баланс білого, відтінок' },
+		started: 'Сторінка читає фото.', working: (i, n) => `Читаю фото ${i} з ${n}.`, stopped: (n) => (n ? `Зупинено. Уже прочитані фото: ${n}.` : 'Зупинено.'), done: (n) => `Чотири варіанти готові. Фото: ${n}.`, bad: (names) => `Не вдалося відкрити: ${names}.`,
+		stale: 'Зразок змінився, тому варіанти прибрано. Підберіть їх ще раз для фото, яким воно є зараз.', choose: 'Жодного варіанта ще не обрано.', nothing: 'Спершу оберіть варіант хоча б для одного фото.',
+		allNow: (way, n) => `Обрано «${way}». Фото: ${n}.`, noneNow: 'Усі фото залишаються як є.', use: (n) => (n ? `Застосувати (фото: ${n})` : 'Застосувати'), used: (n) => `Застосовано. Фото: ${n}. Відкрийте фото, щоб змінити його повзунки далі.`,
+		back: 'Скасувати останнє застосування', returned: (n) => `Повернуто як було. Фото: ${n}.`, changed: (n) => `Змінені після того й залишені як є: ${n}.`,
+		same: 'У цьому варіанті ті самі налаштування, що й зараз.', white: (a, b) => `Біле або майже біле: зараз ${ukPct(a)}, стане ${ukPct(b)}.`, black: (a, b) => `Чорне або майже чорне: зараз ${ukPct(a)}, стане ${ukPct(b)}.`,
+		why: { few: 'У цьому фото або в зразку замало сірого, щоб порівняти відтінок, тому підібрано лише світло.', mono: 'Це фото чорно-біле, тому підібрано лише його світло.', plain: 'Зразок чорно-білий, тому відтінку для порівняння в ньому немає, і підібрано лише світло.', far: 'Повзунок дійшов до межі, тому фото залишилося далі від зразка.' },
+		step: (name) => `щоб було схоже на ${name}`,
 	},
 	page: {
 		caption: 'Світло й колір змінено за вашим вибором.', captionBoth: 'Світло, колір і баланс білого змінено за вашим вибором.', whole: 'Усе фото',

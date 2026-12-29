@@ -13,7 +13,9 @@ import { farWhile } from '../whitebalance-far.ts';
 import type { BalanceSettings } from '../whitebalance-read.ts';
 import { adjust, isPlain, LOOK_RANGE, plain, surroundings, type Around, type Look } from './adjust.ts';
 import { beforeCurve, measure } from './facts.ts';
-import { add, begin, canRedo, canUndo, clear, lookOf, reason, REASON_MAX, redo, replaced, stepsOf, toggle, undo, type Change, type History, type Step } from './steps.ts';
+import { add, begin, canRedo, canUndo, clear, lookOf, reason, REASON_MAX, redo, replaced, stepsOf, toggle, undo, type Change, type History, type Origin, type Step } from './steps.ts';
+import { matchPart, type MatchPage } from './match-part.ts';
+import { dropPreset, keepPreset, NAME_MAX, onPresets, readPresets, sameName, tidy, type Preset } from './presets.ts';
 import { editText, type Control, type Measured, type Slider } from './strings.ts';
 
 type XY = [x: number, y: number];
@@ -22,9 +24,10 @@ export type { History, Change };
 export interface Other { key: number; name: string; has: boolean }
 /** What this part asks of the page, besides what the white balance asks too. `swap`: light and colour began to differ from the photo as shot, or no longer do, so the other part draws or rests.
  *  `centre` is where the window at full size starts, in shares of the photo as shot, and null while the photo is being measured. `copy` gives a change to other photos. */
-export interface Page extends Omit<BalancePage, 'mixed'> { swap(): void; balance(): BalanceSettings; centre(): XY | null; others(): Other[]; copy(keys: number[], set: Change): void }
+export interface Page extends Omit<BalancePage, 'mixed'> { swap(): void; balance(): BalanceSettings; setBalance(s: BalanceSettings): void; centre(): XY | null; others(): Other[]; copy(keys: number[], set: Change): void; list: Pick<MatchPage, 'glance' | 'lookOf' | 'match' | 'matched' | 'unmatch'> }
 
 const SMALL = 480, SKETCH = 1200, DRAFT = 640, CARD = 700;      // long sides: the grid of single pixels that is counted, the copy that follows a moving slider, the one for a slow device, and the one the small pictures are cut from
+const THUMB = 220;       // long side of the small picture of a preset
 const SLOW = 60, REST = 200, HOLD = 280, DOUBLE = 500;         // ms: a sketch that takes longer is made smaller; a slider that has come to rest; a press on “Before” that is held; the second half of a double click
 const MARGIN = 32;       // the window at full size is read with this many more pixels on each side, for sharpness and noise reduction
 const GROUPS: [name: 'light' | 'colour' | 'detail' | 'finish', sliders: Slider[]][] = [['light', ['exposure', 'brightness', 'contrast', 'highlights', 'shadows']], ['colour', ['saturation', 'vibrance']], ['detail', ['sharpness', 'definition', 'noise']], ['finish', ['vignette', 'grain']]];
@@ -68,7 +71,7 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 	async function finish() {
 		if (busy) { wanted = true; return; } busy = true; const me = job;
 		const { view } = photo!; full ??= canvas(view.width, view.height); const g = full.getContext('2d', { willReadFrequently: true })!; g.clearRect(0, 0, view.width, view.height); g.drawImage(view, 0, 0);
-		try { const done = await farWhile(() => me === job, 'finish', g.getImageData(0, 0, view.width, view.height).data, view.width, view.height, all(), placeOf(view.width / photo!.w), measured!); busy = false; if (me !== job) { next(); return; } g.putImageData(new ImageData(done.px, view.width), 0, 0); picture = g.canvas; exact = true; tone = done.tone; page.changed(); }
+		try { const done = await farWhile(() => me === job, 'finish', g.getImageData(0, 0, view.width, view.height).data, view.width, view.height, all(), placeOf(view.width / photo!.w), measured!); busy = false; if (me !== job) { next(); return; } g.putImageData(new ImageData(done.px, view.width), 0, 0); picture = g.canvas; exact = true; tone = done.tone; page.changed(); paintPresets(); }
 		catch { busy = false; if (me !== job) { next(); return; } keepLive(); go(canUndo(steps) ? undo(steps) : clear(steps), E.said.failed); }
 	}
 	const next = () => { if (wanted) { wanted = false; void finish(); } };
@@ -88,7 +91,7 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 	// ---------- changing ----------
 	const show = () => { const words = E.said; if (before) { before = false; tell(words.after); } };
 	/** A slider is on its way. The photo follows with the next frame, and the rest of the page when the slider rests. */
-	function move(set: Change) { if (before) before = false; live = { ...live, ...set }; frame ||= requestAnimationFrame(follow); paintNow(); }
+	function move(set: Change) { said = ''; if (before) before = false; live = { ...live, ...set }; frame ||= requestAnimationFrame(follow); paintNow(); }
 	function follow() { frame = 0; const off = was, t = performance.now(); drew = 0; redraw(REST); paintNow(); beside = performance.now() - t - drew; if (on()) page.draw(); else if (off) page.changed(); }
 	/** Whatever the sliders show becomes a step, also when the end of a move got lost. */
 	function keepLive() { if (frame) { cancelAnimationFrame(frame); follow(); } const l = lookOf(stepsOf(steps)), set = Object.fromEntries((Object.keys(l) as (keyof Look)[]).filter((k) => !same(l[k], live[k])).map((k) => [k, live[k]])) as Change; if (Object.keys(set).length) steps = add(steps, set); }
@@ -184,16 +187,18 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 		const F = E.facts, table = el('table', {}, el('thead', {}, el('tr', {}, ...[F.what, F.shot, F.now].map((t) => el('th', { scope: 'col' }, t)))), el('tbody', {}, ...(['white', 'black', 'paler', 'greys', 'jump'] as const).map((k) => el('tr', { 'data-row': k }, el('th', { scope: 'row' }, F[k]), el('td', {}), el('td', {})))));
 		part('.an-ed-host').append(
 			el('div', { class: 'an-ed-bar an-chips' }, chip('ed-undo', E.bar.undo, back), chip('ed-redo', E.bar.redo, forth), peek), el('div', { class: 'an-chips an-ed-all' }, chip('ed-clear', E.bar.clear, wipe)), el('p', { class: 'an-ed-line an-small' }), el('p', { class: 'an-small an-ed-site' }, E.page.site),
-			group('light'), group('colour'), el('h3', { class: 'an-ed-full' }, E.full.title), tipBox(E.full.line, lang).box, el('div', { class: 'an-ed-near' }, ...window1, group('detail'), group('finish')),
+			fold('an-ed-presets', E.presets.title, tipBox(E.presets.line, lang).box, el('div', { class: 'an-ed-save' }, el('label', { for: 'an-ed-pname', class: 'an-small' }, E.presets.name), nameBox, el('label', { class: 'an-also an-ed-pwb' }, withBalance, el('span', {}, E.presets.balance, el('span', { class: 'an-small' }, ` ${E.presets.balanceNote}`))), el('div', { class: 'an-chips' }, chip('ed-psave', E.presets.save, savePreset)), el('p', { class: 'an-small an-ed-pnote' })), el('div', { class: 'an-ed-plist' }), tipBox(E.presets.kept, lang).box),
+				group('light'), group('colour'), el('h3', { class: 'an-ed-full' }, E.full.title), tipBox(E.full.line, lang).box, el('div', { class: 'an-ed-near' }, ...window1, group('detail'), group('finish')),
 			fold('an-ed-more', E.groups.more, el('div', { class: 'an-ed-ends', role: 'group', 'aria-label': `${E.controls.white.name}, ${E.controls.black.name}` }), el('div', { class: 'an-ed-bend', role: 'group', 'aria-label': E.controls.curve.name }, el('h4', {}, E.controls.curve.name), foot('curve'), makeCurve() as unknown as HTMLElement)),
 			fold('an-ed-costs', F.title, el('div', { class: 'an-ed-table' }, table), small(F.lost), small(F.bits)),
 			fold('an-ed-steps', E.steps.title, el('p', { class: 'an-small an-ed-none' }, E.steps.none), el('ol', {}), small(E.steps.order), small(E.steps.kept)),
+			matching.box,
 			fold('an-ed-copy', E.copy.title, small(E.copy.line), el('div', { class: 'an-ed-photos' }), small(E.copy.differ)));
 		const make = (where: string, k: Slider) => { const s = slider(where, `ed-${k}`, E.controls[k].name, LOOK_RANGE[k], (v) => move({ [k]: v })); s.input.addEventListener('change', () => settle(k)); s.box.append(foot(k)); sliders.set(k, s); };
 		for (const [g, list] of GROUPS) for (const k of list) make(`.an-ed-${g}`, k); for (const k of ['white', 'black'] as const) make('.an-ed-ends', k);
 		points = CURVE_AT.map((x, i) => { const s = slider('.an-ed-bend', `ed-c${i}`, `${E.points[i]} (${x * 100})`, [0, 100, 1], (v) => bend(i, v / 100)); s.input.addEventListener('change', () => settle('curve')); return s; });
 		across = slider('.an-ed-where', 'ed-x', E.full.across, [0, 100, 1], (v) => goTo([v / 100, spot?.[1] ?? 0.5], 150)); down = slider('.an-ed-where', 'ed-y', E.full.down, [0, 100, 1], (v) => goTo([spot?.[0] ?? 0.5, v / 100], 150));
-		part('.an-ed-more').addEventListener('toggle', drawCurve); part('.an-ed-copy').addEventListener('toggle', () => { listed = ''; paintCopy(); });
+		part('.an-ed-more').addEventListener('toggle', drawCurve); part('.an-ed-presets').addEventListener('toggle', () => { shown = ''; paintPresets(); }); onPresets(paintPresets); part('.an-ed-copy').addEventListener('toggle', () => { listed = ''; paintCopy(); });
 		new IntersectionObserver((list) => { const v = list[list.length - 1].isIntersecting; if (v === seen) return; seen = v; if (v) paintWindow(); want(); if (photo && box.open) page.draw(); }).observe(part('.an-ed-pieces'));
 		let wide = 0, tall = 0; new ResizeObserver(() => { const { clientWidth: w, clientHeight: h } = part('.an-ed-pieces'); if (w && (Math.abs(w - wide) > 8 || h !== tall)) { const first = !wide; wide = w; tall = h; if (!first && piece) void read(); } }).observe(part('.an-ed-pieces'));
 		// what stays in view above the sliders: the photo (page.ts), this row of buttons, then the window
@@ -201,7 +206,7 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 		box.addEventListener('keydown', (e) => { if (!(e.ctrlKey || e.metaKey) || e.altKey || (e.target as Element).closest('textarea')) return; const k = e.key.toLowerCase(), f = k === 'z' ? (e.shiftKey ? forth : back) : k === 'y' && e.ctrlKey ? forth : null; if (f) { e.preventDefault(); f(); } });
 	}
 	const idle = (k: string, v: boolean) => part(`[data-k="${k}"]`).setAttribute('aria-disabled', String(v));       // a button with nothing to do stays in reach of the keyboard, so the focus is never lost
-	function paintBar() { idle('ed-undo', !canUndo(steps)); idle('ed-redo', !canRedo(steps)); idle('ed-clear', !on() && !stepsOf(steps).length); idle('ed-before', !before && !differs()); part('[data-k="ed-before"]').setAttribute('aria-pressed', String(before)); }
+	function paintBar() { idle('ed-undo', !canUndo(steps)); idle('ed-redo', !canRedo(steps)); idle('ed-clear', !on() && !stepsOf(steps).length); idle('ed-before', !before && !differs()); part('[data-k="ed-before"]').setAttribute('aria-pressed', String(before)); paintSave(); }
 	function paintFacts() {
 		if (!built || !box.open) return; const F = E.facts, m = facts, line = part('.an-ed-line'), words = m ? F.line(m) : ''; if (line.textContent !== words) line.textContent = words;
 		const cells: Record<string, [string, string]> = m ? { white: [E.pct(m.white[0]), E.pct(m.white[1])], black: [E.pct(m.black[0]), E.pct(m.black[1])], paler: [E.pct(0), E.pct(m.paler)], greys: ['256', String(m.greys)], jump: ['1', String(m.jump)] } : {};
@@ -210,20 +215,57 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 	}
 	/** What follows a slider while it moves. */
 	function paintNow() { if (!built || !box.open) return; for (const [k, s] of sliders) { s.set(live[k], E.value(k, live[k])); idle(`ed-0-${k}`, !live[k]); } idle('ed-0-curve', isStraight(live.curve)); paintBar(); if (!frame) { paintFacts(); paintWindow(); } else drawCurve(); }
-	function paint() { if (!photo || !box.open) return; if (!built) build(); part('.an-ed-site').hidden = own; paintNow(); paintSteps(); paintCopy(); want(); }
+	function paint() { if (!photo || !box.open) return; if (!built) build(); part('.an-ed-site').hidden = own; paintNow(); paintSteps(); paintPresets(); paintCopy(); matching.paint(); want(); }
 
 	// ---------- the steps ----------
 	let drawn = '';
 	function paintSteps() {
 		const list = stepsOf(steps), like = `${photo!.name}|${JSON.stringify(list.map(({ id, on, set }) => [id, on, set]))}`; if (like === drawn) return; drawn = like; part('.an-ed-none').hidden = !!list.length;
 		fill('.an-ed-steps ol', ...list.map((s, i) => {
-			const words = told(s, lookOf(list.slice(0, i))), about = [s.copied && E.steps.copied, !s.on && E.steps.isOut, replaced(list, i) && E.steps.replaced].filter(Boolean).join('; '), id = `an-ed-why${s.id}`, name = s.on ? E.steps.out : E.steps.back;
+			const words = told(s, lookOf(list.slice(0, i))), about = [s.copied && (s.copied === true ? E.steps.copied : typeof s.copied === 'string' ? E.presets.step(s.copied) : E.match.step(s.copied.model)), !s.on && E.steps.isOut, replaced(list, i) && E.steps.replaced].filter(Boolean).join('; '), id = `an-ed-why${s.id}`, name = s.on ? E.steps.out : E.steps.back;
 			const why = el('textarea', { id, rows: 1, maxlength: REASON_MAX, 'data-k': `ed-w${s.id}`, onchange: () => { steps = reason(steps, s.id, (why as HTMLTextAreaElement).value); } }, s.reason ?? '');
 			return el('li', { class: s.on ? '' : 'an-ed-out' }, el('div', { class: 'an-ed-step' }, el('span', {}, el('span', { class: 'an-ed-told' }, words), about && el('span', { class: 'an-small' }, ` (${about})`)), chip(`ed-s${s.id}`, name, () => { keepLive(); go(toggle(steps, s.id), `${words}: ${s.on ? E.steps.isOut : E.steps.isBack}`); }, { 'aria-label': `${name}: ${words}` })), el('label', { for: id, class: 'an-small' }, E.steps.why), why);
 		}));
 	}
 
+	// ---------- presets ----------
+	/** `gone` is the preset that was deleted last and can be brought back, with its place in the list. `said` is the answer to the last press, until something else is typed or pressed. */
+	let shown = '', said = '', gone: { p: Preset; at: number } | null = null;
+	const nameBox = el('input', { type: 'text', id: 'an-ed-pname', 'data-k': 'ed-pname', maxlength: NAME_MAX, autocomplete: 'off', oninput: () => { said = ''; paintSave(); }, onkeydown: (e: KeyboardEvent) => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); savePreset(); } } }) as HTMLInputElement;
+	const withBalance = el('input', { type: 'checkbox', 'data-k': 'ed-pwb', onchange: () => { said = ''; paintSave(); } }) as HTMLInputElement;
+	/** Something a preset would hold differs from the photo as shot. */
+	const worth = () => on() || (withBalance.checked && !!page.balance());
+	function paintSave() {
+		if (!built || !part<HTMLDetailsElement>('.an-ed-presets').open) return; const P = E.presets, name = tidy(nameBox.value), twin = name && readPresets()?.find((p) => sameName(p.name, name)), b = part('[data-k="ed-psave"]'), words = said || (!worth() ? P.nothing : twin ? P.twin(twin.name) : '');
+		part('.an-ed-pwb').hidden = !page.balance(); b.textContent = twin ? P.replace : P.save; idle('ed-psave', !worth() || !name); const note = part('.an-ed-pnote'); if (note.textContent !== words) note.textContent = words;
+	}
+	const answer = (words: string) => { said = words; paintPresets(); paintSave(); tell(words); };
+	function savePreset() {
+		keepLive(); const P = E.presets, name = tidy(nameBox.value); if (!worth()) { answer(P.nothing); return; } if (!name) { answer(P.noName); nameBox.focus({ preventScroll: true }); return; }
+		const { temperature: _t, tint: _n, ...set } = live, b = page.balance(); if (!keepPreset({ name, set, ...(withBalance.checked && b && { balance: { ...b } }) })) { answer(P.failed); return; }
+		if (gone && sameName(gone.p.name, name)) gone = null; nameBox.value = ''; answer(P.saved(name));
+	}
+	/** All settings of the preset go on the photo as one step, which can be undone. A preset without a white balance leaves the one of the photo alone. */
+	function usePreset(p: Preset) { keepLive(); stop(); if (p.balance !== undefined) page.setBalance(p.balance); said = p.balance !== undefined ? E.presets.usedBalance(p.name) : E.presets.used(p.name); go(add(steps, p.set, { copied: p.name }), said); }
+	function removePreset(p: Preset, at: number) { if (!dropPreset(p.name)) { answer(E.presets.failed); return; } gone = { p, at }; answer(E.presets.removed(p.name)); part('[data-k="ed-pback"]').focus({ preventScroll: true }); }
+	/** This photo with a preset, small. Without the crop, as the photo above shows it. */
+	function sample(p: Preset) {
+		const { from } = copyOf(THUMB), c = canvas(from.width, from.height), im = new ImageData(from.data.slice(), from.width), l = together({ ...plain(), ...p.set }, p.balance === undefined ? page.balance() : p.balance)!;
+		adjust({ w: im.width, h: im.height, d: im.data }, { ...l, sharpness: 0, noise: 0 }, placeOf(im.width / photo!.w), surroundings(measured!, l)); c.getContext('2d')!.putImageData(im, 0, 0); return c;
+	}
+	function paintPresets() {
+		if (!built || !photo || !box.open || !part<HTMLDetailsElement>('.an-ed-presets').open) return; paintSave();
+		const P = E.presets, list = readPresets() ?? [], like = JSON.stringify([list, gone, page.balance(), kept]); if (like === shown) return; shown = like;
+		fill('.an-ed-plist', gone && el('div', { class: 'an-chips' }, chip('ed-pback', P.back(gone.p.name), () => { const { p, at } = gone!; if (!keepPreset(p, at)) { answer(P.failed); return; } gone = null; answer(P.returned(p.name)); part(`[data-k="ed-p${at}"]`)?.focus({ preventScroll: true }); })),
+			!!list.length && el('div', { class: 'an-ed-pcards', role: 'group', 'aria-label': P.list }, ...list.map((p, i) => el('div', { class: 'an-ed-preset' }, el('button', { type: 'button', class: 'an-card', 'data-k': `ed-p${i}`, 'aria-label': `${P.use(p.name)}${p.balance ? `, ${P.has}` : ''}`, onclick: () => usePreset(p) }, el('span', { class: 'an-frame' }, sample(p)), el('b', {}, p.name), p.balance && el('span', {}, P.has)), chip(`ed-px${i}`, P.remove, () => removePreset(p, i), { 'aria-label': P.removeOf(p.name) })))),
+			!!list.length && small(P.small));
+	}
+
 	// ---------- other photos ----------
+	const matching = matchPart(E, lang, { el, slider, tell }, {
+		...page.list, others: () => page.others(), modelKey: () => JSON.stringify([photo?.name, live, page.balance()]),
+		model: async () => ({ singles: await singlePixels(photo!.blob, SMALL), look: all() }),
+	});
 	const ticked = new Set<number>(); let listed = '', copied = '';
 	/** The photos that can get these settings. None is ticked until the visitor ticks it. */
 	function paintCopy() {
@@ -235,16 +277,16 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 	}
 	function give() {
 		keepLive(); if (!on()) { tell(E.copy.nothing); return; } if (!ticked.size) { tell(E.copy.none); return; }
-		const { temperature: _t, tint: _n, ...set } = live, keys = [...ticked]; ticked.clear(); copied = E.copy.done(keys.length); page.copy(keys, set); paintCopy(); tell(copied);
+		const { temperature: _t, tint: _n, ...set } = live, keys = [...ticked]; ticked.clear(); copied = E.copy.done(keys.length); page.copy(keys, set); paintCopy(); matching.reset(); matching.paint(); tell(copied);
 	}
 
-	box.addEventListener('toggle', () => { if (!photo) return; if (box.open) { count(); drawn = listed = ''; paint(); } else { stop(); show(); } page.opened(box.open); });
+	box.addEventListener('toggle', () => { if (!photo) return; if (box.open) { count(); drawn = listed = shown = ''; paint(); } else { stop(); show(); } page.opened(box.open); });
 
 	return {
 		/** Another photo is on the page. `rgb` is the copy the analyser measures, `mine` says that it is the visitor's own and can be saved, and `kept1` is the list of steps this photo has. `start` works out its picture as soon as the white balance knows the photo too. */
 		open(p: Opened, rgb: Rgb, mine: boolean, kept1?: History | null) {
 			cancelAnimationFrame(frame); clearTimeout(timer); clearTimeout(later); free(); job++; asked++; frame = 0; reading = wanted = false; photo = p; measured = rgb; own = mine; steps = kept1 ?? begin(); live = lookOf(stepsOf(steps)); kept = { turn: 0, rect: [0, 0, 1, 1] };
-			before = asks = lost = false; was = on(); singles = facts = picture = tone = spot = piece = near = null; exact = true; nearOf = drawn = listed = copied = ''; ticked.clear();
+			before = asks = lost = false; was = on(); singles = facts = picture = tone = spot = piece = near = null; exact = true; nearOf = drawn = listed = copied = shown = said = ''; ticked.clear(); withBalance.checked = false; matching.reset();
 		},
 		start() { redraw(0); paint(); },
 		state: () => { keepLive(); return steps; },
@@ -253,19 +295,22 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 		/** The changed photo. While `before` is true, the page shows the photo as shot in its place. */
 		picture: () => picture!, plainEdges, before: () => before, exact: () => exact, tone: () => tone,
 		/** The white balance may have changed: then “Before” ends, as with a slider of this part, and the picture is worked out again. */
-		balanced(wait: number) { const k = JSON.stringify(page.balance()); if (!photo || k === balanceOf) return; balanceOf = k; before = false; if (built) paintBar(); if (on()) redraw(wait); if (built && box.open) { paintFacts(); paintWindow(); } },
+		balanced(wait: number) {
+			const k = JSON.stringify(page.balance()); if (!photo) return; if (k === balanceOf) { if (built && !wait) { paintPresets(); matching.paint(); } return; }       // it has come to rest: the small pictures waited for that
+			balanceOf = k; before = false; if (built) paintBar(); if (on()) redraw(wait); if (built && !wait) { paintPresets(); matching.paint(); } if (built && box.open) { paintFacts(); paintWindow(); }
+		},
 		/** The turn and the crop, which the vignette follows. Called with every redraw of the page. */
 		frame(turn: number, rect: Box) { const to = { turn, rect: [...rect] as Box }, other = !same(to, kept); kept = to; if (other && live.vignette) { redraw(REST); if (built && box.open) paintWindow(); } want(); },
 		asks: () => asks, press, stop, justRead: () => !asks && performance.now() - pressedAt < DOUBLE,
 		/** The piece of the photo that the window shows, in shares of the photo as shot, while the window can be seen. */
 		mark: (): Box | null => { if (!built || !box.open || !seen || !spot || !photo) return null; const { x, y, w, h } = frameNow(); return [x / photo.w, y / photo.h, (x + w) / photo.w, (y + h) / photo.h]; },
 		/** The list of photos has changed. */
-		listed: () => { if (box.open) paintCopy(); },
+		listed: () => { if (box.open && built) { paintCopy(); matching.paint(); } },
 		/** Back to the photo as shot. The steps can be brought back with Undo. */
 		drop() { keepLive(); if (stepsOf(steps).length) { steps = clear(steps); live = plain(); redraw(0); } before = false; paint(); },
 	};
 }
 /** The list of steps of a photo that is not open, after the settings of another one were copied to it. */
-export const withCopied = (h: History | null, set: Change) => add(h ?? begin(), set, { copied: true });
+export const withCopied = (h: History | null, set: Change, copied: Origin = true) => add(h ?? begin(), set, { copied });
 /** The settings a list of steps comes to. Null when that is the photo as shot. */
 export const settingsOf = (h: History | null): Look | null => { const l = lookOf(stepsOf(h ?? begin())); return isPlain(l) ? null : l; };

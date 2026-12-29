@@ -3,9 +3,12 @@ import { toneOf } from '../core.ts';
 import type { Rgb } from '../maps.ts';
 import { adjust, surroundings, type Around, type Look, type Place } from './adjust.ts';
 import { whole, withoutAlpha } from './facts.ts';
+import { matchesOf, type Reading } from './match.ts';
 
 type Pixels = Uint8ClampedArray<ArrayBuffer>;
 export const EDIT_WORK = {
+	/** The settings that bring a photo closer to the model, in the four ways of match.ts. */
+	match: (singles: Rgb, base: Look, model: Reading) => matchesOf(singles, base, model),
 	/** What the definition has to know about the whole photo. `small` is the copy the analyser measures. */
 	around: (small: Rgb, look: Look) => surroundings(small, look),
 	/** One strip of a full-size copy, with its margin. */

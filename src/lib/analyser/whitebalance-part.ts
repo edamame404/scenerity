@@ -199,6 +199,8 @@ export function balancePart(box: HTMLDetailsElement, lang: Lang, { el, fill, sli
 		justRead: () => !asks && performance.now() - readAt < DOUBLE,
 		/** The places to mark on the photo while this part is open. `new1` is the place the sliders stand on, or the last one without a measurement. */
 		marks: () => ({ places: box.open ? now.places : [], new1: !asks ? null : keys.open ? at : tried }),
+		/** Settings that come from a preset. They get the card of the sliders, unless a version of the list has the same numbers. */
+		put(s: BalanceSettings) { quit(); const twin = versions(false).find((x) => same(x.settings, s)); now.settings = twin ? twin.settings : s; if (!twin) now.hand = s; now.touched = true; redo(0); paint(); },
 		/** Back to the photo as shot. The pressed places, the measurements and the cards stay. */
 		drop() { if (now.settings) { now.settings = null; now.touched = false; redo(0); paint(); } },
 	};

@@ -1,5 +1,5 @@
 // Image maps on typed arrays, no DOM: the small part of OpenCV and NumPy that the photo analyser needs.
-export interface Rgb { w: number; h: number; d: Uint8Array | Uint8ClampedArray }   // 3 bytes a pixel
+export interface Rgb { w: number; h: number; d: Uint8Array | Uint8ClampedArray; see?: Uint8Array }   // 3 bytes a pixel; `see` is 0 where the photo is fully clear, and is left out when nothing is
 export interface Lab { L: Float32Array; a: Float32Array; b: Float32Array }
 
 export const clip = (v: number, lo = 0, hi = 1) => (v < lo ? lo : v > hi ? hi : v);

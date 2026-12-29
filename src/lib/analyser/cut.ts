@@ -45,6 +45,12 @@ async function averaged(bmp: ImageBitmap, passed = () => false): Promise<Rgb> {
 	return small.done();
 }
 
+/** Pixels without their opacity: what is half clear is laid on white, and what is fully clear is marked. */
+function opaque({ width: w, height: h, data }: ImageData): Rgb {
+	const d = new Uint8ClampedArray(w * h * 3); let see: Uint8Array | undefined;
+	for (let i = 0, j = 0; j < d.length; i += 4, j += 3) { const a = data[i + 3] / 255, rest = 255 * (1 - a); d[j] = data[i] * a + rest; d[j + 1] = data[i + 1] * a + rest; d[j + 2] = data[i + 2] * a + rest; if (!a) (see ??= new Uint8Array(w * h).fill(1))[i >> 2] = 0; }
+	return { w, h, d, ...(see && { see }) };
+}
 /** Single pixels of the file at full size, picked on an even grid whose long side is `longest`. Nothing is averaged, so a share counted on them is close to the share in the file. It waits its turn like a photo that is opened.
  *  The pixels of the last photo are kept, because two parts of the page count on them. */
 export function singlePixels(blob: Blob, longest: number): Promise<Rgb> {
@@ -52,13 +58,24 @@ export function singlePixels(blob: Blob, longest: number): Promise<Rgb> {
 	const got = inTurn(async () => {
 		const bmp = await createImageBitmap(blob), k = Math.min(1, longest / Math.max(bmp.width, bmp.height)), c = canvas(bmp.width * k, bmp.height * k);
 		try {
-			const g = pen(c, true), { width: w, height: h } = c, d = new Uint8ClampedArray(w * h * 3); g.imageSmoothingEnabled = false; g.fillStyle = '#fff'; g.fillRect(0, 0, w, h); g.drawImage(bmp, 0, 0, w, h);
-			const px = g.getImageData(0, 0, w, h).data; for (let i = 0, j = 0; j < d.length; i += 4, j += 3) { d[j] = px[i]; d[j + 1] = px[i + 1]; d[j + 2] = px[i + 2]; } return { w, h, d };
+			const g = pen(c, true), { width: w, height: h } = c, px = (g.imageSmoothingEnabled = false, g.drawImage(bmp, 0, 0, w, h), g.getImageData(0, 0, w, h));
+			return opaque(px);
 		} finally { bmp.close(); c.width = 0; }
 	}), mine = counted = { blob, longest, got };
 	got.catch(() => { if (counted === mine) counted = null; }); return got;
 }
 let counted: { blob: Blob; longest: number; got: Promise<Rgb> } | null = null;
+/** A photo of the list in small, from one reading of its file: single pixels to measure and count on, and a picture to look at. Kept for as long as the file is, because the visitor may come back to it. */
+export interface Glance { w: number; h: number; singles: Rgb; art: ImageData }
+const glances = new WeakMap<Blob, Promise<Glance>>();
+export function glance(blob: Blob): Promise<Glance> {
+	let g = glances.get(blob); if (g) return g;
+	g = inTurn(async () => {
+		const bmp = await createImageBitmap(blob), { width: w, height: h } = bmp, small = (long: number, smooth: boolean) => { const k = Math.min(1, long / Math.max(w, h)), c = canvas(w * k, h * k), p = pen(c, true); p.imageSmoothingEnabled = smooth; p.drawImage(bmp, 0, 0, c.width, c.height); const im = p.getImageData(0, 0, c.width, c.height); c.width = 0; return im; };
+		try { return { w, h, singles: opaque(small(320, false)), art: small(220, true) }; } finally { bmp.close(); }
+	});
+	glances.set(blob, g); g.catch(() => glances.delete(blob)); return g;
+}
 /** Work that needs a whole photo in memory goes one after another. */
 function inTurn<T>(run: () => Promise<T>): Promise<T> { const mine = busy.then(run); busy = mine.catch(() => {}); return mine; }
 /** A piece of the original, pixel for pixel: `x` and `y` are its corner in the photo as it stands upright. The whole photo is read and cut on a canvas, because `createImageBitmap(blob, x, y, w, h)` cuts in the wrong place when the file is stored turned (EXIF orientation 6 or 8). */

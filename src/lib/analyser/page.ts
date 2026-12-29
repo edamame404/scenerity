@@ -5,9 +5,11 @@ import { langOf, type Lang } from '../../i18n';
 import type { AnswerMore, AskMore, Extra, Pressed, Readings } from './closer.ts';
 import { aboutCrop, advise, keptAfterTurn, roomOf, together, type Advice, type Box, type Result, type Spot, type Subject } from './core.ts';
 import { alike, effect, entriesFor, guides, hitsOf, METHODS, onLines, placesOf, SHAPES, startOf, tighter, type Crop, type Entry, type Method, type On, type SpotId, type Target } from './crops.ts';
-import { canvas, draw, frameOf, fromFrame, open, pixelsOf, preview, save, toFrame, type Opened } from './cut.ts';
+import { canvas, draw, frameOf, fromFrame, glance, open, pixelsOf, preview, save, toFrame, type Opened } from './cut.ts';
 import type { Look } from './edit/adjust.ts';
 import { editPart, settingsOf, withCopied, type History } from './edit/part.ts';
+import { stepsOf, withReasons } from './edit/steps.ts';
+import { lookWith } from './edit/match-part.ts';
 import { readExif, type Exif } from './exif.ts';
 import { freeCrop, type Saved } from './freecrop/layer.ts';
 import { chosen, dropped, folderOf, photosOf, type Found } from './files.ts';
@@ -764,7 +766,7 @@ function paintPick() {
 	fill('.an-pick', ...kids);
 }
 /** The end of a saved copy's name: its method and shape, and what else was changed. */
-const tagOf = () => [!now.mine && cropper.rect() && cropper.tag(), now.mine && `${now.mine.methods.join('-')}-${shape.replace(':', 'x')}`, turn && 'rotated', wb.words.fileTag(wb.settings())].filter(Boolean).join('-'), tagged = (tag: string, l: Look | null) => [tag, l && ed.words.page.fileTag].filter(Boolean).join('-');
+const tagOf = (balance = true) => [!now.mine && cropper.rect() && cropper.tag(), now.mine && `${now.mine.methods.join('-')}-${shape.replace(':', 'x')}`, turn && 'rotated', balance && wb.words.fileTag(wb.settings())].filter(Boolean).join('-'), tagged = (tag: string, l: Look | null) => [tag, l && ed.words.page.fileTag].filter(Boolean).join('-');
 async function keep() {
 	if (!photo || saving || stale) return;
 	catchUp(); const r = rect(), p = photo, was = key(), s = here, cut = copy(s?.cut ?? null); saving = true; paintBar(); let words = C.saveFailed;
@@ -841,17 +843,30 @@ const wb = balancePart($<HTMLDetailsElement>('.an-wb'), lang, { el, fill, slider
 // ---------- light and colour ----------
 /** The second part that changes the colours. It asks the white balance for its settings and puts both into one calculation. */
 const ed = editPart($<HTMLDetailsElement>('.an-ed'), lang, { el, fill, slider, tell }, {
-	draw: redrawn, changed: renewed, swap: () => wb.again(), balance: () => wb.settings(),
+	draw: redrawn, changed: renewed, swap: () => wb.again(), balance: () => wb.settings(), setBalance: (s) => wb.put(s),
 	asks() { held = drag = null; if (ed.asks()) { wb.stop(); cropper.done(); seeking = cornering = null; steady(paint); show('.an-photo'); } else steady(paint); },
 	opened(open) { bare = open || partOpen('wb'); if (photo && res && now) steady(() => { paintPhoto(); paintBar(); paintKeys(); }); },
 	centre() { if (!photo || !res || !first || !now) return null; const b = now.subject?.box; return b ? fromFrame([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], photo.w, photo.h, turn) : [0.5, 0.5]; },
 	others: () => (here && many() ? shots.filter((s) => s !== here && !s.bad).map((s) => ({ key: s.key, name: s.name, has: !!settingsOf(s.light) })) : []),
 	copy(keys1, set) {
 		for (const s of shots) if (s !== here && keys1.includes(s.key)) {
-			s.light = withCopied(s.light, set); const look = settingsOf(s.light); s.cut = s.cut || look ? { ...(s.cut ?? { turn: 0, rect: [0, 0, 1, 1], balance: null, tag: '', words: '' }), look } : null;
-			s.shown = ''; peeper.unobserve(s.row); peeper.observe(s.row);       // its small picture is made again when its row is in view
+			s.light = withCopied(s.light, set); dress(s);
 		}
 		markRows(); paintGet();
+	},
+	list: {
+		glance: (key1) => glance(shots.find((s) => s.key === key1)!.file), lookOf: (key1) => { const s = shots.find((x) => x.key === key1); return lookWith(s ? settingsOf(s.light) : null, s ? balanceOf(s) : null); }, keptOf: (key1) => { const c = shots.find((x) => x.key === key1)?.cut; return c ? { turn: c.turn, rect: c.rect } : undefined; },
+		match(list1) {
+			const before = new Map<Shot, Before>(); for (const { key: k, set, balance } of list1) { const s = shots.find((x) => x.key === k); if (!s || s === here) continue; const was = { light: s.light, choice: s.choice?.balance, balance: s.balance }; s.light = withCopied(s.light, set, { model: here!.name }); if (coloursKey(balanceOf(s), null) !== coloursKey(balance, null)) setBalance(s, { ...(s.choice?.balance ?? s.balance ?? { places: [], whole: null }), settings: balance, hand: balance, touched: true }); before.set(s, { ...was, now: stamp(s) }); dress(s); }
+			lastMatch = { model: here!, before }; markRows(); paintGet();
+		},
+		matched: () => !!lastMatch && lastMatch.model === here,
+		unmatch() {
+			let back = 0, kept = 0; for (const [s, was] of lastMatch?.before ?? []) { if (!shots.includes(s)) continue; if (stamp(s) !== was.now) { kept++; continue; } s.light = was.light && s.light ? withReasons(was.light, s.light) : was.light;
+				if (s.choice) { const { places, whole } = s.choice.balance; s.choice = { ...s.choice, balance: { ...(was.choice ?? was.balance ?? { settings: null, hand: null, touched: false }), places, whole } }; } else s.balance = was.balance;       // reasons, and grey places that were measured since, stay
+				dress(s); back++; }
+			lastMatch = null; markRows(); paintGet(); return { back, kept };
+		},
 	},
 });
 
@@ -1044,14 +1059,25 @@ function extraLines(u: number): Node[] {
 }
 
 // ---------- several photos ----------
+/** What a photo had before the last matching, and what it got (`now`), to tell whether it was changed since. */
+interface Before { light: History | null; choice?: Balance; balance: Balance | null; now: string }
+let lastMatch: { model: Shot; before: Map<Shot, Before> } | null = null;
+/** The white balance of a photo of the list that is not open. */
+const balanceOf = (s: Shot): BalanceSettings => (s.choice?.balance ?? s.balance)?.settings ?? null, stamp = (s: Shot) => JSON.stringify([coloursKey(balanceOf(s), null), coloursKey((s.choice?.balance ?? s.balance)?.hand ?? null, null), s.light && stepsOf(s.light).map(({ id, on, set }) => [id, on, set])]);
+function setBalance(s: Shot, b: Balance) { if (s.choice) s.choice = { ...s.choice, balance: b }; else s.balance = b; }
+/** What a saved copy of a photo that is not open would be, after another one gave it light and colour. Its small picture is made again when its row is in view. */
+function dress(s: Shot) {
+	const look = settingsOf(s.light), balance = balanceOf(s), c = s.cut; s.cut = look || balance || c?.words ? { ...(c ?? { turn: 0, rect: [0, 0, 1, 1], tag: '', words: '' }), look, balance } : null;
+	s.shown = ''; peeper.unobserve(s.row); peeper.observe(s.row);
+}
 /** What the visitor chose for one photo. It is put away when they go to another one and comes back with it. */
 type Choice = { turn: number; pieces: Piece[]; aim: Aim; mark: XY | null; faces: 'left' | 'right' | null; shape: string; on: On; size: number; pick: Pick1 | null; balance: Balance; tones: ToneState; hand: Saved | null; meet: VanishSaved | null };
-/** What a saved copy of a photo would be right now; without a crop, a turn, another white balance or other light and colour there is none. `tag` and `words` leave light and colour out, because those can also be copied here from another photo. */
+/** What a saved copy of a photo would be right now; without a crop, a turn, another white balance or other light and colour there is none. `tag` and `words` leave the white balance, light and colour out, because those can also come from another photo. */
 interface Cut { turn: number; rect: Box; balance: BalanceSettings; look: Look | null; tag: string; words: string }
 /** One photo of the list. Only the file, a small picture and the choices are kept; the photo itself is opened when the visitor goes to it. `got` is the copy that was downloaded last. `light` holds the steps of Light and colour, which a photo can get from another one before it was ever opened. */
-interface Shot { key: number; file: File; name: string; path: string; w: number; h: number; known: Known; mask: Uint8Array | null; first: Result | null; choice: Choice | null; light: History | null; cut: Cut | null; got: string; was: string; bad: string; art: HTMLCanvasElement; row: HTMLElement; shown: string }
+interface Shot { key: number; file: File; name: string; path: string; w: number; h: number; known: Known; mask: Uint8Array | null; first: Result | null; choice: Choice | null; light: History | null; /** The white balance a photo got from the matching before it was ever opened. After that it is in `choice`. */ balance: Balance | null; cut: Cut | null; got: string; was: string; bad: string; art: HTMLCanvasElement; row: HTMLElement; shown: string }
 let shots: Shot[] = [], here: Shot | null = null, going: Shot | null = null, also = false, packing = '', halt = false, told = '', toldBad = 0;       // `toldBad`: the line under the list says why a photo did not open, and stays there for this many photos that do
-const L = C.list, many = () => shots.length > 1, copy = (c: Cut | null) => (c ? `${c.turn}|${c.rect.map((v) => v.toFixed(4))}|${coloursKey(c.balance, c.look)}` : ''), didOf = (s: Shot) => [s.cut?.words, s.cut?.look && ed.words.page.row].filter(Boolean).join(', ');
+const L = C.list, many = () => shots.length > 1, copy = (c: Cut | null) => (c ? `${c.turn}|${c.rect.map((v) => v.toFixed(4))}|${coloursKey(c.balance, c.look)}` : ''), didOf = (s: Shot) => [s.cut?.words, s.cut && wb.words.row(s.cut.balance), s.cut?.look && ed.words.page.row].filter(Boolean).join(', ');
 
 const leftOut = new Set<string>();       // the other files that came along, counted once each
 function putAway() {
@@ -1070,7 +1096,7 @@ async function addShots(found: Found[]) {
 	for (const { file, path } of photos) {
 		const old = shots.find((s) => (s.path === path || (s.name === file.name && (!folderOf(s.path) || !folderOf(path)))) && s.file.size === file.size && s.file.lastModified === file.lastModified);
 		if (old) { fresh.push(old); continue; }
-		const s = { key: ++keys, file, name: file.name, path, w: 0, h: 0, known: {}, mask: null, first: null, choice: null, light: null, cut: null, got: '', was: '', bad: '', art: canvas(1, 1), shown: '' } as unknown as Shot;
+		const s = { key: ++keys, file, name: file.name, path, w: 0, h: 0, known: {}, mask: null, first: null, choice: null, light: null, balance: null, cut: null, got: '', was: '', bad: '', art: canvas(1, 1), shown: '' } as unknown as Shot;
 		s.row = el('li', {}, el('button', { type: 'button', class: 'an-film', onclick: () => { trying++; void goTo(s); } }, el('span', { class: 'an-art' }, s.art), el('b', { title: path }, el('span', {}, s.name.slice(0, -10)), s.name.slice(-10)), el('span', { class: 'an-did' }))); shots.push(s); fresh.push(s);
 	}
 	for (const o of others) leftOut.add(o); paintList();
@@ -1120,7 +1146,7 @@ function markRows() {
 /** After every change: what a copy of the open photo would be now, and its small picture. */
 function noteCut(rough = false) {
 	if (!here || !first || (stale && !rough)) return;       // a turned photo is noted once it is measured
-	const c = now.crops[0], s = here, balance = wb.settings(), look = ed.settings(); s.cut = c || turn || recoloured() ? { turn, rect: rect(), balance, look, tag: tagOf(), words: [c && (now.mine ? `${names(now.mine.methods)}, ${titled(shape)}` : cropper.words.title), turn && L.turned, wb.words.row(balance)].filter(Boolean).join(', ') } : null;
+	const c = now.crops[0], s = here, balance = wb.settings(), look = ed.settings(); s.cut = c || turn || recoloured() ? { turn, rect: rect(), balance, look, tag: tagOf(false), words: [c && (now.mine ? `${names(now.mine.methods)}, ${titled(shape)}` : cropper.words.title), turn && L.turned].filter(Boolean).join(', ') } : null;
 	if (!many()) return;
 	const k = `${copy(s.cut)}|${s.key}|${exactNow()}`; if (s.shown !== k) { s.shown = k; const r = rect(); if (look?.vignette) { const c1 = canvas((r[2] - r[0]) * small!.width, (r[3] - r[1]) * small!.height); draw(c1, ed.picture(), photo!.w, photo!.h, turn, r); film(s, c1, 0, 0, c1.width, c1.height); } else film(s, small!, r[0] * small!.width, r[1] * small!.height, (r[2] - r[0]) * small!.width, (r[3] - r[1]) * small!.height); }
 	markRows(); paintGet();
@@ -1168,7 +1194,7 @@ async function getAll() {
 	for (const [i, { s, cut }] of list.entries()) {
 		if (halt) break; packing = L.saving(i + 1, list.length); paintGet();
 		try {
-			const f = cut ? await save({ blob: s.file, name: s.name }, cut.turn, cut.rect, tagged(cut.tag, cut.look), cut.balance, cut.look) : { blob: s.file as Blob, name: s.name, smaller: false };
+			const f = cut ? await save({ blob: s.file, name: s.name }, cut.turn, cut.rect, tagged([cut.tag, wb.words.fileTag(cut.balance)].filter(Boolean).join('-'), cut.look), cut.balance, cut.look) : { blob: s.file as Blob, name: s.name, smaller: false };
 			if (halt) break;
 			if (zips.at(-1)!.count && zips.at(-1)!.size + f.blob.size > HALF) zips.push(new Zip());
 			await zips.at(-1)!.add(folderOf(s.path) + f.name, f.blob); if (f.smaller) less.push(s.name); done.push([s, copy(cut)]);
@@ -1244,7 +1270,7 @@ async function take(blob: Blob, name: string, own: boolean, turn0 = ++opening, s
 			if (me < taken) return true;
 		}
 		// from here on the page belongs to the new photo; until now an earlier one stayed usable. It gives way to a photo chosen after it only when that one has opened
-		taken = me; liveCam.close(blob); clearTimeout(timer); if (last()) loading = false; cropper.done(); putAway(); cropper.put({ w: next.w, h: next.h, turn: 0 }, null); here = shot; { const w = wished.get(blob); if (w) layWished(w); } if (shot) { shot.w = next.w; shot.h = next.h; shot.bad = ''; } if (toldBad && !--toldBad) { told = ''; paintGet(); } photo = next; known = shot?.known ?? {}; raw = { ...next.rgb, d: next.rgb.d.slice() }; maskNow = null; seeking = null; askExtras(); exif = data; mine = own; res = first = null; stale = false; turn = 0; pieces = []; held = null; gone = null; pick = null; only = false; note = null; tell(''); mark = null; faces = null; aim = 'subject'; size = 1; drag = null; cornering = null; pairOf = ''; vanish.put(null); ed.open(next, raw, own, shot?.light); wb.open(next, raw, own, shot?.choice?.balance); ed.start(); tones.open({ rgb: raw, w: next.w, h: next.h }, shot?.choice?.tones); shrinkIt();
+		taken = me; liveCam.close(blob); clearTimeout(timer); if (last()) loading = false; cropper.done(); putAway(); cropper.put({ w: next.w, h: next.h, turn: 0 }, null); here = shot; { const w = wished.get(blob); if (w) layWished(w); } if (shot) { shot.w = next.w; shot.h = next.h; shot.bad = ''; } if (toldBad && !--toldBad) { told = ''; paintGet(); } photo = next; known = shot?.known ?? {}; raw = { ...next.rgb, d: next.rgb.d.slice() }; maskNow = null; seeking = null; askExtras(); exif = data; mine = own; res = first = null; stale = false; turn = 0; pieces = []; held = null; gone = null; pick = null; only = false; note = null; tell(''); mark = null; faces = null; aim = 'subject'; size = 1; drag = null; cornering = null; pairOf = ''; vanish.put(null); ed.open(next, raw, own, shot?.light); wb.open(next, raw, own, shot?.choice?.balance ?? shot?.balance ?? undefined); ed.start(); tones.open({ rgb: raw, w: next.w, h: next.h }, shot?.choice?.tones); shrinkIt();
 		if (many() && !$('.an-work').hidden) wait(); else $('.an-work').hidden = true;
 		root.classList.add('an-on'); $('.an-before').hidden = true;       // what a visitor needs to know before the first photo makes way for the photo
 		$('.an-work').classList.toggle('frame', !own);       // the site blocks the right-click menu on its own photos

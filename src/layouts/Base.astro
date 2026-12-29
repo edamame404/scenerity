@@ -56,7 +56,11 @@ const others = LANGS.filter((l) => l !== 'en');
 		</script>
 		<link rel="preload" href={incUrl} as="font" type="font/woff2" crossorigin />
 		<link rel="preload" href={lekUrl} as="font" type="font/woff2" crossorigin />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<!-- the icon: "Left open", the same as the photo editor's; every file comes from scripts/icons.py, ?v= makes browsers drop the icon they kept -->
+		<link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=3" />
+		<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?v=3" />
+		<link rel="apple-touch-icon" href="/icon-180.png" />
+		<link rel="manifest" href="/site.webmanifest" />
 		<!-- the page behind a link starts loading while the visitor hovers or begins to press it (browsers without this skip it) -->
 		<script type="speculationrules" is:inline set:html={JSON.stringify({ prefetch: [{ where: { href_matches: '/*' }, eagerness: 'moderate' }] })}></script>
 		<title>{full}</title>
