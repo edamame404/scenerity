@@ -1,6 +1,7 @@
 // The part of the page called White balance. The visitor points at something grey, has the whole photo measured or moves two sliders, sees what each version looks like and what it costs, and chooses.
 // The rule of the app holds here too: the photo as opened comes first, every list keeps one order, and no version is marked before the visitor chooses one.
 // page.ts asks this part for the picture to draw, the settings to save with and the numbers of the chosen balance. Nothing is worked out before the visitor presses something here.
+import { tipBox } from './tip.ts';
 import type { Lang } from '../../i18n';
 import type { Tone } from './core.ts';
 import { canvas, singlePixels, type Opened } from './cut.ts';
@@ -40,7 +41,7 @@ const signed = (v: number) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v), 
 const same = (a: BalanceSettings, b: BalanceSettings) => Math.round(a?.temperature ?? 0) === Math.round(b?.temperature ?? 0) && Math.round(a?.tint ?? 0) === Math.round(b?.tint ?? 0);
 
 export function balancePart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider, tell }: Tools, page: Page) {
-	const W = TEXTS[lang === 'uk' ? 'uk' : 'en'], C = chooserText(lang), B = C.balance, small = (words: string) => el('p', { class: 'an-small' }, words), part = <E extends HTMLElement>(s: string) => box.querySelector<E>(s), title = part('summary')!;
+	const W = TEXTS[lang === 'uk' ? 'uk' : 'en'], C = chooserText(lang), B = C.balance, small = (words: string) => (words === W.press.about ? pressTip.box : words === W.automatic.about ? wholeTip.box : el('p', { class: 'an-small' }, words)), pressTip = tipBox([lang === 'uk' ? 'Натисніть цю кнопку, а потім на фото те, що насправді сіре або біле.' : 'Press this button, then something in the photo that is grey or white in real life.', W.press.about], lang), wholeTip = tipBox([lang === 'uk' ? 'Вимірює колір світла за всім фото.' : 'Measures the colour of the light from the whole photo.', W.automatic.about], lang), part = <E extends HTMLElement>(s: string) => box.querySelector<E>(s), title = part('summary')!;
 	let photo: Opened | null = null, measured: Rgb | null = null, own = true, now = nothing();
 	/** The place the next press on the photo is for: the first one, the second one, or none. `at` is where the two place sliders stand and `tried` the last place without a measurement. `why` says why it gave none, and `never` why no place of this photo gives one. */
 	let asks: 0 | 1 | 2 = 0, at: XY = [0.5, 0.5], tried: XY | null = null, why = '', never = '', readAt = -Infinity;

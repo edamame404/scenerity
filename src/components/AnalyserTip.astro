@@ -1,0 +1,6 @@
+---
+// A short explanation with the rest folded behind one word, for the analyser. page.ts builds the same for texts that change.
+interface Props { tip: [string, string]; more: string }
+const { tip, more } = Astro.props;
+---
+<div class="an-tip an-small"><p>{tip[0]}</p>{tip[1] && <details><summary>{more}</summary><p>{tip[1]}</p></details>}</div>

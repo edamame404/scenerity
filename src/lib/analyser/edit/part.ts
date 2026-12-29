@@ -2,6 +2,7 @@
 // The rule of the app holds here too: everything starts at 0, which is the photo as shot. The page suggests no value and marks none, and the photo as shot is one press away.
 // White balance is a part of its own (whitebalance-part.ts). Its result goes into the same calculation: while light or colour is changed, this part works out the picture from the photo as shot and both sets of settings.
 // page.ts asks this part for the picture to draw, the settings to save with and the second set of numbers. Nothing is worked out before the visitor opens the part or moves something.
+import { tipBox } from '../tip.ts';
 import type { Lang } from '../../../i18n';
 import type { Box, Tone } from '../core.ts';
 import { canvas, pieceOf, singlePixels, together, type Opened } from '../cut.ts';
@@ -183,7 +184,7 @@ export function editPart(box: HTMLDetailsElement, lang: Lang, { el, fill, slider
 		const F = E.facts, table = el('table', {}, el('thead', {}, el('tr', {}, ...[F.what, F.shot, F.now].map((t) => el('th', { scope: 'col' }, t)))), el('tbody', {}, ...(['white', 'black', 'paler', 'greys', 'jump'] as const).map((k) => el('tr', { 'data-row': k }, el('th', { scope: 'row' }, F[k]), el('td', {}), el('td', {})))));
 		part('.an-ed-host').append(
 			el('div', { class: 'an-ed-bar an-chips' }, chip('ed-undo', E.bar.undo, back), chip('ed-redo', E.bar.redo, forth), peek), el('div', { class: 'an-chips an-ed-all' }, chip('ed-clear', E.bar.clear, wipe)), el('p', { class: 'an-ed-line an-small' }), el('p', { class: 'an-small an-ed-site' }, E.page.site),
-			group('light'), group('colour'), el('h3', { class: 'an-ed-full' }, E.full.title), small(E.full.line), el('div', { class: 'an-ed-near' }, ...window1, group('detail'), group('finish')),
+			group('light'), group('colour'), el('h3', { class: 'an-ed-full' }, E.full.title), tipBox(E.full.line, lang).box, el('div', { class: 'an-ed-near' }, ...window1, group('detail'), group('finish')),
 			fold('an-ed-more', E.groups.more, el('div', { class: 'an-ed-ends', role: 'group', 'aria-label': `${E.controls.white.name}, ${E.controls.black.name}` }), el('div', { class: 'an-ed-bend', role: 'group', 'aria-label': E.controls.curve.name }, el('h4', {}, E.controls.curve.name), foot('curve'), makeCurve() as unknown as HTMLElement)),
 			fold('an-ed-costs', F.title, el('div', { class: 'an-ed-table' }, table), small(F.lost), small(F.bits)),
 			fold('an-ed-steps', E.steps.title, el('p', { class: 'an-small an-ed-none' }, E.steps.none), el('ol', {}), small(E.steps.order), small(E.steps.kept)),

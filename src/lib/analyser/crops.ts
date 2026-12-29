@@ -4,6 +4,7 @@
 // Every crop looks at all objects: the ones that count are kept whole and the ones to leave out stay outside, wherever the photo has room for that.
 // Methods and shapes stand in one fixed order for every photo: methods by their English name, shapes from narrow to wide.
 import type { Box } from './core.ts';
+import { areaOf, strips, within } from './corners.ts';
 
 export const METHODS = ['centre', 'diagonal', 'dynamic', 'even', 'fill', 'golden', 'spiral', 'quarters', 'rabatment', 'thirds'] as const;
 export type Method = (typeof METHODS)[number];
@@ -16,8 +17,10 @@ export const SHAPES: { id: string; r: number }[] = [
 
 /** Where something sits: a crossing of lines, or one line. `long` and `short` are the lines of dynamic symmetry. */
 export type SpotId = 'middle' | 'lt' | 'rt' | 'lb' | 'rb' | 'left' | 'right' | 'upper' | 'lower' | 'upright' | 'level' | 'even' | 'whole' | 'long' | 'short' | 'curve';
+/** The corners of an object that was marked by them. Its box can be far larger than the object itself. */
+export type Corners = [x: number, y: number][];
 /** One object that the crops keep whole. The centre may differ from the middle of its box. */
-export interface Part { tag: string; x: number; y: number; box: Box }
+export interface Part { tag: string; x: number; y: number; box: Box; corners?: Corners }
 /** One object on a line or a crossing of a crop. */
 export interface Hit { tag: string; spot: SpotId }
 /** One crop. `spot` names the place, so a choice can be found again; `x` and `y` are where the point sits in the crop, or which way round the figure is;
@@ -27,7 +30,9 @@ export interface Crop { method: Method; spot: string; rect: Box; kept: number; x
 export type NoCrop = 'square' | 'needsOutline' | 'noLevelLine' | 'noRoom';
 /** What the crops are built from. All `parts` stay whole and all of `out` stays outside wherever the photo has room for that.
  *  What is placed: with `each`, the objects themselves; without it one point (the subject's centre, the middle of all objects or a marked spot) or a long level line. */
-export interface Target { x: number; y: number; line: boolean; each: boolean; parts: Part[]; out: Box[] }
+export interface Target { x: number; y: number; line: boolean; each: boolean; parts: Part[]; out: Box[];
+	/** The corners of the places in `out` that were marked by them, under the same numbers. */
+	outCorners?: (Corners | undefined)[] }
 
 const PHI = 0.618034, POLE = 0.276393;       // the spiral's centre point sits 0.2764 from the nearest sides
 /** Lines closer than this are the same line to the eye and to the subject finder. */
@@ -129,8 +134,8 @@ const bare = (b: Box): Box => { const n = needOf(b); return [Math.max(b[0], n[0]
 /** What a crop does to the objects: `cut` go partly outside, `gone` completely, and `stays` are the places in `t.out` that are still in it. */
 export function effect(rect: Box, t: Target): { cut: string[]; gone: string[]; stays: number[] } {
 	const cut: string[] = [], gone: string[] = [];
-	for (const p of t.parts) if (!holds(rect, bare(p.box))) (area(over(rect, p.box)) > 0 ? cut : gone).push(p.tag);
-	return { cut, gone, stays: t.out.flatMap((b, i) => (area(over(rect, b)) > 0.2 * area(b) ? [i] : [])) };
+	for (const p of t.parts) if (!holds(rect, bare(p.box))) ((p.corners ? areaOf(within(p.corners, rect)) > 1e-6 : area(over(rect, p.box)) > 0) ? cut : gone).push(p.tag);
+	return { cut, gone, stays: t.out.flatMap((b, i) => { const c = t.outCorners?.[i]; return (c ? areaOf(within(c, rect)) > 0.2 * areaOf(c) : area(over(rect, b)) > 0.2 * area(b)) ? [i] : []; }) };
 }
 /** The largest parts of the photo without the places in `out` that still hold `need`. A place that cannot be left out is let in, and the page says so. */
 function rooms(out: Box[], need: Box | null): Box[] {
@@ -144,9 +149,12 @@ function rooms(out: Box[], need: Box | null): Box[] {
 			for (const q of [[r[0], r[1], x0, r[3]], [x1, r[1], r[2], r[3]], [r[0], r[1], r[2], y0], [r[0], y1, r[2], r[3]]] as Box[]) if (area(q) >= LEAST && q[2] > q[0] && q[3] > q[1] && (!need || holds(q, need, 1e-6))) next.push(q);
 		}
 		if (next.length) list = next.filter((a, i) => !next.some((c, j) => i !== j && holds(c, a, 1e-9) && (!holds(a, c, 1e-9) || j < i)));
+		if (list.length > MANY) list = list.sort((a, b) => area(b) - area(a)).slice(0, MANY);
 	}
 	return list;
 }
+/** A slanted place is left out strip by strip, which gives many free parts; the largest are enough. */
+const MANY = 24;
 
 // ---------- the places of a method ----------
 /** Every place a method offers for this photo and shape, in a fixed order. `ratio` is the crop's width : height. */
@@ -158,7 +166,7 @@ const memory = new WeakMap<Target, Map<string, Crop[] | NoCrop>>();
 const WHOLE: Box = [0, 0, 1, 1];
 
 function work(method: Method, W: number, H: number, ratio: number, t: Target): Crop[] | NoCrop {
-	const r = ratio || W / H, all = around(t.parts.map((p) => needOf(p.box))), free = rooms(t.out, all), some = t.out.length > 0;
+	const r = ratio || W / H, all = around(t.parts.map((p) => needOf(p.box))), free = rooms(t.out.flatMap((b, i) => { const c = t.outCorners?.[i]; return c ? strips(c) : [b]; }), all), some = t.out.length > 0;
 	/** The conditions a crop is looked for under, one step looser each time: whole objects come first, then the places to leave out. The first step that gives a crop is used. */
 	const steps = (own: Box | null): [Box[], Box | null][] => [[free, all], ...(some ? [[[WHOLE], all]] as [Box[], Box | null][] : []), ...(own ? [[free, own], [[WHOLE], own]] as [Box[], Box | null][] : []), [free, null], [[WHOLE], null]];
 	const bigger = (a: Box | null, b: Box | null) => (!a || (b && area(b) > area(a) + 1e-9) ? b : a);

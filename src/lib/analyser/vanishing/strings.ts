@@ -29,7 +29,7 @@ const en = {
 	thing: 'the place where lines meet',
 	target: 'The place where lines meet', targetOut: 'The place where lines meet, outside the photo or at its very edge',
 	// `list` is the name of the list of things a crop can place
-	targetHow: (list: string) => `A crop can use this place too. To try it, choose "The place where lines meet" under "${list}". Each method then puts this place on its own lines, in the same way as the subject or a point you mark.`,
+	targetHow: (list: string) => `A crop can use this place too. To try it, choose “The place where lines meet” in the tab Crops, under “Build the crops another way”, “${list}”. Each method then puts this place on its own lines, in the same way as the subject or a point you mark.`,
 	targetNot: 'A crop can use this place only while it lies inside the photo and not at its very edge.',
 	picture: (on: boolean): string => (on ? 'The photo with the place where lines meet' : 'The photo'),
 };
@@ -53,7 +53,7 @@ const uk: typeof en = {
 	gridHow: 'Похилі лінії сітки йдуть у напрямку цього місця. Рамки показують обрис фото через рівні кроки в далечінь, тому ближче до місця вони менші й стоять щільніше. Навколо самого місця сітки немає, щоб там було видно фото.',
 	thing: 'точка сходу',
 	target: 'Місце, де сходяться лінії', targetOut: 'Місце, де сходяться лінії: за межами фото або на самому його краю',
-	targetHow: (list) => `Це місце можна розмістити і в кадрі. Щоб спробувати, оберіть «Місце, де сходяться лінії» у групі «${list}». Тоді кожен метод ставитиме це місце на свої лінії так само, як об’єкт або позначену вами точку.`,
+	targetHow: (list) => `Це місце можна розмістити і в кадрі. Щоб спробувати, оберіть «Місце, де сходяться лінії» у вкладці «Обрізання», у розділі «Побудувати варіанти інакше», у групі «${list}». Тоді кожен метод ставитиме це місце на свої лінії так само, як об’єкт або позначену вами точку.`,
 	targetNot: 'У кадрі це місце можна розмістити, лише коли воно лежить у межах фото і не на самому його краю.',
 	picture: (on) => (on ? 'Фото з місцем, де сходяться лінії' : 'Фото'),
 };

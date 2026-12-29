@@ -12,6 +12,8 @@ import { readExif, type Exif } from './exif.ts';
 import { freeCrop, type Saved } from './freecrop/layer.ts';
 import { chosen, dropped, folderOf, photosOf, type Found } from './files.ts';
 import { roundPoints } from './forms.ts';
+import { areaOf, boxAround, inside, crosses, flat, LEAST as FEWEST, longest, middleOf, MOST, untwist, within as cutTo } from './corners.ts';
+import { split, tipBox, type Tip } from './tip.ts';
 import { loadFile } from './load.ts';
 import { NAMES } from './object-names.ts';
 import { chooserText, say, SOURCES, text } from './strings.ts';
@@ -36,8 +38,12 @@ type XY = [x: number, y: number];
  *  `n` is its place in the alphabet or its number, and it stays the same while the photo is open. The analyser's finds have a positive number and are read from
  *  the results, and what comes in at the edge starts at EDGE. The visitor's own have a negative number. As soon as a box is moved or resized it has a centre of its
  *  own, in shares of the photo as shot, and a size in its pixels. A thing the visitor pressed keeps its outline until then. */
-interface Piece { id: number; out: boolean; on: boolean; n: number; at?: XY; w?: number; h?: number; shape?: Pressed; others?: Pressed[] }
-type Seen = Piece & { name: string; tag: string; side?: Spot['side']; box: Box; centre: XY; share: number; weight: number };
+interface Piece { id: number; out: boolean; on: boolean; n: number; at?: XY; w?: number; h?: number; shape?: Pressed; others?: Pressed[];
+	/** An object marked by its corners, in shares of the photo as shot. `shape` is worked out from them. */
+	corners?: XY[] }
+type Seen = Piece & { name: string; tag: string; side?: Spot['side']; box: Box; centre: XY; share: number; weight: number;
+	/** The corners in the frame asked about, cut off at its edges. */
+	poly?: XY[] };
 /** Where the numbers of the other finds start: what pokes in at the edge, the things with a name, and what stands nearer than its surroundings at the edge. */
 const EDGE = 1000, NAMED = 2000, DEEP = 3000;
 
@@ -54,7 +60,7 @@ let photo: Opened | null = null, mine = true, exif: Exif, res: Result | null = n
 let turn = 0, stale = false, pieces: Piece[] = [], aim: Aim = 'subject', mark: XY | null = null, faces: 'left' | 'right' | null = null;
 /** The method and the place the visitor picked. `early`: picked on a rotated photo that was not measured yet. */
 type Pick1 = { method: Method; spot: string; early?: boolean };
-let shape = 'photo', on: On = 'cross', size = 1, pick: Pick1 | null = null, guide = true, only = false, least = 0.02;
+let shape = 'photo', on: On = 'cross', size = 1, pick: Pick1 | null = null, guide = true, only = false, both = true, least = 0.02;
 let held: number | null = null, looking = false, gone: Piece | null = null;      // the box in hand; the pointer or the keyboard is in the subjects' section; the visitor's own box that was removed last
 let note: { key: string; words: string; tones?: true } | null = null, saving = false;       // `tones`: it says what the tones and something else do to each other, and goes when that is over
 const shown = new Set<Kind>(KINDS);
@@ -109,6 +115,29 @@ const lead = (s: string) => s[0].toUpperCase() + s.slice(1);
 const within = (v: number, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, v));
 const whole = (v: number) => `${Math.round(v * 100)}%`;
 
+/** Explanations and folded parts are made once and stay what they are, open or closed, while the page around them is drawn again. */
+const tips = new Map<string, ReturnType<typeof tipBox>>(), folds = new Map<string, HTMLElement>();
+function tip(k: string, t: Tip | string) { let b = tips.get(k); if (b) b.set(t); else { tips.set(k, b = tipBox(t, lang)); b.s.dataset.k = `t-${k}`; } return b.box; }
+function folded(k: string, title: string, ...kids: Kid[]) { let d = folds.get(k); if (!d) folds.set(k, d = el('details')); const s = d.querySelector('summary') ?? el('summary', { 'data-k': `f-${k}` }); s.textContent = title; d.replaceChildren(s, ...kids.filter((x): x is Node | string => !!x)); return d; }
+
+// ---------- the four parts of the tools ----------
+/** In the order of the work: first what the photo is about, then the crops that follow it. */
+type Part1 = 'who' | 'crop' | 'light' | 'see';
+const tabs = [...root.querySelectorAll<HTMLElement>('.an-tabs button')], tabNow = () => tabs.find((t) => t.getAttribute('aria-selected') === 'true')!.dataset.tab as Part1; let litOnce = false;
+/** Shows one part. Whatever sends the visitor to something in a part opens that part first. */
+function reveal(k: Part1) {
+	if (tabNow() === k) return;
+	for (const t of tabs) { const is = t.dataset.tab === k; t.setAttribute('aria-selected', String(is)); t.tabIndex = is ? 0 : -1; $(`#an-part-${t.dataset.tab}`).hidden = !is; }
+	if (k === 'light' && !litOnce) { litOnce = true; if (!partOpen('wb')) $<HTMLDetailsElement>('.an-ed').open = true; }
+	bare = k === 'light' && (partOpen('wb') || partOpen('ed')); if (photo && res && now) paint();
+	const top = $('.an-right').getBoundingClientRect().top - (narrow.matches ? parseFloat(root.style.getPropertyValue('--stage')) || 0 : 0); if (top < 0) scrollBy(0, top);       // the new part begins at its beginning
+}
+for (const t of tabs) {
+	t.addEventListener('click', () => reveal(t.dataset.tab as Part1));
+	t.addEventListener('keydown', (e) => { const i = tabs.indexOf(t), to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key]; if (to === undefined) return; e.preventDefault(); const n = tabs[(to + tabs.length) % tabs.length]; reveal(n.dataset.tab as Part1); n.focus(); });
+}
+const narrow = matchMedia('(max-width: 860px)');
+
 // ---------- what counts as the subject ----------
 /** The letter or number of a box and its full name, with the everyday name of the thing when that reading is on. */
 function called(p: Piece) {
@@ -141,7 +170,7 @@ function areas(r: Result | null = stale ? first : res, tn = turn): Seen[] {
 		if (p.shape) {       // the box of a pressed thing is read from its outline, also after a turn
 			const q = p.shape.lines.flat().map((v) => toFrame(v, photo!.w, photo!.h, tn)), xs = q.map((v) => v[0]), ys = q.map((v) => v[1]), low = (v: number[]) => v.reduce((a, b) => Math.min(a, b), 1), high = (v: number[]) => v.reduce((a, b) => Math.max(a, b), 0);
 			const box: Box = [within(low(xs)), within(low(ys)), within(high(xs)), within(high(ys))], share = within(p.shape.share * photo.w * photo.h / (f.w * f.h));
-			if (box[2] - box[0] > 0.002 && box[3] - box[1] > 0.002) out.push({ ...p, name, tag, side: sideOf(p, box), box, centre: toFrame(p.shape.centre, photo.w, photo.h, tn).map((v) => within(v)) as XY, share, weight: share * r.w * r.h });
+			if (box[2] - box[0] > 0.002 && box[3] - box[1] > 0.002) out.push({ ...p, name, tag, side: sideOf(p, box), box, centre: toFrame(p.shape.centre, photo.w, photo.h, tn).map((v) => within(v)) as XY, share, weight: share * r.w * r.h, poly: p.corners && cutTo(q as XY[], [0, 0, 1, 1]) });
 			continue;
 		}
 		if (!p.at && !edge) {
@@ -181,7 +210,7 @@ function think(): Now {
 	// a target that is not there gives way to the subject and then to the marked point, and the page says so. With neither, the middle of the photo is placed, so that every method has something to show
 	const using = have[want] ? want : want === 'point' && adrift ? null : (want === 'point' ? null : (['subject', 'point'] as Aim[]).find((a) => have[a])) ?? 'middle', [[x, y], how] = (using && using !== 'middle' && have[using]) || [[0.5, 0.5] as XY, { line: false, each: false }];
 	// whatever is placed, the crops look at every box: the subjects stay whole, what is kept out stays outside
-	const t: Target = { x, y, ...how, parts: on1.map((p) => ({ tag: p.tag, x: p.centre[0], y: p.centre[1], box: p.box })), out: kept(list).map((p) => p.box) };
+	const t: Target = { x, y, ...how, parts: on1.map((p) => ({ tag: p.tag, x: p.centre[0], y: p.centre[1], box: p.box, corners: p.poly })), out: kept(list).map((p) => p.box), outCorners: kept(list).map((p) => p.poly) };
 	const cards = entriesFor(W(), H(), ratioOf(shape), t, !!using, on, pick, size), card = pick ? cards.find((e) => e.methods.includes(pick!.method))! : null;
 	let lost: string | null = null;
 	if (card && !card.crops.length) lost = card.why === 'noTarget' ? C.noTarget : C.why[card.why!];
@@ -257,15 +286,34 @@ const lineShare = (l: number[]) => l[4] / Math.hypot(res!.w, res!.h);
 let bare = false; const partOpen = (x: 'wb' | 'ed') => $<HTMLDetailsElement>(`.an-${x}`).open;
 /** Over the tones the straight lines have a switch position of their own, off at first, because many short lines would hide the shapes. */
 let linesToo = false; const linesOn = () => (tones.on() ? linesToo : !bare && shown.has('lines'));
+/** Before and after stand side by side while a crop is tried or its light is changed. The photo has the place to itself while the visitor marks something on it, crops it by hand or looks at its lines. */
+const pairs = () => tabNow() === 'crop' || tabNow() === 'light', shapeOf2 = () => { const c = rect(); return (c[2] - c[0]) * W() / ((c[3] - c[1]) * H()); };
+/** On a phone two wide pictures side by side would be too small to judge, so there one large picture changes between before and after. */
+const flips = () => narrow.matches && !side.matches && pairs() && !!now.crops.length && W() / H() + shapeOf2() > 2.2;
+const paired = () => both && pairs() && !!now.crops.length && !only && !asking() && !cornering && !cropper.open() && !flips();
+/** The photo before the visitor's changes to its light and colours, wherever the page calls it “Before”. */
+const asBefore = () => !tones.on() && (paired() || (tabNow() === 'crop' && flips() && !only && !cropper.open() && !asking()));
+function sizeUp(r: number) {
+	const sight = $('.an-sight'), pair = paired(), r2 = shapeOf2(), v = (n: number) => String(+n.toFixed(4));
+	sight.style.setProperty('--r', v(r)); sight.style.setProperty('--r2', v(r2)); sight.classList.toggle('an-both', pair); root.classList.toggle('an-pairs', pair);
+	const w = $('.an-left').clientWidth - 14, h = innerHeight - 200, side1 = Math.min(h, w / (r + r2)) ** 2 * (r + r2), over = Math.min(w, (h - 24) / (1 / r + 1 / r2)) ** 2 * (1 / r + 1 / r2);
+	sight.classList.toggle('an-stack', pair && !narrow.matches && over > side1 * 1.5);
+	for (const x of sight.querySelectorAll<HTMLElement>('.an-says, .an-after')) x.hidden = !pair;
+	if (pair) paintAfter();
+}
+function paintAfter() {
+	if (!paired()) return; const r = rect(), w = (r[2] - r[0]) * W(), h = (r[3] - r[1]) * H(), k = Math.min(1, 1100 / Math.max(w, h)), out = $<HTMLCanvasElement>('.an-after');
+	out.width = Math.max(1, Math.round(w * k)); out.height = Math.max(1, Math.round(h * k)); draw(out, finished(), photo!.w, photo!.h, turn, r); out.setAttribute('aria-label', `${T.after}: ${now.mine ? names(now.mine.methods) : T.cropNow}`);
+}
 function paintPhoto() {
-	const crops = now.crops, r: Box = crops.length && only ? rect() : [0, 0, 1, 1], w = W(), h = H(), cw = (r[2] - r[0]) * w, ch = (r[3] - r[1]) * h, out = $<HTMLCanvasElement>('.an-photo canvas'), k = Math.min(1, 1600 / Math.max(cw, ch)), box = $('.an-photo');
-	box.style.setProperty('--r', String(cw / ch)); box.classList.toggle('an-draw', !shut() || asking()); box.classList.toggle('an-asks', asking()); box.classList.toggle('an-toned', tones.on());
-	out.width = Math.round(cw * k); out.height = Math.round(ch * k); draw(out, onScreen(), photo!.w, photo!.h, turn, r);
+	const crops = now.crops, r: Box = shut() ? rect() : [0, 0, 1, 1], w = W(), h = H(), cw = (r[2] - r[0]) * w, ch = (r[3] - r[1]) * h, out = $<HTMLCanvasElement>('.an-photo canvas'), k = Math.min(1, 1600 / Math.max(cw, ch)), box = $('.an-photo');
+	sizeUp(cw / ch); box.classList.toggle('an-draw', !shut() || asking()); box.classList.toggle('an-asks', asking() || !!cornering); box.classList.toggle('an-toned', tones.on());
+	out.width = Math.round(cw * k); out.height = Math.round(ch * k); draw(out, asBefore() ? photo!.view : onScreen(), photo!.w, photo!.h, turn, r);
 	const over1 = $<HTMLCanvasElement>('.an-map'), dark = veil(); over1.hidden = !dark; if (dark) { const fine = tones.picture() ? 1 : 2; over1.width = Math.round(cw * k / fine); over1.height = Math.round(ch * k / fine); draw(over1, dark, photo!.w, photo!.h, turn, r); }
 	const o = $<SVGSVGElement>('.an-photo svg'), kids: Node[] = [], last: Node[] = [], u = cw / (o.clientWidth || 800);       // `u`: one screen pixel in photo pixels
 	o.setAttribute('viewBox', `${r[0] * w} ${r[1] * h} ${cw} ${ch}`);
 	const at = (b: Box): Box => [b[0] * w, b[1] * h, b[2] * w, b[3] * h], frame = at(rect()), cross = (x: number, y: number) => haloed(`M${x - 9 * u} ${y}h${18 * u}M${x} ${y - 9 * u}v${18 * u}`, 'an-mark');
-	if (crops.length && !only && !cropper.open()) kids.push(svg('path', { d: `M0 0H${w}V${h}H0Z${boxPath(frame)}`, class: 'an-dim', 'fill-rule': 'evenodd' }));
+	if (crops.length && !shut() && !cropper.open()) kids.push(svg('path', { d: `M0 0H${w}V${h}H0Z${boxPath(frame)}`, class: 'an-dim', 'fill-rule': 'evenodd' }));
 	gridList.frame(cw, ch, r[0] * w, r[1] * h, shut()); for (const d of gridList.paths()) kids.push(...haloed(d, 'an-rule'));
 	if (res && !stale) {
 		const kx = w / res.w, ky = h / res.h, seg = (l: number[]) => `M${l[0] * kx} ${l[1] * ky}L${l[2] * kx} ${l[3] * ky}`;       // two scales: the small copy is rounded to whole pixels both ways
@@ -275,37 +323,41 @@ function paintPhoto() {
 	if (!asking()) for (const [d, cls] of vanish.paths(w, h)) kids.push(...haloed(d, cls));       // these give way as well, with the grid
 	kids.push(...extraLines(u)); if (seeking) last.push(...haloed(ringAt(onFrame(seeking.at), 9 * u), 'an-seek')); last.push(...greyPlaces(u)); { const b = ed.mark(); if (b) last.push(...haloed(trace([[b[0], b[1]], [b[2], b[1]], [b[2], b[3]], [b[0], b[3]]], true), 'an-mark')); }
 	if (crops.length) {
-		if (!only && !cropper.open()) kids.push(...haloed(boxPath(frame), 'an-crop'));
+		if (!shut() && !cropper.open()) kids.push(...haloed(boxPath(frame), 'an-crop'));
 		if (guide && !now.mine && !cropper.open()) { const d = cropper.lines(frame); if (d) kids.push(...haloed(d, 'an-guide')); }
 		if (guide) for (const c of crops) { const d = guidePath(c, frame); if (d) kids.push(...haloed(d, 'an-guide')); }
 	}
-	const h1 = heldNow(), coarse = finger.matches, labels: Box[] = []; crossed = null;
+	const h1 = tiny() ? null : heldNow(), coarse = finger.matches, labels: Box[] = []; crossed = null;
 	for (const p of now.list) {
 		if (!visible(p)) continue;
-		const b = at(p.box), mine = p === h1, look = !p.on ? 'an-left-out' : p.out ? 'an-out' : 'an-subject', cls = !p.on ? '' : p.out ? ' out' : ' on'; kids.push(...haloed(boxPath(b), mine ? `${look} an-held` : look));
-		if (p.shape && p.on) kids.push(...haloed(p.shape.lines.map((l) => trace(l, true)).join(''), 'an-outline'));
-		if (p.on && p.out) kids.push(svg('path', { d: `M${b[0]} ${b[1]}L${b[2]} ${b[3]}M${b[2]} ${b[1]}L${b[0]} ${b[3]}`, class: 'an-out an-thin' }));
-		if (!shut()) kids.push(svg('rect', { x: b[0], y: b[1], width: b[2] - b[0], height: b[3] - b[1], class: p.on ? 'an-grab' : 'an-grab an-plus' }));
+		const b = at(p.box), mine = p === h1, look = !p.on ? 'an-left-out' : p.out ? 'an-out' : 'an-subject', cls = !p.on ? '' : p.out ? ' out' : ' on', own = p.corners?.map(onFrame); kids.push(...haloed(own ? trace(p.corners!, true) : boxPath(b), mine ? `${look} an-held` : look));
+		if (p.shape && p.on && !own) kids.push(...haloed(p.shape.lines.map((l) => trace(l, true)).join(''), 'an-outline'));
+		if (p.on && p.out) kids.push(svg('path', { d: own ? own.map(([x, y]) => `M${x} ${y}L${p.centre[0] * w} ${p.centre[1] * h}`).join('') : `M${b[0]} ${b[1]}L${b[2]} ${b[3]}M${b[2]} ${b[1]}L${b[0]} ${b[3]}`, class: 'an-out an-thin' }));
+		if (!shut()) kids.push(own ? svg('path', { d: trace(p.corners!, true), class: 'an-grab', style: 'fill:transparent;stroke:none' }) : svg('rect', { x: b[0], y: b[1], width: b[2] - b[0], height: b[3] - b[1], class: p.on ? 'an-grab' : 'an-grab an-plus' }));
+		// a slanted object can lie far from the corner of its box, so its name stands at its highest corner
+		if (own) { const top = own.reduce((m, q) => (q[1] < m[1] ? q : m)), x = within(top[0], r[0] * w, r[2] * w), y = within(top[1], r[1] * h, r[3] * h); b.splice(0, 4, x, ...(mine ? (y - r[1] * h < (coarse ? 56 : 44) * u ? [y, x, y + 22 * u] : [y - (coarse ? 16 : 11) * u, x, y - (coarse ? 16 : 11) * u]) : [y, x, y + (y - r[1] * h < 40 * u ? 14 * u : 0)]) as [number, number, number]); }
 		// the name of the box stands on its corner, and beside the name of the box in hand is the cross that removes it
 		const s = (mine ? (coarse ? 32 : 24) : 17) * u, name = p.on ? p.tag : `+${p.tag}`, one = Math.max(s, (name.length * 0.62 + 0.45) * s), wide = one + (mine ? s : 0), y = b[1] - s < r[1] * h && b[3] - b[1] < 2.5 * s && b[3] + s + 7 * u < r[3] * h ? b[3] + 7 * u : Math.max(r[1] * h, b[1] - s),       // over the box, or under a small one at the top
-			 left = Math.max(r[0] * w, Math.min(b[0], r[2] * w - wide)), free = 12 * u, hides = mine && y + s > b[1] && y < b[1] + free && left + one < b[2] + free && left + wide > b[2] - free,
+			 left = Math.max(r[0] * w, Math.min(b[0], r[2] * w - wide)), free = 12 * u, hides = mine && !own && y + s > b[1] && y < b[1] + free && left + one < b[2] + free && left + wide > b[2] - free,
 			 // inside a narrow box the cross would lie on a corner that can be dragged, so there the name stands beside the box
 			 x = !hides ? left : b[2] + free + wide <= r[2] * w ? b[2] + free : b[0] - free - wide >= r[0] * w ? b[0] - free - wide : left, word = (t: string, cx: number, k: number) => svg('text', { x: cx, y: y + s * (0.5 + k * 0.36), 'font-size': s * k, 'text-anchor': 'middle', class: `an-num${cls}` }, t);
 		labels.push([x, y, x + wide, y + s]);
 		const tag = [svg('rect', { x, y, width: wide, height: s, class: `an-tag${cls}` }), word(name, x + one / 2, mine ? 0.62 : 0.74)];
 		if (mine) { crossed = [x + one, y, x + wide, y + s]; tag.push(svg('path', { d: `M${x + one + s * 0.3} ${y + s * 0.3}L${x + wide - s * 0.3} ${y + s * 0.7}M${x + wide - s * 0.3} ${y + s * 0.3}L${x + one + s * 0.3} ${y + s * 0.7}`, class: 'an-x' }), svg('rect', { x: x + one, y, width: s, height: s, class: 'an-grab an-gone' })); }
 		(mine ? last : kids).push(...tag);
-		if (mine) corners(b).forEach(([cx, cy], i) => { const k = (coarse ? 7 : 5) * u; last.push(svg('rect', { x: cx - k, y: cy - k, width: 2 * k, height: 2 * k, class: `an-knob an-${i % 3 ? 'ne' : 'nw'}` })); });
+		if (mine && own) last.push(...cornerKnobs(own, u, coarse));
+		else if (mine) corners(b).forEach(([cx, cy], i) => { const k = (coarse ? 7 : 5) * u; last.push(svg('rect', { x: cx - k, y: cy - k, width: 2 * k, height: 2 * k, class: `an-knob an-${i % 3 ? 'ne' : 'nw'}` })); });
 	}
 	// a cross marks what the crops place: every subject, the middle of all of them, or the marked point
 	const T0 = now.t, marks: XY[] = !now.using || T0.line || (now.using !== 'point' && !looking && !shown.has('subject')) ? [] : T0.each ? T0.parts.map((p) => [p.x, p.y]) : [[T0.x, T0.y]];
 	for (const [x, y] of marks) { kids.push(...cross(x * w, y * h)); labels.push([x * w - 9 * u, y * h - 9 * u, x * w + 9 * u, y * h + 9 * u]); }
 	if (!asking() && !shut()) last.push(...aheadMarks(u));
+	if (cornering) last.push(...cornerPath(u));
 	kids.push(...faceLook.numbers(facesNow(), w, h, u, r, labels));       // over the lines of the crop, because the words name a face by its number
 	o.replaceChildren(...kids, ...last);
-	const toned = tones.caption(!!crops.length || !!turn, !!crops.length && !only, recoloured()), rests = !!res?.lines.length && !stale && shown.has('lines') && !linesToo;
-	const cap = toned ? toned + (rests ? ` ${toneText(lang).resting(T.key.lines, C.layers)}` : '') : [ed.before() ? ed.words.said.before : ed.on() ? (wb.settings() ? ed.words.page.captionBoth : ed.words.page.caption) : wb.settings() ? C.balance.caption : crops.length || turn ? `${T.chosen}.` : [T.noChoice, T.marks(linesOn() && !!res?.lines.length, shown.has('subject') && !!counted(now.list).length)].filter(Boolean).join(' '), crops.length && !only && (dark ? T.cropFrame : T.cropKey), dark && T.veiled(D.names[isOn('depth') ? 'depth' : 'gaze']), bare && shown.has('lines') && !!res?.lines.length && (partOpen('wb') || !partOpen('ed') ? C.balance.bare : ed.words.page.bare)].filter(Boolean).join(' ');
-	$('.an-cap').textContent = cap; out.setAttribute('aria-label', cap);
+	const toned = tones.caption(!!crops.length || !!turn, !!crops.length && !shut(), recoloured()), rests = !!res?.lines.length && !stale && shown.has('lines') && !linesToo;
+	const cap = toned ? toned + (rests ? ` ${toneText(lang).resting(T.key.lines, C.layers)}` : '') : [ed.before() ? ed.words.said.before : ed.on() ? (wb.settings() ? ed.words.page.captionBoth : ed.words.page.caption) : wb.settings() ? C.balance.caption : crops.length || turn ? `${T.chosen}.` : [T.noChoice, T.marks(linesOn() && !!res?.lines.length, shown.has('subject') && !!counted(now.list).length)].filter(Boolean).join(' '), crops.length && !shut() && (dark ? T.cropFrame : T.cropKey), dark && T.veiled(D.names[isOn('depth') ? 'depth' : 'gaze']), bare && shown.has('lines') && !!res?.lines.length && (partOpen('wb') || !partOpen('ed') ? C.balance.bare : ed.words.page.bare)].filter(Boolean).join(' ');
+	$('.an-cap').textContent = cap; out.setAttribute('aria-label', asBefore() ? `${T.before}: ${T.asShot}. ${[ed.words.page.captionBoth, ed.words.page.caption, C.balance.caption].reduce((a, x) => a.replace(x, ''), cap).trim()}` : cap); $('.an-bare').hidden = !(bare && shown.has('lines') && !!res?.lines.length);
 }
 /** The places the visitor pressed for the white balance, with their numbers when there are two, and the one the place sliders stand on. */
 function greyPlaces(u: number): Node[] {
@@ -332,9 +384,11 @@ function aheadMarks(u: number): Node[] {
 	return kids;
 }
 /** The photo takes no boxes while only the crop is on screen. */
-const shut = () => only && !!now.crops.length;
+const shut = () => only && pairs() && !!now.crops.length;
+/** Beside its crop on a phone the photo is too small for handles. The part “Subjects” shows it large. */
+const tiny = () => paired() && sheet.getBoundingClientRect().width <= 260;
 /** What the photo shows of the boxes: the ones the crops follow, and the suggestions while the visitor is busy with the list. */
-const visible = (p: Seen) => !shut() && (looking || p.id === held || (p.on && shown.has(p.out ? 'spot' : 'subject')));
+const visible = (p: Seen) => !shut() && !(cornering && !p.on) && (looking || p.id === held || (p.on && shown.has(p.out ? 'spot' : 'subject')));
 const finger = matchMedia('(pointer: coarse)');
 let crossed: Box | null = null;       // where the cross of the box in hand is drawn, in pixels of the photo
 const corners = (b: Box): XY[] => [[b[0], b[1]], [b[2], b[1]], [b[0], b[3]], [b[2], b[3]]];
@@ -345,16 +399,18 @@ function paintBar() {
 	const title = c && !now.mine ? cropper.words.title : c ? `${names(now.mine!.methods)}, ${titled(shape)}` : turn ? C.whole : other ? lead(other) : T.asShot, more = [c && now.mine?.methods.length === 1 && seated(c), (c || turn) && C.kept((c?.kept ?? 1) * stays()), (c || turn) && other, pixels(r)].filter(Boolean).join(', ');
 	// on a phone the buttons of a changed photo stand above the sliders of White balance and of Light and colour. Their place is kept free while that part is open, or the first move would push the slider away from the finger
 	const room = (label: string, of: string): Kid => (shot && !asking() && (partOpen('wb') || partOpen('ed')) ? el('span', { class: 'an-chip an-room', 'aria-hidden': 'true', 'data-room': of }, label) : null);
-	fill('.an-bar', el('p', {}, el('b', {}, `${title}${more ? ':' : ''}`), ` ${more} `, !!now.mine && el('a', { href: '#an-about', class: 'an-about', 'data-k': 'about' }, C.about)),
-		el('div', { class: 'an-chips' }, !shot && mine && el('button', { type: 'button', class: 'an-chip an-save', 'data-k': 'save', 'aria-disabled': String(saving || stale), onclick: keep }, saving ? C.saving : C.save),
-			mine && room(C.save, 'save'), room(C.clear, 'clear'), wb.asks() && act('wb-stop', C.balance.stop, () => wb.stop()), ed.asks() && act('ed-stop', ed.words.full.stop, () => ed.stop()),
+	fill('.an-bar', el('p', {}, el('b', {}, `${title}${more ? ':' : ''}`), ` ${more} `, !!now.mine && el('a', { href: '#an-about', class: 'an-about', 'data-k': 'about', onclick: () => reveal('crop') }, C.about)),
+		el('div', { class: 'an-chips' }, !shot && !cornering && mine && el('button', { type: 'button', class: 'an-chip an-save', 'data-k': 'save', 'aria-disabled': String(saving || stale), onclick: keep }, saving ? C.saving : C.save),
+			mine && room(C.save, 'save'), room(C.clear, 'clear'), !!cornering && el('button', { type: 'button', class: 'an-chip an-save', 'data-k': 'co-done', 'aria-disabled': String(cornering.length < FEWEST), onclick: endCorners }, K.done), !!cornering?.length && act('co-undo', K.undo, () => { cornering?.pop(); paint(); if (!cornering?.length) $('[data-k="co-stop"]')?.focus({ preventScroll: true }); }), !!cornering && act('co-stop', K.stop, () => { stopCorners(); paint(); $('[data-k="newcorners"]')?.focus({ preventScroll: true }); }), wb.asks() && act('wb-stop', C.balance.stop, () => wb.stop()), ed.asks() && act('ed-stop', ed.words.full.stop, () => ed.stop()),
 			byHand ? el('button', { type: 'button', class: 'an-chip an-save', 'data-k': 'byhand', onclick: () => cropper.done() }, cropper.words.done) : !!c && !now.mine && act('byhand', cropper.words.edit, startByHand),
 			cropper.aside() && act('handback', c && !now.mine ? cropper.words.other : cropper.words.back, () => { pick = null; only = false; cropper.back(); paint(); $('[data-k="byhand"]')?.focus({ preventScroll: true }); }),
 			cam && act('orig', cam.label, cam.save),
-			!shot && act('clear', C.clear, (e) => { cropper.clear(); pick = null; only = false; wb.drop(); ed.drop(); if (turn) setTurn(0); else { shrinkIt(); paint(); } $('[data-k="c-shot"]')?.focus({ preventScroll: e.detail > 0 }); }),
-			!!c && !byHand && chip('only', C.only, only, () => { only = !only; paint(); }), !!c && !byHand && (!!now.mine || !!cropper.lines(r)) && chip('guide', C.guides, guide, () => { guide = !guide; paint(); })));
+			!shot && !cornering && act('clear', C.clear, (e) => { cropper.clear(); pick = null; only = false; wb.drop(); ed.drop(); if (turn) setTurn(0); else { shrinkIt(); paint(); } (tabNow() === 'crop' ? $('[data-k="c-shot"]') : $(`#an-tab-${tabNow()}`))?.focus({ preventScroll: e.detail > 0 }); }),
+			!!c && pairs() && !cornering && !byHand && (!flips() && chip('both', T.pair, both && !only, () => { both = only || !both; only = false; paint(); })), !!c && !byHand && !cornering && pairs() && !(flips() && tabNow() === 'crop') && chip('only', C.only, only, () => { only = !only; paint(); }), !!c && !byHand && !cornering && (!!now.mine || !!cropper.lines(r)) && chip('guide', C.guides, guide, () => { guide = !guide; paint(); }), !!heldNow() && !byHand && !cornering && tabNow() !== 'who' && act('adjust', C.adjust(heldNow()!.name), () => { reveal('who'); $<HTMLElement>(`[data-k="w-${held}"]`)?.focus({ preventScroll: true }); paintBar(); })));
+	const switch1 = !!c && !byHand && !cornering && flips() && tabNow() === 'crop'; $('.an-flip').hidden = !switch1;
+	fill('.an-flip', switch1 && chip('both', T.before, !only, () => { only = false; paint(); }), switch1 && chip('only', T.after, only, () => { only = true; paint(); }));
 	if (cam) $('.an-bar').append(el('p', { class: 'an-small' }, cam.words));
-	const said = [wb.prompt(), ed.asks() && ed.words.full.asks, now.lost && C.missing(C.methods[pick!.method].name, now.lost), now.using && aim !== 'group' && now.using !== aim && (now.using !== 'middle' || (aim !== 'point' && !!now.mine)) && (aim !== 'line' && aim !== 'meet' && now.list.some((p) => !p.on && !p.out) ? C.insteadNone(thingOf(now.using)) : C.instead(aim === 'line' ? C.line : aim === 'meet' ? vanish.words.target : C.subject, thingOf(now.using))), note?.key === key() && note.words].filter(Boolean).join(' ');
+	const said = [cornering && `${K.asks} ${cornering.length ? K.count(cornering.length, MOST) : ''}`.trim(), wb.prompt(), ed.asks() && ed.words.full.asks, !cornering && now.lost && C.missing(C.methods[pick!.method].name, now.lost), !cornering && now.using && aim !== 'group' && now.using !== aim && (now.using !== 'middle' || (aim !== 'point' && aim !== 'subject' && !!now.mine)) && (aim !== 'line' && aim !== 'meet' && now.list.some((p) => !p.on && !p.out) ? C.insteadNone(thingOf(now.using)) : C.instead(aim === 'line' ? C.line : aim === 'meet' ? vanish.words.target : C.subject, thingOf(now.using))), note?.key === key() && note.words].filter(Boolean).join(' ');
 	const line = $('.an-note'); if (line.textContent !== said) line.textContent = said;
 }
 function paintKeys() {
@@ -378,7 +434,7 @@ function paintTurn() {
 	const level = first?.leanFrom && Math.abs(first.lean) >= 0.5 ? first.lean : 0, e = isOn('lean') && known.lean?.known ? Math.round(known.lean.lean * 10) / 10 : 0, guess = Math.abs(e) >= 1 && Math.abs(e) <= 10 && Math.abs(e - level) >= 1 ? e : 0;       // one reading in ten is off by more than half a degree
 	fill('.an-turns', group(C.rotation, chip('t0', T.keepLean, !turn, () => setTurn(0)), !!level && chip('t1', C.rotateBy(-level, keptAfterTurn(photo!.w, photo!.h, level)), Math.abs(turn - level) < 0.05, () => setTurn(level)),
 		!!guess && chip('t2', D.rotate(C.rotateBy(-guess, keptAfterTurn(photo!.w, photo!.h, guess))), Math.abs(turn - guess) < 0.05, () => setTurn(guess))));
-	hand.set(-turn, turn ? C.deg(-turn) : T.asShot);
+	hand.set(-turn, turn ? C.deg(-turn) : T.asShot); $('.an-turn-name').textContent = T.turnNow(turn ? C.deg(-turn) : C.list.asShot, !turn && level ? C.deg(level) : '');
 }
 
 // ---------- the subjects ----------
@@ -404,8 +460,28 @@ function startWished(list: NonNullable<Chosen['subjects']>) {
 	held = null;
 }
 let started = '', lastOwn = 0;
-const state = () => JSON.stringify(pieces.map(({ id, out, on, n, at, w, h, shape }) => [id, out, on, n, at, w, h, !!shape])), pieceOf = (id: number | null) => pieces.find((p) => p.id === id), heldNow = () => now.list.find((p) => p.id === held) ?? null;
-function setBox(p: Piece, b: Box) { delete p.shape; delete p.others; p.at = fromFrame([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], photo!.w, photo!.h, turn); p.w = (b[2] - b[0]) * W(); p.h = (b[3] - b[1]) * H(); }
+const state = () => JSON.stringify(pieces.map(({ id, out, on, n, at, w, h, shape, corners }) => [id, out, on, n, at, w, h, !!shape, corners])), pieceOf = (id: number | null) => pieces.find((p) => p.id === id), heldNow = () => now.list.find((p) => p.id === held) ?? null;
+function setBox(p: Piece, b: Box) { delete p.shape; delete p.others; delete p.corners; p.at = fromFrame([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], photo!.w, photo!.h, turn); p.w = (b[2] - b[0]) * W(); p.h = (b[3] - b[1]) * H(); }
+/** Gives an object its corners, in shares of the frame on screen. */
+function setCorners(p: Piece, list: XY[]) {
+	keepCorners(p, list.map((q) => fromFrame(q, photo!.w, photo!.h, turn).map((v) => within(v)) as XY));
+}
+function keepCorners(p: Piece, c: XY[]) {
+	delete p.at; delete p.w; delete p.h; delete p.others; p.corners = c; p.shape = { box: boxAround(c), centre: middleOf(c), share: areaOf(c), lines: [c] };
+}
+const cornersOf = (p: Piece): XY[] => p.corners!.map((q) => toFrame(q, photo!.w, photo!.h, turn));
+/** Moves an object with corners as a whole: `c0` are its corners as they were, and the step goes from one place in the frame to another. It stops at the edge of the photo and keeps its form, also on a turned photo. */
+function slide(p: Piece, c0: XY[], from: XY, to: XY) {
+	const a = fromFrame(from, photo!.w, photo!.h, turn), z = fromFrame(to, photo!.w, photo!.h, turn), b = boxAround(c0), dx = within(z[0] - a[0], -b[0], 1 - b[2]), dy = within(z[1] - a[1], -b[1], 1 - b[3]); keepCorners(p, c0.map(([x, y]) => [x + dx, y + dy] as XY));
+}
+const wholeBox = (h: Seen): Box => { const p = pieceOf(h.id); return p?.corners ? boxAround(cornersOf(p)) : h.box; };
+/** A shape the page can work with: something lies between its corners, and its sides do not cross. */
+const sound = (c: XY[]) => !flat(c) && !crosses(c);
+/** Stretches an object to a new box; one with corners is stretched as a whole. */
+function toBox(p: Piece, b: Box) {
+	if (!p.corners) { setBox(p, b); return; }
+	const c = cornersOf(p), f = boxAround(c), k = (v: number, i: 0 | 1) => b[i] + (v - f[i]) * (b[i + 2] - b[i]) / ((f[i + 2] - f[i]) || 1); setCorners(p, c.map(([x, y]) => [k(x, 0), k(y, 1)] as XY));
+}
 /** The first free letter or number. */
 const freeOf = (out: boolean) => { let n = 0; while (pieces.some((p) => p.out === out && p.n === n)) n++; return n; };
 /** A new box of the visitor's. */
@@ -413,10 +489,10 @@ function make(b: Box, out: boolean) {
 	const p: Piece = { id: --lastOwn, out, on: true, n: freeOf(out) }; setBox(p, b); pieces.push(p); gone = null; take1(p); return p;
 }
 /** The photo takes one kind of press at a time: a crop made by hand, a place for the white balance, or the boxes and the marked point. Whatever begins ends the others. */
-function freePhoto() { cropper.done(); wb.stop(); ed.stop(); }
+function freePhoto() { cropper.done(); wb.stop(); ed.stop(); cornering = null; }
 /** Begins the crop made by hand, from the crop of the picked method if there is one. */
 function startByHand() {
-	wb.stop(); ed.stop(); seeking = null; const was = pick, from = now.mine && was ? now.mine.crops[now.mine.methods.indexOf(was.method)] : null; held = drag = null; only = false; pick = null; $('.an-more').scrollTop = 0;
+	reveal('crop'); wb.stop(); ed.stop(); seeking = cornering = null; const was = pick, from = now.mine && was ? now.mine.crops[now.mine.methods.indexOf(was.method)] : null; held = drag = null; only = false; pick = null;
 	// closed without a change, the method's crop comes back, as long as it is still the same
 	cropper.start({ w: photo!.w, h: photo!.h, turn }, from, shape, () => { pick = was; const m = think().mine; if (from && m?.crops[m.methods.indexOf(was!.method)]?.rect.every((v, i) => v === from.rect[i])) return true; pick = null; return false; });
 }
@@ -453,48 +529,53 @@ function paintWho() {
 	const undo = (list: boolean) => !!gone && gone.out === list && act('back', C.putBack(called(gone).name), () => { const p = gone!; gone = null; if (pieces.some((x) => x.out === p.out && x.n === p.n)) p.n = freeOf(p.out); pieces = pieces.filter((x) => x.id !== p.id); pieces.push(p); take1(p); paintThen(`w-${p.id}`); });
 	const beyond = turn ? pieces.filter((p) => p.on && !now.list.some((x) => x.id === p.id)) : [];
 	const isOut = !!out.length || !!edge.length || !!gone?.out, more1 = act('newout', `+ ${C.addOut}`, () => { add(true); show('.an-photo'); });
-	fill('.an-who-top', el('p', { class: 'an-small' }, C.whoLine(first!.things.length)), el('p', { class: 'an-small' }, cropper.open() ? cropper.words.busy : pressable() ? C.howPress : finger.matches ? C.howTouch : C.howMouse),
-		el('div', { class: 'an-chips an-do' }, ...inn.map(item), act('new', `+ ${C.addSubject}`, () => { add(false); show('.an-photo'); }), undo(false), !isOut && more1),
+	fill('.an-who-top', tip('who', [C.whoLine(first!.things.length, inn.length)[0], [C.whoLine(first!.things.length, inn.length)[1], pressable() ? C.howPress : finger.matches ? C.howTouch : C.howMouse, K.about].join(' ')]), cropper.open() && tip('busy', cropper.words.busy as Tip),
+		el('div', { class: 'an-chips an-do' }, ...inn.map(item), act('new', `+ ${C.addSubject}`, () => { add(false); show('.an-photo'); }), act('newcorners', `+ ${K.add}`, startCorners), undo(false), !isOut && more1),
 		...beyond.map((p) => el('p', { class: 'an-small' }, C.beyond(called(p).name))),
 		!!more.length && group(C.also, ...more.map(maybe)),
 		isOut && group(C.outTitle, ...out.map(item), ...edge.map(maybe), edge.length > 1 && act('all', C.allOut(edge.length), () => { for (const p of edge) pieceOf(p.id)!.on = true; held = null; paintThen(`w-${edge[0].id}`); }), more1, undo(true)),
-		isOut && el('p', { class: 'an-small' }, [edge.length ? C.outFound(edge.length) : '', C.outLine].filter(Boolean).join(' ')),
+		isOut && tip('out', [C.outShort(edge.length, out.length), [edge.length ? C.outFound(edge.length) : '', C.outLine].filter(Boolean).join(' ')]),
 		state() !== started && el('div', { class: 'an-chips an-do' }, act('reset', C.reset, () => { drag = null; startAll(); held = gone = null; paintThen('new'); })));
 	const mine1 = h && pieceOf(h.id), rest = mine1?.others ?? [];
-	fill('.an-other', !!h && group(h.name, pressable() && !mine1!.shape && act('fit', D.fit, () => seekIn(h)), act('flip', h.out ? C.toSubject : C.toOut, () => flip(mine1!))), !!rest.length && group(D.others, ...rest.map((o, i) => el('button', { type: 'button', class: 'an-chip', 'data-k': `o${i}`, 'aria-label': D.other(i + 1, o.share), onclick: () => { shapeOf(mine1!, o, [mine1!.shape!, ...rest.filter((x) => x !== o)].sort((a, b) => a.share - b.share)); paint(); } }, peek(turnedBox(o)), D.other(i + 1, o.share)))));
-	const box = $('.an-who-box'); box.hidden = !h; if (!h) return;
-	const [x0, y0, x1, y1] = h.box, v = [(x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0];
+	fill('.an-other', !!h && group(h.name, pressable() && !mine1!.shape && act('fit', D.fit, () => seekIn(h)), !mine1!.corners && act('corners', K.turn, () => { const [a, b, c, d] = h.box; setCorners(mine1!, [[a, b], [c, b], [c, d], [a, d]]); nth0 = 0; paintThen('co-0'); show('.an-photo'); }), act('flip', h.out ? C.toSubject : C.toOut, () => flip(mine1!))), !!rest.length && group(D.others, ...rest.map((o, i) => el('button', { type: 'button', class: 'an-chip', 'data-k': `o${i}`, 'aria-label': D.other(i + 1, o.share), onclick: () => { shapeOf(mine1!, o, [mine1!.shape!, ...rest.filter((x) => x !== o)].sort((a, b) => a.share - b.share)); paint(); } }, peek(turnedBox(o)), D.other(i + 1, o.share)))));
+	paintCorners(h); const box = $('.an-who-box'); box.hidden = !h; if (!h) return;
+	const [x0, y0, x1, y1] = wholeBox(h), v = [(x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0];
 	$('.an-who-name').textContent = C.adjust(h.name); boxes.forEach((s, i) => s.set(Math.round(v[i] * 100), whole(v[i])));
 }
 function resize(i: number, v: number) {
 	const h = heldNow(); if (!h) return;
-	const [x0, y0, x1, y1] = h.box, m = [(x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0]; m[i] = v / 100;
+	const [x0, y0, x1, y1] = wholeBox(h), m = [(x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0], was = [m[0], m[1]] as XY, p = pieceOf(h.id)!; m[i] = v / 100;
+	if (p.corners && i < 2) { slide(p, p.corners, was, [m[0], m[1]]); paint(); return; }
 	// a box stays inside the photo: moving it stops at the edge, and a wider one moves away from it
-	const cx = within(m[0], m[2] / 2, 1 - m[2] / 2), cy = within(m[1], m[3] / 2, 1 - m[3] / 2);
-	setBox(pieceOf(h.id)!, [cx - m[2] / 2, cy - m[3] / 2, cx + m[2] / 2, cy + m[3] / 2]); paint();
+	const cx = within(m[0], Math.min(0, x0) + m[2] / 2, Math.max(1, x1) - m[2] / 2), cy = within(m[1], Math.min(0, y0) + m[3] / 2, Math.max(1, y1) - m[3] / 2);       // on a turned photo a part can already lie outside
+	toBox(pieceOf(h.id)!, [cx - m[2] / 2, cy - m[3] / 2, cx + m[2] / 2, cy + m[3] / 2]); paint();
 }
 
 // ---------- drawing and moving boxes on the photo ----------
 /** What the pointer does from where it went down: draws a new box, moves or resizes the one in hand, presses its cross, or waits, because a finger may be scrolling the page. */
-interface Drag { pointer: number; from: XY; at: XY; how: 'new' | 'move' | 'size' | 'cross' | 'wait'; id: number | null; box: Box; fixed: XY; live: boolean; fresh: boolean }
+interface Drag { pointer: number; from: XY; at: XY; how: 'new' | 'move' | 'size' | 'cross' | 'corner' | 'wait'; id: number | null; box: Box; fixed: XY; live: boolean; fresh: boolean;
+	/** For a corner: which one, or with `mid` the side a new one is pulled out of. */
+	nth?: number; mid?: boolean;
+	/** The corners as they were when the object was taken hold of. */
+	c0?: XY[] }
 let drag: Drag | null = null, frame = 0, onPhoto = false;       // `onPhoto`: the last thing the visitor did was on the photo
 const sheet = $<SVGSVGElement>('.an-photo svg');
 /** Where the pointer is, in shares of the photo on screen. */
 function place(e: PointerEvent): XY { const b = sheet.getBoundingClientRect(), v = sheet.viewBox.baseVal; return [within((v.x + (e.clientX - b.left) / b.width * v.width) / W()), within((v.y + (e.clientY - b.top) / b.height * v.height) / H())]; }
-const holds = (b: Box, [x, y]: XY) => x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3], onCross = ([x, y]: XY) => !!crossed && holds(crossed, [x * W(), y * H()]);
-const under = (p: XY) => now.list.filter((x) => visible(x) && holds(x.box, p)).sort((x, y) => x.share - y.share);
+const holds = (b: Box, [x, y]: XY) => x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3], covers = (s: Seen, p: XY) => (s.poly ? inside(s.poly, p) : holds(s.box, p)), onCross = ([x, y]: XY) => !!crossed && holds(crossed, [x * W(), y * H()]);
+const under = (p: XY) => now.list.filter((x) => visible(x) && covers(x, p)).sort((x, y) => x.share - y.share);
 /** How far a place on the photo is from another one, in pixels of the screen. */
 const apart = (p: XY, q: XY) => { const b = sheet.getBoundingClientRect(); return Math.hypot((q[0] - p[0]) * b.width, (q[1] - p[1]) * b.height); };
 addEventListener('pointerdown', (e) => { onPhoto = sheet.contains(e.target as Node); }, true); addEventListener('focusin', () => { onPhoto = false; });
 sheet.addEventListener('pointerdown', (e) => {
 	if (e.isPrimary) drag = null;       // the end of an earlier press can get lost, and must not block the next one
 	if (!photo || !res || !now || e.button || drag || (shut() && !asking()) || wb.justRead() || ed.justRead()) return;
-	const p = place(e), touch = e.pointerType === 'touch' || asking(), h = heldNow(), inside = !!h && holds(h.box, p);
+	const p = place(e), touch = e.pointerType === 'touch' || asking() || !!cornering, h = cornering ? null : heldNow(), inside1 = !!h && holds(h.box, p), knob = h?.corners && !tiny() ? knobAt(h, p, e.pointerType === 'touch') : null;
 	// inside a small box the corners give way to its middle, so it can still be moved
-	const corner = h && corners(h.box).map((c, i) => ({ i, c, d: apart(p, c) })).filter((k) => k.d <= (touch ? 24 : 10) && (!inside || (Math.abs(p[0] - k.c[0]) <= (h.box[2] - h.box[0]) / 4 && Math.abs(p[1] - k.c[1]) <= (h.box[3] - h.box[1]) / 4))).sort((x, y) => x.d - y.d)[0];
+	const corner = h && !h.corners && !tiny() && corners(h.box).map((c, i) => ({ i, c, d: apart(p, c) })).filter((k) => k.d <= (touch ? 24 : 10) && (!inside1 || (Math.abs(p[0] - k.c[0]) <= (h.box[2] - h.box[0]) / 4 && Math.abs(p[1] - k.c[1]) <= (h.box[3] - h.box[1]) / 4))).sort((x, y) => x.d - y.d)[0];
 	// a finger moves only the box in hand, so the page still scrolls from every other place on the photo
-	const grab = h && holds(h.box, p) ? h : touch ? null : under(p).find((x) => x.on) ?? null, d: Drag = { pointer: e.pointerId, from: p, at: p, how: touch ? 'wait' : 'new', id: null, box: [0, 0, 0, 0], fixed: p, live: false, fresh: false };
-	if (h && onCross(p)) Object.assign(d, { how: 'cross', id: h.id }); else if (corner) Object.assign(d, { how: 'size', id: h.id, box: h.box, fixed: corners(h.box)[3 - corner.i] }); else if (grab) Object.assign(d, { how: 'move', id: grab.id, box: grab.box, fresh: grab !== h });
+	const grab = h && covers(h, p) && !tiny() ? h : touch ? null : under(p).find((x) => x.on) ?? null, d: Drag = { pointer: e.pointerId, from: p, at: p, how: touch ? 'wait' : 'new', id: null, box: [0, 0, 0, 0], fixed: p, live: false, fresh: false };
+	if (h && onCross(p) && !(knob && knob.d <= (finger.matches ? 11 : 8))) Object.assign(d, { how: 'cross', id: h.id }); else if (knob) Object.assign(d, { how: 'corner', id: h!.id, box: h!.box, ...knob }); else if (corner) Object.assign(d, { how: 'size', id: h.id, box: h.box, fixed: corners(h.box)[3 - corner.i] }); else if (grab) Object.assign(d, { how: 'move', id: grab.id, box: grab.box, fresh: grab !== h, c0: grab.corners });
 	drag = d; if (d.how !== 'wait') { e.preventDefault(); sheet.setPointerCapture(e.pointerId); }
 	if (d.fresh && aim !== 'point') { held = d.id; paint(); }
 });
@@ -506,12 +587,19 @@ sheet.addEventListener('pointermove', (e) => {
 	drag.at = place(e); if (!drag.live && apart(drag.from, drag.at) < 5) return;
 	drag.live = true; frame ||= requestAnimationFrame(() => { frame = 0; pull(); });
 });
+/** A press on a side without a drag puts a corner into its middle. */
+function pull1(d: Drag) { const q = pieceOf(d.id)!, c = cornersOf(q), a = c[d.nth!], b = c[(d.nth! + 1) % c.length]; c.splice(d.nth! + 1, 0, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]); nth0 = d.nth! + 1; if (areaOf(c) > 1e-4) setCorners(q, c); }
 function pull() {
 	const d = drag; if (!d?.live) return;
 	const [x, y] = d.at, [fx, fy] = d.fixed, b = sheet.getBoundingClientRect(), minX = 14 / b.width, minY = 14 / b.height;
 	if (d.how === 'move') {
 		const q = d.box, w = q[2] - q[0], h = q[3] - q[1], x0 = within(q[0] + x - d.from[0], 0, 1 - w), y0 = within(q[1] + y - d.from[1], 0, 1 - h);
-		held = d.id; setBox(pieceOf(d.id)!, [x0, y0, x0 + w, y0 + h]);
+		held = d.id; if (d.c0) slide(pieceOf(d.id)!, d.c0, d.from, d.at); else setBox(pieceOf(d.id)!, [x0, y0, x0 + w, y0 + h]);
+	} else if (d.how === 'corner') {
+		const q = pieceOf(d.id), c = q?.corners && cornersOf(q); if (!c) return;
+		if (d.mid) c.splice(d.nth! + 1, 0, [x, y]); else c[d.nth!] = [x, y];
+		if (sound(c)) { if (d.mid) { d.mid = false; d.nth!++; } nth0 = d.nth!; setCorners(q!, c); paint(); }       // where the sides would cross, the corner waits at its last place
+		lens([x, y]); return;
 	} else {
 		if (d.id === null && (Math.abs(x - fx) < minX || Math.abs(y - fy) < minY)) return;       // a slip of the hand draws nothing
 		// the side stays on its half of the fixed corner once it is long enough, and a box never gets too small to take hold of
@@ -523,6 +611,7 @@ function pull() {
 }
 /** A press without a drag: marks the point the visitor is asked for, takes the next box under the pointer in hand, adds a suggestion, or puts the box in hand down. With the press tool on, every press asks what stands there, also inside a box. */
 function press(p: XY, fresh: boolean) {
+	if (cornering) { putCorner(p); return; }
 	if (asking()) { (ed.asks() ? ed : wb).press(fromFrame(p, photo!.w, photo!.h, turn)); return; }
 	if (aim === 'point') mark = fromFrame(p, photo!.w, photo!.h, turn);
 	else if (pressable()) return seek(p);
@@ -531,18 +620,76 @@ function press(p: XY, fresh: boolean) {
 }
 const letGo = (e: PointerEvent, done: boolean) => {
 	const d = drag; if (!d || e.pointerId !== d.pointer) return;
-	const p = place(e); try { if (d.live && done) { d.at = p; pull(); } } finally { drag = null; }
+	const p = place(e); try { if (d.live && done) { d.at = p; pull(); } } finally { drag = null; $('.an-lens').hidden = true; }
 	if (!done || d.live) return;
-	if (d.how === 'cross') { if (onCross(p)) remove(d.id!); } else if (apart(d.from, p) < 10) press(p, d.fresh);
+	if (d.how === 'cross') { if (onCross(p)) remove(d.id!); } else if (d.how === 'corner') { const q = pieceOf(d.id); if (q?.corners) { if (d.mid) { d.at = p; if (q.corners.length < MOST) pull1(d); } else nth0 = d.nth!; paint(); } } else if (apart(d.from, p) < 10) press(p, d.fresh);
 };
 // on the window, because a redraw can take the place under a resting finger out of the photo
 addEventListener('pointerup', (e) => letGo(e, true)); addEventListener('pointercancel', (e) => letGo(e, false));
 // on the document, because the drawing itself cannot hold the keyboard focus
 addEventListener('keydown', (e) => {
+	if (cornering && now) {
+		if (e.key === 'Escape') { stopCorners(); paint(); return; }
+		const busy1 = (e.target as Element).closest?.('button, a, input, summary, textarea, select'); if (e.key === 'Backspace' && cornering.length && !(e.target as Element).closest?.('input, textarea')) { e.preventDefault(); cornering.pop(); paint(); return; } if (e.key === 'Enter' && !busy1) { e.preventDefault(); endCorners(); return; }
+	}
 	if (e.key === 'Escape' && now && (asking() || cropper.open())) { freePhoto(); return; }
 	if (held === null || drag || !now || e.ctrlKey || e.metaKey || e.altKey) return;
 	if (e.key === 'Escape') { const id = held; held = null; paintThen(`w-${id}`, 'new'); } else if ((e.key === 'Delete' || e.key === 'Backspace') && heldNow() && (onPhoto || who.contains(e.target as Node)) && !(e.target as Element).closest('input, textarea, select')) { e.preventDefault(); remove(held); }
 });
+
+// ---------- objects marked by their corners ----------
+const K = C.corners;
+/** The corners pressed so far, in shares of the photo as shot. Null while nothing is being marked. `nth0` is the corner in hand of the held object. */
+let cornering: XY[] | null = null, nth0 = 0, over0: XY | null = null;
+function startCorners() { freePhoto(); seeking = null; held = null; only = false; note = null; cornering = []; paint(); show('.an-photo'); }
+function stopCorners() { cornering = null; tell(K.stopped); }
+const near0 = (p: XY) => !!cornering && cornering.length >= FEWEST && apart(toFrame(cornering[0], photo!.w, photo!.h, turn), p) < (!finger.matches ? 12 : cornering.length > FEWEST ? 16 : 10);       // the fourth corner of a thin band can lie close to the first one
+function putCorner(p: XY) {
+	if (near0(p)) { endCorners(); return; }
+	const last = cornering!.at(-1); if (last && apart(toFrame(last, photo!.w, photo!.h, turn), p) < 5) return;       // the second press of a double click
+	note = null; cornering!.push(fromFrame(p, photo!.w, photo!.h, turn).map((v) => within(v)) as XY); if (cornering!.length === MOST) endCorners(); else paint();
+}
+function endCorners() {
+	let c = cornering; if (!c || c.length < FEWEST) return; const twisted = crosses(c); if (twisted) c = untwist(c);
+	if (flat(c)) { if (c.length === MOST) cornering!.pop(); note = { key: key(), words: K.line }; paint(); tell(K.line); return; }
+	cornering = null; over0 = null; note = twisted ? { key: key(), words: K.sorted } : null;
+	const p = make([0, 0, 1, 1], false); keepCorners(p, c); nth0 = 0; reveal('who'); paint(); if (twisted) { note = { key: key(), words: K.sorted }; paintBar(); } tell([K.made(called(p).name), twisted && K.sorted].filter(Boolean).join(' ')); $(`[data-k="w-${p.id}"]`)?.focus({ preventScroll: true });
+}
+/** The lines between the corners pressed so far, and on to the mouse. */
+function cornerPath(u: number): Node[] {
+	const c = cornering!, at = c.map(onFrame), kids: Node[] = c.length ? haloed(trace(over0 ? [...c, over0] : c, false), 'an-mark') : [];
+	at.forEach(([x, y], i) => kids.push(svg('circle', { cx: x, cy: y, r: (i ? 5 : 8) * u, class: `an-knob${i ? '' : ' an-now'}`, style: 'pointer-events:none' }))); return kids;
+}
+/** The handles of the object in hand: a square on every corner and a small round one on every side that is long enough. */
+function cornerKnobs(own: XY[], u: number, coarse: boolean): Node[] {
+	const k = (coarse ? 8 : 6) * u, mids = own.length < MOST ? own.flatMap((a, i) => { const b = own[(i + 1) % own.length]; return Math.hypot(b[0] - a[0], b[1] - a[1]) > (coarse ? 90 : 60) * u ? [svg('circle', { cx: (a[0] + b[0]) / 2, cy: (a[1] + b[1]) / 2, r: k * 0.8, class: 'an-knob an-mid' })] : []; }) : [];
+	return [...mids, ...own.map(([x, y], i) => svg('rect', { x: x - k, y: y - k, width: 2 * k, height: 2 * k, class: `an-knob an-corner${i === nth0 ? ' an-now' : ''}` }))];
+}
+/** The handle under the pointer. Corners go before sides. */
+function knobAt(h: Seen, p: XY, touch: boolean): { nth: number; mid: boolean; d: number } | null {
+	const c = cornersOf(pieceOf(h.id)!), near = touch ? 24 : 11, at = c.map((q, nth) => ({ nth, mid: false, d: apart(p, q) })).sort((a, b) => a.d - b.d)[0]; if (at.d <= near) return at;
+	if (c.length >= MOST) return null;
+	const side1 = c.map((a, nth) => { const b = c[(nth + 1) % c.length]; return { nth, mid: true, d: apart(a, b) > (touch ? 90 : 60) ? apart(p, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]) : 1e9 }; }).sort((a, b) => a.d - b.d)[0]; return side1.d <= near ? side1 : null;
+}
+/** The place under the corner in hand, four times as large as on the photo, in the half of the photo away from the hand. */
+function lens(p: XY) {
+	const out = $<HTMLCanvasElement>('.an-lens'), b = sheet.getBoundingClientRect(), g = out.getContext('2d')!, n = out.width; out.hidden = false; out.style.cssText = `${p[0] < 0.5 ? 'right' : 'left'}:8px;${p[1] < 0.5 ? 'bottom' : 'top'}:8px`;
+	const half = out.offsetWidth / 8, hx = half / b.width, hy = half / b.height, r: Box = [p[0] - hx, p[1] - hy, p[0] + hx, p[1] + hy]; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, n, n); draw(out, onScreen(), photo!.w, photo!.h, turn, r); g.setTransform(1, 0, 0, 1, 0, 0);
+	const q = pieceOf(held), c = q?.corners ? cornersOf(q) : [], X = (v: XY): XY => [(v[0] - r[0]) / (2 * hx) * n, (v[1] - r[1]) / (2 * hy) * n];
+	for (const [w, s] of [[5, 'rgb(0 0 0 / 0.6)'], [2, '#fff']] as [number, string][]) { g.lineWidth = w; g.strokeStyle = s; g.beginPath(); c.map(X).forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.closePath(); g.stroke(); }
+}
+// the mouse draws the next side before it is pressed
+sheet.addEventListener('pointermove', (e) => { if (!cornering?.length || e.pointerType !== 'mouse') return; over0 = fromFrame(place(e), photo!.w, photo!.h, turn); frame ||= requestAnimationFrame(() => { frame = 0; if (cornering) paintPhoto(); }); });
+sheet.addEventListener('pointerleave', () => { if (over0) { over0 = null; if (cornering) paintPhoto(); } });
+const cornerTop = el('div', { class: 'an-co-top' }), cornerIn = el('div', { class: 'an-co-in' }); $('.an-corners').append(cornerTop, cornerIn);
+const cornerAt = ([[C.across, 0], [C.down, 1]] as [string, 0 | 1][]).map(([name, i]) => slider('.an-co-in', `co${i}`, name, [0, 100, 0.5], (v) => { const p = pieceOf(held); if (!p?.corners) return; const c = cornersOf(p); c[nth0] = [...c[nth0]] as XY; c[nth0][i] = v / 100; if (sound(c)) setCorners(p, c); paint(); }));
+function paintCorners(h: Seen | null) {
+	const p = h?.corners ? pieceOf(h.id)! : null, c = p ? cornersOf(p) : []; $('.an-corners').hidden = !p; if (!p) { fill('.an-co-top'); return; } nth0 = Math.min(nth0, c.length - 1);
+	fill('.an-co-top', group(K.title(h!.name), ...c.map((_, i) => chip(`co-${i}`, String(i + 1), i === nth0, () => { nth0 = i; paint(); }))), tip('corner', K.how),
+		el('div', { class: 'an-chips an-do' }, c.length < MOST && act('co-put', K.put, () => { const i = longest(c, W(), H()), n = c[(i + 1) % c.length]; c.splice(i + 1, 0, [(c[i][0] + n[0]) / 2, (c[i][1] + n[1]) / 2]); nth0 = i + 1; setCorners(p, c); paintThen('co-put', `co-${nth0}`); }), c.length > FEWEST && act('co-drop', K.drop, () => { let left = c.filter((_, i) => i !== nth0); if (crosses(left)) left = untwist(left); if (flat(left)) { note = { key: key(), words: K.keep }; paintBar(); tell(K.keep); return; } nth0 = Math.min(nth0, left.length - 1); setCorners(p, left); paintThen(`co-${nth0}`); }), act('co-box', K.box, () => { setBox(p, h!.box); paintThen('corners'); })));
+	for (const e of cornerTop.querySelectorAll('[data-k^="co-"][aria-pressed]')) e.setAttribute('aria-label', K.nth(Number((e as HTMLElement).dataset.k!.slice(3)) + 1));
+	cornerAt.forEach((s, i) => s.set(Math.round(c[nth0][i] * 200) / 2, whole(c[nth0][i])));
+}
 
 // ---------- the crops ----------
 /** A small picture of one crop with the guide lines of its methods. Its shape is fixed, its width gives way in a narrow column. */
@@ -553,19 +700,21 @@ function thumb(crops: Crop[], tall: number, wide: number) {
 	return el('span', { class: 'an-thumb', style: `width:${w.toFixed(1)}px;aspect-ratio:${a.toFixed(4)}` }, out, !!d && svg('svg', { viewBox: `0 0 ${w} ${h}`, 'aria-hidden': 'true' }, ...haloed(d, 'an-guide')));
 }
 function card(k: string, name: string, crops: Crop[], why: string | null, pressed: boolean, run: (e: MouseEvent) => void) {
-	const body = [el('span', { class: 'an-frame' }, why ? null : thumb(crops, 132, 168)), el('b', {}, name)], c = crops[0] as Crop | undefined;
+	const body = [el('span', { class: 'an-frame' }, why ? null : thumb(crops, 76, 104)), el('b', {}, name)], c = crops[0] as Crop | undefined;
 	if (why) return el('div', { class: 'an-card an-none' }, ...body, el('span', {}, why));
 	return el('button', { type: 'button', class: 'an-card', 'data-k': k, 'aria-pressed': String(pressed), onclick: run }, ...body,
 		el('span', {}, [c && crops.length === 1 && lead(seated(c)), C.kept((c?.kept ?? 1) * stays())].filter(Boolean).join(', ')), el('span', {}, pixels(c?.rect ?? [0, 0, 1, 1])), ...(c ? does(c.rect).map((x) => el('span', {}, lead(x))) : []));
 }
+/** On a phone the photo above the cards can change its height with the choice. The cards stay where the finger is. */
+function keepCard() { if (!narrow.matches) return; const y = $('.an-cards').getBoundingClientRect().top; requestAnimationFrame(() => requestAnimationFrame(() => { const d = $('.an-cards').getBoundingClientRect().top - y; if (Math.abs(d) > 2) scrollBy({ top: d, behavior: 'instant' }); })); }
 function paintCards() {
 	// the crop made by hand begins here; while it is on the photo, its button stands under the photo instead
 	fill('.an-hand', !cropper.rect() && act('byhand', now.mine ? cropper.words.edit : cropper.words.start, startByHand));
-	fill('.an-shapes', cropper.open() ? el('p', { class: 'an-small' }, cropper.words.shapesWait) : group(C.shape, ...SHAPES.map((s) => chip(`s-${s.id}`, lead(shapeName(s.id)), shape === s.id, () => setShape(s.id)))));
+	fill('.an-shapes', cropper.open() ? tip('wait', cropper.words.shapesWait as Tip) : group(C.shape, ...SHAPES.map((s) => chip(`s-${s.id}`, lead(shapeName(s.id)), shape === s.id, () => setShape(s.id)))));
 	const middle = now.using === 'middle' && aim !== 'point';
-	fill('.an-hint', middle ? el('p', { class: 'an-small' }, C.needs) : !now.using && el('p', { class: 'an-small' }, C.pointOut), middle && el('div', { class: 'an-chips' }, act('h-box', C.addSubject, (e) => { add(false); who.querySelector<HTMLElement>(`[data-k="w-${held}"]`)?.focus({ preventScroll: e.detail > 0 }); show('.an-photo'); }), act('h-point', C.markPoint, (e) => { freePhoto(); aim = 'point'; paint(); $('[data-k="a-point"]').focus({ preventScroll: e.detail > 0 }); show('.an-photo'); })));
-	fill('.an-cards', card('c-shot', turn ? C.whole : ed.on() ? ed.words.page.whole : wb.settings() ? C.balance.whole : T.asShot, [], null, !now.crops.length, drop), ...now.cards.map((e) => {
-		return card(`c-${e.methods[0]}`, names(e.methods), e.crops, e.why && (e.why === 'noTarget' ? C.noTarget : C.why[e.why]), e === now.mine, (ev) => { const m = e.methods[0]; if (e === now.mine) drop(); else { cropper.clear(); pick = { method: m, spot: e.crops[0].spot, early: stale }; $('.an-more').scrollTop = 0; paint(); }
+	fill('.an-hint', middle ? tip('needs', C.needs) : !now.using && el('p', { class: 'an-small' }, C.pointOut), middle && el('div', { class: 'an-chips' }, act('h-box', C.addSubject, (e) => { reveal('who'); add(false); who.querySelector<HTMLElement>(`[data-k="w-${held}"]`)?.focus({ preventScroll: e.detail > 0 }); show('.an-photo'); }), act('h-point', C.markPoint, (e) => { freePhoto(); aim = 'point'; $<HTMLDetailsElement>('.an-build').open = true; paint(); $('[data-k="a-point"]').focus({ preventScroll: e.detail > 0 }); show('.an-photo'); })));
+	fill('.an-cards', card('c-shot', turn ? C.whole : ed.on() ? ed.words.page.whole : wb.settings() ? C.balance.whole : T.asShot, [], null, !now.crops.length, (ev) => { if (ev.detail) keepCard(); drop(); }), ...now.cards.map((e) => {
+		return card(`c-${e.methods[0]}`, names(e.methods), e.crops, e.why && (e.why === 'noTarget' ? C.noTarget : C.why[e.why]), e === now.mine, (ev) => { const m = e.methods[0]; if (ev.detail) keepCard(); if (e === now.mine) drop(); else { cropper.clear(); pick = { method: m, spot: e.crops[0].spot, early: stale }; paint(); }
 			// the pressed card may have joined another one that now shows the same crop; a key press also brings it into view
 			if (document.activeElement === document.body) $(`[data-k="c-${now.cards.find((c) => c.methods.includes(m))!.methods[0]}"]`)?.focus({ preventScroll: ev.detail > 0 });
 		});
@@ -577,18 +726,18 @@ function paintBuild() {
 	const many = now.t.parts.length > 1, chosen = aim === 'group' && !many ? 'subject' : aim, aims: [Aim, string, boolean][] = [['subject', many ? C.each : C.subject, true], ...(many ? [['group', C.together, true] as [Aim, string, boolean]] : []), ['line', C.line, first!.horizonY !== null || now.level !== null], ['point', C.point, true], ...(vanish.point() ? [['meet', vanish.placeable() ? vanish.words.target : vanish.words.targetOut, vanish.placeable()] as [Aim, string, boolean]] : [])];
 	fill('.an-target', group(C.target, ...aims.map(([a, name, there]) => chip(`a-${a}`, there || a === 'meet' ? name : `${name}, ${C.notFound}`, chosen === a, () => { if (a === 'point') freePhoto(); aim = a; paint(); }, null, !there))), aim === 'point' && el('p', { class: 'an-small' }, wb.asks() ? C.balance.pointLater : now.adrift ? C.pointOut : `${C.pointHint}${mark ? '' : ` ${C.pointStart}`}`));
 	points.forEach((s, i) => { s.box.hidden = aim !== 'point'; s.set(Math.round((mark?.[i] ?? 0.5) * 100), whole(mark?.[i] ?? 0.5)); });
-	fill('.an-on', group(C.on, chip('on-cross', C.cross, on === 'cross', () => setOn('cross')), chip('on-line', C.single, on === 'line', () => setOn('line'))), el('p', { class: 'an-small' }, C.onHint));
+	fill('.an-on', group(C.on, chip('on-cross', C.cross, on === 'cross', () => setOn('cross')), chip('on-line', C.single, on === 'line', () => setOn('line'))), tip('on', C.onHint));
 	scale.set(Math.round(size * 100), whole(size));
-	fill('.an-faces', !!now.using && !now.t.line && group(C.faces, ...([[null, C.noFace], ['left', C.faceLeft], ['right', C.faceRight]] as ['left' | 'right' | null, string][]).map(([f, name]) => chip(`f-${f}`, name, faces === f, () => { faces = f; paint(); if (f) tell(aheadWords()); }))), !!now.using && !now.t.line && el('p', { class: aheadWords() ? 'an-ahead' : 'an-small' }, aheadWords() || C.aheadHow), !!now.using && !now.t.line && el('p', { class: 'an-small' }, C.aheadFound));
+	fill('.an-faces', !!now.using && !now.t.line && group(C.faces, ...([[null, C.noFace], ['left', C.faceLeft], ['right', C.faceRight]] as ['left' | 'right' | null, string][]).map(([f, name]) => chip(`f-${f}`, name, faces === f, () => { faces = f; paint(); if (f) tell(aheadWords()); }))), !!now.using && !now.t.line && (aheadWords() ? el('p', { class: 'an-ahead' }, aheadWords()) : tip('ahead', C.aheadHow)), !!now.using && !now.t.line && folded('studies', C.aheadStudies, el('p', { class: 'an-small' }, C.aheadFound)));
 }
 
 /** Everything about the crop the visitor picked: each method on the card, its places, and the same method in the other shapes. */
 function paintPick() {
-	const kids: Kid[] = [], r = rect(), t = now.t, untouched = (c?: Crop) => !!c && c.method === 'even' && c.kept > 0.999;
+	const kids: Kid[] = [], how: Kid[] = [], r = rect(), t = now.t, untouched = (c?: Crop) => !!c && c.method === 'even' && c.kept > 0.999;
 	if (now.mine && pick) {
 		const card = now.mine, many = card.methods.length > 1, several = t.each, about = (m: Method) => { const M = C.methods[m]; return several && m !== 'even' && m !== 'fill' ? (m === 'centre' ? M.how(C.thingName.group) : `${M.how(C.thingName.object)} ${m === 'spiral' ? C.severalCurve : C.severalLines}`) : M.how(thingOf(now.using ?? 'middle')); };
 		kids.push(el('h3', {}, names(card.methods)));
-		for (const m of card.methods) kids.push(el('p', {}, many && el('b', {}, `${C.methods[m].name}. `), `${about(m)} ${C.methods[m].found}`));
+		for (const m of card.methods) how.push(el('p', {}, many && el('b', {}, `${C.methods[m].name}. `), `${about(m)} ${C.methods[m].found}`));
 		card.methods.forEach((m, i) => {
 			const places = placesOf(m, W(), H(), ratioOf(shape), now.t) as Crop[];
 			if (places.length > 1) kids.push(group(many ? C.placesOf(C.methods[m].name) : C.places, ...places.map((p) => chip(`p-${m}-${p.spot}`, `${placeNow(p)}, ${C.kept(tighter(p, size).kept * stays())}`, p.spot === card.crops[i].spot, () => { pick = { method: m, spot: p.spot, early: stale }; paint(); }))));
@@ -596,20 +745,21 @@ function paintPick() {
 		const near = METHODS.filter((m) => !card.methods.includes(m) && !untouched(card.crops[0]) && (now.using || m === 'even')).flatMap((m) => {
 			const p = placesOf(m, W(), H(), ratioOf(shape), now.t); return Array.isArray(p) ? p.filter((x) => !untouched(x) && alike(tighter(x, size).rect, r)).slice(0, 1).map((x) => `${C.methods[m].name}${p.length > 1 ? ` (${placeName(x)})` : ''}`) : [];
 		});
-		if (near.length) kids.push(el('p', {}, C.near(near.join(', '))));
+		if (near.length) how.push(el('p', {}, C.near(near.join(', '))));
 		const d = does(r), e = effect(r, t); if (d.length) kids.push(el('p', {}, d.map((x) => `${lead(x)}.`).join(' ')));
 		if (now.subject && !e.cut.length && !e.gone.length) kids.push(el('p', {}, C.size(now.subject.share, within(now.subject.share / now.crops[0].kept), now.subject.parts > 1)));
+		kids.push(folded('explain', T.explain, ...how));
 	}
 	{ const s = faces && sides(); if (s && !('words' in s)) kids.push(el('p', {}, aheadWords())); }
 
 	if (cropper.rect() && !now.mine) { const d = does(r); if (d.length) kids.push(el('p', {}, d.map((x) => `${lead(x)}.`).join(' '))); }
-	if (now.crops.length || turn || recoloured()) kids.push(el('p', { class: 'an-small' }, mine ? C.saveNote(recoloured()) + (ed.on() ? ` ${ed.words.page.save}` : '') : C.siteNote));
+	if (now.crops.length || turn || recoloured()) kids.push(mine ? tip('save', [C.saveNote(recoloured())[0], C.saveNote(recoloured())[1] + (ed.on() ? ` ${ed.words.page.save}` : '')]) : tip('site', C.siteNote));
 	if (now.mine && pick) {
 		const m = pick.method, spot = pick.spot;
-		kids.push(el('h3', { class: 'an-each' }, C.shapes(C.methods[m].name)), el('div', { class: 'an-minis' }, ...SHAPES.map((s) => {
+		kids.push(folded('minis', C.shapes(C.methods[m].name), el('div', { class: 'an-minis' }, ...SHAPES.map((s) => {
 			const p = placesOf(m, W(), H(), s.r, now.t), c = Array.isArray(p) ? tighter(p.find((x) => x.spot === spot) ?? startOf(p, on, now.t), size) : null, label = lead(shapeName(s.id));
 			return c ? el('button', { type: 'button', class: 'an-mini', 'data-k': `m-${s.id}`, 'aria-pressed': String(shape === s.id), onclick: () => setShape(s.id) }, el('span', { class: 'an-frame' }, thumb([c], 64, 92)), el('b', {}, label), el('span', {}, C.kept(c.kept * stays()))) : el('div', { class: 'an-mini an-none' }, el('span', { class: 'an-frame' }), el('b', {}, label), el('span', {}, C.why[p as keyof typeof C.why]));
-		})));
+		}))));
 	}
 	fill('.an-pick', ...kids);
 }
@@ -628,7 +778,7 @@ async function keep() {
 // ---------- the photo as shot beside the choice, the readings, the two lists ----------
 let pairOf = '';
 function paintPair() {
-	const box = $('.an-pair'), k = key(); box.hidden = !now.crops.length && !turn && !recoloured(); if (box.hidden) { pairOf = ''; return; } if (k === pairOf) return; pairOf = k;
+	const box = $('.an-pair'), k = key(); box.hidden = !turn && !recoloured(); if (box.hidden) { pairOf = ''; return; } if (k === pairOf) return; pairOf = k;
 	const one = (cap: string, from: HTMLCanvasElement, tn: number, r: Box) => {
 		const f = frameOf(photo!.w, photo!.h, tn), w = (r[2] - r[0]) * f.w, h = (r[3] - r[1]) * f.h, k = 900 / Math.max(w, h), out = canvas(w * k, h * k);
 		draw(out, from, photo!.w, photo!.h, tn, r); out.setAttribute('role', 'img'); out.setAttribute('aria-label', cap);
@@ -639,8 +789,8 @@ function paintPair() {
 /** The photo as shot, with the subject the visitor has settled on. */
 const shot = () => { const f = first!; return { w: photo!.w, h: photo!.h, lean: f.lean, leanFrom: f.leanFrom, horizonY: f.horizonY, tone: f.tone, subject: together(counted(areas(f, 0))) }; };
 function paintLists() {
-	const base = advise(shot(), exif, turn, nearEdge(now.list)), more = now.crops.length ? aboutCrop(rect(), W() / photo!.w, H() / photo!.h) : { post: [], shoot: [] }, list = (a: Advice[]) => (a.length ? el('ul', {}, ...a.map((x) => el('li', {}, say(lang, x)))) : el('p', {}, T.nothing));
-	fill('.an-lists', el('section', { id: 'an-edit' }, el('h2', {}, T.post), recoloured() && el('p', { class: 'an-small' }, ed.on() ? ed.words.page.notes : C.balance.notes), list([...base.post, ...more.post])), el('section', { id: 'an-next' }, el('h2', {}, T.shoot), list([...base.shoot, ...more.shoot])));
+	const base = advise(shot(), exif, turn, nearEdge(now.list)), more = now.crops.length ? aboutCrop(rect(), W() / photo!.w, H() / photo!.h) : { post: [], shoot: [] }, list = (a: Advice[], of: string) => (a.length ? el('ul', {}, ...a.map((x, i) => el('li', {}, tip(`${of}${i}-${x.id}`, split(say(lang, x)))))) : tip(`${of}-none`, T.nothing));
+	fill('.an-lists', el('section', { id: 'an-edit' }, el('h2', {}, T.post), recoloured() && el('p', { class: 'an-small' }, ed.on() ? ed.words.page.notes : C.balance.notes), list([...base.post, ...more.post], 'post')), el('section', { id: 'an-next' }, el('h2', {}, T.shoot), list([...base.shoot, ...more.shoot], 'shoot')));
 }
 function paintFound() {
 	const r = res!, s = now.subject, R = C.rows, other = recoloured(), again = ed.on() ? ed.tone() : wb.tone(), cam = C.camera(exif.shutter, exif.iso, exif.focal), n = r.lines.length;
@@ -661,7 +811,7 @@ function paintFound() {
 function paint() { if (!photo || !res || !first) return; now = think(); if (moved) { moved = false; note = { key: key(), words: C.movedPlace(C.methods[pick!.method].name) }; } tones.frame(turn, rect(), !!now.crops.length); ed.frame(turn, rect()); paintTurn(); paintWho(); paintPhoto(); paintBar(); paintKeys(); paintCards(); paintBuild(); paintPick(); paintPair(); paintLists(); paintFound(); paintMore(); vanish.paint(); noteCut(); seen = seenNow(); }
 
 // while the crop moves, the line under the photo and the entry in the list follow; the rest waits until it has come to rest
-const cropper = freeCrop($('.an-photo'), lang, (live) => { if (!photo || !res || !first) return; if (live) { now.crops = cropper.crops(); paintBar(); noteCut(); faceLook.follow(facesNow()); } else paint(); }, () => $<HTMLElement>('[data-k="byhand"]'));
+const cropper = freeCrop($('.an-photo'), lang, (live) => { if (!photo || !res || !first) return; if (live) { now.crops = cropper.crops(); paintAfter(); paintBar(); noteCut(); faceLook.follow(facesNow()); } else paint(); }, () => $<HTMLElement>('[data-k="byhand"]'));
 $('.an-free').append(cropper.panel);
 // the tones and the pictures of the readings share one place over the photo, so each switches the others off and the page says so
 const tones = toneView($('.an-tone'), lang, () => { wb.stop(); ed.stop(); const on = (['gaze', 'depth'] as Extra[]).filter(isOn); on.forEach(toggleExtra); if (on.length) note = { key: key(), words: toneText(lang).instead(on.map((x) => D.names[x]).join(', ')), tones: true }; else if (note?.tones) note = null; }, (switched) => { if (!photo || !res || !first) return; paintPhoto(); if (switched) { paintBar(); paintKeys(); } });
@@ -669,7 +819,7 @@ const tones = toneView($('.an-tone'), lang, () => { wb.stop(); ed.stop(); const 
 const seenNow = () => [coloursKey(wb.settings(), null), coloursKey(null, ed.settings())]; let seen = ['', ''];
 function showColours() { const k = seenNow(), light = k[1] !== seen[1], new1 = k.some((v, i) => v && v !== seen[i]), both = [toneText(lang).toBalance, ed.words.page.tonesOff]; if (new1 && tones.off()) note = { key: key(), words: both[light ? 1 : 0], tones: true }; else if (note && both.includes(note.words)) note.key = key(); seen = k; }
 // the handle rests while something else has the photo: the crop alone on the screen, or a crop that is being made by hand
-const vanish = vanishView($('.an-photo'), $('.an-vanish'), lang, () => photo && res && first && { w: photo.w, h: photo.h, turn, lines: stale ? null : res.lines, lw: res.w, lh: res.h, free: !shut() && !asking() && !cropper.open() }, () => { if (aim === 'meet' && !vanish.point()) aim = 'subject'; paint(); }, () => { freePhoto(); only = false; });
+const vanish = vanishView($('.an-photo'), $('.an-vanish'), lang, () => photo && res && first && { w: photo.w, h: photo.h, turn, lines: stale ? null : res.lines, lw: res.w, lh: res.h, free: !shut() && !asking() && !cropper.open() && !cornering }, () => { if (aim === 'meet' && !vanish.point()) aim = 'subject'; paint(); }, () => { freePhoto(); only = false; });
 const gridList = gridPanel($('.an-grids'), lang, () => { camLines = false; paintPhoto(); });
 const hand = slider('.an-turn', 'turn', C.byHand, [-10, 10, 0.1], (v) => setTurn(-v, 260));
 const boxes = ([[C.boxX, 0], [C.boxY, 1], [C.boxW, 2], [C.boxH, 3]] as [string, number][]).map(([name, i]) => slider('.an-who-box > div', `b${i}`, name, i < 2 ? [0, 100, 1] : [2, 100, 1], (v) => resize(i, v)));
@@ -685,14 +835,14 @@ const redrawn = () => { if (photo && res && now) steady(() => { showColours(); p
 /** This part has a file of its own. The page gives it the photo and hands it the presses it asks for. Everything that draws, saves or describes the photo asks it for the picture and the settings. */
 const wb = balancePart($<HTMLDetailsElement>('.an-wb'), lang, { el, fill, slider, tell }, {
 	draw() { ed.balanced(200); redrawn(); }, changed() { ed.balanced(0); renewed(); }, mixed: () => ed.on(),
-	asks() { held = drag = null; if (wb.asks()) { ed.stop(); cropper.done(); seeking = null; steady(() => { note = tones.off() ? { key: key(), words: toneText(lang).toPress, tones: true } : null; bare = true; paint(); }); show('.an-photo'); } else { if (note?.tones) note = null; steady(paint); } },
+	asks() { held = drag = null; if (wb.asks()) { ed.stop(); cropper.done(); seeking = cornering = null; steady(() => { note = tones.off() ? { key: key(), words: toneText(lang).toPress, tones: true } : null; bare = true; paint(); }); show('.an-photo'); } else { if (note?.tones) note = null; steady(paint); } },
 	opened(open) { bare = open || partOpen('ed'); if (photo && res && now) steady(() => { paintPhoto(); paintBar(); paintKeys(); }); },
 });
 // ---------- light and colour ----------
 /** The second part that changes the colours. It asks the white balance for its settings and puts both into one calculation. */
 const ed = editPart($<HTMLDetailsElement>('.an-ed'), lang, { el, fill, slider, tell }, {
 	draw: redrawn, changed: renewed, swap: () => wb.again(), balance: () => wb.settings(),
-	asks() { held = drag = null; if (ed.asks()) { wb.stop(); cropper.done(); seeking = null; steady(paint); show('.an-photo'); } else steady(paint); },
+	asks() { held = drag = null; if (ed.asks()) { wb.stop(); cropper.done(); seeking = cornering = null; steady(paint); show('.an-photo'); } else steady(paint); },
 	opened(open) { bare = open || partOpen('wb'); if (photo && res && now) steady(() => { paintPhoto(); paintBar(); paintKeys(); }); },
 	centre() { if (!photo || !res || !first || !now) return null; const b = now.subject?.box; return b ? fromFrame([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], photo.w, photo.h, turn) : [0.5, 0.5]; },
 	others: () => (here && many() ? shots.filter((s) => s !== here && !s.bad).map((s) => ({ key: s.key, name: s.name, has: !!settingsOf(s.light) })) : []),
@@ -727,7 +877,7 @@ function closeExtra(h: Helper) { h.worker?.terminate(); h.hand?.terminate(); h.w
 function toggleExtra(x: Extra) {
 	const h = helpers.get(x); if ((x === 'gaze' || x === 'depth') && note?.tones) note = null;
 	if (h) { closeExtra(h); helpers.delete(x); if (x === 'press') seeking = null; if (AT_ONCE === 1) for (const [url] of EXTRAS[x]) kept1.delete(url); askExtras(); paint(); return; }
-	const mine1: Helper = { files: null, wasm: null, done: 0, worker: null, key: NaN, hand: null, sees: NaN, trouble: false, failed: new Set() }; helpers.set(x, mine1); if (x === 'press') cropper.done();
+	const mine1: Helper = { files: null, wasm: null, done: 0, worker: null, key: NaN, hand: null, sees: NaN, trouble: false, failed: new Set() }; helpers.set(x, mine1); if (x === 'press') { cropper.done(); cornering = null; }
 	// the two pictures laid over the photo would hide each other
 	const other = ({ gaze: 'depth', depth: 'gaze' } as Partial<Record<Extra, Extra>>)[x]; if (other && isOn(other)) toggleExtra(other); if (other && tones.off()) note = { key: key(), words: toneText(lang).gone(D.names[x]), tones: true };
 	void fetchExtra(x, mine1); paint();
@@ -845,16 +995,16 @@ function saysOf(x: Extra): string {
 }
 /** The buttons stay in place while a reading loads, so a press is never lost. */
 const moreRows = (Object.keys(EXTRAS) as Extra[]).map((x) => {
-	const word = el('span'), say = el('p', { class: 'an-small' }), b = el('button', { type: 'button', class: 'an-chip', 'data-k': `e-${x}`, onclick: () => toggleExtra(x) }, x === 'forms' ? svg('svg', { viewBox: '0 0 18 8', class: 'an-swatch', 'aria-hidden': 'true' }, svg('path', { d: 'M1 4H17', class: 'an-form' })) : null, word);
-	closerList.append(el('li', {}, b, say, x === 'faceboxes' && faceLook.more())); return { x, b, word, say, said: null as number | null };
+	const word = el('span'), { box: words1, p: say, set: write } = tipBox('', lang), b = el('button', { type: 'button', class: 'an-chip', 'data-k': `e-${x}`, onclick: () => toggleExtra(x) }, x === 'forms' ? svg('svg', { viewBox: '0 0 18 8', class: 'an-swatch', 'aria-hidden': 'true' }, svg('path', { d: 'M1 4H17', class: 'an-form' })) : null, word);
+	closerList.append(el('li', {}, b, words1, x === 'faceboxes' && faceLook.more())); return { x, b, word, say, write, said: null as number | null };
 });
 let fateSaid = '';
 function paintMore() {
 	const news: string[] = [], f = facesNow(); let fate = '';
 	for (const row of moreRows) {
-		const { x, b, word, say } = row, h = helpers.get(x), waits = !!h && !sad(x, h) && (!h.files || (x === 'press' ? !pressable() : !known[x]));
+		const { x, b, word } = row, h = helpers.get(x), waits = !!h && !sad(x, h) && (!h.files || (x === 'press' ? !pressable() : !known[x]));
 		const name = `${D.names[x]}${isOn(x) ? '' : `, ${megabytes(x)}`}`, words = isOn(x) ? saysOf(x) : D.about[x];
-		b.setAttribute('aria-pressed', String(isOn(x))); if (word.textContent !== name) word.textContent = name; if (say.textContent !== words) say.textContent = words;
+		b.setAttribute('aria-pressed', String(isOn(x))); if (word.textContent !== name) word.textContent = name; row.write(isOn(x) ? [words, ''] : split(words));
 		// a result is said once for each photo: when it comes in, and when the visitor is back on a photo that was read before
 		if (!h || waits) row.said = null; else if (row.said !== keyNow()) { row.said = keyNow(); news.push(`${D.names[x]}: ${x === 'faceboxes' && f ? faceLook.found(f) : words}`); }
 		if (x === 'faceboxes' && h && !waits) fate = faceLook.fate(f);
@@ -1071,7 +1221,7 @@ function fail(s: string, other = false) {       // `other`: another file did not
 /** Another photo of the list has opened and is being measured: it shows at once, and everything around it rests until the readings are in. */
 function wait() {
 	const out = $<HTMLCanvasElement>('.an-photo canvas'), k = Math.min(1, 1600 / Math.max(photo!.w, photo!.h)); $('.an-work').inert = true; root.classList.add('an-wait');
-	$('.an-photo').style.setProperty('--r', String(photo!.w / photo!.h)); out.width = Math.round(photo!.w * k); out.height = Math.round(photo!.h * k); draw(out, onScreen(), photo!.w, photo!.h, 0); $('.an-photo svg').replaceChildren(); $('.an-map').hidden = true;
+	$('.an-sight').style.setProperty('--r', String(photo!.w / photo!.h)); $('.an-sight').classList.remove('an-both', 'an-stack'); for (const x of root.querySelectorAll<HTMLElement>('.an-says, .an-after')) x.hidden = true; out.width = Math.round(photo!.w * k); out.height = Math.round(photo!.h * k); draw(out, onScreen(), photo!.w, photo!.h, 0); $('.an-photo svg').replaceChildren(); $('.an-map').hidden = true;
 }
 /** New readings are in: everything that depends on them is drawn again. */
 function settle(still = false) {
@@ -1094,9 +1244,9 @@ async function take(blob: Blob, name: string, own: boolean, turn0 = ++opening, s
 			if (me < taken) return true;
 		}
 		// from here on the page belongs to the new photo; until now an earlier one stayed usable. It gives way to a photo chosen after it only when that one has opened
-		taken = me; liveCam.close(blob); clearTimeout(timer); if (last()) loading = false; cropper.done(); putAway(); cropper.put({ w: next.w, h: next.h, turn: 0 }, null); here = shot; { const w = wished.get(blob); if (w) layWished(w); } if (shot) { shot.w = next.w; shot.h = next.h; shot.bad = ''; } if (toldBad && !--toldBad) { told = ''; paintGet(); } photo = next; known = shot?.known ?? {}; raw = { ...next.rgb, d: next.rgb.d.slice() }; maskNow = null; seeking = null; askExtras(); exif = data; mine = own; res = first = null; stale = false; turn = 0; pieces = []; held = null; gone = null; pick = null; only = false; note = null; tell(''); mark = null; faces = null; aim = 'subject'; size = 1; drag = null; pairOf = ''; vanish.put(null); ed.open(next, raw, own, shot?.light); wb.open(next, raw, own, shot?.choice?.balance); ed.start(); tones.open({ rgb: raw, w: next.w, h: next.h }, shot?.choice?.tones); shrinkIt();
+		taken = me; liveCam.close(blob); clearTimeout(timer); if (last()) loading = false; cropper.done(); putAway(); cropper.put({ w: next.w, h: next.h, turn: 0 }, null); here = shot; { const w = wished.get(blob); if (w) layWished(w); } if (shot) { shot.w = next.w; shot.h = next.h; shot.bad = ''; } if (toldBad && !--toldBad) { told = ''; paintGet(); } photo = next; known = shot?.known ?? {}; raw = { ...next.rgb, d: next.rgb.d.slice() }; maskNow = null; seeking = null; askExtras(); exif = data; mine = own; res = first = null; stale = false; turn = 0; pieces = []; held = null; gone = null; pick = null; only = false; note = null; tell(''); mark = null; faces = null; aim = 'subject'; size = 1; drag = null; cornering = null; pairOf = ''; vanish.put(null); ed.open(next, raw, own, shot?.light); wb.open(next, raw, own, shot?.choice?.balance); ed.start(); tones.open({ rgb: raw, w: next.w, h: next.h }, shot?.choice?.tones); shrinkIt();
 		if (many() && !$('.an-work').hidden) wait(); else $('.an-work').hidden = true;
-		$('.an-before').hidden = true;       // what a visitor needs to know before the first photo makes way for the photo
+		root.classList.add('an-on'); $('.an-before').hidden = true;       // what a visitor needs to know before the first photo makes way for the photo
 		$('.an-work').classList.toggle('frame', !own);       // the site blocks the right-click menu on its own photos
 		$('.an-choose').textContent = T.another; $('.an-second').textContent = L.another; if (last()) { trouble = false; busy(true); status(T.working); }
 		const seenIt = !!shot?.first && !!shot.choice; ask({ id: ++job, wasm: wasmUrl, photo: next.rgb, key: shot?.key ?? -1, known: seenIt, model: root.dataset.model!, bytes: [Number(root.dataset.runtime), Number(root.dataset.bytes)] });
@@ -1123,14 +1273,11 @@ addEventListener('pointerdown', (e) => { const t = e.target as Element; if (e.po
 fill('.an-sources', el('h2', {}, C.sources), el('ul', {}, ...SOURCES.map((u, i) => el('li', {}, el('a', { href: u, rel: 'noopener nofollow' }, C.sourceList[i])))), el('p', {}, el('a', { href: '/analyser/NOTICE.txt' }, T.licences)));
 
 // ---------- the two layouts ----------
-// narrow: the notes about a crop come after the crops, as they do on the screen, so the keyboard meets them in the same order
-const narrow = matchMedia('(max-width: 860px)'), lay = () => { const f = document.activeElement as HTMLElement | null; ($(narrow.matches ? '.an-slot' : '.an-more')).append($('.an-pick'), $('.an-keys')); if (f && f !== document.activeElement && root.contains(f)) f.focus({ preventScroll: true }); };
-narrow.addEventListener('change', lay); lay();
 // what the photo covers at the top of a narrow screen is left free when the keyboard moves to something under it
 // when the photo and its buttons would take most of the screen (large text, a small phone), only the photo stays and the buttons scroll away
 /** A phone on its side has the photo and its buttons next to each other, so their heights do not add up. The same condition stands in Analyser.astro. */
 const side = matchMedia('(min-width: 560px) and (max-width: 860px) and (max-height: 480px)');
-const cover = () => { const a = $('.an-photo').offsetHeight, b = $('.an-under').offsetHeight, tall = narrow.matches && !side.matches && a + b > innerHeight * (asking() ? 0.8 : 0.62); root.classList.toggle('an-loose', tall); root.style.setProperty('--stage', `${!narrow.matches ? 0 : tall ? a + 8 : side.matches ? Math.max(a, b) + 17 : a + b + 17}px`); }, sized = new ResizeObserver(cover); sized.observe($('.an-photo')); sized.observe($('.an-under')); addEventListener('resize', cover);
+const cover = () => { const a = $('.an-sight').offsetHeight, b = $('.an-under').offsetHeight, part = asking() || cornering ? 0.8 : 0.62, t = narrow.matches && !asking() && !cornering ? $('.an-tabs').offsetHeight : 0, tall = narrow.matches && !side.matches && (a + b + t > innerHeight * part || (b > a * 2 && a + b + t > innerHeight * part * 0.8)); root.style.setProperty('--tabs', `${t}px`); root.classList.toggle('an-loose', tall); root.style.setProperty('--stage', `${!narrow.matches ? 0 : tall ? a + 8 : side.matches ? Math.max(a, b) + 17 : a + b + 17}px`); }, sized = new ResizeObserver(cover); sized.observe($('.an-sight')); sized.observe($('.an-under')); addEventListener('resize', cover);
 let drawn = 0; new ResizeObserver(() => { const w = sheet.clientWidth; if (w && Math.abs(w - drawn) > 2) { drawn = w; if (photo && res && now) paintPhoto(); } }).observe(sheet);
 
 // a photo opened from the site's own viewer comes by address, and only from the site's photo folder; the way back goes to a page of this site

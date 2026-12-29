@@ -1,4 +1,5 @@
 // The list of grids under the photo: a button for each, its description while it is on, and buttons for the ways round it can lie.
+import { tipBox } from '../tip.ts';
 import type { Lang } from '../../../i18n';
 import { choicesFor, OVERLAYS, overlayPath, turnsOf, type Choice, type Overlay, type Turn } from './grids.ts';
 import { gridFound, gridText, moreText, turnText } from './strings.ts';
@@ -27,15 +28,15 @@ export interface GridPanel {
 export function gridPanel(host: Element, lang: Lang, changed: () => void, { own = '', flat = false, words = {} }: PanelOptions = {}): GridPanel {
 	const M = { ...moreText(lang), ...words }, always = flat ? OVERLAYS : ALWAYS, extras = flat ? [] : EXTRA, on = new Set<Overlay>(), turns = new Map<Overlay, Turn>(); let w = 3, h = 2, x = 0, y = 0, crop = false, a = w / h, all: Choice[] = choicesFor(a);
 	const id = `an-${own}grids-label`, label = el('span', { class: 'label', id }), buttons = el('div', { class: 'an-chips' }), more = el('div', { class: 'an-chips an-do' }), notes = el('div', { class: 'an-grid-notes' }), name = (o: Overlay) => gridText(lang, o).name;
-	const part = el<HTMLDetailsElement>('details', { class: 'an-more-grids' }, el('summary', {}, M.more), el('p', { class: 'an-small' }, M.hint), more);
-	host.replaceChildren(el('div', { class: 'an-group', role: 'group', 'aria-labelledby': id }, label, buttons), flat ? el('p', { class: 'an-small' }, M.hint) : part, notes);
+	const part = el<HTMLDetailsElement>('details', { class: 'an-more-grids' }, el('summary', {}, M.more), tipBox(M.hint, lang).box, more);
+	host.replaceChildren(el('div', { class: 'an-group', role: 'group', 'aria-labelledby': id }, label, buttons), flat ? tipBox(M.hint, lang).box : part, notes);
 	// a closed part leaves nothing lying over the photo, as the part with the tones does
 	let opened = -1e3, quiet = false; part.addEventListener('click', (e) => { if ((e as MouseEvent).detail && performance.now() - opened < 400 && !(e.target as Element).closest('summary')) { e.preventDefault(); e.stopPropagation(); } }, true);       // the second click of a double click on the title does not switch on what has moved under the mouse
 	part.addEventListener('toggle', () => {
 		if (quiet) { quiet = false; return; }
 		if (!part.open) { if (EXTRA.filter((o) => on.delete(o)).length) { paint(); changed(); } return; }
 		// beside the photo this list stands in a box that scrolls by itself, so an opened part would stay below its edge
-		const pane = part.closest('.an-more'); if (!pane) return; opened = performance.now(); const a = pane.getBoundingClientRect(), b = part.getBoundingClientRect(); pane.scrollTop += Math.max(0, Math.min(b.bottom - a.bottom + 40, b.top - a.top));
+		const pane = part.closest('.an-more, .an-cam-tools'); if (!pane) return; opened = performance.now(); const a = pane.getBoundingClientRect(), b = part.getBoundingClientRect(); pane.scrollTop += Math.max(0, Math.min(b.bottom - a.bottom + 40, b.top - a.top));
 	});
 	const one = (o: Overlay) => all.find((c) => c.ids.includes(o))!, live = () => OVERLAYS.filter((o) => on.has(o) && !one(o).why), turnOf = (o: Overlay) => { const ways = turnsOf(o, a), t = turns.get(o); return t && ways.includes(t) ? t : ways[0]; };
 	/** The other grids that have the same lines in this shape. */

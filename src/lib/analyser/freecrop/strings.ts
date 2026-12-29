@@ -7,9 +7,9 @@ const words = {
 		// a crop of a method, or the photo as shot, has taken the place of the crop made by hand
 		aside: 'The crop you made by hand is put aside.', back: 'Bring back my crop by hand', other: 'Bring back my other crop by hand',
 		// why the boxes of the subjects do not move for now
-		busy: 'While you crop by hand, the boxes around the subjects cannot be moved, and dragging on the photo changes only the crop. Press Done under the photo to work with them again. The crop stays.',
+		busy: ['To move the boxes of the subjects again, press Done under the photo.', 'While you crop by hand, dragging on the photo changes only the crop. The crop stays after you press Done.'],
 		// stands in the place of the shapes for the cards, so that only one row of shapes is in use at a time
-		shapesWait: 'While you crop by hand, the shapes for your crop are under the photo. The shapes for the cards below come back here after you press Done.',
+		shapesWait: ['The shapes above belong to your crop by hand.', 'The shapes for the cards come back here after you press Done.'],
 		pressTaken: 'On. While you crop by hand, a press on the photo moves only the crop. After Done, a press looks for the thing at that place again.',
 		howMouse: 'Drag a corner or a side to change the size. Drag the inside to move the crop. Hold Shift while you drag to keep its shape.',
 		howTouch: 'Drag a corner or a side to change the size. Drag the inside to move the crop.',
@@ -21,8 +21,8 @@ const words = {
 	uk: {
 		title: 'Обрізання вручну', start: 'Обрізати вручну', edit: 'Змінити цей варіант вручну', done: 'Готово',
 		aside: 'Ваше обрізання вручну відкладено.', back: 'Відновити обрізання вручну', other: 'Відновити інше обрізання вручну',
-		busy: 'Поки ви обрізаєте вручну, перетягування на фото змінює лише рамку обрізання, а рамки об’єктів нерухомі. Щоб знову працювати з ними, натисніть «Готово» під фото. Рамка обрізання залишиться.',
-		shapesWait: 'Поки ви обрізаєте вручну, формати для вашої рамки є під фото. Формати для карток нижче повернуться сюди, коли ви натиснете «Готово».',
+		busy: ['Щоб знову рухати рамки об’єктів, натисніть «Готово» під фото.', 'Поки ви обрізаєте вручну, перетягування на фото змінює лише рамку обрізання. Після «Готово» вона залишиться.'],
+		shapesWait: ['Формати вгорі змінюють вашу рамку.', 'Формати для карток повернуться сюди, коли ви натиснете «Готово».'],
 		pressTaken: 'Увімкнено. Поки ви обрізаєте вручну, натискання на фото рухає лише рамку обрізання. Після «Готово» натискання знову шукатиме предмет у цьому місці.',
 		howMouse: 'Щоб змінити розмір, потягніть за кут або сторону. Щоб пересунути рамку, потягніть усередині неї. Якщо під час цього тримати Shift, формат рамки не зміниться.',
 		howTouch: 'Щоб змінити розмір, потягніть за кут або сторону. Щоб пересунути рамку, потягніть усередині неї.',

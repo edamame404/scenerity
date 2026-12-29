@@ -3,6 +3,7 @@
 // The place is kept in shares of the photo as shot, so it goes with the photo when the photo is turned.
 // The place the page found and the one the visitor marked are kept side by side and one of them is shown, so a new search takes neither away.
 // While the part is closed nothing of it lies over the photo. The place itself stays, and so does a crop that is placed by it.
+import { tipBox } from '../tip.ts';
 import type { Lang } from '../../../i18n';
 import { fromFrame, toFrame } from '../cut.ts';
 import type { Seg } from '../lines.ts';
@@ -51,7 +52,7 @@ export function vanishView(stage: HTMLElement, host: HTMLElement, lang: Lang, no
 	const showLines = chip('vp-lines', T.lines, () => { s.lines = !s.lines; changed(); }), showGrid = chip('vp-grid', T.grid, () => { s.grid = !s.grid; changed(); });
 	const status = el('p', { role: 'status' }), check = el('p', { class: 'an-small' }, T.check), across = slider('vp-x', T.across, -100, 200, (v) => go(v / 100, null)), down = slider('vp-y', T.down, -100, 200, (v) => go(null, v / 100)), parts = slider('vp-n', T.steps, 2, 12, (v) => { s.steps = v; soon(); });
 	const small = (text: string) => el('p', { class: 'an-small' }, text), dragHelp = el('p', { class: 'an-small', id: 'an-vp-drag' }, T.drag), dragOut = small(T.dragOut), toCrop = small(''), gridBox = el('div', {}, el('p', { class: 'an-small' }, T.gridHow), parts.box), more = el('div', {}, el('div', { class: 'an-chips an-do' }, showLines, showGrid), gridBox, dragHelp, across.box, down.box, dragOut, toCrop);
-	const box = el('details', { class: 'an-vp-box' }, el('summary', {}, T.title), small(T.about), el('div', { class: 'an-chips an-do' }, find, own, away), status, check, more); host.replaceChildren(box);
+	const box = el('details', { class: 'an-vp-box' }, el('summary', {}, T.title), tipBox(T.about, lang).box, el('div', { class: 'an-chips an-do' }, find, own, away), status, check, more); host.replaceChildren(box);
 	box.addEventListener('toggle', () => { if (at() && now()) changed(); });
 	const handle = el('button', { type: 'button', class: 'an-vp', 'data-k': 'vp', 'aria-describedby': 'an-vp-drag' }); handle.hidden = true; stage.append(handle);
 

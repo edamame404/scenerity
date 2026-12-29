@@ -1,5 +1,6 @@
 // The crop made by hand on the page: a layer over the photo and a panel of buttons and sliders. All geometry is in crop.ts.
 // The layer lies on top of the photo's own drawing while it is open, so a press reaches either the crop or the subject boxes and never both.
+import { tipBox } from '../tip.ts';
 import type { Lang } from '../../../i18n';
 import type { Box } from '../core.ts';
 import { SHAPES, type Crop, type Method } from '../crops.ts';
@@ -76,7 +77,7 @@ export function freeCrop(host: HTMLElement, lang: Lang, changed: (live: boolean)
 	});
 	const said = el('p', { class: 'an-small sr-only', role: 'status' }), closed = (title: string, ...kids: Node[]) => el('details', { class: 'fc-more' }, el('summary', {}, title), ...kids);
 	// the button that opens and closes all this belongs to the page and stands under the photo
-	const panel = el('section', { class: 'fc-panel', 'aria-label': T.title }, el('p', { class: 'an-small' }, finger.matches ? T.howTouch : T.howMouse),
+	const panel = el('section', { class: 'fc-panel', 'aria-label': T.title }, tipBox(finger.matches ? T.howTouch : T.howMouse, lang).box,
 		group('shape', T.shape, ...shapes.map((x) => x.b)), el('div', { class: 'an-chips an-do' }, button(T.whole, () => { const { W, H } = size(); move({ x: 0, y: 0, w: W, h: H }, lock !== 'free'); })),
 		closed(T.grids, el('div', { class: 'an-chips an-do' }, ...sets.map((x) => x.b), spin)), closed(T.exact, el('p', { class: 'an-small' }, T.howKeys), el('div', { class: 'fc-sliders' }, ...sliders.map((s) => s.row))), el('p', { id: `${id}-keys`, hidden: '' }, T.howKeys), said);
 	panel.hidden = true;

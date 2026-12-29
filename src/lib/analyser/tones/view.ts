@@ -1,4 +1,5 @@
 // The buttons and sliders of the tone view, and the picture it gives the page to draw. Everything is made once and stays in the page, so a slider is never taken out of the hand.
+import { tipBox } from '../tip.ts';
 import { canvas } from '../cut.ts';
 import type { Box } from '../core.ts';
 import type { Rgb } from '../maps.ts';
@@ -48,7 +49,7 @@ export function toneView(host: HTMLElement, lang: string, begins: () => void, ch
 	const RULES: Rule[] = ['steps', 'areas'], rules = RULES.map((r) => chip(S[r], `tone-${r}`, () => rule(r)));
 	const sums = make('p', { class: 'an-tones' }), flat = make('p', { class: 'an-small' }), places = make('span', { class: 'label', id: 'an-tone-r' }), scale = make('p', { class: 'an-small' }), said = make('p', { class: 'sr-only', role: 'status' });
 	const more = make('div', {}, ...slides.map((s) => s.box), sums, flat, make('div', { class: 'an-group', role: 'group', 'aria-labelledby': places.id }, places, make('div', { class: 'an-chips' }, ...rules)), scale);
-	const box = make('details', { class: 'an-tone-box' }, make('summary', {}, S.title), make('p', { class: 'an-small' }, S.hint), make('div', { class: 'an-chips an-do', role: 'group', 'aria-label': S.title }, ...looks), more) as HTMLDetailsElement;
+	const box = make('details', { class: 'an-tone-box' }, make('summary', {}, S.title), tipBox(S.hint, lang).box, make('div', { class: 'an-chips an-do', role: 'group', 'aria-label': S.title }, ...looks), more) as HTMLDetailsElement;
 	host.replaceChildren(box, said);       // the spoken line stands beside the part: a screen reader gets nothing from inside a closed one
 	// a closed part leaves nothing lying over the photo
 	box.addEventListener('toggle', () => { if (box.open || look === 'photo') return; look = 'photo'; now(); tell(); });

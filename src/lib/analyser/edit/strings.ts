@@ -17,7 +17,7 @@ const enPct = share('.', 'under'), ukPct = share(',', 'менше ніж');
 
 const en = {
 	title: 'Light and colour',
-	line: 'Every slider starts at 0, which is the photo as shot. When you move one, the photo changes right away. Your original file is never changed, and everything stays on your device.',
+	line: 'Move a slider, and the photo changes right away. At 0 it is as shot. Your original file is never changed, and everything stays on your device.',
 	groups: { light: 'Light', colour: 'Colour', detail: 'Detail', finish: 'Finish', more: 'More: white, black, curve' },
 	about: 'What it does', aboutOf: (name: string) => `What it does: ${name}`, does: 'What it does', costs: 'What it costs',
 	value: value('.'), pct: enPct,
@@ -54,7 +54,7 @@ const en = {
 		bits: 'An ordinary photo file holds 256 steps from dark to light for red, for green and for blue (8 bits). A strong change joins some of them and pulls others apart, and a wide jump can show as bands in a clear sky. A RAW file holds many more steps, and this page does not open RAW files.',
 	},
 	full: {
-		title: 'At full size', line: 'This window shows a piece of the photo with every pixel in its real size. Sharpness and noise reduction change single pixels, so in the small photo on this page they are hardly visible.',
+		title: 'At full size', line: 'A piece of the photo with every pixel in its real size. Sharpness and noise reduction change single pixels, so in the small photo on this page they are hardly visible.',
 		before: 'Before', after: 'After', choose: 'Choose the place', asks: 'Press the photo where you want to look closer.', stop: 'Stop choosing', stopped: 'Choosing is off.', across: 'Across', down: 'Down',
 		at: (x: number, y: number) => `The window shows a place ${Math.round(x * 100)}% from the left and ${Math.round(y * 100)}% from the top.`, picture: (when: string) => `A piece of the photo at full size: ${when}`, working: 'Reading this piece.', failed: 'This piece could not be read. If the file was moved or renamed after you opened it, put it back as it was and choose the place again.',
 	},
@@ -74,7 +74,7 @@ const en = {
 		caption: 'With your choices, light and colour changed.', captionBoth: 'With your choices, light, colour and white balance changed.', whole: 'Whole photo',
 		notes: 'The notes about light and colour in this list are about the photo as shot.', numbers: 'Light and colour with your changes', rest: 'Lines and subjects were measured in the photo as you opened it. Changes in light and colour do not move them.',
 		row: 'light and colour changed', site: 'This photo belongs to the site. You can try the sliders on it, and it cannot be saved here.',
-		bare: 'The straight lines are hidden while Light and colour is open, because they cover the colours. The button “straight lines” under “Lines on the photo” brings them back.',
+		bare: 'The straight lines are hidden here, because they cover the colours. They come back in the other tabs.',
 		tonesOff: 'The tones are switched off, so that you can see the light and colour of the photo.',
 		save: 'The copy has the light and colour you set here, worked out from your original file at full size. Fine texture can look slightly different there than in the smaller photo on this page. A JPEG is compressed again, which changes its pixels a little.',
 		/** Between other tags of a file name. Plain letters only. */
@@ -84,7 +84,7 @@ const en = {
 export type EditText = typeof en;
 const uk: EditText = {
 	title: 'Світло й колір',
-	line: 'Кожен повзунок починається з 0, тобто з фото, як його знято. Коли ви рухаєте повзунок, фото одразу змінюється. Ваш оригінальний файл залишається без змін, і все відбувається на вашому пристрої.',
+	line: 'Рухайте повзунок, і фото одразу зміниться. На позначці 0 воно таке, як його знято. Ваш оригінальний файл залишається без змін, і все відбувається на вашому пристрої.',
 	groups: { light: 'Світло', colour: 'Колір', detail: 'Деталі', finish: 'Завершення', more: 'Ще: біле, чорне, крива' },
 	about: 'Що змінює', aboutOf: (name) => `Що змінює: ${name}`, does: 'Що змінює', costs: 'Чого це коштує',
 	value: value(','), pct: ukPct,
@@ -118,7 +118,7 @@ const uk: EditText = {
 		bits: 'Звичайний файл фото має 256 рівнів від темного до світлого для червоного, для зеленого й для синього (8 біт). Сильна зміна зливає одні рівні й розсуває інші, і великий стрибок може бути видно як смуги на чистому небі. Файл RAW має набагато більше рівнів, але ця сторінка не відкриває RAW.',
 	},
 	full: {
-		title: 'У повному розмірі', line: 'Це вікно показує частину фото, на якій кожен піксель має справжній розмір. Різкість і зменшення шуму змінюють окремі пікселі, тому на зменшеному фото на цій сторінці їх майже не видно.',
+		title: 'У повному розмірі', line: 'Частина фото, на якій кожен піксель має справжній розмір. Різкість і зменшення шуму змінюють окремі пікселі, тому на зменшеному фото на цій сторінці їх майже не видно.',
 		before: 'До', after: 'Після', choose: 'Обрати місце', asks: 'Натисніть на фото там, де хочете роздивитися ближче.', stop: 'Скасувати вибір', stopped: 'Вибір місця скасовано.', across: 'По горизонталі', down: 'По вертикалі',
 		at: (x, y) => `Вікно показує місце за ${Math.round(x * 100)}% від лівого краю і ${Math.round(y * 100)}% від верхнього.`, picture: (when) => `Частина фото в повному розмірі: ${when}`, working: 'Читаю цю частину.', failed: 'Цю частину не вдалося прочитати. Якщо після відкриття файл перемістили або перейменували, поверніть його на старе місце під старою назвою й оберіть місце ще раз.',
 	},
@@ -137,7 +137,7 @@ const uk: EditText = {
 		caption: 'Світло й колір змінено за вашим вибором.', captionBoth: 'Світло, колір і баланс білого змінено за вашим вибором.', whole: 'Усе фото',
 		notes: 'Примітки про світло й колір у цьому списку стосуються фото, як його знято.', numbers: 'Світло й колір із вашими змінами', rest: 'Лінії та об’єкти виміряно на фото, яке ви відкрили. Зміни світла й кольору їх не зсувають.',
 		row: 'світло й колір змінено', site: 'Це фото належить сайту. На ньому можна спробувати повзунки, але зберегти його тут не можна.',
-		bare: 'Прямі лінії приховано, поки відкрито «Світло й колір», бо вони закривають кольори. Їх знову покаже кнопка «прямі лінії» у групі «Лінії на фото».',
+		bare: 'Прямі лінії тут приховано, бо вони закривають кольори. В інших вкладках вони з’являться знову.',
 		tonesOff: 'Тони вимкнено, щоб на фото було видно світло й колір.',
 		save: 'Копія має світло й колір, які ви тут налаштували, обчислені з вашого оригінального файлу в повному розмірі. Дрібна фактура в ній може трохи відрізнятися від зменшеного фото на цій сторінці. JPEG стискається ще раз, і це трохи змінює пікселі.',
 		fileTag: 'svitlo-kolir',

@@ -2,11 +2,12 @@
 // To that it adds the tilt of the camera, a subject that the finder suggests or the visitor marks, and the way to a frame the visitor picked.
 // The rule of the app holds here too: everything is off until the visitor turns it on, no frame is picked for them, and only their press takes the photo.
 // The picture never leaves the device. The photo goes to `onPhoto` as a file, and the page adds it to its list like any other. Until the visitor saves it, it exists only in the page, and `original` says so.
+import { split, tipBox, type Tip } from '../tip.ts';
 import './live-camera.css';
 import { MODEL, together, type Box, type Subject } from '../core.ts';
 import { framesOf, hitsOf, METHODS, SHAPES, tighter, type Crop, type Method, type NoCrop, type SpotId, type Target } from '../crops.ts';
 import { canvas } from '../cut.ts';
-import { chooserText } from '../strings.ts';
+import { chooserText, text as pageText } from '../strings.ts';
 import { gridPanel, type Laid } from '../grids-compare/grid-panel.ts';
 import { evenSteps, moveCut, paintTones, readTones, SOFT, type Cuts, type Look } from '../tones/tones.ts';
 import { toneText } from '../tones/strings.ts';
@@ -30,6 +31,8 @@ type Kid = Node | string | null | false | undefined;
 /** The motion sensor as it is on an iPhone: it asks for permission, and only inside a press. */
 type Sensor = typeof DeviceOrientationEvent & { requestPermission?: () => Promise<'granted' | 'denied'> };
 
+/** What the button does and how much it downloads stay in view, the rest is folded. */
+function followTip(text: string): Tip { const [does, guess, bytes, ...more] = text.split(/(?<=\.)\s+(?=[A-ZА-ЯІЇЄҐ])/u); return bytes ? [`${does} ${bytes}`, [guess, ...more].join(' ')] : split(text); }
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, props: Record<string, unknown> = {}, ...kids: Kid[]): HTMLElementTagNameMap[K] {
 	const e = document.createElement(tag);
 	for (const [k, v] of Object.entries(props)) { if (v === null || v === undefined || v === false) continue; if (k.startsWith('on')) e.addEventListener(k.slice(2), v as EventListener); else if (k === 'class') e.className = String(v); else e.setAttribute(k, v === true ? '' : String(v)); }
@@ -69,6 +72,8 @@ export function liveCamera(host: HTMLElement, o: CameraOptions) {
 	const chip = (k: string, label: string, pressed: boolean, act: () => void, disabled = false) => el('button', { type: 'button', class: 'an-chip', 'data-k': k, 'aria-pressed': String(pressed), disabled, onclick: act }, label);
 	const group = (label: string, ...kids: Kid[]) => { const g = `${id}-g${++count}`; return el('div', { class: 'an-group', role: 'group', 'aria-labelledby': g }, el('span', { class: 'label', id: g }, label), el('div', { class: 'an-chips' }, ...kids)); };
 	const small = (s: string) => el('p', { class: 'an-small' }, s);
+	/** A hint with its first sentence in view and the rest folded. Each is made once, so an opened one stays open when its part is drawn again. */
+	const hints = new Map<string, ReturnType<typeof tipBox>>(), hint = (k: string, t: Tip | string) => { let b = hints.get(k); if (b) b.set(t); else hints.set(k, b = tipBox(t, o.lang)); return b.box; };
 	/** Fills a part of the page and gives the keyboard focus back to the button that had it, or to “Mark what is in the middle” when the part is empty now. Does nothing when the same is there already: a reading comes several times a second. */
 	const last = new WeakMap<HTMLElement, string>();
 	function fill(box: HTMLElement, key: string, make: () => Kid[]) {
@@ -110,12 +115,12 @@ export function liveCamera(host: HTMLElement, o: CameraOptions) {
 	function recover() { const b = picture.getBoundingClientRect(); if (stream && !fresh && b.bottom > 0 && b.top < innerHeight && (b.top < 0 || b.bottom > innerHeight)) show('auto'); }
 	flat.addEventListener('change', () => { seat(); recover(); });
 	const hand = [slider('x', T.handX, [0, 100, 1], (v) => byHand((b) => placed(v / 100, (b[1] + b[3]) / 2, sizeOf(b), steep()))), slider('y', T.handY, [0, 100, 1], (v) => byHand((b) => placed((b[0] + b[2]) / 2, v / 100, sizeOf(b), steep()))), slider('s', T.handSize, [20, 100, 1], (v) => byHand((b) => placed((b[0] + b[2]) / 2, (b[1] + b[3]) / 2, v / 100, steep())))];
-	pHand.append(small(T.handHint), ...hand.map((h) => h.box));
+	pHand.append(hint('handHint', T.handHint), ...hand.map((h) => h.box));
 	const size = slider('tight', T.handSize, [20, 100, 1], (v) => {
 		const f = v / 100 / tight, spot = picked?.split('|')[1], c = places().find((p) => p.spot === spot), b = theFrame(); tight = v / 100; size.set(v, `${v}%`);
 		if (c) setFrame(picked!, tighter(c, tight).rect); else if (goal && b) { const x = b[0] + goal.x * (b[2] - b[0]), y = b[1] + goal.y * (b[3] - b[1]); setFrame(picked!, [x - (x - b[0]) * f, y - (y - b[1]) * f, x + (b[2] - x) * f, y + (b[3] - y) * f]); }       // a place that is gone for a moment: the subject keeps its place in the frame
 		paintFrame();
-	}); size.set(100, '100%'); pTight.append(size.box, small(T.tightHint));
+	}); size.set(100, '100%'); pTight.append(size.box, hint('tightHint', T.tightHint));
 	/** The place and the size of the box marked last, for those who cannot press or drag on the picture. The words are those of the photo page. */
 	const latest = () => marks.find((m) => m.id === newest) ?? marks.at(-1), boxSlides = [C.boxX, C.boxY, C.boxW, C.boxH].map((name, i) => slider(`box${i}`, name, i < 2 ? [0, 100, 1] : [5, 100, 1], (v) => {
 		const k = latest(); if (!k) return; const [x0, y0, x1, y1] = k.box, m = [(x0 + x1) / 2, (y0 + y1) / 2, Math.min(1, x1 - x0), Math.min(1, y1 - y0)]; m[i] = v / 100;
@@ -126,8 +131,8 @@ export function liveCamera(host: HTMLElement, o: CameraOptions) {
 	const gridList = gridPanel(pGrid, o.lang, () => { paintGrid(); }, { own: `cam${count}-`, flat: true, words: T.lines });
 	/** The tones: a small copy of the picture, a few times a second, in two or three greys. */
 	const thinTone = canvas(1, 1), toneSlides = [0, 1].map((i) => slider(`tone${i}`, '', [1, 99, 1], (v) => { if (look3 !== 'photo') { cuts[look3] = moveCut(cuts[look3], i, v); toned = 0; paintTone(); } })), toneChips = el('div'), toneMore = el('div', { hidden: true }, ...toneSlides.map((x) => x.box)), toneScale = small('');
-	toneMore.append(toneScale); pTone.append(toneChips, toneMore, small(T.toneHint));
-	const zoom = slider('zoom', T.zoom, [1, 2, 0.1], (v) => { stream?.getVideoTracks()[0]?.applyConstraints({ advanced: [{ zoom: v } as MediaTrackConstraintSet] }).then(() => zoom.set(v, T.zoomNow(v / zoomFrom)), () => {}); }); let zoomFrom = 1; pZoom.append(zoom.box, small(T.zoomHint));
+	toneMore.append(toneScale); pTone.append(toneChips, toneMore, hint('toneHint', T.toneHint));
+	const zoom = slider('zoom', T.zoom, [1, 2, 0.1], (v) => { stream?.getVideoTracks()[0]?.applyConstraints({ advanced: [{ zoom: v } as MediaTrackConstraintSet] }).then(() => zoom.set(v, T.zoomNow(v / zoomFrom)), () => {}); }); let zoomFrom = 1; pZoom.append(zoom.box, hint('zoomHint', T.zoomHint));
 
 	const W = () => video.videoWidth || 4, H = () => video.videoHeight || 3;
 	/** The shape that is chosen: 0 is the one the camera gives. `steep` is its height for a width of 1, both in shares of the picture. */
@@ -195,7 +200,7 @@ export function liveCamera(host: HTMLElement, o: CameraOptions) {
 		c.width = 0; if (me !== ticket) return; taking = false;
 		if (!blob) { note(T.notTaken); outOfSight(); return; }
 		const d = new Date(), two = (n: number) => String(n).padStart(2, '0');
-		close(); note([T.taken, with_.shape !== 'photo' && T.takenShape(shapeName(with_.shape), C.methods.even.name), with_.lines.on.length && (with_.shape === 'photo' ? T.takenLines : T.takenLinesIn(C.methods.even.name, C.only)), with_.subjects && T.takenSubjects].filter(Boolean).join(' '));
+		close(); note([T.taken, with_.shape !== 'photo' && T.takenShape(shapeName(with_.shape), C.methods.even.name), with_.lines.on.length && (with_.shape === 'photo' ? T.takenLines : T.takenLinesIn(C.methods.even.name, C.only, pageText(o.lang).after)), with_.subjects && T.takenSubjects].filter(Boolean).join(' '));
 		const f = new File([blob], `camera-${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}-${two(d.getHours())}${two(d.getMinutes())}${two(d.getSeconds())}.jpg`, { type: blob.type, lastModified: d.getTime() }); photos.set(f, false); coming.push(f); o.onPhoto(f, with_);
 	}
 
@@ -412,17 +417,17 @@ export function liveCamera(host: HTMLElement, o: CameraOptions) {
 	}
 	const tell = (v: Way) => (v.id === 'aim' ? T.way.aim(v) : v.id === 'same' ? T.way.same(form !== 'photo') : T.way[v.id](v.size, !pZoom.hidden, form !== 'photo'));
 	function paintLevel() {
-		const hint = level === 'off' ? '' : level === 'on' ? T.levelHint : T.levelState[level];
+		const words = level === 'off' ? '' : level === 'on' ? T.levelHint : T.levelState[level];
 		parts.level.set(level === 'on' || level === 'flat' ? T.isOn : '');
-		fill(pLevel, level, () => [group(T.levelTitle, chip('level', T.level, level === 'on' || level === 'flat' || level === 'asking', toggleLevel)), hint && el('p', { class: 'an-small', role: level === 'on' ? null : 'status' }, hint)]);
+		fill(pLevel, level, () => [group(T.levelTitle, chip('level', T.level, level === 'on' || level === 'flat' || level === 'asking', toggleLevel)), level === 'on' ? hint('levelHint', words) : words && el('p', { class: 'an-small', role: 'status' }, words)]);
 	}
 	/** What the chosen method does, in the words of the page, and what studies found about it. */
 	const about = (m: Method, several: boolean) => { const M = C.methods[m]; return `${forFrame(o.lang, several && each && m !== 'even' && m !== 'fill' ? (m === 'centre' ? M.how(C.thingName.group) : `${M.how(C.thingName.object)} ${m === 'spiral' ? C.severalCurve : C.severalLines}`) : M.how(several ? C.thingName.group : C.thingName.subject))} ${M.found}`; };
 	function paintFrame() {
 		const k = basis(), have = !!k, gone = !k || performance.now() - k.t >= PAUSE, there = marks.length > 0 || visible().length > 0 || !!counted?.size, n = several(), many = n > 1, p = placesNow(), list = spots(), no = typeof p === 'string' ? forFrame(o.lang, C.why[p]) : T.noPlaces;       // `gone`: out of sight for longer than a moment, or switched off
 		fill(pFrame, `${have}|${gone}|${there}|${picked}|${method}|${each}|${many}|${form}|${no}|${list}`, () => [
-			group(T.frame, chip('f-none', T.noFrame, !picked, () => { dropFrame(); dirty = true; paint(); }), chip('f-hand', T.byHand, picked === 'hand', () => { const b = theFrame(); setFrame('hand', b ? placed((b[0] + b[2]) / 2, (b[1] + b[3]) / 2, sizeOf(b), steep()) : placed(0.5, 0.5, 0.7, steep())); paint(); }, !have)), small(!gone ? T.frameHint : there ? T.frameOff : T.frameNeeds),
-			group(T.frameMethod, ...METHODS.map((m) => chip(`cm-${m}`, C.methods[m].name, method === m, () => { method = method === m ? null : m; recent.clear(); if (picked !== 'hand') putAway(); dirty = true; paint(); }))), !method && small(T.methodHint),
+			group(T.frame, chip('f-none', T.noFrame, !picked, () => { dropFrame(); dirty = true; paint(); }), chip('f-hand', T.byHand, picked === 'hand', () => { const b = theFrame(); setFrame('hand', b ? placed((b[0] + b[2]) / 2, (b[1] + b[3]) / 2, sizeOf(b), steep()) : placed(0.5, 0.5, 0.7, steep())); paint(); }, !have)), !gone ? hint('frameHint', T.frameHint) : small(there ? T.frameOff : T.frameNeeds),
+			group(T.frameMethod, ...METHODS.map((m) => chip(`cm-${m}`, C.methods[m].name, method === m, () => { method = method === m ? null : m; recent.clear(); if (picked !== 'hand') putAway(); dirty = true; paint(); }))), !method && hint('methodHint', T.methodHint),
 			method && el('p', {}, el('b', {}, C.methods[method].name), `. ${about(method, many)}`),
 			method && many && method !== 'even' && method !== 'fill' ? group(T.apart, chip('ca-each', C.each, each, () => { each = true; if (picked !== 'hand') putAway(); dirty = true; paint(); }), chip('ca-group', C.together, !each, () => { each = false; if (picked !== 'hand') putAway(); dirty = true; paint(); })) : null,
 			have && method && list.length ? group(T.frameGrid(C.methods[method].name), ...list.map((v) => chip(`f-${method}-${v}`, placeName(v), picked === `${method}|${v}`, () => { const now = places().find((c) => c.spot === v); if (picked === `${method}|${v}`) dropFrame(); else if (now) setFrame(`${method}|${v}`, tighter(now, tight).rect); else { dropFrame(); away = T.noPlaceNow; } dirty = true; paint(); }))) : null,
@@ -437,10 +442,10 @@ export function liveCamera(host: HTMLElement, o: CameraOptions) {
 		if (!stream) return; basis();
 		const found = seen.length + missing().length, said = trouble ? T.notFollowed : !following ? '' : !readings ? null : found ? T.found(found) : T.nothing;
 		paintGrid(); paintLevel(); paintTone(); dirty = true; parts.form.set(form === 'photo' ? '' : shapeName(form));
-		fill(pForm, form, () => [group(T.form, ...SHAPES.map((x) => chip(`cs-${x.id}`, shapeName(x.id), form === x.id, () => setForm(x.id)))), small(T.formHint)]);
+		fill(pForm, form, () => [group(T.form, ...SHAPES.map((x) => chip(`cs-${x.id}`, shapeName(x.id), form === x.id, () => setForm(x.id)))), hint('formHint', T.formHint)]);
 		fill(pFollow, `${following}|${said}|${boxing}|${picked === 'hand'}`, () => { if (said === null && !progress.textContent) progress.textContent = loadedOnce ? T.looking : T.loading(0); return [
-			group(T.ownTitle, chip('box', T.boxIt, boxing, () => { boxing = !boxing; rubber = null; if (boxing) picture.scrollIntoView({ block: 'nearest' }); paint(); }), el('button', { type: 'button', class: 'an-chip', 'data-k': 'middle', onclick: () => markThing(around([0.5, 0.5])) }, T.markMiddle)), el('p', { class: 'an-small', role: boxing ? 'status' : null }, boxing ? T.boxNow : picked === 'hand' ? T.ownHand : T.ownHint),
-			group(T.followTitle, chip('follow', T.follow, following, toggleFollow)), small(T.followHint((o.bytes[0] + o.bytes[1]) / 1e6)), said === null ? el('p', { class: 'an-small' }, progress) : said ? el('p', { class: 'an-small', role: 'status' }, said) : null]; });
+			group(T.ownTitle, chip('box', T.boxIt, boxing, () => { boxing = !boxing; rubber = null; if (boxing) picture.scrollIntoView({ block: 'nearest' }); paint(); }), el('button', { type: 'button', class: 'an-chip', 'data-k': 'middle', onclick: () => markThing(around([0.5, 0.5])) }, T.markMiddle)), !boxing && picked !== 'hand' ? hint('ownHint', T.ownHint) : el('p', { class: 'an-small', role: boxing ? 'status' : null }, boxing ? T.boxNow : T.ownHand),
+			group(T.followTitle, chip('follow', T.follow, following, toggleFollow)), hint('followHint', followTip(T.followHint((o.bytes[0] + o.bytes[1]) / 1e6))), said === null ? el('p', { class: 'an-small' }, progress) : said ? el('p', { class: 'an-small', role: 'status' }, said) : null]; });
 		paintWhich();
 	}
 	/** The list of the things, the sliders of the box marked last, and the frames: all that says where something is. The list keeps its order, and a thing that is out of sight for a moment keeps its words. */
@@ -448,7 +453,7 @@ export function liveCamera(host: HTMLElement, o: CameraOptions) {
 		const t = performance.now(), mid = (b: Box) => T.where((b[0] + b[2]) / 2, (b[1] + b[3]) / 2), finds = [...visible().filter((x) => x.id > 0), ...missing()].sort((a, b) => a.id - b.id);
 		const list = [...marks.map((m) => ({ id: m.id, on: counted?.has(m.id) ?? true, where: m.lost && t - m.left >= PAUSE ? T.unseen : mid(m.box) })), ...finds.map((x) => ({ id: x.id, on: counts(x), where: T.where(...x.centre) }))], listed = list.length > 1 || marks.length > 0;
 		const one = ({ id, on, where }: (typeof list)[0]) => { const name = C.subjectNo(letter({ id })), k = chip(`ct-${id}`, `${name}, ${where}`, on, () => toggleThing(id)); return id > 0 ? k : el('span', { class: 'an-item' }, k, el('button', { type: 'button', class: 'an-chip', 'data-k': `cx-${id}`, 'aria-label': T.unmark(name), onclick: () => unmark(id) }, '×')); };
-		fill(pWhich, listed ? list.map((x) => `${x.id}${letter(x)}${x.on}${x.where}`).join() : '', () => (listed ? [group(T.which, ...list.map(one)), small(T.whichHint)] : []));
+		fill(pWhich, listed ? list.map((x) => `${x.id}${letter(x)}${x.on}${x.where}`).join() : '', () => (listed ? [group(T.which, ...list.map(one)), hint('whichHint', T.whichHint)] : []));
 		const k = latest(), inside = pBox.contains(document.activeElement); pBox.hidden = !k; if (!k && inside) pFollow.querySelector<HTMLElement>('[data-k="middle"]')?.focus({ preventScroll: true });
 		if (k) { const b = k.box, title = C.adjust(C.subjectNo(letter(k))); if (boxName.textContent !== title) boxName.textContent = title; [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2, b[2] - b[0], b[3] - b[1]].forEach((v, i) => { const p = Math.round(Math.min(1, Math.max(0, v)) * 100); boxSlides[i].set(p, `${p}%`); }); }
 		paintFrame();
