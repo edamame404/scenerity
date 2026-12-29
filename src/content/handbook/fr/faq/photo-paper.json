@@ -1,0 +1,25 @@
+{
+	"_source": "bbf3890c6650",
+	"items": [
+		{
+			"q": "Peut-on imprimer des photos sur du papier ordinaire ?",
+			"a": "Une imprimante à jet d’encre peut imprimer une photo sur du papier de bureau, et le résultat n’aura pas le même aspect que sur du papier photo. Un [centre de conservation](https://nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.4-creating-long-lasting-inkjet-prints) américain écrit que le papier pour jet d’encre muni d’un revêtement donne une plus grande étendue de couleurs et que l’encre y bave moins. Il dit aussi que des substances du papier de bureau, dont la lignine du bois, finissent par détruire l’image."
+		},
+		{
+			"q": "Quelle est la différence entre papier lustré, satiné et perlé ?",
+			"a": "Les trois noms désignent une brillance située entre le brillant et le mat. Le nom seul ne vous dit pas à quel point le papier brille, ni ce que l’on sent en touchant la surface. Le jeu d’échantillons d’un laboratoire, incliné sous une même lampe, montre la différence."
+		},
+		{
+			"q": "Quel papier photo donne moins de reflets sous verre ?",
+			"a": "Le papier mat a peu de reflets, parce que sa surface disperse la lumière. PermaJet, un vendeur de papier, juge le brillant moins adapté sous verre, et ajoute que le noir sort plus clair sur le mat. Le verre reflète lui aussi, quel que soit le papier, et certains [verres d’encadrement](handbook:framing-and-hanging) ont un traitement qui réduit ces reflets."
+		},
+		{
+			"q": "Que veut dire « sans OBA » sur un papier photo ?",
+			"a": "« Sans OBA » veut dire que le papier ne contient pas d’azurants optiques, des substances qui transforment la lumière ultraviolette, invisible, en lumière bleue. Un tel papier peut paraître plus chaud à côté d’une feuille azurée. Le laboratoire Aardenburg Imaging a observé un jaunissement supplémentaire après une exposition à la lumière sur des papiers avec azurants. Certains papiers répandus ne l’ont pas montré, et aucun papier sans azurants non plus."
+		},
+		{
+			"q": "Que veut dire RC sur un papier photo ?",
+			"a": "RC est l’abréviation de l’anglais « resin-coated » : le papier se trouve entre deux minces couches de plastique. Le dos est lisse et a le toucher du plastique. En [chambre noire](handbook:first-darkroom-print), le plastique fait gagner du temps : le guide d’Ilford prévoit 2 minutes de lavage pour un tel tirage, et la fiche d’Ilford pour un papier sans plastique indique 60 minutes de lavage simple."
+		}
+	]
+}

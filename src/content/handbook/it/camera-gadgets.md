@@ -4,7 +4,7 @@ Una piccola fotocamera digitale è una catena di poche parti. L’obiettivo proi
 
 Sul sito di riparazioni iFixit è stata smontata una fotocamera usata. Dentro c’erano una batteria, una scheda elettronica con un solo chip principale, uno schermo su un cavo piatto e un minuscolo modulo fotocamera da 0,3 megapixel.
 
-**Lascia chiusa la custodia.** Un flash ha un componente che accumula elettricità (condensatore). L’Università del Colorado avverte che quello di una fotocamera usa e getta si carica a oltre 300 volt e può dare una scossa dolorosa anche dopo che la batteria è stata tolta.
+**Lascia chiuso l’involucro.** Un flash ha un componente che accumula elettricità (condensatore). L’Università del Colorado avverte che quello di una fotocamera usa e getta si carica a oltre 300 volt e può dare una scossa dolorosa anche dopo che la batteria è stata tolta.
 
 [[booth]]
 
@@ -31,7 +31,9 @@ Molte fotocamere fatte in casa uniscono quattro parti comprate: un piccolo compu
 - **Le parole di uno sconosciuto.** La Descriptive Camera di Matt Richardson, del 2012, mandava le immagini a sconosciuti pagati online e stampava le loro descrizioni.
 - **L’occhio di un vecchio giocattolo.** DashBoy Camera usa il sensore di una Nintendo Game Boy Camera. Il suo autore calcola circa 35 euro per le parti, senza la vecchia fotocamera.
 - **Una cornice che scatta.** reFrame mostra una sola foto su carta elettronica a sei colori. La foto resta visibile senza corrente fino alla successiva, che impiega circa 20 secondi a comparire.
-- **Nessun obiettivo.** Paragraphica di Bjørn Karmann raccoglie l’indirizzo, il tempo atmosferico e l’ora del giorno, e un modello di IA ne ricava un’immagine. Non viene registrata nessuna luce della scena.
+- **Nessun obiettivo.** [Paragraphica](https://bjoernkarmann.dk/project/paragraphica/) di Bjørn Karmann raccoglie l’indirizzo, il tempo atmosferico e l’ora del giorno, e un modello di IA ne ricava un’immagine. Non viene registrata nessuna luce della scena.
+
+[[toy]]
 
 I progetti gratuiti hanno delle condizioni d’uso. La licenza di Poetry Camera, per esempio, non permette usi commerciali. Il ministero della Salute canadese (Health Canada) dice di non modificare né costruire mai da sé batterie agli ioni di litio.
 

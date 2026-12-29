@@ -1,0 +1,25 @@
+{
+	"_source": "91e1f3c2b83a",
+	"items": [
+		{
+			"q": "Dlaczego obraz w aparacie otworkowym jest do góry nogami?",
+			"a": "Światło biegnie po liniach prostych i całe musi przejść przez tę samą maleńką dziurkę. Światło z czubka drzewa biegnie przez dziurkę w dół i trafia nisko na tylną ściankę, a światło od podstawy drzewa trafia wysoko. Tak samo zamieniają się miejscami lewa i prawa strona."
+		},
+		{
+			"q": "Czym różni się aparat otworkowy od camery obscury?",
+			"a": "W obu światło wpada przez mały otwór do ciemnego wnętrza, w którym pojawia się obraz do góry nogami. Camera obscura służy głównie do oglądania tego obrazu albo obrysowywania go, a aparat otworkowy zapisuje go na papierze fotograficznym lub kliszy. Według [Wikipedii](https://en.wikipedia.org/wiki/Pinhole_camera) camery obscury z obiektywem były w XVII wieku popularną pomocą przy rysowaniu i na tym wzorze budowano pierwsze aparaty fotograficzne."
+		},
+		{
+			"q": "Czy z aparatu cyfrowego da się zrobić aparat otworkowy?",
+			"a": "Tak, jeśli można z niego zdjąć obiektyw. W miejscu obiektywu umieszcza się wtedy dziurkę, kupioną albo zrobioną w domu, w lustrzance lub w bezlusterkowcu. Każdy wynik widzisz od razu, a czas znajdujesz metodą prób. Przez dziurkę wpada tak mało światła, że aparat musi stać nieruchomo, a obraz pozostaje miękki."
+		},
+		{
+			"q": "Czy można zrobić zdjęcie otworkowe bez ciemni?",
+			"a": "Tak, jest na to powolny sposób: silne światło samo przyciemnia papier fotograficzny, bez wywoływacza. Puszka z takim papierem stoi na dworze przez kilka dni albo miesięcy i pokazuje drogę słońca oraz nieruchome rzeczy dookoła. Kroki opisuje artykuł o [miesiącach na jednym zdjęciu](handbook:months-in-one-picture). Przy zwykłym, krótkim naświetlaniu papier trzeba wywołać w chemikaliach."
+		},
+		{
+			"q": "Czy zaćmienie Słońca można oglądać za pomocą dziurki w kartonie?",
+			"a": "Tak, jeśli patrzysz na obraz, który rzuca dziurka, a wzrok trzymasz z dala od słońca. [NASA](https://science.nasa.gov/eclipses/safety/) opisuje to tak: stań tyłem do słońca i pozwól, żeby jego światło padało przez małą dziurkę w kartonie na powierzchnię przed tobą. Pojawi się na niej mały obraz słońca. Nie patrz na słońce przez dziurkę."
+		}
+	]
+}

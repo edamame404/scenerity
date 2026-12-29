@@ -1,0 +1,25 @@
+{
+	"_source": "c5b26267b132",
+	"items": [
+		{
+			"q": "Pourquoi un objet a-t-il parfois deux ombres ?",
+			"a": "Parce que deux lumières l’atteignent, et que chacune projette sa propre ombre. Les deux ombres sont pâles, puisque chacune est éclairée par l’autre lampe, et l’endroit où elles se chevauchent est plus sombre. Éteignez l’une des lampes, et une des ombres disparaît avec elle."
+		},
+		{
+			"q": "Pourquoi les taches de soleil sous les arbres sont-elles rondes ?",
+			"a": "Chaque tache est une image du soleil. Un petit trou entre les feuilles agit comme celui d’un [sténopé](handbook:pinhole-camera), et la forme du trou lui-même ne compte donc presque pas. Sur une surface inclinée, la tache devient un ovale, et pendant une éclipse partielle elle se change en croissant. Une ouverture plus grande, comme un carreau de fenêtre, garde davantage sa propre forme sur un mur proche."
+		},
+		{
+			"q": "Comment éviter d’avoir mon ombre sur la photo ?",
+			"a": "Faites un pas de côté, accroupissez-vous, placez-vous dans une autre ombre, ou reculez et prenez une focale plus longue. Votre ombre entre le plus facilement dans le cadre quand le soleil est bas derrière vous et que l’objectif est un grand angle. Certains photographes la laissent exprès, comme Lee Friedlander dans ses autoportraits des années 1960."
+		},
+		{
+			"q": "Comment s’appelle la bordure pâle autour d’une ombre ?",
+			"a": "Elle s’appelle la pénombre. De cet endroit, on voit encore une partie de la lampe ou du soleil, et un peu de lumière arrive donc. Plus la chose est loin de la surface, plus la bordure s’élargit, jusqu’à ce que le milieu sombre disparaisse. Au soleil, une brindille de 1 centimètre d’épaisseur ne laisse qu’une tache pâle et floue à partir d’un peu plus de 1 mètre."
+		},
+		{
+			"q": "Quand mon ombre est-elle aussi longue que moi ?",
+			"a": "Quand le soleil est à 45 degrés, à mi-hauteur dans le ciel, et que le sol est horizontal. Une ombre plus courte veut dire que le soleil est plus haut, une ombre plus longue qu’il est plus bas. La longueur seule ne donne pas l’heure, car elle dépend aussi de la date et du lieu."
+		}
+	]
+}

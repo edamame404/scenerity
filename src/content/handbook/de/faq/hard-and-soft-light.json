@@ -1,0 +1,25 @@
+{
+	"_source": "528f11b3c239",
+	"items": [
+		{
+			"q": "Ist Sonnenlicht hart oder weich?",
+			"a": "Direkte Sonne am klaren Himmel ist hart. Sie ist sehr groß, aber so weit weg, dass sie nur ein halbes Grad breit erscheint, und eine klein erscheinende Lichtquelle gibt Schatten scharfe Ränder. Wird sie von Wolken verdeckt, wird der ganze Himmel zur Lichtquelle, und die Schatten werden schwächer oder verschwinden."
+		},
+		{
+			"q": "Ist weiches Licht dasselbe wie schwaches Licht?",
+			"a": "Nein, die beiden Wörter beschreiben Verschiedenes. Hart und weich beziehen sich auf den Rand eines Schattens, schwach und stark darauf, wie viel Licht da ist. Eine kleine Taschenlampe kann schwach und hart sein, ein heller bewölkter Himmel ist stark und weich."
+		},
+		{
+			"q": "Wird das Licht einer Lampe weicher, wenn ich sie näher heranstelle?",
+			"a": "Ja, denn vom Motiv aus gesehen erscheint sie dann größer. Nach unserer Berechnung ergibt eine 6 Zentimeter breite Glühbirne in 2 Metern Entfernung einen etwa 1,5 Zentimeter breiten Schattenrand und in 1 Meter Entfernung einen von etwa 3 Zentimetern, wenn das Ding einen halben Meter vor einer Wand steht. Das Licht wird auch stärker: In 2 Metern gibt eine kleine Lampe ein Viertel des Lichts, das sie in 1 Meter gibt."
+		},
+		{
+			"q": "Wie bekomme ich zu Hause weicheres Licht ohne besondere Ausrüstung?",
+			"a": "Hängen Sie einen dünnen weißen Vorhang vor ein sonniges Fenster, oder treten Sie so weit zurück, dass nur noch Licht vom Himmel hinkommt. Ein Lampenschirm oder eine weiße Wand, die Licht zurückwirft, wirkt genauso. Halten Sie Stoff weit von einer heißen Glühbirne fern. Stoff schluckt einen Teil des Lichts, das Foto braucht also eine längere Verschlusszeit, eine weiter geöffnete Blende oder einen höheren ISO-Wert."
+		},
+		{
+			"q": "Was ist offener Schatten?",
+			"a": "So nennt man eine Stelle, an der die Sonne verdeckt ist und die noch von einem großen Teil des Himmels beleuchtet wird, zum Beispiel neben einem Haus. Das Licht dort ist weich, etwa ein Achtel so stark wie volle Sonne, und es hat trotzdem eine Richtung. Erreicht die Sonne die Stelle wieder, wird das Licht hart."
+		}
+	]
+}

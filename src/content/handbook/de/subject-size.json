@@ -1,5 +1,5 @@
 {
-	"_source": "0827e2b5c863",
+	"_source": "77d6f28c3c68",
 	"title": "Wie groß das Motiv ist",
 	"summary": "Wer näher herangeht, füllt das Bild mit Einzelheiten. Wer weiter weg bleibt, zeigt den Ort ringsum. Studien bringen die Größe, die Menschen auf einem Bild gefällt, mit der wirklichen Größe des Gegenstands in Verbindung.",
 	"figures.stump.items.0.label": "Mit dem Gras ringsum",
@@ -11,5 +11,7 @@
 	"figures.pears.items.0.note": "Die sieben Früchte in einer Reihe nehmen etwa ein Zehntel der Breite ein. Der Boden und die Büsche sind im Bild.",
 	"figures.pears.items.1.label": "Herangezoomt",
 	"figures.pears.items.1.note": "Dieselben sieben nehmen fast ein Drittel der Breite ein. Stacheln und weiße Punkte sind leichter zu erkennen, und der Boden liegt außerhalb des Bildes.",
-	"figures.pears.caption": "Eine Pflanze, zweimal fotografiert, erst herausgezoomt, dann herangezoomt. Das Rechteck zeigt ungefähr, was das zweite Foto erfasst. Die Kamera ist dort außerdem etwas weiter nach rechts gerichtet. Die flachen Triebe überlappen sich auf beiden Fotos in etwa gleich."
+	"figures.pears.caption": "Eine Pflanze, zweimal fotografiert, erst herausgezoomt, dann herangezoomt. Das Rechteck zeigt ungefähr, was das zweite Foto erfasst. Die Kamera ist dort außerdem etwas weiter nach rechts gerichtet. Die flachen Triebe überlappen sich auf beiden Fotos in etwa gleich.",
+	"figures.elephant.alt": "Ein alter Holzstich: ein Elefant von der Seite. Er reicht von einem Bildrand fast bis zum anderen und nimmt den größten Teil der Höhe ein. Weit hinter ihm stehen kleine Hütten und Palmen.",
+	"figures.elephant.caption": "Ein Elefant von Thomas Bewick, eines der Beispiele, die in der Studie zu alten Tierbildern abgedruckt sind, nimmt etwa 96 Prozent der Breite ein. Auf 218 Bildern von Bewick waren es im Durchschnitt 82 Prozent. Ein Tier, das in Wirklichkeit einen Meter länger ist, nahm im Durchschnitt etwa 2 Prozent mehr ein."
 }

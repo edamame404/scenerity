@@ -1,5 +1,5 @@
 {
-	"_source": "214182bf3066",
+	"_source": "c7cbe1d66874",
 	"title": "Blisko, pośrodku i daleko",
 	"summary": "Zdjęcie jest płaskie, a jednak od razu widać, co jest blisko, a co daleko. Podpowiadają to zasłanianie, wielkość, faktura i zamglenie.",
 	"figures.bay.steps.0.label": "Trzy plany",
@@ -23,5 +23,9 @@
 	"figures.roofs.edit": "z jednego zdjęcia wycięto dwie części tej samej wielkości i jednakowo je powiększono.",
 	"figures.roofs.caption": "Zasłanianie, mniejsze rozmiary i drobniejsza faktura na jednym zdjęciu.",
 	"figures.valley.alt": "Z przodu suche łodygi kopru włoskiego i zielone trzciny, za nimi blada dolina i góry. Jedna ramka leży na trzcinach, druga na dolinie.",
-	"figures.valley.caption": "Zamglenie nad doliną. W skali od 0 do 100 jasne i ciemne części trzcin dzieli około 42, a doliny około 14. Kolor w ramce na trzcinach jest około dziewięć razy silniejszy. Zmierzono na opublikowanym zdjęciu, pomijając 5% najjaśniejszych i 5% najciemniejszych miejsc. Część różnicy może wynikać z niskiego słońca i kliszy."
+	"figures.valley.caption": "Zamglenie nad doliną. W skali od 0 do 100 jasne i ciemne części trzcin dzieli około 42, a doliny około 14. Kolor w ramce na trzcinach jest około dziewięć razy silniejszy. Zmierzono na opublikowanym zdjęciu, pomijając 5% najjaśniejszych i 5% najciemniejszych miejsc. Część różnicy może wynikać z niskiego słońca i kliszy.",
+	"figures.painted-distance.alt": "Rozległy malowany krajobraz widziany z góry. Z przodu brązowa ziemia i skały, a przy kamiennym stole z otwartą księgą klęczy półnagi stary mężczyzna. Za nimi zielone wzgórza, wioski i kręta rzeka, a jeszcze dalej niebieski brzeg, zatoka ze statkami i bardzo blade góry.",
+	"figures.painted-distance.caption": "Na tym obrazie z XVI wieku barwa i jasność zmieniają się wraz z odległością. Ziemia z przodu jest brązowa, teren za nią zielony, a daleki brzeg niebieski. Góry na horyzoncie są prawie tak jasne jak chmury nad nimi.",
+	"figures.depth-map.alt": "Kwadratowe pomieszczenie widziane od przodu, w odcieniach szarości. Ściany, podłoga i sufit są przy przedniej krawędzi białe i ciemnieją w stronę czarnej tylnej ściany. Niski blok z przodu jest jasnoszary, a wysoki za nim średnioszary.",
+	"figures.depth-map.caption": "Mapa głębi pomieszczenia z dwoma blokami. Bliższy blok jest jasny, dalszy ciemniejszy, a tylna ściana czarna. Program komputerowy narysował tę mapę na podstawie modelu pomieszczenia, więc nie jest to oszacowanie ze zdjęcia."
 }

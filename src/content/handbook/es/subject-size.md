@@ -32,6 +32,8 @@ Una vista amplia muestra el motivo y el lugar. Una vista intermedia muestra el m
 
 [En un estudio, nueve personas](https://tkonkle.github.io/Konklab/Papers/Konkle_2011_JEPHPP.pdf) ajustaron 100 imágenes de objetos sueltos al tamaño que les parecía mejor. A los objetos pequeños, como un huevo, les dieron en la pantalla un tamaño menor que a los grandes, como un frigorífico. Medida de esquina a esquina, la media fue del 36 % de la pantalla. Cuando otras 64 personas dibujaron objetos de memoria, también hicieron más grandes las cosas grandes. En [imágenes antiguas de animales](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf), los más grandes ocupaban más parte del encuadre en dos de tres colecciones.
 
+[[elephant]]
+
 [Otro equipo preguntó](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf) cuál de dos tamaños gustaba más. La relación con el tamaño real apareció en 23 personas que vieron las doce cosas y en 84 que vieron solo una cada una. Con imágenes simplificadas hasta tener todas el mismo detalle, 28 personas siguieron mostrándola, aunque con menos fuerza.
 
 En esas pruebas se usaron cosas sueltas sobre un fondo vacío. [En otro estudio, la gente recortó](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html) 68 fotografías reales. Llenar el encuadre iba unido a los recortes que eligieron, pero el resultado no fue concluyente. De ese informe solo se ha leído el resumen.

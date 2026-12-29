@@ -9,7 +9,11 @@ Bend a rainbow into a ring, with purple joining its two ends, and you have a col
 
 [[close]]
 
-There is more than one wheel. On the painters' wheel, red faces green, blue faces orange and yellow faces purple. On the wheel of screens, red faces cyan, green faces magenta and blue faces yellow. The jacket and the cabinet in the next photo are close to that last pair.
+There is more than one wheel. On the painters' wheel, red faces green, blue faces orange and yellow faces purple.
+
+[[chevreul]]
+
+On the wheel of screens, red faces cyan, green faces magenta and blue faces yellow. The jacket and the cabinet in the next photo are close to that last pair.
 
 [[opposite]]
 
@@ -43,6 +47,8 @@ Two studies of plain colour pairs point in different directions.
 When people [chose colours for album covers](https://palmerlab.berkeley.edu/Harmony.html), they preferred harmonious pairs for bands with names such as Peace, and clashing pairs for bands with names such as Chaos. Only a summary on the laboratory’s site was read, and it gives no number of people.
 
 For whole pictures there is less. [In 2011 a computer method](https://doi.org/10.1109/CVPR.2011.5995539) that looked at colour harmony in photos predicted people's scores better than older methods did. [In 2021 people saw paintings](https://doi.org/10.1016/j.visres.2021.03.010) and natural scenes with all colours turned around the wheel together. They tended to prefer versions close to the original. Only summaries of these two were read. No study was found in which people compared the schemes named above in whole photographs.
+
+[[turned]]
 
 ## Things to try
 

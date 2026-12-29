@@ -1,5 +1,5 @@
 {
-	"_source": "12e9caae3a08",
+	"_source": "b9cbdf6b0bc2",
 	"title": "Edifici e stanze",
 	"summary": "Dove mettersi per una facciata o un angolo, che cosa fare con finestre luminose e lampade miste, e quando possono contare i diritti su un edificio.",
 	"figures.street.alt": "La facciata chiara di una chiesa con colonne e un frontone triangolare, in fondo a una strada. Ai due lati le case corrono verso di lei, e quella a destra copre una parte della facciata e della cupola.",
@@ -7,5 +7,7 @@
 	"figures.window.alt": "Una sedia scura davanti a una finestra alta con tende sottili molto illuminate, in bianco e nero. Il resto della stanza è quasi nero. Sono disegnati due riquadri, sulla tenda luminosa e sullo schienale della sedia.",
 	"figures.window.caption": "Si vede la trama della tenda, e la stanza è quasi nera. Su una scala da 0 (nero) a 100 (bianco), la chiarezza mediana è circa 85 sulla tenda luminosa e 14 sullo schienale della sedia.",
 	"figures.ceiling.alt": "Un soffitto con stucchi chiari e un lucernario, visto dal basso. Lungo i due lati lunghi del lucernario sono disegnate delle linee, che si avvicinano verso il basso della foto.",
-	"figures.ceiling.caption": "L’estremità inferiore del lucernario è larga circa il 60 per cento di quella superiore. Se il lucernario è un rettangolo, la sua estremità inferiore era più lontana dalla fotocamera."
+	"figures.ceiling.caption": "L’estremità inferiore del lucernario è larga circa il 60 per cento di quella superiore. Se il lucernario è un rettangolo, la sua estremità inferiore era più lontana dalla fotocamera.",
+	"figures.rooms.alt": "La stessa stanza quattro volte, con un divano, due poltrone e un tavolino di vetro. In alto a sinistra la finestra nella parete di fondo è alta più o meno quanto la parete, in alto a destra è più bassa, in basso a sinistra è una striscia stretta, e in basso a destra la parete non ne ha. Nelle tre stanze con la finestra la luce è calda, quella chiusa è più pallida.",
+	"figures.rooms.caption": "Quattro delle immagini dello studio, create al computer. Gli autori indicano finestre del 100, 66 e 33 per cento, e l’ultima stanza non ha finestre. Anche la luce nelle stanze è diversa."
 }

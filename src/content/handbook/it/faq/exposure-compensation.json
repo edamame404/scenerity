@@ -1,0 +1,25 @@
+{
+	"_source": "d12bb5874f57",
+	"items": [
+		{
+			"q": "Quanta compensazione dell’esposizione serve per la neve?",
+			"a": "Nessun numero va bene sempre, perché le fotocamere che valutano tutta la scena correggono da sole una parte dell’errore. Per la neve serve un valore positivo: un esposimetro semplice si aspetta un tono medio, quindi rende troppo scura una scena quasi tutta bianca. Puoi scattare la stessa veduta a 0, più 1 e più 2 e vedere quale foto somiglia alla neve che hai davanti. Con un valore troppo alto le zone chiare diventano bianco puro, e scurire la foto dopo non ne restituisce i dettagli."
+		},
+		{
+			"q": "La compensazione dell’esposizione funziona in manuale?",
+			"a": "In modalità manuale con un ISO fisso non cambia niente: il tempo e l’apertura li hai già impostati tu, quindi la fotocamera non ha più niente da spostare. Con l’ISO automatico può funzionare, perché l’ISO è ancora libero di cambiare. Il manuale della Canon EOS R6 Mark II la descrive così."
+		},
+		{
+			"q": "Compensare l’esposizione è come cambiare l’ISO?",
+			"a": "No, la compensazione è un’istruzione per rendere la foto più chiara o più scura, e a eseguirla è un’altra impostazione. Può essere il tempo, l’apertura dell’obiettivo o l’ISO, a seconda della modalità e della fotocamera. In priorità del diaframma con un ISO fisso, per esempio, più 1 raddoppia il tempo."
+		},
+		{
+			"q": "La compensazione dell’esposizione torna a zero da sola?",
+			"a": "Su molte fotocamere resta finché non la riporti a zero. La Canon EOS R6 Mark II conserva il valore anche dopo lo spegnimento, quindi il valore positivo di ieri può rendere troppo chiare le foto di oggi. Su un iPhone il livello impostato con il cursore dell’esposizione dura fino alla prossima apertura di Fotocamera, a meno che tu non attivi Regolazione esposizione (Exposure Adjustment) in Mantieni impostazioni (Preserve Settings)."
+		},
+		{
+			"q": "Come rendo più chiara una foto su iPhone prima di scattare?",
+			"a": "Tocca lo schermo dove vuoi mettere a fuoco, poi trascina verso l’alto o verso il basso accanto al riquadro di messa a fuoco, dove c’è il piccolo sole, finché l’immagine è chiara come vuoi. Sui modelli iPhone 18 Pro e sull’iPhone Duo la luminosità ha un suo controllo Esposizione, separato dalla messa a fuoco. Per mantenere la regolazione nelle foto successive, tieni premuto il punto finché compare Blocco AE/AF. Tocca di nuovo lo schermo per sbloccarlo."
+		}
+	]
+}

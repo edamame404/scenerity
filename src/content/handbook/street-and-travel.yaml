@@ -12,6 +12,13 @@ figures:
     caption:
       en: The large eyes make the background, and visitors stand below as dark shapes. Whether the photographer waited here is not recorded.
       uk: Великі очі утворюють тло, а відвідувачі під ними видно темними силуетами. Чи чекала тут фотографка, не записано.
+  paris:
+    kind: photo
+    image: work:stieglitz-snapshot-paris
+    alt: { en: "An old photo of a wide, wet street lined with trees. A woman in a long dark dress walks alone with a bundle under her arm. Behind her come a person with long poles on the shoulder and a carriage. On the left stands a large dark figure behind a railing.", uk: "Давнє фото широкої мокрої вулиці з деревами обабіч. Жінка в довгій темній сукні йде сама з клунком під рукою. За нею людина з довгими жердинами на плечі та екіпаж. Ліворуч за поруччям стоїть велика темна постать." }
+    caption:
+      en: "A street in Paris, photographed by Alfred Stieglitz in 1911. The woman is seen from some distance, and most people are dark against the wet road. The sources read here do not say whether the people noticed the camera."
+      uk: "Вулиця в Парижі, яку Альфред Стігліц сфотографував 1911 року. Жінку видно з певної відстані, а більшість людей темні на тлі мокрої дороги. Прочитані тут джерела не кажуть, чи помітили ці люди камеру."
   colosseum:
     kind: pair
     items:
@@ -30,9 +37,19 @@ figures:
     caption:
       en: The Sagrada Família is small and pale in the distance. A stone figure with a pigeon on its head takes the front.
       uk: Саграда Фамілія мала й бліда вдалині. На передньому плані кам’яна постать із голубом на голові.
+  winter:
+    kind: photo
+    image: work:stieglitz-winter-fifth-avenue
+    alt: { en: "An old photo of a city street deep in snow, with grey buildings and a spire fading in the distance. A dark coach drawn by horses comes towards the camera, the driver on top. Wheel tracks run through the snow in front.", uk: "Давнє фото міської вулиці, вкритої глибоким снігом, удалині ледь видно сірі будинки і шпиль. Назустріч камері їде темний екіпаж, запряжений кіньми, візник сидить нагорі. На передньому плані в снігу колії від коліс." }
+    caption:
+      en: "Fifth Avenue in New York on 22 February 1893. Alfred Stieglitz wrote that he stood there for three hours in a snowstorm and waited for the right moment."
+      uk: "П’ята авеню в Нью-Йорку 22 лютого 1893 року. Альфред Стігліц писав, що простояв там три години в хуртовину, чекаючи слушної миті."
 sources:
   - { name: "Magnum Photos: The joy of seeing, on street photography", url: "https://www.magnumphotos.com/theory-and-practice/the-joy-of-seeing-magnum-street-photography/" }
   - { name: "Digital Camera World: ten steps by the street photographer Craig Reilly", url: "https://www.digitalcameraworld.com/tutorials/10-steps-for-stunning-street-images" }
   - { name: "Fujifilm: Street smarts, advice from a street photographer", url: "https://www.fujifilm-x.com/global/stories/street-smarts/" }
   - { name: "National Geographic: travel photography tips", url: "https://www.nationalgeographic.com/photography/article/travel-photography-tips" }
   - { name: "Cornell Chronicle 2009: 35 million Flickr photos", url: "https://news.cornell.edu/stories/2009/04/analysis-flickr-could-lead-online-travel-books" }
+  - { name: "Winter, Fifth Avenue, Wikipedia: Stieglitz on his wait of three hours", url: "https://en.wikipedia.org/wiki/Winter,_Fifth_Avenue" }
+  - { name: "Rijksmuseum: Stieglitz, Winter, Fifth Avenue", url: "https://id.rijksmuseum.nl/200350859" }
+  - { name: "Rijksmuseum: Stieglitz, a street in Paris, 1911", url: "https://id.rijksmuseum.nl/200474464" }

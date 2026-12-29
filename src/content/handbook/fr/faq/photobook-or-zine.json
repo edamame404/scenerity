@@ -1,0 +1,25 @@
+{
+	"_source": "6898a83e0e4f",
+	"items": [
+		{
+			"q": "Combien de pages peut avoir un livret agrafé ?",
+			"a": "L’[atelier d’impression d’une école d’art de Chicago](https://sites.saic.edu/servicebureau/home/services/saddle-stitch-books/) recommande 8 à 60 pages pour un livret agrafé, couverture comprise. Il va jusqu’à 100 avec son papier le plus fin, et le pli est alors très arrondi. Le nombre doit être divisible par quatre, car une feuille pliée donne quatre pages. Pour des livres plus épais, les imprimeurs mettent de la colle le long du dos."
+		},
+		{
+			"q": "Combien de photos faut-il pour un livre photo ?",
+			"a": "On n’a trouvé aucun nombre fixe, et c’est l’imprimeur qui détermine le nombre minimal de pages. Chez Blurb, les livres photo commencent à 20 pages, et chez Lulu, les livres brochés à 32. Une photo peut remplir une page ou une double page, et une page vide à côté est possible aussi. Plus de pages font monter le prix."
+		},
+		{
+			"q": "Pourquoi y a-t-il un liseré blanc au bord d’une page imprimée ?",
+			"a": "La photo s’arrêtait probablement juste à l’endroit de la coupe, et la coupe est tombée un peu à l’extérieur. C’est pourquoi les imprimeurs demandent une image qui dépasse le bord (fond perdu). Ingram, Blurb, Lulu et Amazon KDP veulent tous un huitième de pouce, environ 3 mm. Cette bande est perdue : rien d’important ne doit donc s’y trouver."
+		},
+		{
+			"q": "Peut-on mettre une photo sur une double page ?",
+			"a": "Une photo peut traverser deux pages, et son milieu peut se perdre dans le pli. RedTree, un fabricant d’albums, compte environ 19 mm perdus sur chaque page d’un livre qui ne s’ouvre pas à plat. Dans un livret agrafé, les deux pages du milieu forment une seule feuille à plat, et une image s’y raccorde donc sans décalage. Un visage proche du pli mérite d’être vérifié sur un exemplaire d’épreuve."
+		},
+		{
+			"q": "De quoi a-t-on besoin pour faire un zine chez soi ?",
+			"a": "Des photos, du papier, une imprimante et des agrafes dans le pli suffisent pour un petit zine. Pliez ensemble les feuilles vides, numérotez les pages et dépliez-les. Vous voyez alors quelles pages partagent une feuille et où va chaque photo. Du papier de bureau convient pour cet essai."
+		}
+	]
+}

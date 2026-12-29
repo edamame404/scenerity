@@ -1,5 +1,5 @@
 {
-	"_source": "c48d4900089c",
+	"_source": "903bb20f1428",
 	"title": "Comment fonctionne la pellicule",
 	"summary": "La lumière laisse une image cachée dans de minuscules cristaux d’argent, et des produits chimiques la rendent visible. La couleur vient de trois sortes de couches, et le résultat est un négatif ou une diapositive.",
 	"figures.grain.items.0.label": "Version publiée",
@@ -12,5 +12,7 @@
 	"figures.films.items.0.note": "Sur le négatif, c’est l’argent qui forme l’image.",
 	"figures.films.items.1.label": "Pellicule négative couleur",
 	"figures.films.items.1.note": "Sur le négatif, ce sont des colorants dans trois sortes de couches.",
-	"figures.films.caption": "Deux oiseaux d’eau sur deux pellicules. Les deux photos sont montrées en positif, avec le clair et le sombre dans le bon sens. Les négatifs eux-mêmes ne sont pas montrés."
+	"figures.films.caption": "Deux oiseaux d’eau sur deux pellicules. Les deux photos sont montrées en positif, avec le clair et le sombre dans le bon sens. Les négatifs eux-mêmes ne sont pas montrés.",
+	"figures.layers.alt": "Un dessin de deux piles de couches plates, avec une flèche qui va de celle de gauche à celle de droite. À gauche, quatorze couches blanches, grises et noires reposent sur un support gris épais. Des numéros désignent quatre groupes de haut en bas : le 1 est à côté de deux couches, le 2 à côté de trois, le 3 à côté d’une seule et le 4 à côté de trois. À droite, les mêmes groupes sont jaune, magenta, magenta clair et cyan.",
+	"figures.layers.caption": "Les 14 couches d’une autre pellicule négative couleur, la Fujicolor Superia, dessinées sur leur épais support en plastique, à gauche avant le développement et à droite après. Le groupe 1 réagit à la lumière bleue, le groupe 2 à la verte et le groupe 4 à la rouge, et après le développement ils contiennent, dans cet ordre, du colorant jaune, magenta et cyan. Le numéro 3 est une couche supplémentaire pour la lumière bleu-vert, et les épaisseurs ne sont pas à l’échelle."
 }

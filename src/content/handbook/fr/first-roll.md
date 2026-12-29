@@ -20,6 +20,8 @@ Dans cet ordre :
 - Dépliez la petite manivelle du bouton et tournez-la lentement dans le sens des aiguilles d’une montre, jusqu’à sentir une légère résistance. Cela tend la pellicule.
 - Armez, appuyez sur le déclencheur, et armez de nouveau jusqu’à ce que le compteur indique 1. La partie de la pellicule restée à la lumière est maintenant passée.
 
+[[loaded]]
+
 Réglez ensuite la [sensibilité de la pellicule](handbook:film-speed) sur l’appareil.
 
 ## Comment voir que la pellicule avance

@@ -10,7 +10,7 @@ Los grupos siguen el tipo de trabajo, y dentro de cada uno los nombres van por o
 
 Evgeniy Maloletka es de Berdiansk y fotografía la guerra desde 2014. Llegó a Mariúpol más o menos una hora antes de la invasión a gran escala de febrero de 2022, con Mstyslav Chernov, que grababa vídeo, y la productora Vasilisa Stepanenko. Trabajaban para Associated Press (AP) y fueron [los últimos periodistas internacionales](https://www.pbs.org/wgbh/frontline/article/20-days-in-mariupol-filmmaker-q-and-a/) en la ciudad sitiada. Según el relato de Chernov y las entrevistas de Maloletka, salieron el 15 de marzo. El sitio del propio Maloletka menciona solo el 11 de marzo, cuando unos soldados los sacaron de un hospital.
 
-Su foto más conocida es del 9 de marzo de 2022, después de un ataque aéreo ruso contra una maternidad. Muestra cómo sacan a Iryna Kalinina, embarazada y herida. Ni ella ni su bebé sobrevivieron. Fue la [World Press Photo del Año 2023](https://www.worldpressphoto.org/collection/photo-contest/2023/Evgeniy-Maloletka-POY/1). El trabajo de Mariúpol ganó también el trofeo de fotografía del premio de Bayeux en 2022 y una parte de dos premios Pulitzer en 2023. Su libro se titula «The Siege of Mariupol» (El asedio de Mariúpol).
+Su foto más conocida es del 9 de marzo de 2022, después de un ataque aéreo ruso contra una maternidad. Muestra cómo sacan a Iryna Kalinina, embarazada y herida. Ni ella ni su bebé sobrevivieron. Fue la [World Press Photo del Año 2023](https://www.worldpressphoto.org/collection/photo-contest/2023/Evgeniy-Maloletka-POY/1). El trabajo de Mariúpol ganó también el trofeo de fotografía del premio de Bayeux en 2022 y una parte de dos premios Pulitzer en 2023. Su libro se titula [«The Siege of Mariupol»](https://store.ukrainer.net/en/product/mariupol-enbook/) (El asedio de Mariúpol).
 
 [En una entrevista de 2026](https://lb.ua/society/2026/04/06/730762_ievgen_malolietka_vpershe.html) dijo que no hay un límite real a lo que se puede fotografiar y que sí hay límites a lo que se puede publicar. Sin una persona y un nombre, dijo, solo quedan estadísticas.
 
@@ -20,7 +20,7 @@ Funcionarios rusos dijeron que el ataque al hospital había sido un montaje. Es 
 
 ## Para agencias de noticias
 
-- **Mstyslav Chernov**, de AP, trabaja con vídeo, fotografía y cine. Su película «20 Days in Mariupol» (20 días en Mariúpol) ganó el Óscar al mejor documental en 2024, y [«2000 Meters to Andriivka»](https://kyivindependent.com/mstyslav-chernovs-film-2-000-meters-to-andriivka-wins-directors-guild-of-america-award/) (2000 metros hasta Andriivka) siguió a soldados en la contraofensiva de 2023.
+- **Mstyslav Chernov**, de AP, trabaja con vídeo, fotografía y cine. Su película [«20 Days in Mariupol»](https://www.pbs.org/wgbh/frontline/documentary/20-days-in-mariupol/) (20 días en Mariúpol) ganó el Óscar al mejor documental en 2024, y [«2000 Meters to Andriivka»](https://kyivindependent.com/mstyslav-chernovs-film-2-000-meters-to-andriivka-wins-directors-guild-of-america-award/) (2000 metros hasta Andriivka) siguió a soldados en la contraofensiva de 2023.
 - **Efrem Lukatsky**, escrito también Yefrem Lukatskyi, trabaja para AP desde hace más de 30 años. En 2026, AP distinguió su reportaje fotográfico sobre [unos veteranos que preparan una obra](https://united24media.com/latest-news/ukrainian-photojournalist-yefrem-lukatsky-wins-february-2026-ap-photo-contest-for-news-photography-16847) en un teatro de Kyiv.
 - **Roman Pilipey**, de Agence France-Presse, volvió de China en 2022. Cuenta cómo fotografió Kyiv y su región aquella primavera en [«The Road to Kyiv»](https://www.ukrainianphotographers.com/en/uni-story/road-to-kyiv-pilipey) (El camino a Kyiv). Dos fuentes ucranianas informan de que la asociación estadounidense de fotógrafos de prensa lo nombró [fotoperiodista del año](https://united24media.com/culture/ukrainian-photographer-roman-pilipey-named-us-national-photojournalist-of-the-year-20759) en su categoría nacional en 2026.
 
@@ -33,11 +33,13 @@ Funcionarios rusos dijeron que el ataque al hospital había sido un montaje. Es 
 - **Mykhaylo Palinchak** fotografió la región de Kyiv después de la ocupación. En 2022, la Albertina de Viena mostró 40 de sus fotos de guerra junto a grabados de Goya. [«Occupation Diaries»](https://www.iwm.at/documenting-ukraine/grantees/mykhaylo-palinchak) (Diarios de la ocupación) trata de personas que anotaron sus días bajo la ocupación.
 - **Oksana Parafeniuk** se fija en cómo vive la gente con la guerra. En [«War Threads»](https://www.icp.org/interviews/war-threads-oksana-parafeniuks-exhibition-combines-photography-and-embroidery-family) (Hilos de guerra), que se mostró en Nueva York en 2025, cosió hilo de colores de camuflaje en sus copias en papel.
 
+[[goya]]
+
 ## Retratos, lugares y objetos
 
 - **Alena Grom**, escrito también Olena Hrom, se marchó de Donetsk en 2014. En [«Stolen Spring»](https://phmuseum.com/projects/stolen-spring) (Primavera robada), mujeres de la región de Kyiv posan ante telones decorativos rodeadas de ruinas. La serie ganó el Premio Nacional Shevchenko en 2026.
 - **Yana Kononova** fotografía lugares después de los combates, la ocupación y los ataques con una cámara de película de formato medio. [«Radiations of War»](https://www.iwm.at/documenting-ukraine/grantees/yana-kononova) (Radiaciones de la guerra) empezó en marzo de 2022. Ese año recibió el Benrido Award, uno de los galardones del [Hariban Award](https://benrido.co.jp/haribanaward/haribanaward2022-winners), en Japón.
-- **Elena Subach** hizo «Chairs» (Sillas), asientos vacíos en los que habían descansado personas que huían de la guerra, y [«Hidden»](https://www.overjournal.org/article/hidden) (Oculto), sobre cómo se protegió el arte en Leópolis. En aquel momento sentía que fotografiar a la gente sería [inmiscuirse en su dolor](https://www.e-flux.com/criticism/6782299/on-elena-subach).
+- **Elena Subach** hizo [«Chairs»](https://artreview.com/the-occupied-seats-of-ukraine/) (Sillas), asientos vacíos en los que habían descansado personas que huían de la guerra, y [«Hidden»](https://www.overjournal.org/article/hidden) (Oculto), sobre cómo se protegió el arte en Leópolis. En aquel momento sentía que fotografiar a la gente sería [inmiscuirse en su dolor](https://www.e-flux.com/criticism/6782299/on-elena-subach).
 
 ## Fotógrafos a los que mataron
 

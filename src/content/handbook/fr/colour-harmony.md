@@ -9,7 +9,11 @@ Courbez un arc-en-ciel en anneau, avec du pourpre pour joindre ses deux extrémi
 
 [[close]]
 
-Il existe plusieurs cercles. Sur celui des peintres, le rouge fait face au vert, le bleu à l’orange et le jaune au violet. Sur celui des écrans, le rouge fait face au cyan, le vert au magenta et le bleu au jaune. Sur la photo suivante, la veste et l’armoire sont proches de cette dernière paire.
+Il existe plusieurs cercles. Sur celui des peintres, le rouge fait face au vert, le bleu à l’orange et le jaune au violet.
+
+[[chevreul]]
+
+Sur le cercle des écrans, le rouge fait face au cyan, le vert au magenta et le bleu au jaune. Sur la photo suivante, la veste et l’armoire sont proches de cette dernière paire.
 
 [[opposite]]
 
@@ -43,6 +47,8 @@ Deux études sur de simples paires de couleurs vont dans des directions différe
 Quand des personnes ont choisi [des couleurs pour des pochettes d’album](https://palmerlab.berkeley.edu/Harmony.html), elles ont préféré des paires harmonieuses pour des groupes aux noms comme Peace (« paix »), et des paires discordantes pour des groupes aux noms comme Chaos. Seul un résumé sur le site du laboratoire a été lu, et il n’indique pas le nombre de personnes.
 
 Pour les images entières, il y a moins de données. En 2011, [une méthode informatique](https://doi.org/10.1109/CVPR.2011.5995539) qui examinait l’harmonie des couleurs dans des photos a mieux prédit les notes données par des personnes que des méthodes plus anciennes. En 2021, [des personnes ont vu des peintures](https://doi.org/10.1016/j.visres.2021.03.010) et des scènes naturelles dont toutes les couleurs avaient été tournées ensemble sur le cercle. Elles avaient tendance à préférer les versions proches de l’original. Seuls les résumés de ces deux études ont été lus. On n’a trouvé aucune étude où des personnes comparent, sur des photographies entières, les combinaisons nommées plus haut.
+
+[[turned]]
 
 ## À essayer
 

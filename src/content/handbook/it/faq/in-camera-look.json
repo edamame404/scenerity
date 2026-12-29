@@ -1,0 +1,21 @@
+{
+	"_source": "d08fc0461d89",
+	"items": [
+		{
+			"q": "Perché la foto viene chiara anche se l’ho scurita?",
+			"a": "Forse la fotocamera schiarisce le ombre da sola. Canon chiama questa funzione Auto Lighting Optimizer e scrive che, quando è attiva, una foto scurita apposta può comunque venire chiara. Nikon ha D-Lighting attivo e Sony ha D-Range Optimizer. Se disattivi l’impostazione, le ombre profonde e le sagome scure restano scure."
+		},
+		{
+			"q": "La riduzione del disturbo nella fotocamera va attivata o disattivata?",
+			"a": "Dipende da che cosa ti dà più fastidio: i puntini o la perdita della trama. La riduzione del disturbo leviga i puntini che si vedono a ISO alti, e con loro si ammorbidiscono i dettagli fini. In un JPEG quei dettagli non si possono recuperare dopo. Sulla Sony A7 IV l’impostazione per gli ISO alti non viene applicata ai file RAW, e una Nikon Z8 può ridurre un po’ il disturbo anche quando la funzione è disattivata."
+		},
+		{
+			"q": "Che cosa fa a un ritratto la levigatura della pelle nella fotocamera?",
+			"a": "Ammorbidisce la pelle dei volti, e con lei se ne va la trama fine. Le fotocamere Sony e Fujifilm la offrono in più livelli. In un JPEG la trama levigata non si può recuperare dopo. Sulla Sony A7 IV l’impostazione non agisce sui file RAW."
+		},
+		{
+			"q": "Piacciono di più le foto con più contrasto e nitidezza?",
+			"a": "Non c’è una risposta chiara. Una tesi di laurea magistrale ha esaminato foto fatte con il telefono e modificate in contrasto, chiarezza e nitidezza: le preferenze cambiavano a seconda della persona e dell’immagine, e nessuna modifica aveva un vantaggio chiaro. È stato possibile leggerne solo il riassunto. Non è stato trovato nessuno studio che confronti le impostazioni delle fotocamere stesse."
+		}
+	]
+}

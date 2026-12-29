@@ -49,6 +49,8 @@ Nessuna delle foto qui mostra pioggia che cade, un arcobaleno o un terreno coper
 
 [In uno studio](https://pmc.ncbi.nlm.nih.gov/articles/PMC10381034/) 124 persone, per lo più giovani e tirolesi, hanno valutato 29 foto panoramiche delle Alpi, ognuna con le sue nuvole e con le nuvole tolte. In 15 coppie non c’era una differenza chiara. In media, togliere poche nuvole da un cielo grande abbassava il voto. Togliere molte nuvole da un cielo piccolo lo alzava. Tutte erano state scattate in giornate di sole, e alcuni cieli modificati non sembravano naturali.
 
+[[clouds]]
+
 [Un altro studio](https://news.exeter.ac.uk/?p=771), descritto anche in [la luce tra il giorno e la notte](handbook:time-of-day), ha mostrato a più di 2500 persone scene create al computer. Arcobaleni e temporali cambiavano quanto una scena sembrava bella. Qui è stata letta solo la notizia dell’università, che non dice in quale direzione.
 
 Non è stato trovato nessuno studio che confronti foto dello stesso luogo con e senza nebbia.

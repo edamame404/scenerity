@@ -4,11 +4,14 @@ import { getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Figure from '../components/handbook/Figure.astro';
 import Find from '../components/handbook/Find.astro';
+import Author from '../components/handbook/Author.astro';
+import Books from '../components/handbook/Books.astro';
+import Questions from '../components/handbook/Questions.astro';
 import '../styles/handbook.css';
 import { langOf, langInfo } from '../i18n';
 import { handbookHref } from '../lib/handbook-langs';
-import { handbook, articleLangs, hbWords, picture } from '../lib/handbook';
-import { pageWords, withTerm, crumbs, person, site } from '../lib/search';
+import { handbook, articleLangs, hbWords, picture, questions, datesOf, rightsOf } from '../lib/handbook';
+import { pageWords, withTerm, crumbs, person, imageData, faqData, site } from '../lib/search';
 interface Props { slug: string }
 const { slug } = Astro.props;
 const lang = langOf(Astro.url.pathname), W = hbWords(lang);
@@ -24,28 +27,43 @@ const html = (await getEntry('handbookText', `${lang}/${slug}`))!.rendered!.html
 	// [words](handbook:slug) links to a finished article and stays plain words until that article exists
 	.replace(/<a href="handbook:([\w-]+)">(.*?)<\/a>/g, (_, to, text) => (done.has(to) ? `<a href="${handbookHref(lang, to)}">${text}</a>` : text));
 const parts = html.split(/<p>\[\[([\w-]+)\]\]<\/p>/);   // text, figure name, text, ...
-const used = parts.filter((_, k) => k % 2);
+const used = parts.filter((part, k) => k % 2 && part !== 'books');   // [[books]] is the table of books with its search
 for (const f of used) if (!d.figures[f]) throw new Error(`Handbook: ${lang}/${slug}.md asks for the figure "${f}", which ${slug}.yaml does not have`);
 for (const f of Object.keys(d.figures)) if (used.filter((u) => u === f).length !== 1) throw new Error(`Handbook: the figure "${f}" has to stand once in ${lang}/${slug}.md`);
 const related = d.related.map((r) => done.get(r)).filter((a) => a !== undefined);
+const faq = questions(lang, slug), when = datesOf(slug), page = handbookHref(lang, slug);
+// the pictures of the page for search engines: each file once, in its large version, with whose it is
+const shown = new Map(used.flatMap((f) => {
+	const g = d.figures[f], all = g.kind === 'pair' ? g.items : g.kind === 'steps' ? g.steps : g.kind === 'compare' ? [g.before, g.after] : [g];
+	return all.map((x) => { const p = picture(x.image); return [p.srcset?.split(', ').pop()!.split(' ')[0] ?? p.src, { alt: x.alt?.[lang] ?? g.caption[lang], photo: p.photo }] as const; });
+}));
+const ld = [
+	{ '@type': 'Article', '@id': `${site + page}#article`, headline, description: desc, image: [site + (picture(d.cover).srcset?.split(', ').pop()!.split(' ')[0] ?? image)], datePublished: when.published, dateModified: when.modified, inLanguage: langInfo(lang).tag, articleSection: chapter.title[lang], mainEntityOfPage: site + page, author: person, publisher: person, isPartOf: { '@id': `${site + handbookHref(lang)}#page` } },
+	crumbs(lang, [front, headline], slug),
+	...(faq.length ? [faqData(lang, page, faq)] : []),
+	...[...shown].map(([url, x]) => imageData(lang, url, x.alt, rightsOf(x.photo, lang))),
+];
 const near = [[all[i - 1], W.prev, 'prev'], [all[i + 1], W.next, 'next']] as const;
 ---
 <Base title={S?.title ?? `${d.title[lang]} / ${W.title}`} description={desc} shadows={['w']} langs={await articleLangs(slug)} image={image}
-	ld={[{ '@type': 'Article', headline, description: desc, image: [site + image], inLanguage: langInfo(lang).tag, mainEntityOfPage: site + handbookHref(lang, slug), author: person, publisher: person, isPartOf: { '@id': `${site + handbookHref(lang)}#page` } }, crumbs(lang, [front, headline], slug)]}>
+	ld={ld}>
 	<article class="wrap hb">
 		<div class="lab-head">
 			<Find lang={lang} small />
 			<div class="label crumb"><a href={handbookHref(lang)}>{W.title}</a> / <a href={`${handbookHref(lang)}#${chapter.id}`}>{chapter.title[lang]}</a></div>
 			<h1>{headline}</h1>
 			<p>{d.summary[lang]}</p>
+			<Author lang={lang} small changed={when.modified} />
 		</div>
 		<div class="hb-body">
-			{parts.map((part, k) => (k % 2 ? <Figure id={part} figure={d.figures[part]} eager={k === 1} /> : part.trim() && <div class="hb-text" set:html={part} />))}
+			{parts.map((part, k) => (part === 'books' && k % 2 ? <Books lang={lang} /> : k % 2 ? <Figure id={part} figure={d.figures[part]} eager={k === 1} /> : part.trim() && <div class="hb-text" set:html={part} />))}
 		</div>
+		{faq.length > 0 && <Questions lang={lang} items={faq} />}
 		<div class="hb-end">
 			{related.length > 0 && <section><h2>{W.related}</h2><ul>{related.map((a) => <li><a href={handbookHref(lang, a.slug)}>{named(a)}</a><p>{a.entry.data.summary[lang]}</p></li>)}</ul></section>}
 			{d.sources.length > 0 && <section><h2>{W.sources}</h2><ul class="hb-src">{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.name}</a></li>)}</ul></section>}
 		</div>
+		<Author lang={lang} />
 		<nav class="hb-near" aria-label={W.nav}>
 			{near.map(([a, word, cls]) => a && <a href={handbookHref(lang, a.slug)} rel={cls} class={cls}><span>{word}</span><b>{named(a)}</b></a>)}
 		</nav>

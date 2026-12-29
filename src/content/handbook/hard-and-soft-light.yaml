@@ -75,12 +75,20 @@ figures:
     caption:
       en: The patch of light has straight sides, and the plant is here only as a shadow. The weave of the mat shows in the light and nearly disappears in the dark.
       uk: Світла пляма має рівні краї, а рослина присутня лише як тінь. Плетіння килимка видно на світлі, а в темряві воно майже зникає.
+  people:
+    kind: photo
+    image: work:moore-shadow-people
+    alt: { en: "Two people in red on bare grey ground, in the lower left of the frame, seen from almost straight above. One holds a camera to the eyes, the other wears a white cap and a backpack. Their two dark shadows stretch far up the picture, and the ground around them is empty.", uk: "Двоє людей у червоному на голій сірій землі, внизу ліворуч у кадрі, вигляд майже прямо згори. Одна людина піднесла камеру до очей, друга в білій кепці й з рюкзаком. Їхні дві темні тіні тягнуться далеко вгору кадром, а земля довкола порожня." }
+    caption:
+      en: This photo was not in the study. Two people are seen from high above, and their own shadows take up much more of the picture than they do. The edges are clear at the legs and a little softer at the heads, which are further from the ground.
+      uk: Цього фото в дослідженні не було. Двох людей видно з великої висоти, і їхні власні тіні займають на знімку значно більше місця, ніж вони самі. Біля ніг краї тіней чіткі, а біля голів трохи м’якші, бо голови далі від землі.
 sources:
   - { name: "Hard and soft light, Wikipedia", url: "https://en.wikipedia.org/wiki/Hard_and_soft_light" }
   - { name: "Angular diameter, Wikipedia (the size of the sun in the sky)", url: "https://en.wikipedia.org/wiki/Angular_diameter" }
   - { name: "Rademacher 2002: Measuring the perceived visual realism of images (chapters 5 and 7 read)", url: "https://techreports.cs.unc.edu/papers/03-031.pdf" }
   - { name: "DiMattina and others 2025: how people tell shadows from edges, 67 people", url: "https://europepmc.org/article/PMC/PMC11888429" }
   - { name: "Štampfl and others 2023: light and shadow in photographs, 31 people", url: "https://doi.org/10.17559/tv-20221014154132" }
+  - { name: "Elliot Moore, 2007: two people and their shadows from above, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Shadow_People_-_Flickr_-_Elliot_Moore.jpg" }
   - { name: "Broncolor: five features of light", url: "https://broncolor.swiss/news/famous-five-what-is-coverage-edge-transfer-shadow-definition-shadow-contrast-highlights" }
   - { name: "A-series light bulb, Wikipedia (a common bulb is 60 mm wide)", url: "https://en.wikipedia.org/wiki/A-series_light_bulb" }
   - { name: "Inverse-square law, Wikipedia: light and distance", url: "https://en.wikipedia.org/wiki/Inverse-square_law" }

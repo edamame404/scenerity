@@ -25,13 +25,15 @@
 
 ## 研究有什么发现
 
-常见的一条建议是，除非画面本来就要对称，否则把主要的主体放在偏离中心的地方。关于人们喜好的测试，得到的是另一种结果。
+常见的一条建议是，除非画面本来就要对称，否则把主体放在偏离中心的地方。关于人们喜好的测试，得到的是另一种结果。
 
 [伯克利的研究人员](https://palmerlab.berkeley.edu/spatial.html)给人们看成对的图片，图中有一条鱼、一只狗或一只鹰，放在九个位置之一。不管朝向哪边，每一种都是放在中心最受欢迎。对于左右对称、正面朝前的物体，这种偏好最强。对于飞行中的鹰，人们还倾向于喜欢较高的位置。在[他们的另一项测试](https://palmerlab.berkeley.edu/spatial.html)中，如果情境给出了理由，人们会更喜欢不寻常的位置。这里只读了实验室的网页，上面没有说明有多少人参加。
 
 [2023 年的一项测试](https://fanglue.github.io/papers/AsiaPoster.pdf)使用的照片，都是单一物体配上纯色或有质感的背景，裁剪成物体在正中、在三分线上或在三分线交叉点上。参与者有 117 人，64% 的回答认为放在正中最好看，物体大小都一样。
 
-[另一个团队测量了](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf)托马斯·比威克（Thomas Bewick）的版画、乔治·斯塔布斯（George Stubbs）的绘画和一本 13 世纪动物图谱里的动物。总体来看，这些动物的位置既不偏左，也不偏右。它们前面的空间比后面略多一点，主要是朝左的动物。
+[另一个团队测量了](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf)托马斯·比威克（Thomas Bewick）的版画、根据乔治·斯塔布斯（George Stubbs）作品制作的版画和一本 13 世纪动物图谱里的动物。总体来看，这些动物的位置既不偏左，也不偏右。它们前面的空间比后面略多一点，主要是朝左的动物。
+
+[[zebra]]
 
 视线也会落到中间。在一项关于[眼睛看向哪里](handbook:subject-and-attention)的研究中，[15 人看了 1003 张照片](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf)，视线停留的位置有 40% 落在画面中央 11% 的面积里。作者提到两个可能的原因：观看者正对着屏幕中间坐，拍照的人也常把有意思的东西放在那里。
 

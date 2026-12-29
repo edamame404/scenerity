@@ -1,0 +1,25 @@
+{
+	"_source": "61a4f53954f6",
+	"items": [
+		{
+			"q": "Une sensibilité ISO plus élevée laisse-t-elle entrer plus de lumière ?",
+			"a": "Non. La lumière qui atteint le capteur dépend de la scène, de l’ouverture de l’objectif et du temps de pose. La sensibilité ISO dit à l’appareil quelle luminosité donner à l’image à partir de cette lumière : avec la même lumière, 400 ISO donnent un fichier deux fois plus lumineux que 200 ISO."
+		},
+		{
+			"q": "Augmenter les ISO rend-il la photo plus nette ?",
+			"a": "Cela peut arriver, de façon indirecte. Avec une sensibilité ISO plus élevée, l’appareil peut utiliser un temps plus court, et les personnes qui bougent et les mains qui tremblent laissent alors moins de flou. En échange, il y a plus de petits points (bruit) et moins de marge dans les parties claires. Supprimer le bruit plus tard enlève aussi une partie des détails fins."
+		},
+		{
+			"q": "Quelle sensibilité ISO choisir à l’intérieur ?",
+			"a": "Cela dépend de l’obscurité de la pièce et de ce qui y bouge. Si tout est immobile et que l’appareil est posé sur une table, une valeur ISO basse avec un temps long convient. Si vous tenez l’appareil ou si des personnes bougent, le temps doit être plus court, et la valeur ISO monte. Avec l’ISO auto, c’est l’appareil qui choisit, et sur beaucoup d’appareils on peut fixer la valeur la plus élevée qu’il peut utiliser."
+		},
+		{
+			"q": "Jusqu’où monter en ISO avant de voir du bruit ?",
+			"a": "Aucun nombre ne vaut pour tous les appareils et toutes les scènes, car l’essentiel du bruit vient du manque de lumière. La taille à laquelle vous regardez la photo compte aussi. Photographiez le même mur dans une pièce sombre à 200, 1 600 et 12 800 ISO, puis comparez les photos en taille réelle et en petit sur un téléphone."
+		},
+		{
+			"q": "C’est quoi, la sensibilité ISO de base ?",
+			"a": "C’est la valeur normale la plus basse d’un appareil : 100 sur beaucoup, 160 ou 200 sur certains. Les zones lisses, comme le ciel ou la peau, y paraissent plus propres qu’aux valeurs élevées, et il y a plus de marge pour les parties claires. Certains appareils proposent aussi des valeurs en dessous (sensibilité ISO étendue). Sur le Fujifilm X-T3 et l’OM System OM-1 Mark II, celles-ci réduisent l’écart entre le sombre et le clair qui tient dans la photo."
+		}
+	]
+}

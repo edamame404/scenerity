@@ -1,5 +1,5 @@
 {
-	"_source": "a777bb846f6c",
+	"_source": "cfb56ec2ed2d",
 	"title": "Colores juntos",
 	"summary": "Algunas fotos tienen un solo color, otras reúnen colores vecinos y otras enfrentan colores muy alejados. Este artículo muestra cómo leerlos en un círculo cromático y en qué no coinciden los estudios sobre la armonía.",
 	"figures.close.items.0.label": "Un color",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Vecinos",
 	"figures.close.items.1.note": "Rojo, naranja y amarillo. Nueve décimas partes de la zona con color caben en unos 34 grados.",
 	"figures.close.caption": "Un trozo estrecho del círculo y otro más ancho. Los grados se midieron en las fotos publicadas, en el círculo que usan las pantallas, y se redondearon.",
+	"figures.chevreul.alt": "Un anillo de 72 cuñas estrechas sobre papel amarillento, cada una de un color distinto. Arriba está el verde. En el sentido de las agujas del reloj siguen el amarillo, el naranja, el rojo (abajo), el morado y el azul. En el centro hay un título en francés.",
+	"figures.chevreul.caption": "Un círculo de 72 colores de Michel Eugène Chevreul, publicado en París en 1864. En él, los colores de esas mismas tres parejas están uno enfrente del otro. Los nombres del borde están en francés: vert es verde; rouge, rojo; bleu, azul, y jaune, amarillo.",
 	"figures.opposite.alt": "Una persona con una chaqueta vaquera azul claro delante de un armario metálico de un amarillo vivo, con una pared azul grisácea detrás. Hay tres puntos marcados: en el armario, en la chaqueta y en la pared.",
 	"figures.opposite.caption": "Amarillo con dos azules. En los puntos marcados, el armario está cerca de 51 grados, la chaqueta cerca de 202 y la pared cerca de 212. Entre el amarillo y la chaqueta hay unos 150 grados, y entre dos opuestos exactos habría 180.",
 	"figures.three.alt": "Una estatua de piedra clara entre flores rosas y hojas verdes puntiagudas, bajo un cielo azul. Hay tres puntos marcados: en una flor rosa abajo a la izquierda, en una hoja alta por encima de la estatua y en el cielo a la derecha.",
@@ -21,5 +23,11 @@
 	"figures.strength.steps.2.alt": "La misma vista en grises. La cuerda es gris oscuro y se confunde en parte con la zona oscura de la red en lo alto.",
 	"figures.strength.steps.2.note": "Sobre la parte pálida de la red, la cuerda se sigue viendo bien. Cerca de la parte superior se confunde con la malla oscura.",
 	"figures.strength.edit": "solo se redujo la intensidad de los colores, primero a la mitad y luego a cero.",
-	"figures.strength.caption": "Rojo y verde con tres intensidades de color. La claridad se dejó como estaba."
+	"figures.strength.caption": "Rojo y verde con tres intensidades de color. La claridad se dejó como estaba.",
+	"figures.turned.items.0.label": "Como en el museo",
+	"figures.turned.items.0.alt": "Un cuadro con dos álamos altos en naranja, amarillo y verde delante de unas colinas pálidas. Encima, el cielo es de un azul intenso con pinceladas blancas y amarillas, y abajo hay un camino claro.",
+	"figures.turned.items.1.label": "Colores girados",
+	"figures.turned.items.1.alt": "El mismo cuadro en otros colores. Los álamos son azules y morados, el cielo es de un marrón amarillento y las colinas son rosadas. Las zonas claras y oscuras son las mismas.",
+	"figures.turned.edit": "los colores de la segunda imagen se giraron 180 grados en el espacio de color CIELAB, con la misma claridad. En cerca del 9 % de la imagen, las pantallas corrientes no pueden mostrar el color nuevo, así que se usó uno más pálido.",
+	"figures.turned.caption": "Un cuadro de Vincent van Gogh de 1889 y una copia con todos los colores girados media vuelta en el círculo. El cielo azul pasó a ser de un marrón amarillento, y los árboles naranjas y verdes pasaron a ser azules y morados. No se sabe si el estudio de 2021 utilizó este cuadro."
 }

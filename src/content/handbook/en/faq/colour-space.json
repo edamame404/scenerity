@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Do I choose sRGB or Adobe RGB in the camera?",
+			"a": "It depends on where the photos will go. sRGB is the usual space on the web and is widely supported, and Canon suggests it for normal shooting. Canon and Nikon name Adobe RGB for commercial printing. It holds more colours, mostly greens, and needs a screen, a printer and programs that understand it."
+		},
+		{
+			"q": "Why do my photos look dull on the web?",
+			"a": "One possible cause is a photo saved in Adobe RGB without a note that says so. A browser reads a photo without that note (the colour profile) as sRGB, and the colours then look weaker. You can check the colour space in the camera menu, or choose sRGB when you [export](handbook:export) the photo."
+		},
+		{
+			"q": "Why does the sky in my photo have stripes?",
+			"a": "There are too few steps of colour for such a gradual change, and the sky breaks up into bands. An ordinary JPEG has 256 steps for each colour. Strong edits pull the steps apart, so bands can appear in a file that looked smooth before. Grain and noise hide the borders between them."
+		},
+		{
+			"q": "Does the colour space setting matter if I shoot RAW?",
+			"a": "For the RAW file itself it is still open: you choose the space when you [export](handbook:export) the photo. For a JPEG the setting counts at once. If you later move a finished JPEG into a wider space, the lost colours don't come back."
+		},
+		{
+			"q": "Does converting a JPEG to 16 bits make it look smoother?",
+			"a": "No, steps that are already lost don't come back when a finished JPEG is changed to 16 bits. The file only gets bigger. RAW files often hold 12 or 14 bits from the start, which is 4,096 or 16,384 steps for each colour."
+		}
+	]
+}

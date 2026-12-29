@@ -1,6 +1,6 @@
 ## Was ist die Belichtungsmessung?
 
-Vor der Aufnahme misst die Kamera, wie viel Licht aus der Szene kommt (Belichtungsmessung). Danach plant sie die Helligkeit. Ein einfacher Belichtungsmesser weiß nicht, was er vor sich hat. Er nimmt an, dass der gemessene Teil ein mittlerer Ton ist, weder hell noch dunkel, und plant entsprechend.
+Vor der Aufnahme misst die Kamera, wie viel Licht aus der Szene kommt (Belichtungsmessung). Danach plant sie die Helligkeit, und die Messmethode bestimmt, welcher Teil der Szene zählt. Ein einfacher Belichtungsmesser weiß nicht, was er vor sich hat. Er nimmt an, dass der gemessene Teil ein mittlerer Ton ist, weder hell noch dunkel, und plant entsprechend.
 
 Bei vielen Szenen geht das auf. Ein weißer Schwan und ein schwarzer Mantel sind keine mittleren Töne, dort kann der Plan danebenliegen.
 

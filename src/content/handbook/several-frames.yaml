@@ -51,13 +51,29 @@ figures:
     caption:
       en: An imitation of the separate shots that an HDR mode takes. Both edits come from one photo, so they hold no detail that the photo did not have. Real shots would each record new light.
       uk: Імітація окремих кадрів, які знімає режим HDR. Обидві обробки зроблено з одного фото, тож деталей, яких на ньому не було, у них немає. Справжні кадри щоразу записували б нове світло.
+  stack:
+    kind: photo
+    image: work:karim-focus-stacking-fly
+    alt: { en: "A grey fly on a green leaf, three times side by side. Left: the head is sharp, the wings and the back end are blurred. Middle: the wings and the back end are sharp, the head is blurred. Right: head, wings and back end are all sharp.", uk: "Сіра муха на зеленому листку, тричі поруч. Ліворуч голова різка, а крила й задня частина тіла розмиті. Посередині крила й задня частина різкі, а голова розмита. Праворуч різке все: голова, крила й задня частина." }
+    caption:
+      en: One fly in three pictures. On the left the focus is on the head, in the middle on the wings and the back end. The picture on the right joins six shots, so all these parts are sharp together.
+      uk: Одна муха на трьох знімках. Ліворуч фокус на голові, посередині на крилах і задній частині тіла. На правому поєднано шість знімків, тому всі ці частини різкі разом.
+  panorama:
+    kind: photo
+    image: work:janke-panorama-hanko
+    alt: { en: "A very wide, low photo of a shore under a blue sky. Water and a low rock are on the left, a sandy beach with reeds is in the middle, flat rock and a young pine are on the right. A wood runs behind them.", uk: "Дуже широке й низьке фото берега під синім небом. Ліворуч вода й невисока скеля, посередині піщаний пляж з очеретом, праворуч пласка скеля й молода сосна. За ними тягнеться ліс." }
+    caption:
+      en: A shore at Hanko in Finland. The camera was turned while it took several frames, and it joined them itself. The result is about four and a half times as wide as it is high.
+      uk: Берег у Ганко, Фінляндія. Камеру повертали, поки вона робила кілька кадрів, і вона сама їх з’єднала. Ширина готового фото приблизно в чотири з половиною рази більша за висоту.
 sources:
   - { name: "Canon: multiple exposures", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0260.html" }
   - { name: "Nikon Z8: multiple exposure", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_multiple_exposure_151.html" }
   - { name: "Nikon Z8: HDR overlay", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_hdr_overlay_152.html" }
   - { name: "Fujifilm X-T5: HDR", url: "https://fujifilm-dsc.com/en/manual/x-t5/taking_photo/hdr/" }
   - { name: "Fujifilm X-T5: panoramas", url: "https://fujifilm-dsc.com/en/manual/x-t5/taking_photo/panorama/" }
+  - { name: "Janke, 2015: a panorama joined in the camera, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:In-camera_panorama_stitch.jpg" }
   - { name: "OM System OM-1 Mark II: focus stacking", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/focus_stacking_144.html" }
+  - { name: "Muhammad Mahdi Karim, 2009: a fly joined from six shots, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Focus_stacking_Tachinid_fly.jpg" }
   - { name: "OM System OM-1 Mark II: High Res Shot", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/high_res_shot_141.html" }
   - { name: "Google Research: Night Sight on Pixel phones", url: "https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/" }
   - { name: "Apple: edit Portrait mode photos", url: "https://support.apple.com/guide/iphone/edit-portrait-mode-photos-iph310a9a220/ios" }

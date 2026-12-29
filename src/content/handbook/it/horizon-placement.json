@@ -1,5 +1,5 @@
 {
-	"_source": "ecf212f4f1e1",
+	"_source": "06789c40acd8",
 	"title": "Dove sta l’orizzonte",
 	"summary": "Un orizzonte alto dà spazio al terreno o all’acqua, uno basso al cielo, e uno a metà divide l’inquadratura in due.",
 	"figures.city.steps.0.label": "Basso",
@@ -13,5 +13,9 @@
 	"figures.city.steps.2.note": "La linea è al 36 per cento dall’alto. Quasi due terzi dell’inquadratura mostrano la terra, con file di tetti, strade e alberi.",
 	"figures.city.caption": "Tre foto della stessa veduta, scattate a pochi secondi l’una dall’altra. La linea tratteggiata segna dove le colline lontane incontrano il cielo al bordo sinistro; più a destra le copre una nuvola. La fotocamera si è anche girata un po’ di lato. La versione bassa è meno nitida, e quella alta è più chiara.",
 	"figures.middle.caption": "La linea della riva lontana sta quasi esattamente a metà. Il nuotatore è nella metà inferiore, le montagne e il cielo in quella superiore.",
-	"figures.wave.caption": "Qui il bordo lontano dell’acqua è solo all’8 per cento dall’alto. Quasi tutta l’inquadratura verticale appartiene al mare."
+	"figures.wave.caption": "Qui il bordo lontano dell’acqua è solo all’8 per cento dall’alto. Quasi tutta l’inquadratura verticale appartiene al mare.",
+	"figures.reflection.alt": "Una vecchia foto dai toni marroni, verticale. Rocce ripide e alberi alti stanno dietro una striscia di riva chiara. Sotto, l’acqua ferma mostra le stesse rocce e gli stessi alberi capovolti.",
+	"figures.reflection.caption": "Qui gli alberi e le rocce nascondono l’orizzonte. Il bordo lontano dell’acqua sta un po’ sotto la metà della foto, e l’acqua ripete le rocce fino alla cima.",
+	"figures.monet.alt": "Un quadro con un mare mosso, verde e blu, e rocce scure. A sinistra un’alta scogliera con la cima piatta. Una linea tratteggiata segue l’orizzonte del mare e anche la cima della scogliera.",
+	"figures.monet.caption": "Il quadro dello studio, con l’orizzonte dove lo ha messo Monet. La linea tratteggiata sta sull’orizzonte, al 15 per cento dell’altezza, contando dall’alto. La cima piatta della scogliera a sinistra è quasi alla stessa altezza."
 }

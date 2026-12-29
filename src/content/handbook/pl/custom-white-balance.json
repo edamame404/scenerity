@@ -1,5 +1,5 @@
 {
-	"_source": "1c8d512aefc3",
+	"_source": "78c4c35030c2",
 	"title": "Własny pomiar bieli",
 	"summary": "Pokazujesz aparatowi szarą lub białą kartę w tym samym świetle. Szare rzeczy wychodzą bez zabarwienia, a ciepły kolor lampy lub zachodu słońca też znika.",
 	"figures.swan.steps.0.label": "Jak na stronie",
@@ -17,5 +17,7 @@
 	"figures.swan.edit": "na całym obrazie wzmacniano lub osłabiano czerwony, zielony i niebieski, aż zaznaczone miejsce straciło zabarwienie.",
 	"figures.swan.caption": "Imitacja pomiaru w trzech miejscach, wykonana z gotowego zdjęcia. Nie pokazuje, co aparat zmierzyłby na miejscu.",
 	"figures.canopy.alt": "Białe, warstwowe zadaszenie widziane od dołu na tle pochmurnego nieba. Jeden punkt zaznaczono na płaskim froncie, drugi na zakrzywionym spodzie po prawej.",
-	"figures.canopy.caption": "Dwa punkty na jednym białym zadaszeniu. Na opublikowanym zdjęciu front jest niemal dokładnie szary, a spód wpada w żółty. Ze zdjęcia nie wynika, czy różnica bierze się ze światła, czy z powierzchni."
+	"figures.canopy.caption": "Dwa punkty na jednym białym zadaszeniu. Na opublikowanym zdjęciu front jest niemal dokładnie szary, a spód wpada w żółty. Ze zdjęcia nie wynika, czy różnica bierze się ze światła, czy z powierzchni.",
+	"figures.chart.alt": "Otwarte czarne etui na drewnianym stole, a w nim rzędy małych kolorowych kwadratów. W dolnej połowie są cztery rzędy po sześć kwadratów, ostatni przechodzi od bieli przez szarości do czerni. W górnej jest osiem jaskrawych kolorów, dwa rzędy bladych kwadratów oraz rząd kwadratów prawie czarnych i prawie białych.",
+	"figures.chart.caption": "Jeden przykład wzornika barw, zrobionego jako rozkładane etui. W dolnej połowie są 24 pola: trzy rzędy kolorów i jeden rząd od bieli do czerni."
 }

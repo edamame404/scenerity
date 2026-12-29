@@ -1,0 +1,25 @@
+{
+	"_source": "ebdbdd155e18",
+	"items": [
+		{
+			"q": "Quelle est la couleur opposée au rouge ?",
+			"a": "Cela dépend du cercle chromatique que vous utilisez. Sur celui des peintres, le rouge fait face au vert ; sur celui des écrans, il fait face au cyan, un bleu clair tirant sur le vert. Les couleurs qui se font face s’appellent complémentaires, et quand elles sont intenses, elles paraissent plus vives côte à côte."
+		},
+		{
+			"q": "Les couleurs opposées vont-elles bien ensemble ?",
+			"a": "Les études ne sont pas d’accord. Dans [l’une, de 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488), les gens ont surtout trouvé plus harmonieuses les paires de couleurs semblables, et elles leur ont plu davantage. Dans [une autre, de 2026](https://arxiv.org/html/2508.15777v3), les couleurs à peu près opposées sont arrivées en tête en moyenne. Les deux utilisaient de simples paires de couleurs, et on n’a trouvé aucune étude qui compare ces combinaisons sur des photographies entières."
+		},
+		{
+			"q": "Une photo d’une seule couleur, est-ce la même chose qu’une photo en noir et blanc ?",
+			"a": "Non. Une photo d’une seule couleur a encore une couleur, par exemple beaucoup de bleus plus clairs, plus sombres et plus pâles. En noir et blanc, la couleur a disparu, et il ne reste que le clair et le sombre. Dans les deux cas, un sujet aussi clair que son fond n’a pas grand-chose pour s’en détacher."
+		},
+		{
+			"q": "Est-ce gênant d’avoir beaucoup de couleurs sur une photo ?",
+			"a": "C’est à vous d’en décider. Plusieurs couleurs intenses peuvent toutes réclamer l’attention en même temps, et quand les couleurs sont semblables, la lumière, l’ombre et la forme jouent un plus grand rôle. On n’a trouvé aucune étude où des personnes comparent des combinaisons de couleurs sur des photographies entières. Si les couleurs vous distraient, vous pouvez vous placer ailleurs pour avoir un fond plus discret derrière le sujet."
+		},
+		{
+			"q": "Comment savoir où se trouve une couleur sur le cercle chromatique ?",
+			"a": "Ouvrez la photo dans un logiciel de retouche et cliquez sur la couleur avec la pipette. Elle indique un nombre pour la teinte, de 0 à 360, qui est la place sur le cercle des écrans. Comparez les nombres de deux surfaces, et vous verrez à quel point leurs couleurs sont éloignées. Deux couleurs exactement opposées sont à 180 degrés l’une de l’autre. Sur une photo de cette page, il y a environ 150 degrés entre une armoire jaune et une veste bleu pâle."
+		}
+	]
+}

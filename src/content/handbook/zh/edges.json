@@ -1,5 +1,5 @@
 {
-	"_source": "c4aafff68986",
+	"_source": "31f981ce95be",
 	"title": "画面边缘",
 	"summary": "东西可以完整保留，可以被切断，也可以刚好碰到边缘。文章展示每一种会带来什么；关于它的常见建议是教学中的习惯，没有找到相关的检验。",
 	"figures.gondola.steps.0.label": "有空间",
@@ -13,6 +13,8 @@
 	"figures.gondola.steps.2.note": "舱顶不见了。看不出摩天轮往上还有多高。",
 	"figures.gondola.edit": "三张同样大小的裁剪，位置一步一步下移。每张保留网站上那张照片的 41%。",
 	"figures.gondola.caption": "只有裁剪的位置在变。三张照片里，摩天轮都被下边缘切断。",
+	"figures.moulin-rouge.alt": "画的是光线昏暗的舞厅。几个戴深色帽子的男人和两个女人围坐在一张白色桌子旁。画面右边缘，离观看者很近的地方，有一个黄头发、蓝绿色脸、红嘴唇的女人。画的边缘切掉了她的脸和身体的一侧。",
+	"figures.moulin-rouge.caption": "右边缘切断了前景中那位女子的脸，她是艺人梅·米尔顿（May Milton），桌边的人坐得更靠里。后来画家本人或他的画商把画布裁小了，到 1914 年，画着她的那一块已经重新接了回去。",
 	"figures.gull.items.0.label": "网站原样",
 	"figures.gull.items.0.note": "上边缘切断了两只翅膀。喙和脚都在画面里。",
 	"figures.gull.items.1.label": "下一张照片",

@@ -1,0 +1,21 @@
+{
+	"_source": "adba57cbad21",
+	"items": [
+		{
+			"q": "¿Hay plata de verdad en la película fotográfica?",
+			"a": "Sí, los cristales que reaccionan a la luz son plata combinada con otros elementos (haluro de plata). En un negativo revelado en blanco y negro, las partes oscuras son plata. En la película en color, la plata se retira durante el revelado, y donde estaban los granos quedan pequeñas nubes de colorante."
+		},
+		{
+			"q": "¿Por qué los negativos en color son naranjas?",
+			"a": "El naranja es lo que queda de unas sustancias coloreadas que los fabricantes de película añaden como corrección. Los colorantes magenta y cian de la película retienen un poco de luz que deberían dejar pasar, y esas sustancias lo compensan. Las diapositivas se hacen para proyectarlas o mirarlas directamente, así que no tienen tono naranja."
+		},
+		{
+			"q": "¿Se ve la imagen en la película antes de revelarla?",
+			"a": "No, después de la foto en la tira todavía no se ve nada. En los cristales que recibieron luz suficiente se han juntado unos pocos átomos de plata, y la guía de Kodak para cineastas da cuatro átomos como el mínimo que funciona. El revelador convierte esos cristales en plata, y entonces se puede ver la imagen. Hasta ese momento, la película tiene que estar a oscuras."
+		},
+		{
+			"q": "¿Los negativos se estropean con el tiempo?",
+			"a": "Los negativos en color sí, porque sus colorantes se desvanecen a temperatura ambiente, y guardarlos en frío lo frena. En un negativo en blanco y negro, la imagen es de plata. Aguanta el calor mejor que los colorantes, pero la humedad y el aire sucio la dañan."
+		}
+	]
+}

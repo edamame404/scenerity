@@ -22,9 +22,13 @@ Sur les deux photos ci-dessous, chaque scène se voit le mieux là où l’autre
 
 **Net de l’avant à l’arrière (focus stacking).** La mise au point est faite à une distance différente pour chaque vue, et les parties nettes sont assemblées. On s’en sert pour les [gros plans](handbook:close-up), où la zone nette est mince.
 
+[[stack]]
+
 **Une vue plus large (panorama).** Vous tournez lentement l’appareil pendant qu’il prend beaucoup de vues et raccorde leurs bords.
 
-**Le mode portrait des téléphones** travaille lui aussi sur l’image après une seule pression. Il ajoute surtout du flou par logiciel. Sur un iPhone, on peut en changer la quantité plus tard. On ne connaît sur ce site aucune photo issue d’un mode de téléphone, d’un mode haute résolution, d’un panorama ou d’un focus stacking : aucune n’est donc montrée.
+[[panorama]]
+
+**Le mode portrait des téléphones** travaille lui aussi sur l’image après une seule pression. Il ajoute surtout du flou par logiciel. Sur un iPhone, on peut en changer la quantité plus tard. On ne connaît sur ce site aucune photo issue d’un mode de téléphone ou d’un mode haute résolution : aucune n’est donc montrée.
 
 ## Ce que cela coûte
 

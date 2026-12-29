@@ -49,6 +49,8 @@ Nenhuma das fotos daqui mostra chuva caindo, um arco-íris ou chão coberto de n
 
 [Em um estudo](https://pmc.ncbi.nlm.nih.gov/articles/PMC10381034/), 124 pessoas, a maioria jovens e do Tirol, avaliaram 29 fotos amplas dos Alpes, cada uma com suas nuvens e com as nuvens removidas. Em 15 pares não houve diferença clara. Em média, remover poucas nuvens de um céu grande baixou a nota. Remover muitas nuvens de um céu pequeno a aumentou. Todas as fotos foram feitas em dias de sol, e alguns céus editados não pareciam naturais.
 
+[[clouds]]
+
 [Outro estudo](https://news.exeter.ac.uk/?p=771), também descrito em [a luz ao longo do dia e da noite](handbook:time-of-day), mostrou cenas feitas por computador a mais de 2.500 pessoas. Arco-íris e trovoadas mudaram o quanto uma cena parecia bonita. Aqui só foi lido o texto de divulgação da universidade, e ele não diz em que direção.
 
 Não foi encontrado nenhum estudo que compare fotos de um mesmo lugar com e sem neblina.

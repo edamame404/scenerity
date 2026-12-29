@@ -20,6 +20,8 @@ En este orden:
 - Despliega la pequeña manivela del botón y gírala despacio en el sentido de las agujas del reloj hasta que notes una ligera resistencia. Así se recoge la película floja.
 - Pasa la película, aprieta el disparador y vuelve a pasarla hasta que el contador marque 1. La película que había quedado a la luz ya ha avanzado.
 
+[[loaded]]
+
 Después pon en la cámara la [sensibilidad de la película](handbook:film-speed).
 
 ## Cómo ver que la película avanza

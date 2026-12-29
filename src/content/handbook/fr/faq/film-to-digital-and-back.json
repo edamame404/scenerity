@@ -1,0 +1,21 @@
+{
+	"_source": "77af5fefa4c7",
+	"items": [
+		{
+			"q": "Que veut dire « exposer pour les ombres » ?",
+			"a": "Vous mesurez la lumière dans la partie sombre de la scène qui compte pour vous, et vous réglez l’appareil d’après elle. Sur une pellicule négative, un endroit sombre qui a reçu trop peu de lumière ne contient presque rien, ou rien, et la numérisation ne peut pas l’ajouter. La pellicule pour diapositives est l’exception, parce que ses parties claires se perdent facilement. On l’apprend comme une habitude, et nous n’avons trouvé aucune page d’un fabricant d’appareils qui en fasse une règle."
+		},
+		{
+			"q": "Pourquoi la pellicule garde-t-elle les nuages alors que ma photo numérique a un ciel blanc ?",
+			"a": "Un capteur a une limite nette, et un ciel plus clair que cette limite reste vide dans le fichier. La pellicule négative supporte bien un surplus de lumière : pour sa Gold 200, Kodak donne jusqu’à trois crans de trop, et un cran, c’est deux fois plus de lumière. La pellicule pour diapositives a beaucoup moins de marge, et ses parties claires se perdent facilement aussi. Sur un appareil numérique, l’[histogramme](handbook:histogram-and-clipping) montre après la première photo si le ciel est perdu."
+		},
+		{
+			"q": "Peut-on s’entraîner à l’argentique avec un appareil numérique ?",
+			"a": "Oui, vous pouvez vous habituer à travailler avec une seule sensibilité ISO et un seul réglage de couleur. Fixez la sensibilité ISO et la balance des blancs pour toute une journée, comme le ferait une pellicule, et ne regardez pas l’écran. Les endroits clairs donneront quand même un autre résultat, parce qu’un capteur les perd au-delà d’une limite nette et que la pellicule négative y a plus de marge. L’article [Mesurer la lumière sans aperçu](handbook:light-without-preview) décrit comment lire la scène sans écran."
+		},
+		{
+			"q": "Un appareil argentique enregistre-t-il les réglages de chaque photo ?",
+			"a": "La plupart des anciens ne le font pas. Si vous voulez savoir plus tard ce qui était réglé, notez le numéro de la vue, l’ouverture et le temps pendant que vous photographiez. Avec ces notes, vous pouvez comparer les numérisations d’une même scène prise avec différentes quantités de lumière."
+		}
+	]
+}

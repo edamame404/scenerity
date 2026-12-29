@@ -1,5 +1,5 @@
 {
-	"_source": "1c8d512aefc3",
+	"_source": "78c4c35030c2",
 	"title": "Medir el blanco por tu cuenta",
 	"summary": "Le enseñas a la cámara una tarjeta gris o blanca con la misma luz. Las cosas grises salen sin tinte, y también desaparece el color cálido de una lámpara o de una puesta de sol.",
 	"figures.swan.steps.0.label": "Como se publicó",
@@ -17,5 +17,7 @@
 	"figures.swan.edit": "el rojo, el verde y el azul se reforzaron o se debilitaron en toda la imagen hasta que el lugar marcado quedó sin tinte.",
 	"figures.swan.caption": "Una imitación de medir en tres lugares, hecha a partir de la foto terminada. No muestra lo que habría medido la cámara allí mismo.",
 	"figures.canopy.alt": "Una marquesina blanca en capas vista desde abajo contra un cielo nublado. Hay un punto marcado en su frente plano y otro en la parte inferior curva, a la derecha.",
-	"figures.canopy.caption": "Dos puntos de una misma marquesina blanca. En la foto publicada, el frente es casi exactamente gris, y la parte inferior tira a amarillo. La foto no dice si la diferencia se debe a la luz o a la superficie."
+	"figures.canopy.caption": "Dos puntos de una misma marquesina blanca. En la foto publicada, el frente es casi exactamente gris, y la parte inferior tira a amarillo. La foto no dice si la diferencia se debe a la luz o a la superficie.",
+	"figures.chart.alt": "Un estuche negro abierto sobre una mesa de madera, con filas de cuadrados pequeños de colores. La mitad inferior tiene cuatro filas de seis cuadrados, y la última va del blanco al negro pasando por grises. La mitad superior tiene ocho colores vivos, dos filas de cuadrados pálidos y una fila de cuadrados casi negros y casi blancos.",
+	"figures.chart.caption": "Un ejemplo de carta de color, en forma de estuche que se abre. La mitad inferior tiene 24 cuadros: tres filas de colores y una fila que va del blanco al negro."
 }

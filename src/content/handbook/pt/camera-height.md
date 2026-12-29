@@ -24,7 +24,7 @@ Os nomes comuns partem do assunto:
 
 [[flowers]]
 
-**A profundidade.** Vista bem de cima, uma mesa vira uma planta plana. É difícil ver a altura das coisas.
+**A profundidade.** Vista bem de cima, uma mesa vira um desenho plano. É difícil ver a altura das coisas.
 
 [[pot]]
 
@@ -43,6 +43,8 @@ Em [um estudo de 1987](https://doi.org/10.3758/bf03197032), personagens de hist�
 [Em outro estudo, 34 estudantes](https://experimental.psychologie.uni-mainz.de/files/2024/06/2018BaranowskiHecht_Camera_Angle.pdf) viram 12 atores filmados de três alturas. Em uma escala de 1 a 9, a confiança foi de 5,0 na altura dos olhos, 4,3 de baixo e 4,6 de cima, e esta última diferença foi menos segura. Não foi encontrado nenhum efeito na atratividade.
 
 [Em um terceiro, 84 estudantes](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00306/full) estimaram a altura de uma pessoa vista por webcam: com a câmera baixa, ela pareceu cerca de 4 centímetros mais alta do que com a câmera alta. Em 42 conversas por vídeo seguidas de um jogo com dinheiro, 67% das pessoas mostradas de baixo escolheram a opção que pagava mais a elas, contra 38% de seus parceiros, mostrados de cima. Contado por duplas, o resultado foi menos seguro.
+
+[[webcam]]
 
 Nenhum dos estudos lidos aqui testou prédios ou paisagens. Em um [trabalho acadêmico de estudante, de 2017](https://digital.sandiego.edu/honors_theses/42/), a comida fotografada de um ângulo inclinado foi avaliada como mais saborosa e atraente do que a fotografada bem de cima. As fotos feitas bem de cima fizeram a marca parecer mais moderna. Só foi lido o resumo, e ele não diz quantas pessoas participaram.
 

@@ -60,6 +60,13 @@ figures:
     caption:
       en: "On a scale from 0 (black) to 100 (white), the reddish wall in the sun has a middle lightness of about 87, and the shaded side of the pale boat about 13. These are values of the finished picture, and developing and editing also shaped them."
       uk: "На шкалі від 0 (чорне) до 100 (біле) червонувата стіна на сонці має серединну світлість близько 87, а затінений бік світлого човна близько 13. Це значення готового знімка, і на них вплинули також проявлення й обробка."
+  checkerboard:
+    kind: photo
+    image: work:adelson-checker-shadow
+    alt: { en: "A drawn board of light and dark grey squares. A green cylinder stands on it and throws a soft shadow across the middle. A dark square outside the shadow is marked A, a pale square inside the shadow is marked B.", uk: "Намальована дошка зі світло-сірих і темно-сірих клітинок. На ній стоїть зелений циліндр і кидає м’яку тінь через середину. Темну клітинку поза тінню позначено літерою A, світлу клітинку в тіні літерою B." }
+    caption:
+      en: "Square A is a dark one in the light, square B a pale one in the shadow of the cylinder. Both were measured in this picture, and their grey is the same. Cover the squares around them with paper and compare the two again."
+      uk: "A це темна клітинка на світлі, B це світла клітинка в тіні циліндра. Обидві виміряно на цьому малюнку, і сірий колір у них той самий. Закрийте сусідні клітинки папером і порівняйте ці дві ще раз."
   gap:
     kind: steps
     steps:
@@ -79,6 +86,13 @@ figures:
     caption:
       en: "An imitation of three exposures, made from one finished picture. In a camera, less light could also have kept detail that this file no longer holds."
       uk: "Імітація трьох експозицій, зроблена з одного готового знімка. У камері менша кількість світла могла б зберегти й ті деталі, яких у цьому файлі вже немає."
+  candle:
+    kind: photo
+    image: work:honthorst-high-priest
+    alt: { en: "A tall, very dark painting. A bearded man in a red cloak sits at a table with one burning candle and raises a finger. Across from him stands a man with long hair in a pale robe, looking down. The candle lights their faces brightly and the people behind them only dimly.", uk: "Висока, дуже темна картина. Бородатий чоловік у червоному плащі сидить за столом з однією запаленою свічкою і піднімає палець. Навпроти нього стоїть чоловік із довгим волоссям у світлому вбранні й дивиться вниз. Їхні обличчя свічка освітлює яскраво, а людей позаду лише слабко." }
+    caption:
+      en: "The bright parts are the ones turned towards the flame: the two faces, the raised hand, the open book and the front of the pale robe. Much less light reaches the people behind, and the upper part of the picture is almost plain dark."
+      uk: "Світлі ті місця, що повернуті до полум’я: два обличчя, піднята рука, розгорнута книга й передній бік світлого вбрання. До людей позаду доходить значно менше світла, а верхня частина картини майже суцільно темна."
 sources:
   - { name: "Rule of thirds, Wikipedia (Reynolds 1783 and Smith 1797 on light and dark)", url: "https://en.wikipedia.org/wiki/Rule_of_thirds" }
   - { name: "Schloss and Palmer 2011: preference for colour pairs, 48 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488" }

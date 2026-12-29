@@ -51,7 +51,11 @@ Altri due angoli si incontrano spesso. Quelli di un triangolo con i lati uguali 
 
 Le persone valutano bene un angolo quando una linea è quasi orizzontale o quasi verticale, e [meno bene quando è inclinata](https://doi.org/10.1037/h0033117). A 45 gradi gli errori erano da due a quattro volte più grandi. Un quadrato e lo [stesso quadrato appoggiato su un vertice](https://archive.org/details/analysisofsensat00machuoft/page/106/mode/1up) hanno angoli uguali, eppure le persone li vedono come due figure diverse.
 
+[[squares]]
+
 In uno studio con [otto dipinti di Mondrian](https://doi.org/10.1068/p2352), i quadri piacevano di più quando le linee all’interno correvano parallele ai bordi della cornice. Per questa pagina è stato letto solo il riassunto dello studio (l’abstract).
+
+[[mondrian]]
 
 Non è stato trovato nessuno studio che mostri un effetto dell’allineare qualcosa alla diagonale di una foto.
 

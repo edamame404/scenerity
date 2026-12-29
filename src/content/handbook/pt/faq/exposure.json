@@ -1,0 +1,21 @@
+{
+	"_source": "c74f6af67fb2",
+	"items": [
+		{
+			"q": "Exposição é a mesma coisa que brilho?",
+			"a": "As duas coisas são próximas, e uma leva à outra. Exposição é a quantidade de luz que a foto recebe pela abertura da lente e durante o tempo em que ela fica aberta. O quanto a imagem sai clara depende também do ISO, que a clareia sem acrescentar luz, e do que você faz depois na edição."
+		},
+		{
+			"q": "O que ajustar primeiro: abertura, velocidade do obturador ou ISO?",
+			"a": "Comece pelo ajuste cujo efeito colateral importa para você nesta foto. A abertura muda o quanto da cena fica nítido, do mais próximo ao mais distante; a velocidade do obturador muda como o movimento aparece; e o ISO muda quantos pontinhos (ruído) você vê. Os outros dois compensam então a luz, ou a câmera os ajusta para você."
+		},
+		{
+			"q": "Dá para recuperar uma foto que saiu clara demais?",
+			"a": "Em parte, e depende do arquivo. Em um JPEG pronto, as áreas que viraram branco puro perderam os detalhes para sempre. Um [arquivo RAW](handbook:raw-and-jpeg), que guarda mais do que o sensor registrou, ainda pode ter uma parte deles. Uma foto escura demais pode ser clareada, e então o ruído aparece nas sombras."
+		},
+		{
+			"q": "Existe uma única exposição correta?",
+			"a": "Nenhuma luminosidade única serve para todas as cenas, concluíram os autores de [um estudo](https://doi.org/10.1117/12.768438) em que as pessoas puseram em ordem de preferência cinco exposições de cada uma de 64 cenas. Só o resumo foi lido. Em [outro estudo](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf), 24 pessoas classificaram fotos como escuras demais, corretas ou claras demais, e o que estava na imagem também importou. Que parte da sua foto guarda os detalhes é escolha sua."
+		}
+	]
+}

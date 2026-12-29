@@ -25,6 +25,13 @@ figures:
     caption:
       en: One doorway in Florence, looked at three times. Each time the question is different.
       uk: Один вхід у Флоренції, на який подивилися тричі. Щоразу запитання інше.
+  ten-things:
+    kind: photo
+    image: work:avercamp-ice-skaters
+    alt: { en: "A winter painting, seen from above: a wide stretch of ice with very many small figures. They skate, stand in groups and carry loads, one lies on the ice, and a horse pulls a red sleigh. On the left are brick houses, a church, bare trees with birds, and a board propped up on the snow with a stick.", uk: "Зимова картина, вигляд згори: широка смуга льоду з безліччю маленьких постатей. Вони ковзають, стоять гуртами й несуть поклажу, хтось лежить на льоду, кінь тягне червоні сани. Ліворуч цегляні будинки, церква, голі дерева з птахами й дошка на снігу, підперта палицею." }
+    caption:
+      en: A painting from about 1608, chosen for this article as an example to try the exercise on. On the ice people skate, play and fall. There are also things to find in the windows, in the trees and in the sky.
+      uk: Картина, написана близько 1608 року. Її вибрано для цієї статті як приклад, на якому можна спробувати вправу. На льоду люди ковзають, граються й падають. Є що знайти й у вікнах, на деревах і в небі.
   updown:
     kind: pair
     items:
@@ -37,9 +44,24 @@ figures:
     caption:
       en: Two photos taken with the camera pointing away from eye level, one up and one down.
       uk: Два фото, для яких камеру спрямували не прямо перед собою, а вгору й униз.
+  whole-and-part:
+    kind: pair
+    items:
+      - label: { en: The whole object, uk: Предмет цілком }
+        image: work:tityos-painter-jug
+        alt: { en: "A painted clay jug with a handle in front of a grey background, all of it in the picture from the rim to the foot. Running centaurs, bands of pattern and horned cattle are painted on it, mostly in black.", uk: "Розписаний глиняний глек із ручкою на сірому тлі, його видно весь, від вінець до ніжки. На глеку переважно чорним намальовано кентаврів, що біжать, смуги візерунка й рогату худобу." }
+      - label: { en: One part, uk: Одна частина }
+        image: work:tityos-painter-jug-part
+        alt: { en: "A small part of the same jug fills the picture: one running centaur, half man and half horse, and the bands of dots and lines below it.", uk: "Весь кадр займає невелика частина того самого глека: біжить кентавр, напівлюдина й напівкінь, а під ним тягнуться смуги з крапок і ліній." }
+    edit: { en: "the second picture is cut out of the first.", uk: "друге зображення вирізано з першого." }
+    caption:
+      en: "Two tasks from that museum study: to photograph an object whole, and to zoom in on one part of it. This jug was not in the study and is only an example."
+      uk: "Два завдання з того дослідження в музеї: сфотографувати предмет цілком і наблизити зумом одну його частину. Цього глека в дослідженні не було, він тут лише приклад."
 sources:
   - { name: "Harvard Project Zero: Looking, ten times two", url: "https://pz.harvard.edu/sites/default/files/2026-05/Looking%20Ten%20Times%20Two%20.pdf" }
+  - { name: "Rijksmuseum: Hendrick Avercamp, Winter Landscape with Ice Skaters", url: "https://www.rijksmuseum.nl/en/collection/SK-A-1718" }
   - { name: "Barasch and others, 2017: taking photos and what people remember", url: "https://faculty.wharton.upenn.edu/wp-content/uploads/2017/02/Barasch-Diehl-Silverman-Zauberman-Photographic-Memory-Psych-Science.pdf" }
   - { name: "Henkel 2014: photographing objects in a museum (abstract)", url: "https://digitalcommons.fairfield.edu/psychology-facultypubs/26/" }
+  - { name: "The Cleveland Museum of Art: black-figure wine jug attributed to the Tityos Painter", url: "https://clevelandart.org/art/1986.88" }
   - { name: "Gurwin and others, 2018: art observation training, 36 medical students (abstract)", url: "https://pubmed.ncbi.nlm.nih.gov/28781219/" }
   - { name: "Vogt and Magnussen, 2007: how nine artists and nine other people look at pictures (abstract)", url: "https://pubmed.ncbi.nlm.nih.gov/17357707/" }

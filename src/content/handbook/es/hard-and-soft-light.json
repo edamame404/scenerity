@@ -1,5 +1,5 @@
 {
-	"_source": "ecf871e79ee8",
+	"_source": "30247d39cdc2",
 	"title": "Luz dura y luz suave",
 	"summary": "Una luz pequeña o lejana da sombras de bordes nítidos. Una luz grande, como un cielo nublado, las da suaves o casi no las da.",
 	"figures.soft.items.0.label": "Luz dura",
@@ -21,5 +21,7 @@
 	"figures.parasol.caption": "El sol ilumina la tela desde arriba, y vista desde abajo brilla casi entera. En el jardín de detrás, el mismo sol deja una sombra profunda y oscura junto a hierba luminosa.",
 	"figures.curtains.caption": "Las cortinas finas brillan a todo el ancho de la ventana. Dos rayas pequeñas y claras de bordes nítidos, una en el asiento y otra en el suelo, son luz que pasó junto a la tela, probablemente por una rendija.",
 	"figures.chairs.caption": "El suelo al sol junto a las sillas es casi blanco, y la parte alta del hueco de la puerta, detrás de las hojas, es casi negra. Abajo, un límite nítido separa el sol de la sombra.",
-	"figures.subject.caption": "La mancha de luz tiene los lados rectos, y de la planta solo aparece la sombra. El tejido de la estera se ve en la luz y casi desaparece en lo oscuro."
+	"figures.subject.caption": "La mancha de luz tiene los lados rectos, y de la planta solo aparece la sombra. El tejido de la estera se ve en la luz y casi desaparece en lo oscuro.",
+	"figures.people.alt": "Dos personas de rojo sobre un suelo gris y desnudo, abajo a la izquierda del encuadre, vistas desde arriba casi en vertical. Una se lleva una cámara a los ojos y la otra lleva una gorra blanca y una mochila. Sus dos sombras oscuras se alargan mucho hacia la parte alta de la imagen, y el suelo de alrededor está vacío.",
+	"figures.people.caption": "Esta foto no formaba parte del estudio. Se ve a dos personas desde muy arriba, y sus propias sombras ocupan en la imagen mucho más espacio que ellas. Los bordes son nítidos en las piernas y algo más suaves en las cabezas, que están más lejos del suelo."
 }

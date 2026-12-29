@@ -1,0 +1,25 @@
+{
+	"_source": "c99accfa88f7",
+	"items": [
+		{
+			"q": "Combien de temps faut-il pour développer une pellicule ?",
+			"a": "Au laboratoire, une pellicule couleur prend un ou deux jours ouvrés, plus le temps d’envoi éventuel, dit le guide de 2026 d’un magasin de New York. Pour le noir et blanc, il donne jusqu’à cinq jours. À la maison, l’exemple d’Ilford en noir et blanc demande 12 minutes de révélateur, au moins 3 minutes de fixage et 5 à 10 minutes de lavage. La pellicule doit ensuite encore sécher."
+		},
+		{
+			"q": "Peut-on développer une pellicule sans chambre noire ?",
+			"a": "Oui. Seul le chargement demande l’obscurité complète, et un sac étanche à la lumière suffit pour cela. Une fois la pellicule enroulée sur la spirale et la cuve fermée, le reste se fait à la lumière de la pièce. Faire des tirages à partir des négatifs est un travail à part, décrit dans [Un premier tirage argentique au laboratoire](handbook:first-darkroom-print)."
+		},
+		{
+			"q": "Peut-on développer une pellicule couleur chez soi ?",
+			"a": "Oui, et elle laisse moins de marge d’erreur que le noir et blanc. Le tableau de Wikipédia pour le procédé C-41 donne 3 minutes 15 secondes de révélateur à 37,8 °C, à 0,15 °C près : il vous faut donc un moyen de tenir la température. Avec un kit pour la maison, suivez sa propre notice. La fiche de sécurité de Kodak pour un révélateur C-41 signale un risque de réactions allergiques de la peau et demande une bonne ventilation."
+		},
+		{
+			"q": "Un laboratoire couleur peut-il développer du noir et blanc ?",
+			"a": "Certaines pellicules noir et blanc, oui : l’Ilford XP2 Super, par exemple, passe par le procédé couleur C-41. La plupart des autres ont leur propre procédé : demandez donc si le laboratoire le pratique avant d’envoyer la pellicule. Dans le guide des prix d’un magasin de New York, le noir et blanc coûte 3 à 8 $ de plus que la couleur, parce qu’il est développé à la main."
+		},
+		{
+			"q": "Est-ce moins cher de développer ses pellicules soi-même ?",
+			"a": "Par pellicule, oui : le guide de 2026 d’un magasin de New York donne 1 à 3 $ à la maison et 12 à 25 $ pour une pellicule couleur avec scans au laboratoire. Le premier matériel et les premiers produits coûtent 80 à 100 $ : à ces prix, ils sont donc amortis au bout d’environ 4 à 12 pellicules (notre calcul). Un scanner et votre temps ne sont pas comptés."
+		}
+	]
+}

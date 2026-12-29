@@ -1,0 +1,25 @@
+{
+	"_source": "d1bc70a1b727",
+	"items": [
+		{
+			"q": "Wie viel vom Foto geht beim Begradigen verloren?",
+			"a": "Je größer der Winkel, desto mehr wird abgeschnitten, denn ein gedrehtes Foto passt nicht mehr in seinen alten Rahmen. Bleibt das Format gleich, lässt eine Drehung um 5 Grad von einem Foto im Format 3:2 etwa 79 Prozent übrig und von einem quadratischen etwa 85 Prozent. Der See in diesem Artikel wurde um 1,45 Grad gedreht und behielt etwa 93 Prozent."
+		},
+		{
+			"q": "Verliert ein Foto an Qualität, wenn man es dreht?",
+			"a": "Das hängt vom Winkel ab. Eine Drehung um genau 90 Grad setzt die Pixel an neue Stellen und schneidet nichts ab. Eine Drehung um wenige Grad schneidet die Ecken ab, und das Programm berechnet neue Pixel aus ihren Nachbarn (Interpolation). Im Handbuch von GIMP steht, dass die gewählte Methode über die Qualität entscheidet."
+		},
+		{
+			"q": "Warum liegt mein Foto auf der Seite?",
+			"a": "Wahrscheinlich wurde die Kamera bei der Aufnahme hochkant gehalten. Eine Drehung um 90 Grad bringt das Bild in die richtige Lage und schneidet nichts ab. Manche Programme, zum Beispiel darktable, lesen die Richtung aus den [Angaben in der Datei](handbook:photo-data) und drehen das Foto von selbst."
+		},
+		{
+			"q": "Kann ich ein Foto gerade richten, ohne dass die Ecken abgeschnitten werden?",
+			"a": "Manche Bearbeitungsprogramme können das ganze Bild behalten und die leeren Ecken schwarz füllen. Meist werden die Ecken abgeschnitten, weil ein gedrehtes Rechteck nicht mehr in seinen alten Rahmen passt. Wenn Sie ein Foto später vielleicht drehen möchten, können Sie schon bei der Aufnahme rund um das Motiv mehr Platz lassen."
+		},
+		{
+			"q": "Was ändert sich, wenn ich ein Foto horizontal spiegele?",
+			"a": "Links und rechts werden vertauscht, und nichts wird abgeschnitten: Schrift steht spiegelverkehrt, Uhren laufen andersherum, und eine Straße biegt zur anderen Seite ab. In einer Studie bewerteten 75 Personen Bilder einzeln, und es machte für sie keinen Unterschied, ob ein Bild gespiegelt war. Als 68 Personen beide Fassungen nebeneinander sahen, neigten sie bei der Wahl ein wenig zu der Richtung, in der sie lesen. Bei denen, die von rechts nach links lesen, war das weniger sicher."
+		}
+	]
+}

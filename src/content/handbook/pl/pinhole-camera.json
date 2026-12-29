@@ -1,5 +1,5 @@
 {
-	"_source": "bacd56841a21",
+	"_source": "77d961a393d3",
 	"title": "Jak zrobić aparat otworkowy",
 	"summary": "Ciemne pudełko, maleńka dziurka i arkusz papieru fotograficznego tworzą aparat bez obiektywu. Wielkość dziurki i czas to dwie rzeczy, które wybierasz.",
 	"figures.leaves.items.0.label": "Jak na stronie",
@@ -15,5 +15,7 @@
 	"figures.holes.steps.2.label": "Dziurka trzy razy szersza",
 	"figures.holes.steps.2.alt": "Ta sama scena, wszędzie mocno rozmyta. Samochód to ciemny kształt, a domy zlały się ze wzgórzem.",
 	"figures.holes.edit": "całe zdjęcie rozmyto, raz trochę, a raz około trzy razy mocniej.",
-	"figures.holes.caption": "Imitacja. Mur z przodu i wzgórza z tyłu miękną w tym samym stopniu. Przy żadnym zdjęciu w tym serwisie nie zapisano, że zrobiono je aparatem otworkowym."
+	"figures.holes.caption": "Imitacja. Mur z przodu i wzgórza z tyłu miękną w tym samym stopniu. Zdjęcie zrobione aparatem otworkowym jest niżej w artykule.",
+	"figures.onions.alt": "Stare brązowawe zdjęcie. Z przodu rosną szerokie liście, za nimi ciągnie się pole wysokiej cebuli z okrągłymi kwiatostanami. Dalej stoją niskie zabudowania gospodarstwa o stromych dachach i ciemne drzewa pod zamglonym niebem. Nic nie ma ostrych krawędzi.",
+	"figures.onions.caption": "Zdjęcie George’a Davisona, zrobione aparatem otworkowym w 1890 roku. Liście z przodu i zabudowania gospodarstwa z tyłu są mniej więcej tak samo miękkie. To kopia drukowana (fotograwiura), więc część tej miękkości może pochodzić z druku."
 }

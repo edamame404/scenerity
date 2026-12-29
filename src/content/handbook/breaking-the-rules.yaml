@@ -5,6 +5,13 @@ summary:
 cover: dolomites-venice-milan/17-soft-flowers
 related: [manual-focus, shutter-speed, separation, level-and-tilt, several-frames, noise-reduction-and-grain, subject-and-attention]
 figures:
+  house:
+    kind: photo
+    image: work:kodak-tilted-camera
+    alt: { en: "A three-storey house photographed from the street. It is narrower at the top than at the bottom, and both sides lean inwards.", uk: "Триповерховий будинок, знятий з вулиці. Угорі він вужчий, ніж унизу, а обидва боки нахилені всередину." }
+    caption:
+      en: The picture beside this advice in the Kodak handbook. The camera was pointed upwards, and the sides of the house come closer together towards the top.
+      uk: Знімок біля цієї поради в посібнику Kodak. Камеру було спрямовано вгору, і вгорі боки будинку ближчі один до одного, ніж унизу.
   herschel:
     kind: photo
     image: work:cameron-herschel
@@ -12,6 +19,13 @@ figures:
     caption:
       en: Cameron's portrait of the astronomer John Herschel. The outlines of the face and the hair are soft. The museum allows anyone to copy and share this picture.
       uk: Портрет астронома Джона Гершеля роботи Камерон. Обриси обличчя й волосся м’які. Музей дозволяє всім копіювати це зображення й ділитися ним.
+  sadness:
+    kind: photo
+    image: work:cameron-sadness
+    alt: { en: "An oval portrait of a young woman with lowered eyes. She leans her head against patterned wallpaper and holds her necklace. Low in the middle a large dark area with a jagged edge takes the place of part of her dress and arm.", uk: "Овальний портрет молодої жінки з опущеними очима. Вона схилила голову до стіни зі шпалерами у візерунок і тримається за намисто. Унизу посередині на місці частини сукні й руки велика темна ділянка з рваним краєм." }
+    caption:
+      en: Another portrait by Cameron, from 1864. Low in the middle a part of the picture is missing, because the light-sensitive layer peeled off the glass negative, as the museum explains. No source read here says that the journal meant this print.
+      uk: Ще один портрет роботи Камерон, 1864 рік. Унизу посередині частини зображення немає, бо світлочутливий шар відшарувався від скляного негатива, пояснює музей. У прочитаних джерелах не сказано, що журнал мав на увазі саме цей відбиток.
   soft:
     kind: photo
     image: dolomites-venice-milan/17-soft-flowers
@@ -30,6 +44,7 @@ sources:
   - { name: "Robinson 1869: Pictorial Effect in Photography", url: "https://archive.org/stream/pictorialeffecti00robi/pictorialeffecti00robi_djvu.txt" }
   - { name: "Eastman Kodak: How to Make Good Pictures, 1922 copy", url: "https://archive.org/stream/howtomakegoodpic00eastiala/howtomakegoodpic00eastiala_djvu.txt" }
   - { name: "Cleveland Museum of Art: Cameron, Sir John Herschel", url: "https://www.clevelandart.org/art/1996.345" }
+  - { name: "J. Paul Getty Museum: Cameron, Sadness", url: "https://www.getty.edu/art/collection/object/104G0A" }
   - { name: "MACK: essay on Cameron and her first reviews", url: "https://mackbooks.co.uk/blogs/news/her-mistakes-were-her-successes" }
   - { name: "Ernst Haas Estate: essays with his own words", url: "https://ernst-haas.com/essays-on-haas/" }
   - { name: "Ernst Haas Estate: La Suerte de Capa, 1956", url: "https://ernst-haas.com/classic-color-motion/" }

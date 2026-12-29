@@ -1,0 +1,21 @@
+{
+	"_source": "10b871356255",
+	"items": [
+		{
+			"q": "¿Por qué salen naranjas mis fotos de interior?",
+			"a": "Las bombillas corrientes dan una luz anaranjada. Tus ojos se adaptan a ella, mientras que la cámara tiene que adivinarlo, o hay que decírselo. El ajuste para bombillas (Tungsteno o Incandescente) añade azul y quita el naranja. Una corrección completa también puede quitar el color dorado que dan las lámparas por la noche, así que varios fabricantes ofrecen un modo automático que deja algo de calidez."
+		},
+		{
+			"q": "¿Por qué me salen azules las fotos?",
+			"a": "La causa puede estar en la luz o en un ajuste. La sombra al aire libre en un día de sol da una luz azulada, y puede que la cámara no la haya corregido. El ajuste para bombillas también vuelve azules las fotos hechas con luz de día si se ha quedado puesto después de usarlo en interiores. Los ajustes Sombra y Nublado añaden calidez."
+		},
+		{
+			"q": "¿Es suficiente el balance de blancos automático?",
+			"a": "Depende de si las fotos tienen que parecerse entre sí. En modo automático, la cámara lo adivina a partir de la escena, y las fotos de un mismo lugar pueden tener colores distintos. Un ajuste preestablecido se mantiene igual de una foto a otra, y también sigue puesto cuando pasas de la calle a una habitación."
+		},
+		{
+			"q": "¿Qué balance de blancos pongo en un día nublado?",
+			"a": "El ajuste Nublado está hecho para eso y añade algo de calidez. Sombra añade más, y Luz de día es para el sol directo. También puedes usar un ajuste con una luz para la que no se hizo: al sol, Sombra da a la foto un aspecto dorado."
+		}
+	]
+}

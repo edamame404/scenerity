@@ -1,5 +1,5 @@
 {
-	"_source": "dc22f61f9fbc",
+	"_source": "fc4023c745de",
 	"title": "Złoty podział",
 	"summary": "Każda linia dzieli kadr tak, że większa część jest około 1,6 raza większa od mniejszej. Linie leżą blisko linii trójpodziału, a badania nad tym, czy ludzie je wolą, dają sprzeczne wyniki.",
 	"figures.grids.steps.0.label": "Złoty podział",
@@ -19,5 +19,11 @@
 	"figures.move.edit": "dwa przycięte kadry z tego samego zdjęcia, oba tej samej wielkości. Każdy zachowuje 49% opublikowanego zdjęcia.",
 	"figures.move.caption": "Ten sam kwiat tej samej wielkości, najpierw na przecięciu linii trójpodziału, potem na przecięciu linii złotego podziału.",
 	"figures.rectangle.alt": "Mała ciemna łódź na morzu o zachodzie słońca, na zdjęciu zaznaczono złoty prostokąt. Cienkie pasy u góry i u dołu są przyciemnione. Pionowa linia dzieli prostokąt na kwadrat po lewej, w którym jest łódź, i wąski pionowy prostokąt po prawej.",
-	"figures.rectangle.caption": "Złoty prostokąt zachowuje 93% tego zdjęcia w formacie 3:2. Część na lewo od linii to kwadrat. Część na prawo to mniejszy złoty prostokąt, ustawiony pionowo."
+	"figures.rectangle.caption": "Złoty prostokąt zachowuje 93% tego zdjęcia w formacie 3:2. Część na lewo od linii to kwadrat. Część na prawo to mniejszy złoty prostokąt, ustawiony pionowo.",
+	"figures.dali.alt": "Prosty szary rysunek układu obrazu, na nim linie złotego podziału. W dolnej części przez całą szerokość biegnie stół. Za nim pośrodku siedzi jedna postać, a przed nim po lewej i po prawej klęczą dwie postacie.",
+	"figures.dali.caption": "Schemat obrazu Dalego, narysowany na potrzeby tego artykułu. Dalí zmarł w 1989 roku. W Ukrainie i w Unii Europejskiej jego dzieła są chronione do końca 2059 roku, dlatego sam obraz jest tylko pod linkiem.",
+	"figures.dodecahedron.alt": "Stara rycina na pożółkłym papierze: ażurowy szkielet bryły o dwunastu ścianach, z których każda jest pięciokątem. Szkielet narysowano tak, jakby był z drewnianych belek o cieniowanych bokach, a przez otwory widać belki z tyłu.",
+	"figures.dodecahedron.caption": "Dwunastościan w książce Paciolego z 1509 roku. Na obrazie Dalego takie belki obramowują widok za stołem.",
+	"figures.parthenon.alt": "Stare brązowawe zdjęcie zrujnowanej greckiej świątyni, widzianej od krótszego boku. Osiem wysokich kolumn dźwiga długi kamienny pas, a z trójkątnego szczytu zostały tylko fragmenty. Z przodu leżą połamane kolumny i bloki.",
+	"figures.parthenon.caption": "Krótszy bok Partenonu w Atenach, widziany trochę z ukosa. Niektórzy mówią, że jego fasada wpisuje się w złoty prostokąt. Większości szczytu brakuje, więc na tym zdjęciu górną krawędź takiego prostokąta trzeba by zgadywać."
 }

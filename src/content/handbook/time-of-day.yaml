@@ -23,6 +23,13 @@ figures:
     caption:
       en: The sky is pale violet-blue at the top and nearly white above the hills. It is far brighter than the ground, which has turned almost black. The time of day was not written down.
       uk: Угорі небо блідо-фіолетово-синє, а над пагорбами майже біле. Воно значно світліше за землю, яка стала майже чорною. Час доби не записано.
+  park:
+    kind: photo
+    image: work:kato-sunlight-and-shadow
+    alt: { en: "An old brownish photo taken from above. A man and a woman walk on a pale path between a lawn and a lake, near a large willow. Their shadows and the shadow of the trunk stretch along the path towards the lower left corner.", uk: "Давнє коричнювате фото, зняте згори. Чоловік і жінка йдуть світлою доріжкою між газоном і озером, поруч росте велика верба. Їхні тіні й тінь стовбура тягнуться вздовж доріжки в бік лівого нижнього кута." }
+    caption:
+      en: "A park in Los Angeles about 1919, photographed by Taizo Kato. The shadows of the two people and of the tree trunk reach far along the path, a sign of a low sun. The hour is not known."
+      uk: "Парк у Лос-Анджелесі близько 1919 року, фото Тайдзо Като. Тіні двох людей і стовбура сягають далеко по доріжці, і це вказує на низьке сонце. Котра була година, невідомо."
   street:
     kind: photo
     image: malaga/16-red-light
@@ -95,3 +102,4 @@ sources:
   - { name: "timeanddate.com: measuring the sky with your hand", url: "https://www.timeanddate.com/astronomy/measuring-the-sky-by-hand.html" }
   - { name: "NASA: looking at the sun and eye safety", url: "https://science.nasa.gov/eclipses/safety/" }
   - { name: "Cleveland Museum of Art: André Kertész, Tisza-Szalka", url: "https://clevelandart.org/art/2021.114" }
+  - { name: "J. Paul Getty Museum: Taizo Kato, Sunlight and Shadow", url: "https://www.getty.edu/art/collection/object/10A159" }

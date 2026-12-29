@@ -1,0 +1,25 @@
+{
+	"_source": "5662609eccbb",
+	"items": [
+		{
+			"q": "¿Por qué es roja la luz del cuarto oscuro?",
+			"a": "El papel en blanco y negro apenas reacciona al color de esa lámpara, así que puedes ver lo que haces. Se llama luz de seguridad y puede tener también otros colores: una de las de Ilford lleva un filtro naranja. La guía de Ilford la coloca al menos a 1,2 m de la cubeta del revelador."
+		},
+		{
+			"q": "¿Puedo usar el baño de casa como cuarto oscuro?",
+			"a": "Un baño puede servir de cuarto oscuro, y la guía de Ilford lo nombra entre las habitaciones que la gente ha usado. Hay que tapar la ventana con cartón grueso y sellar los bordes de la puerta. Prevé una zona seca para la ampliadora y otra húmeda para las cubetas. Ventila la habitación, mantén los productos químicos lejos de la comida y de los niños, y mantén secos los aparatos eléctricos."
+		},
+		{
+			"q": "¿Por qué me sale demasiado oscura la copia del cuarto oscuro?",
+			"a": "El papel recibió demasiada luz de la ampliadora. Dale menos tiempo, o cierra el objetivo un paso, que deja la luz en la mitad. Si todas las franjas de la hoja de prueba son demasiado oscuras, la guía de Ilford dice que cierres el objetivo un paso y repitas la prueba. Si solo una parte es demasiado oscura, puedes hacerle sombra con la mano o con un trozo de cartulina durante la exposición."
+		},
+		{
+			"q": "¿Cuánto se tarda en hacer una copia en blanco y negro?",
+			"a": "En papel con una capa de plástico, los tres baños duran unos dos minutos. El lavado añade otros 2, y en una habitación cálida la copia se seca en menos de media hora. A eso se suma encontrar el tiempo adecuado con una tira de prueba. El papel sin plástico necesita 60 minutos de lavado con agua sola, según la ficha de Ilford de 2010."
+		},
+		{
+			"q": "¿Puedo positivar un negativo en color en un cuarto oscuro de blanco y negro?",
+			"a": "Un negativo en color se puede positivar allí, y la copia saldrá en blanco y negro. La [guía](https://www.ilfordphoto.com/wp/wp-content/uploads/2017/04/Making-your-first-print.pdf) de Ilford dice que su papel de contraste variable da copias en blanco y negro aceptables a partir de negativos en color. Propone empezar con el filtro 3 o 4, mientras que con un negativo en blanco y negro se empieza con el filtro 2."
+		}
+	]
+}

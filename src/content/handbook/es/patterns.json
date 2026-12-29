@@ -1,5 +1,5 @@
 {
-	"_source": "da7c3085cff4",
+	"_source": "e525451d5ecd",
 	"title": "Patrones, ritmo y textura",
 	"summary": "Las formas repetidas pueden llenar un encuadre de manera uniforme. Un solo elemento distinto rompe la fila y atrae la atención.",
 	"figures.dome.caption": "Huecos cuadrados en anillos, un anillo encima de otro. En el centro de la foto, un hueco del anillo completo más bajo es casi el doble de ancho que uno del anillo completo más alto. Además, las filas se curvan, y todas se salen por los bordes.",
@@ -24,5 +24,12 @@
 	"figures.ivy.caption": "La misma pared con y sin una interrupción en el patrón.",
 	"figures.bottle.caption": "Filas de frascos con casi la misma forma. El del mostrador también la tiene, pero está separado de las filas, parece más grande y tiene los bordes más nítidos que los frascos de la izquierda.",
 	"figures.stump.caption": "Varias texturas, una al lado de otra. El musgo es suave y fino, la madera cortada tiene líneas curvas y grietas, y la parte exterior del tocón es áspera. La hierba de detrás está desenfocada, así que su textura se nota menos.",
-	"figures.mesh.caption": "Una mosquitera es el tipo de objeto fino y regular que puede causar rayas falsas. En esta foto no se vio ninguna a tamaño completo. Si aquí notas bandas anchas, pueden deberse a la forma en que tu pantalla reduce la imagen."
+	"figures.mesh.caption": "Una mosquitera es el tipo de objeto fino y regular que puede causar rayas falsas. En esta foto no se vio ninguna a tamaño completo. Si aquí notas bandas anchas, pueden deberse a la forma en que tu pantalla reduce la imagen.",
+	"figures.arranged.alt": "Una foto antigua y parduzca de piezas de vidrio en tres estantes, delante de un fondo oscuro. En el estante de arriba hay cinco piezas, y en cada uno de los dos de abajo, siete, todas separadas entre sí.",
+	"figures.arranged.caption": "Objetos bien ordenados, un ejemplo elegido para este artículo. Cada estante tiene una pieza en el centro, y las que están a su izquierda tienen otras parecidas a la derecha. Esta foto no formaba parte del estudio.",
+	"figures.dots.items.0.label": "Simetría de espejo",
+	"figures.dots.items.0.alt": "Un disco blanco con puntos grises y negros de varios tamaños, once a cada lado. Los puntos de la derecha son la imagen en espejo de los de la izquierda.",
+	"figures.dots.items.1.label": "Repetición simple",
+	"figures.dots.items.1.alt": "Un disco blanco del mismo tipo. A la izquierda hay una columna sinuosa de once puntos grises y negros, y a la derecha está otra vez la misma columna, orientada igual.",
+	"figures.dots.caption": "Dos de los patrones que se muestran en la revisión, redibujados para este artículo. En uno, la mitad derecha refleja la izquierda, y en el otro, el mismo grupo de puntos aparece dos veces, uno al lado del otro. La revisión los llama reflexión (reflection) y traslación (translation)."
 }

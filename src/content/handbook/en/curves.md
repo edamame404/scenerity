@@ -35,6 +35,8 @@ A curve that winds round a point has its own article, [spirals](handbook:spirals
 
 In 1753 [the painter William Hogarth](https://www.gutenberg.org/files/51459/51459-h/51459-h.htm) ranked lines by how much they vary. He found straight ones the least ornamental and called a waving line, made of two opposite bends, the line of beauty. He drew seven of them and chose the fourth. The flatter ones he called poor, the ones that bulge more clumsy.
 
+[[seven-lines]]
+
 [In 2022, 70 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/) rated the same seven lines. The fourth came out highest, closely followed by the fifth. When people had to pick one, they chose the fifth slightly more often. In two studies from 2023, [with 60](https://pmc.ncbi.nlm.nih.gov/articles/PMC10159058/) and [98 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC10011402/), S-shaped lines with a medium bend were also liked most.
 
 ## What studies found

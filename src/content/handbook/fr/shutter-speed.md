@@ -22,9 +22,13 @@ Un même temps peut figer une chose et en étaler une autre. La traînée s’al
 
 **Suivre le sujet (filé).** Tournez l’appareil en même temps qu’un cycliste pendant que l’obturateur est ouvert. Le cycliste garde une partie de ses détails, et le fond se transforme en traînées. Le temps dépend de la vitesse du sujet : environ 1/250 peut suffire pour une voiture de course, alors qu’il faudra peut-être environ 1/40 pour un coureur à pied.
 
+[[cyclist]]
+
 **Le bouger exprès (mouvement intentionnel de l’appareil, ou ICM).** Balancez, tournez ou secouez l’appareil pendant la photo. Les arbres deviennent des bandes et les lampes dessinent des lignes. Des temps entre 1/20 et 1/2 sont courants.
 
-On ne connaît sur ce site aucune photo faite de l’une de ces façons. La suivante se rapproche du filé : l’appareil et le rétroviseur avancent ensemble.
+[[bluebells]]
+
+La photo suivante, de l’autrice de ce site, se rapproche du filé : l’appareil et le rétroviseur avancent ensemble.
 
 [[mirror]]
 

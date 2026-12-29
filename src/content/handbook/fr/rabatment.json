@@ -1,5 +1,5 @@
 {
-	"_source": "5c3be0262d7a",
+	"_source": "39d6825fdbe1",
 	"title": "Rabattement",
 	"summary": "On place un carré à une extrémité de l’image, et son côté intérieur devient un endroit où mettre le sujet ou une limite de la scène. Dans une image 3:2, ce côté tombe sur une ligne des tiers.",
 	"figures.squares.steps.0.label": "Carré de droite",
@@ -37,5 +37,7 @@
 	"figures.boardwalk.edit": "des bandes ont été coupées en haut et en bas. Le recadrage garde 87 % de la photo publiée.",
 	"figures.boardwalk.caption": "La ligne est le côté intérieur du carré placé à l’extrémité droite. Dans une image moins haute, le carré est plus petit, et la ligne se déplace donc vers la droite, vers le bord des planches. L’eau et les roseaux remplissent presque tout le carré.",
 	"figures.clock.alt": "Une grande horloge et des rangées de clochettes sur un mur clair, au-dessus d’un passage sombre. Deux lignes horizontales sont dessinées : celle du haut juste au-dessus du joint sous l’horloge, celle du bas là où finit le mur clair.",
-	"figures.clock.caption": "Dans une photo verticale, les carrés sont en haut et en bas. Le carré du haut finit là où finit le mur clair. Celui du bas commence juste au-dessus du joint sous l’horloge."
+	"figures.clock.caption": "Dans une photo verticale, les carrés sont en haut et en bas. Le carré du haut finit là où finit le mur clair. Celui du bas commence juste au-dessus du joint sous l’horloge.",
+	"figures.giotto.alt": "Une photo ancienne en noir et blanc d’une peinture murale. Au milieu, un homme barbu portant une couronne est assis sur un haut trône, sous un toit soutenu par des colonnes. À gauche, quatre hommes en longues robes sont debout. À droite, on voit un grand feu, un religieux avec une auréole et un autre religieux. Deux lignes verticales sont dessinées : l’une descend le long de la colonne gauche du trône, l’autre passe juste à côté de la colonne droite, vers l’intérieur.",
+	"figures.giotto.caption": "« Saint François devant le sultan », probablement la peinture dont parle The Art History Project. Les lignes sont les côtés intérieurs des deux carrés : l’une descend le long de la colonne gauche du trône, l’autre se trouve juste à côté de la colonne droite. Seule la scène est prise en compte ici, sans sa bordure peinte ; avec la bordure, les lignes seraient ailleurs."
 }

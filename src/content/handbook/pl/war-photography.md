@@ -2,13 +2,15 @@
 
 Fotografia wojenna dokumentuje konflikt zbrojny i to, co robi z ludźmi i miejscami. Należą do niej także szpitale, puste ulice i lata po wojnie.
 
-Nie ma tu żadnego zdjęcia wojennego. Na niektórych stronach, do których prowadzą odnośniki, są zdjęcia rannych lub zabitych. Fotografowie, którzy dokumentują wojnę Rosji przeciwko Ukrainie, mają [osobny artykuł](handbook:ukrainian-war-photographers).
+Pokazane tu zdjęcia wojenne pochodzą z 1855 roku i nie ma na nich rannych ani zabitych. Na niektórych stronach, do których prowadzą odnośniki, są zdjęcia rannych lub zabitych. Fotografowie, którzy dokumentują wojnę Rosji przeciwko Ukrainie, mają [osobny artykuł](handbook:ukrainian-war-photographers).
 
 [[window]]
 
 ## Jak to się zaczęło
 
 W 1855 roku [Roger Fenton](https://blogs.loc.gov/picturethis/2017/03/witness-to-history-roger-fentons-photographs-of-the-crimean-war/) pracował na Krymie z wozem, który służył mu za ciemnię. Czasy naświetlania miał zbyt długie, żeby fotografować walkę, a zabitych pomijał. W 1862 roku Alexander Gardner sfotografował [pole bitwy nad Antietam](https://www.nps.gov/anti/learn/historyculture/photography.htm) w Stanach Zjednoczonych, zanim pochowano zabitych. Gazety nie umiały jeszcze drukować zdjęć, więc czytelnicy oglądali drzeworyty.
+
+[[van]]
 
 Późniejsi fotografowie podeszli bliżej:
 
@@ -25,6 +27,9 @@ Zdjęcie może pokazać, że coś w danym miejscu było, a inni mogą je późni
 Te pojęcia wyjaśnia artykuł o zdjęciach [prawdziwych, obrobionych i wygenerowanych](handbook:real-edited-or-generated).
 
 - **Bardzo prawdopodobnie zaaranżowane.** Fenton zrobił [dwa zdjęcia tej samej drogi](https://publicdomainreview.org/collection/roger-fenton-valley-of-the-shadow-of-death/), z kulami armatnimi na niej i bez nich. Małe kamienie na zboczu wskazują, że zdjęcie z kulami powstało jako drugie. Kto je przesunął, nie wiadomo.
+
+[[road]]
+
 - **Zaaranżowane, z nieprawdziwym podpisem.** Pod Gettysburgiem w 1863 roku Gardner i Timothy O'Sullivan [przenieśli zabitego żołnierza](https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter/) i sfotografowali go jeszcze raz. Archiwa Narodowe USA uznają historię z podpisu za niemożliwą.
 - **Nierozstrzygnięte.** Zdjęcie Capy „Padający żołnierz” (The Falling Soldier) z 1936 roku długo łączono z Cerro Muriano. Badacz José Manuel Susperregui [porównał wzgórza](https://www2.oberlin.edu/faculty/sfaber/FallingSoldier.pdf), umieszcza je w pobliżu Espejo i sądzi, że scenę upozowano. Kuratorki archiwum Capy w 2009 roku [to nie przekonało](https://www.nzherald.co.nz/world/battlelines-redrawn-over-war-photo/6QUGVWPHAYLNXWZ3W7RLAONOYQ/). Upozowania nie udowodniono.
 - **Prawdziwe, autorstwo sporne.** Nikt nie wątpi w prawdziwość zdjęcia The Terror of War, zrobionego w Wietnamie w 1972 roku. Associated Press [nadal podaje jako autora Nicka Uta](https://ny1.com/nyc/all-boroughs/ap-top-news/2025/05/06/associated-press-finds-no-definitive-evidence-to-change-credit-for-famous-vietnam-war-photo). World Press Photo [zawiesiło to autorstwo w 2025 roku](https://www.worldpressphoto.org/news/2025/authorship-attribution-suspended-for-the-terror-of-war). Stwierdziło, że dwaj inni fotografowie mogli stać w bardziej prawdopodobnym miejscu, ale autorstwa nie przypisało żadnemu z nich.

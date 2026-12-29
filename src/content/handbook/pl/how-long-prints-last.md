@@ -27,7 +27,7 @@ Wilhelm Imaging Research liczy z 450 luksami przez 12 godzin dziennie, aż zmian
 
 Sprawdzono 28 grudnia 2026 roku. Według raportów żadna międzynarodowa norma nie przelicza takich testów na lata.
 
-Przyjęta ilość światła zmienia wynik. Wilhelm pisze, że Kodak dla niektórych swoich papierów liczy ze 120 luksami, co samo w sobie daje 3,75 razy więcej lat. To tylko wersja Wilhelma. Nie znaleziono żadnego tekstu Kodaka.
+Przyjęta ilość światła zmienia wynik. Wilhelm pisze, że Kodak dla niektórych swoich papierów liczy ze 120 luksami, co samo w sobie daje 3,75 raza więcej lat. To tylko wersja Wilhelma. Nie znaleziono żadnego tekstu Kodaka.
 
 ## Jak przechowywać i pokazywać odbitki
 

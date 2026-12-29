@@ -1,5 +1,5 @@
 {
-	"_source": "ef842bd9e115",
+	"_source": "19745efa28f4",
 	"title": "Espacio delante del motivo",
 	"summary": "Qué parte del encuadre queda delante de un motivo que mira o se mueve hacia un lado, y qué parte queda detrás.",
 	"figures.swan.caption": "La línea continua es el espacio que hay delante del pico, el 38 % del ancho. La línea discontinua es el que hay detrás de la cola, el 27 %.",
@@ -15,5 +15,9 @@
 	"figures.places.edit": "tres recortes del mismo tamaño. Cada uno conserva alrededor del 44 % de la foto publicada.",
 	"figures.places.caption": "El cisne mantiene su tamaño y su altura en el encuadre. De una versión a la siguiente, solo el encuadre se desplaza hacia la derecha.",
 	"figures.ducks.caption": "Dos patos miran hacia lados opuestos, así que cada uno tiene su propio espacio delante. El que está más cerca tiene el 37 % del ancho delante del pico, y el de atrás, el 39 %.",
-	"figures.gull.caption": "La gaviota mira hacia el borde cercano. Alrededor del 18 % del ancho queda delante del pico, y el 57 %, detrás de la cola. Además está en la parte alta del encuadre, con el cartel debajo."
+	"figures.gull.caption": "La gaviota mira hacia el borde cercano. Alrededor del 18 % del ancho queda delante del pico, y el 57 %, detrás de la cola. Además está en la parte alta del encuadre, con el cartel debajo.",
+	"figures.dog.alt": "Un antiguo grabado en madera sobre papel amarillento: un perro grande de pecho blanco está de pie en el patio de una granja, visto de lado y mirando a la izquierda. En el espacio que tiene delante hay un cerdo con lechones y tres perros pequeños. La cola levantada llega casi al extremo derecho de la escena.",
+	"figures.dog.caption": "Un perro grabado por Thomas Bewick, del libro del que salieron 218 de las 357 imágenes del estudio. La línea continua, delante del hocico, ocupa alrededor del 24 % del ancho del grabado, y la discontinua, detrás de la cola, alrededor del 5 %. De media, la diferencia en este libro era menor: los animales que miraban a la izquierda tenían alrededor del 10 % del ancho delante y el 7 % detrás.",
+	"figures.portrait.alt": "Retrato pintado de una mujer vista exactamente de lado, que mira a la izquierda, ante una cortina verde oscuro. Lleva un velo blanco sobre el pelo claro, dos vueltas de perlas y un vestido oscuro con bandas doradas. En el borde izquierdo, más allá de la cortina, se ven una franja de cielo y una ciudad.",
+	"figures.portrait.caption": "Un ejemplo de retrato de perfil, pintado por Ercole de’ Roberti. La línea continua, delante de la nariz, ocupa alrededor de un cuarto del ancho, y la discontinua, detrás del velo, alrededor de una décima parte. No se sabe si este cuadro estaba entre los 1831."
 }

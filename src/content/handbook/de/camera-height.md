@@ -44,6 +44,8 @@ In [einer Studie von 1987](https://doi.org/10.3758/bf03197032) wirkten Figuren i
 
 [In einer dritten Studie](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00306/full) schätzten 84 Studierende einen Menschen, den sie über eine Webcam sahen, bei niedriger Kamera etwa 4 Zentimeter größer als bei hoher. In 42 Videogesprächen, auf die ein Spiel um Geld folgte, wählten 67 Prozent der von unten Gezeigten die Möglichkeit, die ihnen selbst mehr einbrachte, gegenüber 38 Prozent ihrer von oben gezeigten Partner. Nach Paaren gezählt war das Ergebnis weniger sicher.
 
+[[webcam]]
+
 Keine der hier gelesenen Studien untersuchte Gebäude oder Landschaften. In [einer studentischen Abschlussarbeit von 2017](https://digital.sandiego.edu/honors_theses/42/) wurde schräg fotografiertes Essen als leckerer und attraktiver bewertet als senkrecht von oben fotografiertes. Fotos senkrecht von oben ließen die Marke moderner wirken. Nur die Zusammenfassung wurde gelesen, und darin steht nicht, wie viele Menschen teilnahmen.
 
 ## Zum Ausprobieren

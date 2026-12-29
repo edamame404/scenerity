@@ -1,0 +1,21 @@
+{
+	"_source": "19ac1a01c120",
+	"items": [
+		{
+			"q": "¿Cómo oscurezco solo el cielo de una foto?",
+			"a": "Pon un degradado que sea fuerte arriba y se vaya apagando hacia el horizonte, o usa una máscara que cubra solo el cielo. Un degradado oscurece también lo que sobresale por encima del horizonte, como las copas de los árboles. Una máscara puede seguir su contorno, pero las ramas y las hojas llevan tiempo si se recortan, y una máscara automática puede dejarse algunas."
+		},
+		{
+			"q": "¿Qué significan dodge y burn (sobreexponer y subexponer)?",
+			"a": "Dodge es aclarar una parte de una foto, y burn es oscurecerla. Las palabras vienen del cuarto oscuro: tapar la luz en una parte de la copia la dejaba más clara, y darle más luz a una parte la oscurecía. En un programa de edición, una máscara con un ajuste más claro o más oscuro hace el mismo trabajo."
+		},
+		{
+			"q": "¿Se nota si una foto está editada?",
+			"a": "A veces. En un estudio en línea, 707 personas dijeron si unas fotos de escenas reales estaban alteradas, y acertaron en el 66 % de las fotos, cuando respondiendo al azar habrían acertado en el 50 %. En un laboratorio, 120 personas compararon una foto con una copia editada y sabían qué objeto mirar. Un cambio de alrededor de un cuarto de paso en ese objeto bastó para acertar tres respuestas de cada cuatro (un paso es el doble o la mitad de luz)."
+		},
+		{
+			"q": "¿Puedo borrar a una persona o un cable de una foto?",
+			"a": "Una herramienta de corrección puede cubrirlos, y el programa llena entonces el hueco con algo que la cámara no registró allí. Para las fotos que se muestran como testimonio puede haber normas. El concurso World Press Photo permite quitar el polvo del sensor, y considera manipulación quitar objetos pequeños, sombras o marcas de un cuerpo."
+		}
+	]
+}

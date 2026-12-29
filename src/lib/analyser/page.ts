@@ -21,7 +21,7 @@ import { vanishView, type VanishSaved } from './vanishing/view.ts';
 import { compareView } from './grids-compare/compare-view.ts';
 import { gridPanel } from './grids-compare/grid-panel.ts';
 import { reader } from './grids-compare/read-shot.ts';
-import { liveCamera } from './live-camera/live-camera.ts';
+import { liveCamera, type Chosen } from './live-camera/live-camera.ts';
 import { faceView, type FacesNow } from './face-finder/view.ts';
 import type { Answer, Ask } from './worker.ts';
 import { Zip } from './zip.ts';
@@ -349,6 +349,23 @@ function paintTurn() {
 const start = (): Piece[] => [...[...first!.things].sort((a, b) => Number(b.main) - Number(a.main) || a.centre[0] - b.centre[0]).map((t, n): Piece => ({ id: t.id, out: false, on: t.main, n })), ...first!.edges.map((_, n): Piece => ({ id: EDGE + n, out: true, on: false, n }))];
 /** The same with the finds of the readings that are switched on. */
 function startAll() { pieces = start(); joinFinds(); started = state(); }
+/** What the visitor chose in the live camera, by the photo it was chosen for, until that photo has been measured. */
+const wished = new WeakMap<Blob, Chosen>();
+/** What the last photo from the camera set here: the shape, and whether it laid lines that the visitor has not changed since. What is taken off in the camera goes off here too. */
+let camShape = 'photo', camLines = false;
+/** The shape and the lines of a photo from the camera. Called when that photo opens, after the choices of the photo before it were put away. */
+function layWished({ shape: to, lines }: Chosen) {
+	if (to !== 'photo' || shape === camShape) shape = to; camShape = to;
+	if (lines.on.length || camLines) gridList.lay(lines); camLines = !!lines.on.length;
+}
+/** The subjects of a photo from the camera. The analyser's own finds step back for them, and “Reset” brings those finds back. */
+function startWished(list: NonNullable<Chosen['subjects']>) {
+	for (const p of pieces) if (!p.out) { p.on = false; p.n = -1; }
+	for (const { box: b, n } of list) { const same = first!.things.map((t) => ({ p: pieceOf(t.id), d: overlap1(t.box, b) })).filter((x) => x.p && x.p.n < 0 && x.d > 0.5).sort((x, y) => y.d - x.d)[0], p = same?.p ?? make(b, false); p.on = true; p.n = n; }
+	// the chosen ones keep the letters they had in the camera, and the others get the free ones
+	for (const p of pieces) if (!p.out && p.n < 0) p.n = freeOf(false);
+	held = null;
+}
 let started = '', lastOwn = 0;
 const state = () => JSON.stringify(pieces.map(({ id, out, on, n, at, w, h, shape }) => [id, out, on, n, at, w, h, !!shape])), pieceOf = (id: number | null) => pieces.find((p) => p.id === id), heldNow = () => now.list.find((p) => p.id === held) ?? null;
 function setBox(p: Piece, b: Box) { delete p.shape; delete p.others; p.at = fromFrame([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], photo!.w, photo!.h, turn); p.w = (b[2] - b[0]) * W(); p.h = (b[3] - b[1]) * H(); }
@@ -618,7 +635,7 @@ let balanceSeen = '';
 function showBalance() { const k = balanceKey(wb.settings()), words = toneText(lang).toBalance; if (k && k !== balanceSeen && tones.off()) note = { key: key(), words, tones: true }; else if (note?.words === words) note.key = key(); balanceSeen = k; }
 // the handle rests while something else has the photo: the crop alone on the screen, or a crop that is being made by hand
 const vanish = vanishView($('.an-photo'), $('.an-vanish'), lang, () => photo && res && first && { w: photo.w, h: photo.h, turn, lines: stale ? null : res.lines, lw: res.w, lh: res.h, free: !shut() && !wb.asks() && !cropper.open() }, () => { if (aim === 'meet' && !vanish.point()) aim = 'subject'; paint(); }, () => { freePhoto(); only = false; });
-const gridList = gridPanel($('.an-grids'), lang, () => paintPhoto());
+const gridList = gridPanel($('.an-grids'), lang, () => { camLines = false; paintPhoto(); });
 const hand = slider('.an-turn', 'turn', C.byHand, [-10, 10, 0.1], (v) => setTurn(-v, 260));
 const boxes = ([[C.boxX, 0], [C.boxY, 1], [C.boxW, 2], [C.boxH, 3]] as [string, number][]).map(([name, i]) => slider('.an-who-box > div', `b${i}`, name, i < 2 ? [0, 100, 1] : [2, 100, 1], (v) => resize(i, v)));
 const points = ([[C.across, 0], [C.down, 1]] as [string, 0 | 1][]).map(([name, i]) => slider('.an-point', `p${i}`, name, [2, 98, 1], (v) => { const m: XY = mark ? [...mark] : [0.5, 0.5]; m[i] = v / 100; mark = m; aim = 'point'; paint(); }));
@@ -981,7 +998,7 @@ function ask(a: Ask) {
 			// the bar moves with every percent; the words, which a screen reader speaks, change four times
 			if ('done' in data) { meter.hidden = data.done >= 100; meter.value = data.done; if (!trouble && !loading) status(data.done < 100 ? T.loading(Math.floor(data.done / 25) * 25) : T.working); return; }
 			if ('failed' in data) { console.warn(data.failed); if (turn && first) { setTurn(0); job++; noTurn(); return; } job++; fail(T.failed); return; }       // the other download may still report: it is no longer listened to
-			res = data.result; if (!res.turned) { first = res; maskNow = data.mask!; startAll(); if (!trouble && !loading) status(here && many() ? L.opened(here.name, shots.indexOf(here) + 1, shots.length) : [T.done(data.ms / 1000), leftOut.size ? L.others(leftOut.size) : ''].filter(Boolean).join('. ')); }
+			res = data.result; if (!res.turned) { first = res; maskNow = data.mask!; startAll(); { const w = here && wished.get(here.file); if (w) { wished.delete(here!.file); if (w.subjects) startWished(w.subjects); } } if (!trouble && !loading) status(here && many() ? L.opened(here.name, shots.indexOf(here) + 1, shots.length) : [T.done(data.ms / 1000), leftOut.size ? L.others(leftOut.size) : ''].filter(Boolean).join('. ')); }
 			settle();
 		};
 		w.onerror = () => { if (w !== worker) return; worker = null; if (turn && first) { turn = 0; res = first; stale = false; shrinkIt(); paint(); job++; noTurn(); return; } job++; fail(T.failed); };
@@ -1023,7 +1040,7 @@ async function take(blob: Blob, name: string, own: boolean, turn0 = ++opening, s
 			if (me < taken) return true;
 		}
 		// from here on the page belongs to the new photo; until now an earlier one stayed usable. It gives way to a photo chosen after it only when that one has opened
-		taken = me; liveCam.close(blob); clearTimeout(timer); if (last()) loading = false; cropper.done(); putAway(); cropper.put({ w: next.w, h: next.h, turn: 0 }, null); here = shot; if (shot) { shot.w = next.w; shot.h = next.h; shot.bad = ''; } if (toldBad && !--toldBad) { told = ''; paintGet(); } photo = next; known = shot?.known ?? {}; raw = { ...next.rgb, d: next.rgb.d.slice() }; maskNow = null; seeking = null; askExtras(); exif = data; mine = own; res = first = null; stale = false; turn = 0; pieces = []; held = null; gone = null; pick = null; only = false; note = null; tell(''); mark = null; faces = null; aim = 'subject'; size = 1; drag = null; pairOf = ''; vanish.put(null); wb.open(next, raw, own, shot?.choice?.balance); tones.open({ rgb: raw, w: next.w, h: next.h }, shot?.choice?.tones); shrinkIt();
+		taken = me; liveCam.close(blob); clearTimeout(timer); if (last()) loading = false; cropper.done(); putAway(); cropper.put({ w: next.w, h: next.h, turn: 0 }, null); here = shot; { const w = wished.get(blob); if (w) layWished(w); } if (shot) { shot.w = next.w; shot.h = next.h; shot.bad = ''; } if (toldBad && !--toldBad) { told = ''; paintGet(); } photo = next; known = shot?.known ?? {}; raw = { ...next.rgb, d: next.rgb.d.slice() }; maskNow = null; seeking = null; askExtras(); exif = data; mine = own; res = first = null; stale = false; turn = 0; pieces = []; held = null; gone = null; pick = null; only = false; note = null; tell(''); mark = null; faces = null; aim = 'subject'; size = 1; drag = null; pairOf = ''; vanish.put(null); wb.open(next, raw, own, shot?.choice?.balance); tones.open({ rgb: raw, w: next.w, h: next.h }, shot?.choice?.tones); shrinkIt();
 		if (many() && !$('.an-work').hidden) wait(); else $('.an-work').hidden = true;
 		$('.an-work').classList.toggle('frame', !own);       // the site blocks the right-click menu on its own photos
 		$('.an-choose').textContent = T.another; $('.an-second').textContent = L.another; if (last()) { trouble = false; busy(true); status(T.working); }
@@ -1035,7 +1052,7 @@ async function take(blob: Blob, name: string, own: boolean, turn0 = ++opening, s
 
 const comparison = compareView($('.an-compare'), lang, () => shots.filter((s) => !s.bad).map((s) => ({ key: s.key, name: s.name, path: s.path, file: s.file, first: s === here ? first : s.first, w: s.w, h: s.h })),
 	reader(() => new Worker(new URL('./worker.ts', import.meta.url), { type: 'module' }), wasmUrl, root.dataset.model!, [Number(root.dataset.runtime), Number(root.dataset.bytes)]));
-const liveCam = liveCamera($('.an-cam-host'), { lang, wasm: wasmUrl, model: root.dataset.model!, bytes: [Number(root.dataset.runtime), Number(root.dataset.bytes)], give: (f) => { give(f, f.name); if (photo && res && now) paintBar(); }, room: $<HTMLElement>('.an-cam-room'), onPhoto: (file) => { void addShots([{ file, path: file.name }]); } });
+const liveCam = liveCamera($('.an-cam-host'), { lang, wasm: wasmUrl, model: root.dataset.model!, bytes: [Number(root.dataset.runtime), Number(root.dataset.bytes)], give: (f) => { give(f, f.name); if (photo && res && now) paintBar(); }, room: $<HTMLElement>('.an-cam-room'), onPhoto: (file, chosen) => { wished.set(file, chosen); void addShots([{ file, path: file.name }]); } });
 const input = $<HTMLInputElement>('#an-file');
 for (const i of [input, $<HTMLInputElement>('#an-folder')]) i.addEventListener('change', () => { const f = chosen(i.files ?? []); i.value = ''; if (f.length) void addShots(f); });
 for (const type of ['dragenter', 'dragover', 'dragleave', 'drop']) addEventListener(type, (e) => {

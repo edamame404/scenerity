@@ -38,6 +38,8 @@ One test on photos was found, [an online survey from 2021](https://doi.org/10.47
 
 The spiral is often said to be in nautilus shells and in galaxies. Shells do grow in a spiral of the same family, but most at a clearly different rate. The arms of galaxies do not follow it exactly either.
 
+[[nautilus]]
+
 ## Things to try
 
 - Take a photo you already have, open the crop tool and look for the spiral overlay. Flip it through its four places before you move the frame.

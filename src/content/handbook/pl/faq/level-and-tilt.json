@@ -1,0 +1,21 @@
+{
+	"_source": "cf354615cb21",
+	"items": [
+		{
+			"q": "Czym się różni krzywy horyzont od kąta holenderskiego?",
+			"a": "Jedno i drugie bierze się z aparatu przechylonego na bok, a przy kącie holenderskim przechyla się go celowo. W filmie stosuje się go po to, żeby scena budziła niepokój. Krzywy horyzont może wyjść przypadkiem, a na długiej płaskiej linii, na przykład na morzu, łatwo zauważyć nawet mały przechył."
+		},
+		{
+			"q": "Od ilu stopni widać, że zdjęcie jest krzywe?",
+			"a": "Nie znaleziono badania, które by to mierzyło. Już przy 1 stopniu jeden koniec linii biegnącej przez cały kadr leży wyżej od drugiego o około 1,7% szerokości, czyli o około 100 pikseli na zdjęciu o szerokości 6000 pikseli. Lekko pochylone morze łatwiej zauważyć niż zmianę nachylenia dachu, bo linie poziome ludzie oceniają dokładniej."
+		},
+		{
+			"q": "Skąd się wzięła nazwa kąt holenderski?",
+			"a": "Według jednej opowieści angielskie słowo Dutch (holenderski) wzięło się od Deutsch, czyli niemieckiego słowa oznaczającego „niemiecki”, bo oba brzmią podobnie. Przechylone kadry często pojawiały się w niemieckich filmach, a nazwa miała powstać w Ameryce w latach 20. XX wieku. [Leksykon filmowy uniwersytetu w Kilonii](https://filmlexikon.uni-kiel.de/doku.php/dutch) podaje to jako anegdotę."
+		},
+		{
+			"q": "Dlaczego zdjęcie wygląda na krzywe, choć aparat był wypoziomowany?",
+			"a": "Linia, na którą patrzysz, może na zdjęciu opadać sama z siebie. Tak może wyglądać brzeg, który biegnie w twoją stronę, nawet gdy aparat jest wypoziomowany, a ściany pochylają się ku sobie, gdy aparat jest skierowany w górę lub w dół. Daleka krawędź morza albo dużego jeziora jest pozioma, więc możesz porównać z nią zdjęcie."
+		}
+	]
+}

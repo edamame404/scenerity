@@ -33,8 +33,15 @@ figures:
         alt: { en: "The same scene, strongly blurred everywhere. The car is a dark shape, and the houses have melted into the hill.", uk: "Та сама сцена, всюди сильно розмита. Авто стало темною формою, а будинки злилися з пагорбом." }
     edit: { en: "the whole photo was blurred, a little and about three times as much.", uk: "усе фото розмито, трохи і приблизно втричі сильніше." }
     caption:
-      en: An imitation. The wall in front and the hills behind soften by the same amount. No photo on this site is recorded as taken with a pinhole camera.
-      uk: Імітація. Мур попереду й пагорби позаду стають м’якими однаково. Для жодного фото на цьому сайті не записано, що його знято пінхол-камерою.
+      en: An imitation. The wall in front and the hills behind soften by the same amount. A photo taken with a pinhole camera is shown further down.
+      uk: Імітація. Мур попереду й пагорби позаду стають м’якими однаково. Фото, зняте пінхол-камерою, є нижче у статті.
+  onions:
+    kind: photo
+    image: work:davison-onion-field
+    alt: { en: "An old brownish photo. Broad leaves grow in front, behind them is a field of tall onions with round flower heads. Further back stand low farm buildings with steep roofs and dark trees under a hazy sky. No part has sharp edges.", uk: "Старе коричнювате фото. Попереду росте широке листя, за ним поле високої цибулі з круглими суцвіттями. Далі стоять низькі будівлі ферми зі стрімкими дахами й темні дерева під імлистим небом. Різких країв немає ніде." }
+    caption:
+      en: "A photo by George Davison, taken with a pinhole camera in 1890. The leaves in front and the farm buildings behind are about equally soft. This is a printed copy (a photogravure), so part of the softness may come from the printing."
+      uk: "Фото Джорджа Девісона, зняте пінхол-камерою 1890 року. Листя попереду й будівлі ферми позаду приблизно однаково м’які. Це друкована копія (фотогравюра), тож частина м’якості може походити від друку."
 sources:
   - { name: "George Eastman Museum: instructions for making a pinhole camera", url: "https://eastman.org/sites/default/files/GEM-EDU-PinholeCamera-InstructionsFinal.pdf" }
   - { name: "Kodak: How to make and use a pinhole camera (copy on a private site)", url: "https://ataridogdaze.com/bio/camera/Kodak/pinholeCanBox.shtml" }
@@ -42,3 +49,5 @@ sources:
   - { name: "Pinhole camera, Wikipedia", url: "https://en.wikipedia.org/wiki/Pinhole_camera" }
   - { name: "Kodak F-4017, Tri-X films, 2021: long exposures", url: "https://kodakprofessional.com/sites/default/files/wysiwyg/film/f4017_trix_320400.pdf" }
   - { name: "NASA: eye safety and the Sun", url: "https://science.nasa.gov/eclipses/safety/" }
+  - { name: "Cleveland Museum of Art: George Davison, The Onion Field, 1890", url: "https://www.clevelandart.org/art/1995.199.18.a" }
+  - { name: "National Science and Media Museum: George Davison and his pinhole photo (blog)", url: "https://blog.scienceandmediamuseum.org.uk/a-z-of-photography-george-davison-pictorialism-vs-straight-photography/" }

@@ -13,6 +13,10 @@ A filter is a piece of glass in front of the lens. It changes the light before i
 
 **Polariser.** You turn it in its ring and watch. Reflections on water, glass and other surfaces that are not metal get weaker or stronger.
 
+[[mudflats]]
+
+On water, a reflection can cover what lies below the surface.
+
 [[fish]]
 
 The effect is strongest when you look at the surface at a slant, about 30 to 40 degrees from it.
@@ -61,7 +65,7 @@ A sky can be darkened later with a mask ([local edits](handbook:local-edits)), i
 
 ## What is known about it
 
-None of the photos on this page is known to have been taken with a filter.
+The two photos of the mudflats were taken with a polariser. None of the other photos on this page is known to have been taken with a filter.
 
 A short search found no study of how people respond to photos taken with and without these filters. The mist filter is described here from its maker's chart.
 

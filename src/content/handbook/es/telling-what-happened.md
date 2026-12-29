@@ -2,6 +2,8 @@
 
 La fotografía documental recoge algo que ocurrió de verdad, o cómo era un lugar o una vida. Un cumpleaños cuenta, y también una calle a lo largo de diez años. Varias fotos pueden repartirse el trabajo, y unas pocas palabras dicen lo que ellas no pueden mostrar.
 
+[[mill]]
+
 ## Lejos, a media distancia y cerca
 
 [Tres tamaños de vista](handbook:subject-size) responden a tres preguntas. Una ficha didáctica de la Georgia State University propone empezar un ensayo fotográfico con la vista amplia, porque sitúa la escena.

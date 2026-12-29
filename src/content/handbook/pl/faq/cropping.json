@@ -1,0 +1,21 @@
+{
+	"_source": "80063a247ff3",
+	"items": [
+		{
+			"q": "Czy przycinanie zdjęcia pogarsza jego jakość?",
+			"a": "Może pogorszyć, bo wszystko poza ramką znika i zostaje mniej pikseli. W ramce o bokach dwa razy krótszych zostaje ich jedna czwarta. Na ekranie telefonu straty może nie być widać, a na dużej odbitce drobnych szczegółów zabraknie wcześniej. Rozmycie, szum i ziarno kliszy powiększają się razem z motywem."
+		},
+		{
+			"q": "Czy da się cofnąć przycięcie zdjęcia?",
+			"a": "Tak, jeśli program nie rusza oryginału, a przycięcie zapisuje obok niego jako polecenie. Ramkę można wtedy zmienić jeszcze raz. Jeśli zapiszesz przycięte zdjęcie w miejsce jedynej kopii pliku, reszta obrazu przepadnie. Jak zachować oryginał, pokazuje artykuł o [pracy na kopii](handbook:editing-order)."
+		},
+		{
+			"q": "Jak bardzo można przyciąć zdjęcie przed drukiem?",
+			"a": "Zależy to od tego, ile pikseli zostanie i jak duża będzie odbitka. Przycięte zdjęcie kota z tego artykułu ma 669 pikseli szerokości, a to przy 300 punktach na cal wystarcza na odbitkę węższą niż 6 cm. Jak policzyć to dla własnego zdjęcia, wyjaśnia artykuł o [eksporcie](handbook:export)."
+		},
+		{
+			"q": "Czy przycięcie zdjęcia daje to samo co podejście bliżej?",
+			"a": "Nie, tło wychodzi innej wielkości. Po przycięciu rzeczy zachowują wielkość względem siebie. Gdy podchodzisz bliżej, to, co blisko, rośnie szybciej niż to, co daleko, więc tło obok motywu wydaje się mniejsze."
+		}
+	]
+}

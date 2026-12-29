@@ -8,9 +8,11 @@ Tenez un appareil photo et tournez-le comme un volant. Cette rotation est l’in
 
 **Une petite rotation** déplace les extrémités d’une longue ligne. Avec une inclinaison de 1 degré, une ligne qui traverse toute l’image a une extrémité plus haute que l’autre d’environ 1,7 % de la largeur de l’image. Sur une photo de 6 000 pixels de large, cela fait environ 100 pixels.
 
+[[two]]
+
 **Une grande rotation** change toute l’image. Ce qui est vertical penche, et le sol semble glisser. Au cinéma, on parle de plan débullé (en anglais, Dutch angle), et on l’utilise pour créer un malaise dans une scène.
 
-[[two]]
+[[street]]
 
 ## Ce que cela coûte
 

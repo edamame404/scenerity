@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "What is the rule of fifths in photography?",
+			"a": "It is a grid of four lines each way that cuts the frame into twenty-five equal parts. The lines lie at 20, 40, 60 and 80 percent of the width and the height, and none runs through the middle. The outer ones put the subject or the horizon near an edge. No study was found that tested this grid on photographs."
+		},
+		{
+			"q": "Which composition grids does Lightroom have?",
+			"a": "Its crop tool has seven: a plain grid, thirds, diagonals, triangles, the golden ratio, the golden spiral and the outlines of several frame shapes. The letter O goes from one to the next, and [Shift+O turns](https://fstoppers.com/originals/dont-get-stuck-rule-thirds-lightroom-has-lot-more-offer-135275) the ones that are not symmetrical. This comes from two older guides; newer versions were not checked."
+		},
+		{
+			"q": "Can the Van de Graaf canon be used for photos?",
+			"a": "It can, though it was described for books only and no test on photographs was found. The canon shows where the block of text stands on a page: a little high and to one side, with space all around. On a photo, this block can show where a large subject could sit. It has the shape of the whole page and covers four ninths of it."
+		},
+		{
+			"q": "Does it matter which composition grid I use?",
+			"a": "With a large subject the difference is often small, because the grids lie close together. The line at 40 percent is about 2 percent of the frame from the golden section. A grid with many lines also touches more things by chance: the fifths have 16 crossings, the thirds have 4. For quarters and fifths no study on photographs was found."
+		}
+	]
+}

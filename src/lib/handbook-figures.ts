@@ -10,6 +10,8 @@ for (const fig of document.querySelectorAll<HTMLElement>('[data-hb]')) {
 		const set = () => panels.forEach((p, i) => (p.hidden = !inputs[i].checked));
 		inputs.forEach((i) => i.addEventListener('change', set));
 		set();
+		// the other versions load once the figure is on the screen, so that a click shows them at once
+		new IntersectionObserver((seen, eye) => { if (seen.some((e) => e.isIntersecting)) { eye.disconnect(); fig.querySelectorAll('img').forEach((i) => (i.loading = 'eager')); } }).observe(fig);
 	}
 
 	const range = fig.querySelector<HTMLInputElement>('input[type="range"]');

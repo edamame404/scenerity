@@ -1,5 +1,5 @@
 {
-	"_source": "66eae5a036d9",
+	"_source": "1aa1ebaa6413",
 	"title": "Spirale d’or",
 	"summary": "Une courbe qui devient environ 1,6 fois plus large à chaque quart de tour. Le sujet se place près de son centre. Dans le seul test sur des photos que l’on a trouvé, elle n’avait aucun avantage.",
 	"figures.positions.steps.0.label": "En bas à droite",
@@ -24,5 +24,7 @@
 	"figures.stairs.edit": "un recadrage, même format.",
 	"figures.stairs.caption": "Un escalier qui tourne, avec la spirale par-dessus. La courbe de l’escalier n’a pas été mesurée, cette page ne dit donc pas qu’elle est d’or.",
 	"figures.gull.alt": "Une mouette posée sur un panneau jaune où l’on lit « Genève Pâquis », avec une spirale d’or dessinée sur la photo. La spirale s’enroule sur l’aile repliée de la mouette.",
-	"figures.gull.caption": "Le centre de la spirale se trouve sur l’aile repliée de la mouette. La partie extérieure de la courbe traverse le ciel et la rive lointaine, et rien dans la scène ne la suit à cet endroit."
+	"figures.gull.caption": "Le centre de la spirale se trouve sur l’aile repliée de la mouette. La partie extérieure de la courbe traverse le ciel et la rive lointaine, et rien dans la scène ne la suit à cet endroit.",
+	"figures.nautilus.alt": "Une coquille de nautile coupée en deux. Ses loges s’enroulent autour d’un petit centre situé en haut à gauche et grandissent à chaque tour, et une large ouverture vide se trouve à droite. La spirale dessinée part de la pointe extérieure de l’ouverture, passe nettement à l’intérieur du bord extérieur de la coquille et traverse les loges.",
+	"figures.nautilus.caption": "Une coquille de nautile coupée en deux, avec une spirale d’or dessinée de la pointe extérieure de son ouverture jusqu’à son centre. À chaque tour complet, la distance entre le bord de cette coquille et le centre est multipliée par trois environ, d’après une mesure faite sur cette photo. Pour la spirale d’or, elle est multipliée par presque sept."
 }

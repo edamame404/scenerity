@@ -48,6 +48,13 @@ figures:
     caption:
       en: The view here is as narrow as in the last step of the swan above. The boats, the row of buildings and the snowy mountain look stacked one behind the other. The frame holds a narrow slice of the view, and the wide surroundings that would show the distances are left out.
       uk: Огляд тут такий самий вузький, як на останньому кроці з лебедем вище. Човни, ряд будівель і засніжена гора ніби складені одне за одним. У кадрі лише вузька частина краєвиду, а широкого довкілля, яке показало б відстані, не видно.
+  faces:
+    kind: photo
+    image: work:trebicky-face-composites
+    alt: { en: "Two rows of three faces seen from the front, a woman above and a man below, in columns headed 50, 85 and 105 mm. The faces in the 50 mm column are the narrowest, and only a thin edge of the ears shows.", uk: "Два ряди по три обличчя, знятих спереду, угорі жінка, унизу чоловік, у стовпчиках із написами 50, 85 і 105 мм. У стовпчику 50 мм обличчя найвужчі, а від вух видно лише тонкий край." }
+    caption:
+      en: "Each face is blended by computer from the portraits of that study, women above and men below. The camera stood nearest for 50 mm and furthest away for 105 mm. From left to right the face looks wider, and more of the ears can be seen."
+      uk: "Кожне обличчя комп’ютер склав із портретів цього дослідження, угорі жінки, унизу чоловіки. Для 50 мм камера стояла найближче, для 105 мм найдалі. Зліва направо обличчя здається ширшим, і видно більшу частину вух."
 sources:
   - { name: "Perspective distortion, Wikipedia", url: "https://en.wikipedia.org/wiki/Perspective_distortion" }
   - { name: "Angle of view (photography), Wikipedia", url: "https://en.wikipedia.org/wiki/Angle_of_view_(photography)" }

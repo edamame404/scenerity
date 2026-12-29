@@ -1,0 +1,25 @@
+{
+	"_source": "89a4da070427",
+	"items": [
+		{
+			"q": "Ist der Goldene Schnitt dasselbe wie die Drittelregel?",
+			"a": "Nein, das sind zwei Gitter, die dicht beieinanderliegen. Die Linien des Goldenen Schnitts liegen bei 38 und 62 Prozent des Bildes, die [Drittellinien](handbook:rule-of-thirds) bei 33 und 67. Ein großes Motiv berührt oft beide. Die Drittel werden manchmal als vereinfachter Goldener Schnitt bezeichnet, dafür wurde aber kein Beleg gefunden."
+		},
+		{
+			"q": "Ist der Goldene Schnitt ein Mythos?",
+			"a": "Die Zahl gibt es wirklich, aber einige der Geschichten darüber sind zweifelhaft. Die Behauptung, der Parthenon sei danach gebaut, gilt weitgehend als nicht haltbar, und Tests dazu, ob Menschen ihn in Bildern bevorzugen, widersprechen sich. Salvador Dalí hat ihn wirklich verwendet, und zwar absichtlich, in einem Gemälde des Letzten Abendmahls."
+		},
+		{
+			"q": "Was hat der Goldene Schnitt mit den Fibonacci-Zahlen zu tun?",
+			"a": "Fibonacci-Zahlen sind eine Folge, in der jede Zahl die Summe der beiden vorigen ist: 1, 1, 2, 3, 5, 8, 13. Teilen Sie eine davon durch die vorige: Je weiter Sie gehen, desto näher kommen Sie an 1,618, den Goldenen Schnitt. 8 geteilt durch 5 ist also 1,6, und 13 geteilt durch 8 ist 1,625. Simon Jacob hielt das im 16. Jahrhundert fest, und Johannes Kepler entdeckte es 1608 noch einmal."
+		},
+		{
+			"q": "Hat Leonardo da Vinci bei der Mona Lisa den Goldenen Schnitt verwendet?",
+			"a": "Leonardos eigene Schriften stützen diese Behauptung nicht. Er zeichnete die Bilder für ein Buch von Luca Pacioli über dieses Verhältnis, gedruckt 1509, und daraus schlossen manche, dass er es auch in seinen Gemälden verwendet hat. Auch seine Zeichnung eines Mannes in einem Kreis und einem Quadrat wird oft mit dem Goldenen Schnitt gezeigt, aber ihre Proportionen passen nicht dazu."
+		},
+		{
+			"q": "Wie lege ich das Gitter des Goldenen Schnitts über mein Foto?",
+			"a": "Öffnen Sie in Lightroom das Zuschneidewerkzeug und drücken Sie die Taste O, bis das Gitter erscheint. Manche Kameras können es beim Fotografieren auf dem Bildschirm einblenden. Hat Ihr Programm kein solches Gitter, markieren Sie 38 und 62 Prozent der Breite und der Höhe und ziehen Sie dort die Linien."
+		}
+	]
+}

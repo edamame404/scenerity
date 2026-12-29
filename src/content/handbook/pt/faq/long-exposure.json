@@ -1,0 +1,25 @@
+{
+	"_source": "5063e11a9dac",
+	"items": [
+		{
+			"q": "Que velocidade do obturador deixa a água lisa?",
+			"a": "Depende da velocidade da água, então um só tempo não serve para todos os lugares. Um fotógrafo citado pela Nikon sugere de um quarto a meio segundo para um lago com apenas um leve tremor na água, e de 15 a 30 segundos para ondas lentas e calmas. Essa é a prática de uma pessoa. Não foi encontrado nenhum estudo sobre se as pessoas gostam mais de água lisa do que de água congelada."
+		},
+		{
+			"q": "Por que minha foto de longa exposição saiu toda branca?",
+			"a": "Entrou luz demais: passar de 1/125 de segundo para 8 segundos deixa entrar cerca de 1.000 vezes mais luz. Uma abertura menor e um ISO baixo tiram uma parte dela, e um [filtro escuro (ND)](handbook:filters) pode tirar o resto. Um filtro com a marca ND1000 segura mais ou menos essa quantidade, que são dez pontos, e cada ponto reduz a luz à metade."
+		},
+		{
+			"q": "Dá para fazer longa exposição sem tripé?",
+			"a": "Sim, se a câmera estiver apoiada em algo firme, como um muro ou uma mesa. Um controle remoto ou o temporizador evita que o seu dedo a mova. Nas suas mãos ela se move durante esses segundos, e até as coisas paradas saem borradas. Para o modo Noite do iPhone, a Apple sugere um tripé ou uma superfície firme e segura."
+		},
+		{
+			"q": "Por que não consigo tirar outra foto logo depois de uma longa exposição?",
+			"a": "A câmera pode ainda estar removendo o ruído da última foto, e isso pode levar o mesmo tempo que a própria exposição. O ajuste se chama redução de ruído em longa exposição. A Canon EOS R6 Mark II não consegue fotografar enquanto essa redução não termina. Você pode desligá-la no menu, e então pontinhos claros podem ficar na foto."
+		},
+		{
+			"q": "Qual é a diferença entre os modos Bulb e Time?",
+			"a": "Em Bulb (B), o obturador fica aberto enquanto você segura o botão. Em Time (T), em algumas câmeras, um toque o abre e um segundo toque o fecha, e em outras o T permite escolher um tempo longo com o seletor. Os dois servem para exposições além de cerca de 30 segundos, onde terminam os ajustes comuns de muitas câmeras."
+		}
+	]
+}

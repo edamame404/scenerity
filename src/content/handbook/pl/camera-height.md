@@ -44,6 +44,8 @@ W [badaniu z 1987 roku](https://doi.org/10.3758/bf03197032) postacie z historyje
 
 [W trzecim 84 studentów](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00306/full) zgadywało wzrost osoby widzianej przez kamerę internetową. Gdy kamera była nisko, podawali około 4 centymetrów więcej niż wtedy, gdy była wysoko. Po każdej z 42 rozmów wideo uczestnicy grali o pieniądze. Opcję, która dawała im większą wypłatę, wybrało 67% osób pokazanych z dołu i 38% ich partnerów pokazanych z góry. Przy liczeniu parami wynik był mniej pewny.
 
+[[webcam]]
+
 Żadne z przeczytanych tu badań nie sprawdzało budynków ani krajobrazów. W [studenckiej pracy dyplomowej z 2017 roku](https://digital.sandiego.edu/honors_theses/42/) jedzenie sfotografowane pod kątem oceniano jako smaczniejsze i atrakcyjniejsze niż pokazane pionowo z góry. Przy zdjęciach pionowo z góry marka wydawała się nowocześniejsza. Przeczytano tylko streszczenie i nie ma w nim liczby uczestników.
 
 ## Co wypróbować

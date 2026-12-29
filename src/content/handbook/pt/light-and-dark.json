@@ -1,5 +1,5 @@
 {
-	"_source": "fd80f2604aa3",
+	"_source": "716c1d9bcf98",
 	"title": "Claro, escuro e contraste",
 	"summary": "Algumas fotos são quase todas escuras, outras quase todas claras, e outras ficam no meio-termo. Este artigo mostra como ver o claro e o escuro como formas simples, que distância há entre o sol e a sombra e qual parte de uma foto guarda os detalhes.",
 	"figures.tones.before.label": "Como no site",
@@ -27,6 +27,8 @@
 	"figures.steps.caption": "Os mesmos degraus dos dois lados da linha. Em uma escala de 0 (preto) a 100 (branco), a luminosidade mediana da frente de um degrau é de cerca de 34 ao sol e de 5 na sombra. Os degraus na sombra se juntam em uma única forma escura, e suas bordas mal aparecem.",
 	"figures.canal.alt": "Um canal estreito entre casas. As casas da esquerda estão ao sol, e as da direita, na sombra. Um retângulo está desenhado em uma parede avermelhada ao sol, a meia distância, e outro no lado sombreado de um barco claro, embaixo, à esquerda.",
 	"figures.canal.caption": "Em uma escala de 0 (preto) a 100 (branco), a luminosidade mediana da parede avermelhada ao sol é de cerca de 87, e a do lado sombreado do barco claro, de cerca de 13. São valores da imagem pronta, e a revelação e a edição também influíram neles.",
+	"figures.checkerboard.alt": "Um tabuleiro desenhado, com quadrados cinza-claros e cinza-escuros. Um cilindro verde está sobre ele e lança uma sombra suave pelo meio. Um quadrado escuro fora da sombra está marcado com a letra A, e um quadrado claro dentro da sombra, com a letra B.",
+	"figures.checkerboard.caption": "O quadrado A é escuro e está na luz, e o quadrado B é claro e está na sombra do cilindro. Os dois foram medidos nesta imagem, e o cinza deles é o mesmo. Cubra com papel os quadrados em volta e compare os dois de novo.",
 	"figures.gap.steps.0.label": "Um ponto mais escura",
 	"figures.gap.steps.0.alt": "Um vão estreito entre dois painéis desfocados mostra um telhado e uma torre com relógio. Formas claras e desfocadas pendem no alto. O céu no vão é cinza-claro, a torre está nítida, o painel da esquerda é cinza-escuro e o da direita, quase preto.",
 	"figures.gap.steps.0.note": "A torre e o telhado aparecem bem. Mais de um terço da imagem é preto ou quase preto.",
@@ -37,5 +39,7 @@
 	"figures.gap.steps.2.alt": "A mesma vista, bem mais clara. O céu e a maior parte do telhado são só branco, a torre quase sumiu, o painel da esquerda é cinza-claro, e o da direita é cinza-escuro, com contornos pretos e finos.",
 	"figures.gap.steps.2.note": "Os painéis se abrem. O céu e a maior parte da torre sumiram.",
 	"figures.gap.edit": "a imagem inteira foi escurecida em um ponto ou clareada em dois; nada mais foi mudado.",
-	"figures.gap.caption": "Uma imitação de três exposições, feita a partir de uma única imagem pronta. Em uma câmera, menos luz também poderia ter conservado detalhes que este arquivo já não tem."
+	"figures.gap.caption": "Uma imitação de três exposições, feita a partir de uma única imagem pronta. Em uma câmera, menos luz também poderia ter conservado detalhes que este arquivo já não tem.",
+	"figures.candle.alt": "Uma pintura vertical, muito escura. Um homem barbudo, de manto vermelho, está sentado a uma mesa com uma única vela acesa e levanta um dedo. Diante dele está de pé um homem de cabelo comprido e túnica clara, que olha para baixo. A vela ilumina bem os rostos dos dois e só de leve as pessoas atrás deles.",
+	"figures.candle.caption": "As partes claras são as que estão voltadas para a chama: os dois rostos, a mão levantada, o livro aberto e a frente da túnica clara. As pessoas atrás recebem bem menos luz, e a parte de cima da pintura é de um escuro quase uniforme."
 }

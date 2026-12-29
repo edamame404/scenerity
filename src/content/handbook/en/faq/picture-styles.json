@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Can I change the picture style after taking the photo?",
+			"a": "With a [RAW file](handbook:raw-and-jpeg) you can, because the style is chosen when the file is developed. In a JPEG the recipe is already part of the picture, and a JPEG taken in a black and white style can't get its colour back. Some iPhone models let you change the style later in Photos if the picture was saved in the High Efficiency format."
+		},
+		{
+			"q": "Which picture style leaves room for editing later?",
+			"a": "Canon, Nikon and Sony suggest their neutral styles for photos that will be edited. These have paler colours and softer contrast, so the photo looks plain until you work on it. Strong colour and contrast can merge close shades, for example in a red flower or a bright sky."
+		},
+		{
+			"q": "Does the standard style mean an unedited photo?",
+			"a": "No, the standard style is a recipe for colour, contrast and sharpness as well. Canon describes its own as vivid, sharp and crisp. The camera applies it when it saves a JPEG. A RAW file holds what the sensor recorded, and a program has to develop it."
+		},
+		{
+			"q": "Is Classic Chrome a real film?",
+			"a": "No, there was no film with that name. Fujifilm says the style was not made to copy an existing film and that it aims at the mood of documentary photos and magazines. Velvia is different: it is the name of a style and also of a real slide film that Fujifilm sold."
+		},
+		{
+			"q": "Do photos with filters get more views?",
+			"a": "On Flickr they did in a study of 7.6 million photos: pictures with a filter were 21 percent more likely to be viewed and 45 percent more likely to get comments. In a second study, nature photos and photos in low light got more response without one. Its authors write that their data can't show whether the filters were the cause."
+		}
+	]
+}

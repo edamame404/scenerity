@@ -23,6 +23,13 @@ figures:
     caption:
       en: Three black and white photos of the same steps by the sea. The order was made for this article and does not show which was taken first.
       uk: Три чорно-білі фото тих самих сходів біля моря. Порядок складено для цієї статті, і він не показує, яке фото зняли першим.
+  sheet:
+    kind: photo
+    image: work:disderi-merlen-sheet
+    alt: { en: "A yellowed sheet with eight portraits of a bearded man, in two rows of four. He sits in a top hat on a toy horse, sits at a small table with an open book, stands with a book in his hands, and stands with the hat in his hand. Each of these appears twice, side by side.", uk: "Пожовклий аркуш із вісьмома портретами бородатого чоловіка, два ряди по чотири. Він сидить у циліндрі на іграшковому коні, сидить за столиком із розгорнутою книжкою, стоїть із книжкою в руках і стоїть, тримаючи циліндр у руці. Кожен такий портрет є двічі, поруч." }
+    caption:
+      en: "An older example of small pictures on one sheet, from 1861. It holds eight portraits of one man: four poses, each there twice and nearly alike. The museum says that such prints were cut into single pictures, and that this uncut one was probably made for the man’s approval."
+      uk: "Давніший приклад малих знімків на одному аркуші, 1861 рік. На ньому вісім портретів одного чоловіка: чотири пози, кожна двічі й майже однаково. Музей пише, що такі відбитки розрізали на окремі знімки, а цей, нерозрізаний, мабуть, зробили, щоб чоловік схвалив портрети."
   near:
     kind: pair
     items:
@@ -76,5 +83,6 @@ figures:
 sources:
   - { name: "Becker 1998: how sequences of photographs are read (essay)", url: "https://sites.middlebury.edu/visualsociology/files/2015/09/Becker-1998-Visual_Anthropology_Review.pdf" }
   - { name: "Photography: What, How, Why, City University of New York: contact sheets", url: "https://pressbooks.cuny.edu/photographywhathowwhy/chapter/printing-the-negative-2/" }
+  - { name: "The Cleveland Museum of Art: Disdéri, Monsieur Merlen, uncut sheet of portraits", url: "https://clevelandart.org/art/1995.179" }
   - { name: "Sadeghi and others, 2015: choosing and ordering holiday photos", url: "https://www.cs.ubc.ca/~lsigal/Publications/wacv2015sadeghi.pdf" }
   - { name: "Chang and others, 2016: choosing among similar photos", url: "https://pixl.cs.princeton.edu/pubs/Chang_2016_ATF/chang2016-triage-preprint.pdf" }

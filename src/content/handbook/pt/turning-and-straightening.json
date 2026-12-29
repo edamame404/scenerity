@@ -1,5 +1,5 @@
 {
-	"_source": "d2a123e2db0a",
+	"_source": "95a71c62b9e5",
 	"title": "Girar e endireitar",
 	"summary": "Girar uma foto põe uma linha na horizontal ou a inclina ainda mais. Os cantos são cortados, e quanto maior o ângulo, maior a perda.",
 	"figures.lake.before.label": "Como no site",
@@ -14,5 +14,11 @@
 	"figures.corners.items.1.alt": "As mesmas colunas giradas 8 graus no sentido horário e ampliadas. A coluna da direita está quase na vertical, a da esquerda se inclina para a direita, e só a ponta do pássaro aparece na borda de baixo.",
 	"figures.corners.edit": "girada 8 graus no sentido horário e cortada no mesmo formato.",
 	"figures.corners.caption": "Tudo o que está fora do quadro desenhado se perde, e ficam cerca de 69% da imagem. O pássaro em voo está sobre a borda de baixo desse quadro, então o giro o corta.",
-	"figures.letters.caption": "Esta foto é mostrada sem espelhar. Espelhada, ela teria a gaivota e o poste de luz do lado direito, e a palavra ficaria ao contrário."
+	"figures.letters.caption": "Esta foto é mostrada sem espelhar. Espelhada, ela teria a gaivota e o poste de luz do lado direito, e a palavra ficaria ao contrário.",
+	"figures.siblings.items.0.label": "Como no museu",
+	"figures.siblings.items.0.alt": "Um retrato antigo em uma moldura oval dourada. À esquerda, uma menina está sentada. À direita, um menino está de pé, com uma mão no ombro dela e a outra segurando a mão dela. A cabeça dele fica mais alta que a dela.",
+	"figures.siblings.items.1.label": "Espelhado",
+	"figures.siblings.items.1.alt": "O mesmo retrato espelhado. A menina agora está sentada à direita, e o menino de pé está à esquerda.",
+	"figures.siblings.edit": "na segunda imagem, a esquerda e a direita foram trocadas.",
+	"figures.siblings.caption": "Este retrato francês não fazia parte do estudo e está aqui como exemplo. Quando havia duas pessoas na foto, o estudo contou a direção a partir da que fica mais alta. Como está no museu, a imagem corre da direita para a esquerda e, espelhada, da esquerda para a direita."
 }

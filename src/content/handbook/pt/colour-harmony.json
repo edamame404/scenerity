@@ -1,5 +1,5 @@
 {
-	"_source": "a777bb846f6c",
+	"_source": "cfb56ec2ed2d",
 	"title": "Cores juntas",
 	"summary": "Algumas fotos têm uma cor só, outras têm cores vizinhas, e outras põem frente a frente cores distantes. Este artigo mostra como lê-las em um círculo cromático e em que os estudos discordam sobre a harmonia.",
 	"figures.close.items.0.label": "Uma cor",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Vizinhas",
 	"figures.close.items.1.note": "Vermelho, laranja e amarelo. Nove décimos da área colorida ficam dentro de cerca de 34 graus.",
 	"figures.close.caption": "Um pedaço estreito e um mais largo do círculo. Os graus foram medidos nas fotos publicadas, no círculo usado pelas telas, e arredondados.",
+	"figures.chevreul.alt": "Um anel de 72 fatias estreitas em papel amarelado, cada uma de uma cor diferente. O verde está no alto. Em sentido horário vêm o amarelo, o laranja, o vermelho embaixo, o roxo e o azul. No meio há um título em francês.",
+	"figures.chevreul.caption": "Um círculo de 72 cores de Michel Eugène Chevreul, publicado em Paris em 1864. Nele, as cores dos mesmos três pares ficam frente a frente. Os nomes na borda estão em francês: vert é verde, rouge é vermelho, bleu é azul e jaune é amarelo.",
 	"figures.opposite.alt": "Uma pessoa de jaqueta jeans azul-clara na frente de um armário de metal amarelo vivo, com uma parede azul-acinzentada atrás. Três pontos estão marcados: no armário, na jaqueta e na parede.",
 	"figures.opposite.caption": "Amarelo com dois azuis. Nos pontos marcados, o armário fica perto de 51 graus, a jaqueta, perto de 202, e a parede, perto de 212. O amarelo e a jaqueta estão a cerca de 150 graus um do outro, e cores exatamente opostas estariam a 180.",
 	"figures.three.alt": "Uma estátua de pedra clara entre flores cor-de-rosa e folhas verdes pontudas, sob um céu azul. Três pontos estão marcados: em uma flor rosa embaixo à esquerda, em uma folha alta acima da estátua e no céu à direita.",
@@ -21,5 +23,11 @@
 	"figures.strength.steps.2.alt": "A mesma vista em tons de cinza. A corda é cinza-escura e se confunde em parte com a rede escura no alto.",
 	"figures.strength.steps.2.note": "Sobre a parte clara da rede, a corda continua bem visível. Perto do alto, ela se confunde com a malha escura.",
 	"figures.strength.edit": "só a força das cores foi reduzida, pela metade e depois a zero.",
-	"figures.strength.caption": "Vermelho e verde com três intensidades de cor. A luminosidade ficou como estava."
+	"figures.strength.caption": "Vermelho e verde com três intensidades de cor. A luminosidade ficou como estava.",
+	"figures.turned.items.0.label": "Como no museu",
+	"figures.turned.items.0.alt": "Uma pintura de dois álamos altos em laranja, amarelo e verde, na frente de colinas pálidas. O céu acima deles é de um azul intenso, com pinceladas brancas e amarelas, e embaixo há um caminho claro.",
+	"figures.turned.items.1.label": "Cores giradas",
+	"figures.turned.items.1.alt": "A mesma pintura em outras cores. Os álamos são azuis e roxos, o céu é marrom-amarelado e as colinas são rosadas. As partes claras e escuras são as mesmas.",
+	"figures.turned.edit": "as cores da segunda imagem foram giradas 180 graus no espaço de cor CIELAB, com a mesma luminosidade. Em cerca de 9% da imagem, as telas comuns não conseguem mostrar a nova cor, então foi usada uma mais pálida.",
+	"figures.turned.caption": "Uma pintura de Vincent van Gogh de 1889 e uma cópia com todas as cores giradas meia volta no círculo. O céu azul ficou marrom-amarelado, e as árvores laranja e verdes ficaram azuis e roxas. Não se sabe se o estudo de 2021 usou esta pintura."
 }

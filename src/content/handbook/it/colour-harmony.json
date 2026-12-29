@@ -1,5 +1,5 @@
 {
-	"_source": "a777bb846f6c",
+	"_source": "cfb56ec2ed2d",
 	"title": "Colori insieme",
 	"summary": "Alcune foto contengono un solo colore, altre colori vicini, altre ancora mettono l’uno contro l’altro colori lontani. Questo articolo mostra come leggerli su una ruota dei colori, e dove gli studi sull’armonia non sono d’accordo.",
 	"figures.close.items.0.label": "Un colore",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Vicini",
 	"figures.close.items.1.note": "Rosso, arancione e giallo. Nove decimi della superficie colorata stanno entro circa 34 gradi.",
 	"figures.close.caption": "Uno spicchio stretto e uno più largo della ruota. I gradi sono stati misurati sulle foto pubblicate, sulla ruota usata dagli schermi, e arrotondati.",
+	"figures.chevreul.alt": "Un anello di 72 spicchi stretti su carta ingiallita, ognuno di un colore diverso. In alto c’è il verde. In senso orario seguono il giallo, l’arancione, il rosso in basso, il viola e il blu. Al centro c’è un titolo in francese.",
+	"figures.chevreul.caption": "Una ruota di 72 colori di Michel Eugène Chevreul, pubblicata a Parigi nel 1864. Anche qui i colori delle stesse tre coppie stanno uno di fronte all’altro. I nomi sul bordo sono in francese: vert è il verde, rouge il rosso, bleu il blu e jaune il giallo.",
 	"figures.opposite.alt": "Una persona con un giubbotto di jeans azzurro pallido davanti a un armadio di metallo giallo vivo, con un muro grigio-blu dietro. Sono segnati tre punti: sull’armadio, sul giubbotto e sul muro.",
 	"figures.opposite.caption": "Giallo con due blu. Nei punti segnati l’armadio si trova intorno a 51 gradi, il giubbotto intorno a 202 e il muro intorno a 212. Tra il giallo e il giubbotto ci sono circa 150 gradi, mentre tra due opposti esatti ce ne sarebbero 180.",
 	"figures.three.alt": "Una statua di pietra chiara tra fiori rosa e foglie verdi appuntite, sotto un cielo blu. Sono segnati tre punti: su un fiore rosa in basso a sinistra, su una foglia alta sopra la statua e sul cielo a destra.",
@@ -21,5 +23,11 @@
 	"figures.strength.steps.2.alt": "La stessa veduta in toni di grigio. La corda è grigio scuro e in alto si confonde in parte con la rete scura.",
 	"figures.strength.steps.2.note": "Sulla parte chiara della rete la corda resta ben visibile. Verso l’alto si confonde con le maglie scure.",
 	"figures.strength.edit": "è stata ridotta solo l’intensità dei colori, prima a metà e poi a zero.",
-	"figures.strength.caption": "Rosso e verde con tre intensità di colore. La chiarezza è rimasta com’era."
+	"figures.strength.caption": "Rosso e verde con tre intensità di colore. La chiarezza è rimasta com’era.",
+	"figures.turned.items.0.label": "Come nel museo",
+	"figures.turned.items.0.alt": "Un dipinto con due alti pioppi in arancione, giallo e verde davanti a colline pallide. Sopra, il cielo è blu intenso con pennellate bianche e gialle, e in basso c’è un sentiero chiaro.",
+	"figures.turned.items.1.label": "Colori ruotati",
+	"figures.turned.items.1.alt": "Lo stesso dipinto in altri colori. I pioppi sono blu e viola, il cielo è di un marrone giallastro e le colline sono rosate. Le zone chiare e scure sono le stesse.",
+	"figures.turned.edit": "i colori della seconda immagine sono stati ruotati di 180 gradi nello spazio colore CIELAB, con la stessa chiarezza. In circa il 9% dell’immagine gli schermi comuni non possono mostrare il nuovo colore, quindi ne è stato usato uno più pallido.",
+	"figures.turned.caption": "Un dipinto di Vincent van Gogh del 1889 e una copia con tutti i colori ruotati di mezzo giro. Il cielo blu è diventato di un marrone giallastro, e gli alberi arancioni e verdi sono diventati blu e viola. Non si sa se lo studio del 2021 abbia usato questo dipinto."
 }

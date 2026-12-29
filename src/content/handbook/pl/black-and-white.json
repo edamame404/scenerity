@@ -1,5 +1,5 @@
 {
-	"_source": "d7d9b7323a3f",
+	"_source": "da81f5d2334a",
 	"title": "Zdjęcia czarno-białe",
 	"summary": "Bez koloru zostaje tylko jasne i ciemne. Dwa kolory mogą zmienić się w tę samą szarość, a filtr zmienia to, który z nich jest jaśniejszy.",
 	"figures.rings.steps.0.label": "Jak na stronie",
@@ -28,5 +28,7 @@
 	"figures.tint.items.1.alt": "Te same schody i ściany z jasnobrązowym zabarwieniem na całym zdjęciu.",
 	"figures.tint.items.1.note": "Jeden brązowawy kolor na wszystkim.",
 	"figures.tint.edit": "całemu zdjęciu nadano ciepłe zabarwienie.",
-	"figures.tint.caption": "Kształty światła i cienia są na obu takie same. Różni je tylko zabarwienie."
+	"figures.tint.caption": "Kształty światła i cienia są na obu takie same. Różni je tylko zabarwienie.",
+	"figures.acropolis.alt": "Stare zdjęcie w brązowych tonach. Na niewielkim wzniesieniu, wśród małych drzew, stoi grecka świątynia z rzędami kolumn. Za nią jest skaliste wzgórze z ruinami na szczycie.",
+	"figures.acropolis.caption": "Stara odbitka na papierze. Od ciemnych drzew po jasne niebo wszystkie jej tony to odcienie jednego brązu. Muzeum opisuje ją jako druk węglowy w brązowym tonie i podaje, że taki obraz tworzy żelatyna z pigmentem."
 }

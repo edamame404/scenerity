@@ -5,6 +5,13 @@ summary:
 cover: day-in-bratislava/05-light-stripes
 related: [pinhole-camera, long-exposure, time-of-day, what-a-camera-is, scanning-negatives, how-film-works]
 figures:
+  sun-paths:
+    kind: photo
+    image: work:salazar-solargraph-valladolid
+    alt: { en: "A dim, greenish picture of a river with dark buildings on the bank. Many pale curved lines rise above them on the left, are highest near the middle and sink on the right. The upper lines run out of the picture, and the lowest one is the thickest and brightest.", uk: "Тьмяний зеленкуватий знімок річки з темними будинками на березі. Над ними багато світлих вигнутих ліній: ліворуч вони підіймаються, посередині найвищі, а праворуч опускаються. Верхні лінії виходять за край знімка, а найнижча найтовща й найсвітліша." }
+    caption:
+      en: "The bright curves are paths of the sun above the river Pisuerga in Valladolid, Spain, between the summer of 2014 and March 2015. Many of them are broken by gaps like those that clouds leave. The dark shapes below are buildings and trees on the bank."
+      uk: "Світлі криві показують шляхи сонця над річкою Пісуерга у Вальядоліді, Іспанія, між літом 2014 року й березнем 2015 року. У багатьох із них є проміжки, схожі на ті, що лишають хмари. Темні обриси внизу належать будинкам і деревам на березі."
   moment:
     kind: photo
     image: low-sun-on-the-water/04-silhouettes
@@ -23,6 +30,7 @@ figures:
       uk: Сонячне світло на підлозі, штрихова лінія йде вздовж дальнього кінця найширшої смуги. Коли рухається сонце, рухається й такий край. Якщо позначати його щогодини, видно шлях сонця, і на саме сонце дивитися не треба.
 sources:
   - { name: "Solarigraphy, Wikipedia", url: "https://en.wikipedia.org/wiki/Solarigraphy" }
+  - { name: "Luis Salazar, 2014 to 2015: paths of the sun over the Pisuerga in Valladolid, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Solari20p.jpg" }
   - { name: "BBC Sky at Night Magazine, 2026: make a pinhole camera and trace the sun", url: "https://www.skyatnightmagazine.com/advice/skills/how-to-make-a-pinhole-camera" }
   - { name: "NASA, Astronomy Picture of the Day, 2012: Days in the Sun", url: "https://apod.nasa.gov/apod/ap120121.html" }
   - { name: "University of Hertfordshire, 2020: eight years in a beer can (archived page)", url: "https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can" }

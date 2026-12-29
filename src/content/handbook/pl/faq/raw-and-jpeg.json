@@ -1,0 +1,25 @@
+{
+	"_source": "d7b03d747408",
+	"items": [
+		{
+			"q": "Czy potrzebuję RAW, jeśli nie obrabiam zdjęć?",
+			"a": "Bez obróbki trudno zobaczyć, że plik RAW ma więcej stopni między ciemnym a jasnym. Program musi go wywołać, zanim użyjesz go jako zdjęcia, więc kolory mogą być inne niż w pliku JPEG z aparatu. Plik RAW zajmuje też więcej miejsca. JPEG jest gotowy i otwiera się prawie wszędzie. Wiele aparatów potrafi zapisać oba z jednego ujęcia, co zostawia wybór otwarty i szybciej zapełnia kartę."
+		},
+		{
+			"q": "Czy z pliku RAW da się uratować nieostre lub poruszone zdjęcie?",
+			"a": "Nie, ustawienie ostrości i rozmycie ruchu są w pliku RAW przesądzone tak samo jak w JPEG. RAW zostawia otwarte inne rzeczy, takie jak balans bieli, styl obrazów i wyostrzenie. Daje też więcej swobody przy rozjaśnianiu ciemnych części. Tam, gdzie matryca całkowicie zapełniła się światłem, szczegółów brakuje także w RAW."
+		},
+		{
+			"q": "Dlaczego zdjęcie RAW wygląda na komputerze inaczej niż w aparacie?",
+			"a": "Każdy program wywołuje plik RAW po swojemu, więc obraz może wyglądać inaczej niż na ekranie aparatu i różnić się w poszczególnych programach. W przykładzie na tej stronie ściana jest czerwonobrązowa w pliku JPEG z aparatu, a żółtobrązowa w pliku RAW, który program wywołał bez ręcznych zmian. Kolory i kontrast wybrane przez aparat są częścią pliku JPEG. W pliku RAW możesz je jeszcze wybrać samodzielnie."
+		},
+		{
+			"q": "Czy JPEG traci jakość przy każdym zapisie?",
+			"a": "Tak, traci trochę więcej za każdym razem, gdy się go zmienia i ponownie zapisuje. W badaniu z udziałem ponad 150 osób dla większości z 50 obrazów zauważano tylko od 4 do 7 spadków jakości w zakresie 100 ustawień jakości. Straty były bardziej widoczne na gładkim niebie niż w gęstej fakturze. Tych obrazów nie obrabiano po zapisaniu."
+		},
+		{
+			"q": "Dlaczego zdjęcia z iPhone’a nie otwierają się na innym urządzeniu?",
+			"a": "Prawdopodobnie są to pliki HEIF, które otwiera mniej programów i urządzeń niż JPEG. HEIF to nowszy i ciaśniejszy zapis gotowego zdjęcia, a iPhone’y od modelu iPhone 7 potrafią go zapisywać. Żeby zapisywać zdjęcia w JPEG, otwórz Ustawienia, potem Aparat, potem Formaty i wybierz Najbardziej zgodne. Pliki zajmują wtedy więcej miejsca."
+		}
+	]
+}

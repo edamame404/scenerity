@@ -1,5 +1,5 @@
 {
-	"_source": "dc22f61f9fbc",
+	"_source": "fc4023c745de",
 	"title": "Goldener Schnitt",
 	"summary": "Jede Linie teilt das Bild so, dass der größere Teil etwa 1,6-mal so groß ist wie der kleinere. Die Linien liegen nahe an den Dritteln, und Tests dazu, ob Menschen sie bevorzugen, widersprechen sich.",
 	"figures.grids.steps.0.label": "Goldener Schnitt",
@@ -19,5 +19,11 @@
 	"figures.move.edit": "zwei Ausschnitte aus demselben Foto, beide gleich groß. Jeder behält 49 Prozent des veröffentlichten Fotos.",
 	"figures.move.caption": "Dieselbe Blüte in derselben Größe, erst auf einem Schnittpunkt der Drittel, dann auf einem Schnittpunkt des Goldenen Schnitts.",
 	"figures.rectangle.alt": "Ein kleines dunkles Boot auf dem Meer bei Sonnenuntergang, auf dem Foto ist ein Goldenes Rechteck markiert. Schmale Streifen oben und unten sind abgedunkelt. Eine senkrechte Linie teilt das Rechteck in ein Quadrat links, in dem das Boot liegt, und ein schmales hochkant stehendes Rechteck rechts.",
-	"figures.rectangle.caption": "Das Goldene Rechteck behält 93 Prozent dieses Fotos im Format 3:2. Der Teil links von der Linie ist ein Quadrat. Der Teil rechts davon ist ein kleineres Goldenes Rechteck, das hochkant steht."
+	"figures.rectangle.caption": "Das Goldene Rechteck behält 93 Prozent dieses Fotos im Format 3:2. Der Teil links von der Linie ist ein Quadrat. Der Teil rechts davon ist ein kleineres Goldenes Rechteck, das hochkant steht.",
+	"figures.dali.alt": "Eine einfache graue Zeichnung, die zeigt, wie ein Gemälde aufgebaut ist, darüber die Linien des Goldenen Schnitts. Im unteren Teil zieht sich ein Tisch über die ganze Breite. Eine Figur sitzt in der Mitte dahinter, zwei Figuren knien links und rechts davor.",
+	"figures.dali.caption": "Der Aufbau von Dalís Gemälde, gezeichnet für diesen Artikel. Dalí starb 1989. In der Ukraine und der Europäischen Union sind seine Werke bis Ende 2059 geschützt, deshalb ist das Gemälde selbst nur über den Link zu sehen.",
+	"figures.dodecahedron.alt": "Ein alter Druck auf vergilbtem Papier: das offene Gerüst eines Körpers mit zwölf Flächen, die alle Fünfecke sind. Das Gerüst ist wie aus Holzbalken mit schattierten Seiten gezeichnet, und durch die Öffnungen sind die hinteren Balken zu sehen.",
+	"figures.dodecahedron.caption": "Das Dodekaeder in Paciolis Buch von 1509. In Dalís Gemälde rahmen solche Balken den Ausblick hinter dem Tisch ein.",
+	"figures.parthenon.alt": "Ein altes bräunliches Foto einer griechischen Tempelruine, von einer Schmalseite gesehen. Acht hohe Säulen tragen ein langes Band aus Stein, und vom Giebel darüber sind nur Reste übrig. Davor liegen zerbrochene Säulen und Steinblöcke.",
+	"figures.parthenon.caption": "Eine Schmalseite des Parthenons in Athen, etwas schräg aufgenommen. Manche sagen, dass ein Goldenes Rechteck um seine Front passt. Der größte Teil des Giebels fehlt, die Oberkante eines solchen Rechtecks wäre auf diesem Foto also geraten."
 }

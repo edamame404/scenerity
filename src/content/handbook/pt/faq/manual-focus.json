@@ -1,0 +1,21 @@
+{
+	"_source": "8d2c4d61abfe",
+	"items": [
+		{
+			"q": "Quando o foco manual ajuda?",
+			"a": "O foco manual ajuda quando a câmera tem dificuldade para escolher: no escuro, através de uma cerca ou de uma janela, ou muito de perto. Ele também mantém uma mesma distância em muitas fotos, mesmo quando alguém atravessa o quadro. Leva tempo, então um assunto em movimento pode ir embora antes que você esteja pronto."
+		},
+		{
+			"q": "O focus peaking é preciso?",
+			"a": "O focus peaking pode marcar também bordas que estão um pouco fora de foco. Um fotógrafo testou uma Nikon D850 com uma lente de 85 mm em f/1.4: os contornos cobriram uma profundidade de cerca de 21 milímetros no nível mais baixo e de 39 no mais alto, e ele considerou nítidos só cerca de 15. A OM System observa que os contornos dela não garantem um foco exato."
+		},
+		{
+			"q": "Os contornos coloridos do foco aparecem na foto?",
+			"a": "Não, os contornos coloridos não são salvos na foto. Eles só ajudam enquanto você foca e marcam as bordas que parecem nítidas para a câmera. Eles reagem ao contraste, por isso uma bochecha lisa pode ficar sem marcas enquanto um cartaz impresso se enche delas."
+		},
+		{
+			"q": "O que significa infinito em uma lente?",
+			"a": "Infinito são as coisas tão distantes que a distância já não importa para o foco. Você chega a ele girando o anel de foco para o lado das coisas distantes. Um dos usos é a Via Láctea: o guia citado em [longa exposição](handbook:long-exposure) foca à mão uma grande-angular no infinito."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "d08fc0461d89",
+	"items": [
+		{
+			"q": "¿Por qué la foto sigue saliendo clara cuando la oscurezco?",
+			"a": "Puede que la cámara esté aclarando las sombras por su cuenta. Canon llama a esto Luminosidad Automática (Auto Lighting Optimizer) y escribe que, con ese ajuste activado, una foto que oscureciste a propósito puede salir clara de todos modos. Nikon tiene D-Lighting activo, y Sony, D-Range Optimizer. Con el ajuste desactivado, las sombras profundas y las siluetas oscuras se quedan oscuras."
+		},
+		{
+			"q": "¿Activo o desactivo la reducción de ruido de la cámara?",
+			"a": "Depende de qué te moleste más, las motas o la pérdida de textura. La reducción de ruido alisa las motas que aparecen con una ISO alta, y con ellas se suaviza el detalle fino. En un JPEG ese detalle no se puede recuperar después. En la Sony A7 IV, el ajuste para ISO alta no se aplica a los archivos RAW, y una Nikon Z8 puede reducir algo de ruido incluso con esta función desactivada."
+		},
+		{
+			"q": "¿Qué efecto tiene en un retrato el suavizado de piel de la cámara?",
+			"a": "Suaviza la piel de las caras, y con ello desaparece la textura fina. Las cámaras de Sony y Fujifilm lo ofrecen en varios niveles. En un JPEG la textura alisada no se puede recuperar después. En la Sony A7 IV, este ajuste no actúa sobre los archivos RAW."
+		},
+		{
+			"q": "¿Gustan más las fotos con más contraste y nitidez?",
+			"a": "No hay una respuesta clara. Una tesis de máster examinó fotos de teléfono con el contraste, la Claridad y la nitidez modificados: las preferencias dependieron de la persona y de la imagen, y ningún cambio tuvo una ventaja clara. Solo se pudo leer su resumen. No se ha encontrado ningún estudio que compare los ajustes de las propias cámaras."
+		}
+	]
+}

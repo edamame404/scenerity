@@ -1,0 +1,25 @@
+{
+	"_source": "b4f6e0347598",
+	"items": [
+		{
+			"q": "sRVB ou Adobe RVB : lequel choisir sur l’appareil photo ?",
+			"a": "Cela dépend de l’endroit où iront les photos. Le sRVB (sRGB) est l’espace habituel sur le web, il est largement pris en charge, et Canon le recommande pour les prises de vue normales. Canon et Nikon citent l’Adobe RVB (Adobe RGB) pour l’impression commerciale. Il contient plus de couleurs, surtout des verts, et demande un écran, une imprimante et des logiciels qui le comprennent."
+		},
+		{
+			"q": "Pourquoi mes photos paraissent-elles ternes sur Internet ?",
+			"a": "Une cause possible est une photo enregistrée en Adobe RVB sans indication qui le signale. Un navigateur lit une photo sans cette indication (le profil de couleur) comme du sRVB, et les couleurs paraissent alors plus faibles. Vous pouvez vérifier l’espace colorimétrique dans le menu de l’appareil, ou choisir le sRVB au moment d’[exporter](handbook:export) la photo."
+		},
+		{
+			"q": "Pourquoi y a-t-il des bandes dans le ciel de ma photo ?",
+			"a": "Il y a trop peu de niveaux de couleur pour un changement aussi progressif, et le ciel se divise en bandes. Un JPEG ordinaire a 256 niveaux pour chaque couleur. De fortes retouches écartent les niveaux, et des bandes peuvent donc apparaître dans un fichier qui semblait lisse avant. Le grain et le bruit cachent les limites entre elles."
+		},
+		{
+			"q": "L’espace colorimétrique compte-t-il si je photographie en RAW ?",
+			"a": "Pour le fichier RAW lui-même, il n’est pas encore fixé : vous choisissez l’espace au moment d’[exporter](handbook:export) la photo. Pour un JPEG, le réglage compte tout de suite. Si vous convertissez plus tard un JPEG terminé vers un espace plus large, les couleurs perdues ne reviennent pas."
+		},
+		{
+			"q": "Convertir un JPEG en 16 bits le rend-il plus lisse ?",
+			"a": "Non, les niveaux déjà perdus ne reviennent pas quand on convertit un JPEG terminé en 16 bits. Le fichier devient seulement plus gros. Les fichiers RAW contiennent souvent 12 ou 14 bits dès le départ, soit 4 096 ou 16 384 niveaux pour chaque couleur."
+		}
+	]
+}

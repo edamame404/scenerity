@@ -62,7 +62,9 @@
 
 树下的光斑常常是圆的，尽管叶子之间的缝隙并不圆。每个小缝隙都像[针孔相机](handbook:pinhole-camera)的小孔一样起作用，[每个光斑都是太阳的像](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun)。落在倾斜的表面上，它就变成椭圆。日偏食时，光斑会[变成月牙形](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/)。太阳在 45 度时，5 米高处的缝隙会在平地上投下约 7 × 9 厘米的光斑（我们按极小的缝隙计算）。太阳大约两分钟就移动相当于自身宽度的距离，光斑也跟着移动。
 
-较大的开口，比如窗户的玻璃格，在墙离得近时，会更多地保留自己的形状。
+[[eclipse]]
+
+光穿过较大的开口，比如窗户的玻璃格，照在近处的墙上时，会更多地保留开口自己的形状。
 
 [[patterns]]
 
@@ -70,7 +72,9 @@
 
 **落在脸上的影子**可能遮住眼睛，比如在帽檐下面，也可能把脸切成两半。阳光透过树叶落下的光斑，让有些地方很亮，有些地方很暗。[一位老师会避开它们](https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/)，因为后期很难消除。它们也可能正是拍这张照片的理由。往旁边走一步，或者转一下头，影子的边界就会移动。
 
-**你自己的影子**，在太阳位置低、又在你背后，而镜头是广角时，最容易进入画面。往旁边让开、蹲下、站进另一片阴影，或者退远一些用更长的镜头，都可以让它留在画面外。李·弗里德兰德（Lee Friedlander）的做法正相反：20 世纪 60 年代，他[拍过一些自拍像](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf)，里面有明显的影子和倒影，而这在当时被看作业余爱好者的失误。
+**你自己的影子**，在太阳位置低、又在你背后，而镜头是广角时，最容易进入画面。往旁边让开、蹲下、站进另一片阴影，或者退远一些用更长的镜头，都可以让它留在画面外。[李·弗里德兰德（Lee Friedlander）](https://fundacionmapfre.org/en/art-and-culture/collections/lee-friedlander/new-york-city-04)的做法正相反：20 世纪 60 年代，他[拍过一些自拍像](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf)，里面有明显的影子和倒影，而这在当时被看作业余爱好者的失误。
+
+[[own]]
 
 ## 几盏灯，和夜里
 

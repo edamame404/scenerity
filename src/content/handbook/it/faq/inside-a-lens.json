@@ -1,0 +1,25 @@
+{
+	"_source": "a05522230f7b",
+	"items": [
+		{
+			"q": "Che cosa significano le lettere su un obiettivo?",
+			"a": "Cambiano da un produttore all’altro, e indicano tra l’altro l’attacco, il motore e lo stabilizzatore. L’attacco è il punto in cui si uniscono obiettivo e fotocamera: EF è per le fotocamere Canon con lo specchio, Z per quelle Nikon senza. STM e USM sono i nomi che Canon dà ai motori di messa a fuoco. OIS su un obiettivo Fujifilm vuol dire che stabilizza l’immagine. Un elenco più lungo è in [questa guida](https://expertphotography.com/what-do-the-numbers-and-letters-on-lenses-mean)."
+		},
+		{
+			"q": "Perché il mio obiettivo ha riflessi viola o verdi?",
+			"a": "Il colore viene dal rivestimento, uno strato sottilissimo sul vetro che indebolisce i riflessi. La poca luce che viene ancora riflessa appare spesso viola o verde. Una superficie di vetro nuda rimanda dal 4 al 10 per cento della luce, secondo Zeiss. Con tre strati Zeiss calcola meno dello 0,4 per cento."
+		},
+		{
+			"q": "Un obiettivo con più lenti fa foto più nitide?",
+			"a": "Il numero da solo non lo dice. Più elementi possono correggere più errori del vetro, e aggiungono anche superfici che riflettono la luce. La Canon Prima Mini II ha 3 elementi, e lo zoom Fujinon 18-55mm ne ha 14. Nessuno dei numeri scritti su un obiettivo dice quanto è nitido."
+		},
+		{
+			"q": "Che cos’è un obiettivo luminoso?",
+			"a": "Un obiettivo luminoso ha un’apertura massima ampia, per esempio f/1,4. Entra più luce, quindi per la stessa scena basta un tempo più breve. L’apertura ampia richiede lenti larghe, e un obiettivo così di solito è più grande e più pesante. Il numero è scritto sull’obiettivo come f/1,4 o 1:1,4, e che cosa fa all’immagine un’apertura ampia è spiegato nell’articolo sul [diaframma](handbook:aperture)."
+		},
+		{
+			"q": "Come faccio a sapere quale tappo va bene per il mio obiettivo?",
+			"a": "Cerca il numero dopo il segno Ø sulla parte anteriore dell’obiettivo. Indica la larghezza della filettatura in millimetri, e un tappo con lo stesso numero va bene. Spesso il numero è scritto anche all’interno del vecchio tappo. Non confonderlo con la lunghezza focale, per esempio 50mm, che è anch’essa in millimetri."
+		}
+	]
+}

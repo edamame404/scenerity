@@ -25,6 +25,13 @@ figures:
     caption:
       en: One photo looked at three times. The picture stays the same in the first and the last step, and the title is added.
       uk: Одне фото, на яке подивилися тричі. На першому й останньому кроці знімок той самий, додалася лише назва.
+  mill:
+    kind: photo
+    image: work:hine-mill-girl
+    alt: { en: "An old brownish photo of a long factory room. A young girl in a plain dress stands in the aisle between two rows of spinning machines and looks into the camera. Tufts of cotton lie on the floor.", uk: "Давнє коричнювате фото довгого фабричного цеху. Маленька дівчинка в простій сукні стоїть у проході між двома рядами прядильних машин і дивиться в камеру. На підлозі лежать жмутки бавовни." }
+    caption:
+      en: "These questions can be tried on this photo. Lewis Hine took it in a cotton mill in South Carolina in 1908. He worked for a committee against child labour in the United States, and he believed that people who saw such photos would demand laws to end it."
+      uk: "Ці запитання можна поставити й до цього фото. Льюїс Гайн зняв його 1908 року на бавовнопрядильній фабриці в Південній Кароліні. Він працював для комітету, який виступав проти дитячої праці у США, і вважав, що люди, побачивши такі знімки, вимагатимуть законів проти неї."
   company:
     kind: pair
     items:
@@ -39,10 +46,19 @@ figures:
     caption:
       en: The truck is in two albums on this site. One shows Vienna. The other is a series about a childhood that war has put out of reach, and there it is shown with other soft toys behind glass.
       uk: Вантажівка є у двох альбомах цього сайту. Один показує Відень. Другий є серією про дитинство, яке війна зробила недосяжним, і там її показано разом з іншими м’якими іграшками за склом.
+  painting:
+    kind: photo
+    image: work:jopling-self-portrait
+    alt: { en: "A painted portrait of a young woman, seen from the front. She wears a large pale hat tilted to one side, a white collar and a red scarf at the neck, and she looks straight at the viewer. The background is dark brown.", uk: "Живописний портрет молодої жінки анфас. На ній великий світлий капелюх, зсунутий набік, білий комір і червона хустка на шиї, вона дивиться просто на глядача. Тло темно-коричневе." }
+    caption:
+      en: "One of the eight paintings in this study, a self-portrait by Louise Jopling from 1877. The abstract painting with the uncertain difference is not shown here."
+      uk: "Одна з восьми картин цього дослідження, автопортрет Луїзи Джоплінг 1877 року. Абстрактної картини, для якої різниця була непевною, тут не показано."
 sources:
   - { name: "Getty Museum: lesson on describing, reflecting and analysing photographs", url: "https://www.getty.edu/education/teachers/classroom_resources/curricula/exploring_photographs/lesson01.html" }
   - { name: "Library of Congress: questions for photographs and prints (copy on the National Park Service site)", url: "https://www.nps.gov/common/uploads/teachers/lessonplans/Analyzing_Photographs_and_Prints.pdf" }
   - { name: "US National Archives: worksheet for a photograph", url: "https://www.archives.gov/education/lessons/worksheets/photo.html" }
+  - { name: "US National Archives: Lewis Hine and his photos of child labour, lesson", url: "https://www.archives.gov/education/lessons/hine-photos" }
+  - { name: "Lewis Hine, 1908: photo of a girl in a cotton mill, Library of Congress, copy on Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Lewis_Hine,_A_little_spinner_in_the_Mollahan_Mills,_Newberry,_S.C._(LOC_nclc.01451).jpg" }
   - { name: "Barrett 1986: a theory of interpreting photographs", url: "https://monoskop.org/images/9/9f/Barrett_A_Theoretical_Construct_for_Interpreting_Photographs_1986.pdf" }
   - { name: "Thömmes and Hübner: the effect of titles on photographs, 62 people", url: "https://www.cogpsych.uni-konstanz.de/pdf/Thomes&Hubner_2014.pdf" }
   - { name: "Davies and others, 2017: descriptions before paintings and eye movements, 42 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7141085/" }

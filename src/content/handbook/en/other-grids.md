@@ -6,7 +6,11 @@ A grid of lines can divide the frame and guide the composition. The [rule of thi
 
 **Fifths.** Four lines each way, twenty-five equal parts. None runs through the middle.
 
-**Musical ratios.** Two strings that differ only in length sound well together when the lengths are in a simple ratio: 1:2 (an octave), 2:3 (a fifth) or 3:4 (a fourth). In the 15th century Leon Battista Alberti suggested the same ratios for buildings. Here each side is split into two parts in that ratio. The musical fifth and a fifth part of the frame are different things with one name.
+**Musical ratios.** Two strings that differ only in length sound well together when the lengths are in a simple ratio: 1:2 (an octave), 2:3 (a fifth) or 3:4 (a fourth). In the 15th century Leon Battista Alberti suggested the same ratios for buildings.
+
+[[facade]]
+
+For a grid, each side of the frame is split into two parts in one of these ratios. The musical fifth and a fifth part of the frame are different things with one name.
 
 [[jetty]]
 
@@ -25,6 +29,8 @@ A ratio can be used twice in a row. 2:3 taken twice gives 4:6:9, because 4 to 6 
 ## The page canon
 
 This one comes from books. In 1946 J. A. van de Graaf described a way to place the block of text on a page of any shape. The margins are one ninth of the page at the top and the binding, two ninths at the bottom and the outer edge. The block has the shape of the page and covers four ninths of it.
+
+[[bible]]
 
 On a photo, the block can show where a large subject could sit: a little high and to one side, with space all around. The source describes books only.
 

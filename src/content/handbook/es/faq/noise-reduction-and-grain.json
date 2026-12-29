@@ -1,0 +1,21 @@
+{
+	"_source": "c14101764dfd",
+	"items": [
+		{
+			"q": "¿Qué diferencia hay entre ruido de luminosidad y ruido de color?",
+			"a": "El ruido de luminosidad (luminancia) son motas más claras y más oscuras, y se parece un poco al grano de la película. El ruido de color aparece como manchas verdes, moradas o rojas, que se ven mejor en las partes oscuras y lisas. Los programas suelen tener un control para cada uno. Suavizar el ruido de color también puede desteñir cosas pequeñas de color."
+		},
+		{
+			"q": "¿Por qué hay gente que añade grano a sus fotos?",
+			"a": "El grano puede ocultar los escalones de un cielo liso (bandas) y puede hacer que una parte suavizada se parezca más al resto de la foto. También tapa detalle fino, y el archivo ocupa más espacio. En un estudio de 2024, la gente comparó fotos con distintas cantidades de motas y prefirió siempre la cantidad menor. Solo se leyó el resumen, que no da el número de personas."
+		},
+		{
+			"q": "¿La reducción de ruido quita nitidez a la foto?",
+			"a": "Puede quitarla, porque el programa tiene que adivinar qué puntos pequeños son ruido, y con ellos puede irse textura fina. Para él, las plumas, la hierba y el pelo se parecen mucho al ruido, y la piel puede empezar a parecer de cera. En la copia guardada, la textura suavizada no vuelve. Un ajuste más débil conserva la textura, junto con más motas."
+		},
+		{
+			"q": "¿La reducción de ruido con IA puede añadir cosas que no estaban?",
+			"a": "Puede ocurrir. Investigadores que estudian estos programas escriben que una red entrenada con muchas imágenes puede apoyarse demasiado en ellas y añadir detalle que nunca estuvo en la escena. Aquí solo se leyó el resumen de su artículo. El concurso World Press Photo puede aceptar la reducción de ruido siempre que no añada información nueva ni quite nada de lo que se captó."
+		}
+	]
+}

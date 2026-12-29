@@ -1,0 +1,25 @@
+{
+	"_source": "fe1f76e8a839",
+	"items": [
+		{
+			"q": "Câmera que imprime em papel de recibo usa tinta?",
+			"a": "Não, o próprio papel escurece onde é aquecido. A impressora tem uma fileira de aquecedores minúsculos, e o papel passa por eles linha a linha. Você precisa dos rolos certos de papel sensível ao calor. Uma impressora pequena de recibos geralmente imprime pontos pretos, e onde há muitos próximos uns dos outros o olho vê cinza."
+		},
+		{
+			"q": "Como evitar que uma foto em papel térmico se apague?",
+			"a": "Dá para retardar isso, e uma digitalização ou uma foto da impressão conserva a imagem em si. A University of Illinois diz que as cópias térmicas começam a escurecer e a desbotar em até cinco anos, mesmo bem guardadas. [A Ricoh, que fabrica esse papel](https://www.rei.ricoh.com/technical-support/special-care-for-thermal-paper/), aconselha mantê-lo longe da luz do sol, de lâmpadas fluorescentes fortes, do calor e da água. Pastas de PVC também são desaconselhadas."
+		},
+		{
+			"q": "O papel térmico das câmeras infantis é seguro?",
+			"a": "Não sabemos dizer, porque não encontramos nenhum teste do papel vendido para câmeras de crianças. Desde 2020, o papel térmico na União Europeia pode conter no máximo 0,02% de bisfenol A (BPA), o que equivale a uma proibição. O instituto alemão de avaliação de riscos BfR diz que substitutos como o bisfenol S foram menos estudados. Dá para perguntar ao fabricante que substância os rolos dele contêm."
+		},
+		{
+			"q": "É perigoso desmontar uma câmera descartável?",
+			"a": "Sim, o flash que há dentro pode dar um choque doloroso. A University of Colorado alerta que o capacitor dele, a peça que armazena eletricidade, se carrega com mais de 300 volts e pode manter a carga depois de retirada a bateria. Deixe o corpo da câmera fechado."
+		},
+		{
+			"q": "Que qualidade têm as fotos da Kodak Charmera?",
+			"a": "São pequenas: 1440 por 1080 pontos, ou 1,6 megapixel, segundo a [Wikipédia](https://en.wikipedia.org/wiki/Kodak_Charmera). O sensor é do tipo pequeno de 1/4 de polegada, e a lente tem abertura fixa de f/2.4. Para comparar, a Fujifilm X-T3 registra cerca de 26 megapixels. Não testamos a câmera."
+		}
+	]
+}

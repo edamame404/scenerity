@@ -16,6 +16,8 @@ Los escáneres se venden con un número de píxeles por pulgada de película (pp
 - Escáner plano Epson V850: 6400 según la caja, unos 2300 medidos, o unos 2600 con otro programa.
 - Escáner de película Plustek 8200i: 7200 según la caja, unos 3250 medidos, y solo al escanear a 7200.
 
+[[bars]]
+
 Los dos resultados proceden de un mismo sitio web. La cifra del Plustek se midió en el modelo anterior, que por dentro es igual.
 
 [[detail]]

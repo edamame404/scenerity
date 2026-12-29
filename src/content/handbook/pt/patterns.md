@@ -48,7 +48,11 @@ Um padrão fino e regular, como um tecido, uma tela ou uma fachada distante, pod
 
 Em [um estudo on-line](https://elinevg.github.io/publications/2021_PACA_NeatlyOrganized.html), 421 pessoas escolheram entre pares de imagens de objetos bem arrumados. Tanto a ordem quanto a complexidade influenciaram o que agradava a elas. Em uma segunda parte, com 84 dessas pessoas, as imagens ordenadas e simples foram avaliadas como mais tranquilizantes, e as ordenadas e complexas, como mais fascinantes. A frequência com que cada pessoa escolhia a imagem mais ordenada variou. Aqui foi lido apenas um resumo.
 
+[[arranged]]
+
 [Uma revisão de estudos do cérebro](https://www.mdpi.com/2073-8994/6/4/975/htm) relata que a simples repetição provoca uma resposta um pouco mais fraca que a [simetria de espelho](handbook:symmetry). Eram padrões abstratos.
+
+[[dots]]
 
 [Em testes de busca](https://doi.org/10.1016/0010-0285%2880%2990005-5), uma coisa que difere em uma única característica simples, como cor ou direção, é encontrada quase com a mesma rapidez entre poucas ou muitas outras. Nesses testes, as pessoas sabiam o que deviam procurar.
 

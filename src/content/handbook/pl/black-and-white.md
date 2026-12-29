@@ -1,6 +1,6 @@
 ## Co to jest fotografia czarno-biała
 
-Zdjęcie czarno-białe (monochromatyczne) zachowuje jasność każdej rzeczy, a pomija jej kolor. Aparat lub program do obróbki musi zdecydować, jaką szarością stanie się każdy kolor.
+Zdjęcie czarno-białe (monochromatyczne) zachowuje jasność każdej rzeczy, a pomija jej kolor. Aparat lub program do obróbki musi zdecydować, jaką szarością stanie się każdy kolor, a kolorowym filtrem możesz to zmienić.
 
 Dla większości ludzi czerwień i zieleń wyglądają zupełnie inaczej. W szarości mogą wyjść tak samo i wtedy odróżniają je już tylko krawędzie, faktura i cienie.
 
@@ -21,9 +21,13 @@ Instrukcje aparatów opisują typowe filtry tak:
 
 **Kontrast.** Gdy nie ma kolorów, więcej zależy od różnicy między jasnym a ciemnym. Zwiększenie kontrastu sprawia też, że działanie filtra wydaje się silniejsze. Więcej o tym w artykule [Jasne, ciemne i kontrast](handbook:light-and-dark).
 
-**Zabarwienie.** Na wszystkie szarości można nałożyć jeden kolor (tonowanie). Brązowy znany jest jako sepia, a niektóre aparaty mają też niebieski i inne kolory.
+**Zabarwienie.** Na wszystkie szarości można nałożyć jeden kolor (tonowanie).
 
 [[tint]]
+
+Brązowy znany jest jako sepia, a niektóre aparaty mają też niebieski i inne kolory.
+
+[[acropolis]]
 
 ## Jakim kosztem
 

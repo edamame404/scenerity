@@ -1,5 +1,5 @@
 {
-	"_source": "ecc73018296e",
+	"_source": "cdc80e86951a",
 	"title": "Distance et focale",
 	"summary": "Zoomer change la part de la scène qui entre dans le cadre. Se déplacer change la taille apparente des choses proches par rapport aux choses lointaines.",
 	"figures.views.steps.0.label": "18 mm, cadre d’origine",
@@ -18,5 +18,7 @@
 	"figures.rooftops.items.0.label": "Zoom au plus large, cadre d’origine",
 	"figures.rooftops.items.1.label": "Zoom rapproché, cadre d’origine",
 	"figures.rooftops.caption": "Deux photos prises du même endroit. Le cadre montre à peu près ce que prend la seconde. Sur les deux photos, le toit marqué de la lucarne proche est un peu moins de deux fois plus large que le bord marqué de la tourelle derrière elle. L’appareil est aussi dirigé un peu différemment, et les nuages ont bougé.",
-	"figures.harbour.caption": "Le champ est ici aussi étroit qu’à la dernière étape du cygne, plus haut. Les bateaux, la rangée d’immeubles et la montagne enneigée semblent empilés l’un derrière l’autre. L’image ne contient qu’une tranche étroite de la vue, et les larges alentours qui montreraient les distances n’y sont pas."
+	"figures.harbour.caption": "Le champ est ici aussi étroit qu’à la dernière étape du cygne, plus haut. Les bateaux, la rangée d’immeubles et la montagne enneigée semblent empilés l’un derrière l’autre. L’image ne contient qu’une tranche étroite de la vue, et les larges alentours qui montreraient les distances n’y sont pas.",
+	"figures.faces.alt": "Deux rangées de trois visages vus de face, une femme en haut et un homme en bas, dans des colonnes intitulées 50, 85 et 105 mm. Dans la colonne 50 mm, les visages sont les plus étroits, et l’on ne voit qu’un mince bord des oreilles.",
+	"figures.faces.caption": "Chaque visage est un mélange, fait par ordinateur, des portraits de cette étude, ceux des femmes en haut et ceux des hommes en bas. L’appareil était au plus près à 50 mm et au plus loin à 105 mm. De gauche à droite, le visage paraît plus large, et l’on voit davantage les oreilles."
 }

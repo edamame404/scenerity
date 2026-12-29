@@ -1,0 +1,25 @@
+{
+	"_source": "3edda1cd904a",
+	"items": [
+		{
+			"q": "Comment voir que les couleurs d’une photo sont trop fortes ?",
+			"a": "Regardez d’abord la couleur la plus forte : quand elle atteint la limite de ce que le fichier peut contenir, les plis et les marques qu’elle contient se fondent en une seule tache uniforme. Les choses grises, comme la pierre ou les nuages, le montrent aussi, parce que leurs légères nuances se renforcent. Ce qui plaît est une autre question. Dans une étude de 1995, dont seul le résumé a été lu, les gens préféraient des images plus colorées, alors qu’elles leur paraissaient un peu artificielles."
+		},
+		{
+			"q": "Comment changer une seule couleur dans une photo ?",
+			"a": "Beaucoup de logiciels ont des réglages séparés pour les rouges, les jaunes, les verts, les bleus et d’autres groupes de couleurs, avec pour chacun la teinte, la saturation et la luminosité. Le logiciel choisit d’après la couleur et ne sait pas ce qu’est un objet : une modification des rouges touche donc aussi un visage ou un mur de briques. Pour limiter la modification à une seule chose, il faut un masque ([retouches locales](handbook:local-edits))."
+		},
+		{
+			"q": "Comment renforcer les couleurs sans modifier la peau ?",
+			"a": "Certains logiciels ont un réglage pour cela : NX Studio, de Nikon, peut renforcer les couleurs sans toucher aux tons de la peau. La peau contient des rouges et des jaunes, et sans un tel réglage elle change en même temps que ces couleurs. Vous pouvez aussi n’augmenter qu’un autre groupe, comme les bleus, ou limiter la modification à une zone avec un [masque](handbook:local-edits)."
+		},
+		{
+			"q": "Pourquoi un preset donne-t-il un autre résultat sur ma photo ?",
+			"a": "Un préréglage (preset) est un ensemble de réglages enregistrés, et votre photo a sa propre lumière et ses propres couleurs. Les mêmes réglages peuvent donner un résultat sur une photo prise au soleil et un autre sur une photo prise à l’intérieur. Cela se voit bien sur les choses blanches et grises, parce que des couleurs plus fortes font aussi ressortir les légères nuances qu’elles contiennent."
+		},
+		{
+			"q": "Que veut dire color grading ?",
+			"a": "Le color grading (étalonnage des couleurs) consiste à donner une nuance aux parties sombres d’une photo et une autre aux parties claires, par exemple du bleu dans les ombres et du jaunâtre dans les hautes lumières. Des [courbes](handbook:curves-and-contrast) séparées pour le rouge, le vert et le bleu le permettent aussi. Si vous relevez la ligne du bleu du côté sombre, les ombres deviennent bleutées."
+		}
+	]
+}

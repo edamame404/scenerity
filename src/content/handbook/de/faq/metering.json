@@ -1,0 +1,25 @@
+{
+	"_source": "4d3da9db6f39",
+	"items": [
+		{
+			"q": "Warum wird weißes Papier auf meinem Foto grau?",
+			"a": "Ein einfacher Belichtungsmesser nimmt an, dass alles, was er misst, ein mittlerer Ton ist, weder hell noch dunkel. Weißes Papier, das das Bild ausfüllt, wird deshalb abgedunkelt, bis es grau aussieht. Bei einer schwarzen Jacke ist es umgekehrt, sie wird heller, als sie ist. Wer im selben Licht eine Graukarte misst, vermeidet beides."
+		},
+		{
+			"q": "Warum wird mein Foto dunkel, wenn ein Fenster im Bild ist?",
+			"a": "Das Fenster ist sehr hell, und wenn die Kamera etwas Helles misst, macht sie das ganze Foto dunkler. Auch das Gesicht eines Menschen vor dem Fenster wird dann dunkel. Messen Sie stattdessen das Gesicht oder das Zimmer an, auf vielen Handys durch Tippen auf diese Stelle. Das Foto wird dann heller, aber die Aussicht draußen kann weiß werden."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen Spotmessung und Matrixmessung?",
+			"a": "Die Spotmessung betrachtet einen kleinen Teil des Bildes, die Matrixmessung betrachtet viele Teile des ganzen Bildes und gewichtet sie. Bei der Fujifilm X-T3 deckt der Messfleck 2 Prozent ab. Bei einem Messfleck kann schon eine kleine Bewegung der Kamera das ganze Foto verändern. Wird das ganze Bild gemessen, ist die Änderung meist sanfter, und die Kamera trifft Entscheidungen, die Sie nicht sehen."
+		},
+		{
+			"q": "Was passiert, wenn ich beim Fotografieren den Finger auf dem Handybildschirm gedrückt halte?",
+			"a": "Auf vielen Handys werden dadurch Helligkeit und Fokus zusammen an dieser Stelle gespeichert. Auf einem iPhone [erscheint „AE/AF-Sperre“](https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios), und ein weiteres Tippen hebt sie auf. Solange die Sperre an ist, können Sie den Bildausschnitt ändern, und die Helligkeit bleibt. Sie bleibt auch, wenn sich das Licht ändert, denken Sie also daran, die Sperre wieder aufzuheben."
+		},
+		{
+			"q": "Bringt die Belichtungsmessung im manuellen Modus etwas?",
+			"a": "Bei festem ISO-Wert bewegt sie nur die Anzeige, eine kleine Skala, die zeigt, wie weit Ihre Einstellungen vom Plan der Kamera entfernt sind. Das Foto selbst ändert sich nicht. Mit der ISO-Automatik ändert es sich, weil die Kamera dann den ISO-Wert dem Licht anpasst."
+		}
+	]
+}

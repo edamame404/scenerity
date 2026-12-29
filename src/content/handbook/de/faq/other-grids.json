@@ -1,0 +1,21 @@
+{
+	"_source": "69622530d624",
+	"items": [
+		{
+			"q": "Was ist die Fünftelregel in der Fotografie?",
+			"a": "Das ist ein Gitter mit vier Linien in jeder Richtung. Es teilt das Bild in fünfundzwanzig gleiche Felder. Die Linien liegen bei 20, 40, 60 und 80 Prozent der Breite und der Höhe, und keine verläuft durch die Mitte. Die äußeren setzen das Motiv oder den Horizont nahe an einen Rand. Es wurde keine Studie gefunden, die dieses Gitter an Fotografien geprüft hat."
+		},
+		{
+			"q": "Welche Gitter für den Bildaufbau gibt es in Lightroom?",
+			"a": "Das Zuschneidewerkzeug hat sieben: ein einfaches Gitter, Drittel, Diagonalen, Dreiecke, den Goldenen Schnitt, die Goldene Spirale und die Umrisse mehrerer Bildformate. Mit der Taste O kommt man vom einen zum nächsten, und [Umschalt+O dreht](https://fstoppers.com/originals/dont-get-stuck-rule-thirds-lightroom-has-lot-more-offer-135275) diejenigen, die nicht symmetrisch sind. Das stammt aus zwei älteren Anleitungen; neuere Versionen wurden nicht geprüft."
+		},
+		{
+			"q": "Kann man van de Graafs Seitenkanon für Fotos verwenden?",
+			"a": "Das geht, allerdings wurde er nur für Bücher beschrieben, und es wurde kein Test an Fotografien gefunden. Der Kanon zeigt, wo der Textblock auf einer Seite steht: etwas nach oben und zu einer Seite gerückt, mit Raum ringsum. Auf einem Foto kann dieser Block zeigen, wo ein großes Motiv Platz finden könnte. Er hat dieselbe Form wie die ganze Seite und bedeckt vier Neuntel davon."
+		},
+		{
+			"q": "Ist es wichtig, welches Gitter ich für den Bildaufbau nehme?",
+			"a": "Bei einem großen Motiv ist der Unterschied oft klein, weil die Gitter dicht beieinanderliegen. Die Linie bei 40 Prozent ist etwa 2 Prozent des Bildes vom Goldenen Schnitt entfernt. Ein Gitter mit vielen Linien berührt außerdem mehr Dinge zufällig: Das der Fünftel hat 16 Schnittpunkte, das der Drittel 4. Zu Vierteln und Fünfteln wurde keine Studie an Fotografien gefunden."
+		}
+	]
+}

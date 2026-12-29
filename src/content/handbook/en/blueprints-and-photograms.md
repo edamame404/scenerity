@@ -6,6 +6,8 @@ A cyanotype, or blueprint, is a blue picture made with iron salts, light and wat
 
 John Herschel invented the cyanotype in 1842. A year later Anna Atkins, a botanist, used it for a book of British algae. From the 1880s it copied engineers' drawings, hence the word "blueprint". László Moholy-Nagy began to make photograms in 1922.
 
+[[algae]]
+
 ## How a blue print is made
 
 These steps are from the booklet of one kit, by Jacquard.

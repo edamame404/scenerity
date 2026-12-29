@@ -1,5 +1,5 @@
 {
-	"_source": "98ae56e1f761",
+	"_source": "e367eed4f347",
 	"title": "Le paysage et le temps qu’il fait",
 	"summary": "Une montagne reste où elle est. Ce que vous choisissez, c’est l’endroit où vous vous placez, l’heure et le temps qu’il fait. Comment prévoir le brouillard, la pluie et la neige, et quand partir.",
 	"figures.massif.items.0.label": "Nuages épars",
@@ -9,5 +9,7 @@
 	"figures.massif.items.1.alt": "Le même massif sous un ciel presque rempli de nuages gris. On voit une plus grande partie de la crête. Une large prairie avec de petites fleurs blanches occupe le premier plan.",
 	"figures.massif.items.1.note": "Des nuages gris remplissent presque tout le ciel, et une plus grande partie de la crête est visible.",
 	"figures.massif.caption": "Un massif, deux ciels et deux points de vue. Sur la première photo, des arbres remplissent le premier plan ; sur la seconde, c’est une prairie ouverte.",
-	"figures.peak.caption": "Des nuages touchent le rocher en haut à gauche et y cachent son contour. Le bord droit se détache nettement, et les branches vertes du premier plan gardent leur couleur."
+	"figures.peak.caption": "Des nuages touchent le rocher en haut à gauche et y cachent son contour. Le bord droit se détache nettement, et les branches vertes du premier plan gardent leur couleur.",
+	"figures.clouds.alt": "Deux larges bandes, l’une au-dessus de l’autre, montrent la même vallée alpine entre des montagnes sombres et boisées, avec une pente herbeuse à droite. Dans celle du haut, il y a des nuages blancs dans le ciel ; dans celle du bas, le ciel est tout bleu.",
+	"figures.clouds.caption": "Une vue de cette étude, telle qu’elle a été photographiée (1A), puis une fois les nuages enlevés par les chercheurs (1B). Dans cette paire, la version avec nuages a été mieux notée."
 }

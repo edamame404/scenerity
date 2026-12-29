@@ -1,0 +1,21 @@
+{
+	"_source": "a2f2fc279df6",
+	"items": [
+		{
+			"q": "Como corrigir uma foto amarelada ou alaranjada?",
+			"a": "Leve o controle de temperatura em direção ao azul, para um número mais baixo. Se sobrar um tom verde ou rosa, o segundo controle (tonalidade) serve para isso. Você também pode clicar com o conta-gotas em algo que é cinza na vida real, e o programa desloca a foto inteira até que esse ponto fique sem cor. A luz do entardecer e o brilho de uma lâmpada vão embora junto com o amarelo."
+		},
+		{
+			"q": "Dá para mudar o balanço de brancos de um JPEG?",
+			"a": "Pequenas mudanças são possíveis, e as fortes são mais difíceis, porque a câmera já misturou a escolha dela às cores e jogou fora parte dos dados. A ferramenta de balanço de brancos do NX Studio, da Nikon, não aceita arquivos JPEG comuns. Em um [arquivo RAW](handbook:raw-and-jpeg), o balanço de brancos fica salvo ao lado do registro, então pode ser mudado sem mexer nos dados registrados."
+		},
+		{
+			"q": "Onde clicar com o conta-gotas do balanço de brancos?",
+			"a": "Clique em algo que é cinza na vida real: o programa trata o ponto marcado como sem cor e desloca a foto inteira de acordo com ele. No nosso exemplo, clicar na água verde deixou o cisne e o céu rosa. Coisas brancas podem ter uma cor própria, então penas brancas também são um palpite."
+		},
+		{
+			"q": "Qual é a diferença entre temperatura e tonalidade?",
+			"a": "A temperatura desloca a foto inteira entre o azul e o laranja, e a tonalidade, entre o verde e o rosa. A temperatura é dada em [kelvin](handbook:kelvin-and-tint), e um número mais alto deixa a foto mais quente. A tonalidade serve para um tom verde ou rosa que a temperatura não consegue tirar. O sentido dos números da tonalidade varia entre os programas: no NX Studio e no darktable, valores mais altos acrescentam verde."
+		}
+	]
+}

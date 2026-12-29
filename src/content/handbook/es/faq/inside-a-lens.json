@@ -1,0 +1,25 @@
+{
+	"_source": "a05522230f7b",
+	"items": [
+		{
+			"q": "¿Qué significan las letras de un objetivo?",
+			"a": "Cambian de un fabricante a otro, y nombran, entre otras cosas, la montura, el motor y el estabilizador. La montura es la pieza que une el objetivo y la cámara: EF es para las cámaras Canon con espejo, y Z, para las Nikon sin espejo. STM y USM son los nombres que da Canon a sus motores de enfoque. OIS en un objetivo Fujifilm significa que estabiliza la imagen. Hay una lista más larga en [esta guía](https://expertphotography.com/what-do-the-numbers-and-letters-on-lenses-mean)."
+		},
+		{
+			"q": "¿Por qué mi objetivo se ve morado o verde?",
+			"a": "El color viene del tratamiento antirreflejos, una capa muy fina sobre el vidrio que debilita los reflejos. La poca luz que aún se refleja suele verse morada o verde. Una superficie de vidrio sin tratar devuelve entre un 4 y un 10 % de la luz, según Zeiss. Con tres capas, Zeiss calcula menos de un 0,4 %."
+		},
+		{
+			"q": "¿Un objetivo con más lentes hace fotos más nítidas?",
+			"a": "El número por sí solo no lo dice. Con más elementos se pueden corregir más errores del vidrio, y también se añaden superficies que reflejan la luz. La Canon Prima Mini II tiene 3 elementos, y el zoom Fujinon 18-55 mm, 14. Ninguno de los números de un objetivo dice lo nítido que es."
+		},
+		{
+			"q": "¿Qué es un objetivo luminoso?",
+			"a": "Un objetivo luminoso (o rápido) tiene una abertura máxima amplia, por ejemplo f/1,4. Entra más luz, así que basta un tiempo más corto para la misma escena. La abertura amplia necesita lentes anchas, y un objetivo así suele ser más grande y pesado. El número va impreso en el objetivo como f/1,4 o 1:1,4, y el efecto de una abertura amplia en la foto se explica en [abertura](handbook:aperture)."
+		},
+		{
+			"q": "¿Cómo sé qué tapa le va a mi objetivo?",
+			"a": "Busca el número que sigue al signo Ø en la parte delantera del objetivo. Indica el ancho de la rosca en milímetros, y le va una tapa con el mismo número. A menudo el número está también en el interior de la tapa antigua. No lo confundas con la distancia focal, como 50 mm, que también está en milímetros."
+		}
+	]
+}

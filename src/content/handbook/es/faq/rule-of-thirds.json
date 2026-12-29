@@ -1,0 +1,21 @@
+{
+	"_source": "afbdbee29f11",
+	"items": [
+		{
+			"q": "¿Quién inventó la regla de los tercios?",
+			"a": "El nombre lo escribió por primera vez John Thomas Smith en 1797, en su libro Remarks on Rural Scenery. Partió de una observación del pintor Joshua Reynolds sobre la luz y la oscuridad en un cuadro, y la amplió a un paisaje dividido en un tercio y dos tercios. Entre sus ejemplos están el cielo, el agua y la tierra. En 1845, George Field respondió en un libro sobre el color que esto no proporciona una ley general."
+		},
+		{
+			"q": "¿Por qué funciona la regla de los tercios?",
+			"a": "Si funciona o no es una cuestión abierta, porque los estudios no coinciden. La idea es que un motivo situado sobre las líneas da a la imagen más tensión e interés que uno en el centro. Sin embargo, en pruebas con imágenes de una sola cosa la gente eligió el centro, y un estudio sobre fotos muy bien valoradas dio a la regla un papel menor como mucho. Cuando muchas personas recortaron 68 fotos, siguieron los tercios de forma más constante que otras dos pautas."
+		},
+		{
+			"q": "¿Sirve la regla de los tercios para retratos?",
+			"a": "Sí, se usa a menudo con personas. Es habitual colocar el cuerpo a lo largo de una línea vertical y los ojos sobre una horizontal. Cuando la persona mira hacia un lado, la mayor parte del espacio que sobra suele dejarse en ese lado, y el artículo sobre [el espacio delante](handbook:room-ahead) muestra qué cambia con él."
+		},
+		{
+			"q": "¿Puedo aplicar la regla de los tercios después de hacer la foto?",
+			"a": "Sí, recortándola. Activa la cuadrícula en la herramienta de recorte y corta el encuadre hasta que el motivo quede sobre una línea. Eso cuesta píxeles, los puntitos de los que está hecha una foto: cada recorte de la foto de la hoja naranja que ves aquí conserva el 30 % de ellos. Al hacer la foto giras un poco la cámara y no pierdes nada."
+		}
+	]
+}

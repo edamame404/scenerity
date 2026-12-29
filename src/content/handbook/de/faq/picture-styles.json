@@ -1,0 +1,25 @@
+{
+	"_source": "b7aa0b2ac952",
+	"items": [
+		{
+			"q": "Kann ich den Bildstil nach der Aufnahme noch ändern?",
+			"a": "Mit einer [RAW-Datei](handbook:raw-and-jpeg) geht das, weil der Stil erst beim Entwickeln der Datei gewählt wird. In einem JPEG ist das Rezept schon Teil des Bildes, und ein JPEG, das im Schwarz-Weiß-Stil aufgenommen wurde, bekommt seine Farbe nicht zurück. Auf manchen iPhone-Modellen können Sie den Stil später in der App „Fotos“ ändern, wenn das Bild im Format „High Efficiency“ gespeichert wurde."
+		},
+		{
+			"q": "Welcher Bildstil lässt Spielraum für die spätere Bearbeitung?",
+			"a": "Canon, Nikon und Sony empfehlen ihre neutralen Stile für Fotos, die später bearbeitet werden. Diese Stile haben blassere Farben und sanfteren Kontrast, das Foto wirkt also schlicht, bis Sie es bearbeiten. Kräftige Farbe und starker Kontrast können feine Abstufungen zusammenschieben, zum Beispiel in einer roten Blume oder einem hellen Himmel."
+		},
+		{
+			"q": "Ist ein Foto im Standardstil unbearbeitet?",
+			"a": "Nein, auch der Standardstil ist ein Rezept für Farbe, Kontrast und Schärfe. Canon beschreibt seinen als lebendig, scharf und klar. Die Kamera wendet ihn an, wenn sie ein JPEG speichert. Eine RAW-Datei enthält, was der Sensor aufgezeichnet hat, und ein Programm muss sie erst entwickeln."
+		},
+		{
+			"q": "Ist Classic Chrome ein echter Film?",
+			"a": "Nein, einen Film mit diesem Namen gab es nie. Fujifilm schreibt, dass der Stil keinen vorhandenen Film nachbilden sollte und dass er auf die Stimmung von Dokumentarfotos und Zeitschriften zielt. Bei Velvia ist es anders: So heißt ein Stil und auch ein echter Diafilm, den Fujifilm verkauft hat."
+		},
+		{
+			"q": "Bekommen Fotos mit Filter mehr Aufrufe?",
+			"a": "Auf Flickr war das in einer Studie mit 7,6 Millionen Fotos so: Bei Bildern mit Filter war die Wahrscheinlichkeit, angesehen zu werden, 21 Prozent höher und die Wahrscheinlichkeit eines Kommentars 45 Prozent höher. In einer zweiten Studie fanden Naturfotos und Fotos bei wenig Licht ohne Filter mehr Resonanz. Deren Autoren schreiben, ihre Daten könnten nicht zeigen, ob die Filter die Ursache waren."
+		}
+	]
+}

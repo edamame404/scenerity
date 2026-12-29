@@ -2,6 +2,8 @@
 
 A solarigrafia, também escrita solargrafia, registra em uma só imagem o caminho do sol pelo céu. A câmera costuma ser uma lata de bebida com um furo minúsculo e sem lente (câmera pinhole). Dentro dela fica uma folha de papel fotográfico preto e branco. A lata permanece no mesmo lugar por dias ou meses.
 
+[[sun-paths]]
+
 A luz forte escurece esse papel sozinha, sem revelador. Ela faz isso devagar, o que combina com uma exposição tão longa. Cada dia de sol acrescenta uma linha. Prédios e árvores, que ficam parados, também aparecem.
 
 [[moment]]
@@ -45,7 +47,7 @@ Digitalize-a em um scanner de mesa, inverta o arquivo e, se quiser, aumente o co
 - A água é um problema comum. Em um observatório, as imagens muitas vezes se perdiam com a umidade, e o papel se enrolava.
 - As pessoas não deixam vestígio, diz o guia, a não ser que fiquem imóveis durante toda a exposição.
 
-Em 2020, a University of Hertfordshire noticiou uma imagem desse observatório que se acredita ser a exposição mais longa já feita. Regina Valkenborgh instalou uma lata de cerveja em 2012, e ela foi esquecida. A imagem mostra 2.953 arcos ao longo de oito anos e um mês.
+Em 2020, a University of Hertfordshire noticiou uma imagem desse observatório que se acredita ser a exposição mais longa já feita. [Regina Valkenborgh](https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can) instalou uma lata de cerveja em 2012, e ela foi esquecida. A imagem mostra 2.953 arcos ao longo de oito anos e um mês.
 
 ## Para experimentar
 

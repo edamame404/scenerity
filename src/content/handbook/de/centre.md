@@ -31,7 +31,9 @@ Ein verbreiteter Rat lautet, das Hauptmotiv neben die Mitte zu setzen, außer da
 
 [Ein Test von 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) verwendete Fotos eines einzelnen Gegenstands vor einem einfarbigen oder strukturierten Hintergrund. Sie waren so zugeschnitten, dass er in der Mitte, auf einer Drittellinie oder auf einem Schnittpunkt der Drittel lag. 117 Menschen nahmen teil, und in 64 Prozent ihrer Antworten galt die Mitte als die angenehmste Stelle, bei kleinen Gegenständen ebenso wie bei großen.
 
-[Ein anderes Team vermaß Tiere](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) in den Druckgrafiken von Thomas Bewick, den Gemälden von George Stubbs und einem Tierbuch aus dem 13. Jahrhundert. Insgesamt waren die Tiere weder nach links noch nach rechts verschoben. Vor ihnen war etwas mehr Platz als hinter ihnen, vor allem bei Tieren, die nach links schauten.
+[Ein anderes Team vermaß Tiere](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) in den Druckgrafiken von Thomas Bewick, in Drucken nach Werken von George Stubbs und in einem Tierbuch aus dem 13. Jahrhundert. Insgesamt waren die Tiere weder nach links noch nach rechts verschoben. Vor ihnen war etwas mehr Platz als hinter ihnen, vor allem bei Tieren, die nach links schauten.
+
+[[zebra]]
 
 Auch der Blick geht zur Mitte. In einer Studie mit 1003 Fotos (siehe [Was das Auge zuerst findet](handbook:subject-and-attention)) lagen 40 Prozent der Stellen, an denen [der Blick von 15 Menschen haltmachte](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf), in den mittleren 11 Prozent des Bildes. Die Autoren nennen zwei mögliche Gründe: Die Betrachter sitzen vor der Mitte des Bildschirms, und wer fotografiert, setzt das Interessante oft dorthin.
 

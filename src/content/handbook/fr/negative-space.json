@@ -1,5 +1,5 @@
 {
-	"_source": "9f7cc19558cb",
+	"_source": "7655dab13285",
 	"title": "Espace vide et simplicité",
 	"summary": "Des zones unies autour du sujet laissent peu de choses à regarder. Elles rendent aussi le sujet petit et donnent moins de détails.",
 	"figures.plane.steps.0.label": "Version publiée",
@@ -14,5 +14,7 @@
 	"figures.plane.edit": "deux recadrages autour de l’avion, qui reste au même endroit dans l’image.",
 	"figures.plane.caption": "Un avion avec trois quantités de ciel autour de lui.",
 	"figures.cat.caption": "Deux zones unies, un ciel pâle et un mur sombre, se rejoignent sur la ligne en pointillé. Deux oreilles, le haut d’une tête et une ligne fine sont ce qui interrompt la limite entre elles.",
-	"figures.pond.caption": "Ici, presque toute l’image est remplie de feuilles, d’herbe, de reflets et d’oiseaux. Il faut chercher les canards au milieu de tout cela."
+	"figures.pond.caption": "Ici, presque toute l’image est remplie de feuilles, d’herbe, de reflets et d’oiseaux. Il faut chercher les canards au milieu de tout cela.",
+	"figures.patterns.alt": "Douze motifs carrés en nuances de gris, sur trois rangées de quatre. Les colonnes sont faites de cercles, d’hexagones, de carrés et de triangles. La rangée du haut ressemble à de fines mouchetures, celle du milieu mélange des formes petites et moyennes, et celle du bas contient quelques grandes formes parmi beaucoup de petites.",
+	"figures.patterns.caption": "Douze des 144 motifs de l’étude, chacun composé d’une seule sorte de forme. Dans la rangée du haut, toutes les formes sont minuscules, et dans celle du bas, quelques-unes sont grandes. Dans l’ensemble, les motifs aux formes plus grandes ont paru plus simples aux personnes qui les ont évalués."
 }

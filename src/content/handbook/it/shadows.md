@@ -62,6 +62,8 @@ Persiane, ringhiere, foglie e pizzi stendono un disegno su quello che hanno diet
 
 Sotto gli alberi le macchie di luce sono spesso rotonde, benché gli spazi tra le foglie non lo siano. Ogni piccolo spazio funziona come il foro di una [fotocamera a foro stenopeico](handbook:pinhole-camera), e [ogni macchia è un’immagine del sole](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). Su una superficie inclinata diventa un ovale. Durante un’eclissi parziale le macchie [diventano falci](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Uno spazio a 5 metri di altezza dà una macchia di circa 7 centimetri per 9 su un terreno in piano con il sole a 45 gradi (calcolo nostro per uno spazio minuscolo). Il sole si sposta della propria larghezza in circa due minuti, e le macchie si spostano con lui.
 
+[[eclipse]]
+
 Le aperture più grandi, come i vetri di una finestra, conservano di più la propria forma quando il muro è vicino.
 
 [[patterns]]
@@ -70,7 +72,9 @@ Le aperture più grandi, come i vetri di una finestra, conservano di più la pro
 
 **Su un volto** un’ombra può nascondere gli occhi, per esempio sotto la tesa di un cappello, o tagliare il volto in due. Le macchie di sole tra le foglie rendono alcune parti molto chiare e altre scure. [Un insegnante le evita](https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/), perché è difficile rimediare quando si modifica la foto. Possono anche essere il motivo della foto. Un passo di lato, o un movimento della testa, sposta il confine.
 
-**La tua ombra** entra nell’inquadratura più facilmente quando il sole è basso dietro di te e l’obiettivo è grandangolare. Per tenerla fuori puoi farti da parte, accovacciarti, metterti dentro un’altra ombra o usare un obiettivo più lungo da più lontano. Lee Friedlander fece il contrario: negli anni Sessanta [realizzò autoritratti](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) con ombre e riflessi evidenti, che erano considerati errori da dilettanti.
+**La tua ombra** entra nell’inquadratura più facilmente quando il sole è basso dietro di te e l’obiettivo è grandangolare. Per tenerla fuori puoi farti da parte, accovacciarti, metterti dentro un’altra ombra o usare un obiettivo più lungo da più lontano. [Lee Friedlander](https://fundacionmapfre.org/en/art-and-culture/collections/lee-friedlander/new-york-city-04) fece il contrario: negli anni Sessanta [realizzò autoritratti](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) con ombre e riflessi evidenti, che erano considerati errori da dilettanti.
+
+[[own]]
 
 ## Più lampade, e la notte
 

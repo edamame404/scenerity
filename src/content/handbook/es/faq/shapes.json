@@ -1,0 +1,25 @@
+{
+	"_source": "4907667a2e21",
+	"items": [
+		{
+			"q": "¿Por qué un plato redondo sale ovalado en mi foto?",
+			"a": "Un círculo conserva su forma solo cuando la cámara lo mira justo de frente o justo desde arriba. Desde cualquier otro ángulo se convierte en un óvalo, y cuanto más baja está la cámara, más aplastado queda. El artículo muestra un mismo plato dos veces: desde arriba es más o menos tan alto como ancho, y en ángulo su altura es solo de unos tres quintos del ancho."
+		},
+		{
+			"q": "¿Por qué una pelota sale estirada en el borde de la foto?",
+			"a": "Un gran angular, el objetivo que abarca mucho de la escena, puede estirar una pelota hasta formar un óvalo cerca del borde del encuadre. Cerca del centro, la pelota conserva su contorno redondo, la fotografíes desde donde la fotografíes. Si llevas la pelota hacia el centro y la fotografías otra vez, puedes comparar los dos contornos."
+		},
+		{
+			"q": "¿Por qué una caja parece plana en mi foto?",
+			"a": "Justo de frente, una caja puede mostrar una sola cara, y su profundidad queda oculta. Con un paso a un lado o la cámara más alta se ven dos o tres caras. A cambio se pierde la forma exacta: la parte de delante deja de ser un rectángulo con cuatro ángulos rectos."
+		},
+		{
+			"q": "¿Cómo hago para que una ventana o un cuadro salgan rectangulares en la foto?",
+			"a": "Ponte justo delante, con la cámara a la altura de su centro. Entonces las cuatro esquinas se mantienen en 90 grados. Si no puedes llegar a ese sitio, la edición puede devolver la forma recta al rectángulo inclinado; para ello estira una parte de la foto y corta los bordes. Para los edificios altos hay un artículo aparte sobre [verticales convergentes](handbook:converging-verticals)."
+		},
+		{
+			"q": "¿Gustan más las formas redondeadas que las angulosas?",
+			"a": "De media sí, aunque de forma moderada, según [una revisión de 61 estudios](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/). El resultado fue claro con objetos y con dibujos sin significado. Con habitaciones y edificios no hubo diferencia, y tampoco entre expertos en arquitectura, diseño y arte. No se ha encontrado ningún estudio sobre qué efecto tiene un motivo redondeado en una foto completa."
+		}
+	]
+}

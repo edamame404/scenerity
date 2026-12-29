@@ -1,0 +1,25 @@
+{
+	"_source": "fc7e60e4ed8b",
+	"items": [
+		{
+			"q": "Como encontrar o ponto de fuga em uma imagem?",
+			"a": "Pegue duas bordas que são paralelas na realidade e se afastam de você, como os dois lados de uma rua, e ponha uma régua ao longo de cada uma. O lugar onde as réguas se cruzam é o ponto de fuga. Ele pode estar fora do quadro: para uma das paredes na foto do pátio nesta página, ele fica a cerca de três larguras do quadro à esquerda."
+		},
+		{
+			"q": "Por que os trilhos do trem parecem se encontrar ao longe?",
+			"a": "Os trilhos mantêm sempre a mesma distância entre si, e essa distância parece menor quanto mais longe está. Por isso, na foto, as duas linhas se aproximam cada vez mais, até que parecem se tocar. O mesmo acontece com as paredes de um corredor ou as bordas de uma estrada."
+		},
+		{
+			"q": "Como levar o ponto de fuga para outra parte do quadro?",
+			"a": "Vire a câmera. Se você vira para a direita, o ponto vai para a esquerda, e se vira para a esquerda, ele vai para a direita. Andar sem virar a câmera deixa o ponto no mesmo lugar do quadro e muda o tamanho das coisas próximas. Um corte também pode mudar o ponto de lugar, mas tira uma parte da foto."
+		},
+		{
+			"q": "O ponto de fuga atrai o olhar?",
+			"a": "Segundo [um estudo com 115 fotos](https://arxiv.org/abs/1505.03578), sim: o olhar das pessoas foi atraído para a área em volta do ponto. Em um dos exemplos, um texto na foto atraiu mais os olhos. Um segundo artigo com resultado parecido foi retirado por um dos autores, e o primeiro não diz quantas pessoas participaram, então as evidências são poucas."
+		},
+		{
+			"q": "Por que um braço esticado para a câmera parece curto?",
+			"a": "Uma coisa que aponta para a câmera parece mais curta do que a mesma coisa vista de lado. Isso se chama escorço. Quanto mais o braço aponta direto para você, menos do comprimento dele você vê, e só pela foto é difícil avaliar o comprimento real."
+		}
+	]
+}

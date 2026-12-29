@@ -1,0 +1,21 @@
+{
+	"_source": "47e660e1ff93",
+	"items": [
+		{
+			"q": "Was ist der Unterschied zwischen 3:2 und 4:3?",
+			"a": "Ein Foto im Format 3:2 ist länger: Seine lange Seite ist anderthalbmal so lang wie die kurze, bei 4:3 ist sie um ein Drittel länger als die kurze. 3:2 ist das Format des Kleinbildfilms mit 35 mm und vieler Kamerasensoren. 4:3 ist das Format des frühen Fernsehens und vieler Kompaktkameras. Schneidet man ein Foto von 3:2 auf 4:3 zu, bleiben 89 Prozent davon übrig."
+		},
+		{
+			"q": "Welches Seitenverhältnis haben Fotoabzüge?",
+			"a": "Das hängt von der Größe des Abzugs ab. Unter den üblichen Größen in Zoll hat ein Abzug von 4 mal 6 (etwa 10 mal 15 cm) das Format 3:2, einer von 5 mal 7 (etwa 13 mal 18 cm) hat 7:5, und einer von 8 mal 10 (etwa 20 mal 25 cm) hat 5:4. Ein Foto in einem anderen Format wird dort beschnitten oder bekommt leere Streifen."
+		},
+		{
+			"q": "Ist es dasselbe, ob ich die Kamera drehe oder später ein Hochformat zuschneide?",
+			"a": "Nein, beim Drehen der Kamera wird der ganze Sensor genutzt (der Teil, der das Bild aufnimmt), und es gehen keine Pixel verloren. Schneidet man ein Hochformat 4:5 aus einem Querformat 3:2, bleibt nur etwa die Hälfte davon übrig. Ein hochkant aufgenommenes Foto zeigt außerdem mehr oben und unten."
+		},
+		{
+			"q": "Warum schneidet eine Website einen Teil meines Fotos ab?",
+			"a": "Orte, an denen Fotos gezeigt werden, haben oft ein eigenes Format, und ein Foto in einem anderen Format wird dort beschnitten oder bekommt leere Streifen. Wenn Sie das Foto vor dem Hochladen auf dieses Format [zuschneiden](handbook:cropping), wählen Sie selbst, welcher Teil wegfällt."
+		}
+	]
+}

@@ -1,5 +1,5 @@
 {
-	"_source": "c0ae904b3891",
+	"_source": "fa6143cc6e21",
 	"title": "Formato dell’inquadratura",
 	"summary": "Una foto può essere larga, alta o quadrata. Cambiare il formato taglia via qualcosa o richiede un’altra inquadratura, e sposta le linee della griglia.",
 	"figures.shapes.steps.0.label": "3:2, come scattata",
@@ -21,6 +21,8 @@
 	"figures.shapes.steps.5.alt": "Lo stesso porto con un lungo riquadro 65:24 segnato per tutta la larghezza. Le nuvole più alte e i teli delle barche più vicine sono scuriti.",
 	"figures.shapes.steps.5.note": "Una panoramica conserva il 55 per cento. La fotocamera a pellicola Hasselblad XPan usava questo formato.",
 	"figures.shapes.caption": "La parte scurita è quella che un ritaglio di quel formato lascerebbe fuori. Ogni riquadro si potrebbe anche spostare, e allora resterebbe qualcos’altro.",
+	"figures.silent-film.alt": "Una vecchia scena di film in bianco e nero, in un ufficio. Un uomo siede su uno sgabello davanti a un tavolo e ci dà le spalle. Al bordo sinistro un uomo con il cappello gli punta contro una rivoltella. Una linea va dall’angolo in basso a sinistra a quello in alto a destra.",
+	"figures.silent-film.caption": "Una scena di «La grande rapina al treno», un film muto del 1903. L’immagine è quasi esattamente in formato 4:3, e la linea tratteggiata mostra come sale la sua diagonale.",
 	"figures.turned.items.0.label": "Inquadratura orizzontale",
 	"figures.turned.items.0.note": "L’ala laterale si vede fino alla torre alla sua estremità. La guglia più alta arriva quasi al bordo superiore.",
 	"figures.turned.items.1.label": "Inquadratura verticale",

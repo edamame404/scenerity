@@ -295,6 +295,49 @@ export function tighter(c: Crop, k: number): Crop {
 	const [x0, y0, x1, y1] = c.rect, px = clip(c.pin[0], x0, x1), py = clip(c.pin[1], y0, y1), rect: Box = [px - (px - x0) * k, py - (py - y0) * k, px + (x1 - px) * k, py + (y1 - py) * k];
 	return { ...c, rect, kept: area(rect) };
 }
+/** For a camera that is still moving: every place of a method, as a frame of the full size of the shape. A crop has to stay inside the photo, while a camera can turn,
+ *  so a frame here may reach past the edge of the picture. It lies as close to the middle of the picture as the place allows, and it is larger than the picture only where the objects would not fit into it otherwise. */
+export function framesOf(method: Method, W: number, H: number, ratio: number, t: Target): Crop[] | NoCrop {
+	const far = (v: number) => (v + 1) / 3, near = (v: number) => v * 3 - 1, wide = (b: Box) => b.map(far) as Box;       // the picture as the middle ninth of a larger one, so no place is lost to its edges
+	const p = placesOf(method, W * 3, H * 3, ratio, { ...t, x: far(t.x), y: far(t.y), parts: t.parts.map((q) => ({ ...q, x: far(q.x), y: far(q.y), box: wide(q.box) })), out: [] });
+	return typeof p === 'string' ? p : p.map((c) => aimed({ ...c, rect: c.rect.map(near) as Box, pin: [near(c.pin[0]), near(c.pin[1])] }, W, H, ratio || W / H, t));
+}
+function aimed(c: Crop, W: number, H: number, r: number, t: Target): Crop {
+	const w = Math.min(W, H * r), h = w / r, hits = hitsOf(c.spot), part = (tag: string) => t.parts.find((p) => p.tag === tag)!, frame = (s: number, x: number, y: number): Crop => { const rect: Box = [0.5 + (x - s * w / 2) / W, 0.5 + (y - s * h / 2) / H, 0.5 + (x + s * w / 2) / W, 0.5 + (y + s * h / 2) / H]; return { ...c, rect, kept: area(rect) }; };
+	if (c.method === 'even') return frame(1, 0, 0);
+	if (c.method === 'fill') return c;
+	// Where each object stands in the frame. A crossing settles both directions, a line only one. The middle of the frame is looked for, in pixels from the middle of the picture,
+	// and `rest` + `size` * s is what the condition leaves for it when the frame is `s` times the full size.
+	interface Row { x: number; y: number; rest: number; size: number }
+	const base: Row[] = []; let fixed: number | null = null;
+	const row = (px: number, py: number, a: number, b: number, v: number) => {
+		let q: Row = { x: a / w, y: b / h, rest: a * (px - 0.5) * W / w + b * (py - 0.5) * H / h, size: (a + b) / 2 - v };
+		const L = Math.hypot(q.x, q.y); q = { x: q.x / L, y: q.y / L, rest: q.rest / L, size: q.size / L };
+		for (const e of base) { const k = q.x * e.x + q.y * e.y; q = { x: q.x - k * e.x, y: q.y - k * e.y, rest: q.rest - k * e.rest, size: q.size - k * e.size }; }
+		const l = Math.hypot(q.x, q.y); if (l > 1e-6) base.push({ x: q.x / l, y: q.y / l, rest: q.rest / l, size: q.size / l });
+		else if (fixed === null && Math.abs(q.size) > 1e-6 * w) { const s = -q.rest / q.size; if (s > 0) fixed = s; }       // two conditions of the same direction: the distance between the objects settles the size
+	};
+	const [x0, y0, x1, y1] = c.rect, list = hits.length ? hits.map((q) => ({ x: part(q.tag).x, y: part(q.tag).y, id: q.spot })) : [{ x: c.pin[0], y: c.pin[1], id: c.spot as SpotId }];
+	const seats = list.map((q) => ({ ...q, u: (q.x - x0) / (x1 - x0), v: (q.y - y0) / (y1 - y0), both: (crossed(q.id) && c.method !== 'diagonal') || q.id === 'curve' }));
+	/** The line of a set on which each object stands. Dynamic symmetry has two mirrored sets, and all objects stand on the lines of the same one. */
+	const lines = rules(c.method, r).map((set) => { let off = 0; const on = seats.map((q) => { if (q.both) return null; const d = set.filter((l) => l.id === q.id).map((l) => ({ l, d: Math.abs(l.a * q.u + l.b * q.v - l.c) / Math.hypot(l.a, l.b) })).sort((a, b) => a.d - b.d)[0]; off += d?.d ?? 9; return d?.l ?? null; }); return { on, off }; }).sort((a, b) => a.off - b.off)[0]?.on ?? [];
+	seats.forEach((q, i) => { const l = lines[i]; if (q.both) { row(q.x, q.y, 1, 0, q.u); row(q.x, q.y, 0, 1, q.v); } else if (l) row(q.x, q.y, l.a, l.b, l.c); });
+	/** The frame of one size, slid along what is still free until it holds `need`. Null when it cannot. */
+	const slid = (s: number, need: Box | null): Crop | null => {
+		let x = 0, y = 0; for (const e of base) { const k = e.rest + e.size * s; x += k * e.x; y += k * e.y; } if (!need) return frame(s, x, y);
+		const dir = base.length === 1 ? [-base[0].y, base[0].x] : [0, 0], n = [(need[0] - 0.5) * W, (need[1] - 0.5) * H, (need[2] - 0.5) * W, (need[3] - 0.5) * H], half = [s * w / 2, s * h / 2], at = [x, y]; let lo = -Infinity, hi = Infinity;
+		for (const i of [0, 1]) {
+			const from = n[i + 2] - half[i] - at[i], to = n[i] + half[i] - at[i], d = dir[i]; if (from > to + 1e-6) return null;
+			if (Math.abs(d) < 1e-9) { if (from > 1e-6 || to < -1e-6) return null; } else { lo = Math.max(lo, Math.min(from / d, to / d)); hi = Math.min(hi, Math.max(from / d, to / d)); }
+		}
+		if (lo > hi + 1e-6) return null; const k = base.length === 1 ? clip(0, lo, hi) : 0; return frame(s, x + k * dir[0], y + k * dir[1]);
+	};
+	const all = around(t.parts.map((p) => needOf(p.box))), own = hits.length ? around(hits.map((x) => needOf(part(x.tag).box))) : all;
+	const sits = (f: Crop | null) => (f && hits.every((x) => onLines(f, t, W, H).includes(x.tag)) ? f : null);       // objects that share a line only nearly need a large enough frame to count as standing on it
+	if (fixed !== null) return sits(slid(fixed, all)) ?? sits(slid(fixed, own)) ?? c;
+	for (const [need, most] of [[all, 1.5], [own, 3]] as const) for (let s = 1; s <= most; s += 0.02) { const f = sits(slid(s, need)); if (f) return f; }
+	return hits.length ? c : slid(1, null)!;
+}
 /** The tags of the objects that stand on the lines of this crop, as it is now. */
 export function onLines(c: Crop, t: Target, W: number, H: number): string[] {
 	if (!t.each || c.method === 'even' || c.method === 'fill') return [];

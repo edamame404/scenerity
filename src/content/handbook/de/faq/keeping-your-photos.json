@@ -1,0 +1,25 @@
+{
+	"_source": "8a4fc429b123",
+	"items": [
+		{
+			"q": "Ist iCloud ein Backup für meine Fotos?",
+			"a": "Nur zum Teil, denn iCloud-Fotos bewahrt online eine Kopie auf und wiederholt auch jedes Löschen. Ein auf einem Gerät gelöschtes Foto verschwindet von allen Geräten und aus iCloud. [Apple selbst](https://support.apple.com/en-us/108782) rät zu Sicherungskopien der Mediathek. Eine Kopie auf einer eigenen Festplatte bleibt unberührt, wenn Sie ein Foto auf dem Handy löschen."
+		},
+		{
+			"q": "Wie bekomme ich ein versehentlich gelöschtes Foto zurück?",
+			"a": "Wenn Sie iCloud-Fotos verwenden, öffnen Sie in der App „Fotos“ den Ordner „Zuletzt gelöscht“, dort bleibt ein Foto 30 Tage lang. Danach löscht Apple es endgültig. Haben Sie eine zweite Kopie auf einer Festplatte oder an einem anderen Ort, kopieren Sie es von dort zurück. Andere Dienste haben eigene Regeln, die hier nicht geprüft wurden."
+		},
+		{
+			"q": "Reicht eine externe Festplatte für meine Fotos?",
+			"a": "Die 3-2-1-Regel verlangt mehr als eine Festplatte: drei Kopien auf zwei Arten von Speicher, eine davon außerhalb Ihrer Wohnung. Der Grund ist, dass an verschiedenen Orten verschiedene Dinge schiefgehen. Eine Festplatte kann kaputtgehen, und eine Onlinekopie hängt vom Unternehmen und von Ihrem Passwort ab. Öffnen Sie ab und zu ein paar Fotos aus jeder Kopie, dann sehen Sie, ob sie noch funktioniert."
+		},
+		{
+			"q": "Wie benenne ich Fotoordner, damit ich später alles wiederfinde?",
+			"a": "Schreiben Sie erst das Jahr und dann den Anlass in Worten, zum Beispiel „2025 Rom Möwen“. Nach Namen sortiert, stehen solche Ordner in der Reihenfolge der Jahre. Auch die Namen der Menschen müssen Sie aufschreiben, denn die Datei speichert das Datum und nicht, wer auf dem Bild ist. In einer Studie von 2010 fanden 18 Eltern das Foto bei 28 von 71 Suchen nicht."
+		},
+		{
+			"q": "Warum riechen meine alten Negative nach Essig?",
+			"a": "Der Geruch bedeutet, dass sich das Trägermaterial zersetzt, der durchsichtige Kunststoff, der das Bild trägt. Wärme und Feuchtigkeit lassen Film schneller altern. Bewahren Sie solche Negative getrennt von den übrigen auf, kühl und trocken. Film aus der Zeit von etwa 1890 bis 1950 kann aus einem anderen Material sein, Nitrat, das sehr leicht brennt. Fragen Sie dazu also ein Archiv oder eine Fachperson für Restaurierung."
+		}
+	]
+}

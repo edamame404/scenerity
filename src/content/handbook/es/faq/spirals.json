@@ -1,0 +1,21 @@
+{
+	"_source": "1d0f8bb8819d",
+	"items": [
+		{
+			"q": "¿Cómo distingo en una foto una espiral uniforme de una creciente?",
+			"a": "Mira los huecos entre las vueltas a lo largo de una misma recta desde el centro. En una espiral uniforme (de Arquímedes), como una alfombra enrollada, los huecos son siempre iguales. En una creciente (logarítmica), cada vuelta es más ancha que la anterior, siempre en la misma proporción. Para comprobarlo necesitas más de dos vueltas completas en el encuadre."
+		},
+		{
+			"q": "¿Una escalera de caracol es de verdad una espiral?",
+			"a": "En sentido exacto no: es una hélice, la curva de un muelle, porque sube a la vez que gira. En matemáticas una espiral es plana, y [una escalera construida así](https://en.wikipedia.org/wiki/Spiral_stairs) no serviría para subir. En una foto hecha justo a lo largo del eje, la escalera sí se aplana y se convierte en una espiral de verdad, porque las vueltas más lejanas se ven más pequeñas."
+		},
+		{
+			"q": "¿Cómo fotografío una escalera de caracol para que se vea la espiral?",
+			"a": "La espiral se ve cuando la cámara mira justo a lo largo del eje de la escalera, desde el suelo hacia arriba o desde lo alto hacia abajo. Un paso hacia un lado deja la curva asimétrica y puede ocultar una parte. Para conseguir esta vista a menudo hay que tumbarse en el suelo o asomarse por encima de una barandilla."
+		},
+		{
+			"q": "¿Qué espirales le parecen más bonitas a la gente?",
+			"a": "Los gustos varían, y ningún tipo quedó por delante. Cuando [118 personas puntuaron espirales dibujadas](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 33 preferían las uniformes, 45 preferían las áureas y otras que crecen deprisa, y 40 distinguían menos entre unas y otras. Eran simples líneas sobre fondo blanco. No se ha encontrado ningún estudio sobre fotos de espirales reales."
+		}
+	]
+}

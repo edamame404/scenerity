@@ -1,5 +1,5 @@
 {
-	"_source": "d7d9b7323a3f",
+	"_source": "da81f5d2334a",
 	"title": "黑白",
 	"summary": "没有了颜色，就只剩下亮和暗。两种颜色可能变成同一种灰，而滤镜会改变哪一种更亮。",
 	"figures.rings.steps.0.label": "网站原样",
@@ -28,5 +28,7 @@
 	"figures.tint.items.1.alt": "同样的楼梯和墙，整张照片罩着一层浅棕色。",
 	"figures.tint.items.1.note": "所有地方都罩上同一种偏棕的颜色。",
 	"figures.tint.edit": "给整张照片加了暖色调。",
-	"figures.tint.caption": "两张照片里光和影的形状相同，只有色调不一样。"
+	"figures.tint.caption": "两张照片里光和影的形状相同，只有色调不一样。",
+	"figures.acropolis.alt": "一张棕色调的老照片。低矮的土坡上，小树之间立着一座希腊神庙，有成排的柱子。后面是一座岩石山丘，山顶有遗迹。",
+	"figures.acropolis.caption": "一张印在纸上的老照片。从深色的树到明亮的天空，所有影调都是同一种棕色的深浅变化。博物馆称它为棕色调的碳素印相照片，并说明这样的画面由含有颜料的明胶构成。"
 }

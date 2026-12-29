@@ -1,0 +1,21 @@
+{
+	"_source": "824b6c5136ce",
+	"items": [
+		{
+			"q": "Preciso de um fotômetro para fotografar com filme?",
+			"a": "Não, à luz do dia a tabela de luz da ficha técnica do filme pode fazer o papel dele. Ela se guia pelas sombras: para sol com sombras bem definidas, a Kodak dá 1/500 de segundo em f/11 para o Portra 400. Para ambientes internos, noites e luz de palco, a tabela não tem nenhuma linha, e ali um fotômetro ou uma câmera digital ajustada para o mesmo ISO lhe dá um ponto de partida."
+		},
+		{
+			"q": "Posso usar uma câmera digital como fotômetro para o filme?",
+			"a": "Sim, como ponto de partida. Ajuste a câmera digital para o ISO do seu filme, fotografe a cena e copie o tempo e a abertura para a câmera de filme. A tela digital mostra como um sensor lida com as partes claras, e o filme lida com elas de outro jeito. Para ver até que ponto as duas coincidem, fotografe uma vista como foi medida, com um ponto a menos e com um ponto a mais, e compare o filme revelado."
+		},
+		{
+			"q": "O que acontece se o filme receber luz demais ou de menos?",
+			"a": "No filme negativo, a falta de luz custa detalhes nas sombras. Luz a mais prejudica menos: para o Gold 200, a Kodak dá uma faixa de dois pontos a menos até três pontos a mais. Um slide fica ralo e pálido com luz demais, e a ficha da Kodak para o filme slide Ektachrome E100 não dá nenhuma faixa desse tipo."
+		},
+		{
+			"q": "Dá para confiar no fotômetro de uma câmera antiga?",
+			"a": "Você pode conferi-lo com uma câmera digital: aponte as duas para a mesma parede iluminada por igual, com o mesmo ISO e a mesma abertura, e compare os tempos. A [bateria](handbook:old-camera-batteries) importa, porque um tipo diferente pode alterar o que o fotômetro mostra. Um fotômetro antigo também tem um limite inferior. No fim do anoitecer, o ponteiro da Olympus OM-1 ainda pode se mexer, embora o fotômetro já não funcione."
+		}
+	]
+}

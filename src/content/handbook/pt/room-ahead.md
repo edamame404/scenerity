@@ -44,7 +44,13 @@ Em [dois testes posteriores](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/),
 
 Quando [as próprias pessoas posicionaram as figuras](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), as que olhavam para o lado foram postas de modo a olhar para dentro da imagem. As que olhavam direto para quem vê não ganharam nenhum lugar em especial. [Com um rosto de perfil](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf), o espaço na frente e o espaço atrás mantiveram mais ou menos a mesma proporção em quadros de larguras diferentes. Desses dois estudos, só os resumos foram lidos.
 
-Em [357 imagens antigas](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) de um único animal, havia em média mais espaço na frente do que atrás, de forma mais clara nos animais virados para a esquerda. O mesmo era comum em [1.831 retratos pintados de perfil](https://doi.org/10.1111/cogs.12866) (só o resumo foi lido). Nenhum dos dois estudos testa o que agrada a quem olha.
+Em [357 imagens antigas](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) de um único animal, havia em média mais espaço na frente do que atrás, de forma mais clara nos animais virados para a esquerda.
+
+[[dog]]
+
+O mesmo era comum em [1.831 retratos pintados de perfil](https://doi.org/10.1111/cogs.12866) (só o resumo foi lido). Nenhum dos dois estudos testa o que agrada a quem olha.
+
+[[portrait]]
 
 ## Para experimentar
 

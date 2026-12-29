@@ -1,0 +1,21 @@
+{
+	"_source": "68b6bddaf1a6",
+	"items": [
+		{
+			"q": "¿Por qué se pone negro el visor al hacer una foto?",
+			"a": "En una cámara con espejo (réflex, SLR), el espejo que envía la vista a tu ojo se aparta para el disparo. La luz llega entonces a la película o al sensor, y la vista se oscurece un momento. Una compacta con una ventanita aparte no se oscurece, porque su ventanita no tiene nada que ver con el objetivo."
+		},
+		{
+			"q": "¿Por qué mi foto no coincide con lo que vi en el visor?",
+			"a": "Muchos visores muestran un poco menos de lo que registra la cámara, o ven la escena desde un sitio algo distinto. La ventanita de la Canon Prima Mini II abarca el 84 % de la imagen, y el visor de la Olympus OM-1, el 97 %. Además, una ventanita aparte está al lado del objetivo, así que las cosas cercanas se desplazan en el encuadre (paralaje). De lejos apenas importa."
+		},
+		{
+			"q": "¿Qué diferencia hay entre un visor óptico y uno electrónico?",
+			"a": "El óptico muestra la propia escena a través del vidrio, y el electrónico muestra una pantalla pequeña. El óptico no necesita energía y se sigue viendo bien al sol. El electrónico puede mostrar la claridad y el color tal como los dejarán los ajustes. Gasta batería, puede ir un poco por detrás de la escena y puede perder detalle con una luz de mucho contraste."
+		},
+		{
+			"q": "¿Qué es una cámara telemétrica?",
+			"a": "Es una cámara con una ventanita aparte que te ayuda a ajustar la distancia. En el centro de la vista hay una pequeña imagen doble, que se une cuando la distancia es correcta. Muchas de estas cámaras muestran además unas líneas brillantes que marcan el encuadre y un poco de la escena que queda fuera. Algunas mueven las líneas al enfocar, para corregir el desplazamiento entre la ventanita y el objetivo."
+		}
+	]
+}

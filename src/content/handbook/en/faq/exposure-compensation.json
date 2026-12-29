@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "How much exposure compensation do I need for snow?",
+			"a": "No single number fits, because cameras that weigh the whole scene correct part of it by themselves. Snow calls for plus: a simple light meter expects a middle tone, so it makes a mostly white scene too dark. You can take the same view at 0, plus 1 and plus 2 and compare them to see which one looks like the snow in front of you. Too much plus turns bright areas pure white, and darkening the photo later does not bring their detail back."
+		},
+		{
+			"q": "Does exposure compensation work in manual mode?",
+			"a": "In manual mode with a fixed ISO it changes nothing: you have already set the time and the opening yourself, so the camera has nothing left to move. With automatic ISO it can work, because the ISO is still free to change. The manual of the Canon EOS R6 Mark II describes it this way."
+		},
+		{
+			"q": "Is exposure compensation the same as changing the ISO?",
+			"a": "No, compensation is an instruction to make the photo lighter or darker, and another setting carries it out. That can be the time, the opening of the lens or the ISO, depending on the mode and the camera. In aperture first with a fixed ISO, for example, plus 1 makes the time twice as long."
+		},
+		{
+			"q": "Does exposure compensation go back to zero by itself?",
+			"a": "On many cameras it stays until you set it back. The Canon EOS R6 Mark II keeps the value even after it is switched off, so yesterday's plus can make today's photos too light. On an iPhone the level set with the exposure slider lasts until the next time you open Camera, unless you turn on Exposure Adjustment under Preserve Settings."
+		},
+		{
+			"q": "How do I make a photo lighter on an iPhone before I take it?",
+			"a": "Tap the screen where you want to focus, then drag up or down beside the focus frame, where the small sun is, until the picture is as light as you want. On the iPhone 18 Pro models and the iPhone Duo, brightness has its own Exposure control, apart from focus. To keep this for the next photos, touch and hold the spot until AE/AF Lock appears. Tap the screen again to unlock it."
+		}
+	]
+}

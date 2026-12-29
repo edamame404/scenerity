@@ -1,0 +1,25 @@
+{
+	"_source": "d1bc70a1b727",
+	"items": [
+		{
+			"q": "¿Cuánto se corta de una foto al enderezarla?",
+			"a": "Cuanto mayor es el ángulo, más se corta, porque una foto girada ya no encaja en su encuadre anterior. Si el formato se mantiene, un giro de 5 grados deja alrededor del 79 % de una foto 3:2 y alrededor del 85 % de una cuadrada. El lago de este artículo se giró 1,45 grados y conservó alrededor del 93 %."
+		},
+		{
+			"q": "¿Girar una foto le quita calidad?",
+			"a": "Depende del ángulo. Un giro de 90 grados exactos lleva los píxeles a otro sitio y no corta nada. Un giro de unos pocos grados corta las esquinas, y el programa calcula píxeles nuevos a partir de los vecinos (interpolación). El manual de GIMP dice que la calidad depende del método elegido."
+		},
+		{
+			"q": "¿Por qué mi foto sale tumbada?",
+			"a": "Probablemente se hizo con la cámara en vertical. Un giro de 90 grados pone la imagen derecha y no corta nada. Algunos programas, como darktable, leen la orientación en los [datos del archivo](handbook:photo-data) y giran la foto por su cuenta."
+		},
+		{
+			"q": "¿Puedo enderezar una foto sin perder las esquinas?",
+			"a": "Algunos editores pueden conservar toda la imagen y rellenar de negro las esquinas vacías. Lo habitual es que las esquinas se corten, porque un rectángulo girado ya no encaja en su encuadre anterior. Si crees que quizá quieras girar una foto más tarde, puedes dejar más espacio alrededor del motivo al hacerla."
+		},
+		{
+			"q": "¿Qué pasa si volteo una foto en horizontal?",
+			"a": "La izquierda y la derecha se cambian y no se corta nada: las letras se leen del revés, los relojes van al contrario y una calle tuerce hacia el otro lado. En un estudio, 75 personas valoraron imágenes de una en una, y no les influyó que estuvieran volteadas. Cuando 68 personas vieron las dos versiones una al lado de la otra, sus elecciones se inclinaron un poco hacia el sentido en el que leen. Para quienes leen de derecha a izquierda, esto era menos seguro."
+		}
+	]
+}

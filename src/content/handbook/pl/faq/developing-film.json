@@ -1,0 +1,25 @@
+{
+	"_source": "c99accfa88f7",
+	"items": [
+		{
+			"q": "Ile trwa wywołanie kliszy?",
+			"a": "W laboratorium wywołanie kolorowej rolki zajmuje jeden lub dwa dni robocze, a do tego dochodzi ewentualny czas przesyłki, podaje przewodnik nowojorskiego sklepu z 2026 roku. Dla czarno-białej podaje do pięciu dni. W domu czarno-biały przykład Ilforda wymaga 12 minut w wywoływaczu, co najmniej 3 minut utrwalania i od 5 do 10 minut płukania. Potem klisza musi jeszcze wyschnąć."
+		},
+		{
+			"q": "Czy można wywołać kliszę bez ciemni?",
+			"a": "Tak. Całkowitej ciemności wymaga tylko zakładanie, a do tego wystarczy worek, który nie przepuszcza światła. Gdy klisza jest nawinięta na spiralę, a koreks zamknięty, reszta odbywa się przy zwykłym świetle. Robienie odbitek z negatywów to osobna praca, opisana w artykule o [pierwszej odbitce w ciemni](handbook:first-darkroom-print)."
+		},
+		{
+			"q": "Czy w domu da się wywołać kolorową kliszę?",
+			"a": "Tak, ale zostawia ona mniej miejsca na błąd niż czarno-biała. Tabela procesu C-41 w Wikipedii podaje dla wywoływacza 3 minuty i 15 sekund w 37,8 °C, z odchyleniem do 0,15 °C w obie strony, więc trzeba mieć sposób na utrzymanie temperatury. Przy domowym zestawie trzymaj się jego własnej ulotki. Karta charakterystyki Kodaka dla wywoływacza C-41 ostrzega przed alergicznymi reakcjami skóry i wymaga dobrej wentylacji."
+		},
+		{
+			"q": "Czy laboratorium od kolorowych klisz wywoła czarno-białą?",
+			"a": "Niektóre klisze czarno-białe tak: na przykład Ilford XP2 Super wywołuje się w kolorowym procesie C-41. Większość pozostałych ma własny proces, więc przed wysłaniem rolki zapytaj, czy laboratorium go prowadzi. W cenniku nowojorskiego sklepu wywołanie czarno-białej kosztuje od 3 do 8 dolarów więcej niż kolorowej, bo robi się to ręcznie."
+		},
+		{
+			"q": "Czy wywoływanie klisz w domu jest tańsze?",
+			"a": "W przeliczeniu na rolkę tak: przewodnik nowojorskiego sklepu z 2026 roku podaje od 1 do 3 dolarów w domu i od 12 do 25 dolarów za kolorową rolkę ze skanami w laboratorium. Pierwszy sprzęt i chemikalia kosztują od 80 do 100 dolarów, więc przy tych cenach zwracają się po około 4 do 12 rolkach (nasze obliczenie). Nie wliczono skanera ani twojego czasu."
+		}
+	]
+}

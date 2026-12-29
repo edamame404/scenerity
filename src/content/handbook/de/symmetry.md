@@ -47,6 +47,8 @@ Auch der Geschmack ist verschieden. [In einem Test mit computergezeichneten Must
 
 [2026 bewerteten 1001 Menschen](https://doi.org/10.21203/rs.3.rs-11400599/v2) Fotos japanischer Blumengestecke (Ikebana). In Deutschland, dem Vereinigten Königreich und den Vereinigten Staaten wurden die Gestecke, die symmetrischer aussahen, auch als schöner bewertet. In Japan lag dieser Zusammenhang nahe null. Andere Forschende haben die Arbeit noch nicht geprüft (Preprint), und gelesen wurde nur die Zusammenfassung.
 
+[[ikebana]]
+
 ## Zum Ausprobieren
 
 - Suchen Sie eine Tür oder ein Fenster mit zwei gleichen Seiten. Fotografieren Sie von gegenüber der Mitte, dann einen Schritt weiter links. Vergleichen Sie die beiden Seiten.

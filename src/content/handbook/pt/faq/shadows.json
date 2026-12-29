@@ -1,0 +1,25 @@
+{
+	"_source": "c5b26267b132",
+	"items": [
+		{
+			"q": "Por que um objeto tem duas sombras?",
+			"a": "Porque duas luzes chegam até ele, e cada uma projeta a sua própria sombra. As duas sombras são pálidas, já que cada uma é iluminada pela outra lâmpada, e o lugar onde elas se sobrepõem é mais escuro. Apague uma das lâmpadas, e uma das sombras some com ela."
+		},
+		{
+			"q": "Por que as manchas de sol embaixo das árvores são redondas?",
+			"a": "Cada mancha é uma imagem do sol. Um vão pequeno entre as folhas funciona como o furo de uma [câmera pinhole](handbook:pinhole-camera), por isso a forma do vão em si quase não importa. Em uma superfície inclinada, a mancha vira uma oval, e durante um eclipse parcial ela vira uma meia-lua. Um vão maior, como o vidro de uma janela, conserva mais da própria forma em uma parede próxima."
+		},
+		{
+			"q": "Como evitar que minha própria sombra apareça na foto?",
+			"a": "Dê um passo para o lado, agache-se, fique dentro de outra sombra ou vá mais para trás e use uma lente mais longa. A sua sombra entra no quadro com mais facilidade quando o sol está baixo atrás de você e a lente é grande-angular. Alguns fotógrafos a deixam de propósito, como fez Lee Friedlander nos autorretratos dos anos 1960."
+		},
+		{
+			"q": "Como se chama a borda pálida em volta de uma sombra?",
+			"a": "Ela se chama penumbra. Dali ainda se vê uma parte da lâmpada ou do sol, por isso chega alguma luz. Quanto mais longe a coisa está da superfície, mais larga fica a borda, até que o meio escuro desaparece. À luz do sol, um raminho de 1 centímetro de espessura deixa só um borrão pálido a partir de pouco mais de 1 metro de distância."
+		},
+		{
+			"q": "Quando a minha sombra fica do meu tamanho?",
+			"a": "Quando o sol está a 45 graus, a meio caminho do alto do céu, e o chão é plano. Uma sombra mais curta quer dizer um sol mais alto, e uma mais comprida, um sol mais baixo. O comprimento sozinho não diz a hora, porque depende também da data e do lugar."
+		}
+	]
+}

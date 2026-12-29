@@ -1,0 +1,25 @@
+{
+	"_source": "b0515408f4e3",
+	"items": [
+		{
+			"q": "Warum sind auf meinen Filmfotos rote und orange Flecken?",
+			"a": "Wahrscheinlich ist vor dem Entwickeln Licht an den Film gekommen, zum Beispiel durch die Rückwand der Kamera. Ein solcher Lichteinfall verdirbt meist mehrere Aufnahmen und verschont den Rest des Films. Wo das meiste Licht hinfiel, ist das Bild weiß, und am Rand dieser Stelle kann es rot, orange oder blau sein. Die für diesen Artikel gelesenen Leitfäden erklären diese Farben nicht."
+		},
+		{
+			"q": "Hat die Kamera oder das Labor meinen Film verdorben?",
+			"a": "Einen ersten Hinweis geben die Zahlen am Rand des Films, denn sie erscheinen erst beim Entwickeln. Ist der Film durchsichtig und sind die Zahlen da, wurde er entwickelt, bekam aber in der Kamera kein Licht. Ist ein Farbfilm durchsichtig und hat keine Zahlen, wurde beim Entwickeln ein Bad ausgelassen."
+		},
+		{
+			"q": "Wie erkenne ich, ob der Film zu wenig Licht bekam oder zu wenig entwickelt wurde?",
+			"a": "Sehen Sie sich die Schatten an, das sind die blassesten Stellen eines Negativs. Ist dort fast nichts zu sehen, hat der Film in der Kamera wahrscheinlich zu wenig Licht bekommen. Sind Einzelheiten da und ist das ganze Negativ blass und flau, wurde wahrscheinlich zu kurz oder zu kühl entwickelt."
+		},
+		{
+			"q": "Warum sieht mein Negativ milchig aus?",
+			"a": "Wahrscheinlich wurde es zu kurz fixiert, und das lässt sich oft beheben. Zwei Leitfäden des Mikroskopherstellers Evident raten, den Film in frischer Lösung noch einmal zu fixieren. Die Sicherheitshinweise aus [Film entwickeln](handbook:developing-film) gelten auch hier. Auch Hitze und die Röntgengeräte am Flughafen können einen Film trüben, und dieser Schaden bleibt."
+		},
+		{
+			"q": "Warum ist auf mehreren meiner Fotos dieselbe dünne Linie?",
+			"a": "Wahrscheinlich lag etwas Kleines in der Kamera, direkt vor dem Film, oder im Scanner. Das Motiv wechselt von Aufnahme zu Aufnahme, die Linie bleibt an derselben Stelle. Sehen Sie sich das Negativ selbst an: Fehlt die Linie dort, ist sie beim Scannen entstanden."
+		}
+	]
+}

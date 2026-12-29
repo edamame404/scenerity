@@ -1,5 +1,5 @@
 {
-	"_source": "98ae56e1f761",
+	"_source": "e367eed4f347",
 	"title": "Paesaggio e tempo atmosferico",
 	"summary": "Una montagna resta dov’è. Tu scegli il punto in cui ti metti, l’ora e il tempo che fa. Come prepararsi a nebbia, pioggia e neve, e quando andarsene.",
 	"figures.massif.items.0.label": "Nuvole sparse",
@@ -9,5 +9,7 @@
 	"figures.massif.items.1.alt": "Lo stesso massiccio sotto un cielo quasi pieno di nuvole grigie. Si vede una parte maggiore della cresta. Un ampio prato con piccoli fiori bianchi riempie il primo piano.",
 	"figures.massif.items.1.note": "Nuvole grigie riempiono quasi tutto il cielo, e si vede una parte maggiore della cresta.",
 	"figures.massif.caption": "Un massiccio, due cieli e due punti di ripresa. Nella prima foto davanti ci sono alberi, nella seconda un prato aperto.",
-	"figures.peak.caption": "Le nuvole toccano la roccia in alto a sinistra e lì ne nascondono il bordo. Il bordo destro si staglia netto, e i rami verdi davanti conservano il loro colore."
+	"figures.peak.caption": "Le nuvole toccano la roccia in alto a sinistra e lì ne nascondono il bordo. Il bordo destro si staglia netto, e i rami verdi davanti conservano il loro colore.",
+	"figures.clouds.alt": "Due strisce larghe, una sopra l’altra, mostrano la stessa valle alpina tra montagne scure e boscose, con un pendio erboso a destra. In quella in alto ci sono nuvole bianche nel cielo, in quella in basso il cielo è tutto azzurro.",
+	"figures.clouds.caption": "Una veduta di questo studio, come è stata fotografata (1A) e dopo che i ricercatori avevano tolto le nuvole (1B). In questa coppia la versione con le nuvole ha ricevuto un voto più alto."
 }

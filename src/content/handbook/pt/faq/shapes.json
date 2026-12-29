@@ -1,0 +1,25 @@
+{
+	"_source": "4907667a2e21",
+	"items": [
+		{
+			"q": "Por que um prato redondo aparece oval na minha foto?",
+			"a": "Um círculo só conserva a forma quando a câmera olha para ele bem de frente ou bem de cima. De qualquer outro ângulo ele vira uma oval, e quanto mais baixa a câmera, mais achatada a oval. O artigo mostra um mesmo prato duas vezes: de cima, a altura dele é quase igual à largura, e de um ângulo inclinado é só cerca de três quintos dela."
+		},
+		{
+			"q": "Por que uma bola parece esticada na borda da foto?",
+			"a": "Uma lente grande-angular, que abrange uma parte grande da cena, pode esticar uma bola até virar uma oval perto da borda do quadro. Perto do meio, a bola mantém o contorno redondo, seja qual for o lado de onde você a fotografa. Se você levar a bola para o meio e fotografar de novo, pode comparar os dois contornos."
+		},
+		{
+			"q": "Por que uma caixa parece plana na minha foto?",
+			"a": "Vista bem de frente, uma caixa pode mostrar uma face só, e a profundidade dela fica escondida. Um passo para o lado ou uma câmera mais alta mostra duas ou três faces. O preço é a forma exata: a frente deixa de ser um retângulo com quatro ângulos retos."
+		},
+		{
+			"q": "Como manter uma janela ou um quadro de parede retangular na foto?",
+			"a": "Fique bem de frente, com a câmera na altura do meio da janela ou do quadro. Os quatro cantos continuam então com 90 graus. Se não der para chegar a esse lugar, a edição pode endireitar o retângulo inclinado, o que estica uma parte da foto e corta as bordas. Para prédios altos, há um artigo próprio sobre [verticais convergentes](handbook:converging-verticals)."
+		},
+		{
+			"q": "As pessoas gostam mais de formas redondas do que de angulosas?",
+			"a": "Em média sim, moderadamente, segundo [uma revisão de 61 estudos](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/). Isso foi claro para objetos e para desenhos sem significado. Para salas e prédios não houve diferença, nem entre especialistas em arquitetura, design e artes. Não foi encontrado nenhum estudo sobre o que um assunto redondo faz com uma foto inteira."
+		}
+	]
+}

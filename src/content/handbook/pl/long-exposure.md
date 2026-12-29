@@ -16,6 +16,8 @@ W wielu aparatach można ustawić czas naświetlania do około 30 sekund. Do dł
 
 **Gwiazdy.** Ziemia obraca się o około jedną czwartą stopnia na minutę, więc gwiazdy powoli zamieniają się w krótkie kreski. Po 15 minutach lub więcej stają się łukami. Wielu fotografów zamiast jednego bardzo długiego zdjęcia łączy serię krótszych.
 
+[[star-trails]]
+
 ## Jak zachować gwiazdy jako punkty
 
 W **regule 500** dzieli się 500 przez ogniskową (w przeliczeniu na pełną klatkę). Dla obiektywu 24 mm daje to około 21 sekund. **Reguła NPF** uwzględnia też przysłonę i wielkość pikseli. Dla pewnego aparatu pełnoklatkowego o rozdzielczości 24 megapikseli, z tym samym obiektywem przy f/2,8, daje około 12 sekund.
@@ -30,7 +32,9 @@ W artykule, z którego pochodzi ten przykład, napisano, że na bardzo dużej od
 
 ## Rysowanie lampką
 
-W ciemnym miejscu otwarta migawka zbiera wszystko, co robi mała lampka (malowanie światłem, light painting). Poruszająca się lampka skierowana w aparat zostawia linię. Skierowana na rzecz oświetla tylko te części, po których przejdzie. W 1949 roku Gjon Mili sfotografował w ten sposób Pabla Picassa, który w ciemnym pokoju rysował w powietrzu małą żarówką elektryczną.
+W ciemnym miejscu otwarta migawka zbiera wszystko, co robi mała lampka (malowanie światłem, light painting). Poruszająca się lampka skierowana w aparat zostawia linię. Skierowana na rzecz oświetla tylko te części, po których przejdzie. W 1949 roku [Gjon Mili](https://artsandculture.google.com/story/when-picasso-put-down-his-brushes-and-painted-with-light-instead/PgXRm8J028B8KQ?hl=en) sfotografował w ten sposób Pabla Picassa, który w ciemnym pokoju rysował w powietrzu małą żarówką elektryczną.
+
+[[light-drawing]]
 
 Na pierwszą próbę Nikon proponuje 30 sekund, f/8 i ISO 400, a Canon od 10 do 30 sekund przy około f/11 i ISO od 100 do 200. Najpierw ustaw ostrość na oświetlony motyw, a potem wyłącz autofokus, żeby obiektyw nie zmienił ustawienia. Bardzo mocna lampa skierowana w obiektyw może wywołać flarę.
 

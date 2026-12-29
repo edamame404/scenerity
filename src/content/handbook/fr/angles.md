@@ -51,7 +51,11 @@ On rencontre souvent deux autres angles. Les coins d’un triangle dont les côt
 
 On évalue bien un angle quand une ligne est presque horizontale ou presque verticale, et [moins bien quand elle est oblique](https://doi.org/10.1037/h0033117). À 45 degrés, les erreurs étaient deux à quatre fois plus grandes. Un carré et le [même carré posé sur un coin](https://archive.org/details/analysisofsensat00machuoft/page/106/mode/1up) ont des angles égaux, et pourtant on y voit deux figures différentes.
 
+[[squares]]
+
 Dans une étude portant sur [huit tableaux de Mondrian](https://doi.org/10.1068/p2352), les gens les aimaient davantage quand les lignes intérieures étaient parallèles aux bords du cadre. Seul le résumé (abstract) a été lu pour cette page.
+
+[[mondrian]]
 
 On n’a trouvé aucune étude qui montre un effet quand quelque chose est aligné sur la diagonale d’une photo.
 

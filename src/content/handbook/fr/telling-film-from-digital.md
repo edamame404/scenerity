@@ -14,7 +14,7 @@ Trois choses rendent la question difficile :
 
 Nous n’avons trouvé dans une revue scientifique aucune étude qui demande à des personnes de dire quelle photo est argentique. Notre recherche a été courte.
 
-Ce qui s’en approche le plus est un quiz du site EMULSIVE, consacré à l’argentique. Son auteur a pris 12 vues deux fois, une fois sur Kodak Tri-X 400 et une fois en numérique, et a donné aux photos numériques l’aspect de cette pellicule avec un logiciel. 114 personnes ont désigné la photo argentique dans chaque paire. En moyenne, elles ont eu 6,24 bonnes réponses sur 12, alors que le hasard en donne 6. Les dix personnes qui ne faisaient pas de photo ont obtenu 4,2.
+Ce qui s’en approche le plus est un quiz du site [EMULSIVE](https://emulsive.org/articles/experiments/is-there-really-a-difference-between-real-and-simulated-film-photographs), consacré à l’argentique. Son auteur a pris 12 vues deux fois, une fois sur Kodak Tri-X 400 et une fois en numérique, et a donné aux photos numériques l’aspect de cette pellicule avec un logiciel. 114 personnes ont désigné la photo argentique dans chaque paire. En moyenne, elles ont eu 6,24 bonnes réponses sur 12, alors que le hasard en donne 6. Les dix personnes qui ne faisaient pas de photo ont obtenu 4,2.
 
 C’est le test d’une seule personne, avec des volontaires, des fichiers JPEG vus sur leurs propres écrans et une seule pellicule noir et blanc. L’auteur dit qu’il ne faut pas étendre le résultat à d’autres pellicules ou à d’autres logiciels.
 

@@ -1,6 +1,6 @@
 ## Was ist Schwarz-Weiß-Fotografie?
 
-Ein Schwarz-Weiß-Foto (monochrom) behält, wie hell jedes Ding ist, und lässt seine Farbe weg. Die Kamera oder das Bearbeitungsprogramm muss entscheiden, zu welchem Grau jede Farbe wird.
+Ein Schwarz-Weiß-Foto (monochrom) behält, wie hell jedes Ding ist, und lässt seine Farbe weg. Die Kamera oder das Bearbeitungsprogramm muss entscheiden, zu welchem Grau jede Farbe wird, und mit einem Farbfilter können Sie das ändern.
 
 Rot und Grün sehen für die meisten Menschen sehr verschieden aus. In Grau können sie gleich ausfallen, und dann halten nur noch Kanten, Oberflächenstruktur und Schatten sie auseinander.
 
@@ -21,9 +21,13 @@ Kamerahandbücher beschreiben die üblichen Filter so:
 
 **Der Kontrast.** Ohne die Farben trägt der Unterschied zwischen Hell und Dunkel einen größeren Teil des Bildes. Mehr Kontrast lässt auch einen Filter stärker wirken. Mehr dazu steht in [Hell, Dunkel und Kontrast](handbook:light-and-dark).
 
-**Die Tönung.** Über alle Grautöne lässt sich eine einzige Farbe legen (Tonung). Braun ist als Sepia bekannt, manche Kameras bieten auch Blau und andere Farben an.
+**Die Tönung.** Über alle Grautöne lässt sich eine einzige Farbe legen (Tonung).
 
 [[tint]]
+
+Braun ist als Sepia bekannt, manche Kameras bieten auch Blau und andere Farben an.
+
+[[acropolis]]
 
 ## Was das kostet
 

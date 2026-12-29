@@ -1,0 +1,25 @@
+{
+	"_source": "b7aa0b2ac952",
+	"items": [
+		{
+			"q": "Dá para mudar o estilo de imagem depois de tirar a foto?",
+			"a": "Com um [arquivo RAW](handbook:raw-and-jpeg), sim, porque o estilo é escolhido quando o arquivo é revelado. Em um JPEG, a receita já faz parte da imagem, e um JPEG feito em um estilo em preto e branco não consegue recuperar a cor. Alguns modelos de iPhone permitem mudar o estilo depois, no app Fotos, se a imagem foi salva no formato de Alta Eficiência."
+		},
+		{
+			"q": "Qual estilo de imagem deixa margem para editar depois?",
+			"a": "A Canon, a Nikon e a Sony sugerem seus estilos neutros para fotos que serão editadas. Eles têm cores mais pálidas e contraste mais leve, então a foto parece discreta até você trabalhar nela. Cores e contraste fortes podem juntar nuances próximas, por exemplo em uma flor vermelha ou em um céu claro."
+		},
+		{
+			"q": "O estilo padrão quer dizer uma foto sem edição?",
+			"a": "Não, o estilo padrão também é uma receita de cor, contraste e nitidez. A Canon descreve o dela como vívido, nítido e bem definido. A câmera o aplica quando salva um JPEG. Um arquivo RAW contém o que o sensor registrou, e um programa precisa revelá-lo."
+		},
+		{
+			"q": "Classic Chrome é um filme de verdade?",
+			"a": "Não, nunca houve um filme com esse nome. A Fujifilm diz que o estilo não foi criado para copiar um filme existente e que busca o clima das fotos documentais e das revistas. Com Velvia é diferente: é o nome de um estilo e também de um filme de slides de verdade que a Fujifilm já vendeu."
+		},
+		{
+			"q": "Fotos com filtro recebem mais visualizações?",
+			"a": "No Flickr, sim, em um estudo com 7,6 milhões de fotos: as que tinham filtro tiveram 21% mais chance de ser vistas e 45% mais chance de receber comentários. Em um segundo estudo, fotos de natureza e fotos com pouca luz tiveram mais resposta sem filtro. Os autores dele escrevem que os dados não podem mostrar se os filtros foram a causa."
+		}
+	]
+}

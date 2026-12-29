@@ -1,0 +1,25 @@
+{
+	"_source": "a5c2bdc3648d",
+	"items": [
+		{
+			"q": "Che cosa vuol dire 1/250 su una fotocamera?",
+			"a": "Vuol dire che la fotocamera raccoglie luce per un duecentocinquantesimo di secondo. Più grande è il numero dopo la barra, più breve è il tempo, quindi 1/500 dura la metà e lascia entrare metà della luce. Su molte fotocamere questa impostazione è indicata con S o Tv."
+		},
+		{
+			"q": "Che tempo di scatto serve per bambini che corrono o per un cane?",
+			"a": "Nessun numero va bene sempre, perché la scia nella foto dipende dalla velocità, dalla distanza e dalla direzione. [I materiali didattici di Nikon](https://static.nikonusa.com/pdf/nikonschool/sat.pdf) suggeriscono all’incirca 1/250 per una persona che cammina e 1/1000 per un uccello in volo, quindi per una corsa serve probabilmente un tempo più breve di 1/250. Chi viene dritto verso di te lascia una scia più corta di chi attraversa l’inquadratura."
+		},
+		{
+			"q": "Perché le persone sono mosse e gli edifici nitidi?",
+			"a": "Le persone si sono mosse mentre la fotocamera raccoglieva luce, gli edifici e la fotocamera sono rimasti fermi. Con un tempo più breve le persone diventano più nitide, ed entra meno luce. Se sono mossi anche gli edifici, si è mossa la fotocamera stessa, e ne parla [Fotocamera ferma](handbook:camera-shake)."
+		},
+		{
+			"q": "Come ottengo le strisce dietro un ciclista?",
+			"a": "Gira la fotocamera insieme al ciclista mentre l’otturatore è aperto. Il ciclista conserva allora parte dei dettagli, e lo sfondo si trasforma in strisce. Il tempo dipende dalla velocità: puoi provare prima 1/60, poi 1/30 e 1/15. Molti scatti possono non riuscire."
+		},
+		{
+			"q": "Si può togliere il mosso da una foto con un programma?",
+			"a": "Il software può ridurlo un po’, e può lasciare contorni falsi. La scia è stata registrata insieme alla cosa che si muoveva, quindi resta nell’immagine. Se la scena lo permette, rifai la foto con un tempo più breve."
+		}
+	]
+}

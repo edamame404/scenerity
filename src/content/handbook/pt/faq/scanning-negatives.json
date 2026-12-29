@@ -1,0 +1,25 @@
+{
+	"_source": "3ee64bd82be3",
+	"items": [
+		{
+			"q": "Dá para digitalizar negativos com o celular?",
+			"a": "Sim, você pode fotografar um negativo com o celular, embora as nossas fontes não tragam nenhum teste da qualidade do resultado. O método é o mesmo que com uma câmera: o negativo fica sobre uma luz uniforme, você o fotografa bem de perto, e um programa troca o claro pelo escuro. Em um [blog da Library of Congress](https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/), quem escreveu o texto respondeu a um leitor em 2014 que fotos de celular podem ser boas o bastante para uma consulta rápida, e não para uma cópia duradoura da mais alta qualidade."
+		},
+		{
+			"q": "Um scanner de mesa comum digitaliza negativos?",
+			"a": "Só se ele tiver uma luz na tampa, para que a luz atravesse o filme. Um scanner assim recebe várias tiras de uma vez, e também filmes maiores. No teste de um site, o scanner de mesa Epson V850 manteve linhas finas separadas até cerca de 2300 pixels por polegada, embora a caixa diga 6400."
+		},
+		{
+			"q": "Qual é a diferença entre digitalizar no laboratório e em casa?",
+			"a": "Com um laboratório, você tem menos trabalho, e é ele quem decide primeiro a luminosidade e a cor. Em casa, quem decide é você, e isso leva tempo: nos testes de um site, um scanner de filme levou cerca de 1,5 minuto por foto, e um scanner de mesa com remoção de poeira, cerca de 2 horas para um filme de 36. Em um teste de blog com dois negativos, foi difícil distinguir os arquivos da câmera dos do laboratório, e um scanner de mesa mais barato deu menos nitidez."
+		},
+		{
+			"q": "Preciso guardar os negativos depois de digitalizar?",
+			"a": "Sim, se você talvez queira digitalizar ou copiar a foto de novo. A [Harman, fabricante de filmes](https://harmanphoto.co.uk/faq), chama os negativos de arquivo físico e aconselha buscá-los no laboratório, seja qual for o filme que você usa. Um arquivo digital tem o tamanho e as cores escolhidos no dia da digitalização. Ao tocar nas tiras, o US National Archives aconselha luvas limpas e segurar pelas bordas."
+		},
+		{
+			"q": "Como tirar a poeira dos negativos antes de digitalizar?",
+			"a": "Use um pincel macio ou uma bombinha de ar, como o US National Archives aconselha para fotografias. Ele pede luvas limpas e segurar pelas bordas, e desaconselha ar comprimido em lata. Alguns scanners também encontram a poeira com luz infravermelha. Segundo a Epson, isso não funciona com slides Kodachrome nem com filme preto e branco cuja imagem é feita de prata."
+		}
+	]
+}

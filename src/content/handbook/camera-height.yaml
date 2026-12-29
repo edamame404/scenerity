@@ -35,6 +35,13 @@ figures:
     caption:
       en: The box touches the rim of the pot on four sides. Its width and height differ by about 1 percent, so the round rim stays almost a circle. How deep the pot is can hardly be seen.
       uk: Рамка торкається краю казанка з чотирьох боків. Її ширина й висота відрізняються приблизно на 1 відсоток, тож круглий край лишається майже колом. Глибини казанка майже не видно.
+  webcam:
+    kind: photo
+    image: work:thomas-pemstein-webcam-views
+    alt: { en: "Two black and white photos, marked A and B. In each a person with long hair, seen from behind, sits at a desk and looks at a screen with a woman on it. In A the woman is seen from slightly above. In B she is seen from below, so her chin and neck show more.", uk: "Два чорно-білі фото з позначками A і B. На кожному людина з довгим волоссям, яку видно ззаду, сидить за столом і дивиться на екран із жінкою. На фото A жінку видно трохи згори. На фото B її видно знизу, тож помітніші підборіддя й шия." }
+    caption:
+      en: "Two photos from this study. In A the woman on the screen was filmed from above, and the seat of a chair shows behind her. In B the woman was filmed from below, and the ceiling shows. The small camera at each screen films the person who sits in front of it."
+      uk: "Два фото з цього дослідження. На фото A жінку на екрані знімали згори, і за нею видно сидіння стільця. На фото B жінку знімали знизу, і видно стелю. Маленька камера біля кожного екрана знімає людину, що сидить перед ним."
 sources:
   - { name: "StudioBinder: types of camera shot angles", url: "https://www.studiobinder.com/blog/types-of-camera-shot-angles-in-film/" }
   - { name: "Baranowski and Hecht 2018: camera angle, trust and attractiveness, 34 people", url: "https://experimental.psychologie.uni-mainz.de/files/2024/06/2018BaranowskiHecht_Camera_Angle.pdf" }

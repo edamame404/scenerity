@@ -1,0 +1,25 @@
+{
+	"_source": "776f2459b24e",
+	"items": [
+		{
+			"q": "Perché nelle foto gli edifici sembrano cadere all’indietro?",
+			"a": "Perché la fotocamera era puntata in alto. La cima del muro è allora più lontana lungo la direzione dello sguardo e viene più piccola, quindi i muri si avvicinano verso l’alto. Quando la fotocamera è in piano, i muri verticali restano paralleli nella foto."
+		},
+		{
+			"q": "A che cosa serve la correzione trapezoidale (keystone)?",
+			"a": "Quando modifichi la foto, la correzione trapezoidale la deforma finché i muri che pendono non sono paralleli. La foto deformata ha i bordi obliqui, che vengono tagliati via, e all’estremità lontana dell’edificio i dettagli fini diventano meno nitidi. Una deformazione semplice può far sembrare tozzo un edificio, perciò alcuni programmi correggono anche l’altezza. Nel programma gratuito darktable puoi tracciare linee lungo i muri o lasciare che sia il programma a cercarle."
+		},
+		{
+			"q": "A che cosa serve un obiettivo decentrabile (shift)?",
+			"a": "Un obiettivo decentrabile può scorrere verso l’alto mentre la fotocamera resta in piano. La cima dell’edificio entra nell’inquadratura e i muri restano paralleli, quindi poi non serve nessuna deformazione. Senza un obiettivo così puoi tenere la fotocamera in piano, lasciare nell’immagine il terreno in più e tagliarlo via."
+		},
+		{
+			"q": "In una foto i muri devono essere perfettamente verticali?",
+			"a": "Lo decidi tu. Il manuale del programma darktable dice che una correzione dell’80 o del 90 per cento a volte può sembrare più naturale. In [uno studio del 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf) le persone hanno scelto la versione raddrizzata nel 75 o nell’80 per cento dei confronti, e per alcune foto l’originale è piaciuto altrettanto o di più. Gli autori avevano creato il programma che raddrizzava le foto."
+		},
+		{
+			"q": "Quanta parte della foto si perde quando raddrizzo i muri?",
+			"a": "Dipende da quanto pendono i muri. Della foto della cattedrale in questo articolo, dopo una correzione completa potrebbe restare circa il 71 per cento, e le piccole guglie ai due lati verrebbero tagliate. Se pensi di raddrizzare una foto più tardi, lascia più spazio intorno all’edificio quando scatti."
+		}
+	]
+}

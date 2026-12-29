@@ -1,0 +1,25 @@
+{
+	"_source": "b4f6e0347598",
+	"items": [
+		{
+			"q": "Co wybrać w aparacie, sRGB czy Adobe RGB?",
+			"a": "To zależy od tego, gdzie trafią zdjęcia. sRGB to zwykła przestrzeń w internecie, powszechnie obsługiwana, a Canon zaleca ją do zwykłego fotografowania. Canon i Nikon wskazują Adobe RGB do druku komercyjnego. Mieści ona więcej kolorów, głównie zieleni, i wymaga ekranu, drukarki i programów, które ją rozumieją."
+		},
+		{
+			"q": "Dlaczego moje zdjęcia w internecie mają wyblakłe kolory?",
+			"a": "Jedną z możliwych przyczyn jest zdjęcie zapisane w Adobe RGB bez informacji o tym. Zdjęcie bez tej informacji (profilu kolorów) przeglądarka odczytuje jako sRGB i kolory wyglądają wtedy słabiej. Możesz sprawdzić przestrzeń barw w menu aparatu albo wybrać sRGB przy [eksporcie](handbook:export) zdjęcia."
+		},
+		{
+			"q": "Dlaczego niebo na zdjęciu ma pasy?",
+			"a": "Stopni koloru jest za mało na tak łagodne przejście i niebo rozpada się na pasy. Zwykły JPEG ma 256 stopni na każdy kolor. Mocna obróbka oddala stopnie od siebie, więc pasy mogą się pojawić w pliku, który wcześniej wyglądał gładko. Ziarno i szum ukrywają granice między nimi."
+		},
+		{
+			"q": "Czy przestrzeń barw w aparacie ma znaczenie, gdy zapisuję RAW?",
+			"a": "Dla samego pliku RAW przestrzeń jest jeszcze nieustalona: wybierasz ją przy [eksporcie](handbook:export) zdjęcia. Dla pliku JPEG ustawienie liczy się od razu. Jeśli później przeniesiesz gotowy JPEG do szerszej przestrzeni, utracone kolory nie wrócą."
+		},
+		{
+			"q": "Czy zamiana pliku JPEG na 16 bitów wygładzi przejścia kolorów?",
+			"a": "Nie, utracone stopnie nie wracają, gdy gotowy JPEG zamieni się na 16 bitów. Plik robi się tylko większy. Pliki RAW często mają od początku 12 lub 14 bitów, czyli 4096 lub 16 384 stopnie na każdy kolor."
+		}
+	]
+}

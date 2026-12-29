@@ -1,0 +1,21 @@
+{
+	"_source": "13c6b68c7bbb",
+	"items": [
+		{
+			"q": "¿Qué significan Av y Tv en una cámara?",
+			"a": "[Av viene de «aperture value», valor de abertura, y Tv, de «time value», valor de tiempo](https://en.wikipedia.org/wiki/Mode_dial). En Av tú eliges la abertura del objetivo y la cámara elige el tiempo. En Tv tú eliges el tiempo y la cámara elige la abertura. Otros fabricantes escriben A y S para estos mismos dos modos."
+		},
+		{
+			"q": "¿Tengo que usar el modo manual?",
+			"a": "No. El modo no deja ninguna marca en la foto: la misma abertura, el mismo tiempo y la misma ISO dan la misma exposición en cualquier modo. El modo manual ayuda cuando quieres que los ajustes se queden como están mientras cambia la luz o la escena. A cambio, tienes que vigilar la luz tú."
+		},
+		{
+			"q": "¿Qué diferencia hay entre el modo P y el automático?",
+			"a": "En los dos, la cámara elige la abertura del objetivo y el tiempo. En P normalmente puedes fijar tú la ISO, y en muchas cámaras puedes girar un dial para obtener otra pareja de valores con la misma luminosidad. En automático, la cámara decide casi todo."
+		},
+		{
+			"q": "¿Por qué salen oscuras mis fotos con prioridad a la obturación?",
+			"a": "Puede que el tiempo que has fijado sea tan corto que el objetivo no pueda abrirse lo suficiente. Algunas cámaras te avisan, y la Fujifilm X-T3 muestra la abertura en rojo. Puedes elegir un tiempo más largo, subir la ISO o añadir luz."
+		}
+	]
+}

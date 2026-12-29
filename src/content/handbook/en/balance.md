@@ -36,6 +36,8 @@ With pictures of everyday things the effect was small or missing. [In Berkeley, 
 
 [A London team](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801/) worked out the balance point of 455 art photographs from their light and dark parts. It lay somewhat closer to the lines through the middle (upright, level or diagonal) than in photos taken at random. Crops chosen by 51 people showed the same. When 38 people compared nearly identical crops, though, they chose the one with its balance point on such a line 43 percent of the time, less often than by chance. In a test where 36 people placed a frame around two discs, making one disc smaller or paler hardly changed where the frame went.
 
+[[balance-point]]
+
 [A later paper found](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) the eye-catching parts centred closer to the middle in the crops people chose than in the ones they avoided ([Cropping](handbook:cropping)).
 
 [One study found](https://doi.org/10.1111/j.2044-8295.1985.tb01955.x), as later papers describe it, that things weigh more at the top and on the right, and that red affects balance more than blue. Its own summary says that height made no difference and that position counted more than colour. [Another also found more weight](https://doi.org/10.1007/bf02765191) at the top, but no difference between left and right. These two studies and the one from 2005 were not read in full, only their summaries or what later papers say about them.

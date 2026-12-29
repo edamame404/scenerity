@@ -24,11 +24,13 @@ Peça à pessoa que se sente com [um lado voltado para a janela](https://www.fuj
 
 Os nomes desses desenhos de luz e sombra estão em [direção da luz](handbook:light-direction). Uma janela em que bate sol direto dá sombras mais marcadas do que uma sem sol ([luz dura e luz suave](handbook:hard-and-soft-light)).
 
+[[rembrandt]]
+
 ## Como trabalhar com a pessoa
 
 Peça permissão antes e diga para que é a foto. Pergunte de novo antes de publicar. As leis sobre isso variam de um país para outro e não são tratadas aqui.
 
-[Um fotógrafo de retratos](https://www.nyip.edu/photo-articles/archive/five-tips-for-making-photo-subjects-comfortable), em um texto para uma escola de fotografia, aconselha conversar antes de começar, dizer onde a pessoa deve ficar e o que fazer com as mãos, e mostrar algumas das fotos.
+[Uma fotógrafa de retratos](https://www.nyip.edu/photo-articles/archive/five-tips-for-making-photo-subjects-comfortable), em um texto para uma escola de fotografia, aconselha conversar antes de começar, dizer onde a pessoa deve ficar e o que fazer com as mãos, e mostrar algumas das fotos.
 
 Com uma [abertura grande](handbook:depth-of-field), um olho pode sair nítido e o outro não. Muitas câmeras conseguem [encontrar um olho](handbook:focus-areas) e focar nele. O artigo sobre [espaço acima da cabeça e cortes](handbook:headroom-and-cuts) trata das bordas do quadro.
 

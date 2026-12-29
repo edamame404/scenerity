@@ -1,7 +1,12 @@
 {
-	"_source": "8b00a9d01648",
+	"_source": "a439fadfd3b1",
 	"title": "限量版、签名与证书",
 	"summary": "照片上的 2/20、AP、vintage 和证书是什么意思，数字背后的承诺由谁作出，以及几部法律怎么说。",
 	"figures.posters.caption": "贴在墙上的两张印刷品。上面没有说明一共印了多少张。心形下面的字母可能是签名，但从照片上看不出来。",
+	"figures.signac.items.0.label": "整幅版画",
+	"figures.signac.items.0.alt": "一幅浅色版画，黄绿色的海面上有几艘帆船。纸边的右下方有一个小小的签名和一个编号。",
+	"figures.signac.items.1.label": "右下角",
+	"figures.signac.items.1.alt": "同一个角的放大图。用铅笔写着 P Signac，右边是 28/40。",
+	"figures.signac.caption": "画家保罗·西涅克（Paul Signac）的版画，约作于 19 世纪 90 年代。纸边上有铅笔写的签名和编号 28/40，读作四十张里的第 28 张。编号是什么时候写上去的，博物馆没有说明。",
 	"figures.backs.caption": "街头市集上几幅画的背面。每幅都有手写的标题、名字和年份，有些还写了材料。这样的画通常是独一件，所以不需要写数量。在照片上，还要加上编号。"
 }

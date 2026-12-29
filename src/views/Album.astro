@@ -7,6 +7,7 @@ import { fmtRange, orderPhotos, albumMeta, photoMeta, ratioOf, pad } from '../li
 import sizes from '../data/photo-sizes.json';
 import { langOf, href, t, tr } from '../i18n';
 import { albumWords, photoWords } from '../album-words';
+import { pageWords } from '../lib/search';
 import { PAGE_LANGS } from '../lib/analyser/strings';
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
@@ -42,8 +43,18 @@ const items = photos.map((p) => ({
 	...photoWords(lang, entry.id, p),
 	place: art ? '' : (() => { const m = photoMeta(s, p); return [tr(lang, p.spot), tr(lang, p.place ?? m.city[0]), m.camera.join(', '), m.lenses.join(', '), m.film.join(', '), m.year.join(', ')].filter(Boolean).join(' / '); })(),
 }));
+// what search engines read: the album's own summary, and after a short one how many photos there are, from where and taken with what
+const S = art ? pageWords(lang).collages : undefined, wide = lang === 'ja' || lang === 'zh';
+const facts = [L.photoCount(photos.length), ...meta.country.map((c) => tr(lang, c)), ...meta.camera, ...meta.film, ...meta.year];
+let desc = summary;
+if (!S && summary.length < (wide ? 45 : 100)) {
+	const room = wide ? 80 : 155, join = lang === 'ja' ? '、' : lang === 'zh' ? '，' : ', ';
+	const fits = facts.filter((_, i) => `${summary} ${facts.slice(0, i + 1).join(join)}.`.length <= room);
+	desc = `${summary}${wide ? '' : ' '}${fits.join(join)}${wide ? '。' : '.'}`;
+}
+else if (!S && !wide && summary.length > 160) desc = summary.slice(0, summary.lastIndexOf(',', 158)) + '.';   // a list that is too long for a search result ends earlier there
 ---
-<Base title={title} description={summary} shadows={shadows}>
+<Base title={S?.title ?? title} description={S?.desc ?? desc} shadows={shadows} image={`/photos/${entry.id}/${photos[0].file}-tile.webp`}>
 	<div class="wrap" data-kind={kind}>
 		<div class="lab-head">
 			{!art && <div class="label crumb"><a href={href(lang, '/street-photography/')}>{L.streetTitle}</a> / {dateLabel ?? fmtRange(s.date, s.dateEnd)}{s.place ? ` / ${tr(lang, s.place)}` : ''}</div>}
@@ -76,9 +87,9 @@ const items = photos.map((p) => ({
 				return (
 					<div class="row">
 						{row.map(({ p, i, r }) => (
-							<Tile natural plain big={i < lead} eager={i === 0 ? 'first' : i < lead} series={entry.id} file={p.file} index={i}
+							<Tile natural plain big={i < lead} eager={i === 0 ? 'first' : i < (art ? 2 : lead)} series={entry.id} file={p.file} index={i}
 								style={`--r:${r.toFixed(4)};--n:${row.length};--s:${sumR.toFixed(4)}${i < lead ? ';--cap:860px' : ''}`}
-								tag={`#${pad(i + 1)}${p.spot || p.place ? ' ' + tr(lang, p.spot ?? p.place) : ''}`} tagRight={L.open} title={photoWords(lang, entry.id, p).caption} />
+								tag={`#${pad(i + 1)}${p.spot || p.place ? ' ' + tr(lang, p.spot ?? p.place) : ''}`} tagRight={L.open} title={photoWords(lang, entry.id, p).caption} alt={photoWords(lang, entry.id, p).alt} />
 						))}
 					</div>
 				);
@@ -98,7 +109,7 @@ const items = photos.map((p) => ({
 					<button type="button" id="lb-close">{L.close}</button>
 				</div>
 			</div>
-			<div class="pic" id="lb-pic" tabindex="-1"><img id="lb-img" alt="" draggable="false" /></div>
+			<div class="pic" id="lb-pic" tabindex="-1"><img id="lb-img" alt={title} draggable="false" /></div>
 			<div class="foot">
 				<button type="button" id="lb-prev" aria-label={L.prevPhoto}>{L.prev}</button>
 				<span class="cap" id="lb-cap"></span>

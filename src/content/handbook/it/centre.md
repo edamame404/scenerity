@@ -31,7 +31,9 @@ Un consiglio diffuso è di mettere il soggetto principale fuori dal centro, a me
 
 [Una prova del 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) usava foto di una cosa sola su uno sfondo uniforme o con una trama, ritagliate in modo da metterla al centro, su una linea dei terzi o su un incrocio dei terzi. Le persone erano 117, e il 64 per cento delle loro risposte indicava il centro come la posizione più gradevole, sia per gli oggetti piccoli sia per quelli grandi.
 
-Un altro gruppo di ricerca [ha misurato gli animali](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) nelle stampe di Thomas Bewick, nei dipinti di George Stubbs e in un bestiario del XIII secolo. Nell’insieme gli animali non erano spostati né a sinistra né a destra. Davanti a loro c’era un po’ più spazio che dietro, soprattutto per gli animali rivolti a sinistra.
+Un altro gruppo di ricerca [ha misurato gli animali](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) nelle stampe di Thomas Bewick, in stampe di opere di George Stubbs e in un bestiario del XIII secolo. Nell’insieme gli animali non erano spostati né a sinistra né a destra. Davanti a loro c’era un po’ più spazio che dietro, soprattutto per gli animali rivolti a sinistra.
+
+[[zebra]]
 
 Anche lo sguardo va al centro. In [uno studio con 1003 foto](handbook:subject-and-attention), il 40 per cento dei punti su cui [15 persone hanno fermato lo sguardo](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf) era nell’11 per cento centrale dell’immagine. Gli autori indicano due possibili motivi: chi guarda è seduto di fronte al centro dello schermo, e chi fotografa mette spesso lì la cosa interessante.
 

@@ -10,6 +10,8 @@ Kadr gdzieś się kończy, a z każdą rzeczą blisko jego krawędzi dzieje się
 
 **Wyraźne ucięcie.** Rzecz ciągnie się dalej poza zdjęciem. Wydaje się większa niż kadr, a jej część pozostaje dla wyobraźni.
 
+[[moulin-rouge]]
+
 **Dotknięcie.** Dwie linie spotykają się w jednym punkcie albo biegną razem. Trudniej zobaczyć, czy rzecz tam się kończy, czy ciągnie się dalej. Niektóre poradniki proponują tego unikać, przesuwając aparat trochę w górę, w dół albo w bok.
 
 [[gull]]

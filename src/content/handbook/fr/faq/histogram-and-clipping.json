@@ -1,0 +1,21 @@
+{
+	"_source": "c389567a0e4e",
+	"items": [
+		{
+			"q": "Un histogramme doit-il avoir une forme précise ?",
+			"a": "Aucune forme n’est un but, car le graphique montre seulement quelle part de la photo a chaque ton. La neige le pousse vers la droite et une rue de nuit vers la gauche, tandis que le brouillard forme une seule colline étroite au milieu. Dans une étude avec 24 personnes, les auteurs ont écrit que l’histogramme seul ne donne pas assez d’informations sur l’exposition d’une photo."
+		},
+		{
+			"q": "Pourquoi des parties de ma photo clignotent-elles sur l’écran de l’appareil ?",
+			"a": "Le clignotement marque les zones presque blanc pur ou presque noir pur, où des détails sont peut-être perdus. Certains appareils colorent plutôt ces zones, et sur l’OM System OM-1 Mark II, on peut régler le niveau à partir duquel l’alerte apparaît. Sur la plupart des appareils, elle est calculée à partir de l’image terminée : un fichier RAW peut donc encore contenir des détails à cet endroit."
+		},
+		{
+			"q": "Que sont les rayures sur les zones claires de l’écran de l’appareil ?",
+			"a": "C’est une alerte appelée zébrures : l’appareil dessine des rayures sur toutes les parties plus claires qu’un niveau que vous choisissez. Ce motif vient des caméras vidéo. Les rayures seules ne disent pas que des détails sont perdus, puisque c’est vous qui réglez le niveau."
+		},
+		{
+			"q": "Pourquoi une fleur rouge a-t-elle perdu ses détails alors que l’histogramme semble normal ?",
+			"a": "Un graphique de la seule luminosité peut laisser passer une couleur qui a atteint sa limite, comme le rouge d’une fleur. Les pétales perdent alors leurs détails, même si rien n’apparaît au bord du graphique. Des graphiques séparés pour le rouge, le vert et le bleu le montrent, si votre appareil ou votre logiciel de retouche les propose."
+		}
+	]
+}

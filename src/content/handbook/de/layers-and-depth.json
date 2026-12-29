@@ -1,5 +1,5 @@
 {
-	"_source": "214182bf3066",
+	"_source": "c7cbe1d66874",
 	"title": "Nah, Mitte und fern",
 	"summary": "Ein Foto ist flach, und doch sieht man sofort, was nah ist und was fern. Die Hinweise darauf geben Überlappung, Größe, Oberflächenstruktur und Dunst.",
 	"figures.bay.steps.0.label": "Drei Ebenen",
@@ -23,5 +23,9 @@
 	"figures.roofs.edit": "zwei gleich große Teile wurden aus einem Foto ausgeschnitten und gleich stark vergrößert.",
 	"figures.roofs.caption": "Überlappung, abnehmende Größe und feinere Struktur auf einem Foto.",
 	"figures.valley.alt": "Trockene Fenchelstängel und grünes Schilf im Vordergrund, dahinter ein blasses Tal und Berge. Ein Rahmen liegt auf dem Schilf, der andere auf dem Tal.",
-	"figures.valley.caption": "Dunst über einem Tal. Auf einer Skala von 0 bis 100 liegen die hellen und dunklen Teile des Schilfs etwa 42 auseinander, die des Tals etwa 14. Die Farbe im Rahmen auf dem Schilf ist etwa neunmal so kräftig. Gemessen am veröffentlichten Foto, ohne die hellsten und die dunkelsten 5 Prozent. Ein Teil des Unterschieds kann an der tief stehenden Sonne und am Film liegen."
+	"figures.valley.caption": "Dunst über einem Tal. Auf einer Skala von 0 bis 100 liegen die hellen und dunklen Teile des Schilfs etwa 42 auseinander, die des Tals etwa 14. Die Farbe im Rahmen auf dem Schilf ist etwa neunmal so kräftig. Gemessen am veröffentlichten Foto, ohne die hellsten und die dunkelsten 5 Prozent. Ein Teil des Unterschieds kann an der tief stehenden Sonne und am Film liegen.",
+	"figures.painted-distance.alt": "Eine weite gemalte Landschaft, von oben gesehen. Vorn liegen brauner Boden und Felsen, dort kniet ein halb nackter alter Mann neben einem Steintisch mit einem aufgeschlagenen Buch. Dahinter folgen grüne Hügel, Dörfer und ein gewundener Fluss, noch weiter weg ein blaues Ufer, eine Bucht mit Schiffen und sehr blasse Berge.",
+	"figures.painted-distance.caption": "In diesem Gemälde aus dem 16. Jahrhundert ändern sich Farbe und Helligkeit mit der Entfernung. Der Boden vorn ist braun, das Land dahinter grün und das ferne Ufer blau. Die Berge am Horizont sind fast so hell wie die Wolken über ihnen.",
+	"figures.depth-map.alt": "Ein quadratischer Raum von vorn, in Grautönen. Wände, Boden und Decke sind an der vorderen Kante weiß und werden zur schwarzen Rückwand hin dunkler. Ein niedriger Block vorn ist hellgrau, ein hoher dahinter mittelgrau.",
+	"figures.depth-map.caption": "Eine Tiefenkarte eines Raums mit zwei Blöcken. Der nahe Block ist hell, der weiter entfernte ist dunkler, und die Rückwand ist schwarz. Ein Computerprogramm hat diese Karte nach einem Modell des Raums gezeichnet, sie ist also keine Schätzung aus einem Foto."
 }

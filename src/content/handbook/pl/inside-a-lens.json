@@ -1,5 +1,5 @@
 {
-	"_source": "661d2c8b79d7",
+	"_source": "9f30ba2a63a5",
 	"title": "Wnętrze obiektywu i oznaczenia na obiektywie",
 	"summary": "Obiektyw to zestaw ukształtowanych kawałków szkła wokół otworu, którego wielkość można zmieniać. Liczby na nim mówią o widoku, największym otworze i pasujących filtrach.",
 	"figures.ring.steps.0.label": "Całe zdjęcie",
@@ -21,5 +21,7 @@
 	"figures.reflection.steps.1.label": "Odbicie",
 	"figures.reflection.steps.1.alt": "Zaznaczona część w powiększeniu. Na kamieniu, który nadal prześwituje, leżą niebieskie i białe światła oraz rząd rozmytych białych liter.",
 	"figures.reflection.edit": "drugi krok to część zdjęcia, wycięta i powiększona.",
-	"figures.reflection.caption": "Szyba przepuszcza widok posągu, a zarazem odbija trochę światła ze strony, po której stoi osoba z aparatem. Szkło obiektywu bez powłoki robi to samo na każdej powierzchni."
+	"figures.reflection.caption": "Szyba przepuszcza widok posągu, a zarazem odbija trochę światła ze strony, po której stoi osoba z aparatem. Szkło obiektywu bez powłoki robi to samo na każdej powierzchni.",
+	"figures.glasses.alt": "Dwa zdjęcia okularów na brązowym podłożu, jedno nad drugim. W górnym szkle widać dwie białe plamy światła i ciemny zarys osoby. W dolnym szkle obie plamy są zielone, a zarysu nie widać.",
+	"figures.glasses.caption": "Zamiast obiektywów pokazano tu dwie różne pary okularów. Autor zdjęcia pisze, że górne szkło nie ma powłoki przeciwodblaskowej, a dolne ją ma. W górnym lampy odbijają się na biało i widać słaby zarys samego fotografa, a w dolnym odbicia lamp są zielone."
 }

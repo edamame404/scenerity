@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why are there red and orange patches on my film photos?",
+			"a": "Light that reached the film before it was developed is a likely cause, for example through the back of the camera. Such a leak usually spoils several frames and leaves the rest of the roll. Where the most light fell, the picture is white, and red, orange or blue can lie along its border. The guides read for this article do not explain these colours."
+		},
+		{
+			"q": "Did the camera or the lab spoil my film?",
+			"a": "The numbers along the edge of the film give a first hint, because they appear only in developing. If the film is clear and the numbers are there, it was developed but got no light in the camera. If a colour film is clear and has no numbers, a bath was left out in developing."
+		},
+		{
+			"q": "How do I tell too little light from too little developing?",
+			"a": "Look at the shadows, which are the palest parts of a negative. If they hold almost nothing, the film probably got too little light in the camera. If detail is there and the whole negative is pale and flat, the developing was probably too short or too cool."
+		},
+		{
+			"q": "Why does my negative look milky?",
+			"a": "It was probably fixed for too short a time, and that can often be put right. Two guides by the microscope maker Evident advise fixing the film again in a fresh solution. The safety notes in [developing film](handbook:developing-film) apply here too. Heat and airport X-rays can cloud a film as well, and that damage stays."
+		},
+		{
+			"q": "Why is the same thin line on several of my photos?",
+			"a": "Something small probably lay in the camera, right in front of the film, or in the scanner. The scene changes from frame to frame and the line keeps its place. Look at the negative itself: if the line is missing there, it came in during scanning."
+		}
+	]
+}

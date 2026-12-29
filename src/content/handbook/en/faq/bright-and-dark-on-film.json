@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "q": "How many stops of dynamic range does film have?",
+      "a": "There is no single figure, because it depends on what still counts as visible. For Kodak Gold 200, Roger Clark counted about 7 stops with fine detail, and 10 or more if only large shapes have to be seen. DxO Labs writes that reading the range from the curve gives about 9 stops for usual films, 12 for professional ones and up to 14 for black and white. One stop is twice the light."
+    },
+    {
+      "q": "Can blown highlights be saved on negative film?",
+      "a": "Sometimes, and only in part. Blown highlights are bright places that got so much light that they come out plain white. A cloud that got too much light is dense on the negative and has little contrast, yet some of its shape may still be there for the scan or the print. Slide film has far less room, and on a sensor everything above the limit is lost."
+    },
+    {
+      "q": "What is exposure latitude?",
+      "a": "It is how much more or less light a film can take before the picture clearly suffers. [Kodak's guide for film-makers](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf) says that negative film has a wide latitude and slide film a very narrow one. The contrast of the scene uses up part of that room, so a scene with weak contrast leaves more of it."
+    },
+    {
+      "q": "Why do bright parts fade more softly on film than in a digital photo?",
+      "a": "Negative film reacts more and more slowly as the light grows, so a bright cloud goes over to white in small steps. A sensor gives an equal step for equal light and then stops at its limit. A camera or a program can bend the sensor's line afterwards with a [tone curve](handbook:curves-and-contrast), and the step to white can then look softer."
+    }
+  ]
+}

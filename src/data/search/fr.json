@@ -9,6 +9,18 @@
 		"desc": "Un manuel de photographie en mots simples : composition, lumière, réglages de l’appareil, couleur et retouche, en 150 articles courts avec des photos.",
 		"h1": "Manuel de photographie"
 	},
+	"about": {
+		"title": "À propos de Kristina Shkriabina",
+		"desc": "Je m’appelle Kristina Shkriabina. À Odesa, j’ai été correspondante de télévision et j’ai découvert la photo. Je photographie en argentique et en numérique."
+	},
+	"street": {
+		"title": "Photo de rue en argentique et numérique",
+		"desc": "Photo de rue à Barcelone, Rome, Vienne, Lviv, Genève et ailleurs. Des albums et des photos à choisir par pays, appareil, objectif et pellicule."
+	},
+	"collages": {
+		"title": "Collages en papier faits main",
+		"desc": "Six collages en papier de Kristina Shkriabina, découpés et collés à la main : vieilles photos en noir et blanc, danseurs, nuages, strass et soleil en papier."
+	},
 	"articles": {
 		"subject-and-attention": {
 			"title": "Centre d’intérêt en photo : ce qui attire l’œil",
@@ -2224,8 +2236,8 @@
 			]
 		},
 		"books-about-photography": {
-			"title": "Livres sur la photographie : un choix par thème",
-			"desc": "Des livres sur la photographie en sept thèmes, des débuts au droit : le contenu de chacun, et ceux à lire en ukrainien ou gratuitement. Sans classement.",
+			"title": "Livres sur la photographie : 2 700 titres",
+			"desc": "Plus de 2 700 livres sur la photographie, à chercher par thème, langue, pays et année : de quoi parle chacun, et lesquels sont gratuits ou en ukrainien.",
 			"find": [
 				"livre sur la photographie",
 				"livre pour apprendre la photo",

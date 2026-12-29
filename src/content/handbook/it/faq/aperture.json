@@ -1,0 +1,25 @@
+{
+	"_source": "b51fc174f522",
+	"items": [
+		{
+			"q": "Perché un numero f piccolo vuol dire un’apertura grande?",
+			"a": "Perché il numero dice quante volte la larghezza del foro sta nella lunghezza focale, il numero in millimetri dell’obiettivo. Un foro largo ci sta solo poche volte, uno stretto molte. Su un obiettivo da 50 mm, f/2 è un foro largo 25 millimetri, e f/16 uno di circa 3 millimetri."
+		},
+		{
+			"q": "Quanta luce in più fa entrare f/2,8 rispetto a f/4?",
+			"a": "Il doppio. I passi interi più comuni sono f/1,4, f/2, f/2,8, f/4, f/5,6, f/8, f/11, f/16 e f/22, e ognuno lascia entrare metà della luce del precedente. Da f/4 a f/8 i passi sono due, quindi la luce scende a un quarto."
+		},
+		{
+			"q": "Come si ottiene l’effetto stella intorno a un lampione?",
+			"a": "Usa un’apertura piccola, come f/16, e tieni a fuoco la lampada. Ogni bordo dritto dell’apertura crea due raggi sottili. Un obiettivo con sei lamelle dà sei raggi, perché si sovrappongono a coppie, uno con sette ne dà quattordici. Di notte un’apertura piccola richiede un tempo lungo, quindi la fotocamera deve restare ferma."
+		},
+		{
+			"q": "Si può cambiare il diaframma su un telefono?",
+			"a": "Su alcuni telefoni no, perché il loro obiettivo ha un’unica apertura fissa. La sfocatura che un telefono aggiunge in modalità ritratto è fatta dal software e non ha niente a che fare con l’apertura ([che cosa fa da solo un telefono](handbook:what-a-phone-does)). Per rendere la foto più chiara o più scura, un telefono così cambia il tempo e l’ISO."
+		},
+		{
+			"q": "Perché a f/22 la mia foto è meno nitida?",
+			"a": "La luce si sparpaglia al bordo di un foro molto piccolo e rende meno nitidi i dettagli fini in tutta la foto. Si chiama diffrazione, e su un sensore piccolo si nota prima. Allo stesso tempo, una parte maggiore della scena rientra nella zona nitida. Aumentare la nitidezza quando modifichi la foto può rimediare in piccola parte."
+		}
+	]
+}

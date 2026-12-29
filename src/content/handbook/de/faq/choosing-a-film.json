@@ -1,0 +1,25 @@
+{
+	"_source": "aa70009153ee",
+	"items": [
+		{
+			"q": "Woher weiß ich, welcher Film in meine Kamera passt?",
+			"a": "Sehen Sie in der Filmkammer oder in der Anleitung der Kamera nach. In eine Kleinbildkamera (35 mm) kommt eine kleine Metallpatrone, dieser Film heißt auch 135. In eine Kamera für 120er-Film kommt eine breitere Rolle, die mit Papier auf eine Spule gewickelt ist. Große Kameras nehmen einzelne Blätter auf, eines nach dem anderen."
+		},
+		{
+			"q": "Wie viele Fotos passen auf einen Film?",
+			"a": "Eine Kleinbildrolle (35 mm) hat oft 24 oder 36 Bilder. Eine 120er-Rolle ergibt 12 Stück in einer Kamera für quadratische Bilder von 6 × 6 cm. In anderen 120er-Kameras ist das Bild kürzer oder länger, und damit ändert sich die Zahl, wie [Filmformate und Sensorgrößen](handbook:film-and-sensor-sizes) zeigt."
+		},
+		{
+			"q": "Kann ich Tageslichtfilm drinnen bei Lampenlicht verwenden?",
+			"a": "Ja, aber unter altmodischen Glühlampen liefert ein Tageslichtfilm ein warmes, oranges Bild. Ein blauer Filter vor dem Objektiv gleicht die Farbe aus und nimmt Licht weg: Mit einem solchen Filter setzt Kodak den Portra 400 unter Studiolampen mit 100 an, zwei Blendenstufen weniger. Es gibt auch Filme, die für Lampenlicht gemacht sind, zum Beispiel Kodaks Kinofilm 500T."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen Kodak Gold 200 und Portra 400?",
+			"a": "Portra 400 braucht halb so viel Licht wie Gold 200, das ist eine Blendenstufe. Beide sind Farbnegativfilme für Tageslicht und Blitz, und beide durchlaufen das Verfahren C-41. Kodaks Datenblatt zum Gold 200 spricht vom allgemeinen Fotografieren, das zum Portra 400 von Porträt, Mode, Natur und Reise. Kodaks eigene Zahlen zum Korn der beiden stehen unter [Filmempfindlichkeit](handbook:film-speed)."
+		},
+		{
+			"q": "Kann ich Instax-Film in einer Polaroid-Kamera verwenden?",
+			"a": "Nein, Filme von Instax und Polaroid passen nicht in die Kameras der jeweils anderen Marke. Auch Polaroids eigene Filme unterscheiden sich: Der i-Type-Film enthält keine Batterie und funktioniert deshalb nicht in alten 600er-Kameras. Sehen Sie vor dem Kauf in der Anleitung der Kamera nach, welchen Film sie braucht."
+		}
+	]
+}

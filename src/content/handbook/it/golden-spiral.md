@@ -38,6 +38,8 @@ Alcune scene hanno già una curva loro: una scala, una conchiglia, una strada, u
 
 Si dice spesso che questa spirale si trovi nelle conchiglie del nautilo e nelle galassie. Le conchiglie crescono davvero secondo una spirale della stessa famiglia, ma quasi tutte a un ritmo chiaramente diverso. Neanche i bracci delle galassie la seguono con esattezza.
 
+[[nautilus]]
+
 ## Da provare
 
 - Prendi una foto che hai già, apri lo strumento di ritaglio e cerca la griglia a spirale. Falla passare per le sue quattro posizioni prima di spostare il riquadro.

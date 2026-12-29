@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "How do I avoid glare on glasses in a portrait?",
+			"a": "Move the lamp, the camera or the head a little, so that the light bouncing off the glass no longer goes into the lens. Raising or tilting the lamp can do it, and so can a small turn of the head. In one photographer's test a large light less than a metre away left almost no visible shine, and with the same light further back it was plain to see."
+		},
+		{
+			"q": "What can I use instead of a photo reflector?",
+			"a": "A white wall, a tablecloth, an open newspaper or a sheet of white card can send light back into the shadows. The distance matters a lot. By our calculation for an evenly lit card of 42 by 59 centimetres, a spot 25 centimetres away gets a little over half of the light that falls right at the card, at 50 centimetres about a quarter and at 1 metre about 7 percent. Silver sends back more than white, and gold adds a warm tint."
+		},
+		{
+			"q": "What is the difference between key light and fill light?",
+			"a": "The key light is the lamp that makes the main shadows, and the fill light makes those shadows lighter. The fill can be a second lamp or a sheet of white card. If the fill stands beside the camera and is half as strong as the key light at the subject, the bright side gets three times as much light as the dark side (3:1)."
+		},
+		{
+			"q": "How do I make the background dark with one lamp?",
+			"a": "Put the lamp close to the subject and leave a lot of space behind it, because the light of a lamp fades with distance. With the wall 3 metres behind the subject and a small lamp half a metre in front of it, the wall gets about 1/50 of the subject's light. With the lamp 3 metres away it gets 1/4. In a room with pale walls the difference is smaller."
+		}
+	]
+}

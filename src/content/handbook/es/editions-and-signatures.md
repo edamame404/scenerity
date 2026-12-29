@@ -6,6 +6,8 @@ Una foto se puede imprimir tantas veces como se quiera. Una fotografía de edici
 
 La costumbre viene del grabado. La fotógrafa Jeanine Michna-Bales sitúa su llegada a la fotografía en las décadas de 1970 y 1980.
 
+[[signac]]
+
 ## Qué significan las marcas
 
 - **2/20** es la copia número dos de una edición de veinte como máximo.
@@ -36,7 +38,7 @@ Esto no es asesoramiento jurídico. Los textos se leyeron el 28 de diciembre de 
 
 **Francia, solo para el impuesto sobre las ventas (IVA).** Una fotografía cuenta como arte si su autor la hizo, la imprimió o supervisó la impresión, la firmó y la numeró dentro de un límite de treinta copias. Esta versión es del 20 de marzo de 2024.
 
-En 2013, un tribunal de Nueva York desestimó la demanda de un comprador después de que el fotógrafo William Eggleston volviera a imprimir las mismas imágenes en otro tamaño y con otro método. Según el Center for Art Law, el tribunal entendió que los números no prometían que no fuera a haber otra edición. El comprador se había basado en un artículo de la ley distinto del que se describe arriba.
+En 2013, un tribunal de Nueva York desestimó la demanda de un comprador después de que el fotógrafo [William Eggleston](https://collections.vam.ac.uk/item/O82652/tricycle-memphis-photograph-eggleston-william/) volviera a imprimir las mismas imágenes en otro tamaño y con otro método. Según el Center for Art Law, el tribunal entendió que los números no prometían que no fuera a haber otra edición. El comprador se había basado en un artículo de la ley distinto del que se describe arriba.
 
 No se leyó ninguna ley sobre ediciones de Ucrania ni de ningún otro país.
 

@@ -1,0 +1,21 @@
+{
+	"_source": "365c1a0acffb",
+	"items": [
+		{
+			"q": "Warum sind die Ecken meiner Fotos dunkel?",
+			"a": "An den Bildrändern kommt weniger Licht an als in der Mitte, das heißt Vignettierung. Ein Teil davon verschwindet oft, wenn die Öffnung 2 bis 3 Blendenstufen kleiner ist, und jede Stufe halbiert das Licht. Auch ein dicker Filter oder eine unpassende Gegenlichtblende kann die Ecken verdecken. Viele Kameras und Bearbeitungsprogramme können sie aufhellen, und dann ist womöglich mehr Rauschen zu sehen."
+		},
+		{
+			"q": "Was sind die farbigen Linien um Äste auf meinen Fotos?",
+			"a": "Das sind Farbsäume, auch chromatische Aberration genannt. Glas bricht jede Farbe ein wenig anders. Wo Dunkel an Hell stößt, zum Beispiel ein Ast an den Himmel, kann deshalb eine dünne farbige Linie entstehen. Eine kleinere Öffnung schwächt manche davon ab, und die, die zu den Ecken hin wachsen, bleiben. Viele Kameras und Bearbeitungsprogramme können sie entfernen."
+		},
+		{
+			"q": "Wie vermeide ich Blendenflecke im Foto?",
+			"a": "Drehen Sie sich vom Licht weg, oder schatten Sie das Objektiv mit einer Gegenlichtblende oder der Hand ab, wenn das Licht außerhalb des Bildes liegt. Ein Filter bringt zusätzliche Flächen mit, die ebenfalls spiegeln können, Sie können das Foto also auch ohne ihn versuchen. Ist die Lampe oder die Sonne im Bild, wandern die Flecken, wenn Sie die Kamera bewegen."
+		},
+		{
+			"q": "Kann man gebogene Linien am Bildrand gerade machen?",
+			"a": "Ja, viele Kameras und Bearbeitungsprogramme können sie begradigen. Dabei fällt am Rand etwas weg, und es sind etwas weniger Einzelheiten zu sehen, schreibt Canon. Bei einem Canon-Modell muss die Korrektur vor dem Foto eingeschaltet sein, und bei einer RAW-Datei geht es auch später im Bearbeitungsprogramm. Wände, die schräg stehen und gerade bleiben, sind [stürzende Linien](handbook:converging-verticals)."
+		}
+	]
+}

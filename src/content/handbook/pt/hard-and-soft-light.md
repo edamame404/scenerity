@@ -80,7 +80,7 @@ O que conta é quanto do tecido está iluminado. Se a lâmpada fica logo atrás 
 - A luz dura pode deixar partes muito claras e muito escuras lado a lado, e a câmera pode perder os detalhes em uma delas.
 - A luz suave dá poucas sombras nítidas, então coisas planas podem parecer ainda mais planas. A [direção da luz](handbook:light-direction) também fica mais difícil de ver.
 - Um tecido na frente de uma lâmpada ou do sol tira parte da luz. O que aparece [nesta aula](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) tirou dois pontos, o que deixa um quarto. A foto precisa então de um tempo mais longo, de uma abertura maior ou de um ISO mais alto.
-- Os controles da edição deixam as sombras mais claras ou mais escuras, e a forma e a borda delas continuam como foram registradas. Pintar sobre a imagem pode mudar as duas. Em cópias de Bill Brandt, [um museu encontrou](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) tinta preta que deixava sombras mais densas, e algumas onde antes não havia nenhuma.
+- Os controles da edição deixam as sombras mais claras ou mais escuras, e a forma e a borda delas continuam como foram registradas. Pintar sobre a imagem pode mudar as duas. Em cópias de [Bill Brandt](https://www.moma.org/artists/740-bill-brandt), [um museu encontrou](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) tinta preta que deixava sombras mais densas, e algumas onde antes não havia nenhuma.
 
 A próxima foto tem partes muito claras e muito escuras bem próximas umas das outras.
 
@@ -99,6 +99,8 @@ Uma sombra pode sustentar uma foto sem a coisa que a produziu. Ela transforma a 
 [Em outro estudo, 67 estudantes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) olharam pequenos pedaços de imagem. Quando um dos lados era mais escuro, eles em geral tomavam uma borda nítida pelo limite de um objeto e uma borda borrada por uma sombra.
 
 [Um terceiro estudo](https://hrcak.srce.hr/305501) acompanhou os olhos de 31 pessoas que olhavam sete fotos. Em uma foto com uma pessoa e a sombra grande de uma torre, os olhos pararam mais vezes na sombra do que na pessoa. Nas outras fotos, o resultado variou. Uma área grande já reúne mais paradas só pelo tamanho, e o estudo não diz se levou isso em conta.
+
+[[people]]
 
 ## Para experimentar
 

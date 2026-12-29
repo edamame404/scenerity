@@ -22,9 +22,13 @@ In the two photos below, each scene shows most clearly where the other one is da
 
 **Sharp from front to back (focus stacking).** Each shot is focused at a different distance, and the sharp parts are joined. This is used in [close-up](handbook:close-up) work, where the sharp zone is thin.
 
+[[stack]]
+
 **A wider view (panorama).** You turn the camera slowly while it takes many frames and joins their edges.
 
-**Portrait mode on phones** also works on the picture after one press. It mainly adds blur by software. On an iPhone you can change the amount later. No photo here is known to come from a phone mode, a high-resolution mode, a panorama or a focus stack, so none is shown.
+[[panorama]]
+
+**Portrait mode on phones** also works on the picture after one press. It mainly adds blur by software. On an iPhone you can change the amount later. No photo here is known to come from a phone mode or a high-resolution mode, so none is shown.
 
 ## What it costs
 

@@ -44,7 +44,13 @@ In [zwei späteren Tests](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/) mit
 
 [Wenn Menschen die Figuren selbst platzierten](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), setzten sie solche, die zur Seite schauten, so, dass sie ins Bild hineinschauten. Figuren, die den Betrachter direkt ansahen, bekamen keinen bestimmten Platz. [Bei einem Gesicht im Profil](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf) blieb das Verhältnis zwischen dem Raum davor und dem Raum dahinter in unterschiedlich breiten Bildern etwa gleich. Von diesen beiden Studien wurden nur die Zusammenfassungen gelesen.
 
-Auf [357 alten Bildern einzelner Tiere](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) war im Durchschnitt vorn mehr Raum als hinten, deutlicher bei Tieren, die nach links gerichtet waren. Dasselbe war bei [1831 gemalten Porträts im Profil](https://doi.org/10.1111/cogs.12866) üblich (gelesen wurde nur die Zusammenfassung). Keine der beiden Studien prüft, was Betrachtern gefällt.
+Auf [357 alten Bildern einzelner Tiere](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) war im Durchschnitt vorn mehr Raum als hinten, deutlicher bei Tieren, die nach links gerichtet waren.
+
+[[dog]]
+
+Dasselbe war bei [1831 gemalten Porträts im Profil](https://doi.org/10.1111/cogs.12866) üblich (gelesen wurde nur die Zusammenfassung). Keine der beiden Studien prüft, was Betrachtern gefällt.
+
+[[portrait]]
 
 ## Zum Ausprobieren
 

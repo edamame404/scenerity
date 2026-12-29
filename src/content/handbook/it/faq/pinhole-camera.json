@@ -1,0 +1,25 @@
+{
+	"_source": "91e1f3c2b83a",
+	"items": [
+		{
+			"q": "Perché in una fotocamera stenopeica l’immagine è capovolta?",
+			"a": "La luce viaggia in linea retta, e tutta deve passare dallo stesso foro minuscolo. La luce che viene dalla cima di un albero scende attraverso il foro e cade in basso sulla parete di fondo, e quella che viene dalla base cade in alto. La destra e la sinistra si scambiano allo stesso modo."
+		},
+		{
+			"q": "Che differenza c’è tra una fotocamera stenopeica e una camera obscura?",
+			"a": "Tutte e due lasciano entrare la luce da una piccola apertura in uno spazio buio, dove appare un’immagine capovolta. La camera obscura serve per lo più a guardare quell’immagine o a ricalcarla, e la fotocamera a foro stenopeico la registra su carta fotografica o pellicola. Secondo [Wikipedia](https://en.wikipedia.org/wiki/Pinhole_camera), nel Seicento le camere oscure con un obiettivo erano molto usate come aiuto per disegnare, e le prime macchine fotografiche furono costruite su quel modello."
+		},
+		{
+			"q": "Si può trasformare una fotocamera digitale in una stenopeica?",
+			"a": "Sì, se l’obiettivo si può togliere. Al posto dell’obiettivo si mette allora un foro stenopeico, comprato o fatto in casa, su una reflex o su una mirrorless. Vedi subito ogni risultato e trovi il tempo provando. Dal foro passa così poca luce che la fotocamera deve stare ferma, e l’immagine resta poco nitida."
+		},
+		{
+			"q": "Si può fare una foto stenopeica senza camera oscura?",
+			"a": "Sì, c’è un modo lento: la luce forte scurisce la carta fotografica da sola, senza rivelatore. Una lattina con dentro questa carta resta all’aperto per giorni o mesi, e mostra il percorso del sole e le cose ferme intorno. I passaggi sono in [mesi in una sola immagine](handbook:months-in-one-picture). Per le normali esposizioni brevi la carta va sviluppata nei bagni chimici."
+		},
+		{
+			"q": "Si può guardare un’eclissi di sole con un foro stenopeico?",
+			"a": "Sì, se guardi l’immagine proiettata dal foro e tieni gli occhi lontani dal sole. La [NASA](https://science.nasa.gov/eclipses/safety/) lo descrive così: mettiti con il sole alle spalle e lascia che la sua luce passi da un piccolo foro in un cartoncino e cada su una superficie davanti a te. Lì appare una piccola immagine del sole. Non guardare il sole attraverso il foro."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "47e660e1ff93",
+	"items": [
+		{
+			"q": "Quelle est la différence entre le format 3:2 et le format 4:3 ?",
+			"a": "Une photo 3:2 est plus allongée : son grand côté mesure une fois et demie le petit, contre une fois et un tiers en 4:3. Le 3:2 est le format du film 35 mm et de beaucoup de capteurs. Le 4:3 est celui des débuts de la télévision et de beaucoup d’appareils compacts. Recadrer une photo 3:2 en 4:3 en garde 89 %."
+		},
+		{
+			"q": "Quel est le format des tirages photo ?",
+			"a": "Cela dépend de la taille du tirage. Dans les tailles courantes mesurées en pouces, un tirage de 4 × 6 (environ 10 × 15 cm) est en 3:2, un 5 × 7 (environ 13 × 18 cm) en 7:5 et un 8 × 10 (environ 20 × 25 cm) en 5:4. Une photo d’un autre format y est coupée ou entourée de bandes vides."
+		},
+		{
+			"q": "Tourner l’appareil ou recadrer en vertical, est-ce la même chose ?",
+			"a": "Non, quand vous tournez l’appareil, tout le capteur (la partie qui enregistre l’image) est utilisé et aucun pixel n’est perdu. Découper une image verticale 4:5 dans une photo horizontale 3:2 n’en laisse qu’environ la moitié. Une photo verticale montre aussi plus de choses au-dessus et au-dessous."
+		},
+		{
+			"q": "Pourquoi un site coupe-t-il une partie de ma photo ?",
+			"a": "Les endroits où l’on montre des photos ont souvent leur propre format, et une photo d’un autre format y est coupée ou entourée de bandes vides. Si vous [recadrez](handbook:cropping) la photo dans ce format avant de l’envoyer, c’est vous qui choisissez la partie qui disparaît."
+		}
+	]
+}

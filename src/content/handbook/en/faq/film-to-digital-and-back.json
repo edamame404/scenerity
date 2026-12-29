@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "q": "What does \"expose for the shadows\" mean?",
+      "a": "You measure the light in the dark part of the scene that matters to you and set the camera by that. On negative film a dark place that got too little light holds little or nothing, and a scan cannot add it. Slide film is the exception, because its bright parts are easily lost. People learn this as a habit, and we found no camera maker's page that states it as a rule."
+    },
+    {
+      "q": "Why does film keep the clouds when my digital photo has a white sky?",
+      "a": "A sensor has a hard limit, and a sky brighter than that stays empty in the file. Negative film takes extra light well: for its Gold 200, Kodak names up to three stops too much, and one stop is twice the light. Slide film has much less room, and its bright parts are easily lost too. On a digital camera the [histogram](handbook:histogram-and-clipping) shows after the first photo whether the sky is lost."
+    },
+    {
+      "q": "Can I practise for film with a digital camera?",
+      "a": "Yes, you can get used to working with one ISO and one colour setting. Fix the ISO and the white balance for a whole day, as one roll of film would, and leave the screen alone. Bright places will still come out differently, because a sensor loses them above a hard limit and negative film has more room there. How to read the scene without a screen is described in [light without a preview](handbook:light-without-preview)."
+    },
+    {
+      "q": "Do film cameras save the settings of each photo?",
+      "a": "Most older ones do not. If you want to know later what was set, write down the frame number, the opening and the time while you shoot. With such notes you can compare the scans of one scene taken with different amounts of light."
+    }
+  ]
+}

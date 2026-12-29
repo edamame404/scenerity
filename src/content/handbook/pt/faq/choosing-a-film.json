@@ -1,0 +1,25 @@
+{
+	"_source": "aa70009153ee",
+	"items": [
+		{
+			"q": "Como saber qual filme serve na minha câmera?",
+			"a": "Olhe o compartimento do filme ou o manual da câmera. Uma câmera de 35 mm usa um pequeno cartucho de metal, e esse filme também se chama 135. Uma câmera para filme 120 usa um rolo mais largo, em um carretel, junto com papel. Câmeras grandes usam chapas, uma de cada vez."
+		},
+		{
+			"q": "Quantas fotos cabem em um rolo de filme?",
+			"a": "Um rolo de 35 mm muitas vezes tem 24 ou 36 fotos. Um rolo 120 rende 12 em uma câmera de fotos quadradas de 6 por 6 cm. Em outras câmeras para filme 120, a foto é mais curta ou mais comprida, então o número muda, como mostra [tamanhos de filme e de sensor](handbook:film-and-sensor-sizes)."
+		},
+		{
+			"q": "Posso usar filme para luz do dia dentro de casa, com lâmpadas?",
+			"a": "Sim, mas sob lâmpadas das antigas um filme para luz do dia dá uma imagem quente, alaranjada. Um filtro azul na lente corrige a cor e tira luz: com ele, a Kodak indica ISO 100 para o Portra 400 sob lâmpadas de estúdio, dois pontos a menos. Também existem filmes feitos para luz de lâmpada, como o filme de cinema 500T, da Kodak."
+		},
+		{
+			"q": "Qual é a diferença entre o Kodak Gold 200 e o Portra 400?",
+			"a": "O Portra 400 precisa da metade da luz do Gold 200, o que equivale a um ponto. Os dois são filmes negativos coloridos para luz do dia e flash, e os dois passam pelo processo C-41. A ficha da Kodak para o Gold 200 fala em fotografia em geral, e a do Portra 400, em retratos, moda, natureza e viagem. Os números da própria Kodak para o grão deles estão em [sensibilidade do filme](handbook:film-speed)."
+		},
+		{
+			"q": "Posso usar filme Instax em uma câmera Polaroid?",
+			"a": "Não, os filmes Instax e Polaroid não servem um na câmera do outro. Os próprios filmes da Polaroid também são diferentes entre si: o i-Type não traz bateria dentro, por isso não funciona nas câmeras 600 antigas. Antes de comprar, veja no manual da câmera que filme ela usa."
+		}
+	]
+}

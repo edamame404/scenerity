@@ -1,0 +1,21 @@
+{
+	"_source": "824b6c5136ce",
+	"items": [
+		{
+			"q": "Serve un esposimetro per fotografare su pellicola?",
+			"a": "No, alla luce del giorno può sostituirlo la tabella della luce nella scheda tecnica della pellicola. Si basa sulle ombre: per il sole con ombre nette, Kodak dà 1/500 di secondo a f/11 per Portra 400. Per stanze, serate e luci di scena la tabella non ha righe, e lì un esposimetro o una fotocamera digitale impostata sullo stesso ISO ti dà un punto di partenza."
+		},
+		{
+			"q": "Posso usare una fotocamera digitale come esposimetro per la pellicola?",
+			"a": "Sì, come punto di partenza. Imposta la fotocamera digitale sull’ISO della tua pellicola, fotografa la scena e riporta il tempo e l’apertura sulla fotocamera a pellicola. Lo schermo digitale mostra come un sensore tratta le parti chiare, e la pellicola le tratta in modo diverso. Per vedere quanto le due coincidono, riprendi la stessa veduta con i valori misurati, con uno stop in meno e con uno stop in più, e confronta la pellicola sviluppata."
+		},
+		{
+			"q": "Che cosa succede se la pellicola prende troppa o troppo poca luce?",
+			"a": "Sulla pellicola negativa troppo poca luce fa perdere dettagli nelle ombre. La luce in più fa meno danni: per Gold 200 Kodak indica un intervallo che va da due stop in meno a tre stop in più. Una diapositiva con troppa luce diventa slavata e pallida, e la scheda di Kodak per la pellicola per diapositive Ektachrome E100 non indica un intervallo di questo tipo."
+		},
+		{
+			"q": "Ci si può fidare dell’esposimetro di una vecchia fotocamera?",
+			"a": "Puoi controllarlo con una fotocamera digitale: punta tutte e due sulla stessa parete illuminata in modo uniforme, con lo stesso ISO e la stessa apertura, e confronta i tempi. Conta anche la [pila](handbook:old-camera-batteries), perché un tipo diverso può spostare quello che indica l’esposimetro. Un vecchio esposimetro ha anche un limite inferiore. Al crepuscolo inoltrato la lancetta della Olympus OM-1 può ancora muoversi anche se l’esposimetro non funziona più."
+		}
+	]
+}

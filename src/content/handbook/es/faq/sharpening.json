@@ -1,0 +1,21 @@
+{
+	"_source": "e23051fd016a",
+	"items": [
+		{
+			"q": "¿Se puede arreglar una foto borrosa aumentando la nitidez?",
+			"a": "No. Aumentar la nitidez hace que los bordes se vean mejor y no añade ningún detalle nuevo, así que una foto desenfocada sigue desenfocada. Algunos programas tienen una herramienta aparte que intenta deshacer el desenfoque del objetivo. El manual de darktable dice que la suya no puede corregir el desenfoque causado por el movimiento."
+		},
+		{
+			"q": "¿Qué diferencia hay entre claridad y nitidez?",
+			"a": "La nitidez actúa sobre bordes finos, como el pelo o las ramitas, y la claridad, sobre zonas más anchas, como pliegues, nubes o bloques de piedra. Las dos oscurecen el lado oscuro de un borde y aclaran el lado claro. La claridad puede hacer que la piel parezca más áspera, y puede llevar las partes claras y oscuras al blanco y al negro puros."
+		},
+		{
+			"q": "¿Para qué sirve borrar neblina (dehaze)?",
+			"a": "Borrar neblina busca un velo pálido sobre las cosas lejanas y quita una parte. En algunos programas, el control funciona también en el otro sentido y añade bruma. El manual de darktable advierte de que una foto a la que no le queda nada de neblina puede parecer plana y poco natural."
+		},
+		{
+			"q": "¿Por qué salen líneas claras alrededor de las cosas en mi foto?",
+			"a": "Un aumento fuerte de la nitidez dibuja líneas claras u oscuras a lo largo de los bordes, y esas líneas se llaman halos. En un JPEG ya guardado se quedan. Los autores de un estudio señalan que una línea que se veía bien puede llegar a molestar cuando la imagen se reduce o se mira desde otra distancia. En su prueba con 15 personas, los límites variaron mucho de una persona a otra."
+		}
+	]
+}

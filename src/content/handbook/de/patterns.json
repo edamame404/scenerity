@@ -1,5 +1,5 @@
 {
-	"_source": "da7c3085cff4",
+	"_source": "e525451d5ecd",
 	"title": "Muster, Rhythmus und Oberflächenstruktur",
 	"summary": "Wiederholte Formen können ein Bild gleichmäßig füllen. Ein einzelnes anderes Element unterbricht die Reihe und zieht die Aufmerksamkeit auf sich.",
 	"figures.dome.caption": "Quadratische Vertiefungen in Ringen, ein Ring über dem anderen. In der Mitte des Fotos ist eine Vertiefung im untersten vollständigen Ring fast doppelt so breit wie eine im obersten vollständigen Ring. Die Reihen sind außerdem gebogen, und alle laufen über die Ränder hinaus.",
@@ -22,7 +22,14 @@
 	"figures.ivy.steps.2.note": "Das dunkle Fenster ist die größte Fläche ohne helle Blätter.",
 	"figures.ivy.edit": "zwei gleich große Ausschnitte. Jeder behält etwa 22 Prozent des veröffentlichten Fotos.",
 	"figures.ivy.caption": "Dieselbe Wand mit und ohne Unterbrechung im Muster.",
-	"figures.bottle.caption": "Reihen von Flaschen mit fast derselben Form. Auch die Flasche auf der Theke hat diese Form, aber es steht abseits der Reihen, wirkt größer und hat schärfere Kanten als die Flaschen links.",
+	"figures.bottle.caption": "Reihen von Flaschen mit fast derselben Form. Auch die Flasche auf der Theke hat diese Form, aber sie steht abseits der Reihen, wirkt größer und hat schärfere Kanten als die Flaschen links.",
 	"figures.stump.caption": "Mehrere Oberflächenstrukturen nebeneinander. Das Moos ist weich und fein, das geschnittene Holz hat gebogene Linien und Risse, und die Außenseite des Baumstumpfs ist rau. Das Gras dahinter ist unscharf, deshalb ist seine Struktur schwächer.",
-	"figures.mesh.caption": "Ein Fliegengitter ist fein und regelmäßig, also etwas, das falsche Streifen verursachen kann. In voller Größe waren auf diesem Foto keine zu sehen. Wenn Sie hier breite Bänder bemerken, können sie daher kommen, wie Ihr Bildschirm das Bild verkleinert."
+	"figures.mesh.caption": "Ein Fliegengitter ist fein und regelmäßig, also etwas, das falsche Streifen verursachen kann. In voller Größe waren auf diesem Foto keine zu sehen. Wenn Sie hier breite Bänder bemerken, können sie daher kommen, wie Ihr Bildschirm das Bild verkleinert.",
+	"figures.arranged.alt": "Ein altes, bräunliches Foto von Glasgefäßen auf drei Regalbrettern, vor dunklem Hintergrund. Auf dem oberen Brett stehen fünf Stücke und auf den beiden unteren je sieben, alle mit Abstand zueinander.",
+	"figures.arranged.caption": "Ordentlich angeordnete Gegenstände, ein für diesen Artikel ausgesuchtes Beispiel. Auf jedem Brett steht ein Stück in der Mitte, und zu den Stücken links davon gibt es rechts ähnliche. Dieses Foto kam in der Studie nicht vor.",
+	"figures.dots.items.0.label": "Spiegelsymmetrie",
+	"figures.dots.items.0.alt": "Eine weiße Scheibe mit grauen und schwarzen Punkten in verschiedenen Größen, elf auf jeder Seite. Die Punkte rechts sind das Spiegelbild der Punkte links.",
+	"figures.dots.items.1.label": "Einfache Wiederholung",
+	"figures.dots.items.1.alt": "Eine weiße Scheibe derselben Art. Links steht eine geschlängelte senkrechte Reihe aus elf grauen und schwarzen Punkten, und rechts steht dieselbe Reihe noch einmal, nicht gespiegelt.",
+	"figures.dots.caption": "Zwei der Muster, die in der Übersichtsarbeit gezeigt werden, für diesen Artikel neu gezeichnet. Bei dem einen spiegelt die rechte Hälfte die linke, bei dem anderen steht dieselbe Punktgruppe zweimal nebeneinander. Die Übersichtsarbeit nennt sie Spiegelung (reflection) und Verschiebung (translation)."
 }

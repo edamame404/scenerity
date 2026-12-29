@@ -1,0 +1,21 @@
+{
+	"_source": "c389567a0e4e",
+	"items": [
+		{
+			"q": "¿Qué forma debe tener un histograma?",
+			"a": "Ninguna forma es una meta, porque el gráfico solo muestra cuánto hay de cada tono en la foto. La nieve lo lleva a la derecha, y una calle de noche, a la izquierda, mientras que la niebla forma una sola colina estrecha en el centro. En un estudio con 24 personas, los autores escribieron que el histograma por sí solo no da información suficiente sobre la exposición de una foto."
+		},
+		{
+			"q": "¿Por qué parpadean partes de mi foto en la pantalla de la cámara?",
+			"a": "El parpadeo marca zonas que son casi blanco puro o casi negro puro, donde puede haberse perdido el detalle. Algunas cámaras colorean esas zonas en lugar de hacerlas parpadear, y la OM System OM-1 Mark II permite ajustar dónde empieza el aviso. En la mayoría de las cámaras se calcula a partir de la imagen terminada, así que un archivo RAW puede conservar todavía detalle ahí."
+		},
+		{
+			"q": "¿Qué son las rayas que aparecen sobre las zonas claras en la pantalla de la cámara?",
+			"a": "Son un aviso que se llama patrón cebra: la cámara dibuja rayas sobre todas las partes que superan un nivel de luminosidad elegido por ti. Viene de las cámaras de vídeo. Las rayas por sí solas no te dicen que se haya perdido el detalle, porque el nivel lo fijas tú."
+		},
+		{
+			"q": "¿Por qué una flor roja pierde el detalle si el histograma parece normal?",
+			"a": "Un gráfico que solo mide la luminosidad puede pasar por alto un único color que ha llegado al máximo, como el rojo de una flor. Entonces los pétalos pierden el detalle aunque no se vea nada en el borde del gráfico. Los gráficos separados de rojo, verde y azul lo muestran, si tu cámara o tu editor los tienen."
+		}
+	]
+}

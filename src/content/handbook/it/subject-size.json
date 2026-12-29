@@ -1,5 +1,5 @@
 {
-	"_source": "0827e2b5c863",
+	"_source": "77d6f28c3c68",
 	"title": "Quanto è grande il soggetto",
 	"summary": "Avvicinarsi riempie l’inquadratura di dettagli. Restare lontano mostra il luogo intorno. Alcuni studi collegano la grandezza che piace alle persone in un’immagine alla grandezza reale della cosa.",
 	"figures.stump.items.0.label": "Con l’erba intorno",
@@ -11,5 +11,7 @@
 	"figures.pears.items.0.note": "I sette frutti in fila occupano circa un decimo della larghezza. Nell’inquadratura ci sono il terreno e i cespugli.",
 	"figures.pears.items.1.label": "Focale più lunga",
 	"figures.pears.items.1.note": "Gli stessi sette occupano quasi un terzo della larghezza. Le spine e i puntini bianchi si vedono meglio, e il terreno è fuori dall’inquadratura.",
-	"figures.pears.caption": "Una pianta fotografata due volte, prima con una focale più corta e poi, usando lo zoom, con una più lunga. Il riquadro mostra più o meno che cosa entra nella seconda foto. Lì la fotocamera è anche girata un po’ più a destra. I fusti piatti si sovrappongono quasi allo stesso modo in tutte e due."
+	"figures.pears.caption": "Una pianta fotografata due volte, prima con una focale più corta e poi, usando lo zoom, con una più lunga. Il riquadro mostra più o meno che cosa entra nella seconda foto. Lì la fotocamera è anche girata un po’ più a destra. I fusti piatti si sovrappongono quasi allo stesso modo in tutte e due.",
+	"figures.elephant.alt": "Una vecchia incisione: un elefante visto di lato. Va quasi da un bordo all’altro dell’immagine e occupa la maggior parte dell’altezza. Lontano, dietro di lui, ci sono piccole capanne e palme.",
+	"figures.elephant.caption": "Un elefante di Thomas Bewick, uno degli esempi stampati nello studio sulle vecchie immagini di animali, occupa circa il 96 per cento della larghezza. In 218 immagini di Bewick la media era dell’82 per cento. Un animale che nella realtà è lungo un metro in più occupava in media circa il 2 per cento in più."
 }

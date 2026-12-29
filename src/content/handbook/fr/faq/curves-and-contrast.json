@@ -1,0 +1,25 @@
+{
+	"_source": "a5e0d81f3105",
+	"items": [
+		{
+			"q": "À quoi sert une courbe en S sur une photo ?",
+			"a": "Elle donne plus de contraste aux tons moyens et en retire un peu aux plus sombres et aux plus clairs. La ligne est raide au milieu et plate aux deux bouts, comme la lettre S. Dans la partie raide, le grain et le bruit se renforcent en même temps que les détails."
+		},
+		{
+			"q": "Quelle est la différence entre les niveaux et les courbes ?",
+			"a": "Les niveaux ont trois réglages, pour le noir, pour le blanc et pour le milieu, alors qu’une courbe permet de placer des points n’importe où sur la ligne. Avec une courbe, vous pouvez donc ne déplacer que les tons que vous choisissez. Les deux outils se recoupent : déplacer vers l’intérieur les réglages du noir et du blanc des niveaux revient à rendre plus raide une courbe droite."
+		},
+		{
+			"q": "Comment obtenir un effet délavé et mat ?",
+			"a": "Relevez l’extrémité en bas à gauche de la courbe, et le noir devient gris. Plus elle monte, plus les parties les plus sombres pâlissent. Le reste de la ligne devient plus plat, et la photo perd donc aussi un peu de contraste."
+		},
+		{
+			"q": "Pourquoi ma photo est-elle terne et délavée ?",
+			"a": "Ses tons clairs et sombres sont peut-être proches les uns des autres : c’est ce que veut dire un contraste faible. Un curseur de contraste les éloigne partout à la fois, et une courbe ne déplace que les tons que vous choisissez. Les goûts diffèrent : dans une étude de 2024 avec 22 personnes, un groupe préférait un contraste plus faible, un autre un contraste beaucoup plus fort, et le troisième restait près de l’original."
+		},
+		{
+			"q": "Pourquoi les couleurs deviennent-elles plus fortes quand j’augmente le contraste ?",
+			"a": "Une courbe qui déplace ensemble le rouge, le vert et le bleu change en général aussi l’intensité des couleurs. Certains logiciels ont une courbe à part pour la luminosité seule. On peut aussi ramener les couleurs à une intensité plus faible avec la [saturation](handbook:colour-sliders)."
+		}
+	]
+}

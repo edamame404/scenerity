@@ -38,6 +38,8 @@ Le persone valutano con più precisione la direzione delle linee orizzontali e v
 
 In uno studio [le persone hanno valutato](https://doi.org/10.1068/p2352) otto quadri di Mondrian, ciascuno mostrato in otto posizioni. Hanno preferito le versioni con linee orizzontali e verticali. Hanno preferito anche la posizione scelta dal pittore, e ruotare un quadro ne cambia pure l’equilibrio, quindi le linee potrebbero non essere l’unico motivo.
 
+[[mondrian]]
+
 In [uno studio del 2026](https://doi.org/10.64898/2026.07.22.739875), 250 persone hanno valutato disposizioni di quattro rombi. Le disposizioni oblique sembravano più in movimento, più profonde e meno stabili. È una versione preliminare, non ancora indicata come verificata da altri scienziati.
 
 [Un altro studio ha confrontato](https://link.springer.com/article/10.3758/BF03195007) le due direzioni oblique. Le donne preferivano più spesso le linee che salgono verso destra, gli uomini quelle che scendono verso destra. Gli autori non hanno saputo dire perché. Di questi quattro studi, per questa pagina sono stati letti solo i riassunti (abstract).

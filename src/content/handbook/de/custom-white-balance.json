@@ -1,5 +1,5 @@
 {
-	"_source": "1c8d512aefc3",
+	"_source": "78c4c35030c2",
 	"title": "Weiß selbst messen",
 	"summary": "Sie zeigen der Kamera im selben Licht eine graue oder weiße Karte. Graues erscheint dann ohne Tönung, und auch die warme Farbe einer Lampe oder eines Sonnenuntergangs verschwindet.",
 	"figures.swan.steps.0.label": "Wie veröffentlicht",
@@ -17,5 +17,7 @@
 	"figures.swan.edit": "Rot, Grün und Blau wurden im ganzen Bild verstärkt oder abgeschwächt, bis die markierte Stelle keine Tönung mehr hatte.",
 	"figures.swan.caption": "Eine Nachahmung der Messung an drei Stellen, aus dem fertigen Foto gemacht. Sie zeigt nicht, was die Kamera vor Ort gemessen hätte.",
 	"figures.canopy.alt": "Ein weißes Dach aus vielen Schichten, von unten vor bewölktem Himmel gesehen. Ein Punkt ist auf der flachen Vorderseite markiert, ein zweiter rechts auf der gewölbten Unterseite.",
-	"figures.canopy.caption": "Zwei Punkte auf ein und demselben weißen Dach. Im veröffentlichten Foto ist die Vorderseite fast genau grau, und die Unterseite geht ins Gelbliche. Ob der Unterschied vom Licht oder von der Oberfläche kommt, verrät das Foto nicht."
+	"figures.canopy.caption": "Zwei Punkte auf ein und demselben weißen Dach. Im veröffentlichten Foto ist die Vorderseite fast genau grau, und die Unterseite geht ins Gelbliche. Ob der Unterschied vom Licht oder von der Oberfläche kommt, verrät das Foto nicht.",
+	"figures.chart.alt": "Ein schwarzes Etui, aufgeklappt auf einem Holztisch, mit Reihen kleiner farbiger Quadrate. Die untere Hälfte hat vier Reihen zu je sechs Quadraten, und die letzte Reihe geht von Weiß über Grautöne bis Schwarz. Die obere Hälfte hat acht kräftige Farben, zwei Reihen blasser Quadrate und eine Reihe mit fast schwarzen und fast weißen.",
+	"figures.chart.caption": "Ein Beispiel für eine Farbkarte, hier als Etui zum Aufklappen. Die untere Hälfte hat 24 Felder: drei Reihen mit Farben und eine Reihe von Weiß bis Schwarz."
 }

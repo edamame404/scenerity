@@ -16,6 +16,8 @@ Przy skanerach podaje się liczbę pikseli na cal kliszy (ppi, często nazywaną
 - Epson V850, skaner płaski: 6400 na pudełku, w teście około 2300, a z innym programem około 2600.
 - Plustek 8200i, skaner do klisz: 7200 na pudełku, w teście około 3250, i to tylko przy skanowaniu z ustawieniem 7200.
 
+[[bars]]
+
 Oba wyniki pochodzą z jednej strony internetowej. Plusteka zmierzono na poprzednim modelu, który jest zbudowany z tych samych części.
 
 [[detail]]

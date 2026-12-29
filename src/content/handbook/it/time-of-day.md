@@ -24,9 +24,13 @@ Dipende dalla stagione e da quanto sei a nord o a sud. Questa tabella dà l’al
 
 **Sole alto.** Le ombre sono corte e stanno sotto le cose. In una giornata limpida la luce è forte, e la differenza tra sole e ombra è grande. La luminosità cambia lentamente: con il sole a 60 gradi un terreno in piano riceve solo circa il doppio della luce che riceve a 30 gradi ([tabella per un cielo sereno](https://stjarnhimlen.se/comp/radfaq.html)).
 
-**Sole basso.** La luce arriva di lato, quindi le ombre si allungano e si vede la trama delle superfici. Lungo il percorso ha attraversato più aria, che toglie buona parte del blu, e il colore diventa più caldo. Con il sole a 10 gradi la luce attraversa [5,6 volte più aria](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) che a picco dall’alto. Anche il sole diretto è più debole, quindi la luce del cielo riempie di più le ombre e [il contrasto cala](https://en.wikipedia.org/wiki/Golden_hour_(photography)). Il periodo subito dopo l’alba e prima del tramonto si chiama ora d’oro. André Kertész usò un sole basso come questo in [una foto di un villaggio del 1924](https://clevelandart.org/art/2021.114).
+**Sole basso.** La luce arriva di lato, quindi le ombre si allungano e si vede la trama delle superfici. Lungo il percorso ha attraversato più aria, che toglie buona parte del blu, e il colore diventa più caldo. Con il sole a 10 gradi la luce attraversa [5,6 volte più aria](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) che a picco dall’alto. Anche il sole diretto è più debole, quindi la luce del cielo riempie di più le ombre e [il contrasto cala](https://en.wikipedia.org/wiki/Golden_hour_(photography)).
 
 [[edge]]
+
+Il periodo subito dopo l’alba e prima del tramonto si chiama ora d’oro. André Kertész usò un sole basso come questo in [una foto di un villaggio del 1924](https://clevelandart.org/art/2021.114).
+
+[[park]]
 
 Tra le case o tra le colline il sole lascia prima il terreno e per ultimi i tetti.
 

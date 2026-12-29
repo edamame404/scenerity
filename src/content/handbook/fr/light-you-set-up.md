@@ -63,6 +63,8 @@ Une fenêtre ne se déplace pas : ce sont le sujet et l’appareil qui bougent.
 
 Les conseils diffèrent. Le guide de Fujifilm éclaircit le côté sombre du visage avec un carton blanc ou une feuille d’aluminium. [Un photographe sur le site de Nikon](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/using-shadows-and-light-in-your-photographs) n’utilise que la lumière de la fenêtre, règle l’exposition pour elle et garde les ombres comme contraste.
 
+[[window]]
+
 ## Un carton blanc
 
 Tenez un carton blanc du côté opposé à la lampe, juste hors du cadre. Il reçoit une partie de la lumière et la renvoie dans les ombres. Plus il est près, plus il les éclaircit. D’après notre calcul, un carton de 42 centimètres sur 59, éclairé partout de la même façon et tourné vers le sujet, lui envoie cette part de la lumière que l’on trouve tout contre le carton :
@@ -123,7 +125,7 @@ Les lampes halogènes et les autres lampes photo à filament deviennent très ch
 
 [Une étude de 2020](https://history.siggraph.org/learning/enlighten-me-importance-of-brightness-and-shadow-for-character-emotion-and-appeal-by-wisessing-zibrek-cunningham-dingliana-and-mcdonnell/) a fait varier la lumière principale et la lumière d’appoint sur des visages de personnages animés. Une lumière plus vive les rendait plus attrayants dans toutes ses expériences, et la lumière changeait la force que semblaient avoir leurs émotions. Seul le résumé a été lu, et il n’indique pas le nombre de personnes. On n’a trouvé aucun test de la lumière d’appoint avec des photographies de vraies personnes.
 
-[Une étude de 2017](https://doi.org/10.1167/17.8.2) a montré des photos d’une théière, d’une orange et d’une balle de tennis, dont une éclairée autrement : la lumière était plus douce ou plus dure, ou deux lampes formaient entre elles un autre angle. Pour la trouver, les gens s’appuyaient surtout sur les ombres projetées par les objets et sur les points brillants. Après le premier coup d'œil, leur regard allait surtout vers les ombres. Là aussi, seul un résumé sans nombre de personnes a été lu.
+[Une étude de 2017](https://doi.org/10.1167/17.8.2) a montré des photos d’une théière, d’une orange et d’une balle de tennis, dont une éclairée autrement : la lumière était plus douce ou plus dure, ou deux lampes formaient entre elles un autre angle. Pour la trouver, les gens s’appuyaient surtout sur les ombres projetées par les objets et sur les points brillants. Après le premier coup d’œil, leur regard allait surtout vers les ombres. Là aussi, seul un résumé sans nombre de personnes a été lu.
 
 ## À essayer
 

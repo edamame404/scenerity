@@ -2,13 +2,15 @@
 
 La photographie de guerre montre les conflits armés et ce qu’ils font aux personnes et aux lieux. Les hôpitaux, les rues vides et les années qui suivent en font aussi partie.
 
-Aucune photo de guerre n’est montrée ici. Certaines des pages en lien contiennent des images de personnes blessées ou mortes. Les photographes qui documentent la guerre de la Russie contre l’Ukraine ont [leur propre article](handbook:ukrainian-war-photographers).
+Les photos de guerre montrées ici datent de 1855, et personne n’y est blessé. Certaines des pages en lien contiennent des images de personnes blessées ou mortes. Les photographes qui documentent la guerre de la Russie contre l’Ukraine ont [leur propre article](handbook:ukrainian-war-photographers).
 
 [[window]]
 
 ## Comment cela a commencé
 
 En 1855, [Roger Fenton](https://blogs.loc.gov/picturethis/2017/03/witness-to-history-roger-fentons-photographs-of-the-crimean-war/) a travaillé en Crimée avec un fourgon qui lui servait de chambre noire. Ses temps de pose étaient trop longs pour les combats, et il n’a pas montré les morts. En 1862, aux États-Unis, Alexander Gardner a photographié [le champ de bataille d’Antietam](https://www.nps.gov/anti/learn/historyculture/photography.htm) avant que les morts soient enterrés. Les journaux ne pouvaient pas encore imprimer de photos : leurs lecteurs ont donc vu des gravures sur bois.
+
+[[van]]
 
 Plus tard, des photographes se sont approchés davantage :
 
@@ -25,6 +27,9 @@ Une photo peut montrer que quelque chose était là, et d’autres peuvent l’e
 Les termes sont expliqués dans [réelle, retouchée ou générée](handbook:real-edited-or-generated).
 
 - **Très probablement mise en scène.** Fenton a pris [deux photos d’une même route](https://publicdomainreview.org/collection/roger-fenton-valley-of-the-shadow-of-death/), avec des boulets de canon dessus et sans. De petites pierres sur la pente laissent penser que celle avec les boulets a été prise en second. On ne sait pas qui les a déplacés.
+
+[[road]]
+
 - **Mise en scène, avec une fausse légende.** À Gettysburg, en 1863, Gardner et Timothy O’Sullivan [ont déplacé un soldat mort](https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter/) et l’ont photographié une nouvelle fois. Les Archives nationales des États-Unis disent que l’histoire racontée par la légende est impossible.
 - **Non tranchée.** The Falling Soldier (Mort d’un soldat républicain) de Capa, 1936, a longtemps été située à Cerro Muriano. Le chercheur José Manuel Susperregui [a comparé les collines](https://www2.oberlin.edu/faculty/sfaber/FallingSoldier.pdf), la situe près d’Espejo et pense que la scène a été posée. Une conservatrice des archives de Capa n’était [pas convaincue](https://www.nzherald.co.nz/world/battlelines-redrawn-over-war-photo/6QUGVWPHAYLNXWZ3W7RLAONOYQ/) en 2009. La mise en scène n’est pas prouvée.
 - **Réelle, auteur contesté.** Personne ne met en doute l’authenticité de The Terror of War, prise au Vietnam en 1972. L’Associated Press [continue de l’attribuer à Nick Ut](https://ny1.com/nyc/all-boroughs/ap-top-news/2025/05/06/associated-press-finds-no-definitive-evidence-to-change-credit-for-famous-vietnam-war-photo). World Press Photo [a suspendu cette attribution en 2025](https://www.worldpressphoto.org/news/2025/authorship-attribution-suspended-for-the-terror-of-war). L’organisation a dit que deux autres photographes se trouvaient peut-être à un endroit plus vraisemblable, mais n’a attribué la photo à aucun des deux.

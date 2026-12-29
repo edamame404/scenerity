@@ -1,0 +1,25 @@
+{
+	"_source": "c9d0714eb1b0",
+	"items": [
+		{
+			"q": "Was ist der Unterschied zwischen Muster und Textur?",
+			"a": "Ein Muster besteht aus Dingen, die man zählen kann, etwa Fenstern, Fliesen oder Stühlen. Textur, auch Oberflächenstruktur genannt, ist das Aussehen einer Oberfläche, rau oder glatt, und ihre Einzelheiten sind zu klein, um sie einzeln zu zählen. Eine Reihe Baumstämme ist ein Muster, und die Rinde an einem davon ist eine Textur."
+		},
+		{
+			"q": "Warum sind auf meinem Foto Wellenstreifen auf der Kleidung?",
+			"a": "Das feine Gewebe des Stoffs gerät mit dem Raster des Kamerasensors in Konflikt, und es erscheinen Streifen, die es in der Szene nicht gab. Das heißt Moiré. [Nikon schlägt vor](https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/moire-false-color), die Kamera etwas zu drehen, den Standort, den Zoom (die Brennweite) oder den Fokus zu ändern oder eine kleinere Öffnung des Objektivs (Blende) zu verwenden. Sehen Sie sich das Foto auch in voller Größe an, denn ein Bildschirm, der es verkleinert, kann eigene Streifen hinzufügen."
+		},
+		{
+			"q": "Wie lasse ich ein Muster auf dem Foto endlos wirken?",
+			"a": "Lassen Sie es über alle vier Bildränder hinauslaufen, dann kann es so wirken, als ginge es außerhalb des Fotos weiter. Ist ein Ende im Bild, sehen Sie eine Gruppe von Dingen an einem bestimmten Ort. Ein so gefülltes Bild zeigt womöglich nicht mehr, wie groß die Dinge sind oder wo sie sich befinden."
+		},
+		{
+			"q": "Wie fotografiere ich eine Wand oder einen Stein so, dass die Oberfläche rau aussieht?",
+			"a": "Fotografieren Sie, wenn das Licht von der Seite kommt. Es streift über die Oberfläche und gibt jeder Unebenheit einen kleinen Schatten. Bei einer Außenwand kann das bei tief stehender Sonne der Fall sein. Aus der Nähe kommen feinere Einzelheiten zum Vorschein."
+		},
+		{
+			"q": "Warum fällt es auf, wenn in einer Reihe ein Ding anders ist?",
+			"a": "Weil alles ringsum gleich ist. In [Suchtests](https://doi.org/10.1016/0010-0285%2880%2990005-5) fanden Menschen ein Ding, das sich in einem einfachen Merkmal wie Farbe oder Richtung unterschied, unter wenigen und unter vielen anderen etwa gleich schnell. Ihnen war allerdings gesagt worden, wonach sie suchen sollten, und es wurde kein Test mit einem unterbrochenen Muster auf Fotografien gefunden."
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "q": "Do I need a light meter to shoot film?",
+      "a": "No, in daylight the light table from the film's data sheet can take its place. It goes by the shadows: for sun with distinct shadows, Kodak gives 1/500 of a second at f/11 for Portra 400. For rooms, evenings and stage light the table has no lines, and there a meter or a digital camera set to the same ISO gives you a starting point."
+    },
+    {
+      "q": "Can I use a digital camera as a light meter for film?",
+      "a": "Yes, as a starting point. Set the digital camera to the ISO of your film, photograph the scene and copy the time and the opening to the film camera. The digital screen shows how a sensor handles the bright parts, and film handles them differently. To see how far the two agree, take one view as measured, one stop less and one stop more, and compare the developed film."
+    },
+    {
+      "q": "What happens if film gets too much or too little light?",
+      "a": "On negative film, too little light costs detail in the shadows. Extra light does less harm: for Gold 200, Kodak names a range from two stops too little to three stops too much. A slide becomes thin and pale with too much light, and Kodak's sheet for the slide film Ektachrome E100 names no such range."
+    },
+    {
+      "q": "Can I trust the light meter in an old camera?",
+      "a": "You can check it against a digital camera: point both at the same evenly lit wall with the same ISO and opening, and compare the times. The [battery](handbook:old-camera-batteries) matters, because a different type can shift what the meter shows. An old meter also has a lower limit. In deep dusk the needle of the Olympus OM-1 may still move although the meter no longer works."
+    }
+  ]
+}

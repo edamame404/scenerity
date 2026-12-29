@@ -34,6 +34,8 @@ Dei bordi che si avvicinano tra loro con la distanza si parla in [punti di fuga]
 
 **Aria limpida o foschia.** La foschia separa i piani con la chiarezza dei toni. Nell’aria limpida una collina lontana conserva più dettagli e più colore.
 
+[[painted-distance]]
+
 **Un piano solo.** Un muro visto di fronte, o soltanto colline lontane, danno pochi segni di profondità. La foto sembra più piatta.
 
 ## Che cosa costa
@@ -44,7 +46,9 @@ Dei bordi che si avvicinano tra loro con la distanza si parla in [punti di fuga]
 
 ## Una mappa delle distanze
 
-Una mappa di profondità è un’immagine in cui ogni punto indica una distanza, per esempio chiaro per vicino e scuro per lontano. Alcuni programmi sanno stimarne una da una sola foto. Una stima di questo tipo può essere sbagliata. In questa pagina non ci sono mappe di profondità.
+Una mappa di profondità è un’immagine in cui ogni punto indica una distanza, per esempio chiaro per vicino e scuro per lontano. Alcuni programmi sanno stimarne una da una sola foto. Una stima di questo tipo può essere sbagliata.
+
+[[depth-map]]
 
 ## Che cosa è emerso dagli studi
 

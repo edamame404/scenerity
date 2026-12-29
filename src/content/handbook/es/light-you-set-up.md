@@ -63,6 +63,8 @@ Una ventana no se puede mover, así que se mueven el motivo y la cámara. Pon a 
 
 Los consejos varían. La guía de Fujifilm aclara el lado oscuro de la cara con una cartulina blanca o papel de aluminio. [Un fotógrafo en la web de Nikon](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/using-shadows-and-light-in-your-photographs) usa solo la luz de la ventana, ajusta la exposición para ella y deja las sombras como contraste.
 
+[[window]]
+
 ## Una cartulina blanca
 
 Sujeta una cartulina blanca en el lado contrario a la lámpara, justo fuera del encuadre. Recoge parte de la luz y la devuelve a las sombras. Cuanto más cerca está, más las aclara. Según nuestro cálculo, con una cartulina de 42 por 59 centímetros iluminada por igual y orientada hacia el motivo, llega esta parte de la luz que habría justo al lado de la cartulina:

@@ -4,7 +4,7 @@ A crítica fotográfica é uma conversa sobre uma foto em que alguém diz o que 
 
 ## Fazer uma pergunta que tenha resposta
 
-A pergunta “Você gosta?” pode ser respondida com sim ou não. Uma pergunta mais estreita traz de volta algo que você pode usar:
+A pergunta “Você gosta?” pode ser respondida com sim ou não. Uma pergunta mais específica traz de volta algo que você pode usar:
 
 - Para onde você olha primeiro, e para onde vai depois?
 - O que você acha que está acontecendo aqui?

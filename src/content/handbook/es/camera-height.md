@@ -44,6 +44,8 @@ En [un estudio de 1987](https://doi.org/10.3758/bf03197032), los personajes de h
 
 [En un tercero, 84 estudiantes](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00306/full) calcularon a ojo la estatura de una persona vista por una cámara web, y les pareció unos 4 centímetros más alta con la cámara baja que con la cámara alta. En 42 conversaciones por vídeo seguidas de un juego con dinero, el 67 % de quienes aparecían desde abajo eligió la opción que les pagaba más, frente al 38 % de sus compañeros, que aparecían desde arriba. Contado por parejas, el resultado fue menos seguro.
 
+[[webcam]]
+
 Ninguno de los estudios leídos aquí puso a prueba edificios ni paisajes. En un [trabajo académico de estudiante de 2017](https://digital.sandiego.edu/honors_theses/42/), la comida fotografiada en ángulo se valoró como más sabrosa y atractiva que la fotografiada en vertical desde arriba. Las fotos en vertical desde arriba hacían que la marca pareciera más moderna. Solo se leyó el resumen, que no dice cuántas personas participaron.
 
 ## Para probar

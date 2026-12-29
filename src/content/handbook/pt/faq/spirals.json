@@ -1,0 +1,21 @@
+{
+	"_source": "1d0f8bb8819d",
+	"items": [
+		{
+			"q": "Como saber se uma espiral na foto é uniforme ou crescente?",
+			"a": "Olhe para as distâncias entre as voltas ao longo de uma linha reta que parte do centro. Em uma espiral uniforme (de Arquimedes), como um tapete enrolado, as distâncias são sempre iguais. Em uma crescente (logarítmica), cada volta é mais larga que a anterior sempre o mesmo número de vezes. Para verificar isso, você precisa de mais de duas voltas completas no quadro."
+		},
+		{
+			"q": "Uma escada em caracol é mesmo uma espiral?",
+			"a": "No sentido exato, não: ela é uma hélice, a curva de uma mola, porque sobe enquanto gira. Na matemática, uma espiral é plana, e [uma escada feita assim](https://en.wikipedia.org/wiki/Spiral_stairs) não serviria para subir. Em uma foto tirada bem na direção do eixo, a escada de fato se achata em uma espiral de verdade, já que as voltas mais distantes parecem menores."
+		},
+		{
+			"q": "Como fotografar uma escada em caracol para a espiral aparecer?",
+			"a": "A espiral aparece quando a câmera olha bem na direção do eixo da escada, do chão para cima ou do alto para baixo. Um passo para o lado deixa a curva desigual e pode esconder parte dela. Para ter essa vista, muitas vezes é preciso deitar no chão ou se debruçar sobre um corrimão."
+		},
+		{
+			"q": "Quais espirais as pessoas acham mais bonitas?",
+			"a": "Os gostos variam, e nenhum tipo saiu na frente. Quando [118 pessoas deram notas a espirais desenhadas](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 33 preferiram as uniformes, 45 preferiram as áureas e outras de crescimento rápido, e 40 fizeram menos diferença entre elas. Eram só linhas sobre um fundo branco. Não foi encontrado nenhum estudo sobre fotos de espirais reais."
+		}
+	]
+}

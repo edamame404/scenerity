@@ -22,9 +22,13 @@ The same time can freeze one thing and smear another. The trail gets longer when
 
 **Following the subject (panning).** Turn the camera along with a cyclist while the shutter is open. The cyclist keeps some detail, and the background turns into streaks. The time depends on the speed: about 1/250 may be enough for a racing car, while a runner may need about 1/40.
 
+[[cyclist]]
+
 **Moving it on purpose (intentional camera movement).** Swing, turn or shake the camera during the photo. Trees become stripes and lamps draw lines. Times between 1/20 and 1/2 are common.
 
-No photo on this site is known to have been made in either of these ways. The next one comes close to following: camera and mirror travel together.
+[[bluebells]]
+
+The next photo, by the author of this site, comes close to following the subject: camera and mirror travel together.
 
 [[mirror]]
 

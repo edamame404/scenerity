@@ -1,0 +1,25 @@
+{
+	"_source": "0826c94090d0",
+	"items": [
+		{
+			"q": "Que se passe-t-il si j’ouvre l’appareil avec une pellicule dedans ?",
+			"a": "La lumière gâche la pellicule qui se trouve hors de la cartouche, la petite boîte en métal. La cartouche arrête la lumière, et la partie encore enroulée à l’intérieur est donc protégée. Sur un appareil que l’on arme à la main, les photos déjà prises restent hors de la cartouche jusqu’au rembobinage."
+		},
+		{
+			"q": "Comment savoir s’il y a une pellicule dans l’appareil sans l’ouvrir ?",
+			"a": "Dépliez la petite manivelle du bouton de rembobinage et tournez-la lentement dans le sens de sa flèche. Si vous sentez vite une résistance, il y a une pellicule à l’intérieur. Vous pouvez aussi regarder le bouton pendant que vous armez : il tourne quand une pellicule avance. Ces signes viennent du mode d’emploi de l’Olympus OM-1, et d’autres appareils peuvent être différents."
+		},
+		{
+			"q": "Peut-on charger une pellicule en plein jour ?",
+			"a": "Oui, à l’abri du soleil direct. Kodak demande une lumière faible pour charger et décharger. Seuls le petit bout qui dépasse et le tout début de la pellicule sont à découvert, et ce morceau est passé avant que le compteur indique 1. Le reste est encore dans la cartouche, qui arrête la lumière."
+		},
+		{
+			"q": "Que faire si le levier d’armement est bloqué ?",
+			"a": "Ne forcez pas, car la pellicule peut se déchirer. Le mode d’emploi de l’Olympus OM-1 cite deux causes : soit l’appareil est déjà armé, et vous pouvez essayer d’appuyer sur le déclencheur, soit la pellicule est finie, et il faut alors la rembobiner. Le compteur et le nombre indiqué sur la boîte aident à savoir laquelle des deux, et une pellicule compte souvent 24 ou 36 vues. N’ouvrez le dos que lorsque la pellicule est rentrée dans la cartouche."
+		},
+		{
+			"q": "Pourquoi ma première pellicule est-elle revenue vierge ?",
+			"a": "Il est possible que la pellicule n’ait pas avancé du tout. Si son bout glisse hors de la bobine, le compteur avance quand même à chaque mouvement du levier, et toutes les photos se retrouvent sur un seul morceau de pellicule. Sur un appareil que l’on arme à la main, le signe à surveiller est le bouton de rembobinage, parce qu’il ne tourne que si la pellicule avance."
+		}
+	]
+}

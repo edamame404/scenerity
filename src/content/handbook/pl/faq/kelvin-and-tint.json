@@ -1,0 +1,21 @@
+{
+	"_source": "2c19498aa635",
+	"items": [
+		{
+			"q": "Ile kelwinów ma światło dzienne?",
+			"a": "W jednym z aparatów Canon ustawienie światła dziennego odpowiada około 5200 K, a ustawienie dla zwykłych żarówek około 3200 K. Liczba kelwinów opisuje kolor światła, a wyższa oznacza światło bardziej niebieskie. Cień to od 7000 do 8000 K, zależnie od producenta."
+		},
+		{
+			"q": "Dlaczego wyższa liczba kelwinów daje cieplejsze zdjęcie?",
+			"a": "Liczba mówi aparatowi, jakiego światła ma się spodziewać, a wysoka oznacza światło niebieskawe. Aparat równoważy je, dodając pomarańczowego, więc zdjęcie robi się cieplejsze. Przy niskiej liczbie spodziewa się pomarańczowego światła i zdjęcie staje się bardziej niebieskie."
+		},
+		{
+			"q": "Jak usunąć zieloną dominantę od świetlówek?",
+			"a": "Przesuń skalę odcienia w stronę różu, bo kelwiny obejmują tylko zakres od niebieskiego do pomarańczowego. Przy świetlówkach Nikon proponuje zamiast liczby osobne ustawienie dla nich. Przy sztucznym świetle Canon proponuje w razie potrzeby korektę w stronę zieleni lub magenty."
+		},
+		{
+			"q": "Do czego służy bracketing balansu bieli?",
+			"a": "Zapisuje to samo zdjęcie w kilku wersjach kolorystycznych, żeby można było później wybrać jedną. Canon, Fujifilm i Panasonic robią trzy, a Nikon Z8 do dziewięciu. Ceną jest więcej plików, a w aparatach Canon krótsze serie. Z [pliku RAW](handbook:raw-and-jpeg) możesz zrobić takie wersje później bez tej funkcji."
+		}
+	]
+}

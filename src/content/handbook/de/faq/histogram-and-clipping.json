@@ -1,0 +1,21 @@
+{
+	"_source": "c389567a0e4e",
+	"items": [
+		{
+			"q": "Gibt es beim Histogramm eine richtige Form?",
+			"a": "Nein, keine Form ist ein Ziel, denn das Diagramm zeigt nur, wie viel vom Foto auf jeden Ton entfällt. Schnee schiebt es nach rechts und eine nächtliche Straße nach links, und Nebel ergibt einen schmalen Hügel in der Mitte. In einer Studie mit 24 Personen schrieben die Autoren, das Histogramm allein gebe nicht genug Auskunft über die Belichtung eines Fotos."
+		},
+		{
+			"q": "Warum blinken Teile meines Fotos auf dem Bildschirm der Kamera?",
+			"a": "Das Blinken markiert Bereiche, die fast rein weiß oder fast rein schwarz sind und in denen Einzelheiten verloren sein können. Manche Kameras färben diese Bereiche stattdessen ein, und bei der OM System OM-1 Mark II können Sie einstellen, wo die Warnung beginnt. Bei den meisten Kameras wird sie aus dem fertigen Bild berechnet, eine RAW-Datei kann dort also noch Einzelheiten enthalten."
+		},
+		{
+			"q": "Was bedeuten die Streifen, die meine Kamera auf hellen Stellen anzeigt?",
+			"a": "Das ist eine Warnung, die Zebra heißt: Die Kamera legt Streifen über jeden Teil, der heller ist als eine von Ihnen gewählte Stufe. Das Muster stammt von Videokameras. Aus den Streifen allein lässt sich nicht ablesen, dass Einzelheiten verloren sind, denn die Stufe legen Sie selbst fest."
+		},
+		{
+			"q": "Warum hat eine rote Blume keine Einzelheiten mehr, obwohl das Histogramm gut aussieht?",
+			"a": "Ein Diagramm nur für die Helligkeit kann übersehen, dass eine einzelne Farbe an ihre Grenze gestoßen ist, etwa das Rot einer Blume. Die Blütenblätter verlieren dann Einzelheiten, obwohl am Rand des Diagramms nichts zu sehen ist. Getrennte Diagramme für Rot, Grün und Blau zeigen es, wenn Ihre Kamera oder Ihr Bearbeitungsprogramm sie hat."
+		}
+	]
+}

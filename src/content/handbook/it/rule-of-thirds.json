@@ -1,5 +1,5 @@
 {
-	"_source": "1816ef6a307f",
+	"_source": "cb7b720c0753",
 	"title": "Regola dei terzi",
 	"summary": "Due linee orizzontali e due verticali dividono l’inquadratura in nove parti uguali, e il soggetto va su una linea o dove due linee si incrociano.",
 	"figures.swan.steps.0.label": "Terzi",
@@ -19,5 +19,7 @@
 	"figures.leaf.steps.2.alt": "La stessa foglia al centro di un ritaglio della stessa grandezza, dentro la parte centrale della griglia.",
 	"figures.leaf.steps.2.note": "La stessa quantità d’acqua da ogni lato.",
 	"figures.leaf.edit": "due ritagli della stessa foto, tutti e due della stessa grandezza. Ognuno conserva il 30 per cento della foto pubblicata.",
-	"figures.leaf.caption": "Una foglia in tre posizioni. Tra i due ritagli cambia solo il posto della foglia; la sua grandezza resta la stessa."
+	"figures.leaf.caption": "Una foglia in tre posizioni. Tra i due ritagli cambia solo il posto della foglia; la sua grandezza resta la stessa.",
+	"figures.smith.alt": "Parte di una vecchia pagina stampata in inglese. Un riquadro disegnato segna nella prima riga le parole Rule of thirds, regola dei terzi.",
+	"figures.smith.caption": "Parte della pagina 16 del libro di Smith, Remarks on Rural Scenery. Nella prima riga nomina la regola, Rule of thirds, e aggiunge «se mi è permesso chiamarla così». Più sotto dà al cielo circa due terzi di un paesaggio, o circa un terzo."
 }

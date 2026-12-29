@@ -36,9 +36,9 @@ Kolor zostawia mniej miejsca na błąd. Tabela C-41 w Wikipedii podaje dla wywo�
 
 ## Bezpieczeństwo
 
-- Ilford zaleca rękawice, ochronę oczu i fartuch podczas pracy z chemikaliami i przy ich mieszaniu. Karta Kodaka dla wywoływacza C-41 ostrzega przed alergicznymi reakcjami skóry i wymaga dobrej wentylacji.
+- Ilford zaleca rękawice, ochronę oczu i fartuch podczas pracy z chemikaliami i przy ich mieszaniu. Karta charakterystyki wywoływacza C-41 Kodaka ostrzega przed alergicznymi reakcjami skóry i wymaga dobrej wentylacji.
 - Trzymaj jedzenie z daleka. Nie używaj naczyń kuchennych ani butelek po napojach, podpisz każdy pojemnik i przechowuj go poza zasięgiem dzieci.
-- Trzymaj utrwalacz z dala od domowych wybielaczy i mocnych kwasów. Karta Kodaka wymienia gazy, które mogą powstać: trującą chloraminę i dwutlenek siarki.
+- Trzymaj utrwalacz z dala od domowych wybielaczy i mocnych kwasów. Karta charakterystyki utrwalacza Kodaka wymienia gazy, które mogą powstać: trującą chloraminę i dwutlenek siarki.
 - Przeczytaj kartę charakterystyki produktu, który masz.
 
 **Odpady.** Przepisy są różne. Ulotka Ilforda każe wylać zużyty wywoływacz do zlewu. Oficjalna strona Austrii zalicza chemikalia fotograficzne do niebezpiecznych odpadów domowych, które trzeba oddać w punkcie zbiórki, a nie wolno ich wyrzucać do kosza ani wylewać do toalety. Sprawdzono to 28 grudnia 2026 roku i nie jest to porada prawna. Przeczytaj [oficjalną stronę](https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/abfall/problemstoffe) albo zapytaj w swojej gminie.

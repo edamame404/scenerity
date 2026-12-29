@@ -1,5 +1,5 @@
 {
-	"_source": "bacd56841a21",
+	"_source": "77d961a393d3",
 	"title": "Costruire una fotocamera a foro stenopeico",
 	"summary": "Una scatola buia, un foro minuscolo e un foglio di carta fotografica fanno una fotocamera senza obiettivo. La grandezza del foro e il tempo sono le due cose che scegli tu.",
 	"figures.leaves.items.0.label": "Come sul sito",
@@ -15,5 +15,7 @@
 	"figures.holes.steps.2.label": "Foro largo il triplo",
 	"figures.holes.steps.2.alt": "La stessa scena, molto sfocata dappertutto. L’auto è una forma scura, e le case si sono fuse con la collina.",
 	"figures.holes.edit": "tutta la foto è stata sfocata, un poco e circa tre volte tanto.",
-	"figures.holes.caption": "Un’imitazione. Il muro davanti e le colline dietro perdono nitidezza nella stessa misura. Nessuna foto di questo sito risulta scattata con una fotocamera a foro stenopeico."
+	"figures.holes.caption": "Un’imitazione. Il muro davanti e le colline dietro perdono nitidezza nella stessa misura. Una foto scattata con una fotocamera a foro stenopeico è mostrata più in basso.",
+	"figures.onions.alt": "Una vecchia foto dai toni marroni. Davanti crescono foglie larghe, dietro c’è un campo di cipolle alte con i fiori a palla. Più lontano ci sono bassi edifici di una fattoria, con i tetti ripidi, e alberi scuri sotto un cielo velato. Nessun bordo è nitido.",
+	"figures.onions.caption": "Una foto di George Davison, scattata con una fotocamera a foro stenopeico nel 1890. Le foglie davanti e gli edifici della fattoria dietro sono sfocati più o meno allo stesso modo. Questa è una copia stampata (una fotoincisione), quindi parte della sfocatura può venire dalla stampa."
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "2d19101da630",
+	"_source": "c65beb34e504",
 	"title": "Método das diagonais",
 	"summary": "Uma linha sai de cada canto a 45°, e um detalhe importante, como um olho, é colocado em uma dessas linhas. Não foi encontrado nenhum teste independente do método.",
 	"figures.dog.steps.0.label": "Linhas a 45°",
@@ -16,5 +16,7 @@
 	"figures.gull.steps.1.alt": "A mesma gaivota, maior em um corte mais fechado e mais à direita. A linha do canto superior direito passa pela pupila, perto do lugar onde duas linhas se cruzam.",
 	"figures.gull.steps.1.note": "A linha do canto superior direito passa pela pupila. Por acaso, um cruzamento fica na borda do olho. A ponta do bico está fora das linhas, e as pernas, fora do quadro.",
 	"figures.gull.edit": "um corte que conserva 60% da foto publicada.",
-	"figures.gull.caption": "A foto publicada e um corte posicionado para que uma linha encontre o olho. As linhas partem dos cantos, por isso mudam de lugar a cada corte."
+	"figures.gull.caption": "A foto publicada e um corte posicionado para que uma linha encontre o olho. As linhas partem dos cantos, por isso mudam de lugar a cada corte.",
+	"figures.rembrandt.alt": "Um autorretrato de Rembrandt em água-forte, com boina e uma capa larga. Ele apoia um braço em um parapeito de pedra e olha para quem vê a imagem. O espaço acima dele está vazio, a não ser pela assinatura e pelo ano 1639, no alto à esquerda. Quatro linhas saem dos cantos a 45 graus. Uma delas cruza o olho da direita, e outra, o pulso do braço apoiado no parapeito.",
+	"figures.rembrandt.caption": "Uma água-forte de Rembrandt com as quatro linhas desenhadas por cima. Uma linha cruza o canto interno do olho da direita, ao lado da pupila, enquanto o outro olho e os dedos ficam longe das linhas. A gravura foi escolhida para esta página, e não se sabe se Westhoff a usou."
 }

@@ -5,6 +5,13 @@ summary:
 cover: vienna/15-dragonfly
 related: [diagonal-method, golden-ratio, golden-spiral, rabatment, rule-of-thirds, aspect-ratio, angles]
 figures:
+  hambidge:
+    kind: photo
+    image: work:hambidge-title-page
+    alt: { en: "The upper part of an old title page in black capitals: Dynamic Symmetry, The Greek Vase, by Jay Hambidge. Lower down on the right is a thin drawing of an upright rectangle. One line joins its lower left and upper right corners. A second line starts in the upper left corner, crosses the first and ends on the right side, a little below the middle.", uk: "Верхня частина давньої титульної сторінки, чорні великі літери: Dynamic Symmetry, The Greek Vase, by Jay Hambidge. Нижче праворуч тонкими лініями накреслено вертикальний прямокутник. Одна лінія з’єднує його нижній лівий і верхній правий кути. Друга починається у верхньому лівому куті, перетинає першу й закінчується на правій стороні, трохи нижче від середини." }
+    caption:
+      en: "The title page of the book in which Jay Hambidge described dynamic symmetry in 1920. Its small drawing shows one diagonal and one reciprocal, the line from the upper left corner. They cross at a right angle."
+      uk: "Титульна сторінка книжки, у якій Джей Гембідж 1920 року описав динамічну симетрію. На маленькому рисунку є одна діагональ і одна реципрокна лінія, та, що йде з верхнього лівого кута. Вони перетинаються під прямим кутом."
   swan:
     kind: steps
     steps:
@@ -48,7 +55,16 @@ figures:
     caption:
       en: The golden triangle in three frame shapes. The upper edge of the rail slants by about 25 degrees in all three, and the drawn lines turn as the frame changes.
       uk: Золотий трикутник у трьох форматах. Верхній край поручня в усіх трьох нахилений приблизно на 25 градусів, а намальовані лінії повертаються разом зі зміною кадру.
+  bellows:
+    kind: photo
+    image: work:bellows-tennis-tournament
+    alt: { en: "A painting of a green tennis court, seen from a little above. At the lower right a player in light clothes lunges with his racket stretched out. Behind the court sit rows of spectators, some with parasols. Further back are lawns, dark trees and a long low building under a cloudy sky with rays of light. Some of the figures on the left are only sketched on bare canvas.", uk: "Картина із зеленим тенісним кортом, вигляд трохи згори. Праворуч унизу гравець у світлому одязі робить широкий випад і витягує руку з ракеткою. За кортом рядами сидять глядачі, дехто з парасольками від сонця. Далі газони, темні дерева й довга низька будівля під хмарним небом із променями світла. Деякі постаті ліворуч лише намічено лініями на незафарбованому полотні." }
+    caption:
+      en: "A tennis match painted by George Bellows in 1920. The National Gallery of Art in Washington writes that his tennis paintings use Hambidge’s system. Where the lines of the system run in this painting was not checked, so none are drawn."
+      uk: "Тенісний матч, який Джордж Беллоуз намалював 1920 року. Національна галерея мистецтва у Вашингтоні пише, що в картинах про теніс він користувався системою Гембіджа. Де на цій картині проходять лінії системи, не перевірено, тож їх не намальовано."
 sources:
+  - { name: "Jay Hambidge, 1920: Dynamic Symmetry, The Greek Vase, scan of a copy of the University of Toronto", url: "https://archive.org/details/dynamicsymmetry00hamb" }
+  - { name: "National Gallery of Art: George Bellows, Tennis Tournament", url: "https://www.nga.gov/artworks/61355-tennis-tournament" }
   - { name: "Jay Hambidge, Wikipedia (Blake 1921, Carpenter 1921, Malone 1979, Quick)", url: "https://en.wikipedia.org/wiki/Jay_Hambidge" }
   - { name: "Dynamic rectangle, Wikipedia", url: "https://en.wikipedia.org/wiki/Dynamic_rectangle" }
   - { name: "Golden triangle (composition), Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_triangle_(composition)" }

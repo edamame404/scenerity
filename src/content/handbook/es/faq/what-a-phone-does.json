@@ -1,0 +1,21 @@
+{
+	"_source": "babc769d06e0",
+	"items": [
+		{
+			"q": "¿Por qué las fotos del móvil salen distintas de lo que vi?",
+			"a": "El ordenador del teléfono cambia la imagen antes de que la veas. Puede unir varias tomas en una y puede añadir desenfoque detrás de una persona. En octubre de 2026, YouGov preguntó a 2115 adultos del Reino Unido, y el 57 % dijo que una foto del teléfono se había visto muy distinta de lo que tenían delante. Esa encuesta la pagó un fabricante de teléfonos."
+		},
+		{
+			"q": "¿Cómo desactivo el HDR en un iPhone?",
+			"a": "En los modelos iPhone 11 y 12 y en el iPhone SE de segunda generación, abre Ajustes, después Cámara, y desactiva HDR inteligente. Con HDR inteligente desactivado, el botón HDR de la pantalla de la cámara activa y desactiva el HDR. El HDR funde en una varias fotos de distinta luminosidad. [La página de Apple](https://support.apple.com/guide/iphone/adjust-hdr-camera-settings-iph2cafe2ebc/ios) no nombra esa opción para los modelos posteriores."
+		},
+		{
+			"q": "¿Son reales las fotos de la Luna hechas con el móvil?",
+			"a": "Una foto así parte de tomas reales, y en algunos teléfonos un programa las cambia después. Samsung dice que sus teléfonos, desde el Galaxy S21, unen más de diez imágenes, y que un programa entrenado quita el ruido y realza los detalles. Si las nubes tapan la Luna, el teléfono no la reconoce. Si desactivas la optimización de escena (Scene Optimiser) en los ajustes de la cámara, la foto se hace sin esa ayuda."
+		},
+		{
+			"q": "¿La cámara del móvil me alisa la piel sin pedírselo?",
+			"a": "Algunos teléfonos pueden suavizar la piel, y depende del modelo y de sus ajustes. Apple dice que su luz de retrato regulable puede iluminar y suavizar los rasgos de la cara, y que puedes cambiarla después de hacer la foto. Google escribió en 2020 que el retoque de caras viene desactivado de entrada, a partir del Pixel 4a y del 5. En tus propios ajustes, busca palabras como retoque o belleza."
+		}
+	]
+}

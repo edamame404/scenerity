@@ -31,7 +31,9 @@ Un conseil courant est de décentrer le sujet principal, sauf si l’image doit 
 
 [Un test de 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) a utilisé des photos d’une seule chose sur un fond uni ou texturé, recadrées pour la placer au milieu, sur une ligne des tiers ou sur une intersection des tiers. Il y avait 117 personnes, et 64 % de leurs réponses ont désigné le milieu comme le plus agréable, pour les petits objets comme pour les grands.
 
-[Une autre équipe a mesuré](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) des animaux dans les gravures de Thomas Bewick, les peintures de George Stubbs et un livre d’animaux du XIIIe siècle (bestiaire). Pris ensemble, les animaux n’étaient décalés ni vers la gauche ni vers la droite. Il y avait un peu plus d’espace devant eux que derrière, surtout pour les animaux tournés vers la gauche.
+[Une autre équipe a mesuré](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) des animaux dans les gravures de Thomas Bewick, dans des gravures d’œuvres de George Stubbs et dans un livre d’animaux du XIIIe siècle (bestiaire). Pris ensemble, les animaux n’étaient décalés ni vers la gauche ni vers la droite. Il y avait un peu plus d’espace devant eux que derrière, surtout pour les animaux tournés vers la gauche.
+
+[[zebra]]
 
 Le regard va lui aussi vers le milieu. Dans une étude portant sur 1003 photos (voir [Ce que l’œil trouve en premier](handbook:subject-and-attention)), 40 % des endroits où s’est arrêté [le regard de 15 personnes](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf) se trouvaient dans les 11 % du centre de l’image. Les auteurs citent deux raisons possibles : les spectateurs sont assis face au milieu de l’écran, et les photographes y placent souvent ce qui est intéressant.
 

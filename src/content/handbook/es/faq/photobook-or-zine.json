@@ -1,0 +1,25 @@
+{
+	"_source": "6898a83e0e4f",
+	"items": [
+		{
+			"q": "¿Cuántas páginas puede tener un cuadernillo grapado?",
+			"a": "El [taller de impresión de una escuela de arte de Chicago](https://sites.saic.edu/servicebureau/home/services/saddle-stitch-books/) recomienda de 8 a 60 páginas para un cuadernillo grapado, con la cubierta incluida. Llega hasta 100 con su papel más fino, y entonces el pliegue queda muy redondeado. El número tiene que ser múltiplo de cuatro, porque una hoja doblada da cuatro páginas. Para libros más gruesos, las imprentas usan cola en el lomo."
+		},
+		{
+			"q": "¿Cuántas fotos necesito para un fotolibro?",
+			"a": "No se encontró ningún número fijo, y el mínimo de páginas lo pone la imprenta. En Blurb, los fotolibros empiezan en 20 páginas, y en Lulu, los libros de tapa blanda, en 32. Una foto puede llenar una página o una doble página, y también es posible dejar al lado una página vacía. Más páginas suben el precio."
+		},
+		{
+			"q": "¿Por qué hay una línea blanca en el borde de una página impresa?",
+			"a": "Lo más probable es que la foto acabara justo donde se cortó la página, y que el corte cayera un poco más afuera. Por eso las imprentas piden una imagen que sobrepase el borde (sangrado). Ingram, Blurb, Lulu y Amazon KDP piden un octavo de pulgada, unos 3 mm. Esa franja se pierde, así que no puede haber en ella nada que necesites."
+		},
+		{
+			"q": "¿Puede ocupar una foto dos páginas enfrentadas?",
+			"a": "Una foto puede cruzar dos páginas, y su centro puede perderse en el pliegue. RedTree, que fabrica álbumes, cuenta con perder unos 19 mm en cada página de un libro que no se abre plano. En un cuadernillo grapado, las dos páginas del centro son una sola hoja plana, así que una imagen se une allí sin ningún salto. Si hay una cara cerca del pliegue, conviene revisarla en un ejemplar de prueba."
+		},
+		{
+			"q": "¿Qué necesito para hacer un fanzine en casa?",
+			"a": "Para un fanzine pequeño bastan fotos, papel, una impresora y grapas en el pliegue. Dobla juntas las hojas vacías, numera las páginas y vuelve a desplegarlas. Así ves qué páginas comparten hoja y dónde va cada foto. Para esta prueba sirve el papel de oficina."
+		}
+	]
+}

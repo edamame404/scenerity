@@ -1,5 +1,5 @@
 {
-	"_source": "4e8f26fd79a5",
+	"_source": "0372af9ce725",
 	"title": "Più scatti in una foto",
 	"summary": "Alcune modalità uniscono più scatti: per mostrare insieme le parti chiare e quelle scure, per fotografare di notte, per avere più dettagli o per sovrapporre immagini. Le cose che si muovono tra uno scatto e l’altro possono lasciare tracce.",
 	"figures.double.alt": "Una fotocamera su un libro aperto, doppia esposizione su pellicola in bianco e nero. Una linea verticale tratteggiata, un po’ a destra del centro, segna un confine. Alla sua destra le pieghe di una stoffa traspaiono dalla pagina, e una seconda veduta del libro è coricata su un lato.",
@@ -16,5 +16,9 @@
 	"figures.window.steps.2.label": "Più chiara",
 	"figures.window.steps.2.alt": "La stessa finestra resa più chiara. Accanto si vede la parete ruvida, mentre fuori il cielo e il muro della casa sono diventati bianco uniforme.",
 	"figures.window.edit": "tutta l’immagine è stata scurita di 2 stop e schiarita di 2,5 stop.",
-	"figures.window.caption": "Un’imitazione degli scatti separati che fa una modalità HDR. Tutte e due le modifiche vengono da una sola foto, quindi non contengono dettagli che la foto non avesse già. Degli scatti veri registrerebbero ogni volta nuova luce."
+	"figures.window.caption": "Un’imitazione degli scatti separati che fa una modalità HDR. Tutte e due le modifiche vengono da una sola foto, quindi non contengono dettagli che la foto non avesse già. Degli scatti veri registrerebbero ogni volta nuova luce.",
+	"figures.stack.alt": "Una mosca grigia su una foglia verde, tre volte, una accanto all’altra. A sinistra la testa è nitida, le ali e la parte posteriore sono sfocate. Al centro le ali e la parte posteriore sono nitide, la testa è sfocata. A destra la testa, le ali e la parte posteriore sono tutte nitide.",
+	"figures.stack.caption": "La stessa mosca in tre immagini. A sinistra è a fuoco la testa, al centro lo sono le ali e la parte posteriore. L’immagine a destra unisce sei scatti, perciò tutte queste parti sono nitide insieme.",
+	"figures.panorama.alt": "Una foto molto larga e bassa di una riva sotto un cielo azzurro. A sinistra ci sono l’acqua e una roccia bassa, al centro una spiaggia di sabbia con le canne, a destra roccia piatta e un giovane pino. Dietro si stende un bosco.",
+	"figures.panorama.caption": "Una riva a Hanko, in Finlandia. La fotocamera è stata girata mentre scattava diversi fotogrammi, e li ha uniti da sola. Il risultato è largo circa quattro volte e mezzo la sua altezza."
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "fd80f2604aa3",
+	"_source": "716c1d9bcf98",
 	"title": "Claros, oscuros y contraste",
 	"summary": "Algunas fotos son oscuras en su mayor parte, otras son claras y otras quedan en medio. Este artículo muestra cómo ver lo claro y lo oscuro como formas sencillas, qué distancia hay entre el sol y la sombra y qué parte de una foto conserva el detalle.",
 	"figures.tones.before.label": "Como se publicó",
@@ -27,6 +27,8 @@
 	"figures.steps.caption": "Los mismos escalones a los dos lados de la línea. En una escala de 0 (negro) a 100 (blanco), el valor central de la claridad del frente de un escalón es de alrededor de 34 al sol y de 5 a la sombra. Los escalones en sombra se unen en una sola forma oscura, y sus bordes apenas se ven.",
 	"figures.canal.alt": "Un canal estrecho entre casas. A las casas de la izquierda les da el sol, y las de la derecha están en sombra. Un recuadro marca una pared rojiza al sol, a media distancia, y el otro, el costado en sombra de una barca clara, abajo a la izquierda.",
 	"figures.canal.caption": "En una escala de 0 (negro) a 100 (blanco), el valor central de la claridad de la pared rojiza al sol es de alrededor de 87, y el del costado en sombra de la barca clara, de alrededor de 13. Son valores de la imagen terminada, y el revelado y la edición también influyeron en ellos.",
+	"figures.checkerboard.alt": "Un tablero dibujado, con cuadros de color gris claro y gris oscuro. Encima hay un cilindro verde que proyecta una sombra suave sobre la parte central. Un cuadro oscuro fuera de la sombra lleva la letra A, y un cuadro claro dentro de la sombra, la letra B.",
+	"figures.checkerboard.caption": "El cuadro A es uno oscuro que está en la luz, y el B, uno claro en la sombra del cilindro. Los dos se midieron en esta imagen, y su gris es el mismo. Tapa con papel los cuadros que los rodean y vuelve a comparar los dos.",
 	"figures.gap.steps.0.label": "Un paso más oscura",
 	"figures.gap.steps.0.alt": "Un hueco estrecho entre dos paneles desenfocados deja ver un tejado y una torre con reloj. Unas formas claras y borrosas cuelgan por la parte de arriba. El cielo del hueco es gris claro, la torre se ve bien, el panel izquierdo es gris oscuro y el derecho, casi negro.",
 	"figures.gap.steps.0.note": "La torre y el tejado se ven bien. Más de un tercio de la imagen es negro o casi negro.",
@@ -37,5 +39,7 @@
 	"figures.gap.steps.2.alt": "La misma vista, mucho más clara. El cielo y casi todo el tejado son blancos sin detalle, la torre casi ha desaparecido, el panel izquierdo es gris claro y el derecho, gris oscuro con unos contornos negros y finos.",
 	"figures.gap.steps.2.note": "Los paneles se abren. El cielo y la mayor parte de la torre han desaparecido.",
 	"figures.gap.edit": "toda la imagen se hizo un paso más oscura o dos pasos más clara; no se cambió nada más.",
-	"figures.gap.caption": "Una imitación de tres exposiciones, hecha a partir de una sola imagen terminada. En una cámara, con menos luz también se podría haber conservado detalle que este archivo ya no contiene."
+	"figures.gap.caption": "Una imitación de tres exposiciones, hecha a partir de una sola imagen terminada. En una cámara, con menos luz también se podría haber conservado detalle que este archivo ya no contiene.",
+	"figures.candle.alt": "Una pintura vertical y muy oscura. Un hombre con barba y manto rojo está sentado a una mesa con una vela encendida y levanta un dedo. Frente a él, de pie, un hombre de pelo largo con una túnica clara mira hacia abajo. La vela ilumina mucho sus caras y muy poco a las personas que hay detrás.",
+	"figures.candle.caption": "Las partes claras son las que miran hacia la llama: las dos caras, la mano levantada, el libro abierto y la parte delantera de la túnica clara. A las personas de detrás les llega mucha menos luz, y la parte superior de la pintura es casi toda oscura."
 }

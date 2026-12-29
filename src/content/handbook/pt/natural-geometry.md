@@ -12,11 +12,13 @@ Na matemática, isso pode continuar sem fim. Na natureza, para depois de alguns 
 
 [[branches]]
 
-**Folhas em volta de um centro.** Em algumas plantas, cada parte nova cresce cerca de 137,5 graus adiante da anterior, em volta do centro. Esse é o chamado ângulo áureo, e as sementes do girassol são o exemplo de costume. Ele está ligado à [proporção áurea](handbook:golden-ratio).
+**Folhas em volta de um centro.** Em algumas plantas, cada parte nova cresce cerca de 137,5 graus adiante da anterior, em volta do centro. Esse é o chamado ângulo áureo, e as sementes do girassol são o exemplo mais comum. Ele está ligado à [proporção áurea](handbook:golden-ratio).
 
-[[agave]]
+[[sunflower]]
 
-**Rachaduras e células.** Em um material que pode se esticar, muitas vezes três rachaduras se encontram a 120 graus. Em um material rígido, as rachaduras novas tendem a encontrar as antigas em ângulo reto. O barro que seca pode mostrar qualquer um dos dois padrões. As células de um favo de mel têm seis lados. Nada disso aparece nas fotos daqui.
+**Rachaduras e células.** Em um material que pode se esticar, muitas vezes três rachaduras se encontram a 120 graus. Em um material rígido, as rachaduras novas tendem a encontrar as antigas em ângulo reto. O barro que seca pode mostrar qualquer um dos dois padrões. As células de um favo de mel têm seis lados. Não há foto de um favo de mel aqui.
+
+[[mud]]
 
 ## O que muda na foto
 
@@ -24,9 +26,11 @@ Na matemática, isso pode continuar sem fim. Na natureza, para depois de alguns 
 
 **O que está atrás.** Linhas finas aparecem contra um fundo liso, mais claro ou mais escuro que elas. Contra outros detalhes finos, elas se misturam com eles.
 
+[[shoots]]
+
 **Onde você fica.** Bem de cima, as folhas em volta de um centro parecem uma estrela ou uma roda. De lado, parecem um leque.
 
-[[shoots]]
+[[agave]]
 
 ## O que isso custa
 

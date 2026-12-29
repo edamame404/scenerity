@@ -1,0 +1,21 @@
+{
+	"_source": "365c1a0acffb",
+	"items": [
+		{
+			"q": "Por que os cantos das minhas fotos saem escuros?",
+			"a": "Chega menos luz às bordas do quadro do que ao meio, e isso se chama vinheta. Uma parte costuma sumir quando a abertura fica de 2 a 3 pontos menor, e cada ponto corta a luz pela metade. Um filtro grosso ou um para-sol inadequado também pode tapar os cantos. Muitas câmeras e programas de edição conseguem clareá-los, e então o ruído pode aparecer mais."
+		},
+		{
+			"q": "O que são as linhas coloridas em volta dos galhos nas minhas fotos?",
+			"a": "São contornos coloridos, conhecidos como aberração cromática. O vidro desvia cada cor de um jeito um pouco diferente, por isso uma linha colorida fina pode aparecer onde o escuro encontra o claro, por exemplo onde um galho encontra o céu. Uma abertura menor enfraquece alguns deles, e os que crescem em direção aos cantos permanecem. Muitas câmeras e programas de edição conseguem removê-los."
+		},
+		{
+			"q": "Como evitar reflexos na lente (flare)?",
+			"a": "Vire-se para longe da luz ou faça sombra na lente com um para-sol ou com a mão, se a luz está fora do quadro. Um filtro acrescenta superfícies que também podem refletir luz, então você pode experimentar a foto sem ele. Quando a lâmpada ou o sol está na imagem, as manchas mudam de lugar conforme você move a câmera."
+		},
+		{
+			"q": "Dá para endireitar linhas curvadas perto da borda da foto?",
+			"a": "Sim, muitas câmeras e programas de edição conseguem endireitá-las. A correção corta um pouco as bordas e reduz levemente os detalhes visíveis, diz a Canon. Em um modelo da Canon, ela precisa estar ligada antes da foto, e com um arquivo RAW pode ser feita depois, em um programa de edição. Paredes que se inclinam e continuam retas são [verticais convergentes](handbook:converging-verticals)."
+		}
+	]
+}

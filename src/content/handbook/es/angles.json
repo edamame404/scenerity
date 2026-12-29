@@ -1,5 +1,5 @@
 {
-	"_source": "a391fa6c8388",
+	"_source": "1086ffb548a6",
 	"title": "Ángulos",
 	"summary": "Cómo se llaman y cómo se miden la inclinación de una línea y la esquina que forman dos, y qué ángulos tiene el propio encuadre.",
 	"figures.clock.caption": "En la foto, las dos agujas están separadas unos 56 grados, un ángulo agudo. Por el otro lado, las mismas agujas forman 304 grados, un ángulo cóncavo.",
@@ -21,5 +21,9 @@
 	"figures.frames.steps.2.alt": "La parte derecha de la foto en un cuadrado, con una sola anilla. Las dos diagonales se cruzan en ángulo recto.",
 	"figures.frames.steps.2.note": "Las diagonales suben a 45 grados y se cruzan a 90. Solo queda la anilla derecha.",
 	"figures.frames.edit": "recortada a 16:9 y a un cuadrado.",
-	"figures.frames.caption": "Una foto en tres formatos, con las líneas de esquina a esquina. La barra tiene la misma inclinación en los tres, y lo que cambia es el encuadre que la rodea."
+	"figures.frames.caption": "Una foto en tres formatos, con las líneas de esquina a esquina. La barra tiene la misma inclinación en los tres, y lo que cambia es el encuadre que la rodea.",
+	"figures.squares.alt": "Dos cuadrados de más o menos el mismo tamaño, dibujados con una línea negra fina. El de la izquierda se apoya en un lado, el de la derecha en una esquina.",
+	"figures.squares.caption": "Los dos cuadrados en un libro del físico Ernst Mach. Cada uno tiene cuatro ángulos rectos, y los lados de ambos miden más o menos lo mismo. El de la derecha está girado unos 45 grados.",
+	"figures.mondrian.alt": "Una pintura abstracta casi cuadrada. Unas franjas negras, horizontales y verticales, la dividen en una gran zona clara y en otras más pequeñas junto a los bordes, en rojo, amarillo, azul y gris claro.",
+	"figures.mondrian.caption": "Un cuadro de Piet Mondrian de 1927. Todas sus franjas negras van paralelas a los bordes. El resumen del estudio no dice cuáles fueron los ocho cuadros, así que puede que este no estuviera entre ellos."
 }

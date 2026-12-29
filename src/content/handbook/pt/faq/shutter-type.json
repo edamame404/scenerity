@@ -1,0 +1,21 @@
+{
+	"_source": "960a0594a700",
+	"items": [
+		{
+			"q": "Por que coisas rápidas saem tortas nas minhas fotos?",
+			"a": "A maioria dos obturadores eletrônicos lê o sensor linha por linha, e uma coisa rápida continua andando enquanto as linhas são lidas. Na foto, ela pode sair inclinada, esticada ou curvada. Um tempo de exposição mais curto deixa cada linha mais nítida, e a curvatura continua. Um prédio parado também pode sair inclinado quando a câmera gira."
+		},
+		{
+			"q": "Como tirar fotos sem o som do obturador?",
+			"a": "Escolha o obturador eletrônico no menu da câmera, já que ele pode ser silencioso e não tem cortinas que façam a câmera tremer. A primeira cortina eletrônica ainda faz som. O obturador silencioso pode curvar coisas rápidas e deixar faixas sob algumas lâmpadas."
+		},
+		{
+			"q": "O obturador da câmera se desgasta?",
+			"a": "O obturador mecânico se desgasta: as cortinas dele se abrem e se fecham a cada foto. Para a R3, a Canon indica até 500.000 acionamentos. O obturador eletrônico começa e termina a foto no próprio sensor, sem cortinas."
+		},
+		{
+			"q": "O flash funciona com o obturador eletrônico?",
+			"a": "Em algumas câmeras, não: a Sony A7 IV e a Fujifilm X-T3 não conseguem usar flash com o obturador eletrônico. A Nikon Z6III consegue, a 1/60 de segundo ou com tempos mais longos. Um obturador dentro da lente abre o quadro inteiro de uma vez, e a Hasselblad diz que o flash funciona em todas as velocidades dos obturadores das suas lentes."
+		}
+	]
+}

@@ -3,13 +3,15 @@
 import { langOf } from '../../i18n';
 import { picture, altOf, drawing, type Said, type Shape } from '../../lib/handbook';
 interface Props { image: string; alt?: Said; draw?: Shape[]; eager?: boolean; sizes?: string }
-const { image, alt, draw, eager = false, sizes = '(max-width: 960px) 100vw, 920px' } = Astro.props;
+const { image, alt, draw, eager = false, sizes } = Astro.props;
 const lang = langOf(Astro.url.pathname);
 const p = picture(image);
 const text = alt?.[lang] ?? (await altOf(p.photo, lang));
+// Phones take the 900 px file. Above that the width the picture really has: an upright one is only as wide as 82 % of the window's height allows
+const wide = sizes ?? `(max-width: 440px) 240px, min(100vw, 900px, ${((82 * p.w) / p.h).toFixed(0)}vh)`;
 const w = 1000, h = Math.round((1000 * p.h) / p.w);
 ---
 <span class="hb-pic" style={`--r:${(p.w / p.h).toFixed(4)}`}>
-	<img src={p.src} srcset={p.srcset} sizes={p.srcset ? sizes : undefined} width={p.w} height={p.h} alt={text} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+	<img src={p.src} srcset={p.srcset} sizes={p.srcset ? wide : undefined} width={p.w} height={p.h} alt={text} loading={eager ? 'eager' : 'lazy'} decoding="async" />
 	{draw && draw.length > 0 && <svg class="hb-draw" viewBox={`0 0 ${w} ${h}`} aria-hidden="true"><g class="under" set:html={drawing(draw, w, h)} /><g class="over" set:html={drawing(draw, w, h)} /></svg>}
 </span>

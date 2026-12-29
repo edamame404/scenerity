@@ -1,5 +1,5 @@
 {
-	"_source": "a2142a467515",
+	"_source": "f7f3b5bc8218",
 	"title": "摄影书或小志",
 	"summary": "照片怎样变成书页：相对的画面、中间的折缝、边缘的裁切、订书钉还是胶，以及在印其余的之前先做一本样书。",
 	"figures.stack.caption": "书架上的一叠杂志。朝着相机的边缘是一层层薄薄的书页。它们是怎样装订的，从这里看不出来。",
@@ -8,6 +8,8 @@
 	"figures.facing.items.1.label": "对面的一页",
 	"figures.facing.items.1.note": "彩色照片。一道明亮的缝隙，里面有一艘白船，两侧是暗的。",
 	"figures.facing.caption": "两张来自不同影集的照片，为这篇文章并排放在一起。两张里都有一条竖直的亮光，地点、颜色和距离则不同。",
+	"figures.magazine.alt": "一本摊开的旧杂志。左页是一栏印刷文字，标题是 London Cabmen。右页细细的红线框里，有一张小小的褐色照片：一辆出租马车和它的车夫，旁边还有一个男人。照片四周留着大片空白的纸。",
+	"figures.magazine.caption": "1877 年的杂志《伦敦街头生活》（Street Life in London）第一期里的一个对页。左页排满文字，右页放着一张照片。折缝在两页之间。",
 	"figures.spread.steps.0.label": "整张照片",
 	"figures.spread.steps.0.alt": "两头褐色的牛趴在绿色湖边的草地上，两个头在照片中间附近靠得很近。",
 	"figures.spread.steps.0.note": "两个头在中间附近相遇。",

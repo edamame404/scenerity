@@ -21,9 +21,13 @@ Camera manuals describe the usual filters like this:
 
 **The contrast.** With the colours gone, the difference between light and dark carries more of the picture. Raising the contrast also makes a filter look stronger. More about this is in [light, dark and contrast](handbook:light-and-dark).
 
-**The tint.** One colour can be laid over all the greys (toning). Brown is known as sepia, and some cameras also offer blue and other colours.
+**The tint.** One colour can be laid over all the greys (toning).
 
 [[tint]]
+
+Brown is known as sepia, and some cameras also offer blue and other colours.
+
+[[acropolis]]
 
 ## What it costs
 

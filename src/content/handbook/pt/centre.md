@@ -31,7 +31,9 @@ Um conselho comum é pôr o assunto principal fora do centro, a não ser que a i
 
 [Um teste de 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) usou fotos de uma única coisa sobre um fundo liso ou com textura, cortadas para que ela ficasse no meio, em uma linha dos terços ou em um cruzamento dos terços. Participaram 117 pessoas, e 64% das respostas apontaram o meio como o mais agradável, tanto com objetos pequenos quanto com grandes.
 
-[Outra equipe mediu animais](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) nas gravuras de Thomas Bewick, nas pinturas de George Stubbs e em um bestiário (livro de animais) do século XIII. No conjunto, os animais não estavam deslocados nem para a esquerda nem para a direita. Havia um pouco mais de espaço na frente deles do que atrás, sobretudo quando estavam voltados para a esquerda.
+[Outra equipe mediu animais](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) nas gravuras de Thomas Bewick, em gravuras feitas a partir de obras de George Stubbs e em um bestiário (livro de animais) do século XIII. No conjunto, os animais não estavam deslocados nem para a esquerda nem para a direita. Havia um pouco mais de espaço na frente deles do que atrás, sobretudo quando estavam voltados para a esquerda.
+
+[[zebra]]
 
 O olhar também vai para o meio. Em um estudo com 1003 fotos, descrito em [o que o olho encontra primeiro](handbook:subject-and-attention), 40% dos lugares onde [15 pessoas pararam o olhar](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf) estavam nos 11% centrais da imagem. Os autores citam dois motivos possíveis: quem olha está sentado diante do meio da tela, e os fotógrafos muitas vezes põem ali o que é interessante.
 

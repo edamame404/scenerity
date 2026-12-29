@@ -44,7 +44,13 @@ Dans [deux tests plus récents](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813
 
 Quand [les gens plaçaient eux-mêmes les figures](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), celles qui regardaient de côté étaient placées de façon à regarder vers l’intérieur de l’image. Celles qui regardaient droit vers le spectateur n’avaient pas de place particulière. [Avec un visage de profil](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf), l’espace devant et l’espace derrière gardaient à peu près le même rapport dans des cadres de largeurs différentes. Seuls les résumés de ces deux études ont été lus.
 
-Dans [357 images anciennes](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) montrant un seul animal, il y avait en moyenne plus d’espace devant que derrière, plus nettement pour les animaux tournés vers la gauche. C’était aussi le cas le plus courant dans [1 831 portraits peints de profil](https://doi.org/10.1111/cogs.12866) (seul le résumé a été lu). Aucune de ces deux études ne teste ce qui plaît aux spectateurs.
+Dans [357 images anciennes](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) montrant un seul animal, il y avait en moyenne plus d’espace devant que derrière, plus nettement pour les animaux tournés vers la gauche.
+
+[[dog]]
+
+C’était aussi le cas le plus courant dans [1 831 portraits peints de profil](https://doi.org/10.1111/cogs.12866) (seul le résumé a été lu). Aucune de ces deux études ne teste ce qui plaît aux spectateurs.
+
+[[portrait]]
 
 ## À essayer
 

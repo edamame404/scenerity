@@ -43,7 +43,9 @@ On n’a trouvé aucune étude qui teste si les gens préfèrent les photos comp
 
 Selon une explication, le cerveau cherche de lui-même les carrés, parce que ce sont des formes très simples, et une coïncidence donne une impression d’harmonie. Wikipédia la cite comme une théorie parmi plusieurs et précise qu’il n’y a pas d’explication absolue. On y lit aussi que les personnes qui lisent de gauche à droite concentrent souvent leur attention dans le carré de gauche. Aucune étude n’y est citée pour l’une ou l’autre de ces affirmations.
 
-Le site The Art History Project écrit que les artistes utilisent ces carrés depuis le début de la Renaissance au moins, et donne pour exemple un tableau de Giotto.
+Le site The Art History Project écrit que les artistes utilisent ces carrés depuis le début de la Renaissance au moins, et donne pour exemple une peinture de Giotto.
+
+[[giotto]]
 
 ## À essayer
 

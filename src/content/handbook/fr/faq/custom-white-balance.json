@@ -1,0 +1,25 @@
+{
+	"_source": "64c2a4ea6004",
+	"items": [
+		{
+			"q": "Peut-on utiliser une feuille blanche à la place d’une charte de gris ?",
+			"a": "Oui, et l’appareil l’acceptera, mais le papier peut avoir une couleur propre. Certains papiers sont légèrement crème, d’autres légèrement bleus. L’appareil supprime cette couleur en même temps que celle de la lumière, et toute la photo se décale dans le sens opposé."
+		},
+		{
+			"q": "À quelle fréquence faut-il refaire la mesure sur la charte de gris ?",
+			"a": "Il faut une nouvelle mesure chaque fois que la lumière change, par exemple quand vous passez de l’ombre au soleil. Une mesure convient à une seule lumière, et des photos prises dans la même lumière peuvent donc la partager. Si une lampe et une fenêtre éclairent ensemble la scène, la deuxième lumière garde sa teinte."
+		},
+		{
+			"q": "Peut-on se servir de la charte de gris plus tard, sur l’ordinateur ?",
+			"a": "Oui, si vous enregistrez des fichiers RAW : photographiez la carte une fois dans la même lumière et cliquez dessus dans le logiciel de retouche. Un JPEG laisse moins de marge pour cela. Après avoir réglé la balance des blancs, l’appareil modifie encore les couleurs, et il est difficile d’annuler ces changements."
+		},
+		{
+			"q": "Quelle est la différence entre une charte de gris et une charte de couleurs ?",
+			"a": "Une charte de gris n’a pas de couleur propre et montre à l’appareil seulement la couleur de la lumière. Une charte de couleurs porte de nombreuses cases dont les couleurs sont connues. Un logiciel s’en sert pour créer une correction propre à votre appareil (profil d’appareil photo), que l’on peut appliquer aux fichiers RAW dans les logiciels de retouche qui acceptent ces profils."
+		},
+		{
+			"q": "Les couleurs sont-elles plus justes avec une charte de gris ?",
+			"a": "Parfois, et les données sont peu nombreuses. Dans [une étude de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029), un appareil Nikon a photographié du silicone coloré. Dans une petite boîte de prise de vue, après un réglage de l’appareil avec une carte grise, les couleurs étaient plus éloignées des couleurs mesurées que sans la carte ; dans des salles de clinique, corriger la photo plus tard avec la carte a donné les écarts les plus petits. Dans une étude de 2025, 20 personnes ont jugé les photos réglées à l’œil plus naturelles que celles corrigées avec une charte de couleurs dans 72 % des cas."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "c0f774037e13",
+	"items": [
+		{
+			"q": "In che ordine si modifica una foto?",
+			"a": "Un percorso possibile va dal grande al piccolo: ritaglio, luminosità, colore della luce (bilanciamento del bianco), poi i singoli colori, le singole parti e la nitidezza. Puoi anche cominciare dal colore, o ritagliare proprio alla fine. Nei programmi che tengono un elenco di modifiche, spesso è il programma a decidere in che ordine vengono applicate. Non è stato trovato nessuno studio che abbia chiesto alle persone se preferiscono un ordine a un altro."
+		},
+		{
+			"q": "Come si torna alla foto originale dopo averla modificata?",
+			"a": "In un programma che salva un elenco di modifiche l’originale c’è ancora, e puoi togliere di nuovo le modifiche. Foto sul Mac ha un comando apposito, Ripristina originale. Se un programma scrive le modifiche nell’immagine stessa, ti serve una copia fatta prima della prima modifica."
+		},
+		{
+			"q": "Perché in un altro programma non vedo le mie modifiche?",
+			"a": "Spesso le modifiche sono salvate come elenco accanto alla foto o nella libreria del programma, e un altro programma può non capire quell’elenco. Il file originale è rimasto com’era. Per mostrare il risultato altrove, salva un’immagine finita ([esportazione](handbook:export))."
+		},
+		{
+			"q": "Prima si riduce il rumore o si aumenta la nitidezza?",
+			"a": "Un libro di testo online su un sito del MIT mette per prima la rimozione del disturbo, perché aumentare la nitidezza rafforza tutto il disturbo rimasto. In una nostra prova le differenze tra i puntini nelle nuvole sono risultate quasi tre volte più forti quando la nitidezza veniva aumentata dopo aver aggiunto la grana, rispetto a quando veniva aumentata prima. Nei programmi con un elenco di modifiche, spesso è il programma stesso a stabilire l’ordine."
+		},
+		{
+			"q": "Perché le modifiche copiate su un’altra foto danno un risultato diverso?",
+			"a": "Perché l’altra foto può essere più scura o più chiara, e le stesse modifiche hanno su di essa un effetto diverso. Nel nostro esempio, l’elenco fatto per una foto ne ha reso quasi bianco puro circa l’11 per cento, e in un’altra foto circa il 3 per cento. Alcune modifiche possono anche non essere copiate: Foto sul Mac non copia il ritaglio, e darktable lascia fuori il bilanciamento del bianco, a meno che tu non lo selezioni."
+		}
+	]
+}

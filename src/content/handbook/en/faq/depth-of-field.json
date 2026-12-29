@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why are the eyes sharp and the ears blurred in my portrait?",
+			"a": "The part that looks sharp can be thinner than a head. With a 50 mm lens on a full frame camera at 2 metres, about 0.2 metres look sharp at f/2 and about 0.8 metres at f/8. Coming closer or using a longer lens makes it thinner still. A smaller hole in the lens (aperture) makes it deeper and lets in less light, so the photo needs a longer time or a higher ISO."
+		},
+		{
+			"q": "How do I get a blurred background with a camera?",
+			"a": "Use a wider hole in the lens (aperture), come closer to the subject or take a longer lens, because each of these makes the part that looks sharp thinner. Then focus on the subject, because the sharp part moves with the focus. If you step back with the longer lens until the subject is as large as before, the sharp part is nearly the same, and the far background still looks more blurred. A thin sharp part leaves little room for a focus error or a small movement."
+		},
+		{
+			"q": "Where do I focus so that a landscape is sharp from near to far?",
+			"a": "Focus at the hyperfocal distance: then everything from half of that distance to the horizon looks sharp. For a 50 mm lens at f/8 on a full frame camera it is about 10 metres, so the sharp part starts at about 5. Some lenses and screens have a scale for this. A very small hole in the lens gives more depth and also softens fine detail in the whole photo."
+		},
+		{
+			"q": "Why does a photo look sharp on my phone and soft when enlarged?",
+			"a": "A small screen hides blur that a crop or a large print shows. The usual limit for what counts as sharp was worked out for a whole picture seen from a normal distance. When you enlarge one part of it, that limit no longer holds."
+		},
+		{
+			"q": "What is bokeh?",
+			"a": "Bokeh is the name for the look of the blurred parts of a photo. A small light out of focus takes the shape of the hole in the lens, so it can be a round disc or show the corners of the blades that form the hole."
+		}
+	]
+}

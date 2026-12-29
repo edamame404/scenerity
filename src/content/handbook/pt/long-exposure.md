@@ -16,6 +16,8 @@ Muitas câmeras podem ser ajustadas para até cerca de 30 segundos. Para tempos 
 
 **Estrelas.** A Terra gira cerca de um quarto de grau por minuto, então as estrelas aos poucos viram linhas curtas. Em 15 minutos ou mais, viram arcos. Muitos fotógrafos somam uma série de fotos mais curtas em vez de fazer uma só muito longa.
 
+[[star-trails]]
+
 ## Para que as estrelas continuem pontinhos
 
 A **regra dos 500** divide 500 pela distância focal (em equivalência a 35 mm). Com uma lente de 24 mm, isso dá cerca de 21 segundos. A **regra NPF** também leva em conta a abertura e o tamanho dos pixels. Para uma câmera full frame de 24 megapixels com a mesma lente em f/2.8, ela dá cerca de 12 segundos.
@@ -30,7 +32,9 @@ O artigo que traz esse exemplo diz que uma impressão muito grande da foto de 21
 
 ## Desenhar com uma lâmpada
 
-Em um lugar escuro, o obturador aberto recolhe tudo o que uma lâmpada pequena faz (light painting, pintura com luz). Apontada para a câmera, uma lâmpada em movimento deixa uma linha. Apontada para uma coisa, ela ilumina só as partes por onde passa. Em 1949, Gjon Mili fotografou assim Pablo Picasso, que desenhava no ar com uma pequena lâmpada elétrica em uma sala escura.
+Em um lugar escuro, o obturador aberto recolhe tudo o que uma lâmpada pequena faz (light painting, pintura com luz). Apontada para a câmera, uma lâmpada em movimento deixa uma linha. Apontada para uma coisa, ela ilumina só as partes por onde passa. Em 1949, [Gjon Mili](https://artsandculture.google.com/story/when-picasso-put-down-his-brushes-and-painted-with-light-instead/PgXRm8J028B8KQ?hl=en) fotografou assim Pablo Picasso, que desenhava no ar com uma pequena lâmpada elétrica em uma sala escura.
+
+[[light-drawing]]
 
 Para uma primeira tentativa, a Nikon sugere 30 segundos, f/8 e ISO 400, e a Canon, de 10 a 30 segundos com cerca de f/11 e ISO de 100 a 200. Foque primeiro no assunto iluminado e depois desligue o foco automático, para que a lente fique onde está. Uma lâmpada muito forte apontada para a lente pode causar flare (reflexos na lente).
 

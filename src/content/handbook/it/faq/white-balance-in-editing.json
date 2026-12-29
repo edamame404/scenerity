@@ -1,0 +1,21 @@
+{
+	"_source": "a2f2fc279df6",
+	"items": [
+		{
+			"q": "Come si corregge una foto troppo gialla o arancione?",
+			"a": "Sposta il cursore della temperatura verso il blu, cioè verso un numero più basso. Se resta una sfumatura verde o rosa, serve il secondo cursore (tinta). Puoi anche fare clic con il contagocce su qualcosa che nella realtà è grigio, e il programma sposta tutta la foto finché quel punto non ha più colore. La luce della sera e il chiarore di una lampada se ne vanno insieme al giallo."
+		},
+		{
+			"q": "Si può cambiare il bilanciamento del bianco di un JPEG?",
+			"a": "Piccoli cambiamenti sono possibili, quelli forti sono più difficili, perché la fotocamera ha già mescolato la sua scelta ai colori e ha scartato una parte dei dati. Lo strumento per il bilanciamento del bianco di NX Studio di Nikon non accetta affatto i normali JPEG. In un [file RAW](handbook:raw-and-jpeg) il bilanciamento del bianco è salvato accanto alla registrazione, quindi si può cambiare senza toccare i dati registrati."
+		},
+		{
+			"q": "Dove si fa clic con il contagocce del bilanciamento del bianco?",
+			"a": "Fai clic su qualcosa che nella realtà è grigio: il programma considera senza colore il punto indicato e sposta tutta la foto di conseguenza. Nel nostro esempio, un clic sull’acqua verde ha reso rosa il cigno e il cielo. Le cose bianche possono avere un colore proprio, quindi anche le piume bianche sono un’ipotesi."
+		},
+		{
+			"q": "Che differenza c’è tra temperatura e tinta?",
+			"a": "La temperatura sposta tutta la foto tra il blu e l’arancione, la tinta la sposta tra il verde e il rosa. La temperatura è indicata in [kelvin](handbook:kelvin-and-tint), e un numero più alto rende la foto più calda. La tinta serve per una sfumatura verde o rosa che la temperatura non può togliere. Il verso dei numeri della tinta cambia da un programma all’altro: in NX Studio e darktable i valori più alti aggiungono verde."
+		}
+	]
+}

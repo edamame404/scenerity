@@ -1,5 +1,5 @@
 {
-	"_source": "a2142a467515",
+	"_source": "f7f3b5bc8218",
 	"title": "Un fotolibro o un fanzine",
 	"summary": "Cómo se convierten las fotos en páginas: imágenes enfrentadas, el pliegue del centro, el corte de los bordes, grapas o cola y un ejemplar de prueba antes que el resto.",
 	"figures.stack.caption": "Una pila de revistas en un estante. Los bordes que miran a la cámara son capas de páginas finas. Desde aquí no se ve cómo están unidas.",
@@ -8,6 +8,8 @@
 	"figures.facing.items.1.label": "La página de enfrente",
 	"figures.facing.items.1.note": "En color. Una abertura clara con un barco blanco, oscura a ambos lados.",
 	"figures.facing.caption": "Dos fotos de álbumes distintos, puestas una al lado de otra para este artículo. La franja vertical de luz está en las dos, y se diferencian en el lugar, el color y la distancia.",
+	"figures.magazine.alt": "Una revista antigua abierta. En la página izquierda hay una columna de texto impreso bajo el título London Cabmen. En la derecha, entre finas líneas rojas, hay una pequeña foto marrón: un coche de caballos con su cochero y otro hombre al lado. Alrededor de la foto queda mucho papel vacío.",
+	"figures.magazine.caption": "Una doble página de la primera parte de Street Life in London, una revista de 1877. El texto llena la página izquierda, y en la derecha hay una sola foto. Entre las dos pasa el pliegue.",
 	"figures.spread.steps.0.label": "Foto entera",
 	"figures.spread.steps.0.alt": "Dos vacas marrones tumbadas en la hierba junto a un lago verde, con las cabezas muy juntas cerca del centro de la foto.",
 	"figures.spread.steps.0.note": "Las dos cabezas se juntan cerca del centro.",

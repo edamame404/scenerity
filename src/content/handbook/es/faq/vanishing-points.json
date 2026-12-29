@@ -1,0 +1,25 @@
+{
+	"_source": "fc7e60e4ed8b",
+	"items": [
+		{
+			"q": "¿Cómo encuentro el punto de fuga en una imagen?",
+			"a": "Toma dos bordes que en la realidad sean paralelos y se alejen de ti, como los dos lados de una calle, y coloca una regla sobre cada uno. El sitio donde se cruzan las reglas es el punto de fuga. Puede quedar fuera del encuadre: en una de las paredes de la foto del patio de esta página está a la izquierda, a unas tres veces el ancho del encuadre."
+		},
+		{
+			"q": "¿Por qué las vías del tren parecen juntarse a lo lejos?",
+			"a": "Los raíles mantienen siempre la misma distancia entre sí, y esa separación se ve más pequeña cuanto más lejos está. Por eso, en la foto las dos líneas se acercan cada vez más, hasta que parecen tocarse. Lo mismo ocurre con las paredes de un pasillo o los bordes de una carretera."
+		},
+		{
+			"q": "¿Cómo llevo el punto de fuga a otra parte del encuadre?",
+			"a": "Gira la cámara. Si giras a la derecha, el punto va a la izquierda, y si giras a la izquierda, va a la derecha. Caminar sin girar lo deja en el mismo sitio del encuadre y cambia el tamaño de las cosas cercanas. Un recorte también puede moverlo, y elimina una parte de la foto."
+		},
+		{
+			"q": "¿El punto de fuga atrae la mirada?",
+			"a": "Según [un estudio con 115 fotos](https://arxiv.org/abs/1505.03578), sí: la zona que rodea el punto atraía la mirada de la gente. En uno de los ejemplos, un texto que había en la foto atrajo más los ojos. Un segundo artículo con un resultado parecido lo retiró uno de sus autores, y el primero no dice cuántas personas participaron, así que las pruebas son escasas."
+		},
+		{
+			"q": "¿Por qué un brazo extendido hacia la cámara parece corto?",
+			"a": "Una cosa que apunta hacia la cámara parece más corta que la misma cosa vista de lado. Esto se llama escorzo. Cuanto más directamente apunta el brazo hacia ti, menos ves de su longitud, y solo por la foto cuesta calcular cuánto mide en realidad."
+		}
+	]
+}

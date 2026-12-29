@@ -1,0 +1,21 @@
+{
+	"_source": "8d2c4d61abfe",
+	"items": [
+		{
+			"q": "Kiedy przydaje się ręczne ustawianie ostrości?",
+			"a": "Pomaga, gdy aparat ma kłopot z wyborem: w ciemności, przez płot lub szybę albo z bardzo bliska. Pozwala też zachować jedną odległość na wielu zdjęciach, nawet gdy ktoś przejdzie przez kadr. Zajmuje czas, więc ruchomy motyw może zniknąć, zanim zdążysz ustawić ostrość."
+		},
+		{
+			"q": "Czy focus peaking jest dokładny?",
+			"a": "Focus peaking może zaznaczać także krawędzie trochę nieostre. Jeden fotograf sprawdził Nikona D850 z obiektywem 85 mm przy f/1,4: kontury obejmowały głębokość około 21 milimetrów na najniższym poziomie i 39 na najwyższym, a on sam uznał za ostre tylko około 15. OM System zaznacza, że jego kontury nie gwarantują dokładnej ostrości."
+		},
+		{
+			"q": "Czy kolorowe kontury ostrości widać potem na zdjęciu?",
+			"a": "Nie, kolorowe kontury nie zapisują się na zdjęciu. Pomagają tylko podczas ustawiania ostrości i zaznaczają krawędzie, które aparat uznaje za ostre. Reagują na kontrast, więc gładki policzek może pozostać bez nich, a drukowany plakat cały się nimi pokryje."
+		},
+		{
+			"q": "Co oznacza nieskończoność na obiektywie?",
+			"a": "Nieskończoność oznacza rzeczy tak dalekie, że odległość nie ma już znaczenia dla ostrości. Dochodzisz do niej, obracając pierścień ostrości w stronę dalekich odległości. Jedno z zastosowań to Droga Mleczna: poradnik cytowany w artykule [Długie naświetlanie](handbook:long-exposure) zaleca szeroki obiektyw z ostrością ustawioną ręcznie na nieskończoność."
+		}
+	]
+}

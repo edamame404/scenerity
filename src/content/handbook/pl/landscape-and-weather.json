@@ -1,5 +1,5 @@
 {
-	"_source": "98ae56e1f761",
+	"_source": "e367eed4f347",
 	"title": "Krajobraz i pogoda",
 	"summary": "Góra stoi tam, gdzie stoi. Ty wybierasz miejsce, godzinę i pogodę. Jak zaplanować zdjęcia we mgle, deszczu i śniegu i kiedy się wycofać.",
 	"figures.massif.items.0.label": "Chmury z przerwami",
@@ -9,5 +9,7 @@
 	"figures.massif.items.1.alt": "Ten sam masyw pod niebem prawie całym w szarych chmurach. Grani widać więcej. Pierwszy plan wypełnia szeroka łąka z małymi białymi kwiatami.",
 	"figures.massif.items.1.note": "Szare chmury wypełniają prawie całe niebo, a grani widać więcej.",
 	"figures.massif.caption": "Jeden masyw, dwa nieba i dwa miejsca, z których go widać. Na pierwszym zdjęciu przód wypełniają drzewa, na drugim otwarta łąka.",
-	"figures.peak.caption": "Chmura dotyka skały z lewej strony u góry i ukrywa tam jej krawędź. Prawa krawędź odcina się ostro, a zielone gałęzie z przodu zachowują kolor."
+	"figures.peak.caption": "Chmura dotyka skały z lewej strony u góry i ukrywa tam jej krawędź. Prawa krawędź odcina się ostro, a zielone gałęzie z przodu zachowują kolor.",
+	"figures.clouds.alt": "Dwa szerokie pasy, jeden nad drugim, pokazują tę samą alpejską dolinę między ciemnymi, zalesionymi górami, z trawiastym zboczem po prawej. Na górnym pasie na niebie są białe chmury, a na dolnym niebo jest jednolicie niebieskie.",
+	"figures.clouds.caption": "Jeden z widoków z tego badania: tak, jak go sfotografowano (1A), i po usunięciu chmur przez badaczy (1B). W tej parze wyżej oceniono wersję z chmurami."
 }

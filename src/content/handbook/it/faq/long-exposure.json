@@ -1,0 +1,25 @@
+{
+	"_source": "5063e11a9dac",
+	"items": [
+		{
+			"q": "Che tempo di scatto serve per l’effetto seta sull’acqua?",
+			"a": "Dipende da quanto si muove veloce l’acqua, quindi un solo tempo non va bene ovunque. Un fotografo citato da Nikon suggerisce da un quarto di secondo a mezzo secondo per un lago appena increspato, e da 15 a 30 secondi per onde lente e calme. È la pratica di una sola persona. Non è stato trovato nessuno studio che dica se l’acqua liscia piace più di quella congelata nel movimento."
+		},
+		{
+			"q": "Perché la mia lunga esposizione è tutta bianca?",
+			"a": "È entrata troppa luce: passare da 1/125 di secondo a 8 secondi ne fa entrare circa 1000 volte di più. Un’apertura più piccola e un ISO basso ne tolgono una parte, e un [filtro scuro (ND)](handbook:filters) può togliere il resto. Un filtro con la sigla ND1000 ne trattiene all’incirca altrettanta, cioè dieci stop, e ogni stop dimezza la luce."
+		},
+		{
+			"q": "Si può fare una lunga esposizione senza treppiede?",
+			"a": "Sì, se la fotocamera poggia su qualcosa di stabile, come un muretto o un tavolo. Con un telecomando o con l’autoscatto il dito non la fa muovere. Se la tieni in mano, in quei secondi si muove, e vengono mosse anche le cose ferme. Per la modalità Notte di un iPhone, Apple suggerisce un treppiede o una superficie solida e sicura."
+		},
+		{
+			"q": "Perché dopo una lunga esposizione non posso scattare subito un’altra foto?",
+			"a": "Forse la fotocamera sta ancora togliendo il disturbo dall’ultima foto, e può metterci tanto quanto è durata l’esposizione stessa. L’impostazione si chiama riduzione del disturbo per le lunghe esposizioni. La Canon EOS R6 Mark II non può scattare finché non ha finito. Puoi disattivarla nel menu, e allora nella foto possono restare puntini luminosi."
+		},
+		{
+			"q": "Che differenza c’è tra posa B e posa T?",
+			"a": "Con la posa B (Bulb) l’otturatore resta aperto finché tieni premuto il pulsante. Con la posa T (Time), su alcune fotocamere una pressione lo apre e una seconda lo chiude, mentre su altre T permette di scegliere un tempo lungo con la ghiera. Tutte e due servono per esposizioni oltre circa 30 secondi, dove finiscono le impostazioni normali di molte fotocamere."
+		}
+	]
+}

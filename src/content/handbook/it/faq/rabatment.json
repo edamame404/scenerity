@@ -1,0 +1,21 @@
+{
+	"_source": "40a77e0046f9",
+	"items": [
+		{
+			"q": "Come trovo le linee del rabatment nella mia foto?",
+			"a": "Apri lo strumento di ritaglio, scegli il formato 1:1 e sposta il quadrato fino a un’estremità della foto. Il lato interno del quadrato è una linea. Spostalo all’altra estremità per trovare la seconda, poi annulla il ritaglio. In una foto 3:2 la griglia dei terzi mostra le stesse linee."
+		},
+		{
+			"q": "Il rabatment è la stessa cosa della regola dei terzi?",
+			"a": "In una foto 3:2 le linee sono le stesse, negli altri formati si separano. I [terzi](handbook:rule-of-thirds) restano alle stesse percentuali in qualsiasi inquadratura. I lati dei quadrati si spostano: in una foto 4:3 cadono sui quarti, in una 16:9 a circa il 44 e il 56 per cento, vicino al centro."
+		},
+		{
+			"q": "Il rabatment funziona anche con una foto verticale?",
+			"a": "Sì, i due quadrati stanno allora in alto e in basso nell’inquadratura. I loro lati interni sono linee orizzontali, quindi ci può cadere sopra un confine come la fine di un muro. In una foto verticale 3:2 le linee sono a un terzo e a due terzi dell’altezza."
+		},
+		{
+			"q": "Quali pittori hanno usato il rabatment?",
+			"a": "The Art History Project, un sito web, dice che gli artisti lo usano almeno dal primo Rinascimento, e mostra un dipinto di Giotto. Wikipedia indica i quadrati in opere di Monet, Rembrandt e Caillebotte. Sono letture successive di dipinti già finiti, e lì non è citata nessuna parola dei pittori sul metodo."
+		}
+	]
+}

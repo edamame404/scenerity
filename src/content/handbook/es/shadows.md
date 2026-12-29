@@ -62,6 +62,8 @@ Las persianas, las barandillas, las hojas y los encajes ponen un dibujo sobre lo
 
 Bajo los árboles, las manchas de luz son a menudo redondas, aunque los huecos entre las hojas no lo sean. Cada hueco pequeño funciona como el agujero de una [cámara estenopeica](handbook:pinhole-camera), y [cada mancha es una imagen del sol](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). En una superficie inclinada se convierte en un óvalo. Durante un eclipse parcial, las manchas [se vuelven medias lunas](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Un hueco a 5 metros de altura da, en un suelo llano y con el sol a 45 grados, una mancha de unos 7 por 9 centímetros (cálculo nuestro para un hueco diminuto). El sol avanza su propio ancho en unos dos minutos, y las manchas se mueven con él.
 
+[[eclipse]]
+
 Las aberturas más grandes, como los cristales de una ventana, conservan más de su propia forma cuando la pared está cerca.
 
 [[patterns]]
@@ -70,7 +72,9 @@ Las aberturas más grandes, como los cristales de una ventana, conservan más de
 
 **En una cara**, una sombra puede ocultar los ojos, por ejemplo bajo el ala de un sombrero, o partir la cara en dos. Las manchas de sol que pasan entre las hojas dejan unas partes muy claras y otras oscuras. [Un profesor las evita](https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/) porque son difíciles de quitar en la edición. También pueden ser el motivo por el que se hace la foto. Un paso a un lado o un giro de la cabeza desplazan el límite.
 
-**Tu propia sombra** entra en el encuadre con más facilidad cuando tienes el sol bajo a la espalda y usas un gran angular. Puedes dejarla fuera si te apartas, te agachas, te metes en otra sombra o usas un objetivo más largo desde más atrás. Lee Friedlander hizo lo contrario: en los años sesenta [hizo autorretratos](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) con sombras y reflejos evidentes, que se consideraban errores de aficionado.
+**Tu propia sombra** entra en el encuadre con más facilidad cuando tienes el sol bajo a la espalda y usas un gran angular. Puedes dejarla fuera si te apartas, te agachas, te metes en otra sombra o usas un objetivo más largo desde más atrás. [Lee Friedlander](https://fundacionmapfre.org/en/art-and-culture/collections/lee-friedlander/new-york-city-04) hizo lo contrario: en los años sesenta [hizo autorretratos](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) con sombras y reflejos evidentes, que se consideraban errores de aficionado.
+
+[[own]]
 
 ## Varias lámparas, y la noche
 

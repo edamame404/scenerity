@@ -1,5 +1,5 @@
 {
-	"_source": "b76c8e6f24e1",
+	"_source": "d91fe0d2a33d",
 	"title": "Altura e ângulo da câmera",
 	"summary": "Olhar para cima, na horizontal ou para baixo muda o fundo e as formas. Estudos associam uma vista de baixo à força e uma vista de cima à fraqueza, mas os resultados são variados.",
 	"figures.animals.items.0.label": "De cima",
@@ -7,5 +7,7 @@
 	"figures.animals.caption": "Atrás do cachorro há apenas o chão, com pedras e sombras. Atrás da gaivota há pedras desfocadas, mais longe. A face de cima do corrimão aparece, então a câmera provavelmente estava um pouco mais alta que o olho da ave.",
 	"figures.turbine.caption": "De baixo, o céu é o fundo inteiro. Na borda inferior da foto, a torre é cerca de quatro vezes mais larga que na linha de cima. A própria torre também pode se estreitar em direção ao topo, e uma única foto não mostra quanto da diferença vem da distância.",
 	"figures.flowers.caption": "As flores perto da borda inferior estão grandes e desfocadas, o que mostra que a câmera estava perto delas. A encosta com as flores cobre parte do vale, e as montanhas ficam atrás dela.",
-	"figures.pot.caption": "A caixa toca a borda da panela nos quatro lados. A largura e a altura dela diferem em cerca de 1%, então a borda redonda continua quase um círculo. Mal dá para ver a profundidade da panela."
+	"figures.pot.caption": "A caixa toca a borda da panela nos quatro lados. A largura e a altura dela diferem em cerca de 1%, então a borda redonda continua quase um círculo. Mal dá para ver a profundidade da panela.",
+	"figures.webcam.alt": "Duas fotos em tons de cinza, marcadas com A e B. Em cada uma, uma pessoa de cabelo comprido, vista de costas, está sentada a uma mesa e olha para uma tela em que aparece uma mulher. Na foto A, a mulher é vista um pouco de cima. Na foto B, ela é vista de baixo, e por isso o queixo e o pescoço aparecem mais.",
+	"figures.webcam.caption": "Duas fotos desse estudo. Na foto A, a mulher na tela foi filmada de cima, e atrás dela aparece o assento de uma cadeira. Na foto B, a mulher foi filmada de baixo, e aparece o teto. A pequena câmera junto a cada tela filma a pessoa que está sentada em frente."
 }

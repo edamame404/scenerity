@@ -1,5 +1,5 @@
 {
-	"_source": "c0ae904b3891",
+	"_source": "fa6143cc6e21",
 	"title": "Format kadru",
 	"summary": "Zdjęcie może być szerokie, wysokie albo kwadratowe. Zmiana formatu coś odcina albo wymaga innego kadrowania, a przy tym przesuwa linie pomocnicze.",
 	"figures.shapes.steps.0.label": "3:2, pełny kadr z aparatu",
@@ -30,5 +30,7 @@
 	"figures.square.items.1.alt": "Ten sam port przycięty do kwadratu. Wysoki maszt stoi blisko środka, a łodzi po obu stronach już nie ma.",
 	"figures.square.items.1.label": "1:1, przycięte",
 	"figures.square.edit": "odcięto boki, żeby powstał kwadrat.",
-	"figures.square.caption": "Linie trójpodziału przesuwają się razem z krawędziami. Wysoki maszt przechodzi z okolicy prawej linii na środek kadru, chociaż w porcie nic się nie ruszyło."
+	"figures.square.caption": "Linie trójpodziału przesuwają się razem z krawędziami. Wysoki maszt przechodzi z okolicy prawej linii na środek kadru, chociaż w porcie nic się nie ruszyło.",
+	"figures.silent-film.alt": "Stara czarno-biała scena filmowa w biurze. Mężczyzna siedzi na stołku przy biurku, tyłem do nas. Przy lewej krawędzi mężczyzna w kapeluszu celuje do niego z rewolweru. Od lewego dolnego rogu do prawego górnego biegnie linia.",
+	"figures.silent-film.caption": "Scena z „Napadu na ekspres”, niemego filmu z 1903 roku. Obraz ma prawie dokładnie format 4:3, a przerywana linia pokazuje, jak wznosi się jego przekątna."
 }

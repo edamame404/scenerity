@@ -1,0 +1,25 @@
+{
+	"_source": "e47ca5293216",
+	"items": [
+		{
+			"q": "Co oznacza giclée przy wydruku zdjęcia?",
+			"a": "Giclée to inne słowo na wydruk atramentowy. Nie mówi, czy tusz jest barwnikowy, czy pigmentowy, a tusz pigmentowy jest dłużej odporny na światło. Zanim kupisz taki wydruk, możesz zapytać o tusz i o nazwę papieru."
+		},
+		{
+			"q": "Czym różni się C-print od wydruku atramentowego?",
+			"a": "C-print powstaje dzięki światłu na papierze światłoczułym, a wydruk atramentowy powstaje z tuszu. W C-princie kolory to barwniki, bez żadnych kropek. Na wydruku atramentowym mocna lupa pokazuje małe kropki w kilku kolorach. Nazwy C-print używa się i dla odbitek z negatywu, i dla odbitek z pliku."
+		},
+		{
+			"q": "Jak odróżnić prawdziwe zdjęcie od wydruku?",
+			"a": "Obejrzyj przez mocną lupę gładkie miejsce, na przykład niebo. Odbitki z ciemni i kolorowe odbitki na papierze światłoczułym nie mają kropek. Na wydruku atramentowym widać małe kropki w kilku kolorach, a na laserowym kropki, które wyglądają jak pyłek albo są ostro obcięte. Wydruki termosublimacyjne też nie mają kropek, choć mogą być na nich widoczne kwadraty lub linie."
+		},
+		{
+			"q": "Jak drukuje zdjęcia fotokiosk w sklepie?",
+			"a": "Małe drukarki w kioskach często używają termosublimacji: ciepło przenosi barwnik z taśmy w papier. Obraz wygląda gładko, bez kropek. W streszczeniach badań Image Permanence Institute takie wydruki były dość odporne na ozon, czyli jeden z gazów w powietrzu. NEDCC, amerykański ośrodek konserwacji, znalazł niewiele informacji o tym, jak długo wytrzymują."
+		},
+		{
+			"q": "Czy na drukarce laserowej można drukować zdjęcia?",
+			"a": "Drukarka laserowa może drukować zdjęcia i tworzy je z tonera, kolorowego proszku utrwalonego na papierze. Amerykański [ośrodek konserwacji](https://nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.4-creating-long-lasting-inkjet-prints) pisze, że takie wydruki są na ogół trwałe i że niezbyt często używa się ich tam, gdzie potrzebna jest jakość fotograficzna. Pod lupą kropki mogą wyglądać jak pyłek, a zadrukowane części mogą błyszczeć inaczej niż czysty papier."
+		}
+	]
+}

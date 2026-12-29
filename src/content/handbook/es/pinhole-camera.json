@@ -1,5 +1,5 @@
 {
-	"_source": "bacd56841a21",
+	"_source": "77d961a393d3",
 	"title": "Hacer una cámara estenopeica",
 	"summary": "Una caja oscura, un agujero diminuto y una hoja de papel fotográfico forman una cámara sin objetivo. El tamaño del agujero y el tiempo son las dos cosas que eliges.",
 	"figures.leaves.items.0.label": "Como se publicó",
@@ -15,5 +15,7 @@
 	"figures.holes.steps.2.label": "Agujero tres veces más ancho",
 	"figures.holes.steps.2.alt": "La misma escena, muy borrosa por todas partes. El coche es una forma oscura, y las casas se han fundido con la colina.",
 	"figures.holes.edit": "se desenfocó la foto entera, un poco y unas tres veces más.",
-	"figures.holes.caption": "Una imitación. El muro de delante y las colinas del fondo pierden la misma nitidez. De ninguna foto de este sitio consta que se hiciera con una cámara estenopeica."
+	"figures.holes.caption": "Una imitación. El muro de delante y las colinas del fondo pierden la misma nitidez. Más abajo se muestra una foto hecha con una cámara estenopeica.",
+	"figures.onions.alt": "Una foto antigua de tono marrón. Delante crecen hojas anchas, y detrás hay un campo de cebollas altas con flores redondas. Más al fondo hay edificios de granja bajos, con tejados empinados, y árboles oscuros bajo un cielo brumoso. En ninguna parte hay bordes nítidos.",
+	"figures.onions.caption": "Una foto de George Davison, hecha con una cámara estenopeica en 1890. Las hojas de delante y los edificios de la granja del fondo tienen más o menos la misma falta de nitidez. Esta es una copia impresa (un fotograbado), así que parte de esa falta de nitidez puede venir de la impresión."
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "98ae56e1f761",
+	"_source": "e367eed4f347",
 	"title": "Paisagem e tempo",
 	"summary": "Uma montanha fica onde está. O que você escolhe é o lugar de onde fotografa, a hora e o tempo que faz. Como se planejar para neblina, chuva e neve, e quando ir embora.",
 	"figures.massif.items.0.label": "Nuvens com aberturas",
@@ -9,5 +9,7 @@
 	"figures.massif.items.1.alt": "O mesmo maciço sob um céu quase todo tomado por nuvens cinza. Vê-se uma parte maior da crista. Um campo amplo com pequenas flores brancas ocupa o primeiro plano.",
 	"figures.massif.items.1.note": "Nuvens cinza ocupam quase todo o céu, e uma parte maior da crista está à vista.",
 	"figures.massif.caption": "Um maciço, dois céus e dois lugares de onde fotografar. Na primeira foto, árvores ocupam a frente; na segunda, um campo aberto.",
-	"figures.peak.caption": "A nuvem toca a parte superior esquerda da rocha e esconde a borda dela ali. A borda direita se destaca com nitidez, e os galhos verdes na frente conservam a cor."
+	"figures.peak.caption": "A nuvem toca a parte superior esquerda da rocha e esconde a borda dela ali. A borda direita se destaca com nitidez, e os galhos verdes na frente conservam a cor.",
+	"figures.clouds.alt": "Duas faixas largas, uma acima da outra, mostram o mesmo vale alpino entre montanhas escuras cobertas de mata, com uma encosta de grama à direita. Na de cima há nuvens brancas no céu, e na de baixo o céu é todo azul.",
+	"figures.clouds.caption": "Uma das vistas deste estudo, como foi fotografada (1A) e depois que os pesquisadores removeram as nuvens (1B). Neste par, a versão com nuvens recebeu nota mais alta."
 }

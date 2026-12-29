@@ -1,0 +1,21 @@
+{
+	"_source": "8404baaaf388",
+	"items": [
+		{
+			"q": "Por que o céu sai branco nas minhas fotos se eu o vi azul?",
+			"a": "O céu fica branco quando a cena tem um alcance de luz maior do que a câmera consegue registrar em uma só foto. Os seus olhos se adaptam quando você passa do chão para o céu, enquanto uma foto precisa fazer os dois caberem ao mesmo tempo. Quando há luz suficiente para o chão escuro, as nuvens e o azul podem desaparecer."
+		},
+		{
+			"q": "Como manter os detalhes do céu e do chão na mesma foto?",
+			"a": "Você pode [juntar várias exposições](handbook:several-frames), segurar a luz do céu com um filtro escuro de um lado só (graduado) ou usar um ajuste da câmera que deixa mais folga para as partes claras. Juntar fotos exige uma cena parada, e a divisa reta do filtro escurece também uma árvore ou uma torre que passe acima dela. A Fujifilm, a Canon e a Nikon avisam que um ajuste desses pode trazer mais ruído, os pontinhos finos em uma foto."
+		},
+		{
+			"q": "Qual é a diferença entre bracketing e HDR?",
+			"a": "No bracketing, a câmera fotografa a mesma vista várias vezes, mais escura e mais clara, e você fica com fotos separadas. O HDR junta essas fotos em uma só, com as partes claras de uma foto e as escuras de outra. Um modelo da Canon faz três fotos com até 3 pontos de diferença em relação à do meio, e cada ponto dobra a luz ou a reduz à metade. Você pode escolher uma delas ou juntá-las depois."
+		},
+		{
+			"q": "As pessoas gostam mais de fotos HDR do que das comuns?",
+			"a": "Em um estudo, elas não tiveram preferência clara por HDR em uma tela comum. As imagens HDR, comprimidas para caber em uma tela dessas, muitas vezes não foram mais bem avaliadas que a exposição única que mais agradou. As imagens mostradas em uma tela HDR especial foram mais bem avaliadas que em uma comum. Só foram lidos a página dos autores na internet e um relato curto, e as câmeras mudaram desde então."
+		}
+	]
+}

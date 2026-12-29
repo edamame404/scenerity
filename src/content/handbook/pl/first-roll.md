@@ -20,6 +20,8 @@ W tej kolejności:
 - Odchyl korbkę na pokrętle i kręć nią powoli zgodnie z ruchem wskazówek zegara, aż poczujesz lekki opór. Tak napina się luźną kliszę.
 - Przewiń, naciśnij spust i znowu przewijaj, aż licznik pokaże 1. Ta część kliszy, która leżała na świetle, jest już przewinięta.
 
+[[loaded]]
+
 Potem ustaw w aparacie [czułość kliszy](handbook:film-speed).
 
 ## Jak sprawdzić, czy klisza się przesuwa

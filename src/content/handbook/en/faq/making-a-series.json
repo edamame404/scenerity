@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "How many photos does a series need?",
+      "a": "The sources read for this article give no fixed number. With fewer photos each one weighs more, and with more there is room for side paths. The article shows three photos of the same steps by the sea, and eight photos of gulls picked from an album of 41. To feel the difference, cut 30 photos to fifteen and then to eight."
+    },
+    {
+      "q": "How do I choose between two photos that are almost the same?",
+      "a": "Ask what each one adds. Both can stay if each shows something the other lacks. Tastes differ here: in [one study](https://pixl.cs.princeton.edu/pubs/Chang_2016_ATF/chang2016-triage-preprint.pdf) ten album owners chose a favourite in 551 groups of similar photos. In 358 groups strangers had voted for the same one, so in about a third they had not."
+    },
+    {
+      "q": "Do all photos in a series need the same edit?",
+      "a": "The photos of a series don't need the same edit, though a shared look is one of the things that can hold them together. Photos from one camera, one lens and one film are already close to each other. When the sources are mixed, [one edit for all](handbook:editing-order) can bring them closer. Too much repetition makes pictures hard to tell apart."
+    },
+    {
+      "q": "Can I make a series from photos I already have?",
+      "a": "Yes, the steps can run backwards. The eight photos of gulls in this article were picked from an album that was already finished. Write one sentence about what holds the photos together, such as \"gulls and old stones in one city\", and take out what does not fit it. What is missing can become a reason to go out again."
+    },
+    {
+      "q": "Does the order of photos in a series matter?",
+      "a": "The order seems to matter a little, going by one test. In [2015](https://www.cs.ubc.ca/~lsigal/Publications/wacv2015sadeghi.pdf) people picked one of four albums of holiday photos. The album chosen and ordered by a person won 32.8 percent of the time, and the same photos shuffled won 28 percent, where chance gives 25. Viewers can also ignore the order, since they walk through an exhibition either way and leaf through books backwards."
+    }
+  ]
+}

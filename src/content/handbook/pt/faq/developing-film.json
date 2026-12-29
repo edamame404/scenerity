@@ -1,0 +1,25 @@
+{
+	"_source": "c99accfa88f7",
+	"items": [
+		{
+			"q": "Quanto tempo demora para revelar um filme?",
+			"a": "Em um laboratório, um rolo colorido leva um ou dois dias úteis, mais o tempo do correio, se houver, diz o guia de 2026 de uma loja de Nova York. Para o preto e branco, ele fala em até cinco dias. Em casa, o exemplo da Ilford em preto e branco pede 12 minutos no revelador, pelo menos 3 minutos de fixação e de 5 a 10 minutos de lavagem. Depois o filme ainda precisa secar."
+		},
+		{
+			"q": "Dá para revelar filme sem quarto escuro?",
+			"a": "Sim. Só o carregamento precisa de escuridão total, e um saco à prova de luz basta para isso. Com o filme enrolado na espiral e o tanque fechado, o resto acontece com a luz acesa. Fazer cópias em papel a partir dos negativos é outro trabalho, descrito em [a primeira cópia no laboratório](handbook:first-darkroom-print)."
+		},
+		{
+			"q": "Dá para revelar filme colorido em casa?",
+			"a": "Sim, e ele deixa menos margem para erro do que o preto e branco. A tabela da Wikipédia para o processo C-41 indica para o revelador 3 minutos e 15 segundos a 37,8 °C, com 0,15 °C para mais ou para menos, então você precisa de um jeito de manter a temperatura. Com um kit para casa, siga o folheto dele. A ficha de segurança da Kodak para um revelador C-41 alerta para reações alérgicas na pele e pede boa ventilação."
+		},
+		{
+			"q": "Um laboratório de filme colorido revela preto e branco?",
+			"a": "Alguns filmes em preto e branco, sim: o Ilford XP2 Super, por exemplo, passa pelo processo colorido C-41. A maioria dos outros tem um processo próprio, então pergunte se o laboratório o faz antes de mandar o rolo. No guia de preços de uma loja de Nova York, o preto e branco custa de US$ 3 a US$ 8 a mais que o colorido, porque é revelado à mão."
+		},
+		{
+			"q": "Sai mais barato revelar filme em casa?",
+			"a": "Por rolo, sim: o guia de 2026 de uma loja de Nova York indica de US$ 1 a US$ 3 em casa e de US$ 12 a US$ 25 por um rolo colorido com digitalizações em um laboratório. O primeiro equipamento e os produtos químicos custam de US$ 80 a US$ 100, então, com esses preços, eles se pagam depois de cerca de 4 a 12 rolos (cálculo nosso). O scanner e o seu tempo não entram na conta."
+		}
+	]
+}

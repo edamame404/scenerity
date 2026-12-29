@@ -19,5 +19,11 @@
 	"figures.move.caption": "La même fleur à la même taille, d’abord sur une intersection des tiers, puis sur une intersection du nombre d’or.",
 	"figures.rectangle.alt": "Un petit bateau sombre sur la mer au coucher du soleil, avec un rectangle d’or marqué sur la photo. De fines bandes en haut et en bas sont assombries. Une ligne verticale divise le rectangle en un carré à gauche, où se trouve le bateau, et un rectangle étroit et vertical à droite.",
 	"figures.rectangle.caption": "Le rectangle d’or garde 93 % de cette photo 3:2. La partie à gauche de la ligne est un carré. La partie à droite est un rectangle d’or plus petit, à la verticale.",
-	"_source": "dc22f61f9fbc"
+	"figures.dali.alt": "Un dessin simple, en gris, de la composition d’un tableau, avec les lignes du nombre d’or par-dessus. Dans la partie basse, une table occupe toute la largeur. Un personnage est assis derrière, au milieu, et deux personnages sont agenouillés devant, à gauche et à droite.",
+	"figures.dali.caption": "Le schéma du tableau de Dalí, dessiné pour cet article. Dalí est mort en 1989. En Ukraine et dans l’Union européenne, ses œuvres sont protégées jusqu’à la fin de 2059 : pour voir le tableau lui-même, il faut donc suivre le lien.",
+	"figures.dodecahedron.alt": "Une gravure ancienne sur papier jauni : l’armature ouverte d’un solide à douze faces, toutes en forme de pentagone. Ses arêtes sont dessinées comme des poutres en bois aux côtés ombrés, et l’on voit les poutres du fond à travers les ouvertures.",
+	"figures.dodecahedron.caption": "Le dodécaèdre dans le livre de Pacioli de 1509. Dans le tableau de Dalí, des poutres comme celles-ci encadrent la vue derrière la table.",
+	"_source": "fc4023c745de",
+	"figures.parthenon.alt": "Une photo ancienne, brunâtre, d’un temple grec en ruine, vu d’une de ses extrémités. Huit hautes colonnes portent une longue bande de pierre, et il ne reste que des morceaux du fronton. Devant, on voit des colonnes brisées et des blocs de pierre.",
+	"figures.parthenon.caption": "Une extrémité du Parthénon, à Athènes, vue légèrement de biais. Certains disent que sa façade tient dans un rectangle d’or. La plus grande partie du fronton manque : sur cette photo, il faudrait deviner le haut d’un tel rectangle."
 }

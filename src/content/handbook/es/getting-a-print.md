@@ -18,6 +18,8 @@ Un laboratorio, WhiteWall, habla de 300 píxeles por pulgada para mirar de cerca
 
 **De la imprenta.** Una prensa imprime las imágenes en filas de puntos. Una regla habitual pide hasta dos píxeles por fila, así que 150 filas por pulgada llevan a 300. En un foro de Adobe, los usuarios hablan de entre uno y medio y dos.
 
+[[dots]]
+
 ## Qué pasa en los bordes
 
 Para que no quede un filo blanco, un laboratorio puede imprimir la foto un poco más grande que el papel o recortar la copia terminada. WHCC amplía las copias fotográficas un 2 %. En copias sin montar de hasta 8 por 10 pulgadas, sugiere dejar lo importante a un cuarto de pulgada del borde, unos 6 mm, y más lejos en las que son más grandes o van montadas. FinerWorks intenta que la parte cortada no pase de más o menos un octavo de pulgada, 3 mm.

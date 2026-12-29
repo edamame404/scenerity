@@ -1,0 +1,25 @@
+{
+	"_source": "547903d400b6",
+	"items": [
+		{
+			"q": "La compression au téléobjectif existe-t-elle vraiment ?",
+			"a": "Oui, sur beaucoup de photos prises au téléobjectif, les choses lointaines semblent réellement serrées les unes contre les autres, et cela vient de la distance à laquelle vous vous tenez. Depuis un même endroit, zoomer agrandit ensemble les choses proches et lointaines, et leurs tailles, comparées l’une à l’autre, restent donc les mêmes. Vous pouvez le tester : prenez une photo au grand angle et une au téléobjectif sans bouger, puis recadrez la première pour qu’elle corresponde à l’autre."
+		},
+		{
+			"q": "Pourquoi mon nez paraît-il gros sur un selfie ?",
+			"a": "Parce que le téléphone est très près, et que le nez est ce qu’il y a de plus proche de l’objectif. De tout près, la chose la plus proche paraît grande et tout ce qui est derrière, petit. Dans [une étude](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301), les visages de 18 hommes ont été jugés légèrement moins attirants et moins dignes de confiance quand ils étaient photographiés à 45 centimètres que quand ils l’étaient à 135."
+		},
+		{
+			"q": "La focale change-t-elle l’aspect d’un visage ?",
+			"a": "Oui, par le biais de la distance : avec une longue focale, vous reculez pour que la tête garde la même taille, et la différence de taille entre les parties proches et lointaines du visage est alors moins grande. Dans [une étude](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313), 45 personnes ont été photographiées de cette façon à 50, 85 et 105 millimètres. La version à 50 millimètres, prise du plus près, est celle que les étudiants ont le moins souvent choisie comme la plus attirante."
+		},
+		{
+			"q": "Que donne un objectif de 50 mm sur un appareil à petit capteur ?",
+			"a": "Sur un appareil dont le coefficient de conversion est de 1,5, il montre à peu près autant qu’un objectif de 75 mm sur un appareil plein format. On obtient ce nombre en multipliant la focale par le coefficient de conversion. L’objectif lui-même ne change pas, et le capteur plus petit ne reçoit que le milieu de son image."
+		},
+		{
+			"q": "Recadrer une photo, est-ce la même chose que zoomer ?",
+			"a": "En partie : depuis un même endroit, les tailles des choses proches et lointaines, comparées l’une à l’autre, sont les mêmes dans les deux cas. Un recadrage a moins de pixels, les minuscules points dont une photo est faite. Recadrer une photo prise à 18 mm pour obtenir le champ d’un objectif de 55 mm garde environ 11 % de l’image. Quant à un champ plus large, on ne peut pas du tout le tirer d’une photo au champ étroit."
+		}
+	]
+}

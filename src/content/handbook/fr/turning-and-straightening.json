@@ -14,5 +14,11 @@
 	"figures.corners.edit": "tournée de 8 degrés dans le sens des aiguilles d’une montre et recadrée au même format.",
 	"figures.corners.caption": "Tout ce qui est hors du cadre dessiné est perdu, et il reste environ 69 % de l’image. L’oiseau en vol se trouve sur le bord inférieur de ce cadre : la rotation le coupe donc.",
 	"figures.letters.caption": "Cette photo est montrée sans effet miroir. En miroir, la mouette et le réverbère passeraient à droite, et le mot se lirait à l’envers.",
-	"_source": "d2a123e2db0a"
+	"figures.siblings.items.0.label": "Comme au musée",
+	"figures.siblings.items.0.alt": "Un portrait ancien dans un cadre ovale doré. Une fillette est assise à gauche. À droite, un garçon debout a posé une main sur l’épaule de la fillette et lui tient la main de l’autre. La tête du garçon est plus haute que celle de la fillette.",
+	"figures.siblings.items.1.label": "En miroir",
+	"figures.siblings.items.1.alt": "Le même portrait en miroir. La fillette est maintenant assise à droite, et le garçon debout se trouve à gauche.",
+	"figures.siblings.edit": "dans la seconde image, la gauche et la droite sont inversées.",
+	"figures.siblings.caption": "Ce portrait français ne figurait pas dans l’étude et sert ici d’exemple. Quand la photo montrait deux personnes, l’étude déterminait le sens à partir de celle qui est la plus haute dans l’image. Comme au musée, le portrait va de droite à gauche ; en miroir, il va de gauche à droite.",
+	"_source": "95a71c62b9e5"
 }

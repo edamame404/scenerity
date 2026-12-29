@@ -1,0 +1,21 @@
+{
+	"_source": "baaea1cabc79",
+	"items": [
+		{
+			"q": "Was ist der Unterschied zwischen einem spitzen, einem rechten und einem stumpfen Winkel?",
+			"a": "Ein spitzer Winkel hat weniger als 90 Grad, ein rechter genau 90, und ein stumpfer liegt zwischen 90 und 180. Eine volle Drehung hat 360 Grad. Die beiden Zeiger der Uhr auf dieser Seite stehen etwa 56 Grad auseinander, ihr Winkel ist also spitz."
+		},
+		{
+			"q": "Warum sieht eine rechtwinklige Ecke auf meinem Foto schief aus?",
+			"a": "Eine Ecke, die in der Szene rechtwinklig ist, ist es auf dem Foto nur, wenn Sie gerade von vorn daraufschauen. Von der Seite oder von unten wird sie spitzer oder weiter. Das gelbe Schild auf dieser Seite zeigt es: Aus größerer Entfernung misst eine seiner Ecken etwa 97 Grad, aus der Nähe und von unten misst dieselbe Ecke etwa 113."
+		},
+		{
+			"q": "Wie prüfe ich den Winkel einer Linie auf einem Foto?",
+			"a": "Vergleichen Sie die Linie mit dem Bildrand: Eine waagerechte Linie hat 0 Grad, eine senkrechte 90. Die Linie von Ecke zu Ecke gibt einen weiteren Anhaltspunkt, bei einem Foto im Format 3:2 sind es 33,7 Grad. Bei einer Ecke, die rechtwinklig aussieht, halten Sie ein Blatt Papier an den Bildschirm und schauen, wie weit sie von 90 Grad abweicht."
+		},
+		{
+			"q": "Ist ein Winkel auf dem Foto dasselbe wie der Kamerawinkel?",
+			"a": "Nein, ein Winkel ist hier wie in der Geometrie gemeint: wie weit eine Linie gegenüber einer anderen gedreht ist. Ein Kamerawinkel sagt, ob die Kamera nach oben, geradeaus oder nach unten auf das Motiv schaut, und darum geht es unter [Kamerahöhe und Blickwinkel](handbook:camera-height). Beides hängt zusammen, denn ein anderer Standort der Kamera verändert die Winkel auf dem Foto."
+		}
+	]
+}

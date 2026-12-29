@@ -19,7 +19,7 @@ Dokument z 2012 roku dla amerykańskiego zespołu bezpieczeństwa komputerowego 
 - **2 rodzaje nośników**, na przykład dysk i usługa internetowa, bo psuje się w nich co innego.
 - **1 kopia poza domem.**
 
-**Synchronizacja to coś innego.** Usługa, która dba o to, żeby na wszystkich urządzeniach było to samo, powtarza też twoje pomyłki. Apple pisze, że zdjęcie usunięte na jednym urządzeniu znika ze wszystkich, które używają Zdjęć iCloud, i z samego iCloud. Można je odzyskać przez 30 dni (sprawdzono 28 grudnia 2026 roku).
+**Synchronizacja to coś innego.** Usługa, która dba o to, żeby na wszystkich urządzeniach było to samo, powtarza też twoje pomyłki. Apple pisze, że zdjęcie usunięte na jednym urządzeniu znika ze wszystkich, które używają Zdjęć w iCloud, i z samego iCloud. Można je odzyskać przez 30 dni (sprawdzono 28 grudnia 2026 roku).
 
 Kopia, której nigdy nie otwarto, może być uszkodzona. Od czasu do czasu otwórz kilka zdjęć z każdej kopii. Jeśli obrabiasz zdjęcia, zachowaj oprócz [wyeksportowanego pliku](handbook:export) także oryginalny.
 

@@ -24,6 +24,8 @@ A maioria dos obturadores eletrônicos lê o sensor linha por linha (rolling shu
 
 Um [tempo de exposição](handbook:shutter-speed) mais curto deixa cada linha mais nítida, mas a curvatura continua.
 
+[[sign]]
+
 ## Um obturador dentro da lente
 
 Em algumas câmeras, o obturador mecânico fica na lente, em geral ao lado do diafragma (obturador central, em inglês leaf shutter). Lâminas finas se abrem do meio para fora e se fecham de novo. Os modelos X100 da Fujifilm têm um, e as lentes da Hasselblad para as câmeras X dela também.

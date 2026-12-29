@@ -1,5 +1,5 @@
 {
-	"_source": "7aec366b1a3b",
+	"_source": "572c5b86c560",
 	"title": "O que está em foco e o que fica suave",
 	"summary": "A parte da cena que parece nítida, do mais próximo ao mais distante. A abertura, a distância e a distância focal a mudam juntas.",
 	"figures.cars.items.0.label": "Parte distante nítida",
@@ -23,5 +23,7 @@
 	"figures.sides.items.1.label": "Parte suave na frente",
 	"figures.sides.caption": "Na primeira foto, a planta na xícara está nítida, e o cartão no livro atrás dela está desfocado. Na segunda, os pequenos cacos de azulejo das chaminés estão nítidos, e as lâmpadas e os fios na frente delas estão suaves.",
 	"figures.doll.caption": "Desfoque na frente do assunto. A grade de ferro perto da câmera se espalha em formas claras, enquanto a boneca e o altar, atrás da grade, conservam os detalhes.",
-	"figures.ring.caption": "Duas argolas em uma mesma porta. A da direita está nítida, e a da esquerda, suave. A foto, sozinha, não mostra que abertura ou que distância produziu isso."
+	"figures.ring.caption": "Duas argolas em uma mesma porta. A da direita está nítida, e a da esquerda, suave. A foto, sozinha, não mostra que abertura ou que distância produziu isso.",
+	"figures.dublin.alt": "Ruas de casas baixas em uma cidade, vistas de cima. Em uma faixa no meio, as telhas, as janelas e os carros estacionados estão nítidos. Mais acima, as casas se desfazem em manchas suaves de cor, e os telhados na parte de baixo também estão um pouco desfocados.",
+	"figures.dublin.caption": "Uma foto de Dublin vista de cima. O desfoque foi acrescentado depois com um programa de computador, e só uma faixa no meio continua nítida. O estudo usou outras imagens, que também foram desfocadas por computador."
 }

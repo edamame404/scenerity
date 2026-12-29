@@ -1,0 +1,25 @@
+{
+	"_source": "1a306b83297f",
+	"items": [
+		{
+			"q": "¿Bastan 150 píxeles por pulgada para una copia grande?",
+			"a": "150 píxeles por pulgada pueden bastar para una copia grande que se mira desde más lejos. Un laboratorio, Pro Lab, pide 300 y llama a 150 el mínimo práctico. WhiteWall habla de 200 para copias grandes en una pared. Al doble de distancia, el ojo distingue la mitad de detalles, así que la falta de detalle fino se nota menos desde el otro lado de la habitación."
+		},
+		{
+			"q": "¿Se ve más nítida una copia a 600 píxeles por pulgada que a 300?",
+			"a": "No está resuelto, porque no se encontró ninguna prueba controlada que comparara copias fotográficas a 300 y a 600. A Ctein, un fotógrafo que imprime su propio trabajo, 300 le pareció menos nítido, pero entre 600 y 900 nada le pareció claramente más nítido que sus 450 a 500 habituales. Advierte de que la impresora, el papel y la foto cambian el resultado. La ganancia depende también de lo cerca que estés."
+		},
+		{
+			"q": "¿Puedo enviar un archivo RAW a un laboratorio de fotos?",
+			"a": "Un laboratorio grande, WhiteWall, no admite archivos RAW. Para las copias que se encargan en línea acepta JPG, HEIC y TIFF. Un [archivo RAW](handbook:raw-and-jpeg) hay que abrirlo antes en un programa de edición y guardarlo en uno de esos formatos. Otros laboratorios pueden tener otras listas, así que mira la página de envío del tuyo."
+		},
+		{
+			"q": "¿Se puede ampliar una foto pequeña para hacer un póster?",
+			"a": "Una foto pequeña se puede ampliar, y entonces tiene menos píxeles por cada pulgada de papel. WhiteWall advierte de que añadir píxeles en un programa de edición corriente puede dar imágenes borrosas, y remite a programas creados para ampliar. Otra de sus páginas dice que duplicar el tamaño, si lo hace el laboratorio, suele ir bien con un buen archivo. Un trozo recortado e impreso al tamaño definitivo muestra qué esperar."
+		},
+		{
+			"q": "¿Por qué falta una parte de mi foto en la copia impresa?",
+			"a": "Lo más probable es que el laboratorio cortara los bordes o imprimiera la foto un poco más grande que el papel, para que no quede un filo blanco. WHCC, por ejemplo, amplía las copias fotográficas un 2 %. Puede perderse mucho más cuando la foto y el papel tienen distinta [relación de aspecto](handbook:aspect-ratio). Antes de hacer el pedido, busca la página del laboratorio sobre los bordes o pregunta cuánto corta."
+		}
+	]
+}

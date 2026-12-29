@@ -1,0 +1,21 @@
+{
+	"_source": "d46d6052bd68",
+	"items": [
+		{
+			"q": "Quelle est la différence entre les hautes lumières et les blancs ?",
+			"a": "Le curseur Hautes lumières éclaircit ou assombrit les parties claires d’une photo, comme les nuages. Le curseur Blancs règle l’endroit où les parties les plus claires deviennent d’un blanc pur, et le blanc pur ne contient aucun détail. Ombres et Noirs font la même chose du côté sombre. Les noms et les sens varient d’un logiciel à l’autre."
+		},
+		{
+			"q": "Comment éclaircir une photo trop sombre ?",
+			"a": "Montez le curseur d’exposition pour éclaircir toute la photo, ou celui des ombres pour n’éclaircir que ses parties sombres. Avec plus d’exposition, les endroits clairs peuvent atteindre le blanc et perdre leurs détails. Avec des ombres plus claires, la photo paraît plus plate et montre plus de bruit. Pour éclaircir une seule chose, il existe les [retouches locales](handbook:local-edits)."
+		},
+		{
+			"q": "Pourquoi ma photo a-t-elle du grain quand j’éclaircis les ombres ?",
+			"a": "Les petits points (bruit) étaient déjà dans les parties sombres, trop sombres pour qu’on les remarque, et des ombres plus claires les rendent visibles. Des bandes peuvent aussi apparaître (banding). Un [fichier RAW](handbook:raw-and-jpeg) laisse en général plus de marge qu’un JPEG pour ce genre de modifications. On peut lisser les points ensuite, et une partie de la texture fine peut disparaître avec eux ([bruit et grain](handbook:noise-reduction-and-grain))."
+		},
+		{
+			"q": "Peut-on récupérer les détails d’un ciel devenu tout blanc ?",
+			"a": "Le blanc pur ne contient aucun détail : l’assombrir donne donc un gris uniforme. Si le ciel est très clair sans avoir atteint le blanc pur, baisser les hautes lumières peut rendre les nuages plus visibles. Un fichier RAW laisse en général plus de marge pour cela qu’un JPEG. L’[histogramme](handbook:histogram-and-clipping) montre si une partie de la photo est devenue d’un blanc pur."
+		}
+	]
+}

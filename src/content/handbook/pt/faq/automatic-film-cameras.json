@@ -1,0 +1,21 @@
+{
+	"_source": "b620f51fa3b2",
+	"items": [
+		{
+			"q": "Que ISO de filme usar em uma câmera compacta analógica?",
+			"a": "Qualquer sensibilidade que a câmera consiga ler no cartucho, e a luz decide qual delas ajuda. Em lugares com pouca luz, um número mais alto precisa de menos luz e aumenta o alcance do flash: para a O-Product, a Olympus indica 4,5 m em ISO 100 e 9 m em ISO 400. O custo costuma ser um grão mais forte ([sensibilidade do filme](handbook:film-speed)). Algumas câmeras só conhecem poucos degraus: a O-Product tem 50, 100, 400 e 800, e o manual dela não diz qual deles vale para um filme ISO 200."
+		},
+		{
+			"q": "Por que as fotos da minha câmera compacta de filme saem borradas?",
+			"a": "O assunto pode ter ficado perto demais ou fora da moldura de foco. A O-Product foca a partir de 0,65 m, e a Canon Prima Mini II, a partir de 0,45 m, e o que está mais perto fica sem nitidez. O foco automático da O-Product também pode errar com coisas brilhantes ou pretas e através de vidro. Se a imagem inteira está borrada, o tempo pode ter sido longo: com o flash desligado, o da Canon pode chegar a 2 segundos."
+		},
+		{
+			"q": "Que pilha ou bateria vai nas câmeras compactas antigas de filme?",
+			"a": "Depende do modelo, então veja no manual ou no compartimento das pilhas. A Canon Prima Mini II usa uma bateria CR123A de 3 volts. A Olympus O-Product usa duas pilhas AAA, e o flash dela tem um compartimento de pilhas próprio. Com pilhas ou baterias fracas, o motor pode parar antes que o filme esteja todo rebobinado."
+		},
+		{
+			"q": "Posso tirar o filme antes de terminar o rolo?",
+			"a": "Nas duas câmeras descritas aqui, sim. A Olympus O-Product tem um pequeno botão de rebobinar que você aperta com a ponta de uma caneta, e o motor para sozinho quando o filme está de volta no cartucho. A página da Canon sobre a Prima Mini II também cita a rebobinagem no meio do rolo. Abra a tampa só depois que o motor ficar em silêncio."
+		}
+	]
+}

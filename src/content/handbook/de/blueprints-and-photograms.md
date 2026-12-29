@@ -6,6 +6,8 @@ Eine Cyanotypie (Eisenblaudruck, hier kurz Blaudruck) ist ein blaues Bild aus Ei
 
 John Herschel erfand die Cyanotypie 1842. Ein Jahr später verwendete die Botanikerin Anna Atkins sie für ein Buch über britische Algen. Ab den 1880er-Jahren vervielfältigte man damit technische Zeichnungen, daher das Wort „Blaupause“. László Moholy-Nagy begann 1922, Fotogramme zu machen.
 
+[[algae]]
+
 ## Wie ein Blaudruck entsteht
 
 Diese Schritte stammen aus dem Begleitheft eines Sets der Marke Jacquard.

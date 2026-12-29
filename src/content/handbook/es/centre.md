@@ -31,7 +31,9 @@ Un consejo habitual es colocar el motivo principal fuera del centro, salvo que l
 
 En [una prueba de 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) se usaron fotos de una sola cosa sobre un fondo liso o con textura, recortadas para dejarla en el centro, en una línea de los tercios o en un cruce de los tercios. Participaron 117 personas, y el 64 % de sus respuestas señaló el centro como lo más agradable, tanto con objetos pequeños como con grandes.
 
-[Otro equipo midió los animales](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) de los grabados de Thomas Bewick, de los cuadros de George Stubbs y de un libro de animales del siglo XIII. En conjunto, los animales no estaban desplazados ni a la izquierda ni a la derecha. Había un poco más de espacio delante de ellos que detrás, sobre todo en los que miraban a la izquierda.
+[Otro equipo midió los animales](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) de los grabados de Thomas Bewick, de grabados de obras de George Stubbs y de un libro de animales del siglo XIII. En conjunto, los animales no estaban desplazados ni a la izquierda ni a la derecha. Había un poco más de espacio delante de ellos que detrás, sobre todo en los que miraban a la izquierda.
+
+[[zebra]]
 
 Los ojos también van al centro. En [un estudio con 1003 fotos](handbook:subject-and-attention), el 40 % de los puntos en los que [15 personas detuvieron la mirada](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf) estaba en el 11 % central de la imagen. Los autores mencionan dos posibles razones: quien mira está sentado frente al centro de la pantalla, y los fotógrafos suelen poner ahí lo interesante.
 

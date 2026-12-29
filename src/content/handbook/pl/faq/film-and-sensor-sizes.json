@@ -1,0 +1,25 @@
+{
+	"_source": "13c150c2b6b1",
+	"items": [
+		{
+			"q": "Czym różni się pełna klatka od APS-C?",
+			"a": "APS-C to mniejsza matryca. Pełna klatka ma około 36 na 24 mm, tyle co obraz na kliszy 35 mm. Rozmiar APS-C zależy od producenta: 23,5 na 15,6 mm w Fujifilm X-T3 i około 22,2 na 14,8 mm w wielu aparatach Canon. Matryca X-T3 ma około 42% powierzchni pełnej klatki. Jak to zmienia widok, opisuje artykuł [Odległość i ogniskowa](handbook:distance-and-focal-length)."
+		},
+		{
+			"q": "Dlaczego mówi się „klisza 35 mm”, skoro klatka ma 24 na 36 mm?",
+			"a": "Bo 35 mm to szerokość całego paska razem z otworami. Obraz leży między dwoma rzędami otworów, więc ma tylko 24 mm wysokości, a wzdłuż paska 36 mm długości."
+		},
+		{
+			"q": "Ile megapikseli ma klisza 35 mm?",
+			"a": "Nie ma jednej odpowiedzi. Roger Clark, który porównywał zdjęcia z kliszy i cyfrowe, podaje około 10 do 16 megapikseli dla kliszy slajdowej Fujichrome Velvia i sam nazywa te liczby nieostrymi. Inne klisze mają inne liczby, które porównuje w [swoim podsumowaniu](https://clarkvision.com/articles/film.vs.digital.summary1/)."
+		},
+		{
+			"q": "Ile zdjęć robi aparat półklatkowy na jednej kliszy?",
+			"a": "Około dwa razy więcej, niż podano na pudełku, bo w miejscu jednego zdjęcia mieszczą się dwa pionowe, każde 18 na 24 mm. Na rolce z 36 klatkami daje to około 72 (nasze obliczenie). Każdy negatyw ma połowę powierzchni, więc do takiej samej odbitki powiększa się go bardziej i ziarno widać mocniej."
+		},
+		{
+			"q": "Czy cyfrowy średni format jest tak duży jak klisza średnioformatowa?",
+			"a": "Zwykle jest mniejszy. Jedna z popularnych matryc ma 43,8 na 32,9 mm, czyli powierzchnię około 1,7 raza większą niż pełna klatka. Obraz 6×6 na kliszy 120 ma około 56 na 56 mm, czyli powierzchnię 3,6 raza większą niż pełna klatka."
+		}
+	]
+}

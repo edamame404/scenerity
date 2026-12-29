@@ -1,5 +1,5 @@
 {
-	"_source": "1c8d512aefc3",
+	"_source": "78c4c35030c2",
 	"title": "Misurare il bianco da sé",
 	"summary": "Mostri alla fotocamera un cartoncino grigio o bianco nella stessa luce. Le cose grigie risultano senza sfumature di colore, e scompare anche il colore caldo di una lampada o di un tramonto.",
 	"figures.swan.steps.0.label": "Come sul sito",
@@ -17,5 +17,7 @@
 	"figures.swan.edit": "rosso, verde e blu sono stati rafforzati o indeboliti in tutta l’immagine, finché il punto segnato non ha avuto più sfumature.",
 	"figures.swan.caption": "Un’imitazione della misurazione in tre punti, fatta a partire dalla foto finita. Non mostra che cosa avrebbe misurato la fotocamera sul posto.",
 	"figures.canopy.alt": "Una tettoia bianca a strati vista dal basso contro un cielo nuvoloso. Un punto è segnato sul lato frontale piatto, un altro sulla parte inferiore curva, a destra.",
-	"figures.canopy.caption": "Due punti sulla stessa tettoia bianca. Nella foto pubblicata il lato frontale è quasi esattamente grigio, e la parte inferiore tende al giallo. La foto non dice se la differenza venga dalla luce o dalla superficie."
+	"figures.canopy.caption": "Due punti sulla stessa tettoia bianca. Nella foto pubblicata il lato frontale è quasi esattamente grigio, e la parte inferiore tende al giallo. La foto non dice se la differenza venga dalla luce o dalla superficie.",
+	"figures.chart.alt": "Una custodia nera aperta su un tavolo di legno, con file di piccoli quadrati colorati. La metà inferiore ha quattro file di sei quadrati, e l’ultima va dal bianco al nero passando per i grigi. La metà superiore ha otto colori vivaci, due file di quadrati pallidi e una fila di quadrati quasi neri e quasi bianchi.",
+	"figures.chart.caption": "Un esempio di tabella di colori, realizzata come una custodia che si apre. La metà inferiore ha 24 riquadri: tre file di colori e una fila che va dal bianco al nero."
 }

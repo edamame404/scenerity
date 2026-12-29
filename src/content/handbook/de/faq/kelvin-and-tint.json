@@ -1,0 +1,21 @@
+{
+	"_source": "2c19498aa635",
+	"items": [
+		{
+			"q": "Wie viel Kelvin hat Tageslicht?",
+			"a": "An einer Canon-Kamera steht die Einstellung für Tageslicht für etwa 5200 K und die für Glühlampen für etwa 3200 K. Kelvin ist die Einheit für die Farbe von Licht, und eine höhere Zahl bedeutet blaueres Licht. Schatten liegt je nach Hersteller bei 7000 bis 8000 K."
+		},
+		{
+			"q": "Warum wird das Foto mit einer höheren Kelvinzahl wärmer?",
+			"a": "Die Zahl sagt der Kamera, welches Licht sie erwarten soll, und eine hohe Zahl steht für bläuliches Licht. Um es auszugleichen, gibt die Kamera Orange dazu, und das Foto wird wärmer. Bei einer niedrigen Zahl erwartet sie oranges Licht, und das Foto wird blauer."
+		},
+		{
+			"q": "Wie entferne ich einen Grünstich unter Leuchtstofflampen?",
+			"a": "Verschieben Sie den Farbton in Richtung Rosa, denn die Kelvinzahl reicht nur von Blau bis Orange. Für Leuchtstofflampen empfiehlt Nikon statt einer Zahl die eigene Einstellung dafür. Canon schlägt bei künstlichem Licht vor, bei Bedarf in Richtung Grün oder Magenta zu korrigieren."
+		},
+		{
+			"q": "Wozu dient eine Weißabgleichsreihe?",
+			"a": "Sie speichert dasselbe Foto in mehreren Farbfassungen, sodass Sie später eine auswählen können. Canon, Fujifilm und Panasonic machen drei und die Nikon Z8 bis zu neun. Der Preis sind mehr Dateien und bei Canon kürzere Serienaufnahmen. Aus einer [RAW-Datei](handbook:raw-and-jpeg) können Sie solche Fassungen auch ohne diese Funktion nachträglich machen."
+		}
+	]
+}

@@ -1,5 +1,5 @@
 {
-	"_source": "e2aa3c31f346",
+	"_source": "64fc1657666d",
 	"title": "Scatto singolo, raffica o autoscatto",
 	"summary": "Una raffica dà più momenti tra cui scegliere e più file da selezionare. L’autoscatto ti permette di togliere le mani dalla fotocamera.",
 	"figures.gull.items.0.label": "Primo scatto",
@@ -7,5 +7,15 @@
 	"figures.gull.items.1.label": "Secondo scatto",
 	"figures.gull.items.1.note": "Il gabbiano ha raggiunto il bordo destro, che gli taglia il becco e un’ala.",
 	"figures.gull.caption": "Due fotogrammi di seguito, a meno di un secondo l’uno dall’altro. La fotocamera era impostata su uno scatto per ogni pressione del pulsante, quindi non è una raffica. Tra i due si è girata anche la fotocamera, e questo ha spostato il cartello. Il primo è la versione dell’album e appare più chiaro; il secondo è uscito così dalla fotocamera.",
-	"figures.sparrows.caption": "Passeri su un piatto lasciato lì da qualcuno. Teste e code si girano da un momento all’altro, e due fotogrammi ravvicinati possono essere diversi. Non si sa se questo sia uno scatto singolo o parte di una raffica."
+	"figures.sparrows.caption": "Passeri su un piatto lasciato lì da qualcuno. Teste e code si girano da un momento all’altro, e due fotogrammi ravvicinati possono essere diversi. Non si sa se questo sia uno scatto singolo o parte di una raffica.",
+	"figures.cloud.steps.0.label": "Inizio del filmato",
+	"figures.cloud.steps.0.alt": "Una grande nuvola bianca che a destra finisce a punta, sopra alcuni alberi e una cresta di montagne lontana. In alto a destra splende il sole.",
+	"figures.cloud.steps.0.note": "A destra la nuvola finisce a punta. Il sole è ancora nell’inquadratura, vicino al bordo superiore.",
+	"figures.cloud.steps.1.label": "A 10 secondi dall’inizio",
+	"figures.cloud.steps.1.alt": "La stessa veduta. L’estremità destra della nuvola è più in alto, arrotondata e sfilacciata. Del sole si vede ormai solo una piccola parte al bordo superiore.",
+	"figures.cloud.steps.1.note": "L’estremità destra della nuvola è diventata rotonda e sfilacciata.",
+	"figures.cloud.steps.2.label": "A 20 secondi dall’inizio",
+	"figures.cloud.steps.2.alt": "La stessa veduta. La nuvola arriva al bordo superiore e lì si rompe in piccoli pezzi. Del sole resta solo il bagliore nell’angolo, e a destra, sopra gli alberi, c’è una nuvola bianca e piatta.",
+	"figures.cloud.steps.2.note": "La nuvola arriva al bordo superiore, e il sole è uscito dall’inquadratura. Gli alberi sono dov’erano.",
+	"figures.cloud.caption": "Tre momenti di un time-lapse di un altro fotografo, che ha scattato una foto ogni 4 secondi. Tra un momento e il successivo passano circa 16 minuti. È un calcolo: 10 secondi di filmato a 24 immagini al secondo sono 240 foto."
 }

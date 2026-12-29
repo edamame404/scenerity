@@ -36,6 +36,8 @@ Przy obrazkach zwykłych przedmiotów efekt był mały albo nie było go wcale. 
 
 [Zespół z Londynu](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801/) obliczył punkt równowagi 455 fotografii artystycznych na podstawie ich jasnych i ciemnych części. Leżał on nieco bliżej linii przechodzących przez środek (pionowej, poziomej lub przekątnych) niż na zdjęciach robionych przypadkowo. To samo pokazały kadry wybrane przez 51 osób. Gdy jednak 38 osób porównywało prawie identyczne kadry, ten z punktem równowagi na takiej linii wybierały w 43% przypadków, rzadziej, niż wynikałoby z przypadku. W teście, w którym 36 osób ustawiało ramkę wokół dwóch kółek, zmniejszenie albo rozjaśnienie jednego z nich prawie nie zmieniało położenia ramki.
 
+[[balance-point]]
+
 [W późniejszej pracy stwierdzono](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full), że w kadrach, które ludzie wybierali, środek miejsc przyciągających wzrok leżał bliżej środka kadru niż w tych, których unikali ([Przycinanie](handbook:cropping)).
 
 [W jednym badaniu](https://doi.org/10.1111/j.2044-8295.1985.tb01955.x), według opisów w późniejszych pracach, ustalono, że rzeczy ważą więcej u góry i po prawej oraz że czerwony wpływa na równowagę mocniej niż niebieski. W jego własnym streszczeniu podano, że wysokość nie miała znaczenia, a położenie liczyło się bardziej niż kolor. [W innym także stwierdzono](https://doi.org/10.1007/bf02765191) większy ciężar u góry, ale bez różnicy między lewą a prawą stroną. Tych dwóch badań i badania z 2005 roku nie przeczytano w całości, a jedynie ich streszczenia lub to, co piszą o nich późniejsze prace.

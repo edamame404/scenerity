@@ -1,0 +1,25 @@
+{
+	"_source": "a5c2bdc3648d",
+	"items": [
+		{
+			"q": "Co oznacza 1/250 w aparacie?",
+			"a": "Oznacza, że aparat zbiera światło przez jedną dwieście pięćdziesiątą sekundy. Im większa liczba po ukośnej kresce, tym krótszy czas, więc 1/500 to czas o połowę krótszy, który wpuszcza połowę światła. W wielu aparatach to ustawienie oznacza się S lub Tv."
+		},
+		{
+			"q": "Jaki czas naświetlania do biegających dzieci albo psa?",
+			"a": "Nie ma jednej liczby, która zawsze pasuje, bo ślad na zdjęciu zależy od prędkości, odległości i kierunku. [Materiały edukacyjne Nikona](https://static.nikonusa.com/pdf/nikonschool/sat.pdf) podpowiadają około 1/250 dla idącej osoby i 1/1000 dla ptaka w locie, więc bieg prawdopodobnie wymaga czasu krótszego niż 1/250. Ktoś, kto zmierza prosto na ciebie, zostawia krótszy ślad niż ktoś, kto przecina kadr w poprzek."
+		},
+		{
+			"q": "Dlaczego ludzie na zdjęciu są rozmazani, a budynki ostre?",
+			"a": "Ludzie poruszali się, gdy aparat zbierał światło, a budynki i aparat były nieruchome. Przy krótszym czasie ludzie wychodzą wyraźniej, a światła wpada mniej. Jeśli budynki też są rozmazane, poruszył się sam aparat, o czym mówi artykuł [Stabilny aparat](handbook:camera-shake)."
+		},
+		{
+			"q": "Jak sfotografować rowerzystę, żeby tło rozmazało się w smugi?",
+			"a": "Obracaj aparat razem z rowerzystą, gdy migawka jest otwarta. Rowerzysta zachowuje wtedy część szczegółów, a tło zamienia się w smugi. Czas zależy od prędkości: możesz najpierw wypróbować 1/60, potem 1/30 i 1/15. Wiele ujęć może się nie udać."
+		},
+		{
+			"q": "Czy rozmycie ruchu da się usunąć w obróbce?",
+			"a": "Programy mogą je trochę zmniejszyć, ale mogą zostawić fałszywe krawędzie. Ślad zapisał się razem z rzeczą, która się poruszała, więc zostaje na zdjęciu. Jeśli scena na to pozwala, zrób zdjęcie jeszcze raz z krótszym czasem."
+		}
+	]
+}

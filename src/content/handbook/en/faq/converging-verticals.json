@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why do buildings look as if they are falling backwards in photos?",
+			"a": "Because the camera was pointed up. The top of the wall is then farther away along the line of view and comes out smaller, so the walls draw together towards the top. When the camera is level, upright walls stay parallel in the photo."
+		},
+		{
+			"q": "What does keystone correction do?",
+			"a": "Keystone correction stretches a photo in editing until leaning walls are parallel. The stretched photo gets slanting edges, which are cut off, and fine detail at the far end of the building becomes softer. A simple stretch can make a building look squat, so some programs correct the height as well. In the free program darktable you can draw lines along the walls or let the program look for them."
+		},
+		{
+			"q": "What does a shift lens do?",
+			"a": "A shift lens can slide upwards while the camera stays level. The top of the building comes into the frame, and the walls stay parallel, so no stretching is needed later. Without such a lens you can keep the camera level, leave the extra ground in the picture and crop it off."
+		},
+		{
+			"q": "Do walls have to be fully upright in a photo?",
+			"a": "That is up to you. The manual of the program darktable says that correcting 80 or 90 percent can sometimes look more natural. In [a study from 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf) people chose the straightened version in 75 or 80 percent of comparisons, and for a few photos they liked the original as much or more. The authors had built the program that straightened the photos."
+		},
+		{
+			"q": "How much of the photo is lost when I straighten the walls?",
+			"a": "It depends on how strongly the walls lean. For the cathedral photo in this article about 71 percent could stay after a full correction, and the small spires at both sides would be cut off. If you plan to straighten a photo later, leave extra room around the building when you take it."
+		}
+	]
+}

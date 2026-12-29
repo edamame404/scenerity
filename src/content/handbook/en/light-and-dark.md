@@ -60,6 +60,8 @@ Now put the white thing in open shade, with an eighth of the light. By our calcu
 
 It is easy to miss while you stand there. In [a well-known picture](https://www.illusionsindex.org/ir/20-checkershadow), a pale square in a shadow and a dark square in the light have exactly the same grey, and the pale one still looks lighter. Your eyes partly discount the shadow. A camera records the light as it arrives, so a scene that seemed even can come back as bright patches and dark ones. The step from the eye to the camera is our own reasoning.
 
+[[checkerboard]]
+
 ## Exposure decides which part keeps its detail
 
 When sun and shade are too far apart for one photo, the amount of light you give it ([exposure](handbook:exposure)) decides what stays visible:
@@ -77,6 +79,8 @@ What the camera [measures](handbook:metering) moves this choice, and the [histog
 A dark photo can bring night, secrets or sadness to mind, and a light one air and calm. It can also be the other way round: darkness can feel warm or quiet, and a very light picture empty. Tate describes how Roy DeCarava printed photos in [the darkest tones](https://www.tate.org.uk/visit/tate-modern/display/in-the-studio/poetics-of-blackness), which encourage people to slow down and look.
 
 Painters have a word for a strong play of light and dark: [chiaroscuro](https://www.tate.org.uk/art/art-terms/c/chiaroscuro), Italian for light-dark. In Gerrit van Honthorst's [Christ before the High Priest](https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest), one candle lights two faces and not much else.
+
+[[candle]]
 
 ## What it costs
 

@@ -1,5 +1,5 @@
 {
-	"_source": "a01a5dd04c10",
+	"_source": "231335fd0567",
 	"title": "Equilíbrio e peso visual",
 	"summary": "Coisas grandes, claras ou coloridas parecem puxar para o seu lado do quadro. Em testes com formas simples, as imagens muito desequilibradas desagradaram, mas em imagens de coisas do dia a dia o equilíbrio explicou pouco.",
 	"figures.caps.alt": "A parte de baixo de uma pizza na caixa e duas tampinhas de garrafa na superfície cinza logo abaixo. Uma linha tracejada desce pelo meio da foto. De cada lado dela há uma tampinha marcada com um contorno, à mesma distância.",
@@ -19,5 +19,7 @@
 	"figures.masses.after.alt": "A mesma vista em cinza e muito desfocada. Uma massa escura fica à esquerda da linha tracejada do meio; à direita dela há uma pequena mancha clara, o casarão, sob um borrão cinza de galhos, e o chão embaixo é escuro dos dois lados.",
 	"figures.masses.after.label": "Cinza e desfocada",
 	"figures.masses.edit": "a cor foi retirada e a imagem inteira foi muito desfocada.",
-	"figures.masses.caption": "Sem os detalhes, sobra de um lado uma árvore grande e escura e, do outro, uma casa pequena e clara sob um borrão cinza de galhos. Os tons escuros cobrem cerca de 58% da metade esquerda da foto publicada e 49% da metade direita."
+	"figures.masses.caption": "Sem os detalhes, sobra de um lado uma árvore grande e escura e, do outro, uma casa pequena e clara sob um borrão cinza de galhos. Os tons escuros cobrem cerca de 58% da metade esquerda da foto publicada e 49% da metade direita.",
+	"figures.balance-point.alt": "Uma foto antiga, em tom marrom, de uma ponte ferroviária de pedra clara, com cinco arcos altos e uma locomotiva escura em cima. Há árvores escuras dentro dos arcos e na frente deles, e embaixo ficam uma encosta e um prado escuro. Quatro linhas tracejadas se cruzam no meio da foto: uma vertical, uma horizontal e as duas diagonais. Um pequeno círculo fica abaixo do meio e um pouco à esquerda dele.",
+	"figures.balance-point.caption": "O círculo marca o ponto de equilíbrio desta foto. Ele foi calculado para este artigo com a regra do estudo: quanto mais escura uma parte, mais ela pesa. Os autores do estudo também marcaram o ponto de equilíbrio nesta foto, mas não dizem se ela é uma das 455."
 }

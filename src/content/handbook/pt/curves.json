@@ -1,5 +1,5 @@
 {
-	"_source": "a821249bd07d",
+	"_source": "febf8f8becb4",
 	"title": "Curvas",
 	"summary": "Uma curva pode virar para um lado só, mudar de direção uma vez, como a letra S, ou continuar como uma onda. Em muitos testes, as pessoas gostaram mais de formas curvas do que de angulosas, embora não com todo tipo de coisa.",
 	"figures.shore.caption": "A beira da água vira para um lado só, como uma letra C vista no espelho. O lado mais próximo é comprido e pouco inclinado. A virada em si é curta e fica à direita.",
@@ -12,5 +12,13 @@
 	"figures.mosaic.items.1.alt": "A mesma foto sem os 30% de cima, sem a faixa mais baixa e sem o lado esquerdo, onde estavam os dois visitantes. A linha ao longo da borda da escultura agora se projeta só para a direita.",
 	"figures.mosaic.items.1.note": "Sobrou uma curva. O corte conserva 36% da foto publicada.",
 	"figures.mosaic.edit": "um corte, com o mesmo formato do quadro.",
-	"figures.mosaic.caption": "A borda esquerda de uma escultura alta. Com a altura toda no quadro, ela muda de direção uma vez; na versão cortada, não muda."
+	"figures.mosaic.caption": "A borda esquerda de uma escultura alta. Com a altura toda no quadro, ela muda de direção uma vez; na versão cortada, não muda.",
+	"figures.seven-lines.items.0.label": "A gravura inteira",
+	"figures.seven-lines.items.0.alt": "Uma gravura antiga. No meio há um pátio cheio de estátuas. Em volta dele há uma faixa de pequenos retângulos com castiçais, flores, pernas de cadeira, espartilhos e cabeças. Um dos retângulos da fileira de cima, à esquerda do meio, está marcado com um contorno.",
+	"figures.seven-lines.items.0.note": "As pernas de cadeira no alto e os espartilhos embaixo também estão numerados de 1 a 7.",
+	"figures.seven-lines.items.1.label": "O retângulo marcado",
+	"figures.seven-lines.items.1.alt": "Sete linhas onduladas verticais, lado a lado, numeradas de 1 a 7. Cada uma se projeta para a esquerda no alto e para a direita mais abaixo. A linha 1 é quase reta, e a linha 7 parece uma letra S larga.",
+	"figures.seven-lines.items.1.note": "A curvatura aumenta da linha 1 até a linha 7. A linha 4 é a que Hogarth chamou de linha da beleza.",
+	"figures.seven-lines.edit": "o retângulo marcado foi recortado da gravura e ampliado.",
+	"figures.seven-lines.caption": "A primeira gravura do livro de Hogarth, de 1753. As sete linhas ocupam um pequeno retângulo no alto."
 }

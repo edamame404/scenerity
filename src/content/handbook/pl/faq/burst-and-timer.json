@@ -1,0 +1,25 @@
+{
+	"_source": "3681ce59b0a7",
+	"items": [
+		{
+			"q": "Czy przy zdjęciach seryjnych można przegapić właściwy moment?",
+			"a": "Tak, między zdjęciami w serii są przerwy. Przy 12 zdjęciach na sekundę i czasie 1/500 sekundy na każde z nich migawka jest otwarta tylko przez około 2% czasu. Zetknięcie piłki z kijem może wypaść między dwoma zdjęciami. Szybsza seria skraca przerwy i zostawia więcej plików do przejrzenia."
+		},
+		{
+			"q": "Jak zrobić sobie zdjęcie aparatem bez pomocy drugiej osoby?",
+			"a": "Postaw aparat na czymś stabilnym i użyj samowyzwalacza ustawionego na dziesięć sekund, który daje czas, żeby wejść w kadr. Z pilotem lub aplikacją w telefonie samodzielnie wybierasz chwilę, bez dotykania aparatu. Samowyzwalacz nie zareaguje na to, co dzieje się w ostatniej sekundzie."
+		},
+		{
+			"q": "Dlaczego aparat zwalnia podczas serii zdjęć?",
+			"a": "Aparat najpierw zapisuje zdjęcia w szybkiej pamięci, czyli w buforze, i zwalnia, gdy się ona zapełni. Jak szybko to nastąpi, zależy od szybkości serii i od plików. Dla jednego ze swoich modeli Canon podaje około 85 plików RAW ze standardową kartą przy 12 zdjęciach na sekundę i 74 przy 40 na sekundę."
+		},
+		{
+			"q": "Jak robić zdjęcia seryjne iPhonem?",
+			"a": "Przeciągnij przycisk migawki w lewo, a żeby skończyć, podnieś palec. Możesz też przytrzymać przycisk zwiększania głośności, jeśli w ustawieniach aparatu włączysz opcję Rób serie przyciskiem „głośniej”. Później dotknij serii w miniaturze i wybierz zdjęcia, które chcesz zachować. Szare kropki oznaczają te, które podpowiada telefon."
+		},
+		{
+			"q": "Kto wybierze lepsze zdjęcie profilowe, ja czy ktoś obcy?",
+			"a": "W jednym badaniu zdjęcia wybrane przez nieznajome osoby robiły korzystniejsze wrażenie niż te, które ludzie sami wybrali spośród swoich. 102 studentów i studentek wybierało z 12 zdjęć własnej twarzy i 12 zdjęć kogoś nieznajomego, a inni ludzie oceniali te zdjęcia przez internet. W pierwszym eksperymencie dotyczyło to tylko zdjęć do serwisów zawodowych. W drugim różnica dotyczyła zaufania i kompetencji, a w atrakcyjności nie była wyraźna."
+		}
+	]
+}

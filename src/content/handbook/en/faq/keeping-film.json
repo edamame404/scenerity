@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "Does expired film still work?",
+      "a": "It may, and it depends on the film and on where it lay. Heat and damp speed up the changes, and colour film suffers more than black and white. Kodak Alaris advises using film before the date on the box. If you have several rolls of one old batch, a test with one of them shows what to expect from the rest."
+    },
+    {
+      "q": "Can I keep film in the freezer?",
+      "a": "Yes, as long as the pack stays sealed and you let it warm up before opening it. For a 35 mm cassette from -18 °C, Kodak Alaris gives 1.5 hours. It also warns that the air in fridges and freezers is usually damp, so look at the packs from time to time for damage and mould."
+    },
+    {
+      "q": "How long can a used film wait before it is developed?",
+      "a": "Makers ask you to develop it soon, because the hidden picture changes while it waits. Kodak Alaris allows a few days in a fridge in a closed container. Ilford says that pictures on its black and white film HP5 Plus keep for up to several months if stored cool and dry. For a half-used roll that stays in the camera we found no figure."
+    },
+    {
+      "q": "Can I pack film in my suitcase for a flight?",
+      "a": "Kodak Alaris strongly advises against it for undeveloped film, because CT scanners for bags can fog it. It asks you to carry the film with you, also a film inside a camera, and to ask for a check by hand. Nobody can promise you one. Developed film is not harmed by X-rays, so it can travel in the suitcase."
+    },
+    {
+      "q": "How do I store negatives after development?",
+      "a": "For a short time, normal room conditions are enough, according to [Kodak's storage guide](https://kodakprofessional.com/sites/default/files/wysiwyg/pro/CIS_E30.pdf). For keeping them long it names 2 to 13 °C and a relative humidity of 30 to 35 percent. It prefers paper envelopes made for photographs, because the shiny surface of some plastic sleeves can leave marks on a negative."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Which colours are warm and which are cool?",
+			"a": "Red, orange and yellow are usually called warm, and blue and blue-green are called cool. Sources disagree about where exactly the two groups divide, and green and purple lie in between. The light changes colours too: evening sun makes everything it touches look warmer."
+		},
+		{
+			"q": "How small can a colour accent be?",
+			"a": "Very small, as long as it differs clearly from what is around it. In the photos here a red suitcase covers a little under 1 percent of the frame, and an autumn leaf only about 0.2 percent. In [a test with a simple pattern](https://palmerlab.berkeley.edu/pdf/Poggesi-VSS2009.pdf) people made an accent smaller the more it differed from the other colours. No photos were used there."
+		},
+		{
+			"q": "Does red catch the eye more than other colours?",
+			"a": "This hasn't been shown for photos in general. Some studies found little or no effect of colour on where people look, and another found that it depends on the kind of picture. A single red thing is easy to find when the colours around it are few and quiet, and the same holds for a blue one among warm colours."
+		},
+		{
+			"q": "How do I make one colour stand out in a photo?",
+			"a": "Look for a place where only one or two quiet colours surround it, such as grey stone or fog. Stepping closer or cropping gives it a larger share of the frame. If you make all colours stronger in editing, the background gets stronger too."
+		},
+		{
+			"q": "Does a colour accent still work in black and white?",
+			"a": "It works only if the accent is also lighter, darker or sharper than what surrounds it. A red thing and a green one of the same lightness turn into the same grey. You can check this before you decide, by looking at a black and white copy of the photo."
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Why does my photo of a view look flat?",
+			"a": "It may show one plane only, for example far hills with nothing near them, and that gives few signs of depth. A branch, a wall or a flower close to the camera adds a second plane. It also covers something behind it and takes some of the attention."
+		},
+		{
+			"q": "Why do far mountains look blue in photos?",
+			"a": "The air between you and the mountains scatters light, and the more air there is, the paler things get. They lose contrast and colour and often turn bluish. This is called aerial perspective. On a clear day a far hill keeps more of its own colour."
+		},
+		{
+			"q": "Does a photo need a foreground, a middle ground and a background?",
+			"a": "No, a photo can have all three or only one. A near thing helps to show depth and takes up room, and a photo without it looks flatter and lets the far part fill more of the frame. No study was found that tests whether people prefer photos with three planes."
+		},
+		{
+			"q": "What is the difference between depth and depth of field?",
+			"a": "Depth is the impression that some things in a flat photo are near and others far. It comes from signs such as overlap, size and haze. [Depth of field](handbook:depth-of-field) is about sharpness: it tells how far the sharp part reaches from near to far. A wall photographed straight on can be sharp all over and still look flat."
+		}
+	]
+}

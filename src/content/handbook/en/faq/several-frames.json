@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "How does night mode on a phone work?",
+			"a": "The phone collects light for longer, lines up several frames and merges them, so there is less noise. In 2018 Google Pixel phones took up to 15 short frames in the hand or 6 longer ones on a tripod. People who walk through the scene in that time can come out smeared or doubled."
+		},
+		{
+			"q": "Why do people appear twice in my HDR photo?",
+			"a": "They moved between the shots that the camera joined. HDR takes the same view darker and lighter, and anything that moves in between can appear twice, smear or tear at the seam. For people in motion you can turn HDR off and accept that a bright window or a dark corner loses detail."
+		},
+		{
+			"q": "Why does my panorama come out broken?",
+			"a": "Something moved between the frames, or was too close to the camera, so the edges did not fit together. Makers warn about waves, waterfalls and near things. Turn the camera slowly and evenly, and keep your elbows against your sides or use a tripod."
+		},
+		{
+			"q": "How do I take a double exposure without it getting too bright?",
+			"a": "Give each shot less light than a single photo would get, because the light of the shots can add up. Canon suggests one stop less for two shots. Each scene shows most clearly where the other one is dark, and fades where the other one is very light. Other settings average the shots, or keep only the brightest or the darkest at each point. Some cameras keep only the joined picture, so check the menu if you want the single shots too."
+		},
+		{
+			"q": "What is pixel shift?",
+			"a": "Pixel shift is a mode in which the camera moves its sensor by tiny steps between shots and joins them into one photo with more detail. On one model the files reach 80 megapixels on a tripod and 50 in the hand. It suits still scenes, because things that move between the shots can smear or appear twice."
+		}
+	]
+}

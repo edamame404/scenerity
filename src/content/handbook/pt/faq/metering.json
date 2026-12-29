@@ -1,0 +1,25 @@
+{
+	"_source": "4d3da9db6f39",
+	"items": [
+		{
+			"q": "Por que o papel branco sai cinza na minha foto?",
+			"a": "Um fotômetro simples supõe que tudo o que ele mede tem um tom médio, nem claro nem escuro. Por isso, um papel branco que enche o quadro é escurecido até parecer cinza. Com uma jaqueta preta acontece o contrário, e ela sai mais clara do que é. Medir um cartão cinza na mesma luz evita as duas coisas."
+		},
+		{
+			"q": "Por que minha foto escurece quando há uma janela no quadro?",
+			"a": "A janela é muito clara, e quando a câmera mede algo claro, ela deixa a foto inteira mais escura. O rosto de uma pessoa na frente da janela também escurece. Meça o rosto ou a sala em vez da janela; em muitos celulares, basta um toque nesse lugar. A foto fica então mais clara, mas a vista lá fora pode ficar branca."
+		},
+		{
+			"q": "Qual é a diferença entre medição pontual e matricial?",
+			"a": "A medição pontual olha para uma parte pequena do quadro, e a matricial olha para muitas partes do quadro inteiro e dá um peso a cada uma. Na Fujifilm X-T3, a área pontual cobre 2%. Com ela, um pequeno movimento da câmera pode mudar a foto inteira. Com o quadro inteiro, a mudança costuma ser mais suave, e a câmera faz escolhas que você não vê."
+		},
+		{
+			"q": "O que acontece quando mantenho o dedo na tela do celular?",
+			"a": "Em muitos celulares, isso trava a luz e o foco juntos naquele lugar. No iPhone, [aparecem as palavras Bloqueio AE/AF](https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios), e outro toque destrava. Enquanto está travado, você pode mover o quadro, e a luminosidade continua a mesma. Ela também continua a mesma quando a luz muda, então lembre-se de desligar a trava."
+		},
+		{
+			"q": "A medição serve para alguma coisa no modo manual?",
+			"a": "Com ISO fixo, ela move só o indicador, uma pequena escala que mostra o quanto os seus ajustes estão longe do plano da câmera. A foto em si não muda. Com ISO automático, ela muda, porque a câmera altera então o ISO para acompanhar a luz."
+		}
+	]
+}

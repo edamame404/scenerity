@@ -1,0 +1,21 @@
+{
+	"_source": "d46d6052bd68",
+	"items": [
+		{
+			"q": "Qual é a diferença entre realces e brancos?",
+			"a": "O controle de realces deixa mais claras ou mais escuras as partes claras de uma foto, como as nuvens. O controle de brancos define onde as partes mais claras viram branco puro, e o branco puro não guarda detalhes. Sombras e pretos fazem o mesmo na ponta escura. Os nomes e os sentidos variam de um programa para outro."
+		},
+		{
+			"q": "Como clarear uma foto escura?",
+			"a": "Suba o controle de exposição para clarear a foto inteira, ou o de sombras para clarear só as partes escuras. Com mais exposição, as partes claras podem chegar ao branco e perder os detalhes. Com sombras mais claras, a foto parece ter menos contraste e mostra mais ruído. Para clarear uma coisa só, existem as [edições com máscara](handbook:local-edits)."
+		},
+		{
+			"q": "Por que a foto fica granulada quando clareio as sombras?",
+			"a": "Os pontinhos (ruído) já estavam nas partes escuras, escuros demais para serem notados, e sombras mais claras os deixam visíveis. Também podem aparecer faixas (banding). Um [arquivo RAW](handbook:raw-and-jpeg) costuma ter mais margem para essas mudanças do que um JPEG. Os pontinhos podem ser suavizados depois, e um pouco da textura fina pode ir junto ([ruído e grão](handbook:noise-reduction-and-grain))."
+		},
+		{
+			"q": "Dá para recuperar os detalhes de um céu que saiu branco?",
+			"a": "O branco puro não guarda detalhes, então escurecê-lo dá um cinza uniforme. Se o céu está muito claro e ainda não chegou ao branco puro, baixar os realces pode mostrar mais das nuvens. Um arquivo RAW costuma deixar mais margem para isso do que um JPEG. O [histograma](handbook:histogram-and-clipping) mostra se uma parte da foto virou branco puro."
+		}
+	]
+}

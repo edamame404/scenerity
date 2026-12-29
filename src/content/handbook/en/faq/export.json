@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "How many pixels do I need for a 10 by 15 cm print?",
+			"a": "About 1180 by 1770 pixels at 300 pixels per inch, or about 590 by 890 at 150. For another size, divide the centimetres by 2.54 to get inches and multiply by the pixels per inch. How many pixels per inch a print needs depends on how far away people stand, as [getting a print made](handbook:getting-a-print) explains."
+		},
+		{
+			"q": "What is the difference between ppi and dpi?",
+			"a": "Both words are often used for the same number: how many pixels of the photo go into one inch of paper. Ppi stands for pixels per inch, and many people say dpi when they mean it. Changing only this number in the file adds no pixels and removes none."
+		},
+		{
+			"q": "What does the JPEG quality number mean?",
+			"a": "It says how tightly the file is packed: a lower number gives a smaller file and throws more detail away. One photo of a leaf took 1074 KB at quality 95, 478 KB at 80 and 84 KB at 10, where small squares covered the wall behind it. The darktable manual keeps 95 for archives and printing, and suggests 90 for the web."
+		},
+		{
+			"q": "How do I make a photo file smaller?",
+			"a": "Save a copy with fewer pixels, with a lower quality number, or with both. WebP and AVIF files are often smaller than JPEG at a similar look, though older programs may not open them. Detail lost in the small copy does not come back when you enlarge it, so a large print still needs the large file."
+		},
+		{
+			"q": "Why does my photo lose detail on Instagram?",
+			"a": "The site makes its own, smaller copy. Instagram's help page, read in December 2026, says that photos wider than 1080 pixels are reduced to that width, so a photo of 6000 by 4000 pixels becomes 1080 by 720, about 3 percent of its pixels. A shape wider than 1.91:1 or taller than 3:4 is cropped. If you make the smaller copy yourself, you see the result before others do."
+		}
+	]
+}

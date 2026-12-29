@@ -1,0 +1,21 @@
+{
+	"_source": "2c19498aa635",
+	"items": [
+		{
+			"q": "Combien de kelvins pour la lumière du jour ?",
+			"a": "Sur un appareil Canon, le réglage pour la lumière du jour correspond à environ 5200 K, et celui pour les lampes à incandescence à environ 3200 K. Le nombre de kelvins exprime la couleur de la lumière, et un nombre plus grand désigne une lumière plus bleue. L’ombre se situe entre 7000 et 8000 K, selon le fabricant."
+		},
+		{
+			"q": "Pourquoi un nombre de kelvins plus élevé rend-il la photo plus chaude ?",
+			"a": "Le nombre dit à l’appareil à quelle lumière s’attendre, et un grand nombre désigne une lumière bleutée. L’appareil compense cette lumière en ajoutant de l’orange, et la photo devient donc plus chaude. Avec un petit nombre, il s’attend à une lumière orange, et la photo devient plus bleue."
+		},
+		{
+			"q": "Comment enlever une dominante verte sous des tubes fluorescents ?",
+			"a": "Déplacez le réglage de la teinte vers le rose, car les kelvins ne vont que du bleu à l’orange. Pour les lampes fluorescentes, Nikon conseille le réglage prévu pour elles à la place d’un nombre. Pour la lumière artificielle, Canon suggère une correction vers le vert ou le magenta quand il le faut."
+		},
+		{
+			"q": "À quoi sert le bracketing de la balance des blancs ?",
+			"a": "Il enregistre la même photo en plusieurs versions de couleur, pour que vous puissiez en choisir une plus tard. Canon, Fujifilm et Panasonic en font trois, et le Nikon Z8 jusqu’à neuf. En échange, il y a plus de fichiers et, chez Canon, des rafales plus courtes. À partir d’un [fichier RAW](handbook:raw-and-jpeg), vous pouvez créer ces versions après coup sans cette fonction."
+		}
+	]
+}

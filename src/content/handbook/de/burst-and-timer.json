@@ -1,5 +1,5 @@
 {
-	"_source": "e2aa3c31f346",
+	"_source": "64fc1657666d",
 	"title": "Einzelbild, Serie oder Selbstauslöser",
 	"summary": "Eine Serie bietet mehr Momente zur Auswahl und mehr Dateien zum Sortieren. Mit dem Selbstauslöser können Sie die Kamera loslassen.",
 	"figures.gull.items.0.label": "Erstes Auslösen",
@@ -7,5 +7,15 @@
 	"figures.gull.items.1.label": "Zweites Auslösen",
 	"figures.gull.items.1.note": "Die Möwe hat den rechten Rand erreicht. Er schneidet den Schnabel und einen Flügel an.",
 	"figures.gull.caption": "Zwei Aufnahmen direkt nacheinander, mit weniger als einer Sekunde Abstand. Die Kamera war auf ein Foto pro Auslösen eingestellt, eine Serienaufnahme ist das also nicht. Auch die Kamera wurde dazwischen gedreht, dadurch hat sich das Schild verschoben. Das erste Foto ist die Fassung aus dem Album und wirkt heller, das zweite kommt direkt aus der Kamera.",
-	"figures.sparrows.caption": "Spatzen auf einem Teller, den jemand stehen gelassen hat. Köpfe und Schwänze drehen sich von Moment zu Moment, und zwei kurz nacheinander aufgenommene Fotos können sich unterscheiden. Ob dies ein einzelnes Foto oder Teil einer Serie war, ist nicht bekannt."
+	"figures.sparrows.caption": "Spatzen auf einem Teller, den jemand stehen gelassen hat. Köpfe und Schwänze drehen sich von Moment zu Moment, und zwei kurz nacheinander aufgenommene Fotos können sich unterscheiden. Ob dies ein einzelnes Foto oder Teil einer Serie war, ist nicht bekannt.",
+	"figures.cloud.steps.0.label": "Anfang des Films",
+	"figures.cloud.steps.0.alt": "Eine große weiße Wolke, die rechts spitz ausläuft, über Bäumen und einem fernen Bergrücken. Oben rechts scheint die Sonne.",
+	"figures.cloud.steps.0.note": "Die Wolke läuft rechts spitz aus. Die Sonne ist noch im Bild, am oberen Rand.",
+	"figures.cloud.steps.1.label": "10 Sekunden nach Filmbeginn",
+	"figures.cloud.steps.1.alt": "Dieselbe Ansicht. Das rechte Ende der Wolke liegt höher, ist rund und ausgefranst. Von der Sonne ist am oberen Bildrand nur noch ein kleiner Teil zu sehen.",
+	"figures.cloud.steps.1.note": "Das rechte Ende der Wolke ist jetzt rund und ausgefranst.",
+	"figures.cloud.steps.2.label": "20 Sekunden nach Filmbeginn",
+	"figures.cloud.steps.2.alt": "Dieselbe Ansicht. Die Wolke reicht bis an den oberen Bildrand und zerfällt dort in kleine Stücke. Von der Sonne ist in der Ecke nur noch der Schein zu sehen, und rechts über den Bäumen liegt eine flache weiße Wolke.",
+	"figures.cloud.steps.2.note": "Die Wolke reicht bis an den oberen Rand, und die Sonne ist aus dem Bild gewandert. Die Bäume stehen, wo sie waren.",
+	"figures.cloud.caption": "Drei Momente aus dem Zeitraffer eines anderen Fotografen, der alle 4 Sekunden ein Foto machte. Zwischen einem Moment und dem nächsten liegen etwa 16 Minuten. Das ist eine Rechnung: 10 Sekunden Film mit 24 Bildern pro Sekunde sind 240 Fotos."
 }

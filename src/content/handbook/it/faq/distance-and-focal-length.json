@@ -1,0 +1,25 @@
+{
+	"_source": "547903d400b6",
+	"items": [
+		{
+			"q": "La compressione dei piani del teleobiettivo esiste davvero?",
+			"a": "Sì, in molte foto fatte con teleobiettivi le cose lontane sembrano davvero vicine tra loro, e la causa è la distanza a cui ti trovi. Dallo stesso punto, con lo zoom le cose vicine e quelle lontane si ingrandiscono insieme, quindi il rapporto tra le loro grandezze resta lo stesso. Puoi verificarlo: senza spostarti, scatta una foto con il grandangolo e una con il teleobiettivo, poi ritaglia la prima finché corrisponde alla seconda."
+		},
+		{
+			"q": "Perché nei selfie il naso sembra grande?",
+			"a": "Perché il telefono è molto vicino, e il naso è la cosa più vicina all’obiettivo. Da vicino la cosa più vicina sembra grande e tutto quello che ha dietro piccolo. In [uno studio](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) i volti di 18 uomini sono stati giudicati leggermente meno attraenti e meno affidabili quando erano fotografati da 45 centimetri invece che da 135."
+		},
+		{
+			"q": "La lunghezza focale cambia l’aspetto di un volto?",
+			"a": "Sì, attraverso la distanza: con un obiettivo lungo ti allontani per mantenere la testa della stessa grandezza, e allora le parti vicine e lontane del volto differiscono meno in grandezza. In [uno studio](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) 45 persone sono state fotografate così a 50, 85 e 105 millimetri. La versione a 50 millimetri, ripresa più da vicino, è quella che gli studenti hanno scelto meno spesso come la più attraente."
+		},
+		{
+			"q": "Che cosa inquadra un 50 mm su una fotocamera con il sensore più piccolo?",
+			"a": "Su una fotocamera con fattore di crop 1,5 inquadra più o meno quanto un 75 mm su una a pieno formato (full frame). Il numero si ottiene moltiplicando la lunghezza focale per il fattore di crop. L’obiettivo resta lo stesso, e il sensore più piccolo raccoglie solo la parte centrale della sua immagine."
+		},
+		{
+			"q": "Ritagliare è la stessa cosa che zoomare?",
+			"a": "In parte: dallo stesso punto tutti e due mostrano le cose vicine e quelle lontane con lo stesso rapporto di grandezza. Un ritaglio ha meno pixel, i puntini di cui è fatta una foto. Ritagliare una foto a 18 mm fino al campo di un 55 mm conserva circa l’11 per cento dell’immagine. Da una foto stretta non si può ricavare in nessun modo un campo più ampio."
+		}
+	]
+}

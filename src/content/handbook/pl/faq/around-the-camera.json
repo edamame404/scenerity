@@ -1,0 +1,25 @@
+{
+	"_source": "7a666b937b29",
+	"items": [
+		{
+			"q": "Co kupić oprócz aparatu na początek?",
+			"a": "Wiele aparatów cyfrowych potrzebuje karty pamięci, a bez większości innych akcesoriów też robią zdjęcia. Na przykład instrukcja Fujifilm X-T3 mówi, że karty sprzedaje się osobno. Statyw albo torba rozwiązują jeden konkretny problem, taki jak [drgania aparatu](handbook:camera-shake) albo uderzenia po drodze."
+		},
+		{
+			"q": "Czym różni się U3 od V30 na karcie pamięci?",
+			"a": "Oba znaki obiecują tę samą najniższą stałą prędkość zapisu, 30 megabajtów na sekundę. Pochodzą z dwóch różnych zestawów: U3 to klasa prędkości UHS, a V30 to klasa prędkości wideo. Stała prędkość ma największe znaczenie przy filmowaniu. SD Association napisało w 2016 roku, że do samego robienia i zapisywania zdjęć dobrze nadają się wolniejsze klasy 2, 4 i 6."
+		},
+		{
+			"q": "Czy można usuwać zdjęcia z karty pamięci na komputerze?",
+			"a": "Instrukcja Fujifilm do X-T3 każe usuwać je w aparacie. Ta sama strona mówi, że zmiana nazw plików na karcie może powodować kłopoty przy przeglądaniu zdjęć. Najpierw skopiuj zdjęcia na komputer i tam pracuj na kopiach. Inni producenci mogą podawać co innego, więc sprawdź w instrukcji swojego aparatu."
+		},
+		{
+			"q": "Dlaczego aparat pokazuje, że karta pamięci jest zablokowana?",
+			"a": "Mały przełącznik ochrony przed zapisem z boku karty jest w pozycji zablokowanej. Zablokowanej karty nie da się sformatować, a zdjęć nie można na niej zapisać ani z niej usunąć. Instrukcja Fujifilm X-T3 każe wyłączyć aparat, zanim wyjmiesz kartę, a przed włożeniem karty przesunąć przełącznik w pozycję odblokowaną."
+		},
+		{
+			"q": "Czy można nosić statyw z zamocowanym aparatem?",
+			"a": "Producent statywów Benro przestrzega przed noszeniem statywu z aparatem. Każe zdjąć aparat, obiektyw i cały pozostały sprzęt, zanim przeniesiesz statyw. Przestrzega też przed zostawianiem go bez opieki tam, gdzie ktoś mógłby się o niego potknąć."
+		}
+	]
+}

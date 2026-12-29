@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "q": "Why does the viewfinder go black when I take a photo?",
+      "a": "In a camera with a mirror (SLR), the mirror that sends the view to your eye swings away for the shot. The light then reaches the film or the sensor, and your view is dark for a moment. A compact with a separate window does not go dark, because its window has nothing to do with the lens."
+    },
+    {
+      "q": "Why does my photo not match what I saw in the viewfinder?",
+      "a": "Many viewfinders show a little less than the camera records, or see the scene from a slightly different place. The window of the Canon Prima Mini II covers 84 percent of the picture, and the finder of the Olympus OM-1 covers 97. A separate window also stands beside the lens, so near things shift in the frame (parallax). Far away this hardly matters."
+    },
+    {
+      "q": "What is the difference between an optical and an electronic viewfinder?",
+      "a": "An optical one shows the scene itself through glass, and an electronic one shows a small screen. The optical finder needs no power and stays readable in sunlight. The electronic one can show brightness and colour as the settings will make them. It uses the battery, may lag a little behind the scene, and can lose detail in very contrasty light."
+    },
+    {
+      "q": "What is a rangefinder camera?",
+      "a": "It is a camera with a separate window that helps you set the distance. In the middle of the view you see a small double image, and it comes together when the distance is right. Many of these cameras also show bright lines for the frame and a little of the scene outside it. Some of them move the lines as you focus, to correct the shift between the window and the lens."
+    }
+  ]
+}

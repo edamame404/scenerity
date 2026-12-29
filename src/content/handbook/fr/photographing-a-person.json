@@ -1,5 +1,5 @@
 {
-	"_source": "39c024b1d3f3",
+	"_source": "294b8793282d",
 	"title": "Photographier une personne",
 	"summary": "La distance à laquelle vous vous placez, la position de la fenêtre et ce que vous dites changent un portrait. Avec un groupe, il faut aussi décider qui se met où.",
 	"figures.bench.items.0.label": "À partir de la taille",
@@ -9,6 +9,8 @@
 	"figures.bench.caption": "La même personne sur un banc, sur deux photos. Sur la première, le visage est grand. La seconde montre aussi la pose, une main sur le banc et une partie du jardin.",
 	"figures.window.alt": "Deux femmes à une table de cuisine en bois. Une ouverture lumineuse se trouve au bord gauche. Le côté de chaque visage tourné vers elle est plus clair, et la cuisine derrière elles est sombre.",
 	"figures.window.caption": "La lumière semble venir de l’ouverture lumineuse au bord gauche. Le visage de la femme la plus proche est clair de ce côté, et l’autre joue est plus sombre. On ne voit dans le cadre ni carton blanc ni seconde lampe.",
+	"figures.rembrandt.alt": "Une estampe ancienne. Un homme coiffé d’un haut chapeau est assis à une table et dessine. À gauche se trouve une grande fenêtre, avec une colline, des arbres et des maisons au-dehors. Son front est plus clair du côté de la fenêtre, et la pièce derrière lui est presque noire.",
+	"figures.rembrandt.caption": "Dans cet autoportrait de 1648, Rembrandt est assis avec un côté vers la fenêtre et regarde le spectateur. Son front est plus clair de ce côté, et l’autre joue se perd dans la pièce sombre. L’image est une eau-forte, sa lumière et ses ombres sont donc faites de lignes tracées à la main, puis imprimées.",
 	"figures.group.items.0.label": "De plus loin",
 	"figures.group.items.0.alt": "Cinq personnes avec des lunettes de soleil noires, la plupart les bras croisés, devant une grande fenêtre. À droite, on voit le mur et une partie du cadre d’un miroir.",
 	"figures.group.items.0.note": "Toute la largeur de la fenêtre est dans le cadre.",

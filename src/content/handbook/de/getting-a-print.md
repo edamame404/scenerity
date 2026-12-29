@@ -18,6 +18,8 @@ Das Labor WhiteWall nennt 300 Pixel pro Zoll für das Betrachten aus der Nähe. 
 
 **Von der Druckmaschine.** Eine Druckmaschine druckt Bilder in Reihen von Punkten. Eine verbreitete Regel verlangt bis zu zwei Pixel pro Reihe, aus 150 Reihen pro Zoll werden so 300. In einem Forum von Adobe nennen Nutzer anderthalb bis zwei.
 
+[[dots]]
+
 ## Was an den Rändern geschieht
 
 Damit kein weißer Rand entsteht, druckt ein Labor das Foto vielleicht etwas größer als das Papier oder schneidet das fertige Bild kleiner (Beschnitt). WHCC vergrößert Abzüge auf Fotopapier um 2 Prozent. Das Labor schlägt vor, Wichtiges bei nicht aufgezogenen Abzügen bis 8 mal 10 Zoll einen Viertelzoll, etwa 6 mm, vom Rand entfernt zu halten, bei größeren oder aufgezogenen mehr. FinerWorks versucht, den abgeschnittenen Teil auf etwa einen Achtelzoll, 3 mm, zu begrenzen.

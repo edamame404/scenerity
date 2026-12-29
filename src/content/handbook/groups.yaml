@@ -52,6 +52,13 @@ figures:
     caption:
       en: Three hearts and two. The number is not the only change, because the hearts also move to the right and a piece of wall without hearts appears on the left.
       uk: Три серця і два. Змінюється не лише кількість, бо серця ще й зсуваються праворуч, а ліворуч з’являється частина стіни без сердець.
+  scallops:
+    kind: photo
+    image: work:woods-scallops
+    alt: { en: "Eight white plates in two rows, with four fried scallops on each upper plate and three on each lower one. The columns are marked A to D. In A and B the scallops stand in a vertical line, in C and D in a loose group. The plates are square in A and C and round in B and D.", uk: "Вісім білих тарілок у два ряди: на кожній верхній чотири смажені гребінці, на кожній нижній три. Стовпчики позначено від A до D. В A і B гребінці стоять вертикальною лінією, у C і D вільною групою. В A і C тарілки квадратні, у B і D круглі." }
+    caption:
+      en: The pictures of the first experiment. People compared the upper and the lower plate of one column, and three won only in column B. The scallops and the plates were photographed and then put together on a computer.
+      uk: Зображення з першого експерименту. Люди порівнювали верхню й нижню тарілку одного стовпчика, і три перемогли лише у стовпчику B. Гребінці й тарілки сфотографували, а потім поєднали на комп’ютері.
 sources:
   - { name: "Woods, Michel and Spence, 2016: odd and even numbers of food items on a plate", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4734449/" }
   - { name: "Leyssen, Linsen, Sammartino and Palmer, 2012: pictures with more than one object", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/" }

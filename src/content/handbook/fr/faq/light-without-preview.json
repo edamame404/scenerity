@@ -1,0 +1,21 @@
+{
+	"_source": "824b6c5136ce",
+	"items": [
+		{
+			"q": "Faut-il un posemètre pour photographier en argentique ?",
+			"a": "Non, à la lumière du jour, le tableau de lumière de la fiche technique de la pellicule peut le remplacer. Il se fonde sur les ombres : pour du soleil avec des ombres nettes, Kodak donne 1/500 de seconde à f/11 pour la Portra 400. Pour les intérieurs, le soir et la lumière de scène, le tableau n’a pas de lignes : un posemètre, ou un appareil numérique réglé sur la même sensibilité ISO, vous donne alors un point de départ."
+		},
+		{
+			"q": "Peut-on se servir d’un appareil numérique comme posemètre pour l’argentique ?",
+			"a": "Oui, comme point de départ. Réglez l’appareil numérique sur la sensibilité ISO de votre pellicule, photographiez la scène et reportez le temps et l’ouverture sur l’appareil argentique. L’écran numérique montre comment un capteur traite les parties claires, et la pellicule les traite autrement. Pour voir à quel point les deux concordent, prenez une vue comme mesuré, une avec un cran de moins et une avec un cran de plus, et comparez la pellicule développée."
+		},
+		{
+			"q": "Que se passe-t-il quand une pellicule reçoit trop ou trop peu de lumière ?",
+			"a": "Sur une pellicule négative, trop peu de lumière coûte des détails dans les ombres. Un surplus de lumière fait moins de dégâts : pour la Gold 200, Kodak indique une plage qui va de deux crans de moins à trois crans de trop. Une diapositive devient délavée et pâle avec trop de lumière, et la fiche de Kodak pour la pellicule pour diapositives Ektachrome E100 n’indique aucune plage de ce genre."
+		},
+		{
+			"q": "Peut-on faire confiance au posemètre d’un vieil appareil ?",
+			"a": "Vous pouvez le vérifier avec un appareil numérique : dirigez les deux vers le même mur éclairé de façon régulière, avec la même sensibilité ISO et la même ouverture, et comparez les temps. La [pile](handbook:old-camera-batteries) compte, parce qu’un autre type peut décaler ce qu’indique le posemètre. Un ancien posemètre a aussi une limite basse. Au crépuscule avancé, l’aiguille de l’Olympus OM-1 peut encore bouger alors que la mesure ne fonctionne plus."
+		}
+	]
+}

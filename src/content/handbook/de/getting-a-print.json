@@ -1,8 +1,10 @@
 {
-	"_source": "83a1b1435e2b",
+	"_source": "b5ecd204f02e",
 	"title": "Fotos drucken lassen",
 	"summary": "Wie groß sich ein Foto drucken lässt, hängt von seinen Pixeln ab und davon, wie nah man davorsteht. Ein Labor schneidet vielleicht auch einen schmalen Streifen von den Rändern ab, und ein kleiner Probedruck zeigt das Ergebnis vor dem großen.",
 	"figures.wing.caption": "Eine große Kohlezeichnung an der Wand einer Galerie, aus einiger Entfernung gesehen, davor geht eine unscharfe Person vorbei. Von hier erfasst man das ganze Bild. Wer direkt davorsteht, kann nach den feinsten Linien suchen.",
+	"figures.dots.alt": "Das Gesicht einer Katze aus kleinen runden Punkten in Hellblau, Pink, Gelb und Schwarz. Ein dünner roter Rahmen markiert ein kleines Quadrat über einem Teil eines Auges und dem Fell daneben. Unten rechts ist dasselbe Quadrat stark vergrößert, dort sind einzelne Punkte zu erkennen, von denen manche übereinanderliegen.",
+	"figures.dots.caption": "Das Gesicht einer Katze aus Punkten in vier Farben: Cyan (ein helles Blau), Magenta (ein Pink mit Stich ins Violette), Gelb und Schwarz. Das Quadrat mit einem Teil des Auges ist unten rechts vergrößert zu sehen. Die Punkte einer Druckmaschine wurden für dieses Bild am Computer nachgeahmt.",
 	"figures.trim.steps.0.label": "Ganzes Foto",
 	"figures.trim.steps.0.alt": "Eine orangefarbene Lampe aus übereinanderliegenden runden Schirmen, von unten gesehen. Ein sehr schmaler Streifen Decke trennt den größten Schirm vom oberen Rand des Fotos.",
 	"figures.trim.steps.0.note": "Der größte Schirm endet knapp unter dem oberen Rand.",

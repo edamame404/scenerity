@@ -12,6 +12,7 @@ It appears in the index, in "Related topics" and in previous and next as soon as
 Usual headings, in this order; leave one out when there is nothing true to say: the first asks what the topic is and names it (What is the rule of thirds? / Що таке правило третин), What changes when you change it (Що змінюється...), What it costs (Чим за це платять), What studies found or What is known about it (Що показали дослідження / Що про це відомо), Things to try (Що спробувати). Use `##` only.
 
 - A figure stands alone in its paragraph: `[[name]]`. Each figure of the yaml is used once, in the same order in both languages.
+- `[[books]]` is no figure: it stands for the list of books with its search, and only the article `books-about-photography` has it.
 - Link to another topic with `[words](handbook:slug)`. It stays plain text until that article exists. The words name the topic, so the link makes sense when it is read on its own.
 - The name people search for (`src/data/search/<lang>.json`) stands in the headline, in the first heading and once near the start of the text, in a normal sentence. More is not needed. No sentence is there only to hold it.
 - `**Words.**` at the start of a paragraph are a run-in heading (lime line under it, no bold type).
@@ -59,7 +60,7 @@ sources:
 
 **Where something lies.** Before a caption says that a line, crossing or spiral centre is on something, mark that point on the full photo, zoom in and look. If it falls beside the subject, say so or choose another photo.
 
-Added by the page itself: "Lines drawn for this article", "Edit made for this article, the original photo is unchanged: ..." with your `edit` text (required with any edited sample), a link to the photo in its album, camera, lens, film, and the recorded settings. Without them it prints "exposure settings not recorded" if the original was read and holds none, and "exposure settings not known" if no original was here to read. Do not type settings, or their absence, into captions.
+Added by the page itself: "Lines drawn for this article", "Edit made for this article, the original is unchanged: ..." with your `edit` text (required with any edited sample), a link to the photo in its album, camera, lens, film, and the recorded settings. Without them it prints "exposure settings not recorded" if the original was read and holds none, and "exposure settings not known" if no original was here to read. Do not type settings, or their absence, into captions.
 
 ## Edited samples
 
@@ -85,11 +86,19 @@ A picture in which macOS finds a face or a figure, also a small one, is refused.
 
 ## Works by others
 
-A picture or an artist the text mentions is shown (Kristina's rule of 29 December 2026: "Always add pictures that are mentioned or find samples of artist works"). Only works that are free to show: the artist died in 1955 or earlier, and the photo or scan is free too. A protected work gets a link to the museum's page instead. Nothing russian.
+A picture or an artist the text mentions is shown. Only works that are free to show: the artist died in 1955 or earlier, and the photo or scan is free too. A protected work gets a link to the museum's page instead, and the text that discusses it can stand beside an own drawing of its layout (`dali-scheme`, with a `licence` written as ten sentences: such a picture counts as the site's own in the page data). Nothing russian.
 
 - Files: `public/photos/handbook/works/<name>-full.webp` (1800 px wide, or as wide as the source) and `<name>-tile.webp` (900 px).
 - `src/data/handbook-works.json`: `size` of the full file, `by`, `title`, `year`, `credit` (who keeps it, whose photo), `licence` ("Public domain" is translated, names of licences stay), `url` (the museum's own page). A value that differs from language to language is written as `{ "en": …, "uk": …, … }` with all ten.
 - In the yaml: `image: work:<name>` with its own `alt`. Zoom in and look before a line is drawn or a caption says what it crosses.
+
+## Questions and answers
+
+Every article ends with 3 to 5 questions a reader would really ask, in all ten languages: `src/content/handbook/<lang>/faq/<slug>.json`, `{ "items": [{ "q": "…", "a": "…" }] }`. The answer stands in its first sentence, says only what the article or one of its sources says, and may link with `[words](handbook:<slug>)`. A question is not a heading of the article again and is asked in one article only. The build stops when a file is missing. All languages but English also hold `_source`, the mark of the English text: compare, then `node scripts/handbook/faq.mjs <slug> <lang> --stamp`.
+
+## The author and the dates
+
+The byline and the author's box come from `src/components/handbook/Author.astro`, the words from `ui.json` (`bio`, `aboutMore`, `author`, `updated`). `src/data/handbook-dates.json` holds when an article was published and last changed: run `node scripts/handbook/dates.mjs` right before publishing, it changes only the articles whose text, pictures or questions changed.
 
 ## Translating
 
@@ -102,7 +111,7 @@ Every language but English and Ukrainian has a folder, `src/content/handbook/<la
 - `shots.json`: one description (`alt`) by name for every shot in `scripts/handbook/shots.json`, for example `"path-in-the-park": "..."`. Needed as soon as there are shots.
 - `glossary.md`: which term was chosen for which English one, and why. Read it first and keep to it. The site does not show it.
 
-Numbers are written the way the language writes them (`1,6` in German, a space before `%` in French). f-numbers stay as `f/2.8`. Japanese and Chinese use their own punctuation, and `**言葉。**` needs no space after it.
+Numbers are written the way the language writes them (`1,6` in German, a space before `%` in French). f-numbers are written with a point (`f/2.8`), and in Spanish, French, Italian and Polish with a comma (`f/2,8`), in articles and questions alike. Japanese and Chinese use their own punctuation, and `**言葉。**` needs no space after it.
 
 `node scripts/handbook/check.mjs <slug> <lang>` checks one translation, without a slug all of a language, without anything everything.
 

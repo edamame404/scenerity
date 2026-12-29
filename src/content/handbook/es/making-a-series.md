@@ -16,6 +16,8 @@ Un lugar pequeño también puede mantener unidas unas cuantas fotos. En las foto
 
 Míralo todo en pequeño y a la vez. Quienes fotografían con película copian un carrete entero en una hoja, con cada imagen tan pequeña como su negativo (hoja de contactos). Las miniaturas en una pantalla o unas copias pequeñas y baratas sirven para lo mismo.
 
+[[sheet]]
+
 Primero quita lo que no encaja con la frase. Después mira las fotos que dicen casi lo mismo.
 
 [[near]]

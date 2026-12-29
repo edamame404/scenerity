@@ -23,6 +23,24 @@ figures:
     caption:
       en: Sparrows on a plate that someone left behind. Heads and tails turn from moment to moment, and two frames taken close together can differ. Whether this was one frame or part of a burst is not known.
       uk: Горобці на залишеній тарілці. Голови й хвости щомиті повертаються, і навіть два сусідні кадри можуть відрізнятися. Чи це був один кадр, чи частина серії, невідомо.
+  cloud:
+    kind: steps
+    steps:
+      - image: work:paethon-cloud-start
+        label: { en: "Start of the film", uk: "Початок фільму" }
+        alt: { en: "A large white cloud with a pointed right end, above trees and a distant mountain ridge. The sun shines at the top right.", uk: "Велика біла хмара із загостреним правим кінцем над деревами й далеким гірським хребтом. Угорі праворуч світить сонце." }
+        note: { en: "The cloud ends in a point on the right. The sun is still in the frame, at the top edge.", uk: "Праворуч хмара закінчується вістрям. Сонце ще в кадрі, біля верхнього краю." }
+      - image: work:paethon-cloud-middle
+        label: { en: "10 seconds into the film", uk: "10-та секунда фільму" }
+        alt: { en: "The same view. The right end of the cloud is higher, rounded and frayed. Only a small part of the sun can still be seen at the top edge.", uk: "Той самий краєвид. Правий кінець хмари вище, він округлий і розкуйовджений. Біля верхнього краю видно вже тільки малу частину сонця." }
+        note: { en: "The right end of the cloud has become round and frayed.", uk: "Правий кінець хмари став округлим і розкуйовдженим." }
+      - image: work:paethon-cloud-end
+        label: { en: "20 seconds into the film", uk: "20-та секунда фільму" }
+        alt: { en: "The same view. The cloud reaches the top edge and breaks into small pieces there. Only the glow of the sun is left in the corner, and a flat white cloud lies above the trees on the right.", uk: "Той самий краєвид. Хмара сягає верхнього краю й розпадається там на дрібні клапті. Від сонця в кутку лишилося тільки сяйво, а над деревами праворуч лежить пласка біла хмара." }
+        note: { en: "The cloud reaches the top edge, and the sun has left the frame. The trees are where they were.", uk: "Хмара сягає верхнього краю, а сонце вийшло з кадру. Дерева лишилися на місці." }
+    caption:
+      en: "Three moments from a time-lapse by another photographer, who took one photo every 4 seconds. About 16 minutes lie between one moment and the next. This is a calculation: 10 seconds of film at 24 pictures a second are 240 photos."
+      uk: "Три миті з таймлапсу іншого фотографа, який робив одне фото кожні 4 секунди. Між сусідніми митями минуло близько 16 хвилин. Це розрахунок: 10 секунд фільму за 24 кадрів на секунду складаються з 240 фото."
 sources:
   - { name: "Canon EOS R6 Mark II: specifications, burst speed and length", url: "https://cam.start.canon/en/C012/manual/html/UG-10_Reference_0100.html" }
   - { name: "Nikon Z6III: specifications, release modes", url: "https://onlinemanual.nikonimglib.com/z6III/en/specifications_396.html" }
@@ -33,4 +51,5 @@ sources:
   - { name: "Apple: Burst mode on iPhone", url: "https://support.apple.com/guide/iphone/take-burst-mode-shots-ipha42c55cd0/ios" }
   - { name: "White, Sutherland and Burton, 2017: Choosing face", url: "https://europepmc.org/article/MED/28470036" }
   - { name: "Nikon D850 tips: time-lapse movies", url: "https://imaging.nikon.com/support/digitutor/d850/techniques/201703_20_03_sl.html" }
+  - { name: "Paethon 2025: Time-lapse recording of a lenticular cloud, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Time-lapse_recording_of_a_lenticular_cloud.webm" }
   - { name: "RED: shutter angle and how movement looks", url: "https://www.reddigitalcinema.com/red-101/shutter-angle-tutorial" }

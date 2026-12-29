@@ -23,6 +23,13 @@ figures:
     caption:
       en: Two photos from different albums, put side by side for this article. The upright strip of light is in both, and the place, the colour and the distance differ.
       uk: Два фото з різних альбомів, поставлені поруч для цієї статті. Вертикальна смуга світла є на обох, а місце, колір і відстань різні.
+  magazine:
+    kind: photo
+    image: work:thomson-london-cabmen
+    alt: { en: "An old magazine lying open. The left page holds a column of printed text under the headline London Cabmen. On the right page, inside thin red lines, is a small brown photo of a horse cab with its driver and another man beside it. Wide empty paper surrounds the photo.", uk: "Розгорнутий старий журнал. На лівій сторінці стовпець друкованого тексту під заголовком London Cabmen. На правій, у рамці з тонких червоних ліній, невелике коричневе фото: кінний екіпаж із візником і ще один чоловік поруч. Довкола фото багато порожнього паперу." }
+    caption:
+      en: "A spread in the first part of Street Life in London, a magazine of 1877. Text fills the left page, and one photo stands on the right page. The fold runs between them."
+      uk: "Розворот із першої частини Street Life in London, журналу 1877 року. Ліву сторінку заповнює текст, на правій стоїть одне фото. Між ними проходить згин."
   spread:
     kind: steps
     steps:
@@ -64,4 +71,5 @@ sources:
   - { name: "4over4: why stapled booklets go in fours", url: "https://v2.4over4.com/guide/booklet-page-counts-multiples-of-four-and-creep-explained" }
   - { name: "School of the Art Institute of Chicago: stapled books", url: "https://sites.saic.edu/servicebureau/home/services/saddle-stitch-books/" }
   - { name: "Colberg 2016: photography and narrative, part 2 (essay)", url: "https://cphmag.com/narrative-2/" }
+  - { name: "Rijksmuseum: London Cabmen, a spread of Street Life in London, 1877", url: "https://www.rijksmuseum.nl/nl/collectie/object/RP-F-F25485-B--d9eb89414ebab5cb4d04bb118b9deb8f" }
   - { name: "Farnand, Frey and Rodriguez Adames, 2011: how ordinary viewers valued photobooks and prints (abstract)", url: "https://repository.rit.edu/books/92" }

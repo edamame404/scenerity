@@ -1,0 +1,25 @@
+{
+	"_source": "fc69cb950f08",
+	"items": [
+		{
+			"q": "Combien de déclenchements, c’est trop pour un appareil d’occasion ?",
+			"a": "Nous n’avons trouvé aucun texte de fabricant qui donne un tel nombre, et nous laissons de côté les chiffres des magasins et des sites photo. Le chiffre affiché peut lui-même être inexact : le manuel du Fujifilm X-HF1 dit que le sien est approximatif, car éteindre l’appareil ou regarder des photos peut aussi le faire augmenter. Certains appareils n’en affichent aucun. Des photos d’essai et l’essai de chaque bouton montrent dans quel état est cet appareil-là."
+		},
+		{
+			"q": "Comment savoir si un vieil appareil de famille fonctionne encore ?",
+			"a": "Assurez-vous d’abord qu’il n’y a pas de pellicule à l’intérieur, car ouvrir le dos l’abîmerait. Cherchez ensuite une croûte dans le logement de la pile, éclairez l’objectif par transparence avec une lampe de poche et comparez le réglage de 1 seconde avec votre montre. Ouvrez le dos et déclenchez à plusieurs vitesses pour voir bouger l’obturateur. Certains défauts ne se voient que sur la pellicule, et le dernier test est donc [une première pellicule](handbook:first-roll)."
+		},
+		{
+			"q": "La poussière dans un objectif d’occasion est-elle un problème ?",
+			"a": "Un peu de poussière ne gêne pas le marchand Japan Camera Hunter, qui refuse les objectifs avec des moisissures. Les [moisissures](handbook:camera-care) poussent sur le verre en fins filaments. Un voile laiteux peut aussi être une simple saleté à l’extérieur. Éclairez l’objectif par transparence avec une petite lampe de poche pour voir ce qu’il y a."
+		},
+		{
+			"q": "Cela vaut-il la peine de faire réparer un vieil appareil argentique ?",
+			"a": "Cela dépend du défaut et de ce que l’appareil représente pour vous, car une réparation peut coûter plus cher que l’appareil. Un atelier peut d’abord vous donner un prix. Certains défauts se réparent à peu de frais : iFixit a remplacé la mousse qui empêche la lumière d’entrer dans un Olympus OM-2n par une feuille de mousse d’environ 7 euros. De l’huile sur les lamelles du diaphragme peut annoncer une réparation plus importante."
+		},
+		{
+			"q": "Quelle est cette croûte dans le logement de la pile d’un vieil appareil photo ?",
+			"a": "Il s’agit très probablement de résidus d’une pile qui a coulé. N’y touchez pas à mains nues et tenez-les loin de vos yeux. Philips dit de se laver aussitôt à l’eau et au savon si l’on y a touché, et de consulter immédiatement un médecin en cas de contact avec un œil ou si l’on en a avalé. Demandez au vendeur si l’appareil fonctionne encore avec une pile neuve."
+		}
+	]
+}

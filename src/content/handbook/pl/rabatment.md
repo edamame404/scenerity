@@ -43,7 +43,9 @@ Nie znaleziono badania, które sprawdzałoby, czy ludzie wolą zdjęcia skompono
 
 Jedno z wyjaśnień mówi, że mózg sam szuka kwadratów, bo to bardzo proste figury, a zgodność z nimi odbiera się jako harmonię. Wikipedia podaje je jako jedną z kilku teorii i pisze, że nie ma ostatecznego wyjaśnienia. Pisze też, że ludzie czytający od lewej do prawej często skupiają uwagę wewnątrz lewego kwadratu. Przy żadnym z tych dwóch stwierdzeń nie wskazuje badania.
 
-Strona internetowa The Art History Project podaje, że artyści korzystali z tych kwadratów co najmniej od wczesnego renesansu, i jako przykład wymienia obraz Giotta.
+Strona internetowa The Art History Project podaje, że artyści korzystali z tych kwadratów co najmniej od wczesnego renesansu, i jako przykład wymienia malowidło Giotta.
+
+[[giotto]]
 
 ## Co wypróbować
 

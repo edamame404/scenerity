@@ -1,0 +1,25 @@
+{
+	"_source": "a0338e4bc5d7",
+	"items": [
+		{
+			"q": "Comment supprimer les reflets sur une vitre ou sur l’eau ?",
+			"a": "Un filtre polarisant les affaiblit : vous le tournez dans sa bague et vous regardez l’image. L’effet est le plus fort quand vous regardez la surface sous un angle d’environ 30 à 40 degrés. Sans filtre, vous pouvez vous déplacer ou vous accroupir et observer comment le reflet change."
+		},
+		{
+			"q": "Quelle est la différence entre un filtre ND et un filtre polarisant ?",
+			"a": "Un filtre ND est sombre de façon uniforme : il arrive donc moins de lumière à l’appareil, et la photo demande un temps plus long ou une ouverture plus grande. Un filtre polarisant supprime une partie des reflets et peut assombrir un ciel bleu. Il absorbe aussi jusqu’à deux crans de lumière, et la photo peut donc demander un temps plus long avec lui aussi."
+		},
+		{
+			"q": "Que veulent dire les chiffres sur les filtres ND ?",
+			"a": "Le nombre indique par combien la lumière est divisée : un ND8 en laisse passer un huitième, soit 3 crans, et un cran divise la lumière par deux. Un ND64 correspond à 6 crans et un ND1000 à 10. Certains filtres portent un autre nombre pour la même chose, et 0,9 veut dire ND8."
+		},
+		{
+			"q": "Un logiciel de retouche peut-il remplacer un filtre polarisant ?",
+			"a": "En partie seulement. Canon dit qu’aucun logiciel ne peut reproduire ce que fait un filtre polarisant, surtout avec les reflets. On peut assombrir un ciel plus tard avec un masque ([retouches locales](handbook:local-edits)), si ses parties claires contiennent encore des détails."
+		},
+		{
+			"q": "Peut-on regarder le soleil à travers un filtre ND sans danger ?",
+			"a": "Non, regarder le soleil à travers un filtre photo sombre n’est pas sans danger. Il peut laisser passer l’infrarouge et l’ultraviolet, une lumière que vos yeux voient à peine ou ne voient pas du tout. Une vue sombre ne veut pas dire que l’œil est protégé."
+		}
+	]
+}

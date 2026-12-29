@@ -15,5 +15,9 @@
 	"figures.places.caption": "Le cygne garde sa taille et sa hauteur dans l’image. D’une version à l’autre, seul le cadre se déplace vers la droite.",
 	"figures.ducks.caption": "Deux canards sont tournés vers des côtés opposés, et chacun a donc son propre espace devant lui. Celui de devant a 37 % de la largeur devant le bec, celui de derrière 39 %.",
 	"figures.gull.caption": "La mouette est tournée vers le bord le plus proche. Environ 18 % de la largeur se trouvent devant son bec et 57 % derrière sa queue. Elle est aussi placée haut dans l’image, avec le panneau au-dessous.",
-	"_source": "ef842bd9e115"
+	"figures.dog.alt": "Une gravure sur bois ancienne, sur papier jauni : un grand chien au poitrail blanc se tient dans une cour de ferme, vu de côté et tourné vers la gauche. Un cochon avec des porcelets et trois petits chiens se trouvent dans l’espace devant lui. Sa queue dressée touche presque l’extrémité droite de la scène.",
+	"figures.dog.caption": "Un chien gravé par Thomas Bewick, tiré du livre qui a fourni 218 des 357 images de l’étude. La ligne continue devant le museau occupe environ 24 % de la largeur de la gravure, la ligne en pointillé derrière la queue environ 5 %. En moyenne, l’écart était plus faible dans ce livre : les animaux tournés vers la gauche avaient environ 10 % de la largeur devant eux et 7 % derrière.",
+	"figures.portrait.alt": "Portrait peint d’une femme vue exactement de côté, tournée vers la gauche, devant un rideau vert foncé. Elle porte un voile blanc sur des cheveux clairs, deux rangs de perles et une robe sombre à bandes dorées. Au bord gauche, au-delà du rideau, on voit un pan de ciel et une ville.",
+	"figures.portrait.caption": "Un exemple de portrait de profil, peint par Ercole de’ Roberti. La ligne continue devant le nez occupe environ un quart de la largeur, la ligne en pointillé derrière le voile environ un dixième. On ne sait pas si ce tableau faisait partie des 1 831 portraits.",
+	"_source": "19745efa28f4"
 }

@@ -19,11 +19,13 @@ O método trata de um único detalhe. Você escolhe o que importa na foto e move
 - O método pede precisão. A Wikipédia menciona um limite de um milímetro em uma imagem de tamanho A4 e assinala que falta uma fonte para esse número. É difícil conseguir isso na hora de fotografar. Na edição, dá para desenhar as linhas sobre a foto.
 - Levar um detalhe até uma linha na edição significa [cortar](handbook:cropping). O corte acima tem 60% dos pixels da foto publicada.
 - Quatro linhas cobrem uma boa parte do quadro. Em uma foto 3:2, cerca de 11% da área fica a uma distância de até 1% da largura de uma delas. Esse cálculo foi feito para esta página.
-- É preciso haver um detalhe para posicionar. A Wikipédia cita retratos e publicidade como usos e diz que paisagens e construções dependem mais da imagem inteira ou de linhas como a do horizonte.
+- É preciso haver um detalhe para posicionar. A Wikipédia também diz isso, mas assinala que falta uma fonte para uma frase sobre esse ponto. Ela cita retratos e publicidade como usos e diz que paisagens e construções dependem mais da imagem inteira ou de linhas como a do horizonte.
 
 ## O que se sabe sobre ele
 
 [Westhoff relatou](https://en.wikipedia.org/wiki/Diagonal_method) que detalhes importantes muitas vezes ficam nessas linhas, por exemplo olhos e mãos em obras de Rembrandt. A Wikipédia assinala que falta uma fonte para a afirmação sobre Rembrandt. Os artigos do próprio Westhoff, de 2007 e 2009, não foram lidos para esta página.
+
+[[rembrandt]]
 
 Não foi encontrado nenhum teste independente do método, nem um estudo que perguntasse às pessoas se elas preferem fotos feitas assim. O DPReview o mostra em duas versões de uma mesma sessão de fotos, e a avaliação é do próprio autor.
 

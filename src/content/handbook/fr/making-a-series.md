@@ -16,6 +16,8 @@ Un petit lieu peut aussi relier quelques photos. Ci-dessous, les marches restent
 
 Regardez tout en petit et en même temps. En argentique, les photographes tirent toute une pellicule sur une seule feuille, chaque image à la taille de son négatif (planche-contact). Des vignettes à l’écran ou de petits tirages bon marché rendent le même service.
 
+[[sheet]]
+
 Retirez d’abord ce qui ne va pas avec la phrase. Regardez ensuite les photos qui disent presque la même chose.
 
 [[near]]

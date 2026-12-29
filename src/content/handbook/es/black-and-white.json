@@ -1,5 +1,5 @@
 {
-	"_source": "d7d9b7323a3f",
+	"_source": "da81f5d2334a",
 	"title": "Blanco y negro",
 	"summary": "Sin color solo quedan lo claro y lo oscuro. Dos colores pueden convertirse en el mismo gris, y un filtro cambia cuál de los dos es más claro.",
 	"figures.rings.steps.0.label": "Como se publicó",
@@ -28,5 +28,7 @@
 	"figures.tint.items.1.alt": "La misma escalera y las mismas paredes con un tinte marrón claro sobre toda la foto.",
 	"figures.tint.items.1.note": "Un solo color parduzco sobre todo.",
 	"figures.tint.edit": "se añadió un tinte cálido a toda la foto.",
-	"figures.tint.caption": "Las formas de luz y de sombra son las mismas en las dos. Solo cambia el tinte."
+	"figures.tint.caption": "Las formas de luz y de sombra son las mismas en las dos. Solo cambia el tinte.",
+	"figures.acropolis.alt": "Una fotografía antigua en tonos marrones. Un templo griego con filas de columnas se alza en una pequeña elevación, entre árboles bajos. Detrás hay una colina rocosa con ruinas en la cima.",
+	"figures.acropolis.caption": "Una copia antigua en papel. De los árboles oscuros al cielo claro, todos sus tonos son variaciones de un mismo marrón. El museo la describe como una impresión al carbón de tono marrón y explica que una imagen así está formada por gelatina con pigmento."
 }

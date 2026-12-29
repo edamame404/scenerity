@@ -1,5 +1,5 @@
 {
-	"_source": "a777bb846f6c",
+	"_source": "cfb56ec2ed2d",
 	"title": "Kolory razem",
 	"summary": "Na jednych zdjęciach jest jeden kolor, na innych kolory sąsiednie, a jeszcze inne zestawiają kolory odległe od siebie. Ten artykuł pokazuje, jak odczytać je na kole barw i w czym badania harmonii są ze sobą niezgodne.",
 	"figures.close.items.0.label": "Jeden kolor",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Sąsiedzi",
 	"figures.close.items.1.note": "Czerwony, pomarańczowy i żółty. Dziewięć dziesiątych kolorowej powierzchni mieści się w obrębie około 34 stopni.",
 	"figures.close.caption": "Węższy i szerszy wycinek koła. Stopnie zmierzono na opublikowanych zdjęciach, na kole używanym przez ekrany, i zaokrąglono.",
+	"figures.chevreul.alt": "Pierścień z 72 wąskich klinów na pożółkłym papierze, każdy w innym kolorze. U góry jest zielony. Dalej, zgodnie z ruchem wskazówek zegara, są żółty, pomarańczowy, na dole czerwony, potem fioletowy i niebieski. Pośrodku jest francuski tytuł.",
+	"figures.chevreul.caption": "Koło 72 kolorów Michela Eugène’a Chevreula, wydane w Paryżu w 1864 roku. Kolory tych samych trzech par leżą na nim naprzeciw siebie. Nazwy na brzegu są francuskie: vert to zielony, rouge czerwony, bleu niebieski, a jaune żółty.",
 	"figures.opposite.alt": "Osoba w bladoniebieskiej kurtce dżinsowej przed jaskrawożółtą metalową szafą, za nią szaroniebieska ściana. Zaznaczono trzy punkty: na szafie, na kurtce i na ścianie.",
 	"figures.opposite.caption": "Żółty i dwa odcienie niebieskiego. W zaznaczonych punktach szafa leży blisko 51 stopni, kurtka blisko 202, a ściana blisko 212. Żółty i kolor kurtki dzieli około 150 stopni, a dokładne przeciwieństwa dzieliłoby 180.",
 	"figures.three.alt": "Jasny kamienny posąg wśród różowych kwiatów i zielonych spiczastych liści, pod niebieskim niebem. Zaznaczono trzy punkty: na różowym kwiecie w lewym dolnym rogu, na wysokim liściu nad posągiem i na niebie po prawej.",
@@ -21,5 +23,11 @@
 	"figures.strength.steps.2.alt": "Ten sam widok w szarościach. Lina jest ciemnoszara i u góry częściowo zlewa się z ciemną siatką.",
 	"figures.strength.steps.2.note": "Na jasnej części siatki lina pozostaje wyraźna. U góry zlewa się z ciemnymi oczkami.",
 	"figures.strength.edit": "zmniejszono tylko siłę kolorów, najpierw o połowę, a potem do zera.",
-	"figures.strength.caption": "Czerwony i zielony przy trzech poziomach siły koloru. Jasność pozostawiono bez zmian."
+	"figures.strength.caption": "Czerwony i zielony przy trzech poziomach siły koloru. Jasność pozostawiono bez zmian.",
+	"figures.turned.items.0.label": "Jak w muzeum",
+	"figures.turned.items.0.alt": "Obraz z dwiema wysokimi topolami, pomarańczowo-żółto-zielonymi, na tle bladych wzgórz. Niebo nad nimi jest intensywnie niebieskie, z białymi i żółtymi pociągnięciami pędzla, a u dołu biegnie jasna ścieżka.",
+	"figures.turned.items.1.label": "Kolory obrócone",
+	"figures.turned.items.1.alt": "Ten sam obraz w innych kolorach. Topole są niebieskie i fioletowe, niebo jest żółtobrązowe, a wzgórza różowawe. Jasne i ciemne miejsca są te same.",
+	"figures.turned.edit": "kolory drugiego obrazu obrócono o 180 stopni w przestrzeni barw CIELAB, a jasność pozostawiono bez zmian. Na około 9% powierzchni obrazu zwykłe ekrany nie potrafią pokazać nowego koloru, więc użyto bledszego.",
+	"figures.turned.caption": "Obraz Vincenta van Gogha z 1889 roku i kopia, na której wszystkie kolory obrócono o pół koła. Niebieskie niebo stało się żółtobrązowe, a pomarańczowo-zielone drzewa niebieskie i fioletowe. Nie wiadomo, czy w badaniu z 2021 roku użyto tego obrazu."
 }

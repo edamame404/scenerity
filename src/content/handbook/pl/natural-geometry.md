@@ -14,9 +14,11 @@ W matematyce może to trwać bez końca. W przyrodzie kończy się po kilku krok
 
 **Liście wokół środka.** U niektórych roślin każda nowa część wyrasta około 137,5 stopnia dalej po okręgu niż poprzednia. Nazywa się to złotym kątem, a zwykle podawanym przykładem są nasiona słonecznika. Złoty kąt jest związany ze [złotą proporcją](handbook:golden-ratio).
 
-[[agave]]
+[[sunflower]]
 
-**Pęknięcia i komórki.** W materiale, który może się rozciągać, trzy pęknięcia często spotykają się pod kątem 120 stopni. W sztywnym nowe pęknięcia zwykle dochodzą do starych pod kątem prostym. W wysychającym błocie można zobaczyć jeden i drugi układ. Komórki plastra miodu mają sześć boków. Na zdjęciach w tym artykule ich nie ma.
+**Pęknięcia i komórki.** W materiale, który może się rozciągać, trzy pęknięcia często spotykają się pod kątem 120 stopni. W sztywnym nowe pęknięcia zwykle dochodzą do starych pod kątem prostym. W wysychającym błocie można zobaczyć jeden i drugi układ. Komórki plastra miodu mają sześć boków. Zdjęcia plastra miodu w tym artykule nie ma.
+
+[[mud]]
 
 ## Co się zmienia na zdjęciu
 
@@ -24,9 +26,11 @@ W matematyce może to trwać bez końca. W przyrodzie kończy się po kilku krok
 
 **Co jest za motywem.** Cienkie linie widać na jednolitym tle o innej jasności. Na tle innych drobnych szczegółów zlewają się z nimi.
 
+[[shoots]]
+
 **Gdzie stoisz.** Dokładnie z góry liście wokół środka wyglądają jak gwiazda albo koło ze szprychami. Z boku wyglądają jak wachlarz.
 
-[[shoots]]
+[[agave]]
 
 ## Jakim kosztem
 

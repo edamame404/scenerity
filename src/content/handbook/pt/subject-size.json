@@ -1,5 +1,5 @@
 {
-	"_source": "0827e2b5c863",
+	"_source": "77d6f28c3c68",
 	"title": "O tamanho do assunto no quadro",
 	"summary": "Chegar mais perto enche o quadro de detalhes. Ficar longe mostra o lugar em volta. Estudos relacionam o tamanho de que as pessoas gostam em uma imagem ao tamanho real da coisa.",
 	"figures.stump.items.0.label": "Com a grama em volta",
@@ -11,5 +11,7 @@
 	"figures.pears.items.0.note": "Os sete frutos em fila ocupam cerca de um décimo da largura. O chão e os arbustos estão no quadro.",
 	"figures.pears.items.1.label": "Zoom fechado",
 	"figures.pears.items.1.note": "Os mesmos sete ocupam quase um terço da largura. É mais fácil ver os espinhos e os pontos brancos, e o chão está fora do quadro.",
-	"figures.pears.caption": "Uma planta fotografada duas vezes, com o zoom aberto e depois fechado. O retângulo mostra aproximadamente o que entra na segunda foto. Nela, a câmera também aponta um pouco mais para a direita. Os caules achatados se sobrepõem quase do mesmo jeito nas duas."
+	"figures.pears.caption": "Uma planta fotografada duas vezes, com o zoom aberto e depois fechado. O retângulo mostra aproximadamente o que entra na segunda foto. Nela, a câmera também aponta um pouco mais para a direita. Os caules achatados se sobrepõem quase do mesmo jeito nas duas.",
+	"figures.elephant.alt": "Uma gravura antiga de um elefante visto de lado. Ele vai de uma borda da imagem quase até a outra e ocupa a maior parte da altura. Ao longe, atrás dele, há pequenas cabanas e palmeiras.",
+	"figures.elephant.caption": "Um elefante de Thomas Bewick, um dos exemplos impressos no estudo sobre imagens antigas de animais, ocupa cerca de 96% da largura. Em 218 imagens de Bewick, a média era de 82%. Um animal que na vida real tem um metro a mais de comprimento ocupava em média cerca de 2% a mais."
 }

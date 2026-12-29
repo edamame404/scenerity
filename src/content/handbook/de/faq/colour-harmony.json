@@ -1,0 +1,25 @@
+{
+	"_source": "ebdbdd155e18",
+	"items": [
+		{
+			"q": "Was ist die Gegenfarbe von Rot?",
+			"a": "Das hängt vom Farbkreis ab, den Sie verwenden. Im Farbkreis der Maler liegt Rot gegenüber von Grün, in dem der Bildschirme gegenüber von Cyan, einem grünlichen Hellblau. Farben, die sich gegenüberliegen, heißen Komplementärfarben, und kräftige wirken nebeneinander leuchtender."
+		},
+		{
+			"q": "Passen Komplementärfarben gut zusammen?",
+			"a": "Die Studien sind sich nicht einig. In [einer von 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488) fanden Menschen Paare ähnlicher Farben meist harmonischer, und sie gefielen ihnen auch besser. In [einer von 2026](https://arxiv.org/html/2508.15777v3) lagen im Durchschnitt ungefähr gegenüberliegende Farben vorn. Beide verwendeten einfache Farbpaare, und es wurde keine Studie gefunden, die solche Schemata an ganzen Fotografien verglichen hat."
+		},
+		{
+			"q": "Ist ein Foto in nur einer Farbe dasselbe wie ein Schwarz-Weiß-Foto?",
+			"a": "Nein. Ein einfarbiges Foto hat noch eine Farbe, zum Beispiel viele hellere, dunklere und blassere Blautöne. In Schwarz-Weiß ist die Farbe weg, und nur Hell und Dunkel bleiben. In beiden Fällen hebt sich ein Motiv, das so hell ist wie sein Hintergrund, kaum ab."
+		},
+		{
+			"q": "Ist es schlecht, wenn ein Foto viele Farben hat?",
+			"a": "Das entscheiden Sie. Mehrere kräftige Farben können alle zugleich Aufmerksamkeit verlangen, und bei ähnlichen Farben leisten Licht, Schatten und Form mehr. Es wurde keine Studie gefunden, in der Menschen Farbschemata an ganzen Fotografien verglichen. Lenken die Farben Sie ab, kann ein anderer Standort einen ruhigeren Hintergrund hinter das Motiv bringen."
+		},
+		{
+			"q": "Wie finde ich heraus, wo eine Farbe im Farbkreis liegt?",
+			"a": "Öffnen Sie das Foto in einem Bearbeitungsprogramm und klicken Sie die Farbe mit der Pipette an. Sie zeigt eine Zahl für den Farbton von 0 bis 360, und das ist der Platz im Farbkreis der Bildschirme. Vergleichen Sie die Zahlen zweier Flächen, dann sehen Sie, wie weit ihre Farben auseinanderliegen. Bei genau gegenüberliegenden Farben sind es 180 Grad. Auf einem der Fotos auf dieser Seite liegen die Farben eines gelben Schranks und einer hellblauen Jacke etwa 150 Grad auseinander."
+		}
+	]
+}

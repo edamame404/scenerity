@@ -60,6 +60,8 @@ Ora metti la cosa bianca all’ombra sotto il cielo aperto, con un ottavo della 
 
 Mentre sei lì è facile non accorgersene. In [un’immagine famosa](https://www.illusionsindex.org/ir/20-checkershadow) un quadrato chiaro in ombra e un quadrato scuro in luce hanno esattamente lo stesso grigio, eppure il primo sembra ancora più chiaro. In parte gli occhi non tengono conto dell’ombra. La fotocamera registra la luce così come arriva, perciò una scena che sembrava uniforme può ritrovarsi nella foto a macchie chiare e scure. Il passaggio dall’occhio alla fotocamera è un nostro ragionamento.
 
+[[checkerboard]]
+
 ## L’esposizione decide quale parte conserva i dettagli
 
 Quando sole e ombra sono troppo distanti per stare in una sola foto, è la quantità di luce che le dai ([esposizione](handbook:exposure)) a decidere che cosa resta visibile:
@@ -77,6 +79,8 @@ Quello che la fotocamera [misura](handbook:metering) sposta questa scelta, e l�
 Una foto scura può far pensare alla notte, ai segreti o alla tristezza, una chiara all’aria e alla calma. Può anche succedere il contrario: il buio può sembrare caldo o quieto, e un’immagine molto chiara può sembrare vuota. La Tate racconta che Roy DeCarava stampava le foto nei [toni più scuri](https://www.tate.org.uk/visit/tate-modern/display/in-the-studio/poetics-of-blackness), che invitano a rallentare e a guardare.
 
 I pittori hanno una parola per un forte gioco di luce e buio: [chiaroscuro](https://www.tate.org.uk/art/art-terms/c/chiaroscuro). Nel [Cristo davanti al sommo sacerdote](https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest) di Gerrit van Honthorst una sola candela illumina due volti e poco altro.
+
+[[candle]]
 
 ## Che cosa costa
 

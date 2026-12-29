@@ -1,0 +1,25 @@
+{
+	"_source": "1a306b83297f",
+	"items": [
+		{
+			"q": "Reichen 150 ppi für einen großen Druck?",
+			"a": "150 Pixel pro Zoll (ppi) können für einen großen Abzug reichen, den man aus größerer Entfernung betrachtet. Ein Labor, Pro Lab, verlangt 300 und nennt 150 das praktische Minimum. WhiteWall nennt 200 für große Bilder an der Wand. Beim doppelten Abstand unterscheidet das Auge halb so viele Einzelheiten, fehlende Feinheiten fallen quer durch den Raum also weniger auf."
+		},
+		{
+			"q": "Sieht ein Druck mit 600 ppi schärfer aus als einer mit 300?",
+			"a": "Das ist nicht geklärt, denn es wurde kein kontrollierter Test gefunden, der Fotoabzüge mit 300 und mit 600 vergleicht. Auf Ctein, einen Fotografen, der seine Bilder selbst druckt, wirkten 300 weicher, aber von 600 bis 900 sah nichts erkennbar schärfer aus als seine üblichen 450 bis 500. Er warnt, dass Drucker, Papier und Foto das Ergebnis verändern. Der Gewinn hängt auch davon ab, wie nah Sie stehen."
+		},
+		{
+			"q": "Kann ich eine RAW-Datei an ein Fotolabor schicken?",
+			"a": "Ein großes Labor, WhiteWall, nimmt keine RAW-Dateien an. Für online bestellte Abzüge akzeptiert es JPG, HEIC und TIFF. Eine [RAW-Datei](handbook:raw-and-jpeg) muss zuerst in einem Bearbeitungsprogramm geöffnet und in einem dieser Formate gespeichert werden. Andere Labore haben vielleicht andere Listen, sehen Sie also auf der Seite zum Hochladen bei Ihrem Labor nach."
+		},
+		{
+			"q": "Kann man ein kleines Foto als Poster vergrößern?",
+			"a": "Ein kleines Foto lässt sich vergrößern, es hat dann weniger Pixel pro Zoll Papier. WhiteWall warnt, dass das Bild unscharf werden kann, wenn man in einem gewöhnlichen Bearbeitungsprogramm Pixel hinzurechnen lässt, und verweist auf Programme, die eigens zum Vergrößern gemacht sind. Auf einer anderen Seite des Labors steht, dass eine Verdopplung der Größe, vom Labor ausgeführt, bei einer guten Datei oft in Ordnung ist. Ein ausgeschnittenes Stück, in der endgültigen Größe gedruckt, zeigt, was zu erwarten ist."
+		},
+		{
+			"q": "Warum fehlt auf dem Abzug ein Teil meines Fotos?",
+			"a": "Das Labor hat wahrscheinlich die Ränder abgeschnitten oder das Foto etwas größer als das Papier gedruckt, damit kein weißer Rand bleibt. WHCC zum Beispiel vergrößert Abzüge auf Fotopapier um 2 Prozent. Viel mehr kann wegfallen, wenn Foto und Papier verschiedene [Bildformate](handbook:aspect-ratio) haben. Suchen Sie vor der Bestellung die Seite des Labors über die Ränder oder fragen Sie, wie viel abgeschnitten wird."
+		}
+	]
+}

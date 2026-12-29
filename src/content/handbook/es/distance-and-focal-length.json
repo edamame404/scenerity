@@ -1,5 +1,5 @@
 {
-	"_source": "ecc73018296e",
+	"_source": "cdc80e86951a",
 	"title": "Distancia y distancia focal",
 	"summary": "El zoom cambia cuánto de la escena cabe en el encuadre. Caminar cambia lo grandes que se ven las cosas cercanas y las lejanas unas al lado de otras.",
 	"figures.views.steps.0.label": "18 mm, tal como se hizo",
@@ -18,5 +18,7 @@
 	"figures.rooftops.items.0.label": "Zoom alejado, tal como se hizo",
 	"figures.rooftops.items.1.label": "Zoom acercado, tal como se hizo",
 	"figures.rooftops.caption": "Dos fotos desde el mismo sitio. El recuadro muestra de forma aproximada lo que abarca la segunda. El tejado marcado de la buhardilla cercana es algo menos del doble de ancho que el borde marcado de la torrecilla que hay detrás, en las dos fotos. Además, la cámara apunta en una dirección un poco distinta, y las nubes se han movido.",
-	"figures.harbour.caption": "Aquí la vista es tan estrecha como en el último paso del cisne de arriba. Los barcos, la fila de edificios y la montaña nevada parecen apilados uno detrás de otro. El encuadre contiene una franja estrecha de la vista, y quedan fuera los amplios alrededores que mostrarían las distancias."
+	"figures.harbour.caption": "Aquí la vista es tan estrecha como en el último paso del cisne de arriba. Los barcos, la fila de edificios y la montaña nevada parecen apilados uno detrás de otro. El encuadre contiene una franja estrecha de la vista, y quedan fuera los amplios alrededores que mostrarían las distancias.",
+	"figures.faces.alt": "Dos filas de tres caras vistas de frente, una mujer arriba y un hombre abajo, en columnas con los títulos 50, 85 y 105 mm. En la columna de 50 mm las caras son las más estrechas, y de las orejas solo se ve un borde fino.",
+	"figures.faces.caption": "Cada cara es una mezcla hecha por ordenador con los retratos de ese estudio, arriba los de las mujeres y abajo los de los hombres. A 50 mm la cámara estaba en el punto más cercano y a 105 mm, en el más lejano. De izquierda a derecha, la cara parece más ancha y las orejas se ven más."
 }

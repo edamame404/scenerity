@@ -1,0 +1,25 @@
+{
+	"_source": "61a4f53954f6",
+	"items": [
+		{
+			"q": "¿Una ISO más alta deja entrar más luz?",
+			"a": "No. La luz que llega al sensor depende de la escena, de la abertura del objetivo y del tiempo. La ISO le dice a la cámara lo clara que tiene que hacer la imagen a partir de esa luz, así que, con la misma luz, ISO 400 da un archivo el doble de claro que ISO 200."
+		},
+		{
+			"q": "¿Una ISO más alta hace la foto más nítida?",
+			"a": "Puede hacerlo de forma indirecta. Con una ISO más alta la cámara puede usar un tiempo más corto, y entonces las personas en movimiento y el temblor de las manos dejan menos desenfoque. A cambio hay más motas finas (ruido) y menos margen en las partes claras. Quitar el ruido después también se lleva algo de detalle fino."
+		},
+		{
+			"q": "¿Qué ISO pongo en interiores?",
+			"a": "Depende de lo oscura que sea la habitación y de lo que se mueva en ella. Si todo está quieto y la cámara está apoyada en una mesa, sirve una ISO baja con un tiempo largo. Si sujetas la cámara con las manos o hay gente que se mueve, el tiempo tiene que ser más corto, y la ISO sube. Con la ISO automática elige la cámara, y en muchas puedes fijar el valor más alto que puede usar."
+		},
+		{
+			"q": "¿Hasta dónde puedo subir la ISO sin que se note el ruido?",
+			"a": "No hay un número que valga para todas las cámaras y todas las escenas, porque la mayor parte del ruido viene de tener poca luz. También cuenta a qué tamaño miras la foto. En una habitación con poca luz, fotografía la misma pared con ISO 200, 1600 y 12800, y compara las fotos a tamaño completo y en pequeño en un teléfono."
+		},
+		{
+			"q": "¿Qué es la ISO base?",
+			"a": "La ISO base es el valor normal más bajo de una cámara: 100 en muchas, 160 o 200 en algunas. Las zonas lisas, como el cielo o la piel, se ven ahí más limpias que con valores altos, y hay más margen para las partes claras. Algunas cámaras ofrecen también valores por debajo (ISO ampliada). En la Fujifilm X-T3 y la OM System OM-1 Mark II, estos reducen el intervalo entre lo oscuro y lo claro que cabe en la foto."
+		}
+	]
+}

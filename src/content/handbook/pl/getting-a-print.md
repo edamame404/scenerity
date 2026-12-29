@@ -18,6 +18,8 @@ Laboratorium WhiteWall podaje 300 pikseli na cal do oglądania z bliska. O duży
 
 **Z maszyny drukarskiej.** Maszyna drukuje obrazy rzędami kropek. Popularna reguła mówi o najwyżej dwóch pikselach na każdy rząd, więc 150 rzędów na cal prowadzi do 300. Użytkownicy forum Adobe podają od półtora do dwóch.
 
+[[dots]]
+
 ## Co się dzieje przy krawędziach
 
 Żeby uniknąć białego brzegu, laboratorium może wydrukować zdjęcie trochę większe niż papier albo przyciąć gotową odbitkę. WHCC powiększa odbitki fotograficzne o 2%. Radzi trzymać ważne rzeczy ćwierć cala, około 6 mm, od krawędzi przy odbitkach bez podkładu do rozmiaru 8 na 10 cali, a dalej przy większych lub naklejonych na podkład. FinerWorks stara się, żeby obcinana część miała nie więcej niż około jednej ósmej cala, 3 mm.

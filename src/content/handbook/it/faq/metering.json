@@ -1,0 +1,25 @@
+{
+	"_source": "4d3da9db6f39",
+	"items": [
+		{
+			"q": "Perché un foglio bianco viene grigio nella foto?",
+			"a": "Un esposimetro semplice dà per scontato che quello che misura sia un tono medio, né chiaro né scuro. Un foglio bianco che riempie l’inquadratura viene perciò scurito finché sembra grigio. A una giacca nera succede il contrario, e viene più chiara di com’è. Misurare un cartoncino grigio nella stessa luce evita tutte e due le cose."
+		},
+		{
+			"q": "Perché la foto diventa scura quando nell’inquadratura c’è una finestra?",
+			"a": "La finestra è molto luminosa, e quando la fotocamera misura qualcosa di chiaro rende più scura tutta la foto. Diventa scuro anche il volto di una persona davanti alla finestra. Misura invece il volto o la stanza, su molti telefoni con un tocco in quel punto. La foto diventa allora più chiara, ma quello che si vede fuori può diventare bianco."
+		},
+		{
+			"q": "Che differenza c’è tra misurazione spot e matrix?",
+			"a": "La misurazione spot guarda una piccola parte dell’inquadratura, quella matrix ne guarda molte zone e dà a ciascuna un peso. Sulla Fujifilm X-T3 lo spot copre il 2 per cento. Con lo spot basta spostare un po’ la fotocamera per cambiare tutta la foto. Se si misura tutta l’inquadratura, di solito il cambiamento è più graduale, e la fotocamera fa scelte che non vedi."
+		},
+		{
+			"q": "Che cosa succede se tengo premuto lo schermo del telefono?",
+			"a": "Su molti telefoni questo blocca insieme luce e messa a fuoco in quel punto. Su un iPhone [compare la scritta Blocco AE/AF](https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios), e un altro tocco lo toglie. Finché il blocco è attivo puoi spostare l’inquadratura e la luminosità resta la stessa. Resta la stessa anche quando la luce cambia, quindi ricordati di disattivarlo."
+		},
+		{
+			"q": "In modalità manuale la misurazione serve a qualcosa?",
+			"a": "Con un ISO fisso sposta solo l’indicatore, una piccola scala che mostra quanto le tue impostazioni si scostano da quello che prevede la fotocamera. La foto in sé non cambia. Con l’ISO automatico invece cambia, perché la fotocamera adatta l’ISO per seguire la luce."
+		}
+	]
+}

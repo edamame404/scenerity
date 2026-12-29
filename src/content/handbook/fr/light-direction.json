@@ -1,5 +1,5 @@
 {
-	"_source": "da2f71068c61",
+	"_source": "67d30d36e747",
 	"title": "D’où vient la lumière",
 	"summary": "La lumière de face montre la couleur, la lumière de côté la texture, et la lumière de derrière donne des silhouettes et des bords lumineux. Les murs, l’eau et la neige renvoient la lumière depuis d’autres côtés. Les ombres vous disent à laquelle vous avez affaire.",
 	"figures.sides.steps.0.label": "De face",
@@ -16,6 +16,8 @@
 	"figures.sides.steps.3.note": "La feuille est fine : la lumière la traverse, et elle s’illumine devant le mur plus sombre.",
 	"figures.sides.caption": "Quatre photos de sujets différents : la lumière n’est donc pas la seule chose qui change de l’une à l’autre. Regardez dans chacune où tombent les ombres.",
 	"figures.dome.caption": "Les carrés en creux d’une coupole. Dans celui qui est marqué, les gradins du haut sont sombres et ceux du bas sont pâles, ce qui correspond à une lumière venue d’en haut. L’ouverture ronde au sommet de la coupole est hors du cadre.",
+	"figures.candle.alt": "Une estampe ancienne en noir et blanc : une pièce sombre, la nuit, avec des personnes autour d’une table. Un homme aux longs cheveux gris se tient derrière un haut support qui porte un globe de verre avec un oiseau blanc à l’intérieur. Une fillette lève les yeux vers l’oiseau, une autre se cache les yeux. La lumière vient de la table, où luit un récipient en verre arrondi. Les visages, les mains et le devant des vêtements sont clairs, et le dos des deux personnes les plus proches est presque noir.",
+	"figures.candle.caption": "Une estampe de 1769 d’après le tableau de Wright. L’endroit le plus clair est à la hauteur de la table, et le musée dit que la bougie s’y trouve, derrière un récipient en verre. Le plateau rond sous le globe de verre est éclairé par-dessous, et le dos des deux personnes les plus proches reste sombre.",
 	"figures.behind.items.0.label": "Choses opaques",
 	"figures.behind.items.0.note": "Les personnes et la roche ne laissent pas passer la lumière et deviennent des formes sombres.",
 	"figures.behind.items.1.label": "Gouttes d’eau",

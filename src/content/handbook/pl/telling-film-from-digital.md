@@ -14,7 +14,7 @@ Trudność bierze się z trzech rzeczy:
 
 Nie znaleziono w czasopismach naukowych badania, w którym ludzie mieliby powiedzieć, które nieruchome zdjęcie jest z kliszy. Szukano krótko.
 
-Najbliżej jest quiz na stronie o kliszach EMULSIVE. Autor sfotografował 12 widoków po dwa razy, raz na kliszy Kodak Tri-X 400 i raz cyfrowo, a zdjęciom cyfrowym nadał w programie wygląd tej kliszy. 114 osób wskazywało w każdej parze zdjęcie z kliszy. Średnio trafiały 6,24 raza na 12, a zgadywanie daje 6. Dziesięć osób, które nie fotografują, miało wynik 4,2.
+Najbliżej jest quiz na stronie o kliszach [EMULSIVE](https://emulsive.org/articles/experiments/is-there-really-a-difference-between-real-and-simulated-film-photographs). Autor sfotografował 12 widoków po dwa razy, raz na kliszy Kodak Tri-X 400 i raz cyfrowo, a zdjęciom cyfrowym nadał w programie wygląd tej kliszy. 114 osób wskazywało w każdej parze zdjęcie z kliszy. Średnio trafiały 6,24 raza na 12, a zgadywanie daje 6. Dziesięć osób, które nie fotografują, miało wynik 4,2.
 
 To test jednej osoby z udziałem ochotników, na plikach JPEG oglądanych na ich własnych ekranach i z jedną czarno-białą kliszą. Autor pisze, że wyniku nie należy rozciągać na inne klisze ani programy.
 

@@ -1,9 +1,11 @@
 {
-	"_source": "c0555a1e91c6",
+	"_source": "d65da2ed68d0",
 	"title": "Kamera-Gadgets: Aufbau, Kauf und Selbstbau",
 	"summary": "Was in einer kleinen Digitalkamera steckt, welche verspielten Modelle es jetzt zu kaufen gibt, was Menschen selbst bauen und wie ein Bondrucker aus schwarzen Punkten ein Foto zeichnet.",
 	"figures.booth.alt": "Ein gelber Fotoautomat, beklebt mit gedruckten Fotostreifen. Ein kleiner Rahmen markiert das runde schwarze Objektiv in der Mitte, ein größerer den dunklen Bildschirm darunter.",
 	"figures.booth.caption": "Ein Fotoautomat in Barcelona zeigt zwei dieser Teile in einem großen Gehäuse. Der kleine Rahmen markiert das Objektiv, der große den Bildschirm, auf dem das Drucken angeboten wird. Wie dieser Automat druckt, ist nicht bekannt.",
+	"figures.toy.alt": "Ein helles Auto aus groben quadratischen Punkten in Schwarz, Weiß und zwei Grautönen, schräg von vorn gesehen. Die Räder und der Boden im Vordergrund sind fast ganz schwarz. An der Seite des Autos wechseln sich hellgraue und weiße Punkte ab wie die Felder eines Schachbretts.",
+	"figures.toy.caption": "Ein Foto, das mit der Nintendo Game Boy Camera selbst aufgenommen wurde, dem Spielzeug, dessen Sensor DashBoy verwendet. Es ist 128 Punkte breit und 112 hoch und hier vergrößert. Es hat nur vier Töne: Schwarz, Weiß und zwei Grautöne.",
 	"figures.dots.steps.0.label": "Grautöne",
 	"figures.dots.steps.0.alt": "Ein weißer Hund mit dunklen Flecken auf sonnigem Kies, in weichen Grautönen von hell bis dunkel.",
 	"figures.dots.steps.0.note": "Zugeschnitten, sonst wie veröffentlicht.",

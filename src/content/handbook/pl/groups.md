@@ -1,6 +1,6 @@
 ## Co to są zasady Gestalt
 
-Ludzie rzadko widzą scenę jako listę osobnych rzeczy. Widzą grupy: parę, stado, rząd filiżanek. To, co w ten sposób łączy elementy sceny, psychologowie nazywają zasadami grupowania (zasadami Gestalt). Tutaj pokazano cztery z nich.
+Ludzie rzadko widzą scenę jako listę osobnych rzeczy. Widzą grupy: parę, stado, rząd filiżanek. To, co w ten sposób łączy elementy sceny, psychologowie nazywają zasadami grupowania (zasadami Gestalt). Tutaj pokazano cztery z nich, a po nich zasadę nieparzystej liczby, która mówi o tym, ile rzeczy jest w grupie.
 
 **Bliskość.** Rzeczy położone obok siebie wyglądają jak jedna grupa, nawet jeśli różnią się kształtem i wielkością (zasada bliskości).
 
@@ -39,6 +39,8 @@ Zasada nieparzystej liczby mówi, że trzy lub pięć motywów jest ciekawszych 
 ## Co wykazały badania
 
 Zasadę nieparzystej liczby sprawdzono [w jednym dużym badaniu](https://pmc.ncbi.nlm.nih.gov/articles/PMC4734449/), na zdjęciach przegrzebków na talerzu. W pierwszym z siedmiu eksperymentów 1816 osób wybierało między trzema a czterema. Trzy wygrały tylko wtedy, gdy leżały w pionowej linii na okrągłym talerzu. W większości późniejszych eksperymentów częściej wybierano cztery. W ostatnim 100 osób oglądało talerze, na których było od jednego do sześciu przegrzebków. Na ogół wybierano talerz, na którym było ich więcej, a to, czy liczba była parzysta, nie miało znaczenia. Autorzy nie stwierdzili stałej preferencji ani dla liczb parzystych, ani dla nieparzystych. Nie znaleziono testu na fotografiach innych motywów.
+
+[[scallops]]
 
 To, jak blisko siebie rzeczy podobają się ludziom, [sprawdzano w Berkeley](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/) w małych eksperymentach z obrazkami dwóch przedmiotów. W pierwszym 18 studentów umieszczało jeden przedmiot obok drugiego tam, gdzie podobał im się najbardziej. Rzeczy powiązane, na przykład ciasto i butelkę wina, ustawiano bliżej siebie niż niepowiązane. Prawie nigdy nie ustawiano przedmiotów tak, żeby się nakładały. W innym 20 osób wybierało między gotowymi obrazkami. Wolały te, na których powiązane przedmioty były blisko siebie. W przypadku przedmiotów niepowiązanych szerszy odstęp wygrał w dwóch zestawach z czterech, a w dwóch pozostałych nie było wyraźnej preferencji.
 

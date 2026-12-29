@@ -1,5 +1,5 @@
 {
-	"_source": "a1c328692ff8",
+	"_source": "941cdb7f35db",
 	"title": "Ler uma foto",
 	"summary": "Três perguntas para qualquer foto. O que há nela, o que isso pode significar, e quem a fez e para quem? Uma imagem mostra como as respostas mudam.",
 	"figures.look.steps.0.label": "Primeiro olhar",
@@ -13,11 +13,15 @@
 	"figures.look.steps.2.note": "O título é “Motoristas”. Dá para entendê-lo como uma referência às duas pelúcias, como se o trabalho fosse delas.",
 	"figures.look.edit": "no segundo passo, a foto foi cortada no para-brisa.",
 	"figures.look.caption": "Uma foto olhada três vezes. A imagem é a mesma no primeiro e no último passo, e o título é acrescentado.",
+	"figures.mill.alt": "Uma foto antiga, em tons de marrom, de um salão comprido em uma fábrica. Uma menina pequena, de vestido simples, está de pé no corredor entre duas fileiras de máquinas de fiar e olha para a câmera. Há tufos de algodão no chão.",
+	"figures.mill.caption": "Dá para experimentar essas perguntas com esta foto. Lewis Hine a tirou em uma fábrica de fios de algodão na Carolina do Sul, em 1908. Ele trabalhava para um comitê contra o trabalho infantil nos Estados Unidos e acreditava que as pessoas que vissem fotos assim exigiriam leis para acabar com ele.",
 	"figures.company.items.0.label": "O caminhão",
 	"figures.company.items.0.alt": "O caminhão vermelho com a lona clara. Um urso de pelúcia e uma pelúcia pequena e clara estão atrás do para-brisa.",
 	"figures.company.items.0.note": "Entre fotos de uma cidade, dá para lê-lo como uma pequena piada na rua.",
 	"figures.company.items.1.label": "Da série",
 	"figures.company.items.1.alt": "Três ursos de pelúcia grandes, dois claros e um rosa, pendurados atrás do vidro de máquinas de prêmios com luz neon rosa.",
 	"figures.company.items.1.note": "Ursos de pelúcia grandes estão pendurados atrás do vidro de máquinas de prêmios.",
-	"figures.company.caption": "O caminhão está em dois álbuns deste site. Um mostra Viena. O outro é uma série sobre uma infância que a guerra pôs fora de alcance, e ali ele aparece com outras pelúcias atrás de vidro."
+	"figures.company.caption": "O caminhão está em dois álbuns deste site. Um mostra Viena. O outro é uma série sobre uma infância que a guerra pôs fora de alcance, e ali ele aparece com outras pelúcias atrás de vidro.",
+	"figures.painting.alt": "Retrato pintado de uma mulher jovem, vista de frente. Ela usa um chapéu grande e claro, inclinado para um lado, uma gola branca e um lenço vermelho no pescoço, e olha diretamente para quem vê o quadro. O fundo é marrom-escuro.",
+	"figures.painting.caption": "Uma das oito pinturas desse estudo, um autorretrato de Louise Jopling, de 1877. A pintura abstrata, a da diferença incerta, não é mostrada aqui."
 }

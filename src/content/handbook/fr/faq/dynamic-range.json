@@ -1,0 +1,21 @@
+{
+	"_source": "8404baaaf388",
+	"items": [
+		{
+			"q": "Pourquoi le ciel est-il blanc sur mes photos alors que je le voyais bleu ?",
+			"a": "Le ciel devient blanc quand l’écart entre le sombre et le clair est plus grand dans la scène que ce que l’appareil peut enregistrer en une seule prise de vue. Vos yeux s’adaptent quand vous passez du sol au ciel, alors qu’une photo doit faire tenir les deux à la fois. Quand il y a assez de lumière pour le sol sombre, les nuages et le bleu peuvent disparaître."
+		},
+		{
+			"q": "Comment garder à la fois le ciel et le sol sur une photo ?",
+			"a": "Vous pouvez [assembler plusieurs expositions](handbook:several-frames), retenir la lumière du ciel avec un filtre sombre d’un seul côté (filtre dégradé) ou utiliser un réglage de l’appareil qui laisse plus de marge aux zones claires. L’assemblage demande une scène immobile, et la limite droite du filtre assombrit aussi un arbre ou une tour qui la dépasse. Fujifilm, Canon et Nikon avertissent qu’un tel réglage peut apporter plus de bruit, les petits points d’une photo."
+		},
+		{
+			"q": "Quelle est la différence entre le bracketing et le HDR ?",
+			"a": "Le bracketing prend plusieurs fois la même vue, en plus sombre et en plus clair, et vous laisse des photos séparées. Le HDR réunit de telles photos en une seule, avec les parties claires de l’une et les parties sombres d’une autre. Un modèle de Canon prend trois photos, avec jusqu’à 3 crans d’écart par rapport à celle du milieu, et chaque cran double la lumière ou la divise par deux. Vous pouvez en choisir une ou les assembler plus tard."
+		},
+		{
+			"q": "Les photos HDR plaisent-elles plus que les photos ordinaires ?",
+			"a": "Dans une étude, les gens n’avaient pas de préférence nette pour le HDR sur un écran ordinaire. Les images HDR, comprimées pour tenir sur un tel écran, n’ont souvent pas été mieux notées que l’exposition unique qui plaisait le plus. Les images montrées sur un écran HDR spécial ont été mieux notées que sur un écran ordinaire. Seules la page web des auteurs et une courte présentation ont été lues, et les appareils ont changé depuis."
+		}
+	]
+}

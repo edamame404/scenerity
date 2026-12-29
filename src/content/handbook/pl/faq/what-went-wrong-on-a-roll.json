@@ -1,0 +1,25 @@
+{
+	"_source": "b0515408f4e3",
+	"items": [
+		{
+			"q": "Skąd się biorą czerwone i pomarańczowe plamy na zdjęciach z kliszy?",
+			"a": "Prawdopodobną przyczyną jest światło, które dotarło do kliszy przed wywołaniem, na przykład przez tylną ściankę aparatu. Takie zaświetlenie psuje zwykle kilka klatek, a reszta rolki zostaje nietknięta. Tam, gdzie padło najwięcej światła, zdjęcie jest białe, a wzdłuż granicy takiego miejsca może pojawić się czerwień, pomarańcz lub błękit. Przewodniki przeczytane na potrzeby tego artykułu nie wyjaśniają, skąd się biorą te kolory."
+		},
+		{
+			"q": "Czy moją kliszę zepsuł aparat, czy laboratorium?",
+			"a": "Pierwszą wskazówkę dają cyfry na brzegu kliszy, bo pojawiają się dopiero przy wywoływaniu. Jeśli klisza jest przezroczysta, a cyfry są, wywołano ją, ale w aparacie nie dostała światła. Jeśli kolorowa klisza jest przezroczysta i nie ma cyfr, przy wywoływaniu pominięto jedną z kąpieli."
+		},
+		{
+			"q": "Jak odróżnić niedoświetlenie od za słabego wywołania?",
+			"a": "Spójrz na cienie, czyli najjaśniejsze części negatywu. Jeśli prawie nic w nich nie ma, klisza prawdopodobnie dostała w aparacie za mało światła. Jeśli widać w nich szczegóły, a cały negatyw jest blady i mało kontrastowy, wywoływanie było prawdopodobnie za krótkie albo za chłodne."
+		},
+		{
+			"q": "Dlaczego mój negatyw jest mleczny?",
+			"a": "Prawdopodobnie utrwalano go za krótko, a to często da się naprawić. Dwa przewodniki firmy Evident, producenta mikroskopów, radzą utrwalić kliszę jeszcze raz w świeżym roztworze. Także tutaj obowiązują uwagi o bezpieczeństwie z artykułu [Wywoływanie kliszy](handbook:developing-film). Klisza może też zmętnieć od ciepła i promieni rentgenowskich na lotnisku, a ta szkoda zostaje."
+		},
+		{
+			"q": "Dlaczego na kilku zdjęciach mam tę samą cienką kreskę?",
+			"a": "Prawdopodobnie coś małego leżało w aparacie tuż przed kliszą albo w skanerze. Scena zmienia się z klatki na klatkę, a kreska zostaje w tym samym miejscu. Obejrzyj sam negatyw: jeśli kreski na nim nie ma, pojawiła się przy skanowaniu."
+		}
+	]
+}

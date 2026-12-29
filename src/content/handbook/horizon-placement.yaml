@@ -40,6 +40,21 @@ figures:
     caption:
       en: Here the far edge of the water is only 8 percent down from the top. Nearly the whole upright frame belongs to the sea.
       uk: Тут далекий край води лише на 8 відсотках висоти, якщо рахувати згори. Майже весь вертикальний кадр належить морю.
+  reflection:
+    kind: photo
+    image: work:weed-cathedral-rocks
+    alt: { en: "An old brownish photo, upright. Steep rocks and tall trees stand behind a strip of pale shore. The still water below shows the same rocks and trees upside down.", uk: "Давнє коричнювате фото, вертикальне. За смугою світлого берега стоять стрімкі скелі й високі дерева. Спокійна вода внизу показує ті самі скелі й дерева догори дном." }
+    caption:
+      en: Trees and rocks hide the horizon here. The far edge of the water lies a little below the middle of the photo, and the water repeats the rocks up to their tops.
+      uk: Горизонт тут закривають дерева і скелі. Далекий край води лежить трохи нижче середини фото, а вода повторює скелі аж до вершин.
+  monet:
+    kind: photo
+    image: work:monet-port-coton
+    alt: { en: "A painting of a rough green and blue sea with dark rocks. On the left a high cliff with a flat top. A dashed line along the sea horizon also runs along the top of the cliff.", uk: "Картина: бурхливе зелено-синє море й темні скелі. Ліворуч висока скеля з пласким верхом. Штрихова лінія йде вздовж морського горизонту і вздовж верху скелі." }
+    draw: [{ line: [0, 0.15, 1, 0.15], dash: true }]
+    caption:
+      en: The painting from the study, with the horizon where Monet put it. The dashed line lies on the horizon, 15 percent down from the top. The flat top of the cliff on the left is at almost the same height.
+      uk: Картина з дослідження, горизонт там, де його провів Моне. Штрихова лінія лежить на горизонті, на 15 відсотках висоти, якщо рахувати згори. Плаский верх скелі ліворуч майже на тій самій висоті.
 sources:
   - { name: "Rule of thirds, Wikipedia (Smith 1797, Field 1845)", url: "https://en.wikipedia.org/wiki/Rule_of_thirds" }
   - { name: "Composition (visual arts), Wikipedia: the horizon line", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }
@@ -47,3 +62,5 @@ sources:
   - { name: "Liu, Xu and Xiao 2024, Current Issues in Tourism: horizon height in travel advertising (summary)", url: "https://econpapers.repec.org/RePEc:taf:rcitxx:v:27:y:2024:i:13:p:2170-2192" }
   - { name: "Ibarra and others 2017, Frontiers in Psychology: features of scenes and liking, 52 people", url: "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full" }
   - { name: "Svobodova and others 2014, Journal of Environmental Psychology: golden section and position of the horizon (only the record with the title read)", url: "https://doi.org/10.1016/j.jenvp.2014.01.005" }
+  - { name: "Cleveland Museum of Art: Weed, Cathedral Rocks and Reflections, Yosemite", url: "https://www.clevelandart.org/art/1995.78" }
+  - { name: "Fitzwilliam Museum, Cambridge: Monet, Rocks at Port-Coton, the Lion Rock", url: "https://french-impressionists.fitzmuseum.cam.ac.uk/artists/monet/rocks-port-coton" }

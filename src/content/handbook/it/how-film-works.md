@@ -38,6 +38,8 @@ La pellicola a colori ha tre tipi di strato, uno sopra l’altro. Uno reagisce a
 
 La spiegazione corrente dell’immagine nascosta risale a Ronald Gurney e Nevill Mott, nel 1938. Nel 1989 un ricercatore di Fuji Photo Film ha descritto il più piccolo granello che funziona come un gruppo di tre o quattro atomi. Lo stesso articolo mostra una sezione di una pellicola negativa a colori: 14 strati in circa due centesimi di millimetro.
 
+[[layers]]
+
 ## Da provare
 
 - Tieni per i bordi un negativo sviluppato davanti a uno schermo bianco. Trova il cielo e l’ombra più scura.

@@ -1,0 +1,21 @@
+{
+	"_source": "b40d33f6cada",
+	"items": [
+		{
+			"q": "¿Por qué mi foto de un paisaje se ve plana?",
+			"a": "Puede que muestre un solo plano, por ejemplo unas colinas lejanas sin nada cerca, y eso da pocas señales de profundidad. Una rama, un muro o una flor cerca de la cámara añaden un segundo plano. También tapan algo que está detrás y se llevan parte de la atención."
+		},
+		{
+			"q": "¿Por qué las montañas lejanas se ven azules en las fotos?",
+			"a": "El aire que hay entre tú y las montañas dispersa la luz, y cuanto más aire hay, más pálidas se vuelven las cosas. Pierden contraste y color, y a menudo toman un tono azulado. Esto se llama perspectiva aérea. En un día despejado, una colina lejana conserva más de su propio color."
+		},
+		{
+			"q": "¿Una foto necesita primer plano, plano intermedio y fondo?",
+			"a": "No, una foto puede tener los tres o solo uno. Algo cercano ayuda a mostrar la profundidad y ocupa sitio, y una foto sin nada cerca parece más plana y deja que la parte lejana llene más encuadre. No se ha encontrado ningún estudio que compruebe si la gente prefiere las fotos con tres planos."
+		},
+		{
+			"q": "¿Qué diferencia hay entre profundidad y profundidad de campo?",
+			"a": "La profundidad es la impresión de que en una foto plana unas cosas están cerca y otras lejos. Viene de señales como la superposición, el tamaño y la neblina. La [profundidad de campo](handbook:depth-of-field) trata de la nitidez: dice hasta dónde llega la parte nítida, de lo cercano a lo lejano. Una pared fotografiada de frente puede estar nítida entera y aun así parecer plana."
+		}
+	]
+}

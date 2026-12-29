@@ -1,0 +1,21 @@
+{
+	"_source": "80063a247ff3",
+	"items": [
+		{
+			"q": "¿Se pierde calidad al recortar una foto?",
+			"a": "Puede perderse, porque todo lo que queda fuera del marco se descarta y quedan menos píxeles. Un marco con los lados la mitad de largos conserva la cuarta parte. En la pantalla de un teléfono puede que la pérdida no se note, mientras que en una copia grande el detalle fino se agota antes. El desenfoque, el ruido y el grano de la película crecen junto con el motivo."
+		},
+		{
+			"q": "¿Puedo deshacer un recorte más tarde?",
+			"a": "Sí, si el programa no toca el original y guarda el recorte aparte, como una instrucción. Entonces el marco se puede volver a cambiar. Si guardas la foto recortada encima de la única copia del archivo, el resto de la imagen se pierde. El artículo sobre [trabajar con una copia](handbook:editing-order) muestra formas de conservar el original."
+		},
+		{
+			"q": "¿Cuánto puedo recortar una foto antes de imprimirla?",
+			"a": "Depende de cuántos píxeles quedan y de lo grande que será la copia. El recorte del gato de este artículo tiene 669 píxeles de ancho, suficiente para una copia de menos de 6 cm de ancho a 300 puntos por pulgada. Cómo calcularlo para tu propia foto se explica en [exportar](handbook:export)."
+		},
+		{
+			"q": "¿Es lo mismo recortar que acercarse andando?",
+			"a": "No, el fondo sale con otro tamaño. Después de un recorte, las cosas conservan sus tamaños en relación con las demás. Cuando te acercas andando, las cosas cercanas crecen más deprisa que las lejanas, así que el fondo se ve más pequeño al lado del motivo."
+		}
+	]
+}

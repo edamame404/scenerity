@@ -2,13 +2,21 @@
 
 The rules of photography are habits. Somebody noticed that a certain way of working often gives a clear picture, wrote it down, and others repeated it. In 1869 Henry Peach Robinson told photographers to keep [the horizon](handbook:horizon-placement) out of the middle and called [the centre](handbook:centre) the weakest part of the picture. A Kodak handbook, read here in a copy from 1922, says that the camera must be held level, so that buildings do not lean.
 
+[[house]]
+
 Here are seven photographers who left such a habit aside. Only the first of these works is free to show here. The others open on the page of a museum or of the photographer's estate.
 
 ## Keep it sharp
 
-**Julia Margaret Cameron, Britain.** Her portrait of [Sir John Herschel](https://www.clevelandart.org/art/1996.345) is from 1867. With sitters like him she wanted to record "the greatness of the inner" as well as the face. She wrote that she stopped [turning the lens](handbook:manual-focus) when the view looked beautiful to her, while other photographers insisted on a more definite focus. A photographic journal complained of "slovenliness", meaning also the stains on her prints. She called her first soft pictures "a fluke", yet the same passage describes a choice.
+**Julia Margaret Cameron, Britain.** Her portrait of [Sir John Herschel](https://www.clevelandart.org/art/1996.345) is from 1867. With sitters like him she wanted to record "the greatness of the inner" as well as the face. She wrote that she stopped [turning the lens](handbook:manual-focus) when the view looked beautiful to her, while other photographers insisted on a more definite focus.
 
 [[herschel]]
+
+A photographic journal complained of "slovenliness", meaning also the stains on her prints.
+
+[[sadness]]
+
+She called her first soft pictures "a fluke", yet the same passage describes a choice.
 
 [[soft]]
 

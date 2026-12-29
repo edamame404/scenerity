@@ -1,0 +1,21 @@
+{
+	"_source": "cb5ff5595bde",
+	"items": [
+		{
+			"q": "Czy klisza ISO 400 nadaje się na słoneczny dzień?",
+			"a": "Tak, jeśli twój aparat ma dość krótki czas albo dość mały otwór przysłony. Na słońce z wyraźnymi cieniami [karta Kodaka dla kliszy Portra 400](https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf) podaje 1/500 sekundy przy f/11. Jeśli najkrótszy czas w twoim aparacie to 1/250, dla tego samego światła przysłona wynosi f/16."
+		},
+		{
+			"q": "Czym różni się klisza ISO 200 od ISO 400?",
+			"a": "Klisza ISO 400 potrzebuje o połowę mniej światła, czyli o jeden stopień. Przy tej samej przysłonie czas może być o połowę krótszy, na przykład 1/500 sekundy tam, gdzie ISO 200 wymaga 1/250. Wyższa liczba zwykle oznacza mocniejsze ziarno. Wartości podawane przez Kodaka pokazują wyjątek: na odbitce 4 na 6 cali Gold 200 ma 44, a Portra 400 ma 37, przy czym niższa liczba oznacza mniej widoczne ziarno."
+		},
+		{
+			"q": "Co się stanie, gdy ustawię złe ISO w aparacie na kliszę?",
+			"a": "Światłomierz mierzy wtedy tak, jakby w środku była inna klisza, więc każda klatka dostaje za dużo albo za mało światła. Jeśli liczba była za wysoka, laboratorium może wywołać całą rolkę dłużej (forsowanie, push), więc powiedz, co było ustawione. Dla rolek HP5 Plus naświetlonych przez pomyłkę przy 50 do 200 Ilford podaje czasy wywoływania i przewiduje negatywy nadające się do użytku, ale gorszej jakości niż normalne."
+		},
+		{
+			"q": "Czy można zmienić ISO w połowie kliszy?",
+			"a": "Pokrętło można przestawić, ale rolkę wywołuje się w całości, więc jedna zmiana w wywoływaniu obejmuje każdą klatkę. Dlatego Ilford radzi trzymać się jednego ustawienia od pierwszej klatki do ostatniej. Pokrętło mówi tylko światłomierzowi, jaka klisza jest w środku, a czułość samej kliszy się nie zmienia. W aparacie cyfrowym możesz zmieniać [ISO](handbook:iso) przy każdym zdjęciu."
+		}
+	]
+}

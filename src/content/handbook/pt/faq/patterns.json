@@ -1,0 +1,25 @@
+{
+	"_source": "c9d0714eb1b0",
+	"items": [
+		{
+			"q": "Qual é a diferença entre padrão e textura?",
+			"a": "Um padrão é feito de coisas que dá para contar, como janelas, azulejos ou cadeiras. A textura é a aparência de uma superfície, áspera ou lisa, e os detalhes dela são pequenos demais para contar um por um. Uma fileira de troncos de árvore é um padrão, e a casca de um deles é uma textura."
+		},
+		{
+			"q": "Por que a roupa sai com listras onduladas na minha foto?",
+			"a": "A trama fina do tecido entra em conflito com a grade do sensor da câmera, e aparecem listras que não existiam na cena. Isso se chama moiré. [A Nikon sugere](https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/moire-false-color) girar um pouco a câmera, mudar a sua posição, o zoom (a distância focal) ou o foco, ou usar um orifício menor na lente (a abertura). Olhe também a foto em tamanho real, porque uma tela que a reduz pode acrescentar listras próprias."
+		},
+		{
+			"q": "Como fazer um padrão parecer infinito na foto?",
+			"a": "Deixe que ele passe das quatro bordas do quadro, e ele pode parecer continuar fora da foto. Se uma das pontas estiver visível, vê-se um grupo de coisas em um certo lugar. Um quadro cheio assim pode já não mostrar o tamanho das coisas nem onde elas estão."
+		},
+		{
+			"q": "Como mostrar em uma foto que uma parede ou uma pedra é áspera?",
+			"a": "Fotografe quando a luz vier de lado. Ela passa rente à superfície e dá a cada saliência uma pequena sombra. Em uma parede externa, isso pode acontecer quando o sol está baixo. Uma vista mais próxima revela detalhes mais finos."
+		},
+		{
+			"q": "Por que uma coisa diferente em uma fileira chama a atenção?",
+			"a": "Porque tudo em volta dela é parecido. Em [testes de busca](https://doi.org/10.1016/0010-0285%2880%2990005-5), as pessoas encontraram uma coisa que diferia em uma única característica simples, como cor ou direção, quase com a mesma rapidez entre poucas ou muitas outras. Mas elas sabiam o que deviam procurar, e não foi encontrado nenhum teste com um padrão quebrado em fotografias."
+		}
+	]
+}

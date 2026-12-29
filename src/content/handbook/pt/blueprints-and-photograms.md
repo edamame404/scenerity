@@ -6,6 +6,8 @@ A cianotipia é uma imagem azul feita com sais de ferro, luz e água (em inglês
 
 John Herschel inventou a cianotipia em 1842. Um ano depois, a botânica Anna Atkins a usou em um livro sobre as algas britânicas. A partir da década de 1880, ela serviu para copiar desenhos de engenharia, e daí vem a palavra “blueprint”. László Moholy-Nagy começou a fazer fotogramas em 1922.
 
+[[algae]]
+
 ## Como se faz uma cópia azul
 
 Estes passos são do folheto de um kit, da marca Jacquard.

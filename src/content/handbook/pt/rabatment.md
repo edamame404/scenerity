@@ -45,6 +45,8 @@ Uma explicação diz que o cérebro procura quadrados por conta própria, por se
 
 O site The Art History Project escreve que artistas usam esses quadrados pelo menos desde o início do Renascimento e dá como exemplo uma pintura de Giotto.
 
+[[giotto]]
+
 ## Para experimentar
 
 - Abra a ferramenta de corte, escolha 1:1 e empurre o quadrado até uma das pontas de uma foto. Repare no que está no lado interno dele e depois cancele o corte.

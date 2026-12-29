@@ -1,0 +1,25 @@
+{
+	"_source": "c5b26267b132",
+	"items": [
+		{
+			"q": "Dlaczego jedna rzecz ma dwa cienie?",
+			"a": "Bo docierają do niej dwa światła, a każde rzuca własny cień. Oba cienie są blade, bo każdy oświetla druga lampa, a tam, gdzie się nakładają, jest ciemniej. Gdy zgasisz jedną lampę, znika jeden cień."
+		},
+		{
+			"q": "Dlaczego plamki słońca pod drzewami są okrągłe?",
+			"a": "Każda plamka jest obrazem słońca. Mały prześwit między liśćmi działa jak otwór w [aparacie otworkowym](handbook:pinhole-camera), więc kształt samego prześwitu prawie nie ma znaczenia. Na pochyłej powierzchni plamka zmienia się w owal, a podczas częściowego zaćmienia w sierp. Większy otwór, na przykład szyba w oknie, zachowuje więcej z własnego kształtu, gdy ściana jest blisko."
+		},
+		{
+			"q": "Jak uniknąć własnego cienia na zdjęciu?",
+			"a": "Odsuń się w bok, przykucnij, stań w innym cieniu albo cofnij się i użyj dłuższego obiektywu. Twój cień najłatwiej wchodzi w kadr, gdy masz niskie słońce za plecami, a obiektyw jest szeroki. Niektórzy fotografowie zostawiają go celowo, jak Lee Friedlander w autoportretach z lat 60. XX wieku."
+		},
+		{
+			"q": "Jak nazywa się blada granica wokół cienia?",
+			"a": "Nazywa się półcieniem. Z tego miejsca widać jeszcze część lampy lub słońca, więc dociera tam trochę światła. Im dalej rzecz jest od powierzchni, tym szersza ta granica, aż ciemny środek znika. W słońcu gałązka grubości 1 centymetra już z odległości trochę ponad 1 metra zostawia tylko bladą, rozmytą plamę."
+		},
+		{
+			"q": "Kiedy długość mojego cienia jest równa mojemu wzrostowi?",
+			"a": "Gdy słońce stoi na 45 stopniach, w połowie drogi do zenitu, a ziemia jest pozioma. Krótszy cień oznacza wyższe słońce, a dłuższy niższe. Sama długość nie zdradza godziny, bo zależy też od daty i miejsca."
+		}
+	]
+}

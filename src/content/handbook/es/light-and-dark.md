@@ -60,6 +60,8 @@ Ahora pon la cosa blanca en la sombra abierta, con una octava parte de la luz. S
 
 Es fácil no darse cuenta cuando estás allí. En [una imagen muy conocida](https://www.illusionsindex.org/ir/20-checkershadow), un cuadro claro en sombra y uno oscuro en la luz tienen exactamente el mismo gris, y aun así el claro parece más claro. La vista descuenta en parte la sombra. La cámara registra la luz tal como llega, así que una escena que parecía uniforme puede quedar en la foto como manchas claras y oscuras. El paso del ojo a la cámara es un razonamiento nuestro.
 
+[[checkerboard]]
+
 ## La exposición decide qué parte conserva el detalle
 
 Cuando entre el sol y la sombra hay demasiada diferencia para una sola foto, la cantidad de luz que le das ([exposición](handbook:exposure)) decide qué sigue viéndose:
@@ -77,6 +79,8 @@ Lo que [mide la cámara](handbook:metering) desplaza esta elección, y el [histo
 Una foto oscura puede hacer pensar en la noche, en secretos o en tristeza, y una clara, en aire y calma. También puede ser al revés: la oscuridad puede resultar cálida o tranquila, y una imagen muy clara, vacía. La Tate cuenta que Roy DeCarava hacía sus copias en [los tonos más oscuros](https://www.tate.org.uk/visit/tate-modern/display/in-the-studio/poetics-of-blackness), que animan a detenerse y mirar.
 
 Los pintores tienen una palabra para un juego fuerte de luz y oscuridad: [claroscuro](https://www.tate.org.uk/art/art-terms/c/chiaroscuro), del italiano «chiaroscuro». En [Cristo ante el sumo sacerdote](https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest), de Gerrit van Honthorst, una vela ilumina dos caras y poco más.
+
+[[candle]]
 
 ## Lo que cuesta
 

@@ -80,7 +80,7 @@ Es kommt darauf an, wie viel vom Stoff beleuchtet ist. Steht die Lampe dicht dah
 - Hartes Licht kann sehr helle und sehr dunkle Stellen direkt nebeneinander entstehen lassen, und in einer davon verliert die Kamera womöglich Einzelheiten.
 - Weiches Licht gibt wenige deutliche Schatten, daher können flache Dinge noch flacher wirken. Auch die [Richtung des Lichts](handbook:light-direction) ist schwerer zu erkennen.
 - Ein Tuch vor einer Lampe oder der Sonne schluckt einen Teil des Lichts. Das aus [dieser Anleitung](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) nahm zwei Blendenstufen weg, übrig bleibt ein Viertel. Das Foto braucht dann eine längere Verschlusszeit, eine weiter geöffnete Blende oder einen höheren ISO-Wert.
-- Mit den Reglern der Bearbeitung lassen sich Schatten aufhellen oder abdunkeln. Form und Rand bleiben so, wie sie aufgenommen wurden. Wer auf einem Bild malt, kann beides verändern. Auf Abzügen von Bill Brandt [fand ein Museum](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) schwarze Farbe, die Schatten dichter machte, und auch Schatten, wo vorher keine gewesen waren.
+- Mit den Reglern der Bearbeitung lassen sich Schatten aufhellen oder abdunkeln. Form und Rand bleiben so, wie sie aufgenommen wurden. Wer auf einem Bild malt, kann beides verändern. Auf Abzügen von [Bill Brandt](https://www.moma.org/artists/740-bill-brandt) [fand ein Museum](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) schwarze Farbe, die Schatten dichter machte, und auch Schatten, wo vorher keine gewesen waren.
 
 Auf dem nächsten Foto liegen sehr helle und sehr dunkle Teile dicht beieinander.
 
@@ -99,6 +99,8 @@ Ein Schatten kann ein Foto auch ohne den Gegenstand tragen, der ihn wirft. Er ma
 [In einer anderen Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) betrachteten 67 Studierende kleine Bildflächen. War eine Seite dunkler, hielten sie eine scharfe Kante meist für die Grenze eines Gegenstands und eine unscharfe für einen Schatten.
 
 [Eine dritte Studie](https://hrcak.srce.hr/305501) verfolgte die Augenbewegungen von 31 Personen, die sich sieben Fotos ansahen. Bei einem Foto mit einer Person und dem großen Schatten eines Turms blieb der Blick öfter am Schatten hängen als an der Person. Bei den anderen Fotos fiel das Ergebnis unterschiedlich aus. An einer großen Fläche bleibt der Blick schon wegen ihrer Größe öfter hängen, und die Studie sagt nicht, dass sie das berücksichtigt hat.
+
+[[people]]
 
 ## Zum Ausprobieren
 

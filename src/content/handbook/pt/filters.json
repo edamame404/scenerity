@@ -1,7 +1,12 @@
 {
-	"_source": "dba5bdf42468",
+	"_source": "417a3cde526a",
 	"title": "Filtros na lente",
 	"summary": "Vidro na frente da lente que muda a luz antes que a câmera a registre. Um polarizador corta parte dos reflexos, e um filtro escuro permite um tempo mais longo.",
+	"figures.mudflats.items.0.label": "Filtro girado de modo que o brilho permanece",
+	"figures.mudflats.items.0.alt": "Planície de lama molhada, atravessada por um canal em curva, sob um céu cinza. As margens do canal brilham em branco, e a lama em volta parece cinza.",
+	"figures.mudflats.items.1.label": "Filtro girado de modo que o brilho diminui",
+	"figures.mudflats.items.1.alt": "A mesma vista. As margens do canal agora estão em sua maior parte marrons, com sulcos escuros e só pequenos pontos claros. A água na frente também parece marrom.",
+	"figures.mudflats.caption": "Uma mesma vista, fotografada duas vezes em poucos segundos, as duas com um polarizador que foi girado entre uma foto e outra. Na foto com menos brilho, os ajustes da câmera deixaram entrar cerca de duas vezes mais luz, então a diferença de claridade não vem só do filtro. O enquadramento também é um pouco diferente.",
 	"figures.fish.items.0.label": "Debaixo de um reflexo",
 	"figures.fish.items.0.note": "O reflexo claro cobre o peixe, e a cor dele parece pálida.",
 	"figures.fish.items.0.alt": "Um peixe laranja-claro debaixo da água, com um reflexo cinza e claro por cima. Um retângulo marca o peixe, à esquerda do meio.",

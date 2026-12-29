@@ -1,0 +1,21 @@
+{
+	"_source": "2c19498aa635",
+	"items": [
+		{
+			"q": "¿Cuántos kelvin tiene la luz del día?",
+			"a": "En una cámara de Canon, el ajuste Luz de día equivale a unos 5200 K, y el de las bombillas corrientes, a unos 3200 K. El kelvin es la unidad que indica el color de la luz, y un número más alto significa una luz más azul. La sombra está entre 7000 y 8000 K, según el fabricante."
+		},
+		{
+			"q": "¿Por qué un número de kelvin más alto da una foto más cálida?",
+			"a": "El número le dice a la cámara qué luz debe esperar, y un número alto corresponde a una luz azulada. La cámara compensa esa luz añadiendo naranja, así que la foto se vuelve más cálida. Con un número bajo espera una luz anaranjada, y la foto se vuelve más azul."
+		},
+		{
+			"q": "¿Cómo quito la dominante verde de los fluorescentes?",
+			"a": "Mueve la escala de matiz hacia el rosa, porque el número de kelvin solo va del azul al naranja. Con fluorescentes, Nikon sugiere usar el ajuste propio para ellos en lugar de un número. Con luz artificial, Canon sugiere una corrección verde o magenta donde haga falta."
+		},
+		{
+			"q": "¿Para qué sirve el horquillado del balance de blancos?",
+			"a": "Guarda la misma foto en varias versiones de color, para que puedas elegir una más tarde. Canon, Fujifilm y Panasonic hacen tres, y la Nikon Z8, hasta nueve. A cambio hay más archivos, y en Canon las ráfagas se acortan. Con un [archivo RAW](handbook:raw-and-jpeg) puedes hacer esas versiones después sin usar el horquillado."
+		}
+	]
+}

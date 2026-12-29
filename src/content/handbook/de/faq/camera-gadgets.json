@@ -1,0 +1,25 @@
+{
+	"_source": "fe1f76e8a839",
+	"items": [
+		{
+			"q": "Brauchen Kameras, die auf Bonpapier drucken, Tinte?",
+			"a": "Nein, das Papier selbst wird dort dunkel, wo es erwärmt wird. Der Drucker hat eine Reihe winziger Heizelemente, und das Papier läuft Zeile für Zeile daran vorbei. Sie brauchen die passenden wärmeempfindlichen Rollen. Ein kleiner Bondrucker druckt meist schwarze Punkte, und wo viele dicht beieinanderstehen, sieht das Auge Grau."
+		},
+		{
+			"q": "Wie verhindere ich, dass ein Foto auf Thermopapier verblasst?",
+			"a": "Sie können es verlangsamen, und ein Scan oder ein Foto des Drucks bewahrt das Bild selbst. Laut University of Illinois beginnen Thermokopien selbst bei guter Lagerung innerhalb von fünf Jahren nachzudunkeln und zu verblassen. [Ricoh, ein Hersteller solchen Papiers](https://www.rei.ricoh.com/technical-support/special-care-for-thermal-paper/), rät, es von Sonnenlicht, starken Leuchtstofflampen, Wärme und Wasser fernzuhalten. Auch von Hüllen aus PVC wird abgeraten."
+		},
+		{
+			"q": "Ist das Thermopapier in einer Kinderkamera unbedenklich?",
+			"a": "Das können wir nicht sagen, denn wir haben keinen Test des Papiers gefunden, das für Kinderkameras verkauft wird. Seit 2020 darf Thermopapier in der EU höchstens 0,02 Prozent Bisphenol A (BPA) enthalten, was einem Verbot gleichkommt. Das deutsche Bundesinstitut für Risikobewertung (BfR) schreibt, dass Ersatzstoffe wie Bisphenol S weniger untersucht sind. Beim Hersteller kann man nachfragen, welchen Stoff seine Rollen enthalten."
+		},
+		{
+			"q": "Ist es gefährlich, eine Einwegkamera zu zerlegen?",
+			"a": "Ja, der Blitz darin kann Ihnen einen schmerzhaften Schlag geben. Die University of Colorado warnt, dass sein Kondensator, das Bauteil, das Strom speichert, auf über 300 Volt geladen wird und die Ladung auch dann noch halten kann, wenn die Batterie schon heraus ist. Lassen Sie das Gehäuse zu."
+		},
+		{
+			"q": "Wie gut sind die Fotos der Kodak Charmera?",
+			"a": "Sie sind klein: 1440 mal 1080 Punkte oder 1,6 Megapixel, so [die Wikipedia](https://en.wikipedia.org/wiki/Kodak_Charmera). Der Sensor gehört zum kleinen Typ 1/4 Zoll, und das Objektiv hat eine feste Öffnung von f/2.4. Zum Vergleich: Die Fujifilm X-T3 zeichnet etwa 26 Megapixel auf. Wir haben die Kamera nicht ausprobiert."
+		}
+	]
+}

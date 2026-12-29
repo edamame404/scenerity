@@ -1,0 +1,21 @@
+{
+	"_source": "21389e57b8b5",
+	"items": [
+		{
+			"q": "Kann ich eine LR44 statt einer PX625 nehmen?",
+			"a": "Die Quellen sind sich nicht einig, und die Anzeige des Belichtungsmessers kann danebenliegen: Die LR44 liefert 1,5 Volt, und der Belichtungsmesser wurde auf 1,35 ausgelegt. Der Kameraladen Kamerastore schreibt, dass 1,5 Volt für die meisten Leute gut genug funktionieren, und nennt die LR44 für den Adapter MR-9, der die Spannung senkt. In der Anleitung der Olympus OM-1 steht, dass Ersatztypen nicht verwendet werden dürfen. Messwerte gibt es auf keiner dieser Seiten."
+		},
+		{
+			"q": "Funktioniert eine alte Filmkamera ohne Batterie?",
+			"a": "Manche schon. Bei der Olympus OM-1 versorgt die Batterie nur den Belichtungsmesser. Die Kamera fotografiert also auch ganz ohne Batterie, und Sie messen das Licht anders. In anderen Kameras kann die Batterie mehr tun, das steht in der Anleitung. Die beiden [analogen Kompaktkameras mit Automatik](handbook:automatic-film-cameras), die auf dieser Website beschrieben sind, brauchen Batterien."
+		},
+		{
+			"q": "Woran erkenne ich, ob meine Kamera für eine Quecksilberbatterie gebaut wurde?",
+			"a": "Suchen Sie den Typ in der Anleitung oder am Batteriefachdeckel. PX625, PX13 oder 1,35 Volt deuten auf eine Quecksilberbatterie hin. Die Photographic Historical Society of New England schreibt, dass die meisten Kameras jener Zeit mit Belichtungsmesser diesen Typ verwendeten. Sie nennt die Canon FTb, die Olympus OM-1, die Nikon Photomic und die Minolta SRT. Die Modelle der Pentax Spotmatic, außer der F, verwendeten demnach einen anderen Typ, die PX400."
+		},
+		{
+			"q": "Wohin mit einer alten Quecksilberbatterie aus der Kamera?",
+			"a": "Bringen Sie sie zu einer Sammelstelle für Batterien und halten Sie sie bis dahin von Kindern fern. Quecksilber ist giftig. Die US-Umweltbehörde EPA schreibt: Werden Knopfzellen mit anderem Müll verbrannt oder vergraben, kann das Quecksilber darin in die Luft oder ins Grundwasser gelangen."
+		}
+	]
+}

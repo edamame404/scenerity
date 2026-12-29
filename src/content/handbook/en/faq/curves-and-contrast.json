@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "What does an S-curve do to a photo?",
+			"a": "It gives the middle tones more contrast and takes a little from the darkest and the lightest ones. The line is steep in the middle and flat at both ends, like the letter S. In the steep part, grain and noise get stronger together with the detail."
+		},
+		{
+			"q": "What is the difference between levels and curves?",
+			"a": "Levels have three controls, for black, for white and for the middle, while a curve lets you place points anywhere on the line. With a curve you can therefore move only the tones you choose. The two overlap: moving the black and the white control of levels inwards does the same as making a straight curve steeper."
+		},
+		{
+			"q": "How do I get a faded, matte look?",
+			"a": "Raise the lower left end of the curve, and black turns into grey. The higher that end goes, the paler the darkest parts become. The rest of the line gets flatter, so the photo loses some contrast as well."
+		},
+		{
+			"q": "Why does my photo look dull and washed out?",
+			"a": "Its light and dark tones may lie close together, which is what low contrast means. A contrast slider moves them apart everywhere at once, and a curve moves only the tones you choose. People differ in how much they like: in a study from 2024 with 22 people one group preferred lower contrast, one much higher, and one stayed close to the original."
+		},
+		{
+			"q": "Why do colours get stronger when I add contrast?",
+			"a": "A curve that moves red, green and blue together usually changes the strength of the colours too. Some programs have a separate curve for lightness alone. The colours can also be made weaker again with [saturation](handbook:colour-sliders)."
+		}
+	]
+}

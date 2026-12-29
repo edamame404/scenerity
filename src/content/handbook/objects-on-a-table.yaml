@@ -19,6 +19,13 @@ figures:
     caption:
       en: A glazed cup on cloth. White reflections run along its side and cover the green there. The cloth and the pale base of the cup show no such bright spots.
       uk: Чашка, вкрита глазур’ю, на тканині. Уздовж її боку тягнуться білі відблиски й закривають там зелений колір. На тканині та світлому денці чашки таких яскравих плям немає.
+  glassware:
+    kind: photo
+    image: work:talbot-articles-of-glass
+    alt: { en: "An old brownish photo of three shelves with glassware: decanters, some with stoppers, a jug, drinking glasses and a bowl. The background is dark, and the pieces stand out by their pale rims, edges and cut lines.", uk: "Давнє коричнювате фото трьох полиць зі скляним посудом: карафи, деякі з корками, глек, келихи, склянки й миска. Тло темне, і посуд вирізняється світлими вінцями, краями та гранями." }
+    caption:
+      en: "Glassware in front of a dark background, photographed by William Henry Fox Talbot before June 1844. The rims, edges and cuts of the glass show as pale lines. Several of the larger pieces also have bright reflections in the middle."
+      uk: "Скляний посуд на темному тлі, який Вільям Генрі Фокс Телбот сфотографував до червня 1844 року. Вінця, краї та грані видно світлими лініями. На кількох більших посудинах яскраві відблиски є й посередині."
   bottles:
     kind: photo
     image: malaga/01-coffee
@@ -35,6 +42,7 @@ figures:
       uk: Плаский хліб, знятий навскоси згори. Видно верх пластів і частково їхні передні краї.
 sources:
   - { name: "Sekonic: white-line and black-line lighting for glass", url: "https://sekonic.com/classroom/whiteline-and-blackline-lighting/" }
+  - { name: "The Metropolitan Museum of Art: Talbot, Articles of Glass", url: "https://www.metmuseum.org/art/collection/search/265916" }
   - { name: "Metalsmith, 1992: interview with Sheldan Collins, former photographer at the Metropolitan Museum of Art", url: "https://ganoksin.com/article/photographing-small-art-objects" }
   - { name: "American Cinematographer: polarising filters and metal", url: "https://theasc.com/article/shot-craft-understanding-polarizing-filters/" }
   - { name: "Jacobs 2017, University of San Diego: photo angle and food (summary read)", url: "https://digital.sandiego.edu/honors_theses/42" }

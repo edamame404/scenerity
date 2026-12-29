@@ -31,9 +31,17 @@ figures:
     caption:
       en: Two water birds on two films. Both photos are shown as positives, with light and dark the right way round. The negatives themselves are not shown.
       uk: Два водоплавні птахи на двох плівках. Обидва фото показано як позитиви, зі світлим і темним на своїх місцях. Самих негативів тут немає.
+  layers:
+    kind: photo
+    image: work:bostwickenator-film-layers
+    alt: { en: "A drawing of two stacks of flat layers, with an arrow from the left one to the right one. On the left fourteen white, grey and black layers lie on a thick grey base. Numbers mark four groups from top to bottom, 1 beside two layers, 2 beside three, 3 beside one and 4 beside three. On the right the same groups are yellow, magenta, light magenta and cyan.", uk: "Рисунок двох стосів пласких шарів, від лівого до правого веде стрілка. Ліворуч чотирнадцять білих, сірих і чорних шарів лежать на товстій сірій основі. Числа позначають чотири групи згори вниз, 1 біля двох шарів, 2 біля трьох, 3 біля одного, 4 біля трьох. Праворуч ті самі групи жовта, пурпурова, світло-пурпурова й блакитна." }
+    caption:
+      en: The 14 layers of another colour negative film, Fujicolor Superia, drawn on their thick plastic base, before development on the left and after it on the right. Group 1 reacts to blue light, group 2 to green and group 4 to red, and after development they hold yellow, magenta and cyan dye, in that order. Number 3 is an extra layer for blue-green light, and the thicknesses are not to scale.
+      uk: 14 шарів іншої кольорової негативної плівки, Fujicolor Superia, намальовані на товстій пластиковій основі, до проявлення ліворуч і після нього праворуч. Група 1 реагує на синє світло, група 2 на зелене, група 4 на червоне, а після проявлення в них, у тому самому порядку, жовтий, пурпуровий і блакитний барвники. Під номером 3 додатковий шар для синьо-зеленого світла, а товщину шарів показано не в масштабі.
 sources:
   - { name: "Eastman Kodak: The Essential Reference Guide for Filmmakers", url: "https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf" }
   - { name: "Tadaaki Tani, Physics of the photographic latent image, Physics Today, 1989", url: "https://aip.brightspotcdn.com/PTO.v42.i9.36_1.online.pdf" }
+  - { name: "Bostwickenator, 2015: the layers of Fujicolor Superia, drawing, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Fujicolor_superia_film_structure.svg" }
   - { name: "Brian Pritchard: masking in colour negatives", url: "https://brianpritchard.com/wp/?p=6105" }
   - { name: "Kodak Professional Portra 400, technical data, 2025", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf" }
   - { name: "Kodak Professional Ektachrome E100, technical data, 2018", url: "https://cdn.shopify.com/s/files/1/0339/5113/files/e4000_ektachrome_100.pdf" }

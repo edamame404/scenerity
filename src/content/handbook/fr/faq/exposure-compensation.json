@@ -1,0 +1,25 @@
+{
+	"_source": "d12bb5874f57",
+	"items": [
+		{
+			"q": "Quelle correction d’exposition faut-il pour la neige ?",
+			"a": "Aucun nombre ne convient à lui seul, car les appareils qui tiennent compte de toute la scène font d’eux-mêmes une partie de la correction. La neige demande une correction positive : une cellule simple s’attend à un ton moyen et rend donc trop sombre une scène surtout blanche. Vous pouvez prendre la même vue à 0, +1 et +2, puis comparer les photos pour voir laquelle ressemble à la neige devant vous. Une correction positive trop forte rend les zones claires d’un blanc pur, et assombrir la photo ensuite ne fait pas revenir leurs détails."
+		},
+		{
+			"q": "La correction d’exposition fonctionne-t-elle en mode manuel ?",
+			"a": "En mode manuel avec une sensibilité ISO fixe, elle ne change rien : vous avez déjà réglé vous-même le temps et l’ouverture, et l’appareil n’a donc plus rien à modifier. Avec la sensibilité ISO automatique, elle peut fonctionner, car l’ISO est encore libre de changer. Le manuel du Canon EOS R6 Mark II le décrit ainsi."
+		},
+		{
+			"q": "Corriger l’exposition, est-ce la même chose que changer les ISO ?",
+			"a": "Non, la correction est une consigne pour rendre la photo plus claire ou plus sombre, et c’est un autre réglage qui l’exécute. Ce peut être le temps de pose, l’ouverture de l’objectif ou la sensibilité ISO, selon le mode et l’appareil. En priorité à l’ouverture avec une sensibilité ISO fixe, par exemple, +1 rend le temps deux fois plus long."
+		},
+		{
+			"q": "La correction d’exposition revient-elle toute seule à zéro ?",
+			"a": "Sur beaucoup d’appareils, elle reste en place jusqu’à ce que vous la remettiez à zéro. Le Canon EOS R6 Mark II garde la valeur même après avoir été éteint : la correction positive d’hier peut donc rendre trop claires les photos d’aujourd’hui. Sur un iPhone, le niveau choisi avec le curseur d’exposition vaut jusqu’à la prochaine ouverture de l’app Caméra, sauf si vous activez « Ajustement de l’exposition » dans « Conserver les réglages »."
+		},
+		{
+			"q": "Comment rendre une photo plus claire sur iPhone avant de la prendre ?",
+			"a": "Touchez l’écran là où vous voulez faire la mise au point, puis faites glisser le doigt vers le haut ou vers le bas à côté du cadre de mise au point, là où se trouve le petit soleil, jusqu’à ce que l’image soit aussi claire que vous le voulez. Sur les modèles d’iPhone 18 Pro et sur l’iPhone Duo, la luminosité a sa propre commande, Exposition, séparée de la mise au point. Pour conserver ce réglage sur les photos suivantes, gardez le doigt appuyé à cet endroit jusqu’à ce que « VERROUILLAGE AE/AF » apparaisse. Touchez de nouveau l’écran pour déverrouiller."
+		}
+	]
+}

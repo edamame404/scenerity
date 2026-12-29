@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "When does manual focus help?",
+			"a": "Manual focus helps when the camera has trouble choosing: in the dark, through a fence or a window, or very close up. It also keeps one distance over many photos, even when someone walks through the frame. It takes time, so a moving subject may be gone before you are ready."
+		},
+		{
+			"q": "How accurate is focus peaking?",
+			"a": "Focus peaking can also mark edges that are a little out of focus. One photographer tested a Nikon D850 with an 85 mm lens at f/1.4: the outlines covered a depth of about 21 millimetres at the lowest level and 39 at the highest, and he counted only about 15 as sharp. OM System notes that its outlines do not guarantee exact focus."
+		},
+		{
+			"q": "Do the coloured focus outlines show up in the photo?",
+			"a": "No, the coloured outlines are not saved in the photo. They only help you while you focus and mark edges that look sharp to the camera. They react to contrast, so a smooth cheek may stay plain while a printed poster lights up."
+		},
+		{
+			"q": "What does infinity mean on a lens?",
+			"a": "Infinity stands for things so far away that the distance no longer matters for the focus. You reach it by turning the focus ring towards the far side. One use is the Milky Way: the guide quoted in [long exposure](handbook:long-exposure) sets a wide lens to infinity by hand."
+		}
+	]
+}

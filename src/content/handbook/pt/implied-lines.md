@@ -30,6 +30,8 @@ Um rosto, um braço que aponta ou uma ferramenta na mão dá uma direção. A li
 
 **Onde a linha termina.** Se aquilo que a pessoa olha está na foto, os dois ficam ligados. Se está fora, a foto deixa uma pergunta em aberto.
 
+[[cards]]
+
 **Quanto espaço há à frente.** Esse tema tem um artigo próprio, [espaço à frente](handbook:room-ahead).
 
 **De onde você fotografa.** Um passo para o lado pode espaçar uma fila ou juntá-la até que uma coisa cubra a outra.

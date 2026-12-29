@@ -1,0 +1,21 @@
+{
+	"_source": "824b6c5136ce",
+	"items": [
+		{
+			"q": "Brauche ich für analoge Fotos einen Belichtungsmesser?",
+			"a": "Nein, bei Tageslicht kann die Lichttabelle aus dem Datenblatt des Films ihn ersetzen. Sie richtet sich nach den Schatten: Für Sonne mit deutlichen Schatten nennt Kodak beim Portra 400 1/500 Sekunde bei f/11. Für Innenräume, Abende und Bühnenlicht hat die Tabelle keine Zeilen. Dort gibt Ihnen ein Belichtungsmesser oder eine Digitalkamera mit demselben ISO-Wert einen Ausgangspunkt."
+		},
+		{
+			"q": "Kann ich eine Digitalkamera als Belichtungsmesser für Film benutzen?",
+			"a": "Ja, als Ausgangspunkt. Stellen Sie an der Digitalkamera den ISO-Wert Ihres Films ein, fotografieren Sie die Szene und übertragen Sie Zeit und Öffnung auf die Filmkamera. Der digitale Bildschirm zeigt, wie ein Sensor mit den hellen Teilen umgeht, und Film geht anders mit ihnen um. Um zu sehen, wie weit beide übereinstimmen, nehmen Sie eine Ansicht wie gemessen auf, eine Stufe weniger und eine Stufe mehr, und vergleichen den entwickelten Film."
+		},
+		{
+			"q": "Was passiert, wenn Film zu viel oder zu wenig Licht bekommt?",
+			"a": "Auf Negativfilm kostet zu wenig Licht Einzelheiten in den Schatten. Zusätzliches Licht schadet weniger: Für den Gold 200 nennt Kodak einen Bereich von zwei Blendenstufen zu wenig bis drei Blendenstufen zu viel. Ein Dia wird bei zu viel Licht dünn und blass, und Kodaks Datenblatt für den Diafilm Ektachrome E100 nennt keinen solchen Bereich."
+		},
+		{
+			"q": "Kann ich dem Belichtungsmesser einer alten Kamera trauen?",
+			"a": "Sie können ihn mit einer Digitalkamera überprüfen: Richten Sie beide mit gleichem ISO-Wert und gleicher Öffnung auf dieselbe gleichmäßig beleuchtete Wand und vergleichen Sie die Zeiten. Die [Batterie](handbook:old-camera-batteries) spielt eine Rolle, denn ein anderer Typ kann die Anzeige verschieben. Ein alter Belichtungsmesser hat auch eine untere Grenze. In tiefer Dämmerung bewegt sich die Nadel der Olympus OM-1 vielleicht noch, obwohl er nicht mehr funktioniert."
+		}
+	]
+}

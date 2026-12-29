@@ -16,6 +16,8 @@ Hält man die Kamera hochkant, werden die Zahlen oft umgekehrt geschrieben, zum 
 
 **Wie steil die Diagonale ist.** Die Linie von Ecke zu Ecke steigt im Quadrat mit 45 Grad an, bei 4:3 mit etwa 37 Grad, bei 3:2 mit 34 und bei 16:9 mit 29. Eine schräge Linie in der Szene kann in einem Format entlang der Diagonale laufen und in einem anderen quer zu ihr.
 
+[[silent-film]]
+
 ## Quer oder hochkant
 
 Auch wer die Kamera dreht, ändert das Format. Das kostet keine Pixel, weil in beiden Lagen der ganze Sensor genutzt wird. Schneidet man dagegen ein Hochformat 4:5 aus einem Querformat 3:2, bleibt nur etwa die Hälfte des Bildes übrig.

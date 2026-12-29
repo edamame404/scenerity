@@ -1,0 +1,25 @@
+{
+	"_source": "b51fc174f522",
+	"items": [
+		{
+			"q": "Warum bedeutet eine kleine Blendenzahl eine große Öffnung?",
+			"a": "Weil die Zahl sagt, wie oft die Breite des Lochs in die Brennweite passt, die Millimeterzahl des Objektivs. Ein großes Loch passt nur wenige Male hinein, ein kleines viele Male. Bei einem 50-mm-Objektiv ist f/2 ein 25 Millimeter breites Loch und f/16 eines von etwa 3 Millimetern."
+		},
+		{
+			"q": "Wie viel mehr Licht lässt f/2.8 herein als f/4?",
+			"a": "Doppelt so viel. Die üblichen ganzen Stufen sind 1.4, 2, 2.8, 4, 5.6, 8, 11, 16 und 22, und jede lässt halb so viel Licht herein wie die vorige. Von f/4 auf f/8 sind es zwei Stufen, das Licht sinkt also auf ein Viertel."
+		},
+		{
+			"q": "Wie bekomme ich Strahlen um eine Straßenlaterne?",
+			"a": "Nehmen Sie eine kleine Öffnung, zum Beispiel f/16, und stellen Sie auf die Laterne scharf. Jede gerade Kante der Öffnung erzeugt zwei dünne Strahlen. Ein Objektiv mit sechs Lamellen ergibt sechs Strahlen, weil je zwei aufeinanderfallen, eines mit sieben ergibt vierzehn. Nachts braucht eine kleine Öffnung eine lange Zeit, die Kamera muss also ruhig stehen."
+		},
+		{
+			"q": "Kann ich die Blende am Handy verstellen?",
+			"a": "Bei manchen Handys nicht, denn ihr Objektiv hat eine einzige feste Öffnung. Die Unschärfe, die ein Handy im Porträtmodus hinzufügt, erzeugt Software, und sie hat nichts mit der Öffnung zu tun ([was ein Handy von selbst macht](handbook:what-a-phone-does)). Um das Foto heller oder dunkler zu machen, ändert ein solches Handy die Zeit und den ISO-Wert."
+		},
+		{
+			"q": "Warum ist mein Foto bei f/22 weniger scharf?",
+			"a": "Am Rand eines sehr kleinen Lochs breitet sich das Licht aus und macht feine Einzelheiten auf dem ganzen Foto weicher. Das nennt man Beugung, und auf einem kleinen Sensor zeigt sie sich früher. Zugleich liegt mehr von der Szene im scharfen Bereich. Schärfen in der Bearbeitung kann ein wenig davon ausgleichen."
+		}
+	]
+}

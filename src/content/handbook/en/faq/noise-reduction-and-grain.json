@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "What is the difference between luminance noise and colour noise?",
+			"a": "Luminance noise is made of lighter and darker specks and looks a little like film grain. Colour noise shows as green, purple or red blotches, which are easiest to see in dark smooth parts. Programs often have a slider for each. Smoothing the colour noise can also wash out small coloured things."
+		},
+		{
+			"q": "Why do people add grain to photos?",
+			"a": "Grain can hide steps in a smooth sky (banding), and it can make a smoothed part look closer to the rest of the photo. It also covers fine detail, and the file takes more space. In a study from 2024 people compared photos with different amounts of specks and preferred the lower amount every time. Only the summary was read, and it does not give the number of people."
+		},
+		{
+			"q": "Does noise reduction make a photo less sharp?",
+			"a": "It can, because the program has to guess which small spots are noise, and fine texture may go with them. Feathers, grass and hair look much like noise to it, and skin can start to look like wax. In a saved copy the smoothed texture does not come back. A weaker setting keeps the texture, together with more of the specks."
+		},
+		{
+			"q": "Can AI noise reduction add things that were not there?",
+			"a": "It can. Researchers who study such programs write that a network trained on many pictures can lean too much on them and add detail that was never in the scene. Only the summary of their paper was read here. The World Press Photo contest may accept noise reduction as long as it adds no new information and removes none that was captured."
+		}
+	]
+}

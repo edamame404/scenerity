@@ -1,0 +1,21 @@
+{
+	"_source": "a9fd5c8b2eb0",
+	"items": [
+		{
+			"q": "Est-ce que je peux couper des choses au bord de la photo ?",
+			"a": "Oui, une chose nettement coupée continue hors de la photo. Elle paraît plus grande que le cadre, et une partie en est laissée à l’imagination. Certains guides mettent en garde contre une chose qui touche tout juste le bord, ou contre une fine bande entrée dans l’image sans qu’on la remarque. On n’a trouvé aucune étude qui teste cela sur des photographies."
+		},
+		{
+			"q": "Pourquoi est-ce bizarre quand quelque chose touche le bord de la photo ?",
+			"a": "Deux lignes se rejoignent alors en un point, et il devient plus difficile de voir si la chose finit là ou si elle continue. [Un guide](https://turnerphotographics.com/2015/02/27/digital-photo-tip-clean-up-the-frame/) dit qu’un tel contact crée une tension et attire l’œil. [Un autre guide](https://digital-photography-school.com/pushing-composition-edge/) place volontairement des sujets près du bord, pour ajouter de la tension."
+		},
+		{
+			"q": "Comment repérer ce qui se trouve au bord de l’image avant de prendre la photo ?",
+			"a": "Laissez votre œil faire une fois le tour du cadre, le long des quatre côtés, avant d’appuyer sur le déclencheur. Cherchez les fines bandes, comme la moitié d’une lampe ou le bout d’une branche, et les taches claires. Cela prend un moment, et un sujet en mouvement peut avoir disparu entre-temps."
+		},
+		{
+			"q": "Combien d’espace faut-il laisser autour du sujet ?",
+			"a": "On n’a trouvé aucune valeur fixe, et les guides n’enseignent pas tous la même chose. Un peu d’espace en plus laisse le choix ouvert, et le couper plus tard coûte des pixels. Redresser une photo après coup coupe aussi les bords, et une chose qui n’avait qu’un peu d’espace peut finir par toucher le bord."
+		}
+	]
+}

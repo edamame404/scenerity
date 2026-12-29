@@ -1,5 +1,5 @@
 {
-	"_source": "d2a123e2db0a",
+	"_source": "95a71c62b9e5",
 	"title": "Drehen und gerade richten",
 	"summary": "Durch Drehen wird eine Linie im Foto waagerecht oder noch schräger. Die Ecken werden abgeschnitten, und je größer der Winkel, desto mehr geht verloren.",
 	"figures.lake.before.label": "Wie veröffentlicht",
@@ -14,5 +14,11 @@
 	"figures.corners.items.1.alt": "Dieselben Säulen, um 8 Grad im Uhrzeigersinn gedreht und vergrößert. Die rechte Säule steht fast senkrecht, die linke neigt sich nach rechts, und vom Vogel ist am unteren Rand nur noch die Spitze zu sehen.",
 	"figures.corners.edit": "um 8 Grad im Uhrzeigersinn gedreht und auf dasselbe Format zugeschnitten.",
 	"figures.corners.caption": "Alles außerhalb des eingezeichneten Rahmens geht verloren, und etwa 69 Prozent des Bildes bleiben. Der fliegende Vogel liegt auf der unteren Kante dieses Rahmens, deshalb wird er bei der Drehung angeschnitten.",
-	"figures.letters.caption": "Dieses Foto ist ungespiegelt zu sehen. Beim Spiegeln würden die Möwe und die Lampe auf die rechte Seite rücken, und das Wort wäre spiegelverkehrt."
+	"figures.letters.caption": "Dieses Foto ist ungespiegelt zu sehen. Beim Spiegeln würden die Möwe und die Lampe auf die rechte Seite rücken, und das Wort wäre spiegelverkehrt.",
+	"figures.siblings.items.0.label": "Wie im Museum",
+	"figures.siblings.items.0.alt": "Ein altes Porträt in einem ovalen goldenen Rahmen. Links sitzt ein Mädchen. Rechts steht ein Junge, eine Hand liegt auf ihrer Schulter, mit der anderen hält er ihre Hand. Sein Kopf ist höher als ihrer.",
+	"figures.siblings.items.1.label": "Gespiegelt",
+	"figures.siblings.items.1.alt": "Dasselbe Porträt, gespiegelt. Das Mädchen sitzt jetzt rechts, und der stehende Junge ist links.",
+	"figures.siblings.edit": "im zweiten Bild sind links und rechts vertauscht.",
+	"figures.siblings.caption": "Dieses französische Porträt kam in der Studie nicht vor und steht hier als Beispiel. Bei Bildern mit zwei Personen bestimmte die Studie die Richtung von derjenigen aus, die im Bild höher reicht. Wie im Museum verläuft das Porträt von rechts nach links, gespiegelt von links nach rechts."
 }

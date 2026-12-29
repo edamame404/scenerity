@@ -38,6 +38,8 @@ On a trouvé un seul test sur des photos, [une enquête en ligne de 2021](https:
 
 On dit souvent que cette spirale se trouve dans les coquilles de nautile et dans les galaxies. Les coquilles grandissent bien selon une spirale de la même famille, mais la plupart à un rythme nettement différent. Les bras des galaxies ne la suivent pas exactement non plus.
 
+[[nautilus]]
+
 ## À essayer
 
 - Prenez une photo que vous avez déjà, ouvrez l’outil de recadrage et cherchez la grille en spirale. Faites-la passer par ses quatre positions avant de déplacer le cadre.

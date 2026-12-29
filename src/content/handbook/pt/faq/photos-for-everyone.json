@@ -1,0 +1,25 @@
+{
+	"_source": "8338ae5075f2",
+	"items": [
+		{
+			"q": "Qual é o tamanho ideal de um texto alternativo?",
+			"a": "O W3C, grupo por trás de muitos padrões da web, fala em [uma expressão ou frase curta](https://www.w3.org/WAI/tutorials/images/informative/). Ela diz o que a imagem significa na página em que está, então a mesma foto pode precisar de outras palavras em outro lugar. Em um estudo com 28 pessoas cegas ou com baixa visão, algumas desejavam mais detalhes, e outras, menos. O texto que está ao lado da foto não precisa ser repetido."
+		},
+		{
+			"q": "Que cores os daltônicos confundem?",
+			"a": "Na maioria das vezes, o vermelho e o verde, diz o [MedlinePlus](https://medlineplus.gov/genetics/condition/color-vision-deficiency/), um site de saúde da National Library of Medicine, dos Estados Unidos. Em uma forma mais rara, é difícil distinguir o azul do verde, e o azul-escuro parece quase preto. Não ver nenhuma cor é raro. Duas cores igualmente claras são o caso mais difícil em uma foto, porque então não resta nenhuma outra diferença."
+		},
+		{
+			"q": "Como deixar a tela do iPhone em preto e branco?",
+			"a": "Abra Ajustes, depois Acessibilidade, depois Tela e Tamanho do Texto, e ative Filtros de Cor com a opção de cinza. As fotos em si continuam como estão, e só a tela muda. É um jeito rápido de ver se o assunto de uma foto se perde sem a cor. A Apple descreve os passos [na página dela](https://support.apple.com/guide/iphone/customize-the-display-iph3e2e1fb0/ios)."
+		},
+		{
+			"q": "Fotos coloridas ajudam quem é daltônico?",
+			"a": "A cor ajudou essas pessoas em um [teste de 2014](https://ideas.repec.org/a/plo/pone00/0098757.html). Os participantes olharam para 36 cenas durante um segundo cada e depois tiveram de reconhecê-las, e as cenas em cores foram reconhecidas com mais precisão do que as em preto e branco. As pessoas com deficiência na visão de cores ganharam com a cor mais ou menos tanto quanto as outras. Só o resumo foi lido, e ele não diz quantas pessoas participaram."
+		},
+		{
+			"q": "Toda imagem de uma página precisa de descrição?",
+			"a": "Não, uma imagem que é pura decoração pode ficar sem. O W3C sugere dar a ela uma descrição vazia, para que o programa que lê a página em voz alta a pule. Uma foto que conta algo precisa da sua frase. A mesma foto pode ser decoração em uma página e informação em outra, então pergunte o que ela faz ali."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "814bf4bcc901",
+	"items": [
+		{
+			"q": "Perché una parte della foto è arancione e un’altra blu?",
+			"a": "Nella foto si incontrano due tipi di luce, per esempio una lampada arancione e la luce bluastra di una finestra. Il bilanciamento del bianco ha una sola impostazione per tutta l’inquadratura, quindi almeno una delle luci conserva la sua dominante. I tuoi occhi si adattano, perciò un foglio bianco ti sembra bianco in entrambi i punti."
+		},
+		{
+			"q": "Come adatto il flash al colore delle lampade di una stanza?",
+			"a": "Metti un foglio arancione (gelatina) davanti al flash, e il suo colore si avvicina a quello della lampada. Sulle Nikon l’impostazione per il flash vale circa 5400 kelvin e quella per le lampade a incandescenza circa 3000. Il kelvin è il numero del colore della luce, e uno più basso è più arancione. Con il foglio resta meno luce per la foto."
+		},
+		{
+			"q": "Regolo il bilanciamento del bianco sulla lampada o sulla finestra?",
+			"a": "Dipende da quale luce vuoi che sembri neutra. Se lo regoli sulla lampada, le cose vicino alla finestra diventano blu; se lo regoli sulla finestra, la lampada splende gialla o arancione. In uno studio del 2016 con 39 persone, quasi l’80 per cento delle scelte è andato alla versione regolata per la luce esterna, con la stanza dai colori caldi."
+		},
+		{
+			"q": "Si possono correggere due colori di luce nella stessa foto?",
+			"a": "Sì, alcuni programmi di fotoritocco ti permettono di regolare il bilanciamento del bianco di una sola [zona selezionata](handbook:local-edits), e darktable è uno di questi. Ci vuole tempo. Dove le due luci si fondono su una stessa parete o su un volto, il bordo della zona selezionata può vedersi."
+		},
+		{
+			"q": "Perché sotto i lampioni gialli i colori spariscono?",
+			"a": "I vecchi lampioni al sodio a bassa pressione danno quasi un solo colore, un giallo-arancione. Un cappotto blu e uno verde si distinguono allora soprattutto per la chiarezza. Il bilanciamento del bianco non può riportare indietro questi colori, perché la luce non li conteneva."
+		}
+	]
+}

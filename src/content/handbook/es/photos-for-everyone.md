@@ -22,7 +22,7 @@ Una mancha pequeña de color vivo ([acento de color](handbook:colour-accents)) f
 
 Para los sitios web, las pautas del W3C tienen una regla que importa en mapas y gráficos: el color no debe ser lo único visible que transmite la información. Un pie de foto como «la casa roja» es más fácil de seguir así: «la casa roja de la izquierda».
 
-Un iPhone puede mostrar toda la pantalla en gris (Ajustes, Accesibilidad, Pantalla y tamaño de texto, Filtros de color). Aplicaciones como Sim Daltonism, que es gratuita, imitan varios tipos de daltonismo. Quien la creó llama al resultado una aproximación.
+Un iPhone puede mostrar toda la pantalla en gris (Ajustes, Accesibilidad, Pantalla y tamaño del texto, Filtros de color). Aplicaciones como Sim Daltonism, que es gratuita, imitan varios tipos de daltonismo. Quien la creó llama al resultado una aproximación.
 
 ## Escribe una frase útil
 

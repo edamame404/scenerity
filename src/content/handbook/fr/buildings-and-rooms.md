@@ -61,6 +61,8 @@ Ouvrez le texte officiel avant de vendre ou de publier ; les liens sont dans le
 
 Dans [une étude de 2024](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1473520/full), 35 étudiants, surtout en design, ont noté des images de pièces créées par ordinateur, sur un écran et dans un casque. Les pièces aux fenêtres plus grandes leur paraissaient plus spacieuses. La forme du plafond n’a pas fait de différence nette.
 
+[[rooms]]
+
 ## À essayer
 
 - Photographiez une même façade de face, puis depuis son angle.

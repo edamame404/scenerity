@@ -50,6 +50,8 @@ If the paper negative is too light, give more time. If it is too dark, give less
 - In a round tin the paper is curved, so straight lines come out curved.
 - The paper has to be [developed in chemicals](handbook:developing-film). It shows light and dark reversed, which a computer can undo after scanning.
 
+[[onions]]
+
 **The sun.** Do not look at the sun through the hole or through any camera. NASA warns that seeing it through a lens without a solar filter injures the eye at once. A can that records the sun's path is described in [months in one picture](handbook:months-in-one-picture).
 
 ## What is known about it

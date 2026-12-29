@@ -1,5 +1,5 @@
 {
-	"_source": "a821249bd07d",
+	"_source": "febf8f8becb4",
 	"title": "Krzywe",
 	"summary": "Krzywa może wyginać się w jedną stronę, raz zmienić kierunek jak litera S albo biec dalej jako fala. W wielu badaniach krzywe kształty podobały się ludziom bardziej niż ostre, choć nie przy każdym rodzaju rzeczy.",
 	"figures.shore.caption": "Krawędź wody wygina się w jedną stronę, jak litera C odbita w lustrze. Bliższa część jest długa i łagodnie nachylona. Sam zakręt jest krótki i leży po prawej.",
@@ -12,5 +12,13 @@
 	"figures.mosaic.items.1.alt": "To samo zdjęcie bez górnych 30%, bez najniższego paska i bez lewej strony, gdzie stało dwoje zwiedzających. Linia wzdłuż krawędzi rzeźby wybrzusza się teraz tylko w prawo.",
 	"figures.mosaic.items.1.note": "Został jeden łuk. Przycięty kadr zachowuje 36% opublikowanego zdjęcia.",
 	"figures.mosaic.edit": "jedno przycięcie, ten sam format.",
-	"figures.mosaic.caption": "Lewa krawędź wysokiej rzeźby. Gdy w kadrze jest cała jej wysokość, krawędź raz zmienia kierunek, w przyciętej wersji nie zmienia go wcale."
+	"figures.mosaic.caption": "Lewa krawędź wysokiej rzeźby. Gdy w kadrze jest cała jej wysokość, krawędź raz zmienia kierunek, w przyciętej wersji nie zmienia go wcale.",
+	"figures.seven-lines.items.0.label": "Cała rycina",
+	"figures.seven-lines.items.0.alt": "Stara rycina. Pośrodku jest podwórze pełne posągów. Wokół niego biegnie obramowanie z małych pól, w których są świeczniki, kwiaty, nogi krzeseł, gorsety i głowy. Jedno pole w górnym rzędzie, na lewo od środka, zaznaczono ramką.",
+	"figures.seven-lines.items.0.note": "Nogi krzeseł u góry i gorsety u dołu też są ponumerowane od 1 do 7.",
+	"figures.seven-lines.items.1.label": "Zaznaczone pole",
+	"figures.seven-lines.items.1.alt": "Siedem pionowych falistych linii obok siebie, ponumerowanych od 1 do 7. Każda wybrzusza się u góry w lewo, a niżej w prawo. Linia 1 jest prawie prosta, a linia 7 wygląda jak szeroka litera S.",
+	"figures.seven-lines.items.1.note": "Wygięcie rośnie od linii 1 do linii 7. Linią piękna Hogarth nazwał linię 4.",
+	"figures.seven-lines.edit": "zaznaczone pole wycięto z ryciny i powiększono.",
+	"figures.seven-lines.caption": "Pierwsza rycina z książki Hogartha z 1753 roku. Siedem linii mieści się w jednym małym polu u góry."
 }

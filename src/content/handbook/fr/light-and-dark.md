@@ -58,7 +58,9 @@ Placez maintenant l’objet blanc à l’ombre à ciel ouvert, avec un huitième
 
 [[canal]]
 
-Sur place, cela passe facilement inaperçu. Dans [une image bien connue](https://www.illusionsindex.org/ir/20-checkershadow), une case claire dans une ombre et une case sombre dans la lumière ont exactement le même gris, et la claire paraît quand même plus claire. Vos yeux compensent en partie l’ombre. Un appareil photo enregistre la lumière telle qu’elle arrive, et une scène qui semblait régulière peut donc donner une photo faite de taches claires et de taches sombres. Ce passage de l'œil à l’appareil est notre propre raisonnement.
+Sur place, cela passe facilement inaperçu. Dans [une image bien connue](https://www.illusionsindex.org/ir/20-checkershadow), une case claire dans une ombre et une case sombre dans la lumière ont exactement le même gris, et la claire paraît quand même plus claire. Vos yeux compensent en partie l’ombre. Un appareil photo enregistre la lumière telle qu’elle arrive, et une scène qui semblait régulière peut donc donner une photo faite de taches claires et de taches sombres. Ce passage de l’œil à l’appareil est notre propre raisonnement.
+
+[[checkerboard]]
 
 ## L’exposition décide quelle partie garde ses détails
 
@@ -78,6 +80,8 @@ Une photo sombre peut évoquer la nuit, le secret ou la tristesse, une photo cla
 
 Les peintres ont un mot pour un jeu marqué de lumière et d’ombre : le clair-obscur, en italien [chiaroscuro](https://www.tate.org.uk/art/art-terms/c/chiaroscuro). Dans [Le Christ devant le grand prêtre](https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest) de Gerrit van Honthorst, une seule bougie éclaire deux visages et presque rien d’autre.
 
+[[candle]]
+
 ## Ce que cela coûte
 
 - Les zones poussées jusqu’au noir pur ou au blanc pur perdent leurs détails. Dans un fichier image terminé, on ne peut pas les récupérer.
@@ -88,7 +92,7 @@ Les peintres ont un mot pour un jeu marqué de lumière et d’ombre : le clair
 
 **L’ambiance.** Dans [une série d’études de 2013](https://doi.org/10.1080/02699931.2013.781501), les versions plus claires d’images neutres ont été jugées plus positives que les versions plus sombres de la même image. [Un mémoire de 2015](https://engagedscholarship.csuohio.edu/etdarchive/379/) a montré un film sous trois éclairages à 162 personnes, 54 par éclairage. La version sombre a suscité plus de mystère et de malaise et, à la surprise de l’auteur, aussi des émotions joyeuses plus fortes. Seuls les résumés des deux ont été lus. On n’a trouvé aucun test qui compare des photographies entières, claires et sombres, pour des ambiances comme le calme ou la mélancolie.
 
-**L’attention.** Un fort contraste attire l'œil, mais sur certaines photos, les gens regardaient [des visages, des personnes et des textes](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html) là où un programme fondé sur le contraste prévoyait qu’ils regarderaient ailleurs. Quand la moitié d’un visage était dans l’ombre, les participants d’[une autre étude](https://doi.org/10.1016/j.visres.2015.05.019) regardaient davantage la partie mieux éclairée (résumé lu).
+**L’attention.** Un fort contraste attire l’œil, mais sur certaines photos, les gens regardaient [des visages, des personnes et des textes](https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html) là où un programme fondé sur le contraste prévoyait qu’ils regarderaient ailleurs. Quand la moitié d’un visage était dans l’ombre, les participants d’[une autre étude](https://doi.org/10.1016/j.visres.2015.05.019) regardaient davantage la partie mieux éclairée (résumé lu).
 
 **L’ombre.** Dans [une expérience avec 10 personnes](https://pmc.ncbi.nlm.nih.gov/articles/PMC2772872/), dont deux de ses auteurs, la même image a été présentée une fois comme une ombre et une fois comme de la peinture sombre. Des taches paraissaient plus claires dans l’ombre. Avec la peinture, l’effet était faible ou absent.
 

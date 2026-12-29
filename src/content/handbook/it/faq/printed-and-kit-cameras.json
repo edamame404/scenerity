@@ -1,0 +1,25 @@
+{
+	"_source": "6c43f31530af",
+	"items": [
+		{
+			"q": "Una fotocamera stampata in 3D fa foto vere?",
+			"a": "Sì, su pellicola. La stampante fa la scatola buia e alcune parti mobili, mentre l’obiettivo, le viti e le molle di solito si comprano. Un autore della rivista di Raspberry Pi ha stampato una fotocamera così e ci ha fotografato su fogli di 4 per 5 pollici. La sua plastica bianca lasciava passare un po’ di luce, quindi l’ha dipinta di nero dentro e fuori."
+		},
+		{
+			"q": "Che obiettivo si usa in una fotocamera stampata in 3D?",
+			"a": "Dipende dal progetto. La Pioneer ha un solo obiettivo semplice da 60 mm di un fornitore di ottica, e la MRF2 è fatta per obiettivi Mamiya Press. La scatola deve essere adatta all’obiettivo: ogni obiettivo ha bisogno di una distanza precisa dalla pellicola, altrimenti le cose lontane non vengono nitide. Prima di stampare, cerca nella lista delle parti per quale obiettivo è stata disegnata la fotocamera."
+		},
+		{
+			"q": "Come si misura la luce con una fotocamera fatta in casa?",
+			"a": "Per esempio con un’app esposimetro sul telefono. Un autore della [rivista di Raspberry Pi](https://magazine.raspberrypi.com/articles/print-yourself-a-large-format-camera) imposta nell’app la sensibilità della pellicola, punta il telefono sulla scena e riporta il tempo e l’apertura sulla fotocamera. Altri modi, come la tabella della luce del produttore della pellicola, sono in [misurare la luce senza anteprima](handbook:light-without-preview)."
+		},
+		{
+			"q": "Posso vendere una fotocamera stampata da file gratuiti?",
+			"a": "Solo se lo permette la licenza dei file. Il 28 dicembre 2026 la GPL 3.0 della MRF2 lo permetteva, alle sue condizioni. La licenza della Pioneer vieta l’uso commerciale, e Goodman permette l’uso solo per scopi propri. Questa non è una consulenza legale, quindi leggi la licenza che accompagna i tuoi file."
+		},
+		{
+			"q": "Una fotocamera stampata in 3D può sciogliersi in un’auto al sole?",
+			"a": "Può deformarsi se è fatta di PLA, una plastica comune per la stampa. Il produttore di stampanti Prusa dice che il PLA si ammorbidisce sopra i 60 °C e che la luce ultravioletta lo degrada. Il caldo danneggia anche la pellicola all’interno, come mostra l’articolo su come [conservare le pellicole](handbook:keeping-film)."
+		}
+	]
+}

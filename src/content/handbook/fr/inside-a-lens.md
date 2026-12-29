@@ -28,6 +28,8 @@ Le verre renvoie un peu de la lumière qui tombe sur lui. Zeiss donne 4 à 10 %
 
 Une couche très mince sur le verre (traitement antireflet) affaiblit les reflets. Plusieurs couches font davantage : avec trois, Zeiss calcule moins de 0,4 % par surface. Ce qui est encore reflété paraît souvent violet ou vert.
 
+[[glasses]]
+
 Alexander Smakula, qui a grandi en Ukraine, a mis au point un tel traitement chez Zeiss. Il a été breveté en 1935. En 1950, tous les objectifs Zeiss en avaient un, et depuis 1972, tous ses objectifs photo ont plusieurs couches.
 
 Zeiss a aussi construit un objectif de 21 mm sans aucun traitement, pour comparer. Il a 26 surfaces en contact avec l’air. Il lui fallait environ quatre fois plus de lumière qu’à l’objectif traité (deux crans), et une photo d’une bougie était couverte de taches lumineuses. C’est le test d’un fabricant sur son propre produit.

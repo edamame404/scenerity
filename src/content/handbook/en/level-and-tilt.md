@@ -8,9 +8,11 @@ Hold a camera and turn it like a steering wheel. That turn is the tilt of the ph
 
 **A small turn** moves the ends of a long line. With a tilt of 1 degree, one end of a line across the whole frame sits higher than the other by about 1.7 percent of the frame's width. In a photo 6000 pixels wide that is about 100 pixels.
 
+[[two]]
+
 **A large turn** changes the whole picture. Upright things lean, and the ground seems to slide. In film this is called a Dutch angle, and it is used to make a scene feel uneasy.
 
-[[two]]
+[[street]]
 
 ## What it costs
 
@@ -38,7 +40,7 @@ Turning also moves every line together. If a shore is level and a wall leans, st
 
 ## What studies found
 
-People judge lines that are level or upright more exactly than slanting ones. In tests, errors were two to four times larger at 45 degrees (the oblique effect). This is one reason why a slightly sloping sea is easier to notice than a slightly different slope of a roof.
+People judge lines that are level or upright more exactly than slanting ones. In tests, errors were two to four times as large at 45 degrees (the oblique effect). This is one reason why a slightly sloping sea is easier to notice than a slightly different slope of a roof.
 
 [In one study](https://doi.org/10.1068/p2352) people preferred Mondrian's paintings with their lines level and upright to the same paintings turned so that the lines slanted.
 

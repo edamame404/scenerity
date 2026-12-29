@@ -36,6 +36,8 @@ Un sensor pequeño recoge solo la parte central de lo que proyecta el objetivo, 
 
 [En otro estudio se fotografió](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) a 45 mujeres y hombres a 50, 85 y 105 milímetros (en equivalencia de formato completo), moviendo la cámara para que la cabeza conservara el mismo tamaño. La versión de 50 milímetros, hecha desde más cerca, fue la que los estudiantes eligieron menos veces como la más atractiva. Esto lo juzgaron 119 estudiantes, y otros juzgaron rasgos distintos.
 
+[[faces]]
+
 [Otros investigadores](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440305/) se fijan en quien mira. Observaron que la gente tiende a mirar las fotos de teleobjetivo desde demasiado cerca y las de gran angular desde demasiado lejos, y explican con ello el aspecto plano o estirado. Aquí solo se leyeron una nota de prensa y [una carta breve](https://escholarship.org/uc/item/0g40g8j8), y ninguna dice cuántas personas participaron.
 
 ## Para probar

@@ -31,7 +31,9 @@
 - **陌生人的话。** 马特·理查森（Matt Richardson）2012 年的 Descriptive Camera，把图片发给网上拿报酬的陌生人，再打印他们的描述。
 - **旧玩具的眼睛。** DashBoy Camera 用的是 Nintendo Game Boy Camera 的传感器。制作者算出部件约要 35 欧元，不含那台旧相机。
 - **会拍照的相框。** reFrame 在六色电子纸上显示一张照片。不通电，照片也一直看得见，直到换成下一张，而下一张大约要 20 秒才显示出来。
-- **完全没有镜头。** 比约恩·卡曼（Bjørn Karmann）的 Paragraphica 收集地址、天气和一天中的时间，再由一个 AI 模型据此画出图片。场景里的光，它一点也没有记录。
+- **完全没有镜头。** 比约恩·卡曼（Bjørn Karmann）的 [Paragraphica](https://bjoernkarmann.dk/project/paragraphica/) 收集地址、天气和一天中的时间，再由一个 AI 模型据此画出图片。场景里的光，它一点也没有记录。
+
+[[toy]]
 
 免费的图纸也附有使用条款。例如，Poetry Camera 的许可证不允许商业用途。加拿大卫生部说，绝不要自己改装或制作锂离子电池。
 

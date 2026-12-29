@@ -51,6 +51,21 @@ figures:
     caption:
       en: Without details, a large dark tree is left on one side, and on the other a small light house under a grey smudge of branches. Dark tones cover about 58 percent of the left half of the published photo and 49 percent of the right half.
       uk: Без деталей з одного боку лишається велике темне дерево, а з іншого малий світлий будинок під сірою плямою гілок. Темні тони займають близько 58 відсотків лівої половини опублікованого фото і 49 відсотків правої.
+  balance-point:
+    kind: photo
+    image: work:chantilly-viaduct
+    draw:
+      - { line: [0.5, 0, 0.5, 1], dash: true }
+      - { line: [0, 0.5, 1, 0.5], dash: true }
+      - { line: [0, 0, 1, 1], dash: true }
+      - { line: [0, 1, 1, 0], dash: true }
+      - { point: [0.459, 0.612] }
+    alt:
+      en: "An old brownish photo of a pale stone railway bridge with five tall arches and a dark locomotive on top. Dark trees stand in and in front of the arches, and a slope and a dark meadow lie below. Four dashed lines cross in the middle of the photo: one upright, one level and the two diagonals. A small circle lies below the middle and a little to the left of it."
+      uk: "Давнє коричнювате фото світлого кам’яного залізничного мосту з п’ятьма високими арками, на ньому темний паровоз. В арках і перед ними стоять темні дерева, нижче схил і темна лука. Посередині фото перетинаються чотири штрихові лінії: вертикальна, горизонтальна і дві діагоналі. Маленьке коло лежить нижче від середини і трохи ліворуч від неї."
+    caption:
+      en: "The circle marks the balance point of this photo. It was worked out for this article with the rule of the study: the darker a spot, the more it weighs. The study’s authors marked the balance point on this photo too, but do not say whether it is one of the 455."
+      uk: "Коло позначає точку рівноваги цього фото. Її обчислено для цієї статті за правилом дослідження: що темніше місце, то більше воно важить. Автори дослідження теж позначили точку рівноваги на цьому фото, але не кажуть, чи входить воно до тих 455."
 sources:
   - { name: "Composition (visual arts), Wikipedia: balance, small and large elements", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }
   - { name: "Leyssen, Linsen, Sammartino and Palmer 2012, i-Perception: pairs of objects, and a review of earlier studies of balance", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/" }

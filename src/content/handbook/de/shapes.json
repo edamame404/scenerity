@@ -1,5 +1,5 @@
 {
-	"_source": "b1baf9e29fed",
+	"_source": "064f9fac041f",
 	"title": "Kreise, Rechtecke und andere Formen",
 	"summary": "Ein Kreis wird, schräg gesehen, zum Oval, und ein Rechteck bekommt ungleiche Ecken. In vielen Tests gefielen den Menschen runde Formen etwas besser als eckige, allerdings nicht in jedem Fall.",
 	"figures.round.items.0.label": "Von oben gesehen",
@@ -12,5 +12,9 @@
 	"figures.lilies.caption": "Das umrandete Blatt vorn ist etwas mehr als halb so hoch wie breit. Das Blatt weit dahinter ist etwa ein Drittel so hoch wie breit, weil die Kamera es aus einem flacheren Winkel sieht.",
 	"figures.building.caption": "Öffnungen wie die obere werden normalerweise mit rechten Winkeln gebaut. Von unten und von der Seite hat ihr Umriss Ecken von etwa 99, 86, 91 und 84 Grad. Der runde Turm darunter ist ein Zylinder mit zwei geraden Seiten und einer gebogenen Oberkante.",
 	"figures.barrier.caption": "Die blaue Fläche dieser Parkplatzschranke hat acht Ecken, wie ein Rechteck mit abgeschnittenen Ecken. Auch die Seite des Kastens ist zu sehen, deshalb wirkt er räumlich.",
-	"figures.chimneys.caption": "Die Kugeln sehen rund aus, obwohl die Kamera unterhalb von ihnen steht. Die Schornsteine werden nach oben schmaler wie Kegel, aber an ihren Kanten treffen ebene Flächen aufeinander, daher ähneln sie eher Pyramiden."
+	"figures.chimneys.caption": "Die Kugeln sehen rund aus, obwohl die Kamera unterhalb von ihnen steht. Die Schornsteine werden nach oben schmaler wie Kegel, aber an ihren Kanten treffen ebene Flächen aufeinander, daher ähneln sie eher Pyramiden.",
+	"figures.living-rooms.alt": "Vier am Computer erzeugte Varianten desselben Wohnzimmers, in zwei Reihen zu je zwei Bildern. Links sind die Fenster und das Wandbild rechteckig, und die Stühle, Tische und Sofas haben gerade Kanten und Ecken. Rechts sind die Fenster oben abgerundet, das Wandbild ist rund, und die Möbel haben geschwungene Linien.",
+	"figures.living-rooms.caption": "Vier der 20 Bilder aus der Studie von 2022: links eckige Räume, rechts abgerundete. Die beiden oberen sind modern eingerichtet, die beiden unteren klassisch. Die Buchstaben stammen aus der Studie selbst.",
+	"figures.bouba-kiki.alt": "Zwei graue Formen mit dunklem Umriss, nebeneinander. Die linke ist ein Stern mit sieben scharfen Spitzen von unterschiedlicher Länge, die rechte ein Klecks mit sieben abgerundeten Armen.",
+	"figures.bouba-kiki.caption": "Die meisten Menschen ordneten „kiki“ einer Form wie der linken zu und „bouba“ einer wie der rechten. In der Studie wurden zwei schwarze Formen mit fast denselben Umrissen gezeigt."
 }

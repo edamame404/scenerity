@@ -12,6 +12,8 @@ La più antica fotografia conservata fatta con una fotocamera è di Joseph Nicé
 
 **Conservare un’immagine nitida (annunciato nel 1839).** L’immagine di Louis Daguerre su una lastra argentata, il dagherrotipo, era molto chiara e si diffuse per i ritratti.
 
+[[daguerre]]
+
 **Fare copie (brevettato nel 1841).** Il calotipo di William Henry Fox Talbot usava un negativo di carta. Da uno solo si potevano ricavare molte stampe.
 
 **Avere insieme dettagli fini e copie (introdotto nel 1851).** Frederick Scott Archer ricopriva il vetro con un liquido appiccicoso, il collodio. La lastra andava esposta e sviluppata entro circa 15 minuti, finché era bagnata, perciò i fotografi si portavano dietro una tenda buia o un carro.

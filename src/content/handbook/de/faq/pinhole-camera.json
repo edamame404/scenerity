@@ -1,0 +1,25 @@
+{
+	"_source": "91e1f3c2b83a",
+	"items": [
+		{
+			"q": "Warum steht das Bild in einer Lochkamera auf dem Kopf?",
+			"a": "Licht breitet sich geradlinig aus, und alles muss durch dasselbe winzige Loch. Licht von der Spitze eines Baums läuft durch das Loch nach unten und landet unten auf der Rückwand, und Licht vom Fuß des Baums landet oben. Auf dieselbe Weise tauschen links und rechts die Plätze."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen Lochkamera und Camera obscura?",
+			"a": "Beide lassen Licht durch eine kleine Öffnung in einen dunklen Raum, in dem ein Bild erscheint, das auf dem Kopf steht. Eine Camera obscura dient meist dazu, dieses Bild anzusehen oder nachzuzeichnen, und eine Lochkamera hält es auf Fotopapier oder Film fest. Laut [Wikipedia](https://en.wikipedia.org/wiki/Pinhole_camera) waren Camerae obscurae mit Linse im 17. Jahrhundert beliebte Zeichenhilfen, und die ersten Fotokameras wurden nach diesem Vorbild gebaut."
+		},
+		{
+			"q": "Kann ich aus einer Digitalkamera eine Lochkamera machen?",
+			"a": "Ja, wenn sich das Objektiv abnehmen lässt. An seine Stelle kommt dann eine gekaufte oder selbst gemachte Lochblende, an einer Kamera mit Spiegel oder an einer spiegellosen. Sie sehen jedes Ergebnis sofort und finden die Zeit durch Ausprobieren. Durch das Loch kommt so wenig Licht, dass die Kamera stillstehen muss, und das Bild bleibt weich."
+		},
+		{
+			"q": "Kann ich ohne Dunkelkammer ein Lochkamerafoto machen?",
+			"a": "Ja, es gibt einen langsamen Weg: Starkes Licht schwärzt Fotopapier von selbst, ohne Entwickler. Eine Dose mit solchem Papier steht Tage oder Monate im Freien und zeigt den Weg der Sonne und die stillstehenden Dinge ringsum. Die Schritte stehen in [Monate in einem Bild](handbook:months-in-one-picture). Bei gewöhnlichen kurzen Belichtungen muss das Papier in Chemikalien entwickelt werden."
+		},
+		{
+			"q": "Kann ich eine Sonnenfinsternis mit einer Lochkamera beobachten?",
+			"a": "Ja, wenn Sie das Bild ansehen, das durch das Loch entsteht, und die Augen von der Sonne abwenden. Die [NASA](https://science.nasa.gov/eclipses/safety/) beschreibt es so: Stellen Sie sich mit dem Rücken zur Sonne und lassen Sie ihr Licht durch ein kleines Loch in einem Stück Pappe auf eine Fläche vor Ihnen fallen. Dort erscheint ein kleines Bild der Sonne. Schauen Sie nicht durch das Loch in die Sonne."
+		}
+	]
+}

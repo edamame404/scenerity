@@ -14,7 +14,7 @@ A janelinha também pode mostrar menos do que o filme registra, por isso coisas 
 
 [[coverage]]
 
-Aqui não dá para avaliar o foco: o perto e o longe parecem igualmente claros na janelinha, não importa o que a lente faça. As câmeras telemétricas (rangefinder) acrescentam no meio uma pequena imagem dupla, que se junta quando a distância está certa. Muitas delas mostram também linhas luminosas para o quadro e um pouco da cena fora dele, e assim você vê alguém que está prestes a entrar.
+Aqui não dá para avaliar o foco: o perto e o longe parecem igualmente claros na janelinha, não importa o que a lente faça. As câmeras telemétricas (rangefinder) acrescentam no meio uma pequena imagem dupla, que se junta quando a distância está certa. Muitas delas mostram também linhas luminosas que marcam o quadro, além de um pouco da cena fora dele, e assim você vê alguém que está prestes a entrar.
 
 ## Um espelho e um prisma
 

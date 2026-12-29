@@ -34,9 +34,11 @@ Books on composition often give lines a mood. Henry Poore wrote in 1903 that lev
 
 ## What studies found
 
-People judge the direction of level and upright lines more exactly. At 45 degrees their errors were two to four times larger (the oblique effect). For judging the length of a line there was no such difference. [A study from 2003](https://doi.org/10.1016/s0042-6989%2803%2900142-1) used patterns closer to everyday views and tested whether people noticed them at all. There level patterns were seen worst and slanting ones best.
+People judge the direction of level and upright lines more exactly. At 45 degrees their errors were two to four times as large (the oblique effect). For judging the length of a line there was no such difference. [A study from 2003](https://doi.org/10.1016/s0042-6989%2803%2900142-1) used patterns closer to everyday views and tested whether people noticed them at all. There level patterns were seen worst and slanting ones best.
 
 [In one study people rated](https://doi.org/10.1068/p2352) eight paintings by Mondrian, each shown in eight positions. They preferred the versions with level and upright lines. They also preferred the position the painter had chosen, and turning a painting changes its balance as well, so the lines may not be the only reason.
+
+[[mondrian]]
 
 [In a study from 2026](https://doi.org/10.64898/2026.07.22.739875), 250 people rated arrangements of four rhombuses. Slanting arrangements looked more in motion, deeper and less steady. This is an early version, not yet marked as reviewed by other scientists.
 

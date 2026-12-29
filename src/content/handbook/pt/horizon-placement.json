@@ -1,5 +1,5 @@
 {
-	"_source": "ecf212f4f1e1",
+	"_source": "06789c40acd8",
 	"title": "Onde fica o horizonte",
 	"summary": "Um horizonte alto dá espaço ao chão ou à água, um baixo dá espaço ao céu, e um no meio divide o quadro em dois.",
 	"figures.city.steps.0.label": "Baixo",
@@ -13,5 +13,9 @@
 	"figures.city.steps.2.note": "A linha está a 36% da altura, contando de cima. Quase dois terços do quadro mostram a terra, com fileiras de telhados, ruas e árvores.",
 	"figures.city.caption": "Três fotos de uma mesma vista, feitas com segundos de diferença. A linha tracejada marca onde os morros distantes encontram o céu na borda esquerda; mais à direita, uma nuvem os cobre. A câmera também virou um pouco para o lado. A versão com o horizonte baixo é menos nítida, e a com o horizonte alto é mais clara.",
 	"figures.middle.caption": "A linha da margem distante está quase exatamente no meio. A nadadora está na metade de baixo, e as montanhas e o céu, na de cima.",
-	"figures.wave.caption": "Aqui a borda distante da água está a apenas 8% da altura, contando de cima. Quase todo o quadro vertical pertence ao mar."
+	"figures.wave.caption": "Aqui a borda distante da água está a apenas 8% da altura, contando de cima. Quase todo o quadro vertical pertence ao mar.",
+	"figures.reflection.alt": "Uma foto antiga em tons de marrom, na vertical. Rochas íngremes e árvores altas ficam atrás de uma faixa de margem clara. A água parada embaixo mostra as mesmas rochas e árvores de cabeça para baixo.",
+	"figures.reflection.caption": "Aqui as árvores e as rochas escondem o horizonte. A borda distante da água está um pouco abaixo do meio da foto, e a água repete as rochas até o topo.",
+	"figures.monet.alt": "Uma pintura de um mar agitado, verde e azul, com rochas escuras. À esquerda, um penhasco alto de topo plano. Uma linha tracejada sobre o horizonte do mar passa também pelo topo do penhasco.",
+	"figures.monet.caption": "A pintura do estudo, com o horizonte onde Monet o colocou. A linha tracejada está sobre o horizonte, a 15% da altura, contando de cima. O topo plano do penhasco à esquerda está quase na mesma altura."
 }

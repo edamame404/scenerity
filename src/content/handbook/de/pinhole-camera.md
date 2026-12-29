@@ -50,6 +50,8 @@ Ist das Papiernegativ zu hell, geben Sie mehr Zeit. Ist es zu dunkel, geben Sie 
 - In einer runden Dose ist das Papier gebogen, gerade Linien werden also krumm.
 - Das Papier muss [in Chemikalien entwickelt](handbook:developing-film) werden. Es zeigt Hell und Dunkel vertauscht, was ein Computer nach dem Scannen umkehren kann.
 
+[[onions]]
+
 **Die Sonne.** Schauen Sie weder durch das Loch noch durch irgendeine Kamera in die Sonne. Die NASA warnt, dass der Blick durch ein Objektiv ohne Sonnenfilter das Auge sofort verletzt. Eine Dose, die den Weg der Sonne aufzeichnet, wird unter [Monate in einem Bild](handbook:months-in-one-picture) beschrieben.
 
 ## Was darüber bekannt ist

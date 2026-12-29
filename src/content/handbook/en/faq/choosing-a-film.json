@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "How do I know which film fits my camera?",
+      "a": "Look into the film chamber or into the camera's manual. A 35 mm camera takes a small metal cassette, and this film is also called 135. A camera for 120 film takes a wider roll on a spool with paper. Large cameras take single sheets, one at a time."
+    },
+    {
+      "q": "How many photos are on a roll of film?",
+      "a": "A 35 mm roll often has 24 or 36 pictures. A roll of 120 gives 12 in a camera for square 6 by 6 cm pictures. In other 120 cameras the picture is shorter or longer, so the number changes, as [film and sensor sizes](handbook:film-and-sensor-sizes) shows."
+    },
+    {
+      "q": "Can I use daylight film indoors under lamps?",
+      "a": "Yes, but under old-style bulbs a daylight film gives a warm, orange picture. A blue filter on the lens corrects the colour and takes light away: with one, Kodak rates Portra 400 at 100 under studio lamps, two stops less. Films made for lamp light exist too, such as Kodak's cinema film 500T."
+    },
+    {
+      "q": "What is the difference between Kodak Gold 200 and Portra 400?",
+      "a": "Portra 400 needs half as much light as Gold 200, which is one stop. Both are colour negative films for daylight and flash, and both go through the C-41 process. Kodak's sheet for Gold 200 speaks of general picture-taking, the one for Portra 400 of portraits, fashion, nature and travel. Kodak's own numbers for their grain are in [film speed](handbook:film-speed)."
+    },
+    {
+      "q": "Can I use Instax film in a Polaroid camera?",
+      "a": "No, Instax and Polaroid films do not fit each other's cameras. Polaroid's own films differ from one another too: the i-Type film has no battery inside, so it does not work in old 600 cameras. Before you buy, look in the camera's manual for the film it takes."
+    }
+  ]
+}

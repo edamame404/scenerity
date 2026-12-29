@@ -1,0 +1,21 @@
+{
+	"_source": "c14101764dfd",
+	"items": [
+		{
+			"q": "Che differenza c’è tra disturbo di luminanza e disturbo di colore?",
+			"a": "Il disturbo di luminanza è fatto di puntini più chiari e più scuri e somiglia un po’ alla grana della pellicola. Il disturbo di colore si presenta come chiazze verdi, viola o rosse, più facili da vedere nelle parti scure e uniformi. I programmi hanno spesso un cursore per ciascuno. Levigare il disturbo di colore può anche sbiadire le piccole cose colorate."
+		},
+		{
+			"q": "Perché si aggiunge la grana alle foto?",
+			"a": "La grana può nascondere i gradini in un cielo uniforme (banding) e può rendere una parte levigata più simile al resto della foto. Copre anche i dettagli fini, e il file occupa più spazio. In uno studio del 2024 le persone hanno confrontato foto con quantità diverse di puntini e ogni volta hanno preferito la quantità minore. È stato letto solo il riassunto, che non dice quante fossero le persone."
+		},
+		{
+			"q": "La riduzione del rumore rende la foto meno nitida?",
+			"a": "Può succedere, perché il programma deve indovinare quali macchioline sono disturbo, e con loro può andarsene la trama fine. Piume, erba e capelli per lui somigliano molto al disturbo, e la pelle può cominciare a sembrare cera. In una copia salvata la trama levigata non torna più. Un’impostazione più debole conserva la trama, insieme a più puntini."
+		},
+		{
+			"q": "La riduzione del rumore con l’IA può aggiungere cose che non c’erano?",
+			"a": "Sì, può farlo. I ricercatori che studiano questi programmi scrivono che una rete addestrata su molte immagini può affidarsi troppo a esse e aggiungere dettagli che nella scena non ci sono mai stati. Qui è stato letto solo il riassunto del loro articolo. Il concorso World Press Photo può accettare la riduzione del disturbo, purché non aggiunga informazioni nuove e non tolga nulla di quello che è stato ripreso."
+		}
+	]
+}

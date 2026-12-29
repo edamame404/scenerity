@@ -38,6 +38,8 @@ La película en color tiene tres tipos de capa, uno sobre otro. Uno reacciona a 
 
 La explicación habitual de la imagen oculta se remonta a Ronald Gurney y Nevill Mott, en 1938. En 1989, un investigador de Fuji Photo Film describió la mota más pequeña que funciona como de tres o cuatro átomos. El mismo artículo muestra un corte de una película negativa en color: 14 capas en unas dos centésimas de milímetro.
 
+[[layers]]
+
 ## Para probar
 
 - Sujeta un negativo revelado por los bordes delante de una pantalla en blanco. Busca el cielo y la sombra más oscura.

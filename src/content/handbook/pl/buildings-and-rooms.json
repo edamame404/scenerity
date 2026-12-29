@@ -1,5 +1,5 @@
 {
-	"_source": "12e9caae3a08",
+	"_source": "b9cbdf6b0bc2",
 	"title": "Budynki i wnętrza",
 	"summary": "Gdzie stanąć, żeby pokazać fasadę albo narożnik, co zrobić z jasnymi oknami i mieszanym światłem i kiedy mogą mieć znaczenie prawa do budynku.",
 	"figures.street.alt": "Jasna fasada kościoła z kolumnami i trójkątnym szczytem na końcu ulicy. Po obu stronach biegną ku niej domy, a ten po prawej zasłania część fasady i kopuły.",
@@ -7,5 +7,7 @@
 	"figures.window.alt": "Ciemne krzesło przed wysokim oknem z cienkimi, jasno oświetlonymi zasłonami, zdjęcie czarno-białe. Reszta pokoju jest prawie czarna. Narysowano dwie ramki, na jasnej zasłonie i na oparciu krzesła.",
 	"figures.window.caption": "Widać splot zasłony, a pokój jest prawie czarny. W skali od 0 (czerń) do 100 (biel) środkowa jasność to około 85 na jasnej zasłonie i 14 na oparciu krzesła.",
 	"figures.ceiling.alt": "Sufit z jasną sztukaterią i świetlikiem, widziany z dołu. Wzdłuż dwóch dłuższych boków świetlika narysowano linie, które zbliżają się do siebie ku dołowi zdjęcia.",
-	"figures.ceiling.caption": "Dolny koniec świetlika ma około 60% szerokości górnego. Jeśli świetlik jest prostokątem, jego dolny koniec był dalej od aparatu."
+	"figures.ceiling.caption": "Dolny koniec świetlika ma około 60% szerokości górnego. Jeśli świetlik jest prostokątem, jego dolny koniec był dalej od aparatu.",
+	"figures.rooms.alt": "Ten sam pokój cztery razy, z sofą, dwoma fotelami i szklanym stolikiem. U góry po lewej okno w tylnej ścianie ma prawie wysokość ściany, u góry po prawej jest niższe, u dołu po lewej to wąski poziomy pas, a u dołu po prawej okna nie ma. W trzech pokojach z oknami światło jest ciepłe, w pokoju bez okna bledsze.",
+	"figures.rooms.caption": "Cztery z komputerowych obrazów użytych w badaniu. Autorzy podają wielkość okien jako 100, 66 i 33%, a ostatni pokój nie ma okna. Światło w pokojach też jest różne."
 }

@@ -50,6 +50,8 @@ Jeśli negatyw na papierze jest za jasny, daj więcej czasu. Jeśli jest za ciem
 - W okrągłej puszce papier jest wygięty, więc proste linie wychodzą krzywe.
 - Papier trzeba [wywołać w chemikaliach](handbook:developing-film). Jasne i ciemne są na nim zamienione, co po zeskanowaniu może odwrócić komputer.
 
+[[onions]]
+
 **Słońce.** Nie patrz na słońce przez dziurkę ani przez żaden aparat. NASA ostrzega, że patrzenie na nie przez obiektyw bez filtra słonecznego natychmiast uszkadza oko. Puszkę, która zapisuje drogę słońca, opisuje artykuł [Miesiące na jednym zdjęciu](handbook:months-in-one-picture).
 
 ## Co o tym wiadomo

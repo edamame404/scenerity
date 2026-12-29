@@ -17,5 +17,7 @@
 	"figures.swan.caption": "Une imitation de la mesure à trois endroits, faite à partir de la photo terminée. Elle ne montre pas ce que l’appareil aurait mesuré sur place.",
 	"figures.canopy.alt": "Un auvent blanc à plusieurs couches, vu d’en bas devant un ciel nuageux. Un point est marqué sur sa face avant plate, un autre sur le dessous courbe, à droite.",
 	"figures.canopy.caption": "Deux points sur un même auvent blanc. Sur la photo publiée, la face avant est presque exactement grise, et le dessous tire vers le jaune. La photo ne dit pas si la différence vient de la lumière ou de la surface.",
-	"_source": "1c8d512aefc3"
+	"figures.chart.alt": "Un étui noir ouvert sur une table en bois, avec des rangées de petits carrés de couleur. La moitié inférieure contient quatre rangées de six carrés, et la dernière va du blanc au noir en passant par des gris. La moitié supérieure contient huit couleurs vives, deux rangées de carrés pâles et une rangée de carrés presque noirs et presque blancs.",
+	"figures.chart.caption": "Un exemple de charte de couleurs, en forme d’étui qui s’ouvre. La moitié inférieure compte 24 cases : trois rangées de couleurs et une rangée qui va du blanc au noir.",
+	"_source": "78c4c35030c2"
 }

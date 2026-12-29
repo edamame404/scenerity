@@ -1,0 +1,25 @@
+{
+	"_source": "aa70009153ee",
+	"items": [
+		{
+			"q": "Come faccio a sapere quale pellicola va nella mia fotocamera?",
+			"a": "Guarda nel vano della pellicola o nel manuale della fotocamera. Una fotocamera 35 mm usa un piccolo caricatore di metallo, e questa pellicola si chiama anche 135. Una fotocamera per pellicola 120 usa un rullo più largo, avvolto su un rocchetto insieme alla carta. Le fotocamere grandi usano singole lastre, una alla volta."
+		},
+		{
+			"q": "Quante foto si fanno con un rullino?",
+			"a": "Un rullino 35 mm ha spesso 24 o 36 foto. Un rullo 120 ne dà 12 in una fotocamera per foto quadrate di 6 per 6 cm. In altre fotocamere 120 l’immagine è più corta o più lunga, quindi il numero cambia, come mostra l’articolo sui [formati di pellicola e sensore](handbook:film-and-sensor-sizes)."
+		},
+		{
+			"q": "Si può usare una pellicola per luce diurna in casa con le lampade?",
+			"a": "Sì, ma sotto le lampadine di vecchio tipo una pellicola per luce diurna dà un’immagine calda, arancione. Un filtro blu sull’obiettivo corregge il colore e toglie luce: con il filtro, sotto lampade da studio, Kodak indica per Portra 400 una sensibilità di 100, cioè due stop in meno. Esistono anche pellicole fatte per la luce delle lampade, come la 500T, una pellicola di Kodak per il cinema."
+		},
+		{
+			"q": "Che differenza c’è tra Kodak Gold 200 e Portra 400?",
+			"a": "Portra 400 ha bisogno della metà della luce di Gold 200, cioè di uno stop in meno. Tutte e due sono pellicole negative a colori per la luce diurna e il flash, e tutte e due si sviluppano con il procedimento C-41. La scheda di Kodak per Gold 200 parla di fotografia generica, quella per Portra 400 di ritratti, moda, natura e viaggi. I numeri di Kodak sulla loro grana sono in [sensibilità della pellicola](handbook:film-speed)."
+		},
+		{
+			"q": "La pellicola Instax va bene in una Polaroid?",
+			"a": "No, le pellicole Instax e quelle Polaroid non vanno le une nelle fotocamere delle altre. Anche le pellicole di Polaroid sono diverse tra loro: la i-Type non contiene una pila, quindi non funziona nelle vecchie fotocamere 600. Prima di comprare, guarda nel manuale della fotocamera quale pellicola usa."
+		}
+	]
+}

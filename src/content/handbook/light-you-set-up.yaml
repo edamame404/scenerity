@@ -1,4 +1,4 @@
-title: { en: Light you set up yourself, uk: Світло, яке ви ставите самі }
+title: { en: Light you set up yourself, uk: "Світло, яке ви ставите самі" }
 summary:
   en: One lamp, a window, a white card or a second lamp. What happens to the shadows and the background when you move them, what often goes wrong, and how to work safely with hot lamps.
   uk: Одна лампа, вікно, білий картон або друга лампа. Що стається з тінями й тлом, коли їх рухати, що часто йде не так і як безпечно працювати з гарячими лампами.
@@ -19,7 +19,7 @@ figures:
     draw: [{ box: [0.205, 0.58, 0.02, 0.06] }, { box: [0.3, 0.58, 0.04, 0.06] }]
     caption:
       en: "The jar throws its shadow to the right, so the main light came from the left, outside the frame. The border of the shadow is soft, and the photo is also out of focus there. On a scale from 0 (black) to 100 (white), the shadow has a middle lightness of about 28 and the wall beside it 64."
-      uk: "Банка кидає тінь праворуч, тож головне світло йшло зліва, з-поза кадру. Межа тіні м’яка, до того ж це місце фото не у фокусі. На шкалі від 0 (чорне) до 100 (біле) тінь має серединну світлість близько 28, а стіна поруч 64."
+      uk: "Банка кидає тінь праворуч, тож основне світло йшло зліва, з-поза кадру. Межа тіні м’яка, до того ж це місце фото не у фокусі. На шкалі від 0 (чорне) до 100 (біле) тінь має серединну світлість близько 28, а стіна поруч 64."
   falloff:
     kind: photo
     image: lviv/14-lamp
@@ -42,6 +42,13 @@ figures:
     caption:
       en: "The whole glass dome shines. Yet the black bag throws its shadow to the right, towards the lamp, so the stronger light came from the left, outside the frame. Near the lamp the wall looks yellower than on the left."
       uk: "Світиться весь скляний купол. Проте чорний пакет кидає тінь праворуч, у бік лампи, тож сильніше світло йшло зліва, з-поза кадру. Біля лампи стіна здається жовтішою, ніж ліворуч."
+  window:
+    kind: photo
+    image: work:hawarden-window
+    alt: { en: "An old brownish photo of two girls beside a tall window with a thin curtain, on the right. One sits in a wide pale dress. The half of her face towards the window is light, the other half is dark. The other girl bends over her in a dark dress and is mostly in shadow, like the wall on the left.", uk: "Давнє коричнювате фото: дві дівчини біля високого вікна з тонкою завісою, вікно праворуч. Одна сидить у широкій світлій сукні. Половина її обличчя з боку вікна світла, друга темна. Друга дівчина в темній сукні схилилася над нею і майже вся в тіні, як і стіна ліворуч." }
+    caption:
+      en: "Clementina Hawarden photographed two girls beside a window about 1862. The window is on the right. On that side the face of the seated girl is light, on the other side it is dark. The wall on the left stays in shadow."
+      uk: "Клементина Гаварден сфотографувала двох дівчат біля вікна близько 1862 року. Вікно праворуч. З цього боку обличчя дівчини, яка сидить, світле, а з другого темне. Стіна ліворуч лишається в тіні."
   red:
     kind: photo
     image: barcelona/31-red-room
@@ -60,6 +67,7 @@ sources:
   - { name: "Wisessing and others 2020: light on animated characters (summary read)", url: "https://history.siggraph.org/learning/enlighten-me-importance-of-brightness-and-shadow-for-character-emotion-and-appeal-by-wisessing-zibrek-cunningham-dingliana-and-mcdonnell/" }
   - { name: "Fujifilm: portraits by window light", url: "https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/" }
   - { name: "Nikon: a tip from Cliff Mautner on window light and shadows", url: "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/using-shadows-and-light-in-your-photographs" }
+  - { name: "J. Paul Getty Museum: Lady Clementina Hawarden, Clementina and Florence Elizabeth Maude", url: "https://www.getty.edu/art/collection/object/1040YK" }
   - { name: "Nikon: indoor light, reflectors and walls", url: "https://www.nikon.ie/en_IE/learn-and-explore/magazine/tips-and-tricks/how-to-photograph-with-indoor-light" }
   - { name: "Nikon D850 lessons: one flash, bounced or straight", url: "https://imaging.nikon.com/support/digitutor/d850/techniques/201701_15_01_sl.html" }
   - { name: "Sekonic, after Bill Hurter: ratio between the sides of a face", url: "https://sekonic.com/classroom/lighting-ratios-for-small-flash-photography/" }

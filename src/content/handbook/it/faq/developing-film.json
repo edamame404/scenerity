@@ -1,0 +1,25 @@
+{
+	"_source": "c99accfa88f7",
+	"items": [
+		{
+			"q": "Quanto tempo ci vuole per sviluppare un rullino?",
+			"a": "In laboratorio un rullino a colori richiede uno o due giorni lavorativi, più l’eventuale tempo della posta, dice la guida del 2026 di un negozio di New York. Per il bianco e nero indica fino a cinque giorni. A casa, l’esempio di Ilford in bianco e nero richiede 12 minuti nel rivelatore, almeno 3 minuti di fissaggio e da 5 a 10 minuti di lavaggio. Poi la pellicola deve ancora asciugarsi."
+		},
+		{
+			"q": "Si può sviluppare la pellicola senza camera oscura?",
+			"a": "Sì. Solo il caricamento richiede il buio completo, e per quello basta una sacca a prova di luce. Quando la pellicola è avvolta sulla spirale e la vaschetta è chiusa, il resto si fa con la luce accesa. Fare stampe dai negativi è un altro lavoro, descritto in [prima stampa in camera oscura](handbook:first-darkroom-print)."
+		},
+		{
+			"q": "Si può sviluppare la pellicola a colori in casa?",
+			"a": "Sì, e lascia meno margine di errore del bianco e nero. La tabella di Wikipedia per il processo C-41 dà al rivelatore 3 minuti e 15 secondi a 37,8 °C, con uno scarto di 0,15 °C in più o in meno, quindi serve un modo per mantenere la temperatura. Con un kit per uso domestico, segui il suo foglio di istruzioni. La scheda di sicurezza di Kodak per un rivelatore C-41 avverte del rischio di reazioni allergiche della pelle e chiede una buona ventilazione."
+		},
+		{
+			"q": "Un laboratorio a colori può sviluppare pellicole in bianco e nero?",
+			"a": "Alcune sì: Ilford XP2 Super, per esempio, passa per il processo a colori C-41. La maggior parte delle altre ha un processo proprio, quindi prima di mandare il rullino chiedi se il laboratorio lo fa. Nella guida ai prezzi di un negozio di New York il bianco e nero costa da 3 a 8 dollari in più del colore, perché viene sviluppato a mano."
+		},
+		{
+			"q": "Costa meno sviluppare i rullini in casa?",
+			"a": "A rullino sì: la guida del 2026 di un negozio di New York indica da 1 a 3 dollari in casa e da 12 a 25 dollari per un rullino a colori con le scansioni in laboratorio. La prima attrezzatura e i prodotti chimici costano da 80 a 100 dollari, quindi con questi prezzi si ripagano dopo circa 4-12 rullini (calcolo nostro). Lo scanner e il tuo tempo non sono contati."
+		}
+	]
+}

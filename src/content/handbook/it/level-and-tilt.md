@@ -8,9 +8,11 @@ Tieni la fotocamera e girala come un volante. Quella rotazione è l’inclinazio
 
 **Una rotazione piccola** sposta le estremità di una linea lunga. Con un’inclinazione di 1 grado, un capo di una linea che attraversa tutta l’inquadratura sta più in alto dell’altro di circa l’1,7 per cento della larghezza. In una foto larga 6000 pixel sono circa 100 pixel.
 
+[[two]]
+
 **Una rotazione grande** cambia tutta l’immagine. Le cose dritte pendono e il terreno sembra scivolare. Nel cinema si chiama angolo olandese, e si usa per dare a una scena un senso di disagio.
 
-[[two]]
+[[street]]
 
 ## Che cosa costa
 

@@ -6,11 +6,23 @@ cover: tuscany/03-window-to-valley
 related: [what-a-camera-is, how-film-works, how-a-sensor-works, pinhole-camera, film-and-digital, black-and-white]
 figures:
   window:
-    kind: photo
-    image: tuscany/03-window-to-valley
+    kind: pair
+    items:
+      - image: work:niepce-window-view
+        label: { en: "Niépce's plate, 1827", uk: "Пластина Ньєпса, 1827 рік" }
+        alt: { en: "A dark metal plate with a very faint picture. A building stands near the left edge and another near the right edge. Between them are a tree, a pale slanting roof and a light sky. The plate has dents, and its edges are worn.", uk: "Темна металева пластина з дуже блідим зображенням. Біля лівого і правого країв стоять будівлі. Між ними дерево, світлий похилий дах і світле небо. На пластині є вм’ятини, а її краї потерті." }
+      - image: tuscany/03-window-to-valley
+        label: { en: "Black and white film, 2026", uk: "Чорно-біла плівка, 2026 рік" }
     caption:
-      en: A view from a window on black and white film, from 2026. Niépce's plate of 1827 also shows what could be seen from a window, a yard with outbuildings and trees.
-      uk: Вид з вікна на чорно-білій плівці, 2026 рік. На пластині Ньєпса 1827 року теж видно те, що було за вікном, двір із будівлями й деревами.
+      en: Two views from two different windows, almost 200 years apart. On the metal plate a yard can be made out, with a building on each side, a tree and a pale slanting roof. The picture is faint, and the dents in the metal show as well.
+      uk: Два види з двох різних вікон, між ними майже 200 років. На металевій пластині можна розгледіти двір, будівлі з обох боків, дерево і світлий похилий дах. Зображення бліде, і на ньому видно ще й вм’ятини в металі.
+  daguerre:
+    kind: photo
+    image: work:thiesson-daguerre
+    alt: { en: "A portrait on an old metal plate. A man with curly hair and a moustache sits turned to one side. One hand is tucked into his waistcoat, the other lies on his leg. The edges of the plate are dark, with blue and brown stains, and the maker's name and the year 1844 are scratched in at the lower left.", uk: "Портрет на старій металевій пластині. Чоловік із кучерявим волоссям і вусами сидить, повернувшись боком. Одна рука закладена за жилет, друга лежить на нозі. Краї пластини темні, із синіми й коричневими плямами, а внизу ліворуч надряпано ім’я автора і рік 1844." }
+    caption:
+      en: Louis Daguerre himself, on a daguerreotype made by E. Thiesson in 1844. The plate is only 8.9 by 6.8 centimetres, and single curls and creases in the skin can still be seen. The blue and brown at the edges is on the plate and was not part of the scene.
+      uk: Сам Луї Дагер на дагеротипі, який 1844 року зробив Е. Тьєссон. Пластина має лише 8,9 на 6,8 сантиметра, але на ній видно окремі кучері й зморшки на шкірі. Синій і коричневий колір по краях з’явився на пластині, у самій сцені його не було.
   garden:
     kind: steps
     steps:
@@ -28,6 +40,8 @@ figures:
       uk: Одне фото на кольоровій плівці, з кольором і без нього. Сіра версія лише показує зображення без кольору. Вигляду ранніх способів вона не імітує.
 sources:
   - { name: "Harry Ransom Center: the Niépce Heliograph", url: "https://www.hrc.utexas.edu/niepce-heliograph/" }
+  - { name: "Harry Ransom Center: use of its pictures of public domain works", url: "https://www.hrc.utexas.edu/policies/use/" }
+  - { name: "Musée Carnavalet, Paris: portrait of Daguerre by E. Thiesson, 1844", url: "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-louis-jacques-mande-daguerre-1787-1851-inventeur-du" }
   - { name: "Victoria and Albert Museum: photographic processes", url: "https://www.vam.ac.uk/articles/photographic-processes/" }
   - { name: "Victoria and Albert Museum: colour photography", url: "https://www.vam.ac.uk/articles/colour-photography" }
   - { name: "Collodion process, Wikipedia", url: "https://en.wikipedia.org/wiki/Collodion_process" }

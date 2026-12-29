@@ -1,5 +1,5 @@
 {
-	"_source": "bf2469120793",
+	"_source": "0b5158980c4f",
 	"title": "学会观看",
 	"summary": "留意身边的东西是可以练习的，带不带相机都行。给一张照片、一条街和一扇窗的小练习，以及研究对观看和记忆的发现。",
 	"figures.door.steps.0.label": "第一眼",
@@ -17,5 +17,13 @@
 	"figures.updown.items.0.note": "阳台栏杆后面挂着两个捕梦网。",
 	"figures.updown.items.1.label": "向下",
 	"figures.updown.items.1.note": "一张绳网的影子落在细碎的砾石上。",
-	"figures.updown.caption": "两张照片，相机都没有平视：一张朝上，一张朝下。"
+	"figures.updown.caption": "两张照片，相机都没有平视：一张朝上，一张朝下。",
+	"figures.ten-things.alt": "一幅冬景画，从高处往下看：宽阔的冰面上有非常多的小人。他们有的滑冰，有的成群站着，有的搬着东西，有一个人躺在冰上，一匹马拉着红色的雪橇。左边有砖房、教堂、落着鸟的光秃秃的树，雪地上还有一块用棍子支起来的木板。",
+	"figures.ten-things.caption": "这幅画约作于 1608 年，是为这篇文章选的例子，可以用它试试这个练习。冰面上的人在滑冰、玩耍，也有人摔倒。窗户里、树上和天空中，也有东西可找。",
+	"figures.whole-and-part.items.0.label": "整件物品",
+	"figures.whole-and-part.items.0.alt": "灰色背景前的一只带把手的彩绘陶壶，从壶口到壶底整个都在画面里。壶身上主要用黑色画着奔跑的半人马、一圈圈图案和长角的牛。",
+	"figures.whole-and-part.items.1.label": "其中一部分",
+	"figures.whole-and-part.items.1.alt": "同一只壶的一小部分占满画面：一个奔跑的半人马，一半是人，一半是马，它下面是由点和线组成的几圈图案。",
+	"figures.whole-and-part.edit": "第二张图是从第一张里裁出来的。",
+	"figures.whole-and-part.caption": "那项博物馆研究里的两种任务：把一件物品整个拍下来，或者放大只拍其中一部分。这只壶没有用在研究里，在这里只是一个例子。"
 }

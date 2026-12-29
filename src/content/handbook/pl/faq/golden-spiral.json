@@ -1,0 +1,21 @@
+{
+	"_source": "be9bf93c5394",
+	"items": [
+		{
+			"q": "Czym się różni złota spirala od spirali Fibonacciego?",
+			"a": "To prawie ta sama krzywa, tworzona na dwa sposoby. Złota spirala rozszerza się równomiernie, około 1,618 raza z każdą ćwiartką obrotu. Spirala Fibonacciego składa się z ćwiartek okręgów wpisanych w kwadraty, a boki tych kwadratów to liczby Fibonacciego. Z każdym dodanym kwadratem coraz bardziej zbliża się do dokładnej złotej spirali. Programy do obróbki zwykle rysują wersję z ćwiartek okręgów."
+		},
+		{
+			"q": "Czy muszla łodzika to złota spirala?",
+			"a": "Zwykle nie, bo większość muszli łodzików rozszerza się w wyraźnie innym tempie niż złota spirala. Rosną jednak po spirali z tej samej rodziny, a matematycy nazywają takie spirale logarytmicznymi. Jako przykład często podaje się też galaktyki, a ich ramiona również nie układają się dokładnie według złotej spirali."
+		},
+		{
+			"q": "Jak stosować złotą spiralę na zdjęciach?",
+			"a": "Umieść motyw blisko środka spirali i poszukaj w scenie linii, które biegną ku niemu wzdłuż krzywej. W obróbce włącz spiralę w narzędziu kadrowania, jeśli twój program ją ma, i zanim przesuniesz kadr, odbij ją kolejno we wszystkie cztery położenia. Dopasowanie do niej gotowego zdjęcia odcina jego część: schody na tej stronie tracą około połowy."
+		},
+		{
+			"q": "Czy złota spirala pasuje do każdego formatu zdjęcia?",
+			"a": "Dokładnie pasuje tylko do złotego prostokąta, którego długi bok jest 1,618 raza dłuższy od krótkiego. W kadrze o innym [formacie](handbook:aspect-ratio) programy do obróbki rozciągają spiralę. Położenie jej środka wyrażone w procentach się wtedy nie zmienia: 27,6% szerokości i wysokości od rogu."
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Do photos have location data?",
+			"a": "They can: a photo file has room for the place where it was taken, and a phone or a camera may fill it in. An iPhone does this when its Camera app is allowed to use your location. In 2010 two researchers looked at 68,729 photos linked from sale adverts, and about 1.3 percent of them held a place."
+		},
+		{
+			"q": "How do I remove the location from a photo on an iPhone?",
+			"a": "Open the photo in the Photos app, show its information, then tap Adjust Info, Adjust Location and No Location. To leave the place out only in the copy you send, tap Options while sharing and switch off Location. The picture itself may still show a street sign or a known building."
+		},
+		{
+			"q": "Do Instagram and other sites delete EXIF data?",
+			"a": "It differs from site to site. In a test from 2019, copies saved from Twitter had no notes left, Facebook kept a few about rights, and Dropbox and Google Drive passed on the original file. Instagram offered no copy to check. This may be different today, so you can send yourself a photo and look at what the copy still holds."
+		},
+		{
+			"q": "Why does my photo show the wrong date?",
+			"a": "The date comes from the clock in the camera, so a clock that is off writes a wrong date into every new photo. With scanned film, the date can be the day of scanning. The Exif standard has separate fields for the day the picture was made and the day it was stored as digital data, and the two can differ."
+		},
+		{
+			"q": "Why is there no camera information in my photo?",
+			"a": "It may have been lost when a copy was saved, because a program can keep all the notes, some of them or none. Services for sharing photos may also remove a part or everything. Most older film cameras record neither the settings nor the date, so a scan of film has only the notes added during scanning."
+		}
+	]
+}

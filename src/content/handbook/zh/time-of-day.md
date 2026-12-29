@@ -24,9 +24,13 @@
 
 **太阳高。** 影子很短，落在东西下面。晴天时光线很强，阳光下和阴影里的差别很大。亮度变化得很慢：太阳在 60 度时，平地得到的光只有 30 度时的两倍左右（[晴空的数据表](https://stjarnhimlen.se/comp/radfaq.html)）。
 
-**太阳低。** 光从侧面来，所以影子拉长，质感显现出来。光一路上穿过了更多空气，蓝色少了很多，颜色变得更暖。太阳在 10 度时，光穿过的空气是从头顶照下来时的 [5.6 倍](https://en.wikipedia.org/wiki/Air_mass_(solar_energy))。直射的阳光也更弱，所以天空的光更多地填进阴影，[对比度会降低](https://en.wikipedia.org/wiki/Golden_hour_(photography))。日出后和日落前不久的这段时间，叫作黄金时刻。安德烈·柯特兹（André Kertész）在 [1924 年的一张乡村照片](https://clevelandart.org/art/2021.114)里，用的就是这样低的太阳。
+**太阳低。** 光从侧面来，所以影子拉长，质感显现出来。光一路上穿过了更多空气，蓝色少了很多，颜色变得更暖。太阳在 10 度时，光穿过的空气是从头顶照下来时的 [5.6 倍](https://en.wikipedia.org/wiki/Air_mass_(solar_energy))。直射的阳光也更弱，所以天空的光更多地填进阴影，[对比度会降低](https://en.wikipedia.org/wiki/Golden_hour_(photography))。
 
 [[edge]]
+
+日出后和日落前不久的这段时间，叫作黄金时刻。安德烈·柯特兹（André Kertész）在 [1924 年的一张乡村照片](https://clevelandart.org/art/2021.114)里，用的就是这样低的太阳。
+
+[[park]]
 
 在房屋或山丘之间，阳光最先离开地面，最后离开屋顶。
 

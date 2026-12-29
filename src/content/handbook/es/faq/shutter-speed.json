@@ -1,0 +1,25 @@
+{
+	"_source": "a5c2bdc3648d",
+	"items": [
+		{
+			"q": "¿Qué significa 1/250 en una cámara?",
+			"a": "Significa que la cámara recoge luz durante un segundo dividido entre 250. Cuanto mayor es el número que va después de la barra, más corto es el tiempo, así que 1/500 dura la mitad y deja entrar la mitad de luz. En muchas cámaras este ajuste lleva la marca S o Tv."
+		},
+		{
+			"q": "¿Qué velocidad de obturación uso para niños que corren o para un perro?",
+			"a": "No hay un número que sirva siempre, porque el rastro que queda en la foto depende de la velocidad, la distancia y la dirección. [El material didáctico de Nikon](https://static.nikonusa.com/pdf/nikonschool/sat.pdf) sugiere, por ejemplo, 1/250 para una persona que camina y 1/1000 para un ave en vuelo, así que para alguien que corre hace falta probablemente un tiempo más corto que 1/250. Alguien que viene de frente hacia ti deja un rastro más corto que alguien que cruza el encuadre."
+		},
+		{
+			"q": "¿Por qué salen movidas las personas y nítidos los edificios?",
+			"a": "Las personas se movieron mientras la cámara recogía luz, y los edificios y la cámara estaban quietos. Con un tiempo más corto las personas se ven más nítidas, y entra menos luz. Si los edificios también salen movidos, se movió la propia cámara, y de eso trata [Cámara estable](handbook:camera-shake)."
+		},
+		{
+			"q": "¿Cómo consigo el fondo en franjas detrás de un ciclista?",
+			"a": "Gira la cámara acompañando al ciclista mientras el obturador está abierto. El ciclista conserva entonces parte del detalle, y el fondo se convierte en franjas. El tiempo depende de la velocidad: puedes probar primero con 1/60 y luego con 1/30 y 1/15. Puede que muchas fotos no salgan bien."
+		},
+		{
+			"q": "¿Se puede quitar el desenfoque de movimiento al editar?",
+			"a": "Los programas pueden reducirlo un poco, y puede que dejen bordes falsos. El rastro se registró junto con lo que se movía, así que se queda en la imagen. Si la escena lo permite, repite la foto con un tiempo más corto."
+		}
+	]
+}

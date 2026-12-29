@@ -47,6 +47,8 @@ Odbicie lustrzane zamienia miejscami lewą i prawą stronę. Też niczego nie ob
 
 Potem 68 osób wybierało między obiema wersjami pokazanymi obok siebie. Hiszpanie, którzy czytają od lewej do prawej, w 58% przypadków wybierali wersję, w której zdjęcie biegnie w tę stronę. Marokańczycy, którzy czytają po arabsku od prawej do lewej, wybierali ją w 44% przypadków, a ten drugi wynik jest mniej pewny.
 
+[[siblings]]
+
 ## Co wypróbować
 
 - Obracaj jedno zdjęcie, aż jego najdłuższa linia będzie pozioma. Potem nazwij to, co zniknęło przy czterech krawędziach.

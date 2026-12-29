@@ -12,11 +12,34 @@ figures:
     caption:
       en: This is no war photo. It shows a window in Vienna, from the series Occupied Childhood on this site, about a childhood that war has put out of reach. The picture alone does not tell you that. The words of the series do.
       uk: Це не воєнне фото. На ньому вікно у Відні, знімок із серії «Окуповане дитинство» на цьому сайті, про дитинство, яке війна зробила недосяжним. Сам знімок цього не каже. Про це кажуть слова серії.
+  van:
+    kind: photo
+    image: work:fenton-van
+    alt: { en: "An old brown photo of a closed van like a big box, on large wooden wheels and without horses. The words Photographic van are painted on its side. A bearded man in a cap and a waistcoat sits at the front. Around it is bare, flat land.", uk: "Давнє коричнювате фото: закритий фургон, схожий на велику скриню, на великих дерев’яних колесах і без коней. На боці написано Photographic van. Спереду сидить бородатий чоловік у кашкеті й жилеті. Навколо гола рівнина." }
+    caption:
+      en: This is the van, photographed in Crimea in 1855. "Photographic van" is painted on its side, and Fenton's assistant Marcus Sparling sits at the front. Besides the darkroom it had a place to cook and a place to sleep.
+      uk: Це той самий фургон, знятий у Криму 1855 року. На боці написано «Photographic van» (фотографічний фургон), а спереду сидить помічник Фентона Маркус Спарлінг. Крім темної кімнати, у фургоні було місце, де готувати їжу, і місце, де спати.
+  road:
+    kind: pair
+    items:
+      - image: work:fenton-road-with-cannonballs
+        label: { en: Cannonballs on the road, uk: Ядра на дорозі }
+        alt: { en: "A dirt road runs between bare, stony slopes under an empty sky. Dark cannonballs are scattered across the road, and many more lie in the ditch to the left of it.", uk: "Ґрунтова дорога тягнеться між голими кам’янистими схилами під порожнім небом. По дорозі розкидані темні гарматні ядра, а в рові ліворуч від неї їх іще більше." }
+      - image: work:fenton-road-without-cannonballs
+        label: { en: No cannonballs on the road, uk: На дорозі ядер немає }
+        alt: { en: "The same road between the same slopes, seen from the same place. Here no cannonballs lie on the road. Many are in the ditch, and a few are on the slope at the left.", uk: "Та сама дорога між тими самими схилами, знята з того самого місця. Тут на дорозі немає ядер. Багато їх лежить у рові, а кілька на схилі ліворуч." }
+    caption:
+      en: Fenton took both pictures in Crimea on one day in 1855, from the same place. In both, many cannonballs lie in the ditch. Only one of them shows cannonballs on the road as well.
+      uk: Обидва знімки Фентон зробив у Криму одного дня 1855 року, з того самого місця. На обох у рові лежить багато гарматних ядер. Лише на одному вони лежать і на дорозі.
 sources:
   - { name: "Library of Congress 2017: Roger Fenton's photographs of the Crimean War", url: "https://blogs.loc.gov/picturethis/2017/03/witness-to-history-roger-fentons-photographs-of-the-crimean-war/" }
   - { name: "Harry Ransom Center 2010: Fenton's van and long exposures", url: "https://sites.utexas.edu/ransomcentermagazine/2010/11/02/fighting-heat-dust-and-glare-roger-fenton-and-the-first-photographic-documentation-during-the-crimean-war" }
   - { name: "Harry Ransom Center 2012: Fenton's two pictures of one road", url: "https://sites.utexas.edu/ransomcentermagazine/2012/03/15/morris-crimea/" }
   - { name: "Public Domain Review: Valley of the Shadow of Death, which picture came first", url: "https://publicdomainreview.org/collection/roger-fenton-valley-of-the-shadow-of-death/" }
+  - { name: "Roger Fenton, 1855: The artist's van, Library of Congress, copy on Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:The_artist%27s_van_LCCN2001697111.jpg" }
+  - { name: "Roger Fenton, 1855: the road with cannonballs, Library of Congress, copy on Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:The_valley_of_the_shadow_of_death,_35546u.tif" }
+  - { name: "Roger Fenton, 1855: the road without cannonballs, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Valley_of_the_Shadow_of_Death.jpg" }
+  - { name: "Roger Fenton, Wikipedia (his assistant Marcus Sparling)", url: "https://en.wikipedia.org/wiki/Roger_Fenton" }
   - { name: "US National Park Service: photography at Antietam", url: "https://www.nps.gov/anti/learn/historyculture/photography.htm" }
   - { name: "US National Archives 2013: the Gettysburg sharpshooter", url: "https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter/" }
   - { name: "International Center of Photography: Gerda Taro", url: "https://www.icp.org/browse/archive/constituents/gerda-taro" }

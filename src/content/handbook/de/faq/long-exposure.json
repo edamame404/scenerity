@@ -1,0 +1,25 @@
+{
+	"_source": "5063e11a9dac",
+	"items": [
+		{
+			"q": "Bei welcher Verschlusszeit sieht Wasser glatt aus?",
+			"a": "Das hängt davon ab, wie schnell sich das Wasser bewegt, eine einzige Zeit passt also nicht überall. Ein Fotograf, den Nikon zitiert, schlägt eine Viertel- bis eine halbe Sekunde für einen See vor, der nur schimmert, und 15 bis 30 Sekunden für langsame, ruhige Wellen. Das ist die Praxis eines einzelnen Menschen. Es wurde keine Studie dazu gefunden, ob Menschen glattes Wasser lieber mögen als eingefrorenes."
+		},
+		{
+			"q": "Warum ist mein Foto bei der Langzeitbelichtung ganz weiß?",
+			"a": "Es kam zu viel Licht herein: Der Schritt von 1/125 Sekunde auf 8 Sekunden lässt etwa 1000-mal so viel herein. Eine kleinere Öffnung und ein niedriger ISO-Wert nehmen einen Teil davon zurück, und den Rest kann ein [dunkler Filter (ND)](handbook:filters) übernehmen. Ein Filter mit der Aufschrift ND1000 hält ungefähr so viel zurück, das sind zehn Blendenstufen, und jede Stufe halbiert das Licht."
+		},
+		{
+			"q": "Geht eine Langzeitbelichtung auch ohne Stativ?",
+			"a": "Ja, wenn die Kamera auf etwas Festem liegt, etwa auf einer Mauer oder einem Tisch. Mit Fernauslöser oder Selbstauslöser bewegt Ihr Finger sie nicht. In den Händen bewegt sie sich während dieser Sekunden, und dann verwischen auch unbewegte Dinge. Für den Nachtmodus auf dem iPhone empfiehlt Apple ein Stativ oder eine feste, sichere Unterlage."
+		},
+		{
+			"q": "Warum kann ich nach einer Langzeitbelichtung nicht gleich weiterfotografieren?",
+			"a": "Vielleicht entfernt die Kamera noch das Rauschen aus dem letzten Foto, und das kann so lange dauern wie die Belichtung selbst. Die Einstellung heißt Rauschreduzierung bei Langzeitbelichtung. Mit der Canon EOS R6 Mark II können Sie erst wieder fotografieren, wenn das erledigt ist. Die Funktion lässt sich im Menü ausschalten, und dann bleiben womöglich helle Pünktchen im Foto."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen Bulb und Time?",
+			"a": "Bei Bulb (B) bleibt der Verschluss offen, solange Sie die Taste gedrückt halten. Bei Time (T) öffnet ihn an manchen Kameras ein Druck, und ein zweiter schließt ihn. An anderen wählen Sie bei T mit dem Rad eine lange Zeit. Beide sind für Belichtungen gedacht, die länger als etwa 30 Sekunden dauern. Dort enden die gewöhnlichen Einstellungen vieler Kameras."
+		}
+	]
+}

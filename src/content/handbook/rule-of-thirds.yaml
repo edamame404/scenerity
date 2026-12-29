@@ -45,7 +45,16 @@ figures:
     caption:
       en: One leaf in three places. Between the two crops only the place of the leaf changes; its size stays the same.
       uk: Один листок у трьох місцях. Між двома обрізаними варіантами змінюється лише місце листка, а його розмір той самий.
+  smith:
+    kind: photo
+    image: work:smith-rule-of-thirds
+    draw: [{ box: [0.367, 0.02, 0.262, 0.056] }]
+    alt: { en: "Part of an old printed page in English. A drawn box marks the words Rule of thirds in the first line.", uk: "Частина старої друкованої сторінки англійською. Намальована рамка позначає в першому рядку слова Rule of thirds, правило третин." }
+    caption:
+      en: Part of page 16 of Smith's book, Remarks on Rural Scenery. He names the rule in the first line and adds "if I may be allowed so to call it". Below that he gives the sky about two thirds of a landscape, or about one third.
+      uk: Частина сторінки 16 з книжки Сміта Remarks on Rural Scenery. У першому рядку він називає правило, Rule of thirds, і додає «якщо мені дозволено так його назвати». Нижче він відводить небу близько двох третин пейзажу або близько однієї.
 sources:
+  - { name: "John Thomas Smith, Remarks on Rural Scenery, 1797, page 16, scan of the Getty Research Institute", url: "https://archive.org/details/remarksonruralsc00smit/page/16/mode/1up" }
   - { name: "Rule of thirds, Wikipedia (Smith 1797, Field 1845, Amirshahi and others 2014)", url: "https://en.wikipedia.org/wiki/Rule_of_thirds" }
   - { name: "Palmer Lab, University of California, Berkeley: spatial composition", url: "https://palmerlab.berkeley.edu/spatial.html" }
   - { name: "Hoh, Zhang and Dodgson 2023: thirds or centre, 117 people (poster)", url: "https://fanglue.github.io/papers/AsiaPoster.pdf" }

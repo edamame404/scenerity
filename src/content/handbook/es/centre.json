@@ -1,5 +1,5 @@
 {
-	"_source": "21c2888e9b7a",
+	"_source": "1c40f82d2177",
 	"title": "Centro",
 	"summary": "El motivo está en el centro o en una de las líneas centrales. En pruebas con imágenes de un solo objeto, este fue el sitio que la gente eligió más a menudo.",
 	"figures.angel.caption": "La línea vertical del centro atraviesa la estatua, por un lado de la cabeza. Las manos juntas quedan un poco a la derecha de esa línea, al 53 % del ancho.",
@@ -14,5 +14,7 @@
 	"figures.plane.steps.2.alt": "Un recorte del mismo tamaño, con el avión sobre la línea horizontal del centro, a medio camino entre el borde izquierdo y el centro. El morro apunta a la derecha, hacia la parte ancha del cielo.",
 	"figures.plane.steps.2.note": "El avión está al 25 % del ancho. Delante tiene más o menos el triple de cielo que detrás.",
 	"figures.plane.edit": "dos recortes de la misma foto, ambos del mismo tamaño. Cada uno conserva el 49 % de la foto publicada.",
-	"figures.plane.caption": "Un avión en tres sitios. Entre los dos recortes solo cambia su posición a lo ancho del encuadre."
+	"figures.plane.caption": "Un avión en tres sitios. Entre los dos recortes solo cambia su posición a lo ancho del encuadre.",
+	"figures.zebra.alt": "Un cuadro antiguo: una cebra en un bosque oscuro, vista de lado y mirando a la izquierda, con árboles a ambos lados. Una línea vertical en el centro del cuadro atraviesa su cuerpo. Detrás de la cola hay un poco más de espacio que delante del hocico.",
+	"figures.zebra.caption": "La línea vertical del centro atraviesa el cuerpo de la cebra. Delante queda libre alrededor del 26 % del ancho y detrás alrededor del 31 %, mientras que los animales del estudio tenían de media un poco más de espacio delante. En el caso de Stubbs, el estudio midió grabados, y este cuadro es un ejemplo elegido para esta página."
 }

@@ -1,0 +1,21 @@
+{
+	"_source": "b40d33f6cada",
+	"items": [
+		{
+			"q": "Pourquoi ma photo de paysage paraît-elle plate ?",
+			"a": "Elle ne montre peut-être qu’un seul plan, par exemple des collines lointaines sans rien de proche, et cela donne peu de signes de profondeur. Une branche, un mur ou une fleur près de l’appareil ajoute un deuxième plan. Cet élément cache aussi quelque chose derrière lui et prend une partie de l’attention."
+		},
+		{
+			"q": "Pourquoi les montagnes au loin sont-elles bleues sur les photos ?",
+			"a": "L’air entre vous et les montagnes diffuse la lumière, et plus il y a d’air, plus les choses pâlissent. Elles perdent du contraste et de la couleur, et deviennent souvent bleutées. C’est ce qu’on appelle la perspective aérienne. Par temps clair, une colline lointaine garde davantage sa propre couleur."
+		},
+		{
+			"q": "Faut-il un premier plan, un plan intermédiaire et un arrière-plan dans chaque photo ?",
+			"a": "Non, une photo peut avoir les trois ou un seul. Une chose proche aide à montrer la profondeur et prend de la place ; sans elle, la photo paraît plus plate et laisse la partie lointaine remplir davantage l’image. On n’a trouvé aucune étude qui teste si les gens préfèrent les photos à trois plans."
+		},
+		{
+			"q": "Quelle est la différence entre la profondeur et la profondeur de champ ?",
+			"a": "La profondeur est l’impression que, dans une photo plate, certaines choses sont proches et d’autres lointaines. Elle vient de signes comme le chevauchement, la taille et la brume. La [profondeur de champ](handbook:depth-of-field) concerne la netteté : elle dit jusqu’où s’étend la partie nette, du plus près au plus loin. Un mur photographié bien en face peut être net partout et paraître plat quand même."
+		}
+	]
+}

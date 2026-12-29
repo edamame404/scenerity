@@ -1,7 +1,9 @@
 {
-	"_source": "f197b11cd408",
+	"_source": "aa53f3cf6ad8",
 	"title": "Simetria dinâmica e as linhas inclinadas do próprio quadro",
 	"summary": "Linhas traçadas a partir dos cantos do quadro se encontram em lugares que mudam com o formato dele. As afirmações sobre a origem antiga do método estão desacreditadas.",
+	"figures.hambidge.alt": "A parte de cima de uma folha de rosto antiga, em letras maiúsculas pretas: Dynamic Symmetry, The Greek Vase, by Jay Hambidge. Mais abaixo, à direita, há o desenho, em linhas finas, de um retângulo na vertical. Uma linha liga o canto inferior esquerdo ao superior direito. Uma segunda linha começa no canto superior esquerdo, cruza a primeira e termina no lado direito, um pouco abaixo do meio.",
+	"figures.hambidge.caption": "A folha de rosto do livro em que Jay Hambidge descreveu a simetria dinâmica, em 1920. O pequeno desenho mostra uma diagonal e uma recíproca, a linha que sai do canto superior esquerdo. Elas se cruzam em ângulo reto.",
 	"figures.swan.steps.0.label": "Duas diagonais",
 	"figures.swan.steps.0.alt": "Um cisne branco em água preta ao lado de uma passarela, com as duas linhas de canto a canto. Uma delas atravessa o corpo do cisne, a outra passa abaixo da passarela inclinada.",
 	"figures.swan.steps.0.note": "As diagonais têm inclinação de 33,7 graus. O corrimão da passarela tem cerca de 31, e a borda inferior do guarda-corpo, cerca de 40.",
@@ -22,5 +24,7 @@
 	"figures.dragonfly.steps.2.alt": "A mesma libélula em um quadrado. Restam só duas linhas, de canto a canto, que se cruzam no meio do quadro, logo acima do corpo da libélula.",
 	"figures.dragonfly.steps.2.note": "As duas linhas mais curtas se juntam e formam a segunda diagonal, e os dois olhos se encontram no meio.",
 	"figures.dragonfly.edit": "cortada em 16:9, o que conserva 84% da foto publicada, e em um quadrado, que conserva dois terços.",
-	"figures.dragonfly.caption": "O triângulo áureo em três formatos de quadro. A borda de cima do corrimão tem inclinação de cerca de 25 graus nos três, e as linhas desenhadas giram quando o quadro muda."
+	"figures.dragonfly.caption": "O triângulo áureo em três formatos de quadro. A borda de cima do corrimão tem inclinação de cerca de 25 graus nos três, e as linhas desenhadas giram quando o quadro muda.",
+	"figures.bellows.alt": "Uma pintura de uma quadra de tênis verde, vista um pouco de cima. Embaixo, à direita, um jogador de roupa clara dá um passo largo e estende o braço com a raquete. Atrás da quadra há fileiras de espectadores sentados, alguns com sombrinhas. Mais ao fundo há gramados, árvores escuras e um prédio comprido e baixo, sob um céu nublado com raios de luz. Algumas das figuras à esquerda estão só esboçadas na tela sem tinta.",
+	"figures.bellows.caption": "Uma partida de tênis pintada por George Bellows em 1920. A National Gallery of Art, em Washington, escreve que as pinturas de tênis dele usam o sistema de Hambidge. Não foi verificado por onde passam as linhas do sistema nesta pintura, por isso nenhuma foi desenhada."
 }

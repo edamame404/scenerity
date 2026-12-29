@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Is there a right shape for a histogram?",
+			"a": "No shape is a goal, because the chart only shows how much of each tone the photo holds. Snow pushes it to the right and a street at night to the left, while fog makes one narrow hill in the middle. In a study with 24 people the authors wrote that the histogram alone does not give enough information about the exposure of a photo."
+		},
+		{
+			"q": "Why do parts of my photo blink on the camera screen?",
+			"a": "The blinking marks areas that are almost pure white or almost pure black, where detail may be lost. Some cameras colour these areas instead, and the OM System OM-1 Mark II lets you set where the warning starts. On most cameras it is worked out from the finished picture, so a RAW file may still hold detail there."
+		},
+		{
+			"q": "What are the stripes on bright areas of the camera screen?",
+			"a": "They are a warning called zebra: the camera draws stripes over every part that is brighter than a level you choose. The pattern comes from video cameras. Stripes alone don't tell you that detail is lost, since you set the level yourself."
+		},
+		{
+			"q": "Why did a red flower lose its detail when the histogram looks fine?",
+			"a": "A chart of brightness alone can miss a single colour that has reached its limit, such as the red in a flower. The petals then lose detail although nothing shows at the edge of the chart. Separate charts for red, green and blue reveal it, if your camera or editor has them."
+		}
+	]
+}

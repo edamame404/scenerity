@@ -8,9 +8,11 @@ Sujeta una cámara y gírala como un volante. Ese giro es la inclinación de la 
 
 **Un giro pequeño** mueve los extremos de una línea larga. Con una inclinación de 1 grado, un extremo de una línea que cruza todo el encuadre queda más alto que el otro: la diferencia es de alrededor del 1,7 % del ancho del encuadre. En una foto de 6000 píxeles de ancho son unos 100 píxeles.
 
+[[two]]
+
 **Un giro grande** cambia toda la imagen. Las cosas verticales se inclinan y el suelo parece deslizarse. En el cine, el plano holandés se usa para que una escena resulte inquietante.
 
-[[two]]
+[[street]]
 
 ## Lo que cuesta
 
@@ -38,7 +40,7 @@ Además, el giro mueve todas las líneas a la vez. Si una orilla está a nivel y
 
 ## Qué encontraron los estudios
 
-La gente juzga con más exactitud las líneas horizontales y verticales que las inclinadas. En las pruebas, los errores fueron entre dos y cuatro veces mayores a 45 grados (efecto oblicuo). Es una de las razones por las que un mar ligeramente inclinado se nota más que una pequeña diferencia en la pendiente de un tejado.
+La gente juzga con más exactitud las líneas horizontales y verticales que las inclinadas. En las pruebas, a 45 grados los errores fueron entre el doble y el cuádruple de grandes (efecto oblicuo). Es una de las razones por las que un mar ligeramente inclinado se nota más que una pequeña diferencia en la pendiente de un tejado.
 
 [En un estudio](https://doi.org/10.1068/p2352), la gente prefirió los cuadros de Mondrian con sus líneas horizontales y verticales a esos mismos cuadros girados de modo que las líneas quedaran inclinadas.
 

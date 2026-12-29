@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Why do my phone photos look different from what I saw?",
+			"a": "The computer in the phone changes the picture before you see it. It can join several frames into one, and it can add blur behind a person. In October 2026 YouGov asked 2,115 adults in the UK, and 57 percent said that a phone photo had looked significantly different from what they saw. A phone maker paid for that survey."
+		},
+		{
+			"q": "How do I turn off HDR on an iPhone?",
+			"a": "On the iPhone 11 and 12 models and the second iPhone SE, open Settings, then Camera, and turn off Smart HDR. With Smart HDR off, the HDR button on the camera screen switches HDR on and off. HDR blends several photos of different brightness into one. [Apple's page](https://support.apple.com/guide/iphone/adjust-hdr-camera-settings-iph2cafe2ebc/ios) names no such switch for later models."
+		},
+		{
+			"q": "Are phone photos of the Moon real?",
+			"a": "Such a photo starts from real frames, and on some phones a program then changes them. Samsung says that its phones since the Galaxy S21 join more than ten images, and that a trained program removes noise and enhances the details. If clouds cover the Moon, the phone does not recognise it. Turning off Scene Optimiser in the camera settings gives a photo without this help."
+		},
+		{
+			"q": "Does a phone camera smooth my skin by itself?",
+			"a": "Some phones can smooth skin, and it depends on the model and its settings. Apple says that its adjustable portrait light can brighten and smooth facial features, and that you can change it after the photo is taken. Google wrote in 2020 that face retouching is off at first, starting with the Pixel 4a and 5. In your own settings, look for words such as retouch or beauty."
+		}
+	]
+}

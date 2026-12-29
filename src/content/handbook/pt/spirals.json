@@ -1,5 +1,5 @@
 {
-	"_source": "244d37b3eccc",
+	"_source": "5ab93f7c0f58",
 	"title": "Espirais",
 	"summary": "Uma curva que gira em torno de um centro enquanto se afasta dele. Há vários tipos, e uma das fotos daqui mostra como testar se uma espiral é áurea.",
 	"figures.scrolls.caption": "Duas volutas esculpidas, cada uma com uma espiral pequena no alto e uma maior embaixo. Cada espiral tem um par do outro lado da janela, que gira no sentido contrário.",
@@ -14,5 +14,7 @@
 	"figures.kinds.steps.2.note": "Uma espiral áurea. Uma volta a deixa quase sete vezes mais perto do centro, por isso ela corta a escultura.",
 	"figures.kinds.edit": "um corte. As espirais desenhadas foram achatadas em uma oval, porque a foto foi tirada de baixo.",
 	"figures.kinds.caption": "A espiral inferior esquerda da mesma foto com três curvas sobre ela. A oval foi ajustada à escultura, portanto as curvas desenhadas são aproximadas.",
-	"figures.stairs.caption": "A linha acompanha a borda externa da escada, e o círculo marca onde os degraus de cima se juntam. O quadro mostra menos de uma volta, o que é pouco para dizer qual é o tipo de curva."
+	"figures.stairs.caption": "A linha acompanha a borda externa da escada, e o círculo marca onde os degraus de cima se juntam. O quadro mostra menos de uma volta, o que é pouco para dizer qual é o tipo de curva.",
+	"figures.fifteen.alt": "Quinze espirais desenhadas com uma linha preta fina sobre fundo branco, em cinco fileiras de três. Na fileira de cima, as distâncias entre as voltas são iguais. A cada fileira abaixo, a linha se abre mais rápido, e na última uma voltinha minúscula é seguida de uma única volta larga.",
+	"figures.fifteen.caption": "As 15 espirais deste estudo. Cada fileira é de um tipo, com a uniforme no alto e a áurea embaixo. Nas três fileiras entre elas, as voltas se alargam mais rápido de uma fileira para a outra."
 }

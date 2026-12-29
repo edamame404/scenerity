@@ -1,0 +1,21 @@
+{
+	"_source": "c389567a0e4e",
+	"items": [
+		{
+			"q": "Jak powinien wyglądać prawidłowy histogram?",
+			"a": "Żaden kształt nie jest celem, bo wykres pokazuje tylko, ile jest na zdjęciu każdego tonu. Śnieg przesuwa go w prawo, nocna ulica w lewo, a mgła tworzy jedno wąskie wzniesienie pośrodku. W badaniu z udziałem 24 osób autorzy napisali, że sam histogram nie daje wystarczających informacji o ekspozycji zdjęcia."
+		},
+		{
+			"q": "Dlaczego części zdjęcia migają na ekranie aparatu?",
+			"a": "Miganie zaznacza obszary prawie czysto białe albo prawie czysto czarne, w których szczegóły mogły przepaść. Niektóre aparaty zamiast tego je kolorują, a w OM System OM-1 Mark II można ustawić, od jakiego poziomu pojawia się ostrzeżenie. W większości aparatów powstaje ono na podstawie gotowego obrazu, więc w pliku RAW mogą nadal być tam szczegóły."
+		},
+		{
+			"q": "Co oznaczają paski na jasnych miejscach ekranu aparatu?",
+			"a": "To ostrzeżenie zwane zebrą: aparat rysuje paski na każdym fragmencie jaśniejszym niż wybrany przez ciebie poziom. Ten wzór pochodzi z kamer wideo. Same paski nie mówią, że szczegóły przepadły, bo poziom ustawiasz samodzielnie."
+		},
+		{
+			"q": "Dlaczego czerwony kwiat stracił szczegóły, choć histogram wygląda dobrze?",
+			"a": "Wykres samej jasności może nie pokazać, że jeden kolor doszedł do granicy, na przykład czerwień kwiatu. Płatki tracą wtedy szczegóły, choć przy krawędzi wykresu nic nie widać. Pokazują to osobne wykresy dla czerwonego, zielonego i niebieskiego, jeśli ma je twój aparat albo program do obróbki."
+		}
+	]
+}

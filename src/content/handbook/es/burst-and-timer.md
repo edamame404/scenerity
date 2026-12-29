@@ -32,6 +32,8 @@ Calcula hacia atrás a partir del vídeo que quieres. Es frecuente que un vídeo
 
 **El intervalo entre fotos.** Un intervalo corto da un movimiento más fluido y más archivos. En una guía de Nikon, un fotógrafo captó las nubes sobre unas colinas a una foto por segundo, con la cámara ajustada a 900 intervalos, que son 15 minutos.
 
+[[cloud]]
+
 **Un vídeo terminado o fotos sueltas.** Algunas cámaras unen ellas mismas las fotos y conservan solo el vídeo. Con el disparo a intervalos conservas todas las fotos, puedes editar cada una y unirlas después en un ordenador.
 
 **La luz que cambia.** Con ajustes fijos, una nube que tapa el sol oscurece una parte del vídeo. Con exposición automática, la luminosidad puede dar saltos de una foto a otra. Algunas cámaras pueden igualarla (suavizado de exposición en Nikon).

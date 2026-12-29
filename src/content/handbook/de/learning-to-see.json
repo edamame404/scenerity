@@ -1,5 +1,5 @@
 {
-	"_source": "bf2469120793",
+	"_source": "0b5158980c4f",
 	"title": "Sehen lernen",
 	"summary": "Bemerken lässt sich üben, mit Kamera oder ohne. Kleine Übungen für ein Foto, eine Straße und ein Fenster und was Studien über Hinschauen und Erinnern sagen.",
 	"figures.door.steps.0.label": "Erster Blick",
@@ -13,9 +13,17 @@
 	"figures.door.steps.2.note": "Der Fleck hat die Form eines Sprossenfensters. Das Fenster selbst ist nicht im Bild.",
 	"figures.door.edit": "im zweiten Schritt ist das Foto auf seinen unteren mittleren Teil zugeschnitten.",
 	"figures.door.caption": "Ein Eingang in Florenz, dreimal betrachtet. Jedes Mal ist die Frage eine andere.",
+	"figures.ten-things.alt": "Eine gemalte Winterszene, von oben gesehen: eine weite Eisfläche mit sehr vielen kleinen Figuren. Sie laufen Schlittschuh, stehen in Gruppen und tragen Lasten, eine liegt auf dem Eis, und ein Pferd zieht einen roten Schlitten. Links sind Backsteinhäuser, eine Kirche, kahle Bäume mit Vögeln und auf dem Schnee ein Brett, das mit einem Stock abgestützt ist.",
+	"figures.ten-things.caption": "Ein Gemälde, um 1608 entstanden und für diesen Artikel als Beispiel ausgewählt, an dem sich die Übung ausprobieren lässt. Auf dem Eis laufen Menschen Schlittschuh, spielen und fallen hin. Auch in den Fenstern, in den Bäumen und am Himmel gibt es etwas zu finden.",
 	"figures.updown.items.0.label": "Oben",
 	"figures.updown.items.0.note": "Zwei Traumfänger hängen hinter den Stäben eines Balkons.",
 	"figures.updown.items.1.label": "Unten",
 	"figures.updown.items.1.note": "Der Schatten eines Seilnetzes liegt auf feinem Kies.",
-	"figures.updown.caption": "Zwei Fotos, bei denen die Kamera nicht auf Augenhöhe geradeaus zeigte, einmal nach oben und einmal nach unten."
+	"figures.updown.caption": "Zwei Fotos, bei denen die Kamera nicht auf Augenhöhe geradeaus zeigte, einmal nach oben und einmal nach unten.",
+	"figures.whole-and-part.items.0.label": "Der ganze Gegenstand",
+	"figures.whole-and-part.items.0.alt": "Ein bemalter Tonkrug mit Henkel vor grauem Hintergrund, vom Rand bis zum Fuß vollständig im Bild. Auf den Krug sind laufende Kentauren, Musterbänder und Rinder mit Hörnern gemalt, überwiegend in Schwarz.",
+	"figures.whole-and-part.items.1.label": "Ein Teil",
+	"figures.whole-and-part.items.1.alt": "Ein kleiner Teil desselben Krugs füllt das Bild: ein laufender Kentaur, halb Mann, halb Pferd, und darunter die Bänder aus Punkten und Linien.",
+	"figures.whole-and-part.edit": "das zweite Bild ist aus dem ersten ausgeschnitten.",
+	"figures.whole-and-part.caption": "Zwei Aufgaben aus dieser Museumsstudie: einen Gegenstand als Ganzes zu fotografieren und auf einen Teil davon zu zoomen. Dieser Krug kam in der Studie nicht vor und ist nur ein Beispiel."
 }

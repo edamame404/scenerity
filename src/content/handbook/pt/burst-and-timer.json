@@ -1,5 +1,5 @@
 {
-	"_source": "e2aa3c31f346",
+	"_source": "64fc1657666d",
 	"title": "Uma foto, disparo contínuo ou temporizador",
 	"summary": "O disparo contínuo dá mais momentos para escolher e mais arquivos para separar. O temporizador permite soltar a câmera.",
 	"figures.gull.items.0.label": "Primeiro clique",
@@ -7,5 +7,15 @@
 	"figures.gull.items.1.label": "Segundo clique",
 	"figures.gull.items.1.note": "A gaivota chegou à borda direita, que corta o bico e uma das asas.",
 	"figures.gull.caption": "Duas fotos seguidas, com menos de um segundo entre elas. A câmera estava ajustada para uma foto a cada clique, portanto isto não é disparo contínuo. A câmera também girou entre uma e outra, e isso mudou a placa de lugar. A primeira é a versão do álbum e parece mais clara; a segunda saiu direto da câmera.",
-	"figures.sparrows.caption": "Pardais em um prato que alguém deixou para trás. Cabeças e caudas se viram de um momento para outro, e duas fotos feitas com pouco intervalo podem ser diferentes. Não se sabe se esta foi uma foto única ou parte de um disparo contínuo."
+	"figures.sparrows.caption": "Pardais em um prato que alguém deixou para trás. Cabeças e caudas se viram de um momento para outro, e duas fotos feitas com pouco intervalo podem ser diferentes. Não se sabe se esta foi uma foto única ou parte de um disparo contínuo.",
+	"figures.cloud.steps.0.label": "Início do filme",
+	"figures.cloud.steps.0.alt": "Uma grande nuvem branca com a ponta direita afilada, acima de árvores e de uma serra distante. O sol brilha no alto, à direita.",
+	"figures.cloud.steps.0.note": "À direita a nuvem termina em ponta. O sol ainda está no quadro, junto à borda de cima.",
+	"figures.cloud.steps.1.label": "10 segundos de filme",
+	"figures.cloud.steps.1.alt": "A mesma vista. A ponta direita da nuvem está mais alta, arredondada e desfiada. Do sol só se vê ainda uma pequena parte na borda de cima.",
+	"figures.cloud.steps.1.note": "A ponta direita da nuvem ficou redonda e desfiada.",
+	"figures.cloud.steps.2.label": "20 segundos de filme",
+	"figures.cloud.steps.2.alt": "A mesma vista. A nuvem chega à borda de cima e ali se desfaz em pedacinhos. Do sol resta só o brilho no canto, e uma nuvem branca e achatada está acima das árvores à direita.",
+	"figures.cloud.steps.2.note": "A nuvem chega à borda de cima, e o sol saiu do quadro. As árvores estão onde estavam.",
+	"figures.cloud.caption": "Três momentos de um time-lapse de outra pessoa, que fez uma foto a cada 4 segundos. Entre um momento e o seguinte há cerca de 16 minutos. Isso é um cálculo: 10 segundos de filme com 24 imagens por segundo são 240 fotos."
 }

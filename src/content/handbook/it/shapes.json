@@ -1,5 +1,5 @@
 {
-	"_source": "b1baf9e29fed",
+	"_source": "064f9fac041f",
 	"title": "Cerchi, rettangoli e altre forme",
 	"summary": "Un cerchio visto di sbieco diventa un ovale, e un rettangolo prende angoli disuguali. In molte prove le forme rotonde sono piaciute un po’ più di quelle spigolose, ma non in tutti i casi.",
 	"figures.round.items.0.label": "Visto dall’alto",
@@ -12,5 +12,9 @@
 	"figures.lilies.caption": "La foglia davanti, con il contorno disegnato, è alta un po’ più della metà della sua larghezza. Quella molto più indietro è alta circa un terzo della sua larghezza, perché la fotocamera la vede da un angolo più basso.",
 	"figures.building.caption": "Aperture come quella in alto si costruiscono di solito ad angolo retto. Vista dal basso e di lato, il suo contorno ha angoli di circa 99, 86, 91 e 84 gradi. La torre rotonda sotto è un cilindro, con due lati dritti e la cima curva.",
 	"figures.barrier.caption": "La faccia blu di questa sbarra da parcheggio ha otto angoli, come un rettangolo con gli angoli tagliati. Si vede anche il fianco della scatola, e così appare come un oggetto solido.",
-	"figures.chimneys.caption": "Le sfere sembrano rotonde anche se la fotocamera è più in basso. I comignoli si stringono verso l’alto come coni, ma hanno facce piatte che si incontrano lungo gli spigoli, quindi sono più vicini a piramidi."
+	"figures.chimneys.caption": "Le sfere sembrano rotonde anche se la fotocamera è più in basso. I comignoli si stringono verso l’alto come coni, ma hanno facce piatte che si incontrano lungo gli spigoli, quindi sono più vicini a piramidi.",
+	"figures.living-rooms.alt": "Quattro versioni dello stesso soggiorno, create al computer, su due file da due. A sinistra le finestre e il quadro alla parete sono rettangolari, e le sedie, i tavoli e i divani hanno bordi dritti e spigoli. A destra le finestre sono arrotondate in alto, il quadro è rotondo e i mobili hanno linee curve.",
+	"figures.living-rooms.caption": "Quattro delle 20 immagini dello studio del 2022: a sinistra stanze spigolose, a destra stanze arrotondate. Le due in alto sono in stile moderno, le due in basso in stile classico. Le lettere sono le sigle usate nello studio.",
+	"figures.bouba-kiki.alt": "Due forme grigie dal contorno scuro, una accanto all’altra. Quella a sinistra è una stella con sette punte aguzze di lunghezza diversa, quella a destra una macchia con sette bracci arrotondati.",
+	"figures.bouba-kiki.caption": "La maggior parte delle persone ha abbinato «kiki» a una forma come quella a sinistra e «bouba» a una come quella a destra. Lo studio mostrava due forme nere con contorni quasi uguali a questi."
 }

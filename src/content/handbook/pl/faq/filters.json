@@ -1,0 +1,25 @@
+{
+	"_source": "a0338e4bc5d7",
+	"items": [
+		{
+			"q": "Jak pozbyć się odbić w szybie albo na wodzie?",
+			"a": "Osłabia je filtr polaryzacyjny: obracasz go w oprawie i patrzysz na obraz. Działa najsilniej, gdy patrzysz na powierzchnię pod kątem około 30 do 40 stopni. Bez filtra możesz obejść to miejsce albo przykucnąć i obserwować, jak zmienia się odbicie."
+		},
+		{
+			"q": "Czym się różni filtr szary (ND) od polaryzacyjnego?",
+			"a": "Filtr szary jest równomiernie ciemny, więc do aparatu dociera mniej światła i zdjęcie potrzebuje dłuższego czasu albo większego otworu. Filtr polaryzacyjny usuwa część odbić i może przyciemnić niebieskie niebo. Zabiera też do dwóch stopni światła, więc i z nim zdjęcie może wymagać dłuższego czasu."
+		},
+		{
+			"q": "Co oznaczają liczby na filtrach ND?",
+			"a": "Liczba mówi, ile razy mniej światła przechodzi przez filtr: ND8 przepuszcza jedną ósmą, czyli zabiera 3 stopnie, a jeden stopień to o połowę mniej światła. ND64 to 6 stopni, a ND1000 to 10. Na niektórych filtrach jest inna liczba, która znaczy to samo: 0,9 to ND8."
+		},
+		{
+			"q": "Czy filtr polaryzacyjny można zastąpić obróbką zdjęcia?",
+			"a": "Tylko częściowo. Canon pisze, że żaden program nie odtworzy tego, co robi filtr polaryzacyjny, przede wszystkim z odbiciami. Niebo można później przyciemnić za pomocą maski ([zmiana tylko jednej części](handbook:local-edits)), jeśli w jego jasnych częściach są jeszcze szczegóły."
+		},
+		{
+			"q": "Czy można bezpiecznie patrzeć na słońce przez filtr ND?",
+			"a": "Nie, patrzenie na słońce przez ciemny filtr fotograficzny nie jest bezpieczne. Może on przepuszczać podczerwień i ultrafiolet, a tego światła oczy prawie nie widzą albo nie widzą go wcale. Ciemny obraz nie znaczy, że oko jest chronione."
+		}
+	]
+}

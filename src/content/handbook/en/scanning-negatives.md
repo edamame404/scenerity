@@ -16,6 +16,8 @@ Scanners are sold with a number of pixels per inch of film (ppi, often called dp
 - Epson V850 flatbed: 6400 on the box, about 2300 found, or about 2600 with other software.
 - Plustek 8200i film scanner: 7200 on the box, about 3250 found, and only when scanning at 7200.
 
+[[bars]]
+
 Both results come from one website. The Plustek figure was measured on the model before, which has the same hardware.
 
 [[detail]]

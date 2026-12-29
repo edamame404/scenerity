@@ -1,5 +1,5 @@
 {
-	"_source": "7e7db4ff61d4",
+	"_source": "87869431c75d",
 	"title": "Światło w ciągu dnia i nocy",
 	"summary": "Niskie słońce daje długie cienie i cieplejszy kolor, chmury wyrównują światło, a nocą jego rolę przejmują lampy. Złota godzina nie ma jednej definicji.",
 	"figures.shadows.items.0.label": "Krótki cień",
@@ -8,6 +8,8 @@
 	"figures.shadows.items.1.note": "Cień ciągnie się od stóp do brzegu alejki po prawej. Alejkę przecinają też cienie rzeczy spoza zdjęcia.",
 	"figures.shadows.caption": "Im wyżej stoi słońce, tym krótszy cień tej samej rzeczy. To dwa różne miejsca i dla żadnego nie zapisano godziny.",
 	"figures.edge.caption": "Niebo jest u góry bladofioletowoniebieskie, a nad wzgórzami prawie białe. Jest dużo jaśniejsze niż ziemia, która zrobiła się niemal czarna. Pory dnia nie zapisano.",
+	"figures.park.alt": "Stare, brązowawe zdjęcie zrobione z góry. Mężczyzna i kobieta idą jasną alejką między trawnikiem a jeziorem, obok dużej wierzby. Ich cienie i cień pnia ciągną się po alejce w stronę lewego dolnego rogu.",
+	"figures.park.caption": "Park w Los Angeles około 1919 roku, sfotografowany przez Taizo Kato. Cienie dwojga ludzi i pnia drzewa ciągną się daleko po alejce, co wskazuje na niskie słońce. Godzina nie jest znana.",
 	"figures.street.caption": "Słońce oświetla część wyższych pięter, a dolna część domu jest w cieniu. Linia biegnie wzdłuż fragmentu granicy między nimi. Pory dnia nie zapisano.",
 	"figures.blue.caption": "Niebo jest głęboko niebieskie i wciąż jaśniejsze niż domy, które są prawie czarne. Lampy świecą już jasno. Godziny nie zapisano, a kolor na zdjęciu nie dowodzi, która była godzina.",
 	"figures.clouds.caption": "Małe chmury nisko na niebie mają ciepły kolor, a niektóre odbijają się w szkle. Na budynkach nie widać bezpośredniego słońca. Pory dnia nie zapisano.",

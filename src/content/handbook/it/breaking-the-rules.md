@@ -2,13 +2,21 @@
 
 Le regole della fotografia sono abitudini. Qualcuno ha notato che un certo modo di lavorare dà spesso un’immagine chiara, l’ha scritto, e altri l’hanno ripetuto. Nel 1869 Henry Peach Robinson diceva ai fotografi di tenere [l’orizzonte](handbook:horizon-placement) lontano dalla metà e chiamava [il centro](handbook:centre) la parte più debole dell’immagine. Un manuale Kodak, letto qui in una copia del 1922, dice che la fotocamera va tenuta in piano, perché gli edifici non pendano.
 
+[[house]]
+
 Ecco sette fotografi, donne e uomini, che hanno messo da parte un’abitudine di questo tipo. Solo la prima di queste opere si può mostrare qui liberamente. Le altre si aprono sulla pagina di un museo o di chi gestisce l’eredità dell’autore.
 
 ## Falla nitida
 
-**Julia Margaret Cameron, Gran Bretagna.** Il suo ritratto di [Sir John Herschel](https://www.clevelandart.org/art/1996.345) è del 1867. Di persone come lui voleva registrare «la grandezza interiore», oltre al volto. Scrisse che smetteva di [girare l’obiettivo](handbook:manual-focus) quando la vista le sembrava bella, mentre altri fotografi insistevano su una messa a fuoco più definita. Una rivista di fotografia si lamentò della «sciatteria», e intendeva anche le macchie sulle sue stampe. Lei chiamò le sue prime immagini sfocate «un colpo di fortuna», eppure lo stesso brano descrive una scelta.
+**Julia Margaret Cameron, Gran Bretagna.** Il suo ritratto di [Sir John Herschel](https://www.clevelandart.org/art/1996.345) è del 1867. Di persone come lui voleva registrare «la grandezza interiore», oltre al volto. Scrisse che smetteva di [girare l’obiettivo](handbook:manual-focus) quando la vista le sembrava bella, mentre altri fotografi insistevano su una messa a fuoco più definita.
 
 [[herschel]]
+
+Una rivista di fotografia si lamentò della «sciatteria», e intendeva anche le macchie sulle sue stampe.
+
+[[sadness]]
+
+Lei chiamò le sue prime immagini sfocate «un colpo di fortuna», eppure lo stesso brano descrive una scelta.
 
 [[soft]]
 

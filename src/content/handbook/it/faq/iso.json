@@ -1,0 +1,25 @@
+{
+	"_source": "61a4f53954f6",
+	"items": [
+		{
+			"q": "Un ISO più alto fa entrare più luce?",
+			"a": "No. La luce che arriva al sensore dipende dalla scena, dall’apertura dell’obiettivo e dal tempo. L’ISO dice alla fotocamera quanto rendere chiara l’immagine a partire da quella luce, quindi con la stessa luce ISO 400 dà un file due volte più chiaro di ISO 200."
+		},
+		{
+			"q": "Un ISO più alto rende la foto più nitida?",
+			"a": "Può farlo in modo indiretto. Con un ISO più alto la fotocamera può usare un tempo più breve, e allora le persone in movimento e le mani che tremano lasciano meno mosso. Il prezzo sono più puntini fini (disturbo) e meno margine nelle parti chiare. Togliere il disturbo in seguito toglie anche una parte dei dettagli fini."
+		},
+		{
+			"q": "Che ISO imposto in casa?",
+			"a": "Dipende da quanto è buia la stanza e da che cosa si muove. Se tutto sta fermo e la fotocamera è appoggiata su un tavolo, va bene un ISO basso con un tempo lungo. Se tieni in mano la fotocamera o le persone si muovono, il tempo deve essere più breve, e l’ISO sale. Con l’ISO automatico sceglie la fotocamera, e su molte fotocamere puoi impostare il valore più alto che può usare."
+		},
+		{
+			"q": "Fino a che ISO posso salire prima che si veda il disturbo?",
+			"a": "Non c’è un numero valido per ogni fotocamera e ogni scena, perché la maggior parte del disturbo nasce dal fatto che c’è poca luce. Conta anche quanto è grande la foto quando la guardi. Fotografa lo stesso muro in una stanza poco illuminata a ISO 200, 1600 e 12800, e confronta le foto a grandezza piena e in piccolo su un telefono."
+		},
+		{
+			"q": "Che cos’è l’ISO base?",
+			"a": "L’ISO base è il valore normale più basso di una fotocamera: 100 su molte, 160 o 200 su alcune. Lì le zone uniformi, come il cielo o la pelle, appaiono più pulite che con i valori alti, e c’è più margine per le parti chiare. Alcune fotocamere offrono anche valori più bassi (ISO esteso). Sulla Fujifilm X-T3 e sulla OM System OM-1 Mark II questi riducono l’intervallo tra scuro e chiaro che entra nella foto."
+		}
+	]
+}

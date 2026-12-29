@@ -1,0 +1,21 @@
+{
+	"_source": "c14101764dfd",
+	"items": [
+		{
+			"q": "Quelle est la différence entre bruit de luminance et bruit de couleur ?",
+			"a": "Le bruit de luminosité (luminance) est fait de points plus clairs et plus sombres et ressemble un peu au grain d’une pellicule. Le bruit de couleur apparaît sous forme de taches vertes, violettes ou rouges, plus faciles à voir dans les parties sombres et lisses. Les logiciels ont souvent un curseur pour chacun. Lisser le bruit de couleur peut aussi faire pâlir de petites choses colorées."
+		},
+		{
+			"q": "Pourquoi ajouter du grain à une photo ?",
+			"a": "Le grain peut cacher les paliers d’un ciel lisse (effet de bandes, ou banding), et il peut rapprocher l’aspect d’une partie lissée de celui du reste de la photo. Il couvre aussi les détails fins, et le fichier prend plus de place. Dans une étude de 2024, des personnes ont comparé des photos avec plus ou moins de points et ont préféré à chaque fois la quantité la plus faible. Seul le résumé a été lu, et il n’indique pas le nombre de personnes."
+		},
+		{
+			"q": "La réduction du bruit rend-elle une photo moins nette ?",
+			"a": "Cela peut arriver, parce que le logiciel doit deviner quels petits points sont du bruit, et la texture fine peut disparaître avec eux. Pour lui, les plumes, l’herbe et les cheveux ressemblent beaucoup à du bruit, et la peau peut commencer à ressembler à de la cire. Dans une copie enregistrée, la texture lissée ne revient pas. Un réglage plus faible garde la texture, et avec elle une plus grande partie des points."
+		},
+		{
+			"q": "Une IA qui enlève le bruit peut-elle inventer des détails ?",
+			"a": "Oui, c’est possible. Des chercheurs qui étudient ces programmes écrivent qu’un réseau entraîné sur de nombreuses images peut trop s’appuyer sur elles et ajouter des détails qui n’ont jamais été dans la scène. Seul le résumé de leur article a été lu ici. Le concours World Press Photo peut accepter la réduction du bruit, à condition qu’elle n’ajoute aucune information nouvelle et n’en retire aucune qui ait été enregistrée."
+		}
+	]
+}

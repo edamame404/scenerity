@@ -1,0 +1,21 @@
+{
+	"_source": "0c88f0a614b3",
+	"items": [
+		{
+			"q": "Come funziona la modalità ritratto?",
+			"a": "Il programma trova il soggetto, stima quanto è lontano tutto il resto e sfoca di più le parti distanti. Questa stima si chiama mappa di profondità. Alcuni programmi separano soltanto una persona dal resto e sfocano il resto. La [profondità di campo](handbook:depth-of-field) della fotocamera non ha bisogno di stime, e va scelta prima dello scatto."
+		},
+		{
+			"q": "Perché la modalità ritratto sfoca i capelli o gli occhiali?",
+			"a": "Il programma stima soltanto la distanza, quindi le cose sottili possono finire dalla parte sbagliata del confine. Lo stesso problema c’è con i rami sottili e gli spazi tra le dita. Su un iPhone puoi ridurre la sfocatura in seguito o disattivare l’effetto per quella foto."
+		},
+		{
+			"q": "Come si tolgono gli angoli scuri da una foto?",
+			"a": "Un programma di fotoritocco può schiarire gli angoli con il controllo della vignettatura, lo stesso che li scurisce. Gli angoli scuri possono venire dall’obiettivo stesso, come spiega l’articolo sulle [caratteristiche di un obiettivo](handbook:lens-traits). Anche ritagliare i bordi toglie la parte più scura. Se gli angoli diventano più chiari del centro, possono sembrare una nebbia pallida."
+		},
+		{
+			"q": "La vignettatura guida davvero l’occhio verso il centro?",
+			"a": "Questo consiglio viene dalla pratica, e non è stato trovato nessuno studio che lo abbia misurato. La sfocatura invece è stata studiata: in un lavoro del 2013 le persone guardavano un punto nitido prima e più spesso di uno sfocato. Gli angoli scuri scuriscono anche quello che si trova lì, per esempio un volto al margine di un gruppo."
+		}
+	]
+}

@@ -32,6 +32,8 @@ Conte de trás para a frente, a partir do filme que você quer. Um filme costuma
 
 **O intervalo entre as fotos.** Um intervalo curto dá um movimento mais suave e mais arquivos. Em um guia da Nikon, um fotógrafo registrou nuvens sobre colinas com uma foto por segundo e a câmera ajustada para 900 intervalos, o que dá 15 minutos.
 
+[[cloud]]
+
 **Um filme pronto ou fotos separadas.** Algumas câmeras juntam elas mesmas as fotos e guardam só o filme. Com a fotografia com intervalo, você fica com todas as fotos, pode editar cada uma e juntá-las depois em um computador.
 
 **Luz que muda.** Com ajustes fixos, uma nuvem na frente do sol escurece uma parte do filme. Na exposição automática, a luminosidade pode dar saltos de uma foto para outra. Algumas câmeras conseguem atenuar isso (suavização de exposição, na Nikon).

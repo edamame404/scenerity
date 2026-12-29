@@ -1,5 +1,5 @@
 {
-	"_source": "c48d4900089c",
+	"_source": "903bb20f1428",
 	"title": "Wie Film funktioniert",
 	"summary": "Licht hinterlässt in winzigen Silberkristallen ein verborgenes Bild, und Chemie macht es sichtbar. Die Farbe kommt aus drei Arten von Schichten, und das Ergebnis ist ein Negativ oder ein Dia.",
 	"figures.grain.items.0.label": "Wie veröffentlicht",
@@ -12,5 +12,7 @@
 	"figures.films.items.0.note": "Auf dem Negativ besteht das Bild aus Silber.",
 	"figures.films.items.1.label": "Farbnegativfilm",
 	"figures.films.items.1.note": "Auf dem Negativ besteht es aus Farbstoffen in drei Arten von Schichten.",
-	"figures.films.caption": "Zwei Wasservögel auf zwei Filmen. Beide Fotos sind als Positive zu sehen, also mit richtigem Hell und Dunkel. Die Negative selbst werden nicht gezeigt."
+	"figures.films.caption": "Zwei Wasservögel auf zwei Filmen. Beide Fotos sind als Positive zu sehen, also mit richtigem Hell und Dunkel. Die Negative selbst werden nicht gezeigt.",
+	"figures.layers.alt": "Eine Zeichnung mit zwei Stapeln flacher Schichten, ein Pfeil führt vom linken zum rechten. Links liegen vierzehn weiße, graue und schwarze Schichten auf einer dicken grauen Unterlage. Zahlen bezeichnen von oben nach unten vier Gruppen: 1 steht neben zwei Schichten, 2 neben drei, 3 neben einer und 4 neben drei. Rechts haben dieselben Gruppen die Farben Gelb, Magenta, helles Magenta und Cyan.",
+	"figures.layers.caption": "Die 14 Schichten eines anderen Farbnegativfilms, Fujicolor Superia, gezeichnet auf ihrer dicken Unterlage aus Kunststoff, links vor dem Entwickeln und rechts danach. Gruppe 1 reagiert auf blaues Licht, Gruppe 2 auf grünes und Gruppe 4 auf rotes, und nach dem Entwickeln enthalten sie der Reihe nach Farbstoff in Gelb, Magenta und Cyan. Nummer 3 ist eine zusätzliche Schicht für blaugrünes Licht, und die Dicke der Schichten ist nicht maßstabsgetreu."
 }

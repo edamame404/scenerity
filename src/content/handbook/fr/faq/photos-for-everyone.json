@@ -1,0 +1,25 @@
+{
+	"_source": "8338ae5075f2",
+	"items": [
+		{
+			"q": "Quelle longueur pour un bon texte alternatif ?",
+			"a": "Le W3C, le groupe à l’origine de beaucoup de normes du web, parle d’[une courte expression ou d’une courte phrase](https://www.w3.org/WAI/tutorials/images/informative/). Elle dit ce que l’image signifie sur cette page, et la même photo peut donc demander d’autres mots ailleurs. Dans une étude avec 28 personnes aveugles ou malvoyantes, certaines souhaitaient plus de détails et d’autres moins. Le texte placé à côté de la photo n’a pas besoin d’être répété."
+		},
+		{
+			"q": "Quelles couleurs les daltoniens confondent-ils ?",
+			"a": "Le plus souvent le rouge et le vert, dit [MedlinePlus](https://medlineplus.gov/genetics/condition/color-vision-deficiency/), un site de santé de la Bibliothèque nationale de médecine des États-Unis. Dans une forme plus rare, le bleu et le vert sont difficiles à distinguer, et le bleu foncé paraît presque noir. Il est rare de ne voir aucune couleur. Deux couleurs aussi claires l’une que l’autre sont le cas le plus difficile dans une photo, parce qu’il ne reste alors aucune autre différence."
+		},
+		{
+			"q": "Comment mettre l’écran de son iPhone en noir et blanc ?",
+			"a": "Ouvrez Réglages, puis Accessibilité, puis Affichage et taille du texte, et activez Filtres de couleur avec l’option en gris. Les photos elles-mêmes restent telles quelles, et seul l’écran change. C’est une façon rapide de voir si le sujet d’une photo se perd sans la couleur. Apple décrit les étapes sur [sa page](https://support.apple.com/guide/iphone/customize-the-display-iph3e2e1fb0/ios)."
+		},
+		{
+			"q": "La couleur dans les photos aide-t-elle les personnes daltoniennes ?",
+			"a": "La couleur les a aidées dans un [test de 2014](https://ideas.repec.org/a/plo/pone00/0098757.html). Des personnes ont regardé 36 scènes pendant une seconde chacune, puis ont dû les reconnaître, et les scènes en couleur ont été reconnues avec plus de précision que celles en noir et blanc. Les personnes ayant une déficience de la vision des couleurs tiraient à peu près autant profit de la couleur que les autres. Seul le résumé a été lu, et il ne dit pas combien de personnes ont participé."
+		},
+		{
+			"q": "Chaque image d’une page a-t-elle besoin d’une description ?",
+			"a": "Non, une image purement décorative peut s’en passer. Le W3C suggère de lui donner une description vide, afin que le programme qui lit la page à voix haute la saute. Une photo qui raconte quelque chose a besoin de sa phrase. La même photo peut être une décoration sur une page et une information sur une autre : demandez-vous donc ce qu’elle fait à cet endroit."
+		}
+	]
+}

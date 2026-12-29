@@ -1,0 +1,25 @@
+{
+	"_source": "50c3e3844f0d",
+	"items": [
+		{
+			"q": "Quelles couleurs sont chaudes et lesquelles sont froides ?",
+			"a": "Le rouge, l’orange et le jaune sont en général dits chauds, le bleu et le bleu-vert sont dits froids. Les sources ne s’accordent pas sur la limite exacte entre les deux groupes, et le vert et le violet se trouvent entre les deux. La lumière change aussi les couleurs : le soleil du soir réchauffe tout ce qu’il touche."
+		},
+		{
+			"q": "À quel point une touche de couleur peut-elle être petite ?",
+			"a": "Elle peut être très petite, tant qu’elle diffère nettement de ce qui l’entoure. Sur les photos de cet article, une valise rouge couvre un peu moins de 1 % de l’image, et une feuille d’automne seulement 0,2 % environ. Dans [un test avec un motif simple](https://palmerlab.berkeley.edu/pdf/Poggesi-VSS2009.pdf), les gens faisaient la touche d’autant plus petite qu’elle différait davantage des autres couleurs. Ce test n’utilisait pas de photos."
+		},
+		{
+			"q": "Le rouge attire-t-il plus l’œil que les autres couleurs ?",
+			"a": "Cela n’a pas été démontré pour les photos en général. Certaines études ont trouvé peu d’effet de la couleur, ou aucun, sur l’endroit où les gens regardent, et une autre a trouvé que cela dépend du type d’image. Une seule chose rouge se repère facilement quand les couleurs autour d’elle sont peu nombreuses et discrètes, et il en va de même d’une chose bleue parmi des couleurs chaudes."
+		},
+		{
+			"q": "Comment faire ressortir une couleur sur une photo ?",
+			"a": "Cherchez un endroit où elle n’est entourée que d’une ou deux couleurs discrètes, comme de la pierre grise ou du brouillard. Si vous vous approchez ou si vous recadrez, elle occupe une plus grande part de l’image. Si vous renforcez toutes les couleurs à la retouche, vous renforcez aussi le fond."
+		},
+		{
+			"q": "Une touche de couleur marche-t-elle encore en noir et blanc ?",
+			"a": "Elle ne marche que si elle est aussi plus claire, plus sombre ou plus nette que ce qui l’entoure. Une chose rouge et une chose verte de même luminosité deviennent le même gris. Vous pouvez le vérifier avant de vous décider, en regardant une copie de la photo en noir et blanc."
+		}
+	]
+}

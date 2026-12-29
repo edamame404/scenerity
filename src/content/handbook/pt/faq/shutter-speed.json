@@ -1,0 +1,25 @@
+{
+	"_source": "a5c2bdc3648d",
+	"items": [
+		{
+			"q": "O que significa 1/250 na câmera?",
+			"a": "Significa que a câmera recolhe luz durante a 250ª parte de um segundo. Quanto maior o número depois da barra, mais curto o tempo, então 1/500 é metade desse tempo e deixa entrar metade da luz. Em muitas câmeras, esse ajuste é indicado por S ou Tv."
+		},
+		{
+			"q": "Que velocidade do obturador usar para uma criança ou um cachorro correndo?",
+			"a": "Nenhum número serve sempre, porque o rastro na foto depende da velocidade, da distância e da direção. [O material didático da Nikon](https://static.nikonusa.com/pdf/nikonschool/sat.pdf) sugere talvez 1/250 para uma pessoa andando e 1/1000 para uma ave em voo, então quem corre provavelmente pede um tempo mais curto que 1/250. Alguém que vem direto na sua direção deixa um rastro mais curto do que alguém que atravessa o quadro."
+		},
+		{
+			"q": "Por que as pessoas saem borradas e os prédios nítidos?",
+			"a": "As pessoas se moveram enquanto a câmera recolhia luz, e os prédios e a câmera ficaram parados. Com um tempo mais curto, as pessoas aparecem com mais clareza, e entra menos luz. Se os prédios também estão borrados, foi a própria câmera que se moveu, e disso trata o artigo [Câmera firme](handbook:camera-shake)."
+		},
+		{
+			"q": "Como fazer o fundo virar riscos atrás de um ciclista?",
+			"a": "Gire a câmera junto com o ciclista enquanto o obturador está aberto. O ciclista conserva então algum detalhe, e o fundo vira riscos. O tempo depende da velocidade: você pode experimentar primeiro 1/60, depois 1/30 e 1/15. Muitas fotos podem não dar certo."
+		},
+		{
+			"q": "Dá para tirar o borrão de movimento na edição?",
+			"a": "Um programa pode reduzi-lo um pouco e pode deixar contornos falsos. O rastro foi registrado junto com a coisa que se movia, por isso fica na imagem. Se a cena permitir, faça a foto de novo com um tempo mais curto."
+		}
+	]
+}

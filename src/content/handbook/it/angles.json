@@ -1,5 +1,5 @@
 {
-	"_source": "a391fa6c8388",
+	"_source": "1086ffb548a6",
 	"title": "Angoli",
 	"summary": "Come si chiamano e come si misurano la pendenza di una linea e l’angolo tra due linee, e quali angoli ha l’inquadratura stessa.",
 	"figures.clock.caption": "Nella foto le due lancette formano un angolo di circa 56 gradi, un angolo acuto. Dall’altra parte le stesse lancette formano un angolo di 304 gradi, un angolo concavo.",
@@ -21,5 +21,9 @@
 	"figures.frames.steps.2.alt": "La parte destra della foto in formato quadrato, con un solo anello. Le due diagonali si incrociano ad angolo retto.",
 	"figures.frames.steps.2.note": "Le diagonali salgono a 45 gradi e si incrociano a 90. Resta solo l’anello di destra.",
 	"figures.frames.edit": "ritagli in 16:9 e in un quadrato.",
-	"figures.frames.caption": "Una foto in tre formati, con le linee da un angolo all’altro. La barra ha la stessa pendenza in tutti e tre, e intorno cambia l’inquadratura."
+	"figures.frames.caption": "Una foto in tre formati, con le linee da un angolo all’altro. La barra ha la stessa pendenza in tutti e tre, e intorno cambia l’inquadratura.",
+	"figures.squares.alt": "Due quadrati più o meno della stessa grandezza, disegnati con una sottile linea nera. Quello a sinistra poggia su un lato, quello a destra su un vertice.",
+	"figures.squares.caption": "I due quadrati in un libro del fisico Ernst Mach. Ognuno ha quattro angoli retti, e i lati dell’uno e dell’altro hanno più o meno la stessa lunghezza. Quello a destra è ruotato di circa 45 gradi.",
+	"figures.mondrian.alt": "Un dipinto astratto quasi quadrato. Strisce nere, orizzontali e verticali, lo dividono in un grande campo chiaro e in campi più piccoli lungo i bordi, in rosso, giallo, blu e grigio chiaro.",
+	"figures.mondrian.caption": "Un dipinto di Piet Mondrian del 1927. Tutte le strisce nere corrono parallele ai bordi. Il riassunto dello studio non dice quali fossero gli otto dipinti, quindi questo potrebbe non essere tra quelli."
 }

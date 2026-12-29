@@ -9,6 +9,18 @@
 		"desc": "A photography handbook in plain words: 150 short articles on composition, light, camera settings, colour and editing, with sample photos.",
 		"h1": "Photography handbook"
 	},
+	"about": {
+		"title": "About Kristina Shkriabina",
+		"desc": "I’m Kristina Shkriabina. In Odesa I worked as a TV correspondent and took up photography. I shoot film and digital and write a photography handbook."
+	},
+	"street": {
+		"title": "Street photography on film and digital",
+		"desc": "Street photography from Barcelona, Rome, Vienna, Lviv, Geneva and other places. Browse albums or single photos by country, camera, lens and film."
+	},
+	"collages": {
+		"title": "Paper collages, cut and glued by hand",
+		"desc": "Six paper collages by Kristina Shkriabina, cut and glued by hand: old black-and-white photos, dancers, clouds, rhinestones and a paper sun."
+	},
 	"articles": {
 		"subject-and-attention": {
 			"title": "Focal point in photography: where people look",
@@ -2356,8 +2368,8 @@
 			]
 		},
 		"books-about-photography": {
-			"title": "Photography books: a short choice by subject",
-			"desc": "Photography books in seven subjects, from first steps to law. What each covers, and which can be read in Ukrainian or for free. The order is no ranking.",
+			"title": "Photography books: search a list of 2,700",
+			"desc": "Search more than 2,700 photography books by topic, language, country and year. What each one is about, and which can be read for free or in Ukrainian.",
 			"find": [
 				"what to read",
 				"reading list",

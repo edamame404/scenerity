@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Can I get the colour back from a black and white photo?",
+			"a": "No, if the camera saved only a black and white JPEG, the colours are gone. You can still tone it or change its contrast. A [RAW file](handbook:raw-and-jpeg) keeps the colours, so you can save RAW and JPEG together: the screen shows grey, and the RAW file stays in colour."
+		},
+		{
+			"q": "Why do red and green look the same in black and white?",
+			"a": "A black and white photo keeps only how light each thing is, and a red and a green can be equally light. They then come out as the same grey, and only edges, texture and shadows separate them. A colour filter, or the red and green sliders in an editor, can pull the two apart."
+		},
+		{
+			"q": "What does a red filter do in black and white photos?",
+			"a": "A red filter makes a blue sky quite dark and autumn leaves brighter. It lets its own colour through and holds back the opposite ones. Many cameras imitate it in a menu. A strong effect makes grain and small squares from file compression easier to see, most of all in an even sky."
+		},
+		{
+			"q": "What is a sepia photo?",
+			"a": "A sepia photo has one brown tint laid over all its greys. This is called toning, and some cameras also offer blue and other colours for it. A finished black and white JPEG can be toned as well, because no colours from the scene are needed."
+		},
+		{
+			"q": "Do people like black and white photos more than colour ones?",
+			"a": "The two studies read for this page point more to colour. In one from 2023, pleasant photos were rated as more pleasant in colour than in grey, and unpleasant ones as more unpleasant. In one from 2019, landscapes in colour were liked more. Only the abstracts were read, and they don't say how many people took part."
+		}
+	]
+}

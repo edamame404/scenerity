@@ -1,0 +1,25 @@
+{
+	"_source": "d7b03d747408",
+	"items": [
+		{
+			"q": "Brauche ich RAW, wenn ich meine Fotos nicht bearbeite?",
+			"a": "Ohne Bearbeitung sind die zusätzlichen Stufen zwischen Dunkel und Hell in einer RAW-Datei schwer zu sehen. Ein Programm muss die Datei erst entwickeln, bevor Sie sie als Bild verwenden können. Die Farben können deshalb anders sein als im JPEG aus der Kamera, und die Datei braucht mehr Platz. Ein JPEG ist fertig und lässt sich fast überall öffnen. Viele Kameras können von einer Aufnahme beides speichern, das lässt die Wahl offen und füllt die Karte schneller."
+		},
+		{
+			"q": "Kann RAW ein unscharfes oder verwackeltes Foto retten?",
+			"a": "Nein, Fokus und Bewegungsunschärfe stehen in einer RAW-Datei genauso fest wie in einem JPEG. Andere Dinge lässt RAW offen, etwa Weißabgleich, Bildstil und Schärfung. Es gibt auch mehr Spielraum, um dunkle Teile aufzuhellen. Wo der Sensor ganz mit Licht gefüllt war, fehlen die Einzelheiten auch in RAW."
+		},
+		{
+			"q": "Warum sieht mein RAW-Foto am Computer anders aus?",
+			"a": "Jedes Programm entwickelt eine RAW-Datei auf seine Weise, das Bild kann also anders aussehen als auf dem Kamerabildschirm und von Programm zu Programm verschieden sein. Im Beispiel auf dieser Seite ist die Wand im JPEG aus der Kamera rötlich braun und in der RAW-Datei, die ein Programm ohne Änderungen von Hand entwickelt hat, gelblich braun. Die Farben und der Kontrast, die die Kamera gewählt hat, gehören zum JPEG. In der RAW-Datei können Sie beides noch selbst wählen."
+		},
+		{
+			"q": "Verliert ein JPEG bei jedem Speichern an Qualität?",
+			"a": "Ja, es verliert jedes Mal ein wenig mehr, wenn es verändert und neu gespeichert wird. In einer Studie mit mehr als 150 Menschen bemerkten die Teilnehmenden bei den meisten der 50 Bilder über 100 Qualitätsstufen hinweg nur 4 bis 7 Qualitätssprünge. In glattem Himmel fielen Verluste stärker auf als in unruhigen Strukturen. Diese Bilder wurden nach dem Speichern nicht bearbeitet."
+		},
+		{
+			"q": "Warum lassen sich meine iPhone-Fotos auf anderen Geräten nicht öffnen?",
+			"a": "Wahrscheinlich sind es HEIF-Dateien, die weniger Programme und Geräte öffnen können als JPEG. HEIF ist eine neuere und dichtere Art, ein fertiges Bild zu packen, und iPhones ab dem iPhone 7 können es speichern. Um JPEG zu speichern, öffnen Sie „Einstellungen“, dann „Kamera“, dann „Formate“ und wählen Sie „Maximale Kompatibilität“. Die Dateien brauchen dann mehr Platz."
+		}
+	]
+}

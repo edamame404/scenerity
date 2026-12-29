@@ -40,6 +40,8 @@ La regola dei numeri dispari dice che tre o cinque soggetti sono più interessan
 
 La regola dei numeri dispari ha avuto [una sola grande verifica](https://pmc.ncbi.nlm.nih.gov/articles/PMC4734449/), con immagini di capesante su un piatto. Nel primo di sette esperimenti 1816 persone hanno scelto tra tre e quattro. Tre vinceva solo quando le capesante erano in fila verticale su un piatto rotondo. Nella maggior parte degli esperimenti successivi è stato scelto più spesso il quattro. Nell’ultimo, 100 persone hanno visto piatti con un numero di capesante da uno a sei. Tendevano a scegliere il piatto che ne aveva di più, e pari o dispari non faceva differenza. Gli autori non hanno trovato una preferenza costante né per i pari né per i dispari. Non è stata trovata nessuna prova con fotografie di altri soggetti.
 
+[[scallops]]
+
 [A Berkeley si è studiato](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/) quale distanza tra le cose piace di più, in piccoli esperimenti con immagini di due oggetti. Nel primo, 18 studenti hanno messo un oggetto accanto a un altro, nel punto che piaceva loro di più. Le cose legate tra loro, come una torta e una bottiglia di vino, venivano messe più vicine di quelle senza legame. Gli oggetti non venivano quasi mai sovrapposti. In un altro esperimento 20 persone hanno scelto tra immagini già pronte. Preferivano vicini gli oggetti legati tra loro. Per gli oggetti senza legame, lo spazio più largo ha vinto in due serie su quattro, e nelle altre due non c’era una preferenza chiara.
 
 ## Da provare

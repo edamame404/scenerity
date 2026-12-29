@@ -1,0 +1,25 @@
+{
+	"_source": "a0338e4bc5d7",
+	"items": [
+		{
+			"q": "Como tirar os reflexos de uma janela ou da água?",
+			"a": "Um filtro polarizador os enfraquece: você o gira no aro e observa a imagem. O efeito é mais forte quando você olha a superfície em um ângulo de cerca de 30 a 40 graus. Sem filtro, você pode andar em volta ou se agachar e observar como o reflexo muda."
+		},
+		{
+			"q": "Qual é a diferença entre um filtro ND e um polarizador?",
+			"a": "Um filtro ND é escuro por igual, então chega menos luz à câmera, e a foto precisa de um tempo mais longo ou de uma abertura maior. Um polarizador tira uma parte dos reflexos e pode escurecer um céu azul. Ele também tira até dois pontos de luz, então com ele a foto também pode precisar de um tempo mais longo."
+		},
+		{
+			"q": "O que querem dizer os números dos filtros ND?",
+			"a": "O número diz quantas vezes menos luz passa: um ND8 deixa entrar um oitavo, o que equivale a 3 pontos, e um ponto corta a luz pela metade. O ND64 equivale a 6 pontos, e o ND1000, a 10. Alguns filtros trazem outro número para a mesma coisa, e 0.9 quer dizer ND8."
+		},
+		{
+			"q": "Um programa de edição substitui o filtro polarizador?",
+			"a": "Só em parte. A Canon diz que nenhum programa consegue repetir o que um polarizador faz, principalmente com os reflexos. Um céu pode ser escurecido depois com uma máscara ([edição de só uma parte](handbook:local-edits)), se as partes claras dele ainda guardarem detalhes."
+		},
+		{
+			"q": "É seguro olhar para o sol através de um filtro ND?",
+			"a": "Não, olhar para o sol através de um filtro fotográfico escuro não é seguro. Ele pode deixar passar luz infravermelha e ultravioleta, que os seus olhos mal veem ou não veem. Uma vista escura não quer dizer que o olho está protegido."
+		}
+	]
+}

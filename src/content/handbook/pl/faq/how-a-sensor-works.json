@@ -1,0 +1,21 @@
+{
+	"_source": "10463437ab52",
+	"items": [
+		{
+			"q": "Co to jest megapiksel?",
+			"a": "Megapiksel to milion punktów, z których składa się obraz cyfrowy (pikseli). Fujifilm X-T3 ma ich około 26 milionów, więc jest to aparat 26-megapikselowy. Ta liczba mówi, ile jest punktów, ale nie mówi, jak są duże ani ile światła dostaje każdy z nich. Co zmienia wielkość matrycy, opisuje artykuł o [rozmiarach klisz i matryc](handbook:film-and-sensor-sizes)."
+		},
+		{
+			"q": "Czym różni się matryca CMOS od CCD?",
+			"a": "Obie zamieniają światło w sygnał elektryczny, a różnica leży w sposobie odczytu ładunku. W matrycy CMOS każdy czujnik światła ma własny wzmacniacz. W CCD ładunki najpierw przesuwa się na brzeg układu. [Canon, który produkuje matryce CMOS](https://global.canon/en/technology/s_labo/light/003/05.html), pisze, że zużywają one mniej prądu, szybciej się je odczytuje i są tańsze w produkcji. Jako ich typową słabą stronę wymienia szum elektryczny."
+		},
+		{
+			"q": "Czym różni się matryca X-Trans od matrycy Bayera?",
+			"a": "Mają inny układ filtrów koloru nad punktami. W układzie Bayera powtarza się kwadrat z czterech pól: dwa zielone, jedno czerwone i jedno niebieskie. X-Trans, używany w wielu aparatach Fujifilm, powtarza sześć na sześć punktów, w tym 20 zielonych, 8 czerwonych i 8 niebieskich. Mniej regularny układ ma rzadziej kłócić się z drobnymi wzorami w scenie, a jego kolory trudniej obliczyć."
+		},
+		{
+			"q": "Co to jest aparat monochromatyczny?",
+			"a": "To aparat zrobiony tylko do zdjęć czarno-białych, bez filtrów koloru nad matrycą. Każdy punkt mierzy jasność, więc nie trzeba obliczać kolorów i nie ma kolorowych plamek z błędów w obliczeniach. Aparat kolorowy też daje [zdjęcia czarno-białe](handbook:black-and-white), ale program zaczyna wtedy od obliczonych kolorów."
+		}
+	]
+}

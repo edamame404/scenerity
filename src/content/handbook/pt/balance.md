@@ -36,6 +36,8 @@ Com imagens de coisas do dia a dia, o efeito foi pequeno ou não apareceu. [Em B
 
 [Uma equipe de Londres](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801/) calculou o ponto de equilíbrio de 455 fotografias artísticas a partir das partes claras e escuras. Ele ficava um pouco mais perto das linhas que passam pelo meio (vertical, horizontal ou diagonais) do que em fotos tiradas ao acaso. Cortes escolhidos por 51 pessoas mostraram o mesmo. Já quando 38 pessoas compararam cortes quase idênticos, elas escolheram o que tinha o ponto de equilíbrio em uma dessas linhas em 43% das vezes, menos do que o acaso daria. Em um teste em que 36 pessoas posicionaram um quadro em volta de dois discos, deixar um disco menor ou mais pálido quase não mudou o lugar do quadro.
 
+[[balance-point]]
+
 [Um artigo posterior constatou](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) que o centro das partes que atraem o olhar ficava mais perto do meio nos cortes que as pessoas escolheram do que nos que elas evitaram ([Corte](handbook:cropping)).
 
 [Um estudo concluiu](https://doi.org/10.1111/j.2044-8295.1985.tb01955.x), segundo a descrição de artigos posteriores, que as coisas pesam mais no alto e à direita e que o vermelho afeta o equilíbrio mais do que o azul. O resumo do próprio estudo diz que a altura não fez diferença e que a posição contou mais do que a cor. [Outro também encontrou mais peso](https://doi.org/10.1007/bf02765191) no alto, mas nenhuma diferença entre a esquerda e a direita. Esses dois estudos e o de 2005 não foram lidos por inteiro, só os resumos deles ou o que artigos posteriores dizem sobre eles.

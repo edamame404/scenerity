@@ -1,5 +1,5 @@
 {
-	"_source": "1816ef6a307f",
+	"_source": "cb7b720c0753",
 	"title": "Règle des tiers",
 	"summary": "Deux lignes horizontales et deux verticales divisent l’image en neuf parties égales. Le sujet se place sur une ligne, ou là où deux lignes se croisent.",
 	"figures.swan.steps.0.label": "Tiers",
@@ -19,5 +19,7 @@
 	"figures.leaf.steps.2.alt": "La même feuille au milieu d’un recadrage de même taille, dans la partie centrale de la grille.",
 	"figures.leaf.steps.2.note": "La même quantité d’eau de chaque côté.",
 	"figures.leaf.edit": "deux recadrages de la même photo, de même taille. Chacun garde 30 % de la photo publiée.",
-	"figures.leaf.caption": "Une feuille à trois endroits. Entre les deux recadrages, seule la place de la feuille change ; sa taille reste la même."
+	"figures.leaf.caption": "Une feuille à trois endroits. Entre les deux recadrages, seule la place de la feuille change ; sa taille reste la même.",
+	"figures.smith.alt": "Une partie d’une page ancienne imprimée en anglais. Un cadre dessiné entoure, à la première ligne, les mots Rule of thirds, règle des tiers.",
+	"figures.smith.caption": "Une partie de la page 16 du livre de Smith, Remarks on Rural Scenery. À la première ligne, il nomme la règle, Rule of thirds, et ajoute « s’il m’est permis de l’appeler ainsi ». Plus bas, il donne au ciel environ deux tiers d’un paysage, ou environ un tiers."
 }

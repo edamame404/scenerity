@@ -1,0 +1,25 @@
+{
+	"_source": "a5e0d81f3105",
+	"items": [
+		{
+			"q": "Che effetto ha una curva a S su una foto?",
+			"a": "Dà più contrasto ai mezzitoni e ne toglie un po’ ai toni più scuri e a quelli più chiari. La linea è ripida al centro e piatta alle due estremità, come la lettera S. Nel tratto ripido la grana e il disturbo si rafforzano insieme ai dettagli."
+		},
+		{
+			"q": "Che differenza c’è tra livelli e curve?",
+			"a": "I livelli hanno tre controlli, per il nero, per il bianco e per i toni di mezzo, mentre una curva ti lascia mettere punti in qualsiasi posto della linea. Con una curva puoi quindi spostare solo i toni che scegli. In parte fanno la stessa cosa: spostare verso l’interno il controllo del nero e quello del bianco nei livelli equivale a rendere più ripida una curva dritta."
+		},
+		{
+			"q": "Come si ottiene l’effetto sbiadito e opaco nelle foto?",
+			"a": "Alza l’estremità in basso a sinistra della curva, e il nero diventa grigio. Più alta è quell’estremità, più pallide diventano le parti più scure. Il resto della linea si appiattisce, quindi la foto perde anche un po’ di contrasto."
+		},
+		{
+			"q": "Perché la mia foto sembra spenta e slavata?",
+			"a": "I suoi toni chiari e scuri possono essere molto vicini tra loro, ed è questo che si intende per contrasto basso. Un cursore del contrasto li allontana dappertutto in una volta, e una curva sposta solo i toni che scegli. Quanto contrasto piace cambia da persona a persona: in uno studio del 2024 con 22 persone un gruppo preferiva un contrasto più basso, uno molto più alto, e uno restava vicino all’originale."
+		},
+		{
+			"q": "Perché i colori diventano più intensi se aumento il contrasto?",
+			"a": "Una curva che sposta insieme rosso, verde e blu di solito cambia anche l’intensità dei colori. Alcuni programmi hanno una curva separata per la sola chiarezza dei toni. I colori si possono anche indebolire di nuovo con la [saturazione](handbook:colour-sliders)."
+		}
+	]
+}

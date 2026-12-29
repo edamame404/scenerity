@@ -6,7 +6,11 @@
 
 **Piąte części.** Cztery linie w każdym kierunku, dwadzieścia pięć równych części. Żadna nie przechodzi przez środek.
 
-**Proporcje muzyczne.** Dwie struny, które różnią się tylko długością, dobrze brzmią razem, gdy stosunek ich długości jest prosty: 1:2 (oktawa), 2:3 (kwinta) lub 3:4 (kwarta). W XV wieku Leon Battista Alberti zaproponował te same proporcje dla budynków. Tutaj każdy bok kadru podzielono na dwie części w takim stosunku. Kwinta i piąta część kadru to różne rzeczy, choć nazwa kwinty pochodzi od łacińskiego słowa oznaczającego „piąta”.
+**Proporcje muzyczne.** Dwie struny, które różnią się tylko długością, dobrze brzmią razem, gdy stosunek ich długości jest prosty: 1:2 (oktawa), 2:3 (kwinta) lub 3:4 (kwarta). W XV wieku Leon Battista Alberti zaproponował te same proporcje dla budynków.
+
+[[facade]]
+
+W siatce każdy bok kadru dzieli się na dwie części w jednym z tych stosunków. Kwinta i piąta część kadru to różne rzeczy, choć nazwa kwinty pochodzi od łacińskiego słowa oznaczającego „piąta”.
 
 [[jetty]]
 
@@ -25,6 +29,8 @@ Proporcji można użyć dwa razy z rzędu. 2:3 dwukrotnie daje 4:6:9, bo 4 do 6 
 ## Kanon strony książkowej
 
 Ten sposób pochodzi z książek. W 1946 roku J. A. van de Graaf opisał, jak rozmieścić blok tekstu na stronie o dowolnych proporcjach. Marginesy mają jedną dziewiątą strony u góry i przy grzbiecie, a dwie dziewiąte u dołu i przy krawędzi zewnętrznej. Blok ma ten sam kształt co strona i zajmuje cztery dziewiąte jej powierzchni.
+
+[[bible]]
 
 Na zdjęciu taki blok może pokazać, gdzie mógłby się znaleźć duży motyw: trochę wyżej i z boku, z wolnym miejscem dookoła. Źródło mówi tylko o książkach.
 

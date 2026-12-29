@@ -9,6 +9,18 @@
 		"desc": "150 kurze Artikel mit Beispielfotos zu Bildaufbau, Licht, Kameraeinstellungen, Farbe und Bearbeitung. Grundlagen der Fotografie in einfachen Worten.",
 		"h1": "Handbuch der Fotografie"
 	},
+	"about": {
+		"title": "Über mich: Kristina Shkriabina",
+		"desc": "Ich bin Kristina Shkriabina. In Odesa war ich Fernsehkorrespondentin und habe zur Fotografie gefunden. Ich fotografiere analog und digital."
+	},
+	"street": {
+		"title": "Straßenfotografie, analog und digital",
+		"desc": "Straßenfotografie aus Barcelona, Rom, Wien, Lwiw, Genf und anderen Orten. Alben und einzelne Fotos, wählbar nach Land, Kamera, Objektiv und Film."
+	},
+	"collages": {
+		"title": "Papiercollagen, von Hand geschnitten",
+		"desc": "Sechs Papiercollagen von Kristina Shkriabina, von Hand geschnitten und geklebt: alte Schwarz-Weiß-Fotos, Tänzer, Wolken, Strass und eine Papiersonne."
+	},
 	"articles": {
 		"subject-and-attention": {
 			"title": "Blickfang im Foto: was das Auge zuerst findet",
@@ -2193,8 +2205,8 @@
 			]
 		},
 		"books-about-photography": {
-			"title": "Bücher über Fotografie, nach Themen ausgewählt",
-			"desc": "Bücher über Fotografie zu sieben Themen, von den ersten Schritten bis zum Recht: was jedes behandelt und welche auf Ukrainisch oder kostenlos sind.",
+			"title": "Bücher über Fotografie: 2.700 Titel mit Suche",
+			"desc": "Mehr als 2.700 Bücher über Fotografie, durchsuchbar nach Thema, Sprache, Land und Jahr. Worum es geht und welche es kostenlos oder auf Ukrainisch gibt.",
 			"find": [
 				"buchtipps fotografie",
 				"lesetipps",

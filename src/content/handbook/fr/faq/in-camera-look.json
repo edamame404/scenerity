@@ -1,0 +1,21 @@
+{
+	"_source": "d08fc0461d89",
+	"items": [
+		{
+			"q": "Pourquoi ma photo reste-t-elle claire alors que je l’assombris ?",
+			"a": "L’appareil éclaircit peut-être les ombres de lui-même. Canon appelle cela Correction auto de luminosité (Auto Lighting Optimizer) et écrit que, quand elle est activée, une photo que vous avez assombrie exprès peut quand même sortir claire. Nikon a le D-Lighting actif et Sony l’Optimiseur de Dynamique (D-Range Optimizer). Quand le réglage est désactivé, les ombres profondes et les formes sombres restent sombres."
+		},
+		{
+			"q": "Faut-il activer ou désactiver la réduction du bruit dans l’appareil ?",
+			"a": "Cela dépend de ce qui vous gêne le plus : les petits points ou la perte de texture. La réduction du bruit lisse les petits points qui apparaissent à une sensibilité ISO élevée, et les détails fins s’adoucissent avec eux. Dans un JPEG, on ne peut pas faire revenir ces détails plus tard. Sur le Sony A7 IV, le réglage pour les ISO élevés ne s’applique pas aux fichiers RAW, et un Nikon Z8 peut réduire un peu le bruit même quand il est sur Désactivé."
+		},
+		{
+			"q": "Que fait le lissage de la peau à un portrait ?",
+			"a": "Il adoucit la peau des visages, et la texture fine disparaît avec. Les appareils Sony et Fujifilm le proposent en plusieurs niveaux. Dans un JPEG, on ne peut pas faire revenir plus tard la texture lissée. Sur le Sony A7 IV, ce réglage n’agit pas sur les fichiers RAW."
+		},
+		{
+			"q": "Préfère-t-on les photos avec plus de contraste et de netteté ?",
+			"a": "Il n’y a pas de réponse claire. Un mémoire universitaire a étudié des photos de téléphone dont on avait modifié le contraste, la clarté et la netteté : les préférences dépendaient de la personne et de l’image, et aucune modification n’avait un avantage net. Seul son résumé a pu être lu. On n’a trouvé aucune étude qui compare les réglages des appareils eux-mêmes."
+		}
+	]
+}

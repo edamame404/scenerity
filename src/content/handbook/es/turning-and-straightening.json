@@ -1,5 +1,5 @@
 {
-	"_source": "d2a123e2db0a",
+	"_source": "95a71c62b9e5",
 	"title": "Girar y enderezar",
 	"summary": "Al girar una foto, una línea queda a nivel o se inclina más. Las esquinas se cortan, y con un ángulo mayor se pierde más.",
 	"figures.lake.before.label": "Como se publicó",
@@ -14,5 +14,11 @@
 	"figures.corners.items.1.alt": "Las mismas columnas giradas 8 grados en el sentido de las agujas del reloj y ampliadas. La columna derecha está casi vertical, la izquierda se inclina hacia la derecha, y en el borde inferior solo asoma la punta del pájaro.",
 	"figures.corners.edit": "girada 8 grados en el sentido de las agujas del reloj y recortada con el mismo formato.",
 	"figures.corners.caption": "Se pierde todo lo que queda fuera del marco dibujado, y se conserva alrededor del 69 % de la imagen. El pájaro que vuela está sobre el borde inferior de ese marco, así que el giro lo corta.",
-	"figures.letters.caption": "Esta foto se muestra sin voltear. Al voltearla, la gaviota y la farola pasarían al lado derecho, y la palabra se leería del revés."
+	"figures.letters.caption": "Esta foto se muestra sin voltear. Al voltearla, la gaviota y la farola pasarían al lado derecho, y la palabra se leería del revés.",
+	"figures.siblings.items.0.label": "Como en el museo",
+	"figures.siblings.items.0.alt": "Un retrato antiguo en un marco ovalado dorado. A la izquierda hay una niña sentada. A la derecha, un niño de pie apoya una mano en el hombro de ella y con la otra le coge la mano. La cabeza del niño queda más alta que la de la niña.",
+	"figures.siblings.items.1.label": "Volteado",
+	"figures.siblings.items.1.alt": "El mismo retrato, volteado como en un espejo. La niña está ahora sentada a la derecha, y el niño, de pie a la izquierda.",
+	"figures.siblings.edit": "en la segunda imagen se han intercambiado la izquierda y la derecha.",
+	"figures.siblings.caption": "Este retrato francés no formaba parte del estudio y está aquí como ejemplo. Cuando en la foto había dos personas, el estudio determinaba el sentido a partir de la que llega más arriba. Como en el museo, el retrato va de derecha a izquierda, y volteado, de izquierda a derecha."
 }

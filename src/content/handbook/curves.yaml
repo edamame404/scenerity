@@ -43,8 +43,25 @@ figures:
     caption:
       en: The left edge of a tall sculpture. With the whole height in the frame it changes direction once, in the cropped version it does not.
       uk: Лівий край високої скульптури. Коли в кадрі вся висота, він один раз змінює напрямок, а в обрізаному варіанті ні.
+  seven-lines:
+    kind: pair
+    items:
+      - label: { en: The whole plate, uk: Уся гравюра }
+        image: work:hogarth-plate
+        alt: { en: "An old engraving. In the middle is a yard full of statues. Around it runs a border of small boxes with candlesticks, flowers, chair legs, corsets and heads. One box in the top row, left of the middle, is marked with a frame.", uk: "Стара гравюра. Посередині подвір’я, повне статуй. Навколо нього йде облямівка з маленьких клітинок, у яких свічники, квіти, ніжки стільців, корсети й голови. Одну клітинку у верхньому ряду, ліворуч від середини, позначено рамкою." }
+        draw: [{ box: [0.3245, 0.0405, 0.0715, 0.105] }]
+        note: { en: "The chair legs at the top and the corsets at the bottom are numbered from 1 to 7 too.", uk: "Ніжки стільців угорі й корсети внизу теж пронумеровано від 1 до 7." }
+      - label: { en: The marked box, uk: Позначена клітинка }
+        image: work:hogarth-lines
+        alt: { en: "Seven upright waving lines side by side, numbered from 1 to 7. Each bulges to the left at the top and to the right below. Line 1 is almost straight, line 7 looks like a wide letter S.", uk: "Сім хвилястих ліній стоять поруч, їх пронумеровано від 1 до 7. Кожна вгорі вигинається ліворуч, а нижче праворуч. Лінія 1 майже пряма, лінія 7 схожа на широку літеру S." }
+        note: { en: "The bend grows from line 1 to line 7. Line 4 is the one Hogarth called the line of beauty.", uk: "Вигин більшає від лінії 1 до лінії 7. Лінією краси Гоґарт назвав лінію 4." }
+    edit: { en: "the marked box is cut out of the plate and enlarged.", uk: "позначену клітинку вирізано з гравюри й збільшено." }
+    caption:
+      en: The first plate of Hogarth’s book from 1753. The seven lines fill one small box at the top.
+      uk: Перша гравюра до книжки Гоґарта 1753 року. Сім ліній уміщено в одній маленькій клітинці вгорі.
 sources:
   - { name: "William Hogarth 1753: The Analysis of Beauty, chapters 7 and 9", url: "https://www.gutenberg.org/files/51459/51459-h/51459-h.htm" }
+  - { name: "The Metropolitan Museum of Art: William Hogarth, Analysis of Beauty, plate 1", url: "https://www.metmuseum.org/art/collection/search/404837" }
   - { name: "Hübner and Ufken 2022, i-Perception: Hogarth's seven lines rated by 70 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/" }
   - { name: "Hübner and Ufken 2023: drawn vases and S-shaped lines, 60 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10159058/" }
   - { name: "Hübner and others 2023: lines taken from the curve of a back, 98 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10011402/" }

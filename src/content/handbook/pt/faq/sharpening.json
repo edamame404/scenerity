@@ -1,0 +1,21 @@
+{
+	"_source": "e23051fd016a",
+	"items": [
+		{
+			"q": "Aumentar a nitidez conserta uma foto borrada?",
+			"a": "Não. Aumentar a nitidez deixa os contornos mais fáceis de ver e não acrescenta nenhum detalhe novo, então uma foto fora de foco continua fora de foco. Alguns programas têm uma ferramenta à parte que tenta reverter o desfoque da lente (deblurring). O manual do darktable diz que a ferramenta dele não consegue desfazer o borrão de movimento."
+		},
+		{
+			"q": "Qual é a diferença entre claridade e nitidez?",
+			"a": "A nitidez age nos contornos finos, como cabelos ou galhinhos, e a claridade, em áreas mais largas, como dobras, nuvens ou blocos de pedra. As duas deixam o lado escuro de um contorno mais escuro e o lado claro mais claro. A claridade pode deixar a pele com aparência mais áspera e pode levar partes claras e escuras ao branco puro e ao preto puro."
+		},
+		{
+			"q": "O que a remoção de névoa (dehaze) faz em uma foto?",
+			"a": "Ela procura um véu pálido sobre as coisas distantes e retira uma parte dele. Em alguns programas, o controle também funciona no sentido contrário e acrescenta névoa. O manual do darktable avisa que uma foto sem nenhuma névoa pode parecer sem relevo e pouco natural."
+		},
+		{
+			"q": "Por que aparecem linhas claras em volta das coisas na minha foto?",
+			"a": "Um aumento forte de nitidez desenha linhas claras ou escuras ao longo dos contornos, e essas linhas se chamam halos. Em um JPEG salvo, elas ficam. Os autores de um estudo observam que uma linha que parecia aceitável pode passar a incomodar quando a imagem é reduzida ou vista de outra distância. No teste deles, com 15 pessoas, os limites variaram bastante de pessoa para pessoa."
+		}
+	]
+}

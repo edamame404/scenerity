@@ -49,6 +49,8 @@ Un recorte o una copia grande en papel muestran una falta de nitidez que una pan
 
 En [otro estudio](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/), un desenfoque fuerte hacía que un edificio señalado en una imagen de una ciudad pareciera más cercano. Participaron diez personas, y se tuvieron en cuenta las respuestas de siete. Cuando el desenfoque cambiaba solo de izquierda a derecha, el efecto era mucho menor.
 
+[[dublin]]
+
 ## Para probar
 
 - Coloca tres objetos a 1, 2 y 3 metros y enfoca el del medio. Haz una foto con el número más bajo del objetivo y otra a f/16. Compara el primer objeto y el tercero.

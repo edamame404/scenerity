@@ -1,5 +1,5 @@
 {
-	"_source": "bec40228abaa",
+	"_source": "8b1a167c1acf",
 	"title": "La rue et le voyage",
 	"summary": "En photographie de rue et de voyage, ce n’est pas à vous d’arranger la scène. Attendre ou accompagner, demander ou passer inaperçu, et montrer un lieu au-delà de sa vue la plus connue.",
 	"figures.stage.alt": "Noir et blanc. Une immense paire d’yeux remplit la moitié supérieure. En dessous, les formes sombres de visiteurs se tiennent devant des images accrochées à un mur, l’un avec la main levée.",
@@ -9,5 +9,9 @@
 	"figures.colosseum.items.1.label": "La rue",
 	"figures.colosseum.items.1.note": "On voit d’abord des volets, des lampes et des enseignes. Le Colisée ferme la rue, loin derrière.",
 	"figures.colosseum.caption": "Une photo parle de la façon dont le Colisée est construit, l’autre de la ville qui l’entoure.",
-	"figures.behind.caption": "La Sagrada Família est petite et pâle au loin. Une figure de pierre avec un pigeon sur la tête occupe le premier plan."
+	"figures.behind.caption": "La Sagrada Família est petite et pâle au loin. Une figure de pierre avec un pigeon sur la tête occupe le premier plan.",
+	"figures.paris.alt": "Une photo ancienne d’une large rue mouillée, bordée d’arbres. Une femme en longue robe sombre marche seule, un paquet sous le bras. Derrière elle viennent une personne qui porte de longues perches sur l’épaule et une voiture à cheval. À gauche, derrière une rambarde, une personne apparaît en grand, toute sombre.",
+	"figures.paris.caption": "Une rue de Paris, photographiée par Alfred Stieglitz en 1911. La femme est vue d’une certaine distance, et la plupart des gens sont sombres sur la chaussée mouillée. Les sources lues ici ne disent pas s’ils ont remarqué l’appareil.",
+	"figures.winter.alt": "Une photo ancienne d’une rue de ville sous une neige épaisse, avec des immeubles gris et la flèche d’une tour qui s’estompent au loin. Une voiture sombre tirée par des chevaux vient vers l’appareil, le cocher assis en haut. Au premier plan, des traces de roues traversent la neige.",
+	"figures.winter.caption": "La Cinquième Avenue, à New York, le 22 février 1893. Alfred Stieglitz a écrit qu’il y était resté debout trois heures dans une tempête de neige, à attendre le bon moment."
 }

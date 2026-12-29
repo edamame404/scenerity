@@ -22,9 +22,13 @@ Nelle due foto qui sotto ogni scena si vede meglio dove l’altra è scura, e sv
 
 **Nitido da davanti a dietro (focus stacking).** Ogni scatto è messo a fuoco a una distanza diversa, e le parti nitide vengono unite. Si usa nella [ripresa ravvicinata](handbook:close-up), dove la zona nitida è sottile.
 
+[[stack]]
+
 **Una veduta più ampia (panorama).** Giri lentamente la fotocamera mentre fa molti fotogrammi e ne unisce i bordi.
 
-**Anche la modalità ritratto dei telefoni** lavora sull’immagine dopo che hai premuto una volta. Soprattutto aggiunge una sfocatura via software. Su un iPhone puoi cambiarne l’intensità più tardi. Di nessuna delle foto qui si sa che venga da una modalità del telefono, da una ad alta risoluzione, da un panorama o da un focus stacking, perciò non ci sono esempi.
+[[panorama]]
+
+**Anche la modalità ritratto dei telefoni** lavora sull’immagine dopo che hai premuto una volta. Soprattutto aggiunge una sfocatura via software. Su un iPhone puoi cambiarne l’intensità più tardi. Di nessuna delle foto qui si sa che venga da una modalità del telefono o da una ad alta risoluzione, perciò non ci sono esempi.
 
 ## Che cosa costa
 

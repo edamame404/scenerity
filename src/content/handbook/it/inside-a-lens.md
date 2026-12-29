@@ -28,6 +28,8 @@ Il vetro rimanda indietro un po’ della luce che lo colpisce. Zeiss indica dal 
 
 Uno strato sottilissimo sul vetro (trattamento antiriflesso) indebolisce i riflessi. Più strati fanno di più: con tre, Zeiss calcola meno dello 0,4 per cento per ogni superficie. Ciò che viene ancora riflesso appare spesso viola o verde.
 
+[[glasses]]
+
 Alexander Smakula, cresciuto in Ucraina, sviluppò un rivestimento di questo tipo alla Zeiss. Fu brevettato nel 1935. Nel 1950 ormai tutti gli obiettivi Zeiss ne avevano uno, e dal 1972 tutti i suoi obiettivi fotografici hanno più strati.
 
 Per fare un confronto, Zeiss ha anche costruito un obiettivo da 21 mm senza alcun rivestimento. Ha 26 superfici a contatto con l’aria. Aveva bisogno di circa quattro volte la luce di quello trattato (due stop), e la foto di una candela era coperta di macchie luminose. È la prova di un produttore sul proprio prodotto.

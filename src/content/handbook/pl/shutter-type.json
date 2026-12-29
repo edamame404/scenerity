@@ -1,5 +1,5 @@
 {
-	"_source": "06d306ccb805",
+	"_source": "17693c8a3c49",
 	"title": "Migawka mechaniczna i elektroniczna",
 	"summary": "Migawka elektroniczna może działać bezgłośnie, a w niektórych aparatach pozwala na krótsze czasy. Może też wygiąć rzeczy w ruchu albo dać pasy w świetle lamp. Mechaniczną słychać i z czasem się zużywa.",
 	"figures.rows.steps.0.label": "Pierwsze rzędy",
@@ -15,5 +15,7 @@
 	"figures.tower.alt": "Ceglana dzwonnica na tle błękitnego nieba. Przerywany obrys tej samej wieży pochyla się w prawo: przy dolnej krawędzi styka się z wieżą, a ku górze się od niej oddala.",
 	"figures.tower.caption": "Przerywany obrys naśladuje pochylenie. Wieża mogłaby tak wyglądać, gdyby aparat obracał się w prawo, a rzędy były odczytywane z góry na dół. Samo zdjęcie pozostaje bez zmian.",
 	"figures.blades.alt": "Turbina wiatrowa z prostymi łopatami. Od jej piasty odchodzą dwie przerywane krzywe: lewa wygina się poniżej lewej łopaty, prawa w górę, ponad prawą łopatę.",
-	"figures.blades.caption": "Przerywane krzywe obliczono. Pokazują dwie łopaty, które podczas odczytu obrazu z góry na dół obracają się o 120 stopni zgodnie z ruchem wskazówek zegara. Ten obrót jest przesadzony, żeby wygięcie było dobrze widać. Łopaty na zdjęciu są proste."
+	"figures.blades.caption": "Przerywane krzywe obliczono. Pokazują dwie łopaty, które podczas odczytu obrazu z góry na dół obracają się o 120 stopni zgodnie z ruchem wskazówek zegara. Ten obrót jest przesadzony, żeby wygięcie było dobrze widać. Łopaty na zdjęciu są proste.",
+	"figures.sign.alt": "Znak drogowy na szarym słupku, blisko aparatu. Słupek jest pochylony, a jego górny koniec jest dużo bardziej na lewo niż dolny. Za nim widać hałdy ziemi, drzewa i niski szary budynek o pionowych ścianach pod błękitnym niebem.",
+	"figures.sign.caption": "Słupek znaku drogowego jest pochylony, a budynek daleko za nim stoi prosto. Autor zdjęcia pisze, że powstało ono podczas przejeżdżania obok, a znak wygląda na pochylony przez efekt rolling shutter. Słupek jest pochylony nawet przy bardzo krótkim czasie naświetlania, według danych w pliku zdjęcia około 1/3400 sekundy."
 }

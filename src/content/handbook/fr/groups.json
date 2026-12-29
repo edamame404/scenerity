@@ -19,5 +19,7 @@
 	"figures.hearts.steps.1.note": "Le cœur rouge est hors du cadre. L’écart entre les cœurs est petit, et le bleu se trouve donc maintenant presque au bord.",
 	"figures.hearts.edit": "deux recadrages de la même photo, de même taille. Chacun garde 21 % de la photo publiée.",
 	"figures.hearts.caption": "Trois cœurs, puis deux. Le nombre n’est pas le seul changement : les cœurs se déplacent aussi vers la droite, et un morceau de mur sans cœur apparaît à gauche.",
-	"_source": "05bdfd428bef"
+	"figures.scallops.alt": "Huit assiettes blanches sur deux rangées, avec quatre noix de Saint-Jacques poêlées dans chaque assiette du haut et trois dans chaque assiette du bas. Les colonnes sont marquées de A à D. En A et B, les noix forment une ligne verticale ; en C et D, un groupe peu serré. Les assiettes sont carrées en A et C, et rondes en B et D.",
+	"figures.scallops.caption": "Les images de la première expérience. Les gens comparaient l’assiette du haut et l’assiette du bas d’une même colonne, et trois ne l’a emporté que dans la colonne B. Les noix et les assiettes ont été photographiées, puis assemblées sur ordinateur.",
+	"_source": "394e6694faa1"
 }

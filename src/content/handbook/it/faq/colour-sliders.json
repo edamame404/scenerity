@@ -1,0 +1,25 @@
+{
+	"_source": "3edda1cd904a",
+	"items": [
+		{
+			"q": "Come si capisce se i colori di una foto sono troppo intensi?",
+			"a": "Guarda prima il colore più intenso: quando raggiunge il limite di quello che il file può contenere, le pieghe e i segni al suo interno si fondono in un’unica macchia piatta. Lo mostrano anche le cose grigie, come la pietra o le nuvole, perché le loro tinte deboli si rinforzano. Il gradimento è un’altra questione. In uno studio del 1995, di cui è stato letto solo il riassunto, le persone preferivano le immagini più colorate, anche se le trovavano un po’ innaturali."
+		},
+		{
+			"q": "Come si cambia un solo colore in una foto?",
+			"a": "Molti programmi hanno controlli separati per i rossi, i gialli, i verdi, i blu e altri gruppi di colori, ognuno con tonalità, saturazione e luminosità. Il programma sceglie in base al colore e non sa che cosa sia un oggetto, quindi una modifica ai rossi tocca anche un volto o un muro di mattoni. Per limitare la modifica a una cosa sola serve una maschera ([modifiche locali](handbook:local-edits))."
+		},
+		{
+			"q": "Come si rendono più intensi i colori senza cambiare la pelle?",
+			"a": "Alcuni programmi hanno un’impostazione apposita: NX Studio di Nikon può rendere i colori più intensi e lasciare com’è il colore della pelle. La pelle contiene rossi e gialli, quindi senza un’impostazione del genere cambia insieme a quei colori. Puoi anche aumentare solo un altro gruppo, come i blu, o limitare la modifica a una zona con una [maschera](handbook:local-edits)."
+		},
+		{
+			"q": "Perché un preset sulla mia foto viene diverso?",
+			"a": "Un preset (predefinito) è un insieme di impostazioni salvate, e la tua foto ha una luce e dei colori suoi. Le stesse impostazioni possono dare un risultato su una foto con il sole e un altro su una fatta al chiuso. Le cose bianche e grigie sono un buon punto in cui guardare, perché i colori più intensi fanno risaltare anche le loro tinte deboli."
+		},
+		{
+			"q": "Che cosa significa color grading?",
+			"a": "Color grading vuol dire dare una tinta alle parti scure di una foto e un’altra a quelle chiare, per esempio blu nelle ombre e giallastro nelle alte luci. Si può fare anche con [curve](handbook:curves-and-contrast) separate per il rosso, il verde e il blu. Se alzi la linea del blu all’estremità scura, le ombre diventano bluastre."
+		}
+	]
+}

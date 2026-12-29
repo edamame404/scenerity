@@ -12,6 +12,8 @@ A "first" can mean three things: first made, first shown or first sold. Years ma
 
 **Keep a sharp picture (announced in 1839).** Louis Daguerre's picture on a silvered plate, the daguerreotype, was very clear and became popular for portraits.
 
+[[daguerre]]
+
 **Make copies (patented in 1841).** William Henry Fox Talbot's calotype used a paper negative. Many prints could be made from one.
 
 **Get fine detail and copies together (introduced in 1851).** Frederick Scott Archer coated glass with a sticky liquid, collodion. The plate had to be exposed and developed within about 15 minutes, while it was wet, so photographers took a dark tent or cart along.

@@ -1,0 +1,25 @@
+{
+	"_source": "d288d2dfd981",
+	"items": [
+		{
+			"q": "¿Cómo sé si una imagen está hecha con IA?",
+			"a": "A menudo no se puede saber solo mirando, ni siquiera con atención. En una [prueba con más de 50 000 personas](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes), las imágenes generadas se reconocieron el 72 % de las veces después de un segundo y el 80 % después de diez. Los investigadores nombran indicios como una piel que parece de cera o sombras que no encajan. Otra manera es buscar quién publicó primero la imagen."
+		},
+		{
+			"q": "¿Puede un programa detectar las imágenes de IA?",
+			"a": "Los programas a menudo no las detectan, dice un [informe de la Northwestern University](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes), sobre todo cuando la imagen se recortó o se comprimió después. Algunas cámaras y programas añaden al archivo un historial firmado, que puede decir si intervino la IA. Ese historial se puede quitar, y que un archivo no lo tenga no prueba que sea falso."
+		},
+		{
+			"q": "¿Una foto editada es una foto falsa?",
+			"a": "Que una foto editada cuente como falsa depende de qué se cambió y de qué promete la imagen. La agencia de noticias Associated Press acepta recortar y hacer cambios pequeños de tono, y rechaza los cambios que alteren la escena de forma sustancial. Una imagen que muestra abiertamente que está montada no pretende registrar lo que había allí. Un pie de foto puede decir qué había allí y qué cambiaste."
+		},
+		{
+			"q": "¿Puedo presentar una foto del móvil a un concurso de fotoperiodismo?",
+			"a": "World Press Photo acepta fotos del teléfono si se hicieron en el modo normal. La [página del concurso](https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation), leída en diciembre de 2026, excluye el HDR, el modo retrato y la panorámica del teléfono, y los efectos de luz que este añade. Están prohibidas las partes generadas, y también ampliar con IA. Otros concursos tienen sus propias reglas."
+		},
+		{
+			"q": "¿Tengo que avisar de que una imagen que publico es de IA?",
+			"a": "En la UE depende de quién seas y de lo que muestre la imagen. Desde el 2 de agosto de 2026, una persona u organización que haga una ultrasuplantación (deepfake) con IA tiene que decirlo, y la ley deja fuera la actividad personal, no profesional. Dónde acaba esa actividad no se ha examinado, y no se leyeron las normas de otros países ni las de cada sitio web. Esto no es asesoramiento jurídico."
+		}
+	]
+}

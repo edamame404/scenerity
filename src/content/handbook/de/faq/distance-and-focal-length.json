@@ -1,0 +1,25 @@
+{
+	"_source": "547903d400b6",
+	"items": [
+		{
+			"q": "Gibt es die Verdichtung durch Teleobjektive wirklich?",
+			"a": "Ja, ferne Dinge scheinen auf vielen Teleaufnahmen wirklich dicht beieinander zu liegen, und die Ursache ist die Entfernung, aus der Sie fotografieren. Beim Zoomen von derselben Stelle aus wachsen nahe und ferne Dinge gemeinsam, ihr Größenverhältnis zueinander bleibt also gleich. Sie können es prüfen: Machen Sie ein weites Foto und eines mit langer Brennweite, ohne sich zu bewegen, und schneiden Sie das weite dann so zu, dass es dem anderen entspricht."
+		},
+		{
+			"q": "Warum sieht meine Nase auf Selfies so groß aus?",
+			"a": "Weil das Handy sehr nah ist und die Nase dem Objektiv am nächsten ist. Aus der Nähe sieht das Nächste groß aus und alles dahinter klein. In [einer Studie](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) wurden die Gesichter von 18 Männern als etwas weniger attraktiv und weniger vertrauenswürdig bewertet, wenn sie aus 45 statt aus 135 Zentimetern fotografiert worden waren."
+		},
+		{
+			"q": "Verändert die Brennweite, wie ein Gesicht aussieht?",
+			"a": "Ja, über die Entfernung: Mit einem langen Objektiv treten Sie zurück, damit der Kopf gleich groß bleibt, und dann unterscheiden sich die nahen und die fernen Teile des Gesichts weniger in der Größe. In [einer Studie](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) wurden 45 Personen auf diese Weise mit 50, 85 und 105 Millimetern fotografiert. Die Fassung mit 50 Millimetern, aus der geringsten Entfernung aufgenommen, wählten Studierende am seltensten als die attraktivste."
+		},
+		{
+			"q": "Was zeigt ein 50-mm-Objektiv an einer Kamera mit kleinerem Sensor?",
+			"a": "An einer Kamera mit dem Cropfaktor 1,5 zeigt es etwa so viel wie ein 75-mm-Objektiv an einer Vollformatkamera. Diese Zahl erhalten Sie, wenn Sie die Brennweite mit dem Cropfaktor multiplizieren. Das Objektiv selbst bleibt dasselbe, und der kleinere Sensor fängt nur die Mitte seines Bildes auf."
+		},
+		{
+			"q": "Ist Zuschneiden dasselbe wie Heranzoomen?",
+			"a": "Zum Teil: Von derselben Stelle aus zeigen beide nahe und ferne Dinge im gleichen Größenverhältnis zueinander. Ein Ausschnitt hat weniger Pixel, also weniger der winzigen Punkte, aus denen ein Foto besteht. Schneidet man ein Foto mit 18 mm auf den Blick eines 55-mm-Objektivs zu, bleiben etwa 11 Prozent des Bildes. Ein weiterer Blick lässt sich aus einem engen Foto überhaupt nicht herausschneiden."
+		}
+	]
+}

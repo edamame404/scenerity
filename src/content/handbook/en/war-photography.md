@@ -2,13 +2,15 @@
 
 War photography records armed conflict and what it does to people and places. That includes hospitals, empty streets and the years afterwards.
 
-No war photo is shown here. Some of the linked pages hold pictures of wounded or dead people. Photographers who record Russia's war against Ukraine have [an article of their own](handbook:ukrainian-war-photographers).
+The war photos shown here are from 1855, and nobody in them is hurt. Some of the linked pages hold pictures of wounded or dead people. Photographers who record Russia's war against Ukraine have [an article of their own](handbook:ukrainian-war-photographers).
 
 [[window]]
 
 ## How it began
 
 In 1855 [Roger Fenton](https://blogs.loc.gov/picturethis/2017/03/witness-to-history-roger-fentons-photographs-of-the-crimean-war/) worked in Crimea with a van that served as his darkroom. His exposures were too long for fighting, and he left out the dead. In 1862 Alexander Gardner photographed [the battlefield of Antietam](https://www.nps.gov/anti/learn/historyculture/photography.htm), United States, before the dead were buried. Newspapers could not print photos yet, so readers saw woodcuts.
+
+[[van]]
 
 Later photographers came closer:
 
@@ -25,6 +27,9 @@ A photo can show that something was there, and others can examine it later as ev
 The terms are explained in [real, edited or generated](handbook:real-edited-or-generated).
 
 - **Very probably arranged.** Fenton took [two pictures of one road](https://publicdomainreview.org/collection/roger-fenton-valley-of-the-shadow-of-death/), with cannonballs on it and without. Small stones on the slope suggest that the one with the balls came second. Who moved them is not known.
+
+[[road]]
+
 - **Arranged, with a false caption.** At Gettysburg in 1863 Gardner and Timothy O'Sullivan [moved a dead soldier](https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter/) and photographed him again. The US National Archives calls the caption's story impossible.
 - **Not settled.** Capa's The Falling Soldier, 1936, was long placed at Cerro Muriano. The researcher José Manuel Susperregui [compared the hills](https://www2.oberlin.edu/faculty/sfaber/FallingSoldier.pdf), places it near Espejo and thinks it was posed. A curator of Capa's archive was [not convinced](https://www.nzherald.co.nz/world/battlelines-redrawn-over-war-photo/6QUGVWPHAYLNXWZ3W7RLAONOYQ/) in 2009. Posing is not proved.
 - **Real, author disputed.** Nobody doubts The Terror of War, taken in Vietnam in 1972. The Associated Press [keeps the credit to Nick Ut](https://ny1.com/nyc/all-boroughs/ap-top-news/2025/05/06/associated-press-finds-no-definitive-evidence-to-change-credit-for-famous-vietnam-war-photo). World Press Photo [suspended it in 2025](https://www.worldpressphoto.org/news/2025/authorship-attribution-suspended-for-the-terror-of-war). It said that two other photographers may have stood in a more likely spot, but gave the credit to neither.

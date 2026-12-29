@@ -1,5 +1,5 @@
 {
-	"_source": "b76c8e6f24e1",
+	"_source": "d91fe0d2a33d",
 	"title": "Altura y ángulo de la cámara",
 	"summary": "Mirar hacia arriba, en horizontal o hacia abajo cambia el fondo y las formas. Los estudios relacionan la vista desde abajo con la fuerza y la vista desde arriba con la debilidad, pero los resultados no son uniformes.",
 	"figures.animals.items.0.label": "Desde arriba",
@@ -7,5 +7,7 @@
 	"figures.animals.caption": "Detrás del perro solo está el suelo, con sus piedras y sus sombras. Detrás de la gaviota hay piedras desenfocadas, más lejos. Se ve la cara superior de la barandilla, así que la cámara estaba probablemente un poco más alta que el ojo del ave.",
 	"figures.turbine.caption": "Desde abajo, el cielo es todo el fondo. En el borde inferior de la foto la torre es unas cuatro veces más ancha que en la línea superior. Puede que la propia torre también se estreche hacia arriba, y una sola foto no puede mostrar qué parte de la diferencia se debe a la distancia.",
 	"figures.flowers.caption": "Las flores cercanas al borde inferior se ven grandes y desenfocadas, lo que muestra que la cámara estaba cerca de ellas. La ladera con las flores tapa parte del valle, y las montañas se alzan detrás.",
-	"figures.pot.caption": "El recuadro toca el borde de la olla por los cuatro lados. Su anchura y su altura difieren en torno a un 1 %, así que el borde redondo sigue siendo casi un círculo. Apenas se ve lo honda que es la olla."
+	"figures.pot.caption": "El recuadro toca el borde de la olla por los cuatro lados. Su anchura y su altura difieren en torno a un 1 %, así que el borde redondo sigue siendo casi un círculo. Apenas se ve lo honda que es la olla.",
+	"figures.webcam.alt": "Dos fotos en tonos grises, marcadas con las letras A y B. En cada una, una persona de pelo largo, vista de espaldas, está sentada a una mesa y mira una pantalla en la que aparece una mujer. En A se ve a la mujer un poco desde arriba. En B se ve a la mujer desde abajo, así que se notan más la barbilla y el cuello.",
+	"figures.webcam.caption": "Dos fotos de este estudio. En A, la mujer de la pantalla está filmada desde arriba, y detrás de ella se ve el asiento de una silla. En B, la mujer está filmada desde abajo, y se ve el techo. La pequeña cámara que hay junto a cada pantalla filma a la persona sentada delante."
 }

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "Can a 3D-printed camera take real photos?",
+      "a": "Yes, on film. The printer makes the dark box and some moving parts, and the lens, the screws and the springs are usually bought. A writer for Raspberry Pi's magazine printed such a camera and photographed on sheets of 4 by 5 inches with it. His white plastic let some light through, so he painted it black inside and out."
+    },
+    {
+      "q": "Which lens does a 3D-printed camera use?",
+      "a": "It depends on the design. The Pioneer has one simple 60 mm lens from an optics supplier, and the MRF2 is made for Mamiya Press lenses. The box has to fit the lens: each lens needs a set distance to the film, or far things do not come out sharp. Before you print, look in the parts list for the lens the camera was drawn for."
+    },
+    {
+      "q": "How do I measure light with a home-built camera?",
+      "a": "With a light meter app on a phone, for example. A writer for [Raspberry Pi's magazine](https://magazine.raspberrypi.com/articles/print-yourself-a-large-format-camera) sets the speed of the film in the app, points the phone at the scene and copies the time and the opening to the camera. Other ways, such as the light table from the film's maker, are in [light without a preview](handbook:light-without-preview)."
+    },
+    {
+      "q": "Can I sell a camera that I printed from free files?",
+      "a": "Only if the licence of the files allows it. On 28 December 2026 the GPL 3.0 of the MRF2 did, on its own terms. The Pioneer licence forbids commercial use, and Goodman allows use for your own purposes only. This is no legal advice, so read the licence that comes with your files."
+    },
+    {
+      "q": "Can a 3D-printed camera melt in a hot car?",
+      "a": "It can lose its shape if it is made of PLA, a common printing plastic. The printer maker Prusa says that PLA gets soft above 60 °C and that ultraviolet light breaks it down. Heat harms the film inside as well, as [keeping film](handbook:keeping-film) shows."
+    }
+  ]
+}

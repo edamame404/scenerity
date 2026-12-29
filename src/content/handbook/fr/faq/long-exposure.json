@@ -1,0 +1,25 @@
+{
+	"_source": "5063e11a9dac",
+	"items": [
+		{
+			"q": "Quelle vitesse d’obturation pour obtenir un effet d’eau lisse ?",
+			"a": "Cela dépend de la vitesse de l’eau : un même temps ne convient donc pas partout. Un photographe cité par Nikon propose un quart de seconde à une demi-seconde pour un lac à peine ridé, et 15 à 30 secondes pour des vagues lentes et calmes. C’est la pratique d’une seule personne. On n’a trouvé aucune étude qui dise si les gens préfèrent l’eau lisse à l’eau figée."
+		},
+		{
+			"q": "Pourquoi ma photo en pose longue est-elle toute blanche ?",
+			"a": "Il est entré trop de lumière : passer de 1/125 de seconde à 8 secondes en laisse entrer environ 1 000 fois plus. Une ouverture plus petite et une sensibilité ISO basse en enlèvent une partie, et un [filtre sombre (ND)](handbook:filters) peut enlever le reste. Un filtre marqué ND1000 retient à peu près cette quantité, soit dix crans, et chaque cran divise la lumière par deux."
+		},
+		{
+			"q": "Peut-on faire une pose longue sans trépied ?",
+			"a": "Oui, si l’appareil est posé sur quelque chose de stable, comme un mur ou une table. Une télécommande ou le retardateur évite que votre doigt le fasse bouger. Dans vos mains, il bouge pendant ces secondes, et même les choses immobiles deviennent floues. Pour le mode Nuit d’un iPhone, Apple suggère un trépied ou une surface solide et stable."
+		},
+		{
+			"q": "Pourquoi ne puis-je pas reprendre une photo juste après une pose longue ?",
+			"a": "L’appareil est peut-être encore en train de supprimer le bruit de la dernière photo, et cela peut durer aussi longtemps que la pose elle-même. Ce réglage s’appelle réduction du bruit pour les expositions longues. Le Canon EOS R6 Mark II ne peut pas photographier avant d’avoir fini. Vous pouvez désactiver ce réglage dans le menu, et des points brillants peuvent alors rester sur la photo."
+		},
+		{
+			"q": "Quelle est la différence entre la pose B et la pose T ?",
+			"a": "En pose B (bulb), l’obturateur reste ouvert tant que vous maintenez le déclencheur enfoncé. En pose T (time), sur certains appareils, une première pression l’ouvre et une seconde le ferme ; sur d’autres, T permet de choisir un temps long avec la molette. Les deux servent aux poses de plus de 30 secondes environ, là où s’arrêtent les réglages ordinaires de beaucoup d’appareils."
+		}
+	]
+}

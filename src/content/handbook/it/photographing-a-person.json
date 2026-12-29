@@ -1,5 +1,5 @@
 {
-	"_source": "39c024b1d3f3",
+	"_source": "294b8793282d",
 	"title": "Fotografare una persona",
 	"summary": "La distanza a cui stai, il punto in cui si trova la finestra e quello che dici cambiano un ritratto. Con un gruppo bisogna anche decidere chi sta dove.",
 	"figures.bench.items.0.label": "Dalla vita in su",
@@ -9,6 +9,8 @@
 	"figures.bench.caption": "La stessa persona su una panchina in due foto. Nella prima il volto è grande. La seconda mostra anche la posa, una mano sulla panchina e una parte del giardino.",
 	"figures.window.alt": "Due donne a un tavolo di legno in cucina. Al bordo sinistro c’è un’apertura luminosa. Il lato di ogni volto rivolto verso l’apertura è più chiaro, e la cucina alle loro spalle è in penombra.",
 	"figures.window.caption": "La luce sembra venire dall’apertura luminosa al bordo sinistro. Il volto della donna più vicina è chiaro da quel lato, e la guancia più lontana è più scura. Nell’inquadratura non si vedono né un cartoncino bianco né una seconda lampada.",
+	"figures.rembrandt.alt": "Una stampa antica. Un uomo con un cappello alto è seduto a un tavolo e disegna. A sinistra c’è una grande finestra, e fuori si vedono una collina, alberi e case. La fronte è più chiara dal lato della finestra, e la stanza alle sue spalle è quasi nera.",
+	"figures.rembrandt.caption": "In questo autoritratto del 1648 Rembrandt siede con un lato verso la finestra e guarda verso l’osservatore. La fronte è più chiara da quel lato, e la guancia più lontana si perde nella stanza buia. L’immagine è un’acquaforte, quindi luce e ombra sono fatte di linee tracciate a mano e poi stampate.",
 	"figures.group.items.0.label": "Più indietro",
 	"figures.group.items.0.alt": "Cinque persone con occhiali da sole neri, quasi tutte a braccia conserte, davanti a una grande finestra. A destra si vedono il muro e parte della cornice di uno specchio.",
 	"figures.group.items.0.note": "La finestra è nell’inquadratura in tutta la sua larghezza.",

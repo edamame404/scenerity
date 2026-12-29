@@ -1,0 +1,25 @@
+{
+	"_source": "7bf639e3e409",
+	"items": [
+		{
+			"q": "Peut-on utiliser une photo trouvée sur Google en citant le photographe ?",
+			"a": "Citer le photographe ne suffit pas en soi, car c’est l’auteur qui décide qui peut copier ou publier une image. Il vous faut une autorisation, ou une licence donnée à l’avance, comme celles de Creative Commons. Sous CC BY 4.0, vous indiquez le nom, mettez un lien vers la photo et vers la licence, et dites ce que vous avez changé. La loi d’un pays peut aussi permettre certains usages, et ceci n’est pas un conseil juridique."
+		},
+		{
+			"q": "Les photos que j’ai payées à un photographe m’appartiennent-elles ?",
+			"a": "Cela dépend de la loi du pays et de ce que vous avez convenu. Une [brochure de l’office ukrainien de la propriété intellectuelle](https://nipo.gov.ua/wp-content/uploads/2025/08/ip-tips-AP-v-foto-tvorchosti-3.pdf) de 2025 dit que les droits patrimoniaux d’une photo commandée vont au client, sauf si les deux parties en conviennent autrement. Le photographe reste l’auteur. La brochure n’est pas une explication officielle : mettez-vous donc d’accord par écrit, avant la séance, sur les personnes qui peuvent utiliser les images."
+		},
+		{
+			"q": "Faut-il mettre un © sur ses photos ?",
+			"a": "Dans la plupart des pays, non, dit l’OMPI, l’agence des Nations unies pour ces questions. Les droits commencent d’eux-mêmes quand l’image est faite, sans enregistrement. Un nom à côté de la photo reste utile, parce que les autres savent alors à qui s’adresser. Un nom enregistré seulement [dans le fichier](handbook:photo-data) peut se perdre."
+		},
+		{
+			"q": "Peut-on retirer une licence libre donnée à une photo ?",
+			"a": "Une licence Creative Commons ne peut pas être retirée aux personnes qui ont déjà la photo. Vous pouvez cesser de la proposer à tout moment, dit la [FAQ de Creative Commons](https://creativecommons.org/faq/), et les copies déjà transmises gardent leur licence. Pensez-y avant d’en choisir une. La licence ne couvre que vos propres droits en tant qu’auteur de la photo."
+		},
+		{
+			"q": "Une photo appartient-elle à la personne qui est dessus ?",
+			"a": "En général, les droits appartiennent au photographe, et poser ne suffit pas à devenir coauteur. C’est ce qu’explique la brochure de l’office ukrainien de la propriété intellectuelle. La personne sur l’image peut avoir d’autres droits, qui portent sur l’utilisation de son image, et [Photographier des inconnus](handbook:photographing-strangers) en dit plus. Un tirage sur papier peut appartenir à une troisième personne."
+		}
+	]
+}

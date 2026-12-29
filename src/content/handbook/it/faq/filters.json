@@ -1,0 +1,25 @@
+{
+	"_source": "a0338e4bc5d7",
+	"items": [
+		{
+			"q": "Come elimino i riflessi su un vetro o sull’acqua?",
+			"a": "Un filtro polarizzatore li attenua: lo giri nella sua montatura e guardi l’immagine. L’effetto è più forte quando guardi la superficie a circa 30-40 gradi. Senza filtro puoi girarci intorno o accovacciarti, e osservare come cambia il riflesso."
+		},
+		{
+			"q": "Che differenza c’è tra un filtro ND e un polarizzatore?",
+			"a": "Un filtro ND è scuro in modo uniforme, quindi alla fotocamera arriva meno luce e la foto ha bisogno di un tempo più lungo o di un’apertura più grande. Un polarizzatore toglie una parte dei riflessi e può scurire un cielo azzurro. Toglie anche fino a due stop di luce, quindi anche in questo caso la foto può avere bisogno di un tempo più lungo."
+		},
+		{
+			"q": "Che cosa significano i numeri sui filtri ND?",
+			"a": "Il numero dice quante volte meno luce passa: un ND8 ne lascia passare un ottavo, cioè 3 stop, e uno stop dimezza la luce. ND64 sono 6 stop e ND1000 sono 10. Su alcuni filtri è scritto un altro numero per la stessa cosa, e 0,9 vuol dire ND8."
+		},
+		{
+			"q": "Un programma di fotoritocco può sostituire il polarizzatore?",
+			"a": "Solo in parte. Canon dice che nessun programma può riprodurre quello che fa un polarizzatore, soprattutto con i riflessi. Un cielo si può scurire dopo con una maschera ([modifiche locali](handbook:local-edits)), se le sue parti chiare conservano ancora dettagli."
+		},
+		{
+			"q": "Si può guardare il sole attraverso un filtro ND?",
+			"a": "No, guardare il sole attraverso un filtro fotografico scuro non è sicuro. Può lasciar passare luce infrarossa e ultravioletta, che gli occhi vedono appena o non vedono affatto. Una vista scura non vuol dire che l’occhio sia protetto."
+		}
+	]
+}

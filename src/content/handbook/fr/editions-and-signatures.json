@@ -1,7 +1,12 @@
 {
-	"_source": "8b00a9d01648",
+	"_source": "a439fadfd3b1",
 	"title": "Tirage limité, signature et certificat",
 	"summary": "Ce que veulent dire 2/20, AP, vintage et un certificat sur un tirage photo, qui fait la promesse derrière le numéro, et ce qu’en disent quelques lois.",
 	"figures.posters.caption": "Deux feuilles imprimées collées sur un mur. Rien n’y indique combien d’exemplaires existent. Les lettres sous le cœur sont peut-être une signature, mais la photo ne le dit pas.",
+	"figures.signac.items.0.label": "L’estampe",
+	"figures.signac.items.0.alt": "Une estampe claire avec des voiliers sur une mer jaune et verte. Dans la marge du papier, en bas à droite, se trouvent une petite signature et un numéro.",
+	"figures.signac.items.1.label": "Le coin en bas à droite",
+	"figures.signac.items.1.alt": "Le même coin agrandi. On y lit, au crayon, P Signac et, à droite, 28/40.",
+	"figures.signac.caption": "Une estampe du peintre Paul Signac, des années 1890 environ. Dans la marge, au crayon, se trouvent une signature et le numéro 28/40, qui se lit comme le tirage 28 sur quarante. Le musée ne dit pas quand le numéro a été écrit.",
 	"figures.backs.caption": "Le dos de tableaux sur un marché de rue. Chacun porte à la main un titre, un nom et une année, et certains indiquent aussi les matériaux. De tels tableaux sont en général des pièces uniques, et aucun nombre d’exemplaires n’est donc nécessaire. Sur un tirage photo, on ajoute le numéro."
 }

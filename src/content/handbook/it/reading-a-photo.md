@@ -22,6 +22,8 @@ Un’interpretazione è un’affermazione con un motivo: «Penso che sia uno sch
 
 Lo chiedono anche le schede didattiche per le vecchie fotografie. La Library of Congress chiede perché un’immagine è stata fatta e a quale pubblico si rivolgeva. I National Archives degli Stati Uniti chiedono chi l’ha scattata, quando e perché.
 
+[[mill]]
+
 Le risposte possono trovarsi in una didascalia, in un album o nei [dati dentro il file](handbook:photo-data). Se una non si trova, scrivi «non noto».
 
 [[company]]
@@ -45,6 +47,8 @@ Le risposte possono trovarsi in una didascalia, in un album o nei [dati dentro i
 [In un esperimento](https://www.cogpsych.uni-konstanz.de/pdf/Thomes&Hubner_2014.pdf) 62 studenti di psicologia hanno guardato 12 foto in bianco e nero, metà con un titolo di una parola e metà con la scritta «senza titolo». Con un titolo le trovavano più ricche di significato, avevano la sensazione di capirle meglio e ci riflettevano di più. Hanno anche messo le foto con un titolo un po’ più in alto in classifica. L’effetto sulle emozioni era più piccolo.
 
 [In un altro studio](https://pmc.ncbi.nlm.nih.gov/articles/PMC7141085/) 42 persone hanno guardato otto dipinti, e un gruppo leggeva una descrizione prima di ognuno. In quel gruppo il 68 per cento credeva che avesse cambiato il proprio modo di guardare. Il modo in cui gli occhi si spostavano da una parte all’altra era diverso solo per un dipinto, astratto, e anche lì la differenza era incerta.
+
+[[painting]]
 
 Le schede citate sopra sono strumenti didattici, e le pagine lette per questo articolo non riportano nessuna verifica della loro efficacia. Per questo articolo non è stato trovato nessuno studio che verifichi se descrivere per prima cosa porti a una lettura diversa.
 

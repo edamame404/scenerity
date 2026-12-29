@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "q": "What does megapixel mean?",
+      "a": "A megapixel is one million of the points that make up a digital picture (pixels). The Fujifilm X-T3 has about 26 million of them, so it is a 26 megapixel camera. The number counts the points and says nothing about how large they are or how much light each one gets. What the size of the sensor changes is in [film and sensor sizes](handbook:film-and-sensor-sizes)."
+    },
+    {
+      "q": "What is the difference between a CMOS and a CCD sensor?",
+      "a": "Both turn light into electrical signals, and the difference is in how the charge is read out. In a CMOS sensor every light detector has its own amplifier. In a CCD the charges are first moved to the edge of the chip. [Canon, which makes CMOS sensors](https://global.canon/en/technology/s_labo/light/003/05.html), writes that they use less power, are read faster and cost less to make. It names electrical noise as their usual weak side."
+    },
+    {
+      "q": "What is the difference between X-Trans and Bayer sensors?",
+      "a": "They have a different pattern of colour filters over the points. The Bayer pattern repeats a square of four: two green, one red and one blue. X-Trans, used in many Fujifilm cameras, repeats six by six points with 20 green, 8 red and 8 blue. The less regular pattern is meant to clash less often with fine patterns in the scene, and its colours are harder to calculate."
+    },
+    {
+      "q": "What is a monochrome camera?",
+      "a": "It is a camera made only for black and white photos, with no colour filters over the sensor. Each point measures brightness, so there are no colours to work out and no coloured specks from an error in the calculation. A colour camera also gives [black and white](handbook:black-and-white) pictures, and there the program starts from calculated colours."
+    }
+  ]
+}

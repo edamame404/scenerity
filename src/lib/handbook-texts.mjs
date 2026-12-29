@@ -12,10 +12,15 @@ export const words = {
 		kinds: { method: 'Method', setting: 'Setting', geometry: 'Geometry', light: 'Light', editing: 'Editing', file: 'File', guide: 'Guide' },
 		lines: 'Show the lines', before: 'Before', after: 'After', slide: 'Move the border between the two versions', shown: '{n}% of the first version',
 		pick: 'Choose a version', angle: 'Turn the photo', deg: '{a}°, {k}% of the photo stays', reset: 'As published',
-		drawn: 'Lines drawn for this article.', edited: 'Edit made for this article, the original photo is unchanged:', from: 'Album',
+		drawn: 'Lines drawn for this article.', edited: 'Edit made for this article, the original is unchanged:', from: 'Album',
 		ev: 'exposure compensation {v} EV', raw: 'Developed from the raw file for this article',
 		noSettings: 'exposure settings not recorded', unknown: 'exposure settings not known', eq: '{n} mm in 35 mm terms',
 		find: 'Search the handbook', found: 'Articles found: {n}', none: 'No articles found for “{q}”. Try another word, or look through the chapters below.', near: 'Nothing found for “{q}”. Articles with a similar word: {n}', part: 'Only headlines and summaries were searched, because the rest did not load.', clear: 'Clear', more: 'Show all {n}',
+		faq: "Questions and answers",
+		author: "About the author",
+		bio: "I’m Kristina. In Odesa I worked for several years as a correspondent for Suspilne television and became interested in photography there. I shoot film and digital, and I’m studying photography on my own. The samples in the handbook are my own photos unless a caption names somebody else.",
+		aboutMore: "More about me",
+		updated: "Updated {d}",
 	},
 	uk: {
 		title: 'Довідник',
@@ -29,6 +34,11 @@ export const words = {
 		ev: 'корекція експозиції {v} EV', raw: 'Проявлено з raw-файлу для цієї статті',
 		noSettings: 'параметри зйомки не записано', unknown: 'параметри зйомки невідомі', eq: '{n} мм у перерахунку на 35 мм',
 		find: 'Пошук у довіднику', found: 'Знайдено статей: {n}', none: 'За запитом «{q}» нічого не знайдено. Спробуйте інше слово або перегляньте розділи нижче.', near: 'За запитом «{q}» нічого не знайдено. Статей зі схожим словом: {n}', part: 'Пошук охопив лише заголовки й короткі описи, бо решта тексту не завантажилася.', clear: 'Очистити', more: 'Показати всі {n}',
+		faq: "Запитання й відповіді",
+		author: "Про авторку",
+		bio: "Я Христина. В Одесі я кілька років працювала кореспонденткою Суспільного телебачення, там і зацікавилася фотографією. Знімаю на плівку й цифру, фотографію вивчаю самостійно. Приклади в довіднику взято з моїх фото, якщо в підписі не названо когось іншого.",
+		aboutMore: "Більше про мене",
+		updated: "Оновлено {d}",
 	},
 };
 

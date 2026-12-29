@@ -1,5 +1,5 @@
 {
-	"_source": "06d306ccb805",
+	"_source": "17693c8a3c49",
 	"title": "Obturateur mécanique et électronique",
 	"summary": "Un obturateur électronique peut être silencieux et, sur certains appareils, atteindre des temps plus courts ; il peut aussi courber ce qui bouge ou montrer des bandes sous les lampes. Un obturateur mécanique fait du bruit et s’use.",
 	"figures.rows.steps.0.label": "Premières lignes",
@@ -15,5 +15,7 @@
 	"figures.tower.alt": "Un clocher en brique sur un ciel bleu. Un contour en pointillé de la même tour penche vers la droite : il rejoint la tour au bord inférieur et s’en éloigne vers le haut.",
 	"figures.tower.caption": "Le contour en pointillé imite l’inclinaison. La tour pourrait avoir cet aspect si l’appareil pivotait vers la droite pendant la lecture des lignes de haut en bas. La photo elle-même n’est pas modifiée.",
 	"figures.blades.alt": "Une éolienne aux pales droites. Deux courbes en pointillé partent de son moyeu : celle de gauche s’incurve sous la pale gauche, celle de droite remonte au-dessus de la pale droite.",
-	"figures.blades.caption": "Les courbes en pointillé sont calculées. Elles montrent deux pales qui tournent de 120 degrés dans le sens des aiguilles d’une montre pendant que l’image est lue de haut en bas. Cette rotation est exagérée pour que la courbure se voie bien. Sur la photo, les pales sont droites."
+	"figures.blades.caption": "Les courbes en pointillé sont calculées. Elles montrent deux pales qui tournent de 120 degrés dans le sens des aiguilles d’une montre pendant que l’image est lue de haut en bas. Cette rotation est exagérée pour que la courbure se voie bien. Sur la photo, les pales sont droites.",
+	"figures.sign.alt": "Un panneau de signalisation sur un poteau gris, près de l’appareil. Le poteau penche, et son sommet est loin à gauche de son pied. Derrière lui, on voit des tas de terre, des arbres et un bâtiment gris et bas aux murs verticaux, sous un ciel bleu.",
+	"figures.sign.caption": "Le poteau du panneau penche, et le bâtiment loin derrière lui est bien droit. Le photographe écrit que la photo a été prise depuis un véhicule qui passait devant et que le panneau semble incliné à cause du rolling shutter. Le poteau penche même avec un temps de pose très court, d’environ 1/3400 de seconde selon les données du fichier de la photo."
 }

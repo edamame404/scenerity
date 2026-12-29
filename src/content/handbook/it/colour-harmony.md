@@ -9,7 +9,11 @@ Piega un arcobaleno ad anello, con il viola che ne unisce le due estremità, e h
 
 [[close]]
 
-Di ruote ce n’è più di una. Su quella dei pittori il rosso sta di fronte al verde, il blu all’arancione e il giallo al viola. Su quella degli schermi il rosso sta di fronte al ciano, il verde al magenta e il blu al giallo. Il giubbotto e l’armadio della prossima foto si avvicinano a quest’ultima coppia.
+Di ruote ce n’è più di una. Su quella dei pittori il rosso sta di fronte al verde, il blu all’arancione e il giallo al viola.
+
+[[chevreul]]
+
+Sulla ruota degli schermi il rosso sta di fronte al ciano, il verde al magenta e il blu al giallo. Il giubbotto e l’armadio della prossima foto si avvicinano a quest’ultima coppia.
 
 [[opposite]]
 
@@ -43,6 +47,8 @@ Due studi su semplici coppie di colori vanno in direzioni diverse.
 Quando le persone hanno scelto [i colori per copertine di dischi](https://palmerlab.berkeley.edu/Harmony.html), hanno preferito coppie armoniose per gruppi con nomi come Peace (pace), e coppie stridenti per gruppi con nomi come Chaos (caos). È stato letto solo un riassunto sul sito del laboratorio, che non indica il numero delle persone.
 
 Sulle immagini intere c’è meno. [Nel 2011 un metodo informatico](https://doi.org/10.1109/CVPR.2011.5995539) che considerava l’armonia dei colori nelle foto ha previsto i voti delle persone meglio dei metodi precedenti. Nel 2021 [le persone hanno visto dipinti](https://doi.org/10.1016/j.visres.2021.03.010) e scene naturali con tutti i colori ruotati insieme sulla ruota. Tendevano a preferire le versioni vicine all’originale. Di questi due studi sono stati letti solo i riassunti. Non è stato trovato nessuno studio in cui le persone abbiano confrontato in fotografie intere gli schemi nominati sopra.
+
+[[turned]]
 
 ## Da provare
 

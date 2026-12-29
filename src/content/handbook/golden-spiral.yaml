@@ -56,7 +56,16 @@ figures:
     caption:
       en: The centre of the spiral lies on the gull's folded wing. The outer part of the curve crosses the sky and the far shore, and nothing in the scene follows it there.
       uk: Центр спіралі лежить на складеному крилі мартина. Зовнішня частина кривої проходить через небо й далекий берег, і ніщо у сцені її там не повторює.
+  nautilus:
+    kind: photo
+    image: work:chris73-nautilus
+    alt: { en: "A nautilus shell cut in half. Its chambers wind around a small centre at the upper left and get larger with each turn, and a wide empty opening lies on the right. The drawn spiral starts at the outer tip of the opening, runs well inside the outer edge of the shell and cuts across the chambers.", uk: "Мушля наутилуса, розрізана навпіл. Її камери закручуються навколо малого центра вгорі ліворуч і з кожним обертом більшають, а праворуч широкий порожній отвір. Намальована спіраль починається від зовнішнього кінчика отвору, проходить значно ближче до центра, ніж зовнішній край мушлі, і перетинає камери." }
+    draw: [{ path: [[0.956, 0.156], [0.950, 0.238], [0.938, 0.317], [0.920, 0.391], [0.897, 0.459], [0.870, 0.523], [0.839, 0.580], [0.805, 0.631], [0.768, 0.676], [0.729, 0.714], [0.689, 0.745], [0.648, 0.770], [0.606, 0.788], [0.565, 0.801], [0.524, 0.807], [0.484, 0.807], [0.445, 0.802], [0.409, 0.792], [0.374, 0.778], [0.342, 0.759], [0.313, 0.737], [0.286, 0.712], [0.262, 0.684], [0.241, 0.654], [0.223, 0.622], [0.209, 0.589], [0.197, 0.555], [0.188, 0.521], [0.183, 0.487], [0.180, 0.454], [0.180, 0.421], [0.184, 0.375], [0.193, 0.332], [0.207, 0.293], [0.224, 0.259], [0.244, 0.231], [0.266, 0.208], [0.289, 0.191], [0.313, 0.180], [0.337, 0.174], [0.360, 0.172], [0.382, 0.176], [0.402, 0.184], [0.420, 0.195], [0.436, 0.209], [0.449, 0.225], [0.459, 0.243], [0.467, 0.262], [0.473, 0.282], [0.476, 0.301], [0.476, 0.320], [0.472, 0.349], [0.464, 0.373], [0.452, 0.393], [0.437, 0.406], [0.422, 0.413], [0.407, 0.415], [0.394, 0.412], [0.382, 0.405], [0.373, 0.395], [0.367, 0.383], [0.364, 0.371], [0.363, 0.359], [0.364, 0.348], [0.368, 0.338], [0.372, 0.331], [0.378, 0.326], [0.384, 0.323], [0.389, 0.322], [0.394, 0.324], [0.399, 0.326], [0.402, 0.330], [0.405, 0.334], [0.406, 0.339], [0.406, 0.344]] }]
+    caption:
+      en: "A nautilus shell cut in half, with a golden spiral drawn from the outer tip of its opening to its centre. With every full turn the edge of this shell gets about three times as far from the centre, measured on this photo. The golden spiral gets nearly seven times as far."
+      uk: "Мушля наутилуса, розрізана навпіл, і золота спіраль, проведена від зовнішнього кінчика її отвору до центра. За кожен повний оберт відстань від краю цієї мушлі до центра зростає приблизно втричі, це виміряно на цьому фото. У золотої спіралі вона зростає майже в сім разів."
 sources:
   - { name: "Golden spiral, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_spiral" }
   - { name: "Golden ratio, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_ratio" }
   - { name: "Gjonbalaj and others, 2021: the golden ratio and the appeal of photos (abstract)", url: "https://doi.org/10.47611/jsrhs.v10i1.1346" }
+  - { name: "Chris 73, 2004: a nautilus shell cut in half, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:NautilusCutawayLogarithmicSpiral.jpg" }

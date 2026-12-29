@@ -1,0 +1,25 @@
+{
+	"_source": "91e1f3c2b83a",
+	"items": [
+		{
+			"q": "Pourquoi l’image d’un sténopé est-elle à l’envers ?",
+			"a": "La lumière va en ligne droite, et elle doit passer tout entière par le même trou minuscule. Celle du haut d’un arbre descend à travers le trou et arrive en bas de la paroi du fond, et celle du pied de l’arbre arrive en haut. La gauche et la droite s’échangent de la même façon."
+		},
+		{
+			"q": "Quelle est la différence entre un sténopé et une camera obscura ?",
+			"a": "Les deux laissent entrer la lumière par une petite ouverture dans un espace sombre, où apparaît une image à l’envers. Une camera obscura sert surtout à regarder cette image ou à la décalquer, et un sténopé l’enregistre sur du papier photo ou de la pellicule. Selon [Wikipédia](https://en.wikipedia.org/wiki/Pinhole_camera), les camera obscura munies d’un objectif étaient des aides au dessin très répandues au XVIIe siècle, et les premiers appareils photo ont été construits sur ce modèle."
+		},
+		{
+			"q": "Peut-on transformer un appareil numérique en sténopé ?",
+			"a": "Oui, si l’on peut retirer son objectif. Un trou de sténopé, acheté ou fait maison, prend alors la place de l’objectif, sur un appareil à miroir ou sans miroir. Vous voyez chaque résultat tout de suite et trouvez le temps de pose par essais. Il entre si peu de lumière par le trou que l’appareil doit rester immobile, et l’image n’est jamais tout à fait nette."
+		},
+		{
+			"q": "Peut-on faire une photo au sténopé sans chambre noire ?",
+			"a": "Oui, il existe une façon lente : une forte lumière noircit à elle seule le papier photo, sans révélateur. Une canette contenant ce papier reste dehors pendant des jours ou des mois, et elle montre le trajet du soleil et les choses immobiles autour d’elle. Les étapes sont dans [Des mois en une seule image](handbook:months-in-one-picture). Pour les poses courtes habituelles, le papier doit être développé dans des bains chimiques."
+		},
+		{
+			"q": "Peut-on regarder une éclipse de soleil avec un sténopé ?",
+			"a": "Oui, si vous regardez l’image que projette le trou et que vous ne tournez pas les yeux vers le soleil. La [NASA](https://science.nasa.gov/eclipses/safety/) le décrit ainsi : placez-vous dos au soleil et laissez sa lumière passer par un petit trou dans un carton et tomber sur une surface devant vous. Une petite image du soleil y apparaît. Ne regardez pas le soleil à travers le trou."
+		}
+	]
+}

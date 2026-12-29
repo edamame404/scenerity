@@ -22,9 +22,13 @@ Dieselbe Zeit kann das eine einfrieren und das andere verwischen. Die Spur wird 
 
 **Dem Motiv folgen (Mitziehen).** Drehen Sie die Kamera mit einem Radfahrer mit, während der Verschluss offen ist. Am Radfahrer bleiben einige Einzelheiten erhalten, und der Hintergrund wird zu Streifen. Die Zeit hängt von der Geschwindigkeit ab: Für einen Rennwagen kann etwa 1/250 genügen, für einen Läufer braucht es vielleicht etwa 1/40.
 
+[[cyclist]]
+
 **Die Kamera absichtlich bewegen (Intentional Camera Movement, ICM).** Schwenken, drehen oder schütteln Sie die Kamera während der Aufnahme. Bäume werden zu Streifen, und Lampen zeichnen Linien. Üblich sind Zeiten zwischen 1/20 und 1/2.
 
-Von keinem Foto auf dieser Website ist bekannt, dass es auf eine dieser beiden Arten entstanden ist. Das nächste kommt dem Mitziehen nahe: Kamera und Spiegel fahren gemeinsam.
+[[bluebells]]
+
+Das nächste Foto stammt von der Autorin dieser Website und kommt dem Mitziehen nahe: Kamera und Spiegel fahren gemeinsam.
 
 [[mirror]]
 

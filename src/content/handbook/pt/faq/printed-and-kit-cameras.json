@@ -1,0 +1,25 @@
+{
+	"_source": "6c43f31530af",
+	"items": [
+		{
+			"q": "Uma câmera impressa em 3D tira fotos de verdade?",
+			"a": "Sim, em filme. A impressora faz a caixa escura e algumas peças móveis, e a lente, os parafusos e as molas geralmente são comprados. Um autor da revista da Raspberry Pi imprimiu uma câmera assim e fotografou com ela em chapas de 4 por 5 polegadas. O plástico branco dele deixava passar um pouco de luz, então ele pintou a câmera de preto por dentro e por fora."
+		},
+		{
+			"q": "Que lente vai em uma câmera impressa em 3D?",
+			"a": "Depende do projeto. A Pioneer tem uma lente simples de 60 mm de um fornecedor de óptica, e a MRF2 é feita para lentes Mamiya Press. A caixa precisa combinar com a lente: cada lente exige uma certa distância até o filme, ou as coisas distantes não saem nítidas. Antes de imprimir, veja na lista de peças para qual lente a câmera foi projetada."
+		},
+		{
+			"q": "Como medir a luz com uma câmera feita em casa?",
+			"a": "Com um aplicativo de fotômetro no celular, por exemplo. Um autor da [revista da Raspberry Pi](https://magazine.raspberrypi.com/articles/print-yourself-a-large-format-camera) ajusta a sensibilidade do filme no aplicativo, aponta o celular para a cena e copia o tempo e a abertura para a câmera. Outros jeitos, como a tabela de luz do fabricante do filme, estão em [medir a luz sem ver a foto](handbook:light-without-preview)."
+		},
+		{
+			"q": "Posso vender uma câmera que imprimi a partir de arquivos gratuitos?",
+			"a": "Só se a licença dos arquivos permitir. Em 28 de dezembro de 2026, a GPL 3.0 da MRF2 permitia, nos termos dela. A licença da Pioneer proíbe o uso comercial, e a Goodman permite o uso apenas para os seus próprios fins. Isto não é orientação jurídica, então leia a licença que vem com os seus arquivos."
+		},
+		{
+			"q": "Uma câmera impressa em 3D derrete em um carro quente?",
+			"a": "Ela pode perder a forma se for feita de PLA, um plástico comum para impressão. A fabricante de impressoras Prusa diz que o PLA amolece acima de 60 °C e que a luz ultravioleta o degrada. O calor também prejudica o filme lá dentro, como mostra [guardar filme fotográfico](handbook:keeping-film)."
+		}
+	]
+}

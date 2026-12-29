@@ -1,5 +1,5 @@
 {
-	"_source": "0827e2b5c863",
+	"_source": "77d6f28c3c68",
 	"title": "El tamaño del motivo",
 	"summary": "Al acercarte, el encuadre se llena de detalles. Desde lejos se ve el lugar que rodea al motivo. Los estudios relacionan el tamaño que gusta en una imagen con el tamaño real de la cosa.",
 	"figures.stump.items.0.label": "Con la hierba alrededor",
@@ -11,5 +11,7 @@
 	"figures.pears.items.0.note": "Los siete frutos en fila ocupan alrededor de una décima parte del ancho. El suelo y los arbustos están en el encuadre.",
 	"figures.pears.items.1.label": "Con el zoom cerrado",
 	"figures.pears.items.1.note": "Los mismos siete ocupan casi un tercio del ancho. Se ven mejor las espinas y los puntos blancos, y el suelo queda fuera del encuadre.",
-	"figures.pears.caption": "Una planta fotografiada dos veces, primero con el zoom abierto y luego cerrado. El recuadro muestra más o menos lo que abarca la segunda foto. En ella, la cámara también apunta un poco más a la derecha. Los tallos planos se superponen casi de la misma manera en las dos."
+	"figures.pears.caption": "Una planta fotografiada dos veces, primero con el zoom abierto y luego cerrado. El recuadro muestra más o menos lo que abarca la segunda foto. En ella, la cámara también apunta un poco más a la derecha. Los tallos planos se superponen casi de la misma manera en las dos.",
+	"figures.elephant.alt": "Un grabado antiguo de un elefante visto de lado. Llega casi de un borde a otro de la imagen y ocupa la mayor parte de la altura. Lejos, detrás de él, hay cabañas pequeñas y palmeras.",
+	"figures.elephant.caption": "Un elefante de Thomas Bewick, uno de los ejemplos impresos en el estudio sobre imágenes antiguas de animales, ocupa alrededor del 96 % del ancho. En 218 imágenes de Bewick, la media era del 82 %. Un animal que en la realidad mide un metro más de largo ocupaba de media alrededor de un 2 % más."
 }

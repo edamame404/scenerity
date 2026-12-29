@@ -1,5 +1,5 @@
 {
-	"_source": "b1baf9e29fed",
+	"_source": "064f9fac041f",
 	"title": "Círculos, retângulos e outras formas",
 	"summary": "Um círculo visto em ângulo vira uma oval, e um retângulo fica com cantos desiguais. Em muitos testes, as pessoas gostaram um pouco mais das formas redondas que das angulosas, mas não em todos os casos.",
 	"figures.round.items.0.label": "Visto de cima",
@@ -12,5 +12,9 @@
 	"figures.lilies.caption": "A altura da folha contornada na frente é um pouco mais que a metade da largura dela. Na folha que está bem atrás, a altura é cerca de um terço da largura, porque a câmera a vê de um ângulo mais baixo.",
 	"figures.building.caption": "Aberturas como a de cima normalmente são construídas com ângulos retos. De baixo e de lado, o contorno dela tem cantos de cerca de 99, 86, 91 e 84 graus. A torre redonda embaixo dela é um cilindro, com dois lados retos e o topo curvo.",
 	"figures.barrier.caption": "A face azul desta cancela de estacionamento tem oito cantos, como um retângulo com os cantos cortados. A lateral da caixa também aparece, por isso ela é percebida como uma coisa com volume.",
-	"figures.chimneys.caption": "As bolas parecem redondas, embora a câmera esteja abaixo delas. As chaminés se estreitam em direção ao topo como cones, mas têm lados planos que se encontram em arestas, por isso estão mais próximas de pirâmides."
+	"figures.chimneys.caption": "As bolas parecem redondas, embora a câmera esteja abaixo delas. As chaminés se estreitam em direção ao topo como cones, mas têm lados planos que se encontram em arestas, por isso estão mais próximas de pirâmides.",
+	"figures.living-rooms.alt": "Quatro versões de uma mesma sala de estar, feitas em computador, em duas fileiras de duas. À esquerda, as janelas e o quadro na parede são retangulares, e as cadeiras, as mesas e os sofás têm bordas retas e cantos marcados. À direita, as janelas são arredondadas em cima, o quadro na parede é redondo e os móveis têm curvas.",
+	"figures.living-rooms.caption": "Quatro das 20 imagens do estudo de 2022: à esquerda, salas angulosas; à direita, arredondadas. As duas de cima são de estilo moderno, e as duas de baixo, de estilo clássico. As letras são marcas do próprio estudo.",
+	"figures.bouba-kiki.alt": "Duas formas cinza com contorno escuro, lado a lado. A da esquerda é uma estrela com sete pontas afiadas de comprimentos diferentes; a da direita é uma mancha com sete braços arredondados.",
+	"figures.bouba-kiki.caption": "A maioria das pessoas associou uma forma como a da esquerda a “kiki” e uma como a da direita a “bouba”. O estudo mostrou duas formas pretas com contornos quase iguais a estes."
 }

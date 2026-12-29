@@ -50,6 +50,8 @@ Se o negativo em papel ficar claro demais, dê mais tempo. Se ficar escuro demai
 - Em uma lata redonda, o papel fica curvado, então as linhas retas saem curvas.
 - O papel precisa ser [revelado em produtos químicos](handbook:developing-film). Ele mostra o claro e o escuro invertidos, o que um computador pode desfazer depois da digitalização.
 
+[[onions]]
+
 **O sol.** Não olhe para o sol pelo furo nem por nenhuma câmera. A NASA alerta que vê-lo por uma lente sem filtro solar fere o olho na hora. Uma lata que registra o caminho do sol está descrita em [meses em uma só imagem](handbook:months-in-one-picture).
 
 ## O que se sabe sobre isso

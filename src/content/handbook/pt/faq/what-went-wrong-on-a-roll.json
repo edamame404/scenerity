@@ -1,0 +1,25 @@
+{
+	"_source": "b0515408f4e3",
+	"items": [
+		{
+			"q": "Por que minhas fotos de filme têm manchas vermelhas e laranja?",
+			"a": "Uma causa provável é luz que chegou ao filme antes da revelação, por exemplo pela tampa traseira da câmera. Uma entrada de luz assim costuma estragar vários quadros e poupar o resto do rolo. Onde caiu mais luz, a foto fica branca, e na borda dessa área pode aparecer vermelho, laranja ou azul. Os guias lidos para este artigo não explicam essas cores."
+		},
+		{
+			"q": "Foi a câmera ou o laboratório que estragou meu filme?",
+			"a": "Os números ao longo da borda do filme dão uma primeira pista, porque só aparecem na revelação. Se o filme está transparente e os números estão lá, ele foi revelado, mas não recebeu luz na câmera. Se um filme colorido está transparente e sem números, um banho ficou de fora na revelação."
+		},
+		{
+			"q": "Como saber se faltou luz ou se faltou revelação?",
+			"a": "Olhe para as sombras, que são as partes mais pálidas de um negativo. Se não há quase nada nelas, o filme provavelmente recebeu pouca luz na câmera. Se há detalhes nelas e o negativo inteiro está pálido e sem contraste, a revelação provavelmente foi curta demais ou fria demais."
+		},
+		{
+			"q": "Por que meu negativo está com aparência leitosa?",
+			"a": "Provavelmente o tempo de fixação foi curto demais, e muitas vezes isso pode ser corrigido. Dois guias da Evident, fabricante de microscópios, aconselham fixar o filme de novo com uma solução nova. As notas de segurança de [Revelar filme](handbook:developing-film) valem aqui também. O calor e os raios X do aeroporto também podem velar um filme, e esse dano fica."
+		},
+		{
+			"q": "Por que a mesma linha fina aparece em várias das minhas fotos?",
+			"a": "Provavelmente havia algo pequeno dentro da câmera, bem na frente do filme, ou no scanner. A cena muda de um quadro para outro, e a linha fica no mesmo lugar. Olhe o próprio negativo: se a linha não está nele, ela surgiu na digitalização."
+		}
+	]
+}

@@ -12,5 +12,7 @@
 	"figures.turned.items.1.note": "Les mêmes lignes, toutes obliques. Il reste environ 32 % de la photo publiée.",
 	"figures.turned.edit": "photo tournée de 45 degrés dans le sens des aiguilles d’une montre et recadrée au même format.",
 	"figures.turned.caption": "Une fenêtre dans deux directions. L’étude sur les tableaux de Mondrian, plus bas, comparait des images d’une façon semblable.",
-	"_source": "97ae6fec5473"
+	"figures.mondrian.alt": "Un tableau abstrait carré posé sur un coin, si bien que ses quatre bords sont obliques. Des lignes noires, horizontales et verticales, le divisent en grandes surfaces blanches ou gris très clair et en surfaces plus petites, jaune, noire, bleue et rouge.",
+	"figures.mondrian.caption": "Les bords de cette toile de Mondrian sont obliques, et ses lignes noires sont horizontales et verticales. Quatre des huit tableaux de l’étude avaient eux aussi un cadre oblique. Le résumé ne les nomme pas, et celui-ci n’en fait donc peut-être pas partie.",
+	"_source": "f4ba9fa5173d"
 }

@@ -1,0 +1,25 @@
+{
+	"_source": "fe1f76e8a839",
+	"items": [
+		{
+			"q": "Czy aparat drukujący na papierze do paragonów potrzebuje atramentu?",
+			"a": "Nie, ciemnieje sam papier w miejscu, w którym się go ogrzewa. Drukarka ma rząd maleńkich grzałek, a papier przesuwa się przy nich linia po linii. Potrzebne są odpowiednie rolki papieru wrażliwego na ciepło. Mała drukarka do paragonów zwykle stawia czarne kropki, a tam, gdzie jest ich dużo blisko siebie, oko widzi szarość."
+		},
+		{
+			"q": "Co zrobić, żeby zdjęcie na papierze termicznym nie wyblakło?",
+			"a": "Można to spowolnić, a sam obraz zachowa skan albo zdjęcie wydruku. University of Illinois podaje, że kopie termiczne zaczynają ciemnieć i blaknąć w ciągu pięciu lat, nawet dobrze przechowywane. [Ricoh, który produkuje taki papier](https://www.rei.ricoh.com/technical-support/special-care-for-thermal-paper/), radzi trzymać go z dala od słońca, mocnych świetlówek, ciepła i wody. Odradza się też koszulki z PVC."
+		},
+		{
+			"q": "Czy papier termiczny w aparacie dla dzieci jest bezpieczny?",
+			"a": "Tego nie wiemy, bo nie znaleźliśmy testu papieru sprzedawanego do aparatów dla dzieci. Od 2020 roku papier termiczny w UE może zawierać najwyżej 0,02% bisfenolu A (BPA), co w praktyce oznacza zakaz. Niemiecki instytut oceny ryzyka BfR podaje, że zamienniki, takie jak bisfenol S, zbadano słabiej. Producenta można zapytać, jaką substancję zawierają jego rolki."
+		},
+		{
+			"q": "Czy rozbieranie aparatu jednorazowego jest niebezpieczne?",
+			"a": "Tak, lampa błyskowa w środku może boleśnie porazić prądem. University of Colorado ostrzega, że jej kondensator, czyli część, która przechowuje prąd, ładuje się do ponad 300 woltów i może utrzymać ładunek nawet po wyjęciu baterii. Nie otwieraj obudowy."
+		},
+		{
+			"q": "Jakie zdjęcia robi Kodak Charmera?",
+			"a": "Małe: 1440 na 1080 punktów, czyli 1,6 megapiksela, według [Wikipedii](https://en.wikipedia.org/wiki/Kodak_Charmera). Matryca jest mała, typu 1/4 cala, a obiektyw ma stały otwór f/2,4. Dla porównania Fujifilm X-T3 zapisuje około 26 megapikseli. Nie wypróbowaliśmy tego aparatu."
+		}
+	]
+}

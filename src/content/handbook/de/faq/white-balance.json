@@ -1,0 +1,21 @@
+{
+	"_source": "10b871356255",
+	"items": [
+		{
+			"q": "Warum sind meine Fotos in Innenräumen orange?",
+			"a": "Gewöhnliche Glühlampen geben oranges Licht. Ihre Augen passen sich daran an, die Kamera muss raten, oder man muss es ihr sagen. Die Voreinstellung für Glühlampen fügt Blau hinzu und nimmt das Orange weg. Eine vollständige Korrektur kann auch die goldene Farbe entfernen, die Lampen einem Abend geben, deshalb bieten mehrere Hersteller eine Automatik an, die etwas Wärme lässt."
+		},
+		{
+			"q": "Warum sind meine Fotos blau?",
+			"a": "Das kann am Licht oder an einer Einstellung liegen. Offener Schatten an einem sonnigen Tag gibt bläuliches Licht, und die Kamera hat es vielleicht nicht korrigiert. Auch die Einstellung für Glühlampen macht Fotos bei Tageslicht blau, wenn sie von drinnen noch aktiv ist. Die Voreinstellungen „Schatten“ und „Bewölkt“ fügen Wärme hinzu."
+		},
+		{
+			"q": "Reicht der automatische Weißabgleich aus?",
+			"a": "Das hängt davon ab, ob die Fotos zueinander passen müssen. In der Automatik schätzt die Kamera anhand der Szene, und Fotos vom selben Ort können unterschiedliche Farben haben. Eine Voreinstellung bleibt von Foto zu Foto gleich, und sie bleibt auch bestehen, wenn Sie von der Straße in ein Zimmer gehen."
+		},
+		{
+			"q": "Welcher Weißabgleich passt bei bewölktem Himmel?",
+			"a": "Die Voreinstellung „Bewölkt“ ist dafür gemacht und fügt etwas Wärme hinzu. „Schatten“ fügt mehr hinzu, und „Tageslicht“ ist für direkte Sonne gedacht. Sie können eine Voreinstellung auch in anderem Licht verwenden: In der Sonne macht „Schatten“ ein Foto golden."
+		}
+	]
+}

@@ -2,13 +2,21 @@
 
 Las reglas de la fotografía son costumbres. Alguien notó que cierta manera de trabajar suele dar una imagen clara, lo escribió y otros lo repitieron. En 1869, Henry Peach Robinson dijo a los fotógrafos que no pusieran [el horizonte](handbook:horizon-placement) en la mitad de la imagen y llamó [al centro](handbook:centre) la parte más débil de la imagen. Un manual de Kodak, leído aquí en un ejemplar de 1922, dice que la cámara tiene que sostenerse a nivel, para que los edificios no se inclinen.
 
+[[house]]
+
 Aquí hay siete fotógrafos que dejaron de lado una de esas costumbres. Solo la primera de estas obras se puede mostrar aquí libremente. Las demás se abren en la página de un museo o de los herederos del fotógrafo.
 
 ## Que esté nítida
 
-**Julia Margaret Cameron, Gran Bretaña.** Su retrato de [Sir John Herschel](https://www.clevelandart.org/art/1996.345) es de 1867. Con modelos como él quería registrar «la grandeza interior» además de la cara. Escribió que dejaba de [girar el objetivo](handbook:manual-focus) cuando la vista le parecía bella, mientras que otros fotógrafos insistían en un enfoque más definido. Una revista de fotografía se quejó de su «dejadez», y se refería también a las manchas de sus copias. Llamó a sus primeras fotos suaves «una casualidad», pero el mismo pasaje describe una elección.
+**Julia Margaret Cameron, Gran Bretaña.** Su retrato de [Sir John Herschel](https://www.clevelandart.org/art/1996.345) es de 1867. Con modelos como él quería registrar «la grandeza interior» además de la cara. Escribió que dejaba de [girar el objetivo](handbook:manual-focus) cuando la vista le parecía bella, mientras que otros fotógrafos insistían en un enfoque más definido.
 
 [[herschel]]
+
+Una revista de fotografía se quejó de su «dejadez», y se refería también a las manchas de sus copias.
+
+[[sadness]]
+
+Cameron llamó a sus primeras fotos poco nítidas «una casualidad», pero el mismo pasaje describe una elección.
 
 [[soft]]
 

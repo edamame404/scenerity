@@ -1,0 +1,21 @@
+{
+	"_source": "cf354615cb21",
+	"items": [
+		{
+			"q": "¿Qué diferencia hay entre un horizonte caído y un plano holandés?",
+			"a": "Los dos salen de una cámara girada hacia un lado, y en el plano holandés el giro es buscado. En el cine se usa para que una escena resulte inquietante. Un horizonte puede quedar caído sin ninguna intención, y en una línea larga y llana como el mar se ve con facilidad hasta un giro pequeño."
+		},
+		{
+			"q": "¿A partir de cuántos grados se nota que una foto está torcida?",
+			"a": "No se ha encontrado ningún estudio que lo midiera. Ya con 1 grado, un extremo de una línea que cruza todo el encuadre queda más alto que el otro: la diferencia es de alrededor del 1,7 % del ancho, unos 100 píxeles en una foto de 6000 píxeles de ancho. Un mar ligeramente inclinado se nota con más facilidad que un cambio en la pendiente de un tejado, porque la gente juzga con más exactitud las líneas horizontales."
+		},
+		{
+			"q": "¿Por qué se llama plano holandés?",
+			"a": "Según una historia, «Dutch», holandés en inglés, viene de «Deutsch», que en alemán significa alemán, porque las dos palabras suenan parecido. Los planos inclinados eran habituales en el cine alemán, y se dice que el nombre surgió en Estados Unidos en los años veinte. El [diccionario de cine de la Universidad de Kiel](https://filmlexikon.uni-kiel.de/doku.php/dutch) lo cuenta como una anécdota."
+		},
+		{
+			"q": "¿Por qué mi foto parece torcida si la cámara estaba a nivel?",
+			"a": "Puede que la línea que miras ya se vea inclinada en la foto por sí sola. Una orilla que viene hacia ti puede hacerlo aunque la cámara esté a nivel, y las paredes se inclinan unas hacia otras cuando la cámara apunta hacia arriba o hacia abajo. El borde lejano del mar o de un lago grande está a nivel, así que puedes comparar la foto con él."
+		}
+	]
+}

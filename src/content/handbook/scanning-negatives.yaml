@@ -5,6 +5,13 @@ summary:
 cover: cote-d-azur/02-crochet-flowers
 related: [how-film-works, export, colour-space, close-up, curves-and-contrast, local-edits]
 figures:
+  bars:
+    kind: photo
+    image: work:usaf-1951-chart
+    alt: { en: "Black bars on white in sets of three, level ones beside upright ones, with numbers next to them. The sets become smaller from the outside towards the middle, where the bars are very thin and close together. Two solid black blocks stand among them, and USAF-1951 is written below.", uk: "Чорні смужки на білому тлі по три разом, горизонтальні поруч із вертикальними, біля них числа. Від країв до середини смужки дрібнішають, а в самій середині вони дуже тонкі й лежать щільно. Між ними стоять два суцільні чорні блоки, унизу написано USAF-1951." }
+    caption:
+      en: "A drawing of the type of chart that was scanned, USAF-1951. Each size has three level and three upright bars, and the sizes get smaller towards the middle. The tester read the level and the upright bars separately."
+      uk: "Рисунок таблиці того типу, який сканували, USAF-1951. Кожен розмір має три горизонтальні й три вертикальні смужки, і ближче до середини вони дрібніші. Горизонтальні й вертикальні смужки тестувальник оцінював окремо."
   detail:
     kind: pair
     items:
@@ -12,7 +19,7 @@ figures:
         label: { en: A piece of the photo, uk: Шматок фото }
         alt: { en: "Crocheted flowers in rows, cut from the photo. The edges of the petals and fine specks of grain can be seen.", uk: "Ряди в’язаних гачком квітів, шматок фото. Видно краї пелюсток і дрібні цятки зерна." }
       - image: edit:scanning-negatives/flowers-less-detail
-        label: { en: Same pixels, less detail, uk: Пікселів стільки ж, деталей менше }
+        label: { en: "Same pixels, less detail", uk: Пікселів стільки ж, деталей менше }
         alt: { en: "The same flowers, blurred. The colours stay, but the edges of the petals are soft and the grain is gone.", uk: "Ті самі квіти, розмиті. Кольори лишилися, але краї пелюсток м’які, а зерна немає." }
     edit: { en: "both are the same piece cut from the photo, and the second was blurred.", uk: "обидва є тим самим вирізаним шматком фото, другий розмито." }
     caption:
@@ -27,7 +34,7 @@ figures:
       - label: { en: Lighter and warmer, uk: Світліше й тепліше }
         image: edit:scanning-negatives/flowers-lighter-warmer
         alt: { en: "The same arch, lighter and more orange. The blue of the sky has almost gone.", uk: "Та сама арка, світліша й більш помаранчева. Синяви в небі майже не лишилося." }
-      - label: { en: Cooler, more contrast, uk: Холодніше, більше контрасту }
+      - label: { en: "Cooler, more contrast", uk: "Холодніше, більше контрасту" }
         image: edit:scanning-negatives/flowers-harder-cooler
         alt: { en: "The same arch with whiter stone and deeper shadows under the arch. The sky is a lighter, slightly greener blue.", uk: "Та сама арка з білішим каменем і глибшими тінями під нею. Небо світліше, блакить трохи зеленкувата." }
     edit: { en: "lightness, warmth and contrast were changed in the published file.", uk: "у файлі з сайту змінено світлість, теплоту й контраст." }
@@ -50,6 +57,7 @@ sources:
   - { name: "FADGI: Technical Guidelines for Digitizing Cultural Heritage Materials, third edition, 2023", url: "https://www.digitizationguidelines.gov/guidelines/HIGHLIGHTED_Technical%20Guidelines%20for%20Digitizing%20Cultural%20Heritage%20Materials_3rd%20Edition_05092023.pdf" }
   - { name: "filmscanner.info: test of the Epson V850 Pro", url: "https://www.filmscanner.info/en/EpsonPerfectionV850Pro.html" }
   - { name: "filmscanner.info: test of the Plustek OpticFilm 8200i", url: "https://www.filmscanner.info/en/PlustekOpticFilm8200i.html" }
+  - { name: "Wikipedia: the 1951 USAF test chart and its sizes", url: "https://en.wikipedia.org/wiki/1951_USAF_resolution_test_chart" }
   - { name: "Library of Congress blog, 2014: the basics of scanning", url: "https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/" }
   - { name: "Casual Photophile, 2020: camera, flatbed and lab scans compared", url: "https://casualphotophile.com/2020/08/14/digitizing-negatives-at-home-a-comparison-of-methods-and-results-dslr-vs-flatbed-vs-lab-scans/" }
   - { name: "Epson: guide to the Perfection V500 Photo, dust removal", url: "https://files.support.epson.com/htmldocs/prv5ph/prv5phug/projs_3.htm" }

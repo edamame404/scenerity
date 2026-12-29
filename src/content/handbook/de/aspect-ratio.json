@@ -20,6 +20,8 @@
 	"figures.shapes.steps.5.alt": "Derselbe Hafen mit einem langen eingezeichneten Rahmen im Format 65:24 über die ganze Breite. Die oberen Wolken und die Planen der vordersten Boote sind abgedunkelt.",
 	"figures.shapes.steps.5.note": "Ein Panorama behält 55 Prozent. Die analoge Kamera Hasselblad XPan verwendete dieses Format.",
 	"figures.shapes.caption": "Der abgedunkelte Teil ist das, was ein Zuschnitt in diesem Format weglassen würde. Jeder Rahmen ließe sich auch verschieben, dann bliebe etwas anderes übrig.",
+	"figures.silent-film.alt": "Eine alte schwarz-weiße Filmszene in einem Büro. Ein Mann sitzt mit dem Rücken zu uns auf einem Hocker an einem Tisch. Am linken Rand richtet ein Mann mit Hut einen Revolver auf ihn. Eine Linie verläuft von der unteren linken zur oberen rechten Ecke.",
+	"figures.silent-film.caption": "Eine Szene aus „Der große Eisenbahnraub“, einem Stummfilm von 1903. Das Bild hat fast genau das Format 4:3, und die gestrichelte Linie zeigt, wie seine Diagonale ansteigt.",
 	"figures.turned.items.0.label": "Querformat",
 	"figures.turned.items.0.note": "Der Seitenflügel ist bis zu dem Turm an seinem Ende zu sehen. Die höchste Turmspitze reicht fast bis an den oberen Rand.",
 	"figures.turned.items.1.label": "Hochformat",
@@ -30,5 +32,5 @@
 	"figures.square.items.1.label": "1:1, zugeschnitten",
 	"figures.square.edit": "die Seiten wurden abgeschnitten, damit ein Quadrat entsteht.",
 	"figures.square.caption": "Die Drittellinien wandern mit den Rändern. Der hohe Mast steht erst neben der rechten Linie und dann in der Bildmitte, obwohl sich im Hafen nichts bewegt hat.",
-	"_source": "c0ae904b3891"
+	"_source": "fa6143cc6e21"
 }

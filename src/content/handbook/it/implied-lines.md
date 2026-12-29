@@ -30,6 +30,8 @@ Un volto, un braccio che indica o un attrezzo in mano danno una direzione. La li
 
 **Dove finisce la linea.** Se la cosa che una persona guarda è nella foto, le due sono collegate. Se è fuori, la foto lascia una domanda aperta.
 
+[[cards]]
+
 **Quanto spazio c’è davanti.** Ne parla un articolo a parte, [lo spazio davanti al soggetto](handbook:room-ahead).
 
 **Dove ti trovi.** Un passo di lato può allargare una fila, oppure stringerla finché le cose non si coprono a vicenda.

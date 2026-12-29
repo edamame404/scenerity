@@ -80,7 +80,7 @@ What counts is how much of the cloth is lit. If the lamp stands close behind it 
 - Hard light can leave very bright and very dark parts side by side, and the camera may lose detail in one of them.
 - Soft light gives few clear shadows, so flat things can look flatter still. The [direction of the light](handbook:light-direction) is harder to see as well.
 - A cloth in front of a lamp or the sun takes some of the light away. The one in [this lesson](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) took two stops, which leaves a quarter. The photo then needs a longer time, a wider aperture or a higher ISO.
-- Sliders in editing make shadows lighter or darker and leave their shape and edge as recorded. Painting on a picture can change both. In prints by Bill Brandt, [a museum found](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) black paint that made shadows denser, and some where there had been none.
+- Sliders in editing make shadows lighter or darker and leave their shape and edge as recorded. Painting on a picture can change both. In prints by [Bill Brandt](https://www.moma.org/artists/740-bill-brandt), [a museum found](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) black paint that made shadows denser, and some where there had been none.
 
 The next photo has very bright and very dark parts close together.
 
@@ -99,6 +99,8 @@ A shadow can carry a photo without the thing that made it. It turns the thing in
 [In another study 67 students](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) looked at small patches. When one side was darker, they mostly took a sharp edge for the border of an object and a blurred one for a shadow.
 
 [A third study](https://hrcak.srce.hr/305501) followed the eyes of 31 people looking at seven photos. In a photo with a person and the large shadow of a tower, their eyes stopped on the shadow more often than on the person. In the other photos the result varied. A large area collects more stops simply by its size, and the study does not say that it allowed for this.
+
+[[people]]
 
 ## Things to try
 

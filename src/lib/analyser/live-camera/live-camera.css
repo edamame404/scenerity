@@ -4,11 +4,13 @@
 .an-cam-status { margin: 12px 0 0; max-width: 70ch; } .an-cam-status:empty { display: none; }
 .an-cam:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 36px; align-items: start; }
 .an-cam-stage { position: sticky; top: 12px; }
-.an-cam-picture { --mh: 62vh; position: relative; width: min(100%, calc(var(--mh) * var(--r, 1.333))); aspect-ratio: var(--r, 1.333); overflow: hidden; background: #000; }
+.an-cam-picture { --mh: 62vh; position: relative; width: min(100%, calc(var(--mh) * var(--r, 1.333))); aspect-ratio: var(--r, 1.333); overflow: hidden; background: #000; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .an-cam-picture svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .an-cam-picture video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; }
-.an-cam-draw svg { cursor: crosshair; touch-action: none; }
-.an-cam .an-cam-level { stroke-width: 3px; }
+.an-cam-picture svg { cursor: crosshair; touch-action: manipulation; } .an-cam-picture.an-cam-draw svg { touch-action: none; }
+.an-cam-tone { position: absolute; inset: 0; width: 100%; height: 100%; }
+.an-cam .an-cam-win { stroke: #fff; stroke-width: 1px; stroke-dasharray: 7 5; }
+.an-cam .an-cam-level, .an-cam .an-cam-ring { stroke-width: 3px; }
 .an-cam-under { display: flex; gap: 14px 24px; align-items: flex-start; justify-content: space-between; padding: 10px 0; }
 /* room for three lines of words, so the button under a finger does not move */
 .an-cam-words { flex: 1 1 0; min-width: 0; min-height: 6.2em; font-size: 14px; line-height: 1.45; } .an-cam-words p { margin: 0 0 4px; max-width: 60ch; }
@@ -16,8 +18,9 @@
 .an-cam-take { flex: none; min-height: 48px; scroll-margin-bottom: 16px; }
 .an-cam-take:disabled { opacity: 0.5; cursor: default; }
 .an-cam-tools > .an-small:first-child { margin-top: 0; }
-.an-cam-more { margin-top: 14px; border-top: 1px solid var(--rule); padding-top: 14px; } .an-cam-more summary { cursor: pointer; padding: 5px 0; }
-.an-cam-hand { max-width: 420px; }
+.an-cam-more { margin-top: 10px; border-top: 1px solid var(--rule); padding-top: 10px; } .an-cam-more > summary { cursor: pointer; padding: 5px 0; } .an-cam-now { color: var(--mute); }
+.an-cam-more[open] { padding-bottom: 14px; } .an-cam-more .an-group { margin-top: 12px; } .an-cam-more > div > p { max-width: 70ch; }
+.an-cam-hand, .an-cam-box { max-width: 420px; } .an-cam-box { margin-top: 12px; } .an-cam-box > summary { cursor: pointer; padding: 5px 0; }
 .an-cam svg text { user-select: none; -webkit-user-select: none; }
 @media (max-width: 860px) {
 	.an-cam:not([hidden]) { display: block; }
@@ -25,8 +28,10 @@
 	.an-cam-picture { --mh: calc(var(--screen) * 0.5); margin: 0 auto; }
 	.an-cam-under { flex-direction: column; align-items: stretch; gap: 6px; padding: 8px 0; } .an-cam-words { flex: none; min-height: 7.4em; font-size: 13.5px; }
 	.an-cam .an-chip { padding: 12px 13px; }
-	.an-cam-tools :is(button, input, summary) { scroll-margin-top: 70vh; }
+	.an-cam-tools :is(button, input, summary) { scroll-margin-top: var(--above, 70vh); }
 }
+/* a low phone held upright: the picture gives way, so there is room for the choices under it */
+@media (max-width: 860px) and (min-height: 481px) { .an-cam-picture { --mh: min(calc(var(--screen) * 0.5), max(calc(var(--screen) * 0.36), calc(var(--screen) - 330px))); } }
 /* narrow and low, as at 400% zoom or on a split screen: the picture scrolls away with the page, or it would cover everything */
 @media (max-width: 559px) and (max-height: 480px) { .an-cam-stage { position: static; } .an-cam-tools :is(button, input, summary) { scroll-margin-top: 0; } }
 /* a phone on its side. `live-camera.ts` decides when, because it also moves two things: the words and "Take the photo" go to the top of the right column, and the button that closes the camera goes under the picture. All of that stays in view, and the choices scroll under the words */

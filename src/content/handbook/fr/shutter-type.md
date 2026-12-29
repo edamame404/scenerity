@@ -24,6 +24,8 @@ La plupart des obturateurs électroniques lisent le capteur ligne par ligne (rol
 
 Un [temps de pose](handbook:shutter-speed) plus court rend chaque ligne plus nette, mais la déformation reste.
 
+[[sign]]
+
 ## Un obturateur dans l’objectif
 
 Dans certains appareils, l’obturateur mécanique se trouve dans l’objectif, en général à côté du diaphragme (obturateur central, leaf shutter). De fines lamelles s’ouvrent du milieu vers l’extérieur, puis se referment. Les modèles X100 de Fujifilm en ont un, de même que les objectifs de Hasselblad pour ses appareils X.

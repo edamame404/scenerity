@@ -1,0 +1,21 @@
+{
+	"_source": "21389e57b8b5",
+	"items": [
+		{
+			"q": "Si può usare una LR44 al posto della PX625?",
+			"a": "Le fonti non concordano, e la lettura dell’esposimetro può essere sbagliata: la LR44 dà 1,5 volt, e l’esposimetro è stato progettato per 1,35. Il negozio di fotocamere Kamerastore dice che per la maggior parte delle persone 1,5 volt vanno abbastanza bene, e indica la LR44 per l’adattatore MR-9, che abbassa la tensione. Il manuale della Olympus OM-1 dice che non si devono usare sostituti. Nessuna di queste pagine riporta misurazioni."
+		},
+		{
+			"q": "Una vecchia fotocamera a pellicola funziona senza pila?",
+			"a": "Alcune sì. Sulla Olympus OM-1 la pila alimenta soltanto l’esposimetro, quindi la fotocamera scatta anche senza nessuna pila, e la luce la misuri in un altro modo. In altre fotocamere la pila può fare di più, e lo dice il manuale. Le due [fotocamere a pellicola automatiche](handbook:automatic-film-cameras) descritte in questo sito hanno bisogno di batterie."
+		},
+		{
+			"q": "Come capisco se la mia fotocamera è fatta per una pila al mercurio?",
+			"a": "Cerca il tipo nel manuale o sul coperchio del vano pila. PX625, PX13 o 1,35 volt indicano una pila al mercurio. La Photographic Historical Society of New England scrive che la maggior parte delle fotocamere di quell’epoca con esposimetro usava questo tipo. Cita la Canon FTb, la Olympus OM-1, la Nikon Photomic e la Minolta SRT, e dice che le Pentax Spotmatic, tranne la F, ne usavano un’altra, la PX400."
+		},
+		{
+			"q": "Dove si butta una vecchia pila al mercurio di una fotocamera?",
+			"a": "Portala in un punto di raccolta delle pile, e fino ad allora tienila lontana dai bambini. Il mercurio è velenoso. L’EPA, l’agenzia ambientale degli Stati Uniti, scrive che, quando le pile a bottone vengono bruciate o sotterrate con altri rifiuti, il mercurio che contengono può finire nell’aria o nelle acque sotterranee."
+		}
+	]
+}

@@ -1,5 +1,5 @@
 {
-	"_source": "ecf871e79ee8",
+	"_source": "30247d39cdc2",
 	"title": "Luce dura e luce morbida",
 	"summary": "Una luce piccola o lontana dà ombre con bordi netti. Una luce grande, come un cielo nuvoloso, dà ombre morbide o quasi nessuna.",
 	"figures.soft.items.0.label": "Luce dura",
@@ -21,5 +21,7 @@
 	"figures.parasol.caption": "Il sole illumina la tela dall’alto, e vista da sotto è quasi tutta luminosa. Nel giardino dietro, lo stesso sole lascia un’ombra fitta e scura accanto all’erba chiara.",
 	"figures.curtains.caption": "Le tende sottili sono luminose per tutta la larghezza della finestra. Due piccole strisce chiare dai bordi netti, una sul sedile e una sul pavimento, sono luce passata oltre la stoffa, probabilmente da una fessura.",
 	"figures.chairs.caption": "Il terreno al sole vicino alle sedie è quasi bianco, e la parte alta del vano della porta dietro le foglie è quasi nera. In basso un confine netto separa il sole dall’ombra.",
-	"figures.subject.caption": "La macchia di luce ha i lati dritti, e la pianta è presente solo come ombra. L’intreccio della stuoia si vede nella luce e quasi scompare nel buio."
+	"figures.subject.caption": "La macchia di luce ha i lati dritti, e la pianta è presente solo come ombra. L’intreccio della stuoia si vede nella luce e quasi scompare nel buio.",
+	"figures.people.alt": "Due persone in rosso su un terreno grigio e spoglio, in basso a sinistra nell’inquadratura, viste dall’alto quasi in verticale. Una tiene una fotocamera davanti agli occhi, l’altra porta un berretto bianco con la visiera e uno zaino. Le loro due ombre scure si allungano molto verso la parte alta dell’immagine, e il terreno intorno è vuoto.",
+	"figures.people.caption": "Questa foto non faceva parte dello studio. Due persone sono viste da molto in alto, e le loro ombre occupano nell’immagine molto più spazio delle persone stesse. I bordi sono netti all’altezza delle gambe e un po’ più morbidi all’altezza delle teste, che sono più lontane da terra."
 }

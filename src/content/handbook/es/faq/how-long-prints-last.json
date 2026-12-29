@@ -1,0 +1,25 @@
+{
+	"_source": "f2c5396ccd7d",
+	"items": [
+		{
+			"q": "¿Por qué mis fotos antiguas en color se han puesto rosas o amarillas?",
+			"a": "Los colorantes de una copia en color se debilitan a distinta velocidad, así que queda uno de los colores. Con la luz se debilitan los colorantes rosa y verde azulado, y queda el amarillo. En un álbum a oscuras se debilitan el verde azulado y el amarillo, y queda el rosa. Las [copias en color](handbook:kinds-of-print) hechas después de 1990 suelen ser mucho más estables."
+		},
+		{
+			"q": "¿Se pueden recuperar los colores de una foto descolorida?",
+			"a": "La propia copia sigue descolorida, porque la Library of Congress llama irreversible al daño de la luz. Las [copias azules hechas con sales de hierro](handbook:blueprints-and-photograms) son una excepción, porque a oscuras pueden recuperar buena parte de su color. Para una foto de valor personal o histórico, la biblioteca sugiere enmarcar un duplicado y guardar el original."
+		},
+		{
+			"q": "¿Puedo despegar las fotos antiguas de un álbum?",
+			"a": "Los US National Archives desaconsejan separar una foto que está pegada a la hoja del álbum. El papel puede romperse, y la capa fina que contiene la imagen puede dañarse. Su [guía](https://www.archives.gov/preservation/holdings-maintenance/photographs) también pide sujetar las fotos por los bordes y quitar clips, gomas elásticas y notas adhesivas."
+		},
+		{
+			"q": "¿Con qué se puede escribir en el dorso de una foto?",
+			"a": "En una copia en papel, los US National Archives usan un lápiz blando, del n.º 2 o más blando, y escriben solo a lo largo del borde del dorso. En el papel con una capa de plástico piden un bolígrafo resistente al agua, que no se desvanezca y sin ácido. Cuando es posible, escriben en la funda, antes de meter la foto."
+		},
+		{
+			"q": "¿El cristal con filtro UV evita que se descolore una foto?",
+			"a": "El cristal con filtro UV suele frenar el desvanecimiento sin detenerlo, porque la luz visible corriente también desvanece las fotos. En pruebas del Image Permanence Institute protegió las copias más que el cristal corriente. Otro laboratorio, Wilhelm Imaging Research, añade que algunas copias pueden cambiar antes detrás de él, porque entonces sus colores se debilitan de forma desigual."
+		}
+	]
+}

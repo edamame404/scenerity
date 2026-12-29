@@ -1,5 +1,5 @@
 {
-	"_source": "a777bb846f6c",
+	"_source": "cfb56ec2ed2d",
 	"title": "颜色的搭配",
 	"summary": "有的照片只有一种颜色，有的是几种相邻的颜色，有的让相距很远的颜色形成对照。这篇文章讲怎样在色轮上看懂它们，以及关于和谐的研究在哪里意见不一。",
 	"figures.close.items.0.label": "一种颜色",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "相邻的颜色",
 	"figures.close.items.1.note": "红、橙、黄。有颜色的面积中，十分之九落在约 34 度的范围内。",
 	"figures.close.caption": "色轮上较窄和较宽的一段。度数是在网站上的照片上，按屏幕用的色轮测量的，经过四舍五入。",
+	"figures.chevreul.alt": "泛黄的纸上印着一个圆环，由 72 个细长的楔形组成，每个颜色都不同。最上方是绿色，顺时针依次是黄色、橙色、最下方的红色、紫色和蓝色。中间写着法文标题。",
+	"figures.chevreul.caption": "米歇尔·欧仁·谢弗勒尔（Michel Eugène Chevreul）的 72 色色轮，1864 年在巴黎出版。上面说的三对颜色，在这个色轮上也彼此相对。边上的颜色名是法文：vert 是绿，rouge 是红，bleu 是蓝，jaune 是黄。",
 	"figures.opposite.alt": "一个穿浅蓝色牛仔夹克的人站在明黄色的金属柜前，后面是灰蓝色的墙。标出了三个点：柜子上、夹克上和墙上。",
 	"figures.opposite.caption": "黄色和两种蓝色。在标出的点上，柜子大约位于 51 度，夹克大约位于 202 度，墙大约位于 212 度。黄色和夹克相距约 150 度，正好相对的颜色则相距 180 度。",
 	"figures.three.alt": "蓝天下，粉色花朵和绿色尖叶之间的一座浅色石雕像。标出了三个点：左下方的一朵粉花、雕像上方的一片高叶子和右边的天空。",
@@ -21,5 +23,11 @@
 	"figures.strength.steps.2.alt": "同一画面，只有灰色。绳子是深灰色，在上方与深色的网部分融合。",
 	"figures.strength.steps.2.note": "在网的浅色部分，绳子仍然清楚。靠近上方时，它融进了深色的网眼里。",
 	"figures.strength.edit": "只降低了颜色的浓度，先减半，再降到零。",
-	"figures.strength.caption": "三种颜色浓度下的红与绿。明度保持原样。"
+	"figures.strength.caption": "三种颜色浓度下的红与绿。明度保持原样。",
+	"figures.turned.items.0.label": "博物馆原样",
+	"figures.turned.items.0.alt": "画里有两棵高高的杨树，颜色是橙、黄、绿，后面是浅色的山丘。树上方的天空是浓重的蓝色，带着白色和黄色的笔触，下方有一条浅色的小路。",
+	"figures.turned.items.1.label": "颜色转动后",
+	"figures.turned.items.1.alt": "同一幅画，换了颜色。杨树是蓝色和紫色，天空是黄褐色，山丘带点粉色。亮处和暗处没有变。",
+	"figures.turned.edit": "第二幅图的颜色在 CIELAB 色彩空间里转了 180 度，明度不变。约 9% 的画面上，转动后的颜色普通屏幕显示不出来，所以用了更淡的颜色。",
+	"figures.turned.caption": "文森特·梵高 1889 年的一幅画，和一张所有颜色都在色轮上转了半圈的副本。蓝色的天空变成了黄褐色，橙色和绿色的树变成了蓝色和紫色。不清楚 2021 年的那项研究有没有用过这幅画。"
 }

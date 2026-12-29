@@ -1,0 +1,25 @@
+{
+	"_source": "c0f774037e13",
+	"items": [
+		{
+			"q": "Em que ordem editar uma foto?",
+			"a": "Um dos caminhos vai do grande para o pequeno: corte, brilho, cor da luz (balanço de brancos), depois cores isoladas, partes isoladas e nitidez. Também dá para começar pela cor ou cortar só no fim. Em programas que guardam uma lista de mudanças, muitas vezes é o próprio programa que decide em que ordem elas são aplicadas. Não foi encontrado nenhum estudo que perguntasse se as pessoas preferem uma ordem a outra."
+		},
+		{
+			"q": "Como voltar à foto original depois de editar?",
+			"a": "Em um programa que salva uma lista de mudanças, o original continua lá, e você pode retirar as mudanças. O app Fotos do Mac tem um comando para isso, Reverter ao Original. Se um programa grava as mudanças na própria imagem, você precisa de uma cópia feita antes da primeira mudança."
+		},
+		{
+			"q": "Por que as minhas edições não aparecem em outro programa?",
+			"a": "As mudanças muitas vezes são salvas como uma lista ao lado da foto ou na biblioteca do próprio programa, e outro programa pode não entender essa lista. O arquivo original continua como era. Para mostrar o resultado em outro lugar, salve uma imagem pronta ([exportar uma foto](handbook:export))."
+		},
+		{
+			"q": "A redução de ruído vem antes ou depois da nitidez?",
+			"a": "Um livro didático on-line em um site do MIT põe a redução de ruído primeiro, porque aumentar a nitidez reforça o ruído que sobrou. No nosso próprio teste, as diferenças entre os pontinhos nas nuvens ficaram quase três vezes mais fortes quando a nitidez veio depois do grão acrescentado do que quando veio antes dele. Em programas com lista de mudanças, muitas vezes é o próprio programa que define a ordem."
+		},
+		{
+			"q": "Por que a mesma edição fica diferente em outra foto?",
+			"a": "Porque a outra foto pode ser mais escura ou mais clara, e as mesmas mudanças agem nela de outro jeito. No nosso exemplo, a lista feita para uma foto deixou cerca de 11% dela em branco quase puro, e cerca de 3% de outra foto. Algumas mudanças também podem ficar para trás: o app Fotos do Mac não copia o corte, e o darktable deixa de fora o balanço de brancos, a não ser que você o selecione."
+		}
+	]
+}

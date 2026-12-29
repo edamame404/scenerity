@@ -11,6 +11,18 @@ figures:
     caption:
       en: Two printed sheets pasted on a wall. Nothing on them says how many copies there are. The letters under the heart may be a signature, but the photo does not tell.
       uk: Два надруковані аркуші, наклеєні на стіну. Ніщо на них не каже, скільки існує примірників. Літери під серцем можуть бути підписом, але з фото цього не дізнатися.
+  signac:
+    kind: pair
+    items:
+      - image: work:signac-boats
+        label: { en: The print, uk: Відбиток }
+        alt: { en: "A pale print of sailing ships on a yellow and green sea. In the paper margin at the lower right are a small signature and a number.", uk: "Світлий відбиток із вітрильниками на жовто-зеленому морі. На полі паперу праворуч унизу стоять маленький підпис і номер." }
+      - image: work:signac-boats-corner
+        label: { en: The lower right corner, uk: Правий нижній кут }
+        alt: { en: "The same corner enlarged. In pencil it says P Signac, and to the right of that 28/40.", uk: "Той самий кут, збільшений. Олівцем написано P Signac, а правіше 28/40." }
+    caption:
+      en: A print by the painter Paul Signac, from about the 1890s. In the margin, in pencil, are a signature and the number 28/40, which is read as print 28 of forty. The museum does not say when the number was written.
+      uk: Відбиток художника Поля Сіньяка, приблизно 1890-ті роки. На полі олівцем стоять підпис і номер 28/40, який читають як двадцять восьмий відбиток із сорока. Коли поставили номер, музей не каже.
   backs:
     kind: photo
     image: lviv/19-canvas-backs
@@ -19,6 +31,7 @@ figures:
       uk: Звороти картин на вуличному ринку. На кожному від руки написано назву, ім’я та рік, а на деяких ще й матеріали. Такі картини зазвичай існують в одному примірнику, тож числа не потрібно. На фотовідбитку додають і його.
 sources:
   - { name: "Tate: edition", url: "https://www.tate.org.uk/art/art-terms/e/edition" }
+  - { name: "Cleveland Museum of Art: Signac, Boats", url: "https://www.clevelandart.org/art/1952.9" }
   - { name: "The Photographers’ Gallery, 2020: a glossary of terms", url: "https://printsales.thephotographersgallery.org.uk/news/4-a-glossary-of-terms/" }
   - { name: "Society of American Archivists: vintage print", url: "https://dictionary.archivists.org/entry/vintage-print.html" }
   - { name: "Michna-Bales 2026: how photographers number their prints (Lenscratch)", url: "https://lenscratch.com/2026/01/beyond-the-photograph-editioning-photographic-work/" }

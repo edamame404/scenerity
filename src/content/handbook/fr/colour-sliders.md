@@ -35,7 +35,7 @@ Le logiciel choisit d’après la couleur et ne sait pas ce qu’est un objet. U
 
 ## Ce que l’on en sait
 
-[Une étude de 1995](https://doi.org/10.2352/cic.1995.3.1.art00037) a trouvé un écart entre ce qui plaît et ce qui paraît naturel : les gens préféraient des images plus colorées, alors qu’elles leur paraissaient un peu artificielles. Cet écart se réduisait quand les images étaient plus sombres.
+[Une étude de 1995](https://doi.org/10.2352/cic.1995.3.1.art00037) a trouvé un écart entre ce qui plaît et ce qui paraît naturel : les gens préféraient des images plus colorées, alors qu’elles leur paraissaient un peu artificielles. Cet écart se réduisait quand les images étaient plus sombres.
 
 Dans [une étude de 2023](https://doi.org/10.3758/s13423-023-02357-4), des personnes ont noté des photos du quotidien en pleine couleur, en gris et avec moitié moins de couleur. Les photos agréables ont été jugées les plus agréables en pleine couleur. Les photos désagréables ont été moins bien notées en couleur qu’en gris, mais mieux en pleine couleur qu’avec moitié moins de couleur.
 

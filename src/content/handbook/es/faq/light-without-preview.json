@@ -1,0 +1,21 @@
+{
+	"_source": "824b6c5136ce",
+	"items": [
+		{
+			"q": "¿Necesito un fotómetro para hacer fotos con carrete?",
+			"a": "No, con luz del día puede sustituirlo la tabla de luz de la ficha técnica de la película. Se guía por las sombras: para sol con sombras marcadas, Kodak da 1/500 de segundo a f/11 para Portra 400. Para interiores, escenas al caer la noche y luz de escenario la tabla no tiene líneas, y ahí un fotómetro o una cámara digital puesta a la misma ISO te da un punto de partida."
+		},
+		{
+			"q": "¿Puedo usar una cámara digital como fotómetro para mi cámara analógica?",
+			"a": "Sí, como punto de partida. Pon la cámara digital a la ISO de tu película, fotografía la escena y copia el tiempo y la abertura en la cámara analógica. La pantalla digital muestra cómo trata un sensor las partes claras, y la película las trata de otra manera. Para ver hasta qué punto coinciden las dos, haz una misma vista según la medición, con un paso menos y con un paso más, y compara la película revelada."
+		},
+		{
+			"q": "¿Qué pasa si la película recibe demasiada luz o demasiado poca?",
+			"a": "En la película negativa, la falta de luz cuesta detalle en las sombras. La luz de más hace menos daño: para Gold 200, Kodak da un margen que va de dos pasos de menos a tres pasos de más. Una diapositiva queda pálida y con poca densidad cuando recibe demasiada luz, y la ficha de Kodak para la película de diapositivas Ektachrome E100 no da un margen así."
+		},
+		{
+			"q": "¿Puedo fiarme del fotómetro de una cámara antigua?",
+			"a": "Puedes comprobarlo con una cámara digital: apunta las dos a la misma pared, iluminada de manera uniforme, con la misma ISO y la misma abertura, y compara los tiempos. La [pila](handbook:old-camera-batteries) influye, porque un tipo distinto puede desviar lo que marca el fotómetro. Un fotómetro antiguo también tiene un límite inferior. Con el anochecer muy avanzado, la aguja de la Olympus OM-1 puede seguir moviéndose aunque el fotómetro ya no funcione."
+		}
+	]
+}

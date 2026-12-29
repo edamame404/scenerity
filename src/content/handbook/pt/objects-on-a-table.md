@@ -22,6 +22,8 @@ O que se vê do vidro transparente são principalmente as bordas. A aparência d
 
 **Fundo escuro.** Ponha um cartão branco iluminado de cada lado, um pouco atrás do vidro. As bordas ficam claras (linha branca), e é mais fácil ver que o vidro é arredondado.
 
+[[glassware]]
+
 Nos dois casos, evite que a lâmpada ilumine o vidro diretamente.
 
 [[bottles]]

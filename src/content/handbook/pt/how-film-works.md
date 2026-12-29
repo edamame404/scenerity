@@ -38,6 +38,8 @@ O filme colorido tem três tipos de camada, um sobre o outro. Um reage à luz az
 
 A explicação habitual da imagem escondida vem de Ronald Gurney e Nevill Mott, em 1938. Em 1989, um pesquisador da Fuji Photo Film descreveu o menor pontinho que funciona como tendo três ou quatro átomos. O mesmo artigo mostra um corte de um filme negativo colorido: 14 camadas em cerca de dois centésimos de milímetro.
 
+[[layers]]
+
 ## Para experimentar
 
 - Segure um negativo revelado pelas bordas na frente de uma tela branca. Encontre o céu e a sombra mais escura.

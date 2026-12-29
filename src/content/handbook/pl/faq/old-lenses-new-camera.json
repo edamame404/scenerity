@@ -1,0 +1,25 @@
+{
+	"_source": "6f1b7b19b670",
+	"items": [
+		{
+			"q": "Czy radioaktywne obiektywy są niebezpieczne?",
+			"a": "Szacunki dla zwykłego używania są niskie. Amerykańskie muzeum promieniotwórczości przytacza około 0,007 milisiwerta rocznie dla przeciętnego fotografa z obiektywem zawierającym tor, a średnia dawka ze wszystkich źródeł w USA to 6,2 milisiwerta rocznie. Muzeum martwi najbardziej takie szkło blisko oka, więc nie używaj tego obiektywu jako lupy ani okularu."
+		},
+		{
+			"q": "Czy adapter do obiektywu pogarsza jakość zdjęć?",
+			"a": "Zwykły pierścień nie ma w środku szkła, więc nie stawia światłu niczego na drodze. Znaczenie ma jego grubość: jeśli jest za gruby choćby o włos, dalekie rzeczy pozostają nieostre. Niektóre adaptery mają własne soczewki, do aparatów, w których zwykły pierścień nie pozwala ustawić ostrości na dalekie rzeczy. Wikipedia zauważa, że takie szkło kosztuje więcej i może obniżyć jakość obrazu."
+		},
+		{
+			"q": "Czy obiektywy od aparatów na kliszę pasują do lustrzanki cyfrowej?",
+			"a": "Niektóre tak, a decyduje odległość rejestrowa: odstęp między metalowym pierścieniem, na którym siedzi obiektyw, a matrycą. Obiektyw musi mieć większą liczbę. Obiektyw M42 (45,46 mm) zostawia na aparacie Canon EF (44 mm) około 1,5 mm na pierścień. Na aparacie Nikon F (46,5 mm) znalazłby się za daleko i ze zwykłym pierścieniem dalekie rzeczy pozostałyby nieostre."
+		},
+		{
+			"q": "Dlaczego aparat nie robi zdjęć ze starym obiektywem?",
+			"a": "Aparat może uznać, że nie ma na nim obiektywu. Zwykły pierścień nie ma styków elektrycznych, więc nic nie informuje aparatu o obiektywie. Fujifilm X-T3 ma w menu ustawienie „Shoot without lens” (robienie zdjęć bez obiektywu), które pozwala mu fotografować w takim stanie. W innych aparatach poszukaj podobnej pozycji w instrukcji."
+		},
+		{
+			"q": "Dlaczego stary obiektyw zżółkł albo zbrązowiał?",
+			"a": "Jedną z możliwych przyczyn jest tor w szkle, lekko radioaktywny metal, którego niektórzy producenci używali mniej więcej od lat 50. do lat 80. XX wieku. Jego promieniowanie z latami przyciemnia szkło i przechodzi przez nie mniej światła. Według [Wikipedii](https://en.wikipedia.org/wiki/Thoriated_glass) światło albo ciepło może potencjalnie cofnąć tę zmianę."
+		}
+	]
+}

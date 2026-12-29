@@ -4,6 +4,8 @@
 
 现在从另一个角出发，画一条与对角线成直角相交的线。它叫作倒数线（reciprocal），两条线相交的地方叫作“眼”。两条对角线和四条倒数线，一共有四个“眼”。
 
+[[hambidge]]
+
 动态对称建议把主体放在“眼”上，或者让场景里某个长的形状顺着其中一条线延伸。
 
 [[swan]]
@@ -37,6 +39,8 @@
 ## 目前知道些什么
 
 杰伊·汉比奇（Jay Hambidge）在 [1920 年和 1926 年出版的书](https://archive.org/details/dynamicsymmetry00hamb)里描述了这套方法。他测量过希腊建筑，相信希腊人就是用它来设计的。1921 年，两位批评者[埃德温·布莱克](https://archive.org/details/jstor-3046381)（Edwin Blake）和[里斯·卡彭特](https://archive.org/details/jstor-497887)（Rhys Carpenter）提出反对。按[艺术史学者迈克尔·奎克](https://catalog.hathitrust.org/Record/002563669)（Michael Quick）的解释，他们的理由是，较复杂的几种版本可以用来描述任何形状。1979 年，李·马龙（Lee Malone）称这些理论已被否定。乔治·贝洛斯（George Bellows）等画家确实用过这套方法。
+
+[[bellows]]
 
 也有人说，亨利·卡蒂埃-布列松（Henri Cartier-Bresson）就是这样工作的。维基百科转述了这个说法，没有注明来源。一本杂志引用过他的话，他希望“黄金法则”永远不会被刻在相机的取景屏上。没有找到他谈论动态对称的原话。
 

@@ -16,6 +16,8 @@ Cuando la cámara se sostiene en vertical, los números suelen escribirse al rev
 
 **La pendiente de la diagonal.** La línea de esquina a esquina sube a 45 grados en un cuadrado, a unos 37 grados en 4:3, a 34 en 3:2 y a 29 en 16:9. Una línea inclinada de la escena puede ir a lo largo de la diagonal en un formato y cruzarla en otro.
 
+[[silent-film]]
+
 ## Horizontal o vertical
 
 Girar la cámara también es un cambio de formato. No cuesta píxeles, porque en ambos casos se usa todo el sensor. Sacar un encuadre vertical 4:5 de una foto horizontal 3:2 conserva solo alrededor de la mitad de la imagen.

@@ -38,6 +38,8 @@ Quando le persone [hanno scelto tra diverse grandezze](https://lirias.kuleuven.b
 
 [Un altro studio](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) ha mostrato a 30 persone dei motivi grigi creati al computer, da semplici a complessi. In media è piaciuta di più una complessità intermedia. La media nascondeva due gruppi: a 20 persone i motivi piacevano meno man mano che diventavano più complessi, a 10 piacevano di più. Erano motivi astratti, senza foto né soggetti.
 
+[[patterns]]
+
 In un terzo studio, persone reclutate online [hanno ritagliato 68 fotografie](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html). Riempire l’inquadratura con il soggetto andava insieme ai ritagli che sceglievano, ma gli autori non hanno considerato il risultato conclusivo. Di quel rapporto è stato letto solo il riassunto.
 
 ## Da provare

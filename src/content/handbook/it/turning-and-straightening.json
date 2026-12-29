@@ -1,5 +1,5 @@
 {
-	"_source": "d2a123e2db0a",
+	"_source": "95a71c62b9e5",
 	"title": "Ruotare e raddrizzare",
 	"summary": "Ruotare una foto rende orizzontale una linea o la inclina di più. Gli angoli vengono tagliati via, e più l’angolo di rotazione è grande, più si perde.",
 	"figures.lake.before.label": "Come sul sito",
@@ -14,5 +14,11 @@
 	"figures.corners.items.1.alt": "Le stesse colonne ruotate di 8 gradi in senso orario e ingrandite. La colonna di destra è quasi verticale, quella di sinistra pende verso destra, e dell’uccello si vede solo la punta sul bordo inferiore.",
 	"figures.corners.edit": "ruotata di 8 gradi in senso orario e ritagliata nello stesso formato.",
 	"figures.corners.caption": "Tutto ciò che sta fuori dal riquadro disegnato va perso, e resta circa il 69 per cento dell’immagine. L’uccello in volo si trova sul lato inferiore del riquadro, quindi la rotazione lo taglia.",
-	"figures.letters.caption": "Questa foto non è ribaltata. Un ribaltamento a specchio porterebbe il gabbiano e il lampione sul lato destro, e la parola si leggerebbe al contrario."
+	"figures.letters.caption": "Questa foto non è ribaltata. Un ribaltamento a specchio porterebbe il gabbiano e il lampione sul lato destro, e la parola si leggerebbe al contrario.",
+	"figures.siblings.items.0.label": "Come al museo",
+	"figures.siblings.items.0.alt": "Un vecchio ritratto in una cornice ovale dorata. A sinistra è seduta una bambina. A destra c’è un bambino in piedi, che le tiene una mano sulla spalla e con l’altra le stringe la mano. La testa del bambino è più in alto di quella della bambina.",
+	"figures.siblings.items.1.label": "Ribaltato a specchio",
+	"figures.siblings.items.1.alt": "Lo stesso ritratto ribaltato a specchio. Ora la bambina è seduta a destra, e il bambino in piedi sta a sinistra.",
+	"figures.siblings.edit": "nella seconda immagine destra e sinistra sono scambiate.",
+	"figures.siblings.caption": "Questo ritratto francese non faceva parte dello studio e sta qui come esempio. Quando nella foto c’erano due persone, lo studio stabiliva la direzione a partire da quella che arriva più in alto. Com’è al museo, il ritratto va da destra a sinistra; ribaltato, va da sinistra a destra."
 }

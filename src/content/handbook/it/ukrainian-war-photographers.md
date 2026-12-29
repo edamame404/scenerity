@@ -10,7 +10,7 @@ I gruppi seguono il tipo di lavoro, e al loro interno i nomi sono in ordine alfa
 
 Evgeniy Maloletka viene da Berdiansk e fotografa la guerra dal 2014. Arrivò a Mariupol circa un’ora prima dell’invasione su vasta scala del febbraio 2022, con Mstyslav Chernov, che filmava, e la produttrice Vasilisa Stepanenko. Lavoravano per l’Associated Press (AP) e furono [gli ultimi giornalisti internazionali](https://www.pbs.org/wgbh/frontline/article/20-days-in-mariupol-filmmaker-q-and-a/) nella città assediata. Secondo il racconto di Chernov e le interviste di Maloletka partirono il 15 marzo. Il sito di Maloletka cita solo l’11 marzo, quando dei soldati li portarono fuori da un ospedale.
 
-La sua immagine più nota è del 9 marzo 2022, dopo un attacco aereo russo contro un ospedale di maternità. Mostra Iryna Kalinina, incinta e ferita, mentre viene portata fuori. Lei e il suo bambino non sono sopravvissuti. È diventata [World Press Photo of the Year 2023](https://www.worldpressphoto.org/collection/photo-contest/2023/Evgeniy-Maloletka-POY/1). Il lavoro su Mariupol ha vinto anche il trofeo per la fotografia del premio Bayeux nel 2022 e una parte di due premi Pulitzer nel 2023. Il suo libro si intitola The Siege of Mariupol.
+La sua immagine più nota è del 9 marzo 2022, dopo un attacco aereo russo contro un ospedale di maternità. Mostra Iryna Kalinina, incinta e ferita, mentre viene portata fuori. Lei e il suo bambino non sono sopravvissuti. È diventata [World Press Photo of the Year 2023](https://www.worldpressphoto.org/collection/photo-contest/2023/Evgeniy-Maloletka-POY/1). Il lavoro su Mariupol ha vinto anche il trofeo per la fotografia del premio Bayeux nel 2022 e una parte di due premi Pulitzer nel 2023. Il suo libro si intitola [The Siege of Mariupol](https://store.ukrainer.net/en/product/mariupol-enbook/).
 
 [In un’intervista del 2026](https://lb.ua/society/2026/04/06/730762_ievgen_malolietka_vpershe.html) ha detto che non c’è un vero limite a ciò che si può fotografare, e che ci sono limiti a ciò che si può pubblicare. Senza una persona e un nome, ha detto, restano solo statistiche.
 
@@ -20,7 +20,7 @@ Funzionari russi hanno detto che l’attacco all’ospedale era una messinscena.
 
 ## Per le agenzie di stampa
 
-- **Mstyslav Chernov**, AP, lavora con il video, la fotografia e il cinema. Il suo 20 Days in Mariupol ha vinto l’Oscar per il documentario nel 2024, e [2000 Meters to Andriivka](https://kyivindependent.com/mstyslav-chernovs-film-2-000-meters-to-andriivka-wins-directors-guild-of-america-award/) ha seguito dei soldati nella controffensiva del 2023.
+- **Mstyslav Chernov**, AP, lavora con il video, la fotografia e il cinema. Il suo [20 Days in Mariupol](https://www.pbs.org/wgbh/frontline/documentary/20-days-in-mariupol/) ha vinto l’Oscar per il documentario nel 2024, e [2000 Meters to Andriivka](https://kyivindependent.com/mstyslav-chernovs-film-2-000-meters-to-andriivka-wins-directors-guild-of-america-award/) ha seguito dei soldati nella controffensiva del 2023.
 - **Efrem Lukatsky**, scritto anche Yefrem Lukatskyi, lavora per AP da più di 30 anni. Nel 2026 AP ha premiato il suo racconto fotografico su [veterani che preparano uno spettacolo](https://united24media.com/latest-news/ukrainian-photojournalist-yefrem-lukatsky-wins-february-2026-ap-photo-contest-for-news-photography-16847) in un teatro di Kyiv.
 - **Roman Pilipey**, Agence France-Presse, è tornato dalla Cina nel 2022. In [The Road to Kyiv](https://www.ukrainianphotographers.com/en/uni-story/road-to-kyiv-pilipey) racconta come ha fotografato Kyiv e la sua regione in quella primavera. Due fonti ucraine riferiscono che nel 2026 l’associazione americana dei fotografi di stampa lo ha nominato [Photojournalist of the Year](https://united24media.com/culture/ukrainian-photographer-roman-pilipey-named-us-national-photojournalist-of-the-year-20759) a livello nazionale.
 
@@ -33,11 +33,13 @@ Funzionari russi hanno detto che l’attacco all’ospedale era una messinscena.
 - **Mykhaylo Palinchak** ha fotografato la regione di Kyiv dopo l’occupazione. Nel 2022 l’Albertina di Vienna ha esposto 40 sue foto di guerra accanto alle stampe di Goya. [Occupation Diaries](https://www.iwm.at/documenting-ukraine/grantees/mykhaylo-palinchak) parla di persone che hanno annotato i loro giorni sotto l’occupazione.
 - **Oksana Parafeniuk** osserva come le persone vivono con la guerra. In [War Threads](https://www.icp.org/interviews/war-threads-oksana-parafeniuks-exhibition-combines-photography-and-embroidery-family), esposta a New York nel 2025, ha cucito nelle sue stampe del filo dei colori mimetici.
 
+[[goya]]
+
 ## Ritratti, luoghi e oggetti
 
 - **Alena Grom**, scritto anche Olena Hrom, ha lasciato Donetsk nel 2014. In [Stolen Spring](https://phmuseum.com/projects/stolen-spring) donne della regione di Kyiv stanno davanti a fondali decorativi, con le rovine intorno. Nel 2026 il lavoro ha vinto il Premio nazionale Shevchenko.
 - **Yana Kononova** fotografa luoghi dopo combattimenti, occupazione e attacchi con una fotocamera a pellicola di medio formato. [Radiations of War](https://www.iwm.at/documenting-ukraine/grantees/yana-kononova) è cominciato nel marzo 2022. Quell’anno ha ricevuto il Benrido Award, uno dei premi dell’[Hariban Award](https://benrido.co.jp/haribanaward/haribanaward2022-winners) in Giappone.
-- **Elena Subach** ha realizzato Chairs, sedie vuote su cui avevano riposato persone in fuga dalla guerra, e [Hidden](https://www.overjournal.org/article/hidden), su come l’arte è stata protetta a Leopoli. In quel periodo sentiva che fotografare le persone sarebbe stato [un’intrusione nel loro dolore](https://www.e-flux.com/criticism/6782299/on-elena-subach).
+- **Elena Subach** ha realizzato [Chairs](https://artreview.com/the-occupied-seats-of-ukraine/), sedie vuote su cui avevano riposato persone in fuga dalla guerra, e [Hidden](https://www.overjournal.org/article/hidden), su come l’arte è stata protetta a Leopoli. In quel periodo sentiva che fotografare le persone sarebbe stato [un’intrusione nel loro dolore](https://www.e-flux.com/criticism/6782299/on-elena-subach).
 
 ## Fotografi uccisi
 

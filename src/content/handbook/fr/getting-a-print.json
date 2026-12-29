@@ -1,8 +1,10 @@
 {
-	"_source": "83a1b1435e2b",
+	"_source": "b5ecd204f02e",
 	"title": "Faire tirer une photo",
 	"summary": "La taille à laquelle on peut imprimer une photo dépend de ses pixels et de la distance à laquelle on la regarde. Un laboratoire peut aussi couper une étroite bande sur les bords, et un petit tirage d’essai montre le résultat avant le grand.",
 	"figures.wing.caption": "Un grand dessin au fusain au mur d’une galerie, vu de loin, avec une personne floue qui passe devant. D’ici, on voit toute l’image d’un coup d’œil. Quelqu’un qui se tient juste devant peut y chercher les lignes les plus fines.",
+	"figures.dots.alt": "Une tête de chat faite de petits points ronds bleu clair, roses, jaunes et noirs. Un mince cadre rouge marque un petit carré sur une partie d’un œil et le pelage voisin. Le même carré est montré beaucoup plus grand en bas à droite, où l’on distingue des points isolés, dont certains se superposent.",
+	"figures.dots.caption": "Une tête de chat faite de points de quatre couleurs : cyan (un bleu clair), magenta (un rose qui tire sur le violet), jaune et noir. Le carré avec une partie de l’œil est montré en plus grand en bas à droite. L’auteur de cette image a imité par ordinateur les points d’une presse d’imprimerie.",
 	"figures.trim.steps.0.label": "Photo entière",
 	"figures.trim.steps.0.alt": "Une lampe orange faite d’abat-jour ronds superposés, vue d’en bas. Une bande de plafond très mince sépare le plus grand abat-jour du bord supérieur de la photo.",
 	"figures.trim.steps.0.note": "Le plus grand abat-jour s’arrête juste au-dessous du bord supérieur.",

@@ -38,6 +38,8 @@ Quand des personnes [ont choisi entre plusieurs tailles](https://lirias.kuleuven
 
 [Une autre étude](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) a montré à 30 personnes des motifs gris créés par ordinateur, du plus simple au plus complexe. En moyenne, c’est une complexité intermédiaire qui plaisait le plus. Cette moyenne cachait deux groupes : 20 personnes aimaient moins les motifs à mesure qu’ils devenaient plus complexes, et 10 les aimaient davantage. C’étaient des motifs, sans photo ni sujet.
 
+[[patterns]]
+
 Dans une troisième étude, des personnes recrutées en ligne [ont recadré 68 photographies](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html). Remplir le cadre avec le sujet allait de pair avec les recadrages choisis, mais les auteurs n’ont pas jugé ce résultat concluant. Seul le résumé de ce rapport a été lu.
 
 ## À essayer

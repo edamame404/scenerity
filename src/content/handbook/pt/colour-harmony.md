@@ -9,7 +9,11 @@ Curve um arco-íris até formar um anel, com o roxo unindo as duas pontas, e voc
 
 [[close]]
 
-Existe mais de um círculo. No dos pintores, o vermelho fica de frente para o verde, o azul para o laranja e o amarelo para o roxo. No das telas, o vermelho fica de frente para o ciano, o verde para o magenta e o azul para o amarelo. A jaqueta e o armário da próxima foto ficam perto desse último par.
+Existe mais de um círculo. No dos pintores, o vermelho fica de frente para o verde, o azul para o laranja e o amarelo para o roxo.
+
+[[chevreul]]
+
+No círculo das telas, o vermelho fica de frente para o ciano, o verde para o magenta e o azul para o amarelo. A jaqueta e o armário da próxima foto ficam perto desse último par.
 
 [[opposite]]
 
@@ -43,6 +47,8 @@ Dois estudos com pares de cores lisas apontam em direções diferentes.
 Quando as pessoas [escolheram cores para capas de discos](https://palmerlab.berkeley.edu/Harmony.html), preferiram pares harmoniosos para bandas com nomes como Peace (“paz”) e pares que destoam para bandas com nomes como Chaos (“caos”). Só foi lido um resumo no site do laboratório, e ele não informa o número de pessoas.
 
 Sobre imagens inteiras há menos. [Em 2011, um método de computador](https://doi.org/10.1109/CVPR.2011.5995539) que examinava a harmonia das cores em fotos previu as notas dadas por pessoas melhor do que métodos mais antigos. [Em 2021, pessoas viram pinturas](https://doi.org/10.1016/j.visres.2021.03.010) e cenas naturais com todas as cores giradas juntas no círculo. Elas tenderam a preferir versões próximas da original. Desses dois, só foram lidos os resumos. Não foi encontrado nenhum estudo em que pessoas comparassem, em fotografias inteiras, os esquemas citados acima.
+
+[[turned]]
 
 ## Para experimentar
 

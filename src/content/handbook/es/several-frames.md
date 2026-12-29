@@ -22,9 +22,13 @@ En las dos fotos siguientes, cada escena se ve con más claridad donde la otra e
 
 **Nitidez de delante hacia atrás (apilado de enfoque, en inglés focus stacking).** Cada toma se enfoca a una distancia distinta, y se unen las partes nítidas. Se usa en [fotografía macro](handbook:close-up), donde la zona nítida es muy fina.
 
+[[stack]]
+
 **Una vista más amplia (panorámica).** Giras la cámara despacio mientras hace muchas tomas y une sus bordes.
 
-**El modo retrato de los teléfonos** también trabaja sobre la imagen después de una sola pulsación. Sobre todo añade desenfoque por software. En un iPhone puedes cambiar la cantidad más tarde. No consta que ninguna foto de este sitio venga de un modo de teléfono, de un modo de alta resolución, de una panorámica o de un apilado de enfoque, así que no se muestra ninguna.
+[[panorama]]
+
+**El modo retrato de los teléfonos** también trabaja sobre la imagen después de una sola pulsación. Sobre todo añade desenfoque por software. En un iPhone puedes cambiar la cantidad más tarde. No consta que ninguna foto de este sitio venga de un modo de teléfono o de un modo de alta resolución, así que no se muestra ninguna.
 
 ## Lo que cuesta
 

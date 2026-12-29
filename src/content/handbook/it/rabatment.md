@@ -45,6 +45,8 @@ Una spiegazione dice che il cervello cerca i quadrati da solo, perché sono form
 
 The Art History Project, un sito web, scrive che gli artisti usano questi quadrati almeno dal primo Rinascimento, e porta come esempio un dipinto di Giotto.
 
+[[giotto]]
+
 ## Da provare
 
 - Apri lo strumento di ritaglio, scegli 1:1 e sposta il quadrato a un’estremità della foto. Nota che cosa si trova sul suo lato interno, poi annulla il ritaglio.

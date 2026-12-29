@@ -42,7 +42,7 @@ Une numérisation est un nouveau fichier, avec ses propres informations. Sa date
 
 **Le lieu.** Une photo prise chez soi peut mener jusque chez soi. Le guide de Sony avertit que partager des fichiers en ligne peut révéler à d’autres un lieu enregistré.
 
-**Le retirer.** Sur un iPhone, on peut exclure le lieu au moment du partage : touchez Options et désactivez Localisation. On peut aussi demander à l’app Appareil photo de ne pas l’enregistrer. L’image elle-même peut encore montrer une plaque de rue ou un bâtiment connu.
+**Le retirer.** Sur un iPhone, on peut exclure le lieu au moment du partage : touchez Options et désactivez Localisation. On peut aussi demander à l’app Caméra de ne pas l’enregistrer. L’image elle-même peut encore montrer une plaque de rue ou un bâtiment connu.
 
 **Le nom.** Certains appareils peuvent écrire un auteur et une ligne de droits d’auteur dans chaque nouvelle photo. Nikon conseille de désactiver cette option et d’effacer les noms avant de prêter l’appareil.
 

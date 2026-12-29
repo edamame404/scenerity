@@ -1,5 +1,5 @@
 {
-	"_source": "661d2c8b79d7",
+	"_source": "9f30ba2a63a5",
 	"title": "Los números de un objetivo y lo que hay dentro",
 	"summary": "El objetivo de una cámara es un conjunto de piezas de vidrio con forma alrededor de un orificio regulable. Los números que lleva indican su vista, su abertura máxima y los filtros que le van.",
 	"figures.ring.steps.0.label": "La foto entera",
@@ -21,5 +21,7 @@
 	"figures.reflection.steps.1.label": "El reflejo",
 	"figures.reflection.steps.1.alt": "La parte marcada, ampliada. Luces azules y blancas y una línea de letras blancas borrosas quedan sobre la piedra, que todavía se ve a través de ellas.",
 	"figures.reflection.edit": "el segundo paso es una parte de la foto, recortada y ampliada.",
-	"figures.reflection.caption": "El cristal de la ventana deja pasar la estatua y también devuelve algo de luz del lado de quien hizo la foto. El vidrio sin tratar de un objetivo hace lo mismo en cada superficie."
+	"figures.reflection.caption": "El cristal de la ventana deja pasar la estatua y también devuelve algo de luz del lado de quien hizo la foto. El vidrio sin tratar de un objetivo hace lo mismo en cada superficie.",
+	"figures.glasses.alt": "Dos fotos de gafas sobre una superficie marrón, una encima de la otra. En el cristal de arriba hay dos manchas de luz blancas y la silueta oscura de una persona. En el de abajo las dos manchas son verdes y no se ve ninguna silueta.",
+	"figures.glasses.caption": "Aquí, dos pares de gafas distintos hacen las veces de objetivos de cámara. El fotógrafo escribe que el cristal de arriba no lleva tratamiento y el de abajo sí. El de arriba refleja las lámparas en blanco y al fotógrafo como una silueta tenue, y el de abajo refleja las lámparas en verde."
 }

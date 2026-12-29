@@ -1,0 +1,21 @@
+{
+	"_source": "10463437ab52",
+	"items": [
+		{
+			"q": "Was bedeutet Megapixel?",
+			"a": "Ein Megapixel ist eine Million der Punkte, aus denen ein digitales Bild besteht (Pixel). Die Fujifilm X-T3 hat etwa 26 Millionen davon, sie ist also eine Kamera mit 26 Megapixeln. Die Zahl gibt die Menge der Punkte an und sagt nichts darüber, wie groß sie sind oder wie viel Licht jeder bekommt. Was die Größe des Sensors verändert, steht in [Filmformate und Sensorgrößen](handbook:film-and-sensor-sizes)."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen CMOS- und CCD-Sensor?",
+			"a": "Beide wandeln Licht in elektrische Signale um, und der Unterschied liegt darin, wie die Ladung ausgelesen wird. Bei einem CMOS-Sensor hat jeder Lichtmesser seinen eigenen Verstärker. Bei einem CCD werden die Ladungen zuerst an den Rand des Chips verschoben. [Canon, ein Hersteller von CMOS-Sensoren](https://global.canon/en/technology/s_labo/light/003/05.html), schreibt, dass diese weniger Strom verbrauchen, schneller ausgelesen werden und in der Herstellung weniger kosten. Als ihre übliche Schwäche nennt das Unternehmen elektrisches Rauschen."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen X-Trans- und Bayer-Sensoren?",
+			"a": "Bei ihnen sind die Farbfilter über den Punkten verschieden angeordnet. Das Bayer-Muster wiederholt ein Quadrat aus vier Filtern: zwei grünen, einem roten und einem blauen. X-Trans, in vielen Fujifilm-Kameras verwendet, wiederholt sechs mal sechs Punkte mit 20 grünen, 8 roten und 8 blauen. Das weniger regelmäßige Muster soll feinen Mustern in der Szene seltener in die Quere kommen, und seine Farben sind schwieriger zu berechnen."
+		},
+		{
+			"q": "Was ist eine Monochromkamera?",
+			"a": "Das ist eine Kamera, die nur für Schwarz-Weiß-Fotos gebaut ist, ohne Farbfilter über dem Sensor. Jeder Punkt misst die Helligkeit. Es müssen also keine Farben berechnet werden, und es gibt keine farbigen Pünktchen durch einen Rechenfehler. Auch eine Farbkamera liefert Bilder in [Schwarz-Weiß](handbook:black-and-white), und dort geht das Programm von berechneten Farben aus."
+		}
+	]
+}

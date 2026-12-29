@@ -1,5 +1,5 @@
 {
-	"_source": "661d2c8b79d7",
+	"_source": "9f30ba2a63a5",
 	"title": "Por dentro da lente da câmera e o que os números dela significam",
 	"summary": "A lente da câmera é uma pilha de peças de vidro moldadas em torno de um furo ajustável. Os números nela indicam a vista, a maior abertura e os filtros que servem.",
 	"figures.ring.steps.0.label": "Foto inteira",
@@ -21,5 +21,7 @@
 	"figures.reflection.steps.1.label": "Reflexo",
 	"figures.reflection.steps.1.alt": "A parte marcada, ampliada. Luzes azuis e brancas e uma linha de letras brancas borradas ficam sobre a pedra, que ainda aparece por trás.",
 	"figures.reflection.edit": "o segundo passo é uma parte da foto, recortada e ampliada.",
-	"figures.reflection.caption": "O vidro da janela deixa ver a estátua e também devolve um pouco da luz do lado de quem fotografa. O vidro nu de uma lente faz o mesmo em cada superfície."
+	"figures.reflection.caption": "O vidro da janela deixa ver a estátua e também devolve um pouco da luz do lado de quem fotografa. O vidro nu de uma lente faz o mesmo em cada superfície.",
+	"figures.glasses.alt": "Duas fotos de óculos sobre uma superfície marrom, uma acima da outra. Na lente de cima há dois pontos de luz brancos e o contorno escuro de uma pessoa. Na lente de baixo os dois pontos são verdes, e não se vê nenhum contorno.",
+	"figures.glasses.caption": "Aqui, dois pares de óculos diferentes aparecem no lugar de lentes de câmera. O autor da foto escreve que a lente de cima não tem tratamento antirreflexo e a de baixo tem. A de cima reflete as lâmpadas em branco e mostra um contorno fraco do próprio fotógrafo, e a de baixo reflete as lâmpadas em verde."
 }

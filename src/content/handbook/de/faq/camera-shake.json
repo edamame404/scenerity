@@ -1,0 +1,21 @@
+{
+	"_source": "21fb7a696a02",
+	"items": [
+		{
+			"q": "Wie lang darf die Verschlusszeit aus der Hand höchstens sein?",
+			"a": "Eine verbreitete Gewohnheit setzt eins geteilt durch die Brennweite an: etwa 1/50 Sekunde bei einem 50-mm-Objektiv und 1/300 bei 300 mm. An einer Kamera mit kleinerem Sensor nimmt man oft die auf Kleinbild bezogene Brennweite. Hände sind verschieden, selbst bei derselben Person von Mal zu Mal, Ihre eigene Grenze kann also woanders liegen. Mit dem Bildstabilisator sind längere Zeiten möglich."
+		},
+		{
+			"q": "Muss ich den Bildstabilisator auf dem Stativ ausschalten?",
+			"a": "Die Hersteller antworten darauf unterschiedlich, deshalb lohnt sich der Blick ins Handbuch Ihrer eigenen Kamera. Fujifilm, OM System und Sony empfehlen, ihn dort auszuschalten. Für die Z6III empfiehlt Nikon, ihn eingeschaltet zu lassen, und ergänzt, dass bei manchen Stativen auch Ausschalten passen kann."
+		},
+		{
+			"q": "Hilft der Bildstabilisator bei Menschen in Bewegung?",
+			"a": "Nein, er gleicht nur die Bewegung der Kamera aus, ein gehender Mensch verwischt also genauso stark. Bei einer kürzeren [Verschlusszeit](handbook:shutter-speed) gelangt von jeder Bewegung weniger ins Foto. Dafür braucht es eine größere Öffnung, einen höheren ISO-Wert oder mehr Licht."
+		},
+		{
+			"q": "Wie halte ich die Kamera ohne Stativ ruhig?",
+			"a": "Drücken Sie die Ellbogen an den Körper oder lehnen Sie sich an eine Wand oder einen Tisch. Steht die Kamera selbst auf dem Tisch, lässt der Selbstauslöser mit zwei Sekunden das Zittern abklingen, das Ihr Finger auslöst. Auch eine kürzere Verschlusszeit hilft, weil weniger von der Bewegung ins Foto gelangt."
+		}
+	]
+}

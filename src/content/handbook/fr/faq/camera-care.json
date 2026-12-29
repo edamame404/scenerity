@@ -1,0 +1,25 @@
+{
+	"_source": "4f6ffbdd474a",
+	"items": [
+		{
+			"q": "Peut-on nettoyer un objectif avec de l’alcool ?",
+			"a": "Seulement dans les cas extrêmes, selon Olympus, et alors avec de l’alcool dénaturé sur un chiffon de coton. Il s’enflamme facilement : tenez-le loin des flammes. Pour les traces de doigts, Nikon conseille un peu de produit pour objectifs sur un chiffon doux, après avoir soufflé la poussière. Gardez l’alcool loin du boîtier : Fujifilm avertit qu’il peut décolorer ou déformer le cuir."
+		},
+		{
+			"q": "Peut-on enlever les champignons d’un objectif ?",
+			"a": "Parfois, là où le verre est accessible. Selon [Wikipédia](https://en.wikipedia.org/wiki/Lens_fungus), on peut dans certains cas enlever les moisissures de ces surfaces, mais leurs acides ont peut-être déjà abîmé le verre ou le traitement antireflet de façon définitive. L’humidité les aide à pousser : Nikon déconseille donc de ranger un appareil dans un air confiné ou à plus de 60 % d’humidité relative."
+		},
+		{
+			"q": "Que faire si mon appareil photo est mouillé ?",
+			"a": "Essuyez-le tout de suite avec un chiffon doux et sec, comme le conseille Fujifilm. Si l’eau était salée, Nikon conseille de passer sur l’appareil un chiffon légèrement humidifié à l’eau douce, puis de bien le sécher. [Nikon avertit aussi](https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html) que l’eau à l’intérieur fait rouiller le mécanisme, ce qui peut être cher ou impossible à réparer. Pour un appareil trempé, les manuels que nous avons lus n’indiquent aucune mesure à prendre chez soi : renseignez-vous auprès d’un atelier."
+		},
+		{
+			"q": "Pourquoi la batterie se vide-t-elle plus vite quand il fait froid ?",
+			"a": "Une batterie fournit moins de charge à basse température, et l’affichage de l’appareil le montre. [Nikon conseille](https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html) de sortir avec une batterie pleine et d’en garder une de rechange au chaud, pour pouvoir les échanger. Une batterie froide peut retrouver une partie de sa charge une fois réchauffée."
+		},
+		{
+			"q": "Pourquoi y a-t-il une tache au même endroit sur toutes mes photos ?",
+			"a": "Cela peut être de la poussière sur le capteur. Pour vérifier, prenez plusieurs photos d’un mur clair et uniforme, agrandissez-les et regardez si la tache reste au même endroit. Le Fujifilm X-T3 peut secouer la poussière pour la faire tomber, grâce à une option du menu. Si la tache est toujours là, Nikon recommande de laisser le nettoyage à son service après-vente, et les deux fabricants déconseillent de toucher le capteur avec une brosse."
+		}
+	]
+}

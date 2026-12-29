@@ -49,6 +49,8 @@ Aucune des photos de cet article ne montre de pluie qui tombe, d’arc-en-ciel n
 
 [Dans une étude](https://pmc.ncbi.nlm.nih.gov/articles/PMC10381034/), 124 personnes, jeunes et du Tyrol pour la plupart, ont noté 29 vues larges des Alpes, chacune avec ses nuages et sans eux. Pour 15 paires, il n’y avait pas de différence nette. En moyenne, enlever quelques nuages d’un grand ciel faisait baisser la note. En enlever beaucoup d’un petit ciel la faisait monter. Toutes les photos avaient été prises par des journées ensoleillées, et certains ciels retouchés ne paraissaient pas naturels.
 
+[[clouds]]
+
 [Une autre étude](https://news.exeter.ac.uk/?p=771), décrite aussi dans [la lumière du jour à la nuit](handbook:time-of-day), a montré à plus de 2 500 personnes des scènes créées par ordinateur. Les arcs-en-ciel et les orages changeaient la beauté que l’on trouvait à une scène. Seul le communiqué de l’université a été lu ici, et il ne dit pas dans quel sens.
 
 On n’a trouvé aucune étude qui compare des photos d’un même lieu avec et sans brouillard.

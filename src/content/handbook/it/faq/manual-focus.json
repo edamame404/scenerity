@@ -1,0 +1,21 @@
+{
+	"_source": "8d2c4d61abfe",
+	"items": [
+		{
+			"q": "Quando serve la messa a fuoco manuale?",
+			"a": "La messa a fuoco manuale aiuta quando la fotocamera fatica a scegliere: al buio, attraverso una recinzione o una finestra, o da molto vicino. Mantiene anche la stessa distanza per molte foto, persino quando qualcuno attraversa l’inquadratura. Richiede tempo, quindi un soggetto in movimento può essersene andato prima che tu abbia finito."
+		},
+		{
+			"q": "Quanto è preciso il focus peaking?",
+			"a": "Il focus peaking può segnare anche bordi un po’ sfocati. Un fotografo ha provato una Nikon D850 con un obiettivo da 85 mm a f/1,4: i contorni coprivano una profondità di circa 21 millimetri al livello più basso e di 39 al più alto, e lui ne considerava nitidi solo circa 15. OM System avverte che i suoi contorni non garantiscono una messa a fuoco esatta."
+		},
+		{
+			"q": "I contorni colorati del focus peaking si vedono nella foto?",
+			"a": "No, i contorni colorati non vengono salvati nella foto. Ti aiutano solo mentre metti a fuoco, e segnano i bordi che alla fotocamera sembrano nitidi. Reagiscono al contrasto, quindi una guancia liscia può restare senza segni mentre un manifesto stampato si accende."
+		},
+		{
+			"q": "Che cosa vuol dire infinito su un obiettivo?",
+			"a": "Infinito indica cose così lontane che per la messa a fuoco la distanza non conta più. Ci arrivi girando la ghiera di messa a fuoco verso le distanze maggiori. Un uso è la Via Lattea: la guida citata in [lunga esposizione](handbook:long-exposure) mette a fuoco a mano un grandangolo sull’infinito."
+		}
+	]
+}

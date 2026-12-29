@@ -1,5 +1,5 @@
 {
-	"_source": "5c3be0262d7a",
+	"_source": "39d6825fdbe1",
 	"title": "Ribaltamento del lato corto (rabatment)",
 	"summary": "Si inserisce un quadrato a un’estremità dell’inquadratura, e il suo lato interno diventa un posto per il soggetto o per un confine. In un’inquadratura 3:2 quel lato cade su una linea dei terzi.",
 	"figures.squares.steps.0.label": "Quadrato a destra",
@@ -37,5 +37,7 @@
 	"figures.boardwalk.edit": "sono state tagliate due strisce, in alto e in basso. Il ritaglio conserva l’87 per cento della foto pubblicata.",
 	"figures.boardwalk.caption": "La linea è il lato interno del quadrato all’estremità destra. Un’inquadratura più bassa ha un quadrato più piccolo, quindi la linea si sposta a destra, verso il bordo delle assi. L’acqua e le canne riempiono quasi tutto il quadrato.",
 	"figures.clock.alt": "Un grande orologio e file di piccole campane su una parete chiara, sopra un passaggio buio. Sono disegnate due linee orizzontali: quella in alto appena sopra la giuntura sotto l’orologio, quella in basso dove finisce la parete chiara.",
-	"figures.clock.caption": "In una foto verticale i quadrati stanno in alto e in basso. Il quadrato in alto finisce dove finisce la parete chiara. Quello in basso comincia appena sopra la giuntura sotto l’orologio."
+	"figures.clock.caption": "In una foto verticale i quadrati stanno in alto e in basso. Il quadrato in alto finisce dove finisce la parete chiara. Quello in basso comincia appena sopra la giuntura sotto l’orologio.",
+	"figures.giotto.alt": "Una vecchia foto in bianco e nero di un dipinto murale. Al centro un uomo con la barba e una corona siede su un alto trono, sotto un tetto sorretto da colonne. A sinistra stanno in piedi quattro uomini in lunghe vesti. A destra ci sono un grande fuoco, un frate con l’aureola e un altro frate. Sono disegnate due linee verticali: una scende lungo la colonna sinistra del trono, l’altra passa subito accanto alla colonna destra, verso l’interno.",
+	"figures.giotto.caption": "«San Francesco predica davanti al sultano», probabilmente il dipinto di cui parla The Art History Project. Le linee sono i lati interni dei due quadrati: una scende lungo la colonna sinistra del trono, l’altra sta subito accanto alla colonna destra. Qui è considerata solo la scena, senza la sua cornice dipinta; con la cornice le linee starebbero in un altro punto."
 }

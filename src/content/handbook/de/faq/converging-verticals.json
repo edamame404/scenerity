@@ -1,0 +1,25 @@
+{
+	"_source": "776f2459b24e",
+	"items": [
+		{
+			"q": "Warum sehen Gebäude auf Fotos aus, als würden sie nach hinten kippen?",
+			"a": "Weil die Kamera nach oben gerichtet war. Das obere Ende der Wand ist dann in Blickrichtung weiter entfernt und wird kleiner abgebildet, deshalb laufen die Wände nach oben hin zusammen. Ist die Kamera waagerecht ausgerichtet, bleiben senkrechte Wände auf dem Foto parallel."
+		},
+		{
+			"q": "Was macht eine Perspektivkorrektur?",
+			"a": "Eine Perspektivkorrektur (Keystone-Korrektur) dehnt ein Foto in der Bearbeitung, bis schiefe Wände parallel sind. Das gedehnte Foto bekommt schräge Ränder, die abgeschnitten werden, und feine Einzelheiten am entfernteren Ende des Gebäudes werden weicher. Durch einfaches Dehnen kann ein Gebäude gedrungen wirken, deshalb korrigieren manche Programme auch die Höhe. Im kostenlosen Programm darktable können Sie Linien entlang der Wände ziehen oder das Programm danach suchen lassen."
+		},
+		{
+			"q": "Was kann ein Shift-Objektiv?",
+			"a": "Ein Shift-Objektiv lässt sich nach oben verschieben, während die Kamera waagerecht bleibt. Das obere Ende des Gebäudes kommt ins Bild, und die Wände bleiben parallel, später muss also nichts gedehnt werden. Ohne ein solches Objektiv können Sie die Kamera waagerecht halten, den überflüssigen Boden mit im Bild lassen und ihn abschneiden."
+		},
+		{
+			"q": "Müssen Wände auf einem Foto ganz senkrecht sein?",
+			"a": "Das entscheiden Sie. Laut dem Handbuch des Programms darktable kann eine Korrektur von 80 oder 90 Prozent manchmal natürlicher aussehen. In [einer Studie von 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf) wählten Menschen in 75 oder 80 Prozent der Vergleiche die aufgerichtete Fassung, und bei einigen wenigen Fotos gefiel ihnen das Original genauso gut oder besser. Das Programm, das die Fotos aufrichtete, stammte von den Autoren selbst."
+		},
+		{
+			"q": "Wie viel vom Foto geht verloren, wenn ich die Wände gerade richte?",
+			"a": "Das hängt davon ab, wie stark sich die Wände neigen. Vom Foto der Kathedrale in diesem Artikel könnten nach einer vollständigen Korrektur etwa 71 Prozent bleiben, und die kleinen Türmchen an beiden Seiten würden abgeschnitten. Wollen Sie ein Foto später gerade richten, lassen Sie bei der Aufnahme zusätzlichen Platz um das Gebäude."
+		}
+	]
+}

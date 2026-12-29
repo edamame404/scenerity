@@ -35,6 +35,8 @@ Krzywa, która wije się wokół punktu, ma osobny artykuł, [Spirale](handbook:
 
 W 1753 roku [malarz William Hogarth](https://www.gutenberg.org/files/51459/51459-h/51459-h.htm) uszeregował linie według tego, jak bardzo są urozmaicone. Proste uznał za najmniej ozdobne, a falistą, złożoną z dwóch przeciwnych łuków, nazwał linią piękna. Narysował siedem takich linii i wybrał czwartą. Te bardziej płaskie nazwał ubogimi, a bardziej wybrzuszone niezgrabnymi.
 
+[[seven-lines]]
+
 [W 2022 roku](https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/) te same siedem linii oceniło 70 osób. Najwyżej wypadła czwarta, tuż za nią piąta. Gdy trzeba było wskazać jedną, trochę częściej wybierano piątą. W dwóch badaniach z 2023 roku, [z udziałem 60](https://pmc.ncbi.nlm.nih.gov/articles/PMC10159058/) i [98 osób](https://pmc.ncbi.nlm.nih.gov/articles/PMC10011402/), najbardziej podobały się także linie w kształcie litery S o średnim wygięciu.
 
 ## Co wykazały badania

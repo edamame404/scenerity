@@ -49,6 +49,8 @@ Quand [des personnes regardaient des photos](https://doi.org/10.1037/a0029877) a
 
 Dans [une autre étude](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/), un fort flou faisait paraître plus proche un bâtiment signalé sur l’image d’une ville. Dix personnes y ont participé, et les réponses de sept d’entre elles ont été prises en compte. Quand le flou changeait seulement de gauche à droite, l’effet était beaucoup plus faible.
 
+[[dublin]]
+
 ## À essayer
 
 - Placez trois objets à 1, 2 et 3 mètres et faites la mise au point sur celui du milieu. Prenez une photo au plus petit nombre f/ de l’objectif et une autre à f/16. Comparez le premier et le troisième objet.

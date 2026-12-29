@@ -1,5 +1,5 @@
 {
-	"_source": "a391fa6c8388",
+	"_source": "1086ffb548a6",
 	"title": "Angles",
 	"summary": "Comment on nomme et mesure la pente d’une ligne et le coin formé par deux lignes, et quels angles le cadre a lui-même.",
 	"figures.clock.caption": "Sur la photo, les deux aiguilles sont écartées d’environ 56 degrés, un angle aigu. Par l’autre côté, les deux mêmes aiguilles forment 304 degrés, un angle rentrant.",
@@ -21,5 +21,9 @@
 	"figures.frames.steps.2.alt": "La partie droite de la photo, en carré, avec un seul anneau. Les deux diagonales se croisent à angle droit.",
 	"figures.frames.steps.2.note": "Les diagonales montent à 45 degrés et se croisent à 90. Il ne reste que l’anneau de droite.",
 	"figures.frames.edit": "recadrée en 16:9 et en carré.",
-	"figures.frames.caption": "Une photo dans trois formats, avec les lignes qui vont d’un coin à l’autre. La pente de la barre est la même dans les trois, et c’est le cadre autour d’elle qui change."
+	"figures.frames.caption": "Une photo dans trois formats, avec les lignes qui vont d’un coin à l’autre. La pente de la barre est la même dans les trois, et c’est le cadre autour d’elle qui change.",
+	"figures.squares.alt": "Deux carrés à peu près de la même taille, tracés d’un fin trait noir. Celui de gauche est posé sur un côté, celui de droite sur un coin.",
+	"figures.squares.caption": "Les deux carrés dans un livre du physicien Ernst Mach. Chacun a quatre angles droits, et leurs côtés ont à peu près la même longueur. Celui de droite est tourné d’environ 45 degrés.",
+	"figures.mondrian.alt": "Un tableau abstrait presque carré. Des bandes noires, horizontales et verticales, le divisent en une grande surface claire et en surfaces plus petites le long des bords, en rouge, jaune, bleu et gris clair.",
+	"figures.mondrian.caption": "Un tableau de Piet Mondrian de 1927. Toutes ses bandes noires sont parallèles aux bords. Le résumé de l’étude ne dit pas quels étaient les huit tableaux : celui-ci n’en faisait peut-être pas partie."
 }

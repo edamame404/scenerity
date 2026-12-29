@@ -40,7 +40,18 @@ figures:
     caption:
       en: The published photo and a crop placed so that a line meets the eye. The lines start from the corners, so they move with every crop.
       uk: Опубліковане фото й варіант, обрізаний так, щоб лінія пройшла через око. Лінії починаються в кутах, тому зсуваються з кожним кадруванням.
+  rembrandt:
+    kind: photo
+    image: work:rembrandt-self-portrait-sill
+    draw: [{ line: [0, 0, 1, 0.7956] }, { line: [1, 0, 0, 0.7956] }, { line: [0, 1, 1, 0.2044] }, { line: [1, 1, 0, 0.2044] }]
+    alt:
+      en: "An etched self-portrait of Rembrandt in a beret and a wide cloak. He leans one arm on a stone sill and looks at the viewer. The space above him is empty, apart from his signature and the year 1639 at the upper left. Four lines leave the corners at 45 degrees. One of them crosses the eye on the right, another the wrist of the arm on the sill."
+      uk: "Автопортрет Рембрандта, офорт: художник у береті й широкому плащі сперся рукою на кам’яний парапет і дивиться на глядача. Простір над ним порожній, лише ліворуч угорі стоять його підпис і рік 1639. З кутів виходять чотири лінії під 45 градусів. Одна перетинає око праворуч, інша зап’ясток руки на парапеті."
+    caption:
+      en: "An etching by Rembrandt with the four lines drawn over it. One line crosses the inner corner of the eye on the right, beside the pupil, while the other eye and the fingers lie away from the lines. The etching was chosen for this page, and it is not known whether Westhoff used it."
+      uk: "Офорт Рембрандта, поверх якого проведено чотири лінії. Одна перетинає внутрішній куточок ока праворуч, поруч із зіницею, а друге око й пальці лежать осторонь від ліній. Офорт вибрано для цієї сторінки, а чи використовував його Вестгофф, невідомо."
 sources:
   - { name: "Diagonal method, Wikipedia (Westhoff 2007 and 2009, Arnheim 1954)", url: "https://en.wikipedia.org/wiki/Diagonal_method" }
+  - { name: "National Gallery of Art: Rembrandt van Rijn, Self-Portrait Leaning on a Stone Sill", url: "https://www.nga.gov/artworks/11626-self-portrait-leaning-stone-sill" }
   - { name: "DPReview: Compositional rules, page 3", url: "https://www.dpreview.com/articles/6426089447/compositional-rules/3" }
   - { name: "Palmer Lab, University of California, Berkeley: spatial composition", url: "https://palmerlab.berkeley.edu/spatial.html" }

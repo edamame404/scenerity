@@ -24,6 +24,8 @@ Posadź tę osobę [bokiem do okna](https://www.fujifilm-x.com/en-gb/stories/sho
 
 Nazwy takich układów światła znajdziesz w artykule o [kierunku światła](handbook:light-direction). Okno, w które świeci słońce, daje ostrzejsze cienie niż okno bez słońca ([światło twarde i miękkie](handbook:hard-and-soft-light)).
 
+[[rembrandt]]
+
 ## Praca z drugą osobą
 
 Najpierw zapytaj o zgodę i powiedz, do czego posłuży zdjęcie. Zapytaj jeszcze raz przed publikacją. Przepisy różnią się w zależności od kraju i ten artykuł ich nie omawia.

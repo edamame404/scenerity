@@ -31,7 +31,9 @@
 
 [2023年の実験](https://fanglue.github.io/papers/AsiaPoster.pdf)では、無地または質感のある背景に1つの物が写った写真を使いました。その物が、真ん中、三分割の線の上、三分割の交点の上のどれかに来るようにトリミングしたものです。参加したのは117人で、回答の64%が、真ん中をいちばん心地よいとしました。物が小さくても大きくても同じでした。
 
-[別の研究チーム](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf)は、トーマス・ビューイック（Thomas Bewick）の版画、ジョージ・スタッブス（George Stubbs）の絵画、13世紀の動物誌に描かれた動物の位置を測りました。全体としては、動物は左にも右にも寄っていませんでした。動物の前の空間は後ろよりも少し広く、これは主に左向きの動物に見られました。
+[別の研究チーム](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf)は、トーマス・ビューイック（Thomas Bewick）の版画、ジョージ・スタッブス（George Stubbs）の作品をもとにした版画、13世紀の動物誌に描かれた動物の位置を測りました。全体としては、動物は左にも右にも寄っていませんでした。動物の前の空間は後ろよりも少し広く、これは主に左向きの動物に見られました。
+
+[[zebra]]
 
 視線も真ん中に向かいます。[1003枚の写真を使った研究](handbook:subject-and-attention)では、[15人の視線が止まった場所](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf)の40%が、写真の中央の11%の範囲にありました。著者たちは、考えられる理由を2つ挙げています。見る人が画面の真ん中に向かって座っていることと、撮る人が興味を引くものを真ん中に置くことが多いことです。
 

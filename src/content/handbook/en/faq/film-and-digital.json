@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Is film better than digital?",
+			"a": "It depends on what you compare. In a 2012 test by DxO Labs, one film held a larger difference between dark and light than one digital camera when strong noise was still allowed, 24 stops against 14 (each stop is twice as much light). When the picture had to be ten times stronger than the noise, the film held 8 and the camera 10. Film leaves an object and costs money for every frame, and a digital photo appears at once."
+		},
+		{
+			"q": "How much does one photo on film cost?",
+			"a": "About 60 cents to $1.20 with a roll of 36 frames, by prices in US shops in October 2026. A roll of Kodak Gold 200 started at $8.49 and Portra 400 cost $18.49, and developing with scanning cost $12 to $25. Postage comes on top. For your own price, add up film, developing, scanning and postage and divide the sum by the number of frames."
+		},
+		{
+			"q": "Does ISO mean the same on film and on a digital camera?",
+			"a": "About the same: the international standard for digital ISO was written so that the same number leads to about the same settings as on film. The standard adds that the match cannot be exact. On film the number is fixed for the whole roll, and on a digital camera you can change it for every photo."
+		},
+		{
+			"q": "Why do people still shoot on film?",
+			"a": "Film differs from digital in several ways that can be a reason to choose it, though no study of people's reasons was read for this article. It sets the sensitivity and the colour for a whole roll, and you see the photos only after developing. A negative stays as an object. In very bright places negative film goes on recording differences where a sensor has reached its limit."
+		}
+	]
+}

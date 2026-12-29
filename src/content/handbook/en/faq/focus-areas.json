@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Why is the background sharp and the person blurred?",
+			"a": "The camera probably focused on the background. When near and far things share the frame, the focus can land on either, and in a wide focus area the camera chooses from everything it sees there. Fujifilm describes its wide area as looking for things with strong contrast, and that can be the background. A small point on the person leaves the rest out. On a phone you can tap the person on the screen."
+		},
+		{
+			"q": "How do I choose where my phone focuses?",
+			"a": "Tap the place on the screen, and the focus area moves there. On an iPhone you can touch and hold the spot until AE/AF Lock appears, and then the focus and the brightness stay as they are for the next photos. Another tap on the screen unlocks them."
+		},
+		{
+			"q": "What does eye autofocus do?",
+			"a": "Eye autofocus looks for an eye in the frame and focuses there, so you don't have to move the focus point. What a camera can find depends on the model: an older one may know only faces and eyes, and others also find animals or vehicles. It can fail with subjects that are very small, too bright or too dark, or partly covered, as Canon notes."
+		},
+		{
+			"q": "Why does the camera focus on another person in the group?",
+			"a": "With several people in the frame the camera may choose someone you did not have in mind. Often you can tap the right face on the screen or switch to another one. You can also place a small focus point on that face yourself, which takes longer."
+		}
+	]
+}

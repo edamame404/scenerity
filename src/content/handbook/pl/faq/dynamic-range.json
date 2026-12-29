@@ -1,0 +1,21 @@
+{
+	"_source": "8404baaaf388",
+	"items": [
+		{
+			"q": "Dlaczego niebo na zdjęciu jest białe, skoro na żywo było niebieskie?",
+			"a": "Niebo robi się białe, gdy rozpiętość światła w scenie jest większa, niż aparat potrafi zapisać na jednym zdjęciu. Oczy przystosowują się, gdy przenosisz wzrok z ziemi na niebo, a zdjęcie musi zmieścić jedno i drugie naraz. Gdy światła wystarcza dla ciemnej ziemi, chmury i błękit mogą zniknąć."
+		},
+		{
+			"q": "Jak zachować na jednym zdjęciu i niebo, i ziemię?",
+			"a": "Możesz [połączyć kilka ekspozycji](handbook:several-frames), osłabić światło nieba filtrem przyciemnionym z jednej strony (połówkowym) albo użyć ustawienia aparatu, które zostawia więcej zapasu dla jasnych miejsc. Łączenie zdjęć wymaga nieruchomej sceny, a prosta granica filtra przyciemnia też drzewo lub wieżę, które wystają ponad nią. Fujifilm, Canon i Nikon ostrzegają, że takie ustawienie może dać więcej szumu, czyli drobnych kropek na zdjęciu."
+		},
+		{
+			"q": "Czym się różni bracketing od HDR?",
+			"a": "Bracketing to kilka zdjęć tego samego widoku, ciemniejszych i jaśniejszych, a na koniec masz je osobno. HDR łączy takie zdjęcia w jedno, z jasnymi miejscami z jednego ujęcia i ciemnymi z innego. Jeden z modeli Canona robi trzy zdjęcia, różniące się od środkowego o najwyżej 3 stopnie, a każdy stopień to dwa razy więcej albo o połowę mniej światła. Możesz wybrać jedno z nich albo połączyć je później."
+		},
+		{
+			"q": "Czy zdjęcia HDR podobają się ludziom bardziej niż zwykłe?",
+			"a": "W jednym badaniu ludzie nie wykazali wyraźnej preferencji dla HDR na zwykłym ekranie. Obrazy HDR ściśnięte do możliwości takiego ekranu często oceniano nie wyżej niż pojedynczą ekspozycję, która podobała się najbardziej. Obrazy pokazane na specjalnym ekranie HDR oceniano wyżej niż na zwykłym. Przeczytano tylko stronę internetową autorów i krótkie omówienie, a aparaty od tego czasu się zmieniły."
+		}
+	]
+}

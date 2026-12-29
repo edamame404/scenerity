@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "How can I tell an even spiral from a growing one in a photo?",
+			"a": "Look at the gaps between the turns along one straight line from the centre. In an even (Archimedean) spiral, such as a rolled carpet, the gaps stay the same. In a growing (logarithmic) one each turn is wider than the last by the same number of times. To check this you need more than two full turns in the frame."
+		},
+		{
+			"q": "Is a spiral staircase really a spiral?",
+			"a": "In the exact sense no: it is a helix, the curve of a spring, because it rises as it turns. A spiral in mathematics is flat, and [a stair built that way](https://en.wikipedia.org/wiki/Spiral_stairs) would be of no use for climbing. In a photo taken straight along the middle, the stair does flatten into a real spiral, since the farther turns look smaller."
+		},
+		{
+			"q": "How do I photograph a spiral staircase so that the spiral shows?",
+			"a": "The spiral shows when the camera looks straight along the middle of the stair, from the floor up or from the top down. One step to the side makes the curve lopsided and can hide part of it. This view often means lying on the floor or leaning over a railing."
+		},
+		{
+			"q": "Which spirals do people find most beautiful?",
+			"a": "Tastes differ, and no kind came out ahead. When [118 people rated drawn spirals](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 33 preferred even ones, 45 preferred golden and other fast-growing ones, and 40 made less difference between them. These were bare lines on a white ground. No study was found on photos of real spirals."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "61a4f53954f6",
+	"items": [
+		{
+			"q": "Czy wyższe ISO wpuszcza więcej światła?",
+			"a": "Nie. To, ile światła dociera do matrycy, zależy od sceny, otworu w obiektywie i czasu. ISO mówi aparatowi, jak jasne zdjęcie ma zrobić z tego światła, więc z tego samego światła ISO 400 daje plik dwa razy jaśniejszy niż ISO 200."
+		},
+		{
+			"q": "Czy dzięki wyższemu ISO zdjęcie jest ostrzejsze?",
+			"a": "Pośrednio może tak być. Przy wyższym ISO aparat może użyć krótszego czasu, a wtedy ruch ludzi i drżenie rąk zostawiają mniej rozmycia. Ceną jest więcej drobnych kropek (szum) i mniej zapasu w jasnych miejscach. Późniejsze usuwanie szumu zabiera też część drobnych szczegółów."
+		},
+		{
+			"q": "Jakie ISO ustawić w pomieszczeniu?",
+			"a": "To zależy od tego, jak ciemno jest w pokoju i co się w nim porusza. Jeśli wszystko jest nieruchome, a aparat leży na stole, sprawdza się niskie ISO z długim czasem. Jeśli trzymasz aparat w ręku albo ludzie się ruszają, czas musi być krótszy, a ISO rośnie. Przy automatycznym ISO wybiera aparat, a w wielu aparatach można ustawić najwyższą wartość, jakiej wolno mu użyć."
+		},
+		{
+			"q": "Przy jakim ISO widać już szum?",
+			"a": "Nie ma liczby, która pasowałaby do każdego aparatu i każdej sceny, bo szum bierze się głównie z małej ilości światła. Liczy się też, w jakiej wielkości oglądasz zdjęcie. Sfotografuj tę samą ścianę w słabo oświetlonym pokoju przy ISO 200, 1600 i 12800 i porównaj zdjęcia w pełnej wielkości oraz małe na telefonie."
+		},
+		{
+			"q": "Co to jest bazowe ISO?",
+			"a": "Bazowe ISO to najniższa zwykła wartość aparatu: w wielu 100, w niektórych 160 lub 200. Gładkie obszary, na przykład niebo lub skóra, wyglądają przy niej czyściej niż przy wysokich wartościach, a jasne miejsca mają więcej zapasu. Niektóre aparaty oferują też wartości poniżej niej (rozszerzone ISO). W aparatach Fujifilm X-T3 i OM System OM-1 Mark II zmniejszają one rozpiętość między ciemnym a jasnym, jaka mieści się na zdjęciu."
+		}
+	]
+}

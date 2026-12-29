@@ -19,11 +19,13 @@ El método se ocupa de un solo detalle. Eliges qué es lo importante en la foto 
 - El método pide precisión. Wikipedia menciona un límite de un milímetro en una imagen de tamaño A4 y señala que a esa cifra le falta una fuente. Es difícil conseguirlo al hacer la foto. Al editar, las líneas se pueden dibujar encima.
 - Llevar un detalle hasta una línea al editar significa [recortar](handbook:cropping). El recorte de arriba tiene el 60 % de los píxeles de la foto publicada.
 - Cuatro líneas cubren buena parte del encuadre. En una foto 3:2, alrededor del 11 % de la superficie queda a una distancia de alguna de ellas de no más del 1 % del ancho. Es un cálculo hecho para esta página.
-- Hace falta un detalle que colocar. Wikipedia cita como usos el retrato y la publicidad, y dice que los paisajes y los edificios dependen más de la imagen completa o de líneas como el horizonte.
+- Hace falta un detalle que colocar. Wikipedia también lo dice, pero señala que a una frase sobre esto le falta una fuente. Cita como usos el retrato y la publicidad, y dice que los paisajes y los edificios dependen más de la imagen completa o de líneas como el horizonte.
 
 ## Qué se sabe de él
 
 [Westhoff contó](https://en.wikipedia.org/wiki/Diagonal_method) que los detalles importantes suelen estar sobre estas líneas, por ejemplo los ojos y las manos en obras de Rembrandt. Wikipedia señala que a la afirmación sobre Rembrandt le falta una fuente. Los artículos del propio Westhoff, de 2007 y 2009, no se han leído para esta página.
+
+[[rembrandt]]
 
 No se ha encontrado ninguna prueba independiente del método, ni ningún estudio que preguntara a la gente si prefiere las fotos hechas así. DPReview lo muestra con dos versiones de una misma sesión de fotos, y se trata de la valoración del propio autor.
 

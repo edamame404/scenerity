@@ -1,0 +1,21 @@
+{
+	"_source": "c74f6af67fb2",
+	"items": [
+		{
+			"q": "Exposition et luminosité, est-ce la même chose ?",
+			"a": "Les deux sont proches, et l’une entraîne l’autre. L’exposition est la quantité de lumière que la photo reçoit par l’ouverture de l’objectif et pendant le temps où elle est ouverte. La luminosité de l’image dépend aussi de la sensibilité ISO, qui l’éclaircit sans ajouter de lumière, et de ce que vous faites plus tard à la retouche."
+		},
+		{
+			"q": "Que régler en premier : l’ouverture, la vitesse ou les ISO ?",
+			"a": "Commencez par le réglage dont l’effet secondaire compte pour vous sur cette photo. L’ouverture change l’étendue de ce qui est net, du plus proche au plus lointain, la vitesse d’obturation change l’aspect du mouvement, et la sensibilité ISO change la quantité de petits points (bruit) que l’on voit. Les deux autres compensent ensuite la lumière, ou l’appareil les règle pour vous."
+		},
+		{
+			"q": "Peut-on rattraper une photo trop claire ?",
+			"a": "En partie, et cela dépend du fichier. Dans un JPEG terminé, les zones devenues blanc pur ont perdu leurs détails pour de bon. Un [fichier RAW](handbook:raw-and-jpeg), qui garde davantage de ce que le capteur a enregistré, peut encore en contenir une partie. On peut éclaircir une photo trop sombre, et le bruit apparaît alors dans les ombres."
+		},
+		{
+			"q": "Existe-t-il une seule bonne exposition ?",
+			"a": "Aucune luminosité unique ne convient à toutes les scènes, ont conclu les auteurs d’[une étude](https://doi.org/10.1117/12.768438) où des personnes ont classé cinq expositions de chacune des 64 scènes. Seul son résumé a été lu. Dans [une autre étude](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf), 24 personnes ont dit si des photos étaient trop sombres, correctes ou trop claires, et ce que montrait l’image comptait aussi. C’est vous qui choisissez quelle partie de votre photo garde ses détails."
+		}
+	]
+}

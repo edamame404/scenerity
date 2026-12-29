@@ -1,0 +1,25 @@
+{
+	"_source": "89a4da070427",
+	"items": [
+		{
+			"q": "¿Es lo mismo la proporción áurea que la regla de los tercios?",
+			"a": "No, son dos cuadrículas que están muy cerca una de otra. Las líneas áureas están al 38 y al 62 % del encuadre, y las [líneas de los tercios](handbook:rule-of-thirds), al 33 y al 67. Un motivo grande suele tocar las dos. A veces se dice que los tercios son una proporción áurea simplificada, y no se ha encontrado ninguna prueba de ello."
+		},
+		{
+			"q": "¿La proporción áurea es un mito?",
+			"a": "El número es real, y algunas de las historias que se cuentan sobre él son dudosas. La afirmación de que el Partenón se construyó con esta proporción está en gran parte desacreditada, y las pruebas sobre si la gente la prefiere en las imágenes no coinciden. Salvador Dalí sí la usó a propósito, en un cuadro de la Última Cena."
+		},
+		{
+			"q": "¿Qué relación tiene la proporción áurea con los números de Fibonacci?",
+			"a": "Los números de Fibonacci son una serie en la que cada número es la suma de los dos anteriores: 1, 1, 2, 3, 5, 8, 13. Divide uno de ellos entre el anterior: cuanto más avanzas, más te acercas a 1,618, la proporción áurea. Así, 8 entre 5 es 1,6, y 13 entre 8 es 1,625. Simon Jacob lo anotó en el siglo XVI, y Johannes Kepler lo encontró de nuevo en 1608."
+		},
+		{
+			"q": "¿Usó Leonardo la proporción áurea en la Mona Lisa?",
+			"a": "Los escritos del propio Leonardo no respaldan esa afirmación. Hizo los dibujos de un libro de Luca Pacioli sobre la proporción, impreso en 1509, y a partir de ahí se supuso que también la usó en sus cuadros. Su dibujo de un hombre dentro de un círculo y un cuadrado también se muestra a menudo con esta proporción, y sus medidas no coinciden con ella."
+		},
+		{
+			"q": "¿Cómo pongo la cuadrícula áurea sobre mi foto?",
+			"a": "En Lightroom, abre la herramienta de recorte y pulsa la letra O hasta que aparezca la cuadrícula. Algunas cámaras pueden mostrarla en la pantalla mientras haces la foto. Si tu programa no tiene esa cuadrícula, marca el 38 y el 62 % del ancho y del alto, y dibuja ahí las líneas."
+		}
+	]
+}

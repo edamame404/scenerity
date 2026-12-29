@@ -1,5 +1,5 @@
 {
-	"_source": "2d19101da630",
+	"_source": "c65beb34e504",
 	"title": "Metoda przekątnych",
 	"summary": "Z każdego rogu wychodzi linia pod kątem 45°, a na jednej z tych linii umieszcza się ważny szczegół, na przykład oko. Nie znaleziono żadnego niezależnego testu tej metody.",
 	"figures.dog.steps.0.label": "Linie pod kątem 45°",
@@ -16,5 +16,7 @@
 	"figures.gull.steps.1.alt": "Ta sama mewa, większa w ciaśniejszym kadrze i przesunięta w prawo. Linia z prawego górnego rogu przechodzi przez źrenicę jej oka, blisko miejsca, w którym krzyżują się dwie linie.",
 	"figures.gull.steps.1.note": "Linia z prawego górnego rogu przechodzi przez źrenicę. Przypadkiem na skraju oka leży też przecięcie linii. Czubek dzioba jest poza liniami, a nogi poza kadrem.",
 	"figures.gull.edit": "przycięty kadr, który zachowuje 60% opublikowanego zdjęcia.",
-	"figures.gull.caption": "Opublikowane zdjęcie i kadr przycięty tak, żeby linia trafiła w oko. Linie zaczynają się w rogach, więc przesuwają się przy każdym przycięciu."
+	"figures.gull.caption": "Opublikowane zdjęcie i kadr przycięty tak, żeby linia trafiła w oko. Linie zaczynają się w rogach, więc przesuwają się przy każdym przycięciu.",
+	"figures.rembrandt.alt": "Autoportret Rembrandta, akwaforta: artysta w berecie i obszernym płaszczu opiera rękę na kamiennym parapecie i patrzy na widza. Przestrzeń nad nim jest pusta, tylko z lewej strony u góry widać jego podpis i rok 1639. Z rogów wychodzą cztery linie pod kątem 45 stopni. Jedna z nich przecina oko po prawej stronie, inna nadgarstek ręki opartej na parapecie.",
+	"figures.rembrandt.caption": "Akwaforta Rembrandta z narysowanymi na niej czterema liniami. Jedna linia przecina wewnętrzny kącik oka po prawej stronie, obok źrenicy, a drugie oko i palce leżą z dala od linii. Akwafortę wybrano na potrzeby tej strony i nie wiadomo, czy Westhoff z niej korzystał."
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "661d2c8b79d7",
+	"_source": "9f30ba2a63a5",
 	"title": "Dentro un obiettivo fotografico, e che cosa significano i suoi numeri",
 	"summary": "Un obiettivo fotografico è una pila di vetri sagomati intorno a un foro regolabile. I numeri che porta indicano la veduta, l’apertura massima e i filtri adatti.",
 	"figures.ring.steps.0.label": "Foto intera",
@@ -21,5 +21,7 @@
 	"figures.reflection.steps.1.label": "Riflesso",
 	"figures.reflection.steps.1.alt": "La parte segnata, ingrandita. Luci blu e bianche e una riga di lettere bianche sfocate stanno sopra la pietra, che si vede ancora in trasparenza.",
 	"figures.reflection.edit": "il secondo passaggio è una parte della foto, ritagliata e ingrandita.",
-	"figures.reflection.caption": "Il vetro della finestra lascia vedere la statua e rimanda anche un po’ di luce dal lato di chi fotografa. Il vetro nudo di una lente fa lo stesso su ogni superficie."
+	"figures.reflection.caption": "Il vetro della finestra lascia vedere la statua e rimanda anche un po’ di luce dal lato di chi fotografa. Il vetro nudo di una lente fa lo stesso su ogni superficie.",
+	"figures.glasses.alt": "Due foto di occhiali su una superficie marrone, una sopra l’altra. Nella lente in alto si vedono due macchie di luce bianche e la sagoma scura di una persona. In quella in basso le due macchie sono verdi e non si vede nessuna sagoma.",
+	"figures.glasses.caption": "Due paia di occhiali diversi stanno qui al posto degli obiettivi. Il fotografo scrive che la lente in alto non ha rivestimento, mentre quella in basso ce l’ha. La prima riflette le lampade in bianco e il fotografo come una sagoma tenue, la seconda riflette le lampade in verde."
 }

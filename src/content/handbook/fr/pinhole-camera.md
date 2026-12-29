@@ -50,6 +50,8 @@ Si le négatif sur papier est trop clair, donnez plus de temps. S’il est trop 
 - Dans une boîte ronde, le papier est courbé, et les lignes droites deviennent donc courbes.
 - Le papier doit être [développé dans des bains chimiques](handbook:developing-film). Il montre le clair et le sombre inversés, ce qu’un ordinateur peut rétablir une fois le papier scanné.
 
+[[onions]]
+
 **Le soleil.** Ne regardez pas le soleil à travers le trou ni à travers un appareil photo, quel qu’il soit. La NASA avertit que le voir à travers un objectif sans filtre solaire blesse l’œil immédiatement. Une canette qui enregistre le trajet du soleil est décrite dans [Des mois en une seule image](handbook:months-in-one-picture).
 
 ## Ce que l’on en sait

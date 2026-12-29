@@ -24,6 +24,8 @@ Die meisten elektronischen Verschlüsse lesen den Sensor Zeile für Zeile aus (R
 
 Eine kürzere [Verschlusszeit](handbook:shutter-speed) macht jede Zeile schärfer, aber die Verbiegung bleibt.
 
+[[sign]]
+
 ## Ein Verschluss im Objektiv
 
 Bei manchen Kameras sitzt der mechanische Verschluss im Objektiv, meist neben der Blende (Zentralverschluss). Dünne Lamellen öffnen sich von der Mitte nach außen und schließen sich wieder. Die X100-Modelle von Fujifilm haben einen, ebenso die Objektive von Hasselblad für die X-Kameras.

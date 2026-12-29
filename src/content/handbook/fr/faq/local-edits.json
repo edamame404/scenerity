@@ -1,0 +1,21 @@
+{
+	"_source": "19ac1a01c120",
+	"items": [
+		{
+			"q": "Comment assombrir seulement le ciel ?",
+			"a": "Posez un dégradé fort en haut et de plus en plus faible vers l’horizon, ou utilisez un masque qui ne couvre que le ciel. Un dégradé assombrit aussi ce qui dépasse au-dessus de l’horizon, comme la cime des arbres. Un masque peut suivre leur contour, mais les branches et les feuilles sont longues à détourer, et un masque automatique peut en oublier."
+		},
+		{
+			"q": "Que veulent dire dodging et burning ?",
+			"a": "Le dodging éclaircit une partie d’une photo, et le burning en assombrit une. Les mots viennent du laboratoire : retenir la lumière sur une partie du tirage la laissait plus claire, et donner plus de lumière à une partie la rendait plus sombre. Dans un logiciel de retouche, un masque avec un réglage plus clair ou plus sombre fait le même travail."
+		},
+		{
+			"q": "Est-ce que ça se voit quand une photo a été retouchée ?",
+			"a": "Parfois. Dans une étude en ligne, 707 personnes ont dit si des photos de scènes réelles avaient été modifiées, et elles ont eu raison pour 66 % des photos, alors que répondre au hasard donnerait 50 %. En laboratoire, 120 personnes ont comparé une photo à une copie retouchée en sachant quel objet regarder. Une modification d’environ un quart de cran sur cet objet suffisait pour obtenir trois bonnes réponses sur quatre (un cran, c’est deux fois plus ou deux fois moins de lumière)."
+		},
+		{
+			"q": "Peut-on effacer une personne ou un fil sur une photo ?",
+			"a": "Un outil de retouche peut les recouvrir, et le logiciel remplit alors l’endroit avec quelque chose que l’appareil n’y a pas enregistré. Pour les photos présentées comme un témoignage, il peut y avoir des règles. Le concours World Press Photo permet d’enlever la poussière du capteur, et considère comme une manipulation le fait d’effacer de petits objets, des ombres ou des marques sur un corps."
+		}
+	]
+}

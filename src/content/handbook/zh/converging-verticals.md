@@ -42,7 +42,11 @@
 
 [一位历史学家讲述了](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf)西方画家怎样让墙保持平行，以及 19 世纪有许多人不承认自己看到墙在汇聚。
 
+[[piazza]]
+
 把两张完全相同的比萨斜塔照片并排放在一起，右边那座塔看起来歪得更厉害。[三位视觉研究者](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf)解释说，我们预期从下往上看的塔会互相靠拢，所以保持平行的两座塔看起来像是在往两边分开。他们没有报告请观看者参加的测试。
+
+[[pisa]]
 
 ## 可以试试
 

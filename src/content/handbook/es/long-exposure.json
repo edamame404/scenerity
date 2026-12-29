@@ -1,5 +1,5 @@
 {
-	"_source": "a9b3b8e936fe",
+	"_source": "d6bf2b895e4a",
 	"title": "Exposición prolongada",
 	"summary": "Con segundos o minutos de luz, el agua en movimiento se vuelve lisa y las estrellas se convierten en líneas. La cámara necesita un apoyo, y el ruido puede aumentar.",
 	"figures.moving.items.0.label": "Gotas como rayitas",
@@ -8,5 +8,9 @@
 	"figures.moving.items.1.note": "El agua que cae es una franja lisa y pálida. Las hojas se ven nítidas.",
 	"figures.moving.caption": "Agua en movimiento, un poco corrida, junto a cosas que estaban quietas. Un tiempo más largo lleva más lejos el mismo efecto. No consta que estas dos fotos sean exposiciones prolongadas.",
 	"figures.pond.alt": "Agua oscura de un estanque con reflejos blancos y anchos que terminan en lazos e hilos finos. A la derecha, unas hojas amarillas y verdes conservan su contorno.",
-	"figures.pond.caption": "La luz reflejada en el agua en movimiento se convirtió en velos blancos con lazos finos en los bordes. Las hojas de la derecha están un poco borrosas, pero conservan su forma. Bastó una fracción de segundo. A lo largo de varios segundos se sumarían muchas más posiciones del agua, y sería más difícil distinguir cada lazo."
+	"figures.pond.caption": "La luz reflejada en el agua en movimiento se convirtió en velos blancos con lazos finos en los bordes. Las hojas de la derecha están un poco borrosas, pero conservan su forma. Bastó una fracción de segundo. A lo largo de varios segundos se sumarían muchas más posiciones del agua, y sería más difícil distinguir cada lazo.",
+	"figures.star-trails.alt": "Una iglesia con una cúpula alta, iluminada de amarillo en la noche, bajo un cielo azul oscuro. Cientos de líneas de estrellas, largas, finas y curvas, cruzan el cielo en diagonal desde arriba a la izquierda hasta abajo a la derecha. En el borde inferior hay casas y árboles sin hojas.",
+	"figures.star-trails.caption": "Trazos de estrellas sobre una iglesia de Maguncia, en Alemania. La imagen está compuesta por 246 fotos de 30 segundos cada una, unas dos horas de luz en total. Las estrellas dibujaron arcos y la iglesia quedó nítida.",
+	"figures.light-drawing.alt": "Una cara sonriente dibujada con líneas finas de color naranja brillante sobre fondo negro: un círculo irregular, dos ojos redondos y una boca ancha. Los extremos de las líneas brillan un poco más.",
+	"figures.light-drawing.caption": "Un dibujo de luz hecho con luces LED. Se movieron por el aire mientras el obturador estaba abierto, y las líneas muestran su recorrido. El resto del encuadre quedó negro, y no se ve a la persona que dibujó."
 }

@@ -6,6 +6,8 @@ Z jednego zdjęcia można zrobić dowolnie wiele odbitek. Odbitka z edycji limit
 
 Zwyczaj przyszedł z grafiki artystycznej. Fotografka Jeanine Michna-Bales datuje jego pojawienie się w fotografii na lata 70. i 80. XX wieku.
 
+[[signac]]
+
 ## Co znaczą oznaczenia
 
 - **2/20** to odbitka numer dwa z edycji liczącej najwyżej dwadzieścia.
@@ -36,7 +38,7 @@ To nie jest porada prawna. Teksty przeczytano 28 grudnia 2026 roku i dotyczą ty
 
 **Francja, tylko dla podatku od sprzedaży (VAT).** Fotografia liczy się jako dzieło sztuki, jeśli zrobił ją autor, który sam wykonał odbitkę albo nadzorował jej wykonanie, podpisał ją i ponumerował w granicach trzydziestu egzemplarzy. Ta wersja przepisu pochodzi z 20 marca 2024 roku.
 
-W 2013 roku sąd w Nowym Jorku oddalił roszczenie kupującego, gdy fotograf William Eggleston zrobił nowe odbitki tych samych zdjęć, w innym rozmiarze i inną metodą. Według Center for Art Law sąd uznał, że numery nie były obietnicą, że nie będzie kolejnej edycji. Kupujący powoływał się na inny artykuł prawa niż ten opisany wyżej.
+W 2013 roku sąd w Nowym Jorku oddalił roszczenie kupującego, gdy fotograf [William Eggleston](https://collections.vam.ac.uk/item/O82652/tricycle-memphis-photograph-eggleston-william/) zrobił nowe odbitki tych samych zdjęć, w innym rozmiarze i inną metodą. Według Center for Art Law sąd uznał, że numery nie były obietnicą, że nie będzie kolejnej edycji. Kupujący powoływał się na inny artykuł prawa niż ten opisany wyżej.
 
 Nie przeczytano żadnych przepisów o edycjach dla Ukrainy ani dla innych krajów.
 

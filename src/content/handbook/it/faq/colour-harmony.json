@@ -1,0 +1,25 @@
+{
+	"_source": "ebdbdd155e18",
+	"items": [
+		{
+			"q": "Qual è il colore opposto al rosso?",
+			"a": "Dipende dalla ruota dei colori che usi. Su quella dei pittori il rosso sta di fronte al verde, su quella degli schermi di fronte al ciano, un azzurro che tende al verde. I colori che stanno uno di fronte all’altro si chiamano complementari, e quelli intensi sembrano più vivaci se stanno fianco a fianco."
+		},
+		{
+			"q": "I colori opposti stanno bene insieme?",
+			"a": "Gli studi non concordano. In [uno del 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488) in genere le persone hanno trovato più armoniose le coppie di colori simili, che sono anche piaciute di più. In [uno del 2026](https://arxiv.org/html/2508.15777v3) in media sono risultati in testa i colori più o meno opposti. Tutti e due usavano semplici coppie di colori, e non è stato trovato nessuno studio che abbia confrontato questi schemi in fotografie intere."
+		},
+		{
+			"q": "Una foto di un solo colore è come una foto in bianco e nero?",
+			"a": "No. Una foto di un solo colore ha ancora un colore, per esempio tanti blu più chiari, più scuri e più pallidi. In bianco e nero il colore non c’è più, e restano solo chiaro e scuro. In tutte e due un soggetto chiaro quanto il suo sfondo ha poco che lo separi."
+		},
+		{
+			"q": "È un problema se una foto ha tanti colori?",
+			"a": "Lo decidi tu. Più colori intensi possono chiedere attenzione tutti insieme, e quando i colori sono simili luce, ombra e forma hanno un ruolo maggiore. Non è stato trovato nessuno studio in cui le persone abbiano confrontato schemi di colori in fotografie intere. Se i colori ti distraggono, da un altro punto puoi avere uno sfondo più tranquillo dietro il soggetto."
+		},
+		{
+			"q": "Come trovo la posizione di un colore sulla ruota dei colori?",
+			"a": "Apri la foto in un programma di fotoritocco e fai clic sul colore con il contagocce. Ti mostra un numero di tonalità da 0 a 360, cioè la posizione sulla ruota degli schermi. Confronta i numeri di due zone, e vedi quanto sono distanti i loro colori. Tra due opposti esatti ci sono 180 gradi. In una foto di questa pagina, tra un armadio giallo e un giubbotto azzurro pallido ce ne sono circa 150."
+		}
+	]
+}

@@ -5,6 +5,16 @@ summary:
 cover: geneva/28-two-on-the-jetty
 related: [rule-of-thirds, golden-ratio, rabatment, centre, aspect-ratio]
 figures:
+  facade:
+    kind: photo
+    image: work:kleiner-santa-maria-novella
+    alt: { en: "The marble front of a church, seen straight on, with two drawn boxes. The large box holds the whole front and is nearly a square. The small one holds the upper part with a round window and a triangular gable; its lower edge is halfway down the front.", uk: "Мармуровий фасад церкви, знятий прямо спереду, з двома намальованими рамками. Велика охоплює весь фасад, вона майже квадратна. Мала охоплює верхню частину з круглим вікном і трикутним фронтоном, її нижній край проходить на половині висоти фасаду." }
+    draw:
+      - { box: [0.0239, 0.0313, 0.9475, 0.9348] }
+      - { box: [0.2605, 0.0313, 0.4862, 0.4629] }
+    caption:
+      en: "The front of the church of Santa Maria Novella in Florence, which Alberti completed between 1456 and 1470; its lower part contains older work. In this photo the part in the small box is about half as wide and half as high as the whole front, which is 1:2. Notes by Lancaster University also give 1:2 for the front, and 2:3 for the entrance."
+      uk: "Фасад церкви Санта-Марія-Новелла у Флоренції, який Альберті завершив між 1456 і 1470 роками; нижня частина почасти старша. На цьому фото частина в малій рамці приблизно вдвічі вужча й удвічі нижча за весь фасад, тобто 1:2. У нотатках Ланкастерського університету для фасаду теж названо 1:2, а для входу 2:3."
   jetty:
     kind: steps
     steps:
@@ -71,6 +81,15 @@ figures:
     caption:
       en: The Birth of Venus with a line from nine sixteenths of the top edge, counted from the left, to nine sixteenths of the bottom edge, counted from the right. It crosses her cheek, neck, raised hand, hip and knee, and reaches the shell between her feet. The teaching text connects this slanted axis with her pose.
       uk: «Народження Венери» з лінією від дев’яти шістнадцятих верхнього краю, рахуючи зліва, до дев’яти шістнадцятих нижнього, рахуючи справа. Вона перетинає щоку, шию, підняту руку, стегно й коліно Венери та доходить до мушлі між її ступнями. Навчальний текст пов’язує цю похилу вісь із її позою.
+  bible:
+    kind: photo
+    image: work:gutenberg-bible-page
+    alt: { en: "An old printed page with two columns of black text and a blue initial, bound on the left. A drawn block starts at the left edge of the text. The text goes past the block by one line at the top, by four lines at the bottom and by a few letters on the right.", uk: "Стара друкована сторінка з двома колонками чорного тексту й синім ініціалом, корінець ліворуч. Намальований блок починається біля лівого краю тексту. Текст виходить за блок на один рядок угорі, на чотири рядки внизу й на кілька літер праворуч." }
+    draw:
+      - { path: [[0.1234, 0.1238], [0.7601, 0.1229], [0.767, 0.7698], [0.1265, 0.7651], [0.1234, 0.1238]] }
+    caption:
+      en: A page from a Bible printed by Johann Gutenberg, with the block of the canon drawn over it. The two columns also sit high and near the binding, but they go past the block at the top, on the right and at the bottom. The museum does not say whether the edges were cut later, which would have changed the margins.
+      uk: Сторінка Біблії, яку надрукував Йоганн Гутенберг, поверх неї намальовано блок за каноном. Дві колонки теж стоять високо й близько до корінця, але виходять за блок угорі, праворуч і внизу. Музей не повідомляє, чи обрізали краї аркуша пізніше, а від цього поля змінилися б.
   page:
     kind: steps
     steps:
@@ -89,11 +108,14 @@ figures:
       uk: Блок тексту за книжковим каноном поверх фото вірша на стіні. Написане вміщається в обидва блоки. Біле обрамлення ніші тягнеться нижче за них.
 sources:
   - { name: "Bouleau, The Painter's Secret Geometry: extract on the musical consonances and Alberti", url: "https://perlego.com/book/112982/the-painters-secret-geometry-a-study-of-composition-in-art-pdf" }
+  - { name: "Lancaster University: notes on the church of Santa Maria Novella (Alberti's front and its ratios)", url: "https://www.lancaster.ac.uk/fass/ruskin/empi/notes/cnovella.htm" }
+  - { name: "Armin Kleiner, 2021: the front of Santa Maria Novella, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Florence,_Santa_Maria_Novella,_facade.jpg" }
   - { name: "The Art History Project: advanced composition techniques (Alberti, Botticelli)", url: "https://arthistoryproject.com/essays/advanced-composition-techniques" }
   - { name: "Mathematics and the visual arts, chapter 1: Bouleau on Primavera and The Birth of Venus (teaching text, PDF)", url: "https://www.coffeytalk.com/wp-content/uploads/2016/01/Frameworks.pdf" }
   - { name: "Uffizi: Botticelli, Spring", url: "https://www.uffizi.it/en/artworks/botticelli-spring" }
   - { name: "Uffizi: Botticelli, Birth of Venus", url: "https://www.uffizi.it/en/artworks/birth-of-venus" }
   - { name: "Canons of page construction, Wikipedia (Van de Graaf)", url: "https://en.wikipedia.org/wiki/Canons_of_page_construction" }
+  - { name: "Cleveland Museum of Art: page from a Gutenberg Bible", url: "https://www.clevelandart.org/art/1968.261" }
   - { name: "Yogo, Hama and Matsuyama, 1996: preferences for figures divided into two parts (summary)", url: "https://www.jstage.jst.go.jp/article/jjpsy1926/67/1/67_1_18/_article/-char/en" }
   - { name: "Yogo, Hama and Matsuyama, 1997: drawing the preferred dividing line (summary)", url: "https://www.jstage.jst.go.jp/article/jjpsy1926/68/4/68_4_305/_article/-char/en" }
   - { name: "Photofocus: crop overlays in Lightroom", url: "https://photofocus.com/photography/using-cropping-overlays-in-lightroom/" }

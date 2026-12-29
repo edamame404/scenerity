@@ -26,6 +26,8 @@ White paper can be slightly cream or slightly blue. Concrete, plaster and feathe
 
 A colour chart has many patches with known colours. You photograph it in the same light, and a program uses the patches to make a correction for your camera (a camera profile). You can apply it to RAW files in editing programs that accept such profiles.
 
+[[chart]]
+
 ## What it costs
 
 - You need a card, and a new reading each time the light changes.
@@ -38,7 +40,7 @@ With [RAW files](handbook:raw-and-jpeg) you can photograph the card once and cli
 
 In a 2025 [white balance](handbook:white-balance) [study with 20 people](https://arxiv.org/html/2504.05623v2), photos whose colour was set by eye were called more natural than photos corrected with a colour chart in 72 percent of the trials.
 
-[A 2022 study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) photographed pieces of coloured silicone with one Nikon camera. In a box with even light (light box), the colours were further from the measured ones after calibrating with a grey card than without it. The article does not say that the photos without a card used the automatic mode.
+[A 2022 study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) photographed pieces of coloured silicone with one Nikon camera. In a small photo box, the colours were further from the measured ones after the camera was set with a grey card than without the card. In rooms of a clinic, correcting the photos later on the computer with the card gave the smallest differences. The article does not say that the photos without a card used the automatic mode.
 
 ## Things to try
 

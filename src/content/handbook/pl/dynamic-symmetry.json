@@ -1,7 +1,9 @@
 {
-	"_source": "f197b11cd408",
+	"_source": "aa53f3cf6ad8",
 	"title": "Symetria dynamiczna i własne skośne linie kadru",
 	"summary": "Linie poprowadzone z rogów kadru spotykają się w miejscach, które zmieniają się wraz z jego formatem. Twierdzenia o starożytnym pochodzeniu tego systemu zostały zdyskredytowane.",
+	"figures.hambidge.alt": "Górna część starej strony tytułowej z czarnym napisem wielkimi literami: Dynamic Symmetry, The Greek Vase, by Jay Hambidge. Niżej po prawej cienkimi liniami narysowano pionowy prostokąt. Jedna linia łączy jego lewy dolny róg z prawym górnym. Druga zaczyna się w lewym górnym rogu, przecina pierwszą i kończy się na prawym boku, trochę poniżej jego środka.",
+	"figures.hambidge.caption": "Strona tytułowa książki, w której Jay Hambidge opisał w 1920 roku symetrię dynamiczną. Mały rysunek pokazuje jedną przekątną i jedną linię do niej prostopadłą (reciprocal), tę z lewego górnego rogu. Przecinają się pod kątem prostym.",
 	"figures.swan.steps.0.label": "Dwie przekątne",
 	"figures.swan.steps.0.alt": "Biały łabędź na czarnej wodzie obok kładki, na zdjęciu narysowano dwie linie z rogu do rogu. Jedna przechodzi przez tułów łabędzia, druga biegnie poniżej skośnej kładki.",
 	"figures.swan.steps.0.note": "Przekątne są nachylone pod kątem 33,7 stopnia. Górna poręcz kładki ma nachylenie około 31 stopni, a dolna krawędź jej barierki około 40.",
@@ -22,5 +24,7 @@
 	"figures.dragonfly.steps.2.alt": "Ta sama ważka w kwadracie. Zostają tylko dwie linie, z rogu do rogu, które przecinają się pośrodku kadru, tuż nad tułowiem ważki.",
 	"figures.dragonfly.steps.2.note": "Dwie krótsze linie łączą się w drugą przekątną, a oba oka spotykają się pośrodku.",
 	"figures.dragonfly.edit": "przycięte do formatu 16:9, który zachowuje 84% opublikowanego zdjęcia, i do kwadratu, który zachowuje dwie trzecie.",
-	"figures.dragonfly.caption": "Złoty trójkąt w trzech formatach kadru. Górna krawędź poręczy ma we wszystkich trzech nachylenie około 25 stopni, a narysowane linie obracają się wraz ze zmianą kadru."
+	"figures.dragonfly.caption": "Złoty trójkąt w trzech formatach kadru. Górna krawędź poręczy ma we wszystkich trzech nachylenie około 25 stopni, a narysowane linie obracają się wraz ze zmianą kadru.",
+	"figures.bellows.alt": "Obraz z zielonym kortem tenisowym, widzianym trochę z góry. Po prawej u dołu gracz w jasnym stroju robi szeroki wypad i wyciąga rękę z rakietą. Za kortem siedzą rzędy widzów, niektórzy z parasolkami. Dalej są trawniki, ciemne drzewa i długi, niski budynek pod zachmurzonym niebem z promieniami światła. Niektóre postacie po lewej są tylko naszkicowane na niezamalowanym płótnie.",
+	"figures.bellows.caption": "Mecz tenisowy, który George Bellows namalował w 1920 roku. National Gallery of Art w Waszyngtonie pisze, że w obrazach o tenisie malarz korzystał z systemu Hambidge’a. Nie sprawdzono, gdzie na tym obrazie przebiegają linie systemu, więc ich nie narysowano."
 }

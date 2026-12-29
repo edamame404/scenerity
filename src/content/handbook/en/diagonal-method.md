@@ -19,11 +19,13 @@ The method is about one detail. You choose what matters in the photo, and move t
 - The method asks for precision. Wikipedia mentions a limit of one millimetre on an A4 picture, and marks that number as lacking a source. This is hard to do while shooting. In editing, the lines can be drawn over the photo.
 - Moving a detail onto a line in editing means [cropping](handbook:cropping). The crop above has 60 percent of the pixels of the published photo.
 - Four lines cover a good part of the frame. In a 3:2 photo about 11 percent of the area lies within 1 percent of the width from one of them. This was calculated for this page.
-- It needs a detail to place. Wikipedia names portraits and advertising as uses, and says that landscapes and buildings depend more on the whole picture or on lines such as the horizon.
+- It needs a detail to place. Wikipedia says so too, but marks one sentence about this as lacking a source. It names portraits and advertising as uses, and says that landscapes and buildings depend more on the whole picture or on lines such as the horizon.
 
 ## What is known about it
 
 [Westhoff reported](https://en.wikipedia.org/wiki/Diagonal_method) that important details often lie on these lines, for example eyes and hands in works by Rembrandt. Wikipedia marks the claim about Rembrandt as lacking a source. Westhoff's own articles, from 2007 and 2009, were not read for this page.
+
+[[rembrandt]]
 
 No independent test of the method was found, and no study that asked people whether they prefer photos made this way. DPReview shows it on two versions from one photo session, which is the author's own judgement.
 

@@ -1,5 +1,5 @@
 {
-	"_source": "c4aafff68986",
+	"_source": "31f981ce95be",
 	"title": "Los bordes del encuadre",
 	"summary": "Una cosa puede quedar entera, cortada o solo tocar el borde. El artículo muestra qué hace cada opción; los consejos habituales sobre ello son una costumbre de la enseñanza, y no se ha encontrado ninguna prueba.",
 	"figures.gondola.steps.0.label": "Con espacio",
@@ -13,6 +13,8 @@
 	"figures.gondola.steps.2.note": "El techo ya no está. Nada indica hasta dónde sigue la noria.",
 	"figures.gondola.edit": "tres recortes del mismo tamaño, cada uno un poco más abajo que el anterior. Cada uno conserva el 41 % de la foto publicada.",
 	"figures.gondola.caption": "Solo cambia la posición del recorte. En los tres, el borde inferior corta la noria.",
+	"figures.moulin-rouge.alt": "Una sala de baile pintada, con poca luz. Alrededor de una mesa blanca están sentados unos hombres con sombrero oscuro y dos mujeres. En el borde derecho, muy cerca de quien mira, hay una mujer de pelo amarillo, cara verde azulada y labios rojos. El borde del cuadro corta un lado de su cara y de su cuerpo.",
+	"figures.moulin-rouge.caption": "El borde derecho corta la cara de la mujer que está en primer plano, la artista del espectáculo May Milton, y la gente de la mesa está sentada más hacia dentro. Más tarde, el pintor o su marchante cortó una parte del lienzo, y en 1914 como muy tarde el trozo en el que está ella ya se había vuelto a unir.",
 	"figures.gull.items.0.label": "Como se publicó",
 	"figures.gull.items.0.note": "El borde superior corta las dos alas. El pico y las patas están dentro.",
 	"figures.gull.items.1.label": "La foto siguiente",

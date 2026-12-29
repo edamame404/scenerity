@@ -48,7 +48,11 @@ Un motif fin et régulier, comme un tissu, un grillage ou une façade lointaine,
 
 Dans [une étude en ligne](https://elinevg.github.io/publications/2021_PACA_NeatlyOrganized.html), 421 personnes ont choisi entre deux images d’objets soigneusement disposés, paire après paire. L’ordre et la complexité jouaient tous deux sur ce qui leur plaisait. Dans une seconde partie, menée avec 84 d’entre elles, les images ordonnées et simples ont été jugées plus apaisantes, et les images ordonnées et complexes plus fascinantes. D’une personne à l’autre, l’image la plus ordonnée n’était pas choisie aussi souvent. Seul un résumé a été lu ici.
 
+[[arranged]]
+
 [Une synthèse d’études sur le cerveau](https://www.mdpi.com/2073-8994/6/4/975/htm) rapporte que la simple répétition provoque une réponse un peu plus faible que la [symétrie en miroir](handbook:symmetry). Il s’agissait de motifs abstraits.
+
+[[dots]]
 
 Dans [des tests de recherche visuelle](https://doi.org/10.1016/0010-0285%2880%2990005-5), un élément qui diffère par un seul trait simple, comme la couleur ou la direction, est trouvé à peu près aussi vite parmi peu d’autres éléments que parmi beaucoup. On avait dit aux participants ce qu’ils devaient chercher.
 

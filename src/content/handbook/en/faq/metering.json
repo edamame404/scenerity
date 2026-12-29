@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why does white paper come out grey in my photo?",
+			"a": "A simple meter assumes that whatever it measures is a middle tone, neither light nor dark. White paper that fills the frame is therefore made darker until it looks grey. A black jacket goes the other way and comes out lighter than it is. Measuring a grey card in the same light avoids both."
+		},
+		{
+			"q": "Why does my photo turn dark when a window is in the frame?",
+			"a": "The window is very bright, and when the camera measures something light it makes the whole photo darker. The face of a person in front of the window gets dark too. Measure the face or the room instead, on many phones with a tap on that place. The photo then gets lighter, but the view outside can turn white."
+		},
+		{
+			"q": "What is the difference between spot and matrix metering?",
+			"a": "Spot metering looks at a small part of the frame, and matrix metering looks at many parts of the whole frame and weighs them. On the Fujifilm X-T3 the spot covers 2 percent. With a spot, a small movement of the camera can change the whole photo. With the whole frame the change is usually gentler, and the camera makes choices you can't see."
+		},
+		{
+			"q": "What happens when I press and hold the screen of my phone?",
+			"a": "On many phones this locks the light and the focus together at that place. On an iPhone [the words AE/AF Lock appear](https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios), and another tap unlocks it. While it is locked, you can move the frame and the brightness stays. It also stays when the light changes, so remember to switch it off."
+		},
+		{
+			"q": "Does metering do anything in manual mode?",
+			"a": "With a fixed ISO it moves only the indicator, a small scale that shows how far your settings are from the camera's plan. The photo itself doesn't change. With Auto ISO it does, because the camera then changes the ISO to follow the light."
+		}
+	]
+}

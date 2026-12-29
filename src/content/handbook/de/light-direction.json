@@ -1,5 +1,5 @@
 {
-	"_source": "da2f71068c61",
+	"_source": "67d30d36e747",
 	"title": "Woher das Licht kommt",
 	"summary": "Licht von vorn zeigt Farbe, Licht von der Seite zeigt Oberflächenstruktur, und Licht von hinten ergibt Umrisse und leuchtende Ränder. Wände, Wasser und Schnee werfen Licht von anderen Seiten zurück. An den Schatten erkennen Sie, welches Licht Sie gerade haben.",
 	"figures.sides.steps.0.label": "Von vorn",
@@ -16,6 +16,8 @@
 	"figures.sides.steps.3.note": "Das Blatt ist dünn, deshalb geht Licht hindurch, und es leuchtet vor der dunkleren Wand.",
 	"figures.sides.caption": "Vier Fotos mit verschiedenen Motiven, es ändert sich also mehr als nur das Licht. Schauen Sie bei jedem, wohin die Schatten fallen.",
 	"figures.dome.caption": "Die vertieften Quadrate einer Kuppel. In dem markierten sind die oberen Stufen dunkel und die unteren hell, das passt zu Licht von oben. Die runde Öffnung im Scheitel der Kuppel liegt außerhalb des Bildes.",
+	"figures.candle.alt": "Ein alter Schwarz-Weiß-Druck: ein dunkler Raum bei Nacht, mit Menschen um einen Tisch. Ein Mann mit langen grauen Haaren steht hinter einem hohen Ständer, der eine Glaskugel mit einem weißen Vogel darin trägt. Ein Mädchen schaut zu dem Vogel hinauf, ein anderes hält sich die Augen zu. Das Licht kommt vom Tisch, wo ein rundliches Glas leuchtet. Gesichter, Hände und die Vorderseiten der Kleidung sind hell, und die Rücken der beiden vordersten Personen sind fast schwarz.",
+	"figures.candle.caption": "Ein Druck von 1769 nach Wrights Gemälde. Die hellste Stelle liegt auf Höhe des Tisches, und laut dem Museum steht dort hinter einem Glas die Kerze. Die runde Platte unter der Glaskugel ist an ihrer Unterseite beleuchtet, und die Rücken der beiden vordersten Personen bleiben dunkel.",
 	"figures.behind.items.0.label": "Feste Dinge",
 	"figures.behind.items.0.note": "Menschen und Felsen lassen kein Licht durch und werden zu dunklen Formen.",
 	"figures.behind.items.1.label": "Wassertropfen",

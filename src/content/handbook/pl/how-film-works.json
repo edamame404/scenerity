@@ -1,5 +1,5 @@
 {
-	"_source": "c48d4900089c",
+	"_source": "903bb20f1428",
 	"title": "Jak działa klisza",
 	"summary": "Światło zostawia ukryty obraz w maleńkich kryształkach srebra, a chemia sprawia, że go widać. Kolor bierze się z trzech rodzajów warstw, a wynikiem jest negatyw lub slajd.",
 	"figures.grain.items.0.label": "Jak na stronie",
@@ -12,5 +12,7 @@
 	"figures.films.items.0.note": "Na negatywie obraz tworzy srebro.",
 	"figures.films.items.1.label": "Kolorowa klisza negatywowa",
 	"figures.films.items.1.note": "Na negatywie tworzą go barwniki w trzech rodzajach warstw.",
-	"figures.films.caption": "Dwa ptaki wodne na dwóch kliszach. Oba zdjęcia pokazano jako pozytywy, z jasnym i ciemnym na właściwych miejscach. Samych negatywów tu nie widać."
+	"figures.films.caption": "Dwa ptaki wodne na dwóch kliszach. Oba zdjęcia pokazano jako pozytywy, z jasnym i ciemnym na właściwych miejscach. Samych negatywów tu nie widać.",
+	"figures.layers.alt": "Rysunek dwóch stosów płaskich warstw, od lewego do prawego prowadzi strzałka. Po lewej czternaście białych, szarych i czarnych warstw leży na grubym szarym podłożu. Liczby oznaczają cztery grupy od góry do dołu: 1 przy dwóch warstwach, 2 przy trzech, 3 przy jednej i 4 przy trzech. Po prawej te same grupy mają kolor żółty, purpurowy, jasnopurpurowy i niebieskozielony.",
+	"figures.layers.caption": "14 warstw innej kolorowej kliszy negatywowej, Fujicolor Superia, narysowanych na grubym podłożu z tworzywa, po lewej przed wywołaniem, po prawej po wywołaniu. Grupa 1 reaguje na światło niebieskie, grupa 2 na zielone, grupa 4 na czerwone, a po wywołaniu jest w nich kolejno barwnik żółty, purpurowy i niebieskozielony. Numer 3 to dodatkowa warstwa dla światła niebieskozielonego, a grubości warstw nie narysowano w skali."
 }

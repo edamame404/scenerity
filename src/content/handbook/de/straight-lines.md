@@ -38,6 +38,8 @@ Die Richtung waagerechter und senkrechter Linien beurteilen Menschen genauer. Be
 
 [In einer Studie bewerteten Menschen](https://doi.org/10.1068/p2352) acht Gemälde von Mondrian, jedes in acht Lagen gezeigt. Die Fassungen mit waagerechten und senkrechten Linien gefielen ihnen besser. Auch die Lage, die der Maler gewählt hatte, zogen sie vor, und wenn man ein Gemälde dreht, ändert sich auch sein Gleichgewicht. Die Linien sind also vielleicht nicht der einzige Grund.
 
+[[mondrian]]
+
 [In einer Studie von 2026](https://doi.org/10.64898/2026.07.22.739875) bewerteten 250 Menschen Anordnungen aus vier Rauten. Schräge Anordnungen wirkten bewegter, tiefer und weniger stabil. Das ist eine Vorabfassung (Preprint), bei der keine Begutachtung durch andere Fachleute vermerkt ist.
 
 [Eine weitere Studie verglich](https://link.springer.com/article/10.3758/BF03195007) die beiden schrägen Richtungen. Frauen bevorzugten häufiger Linien, die nach rechts ansteigen, Männer Linien, die nach rechts abfallen. Die Autoren konnten nicht sagen, warum. Von diesen vier Studien wurden für diese Seite nur die Zusammenfassungen (Abstracts) gelesen.

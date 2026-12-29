@@ -1,0 +1,25 @@
+{
+	"_source": "3edda1cd904a",
+	"items": [
+		{
+			"q": "Woran erkenne ich, dass ein Foto zu stark gesättigt ist?",
+			"a": "Sehen Sie sich zuerst die kräftigste Farbe an: Stößt sie an die Grenze dessen, was die Datei aufnehmen kann, verschmelzen Falten und Spuren darin zu einer einzigen glatten Fläche. Auch graue Dinge wie Stein oder Wolken verraten es, weil ihre schwachen Tönungen stärker werden. Ob es gefällt, ist eine andere Frage. In einer Studie von 1995, von der nur die Zusammenfassung gelesen wurde, bevorzugten die Leute farbigere Bilder, obwohl diese ihnen etwas unnatürlich vorkamen."
+		},
+		{
+			"q": "Wie ändere ich nur eine Farbe in einem Foto?",
+			"a": "Viele Programme haben getrennte Regler für Rot, Gelb, Grün, Blau und weitere Farbgruppen, jeweils mit Farbton, Sättigung und Helligkeit. Das Programm wählt nach der Farbe aus und weiß nicht, was ein Gegenstand ist. Eine Änderung an den Rottönen erreicht deshalb auch ein Gesicht oder eine Ziegelmauer. Soll sich nur ein einziger Gegenstand ändern, brauchen Sie eine Maske ([nur einen Teil verändern](handbook:local-edits))."
+		},
+		{
+			"q": "Wie mache ich Farben kräftiger, ohne dass sich die Haut verändert?",
+			"a": "Manche Programme haben dafür eine Einstellung: NX Studio von Nikon kann Farben kräftiger machen und Hauttöne unberührt lassen. Haut enthält Rot- und Gelbtöne und verändert sich ohne eine solche Einstellung mit diesen Farben. Sie können auch nur eine andere Gruppe anheben, etwa die Blautöne, oder die Änderung mit einer [Maske](handbook:local-edits) auf einen Bereich begrenzen."
+		},
+		{
+			"q": "Warum sieht ein Preset auf meinem Foto anders aus?",
+			"a": "Ein Preset (eine Vorgabe) besteht aus gespeicherten Einstellungen, und Ihr Foto hat sein eigenes Licht und seine eigenen Farben. Dieselben Einstellungen können auf einem sonnigen Foto anders wirken als auf einer Innenaufnahme. Sehen Sie sich dabei weiße und graue Dinge an, denn kräftigere Farben holen auch die schwachen Tönungen in ihnen hervor."
+		},
+		{
+			"q": "Was bedeutet Color-Grading?",
+			"a": "Color-Grading heißt, den dunklen Teilen eines Fotos eine Tönung zu geben und den hellen eine andere, zum Beispiel Blau in den Schatten und Gelblich in den hellen Teilen. Auch getrennte [Kurven](handbook:curves-and-contrast) für Rot, Grün und Blau können das. Heben Sie die blaue Linie am dunklen Ende an, werden die Schatten bläulich."
+		}
+	]
+}

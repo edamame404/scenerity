@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Why does a photo still come out bright when I darken it?",
+			"a": "The camera may be brightening the shadows by itself. Canon calls this Auto Lighting Optimizer and writes that a photo you made darker on purpose can still come out bright while it is on. Nikon has Active D-Lighting and Sony has D-Range Optimizer. With the setting off, deep shadows and dark shapes stay dark."
+		},
+		{
+			"q": "Do I turn noise reduction in the camera on or off?",
+			"a": "That depends on what bothers you more, specks or lost texture. Noise reduction smooths the specks that show at a high ISO, and fine detail gets softer with them. In a JPEG that detail can't be brought back later. On the Sony A7 IV the setting for high ISO is not applied to RAW files, and a Nikon Z8 may reduce some noise even when it is set to Off."
+		},
+		{
+			"q": "What does skin smoothing on a camera do to a portrait?",
+			"a": "It softens the skin on faces, and fine texture goes with it. Sony and Fujifilm cameras offer it in several levels. In a JPEG the smoothed texture can't be brought back later. On the Sony A7 IV the setting does not act on RAW files."
+		},
+		{
+			"q": "Do people prefer photos with more contrast and sharpness?",
+			"a": "There is no clear answer. A master's thesis looked at phone photos with changed contrast, clarity and sharpness: preferences depended on the person and the picture, and no change had a clear advantage. Only its summary could be read. No study was found that compares the settings of cameras themselves."
+		}
+	]
+}

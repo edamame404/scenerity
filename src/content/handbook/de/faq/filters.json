@@ -1,0 +1,25 @@
+{
+	"_source": "a0338e4bc5d7",
+	"items": [
+		{
+			"q": "Wie bekomme ich Spiegelungen in einer Scheibe oder auf Wasser weg?",
+			"a": "Ein Polfilter schwächt sie ab: Sie drehen ihn in seiner Fassung und schauen dabei auf das Bild. Am stärksten wirkt er, wenn Sie in einem Winkel von etwa 30 bis 40 Grad auf die Oberfläche schauen. Ohne Filter können Sie herumgehen oder in die Hocke gehen und beobachten, wie sich die Spiegelung verändert."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen einem ND-Filter und einem Polfilter?",
+			"a": "Ein ND-Filter ist gleichmäßig dunkel, es kommt also weniger Licht in die Kamera, und das Foto braucht eine längere Zeit oder eine größere Öffnung. Ein Polfilter nimmt einen Teil der Spiegelungen weg und kann einen blauen Himmel dunkler machen. Er schluckt außerdem bis zu zwei Blendenstufen Licht, auch mit ihm braucht das Foto also womöglich eine längere Zeit."
+		},
+		{
+			"q": "Was bedeuten die Zahlen auf ND-Filtern?",
+			"a": "Die Zahl sagt, auf den wievielten Teil das Licht verringert wird: Ein ND8 lässt ein Achtel durch, das sind 3 Blendenstufen, und eine Stufe halbiert das Licht. ND64 sind 6 Stufen und ND1000 sind 10. Auf manchen Filtern steht für dasselbe eine andere Zahl, und 0,9 bedeutet ND8."
+		},
+		{
+			"q": "Kann ein Bearbeitungsprogramm einen Polfilter ersetzen?",
+			"a": "Nur zum Teil. Canon schreibt, dass kein Programm nachmachen kann, was ein Polfilter tut, vor allem bei Spiegelungen. Ein Himmel lässt sich später mit einer Maske abdunkeln ([nur einen Teil verändern](handbook:local-edits)), wenn seine hellen Teile noch Einzelheiten enthalten."
+		},
+		{
+			"q": "Kann ich durch einen ND-Filter gefahrlos in die Sonne schauen?",
+			"a": "Nein, durch einen dunklen Fotofilter in die Sonne zu schauen ist nicht sicher. Er lässt womöglich infrarotes und ultraviolettes Licht durch, und dieses Licht sehen Ihre Augen kaum oder gar nicht. Eine dunkle Ansicht bedeutet nicht, dass das Auge geschützt ist."
+		}
+	]
+}

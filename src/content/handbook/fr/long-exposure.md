@@ -16,6 +16,8 @@ Beaucoup d’appareils se règlent jusqu’à environ 30 secondes. Pour des temp
 
 **Les étoiles.** La Terre tourne d’environ un quart de degré par minute, et les étoiles deviennent donc peu à peu de courtes lignes. En 15 minutes ou plus, elles deviennent des arcs (filé d’étoiles). Beaucoup de photographes additionnent une série de photos plus courtes au lieu d’en prendre une seule très longue.
 
+[[star-trails]]
+
 ## Garder les étoiles en points
 
 La **règle des 500** divise 500 par la focale (en équivalent plein format). Avec un objectif de 24 mm, cela donne environ 21 secondes. La **règle NPF** tient compte aussi de l’ouverture et de la taille des pixels. Pour un appareil plein format de 24 mégapixels, avec le même objectif à f/2,8, elle donne environ 12 secondes.
@@ -30,7 +32,9 @@ L’article d’où vient cet exemple dit qu’un très grand tirage de la photo
 
 ## Dessiner avec une lampe
 
-Dans un endroit sombre, un obturateur ouvert recueille tout ce que fait une petite lampe (light painting, peinture de lumière). Dirigée vers l’appareil, une lampe en mouvement laisse une ligne. Dirigée vers une chose, elle n’éclaire que les parties sur lesquelles elle passe. En 1949, Gjon Mili a photographié ainsi Pablo Picasso, qui dessinait dans l’air avec une petite ampoule électrique dans une pièce sombre.
+Dans un endroit sombre, un obturateur ouvert recueille tout ce que fait une petite lampe (light painting, peinture de lumière). Dirigée vers l’appareil, une lampe en mouvement laisse une ligne. Dirigée vers une chose, elle n’éclaire que les parties sur lesquelles elle passe. En 1949, [Gjon Mili](https://artsandculture.google.com/story/when-picasso-put-down-his-brushes-and-painted-with-light-instead/PgXRm8J028B8KQ?hl=en) a photographié ainsi Pablo Picasso, qui dessinait dans l’air avec une petite ampoule électrique dans une pièce sombre.
+
+[[light-drawing]]
 
 Pour un premier essai, Nikon propose 30 secondes, f/8 et 400 ISO, et Canon 10 à 30 secondes à environ f/11 et 100 à 200 ISO. Faites d’abord la mise au point sur le sujet éclairé, puis coupez l’autofocus pour que l’objectif ne bouge plus. Une lampe très forte dirigée vers l’objectif peut créer des reflets et un voile (flare).
 

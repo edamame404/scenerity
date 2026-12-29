@@ -1,0 +1,25 @@
+{
+	"_source": "aa70009153ee",
+	"items": [
+		{
+			"q": "Skąd mam wiedzieć, jaka klisza pasuje do aparatu?",
+			"a": "Zajrzyj do komory na kliszę albo do instrukcji aparatu. Aparat na kliszę 35 mm przyjmuje małą metalową kasetkę, a taka klisza nazywa się też 135. Aparat na kliszę 120 przyjmuje szerszą rolkę na szpulce z papierem. Do dużych aparatów wkłada się arkusze kliszy, po jednym."
+		},
+		{
+			"q": "Ile zdjęć mieści się na jednej kliszy?",
+			"a": "Na rolce 35 mm często mieszczą się 24 lub 36 zdjęć. Rolka 120 w aparacie robiącym kwadratowe zdjęcia 6 na 6 cm daje ich 12. W innych aparatach na kliszę 120 klatka jest krótsza lub dłuższa, więc liczba się zmienia, co pokazuje artykuł o [rozmiarach klisz i matryc](handbook:film-and-sensor-sizes)."
+		},
+		{
+			"q": "Czy kliszą do światła dziennego można fotografować przy lampach?",
+			"a": "Tak, ale przy tradycyjnych żarówkach klisza do światła dziennego daje ciepły, pomarańczowy obraz. Niebieski filtr na obiektywie koryguje kolor i zabiera światło: z takim filtrem przy lampach studyjnych Kodak każe traktować Portrę 400 jak kliszę o czułości 100, czyli o dwa stopnie niższej. Są też klisze przeznaczone do światła lamp, na przykład klisza filmowa Kodak 500T."
+		},
+		{
+			"q": "Czym różni się Kodak Gold 200 od Portry 400?",
+			"a": "Portra 400 potrzebuje o połowę mniej światła niż Gold 200, czyli o jeden stopień. Obie to kolorowe klisze negatywowe do światła dziennego i lampy błyskowej i obie wywołuje się w procesie C-41. Karta Kodaka dla Gold 200 mówi o fotografowaniu na co dzień, a karta dla Portry 400 o portretach, modzie, przyrodzie i podróżach. Liczby Kodaka dotyczące ich ziarna są w artykule o [czułości kliszy](handbook:film-speed)."
+		},
+		{
+			"q": "Czy wkład Instax pasuje do aparatu Polaroid?",
+			"a": "Nie, wkłady Instax nie pasują do aparatów Polaroid ani odwrotnie. Same wkłady Polaroid też się różnią: i-Type nie ma w środku baterii, więc nie działa w starych aparatach 600. Przed zakupem sprawdź w instrukcji aparatu, jaki wkład przyjmuje."
+		}
+	]
+}

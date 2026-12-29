@@ -1,0 +1,21 @@
+{
+	"_source": "69622530d624",
+	"items": [
+		{
+			"q": "¿Qué es la regla de los quintos en fotografía?",
+			"a": "Es una cuadrícula de cuatro líneas en cada dirección que divide el encuadre en veinticinco partes iguales. Las líneas están al 20, 40, 60 y 80 % del ancho y del alto, y ninguna pasa por el centro. Las exteriores ponen el motivo o el horizonte cerca de un borde. No se ha encontrado ningún estudio que probara esta cuadrícula con fotografías."
+		},
+		{
+			"q": "¿Qué cuadrículas de composición tiene Lightroom?",
+			"a": "Su herramienta de recorte tiene siete: una cuadrícula simple, los tercios, las diagonales, los triángulos, la proporción áurea, la espiral áurea y los contornos de varios formatos de encuadre. La letra O pasa de una a otra, y [Mayús+O gira](https://fstoppers.com/originals/dont-get-stuck-rule-thirds-lightroom-has-lot-more-offer-135275) las que no son simétricas. Esto viene de dos guías antiguas; las versiones más recientes no se han comprobado."
+		},
+		{
+			"q": "¿Se puede usar el canon de Van de Graaf en fotos?",
+			"a": "Se puede, aunque solo se describió para libros y no se ha encontrado ninguna prueba con fotografías. El canon muestra dónde va el bloque de texto en una página: un poco alto y hacia un lado, con espacio alrededor. En una foto, ese bloque puede mostrar dónde podría ir un motivo grande. Tiene la forma de la página entera y ocupa cuatro novenos de ella."
+		},
+		{
+			"q": "¿Importa qué cuadrícula de composición uso?",
+			"a": "Con un motivo grande la diferencia suele ser pequeña, porque las cuadrículas están muy cerca unas de otras. La línea del 40 % está separada de la sección áurea por más o menos un 2 % del encuadre. Una cuadrícula con muchas líneas también toca más cosas por casualidad: la de quintos tiene 16 cruces, y la de los tercios, 4. Para los cuartos y los quintos no se ha encontrado ningún estudio con fotografías."
+		}
+	]
+}

@@ -63,6 +63,8 @@ Não dá para mover uma janela, então quem muda de lugar são o assunto e a câ
 
 Os conselhos variam. O guia da Fujifilm clareia o lado escuro do rosto com um cartão branco ou papel-alumínio. [Um profissional no site da Nikon](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/using-shadows-and-light-in-your-photographs) usa só a luz da janela, ajusta a exposição para ela e mantém as sombras como contraste.
 
+[[window]]
+
 ## Um cartão branco
 
 Segure um cartão branco no lado oposto ao da lâmpada, logo fora do quadro. Ele recebe parte da luz e a devolve para as sombras. Mais perto, ele as clareia mais. Pelo nosso cálculo, para um cartão de 42 por 59 centímetros, iluminado por igual e voltado para o assunto, chega esta quantidade de luz, em comparação com um ponto bem junto do cartão:

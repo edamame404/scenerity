@@ -22,6 +22,8 @@ Uma interpretação é uma afirmação com um motivo: “Acho que isto é uma pi
 
 Fichas de ensino sobre fotografias antigas também perguntam isso. A Library of Congress pergunta por que uma imagem foi feita e quem era o público dela. O US National Archives pergunta quem a tirou, quando e por quê.
 
+[[mill]]
+
 As respostas podem estar em uma legenda, em um álbum ou [nos dados dentro do arquivo](handbook:photo-data). Se não for possível encontrar uma delas, escreva “não se sabe”.
 
 [[company]]
@@ -45,6 +47,8 @@ As respostas podem estar em uma legenda, em um álbum ou [nos dados dentro do ar
 [Em um experimento](https://www.cogpsych.uni-konstanz.de/pdf/Thomes&Hubner_2014.pdf), 62 estudantes de psicologia olharam para 12 fotos em preto e branco, metade com um título de uma palavra e metade com a indicação “sem título”. Com um título, eles acharam as fotos mais significativas, sentiram que as entendiam melhor e tiveram mais pensamentos sobre elas. Também puseram as fotos com título em uma posição um pouco mais alta. O efeito sobre os sentimentos foi menor.
 
 [Em outro estudo](https://pmc.ncbi.nlm.nih.gov/articles/PMC7141085/), 42 pessoas olharam para oito pinturas, e um grupo leu uma descrição antes de cada uma. Nesse grupo, 68% acreditavam que ela havia mudado o modo como olharam. A maneira como os olhos iam de uma parte a outra diferiu em uma única pintura, abstrata, e mesmo ali a diferença foi incerta.
+
+[[painting]]
 
 As fichas citadas acima são instrumentos de ensino, e as páginas lidas para este artigo não relatam nenhum teste delas. Para este artigo, não foi encontrado nenhum estudo que testasse se descrever primeiro leva a uma leitura diferente.
 

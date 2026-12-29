@@ -1,0 +1,25 @@
+{
+	"_source": "b3d46660c02c",
+	"items": [
+		{
+			"q": "La pellicola scaduta funziona ancora?",
+			"a": "Può funzionare, a seconda della pellicola e di dove è stata tenuta. Il caldo e l’umidità accelerano i cambiamenti, e la pellicola a colori ne soffre più di quella in bianco e nero. Kodak Alaris consiglia di usare la pellicola prima della data sulla scatola. Se hai più rullini di uno stesso vecchio lotto, una prova con uno di loro mostra che cosa aspettarsi dagli altri."
+		},
+		{
+			"q": "Si possono tenere i rullini nel congelatore?",
+			"a": "Sì, purché la confezione resti sigillata e tu la lasci scaldare prima di aprirla. Per un caricatore 35 mm che era a -18 °C Kodak Alaris indica 1,5 ore. Avverte anche che l’aria di frigoriferi e congelatori di solito è umida, quindi ogni tanto controlla che le confezioni non siano rovinate o ammuffite."
+		},
+		{
+			"q": "Quanto può aspettare un rullino usato prima dello sviluppo?",
+			"a": "I produttori chiedono di svilupparlo presto, perché l’immagine nascosta cambia mentre aspetta. Kodak Alaris ammette qualche giorno in frigorifero, in un contenitore chiuso. Ilford dice che le immagini sulla sua pellicola in bianco e nero HP5 Plus si conservano fino a diversi mesi, se tenute al fresco e all’asciutto. Per un rullino usato a metà che resta nella fotocamera non abbiamo trovato nessun numero."
+		},
+		{
+			"q": "Posso mettere i rullini in valigia quando viaggio in aereo?",
+			"a": "Kodak Alaris lo sconsiglia vivamente per la pellicola non sviluppata, perché gli scanner CT per i bagagli possono velarla. Chiede di portare con sé la pellicola, anche quella dentro una fotocamera, e di chiedere un controllo a mano. Nessuno può promettertelo. I raggi X non danneggiano la pellicola sviluppata, quindi quella può viaggiare in valigia."
+		},
+		{
+			"q": "Come si conservano i negativi dopo lo sviluppo?",
+			"a": "Per poco tempo bastano le normali condizioni di una stanza, secondo [la guida di Kodak alla conservazione](https://kodakprofessional.com/sites/default/files/wysiwyg/pro/CIS_E30.pdf). Per conservarli a lungo indica da 2 a 13 °C e un’umidità relativa dal 30 al 35 per cento. Preferisce buste di carta fatte per le fotografie, perché la superficie lucida di alcune custodie di plastica può lasciare segni su un negativo."
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "What do I need besides a camera to start?",
+      "a": "Many digital cameras need a memory card, and they take photos without most other accessories. The manual of the Fujifilm X-T3, for example, says that its cards are sold separately. A tripod or a bag solves one particular problem, such as [camera shake](handbook:camera-shake) or knocks on the way."
+    },
+    {
+      "q": "What is the difference between U3 and V30 on a memory card?",
+      "a": "Both signs promise the same lowest steady writing speed, 30 megabytes per second. They come from two different sets: U3 is a UHS speed class, and V30 is a video speed class. The steady speed matters most for video. The SD Association wrote in 2016 that the slower classes 2, 4 and 6 work well for just taking and storing still photos."
+    },
+    {
+      "q": "Can I delete photos from the memory card on my computer?",
+      "a": "Fujifilm's manual for the X-T3 asks you to delete them with the camera. The same page says that renaming files on the card can cause problems when you look at the pictures. Copy the photos to the computer first and work with the copies there. Other makers may say something else, so check the manual of your camera."
+    },
+    {
+      "q": "Why does the camera say that the memory card is locked?",
+      "a": "The small write-protect switch on the side of the card is in the locked position. A locked card can't be formatted, and no picture can be saved on it or deleted from it. Fujifilm's X-T3 manual asks you to turn the camera off before you take the card out, and to slide the switch to the unlocked side before you put a card in."
+    },
+    {
+      "q": "Is it safe to carry a tripod with the camera on it?",
+      "a": "The tripod maker Benro warns against carrying a tripod with the camera on it. It asks you to take off the camera, the lens and all other gear before you move the tripod. It also warns against leaving a tripod unattended where people could trip over it."
+    }
+  ]
+}

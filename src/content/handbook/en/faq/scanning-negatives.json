@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "Can I scan negatives with a phone?",
+      "a": "Yes, you can photograph a negative with a phone, though our sources hold no test of how good the result is. The method is the same as with a camera: the negative lies over an even light, you photograph it from very near, and a program reverses light and dark. On a [Library of Congress blog](https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/) the author answered a reader in 2014 that pictures from phones might be good enough for quick reference, and not for a lasting copy of the highest quality."
+    },
+    {
+      "q": "Can an ordinary flatbed scanner scan negatives?",
+      "a": "Only if it has a light in its lid, so that light passes through the film. Such a scanner takes several strips at once, and larger film too. In one website's test the flatbed Epson V850 kept fine lines apart up to about 2300 pixels per inch, although the box says 6400."
+    },
+    {
+      "q": "What is the difference between a lab scan and scanning at home?",
+      "a": "With a lab you do the least work, and the lab decides on brightness and colour first. At home you decide yourself, and it takes time: in one website's tests a film scanner took about 1.5 minutes for a frame, and a flatbed with dust removal about 2 hours for a film of 36. In a blog test with two negatives, camera and lab scans were hard to tell apart, and a cheaper flatbed was softer."
+    },
+    {
+      "q": "Do I still need the negatives after scanning?",
+      "a": "Yes, if you may want to scan or print the photo again. [Harman, a film maker](https://harmanphoto.co.uk/faq), calls negatives a physical archive and advises collecting them from the lab whichever film you use. A file has the size and the colours chosen on the day of the scan. When you touch the strips, the US National Archives advises clean gloves and holding the edges."
+    },
+    {
+      "q": "How do I get dust off negatives before scanning?",
+      "a": "Use a soft brush or a hand blower, as the US National Archives advises for photographs. It asks for clean gloves and for holding the edges, and it advises against canned air. Some scanners also find dust with infrared light. According to Epson this fails with Kodachrome slides and with black and white film whose picture is made of silver."
+    }
+  ]
+}

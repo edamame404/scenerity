@@ -1,5 +1,5 @@
 {
-	"_source": "ffbb9ce0cb10",
+	"_source": "2c9ecd9eea06",
 	"title": "Niveau et inclinaison",
 	"summary": "De combien l’appareil était tourné sur le côté. Une petite inclinaison se voit facilement sur une longue ligne plate comme la mer ; une grande peut sembler voulue.",
 	"figures.turn.edit": "votre navigateur fait pivoter la photo et l’agrandit juste assez pour ne pas laisser de coins vides.",
@@ -9,6 +9,8 @@
 	"figures.two.after.label": "Tournée de 2°",
 	"figures.two.edit": "photo tournée de 2 degrés dans le sens des aiguilles d’une montre et recadrée au même format.",
 	"figures.two.caption": "La même rive, dans la version publiée et tournée de 2 degrés. À la limite entre les deux, on voit de combien la ligne se déplace.",
+	"figures.street.alt": "Un coin de rue dans un cadre très incliné, avec un monument surmonté d’une figure ailée, un lampadaire, un immeuble de bureaux, des feux de circulation, des voitures et des passants. Tout ce qui est vertical penche vers la gauche, et la chaussée est en forte pente.",
+	"figures.street.caption": "Une photo de rue que son auteur appelle un plan débullé (Dutch angle). Le lampadaire et la colonne du monument penchent de près de 50 degrés, et la chaussée descend en forte pente vers la gauche.",
 	"figures.shore.caption": "Deux bords de la rive lointaine, mesurés sur la photo. Ils s’écartent de l’horizontale de 0,3 et 0,2 degré.",
 	"figures.beams.caption": "Ici, les poutres ont une pente de 10 à 11 degrés, et le poteau est à moins de 1 degré de la verticale. Des lignes obliques ne suffisent pas à montrer si l’appareil était incliné."
 }

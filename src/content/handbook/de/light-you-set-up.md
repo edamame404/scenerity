@@ -63,6 +63,8 @@ Ein Fenster lässt sich nicht verschieben, also bewegen sich stattdessen Motiv u
 
 Die Ratschläge gehen auseinander. Die Anleitung von Fujifilm hellt die dunkle Seite des Gesichts mit einem weißen Karton oder Folie auf. [Ein Fotograf auf der Website von Nikon](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/using-shadows-and-light-in-your-photographs) verwendet nur das Licht vom Fenster, stellt die Belichtung darauf ein und behält die Schatten als Kontrast.
 
+[[window]]
+
 ## Ein weißer Karton
 
 Halten Sie einen weißen Karton auf die Seite, die der Lampe gegenüberliegt, knapp außerhalb des Bildes. Er fängt einen Teil des Lichts auf und schickt ihn in die Schatten zurück. Aus der Nähe hellt er sie stärker auf. Bei einem gleichmäßig beleuchteten Karton von 42 mal 59 Zentimetern, der zum Motiv zeigt, kommt nach unserer Berechnung so viel Licht an, verglichen mit einer Stelle direkt am Karton:

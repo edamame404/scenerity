@@ -4,6 +4,8 @@ Trace uma linha de um canto da foto até o canto oposto. Essa é a diagonal do q
 
 Agora comece em outro canto e trace uma linha que encontre uma diagonal em ângulo reto. Ela se chama recíproca, e o lugar onde as duas se cruzam se chama olho. Duas diagonais e quatro recíprocas formam quatro olhos.
 
+[[hambidge]]
+
 A simetria dinâmica sugere pôr o assunto em um olho ou deixar que uma forma comprida da cena siga uma das linhas.
 
 [[swan]]
@@ -37,6 +39,8 @@ O [método das diagonais](handbook:diagonal-method) é parecido, mas as linhas d
 ## O que se sabe sobre isso
 
 Jay Hambidge descreveu o sistema em [livros impressos em 1920](https://archive.org/details/dynamicsymmetry00hamb) e 1926. Ele mediu edifícios gregos e acreditava que os gregos tinham projetado com esse sistema. Dois críticos, [Edwin Blake](https://archive.org/details/jstor-3046381) e [Rhys Carpenter](https://archive.org/details/jstor-497887), contestaram isso em 1921: as versões mais completas, como explica [o historiador da arte Michael Quick](https://catalog.hathitrust.org/Record/002563669), podiam descrever qualquer forma. Em 1979, Lee Malone chamou as teorias de desacreditadas. Pintores como George Bellows de fato usaram o sistema.
+
+[[bellows]]
 
 Diz-se também que Henri Cartier-Bresson trabalhava assim. A Wikipédia repete isso sem indicar uma fonte. Em uma citação publicada por uma revista, ele espera que a “Regra de Ouro” nunca seja gravada no vidro despolido (a tela de visualização) de uma câmera. Não foram encontradas palavras dele sobre a simetria dinâmica.
 

@@ -24,9 +24,13 @@ That depends on the season and on how far north or south you are. This table giv
 
 **High sun.** Shadows are short and lie under things. On a clear day the light is strong, and the difference between sun and shade is large. The brightness changes slowly: with the sun at 60 degrees, level ground gets only about twice as much light as at 30 degrees ([table for a clear sky](https://stjarnhimlen.se/comp/radfaq.html)).
 
-**Low sun.** Light comes from the side, so shadows stretch and texture shows. It has crossed more air on the way, which takes out much of the blue, and the colour turns warmer. With the sun at 10 degrees the light passes through [5.6 times as much air](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) as from straight above. The direct sun is also weaker, so light from the sky fills more of the shadows and [contrast falls](https://en.wikipedia.org/wiki/Golden_hour_(photography)). The time soon after sunrise and before sunset is called golden hour. André Kertész used such a low sun in [a village photo of 1924](https://clevelandart.org/art/2021.114).
+**Low sun.** Light comes from the side, so shadows stretch and texture shows. It has crossed more air on the way, which takes out much of the blue, and the colour turns warmer. With the sun at 10 degrees the light passes through [5.6 times as much air](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) as from straight above. The direct sun is also weaker, so light from the sky fills more of the shadows and [contrast falls](https://en.wikipedia.org/wiki/Golden_hour_(photography)).
 
 [[edge]]
+
+The time soon after sunrise and before sunset is called golden hour. André Kertész used such a low sun in [a village photo of 1924](https://clevelandart.org/art/2021.114).
+
+[[park]]
 
 Between houses or hills the sun leaves the ground first and the roofs last.
 

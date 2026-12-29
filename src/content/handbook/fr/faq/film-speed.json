@@ -1,0 +1,21 @@
+{
+	"_source": "cb5ff5595bde",
+	"items": [
+		{
+			"q": "Peut-on utiliser une pellicule 400 ISO en plein soleil ?",
+			"a": "Oui, si votre appareil a un temps assez court ou une ouverture assez petite. Pour du soleil avec des ombres nettes, la [fiche de Kodak pour la Portra 400](https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf) indique 1/500 de seconde à f/11. Si le temps le plus court de votre appareil est 1/250, l’ouverture pour la même lumière est f/16."
+		},
+		{
+			"q": "Quelle est la différence entre une pellicule 200 ISO et une 400 ISO ?",
+			"a": "Une pellicule de 400 ISO a besoin de deux fois moins de lumière, soit un cran. Avec la même ouverture, le temps peut être deux fois plus court, par exemple 1/500 de seconde là où 200 ISO demandent 1/250. Un nombre plus élevé va en général avec un grain plus fort. Les valeurs de Kodak montrent une exception : pour un tirage de 4 × 6 pouces, la Gold 200 a une valeur de 44 et la Portra 400 une valeur de 37, et un nombre plus bas veut dire un grain moins visible."
+		},
+		{
+			"q": "Que se passe-t-il si je règle le mauvais ISO sur un appareil argentique ?",
+			"a": "Le posemètre mesure alors pour une autre pellicule, et chaque vue reçoit donc trop ou trop peu de lumière. Si le nombre était trop élevé, un laboratoire peut parfois développer toute la pellicule plus longtemps (développement poussé) : dites-lui ce qui était réglé. Pour des pellicules HP5 Plus exposées par erreur entre 50 et 200, Ilford donne des temps de développement et prévoit des négatifs utilisables, de moins bonne qualité que des négatifs normaux."
+		},
+		{
+			"q": "Peut-on changer les ISO au milieu d’une pellicule ?",
+			"a": "Vous pouvez tourner la molette, mais la pellicule est développée en une seule fois, et un changement au développement s’applique donc à toutes les vues. C’est pourquoi Ilford conseille de garder le même réglage de la première à la dernière vue. La molette indique seulement au posemètre quelle pellicule est chargée, et la sensibilité de la pellicule elle-même reste la même. Un appareil numérique permet de changer la [sensibilité ISO](handbook:iso) à chaque photo."
+		}
+	]
+}

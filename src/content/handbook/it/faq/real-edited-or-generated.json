@@ -1,0 +1,25 @@
+{
+	"_source": "d288d2dfd981",
+	"items": [
+		{
+			"q": "Come si capisce se un’immagine è fatta con l’IA?",
+			"a": "Spesso guardando soltanto non si capisce, nemmeno con attenzione. In una [prova con più di 50.000 persone](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes) le immagini generate sono state riconosciute nel 72 per cento dei casi dopo un secondo e nell’80 per cento dopo dieci. I ricercatori indicano segni come una pelle che sembra di cera o ombre che non tornano. Un secondo modo è cercare chi ha pubblicato l’immagine per primo."
+		},
+		{
+			"q": "Un programma può riconoscere le immagini generate dall’IA?",
+			"a": "Ai programmi spesso sfuggono, dice un [resoconto della Northwestern University](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes), soprattutto quando un’immagine è stata poi ritagliata o compressa. Alcune fotocamere e alcuni programmi aggiungono al file una cronologia firmata, che può dire se è intervenuta l’IA. Questa cronologia si può togliere, e un file che non ce l’ha non è la prova di un falso."
+		},
+		{
+			"q": "Una foto modificata è un falso?",
+			"a": "Se una foto modificata vale come un falso dipende da che cosa è stato cambiato e da che cosa promette l’immagine. L’agenzia di stampa Associated Press accetta il ritaglio e piccoli cambiamenti di tono, e rifiuta i cambiamenti che alterano la scena in modo sostanziale. Un’immagine che mostra apertamente di essere stata composta non pretende di testimoniare che cosa c’era. Una didascalia può dire che cosa c’era e che cosa hai cambiato."
+		},
+		{
+			"q": "Posso partecipare a un concorso di fotogiornalismo con una foto del telefono?",
+			"a": "World Press Photo accetta le foto del telefono se sono state scattate in modalità standard. La [pagina del concorso](https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation), letta nel dicembre 2026, esclude HDR, modalità ritratto e panorama sul telefono, e gli effetti di luce aggiunti dal telefono. Le parti generate sono vietate, e anche l’ingrandimento con l’IA. Altri concorsi hanno regole proprie."
+		},
+		{
+			"q": "Devo segnalare che un’immagine che pubblico online è fatta con l’IA?",
+			"a": "Nell’UE dipende da chi sei e da che cosa mostra l’immagine. Dal 2 agosto 2026 una persona o un’organizzazione che crea un deepfake con l’IA deve dichiararlo, e la legge lascia fuori l’attività personale non professionale. Dove questa finisca non è stato esaminato, e le regole di altri paesi e dei singoli siti non sono state lette. Questa non è una consulenza legale."
+		}
+	]
+}

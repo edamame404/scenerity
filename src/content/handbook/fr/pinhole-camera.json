@@ -1,5 +1,5 @@
 {
-	"_source": "bacd56841a21",
+	"_source": "77d961a393d3",
 	"title": "Fabriquer un sténopé",
 	"summary": "Une boîte sombre, un trou minuscule et une feuille de papier photo forment un appareil sans objectif. La taille du trou et le temps de pose sont les deux choses que vous choisissez.",
 	"figures.leaves.items.0.label": "Version publiée",
@@ -15,5 +15,7 @@
 	"figures.holes.steps.2.label": "Trou trois fois plus large",
 	"figures.holes.steps.2.alt": "La même scène, très floue partout. La voiture est une forme sombre, et les maisons se sont fondues dans la colline.",
 	"figures.holes.edit": "toute la photo a été rendue floue, un peu, puis environ trois fois plus.",
-	"figures.holes.caption": "Une imitation. Le mur devant et les collines derrière s’adoucissent autant l’un que les autres. Aucune photo de ce site n’est notée comme prise au sténopé."
+	"figures.holes.caption": "Une imitation. Le mur devant et les collines derrière s’adoucissent autant l’un que les autres. Une photo prise au sténopé est montrée plus bas.",
+	"figures.onions.alt": "Une photo ancienne aux tons bruns. De larges feuilles poussent au premier plan, et derrière elles s’étend un champ de hauts oignons aux fleurs en boule. Plus loin se trouvent des bâtiments de ferme bas, aux toits pentus, et des arbres sombres sous un ciel brumeux. Aucun contour n’est net.",
+	"figures.onions.caption": "Une photo de George Davison, prise au sténopé en 1890. Les feuilles de devant et les bâtiments de ferme du fond sont à peu près aussi flous les uns que les autres. C’est une copie imprimée (une héliogravure) : une partie du flou peut donc venir de l’impression."
 }

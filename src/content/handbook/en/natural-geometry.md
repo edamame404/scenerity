@@ -14,9 +14,11 @@ In mathematics this can go on without end. In nature it stops after a few steps:
 
 **Leaves around a centre.** In some plants each new part grows about 137.5 degrees further round than the one before. This is called the golden angle, and the seeds of a sunflower are the usual example. It is related to the [golden ratio](handbook:golden-ratio).
 
-[[agave]]
+[[sunflower]]
 
-**Cracks and cells.** In material that can stretch, three cracks often meet at 120 degrees. In stiff material new cracks tend to meet old ones at a right angle. Drying mud can show either pattern. The cells of a honeycomb have six sides. They are not shown in the photos here.
+**Cracks and cells.** In material that can stretch, three cracks often meet at 120 degrees. In stiff material new cracks tend to meet old ones at a right angle. Drying mud can show either pattern. The cells of a honeycomb have six sides. A honeycomb is not shown here.
+
+[[mud]]
 
 ## What changes in the photo
 
@@ -24,9 +26,11 @@ In mathematics this can go on without end. In nature it stops after a few steps:
 
 **What is behind.** Fine lines show against a plain background of a different brightness. Against other fine detail they mix with it.
 
+[[shoots]]
+
 **Where you stand.** From straight above, leaves around a centre look like a star or a wheel. From the side they look like a fan.
 
-[[shoots]]
+[[agave]]
 
 ## What it costs
 

@@ -20,7 +20,7 @@ Wie groß etwas aufgenommen wird, lässt sich als Zahl angeben (Abbildungsmaßst
 
 - **Ein Makroobjektiv** ist dafür gebaut, sehr nah scharf zu stellen. Eines mit 105 mm erreicht Lebensgröße 29 Zentimeter vom Sensor entfernt.
 - **Ein Ring zwischen Kamera und Objektiv** (Zwischenring) enthält kein Glas. Mit ihm kann das Objektiv näher scharf stellen. Ein 25-mm-Ring erhöht den Abbildungsmaßstab eines 50-mm-Objektivs um etwa 0,5, und auf ferne Dinge lässt sich nicht mehr scharf stellen.
-- **Ein Handy** wechselt unter Umständen von selbst zu einer anderen Kamera. Manche iPhones verwenden die Ultraweitwinkel-Kamera schon ab 2 Zentimetern Entfernung, und eine Taste auf dem Bildschirm schaltet das ab.
+- **Ein Handy** wechselt unter Umständen von selbst zu einer anderen Kamera. Manche iPhones verwenden die Ultra-Weitwinkelkamera schon ab 2 Zentimetern Entfernung, und eine Taste auf dem Bildschirm schaltet das ab.
 - **Zuschneiden** braucht keine Ausrüstung. Es vergrößert, was schon da ist.
 
 [[dragonfly]]

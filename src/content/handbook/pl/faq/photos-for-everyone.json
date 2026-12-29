@@ -1,0 +1,25 @@
+{
+	"_source": "8338ae5075f2",
+	"items": [
+		{
+			"q": "Jak długi powinien być tekst alternatywny?",
+			"a": "W3C, grupa, która stoi za wieloma standardami internetowymi, mówi o [krótkim zwrocie lub zdaniu](https://www.w3.org/WAI/tutorials/images/informative/). Taki opis mówi, co obraz znaczy na tej stronie, więc gdzie indziej to samo zdjęcie może potrzebować innych słów. W badaniu z udziałem 28 osób niewidomych lub słabowidzących jedni życzyli sobie więcej szczegółów, inni mniej. Tekstu, który stoi obok zdjęcia, nie trzeba powtarzać."
+		},
+		{
+			"q": "Jakie kolory mylą daltoniści?",
+			"a": "Najczęściej czerwień i zieleń, podaje [MedlinePlus](https://medlineplus.gov/genetics/condition/color-vision-deficiency/), serwis o zdrowiu amerykańskiej National Library of Medicine. W rzadszej postaci trudno odróżnić niebieski od zielonego, a ciemnoniebieski wygląda prawie jak czarny. Całkowity brak widzenia kolorów jest rzadki. Najtrudniejszy przypadek na zdjęciu to dwa kolory równie jasne, bo nie zostaje wtedy żadna inna różnica."
+		},
+		{
+			"q": "Jak ustawić czarno-biały ekran w iPhonie?",
+			"a": "Otwórz Ustawienia, potem Dostępność, potem Ekran i wielkość tekstu i włącz Filtry barwne z opcją skali szarości. Same zdjęcia pozostają bez zmian, zmienia się tylko ekran. Tak szybko sprawdzisz, czy bez koloru główny motyw zdjęcia nie ginie. Kroki opisuje Apple na [swojej stronie](https://support.apple.com/guide/iphone/customize-the-display-iph3e2e1fb0/ios)."
+		},
+		{
+			"q": "Czy kolorowe zdjęcia pomagają osobom z daltonizmem?",
+			"a": "W [teście z 2014 roku](https://ideas.repec.org/a/plo/pone00/0098757.html) kolor im pomagał. Ludzie oglądali 36 scen, każdą przez sekundę, i później mieli je rozpoznać, a sceny w kolorze rozpoznawano trafniej niż czarno-białe. Osoby z zaburzeniem widzenia barw zyskiwały na kolorze mniej więcej tyle samo co pozostali. Przeczytano tylko streszczenie, a nie podano w nim, ile osób wzięło udział."
+		},
+		{
+			"q": "Czy każdy obrazek na stronie musi mieć opis?",
+			"a": "Nie, obraz, który jest czystą ozdobą, może się obyć bez opisu. W3C proponuje dać mu pusty opis, żeby pominął go program, który czyta stronę na głos. Zdjęcie, które coś mówi, potrzebuje zdania z opisem. To samo zdjęcie może być na jednej stronie ozdobą, a na innej informacją, więc zapytaj, po co jest w tym miejscu."
+		}
+	]
+}

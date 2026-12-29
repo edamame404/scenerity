@@ -35,6 +35,8 @@ Eine Kurve, die sich um einen Punkt windet, hat einen eigenen Artikel: [Spiralen
 
 1753 ordnete [der Maler William Hogarth](https://www.gutenberg.org/files/51459/51459-h/51459-h.htm) Linien danach, wie abwechslungsreich sie sind. Gerade Linien fand er am wenigsten schmückend, und eine Wellenlinie aus zwei entgegengesetzten Bögen nannte er die Linie der Schönheit (Line of Beauty). Er zeichnete sieben davon und wählte die vierte. Die flacheren nannte er dürftig, die stärker gewölbten plump.
 
+[[seven-lines]]
+
 [2022 bewerteten 70 Menschen](https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/) dieselben sieben Linien. Die vierte schnitt am besten ab, dicht gefolgt von der fünften. Als die Teilnehmenden sich für eine entscheiden mussten, wählten sie etwas öfter die fünfte. Auch in zwei Studien von 2023 [mit 60](https://pmc.ncbi.nlm.nih.gov/articles/PMC10159058/) und [98 Menschen](https://pmc.ncbi.nlm.nih.gov/articles/PMC10011402/) gefielen S-förmige Linien mit mittlerer Biegung am besten.
 
 ## Was Studien ergeben haben

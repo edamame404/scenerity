@@ -1,5 +1,5 @@
 {
-	"_source": "a391fa6c8388",
+	"_source": "1086ffb548a6",
 	"title": "Kąty",
 	"summary": "Jak nazywa się i mierzy nachylenie linii oraz róg między dwiema liniami i jakie kąty ma sam kadr.",
 	"figures.clock.caption": "Na zdjęciu wskazówki są rozchylone o około 56 stopni, to kąt ostry. Po drugiej stronie te same wskazówki tworzą 304 stopnie, czyli kąt wklęsły.",
@@ -21,5 +21,9 @@
 	"figures.frames.steps.2.alt": "Prawa część zdjęcia jako kwadrat, z jednym kółkiem. Dwie przekątne przecinają się pod kątem prostym.",
 	"figures.frames.steps.2.note": "Przekątne wznoszą się pod kątem 45 stopni i przecinają pod kątem 90. Zostało tylko prawe kółko.",
 	"figures.frames.edit": "przycięcie do 16:9 i do kwadratu.",
-	"figures.frames.caption": "Jedno zdjęcie w trzech formatach, z liniami od rogu do rogu. Nachylenie drążka jest wszędzie takie samo, zmienia się kadr wokół niego."
+	"figures.frames.caption": "Jedno zdjęcie w trzech formatach, z liniami od rogu do rogu. Nachylenie drążka jest wszędzie takie samo, zmienia się kadr wokół niego.",
+	"figures.squares.alt": "Dwa kwadraty mniej więcej tej samej wielkości, narysowane cienką czarną linią. Lewy stoi na boku, prawy na rogu.",
+	"figures.squares.caption": "Dwa kwadraty z książki fizyka Ernsta Macha. Każdy ma cztery kąty proste, a boki obu są mniej więcej tej samej długości. Prawy jest obrócony o około 45 stopni.",
+	"figures.mondrian.alt": "Prawie kwadratowy obraz abstrakcyjny. Czarne pasy, poziome i pionowe, dzielą go na duże jasne pole i mniejsze pola wzdłuż krawędzi: czerwone, żółte, niebieskie i jasnoszare.",
+	"figures.mondrian.caption": "Obraz Pieta Mondriana z 1927 roku. Wszystkie czarne pasy biegną na nim równolegle do krawędzi. Streszczenie badania nie podaje, które osiem obrazów pokazywano, więc tego mogło wśród nich nie być."
 }

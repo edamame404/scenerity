@@ -28,7 +28,7 @@ Gli esempi qui sotto vengono dalle pagine dei produttori, lette il 28 dicembre 2
 
 - **Samsung:** se disattivi l’ottimizzatore scena (Scene Optimiser) nelle impostazioni della fotocamera, ottieni una foto senza l’aiuto dell’IA, dice la pagina sulla Luna.
 - **iPhone, ritratto:** l’effetto si può togliere in seguito nell’app Foto.
-- **iPhone, HDR:** sui modelli iPhone 11 e 12 e sull’iPhone SE di seconda generazione si può disattivare Smart HDR. Per i modelli successivi la pagina di Apple non indica nessun interruttore di questo tipo.
+- **iPhone, HDR:** sui modelli iPhone 11 e 12 e sull’iPhone SE di seconda generazione si può disattivare HDR smart. Per i modelli successivi la pagina di Apple non indica nessun interruttore di questo tipo.
 
 Nelle tue impostazioni cerca parole come HDR, scena, ritocco, bellezza o IA. Un interruttore può fermare un passaggio e lasciarne attivi altri.
 

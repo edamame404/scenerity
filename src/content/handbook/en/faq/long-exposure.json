@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "What shutter speed makes water look smooth?",
+			"a": "It depends on how fast the water moves, so one time does not fit every place. A photographer quoted by Nikon suggests a quarter to half a second for a lake that only shimmers, and 15 to 30 seconds for slow, calm waves. That is one person's practice. No study was found on whether people like smooth water more than frozen water."
+		},
+		{
+			"q": "Why is my long exposure photo completely white?",
+			"a": "Too much light came in: a change from 1/125 of a second to 8 seconds lets in about 1000 times as much. A smaller opening and a low ISO take away part of it, and a [dark filter (ND)](handbook:filters) can take the rest. A filter marked ND1000 holds back about that much, which is ten stops, and each stop halves the light."
+		},
+		{
+			"q": "Can I take a long exposure without a tripod?",
+			"a": "Yes, if the camera rests on something firm, such as a wall or a table. A remote or the timer keeps your finger from moving it. In your hands it moves during those seconds, and even still things blur. For Night mode on an iPhone, Apple suggests a tripod or a solid, secure surface."
+		},
+		{
+			"q": "Why can't I take another photo right after a long exposure?",
+			"a": "The camera may still be removing noise from the last photo, and that can take as long as the exposure itself. The setting is called long exposure noise reduction. The Canon EOS R6 Mark II can't shoot until it has finished. You can turn it off in the menu, and then bright dots may stay in the photo."
+		},
+		{
+			"q": "What is the difference between bulb and time mode?",
+			"a": "In bulb (B) the shutter stays open for as long as you hold the button. In time (T) on some cameras one press opens it and a second press closes it, and on others T lets you choose a long time with the dial. Both are for exposures beyond about 30 seconds, where the ordinary settings of many cameras end."
+		}
+	]
+}

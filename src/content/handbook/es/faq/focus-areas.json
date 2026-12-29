@@ -1,0 +1,21 @@
+{
+	"_source": "54b2dc893b85",
+	"items": [
+		{
+			"q": "¿Por qué sale nítido el fondo y borrosa la persona?",
+			"a": "Probablemente la cámara ha enfocado el fondo. Cuando en el encuadre hay cosas cercanas y lejanas, el enfoque puede caer en unas o en otras, y en un área de enfoque amplia la cámara elige entre todo lo que ve ahí. Según Fujifilm, su área amplia busca cosas con mucho contraste, y eso puede ser el fondo. Un punto pequeño sobre la persona deja fuera lo demás. En un teléfono puedes tocar a la persona en la pantalla."
+		},
+		{
+			"q": "¿Cómo elijo dónde enfoca el móvil?",
+			"a": "Toca el sitio en la pantalla, y el área de enfoque se mueve hasta ahí. En un iPhone puedes mantener pulsado el punto hasta que aparezca Bloqueo de AE/AF, y entonces el enfoque y la luminosidad se quedan como están para las fotos siguientes. Otro toque en la pantalla los desbloquea."
+		},
+		{
+			"q": "¿Para qué sirve el enfoque automático al ojo?",
+			"a": "Busca un ojo en el encuadre y enfoca ahí, así que no tienes que mover el punto de enfoque. Lo que una cámara puede encontrar depende del modelo: una más antigua quizá solo reconozca caras y ojos, y otras encuentran también animales o vehículos. Puede fallar con motivos muy pequeños, demasiado claros u oscuros, o tapados en parte, como señala Canon."
+		},
+		{
+			"q": "¿Por qué la cámara enfoca a otra persona del grupo?",
+			"a": "Si hay varias personas en el encuadre, la cámara puede elegir a una que no era la que tú querías. A menudo puedes tocar la cara correcta en la pantalla o cambiar a otra. También puedes poner tú un punto de enfoque pequeño sobre esa cara, y eso lleva más tiempo."
+		}
+	]
+}

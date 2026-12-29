@@ -22,6 +22,8 @@ El vidrio transparente se ve sobre todo por sus bordes. El aspecto que tienen de
 
 **Fondo oscuro.** Pon una cartulina blanca iluminada a cada lado, un poco por detrás del vidrio. Los bordes se vuelven claros (línea blanca), y es más fácil ver que el vidrio es redondo.
 
+[[glassware]]
+
 En los dos casos, evita que la lámpara dé directamente en el vidrio.
 
 [[bottles]]

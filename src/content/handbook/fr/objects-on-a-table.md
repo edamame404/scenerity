@@ -22,6 +22,8 @@ On voit le verre transparent surtout par ses bords. Leur aspect dépend de ce qu
 
 **Fond sombre.** Placez de chaque côté un carton blanc éclairé, un peu en arrière du verre. Les bords deviennent clairs (ligne blanche), et l’on voit plus facilement que le verre est rond.
 
+[[glassware]]
+
 Dans les deux cas, évitez que la lampe éclaire directement le verre.
 
 [[bottles]]

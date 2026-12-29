@@ -1,5 +1,5 @@
 {
-	"_source": "5c3be0262d7a",
+	"_source": "39d6825fdbe1",
 	"title": "Rebatimento",
 	"summary": "Um quadrado é encaixado em uma das pontas do quadro, e o lado interno dele vira um lugar para o assunto ou para uma borda da cena. Em um quadro 3:2, esse lado cai em uma linha dos terços.",
 	"figures.squares.steps.0.label": "Quadrado direito",
@@ -37,5 +37,7 @@
 	"figures.boardwalk.edit": "foram cortadas faixas em cima e embaixo. O corte conserva 87% da foto publicada.",
 	"figures.boardwalk.caption": "A linha é o lado interno do quadrado na ponta direita. Um quadro mais baixo tem um quadrado menor, por isso a linha vai para a direita, em direção à borda das tábuas. A água e os juncos ocupam quase todo o quadrado.",
 	"figures.clock.alt": "Um relógio grande e fileiras de sinos pequenos em uma parede clara, acima de uma passagem escura. Há duas linhas horizontais desenhadas: a de cima logo acima da emenda da parede embaixo do relógio, a de baixo onde a parede clara termina.",
-	"figures.clock.caption": "Em uma foto vertical, os quadrados ficam em cima e embaixo. O de cima termina onde a parede clara termina. O de baixo começa logo acima da emenda da parede embaixo do relógio."
+	"figures.clock.caption": "Em uma foto vertical, os quadrados ficam em cima e embaixo. O de cima termina onde a parede clara termina. O de baixo começa logo acima da emenda da parede embaixo do relógio.",
+	"figures.giotto.alt": "Foto antiga em preto e branco de uma pintura mural. No meio, um homem barbudo com uma coroa está sentado em um trono alto, sob um teto apoiado em colunas. Quatro homens de vestes longas estão de pé à esquerda. À direita há uma fogueira grande, um frade com auréola e outro frade. Há duas linhas verticais desenhadas: uma ao longo da coluna esquerda do trono, a outra logo à esquerda da coluna direita, do lado de dentro.",
+	"figures.giotto.caption": "“São Francisco diante do Sultão”, provavelmente a pintura a que o site The Art History Project se refere. As linhas são os lados internos dos dois quadrados: uma corre ao longo da coluna esquerda do trono, a outra fica bem ao lado da coluna direita. Aqui conta só a cena, sem a moldura pintada em volta dela; com a moldura, as linhas ficariam em outros lugares."
 }

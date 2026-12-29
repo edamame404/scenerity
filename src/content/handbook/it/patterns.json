@@ -1,5 +1,5 @@
 {
-	"_source": "da7c3085cff4",
+	"_source": "e525451d5ecd",
 	"title": "Motivi, ritmo e trama",
 	"summary": "Forme che si ripetono possono riempire l’inquadratura in modo uniforme. Un solo elemento diverso interrompe la fila e attira l’attenzione su di sé.",
 	"figures.dome.caption": "Incavi quadrati disposti ad anelli, un anello sopra l’altro. A metà della foto un incavo dell’anello intero più basso è largo quasi il doppio di uno dell’anello intero più alto. Le file inoltre si incurvano, e tutte proseguono oltre i bordi.",
@@ -24,5 +24,12 @@
 	"figures.ivy.caption": "Lo stesso muro con e senza un’interruzione del motivo.",
 	"figures.bottle.caption": "File di bottiglie quasi della stessa forma. Anche quella sul bancone ha questa forma, ma sta separata dalle file, sembra più grande e ha i bordi più nitidi delle bottiglie a sinistra.",
 	"figures.stump.caption": "Diverse trame una accanto all’altra. Il muschio è morbido e fine, il legno tagliato ha linee curve e crepe, e l’esterno del ceppo è ruvido. L’erba dietro è sfocata, quindi la sua trama è più debole.",
-	"figures.mesh.caption": "Una zanzariera è il tipo di cosa fine e regolare che può far comparire strisce inesistenti. In questa foto, guardata a grandezza piena, non se ne sono viste. Se qui noti delle bande larghe, possono dipendere dal modo in cui il tuo schermo rimpicciolisce l’immagine."
+	"figures.mesh.caption": "Una zanzariera è il tipo di cosa fine e regolare che può far comparire strisce inesistenti. In questa foto, guardata a grandezza piena, non se ne sono viste. Se qui noti delle bande larghe, possono dipendere dal modo in cui il tuo schermo rimpicciolisce l’immagine.",
+	"figures.arranged.alt": "Una vecchia foto brunastra di oggetti di vetro su tre mensole, davanti a uno sfondo scuro. Sulla mensola in alto ci sono cinque pezzi e su ognuna delle due sotto ce ne sono sette, tutti distanziati tra loro.",
+	"figures.arranged.caption": "Oggetti disposti con ordine, un esempio scelto per questo articolo. Ogni mensola ha un pezzo al centro, e i pezzi alla sua sinistra ne hanno di simili alla sua destra. Questa foto non faceva parte dello studio.",
+	"figures.dots.items.0.label": "Simmetria speculare",
+	"figures.dots.items.0.alt": "Un disco bianco con punti grigi e neri di varie dimensioni, undici per lato. I punti a destra sono l’immagine speculare di quelli a sinistra.",
+	"figures.dots.items.1.label": "Semplice ripetizione",
+	"figures.dots.items.1.alt": "Un disco bianco dello stesso tipo. A sinistra c’è una colonna sinuosa di undici punti grigi e neri, e a destra c’è di nuovo la stessa colonna, rivolta nello stesso verso.",
+	"figures.dots.caption": "Due dei motivi mostrati nella rassegna, ridisegnati per questo articolo. In uno la metà destra rispecchia la sinistra, nell’altro lo stesso gruppo di punti compare due volte, fianco a fianco. La rassegna li chiama riflessione (reflection) e traslazione (translation)."
 }

@@ -26,7 +26,9 @@ Subir a un sitio más alto no mueve esa línea por sí solo. Lo que hace es abri
 
 ## Reflejos
 
-El agua quieta repite lo que hay por encima de ella. Con el horizonte en el medio, la escena y su reflejo tienen el mismo sitio. Ninguna foto de este artículo muestra un reflejo completo.
+El agua quieta repite lo que hay por encima de ella. Con el horizonte en el medio, la escena y su reflejo tienen el mismo sitio.
+
+[[reflection]]
 
 ## Lo que cuesta
 
@@ -37,7 +39,7 @@ El agua quieta repite lo que hay por encima de ella. Con el horizonte en el medi
 
 ## Qué se sabe de ello
 
-El consejo de no poner el horizonte en el medio es antiguo. En 1797, John Thomas Smith propuso dar al cielo alrededor de un tercio o de dos tercios de un paisaje. En 1845, George Field dudó de que eso fuera una ley general.
+El consejo de no poner el horizonte en el medio es antiguo. En 1797, John Thomas Smith propuso dar al cielo alrededor de un tercio o de dos tercios de un paisaje. En 1845, en un libro sobre el color, George Field dudó de que eso fuera una ley general.
 
 [Un estudio de 2014](https://doi.org/10.1016/j.jenvp.2014.01.005) se preguntó si la posición del horizonte y la sección áurea influyen en qué fotos de paisaje gustan. Solo se pudo abrir una ficha con su título, así que aquí no se da su resultado.
 
@@ -46,6 +48,8 @@ El consejo de no poner el horizonte en el medio es antiguo. En 1797, John Thomas
 [En otro estudio, 52 personas](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full) valoraron escenas. La posición del horizonte no estuvo entre las características que ayudaban a predecir qué fotos les gustaban.
 
 [En Melbourne, 35 personas](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) compararon versiones de un cuadro de Monet en las que se había bajado el horizonte del mar. Las que lo tenían más bajo les gustaron más. Los autores lo explican así: en el original, el horizonte coincide con lo alto de un acantilado.
+
+[[monet]]
 
 ## Para probar
 

@@ -36,6 +36,8 @@ Avec des images de choses de tous les jours, l’effet était faible ou absent. 
 
 [Une équipe de Londres](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801/) a calculé le point d’équilibre de 455 photographies d’art à partir de leurs parties claires et sombres. Il se trouvait un peu plus près des lignes qui passent par le milieu (verticale, horizontale ou diagonales) que dans des photos prises au hasard. Les recadrages choisis par 51 personnes montraient la même chose. Pourtant, quand 38 personnes ont comparé des recadrages presque identiques, elles ont choisi celui dont le point d’équilibre était sur une de ces lignes dans 43 % des cas, moins souvent que par hasard. Dans un test où 36 personnes plaçaient un cadre autour de deux disques, rendre un disque plus petit ou plus pâle ne changeait presque pas la place du cadre.
 
+[[balance-point]]
+
 [Un article plus récent](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) a trouvé que les parties qui attirent l’œil étaient centrées plus près du milieu dans les recadrages que les gens choisissaient que dans ceux qu’ils évitaient ([Recadrage](handbook:cropping)).
 
 [Une étude a trouvé](https://doi.org/10.1111/j.2044-8295.1985.tb01955.x), d’après ce qu’en disent des articles plus récents, que les choses pèsent plus en haut et à droite, et que le rouge agit plus sur l’équilibre que le bleu. Son propre résumé dit que la hauteur ne changeait rien et que la position comptait plus que la couleur. [Une autre a aussi trouvé](https://doi.org/10.1007/bf02765191) plus de poids en haut, mais aucune différence entre la gauche et la droite. Ces deux études et celle de 2005 n’ont pas été lues en entier, seulement leurs résumés ou ce qu’en disent des articles plus récents.

@@ -62,6 +62,8 @@ Cień barwią też inne rzeczy. Wszystko, co stoi w pobliżu, może wysłać w n
 
 Pod drzewami plamki światła są często okrągłe, choć prześwity między liśćmi takie nie są. Każdy mały prześwit działa jak otwór w [aparacie otworkowym](handbook:pinhole-camera), a [każda plamka jest obrazem słońca](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). Na pochyłej powierzchni zmienia się w owal. Podczas częściowego zaćmienia plamki [przybierają kształt sierpów](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Prześwit na wysokości 5 metrów daje na poziomej ziemi, przy słońcu na 45 stopniach, plamkę około 7 na 9 centymetrów (nasze obliczenie dla maleńkiego prześwitu). Słońce przesuwa się o własną szerokość w około dwie minuty, a plamki razem z nim.
 
+[[eclipse]]
+
 Większe otwory, na przykład szyby w oknie, zachowują więcej z własnego kształtu, gdy ściana jest blisko.
 
 [[patterns]]
@@ -70,7 +72,9 @@ Większe otwory, na przykład szyby w oknie, zachowują więcej z własnego kszt
 
 **Na twarzy** cień może ukryć oczy, na przykład pod rondem kapelusza, albo przeciąć ją na pół. Gdy słońce przechodzi przez liście, od plamek światła jedne miejsca są bardzo jasne, a inne ciemne. [Jeden z nauczycieli unika takich plamek](https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/), bo trudno je usunąć w obróbce. Mogą też być powodem, dla którego powstaje zdjęcie. Krok w bok albo obrót głowy przesuwa granicę.
 
-**Twój własny cień** najłatwiej wchodzi w kadr, gdy masz niskie słońce za plecami, a obiektyw jest szeroki. Żeby go uniknąć, możesz odsunąć się w bok, przykucnąć, stanąć w innym cieniu albo sfotografować z większej odległości dłuższym obiektywem. Lee Friedlander robił odwrotnie: w latach 60. XX wieku [tworzył autoportrety](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) z wyraźnymi cieniami i odbiciami, które uchodziły za błędy amatorów.
+**Twój własny cień** najłatwiej wchodzi w kadr, gdy masz niskie słońce za plecami, a obiektyw jest szeroki. Żeby go uniknąć, możesz odsunąć się w bok, przykucnąć, stanąć w innym cieniu albo sfotografować z większej odległości dłuższym obiektywem. [Lee Friedlander](https://fundacionmapfre.org/en/art-and-culture/collections/lee-friedlander/new-york-city-04) robił odwrotnie: w latach 60. XX wieku [tworzył autoportrety](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) z wyraźnymi cieniami i odbiciami, które uchodziły za błędy amatorów.
+
+[[own]]
 
 ## Kilka lamp i noc
 

@@ -1,5 +1,5 @@
 {
-	"_source": "c0ae904b3891",
+	"_source": "fa6143cc6e21",
 	"title": "Formato del encuadre",
 	"summary": "Una foto puede ser ancha, alta o cuadrada. Cambiar el formato corta algo o pide otro encuadre, y mueve las líneas de composición.",
 	"figures.shapes.steps.0.label": "3:2, tal como se hizo",
@@ -21,6 +21,8 @@
 	"figures.shapes.steps.5.alt": "El mismo puerto con un encuadre largo 65:24 marcado a todo lo ancho. Las nubes de arriba y las lonas de los barcos más cercanos están sombreadas.",
 	"figures.shapes.steps.5.note": "Una panorámica conserva el 55 %. La cámara de película Hasselblad XPan usaba este formato.",
 	"figures.shapes.caption": "La parte sombreada es lo que dejaría fuera un recorte de ese formato. Cada encuadre también podría moverse, y entonces se quedaría otra cosa.",
+	"figures.silent-film.alt": "Una escena antigua de una película en blanco y negro, en una oficina. Un hombre está sentado en un taburete ante una mesa, de espaldas a nosotros. En el borde izquierdo, un hombre con sombrero le apunta con un revólver. Una línea va de la esquina inferior izquierda a la superior derecha.",
+	"figures.silent-film.caption": "Una escena de «Asalto y robo de un tren», una película muda de 1903. La imagen tiene casi exactamente el formato 4:3, y la línea discontinua muestra cómo sube su diagonal.",
 	"figures.turned.items.0.label": "Encuadre horizontal",
 	"figures.turned.items.0.note": "El ala lateral se ve hasta la torre de su extremo. La aguja más alta casi llega al borde superior.",
 	"figures.turned.items.1.label": "Encuadre vertical",

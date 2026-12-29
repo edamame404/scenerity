@@ -24,11 +24,13 @@ Fai sedere la persona con [un lato verso la finestra](https://www.fujifilm-x.com
 
 I nomi di questi schemi di luce sono in [direzione della luce](handbook:light-direction). Una finestra in cui entra il sole diretto dà ombre più nette di una in cui il sole non entra ([luce dura e luce morbida](handbook:hard-and-soft-light)).
 
+[[rembrandt]]
+
 ## Lavorare con la persona
 
 Prima chiedi il permesso, e spiega a che cosa serve la foto. Chiedilo di nuovo prima di pubblicarla. Le leggi in materia cambiano da un paese all’altro e qui non se ne parla.
 
-[Un fotografo ritrattista](https://www.nyip.edu/photo-articles/archive/five-tips-for-making-photo-subjects-comfortable) che scrive per una scuola di fotografia consiglia di fare due chiacchiere prima di cominciare, di dire dove mettersi e che cosa fare con le mani, e di mostrare qualche foto.
+[Una fotografa ritrattista](https://www.nyip.edu/photo-articles/archive/five-tips-for-making-photo-subjects-comfortable) che scrive per una scuola di fotografia consiglia di fare due chiacchiere prima di cominciare, di dire dove mettersi e che cosa fare con le mani, e di mostrare qualche foto.
 
 Con un [diaframma molto aperto](handbook:depth-of-field) un occhio può essere nitido e l’altro sfocato. Molte fotocamere sanno [trovare un occhio](handbook:focus-areas) e metterlo a fuoco. Dei bordi dell’inquadratura si occupa [lo spazio sopra la testa e i tagli](handbook:headroom-and-cuts).
 

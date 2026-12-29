@@ -1,5 +1,5 @@
 {
-	"_source": "ecf871e79ee8",
+	"_source": "30247d39cdc2",
 	"title": "Lumière dure et lumière douce",
 	"summary": "Une source de lumière petite ou éloignée donne des ombres aux bords nets. Une grande source, comme un ciel nuageux, donne des ombres douces ou presque aucune.",
 	"figures.soft.items.0.label": "Lumière dure",
@@ -21,5 +21,7 @@
 	"figures.parasol.caption": "Le soleil éclaire la toile par-dessus et, vue d’en dessous, elle est lumineuse sur presque toute sa surface. Dans le jardin, derrière, le même soleil laisse une ombre dense et sombre à côté d’une herbe claire.",
 	"figures.curtains.caption": "Les rideaux fins sont lumineux sur toute la largeur de la fenêtre. Deux petites traînées claires aux bords nets, l’une sur l’assise et l’autre au sol, sont de la lumière passée à côté du tissu, sans doute par une fente.",
 	"figures.chairs.caption": "Le sol au soleil près des chaises est presque blanc, et le haut de l’embrasure de la porte, derrière les feuilles, est presque noir. En bas, une limite nette sépare le soleil de l’ombre.",
-	"figures.subject.caption": "La tache de lumière a des côtés droits, et la plante n’est présente que par son ombre. Le tissage de la natte se voit dans la lumière et disparaît presque dans le sombre."
+	"figures.subject.caption": "La tache de lumière a des côtés droits, et la plante n’est présente que par son ombre. Le tissage de la natte se voit dans la lumière et disparaît presque dans le sombre.",
+	"figures.people.alt": "Deux personnes en rouge sur un sol gris et nu, en bas à gauche du cadre, vues d’en haut, presque à la verticale. L’une tient un appareil photo devant ses yeux, l’autre porte une casquette blanche et un sac à dos. Leurs deux ombres foncées s’étirent loin vers le haut de l’image, et le sol alentour est vide.",
+	"figures.people.caption": "Cette photo ne faisait pas partie de l’étude. Deux personnes sont vues de très haut, et leurs propres ombres prennent bien plus de place dans l’image que les personnes elles-mêmes. Les bords sont nets au niveau des jambes et un peu plus doux au niveau des têtes, qui sont plus loin du sol."
 }

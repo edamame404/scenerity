@@ -10,6 +10,8 @@ Irgendwo hört das Bild auf, und für jedes Ding nahe am Bildrand gibt es drei M
 
 **Ein klarer Schnitt.** Das Ding geht außerhalb des Fotos weiter. Es wirkt größer als das Bild, und ein Teil bleibt der Vorstellung überlassen.
 
+[[moulin-rouge]]
+
 **Eine Berührung.** Zwei Linien treffen sich in einem Punkt oder laufen zusammen. Es wird schwerer zu erkennen, ob das Ding dort endet oder weitergeht. Manche Ratgeber schlagen vor, das zu vermeiden und die Kamera ein wenig nach oben, nach unten oder zur Seite zu bewegen.
 
 [[gull]]

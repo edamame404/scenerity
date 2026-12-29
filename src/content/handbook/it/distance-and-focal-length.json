@@ -1,5 +1,5 @@
 {
-	"_source": "ecc73018296e",
+	"_source": "cdc80e86951a",
 	"title": "Distanza e lunghezza focale",
 	"summary": "Lo zoom cambia quanta parte della scena sta nell’inquadratura. Camminare cambia quanto sembrano grandi, una rispetto all’altra, le cose vicine e quelle lontane.",
 	"figures.views.steps.0.label": "18 mm, come scattata",
@@ -18,5 +18,7 @@
 	"figures.rooftops.items.0.label": "Focale più corta, come scattata",
 	"figures.rooftops.items.1.label": "Focale più lunga, come scattata",
 	"figures.rooftops.caption": "Due foto dallo stesso punto. Il riquadro mostra all’incirca che cosa prende la seconda. Il tetto segnato dell’abbaino vicino è largo un po’ meno del doppio del bordo segnato della torretta dietro, in tutte e due le foto. Inoltre la fotocamera punta in una direzione leggermente diversa, e le nuvole si sono spostate.",
-	"figures.harbour.caption": "Qui il campo inquadrato è stretto come nell’ultimo passaggio del cigno, più sopra. Le barche, la fila di edifici e la montagna innevata sembrano ammassate una dietro l’altra. L’inquadratura contiene una fetta stretta della veduta, e resta fuori l’ampio spazio intorno, che farebbe capire le distanze."
+	"figures.harbour.caption": "Qui il campo inquadrato è stretto come nell’ultimo passaggio del cigno, più sopra. Le barche, la fila di edifici e la montagna innevata sembrano ammassate una dietro l’altra. L’inquadratura contiene una fetta stretta della veduta, e resta fuori l’ampio spazio intorno, che farebbe capire le distanze.",
+	"figures.faces.alt": "Due file di tre volti visti di fronte, una donna sopra e un uomo sotto, in colonne con i titoli 50, 85 e 105 mm. Nella colonna dei 50 mm i volti sono i più stretti, e delle orecchie si vede solo un bordo sottile.",
+	"figures.faces.caption": "Ogni volto è ottenuto al computer fondendo i ritratti di quello studio, sopra quelli delle donne e sotto quelli degli uomini. A 50 mm la fotocamera era nel punto più vicino, a 105 mm nel più lontano. Da sinistra a destra il volto sembra più largo, e le orecchie si vedono di più."
 }

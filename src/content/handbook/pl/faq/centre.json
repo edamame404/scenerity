@@ -1,0 +1,21 @@
+{
+	"_source": "fc65d9dbe49f",
+	"items": [
+		{
+			"q": "Czy mogę umieścić główny motyw na środku zdjęcia?",
+			"a": "Tak, a w testach z obrazkami jednego przedmiotu ludzie najczęściej wybierali środek. Często spotyka się też radę, żeby główny motyw umieszczać poza środkiem, chyba że zdjęcie ma być symetryczne. Motyw umieszczony pośrodku nie może mieć więcej miejsca z jednej strony niż z drugiej."
+		},
+		{
+			"q": "Trójpodział czy środek: co ludziom bardziej się podoba?",
+			"a": "W testach z obrazkami jednej rzeczy ludziom bardziej podobał się środek. W 2023 roku 117 osób porównywało zdjęcia z rzeczą pośrodku i na [liniach trójpodziału](handbook:rule-of-thirds), a w 64% odpowiedzi za najprzyjemniejszy uznano środek. Każde zdjęcie pokazywało jedną rzecz na gładkim lub fakturowanym tle, więc test nic nie mówi o scenach, w których dużo się dzieje."
+		},
+		{
+			"q": "Czy zdjęcie z motywem na środku to to samo co zdjęcie symetryczne?",
+			"a": "Nie, te dwa określenia opisują różne rzeczy. Kompozycja centralna oznacza, że motyw jest w środku kadru. [Symetria](handbook:symmetry) oznacza, że obie połowy zdjęcia są do siebie podobne. Zdjęcie ma jedno i drugie, gdy motyw pośrodku wygląda też podobnie z lewej i z prawej strony."
+		},
+		{
+			"q": "Jak sprawdzić, czy motyw jest dokładnie na środku?",
+			"a": "Wybierz jedną wysokość na zdjęciu i porównaj miejsce na lewo od motywu z miejscem na prawo od niego. Gdy oba są równe, motyw stoi na pionowej linii środkowej. Miejsce nad nim i pod nim pokazuje w ten sam sposób, czy leży na poziomej linii środkowej. Drzwi albo twarz widziane na wprost mają własny środek, więc jest co porównać ze środkiem kadru."
+		}
+	]
+}

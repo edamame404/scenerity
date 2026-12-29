@@ -12,6 +12,8 @@ Un ejercicio de Project Zero, un centro de investigación sobre educación de Ha
 - Apunta diez palabras o frases sobre lo que ves.
 - Vuelve a mirar e intenta añadir otras diez.
 
+[[ten-things]]
+
 La segunda lista está pensada para llevarte más allá de lo evidente. Si diez son demasiadas, la ficha propone de tres a cinco. [Leer una foto](handbook:reading-a-photo) sigue a partir de ahí y pregunta qué puede significar la imagen.
 
 ## Ejercicios sin cámara
@@ -44,6 +46,8 @@ La segunda lista está pensada para llevarte más allá de lo evidente. Si diez 
 **Hacer fotos.** [En un estudio de 2017](https://faculty.wharton.upenn.edu/wp-content/uploads/2017/02/Barasch-Diehl-Silverman-Zauberman-Photographic-Memory-Psych-Science.pdf), 294 personas recorrieron la exposición de un museo con una audioguía. Quienes fotografiaron lo que quisieron acertaron después el 67 % de las preguntas sobre los objetos; los demás, el 60 %. En lo que habían oído no hubo una diferencia clara. En tres pruebas por internet, quienes hicieron fotos recordaron más de lo que vieron y menos de lo que oyeron. Quienes solo imaginaron que hacían fotos también recordaron más de lo que vieron.
 
 **Cuando te dicen qué fotografiar.** [Un estudio anterior en un museo](https://digitalcommons.fairfield.edu/psychology-facultypubs/26/) encontró lo contrario. Los participantes recordaron menos de los objetos que les habían mandado fotografiar enteros. Cuando acercaron el zoom a una parte, esa pérdida no apareció. Solo se leyó el resumen.
+
+[[whole-and-part]]
 
 **La práctica.** [En un ensayo con 36 estudiantes de medicina](https://pubmed.ncbi.nlm.nih.gov/28781219/), la mitad recibió seis clases en las que miraban arte en un museo. Después, sus descripciones escritas de obras de arte y de imágenes médicas obtuvieron puntuaciones más altas, mientras que las de la otra mitad bajaron.
 

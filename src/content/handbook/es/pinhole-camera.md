@@ -50,6 +50,8 @@ Si el negativo en papel sale demasiado claro, dale más tiempo. Si sale demasiad
 - En una lata redonda el papel queda curvado, así que las líneas rectas salen curvas.
 - El papel hay que [revelarlo con productos químicos](handbook:developing-film). Muestra invertidos lo claro y lo oscuro, y un ordenador puede volver a cambiarlos después de escanearlo.
 
+[[onions]]
+
 **El sol.** No mires al sol por el agujero ni a través de ninguna cámara. La NASA advierte de que verlo a través de un objetivo sin filtro solar daña el ojo al instante. En [meses en una sola imagen](handbook:months-in-one-picture) se describe una lata que registra el recorrido del sol.
 
 ## Qué se sabe de ello

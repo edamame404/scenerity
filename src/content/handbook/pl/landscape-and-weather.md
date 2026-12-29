@@ -49,6 +49,8 @@ Na żadnym ze zdjęć w tym artykule nie ma padającego deszczu, tęczy ani ziem
 
 [W jednym badaniu](https://pmc.ncbi.nlm.nih.gov/articles/PMC10381034/) 124 osoby, przeważnie młode i z Tyrolu, oceniały 29 szerokich zdjęć z Alp, każde z chmurami i z usuniętymi chmurami. W 15 parach nie było wyraźnej różnicy. Przeciętnie usunięcie kilku chmur z dużego nieba obniżało ocenę. Usunięcie wielu chmur z małego nieba ją podnosiło. Wszystkie zdjęcia zrobiono w słoneczne dni, a po obróbce niebo na niektórych nie wyglądało naturalnie.
 
+[[clouds]]
+
 [W innym badaniu](https://news.exeter.ac.uk/?p=771), opisanym też w artykule o [porze dnia](handbook:time-of-day), ponad 2500 osób oglądało sceny stworzone na komputerze. Tęcze i burze zmieniały to, jak piękna wydawała się scena. Przeczytano tu tylko komunikat uniwersytetu, a nie podano w nim, w którą stronę.
 
 Nie znaleziono badania, które porównywałoby zdjęcia jednego miejsca z mgłą i bez niej.

@@ -44,7 +44,13 @@ In [due prove successive](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/), co
 
 Quando erano le [persone stesse a collocare le figure](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), quelle che guardavano di lato venivano messe in modo che guardassero dentro l’immagine. Quelle che guardavano dritto verso l’osservatore non avevano un posto particolare. [Con un volto di profilo](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf), lo spazio davanti e quello dietro mantenevano più o meno lo stesso rapporto in inquadrature di larghezza diversa. Di questi due studi sono stati letti solo i riassunti.
 
-In [357 immagini antiche di singoli animali](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) c’era in media più spazio davanti che dietro, in modo più netto per gli animali rivolti a sinistra. Lo stesso era consueto in [1831 ritratti dipinti di profilo](https://doi.org/10.1111/cogs.12866) (è stato letto solo il riassunto). Nessuno dei due studi verifica che cosa piace a chi guarda.
+In [357 immagini antiche di singoli animali](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) c’era in media più spazio davanti che dietro, in modo più netto per gli animali rivolti a sinistra.
+
+[[dog]]
+
+Lo stesso era consueto in [1831 ritratti dipinti di profilo](https://doi.org/10.1111/cogs.12866) (è stato letto solo il riassunto). Nessuno dei due studi verifica che cosa piace a chi guarda.
+
+[[portrait]]
 
 ## Da provare
 

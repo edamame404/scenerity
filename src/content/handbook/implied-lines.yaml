@@ -33,8 +33,17 @@ figures:
     caption:
       en: The rod is a real line that ends over the water. The dashed line continues it to the edge of the frame. The man's face is turned the same way.
       uk: Вудка є справжньою лінією, що закінчується над водою. Штрихова лінія продовжує її до краю кадру. Обличчя чоловіка повернуте в той самий бік.
+  cards:
+    kind: photo
+    image: work:filloeul-house-of-cards
+    alt: { en: "An old black and white engraving. A boy in a dark hat leans on a table and is seen from the side, facing right. A dashed line runs from his lowered eyes down to the playing card he holds. Folded cards stand on the table in front of him, and a curtain hangs on the right.", uk: "Стара чорно-біла гравюра. Хлопець у темному капелюсі сперся на стіл, його видно збоку, обличчям праворуч. Штрихова лінія йде від його опущених очей униз до гральної карти, яку він тримає. На столі перед ним стоять зігнуті карти, праворуч висить завіса." }
+    draw: [{ line: [0.487, 0.399, 0.588, 0.671], dash: true }]
+    caption:
+      en: "An engraving after a painting by Chardin. The dashed line leads from the boy’s lowered eyes to the card in his hand and ends inside the picture. In the photos of the gull and the fisherman it runs to the edge of the frame."
+      uk: "Гравюра за картиною Шардена. Штрихова лінія веде від опущених очей хлопця до карти в його руці й закінчується всередині зображення. На фото з мартином і рибалкою вона тягнеться до краю кадру."
 sources:
   - { name: "Borji, Parks and Itti 2014, Journal of Vision: gaze direction in pictures (abstract)", url: "https://read.qxmd.com/read/25371549/complementary-effects-of-gaze-direction-and-early-saliency-in-guiding-fixations-during-free-viewing" }
   - { name: "Hattori, Kano and Tomonaga 2010: how people and chimpanzees react to the cues of both species (abstract)", url: "https://europepmc.org/article/MED/20335197" }
   - { name: "Principles of grouping, Wikipedia", url: "https://en.wikipedia.org/wiki/Principles_of_grouping" }
   - { name: "Composition (visual arts), Wikipedia", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }
+  - { name: "Cleveland Museum of Art: House of Cards, engraving after Chardin, about 1737", url: "https://www.clevelandart.org/art/1995.265" }

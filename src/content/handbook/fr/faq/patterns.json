@@ -1,0 +1,25 @@
+{
+	"_source": "c9d0714eb1b0",
+	"items": [
+		{
+			"q": "Quelle est la différence entre un motif et une texture ?",
+			"a": "Un motif est fait de choses que l’on peut compter, comme des fenêtres, des carreaux ou des chaises. La texture est l’aspect d’une surface, rugueuse ou lisse, et ses détails sont trop petits pour être comptés un par un. Une rangée de troncs d’arbres est un motif, et l’écorce de l’un d’eux est une texture."
+		},
+		{
+			"q": "Pourquoi y a-t-il des rayures ondulées sur les vêtements de ma photo ?",
+			"a": "La trame fine du tissu entre en conflit avec la grille du capteur de l’appareil, et des rayures apparaissent qui n’existaient pas dans la scène. C’est ce qu’on appelle le moiré. [Nikon suggère](https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/moire-false-color) de tourner un peu l’appareil, de changer de place, de zoom (focale) ou de mise au point, ou d’utiliser une ouverture plus petite de l’objectif (diaphragme). Regardez aussi la photo en taille réelle, car un écran qui la réduit peut ajouter ses propres rayures."
+		},
+		{
+			"q": "Comment donner l’impression qu’un motif continue sans fin sur une photo ?",
+			"a": "Laissez-le dépasser les quatre bords de l’image, et il peut sembler continuer hors de la photo. Si une de ses extrémités est visible, on voit un groupe de choses dans un certain lieu. Une image remplie de cette façon peut ne plus montrer la taille des choses ni l’endroit où elles sont."
+		},
+		{
+			"q": "Comment faire ressortir le relief d’un mur ou d’une pierre en photo ?",
+			"a": "Photographiez la surface quand la lumière vient de côté. Elle glisse dessus et donne une petite ombre à chaque relief. Sur un mur extérieur, cela peut arriver quand le soleil est bas. De plus près, des détails plus fins apparaissent."
+		},
+		{
+			"q": "Pourquoi remarque-t-on la seule chose différente dans une rangée ?",
+			"a": "Parce que tout ce qui l’entoure se ressemble. Dans [des tests de recherche visuelle](https://doi.org/10.1016/0010-0285%2880%2990005-5), les gens trouvaient une chose qui différait par un seul trait simple, comme la couleur ou la direction, à peu près aussi vite parmi peu d’autres que parmi beaucoup. On leur avait toutefois dit ce qu’il fallait chercher, et on n’a trouvé aucun test avec un motif rompu sur des photographies."
+		}
+	]
+}

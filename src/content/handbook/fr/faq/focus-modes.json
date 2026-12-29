@@ -1,0 +1,21 @@
+{
+	"_source": "42cc5b0ebc90",
+	"items": [
+		{
+			"q": "Quel mode autofocus suit un sujet qui bouge ?",
+			"a": "Celui qui s’appelle en général AF-C, ou Servo chez Canon : il continue d’ajuster la mise au point quand la distance change. Il ne garde pas de distance fixe, et la mise au point peut donc passer à autre chose quand vous déplacez le cadre. On n’a trouvé aucune étude indépendante sur la fréquence des échecs de ce mode et de la mise au point unique quand le sujet bouge."
+		},
+		{
+			"q": "Pourquoi mon appareil passe-t-il sans cesse du net au flou ?",
+			"a": "Beaucoup d’appareils cherchent les contours les plus nets (détection de contraste), et pour les trouver l’objectif doit dépasser le point le plus net, puis revenir. Les choses sombres, brillantes ou peu contrastées sont difficiles pour l’appareil, tout comme le verre et les motifs qui se répètent. Vous pouvez viser un bord bien visible à la même distance ou [faire la mise au point à la main](handbook:manual-focus)."
+		},
+		{
+			"q": "Pourquoi l’appareil ne prend-il pas la photo quand j’appuie sur le déclencheur ?",
+			"a": "L’appareil attend peut-être que la mise au point soit prête. S’il est réglé pour faire passer la mise au point d’abord, il retient la photo, et l’instant peut vous échapper. S’il est réglé pour faire passer la photo d’abord, chaque pression donne une photo, et certaines peuvent être floues. Beaucoup d’appareils permettent de choisir cela pour chaque mode de mise au point."
+		},
+		{
+			"q": "AF-S ou AF-C pour un portrait ?",
+			"a": "Les deux peuvent convenir, et chacun a ses inconvénients. La mise au point unique (AF-S) permet de faire le point, de garder le déclencheur à mi-course et de recadrer, et elle reste à l’ancienne distance si la personne se penche en avant. Le suivi continu (AF-C) suit la personne et peut passer à autre chose quand vous déplacez le cadre. Un photographe a testé un Nikon Z8 sur une mire immobile et a vu peu de différence de netteté entre les deux."
+		}
+	]
+}

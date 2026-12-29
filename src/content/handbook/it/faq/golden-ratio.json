@@ -1,0 +1,25 @@
+{
+	"_source": "89a4da070427",
+	"items": [
+		{
+			"q": "La sezione aurea e la regola dei terzi sono la stessa cosa?",
+			"a": "No, sono due griglie vicine tra loro. Le linee della sezione aurea stanno al 38 e al 62 per cento dell’inquadratura, le [linee dei terzi](handbook:rule-of-thirds) al 33 e al 67. Un soggetto grande spesso le tocca tutte e due. I terzi vengono a volte chiamati una versione semplificata del rapporto aureo, e non ne è stata trovata nessuna prova."
+		},
+		{
+			"q": "La sezione aurea è un mito?",
+			"a": "Il numero è reale, e alcune delle storie che lo riguardano sono dubbie. L’affermazione che il Partenone sia stato costruito su questo rapporto è stata in gran parte screditata, e le prove fatte per capire se nelle immagini le persone lo preferiscono danno risultati discordanti. Salvador Dalí lo usò davvero di proposito, in un dipinto dell’Ultima Cena."
+		},
+		{
+			"q": "Che cosa c’entra la sezione aurea con i numeri di Fibonacci?",
+			"a": "I numeri di Fibonacci sono una sequenza in cui ogni numero è la somma dei due precedenti: 1, 1, 2, 3, 5, 8, 13. Dividi uno di loro per quello che lo precede: più vai avanti, più ti avvicini a 1,618, il rapporto aureo. Così 8 diviso 5 fa 1,6, e 13 diviso 8 fa 1,625. Simon Jacob lo notò nel XVI secolo, e Johannes Kepler lo ritrovò nel 1608."
+		},
+		{
+			"q": "Leonardo ha usato la sezione aurea nella Gioconda?",
+			"a": "Gli scritti di Leonardo non confermano questa affermazione. Leonardo disegnò le figure per un libro di Luca Pacioli su questo rapporto, stampato nel 1509, e da lì è nata l’ipotesi che lo usasse anche nei dipinti. Anche il suo disegno di un uomo dentro un cerchio e un quadrato viene spesso mostrato insieme al rapporto aureo, e le sue proporzioni non corrispondono."
+		},
+		{
+			"q": "Come metto la griglia della sezione aurea sulla mia foto?",
+			"a": "In Lightroom apri lo strumento di ritaglio e premi la lettera O finché non compare la griglia. Alcune fotocamere possono mostrarla sullo schermo mentre scatti. Se il tuo programma non ha questa griglia, segna il 38 e il 62 per cento della larghezza e dell’altezza, e traccia lì le linee."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "c74f6af67fb2",
+	"items": [
+		{
+			"q": "Esposizione e luminosità sono la stessa cosa?",
+			"a": "Sono vicine, e l’una porta all’altra. L’esposizione è la quantità di luce che la foto riceve attraverso l’apertura dell’obiettivo e per il tempo in cui resta aperta. Quanto viene chiara l’immagine dipende anche dall’ISO, che la rende più chiara senza aggiungere luce, e da quello che fai dopo, quando la modifichi."
+		},
+		{
+			"q": "Che cosa imposto per primo: diaframma, tempo o ISO?",
+			"a": "Comincia da quello il cui effetto collaterale ti interessa in questa foto. Il diaframma cambia quanta parte è nitida da vicino a lontano, il tempo di scatto cambia l’aspetto del movimento, e l’ISO cambia quanti puntini (disturbo) si vedono. Gli altri due compensano poi la luce, oppure li imposta per te la fotocamera."
+		},
+		{
+			"q": "Posso recuperare una foto venuta troppo chiara?",
+			"a": "In parte, e dipende dal file. In un JPEG già finito le zone diventate bianco puro hanno perso i dettagli per sempre. Un [file RAW](handbook:raw-and-jpeg), che conserva di più di quello che il sensore ha registrato, può averne ancora una parte. Una foto troppo scura si può schiarire, e allora nelle ombre si vede il disturbo."
+		},
+		{
+			"q": "Esiste una sola esposizione corretta?",
+			"a": "Nessun valore unico di luminosità va bene per tutte le scene, hanno concluso gli autori di [uno studio](https://doi.org/10.1117/12.768438) in cui le persone hanno messo in ordine di preferenza cinque esposizioni per ciascuna di 64 scene. È stato letto solo il riassunto. In [un altro studio](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) 24 persone hanno giudicato delle foto come troppo scure, corrette o troppo chiare, e contava anche che cosa c’era nell’immagine. Quale parte della tua foto conserva i dettagli lo scegli tu."
+		}
+	]
+}

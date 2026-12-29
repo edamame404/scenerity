@@ -1,0 +1,21 @@
+{
+	"_source": "47e660e1ff93",
+	"items": [
+		{
+			"q": "Czym się różni format 3:2 od 4:3?",
+			"a": "Zdjęcie 3:2 jest dłuższe: jego długi bok jest półtora raza dłuższy od krótkiego, a w formacie 4:3 jeden i jedną trzecią raza. 3:2 to format kliszy 35 mm i wielu matryc w aparatach. 4:3 to format wczesnej telewizji i wielu aparatów kompaktowych. Przycięcie zdjęcia 3:2 do 4:3 zachowuje 89% obrazu."
+		},
+		{
+			"q": "Jakie proporcje boków mają odbitki zdjęć?",
+			"a": "To zależy od wielkości odbitki. Wśród popularnych rozmiarów podawanych w calach odbitka 4 na 6 (około 10 na 15 cm) ma format 3:2, 5 na 7 (około 13 na 18 cm) ma 7:5, a 8 na 10 (około 20 na 25 cm) ma 5:4. Zdjęcie w innym formacie zostaje tam przycięte albo dostaje puste paski."
+		},
+		{
+			"q": "Czy obrócenie aparatu daje to samo co przycięcie do pionu?",
+			"a": "Nie, po obróceniu aparatu pracuje cała matryca (część, która zapisuje obraz) i nie tracisz pikseli. Pionowy kadr 4:5 wycięty z poziomego zdjęcia 3:2 zachowuje tylko około połowy obrazu. Pionowe zdjęcie obejmuje też więcej u góry i u dołu."
+		},
+		{
+			"q": "Dlaczego strona internetowa ucina część mojego zdjęcia?",
+			"a": "Miejsca, w których pokazuje się zdjęcia, często mają własny format, a zdjęcie w innym formacie zostaje tam przycięte albo dostaje puste paski. Jeśli przed wysłaniem [przytniesz](handbook:cropping) zdjęcie do tego formatu, to ty wybierasz, która część zniknie."
+		}
+	]
+}

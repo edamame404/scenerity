@@ -1,6 +1,6 @@
 ## What is exposure compensation?
 
-The camera [measures the light](handbook:metering) and plans how bright the photo will be. Exposure compensation is a way to say "lighter than that" or "darker than that". It is a dial or a button with plus and minus on it. On an iPhone it is the small sun beside the focus frame.
+The camera [measures the light](handbook:metering) and plans how bright the photo will be. Exposure compensation is a way to say "lighter than that" or "darker than that". It is a dial or a button with plus and minus on it. On an iPhone it is the small sun beside the focus frame. On the iPhone 18 Pro models and the iPhone Duo, focus and brightness are set apart from each other, and there is an Exposure control for the brightness.
 
 The numbers are stops. Plus 1 makes the photo as bright as twice the light would, minus 1 as bright as half the light would. Many cameras move in thirds: 1/3, 2/3, 1.
 

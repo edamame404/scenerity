@@ -1,0 +1,25 @@
+{
+	"_source": "c0b62b80ce5f",
+	"items": [
+		{
+			"q": "Por que os olhos ficam nítidos e as orelhas desfocadas no meu retrato?",
+			"a": "A parte que parece nítida pode ser mais fina que uma cabeça. Com uma lente de 50 mm em uma câmera full frame a 2 metros, cerca de 0,2 metro parece nítido em f/2 e cerca de 0,8 metro em f/8. Chegar mais perto ou usar uma lente de distância focal maior a deixa ainda mais fina. Uma abertura menor a deixa mais profunda e deixa entrar menos luz, então a foto precisa de um tempo mais longo ou de um ISO mais alto."
+		},
+		{
+			"q": "Como desfocar o fundo com uma câmera?",
+			"a": "Use uma abertura maior, chegue mais perto do assunto ou escolha uma lente de distância focal maior, porque cada uma dessas coisas afina a parte que parece nítida. Depois foque no assunto, porque a parte nítida se desloca junto com o foco. Se você recuar com essa lente até o assunto ficar do tamanho de antes, a parte nítida é quase a mesma, e o fundo distante ainda parece mais desfocado. Uma parte nítida fina deixa pouca margem para um erro de foco ou um movimento pequeno."
+		},
+		{
+			"q": "Onde focar para a paisagem ficar nítida de perto até longe?",
+			"a": "Foque na distância hiperfocal: aí tudo parece nítido, desde a metade dessa distância até o horizonte. Para uma lente de 50 mm em f/8 em uma câmera full frame, ela é de cerca de 10 metros, então a parte nítida começa a uns 5. Algumas lentes e telas têm uma escala para isso. Uma abertura muito pequena dá mais profundidade e também suaviza os detalhes finos na foto inteira."
+		},
+		{
+			"q": "Por que uma foto parece nítida no celular e fica sem nitidez quando ampliada?",
+			"a": "Uma tela pequena esconde a falta de nitidez que um corte ou uma impressão grande mostra. O limite habitual para o que conta como nítido foi calculado para uma imagem inteira, vista de uma distância normal. Quando você amplia uma parte dela, esse limite deixa de valer."
+		},
+		{
+			"q": "O que é bokeh?",
+			"a": "Bokeh é o nome dado à aparência das partes desfocadas de uma foto. Uma luz pequena fora de foco toma a forma do orifício da lente, por isso pode ser um disco redondo ou mostrar os cantos das lâminas que formam esse orifício."
+		}
+	]
+}

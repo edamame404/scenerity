@@ -47,6 +47,8 @@ Il ribaltamento a specchio scambia la destra con la sinistra. Nemmeno questo tag
 
 Poi 68 persone hanno scelto tra le due versioni messe una accanto all’altra. I lettori spagnoli, che leggono da sinistra a destra, hanno scelto la versione in cui l’immagine va in quella direzione nel 58 per cento dei casi. I lettori marocchini, che leggono l’arabo da destra a sinistra, l’hanno scelta nel 44 per cento, e questo secondo risultato è meno certo.
 
+[[siblings]]
+
 ## Da provare
 
 - Ruota una foto finché la sua linea più lunga non è orizzontale. Poi elenca che cosa è sparito lungo i quattro bordi.

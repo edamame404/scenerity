@@ -47,6 +47,8 @@ Les goûts varient aussi. Dans [un test mené avec 18 personnes](https://www.fro
 
 [En 2026, 1 001 personnes](https://doi.org/10.21203/rs.3.rs-11400599/v2) ont noté des photos de compositions florales japonaises (ikebana). En Allemagne, au Royaume-Uni et aux États-Unis, celles qui paraissaient plus symétriques étaient aussi jugées plus belles. Au Japon, ce lien était proche de zéro. L’article n’a pas encore été vérifié par d’autres scientifiques (prépublication), et seul son résumé a été lu.
 
+[[ikebana]]
+
 ## À essayer
 
 - Trouvez une porte ou une fenêtre dont les deux côtés se répondent. Photographiez-la en face du milieu, puis un pas plus à gauche. Comparez les deux côtés.

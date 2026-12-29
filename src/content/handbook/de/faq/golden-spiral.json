@@ -1,0 +1,21 @@
+{
+	"_source": "be9bf93c5394",
+	"items": [
+		{
+			"q": "Was ist der Unterschied zwischen der Goldenen Spirale und der Fibonacci-Spirale?",
+			"a": "Es ist fast dieselbe Kurve, auf zwei Arten hergestellt. Die Goldene Spirale öffnet sich gleichmäßig: Nach jeder Vierteldrehung ist sie etwa 1,618-mal so weit wie zuvor. Die Fibonacci-Spirale ist aus Viertelkreisen in Quadraten zusammengesetzt, und die Seiten der Quadrate sind Fibonacci-Zahlen. Mit jedem Quadrat, das dazukommt, nähert sie sich der genauen Goldenen Spirale. Bearbeitungsprogramme zeichnen meist die Fassung aus Viertelkreisen."
+		},
+		{
+			"q": "Ist die Schale eines Nautilus eine Goldene Spirale?",
+			"a": "Meistens nicht, denn die meisten Nautilusschalen öffnen sich mit deutlich anderem Tempo als die Goldene Spirale. Sie wachsen tatsächlich in einer Spirale aus derselben Familie, die in der Mathematik logarithmisch heißt. Auch Galaxien werden oft als Beispiel genannt, und ihre Arme folgen der Goldenen Spirale ebenfalls nicht genau."
+		},
+		{
+			"q": "Wie wendet man die Goldene Spirale beim Fotografieren an?",
+			"a": "Setzen Sie das Motiv in die Nähe des Mittelpunkts der Spirale und suchen Sie in der Szene nach Linien, die der Kurve dorthin folgen. In der Bearbeitung blenden Sie die Spirale im Zuschneidewerkzeug ein, falls Ihr Programm sie hat, und sehen sich durch Spiegeln alle vier Lagen an, bevor Sie den Rahmen verschieben. Wer ein fertiges Foto an sie anpasst, schneidet einen Teil davon ab: Die Treppe auf dieser Seite verliert etwa die Hälfte."
+		},
+		{
+			"q": "Passt die Goldene Spirale auf jedes Bildformat?",
+			"a": "Genau passt sie nur in ein Goldenes Rechteck, dessen lange Seite 1,618-mal so lang ist wie die kurze. In jedem anderen [Bildformat](handbook:aspect-ratio) dehnen Bearbeitungsprogramme die Spirale. Ihr Mittelpunkt bleibt dabei, in Prozent gerechnet, an derselben Stelle: 27,6 Prozent der Breite und der Höhe von einer Ecke entfernt."
+		}
+	]
+}

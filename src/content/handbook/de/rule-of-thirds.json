@@ -1,5 +1,5 @@
 {
-	"_source": "1816ef6a307f",
+	"_source": "cb7b720c0753",
 	"title": "Drittelregel",
 	"summary": "Zwei waagerechte und zwei senkrechte Linien teilen das Bild in neun gleiche Felder, und das Motiv kommt auf eine Linie oder dorthin, wo sich zwei Linien kreuzen.",
 	"figures.swan.steps.0.label": "Drittel",
@@ -19,5 +19,7 @@
 	"figures.leaf.steps.2.alt": "Dasselbe Blatt in der Mitte eines gleich großen Ausschnitts, im mittleren Feld des Gitters.",
 	"figures.leaf.steps.2.note": "Auf jeder Seite gleich viel Wasser.",
 	"figures.leaf.edit": "zwei Ausschnitte aus demselben Foto, beide gleich groß. Jeder behält 30 Prozent des veröffentlichten Fotos.",
-	"figures.leaf.caption": "Ein Blatt an drei Stellen. Zwischen den beiden Ausschnitten ändert sich nur der Ort des Blatts, seine Größe bleibt gleich."
+	"figures.leaf.caption": "Ein Blatt an drei Stellen. Zwischen den beiden Ausschnitten ändert sich nur der Ort des Blatts, seine Größe bleibt gleich.",
+	"figures.smith.alt": "Teil einer alten, auf Englisch gedruckten Seite. Ein eingezeichneter Rahmen markiert in der ersten Zeile die Wörter Rule of thirds, auf Deutsch Drittelregel.",
+	"figures.smith.caption": "Ein Teil von Seite 16 aus Smiths Buch „Remarks on Rural Scenery“. In der ersten Zeile nennt er die Regel beim Namen, Rule of thirds, und fügt hinzu: „wenn ich sie so nennen darf“. Darunter gibt er dem Himmel etwa zwei Drittel einer Landschaft oder etwa ein Drittel."
 }

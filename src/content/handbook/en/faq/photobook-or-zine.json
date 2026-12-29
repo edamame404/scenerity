@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "How many pages can a stapled booklet have?",
+			"a": "The [print shop of an art school in Chicago](https://sites.saic.edu/servicebureau/home/services/saddle-stitch-books/) recommends 8 to 60 pages for a stapled booklet, cover included. It goes up to 100 with its thinnest paper, and the fold is then very rounded. The number has to divide by four, because one folded sheet gives four pages. For thicker books printers use glue along the back."
+		},
+		{
+			"q": "How many photos do I need for a photobook?",
+			"a": "No fixed number was found, and the printer sets the smallest number of pages. Blurb starts its photo books at 20 pages, and Lulu starts paperbacks at 32. One photo can fill a page or a pair of pages, and an empty page beside it is possible too. More pages raise the price."
+		},
+		{
+			"q": "Why is there a white line at the edge of a printed page?",
+			"a": "The photo probably ended exactly where the page was cut, and the cut landed a little outside it. Printers therefore ask for a picture that runs past the edge (bleed). Ingram, Blurb, Lulu and Amazon KDP all want an eighth of an inch, about 3 mm. That strip is lost, so nothing you need can stand in it."
+		},
+		{
+			"q": "Can a photo go across two pages?",
+			"a": "A photo can cross two pages, and its middle may be lost in the fold. RedTree, an album maker, counts about 19 mm lost on each page of a book that does not lie flat. In a stapled booklet the two pages in the very middle are one flat sheet, so a picture meets there without a step. A face near the fold is worth checking on a proof copy."
+		},
+		{
+			"q": "What do I need to make a zine at home?",
+			"a": "Photos, paper, a printer and staples through the fold are enough for a small zine. Fold the empty sheets together, number the pages and unfold them again. You then see which pages share a sheet and where each photo goes. Office paper will do for this trial."
+		}
+	]
+}

@@ -24,9 +24,13 @@ Zależy to od pory roku i od tego, jak daleko na północy lub południu jesteś
 
 **Wysokie słońce.** Cienie są krótkie i leżą pod rzeczami. W pogodny dzień światło jest silne, a różnica między słońcem a cieniem duża. Jasność zmienia się powoli: gdy słońce stoi na 60 stopniach, na poziomą ziemię pada tylko około dwa razy więcej światła niż przy 30 stopniach ([tabela dla czystego nieba](https://stjarnhimlen.se/comp/radfaq.html)).
 
-**Niskie słońce.** Światło pada z boku, więc cienie się wydłużają, a faktura staje się widoczna. Pokonało po drodze więcej powietrza, które zabiera dużą część niebieskiego, i jego kolor robi się cieplejszy. Przy słońcu na 10 stopniach światło przechodzi przez [5,6 raza więcej powietrza](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) niż wtedy, gdy pada pionowo z góry. Samo słońce świeci też słabiej, więc światło z nieba mocniej wypełnia cienie i [kontrast spada](https://en.wikipedia.org/wiki/Golden_hour_(photography)). Czas krótko po wschodzie i przed zachodem słońca nazywa się złotą godziną. Takie niskie słońce wykorzystał André Kertész na [zdjęciu wsi z 1924 roku](https://clevelandart.org/art/2021.114).
+**Niskie słońce.** Światło pada z boku, więc cienie się wydłużają, a faktura staje się widoczna. Pokonało po drodze więcej powietrza, które zabiera dużą część niebieskiego, i jego kolor robi się cieplejszy. Przy słońcu na 10 stopniach światło przechodzi przez [5,6 raza więcej powietrza](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) niż wtedy, gdy pada pionowo z góry. Samo słońce świeci też słabiej, więc światło z nieba mocniej wypełnia cienie i [kontrast spada](https://en.wikipedia.org/wiki/Golden_hour_(photography)).
 
 [[edge]]
+
+Czas krótko po wschodzie i przed zachodem słońca nazywa się złotą godziną. Takie niskie słońce wykorzystał André Kertész na [zdjęciu wsi z 1924 roku](https://clevelandart.org/art/2021.114).
+
+[[park]]
 
 Między domami albo wzgórzami słońce najpierw znika z ziemi, a na końcu z dachów.
 

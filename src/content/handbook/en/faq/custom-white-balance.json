@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Can I use white paper instead of a grey card?",
+			"a": "You can, and the camera will accept it, but the paper may have a colour of its own. Some paper is slightly cream and some slightly blue. The camera removes that colour together with the colour of the light, and the whole photo shifts the opposite way."
+		},
+		{
+			"q": "How often do I need to measure the grey card?",
+			"a": "You need a new reading each time the light changes, for example when you go from the shade into the sun. One reading fits one light, so photos in the same light can share it. If a lamp and a window light the scene together, the second light keeps its tint."
+		},
+		{
+			"q": "Can I use the grey card later on the computer?",
+			"a": "Yes, if you save RAW files: photograph the card once in the same light and click on it in the editor. A JPEG gives less room for this. After setting the white balance the camera changes the colours again, and those changes are hard to undo."
+		},
+		{
+			"q": "What is the difference between a grey card and a colour chart?",
+			"a": "A grey card has no colour of its own and shows the camera only the colour of the light. A colour chart has many patches with known colours. A program uses them to make a correction for your camera (a camera profile), which can be applied to RAW files in editors that accept such profiles."
+		},
+		{
+			"q": "Are colours more accurate with a grey card?",
+			"a": "Sometimes, and the evidence is thin. In [a 2022 study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) one Nikon camera photographed coloured silicone. In a small photo box the colours were further from the measured ones after the camera was set with a grey card than without it, while in clinic rooms correcting the photo later with the card gave the smallest differences. In a 2025 study 20 people called photos coloured by eye more natural than photos corrected with a colour chart in 72 percent of cases."
+		}
+	]
+}

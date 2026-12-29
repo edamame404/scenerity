@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Which focus mode follows a moving subject?",
+			"a": "The one that is usually called AF-C, or Servo on Canon: it goes on adjusting the focus while the distance changes. It does not hold a fixed point, so the focus can move to something else when you shift the frame. No independent study was found on how often this mode and the single mode miss when a subject moves."
+		},
+		{
+			"q": "Why does my camera keep going in and out of focus?",
+			"a": "Many cameras look for the sharpest edges (contrast detection), and to find them the lens has to pass the sharpest point and come back. Dark, shiny or low contrast things are hard for it, and so are glass and repeating patterns. You can aim at a clear edge at the same distance or [focus by hand](handbook:manual-focus)."
+		},
+		{
+			"q": "Why does the camera not take a photo when I press the button?",
+			"a": "The camera may be waiting until the focus is ready. If it is set to put focus first, it holds back the shot, and the moment can pass. If it is set to put the shot first, every press gives a photo, and some of them can be out of focus. Many cameras let you choose this for each focus mode."
+		},
+		{
+			"q": "Do I use single or continuous focus for a portrait?",
+			"a": "Both can work, and each has its price. Single focus lets you focus, hold the button and reframe, and it stays at the old distance if the person leans forward. Continuous focus follows the person and can move to something else when you shift the frame. One photographer tested a Nikon Z8 on a still chart and saw little difference in sharpness between the two."
+		}
+	]
+}

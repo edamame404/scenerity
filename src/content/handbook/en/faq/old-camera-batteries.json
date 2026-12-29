@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "q": "Can I use an LR44 instead of a PX625?",
+      "a": "The sources disagree, and the reading of the light meter can be off: the LR44 gives 1.5 volts, and the meter was built around 1.35. The camera shop Kamerastore says that 1.5 volts works well enough for most people, and it names the LR44 for the MR-9 adapter, which lowers the voltage. The manual of the Olympus OM-1 says that substitutes must not be used. None of these pages gives measurements."
+    },
+    {
+      "q": "Does an old film camera work without a battery?",
+      "a": "Some do. On the Olympus OM-1 the battery feeds only the light meter, so the camera takes photos with no battery at all, and you measure the light in another way. In other cameras the battery may do more, and the manual says so. The two [automatic film cameras](handbook:automatic-film-cameras) described on this site need batteries."
+    },
+    {
+      "q": "How do I know whether my camera was made for a mercury battery?",
+      "a": "Look for the type in the manual or on the battery cover. PX625, PX13 or 1.35 volts points to a mercury battery. The Photographic Historical Society of New England writes that most cameras of that time with a light meter used this type. It names the Canon FTb, the Olympus OM-1, the Nikon Photomic and the Minolta SRT, and says that the Pentax Spotmatics, except the F, used another one, the PX400."
+    },
+    {
+      "q": "What do I do with an old mercury battery from a camera?",
+      "a": "Take it to a battery collection point, and keep it away from children until then. Mercury is poisonous. The US environmental agency EPA writes that when button batteries are burned or buried with other waste, the mercury in them can get into the air or the groundwater."
+    }
+  ]
+}

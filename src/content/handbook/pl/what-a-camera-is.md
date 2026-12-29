@@ -12,7 +12,7 @@ Bez obiektywu też się da. Maleńka dziurka również rzuca do pudełka obraz s
 
 **Aparat kompaktowy.** Mały, z obiektywem zamocowanym na stałe. Wiele z nich samo wybiera ostrość i ekspozycję. Canon Prima Mini II to model na kliszę z 1996 roku. Starsze kompakty mają osobne okienko, przez które się patrzy, a wiele cyfrowych tylko ekran. Dwa modele na kliszę opisuje artykuł [Automatyczne aparaty na kliszę](handbook:automatic-film-cameras).
 
-**Lustrzanka (SLR, a cyfrowa DSLR).** Lustro kieruje do oka obraz widziany przez obiektyw. Gdy naciskasz spust, odchyla się na bok. W wielu modelach można zmieniać obiektywy. W Olympusie OM-1 czas i otwór ustawia się ręcznie, a wskazówka pokazuje, czy pasują do odczytu światłomierza.
+**Lustrzanka (SLR, a cyfrowa DSLR).** Lustro kieruje do oka obraz widziany przez obiektyw. Gdy naciskasz spust, odchyla się do góry. W wielu modelach można zmieniać obiektywy. W Olympusie OM-1 czas i otwór ustawia się ręcznie, a wskazówka pokazuje, czy pasują do odczytu światłomierza.
 
 [[mirrors]]
 

@@ -49,6 +49,8 @@ A crop or a large print shows softness that a small screen hides. The usual limi
 
 In [another study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/), strong blur made a marked building in a picture of a city look nearer. Ten people took part, and the answers of seven were counted. When the blur changed only from left to right, the effect was much smaller.
 
+[[dublin]]
+
 ## Things to try
 
 - Put three objects at 1, 2 and 3 metres and focus on the middle one. Take a photo at the lowest number of the lens and one at f/16. Compare the first and the third object.

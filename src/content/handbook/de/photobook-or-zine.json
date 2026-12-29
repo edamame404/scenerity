@@ -1,5 +1,5 @@
 {
-	"_source": "a2142a467515",
+	"_source": "f7f3b5bc8218",
 	"title": "Ein Fotobuch oder ein Zine",
 	"summary": "Wie aus Fotos Seiten werden: Bilder, die sich gegenüberliegen, der Falz in der Mitte, der Beschnitt am Rand, Klammern oder Klebstoff und ein Probeexemplar vor den übrigen.",
 	"figures.stack.caption": "Ein Stapel Zeitschriften in einem Regal. Die Kanten zur Kamera hin sind Lagen dünner Seiten. Wie sie zusammengehalten werden, ist von hier nicht zu sehen.",
@@ -8,6 +8,8 @@
 	"figures.facing.items.1.label": "Die Seite gegenüber",
 	"figures.facing.items.1.note": "Farbe. Ein heller Spalt mit einem weißen Boot, dunkel auf beiden Seiten.",
 	"figures.facing.caption": "Zwei Fotos aus verschiedenen Alben, für diesen Artikel nebeneinandergestellt. Der senkrechte Lichtstreifen ist in beiden, Ort, Farbe und Entfernung sind verschieden.",
+	"figures.magazine.alt": "Eine aufgeschlagene alte Zeitschrift. Auf der linken Seite steht eine Spalte mit gedrucktem Text unter der Überschrift London Cabmen. Auf der rechten Seite ist zwischen dünnen roten Linien ein kleines braunes Foto: eine Pferdedroschke mit ihrem Kutscher, daneben ein weiterer Mann. Um das Foto herum ist viel leeres Papier.",
+	"figures.magazine.caption": "Eine Doppelseite aus dem ersten Teil von Street Life in London, einer Zeitschrift von 1877. Text füllt die linke Seite, auf der rechten steht ein einzelnes Foto. Dazwischen verläuft der Falz.",
 	"figures.spread.steps.0.label": "Ganzes Foto",
 	"figures.spread.steps.0.alt": "Zwei braune Kühe liegen im Gras an einem grünen See, ihre Köpfe dicht beieinander nahe der Mitte des Fotos.",
 	"figures.spread.steps.0.note": "Die beiden Köpfe treffen sich nahe der Mitte.",

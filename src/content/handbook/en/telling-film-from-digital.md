@@ -14,7 +14,7 @@ Three things make the question hard:
 
 We found no study in a scientific journal that asked people to say which still photo was film. Our search was short.
 
-The nearest thing is a quiz on the film site EMULSIVE. Its author took 12 views twice, once on Kodak Tri-X 400 and once digitally, and gave the digital ones the look of that film with a program. 114 people picked the film photo in each pair. On average they got 6.24 of 12 right, where guessing gives 6. The ten people who did not take photos scored 4.2.
+The nearest thing is a quiz on the film site [EMULSIVE](https://emulsive.org/articles/experiments/is-there-really-a-difference-between-real-and-simulated-film-photographs). Its author took 12 views twice, once on Kodak Tri-X 400 and once digitally, and gave the digital ones the look of that film with a program. 114 people picked the film photo in each pair. On average they got 6.24 of 12 right, where guessing gives 6. The ten people who did not take photos scored 4.2.
 
 This is one person's test with volunteers, JPEG files on their own screens and a single black and white film. The author says the result should not be stretched to other films or programs.
 

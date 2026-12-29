@@ -1,0 +1,25 @@
+{
+	"_source": "b51fc174f522",
+	"items": [
+		{
+			"q": "Dlaczego mała liczba przysłony oznacza duży otwór?",
+			"a": "Bo liczba mówi, ile razy szerokość otworu mieści się w ogniskowej, czyli w liczbie milimetrów na obiektywie. Szeroki otwór mieści się w niej tylko kilka razy, a wąski wiele razy. W obiektywie 50 mm wartość f/2 to otwór o szerokości 25 milimetrów, a f/16 to otwór o szerokości około 3 milimetrów."
+		},
+		{
+			"q": "O ile więcej światła wpuszcza f/2,8 niż f/4?",
+			"a": "Dwa razy więcej. Zwykłe pełne stopnie to f/1,4, f/2, f/2,8, f/4, f/5,6, f/8, f/11, f/16 i f/22, a każdy wpuszcza o połowę mniej światła niż poprzedni. Od f/4 do f/8 są dwa stopnie, więc ilość światła spada do jednej czwartej."
+		},
+		{
+			"q": "Jak uzyskać promienie wokół latarni na zdjęciu?",
+			"a": "Użyj małego otworu, na przykład f/16, i ustaw ostrość na latarnię. Każdy prosty brzeg otworu tworzy dwa cienkie promienie. Obiektyw o sześciu listkach daje sześć promieni, bo nakładają się one parami, a obiektyw o siedmiu listkach czternaście. Nocą mały otwór wymaga długiego czasu, więc aparat musi stać nieruchomo."
+		},
+		{
+			"q": "Czy w telefonie da się zmienić przysłonę?",
+			"a": "W niektórych telefonach nie, bo ich obiektyw ma jeden stały otwór. Rozmycie, które telefon dodaje w trybie portretowym, robi program i nie ma ono nic wspólnego z otworem ([co telefon robi sam](handbook:what-a-phone-does)). Żeby zdjęcie było jaśniejsze albo ciemniejsze, taki telefon zmienia czas i ISO."
+		},
+		{
+			"q": "Dlaczego zdjęcie przy f/22 jest mniej ostre?",
+			"a": "Światło rozchodzi się na krawędzi bardzo małego otworu i rozmywa drobne szczegóły na całym zdjęciu. Nazywa się to dyfrakcją, a na małej matrycy widać ją wcześniej. Jednocześnie w zakresie ostrości mieści się większa część sceny. Wyostrzanie w obróbce może w niewielkim stopniu wyrównać ten spadek ostrości."
+		}
+	]
+}

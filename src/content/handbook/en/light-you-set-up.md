@@ -63,6 +63,8 @@ A window cannot be moved, so the subject and the camera move instead. Turn the s
 
 Advice differs. Fujifilm's guide lightens the dark side of the face with a white card or foil. [A photographer on Nikon's site](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/using-shadows-and-light-in-your-photographs) uses only the light from the window, sets the exposure for it and keeps the shadows as a contrast.
 
+[[window]]
+
 ## A white card
 
 Hold a white card on the side away from the lamp, just outside the frame. It catches some of the light and sends it back into the shadows. Closer, it lightens them more. By our calculation, for an evenly lit card of 42 by 59 centimetres facing the subject, this much light arrives, compared with a spot right at the card:

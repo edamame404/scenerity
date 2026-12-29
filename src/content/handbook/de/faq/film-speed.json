@@ -1,0 +1,21 @@
+{
+	"_source": "cb5ff5595bde",
+	"items": [
+		{
+			"q": "Kann ich einen ISO-400-Film bei Sonne verwenden?",
+			"a": "Ja, wenn Ihre Kamera eine ausreichend kurze Zeit oder eine ausreichend kleine Öffnung hat. Für Sonne mit deutlichen Schatten nennt [Kodaks Datenblatt zum Portra 400](https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf) 1/500 Sekunde bei f/11. Ist 1/250 die kürzeste Zeit Ihrer Kamera, ist die Öffnung für dasselbe Licht f/16."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen Filmen mit ISO 200 und ISO 400?",
+			"a": "Ein Film mit ISO 400 braucht halb so viel Licht, das ist eine Blendenstufe. Bei gleicher Öffnung kann die Zeit halb so lang sein, zum Beispiel 1/500 Sekunde, wo ISO 200 eine Zeit von 1/250 braucht. Eine höhere Zahl bedeutet meist stärkeres Korn. Kodaks eigene Werte zeigen eine Ausnahme: In einem Abzug von 4 × 6 Zoll hat Gold 200 den Wert 44 und Portra 400 den Wert 37, und ein niedrigerer Wert bedeutet weniger sichtbares Korn."
+		},
+		{
+			"q": "Ich habe an der Filmkamera den falschen ISO-Wert eingestellt. Was passiert jetzt?",
+			"a": "Der Belichtungsmesser misst dann für einen anderen Film, und jedes Bild bekommt zu viel oder zu wenig Licht. War die Zahl zu hoch, kann ein Labor die ganze Rolle vielleicht länger entwickeln (Pushen), sagen Sie dort also, was eingestellt war. Für Rollen HP5 Plus, die versehentlich mit 50 bis 200 belichtet wurden, nennt Ilford Entwicklungszeiten und erwartet brauchbare Negative, deren Qualität unter der von normalen liegt."
+		},
+		{
+			"q": "Kann ich mitten im Film den ISO-Wert ändern?",
+			"a": "Sie können das Rad drehen, aber die Rolle wird als Ganzes entwickelt, eine Änderung beim Entwickeln betrifft also jedes Bild. Deshalb rät Ilford, vom ersten bis zum letzten Bild bei einer Einstellung zu bleiben. Das Rad teilt nur dem Belichtungsmesser mit, welcher Film eingelegt ist, und die Empfindlichkeit des Films selbst bleibt gleich. An einer Digitalkamera können Sie den [ISO-Wert](handbook:iso) für jedes Foto ändern."
+		}
+	]
+}

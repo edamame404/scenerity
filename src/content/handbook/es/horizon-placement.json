@@ -1,5 +1,5 @@
 {
-	"_source": "ecf212f4f1e1",
+	"_source": "06789c40acd8",
 	"title": "Dónde queda el horizonte",
 	"summary": "Un horizonte alto da sitio al suelo o al agua, uno bajo se lo da al cielo, y uno en el medio parte el encuadre en dos.",
 	"figures.city.steps.0.label": "Bajo",
@@ -13,5 +13,9 @@
 	"figures.city.steps.2.note": "La línea está al 36 % desde arriba. Casi dos tercios del encuadre muestran la tierra, con filas de tejados, calles y árboles.",
 	"figures.city.caption": "Tres fotos de una misma vista, hechas en cuestión de segundos. La línea discontinua marca dónde se juntan las montañas lejanas con el cielo en el borde izquierdo; más a la derecha las tapa una nube. La cámara también giró un poco hacia un lado. La versión baja es menos nítida, y la alta es más clara.",
 	"figures.middle.caption": "La línea de la orilla lejana está casi exactamente en el medio. La nadadora está en la mitad de abajo, y las montañas y el cielo, en la de arriba.",
-	"figures.wave.caption": "Aquí el borde lejano del agua está a solo un 8 % desde arriba. Casi todo el encuadre vertical es del mar."
+	"figures.wave.caption": "Aquí el borde lejano del agua está a solo un 8 % desde arriba. Casi todo el encuadre vertical es del mar.",
+	"figures.reflection.alt": "Una foto antigua de tono marrón, vertical. Rocas escarpadas y árboles altos se alzan detrás de una franja de orilla clara. Abajo, el agua quieta muestra las mismas rocas y los mismos árboles al revés.",
+	"figures.reflection.caption": "Aquí los árboles y las rocas tapan el horizonte. El borde lejano del agua queda un poco por debajo del medio de la foto, y el agua repite las rocas hasta la cima.",
+	"figures.monet.alt": "Un cuadro de un mar agitado, verde y azul, con rocas oscuras. A la izquierda, un acantilado alto y plano por arriba. Una línea discontinua sigue el horizonte del mar y también lo alto del acantilado.",
+	"figures.monet.caption": "El cuadro del estudio, con el horizonte donde lo puso Monet. La línea discontinua está sobre el horizonte, al 15 % de la altura, contando desde arriba. A la izquierda, lo alto del acantilado, que es plano, queda casi a la misma altura."
 }

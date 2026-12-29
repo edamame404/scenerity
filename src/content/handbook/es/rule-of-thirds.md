@@ -22,7 +22,9 @@ En el centro del encuadre, el espacio es igual a ambos lados. Cerca de un borde,
 
 ## Qué encontraron los estudios
 
-El nombre se remonta a 1797, cuando John Thomas Smith escribió sobre la división de un paisaje en un tercio y dos tercios. Se refería a superficies, como el cielo y la tierra. En 1845, George Field respondió que esto «no proporciona una ley general».
+El nombre se remonta a 1797, cuando John Thomas Smith escribió sobre la división de un paisaje en un tercio y dos tercios. Empezó por la luz y la sombra y después aplicó la misma proporción a las líneas de un cuadro, con el cielo, el agua y la tierra como ejemplos. También la aconsejó para la forma y el color. En 1845, George Field escribió en un libro sobre el color que esto «no proporciona una ley general».
+
+[[smith]]
 
 [Unos investigadores de Berkeley](https://doi.org/10.1167/14.10.367) pidieron a la gente que eligiera entre imágenes de un solo objeto colocado en distintos sitios. Los cruces no fueron los favoritos. Lo fue el centro, con todos los objetos que probaron. Cuando un objeto no estaba en el centro, la gente prefería que mirara hacia el interior del encuadre. En [una prueba de 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) con fotos de una sola cosa, 117 personas compararon el centro con dos posiciones sobre los tercios, y en el 64 % de las respuestas el centro fue la opción más agradable.
 

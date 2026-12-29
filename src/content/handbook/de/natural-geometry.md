@@ -14,9 +14,11 @@ In der Mathematik kann das endlos weitergehen. In der Natur hört es nach wenige
 
 **Blätter um eine Mitte.** Bei manchen Pflanzen wächst jeder neue Teil etwa 137,5 Grad weiter herum als der vorige. Das nennt man den Goldenen Winkel, und das übliche Beispiel sind die Kerne einer Sonnenblume. Er hängt mit dem [Goldenen Schnitt](handbook:golden-ratio) zusammen.
 
-[[agave]]
+[[sunflower]]
 
-**Risse und Zellen.** In dehnbarem Material treffen sich oft drei Risse in Winkeln von 120 Grad. In starrem Material stoßen neue Risse eher im rechten Winkel auf alte. Trocknender Schlamm kann beide Muster zeigen. Die Zellen einer Bienenwabe haben sechs Seiten. Auf den Fotos hier ist das nicht zu sehen.
+**Risse und Zellen.** In dehnbarem Material treffen sich oft drei Risse in Winkeln von 120 Grad. In starrem Material stoßen neue Risse eher im rechten Winkel auf alte. Trocknender Schlamm kann beide Muster zeigen. Die Zellen einer Bienenwabe haben sechs Seiten. Eine Bienenwabe ist hier nicht zu sehen.
+
+[[mud]]
 
 ## Was sich auf dem Foto ändert
 
@@ -24,9 +26,11 @@ In der Mathematik kann das endlos weitergehen. In der Natur hört es nach wenige
 
 **Was dahinter ist.** Feine Linien sind vor einem ruhigen Hintergrund mit anderer Helligkeit gut zu sehen. Vor anderen feinen Einzelheiten vermischen sie sich mit ihnen.
 
+[[shoots]]
+
 **Wo Sie stehen.** Genau von oben sehen Blätter um eine Mitte wie ein Stern oder ein Rad aus. Von der Seite sehen sie wie ein Fächer aus.
 
-[[shoots]]
+[[agave]]
 
 ## Was das kostet
 

@@ -1,0 +1,21 @@
+{
+	"_source": "a2f2fc279df6",
+	"items": [
+		{
+			"q": "¿Cómo arreglo una foto que salió amarilla o naranja?",
+			"a": "Mueve el control de temperatura hacia el azul, a un número más bajo. Si queda un tinte verde o rosa, para eso está el segundo control (matiz). También puedes pulsar con el cuentagotas sobre algo que sea gris en la realidad, y el programa desplaza toda la foto hasta que ese punto queda sin color. La luz del atardecer y el resplandor de una lámpara se van junto con el amarillo."
+		},
+		{
+			"q": "¿Se puede cambiar el balance de blancos de un JPEG?",
+			"a": "Se pueden hacer cambios pequeños, y los fuertes son más difíciles, porque la cámara ya ha mezclado su elección con los colores y ha descartado una parte de los datos. La herramienta de balance de blancos de NX Studio, de Nikon, no admite archivos JPEG corrientes. En un [archivo RAW](handbook:raw-and-jpeg), el balance de blancos se guarda al lado de lo registrado, así que se puede cambiar sin tocar esos datos."
+		},
+		{
+			"q": "¿Dónde pulso con el cuentagotas del balance de blancos?",
+			"a": "Pulsa sobre algo que sea gris en la realidad: el programa trata el punto marcado como si no tuviera color y desplaza toda la foto para que encaje. En nuestro ejemplo, pulsar sobre el agua verde volvió rosas el cisne y el cielo. Las cosas blancas pueden tener un color propio, así que unas plumas blancas también son una suposición."
+		},
+		{
+			"q": "¿Qué diferencia hay entre temperatura y matiz?",
+			"a": "La temperatura lleva toda la foto entre el azul y el naranja, y el matiz la lleva entre el verde y el rosa. La temperatura se indica en [kelvin](handbook:kelvin-and-tint), y un número más alto hace la foto más cálida. El matiz sirve para un tinte verde o rosa que la temperatura no puede quitar. El sentido de los números del matiz cambia según el programa: en NX Studio y darktable, los valores más altos añaden verde."
+		}
+	]
+}

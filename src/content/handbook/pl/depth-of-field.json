@@ -1,5 +1,5 @@
 {
-	"_source": "7aec366b1a3b",
+	"_source": "572c5b86c560",
 	"title": "Co jest ostre, a co miękkie",
 	"summary": "Ta część sceny, od bliska do daleka, która wygląda ostro (głębia ostrości). Przysłona, odległość i ogniskowa wpływają na nią razem.",
 	"figures.cars.items.0.label": "Ostrość daleko",
@@ -23,5 +23,7 @@
 	"figures.sides.items.1.label": "Nieostro z przodu",
 	"figures.sides.caption": "Na pierwszym zdjęciu roślina na kubku jest wyraźna, a kartka włożona do książki za nim rozmyta. Na drugim wyraźne są małe płytki na kominach, a lampki i przewody przed nimi są nieostre.",
 	"figures.doll.caption": "Miękkość przed głównym motywem. Metalowa krata blisko aparatu rozpływa się w blade kształty, a lalka i ołtarz za nią zachowują szczegóły.",
-	"figures.ring.caption": "Dwa pierścienie na jednych drzwiach. Prawy jest wyraźny, a lewy miękki. Z samego zdjęcia nie da się odczytać, jaka przysłona lub odległość to dała."
+	"figures.ring.caption": "Dwa pierścienie na jednych drzwiach. Prawy jest wyraźny, a lewy miękki. Z samego zdjęcia nie da się odczytać, jaka przysłona lub odległość to dała.",
+	"figures.dublin.alt": "Ulice z niską zabudową w mieście, widziane z góry. W pasie pośrodku dachówki, okna i zaparkowane samochody są ostre. Wyżej domy rozpływają się w miękkie plamy koloru, a dachy na dole też są trochę nieostre.",
+	"figures.dublin.caption": "Zdjęcie Dublina z góry. Rozmycie dodano później w programie komputerowym i ostry pozostał tylko pas pośrodku. W badaniu użyto innych obrazów, także rozmytych komputerowo."
 }

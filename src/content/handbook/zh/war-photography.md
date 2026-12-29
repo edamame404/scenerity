@@ -2,13 +2,15 @@
 
 战地摄影（也叫战争摄影）记录武装冲突，以及它给人和地方带来了什么。医院、空荡的街道和战后的岁月也包括在内。
 
-这里没有放任何战争照片。有些链接里的页面有伤者或死者的照片。记录俄罗斯对乌克兰发动的战争的摄影师，另有[一篇专门的文章](handbook:ukrainian-war-photographers)。
+这里的战争照片摄于 1855 年，照片里没有人受伤。有些链接里的页面有伤者或死者的照片。记录俄罗斯对乌克兰发动的战争的摄影师，另有[一篇专门的文章](handbook:ukrainian-war-photographers)。
 
 [[window]]
 
 ## 它是怎样开始的
 
 1855 年，[罗杰·芬顿（Roger Fenton）](https://blogs.loc.gov/picturethis/2017/03/witness-to-history-roger-fentons-photographs-of-the-crimean-war/)在克里米亚工作，带着一辆当暗房用的马车。他需要的曝光时间太长，拍不了战斗；死者，他没有拍进画面。1862 年，亚历山大·加德纳（Alexander Gardner）在美国拍下了[安提塔姆战场](https://www.nps.gov/anti/learn/historyculture/photography.htm)，当时死者还没有下葬。那时报纸还印不了照片，读者看到的是木刻版画。
+
+[[van]]
 
 后来的摄影师离得更近：
 
@@ -25,6 +27,9 @@
 这些说法在[真实、处理过，还是生成的](handbook:real-edited-or-generated)里有解释。
 
 - **很可能是摆拍。** 芬顿给[同一条路拍了两张照片](https://publicdomainreview.org/collection/roger-fenton-valley-of-the-shadow-of-death/)，一张路上有炮弹，一张没有。从山坡上小石头的位置推测，有炮弹的那张是后拍的。是谁搬动了炮弹，不得而知。
+
+[[road]]
+
 - **摆拍，说明文字也不实。** 1863 年在葛底斯堡，加德纳和蒂莫西·奥沙利文（Timothy O'Sullivan）[搬动了一名阵亡士兵](https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter/)，又给他拍了一次。美国国家档案馆说，图片说明里讲的故事不可能发生。
 - **尚无定论。** 卡帕 1936 年的《倒下的士兵》（The Falling Soldier），长期被认为拍摄于塞罗穆里亚诺。研究者何塞·曼努埃尔·苏斯佩雷吉（José Manuel Susperregui）[比对了山丘的轮廓](https://www2.oberlin.edu/faculty/sfaber/FallingSoldier.pdf)，认为地点在埃斯佩霍附近，并认为是摆拍。2009 年，卡帕档案的一位策展人表示[没有被说服](https://www.nzherald.co.nz/world/battlelines-redrawn-over-war-photo/6QUGVWPHAYLNXWZ3W7RLAONOYQ/)。摆拍一说没有得到证实。
 - **照片真实，作者有争议。** 1972 年摄于越南的《战争的恐怖》（The Terror of War），没有人怀疑它的真实性。美联社[仍然署名黄功吾（Nick Ut）](https://ny1.com/nyc/all-boroughs/ap-top-news/2025/05/06/associated-press-finds-no-definitive-evidence-to-change-credit-for-famous-vietnam-war-photo)。世界新闻摄影基金会（World Press Photo，即“荷赛”的主办方）[在 2025 年暂停了这一署名](https://www.worldpressphoto.org/news/2025/authorship-attribution-suspended-for-the-terror-of-war)。它说，另外两位摄影师当时所在的位置可能更符合，但没有把署名给其中任何一位。

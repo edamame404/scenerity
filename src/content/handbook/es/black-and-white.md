@@ -1,6 +1,6 @@
 ## Qué es una foto en blanco y negro
 
-En blanco y negro, la foto conserva lo clara que es cada cosa y prescinde de su color (imagen monocroma). La cámara o el programa de edición tiene que decidir en qué gris se convierte cada color.
+En blanco y negro, la foto conserva lo clara que es cada cosa y prescinde de su color (imagen monocroma). La cámara o el programa de edición tiene que decidir en qué gris se convierte cada color, y tú puedes cambiarlo con un filtro de color.
 
 El rojo y el verde son muy distintos para la mayoría de la gente. En gris pueden salir iguales, y entonces solo los separan los bordes, la textura y las sombras.
 
@@ -21,9 +21,13 @@ Los manuales de las cámaras describen así los filtros habituales:
 
 **El contraste.** Sin los colores, la diferencia entre lo claro y lo oscuro pesa más en la imagen. Al subir el contraste, el efecto de un filtro también parece más fuerte. Hay más sobre esto en [claros, oscuros y contraste](handbook:light-and-dark).
 
-**El tinte.** Se puede poner un solo color sobre todos los grises (virado). El marrón se conoce como sepia, y algunas cámaras ofrecen también azul y otros colores.
+**El tinte.** Se puede poner un solo color sobre todos los grises (virado).
 
 [[tint]]
+
+El marrón se conoce como sepia, y algunas cámaras ofrecen también azul y otros colores.
+
+[[acropolis]]
 
 ## Lo que cuesta
 

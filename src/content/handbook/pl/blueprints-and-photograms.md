@@ -6,6 +6,8 @@ Cyjanotypia to niebieski obraz, który powstaje dzięki solom żelaza, światłu
 
 Cyjanotypię wynalazł w 1842 roku John Herschel. Rok później botaniczka Anna Atkins użyła jej w książce o brytyjskich glonach. Od lat 80. XIX wieku kopiowano nią rysunki inżynierów, stąd angielskie słowo „blueprint”. László Moholy-Nagy zaczął robić fotogramy w 1922 roku.
 
+[[algae]]
+
 ## Jak powstaje niebieska odbitka
 
 Te kroki pochodzą z broszury jednego zestawu, firmy Jacquard.

@@ -1,5 +1,5 @@
 {
-	"_source": "d7d9b7323a3f",
+	"_source": "da81f5d2334a",
 	"title": "Schwarz-Weiß",
 	"summary": "Ohne Farbe bleiben nur Hell und Dunkel. Zwei Farben können zum selben Grau werden, und ein Filter ändert, welche von beiden heller ist.",
 	"figures.rings.steps.0.label": "Wie veröffentlicht",
@@ -28,5 +28,7 @@
 	"figures.tint.items.1.alt": "Dieselbe Treppe und dieselben Wände mit einer hellbraunen Tönung über dem ganzen Foto.",
 	"figures.tint.items.1.note": "Eine einzige bräunliche Farbe über allem.",
 	"figures.tint.edit": "über das ganze Foto wurde eine warme Tönung gelegt.",
-	"figures.tint.caption": "Die Formen von Licht und Schatten sind auf beiden gleich. Nur die Tönung ist anders."
+	"figures.tint.caption": "Die Formen von Licht und Schatten sind auf beiden gleich. Nur die Tönung ist anders.",
+	"figures.acropolis.alt": "Ein altes Foto in Brauntönen. Ein griechischer Tempel mit Säulenreihen steht auf einer flachen Anhöhe zwischen kleinen Bäumen. Dahinter liegt ein felsiger Hügel, auf dem Ruinen stehen.",
+	"figures.acropolis.caption": "Ein alter Abzug auf Papier. Von den dunklen Bäumen bis zum hellen Himmel sind alle Töne Abstufungen eines einzigen Brauns. Das Museum nennt ihn einen Kohledruck in Brauntönen und schreibt, dass ein solches Bild aus Gelatine besteht, die Pigment enthält."
 }

@@ -1,0 +1,25 @@
+{
+	"_source": "d288d2dfd981",
+	"items": [
+		{
+			"q": "Woran erkenne ich, ob ein Bild von einer KI stammt?",
+			"a": "Allein durch Hinsehen erkennen Sie es oft nicht, auch wenn Sie sorgfältig sind. In einem [Test mit mehr als 50.000 Menschen](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes) wurden generierte Bilder nach einer Sekunde in 72 Prozent der Fälle erkannt und nach zehn in 80 Prozent. Die Forschenden nennen Anzeichen wie wächserne Haut oder Schatten, die nicht passen. Ein zweiter Weg ist die Suche danach, wer das Bild zuerst veröffentlicht hat."
+		},
+		{
+			"q": "Kann ein Programm KI-Bilder erkennen?",
+			"a": "Programme übersehen sie oft, heißt es in einem [Bericht der Northwestern University](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes), vor allem wenn ein Bild danach zugeschnitten oder komprimiert wurde. Manche Kameras und Programme fügen der Datei eine signierte Vorgeschichte hinzu, die angeben kann, ob KI beteiligt war. Diese Vorgeschichte lässt sich entfernen, und fehlt sie einer Datei, beweist das keine Fälschung."
+		},
+		{
+			"q": "Ist ein bearbeitetes Foto eine Fälschung?",
+			"a": "Ob ein bearbeitetes Foto als Fälschung gilt, hängt davon ab, was verändert wurde und was das Bild verspricht. Die Nachrichtenagentur Associated Press lässt Zuschneiden und kleine Änderungen an Helligkeit und Farbe zu und lehnt Änderungen ab, die die Szene wesentlich verändern. Ein Bild, das offen zeigt, dass es zusammengesetzt ist, behauptet nicht, das festzuhalten, was da war. In einer Bildunterschrift kann stehen, was da war und was Sie verändert haben."
+		},
+		{
+			"q": "Kann ich mit einem Handyfoto an einem Wettbewerb für Pressefotos teilnehmen?",
+			"a": "World Press Photo nimmt Handyfotos an, wenn sie im Standardmodus aufgenommen wurden. Die [Seite des Wettbewerbs](https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation), gelesen im Dezember 2026, schließt HDR, Porträtmodus und Panorama auf dem Handy aus und auch Lichteffekte, die es hinzufügt. Generierte Teile sind verboten, ebenso das Vergrößern mit KI. Andere Wettbewerbe haben eigene Regeln."
+		},
+		{
+			"q": "Muss ich ein KI-Bild kennzeichnen, das ich online stelle?",
+			"a": "In der EU hängt es davon ab, wer Sie sind und was das Bild zeigt. Seit dem 2. August 2026 muss eine Person oder Organisation, die mit KI einen Deepfake herstellt, das offenlegen, und das Gesetz nimmt persönliche, nicht berufliche Tätigkeit aus. Wo diese Grenze verläuft, wurde nicht untersucht, und die Regeln anderer Länder und einzelner Websites wurden nicht gelesen. Das ist keine Rechtsberatung."
+		}
+	]
+}

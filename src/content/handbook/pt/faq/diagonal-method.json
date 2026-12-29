@@ -1,0 +1,21 @@
+{
+	"_source": "7236c14af2b2",
+	"items": [
+		{
+			"q": "Quem inventou o método das diagonais na fotografia?",
+			"a": "Quem o descreveu foi o fotógrafo e professor holandês Edwin Westhoff. Ele ensinava a regra dos terços fazia muito tempo e queria descobrir por que ela só diz de modo aproximado onde pôr as coisas. Examinou então fotografias, pinturas e gravuras em água-forte e notou detalhes nas linhas a 45°. Os artigos do próprio Westhoff, de 2007 e 2009, não foram lidos para esta página."
+		},
+		{
+			"q": "Qual é a diferença entre o método das diagonais e a regra dos terços?",
+			"a": "O método das diagonais usa quatro linhas inclinadas, e a regra dos terços usa linhas horizontais e verticais. Nos [terços](handbook:rule-of-thirds), os lugares especiais são os cruzamentos. Aqui, um detalhe pode estar em qualquer ponto de uma linha, perto de um canto ou próximo do meio. O método também é mais rigoroso: o detalhe fica exatamente na linha, enquanto os terços são uma orientação aproximada."
+		},
+		{
+			"q": "As linhas do método das diagonais vão de canto a canto?",
+			"a": "Só em uma foto quadrada. Em um quadro mais comprido, cada linha sai do seu canto a 45° e termina no lado comprido oposto. Em uma foto 3:2, ela chega a dois terços do comprimento desse lado. As linhas de canto a canto pertencem a outro método, a [simetria dinâmica](handbook:dynamic-symmetry)."
+		},
+		{
+			"q": "O método das diagonais funciona em paisagens?",
+			"a": "Só em parte, segundo a descrição da Wikipédia: paisagens dependem mais da imagem inteira ou de linhas como a do horizonte. O método precisa de um detalhe para posicionar, por exemplo uma pessoa ou uma árvore isolada. A Wikipédia assinala que falta uma fonte para uma frase sobre essa necessidade de um detalhe, e não foi encontrado nenhum teste independente do método."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "365c1a0acffb",
+	"items": [
+		{
+			"q": "Perché gli angoli delle mie foto sono scuri?",
+			"a": "Ai bordi dell’inquadratura arriva meno luce che al centro, e questo si chiama vignettatura. Una parte spesso sparisce con un’apertura più piccola di 2 o 3 stop, e ogni stop dimezza la luce. Anche un filtro spesso o un paraluce non adatto possono coprire gli angoli. Molte fotocamere e molti programmi di fotoritocco possono schiarirli, e allora si può vedere più disturbo."
+		},
+		{
+			"q": "Che cosa sono le linee colorate intorno ai rami nelle mie foto?",
+			"a": "Sono bordi colorati, detti aberrazione cromatica. Il vetro devia ogni colore in modo un po’ diverso, quindi dove lo scuro incontra il chiaro, per esempio un ramo contro il cielo, può comparire una sottile linea colorata. Un’apertura più piccola ne attenua alcuni, e quelli che aumentano verso gli angoli restano. Molte fotocamere e molti programmi di fotoritocco possono toglierli."
+		},
+		{
+			"q": "Come evito i riflessi (flare) nell’obiettivo?",
+			"a": "Girati dall’altra parte rispetto alla luce, oppure fai ombra all’obiettivo con un paraluce o con la mano, se la luce è fuori dall’inquadratura. Anche un filtro aggiunge superfici che possono riflettere, quindi puoi provare a scattare senza. Quando la lampada o il sole sono nell’immagine, le macchie si spostano con la fotocamera."
+		},
+		{
+			"q": "Si possono raddrizzare le linee curve vicino al bordo di una foto?",
+			"a": "Sì, molte fotocamere e molti programmi di fotoritocco possono raddrizzarle. La correzione taglia un po’ i bordi e riduce leggermente i dettagli visibili, dice Canon. Su un modello Canon va attivata prima dello scatto, e con un file RAW si può fare più tardi in un programma. I muri che pendono e restano dritti sono [verticali convergenti](handbook:converging-verticals)."
+		}
+	]
+}

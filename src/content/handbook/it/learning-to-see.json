@@ -1,5 +1,5 @@
 {
-	"_source": "bf2469120793",
+	"_source": "0b5158980c4f",
 	"title": "Imparare a vedere",
 	"summary": "Accorgersi delle cose si può esercitare, con una fotocamera o senza. Piccoli esercizi per una foto, una via e una finestra, e che cosa dicono gli studi sul guardare e sul ricordare.",
 	"figures.door.steps.0.label": "Primo sguardo",
@@ -13,9 +13,17 @@
 	"figures.door.steps.2.note": "La macchia ha la forma di una finestra con le sbarre. La finestra stessa non è nell’immagine.",
 	"figures.door.edit": "nel secondo passo la foto è ritagliata sulla parte centrale in basso.",
 	"figures.door.caption": "Un portone a Firenze, guardato tre volte. Ogni volta la domanda è diversa.",
+	"figures.ten-things.alt": "Una scena invernale dipinta, vista dall’alto: un’ampia distesa di ghiaccio con moltissime piccole figure. Pattinano, stanno in gruppo e portano carichi, una è distesa sul ghiaccio e un cavallo tira una slitta rossa. A sinistra ci sono case di mattoni, una chiesa, alberi spogli con uccelli e, sulla neve, un’asse tenuta sollevata da un bastone.",
+	"figures.ten-things.caption": "Un dipinto del 1608 circa, scelto per questo articolo come esempio su cui provare l’esercizio. Sul ghiaccio le persone pattinano, giocano e cadono. Ci sono cose da trovare anche alle finestre, tra gli alberi e nel cielo.",
 	"figures.updown.items.0.label": "In su",
 	"figures.updown.items.0.note": "Due acchiappasogni sono appesi dietro le sbarre di un balcone.",
 	"figures.updown.items.1.label": "In giù",
 	"figures.updown.items.1.note": "L’ombra di una rete di corda è distesa sulla ghiaia fine.",
-	"figures.updown.caption": "Due foto scattate senza puntare la fotocamera all’altezza degli occhi, una verso l’alto e una verso il basso."
+	"figures.updown.caption": "Due foto scattate senza puntare la fotocamera all’altezza degli occhi, una verso l’alto e una verso il basso.",
+	"figures.whole-and-part.items.0.label": "L’oggetto intero",
+	"figures.whole-and-part.items.0.alt": "Una brocca di terracotta dipinta, con un manico, davanti a uno sfondo grigio. Si vede tutta, dal bordo al piede. Vi sono dipinti, per lo più in nero, centauri in corsa, fasce di motivi e bovini con le corna.",
+	"figures.whole-and-part.items.1.label": "Una parte",
+	"figures.whole-and-part.items.1.alt": "Una piccola parte della stessa brocca riempie l’immagine: un centauro in corsa, metà uomo e metà cavallo, e sotto le fasce di punti e linee.",
+	"figures.whole-and-part.edit": "la seconda immagine è ritagliata dalla prima.",
+	"figures.whole-and-part.caption": "Due compiti di quello studio in un museo: fotografare un oggetto intero e ingrandirne una sola parte. Questa brocca non era nello studio ed è solo un esempio."
 }

@@ -1,0 +1,21 @@
+{
+	"_source": "42cc5b0ebc90",
+	"items": [
+		{
+			"q": "¿Qué modo de enfoque sigue a un motivo en movimiento?",
+			"a": "El que suele llamarse AF-C, o Servo en Canon: continúa ajustando el enfoque mientras cambia la distancia. No mantiene un punto fijo, así que al mover el encuadre el enfoque puede irse a otra cosa. No se ha encontrado ningún estudio independiente sobre la frecuencia con la que fallan este modo y el de enfocar una vez cuando el motivo se mueve."
+		},
+		{
+			"q": "¿Por qué mi cámara enfoca y desenfoca todo el rato?",
+			"a": "Muchas cámaras buscan los bordes más nítidos (detección de contraste), y para encontrarlos el objetivo tiene que pasarse del punto más nítido y volver. Les cuestan las cosas oscuras, brillantes o de poco contraste, y también los cristales y los patrones que se repiten. Puedes apuntar a un borde bien marcado que esté a la misma distancia o [enfocar a mano](handbook:manual-focus)."
+		},
+		{
+			"q": "¿Por qué la cámara no dispara cuando pulso el botón?",
+			"a": "Puede que la cámara esté esperando a que el enfoque esté listo. Si está ajustada para dar prioridad al enfoque, retiene la foto, y el momento puede pasar. Si está ajustada para dar prioridad al disparo, cada pulsación da una foto, y algunas pueden salir desenfocadas. Muchas cámaras permiten elegirlo para cada modo de enfoque."
+		},
+		{
+			"q": "¿Uso enfoque único o continuo para un retrato?",
+			"a": "Los dos pueden servir, y cada uno tiene su precio. El enfoque único te permite enfocar, mantener pulsado el botón y mover el encuadre, y se queda en la distancia anterior si la persona se inclina hacia delante. El continuo sigue a la persona y puede irse a otra cosa cuando mueves el encuadre. Un fotógrafo probó una Nikon Z8 con una carta de prueba inmóvil y vio poca diferencia de nitidez entre los dos."
+		}
+	]
+}

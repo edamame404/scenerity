@@ -1,0 +1,25 @@
+{
+	"_source": "3ee64bd82be3",
+	"items": [
+		{
+			"q": "Si possono scansionare i negativi con il telefono?",
+			"a": "Sì, puoi fotografare un negativo con il telefono, anche se le nostre fonti non contengono nessuna prova di quanto sia buono il risultato. Il metodo è lo stesso che con una fotocamera: il negativo sta sopra una luce uniforme, lo fotografi da molto vicino e un programma inverte il chiaro e lo scuro. Su [un blog della Library of Congress](https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/) nel 2014 l’autore ha risposto a un lettore che le immagini fatte con i telefoni potrebbero bastare per una consultazione rapida, e non per una copia duratura della qualità più alta."
+		},
+		{
+			"q": "Uno scanner piano normale può scansionare i negativi?",
+			"a": "Solo se ha una luce nel coperchio, così che la luce attraversi la pellicola. Uno scanner di questo tipo prende più strisce alla volta, e anche pellicole più grandi. Nella prova di un sito lo scanner piano Epson V850 teneva separate le linee sottili fino a circa 2300 pixel per pollice, anche se sulla scatola c’è scritto 6400."
+		},
+		{
+			"q": "Che differenza c’è tra la scansione del laboratorio e quella fatta in casa?",
+			"a": "Con il laboratorio hai meno lavoro, e la prima decisione su luminosità e colore la prende il laboratorio. In casa decidi tu, e ci vuole tempo: nelle prove di un sito uno scanner per pellicola ha impiegato circa 1,5 minuti per un fotogramma, e uno scanner piano con la rimozione della polvere circa 2 ore per un rullino da 36. Nella prova di un blog con due negativi, le scansioni fatte con la fotocamera e quelle del laboratorio si distinguevano a fatica, e uno scanner piano più economico dava un’immagine meno nitida."
+		},
+		{
+			"q": "I negativi servono ancora dopo la scansione?",
+			"a": "Sì, se pensi di scansionare o stampare di nuovo la foto. [Harman, un produttore di pellicole](https://harmanphoto.co.uk/faq), definisce i negativi un archivio fisico e consiglia di ritirarli dal laboratorio qualunque pellicola tu usi. Un file ha le dimensioni e i colori scelti il giorno della scansione. Per toccare le strisce, i National Archives degli Stati Uniti consigliano di usare guanti puliti e di tenerle per i bordi."
+		},
+		{
+			"q": "Come si toglie la polvere dai negativi prima della scansione?",
+			"a": "Usa un pennello morbido o una pompetta a mano, come consigliano per le fotografie i National Archives degli Stati Uniti. Chiedono di usare guanti puliti e di tenere le strisce per i bordi, e sconsigliano l’aria compressa in bomboletta. Alcuni scanner trovano la polvere anche con la luce infrarossa. Secondo Epson questo non funziona con le diapositive Kodachrome e con la pellicola in bianco e nero la cui immagine è fatta di argento."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "42cc5b0ebc90",
+	"items": [
+		{
+			"q": "Qual modo de foco acompanha um assunto em movimento?",
+			"a": "O que costuma se chamar AF-C, ou Servo na Canon: ele segue ajustando o foco enquanto a distância muda. Ele não mantém um ponto fixo, então o foco pode ir para outra coisa quando você muda o enquadramento. Não foi encontrado nenhum estudo independente sobre quantas vezes esse modo e o de focar uma vez erram quando o assunto se move."
+		},
+		{
+			"q": "Por que minha câmera fica focando e desfocando sem parar?",
+			"a": "Muitas câmeras procuram os contornos mais nítidos (detecção de contraste), e para achá-los a lente precisa passar do ponto mais nítido e voltar. Coisas escuras, brilhantes ou de pouco contraste são difíceis para a câmera, assim como vidro e padrões que se repetem. Você pode apontar para um contorno claro que esteja à mesma distância ou [focar à mão](handbook:manual-focus)."
+		},
+		{
+			"q": "Por que a câmera não tira a foto quando aperto o botão?",
+			"a": "A câmera pode estar esperando até o foco ficar pronto. Se está ajustada para dar prioridade ao foco, ela segura a foto, e o momento pode passar. Se está ajustada para dar prioridade à foto, cada vez que você aperta o botão sai uma foto, e algumas podem ficar fora de foco. Muitas câmeras deixam escolher isso para cada modo de foco."
+		},
+		{
+			"q": "Uso foco único ou contínuo para um retrato?",
+			"a": "Os dois podem funcionar, e cada um tem o seu preço. O foco único permite focar, segurar o botão e mudar o enquadramento, e fica na distância antiga se a pessoa se inclina para a frente. O foco contínuo acompanha a pessoa e pode ir para outra coisa quando você muda o enquadramento. Um fotógrafo testou uma Nikon Z8 com um alvo parado e viu pouca diferença de nitidez entre os dois."
+		}
+	]
+}

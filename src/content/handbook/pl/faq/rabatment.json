@@ -1,0 +1,21 @@
+{
+	"_source": "40a77e0046f9",
+	"items": [
+		{
+			"q": "Jak znaleźć linie rabatmentu na swoim zdjęciu?",
+			"a": "Otwórz narzędzie kadrowania, wybierz format 1:1 i dosuń kwadrat do jednego końca zdjęcia. Wewnętrzny bok kwadratu to jedna linia. Dosuń go do drugiego końca, żeby znaleźć drugą linię, a potem anuluj przycięcie. Na zdjęciu 3:2 te same linie pokazuje siatka trójpodziału."
+		},
+		{
+			"q": "Czy rabatment to to samo co zasada trójpodziału?",
+			"a": "Na zdjęciu 3:2 linie są te same, a w innych formatach się rozchodzą. [Linie trójpodziału](handbook:rule-of-thirds) mają w każdym kadrze to samo położenie w procentach. Boki kwadratów się przesuwają: na zdjęciu 4:3 leżą na liniach podziału na ćwiartki, a na zdjęciu 16:9 na około 44 i 56%, blisko środka."
+		},
+		{
+			"q": "Czy rabatment działa w kadrze pionowym?",
+			"a": "Tak, oba kwadraty leżą wtedy na górze i na dole kadru. Ich wewnętrzne boki to linie poziome, więc na jednej z nich może leżeć granica, na przykład koniec ściany. Na pionowym zdjęciu 3:2 linie są na jednej trzeciej i dwóch trzecich wysokości."
+		},
+		{
+			"q": "Którzy malarze stosowali rabatment?",
+			"a": "Strona internetowa The Art History Project podaje, że artyści korzystali z niego co najmniej od wczesnego renesansu, i pokazuje malowidło Giotta. Wikipedia wskazuje takie kwadraty w dziełach Moneta, Rembrandta i Caillebotte’a. Są to późniejsze odczytania gotowych obrazów, a żadnych słów malarzy o tej metodzie tam nie przytoczono."
+		}
+	]
+}

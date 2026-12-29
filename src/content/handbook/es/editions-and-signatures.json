@@ -1,7 +1,12 @@
 {
-	"_source": "8b00a9d01648",
+	"_source": "a439fadfd3b1",
 	"title": "Ediciones, firmas y certificados",
 	"summary": "Qué significan 2/20, AP, vintage y un certificado en una copia fotográfica, quién hace la promesa que hay detrás del número y qué dicen algunas leyes sobre ello.",
 	"figures.posters.caption": "Dos hojas impresas pegadas en una pared. Nada en ellas dice cuántas copias hay. Las letras que hay debajo del corazón pueden ser una firma, pero la foto no lo aclara.",
+	"figures.signac.items.0.label": "La estampa",
+	"figures.signac.items.0.alt": "Una estampa clara con veleros en un mar amarillo y verde. En el margen del papel, abajo a la derecha, hay una firma pequeña y un número.",
+	"figures.signac.items.1.label": "La esquina inferior derecha",
+	"figures.signac.items.1.alt": "La misma esquina ampliada. A lápiz pone P Signac y, a la derecha, 28/40.",
+	"figures.signac.caption": "Una estampa del pintor Paul Signac, aproximadamente de la década de 1890. En el margen, a lápiz, hay una firma y el número 28/40, que se lee como la copia 28 de cuarenta. El museo no dice cuándo se escribió el número.",
 	"figures.backs.caption": "El dorso de varios cuadros en un mercado callejero. Cada uno lleva a mano un título, un nombre y un año, y algunos indican también los materiales. Los cuadros como estos suelen ser piezas únicas, así que no hace falta un número de copias. En una copia fotográfica se añade ese número."
 }

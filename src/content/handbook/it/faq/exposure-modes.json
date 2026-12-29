@@ -1,0 +1,21 @@
+{
+	"_source": "13c6b68c7bbb",
+	"items": [
+		{
+			"q": "Che cosa vogliono dire Av e Tv sulla fotocamera?",
+			"a": "[Av sta per aperture value e Tv per time value](https://en.wikipedia.org/wiki/Mode_dial), cioè valore di apertura e valore di tempo. In Av tu scegli l’apertura dell’obiettivo e la fotocamera sceglie il tempo. In Tv tu scegli il tempo e la fotocamera sceglie l’apertura. Altri produttori scrivono A e S per le stesse due modalità."
+		},
+		{
+			"q": "Devo usare per forza la modalità manuale?",
+			"a": "No. La modalità non lascia tracce nella foto: con la stessa apertura, lo stesso tempo e lo stesso ISO l’esposizione è uguale in qualsiasi modalità. La manuale aiuta quando vuoi che le impostazioni restino come sono mentre cambia la luce o la scena. Il prezzo è che la luce la tieni d’occhio tu."
+		},
+		{
+			"q": "Che differenza c’è tra P e Auto?",
+			"a": "In tutte e due la fotocamera sceglie l’apertura dell’obiettivo e il tempo. In P di solito puoi impostare tu l’ISO, e su molte fotocamere puoi girare una ghiera per avere un’altra coppia con la stessa luminosità. In Auto la fotocamera decide quasi tutto."
+		},
+		{
+			"q": "Perché con la priorità dei tempi le foto vengono troppo scure?",
+			"a": "Il tempo che hai impostato può essere così breve che l’obiettivo non riesce ad aprirsi abbastanza. Alcune fotocamere avvisano, e la Fujifilm X-T3 mostra in rosso il valore del diaframma. Puoi scegliere un tempo più lungo, alzare l’ISO o aggiungere luce."
+		}
+	]
+}

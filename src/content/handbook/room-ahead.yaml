@@ -53,6 +53,30 @@ figures:
     caption:
       en: The gull faces the near edge. About 18 percent of the width is ahead of its beak and 57 percent is behind its tail. It is also high in the frame, with the sign below.
       uk: Мартин повернутий до ближчого краю. Перед його дзьобом близько 18 відсотків ширини, за хвостом 57. До того ж він високо в кадрі, а вивіска нижче.
+  dog:
+    kind: photo
+    image: work:bewick-ban-dog
+    draw:
+      - line: [0.0274, 0.405, 0.2534, 0.405]
+      - { line: [0.93, 0.21, 0.9748, 0.21], dash: true }
+    alt:
+      en: "An old wood engraving on yellowed paper: a large dog with a white chest stands in a farmyard, seen from the side and facing left. A pig with piglets and three small dogs are in the space ahead of it. Its raised tail almost reaches the right end of the scene."
+      uk: "Стара гравюра на дереві, пожовклий папір: великий пес із білими грудьми стоїть на подвір’ї ферми, його видно збоку, він повернутий ліворуч. У просторі перед ним свиня з поросятами і троє малих собак. Піднятий хвіст майже сягає правого кінця сцени."
+    caption:
+      en: "A dog engraved by Thomas Bewick, from the book that gave the study 218 of its 357 pictures. The solid line in front of the nose is about 24 percent of the engraving’s width, the dashed line behind the tail about 5. On average the difference in this book was smaller: animals facing left had about 10 percent in front and 7 behind."
+      uk: "Пес на гравюрі Томаса Б’юїка з книжки, з якої дослідники взяли 218 із 357 зображень. Суцільна лінія перед носом займає близько 24 відсотків ширини гравюри, штрихова за хвостом близько 5. У середньому різниця в цій книжці була меншою: тварини, повернуті ліворуч, мали близько 10 відсотків ширини попереду і 7 позаду."
+  portrait:
+    kind: photo
+    image: work:roberti-ginevra-bentivoglio
+    draw:
+      - line: [0, 0.356, 0.265, 0.356]
+      - { line: [0.899, 0.295, 1, 0.295], dash: true }
+    alt:
+      en: "A painted portrait of a woman seen exactly from the side, facing left, before a dark green curtain. She wears a white veil over fair hair, two rows of pearls and a dark gown with golden bands. At the left edge, past the curtain, there is a strip of sky and a town."
+      uk: "Живописний портрет жінки, яку видно точно збоку, вона повернута ліворуч на тлі темно-зеленої завіси. На світлому волоссі біле покривало, на шиї два ряди перлів, сукня темна із золотистими смугами. Біля лівого краю, за завісою, видно смужку неба й місто."
+    caption:
+      en: "An example of a portrait in profile, by Ercole de’ Roberti. The solid line in front of the nose is about a quarter of the width, the dashed line behind the veil about a tenth. It is not known whether this painting was among the 1,831."
+      uk: "Приклад портрета в профіль роботи Ерколе де Роберті. Суцільна лінія перед носом займає близько чверті ширини, штрихова за покривалом близько десятої частини. Чи була ця картина серед тих 1831, невідомо."
 sources:
   - { name: "Lead room, Wikipedia", url: "https://en.wikipedia.org/wiki/Lead_room" }
   - { name: "Palmer Lab, University of California, Berkeley: spatial composition (summaries of the studies)", url: "https://palmerlab.berkeley.edu/spatial.html" }
@@ -61,3 +85,5 @@ sources:
   - { name: "Forman and others 2021: a face in profile in frames of different widths (abstract)", url: "https://europepmc.org/article/MED/33811279" }
   - { name: "Miton, Sperber and Hernik 2020, Cognitive Science: 1,831 paintings (abstract)", url: "https://www.gsb.stanford.edu/faculty-research/publications/forward-bias-human-profile-oriented-portraits" }
   - { name: "Bertamini, Bennett and Bode 2011, Laterality: 357 historical pictures of animals", url: "https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf" }
+  - { name: "Thomas Bewick, A General History of Quadrupeds, fifth edition, 1807, scan of the Wellcome Collection", url: "https://wellcomecollection.org/works/fxfgm54m" }
+  - { name: "National Gallery of Art: Ercole de’ Roberti, Ginevra Bentivoglio", url: "https://www.nga.gov/artworks/361-ginevra-bentivoglio" }

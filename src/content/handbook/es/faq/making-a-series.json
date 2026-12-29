@@ -1,0 +1,25 @@
+{
+	"_source": "db429048d421",
+	"items": [
+		{
+			"q": "¿Cuántas fotos necesita una serie?",
+			"a": "Las fuentes leídas para este artículo no dan un número fijo. Con menos fotos, cada una pesa más, y con más hay sitio para caminos laterales. El artículo muestra tres fotos de los mismos escalones junto al mar y ocho fotos de gaviotas escogidas de un álbum de 41. Para notar la diferencia, reduce 30 fotos a quince y luego a ocho."
+		},
+		{
+			"q": "¿Cómo elijo entre dos fotos casi iguales?",
+			"a": "Pregúntate qué añade cada una. Las dos pueden quedarse si cada una muestra algo que le falta a la otra. En esto los gustos difieren: en [un estudio](https://pixl.cs.princeton.edu/pubs/Chang_2016_ATF/chang2016-triage-preprint.pdf), diez dueños de álbumes eligieron su favorita en 551 grupos de fotos parecidas. En 358 grupos, personas desconocidas habían votado por la misma, así que en más o menos un tercio no fue así."
+		},
+		{
+			"q": "¿Tienen que llevar la misma edición todas las fotos de una serie?",
+			"a": "Las fotos de una serie no necesitan la misma edición, aunque un aspecto común es una de las cosas que pueden unirlas. Las fotos de una misma cámara, un mismo objetivo y una misma película ya se parecen entre sí. Cuando el material es de origen variado, [una misma edición para todas](handbook:editing-order) puede acercarlas. Si hay demasiada repetición, cuesta distinguir las imágenes."
+		},
+		{
+			"q": "¿Puedo hacer una serie con fotos que ya tengo?",
+			"a": "Sí, los pasos pueden ir en sentido contrario. Las ocho fotos de gaviotas de este artículo se escogieron de un álbum ya terminado. Escribe una frase sobre lo que une las fotos, por ejemplo «gaviotas y piedras viejas en una ciudad», y quita lo que no encaje con ella. Lo que falte puede ser un motivo para volver a salir."
+		},
+		{
+			"q": "¿Importa el orden de las fotos en una serie?",
+			"a": "El orden parece importar un poco, a juzgar por una prueba. En [2015](https://www.cs.ubc.ca/~lsigal/Publications/wacv2015sadeghi.pdf), la gente eligió uno de cuatro álbumes de fotos de vacaciones. El álbum escogido y ordenado por una persona ganó el 32,8 % de las veces, y las mismas fotos barajadas, el 28 %, cuando el azar daría un 25 %. Quienes miran también pueden pasar por alto el orden, porque recorren una exposición en cualquiera de los dos sentidos y hojean los libros de atrás adelante."
+		}
+	]
+}

@@ -1,7 +1,12 @@
 {
-	"_source": "dba5bdf42468",
+	"_source": "417a3cde526a",
 	"title": "镜头上的滤镜",
 	"summary": "装在镜头前面的玻璃，在相机记录之前改变光。偏振镜减弱某些反光，深色滤镜让曝光时间可以更长。",
+	"figures.mudflats.items.0.label": "滤镜转到保留反光的位置",
+	"figures.mudflats.items.0.alt": "灰色天空下湿漉漉的泥滩，一条水道弯弯地穿过。水道两岸泛着白光，周围的泥看起来是灰色的。",
+	"figures.mudflats.items.1.label": "滤镜转到减弱反光的位置",
+	"figures.mudflats.items.1.alt": "同一片景色。水道两岸现在大部分是棕色，有深色的沟纹，只剩一些小亮点。前面的水看起来也是棕色的。",
+	"figures.mudflats.caption": "同一片景色，在几秒之内拍了两次，两次都透过偏振镜拍摄，中间转动了它。拍反光较弱的那张时，相机的设置让进来的光多了大约一倍，所以亮度的差别不只是滤镜造成的。取景范围也稍有不同。",
 	"figures.fish.items.0.label": "在反光下面",
 	"figures.fish.items.0.note": "明亮的反光盖在鱼身上，鱼的颜色显得很淡。",
 	"figures.fish.items.0.alt": "水下一条浅橙色的鱼，上面盖着一片明亮的灰色反光。方框标出了鱼，在画面中间偏左。",

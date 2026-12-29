@@ -1,5 +1,5 @@
 {
-	"_source": "244d37b3eccc",
+	"_source": "5ab93f7c0f58",
 	"title": "Spirales",
 	"summary": "Une courbe qui tourne autour d’un centre tout en s’en éloignant. Il en existe plusieurs types, et une photo montre ici comment vérifier si une spirale est une spirale d’or.",
 	"figures.scrolls.caption": "Deux volutes sculptées, chacune avec une petite spirale en haut et une plus grande en bas. Chaque spirale a son pendant de l’autre côté de la fenêtre, qui tourne dans l’autre sens.",
@@ -14,5 +14,7 @@
 	"figures.kinds.steps.2.note": "Une spirale d’or. En un tour, elle se retrouve presque sept fois plus près du centre, et elle coupe donc la sculpture.",
 	"figures.kinds.edit": "un recadrage. Les spirales dessinées sont aplaties en ovale, car la photo a été prise d’en bas.",
 	"figures.kinds.caption": "La spirale en bas à gauche de la même photo, avec trois courbes superposées. L’ovale a été ajusté à la sculpture : les courbes dessinées sont donc approximatives.",
-	"figures.stairs.caption": "La ligne suit le bord extérieur de l’escalier, et le cercle marque l’endroit où les marches du haut se rejoignent. Le cadre montre moins d’un tour, trop peu pour déterminer le type de courbe."
+	"figures.stairs.caption": "La ligne suit le bord extérieur de l’escalier, et le cercle marque l’endroit où les marches du haut se rejoignent. Le cadre montre moins d’un tour, trop peu pour déterminer le type de courbe.",
+	"figures.fifteen.alt": "Quinze spirales tracées d’un fin trait noir sur blanc, en cinq rangées de trois. Dans la rangée du haut, les écarts entre les tours sont égaux. Dans chaque rangée suivante, la ligne s’ouvre plus vite, et dans celle du bas, une minuscule boucle est suivie d’un seul tour large.",
+	"figures.fifteen.caption": "Les 15 spirales de cette étude. Chaque rangée correspond à un type, avec la spirale régulière en haut et la spirale d’or en bas. Dans les trois rangées intermédiaires, les tours s’élargissent de plus en plus vite d’une rangée à l’autre."
 }

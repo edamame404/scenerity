@@ -47,6 +47,8 @@ A mirror flip swaps left and right. It cuts nothing either, but the picture no l
 
 Then 68 people chose between both forms side by side. Spanish readers, who read from left to right, chose the version in which the picture runs that way in 58 percent of cases. Moroccan readers, who read Arabic from right to left, chose it in 44 percent, and this second result is less certain.
 
+[[siblings]]
+
 ## Things to try
 
 - Turn one photo until its longest line is level. Then name what disappeared at the four edges.

@@ -1,0 +1,21 @@
+{
+	"_source": "cb36aec223c3",
+	"items": [
+		{
+			"q": "Wie viele Blendenstufen Dynamikumfang hat Film?",
+			"a": "Eine einzelne Zahl gibt es nicht, denn es hängt davon ab, was noch als sichtbar gilt. Bei Kodak Gold 200 zählte Roger Clark etwa 7 Stufen mit feinen Einzelheiten und 10 oder mehr, wenn nur große Formen zu sehen sein müssen. DxO Labs schreibt, dass der an der Kurve abgelesene Umfang etwa 9 Stufen für übliche Filme ergibt, 12 für professionelle und bis zu 14 für Schwarz-Weiß. Eine Stufe ist doppelt so viel Licht."
+		},
+		{
+			"q": "Lassen sich ausgefressene Lichter auf Negativfilm retten?",
+			"a": "Manchmal, und nur zum Teil. Ausgefressene Lichter sind helle Stellen, die so viel Licht bekommen haben, dass sie als reines Weiß erscheinen. Eine Wolke, die zu viel Licht bekommen hat, ist auf dem Negativ dicht und kontrastarm, doch etwas von ihrer Form kann für den Scan oder den Abzug noch da sein. Diafilm hat viel weniger Spielraum, und auf einem Sensor ist alles oberhalb der Grenze verloren."
+		},
+		{
+			"q": "Was bedeutet Belichtungsspielraum?",
+			"a": "Der Belichtungsspielraum sagt, wie viel mehr oder weniger Licht ein Film verträgt, bevor das Bild deutlich leidet. In [Kodaks Handbuch für Filmemacher](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf) steht, dass Negativfilm einen großen Spielraum hat und Diafilm einen sehr engen. Der Kontrast der Szene verbraucht einen Teil davon, eine Szene mit schwachem Kontrast lässt also mehr übrig."
+		},
+		{
+			"q": "Warum laufen helle Stellen auf Film weicher aus als auf einem digitalen Foto?",
+			"a": "Negativfilm reagiert bei zunehmendem Licht immer langsamer, deshalb geht eine helle Wolke in kleinen Stufen in Weiß über. Ein Sensor macht bei gleichem Zuwachs an Licht immer gleiche Schritte und hört dann an seiner Grenze auf. Eine Kamera oder ein Programm kann die Linie des Sensors nachträglich mit einer [Gradationskurve](handbook:curves-and-contrast) biegen, und der Übergang zu Weiß kann dann weicher aussehen."
+		}
+	]
+}

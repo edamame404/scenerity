@@ -1,0 +1,25 @@
+{
+	"_source": "7a666b937b29",
+	"items": [
+		{
+			"q": "Que faut-il acheter en plus de l’appareil photo pour commencer ?",
+			"a": "Beaucoup d’appareils numériques ont besoin d’une carte mémoire, et ils prennent des photos sans la plupart des autres accessoires. Le manuel du Fujifilm X-T3, par exemple, dit que ses cartes sont vendues séparément. Un trépied ou un sac règle un problème précis, comme le [flou de bougé](handbook:camera-shake) ou les chocs en chemin."
+		},
+		{
+			"q": "Quelle est la différence entre U3 et V30 sur une carte SD ?",
+			"a": "Les deux signes promettent la même vitesse d’écriture minimale soutenue, 30 mégaoctets par seconde. Ils viennent de deux séries différentes : U3 est une classe de vitesse UHS, et V30 une classe de vitesse vidéo. La vitesse soutenue compte surtout pour la vidéo. La SD Association a écrit en 2016 que les classes plus lentes 2, 4 et 6 conviennent bien si l’on ne fait que prendre et stocker des photos."
+		},
+		{
+			"q": "Peut-on supprimer les photos de la carte mémoire depuis l’ordinateur ?",
+			"a": "Le manuel de Fujifilm pour le X-T3 demande de les supprimer avec l’appareil. La même page dit que renommer des fichiers sur la carte peut poser des problèmes quand vous regardez les images. Copiez d’abord les photos sur l’ordinateur et travaillez-y avec les copies. D’autres fabricants disent peut-être autre chose : vérifiez donc dans le manuel de votre appareil."
+		},
+		{
+			"q": "Pourquoi l’appareil dit-il que la carte mémoire est verrouillée ?",
+			"a": "Le petit curseur de protection en écriture, sur le côté de la carte, est en position verrouillée. On ne peut ni formater une carte verrouillée, ni y enregistrer une image, ni en supprimer une. Le manuel du X-T3 de Fujifilm demande d’éteindre l’appareil avant de retirer la carte, et de faire glisser le curseur du côté déverrouillé avant d’insérer une carte."
+		},
+		{
+			"q": "Peut-on porter un trépied avec l’appareil dessus ?",
+			"a": "Le fabricant de trépieds Benro déconseille de porter un trépied avec l’appareil dessus. Il demande de retirer l’appareil, l’objectif et tout autre matériel avant de déplacer le trépied. Il déconseille aussi de laisser un trépied sans surveillance là où quelqu’un pourrait trébucher."
+		}
+	]
+}

@@ -1,5 +1,5 @@
 {
-	"_source": "ef842bd9e115",
+	"_source": "19745efa28f4",
 	"title": "Miejsce przed motywem",
 	"summary": "Ile kadru leży przed motywem, który patrzy lub porusza się w bok, a ile za nim.",
 	"figures.swan.caption": "Linia ciągła to miejsce przed dziobem, 38% szerokości. Linia przerywana to miejsce za ogonem, 27%.",
@@ -15,5 +15,9 @@
 	"figures.places.edit": "trzy przycięte kadry tej samej wielkości. Każdy zachowuje około 44% opublikowanego zdjęcia.",
 	"figures.places.caption": "Łabędź zachowuje wielkość i wysokość w kadrze. Między kolejnymi wersjami tylko kadr przesuwa się w prawo.",
 	"figures.ducks.caption": "Dwie kaczki są zwrócone w przeciwne strony, więc każda ma przed sobą własne miejsce. Ta z przodu ma przed dziobem 37% szerokości, ta z tyłu 39%.",
-	"figures.gull.caption": "Mewa jest zwrócona do bliższej krawędzi. Przed jej dziobem jest około 18% szerokości, a za ogonem 57%. Jest też wysoko w kadrze, a pod nią widać tablicę."
+	"figures.gull.caption": "Mewa jest zwrócona do bliższej krawędzi. Przed jej dziobem jest około 18% szerokości, a za ogonem 57%. Jest też wysoko w kadrze, a pod nią widać tablicę.",
+	"figures.dog.alt": "Stary drzeworyt na pożółkłym papierze: duży pies z białą piersią stoi na wiejskim podwórzu, widziany z boku i zwrócony w lewo. W przestrzeni przed nim są świnia z prosiętami i trzy małe psy. Uniesiony ogon prawie sięga prawego końca sceny.",
+	"figures.dog.caption": "Pies na rycinie Thomasa Bewicka z książki, z której pochodzi 218 z 357 obrazów użytych w badaniu. Linia ciągła przed nosem zajmuje około 24% szerokości ryciny, a linia przerywana za ogonem około 5%. Średnio różnica w tej książce była mniejsza: zwierzęta zwrócone w lewo miały około 10% szerokości z przodu i 7% z tyłu.",
+	"figures.portrait.alt": "Malowany portret kobiety widzianej dokładnie z boku, zwróconej w lewo, na tle ciemnozielonej zasłony. Na jasnych włosach ma biały welon, na szyi dwa sznury pereł, a na sobie ciemną suknię ze złocistymi pasami. Przy lewej krawędzi, za zasłoną, widać pas nieba i miasto.",
+	"figures.portrait.caption": "Przykład portretu z profilu, który namalował Ercole de’ Roberti. Linia ciągła przed nosem zajmuje mniej więcej jedną czwartą szerokości, a linia przerywana za welonem mniej więcej jedną dziesiątą. Nie wiadomo, czy ten obraz był wśród tych 1831 portretów."
 }

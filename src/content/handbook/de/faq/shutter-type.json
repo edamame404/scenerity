@@ -1,0 +1,21 @@
+{
+	"_source": "960a0594a700",
+	"items": [
+		{
+			"q": "Warum sehen schnelle Dinge auf meinen Fotos verbogen aus?",
+			"a": "Die meisten elektronischen Verschlüsse lesen den Sensor Zeile für Zeile aus, und ein schnelles Ding bewegt sich währenddessen weiter. Auf dem Foto kann es schief, gestreckt oder verbogen aussehen. Eine kürzere Verschlusszeit macht jede Zeile klarer, und die Verbiegung bleibt. Auch ein Gebäude, das stillsteht, kann schief werden, wenn die Kamera schwenkt."
+		},
+		{
+			"q": "Wie schalte ich das Verschlussgeräusch der Kamera aus?",
+			"a": "Wählen Sie im Kameramenü den elektronischen Verschluss, denn er kann lautlos sein und hat keine Vorhänge, die die Kamera erschüttern. Der elektronische erste Verschlussvorhang ist weiterhin zu hören. Der lautlose Verschluss kann schnelle Dinge verbiegen und unter manchen Lampen Streifen hinterlassen."
+		},
+		{
+			"q": "Nutzt sich der Verschluss einer Kamera ab?",
+			"a": "Ein mechanischer Verschluss nutzt sich ab: Seine Vorhänge öffnen und schließen sich bei jedem Foto. Für die R3 nennt Canon bis zu 500.000 Auslösungen. Ein elektronischer Verschluss beginnt und beendet das Foto auf dem Sensor selbst, ohne Vorhänge."
+		},
+		{
+			"q": "Funktioniert der Blitz mit dem elektronischen Verschluss?",
+			"a": "Bei manchen Kameras nicht: Die Sony A7 IV und die Fujifilm X-T3 können mit dem elektronischen Verschluss nicht blitzen. Die Nikon Z6III kann es mit 1/60 Sekunde oder länger. Ein Verschluss im Objektiv gibt das ganze Bild auf einmal frei, und Hasselblad schreibt, dass der Blitz mit allen Zeiten seiner Zentralverschlüsse funktioniert."
+		}
+	]
+}

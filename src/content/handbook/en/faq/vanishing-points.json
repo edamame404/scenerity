@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "How do I find the vanishing point in a picture?",
+			"a": "Take two edges that are parallel in reality and run away from you, such as the two sides of a street, and lay a ruler along each. The place where the rulers cross is the vanishing point. It can lie outside the frame: for one wall in the courtyard photo here it is roughly three frame widths to the left."
+		},
+		{
+			"q": "Why do railway tracks seem to meet in the distance?",
+			"a": "The rails stay the same distance apart, and that gap looks smaller the farther away it is. In the photo the two lines therefore come closer and closer, until they seem to touch. The same thing happens with the walls of a corridor or the edges of a road."
+		},
+		{
+			"q": "How do I move the vanishing point to another part of the frame?",
+			"a": "Turn the camera. If you turn right, the point moves left, and if you turn left, it moves right. Walking without turning leaves it in the same place in the frame and changes the size of near things. Cropping can move it too, and it cuts away part of the photo."
+		},
+		{
+			"q": "Does the vanishing point draw the eye?",
+			"a": "According to [one study with 115 photos](https://arxiv.org/abs/1505.03578) it does: people's gaze was drawn to the area around the point. In one example, text in the photo drew the eyes more. A second paper with a similar result was withdrawn by one of its authors, and the first one doesn't say how many people took part, so the evidence is thin."
+		},
+		{
+			"q": "Why does an arm stretched towards the camera look short?",
+			"a": "A thing that points at the camera looks shorter than the same thing seen from the side. This is called foreshortening. The more directly the arm points at you, the less of its length you see, and from the photo alone its real length is hard to judge."
+		}
+	]
+}

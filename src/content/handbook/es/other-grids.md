@@ -6,7 +6,11 @@ La [regla de los tercios](handbook:rule-of-thirds) divide cada lado del encuadre
 
 **Quintos.** Cuatro líneas en cada dirección, veinticinco partes iguales. Ninguna pasa por el centro.
 
-**Proporciones musicales.** Dos cuerdas que solo se diferencian en la longitud suenan bien juntas cuando sus longitudes guardan una proporción sencilla: 1:2 (una octava), 2:3 (una quinta) o 3:4 (una cuarta). En el siglo XV, Leon Battista Alberti propuso las mismas proporciones para los edificios. Aquí cada lado se divide en dos partes con esa proporción. La quinta musical y una quinta parte del encuadre son cosas distintas con un mismo nombre.
+**Proporciones musicales.** Dos cuerdas que solo se diferencian en la longitud suenan bien juntas cuando sus longitudes guardan una proporción sencilla: 1:2 (una octava), 2:3 (una quinta) o 3:4 (una cuarta). En el siglo XV, Leon Battista Alberti propuso las mismas proporciones para los edificios.
+
+[[facade]]
+
+Para una cuadrícula, cada lado del encuadre se divide en dos partes con una de estas proporciones. La quinta musical y una quinta parte del encuadre son cosas distintas con un mismo nombre.
 
 [[jetty]]
 
@@ -25,6 +29,8 @@ Una proporción se puede usar dos veces seguidas. 2:3 dos veces da 4:6:9, porque
 ## El canon de la página
 
 Este viene de los libros. En 1946, J. A. van de Graaf describió una forma de colocar el bloque de texto en una página de cualquier formato. Los márgenes miden un noveno de la página arriba y junto al lomo, y dos novenos abajo y en el borde exterior. El bloque tiene la forma de la página y ocupa cuatro novenos de ella.
+
+[[bible]]
 
 En una foto, el bloque puede mostrar dónde podría ir un motivo grande: un poco alto y hacia un lado, con espacio alrededor. La fuente habla solo de libros.
 

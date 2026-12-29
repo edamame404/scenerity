@@ -14,7 +14,7 @@ Tre cose rendono difficile la domanda:
 
 Non abbiamo trovato in una rivista scientifica nessuno studio che chiedesse alle persone di dire quale foto fosse su pellicola. La nostra ricerca è stata breve.
 
-La cosa più vicina è un quiz sul sito EMULSIVE, dedicato alla pellicola. L’autore ha ripreso 12 vedute due volte, una su Kodak Tri-X 400 e una in digitale, e con un programma ha dato a quelle digitali l’aspetto di quella pellicola. 114 persone hanno indicato la foto su pellicola in ogni coppia. In media ne hanno indovinate 6,24 su 12, mentre tirando a caso se ne indovinano 6. Le dieci persone che non facevano fotografie hanno ottenuto 4,2.
+La cosa più vicina è un quiz sul sito [EMULSIVE](https://emulsive.org/articles/experiments/is-there-really-a-difference-between-real-and-simulated-film-photographs), dedicato alla pellicola. L’autore ha ripreso 12 vedute due volte, una su Kodak Tri-X 400 e una in digitale, e con un programma ha dato a quelle digitali l’aspetto di quella pellicola. 114 persone hanno indicato la foto su pellicola in ogni coppia. In media ne hanno indovinate 6,24 su 12, mentre tirando a caso se ne indovinano 6. Le dieci persone che non facevano fotografie hanno ottenuto 4,2.
 
 È la prova di una sola persona, con volontari, file JPEG visti da ciascuno sul proprio schermo e una sola pellicola in bianco e nero. L’autore dice che il risultato non va esteso ad altre pellicole o ad altri programmi.
 

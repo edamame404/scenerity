@@ -1,0 +1,21 @@
+{
+	"_source": "960a0594a700",
+	"items": [
+		{
+			"q": "¿Por qué salen deformadas las cosas rápidas en mis fotos?",
+			"a": "La mayoría de los obturadores electrónicos leen el sensor fila a fila, y una cosa rápida sigue avanzando mientras se leen las filas. En la foto puede salir inclinada, estirada o curvada. Un tiempo de exposición más corto hace más nítida cada fila, y la curvatura se queda. Un edificio quieto también puede salir inclinado cuando la cámara gira."
+		},
+		{
+			"q": "¿Cómo hago fotos sin que suene el obturador?",
+			"a": "Elige el obturador electrónico en el menú de la cámara, porque puede ser silencioso y no tiene cortinas que hagan vibrar la cámara. La primera cortina electrónica todavía se oye. El obturador silencioso puede curvar las cosas rápidas y dejar franjas bajo algunas lámparas."
+		},
+		{
+			"q": "¿Se gasta el obturador de una cámara?",
+			"a": "El obturador mecánico sí se desgasta, porque sus cortinas se abren y se cierran en cada foto. Canon indica hasta 500 000 disparos para la R3. Un obturador electrónico empieza y termina la foto en el propio sensor, sin cortinas."
+		},
+		{
+			"q": "¿Funciona el flash con el obturador electrónico?",
+			"a": "En algunas cámaras no: la Sony A7 IV y la Fujifilm X-T3 no pueden usar el flash con el obturador electrónico. La Nikon Z6III sí puede, a 1/60 de segundo o con tiempos más largos. Un obturador situado dentro del objetivo deja al descubierto todo el encuadre a la vez, y Hasselblad dice que el flash funciona con todas las velocidades de los obturadores de sus objetivos."
+		}
+	]
+}

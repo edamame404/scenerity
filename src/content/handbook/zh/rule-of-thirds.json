@@ -1,5 +1,5 @@
 {
-	"_source": "1816ef6a307f",
+	"_source": "cb7b720c0753",
 	"title": "三分法",
 	"summary": "两条横线和两条竖线把画面分成九个相等的部分，主体放在线上，或放在两条线相交的地方。",
 	"figures.swan.steps.0.label": "三分线",
@@ -19,5 +19,7 @@
 	"figures.leaf.steps.2.alt": "同一片叶子，在同样大小的裁剪画面正中，位于网格中央的格子里。",
 	"figures.leaf.steps.2.note": "四边的水面一样多。",
 	"figures.leaf.edit": "同一张照片的两种裁剪，大小相同，各保留网站上那张照片的 30%。",
-	"figures.leaf.caption": "一片叶子，三个位置。两张裁剪之间只有叶子的位置变了，大小没有变。"
+	"figures.leaf.caption": "一片叶子，三个位置。两张裁剪之间只有叶子的位置变了，大小没有变。",
+	"figures.smith.alt": "一页旧书的局部，文字是英文。画上去的方框标出第一行里的 Rule of thirds，意思是“三分法”。",
+	"figures.smith.caption": "史密斯的书《乡村风景评述》（Remarks on Rural Scenery）第 16 页的一部分。他在第一行写出这条法则的名称 Rule of thirds，并加了一句“如果允许我这样称呼它”。往下，他让天空占风景画面的约三分之二，或者约三分之一。"
 }

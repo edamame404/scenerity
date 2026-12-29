@@ -1,0 +1,25 @@
+{
+	"_source": "5662609eccbb",
+	"items": [
+		{
+			"q": "Perché in camera oscura la luce è rossa?",
+			"a": "La carta in bianco e nero quasi non reagisce al colore di quella lampada, così puoi vedere quello che fai. La lampada si chiama luce di sicurezza, e può avere anche altri colori: una di quelle di Ilford ha un filtro arancione. La guida di Ilford la mette ad almeno 1,2 m dalla bacinella del rivelatore."
+		},
+		{
+			"q": "Si può usare il bagno di casa come camera oscura?",
+			"a": "Un bagno può fare da camera oscura, e la guida di Ilford lo nomina tra le stanze che sono state usate. La finestra va coperta con cartone spesso e i bordi della porta vanno sigillati. Prevedi un lato asciutto per l’ingranditore e uno bagnato per le bacinelle. Arieggia la stanza, tieni i prodotti chimici lontani dal cibo e dai bambini, e tieni all’asciutto tutto ciò che è elettrico."
+		},
+		{
+			"q": "Perché la mia stampa in camera oscura è troppo scura?",
+			"a": "La carta ha ricevuto troppa luce dall’ingranditore. Dalle un tempo più breve, oppure chiudi l’obiettivo di uno stop, che dimezza la luce. Se tutte le strisce del foglio di prova sono troppo scure, la guida di Ilford dice di chiudere l’obiettivo di uno stop e di ripetere la prova. Se è troppo scura solo una parte, puoi farle ombra con la mano o con un cartoncino durante l’esposizione."
+		},
+		{
+			"q": "Quanto tempo ci vuole per fare una stampa in bianco e nero?",
+			"a": "Su carta con uno strato di plastica i tre bagni richiedono circa due minuti. Il lavaggio ne richiede altri 2, e in una stanza calda la stampa si asciuga in meno di mezz’ora. In più c’è il tempo per trovare l’esposizione giusta con una striscia di prova. Per la carta senza plastica servono 60 minuti di semplice lavaggio, secondo la scheda di Ilford del 2010."
+		},
+		{
+			"q": "Si può stampare un negativo a colori in una camera oscura per il bianco e nero?",
+			"a": "Un negativo a colori si può stampare lì, e la stampa sarà in bianco e nero. La [guida](https://www.ilfordphoto.com/wp/wp-content/uploads/2017/04/Making-your-first-print.pdf) di Ilford dice che la sua carta a contrasto variabile dà discrete stampe in bianco e nero da negativi a colori. Per cominciare suggerisce il filtro 3 o 4, mentre con un negativo in bianco e nero si comincia con il filtro 2."
+		}
+	]
+}

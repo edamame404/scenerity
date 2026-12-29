@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "What is the difference between 3:2 and 4:3?",
+			"a": "A 3:2 photo is longer: its long side is one and a half times the short one, and in 4:3 it is one and a third times. 3:2 is the shape of 35 mm film and of many camera sensors. 4:3 is the shape of early television and many compact cameras. Cutting a 3:2 photo to 4:3 keeps 89 percent of it."
+		},
+		{
+			"q": "What aspect ratio do photo prints have?",
+			"a": "It depends on the print size. In the common sizes measured in inches, a 4 by 6 print (about 10 by 15 cm) is 3:2, a 5 by 7 (about 13 by 18 cm) is 7:5, and an 8 by 10 (about 20 by 25 cm) is 5:4. A photo of another shape gets cut there or gets empty stripes."
+		},
+		{
+			"q": "Is turning the camera the same as cropping to an upright photo?",
+			"a": "No, when you turn the camera, the whole sensor (the part that records the picture) is used, and no pixels are lost. Cutting an upright 4:5 frame out of a wide 3:2 photo leaves only about half of it. An upright photo also takes in more above and below."
+		},
+		{
+			"q": "Why does a website cut off part of my photo?",
+			"a": "Places that show photos often have a shape of their own, and a photo of another shape gets cut or gets empty stripes there. If you [crop](handbook:cropping) the photo to that shape before you upload it, you choose which part goes."
+		}
+	]
+}

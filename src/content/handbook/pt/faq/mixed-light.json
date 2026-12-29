@@ -1,0 +1,25 @@
+{
+	"_source": "814bf4bcc901",
+	"items": [
+		{
+			"q": "Por que uma parte da minha foto está laranja e outra azul?",
+			"a": "Dois tipos de luz se encontram na foto, por exemplo uma lâmpada alaranjada e a luz azulada de uma janela. O balanço de brancos tem um só ajuste para o quadro inteiro, então pelo menos uma das luzes conserva o seu tom. Os seus olhos se adaptam, por isso uma folha de papel branco parece branca para você nos dois lugares."
+		},
+		{
+			"q": "Como igualar a cor do flash à das lâmpadas de uma sala?",
+			"a": "Ponha uma folha laranja (uma gelatina) sobre o flash, e a cor dele se aproxima da cor da lâmpada. Na Nikon, o ajuste para flash corresponde a cerca de 5400 kelvin, e o de lâmpadas incandescentes, a cerca de 3000. Kelvin é o número que indica a cor da luz, e um número mais baixo é mais alaranjado. A folha deixa menos luz para a foto."
+		},
+		{
+			"q": "Ajusto o balanço de brancos para a lâmpada ou para a janela?",
+			"a": "Depende de qual luz você quer que pareça neutra. Com o ajuste para a lâmpada, as coisas perto da janela ficam azuis; com o ajuste para a janela, a lâmpada brilha em amarelo ou laranja. Em um estudo de 2016 com 39 pessoas, quase 80% das escolhas foram para a versão ajustada para a luz externa, com o ambiente interno quente."
+		},
+		{
+			"q": "Dá para corrigir duas cores de luz na mesma foto?",
+			"a": "Sim, alguns programas de edição deixam ajustar o balanço de brancos só de uma [área selecionada](handbook:local-edits), e o darktable é um deles. Isso leva tempo. Onde as duas luzes se misturam em uma mesma parede ou rosto, a borda da área selecionada pode aparecer."
+		},
+		{
+			"q": "Por que as cores somem sob a luz amarela dos postes?",
+			"a": "As antigas lâmpadas de sódio de baixa pressão dão quase uma cor só, um amarelo-alaranjado. Um casaco azul e um verde diferem então sobretudo no quanto são claros. O balanço de brancos não consegue trazer essas cores de volta, porque a luz não as continha."
+		}
+	]
+}

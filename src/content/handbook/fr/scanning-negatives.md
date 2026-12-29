@@ -16,6 +16,8 @@ Les scanners sont vendus avec un nombre de pixels par pouce de film (ppp, souven
 - Epson V850, scanner à plat : 6 400 sur la boîte, environ 2 300 mesurés, ou environ 2 600 avec un autre logiciel.
 - Plustek 8200i, scanner de film : 7 200 sur la boîte, environ 3 250 mesurés, et seulement en scannant à 7 200.
 
+[[bars]]
+
 Les deux résultats viennent d’un seul site. Le chiffre du Plustek a été mesuré sur le modèle précédent, dont le matériel est le même.
 
 [[detail]]

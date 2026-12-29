@@ -35,6 +35,8 @@
 
 1753 年，[画家威廉·霍加斯](https://www.gutenberg.org/files/51459/51459-h/51459-h.htm)（William Hogarth）按变化的多少给线条排了次序。他认为直线的装饰性最弱，并把由两个方向相反的弯组成的波状线称为“美的线条”。他画了七条这样的线，选中第四条。比它平的，他说是贫乏，比它弯得更厉害的，他说是笨拙。
 
+[[seven-lines]]
+
 [2022 年，70 人](https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/)给这七条线打了分。第四条得分最高，第五条紧随其后。让人们只选一条时，选第五条的稍多一些。在 2023 年的两项研究中，分别有 [60 人](https://pmc.ncbi.nlm.nih.gov/articles/PMC10159058/)和 [98 人](https://pmc.ncbi.nlm.nih.gov/articles/PMC10011402/)参加，最受欢迎的也是弯曲程度中等的 S 形线条。
 
 ## 研究有什么发现

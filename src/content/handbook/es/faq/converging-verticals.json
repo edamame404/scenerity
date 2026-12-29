@@ -1,0 +1,25 @@
+{
+	"_source": "776f2459b24e",
+	"items": [
+		{
+			"q": "¿Por qué los edificios parecen caerse hacia atrás en las fotos?",
+			"a": "Porque la cámara apuntaba hacia arriba. La parte alta de la pared queda entonces más lejos en la dirección en que miras y sale más pequeña, así que las paredes se acercan entre sí hacia arriba. Cuando la cámara está a nivel, las paredes verticales siguen paralelas en la foto."
+		},
+		{
+			"q": "¿Qué hace la corrección trapezoidal?",
+			"a": "La corrección trapezoidal, o de perspectiva, estira la foto al editar hasta que las paredes inclinadas quedan paralelas. La foto estirada tiene los bordes inclinados, que se cortan, y los detalles finos del extremo lejano del edificio se suavizan. Un estiramiento simple puede hacer que un edificio parezca achaparrado, así que algunos programas corrigen también la altura. En el programa gratuito darktable puedes dibujar líneas a lo largo de las paredes o dejar que el programa las busque."
+		},
+		{
+			"q": "¿Para qué sirve un objetivo descentrable?",
+			"a": "Un objetivo descentrable puede deslizarse hacia arriba mientras la cámara sigue a nivel. La parte alta del edificio entra en el encuadre y las paredes siguen paralelas, así que después no hace falta estirar la foto. Sin un objetivo así, puedes mantener la cámara a nivel, dejar en la imagen el suelo que sobra y recortarlo."
+		},
+		{
+			"q": "¿Las paredes tienen que quedar totalmente verticales en una foto?",
+			"a": "Eso lo decides tú. El manual del programa darktable dice que corregir el 80 o el 90 % puede resultar a veces más natural. En [un estudio de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), la gente eligió la versión enderezada en el 75 o el 80 % de las comparaciones, y en unas pocas fotos la original gustó igual o más. Los autores habían creado el programa que enderezaba las fotos."
+		},
+		{
+			"q": "¿Qué parte de la foto se pierde al enderezar las paredes?",
+			"a": "Depende de lo mucho que se inclinen las paredes. En la foto de la catedral de este artículo podría quedar alrededor del 71 % tras una corrección completa, y las agujas pequeñas de los dos lados se cortarían. Si piensas enderezar la foto después, deja espacio de más alrededor del edificio al hacerla."
+		}
+	]
+}

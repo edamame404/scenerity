@@ -20,7 +20,7 @@ El tamaño con que se registra una cosa se puede escribir con un número (amplia
 
 - **Un objetivo macro** está hecho para enfocar muy cerca. Uno de 105 mm alcanza el tamaño natural a 29 centímetros del sensor.
 - **Un anillo entre la cámara y el objetivo** (tubo de extensión) no lleva cristal dentro. Permite que el objetivo enfoque más cerca. Un anillo de 25 mm suma alrededor de 0,5 a la ampliación de un objetivo de 50 mm, y las cosas lejanas ya no se pueden enfocar.
-- **Un teléfono** puede cambiar de cámara por su cuenta. Algunos iPhone usan la cámara ultra gran angular desde solo 2 centímetros, y un botón de la pantalla lo desactiva.
+- **Un teléfono** puede cambiar de cámara por su cuenta. Algunos iPhone usan la cámara con ultra gran angular desde solo 2 centímetros, y un botón de la pantalla lo desactiva.
 - **Recortar** no requiere ningún equipo. Amplía lo que ya está en la foto.
 
 [[dragonfly]]

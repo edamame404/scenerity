@@ -6,6 +6,8 @@ Une photo peut être tirée autant de fois que l’on veut. Un tirage limité fa
 
 L’usage vient de l’estampe. La photographe Jeanine Michna-Bales situe son arrivée en photographie dans les années 1970 et 1980.
 
+[[signac]]
+
 ## Ce que veulent dire les mentions
 
 - **2/20** est le tirage numéro deux d’une édition de vingt au plus.
@@ -36,7 +38,7 @@ Ceci n’est pas un conseil juridique. Les textes ont été lus le 28 décembre 
 
 **France, pour la TVA seulement.** Une photographie compte comme œuvre d’art si son auteur l’a prise, s’il l’a tirée lui-même ou en a contrôlé le tirage, et s’il l’a signée et numérotée dans la limite de trente exemplaires. Cette version date du 20 mars 2024.
 
-En 2013, un tribunal de New York a rejeté la demande d’un acheteur, après que le photographe William Eggleston avait tiré de nouveau les mêmes images, dans un autre format et avec une autre méthode. D’après le Center for Art Law, le tribunal a jugé que les numéros ne promettaient pas l’absence d’une autre édition par la suite. L’acheteur s’était appuyé sur un autre article de la loi que celui décrit plus haut.
+En 2013, un tribunal de New York a rejeté la demande d’un acheteur, après que le photographe [William Eggleston](https://collections.vam.ac.uk/item/O82652/tricycle-memphis-photograph-eggleston-william/) avait tiré de nouveau les mêmes images, dans un autre format et avec une autre méthode. D’après le Center for Art Law, le tribunal a jugé que les numéros ne promettaient pas l’absence d’une autre édition par la suite. L’acheteur s’était appuyé sur un autre article de la loi que celui décrit plus haut.
 
 Aucune loi sur les éditions n’a été lue pour l’Ukraine ni pour un autre pays.
 

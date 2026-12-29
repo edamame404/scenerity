@@ -37,7 +37,11 @@ Ein Foto ist flach. Was darauf zu sehen ist, hängt deshalb davon ab, wo die Kam
 
 Einzelne Studien zu Räumen und Möbeln widersprechen sich. [2022 bewerteten 198 Menschen](https://doi.org/10.3389/fpsyg.2022.933344) am Computer erzeugte Bilder von Wohnzimmern. Die abgerundeten erhielten etwas höhere Werte für Schönheit und Gefallen. Laut der Zusammenfassung galt das für moderne Räume und für Frauen. 2025 zeigten [zwei Experimente mit Bildern](https://pmc.ncbi.nlm.nih.gov/articles/PMC12099157/) von Tischen und Stühlen keine klare Vorliebe für die geschwungenen. [In einem anderen Experiment](https://doi.org/10.1038/s41598-025-23543-5) richteten 196 Menschen ein virtuelles Wohnzimmer ein und wählten etwas häufiger eckige Möbel. Das ging vor allem auf die Männer zurück. Von dieser letzten Arbeit, ebenfalls aus dem Jahr 2025, wurde nur die Zusammenfassung (Abstract) gelesen.
 
+[[living-rooms]]
+
 Runde und zackige Formen werden auch mit Klängen verbunden. In [einer Studie mit 917 Menschen](https://pmc.ncbi.nlm.nih.gov/articles/PMC8591387/) ordneten etwa 72 Prozent „bouba“ einer runden Form zu und „kiki“ einer zackigen. Verlässlich war diese Zuordnung in 17 der 25 getesteten Sprachen.
+
+[[bouba-kiki]]
 
 In diesen Tests ging es um einzelne Formen, Gegenstände oder Räume. Es wurde keine Studie dazu gefunden, was ein rundes oder eckiges Motiv mit einem ganzen Foto macht.
 

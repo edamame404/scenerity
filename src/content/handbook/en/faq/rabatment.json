@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "How do I find the rabatment lines in my photo?",
+			"a": "Open the crop tool, choose the shape 1:1 and push the square to one end of the photo. The inner side of the square is one line. Push it to the other end for the second line, then cancel the crop. In a 3:2 photo the grid of thirds shows the same lines."
+		},
+		{
+			"q": "Is rabatment the same as the rule of thirds?",
+			"a": "In a 3:2 photo the lines are the same, and in other shapes they part. The [thirds](handbook:rule-of-thirds) stay at the same percentages in any frame. The sides of the squares move: in a 4:3 photo they lie on the quarters, in a 16:9 photo at about 44 and 56 percent, close to the middle."
+		},
+		{
+			"q": "Does rabatment work in an upright photo?",
+			"a": "Yes, the two squares then lie at the top and at the bottom of the frame. Their inner sides are level lines, so a border such as the end of a wall can lie on one of them. In an upright 3:2 photo the lines are at one third and two thirds of the height."
+		},
+		{
+			"q": "Which painters used rabatment?",
+			"a": "The Art History Project, a website, says that artists have used it since at least the early Renaissance, and shows a painting by Giotto. Wikipedia points out the squares in works by Monet, Rembrandt and Caillebotte. These are later readings of finished paintings, and no words of the painters about the method are quoted there."
+		}
+	]
+}

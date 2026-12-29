@@ -6,6 +6,8 @@ Un cyanotype est une image bleue faite avec des sels de fer, de la lumière et d
 
 John Herschel a inventé le cyanotype en 1842. Un an plus tard, la botaniste Anna Atkins s’en est servie pour un livre sur les algues britanniques. À partir des années 1880, il a servi à copier les dessins des ingénieurs, d’où le mot anglais « blueprint ». László Moholy-Nagy a commencé à faire des photogrammes en 1922.
 
+[[algae]]
+
 ## Comment se fait un tirage bleu
 
 Ces étapes viennent de la notice d’un kit, celui de Jacquard.

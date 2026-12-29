@@ -1,12 +1,14 @@
 {
-	"_source": "ded5a9ce476e",
+	"_source": "e54e70b7159c",
 	"title": "Cianotipias, fotogramas y otras copias hechas a mano",
 	"summary": "Imágenes que se hacen colocando cosas sobre papel sensible a la luz, copias azules hechas con sol y agua, y lo que hay que saber antes de tocar los productos químicos.",
 	"figures.shadow.caption": "Aquí la pared funciona como el papel de un fotograma, solo que no conserva nada. La palmera está separada de la pared, así que los bordes de su sombra son suaves. Una hoja apretada contra el papel los da más nítidos.",
+	"figures.algae.alt": "Una página azul con formas pálidas de algas. Una grande, con muchas ramas planas y bifurcadas, llena el centro, y por encima hay varias pequeñas con hilos finos. Al pie, escrito a mano: Dictyota dichotoma, in the young state, & in fruit.",
+	"figures.algae.caption": "Una página del libro de Anna Atkins, hecha entre 1843 y 1853, aproximadamente. Cada alga estuvo sobre el papel y dejó en él su forma. Donde sus partes se superponen pasó menos luz, y la forma es más pálida.",
 	"figures.blue.before.label": "Como se publicó",
 	"figures.blue.before.alt": "La sombra oscura de una red de cuerda se extiende sobre grava gris, en blanco y negro.",
 	"figures.blue.after.label": "Invertida y azul",
 	"figures.blue.after.alt": "La misma sombra es ahora una forma azul claro sobre grava azul oscuro.",
 	"figures.blue.edit": "se intercambiaron lo claro y lo oscuro, se subió el contraste y se tiñó la imagen de azul.",
-	"figures.blue.caption": "Una imitación de la lógica de un fotograma azul. Lo que estaba en sombra queda pálido, y lo que recibió luz se vuelve azul. En este artículo no se muestra ninguna cianotipia de verdad."
+	"figures.blue.caption": "Una imitación de la lógica de un fotograma azul. Lo que estaba en sombra queda pálido, y lo que recibió luz se vuelve azul. La página con algas, más arriba, es una cianotipia de verdad."
 }

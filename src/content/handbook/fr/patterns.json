@@ -1,5 +1,5 @@
 {
-	"_source": "da7c3085cff4",
+	"_source": "e525451d5ecd",
 	"title": "Motifs, rythme et texture",
 	"summary": "Des formes répétées peuvent remplir l’image de façon régulière. Un seul élément différent rompt la rangée et attire l’attention sur lui.",
 	"figures.dome.caption": "Des creux carrés disposés en anneaux, l’un au-dessus de l’autre. Au milieu de la photo, un creux de l’anneau complet le plus bas est presque deux fois plus large qu’un creux de l’anneau complet le plus haut. Les rangées sont aussi courbes, et toutes dépassent les bords de l’image.",
@@ -24,5 +24,12 @@
 	"figures.ivy.caption": "Le même mur avec et sans rupture dans le motif.",
 	"figures.bottle.caption": "Des rangées de bouteilles de forme presque identique. Celle qui est posée sur le comptoir a aussi cette forme, mais elle se trouve à l’écart des rangées, paraît plus grande et a des bords plus nets que les bouteilles de gauche.",
 	"figures.stump.caption": "Plusieurs textures côte à côte. La mousse est douce et fine, le bois coupé a des lignes courbes et des fentes, et l’extérieur de la souche est rugueux. L’herbe derrière est floue, et sa texture est donc moins marquée.",
-	"figures.mesh.caption": "Une moustiquaire de fenêtre fait partie de ces choses fines et régulières qui peuvent provoquer de fausses rayures. Aucune n’a été vue sur cette photo en taille réelle. Si vous remarquez ici de larges bandes, elles peuvent venir de la façon dont votre écran réduit l’image."
+	"figures.mesh.caption": "Une moustiquaire de fenêtre fait partie de ces choses fines et régulières qui peuvent provoquer de fausses rayures. Aucune n’a été vue sur cette photo en taille réelle. Si vous remarquez ici de larges bandes, elles peuvent venir de la façon dont votre écran réduit l’image.",
+	"figures.arranged.alt": "Une photo ancienne et brunâtre de verrerie sur trois étagères, devant un fond sombre. Cinq pièces sont posées sur l’étagère du haut et sept sur chacune des deux autres, toutes à distance les unes des autres.",
+	"figures.arranged.caption": "Des objets soigneusement disposés, un exemple choisi pour cet article. Chaque étagère a une pièce au milieu, et les pièces placées à sa gauche en ont de semblables à sa droite. Cette photo ne faisait pas partie de l’étude.",
+	"figures.dots.items.0.label": "Symétrie en miroir",
+	"figures.dots.items.0.alt": "Un disque blanc avec des points gris et noirs de plusieurs tailles, onze de chaque côté. Les points de droite sont l’image en miroir de ceux de gauche.",
+	"figures.dots.items.1.label": "Simple répétition",
+	"figures.dots.items.1.alt": "Un disque blanc du même genre. Une colonne sinueuse de onze points gris et noirs se trouve à gauche, et la même colonne, orientée dans le même sens, se trouve de nouveau à droite.",
+	"figures.dots.caption": "Deux des motifs montrés dans la synthèse, redessinés pour cet article. Dans l’un, la moitié droite reflète la gauche, et dans l’autre, le même groupe de points apparaît deux fois, côte à côte. La synthèse les appelle réflexion (reflection) et translation."
 }

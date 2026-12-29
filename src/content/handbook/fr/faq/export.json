@@ -1,0 +1,25 @@
+{
+	"_source": "b32a616de7cb",
+	"items": [
+		{
+			"q": "Combien de pixels faut-il pour un tirage 10 × 15 cm ?",
+			"a": "Environ 1 180 pixels sur 1 770 à 300 pixels par pouce, ou environ 590 sur 890 à 150. Pour une autre taille, divisez les centimètres par 2,54 pour obtenir des pouces, puis multipliez par le nombre de pixels par pouce. Le nombre de pixels par pouce nécessaire dépend de la distance à laquelle on regarde le tirage, comme l’explique l’article [Faire tirer une photo](handbook:getting-a-print)."
+		},
+		{
+			"q": "Quelle est la différence entre ppp et dpi ?",
+			"a": "Les deux mots désignent souvent le même nombre : combien de pixels de la photo entrent dans un pouce de papier. Ppp (ppi en anglais) veut dire pixels par pouce, et beaucoup de gens disent dpi pour parler de la même chose. Changer seulement ce nombre dans le fichier n’ajoute et n’enlève aucun pixel."
+		},
+		{
+			"q": "Que veut dire le chiffre de qualité d’un JPEG ?",
+			"a": "Ce nombre dit à quel point le fichier est compressé : plus il est bas, plus le fichier est léger et plus on perd de détails. Une même photo de feuille occupait 1 074 Ko à la qualité 95, 478 Ko à 80 et 84 Ko à 10, où de petits carrés couvraient le mur derrière elle. Le manuel de darktable réserve 95 à l’archivage et à l’impression, et propose 90 pour le web."
+		},
+		{
+			"q": "Comment réduire le poids d’une photo ?",
+			"a": "Enregistrez une copie avec moins de pixels, avec un nombre de qualité plus bas, ou avec les deux. Les fichiers WebP et AVIF sont souvent plus légers que le JPEG pour un aspect semblable, mais les logiciels plus anciens ne les ouvrent pas toujours. Les détails perdus dans la petite copie ne reviennent pas quand on l’agrandit : un grand tirage a donc toujours besoin du grand fichier."
+		},
+		{
+			"q": "Pourquoi Instagram baisse-t-il la qualité de mes photos ?",
+			"a": "Le site crée sa propre copie, plus petite. La page d’aide d’Instagram, lue en décembre 2026, dit que les photos larges de plus de 1 080 pixels sont réduites à cette largeur : une photo de 6 000 pixels sur 4 000 devient donc une photo de 1 080 sur 720, soit environ 3 % de ses pixels. Une forme plus large que 1,91:1 ou plus haute que 3:4 est recadrée. Si vous faites vous-même la petite copie, vous voyez le résultat avant les autres."
+		}
+	]
+}

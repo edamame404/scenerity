@@ -1,5 +1,5 @@
 {
-	"_source": "d2a123e2db0a",
+	"_source": "95a71c62b9e5",
 	"title": "Obracanie i prostowanie",
 	"summary": "Obrót zdjęcia ustawia linię w poziomie albo przechyla ją jeszcze bardziej. Rogi zostają odcięte, a im większy kąt, tym więcej się traci.",
 	"figures.lake.before.label": "Jak na stronie",
@@ -14,5 +14,11 @@
 	"figures.corners.items.1.alt": "Te same kolumny obrócone o 8 stopni w prawo i powiększone. Prawa kolumna stoi prawie pionowo, lewa pochyla się w prawo, a przy dolnej krawędzi widać tylko czubek ptaka.",
 	"figures.corners.edit": "obrócono o 8 stopni w prawo i przycięto do tego samego formatu.",
 	"figures.corners.caption": "Wszystko poza narysowaną ramką przepada, a z obrazu zostaje około 69%. Lecący ptak znajduje się na dolnym boku tej ramki, więc obrót go ucina.",
-	"figures.letters.caption": "To zdjęcie pokazano bez odbicia. Odbicie lustrzane przeniosłoby mewę i lampę na prawą stronę, a napis czytałoby się wspak."
+	"figures.letters.caption": "To zdjęcie pokazano bez odbicia. Odbicie lustrzane przeniosłoby mewę i lampę na prawą stronę, a napis czytałoby się wspak.",
+	"figures.siblings.items.0.label": "Jak w muzeum",
+	"figures.siblings.items.0.alt": "Stary portret w owalnej złotej ramce. Po lewej siedzi dziewczynka. Po prawej stoi chłopiec, jedną rękę trzyma na jej ramieniu, a drugą ściska jej dłoń. Głowa chłopca jest wyżej niż głowa dziewczynki.",
+	"figures.siblings.items.1.label": "W odbiciu lustrzanym",
+	"figures.siblings.items.1.alt": "Ten sam portret w odbiciu lustrzanym. Dziewczynka siedzi teraz po prawej, a stojący chłopiec jest po lewej.",
+	"figures.siblings.edit": "na drugim obrazie zamieniono miejscami lewą i prawą stronę.",
+	"figures.siblings.caption": "Tego francuskiego portretu nie było w badaniu, służy tu jako przykład. Gdy na zdjęciu były dwie osoby, kierunek liczono w badaniu od tej, która sięga wyżej. W wersji z muzeum zdjęcie biegnie od prawej do lewej, a w odbiciu lustrzanym od lewej do prawej."
 }

@@ -47,6 +47,8 @@ Espelhar a foto troca a esquerda pela direita. Isso também não corta nada, mas
 
 Depois, 68 pessoas escolheram entre as duas formas, lado a lado. Os leitores espanhóis, que leem da esquerda para a direita, escolheram a versão em que a imagem corre nessa direção em 58% dos casos. Os leitores marroquinos, que leem árabe da direita para a esquerda, a escolheram em 44%, e esse segundo resultado é menos seguro.
 
+[[siblings]]
+
 ## Para experimentar
 
 - Gire uma foto até que a linha mais comprida dela fique na horizontal. Depois diga o que sumiu em cada uma das quatro bordas.

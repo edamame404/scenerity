@@ -1,5 +1,5 @@
 {
-	"_source": "39c024b1d3f3",
+	"_source": "294b8793282d",
 	"title": "Fotografiar a una persona",
 	"summary": "La distancia a la que te pones, el lugar de la ventana y lo que dices cambian un retrato. Con un grupo hay que pensar además dónde se coloca cada cual.",
 	"figures.bench.items.0.label": "De la cintura hacia arriba",
@@ -9,6 +9,8 @@
 	"figures.bench.caption": "La misma persona en un banco en dos fotos. En la primera, la cara se ve grande. La segunda muestra también la postura, una mano sobre el banco y parte del jardín.",
 	"figures.window.alt": "Dos mujeres sentadas a una mesa de cocina de madera. En el borde izquierdo hay un hueco muy claro. El lado de cada cara que mira hacia él es más claro, y la cocina que tienen detrás está en penumbra.",
 	"figures.window.caption": "La luz parece venir del hueco claro del borde izquierdo. La cara de la mujer más cercana está iluminada por ese lado, y la mejilla opuesta queda más oscura. En el encuadre no se ve ninguna cartulina blanca ni una segunda lámpara.",
+	"figures.rembrandt.alt": "Un grabado antiguo. Un hombre con un sombrero alto está sentado a una mesa y dibuja. A la izquierda hay una ventana grande, y fuera se ven una colina, árboles y casas. La frente es más clara por el lado de la ventana, y la habitación que tiene detrás es casi negra.",
+	"figures.rembrandt.caption": "En este autorretrato de 1648, Rembrandt está sentado con un lado hacia la ventana y mira al espectador. La frente es más clara por ese lado, y la mejilla opuesta se pierde en la habitación oscura. La imagen es un aguafuerte, así que la luz y la sombra están hechas de líneas trazadas a mano y luego impresas.",
 	"figures.group.items.0.label": "Desde más lejos",
 	"figures.group.items.0.alt": "Cinco personas con gafas de sol negras, la mayoría con los brazos cruzados, delante de una ventana grande. A la derecha se ven la pared y parte del marco de un espejo.",
 	"figures.group.items.0.note": "La ventana entra en el encuadre a todo lo ancho.",

@@ -1,5 +1,5 @@
 {
-	"_source": "ecf871e79ee8",
+	"_source": "30247d39cdc2",
 	"title": "Luz dura e luz suave",
 	"summary": "Uma luz pequena ou distante dá sombras com bordas nítidas. Uma luz grande, como um céu nublado, dá sombras suaves ou quase nenhuma.",
 	"figures.soft.items.0.label": "Luz dura",
@@ -21,5 +21,7 @@
 	"figures.parasol.caption": "O sol ilumina o tecido por cima e, visto de baixo, quase todo ele brilha. No jardim atrás, o mesmo sol deixa uma sombra funda e escura ao lado da grama clara.",
 	"figures.curtains.caption": "As cortinas finas brilham em toda a largura da janela. Dois riscos claros, pequenos e de bordas nítidas, um no assento e outro no chão, são luz que passou ao lado do tecido, provavelmente por uma fresta.",
 	"figures.chairs.caption": "O chão ao sol perto das cadeiras é quase branco, e a parte de cima do vão da porta, atrás das folhas, é quase preta. Embaixo, uma divisa nítida separa o sol da sombra.",
-	"figures.subject.caption": "A mancha de luz tem lados retos, e a planta só está aqui como sombra. A trama da esteira aparece na luz e quase some no escuro."
+	"figures.subject.caption": "A mancha de luz tem lados retos, e a planta só está aqui como sombra. A trama da esteira aparece na luz e quase some no escuro.",
+	"figures.people.alt": "Duas pessoas de vermelho em um chão cinza, embaixo à esquerda no quadro, vistas quase exatamente de cima. Uma segura uma câmera diante dos olhos, a outra está de boné branco e mochila. As duas sombras escuras delas se estendem muito para cima no quadro, e o resto do chão está vazio.",
+	"figures.people.caption": "Esta foto não fazia parte do estudo. Duas pessoas são vistas bem do alto, e as próprias sombras delas ocupam muito mais espaço na imagem do que elas. As bordas são nítidas nas pernas e um pouco mais suaves nas cabeças, que estão mais longe do chão."
 }

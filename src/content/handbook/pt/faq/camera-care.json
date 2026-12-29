@@ -1,0 +1,25 @@
+{
+	"_source": "4f6ffbdd474a",
+	"items": [
+		{
+			"q": "Posso limpar a lente com álcool?",
+			"a": "Só em casos extremos, segundo a Olympus, e nesse caso com álcool desnaturado em um pano de algodão. Ele pega fogo com facilidade, por isso mantenha-o longe de chamas. Para marcas de dedo, a Nikon aconselha um pouco de líquido para limpar lentes em um pano macio, depois de soprar a poeira. Mantenha o álcool longe do corpo da câmera: a Fujifilm avisa que ele pode descolorir ou deformar o couro."
+		},
+		{
+			"q": "Dá para tirar fungo da lente?",
+			"a": "Às vezes, onde dá para alcançar o vidro. Segundo a [Wikipédia](https://en.wikipedia.org/wiki/Lens_fungus), em alguns casos o fungo pode ser limpo dessas superfícies, mas os ácidos dele podem já ter danificado o vidro ou o tratamento para sempre. A umidade ajuda o fungo a crescer, por isso a Nikon desaconselha guardar a câmera em lugar abafado ou com mais de 60% de umidade relativa."
+		},
+		{
+			"q": "O que fazer se a câmera molhar?",
+			"a": "Seque-a na hora com um pano macio e seco, como aconselha a Fujifilm. Se a água era salgada, a Nikon indica passar um pano levemente umedecido com água doce e depois secar bem a câmera. [A Nikon também avisa](https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html) que a água lá dentro enferruja o mecanismo, e o conserto pode ser caro ou impossível. Para uma câmera encharcada, os manuais que lemos não dão nenhum passo para fazer em casa, então procure uma oficina."
+		},
+		{
+			"q": "Por que a bateria da câmera acaba mais rápido no frio?",
+			"a": "Uma bateria fornece menos carga em temperaturas baixas, e o indicador da câmera mostra isso. [A Nikon aconselha](https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html) sair com a bateria cheia e manter uma reserva em um lugar aquecido, para poder trocar uma pela outra. Uma bateria fria pode recuperar parte da carga quando volta a se aquecer."
+		},
+		{
+			"q": "Por que aparece uma mancha no mesmo lugar em todas as minhas fotos?",
+			"a": "Pode ser poeira no sensor. Para conferir, faça várias fotos de uma parede clara e uniforme, amplie-as e veja se a mancha continua no mesmo lugar. A Fujifilm X-T3 pode sacudir a poeira por um item do menu. Se a mancha continuar ali, a Nikon recomenda deixar a limpeza para a assistência técnica dela, e as duas fabricantes desaconselham tocar no sensor com um pincel."
+		}
+	]
+}

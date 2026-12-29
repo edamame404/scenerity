@@ -31,7 +31,9 @@ Muchas cámaras caseras unen cuatro piezas compradas: un ordenador pequeño, un 
 - **Las palabras de un desconocido.** La Descriptive Camera de Matt Richardson, de 2012, enviaba las imágenes a desconocidos a los que se pagaba por internet e imprimía sus descripciones.
 - **El ojo de un juguete antiguo.** DashBoy Camera usa el sensor de una Nintendo Game Boy Camera. Su autor calcula unos 35 euros en piezas, sin contar la cámara antigua.
 - **Un marco que hace fotos.** reFrame muestra una sola foto en papel electrónico de seis colores. La foto sigue visible sin energía hasta la siguiente, que tarda unos 20 segundos en aparecer.
-- **Sin ningún objetivo.** Paragraphica, de Bjørn Karmann, reúne la dirección, el tiempo que hace y la hora del día, y un modelo de IA dibuja una imagen a partir de esos datos. No se registra ninguna luz de la escena.
+- **Sin ningún objetivo.** [Paragraphica](https://bjoernkarmann.dk/project/paragraphica/), de Bjørn Karmann, reúne la dirección, el tiempo que hace y la hora del día, y un modelo de IA dibuja una imagen a partir de esos datos. No se registra ninguna luz de la escena.
+
+[[toy]]
 
 Los planos gratuitos vienen con condiciones de uso. La licencia de Poetry Camera, por ejemplo, no permite ningún uso comercial. Health Canada, el ministerio de Sanidad de Canadá, dice que nunca modifiques ni construyas tú las baterías de iones de litio.
 

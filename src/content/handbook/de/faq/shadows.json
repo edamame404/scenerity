@@ -1,0 +1,25 @@
+{
+	"_source": "c5b26267b132",
+	"items": [
+		{
+			"q": "Warum hat ein Gegenstand zwei Schatten?",
+			"a": "Weil ihn zwei Lichtquellen erreichen und jede einen eigenen Schatten wirft. Beide Schatten sind blass, denn jeder wird von der anderen Lampe beleuchtet, und wo sie sich überlappen, ist es dunkler. Schalten Sie eine Lampe aus, verschwindet mit ihr auch ein Schatten."
+		},
+		{
+			"q": "Warum sind die Sonnenflecken unter Bäumen rund?",
+			"a": "Jeder Fleck ist ein Bild der Sonne. Eine kleine Lücke zwischen den Blättern wirkt wie das Loch einer [Lochkamera](handbook:pinhole-camera), deshalb kommt es auf die Form der Lücke selbst kaum an. Auf einer schrägen Fläche wird der Fleck zum Oval, und bei einer teilweisen Sonnenfinsternis wird er zur Sichel. Eine größere Öffnung, etwa eine Fensterscheibe, behält auf einer nahen Wand mehr von ihrer eigenen Form."
+		},
+		{
+			"q": "Wie halte ich meinen eigenen Schatten aus dem Foto heraus?",
+			"a": "Machen Sie einen Schritt zur Seite, gehen Sie in die Hocke, stellen Sie sich in einen anderen Schatten, oder gehen Sie weiter zurück und nehmen Sie eine längere Brennweite. Ihr Schatten gerät am leichtesten ins Bild, wenn die Sonne tief hinter Ihnen steht und das Objektiv einen weiten Bildwinkel hat. Manche Fotografen lassen ihn absichtlich im Bild, wie Lee Friedlander in seinen Selbstporträts der 1960er-Jahre."
+		},
+		{
+			"q": "Wie heißt der blasse Rand um einen Schatten?",
+			"a": "Er heißt Halbschatten. Von dort aus ist noch ein Teil der Lampe oder der Sonne zu sehen, deshalb kommt etwas Licht an. Je weiter das Ding von der Fläche entfernt ist, desto breiter wird der Rand, bis die dunkle Mitte verschwindet. Im Sonnenlicht hinterlässt ein 1 Zentimeter dicker Zweig ab gut 1 Meter Abstand nur noch einen blassen, verschwommenen Fleck."
+		},
+		{
+			"q": "Wann ist mein Schatten so lang, wie ich groß bin?",
+			"a": "Wenn die Sonne bei 45 Grad steht, auf halber Höhe am Himmel, und der Boden eben ist. Ein kürzerer Schatten bedeutet eine höhere Sonne, ein längerer eine tiefere. Die Länge allein verrät die Uhrzeit nicht, denn sie hängt auch vom Datum und vom Ort ab."
+		}
+	]
+}

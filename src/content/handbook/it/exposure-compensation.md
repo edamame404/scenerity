@@ -1,6 +1,6 @@
 ## Che cos’è la compensazione dell’esposizione
 
-La fotocamera [misura la luce](handbook:metering) e decide quanto sarà chiara la foto. La compensazione dell’esposizione è un modo per dirle «più chiara di così» o «più scura di così». È una ghiera o un pulsante con i segni più e meno. Su un iPhone è il piccolo sole accanto al riquadro di messa a fuoco.
+La fotocamera [misura la luce](handbook:metering) e decide quanto sarà chiara la foto. La compensazione dell’esposizione è un modo per dirle «più chiara di così» o «più scura di così». È una ghiera o un pulsante con i segni più e meno. Su un iPhone è il piccolo sole accanto al riquadro di messa a fuoco. Sui modelli iPhone 18 Pro e sull’iPhone Duo la messa a fuoco e la luminosità si regolano separatamente, e per la luminosità c’è un controllo Esposizione.
 
 I numeri sono stop. Più 1 rende la foto chiara come con il doppio della luce, meno 1 come con la metà della luce. Molte fotocamere procedono per terzi: 1/3, 2/3, 1.
 

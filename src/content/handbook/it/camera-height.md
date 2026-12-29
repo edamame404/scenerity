@@ -44,6 +44,8 @@ In [uno studio del 1987](https://doi.org/10.3758/bf03197032), i personaggi di st
 
 [In un terzo studio 84 studenti](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00306/full) hanno stimato la statura di una persona vista in webcam: circa 4 centimetri in più con la fotocamera in basso che con la fotocamera in alto. In 42 videochiamate seguite da un gioco con denaro in palio, il 67 per cento di chi era mostrato dal basso ha scelto l’opzione che gli rendeva di più, contro il 38 per cento dei loro interlocutori mostrati dall’alto. Contando per coppie, il risultato era meno certo.
 
+[[webcam]]
+
 Nessuno degli studi letti qui ha messo alla prova edifici o paesaggi. In [una tesi di laurea del 2017](https://digital.sandiego.edu/honors_theses/42/), il cibo fotografato di sbieco è stato giudicato più gustoso e più attraente di quello ripreso a piombo. Le foto a piombo facevano sembrare più moderno il marchio. È stato letto solo il riassunto, che non dice quante persone hanno partecipato.
 
 ## Da provare

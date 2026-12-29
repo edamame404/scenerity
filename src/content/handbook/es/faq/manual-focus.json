@@ -1,0 +1,21 @@
+{
+	"_source": "8d2c4d61abfe",
+	"items": [
+		{
+			"q": "¿Cuándo conviene enfocar a mano?",
+			"a": "Enfocar a mano ayuda cuando a la cámara le cuesta elegir: en la oscuridad, a través de una valla o una ventana, o muy de cerca. También mantiene una misma distancia en muchas fotos, incluso cuando alguien cruza el encuadre. Lleva tiempo, así que un motivo en movimiento puede haberse ido antes de que estés listo."
+		},
+		{
+			"q": "¿Es fiable el focus peaking?",
+			"a": "El focus peaking (resalte de contornos) también puede marcar bordes un poco desenfocados. Un fotógrafo probó una Nikon D850 con un objetivo de 85 mm a f/1,4: los contornos abarcaban una profundidad de unos 21 milímetros en el nivel más bajo y de 39 en el más alto, y él solo consideró nítidos unos 15. OM System advierte de que sus contornos no garantizan un enfoque exacto."
+		},
+		{
+			"q": "¿Los contornos de color del enfoque salen en la foto?",
+			"a": "No, los contornos de color no se guardan en la foto. Solo te ayudan mientras enfocas y marcan los bordes que a la cámara le parecen nítidos. Responden al contraste, así que una mejilla lisa puede quedarse sin marcas mientras un cartel impreso se llena de ellas."
+		},
+		{
+			"q": "¿Qué significa el infinito en un objetivo?",
+			"a": "El infinito representa las cosas tan lejanas que la distancia ya no importa para el enfoque. Se llega a él girando el anillo de enfoque hacia el lado lejano. Se usa, por ejemplo, para la Vía Láctea: la guía citada en [larga exposición](handbook:long-exposure) pone un gran angular en infinito a mano."
+		}
+	]
+}

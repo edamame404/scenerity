@@ -1,0 +1,25 @@
+{
+	"_source": "c5b26267b132",
+	"items": [
+		{
+			"q": "¿Por qué un mismo objeto tiene dos sombras?",
+			"a": "Porque le llegan dos luces, y cada una proyecta su propia sombra. Las dos sombras son pálidas, porque a cada una la ilumina la otra lámpara, y el sitio donde se superponen es más oscuro. Apaga una de las lámparas, y con ella desaparece una sombra."
+		},
+		{
+			"q": "¿Por qué son redondas las manchas de sol bajo los árboles?",
+			"a": "Cada mancha es una imagen del sol. Un hueco pequeño entre las hojas funciona como el agujero de una [cámara estenopeica](handbook:pinhole-camera), así que la forma del hueco apenas importa. En una superficie inclinada la mancha se convierte en un óvalo, y durante un eclipse parcial se vuelve una media luna. Una abertura más grande, como el cristal de una ventana, conserva más de su propia forma en una pared cercana."
+		},
+		{
+			"q": "¿Cómo evito que mi propia sombra salga en la foto?",
+			"a": "Apártate, agáchate, métete en otra sombra o usa un objetivo más largo desde más atrás. Tu sombra entra en el encuadre con más facilidad cuando tienes el sol bajo a la espalda y usas un gran angular. Hay fotógrafos que la dejan a propósito, como hizo Lee Friedlander en sus autorretratos de los años sesenta."
+		},
+		{
+			"q": "¿Cómo se llama el borde claro que rodea una sombra?",
+			"a": "Se llama penumbra. Desde ahí todavía se ve una parte de la lámpara o del sol, así que llega algo de luz. Cuanto más lejos está la cosa de la superficie, más ancho es el borde, hasta que el centro oscuro desaparece. Con la luz del sol, una ramita de 1 centímetro de grosor deja solo una mancha pálida y borrosa a partir de algo más de 1 metro."
+		},
+		{
+			"q": "¿Cuándo mide mi sombra lo mismo que yo?",
+			"a": "Cuando el sol está a 45 grados, a media altura en el cielo, y el suelo es llano. Una sombra más corta significa un sol más alto, y una más larga, un sol más bajo. La longitud por sí sola no te dice la hora, porque también depende de la fecha y del lugar."
+		}
+	]
+}

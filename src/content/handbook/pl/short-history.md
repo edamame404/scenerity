@@ -12,6 +12,8 @@ Najstarszą zachowaną fotografię wykonaną aparatem zrobił Joseph Nicéphore 
 
 **Zatrzymać wyraźny obraz (ogłoszono w 1839 roku).** Obraz Louisa Daguerre’a na posrebrzonej płycie, dagerotyp, był bardzo wyraźny i stał się popularny w portretach.
 
+[[daguerre]]
+
 **Robić kopie (opatentowano w 1841 roku).** Kalotyp Williama Henry’ego Foxa Talbota korzystał z papierowego negatywu. Z jednego można było zrobić wiele odbitek.
 
 **Mieć naraz drobne szczegóły i kopie (wprowadzono w 1851 roku).** Frederick Scott Archer pokrywał szkło lepką cieczą, kolodionem. Płytę trzeba było naświetlić i wywołać w ciągu około 15 minut, dopóki była mokra, więc fotografowie zabierali ze sobą ciemny namiot albo wóz.
@@ -30,7 +32,7 @@ Najstarszą zachowaną fotografię wykonaną aparatem zrobił Joseph Nicéphore 
 
 **Od razu zobaczyć odbitkę (w sprzedaży od 26 listopada 1948 roku).** Polaroid Land Camera dawał odbitkę po minucie.
 
-**Obejść się bez kliszy (zrobiono w 1975 roku, nigdy nie trafił do sprzedaży).** Aparat Stevena Sassona z firmy Kodak ważył 3,6 kilograma. Zapisywał 100 na 100 punktów i potrzebował 23 sekund, żeby zachować je na kasecie.
+**Obejść się bez kliszy (zrobiono w 1975 roku, nigdy nie trafił do sprzedaży).** Aparat Stevena Sassona z firmy Kodak ważył 3,6 kilograma. Rejestrował 100 na 100 punktów i potrzebował 23 sekund, żeby zapisać je na kasecie.
 
 **Wysłać zdjęcie prosto z aparatu (w sprzedaży od 1999 roku).** VP-210 firmy Kyocera, telefon sprzedawany w Japonii, mieścił 20 zdjęć i potrafił wysyłać je e-mailem.
 

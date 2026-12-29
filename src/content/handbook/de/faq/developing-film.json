@@ -1,0 +1,25 @@
+{
+	"_source": "c99accfa88f7",
+	"items": [
+		{
+			"q": "Wie lange dauert es, einen Film zu entwickeln?",
+			"a": "Im Labor dauert ein Farbfilm ein bis zwei Werktage, dazu kommt gegebenenfalls der Postweg. So steht es im Ratgeber von 2026 eines New Yorker Ladens. Für Schwarz-Weiß nennt er bis zu fünf Tage. Zu Hause braucht Ilfords Beispiel in Schwarz-Weiß 12 Minuten im Entwickler, mindestens 3 Minuten zum Fixieren und 5 bis 10 Minuten zum Wässern. Danach muss der Film noch trocknen."
+		},
+		{
+			"q": "Kann ich Film ohne Dunkelkammer entwickeln?",
+			"a": "Ja. Nur das Einspulen braucht völlige Dunkelheit, und dafür genügt ein lichtdichter Sack (Wechselsack). Ist der Film auf die Spirale gewickelt und die Dose geschlossen, geschieht alles Weitere bei Zimmerlicht. Abzüge von den Negativen zu machen ist eine eigene Arbeit, beschrieben in [Der erste Abzug in der Dunkelkammer](handbook:first-darkroom-print)."
+		},
+		{
+			"q": "Kann man Farbfilm selbst zu Hause entwickeln?",
+			"a": "Ja, und dabei haben Sie weniger Spielraum als bei Schwarz-Weiß. Die Tabelle der Wikipedia zum Verfahren C-41 nennt für den Entwickler 3 Minuten 15 Sekunden bei 37,8 °C, plus oder minus 0,15 °C. Sie brauchen also eine Möglichkeit, die Temperatur zu halten. Folgen Sie bei einem Set für zu Hause dessen eigener Anleitung. Kodaks Sicherheitsblatt zu einem C-41-Entwickler warnt vor allergischen Hautreaktionen und verlangt gute Lüftung."
+		},
+		{
+			"q": "Kann ein Farblabor auch Schwarz-Weiß-Film entwickeln?",
+			"a": "Manche Schwarz-Weiß-Filme ja: Ilford XP2 Super zum Beispiel durchläuft das Farbverfahren C-41. Die meisten anderen haben ein eigenes Verfahren. Fragen Sie also, ob das Labor es anbietet, bevor Sie die Rolle einschicken. Im Preisratgeber eines New Yorker Ladens kostet Schwarz-Weiß 3 bis 8 US-Dollar mehr als Farbe, weil es von Hand entwickelt wird."
+		},
+		{
+			"q": "Ist es billiger, Filme selbst zu entwickeln?",
+			"a": "Pro Rolle ja: Der Ratgeber von 2026 eines New Yorker Ladens nennt 1 bis 3 US-Dollar zu Hause und 12 bis 25 US-Dollar für einen Farbfilm mit Scans im Labor. Die erste Ausrüstung samt Chemikalien kostet 80 bis 100 US-Dollar. Bei diesen Preisen ist sie nach etwa 4 bis 12 Rollen bezahlt (unsere Berechnung). Ein Scanner und Ihre Zeit sind nicht mitgerechnet."
+		}
+	]
+}

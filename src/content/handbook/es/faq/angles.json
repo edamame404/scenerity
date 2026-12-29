@@ -1,0 +1,21 @@
+{
+	"_source": "baaea1cabc79",
+	"items": [
+		{
+			"q": "¿Qué diferencia hay entre un ángulo agudo, uno recto y uno obtuso?",
+			"a": "Un ángulo agudo tiene menos de 90 grados, uno recto tiene exactamente 90 y uno obtuso tiene entre 90 y 180. Una vuelta completa tiene 360 grados. Las dos agujas del reloj de esta página están separadas unos 56 grados, así que su ángulo es agudo."
+		},
+		{
+			"q": "¿Por qué una esquina recta sale torcida en mi foto?",
+			"a": "Una esquina que en la escena es recta solo lo es en la foto cuando la miras de frente. Desde un lado o desde abajo se cierra o se abre. El letrero amarillo de esta página lo muestra: desde más lejos, una de sus esquinas mide unos 97 grados, y desde más cerca y desde abajo, la misma esquina mide unos 113."
+		},
+		{
+			"q": "¿Cómo compruebo el ángulo de una línea en una foto?",
+			"a": "Compara la línea con el borde del encuadre: una línea horizontal tiene 0 grados, y una vertical, 90. La línea de esquina a esquina da otra referencia, 33,7 grados en una foto 3:2. Si una esquina parece recta, pon una hoja de papel contra la pantalla y mira cuánto se aparta de los 90 grados."
+		},
+		{
+			"q": "¿Es lo mismo un ángulo en una foto que el ángulo de la cámara?",
+			"a": "No, aquí el ángulo se entiende como en geometría: cuánto está girada una línea respecto a otra. El ángulo de la cámara dice si la cámara mira al motivo de abajo arriba, en horizontal o de arriba abajo, y de eso trata [altura y ángulo de la cámara](handbook:camera-height). Los dos están relacionados, porque si la cámara cambia de sitio, cambian los ángulos de la foto."
+		}
+	]
+}

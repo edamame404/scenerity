@@ -1,0 +1,25 @@
+{
+	"_source": "1a306b83297f",
+	"items": [
+		{
+			"q": "Bastano 150 pixel per pollice per una stampa grande?",
+			"a": "150 pixel per pollice possono bastare per una stampa grande che si guarda da più lontano. Un laboratorio, Pro Lab, ne chiede 300 e chiama 150 il minimo pratico. WhiteWall indica 200 per le stampe grandi su una parete. A distanza doppia l’occhio distingue la metà dei dettagli, quindi dall’altro lato della stanza i dettagli fini che mancano si notano meno."
+		},
+		{
+			"q": "Una stampa a 600 pixel per pollice è più nitida di una a 300?",
+			"a": "La questione è aperta, perché non è stata trovata nessuna prova controllata che confronti stampe fotografiche a 300 e a 600. Ctein, un fotografo che stampa da sé le proprie foto, vedeva meno nitide le stampe a 300, ma da 600 a 900 nulla gli sembrava chiaramente più nitido dei suoi soliti 450-500. Avverte che la stampante, la carta e la foto cambiano il risultato. Il vantaggio dipende anche da quanto stai vicino."
+		},
+		{
+			"q": "Si può mandare un file RAW a un laboratorio di stampa?",
+			"a": "Un grande laboratorio, WhiteWall, non accetta i file RAW. Per le stampe ordinate online accetta JPG, HEIC e TIFF. Un [file RAW](handbook:raw-and-jpeg) va prima aperto in un programma di fotoritocco e salvato in uno di questi formati. Altri laboratori possono avere elenchi diversi, quindi guarda la pagina di caricamento del tuo."
+		},
+		{
+			"q": "Si può ingrandire una foto piccola per farne un poster?",
+			"a": "Una foto piccola si può ingrandire, e allora ha meno pixel per ogni pollice di carta. WhiteWall avverte che aggiungere pixel con un normale programma di fotoritocco può dare immagini sfocate, e rimanda a programmi fatti per ingrandire. Un’altra sua pagina dice che raddoppiare le dimensioni, se lo fa il laboratorio, spesso va bene con un buon file. Un pezzo ritagliato e stampato nella grandezza finale mostra che cosa aspettarsi."
+		},
+		{
+			"q": "Perché nella stampa manca un pezzo della mia foto?",
+			"a": "Probabilmente il laboratorio ha rifilato i bordi o ha stampato la foto un po’ più grande della carta, per evitare un filo bianco ai margini. WHCC, per esempio, ingrandisce le stampe fotografiche del 2 per cento. Può andare persa una parte molto più grande quando la foto e la carta hanno un [formato](handbook:aspect-ratio) diverso. Prima di ordinare, cerca la pagina del laboratorio che parla dei bordi o chiedi quanto viene tagliato."
+		}
+	]
+}

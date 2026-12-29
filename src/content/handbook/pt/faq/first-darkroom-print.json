@@ -1,0 +1,25 @@
+{
+	"_source": "5662609eccbb",
+	"items": [
+		{
+			"q": "Por que a luz do laboratório fotográfico é vermelha?",
+			"a": "O papel preto e branco quase não reage à cor dessa lâmpada, então você consegue ver o que faz. A lâmpada se chama luz de segurança e pode ter também outras cores: uma da Ilford tem um filtro laranja. O guia da Ilford pede que ela fique a pelo menos 1,2 m da bandeja do revelador."
+		},
+		{
+			"q": "Posso usar o banheiro como laboratório fotográfico?",
+			"a": "Um banheiro pode servir de laboratório, e o guia da Ilford o cita entre os cômodos que as pessoas já usaram. A janela precisa ser coberta com cartão grosso, e as frestas da porta, vedadas. Planeje um lado seco para o ampliador e um lado molhado para as bandejas. Areje o cômodo, mantenha os produtos químicos longe de alimentos e crianças e mantenha secos os aparelhos elétricos."
+		},
+		{
+			"q": "Por que a minha cópia ficou escura demais?",
+			"a": "O papel recebeu luz demais do ampliador. Dê a ele um tempo mais curto ou feche a lente em um ponto, o que corta a luz pela metade. Se todas as faixas da folha de teste estiverem escuras demais, o guia da Ilford diz para fechar a lente em um ponto e repetir o teste. Se só uma parte estiver escura demais, você pode fazer sombra sobre ela com a mão ou um pedaço de cartão durante a exposição."
+		},
+		{
+			"q": "Quanto tempo leva para fazer uma cópia em preto e branco?",
+			"a": "Em papel com uma camada de plástico, os três banhos levam cerca de dois minutos. A lavagem leva mais 2 minutos, e em um cômodo aquecido a cópia seca em menos de meia hora. Achar o tempo certo com uma tira de teste é à parte. O papel sem plástico precisa de 60 minutos de lavagem simples, segundo a ficha da Ilford de 2010."
+		},
+		{
+			"q": "Dá para copiar um negativo colorido em um laboratório de preto e branco?",
+			"a": "Um negativo colorido pode ser copiado ali, e a cópia sai em preto e branco. O [guia](https://www.ilfordphoto.com/wp/wp-content/uploads/2017/04/Making-your-first-print.pdf) da Ilford diz que o papel de contraste variável dela dá cópias razoáveis em preto e branco a partir de negativos coloridos. Ele sugere o filtro 3 ou 4 para começar, enquanto um negativo em preto e branco começa com o filtro 2."
+		}
+	]
+}

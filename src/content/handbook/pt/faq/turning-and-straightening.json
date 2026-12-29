@@ -1,0 +1,25 @@
+{
+	"_source": "d1bc70a1b727",
+	"items": [
+		{
+			"q": "Quanto da foto eu perco ao endireitar?",
+			"a": "Quanto maior o ângulo, mais é cortado, porque uma foto girada já não cabe no quadro antigo. Se o formato é mantido, um giro de 5 graus deixa cerca de 79% de uma foto 3:2 e cerca de 85% de uma quadrada. A foto do lago neste artigo foi girada 1,45 grau e conservou cerca de 93%."
+		},
+		{
+			"q": "Girar uma foto faz perder qualidade?",
+			"a": "Depende do ângulo. Um giro de exatamente 90 graus leva os pixels para outros lugares e não corta nada. Um giro de alguns graus corta os cantos, e o programa calcula pixels novos a partir dos vizinhos (interpolação). O manual do GIMP diz que o método escolhido decide a qualidade."
+		},
+		{
+			"q": "Por que a minha foto aparece deitada?",
+			"a": "Ela provavelmente foi feita com a câmera na vertical. Um giro de 90 graus põe a imagem em pé e não corta nada. Alguns programas, como o darktable, leem a orientação nas [anotações do arquivo](handbook:photo-data) e giram a foto sozinhos."
+		},
+		{
+			"q": "Dá para endireitar uma foto sem cortar os cantos?",
+			"a": "Alguns programas de edição podem conservar a imagem inteira e preencher os cantos vazios de preto. Em geral, os cantos são cortados, porque um retângulo girado já não cabe no quadro antigo. Se você acha que vai querer girar uma foto depois, pode deixar espaço a mais em volta do assunto na hora de fotografar."
+		},
+		{
+			"q": "O que muda quando eu espelho uma foto?",
+			"a": "A esquerda e a direita trocam de lugar, e nada é cortado: as letras ficam ao contrário, os relógios andam no outro sentido, e uma rua faz a curva para o outro lado. Em um estudo, 75 pessoas avaliaram imagens uma de cada vez, e para elas não fez diferença se a imagem estava espelhada. Quando 68 pessoas viram as duas versões lado a lado, as escolhas penderam um pouco para a direção em que elas leem. Para quem lê da direita para a esquerda, esse resultado é menos seguro."
+		}
+	]
+}

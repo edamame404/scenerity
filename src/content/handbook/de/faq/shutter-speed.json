@@ -1,0 +1,25 @@
+{
+	"_source": "a5c2bdc3648d",
+	"items": [
+		{
+			"q": "Was bedeutet 1/250 an der Kamera?",
+			"a": "Das bedeutet, dass die Kamera eine 250stel Sekunde lang Licht sammelt. Je größer die Zahl nach dem Schrägstrich, desto kürzer die Zeit, 1/500 ist also halb so lang und lässt halb so viel Licht herein. An vielen Kameras steht für diese Einstellung S oder Tv."
+		},
+		{
+			"q": "Welche Verschlusszeit brauche ich für rennende Kinder oder Hunde?",
+			"a": "Eine Zahl, die immer passt, gibt es nicht, denn die Spur auf dem Foto hängt von Geschwindigkeit, Entfernung und Richtung ab. [Lernmaterialien von Nikon](https://static.nikonusa.com/pdf/nikonschool/sat.pdf) schlagen etwa 1/250 für einen gehenden Menschen und 1/1000 für einen fliegenden Vogel vor. Für rennende Kinder oder Hunde brauchen Sie also wahrscheinlich eine kürzere Zeit als 1/250. Wer direkt auf Sie zukommt, hinterlässt eine kürzere Spur als jemand, der quer durchs Bild läuft."
+		},
+		{
+			"q": "Warum sind die Menschen verwischt und die Gebäude scharf?",
+			"a": "Die Menschen haben sich bewegt, während die Kamera Licht sammelte, und die Gebäude und die Kamera standen still. Mit einer kürzeren Zeit werden die Menschen klarer, und es kommt weniger Licht herein. Sind auch die Gebäude verwischt, hat sich die Kamera selbst bewegt, und darum geht es in [Ruhige Kamera](handbook:camera-shake)."
+		},
+		{
+			"q": "Wie bekomme ich Streifen hinter einem Radfahrer?",
+			"a": "Drehen Sie die Kamera mit dem Radfahrer mit, während der Verschluss offen ist. Am Radfahrer bleiben dann einige Einzelheiten erhalten, und der Hintergrund wird zu Streifen. Die Zeit hängt von der Geschwindigkeit ab: Sie können es erst mit 1/60 versuchen, dann mit 1/30 und 1/15. Viele Aufnahmen misslingen dabei womöglich."
+		},
+		{
+			"q": "Kann man Bewegungsunschärfe nachträglich entfernen?",
+			"a": "Software kann sie etwas verringern und hinterlässt dabei womöglich falsche Kanten. Die Spur wurde zusammen mit dem bewegten Motiv aufgenommen, deshalb bleibt sie im Bild. Erlaubt es die Szene, machen Sie das Foto noch einmal mit einer kürzeren Zeit."
+		}
+	]
+}

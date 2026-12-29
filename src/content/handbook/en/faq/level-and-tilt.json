@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "What is the difference between a crooked horizon and a Dutch angle?",
+			"a": "Both come from a camera turned to one side, and a Dutch angle is turned on purpose. In film it is used to make a scene feel uneasy. A horizon can end up crooked without any plan, and on a long flat line such as the sea even a small turn is easy to see."
+		},
+		{
+			"q": "How many degrees of tilt do people notice in a photo?",
+			"a": "No study was found that measured this. Even at 1 degree, one end of a line across the whole frame sits higher than the other by about 1.7 percent of the width, which is about 100 pixels in a photo 6000 pixels wide. A slightly sloping sea is easier to notice than a change in the slope of a roof, because people judge level lines more exactly."
+		},
+		{
+			"q": "Why is it called a Dutch angle?",
+			"a": "One story says that Dutch comes from Deutsch, the German word for German, because the two sound alike. Tilted pictures were common in German films, and the name is said to have come up in America in the 1920s. The [film dictionary of Kiel University](https://filmlexikon.uni-kiel.de/doku.php/dutch) passes this on as an anecdote."
+		},
+		{
+			"q": "Why does my photo look crooked although the camera was level?",
+			"a": "The line you look at may slope in the photo by itself. A shore that comes towards you can do this even when the camera is level, and walls lean towards each other when the camera points up or down. The far edge of the sea or of a large lake is level, so you can check the photo against it."
+		}
+	]
+}

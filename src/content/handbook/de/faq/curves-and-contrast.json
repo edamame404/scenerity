@@ -1,0 +1,25 @@
+{
+	"_source": "a5e0d81f3105",
+	"items": [
+		{
+			"q": "Was macht eine S-Kurve mit einem Foto?",
+			"a": "Sie gibt den mittleren Tönen mehr Kontrast und nimmt den dunkelsten und den hellsten etwas davon. Die Linie ist in der Mitte steil und an beiden Enden flach, wie der Buchstabe S. Im steilen Abschnitt werden mit den Einzelheiten auch Korn und Rauschen stärker."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen Tonwertkorrektur und Gradationskurve?",
+			"a": "Die Tonwertkorrektur hat drei Regler, für Schwarz, für Weiß und für die Mitte. Bei einer Gradationskurve können Sie überall auf der Linie Punkte setzen und so nur die Töne verschieben, die Sie auswählen. Beide überschneiden sich: Schiebt man bei der Tonwertkorrektur den schwarzen und den weißen Regler nach innen, ist das dasselbe, als würde man eine gerade Kurve steiler machen."
+		},
+		{
+			"q": "Wie bekomme ich den verblassten, matten Look hin?",
+			"a": "Heben Sie das linke untere Ende der Kurve an, dann wird aus Schwarz Grau. Je höher dieses Ende liegt, desto blasser werden die dunkelsten Teile. Der Rest der Linie wird flacher, das Foto verliert also auch etwas Kontrast."
+		},
+		{
+			"q": "Warum sieht mein Foto flau und ausgewaschen aus?",
+			"a": "Seine hellen und dunklen Töne liegen vielleicht nah beieinander, und genau das bedeutet geringer Kontrast. Ein Kontrastregler rückt sie überall zugleich auseinander, eine Kurve verschiebt nur die Töne, die Sie auswählen. Wie viel Kontrast gefällt, ist verschieden: In einer Studie von 2024 mit 22 Personen bevorzugte eine Gruppe weniger Kontrast, eine viel mehr, und eine blieb nahe am Original."
+		},
+		{
+			"q": "Warum werden die Farben kräftiger, wenn ich den Kontrast erhöhe?",
+			"a": "Eine Kurve, die Rot, Grün und Blau gemeinsam verschiebt, verändert meist auch die Stärke der Farben. Manche Programme haben eine eigene Kurve nur für die Helligkeit. Mit der [Sättigung](handbook:colour-sliders) lassen sich die Farben auch wieder abschwächen."
+		}
+	]
+}

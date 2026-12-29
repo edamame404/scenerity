@@ -44,7 +44,13 @@ In [two later tests](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/), with 20
 
 [When people placed the figures themselves](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), those looking to the side were placed so that they looked into the picture. Those looking straight at the viewer got no particular place. [With a face in profile](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf), the space in front and the space behind kept about the same ratio in frames of different widths. Only summaries of these two studies were read.
 
-In [357 old pictures of single animals](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) there was on average more space in front than behind, more clearly for animals facing left. The same was usual in [1,831 painted portraits in profile](https://doi.org/10.1111/cogs.12866) (only the summary was read). Neither study tests what viewers like.
+In [357 old pictures of single animals](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) there was on average more space in front than behind, more clearly for animals facing left.
+
+[[dog]]
+
+The same was usual in [1,831 painted portraits in profile](https://doi.org/10.1111/cogs.12866) (only the summary was read). Neither study tests what viewers like.
+
+[[portrait]]
 
 ## Things to try
 

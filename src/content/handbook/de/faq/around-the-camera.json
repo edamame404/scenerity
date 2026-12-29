@@ -1,0 +1,25 @@
+{
+	"_source": "7a666b937b29",
+	"items": [
+		{
+			"q": "Was brauche ich am Anfang außer einer Kamera?",
+			"a": "Viele Digitalkameras brauchen eine Speicherkarte. Ohne das meiste andere Zubehör können sie trotzdem fotografieren. Im Handbuch der Fujifilm X-T3 steht zum Beispiel, dass die Karten getrennt verkauft werden. Ein Stativ oder eine Tasche löst jeweils ein bestimmtes Problem, etwa [verwackelte Fotos](handbook:camera-shake) oder Stöße unterwegs."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen U3 und V30 auf einer Speicherkarte?",
+			"a": "Beide Zeichen versprechen dieselbe niedrigste dauerhafte Schreibgeschwindigkeit, 30 Megabyte pro Sekunde. Sie stammen aus zwei verschiedenen Reihen: U3 ist eine UHS-Geschwindigkeitsklasse und V30 eine Video-Geschwindigkeitsklasse. Die dauerhafte Geschwindigkeit ist vor allem beim Filmen wichtig. Die SD Association schrieb 2016, dass die langsameren Klassen 2, 4 und 6 gut genügen, wenn man nur Fotos aufnimmt und speichert."
+		},
+		{
+			"q": "Kann ich Fotos am Computer von der Speicherkarte löschen?",
+			"a": "Das Handbuch von Fujifilm für die X-T3 bittet darum, sie mit der Kamera zu löschen. Auf derselben Seite steht, dass es beim Ansehen der Bilder Probleme geben kann, wenn man Dateien auf der Karte umbenennt. Kopieren Sie die Fotos zuerst auf den Computer und arbeiten Sie dort mit den Kopien. Andere Hersteller schreiben vielleicht etwas anderes, sehen Sie also im Handbuch Ihrer Kamera nach."
+		},
+		{
+			"q": "Warum meldet die Kamera, dass die Speicherkarte gesperrt ist?",
+			"a": "Der kleine Schreibschutzschalter an der Seite der Karte steht auf „gesperrt“. Eine gesperrte Karte lässt sich nicht formatieren, und man kann kein Bild darauf speichern oder davon löschen. Das Handbuch der Fujifilm X-T3 bittet darum, die Kamera auszuschalten, bevor Sie die Karte herausnehmen, und den Schalter auf die entsperrte Seite zu schieben, bevor Sie eine Karte einsetzen."
+		},
+		{
+			"q": "Darf man ein Stativ mit aufgesetzter Kamera tragen?",
+			"a": "Der Stativhersteller Benro warnt davor. Er bittet darum, Kamera, Objektiv und alle andere Ausrüstung abzunehmen, bevor Sie das Stativ bewegen. Er warnt auch davor, ein Stativ unbeaufsichtigt dort stehen zu lassen, wo jemand darüber stolpern könnte."
+		}
+	]
+}

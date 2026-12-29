@@ -42,7 +42,11 @@ Dans [une étude de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-A
 
 [Un historien décrit](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf) comment les peintres occidentaux gardaient les murs parallèles, et explique que beaucoup de gens, au XIXe siècle, niaient les voir converger.
 
+[[piazza]]
+
 Placez côte à côte deux photos identiques de la tour de Pise : celle de droite semble pencher davantage. [Trois chercheurs spécialistes de la vision](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) l’expliquent ainsi : nous nous attendons à ce que des tours vues d’en bas convergent, et deux tours qui restent parallèles semblent donc s’écarter. Ils ne mentionnent aucun test avec des observateurs.
+
+[[pisa]]
 
 ## À essayer
 

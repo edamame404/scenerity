@@ -1,5 +1,5 @@
 {
-	"_source": "a391fa6c8388",
+	"_source": "1086ffb548a6",
 	"title": "Ângulos",
 	"summary": "Como se chamam e como se medem a inclinação de uma linha e o canto entre duas linhas, e quais ângulos o próprio quadro tem.",
 	"figures.clock.caption": "Na foto, os dois ponteiros formam cerca de 56 graus, um ângulo agudo. Pelo outro lado, os mesmos dois ponteiros formam 304 graus, um ângulo côncavo.",
@@ -21,5 +21,9 @@
 	"figures.frames.steps.2.alt": "A parte direita da foto em um quadrado, com uma argola. As duas diagonais se cruzam em ângulo reto.",
 	"figures.frames.steps.2.note": "As diagonais sobem a 45 graus e se cruzam a 90. Só sobrou a argola da direita.",
 	"figures.frames.edit": "cortes em 16:9 e em um quadrado.",
-	"figures.frames.caption": "Uma foto em três formatos do quadro, com as linhas de um canto ao outro. A inclinação da barra é a mesma nos três, e o quadro em volta dela muda."
+	"figures.frames.caption": "Uma foto em três formatos do quadro, com as linhas de um canto ao outro. A inclinação da barra é a mesma nos três, e o quadro em volta dela muda.",
+	"figures.squares.alt": "Dois quadrados mais ou menos do mesmo tamanho, desenhados com uma linha preta fina. O da esquerda está apoiado em um lado, e o da direita, em um canto.",
+	"figures.squares.caption": "Os dois quadrados em um livro do físico Ernst Mach. Cada um tem quatro ângulos retos, e os lados dos dois têm mais ou menos o mesmo comprimento. O da direita está girado cerca de 45 graus.",
+	"figures.mondrian.alt": "Uma pintura abstrata quase quadrada. Faixas pretas, horizontais e verticais, dividem a tela em um grande campo claro e em campos menores ao longo das bordas, em vermelho, amarelo, azul e cinza-claro.",
+	"figures.mondrian.caption": "Uma pintura de Piet Mondrian, de 1927. Todas as faixas pretas correm paralelas às bordas. O resumo do estudo não diz quais eram as oito pinturas, por isso esta pode não estar entre elas."
 }

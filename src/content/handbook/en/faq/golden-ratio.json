@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Is the golden ratio the same as the rule of thirds?",
+			"a": "No, they are two grids that lie close together. The golden lines stand at 38 and 62 percent of the frame, the [lines of thirds](handbook:rule-of-thirds) at 33 and 67. A large subject often touches both. The thirds are sometimes called a simplified golden ratio, and no evidence for that was found."
+		},
+		{
+			"q": "Is the golden ratio a myth?",
+			"a": "The number is real, and some of the stories about it are doubtful. The claim that the Parthenon was built on it has largely been discredited, and tests of whether people prefer it in pictures disagree. Salvador Dalí did use it on purpose, in a painting of the Last Supper."
+		},
+		{
+			"q": "How is the golden ratio connected with Fibonacci numbers?",
+			"a": "Fibonacci numbers are a sequence in which each number is the sum of the two before it: 1, 1, 2, 3, 5, 8, 13. Divide one of them by the number before it: the further you go, the closer you get to 1.618, the golden ratio. So 8 divided by 5 is 1.6, and 13 divided by 8 is 1.625. Simon Jacob noted this in the 16th century, and Johannes Kepler found it again in 1608."
+		},
+		{
+			"q": "Did Leonardo use the golden ratio in the Mona Lisa?",
+			"a": "Leonardo's own writings do not support this claim. He drew the pictures for a book about the ratio by Luca Pacioli, printed in 1509, and from there people guessed that he also used it in his paintings. His drawing of a man in a circle and a square is often shown with the ratio too, and its proportions do not match it."
+		},
+		{
+			"q": "How do I put the golden ratio grid over my photo?",
+			"a": "In Lightroom, open the crop tool and press the letter O until the grid appears. Some cameras can show it on the screen while you shoot. If your program has no such grid, mark 38 and 62 percent of the width and of the height, and draw the lines there."
+		}
+	]
+}

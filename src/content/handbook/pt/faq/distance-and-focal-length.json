@@ -1,0 +1,25 @@
+{
+	"_source": "547903d400b6",
+	"items": [
+		{
+			"q": "A compressão de planos existe mesmo?",
+			"a": "Sim, coisas distantes parecem de fato próximas umas das outras em muitas fotos feitas com teleobjetiva, e a causa é a distância em que você está. De um mesmo lugar, o zoom faz as coisas próximas e as distantes crescerem juntas, por isso o tamanho de umas em relação às outras não muda. Você pode testar: faça uma foto ampla e uma com o zoom, sem sair do lugar, e depois corte a ampla para que fique igual à outra."
+		},
+		{
+			"q": "Por que meu nariz fica grande na selfie?",
+			"a": "Porque o celular está muito perto, e o nariz é a coisa mais próxima da lente. De perto, o que está mais próximo parece grande, e tudo o que está atrás, pequeno. Em [um estudo](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301), os rostos de 18 homens foram avaliados como um pouco menos atraentes e menos confiáveis quando fotografados a 45 centímetros do que a 135."
+		},
+		{
+			"q": "A distância focal muda a aparência do rosto?",
+			"a": "Sim, por causa da distância: com uma teleobjetiva, você se afasta para manter a cabeça do mesmo tamanho, e então as partes próximas e distantes do rosto diferem menos em tamanho. Em [um estudo](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313), 45 pessoas foram fotografadas assim a 50, 85 e 105 milímetros. A versão de 50 milímetros, feita de mais perto, foi a que os estudantes escolheram menos vezes como a mais atraente."
+		},
+		{
+			"q": "O que uma lente de 50 mm mostra em uma câmera com sensor menor?",
+			"a": "Em uma câmera com fator de corte 1,5, ela mostra mais ou menos o mesmo que uma lente de 75 mm em uma câmera full frame. Você chega a esse número multiplicando a distância focal pelo fator de corte. A lente em si continua a mesma, e o sensor menor capta só o meio da imagem dela."
+		},
+		{
+			"q": "Cortar a foto é a mesma coisa que usar o zoom?",
+			"a": "Em parte: do mesmo lugar, os dois mostram as coisas próximas e as distantes com os mesmos tamanhos, umas em relação às outras. Um corte tem menos pixels, os pontinhos que formam uma foto. Cortar uma foto de 18 mm até a vista de uma lente de 55 mm conserva cerca de 11% da imagem. Já de uma foto estreita não dá para cortar uma vista mais ampla de jeito nenhum."
+		}
+	]
+}

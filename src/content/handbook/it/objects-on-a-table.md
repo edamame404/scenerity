@@ -22,6 +22,8 @@ Il vetro trasparente si vede soprattutto dai bordi. Il loro aspetto dipende da q
 
 **Sfondo scuro.** Metti un cartoncino bianco illuminato da ogni lato, un po’ più indietro del vetro. I bordi diventano chiari (linea bianca), ed è più facile vedere che il vetro è rotondo.
 
+[[glassware]]
+
 In entrambi i casi evita che la lampada illumini direttamente il vetro.
 
 [[bottles]]

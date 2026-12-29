@@ -1,0 +1,25 @@
+{
+	"_source": "52bc4e913558",
+	"items": [
+		{
+			"q": "Dlaczego na zdjęciach z lampą błyskową tło jest czarne?",
+			"a": "Światło lampy szybko słabnie z odległością: coś dwa razy dalej dostaje około jednej czwartej światła. Bliska twarz jest więc jasna, a pokój za nią pozostaje ciemny. Dłuższy czas naświetlania zbiera więcej światła, które już jest w pokoju, a osoba, która się w tym czasie poruszy, może się rozmazać."
+		},
+		{
+			"q": "Jak uniknąć czerwonych oczu na zdjęciach z lampą?",
+			"a": "Odsuń lampę od obiektywu albo skieruj ją na ścianę lub sufit, żeby jej światło nie wracało prosto z wnętrza oka. Jeśli lampa jest wbudowana, poszukaj ustawienia redukcji czerwonych oczu: niektóre aparaty tuż przed zdjęciem zapalają lampkę, żeby źrenice się zwęziły. Osłabia to czerwień, ale może jej nie usunąć."
+		},
+		{
+			"q": "Czy lampa błyskowa szkodzi zwierzętom?",
+			"a": "W dwóch badaniach sam błysk miał niewielki wpływ. Dla 14 gatunków ryb znaczył nie więcej niż obecność ludzi w pobliżu. Samice jaszczurek jednego gatunku nie zmieniły zachowania po błysku, a po dźwięku migawki rzadziej dawały sobie nawzajem sygnały. Przeczytano tylko streszczenia, a kontrolowanego badania na ptakach nie znaleziono."
+		},
+		{
+			"q": "Skąd się bierze ciemny pas na zdjęciu z lampą błyskową?",
+			"a": "Czas naświetlania był krótszy, niż twój aparat może użyć z lampą, więc błysk oświetlił tylko część zdjęcia. Ta granica to czas synchronizacji błysku: w Nikonie Z6III wynosi 1/200 s, a z migawką elektroniczną 1/60 s. Przy dłuższym czasie pas znika. Niektóre lampy potrafią też podczas zdjęcia bardzo szybko migotać (synchronizacja z krótkimi czasami, HSS), a ich zasięg jest wtedy dużo mniejszy."
+		},
+		{
+			"q": "Po co używać lampy błyskowej w dzień?",
+			"a": "W dzień lampa może rozjaśnić bliską twarz w cieniu, na przykład gdy słońce jest za człowiekiem. Nazywa się to błyskiem wypełniającym. Światło lampy szybko słabnie, więc pomaga tylko blisko aparatu. Czas naświetlania nie może być krótszy niż czas synchronizacji, chyba że lampa ma tryb synchronizacji z krótkimi czasami."
+		}
+	]
+}

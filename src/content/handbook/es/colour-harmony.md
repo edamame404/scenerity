@@ -9,7 +9,11 @@ Dobla un arcoíris hasta formar un anillo, con el morado uniendo sus dos extremo
 
 [[close]]
 
-Hay más de un círculo. En el de los pintores, el rojo está frente al verde, el azul frente al naranja y el amarillo frente al morado. En el de las pantallas, el rojo está frente al cian, el verde frente al magenta y el azul frente al amarillo. La chaqueta y el armario de la foto siguiente se acercan a esta última pareja.
+Hay más de un círculo. En el de los pintores, el rojo está frente al verde, el azul frente al naranja y el amarillo frente al morado.
+
+[[chevreul]]
+
+En el círculo de las pantallas, el rojo está frente al cian, el verde frente al magenta y el azul frente al amarillo. La chaqueta y el armario de la foto siguiente se acercan a esta última pareja.
 
 [[opposite]]
 
@@ -43,6 +47,8 @@ Dos estudios sobre parejas de colores lisos apuntan en direcciones distintas.
 Cuando la gente [eligió colores para portadas de discos](https://palmerlab.berkeley.edu/Harmony.html), prefirió parejas armoniosas para grupos con nombres como Peace (paz) y parejas que chocan para grupos con nombres como Chaos (caos). Solo se leyó un resumen en la web del laboratorio, y no indica el número de personas.
 
 Sobre imágenes completas hay menos. [En 2011, un método informático](https://doi.org/10.1109/CVPR.2011.5995539) que analizaba la armonía del color en fotos predijo las puntuaciones de la gente mejor que otros métodos anteriores. [En 2021, la gente vio pinturas](https://doi.org/10.1016/j.visres.2021.03.010) y escenas naturales con todos los colores girados a la vez en el círculo. Tendió a preferir las versiones próximas al original. De estos dos solo se leyeron los resúmenes. No se ha encontrado ningún estudio en el que la gente comparara en fotografías completas los esquemas nombrados arriba.
+
+[[turned]]
 
 ## Para probar
 

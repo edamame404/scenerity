@@ -38,6 +38,8 @@ Farbfilm hat drei Arten von Schichten, die übereinanderliegen. Eine reagiert au
 
 Die übliche Erklärung für das verborgene Bild geht auf Ronald Gurney und Nevill Mott im Jahr 1938 zurück. 1989 beschrieb ein Forscher von Fuji Photo Film das kleinste wirksame Pünktchen als drei oder vier Atome. Derselbe Artikel zeigt einen Schnitt durch einen Farbnegativfilm: 14 Schichten auf etwa zwei Hundertstelmillimetern.
 
+[[layers]]
+
 ## Zum Ausprobieren
 
 - Halten Sie ein entwickeltes Negativ an den Rändern vor einen weißen Bildschirm. Suchen Sie den Himmel und den dunkelsten Schatten.

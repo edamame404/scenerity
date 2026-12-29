@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why is the background black in my flash photos?",
+			"a": "The light of a flash fades quickly with distance: something twice as far away gets about a quarter of it. So a near face is bright and the room behind it stays dark. A longer shutter speed gathers more of the light that is already in the room, and a person who moves in that time can blur."
+		},
+		{
+			"q": "How do I avoid red eyes in flash photos?",
+			"a": "Move the flash away from the lens or aim it at a wall or ceiling, so that its light does not come straight back from inside the eye. If the flash is built in, look for a red-eye setting: some cameras light a lamp just before the photo to make the pupils smaller. This weakens the red and may not remove it."
+		},
+		{
+			"q": "Does flash harm animals?",
+			"a": "In two studies the flash itself had little effect. For 14 kinds of fish it mattered no more than people being near. Female lizards of one species behaved the same after a flash, and signalled to each other less often after the sound of the shutter. Only summaries were read, and no controlled study on birds was found."
+		},
+		{
+			"q": "Why is there a dark band across my flash photo?",
+			"a": "The shutter speed was shorter than your camera can use with flash, so the burst lit only part of the photo. This limit is called the sync speed: on the Nikon Z6III it is 1/200 s, or 1/60 s with the electronic shutter. With a longer time the band goes away. Some flashes can also flicker very fast during the photo (high-speed sync), and their reach is then much shorter."
+		},
+		{
+			"q": "Why use a flash in daylight?",
+			"a": "By day a flash can lighten a near face that is in shadow, for example when the sun is behind the person. This is called fill flash. Its light fades quickly, so it helps only close to the camera. The shutter speed can't be shorter than the sync limit unless the flash has a high-speed mode."
+		}
+	]
+}

@@ -34,6 +34,8 @@ De los bordes que se acercan entre sí con la distancia se habla en [puntos de f
 
 **Aire limpio o neblina.** La neblina separa los planos por su claridad. Con el aire limpio, una colina lejana conserva más detalle y más color.
 
+[[painted-distance]]
+
 **Un solo plano.** Una pared vista de frente, o unas colinas lejanas sin nada más, dan pocas señales de profundidad. La foto parece más plana.
 
 ## Lo que cuesta
@@ -44,7 +46,9 @@ De los bordes que se acercan entre sí con la distancia se habla en [puntos de f
 
 ## Un mapa de la distancia
 
-Un mapa de profundidad es una imagen en la que cada punto representa una distancia, por ejemplo claro para lo cercano y oscuro para lo lejano. Hay programas que pueden estimarlo a partir de una sola foto. Una estimación así puede ser errónea. En esta página no se muestra ningún mapa de profundidad.
+Un mapa de profundidad es una imagen en la que cada punto representa una distancia, por ejemplo claro para lo cercano y oscuro para lo lejano. Hay programas que pueden estimarlo a partir de una sola foto. Una estimación así puede ser errónea.
+
+[[depth-map]]
 
 ## Qué encontraron los estudios
 

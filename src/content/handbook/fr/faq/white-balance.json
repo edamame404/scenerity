@@ -1,0 +1,21 @@
+{
+	"_source": "10b871356255",
+	"items": [
+		{
+			"q": "Pourquoi mes photos prises à l’intérieur sont-elles orange ?",
+			"a": "Les ampoules ordinaires donnent une lumière orange. Vos yeux s’y adaptent, alors que l’appareil doit deviner ou qu’il faut le lui dire. Le préréglage pour les lampes à incandescence ajoute du bleu et enlève l’orange. Une correction complète peut aussi faire disparaître la couleur dorée que les lampes donnent à une soirée, et plusieurs fabricants proposent donc un mode automatique qui laisse un peu de chaleur."
+		},
+		{
+			"q": "Pourquoi mes photos sont-elles bleues ?",
+			"a": "La cause peut être la lumière ou un réglage. L’ombre à ciel ouvert, un jour de soleil, donne une lumière bleutée, et l’appareil ne l’a peut-être pas corrigée. Le réglage pour les lampes à incandescence rend lui aussi bleues les photos à la lumière du jour, s’il est resté activé après des photos à l’intérieur. Les préréglages Ombre et Nuageux réchauffent la photo."
+		},
+		{
+			"q": "La balance des blancs automatique suffit-elle ?",
+			"a": "Cela dépend : vos photos doivent-elles s’accorder entre elles ? En mode automatique, l’appareil devine d’après la scène, et des photos du même endroit peuvent avoir des couleurs différentes. Un préréglage reste le même d’une photo à l’autre, et il reste aussi en place quand vous passez de la rue à une pièce."
+		},
+		{
+			"q": "Quelle balance des blancs choisir par temps nuageux ?",
+			"a": "Le préréglage Nuageux est fait pour cela et réchauffe un peu la photo. Ombre la réchauffe davantage, et Lumière du jour est prévu pour le soleil direct. Vous pouvez aussi utiliser un préréglage sous une lumière pour laquelle il n’est pas fait : en plein soleil, Ombre donne une photo dorée."
+		}
+	]
+}

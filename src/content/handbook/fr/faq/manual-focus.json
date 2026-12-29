@@ -1,0 +1,21 @@
+{
+	"_source": "8d2c4d61abfe",
+	"items": [
+		{
+			"q": "Quand utiliser la mise au point manuelle ?",
+			"a": "La mise au point manuelle est utile quand l’appareil a du mal à choisir : dans l’obscurité, à travers un grillage ou une fenêtre, ou de très près. Elle garde aussi une même distance sur beaucoup de photos, même quand quelqu’un traverse le cadre. Elle prend du temps, et un sujet en mouvement peut donc avoir disparu avant que le réglage soit fait."
+		},
+		{
+			"q": "Le focus peaking est-il précis ?",
+			"a": "Le focus peaking peut aussi signaler des bords un peu flous. Un photographe a testé un Nikon D850 avec un objectif de 85 mm à f/1,4 : les contours couvraient une profondeur d’environ 21 millimètres au niveau le plus bas et de 39 au plus élevé, et lui-même n’en jugeait nets qu’environ 15. OM System précise que ses contours ne garantissent pas une mise au point exacte."
+		},
+		{
+			"q": "Les contours colorés de la mise au point apparaissent-ils sur la photo ?",
+			"a": "Non, les contours colorés ne sont pas enregistrés sur la photo. Ils vous aident seulement pendant la mise au point et signalent les bords qui paraissent nets à l’appareil. Ils réagissent au contraste : une joue lisse peut donc rester sans marque alors qu’une affiche imprimée s’illumine."
+		},
+		{
+			"q": "Que veut dire l’infini sur un objectif ?",
+			"a": "L’infini désigne les choses si éloignées que la distance ne compte plus pour la mise au point. On l’atteint en tournant la bague de mise au point vers le lointain. Cela sert par exemple pour la Voie lactée : le guide cité dans l’article [Pose longue](handbook:long-exposure) propose un grand angle réglé à la main sur l’infini."
+		}
+	]
+}

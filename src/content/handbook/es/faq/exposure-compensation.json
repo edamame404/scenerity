@@ -1,0 +1,25 @@
+{
+	"_source": "d12bb5874f57",
+	"items": [
+		{
+			"q": "¿Cuánta compensación de exposición pongo para la nieve?",
+			"a": "No hay un número que sirva siempre, porque las cámaras que valoran toda la escena corrigen por sí solas una parte. La nieve pide un valor positivo: un fotómetro sencillo espera un tono medio, así que deja demasiado oscura una escena casi toda blanca. Puedes hacer la misma vista con 0, +1 y +2 y compararlas para ver cuál se parece a la nieve que tienes delante. Con un valor positivo demasiado alto, las zonas claras se vuelven blanco puro, y oscurecer la foto después no devuelve su detalle."
+		},
+		{
+			"q": "¿Funciona la compensación de exposición en modo manual?",
+			"a": "En modo manual con una ISO fija no cambia nada: ya has fijado tú el tiempo y la abertura, así que a la cámara no le queda nada que cambiar. Con ISO automática puede funcionar, porque la ISO todavía puede cambiar. Así lo describe el manual de la Canon EOS R6 Mark II."
+		},
+		{
+			"q": "¿Compensar la exposición es lo mismo que cambiar la ISO?",
+			"a": "No, la compensación es una instrucción de aclarar u oscurecer la foto, y la cumple otro ajuste. Puede ser el tiempo, la abertura del objetivo o la ISO, según el modo y la cámara. En prioridad a la abertura con una ISO fija, por ejemplo, +1 duplica el tiempo."
+		},
+		{
+			"q": "¿La compensación de exposición vuelve sola a cero?",
+			"a": "En muchas cámaras se mantiene hasta que tú la devuelves a cero. La Canon EOS R6 Mark II conserva el valor incluso después de apagarla, así que el valor positivo de ayer puede dejar demasiado claras las fotos de hoy. En un iPhone, el nivel fijado con el control de exposición dura hasta la próxima vez que abras Cámara, a no ser que actives Ajuste de exposición en Conservar ajustes."
+		},
+		{
+			"q": "¿Cómo aclaro una foto en el iPhone antes de hacerla?",
+			"a": "Toca la pantalla donde quieras enfocar y arrastra hacia arriba o hacia abajo junto al recuadro de enfoque, donde está el pequeño sol, hasta que la imagen quede tan clara como quieras. En los modelos iPhone 18 Pro y en el iPhone Duo, la luminosidad tiene su propio control, llamado Exposición, aparte del enfoque. Para conservar el ajuste en las fotos siguientes, mantén pulsado ese punto hasta que aparezca Bloqueo de AE/AF. Vuelve a tocar la pantalla para desbloquearlo."
+		}
+	]
+}

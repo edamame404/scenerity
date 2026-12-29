@@ -1,0 +1,25 @@
+{
+	"_source": "6c43f31530af",
+	"items": [
+		{
+			"q": "Kann man mit einer 3D-gedruckten Kamera richtige Fotos machen?",
+			"a": "Ja, auf Film. Der Drucker macht den dunklen Kasten und einige bewegliche Teile, und Objektiv, Schrauben und Federn werden meist gekauft. Ein Autor der Zeitschrift von Raspberry Pi druckte eine solche Kamera und fotografierte damit auf Filmblättern von 4 × 5 Zoll. Sein weißer Kunststoff ließ etwas Licht durch, deshalb lackierte er die Kamera innen und außen schwarz."
+		},
+		{
+			"q": "Welches Objektiv braucht eine 3D-gedruckte Kamera?",
+			"a": "Das hängt vom Entwurf ab. Die Pioneer hat eine einfache Linse mit 60 mm von einem Optikhändler, und die MRF2 ist für Mamiya-Press-Objektive gemacht. Der Kasten muss zum Objektiv passen: Jedes braucht einen bestimmten Abstand zum Film, sonst werden ferne Dinge nicht scharf. Suchen Sie vor dem Drucken in der Teileliste das Objektiv, für das die Kamera entworfen wurde."
+		},
+		{
+			"q": "Wie messe ich das Licht mit einer selbst gebauten Kamera?",
+			"a": "Zum Beispiel mit einer Belichtungsmesser-App auf dem Handy. Ein Autor der [Zeitschrift von Raspberry Pi](https://magazine.raspberrypi.com/articles/print-yourself-a-large-format-camera) stellt in der App die Empfindlichkeit des Films ein, richtet das Handy auf die Szene und überträgt Zeit und Öffnung auf die Kamera. Andere Wege, etwa die Lichttabelle des Filmherstellers, stehen in [Licht messen ohne Vorschau](handbook:light-without-preview)."
+		},
+		{
+			"q": "Darf ich eine Kamera verkaufen, die ich aus kostenlosen Dateien gedruckt habe?",
+			"a": "Nur wenn die Lizenz der Dateien es erlaubt. Am 28. Dezember 2026 tat das die GPL 3.0 der MRF2, zu ihren eigenen Bedingungen. Die Lizenz der Pioneer verbietet kommerzielle Nutzung, und Goodman erlaubt die Nutzung nur für eigene Zwecke. Das ist keine Rechtsberatung, lesen Sie also die Lizenz, die zu Ihren Dateien gehört."
+		},
+		{
+			"q": "Kann eine 3D-gedruckte Kamera im heißen Auto schmelzen?",
+			"a": "Sie kann ihre Form verlieren, wenn sie aus PLA besteht, einem verbreiteten Kunststoff zum Drucken. Der Druckerhersteller Prusa schreibt, dass PLA über 60 °C weich wird und sich unter ultraviolettem Licht zersetzt. Hitze schadet auch dem Film darin, wie [Filme lagern](handbook:keeping-film) zeigt."
+		}
+	]
+}

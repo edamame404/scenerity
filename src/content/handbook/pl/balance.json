@@ -1,5 +1,5 @@
 {
-	"_source": "a01a5dd04c10",
+	"_source": "231335fd0567",
 	"title": "Równowaga i ciężar wizualny",
 	"summary": "Duże, jasne lub kolorowe rzeczy zdają się ciągnąć w swoją stronę kadru. W testach z prostymi figurami bardzo niezrównoważone obrazki się nie podobały, ale przy obrazkach zwykłych przedmiotów równowaga wyjaśniała niewiele.",
 	"figures.caps.alt": "Dolna część pizzy w pudełku i dwa kapsle na szarej powierzchni poniżej. Przez środek zdjęcia biegnie pionowa przerywana linia. Po każdej jej stronie, w tej samej odległości, obrysowano ramką jeden kapsel.",
@@ -19,5 +19,7 @@
 	"figures.masses.after.alt": "Ten sam widok, szary i mocno rozmyty. Na lewo od przerywanej linii środkowej stoi ciemna masa, na prawo mała jasna plama, czyli willa, a nad nią szara smuga gałęzi. Ziemia u dołu jest ciemna po obu stronach.",
 	"figures.masses.after.label": "Szare i rozmyte",
 	"figures.masses.edit": "usunięto kolor i mocno rozmyto cały obraz.",
-	"figures.masses.caption": "Bez szczegółów po jednej stronie zostaje duże ciemne drzewo, a po drugiej mały jasny dom pod szarą smugą gałęzi. Ciemne tony zajmują około 58% lewej połowy opublikowanego zdjęcia i 49% prawej."
+	"figures.masses.caption": "Bez szczegółów po jednej stronie zostaje duże ciemne drzewo, a po drugiej mały jasny dom pod szarą smugą gałęzi. Ciemne tony zajmują około 58% lewej połowy opublikowanego zdjęcia i 49% prawej.",
+	"figures.balance-point.alt": "Stare brązowawe zdjęcie jasnego kamiennego mostu kolejowego z pięcioma wysokimi łukami i ciemną lokomotywą na górze. W łukach i przed nimi stoją ciemne drzewa, niżej widać zbocze i ciemną łąkę. Pośrodku zdjęcia przecinają się cztery przerywane linie: pionowa, pozioma i dwie przekątne. Małe kółko leży poniżej środka i trochę na lewo od niego.",
+	"figures.balance-point.caption": "Kółko oznacza punkt równowagi tego zdjęcia. Obliczono go na potrzeby tego artykułu według reguły z badania: im ciemniejsze miejsce, tym więcej waży. Autorzy badania też zaznaczyli punkt równowagi na tym zdjęciu, ale nie podają, czy jest ono jednym z tych 455."
 }

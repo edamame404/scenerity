@@ -1,0 +1,25 @@
+{
+	"_source": "6c43f31530af",
+	"items": [
+		{
+			"q": "Un appareil photo imprimé en 3D prend-il de vraies photos ?",
+			"a": "Oui, sur pellicule. L’imprimante fabrique la boîte sombre et quelques pièces mobiles, et l’objectif, les vis et les ressorts sont en général achetés. Un auteur du magazine de Raspberry Pi a imprimé un tel appareil et s’en est servi pour photographier sur des feuilles de 4 pouces sur 5. Son plastique blanc laissait passer un peu de lumière, et il l’a donc peint en noir à l’intérieur et à l’extérieur."
+		},
+		{
+			"q": "Quel objectif utilise un appareil photo imprimé en 3D ?",
+			"a": "Cela dépend du modèle. Le Pioneer a un seul objectif simple de 60 mm, d’un fournisseur d’optique, et le MRF2 est fait pour les objectifs Mamiya Press. La boîte doit convenir à l’objectif : chaque objectif doit se trouver à une distance précise de la pellicule, sinon les choses lointaines ne sont pas nettes. Avant d’imprimer, cherchez dans la liste des pièces pour quel objectif l’appareil a été dessiné."
+		},
+		{
+			"q": "Comment mesurer la lumière avec un appareil fait maison ?",
+			"a": "Avec une application de posemètre sur un téléphone, par exemple. Un auteur du [magazine de Raspberry Pi](https://magazine.raspberrypi.com/articles/print-yourself-a-large-format-camera) règle la sensibilité de la pellicule dans l’application, dirige le téléphone vers la scène et reporte le temps et l’ouverture sur l’appareil. D’autres façons de faire, comme le tableau de lumière du fabricant de la pellicule, se trouvent dans [Mesurer la lumière sans aperçu](handbook:light-without-preview)."
+		},
+		{
+			"q": "Peut-on vendre un appareil imprimé à partir de fichiers gratuits ?",
+			"a": "Seulement si la licence des fichiers le permet. Le 28 décembre 2026, la GPL 3.0 du MRF2 le permettait, selon ses propres conditions. La licence du Pioneer interdit l’usage commercial, et Goodman ne permet qu’un usage pour vos propres besoins. Ceci n’est pas un conseil juridique : lisez donc la licence qui accompagne vos fichiers."
+		},
+		{
+			"q": "Un appareil imprimé en 3D peut-il fondre dans une voiture très chaude ?",
+			"a": "Il peut se déformer s’il est en PLA, un plastique d’impression courant. Le fabricant d’imprimantes Prusa dit que le PLA ramollit au-dessus de 60 °C et que la lumière ultraviolette le dégrade. La chaleur abîme aussi la pellicule à l’intérieur, comme le montre [Conserver une pellicule](handbook:keeping-film)."
+		}
+	]
+}

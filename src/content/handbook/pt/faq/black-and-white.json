@@ -1,0 +1,25 @@
+{
+	"_source": "b13ca0e87b12",
+	"items": [
+		{
+			"q": "Dá para recuperar a cor de uma foto em preto e branco?",
+			"a": "Não: se a câmera salvou só um JPEG em preto e branco, as cores se perderam. Você ainda pode dar uma tonalidade a ele ou mudar o contraste. Um [arquivo RAW](handbook:raw-and-jpeg) guarda as cores, então você pode salvar RAW e JPEG juntos: a tela mostra cinzas, e o arquivo RAW continua em cores."
+		},
+		{
+			"q": "Por que vermelho e verde ficam iguais em preto e branco?",
+			"a": "Uma foto em preto e branco conserva só o quanto cada coisa é clara, e um vermelho e um verde podem ser igualmente claros. Eles saem então no mesmo cinza, e só os contornos, a textura e as sombras os separam. Um filtro colorido, ou os controles do vermelho e do verde em um programa de edição, pode separar os dois."
+		},
+		{
+			"q": "O que o filtro vermelho faz em fotos em preto e branco?",
+			"a": "O filtro vermelho deixa o céu azul bem escuro e as folhas de outono mais claras. Ele deixa passar a própria cor e segura as opostas. Muitas câmeras o imitam no menu. Um efeito forte deixa mais fáceis de ver o grão e os quadradinhos da compactação do arquivo, principalmente em um céu uniforme."
+		},
+		{
+			"q": "O que é uma foto em sépia?",
+			"a": "Uma foto em sépia tem uma tonalidade marrom aplicada sobre todos os cinzas. Isso se chama viragem, e algumas câmeras também oferecem azul e outras cores para ela. Um JPEG em preto e branco já pronto também pode receber uma tonalidade, porque nenhuma cor da cena é necessária."
+		},
+		{
+			"q": "As pessoas gostam mais de fotos em preto e branco do que em cores?",
+			"a": "Os dois estudos lidos para esta página apontam mais para a cor. Em um deles, de 2023, as fotos agradáveis foram avaliadas como mais agradáveis em cores do que em cinza, e as desagradáveis, como mais desagradáveis. No outro, de 2019, as paisagens em cores agradaram mais. Só os resumos foram lidos, e eles não dizem quantas pessoas participaram."
+		}
+	]
+}

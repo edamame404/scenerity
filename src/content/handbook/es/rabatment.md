@@ -45,6 +45,8 @@ Una explicación dice que el cerebro busca cuadrados por su cuenta, porque son f
 
 La web The Art History Project escribe que los artistas han usado estos cuadrados al menos desde principios del Renacimiento, y pone como ejemplo una pintura de Giotto.
 
+[[giotto]]
+
 ## Para probar
 
 - Abre la herramienta de recorte, elige 1:1 y lleva el cuadrado a un extremo de una foto. Anota qué hay en su lado interior y luego cancela el recorte.

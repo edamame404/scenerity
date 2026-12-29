@@ -1,0 +1,25 @@
+{
+	"_source": "52bc4e913558",
+	"items": [
+		{
+			"q": "Warum ist der Hintergrund auf meinen Blitzfotos schwarz?",
+			"a": "Das Licht eines Blitzes wird mit der Entfernung schnell schwächer: Was doppelt so weit weg ist, bekommt etwa ein Viertel davon. Ein nahes Gesicht ist deshalb hell, und der Raum dahinter bleibt dunkel. Eine längere Verschlusszeit sammelt mehr von dem Licht, das schon im Raum ist, und wer sich in dieser Zeit bewegt, kann verwischen."
+		},
+		{
+			"q": "Wie vermeide ich rote Augen beim Blitzen?",
+			"a": "Rücken Sie den Blitz vom Objektiv weg oder richten Sie ihn auf eine Wand oder Decke, damit sein Licht nicht direkt aus dem Inneren des Auges zurückkommt. Ist der Blitz eingebaut, suchen Sie nach einer Einstellung gegen rote Augen: Manche Kameras schalten kurz vor dem Foto eine Lampe ein, damit die Pupillen kleiner werden. Das schwächt das Rot ab und entfernt es vielleicht nicht ganz."
+		},
+		{
+			"q": "Ist Blitzlicht schädlich für Tiere?",
+			"a": "In zwei Studien hatte der Blitz selbst wenig Wirkung. Bei 14 Fischarten machte er nicht mehr aus als die Nähe von Menschen. Weibliche Echsen einer Art verhielten sich nach einem Blitz wie zuvor, und nach dem Geräusch des Verschlusses gaben sie einander seltener Signale. Gelesen wurden nur Zusammenfassungen, und eine kontrollierte Studie zu Vögeln wurde nicht gefunden."
+		},
+		{
+			"q": "Warum ist auf meinem Blitzfoto ein dunkler Streifen?",
+			"a": "Die Verschlusszeit war kürzer, als es Ihre Kamera mit Blitz erlaubt, deshalb hat der Blitz nur einen Teil des Fotos beleuchtet. Diese Grenze heißt Blitzsynchronzeit: Bei der Nikon Z6III liegt sie bei 1/200 s, mit dem elektronischen Verschluss bei 1/60 s. Mit einer längeren Zeit verschwindet der Streifen. Manche Blitzgeräte können während des Fotos auch sehr schnell flackern (Kurzzeitsynchronisation), und ihre Reichweite ist dann viel kürzer."
+		},
+		{
+			"q": "Wozu braucht man bei Tageslicht einen Blitz?",
+			"a": "Am Tag kann ein Blitz ein nahes Gesicht aufhellen, das im Schatten liegt, zum Beispiel wenn die Sonne hinter der Person steht. Das heißt Aufhellblitz. Sein Licht wird schnell schwächer, deshalb hilft er nur nahe an der Kamera. Die Verschlusszeit kann nicht kürzer sein als die Blitzsynchronzeit, es sei denn, der Blitz beherrscht die Kurzzeitsynchronisation."
+		}
+	]
+}

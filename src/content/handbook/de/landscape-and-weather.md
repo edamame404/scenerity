@@ -49,6 +49,8 @@ Keines der Fotos hier zeigt fallenden Regen, einen Regenbogen oder schneebedeckt
 
 [In einer Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC10381034/) bewerteten 124 Menschen, überwiegend jung und aus Tirol, 29 weite Fotos aus den Alpen, jedes einmal mit seinen Wolken und einmal ohne sie. Bei 15 Paaren gab es keinen klaren Unterschied. Im Durchschnitt sank die Bewertung, wenn aus einem großen Himmel wenige Wolken entfernt wurden. Sie stieg, wenn aus einem kleinen Himmel viele Wolken entfernt wurden. Alle Fotos waren an sonnigen Tagen entstanden, und manche der bearbeiteten Himmel sahen nicht natürlich aus.
 
+[[clouds]]
+
 [Eine andere Studie](https://news.exeter.ac.uk/?p=771), auch in [Licht bei Tag und Nacht](handbook:time-of-day) beschrieben, zeigte mehr als 2.500 Menschen am Computer erzeugte Szenen. Regenbogen und Gewitter veränderten, wie schön eine Szene wirkte. Gelesen wurde hier nur die Meldung der Universität, und darin steht nicht, in welche Richtung.
 
 Es wurde keine Studie gefunden, die Fotos eines Ortes mit und ohne Nebel vergleicht.

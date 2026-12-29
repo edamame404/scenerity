@@ -1,0 +1,21 @@
+{
+	"_source": "21fb7a696a02",
+	"items": [
+		{
+			"q": "¿Cuál es la velocidad más lenta a la que puedo disparar a pulso?",
+			"a": "Una costumbre frecuente es dividir uno entre la distancia focal: alrededor de 1/50 de segundo con un objetivo de 50 mm y 1/300 con uno de 300 mm. En una cámara con un sensor más pequeño se suele usar la distancia focal equivalente en formato completo. Las manos varían, incluso en una misma persona de un momento a otro, así que tu límite puede estar en otro punto. La estabilización te permite usar tiempos más largos."
+		},
+		{
+			"q": "¿Tengo que apagar el estabilizador con el trípode?",
+			"a": "Los fabricantes dan respuestas distintas, así que el sitio donde mirarlo es el manual de tu cámara. Fujifilm, OM System y Sony recomiendan desactivarlo en ese caso. Para la Z6III, Nikon recomienda dejarlo activado y añade que con algunos trípodes puede convenir desactivarlo."
+		},
+		{
+			"q": "¿Ayuda la estabilización de imagen con personas en movimiento?",
+			"a": "No, la estabilización solo corrige el movimiento de la cámara, así que una persona que camina sale igual de borrosa. Una [velocidad de obturación](handbook:shutter-speed) más rápida deja entrar en la foto menos movimiento de cualquier tipo. Necesita una abertura mayor, una ISO más alta o más luz."
+		},
+		{
+			"q": "¿Cómo sujeto la cámara sin que tiemble si no tengo trípode?",
+			"a": "Aprieta los codos contra el cuerpo, o apóyate en una pared o una mesa. Si la propia cámara está sobre la mesa, el disparador automático de dos segundos da tiempo a que se apague la vibración que causa el dedo. También ayuda una velocidad de obturación más rápida, porque entra menos movimiento en la foto."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "c0b62b80ce5f",
+	"items": [
+		{
+			"q": "Dlaczego na portrecie oczy są ostre, a uszy rozmyte?",
+			"a": "Część, która wygląda ostro, może być cieńsza niż głowa. Z obiektywem 50 mm na aparacie pełnoklatkowym, z odległości 2 metrów, przy f/2 ostro wygląda około 0,2 metra, a przy f/8 około 0,8 metra. Gdy podejdziesz bliżej albo użyjesz dłuższego obiektywu, będzie jeszcze cieńsza. Mniejszy otwór przysłony daje więcej głębi i mniej światła, więc zdjęcie potrzebuje dłuższego czasu albo wyższego ISO."
+		},
+		{
+			"q": "Jak zrobić aparatem zdjęcie z rozmytym tłem?",
+			"a": "Użyj szerszego otworu przysłony, podejdź bliżej do motywu albo weź dłuższy obiektyw, bo każda z tych rzeczy sprawia, że ostra część jest cieńsza. Potem ustaw ostrość na motyw, bo razem z nią przesuwa się ostra część. Jeśli z dłuższym obiektywem cofniesz się, aż motyw będzie tej samej wielkości co przedtem, ostra część jest prawie taka sama, a dalekie tło i tak wygląda na bardziej rozmyte. Cienka ostra część zostawia mało miejsca na błąd ostrości albo drobny ruch."
+		},
+		{
+			"q": "Gdzie ustawić ostrość, żeby krajobraz był ostry od bliska do daleka?",
+			"a": "Ustaw ostrość na odległość hiperfokalną: wtedy wszystko od połowy tej odległości po horyzont wygląda ostro. Dla obiektywu 50 mm przy f/8 na aparacie pełnoklatkowym to około 10 metrów, więc ostra część zaczyna się mniej więcej od 5. Niektóre obiektywy i ekrany mają do tego skalę. Bardzo mały otwór przysłony daje więcej głębi, a zarazem zmiękcza drobne szczegóły na całym zdjęciu."
+		},
+		{
+			"q": "Dlaczego zdjęcie jest ostre na telefonie, a nieostre po powiększeniu?",
+			"a": "Mały ekran ukrywa rozmycie, które pokazuje przycięte zdjęcie albo duża odbitka. Zwykle przyjmowaną granicę tego, co uchodzi za ostre, ustalono dla całego zdjęcia oglądanego z normalnej odległości. Gdy powiększasz jego część, ta granica przestaje obowiązywać."
+		},
+		{
+			"q": "Co to jest bokeh?",
+			"a": "Bokeh to nazwa wyglądu rozmytych części zdjęcia. Małe światło poza ostrością przybiera kształt otworu w obiektywie, więc może być okrągłym krążkiem albo pokazywać rogi listków, które tworzą ten otwór."
+		}
+	]
+}

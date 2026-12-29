@@ -22,9 +22,13 @@ Nas duas fotos abaixo, cada cena aparece com mais clareza onde a outra é escura
 
 **Nítido da frente até o fundo (empilhamento de foco).** Cada foto é focada a uma distância diferente, e as partes nítidas são reunidas. Isso é usado na [fotografia macro](handbook:close-up), em que a zona nítida é fina.
 
+[[stack]]
+
 **Uma vista mais larga (panorâmica).** Você gira a câmera devagar enquanto ela faz muitas fotos e junta as bordas delas.
 
-**O modo retrato dos celulares** também trabalha sobre a imagem depois de um único aperto. Ele principalmente acrescenta desfoque por software. Em um iPhone, você pode mudar a intensidade depois. Não se sabe de nenhuma foto daqui que tenha vindo de um modo de celular, de um modo de alta resolução, de uma panorâmica ou de um empilhamento de foco, por isso nenhuma é mostrada.
+[[panorama]]
+
+**O modo retrato dos celulares** também trabalha sobre a imagem depois de um único aperto. Ele principalmente acrescenta desfoque por software. Em um iPhone, você pode mudar a intensidade depois. Não se sabe de nenhuma foto daqui que tenha vindo de um modo de celular ou de um modo de alta resolução, por isso nenhuma é mostrada.
 
 ## O que isso custa
 

@@ -28,7 +28,7 @@ Przykłady poniżej pochodzą ze stron samych producentów, przeczytanych 28 gru
 
 - **Samsung:** strona o Księżycu podaje, że wyłączenie optymalizacji ujęć (Scene Optimiser) w ustawieniach aparatu daje zdjęcie bez wsparcia AI.
 - **iPhone, portret:** efekt można usunąć później w aplikacji Zdjęcia.
-- **iPhone, HDR:** w modelach iPhone 11 i 12 oraz w drugim iPhonie SE można wyłączyć Smart HDR. Strona Apple nie wymienia takiego przełącznika dla późniejszych.
+- **iPhone, HDR:** w modelach iPhone 11 i 12 oraz w drugim iPhonie SE można wyłączyć Inteligentny HDR. Strona Apple nie wymienia takiego przełącznika dla późniejszych.
 
 W swoich ustawieniach szukaj słów takich jak HDR, scena, retusz, upiększanie albo AI. Przełącznik może zatrzymać jeden krok, a inne zostawić włączone.
 

@@ -1,0 +1,25 @@
+{
+	"_source": "5063e11a9dac",
+	"items": [
+		{
+			"q": "¿Qué velocidad de obturación uso para el efecto seda del agua?",
+			"a": "Depende de lo rápido que se mueva el agua, así que un mismo tiempo no sirve para todos los sitios. Un fotógrafo citado por Nikon propone entre un cuarto y medio segundo para un lago con apenas un leve temblor en la superficie, y de 15 a 30 segundos para olas lentas y tranquilas. Es la práctica de una sola persona. No se ha encontrado ningún estudio sobre si a la gente le gusta más el agua lisa que el agua con el movimiento congelado."
+		},
+		{
+			"q": "¿Por qué mi foto de larga exposición sale completamente blanca?",
+			"a": "Entró demasiada luz: pasar de 1/125 de segundo a 8 segundos deja entrar unas 1000 veces más. Una abertura más pequeña y una ISO baja quitan una parte, y un [filtro oscuro (ND)](handbook:filters) puede quitar el resto. Un filtro con la marca ND1000 frena más o menos esa cantidad, que son diez pasos, y cada paso reduce la luz a la mitad."
+		},
+		{
+			"q": "¿Puedo hacer una larga exposición sin trípode?",
+			"a": "Sí, si la cámara se apoya en algo firme, como un muro o una mesa. Un mando a distancia o el disparador automático evitan que la muevas con el dedo. En las manos se mueve durante esos segundos, y salen borrosas hasta las cosas quietas. Para el modo Noche de un iPhone, Apple sugiere un trípode o una superficie sólida y segura."
+		},
+		{
+			"q": "¿Por qué no puedo hacer otra foto justo después de una larga exposición?",
+			"a": "Puede que la cámara siga quitando ruido de la última foto, y eso puede tardar tanto como la propia exposición. El ajuste se llama reducción de ruido en exposiciones prolongadas. La Canon EOS R6 Mark II no puede disparar hasta que termina. Puedes desactivarlo en el menú, y entonces pueden quedar puntos claros en la foto."
+		},
+		{
+			"q": "¿Qué diferencia hay entre los modos Bulb y Time?",
+			"a": "En Bulb (B), el obturador sigue abierto mientras mantienes pulsado el botón. En Time (T), en algunas cámaras, una pulsación lo abre y otra lo cierra, y en otras T permite elegir un tiempo largo con el dial. Los dos sirven para exposiciones de más de unos 30 segundos, donde acaban los ajustes normales de muchas cámaras."
+		}
+	]
+}

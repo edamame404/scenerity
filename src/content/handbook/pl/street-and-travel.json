@@ -1,13 +1,17 @@
 {
-	"_source": "bec40228abaa",
+	"_source": "8b1a167c1acf",
 	"title": "Ulica i podróże",
 	"summary": "W fotografii ulicznej i podróżniczej to nie ty urządzasz scenę. Czekać czy iść za tym, co się dzieje, pytać czy nie rzucać się w oczy i jak pokazać miejsce poza jego najbardziej znanym widokiem.",
 	"figures.stage.alt": "Zdjęcie czarno-białe. Górną połowę wypełnia ogromna para oczu. Pod nią ciemne sylwetki zwiedzających stoją przed obrazami na ścianie, jedna z uniesioną ręką.",
 	"figures.stage.caption": "Wielkie oczy tworzą tło, a pod nimi stoją zwiedzający jako ciemne sylwetki. Nie zapisano, czy to zdjęcie powstało po czekaniu w tym miejscu.",
+	"figures.paris.alt": "Stare zdjęcie szerokiej, mokrej ulicy z drzewami po bokach. Kobieta w długiej ciemnej sukni idzie sama z tobołkiem pod pachą. Za nią widać osobę z długimi tyczkami na ramieniu i powóz. Po lewej za poręczą stoi duża ciemna postać.",
+	"figures.paris.caption": "Ulica w Paryżu, którą Alfred Stieglitz sfotografował w 1911 roku. Kobietę widać z pewnej odległości, a większość osób jest ciemna na tle mokrej jezdni. Przeczytane tu źródła nie mówią, czy te osoby zauważyły aparat.",
 	"figures.colosseum.items.0.label": "Budowla",
 	"figures.colosseum.items.0.note": "Mur i niebo, kamień, cegła i otwory.",
 	"figures.colosseum.items.1.label": "Ulica",
 	"figures.colosseum.items.1.note": "Najpierw widać okiennice, lampy i szyldy. Koloseum zamyka ulicę daleko w tle.",
 	"figures.colosseum.caption": "Jedno zdjęcie opowiada o tym, jak zbudowane jest Koloseum, drugie o mieście wokół niego.",
-	"figures.behind.caption": "Sagrada Família jest mała i blada w oddali. Pierwszy plan zajmuje kamienna figura z gołębiem na głowie."
+	"figures.behind.caption": "Sagrada Família jest mała i blada w oddali. Pierwszy plan zajmuje kamienna figura z gołębiem na głowie.",
+	"figures.winter.alt": "Stare zdjęcie miejskiej ulicy w głębokim śniegu, szare budynki i iglica wieży nikną w oddali. W stronę aparatu jedzie ciemny powóz zaprzężony w konie, woźnica siedzi na górze. Na pierwszym planie w śniegu widać koleiny.",
+	"figures.winter.caption": "Piąta Aleja w Nowym Jorku 22 lutego 1893 roku. Alfred Stieglitz napisał, że stał tam trzy godziny w śnieżycy i czekał na właściwy moment."
 }

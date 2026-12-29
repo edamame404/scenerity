@@ -42,7 +42,11 @@ In [a study from 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adju
 
 [One historian describes](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf) how Western painters kept walls parallel, and how many people in the 19th century denied seeing them converge.
 
+[[piazza]]
+
 Place two identical photos of the Leaning Tower of Pisa side by side, and the right one seems to lean more. [Three vision researchers](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) explain that we expect towers seen from below to converge, so two that stay parallel look as if they spread apart. They report no test with viewers.
+
+[[pisa]]
 
 ## Things to try
 

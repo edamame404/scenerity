@@ -6,7 +6,11 @@ La [regola dei terzi](handbook:rule-of-thirds) divide ogni lato dell’inquadrat
 
 **Quinti.** Quattro linee per direzione, venticinque parti uguali. Nessuna passa per il centro.
 
-**Rapporti musicali.** Due corde che differiscono solo per la lunghezza suonano bene insieme quando le lunghezze stanno in un rapporto semplice: 1:2 (un’ottava), 2:3 (una quinta) o 3:4 (una quarta). Nel XV secolo Leon Battista Alberti propose gli stessi rapporti per gli edifici. Qui ogni lato è diviso in due parti secondo quel rapporto. La quinta musicale e un quinto dell’inquadratura sono cose diverse, anche se il nome è quasi lo stesso.
+**Rapporti musicali.** Due corde che differiscono solo per la lunghezza suonano bene insieme quando le lunghezze stanno in un rapporto semplice: 1:2 (un’ottava), 2:3 (una quinta) o 3:4 (una quarta). Nel XV secolo Leon Battista Alberti propose gli stessi rapporti per gli edifici.
+
+[[facade]]
+
+Per una griglia, ogni lato dell’inquadratura è diviso in due parti secondo uno di questi rapporti. La quinta musicale e un quinto dell’inquadratura sono cose diverse, anche se il nome è quasi lo stesso.
 
 [[jetty]]
 
@@ -25,6 +29,8 @@ Un rapporto si può usare due volte di seguito. 2:3 per due volte dà 4:6:9, per
 ## Il canone della pagina
 
 Questo metodo viene dai libri. Nel 1946 J. A. van de Graaf descrisse un modo di collocare il blocco di testo su una pagina di qualsiasi formato. I margini sono un nono della pagina in alto e dal lato della rilegatura, due noni in basso e verso il bordo esterno. Il blocco ha la stessa forma della pagina e ne occupa quattro noni.
+
+[[bible]]
 
 Su una foto il blocco può mostrare dove potrebbe stare un soggetto grande: un po’ in alto e verso un lato, con spazio tutto intorno. La fonte parla solo di libri.
 

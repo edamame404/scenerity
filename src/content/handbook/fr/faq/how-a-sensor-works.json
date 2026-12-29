@@ -1,0 +1,21 @@
+{
+	"_source": "10463437ab52",
+	"items": [
+		{
+			"q": "Que veut dire mégapixel ?",
+			"a": "Un mégapixel, c’est un million de ces points qui composent une image numérique (pixels). Le Fujifilm X-T3 en a environ 26 millions : c’est donc un appareil de 26 mégapixels. Ce nombre compte les points et ne dit rien de leur taille ni de la lumière que chacun reçoit. Ce que change la taille du capteur est expliqué dans l’article sur les [tailles de film et de capteur](handbook:film-and-sensor-sizes)."
+		},
+		{
+			"q": "Quelle est la différence entre un capteur CMOS et un capteur CCD ?",
+			"a": "Les deux transforment la lumière en signaux électriques, et la différence tient à la façon dont la charge est lue. Dans un capteur CMOS, chaque détecteur de lumière a son propre amplificateur. Dans un CCD, les charges sont d’abord déplacées jusqu’au bord de la puce. [Canon, qui fabrique des capteurs CMOS](https://global.canon/en/technology/s_labo/light/003/05.html), écrit qu’ils consomment moins, sont lus plus vite et coûtent moins cher à produire. Il cite le bruit électrique comme leur point faible habituel."
+		},
+		{
+			"q": "Quelle est la différence entre un capteur X-Trans et un capteur Bayer ?",
+			"a": "Le motif des filtres de couleur placés sur les points n’est pas le même. La matrice de Bayer répète un carré de quatre : deux verts, un rouge et un bleu. Le X-Trans, utilisé dans beaucoup d’appareils Fujifilm, répète un motif de six points sur six, avec 20 verts, 8 rouges et 8 bleus. L’idée est qu’un motif moins régulier entre moins souvent en conflit avec les motifs fins de la scène, et ses couleurs sont plus difficiles à calculer."
+		},
+		{
+			"q": "Qu’est-ce qu’un appareil photo monochrome ?",
+			"a": "C’est un appareil fait uniquement pour la photo en noir et blanc, sans filtres de couleur sur le capteur. Chaque point mesure la luminosité : il n’y a donc aucune couleur à calculer, ni points colorés dus à une erreur de calcul. Un appareil couleur donne aussi des images en [noir et blanc](handbook:black-and-white), et le programme part alors de couleurs calculées."
+		}
+	]
+}

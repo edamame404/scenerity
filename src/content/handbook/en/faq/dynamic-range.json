@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Why is the sky white in my photos when I saw blue?",
+			"a": "The sky turns white when the scene has a wider range of light than the camera can record in one shot. Your eyes adjust as you look from the ground to the sky, while a photo has to fit both in at once. When there is enough light for the dark ground, the clouds and the blue can disappear."
+		},
+		{
+			"q": "How do I keep both the sky and the ground in one photo?",
+			"a": "You can [join several exposures](handbook:several-frames), hold back the sky with a filter that is dark on one side (graduated) or use a camera setting that leaves more room for bright areas. Joined shots need a still scene, and the straight edge of the filter also darkens a tree or tower that rises above it. Fujifilm, Canon and Nikon warn that such a setting can bring more noise, the fine specks in a photo."
+		},
+		{
+			"q": "What is the difference between bracketing and HDR?",
+			"a": "Bracketing takes the same view several times, darker and lighter, and leaves you with separate photos. HDR joins such photos into one, with the bright areas from one shot and the dark areas from another. One Canon model takes three shots that differ by up to 3 stops from the middle one, and each stop doubles or halves the light. You can pick one of them or join them later."
+		},
+		{
+			"q": "Do people like HDR photos more than ordinary ones?",
+			"a": "In one study they had no clear preference for HDR on an ordinary screen. The HDR pictures, squeezed to fit such a screen, were often rated no higher than the single exposure that people liked most. Pictures shown on a special HDR screen were rated higher than on an ordinary one. Only the authors' web page and a short report were read, and cameras have changed since."
+		}
+	]
+}

@@ -34,9 +34,11 @@ Los libros de composición suelen atribuir un estado de ánimo a las líneas. He
 
 ## Qué encontraron los estudios
 
-La gente juzga con más exactitud la dirección de las líneas horizontales y verticales. A 45 grados, sus errores fueron entre dos y cuatro veces mayores (efecto oblicuo). Al juzgar la longitud de una línea no hubo esa diferencia. [Un estudio de 2003](https://doi.org/10.1016/s0042-6989%2803%2900142-1) usó patrones más cercanos a lo que se ve a diario y comprobó si la gente llegaba a percibirlos. Ahí los patrones horizontales fueron los que peor se vieron, y los inclinados, los que mejor.
+La gente juzga con más exactitud la dirección de las líneas horizontales y verticales. A 45 grados, sus errores fueron entre el doble y el cuádruple de grandes (efecto oblicuo). Al juzgar la longitud de una línea no hubo esa diferencia. [Un estudio de 2003](https://doi.org/10.1016/s0042-6989%2803%2900142-1) usó patrones más cercanos a lo que se ve a diario y comprobó si la gente llegaba a percibirlos. Ahí los patrones horizontales fueron los que peor se vieron, y los inclinados, los que mejor.
 
 [En un estudio, la gente valoró](https://doi.org/10.1068/p2352) ocho cuadros de Mondrian, cada uno mostrado en ocho posiciones. Prefirió las versiones con líneas horizontales y verticales. También prefirió la posición que había elegido el pintor, y girar un cuadro cambia además su equilibrio, así que puede que las líneas no sean la única razón.
+
+[[mondrian]]
 
 [En un estudio de 2026](https://doi.org/10.64898/2026.07.22.739875), 250 personas valoraron composiciones de cuatro rombos. Las inclinadas parecían tener más movimiento, más profundidad y menos estabilidad. Es una versión preliminar («preprint»), que aún no consta como revisada por otros científicos.
 

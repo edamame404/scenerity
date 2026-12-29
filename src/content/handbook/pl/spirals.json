@@ -1,5 +1,5 @@
 {
-	"_source": "244d37b3eccc",
+	"_source": "5ab93f7c0f58",
 	"title": "Spirale",
 	"summary": "Krzywa, która obraca się wokół środka i jednocześnie się od niego oddala. Jest kilka rodzajów spiral, a jedno ze zdjęć pokazuje, jak sprawdzić, czy spirala jest złota.",
 	"figures.scrolls.caption": "Dwie rzeźbione woluty, każda z małą spiralą u góry i większą u dołu. Każda spirala ma po drugiej stronie okna swój odpowiednik, który kręci się w przeciwną stronę.",
@@ -14,5 +14,7 @@
 	"figures.kinds.steps.2.note": "Złota spirala. Jeden obrót przybliża ją do środka prawie siedmiokrotnie, więc przecina rzeźbę.",
 	"figures.kinds.edit": "jedno przycięcie. Narysowane spirale spłaszczono do owalu, bo zdjęcie zrobiono z dołu.",
 	"figures.kinds.caption": "Lewa dolna spirala z tego samego zdjęcia i trzy nałożone na nią krzywe. Owal dopasowano do rzeźby, więc narysowane krzywe są przybliżone.",
-	"figures.stairs.caption": "Linia biegnie wzdłuż zewnętrznej krawędzi schodów, a kółko oznacza miejsce, w którym zbiegają się górne stopnie. W kadrze jest mniej niż jeden obrót, za mało, żeby rozpoznać rodzaj krzywej."
+	"figures.stairs.caption": "Linia biegnie wzdłuż zewnętrznej krawędzi schodów, a kółko oznacza miejsce, w którym zbiegają się górne stopnie. W kadrze jest mniej niż jeden obrót, za mało, żeby rozpoznać rodzaj krzywej.",
+	"figures.fifteen.alt": "Piętnaście spiral narysowanych cienką czarną linią na białym tle, w pięciu rzędach po trzy. W górnym rzędzie odstępy między zwojami są równe. W każdym kolejnym rzędzie linia rozchodzi się szybciej, a w dolnym po maleńkim zawijasie następuje jeden szeroki obrót.",
+	"figures.fifteen.caption": "15 spiral z tego badania. Każdy rząd to jeden rodzaj: na górze równomierna, na dole złota. W trzech rzędach między nimi zwoje z rzędu na rząd rozszerzają się coraz szybciej."
 }

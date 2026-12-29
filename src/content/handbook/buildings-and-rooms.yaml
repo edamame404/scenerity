@@ -28,6 +28,13 @@ figures:
     caption:
       en: The lower end of the skylight is about 60 percent as wide as the upper one. If the skylight is a rectangle, its lower end was further from the camera.
       uk: Нижній край скляного ліхтаря має близько 60 відсотків ширини верхнього. Якщо ліхтар прямокутний, то нижній край був далі від камери.
+  rooms:
+    kind: photo
+    image: work:tural-window-sizes
+    alt: { en: "The same room four times, with a sofa, two armchairs and a glass table. Above left, the window in the back wall is about as high as the wall, above right it is shorter, below left it is a narrow strip, and below right the wall has none. The three rooms with windows have warm light, the closed one is paler.", uk: "Та сама кімната чотири рази: диван, два крісла і скляний столик. Угорі ліворуч вікно в задній стіні майже заввишки зі стіну, угорі праворуч нижче, унизу ліворуч це вузька смуга, унизу праворуч вікна немає. У трьох кімнатах із вікнами світло тепле, а кімната без вікна світліша." }
+    caption:
+      en: "Four of the computer pictures from the study. The authors give the window sizes as 100, 66 and 33 percent, and the last room has no window. The light in the rooms differs too."
+      uk: "Чотири комп’ютерні зображення з дослідження. Розміри вікон автори позначили як 100, 66 і 33 відсотки, а в останній кімнаті вікна немає. Світло в кімнатах теж різне."
 sources:
   - { name: "Historic England, 2015: ten tips by its lead photographer", url: "https://heritagecalling.com/2015/10/08/tips-for-photographing-buildings/" }
   - { name: "Department for Communities, Northern Ireland: notes for surveyors on photographing historic buildings", url: "https://www.communities-ni.gov.uk/articles/photographing-historic-buildings-notes-surveyors" }

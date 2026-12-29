@@ -1,0 +1,21 @@
+{
+	"_source": "e23051fd016a",
+	"items": [
+		{
+			"q": "Aumentare la nitidezza può salvare una foto sfocata?",
+			"a": "No. Aumentare la nitidezza rende i contorni più facili da vedere e non aggiunge nessun dettaglio nuovo, quindi una foto fuori fuoco resta fuori fuoco. Alcuni programmi hanno uno strumento a parte che cerca di ridurre la sfocatura dovuta all’obiettivo (deblurring). Il manuale di darktable dice che il suo non può eliminare il mosso."
+		},
+		{
+			"q": "Che differenza c’è tra chiarezza e nitidezza?",
+			"a": "La nitidezza lavora sui contorni sottili, come capelli o rametti, e la chiarezza lavora su zone più larghe, come pieghe, nuvole o blocchi di pietra. Tutte e due rendono più scuro il lato scuro di un contorno e più chiaro il lato chiaro. La chiarezza può far sembrare più ruvida la pelle, e può spingere le parti chiare e scure fino al bianco e al nero puri."
+		},
+		{
+			"q": "A che cosa serve Rimuovi foschia (dehaze)?",
+			"a": "Rimuovi foschia cerca un velo pallido sulle cose lontane e ne toglie una parte. In alcuni programmi il cursore funziona anche nell’altro senso e aggiunge nebbia. Il manuale di darktable avverte che una foto a cui non resta nessuna foschia può sembrare piatta e innaturale."
+		},
+		{
+			"q": "Perché nella mia foto ci sono linee chiare intorno alle cose?",
+			"a": "Una nitidezza molto spinta disegna linee chiare o scure lungo i contorni, che si chiamano aloni. In un JPEG salvato restano. Gli autori di uno studio fanno notare che una linea che sembrava accettabile può dare fastidio quando l’immagine viene rimpicciolita o guardata da un’altra distanza. Nella loro prova con 15 persone i limiti erano molto diversi da una persona all’altra."
+		}
+	]
+}

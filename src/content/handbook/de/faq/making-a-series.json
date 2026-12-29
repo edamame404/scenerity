@@ -1,0 +1,25 @@
+{
+	"_source": "db429048d421",
+	"items": [
+		{
+			"q": "Wie viele Fotos braucht eine Fotoserie?",
+			"a": "Die für diesen Artikel gelesenen Quellen nennen keine feste Zahl. Bei weniger Fotos hat jedes mehr Gewicht, und mehr Fotos lassen Platz für Nebenwege. Der Artikel zeigt drei Fotos derselben Treppe am Meer und acht Möwenfotos aus einem Album mit 41 Fotos. Um den Unterschied zu spüren, kürzen Sie 30 Fotos auf fünfzehn und dann auf acht."
+		},
+		{
+			"q": "Wie entscheide ich mich zwischen zwei fast gleichen Fotos?",
+			"a": "Fragen Sie, was jedes beiträgt. Beide können bleiben, wenn jedes etwas zeigt, das dem anderen fehlt. Der Geschmack ist dabei verschieden: In [einer Studie](https://pixl.cs.princeton.edu/pubs/Chang_2016_ATF/chang2016-triage-preprint.pdf) wählten zehn Besitzer von Alben aus 551 Gruppen ähnlicher Fotos je einen Favoriten. In 358 Gruppen hatten Fremde für dasselbe Foto gestimmt, in etwa einem Drittel also nicht."
+		},
+		{
+			"q": "Müssen alle Fotos einer Serie gleich bearbeitet sein?",
+			"a": "Die Fotos einer Serie brauchen nicht dieselbe Bearbeitung, ein gemeinsames Aussehen kann sie aber mit zusammenhalten. Fotos aus einer Kamera, mit einem Objektiv und auf einem Film sind einander schon nah. Bei gemischten Quellen kann [eine gemeinsame Bearbeitung](handbook:editing-order) sie einander annähern. Zu viel Wiederholung macht die Bilder schwer unterscheidbar."
+		},
+		{
+			"q": "Kann ich aus Fotos, die ich schon habe, eine Serie machen?",
+			"a": "Ja, die Schritte lassen sich auch rückwärts gehen. Die acht Möwenfotos in diesem Artikel wurden aus einem Album ausgesucht, das schon fertig war. Schreiben Sie einen Satz darüber, was die Fotos zusammenhält, etwa „Möwen und alte Steine in einer Stadt“, und nehmen Sie heraus, was nicht dazu passt. Was fehlt, kann ein Anlass werden, noch einmal loszugehen."
+		},
+		{
+			"q": "Ist die Reihenfolge der Fotos in einer Serie wichtig?",
+			"a": "Nach einem Test zu urteilen, scheint die Reihenfolge ein wenig auszumachen. [2015](https://www.cs.ubc.ca/~lsigal/Publications/wacv2015sadeghi.pdf) wählten Menschen eines von vier Alben mit Urlaubsfotos. Das Album, das ein Mensch ausgewählt und geordnet hatte, gewann in 32,8 Prozent der Fälle, dieselben Fotos in gemischter Reihenfolge in 28 Prozent, und reiner Zufall ergäbe 25. Betrachter können die Reihenfolge auch übergehen, denn sie laufen in beiden Richtungen durch eine Ausstellung und blättern Bücher von hinten durch."
+		}
+	]
+}

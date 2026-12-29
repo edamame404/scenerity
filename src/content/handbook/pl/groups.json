@@ -1,5 +1,5 @@
 {
-	"_source": "05bdfd428bef",
+	"_source": "394e6694faa1",
 	"title": "Grupy, liczby nieparzyste i bliskość",
 	"summary": "Rzeczy, które są blisko siebie albo wyglądają podobnie, widzi się jako jedną grupę. Zasada nieparzystej liczby miała jeden duży test, z jedzeniem na talerzu, i tam się nie potwierdziła.",
 	"figures.close.items.0.label": "Trzy łabędzie",
@@ -19,5 +19,7 @@
 	"figures.hearts.steps.1.alt": "Ta sama ściana, kadr przesunięty w lewo. Zostały tylko serca kremowe i niebieskie, a niebieskie jest prawie przy prawej krawędzi.",
 	"figures.hearts.steps.1.note": "Czerwone serce jest poza kadrem. Odstęp między sercami jest mały, więc niebieskie znalazło się prawie przy krawędzi.",
 	"figures.hearts.edit": "dwa przycięte kadry z tego samego zdjęcia, oba tej samej wielkości. Każdy zachowuje 21% opublikowanego zdjęcia.",
-	"figures.hearts.caption": "Trzy serca i dwa. Zmienia się nie tylko liczba, bo serca przesuwają się też w prawo, a po lewej pojawia się kawałek ściany bez serc."
+	"figures.hearts.caption": "Trzy serca i dwa. Zmienia się nie tylko liczba, bo serca przesuwają się też w prawo, a po lewej pojawia się kawałek ściany bez serc.",
+	"figures.scallops.alt": "Osiem białych talerzy w dwóch rzędach: na każdym górnym leżą cztery smażone przegrzebki, na każdym dolnym trzy. Kolumny oznaczono literami od A do D. W kolumnach A i B przegrzebki leżą w pionowej linii, w C i D w luźnej grupie. Talerze w A i C są kwadratowe, a w B i D okrągłe.",
+	"figures.scallops.caption": "Obrazy z pierwszego eksperymentu. Porównywano górny i dolny talerz z jednej kolumny, a trzy wygrały tylko w kolumnie B. Przegrzebki i talerze sfotografowano, a potem połączono na komputerze."
 }

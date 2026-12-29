@@ -1,0 +1,25 @@
+{
+	"_source": "b4f6e0347598",
+	"items": [
+		{
+			"q": "Scelgo sRGB o Adobe RGB nella fotocamera?",
+			"a": "Dipende da dove andranno le foto. sRGB è lo spazio abituale sul web ed è ampiamente supportato, e Canon lo suggerisce per l’uso normale. Canon e Nikon indicano Adobe RGB per la stampa commerciale. Contiene più colori, soprattutto verdi, e richiede uno schermo, una stampante e programmi che lo riconoscano."
+		},
+		{
+			"q": "Perché le mie foto sul web hanno colori spenti?",
+			"a": "Una causa possibile è una foto salvata in Adobe RGB senza una nota che lo dica. Un browser legge come sRGB una foto senza quella nota (il profilo colore), e allora i colori sembrano più deboli. Puoi controllare lo spazio colore nel menu della fotocamera, oppure scegliere sRGB quando [esporti](handbook:export) la foto."
+		},
+		{
+			"q": "Perché nel cielo della mia foto ci sono delle strisce?",
+			"a": "Per un passaggio così graduale ci sono troppo pochi gradini di colore, e il cielo si divide in bande. Un normale JPEG ha 256 gradini per ogni colore. Le modifiche forti allontanano i gradini tra loro, quindi le bande possono comparire in un file che prima sembrava uniforme. La grana e il disturbo nascondono i confini tra l’una e l’altra."
+		},
+		{
+			"q": "Lo spazio colore conta se scatto in RAW?",
+			"a": "Per il file RAW in sé è ancora tutto aperto: lo spazio lo scegli quando [esporti](handbook:export) la foto. Per un JPEG l’impostazione vale subito. Se più tardi porti un JPEG già finito in uno spazio più ampio, i colori persi non tornano."
+		},
+		{
+			"q": "Convertire un JPEG a 16 bit lo rende più uniforme?",
+			"a": "No, i gradini già persi non tornano quando un JPEG già finito viene convertito a 16 bit. Il file diventa solo più grande. I file RAW hanno spesso 12 o 14 bit fin dall’inizio, cioè 4096 o 16.384 gradini per ogni colore."
+		}
+	]
+}

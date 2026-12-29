@@ -1,0 +1,21 @@
+{
+	"_source": "adba57cbad21",
+	"items": [
+		{
+			"q": "Y a-t-il vraiment de l’argent dans une pellicule photo ?",
+			"a": "Oui, les cristaux qui réagissent à la lumière sont de l’argent combiné à d’autres éléments (halogénures d’argent). Dans un négatif noir et blanc développé, les parties sombres sont en argent. Dans la pellicule couleur, l’argent est retiré pendant le développement, et de petits nuages de colorant restent à la place des grains."
+		},
+		{
+			"q": "Pourquoi les négatifs couleur sont-ils orange ?",
+			"a": "L’orange est ce qui reste de substances colorées que les fabricants de pellicule ajoutent comme correction. Les colorants magenta et cyan de la pellicule retiennent un peu de lumière qu’ils devraient laisser passer, et ces substances le compensent. Les diapositives sont faites pour être projetées ou regardées directement, et n’ont donc pas de teinte orange."
+		},
+		{
+			"q": "Voit-on l’image sur la pellicule avant le développement ?",
+			"a": "Non, après la prise de vue, on ne voit encore rien sur la bande. Dans les cristaux qui ont reçu assez de lumière, quelques atomes d’argent se sont rassemblés, et le guide de Kodak pour les cinéastes donne quatre atomes comme le minimum qui suffit. Le révélateur transforme ces cristaux en argent, et l’image devient alors visible. Jusque-là, la pellicule doit rester dans le noir."
+		},
+		{
+			"q": "Les négatifs s’abîment-ils avec le temps ?",
+			"a": "Les négatifs couleur pâlissent, parce que leurs colorants se dégradent à température ambiante, et le froid ralentit ce phénomène. Dans un négatif noir et blanc, l’image est faite d’argent. Il résiste mieux à la chaleur que les colorants, mais l’humidité et l’air pollué l’abîment."
+		}
+	]
+}

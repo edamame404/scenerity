@@ -49,6 +49,8 @@ None of the photos here shows falling rain, a rainbow or snow-covered ground.
 
 [In one study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10381034/) 124 people, mostly young and from Tyrol, rated 29 wide photos from the Alps, each with its clouds and with the clouds removed. In 15 pairs there was no clear difference. On average, removing a few clouds from a large sky lowered the rating. Removing many clouds from a small sky raised it. All were taken on sunny days, and some edited skies did not look natural.
 
+[[clouds]]
+
 [Another study](https://news.exeter.ac.uk/?p=771), also described in [time of day](handbook:time-of-day), showed more than 2,500 people computer-made scenes. Rainbows and thunderstorms changed how beautiful a scene seemed. Only the university's news text was read here, and it does not say in which direction.
 
 No study was found that compares photos of one place with and without fog.

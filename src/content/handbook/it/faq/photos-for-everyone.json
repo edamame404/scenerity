@@ -1,0 +1,25 @@
+{
+	"_source": "8338ae5075f2",
+	"items": [
+		{
+			"q": "Quanto deve essere lungo un testo alternativo?",
+			"a": "Il W3C, il gruppo da cui vengono molti standard del web, parla di [una breve espressione o frase](https://www.w3.org/WAI/tutorials/images/informative/). Dice che cosa significa l’immagine in questa pagina, quindi altrove alla stessa foto possono servire altre parole. In uno studio con 28 persone cieche o ipovedenti alcune avrebbero voluto più dettagli, altre meno. Non serve ripetere il testo che sta accanto alla foto."
+		},
+		{
+			"q": "Quali colori confonde chi è daltonico?",
+			"a": "Il più delle volte il rosso e il verde, dice [MedlinePlus](https://medlineplus.gov/genetics/condition/color-vision-deficiency/), un sito sulla salute della National Library of Medicine degli Stati Uniti. In una forma più rara il blu e il verde si distinguono a fatica, e il blu scuro sembra vicino al nero. Non vedere nessun colore è raro. In una foto il caso più difficile sono due colori ugualmente chiari, perché allora non resta nessun’altra differenza."
+		},
+		{
+			"q": "Come metto lo schermo dell’iPhone in bianco e nero?",
+			"a": "Apri Impostazioni, poi Accessibilità, poi Schermo e dimensioni testo, e attiva Filtri colore con l’opzione in grigio. Le foto restano come sono, cambia solo lo schermo. È un modo veloce per vedere se senza colore il soggetto di una foto si perde. Apple descrive i passaggi sulla [sua pagina](https://support.apple.com/guide/iphone/customize-the-display-iph3e2e1fb0/ios)."
+		},
+		{
+			"q": "Le foto a colori aiutano chi è daltonico?",
+			"a": "In una [prova del 2014](https://ideas.repec.org/a/plo/pone00/0098757.html) il colore ha aiutato. Le persone hanno guardato 36 scene per un secondo ciascuna e poi hanno dovuto riconoscerle, e quelle a colori sono state riconosciute con più precisione di quelle in bianco e nero. Le persone con un deficit della visione dei colori hanno tratto dal colore più o meno lo stesso vantaggio delle altre. È stato letto solo il riassunto, che non dice quante persone hanno partecipato."
+		},
+		{
+			"q": "Ogni immagine di una pagina ha bisogno di una descrizione?",
+			"a": "No, un’immagine che è pura decorazione può farne a meno. Il W3C suggerisce di darle una descrizione vuota, così il programma che legge la pagina ad alta voce la salta. Una foto che racconta qualcosa ha bisogno della sua frase. La stessa foto può essere decorazione in una pagina e informazione in un’altra, quindi chiediti che cosa ci fa in quel posto."
+		}
+	]
+}

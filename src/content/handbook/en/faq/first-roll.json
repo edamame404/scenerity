@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "What happens if I open the camera with film inside?",
+      "a": "Light spoils the film that lies outside the cassette, the small metal can. The cassette keeps light out, so the part still wound up inside it is protected. On a camera wound by hand, the photos you have already taken stay outside the cassette until you rewind."
+    },
+    {
+      "q": "How can I tell whether there is film in the camera without opening it?",
+      "a": "Fold out the small crank on the rewind knob and turn it slowly in the direction of its arrow. If you soon feel resistance, there is film inside. You can also watch the knob while you wind on: it turns when a film is moving. These signs come from the booklet for the Olympus OM-1, and other cameras can differ."
+    },
+    {
+      "q": "Can I load film in daylight?",
+      "a": "Yes, out of direct sun. Kodak asks for dim light when you load and unload. Only the short end and the first bit of film lie open, and you wind that piece past before the counter shows 1. The rest is still in the cassette, which keeps light out."
+    },
+    {
+      "q": "What do I do if the winding lever is stuck?",
+      "a": "Do not force it, because the film can tear. The booklet for the Olympus OM-1 names two causes: the camera may already be wound, so try pressing the shutter button, or the film is used up, and then you rewind it. The counter and the number on the box help you tell which it is, and a roll often has 24 or 36 pictures. Open the back only after the film is in the cassette again."
+    },
+    {
+      "q": "Why did my first roll come back blank?",
+      "a": "One possible reason is that the film did not move at all. If its end slips off the spool, the counter still goes up with each stroke of the lever, and all the photos land on one piece of film. On a camera wound by hand the rewind knob is the sign to watch, because it turns only when the film moves."
+    }
+  ]
+}

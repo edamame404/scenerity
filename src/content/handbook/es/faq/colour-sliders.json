@@ -1,0 +1,25 @@
+{
+	"_source": "3edda1cd904a",
+	"items": [
+		{
+			"q": "¿Cómo sé si los colores de mi foto están demasiado fuertes?",
+			"a": "Mira primero el color más fuerte: cuando llega al límite de lo que cabe en el archivo, los pliegues y las marcas que hay en él se funden en una mancha lisa. También se ve en las cosas grises, como la piedra o las nubes, porque sus tintes débiles se refuerzan. Lo que gusta es otra cuestión. En un estudio de 1995, del que solo se leyó el resumen, la gente prefería las imágenes con más color, aunque le parecían algo antinaturales."
+		},
+		{
+			"q": "¿Cómo cambio un solo color de una foto?",
+			"a": "Muchos programas tienen controles separados para los rojos, los amarillos, los verdes, los azules y otros grupos de colores, cada uno con tono, saturación y luminosidad. El programa elige por el color y no sabe qué es cada cosa, así que un cambio en los rojos alcanza también a una cara o a una pared de ladrillo. Para que el cambio se quede en una sola cosa hace falta una máscara ([edición por zonas](handbook:local-edits))."
+		},
+		{
+			"q": "¿Cómo refuerzo los colores sin cambiar la piel?",
+			"a": "Algunos programas tienen un ajuste para eso: NX Studio, de Nikon, puede reforzar los colores sin tocar los tonos de piel. La piel contiene rojos y amarillos, así que sin un ajuste así cambia junto con esos colores. También puedes subir solo otro grupo, como los azules, o limitar el cambio a una zona con una [máscara](handbook:local-edits)."
+		},
+		{
+			"q": "¿Por qué un preset se ve distinto en mi foto?",
+			"a": "Un preset (ajuste preestablecido) es un conjunto de ajustes guardados, y tu foto tiene su propia luz y sus propios colores. Los mismos ajustes pueden dar un resultado en una foto con sol y otro en una hecha en interiores. Las cosas blancas y grises son un buen sitio donde mirar, porque unos colores más fuertes también sacan a la vista los tintes débiles que hay en ellas."
+		},
+		{
+			"q": "¿Qué es la gradación de color?",
+			"a": "La gradación de color consiste en dar un tinte a las partes oscuras de una foto y otro a las claras, por ejemplo azul en las sombras y amarillento en las luces altas. Unas [curvas](handbook:curves-and-contrast) separadas para el rojo, el verde y el azul también pueden hacerlo. Si levantas la línea azul en su extremo oscuro, las sombras se vuelven azuladas."
+		}
+	]
+}

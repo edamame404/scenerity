@@ -1,5 +1,5 @@
 {
-	"_source": "66eae5a036d9",
+	"_source": "1aa1ebaa6413",
 	"title": "Goldene Spirale",
 	"summary": "Eine Kurve, die nach jeder Vierteldrehung etwa 1,6-mal so weit ist wie zuvor. Das Motiv kommt in die Nähe ihres Mittelpunkts. In dem einzigen Test mit Fotos, der gefunden wurde, brachte sie keinen Vorteil.",
 	"figures.positions.steps.0.label": "Unten rechts",
@@ -24,5 +24,7 @@
 	"figures.stairs.edit": "ein Zuschnitt, gleiches Format.",
 	"figures.stairs.caption": "Eine gewundene Treppe mit der Spirale darüber. Die Kurve der Treppe wurde nicht gemessen, deshalb nennt diese Seite sie nicht golden.",
 	"figures.gull.alt": "Eine Möwe steht auf einem gelben Schild mit der Aufschrift Genève Pâquis, über das Foto ist eine Goldene Spirale gezeichnet. Die Spirale windet sich auf dem angelegten Flügel der Möwe ein.",
-	"figures.gull.caption": "Der Mittelpunkt der Spirale liegt auf dem angelegten Flügel der Möwe. Der äußere Teil der Kurve quert den Himmel und das ferne Ufer, und nichts in der Szene folgt ihr dort."
+	"figures.gull.caption": "Der Mittelpunkt der Spirale liegt auf dem angelegten Flügel der Möwe. Der äußere Teil der Kurve quert den Himmel und das ferne Ufer, und nichts in der Szene folgt ihr dort.",
+	"figures.nautilus.alt": "Die Schale eines Nautilus, in der Mitte durchgeschnitten. Ihre Kammern winden sich um einen kleinen Mittelpunkt oben links und werden mit jeder Umdrehung größer, rechts liegt eine weite leere Öffnung. Die eingezeichnete Spirale beginnt an der äußeren Spitze der Öffnung, verläuft deutlich innerhalb des äußeren Schalenrandes und schneidet quer durch die Kammern.",
+	"figures.nautilus.caption": "Die durchgeschnittene Schale eines Nautilus mit einer Goldenen Spirale, die von der äußeren Spitze der Öffnung bis zum Mittelpunkt gezeichnet ist. Mit jeder vollen Umdrehung wächst der Abstand des Schalenrandes zum Mittelpunkt etwa auf das Dreifache, gemessen an diesem Foto. Bei der Goldenen Spirale wächst er fast auf das Siebenfache."
 }

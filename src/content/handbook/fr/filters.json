@@ -1,7 +1,12 @@
 {
-	"_source": "dba5bdf42468",
+	"_source": "417a3cde526a",
 	"title": "Filtres devant l’objectif",
 	"summary": "Un verre placé devant l’objectif, qui modifie la lumière avant que l’appareil l’enregistre. Un filtre polarisant supprime certains reflets, et un filtre sombre permet un temps de pose plus long.",
+	"figures.mudflats.items.0.label": "Filtre tourné de façon à garder les reflets",
+	"figures.mudflats.items.0.alt": "Une vasière mouillée sous un ciel gris, traversée par un chenal qui décrit une courbe. Les bords du chenal brillent d’un éclat blanc, et la vase autour paraît grise.",
+	"figures.mudflats.items.1.label": "Filtre tourné de façon à réduire les reflets",
+	"figures.mudflats.items.1.alt": "La même vue. Les bords du chenal sont maintenant surtout bruns, avec des sillons sombres et seulement de petits points brillants. L’eau au premier plan paraît brune elle aussi.",
+	"figures.mudflats.caption": "Une même vue, photographiée deux fois en quelques secondes, les deux fois à travers un filtre polarisant que l’on a tourné entre-temps. Pour la photo aux reflets réduits, les réglages de l’appareil ont laissé entrer environ deux fois plus de lumière : la différence de luminosité ne vient donc pas du filtre seul. Le cadrage change un peu lui aussi.",
 	"figures.fish.items.0.label": "Sous un reflet",
 	"figures.fish.items.0.note": "Le reflet clair recouvre le poisson, et sa couleur paraît pâle.",
 	"figures.fish.items.0.alt": "Un poisson orange pâle sous l’eau, recouvert d’un reflet gris clair. Un rectangle marque le poisson, à gauche du milieu.",

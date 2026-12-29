@@ -12,6 +12,8 @@ Eine Übung von Project Zero, einem Forschungszentrum für Bildung an der Univer
 - Schreiben Sie zehn Wörter oder kurze Wendungen zu dem auf, was Sie sehen.
 - Schauen Sie noch einmal hin und versuchen Sie, zehn weitere hinzuzufügen.
 
+[[ten-things]]
+
 Die zweite Liste soll Sie über das Offensichtliche hinausführen. Sind zehn zu viele, schlägt das Übungsblatt drei bis fünf vor. [Ein Foto lesen](handbook:reading-a-photo) setzt dort an und fragt, was das Bild bedeuten kann.
 
 ## Übungen ohne Kamera
@@ -44,6 +46,8 @@ Die zweite Liste soll Sie über das Offensichtliche hinausführen. Sind zehn zu 
 **Fotografieren.** [In einer Studie von 2017](https://faculty.wharton.upenn.edu/wp-content/uploads/2017/02/Barasch-Diehl-Silverman-Zauberman-Photographic-Memory-Psych-Science.pdf) gingen 294 Menschen mit einem Audioguide durch eine Museumsausstellung. Wer fotografierte, was ihm gefiel, beantwortete später 67 Prozent der Fragen zu den Gegenständen richtig, die anderen 60. Bei dem, was sie gehört hatten, gab es keinen klaren Unterschied. In drei Online-Tests behielten Menschen, die fotografierten, mehr von dem, was sie sahen, und weniger von dem, was sie hörten. Auch wer sich das Fotografieren nur vorstellte, behielt mehr von dem, was er sah.
 
 **Fotografieren auf Anweisung.** [Eine frühere Museumsstudie](https://digitalcommons.fairfield.edu/psychology-facultypubs/26/) kam zum gegenteiligen Ergebnis. Die Menschen erinnerten sich an weniger bei Gegenständen, die sie auf Anweisung als Ganzes fotografiert hatten. Zoomten sie auf einen Teil, trat der Verlust nicht auf. Gelesen wurde nur die Zusammenfassung.
+
+[[whole-and-part]]
 
 **Üben.** [In einem Versuch mit 36 Medizinstudierenden](https://pubmed.ncbi.nlm.nih.gov/28781219/) bekam die Hälfte sechs Stunden, in denen sie in einem Museum Kunst betrachtete. Danach erreichten ihre schriftlichen Beschreibungen von Kunstwerken und medizinischen Bildern höhere Punktzahlen, während die der anderen Hälfte sanken.
 

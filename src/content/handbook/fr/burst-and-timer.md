@@ -32,6 +32,8 @@ Comptez à rebours à partir du film que vous voulez obtenir. Un film montre sou
 
 **L’intervalle entre les photos.** Un intervalle court donne un mouvement plus fluide et plus de fichiers. Dans un guide de Nikon, un photographe a pris des nuages au-dessus de collines à raison d’une photo par seconde, l’appareil étant réglé sur 900 intervalles, soit 15 minutes.
 
+[[cloud]]
+
 **Un film terminé ou des photos séparées.** Certains appareils assemblent eux-mêmes les photos et ne gardent que le film. Avec l’intervallomètre, vous gardez toutes les photos, vous pouvez retoucher chacune d’elles et les assembler plus tard sur un ordinateur.
 
 **Une lumière qui change.** Avec des réglages fixes, un nuage devant le soleil assombrit une partie du film. En exposition automatique, la luminosité peut sauter d’une photo à l’autre. Certains appareils peuvent atténuer ces écarts (lissage de l’exposition chez Nikon).

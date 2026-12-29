@@ -1,0 +1,21 @@
+{
+	"_source": "cb5ff5595bde",
+	"items": [
+		{
+			"q": "Posso usar filme ISO 400 em dia de sol?",
+			"a": "Sim, se a sua câmera tiver um tempo curto o bastante ou uma abertura pequena o bastante. Para sol com sombras bem definidas, [a ficha da Kodak para o Portra 400](https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf) dá 1/500 de segundo em f/11. Se o tempo mais curto da sua câmera for 1/250, a abertura para a mesma luz é f/16."
+		},
+		{
+			"q": "Qual é a diferença entre filme ISO 200 e ISO 400?",
+			"a": "O filme ISO 400 precisa da metade da luz, o que equivale a um ponto. Com a mesma abertura, o tempo pode ser a metade, por exemplo 1/500 de segundo onde o ISO 200 precisa de 1/250. Um número mais alto costuma vir com um grão mais forte. Os valores da própria Kodak mostram uma exceção: em uma cópia de 4 por 6 polegadas, o Gold 200 tem 44 e o Portra 400 tem 37, e um número menor significa grão menos visível."
+		},
+		{
+			"q": "O que acontece se eu puser o ISO errado na câmera de filme?",
+			"a": "O fotômetro passa a medir para outro filme, então cada foto recebe luz demais ou de menos. Se o número era alto demais, um laboratório talvez possa revelar o rolo inteiro por mais tempo (puxar o filme), então diga a ele qual foi o ajuste. Para rolos de HP5 Plus expostos por engano com ajustes de 50 a 200, a Ilford dá tempos de revelação e prevê negativos utilizáveis, de qualidade inferior à dos normais."
+		},
+		{
+			"q": "Posso mudar o ISO no meio do rolo?",
+			"a": "Você pode girar o seletor, mas o rolo é revelado inteiro, então uma mudança na revelação vale para todas as fotos. Por isso a Ilford aconselha usar um só ajuste da primeira à última. O seletor só informa ao fotômetro que filme foi colocado, e a sensibilidade do filme em si continua a mesma. Uma câmera digital permite mudar o [ISO](handbook:iso) a cada foto."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "21389e57b8b5",
+	"items": [
+		{
+			"q": "Peut-on remplacer une pile PX625 par une LR44 ?",
+			"a": "Les sources ne sont pas d’accord, et la mesure du posemètre peut être fausse : la LR44 donne 1,5 volt, et le posemètre était conçu autour de 1,35. Le magasin d’appareils photo Kamerastore dit que 1,5 volt convient assez bien à la plupart des gens, et cite la LR44 pour l’adaptateur MR-9, qui abaisse la tension. Le mode d’emploi de l’Olympus OM-1 dit qu’il ne faut pas utiliser de substitut. Aucune de ces pages ne donne de mesures."
+		},
+		{
+			"q": "Un vieil appareil argentique fonctionne-t-il sans pile ?",
+			"a": "Certains, oui. Sur l’Olympus OM-1, la pile n’alimente que le posemètre : l’appareil prend donc des photos sans aucune pile, et vous mesurez la lumière autrement. Dans d’autres appareils, la pile peut servir à davantage de choses, et le mode d’emploi le dit. Les deux [appareils argentiques automatiques](handbook:automatic-film-cameras) décrits sur ce site ont besoin de piles."
+		},
+		{
+			"q": "Comment savoir si mon appareil a été conçu pour une pile au mercure ?",
+			"a": "Cherchez le type dans le mode d’emploi ou sur le couvercle du compartiment. PX625, PX13 ou 1,35 volt indique une pile au mercure. La Photographic Historical Society of New England écrit que la plupart des appareils à posemètre de cette époque utilisaient ce type. Elle cite le Canon FTb, l’Olympus OM-1, le Nikon Photomic et le Minolta SRT, et dit que les Pentax Spotmatic, sauf le F, en utilisaient une autre, la PX400."
+		},
+		{
+			"q": "Que faire d’une vieille pile au mercure trouvée dans un appareil photo ?",
+			"a": "Déposez-la dans un point de collecte des piles, et gardez-la d’ici là hors de portée des enfants. Le mercure est toxique. L’agence américaine de l’environnement, l’EPA, écrit que lorsque des piles boutons sont brûlées ou enfouies avec d’autres déchets, leur mercure peut passer dans l’air ou dans les eaux souterraines."
+		}
+	]
+}

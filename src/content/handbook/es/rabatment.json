@@ -1,5 +1,5 @@
 {
-	"_source": "5c3be0262d7a",
+	"_source": "39d6825fdbe1",
 	"title": "Rabatimiento",
 	"summary": "Se encaja un cuadrado en un extremo del encuadre, y su lado interior se convierte en un sitio para el motivo o para un límite de la escena. En un encuadre 3:2, ese lado cae sobre una línea de los tercios.",
 	"figures.squares.steps.0.label": "Cuadrado derecho",
@@ -37,5 +37,7 @@
 	"figures.boardwalk.edit": "se quitó una franja de arriba y otra de abajo. El recorte conserva el 87 % de la foto publicada.",
 	"figures.boardwalk.caption": "La línea es el lado interior del cuadrado del extremo derecho. Un encuadre más bajo tiene un cuadrado más pequeño, así que la línea se desplaza a la derecha, hacia el borde de las tablas. El agua y los juncos llenan casi todo el cuadrado.",
 	"figures.clock.alt": "Un reloj grande y filas de campanas pequeñas en una pared clara, encima de un pasaje oscuro. Hay dos líneas horizontales dibujadas: la de arriba, justo por encima de la junta que hay debajo del reloj; la de abajo, donde termina la pared clara.",
-	"figures.clock.caption": "En una foto vertical, los cuadrados están arriba y abajo. El de arriba termina donde termina la pared clara. El de abajo empieza justo por encima de la junta que hay debajo del reloj."
+	"figures.clock.caption": "En una foto vertical, los cuadrados están arriba y abajo. El de arriba termina donde termina la pared clara. El de abajo empieza justo por encima de la junta que hay debajo del reloj.",
+	"figures.giotto.alt": "Una foto antigua en blanco y negro de una pintura mural. En el centro, un hombre con barba y corona está sentado en un trono alto, bajo un techo sostenido por columnas. A la izquierda hay cuatro hombres de pie con túnicas largas. A la derecha se ven un gran fuego, un fraile con aureola y otro fraile. Hay dos líneas verticales dibujadas: una baja por la columna izquierda del trono y la otra pasa justo al lado de la columna derecha, por la parte de dentro.",
+	"figures.giotto.caption": "«San Francisco ante el sultán», probablemente la pintura a la que se refiere The Art History Project. Las líneas son los lados interiores de los dos cuadrados: una baja por la columna izquierda del trono y la otra queda justo al lado de la columna derecha. Aquí solo se tiene en cuenta la escena, sin su marco pintado; con el marco, las líneas estarían en otro sitio."
 }

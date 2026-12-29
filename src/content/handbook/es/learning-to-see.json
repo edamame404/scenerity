@@ -1,5 +1,5 @@
 {
-	"_source": "bf2469120793",
+	"_source": "0b5158980c4f",
 	"title": "Aprender a ver",
 	"summary": "Darse cuenta de las cosas se puede practicar, con cámara o sin ella. Ejercicios breves para una foto, una calle y una ventana, y qué dicen los estudios sobre mirar y recordar.",
 	"figures.door.steps.0.label": "Primera mirada",
@@ -13,9 +13,17 @@
 	"figures.door.steps.2.note": "La mancha tiene la forma de una ventana con barrotes. La ventana no está en la imagen.",
 	"figures.door.edit": "en el segundo paso, la foto se recortó y queda la parte central de abajo.",
 	"figures.door.caption": "Un portal de Florencia, mirado tres veces. Cada vez la pregunta es distinta.",
+	"figures.ten-things.alt": "Una escena de invierno pintada, vista desde arriba: una amplia extensión de hielo con muchísimas figuras pequeñas. Patinan, forman grupos y llevan cargas, una está tendida en el hielo y un caballo tira de un trineo rojo. A la izquierda hay casas de ladrillo, una iglesia, árboles sin hojas con pájaros y, sobre la nieve, una tabla levantada con un palo.",
+	"figures.ten-things.caption": "Un cuadro pintado hacia 1608, elegido para este artículo como ejemplo con el que probar el ejercicio. Sobre el hielo, la gente patina, juega y se cae. También hay cosas que encontrar en las ventanas, en los árboles y en el cielo.",
 	"figures.updown.items.0.label": "Arriba",
 	"figures.updown.items.0.note": "Dos atrapasueños cuelgan detrás de los barrotes de un balcón.",
 	"figures.updown.items.1.label": "Abajo",
 	"figures.updown.items.1.note": "La sombra de una red de cuerda cae sobre grava fina.",
-	"figures.updown.caption": "Dos fotos hechas con la cámara apartada del nivel de los ojos, una hacia arriba y otra hacia abajo."
+	"figures.updown.caption": "Dos fotos hechas con la cámara apartada del nivel de los ojos, una hacia arriba y otra hacia abajo.",
+	"figures.whole-and-part.items.0.label": "El objeto entero",
+	"figures.whole-and-part.items.0.alt": "Una jarra de barro pintada, con un asa, sobre un fondo gris. Se ve entera, desde el borde hasta el pie. En la jarra hay pintados, sobre todo en negro, centauros que corren, franjas con motivos y reses con cuernos.",
+	"figures.whole-and-part.items.1.label": "Una parte",
+	"figures.whole-and-part.items.1.alt": "Una parte pequeña de la misma jarra llena la imagen: un centauro que corre, mitad hombre y mitad caballo, y debajo las franjas de puntos y líneas.",
+	"figures.whole-and-part.edit": "la segunda imagen está recortada de la primera.",
+	"figures.whole-and-part.caption": "Dos tareas de ese estudio en un museo: fotografiar un objeto entero y acercar el zoom a una de sus partes. Esta jarra no estaba en el estudio y es solo un ejemplo."
 }

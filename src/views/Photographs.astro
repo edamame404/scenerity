@@ -5,8 +5,9 @@ import Tile from '../components/Tile.astro';
 import { fmtRange, pad, orderPhotos, photoMeta, albumMeta, metaTags, GEAR } from '../lib';
 import { langOf, href, t, tr } from '../i18n';
 import { albumWords, photoWords } from '../album-words';
+import { pageWords } from '../lib/search';
 const lang = langOf(Astro.url.pathname);
-const L = t(lang);
+const L = t(lang), S = pageWords(lang).street!;
 const series = (await getCollection('series', (e) => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 const photoTiles = series.flatMap((s) =>
 	orderPhotos(s.id, s.data.photos).map((p, i) => ({ s, p, n: i + 1, tags: metaTags(photoMeta(s.data, p)) })),
@@ -21,7 +22,7 @@ const groups: [string, string, readonly string[]][] = [
 	['Film', L.film, GEAR.film],
 ];
 ---
-<Base title={L.streetTitle} description={L.streetDesc} shadows={['fl']}>
+<Base title={S.title} description={S.desc} shadows={['fl']} image={`/photos/${series[0].id}/${series[0].data.photos[0].file}-tile.webp`}>
 	<div class="wrap">
 		<div class="lab-head"><h1>{L.streetTitle}</h1><p>{L.streetLine}</p></div>
 		<div class="viewswitch" role="group" aria-label={L.view}>
@@ -44,13 +45,14 @@ const groups: [string, string, readonly string[]][] = [
 			{series.map((s, i) => {
 				const w = albumWords(lang, s);
 				return <Tile href={href(lang, `/street-photography/${s.id}/`)} series={s.id} file={s.data.photos[0].file} tags={seriesTags(s)}
-					tag={`#${pad(i + 1)} ${s.data.place ? tr(lang, s.data.place) : L.series}`} tagRight={(w.dateLabel ?? fmtRange(s.data.date, s.data.dateEnd))} title={w.title} text={L.photoCount(s.data.photos.length)} />;
+					tag={`#${pad(i + 1)} ${s.data.place ? tr(lang, s.data.place) : L.series}`} tagRight={(w.dateLabel ?? fmtRange(s.data.date, s.data.dateEnd))} title={w.title} text={L.photoCount(s.data.photos.length)}
+					alt={photoWords(lang, s.id, s.data.photos[0]).alt} eager={i === 0 ? 'first' : i < 3} />;
 			})}
 		</div>
 		<div class="grid" id="photo-grid" data-mode="photos" hidden>
 			{photoTiles.map(({ s, p, n, tags }) => (
 				<Tile href={href(lang, `/street-photography/${s.id}/#${n}`)} series={s.id} file={p.file} tags={tags} plain
-					tag={albumWords(lang, s).title} tagRight={tr(lang, p.place)} title={photoWords(lang, s.id, p).caption} />
+					tag={albumWords(lang, s).title} tagRight={tr(lang, p.place)} title={photoWords(lang, s.id, p).caption} alt={photoWords(lang, s.id, p).alt} />
 			))}
 		</div>
 	</div>

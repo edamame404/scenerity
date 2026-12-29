@@ -1,5 +1,5 @@
 {
-	"_source": "b1baf9e29fed",
+	"_source": "064f9fac041f",
 	"title": "Koła, prostokąty i inne figury",
 	"summary": "Koło widziane pod kątem staje się owalem, a kąty prostokąta przestają być równe. W wielu badaniach okrągłe kształty podobały się ludziom trochę bardziej niż kanciaste, choć nie w każdym przypadku.",
 	"figures.round.items.0.label": "Widok z góry",
@@ -12,5 +12,9 @@
 	"figures.lilies.caption": "Wysokość obrysowanego liścia z przodu to trochę więcej niż połowa jego szerokości. U liścia daleko za nim to około jednej trzeciej, bo aparat widzi go pod mniejszym kątem.",
 	"figures.building.caption": "Takie otwory jak ten górny buduje się zwykle z kątami prostymi. Z dołu i z boku kąty jego obrysu mają około 99, 86, 91 i 84 stopni. Okrągła wieża pod nim to walec o dwóch prostych bokach i zaokrąglonej górze.",
 	"figures.barrier.caption": "Niebieska ścianka tego szlabanu parkingowego ma osiem rogów, jak prostokąt ze ściętymi narożnikami. Widać też bok obudowy, więc odbiera się ją jako bryłę.",
-	"figures.chimneys.caption": "Kule wyglądają na okrągłe, chociaż aparat jest poniżej nich. Kominy zwężają się ku górze jak stożki, ale wzdłuż ich krawędzi stykają się płaskie ściany, więc bliżej im do ostrosłupów."
+	"figures.chimneys.caption": "Kule wyglądają na okrągłe, chociaż aparat jest poniżej nich. Kominy zwężają się ku górze jak stożki, ale wzdłuż ich krawędzi stykają się płaskie ściany, więc bliżej im do ostrosłupów.",
+	"figures.living-rooms.alt": "Cztery wersje jednego salonu, stworzone na komputerze, w dwóch rzędach po dwie. Po lewej okna i obraz na ścianie są prostokątne, a krzesła, stoliki i kanapy mają proste krawędzie i wyraźne kąty. Po prawej okna są u góry zaokrąglone, obraz na ścianie jest okrągły, a meble mają łagodnie wygięte linie.",
+	"figures.living-rooms.caption": "Cztery z 20 obrazów użytych w badaniu z 2022 roku: po lewej wnętrza kanciaste, po prawej zaokrąglone. Dwa górne są w stylu nowoczesnym, dwa dolne w klasycznym. Literami oznaczyli je autorzy badania.",
+	"figures.bouba-kiki.alt": "Dwie szare figury z ciemnym konturem, jedna obok drugiej. Lewa to gwiazda z siedmioma ostrymi końcami różnej długości, prawa to plama z siedmioma zaokrąglonymi ramionami.",
+	"figures.bouba-kiki.caption": "Większość osób połączyła kształt podobny do lewego z „kiki”, a podobny do prawego z „bouba”. W badaniu pokazywano dwie czarne figury o prawie takich samych konturach."
 }

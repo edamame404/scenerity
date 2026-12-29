@@ -16,6 +16,8 @@ Bei vielen Kameras lassen sich Zeiten bis etwa 30 Sekunden einstellen. Für län
 
 **Sterne.** Die Erde dreht sich pro Minute um etwa ein Viertel Grad, daher werden Sterne langsam zu kurzen Linien. In 15 Minuten oder mehr werden sie zu Bögen. Viele Fotografen setzen eine Reihe kürzerer Fotos zusammen, statt ein einziges sehr langes aufzunehmen.
 
+[[star-trails]]
+
 ## Damit Sterne Punkte bleiben
 
 Die **500er-Regel** teilt 500 durch die Brennweite (bezogen auf Kleinbild). Bei einem 24-mm-Objektiv ergibt das etwa 21 Sekunden. Die **NPF-Regel** berücksichtigt auch die Blende und die Größe der Pixel. Für eine bestimmte Vollformatkamera mit 24 Megapixeln und demselben Objektiv bei f/2.8 ergibt sie etwa 12 Sekunden.
@@ -30,7 +32,9 @@ In dem Artikel mit diesem Beispiel steht, dass ein sehr großer Abzug des Fotos 
 
 ## Mit einer Lampe zeichnen
 
-An einem dunklen Ort sammelt der offene Verschluss alles ein, was eine kleine Lampe tut (Lichtmalerei, Light Painting). Zeigt sie zur Kamera, hinterlässt eine bewegte Lampe eine Linie. Zeigt sie auf ein Ding, beleuchtet sie nur die Teile, über die sie streicht. 1949 fotografierte Gjon Mili auf diese Weise Pablo Picasso, der in einem dunklen Raum mit einer kleinen elektrischen Glühlampe in die Luft zeichnete.
+An einem dunklen Ort sammelt der offene Verschluss alles ein, was eine kleine Lampe tut (Lichtmalerei, Light Painting). Zeigt sie zur Kamera, hinterlässt eine bewegte Lampe eine Linie. Zeigt sie auf ein Ding, beleuchtet sie nur die Teile, über die sie streicht. 1949 fotografierte [Gjon Mili](https://artsandculture.google.com/story/when-picasso-put-down-his-brushes-and-painted-with-light-instead/PgXRm8J028B8KQ?hl=en) auf diese Weise Pablo Picasso, der in einem dunklen Raum mit einer kleinen elektrischen Glühlampe in die Luft zeichnete.
+
+[[light-drawing]]
 
 Nikon schlägt für einen ersten Versuch 30 Sekunden, f/8 und ISO 400 vor, Canon 10 bis 30 Sekunden bei etwa f/11 und ISO 100 bis 200. Stellen Sie zuerst auf das beleuchtete Motiv scharf und schalten Sie dann den Autofokus aus, damit das Objektiv so eingestellt bleibt. Eine sehr starke Lampe, die ins Objektiv leuchtet, kann Blendenflecke und Streulicht verursachen.
 

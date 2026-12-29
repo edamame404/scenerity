@@ -20,6 +20,18 @@ Um quadro também pode ter essa proporção: o lado maior tem 1,618 vez o compri
 
 [[rectangle]]
 
+## Uma pintura baseada nessa proporção
+
+Salvador Dalí usou a proporção de propósito em [A Última Ceia](https://www.nga.gov/artworks/46590-sacrament-last-supper), pintada em 1955. A tela tem 267 cm de largura e 166,7 cm de altura, portanto o lado maior tem 1,602 vez o comprimento do menor. Um retângulo áureo exato com essa altura seria mais largo, com menos de 3 cm de diferença.
+
+[[dali]]
+
+A borda mais distante da mesa está a cerca de 63% da altura, perto da linha áurea de baixo. Cristo está sentado no meio. As cabeças das duas figuras ajoelhadas na frente estão a cerca de 30% e 71% da largura, mais para fora que as linhas áureas. Essas posições foram medidas na foto do museu.
+
+Atrás da mesa, Dalí pintou parte de um dodecaedro, um sólido de doze faces. Cada face é um pentágono regular, e a diagonal de um pentágono desses tem 1,618 vez o comprimento do lado. O mesmo sólido aparece em um livro sobre a proporção áurea impresso em 1509: Divina proportione, de Luca Pacioli, com ilustrações feitas a partir de desenhos de Leonardo da Vinci.
+
+[[dodecahedron]]
+
 ## O que isso custa
 
 - O Lightroom tem essa grade entre as sobreposições da ferramenta de corte, e algumas câmeras podem mostrá-la enquanto você fotografa.
@@ -28,7 +40,9 @@ Um quadro também pode ter essa proporção: o lado maior tem 1,618 vez o compri
 
 ## O que os estudos encontraram
 
-**Na história.** Salvador Dalí usou a proporção de propósito, em uma pintura da Última Ceia. A afirmação de que o Partenon foi construído com base nela está, em grande parte, desacreditada. Um [estudo de 1999 com 565 pinturas](https://arxiv.org/abs/physics/9908036) concluiu que o lado maior da tela tinha, em média, 1,34 vez o comprimento do menor. Às vezes se diz que os terços são uma proporção áurea simplificada, mas não foi encontrada nenhuma prova disso.
+**Na história.** A afirmação de que o Partenon foi construído com base na proporção áurea está, em grande parte, desacreditada. Um [estudo de 1999 com 565 pinturas](https://arxiv.org/abs/physics/9908036) concluiu que o lado maior da tela tinha, em média, 1,34 vez o comprimento do menor. Às vezes se diz que os terços são uma proporção áurea simplificada, mas não foi encontrada nenhuma prova disso.
+
+[[parthenon]]
 
 **Em testes com retângulos.** [Por volta de 1876, Gustav Fechner](https://archive.org/details/vorschulederaest12fechuoft/page/190) observou que as pessoas preferiam retângulos próximos desse formato. [Uma revisão de 1995](https://www.yorku.ca/christo/papers/Green.golden.Perception-1995.pdf) concluiu que parece haver, sim, efeitos reais, facilmente perturbados por métodos descuidados. [Em 2010, 79 pessoas](https://doi.org/10.1037/a0017316) tiveram, como grupo, apenas preferências fracas, enquanto cada pessoa em separado tinha preferências fortes e muito diferentes das demais.
 
@@ -36,7 +50,7 @@ Um quadro também pode ter essa proporção: o lado maior tem 1,618 vez o compri
 
 **Em fotos.** Em [uma pesquisa on-line de 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) com nove pares de fotos, feita por autores de uma escola de ensino médio, a proporção áurea não teve vantagem no conjunto. A grade mostrada aqui e a espiral áurea também não tiveram; outra disposição baseada na proporção foi escolhida com mais frequência. [Um estudo sobre selfies](https://doi.org/10.1163/22134913-00002027) de não profissionais encontrou pouco apoio para a proporção áurea ou para os terços.
 
-Dos estudos de 1995, 2010, 2011, 2015 e 2021 e do estudo sobre selfies, só os resumos foram lidos. A história e o resultado de Fechner vêm da Wikipédia.
+Dos estudos de 1995, 2010, 2011, 2015 e 2021 e do estudo sobre selfies, só os resumos foram lidos. Os dados sobre o livro de Pacioli, as outras informações históricas e o resultado de Fechner vêm da Wikipédia.
 
 ## Para experimentar
 

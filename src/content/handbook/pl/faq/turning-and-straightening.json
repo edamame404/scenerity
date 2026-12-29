@@ -1,0 +1,25 @@
+{
+	"_source": "d1bc70a1b727",
+	"items": [
+		{
+			"q": "Ile zdjęcia tracę przy prostowaniu?",
+			"a": "Im większy kąt, tym więcej zostaje odcięte, bo obrócone zdjęcie nie pasuje już do swojej dawnej ramy. Jeśli format się nie zmienia, po obrocie o 5 stopni zostaje około 79% zdjęcia 3:2 i około 85% kwadratowego. Jezioro z tego artykułu obrócono o 1,45 stopnia i zostało około 93%."
+		},
+		{
+			"q": "Czy obracanie zdjęcia pogarsza jakość?",
+			"a": "Zależy to od kąta. Obrót o dokładnie 90 stopni przenosi piksele na nowe miejsca i niczego nie obcina. Obrót o kilka stopni odcina rogi, a program oblicza nowe piksele na podstawie sąsiednich (interpolacja). W instrukcji programu GIMP napisano, że o jakości decyduje wybrana metoda."
+		},
+		{
+			"q": "Dlaczego moje zdjęcie jest obrócone na bok?",
+			"a": "Prawdopodobnie zrobiono je aparatem trzymanym pionowo. Obrót o 90 stopni ustawia obraz prawidłowo i niczego nie obcina. Niektóre programy, na przykład darktable, odczytują kierunek z [danych w pliku](handbook:photo-data) i same obracają zdjęcie."
+		},
+		{
+			"q": "Czy da się wyprostować zdjęcie bez obcinania rogów?",
+			"a": "Niektóre programy potrafią zachować cały obraz i wypełnić puste rogi czernią. Zwykle rogi są odcinane, bo obrócony prostokąt nie pasuje już do swojej dawnej ramy. Gdy fotografujesz coś, co być może zechcesz później obrócić, możesz zostawić wokół motywu więcej miejsca."
+		},
+		{
+			"q": "Co się zmieni, gdy odbiję zdjęcie lustrzanie w poziomie?",
+			"a": "Lewa i prawa strona zamieniają się miejscami i nic nie zostaje obcięte: litery czyta się wspak, zegary chodzą w drugą stronę, a ulica skręca w przeciwnym kierunku. W jednym badaniu 75 osób oceniało zdjęcia pojedynczo i nie miało dla nich znaczenia, czy obraz jest odbity. Gdy 68 osób widziało obie wersje obok siebie, trochę częściej wybierały wersję zgodną z kierunkiem, w którym czytają. U osób czytających od prawej do lewej było to mniej pewne."
+		}
+	]
+}

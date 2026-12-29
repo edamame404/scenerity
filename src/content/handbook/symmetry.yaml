@@ -53,9 +53,18 @@ figures:
     caption:
       en: The two ends of the sill, and the shutter hooks on both sides, lie at equal distances from the dashed line. The cat has no pair, and most of its body is to the left of the line.
       uk: Обидва кінці підвіконня і гачки віконниць з обох боків лежать на однаковій відстані від штрихової лінії. Кіт пари не має, і більша частина його тіла лежить ліворуч від лінії.
+  ikebana:
+    kind: photo
+    image: work:harunobu-ikebana
+    alt: { en: "An old Japanese print. A white vase stands on a low red table, and a dashed upright line runs through its middle. Above the vase a tall bent branch with leaves stands on the right, a low winding branch reaches far to the left, and bamboo, flowers and long leaves fill the space between.", uk: "Давня японська гравюра. Біла ваза стоїть на низькому червоному столику, через її середину йде вертикальна штрихова лінія. Над вазою праворуч стоїть висока вигнута гілка з листям, ліворуч далеко тягнеться низька звивиста гілка, а між ними бамбук, квіти й довге листя." }
+    draw: [{ line: [0.491, 0, 0.491, 1], dash: true }]
+    caption:
+      en: "An arrangement of this kind in an old Japanese print, shown as an example. The study used photos. The dashed line runs through the middle of the vase: a tall bent branch stands to the right of it, and a low one reaches out to the left."
+      uk: "Така композиція на давній японській гравюрі, показана тут як приклад. У дослідженні були фото. Штрихова лінія йде через середину вази: висока вигнута гілка стоїть праворуч від неї, а низька тягнеться ліворуч."
 sources:
   - { name: "Roccato, Contemori, Campana and Bertamini 2024, Symmetry: liking for symmetry in shapes, landscapes, flowers and faces, 100 people", url: "https://www.mdpi.com/2073-8994/16/11/1478" }
   - { name: "Bertamini and others 2019, PeerJ: symmetry in shapes, faces, flowers and landscapes, 42 people", url: "https://doi.org/10.7717/peerj.7078" }
   - { name: "Symmetry in ikebana, preprint 2026: 1,001 people in four countries (summary read)", url: "https://doi.org/10.21203/rs.3.rs-11400599/v2" }
   - { name: "Bertamini and Makin 2014, Symmetry: review of brain activity in response to symmetry", url: "https://www.mdpi.com/2073-8994/6/4/975/htm" }
   - { name: "Bies and others 2016, Frontiers in Human Neuroscience: liking for exact fractals, second experiment with 18 people", url: "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2016.00210/full" }
+  - { name: "The Metropolitan Museum of Art: Suzuki Harunobu, flower arrangement in the Ike-no-bo style, print, probably 1765", url: "https://www.metmuseum.org/art/collection/search/54542" }

@@ -1,0 +1,21 @@
+{
+	"_source": "80063a247ff3",
+	"items": [
+		{
+			"q": "Wird die Bildqualität schlechter, wenn ich ein Foto zuschneide?",
+			"a": "Das kann passieren, denn alles außerhalb des Rahmens wird weggeworfen, und es bleiben weniger Pixel übrig. Ein Rahmen mit halb so langen Seiten behält ein Viertel davon. Auf einem Handybildschirm fällt der Verlust vielleicht nicht auf, einem großen Abzug fehlen feine Einzelheiten früher. Unschärfe, Rauschen und Filmkorn werden zusammen mit dem Motiv größer."
+		},
+		{
+			"q": "Kann ich einen Zuschnitt später rückgängig machen?",
+			"a": "Ja, wenn das Programm das Original unberührt lässt und den Zuschnitt daneben als Anweisung speichert. Dann lässt sich der Rahmen wieder ändern. Speichern Sie das zugeschnittene Foto über die einzige Kopie der Datei, ist der Rest des Bildes weg. Der Artikel über [das Arbeiten an einer Kopie](handbook:editing-order) zeigt, wie das Original erhalten bleibt."
+		},
+		{
+			"q": "Wie stark kann ich ein Foto zuschneiden, wenn ich es noch drucken will?",
+			"a": "Das hängt davon ab, wie viele Pixel übrig bleiben und wie groß der Druck werden soll. Der Zuschnitt der Katze in diesem Artikel ist 669 Pixel breit. Bei 300 Punkten pro Zoll reicht das für einen Druck von weniger als 6 cm Breite. Wie Sie das für Ihr eigenes Foto ausrechnen, steht unter [Speichern für Bildschirm oder Druck](handbook:export)."
+		},
+		{
+			"q": "Ist Zuschneiden dasselbe wie näher herangehen?",
+			"a": "Nein, der Hintergrund wird in beiden Fällen unterschiedlich groß. Nach einem Zuschnitt bleiben die Größenverhältnisse der Dinge untereinander erhalten. Gehen Sie näher heran, wachsen nahe Dinge schneller als ferne, und der Hintergrund wirkt neben dem Motiv kleiner."
+		}
+	]
+}

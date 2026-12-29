@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Is sunlight hard or soft?",
+			"a": "Direct sun in a clear sky is hard. It is very large but so far away that it looks only half a degree wide, and a small-looking light gives shadows sharp edges. When clouds cover it, the whole sky becomes the light, and the shadows fade or disappear."
+		},
+		{
+			"q": "Does soft light mean weak light?",
+			"a": "No, the two words describe different things. Hard and soft tell about the edge of a shadow, and weak or strong tells how much light there is. A small torch can be weak and hard, and a bright cloudy sky is strong and soft."
+		},
+		{
+			"q": "Does a lamp give softer light when I move it closer?",
+			"a": "Yes, because from the subject's place it then looks larger. By our calculation a bulb 6 centimetres wide gives a shadow border of about 1.5 centimetres from 2 metres away and about 3 centimetres from 1 metre, with the thing half a metre in front of a wall. The light also gets stronger: from 2 metres a small lamp gives a quarter of what it gives from 1 metre."
+		},
+		{
+			"q": "How can I soften light at home without special equipment?",
+			"a": "Hang a thin white curtain in front of a sunny window, or step back to where only light from the sky comes in. A lampshade or a white wall that sends light back works in the same way. Keep cloth well away from a hot bulb. Cloth takes some of the light away, so the photo needs a longer time, a wider aperture or a higher ISO."
+		},
+		{
+			"q": "What is open shade?",
+			"a": "Open shade is a place where the sun is hidden and a large part of the sky still lights it, for example beside a house. The light there is soft, about an eighth as strong as full sun, and it still has a direction. If sun reaches the place again, the light turns hard."
+		}
+	]
+}

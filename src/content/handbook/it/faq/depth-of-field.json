@@ -1,0 +1,25 @@
+{
+	"_source": "c0b62b80ce5f",
+	"items": [
+		{
+			"q": "Perché nel mio ritratto gli occhi sono nitidi e le orecchie sfocate?",
+			"a": "La parte che sembra nitida può essere più sottile di una testa. Con un obiettivo da 50 mm su una fotocamera a pieno formato, a 2 metri, sembrano nitidi circa 0,2 metri a f/2 e circa 0,8 metri a f/8. Se ti avvicini o usi un obiettivo più lungo, si assottiglia ancora. Un’apertura del diaframma più piccola la rende più profonda e lascia entrare meno luce, quindi la foto ha bisogno di un tempo più lungo o di un ISO più alto."
+		},
+		{
+			"q": "Come si ottiene lo sfondo sfocato con una fotocamera?",
+			"a": "Usa un’apertura del diaframma più grande, avvicinati al soggetto o prendi un obiettivo più lungo, perché ognuna di queste cose assottiglia la parte che sembra nitida. Poi metti a fuoco il soggetto, perché la parte nitida si sposta con la messa a fuoco. Se con l’obiettivo più lungo arretri finché il soggetto è grande come prima, la parte nitida è quasi la stessa, e lo sfondo lontano sembra comunque più sfocato. Una parte nitida sottile lascia poco margine a un errore di messa a fuoco o a un piccolo movimento."
+		},
+		{
+			"q": "Dove metto a fuoco per avere un paesaggio nitido da vicino a lontano?",
+			"a": "Metti a fuoco alla distanza iperfocale: allora tutto sembra nitido da metà di quella distanza fino all’orizzonte. Per un obiettivo da 50 mm a f/8 su una fotocamera a pieno formato è di circa 10 metri, quindi la parte nitida comincia a circa 5. Alcuni obiettivi e alcuni schermi hanno una scala per questo. Un’apertura del diaframma molto piccola dà più profondità e rende anche meno nitidi i dettagli fini in tutta la foto."
+		},
+		{
+			"q": "Perché la foto sembra nitida sul telefono e sfocata se la ingrandisco?",
+			"a": "Uno schermo piccolo nasconde una sfocatura che un ritaglio o una stampa grande mostrano. Il limite abituale per ciò che si considera nitido è pensato per un’immagine intera vista da una distanza normale. Quando ne ingrandisci una parte, quel limite non vale più."
+		},
+		{
+			"q": "Che cos’è il bokeh?",
+			"a": "Bokeh è il nome dell’aspetto che hanno le parti sfocate di una foto. Una piccola luce fuori fuoco prende la forma del foro nell’obiettivo, quindi può essere un disco rotondo o mostrare gli angoli delle lamelle che formano quel foro."
+		}
+	]
+}

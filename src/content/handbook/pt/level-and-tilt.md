@@ -8,9 +8,11 @@ Segure uma câmera e gire-a como um volante. Esse giro é a inclinação da foto
 
 **Um giro pequeno** desloca as pontas de uma linha comprida. Com uma inclinação de 1 grau, uma ponta de uma linha que atravessa o quadro inteiro fica mais alta que a outra em cerca de 1,7% da largura do quadro. Em uma foto com 6000 pixels de largura, isso dá cerca de 100 pixels.
 
+[[two]]
+
 **Um giro grande** muda a imagem inteira. O que está em pé se inclina, e o chão parece escorregar. No cinema, isso também se chama plano holandês e é usado para que uma cena cause desconforto.
 
-[[two]]
+[[street]]
 
 ## O que isso custa
 
@@ -38,7 +40,7 @@ O giro também move todas as linhas juntas. Se a margem está na horizontal e um
 
 ## O que os estudos encontraram
 
-As pessoas avaliam linhas horizontais ou verticais com mais precisão do que linhas inclinadas. Em testes, os erros foram de duas a quatro vezes maiores a 45 graus (o efeito oblíquo). Essa é uma das razões pelas quais é mais fácil notar um mar levemente inclinado do que uma inclinação levemente diferente em um telhado.
+As pessoas avaliam linhas horizontais ou verticais com mais precisão do que linhas inclinadas. Em testes, os erros a 45 graus foram de duas a quatro vezes os das linhas horizontais e verticais (o efeito oblíquo). Essa é uma das razões pelas quais é mais fácil notar um mar levemente inclinado do que uma inclinação levemente diferente em um telhado.
 
 [Em um estudo](https://doi.org/10.1068/p2352), as pessoas preferiram pinturas de Mondrian com as linhas na horizontal e na vertical às mesmas pinturas giradas de modo que as linhas ficassem inclinadas.
 

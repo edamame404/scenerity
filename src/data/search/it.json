@@ -9,6 +9,18 @@
 		"desc": "Manuale di fotografia in 150 articoli brevi, anche per principianti: composizione, luce, fotocamera, colore e fotoritocco, con foto di esempio.",
 		"h1": "Manuale di fotografia"
 	},
+	"about": {
+		"title": "Chi sono: Kristina Shkriabina",
+		"desc": "Sono Kristina Shkriabina. A Odesa ho lavorato come corrispondente televisiva e ho scoperto la fotografia. Fotografo in pellicola e in digitale."
+	},
+	"street": {
+		"title": "Fotografia di strada in pellicola e digitale",
+		"desc": "Fotografia di strada da Barcellona, Roma, Vienna, Leopoli, Ginevra e altri luoghi. Album e singole foto per paese, fotocamera, obiettivo e pellicola."
+	},
+	"collages": {
+		"title": "Collage di carta fatti a mano",
+		"desc": "Sei collage di carta di Kristina Shkriabina, ritagliati e incollati a mano: vecchie foto in bianco e nero, ballerini, nuvole, strass e un sole di carta."
+	},
 	"articles": {
 		"subject-and-attention": {
 			"title": "Soggetto fotografico: che cosa attira lo sguardo",
@@ -2173,8 +2185,8 @@
 			]
 		},
 		"books-about-photography": {
-			"title": "Libri di fotografia: una scelta per argomento",
-			"desc": "Libri di fotografia in sette argomenti, dai primi passi al diritto. Che cosa tratta ognuno e quali si leggono in ucraino o gratis. Non è una classifica.",
+			"title": "Libri di fotografia: cerca tra 2700 titoli",
+			"desc": "Cerca tra più di 2700 libri di fotografia per argomento, lingua, paese e anno. Di che cosa parla ognuno e quali si leggono gratis o in ucraino.",
 			"find": [
 				"manuale di fotografia",
 				"libri per imparare a fotografare",

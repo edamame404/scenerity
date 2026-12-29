@@ -20,6 +20,8 @@ In this order:
 - Fold out the small crank on the knob and turn it slowly clockwise until you feel light resistance. This takes up loose film.
 - Wind, press the button, and wind again until the counter shows 1. The film that lay in the light has now moved past.
 
+[[loaded]]
+
 Then set the [film speed](handbook:film-speed) on the camera.
 
 ## How to see that the film moves

@@ -27,7 +27,7 @@
 	"deg": "{a}°, queda el {k} % de la foto",
 	"reset": "Como se publicó",
 	"drawn": "Líneas dibujadas para este artículo.",
-	"edited": "Edición hecha para este artículo; la foto original no ha cambiado:",
+	"edited": "Edición hecha para este artículo; el original no ha cambiado:",
 	"from": "Álbum",
 	"ev": "compensación de exposición {v} EV",
 	"raw": "Revelada a partir del archivo RAW para este artículo",
@@ -95,5 +95,10 @@
 	"near": "No se ha encontrado nada sobre «{q}». Artículos con una palabra parecida: {n}",
 	"part": "Solo se ha buscado en los títulos y resúmenes, porque el resto no se ha cargado.",
 	"clear": "Borrar",
-	"more": "Mostrar los {n}"
+	"more": "Mostrar los {n}",
+	"faq": "Preguntas y respuestas",
+	"author": "Sobre la autora",
+	"bio": "Soy Kristina. En Odesa trabajé varios años como corresponsal de la televisión pública Suspilne y allí empecé a interesarme por la fotografía. Hago fotos con película y en digital, y estudio fotografía por mi cuenta. Los ejemplos del manual son fotos mías, salvo que el pie de foto nombre a otra persona.",
+	"aboutMore": "Más sobre mí",
+	"updated": "Actualizado el {d}"
 }

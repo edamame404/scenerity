@@ -16,7 +16,7 @@ I diritti di una persona che compare nella foto sono in [fotografare sconosciuti
 
 ## Chi ha i diritti
 
-Di solito chi ha scattato. La regola può essere diversa per una foto fatta su ordinazione o sul lavoro. Un opuscolo dell’ufficio ucraino per la proprietà intellettuale, basato sulla legge dell’agosto 2025, dice che i diritti economici su una foto ordinata vanno al cliente, se le due parti non concordano altro. Per una foto fatta come parte di un impiego vanno al datore di lavoro. L’autore resta chi ha fotografato, e il solo posare non rende coautori. L’opuscolo dice di non essere una spiegazione ufficiale.
+Di solito chi ha scattato. La regola può essere diversa per una foto fatta su ordinazione o sul lavoro. Un opuscolo dell’ufficio ucraino per la proprietà intellettuale, basato sulla legge dell’agosto 2025, dice che i diritti economici su una foto commissionata vanno al cliente, se le due parti non concordano altro. Per una foto fatta come parte di un impiego vanno al datore di lavoro. L’autore resta chi ha fotografato, e il solo posare non rende coautori. L’opuscolo dice di non essere una spiegazione ufficiale.
 
 ## Quanto durano i diritti
 

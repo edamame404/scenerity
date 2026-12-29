@@ -1,0 +1,25 @@
+{
+	"_source": "8a4fc429b123",
+	"items": [
+		{
+			"q": "iCloud è un backup delle mie foto?",
+			"a": "Solo in parte, perché Foto di iCloud tiene una copia online e ripete anche le tue eliminazioni. Una foto tolta su un dispositivo sparisce da tutti e da iCloud. La stessa [Apple](https://support.apple.com/en-us/108782) consiglia di tenere copie di backup della propria libreria. Una copia su un disco separato non viene toccata quando elimini una foto sul telefono."
+		},
+		{
+			"q": "Come recupero una foto cancellata per sbaglio?",
+			"a": "Con Foto di iCloud apri nell’app Foto la cartella «Eliminati di recente», dove una foto resta per 30 giorni. Dopo Apple la elimina per sempre. Se hai una seconda copia su un disco o in un altro posto, ricopiala da lì. Altri servizi hanno regole proprie, che qui non sono state controllate."
+		},
+		{
+			"q": "Basta un solo hard disk esterno per le mie foto?",
+			"a": "La regola 3-2-1 chiede più di un disco: tre copie, su due tipi di supporto, e una di queste fuori casa. Il motivo è che in posti diversi vanno storte cose diverse. Un disco può rompersi, e una copia online dipende dall’azienda e dalla tua password. Aprire ogni tanto qualche foto da ogni copia mostra che funziona ancora."
+		},
+		{
+			"q": "Che nome do alle cartelle di foto per ritrovarle?",
+			"a": "Metti prima l’anno e poi l’evento in parole, per esempio «2025 Roma gabbiani». Ordinate per nome, queste cartelle stanno in ordine di anno. Anche i nomi delle persone vanno scritti, perché il file conserva la data e non dice chi c’è nella foto. In uno studio del 2010, 18 genitori non hanno trovato la foto in 28 ricerche su 71."
+		},
+		{
+			"q": "Perché i miei vecchi negativi sanno di aceto?",
+			"a": "L’odore vuol dire che il supporto della pellicola, la plastica trasparente che porta l’immagine, si sta decomponendo. Il calore e l’umidità fanno invecchiare più in fretta la pellicola. Tieni questi negativi separati dagli altri, in un luogo fresco e asciutto. Le pellicole dal 1890 al 1950 circa possono essere di un altro tipo, al nitrato, che brucia molto facilmente: per queste chiedi a un archivio o a chi si occupa di restauro."
+		}
+	]
+}

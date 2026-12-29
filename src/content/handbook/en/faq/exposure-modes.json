@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "What do Av and Tv mean on a camera?",
+			"a": "[Av stands for aperture value and Tv for time value](https://en.wikipedia.org/wiki/Mode_dial). In Av you choose the opening of the lens and the camera chooses the time. In Tv you choose the time and the camera chooses the opening. Other makers write A and S for the same two modes."
+		},
+		{
+			"q": "Do I have to use manual mode?",
+			"a": "No. The mode leaves no mark on the photo: the same opening, time and ISO give the same exposure in any mode. Manual helps when you want the settings to stay as they are while the light or the scene changes. The price is that you watch the light yourself."
+		},
+		{
+			"q": "What is the difference between P and Auto?",
+			"a": "In both, the camera chooses the opening of the lens and the time. In P you can usually set the ISO yourself, and on many cameras you can turn a dial to get another pair with the same brightness. In Auto the camera decides nearly everything."
+		},
+		{
+			"q": "Why are my photos too dark in shutter priority?",
+			"a": "The time you set may be so short that the lens can't open wide enough for it. Some cameras warn you, and the Fujifilm X-T3 shows the opening in red. You can choose a longer time, raise the ISO or add light."
+		}
+	]
+}

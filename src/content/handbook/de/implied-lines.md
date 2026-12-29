@@ -30,6 +30,8 @@ Ein Gesicht, ein zeigender Arm oder ein Werkzeug in der Hand gibt eine Richtung 
 
 **Wo die Linie endet.** Ist das, was ein Mensch anschaut, mit auf dem Foto, sind die beiden verbunden. Liegt es außerhalb, lässt das Foto eine Frage offen.
 
+[[cards]]
+
 **Wie viel Platz davor liegt.** Dazu gibt es einen eigenen Artikel, [Raum vor dem Motiv](handbook:room-ahead).
 
 **Wo Sie stehen.** Ein Schritt zur Seite kann eine Reihe auseinanderziehen oder so eng zusammenschieben, dass sich die Dinge verdecken.

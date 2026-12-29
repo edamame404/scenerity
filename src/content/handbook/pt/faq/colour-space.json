@@ -1,0 +1,25 @@
+{
+	"_source": "b4f6e0347598",
+	"items": [
+		{
+			"q": "Escolho sRGB ou Adobe RGB na câmera?",
+			"a": "Depende de para onde as fotos vão. O sRGB é o espaço habitual na web e é amplamente aceito, e a Canon o sugere para o uso normal. A Canon e a Nikon indicam o Adobe RGB para impressão comercial. Ele contém mais cores, sobretudo verdes, e precisa de uma tela, uma impressora e programas que o entendam."
+		},
+		{
+			"q": "Por que minhas fotos ficam com cores apagadas na internet?",
+			"a": "Uma causa possível é uma foto salva em Adobe RGB sem uma anotação que diga isso. O navegador lê uma foto sem essa anotação (o perfil de cor) como sRGB, e então as cores parecem mais fracas. Você pode conferir o espaço de cor no menu da câmera ou escolher sRGB quando [exportar](handbook:export) a foto."
+		},
+		{
+			"q": "Por que o céu da minha foto tem faixas?",
+			"a": "Há poucos degraus de cor para uma mudança tão gradual, e o céu se divide em faixas. Um JPEG comum tem 256 degraus para cada cor. Edições fortes afastam os degraus, por isso podem surgir faixas em um arquivo que antes parecia liso. O grão e o ruído escondem os limites entre elas."
+		},
+		{
+			"q": "O ajuste de espaço de cor importa se eu fotografo em RAW?",
+			"a": "Para o arquivo RAW em si, ele ainda está em aberto: você escolhe o espaço quando [exporta](handbook:export) a foto. Para um JPEG, o ajuste vale na hora. Se depois você passar um JPEG pronto para um espaço mais amplo, as cores perdidas não voltam."
+		},
+		{
+			"q": "Converter um JPEG para 16 bits deixa a foto mais lisa?",
+			"a": "Não, os degraus que já se perderam não voltam quando um JPEG pronto passa para 16 bits. O arquivo só fica maior. Os arquivos RAW têm muitas vezes 12 ou 14 bits desde o início, o que são 4.096 ou 16.384 degraus para cada cor."
+		}
+	]
+}

@@ -1,5 +1,5 @@
 {
-	"_source": "bf2469120793",
+	"_source": "0b5158980c4f",
 	"title": "Apprendre à voir",
 	"summary": "Remarquer les choses s’exerce, avec un appareil ou sans. De petits exercices pour une photo, une rue et une fenêtre, et ce que disent des études sur le regard et la mémoire.",
 	"figures.door.steps.0.label": "Premier regard",
@@ -13,9 +13,17 @@
 	"figures.door.steps.2.note": "La tache a la forme d’une fenêtre à barreaux. La fenêtre elle-même n’est pas dans l’image.",
 	"figures.door.edit": "dans la deuxième étape, la photo est recadrée sur le milieu de sa partie basse.",
 	"figures.door.caption": "Une porte à Florence, regardée trois fois. Chaque fois, la question est différente.",
+	"figures.ten-things.alt": "Une scène d’hiver peinte, vue d’en haut : une vaste étendue de glace avec de très nombreux petits personnages. Ils patinent, forment des groupes et portent des charges, l’un d’eux est étendu sur la glace, et un cheval tire un traîneau rouge. À gauche, il y a des maisons de brique, une église, des arbres nus avec des oiseaux et, sur la neige, une planche soulevée par un bâton.",
+	"figures.ten-things.caption": "Un tableau peint vers 1608, choisi pour cet article comme exemple sur lequel essayer l’exercice. Sur la glace, les gens patinent, jouent et tombent. Il y a aussi des choses à trouver aux fenêtres, dans les arbres et dans le ciel.",
 	"figures.updown.items.0.label": "En haut",
 	"figures.updown.items.0.note": "Deux attrape-rêves sont suspendus derrière les barreaux d’un balcon.",
 	"figures.updown.items.1.label": "En bas",
 	"figures.updown.items.1.note": "L’ombre d’un filet de corde s’étend sur du gravier fin.",
-	"figures.updown.caption": "Deux photos prises avec l’appareil dirigé ailleurs qu’à hauteur des yeux, l’une vers le haut et l’autre vers le bas."
+	"figures.updown.caption": "Deux photos prises avec l’appareil dirigé ailleurs qu’à hauteur des yeux, l’une vers le haut et l’autre vers le bas.",
+	"figures.whole-and-part.items.0.label": "L’objet entier",
+	"figures.whole-and-part.items.0.alt": "Une cruche en terre cuite peinte, avec une anse, devant un fond gris. On la voit en entier, du bord jusqu’au pied. La cruche est peinte, surtout en noir, de centaures qui courent, de bandes de motifs et de bovins à cornes.",
+	"figures.whole-and-part.items.1.label": "Une partie",
+	"figures.whole-and-part.items.1.alt": "Une petite partie de la même cruche remplit l’image : un centaure qui court, mi-homme, mi-cheval, et au-dessous les bandes de points et de lignes.",
+	"figures.whole-and-part.edit": "la deuxième image est découpée dans la première.",
+	"figures.whole-and-part.caption": "Deux tâches de cette étude dans un musée : photographier un objet en entier et zoomer sur une de ses parties. Cette cruche ne faisait pas partie de l’étude et n’est qu’un exemple."
 }

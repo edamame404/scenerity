@@ -34,6 +34,8 @@ O krawędziach, które zbliżają się do siebie wraz z odległością, mówi ar
 
 **Czyste powietrze albo zamglenie.** Zamglenie rozdziela plany jasnością. W czystym powietrzu dalekie wzgórze zachowuje więcej szczegółów i koloru.
 
+[[painted-distance]]
+
 **Tylko jeden plan.** Ściana widziana na wprost albo same dalekie wzgórza dają niewiele oznak głębi. Zdjęcie wydaje się bardziej płaskie.
 
 ## Jakim kosztem
@@ -44,7 +46,9 @@ O krawędziach, które zbliżają się do siebie wraz z odległością, mówi ar
 
 ## Mapa odległości
 
-Mapa głębi to obraz, na którym każdy punkt oznacza odległość, na przykład jasny coś bliskiego, a ciemny coś dalekiego. Programy potrafią oszacować ją na podstawie jednego zdjęcia. Takie oszacowanie może być błędne. Na tej stronie nie pokazano żadnej mapy głębi.
+Mapa głębi to obraz, na którym każdy punkt oznacza odległość, na przykład jasny coś bliskiego, a ciemny coś dalekiego. Programy potrafią oszacować ją na podstawie jednego zdjęcia. Takie oszacowanie może być błędne.
+
+[[depth-map]]
 
 ## Co wykazały badania
 

@@ -49,6 +49,8 @@ Um corte ou uma impressão grande mostra a falta de nitidez que uma tela pequena
 
 Em [outro estudo](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/), um desfoque forte fez um prédio marcado em uma imagem de uma cidade parecer mais próximo. Dez pessoas participaram, e as respostas de sete foram contadas. Quando o desfoque mudava apenas da esquerda para a direita, o efeito foi bem menor.
 
+[[dublin]]
+
 ## Para experimentar
 
 - Ponha três objetos a 1, 2 e 3 metros e foque no do meio. Faça uma foto no menor número f da lente e outra em f/16. Compare o primeiro objeto e o terceiro.

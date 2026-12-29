@@ -1,0 +1,25 @@
+{
+	"_source": "6898a83e0e4f",
+	"items": [
+		{
+			"q": "Ile stron może mieć broszura spięta zszywkami?",
+			"a": "[Drukarnia szkoły artystycznej w Chicago](https://sites.saic.edu/servicebureau/home/services/saddle-stitch-books/) zaleca dla broszury spiętej zszywkami od 8 do 60 stron razem z okładką. Na najcieńszym papierze dochodzi do 100, a zgięcie jest wtedy bardzo zaokrąglone. Liczba musi się dzielić przez cztery, bo jedna złożona kartka daje cztery strony. Przy grubszych książkach drukarnie używają kleju wzdłuż grzbietu."
+		},
+		{
+			"q": "Ile zdjęć potrzeba do fotoksiążki?",
+			"a": "Ustalonej liczby nie znaleziono, a najmniejszą liczbę stron wyznacza drukarnia. W Blurb fotoksiążki zaczynają się od 20 stron, a w Lulu książki w miękkiej oprawie od 32. Jedno zdjęcie może wypełnić stronę albo dwie strony naprzeciw siebie, a obok może też zostać pusta strona. Im więcej stron, tym wyższa cena."
+		},
+		{
+			"q": "Skąd biała linia na krawędzi wydrukowanej strony?",
+			"a": "Zdjęcie prawdopodobnie kończyło się dokładnie tam, gdzie przycinano stronę, a cięcie wypadło trochę dalej na zewnątrz. Dlatego drukarnie proszą o obraz, który wychodzi poza krawędź (spad). Ingram, Blurb, Lulu i Amazon KDP wymagają jednej ósmej cala, czyli około 3 mm. Ten pasek przepada, więc nie może na nim być niczego, czego potrzebujesz."
+		},
+		{
+			"q": "Czy jedno zdjęcie może zająć dwie strony książki?",
+			"a": "Zdjęcie może przechodzić przez dwie strony, a jego środek może zniknąć w zgięciu. RedTree, producent albumów, liczy, że w książce, która nie rozkłada się na płasko, na każdej stronie ginie około 19 mm. W broszurze spiętej zszywkami dwie strony w samym środku to jedna płaska kartka, więc zdjęcie łączy się tam bez przesunięcia. Twarz blisko zgięcia warto sprawdzić na egzemplarzu próbnym."
+		},
+		{
+			"q": "Czego potrzeba do zrobienia zina w domu?",
+			"a": "Na mały zin wystarczą zdjęcia, papier, drukarka i zszywki w zgięciu. Złóż razem puste kartki, ponumeruj strony i znowu je rozłóż. Zobaczysz wtedy, które strony są na tej samej kartce i gdzie trafi każde zdjęcie. Do tej próby wystarczy papier biurowy."
+		}
+	]
+}

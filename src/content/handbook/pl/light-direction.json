@@ -1,5 +1,5 @@
 {
-	"_source": "da2f71068c61",
+	"_source": "67d30d36e747",
 	"title": "Skąd pada światło",
 	"summary": "Światło z przodu pokazuje kolor, światło z boku fakturę, a światło z tyłu daje sylwetki i świecące krawędzie. Ściany, woda i śnieg odbijają światło z innych stron. Cienie mówią, z którym światłem masz do czynienia.",
 	"figures.sides.steps.0.label": "Z przodu",
@@ -16,6 +16,8 @@
 	"figures.sides.steps.3.note": "Liść jest cienki, więc światło przez niego przechodzi i liść świeci na tle ciemniejszej ściany.",
 	"figures.sides.caption": "Cztery zdjęcia różnych motywów, więc różni je nie tylko światło. Na każdym zobacz, gdzie padają cienie.",
 	"figures.dome.caption": "Zagłębione kwadraty kopuły. W zaznaczonym górne stopnie są ciemne, a dolne jasne, co pasuje do światła z góry. Okrągły otwór na szczycie kopuły jest poza kadrem.",
+	"figures.candle.alt": "Stara czarno-biała rycina: ciemny pokój nocą i ludzie wokół stołu. Mężczyzna z długimi siwymi włosami stoi za wysokim stojakiem, na którym jest szklana kula z białym ptakiem w środku. Jedna dziewczynka patrzy w górę na ptaka, druga zasłania oczy. Światło pada od strony stołu, gdzie jaśnieje zaokrąglone szklane naczynie. Twarze, dłonie i przód ubrań są jasne, a plecy dwóch najbliższych osób prawie czarne.",
+	"figures.candle.caption": "Rycina z 1769 roku według obrazu Wrighta. Najjaśniejsze miejsce jest na wysokości stołu, a muzeum podaje, że stoi tam świeca, ukryta za szklanym naczyniem. Okrągła płyta pod szklaną kulą jest oświetlona od spodu, a plecy dwóch najbliższych osób pozostają ciemne.",
 	"figures.behind.items.0.label": "Rzeczy nieprzezroczyste",
 	"figures.behind.items.0.note": "Ludzie i skała nie przepuszczają światła i zmieniają się w ciemne kształty.",
 	"figures.behind.items.1.label": "Krople wody",

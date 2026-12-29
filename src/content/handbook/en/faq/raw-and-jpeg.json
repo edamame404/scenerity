@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Do I need RAW if I don't edit my photos?",
+			"a": "Without edits it is hard to see the extra steps between dark and light in a RAW file. The file has to be developed by a program before you can use it as a picture, so its colours can differ from those of the camera's JPEG, and it takes more space. A JPEG is finished and opens almost everywhere. Many cameras can save both from one shot, which leaves the choice open and fills the card faster."
+		},
+		{
+			"q": "Can RAW save a photo that is out of focus or blurred?",
+			"a": "No, focus and movement blur are fixed in a RAW file just as in a JPEG. RAW leaves other things open, such as white balance, the picture style and sharpness. It also gives more room to brighten dark parts. Where the sensor was completely full of light, the detail is missing in RAW too."
+		},
+		{
+			"q": "Why does my RAW photo look different on the computer?",
+			"a": "Each program develops a RAW file in its own way, so the picture can differ from the camera screen and from one program to another. In the example on this page the wall is reddish brown in the camera's JPEG and yellowish brown in the RAW file, which a program developed with no changes made by hand. The colours and contrast that the camera chose are part of the JPEG. In the RAW file you can still choose them yourself."
+		},
+		{
+			"q": "Does a JPEG lose quality each time I save it?",
+			"a": "Yes, it loses a little more each time it is changed and saved again. In a study with more than 150 people, most of the 50 pictures showed only 4 to 7 drops in quality that people noticed, across 100 quality settings. Losses showed more in smooth sky than in busy texture. Those pictures were not edited after saving."
+		},
+		{
+			"q": "Why won't my iPhone photos open on another device?",
+			"a": "They are probably HEIF files, which fewer programs and devices open than JPEG. HEIF is a newer and tighter packing for a finished picture, and iPhones from the iPhone 7 on can save it. To save JPEG, open Settings, then Camera, then Formats, and choose Most Compatible. The files then take more space."
+		}
+	]
+}

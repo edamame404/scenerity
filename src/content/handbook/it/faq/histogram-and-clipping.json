@@ -1,0 +1,21 @@
+{
+	"_source": "c389567a0e4e",
+	"items": [
+		{
+			"q": "Che forma deve avere un istogramma?",
+			"a": "Nessuna forma è un traguardo, perché il grafico mostra solo quanta parte della foto ha ciascun tono. La neve lo spinge a destra e una strada di notte a sinistra, mentre la nebbia forma una sola collina stretta nel mezzo. In uno studio con 24 persone gli autori hanno scritto che l’istogramma da solo non dà informazioni sufficienti sull’esposizione di una foto."
+		},
+		{
+			"q": "Perché alcune parti della foto lampeggiano sullo schermo della fotocamera?",
+			"a": "Il lampeggio segna le zone quasi bianco puro o quasi nero puro, dove i dettagli possono essere persi. Alcune fotocamere invece colorano queste zone, e la OM System OM-1 Mark II ti permette di stabilire da che valore parte l’avviso. Sulla maggior parte delle fotocamere l’avviso è ricavato dall’immagine finita, quindi un file RAW può avere ancora dettagli in quel punto."
+		},
+		{
+			"q": "Che cosa sono le strisce sulle zone chiare dello schermo?",
+			"a": "Sono un avviso chiamato zebra (motivo zebrato): la fotocamera disegna delle strisce su ogni parte più chiara di un livello che scegli tu. Il motivo viene dalle videocamere. Le strisce da sole non dicono che i dettagli sono persi, dato che il livello lo imposti tu."
+		},
+		{
+			"q": "Perché un fiore rosso perde i dettagli anche se l’istogramma sembra a posto?",
+			"a": "Un grafico della sola luminosità può non segnalare che un singolo colore è al massimo, come il rosso in un fiore. I petali perdono allora i dettagli, anche se al bordo del grafico non si vede niente. Lo mostrano i grafici separati per rosso, verde e blu, se la tua fotocamera o il tuo programma li ha."
+		}
+	]
+}

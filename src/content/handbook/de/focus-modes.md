@@ -50,7 +50,7 @@ Ein verfehlter Fokus lässt sich nachträglich nicht verschieben. Schärfen mach
 
 ## Was darüber bekannt ist
 
-Die Beschreibungen hier stammen aus den Handbüchern der Hersteller, in denen steht, wofür jeder Modus gedacht ist. Es wurde keine unabhängige Studie gefunden, die vergleicht, wie oft die beiden Modi bei bewegten Motiven danebenliegen. [Ein Fotograf testete eine Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) an einer unbewegten Testtafel, mit etwa zehn Fotos je Modus, und sah zwischen einmaligem Fokussieren und Nachführen kaum einen Unterschied in der Schärfe. Das Ergebnis hängt von der Kamera, dem Objektiv, dem Licht und der Geschwindigkeit des Motivs ab.
+Die Beschreibungen hier stammen aus den Handbüchern der Hersteller, in denen steht, wofür jeder Modus gedacht ist. Es wurde keine unabhängige Studie gefunden, die vergleicht, wie oft die beiden Modi bei bewegten Motiven danebenliegen. [Ein Fotograf testete eine Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) an einer unbewegten Testtafel, mit etwa zehn Fotos je Modus, und sah zwischen einmaligem Fokussieren und Nachführen nur einen geringen Unterschied in der Schärfe. Das Ergebnis hängt von der Kamera, dem Objektiv, dem Licht und der Geschwindigkeit des Motivs ab.
 
 ## Zum Ausprobieren
 

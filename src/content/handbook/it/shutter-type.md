@@ -24,6 +24,8 @@ La maggior parte degli otturatori elettronici legge il sensore riga per riga (ro
 
 Un [tempo di scatto](handbook:shutter-speed) più breve rende più nitida ogni riga, ma la deformazione resta.
 
+[[sign]]
+
 ## Un otturatore dentro l’obiettivo
 
 In alcune fotocamere l’otturatore meccanico sta nell’obiettivo, di solito accanto al diaframma (otturatore centrale, in inglese leaf shutter). Lamelle sottili si aprono dal centro verso l’esterno e si richiudono. Ce l’hanno i modelli X100 di Fujifilm, e anche gli obiettivi di Hasselblad per le sue fotocamere X.

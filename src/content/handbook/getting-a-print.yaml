@@ -11,6 +11,13 @@ figures:
     caption:
       en: A large charcoal drawing on a gallery wall, seen from a distance, with a blurred person passing in front. From here a viewer takes in the whole picture. Someone standing right in front of it can look for the finest lines.
       uk: Великий малюнок вугіллям на стіні галереї, знятий здалеку, перед ним проходить розмита постать. Звідси глядач бачить усе зображення. Той, хто стоїть просто перед ним, може роздивлятися найтонші лінії.
+  dots:
+    kind: photo
+    image: work:yamo74-printing-dots
+    alt: { en: "A cat’s face made of small round dots in light blue, pink, yellow and black. A thin red frame marks a small square over part of one eye and the fur next to it. The same square is shown much larger at the lower right, where single dots can be seen, some of them on top of each other.", uk: "Мордочка кота, складена з малих круглих крапок: блакитних, рожевих, жовтих і чорних. Тонка червона рамка позначає невеликий квадрат, у який потрапила частина ока й шерсть поруч. Той самий квадрат показано набагато більшим унизу праворуч, там видно окремі крапки, деякі лежать одна на одній." }
+    caption:
+      en: "A cat’s face made of dots in four colours: cyan (a light blue), magenta (a purplish pink), yellow and black. The square over part of the eye is shown larger at the lower right. The maker of this picture imitated the dots of a printing press on a computer."
+      uk: "Мордочка кота, складена з крапок чотирьох кольорів: блакитного (cyan), пурпурового (magenta), жовтого й чорного. Квадрат із частиною ока показано збільшеним унизу праворуч. Автор цього зображення зімітував крапки друкарської машини на комп’ютері."
   trim:
     kind: steps
     steps:
@@ -47,5 +54,6 @@ sources:
   - { name: "FinerWorks: borderless prints", url: "https://support.finerworks.com/help-my-prints/3-important-tips-for-borderless-prints-and-cards/" }
   - { name: "SLR Lounge: how much resolution is needed, worked out from eyesight", url: "https://www.slrlounge.com/how-much-resolution-do-you-really-need/" }
   - { name: "Adobe forum: users on 300 pixels per inch and printing presses", url: "https://community.adobe.com/t5/indesign-discussions/300-dpi-ppi-standard-and-resampling/m-p/15086626" }
+  - { name: "Yamo74, 2015: a cat in printing dots, made on a computer, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Cmyk_AM_screen.png" }
   - { name: "Ctein 2010: a home test of print sharpness, with a reader's test of 14 people in the comments", url: "https://ctein.com/TOP_Archives/Blog%20120%20-%20How%20Sharp%20Is%20Your%20Printer%3f%20How%20Sharp%20Are%20Your%20Eyes%3f/The%20Online%20Photographer%20How%20Sharp%20Is%20Your%20Printer%20How%20Sharp%20Are%20Your%20Eyes%20.html" }
   - { name: "Ashraf, Chapiro and Mantiuk 2025: the resolution limit of the eye, 18 people (project page)", url: "https://www.cl.cam.ac.uk/research/rainbow/projects/resolution_limit/" }

@@ -1,0 +1,21 @@
+{
+	"_source": "824b6c5136ce",
+	"items": [
+		{
+			"q": "Czy do fotografowania na kliszy potrzebny jest światłomierz?",
+			"a": "Nie, w świetle dziennym może go zastąpić tabela światła z karty danych kliszy. Odczytuje się ją na podstawie cieni: na słońce z wyraźnymi cieniami Kodak podaje dla kliszy Portra 400 1/500 sekundy przy f/11. Dla pomieszczeń, wieczorów i światła scenicznego tabela nie ma wierszy. Tam punkt wyjścia daje światłomierz albo aparat cyfrowy ustawiony na to samo ISO."
+		},
+		{
+			"q": "Czy aparat cyfrowy może zastąpić światłomierz do kliszy?",
+			"a": "Tak, jako punkt wyjścia. Ustaw w aparacie cyfrowym ISO swojej kliszy, sfotografuj scenę i przenieś czas oraz przysłonę do aparatu na kliszę. Ekran pokazuje, jak jasne partie zapisuje matryca, a klisza zapisuje je inaczej. Żeby zobaczyć, na ile oba aparaty się zgadzają, sfotografuj jeden widok trzy razy: zgodnie z pomiarem, o stopień mniej i o stopień więcej, a potem porównaj wywołaną kliszę."
+		},
+		{
+			"q": "Co się dzieje, gdy klisza dostanie za dużo lub za mało światła?",
+			"a": "Na kliszy negatywowej za mało światła kosztuje szczegóły w cieniach. Nadmiar szkodzi mniej: dla Gold 200 Kodak podaje zakres od dwóch stopni za mało do trzech stopni za dużo. Slajd od nadmiaru światła wychodzi zbyt przezroczysty i blady, a karta Kodaka dla kliszy slajdowej Ektachrome E100 nie podaje takiego zakresu."
+		},
+		{
+			"q": "Czy można ufać światłomierzowi w starym aparacie?",
+			"a": "Możesz go porównać z aparatem cyfrowym: skieruj oba na tę samą równomiernie oświetloną ścianę, z tym samym ISO i tą samą przysłoną, i porównaj czasy. Znaczenie ma [bateria](handbook:old-camera-batteries), bo inny typ może zmienić to, co pokazuje światłomierz. Stary światłomierz ma też dolną granicę. O głębokim zmierzchu wskazówka aparatu Olympus OM-1 może się jeszcze ruszać, choć światłomierz już nie działa."
+		}
+	]
+}

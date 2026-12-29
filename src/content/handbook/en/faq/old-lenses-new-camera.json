@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Are radioactive lenses dangerous?",
+			"a": "The estimates for ordinary use are low. A US radiation museum quotes about 0.007 millisieverts a year for an average photographer with a thorium lens, and the average dose from all sources in the US is 6.2 millisieverts a year. The museum’s main worry is such glass close to the eye, so do not use the lens as a magnifier or an eyepiece."
+		},
+		{
+			"q": "Does a lens adapter make photos worse?",
+			"a": "A plain ring holds no glass, so it puts nothing in the way of the light. Its thickness matters: if it is a hair too thick, far things stay blurred. Some adapters have lenses of their own, for cameras where a plain ring cannot reach far focus. Wikipedia notes that such glass costs more and can lower the picture quality."
+		},
+		{
+			"q": "Do old film lenses fit a DSLR?",
+			"a": "Some do, and the flange distance decides: it is the space from the metal ring on the camera, where the lens is attached, to the sensor. The lens needs the larger number. An M42 lens (45.46 mm) leaves about 1.5 mm for a ring on a Canon EF camera (44 mm). On a Nikon F camera (46.5 mm) it would sit too far away, and with a plain ring far things would stay blurred."
+		},
+		{
+			"q": "Why does my camera not take a photo with an old lens on it?",
+			"a": "The camera may think that no lens is attached. A plain adapter ring has no electric contacts, so nothing tells the camera about the lens. The Fujifilm X-T3 has a menu setting called \"Shoot without lens\" that lets it take photos in this state. In other cameras, look for a similar item in the manual."
+		},
+		{
+			"q": "Why has my old lens turned yellow or brown?",
+			"a": "One possible cause is thorium in the glass, a slightly radioactive metal that some makers used from about the 1950s to the 1980s. Its radiation darkens the glass over the years, and less light gets through. According to [Wikipedia](https://en.wikipedia.org/wiki/Thoriated_glass) light or heat treatment can potentially reverse the change."
+		}
+	]
+}

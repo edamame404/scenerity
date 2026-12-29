@@ -1,0 +1,21 @@
+{
+	"_source": "80063a247ff3",
+	"items": [
+		{
+			"q": "Ritagliare una foto fa perdere qualità?",
+			"a": "Può succedere, perché tutto quello che sta fuori dal riquadro viene buttato via e restano meno pixel. Un riquadro con i lati lunghi la metà ne conserva un quarto. Sullo schermo di un telefono la perdita può non vedersi, mentre in una stampa grande i dettagli fini finiscono prima. Il mosso, le sfocature, il disturbo e la grana della pellicola si ingrandiscono insieme al soggetto."
+		},
+		{
+			"q": "Si può annullare un ritaglio in un secondo momento?",
+			"a": "Sì, se il programma non tocca l’originale e salva accanto il ritaglio sotto forma di istruzione. In quel caso il riquadro si può cambiare di nuovo. Se salvi la foto ritagliata sopra l’unica copia del file, il resto dell’immagine è perso. L’articolo su come [lavorare su una copia](handbook:editing-order) mostra alcuni modi per conservare l’originale."
+		},
+		{
+			"q": "Quanto posso ritagliare una foto prima di stamparla?",
+			"a": "Dipende da quanti pixel restano e da quanto sarà grande la stampa. Il ritaglio del gatto in questo articolo è largo 669 pixel, che bastano per una stampa larga meno di 6 cm a 300 punti per pollice. Come fare il calcolo per la tua foto è spiegato nell’articolo sull’[esportazione](handbook:export)."
+		},
+		{
+			"q": "Ritagliare una foto è come avvicinarsi al soggetto?",
+			"a": "No, lo sfondo viene di un’altra grandezza. Dopo un ritaglio le proporzioni tra le cose restano uguali. Quando ti avvicini a piedi, le cose vicine si ingrandiscono più in fretta di quelle lontane, quindi lo sfondo sembra più piccolo accanto al soggetto."
+		}
+	]
+}

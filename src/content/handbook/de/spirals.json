@@ -1,5 +1,5 @@
 {
-	"_source": "244d37b3eccc",
+	"_source": "5ab93f7c0f58",
 	"title": "Spiralen",
 	"summary": "Eine Kurve, die sich um einen Mittelpunkt dreht und sich dabei von ihm entfernt. Es gibt mehrere Arten, und ein Foto hier zeigt, wie man prüft, ob eine Spirale golden ist.",
 	"figures.scrolls.caption": "Zwei in Stein gehauene Voluten, jede mit einer kleinen Spirale oben und einer größeren unten. Zu jeder Spirale gibt es auf der anderen Seite des Fensters ein Gegenstück, das sich andersherum dreht.",
@@ -14,5 +14,7 @@
 	"figures.kinds.steps.2.note": "Eine Goldene Spirale. Nach einer Windung ist ihr Abstand zum Mittelpunkt nur noch etwa ein Siebtel, deshalb schneidet sie quer durch die Steinmetzarbeit.",
 	"figures.kinds.edit": "ein Zuschnitt. Die gezeichneten Spiralen sind zu einem Oval gestaucht, weil das Foto von unten aufgenommen wurde.",
 	"figures.kinds.caption": "Die untere linke Spirale desselben Fotos mit drei Kurven darüber. Das Oval wurde an die Steinmetzarbeit angepasst, die gezeichneten Kurven stimmen also nur ungefähr.",
-	"figures.stairs.caption": "Die Linie folgt dem äußeren Rand der Treppe, und der Kreis markiert, wo die oberen Stufen zusammenlaufen. Im Bild ist weniger als eine Windung zu sehen, zu wenig, um die Art der Kurve zu bestimmen."
+	"figures.stairs.caption": "Die Linie folgt dem äußeren Rand der Treppe, und der Kreis markiert, wo die oberen Stufen zusammenlaufen. Im Bild ist weniger als eine Windung zu sehen, zu wenig, um die Art der Kurve zu bestimmen.",
+	"figures.fifteen.alt": "Fünfzehn Spiralen, mit dünner schwarzer Linie auf Weiß gezeichnet, in fünf Reihen zu je drei. In der obersten Reihe sind die Abstände zwischen den Windungen gleich. In jeder Reihe darunter öffnet sich die Linie schneller, und in der untersten folgt auf einen winzigen Kringel eine einzige weite Windung.",
+	"figures.fifteen.caption": "Die 15 Spiralen dieser Studie. Jede Reihe zeigt eine Art, oben die gleichmäßige und unten die goldene. In den drei Reihen dazwischen nimmt die Weite der Windungen von Reihe zu Reihe schneller zu."
 }

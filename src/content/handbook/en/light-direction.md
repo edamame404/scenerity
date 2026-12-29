@@ -31,6 +31,8 @@ The eye likes to guess that light comes from above. Turn a photo of craters or o
 
 **Light from below** (underlight) turns this round. The undersides are bright, and shadows go up. Outdoors it is usually light sent back by the ground or water. Indoors it can be a candle or a screen on a table. Joseph Wright painted [a night scene lit by one candle](https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump) hidden on the table among the people.
 
+[[candle]]
+
 **Light from behind** (backlight) puts the side you see in the shade. A solid thing can become a dark outline (silhouette). Leaves, hair, thin cloth and water can glow or get a bright edge (rim light).
 
 [[behind]]

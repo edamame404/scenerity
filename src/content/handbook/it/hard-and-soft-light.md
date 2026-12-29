@@ -80,7 +80,7 @@ Conta quanta parte della stoffa è illuminata. Se la lampada le sta subito dietr
 - La luce dura può lasciare fianco a fianco parti molto chiare e parti molto scure, e la fotocamera può perdere i dettagli in una delle due.
 - La luce morbida dà poche ombre nette, quindi le cose piatte possono sembrare ancora più piatte. Anche la [direzione della luce](handbook:light-direction) si riconosce meno.
 - Un telo davanti a una lampada o al sole toglie una parte della luce. Quello di [questa lezione](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) ha tolto due stop, cioè ne ha lasciato un quarto. La foto ha allora bisogno di un tempo più lungo, di un’apertura più grande o di un ISO più alto.
-- Quando modifichi la foto, i cursori rendono le ombre più chiare o più scure e ne lasciano la forma e il bordo come sono stati registrati. Dipingere sull’immagine può cambiare l’una e l’altro. Nelle stampe di Bill Brandt [un museo ha trovato](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) della pittura nera che rendeva le ombre più dense, e in alcuni punti ne creava dove non ce n’erano.
+- Quando modifichi la foto, i cursori rendono le ombre più chiare o più scure e ne lasciano la forma e il bordo come sono stati registrati. Dipingere sull’immagine può cambiare l’una e l’altro. Nelle stampe di [Bill Brandt](https://www.moma.org/artists/740-bill-brandt) [un museo ha trovato](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) della pittura nera che rendeva le ombre più dense, e in alcuni punti ne creava dove non ce n’erano.
 
 La prossima foto ha parti molto chiare e parti molto scure vicine tra loro.
 
@@ -99,6 +99,8 @@ Un’ombra può reggere una foto senza la cosa che la proietta. Trasforma quella
 [In un altro studio 67 studenti](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) hanno guardato piccole zone di immagine. Quando un lato era più scuro, per lo più hanno preso un bordo netto per il confine di un oggetto e uno sfocato per un’ombra.
 
 [Un terzo studio](https://hrcak.srce.hr/305501) ha seguito gli occhi di 31 persone che guardavano sette foto. In una foto con una persona e la grande ombra di una torre, gli occhi si sono fermati più spesso sull’ombra che sulla persona. Nelle altre foto il risultato variava. Una zona grande raccoglie più soste già solo per la sua grandezza, e lo studio non dice di averne tenuto conto.
+
+[[people]]
 
 ## Da provare
 

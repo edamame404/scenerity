@@ -1,0 +1,38 @@
+---
+// The table of photography books with its search and filters, in the article about books ([[books]] in the text).
+// The first rows stand in the page; lib/books-find.ts fetches the whole table when somebody comes near it.
+import { handbookHref } from '../../lib/handbook-langs';
+import { books, booksWords, row, byTitle } from '../../lib/books';
+import { FIRST, item, names, PERIODS, TOPICS } from '../../lib/books-list';
+import type { Lang } from '../../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props, W = booksWords(lang), N = names(lang, W);
+const first = [...books].sort((a, b) => byTitle(a.title, b.title)).slice(0, FIRST).map((b) => item(row(b, lang), N)).join('');
+const langs = [...new Set(books.flatMap((b) => b.langs))].map((c) => [c, N.language(c)] as const).sort((a, b) => N.order(a[1], b[1]));
+const places = [...new Set(books.flatMap((b) => b.places ?? []))].map((c) => [c, N.place(c)] as const).sort((a, b) => N.order(a[1], b[1]));
+const topics = Object.entries(TOPICS) as [keyof typeof W.groups, string[]][];
+const name = (t: string) => W.topics[t as keyof typeof W.topics];
+---
+<section class="hb-books" id="books" aria-label={W.title} data-src={`${handbookHref(lang)}books.json`} data-words={JSON.stringify(W)}>
+	<form onsubmit="return false">
+		<div class="ask"><label class="sr-only" for="hb-bq">{W.search}</label><input id="hb-bq" name="q" type="search" placeholder={W.search} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" maxlength="120" /><button type="button" class="hb-clear" aria-label={W.clear} hidden>×</button></div>
+		<details class="more" open>
+			<summary>{W.filters}</summary>
+			<div class="in">
+			<fieldset class="chips kind"><legend>{W.kind}</legend><label class="hb-chip"><input type="radio" name="kind" value="" checked /><span>{W.all}</span></label>{Object.entries(W.kinds).map(([k, t]) => <label class="hb-chip"><input type="radio" name="kind" value={k} /><span>{t}</span></label>)}</fieldset>
+			<label class="pick"><span>{W.topic}</span><select name="topic"><option value="">{W.anyTopic}</option>{topics.map(([g, list]) => <optgroup label={W.groups[g]}>{list.map((t) => <option value={t}>{name(t)}</option>)}</optgroup>)}</select></label>
+			<label class="pick"><span>{W.language}</span><select name="lang"><option value="">{W.anyLanguage}</option>{langs.map(([c, t]) => <option value={c}>{t}</option>)}</select></label>
+			<label class="pick"><span>{W.place}</span><select name="place"><option value="">{W.anyPlace}</option>{places.map(([c, t]) => <option value={c}>{t}</option>)}</select></label>
+			<label class="pick"><span>{W.time}</span><select name="time"><option value="">{W.anyTime}</option>{PERIODS.map(([a, b]) => <option value={String(a)}>{!a ? W.before.replace('{y}', String(b + 1)) : b > 2100 ? W.since.replace('{y}', String(a)) : `${a}–${b}`}</option>)}</select></label>
+			<div class="chips yes"><label class="hb-chip"><input type="checkbox" name="free" /><span>{W.free}</span></label><label class="hb-chip"><input type="checkbox" name="uk" /><span>{W.uk}</span></label></div>
+			</div>
+		</details>
+	</form>
+	<div class="list">
+		<noscript><style is:inline>.hb-books { display: block !important; } .hb-books :is(form, .order, .next) { display: none !important; }</style><p>{W.script}</p></noscript>
+		<div class="line"><p class="hb-count" role="status">{W.found.replace('{n}', N.number(books.length))}</p><button type="button" class="hb-chip reset" hidden>{W.reset}</button><label class="pick order"><span>{W.order}</span><select name="order">{Object.entries(W.orders).map(([k, t]) => <option value={k}>{t}</option>)}</select></label></div>
+		<ul set:html={first} />
+		<button type="button" class="hb-chip next">{W.more}</button>
+	</div>
+</section>
+<script>import '../../lib/books-find';</script>

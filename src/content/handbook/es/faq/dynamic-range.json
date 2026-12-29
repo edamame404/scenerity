@@ -1,0 +1,21 @@
+{
+	"_source": "8404baaaf388",
+	"items": [
+		{
+			"q": "¿Por qué el cielo sale blanco en mis fotos si yo lo veía azul?",
+			"a": "El cielo se vuelve blanco cuando la escena tiene un rango de luz mayor del que la cámara puede registrar en una sola foto. Tus ojos se adaptan al pasar del suelo al cielo, mientras que una foto tiene que meter los dos a la vez. Cuando hay luz suficiente para el suelo oscuro, las nubes y el azul pueden desaparecer."
+		},
+		{
+			"q": "¿Cómo conservo el cielo y el suelo en una misma foto?",
+			"a": "Puedes [unir varias exposiciones](handbook:several-frames), frenar la luz del cielo con un filtro oscuro por un lado (degradado) o usar un ajuste de la cámara que deje más margen para las partes claras. Para unir fotos hace falta una escena quieta, y el límite recto del filtro oscurece también un árbol o una torre que sobresalga de él. Fujifilm, Canon y Nikon advierten de que un ajuste así puede traer más ruido, las motas finas de una foto."
+		},
+		{
+			"q": "¿Qué diferencia hay entre el horquillado y el HDR?",
+			"a": "El horquillado fotografía la misma vista varias veces, más oscura y más clara, y te deja las fotos por separado. El HDR une esas fotos en una sola, con las partes claras de una y las oscuras de otra. Un modelo de Canon hace tres fotos, separadas hasta 3 pasos de la central, y cada paso duplica la luz o la reduce a la mitad. Puedes elegir una o unirlas después."
+		},
+		{
+			"q": "¿Gustan más las fotos HDR que las normales?",
+			"a": "En un estudio no hubo una preferencia clara por el HDR en una pantalla corriente. Las imágenes HDR comprimidas para una pantalla así a menudo no se valoraron mejor que la exposición única que más gustó. Las que se mostraron en una pantalla HDR especial se valoraron más que las vistas en una corriente. Solo se han leído la página web de los autores y un breve resumen, y las cámaras han cambiado desde entonces."
+		}
+	]
+}

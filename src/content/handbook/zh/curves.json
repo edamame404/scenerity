@@ -1,5 +1,5 @@
 {
-	"_source": "a821249bd07d",
+	"_source": "febf8f8becb4",
 	"title": "曲线",
 	"summary": "曲线可以只朝一边弯，可以像字母 S 那样改变一次方向，也可以像波浪一样延续下去。在许多测试中，与尖锐的形状相比，人们更喜欢弯曲的形状，但并非对每一类东西都是如此。",
 	"figures.shore.caption": "水边朝一个方向弯，像镜子里看到的字母 C。近处的一边很长，斜得平缓。转弯的地方很短，在右边。",
@@ -12,5 +12,13 @@
 	"figures.mosaic.items.1.alt": "同一张照片，去掉了顶部的 30%、最下面的一条和左侧，两位游客原本就站在左侧。沿着雕塑边缘的线现在只向右鼓出。",
 	"figures.mosaic.items.1.note": "只剩一个弯。裁剪后保留了网站上那张照片的 36%。",
 	"figures.mosaic.edit": "一次裁剪，形状不变。",
-	"figures.mosaic.caption": "一座高大雕塑的左边缘。整个高度都在画面里时，它改变一次方向，裁剪后的版本里则没有改变。"
+	"figures.mosaic.caption": "一座高大雕塑的左边缘。整个高度都在画面里时，它改变一次方向，裁剪后的版本里则没有改变。",
+	"figures.seven-lines.items.0.label": "整幅版画",
+	"figures.seven-lines.items.0.alt": "一幅旧版画。中间是一个摆满雕像的院子。院子四周是一圈小格子，里面画着烛台、花、椅子腿、紧身胸衣和人头。最上面一排，中间偏左的一个格子用方框标了出来。",
+	"figures.seven-lines.items.0.note": "上方的椅子腿和下方的紧身胸衣，也都标着 1 到 7 的编号。",
+	"figures.seven-lines.items.1.label": "标出的格子",
+	"figures.seven-lines.items.1.alt": "七条竖直的波状线并排，编号从 1 到 7。每条线都在上部向左鼓出，在下部向右鼓出。第 1 条几乎是直的，第 7 条像一个宽宽的字母 S。",
+	"figures.seven-lines.items.1.note": "从第 1 条到第 7 条，弯曲越来越大。霍加斯称为“美的线条”的是第 4 条。",
+	"figures.seven-lines.edit": "标出的格子从版画上裁下来，并放大了。",
+	"figures.seven-lines.caption": "霍加斯 1753 年那本书里的第一幅版画。七条线都画在上方的一个小格子里。"
 }

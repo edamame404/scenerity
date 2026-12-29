@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why does one thing have two shadows?",
+			"a": "Because two lights reach it, and each one throws a shadow of its own. Both shadows are pale, since each is lit by the other lamp, and the place where they overlap is darker. Switch one lamp off, and one shadow goes with it."
+		},
+		{
+			"q": "Why are the spots of sunlight under trees round?",
+			"a": "Each spot is a picture of the sun. A small gap between the leaves works like the hole of a [pinhole camera](handbook:pinhole-camera), so the shape of the gap itself hardly matters. On a slanting surface the spot becomes an oval, and during a partial eclipse it turns into a crescent. A larger opening, such as a window pane, keeps more of its own shape on a wall close by."
+		},
+		{
+			"q": "How do I keep my own shadow out of the photo?",
+			"a": "Step aside, crouch, stand in another shadow, or go further back and use a longer lens. Your shadow gets into the frame most easily when the sun is low behind you and the lens is wide. Some photographers leave it in on purpose, as Lee Friedlander did in his self-portraits of the 1960s."
+		},
+		{
+			"q": "What is the pale border around a shadow called?",
+			"a": "It is called the penumbra. From there a part of the lamp or the sun can still be seen, so some light arrives. The further the thing is from the surface, the wider the border gets, until the dark middle disappears. In sunlight a twig 1 centimetre thick leaves only a pale blur from a little over 1 metre away."
+		},
+		{
+			"q": "When is my shadow as long as I am tall?",
+			"a": "When the sun stands at 45 degrees, halfway up the sky, and the ground is level. A shorter shadow means a higher sun, and a longer one means a lower sun. The length alone doesn't tell you the hour, because it also depends on the date and the place."
+		}
+	]
+}

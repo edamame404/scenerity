@@ -42,7 +42,7 @@ Skan to nowy plik z własnymi danymi. Jego datą może być dzień skanowania, a
 
 **Miejsce.** Zdjęcie zrobione w domu może do tego domu doprowadzić. Przewodnik Sony ostrzega, że udostępnianie plików w internecie może ujawnić innym zapisane miejsce.
 
-**Usuwanie miejsca.** Na iPhonie można je pominąć przy udostępnianiu: stuknij w Opcje i wyłącz położenie. Można też ustawić aplikację Aparat tak, żeby go nie zapisywała. Na samym zdjęciu nadal może być widać tabliczkę z nazwą ulicy albo znany budynek.
+**Usuwanie miejsca.** Na iPhonie można je pominąć przy udostępnianiu: stuknij w Opcje i wyłącz Miejsce. Można też ustawić aplikację Aparat tak, żeby go nie zapisywała. Na samym zdjęciu nadal może być widać tabliczkę z nazwą ulicy albo znany budynek.
 
 **Nazwisko.** Niektóre aparaty potrafią wpisywać do każdego nowego zdjęcia autora i wiersz o prawach autorskich. Nikon radzi wyłączyć tę funkcję i usunąć nazwiska przed pożyczeniem komuś aparatu.
 

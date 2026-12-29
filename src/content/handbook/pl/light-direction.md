@@ -31,6 +31,8 @@ Oko chętnie zakłada, że światło pada z góry. Obróć do góry nogami zdję
 
 **Światło z dołu** (dolne) to odwraca. Spody są jasne, a cienie idą w górę. Na dworze to zwykle światło odbite od ziemi lub wody. W domu może to być świeca albo ekran na stole. Joseph Wright namalował [nocną scenę oświetloną jedną świecą](https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump), ukrytą na stole między ludźmi.
 
+[[candle]]
+
 **Światło z tyłu** (tylne, zdjęcie pod światło) sprawia, że strona, którą widzisz, jest w cieniu. Rzecz, która nie przepuszcza światła, może się zmienić w ciemny kształt (sylwetkę). Liście, włosy, cienka tkanina i woda mogą się rozświetlić albo dostać jasny brzeg (światło konturowe, rim light).
 
 [[behind]]

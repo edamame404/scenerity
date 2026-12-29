@@ -18,6 +18,8 @@ In both cases you can set the focus to a fixed distance in advance. [Focusing by
 
 **Staying unnoticed.** People go on with what they were doing. For a start, the photographer in the Fujifilm article suggests standing further away, looking for geometry, or showing people as dark shapes. If people get nervous, says National Geographic, ask or move on.
 
+[[paris]]
+
 The law is a separate question and differs between countries. [Photographing strangers](handbook:photographing-strangers) retells some of the texts.
 
 ## Beyond the best-known view
@@ -43,6 +45,8 @@ Something close to the camera and something far away also give the photo [depth]
 - Asking usually ends the unposed moment.
 - Staying unnoticed means that the person has had no say.
 - Leaving the well-known view out can make the place harder to recognise.
+
+[[winter]]
 
 ## What is known about it
 

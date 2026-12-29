@@ -42,7 +42,11 @@ W [badaniu z 2014 roku](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adj
 
 [Pewien historyk opisuje](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf), jak malarze Zachodu zachowywali równoległość ścian i jak wielu ludzi w XIX wieku zaprzeczało, że widzi, jak ściany się zbiegają.
 
+[[piazza]]
+
 Połóż obok siebie dwa identyczne zdjęcia Krzywej Wieży w Pizie, a prawa wieża wyda się bardziej pochylona. [Troje badaczy wzroku](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) wyjaśnia to tak: spodziewamy się, że wieże widziane z dołu będą się zbiegać, więc dwie, które pozostają równoległe, wyglądają, jakby się rozchodziły. Autorzy nie wspominają o żadnym teście z udziałem widzów.
+
+[[pisa]]
 
 ## Co wypróbować
 

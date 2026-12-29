@@ -1,0 +1,21 @@
+{
+	"_source": "b620f51fa3b2",
+	"items": [
+		{
+			"q": "¿De qué ISO puede ser el carrete de una cámara compacta analógica?",
+			"a": "Cualquier sensibilidad que la cámara pueda leer en el cartucho, y la luz decide cuál ayuda. En sitios con poca luz, un número más alto necesita menos luz y hace que el flash llegue más lejos: para la O-Product, Olympus da 4,5 m con ISO 100 y 9 m con ISO 400. A cambio, el grano suele ser más fuerte ([sensibilidad de la película](handbook:film-speed)). Algunas cámaras solo conocen unos pocos niveles: la O-Product tiene 50, 100, 400 y 800, y su folleto no dice cuál corresponde a una película de ISO 200."
+		},
+		{
+			"q": "¿Por qué salen borrosas las fotos de mi cámara compacta de carrete?",
+			"a": "Puede que el motivo estuviera demasiado cerca o fuera del recuadro de enfoque. La O-Product enfoca a partir de 0,65 m y la Canon Prima Mini II, a partir de 0,45 m, y lo que está más cerca queda desenfocado. El autoenfoque de la O-Product también puede fallar con cosas brillantes o negras y a través de un cristal. Si toda la imagen está movida, quizá el tiempo fue largo: con el flash apagado, el de la Canon puede alargarse hasta 2 segundos."
+		},
+		{
+			"q": "¿Qué pilas llevan las cámaras compactas analógicas antiguas?",
+			"a": "Depende del modelo, así que mira en el manual o en el compartimento de las pilas. La Canon Prima Mini II lleva una pila CR123A de 3 voltios. La Olympus O-Product lleva dos pilas AAA, y su flash tiene un compartimento de pilas propio. Con las pilas gastadas, el motor puede pararse antes de que la película esté rebobinada del todo."
+		},
+		{
+			"q": "¿Puedo sacar el carrete antes de terminarlo?",
+			"a": "En las dos cámaras que se describen aquí, sí. La Olympus O-Product tiene un botoncito de rebobinado que se pulsa con la punta de un bolígrafo, y el motor se para solo cuando la película ha vuelto a su cartucho. La página de Canon sobre la Prima Mini II también menciona el rebobinado a mitad del carrete. Abre la tapa solo cuando el motor se haya callado."
+		}
+	]
+}

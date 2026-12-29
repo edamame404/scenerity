@@ -1,0 +1,25 @@
+{
+	"_source": "61a4f53954f6",
+	"items": [
+		{
+			"q": "Lässt ein höherer ISO-Wert mehr Licht herein?",
+			"a": "Nein. Wie viel Licht den Sensor erreicht, hängt von der Szene, der Öffnung des Objektivs und der Zeit ab. ISO sagt der Kamera, wie hell sie das Bild aus diesem Licht machen soll, ISO 400 ergibt also aus demselben Licht eine doppelt so helle Datei wie ISO 200."
+		},
+		{
+			"q": "Wird ein Foto mit höherem ISO schärfer?",
+			"a": "Indirekt kann das passieren. Mit einem höheren ISO-Wert kann die Kamera eine kürzere Zeit verwenden, und dann hinterlassen bewegte Menschen und zitternde Hände weniger Unschärfe. Der Preis sind mehr feine Pünktchen (Rauschen) und weniger Spielraum in den hellen Bereichen. Wer das Rauschen später entfernt, entfernt auch einige feine Einzelheiten."
+		},
+		{
+			"q": "Welchen ISO-Wert stelle ich in Innenräumen ein?",
+			"a": "Das hängt davon ab, wie dunkel der Raum ist und was sich darin bewegt. Steht alles still und liegt die Kamera auf einem Tisch, funktioniert ein niedriger ISO-Wert mit einer langen Zeit. Halten Sie die Kamera in der Hand oder bewegen sich Menschen, muss die Zeit kürzer sein, und der ISO-Wert steigt. Mit der ISO-Automatik wählt die Kamera, und bei vielen Kameras können Sie den höchsten Wert festlegen, den sie verwenden darf."
+		},
+		{
+			"q": "Ab welchem ISO-Wert sieht man Rauschen?",
+			"a": "Eine Zahl, die für jede Kamera und jede Szene gilt, gibt es nicht, denn das meiste Rauschen entsteht, weil wenig Licht da ist. Es kommt auch darauf an, wie groß Sie das Foto ansehen. Fotografieren Sie in einem dunklen Raum dieselbe Wand mit ISO 200, 1600 und 12800 und vergleichen Sie die Fotos in voller Größe und klein auf einem Handy."
+		},
+		{
+			"q": "Was bedeutet Basis-ISO?",
+			"a": "Basis-ISO heißt der niedrigste normale Wert einer Kamera: 100 bei vielen, 160 oder 200 bei manchen. Glatte Flächen wie Himmel oder Haut sehen dort sauberer aus als bei hohen Werten, und für helle Bereiche bleibt mehr Spielraum. Einige Kameras bieten auch Werte darunter an (erweiterter ISO-Bereich). Bei der Fujifilm X-T3 und der OM System OM-1 Mark II verkleinern diese Werte den Umfang zwischen Dunkel und Hell, der ins Foto passt."
+		}
+	]
+}

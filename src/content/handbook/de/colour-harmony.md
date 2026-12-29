@@ -9,7 +9,11 @@ Biegen Sie einen Regenbogen zu einem Ring und verbinden Sie seine beiden Enden m
 
 [[close]]
 
-Es gibt mehr als einen Farbkreis, und jeder ergibt andere Komplementärfarben. In dem der Maler liegt Rot gegenüber von Grün, Blau gegenüber von Orange und Gelb gegenüber von Violett. In dem der Bildschirme liegt Rot gegenüber von Cyan, Grün gegenüber von Magenta und Blau gegenüber von Gelb. Die Jacke und der Schrank auf dem nächsten Foto kommen diesem letzten Paar nahe.
+Es gibt mehr als einen Farbkreis, und jeder ergibt andere Komplementärfarben. In dem der Maler liegt Rot gegenüber von Grün, Blau gegenüber von Orange und Gelb gegenüber von Violett.
+
+[[chevreul]]
+
+Im Farbkreis der Bildschirme liegt Rot gegenüber von Cyan, Grün gegenüber von Magenta und Blau gegenüber von Gelb. Die Jacke und der Schrank auf dem nächsten Foto kommen diesem letzten Paar nahe.
 
 [[opposite]]
 
@@ -43,6 +47,8 @@ Zwei Studien mit einfachen Farbpaaren weisen in verschiedene Richtungen.
 Als Menschen [Farben für Albumcover aussuchten](https://palmerlab.berkeley.edu/Harmony.html), bevorzugten sie harmonische Paare für Bands mit Namen wie „Peace“ (Frieden) und sich beißende Paare für Bands mit Namen wie „Chaos“. Gelesen wurde nur eine Zusammenfassung auf der Website des Labors, und sie nennt keine Zahl der Teilnehmenden.
 
 Zu ganzen Bildern gibt es weniger. [2011 sagte ein Computerverfahren](https://doi.org/10.1109/CVPR.2011.5995539), das die Farbharmonie in Fotos auswertete, die Bewertungen von Menschen besser voraus als ältere Verfahren. [2021 sahen Menschen Gemälde](https://doi.org/10.1016/j.visres.2021.03.010) und Naturszenen, bei denen alle Farben gemeinsam im Farbkreis gedreht waren. Sie bevorzugten eher Fassungen, die nahe am Original lagen. Von diesen beiden Arbeiten wurden nur Zusammenfassungen gelesen. Es wurde keine Studie gefunden, in der Menschen die oben genannten Schemata an ganzen Fotografien verglichen.
+
+[[turned]]
 
 ## Zum Ausprobieren
 

@@ -1,5 +1,5 @@
 {
-	"_source": "244d37b3eccc",
+	"_source": "5ab93f7c0f58",
 	"title": "Spirali",
 	"summary": "Una curva che gira intorno a un centro e intanto se ne allontana. Ce ne sono diversi tipi, e una foto qui mostra come verificare se una spirale è aurea.",
 	"figures.scrolls.caption": "Due volute scolpite, ognuna con una spirale piccola in alto e una più grande in basso. Ogni spirale ha una compagna dall’altra parte della finestra che gira nel verso opposto.",
@@ -14,5 +14,7 @@
 	"figures.kinds.steps.2.note": "Una spirale aurea. Un giro la porta quasi sette volte più vicina al centro, quindi attraversa la scultura.",
 	"figures.kinds.edit": "un ritaglio. Le spirali disegnate sono schiacciate in un ovale, perché la foto è stata scattata dal basso.",
 	"figures.kinds.caption": "La spirale in basso a sinistra della stessa foto, con tre curve sopra. L’ovale è stato adattato alla scultura, quindi le curve disegnate sono approssimative.",
-	"figures.stairs.caption": "La linea segue il bordo esterno della scala, e il cerchio segna il punto in cui i gradini più alti si riuniscono. L’inquadratura mostra meno di un giro, troppo poco per capire di che tipo di curva si tratta."
+	"figures.stairs.caption": "La linea segue il bordo esterno della scala, e il cerchio segna il punto in cui i gradini più alti si riuniscono. L’inquadratura mostra meno di un giro, troppo poco per capire di che tipo di curva si tratta.",
+	"figures.fifteen.alt": "Quindici spirali disegnate con una sottile linea nera su bianco, in cinque file da tre. Nella fila in alto gli spazi tra i giri sono uguali. In ogni fila successiva la linea si apre più in fretta, e in quella in basso a un minuscolo ricciolo segue un solo giro ampio.",
+	"figures.fifteen.caption": "Le 15 spirali di questo studio. Ogni fila mostra un tipo, con quello regolare in alto e quello aureo in basso. Nelle tre file in mezzo i giri si allargano sempre più in fretta da una fila all’altra."
 }

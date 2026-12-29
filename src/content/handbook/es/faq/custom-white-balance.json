@@ -1,0 +1,25 @@
+{
+	"_source": "64c2a4ea6004",
+	"items": [
+		{
+			"q": "¿Puedo usar un papel blanco en lugar de una tarjeta gris?",
+			"a": "Puedes, y la cámara lo aceptará, pero el papel puede tener un color propio. Hay papel un poco crema y papel un poco azul. La cámara quita ese color junto con el color de la luz, y toda la foto se desplaza en sentido contrario."
+		},
+		{
+			"q": "¿Cada cuánto tengo que volver a medir la tarjeta gris?",
+			"a": "Necesitas una lectura nueva cada vez que cambia la luz, por ejemplo cuando pasas de la sombra al sol. Una lectura sirve para una luz, así que las fotos hechas con la misma luz pueden compartirla. Si una lámpara y una ventana iluminan juntas la escena, la segunda luz conserva su tinte."
+		},
+		{
+			"q": "¿Puedo usar la tarjeta gris después, en el ordenador?",
+			"a": "Sí, si guardas archivos RAW: fotografía la tarjeta una vez con la misma luz y haz clic en ella en el programa de edición. Un JPEG deja menos margen para esto. Después de fijar el balance de blancos, la cámara vuelve a cambiar los colores, y esos cambios son difíciles de deshacer."
+		},
+		{
+			"q": "¿Qué diferencia hay entre una tarjeta gris y una carta de color?",
+			"a": "Una tarjeta gris no tiene color propio y solo le muestra a la cámara el color de la luz. Una carta de color tiene muchos cuadros de colores conocidos. Un programa los usa para crear una corrección para tu cámara (perfil de cámara), que se puede aplicar a archivos RAW en los programas de edición que admiten esos perfiles."
+		},
+		{
+			"q": "¿Salen más exactos los colores con una tarjeta gris?",
+			"a": "A veces, y hay pocas pruebas. En [un estudio de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029), una cámara Nikon fotografió silicona de colores. En una caja de luz pequeña, los colores quedaron más lejos de los medidos después de ajustar la cámara con una tarjeta gris que sin ella, mientras que en las salas de una clínica corregir la foto después con la tarjeta dio las diferencias más pequeñas. En un estudio de 2025, 20 personas consideraron más naturales las fotos con el color ajustado a ojo que las corregidas con una carta de color en el 72 % de los casos."
+		}
+	]
+}

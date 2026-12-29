@@ -1,7 +1,12 @@
 {
-	"_source": "dba5bdf42468",
+	"_source": "417a3cde526a",
 	"title": "Filter vor dem Objektiv",
 	"summary": "Glas vor dem Objektiv, das das Licht verändert, bevor die Kamera es aufzeichnet. Ein Polfilter schwächt manche Spiegelungen ab, und ein dunkler Filter ermöglicht eine längere Zeit.",
+	"figures.mudflats.items.0.label": "Filter so gedreht, dass der Glanz bleibt",
+	"figures.mudflats.items.0.alt": "Nasses Watt unter grauem Himmel, durch das sich ein Priel in einer Kurve zieht. Die Ränder des Priels glänzen weiß, und der Schlick ringsum wirkt grau.",
+	"figures.mudflats.items.1.label": "Filter so gedreht, dass der Glanz schwächer ist",
+	"figures.mudflats.items.1.alt": "Dieselbe Ansicht. Die Ränder des Priels sind jetzt überwiegend braun, mit dunklen Rillen und nur kleinen hellen Stellen. Auch das Wasser vorn wirkt braun.",
+	"figures.mudflats.caption": "Eine Ansicht, innerhalb weniger Sekunden zweimal fotografiert, beide Male durch einen Polfilter, der dazwischen gedreht wurde. Beim Foto mit weniger Glanz ließen die Kameraeinstellungen etwa doppelt so viel Licht herein, der Helligkeitsunterschied kommt also nicht allein vom Filter. Auch der Bildausschnitt ist ein wenig anders.",
 	"figures.fish.items.0.label": "Unter einer Spiegelung",
 	"figures.fish.items.0.note": "Die helle Spiegelung liegt über dem Fisch, und seine Farbe wirkt blass.",
 	"figures.fish.items.0.alt": "Ein blass orangefarbener Fisch unter Wasser, darüber eine helle graue Spiegelung. Ein Kasten markiert den Fisch links von der Mitte.",

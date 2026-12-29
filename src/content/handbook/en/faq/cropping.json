@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Does cropping reduce image quality?",
+			"a": "It can, because everything outside the frame is thrown away and fewer pixels are left. A frame with sides half as long keeps a quarter of them. On a phone screen the loss may not show, while a large print runs out of fine detail sooner. Blur, noise and film grain get larger together with the subject."
+		},
+		{
+			"q": "Can I undo a crop later?",
+			"a": "Yes, if the program leaves the original alone and stores the crop beside it as an instruction. The frame can then be changed again. If you save the cropped photo over the only copy of the file, the rest of the picture is gone. The article on [working on a copy](handbook:editing-order) shows ways to keep the original."
+		},
+		{
+			"q": "How much can I crop a photo before printing it?",
+			"a": "It depends on how many pixels are left and how large the print will be. The crop of the cat in this article is 669 pixels wide, which is enough for a print less than 6 cm wide at 300 dots per inch. How to work this out for your own photo is explained under [export](handbook:export)."
+		},
+		{
+			"q": "Does cropping look the same as walking closer?",
+			"a": "No, the background comes out in another size. After a crop, things keep their sizes compared with each other. When you walk closer, near things grow faster than far ones, so the background looks smaller beside the subject."
+		}
+	]
+}

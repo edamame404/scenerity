@@ -1,0 +1,21 @@
+{
+	"_source": "babc769d06e0",
+	"items": [
+		{
+			"q": "Dlaczego zdjęcia z telefonu wyglądają inaczej niż to, co widzę?",
+			"a": "Komputer w telefonie zmienia zdjęcie, zanim je zobaczysz. Może połączyć kilka klatek w jedną i dodać rozmycie za osobą. W październiku 2026 roku YouGov zapytał 2115 dorosłych w Wielkiej Brytanii i 57% powiedziało, że zdarzyło im się zdjęcie z telefonu, które wyglądało znacząco inaczej niż to, co widzieli. Za ten sondaż zapłacił producent telefonów."
+		},
+		{
+			"q": "Jak wyłączyć HDR na iPhonie?",
+			"a": "W modelach iPhone 11 i 12 oraz w drugim iPhonie SE otwórz Ustawienia, potem Aparat i wyłącz Inteligentny HDR. Gdy Inteligentny HDR jest wyłączony, HDR włączasz i wyłączasz przyciskiem HDR na ekranie aparatu. HDR łączy kilka zdjęć o różnej jasności w jedno. [Strona Apple](https://support.apple.com/guide/iphone/adjust-hdr-camera-settings-iph2cafe2ebc/ios) nie wymienia takiego przełącznika dla późniejszych modeli."
+		},
+		{
+			"q": "Czy zdjęcia Księżyca z telefonu są prawdziwe?",
+			"a": "Takie zdjęcie zaczyna się od prawdziwych klatek, a w niektórych telefonach program je potem zmienia. Samsung podaje, że od serii Galaxy S21 jego telefony łączą ponad dziesięć obrazów, a wytrenowany program usuwa szum i uwydatnia szczegóły. Jeśli Księżyc zasłaniają chmury, telefon go nie rozpoznaje. Wyłączenie optymalizacji ujęć (Scene Optimiser) w ustawieniach aparatu daje zdjęcie bez tego wsparcia."
+		},
+		{
+			"q": "Czy aparat w telefonie sam wygładza skórę?",
+			"a": "Niektóre telefony potrafią wygładzać skórę, a zależy to od modelu i jego ustawień. Apple podaje, że regulowane światło portretowe może rozjaśniać i wygładzać rysy twarzy i że można je zmienić po zrobieniu zdjęcia. Google napisał w 2020 roku, że począwszy od Pixela 4a i 5 retusz twarzy jest na początku wyłączony. W swoich ustawieniach szukaj słów takich jak retusz albo upiększanie."
+		}
+	]
+}

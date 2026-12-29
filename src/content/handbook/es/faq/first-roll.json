@@ -1,0 +1,25 @@
+{
+	"_source": "0826c94090d0",
+	"items": [
+		{
+			"q": "¿Qué pasa si abro la cámara con el carrete dentro?",
+			"a": "La luz estropea la película que está fuera del chasis, el pequeño cartucho metálico. El chasis no deja pasar la luz, así que la parte que sigue enrollada dentro está protegida. En una cámara en la que la película se pasa a mano, las fotos que ya has hecho se quedan fuera del chasis hasta que rebobinas."
+		},
+		{
+			"q": "¿Cómo sé si hay carrete en la cámara sin abrirla?",
+			"a": "Despliega la pequeña manivela del botón de rebobinado y gírala despacio en el sentido de su flecha. Si enseguida notas resistencia, hay película dentro. También puedes mirar el botón mientras pasas la película: gira cuando la película se mueve. Estas señales vienen del manual de la Olympus OM-1, y otras cámaras pueden ser distintas."
+		},
+		{
+			"q": "¿Se puede poner un carrete a la luz del día?",
+			"a": "Sí, donde no dé el sol directo. Kodak pide una luz tenue para poner y sacar la película. Solo quedan al descubierto la lengüeta y el primer trozo de película, y ese trozo avanza antes de que el contador marque 1. El resto sigue en el chasis, que no deja pasar la luz."
+		},
+		{
+			"q": "¿Qué hago si la palanca de arrastre se atasca?",
+			"a": "No la fuerces, porque la película puede romperse. El manual de la Olympus OM-1 nombra dos causas: puede que la película ya esté pasada, así que prueba a apretar el disparador, o que la película se haya terminado, y entonces se rebobina. El contador y el número de la caja ayudan a saber cuál de las dos es, y un carrete suele tener 24 o 36 fotos. Abre la tapa solo cuando la película esté otra vez en el chasis."
+		},
+		{
+			"q": "¿Por qué mi primer carrete salió en blanco?",
+			"a": "Una razón posible es que la película no se moviera en absoluto. Si la lengüeta se suelta de la bobina, el contador sigue subiendo con cada golpe de palanca, y todas las fotos caen en el mismo trozo de película. En una cámara en la que la película se pasa a mano, la señal que hay que mirar es el botón de rebobinado, porque solo gira cuando la película se mueve."
+		}
+	]
+}

@@ -16,6 +16,8 @@ One small place can also hold a few photos together. Below, the steps stay, whil
 
 Look at everything small and at once. Film photographers print a whole roll on one sheet, each picture as small as its negative (a contact sheet). Thumbnails on a screen or cheap small prints do the same job.
 
+[[sheet]]
+
 First take out what does not fit the sentence. Then look at photos that say nearly the same.
 
 [[near]]

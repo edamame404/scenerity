@@ -1,6 +1,6 @@
 ## Che cos’è la fotografia in bianco e nero
 
-Una foto in bianco e nero (monocromatica) conserva quanto è chiara ogni cosa e ne elimina il colore. La fotocamera o il programma di fotoritocco deve decidere quale grigio diventa ogni colore.
+Una foto in bianco e nero (monocromatica) conserva quanto è chiara ogni cosa e ne elimina il colore. La fotocamera o il programma di fotoritocco deve decidere quale grigio diventa ogni colore, e tu puoi cambiarlo usando un filtro colorato.
 
 Per la maggior parte delle persone il rosso e il verde sono molto diversi. In grigio possono risultare uguali, e allora a distinguerli restano solo i contorni, la trama delle superfici e le ombre.
 
@@ -21,9 +21,13 @@ I manuali delle fotocamere descrivono così i filtri più comuni:
 
 **Il contrasto.** Senza i colori, la differenza tra chiaro e scuro regge una parte maggiore dell’immagine. Se aumenti il contrasto, anche l’effetto di un filtro sembra più forte. Ne parla più a lungo l’articolo [chiaro, scuro e contrasto](handbook:light-and-dark).
 
-**La tinta.** Su tutti i grigi si può stendere un solo colore (viraggio). Il marrone è noto come seppia, e alcune fotocamere offrono anche il blu e altri colori.
+**La tinta.** Su tutti i grigi si può stendere un solo colore (viraggio).
 
 [[tint]]
+
+Il marrone è noto come seppia, e alcune fotocamere offrono anche il blu e altri colori.
+
+[[acropolis]]
 
 ## Che cosa costa
 

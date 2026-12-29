@@ -1,9 +1,13 @@
 {
-	"_source": "5f028297c06f",
+	"_source": "27a12e52d9a9",
 	"title": "Des murs qui penchent",
 	"summary": "Quand l’appareil est dirigé vers le haut ou vers le bas, les murs verticaux penchent l’un vers l’autre. Un logiciel peut les redresser, en coupant une partie de l’image.",
 	"figures.facade.caption": "Trois bords verticaux, prolongés jusqu’en haut de l’image. Celui de gauche penche de 9 degrés vers la droite, celui du milieu de 2,5 degrés, et celui de droite penche de 8 degrés vers la gauche. La ligne en pointillé suit le bord supérieur du mur de verre, qui s’éloigne de l’appareil : c’est donc une autre sorte d’oblique.",
 	"figures.cathedral.caption": "Cinq bords verticaux d’une même façade, de gauche à droite. Ils penchent vers la droite de 20, 13 et 0,5 degrés, puis vers la gauche de 5 et 23.",
 	"figures.belfry.caption": "Cette tour a été photographiée à peu près depuis sa propre hauteur, et la mer se trouve derrière sa partie supérieure. Les deux bords marqués à côté de la cloche sont à moins de 1,5 degré de la verticale.",
-	"figures.kept.caption": "La partie qui pourrait rester après une correction complète, calculée à partir des bords qui penchent. Elle représente environ 71 % de la photo publiée. Les petites flèches tout à gauche et tout à droite restent en dehors, et la limite de droite traverse la grande flèche extérieure. L’image corrigée elle-même n’a pas été réalisée pour cette page."
+	"figures.kept.caption": "La partie qui pourrait rester après une correction complète, calculée à partir des bords qui penchent. Elle représente environ 71 % de la photo publiée. Les petites flèches tout à gauche et tout à droite restent en dehors, et la limite de droite traverse la grande flèche extérieure. L’image corrigée elle-même n’a pas été réalisée pour cette page.",
+	"figures.piazza.alt": "Un tableau ancien : une vaste place de ville avec de petits personnages. À gauche et à droite, de longs bâtiments aux rangées de colonnes s’étendent vers le lointain. Au fond se dressent une église à coupoles et une très haute tour au toit pointu. Les colonnes et la tour sont verticales.",
+	"figures.piazza.caption": "Canaletto a peint cette place de Venise avec des murs verticaux. À gauche et à droite, les colonnes sont droites du sol jusqu’au toit, et la haute tour tient quand même tout entière dans le tableau. L’exemple a été choisi pour cette page.",
+	"figures.pisa.alt": "Deux photos anciennes identiques de la tour de Pise, côte à côte, séparées par une étroite bande blanche. Sur les deux, la tour ronde aux anneaux de colonnes penche vers la droite du même angle.",
+	"figures.pisa.caption": "La même photo ancienne est montrée deux fois, et les deux tours penchent du même angle. Celle de droite vous semble-t-elle pencher davantage ? Les chercheurs ont utilisé une autre photo."
 }

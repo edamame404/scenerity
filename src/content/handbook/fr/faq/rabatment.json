@@ -1,0 +1,21 @@
+{
+	"_source": "40a77e0046f9",
+	"items": [
+		{
+			"q": "Comment trouver les lignes du rabattement sur ma photo ?",
+			"a": "Ouvrez l’outil de recadrage, choisissez le format 1:1 et poussez le carré à une extrémité de la photo. Le côté intérieur du carré est une des lignes. Poussez-le à l’autre extrémité pour avoir la deuxième, puis annulez le recadrage. Dans une photo 3:2, la grille des tiers montre les mêmes lignes."
+		},
+		{
+			"q": "Le rabattement et la règle des tiers, est-ce la même chose ?",
+			"a": "Dans une photo 3:2, les lignes sont les mêmes ; dans les autres formats, elles se séparent. Les [tiers](handbook:rule-of-thirds) restent aux mêmes pourcentages dans toutes les images. Les côtés des carrés se déplacent : dans une photo 4:3, ils tombent sur les quarts ; dans une photo 16:9, à environ 44 et 56 %, près du milieu."
+		},
+		{
+			"q": "Peut-on utiliser le rabattement sur une photo verticale ?",
+			"a": "Oui, les deux carrés sont alors en haut et en bas de l’image. Leurs côtés intérieurs sont des lignes horizontales, et une limite comme le bout d’un mur peut donc se trouver sur l’une d’elles. Dans une photo 3:2 verticale, les lignes sont à un tiers et à deux tiers de la hauteur."
+		},
+		{
+			"q": "Quels peintres ont utilisé le rabattement ?",
+			"a": "Le site The Art History Project écrit que les artistes l’utilisent depuis le début de la Renaissance au moins, et montre une peinture de Giotto. Wikipédia signale ces carrés dans des œuvres de Monet, de Rembrandt et de Caillebotte. Ce sont des lectures faites plus tard sur des tableaux terminés, et aucune parole des peintres sur la méthode n’y est citée."
+		}
+	]
+}

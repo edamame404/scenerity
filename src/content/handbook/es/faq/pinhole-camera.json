@@ -1,0 +1,25 @@
+{
+	"_source": "91e1f3c2b83a",
+	"items": [
+		{
+			"q": "¿Por qué se ve la imagen al revés en una cámara estenopeica?",
+			"a": "La luz viaja en línea recta, y toda tiene que pasar por el mismo agujero diminuto. La que viene de la copa de un árbol baja por el agujero y cae en la parte baja de la pared del fondo, y la que viene del pie del árbol cae en la parte alta. La izquierda y la derecha se cambian de la misma manera."
+		},
+		{
+			"q": "¿Qué diferencia hay entre una cámara estenopeica y una cámara oscura?",
+			"a": "Las dos dejan entrar la luz por una abertura pequeña en un espacio oscuro, donde aparece una imagen cabeza abajo. La cámara oscura sirve sobre todo para mirar esa imagen o calcarla, y la estenopeica la registra en papel fotográfico o película. Según [Wikipedia](https://en.wikipedia.org/wiki/Pinhole_camera), las cámaras oscuras con lente eran ayudas para dibujar muy populares en el siglo XVII, y las primeras cámaras fotográficas se construyeron según ese modelo."
+		},
+		{
+			"q": "¿Puedo convertir una cámara digital en una cámara estenopeica?",
+			"a": "Sí, si se le puede quitar el objetivo. En su lugar se pone un estenopo, comprado o hecho en casa, en una cámara con espejo o sin él. Ves cada resultado al momento y encuentras el tiempo probando. Entra tan poca luz por el agujero que la cámara tiene que estar quieta, y la imagen sigue siendo poco nítida."
+		},
+		{
+			"q": "¿Puedo hacer una foto estenopeica sin cuarto oscuro?",
+			"a": "Sí, hay una manera lenta: la luz intensa oscurece el papel fotográfico por sí sola, sin revelador. Una lata con ese papel se queda al aire libre durante días o meses, y muestra el recorrido del sol y las cosas quietas que hay alrededor. Los pasos están en [meses en una sola imagen](handbook:months-in-one-picture). Para las exposiciones cortas corrientes, el papel hay que revelarlo con productos químicos."
+		},
+		{
+			"q": "¿Puedo ver un eclipse de sol con un estenopo?",
+			"a": "Sí, si miras la imagen que proyecta el agujero y no diriges los ojos al sol. La [NASA](https://science.nasa.gov/eclipses/safety/) lo describe así: ponte con el sol a la espalda y deja que su luz pase por un agujero pequeño en una cartulina y caiga sobre una superficie que tengas delante. Allí aparece una imagen pequeña del sol. No mires al sol por el agujero."
+		}
+	]
+}

@@ -2,13 +2,15 @@
 
 Kriegsfotografie hält bewaffnete Konflikte fest und das, was sie mit Menschen und Orten machen. Dazu gehören auch Krankenhäuser, leere Straßen und die Jahre danach.
 
-Hier wird kein Kriegsfoto gezeigt. Auf manchen der verlinkten Seiten sind Bilder von verletzten oder toten Menschen zu sehen. Über die Fotografinnen und Fotografen, die Russlands Krieg gegen die Ukraine festhalten, gibt es [einen eigenen Artikel](handbook:ukrainian-war-photographers).
+Die Kriegsfotos, die hier gezeigt werden, stammen von 1855, und niemand darauf ist verletzt. Auf manchen der verlinkten Seiten sind Bilder von verletzten oder toten Menschen zu sehen. Über die Fotografinnen und Fotografen, die Russlands Krieg gegen die Ukraine festhalten, gibt es [einen eigenen Artikel](handbook:ukrainian-war-photographers).
 
 [[window]]
 
 ## Wie es anfing
 
 1855 arbeitete [Roger Fenton](https://blogs.loc.gov/picturethis/2017/03/witness-to-history-roger-fentons-photographs-of-the-crimean-war/) auf der Krim mit einem Wagen, der ihm als Dunkelkammer diente. Seine Belichtungszeiten waren zu lang für Kampfszenen, und die Toten ließ er weg. 1862 fotografierte Alexander Gardner in den Vereinigten Staaten [das Schlachtfeld am Antietam](https://www.nps.gov/anti/learn/historyculture/photography.htm), bevor die Toten begraben waren. Zeitungen konnten noch keine Fotos drucken, deshalb sahen ihre Leser Holzschnitte.
+
+[[van]]
 
 Später kamen Fotografen näher heran:
 
@@ -25,6 +27,9 @@ Ein Foto kann zeigen, dass etwas da war, und andere können es später als Bewei
 Die Begriffe erklärt der Artikel [Echt, bearbeitet oder generiert](handbook:real-edited-or-generated).
 
 - **Sehr wahrscheinlich arrangiert.** Fenton machte [zwei Bilder derselben Straße](https://publicdomainreview.org/collection/roger-fenton-valley-of-the-shadow-of-death/), eins mit Kanonenkugeln darauf und eins ohne. Kleine Steine am Hang sprechen dafür, dass das Bild mit den Kugeln das zweite war. Wer sie bewegt hat, ist nicht bekannt.
+
+[[road]]
+
 - **Arrangiert, mit falscher Bildunterschrift.** 1863 [trugen Gardner und Timothy O'Sullivan bei Gettysburg einen toten Soldaten](https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter/) an eine andere Stelle und fotografierten ihn noch einmal. Das US-Nationalarchiv nennt die Geschichte in der Bildunterschrift unmöglich.
 - **Nicht geklärt.** Capas „The Falling Soldier“ von 1936 (auf Deutsch auch „Loyalistischer Soldat im Moment seines Todes“) wurde lange Cerro Muriano zugeordnet. Der Forscher José Manuel Susperregui [verglich die Hügel](https://www2.oberlin.edu/faculty/sfaber/FallingSoldier.pdf), verlegt das Bild in die Nähe von Espejo und hält es für gestellt. Eine Kuratorin von Capas Archiv war 2009 [nicht überzeugt](https://www.nzherald.co.nz/world/battlelines-redrawn-over-war-photo/6QUGVWPHAYLNXWZ3W7RLAONOYQ/). Dass das Bild gestellt wurde, ist nicht bewiesen.
 - **Echt, Urheber umstritten.** Niemand bezweifelt „The Terror of War“ (Der Schrecken des Krieges), aufgenommen 1972 in Vietnam. Die Associated Press [nennt weiterhin Nick Ut als Fotografen](https://ny1.com/nyc/all-boroughs/ap-top-news/2025/05/06/associated-press-finds-no-definitive-evidence-to-change-credit-for-famous-vietnam-war-photo). World Press Photo [setzte diese Zuschreibung 2025 aus](https://www.worldpressphoto.org/news/2025/authorship-attribution-suspended-for-the-terror-of-war). Die Organisation erklärte, zwei andere Fotografen könnten an einer wahrscheinlicheren Stelle gestanden haben, schrieb das Bild aber keinem von beiden zu.

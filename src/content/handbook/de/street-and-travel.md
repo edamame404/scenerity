@@ -18,6 +18,8 @@ In beiden Fällen können Sie die Schärfe vorher auf eine feste Entfernung eins
 
 **Unbemerkt bleiben.** Die Menschen machen weiter mit dem, was sie gerade tun. Für den Anfang schlägt die Fotografin im Artikel von Fujifilm vor, weiter weg zu stehen, nach Geometrie zu suchen oder Menschen als dunkle Formen zu zeigen. Werden Menschen nervös, sagt National Geographic, fragen Sie oder gehen Sie weiter.
 
+[[paris]]
+
 Das Recht ist eine eigene Frage und von Land zu Land verschieden. [Fremde fotografieren](handbook:photographing-strangers) gibt einige der Texte wieder.
 
 ## Jenseits der bekanntesten Ansicht
@@ -43,6 +45,8 @@ Etwas nah an der Kamera und etwas weit weg geben dem Foto auch [Tiefe](handbook:
 - Wer fragt, beendet damit meist den ungestellten Moment.
 - Wer unbemerkt bleibt, hat dem Menschen im Bild keine Wahl gelassen.
 - Ohne die bekannte Ansicht ist der Ort vielleicht schwerer zu erkennen.
+
+[[winter]]
 
 ## Was darüber bekannt ist
 

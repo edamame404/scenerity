@@ -1,5 +1,5 @@
 {
-	"_source": "66eae5a036d9",
+	"_source": "1aa1ebaa6413",
 	"title": "Espiral áurea",
 	"summary": "Una curva que se hace unas 1,6 veces más ancha con cada cuarto de vuelta. El motivo va cerca de su centro. En la única prueba con fotos que se ha encontrado, no tuvo ninguna ventaja.",
 	"figures.positions.steps.0.label": "Abajo a la derecha",
@@ -24,5 +24,7 @@
 	"figures.stairs.edit": "un recorte, con el mismo formato.",
 	"figures.stairs.caption": "Una escalera que gira, con la espiral encima. La curva de la escalera no se ha medido, así que esta página no la llama áurea.",
 	"figures.gull.alt": "Una gaviota de pie sobre un letrero amarillo que dice «Genève Pâquis», con una espiral áurea dibujada sobre la foto. La espiral se enrolla sobre el ala plegada de la gaviota.",
-	"figures.gull.caption": "El centro de la espiral cae en el ala plegada de la gaviota. La parte exterior de la curva cruza el cielo y la orilla lejana, y allí nada de la escena la sigue."
+	"figures.gull.caption": "El centro de la espiral cae en el ala plegada de la gaviota. La parte exterior de la curva cruza el cielo y la orilla lejana, y allí nada de la escena la sigue.",
+	"figures.nautilus.alt": "La concha de un nautilo cortada por la mitad. Sus cámaras giran alrededor de un pequeño centro situado arriba a la izquierda y se hacen más grandes con cada vuelta, y a la derecha queda una abertura ancha y vacía. La espiral dibujada empieza en la punta exterior de la abertura, pasa bastante por dentro del borde exterior de la concha y corta las cámaras.",
+	"figures.nautilus.caption": "La concha de un nautilo cortada por la mitad, con una espiral áurea dibujada desde la punta exterior de la abertura hasta el centro. Con cada vuelta completa, la distancia del borde de esta concha al centro se hace unas tres veces mayor, según se ha medido en esta foto. En la espiral áurea se hace casi siete veces mayor."
 }

@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Is a low key photo the same as an underexposed one?",
+			"a": "No, low key is the name of a look: most of the picture is dark. The name doesn't say that anything went wrong with the light. A photo is often called underexposed when its dark parts have lost their detail and look almost black. How the amount of light is set is in the article on [exposure](handbook:exposure)."
+		},
+		{
+			"q": "Why is the shade in my photo much darker than I saw it?",
+			"a": "Your eyes partly discount a shadow, and a camera records the light as it arrives. Open shade gets about an eighth of the light that falls in full sun. A scene that seemed even while you stood there can therefore come back as bright patches and dark ones. The step from the eye to the camera is our own reasoning."
+		},
+		{
+			"q": "What does chiaroscuro mean?",
+			"a": "Chiaroscuro is [the painters' word](https://www.tate.org.uk/art/art-terms/c/chiaroscuro) for a strong play of light and dark, from the Italian for light-dark. In [Christ before the High Priest](https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest) by Gerrit van Honthorst, one candle lights two faces and not much else."
+		},
+		{
+			"q": "Do dark photos always look sad?",
+			"a": "No, darkness can also feel warm or quiet. In studies from 2013 brighter versions of neutral pictures were rated more positively than darker ones. In [a thesis from 2015](https://engagedscholarship.csuohio.edu/etdarchive/379/) the dark version of a film brought more unease and, to the author's surprise, stronger happy feelings too. Only the summaries of both were read, and no test of whole photographs was found."
+		}
+	]
+}

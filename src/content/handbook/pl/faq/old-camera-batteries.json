@@ -1,0 +1,21 @@
+{
+	"_source": "21389e57b8b5",
+	"items": [
+		{
+			"q": "Czy zamiast PX625 można włożyć LR44?",
+			"a": "Źródła nie są zgodne, a odczyt światłomierza może być błędny: LR44 daje 1,5 wolta, a światłomierz budowano pod 1,35. Sklep z aparatami Kamerastore twierdzi, że 1,5 wolta większości ludzi wystarcza, i podaje LR44 do adaptera MR-9, który obniża napięcie. Instrukcja aparatu Olympus OM-1 mówi, że nie wolno używać zamienników. Na żadnej z tych stron nie podano pomiarów."
+		},
+		{
+			"q": "Czy stary aparat na kliszę działa bez baterii?",
+			"a": "Niektóre tak. W aparacie Olympus OM-1 bateria zasila tylko światłomierz, więc aparat robi zdjęcia także zupełnie bez niej, a światło mierzy się inaczej. W innych aparatach bateria może robić więcej i mówi o tym instrukcja. Dwa [automatyczne aparaty na kliszę](handbook:automatic-film-cameras) opisane na tej stronie potrzebują baterii."
+		},
+		{
+			"q": "Jak sprawdzić, czy aparat był na baterię rtęciową?",
+			"a": "Poszukaj typu w instrukcji albo na pokrywce baterii. PX625, PX13 albo 1,35 wolta wskazuje na baterię rtęciową. Photographic Historical Society of New England pisze, że tego typu używała większość ówczesnych aparatów ze światłomierzem. Wymienia modele Canon FTb, Olympus OM-1, Nikon Photomic i Minolta SRT, a o aparatach Pentax Spotmatic, oprócz modelu F, mówi, że używały innej, PX400."
+		},
+		{
+			"q": "Co zrobić ze starą baterią rtęciową z aparatu?",
+			"a": "Oddaj ją do punktu zbiórki baterii, a do tego czasu trzymaj z dala od dzieci. Rtęć jest trująca. Amerykańska agencja ochrony środowiska EPA pisze, że gdy baterie guzikowe spala się lub zakopuje razem z innymi odpadami, zawarta w nich rtęć może się dostać do powietrza lub wód gruntowych."
+		}
+	]
+}

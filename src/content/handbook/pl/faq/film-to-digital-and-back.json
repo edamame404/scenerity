@@ -1,0 +1,21 @@
+{
+	"_source": "77af5fefa4c7",
+	"items": [
+		{
+			"q": "Co to znaczy „naświetlać na cienie”?",
+			"a": "Mierzysz światło w tej ciemnej części sceny, na której ci zależy, i według niej ustawiasz aparat. Na kliszy negatywowej ciemne miejsce, które dostało za mało światła, zawiera niewiele albo nic i skan tego nie doda. Wyjątkiem jest klisza slajdowa, bo łatwo traci jasne miejsca. Ludzie uczą się tego jako nawyku, a nie znaleźliśmy strony producenta aparatów, która podawałaby to jako zasadę."
+		},
+		{
+			"q": "Dlaczego na kliszy widać chmury, a na zdjęciu cyfrowym niebo jest białe?",
+			"a": "Matryca ma twardą granicę i niebo jaśniejsze od niej pozostaje w pliku puste. Klisza negatywowa dobrze znosi nadmiar światła: dla swojej Gold 200 Kodak podaje zakres do trzech stopni za dużo, a jeden stopień to dwa razy więcej światła. Klisza slajdowa ma znacznie mniej zapasu i też łatwo traci jasne miejsca. W aparacie cyfrowym [histogram](handbook:histogram-and-clipping) pokazuje po pierwszym zdjęciu, czy niebo przepadło."
+		},
+		{
+			"q": "Czy można ćwiczyć fotografię analogową aparatem cyfrowym?",
+			"a": "Tak, można się przyzwyczaić do pracy z jednym ISO i jednym ustawieniem koloru. Ustaw na cały dzień stałe ISO i balans bieli, tak jak zrobiłaby to jedna rolka kliszy, i nie patrz na ekran. Jasne miejsca i tak wyjdą inaczej, bo matryca traci je powyżej twardej granicy, a klisza negatywowa ma tam większy zapas. Jak odczytać scenę bez ekranu, opisuje artykuł o [pomiarze światła bez podglądu](handbook:light-without-preview)."
+		},
+		{
+			"q": "Czy aparat na kliszę zapisuje ustawienia zdjęć?",
+			"a": "Większość starszych tego nie robi. Jeśli chcesz później wiedzieć, co było ustawione, zapisuj podczas fotografowania numer klatki, przysłonę i czas. Z takimi notatkami możesz porównać skany jednej sceny sfotografowanej z różną ilością światła."
+		}
+	]
+}

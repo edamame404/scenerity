@@ -22,6 +22,8 @@ Przezroczyste szkło widać głównie dzięki jego krawędziom. Ich wygląd zale
 
 **Ciemne tło.** Ustaw po obu stronach, trochę za szkłem, oświetlony biały karton. Krawędzie staną się jasne (biała linia) i łatwiej zobaczyć, że szkło jest okrągłe.
 
+[[glassware]]
+
 W obu przypadkach pilnuj, żeby lampa nie świeciła prosto na szkło.
 
 [[bottles]]

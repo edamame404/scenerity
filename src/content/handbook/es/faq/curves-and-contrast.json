@@ -1,0 +1,25 @@
+{
+	"_source": "a5e0d81f3105",
+	"items": [
+		{
+			"q": "¿Qué efecto tiene una curva en S en una foto?",
+			"a": "Da más contraste a los tonos medios y quita algo a los más oscuros y a los más claros. La línea es empinada en el centro y plana en los dos extremos, como la letra S. En el tramo empinado, el grano y el ruido se refuerzan junto con el detalle."
+		},
+		{
+			"q": "¿Cuál es la diferencia entre niveles y curvas?",
+			"a": "Los niveles tienen tres controles, para el negro, para el blanco y para los tonos medios, mientras que una curva te deja poner puntos en cualquier lugar de la línea. Por eso, con una curva puedes mover solo los tonos que elijas. Las dos herramientas coinciden en parte: llevar hacia dentro los controles del negro y del blanco en los niveles hace lo mismo que hacer más empinada una curva recta."
+		},
+		{
+			"q": "¿Cómo consigo un aspecto mate, con los negros lavados?",
+			"a": "Levanta el extremo inferior izquierdo de la curva, y el negro se convierte en gris. Cuanto más sube ese extremo, más pálidas quedan las partes más oscuras. El resto de la línea se vuelve más plano, así que la foto también pierde algo de contraste."
+		},
+		{
+			"q": "¿Por qué mi foto se ve apagada y sin fuerza?",
+			"a": "Puede que sus tonos claros y oscuros estén muy juntos, y eso es lo que significa poco contraste. Un control de contraste los separa en todas partes a la vez, y una curva mueve solo los tonos que elijas. No a todo el mundo le gusta la misma cantidad: en un estudio de 2024 con 22 personas, un grupo prefería menos contraste, otro mucho más y otro se quedaba cerca del original."
+		},
+		{
+			"q": "¿Por qué los colores se vuelven más fuertes cuando subo el contraste?",
+			"a": "Una curva que mueve a la vez el rojo, el verde y el azul suele cambiar también la fuerza de los colores. Algunos programas tienen una curva aparte solo para la claridad de los tonos. Los colores también se pueden volver a debilitar con la [saturación](handbook:colour-sliders)."
+		}
+	]
+}

@@ -18,6 +18,8 @@ Nos dois casos, você pode ajustar o foco antes para uma distância fixa. [Focar
 
 **Passar despercebido.** As pessoas continuam o que estavam fazendo. Para começar, a fotógrafa do artigo da Fujifilm sugere ficar mais longe, procurar geometria ou mostrar as pessoas como formas escuras. Se as pessoas ficarem nervosas, diz a National Geographic, pergunte ou siga em frente.
 
+[[paris]]
+
 A lei é outra questão e muda de um país para outro. [Fotografar desconhecidos](handbook:photographing-strangers) resume alguns dos textos.
 
 ## Além da vista mais conhecida
@@ -43,6 +45,8 @@ Algo perto da câmera e algo distante também dão [profundidade](handbook:layer
 - Perguntar costuma acabar com o momento espontâneo.
 - Passar despercebido significa que a pessoa não pôde opinar.
 - Deixar de fora a vista conhecida pode tornar o lugar mais difícil de reconhecer.
+
+[[winter]]
 
 ## O que se sabe sobre isso
 

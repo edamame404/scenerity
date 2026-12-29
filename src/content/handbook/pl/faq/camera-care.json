@@ -1,0 +1,25 @@
+{
+	"_source": "4f6ffbdd474a",
+	"items": [
+		{
+			"q": "Czy można czyścić obiektyw alkoholem?",
+			"a": "Tylko w skrajnych przypadkach, według Olympusa, i to spirytusem skażonym na bawełnianej szmatce. Łatwo się pali, więc trzymaj go z dala od ognia. Na odciski palców Nikon zaleca odrobinę płynu do obiektywów na miękkiej ściereczce, po zdmuchnięciu kurzu. Trzymaj alkohol z dala od obudowy aparatu: Fujifilm ostrzega, że może odbarwić lub zniekształcić skórzaną okleinę."
+		},
+		{
+			"q": "Czy pleśń w obiektywie da się usunąć?",
+			"a": "Czasami, tam, gdzie da się dotrzeć do szkła. Według [Wikipedii](https://en.wikipedia.org/wiki/Lens_fungus) z takich powierzchni można w niektórych przypadkach usunąć pleśń, ale jej kwasy mogły już trwale uszkodzić szkło lub powłokę. Wilgoć pomaga jej rosnąć, więc Nikon odradza przechowywanie aparatu w miejscu bez przewiewu albo przy wilgotności względnej powyżej 60%."
+		},
+		{
+			"q": "Co zrobić, gdy aparat zmoknie?",
+			"a": "Od razu wytrzyj go do sucha miękką, suchą ściereczką, jak radzi Fujifilm. Jeśli woda była słona, Nikon zaleca przetrzeć aparat ściereczką lekko zwilżoną słodką wodą, a potem dobrze go osuszyć. [Nikon ostrzega też](https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html), że od wody w środku mechanizm rdzewieje, a naprawa może być droga albo niemożliwa. Przeczytane instrukcje nie mówią, co zrobić w domu z przemoczonym aparatem, więc zapytaj w serwisie."
+		},
+		{
+			"q": "Dlaczego na mrozie bateria w aparacie szybciej się rozładowuje?",
+			"a": "W niskiej temperaturze bateria oddaje mniej ładunku i pokazuje to wskaźnik w aparacie. [Nikon radzi](https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html) wychodzić z pełną baterią, a zapasową trzymać w ciepłym miejscu, żeby można je było zamienić. Zimna bateria może po ogrzaniu odzyskać część ładunku."
+		},
+		{
+			"q": "Skąd plamka w tym samym miejscu na wszystkich zdjęciach?",
+			"a": "Może to być kurz na matrycy. Żeby to sprawdzić, zrób kilka zdjęć równomiernie jasnej ściany, powiększ je i zobacz, czy plamka jest wciąż w tym samym miejscu. Fujifilm X-T3 potrafi strząsnąć kurz poleceniem z menu. Jeśli plamka zostanie, Nikon zaleca zostawić czyszczenie serwisowi, a obie firmy przestrzegają przed dotykaniem matrycy pędzelkiem."
+		}
+	]
+}

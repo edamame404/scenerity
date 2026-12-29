@@ -1,5 +1,5 @@
 {
-	"_source": "06d306ccb805",
+	"_source": "17693c8a3c49",
 	"title": "Obturador mecánico y electrónico",
 	"summary": "Un obturador electrónico puede ser silencioso y en algunas cámaras alcanza tiempos más cortos, y puede curvar lo que se mueve o dejar franjas bajo las lámparas. Uno mecánico se oye y se desgasta.",
 	"figures.rows.steps.0.label": "Primeras filas",
@@ -15,5 +15,7 @@
 	"figures.tower.alt": "Un campanario de ladrillo contra un cielo azul. Un contorno discontinuo de la misma torre se inclina hacia la derecha: coincide con la torre en el borde inferior y se separa de ella hacia arriba.",
 	"figures.tower.caption": "El contorno discontinuo imita la inclinación. La torre podría verse así si la cámara girara hacia la derecha mientras las filas se leen de arriba abajo. La foto en sí no ha cambiado.",
 	"figures.blades.alt": "Un aerogenerador de palas rectas. Dos curvas discontinuas parten del centro del rotor: la izquierda se curva por debajo de la pala izquierda, y la derecha sube por encima de la pala derecha.",
-	"figures.blades.caption": "Las curvas discontinuas están calculadas. Muestran dos palas que giran 120 grados en el sentido de las agujas del reloj mientras la imagen se lee de arriba abajo. El giro está exagerado para que la curvatura se vea con facilidad. Las palas de la foto son rectas."
+	"figures.blades.caption": "Las curvas discontinuas están calculadas. Muestran dos palas que giran 120 grados en el sentido de las agujas del reloj mientras la imagen se lee de arriba abajo. El giro está exagerado para que la curvatura se vea con facilidad. Las palas de la foto son rectas.",
+	"figures.sign.alt": "Una señal de tráfico en un poste gris, cerca de la cámara. El poste está inclinado, y su extremo de arriba queda muy a la izquierda de su pie. Detrás hay montones de tierra, árboles y un edificio gris y bajo de paredes verticales, bajo un cielo azul.",
+	"figures.sign.caption": "El poste de la señal de tráfico está inclinado, y el edificio que hay mucho más atrás está derecho. El fotógrafo escribe que hizo la foto desde un vehículo que pasaba por delante y que la señal parece inclinada por el rolling shutter. El poste sale inclinado incluso con un tiempo de exposición muy corto, de alrededor de 1/3400 de segundo según los datos del archivo de la foto."
 }

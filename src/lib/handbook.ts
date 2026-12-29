@@ -9,6 +9,7 @@ import samples from '../data/handbook-samples.json';
 import settings from '../data/handbook-settings.json';
 import shotFiles from '../data/handbook-shots.json';
 import works from '../data/handbook-works.json';
+import dates from '../data/handbook-dates.json';
 import shotWords from '../../scripts/handbook/shots.json';
 import { LANGS, type Lang } from '../i18n';
 import { photoWords } from '../album-words';
@@ -90,7 +91,7 @@ export function picture(ref: string) {
 	}
 	if (ref.startsWith('work:')) {
 		const [w, h] = workOf(ref).size, src = `/photos/handbook/works/${ref.slice(5)}`;
-		return { src: marked(`${src}-tile.webp`), srcset: `${marked(`${src}-tile.webp`)} 900w, ${marked(`${src}-full.webp`)} ${w}w`, w, h, photo: ref, edit: false };
+		return { src: marked(`${src}-tile.webp`), srcset: `${marked(`${src}-tile.webp`)} ${Math.min(900, w)}w, ${marked(`${src}-full.webp`)} ${w}w`, w, h, photo: ref, edit: false };
 	}
 	const d = (sizes as Record<string, number[]>)[ref];
 	if (!d) throw new Error(`Handbook: no photo "${ref}" on the site`);
@@ -107,12 +108,44 @@ export function shotOf(ref: string) {
 }
 /** A work by somebody else: who made it, when, who keeps it and on what terms. Names that differ from language to language are written as { en, uk, de, ... }. */
 export function workOf(ref: string) {
-	const work = (works as Record<string, { size: number[]; by: string | Said; title: string | Said; year: number | Said; credit: string | Said; licence: string; url: string }>)[ref.slice(5)];
+	const work = (works as Record<string, { size: number[]; by: string | Said; title: string | Said; year: number | Said; credit: string | Said; licence: string | Said; url: string }>)[ref.slice(5)];
 	if (!work) throw new Error(`Handbook: no work "${ref.slice(5)}" in src/data/handbook-works.json`);
 	return work;
 }
 /** "Public domain" as each language says it; the names of licences (CC0, CC BY 4.0) stay as they are. */
 export const FREE: Said = { en: 'Public domain', uk: 'Суспільне надбання', de: 'Gemeinfrei', es: 'Dominio público', fr: 'Domaine public', it: 'Pubblico dominio', pl: 'Domena publiczna', pt: 'Domínio público', ja: 'パブリックドメイン', zh: '公有领域' };
+/** The address of a licence, for search engines and for the line under the picture. */
+export const licenceUrl = (l: string) => {
+	if (l === FREE.en) return 'https://creativecommons.org/publicdomain/mark/1.0/';
+	if (l === 'CC0') return 'https://creativecommons.org/publicdomain/zero/1.0/';
+	const m = /^CC (BY(?:-NC)?(?:-SA|-ND)?) (\d\.\d)$/.exec(l);
+	if (!m) throw new Error(`Handbook: the licence "${l}" has no address in src/lib/handbook.ts`);
+	return `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/`;
+};
+/** Whose picture it is and on what terms; null for the site's own photos. */
+export function rightsOf(photo: string, lang: Lang) {
+	if (!photo.startsWith('work:')) return null;
+	const k = workOf(photo); if (typeof k.licence === 'object') return null;   // a drawing of ours after a protected work
+	const say = (v: string | number | Said) => String(typeof v === 'object' ? v[lang] : v);
+	const en = typeof k.by === 'object' ? k.by.en : k.by, one = !/,|\band\b|\bor\b|\bafter\b|attributed|unknown|company|research|& Co|\d/i.test(en);   // one named person, not a group, a firm or "after" somebody
+	return { by: say(k.by), one, title: say(k.title), credit: say(k.credit), licence: licenceUrl(k.licence) };
+}
+
+const asked = Object.fromEntries(Object.entries(import.meta.glob<{ items: { q: string; a: string }[] }>('../content/handbook/*/faq/*.json', { eager: true, import: 'default' })).map(([f, v]) => [f.slice('../content/handbook/'.length, -'.json'.length), v.items]));
+/** The questions and answers under an article: src/content/handbook/<lang>/faq/<slug>.json */
+export function questions(lang: Lang, slug: string) {
+	const items = asked[`${lang}/faq/${slug}`];
+	if (!items?.length && !PARTIAL) throw new Error(`Handbook: ${lang}/faq/${slug}.json is missing`);
+	return lang === 'en' ? (items ?? []).map((x) => ({ q: curly(x.q), a: curly(x.a) })) : items ?? [];
+}
+/** Printer's quotation marks, which the article text gets from Markdown. Addresses of links stay as they are. */
+const curly = (t: string) => t.replace(/\]\([^)]*\)|(^|[\s(\[])"|"|'/g, (m, before) => (m[0] === ']' ? m : m === "'" ? '’' : before !== undefined ? `${before}“` : '”'));
+/** When an article was published and last changed: src/data/handbook-dates.json, written by scripts/handbook/dates.mjs */
+export function datesOf(slug: string) {
+	const d = (dates as Record<string, { published: string; modified: string }>)[slug];
+	if (!d) throw new Error(`Handbook: no dates for "${slug}". Run node scripts/handbook/dates.mjs`);
+	return d;
+}
 /** What a photo of an album or a shot shows, in one language. */
 export async function altOf(photo: string, lang: Lang) {
 	if (photo.startsWith('shot:')) return shotOf(photo).alt[lang];

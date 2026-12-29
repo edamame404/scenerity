@@ -1,5 +1,5 @@
 {
-	"_source": "5c3be0262d7a",
+	"_source": "39d6825fdbe1",
 	"title": "Rabatment",
 	"summary": "W jeden koniec kadru wpisuje się kwadrat, a jego wewnętrzny bok staje się miejscem dla głównego motywu albo dla krawędzi. W kadrze 3:2 ten bok wypada na linii trójpodziału.",
 	"figures.squares.steps.0.label": "Prawy kwadrat",
@@ -37,5 +37,7 @@
 	"figures.boardwalk.edit": "odcięto pasy u góry i u dołu. Przycięty kadr zachowuje 87% opublikowanego zdjęcia.",
 	"figures.boardwalk.caption": "Linia to wewnętrzny bok kwadratu na prawym końcu. Niższy kadr ma mniejszy kwadrat, więc linia przesuwa się w prawo, w stronę krawędzi desek. Woda i trzciny wypełniają prawie cały kwadrat.",
 	"figures.clock.alt": "Duży zegar i rzędy małych dzwonków na jasnej ścianie nad ciemnym przejściem. Narysowano dwie poziome linie: górną tuż nad spoiną pod zegarem, dolną tam, gdzie kończy się jasna ściana.",
-	"figures.clock.caption": "Na zdjęciu pionowym kwadraty leżą na górze i na dole. Górny kwadrat kończy się tam, gdzie kończy się jasna ściana. Dolny zaczyna się tuż nad spoiną pod zegarem."
+	"figures.clock.caption": "Na zdjęciu pionowym kwadraty leżą na górze i na dole. Górny kwadrat kończy się tam, gdzie kończy się jasna ściana. Dolny zaczyna się tuż nad spoiną pod zegarem.",
+	"figures.giotto.alt": "Stare czarno-białe zdjęcie malowidła ściennego. Pośrodku brodaty mężczyzna w koronie siedzi na wysokim tronie pod daszkiem wspartym na kolumnach. Po lewej stoi czterech mężczyzn w długich szatach. Po prawej widać duży ogień, zakonnika z aureolą i drugiego zakonnika. Narysowano dwie pionowe linie: jedna biegnie wzdłuż lewej kolumny tronu, druga tuż przy prawej kolumnie, po jej wewnętrznej stronie.",
+	"figures.giotto.caption": "„Święty Franciszek przed sułtanem”, prawdopodobnie to malowidło, o którym pisze The Art History Project. Linie to wewnętrzne boki dwóch kwadratów: jedna biegnie wzdłuż lewej kolumny tronu, druga stoi tuż obok prawej. Uwzględniono tu tylko scenę, bez jej malowanego obramowania, a razem z nim linie wypadłyby w innych miejscach."
 }

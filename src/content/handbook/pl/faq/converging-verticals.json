@@ -1,0 +1,25 @@
+{
+	"_source": "776f2459b24e",
+	"items": [
+		{
+			"q": "Dlaczego budynki na zdjęciach wyglądają, jakby przewracały się do tyłu?",
+			"a": "Bo aparat był skierowany w górę. Góra ściany jest wtedy dalej wzdłuż kierunku patrzenia i wychodzi mniejsza, więc ściany zbliżają się do siebie ku górze. Gdy aparat jest trzymany poziomo, pionowe ściany pozostają na zdjęciu równoległe."
+		},
+		{
+			"q": "Na czym polega korekcja perspektywy?",
+			"a": "Korekcja perspektywy (keystone correction) rozciąga zdjęcie w obróbce, aż pochylone ściany staną się równoległe. Rozciągnięte zdjęcie ma skośne krawędzie, które się obcina, a drobne szczegóły na dalszym końcu budynku stają się bardziej miękkie. Po zwykłym rozciągnięciu budynek może wyglądać na przysadzisty, dlatego niektóre programy korygują także wysokość. W darmowym programie darktable możesz narysować linie wzdłuż ścian albo pozwolić, żeby program sam ich poszukał."
+		},
+		{
+			"q": "Do czego służy obiektyw z przesuwem?",
+			"a": "Obiektyw z przesuwem (shift) można przesunąć w górę, podczas gdy aparat pozostaje w poziomie. Góra budynku wchodzi wtedy w kadr, a ściany są nadal równoległe, więc później niczego nie trzeba rozciągać. Bez takiego obiektywu możesz trzymać aparat poziomo, zostawić na zdjęciu nadmiar ziemi i potem go odciąć."
+		},
+		{
+			"q": "Czy ściany na zdjęciu muszą być całkiem pionowe?",
+			"a": "O tym decydujesz ty. W instrukcji programu darktable napisano, że korekta na 80 lub 90% może czasem wyglądać naturalniej. W [badaniu z 2014 roku](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf) ludzie wybierali wyprostowaną wersję w 75 lub 80% porównań, a w przypadku kilku zdjęć oryginał podobał się tak samo albo bardziej. Program, który prostował zdjęcia, stworzyli sami autorzy badania."
+		},
+		{
+			"q": "Ile zdjęcia tracę przy prostowaniu ścian?",
+			"a": "To zależy od tego, jak mocno pochylają się ściany. Ze zdjęcia katedry w tym artykule po pełnej korekcie mogłoby zostać około 71%, a małe iglice po obu stronach zostałyby ucięte. Jeśli planujesz później wyprostować zdjęcie, zostaw podczas fotografowania więcej miejsca wokół budynku."
+		}
+	]
+}

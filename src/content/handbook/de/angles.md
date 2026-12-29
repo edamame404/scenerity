@@ -51,7 +51,11 @@ Zwei weitere Winkel begegnen einem oft. In einem Dreieck mit gleich langen Seite
 
 Menschen schätzen einen Winkel gut ein, wenn eine Linie fast waagerecht oder senkrecht ist, und [weniger gut, wenn sie schräg liegt](https://doi.org/10.1037/h0033117). Bei 45 Grad waren die Fehler zwei- bis viermal so groß. Ein Quadrat und [dasselbe Quadrat, auf eine Ecke gestellt](https://archive.org/details/analysisofsensat00machuoft/page/106/mode/1up), haben gleiche Winkel, und trotzdem sehen Menschen darin zwei verschiedene Figuren.
 
+[[squares]]
+
 In einer Studie mit [acht Gemälden von Mondrian](https://doi.org/10.1068/p2352) gefielen sie den Menschen besser, wenn die Linien darin parallel zu den Bildrändern verliefen. Für diese Seite wurde nur die Zusammenfassung (Abstract) gelesen.
+
+[[mondrian]]
 
 Es wurde keine Studie gefunden, die eine Wirkung zeigt, wenn etwas auf einem Foto an der Diagonale ausgerichtet ist.
 

@@ -1,0 +1,21 @@
+{
+	"_source": "40a77e0046f9",
+	"items": [
+		{
+			"q": "¿Cómo encuentro las líneas del rabatimiento en mi foto?",
+			"a": "Abre la herramienta de recorte, elige el formato 1:1 y lleva el cuadrado a un extremo de la foto. El lado interior del cuadrado es una de las líneas. Llévalo al otro extremo para ver la segunda y luego cancela el recorte. En una foto 3:2, la cuadrícula de los tercios muestra las mismas líneas."
+		},
+		{
+			"q": "¿Es lo mismo el rabatimiento que la regla de los tercios?",
+			"a": "En una foto 3:2 las líneas son las mismas, y en otros formatos se separan. Los [tercios](handbook:rule-of-thirds) están en los mismos porcentajes en cualquier encuadre. Los lados de los cuadrados se desplazan: en una foto 4:3 caen sobre los cuartos, y en una 16:9, alrededor del 44 y del 56 %, cerca del centro."
+		},
+		{
+			"q": "¿Funciona el rabatimiento en una foto vertical?",
+			"a": "Sí, los dos cuadrados quedan entonces en la parte de arriba y en la de abajo del encuadre. Sus lados interiores son líneas horizontales, así que un límite como el final de un muro puede ir sobre una de ellas. En una foto 3:2 vertical, las líneas están a un tercio y a dos tercios de la altura."
+		},
+		{
+			"q": "¿Qué pintores usaron el rabatimiento?",
+			"a": "La web The Art History Project dice que los artistas lo han usado al menos desde principios del Renacimiento, y muestra una pintura de Giotto. Wikipedia señala los cuadrados en obras de Monet, Rembrandt y Caillebotte. Son interpretaciones posteriores de cuadros terminados, y allí no se cita ninguna palabra de los pintores sobre el método."
+		}
+	]
+}

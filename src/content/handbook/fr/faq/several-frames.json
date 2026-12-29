@@ -1,0 +1,25 @@
+{
+	"_source": "8cf714762843",
+	"items": [
+		{
+			"q": "Comment fonctionne le mode nuit d’un téléphone ?",
+			"a": "Le téléphone recueille la lumière plus longtemps, aligne plusieurs vues et les fusionne, ce qui réduit le bruit. En 2018, les téléphones Pixel de Google prenaient jusqu’à 15 vues courtes à main levée ou 6 plus longues sur trépied. Les personnes qui traversent la scène pendant ce temps peuvent apparaître étalées ou en double."
+		},
+		{
+			"q": "Pourquoi des personnes apparaissent-elles deux fois sur ma photo HDR ?",
+			"a": "Elles ont bougé entre les vues que l’appareil a assemblées. Le HDR prend la même vue en plus sombre et en plus clair, et tout ce qui bouge entre-temps peut apparaître deux fois, s’étaler ou se briser au raccord. Pour des personnes en mouvement, vous pouvez désactiver le HDR et accepter qu’une fenêtre lumineuse ou un coin sombre perde des détails."
+		},
+		{
+			"q": "Pourquoi mon panorama est-il cassé par endroits ?",
+			"a": "Quelque chose a bougé entre les vues ou était trop près de l’appareil, et les bords n’ont donc pas coïncidé. Les fabricants mettent en garde contre les vagues, les cascades et les choses proches. Tournez l’appareil lentement et régulièrement, et gardez les coudes contre le corps ou utilisez un trépied."
+		},
+		{
+			"q": "Comment faire une double exposition sans qu’elle soit trop claire ?",
+			"a": "Donnez à chaque vue moins de lumière que n’en recevrait une photo seule, car la lumière des vues peut s’additionner. Canon propose un cran de moins pour deux vues. Chaque scène se voit le mieux là où l’autre est sombre, et s’efface là où l’autre est très claire. D’autres réglages font la moyenne des vues, ou ne gardent en chaque point que la plus claire ou la plus sombre. Certains appareils ne gardent que l’image assemblée : si vous voulez aussi les vues séparées, vérifiez donc le menu."
+		},
+		{
+			"q": "C’est quoi, le pixel shift ?",
+			"a": "Le pixel shift est un mode où l’appareil déplace son capteur de très petits pas entre les vues et les assemble en une seule photo plus détaillée. Sur un modèle, les fichiers atteignent 80 mégapixels sur trépied et 50 à main levée. Il convient aux scènes immobiles, car ce qui bouge entre les vues peut s’étaler ou apparaître deux fois."
+		}
+	]
+}

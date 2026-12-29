@@ -60,7 +60,7 @@ const others = LANGS.filter((l) => l !== 'en');
 		<meta property="og:locale" content={langInfo(lang).og} />
 		<meta property="og:title" content={full} />
 		<meta property="og:description" content={description} />
-		<meta name="robots" content="noai, noimageai" />
+		<meta name="robots" content="noai, noimageai, max-image-preview:large" />
 		<meta name="generator" content={Astro.generator} />
 		{ld.length > 0 && <script type="application/ld+json" is:inline set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}></script>}
 		{path === '/' && (
@@ -79,7 +79,6 @@ const others = LANGS.filter((l) => l !== 'en');
 		</script>
 	</head>
 	<body>
-		<WordField />
 		<header class="site-header">
 			<div class="wrap">
 				<a class="wordmark" href={href(lang, '/')}>Scenerity</a>
@@ -100,13 +99,14 @@ const others = LANGS.filter((l) => l !== 'en');
 		<main><slot /></main>
 		<footer class="site-footer">
 			<div class="wrap">
-				<p class="label rights">&copy; 2024-{new Date().getFullYear()} shkriabina. {L.rights}</p>
+				<p class="label rights" id="rights">&copy; 2024-{new Date().getFullYear()} shkriabina. {L.rights}</p>
 				<div class="label links">
 					{social.map((s) => <><a href={s.url} rel="me noopener" target="_blank">{s.name}</a><span aria-hidden="true"> / </span></>)}
 					<a href={href(lang, '/rss.xml')}>RSS</a>
 				</div>
 			</div>
 		</footer>
+		<WordField />
 		<script is:inline>
 		(function () {
 			var root = document.documentElement, btns = document.querySelectorAll('.mode button');

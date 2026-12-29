@@ -1,0 +1,21 @@
+{
+	"_source": "19ac1a01c120",
+	"items": [
+		{
+			"q": "Como escurecer só o céu em uma foto?",
+			"a": "Aplique um gradiente que seja forte em cima e vá sumindo em direção ao horizonte, ou use uma máscara que cubra só o céu. Um gradiente escurece também tudo o que se ergue acima do horizonte, como a copa das árvores. Uma máscara pode acompanhar o contorno delas, mas galhos e folhas demoram para ser contornados, e uma máscara automática pode deixar alguns de fora."
+		},
+		{
+			"q": "O que significam dodge e burn?",
+			"a": "Dodge é deixar uma parte da foto mais clara, e burn é deixar uma parte mais escura. As palavras vêm do laboratório fotográfico: fazer chegar menos luz a uma parte da cópia em papel a deixava mais clara, e dar mais luz a uma parte a deixava mais escura. Em um programa de edição, uma máscara com um ajuste mais claro ou mais escuro faz o mesmo trabalho."
+		},
+		{
+			"q": "Dá para perceber que uma foto foi editada?",
+			"a": "Às vezes. Em um estudo pela internet, 707 pessoas disseram se fotos de cenas reais tinham sido alteradas e acertaram em 66% das fotos, quando respostas ao acaso dariam 50%. Em um laboratório, 120 pessoas compararam uma foto com uma cópia editada e sabiam para qual objeto olhar. Uma mudança de cerca de um quarto de ponto nesse objeto bastou para três respostas certas em quatro (um ponto é o dobro ou a metade da luz)."
+		},
+		{
+			"q": "Dá para apagar uma pessoa ou um fio de uma foto?",
+			"a": "Uma ferramenta de retoque pode cobri-los, e o programa então preenche o lugar com algo que a câmera não registrou ali. Para fotos mostradas como registro, pode haver regras. O concurso World Press Photo permite remover a poeira do sensor e considera manipulação remover pequenos objetos, sombras ou marcas em um corpo."
+		}
+	]
+}

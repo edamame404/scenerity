@@ -10,7 +10,7 @@
 
 イェウヘン・マロレトカ（Evgeniy Maloletka）はベルジャンシクの出身で、2014年から戦争を撮っています。2022年2月、全面侵攻の約1時間前に、映像を撮るムスティスラウ・チェルノウ（Mstyslav Chernov、映画の日本公開時の表記はミスティスラフ・チェルノフ）、プロデューサーのヴァシリサ・ステパネンコ（Vasilisa Stepanenko）とともにマリウポリに着きました。3人はAP通信の仕事をしていて、包囲された街に残った[最後の国際メディアのジャーナリスト](https://www.pbs.org/wgbh/frontline/article/20-days-in-mariupol-filmmaker-q-and-a/)でした。チェルノウの話とマロレトカのインタビューによると、街を出たのは3月15日です。マロレトカ自身のサイトには3月11日のことだけが書かれていて、この日、兵士たちが彼らを病院から連れ出しました。
 
-いちばん広く知られている写真は、2022年3月9日、ロシアが産科病院を空爆したあとに撮られました。負傷した妊婦のイリーナ・カリニナ（Iryna Kalinina）が運び出される場面です。彼女も赤ちゃんも助かりませんでした。この写真は[2023年の世界報道写真大賞](https://www.worldpressphoto.org/collection/photo-contest/2023/Evgeniy-Maloletka-POY/1)に選ばれました。マリウポリでの仕事は、2022年にバイユー賞の写真部門のトロフィーも受け、2023年には、2つのピューリッツァー賞を共同で受けました。著書の題名は「マリウポリ包囲」（The Siege of Mariupol）です。
+いちばん広く知られている写真は、2022年3月9日、ロシアが産科病院を空爆したあとに撮られました。負傷した妊婦のイリーナ・カリニナ（Iryna Kalinina）が運び出される場面です。彼女も赤ちゃんも助かりませんでした。この写真は[2023年の世界報道写真大賞](https://www.worldpressphoto.org/collection/photo-contest/2023/Evgeniy-Maloletka-POY/1)に選ばれました。マリウポリでの仕事は、2022年にバイユー賞の写真部門のトロフィーも受け、2023年には、2つのピューリッツァー賞を共同で受けました。著書の題名は[「マリウポリ包囲」（The Siege of Mariupol）](https://store.ukrainer.net/en/product/mariupol-enbook/)です。
 
 [2026年のインタビュー](https://lb.ua/society/2026/04/06/730762_ievgen_malolietka_vpershe.html)では、撮影できるものに実際の限界はなく、公表できるものには限界がある、と話しました。1人の人間とその名前がなければ、残るのは統計だけだ、とも語っています。
 
@@ -20,7 +20,7 @@
 
 ## 通信社で撮る
 
-- **ムスティスラウ・チェルノウ**（Mstyslav Chernov、AP通信）は、映像、写真、映画で仕事をしています。「マリウポリの20日間」（20 Days in Mariupol）は、2024年にアカデミー賞のドキュメンタリー賞を受けました。[「2000 Meters to Andriivka」](https://kyivindependent.com/mstyslav-chernovs-film-2-000-meters-to-andriivka-wins-directors-guild-of-america-award/)は、2023年の反転攻勢の兵士たちを追った作品です。
+- **ムスティスラウ・チェルノウ**（Mstyslav Chernov、AP通信）は、映像、写真、映画で仕事をしています。[「マリウポリの20日間」（20 Days in Mariupol）](https://www.pbs.org/wgbh/frontline/documentary/20-days-in-mariupol/)は、2024年にアカデミー賞の長編ドキュメンタリー映画賞を受けました。[「2000 Meters to Andriivka」](https://kyivindependent.com/mstyslav-chernovs-film-2-000-meters-to-andriivka-wins-directors-guild-of-america-award/)は、2023年の反転攻勢の兵士たちを追った作品です。
 - **イェフレム・ルカツキー**（Efrem Lukatsky、Yefrem Lukatskyiとも表記）は、30年以上AP通信で働いています。2026年、APは、キーウの劇場で[上演の準備をする退役軍人たち](https://united24media.com/latest-news/ukrainian-photojournalist-yefrem-lukatsky-wins-february-2026-ap-photo-contest-for-news-photography-16847)を撮った組写真を表彰しました。
 - **ロマン・ピリピー**（Roman Pilipey、AFP通信）は、2022年に中国から戻りました。その春にキーウとキーウ州を撮影したことを、[「キーウへの道」](https://www.ukrainianphotographers.com/en/uni-story/road-to-kyiv-pilipey)（The Road to Kyiv）で語っています。ウクライナの2つの媒体は、アメリカの報道写真家の協会が2026年に、彼を[全国部門の年間最優秀フォトジャーナリスト](https://united24media.com/culture/ukrainian-photographer-roman-pilipey-named-us-national-photojournalist-of-the-year-20759)に選んだと伝えています。
 
@@ -33,11 +33,13 @@
 - **ミハイロ・パリンチャク**（Mykhaylo Palinchak）は、占領のあとのキーウ州を撮りました。2022年、ウィーンのアルベルティーナ美術館は、彼の戦争の写真40点をゴヤの版画と並べて展示しました。[「Occupation Diaries」](https://www.iwm.at/documenting-ukraine/grantees/mykhaylo-palinchak)は、占領下の日々を書き残した人たちについての作品です。
 - **オクサナ・パラフェニュク**（Oksana Parafeniuk）は、人々が戦争とともにどう暮らしているかを見つめています。2025年にニューヨークで展示された[「War Threads」](https://www.icp.org/interviews/war-threads-oksana-parafeniuks-exhibition-combines-photography-and-embroidery-family)では、自分のプリントに迷彩色の糸を縫い込みました。
 
+[[goya]]
+
 ## 人物、場所、物
 
 - **オレーナ・フロム**（Alena Grom、Olena Hromとも表記）は、2014年にドネツクを離れました。[「Stolen Spring」](https://phmuseum.com/projects/stolen-spring)では、キーウ州の女性たちが、廃墟に囲まれて装飾的な背景幕の前に立っています。この作品は2026年にシェフチェンコ国家賞を受けました。
 - **ヤナ・コノノヴァ**（Yana Kononova）は、戦闘や占領や攻撃のあとの場所を、中判フィルムカメラで撮っています。[「Radiations of War」](https://www.iwm.at/documenting-ukraine/grantees/yana-kononova)は2022年3月に始まりました。同じ年に、日本の[ハリバンアワード](https://benrido.co.jp/haribanaward/haribanaward2022-winners)の賞の1つであるBenrido Awardを受けました。
-- **エレナ・スバチ**（Elena Subach）の作品に、戦争から逃れる人たちが休んだ、今は誰も座っていない椅子を撮った「Chairs」と、リヴィウで美術品がどう守られたかを伝える[「Hidden」](https://www.overjournal.org/article/hidden)があります。当時は、人を撮ることは[その人の痛みに踏み込むこと](https://www.e-flux.com/criticism/6782299/on-elena-subach)だと感じていました。
+- **エレナ・スバチ**（Elena Subach）の作品に、戦争から逃れる人たちが休んだ、今は誰も座っていない椅子を撮った[「Chairs」](https://artreview.com/the-occupied-seats-of-ukraine/)と、リヴィウで美術品がどう守られたかを伝える[「Hidden」](https://www.overjournal.org/article/hidden)があります。当時は、人を撮ることは[その人の痛みに踏み込むこと](https://www.e-flux.com/criticism/6782299/on-elena-subach)だと感じていました。
 
 ## 殺害された写真家
 

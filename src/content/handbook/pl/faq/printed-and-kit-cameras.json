@@ -1,0 +1,25 @@
+{
+	"_source": "6c43f31530af",
+	"items": [
+		{
+			"q": "Czy aparat z drukarki 3D robi prawdziwe zdjęcia?",
+			"a": "Tak, na kliszy. Drukarka robi ciemne pudełko i niektóre ruchome części, a obiektyw, śrubki i sprężyny zwykle się kupuje. Autor piszący dla magazynu Raspberry Pi wydrukował taki aparat i fotografował nim na arkuszach 4 na 5 cali. Jego biały plastik przepuszczał trochę światła, więc pomalował go na czarno od środka i z zewnątrz."
+		},
+		{
+			"q": "Jaki obiektyw pasuje do aparatu z drukarki 3D?",
+			"a": "Zależy to od projektu. Pioneer ma jeden prosty obiektyw 60 mm od dostawcy optyki, a MRF2 zaprojektowano do obiektywów Mamiya Press. Pudełko musi pasować do obiektywu: każdy wymaga określonej odległości od kliszy, inaczej dalekie rzeczy nie wychodzą ostre. Zanim zaczniesz drukować, sprawdź na liście części, do jakiego obiektywu zaprojektowano aparat."
+		},
+		{
+			"q": "Czym zmierzyć światło, gdy aparat jest własnej roboty?",
+			"a": "Na przykład aplikacją do pomiaru światła w telefonie. Autor piszący dla [magazynu Raspberry Pi](https://magazine.raspberrypi.com/articles/print-yourself-a-large-format-camera) ustawia w aplikacji czułość kliszy, kieruje telefon na scenę i przenosi czas oraz przysłonę do aparatu. Inne sposoby, na przykład tabelę światła od producenta kliszy, opisuje artykuł o [pomiarze światła bez podglądu](handbook:light-without-preview)."
+		},
+		{
+			"q": "Czy mogę sprzedać aparat wydrukowany z darmowych plików?",
+			"a": "Tylko jeśli pozwala na to licencja plików. 28 grudnia 2026 roku licencja GPL 3.0 aparatu MRF2 na to pozwalała, na swoich warunkach. Licencja aparatu Pioneer zabrania użytku komercyjnego, a Goodman pozwala używać plików tylko do własnych celów. To nie jest porada prawna, więc przeczytaj licencję dołączoną do swoich plików."
+		},
+		{
+			"q": "Czy aparat z drukarki 3D stopi się w gorącym samochodzie?",
+			"a": "Może stracić kształt, jeśli jest z PLA, popularnego plastiku do druku. Producent drukarek Prusa podaje, że PLA mięknie powyżej 60 °C i niszczeje w świetle ultrafioletowym. Ciepło szkodzi też kliszy w środku, co pokazuje artykuł o [przechowywaniu kliszy](handbook:keeping-film)."
+		}
+	]
+}

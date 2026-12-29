@@ -1,0 +1,21 @@
+{
+	"_source": "77af5fefa4c7",
+	"items": [
+		{
+			"q": "Was heißt „auf die Schatten belichten“?",
+			"a": "Sie messen das Licht in dem dunklen Teil der Szene, der Ihnen wichtig ist, und stellen die Kamera danach ein. Auf Negativfilm enthält eine dunkle Stelle, die zu wenig Licht bekam, wenig oder nichts, und ein Scan kann es nicht hinzufügen. Diafilm ist die Ausnahme, weil seine hellen Teile leicht verloren gehen. Man lernt das als Gewohnheit, und wir haben keine Seite eines Kameraherstellers gefunden, die es als Regel nennt."
+		},
+		{
+			"q": "Warum sieht man auf Film die Wolken, während der Himmel auf meinem Digitalfoto weiß ist?",
+			"a": "Ein Sensor hat eine harte Grenze, und ein Himmel, der heller ist, bleibt in der Datei leer. Negativfilm verträgt zusätzliches Licht gut: Für seinen Gold 200 nennt Kodak bis zu drei Blendenstufen zu viel, und eine Stufe ist doppelt so viel Licht. Diafilm hat viel weniger Spielraum, und auch seine hellen Teile gehen leicht verloren. An einer Digitalkamera zeigt das [Histogramm](handbook:histogram-and-clipping) nach dem ersten Foto, ob der Himmel verloren ist."
+		},
+		{
+			"q": "Kann ich mit einer Digitalkamera für Film üben?",
+			"a": "Ja, Sie können sich daran gewöhnen, mit einem einzigen ISO-Wert und einer einzigen Farbeinstellung zu arbeiten. Lassen Sie ISO-Wert und Weißabgleich einen ganzen Tag lang fest, wie es bei einem einzigen Film wäre, und schauen Sie nicht auf den Bildschirm. Helle Stellen werden trotzdem anders ausfallen, weil ein Sensor sie oberhalb einer harten Grenze verliert und Negativfilm dort mehr Spielraum hat. Wie man die Szene ohne Bildschirm liest, steht in [Licht messen ohne Vorschau](handbook:light-without-preview)."
+		},
+		{
+			"q": "Speichern analoge Kameras die Einstellungen zu jedem Foto?",
+			"a": "Die meisten älteren tun das nicht. Wenn Sie später wissen möchten, was eingestellt war, notieren Sie beim Fotografieren Bildnummer, Öffnung und Zeit. Mit solchen Notizen können Sie die Scans einer Szene vergleichen, die Sie mit unterschiedlich viel Licht aufgenommen haben."
+		}
+	]
+}

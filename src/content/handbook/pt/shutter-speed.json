@@ -1,5 +1,5 @@
 {
-	"_source": "12a168feb0cd",
+	"_source": "c951fc8e02cf",
 	"title": "Velocidade do obturador e movimento",
 	"summary": "Por quanto tempo a câmera recolhe luz. Um tempo curto congela o movimento e deixa entrar menos luz; um tempo longo deixa borrado o que se move.",
 	"figures.birds.items.0.alt": "Uma gaivota branca vista de perto contra um céu cinza. A asa mais distante é um borrão suave, sem penas separadas, e os pés vermelhos têm contornos duplos. O olho e o bico se distinguem melhor.",
@@ -19,5 +19,12 @@
 	"figures.pond.steps.2.note": "Os reflexos viraram véus brancos. As folhas à direita se moveram pouco e conservam o contorno.",
 	"figures.pond.caption": "Um lago pequeno, fotografado três vezes em seis segundos. Só o tempo foi mudado, por isso cada foto é também mais clara que a anterior. A água, os peixes e o enquadramento mudaram um pouco de uma para outra.",
 	"figures.dog.caption": "Uma foto, um mesmo tempo para tudo o que está nela. A cabeça saiu borrada para os lados, enquanto ainda dá para distinguir os cachos do peito e das patas da frente.",
+	"figures.cyclist.alt": "Ciclista de corrida bem inclinado sobre uma bicicleta azul, visto de lado. O capacete, a camisa e o quadro da bicicleta estão nítidos, as pernas e os sapatos estão borrados, e o muro e a estrada são riscos horizontais.",
+	"figures.cyclist.caption": "Um ciclista de corrida a 1/35 de segundo, com a câmera girando junto. O capacete, a camisa e o quadro da bicicleta conservam detalhes. As pernas também giram com os pedais, por isso saíram borradas.",
+	"figures.bluebells.items.0.label": "Câmera parada, 1/40 de segundo",
+	"figures.bluebells.items.0.alt": "Um bosque na primavera. Troncos de árvores se erguem em um tapete de flores azuis e folhas verdes, e dá para distinguir flores isoladas.",
+	"figures.bluebells.items.1.label": "Câmera em movimento, 1/13 de segundo",
+	"figures.bluebells.items.1.alt": "O mesmo bosque desenhado em listras verticais suaves. Os troncos são faixas largas, e as flores e as folhas se juntaram em linhas finas, azuis e verdes.",
+	"figures.bluebells.caption": "Um mesmo bosque, fotografado duas vezes em menos de um minuto. Na segunda foto, a câmera se moveu para cima ou para baixo enquanto o obturador estava aberto, e isso esticou as flores em linhas verticais. O tempo também é cerca de três vezes mais longo, e o enquadramento é um pouco diferente.",
 	"figures.mirror.caption": "A câmera vai junto com o carro, por isso a estrada e o muro à direita viram riscos, enquanto o espelho conserva a forma. A torre de energia e a placa de trânsito à esquerda estão mais longe e se deslocaram menos no quadro. Dá para distinguir as barras da torre e o número na placa."
 }

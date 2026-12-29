@@ -1,5 +1,5 @@
 {
-	"_source": "fd80f2604aa3",
+	"_source": "716c1d9bcf98",
 	"title": "Hell, Dunkel und Kontrast",
 	"summary": "Manche Fotos sind überwiegend dunkel, manche überwiegend hell, und manche bleiben dazwischen. Dieser Artikel zeigt, wie man Hell und Dunkel als einfache Formen sieht, wie weit Sonne und Schatten auseinanderliegen und in welchem Teil eines Fotos die Einzelheiten bleiben.",
 	"figures.tones.before.label": "Wie veröffentlicht",
@@ -27,6 +27,8 @@
 	"figures.steps.caption": "Dieselben Stufen auf beiden Seiten der Linie. Auf einer Skala von 0 (Schwarz) bis 100 (Weiß) hat die Vorderseite einer Stufe in der Sonne eine mittlere Helligkeit von etwa 34 und im Schatten von 5. Die Stufen im Schatten verbinden sich zu einer dunklen Form, und ihre Kanten sind nur schwach zu sehen.",
 	"figures.canal.alt": "Ein schmaler Kanal zwischen Häusern. Die Häuser links liegen in der Sonne, die rechts im Schatten. Ein Kästchen ist auf einer sonnigen rötlichen Wand in mittlerer Entfernung eingezeichnet, das andere auf der Schattenseite eines hellen Bootes unten links.",
 	"figures.canal.caption": "Auf einer Skala von 0 (Schwarz) bis 100 (Weiß) hat die rötliche Wand in der Sonne eine mittlere Helligkeit von etwa 87 und die Schattenseite des hellen Bootes von etwa 13. Das sind Werte des fertigen Bildes, auch Entwicklung und Bearbeitung haben sie geprägt.",
+	"figures.checkerboard.alt": "Ein gezeichnetes Brett aus hellgrauen und dunkelgrauen Feldern. Darauf steht ein grüner Zylinder und wirft einen weichen Schatten über die Mitte. Ein dunkles Feld außerhalb des Schattens ist mit A beschriftet, ein helles Feld im Schatten mit B.",
+	"figures.checkerboard.caption": "Feld A ist ein dunkles im Licht, Feld B ein helles im Schatten des Zylinders. Beide wurden in diesem Bild gemessen, und ihr Grau ist dasselbe. Decken Sie die Felder ringsum mit Papier ab und vergleichen Sie die beiden noch einmal.",
 	"figures.gap.steps.0.label": "Eine Stufe dunkler",
 	"figures.gap.steps.0.alt": "Ein schmaler Spalt zwischen zwei unscharfen Flächen gibt den Blick auf ein Dach und einen Uhrturm frei. Oben hängen helle, unscharfe Formen. Der Himmel im Spalt ist hellgrau, der Turm ist klar, die linke Fläche dunkelgrau und die rechte fast schwarz.",
 	"figures.gap.steps.0.note": "Turm und Dach sind gut zu sehen. Mehr als ein Drittel des Bildes ist schwarz oder fast schwarz.",
@@ -37,5 +39,7 @@
 	"figures.gap.steps.2.alt": "Dieselbe Ansicht, viel heller. Der Himmel und der größte Teil des Daches sind reinweiß, der Turm ist fast verschwunden, die linke Fläche ist hellgrau und die rechte dunkelgrau mit dünnen schwarzen Umrissen darauf.",
 	"figures.gap.steps.2.note": "Die Flächen werden heller und zeigen mehr. Der Himmel und der größte Teil des Turms sind weg.",
 	"figures.gap.edit": "das ganze Bild wurde um eine Stufe dunkler oder um zwei Stufen heller gemacht, sonst wurde nichts verändert.",
-	"figures.gap.caption": "Eine Nachahmung von drei Belichtungen, gemacht aus einem fertigen Bild. In einer Kamera hätte weniger Licht auch Einzelheiten bewahren können, die in dieser Datei nicht mehr enthalten sind."
+	"figures.gap.caption": "Eine Nachahmung von drei Belichtungen, gemacht aus einem fertigen Bild. In einer Kamera hätte weniger Licht auch Einzelheiten bewahren können, die in dieser Datei nicht mehr enthalten sind.",
+	"figures.candle.alt": "Ein hochformatiges, sehr dunkles Gemälde. Ein bärtiger Mann in einem roten Umhang sitzt an einem Tisch mit einer brennenden Kerze und hebt einen Finger. Ihm gegenüber steht ein Mann mit langem Haar in einem hellen Gewand und blickt nach unten. Die Kerze beleuchtet die Gesichter der beiden hell und die Menschen hinter ihnen nur schwach.",
+	"figures.candle.caption": "Hell ist, was der Flamme zugewandt ist: die beiden Gesichter, die erhobene Hand, das aufgeschlagene Buch und die Vorderseite des hellen Gewands. Auf die Menschen dahinter fällt viel weniger Licht, und der obere Teil des Bildes ist fast durchgehend dunkel."
 }

@@ -1,0 +1,25 @@
+{
+	"_source": "814bf4bcc901",
+	"items": [
+		{
+			"q": "Dlaczego jedna część zdjęcia jest pomarańczowa, a druga niebieska?",
+			"a": "Na zdjęciu spotykają się dwa rodzaje światła, na przykład pomarańczowa lampa i niebieskawe światło z okna. Balans bieli ma jedno ustawienie na cały kadr, więc przynajmniej jedno ze świateł zachowuje zabarwienie. Oczy się przystosowują, dlatego kartka białego papieru w obu miejscach wydaje ci się biała."
+		},
+		{
+			"q": "Jak dopasować kolor lampy błyskowej do światła w pokoju?",
+			"a": "Nałóż na lampę błyskową pomarańczową folię (filtr żelowy), a kolor błysku zbliży się do koloru żarówki. U Nikona ustawienie dla lampy błyskowej odpowiada około 5400 kelwinom, a ustawienie dla domowych żarówek około 3000. Liczba kelwinów opisuje kolor światła, a niższa oznacza światło bardziej pomarańczowe. Z folią zostaje mniej światła na zdjęcie."
+		},
+		{
+			"q": "Ustawić balans bieli pod lampę czy pod okno?",
+			"a": "To zależy od tego, które światło ma wyglądać zwyczajnie. Przy ustawieniu pod lampę rzeczy przy oknie robią się niebieskie, a przy ustawieniu pod okno lampa świeci na żółto lub pomarańczowo. W badaniu z 2016 roku z udziałem 39 osób prawie 80% wyborów padło na wersję ustawioną pod światło z zewnątrz, w której pokój pozostawał ciepły."
+		},
+		{
+			"q": "Czy można skorygować dwa kolory światła na jednym zdjęciu?",
+			"a": "Tak, niektóre programy do obróbki pozwalają ustawić balans bieli dla jednego [zaznaczonego obszaru](handbook:local-edits), a jednym z nich jest darktable. Zajmuje to czas. Tam, gdzie dwa światła mieszają się na jednej ścianie lub twarzy, granica zaznaczonego obszaru może być widoczna."
+		},
+		{
+			"q": "Dlaczego pod żółtymi latarniami znikają kolory?",
+			"a": "Stare niskoprężne lampy sodowe dają prawie tylko jeden kolor, żółtopomarańczowy. Niebieski płaszcz i zielony różnią się wtedy głównie jasnością. Balans bieli nie przywróci tych kolorów, bo nie było ich w samym świetle."
+		}
+	]
+}

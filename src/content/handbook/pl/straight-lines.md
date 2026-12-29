@@ -38,6 +38,8 @@ Kierunek linii poziomych i pionowych ludzie oceniają dokładniej. Przy 45 stopn
 
 [W jednym badaniu ludzie oceniali](https://doi.org/10.1068/p2352) osiem obrazów Mondriana, każdy pokazany w ośmiu położeniach. Woleli wersje z liniami poziomymi i pionowymi. Woleli też położenie wybrane przez malarza, a obrócenie obrazu zmienia również jego równowagę, więc linie mogą nie być jedyną przyczyną.
 
+[[mondrian]]
+
 [W badaniu z 2026 roku](https://doi.org/10.64898/2026.07.22.739875) 250 osób oceniało układy czterech rombów. Układy skośne sprawiały wrażenie bardziej ruchomych, głębszych i mniej stabilnych. To wczesna wersja pracy, jeszcze bez oznaczenia, że zrecenzowali ją inni naukowcy.
 
 [W kolejnym badaniu porównano](https://link.springer.com/article/10.3758/BF03195007) dwa kierunki skośne. Kobiety częściej wolały linie wznoszące się w prawo, mężczyźni linie opadające w prawo. Autorzy nie potrafili powiedzieć dlaczego. Na potrzeby tej strony przeczytano tylko streszczenia (abstrakty) tych czterech badań.

@@ -1,0 +1,21 @@
+{
+	"_source": "c74f6af67fb2",
+	"items": [
+		{
+			"q": "Ist Belichtung dasselbe wie Helligkeit?",
+			"a": "Die beiden liegen nah beieinander, und das eine führt zum anderen. Belichtung ist die Lichtmenge, die das Foto durch die Öffnung des Objektivs bekommt, solange sie offen ist. Wie hell das Bild wird, hängt auch vom ISO-Wert ab, der es heller macht, ohne Licht hinzuzufügen, und davon, was Sie später in der Bearbeitung tun."
+		},
+		{
+			"q": "Was stelle ich zuerst ein: Blende, Verschlusszeit oder ISO?",
+			"a": "Beginnen Sie mit der Einstellung, deren Nebenwirkung Ihnen bei diesem Foto wichtig ist. Die Blende ändert, wie viel von nah bis fern scharf ist, die Verschlusszeit, wie Bewegung aussieht, und ISO, wie viele Pünktchen (Rauschen) Sie sehen. Die beiden anderen gleichen dann das Licht aus, oder die Kamera stellt sie für Sie ein."
+		},
+		{
+			"q": "Kann ich ein überbelichtetes Foto noch retten?",
+			"a": "Zum Teil, und das hängt von der Datei ab. In einem fertigen JPEG haben Bereiche, die rein weiß geworden sind, ihre Einzelheiten endgültig verloren. Eine [RAW-Datei](handbook:raw-and-jpeg), die mehr von dem behält, was der Sensor aufgezeichnet hat, kann einen Teil davon noch enthalten. Ein zu dunkles Foto lässt sich aufhellen, und dann wird in den Schatten Rauschen sichtbar."
+		},
+		{
+			"q": "Gibt es die eine richtige Belichtung?",
+			"a": "Keine einzelne Helligkeit passt zu jeder Szene, so der Schluss der Autoren [einer Studie](https://doi.org/10.1117/12.768438), in der Menschen bei 64 Szenen jeweils fünf Belichtungen in eine Rangfolge brachten. Gelesen wurde nur die Zusammenfassung. In [einer anderen Studie](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) beurteilten 24 Menschen Fotos als zu dunkel, richtig oder zu hell, und auch der Bildinhalt spielte eine Rolle. Welcher Teil Ihres Fotos seine Einzelheiten behält, ist Ihre Entscheidung."
+		}
+	]
+}

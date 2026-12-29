@@ -50,6 +50,8 @@ Se il negativo su carta è troppo chiaro, dai più tempo. Se è troppo scuro, da
 - In una latta rotonda la carta è curva, quindi le linee dritte vengono curve.
 - La carta va [sviluppata nei bagni chimici](handbook:developing-film). Mostra i chiari e gli scuri invertiti, e un computer può rimetterli a posto dopo la scansione.
 
+[[onions]]
+
 **Il sole.** Non guardare il sole attraverso il foro né attraverso una fotocamera, di qualunque tipo sia. La NASA avverte che guardarlo attraverso un obiettivo senza un filtro solare provoca subito lesioni agli occhi. Una lattina che registra il percorso del sole è descritta in [mesi in una sola immagine](handbook:months-in-one-picture).
 
 ## Che cosa se ne sa

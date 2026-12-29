@@ -1,0 +1,21 @@
+{
+	"_source": "21fb7a696a02",
+	"items": [
+		{
+			"q": "Jaki najdłuższy czas naświetlania utrzymam z ręki?",
+			"a": "Częsty zwyczaj to jedynka podzielona przez ogniskową: około 1/50 sekundy z obiektywem 50 mm i 1/300 z obiektywem 300 mm. W aparacie z mniejszą matrycą często bierze się ogniskową w przeliczeniu na pełną klatkę. Ręce się różnią, nawet u jednej osoby w różnych chwilach, więc twoja granica może leżeć gdzie indziej. Stabilizacja pozwala na dłuższe czasy."
+		},
+		{
+			"q": "Czy na statywie wyłączać stabilizację obrazu?",
+			"a": "Producenci odpowiadają różnie, więc sprawdź w instrukcji swojego aparatu. Fujifilm, OM System i Sony radzą ją wtedy wyłączyć. Dla Z6III Nikon zaleca pozostawić ją włączoną i dodaje, że przy niektórych statywach odpowiednie może być jej wyłączenie."
+		},
+		{
+			"q": "Czy stabilizacja obrazu pomaga przy ludziach w ruchu?",
+			"a": "Nie, stabilizacja koryguje tylko ruch aparatu, więc idąca osoba rozmaże się tak samo. Krótszy [czas naświetlania](handbook:shutter-speed) zmniejsza na zdjęciu ślad każdego ruchu. Wymaga szerzej otwartej przysłony, wyższego ISO albo większej ilości światła."
+		},
+		{
+			"q": "Jak stabilnie trzymać aparat bez statywu?",
+			"a": "Przyciśnij łokcie do tułowia albo oprzyj się o ścianę lub stół. Jeśli sam aparat stoi na stole, samowyzwalacz ustawiony na dwie sekundy daje czas, żeby drgania wywołane palcem ustały. Pomaga też krótszy czas naświetlania, bo na zdjęciu mieści się mniej ruchu."
+		}
+	]
+}

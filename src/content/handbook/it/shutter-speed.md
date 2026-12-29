@@ -22,9 +22,13 @@ Lo stesso tempo può congelare una cosa e lasciare mossa un’altra. La scia si 
 
 **Seguire il soggetto (panning).** Gira la fotocamera insieme a un ciclista mentre l’otturatore è aperto. Il ciclista conserva parte dei dettagli, e lo sfondo si trasforma in strisce. Il tempo dipende dalla velocità: per un’auto da corsa può bastare circa 1/250, mentre per chi corre a piedi può servire circa 1/40.
 
+[[cyclist]]
+
 **Muoverla apposta (movimento intenzionale della fotocamera, ICM).** Fai oscillare, gira o scuoti la fotocamera durante lo scatto. Gli alberi diventano strisce e i lampioni disegnano linee. Sono comuni i tempi tra 1/20 e 1/2.
 
-Di nessuna foto di questo sito si sa che sia stata fatta in uno di questi due modi. La prossima si avvicina al primo: la fotocamera e lo specchietto viaggiano insieme.
+[[bluebells]]
+
+La prossima foto, dell’autrice di questo sito, si avvicina al panning: la fotocamera e lo specchietto viaggiano insieme.
 
 [[mirror]]
 

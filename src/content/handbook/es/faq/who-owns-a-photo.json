@@ -1,0 +1,25 @@
+{
+	"_source": "7bf639e3e409",
+	"items": [
+		{
+			"q": "¿Puedo usar una foto de Google si nombro al fotógrafo?",
+			"a": "Nombrar al fotógrafo no basta por sí solo, porque quien hizo la imagen decide quién puede copiarla o publicarla. Necesitas permiso, o una licencia dada de antemano, como las de Creative Commons. Con CC BY 4.0 indicas el nombre, enlazas la foto y la licencia, y dices qué cambiaste. La ley de un país también puede permitir algunos usos, y esto no es asesoramiento jurídico."
+		},
+		{
+			"q": "¿Son mías las fotos que le pagué a un fotógrafo?",
+			"a": "Quién tiene los derechos de las fotos que pagaste depende de la ley del país y de lo que acordasteis. Un [folleto de la oficina de propiedad intelectual de Ucrania](https://nipo.gov.ua/wp-content/uploads/2025/08/ip-tips-AP-v-foto-tvorchosti-3.pdf), de 2025, dice que los derechos patrimoniales de una foto por encargo pasan al cliente, salvo que las dos partes acuerden otra cosa. El autor sigue siendo el fotógrafo. El folleto no es una explicación oficial, así que acordad por escrito antes de la sesión quién puede usar las imágenes."
+		},
+		{
+			"q": "¿Hace falta poner el símbolo © en mis fotos?",
+			"a": "En la mayoría de los países no hace falta, dice la OMPI, la agencia de las Naciones Unidas para estas cuestiones. Los derechos empiezan por sí solos cuando se hace la imagen, sin ningún registro. Un nombre junto a la foto sigue siendo útil, porque así los demás saben a quién preguntar. Un nombre guardado solo [en el archivo](handbook:photo-data) puede perderse."
+		},
+		{
+			"q": "¿Puedo retirar una licencia libre que di a una foto?",
+			"a": "Una licencia Creative Commons no se puede retirar a quienes ya tienen la foto. Puedes dejar de ofrecerla en cualquier momento, dicen las [preguntas frecuentes de Creative Commons](https://creativecommons.org/faq/), y las copias que ya se han pasado conservan su licencia. Piénsalo antes de elegir una. La licencia cubre solo tus propios derechos como autor de la foto."
+		},
+		{
+			"q": "¿Una foto es de la persona que sale en ella?",
+			"a": "Normalmente los derechos son del fotógrafo, y posar no basta para ser coautor. Así lo explica el folleto de la oficina de propiedad intelectual de Ucrania. La persona de la foto puede tener otros derechos, sobre el uso de su imagen, y hay más en [Fotografiar a desconocidos](handbook:photographing-strangers). Una copia en papel puede ser de una tercera persona."
+		}
+	]
+}

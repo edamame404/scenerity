@@ -38,6 +38,8 @@ Quando [as pessoas escolheram entre vários tamanhos](https://lirias.kuleuven.be
 
 [Outro estudo](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) mostrou a 30 pessoas padrões em cinza feitos por computador, dos simples aos complexos. Em média, uma complexidade intermediária foi a que mais agradou. A média escondia dois grupos: 20 pessoas gostavam menos dos padrões à medida que eles ficavam mais complexos, e 10 gostavam mais. Eram padrões, sem nenhuma foto e sem assunto.
 
+[[patterns]]
+
 Em um terceiro estudo, pessoas recrutadas pela internet [cortaram 68 fotografias](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html). Preencher o quadro com o assunto apareceu associado aos cortes que elas escolheram, mas os autores não consideraram isso conclusivo. Foi lido apenas o resumo desse relatório.
 
 ## Para experimentar

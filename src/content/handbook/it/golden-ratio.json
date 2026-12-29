@@ -1,5 +1,5 @@
 {
-	"_source": "dc22f61f9fbc",
+	"_source": "fc4023c745de",
 	"title": "Sezione aurea",
 	"summary": "Ogni linea divide l’inquadratura in modo che la parte più grande sia circa 1,6 volte la più piccola. Le linee sono vicine ai terzi, e le prove per capire se le persone le preferiscono danno risultati discordanti.",
 	"figures.grids.steps.0.label": "Sezione aurea",
@@ -19,5 +19,11 @@
 	"figures.move.edit": "due ritagli della stessa foto, tutti e due della stessa grandezza. Ognuno conserva il 49 per cento della foto pubblicata.",
 	"figures.move.caption": "Lo stesso fiore alla stessa grandezza, prima su un incrocio dei terzi, poi su un incrocio della sezione aurea.",
 	"figures.rectangle.alt": "Una piccola barca scura sul mare al tramonto, con un rettangolo aureo segnato sulla foto. In alto e in basso due strisce sottili sono scurite. Una linea verticale divide il rettangolo in un quadrato a sinistra, con dentro la barca, e uno stretto rettangolo verticale a destra.",
-	"figures.rectangle.caption": "Il rettangolo aureo conserva il 93 per cento di questa foto 3:2. La parte a sinistra della linea è un quadrato. La parte a destra è un rettangolo aureo più piccolo, in verticale."
+	"figures.rectangle.caption": "Il rettangolo aureo conserva il 93 per cento di questa foto 3:2. La parte a sinistra della linea è un quadrato. La parte a destra è un rettangolo aureo più piccolo, in verticale.",
+	"figures.dali.alt": "Un semplice schema grigio della composizione di un dipinto, con sopra le linee della sezione aurea. Nella parte bassa un tavolo attraversa tutta la larghezza. Una figura è seduta dietro il tavolo, al centro. Due figure sono inginocchiate davanti, a sinistra e a destra.",
+	"figures.dali.caption": "Lo schema del dipinto di Dalí, disegnato per questo articolo. Dalí è morto nel 1989. In Ucraina e nell’Unione Europea le sue opere sono protette fino alla fine del 2059, perciò il dipinto vero e proprio si vede seguendo il link.",
+	"figures.dodecahedron.alt": "Una vecchia stampa su carta ingiallita: l’intelaiatura aperta di un solido con dodici facce, tutte a forma di pentagono. È disegnata come se fosse fatta di travi di legno con i lati ombreggiati, e attraverso le aperture si vedono le travi più lontane.",
+	"figures.dodecahedron.caption": "Il dodecaedro nel libro di Pacioli del 1509. Nel dipinto di Dalí travi come queste incorniciano il panorama dietro il tavolo.",
+	"figures.parthenon.alt": "Una vecchia foto brunastra di un tempio greco in rovina, visto da un’estremità. Otto alte colonne reggono una lunga fascia di pietra, e in cima restano solo pezzi del frontone. Davanti ci sono colonne spezzate e blocchi.",
+	"figures.parthenon.caption": "Un’estremità del Partenone ad Atene, vista un po’ di lato. Alcuni dicono che la sua facciata sta in un rettangolo aureo. Manca gran parte del frontone, perciò in questa foto il lato superiore di quel rettangolo si potrebbe solo indovinare."
 }

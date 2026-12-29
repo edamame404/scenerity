@@ -32,6 +32,8 @@ Conta all’indietro a partire dal filmato che vuoi. Un filmato mostra spesso 24
 
 **L’intervallo tra le foto.** Un intervallo breve dà un movimento più fluido e più file. In una guida di Nikon un fotografo ha ripreso le nuvole sopra le colline con una foto al secondo e la fotocamera impostata su 900 intervalli, cioè 15 minuti.
 
+[[cloud]]
+
 **Un filmato pronto o foto singole.** Alcune fotocamere uniscono le foto da sole e conservano solo il filmato. Con lo scatto a intervalli conservi ogni foto, puoi modificarle una per una e unirle più tardi al computer.
 
 **La luce che cambia.** Con impostazioni fisse, una nuvola davanti al sole rende più scura una parte del filmato. Con l’esposizione automatica la luminosità può saltare da una foto all’altra. Alcune fotocamere possono attenuare questi salti (uniformità dell’esposizione, exposure smoothing, per Nikon).

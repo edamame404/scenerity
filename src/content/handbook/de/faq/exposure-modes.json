@@ -1,0 +1,21 @@
+{
+	"_source": "13c6b68c7bbb",
+	"items": [
+		{
+			"q": "Was bedeuten Av und Tv an der Kamera?",
+			"a": "[Av steht für „aperture value“ (Blendenwert) und Tv für „time value“ (Zeitwert)](https://en.wikipedia.org/wiki/Mode_dial). Bei Av wählen Sie die Öffnung des Objektivs, und die Kamera wählt die Zeit. Bei Tv wählen Sie die Zeit, und die Kamera wählt die Öffnung. Andere Hersteller schreiben für dieselben zwei Modi A und S."
+		},
+		{
+			"q": "Muss ich im manuellen Modus fotografieren?",
+			"a": "Nein. Der Modus hinterlässt auf dem Foto keine Spur: Gleiche Öffnung, gleiche Zeit und gleicher ISO-Wert ergeben in jedem Modus dieselbe Belichtung. Der manuelle Modus hilft, wenn die Einstellungen so bleiben sollen, wie sie sind, während sich das Licht oder die Szene ändert. Dafür müssen Sie selbst auf das Licht achten."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen P und Auto?",
+			"a": "In beiden wählt die Kamera die Öffnung des Objektivs und die Zeit. In P können Sie den ISO-Wert meist selbst einstellen, und bei vielen Kameras bekommen Sie mit einem Rad ein anderes Paar mit derselben Helligkeit. In der Vollautomatik (Auto) entscheidet die Kamera fast alles."
+		},
+		{
+			"q": "Warum werden meine Fotos mit S oder Tv zu dunkel?",
+			"a": "Vielleicht ist die Zeit, die Sie in diesem Modus (Blendenautomatik) eingestellt haben, so kurz, dass sich das Objektiv dafür nicht weit genug öffnen kann. Manche Kameras warnen davor, und die Fujifilm X-T3 zeigt die Blende rot an. Sie können eine längere Zeit wählen, den ISO-Wert erhöhen oder für mehr Licht sorgen."
+		}
+	]
+}

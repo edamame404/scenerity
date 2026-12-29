@@ -1,5 +1,5 @@
 {
-	"_source": "2d19101da630",
+	"_source": "c65beb34e504",
 	"title": "Metodo delle diagonali",
 	"summary": "Da ogni angolo parte una linea a 45°, e un dettaglio importante, per esempio un occhio, va su una di queste linee. Non è stata trovata nessuna verifica indipendente del metodo.",
 	"figures.dog.steps.0.label": "Linee a 45°",
@@ -16,5 +16,7 @@
 	"figures.gull.steps.1.alt": "Lo stesso gabbiano, più grande in un ritaglio più stretto e più a destra. La linea dall’angolo in alto a destra passa per la pupilla, vicino al punto in cui due linee si incrociano.",
 	"figures.gull.steps.1.note": "La linea dall’angolo in alto a destra passa per la pupilla. Per caso un incrocio cade sul bordo dell’occhio. La punta del becco è fuori dalle linee, e le zampe sono fuori dall’inquadratura.",
 	"figures.gull.edit": "un ritaglio che conserva il 60 per cento della foto pubblicata.",
-	"figures.gull.caption": "La foto pubblicata e un ritaglio scelto in modo che una linea incontri l’occhio. Le linee partono dagli angoli, quindi si spostano a ogni ritaglio."
+	"figures.gull.caption": "La foto pubblicata e un ritaglio scelto in modo che una linea incontri l’occhio. Le linee partono dagli angoli, quindi si spostano a ogni ritaglio.",
+	"figures.rembrandt.alt": "Un autoritratto di Rembrandt all’acquaforte, con un berretto e un ampio mantello. Appoggia un braccio su un davanzale di pietra e guarda verso chi osserva. Lo spazio sopra di lui è vuoto, a parte la firma e l’anno 1639 in alto a sinistra. Quattro linee partono dagli angoli a 45 gradi. Una attraversa l’occhio a destra, un’altra il polso del braccio appoggiato sul davanzale.",
+	"figures.rembrandt.caption": "Un’acquaforte di Rembrandt con le quattro linee disegnate sopra. Una linea attraversa l’angolo interno dell’occhio a destra, accanto alla pupilla, mentre l’altro occhio e le dita restano fuori dalle linee. L’acquaforte è stata scelta per questa pagina, e non si sa se Westhoff l’abbia usata."
 }

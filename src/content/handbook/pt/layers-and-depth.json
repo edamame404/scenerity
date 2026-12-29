@@ -1,5 +1,5 @@
 {
-	"_source": "214182bf3066",
+	"_source": "c7cbe1d66874",
 	"title": "Perto, no meio e longe",
 	"summary": "Uma foto é plana, mas as pessoas veem na hora o que está perto e o que está longe. Sobreposição, tamanho, textura e névoa dão os sinais.",
 	"figures.bay.steps.0.label": "Três planos",
@@ -23,5 +23,9 @@
 	"figures.roofs.edit": "duas partes do mesmo tamanho foram recortadas de uma só foto e ampliadas igualmente.",
 	"figures.roofs.caption": "Sobreposição, tamanhos menores e textura mais fina em uma só foto.",
 	"figures.valley.alt": "Hastes secas de funcho e juncos verdes na frente, um vale pálido e montanhas atrás. Um retângulo está sobre os juncos, o outro sobre o vale.",
-	"figures.valley.caption": "Névoa sobre um vale. Em uma escala de 0 a 100, as partes claras e escuras dos juncos estão a cerca de 42 de distância, e as do vale, a cerca de 14. A cor no retângulo dos juncos é cerca de nove vezes mais forte. Medido na foto publicada, sem contar os 5% mais claros e os 5% mais escuros. O sol baixo e o filme podem explicar parte da diferença."
+	"figures.valley.caption": "Névoa sobre um vale. Em uma escala de 0 a 100, as partes claras e escuras dos juncos estão a cerca de 42 de distância, e as do vale, a cerca de 14. A cor no retângulo dos juncos é cerca de nove vezes mais forte. Medido na foto publicada, sem contar os 5% mais claros e os 5% mais escuros. O sol baixo e o filme podem explicar parte da diferença.",
+	"figures.painted-distance.alt": "Uma paisagem ampla, pintada, vista do alto. Na frente há terra marrom e rochas, onde um homem velho, seminu, está ajoelhado ao lado de uma mesa de pedra com um livro aberto. Atrás ficam morros verdes, vilarejos e um rio sinuoso e, mais longe, uma costa azul, uma baía com navios e montanhas muito pálidas.",
+	"figures.painted-distance.caption": "Nesta pintura do século XVI, a cor e a claridade mudam com a distância. O chão na frente é marrom, a terra atrás dele é verde e a costa distante é azul. As montanhas no horizonte são quase tão claras quanto as nuvens acima delas.",
+	"figures.depth-map.alt": "Uma sala quadrada vista de frente, em tons de cinza. As paredes, o chão e o teto são brancos na borda da frente e escurecem em direção à parede do fundo, que é preta. Um bloco baixo na frente é cinza-claro, e um alto atrás dele é cinza médio.",
+	"figures.depth-map.caption": "Um mapa de profundidade de uma sala com dois blocos. O bloco próximo é claro, o mais distante é mais escuro e a parede do fundo é preta. Um programa de computador desenhou este mapa a partir de um modelo da sala, portanto ele não é uma estimativa feita a partir de uma foto."
 }

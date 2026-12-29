@@ -1,0 +1,25 @@
+{
+	"_source": "b7aa0b2ac952",
+	"items": [
+		{
+			"q": "Peut-on changer le style d’image après avoir pris la photo ?",
+			"a": "Avec un [fichier RAW](handbook:raw-and-jpeg), oui, car le style se choisit au moment de développer le fichier. Dans un JPEG, la recette fait déjà partie de l’image, et un JPEG pris avec un style noir et blanc ne peut pas retrouver ses couleurs. Certains modèles d’iPhone permettent de changer le style plus tard dans Photos, si l’image a été enregistrée au format Haute efficacité."
+		},
+		{
+			"q": "Quel style d’image laisse de la marge pour la retouche ?",
+			"a": "Canon, Nikon et Sony suggèrent leurs styles neutres pour les photos qui seront retouchées. Ils ont des couleurs plus pâles et un contraste plus léger, et la photo paraît donc terne tant que vous ne l’avez pas retouchée. Des couleurs et un contraste forts peuvent confondre des nuances proches, par exemple dans une fleur rouge ou un ciel lumineux."
+		},
+		{
+			"q": "Le style standard donne-t-il une photo sans retouche ?",
+			"a": "Non, le style standard est lui aussi une recette de couleur, de contraste et de netteté. Canon décrit le sien comme vif, net et précis. L’appareil l’applique quand il enregistre un JPEG. Un fichier RAW contient ce que le capteur a enregistré, et un logiciel doit le développer."
+		},
+		{
+			"q": "Classic Chrome est-il une vraie pellicule ?",
+			"a": "Non, aucune pellicule n’a porté ce nom. Fujifilm dit que ce style n’a pas été conçu pour reproduire une pellicule existante et qu’il vise l’ambiance des photos documentaires et des magazines. Pour Velvia, c’est différent : c’est le nom d’un style et aussi celui d’une vraie pellicule pour diapositives que Fujifilm a vendue."
+		},
+		{
+			"q": "Les photos avec filtre obtiennent-elles plus de vues ?",
+			"a": "Sur Flickr, c’était le cas dans une étude sur 7,6 millions de photos : les images avec un filtre avaient 21 % de chances de plus d’être vues et 45 % de plus de recevoir des commentaires. Dans une seconde étude, les photos de nature et les photos prises en faible lumière ont suscité plus de réactions sans filtre. Ses auteurs écrivent que leurs données ne permettent pas de montrer si les filtres en étaient la cause."
+		}
+	]
+}

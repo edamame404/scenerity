@@ -1,6 +1,6 @@
 ## Was sind Serienaufnahme und Selbstauslöser?
 
-Eine Einstellung der Kamera (Aufnahmebetriebsart) legt fest, was ein Druck auf den Auslöser bewirkt. Die Kamera kann ein einziges Foto machen, weiter fotografieren, solange Sie den Auslöser gedrückt halten (Serienaufnahme), erst einige Sekunden warten (Selbstauslöser) oder in festen Abständen von selbst fotografieren (Intervallaufnahme).
+Eine Einstellung der Kamera (Aufnahmebetriebsart) legt fest, was ein Druck auf den Auslöser bewirkt. Die Kamera kann ein einziges Foto machen, weiter fotografieren, solange Sie den Auslöser gedrückt halten (Serienaufnahme, auch Serienbilder genannt), erst einige Sekunden warten (Selbstauslöser) oder in festen Abständen von selbst fotografieren (Intervallaufnahme).
 
 [[gull]]
 
@@ -31,6 +31,8 @@ Auch eine Serie hat Lücken. Bei 12 Fotos pro Sekunde und 1/500 ist der Verschlu
 Rechnen Sie von dem Film zurück, den Sie haben möchten. Ein Film zeigt oft 24 Bilder pro Sekunde, 10 Sekunden brauchen also 240 Fotos. Mit einem Foto alle 5 Sekunden dauert das 20 Minuten.
 
 **Der Abstand zwischen den Fotos.** Ein kurzer Abstand ergibt eine flüssigere Bewegung und mehr Dateien. In einer Anleitung von Nikon nahm ein Fotograf Wolken über Hügeln mit einem Foto pro Sekunde auf. Die Kamera war auf 900 Abstände eingestellt, das sind 15 Minuten.
+
+[[cloud]]
 
 **Ein fertiger Film oder einzelne Fotos.** Manche Kameras setzen die Fotos selbst zusammen und behalten nur den Film. Bei der Intervallaufnahme bleibt jedes Foto erhalten, Sie können jedes bearbeiten und sie später am Computer zusammensetzen.
 

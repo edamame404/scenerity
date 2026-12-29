@@ -2,6 +2,8 @@
 
 Solargraphy, also spelled solarigraphy, records the path of the sun across the sky in one picture. The camera is usually a drink can with a tiny hole and no lens (a pinhole camera). Inside lies a sheet of black and white photo paper. The can stays in one place for days or months.
 
+[[sun-paths]]
+
 Strong light darkens this paper by itself, without a developer. It does so slowly, which suits such a long exposure. Each sunny day adds one line. Buildings and trees, which stay still, appear as well.
 
 [[moment]]
@@ -45,7 +47,7 @@ Scan it on a flatbed scanner, invert the file and, if you like, raise the contra
 - Water is a common problem. At one observatory, pictures were often ruined by damp, and the paper curled.
 - People leave no trace, the guide says, unless they keep still for the whole exposure.
 
-In 2020 the University of Hertfordshire reported a picture from that observatory, thought to be the longest exposure ever taken. Regina Valkenborgh put up a beer can in 2012, and it was forgotten. The picture shows 2,953 arcs over eight years and one month.
+In 2020 the University of Hertfordshire reported a picture from that observatory, thought to be the longest exposure ever taken. [Regina Valkenborgh](https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can) put up a beer can in 2012, and it was forgotten. The picture shows 2,953 arcs over eight years and one month.
 
 ## Things to try
 

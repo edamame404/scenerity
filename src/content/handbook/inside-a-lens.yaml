@@ -46,6 +46,13 @@ figures:
     caption:
       en: Window glass lets the statue through and also sends back some light from the photographer’s side. Bare lens glass does the same at each surface.
       uk: Віконне скло пропускає зображення статуї і водночас відбиває частину світла з боку фотографа. Непокрите скло лінзи робить те саме на кожній поверхні.
+  glasses:
+    kind: photo
+    image: work:lebar-glasses-coating
+    alt: { en: "Two photos of eyeglasses on a brown surface, one above the other. In the upper lens there are two white spots of light and the dark outline of a person. In the lower lens the two spots are green, and no outline can be seen.", uk: "Два фото окулярів на коричневій поверхні, одне над одним. У верхньому склі видно дві білі світлові плями й темний обрис людини. У нижньому склі обидві плями зелені, а обрису не видно." }
+    caption:
+      en: Two different pairs of eyeglasses stand in for camera lenses here. The photographer writes that the upper lens has no coating and the lower one has. The upper one reflects the lamps in white and the photographer as a dim outline, and the lower one reflects the lamps in green.
+      uk: Тут замість об’єктивів показано дві різні пари окулярів. Фотограф пише, що верхнє скло не має просвітлення, а нижнє має. У верхньому лампи відбиваються білими, і видно тьмяний обрис самого фотографа, а в нижньому відбиття ламп зелені.
 sources:
   - { name: "Camera lens, Wikipedia", url: "https://en.wikipedia.org/wiki/Camera_lens" }
   - { name: "Canon Camera Museum: Prima Mini II", url: "https://global.canon/en/c-museum/product/film187.html" }
@@ -53,3 +60,4 @@ sources:
   - { name: "Digital Photography School: what the numbers on your lens mean", url: "https://digital-photography-school.com/what-the-numbers-on-your-lens-mean/" }
   - { name: "ExpertPhotography: numbers and letters on lenses", url: "https://expertphotography.com/what-do-the-numbers-and-letters-on-lenses-mean" }
   - { name: "Zeiss, V. Blahnik and B. Voelker: About the reduction of reflections for camera lenses", url: "https://lenspire.zeiss.com/photo/app/uploads/2022/02/technical-article-about-the-reduction-of-reflections-for-camera-lenses.pdf" }
+  - { name: "Justin Lebar, 2006: eyeglasses with and without a coating, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Anti-reflective_coating_comparison.jpg" }

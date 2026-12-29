@@ -118,9 +118,104 @@ html[lang='zh-Hans'] :is(.hb, .hb-chapter, .hb-results) { --ui: 'Chinese Quotes'
 .hb-end li { padding: 10px 0; border-top: 1px solid var(--rule); }
 .hb-end li p { margin: 2px 0 0; color: var(--mute); }
 .hb-end .hb-src li { font-size: 13px; overflow-wrap: anywhere; }
+/* who wrote it: a line under the headline, a profile at the end */
+.hb-by { display: flex; align-items: center; gap: 12px; margin-top: 18px; font: 400 13px/1.45 var(--ui); }
+.hb-by .pic, .hb-author .pic { flex: none; line-height: 0; }
+.hb-by img { width: 40px; height: 40px; display: block; }
+.hb-by time { display: block; color: var(--mute); }
+.hb-author { display: grid; grid-template: 'name name' auto 'pic text' auto / 136px minmax(0, 1fr); gap: 12px 22px; margin-top: 56px; padding: 18px; border: 1px solid var(--mute); font: 400 14px/1.65 var(--ui); }
+.hb-author h2 { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.hb-author .pic { grid-area: pic; display: block; }
+.hb-author img { width: 100%; height: auto; display: block; }
+.hb-author .name { grid-area: name; justify-self: start; margin: 0; padding: 5px 11px; background: var(--ink); color: var(--paper); font-size: 16px; line-height: 1.4; }
+.hb-author .name::before { content: '> '; content: '> ' / ''; opacity: 0.6; }
+.hb-author .name::after { content: '_'; content: '_' / ''; }
+.hb-author .text { grid-area: text; }
+.hb-author .text p { margin: 0 0 10px; }
+.hb-author .text p:last-child { margin: 0; }
+@media (max-width: 640px) {
+	.hb-author { display: block; padding: 0; border: 0; }
+	.hb-author h2 { position: static; width: auto; height: auto; overflow: visible; clip-path: none; white-space: normal; margin: 0 0 18px; padding-bottom: 0.7em; border-bottom: 1px solid var(--rule); font: 400 20px/1.35 var(--ui); }
+	.hb-author .name { margin: 20px 0 6px; padding: 0; background: none; color: var(--ink); font-size: 20px; }
+	.hb-author .name::before, .hb-author .name::after { content: none; }
+}
+/* questions and answers */
+.hb-faq { max-width: 72ch; margin-top: 56px; }
+.hb-faq h2 { font: 400 20px/1.35 var(--ui); margin: 0 0 0.7em; }
+.hb-faq .qa { padding: 14px 0; border-top: 1px solid var(--rule); }
+.hb-faq h3 { font: 400 16px/1.45 var(--ui); margin: 0 0 6px; }
+.hb-faq p { margin: 0; line-height: 1.65; }
+@media print { .hb-author, .hb-faq .qa { break-inside: avoid; } }
 .hb-near { display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--rule); }
 .hb-near a { text-decoration: none; max-width: 100%; }
 .hb-near a:last-child:not(:first-child), .hb-near a.next { text-align: right; margin-left: auto; }
 .hb-near span { display: block; font-size: 12px; color: var(--mute); }
 .hb-near a:hover b { text-decoration: underline; text-underline-offset: 3px; }
 .hb-near b { font-size: 16px; }
+/* the table of books with its search (components/handbook/Books.astro) */
+.hb-books { scroll-margin-top: 16px; margin: 0 0 40px; font: 400 14px/1.55 var(--ui); color: var(--ink); }
+.hb-books form { display: grid; gap: 14px; }
+.hb-books .ask { position: relative; max-width: 560px; }
+.hb-books :is(.ask input, select) { display: block; box-sizing: border-box; width: 100%; height: 44px; margin: 0; padding: 0 12px; border: 1px solid var(--mute); border-radius: 0; background: var(--card); color: var(--ink); font: 400 16px/1.3 var(--ui); -webkit-appearance: none; appearance: none; }
+.hb-books .ask input { padding-right: 44px; }
+.hb-books .ask input:placeholder-shown { padding-right: 12px; }
+.hb-books .ask input::placeholder { color: var(--mute); opacity: 1; }
+.hb-books .ask input::-webkit-search-cancel-button { display: none; }
+.hb-books select[name] { padding-right: 34px; text-overflow: ellipsis; background: linear-gradient(45deg, transparent 50%, currentColor 50%) right 17px center / 6px 6px no-repeat, linear-gradient(-45deg, transparent 50%, currentColor 50%) right 11px center / 6px 6px no-repeat, var(--card); }
+.hb-books :is(.ask input, select):hover { border-color: var(--ink); }
+.hb-books :is(.ask input, select):focus-visible { outline: 2px solid var(--ink); outline-offset: 0; border-color: var(--ink); }
+.hb-books :is(option, optgroup) { background: var(--card); color: var(--ink); }
+.hb-books details { min-width: 0; }
+.hb-books summary { cursor: pointer; min-height: 44px; display: none; align-items: center; }
+.hb-books fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.hb-books .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.hb-books :is(legend, .pick > span) { display: block; padding: 0; margin: 0 0 5px; font-size: 13px; color: var(--mute); }
+.hb-books legend { float: left; width: 100%; margin-bottom: -2px; }
+.hb-books .hb-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.hb-books .hb-chip { position: relative; }
+.hb-books .hb-chip.off { opacity: 0.45; cursor: default; border-color: var(--rule); }
+.hb-books .line { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 18px; margin: 26px 0 0; padding-bottom: 12px; border-bottom: 1px solid var(--ink); }
+.hb-books .line p { margin: 0; padding: 11px 0; font-size: 16px; line-height: 22px; }
+.hb-books .line .reset { margin-bottom: 4px; }
+.hb-books .order { margin-left: auto; width: 250px; max-width: 100%; }
+.hb-books ul { list-style: none; margin: 0; padding: 0; }
+.hb-books li { display: grid; grid-template-columns: minmax(0, 1fr) 236px; gap: 0 32px; padding: 14px 0; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.hb-books li > * { grid-column: 1; }
+.hb-books h3 { margin: 0; font: 400 17px/1.4 var(--ui); outline-offset: 4px; }
+.hb-books li p { margin: 4px 0 0; max-width: 78ch; }
+.hb-books .by { color: var(--ink); }
+.hb-books .facts { font-size: 13px; color: var(--mute); }
+.hb-books .links { grid-area: 1 / 2 / span 4; display: grid; align-content: start; gap: 2px; margin: 0; font-size: 13px; line-height: 1.45; color: var(--mute); }
+.hb-books .links a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.hb-books .next { margin-top: 18px; }
+.hb-books [hidden] { display: none; }
+.hb-books .in { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.hb-books :is(.kind, .yes) { grid-column: 1 / -1; }
+/* on a wide screen the filters stand to the left of the list and stay in sight while it scrolls */
+@media (min-width: 860px) {
+	.hb-books { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 0 32px; align-items: start; }
+	.hb-books .in { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+	.hb-books .kind { gap: 0; }
+	.hb-books .kind .hb-chip { width: 100%; min-height: 30px; padding: 4px 8px; border-color: transparent; background: none; }
+	.hb-books .kind .hb-chip:has(:checked) { background: var(--ink); }
+	.hb-books .kind legend { margin-bottom: 5px; }
+	.hb-books .list .line { margin-top: 0; scroll-margin-top: 16px; }
+	.hb-books li { grid-template-columns: minmax(0, 1fr); }
+	.hb-books .links { grid-area: auto; display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: 4px; }
+	.hb-books .pick select[name] { font-size: 14px; padding-left: 10px; padding-right: 28px; }
+	.hb-books form { position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow-y: auto; margin: -4px; padding: 4px; scrollbar-width: thin; }   /* 4px: room for the focus ring */
+}
+@media (min-width: 860px) and (max-width: 990px) { .hb-books .order { width: 100%; } }
+@media (max-width: 640px) {
+	.hb-books summary { display: flex; justify-content: space-between; border: 1px solid var(--mute); padding: 0 14px 0 12px; background: var(--card); font-size: 16px; }
+	.hb-books summary::after { content: '+'; font-size: 20px; }
+	.hb-books details[open] summary::after { content: '−'; }
+	.hb-books details[open] summary { margin-bottom: 14px; }
+	.hb-books .in { grid-template-columns: minmax(0, 1fr); }
+	.hb-books .order { width: 100%; }
+	.hb-books li { grid-template-columns: minmax(0, 1fr); }
+	.hb-books .links { grid-area: auto; display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 2px; }
+	.hb-books .links a { display: inline-block; padding: 10px 0; }
+	.hb-books .links span { min-height: 40px; align-content: center; }
+}
+@media (forced-colors: active) { .hb-chip:has(:checked) { forced-color-adjust: none; background: Highlight !important; color: HighlightText; } .hb-books select[name] { appearance: auto; -webkit-appearance: auto; } }

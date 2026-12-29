@@ -1,0 +1,21 @@
+{
+	"_source": "2c19498aa635",
+	"items": [
+		{
+			"q": "Quanti kelvin ha la luce del giorno?",
+			"a": "Su una fotocamera Canon l’impostazione per la luce diurna vale circa 5200 K, e quella per le lampade a incandescenza circa 3200 K. Il kelvin è l’unità di misura del colore della luce, e un numero più alto indica una luce più blu. L’ombra sta tra 7000 e 8000 K, a seconda del produttore."
+		},
+		{
+			"q": "Perché con più kelvin la foto diventa più calda?",
+			"a": "Il numero dice alla fotocamera quale luce aspettarsi, e un numero alto indica una luce bluastra. La fotocamera la compensa aggiungendo arancione, quindi la foto diventa più calda. Con un numero basso si aspetta una luce arancione, e la foto diventa più blu."
+		},
+		{
+			"q": "Come tolgo la dominante verde delle lampade fluorescenti?",
+			"a": "Sposta la scala della tinta verso il rosa, perché il numero in kelvin va solo dal blu all’arancione. Per le lampade fluorescenti Nikon suggerisce la sua impostazione apposita al posto di un numero. Per la luce artificiale Canon suggerisce una correzione verde o magenta dove serve."
+		},
+		{
+			"q": "A che cosa serve il bracketing del bilanciamento del bianco?",
+			"a": "Salva la stessa foto in più versioni di colore, così puoi sceglierne una dopo. Canon, Fujifilm e Panasonic ne fanno tre e la Nikon Z8 fino a nove. Il prezzo sono più file e, sulle Canon, raffiche più corte. Da un [file RAW](handbook:raw-and-jpeg) puoi creare queste versioni in seguito anche senza."
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "How can I tell if a picture was made by AI?",
+			"a": "Often you can't tell by looking alone, even with care. In a [test with more than 50,000 people](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes) generated pictures were recognised 72 percent of the time after one second and 80 percent after ten. The researchers name signs such as waxy skin or shadows that don't fit. A second way is to look for who published the picture first."
+		},
+		{
+			"q": "Can a program detect AI images?",
+			"a": "Programs often miss them, says a [report from Northwestern University](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes), above all when a picture was cropped or compressed afterwards. Some cameras and programs add a signed history to the file, which can say whether AI took part. This history can be removed, and a file without one is no proof of a fake."
+		},
+		{
+			"q": "Is an edited photo a fake?",
+			"a": "Whether an edited photo counts as a fake depends on what was changed and on what the picture promises. The news agency Associated Press accepts cropping and small changes of tone, and it refuses changes that substantially alter the scene. A picture that openly shows it was put together does not claim to record what was there. A caption can say what was there and what you changed."
+		},
+		{
+			"q": "Can I enter a phone photo in a news photo contest?",
+			"a": "World Press Photo accepts phone photos if they were taken in the standard mode. The [contest's page](https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation), read in December 2026, excludes HDR, portrait mode and panorama on a phone, and light effects added by it. Generated parts are banned, and so is enlarging with AI. Other contests have their own rules."
+		},
+		{
+			"q": "Do I have to label an AI picture that I post online?",
+			"a": "In the EU it depends on who you are and what the picture shows. Since 2 August 2026 a person or organisation that makes a deepfake with AI has to say so, and the law leaves out personal, non-professional activity. Where that ends was not examined, and the rules of other countries and of single websites were not read. This is no legal advice."
+		}
+	]
+}

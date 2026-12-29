@@ -1,5 +1,5 @@
 {
-	"_source": "66eae5a036d9",
+	"_source": "1aa1ebaa6413",
 	"title": "Złota spirala",
 	"summary": "Krzywa, która z każdą ćwiartką obrotu staje się około 1,6 raza szersza. Główny motyw trafia w pobliże jej środka. W jedynym znalezionym teście na zdjęciach nie miała przewagi.",
 	"figures.positions.steps.0.label": "Prawy dolny róg",
@@ -24,5 +24,7 @@
 	"figures.stairs.edit": "jedno przycięcie, ten sam format.",
 	"figures.stairs.caption": "Zakręcające schody i nałożona na nie spirala. Krzywej schodów nie zmierzono, dlatego na tej stronie nie nazywa się jej złotą.",
 	"figures.gull.alt": "Mewa stoi na żółtym szyldzie z napisem „Genève Pâquis”, na zdjęciu narysowano złotą spiralę. Spirala zwija się na złożonym skrzydle mewy.",
-	"figures.gull.caption": "Środek spirali leży na złożonym skrzydle mewy. Zewnętrzna część krzywej przecina niebo i daleki brzeg i nic w scenie za nią tam nie podąża."
+	"figures.gull.caption": "Środek spirali leży na złożonym skrzydle mewy. Zewnętrzna część krzywej przecina niebo i daleki brzeg i nic w scenie za nią tam nie podąża.",
+	"figures.nautilus.alt": "Muszla łodzika przecięta na pół. Jej komory wiją się wokół małego środka w lewej górnej części i z każdym obrotem są większe, a po prawej jest szeroki, pusty otwór. Narysowana spirala zaczyna się na zewnętrznym czubku otworu, biegnie daleko od zewnętrznej krawędzi muszli, po jej wewnętrznej stronie, i przecina komory.",
+	"figures.nautilus.caption": "Muszla łodzika przecięta na pół i złota spirala narysowana od zewnętrznego czubka otworu do środka muszli. Po każdym pełnym obrocie krawędź tej muszli jest około trzech razy dalej od środka, co zmierzono na tym zdjęciu. Złota spirala jest wtedy prawie siedem razy dalej."
 }

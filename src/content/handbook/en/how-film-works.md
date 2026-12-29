@@ -38,6 +38,8 @@ Colour film has three kinds of layer, one above another. One reacts to blue ligh
 
 The usual explanation of the hidden picture goes back to Ronald Gurney and Nevill Mott in 1938. In 1989 a researcher at Fuji Photo Film described the smallest working speck as three or four atoms. The same article shows a cut through a colour negative film: 14 layers in about two hundredths of a millimetre.
 
+[[layers]]
+
 ## Things to try
 
 - Hold a developed negative by its edges in front of a white screen. Find the sky and the darkest shadow.

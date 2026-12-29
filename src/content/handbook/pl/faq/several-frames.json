@@ -1,0 +1,25 @@
+{
+	"_source": "8cf714762843",
+	"items": [
+		{
+			"q": "Jak działa tryb nocny w telefonie?",
+			"a": "Telefon dłużej zbiera światło, dopasowuje do siebie kilka ujęć i je łączy, więc szumu jest mniej. W 2018 roku telefony Google Pixel robiły do 15 krótkich ujęć z ręki albo 6 dłuższych na statywie. Ludzie, którzy w tym czasie przechodzą przez kadr, mogą wyjść rozmazani albo podwójni."
+		},
+		{
+			"q": "Dlaczego ludzie na zdjęciu HDR są podwójni?",
+			"a": "Poruszyli się między ujęciami, które połączył aparat. HDR fotografuje ten sam widok ciemniej i jaśniej, a wszystko, co się w tym czasie poruszy, może pojawić się dwa razy, rozmazać się albo urwać w miejscu łączenia. Przy ludziach w ruchu możesz wyłączyć HDR i pogodzić się z tym, że jasne okno albo ciemny kąt straci szczegóły."
+		},
+		{
+			"q": "Dlaczego panorama wychodzi poszarpana?",
+			"a": "Coś poruszyło się między ujęciami albo było za blisko aparatu, więc brzegi do siebie nie pasowały. Producenci ostrzegają przed falami, wodospadami i bliskimi rzeczami. Obracaj aparat powoli i równo, a łokcie trzymaj przy tułowiu albo użyj statywu."
+		},
+		{
+			"q": "Jak zrobić podwójną ekspozycję, żeby nie wyszła za jasna?",
+			"a": "Daj każdemu ujęciu mniej światła, niż dostałoby pojedyncze zdjęcie, bo światło ujęć może się sumować. Canon podpowiada o jeden stopień mniej przy dwóch ujęciach. Każdą scenę widać najwyraźniej tam, gdzie druga jest ciemna, a najsłabiej tam, gdzie druga jest bardzo jasna. Inne ustawienia uśredniają ujęcia albo zostawiają w każdym punkcie tylko najjaśniejsze lub najciemniejsze. Niektóre aparaty zachowują tylko połączone zdjęcie, więc sprawdź menu, jeśli chcesz mieć też pojedyncze ujęcia."
+		},
+		{
+			"q": "Co to jest pixel shift?",
+			"a": "Pixel shift to tryb, w którym aparat między ujęciami przesuwa matrycę o maleńkie kroki i łączy ujęcia w jedno zdjęcie z większą liczbą szczegółów. W jednym z modeli pliki mają do 80 megapikseli ze statywu i do 50 z ręki. Nadaje się do nieruchomych scen, bo rzeczy, które poruszą się między ujęciami, mogą się rozmazać albo pojawić dwa razy."
+		}
+	]
+}

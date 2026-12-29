@@ -1,5 +1,5 @@
 {
-	"_source": "214182bf3066",
+	"_source": "c7cbe1d66874",
 	"title": "Près, au milieu, loin",
 	"summary": "Une photo est plate, et pourtant on voit tout de suite ce qui est près et ce qui est loin. Le chevauchement, la taille, la texture et la brume en donnent les signes.",
 	"figures.bay.steps.0.label": "Trois plans",
@@ -23,5 +23,9 @@
 	"figures.roofs.edit": "deux parties de même taille ont été découpées dans une seule photo et agrandies autant l’une que l’autre.",
 	"figures.roofs.caption": "Chevauchement, tailles plus petites et texture plus fine dans une seule photo.",
 	"figures.valley.alt": "Des tiges de fenouil sèches et des roseaux verts devant, une vallée pâle et des montagnes derrière. Un rectangle est placé sur les roseaux, l’autre sur la vallée.",
-	"figures.valley.caption": "De la brume sur une vallée. Sur une échelle de 0 à 100, l’écart entre les parties claires et sombres est d’environ 42 pour les roseaux, et d’environ 14 pour la vallée. La couleur du rectangle placé sur les roseaux est environ neuf fois plus intense. Mesures faites sur la photo publiée, sans les 5 % les plus clairs ni les 5 % les plus sombres. Le soleil bas et la pellicule expliquent peut-être une partie de la différence."
+	"figures.valley.caption": "De la brume sur une vallée. Sur une échelle de 0 à 100, l’écart entre les parties claires et sombres est d’environ 42 pour les roseaux, et d’environ 14 pour la vallée. La couleur du rectangle placé sur les roseaux est environ neuf fois plus intense. Mesures faites sur la photo publiée, sans les 5 % les plus clairs ni les 5 % les plus sombres. Le soleil bas et la pellicule expliquent peut-être une partie de la différence.",
+	"figures.painted-distance.alt": "Un vaste paysage peint, vu d’en haut. Devant, un sol brun et des rochers, où un vieil homme à demi nu est agenouillé près d’une table de pierre portant un livre ouvert. Derrière, des collines vertes, des villages et une rivière sinueuse, puis, plus loin, un rivage bleu, une baie avec des bateaux et des montagnes très pâles.",
+	"figures.painted-distance.caption": "Dans ce tableau du XVIe siècle, la couleur et la luminosité changent avec la distance. Le sol au premier plan est brun, les terres derrière lui sont vertes et le rivage lointain est bleu. Les montagnes à l’horizon sont presque aussi claires que les nuages au-dessus d’elles.",
+	"figures.depth-map.alt": "Une pièce carrée vue de face, en nuances de gris. Les murs, le sol et le plafond sont blancs au bord avant et s’assombrissent vers le mur du fond, qui est noir. Un bloc bas, devant, est gris clair, et un bloc haut, derrière, est gris moyen.",
+	"figures.depth-map.caption": "Une carte de profondeur d’une pièce avec deux blocs. Le bloc proche est clair, le plus éloigné est plus sombre et le mur du fond est noir. Un programme informatique a dessiné cette carte à partir d’un modèle de la pièce : ce n’est donc pas une estimation faite à partir d’une photo."
 }

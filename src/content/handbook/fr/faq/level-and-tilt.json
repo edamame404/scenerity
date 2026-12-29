@@ -1,0 +1,21 @@
+{
+	"_source": "cf354615cb21",
+	"items": [
+		{
+			"q": "Quelle est la différence entre un horizon penché et un plan débullé ?",
+			"a": "Les deux viennent d’un appareil penché sur le côté ; dans un plan débullé, il l’est exprès. Au cinéma, on l’utilise pour créer un malaise dans une scène. Un horizon peut se retrouver penché sans que ce soit prévu, et sur une longue ligne plate comme la mer, même une petite rotation se voit facilement."
+		},
+		{
+			"q": "À partir de combien de degrés voit-on qu’une photo est penchée ?",
+			"a": "On n’a trouvé aucune étude qui l’ait mesuré. Dès 1 degré, une ligne qui traverse toute l’image a une extrémité plus haute que l’autre d’environ 1,7 % de la largeur, soit environ 100 pixels sur une photo de 6 000 pixels de large. Une mer un peu penchée se remarque plus facilement qu’un changement dans la pente d’un toit, car on évalue les lignes horizontales avec plus de précision."
+		},
+		{
+			"q": "Pourquoi le plan débullé s’appelle-t-il « Dutch angle » en anglais ?",
+			"a": "Selon une histoire, Dutch, « néerlandais » en anglais, viendrait de Deutsch, le mot allemand pour « allemand », car les deux se ressemblent à l’oreille. Les images penchées étaient courantes dans les films allemands, et le nom serait apparu en Amérique dans les années 1920. Le [dictionnaire du cinéma de l’université de Kiel](https://filmlexikon.uni-kiel.de/doku.php/dutch) le rapporte comme une anecdote."
+		},
+		{
+			"q": "Pourquoi ma photo a-t-elle l’air penchée alors que l’appareil était de niveau ?",
+			"a": "La ligne que vous regardez peut être d’elle-même en pente sur la photo. Cela peut arriver avec une rive qui vient vers vous, même quand l’appareil est de niveau, et les murs penchent l’un vers l’autre quand l’appareil est dirigé vers le haut ou vers le bas. Le bord lointain de la mer ou d’un grand lac est horizontal, et vous pouvez donc vous en servir pour vérifier la photo."
+		}
+	]
+}

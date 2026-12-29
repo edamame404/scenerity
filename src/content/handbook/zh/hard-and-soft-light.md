@@ -80,7 +80,7 @@
 - 硬光下，很亮和很暗的部分可能紧挨在一起，相机可能会丢失其中一边的细节。
 - 柔光下清楚的影子很少，本来就平的东西可能显得更平。[光的方向](handbook:light-direction)也更难看出来。
 - 在灯或太阳前挂一块布，会挡掉一部分光。[这篇教程](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/)里的布挡掉了两挡，也就是只剩四分之一。这时照片需要更长的曝光时间、更大的光圈或更高的 ISO。
-- 后期的滑块可以把影子变亮或变暗，影子的形状和边缘仍然是拍下来时的样子。在画面上涂画则两样都能改变。在比尔·布兰特（Bill Brandt）的照片上，[一家博物馆发现](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf)了黑色颜料，它让影子更浓，有几处还在原本没有影子的地方添上了影子。
+- 后期的滑块可以把影子变亮或变暗，影子的形状和边缘仍然是拍下来时的样子。在画面上涂画则两样都能改变。在[比尔·布兰特（Bill Brandt）](https://www.moma.org/artists/740-bill-brandt)的照片上，[一家博物馆发现](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf)了黑色颜料，它让影子更浓，有几处还在原本没有影子的地方添上了影子。
 
 下一张照片里，很亮和很暗的部分紧挨在一起。
 
@@ -99,6 +99,8 @@
 在[另一项研究中，67 名学生](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/)看一些小块图像。当一侧较暗时，他们大多把清晰的边缘看作物体的边界，把模糊的边缘看作影子。
 
 [第三项研究](https://hrcak.srce.hr/305501)记录了 31 人看七张照片时眼睛的移动。其中一张照片里有一个人和一座塔的巨大影子，他们的目光停在影子上的次数比停在人身上的多。在其他照片里，结果各不相同。面积大的区域，单凭大小就会得到更多次停留，而这项研究没有说明是否考虑了这一点。
+
+[[people]]
 
 ## 可以试试
 

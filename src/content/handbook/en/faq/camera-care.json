@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Can I clean a lens with alcohol?",
+			"a": "Only in extreme cases, according to Olympus, and then with denatured alcohol on a cotton cloth. It burns easily, so keep it away from flames. For fingerprints Nikon advises a little lens cleaner on a soft cloth, after the dust has been blown off. Keep alcohol away from the body of the camera: Fujifilm warns that it can discolour or deform the leather."
+		},
+		{
+			"q": "Can mould in a lens be removed?",
+			"a": "Sometimes, where the glass can be reached. According to [Wikipedia](https://en.wikipedia.org/wiki/Lens_fungus) mould can be cleaned from such surfaces in some cases, but its acids may already have damaged the glass or the coating for good. Damp helps it grow, so Nikon advises against storing a camera in stale air or above 60 percent relative humidity."
+		},
+		{
+			"q": "What do I do if my camera gets wet?",
+			"a": "Wipe it dry at once with a soft, dry cloth, as Fujifilm advises. If the water was salty, Nikon advises wiping the camera with a cloth lightly dampened with fresh water and then drying it well. [Nikon also warns](https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html) that water inside makes the mechanism rust, which can be expensive or impossible to repair. For a soaked camera the manuals we read give no steps at home, so ask a workshop."
+		},
+		{
+			"q": "Why does my camera battery run out faster in the cold?",
+			"a": "A battery gives less charge at low temperatures, and the display in the camera shows it. [Nikon advises](https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html) going out with a full battery and keeping a spare one in a warm place, so that you can swap them. A cold battery may recover some of its charge once it is warm again."
+		},
+		{
+			"q": "Why is there a spot in the same place in all my photos?",
+			"a": "It can be dust on the sensor. To check, take several photos of an evenly bright wall, enlarge them and see whether the spot stays where it was. The Fujifilm X-T3 can shake dust off through a menu item. If the spot is still there, Nikon recommends leaving the cleaning to its service, and both makers warn against touching the sensor with a brush."
+		}
+	]
+}

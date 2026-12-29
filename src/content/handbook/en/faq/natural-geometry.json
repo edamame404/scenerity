@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Is a tree a real fractal?",
+			"a": "Only approximately. The trunk divides into branches and the branches into twigs, so a small part resembles the whole. In mathematics such a repetition can go on without end, and in nature it stops after a few steps. The leaves of ferns, for example, repeat on two to four levels."
+		},
+		{
+			"q": "What is the golden angle?",
+			"a": "The golden angle is about 137.5 degrees. In some plants each new part grows that much further round than the one before, and the seeds of a sunflower are the usual example. To see it in a photo you need a view from straight above, because from the side the angle can't be measured."
+		},
+		{
+			"q": "What does fractal dimension mean?",
+			"a": "It is a number that tells how much fine detail an outline has. A smooth line has the value 1. Close to 2 the line is so broken that it almost fills the surface. Clouds measure about 1.3 and trees from 1.28 to 1.9."
+		},
+		{
+			"q": "Do pictures of nature calm people down?",
+			"a": "Some studies point that way. [A review of 2011](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00060/full) names earlier work: people were more relaxed looking at natural landscapes than at views of towns, and pictures of nature in hospitals eased anxiety and stress. In the authors' own test 24 people did mental tasks in front of a picture, and their stress rose least with a pattern of middle detail. The authors call their experiments preliminary."
+		},
+		{
+			"q": "How do I photograph a tree so that the thin branches show?",
+			"a": "Look for a plain background that is brighter or darker than the branches, such as a pale sky. In front of other trees the fine lines mix with the detail behind them. Wind moves thin twigs, so they may need a shorter shutter speed, and in a small copy of the photo they can disappear."
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "q": "Can I use ISO 400 film on a sunny day?",
+      "a": "Yes, if your camera has a short enough time or a small enough opening. For sun with distinct shadows, [Kodak's sheet for Portra 400](https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf) gives 1/500 of a second at f/11. If the shortest time on your camera is 1/250, the opening for the same light is f/16."
+    },
+    {
+      "q": "What is the difference between ISO 200 and ISO 400 film?",
+      "a": "ISO 400 film needs half as much light, which is one stop. With the same opening the time can be half as long, for example 1/500 of a second where ISO 200 needs 1/250. A higher number usually comes with stronger grain. Kodak's own values show an exception: in a print of 4 by 6 inches Gold 200 has 44 and Portra 400 has 37, and a lower number means less visible grain."
+    },
+    {
+      "q": "What happens if I set the wrong ISO on a film camera?",
+      "a": "The light meter then measures for a different film, so each frame gets too much or too little light. If the number was too high, a lab may be able to develop the whole roll for longer (pushing), so tell it what was set. For rolls of HP5 Plus exposed by mistake at 50 to 200, Ilford gives development times and expects usable negatives of lower quality than normal ones."
+    },
+    {
+      "q": "Can I change the ISO in the middle of a roll?",
+      "a": "You can turn the dial, but the roll is developed as a whole, so one change in development applies to every frame. For this reason Ilford advises using one setting from the first frame to the last. The dial only tells the light meter which film is loaded, and the speed of the film itself stays the same. A digital camera lets you change [ISO](handbook:iso) for every photo."
+    }
+  ]
+}

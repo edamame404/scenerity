@@ -1,0 +1,21 @@
+{
+	"_source": "0c88f0a614b3",
+	"items": [
+		{
+			"q": "Comment fonctionne le mode portrait ?",
+			"a": "Le logiciel trouve le sujet, estime à quelle distance se trouve tout le reste et rend plus floues les parties lointaines. Cette estimation s’appelle une carte de profondeur. Certains logiciels se contentent de séparer une personne du reste et de rendre ce reste flou. La [profondeur de champ](handbook:depth-of-field) de l’appareil lui-même ne demande aucune estimation, et il faut la choisir avant la prise de vue."
+		},
+		{
+			"q": "Pourquoi le mode portrait rend-il flous les cheveux ou les lunettes ?",
+			"a": "Le logiciel ne fait qu’estimer la distance, et des choses fines peuvent donc se retrouver du mauvais côté de la limite. Les branches fines et les espaces entre les doigts posent le même problème. Sur un iPhone, vous pouvez affaiblir le flou plus tard ou désactiver l’effet pour cette photo."
+		},
+		{
+			"q": "Comment enlever les coins sombres d’une photo ?",
+			"a": "Un logiciel de retouche peut éclaircir les coins avec le réglage du vignetage, le même qui sert à les assombrir. Les coins sombres peuvent venir de l’objectif lui-même, comme l’explique l’article sur [ce que l’objectif ajoute](handbook:lens-traits). Couper les bords enlève aussi la partie la plus sombre. Si les coins deviennent plus clairs que le milieu, ils peuvent faire penser à une brume pâle."
+		},
+		{
+			"q": "Est-ce que le vignetage attire le regard vers le centre ?",
+			"a": "Ce conseil vient de la pratique, et on n’a trouvé aucune étude qui l’ait mesuré. Le flou, lui, a été étudié : dans un article de 2013, des personnes regardaient plus tôt et plus souvent un endroit net qu’un endroit flou. Des coins sombres assombrissent aussi ce qui s’y trouve, par exemple un visage au bord d’un groupe."
+		}
+	]
+}

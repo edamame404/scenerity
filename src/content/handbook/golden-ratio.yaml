@@ -59,8 +59,34 @@ figures:
     caption:
       en: The golden rectangle keeps 93 percent of this 3:2 photo. The part to the left of the line is a square. The part to the right is a smaller golden rectangle, standing upright.
       uk: Золотий прямокутник зберігає 93 відсотки цього фото 3:2. Ліворуч від лінії лежить квадрат. Праворуч менший золотий прямокутник, поставлений вертикально.
+  dali:
+    kind: photo
+    image: work:dali-scheme
+    alt: { en: "A simple grey drawing of how a painting is laid out, with the lines of the golden ratio over it. A table runs across the whole width in the lower part. One figure sits behind it in the middle, two figures kneel in front of it on the left and on the right.", uk: "Простий сірий рисунок композиції картини, поверх нього лінії золотого перетину. У нижній частині на всю ширину тягнеться стіл. За ним посередині сидить одна постать, перед ним ліворуч і праворуч дві постаті стоять навколішки." }
+    draw: [golden-section]
+    caption:
+      en: The layout of Dalí’s painting, drawn for this article. Dalí died in 1989. In Ukraine and the European Union his works are protected until the end of 2059, so the painting itself is behind the link.
+      uk: Схема картини Далі, намальована для цієї статті. Далі помер 1989 року. В Україні та Європейському Союзі його твори захищено до кінця 2059 року, тому саму картину можна побачити за посиланням.
+  dodecahedron:
+    kind: photo
+    image: work:leonardo-dodecahedron
+    alt: { en: "An old print on yellowed paper: the open frame of a body with twelve faces, all of them pentagons. The frame is drawn like wooden beams with shaded sides, and the far beams show through the openings.", uk: "Стара гравюра на пожовклому папері: порожнистий каркас тіла з дванадцятьма гранями у формі п’ятикутників. Каркас намальовано як дерев’яні бруси із заштрихованими боками, крізь отвори видно дальні бруси." }
+    caption:
+      en: The dodecahedron in Pacioli’s book of 1509. In Dalí’s painting beams like these frame the view behind the table.
+      uk: Додекаедр у книжці Пачолі 1509 року. На картині Далі такі самі бруси обрамляють краєвид за столом.
+  parthenon:
+    kind: photo
+    image: work:boissonnas-parthenon
+    alt: { en: "An old brownish photo of a ruined Greek temple, seen from one end. Eight tall columns carry a long band of stone, and only pieces of the gable are left on top. Broken columns and blocks lie in front.", uk: "Давнє коричнювате фото зруйнованого грецького храму, вигляд із торця. Вісім високих колон тримають довгу кам’яну балку, а від фронтону вгорі лишилися тільки уламки. Перед храмом лежать розбиті колони й брили." }
+    caption:
+      en: "One end of the Parthenon in Athens, seen from a little to one side. Some say that a golden rectangle fits around its front. Most of the gable is missing, so in this photo the top of such a rectangle would be a guess."
+      uk: "Торець Парфенона в Афінах, знятий трохи збоку. Дехто каже, що його фасад вміщується в золотий прямокутник. Більшої частини фронтону немає, тож верхній край такого прямокутника на цьому фото довелося б угадувати."
 sources:
+  - { name: "National Gallery of Art: Dalí, The Sacrament of the Last Supper", url: "https://www.nga.gov/artworks/46590-sacrament-last-supper" }
+  - { name: "Divina proportione, Wikipedia", url: "https://en.wikipedia.org/wiki/Divina_proportione" }
+  - { name: "Luca Pacioli, Divina proportione, 1509, scan of the Getty Research Institute", url: "https://archive.org/details/divinaproportion00paci" }
   - { name: "Golden ratio, Wikipedia (Fechner, the Parthenon, Dalí, 565 paintings)", url: "https://en.wikipedia.org/wiki/Golden_ratio" }
+  - { name: "Cleveland Museum of Art: Boissonnas, The Parthenon", url: "https://clevelandart.org/art/2021.56" }
   - { name: "Composition (visual arts), Wikipedia", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }
   - { name: "Christopher Green, 1995: review of research on the golden section (abstract)", url: "https://doi.org/10.1068/p240937" }
   - { name: "McManus, Cook and Hunt, 2010: preferences for rectangles (abstract)", url: "https://doi.org/10.1037/a0017316" }

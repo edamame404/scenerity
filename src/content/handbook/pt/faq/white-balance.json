@@ -1,0 +1,21 @@
+{
+	"_source": "10b871356255",
+	"items": [
+		{
+			"q": "Por que minhas fotos dentro de casa saem alaranjadas?",
+			"a": "As lâmpadas comuns dão uma luz alaranjada. Os seus olhos se adaptam a ela, enquanto a câmera precisa adivinhar ou ser informada. O ajuste pronto para lâmpadas incandescentes acrescenta azul e tira o laranja. Uma correção completa também pode tirar o tom dourado que as lâmpadas dão à noite, por isso vários fabricantes oferecem um modo automático que deixa um pouco do tom quente."
+		},
+		{
+			"q": "Por que minhas fotos saem azuladas?",
+			"a": "A causa pode estar na luz ou em um ajuste. A sombra aberta em um dia de sol dá uma luz azulada, e a câmera pode não tê-la corrigido. O ajuste para lâmpadas incandescentes também deixa azuis as fotos à luz do dia, se continuou ligado desde que você estava em um ambiente interno. Os ajustes prontos Sombra e Nublado deixam a foto mais quente."
+		},
+		{
+			"q": "O balanço de brancos automático é suficiente?",
+			"a": "Depende de as fotos precisarem combinar entre si. No modo automático, a câmera adivinha a partir da cena, e fotos do mesmo lugar podem sair com cores diferentes. Um ajuste pronto continua igual de uma foto para a outra, e também continua igual quando você sai da rua e entra em uma sala."
+		},
+		{
+			"q": "Qual balanço de brancos usar em um dia nublado?",
+			"a": "O ajuste pronto Nublado é feito para isso e deixa a foto um pouco mais quente. Sombra a deixa mais quente ainda, e Luz do dia é para o sol direto. Você também pode usar um ajuste pronto fora da luz dele: sob o sol, Sombra deixa a foto dourada."
+		}
+	]
+}

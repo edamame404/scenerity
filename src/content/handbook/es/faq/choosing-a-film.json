@@ -1,0 +1,25 @@
+{
+	"_source": "aa70009153ee",
+	"items": [
+		{
+			"q": "¿Cómo sé qué carrete lleva mi cámara?",
+			"a": "Mira en el compartimento de la película o en el manual de la cámara. Una cámara de 35 mm lleva un pequeño cartucho metálico, y esta película se llama también 135. Una cámara para película 120 lleva un rollo más ancho en una bobina con papel. Las cámaras grandes llevan placas sueltas, de una en una."
+		},
+		{
+			"q": "¿Cuántas fotos tiene un carrete?",
+			"a": "Un carrete de 35 mm suele tener 24 o 36 fotos. Uno de 120 da 12 en una cámara de fotos cuadradas de 6 por 6 cm. En otras cámaras de 120 la imagen es más corta o más larga, así que el número cambia, como muestra [tamaños de película y de sensor](handbook:film-and-sensor-sizes)."
+		},
+		{
+			"q": "¿Puedo usar película de luz de día en interiores con lámparas?",
+			"a": "Sí, pero con bombillas de las antiguas una película de luz de día da una imagen cálida, anaranjada. Un filtro azul en el objetivo corrige el color y quita luz: con él, Kodak da a la Portra 400 una sensibilidad de 100 bajo focos de estudio, dos pasos menos. También hay películas hechas para la luz de lámparas, como la 500T, película de cine de Kodak."
+		},
+		{
+			"q": "¿Qué diferencia hay entre Kodak Gold 200 y Portra 400?",
+			"a": "Portra 400 necesita la mitad de luz que Gold 200, es decir, un paso menos. Las dos son películas negativas en color para la luz del día y el flash, y las dos se revelan con el proceso C-41. La ficha de Kodak para Gold 200 habla de fotografía general, y la de Portra 400, de retratos, moda, naturaleza y viajes. Las cifras que da Kodak sobre su grano están en [sensibilidad de la película](handbook:film-speed)."
+		},
+		{
+			"q": "¿Puedo usar película Instax en una cámara Polaroid?",
+			"a": "No, las películas de Instax y de Polaroid no sirven en las cámaras de la otra marca. Las propias películas de Polaroid también se diferencian entre sí: la i-Type no lleva pila dentro, así que no funciona en las antiguas cámaras 600. Antes de comprar, mira en el manual de la cámara qué película lleva."
+		}
+	]
+}

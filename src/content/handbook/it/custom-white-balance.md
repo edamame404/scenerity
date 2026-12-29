@@ -26,6 +26,8 @@ La carta bianca può essere leggermente crema o leggermente blu. Il cemento, l�
 
 Una tabella di colori ha molti riquadri di colore noto. La fotografi nella stessa luce, e un programma usa i riquadri per creare una correzione per la tua fotocamera (profilo della fotocamera). Puoi applicarla ai file RAW nei programmi di fotoritocco che accettano questi profili.
 
+[[chart]]
+
 ## Che cosa costa
 
 - Serve un cartoncino, e una nuova misurazione ogni volta che la luce cambia.
@@ -38,7 +40,7 @@ Con i [file RAW](handbook:raw-and-jpeg) puoi fotografare il cartoncino una volta
 
 In uno [studio del 2025 con 20 persone](https://arxiv.org/html/2504.05623v2) sul [bilanciamento del bianco](handbook:white-balance), nel 72 per cento delle prove le foto con il colore regolato a occhio sono state giudicate più naturali di quelle corrette con una tabella di colori.
 
-In [uno studio del 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) sono stati fotografati pezzi di silicone colorato con una sola fotocamera Nikon. In una scatola con luce uniforme (light box), i colori erano più lontani da quelli misurati dopo la calibrazione con un cartoncino grigio che senza. L’articolo non dice se le foto senza cartoncino usassero la modalità automatica.
+In [uno studio del 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) sono stati fotografati pezzi di silicone colorato con una sola fotocamera Nikon. In un piccolo box fotografico, quando la fotocamera era regolata con un cartoncino grigio, i colori erano più lontani da quelli misurati che senza il cartoncino. In alcune stanze di una clinica le differenze più piccole si sono ottenute correggendo le foto più tardi al computer con l’aiuto del cartoncino. L’articolo non dice se le foto senza cartoncino usassero la modalità automatica.
 
 ## Da provare
 

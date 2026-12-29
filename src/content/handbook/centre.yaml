@@ -43,9 +43,20 @@ figures:
     caption:
       en: One plane in three places. Between the two crops only its place across the frame changes.
       uk: Один літак у трьох місцях. Між двома обрізаними варіантами змінюється лише його місце по ширині кадру.
+  zebra:
+    kind: photo
+    image: work:stubbs-zebra
+    draw: [{ line: [0.5, 0, 0.5, 1] }]
+    alt:
+      en: "An old painting: a zebra stands in a dark wood, seen from the side and facing left, with trees on both sides. An upright line in the middle of the picture runs through its body. There is a little more room behind its tail than in front of its nose."
+      uk: "Давня картина: зебра стоїть у темному лісі, її видно збоку, вона повернута ліворуч, дерева є з обох боків. Вертикальна лінія посередині картини проходить крізь її тулуб. За хвостом трохи більше місця, ніж перед носом."
+    caption:
+      en: "The upright middle line runs through the body of the zebra. About 26 percent of the width is free in front of it and about 31 percent behind it, while the animals in the study had on average a little more space in front. For Stubbs the study measured prints, and this painting is an example chosen for this page."
+      uk: "Вертикальна середня лінія проходить крізь тулуб зебри. Перед нею вільно близько 26 відсотків ширини, а позаду близько 31, тоді як у тварин із дослідження в середньому було трохи більше місця попереду. Роботи Стаббса дослідники вимірювали на гравюрах, а цю картину взято для сторінки як приклад."
 sources:
   - { name: "Palmer Lab, University of California, Berkeley: spatial composition", url: "https://palmerlab.berkeley.edu/spatial.html" }
   - { name: "Hoh, Zhang and Dodgson 2023: thirds or centre, 117 people (poster)", url: "https://fanglue.github.io/papers/AsiaPoster.pdf" }
   - { name: "Bertamini and others 2011: animals in the pictures of Bewick, Stubbs and a bestiary (also describes Palmer, Gardner and Wickens 2008)", url: "https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf" }
+  - { name: "Yale Center for British Art: George Stubbs, Zebra", url: "https://collections.britishart.yale.edu/catalog/tms:5009" }
   - { name: "Judd, Ehinger, Durand and Torralba 2009: Learning to predict where humans look", url: "https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf" }
   - { name: "Composition (visual arts), Wikipedia", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }

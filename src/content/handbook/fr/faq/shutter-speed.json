@@ -1,0 +1,25 @@
+{
+	"_source": "a5c2bdc3648d",
+	"items": [
+		{
+			"q": "Que veut dire 1/250 sur un appareil photo ?",
+			"a": "Cela veut dire que l’appareil recueille la lumière pendant un 250e de seconde. Plus le nombre après la barre est grand, plus le temps est court : 1/500 est deux fois plus court et laisse entrer deux fois moins de lumière. Sur beaucoup d’appareils, ce réglage est noté S ou Tv."
+		},
+		{
+			"q": "Quelle vitesse d’obturation pour des enfants ou un chien qui courent ?",
+			"a": "Aucun nombre ne convient à lui seul, car la traînée sur la photo dépend de la vitesse, de la distance et de la direction. [Les fiches pédagogiques de Nikon](https://static.nikonusa.com/pdf/nikonschool/sat.pdf) proposent par exemple 1/250 pour une personne qui marche et 1/1000 pour un oiseau en vol ; une course demande donc sans doute un temps plus court que 1/250. Quelqu’un qui vient droit vers vous laisse une traînée plus courte que quelqu’un qui traverse le cadre."
+		},
+		{
+			"q": "Pourquoi les passants sont-ils flous et les bâtiments nets ?",
+			"a": "Les passants ont bougé pendant que l’appareil recueillait la lumière, alors que les bâtiments et l’appareil sont restés immobiles. Avec un temps plus court, les personnes deviennent plus nettes, et il entre moins de lumière. Si les bâtiments sont flous aussi, c’est l’appareil lui-même qui a bougé ; l’article [Stabilité de l’appareil](handbook:camera-shake) en parle."
+		},
+		{
+			"q": "Comment obtenir un fond filé derrière un cycliste ?",
+			"a": "Tournez l’appareil en même temps que le cycliste pendant que l’obturateur est ouvert. Le cycliste garde alors une partie de ses détails, et le fond se transforme en traînées. Le temps dépend de la vitesse : vous pouvez essayer d’abord 1/60, puis 1/30 et 1/15. Beaucoup de vues peuvent être ratées."
+		},
+		{
+			"q": "Peut-on supprimer le flou de mouvement à la retouche ?",
+			"a": "Un logiciel peut le réduire un peu et risque de laisser de faux contours. La traînée a été enregistrée en même temps que la chose qui bougeait, et elle reste donc dans l’image. Si la scène le permet, refaites la photo avec un temps plus court."
+		}
+	]
+}

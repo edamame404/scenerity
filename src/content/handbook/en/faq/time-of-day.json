@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "What time does golden hour start?",
+			"a": "It has no fixed clock time, because it follows the sunrise and the sunset of the day. If you count from a sun 6 degrees high, the evening one in Lviv starts 51 minutes before sunset in late June, 42 in late March and 57 in late December. One planning tool counts from 10 degrees, so there it starts earlier."
+		},
+		{
+			"q": "What is the difference between golden hour and blue hour?",
+			"a": "In golden hour the sun is low and usually still shines on things, so shadows are long and the colour is warm. In blue hour it is below the horizon. The light then comes from the sky, it is mostly blue, and shadows have no sharp edges. Both happen twice a day, around sunrise and around sunset."
+		},
+		{
+			"q": "What does midday sun do to a photo?",
+			"a": "With a high sun, shadows are short and lie under things, and on a clear day the difference between sun and shade is large. One of the two may then lose detail in the photo. In late December the midday sun in Lviv climbs only to 17 degrees, so winter noon can look like a late afternoon in summer."
+		},
+		{
+			"q": "How long is there enough light for photos after sunset?",
+			"a": "There is no fixed limit, because the camera can collect light for longer. Under a clear sky in Lviv in late March the light halves about every 4 to 5 minutes, and after 32 minutes the ground gets about 130 times less than at sunset. A wider opening of the lens (aperture) helps as well, and so does a higher ISO, which makes the picture brighter."
+		},
+		{
+			"q": "Is it safe to photograph the sun?",
+			"a": "It can be dangerous for your eyes. Looking at the sun can injure them, and [NASA warns](https://science.nasa.gov/eclipses/safety/) that through a camera lens without a sun filter the injury is instant and severe. To find out where the sun will be, use a planning tool, or measure its height on a building and keep your eyes off the sun."
+		}
+	]
+}

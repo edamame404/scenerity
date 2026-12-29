@@ -1,5 +1,5 @@
 {
-	"_source": "66eae5a036d9",
+	"_source": "1aa1ebaa6413",
 	"title": "Espiral áurea",
 	"summary": "Uma curva que fica cerca de 1,6 vez mais larga a cada quarto de volta. O assunto fica perto do centro dela. No único teste com fotos que foi encontrado, ela não teve nenhuma vantagem.",
 	"figures.positions.steps.0.label": "Embaixo, à direita",
@@ -24,5 +24,7 @@
 	"figures.stairs.edit": "um corte, com o mesmo formato.",
 	"figures.stairs.caption": "Uma escada que faz curva, com a espiral por cima. A curva da escada não foi medida, por isso esta página não a chama de áurea.",
 	"figures.gull.alt": "Uma gaivota em pé sobre uma placa amarela onde se lê Genève Pâquis, com uma espiral áurea desenhada sobre a foto. A espiral se fecha sobre a asa dobrada da gaivota.",
-	"figures.gull.caption": "O centro da espiral está na asa dobrada da gaivota. A parte externa da curva atravessa o céu e a margem distante, e nada na cena a acompanha ali."
+	"figures.gull.caption": "O centro da espiral está na asa dobrada da gaivota. A parte externa da curva atravessa o céu e a margem distante, e nada na cena a acompanha ali.",
+	"figures.nautilus.alt": "Uma concha de náutilo cortada ao meio. As câmaras dela dão voltas em torno de um centro pequeno, no alto, à esquerda, e ficam maiores a cada volta. À direita há uma abertura larga e vazia. A espiral desenhada começa na ponta externa da abertura, passa bem para dentro da borda externa da concha e corta as câmaras.",
+	"figures.nautilus.caption": "Uma concha de náutilo cortada ao meio, com uma espiral áurea desenhada da ponta externa da abertura até o centro. A cada volta completa, a borda desta concha fica cerca de três vezes mais longe do centro, segundo a medição feita nesta foto. A espiral áurea fica quase sete vezes mais longe."
 }

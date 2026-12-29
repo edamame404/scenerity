@@ -1,0 +1,21 @@
+{
+	"_source": "c389567a0e4e",
+	"items": [
+		{
+			"q": "Existe um formato certo de histograma?",
+			"a": "Nenhuma forma é uma meta, porque o gráfico só mostra quanto de cada tom a foto tem. A neve o empurra para a direita, e uma rua à noite, para a esquerda, enquanto a neblina faz um morro estreito no meio. Em um estudo com 24 pessoas, os autores escreveram que o histograma sozinho não dá informação suficiente sobre a exposição de uma foto."
+		},
+		{
+			"q": "Por que partes da minha foto piscam na tela da câmera?",
+			"a": "As partes que piscam são áreas de um branco quase puro ou de um preto quase puro, onde os detalhes podem ter se perdido. Algumas câmeras pintam essas áreas em vez de piscar, e a OM System OM-1 Mark II deixa você definir onde o aviso começa. Na maioria das câmeras, ele é calculado a partir da imagem pronta, então um arquivo RAW ainda pode ter detalhes ali."
+		},
+		{
+			"q": "O que são as listras nas partes claras da tela da câmera?",
+			"a": "São um aviso chamado zebra: a câmera desenha listras sobre todas as partes mais claras que um nível escolhido por você. Esse desenho de listras vem das câmeras de vídeo. As listras sozinhas não dizem que os detalhes se perderam, já que é você quem define o nível."
+		},
+		{
+			"q": "Por que uma flor vermelha perdeu os detalhes se o histograma parece normal?",
+			"a": "Um gráfico só da luminosidade pode não mostrar que uma única cor chegou ao limite, como o vermelho de uma flor. As pétalas perdem então os detalhes, embora nada apareça na borda do gráfico. Gráficos separados para vermelho, verde e azul revelam isso, se a sua câmera ou o seu programa de edição os tiver."
+		}
+	]
+}

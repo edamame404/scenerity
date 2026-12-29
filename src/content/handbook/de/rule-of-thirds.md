@@ -22,7 +22,9 @@ In der Bildmitte ist der Platz auf beiden Seiten gleich. Dicht am Rand liegt er 
 
 ## Was Studien ergeben haben
 
-Der Name geht auf das Jahr 1797 zurück, als John Thomas Smith darüber schrieb, eine Landschaft in ein Drittel und zwei Drittel zu teilen. Er meinte Flächen, etwa Himmel und Land. 1845 entgegnete George Field, das liefere „kein allgemeines Gesetz“.
+Der Name geht auf das Jahr 1797 zurück, als John Thomas Smith darüber schrieb, eine Landschaft in ein Drittel und zwei Drittel zu teilen. Er begann mit Licht und Schatten und wandte dasselbe Verhältnis dann auf die Linien eines Bildes an, mit Himmel, Wasser und Land als Beispielen. Auch für Form und Farbe empfahl er es. 1845 schrieb George Field in einem Buch über Farbe, das liefere „kein allgemeines Gesetz“.
+
+[[smith]]
 
 [Forschende in Berkeley](https://doi.org/10.1167/14.10.367) ließen Menschen zwischen Bildern wählen, auf denen ein einzelner Gegenstand an verschiedenen Stellen lag. Die Schnittpunkte waren nicht am beliebtesten. Das war die Mitte, und zwar bei jedem der getesteten Gegenstände. Lag ein Gegenstand außerhalb der Mitte, gefiel es den Leuten besser, wenn er ins Bild hinein gerichtet war. In [einem Test von 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) mit Fotos eines einzelnen Gegenstands verglichen 117 Menschen die Mitte mit zwei Stellen auf den Dritteln, und in 64 Prozent ihrer Antworten nannten sie die Mitte am angenehmsten.
 

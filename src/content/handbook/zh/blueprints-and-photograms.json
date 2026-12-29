@@ -1,12 +1,14 @@
 {
-	"_source": "ded5a9ce476e",
+	"_source": "e54e70b7159c",
 	"title": "蓝晒、物影照片和其他手工印相",
 	"summary": "把东西放在感光纸上做出的画面，用阳光和水做出的蓝色照片，以及接触药水之前需要知道的事。",
 	"figures.shadow.caption": "这里的墙起的作用就像物影照片的纸，只是它什么也留不下。棕榈叶离墙有一段距离，所以影子的边缘是柔和的。把叶子平压在纸上，边缘会更清晰。",
+	"figures.algae.alt": "蓝色的一页，上面有海藻浅色的形状。一株大的占据中间，有许多扁平、分叉的枝，上方是几株带细丝的小海藻。底部有手写的文字：Dictyota dichotoma, in the young state, & in fruit。",
+	"figures.algae.caption": "安娜·阿特金斯书中的一页，约 1843 至 1853 年。每株海藻都放在纸上，留下了自己的形状。海藻自身重叠的地方，透过的光较少，颜色就更浅。",
 	"figures.blue.before.label": "网站原样",
 	"figures.blue.before.alt": "绳网深色的影子铺在灰色的碎石上，黑白照片。",
 	"figures.blue.after.label": "明暗互换并变蓝",
 	"figures.blue.after.alt": "同样的影子，现在是深蓝色碎石上的一片浅蓝色形状。",
 	"figures.blue.edit": "亮和暗互换了，提高了对比度，并把画面染成蓝色。",
-	"figures.blue.caption": "模仿蓝色物影照片的原理。在影子里的地方保持浅色，被照亮的地方变蓝。这篇文章里没有展示真正的蓝晒照片。"
+	"figures.blue.caption": "模仿蓝色物影照片的原理。在影子里的地方保持浅色，被照亮的地方变蓝。上文那一页海藻是真正的蓝晒照片。"
 }

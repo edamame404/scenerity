@@ -42,7 +42,11 @@ En [un estudio de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adj
 
 [Un historiador describe](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf) cómo los pintores occidentales mantenían paralelas las paredes y cómo, en el siglo XIX, muchas personas negaban verlas converger.
 
+[[piazza]]
+
 Pon una al lado de otra dos fotos idénticas de la torre inclinada de Pisa y la de la derecha parecerá inclinarse más. [Tres investigadores de la visión](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) lo explican así: esperamos que las torres vistas desde abajo converjan, y por eso dos que siguen paralelas parecen separarse. No mencionan ninguna prueba con observadores.
+
+[[pisa]]
 
 ## Para probar
 

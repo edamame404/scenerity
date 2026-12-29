@@ -1,5 +1,5 @@
 {
-	"_source": "fd80f2604aa3",
+	"_source": "716c1d9bcf98",
 	"title": "Jasne, ciemne i kontrast",
 	"summary": "Niektóre zdjęcia są w większości ciemne, inne w większości jasne, a jeszcze inne pośrednie. Ten artykuł pokazuje, jak zobaczyć jasne i ciemne jako proste kształty, jak bardzo różnią się słońce i cień i która część zdjęcia zachowa szczegóły.",
 	"figures.tones.before.label": "Jak na stronie",
@@ -27,6 +27,8 @@
 	"figures.steps.caption": "Te same schody po obu stronach linii. W skali od 0 (czerń) do 100 (biel) przód jednego stopnia ma środkową jasność około 34 w słońcu i 5 w cieniu. Zacienione stopnie łączą się w jeden ciemny kształt, a ich krawędzie ledwo widać.",
 	"figures.canal.alt": "Wąski kanał między domami. Domy po lewej są w słońcu, te po prawej w cieniu. Jedna ramka jest narysowana na oświetlonej słońcem czerwonawej ścianie na drugim planie, druga na zacienionej burcie jasnej łodzi w lewym dolnym rogu.",
 	"figures.canal.caption": "W skali od 0 (czerń) do 100 (biel) czerwonawa ściana w słońcu ma środkową jasność około 87, a zacieniona burta jasnej łodzi około 13. To wartości z gotowego zdjęcia, na które wpłynęły też wywołanie i obróbka.",
+	"figures.checkerboard.alt": "Narysowana szachownica z jasnoszarych i ciemnoszarych pól. Stoi na niej zielony walec i rzuca miękki cień przez środek. Ciemne pole poza cieniem oznaczono literą A, a jasne pole w cieniu literą B.",
+	"figures.checkerboard.caption": "Pole A jest ciemne i leży w świetle, pole B jest jasne i leży w cieniu walca. Oba zmierzono na tym obrazku i mają tę samą szarość. Zakryj papierem pola wokół nich i porównaj te dwa jeszcze raz.",
 	"figures.gap.steps.0.label": "O stopień ciemniej",
 	"figures.gap.steps.0.alt": "Wąska szczelina między dwiema rozmytymi płaszczyznami odsłania dach i wieżę zegarową. U góry wiszą blade, rozmyte kształty. Niebo w szczelinie jest jasnoszare, wieża wyraźna, lewa płaszczyzna ciemnoszara, a prawa prawie czarna.",
 	"figures.gap.steps.0.note": "Wieżę i dach dobrze widać. Ponad jedna trzecia zdjęcia jest czarna lub prawie czarna.",
@@ -37,5 +39,7 @@
 	"figures.gap.steps.2.alt": "Ten sam widok, dużo jaśniejszy. Niebo i większość dachu są zupełnie białe, wieża prawie zniknęła, lewa płaszczyzna jest jasnoszara, a prawa ciemnoszara, z cienkimi czarnymi konturami.",
 	"figures.gap.steps.2.note": "Płaszczyzny się rozjaśniają. Niebo i większa część wieży znikają.",
 	"figures.gap.edit": "całe zdjęcie przyciemniono o jeden stopień albo rozjaśniono o dwa stopnie; nic więcej nie zmieniono.",
-	"figures.gap.caption": "Imitacja trzech ekspozycji, wykonana z jednego gotowego zdjęcia. W aparacie mniejsza ilość światła mogłaby też zachować szczegóły, których w tym pliku już nie ma."
+	"figures.gap.caption": "Imitacja trzech ekspozycji, wykonana z jednego gotowego zdjęcia. W aparacie mniejsza ilość światła mogłaby też zachować szczegóły, których w tym pliku już nie ma.",
+	"figures.candle.alt": "Wysoki, bardzo ciemny obraz. Brodaty mężczyzna w czerwonym płaszczu siedzi przy stole, na którym pali się jedna świeca, i unosi palec. Naprzeciwko stoi mężczyzna z długimi włosami, w jasnej szacie, i patrzy w dół. Świeca jasno oświetla ich twarze, a ludzi za nimi tylko słabo.",
+	"figures.candle.caption": "Jasne są te miejsca, które są zwrócone ku płomieniowi: dwie twarze, uniesiona dłoń, otwarta księga i przód jasnej szaty. Do ludzi z tyłu dociera znacznie mniej światła, a górna część obrazu jest prawie jednolicie ciemna."
 }

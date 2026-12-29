@@ -1,0 +1,21 @@
+{
+	"_source": "d46d6052bd68",
+	"items": [
+		{
+			"q": "Czym różnią się światła od bieli w programie do obróbki?",
+			"a": "Suwak świateł rozjaśnia lub przyciemnia jasne partie zdjęcia, na przykład chmury. Suwak bieli ustala, od którego miejsca najjaśniejsze partie stają się czysto białe, a czysta biel nie zawiera szczegółów. Cienie i czernie robią to samo na ciemnym końcu. Nazwy i kierunki bywają w programach różne."
+		},
+		{
+			"q": "Jak rozjaśnić ciemne zdjęcie?",
+			"a": "Przesuń w górę suwak ekspozycji, żeby rozjaśnić całe zdjęcie, albo suwak cieni, żeby rozjaśnić tylko ciemne partie. Przy większej ekspozycji jasne miejsca mogą dojść do bieli i stracić szczegóły. Po rozjaśnieniu cieni zdjęcie wygląda bardziej płasko i widać więcej szumu. Do rozjaśnienia jednej rzeczy służy [obróbka miejscowa](handbook:local-edits)."
+		},
+		{
+			"q": "Dlaczego po rozjaśnieniu cieni widać ziarno?",
+			"a": "Kropki (szum) były w ciemnych partiach już wcześniej, tylko zbyt ciemne, żeby je zauważyć, a jaśniejsze cienie je odsłaniają. Mogą się też pojawić pasy (banding). [Plik RAW](handbook:raw-and-jpeg) ma zwykle większy zapas na takie zmiany niż JPEG. Kropki można potem wygładzić, ale razem z nimi może zniknąć trochę drobnej faktury ([szum i ziarno](handbook:noise-reduction-and-grain))."
+		},
+		{
+			"q": "Czy da się odzyskać szczegóły na białym niebie?",
+			"a": "Czysta biel nie zawiera szczegółów, więc po przyciemnieniu robi się z niej jednolita szarość. Jeśli niebo jest bardzo jasne, ale nie doszło do czystej bieli, przesunięcie świateł w dół może pokazać więcej chmur. Plik RAW zostawia na to zwykle większy zapas niż JPEG. To, czy część zdjęcia stała się czysto biała, pokazuje [histogram](handbook:histogram-and-clipping)."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "b620f51fa3b2",
+	"items": [
+		{
+			"q": "Jakie ISO kliszy wybrać do małpki?",
+			"a": "Każde, które aparat potrafi odczytać z kasetki, a o tym, które pomoże, decyduje światło. W ciemnych miejscach wyższa liczba wymaga mniej światła i zwiększa zasięg lampy błyskowej: dla O-Product Olympus podaje 4,5 m przy ISO 100 i 9 m przy ISO 400. Zwykle płaci się za to mocniejszym ziarnem ([czułość kliszy](handbook:film-speed)). Niektóre aparaty znają tylko kilka stopni: O-Product ma 50, 100, 400 i 800, a jego instrukcja nie mówi, który dostaje klisza ISO 200."
+		},
+		{
+			"q": "Dlaczego zdjęcia z małpki wychodzą nieostre?",
+			"a": "Motyw mógł być za blisko albo poza ramką ostrości. O-Product ustawia ostrość od 0,65 m, a Canon Prima Mini II od 0,45 m, i bliższe rzeczy pozostają nieostre. Autofokus O-Product może się też pomylić przy rzeczach błyszczących lub czarnych i przez szybę. Jeśli rozmazane jest całe zdjęcie, czas mógł być długi: przy wyłączonej lampie w aparacie Canon może się wydłużyć do 2 sekund."
+		},
+		{
+			"q": "Jakie baterie do starego kompaktu na kliszę?",
+			"a": "Zależy to od modelu, więc zajrzyj do instrukcji albo do komory baterii. Canon Prima Mini II przyjmuje jedną baterię CR123A o napięciu 3 woltów. Olympus O-Product przyjmuje dwie baterie AAA, a jego lampa błyskowa ma własną komorę. Przy słabych bateriach silnik może się zatrzymać, zanim zwinie całą kliszę."
+		},
+		{
+			"q": "Czy można wyjąć kliszę, zanim się skończy?",
+			"a": "Tak, w obu opisanych tutaj aparatach. Olympus O-Product ma mały przycisk zwijania, który wciska się końcówką długopisu, a silnik sam się zatrzymuje, gdy klisza jest z powrotem w kasetce. Strona Canon o modelu Prima Mini II też wymienia zwijanie w połowie rolki. Otwórz tylną ściankę dopiero wtedy, gdy silnik ucichnie."
+		}
+	]
+}

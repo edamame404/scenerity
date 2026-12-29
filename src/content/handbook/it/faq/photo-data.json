@@ -1,0 +1,25 @@
+{
+	"_source": "fa8a3b7afc6e",
+	"items": [
+		{
+			"q": "Le foto contengono la posizione in cui sono state scattate?",
+			"a": "Possono contenerla: nel file di una foto c’è posto per il luogo dello scatto, e un telefono o una fotocamera può compilarlo. Un iPhone lo fa quando la sua app Fotocamera ha il permesso di usare la tua posizione. Nel 2010 due ricercatori hanno esaminato 68.729 foto collegate ad annunci di vendita, e circa l’1,3 per cento conteneva un luogo."
+		},
+		{
+			"q": "Come si toglie la posizione da una foto su iPhone?",
+			"a": "Apri la foto nell’app Foto, mostra le sue informazioni, poi tocca «Regola le informazioni», «Regola posizione» e «Posizione: no». Per lasciare fuori il luogo solo dalla copia che mandi, tocca Opzioni durante la condivisione e disattiva Posizione. L’immagine stessa può comunque mostrare il nome di una via o un edificio conosciuto."
+		},
+		{
+			"q": "Instagram e gli altri siti cancellano i dati EXIF?",
+			"a": "Cambia da sito a sito. In una prova del 2019 le copie salvate da Twitter non avevano più annotazioni, Facebook ne conservava alcune sui diritti, e Dropbox e Google Drive restituivano il file originale. Instagram non offriva una copia da controllare. Oggi può essere diverso, quindi puoi mandarti una foto e guardare che cosa contiene ancora la copia."
+		},
+		{
+			"q": "Perché la mia foto ha la data sbagliata?",
+			"a": "La data viene dall’orologio della fotocamera, quindi un orologio regolato male scrive una data sbagliata in ogni nuova foto. Con la pellicola scansionata la data può essere quella del giorno della scansione. Lo standard Exif ha campi separati per il giorno in cui è stata fatta l’immagine e per quello in cui è stata salvata come dati digitali, e i due possono essere diversi."
+		},
+		{
+			"q": "Perché nella mia foto non ci sono i dati della fotocamera?",
+			"a": "Possono essere andati persi quando è stata salvata una copia, perché un programma può conservare tutte le annotazioni, alcune o nessuna. Anche i servizi per condividere le foto possono toglierne una parte o tutte. La maggior parte delle fotocamere a pellicola più vecchie non registra né le impostazioni né la data, quindi una scansione di pellicola ha solo le annotazioni aggiunte durante la scansione."
+		}
+	]
+}

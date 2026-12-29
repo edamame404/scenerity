@@ -1,5 +1,5 @@
 {
-	"_source": "ecc73018296e",
+	"_source": "cdc80e86951a",
 	"title": "Entfernung und Brennweite",
 	"summary": "Zoomen ändert, wie viel von der Szene ins Bild passt. Gehen ändert, wie groß nahe und ferne Dinge im Vergleich zueinander aussehen.",
 	"figures.views.steps.0.label": "18 mm, wie aufgenommen",
@@ -18,5 +18,7 @@
 	"figures.rooftops.items.0.label": "Herausgezoomt, wie aufgenommen",
 	"figures.rooftops.items.1.label": "Herangezoomt, wie aufgenommen",
 	"figures.rooftops.caption": "Zwei Fotos vom selben Standort. Der Rahmen zeigt ungefähr, was das zweite erfasst. Das markierte Dach der nahen Dachgaube ist auf beiden Fotos etwas weniger als doppelt so breit wie die markierte Kante des Türmchens dahinter. Außerdem zeigt die Kamera in eine etwas andere Richtung, und die Wolken sind weitergezogen.",
-	"figures.harbour.caption": "Der Blick ist hier so eng wie im letzten Schritt beim Schwan oben. Die Boote, die Häuserreihe und der verschneite Berg sehen aus wie hintereinandergestapelt. Das Bild enthält einen schmalen Teil der Aussicht, und die weite Umgebung, an der man die Entfernungen erkennen würde, fehlt."
+	"figures.harbour.caption": "Der Blick ist hier so eng wie im letzten Schritt beim Schwan oben. Die Boote, die Häuserreihe und der verschneite Berg sehen aus wie hintereinandergestapelt. Das Bild enthält einen schmalen Teil der Aussicht, und die weite Umgebung, an der man die Entfernungen erkennen würde, fehlt.",
+	"figures.faces.alt": "Zwei Reihen mit je drei Gesichtern von vorn, oben eine Frau, unten ein Mann, in Spalten mit den Überschriften 50, 85 und 105 mm. In der Spalte mit 50 mm sind die Gesichter am schmalsten, und von den Ohren ist nur ein dünner Rand zu sehen.",
+	"figures.faces.caption": "Jedes Gesicht wurde am Computer aus den Porträts dieser Studie gemischt, oben aus denen der Frauen, unten aus denen der Männer. Bei 50 mm stand die Kamera am nächsten, bei 105 mm am weitesten entfernt. Von links nach rechts wirkt das Gesicht breiter, und von den Ohren ist mehr zu sehen."
 }

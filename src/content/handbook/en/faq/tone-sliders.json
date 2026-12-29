@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "What is the difference between highlights and whites?",
+			"a": "The highlights slider makes the bright parts of a photo, such as clouds, lighter or darker. The whites slider sets where the lightest parts become pure white, and pure white holds no detail. Shadows and blacks do the same at the dark end. Names and directions differ from program to program."
+		},
+		{
+			"q": "How do I make a dark photo lighter?",
+			"a": "Move the exposure slider up to lighten the whole photo, or the shadows slider to lighten only its dark parts. With more exposure the bright places may reach white and lose their detail. With lighter shadows the photo looks flatter and more noise shows. To lighten a single thing, there are [local edits](handbook:local-edits)."
+		},
+		{
+			"q": "Why does my photo get grainy when I lighten the shadows?",
+			"a": "The specks (noise) were in the dark parts before, too dark to notice, and lighter shadows make them visible. Stripes can appear as well (banding). A [RAW file](handbook:raw-and-jpeg) usually has more room for such changes than a JPEG. Specks can be smoothed afterwards, and some fine texture may go with them ([noise and grain](handbook:noise-reduction-and-grain))."
+		},
+		{
+			"q": "Can I get detail back in a sky that came out white?",
+			"a": "Pure white holds no detail, so making it darker gives an even grey. If the sky is very bright and has not reached pure white, moving the highlights down can show more of the clouds. A RAW file usually leaves more room for this than a JPEG. The [histogram](handbook:histogram-and-clipping) shows whether part of the photo has become pure white."
+		}
+	]
+}

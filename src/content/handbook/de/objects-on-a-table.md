@@ -22,6 +22,8 @@ Klares Glas sieht man vor allem an seinen Kanten. Wie sie aussehen, hängt davon
 
 **Dunkler Hintergrund.** Stellen Sie auf jede Seite, etwas hinter das Glas, einen beleuchteten weißen Karton. Die Kanten werden hell („white line“), und man sieht leichter, dass das Glas rund ist.
 
+[[glassware]]
+
 In beiden Fällen sollte die Lampe nicht direkt auf das Glas scheinen.
 
 [[bottles]]

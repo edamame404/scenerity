@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "What is the difference between a pattern and a texture?",
+			"a": "A pattern is made of things you can count, such as windows, tiles or chairs. Texture is the look of a surface, rough or smooth, and its details are too small to count one by one. A row of tree trunks is a pattern, and the bark on one of them is a texture."
+		},
+		{
+			"q": "Why are there wavy stripes on clothes in my photo?",
+			"a": "The fine weave of the cloth clashes with the grid of the camera's sensor, and stripes appear that were not in the scene. This is called moiré. [Nikon suggests](https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/moire-false-color) turning the camera a little, changing your position, the zoom (focal length) or the focus, or using a smaller opening of the lens (aperture). Look at the photo in full size too, because a screen that shrinks it can add stripes of its own."
+		},
+		{
+			"q": "How do I make a pattern look endless in a photo?",
+			"a": "Let it run past all four edges of the frame, and it can seem to go on outside the photo. If one end is visible, you see a group of things in a certain place. A frame filled this way may no longer show how big the things are or where they are."
+		},
+		{
+			"q": "How do I make the surface of a wall or a stone look rough in a photo?",
+			"a": "Photograph it when the light comes from the side. It slides across the surface and gives each bump a small shadow. On an outside wall this can happen when the sun is low. A closer view brings out finer detail."
+		},
+		{
+			"q": "Why does one different thing in a row catch the eye?",
+			"a": "Because everything around it is alike. In [search tests](https://doi.org/10.1016/0010-0285%2880%2990005-5) people found a thing that differed in one simple feature, such as colour or direction, about equally fast among few or many others. They were told what to look for, though, and no test with a broken pattern in photographs was found."
+		}
+	]
+}

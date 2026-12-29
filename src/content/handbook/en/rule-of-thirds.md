@@ -22,7 +22,9 @@ In the middle of the frame, the space is equal on both sides. Close to an edge, 
 
 ## What studies found
 
-The name goes back to 1797, when John Thomas Smith wrote about dividing a landscape into one third and two thirds. He meant areas, such as sky and land. In 1845 George Field answered that this "does not supply a general law".
+The name goes back to 1797, when John Thomas Smith wrote about dividing a landscape into one third and two thirds. He began with light and shade and then used the same proportion for the lines of a picture, with sky, water and land as examples. He advised it for form and colour, too. In 1845 George Field wrote in a book about colour that this "does not supply a general law".
+
+[[smith]]
 
 [Researchers in Berkeley](https://doi.org/10.1167/14.10.367) asked people to choose between pictures of single objects in different places. The crossings were not the favourites. The centre was, for each object they tested. When an object was off centre, people preferred it to face into the frame. In [a 2023 test](https://fanglue.github.io/papers/AsiaPoster.pdf) with photos of one thing, 117 people compared the middle with two places on the thirds, and 64 percent of their answers named the middle the most pleasing.
 

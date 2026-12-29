@@ -1,0 +1,21 @@
+{
+	"_source": "47e660e1ff93",
+	"items": [
+		{
+			"q": "Che differenza c’è tra 3:2 e 4:3?",
+			"a": "Una foto 3:2 è più lunga: il lato lungo è una volta e mezza quello corto, mentre nel 4:3 è una volta e un terzo. Il 3:2 è il formato della pellicola 35 mm e di molti sensori delle fotocamere. Il 4:3 è quello della televisione dei primi tempi e di molte fotocamere compatte. Tagliare una foto 3:2 in 4:3 ne conserva l’89 per cento."
+		},
+		{
+			"q": "Che proporzioni hanno le stampe fotografiche?",
+			"a": "Dipende dalla grandezza della stampa. Tra i formati comuni misurati in pollici, una stampa 4 per 6 (circa 10 per 15 cm) è 3:2, una 5 per 7 (circa 13 per 18 cm) è 7:5, e una 8 per 10 (circa 20 per 25 cm) è 5:4. Una foto di forma diversa lì viene tagliata o riceve delle strisce vuote."
+		},
+		{
+			"q": "Girare la fotocamera in verticale è come ritagliare la foto in verticale?",
+			"a": "No, quando giri la fotocamera si usa tutto il sensore (la parte che registra l’immagine) e non si perde nessun pixel. Ricavare un 4:5 verticale da una foto 3:2 orizzontale ne lascia solo circa metà. Una foto verticale prende anche più cose sopra e sotto."
+		},
+		{
+			"q": "Perché un sito taglia una parte della mia foto?",
+			"a": "I posti dove si mostrano le foto hanno spesso un formato loro, e lì una foto di forma diversa viene tagliata o riceve delle strisce vuote. Se [ritagli](handbook:cropping) la foto in quel formato prima di caricarla, scegli tu quale parte va via."
+		}
+	]
+}

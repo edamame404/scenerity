@@ -62,6 +62,8 @@
 
 木の下の光の点は、葉のすき間が丸くないのに、丸いことがよくあります。小さなすき間の1つ1つが[ピンホールカメラ](handbook:pinhole-camera)の穴のように働き、[光の点の1つ1つが太陽の像](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun)になっているのです。斜めの面では楕円になります。部分日食の間は、[三日月の形に変わります](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/)。太陽の高さが45度のとき、高さ5メートルのすき間は、水平な地面に約7×9センチの光の点を作ります（ごく小さなすき間についてここで計算した値）。太陽は約2分で自分の幅の分だけ動き、光の点も一緒に動きます。
 
+[[eclipse]]
+
 窓ガラスのようにもっと大きな開口部では、壁が近ければ、開口部そのものの形がより多く残ります。
 
 [[patterns]]
@@ -70,7 +72,9 @@
 
 **顔に落ちる影**は、たとえば帽子のつばの下のように目を隠したり、顔を2つに分けたりします。葉のすき間から差す日の光は、顔の一部をとても明るくし、ほかの部分を暗く残します。[ある講師はこれを避けています](https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/)。編集で消すのが難しいからです。それを見せるために撮る写真もあります。1歩横へ動くか、頭の向きを変えると、影の境目が動きます。
 
-**自分の影**がいちばん入り込みやすいのは、太陽が自分の後ろの低いところにあり、レンズが広角のときです。横へよける、しゃがむ、別の影の中に立つ、もっと後ろから長いレンズで撮る、といった方法で画面の外に出せます。リー・フリードランダー（Lee Friedlander）は反対のことをしました。1960年代に、影や映り込みがはっきり写った[セルフポートレートを撮った](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf)のです。それは当時、素人の失敗と見なされていたものでした。
+**自分の影**がいちばん入り込みやすいのは、太陽が自分の後ろの低いところにあり、レンズが広角のときです。横へよける、しゃがむ、別の影の中に立つ、もっと後ろから長いレンズで撮る、といった方法で画面の外に出せます。[リー・フリードランダー（Lee Friedlander）](https://fundacionmapfre.org/en/art-and-culture/collections/lee-friedlander/new-york-city-04)は反対のことをしました。1960年代に、影や映り込みがはっきり写った[セルフポートレートを撮った](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf)のです。それは当時、素人の失敗と見なされていたものでした。
+
+[[own]]
 
 ## いくつもの照明と、夜
 

@@ -35,6 +35,8 @@ Una curva che si avvolge intorno a un punto ha un articolo a parte, [le spirali]
 
 Nel 1753 [il pittore William Hogarth](https://www.gutenberg.org/files/51459/51459-h/51459-h.htm) mise in ordine le linee secondo quanto variano. Trovava che quelle dritte fossero le meno ornamentali e chiamò linea della bellezza una linea ondulata, fatta di due curve opposte. Ne disegnò sette e scelse la quarta. Definì povere quelle più piatte e goffe quelle più sporgenti.
 
+[[seven-lines]]
+
 [Nel 2022, 70 persone](https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/) hanno valutato le stesse sette linee. La quarta ha avuto il voto più alto, seguita da vicino dalla quinta. Quando le persone dovevano sceglierne una, sceglievano la quinta un po’ più spesso. Anche in due studi del 2023, [con 60](https://pmc.ncbi.nlm.nih.gov/articles/PMC10159058/) e [98 persone](https://pmc.ncbi.nlm.nih.gov/articles/PMC10011402/), le linee a S con una curvatura media sono piaciute di più.
 
 ## Che cosa è emerso dagli studi

@@ -1,5 +1,5 @@
 {
-	"_source": "97ae6fec5473",
+	"_source": "f4ba9fa5173d",
 	"title": "Linhas horizontais, verticais e inclinadas",
 	"summary": "As pessoas avaliam linhas horizontais ou verticais com mais precisão do que linhas inclinadas. Em testes, composições inclinadas pareceram menos firmes e com mais movimento.",
 	"figures.window.caption": "O peitoril, a parte de cima da moldura e as peças verticais da janela se desviam no máximo cerca de 1,5 grau da horizontal ou da vertical. Os sulcos da parede repetem a direção horizontal.",
@@ -12,5 +12,7 @@
 	"figures.turned.items.1.alt": "A mesma janela girada 45 graus no sentido horário e vista mais de perto. A moldura da janela e os sulcos da parede agora são todos inclinados.",
 	"figures.turned.items.1.note": "As mesmas linhas, todas inclinadas. Sobram cerca de 32% da foto publicada.",
 	"figures.turned.edit": "girada 45 graus no sentido horário e cortada no mesmo formato.",
-	"figures.turned.caption": "Uma janela em duas direções. O estudo sobre as pinturas de Mondrian, mais abaixo, comparou imagens de um jeito parecido."
+	"figures.turned.caption": "Uma janela em duas direções. O estudo sobre as pinturas de Mondrian, mais abaixo, comparou imagens de um jeito parecido.",
+	"figures.mondrian.alt": "Uma pintura abstrata quadrada, apoiada em um dos cantos, de modo que as quatro bordas ficam inclinadas. Linhas pretas, horizontais e verticais, dividem a tela em grandes campos, brancos e de um cinza bem claro, e em campos menores, em amarelo, preto, azul e vermelho.",
+	"figures.mondrian.caption": "As bordas desta tela de Mondrian são inclinadas, e as linhas pretas dela são horizontais e verticais. Quatro das oito pinturas do estudo também tinham molduras inclinadas. O resumo não diz quais eram, por isso esta pode não estar entre elas."
 }

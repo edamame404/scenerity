@@ -1,0 +1,21 @@
+{
+	"_source": "68b6bddaf1a6",
+	"items": [
+		{
+			"q": "Dlaczego wizjer gaśnie, gdy robię zdjęcie?",
+			"a": "W aparacie z lustrem (lustrzance, SLR) lustro, które kieruje obraz do oka, odchyla się na czas zdjęcia. Światło pada wtedy na kliszę albo matrycę, a widok na chwilę gaśnie. W kompakcie z osobnym okienkiem widok nie gaśnie, bo okienko nie ma nic wspólnego z obiektywem."
+		},
+		{
+			"q": "Dlaczego zdjęcie nie zgadza się z tym, co było widać w wizjerze?",
+			"a": "Wiele wizjerów pokazuje trochę mniej, niż zapisuje aparat, albo widzi scenę z trochę innego miejsca. Okienko aparatu Canon Prima Mini II obejmuje 84% zdjęcia, a wizjer Olympusa OM-1 97%. Do tego osobne okienko znajduje się obok obiektywu, więc bliskie rzeczy przesuwają się w kadrze (paralaksa). Przy dalekich prawie nie ma to znaczenia."
+		},
+		{
+			"q": "Czym różni się wizjer optyczny od elektronicznego?",
+			"a": "Optyczny pokazuje samą scenę przez szkło, a elektroniczny mały ekran. Wizjer optyczny nie potrzebuje prądu i pozostaje czytelny w słońcu. Elektroniczny może pokazywać jasność i kolory takie, jakie dadzą ustawienia. Zużywa baterię, może się trochę spóźniać względem sceny i gubić szczegóły w bardzo kontrastowym świetle."
+		},
+		{
+			"q": "Co to jest aparat dalmierzowy?",
+			"a": "To aparat z osobnym okienkiem, które pomaga ustawić odległość. Pośrodku widoku jest mały podwójny obraz, który łączy się w jeden, gdy odległość jest właściwa. Wiele takich aparatów pokazuje też jasne linie kadru i trochę sceny poza nim. W niektórych linie przesuwają się podczas ustawiania ostrości, żeby skorygować przesunięcie między okienkiem a obiektywem."
+		}
+	]
+}

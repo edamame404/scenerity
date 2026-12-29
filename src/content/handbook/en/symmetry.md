@@ -47,6 +47,8 @@ Tastes differ too. [In a test of computer-drawn patterns](https://www.frontiersi
 
 [In 2026, 1,001 people](https://doi.org/10.21203/rs.3.rs-11400599/v2) rated photos of Japanese flower arrangements (ikebana). In Germany, the United Kingdom and the United States, those that looked more symmetrical were also rated more beautiful. In Japan this link was close to zero. Other scientists have not yet checked the paper (a preprint), and only its summary was read.
 
+[[ikebana]]
+
 ## Things to try
 
 - Find a door or a window with two matching sides. Photograph it from opposite the middle, then one step to the left. Compare the two sides.

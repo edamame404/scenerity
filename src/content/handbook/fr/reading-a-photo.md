@@ -22,6 +22,8 @@ Une interprétation est une affirmation accompagnée d’une raison : « Je pe
 
 Les fiches pédagogiques sur les photographies anciennes posent aussi cette question. La Bibliothèque du Congrès demande pourquoi une image a été faite et quel était son public. Les Archives nationales des États-Unis demandent qui l’a prise, quand et pourquoi.
 
+[[mill]]
+
 Les réponses se trouvent peut-être dans une légende, dans un album ou dans [les données du fichier](handbook:photo-data). Si l’une d’elles est introuvable, écrivez « inconnu ».
 
 [[company]]
@@ -45,6 +47,8 @@ Les réponses se trouvent peut-être dans une légende, dans un album ou dans [l
 [Dans une expérience](https://www.cogpsych.uni-konstanz.de/pdf/Thomes&Hubner_2014.pdf), 62 étudiants en psychologie ont regardé 12 photos en noir et blanc, la moitié avec un titre d’un seul mot et la moitié avec la mention « sans titre ». Avec un titre, ils trouvaient les photos plus riches de sens, avaient l’impression de mieux les comprendre et avaient plus de pensées à leur sujet. Ils classaient aussi un peu plus haut les photos avec un titre. L’effet sur les émotions était plus faible.
 
 [Dans une autre étude](https://pmc.ncbi.nlm.nih.gov/articles/PMC7141085/), 42 personnes ont regardé huit tableaux, et un groupe lisait une description avant chacun. Dans ce groupe, 68 % pensaient que cela avait changé leur façon de regarder. La manière dont les yeux passaient d’une partie à l’autre n’a différé que pour un seul tableau, une œuvre abstraite, et même là, la différence était incertaine.
+
+[[painting]]
 
 Les fiches citées plus haut sont des outils pédagogiques, et les pages lues pour cet article ne mentionnent aucun test de ces fiches. Pour cet article, on n’a trouvé aucune étude qui vérifie si le fait de décrire d’abord mène à une lecture différente.
 

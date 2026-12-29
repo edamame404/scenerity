@@ -8,9 +8,11 @@ Weź aparat i obróć go jak kierownicę. Ten obrót to przechył zdjęcia. Przy
 
 **Mały obrót** przesuwa końce długiej linii. Przy przechyle o 1 stopień jeden koniec linii biegnącej przez cały kadr leży wyżej od drugiego o około 1,7% szerokości kadru. Na zdjęciu o szerokości 6000 pikseli to około 100 pikseli.
 
+[[two]]
+
 **Duży obrót** zmienia cały obraz. To, co pionowe, się przekrzywia, a ziemia jakby się osuwa. W filmie nazywa się to kątem holenderskim (Dutch angle) i stosuje się po to, żeby scena budziła niepokój.
 
-[[two]]
+[[street]]
 
 ## Jakim kosztem
 

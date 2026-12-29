@@ -13,7 +13,7 @@ figures:
         alt: { en: "Dry fennel against an evening sky. One thick stem divides into side stalks, and each ends in a round seed head. A box marks an area at the lower left with one small head near its middle and part of a larger one at its top.", uk: "Сухий фенхель на тлі вечірнього неба. Товсте стебло розходиться на бічні стебла, і кожне закінчується круглим суцвіттям із насінням. Рамка позначає ділянку внизу ліворуч, близько до її середини є невелике суцвіття, а вгорі частина більшого." }
         draw: [{ box: [0.125, 0.61, 0.28, 0.28] }]
         note: { en: "The stem divides into side stalks, and the side stalks end in seed heads. The box marks the part shown in the next step.", uk: "Стебло розходиться на бічні стебла, а ті закінчуються суцвіттями з насінням. Рамка позначає частину, показану на наступному кроці." }
-      - label: { en: One head, closer, uk: Одне суцвіття ближче }
+      - label: { en: "One head, closer", uk: Одне суцвіття ближче }
         image: edit:natural-geometry/fennel-one-head
         alt: { en: "The same photo cropped to the marked part, with a larger head cut off by the upper edge. In the middle, thin stalks spread from the end of a side stalk, and each carries a small cluster of seeds. A box marks one cluster, above the middle.", uk: "Те саме фото, обрізане до позначеної частини, більше суцвіття зрізане верхнім краєм. Посередині від кінця бічного стебла розходяться тонкі стебельця, і кожне несе маленький пучок насіння. Рамка позначає один пучок, вище середини." }
         draw: [{ box: [0.42, 0.3, 0.17, 0.125] }]
@@ -28,6 +28,26 @@ figures:
     caption:
       en: The trunk divides into thick branches, and these divide again and again down to thin twigs. The coloured shapes were hung in the tree.
       uk: Стовбур розходиться на товсті гілки, а ті розгалужуються знову й знову, аж до тонких гілочок. Кольорові фігури на дерево повісили.
+  sunflower:
+    kind: photo
+    image: work:asio-sunflower-head
+    alt: { en: "A sunflower head from the front, with green leaves around its edge. The dark seeds sit close together in rows that curve from the centre to the edge. Small green remains of the flowers still stand on many of them. At the upper left a patch of seeds is missing, and pale empty cells can be seen there.", uk: "Суцвіття соняшника спереду, по краю зелені листочки. Темне насіння сидить щільно, рядами, які вигинаються від центра до краю. На багатьох насінинах ще є дрібні зелені рештки квіток. Угорі ліворуч частини насіння немає, і там видно бліді порожні комірки." }
+    caption:
+      en: The seeds of a sunflower stand in rows that curve from the centre to the edge like spirals. The angle between one new seed and the next cannot be read from the photo.
+      uk: Насіння соняшника розміщене рядами, які вигинаються від центра до краю, як спіралі. Кут між однією новою насіниною і наступною з фото не визначити.
+  mud:
+    kind: photo
+    image: work:alexander-drying-mud
+    alt: { en: "Brownish pink mud covered with a net of dark cracks. They divide it into many small plates with uneven edges, and in most places three cracks come together. The plates at the right edge are larger.", uk: "Коричнювато-рожевий мул, укритий сіткою темних тріщин. Вони ділять його на багато малих пластинок із нерівними краями, і в більшості місць сходяться по три тріщини. Біля правого краю пластинки більші." }
+    caption:
+      en: The drying floor of a shallow pool in Sicily, where many cracks meet three at a time. The photographer’s title speaks of 120 degrees. The angles were not measured for this page.
+      uk: Дно мілкої водойми на Сицилії, яке висихає. Багато тріщин сходяться тут по три. У назві, яку дав фотограф, ідеться про 120 градусів. Для цієї сторінки кути не вимірювали.
+  shoots:
+    kind: photo
+    image: geneva/22-pollarded-tree
+    caption:
+      en: Thin shoots fan out from the end of a thick branch. Against the pale sky each line shows; to the right, in front of the autumn trees, they are harder to follow.
+      uk: Тонкі пагони віялом розходяться від кінця товстої гілки. На світлому небі видно кожну лінію, а праворуч, на тлі осінніх дерев, простежити їх важче.
   agave:
     kind: photo
     image: cote-d-azur/06-agave
@@ -41,14 +61,10 @@ figures:
     caption:
       en: The leaves spread from one centre, where the young ones are still folded together. From the side the angle between them cannot be measured, so this page does not say whether it is the golden one.
       uk: Листки розходяться з одного центра, де молоді ще згорнуті разом. Збоку кут між ними не виміряти, тому ця сторінка не каже, чи він золотий.
-  shoots:
-    kind: photo
-    image: geneva/22-pollarded-tree
-    caption:
-      en: Thin shoots fan out from the end of a thick branch. Against the pale sky each line shows; to the right, in front of the autumn trees, they are harder to follow.
-      uk: Тонкі пагони віялом розходяться від кінця товстої гілки. На світлому небі видно кожну лінію, а праворуч, на тлі осінніх дерев, простежити їх важче.
 sources:
   - { name: "Taylor, Spehar, Van Donkelaar and Hagerhall 2011, Frontiers in Human Neuroscience: review of studies on fractals", url: "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00060/full" }
   - { name: "Bies and others 2016, Frontiers in Human Neuroscience: exact fractals, 42 and 18 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4873502" }
   - { name: "Patterns in nature, Wikipedia", url: "https://en.wikipedia.org/wiki/Patterns_in_nature" }
   - { name: "Golden angle, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_angle" }
+  - { name: "Asio otus, 2009: sunflower head, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Pflanze-Sonnenblume1-Asio.JPG" }
+  - { name: "Ian Alexander, 1998: drying mud in Sicily, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Drying_mud_with_120_degree_cracks,_Sicily.jpg" }

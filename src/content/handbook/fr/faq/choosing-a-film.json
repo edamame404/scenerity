@@ -1,0 +1,25 @@
+{
+	"_source": "aa70009153ee",
+	"items": [
+		{
+			"q": "Comment savoir quelle pellicule va dans mon appareil ?",
+			"a": "Regardez dans le logement de la pellicule ou dans le mode d’emploi de l’appareil. Un appareil 35 mm prend une petite cartouche en métal, et ce film s’appelle aussi 135. Un appareil pour le 120 prend un film plus large, enroulé sur une bobine avec du papier. Les grands appareils prennent des plans-films, un par un."
+		},
+		{
+			"q": "Combien de photos y a-t-il sur une pellicule ?",
+			"a": "Une pellicule 35 mm en compte souvent 24 ou 36. Une pellicule 120 en donne 12 dans un appareil qui fait des images carrées de 6 × 6 cm. Dans d’autres appareils pour le 120, l’image est plus courte ou plus longue, et le nombre change donc, comme le montre l’article sur les [tailles de film et de capteur](handbook:film-and-sensor-sizes)."
+		},
+		{
+			"q": "Peut-on utiliser une pellicule lumière du jour en intérieur, sous des lampes ?",
+			"a": "Oui, mais sous des ampoules à l’ancienne, une pellicule pour la lumière du jour donne une image chaude, orangée. Un filtre bleu sur l’objectif corrige la couleur et retient de la lumière : avec un tel filtre, Kodak donne à la Portra 400 une sensibilité de 100 sous des lampes de studio, soit deux crans de moins. Il existe aussi des pellicules faites pour la lumière des lampes, comme la pellicule de cinéma 500T de Kodak."
+		},
+		{
+			"q": "Quelle est la différence entre Kodak Gold 200 et Portra 400 ?",
+			"a": "La Portra 400 a besoin de deux fois moins de lumière que la Gold 200, soit un cran. Toutes deux sont des pellicules négatives couleur pour la lumière du jour et le flash, et toutes deux passent par le procédé C-41. La fiche de Kodak pour la Gold 200 parle de prises de vue courantes, celle de la Portra 400 de portraits, de mode, de nature et de voyage. Les chiffres de Kodak sur leur grain se trouvent dans [Sensibilité d’une pellicule](handbook:film-speed)."
+		},
+		{
+			"q": "Un film Instax va-t-il dans un appareil Polaroid ?",
+			"a": "Non, les films Instax et Polaroid ne vont pas dans les appareils de l’autre marque. Les films Polaroid diffèrent aussi entre eux : le film i-Type ne contient pas de pile et ne fonctionne donc pas dans les anciens appareils 600. Avant d’acheter, regardez dans le mode d’emploi de l’appareil quel film il prend."
+		}
+	]
+}

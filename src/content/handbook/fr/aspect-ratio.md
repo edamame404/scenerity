@@ -16,6 +16,8 @@ Quand l’appareil est tenu à la verticale, on écrit souvent les nombres dans 
 
 **La pente de la diagonale.** La ligne qui va d’un coin à l’autre monte à 45 degrés dans un carré, à environ 37 degrés en 4:3, à 34 en 3:2 et à 29 en 16:9. Une ligne oblique de la scène peut suivre la diagonale dans un format et la croiser dans un autre.
 
+[[silent-film]]
+
 ## Horizontal ou vertical
 
 Tourner l’appareil, c’est aussi changer de format (paysage ou portrait). Cela ne coûte aucun pixel, car tout le capteur est utilisé dans les deux sens. Découper une image verticale 4:5 dans une photo horizontale 3:2 ne garde qu’environ la moitié de l’image.

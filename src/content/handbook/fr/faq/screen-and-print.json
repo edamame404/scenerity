@@ -1,0 +1,25 @@
+{
+	"_source": "1c80fbc02901",
+	"items": [
+		{
+			"q": "Faut-il calibrer son écran avant d’imprimer des photos ?",
+			"a": "On peut imprimer sans calibrer, et un petit tirage d’essai montre alors directement le résultat. Calibrer veut dire régler l’écran avec exactitude, à l’aide d’un appareil de mesure posé dessus. Cela compte si vous voulez un aperçu du tirage à l’écran, parce que cet aperçu n’est pas plus fiable que l’écran. L’International Color Consortium dit qu’il suffit souvent de recommencer tous les six mois environ."
+		},
+		{
+			"q": "Est-ce utile d’éclaircir une photo avant de l’imprimer ?",
+			"a": "Cela peut aider quand votre écran est beaucoup plus lumineux que ne le sera le papier. Le degré d’éclaircissement dépend du papier et de la lumière à l’endroit où le tirage est accroché, et nous n’avons trouvé aucun nombre fixe. Un [petit tirage d’essai](handbook:getting-a-print) en deux versions, l’une telle quelle et l’autre un peu plus claire, permet de comparer. Le fichier éclairci peut ensuite paraître trop clair sur un écran."
+		},
+		{
+			"q": "Pourquoi les couleurs vives sont-elles plus ternes sur papier ?",
+			"a": "Certaines couleurs fortes d’un écran sont hors de portée de l’encre et du papier. Le logiciel ou l’imprimante doit alors les décaler ou les couper, et des différences entre elles peuvent disparaître. Un fichier qui décrit le papier, appelé profil de papier, permet à un logiciel de retouche d’imiter cela à l’écran avant l’impression."
+		},
+		{
+			"q": "Faut-il convertir ses photos en CMJN pour un laboratoire photo ?",
+			"a": "Un laboratoire, WhiteWall, demande des fichiers RVB et déconseille le CMJN, les quatre couleurs d’encre d’une presse d’imprimerie. Il reconvertit les fichiers CMJN en RVB, et les couleurs peuvent alors changer de façon inattendue. Il lit l’[espace colorimétrique](handbook:colour-space) enregistré dans le fichier et traite comme du sRVB un fichier qui n’en a pas. D’autres laboratoires peuvent travailler autrement : demandez donc au vôtre."
+		},
+		{
+			"q": "Sous quelle lumière vérifier les couleurs d’un tirage ?",
+			"a": "La norme internationale sur l’observation des tirages dit que la lumière de l’endroit où le tirage sera finalement accroché convient pour cela. La norme a été renouvelée en 2025, et seul son aperçu gratuit a été lu. Elle fixe un niveau de lumière élevé pour comparer des tirages et un plus bas pour regarder une seule image. Le même tirage paraît plus sombre dans un couloir peu éclairé que près d’une fenêtre."
+		}
+	]
+}

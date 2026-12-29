@@ -1,0 +1,25 @@
+{
+	"_source": "db429048d421",
+	"items": [
+		{
+			"q": "Quantas fotos precisa ter uma série fotográfica?",
+			"a": "As fontes lidas para este artigo não dão um número fixo. Com menos fotos, cada uma pesa mais, e com mais fotos há espaço para desvios. O artigo mostra três fotos dos mesmos degraus à beira do mar e oito fotos de gaivotas escolhidas em um álbum de 41. Para sentir a diferença, reduza 30 fotos a quinze e depois a oito."
+		},
+		{
+			"q": "Como escolher entre duas fotos quase iguais?",
+			"a": "Pergunte o que cada uma acrescenta. As duas podem ficar, se cada uma mostrar algo que falta na outra. Os gostos variam aqui: em [um estudo](https://pixl.cs.princeton.edu/pubs/Chang_2016_ATF/chang2016-triage-preprint.pdf), dez donos de álbuns escolheram uma preferida em 551 grupos de fotos parecidas. Em 358 grupos, desconhecidos tinham votado na mesma, então em cerca de um terço, não."
+		},
+		{
+			"q": "Todas as fotos de uma série precisam ter a mesma edição?",
+			"a": "As fotos de uma série não precisam ter a mesma edição, embora uma aparência em comum seja uma das coisas que podem uni-las. Fotos de uma câmera, uma lente e um filme já são próximas entre si. Quando as fontes são misturadas, [uma mesma edição para todas](handbook:editing-order) pode aproximá-las. Repetição demais torna as imagens difíceis de distinguir."
+		},
+		{
+			"q": "Posso montar uma série com fotos que já tenho?",
+			"a": "Sim, as etapas podem andar de trás para a frente. As oito fotos de gaivotas deste artigo foram escolhidas em um álbum que já estava pronto. Escreva uma frase sobre o que une as fotos, como “gaivotas e pedras antigas em uma cidade”, e tire o que não combina com ela. O que falta pode virar um motivo para sair de novo."
+		},
+		{
+			"q": "A ordem das fotos em uma série faz diferença?",
+			"a": "A ordem parece fazer um pouco de diferença, a julgar por um teste. Em [2015](https://www.cs.ubc.ca/~lsigal/Publications/wacv2015sadeghi.pdf), pessoas escolheram um entre quatro álbuns de fotos de férias. O álbum escolhido e ordenado por uma pessoa ganhou em 32,8% das vezes, e as mesmas fotos embaralhadas, em 28%, quando o acaso dá 25%. Quem olha também pode ignorar a ordem, pois percorre uma exposição nos dois sentidos e folheia livros de trás para a frente."
+		}
+	]
+}

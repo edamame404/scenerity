@@ -37,7 +37,11 @@ A photo is flat, so what you see in it depends on where the camera stood.
 
 Single studies of rooms and furniture disagree. [In 2022, 198 people](https://doi.org/10.3389/fpsyg.2022.933344) rated computer-made pictures of living rooms, and the rounded ones scored slightly higher on beauty and liking. The summary says that this held for modern rooms and for women. In 2025 [two experiments with pictures](https://pmc.ncbi.nlm.nih.gov/articles/PMC12099157/) of tables and chairs showed no clear preference for the curved ones. [In another, 196 people](https://doi.org/10.1038/s41598-025-23543-5) furnished a virtual living room and chose angular furniture a little more often. This came mainly from the men. Only the summary (abstract) of this last paper, also from 2025, was read.
 
+[[living-rooms]]
+
 Round and spiky shapes also go with sounds. In [a study with 917 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC8591387/), about 72 percent matched "bouba" with a round shape and "kiki" with a spiky one. The match was reliable in 17 of the 25 languages tested.
+
+[[bouba-kiki]]
 
 These tests used single shapes, objects or rooms. No study was found on what a round or an angular subject does to a whole photo.
 

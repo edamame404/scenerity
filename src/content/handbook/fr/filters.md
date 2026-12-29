@@ -13,6 +13,10 @@ Un filtre est un morceau de verre placé devant l’objectif. Il modifie la lumi
 
 **Filtre polarisant.** Vous le tournez dans sa bague et vous regardez. Les reflets sur l’eau, le verre et d’autres surfaces non métalliques s’affaiblissent ou se renforcent.
 
+[[mudflats]]
+
+Sur l’eau, un reflet peut cacher ce qui se trouve sous la surface.
+
 [[fish]]
 
 L’effet est le plus fort quand on regarde la surface en biais, sous un angle d’environ 30 à 40 degrés avec elle.
@@ -61,7 +65,7 @@ On peut assombrir un ciel plus tard avec un masque ([retouches locales](handbook
 
 ## Ce que l’on en sait
 
-À notre connaissance, aucune photo de cette page n’a été prise avec un filtre.
+Les deux photos de la vasière ont été prises avec un filtre polarisant. À notre connaissance, aucune des autres photos de cette page n’a été prise avec un filtre.
 
 Une courte recherche n’a trouvé aucune étude sur la façon dont les gens réagissent à des photos prises avec et sans ces filtres. Le filtre de diffusion est décrit ici d’après le tableau de son fabricant.
 

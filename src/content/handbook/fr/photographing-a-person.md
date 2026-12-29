@@ -24,6 +24,8 @@ Installez la personne avec [un côté vers la fenêtre](https://www.fujifilm-x.c
 
 Les noms de ces éclairages se trouvent dans [D’où vient la lumière](handbook:light-direction). Une fenêtre en plein soleil donne des ombres plus nettes qu’une fenêtre sans soleil direct ([lumière dure et lumière douce](handbook:hard-and-soft-light)).
 
+[[rembrandt]]
+
 ## Travailler avec la personne
 
 Demandez d’abord son accord, et dites à quoi servira la photo. Demandez de nouveau avant de la publier. Les lois à ce sujet varient d’un pays à l’autre et ne sont pas traitées ici.

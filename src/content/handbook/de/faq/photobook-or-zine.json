@@ -1,0 +1,25 @@
+{
+	"_source": "6898a83e0e4f",
+	"items": [
+		{
+			"q": "Wie viele Seiten kann ein geklammertes Heft haben?",
+			"a": "Die [Druckwerkstatt einer Kunsthochschule in Chicago](https://sites.saic.edu/servicebureau/home/services/saddle-stitch-books/) empfiehlt für ein geklammertes Heft 8 bis 60 Seiten samt Umschlag. Mit ihrem dünnsten Papier geht sie bis 100, und der Falz ist dann stark gerundet. Die Zahl muss durch vier teilbar sein, weil ein gefalteter Bogen vier Seiten ergibt. Bei dickeren Büchern verwenden Druckereien Klebstoff am Rücken."
+		},
+		{
+			"q": "Wie viele Fotos brauche ich für ein Fotobuch?",
+			"a": "Eine feste Zahl wurde nicht gefunden, und die kleinste Seitenzahl legt der Druckanbieter fest. Blurb beginnt bei seinen Fotobüchern mit 20 Seiten und Lulu bei Taschenbüchern mit 32. Ein Foto kann eine Seite oder eine Doppelseite füllen, und auch eine leere Seite daneben ist möglich. Mehr Seiten erhöhen den Preis."
+		},
+		{
+			"q": "Warum ist am Rand einer gedruckten Seite eine weiße Linie?",
+			"a": "Das Foto endete wahrscheinlich genau dort, wo die Seite geschnitten wird, und der Schnitt lag ein wenig außerhalb. Druckereien verlangen deshalb ein Bild, das über den Rand hinausgeht (Beschnittzugabe). Ingram, Blurb, Lulu und Amazon KDP wollen alle ein Achtel Zoll, etwa 3 mm. Dieser Streifen geht verloren, es darf also nichts darin stehen, was Sie brauchen."
+		},
+		{
+			"q": "Kann ein Foto über zwei Seiten gehen?",
+			"a": "Ein Foto kann über zwei Seiten laufen, und seine Mitte kann im Falz verloren gehen. RedTree, ein Albenhersteller, rechnet bei einem Buch, das nicht flach aufliegt, mit etwa 19 mm, die auf jeder Seite verloren gehen. In einem geklammerten Heft sind die beiden Seiten ganz in der Mitte ein einziger flacher Bogen, dort läuft ein Bild ohne Versatz über beide Seiten. Bei einem Gesicht nahe am Falz lohnt sich der Blick in ein Probeexemplar."
+		},
+		{
+			"q": "Was brauche ich, um zu Hause ein Zine zu machen?",
+			"a": "Für ein kleines Zine genügen Fotos, Papier, ein Drucker und Klammern durch den Falz. Falten Sie die leeren Blätter zusammen, nummerieren Sie die Seiten und klappen Sie sie wieder auf. Dann sehen Sie, welche Seiten sich ein Blatt teilen und wohin jedes Foto gehört. Für diese Probe reicht Büropapier."
+		}
+	]
+}

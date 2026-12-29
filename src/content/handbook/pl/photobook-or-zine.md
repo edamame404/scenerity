@@ -14,6 +14,8 @@ Dwie strony widziane naraz to rozkładówka. Fotograf i autor tekstów Jörg Col
 
 Każde przewrócenie strony zakrywa jedną rozkładówkę i pokazuje następną. Obok pustej strony zdjęcie jest samo.
 
+[[magazine]]
+
 ## Cięcie i zgięcie
 
 **Cięcie.** Strony drukuje się większe, a potem przycina. Zdjęcie, które ma sięgać krawędzi, musi wychodzić poza nią (spad), bo inaczej może się pokazać biała linia. Cztery drukarnie, Ingram, Blurb, Lulu i Amazon KDP, wymagają jednej ósmej cala, czyli około 3 mm. Po stronie zgięcia ich zasady są różne.

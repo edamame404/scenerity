@@ -1,0 +1,25 @@
+{
+	"_source": "1c80fbc02901",
+	"items": [
+		{
+			"q": "Devo calibrare lo schermo prima di stampare le foto?",
+			"a": "Puoi stampare anche senza calibrare, e una piccola stampa di prova ti mostra allora direttamente il risultato. Calibrare vuol dire impostare lo schermo con esattezza, con uno strumento di misura appoggiato sopra. Conta se vuoi un’anteprima della stampa sullo schermo, perché quell’anteprima è affidabile solo quanto lo schermo. L’International Color Consortium dice che spesso basta ripeterla ogni sei mesi circa."
+		},
+		{
+			"q": "Serve schiarire una foto prima di stamparla?",
+			"a": "Schiarire una foto può aiutare quando il tuo schermo è molto più luminoso di quanto sarà la carta. Di quanto schiarirla dipende dalla carta e dalla luce del posto in cui la stampa sarà appesa, e non è stato trovato nessun numero fisso. Una [piccola stampa di prova](handbook:getting-a-print) in due versioni, una così com’è e una un po’ più chiara, ti permette di confrontare. Il file più chiaro può poi sembrare troppo chiaro su uno schermo."
+		},
+		{
+			"q": "Perché i colori accesi sembrano più spenti sulla carta?",
+			"a": "Alcuni colori forti di uno schermo sono fuori dalla portata di inchiostro e carta. Il programma o la stampante deve allora spostarli o tagliarli, e le differenze tra loro possono sparire. Un file che descrive la carta, il profilo della carta, permette a un programma di fotoritocco di imitare tutto questo sullo schermo prima che tu stampi."
+		},
+		{
+			"q": "Bisogna convertire la foto in CMYK per il laboratorio di stampa?",
+			"a": "Un laboratorio, WhiteWall, chiede file RGB e sconsiglia il CMYK, i quattro colori d’inchiostro di una macchina da stampa. I file CMYK li riporta in RGB, e i colori possono allora cambiare in modo inatteso. Legge lo [spazio colore](handbook:colour-space) salvato nel file e tratta come sRGB un file che non ne ha uno. Altri laboratori possono lavorare in modo diverso, quindi chiedi al tuo."
+		},
+		{
+			"q": "Con quale luce si controllano i colori di una stampa?",
+			"a": "La norma internazionale sull’osservazione delle stampe dice che a questo scopo va bene la luce del posto in cui la stampa sarà appesa alla fine. La norma è stata rinnovata nel 2025, ed è stata letta solo la sua anteprima gratuita. Fissa un livello di luce alto per confrontare le stampe e uno più basso per guardare una sola immagine. La stessa stampa appare più scura in un corridoio in penombra che vicino a una finestra."
+		}
+	]
+}

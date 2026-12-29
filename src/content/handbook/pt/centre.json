@@ -1,5 +1,5 @@
 {
-	"_source": "21c2888e9b7a",
+	"_source": "1c40f82d2177",
 	"title": "Centro",
 	"summary": "O assunto fica no meio ou em uma das linhas do meio. Em testes com imagens de um único objeto, esse foi o lugar que as pessoas mais escolheram.",
 	"figures.angel.caption": "A linha vertical do meio atravessa a estátua e passa por um dos lados da cabeça. As mãos postas estão um pouco à direita dela, a 53% da largura.",
@@ -14,5 +14,7 @@
 	"figures.plane.steps.2.alt": "Um corte do mesmo tamanho, com o avião na linha horizontal do meio, a meio caminho entre a borda esquerda e o centro. O nariz dele aponta para a direita, para a parte larga do céu.",
 	"figures.plane.steps.2.note": "O avião está a 25% da largura. Há cerca de três vezes mais céu na frente dele do que atrás.",
 	"figures.plane.edit": "dois cortes da mesma foto, do mesmo tamanho. Cada um conserva 49% da foto publicada.",
-	"figures.plane.caption": "Um avião em três lugares. Entre os dois cortes, só muda a posição dele na largura do quadro."
+	"figures.plane.caption": "Um avião em três lugares. Entre os dois cortes, só muda a posição dele na largura do quadro.",
+	"figures.zebra.alt": "Uma pintura antiga: uma zebra parada em um bosque escuro, vista de lado e voltada para a esquerda, com árvores dos dois lados. Uma linha vertical no meio da imagem atravessa o corpo dela. Há um pouco mais de espaço atrás da cauda do que na frente do focinho.",
+	"figures.zebra.caption": "A linha vertical do meio atravessa o corpo da zebra. Cerca de 26% da largura fica livre na frente dela e cerca de 31% atrás, enquanto os animais do estudo tinham, em média, um pouco mais de espaço na frente. No caso de Stubbs, o estudo mediu gravuras, e esta pintura é um exemplo escolhido para esta página."
 }

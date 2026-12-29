@@ -18,6 +18,8 @@ W obu przypadkach możesz z góry ustawić ostrość na stałą odległość. Ja
 
 **Nie rzucać się w oczy.** Ludzie dalej robią to, co robili. Na początek fotografka z artykułu Fujifilm proponuje stanąć dalej, szukać geometrii albo pokazywać ludzi jako ciemne sylwetki. Jeśli ludzie się denerwują, pisze National Geographic, zapytaj albo idź dalej.
 
+[[paris]]
+
 Prawo to osobne pytanie i w różnych krajach jest różne. Część przepisów streszcza artykuł [Fotografowanie nieznajomych](handbook:photographing-strangers).
 
 ## Nie tylko najbardziej znany widok
@@ -43,6 +45,8 @@ Coś blisko aparatu i coś daleko dodają też zdjęciu [głębi](handbook:layer
 - Pytanie zwykle kończy niepozowaną chwilę.
 - Gdy nie rzucasz się w oczy, fotografowana osoba nie ma w tej sprawie głosu.
 - Bez znanego widoku miejsce może być trudniej rozpoznać.
+
+[[winter]]
 
 ## Co o tym wiadomo
 

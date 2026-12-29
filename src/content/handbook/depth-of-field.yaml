@@ -61,7 +61,15 @@ figures:
     caption:
       en: Two rings on one door. The right one is clear and the left one is soft. The photo alone does not show which aperture or distance produced this.
       uk: Два кільця на одних дверях. Праве чітке, а ліве розмите. Саме фото не показує, яка діафрагма чи відстань дала такий вигляд.
+  dublin:
+    kind: photo
+    image: work:mendez-dublin-blur
+    alt: { en: "Streets of low houses in a city, seen from above. In a band across the middle, roof tiles, windows and parked cars are sharp. Further up the houses melt into soft patches of colour, and the roofs at the bottom are a little soft as well.", uk: "Вулиці з невисокими будинками, вигляд згори. У смузі посередині черепиця, вікна й припарковані машини різкі. Вище будинки розпливаються в м’які кольорові плями, а дахи внизу теж трохи розмиті." }
+    caption:
+      en: A photo of Dublin from above. The blur was added later with a computer program, and only a band across the middle stays sharp. The study used other pictures, which were also blurred by computer.
+      uk: Фото Дубліна згори. Розмиття додали пізніше в комп’ютерній програмі, і різкою лишилася тільки смуга посередині. У дослідженні були інші зображення, теж розмиті на комп’ютері.
 sources:
   - { name: "Zeiss, H. H. Nasse, 2010: Depth of field and bokeh", url: "https://lenspire.zeiss.com/photo/app/uploads/2022/02/technical-article-depth-of-field-and-bokeh.pdf" }
   - { name: "Enns and MacDonald 2013: clarity and blur in guiding visual attention (summary read)", url: "https://europepmc.org/article/MED/22984991" }
   - { name: "Held and others 2010: using blur to affect perceived distance and size", url: "https://europepmc.org/article/MED/21552429" }
+  - { name: "Miguel Mendez, 2011: photo of Dublin with blur added later, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Dublin_-_Tilt-Shift_(6473157017).jpg" }

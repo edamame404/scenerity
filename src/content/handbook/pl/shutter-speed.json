@@ -1,5 +1,5 @@
 {
-	"_source": "12a168feb0cd",
+	"_source": "c951fc8e02cf",
 	"title": "Czas naświetlania i ruch",
 	"summary": "Jak długo aparat zbiera światło. Krótki czas zatrzymuje ruch i wpuszcza mniej światła, a przy długim to, co się porusza, się rozmazuje.",
 	"figures.birds.items.0.alt": "Biała mewa z bliska na tle szarego nieba. Dalsze skrzydło jest miękką smugą bez oddzielnych piór, a czerwone nogi mają podwojone krawędzie. Oko i dziób łatwiej rozpoznać.",
@@ -19,5 +19,12 @@
 	"figures.pond.steps.2.note": "Odbicia zamieniły się w białe welony. Liście po prawej prawie się nie poruszyły i zachowują kontur.",
 	"figures.pond.caption": "Jeden staw sfotografowany trzy razy w ciągu sześciu sekund. Zmieniano tylko czas, więc każde zdjęcie jest też jaśniejsze od poprzedniego. Woda, ryba i ustawienie kadru trochę się między nimi zmieniły.",
 	"figures.dog.caption": "Jedno zdjęcie i jeden czas dla wszystkiego, co na nim jest. Głowa jest rozmazana na boki, a loki na piersi i przednich łapach wciąż można rozróżnić.",
+	"figures.cyclist.alt": "Kolarz nisko pochylony nad niebieskim rowerem, widziany z boku. Kask, koszulka i rama są wyraźne, nogi i buty rozmazane, a mur i droga zamieniły się w poziome smugi.",
+	"figures.cyclist.caption": "Kolarz sfotografowany z czasem 1/35 sekundy, gdy aparat obracał się za nim. Kask, koszulka i rama roweru zachowują szczegóły. Nogi dodatkowo krążą razem z pedałami, więc są rozmazane.",
+	"figures.bluebells.items.0.label": "Aparat nieruchomy, 1/40 sekundy",
+	"figures.bluebells.items.0.alt": "Las wiosną. Pnie drzew stoją wśród dywanu niebieskich kwiatów i zielonych liści, a pojedyncze kwiaty można rozróżnić.",
+	"figures.bluebells.items.1.label": "Aparat w ruchu, 1/13 sekundy",
+	"figures.bluebells.items.1.alt": "Ten sam las narysowany miękkimi pionowymi pasami. Pnie są szerokimi pasmami, a kwiaty i liście zlały się w cienkie niebieskie i zielone linie.",
+	"figures.bluebells.caption": "Jeden las sfotografowany dwa razy w ciągu minuty. Przy drugim zdjęciu aparat poruszał się w górę lub w dół, gdy migawka była otwarta, i to rozciągnęło kwiaty w pionowe linie. Czas jest też mniej więcej trzy razy dłuższy, a ustawienie kadru trochę inne.",
 	"figures.mirror.caption": "Aparat jedzie razem z samochodem, więc droga i mur po prawej zamieniają się w smugi, a lusterko zachowuje kształt. Słup wysokiego napięcia i znak drogowy po lewej są dalej i mniej przesunęły się w kadrze. Można rozróżnić pręty słupa i liczbę na znaku."
 }

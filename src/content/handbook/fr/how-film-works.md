@@ -38,6 +38,8 @@ La pellicule couleur a trois sortes de couches, l’une au-dessus de l’autre. 
 
 L’explication habituelle de l’image cachée remonte à Ronald Gurney et Nevill Mott, en 1938. En 1989, un chercheur de Fuji Photo Film a décrit le plus petit amas qui suffit comme fait de trois ou quatre atomes. Le même article montre la coupe d’une pellicule négative couleur : 14 couches dans environ deux centièmes de millimètre.
 
+[[layers]]
+
 ## À essayer
 
 - Tenez un négatif développé par les bords devant un écran blanc. Trouvez le ciel et l’ombre la plus sombre.

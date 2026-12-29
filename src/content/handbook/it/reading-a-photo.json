@@ -1,5 +1,5 @@
 {
-	"_source": "a1c328692ff8",
+	"_source": "941cdb7f35db",
 	"title": "Leggere una foto",
 	"summary": "Tre domande per qualsiasi foto. Che cosa c’è, che cosa può significare, chi l’ha fatta e per chi? Un’immagine mostra come cambiano le risposte.",
 	"figures.look.steps.0.label": "Primo sguardo",
@@ -13,11 +13,15 @@
 	"figures.look.steps.2.note": "Il titolo è «Autisti». Si può leggere come riferito ai due peluche, come se il mestiere fosse il loro.",
 	"figures.look.edit": "nel secondo passaggio la foto è ritagliata sul parabrezza.",
 	"figures.look.caption": "Una foto guardata tre volte. Nel primo e nell’ultimo passaggio l’immagine è la stessa, e si aggiunge il titolo.",
+	"figures.mill.alt": "Una vecchia foto brunastra di un lungo stanzone di fabbrica. Una bambina con un vestito semplice è in piedi nel passaggio tra due file di macchine per filare e guarda verso la fotocamera. Sul pavimento ci sono fiocchi di cotone.",
+	"figures.mill.caption": "Queste domande si possono provare su questa foto. Lewis Hine la scattò nel 1908 in un cotonificio della Carolina del Sud. Lavorava per un comitato contro il lavoro minorile negli Stati Uniti ed era convinto che chi vedeva foto come questa avrebbe chiesto leggi per mettervi fine.",
 	"figures.company.items.0.label": "Il furgone",
 	"figures.company.items.0.alt": "Il furgone rosso con il telone chiaro. Dietro il parabrezza ci sono un orsacchiotto e un piccolo peluche chiaro.",
 	"figures.company.items.0.note": "Tra le foto di una città si può leggere come un piccolo scherzo per strada.",
 	"figures.company.items.1.label": "Dalla serie",
 	"figures.company.items.1.alt": "Tre grandi orsi di peluche, due chiari e uno rosa, appesi dietro il vetro di macchine a premi con luci al neon rosa.",
 	"figures.company.items.1.note": "Grandi orsi di peluche sono appesi dietro il vetro di macchine a premi.",
-	"figures.company.caption": "Il furgone è in due album di questo sito. Uno mostra Vienna. L’altro è una serie su un’infanzia che la guerra ha reso irraggiungibile, e lì il furgone compare insieme ad altri peluche dietro un vetro."
+	"figures.company.caption": "Il furgone è in due album di questo sito. Uno mostra Vienna. L’altro è una serie su un’infanzia che la guerra ha reso irraggiungibile, e lì il furgone compare insieme ad altri peluche dietro un vetro.",
+	"figures.painting.alt": "Ritratto dipinto di una giovane donna, vista di fronte. Porta un grande cappello chiaro inclinato da un lato, un colletto bianco e un fazzoletto rosso al collo, e guarda dritto verso chi osserva. Lo sfondo è marrone scuro.",
+	"figures.painting.caption": "Uno degli otto dipinti di questo studio, un autoritratto di Louise Jopling del 1877. Il dipinto astratto, quello con la differenza incerta, non è mostrato qui."
 }

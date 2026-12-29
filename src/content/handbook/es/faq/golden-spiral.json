@@ -1,0 +1,21 @@
+{
+	"_source": "be9bf93c5394",
+	"items": [
+		{
+			"q": "¿En qué se diferencian la espiral áurea y la espiral de Fibonacci?",
+			"a": "Son casi la misma curva, hecha de dos maneras. La espiral áurea se ensancha siempre al mismo ritmo, unas 1,618 veces con cada cuarto de vuelta. La de Fibonacci se compone de cuartos de círculo dentro de cuadrados, y los lados de esos cuadrados son números de Fibonacci. Con cada cuadrado que se añade se acerca más a la espiral áurea exacta. Los programas de edición suelen dibujar la versión hecha con cuartos de círculo."
+		},
+		{
+			"q": "¿La concha del nautilo es una espiral áurea?",
+			"a": "Por lo general no, porque la mayoría de las conchas de nautilo se ensanchan a un ritmo claramente distinto del de la espiral áurea. Sí crecen en una espiral de la misma familia, que los matemáticos llaman logarítmica. Las galaxias también se ponen a menudo como ejemplo, y sus brazos tampoco siguen la espiral áurea con exactitud."
+		},
+		{
+			"q": "¿Cómo se usa la espiral áurea en una foto?",
+			"a": "Coloca el motivo cerca del centro de la espiral y busca en la escena líneas que sigan la curva hacia él. Al editar, activa la espiral en la herramienta de recorte, si tu programa la tiene, y pásala por sus cuatro posiciones antes de mover el encuadre. Ajustar a ella una foto ya hecha obliga a cortar una parte: la escalera de esta página pierde más o menos la mitad."
+		},
+		{
+			"q": "¿La espiral áurea encaja en una foto de cualquier formato?",
+			"a": "Con exactitud solo encaja en un rectángulo áureo, cuyo lado largo mide 1,618 veces lo que mide el corto. En un encuadre de cualquier otro [formato](handbook:aspect-ratio), los programas de edición estiran la espiral. Su centro mantiene entonces los mismos porcentajes: el 27,6 % del ancho y del alto desde una esquina."
+		}
+	]
+}

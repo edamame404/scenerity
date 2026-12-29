@@ -1,5 +1,5 @@
 {
-	"_source": "a821249bd07d",
+	"_source": "febf8f8becb4",
 	"title": "Kurven",
 	"summary": "Eine Kurve kann sich zu einer Seite biegen, wie der Buchstabe S einmal die Richtung wechseln oder als Welle weiterlaufen. In vielen Tests gefielen Menschen geschwungene Formen besser als spitze, aber nicht bei allen Arten von Dingen.",
 	"figures.shore.caption": "Der Rand des Wassers biegt sich zu einer Seite, wie der Buchstabe C im Spiegel. Der nahe Teil ist lang und verläuft leicht schräg. Die eigentliche Biegung ist kurz und liegt rechts.",
@@ -12,5 +12,13 @@
 	"figures.mosaic.items.1.alt": "Dasselbe Foto ohne die oberen 30 Prozent, ohne den untersten Streifen und ohne die linke Seite, wo die beiden Besucher standen. Die Linie an der Kante der Skulptur wölbt sich jetzt nur noch nach rechts.",
 	"figures.mosaic.items.1.note": "Ein Bogen ist übrig. Der Zuschnitt behält 36 Prozent des veröffentlichten Fotos.",
 	"figures.mosaic.edit": "ein Zuschnitt, gleiches Format.",
-	"figures.mosaic.caption": "Die linke Kante einer hohen Skulptur. Ist die ganze Höhe im Bild, wechselt sie einmal die Richtung, in der zugeschnittenen Fassung nicht."
+	"figures.mosaic.caption": "Die linke Kante einer hohen Skulptur. Ist die ganze Höhe im Bild, wechselt sie einmal die Richtung, in der zugeschnittenen Fassung nicht.",
+	"figures.seven-lines.items.0.label": "Die ganze Tafel",
+	"figures.seven-lines.items.0.alt": "Ein alter Kupferstich. In der Mitte liegt ein Hof voller Statuen. Ringsum läuft ein Rand aus kleinen Feldern mit Kerzenleuchtern, Blumen, Stuhlbeinen, Korsetts und Köpfen. Ein Feld in der oberen Reihe, links von der Mitte, ist mit einem Rahmen markiert.",
+	"figures.seven-lines.items.0.note": "Auch die Stuhlbeine oben und die Korsetts unten sind von 1 bis 7 nummeriert.",
+	"figures.seven-lines.items.1.label": "Das markierte Feld",
+	"figures.seven-lines.items.1.alt": "Sieben aufrechte Wellenlinien nebeneinander, von 1 bis 7 nummeriert. Jede wölbt sich oben nach links und weiter unten nach rechts. Linie 1 ist fast gerade, Linie 7 sieht aus wie ein breites S.",
+	"figures.seven-lines.items.1.note": "Die Biegung nimmt von Linie 1 bis Linie 7 zu. Linie 4 ist die, die Hogarth die Linie der Schönheit nannte.",
+	"figures.seven-lines.edit": "das markierte Feld ist aus der Tafel ausgeschnitten und vergrößert.",
+	"figures.seven-lines.caption": "Die erste Tafel zu Hogarths Buch von 1753. Die sieben Linien füllen ein einziges kleines Feld am oberen Rand."
 }

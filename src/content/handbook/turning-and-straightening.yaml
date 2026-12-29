@@ -45,10 +45,24 @@ figures:
     caption:
       en: This photo is shown unflipped. A mirror flip would move the gull and the lamp to the right side, and the word would read backwards.
       uk: Це фото показано без віддзеркалення. Віддзеркалення перенесло б мартина й ліхтар на правий бік, а слово читалося б навпаки.
+  siblings:
+    kind: pair
+    items:
+      - image: work:daguerreotype-siblings
+        label: { en: As in the museum, uk: Як у музеї }
+        alt: { en: "An old portrait in an oval gold frame. A girl sits on the left. A boy stands on the right, with one hand on her shoulder and the other holding her hand. His head is higher than hers.", uk: "Старий портрет в овальній золотій рамці. Ліворуч сидить дівчинка. Праворуч стоїть хлопчик, одна його рука на її плечі, другою він тримає її за руку. Його голова вище за її голову." }
+      - image: work:daguerreotype-siblings-mirrored
+        label: { en: Mirrored, uk: Віддзеркалено }
+        alt: { en: "The same portrait mirrored. The girl now sits on the right, and the standing boy is on the left.", uk: "Той самий портрет у віддзеркаленому вигляді. Дівчинка тепер сидить праворуч, а хлопчик стоїть ліворуч." }
+    edit: { en: "the second picture was flipped left to right.", uk: "у другому знімку поміняно місцями ліво і право." }
+    caption:
+      en: This French portrait was not in the study and stands here as an example. When two people were shown, the study counted the direction from the one who reaches higher. As in the museum it runs from right to left, and mirrored from left to right.
+      uk: Цього французького портрета в дослідженні не було, тут він слугує прикладом. Коли на знімку було двоє людей, напрямок рахували від того, хто на ньому вище. Як у музеї, портрет має напрямок справа наліво, а віддзеркалений зліва направо.
 sources:
   - { name: "Nikon NX Studio manual: the straighten tool", url: "https://nikonimglib.com/nxstdo/onlinehelp/en/the_straighten_tool_41.html" }
   - { name: "darktable 4.6 manual: rotate and perspective", url: "https://docs.darktable.org/usermanual/4.6/en/module-reference/processing-modules/rotate-perspective/" }
   - { name: "darktable 4.6 manual: orientation", url: "https://docs.darktable.org/usermanual/4.6/en/module-reference/processing-modules/orientation/" }
   - { name: "GIMP 2.10 manual: transform tools", url: "https://docs.gimp.org/2.10/en/gimp-tools-transform.html" }
   - { name: "Chahboun and others 2016: Reading and writing direction effects on the aesthetic appreciation of photographs", url: "https://discovery.ucl.ac.uk/id/eprint/1503492/1/Chahboun%20et%20al%202016%20Reading%20and%20writing%20direction%20effects%20on%20the%20aesthetic%20appreciation%20of%20photographs.pdf" }
+  - { name: "Cleveland Museum of Art: Brother and sister clasping hands", url: "https://www.clevelandart.org/art/2021.96" }
   - { name: "Lee and others 2014: automatic upright adjustment of photographs, with a test on 50 people", url: "https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf" }

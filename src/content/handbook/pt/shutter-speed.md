@@ -22,9 +22,13 @@ O mesmo tempo pode congelar uma coisa e borrar outra. O rastro fica mais comprid
 
 **Acompanhar o assunto (panning).** Gire a câmera junto com um ciclista enquanto o obturador está aberto. O ciclista conserva algum detalhe, e o fundo vira riscos. O tempo depende da velocidade: cerca de 1/250 pode bastar para um carro de corrida, enquanto um corredor a pé pode exigir cerca de 1/40.
 
+[[cyclist]]
+
 **Mover de propósito (movimento intencional da câmera).** Balance, gire ou sacuda a câmera durante a foto. As árvores viram listras, e as lâmpadas desenham linhas. Tempos entre 1/20 e 1/2 são comuns.
 
-Não se sabe de nenhuma foto deste site feita de uma dessas duas maneiras. A próxima chega perto do panning: a câmera e o espelho andam juntos.
+[[bluebells]]
+
+A próxima foto, da autora deste site, chega perto do panning: a câmera e o espelho andam juntos.
 
 [[mirror]]
 

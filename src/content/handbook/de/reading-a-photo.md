@@ -22,6 +22,8 @@ Eine Deutung ist eine Behauptung mit einer Begründung: „Ich glaube, das ist e
 
 Auch Arbeitsblätter zu alten Fotografien fragen danach. Die Library of Congress fragt, warum ein Bild gemacht wurde und für welches Publikum. Die National Archives der USA fragen, wer es aufgenommen hat, wann und warum.
 
+[[mill]]
+
 Die Antworten stehen vielleicht in einer Bildunterschrift, in einem Album oder in [den Daten in der Datei](handbook:photo-data). Lässt sich eine nicht finden, schreiben Sie „nicht bekannt“.
 
 [[company]]
@@ -45,6 +47,8 @@ Die Antworten stehen vielleicht in einer Bildunterschrift, in einem Album oder i
 [In einem Experiment](https://www.cogpsych.uni-konstanz.de/pdf/Thomes&Hubner_2014.pdf) sahen sich 62 Studierende der Psychologie 12 Schwarz-Weiß-Fotos an, die Hälfte mit einem Titel aus einem Wort, die andere Hälfte mit dem Vermerk „ohne Titel“. Mit Titel fanden sie die Fotos bedeutungsvoller, hatten das Gefühl, sie besser zu verstehen, und machten sich mehr Gedanken darüber. Fotos mit Titel stuften sie auch etwas höher ein. Die Wirkung auf Gefühle war geringer.
 
 [In einer anderen Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC7141085/) sahen sich 42 Menschen acht Gemälde an, und eine Gruppe las vor jedem eine Beschreibung. In dieser Gruppe glaubten 68 Prozent, dass dies ihr Betrachten verändert habe. Wie die Augen von Teil zu Teil wanderten, unterschied sich nur bei einem Gemälde, einem abstrakten, und selbst dort war der Unterschied unsicher.
+
+[[painting]]
 
 Die oben genannten Blätter sind Hilfsmittel für den Unterricht, und auf den Seiten, die für diesen Artikel gelesen wurden, ist von keinem Test dazu die Rede. Für diesen Artikel wurde keine Studie gefunden, die geprüft hat, ob man zu einer anderen Deutung kommt, wenn man zuerst beschreibt.
 

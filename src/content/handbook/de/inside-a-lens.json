@@ -1,5 +1,5 @@
 {
-	"_source": "661d2c8b79d7",
+	"_source": "9f30ba2a63a5",
 	"title": "Ein Kameraobjektiv von innen, und was seine Zahlen bedeuten",
 	"summary": "Ein Kameraobjektiv besteht aus geformten Glasstücken hintereinander, um ein verstellbares Loch herum. Die Zahlen darauf nennen den Ausschnitt, die größte Öffnung und die passenden Filter.",
 	"figures.ring.steps.0.label": "Ganzes Foto",
@@ -21,5 +21,7 @@
 	"figures.reflection.steps.1.label": "Spiegelung",
 	"figures.reflection.steps.1.alt": "Der markierte Teil, vergrößert. Blaue und weiße Lichter und eine Zeile unscharfer weißer Buchstaben liegen über dem Stein, der noch durchscheint.",
 	"figures.reflection.edit": "der zweite Schritt ist ein Teil des Fotos, ausgeschnitten und vergrößert.",
-	"figures.reflection.caption": "Fensterglas lässt die Statue durch und wirft zugleich etwas Licht von der Seite zurück, von der aus fotografiert wurde. Unbehandeltes Linsenglas tut an jeder Fläche dasselbe."
+	"figures.reflection.caption": "Fensterglas lässt die Statue durch und wirft zugleich etwas Licht von der Seite zurück, von der aus fotografiert wurde. Unbehandeltes Linsenglas tut an jeder Fläche dasselbe.",
+	"figures.glasses.alt": "Zwei Fotos von Brillen auf einer braunen Fläche, übereinander. Im oberen Glas sind zwei weiße Lichtflecken und der dunkle Umriss einer Person zu sehen. Im unteren Glas sind die beiden Flecken grün, und ein Umriss ist nicht zu sehen.",
+	"figures.glasses.caption": "Zwei verschiedene Brillen stehen hier stellvertretend für Kameraobjektive. Der Fotograf schreibt, dass das obere Glas keine Vergütung hat, das untere aber schon. Das obere spiegelt die Lampen weiß und den Fotografen als schwachen Umriss, das untere spiegelt die Lampen grün."
 }

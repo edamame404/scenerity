@@ -80,7 +80,7 @@
 	"deg": "{a}°, il reste {k} % de la photo",
 	"reset": "Version publiée",
 	"drawn": "Lignes dessinées pour cet article.",
-	"edited": "Retouche faite pour cet article, la photo d’origine est inchangée :",
+	"edited": "Retouche faite pour cet article, l’original est inchangé :",
 	"from": "Album",
 	"ev": "correction d’exposition {v} IL",
 	"raw": "Développée à partir du fichier RAW pour cet article",
@@ -95,5 +95,10 @@
 	"near": "Aucun résultat pour « {q} ». Articles contenant un mot proche : {n}",
 	"part": "La recherche n’a porté que sur les titres et les résumés, car le reste ne s’est pas chargé.",
 	"clear": "Effacer",
-	"more": "Afficher les {n} articles"
+	"more": "Afficher les {n} articles",
+	"faq": "Questions et réponses",
+	"author": "À propos de l’autrice",
+	"bio": "Je m’appelle Kristina. À Odesa, j’ai travaillé plusieurs années comme correspondante pour la télévision Suspilne, et c’est là que j’ai commencé à m’intéresser à la photographie. Je photographie en argentique et en numérique, et j’apprends la photographie par moi-même. Les exemples du manuel sont mes propres photos, sauf si la légende nomme quelqu’un d’autre.",
+	"aboutMore": "En savoir plus sur moi",
+	"updated": "Mis à jour le {d}"
 }

@@ -24,6 +24,8 @@ Większość migawek elektronicznych odczytuje matrycę rząd po rzędzie (rolli
 
 Przy krótszym [czasie naświetlania](handbook:shutter-speed) każdy rząd jest ostrzejszy, ale wygięcie zostaje.
 
+[[sign]]
+
 ## Migawka w obiektywie
 
 W niektórych aparatach migawka mechaniczna znajduje się w obiektywie, zwykle obok przysłony (migawka centralna, leaf shutter). Cienkie listki otwierają się od środka na zewnątrz i znowu się zamykają. Mają ją modele Fujifilm X100, a także obiektywy Hasselblada do aparatów serii X.

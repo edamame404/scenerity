@@ -31,7 +31,9 @@ Beaucoup d’appareils faits maison réunissent quatre éléments achetés : un
 - **Les mots d’un inconnu.** La Descriptive Camera de Matt Richardson, en 2012, envoyait les images à des inconnus payés en ligne et imprimait leurs descriptions.
 - **L’œil d’un vieux jouet.** DashBoy Camera utilise le capteur d’une Game Boy Camera de Nintendo. Son auteur compte environ 35 euros de composants, sans l’ancienne caméra.
 - **Un cadre qui photographie.** reFrame montre une seule photo sur du papier électronique en six couleurs. La photo reste visible sans courant jusqu’à la suivante, qui met environ 20 secondes à apparaître.
-- **Aucun objectif.** Paragraphica, de Bjørn Karmann, recueille l’adresse, la météo et l’heure, et un modèle d’IA en tire une image. Aucune lumière de la scène n’est enregistrée.
+- **Aucun objectif.** [Paragraphica](https://bjoernkarmann.dk/project/paragraphica/), de Bjørn Karmann, recueille l’adresse, la météo et l’heure, et un modèle d’IA en tire une image. Aucune lumière de la scène n’est enregistrée.
+
+[[toy]]
 
 Les plans gratuits s’accompagnent de conditions d’utilisation. La licence de Poetry Camera, par exemple, ne permet aucun usage commercial. Santé Canada dit de ne jamais modifier ni fabriquer soi-même des batteries lithium-ion.
 

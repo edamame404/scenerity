@@ -16,6 +16,8 @@ Gli scanner si vendono con un numero di pixel per pollice di pellicola (ppi, spe
 - Scanner piano Epson V850: 6400 sulla scatola, circa 2300 misurati, o circa 2600 con un altro programma.
 - Scanner per pellicola Plustek 8200i: 7200 sulla scatola, circa 3250 misurati, e solo scansionando a 7200.
 
+[[bars]]
+
 I due risultati vengono da un unico sito. Il numero del Plustek è stato misurato sul modello precedente, che all’interno è uguale.
 
 [[detail]]

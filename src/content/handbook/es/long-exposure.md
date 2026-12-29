@@ -16,6 +16,8 @@ Muchas cámaras permiten ajustar hasta unos 30 segundos. Para tiempos más largo
 
 **Estrellas.** La Tierra gira aproximadamente un cuarto de grado por minuto, así que las estrellas se convierten poco a poco en líneas cortas. En 15 minutos o más se convierten en arcos. Muchos fotógrafos suman una serie de fotos más cortas en lugar de hacer una sola muy larga.
 
+[[star-trails]]
+
 ## Que las estrellas sigan siendo puntos
 
 La **regla del 500** divide 500 entre la distancia focal (en equivalencia de formato completo). Con un objetivo de 24 mm salen unos 21 segundos. La **regla NPF** también tiene en cuenta la abertura y el tamaño de los píxeles. Para una cámara concreta de formato completo y 24 megapíxeles, con el mismo objetivo a f/2,8, da unos 12 segundos.
@@ -30,7 +32,9 @@ El artículo del que sale este ejemplo dice que en una copia muy grande de la fo
 
 ## Dibujar con una lámpara
 
-En un sitio oscuro, el obturador abierto recoge todo lo que hace una lámpara pequeña (pintar con luz, en inglés light painting). Si apunta a la cámara, una lámpara en movimiento deja una línea. Si apunta a una cosa, ilumina solo las partes por las que pasa. En 1949, Gjon Mili fotografió así a Pablo Picasso, que dibujaba en el aire con una bombilla eléctrica pequeña en una habitación a oscuras.
+En un sitio oscuro, el obturador abierto recoge todo lo que hace una lámpara pequeña (pintar con luz, en inglés light painting). Si apunta a la cámara, una lámpara en movimiento deja una línea. Si apunta a una cosa, ilumina solo las partes por las que pasa. En 1949, [Gjon Mili](https://artsandculture.google.com/story/when-picasso-put-down-his-brushes-and-painted-with-light-instead/PgXRm8J028B8KQ?hl=en) fotografió así a Pablo Picasso, que dibujaba en el aire con una bombilla eléctrica pequeña en una habitación a oscuras.
+
+[[light-drawing]]
 
 Nikon propone para un primer intento 30 segundos, f/8 e ISO 400, y Canon, de 10 a 30 segundos a alrededor de f/11 y de ISO 100 a 200. Enfoca primero el motivo iluminado y después desactiva el enfoque automático, para que el objetivo se quede donde está. Una lámpara muy fuerte que apunta al objetivo puede causar destellos.
 

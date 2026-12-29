@@ -10,7 +10,7 @@ On rencontre différents types de spirales dans les coquillages, les cordes enro
 
 **Régulière.** L’écart entre les tours reste le même, comme dans un tapis roulé ou le sillon d’un vieux disque. On l’appelle spirale d’Archimède.
 
-**Croissante.** Chaque tour est plus large que le précédent, toujours du même nombre de fois, à peu près comme dans beaucoup de coquillages. On l’appelle spirale logarithmique. La [spirale d’or](handbook:golden-spiral) appartient à cette famille, avec un rythme de croissance fixe.
+**Croissante.** Chaque tour est plus large que le précédent, toujours dans la même proportion, à peu près comme dans beaucoup de coquillages. On l’appelle spirale logarithmique. La [spirale d’or](handbook:golden-spiral) appartient à cette famille, avec un rythme de croissance fixe.
 
 ## Comment savoir si une spirale est d’or
 
@@ -41,6 +41,8 @@ Un escalier en colimaçon monte en tournant, comme un ressort (le mot exact est 
 ## Ce que l’on en sait
 
 [Dans une étude en ligne](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 118 personnes ont noté la beauté de 15 spirales dessinées. Les goûts différaient, et les auteurs ont distingué trois groupes : 33 personnes préféraient les spirales régulières, 45 la spirale d’or et d’autres à croissance rapide, et 40 faisaient moins de différence entre elles.
+
+[[fifteen]]
 
 [Dans un deuxième test](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 79 personnes ont choisi entre trois spirales, présentées deux par deux. La régulière, la croissante et la spirale d’or sont arrivées en tête à peu près aussi souvent l’une que l’autre.
 

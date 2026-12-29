@@ -1,0 +1,25 @@
+{
+	"_source": "7bf639e3e409",
+	"items": [
+		{
+			"q": "Czy mogę użyć zdjęcia z Google, jeśli podam autora?",
+			"a": "Samo podanie autora nie wystarczy, bo to on decyduje, kto może kopiować lub publikować obraz. Potrzebujesz zgody albo licencji udzielonej z góry, takiej jak licencje Creative Commons. Przy CC BY 4.0 podajesz nazwisko, odnośnik do zdjęcia i do licencji i piszesz, co zostało zmienione. Prawo danego kraju też może pozwalać na niektóre zastosowania, a to nie jest porada prawna."
+		},
+		{
+			"q": "Czy zdjęcia, za które płacę fotografowi, należą do mnie?",
+			"a": "Kto ma prawa do zdjęć, za które płacisz, zależy od prawa danego kraju i od tego, co ustalicie. [Ulotka ukraińskiego urzędu do spraw własności intelektualnej](https://nipo.gov.ua/wp-content/uploads/2025/08/ip-tips-AP-v-foto-tvorchosti-3.pdf) z 2025 roku mówi, że prawa majątkowe do zamówionego zdjęcia przechodzą na zamawiającego, chyba że strony ustalą inaczej. Autorem pozostaje fotograf. Ulotka nie jest oficjalnym wyjaśnieniem, więc przed sesją ustalcie na piśmie, kto może używać zdjęć."
+		},
+		{
+			"q": "Czy na zdjęciach trzeba umieszczać znak ©?",
+			"a": "W większości krajów nie, podaje WIPO, agencja Organizacji Narodów Zjednoczonych do tych spraw. Prawa powstają same w chwili zrobienia zdjęcia, bez rejestracji. Nazwisko obok zdjęcia i tak się przydaje, bo inni wiedzą wtedy, kogo zapytać. Nazwisko zapisane tylko [w pliku](handbook:photo-data) może zniknąć."
+		},
+		{
+			"q": "Czy mogę cofnąć wolną licencję na swoje zdjęcie?",
+			"a": "Licencji Creative Commons nie można odebrać osobom, które mają już zdjęcie. Możesz w każdej chwili przestać ją oferować, mówi [FAQ Creative Commons](https://creativecommons.org/faq/), a kopie przekazane wcześniej zachowują swoją licencję. Pomyśl o tym, zanim którąś wybierzesz. Licencja obejmuje tylko twoje własne prawa jako autora."
+		},
+		{
+			"q": "Czy zdjęcie należy do osoby, która na nim jest?",
+			"a": "Zwykle prawa należą do fotografa, a samo pozowanie nie czyni nikogo współautorem. Tak wyjaśnia to ulotka ukraińskiego urzędu do spraw własności intelektualnej. Osoba na zdjęciu może mieć inne prawa, dotyczące używania jej wizerunku, a więcej mówi o tym artykuł [Fotografowanie nieznajomych](handbook:photographing-strangers). Odbitka na papierze może należeć do jeszcze kogoś innego."
+		}
+	]
+}

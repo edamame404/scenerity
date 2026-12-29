@@ -38,6 +38,8 @@ On évalue avec plus de précision la direction des lignes horizontales et verti
 
 [Dans une étude](https://doi.org/10.1068/p2352), des personnes ont noté huit tableaux de Mondrian, chacun montré dans huit positions. Elles ont préféré les versions aux lignes horizontales et verticales. Elles ont aussi préféré la position choisie par le peintre, et tourner un tableau change également son équilibre : les lignes ne sont donc peut-être pas la seule raison.
 
+[[mondrian]]
+
 Dans [une étude de 2026](https://doi.org/10.64898/2026.07.22.739875), 250 personnes ont noté des compositions de quatre losanges. Les compositions obliques semblaient plus en mouvement, plus profondes et moins stables. C’est une première version, qui n’est pas encore signalée comme relue par d’autres scientifiques.
 
 [Une autre étude a comparé](https://link.springer.com/article/10.3758/BF03195007) les deux directions obliques. Les femmes préféraient plus souvent les lignes qui montent vers la droite, les hommes celles qui descendent vers la droite. Les auteurs n’ont pas pu dire pourquoi. Seuls les résumés (abstracts) de ces quatre études ont été lus pour cette page.

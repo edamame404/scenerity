@@ -1,0 +1,21 @@
+{
+	"_source": "babc769d06e0",
+	"items": [
+		{
+			"q": "Pourquoi mes photos de téléphone ne ressemblent-elles pas à ce que j’ai vu ?",
+			"a": "L’ordinateur du téléphone modifie l’image avant que vous la voyiez. Il peut réunir plusieurs vues en une seule et ajouter du flou derrière une personne. En octobre 2026, YouGov a interrogé 2 115 adultes au Royaume-Uni, et 57 % ont dit qu’une photo de téléphone leur avait paru nettement différente de ce qu’ils avaient vu. Un fabricant de téléphones a payé ce sondage."
+		},
+		{
+			"q": "Comment désactiver le HDR sur un iPhone ?",
+			"a": "Sur les modèles iPhone 11 et 12 et sur le deuxième iPhone SE, ouvrez Réglages, puis Caméra, et désactivez Smart HDR. Quand Smart HDR est désactivé, le bouton HDR de l’écran de prise de vue active et désactive le HDR. Le HDR mélange en une seule plusieurs photos de luminosité différente. [La page d’Apple](https://support.apple.com/guide/iphone/adjust-hdr-camera-settings-iph2cafe2ebc/ios) ne cite pas ce réglage pour les modèles suivants."
+		},
+		{
+			"q": "Les photos de la Lune prises au téléphone sont-elles vraies ?",
+			"a": "Une telle photo part de vues réelles, et sur certains téléphones un programme les modifie ensuite. Samsung dit que ses téléphones depuis le Galaxy S21 réunissent plus de dix images, et qu’un programme entraîné enlève le bruit et renforce les détails. Si des nuages couvrent la Lune, le téléphone ne la reconnaît pas. Désactiver l’optimiseur de scène dans les réglages de l’appareil photo donne une photo sans cette aide."
+		},
+		{
+			"q": "Mon téléphone lisse-t-il la peau tout seul ?",
+			"a": "Certains téléphones peuvent lisser la peau, et cela dépend du modèle et de ses réglages. Apple dit que son éclairage de portrait réglable peut éclaircir et lisser les traits du visage, et qu’on peut le modifier après la prise de vue. Google a écrit en 2020 que la retouche des visages est désactivée au départ, à partir des Pixel 4a et 5. Dans vos propres réglages, cherchez des mots comme retouche ou beauté."
+		}
+	]
+}

@@ -16,6 +16,8 @@ Su molte fotocamere si può arrivare a circa 30 secondi. Per i tempi più lunghi
 
 **Stelle.** La Terra ruota di circa un quarto di grado al minuto, quindi le stelle diventano a poco a poco brevi linee. In 15 minuti o più diventano archi. Molti fotografi sommano una serie di foto più brevi invece di farne una sola molto lunga.
 
+[[star-trails]]
+
 ## Conservare le stelle come punti
 
 La **regola del 500** divide 500 per la lunghezza focale (equivalente nel formato 35 mm). Con un obiettivo da 24 mm dà circa 21 secondi. La **regola NPF** tiene conto anche del diaframma e della dimensione dei pixel. Per una certa fotocamera a pieno formato da 24 megapixel, con lo stesso obiettivo a f/2,8, dà circa 12 secondi.
@@ -30,7 +32,9 @@ L’articolo da cui viene questo esempio dice che in una stampa molto grande del
 
 ## Disegnare con una lampada
 
-In un posto buio l’otturatore aperto raccoglie tutto quello che fa una piccola lampada (light painting). Se è puntata verso la fotocamera, una lampada in movimento lascia una linea. Se è puntata verso una cosa, illumina solo le parti su cui passa. Nel 1949 Gjon Mili fotografò così Pablo Picasso, che disegnava nell’aria con una piccola lampadina elettrica in una stanza buia.
+In un posto buio l’otturatore aperto raccoglie tutto quello che fa una piccola lampada (light painting). Se è puntata verso la fotocamera, una lampada in movimento lascia una linea. Se è puntata verso una cosa, illumina solo le parti su cui passa. Nel 1949 [Gjon Mili](https://artsandculture.google.com/story/when-picasso-put-down-his-brushes-and-painted-with-light-instead/PgXRm8J028B8KQ?hl=en) fotografò così Pablo Picasso, che disegnava nell’aria con una piccola lampadina elettrica in una stanza buia.
+
+[[light-drawing]]
 
 Per una prima prova Nikon suggerisce 30 secondi, f/8 e ISO 400, Canon da 10 a 30 secondi a circa f/11 e ISO da 100 a 200. Prima metti a fuoco sul soggetto illuminato, poi disattiva l’autofocus, così l’obiettivo resta dov’è. Una lampada molto forte puntata verso l’obiettivo può causare riflessi (flare).
 

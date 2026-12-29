@@ -1,0 +1,21 @@
+{
+	"_source": "365c1a0acffb",
+	"items": [
+		{
+			"q": "¿Por qué salen oscuras las esquinas de mis fotos?",
+			"a": "A los bordes del encuadre llega menos luz que al centro, y eso se llama viñeteo. Una parte suele desaparecer al cerrar la abertura 2 o 3 pasos, y cada paso reduce la luz a la mitad. También pueden tapar las esquinas un filtro grueso o un parasol que no es el adecuado. Muchas cámaras y programas de edición pueden aclararlas, y entonces puede verse más ruido."
+		},
+		{
+			"q": "¿Qué son las líneas de color que aparecen alrededor de las ramas en mis fotos?",
+			"a": "Son bordes de color, y se conocen como aberración cromática. El cristal desvía cada color de forma un poco distinta, así que puede aparecer una línea fina de color donde lo oscuro toca lo claro, por ejemplo donde una rama toca el cielo. Una abertura más pequeña debilita algunos, y los que crecen hacia las esquinas se quedan. Muchas cámaras y programas de edición pueden quitarlos."
+		},
+		{
+			"q": "¿Cómo evito los destellos del objetivo?",
+			"a": "Gira la cámara para apartarla de la luz, o da sombra al objetivo con un parasol o con la mano si la luz está fuera del encuadre. Un filtro añade superficies que también pueden reflejar luz, así que puedes probar la foto sin él. Cuando la lámpara o el sol están dentro de la imagen, las manchas se desplazan al mover la cámara."
+		},
+		{
+			"q": "¿Se pueden enderezar las líneas curvadas del borde de una foto?",
+			"a": "Sí, muchas cámaras y programas de edición pueden enderezarlas. La corrección recorta un poco los bordes y reduce ligeramente el detalle visible, según Canon. En un modelo de Canon hay que activarla antes de hacer la foto, y con un archivo RAW se puede hacer después en un programa de edición. Las paredes que se inclinan y siguen rectas son [verticales convergentes](handbook:converging-verticals)."
+		}
+	]
+}

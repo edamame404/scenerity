@@ -1,0 +1,25 @@
+{
+	"_source": "c0b62b80ce5f",
+	"items": [
+		{
+			"q": "Pourquoi les yeux sont-ils nets et les oreilles floues sur mon portrait ?",
+			"a": "La partie qui paraît nette peut être plus mince qu’une tête. Avec un objectif de 50 mm sur un appareil plein format, à 2 mètres, environ 0,2 mètre paraît net à f/2 et environ 0,8 mètre à f/8. Se rapprocher ou prendre une focale plus longue l’amincit encore. Un trou plus petit dans l’objectif (ouverture) rend la partie nette plus profonde et laisse entrer moins de lumière : la photo demande alors un temps plus long ou une sensibilité ISO plus élevée."
+		},
+		{
+			"q": "Comment obtenir un arrière-plan flou avec un appareil photo ?",
+			"a": "Prenez une ouverture plus grande, rapprochez-vous du sujet ou choisissez une focale plus longue : chacun de ces choix amincit la partie qui paraît nette. Faites ensuite la mise au point sur le sujet, car la partie nette se déplace avec elle. Si vous reculez avec la focale plus longue jusqu’à ce que le sujet retrouve la même taille, la partie nette est presque la même, et le fond éloigné paraît tout de même plus flou. Une partie nette mince laisse peu de marge pour une erreur de mise au point ou un petit mouvement."
+		},
+		{
+			"q": "Où faire la mise au point pour qu’un paysage soit net du premier plan à l’horizon ?",
+			"a": "Faites la mise au point à la distance hyperfocale : tout paraît alors net de la moitié de cette distance jusqu’à l’horizon. Pour un objectif de 50 mm à f/8 sur un appareil plein format, elle est d’environ 10 mètres, et la partie nette commence donc vers 5 mètres. Certains objectifs et certains écrans ont une échelle pour cela. Une très petite ouverture donne plus de profondeur et adoucit aussi les détails fins sur toute la photo."
+		},
+		{
+			"q": "Pourquoi une photo semble-t-elle nette sur mon téléphone et floue quand je l’agrandis ?",
+			"a": "Un petit écran cache le flou qu’un recadrage ou un grand tirage fait voir. La limite habituelle de ce qui compte comme net a été établie pour une image entière, vue à une distance normale. Quand vous en agrandissez une partie, cette limite ne vaut plus."
+		},
+		{
+			"q": "C’est quoi, le bokeh ?",
+			"a": "Le bokeh est le nom donné à l’aspect des parties floues d’une photo. Une petite lumière hors de la zone nette prend la forme du trou de l’objectif : elle peut donc être un disque rond ou laisser voir les angles des lamelles qui forment ce trou."
+		}
+	]
+}

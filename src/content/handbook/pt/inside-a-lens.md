@@ -28,6 +28,8 @@ O vidro devolve um pouco da luz que cai sobre ele. A Zeiss fala em 4% a 10% para
 
 Uma camada muito fina sobre o vidro (tratamento antirreflexo) enfraquece os reflexos. Várias camadas fazem mais: com três, a Zeiss calcula menos de 0,4% por superfície. O que ainda é refletido muitas vezes parece roxo ou verde.
 
+[[glasses]]
+
 Alexander Smakula, que cresceu na Ucrânia, desenvolveu uma camada desse tipo na Zeiss. Ela foi patenteada em 1935. Em 1950, todas as lentes Zeiss já tinham uma, e desde 1972 todas as lentes de câmera da empresa têm várias camadas.
 
 A Zeiss também construiu uma lente de 21 mm sem tratamento nenhum, para comparar. Ela tem 26 superfícies em contato com o ar. Precisou de cerca de quatro vezes mais luz do que a tratada (dois pontos), e uma foto de uma vela ficou coberta de manchas claras. É o teste de um fabricante com o próprio produto.

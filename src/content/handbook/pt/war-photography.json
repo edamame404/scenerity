@@ -1,7 +1,14 @@
 {
-	"_source": "e6e226ce9372",
+	"_source": "77196df16c76",
 	"title": "Fotografia de guerra",
 	"summary": "Como os fotógrafos começaram a registrar a guerra, o que uma imagem pode e não pode mostrar, quais fotos famosas são contestadas e por que escritoras como Marie Colvin e Martha Gellhorn fazem parte dessa história.",
 	"figures.window.alt": "Uma janela branca em uma parede de pedra cinza. Há um floco de neve de papel no vidro da direita e, abaixo dele, um pequeno coração escuro pendurado.",
-	"figures.window.caption": "Esta não é uma foto de guerra. Ela mostra uma janela em Viena, da série Infância ocupada deste site, sobre uma infância que a guerra colocou fora do alcance. A imagem sozinha não diz isso. As palavras da série dizem."
+	"figures.window.caption": "Esta não é uma foto de guerra. Ela mostra uma janela em Viena, da série Infância ocupada deste site, sobre uma infância que a guerra colocou fora do alcance. A imagem sozinha não diz isso. As palavras da série dizem.",
+	"figures.van.alt": "Uma foto antiga, em tons de marrom, de uma carroça fechada que parece uma grande caixa, sobre grandes rodas de madeira e sem cavalos. Na lateral estão pintadas as palavras Photographic van. Um homem de barba, com boné e colete, está sentado na frente. Em volta, o terreno é plano e sem vegetação.",
+	"figures.van.caption": "Esta é a carroça, fotografada na Crimeia em 1855. Na lateral está pintado “Photographic van” (carroça fotográfica), e o assistente de Fenton, Marcus Sparling, está sentado na frente. Além do laboratório, ela tinha um lugar para cozinhar e um lugar para dormir.",
+	"figures.road.items.0.label": "Balas de canhão na estrada",
+	"figures.road.items.0.alt": "Uma estrada de terra passa entre encostas nuas e pedregosas, sob um céu vazio. Há balas de canhão escuras espalhadas pela estrada, e muitas outras estão na vala à esquerda dela.",
+	"figures.road.items.1.label": "Estrada sem balas de canhão",
+	"figures.road.items.1.alt": "A mesma estrada entre as mesmas encostas, vista do mesmo lugar. Aqui não há balas de canhão na estrada. Muitas estão na vala, e algumas, na encosta à esquerda.",
+	"figures.road.caption": "Fenton fez as duas fotos na Crimeia em um mesmo dia de 1855, do mesmo lugar. Nas duas, há muitas balas de canhão na vala. Só uma delas mostra balas de canhão também na estrada."
 }

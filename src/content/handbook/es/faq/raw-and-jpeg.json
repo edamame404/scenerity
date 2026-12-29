@@ -1,0 +1,25 @@
+{
+	"_source": "d7b03d747408",
+	"items": [
+		{
+			"q": "¿Necesito RAW si no edito mis fotos?",
+			"a": "Sin edición, cuesta ver que un archivo RAW tiene más escalones entre lo oscuro y lo claro. Un programa tiene que revelarlo antes de que puedas usarlo como imagen, así que los colores pueden ser distintos de los del JPEG de la cámara. Además, el archivo ocupa más espacio. Un JPEG está terminado y se abre casi en cualquier sitio. Muchas cámaras pueden guardar los dos con un solo disparo, y eso deja abierta la elección y llena antes la tarjeta."
+		},
+		{
+			"q": "¿Se puede salvar en RAW una foto desenfocada o movida?",
+			"a": "No, el enfoque y el desenfoque de movimiento quedan fijados en un archivo RAW igual que en un JPEG. El RAW deja por decidir otras cosas, como el balance de blancos, el estilo de imagen y la nitidez. También da más margen para aclarar las partes oscuras. Donde el sensor se llenó por completo de luz, el detalle falta también en RAW."
+		},
+		{
+			"q": "¿Por qué mi foto RAW se ve distinta en el ordenador?",
+			"a": "Cada programa revela un archivo RAW a su manera, así que la imagen puede verse distinta de la pantalla de la cámara y también de un programa a otro. En el ejemplo de esta página, la pared es de un marrón rojizo en el JPEG de la cámara y de un marrón amarillento en el archivo RAW, que un programa reveló sin ningún cambio hecho a mano. Los colores y el contraste que eligió la cámara forman parte del JPEG. En el archivo RAW todavía puedes elegirlos tú."
+		},
+		{
+			"q": "¿Pierde calidad un JPEG cada vez que lo guardo?",
+			"a": "Sí, pierde un poco más cada vez que se cambia y se vuelve a guardar. En un estudio con más de 150 personas, en la mayoría de las 50 imágenes la gente notó solo entre 4 y 7 bajadas de calidad a lo largo de 100 ajustes de calidad. Las pérdidas se vieron más en un cielo liso que en una textura con mucho detalle. Esas imágenes no se editaron después de guardarlas."
+		},
+		{
+			"q": "¿Por qué no se abren las fotos de mi iPhone en otro dispositivo?",
+			"a": "Probablemente son archivos HEIF, y esos los abren menos programas y dispositivos que los JPEG. HEIF es una forma más nueva y más compacta de guardar una imagen terminada, y los iPhone pueden usarla a partir del iPhone 7. Para guardar en JPEG, abre Ajustes, después Cámara y luego Formatos, y elige El Más Compatible. Entonces los archivos ocupan más espacio."
+		}
+	]
+}

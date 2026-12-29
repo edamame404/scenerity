@@ -1,5 +1,5 @@
 {
-	"_source": "9f7cc19558cb",
+	"_source": "7655dab13285",
 	"title": "Pusta przestrzeń i prostota",
 	"summary": "Przy jednolitych obszarach wokół głównego motywu niewiele zostaje do oglądania. Motyw staje się wtedy też mały i pokazuje mniej szczegółów.",
 	"figures.plane.steps.0.label": "Jak na stronie",
@@ -14,5 +14,7 @@
 	"figures.plane.edit": "dwa przycięte kadry wokół samolotu, który pozostaje w tym samym miejscu kadru.",
 	"figures.plane.caption": "Jeden samolot i trzy różne ilości nieba wokół niego.",
 	"figures.cat.caption": "Dwa jednolite obszary, blade niebo i ciemna ściana, spotykają się na przerywanej linii. Granicę między nimi przerywa tylko to: dwoje uszu, górna część głowy i jedna cienka linia.",
-	"figures.pond.caption": "Tutaj prawie cały kadr wypełniają liście, trawa, odbicia i ptaki. Kaczki trzeba wśród nich odszukać."
+	"figures.pond.caption": "Tutaj prawie cały kadr wypełniają liście, trawa, odbicia i ptaki. Kaczki trzeba wśród nich odszukać.",
+	"figures.patterns.alt": "Dwanaście kwadratowych wzorów w odcieniach szarości, w trzech rzędach po cztery. Wzory w kolejnych kolumnach są zbudowane z kół, sześciokątów, kwadratów i trójkątów. Górny rząd wygląda jak drobne kropki, w środkowym małe figury mieszają się ze średnimi, a w dolnym wśród wielu małych jest kilka dużych.",
+	"figures.patterns.caption": "Dwanaście ze 144 wzorów z badania, każdy zbudowany z figur jednego rodzaju. W górnym rzędzie wszystkie figury są maleńkie, w dolnym kilka jest dużych. Ogólnie wzory z większymi figurami wydawały się prostsze osobom, które je oceniały."
 }

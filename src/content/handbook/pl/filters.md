@@ -13,6 +13,10 @@ Przed obiektywem można umieścić kawałek szkła, który zmienia światło, za
 
 **Filtr polaryzacyjny.** Obracasz go w oprawie i patrzysz. Odbicia na wodzie, szkle i innych powierzchniach, które nie są metalowe, słabną lub się nasilają.
 
+[[mudflats]]
+
+Na wodzie odbicie może zasłaniać to, co jest pod powierzchnią.
+
 [[fish]]
 
 Efekt jest najsilniejszy, gdy patrzysz na powierzchnię pod skosem, około 30 do 40 stopni od niej.
@@ -61,7 +65,7 @@ Niebo można później przyciemnić za pomocą maski ([zmiana tylko jednej czę�
 
 ## Co o tym wiadomo
 
-O żadnym ze zdjęć na tej stronie nie wiadomo, żeby zrobiono je z filtrem.
+Dwa zdjęcia błotnistego brzegu zrobiono z filtrem polaryzacyjnym. O żadnym z pozostałych zdjęć na tej stronie nie wiadomo, żeby zrobiono je z filtrem.
 
 W krótkich poszukiwaniach nie znaleziono badania o tym, jak ludzie odbierają zdjęcia zrobione z tymi filtrami i bez nich. Filtr mgiełkowy opisano tu na podstawie tabeli jego producenta.
 

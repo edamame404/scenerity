@@ -1,0 +1,25 @@
+{
+	"_source": "64c2a4ea6004",
+	"items": [
+		{
+			"q": "Posso usar papel branco no lugar do cartão cinza?",
+			"a": "Pode, e a câmera o aceita, mas o papel pode ter uma cor própria. Alguns papéis são levemente creme, e outros, levemente azuis. A câmera retira essa cor junto com a cor da luz, e a foto inteira vai para o lado oposto."
+		},
+		{
+			"q": "De quanto em quanto tempo preciso medir o cartão cinza?",
+			"a": "Você precisa de uma nova leitura cada vez que a luz muda, por exemplo quando sai da sombra para o sol. Uma leitura serve para uma luz, então as fotos feitas sob essa mesma luz podem aproveitá-la. Se uma lâmpada e uma janela iluminam a cena juntas, a segunda luz conserva o seu tom."
+		},
+		{
+			"q": "Dá para usar o cartão cinza depois, no computador?",
+			"a": "Sim, se você salva arquivos RAW: fotografe o cartão uma vez sob a mesma luz e clique nele no programa de edição. Um JPEG dá menos margem para isso. Depois do balanço de brancos, a câmera muda as cores outra vez, e essas mudanças são difíceis de desfazer."
+		},
+		{
+			"q": "Qual é a diferença entre um cartão cinza e uma cartela de cores?",
+			"a": "Um cartão cinza não tem cor própria e mostra à câmera só a cor da luz. Uma cartela de cores tem muitos quadradinhos de cores conhecidas. Um programa os usa para fazer uma correção para a sua câmera (um perfil de câmera), que pode ser aplicada a arquivos RAW em programas de edição que aceitam esses perfis."
+		},
+		{
+			"q": "As cores ficam mais exatas com um cartão cinza?",
+			"a": "Às vezes, e há poucas provas. Em [um estudo de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029), uma câmera Nikon fotografou silicone colorido. Em uma pequena caixa feita para fotografar, as cores ficaram mais longe das medidas quando a câmera foi ajustada com um cartão cinza do que sem ele, enquanto em salas de uma clínica as menores diferenças apareceram quando a foto foi corrigida depois com o cartão. Em um estudo de 2025, 20 pessoas consideraram as fotos com a cor ajustada a olho mais naturais do que as corrigidas com uma cartela de cores em 72% dos casos."
+		}
+	]
+}

@@ -50,7 +50,7 @@
 
 ## 目前知道些什么
 
-这里的描述来自厂家的说明书，说明书讲的是每种模式是为哪种情况设计的。没有找到独立研究来比较主体移动时两种模式各有多少次失误。[一位摄影师用 Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) 拍摄静止的测试图，每种模式大约十张，单次对焦和持续跟随的清晰程度几乎看不出差别。结果取决于相机、镜头、光线和主体的速度。
+这里的描述来自厂家的说明书，说明书讲的是每种模式是为哪种情况设计的。没有找到独立研究来比较主体移动时两种模式各有多少次失误。[一位摄影师用 Nikon Z8](https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy) 拍摄静止的测试图，每种模式大约十张，单次对焦和持续跟随的清晰程度差别很小。结果取决于相机、镜头、光线和主体的速度。
 
 ## 可以试试
 

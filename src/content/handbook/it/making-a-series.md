@@ -16,6 +16,8 @@ Anche un solo piccolo luogo può tenere insieme alcune foto. Nelle foto qui sott
 
 Guarda tutto in piccolo e tutto insieme. Chi fotografa su pellicola stampa un intero rullino su un solo foglio, con ogni immagine piccola quanto il suo negativo (provino a contatto). Le miniature su uno schermo o piccole stampe economiche fanno lo stesso lavoro.
 
+[[sheet]]
+
 Prima togli quello che non c’entra con la frase. Poi guarda le foto che dicono quasi la stessa cosa.
 
 [[near]]

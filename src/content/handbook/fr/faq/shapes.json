@@ -1,0 +1,25 @@
+{
+	"_source": "4907667a2e21",
+	"items": [
+		{
+			"q": "Pourquoi une assiette ronde paraît-elle ovale sur ma photo ?",
+			"a": "Un cercle ne garde sa forme que si l’appareil est placé bien en face ou juste au-dessus. Sous tout autre angle, il devient un ovale, et plus l’appareil est bas, plus l’ovale est aplati. L’article montre deux fois la même assiette : vue d’en haut, elle est à peu près aussi haute que large, et vue de biais, sa hauteur n’est plus que d’environ trois cinquièmes de sa largeur."
+		},
+		{
+			"q": "Pourquoi un ballon paraît-il étiré au bord de l’image ?",
+			"a": "Un objectif grand angle, qui prend une grande partie de la scène, peut étirer un ballon en ovale près du bord de l’image. Près du milieu, le ballon garde son contour rond, de quelque côté qu’on le photographie. Si vous déplacez le ballon vers le milieu et le photographiez de nouveau, vous pouvez comparer les deux contours."
+		},
+		{
+			"q": "Pourquoi une boîte a-t-elle l’air plate sur ma photo ?",
+			"a": "Vue bien en face, une boîte peut ne montrer qu’une seule face, et sa profondeur reste cachée. Un pas de côté ou un appareil placé plus haut en montre deux ou trois. On y perd la forme exacte : la face avant n’est alors plus un rectangle à quatre angles droits."
+		},
+		{
+			"q": "Comment garder une fenêtre ou un tableau bien rectangulaire sur une photo ?",
+			"a": "Placez-vous bien en face, avec l’appareil à la hauteur de son milieu. Les quatre angles restent alors à 90 degrés. Si vous ne pouvez pas vous mettre à cet endroit, la retouche peut redresser le rectangle déformé, ce qui étire une partie de la photo et coupe les bords. Pour les grands bâtiments, il y a un article à part sur les [verticales convergentes](handbook:converging-verticals)."
+		},
+		{
+			"q": "Les formes rondes plaisent-elles plus que les formes anguleuses ?",
+			"a": "En moyenne oui, de façon modérée, selon [une synthèse de 61 études](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/). C’était net pour les objets et pour les dessins sans signification. Pour les pièces et les bâtiments, il n’y avait pas de différence, ni chez les spécialistes d’architecture, de design et d’art. On n’a trouvé aucune étude sur ce qu’un sujet rond apporte à une photo entière."
+		}
+	]
+}

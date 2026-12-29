@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "How long is a good alt text?",
+      "a": "W3C, the group behind many web standards, speaks of [a short phrase or sentence](https://www.w3.org/WAI/tutorials/images/informative/). It says what the picture means on this page, so the same photo can need other words elsewhere. In a study with 28 blind and low-vision people some wished for more detail and others for less. Text that stands beside the photo does not have to be repeated."
+    },
+    {
+      "q": "Which colours do colour-blind people mix up?",
+      "a": "Most often red and green, says [MedlinePlus](https://medlineplus.gov/genetics/condition/color-vision-deficiency/), a health site of the US National Library of Medicine. In a rarer form blue and green are hard to tell apart, and dark blue looks close to black. Seeing no colour at all is rare. Two colours of equal lightness are the hardest case in a photo, because then no other difference is left."
+    },
+    {
+      "q": "How do I make my iPhone screen black and white?",
+      "a": "Open Settings, then Accessibility, then Display & Text Size, and switch on Colour Filters with the grey option. The photos themselves stay as they are, and only the screen changes. This is a quick way to see whether the subject of a photo gets lost without colour. Apple describes the steps on [its page](https://support.apple.com/guide/iphone/customize-the-display-iph3e2e1fb0/ios)."
+    },
+    {
+      "q": "Do colour photos help people with colour blindness?",
+      "a": "Colour helped them in a [test from 2014](https://ideas.repec.org/a/plo/pone00/0098757.html). People looked at 36 scenes for one second each and later had to recognise them, and coloured scenes were recognised more accurately than black and white ones. People with a colour deficiency gained about as much from colour as the others. Only the abstract was read, and it does not say how many took part."
+    },
+    {
+      "q": "Does every picture on a page need a description?",
+      "a": "No, a picture that is pure decoration can do without one. W3C suggests giving it an empty description, so that the program which reads the page aloud skips it. A photo that tells something needs its sentence. The same photo can be decoration on one page and information on another, so ask what it does in this place."
+    }
+  ]
+}

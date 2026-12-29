@@ -1,0 +1,21 @@
+{
+	"_source": "21fb7a696a02",
+	"items": [
+		{
+			"q": "Qual é a velocidade mais lenta para fotografar com a câmera na mão?",
+			"a": "Um hábito comum é dividir 1 pela distância focal: cerca de 1/50 de segundo para uma lente de 50 mm e 1/300 para uma de 300 mm. Em uma câmera com sensor menor, é comum usar a distância focal equivalente em full frame. A firmeza das mãos varia de pessoa para pessoa e, até na mesma pessoa, de uma vez para outra, então o seu limite pode ser outro. A estabilização permite usar tempos mais longos."
+		},
+		{
+			"q": "Devo desligar a estabilização de imagem no tripé?",
+			"a": "Os fabricantes dão respostas diferentes, então o lugar para consultar é o manual da sua própria câmera. A Fujifilm, a OM System e a Sony sugerem desligá-la nesse caso. Para a Z6III, a Nikon sugere deixá-la ligada e acrescenta que desligá-la pode ser adequado com alguns tripés."
+		},
+		{
+			"q": "A estabilização de imagem ajuda com pessoas em movimento?",
+			"a": "Não, a estabilização corrige só o movimento da câmera, então uma pessoa andando sai tão borrada quanto antes. Uma [velocidade do obturador](handbook:shutter-speed) mais alta diminui o rastro de qualquer movimento na foto. Ela exige uma abertura maior, um ISO mais alto ou mais luz."
+		},
+		{
+			"q": "Como manter a câmera firme sem tripé?",
+			"a": "Encoste os cotovelos no corpo ou apoie-se em uma parede ou em uma mesa. Se a própria câmera está sobre a mesa, o temporizador de dois segundos dá tempo para que a vibração causada pelo dedo desapareça. Um tempo de exposição mais curto também ajuda, porque entra menos movimento na foto."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "db429048d421",
+	"items": [
+		{
+			"q": "Quante foto servono per una serie?",
+			"a": "Le fonti lette per questo articolo non danno nessun numero fisso. Con meno foto ognuna ha più peso, e con più foto c’è spazio per qualche deviazione. L’articolo mostra tre foto degli stessi gradini in riva al mare e otto foto di gabbiani prese da un album di 41. Per sentire la differenza, riduci 30 foto a quindici e poi a otto."
+		},
+		{
+			"q": "Come scelgo tra due foto quasi uguali?",
+			"a": "Chiediti che cosa aggiunge ognuna. Possono restare tutte e due, se ciascuna mostra qualcosa che all’altra manca. Qui i gusti sono diversi: in [uno studio](https://pixl.cs.princeton.edu/pubs/Chang_2016_ATF/chang2016-triage-preprint.pdf) dieci proprietari di album hanno scelto la loro preferita in 551 gruppi di foto simili. In 358 gruppi persone estranee avevano votato per la stessa, quindi in circa un terzo no."
+		},
+		{
+			"q": "Le foto di una serie vanno modificate tutte allo stesso modo?",
+			"a": "Le foto di una serie non hanno bisogno della stessa modifica, anche se un aspetto comune è una delle cose che possono tenerle unite. Foto fatte con una sola fotocamera, un obiettivo e una pellicola sono già vicine tra loro. Quando le origini sono diverse, [una sola modifica per tutte](handbook:editing-order) può avvicinarle. Se la ripetizione è troppa, le immagini si distinguono a fatica."
+		},
+		{
+			"q": "Posso fare una serie con foto che ho già?",
+			"a": "Sì, le fasi si possono fare anche al contrario. Le otto foto di gabbiani di questo articolo sono state scelte da un album già finito. Scrivi una frase su che cosa tiene unite le foto, per esempio «gabbiani e vecchie pietre in una città», e togli quello che non c’entra. Quello che manca può diventare un motivo per uscire di nuovo."
+		},
+		{
+			"q": "L’ordine delle foto in una serie conta?",
+			"a": "L’ordine sembra contare un po’, stando a una prova. Nel [2015](https://www.cs.ubc.ca/~lsigal/Publications/wacv2015sadeghi.pdf) le persone sceglievano uno fra quattro album di foto di vacanza. L’album scelto e ordinato da una persona ha vinto nel 32,8 per cento dei casi, e le stesse foto mescolate nel 28 per cento, dove il caso darebbe il 25. Chi guarda può anche ignorare l’ordine, perché una mostra si percorre in entrambi i sensi e un libro si sfoglia anche all’indietro."
+		}
+	]
+}

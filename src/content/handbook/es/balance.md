@@ -36,6 +36,8 @@ Con imágenes de cosas cotidianas, el efecto fue pequeño o no apareció. [En Be
 
 [Un equipo de Londres](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801/) calculó el punto de equilibrio de 455 fotografías artísticas a partir de sus partes claras y oscuras. Quedaba algo más cerca de las líneas que pasan por el centro (vertical, horizontal o diagonales) que en fotos hechas al azar. Los recortes elegidos por 51 personas mostraron lo mismo. En cambio, cuando 38 personas compararon recortes casi idénticos, eligieron el que tenía el punto de equilibrio en una de esas líneas el 43 % de las veces, menos de lo que cabe esperar por azar. En una prueba en la que 36 personas colocaron un encuadre alrededor de dos discos, hacer uno más pequeño o más pálido apenas cambió el lugar del encuadre.
 
+[[balance-point]]
+
 [Un trabajo posterior encontró](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full) que, en los recortes que la gente elegía, el centro de las partes llamativas quedaba más cerca del medio que en los que evitaba ([Recorte](handbook:cropping)).
 
 [Un estudio encontró](https://doi.org/10.1111/j.2044-8295.1985.tb01955.x), según lo describen artículos posteriores, que las cosas pesan más arriba y a la derecha, y que el rojo influye en el equilibrio más que el azul. Su propio resumen dice que la altura no supuso ninguna diferencia y que la posición contó más que el color. [Otro encontró también más peso](https://doi.org/10.1007/bf02765191) arriba, pero ninguna diferencia entre izquierda y derecha. Estos dos estudios y el de 2005 no se han leído completos, solo sus resúmenes o lo que dicen de ellos artículos posteriores.

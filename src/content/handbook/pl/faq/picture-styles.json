@@ -1,0 +1,25 @@
+{
+	"_source": "b7aa0b2ac952",
+	"items": [
+		{
+			"q": "Czy styl obrazów można zmienić po zrobieniu zdjęcia?",
+			"a": "Z [plikiem RAW](handbook:raw-and-jpeg) tak, bo styl wybiera się przy jego wywoływaniu. W pliku JPEG przepis jest już częścią obrazu, a z pliku JPEG zrobionego w stylu czarno-białym nie da się odzyskać koloru. W niektórych modelach iPhone’a styl można zmienić później w aplikacji Zdjęcia, jeśli zdjęcie zapisano w formacie High Efficiency."
+		},
+		{
+			"q": "Jaki styl obrazów zostawia miejsce na późniejszą obróbkę?",
+			"a": "Canon, Nikon i Sony proponują swoje style neutralne do zdjęć, które będą obrabiane. Mają one bledsze kolory i łagodniejszy kontrast, więc zdjęcie wygląda zwyczajnie, dopóki nad nim nie popracujesz. Mocny kolor i kontrast mogą zlać ze sobą bliskie odcienie, na przykład w czerwonym kwiecie albo na jasnym niebie."
+		},
+		{
+			"q": "Czy styl standardowy oznacza zdjęcie bez obróbki?",
+			"a": "Nie, styl standardowy to też przepis na kolor, kontrast i ostrość. Canon opisuje swój jako żywy, ostry i wyraźny. Aparat stosuje go, gdy zapisuje JPEG. Plik RAW zawiera to, co zapisała matryca, i musi go wywołać program."
+		},
+		{
+			"q": "Czy Classic Chrome to prawdziwa klisza?",
+			"a": "Nie, kliszy o tej nazwie nie było. Fujifilm pisze, że tego stylu nie stworzono po to, żeby odtwarzał istniejącą kliszę, i że ma on oddawać nastrój zdjęć dokumentalnych i czasopism. Z Velvią jest inaczej: to nazwa stylu, a zarazem prawdziwej kliszy slajdowej, którą sprzedawało Fujifilm."
+		},
+		{
+			"q": "Czy zdjęcia z filtrami mają więcej wyświetleń?",
+			"a": "W badaniu 7,6 miliona zdjęć na Flickrze tak było: prawdopodobieństwo wyświetlenia zdjęć z filtrem było o 21% większe, a prawdopodobieństwo komentarza o 45% większe. W drugim badaniu zdjęcia przyrody i zdjęcia przy słabym świetle wywoływały więcej reakcji bez filtra. Jego autorzy piszą, że ich dane nie mogą pokazać, czy przyczyną były filtry."
+		}
+	]
+}

@@ -74,7 +74,7 @@ for (const lang of langs.length ? langs : asked.length ? [] : OWN) {
 	if (own && own.handbook !== menu) bad.push(`"handbook" is "${own.handbook}", the menu in src/locales/${lang}/ui.json says "${menu}"`);
 	const walk = (v, at) => { if (typeof v === 'string') wording(lang, at, v, undefined, bad, notes); else for (const [k, x] of Object.entries(v ?? {})) walk(x, at ? `${at}.${k}` : k); };
 	walk(own, '');
-	for (const f of existsSync(join(DIR, lang)) ? readdirSync(join(DIR, lang)) : []) { const slug = f.replace(/\.(md|json)$/, ''); if (!have.includes(slug) && !['ui', 'glossary', 'shots'].includes(slug)) notes.push(`${f} belongs to no article`); }
+	for (const f of existsSync(join(DIR, lang)) ? readdirSync(join(DIR, lang)) : []) { const slug = f.replace(/\.(md|json)$/, ''); if (!have.includes(slug) && !['ui', 'glossary', 'shots', 'faq'].includes(slug)) notes.push(`${f} belongs to no article`); }
 	const alts = json(`${lang}/shots.json`, bad) ?? {};
 	for (const name of Object.keys(shotList)) if (alts[name]) wording(lang, `shots.json, ${name}`, alts[name], shotList[name].alt?.en, bad, notes); else bad.push(`shots.json has no description of "${name}"`);
 	say(`${lang}/ui.json`, bad, notes);

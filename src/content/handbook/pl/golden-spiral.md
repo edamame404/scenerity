@@ -38,6 +38,8 @@ W [jednym badaniu internetowym zapytano 106 osób](https://pmc.ncbi.nlm.nih.gov/
 
 Często mówi się, że złotą spiralę można znaleźć w muszlach łodzików i w galaktykach. Muszle rzeczywiście rosną po spirali z tej samej rodziny, ale większość w wyraźnie innym tempie. Ramiona galaktyk też nie układają się dokładnie według niej.
 
+[[nautilus]]
+
 ## Co wypróbować
 
 - Weź zdjęcie, które już masz, otwórz narzędzie kadrowania i poszukaj nakładki ze spiralą. Zanim przesuniesz kadr, odbij ją kolejno we wszystkie cztery położenia.

@@ -38,6 +38,8 @@ Se ha encontrado una sola prueba con fotos: [una encuesta en línea de 2021](htt
 
 A menudo se dice que la espiral está en las conchas de los nautilos y en las galaxias. Es cierto que las conchas crecen en una espiral de la misma familia, pero la mayoría lo hace a un ritmo claramente distinto. Los brazos de las galaxias tampoco la siguen con exactitud.
 
+[[nautilus]]
+
 ## Para probar
 
 - Abre una foto que ya tengas en la herramienta de recorte y busca la guía de la espiral. Pásala por sus cuatro posiciones antes de mover el encuadre.

@@ -1,0 +1,25 @@
+{
+	"_source": "4f6ffbdd474a",
+	"items": [
+		{
+			"q": "¿Puedo limpiar un objetivo con alcohol?",
+			"a": "Solo en casos extremos, según Olympus, y entonces con alcohol desnaturalizado en un paño de algodón. Arde con facilidad, así que mantenlo lejos de las llamas. Para las huellas, Nikon aconseja un poco de limpiador de objetivos en un paño suave, después de quitar el polvo con aire. No pongas alcohol en el cuerpo de la cámara: Fujifilm advierte de que puede decolorar o deformar el revestimiento de piel."
+		},
+		{
+			"q": "¿Se pueden quitar los hongos de un objetivo?",
+			"a": "A veces, donde se puede llegar al cristal. Según [Wikipedia](https://en.wikipedia.org/wiki/Lens_fungus), en algunos casos el moho se puede limpiar de esas superficies, pero puede que sus ácidos ya hayan dañado para siempre el cristal o su tratamiento. La humedad lo ayuda a crecer, así que Nikon aconseja no guardar una cámara donde no corre el aire ni con una humedad relativa superior al 60 %."
+		},
+		{
+			"q": "¿Qué hago si se me moja la cámara?",
+			"a": "Sécala enseguida con un paño suave y seco, como aconseja Fujifilm. Si el agua era salada, Nikon aconseja pasar por la cámara un paño ligeramente humedecido con agua dulce y después secarla bien. [Nikon también advierte](https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html) de que el agua en el interior oxida el mecanismo, y eso puede ser caro o imposible de reparar. Para una cámara empapada, los manuales que leímos no dan pasos para hacer en casa, así que pregunta en un taller."
+		},
+		{
+			"q": "¿Por qué se gasta antes la batería de la cámara con el frío?",
+			"a": "Una batería da menos carga a temperaturas bajas, y el indicador de la cámara lo muestra. [Nikon aconseja](https://onlinemanual.nikonimglib.com/z6III/en/caring_for_the_camera_and_battery_cautions_395.html) salir con la batería llena y llevar otra de repuesto en un sitio cálido, para poder cambiarlas. Una batería fría puede recuperar parte de su carga cuando vuelve a calentarse."
+		},
+		{
+			"q": "¿Por qué sale una mancha en el mismo sitio en todas mis fotos?",
+			"a": "Puede ser polvo en el sensor. Para comprobarlo, haz varias fotos de una pared clara con luz uniforme, amplíalas y mira si la mancha sigue donde estaba. La Fujifilm X-T3 puede sacudir el polvo con una opción del menú. Si la mancha sigue ahí, Nikon recomienda dejar la limpieza a su servicio técnico, y las dos marcas advierten contra tocar el sensor con un pincel."
+		}
+	]
+}

@@ -32,6 +32,8 @@ Count backwards from the film you want. Film often shows 24 pictures a second, s
 
 **The gap between photos.** A short gap makes smoother movement and more files. In a Nikon guide, a photographer took clouds over hills at one photo a second, with the camera set for 900 gaps, which is 15 minutes.
 
+[[cloud]]
+
 **A finished film or single photos.** Some cameras join the photos themselves and keep only the film. With interval shooting you keep every photo, can edit each one and join them later on a computer.
 
 **Changing light.** With fixed settings, a cloud over the sun makes part of the film darker. In automatic exposure the brightness can jump from photo to photo. Some cameras can even this out (exposure smoothing at Nikon).

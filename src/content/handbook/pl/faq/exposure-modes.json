@@ -1,0 +1,21 @@
+{
+	"_source": "13c6b68c7bbb",
+	"items": [
+		{
+			"q": "Co oznaczają Av i Tv w aparacie?",
+			"a": "[Av to skrót od aperture value (wartość przysłony), a Tv od time value (wartość czasu)](https://en.wikipedia.org/wiki/Mode_dial). W Av ty wybierasz otwór obiektywu, a aparat czas. W Tv ty wybierasz czas, a aparat otwór. Inni producenci oznaczają te same dwa tryby literami A i S."
+		},
+		{
+			"q": "Czy muszę fotografować w trybie ręcznym?",
+			"a": "Nie. Tryb nie zostawia na zdjęciu śladu: ten sam otwór, czas i ISO dają tę samą ekspozycję w każdym trybie. Tryb ręczny pomaga, gdy chcesz, żeby ustawienia pozostały bez zmian, podczas gdy zmienia się światło albo scena. Ceną jest to, że światła pilnujesz samodzielnie."
+		},
+		{
+			"q": "Czym się różni tryb P od Auto?",
+			"a": "W obu aparat wybiera otwór obiektywu i czas. W P zwykle możesz samodzielnie ustawić ISO, a w wielu aparatach obrócić pokrętło, żeby dostać inną parę o tej samej jasności. W Auto aparat decyduje prawie o wszystkim."
+		},
+		{
+			"q": "Dlaczego zdjęcia w preselekcji czasu wychodzą za ciemne?",
+			"a": "Ustawiony czas może być tak krótki, że obiektyw nie jest w stanie otworzyć się wystarczająco szeroko. Niektóre aparaty o tym ostrzegają, a Fujifilm X-T3 pokazuje wartość przysłony na czerwono. Możesz wybrać dłuższy czas, podnieść ISO albo dodać światła."
+		}
+	]
+}

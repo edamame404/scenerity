@@ -1,0 +1,25 @@
+{
+	"_source": "ebdbdd155e18",
+	"items": [
+		{
+			"q": "¿Cuál es el color opuesto al rojo?",
+			"a": "Depende del círculo cromático que uses. En el de los pintores el rojo está frente al verde, y en el de las pantallas está frente al cian, un azul claro verdoso. Los colores que están uno enfrente del otro se llaman complementarios, y cuando son intensos se ven más vivos uno al lado del otro."
+		},
+		{
+			"q": "¿Combinan bien los colores opuestos?",
+			"a": "Los estudios no coinciden. En [uno de 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488), a la gente le parecieron en general más armoniosas las parejas de colores parecidos, y además le gustaron más. En [uno de 2026](https://arxiv.org/html/2508.15777v3), los colores más o menos opuestos quedaron de media por delante. Los dos usaron parejas de colores lisos, y no se ha encontrado ningún estudio que comparara estos esquemas en fotografías completas."
+		},
+		{
+			"q": "¿Una foto de un solo color es lo mismo que una en blanco y negro?",
+			"a": "No. Una foto de un solo color sigue teniendo color, por ejemplo muchos azules más claros, más oscuros y más pálidos. En blanco y negro el color ha desaparecido, y solo quedan lo claro y lo oscuro. En las dos, a un motivo tan claro como su fondo le queda poco que lo separe de él."
+		},
+		{
+			"q": "¿Es malo que una foto tenga muchos colores?",
+			"a": "Eso lo decides tú. Varios colores intensos pueden reclamar la atención todos a la vez, y cuando los colores se parecen, la luz, la sombra y la forma hacen una parte mayor del trabajo. No se ha encontrado ningún estudio en el que la gente comparara esquemas de color en fotografías completas. Si los colores te distraen, al colocarte en otro sitio puede quedar un fondo más discreto detrás del motivo."
+		},
+		{
+			"q": "¿Cómo sé en qué parte del círculo cromático está un color?",
+			"a": "Abre la foto en un editor y haz clic en el color con el cuentagotas. Muestra un número de tono de 0 a 360, que es la posición en el círculo de las pantallas. Compara los números de dos zonas y verás a qué distancia están sus colores. Entre dos opuestos exactos hay 180 grados. En una foto de esta página, entre un armario amarillo y una chaqueta azul claro hay unos 150."
+		}
+	]
+}

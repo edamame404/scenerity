@@ -61,6 +61,8 @@ Zanim coś sprzedasz lub opublikujesz, otwórz oficjalny tekst, odnośniki są w
 
 W [badaniu z 2024 roku](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1473520/full) 35 studentów, głównie projektowania, oceniało komputerowe obrazy pokoi na ekranie i w goglach do wirtualnej rzeczywistości. Pokoje z większymi oknami wydawały im się przestronniejsze. Kształt sufitu nie robił wyraźnej różnicy.
 
+[[rooms]]
+
 ## Co wypróbować
 
 - Sfotografuj jedną fasadę na wprost i od narożnika.

@@ -1,0 +1,25 @@
+{
+	"_source": "8a4fc429b123",
+	"items": [
+		{
+			"q": "Czy iCloud to kopia zapasowa moich zdjęć?",
+			"a": "Tylko częściowo, bo usługa Zdjęcia w iCloud trzyma kopię w internecie, a zarazem powtarza każde usunięcie. Zdjęcie usunięte na jednym urządzeniu znika ze wszystkich i z iCloud. [Samo Apple](https://support.apple.com/en-us/108782) radzi mieć kopie zapasowe swojej biblioteki. Usunięcie zdjęcia w telefonie nie narusza kopii na osobnym dysku."
+		},
+		{
+			"q": "Jak odzyskać przypadkowo usunięte zdjęcie?",
+			"a": "Jeśli używasz Zdjęć w iCloud, otwórz w aplikacji Zdjęcia folder Ostatnio usunięte, w którym zdjęcie zostaje przez 30 dni. Potem Apple usuwa je na stałe. Jeśli masz drugą kopię na dysku albo w innym miejscu, skopiuj zdjęcie stamtąd. Inne usługi mają własne zasady, których tu nie sprawdzano."
+		},
+		{
+			"q": "Czy jeden dysk zewnętrzny wystarczy na kopię zdjęć?",
+			"a": "Zasada 3-2-1 wymaga więcej niż jednego dysku: trzech kopii, na dwóch rodzajach nośników, z czego jednej poza domem. Powód jest taki, że w różnych miejscach psuje się co innego. Dysk może się zepsuć, a kopia w internecie zależy od firmy i od twojego hasła. Czy kopia jeszcze działa, pokazuje otwarcie od czasu do czasu kilku zdjęć z każdej z nich."
+		},
+		{
+			"q": "Jak nazywać foldery ze zdjęciami, żeby potem coś znaleźć?",
+			"a": "Najpierw napisz rok, a potem wydarzenie słowami, na przykład „2025 Rzym mewy”. Posortowane według nazwy, takie foldery układają się według lat. Imiona osób też trzeba zapisać, bo plik przechowuje datę, a nie to, kto jest na zdjęciu. W badaniu z 2010 roku 18 rodziców nie znalazło zdjęcia w 28 z 71 prób."
+		},
+		{
+			"q": "Dlaczego stare negatywy pachną octem?",
+			"a": "Ten zapach oznacza, że rozkłada się podłoże kliszy, czyli przezroczysty plastik, na którym jest obraz. Ciepło i wilgoć przyspieszają starzenie się kliszy. Trzymaj takie negatywy osobno, w chłodnym i suchym miejscu. Klisza z lat od około 1890 do 1950 może być innego rodzaju, nitrocelulozowa, która bardzo łatwo się pali, więc zapytaj o nią w archiwum albo u konserwatora."
+		}
+	]
+}

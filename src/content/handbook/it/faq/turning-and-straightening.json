@@ -1,0 +1,25 @@
+{
+	"_source": "d1bc70a1b727",
+	"items": [
+		{
+			"q": "Quanto si perde di una foto quando la si raddrizza?",
+			"a": "Più grande è l’angolo, più se ne taglia via, perché una foto ruotata non entra più nel suo vecchio riquadro. Se il formato resta lo stesso, una rotazione di 5 gradi lascia circa il 79 per cento di una foto 3:2 e circa l’85 per cento di una quadrata. Il lago in questo articolo è stato ruotato di 1,45 gradi e ha conservato circa il 93 per cento."
+		},
+		{
+			"q": "Ruotare una foto ne peggiora la qualità?",
+			"a": "Dipende dall’angolo. Una rotazione di 90 gradi esatti sposta i pixel in posti nuovi e non taglia nulla. Una rotazione di pochi gradi taglia via gli angoli, e il programma calcola nuovi pixel a partire da quelli vicini (interpolazione). Il manuale di GIMP dice che la qualità dipende dal metodo scelto."
+		},
+		{
+			"q": "Perché la mia foto si vede coricata su un lato?",
+			"a": "Probabilmente è stata scattata con la fotocamera in verticale. Una rotazione di 90 gradi rimette a posto l’immagine e non taglia nulla. Alcuni programmi, come darktable, leggono il verso nelle [annotazioni del file](handbook:photo-data) e ruotano la foto da soli."
+		},
+		{
+			"q": "Si può raddrizzare una foto senza tagliare gli angoli?",
+			"a": "Alcuni programmi di fotoritocco possono conservare l’immagine intera e riempire di nero gli angoli vuoti. Di solito gli angoli vengono tagliati via, perché un rettangolo ruotato non entra più nel suo vecchio riquadro. Se pensi di voler ruotare la foto più tardi, puoi lasciare più spazio intorno al soggetto quando la scatti."
+		},
+		{
+			"q": "Che cosa cambia se ribalto una foto in orizzontale?",
+			"a": "La destra e la sinistra si scambiano, e non viene tagliato nulla: le scritte si leggono al contrario, gli orologi girano nell’altro senso e una strada curva dall’altra parte. In uno studio 75 persone hanno valutato le immagini una alla volta, e per loro non faceva differenza che un’immagine fosse a specchio. Quando 68 persone hanno visto le due versioni una accanto all’altra, le loro scelte pendevano un po’ verso la direzione in cui leggono. Per chi legge da destra a sinistra questo era meno certo."
+		}
+	]
+}

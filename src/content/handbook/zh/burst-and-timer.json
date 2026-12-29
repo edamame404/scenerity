@@ -1,5 +1,5 @@
 {
-	"_source": "e2aa3c31f346",
+	"_source": "64fc1657666d",
 	"title": "单张、连拍还是定时",
 	"summary": "连拍给你更多可以挑选的瞬间，也带来更多要整理的文件。定时让你的手可以离开相机。",
 	"figures.gull.items.0.label": "第一次按下",
@@ -7,5 +7,15 @@
 	"figures.gull.items.1.label": "第二次按下",
 	"figures.gull.items.1.note": "海鸥到了右边缘，喙和一只翅膀被切掉了一部分。",
 	"figures.gull.caption": "连续的两张，相隔不到一秒。相机设的是按一次拍一张，所以这不是连拍。两张之间相机也转动了，招牌因此移了位置。第一张是影集里的版本，看起来亮一些；第二张直接来自相机。",
-	"figures.sparrows.caption": "麻雀落在别人留下的盘子上。头和尾巴每时每刻都在转动，挨得很近的两张也可能不同。这是单独拍的一张，还是连拍中的一张，目前不清楚。"
+	"figures.sparrows.caption": "麻雀落在别人留下的盘子上。头和尾巴每时每刻都在转动，挨得很近的两张也可能不同。这是单独拍的一张，还是连拍中的一张，目前不清楚。",
+	"figures.cloud.steps.0.label": "短片开头",
+	"figures.cloud.steps.0.alt": "一大片白云，右端尖尖的，云的下方是树木和远处的山脊。太阳在右上方照着。",
+	"figures.cloud.steps.0.note": "云的右端是尖的。太阳还在画面里，靠着上边缘。",
+	"figures.cloud.steps.1.label": "短片第 10 秒",
+	"figures.cloud.steps.1.alt": "同样的景色。云的右端升高了，变得圆而蓬散。太阳只剩一小部分，露在画面的上边缘。",
+	"figures.cloud.steps.1.note": "云的右端变圆了，边缘蓬散开来。",
+	"figures.cloud.steps.2.label": "短片第 20 秒",
+	"figures.cloud.steps.2.alt": "同样的景色。云伸到了上边缘，在那里碎成许多小块。太阳只在角落里留下一片光，右边的树上方有一片扁平的白云。",
+	"figures.cloud.steps.2.note": "云伸到了上边缘，太阳已经离开画面。树还在原来的位置。",
+	"figures.cloud.caption": "这三个瞬间取自另一位拍摄者的延时短片，每 4 秒拍一张。相邻两个瞬间之间大约隔了 16 分钟。这是算出来的：每秒 24 张画面，10 秒的短片就是 240 张照片。"
 }

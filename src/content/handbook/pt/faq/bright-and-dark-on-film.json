@@ -1,0 +1,21 @@
+{
+	"_source": "cb36aec223c3",
+	"items": [
+		{
+			"q": "Quantos pontos de alcance dinâmico tem um filme?",
+			"a": "Não há um número único, porque isso depende do que ainda conta como visível. Para o Kodak Gold 200, Roger Clark contou cerca de 7 pontos com detalhes finos, e 10 ou mais se só for preciso ver as formas grandes. A DxO Labs escreve que o alcance lido na curva dá cerca de 9 pontos para filmes comuns, 12 para profissionais e até 14 para preto e branco. Um ponto é o dobro da luz."
+		},
+		{
+			"q": "Dá para recuperar realces estourados em filme negativo?",
+			"a": "Às vezes, e só em parte. Realces estourados são lugares claros que receberam tanta luz que saem em branco liso. Uma nuvem que recebeu luz demais fica densa no negativo e com pouco contraste, mas parte da forma dela ainda pode estar lá para a digitalização ou a cópia em papel. O filme slide tem muito menos margem, e em um sensor tudo o que passa do limite está perdido."
+		},
+		{
+			"q": "O que é latitude de exposição?",
+			"a": "É quanta luz a mais ou a menos um filme aceita antes que a imagem piore claramente. [O guia da Kodak para cineastas](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf) diz que o filme negativo tem uma latitude ampla, e o filme slide, uma muito estreita. O contraste da cena gasta uma parte dessa margem, então uma cena com pouco contraste deixa mais margem."
+		},
+		{
+			"q": "Por que as partes claras ficam mais suaves no filme do que na foto digital?",
+			"a": "O filme negativo reage cada vez mais devagar conforme a luz aumenta, então uma nuvem clara passa para o branco em passos pequenos. Um sensor dá passos iguais para luz igual e então para no limite dele. Uma câmera ou um programa pode curvar depois a linha do sensor com uma [curva de tons](handbook:curves-and-contrast), e a passagem para o branco pode então parecer mais suave."
+		}
+	]
+}

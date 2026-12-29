@@ -14,6 +14,8 @@ Zwei Seiten, die man zugleich sieht, heißen Doppelseite. Der Fotograf und Autor
 
 Jedes Umblättern verdeckt eine Doppelseite und zeigt die nächste. Neben einer leeren Seite steht ein Foto für sich.
 
+[[magazine]]
+
 ## Der Beschnitt und der Falz
 
 **Der Beschnitt.** Seiten werden größer gedruckt und dann zugeschnitten. Ein Bild, das bis zum Rand reichen soll, muss darüber hinausgehen (Beschnittzugabe), sonst kann eine weiße Linie erscheinen. Vier Druckanbieter, Ingram, Blurb, Lulu und Amazon KDP, verlangen alle ein Achtel Zoll, etwa 3 mm. An der Seite zum Falz unterscheiden sich ihre Vorgaben.

@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why is one part of my photo orange and another part blue?",
+			"a": "Two kinds of light meet in the photo, for example an orange lamp and bluish light from a window. White balance has one setting for the whole frame, so at least one of the lights keeps its tint. Your eyes adapt, so a sheet of white paper looks white to you in both places."
+		},
+		{
+			"q": "How do I match the flash to the lamps in a room?",
+			"a": "Put an orange sheet (a gel) over the flash, and its colour comes closer to that of the lamp. On Nikon the setting for flash stands for about 5400 kelvin and the one for incandescent lamps for about 3000. Kelvin is the number for the colour of light, and a lower one is more orange. The sheet leaves less light for the photo."
+		},
+		{
+			"q": "Do I set the white balance for the lamp or for the window?",
+			"a": "It depends on which light you want to look plain. If you set it for the lamp, things by the window turn blue. If you set it for the window, the lamp glows yellow or orange. In a 2016 study with 39 people almost 80 percent of the choices went to the version set for the outdoor light, with a warm room."
+		},
+		{
+			"q": "Can I correct two colours of light in one photo?",
+			"a": "Yes, some editors let you set the white balance for one [selected area](handbook:local-edits), and darktable is one of them. It takes time. Where the two lights mix on one wall or face, the border of the selected area can show."
+		},
+		{
+			"q": "Why do colours vanish under yellow street lamps?",
+			"a": "Old low-pressure sodium lamps give almost only one colour, a yellow-orange. A blue and a green coat then differ mostly in how light they are. White balance can't bring these colours back, because the light did not carry them."
+		}
+	]
+}

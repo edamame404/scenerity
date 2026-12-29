@@ -35,6 +35,8 @@ Une courbe qui s’enroule autour d’un point a son propre article, [les spiral
 
 En 1753, [le peintre William Hogarth](https://www.gutenberg.org/files/51459/51459-h/51459-h.htm) a classé les lignes selon la variété de leur tracé. Il trouvait les lignes droites les moins ornementales et appelait « ligne de beauté » une ligne ondulée, faite de deux courbures opposées. Il en a dessiné sept et a choisi la quatrième. Il disait des plus plates qu’elles étaient pauvres, et des plus bombées qu’elles étaient lourdes.
 
+[[seven-lines]]
+
 [En 2022, 70 personnes](https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/) ont noté ces sept mêmes lignes. La quatrième a obtenu la meilleure note, suivie de près par la cinquième. Quand il fallait en choisir une seule, la cinquième était choisie un peu plus souvent. Dans deux études de 2023, [avec 60](https://pmc.ncbi.nlm.nih.gov/articles/PMC10159058/) et [98 personnes](https://pmc.ncbi.nlm.nih.gov/articles/PMC10011402/), les lignes en S de courbure moyenne ont aussi été les plus appréciées.
 
 ## Ce que les études ont trouvé

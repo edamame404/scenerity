@@ -1,0 +1,21 @@
+{
+	"_source": "e23051fd016a",
+	"items": [
+		{
+			"q": "Peut-on rattraper une photo floue en augmentant la netteté ?",
+			"a": "Non. L’accentuation rend les contours plus faciles à voir et n’ajoute aucun détail nouveau : une photo dont la mise au point est ratée reste donc floue. Certains logiciels ont un outil à part qui essaie de réduire le flou dû à l’objectif (défloutage, ou deblurring). Selon le manuel de darktable, le sien ne peut pas supprimer un flou de mouvement."
+		},
+		{
+			"q": "Quelle est la différence entre clarté et netteté ?",
+			"a": "La netteté agit sur les contours fins, comme des cheveux ou des brindilles, et la clarté sur des zones plus larges, comme des plis, des nuages ou des blocs de pierre. Les deux rendent le côté sombre d’un contour plus sombre et le côté clair plus clair. La clarté peut donner à la peau un aspect plus rugueux, et pousser les parties claires et sombres jusqu’au blanc pur et au noir pur."
+		},
+		{
+			"q": "À quoi sert la correction du voile (dehaze) ?",
+			"a": "Elle cherche un voile pâle sur les choses lointaines et en retire une partie. Dans certains logiciels, le curseur fonctionne aussi dans l’autre sens et ajoute de la brume. Le manuel de darktable prévient qu’une photo dont on a retiré tout le voile peut paraître plate et peu naturelle."
+		},
+		{
+			"q": "Pourquoi y a-t-il des lignes claires autour des objets sur ma photo ?",
+			"a": "Une forte accentuation dessine des lignes claires ou sombres le long des contours, et ces lignes s’appellent des halos. Dans un JPEG enregistré, elles restent. Les auteurs d’une étude signalent qu’une ligne qui passait bien peut devenir gênante quand l’image est réduite ou regardée à une autre distance. Dans leur test avec 15 personnes, les limites différaient beaucoup d’une personne à l’autre."
+		}
+	]
+}

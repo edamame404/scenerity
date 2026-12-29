@@ -47,6 +47,8 @@ Os gostos também variam. Em [um teste de padrões desenhados](https://www.front
 
 [Em 2026, 1.001 pessoas](https://doi.org/10.21203/rs.3.rs-11400599/v2) avaliaram fotos de arranjos florais japoneses (ikebana). Na Alemanha, no Reino Unido e nos Estados Unidos, os que pareciam mais simétricos também foram considerados mais bonitos. No Japão, essa ligação ficou perto de zero. Outros cientistas ainda não revisaram o artigo (um preprint), e só o resumo dele foi lido.
 
+[[ikebana]]
+
 ## Para experimentar
 
 - Encontre uma porta ou uma janela com os dois lados iguais. Fotografe-a de frente para o meio e depois um passo à esquerda. Compare os dois lados.

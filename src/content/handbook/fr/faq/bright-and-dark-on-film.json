@@ -1,0 +1,21 @@
+{
+	"_source": "cb36aec223c3",
+	"items": [
+		{
+			"q": "Combien de crans de plage dynamique a une pellicule ?",
+			"a": "Il n’y a pas de chiffre unique, parce que cela dépend de ce que l’on considère encore comme visible. Pour la Kodak Gold 200, Roger Clark a compté environ 7 crans avec des détails fins, et 10 ou plus si l’on doit seulement voir les grandes formes. DxO Labs écrit que la plage lue sur la courbe donne environ 9 crans pour les pellicules courantes, 12 pour les professionnelles et jusqu’à 14 pour le noir et blanc. Un cran, c’est deux fois plus de lumière."
+		},
+		{
+			"q": "Peut-on récupérer des hautes lumières brûlées sur un négatif ?",
+			"a": "Parfois, et seulement en partie. Les hautes lumières brûlées sont des endroits clairs qui ont reçu tant de lumière qu’ils deviennent tout blancs. Un nuage qui en a reçu trop est dense et peu contrasté sur le négatif, mais une partie de sa forme peut encore s’y trouver pour le scan ou le tirage. La pellicule pour diapositives a bien moins de marge, et sur un capteur, tout ce qui dépasse la limite est perdu."
+		},
+		{
+			"q": "Qu’est-ce que la latitude d’exposition ?",
+			"a": "C’est la quantité de lumière en plus ou en moins qu’une pellicule supporte avant que l’image en souffre nettement. [Le guide de Kodak pour les cinéastes](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf) dit que la pellicule négative a une large latitude et la pellicule pour diapositives une latitude très étroite. Le contraste de la scène prend une partie de cette marge : une scène peu contrastée en laisse donc davantage."
+		},
+		{
+			"q": "Pourquoi le passage au blanc est-il plus doux sur pellicule qu’en numérique ?",
+			"a": "La pellicule négative réagit de plus en plus lentement quand la lumière augmente, et un nuage clair passe donc au blanc par petits paliers. Un capteur donne un palier égal pour une lumière égale, puis s’arrête à sa limite. Un appareil ou un programme peut courber après coup la ligne du capteur avec une [courbe des tonalités](handbook:curves-and-contrast), et le passage au blanc peut alors paraître plus doux."
+		}
+	]
+}

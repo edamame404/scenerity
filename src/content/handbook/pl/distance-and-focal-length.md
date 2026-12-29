@@ -36,6 +36,8 @@ Mała matryca łapie tylko środek tego, co rzuca na nią obiektyw, więc widok 
 
 [W innym badaniu](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) 45 kobiet i mężczyzn sfotografowano przy 50, 85 i 105 milimetrach (w przeliczeniu na pełną klatkę), przesuwając aparat tak, żeby głowa miała zawsze tę samą wielkość. Wersję z 50 milimetrów, zrobioną z najbliższa, studenci najrzadziej wybierali jako najatrakcyjniejszą. Oceniało to 119 studentów, a inni oceniali inne cechy.
 
+[[faces]]
+
 [Inni badacze](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440305/) wskazują na widza. Stwierdzili, że ludzie na ogół oglądają zdjęcia z długich obiektywów ze zbyt małej odległości, a z szerokich ze zbyt dużej, i tym tłumaczą spłaszczony lub rozciągnięty wygląd. Przeczytano tu tylko informację prasową i [krótki list do czasopisma](https://escholarship.org/uc/item/0g40g8j8) i w żadnym z nich nie podano liczby uczestników.
 
 ## Co wypróbować

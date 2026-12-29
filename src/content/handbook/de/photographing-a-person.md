@@ -24,11 +24,13 @@ Setzen Sie die Person so, dass sie [eine Seite dem Fenster zuwendet](https://www
 
 Wie diese Lichtmuster heißen, steht unter [Lichtrichtung](handbook:light-direction). Ein Fenster, in das die Sonne direkt scheint, macht schärfere Schatten als eines ohne Sonne ([hartes und weiches Licht](handbook:hard-and-soft-light)).
 
+[[rembrandt]]
+
 ## Mit dem Menschen arbeiten
 
 Fragen Sie zuerst, und sagen Sie, wofür das Foto ist. Fragen Sie noch einmal, bevor Sie es veröffentlichen. Die Gesetze dazu sind von Land zu Land verschieden und werden hier nicht behandelt.
 
-[Ein Porträtfotograf](https://www.nyip.edu/photo-articles/archive/five-tips-for-making-photo-subjects-comfortable), der für eine Fotoschule schreibt, rät, vor dem Fotografieren miteinander zu reden, zu sagen, wo die Person stehen und was sie mit den Händen tun soll, und ein paar Fotos zu zeigen.
+[Eine Porträtfotografin](https://www.nyip.edu/photo-articles/archive/five-tips-for-making-photo-subjects-comfortable), die für eine Fotoschule schreibt, rät, vor dem Fotografieren miteinander zu reden, zu sagen, wo die Person stehen und was sie mit den Händen tun soll, und ein paar Fotos zu zeigen.
 
 Bei einer [weiten Öffnung](handbook:depth-of-field) kann ein Auge scharf und das andere unscharf sein. Viele Kameras können [ein Auge finden](handbook:focus-areas) und darauf scharf stellen. Um die Ränder des Bildes geht es unter [Kopfraum und Anschnitt](handbook:headroom-and-cuts).
 

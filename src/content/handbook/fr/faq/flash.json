@@ -1,0 +1,25 @@
+{
+	"_source": "52bc4e913558",
+	"items": [
+		{
+			"q": "Pourquoi le fond est-il noir sur mes photos au flash ?",
+			"a": "La lumière d’un flash faiblit vite avec la distance : une chose deux fois plus éloignée en reçoit environ un quart. Un visage proche est donc clair, et la pièce derrière lui reste sombre. Une vitesse d’obturation plus lente recueille davantage de la lumière déjà présente dans la pièce, et une personne qui bouge pendant ce temps peut être floue."
+		},
+		{
+			"q": "Comment éviter les yeux rouges avec un flash ?",
+			"a": "Éloignez le flash de l’objectif ou dirigez-le vers un mur ou un plafond, pour que sa lumière ne revienne pas tout droit de l’intérieur de l’œil. Si le flash est intégré, cherchez un réglage contre les yeux rouges : certains appareils allument une lampe juste avant la photo, pour que les pupilles se resserrent. Cela atténue le rouge, sans toujours le supprimer."
+		},
+		{
+			"q": "Le flash est-il nocif pour les animaux ?",
+			"a": "Dans deux études, le flash lui-même a eu peu d’effet. Pour 14 sortes de poissons, il ne comptait pas plus que la présence de personnes à proximité. Des lézards femelles d’une même espèce se comportaient de la même façon après un flash, et s’adressaient moins souvent des signaux après le bruit de l’obturateur. Seuls les résumés ont été lus, et on n’a trouvé aucune étude contrôlée sur les oiseaux."
+		},
+		{
+			"q": "Pourquoi y a-t-il une bande sombre sur ma photo au flash ?",
+			"a": "La vitesse d’obturation était plus rapide que ce que votre appareil permet avec le flash, et l’éclair n’a donc éclairé qu’une partie de la photo. Cette limite s’appelle la vitesse de synchronisation : sur le Nikon Z6III, elle est de 1/200 s, ou de 1/60 s avec l’obturateur électronique. Avec un temps plus long, la bande disparaît. Certains flashs peuvent aussi émettre des éclairs très rapides pendant la photo (synchronisation haute vitesse), et leur portée est alors bien plus courte."
+		},
+		{
+			"q": "Pourquoi utiliser un flash en plein jour ?",
+			"a": "De jour, un flash peut éclaircir un visage proche resté à l’ombre, par exemple quand le soleil est derrière la personne. Cela s’appelle le fill-in. Sa lumière faiblit vite, et il n’aide donc que près de l’appareil. Le temps de pose ne peut pas être plus court que la limite de synchronisation, sauf si le flash a un mode haute vitesse."
+		}
+	]
+}

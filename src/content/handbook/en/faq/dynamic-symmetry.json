@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "What is the golden triangle in photography?",
+			"a": "It is a drawing of three lines over the frame: one diagonal from corner to corner, and a line from each of the other two corners that meets it at a right angle. They cut the frame into four triangles. The subject can fill one of them, or a slanting thing in the scene can run along a line. Photoshop has this drawing among its crop overlays."
+		},
+		{
+			"q": "What is the difference between dynamic symmetry and the rule of thirds?",
+			"a": "The lines of thirds run level and upright, and the lines of dynamic symmetry slant. The [thirds](handbook:rule-of-thirds) stay at the same percentages in every photo. The slanting lines start from the corners, so a crop to another shape moves them. The places where they cross at a right angle, called eyes, are 30.8 percent from the nearest sides in a 3:2 photo and 24 percent in 16:9."
+		},
+		{
+			"q": "Did Henri Cartier-Bresson use dynamic symmetry?",
+			"a": "It is said that he did, and no words of his about dynamic symmetry were found. Wikipedia repeats the claim without a source. In a quotation printed by a magazine he hopes that the golden rule will never be etched on the viewing screen of a camera, the glass on which the picture is framed."
+		},
+		{
+			"q": "Did the ancient Greeks use dynamic symmetry?",
+			"a": "There is no proof that they did. Jay Hambidge measured Greek buildings and wrote in the 1920s that the Greeks had designed with it. Two critics argued against this in 1921: in their view the fuller versions of the system could describe any shape. In 1979 the theories were called discredited."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "fc7e60e4ed8b",
+	"items": [
+		{
+			"q": "Jak znaleźć punkt zbiegu na zdjęciu lub obrazie?",
+			"a": "Weź dwie krawędzie, które w rzeczywistości są równoległe i biegną od ciebie w dal, na przykład dwa boki ulicy, i przyłóż do każdej linijkę. Miejsce, w którym linijki się przecinają, to punkt zbiegu. Może leżeć poza kadrem: dla jednej ze ścian na zdjęciu dziedzińca na tej stronie jest mniej więcej trzy szerokości kadru na lewo."
+		},
+		{
+			"q": "Dlaczego tory kolejowe zdają się spotykać w oddali?",
+			"a": "Szyny są cały czas w tej samej odległości od siebie, ale im dalej od ciebie, tym mniejszy wydaje się ten odstęp. Na zdjęciu obie linie zbliżają się więc do siebie coraz bardziej, aż zdają się stykać. Tak samo dzieje się ze ścianami korytarza albo z krawędziami drogi."
+		},
+		{
+			"q": "Jak przesunąć punkt zbiegu w inne miejsce kadru?",
+			"a": "Obróć aparat. Gdy obracasz go w prawo, punkt wędruje w lewo, a gdy w lewo, przesuwa się w prawo. Przejście w inne miejsce bez obracania aparatu zostawia punkt tam, gdzie był w kadrze, i zmienia wielkość bliskich rzeczy. Przesunąć go może też przycięcie, ale odcina ono część zdjęcia."
+		},
+		{
+			"q": "Czy punkt zbiegu przyciąga wzrok?",
+			"a": "Według [jednego badania ze 115 zdjęciami](https://arxiv.org/abs/1505.03578) tak: wzrok ludzi przyciągał obszar wokół tego punktu. W jednym z przykładów napis na zdjęciu przyciągał wzrok mocniej. Drugą pracę, z podobnym wynikiem, jeden z jej autorów wycofał, a w pierwszej nie podano, ile osób wzięło udział, więc dowodów jest niewiele."
+		},
+		{
+			"q": "Dlaczego ręka wyciągnięta w stronę aparatu wygląda na krótką?",
+			"a": "Rzecz skierowana w stronę aparatu wygląda na krótszą niż ta sama rzecz widziana z boku. Nazywa się to skrótem perspektywicznym. Im bardziej wprost na ciebie skierowana jest ręka, tym mniej jej długości widać, a z samego zdjęcia trudno ocenić jej prawdziwą długość."
+		}
+	]
+}

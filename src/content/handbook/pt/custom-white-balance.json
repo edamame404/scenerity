@@ -1,5 +1,5 @@
 {
-	"_source": "1c8d512aefc3",
+	"_source": "78c4c35030c2",
 	"title": "Como medir o branco você mesmo",
 	"summary": "Você mostra à câmera um cartão cinza ou branco sob a mesma luz. As coisas cinza saem sem nenhum tom de cor, e a cor quente de uma lâmpada ou de um pôr do sol também vai embora.",
 	"figures.swan.steps.0.label": "Como no site",
@@ -17,5 +17,7 @@
 	"figures.swan.edit": "o vermelho, o verde e o azul foram reforçados ou enfraquecidos na imagem inteira, até o lugar marcado ficar sem nenhum tom de cor.",
 	"figures.swan.caption": "Uma imitação da medição em três lugares, feita a partir da foto pronta. Ela não mostra o que a câmera teria medido no local.",
 	"figures.canopy.alt": "Uma cobertura branca em camadas, vista de baixo contra um céu nublado. Um ponto está marcado na frente plana, outro na parte curva de baixo, à direita.",
-	"figures.canopy.caption": "Dois pontos de uma mesma cobertura branca. Na foto publicada, a frente é quase exatamente cinza, e a parte de baixo puxa para o amarelo. A foto não diz se a diferença vem da luz ou da superfície."
+	"figures.canopy.caption": "Dois pontos de uma mesma cobertura branca. Na foto publicada, a frente é quase exatamente cinza, e a parte de baixo puxa para o amarelo. A foto não diz se a diferença vem da luz ou da superfície.",
+	"figures.chart.alt": "Um estojo preto aberto sobre uma mesa de madeira, com fileiras de quadradinhos coloridos. A metade de baixo tem quatro fileiras de seis quadradinhos, e a última vai do branco ao preto, passando por cinzas. A metade de cima tem oito cores vivas, duas fileiras de quadrados claros e uma fileira de quadradinhos quase pretos e quase brancos.",
+	"figures.chart.caption": "Um exemplo de cartela de cores, feita como um estojo que se abre. A metade de baixo tem 24 quadradinhos: três fileiras de cores e uma fileira do branco ao preto."
 }

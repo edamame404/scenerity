@@ -42,6 +42,25 @@ figures:
     caption:
       en: One photo, one time for everything in it. The head is smeared sideways, while the curls on the chest and front legs can still be made out.
       uk: Одне фото, одна витримка для всього в кадрі. Голова розмазана вбік, а кучері на грудях і передніх лапах ще можна розгледіти.
+  cyclist:
+    kind: photo
+    image: work:egloff-cyclist
+    alt: { en: "A racing cyclist bent low over a blue bicycle, seen from the side. The helmet, the shirt and the frame are clear, the legs and shoes are smeared, and the wall and the road are level streaks.", uk: "Велогонщик низько схилився над синім велосипедом, вигляд збоку. Шолом, футболка й рама чіткі, ноги і взуття розмазані, а стіна й дорога стали горизонтальними смугами." }
+    caption:
+      en: "A racing cyclist at 1/35 second, with the camera turning along. The helmet, the shirt and the bicycle frame keep detail. The legs also go round with the pedals, so they are smeared."
+      uk: "Велогонщик, знятий на 1/35 секунди, поки камера поверталася слідом. Шолом, футболка й рама велосипеда зберегли деталі. Ноги ще й крутять педалі, тому вони розмазані."
+  bluebells:
+    kind: pair
+    items:
+      - image: work:colin-bluebells-still
+        label: { en: "Camera still, 1/40 second", uk: "Камера нерухома, 1/40 секунди" }
+        alt: { en: "A wood in spring. Tree trunks stand in a carpet of blue flowers and green leaves, and single flowers can be made out.", uk: "Весняний ліс. Стовбури дерев стоять серед килима із синіх квітів і зеленого листя, окремі квіти можна розгледіти." }
+      - image: work:colin-bluebells-moved
+        label: { en: "Camera moved, 1/13 second", uk: "Камера рухалася, 1/13 секунди" }
+        alt: { en: "The same wood drawn as soft upright stripes. The trunks are broad bands, and the flowers and leaves have run together into thin blue and green lines.", uk: "Той самий ліс, намальований м’якими вертикальними смугами. Стовбури стали широкими стрічками, а квіти й листя злилися в тонкі сині та зелені лінії." }
+    caption:
+      en: "One wood, photographed twice within a minute. In the second photo the camera moved up or down while the shutter was open, which drew the flowers out into upright lines. The time is also about three times as long, and the framing differs a little."
+      uk: "Один ліс, знятий двічі протягом хвилини. На другому фото камера рухалася вгору або вниз, поки затвор був відкритий, і квіти витягнулися у вертикальні лінії. Витримка там ще й приблизно втричі довша, а межі кадру трохи інші."
   mirror:
     kind: photo
     image: shot:road-and-wing-mirror
@@ -52,6 +71,8 @@ sources:
   - { name: "Nikon School: teaching notes on shutter speed, blur and panning", url: "https://static.nikonusa.com/pdf/nikonschool/sat.pdf" }
   - { name: "Panning, Wikipedia", url: "https://en.wikipedia.org/wiki/Panning_(camera)" }
   - { name: "Intentional camera movement, Wikipedia", url: "https://en.wikipedia.org/wiki/Intentional_camera_movement" }
+  - { name: "Roy Egloff 2024: Road bike racing in Affoltern am Albis, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:CH.ZH.Affoltern-am-Albis_2024-03-30_road-bike-racing_2727.jpg" }
+  - { name: "Colin 2015: Bluebells ICM, Ashridge Estate, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Bluebells_ICM,_Ashridge_Estate,_2015.jpg" }
   - { name: "Winawer, Huk and Boroditsky 2008: photographs of motion and the motion aftereffect", url: "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_huk_boroditsky2008.pdf" }
   - { name: "Vaziri-Pashkam and Cavanagh 2008: blurred patterns and apparent speed, 3 people in the blur test", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2792706/" }
   - { name: "Hacımusaoğlu and Cohn 2025: lines that show speed in drawings, three experiments", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11720975/" }

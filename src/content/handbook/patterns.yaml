@@ -71,8 +71,28 @@ figures:
     caption:
       en: A window mesh is the kind of fine, regular thing that can cause false stripes. None were seen in this photo at full size. If you notice wide bands here, they may come from the way your screen makes the picture smaller.
       uk: Віконна сітка належить до тих дрібних рівномірних речей, що можуть спричинити хибні смуги. На цьому фото в повному розмірі їх не помічено. Якщо ви бачите тут широкі смуги, вони можуть виникати тоді, коли зображення зменшується для екрана.
+  arranged:
+    kind: photo
+    image: work:talbot-articles-of-glass
+    alt: { en: "An old brownish photo of glassware on three shelves, in front of a dark background. Five pieces stand on the top shelf and seven on each of the two below, all apart from one another.", uk: "Давнє коричнювате фото скляного посуду на трьох полицях, тло темне. На верхній полиці стоїть п’ять речей, на двох нижніх по сім, і жодна не торкається іншої." }
+    caption:
+      en: "Neatly arranged objects, an example chosen for this article. Each shelf has one piece in the middle, and the pieces on its left have similar ones on its right. This photo was not in the study."
+      uk: "Охайно розставлені речі, приклад, дібраний для цієї статті. На кожній полиці одна річ стоїть посередині, а ті, що ліворуч від неї, мають схожі праворуч. У дослідженні цього фото не було."
+  dots:
+    kind: pair
+    items:
+      - image: work:bertamini-makin-mirrored-dots
+        label: { en: Mirror symmetry, uk: Дзеркальна симетрія }
+        alt: { en: "A white disc with grey and black dots of several sizes, eleven on each side. The dots on the right are the mirror image of those on the left.", uk: "Білий круг із сірими й чорними крапками різного розміру, по одинадцять з кожного боку. Крапки праворуч є дзеркальним відображенням крапок ліворуч." }
+      - image: work:bertamini-makin-repeated-dots
+        label: { en: Plain repetition, uk: Просте повторення }
+        alt: { en: "The same kind of white disc. A winding column of eleven grey and black dots stands on the left, and the same column, facing the same way, stands again on the right.", uk: "Такий самий білий круг. Ліворуч стоїть звивистий стовпець з одинадцяти сірих і чорних крапок, а праворуч той самий стовпець ще раз, без дзеркального перевертання." }
+    caption:
+      en: "Two of the patterns shown in the review, redrawn for this article. In one the right half mirrors the left, in the other the same group of dots stands twice side by side. The review calls them reflection and translation."
+      uk: "Два з візерунків, показаних в огляді, перемальовані для цієї статті. На одному права половина дзеркально відбиває ліву, на другому та сама група крапок стоїть двічі поруч. В огляді їх названо відбиттям (reflection) і перенесенням (translation)."
 sources:
   - { name: "Van Geert and Wagemans 2021: preference for neatly organised objects, 421 people (summary read)", url: "https://elinevg.github.io/publications/2021_PACA_NeatlyOrganized.html" }
+  - { name: "The Metropolitan Museum of Art: Talbot, Articles of Glass", url: "https://www.metmuseum.org/art/collection/search/265916" }
   - { name: "Bertamini and Makin 2014: review of brain activity and visual symmetry", url: "https://www.mdpi.com/2073-8994/6/4/975/htm" }
   - { name: "Visual search, Wikipedia (Treisman and Gelade 1980 and others)", url: "https://en.wikipedia.org/wiki/Visual_search" }
   - { name: "Nikon: moiré and false colour", url: "https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/moire-false-color" }

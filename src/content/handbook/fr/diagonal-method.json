@@ -1,5 +1,5 @@
 {
-	"_source": "2d19101da630",
+	"_source": "c65beb34e504",
 	"title": "Méthode des diagonales",
 	"summary": "Une ligne part de chaque coin à 45°, et un détail important, comme un œil, se place sur l’une des lignes. On n’a trouvé aucun test indépendant de cette méthode.",
 	"figures.dog.steps.0.label": "Lignes à 45°",
@@ -16,5 +16,7 @@
 	"figures.gull.steps.1.alt": "Le même goéland, plus grand dans un cadrage plus serré et plus à droite. La ligne venue du coin en haut à droite passe par la pupille de son œil, tout près de l’endroit où deux lignes se croisent.",
 	"figures.gull.steps.1.note": "La ligne venue du coin en haut à droite passe par la pupille. Il se trouve qu’un croisement tombe au bord de l’œil. Le bout du bec n’est plus sur les lignes, et les pattes sont hors du cadre.",
 	"figures.gull.edit": "un recadrage qui garde 60 % de la photo publiée.",
-	"figures.gull.caption": "La photo publiée et un recadrage placé de façon qu’une ligne passe par l’œil. Les lignes partent des coins, et se déplacent donc à chaque recadrage."
+	"figures.gull.caption": "La photo publiée et un recadrage placé de façon qu’une ligne passe par l’œil. Les lignes partent des coins, et se déplacent donc à chaque recadrage.",
+	"figures.rembrandt.alt": "Un autoportrait de Rembrandt gravé à l’eau-forte, avec un béret et une large cape. Il appuie un bras sur un rebord de pierre et regarde le spectateur. L’espace au-dessus de lui est vide, à part sa signature et l’année 1639 en haut à gauche. Quatre lignes partent des coins à 45 degrés. L’une traverse l’œil de droite, une autre le poignet du bras posé sur le rebord.",
+	"figures.rembrandt.caption": "Une eau-forte de Rembrandt sur laquelle les quatre lignes sont tracées. L’une d’elles traverse le coin intérieur de l’œil de droite, à côté de la pupille, tandis que l’autre œil et les doigts se trouvent à l’écart des lignes. L’eau-forte a été choisie pour cette page, et on ne sait pas si Westhoff l’a utilisée."
 }

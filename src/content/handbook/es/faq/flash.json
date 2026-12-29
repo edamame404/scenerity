@@ -1,0 +1,25 @@
+{
+	"_source": "52bc4e913558",
+	"items": [
+		{
+			"q": "¿Por qué sale negro el fondo en mis fotos con flash?",
+			"a": "La luz de un flash se debilita deprisa con la distancia: algo que está al doble de distancia recibe más o menos la cuarta parte. Por eso una cara cercana sale clara y la habitación que tiene detrás queda oscura. Una velocidad de obturación más lenta recoge más de la luz que ya hay en la habitación, y una persona que se mueva en ese tiempo puede salir movida."
+		},
+		{
+			"q": "¿Cómo evito los ojos rojos en las fotos con flash?",
+			"a": "Aleja el flash del objetivo o apúntalo a una pared o a un techo, para que su luz no vuelva directamente desde el interior del ojo. Si el flash está integrado, busca un ajuste de ojos rojos: algunas cámaras encienden una lámpara justo antes de la foto para que las pupilas se hagan más pequeñas. Esto debilita el rojo, y puede que no lo elimine."
+		},
+		{
+			"q": "¿El flash hace daño a los animales?",
+			"a": "En dos estudios, el flash en sí tuvo poco efecto. En 14 especies de peces no influyó más que la presencia de personas cerca. Las hembras de una especie de lagarto se comportaron igual después de un flash, y se hicieron señales con menos frecuencia tras el sonido del obturador. Solo se han leído los resúmenes, y no se ha encontrado ningún estudio controlado con aves."
+		},
+		{
+			"q": "¿Por qué hay una franja oscura en mi foto con flash?",
+			"a": "La velocidad de obturación era más rápida de lo que tu cámara puede usar con flash, así que el destello iluminó solo una parte de la foto. Este límite se llama velocidad de sincronización: en la Nikon Z6III es de 1/200 s, o de 1/60 s con el obturador electrónico. Con un tiempo más largo la franja desaparece. Algunos flashes también pueden parpadear muy rápido durante la foto (sincronización de alta velocidad), y entonces su alcance es mucho más corto."
+		},
+		{
+			"q": "¿Para qué se usa el flash de día?",
+			"a": "De día, un flash puede aclarar una cara cercana que está en sombra, por ejemplo cuando el sol está detrás de la persona. Esto se llama flash de relleno. Su luz se debilita deprisa, así que solo ayuda cerca de la cámara. El tiempo no puede ser más corto que el límite de sincronización, a no ser que el flash tenga un modo de alta velocidad."
+		}
+	]
+}

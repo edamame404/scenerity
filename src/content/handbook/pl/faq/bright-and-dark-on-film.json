@@ -1,0 +1,21 @@
+{
+	"_source": "cb36aec223c3",
+	"items": [
+		{
+			"q": "Ile stopni zakresu dynamicznego ma klisza?",
+			"a": "Nie ma jednej liczby, bo zależy to od tego, co jeszcze uzna się za widoczne. Dla kliszy Kodak Gold 200 Roger Clark naliczył około 7 stopni z drobnymi szczegółami, a 10 lub więcej, jeśli mają być widoczne tylko duże kształty. DxO Labs pisze, że zakres odczytany z krzywej to około 9 stopni dla zwykłych klisz, 12 dla profesjonalnych i do 14 dla czarno-białych. Jeden stopień to dwa razy więcej światła."
+		},
+		{
+			"q": "Czy da się uratować przepalone światła na negatywie?",
+			"a": "Czasami, i tylko częściowo. Przepalone światła to jasne miejsca, które dostały tyle światła, że wychodzą czysto białe. Chmura, która dostała za dużo światła, jest na negatywie gęsta i ma mały kontrast, ale część jej kształtu może jeszcze zostać dla skanu lub odbitki. Klisza slajdowa ma znacznie mniej zapasu, a na matrycy wszystko powyżej granicy przepada."
+		},
+		{
+			"q": "Co to jest tolerancja ekspozycji kliszy?",
+			"a": "To, o ile więcej lub mniej światła znosi klisza, zanim zdjęcie wyraźnie na tym ucierpi (exposure latitude). [Przewodnik Kodaka dla filmowców](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf) podaje, że klisza negatywowa ma szeroką tolerancję, a slajdowa bardzo wąską. Część tego zapasu zużywa kontrast sceny, więc scena o słabym kontraście zostawia go więcej."
+		},
+		{
+			"q": "Dlaczego na kliszy jasne partie przechodzą w biel łagodniej niż na zdjęciu cyfrowym?",
+			"a": "Klisza negatywowa reaguje coraz wolniej, gdy światła przybywa, więc jasna chmura przechodzi w biel małymi stopniami. Matryca daje równy stopień za tyle samo światła, a potem zatrzymuje się na granicy. Aparat albo program może potem zagiąć linię matrycy [krzywą tonalną](handbook:curves-and-contrast) i przejście do bieli może wtedy wyglądać łagodniej."
+		}
+	]
+}

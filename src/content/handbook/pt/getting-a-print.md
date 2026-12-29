@@ -18,6 +18,8 @@ Um laboratório, o WhiteWall, fala em 300 pixels por polegada para olhar de pert
 
 **Da gráfica.** Uma máquina de impressão reproduz as imagens em fileiras de pontos. Uma regra comum pede até dois pixels para cada fileira, então 150 fileiras por polegada levam a 300. Em um fórum da Adobe, usuários falam em um e meio a dois.
 
+[[dots]]
+
 ## O que acontece nas bordas
 
 Para evitar uma margem branca, um laboratório pode imprimir a foto um pouco maior que o papel ou aparar a impressão pronta (refile). A WHCC amplia as impressões fotográficas em 2%. Ela sugere manter as coisas importantes a um quarto de polegada, cerca de 6 mm, da borda em impressões não montadas de até 8 por 10 polegadas, e a mais que isso nas maiores ou montadas. A FinerWorks procura limitar a parte cortada a cerca de um oitavo de polegada, 3 mm.

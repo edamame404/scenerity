@@ -6,7 +6,11 @@ A [regra dos terços](handbook:rule-of-thirds) divide cada lado do quadro em tr�
 
 **Quintos.** Quatro linhas em cada direção, vinte e cinco partes iguais. Nenhuma passa pelo meio.
 
-**Proporções musicais.** Duas cordas que só diferem no comprimento soam bem juntas quando os comprimentos têm uma proporção simples: 1:2 (uma oitava), 2:3 (uma quinta) ou 3:4 (uma quarta). No século XV, Leon Battista Alberti sugeriu as mesmas proporções para edifícios. Aqui, cada lado é dividido em duas partes nessa proporção. A quinta musical e um quinto do quadro são coisas diferentes com nomes quase iguais.
+**Proporções musicais.** Duas cordas que só diferem no comprimento soam bem juntas quando os comprimentos têm uma proporção simples: 1:2 (uma oitava), 2:3 (uma quinta) ou 3:4 (uma quarta). No século XV, Leon Battista Alberti sugeriu as mesmas proporções para edifícios.
+
+[[facade]]
+
+Em uma grade, cada lado do quadro é dividido em duas partes em uma dessas proporções. A quinta musical e um quinto do quadro são coisas diferentes com nomes quase iguais.
 
 [[jetty]]
 
@@ -25,6 +29,8 @@ Uma proporção pode ser usada duas vezes seguidas. 2:3 duas vezes dá 4:6:9, po
 ## O cânone da página
 
 Este vem dos livros. Em 1946, J. A. van de Graaf descreveu um modo de posicionar o bloco de texto em uma página de qualquer formato. As margens têm um nono da página em cima e junto à encadernação, e dois nonos embaixo e na borda externa. O bloco tem o mesmo formato da página e cobre quatro nonos dela.
+
+[[bible]]
 
 Em uma foto, o bloco pode mostrar onde um assunto grande poderia ficar: um pouco para cima e para um lado, com espaço em toda a volta. A fonte trata só de livros.
 

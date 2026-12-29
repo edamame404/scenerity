@@ -26,6 +26,8 @@ Une feuille blanche peut être légèrement crème ou légèrement bleue. Le bé
 
 Une charte de couleurs porte de nombreuses cases dont les couleurs sont connues. Vous la photographiez dans la même lumière, et un logiciel se sert des cases pour créer une correction propre à votre appareil (profil d’appareil photo). Vous pouvez l’appliquer aux fichiers RAW dans les logiciels de retouche qui acceptent ces profils.
 
+[[chart]]
+
 ## Ce que cela coûte
 
 - Il faut une carte, et une nouvelle mesure chaque fois que la lumière change.
@@ -38,7 +40,7 @@ Avec des [fichiers RAW](handbook:raw-and-jpeg), vous pouvez photographier la car
 
 Dans [une étude de 2025](https://arxiv.org/html/2504.05623v2) avec 20 personnes, décrite dans l’article [Balance des blancs](handbook:white-balance), les photos dont la couleur avait été réglée à l’œil ont été jugées plus naturelles que les photos corrigées avec une charte de couleurs dans 72 % des essais.
 
-Pour [une étude de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029), des morceaux de silicone coloré ont été photographiés avec un seul appareil Nikon. Dans une boîte à l’éclairage uniforme (cabine à lumière), les couleurs étaient plus éloignées des couleurs mesurées après un étalonnage avec une carte grise que sans carte. L’article ne dit pas que les photos sans carte utilisaient le mode automatique.
+Pour [une étude de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029), des morceaux de silicone coloré ont été photographiés avec un seul appareil Nikon. Dans une petite boîte de prise de vue, les couleurs étaient plus éloignées des couleurs mesurées quand l’appareil avait été réglé avec une carte grise que sans la carte. Dans des salles d’une clinique, corriger les photos plus tard à l’ordinateur, à l’aide de la carte, a donné les plus petits écarts. L’article ne dit pas que les photos sans carte utilisaient le mode automatique.
 
 ## À essayer
 

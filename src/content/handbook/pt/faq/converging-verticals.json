@@ -1,0 +1,25 @@
+{
+	"_source": "776f2459b24e",
+	"items": [
+		{
+			"q": "Por que os prédios parecem cair para trás nas fotos?",
+			"a": "Porque a câmera foi apontada para cima. O alto da parede fica então mais longe, na direção em que a câmera aponta, e sai menor, por isso as paredes se aproximam em direção ao alto. Quando a câmera está nivelada, as paredes verticais continuam paralelas na foto."
+		},
+		{
+			"q": "O que faz a correção de perspectiva (keystone)?",
+			"a": "A correção de perspectiva estica a foto na edição até que as paredes inclinadas fiquem paralelas. A foto esticada fica com bordas inclinadas, que são cortadas, e os detalhes finos na ponta mais distante do prédio ficam menos nítidos. Só esticar pode fazer um prédio parecer achatado, por isso alguns programas corrigem também a altura. No programa gratuito darktable, você pode desenhar linhas ao longo das paredes ou deixar que o programa as procure."
+		},
+		{
+			"q": "Para que serve uma lente shift?",
+			"a": "Uma lente shift, ou de deslocamento, pode deslizar para cima enquanto a câmera continua nivelada. O alto do prédio entra no quadro, e as paredes continuam paralelas, então não é preciso esticar a foto depois. Sem uma lente dessas, você pode manter a câmera nivelada, deixar o chão a mais na imagem e cortá-lo depois."
+		},
+		{
+			"q": "As paredes precisam ficar totalmente na vertical em uma foto?",
+			"a": "Isso é com você. O manual do programa darktable diz que corrigir 80 ou 90% às vezes pode parecer mais natural. Em [um estudo de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), as pessoas escolheram a versão endireitada em 75 ou 80% das comparações, e em algumas poucas fotos a original agradou tanto quanto a outra, ou mais. Os autores tinham criado o programa que endireitou as fotos."
+		},
+		{
+			"q": "Quanto da foto se perde quando endireito as paredes?",
+			"a": "Depende do quanto as paredes se inclinam. Na foto da catedral deste artigo, cerca de 71% poderiam ficar depois de uma correção completa, e as torrezinhas pontudas dos dois lados seriam cortadas. Se você pretende endireitar uma foto depois, deixe um espaço extra em volta do prédio na hora de fotografar."
+		}
+	]
+}

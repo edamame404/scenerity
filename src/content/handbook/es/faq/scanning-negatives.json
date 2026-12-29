@@ -1,0 +1,25 @@
+{
+	"_source": "3ee64bd82be3",
+	"items": [
+		{
+			"q": "¿Puedo escanear negativos con el móvil?",
+			"a": "Sí, puedes fotografiar un negativo con un teléfono, aunque en nuestras fuentes no hay ninguna prueba de lo bueno que es el resultado. El método es el mismo que con una cámara: el negativo se pone sobre una luz uniforme, lo fotografías desde muy cerca y un programa intercambia lo claro y lo oscuro. En [un blog de la Library of Congress](https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/), el autor respondió en 2014 a un lector que las fotos de un teléfono quizá bastaran para una consulta rápida, pero no para una copia duradera de la máxima calidad."
+		},
+		{
+			"q": "¿Un escáner plano normal sirve para escanear negativos?",
+			"a": "Solo si tiene una luz en la tapa, para que la luz atraviese la película. Un escáner así admite varias tiras a la vez, y también película más grande. En la prueba de un sitio web, el escáner plano Epson V850 mantuvo separadas las líneas finas hasta unos 2300 píxeles por pulgada, aunque la caja dice 6400."
+		},
+		{
+			"q": "¿Qué diferencia hay entre escanear en un laboratorio y en casa?",
+			"a": "Con un laboratorio trabajas menos, y la claridad y el color los decide primero el laboratorio. En casa decides tú, y lleva tiempo: en las pruebas de un sitio web, un escáner de película tardó alrededor de 1,5 minutos por fotograma, y un escáner plano con eliminación de polvo, unas 2 horas para un carrete de 36. En la prueba de un blog con dos negativos costaba distinguir los escaneos hechos con cámara de los del laboratorio, y los de un escáner plano más barato eran menos nítidos."
+		},
+		{
+			"q": "¿Tengo que guardar los negativos después de escanearlos?",
+			"a": "Sí, si quizá quieras volver a escanear la foto o hacer una copia en papel. [Harman, un fabricante de película](https://harmanphoto.co.uk/faq), llama a los negativos un archivo físico y aconseja recogerlos del laboratorio, uses la película que uses. Un archivo digital tiene el tamaño y los colores que se eligieron el día del escaneo. Para tocar las tiras, los US National Archives aconsejan guantes limpios y sujetarlas por los bordes."
+		},
+		{
+			"q": "¿Cómo quito el polvo de los negativos antes de escanearlos?",
+			"a": "Usa un pincel suave o una pera de aire, como aconsejan los US National Archives para las fotografías. Piden guantes limpios y sujetarlas por los bordes, y desaconsejan el aire comprimido en bote. Algunos escáneres también detectan el polvo con luz infrarroja. Según Epson, esto no funciona con las diapositivas Kodachrome ni con la película en blanco y negro cuya imagen es de plata."
+		}
+	]
+}

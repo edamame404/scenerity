@@ -1,0 +1,25 @@
+{
+	"_source": "a05522230f7b",
+	"items": [
+		{
+			"q": "Que signifient les lettres sur un objectif ?",
+			"a": "Elles varient d’un fabricant à l’autre et désignent, entre autres, la monture, le moteur et le stabilisateur. La monture est la pièce qui relie l’objectif et l’appareil : EF est pour les appareils Canon à miroir, Z pour les Nikon sans miroir. STM et USM sont les noms que Canon donne à ses moteurs de mise au point. OIS sur un objectif Fujifilm veut dire qu’il stabilise l’image. Une liste plus longue se trouve dans [ce guide](https://expertphotography.com/what-do-the-numbers-and-letters-on-lenses-mean)."
+		},
+		{
+			"q": "Pourquoi mon objectif a-t-il des reflets violets ou verts ?",
+			"a": "La couleur vient du traitement antireflet, une couche très mince sur le verre qui affaiblit les reflets. Le peu de lumière encore réfléchie paraît souvent violet ou vert. Une surface de verre nue renvoie 4 à 10 % de la lumière, selon Zeiss. Avec trois couches, Zeiss calcule moins de 0,4 %."
+		},
+		{
+			"q": "Un objectif avec plus de lentilles donne-t-il des photos plus nettes ?",
+			"a": "Le nombre seul ne le dit pas. Davantage de lentilles peuvent corriger davantage d’erreurs du verre, et elles ajoutent aussi des surfaces qui réfléchissent la lumière. Le Canon Prima Mini II a 3 lentilles, et le zoom Fujinon 18-55mm en a 14. Aucun des nombres inscrits sur un objectif ne dit à quel point il est net."
+		},
+		{
+			"q": "Qu’est-ce qu’un objectif lumineux ?",
+			"a": "Un objectif lumineux a une grande ouverture maximale, par exemple f/1,4. Il laisse entrer plus de lumière, et un temps plus court suffit donc pour la même scène. La grande ouverture demande des verres larges, et un tel objectif est en général plus gros et plus lourd. Le nombre est inscrit sur l’objectif sous la forme f/1,4 ou 1:1,4, et ce qu’une grande ouverture fait à l’image est expliqué dans l’article sur l’[ouverture](handbook:aperture)."
+		},
+		{
+			"q": "Comment savoir quel bouchon va sur mon objectif ?",
+			"a": "Cherchez le nombre qui suit le signe Ø à l’avant de l’objectif. Il donne la largeur du filetage en millimètres, et un bouchon qui porte le même nombre s’y adapte. Ce nombre est souvent aussi inscrit à l’intérieur de l’ancien bouchon. Ne le confondez pas avec la focale, comme 50mm, qui est elle aussi en millimètres."
+		}
+	]
+}

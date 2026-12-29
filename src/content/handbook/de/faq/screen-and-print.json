@@ -1,0 +1,25 @@
+{
+	"_source": "1c80fbc02901",
+	"items": [
+		{
+			"q": "Muss ich meinen Bildschirm kalibrieren, bevor ich Fotos drucke?",
+			"a": "Sie können auch ohne Kalibrierung drucken, und ein kleiner Probedruck zeigt dann das Ergebnis direkt. Kalibrieren heißt, den Bildschirm mit einem Messgerät, das man daraufsetzt, genau einzustellen. Wichtig ist es, wenn Sie am Bildschirm eine Vorschau auf den Druck haben möchten, denn sie ist nur so zuverlässig wie der Bildschirm. Das International Color Consortium schreibt, dass es oft reicht, die Kalibrierung etwa alle sechs Monate zu wiederholen."
+		},
+		{
+			"q": "Hilft es, ein Foto vor dem Drucken aufzuhellen?",
+			"a": "Aufhellen kann helfen, wenn Ihr Bildschirm viel heller ist, als das Papier sein wird. Wie viel, hängt vom Papier ab und vom Licht dort, wo der Druck hängt, und eine feste Zahl wurde nicht gefunden. Ein [kleiner Probedruck](handbook:getting-a-print) in zwei Fassungen, eine unverändert und eine etwas heller, lässt Sie vergleichen. Die hellere Datei sieht dann am Bildschirm vielleicht zu hell aus."
+		},
+		{
+			"q": "Warum wirken leuchtende Farben auf Papier matter?",
+			"a": "Manche kräftigen Farben des Bildschirms lassen sich mit Tinte und Papier nicht erreichen. Das Programm oder der Drucker muss sie dann verschieben oder abschneiden, und Unterschiede zwischen ihnen können verschwinden. Mit einer Datei, die das Papier beschreibt, dem Papierprofil, kann ein Bearbeitungsprogramm das schon vor dem Drucken am Bildschirm nachahmen."
+		},
+		{
+			"q": "Muss ich mein Foto für das Fotolabor in CMYK umwandeln?",
+			"a": "Ein Labor, WhiteWall, bittet um RGB-Dateien und rät von CMYK ab, den vier Druckfarben einer Druckmaschine. Es wandelt CMYK-Dateien wieder in RGB um, und die Farben können sich dabei unerwartet ändern. Es liest den [Farbraum](handbook:colour-space), der in der Datei gespeichert ist, und behandelt eine Datei ohne diese Angabe wie sRGB. Andere Labore arbeiten vielleicht anders, fragen Sie also bei Ihrem nach."
+		},
+		{
+			"q": "Bei welchem Licht prüfe ich die Farben eines Abzugs?",
+			"a": "In der internationalen Norm für das Betrachten von Drucken steht, dass sich dafür das Licht des Ortes eignet, an dem der Druck am Ende hängen wird. Die Norm wurde 2025 erneuert, und gelesen wurde nur ihre kostenlose Vorschau. Sie legt eine hohe Lichtstärke zum Vergleichen von Drucken fest und eine niedrigere zum Betrachten eines einzelnen Bildes. In einem dämmrigen Flur sieht derselbe Druck dunkler aus als am Fenster."
+		}
+	]
+}

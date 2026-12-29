@@ -16,6 +16,8 @@ Kilka zdjęć może też połączyć jedno małe miejsce. Na zdjęciach poniżej
 
 Obejrzyj wszystko w małym rozmiarze i naraz. Fotografowie pracujący na kliszy robią odbitkę całej rolki na jednym arkuszu, każde zdjęcie w wielkości swojego negatywu (stykówka). To samo dają miniatury na ekranie albo tanie małe odbitki.
 
+[[sheet]]
+
 Najpierw odłóż to, co nie pasuje do zdania. Potem przyjrzyj się zdjęciom, które mówią prawie to samo.
 
 [[near]]

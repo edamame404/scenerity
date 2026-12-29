@@ -13,6 +13,10 @@ Un filtro es una pieza de cristal que se pone delante del objetivo. Cambia la lu
 
 **Polarizador.** Lo giras en su aro y observas. Los reflejos en el agua, el cristal y otras superficies que no son de metal se debilitan o se refuerzan.
 
+[[mudflats]]
+
+En el agua, un reflejo puede tapar lo que hay bajo la superficie.
+
 [[fish]]
 
 El efecto es más fuerte cuando miras la superficie de forma oblicua, a unos 30 o 40 grados de ella.
@@ -61,7 +65,7 @@ Un cielo se puede oscurecer después con una máscara ([ediciones por zonas](han
 
 ## Qué se sabe de ello
 
-No consta que ninguna de las fotos de esta página se hiciera con filtro.
+Las dos fotos de la llanura de barro se hicieron con un polarizador. No consta que ninguna de las demás fotos de esta página se hiciera con filtro.
 
 En una búsqueda breve no se encontró ningún estudio sobre cómo responde la gente a las fotos hechas con estos filtros y sin ellos. El filtro difusor se describe aquí a partir de la tabla de su fabricante.
 

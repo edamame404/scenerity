@@ -1,0 +1,25 @@
+{
+	"_source": "89a4da070427",
+	"items": [
+		{
+			"q": "A proporção áurea é a mesma coisa que a regra dos terços?",
+			"a": "Não, são duas grades que ficam bem próximas uma da outra. As linhas áureas ficam a 38% e a 62% do quadro, as [linhas dos terços](handbook:rule-of-thirds), a 33% e a 67%. Um assunto grande muitas vezes encosta nas duas. Às vezes se diz que os terços são uma proporção áurea simplificada, mas não foi encontrada nenhuma prova disso."
+		},
+		{
+			"q": "A proporção áurea é um mito?",
+			"a": "O número é real, mas algumas das histórias sobre ele são duvidosas. A afirmação de que o Partenon foi construído com base na proporção áurea está, em grande parte, desacreditada, e os testes que perguntam se as pessoas a preferem em imagens não concordam entre si. Salvador Dalí de fato a usou de propósito, em uma pintura da Última Ceia."
+		},
+		{
+			"q": "Qual é a relação entre a proporção áurea e os números de Fibonacci?",
+			"a": "Os números de Fibonacci são uma sequência em que cada número é a soma dos dois anteriores: 1, 1, 2, 3, 5, 8, 13. Divida um deles pelo anterior: quanto mais longe você vai na sequência, mais perto chega de 1,618, a proporção áurea. Assim, 8 dividido por 5 dá 1,6, e 13 dividido por 8 dá 1,625. Simon Jacob notou isso no século XVI, e Johannes Kepler descobriu a mesma coisa de novo em 1608."
+		},
+		{
+			"q": "Leonardo da Vinci usou a proporção áurea na Mona Lisa?",
+			"a": "O que o próprio Leonardo escreveu não sustenta essa afirmação. Ele fez os desenhos de um livro de Luca Pacioli sobre a proporção, impresso em 1509, e a partir daí as pessoas supuseram que ele também a usou nas pinturas. O desenho dele de um homem dentro de um círculo e de um quadrado também é muito mostrado junto com a proporção áurea, e as medidas dele não coincidem com ela."
+		},
+		{
+			"q": "Como colocar a grade da proporção áurea na minha foto?",
+			"a": "No Lightroom, abra a ferramenta de corte e aperte a letra O até a grade aparecer. Algumas câmeras podem mostrá-la na tela enquanto você fotografa. Se o seu programa não tiver essa grade, marque 38% e 62% da largura e da altura e trace as linhas ali."
+		}
+	]
+}

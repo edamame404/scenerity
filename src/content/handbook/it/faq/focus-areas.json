@@ -1,0 +1,21 @@
+{
+	"_source": "54b2dc893b85",
+	"items": [
+		{
+			"q": "Perché lo sfondo è nitido e la persona è sfocata?",
+			"a": "Probabilmente la fotocamera ha messo a fuoco lo sfondo. Quando nell’inquadratura ci sono cose vicine e cose lontane, la messa a fuoco può cadere sulle une o sulle altre, e in un’area di messa a fuoco ampia la fotocamera sceglie tra tutto quello che ci vede. Fujifilm descrive la sua area ampia come un’area che cerca le cose con un contrasto forte, e tra queste può esserci lo sfondo. Un punto piccolo sulla persona lascia fuori il resto. Su un telefono puoi toccare la persona sullo schermo."
+		},
+		{
+			"q": "Come scelgo dove mette a fuoco il mio telefono?",
+			"a": "Tocca il punto sullo schermo, e l’area di messa a fuoco si sposta lì. Su un iPhone puoi tenere premuto il punto finché compare Blocco AE/AF, e allora la messa a fuoco e la luminosità restano come sono anche per le foto successive. Un altro tocco sullo schermo le sblocca."
+		},
+		{
+			"q": "Che cos’è l’Eye AF, la messa a fuoco sull’occhio?",
+			"a": "È una funzione che cerca un occhio nell’inquadratura e mette a fuoco lì, così non devi spostare il punto di messa a fuoco. Che cosa può trovare una fotocamera dipende dal modello: una meno recente può conoscere solo volti e occhi, altre trovano anche animali o veicoli. Può sbagliare con soggetti molto piccoli, troppo chiari o troppo scuri, o nascosti in parte, come segnala Canon."
+		},
+		{
+			"q": "Perché la fotocamera mette a fuoco un’altra persona del gruppo?",
+			"a": "Quando nell’inquadratura ci sono più persone, la fotocamera può sceglierne una diversa da quella che intendi tu. Spesso puoi toccare sullo schermo il volto giusto o passare a un altro. Puoi anche mettere tu un punto di messa a fuoco piccolo su quel volto, e ci vuole più tempo."
+		}
+	]
+}

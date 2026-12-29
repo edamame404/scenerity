@@ -31,7 +31,9 @@ Często spotykana rada mówi, żeby główny motyw umieszczać poza środkiem, c
 
 [W badaniu z 2023 roku](https://fanglue.github.io/papers/AsiaPoster.pdf) użyto zdjęć jednej rzeczy na gładkim lub fakturowanym tle, przyciętych tak, żeby leżała pośrodku, na linii trójpodziału albo na przecięciu takich linii. Wzięło w nim udział 117 osób, a w 64% odpowiedzi za najprzyjemniejszy uznano środek, tak samo przy małych, jak i przy dużych przedmiotach.
 
-[Inny zespół zmierzył położenie zwierząt](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) na rycinach Thomasa Bewicka, na obrazach George’a Stubbsa i w XIII-wiecznym bestiariuszu. Razem wzięte, zwierzęta nie były przesunięte ani w lewo, ani w prawo. Przed nimi było trochę więcej miejsca niż za nimi, głównie u zwierząt zwróconych w lewo.
+[Inny zespół zmierzył położenie zwierząt](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) na rycinach Thomasa Bewicka, na rycinach według dzieł George’a Stubbsa i w XIII-wiecznym bestiariuszu. Razem wzięte, zwierzęta nie były przesunięte ani w lewo, ani w prawo. Przed nimi było trochę więcej miejsca niż za nimi, głównie u zwierząt zwróconych w lewo.
+
+[[zebra]]
 
 Wzrok też kieruje się ku środkowi. W badaniu z 1003 zdjęciami, opisanym w artykule [Co oko znajduje najpierw](handbook:subject-and-attention), 40% miejsc, na których [zatrzymał się wzrok 15 osób](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf), leżało w środkowych 11% powierzchni zdjęcia. Autorzy podają dwa możliwe powody: oglądający siedzą na wprost środka ekranu, a fotografowie często umieszczają tam to, co ciekawe.
 

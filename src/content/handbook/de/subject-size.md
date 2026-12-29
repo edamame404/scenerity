@@ -32,6 +32,8 @@ Eine weite Ansicht zeigt das Motiv und den Ort. Eine mittlere zeigt das Motiv mi
 
 [In einer Studie stellten neun Menschen](https://tkonkle.github.io/Konklab/Papers/Konkle_2011_JEPHPP.pdf) 100 Bilder einzelner Gegenstände auf die Größe ein, die ihnen am besten gefiel. Kleine Gegenstände, etwa ein Ei, stellten sie auf dem Bildschirm kleiner ein als große, etwa einen Kühlschrank. Von Ecke zu Ecke gemessen waren es im Durchschnitt 36 Prozent des Bildschirms. Als 64 andere Menschen Gegenstände aus dem Gedächtnis zeichneten, zeichneten auch sie große Dinge größer. Auf [alten Tierbildern](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) nahmen größere Tiere in zwei von drei Sammlungen mehr vom Bild ein.
 
+[[elephant]]
+
 [Ein anderes Team fragte](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf), welche von zwei Größen den Menschen besser gefiel. Der Zusammenhang mit der wirklichen Größe zeigte sich bei 23 Menschen, die alle zwölf Dinge sahen, und bei 84, die jeweils nur eines sahen. Bei Bildern, die auf gleich viele Einzelheiten vereinfacht waren, zeigte er sich bei 28 Menschen immer noch, aber schwächer.
 
 In diesen Tests ging es um einzelne Dinge vor leerem Hintergrund. [In einer anderen Studie schnitten Menschen](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html) 68 echte Fotografien zu. Dass das Motiv das Bild füllt, hing mit den gewählten Ausschnitten zusammen, das Ergebnis war aber nicht eindeutig. Von diesem Bericht wurde nur die Zusammenfassung gelesen.

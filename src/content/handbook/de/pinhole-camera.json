@@ -1,5 +1,5 @@
 {
-	"_source": "bacd56841a21",
+	"_source": "77d961a393d3",
 	"title": "Eine Lochkamera bauen",
 	"summary": "Ein dunkler Kasten, ein winziges Loch und ein Blatt Fotopapier ergeben eine Kamera ohne Objektiv. Die Größe des Lochs und die Zeit sind die beiden Dinge, die Sie wählen.",
 	"figures.leaves.items.0.label": "Wie veröffentlicht",
@@ -15,5 +15,7 @@
 	"figures.holes.steps.2.label": "Dreimal so breites Loch",
 	"figures.holes.steps.2.alt": "Dieselbe Szene, überall stark unscharf. Das Auto ist eine dunkle Form, und die Häuser sind mit dem Hügel verschmolzen.",
 	"figures.holes.edit": "das ganze Foto wurde unscharf gemacht, einmal ein wenig und einmal etwa dreimal so stark.",
-	"figures.holes.caption": "Eine Nachahmung. Die Mauer vorn und die Hügel hinten werden gleich stark weich. Bei keinem Foto auf dieser Website ist vermerkt, dass es mit einer Lochkamera aufgenommen wurde."
+	"figures.holes.caption": "Eine Nachahmung. Die Mauer vorn und die Hügel hinten werden gleich stark weich. Ein Foto, das mit einer Lochkamera aufgenommen wurde, ist weiter unten zu sehen.",
+	"figures.onions.alt": "Ein altes bräunliches Foto. Vorn wachsen breite Blätter, dahinter liegt ein Feld mit hohen Zwiebelpflanzen und runden Blütenköpfen. Weiter hinten stehen niedrige Hofgebäude mit steilen Dächern und dunkle Bäume unter einem dunstigen Himmel. Nirgends gibt es scharfe Ränder.",
+	"figures.onions.caption": "Ein Foto von George Davison, 1890 mit einer Lochkamera aufgenommen. Die Blätter vorn und die Hofgebäude hinten sind ungefähr gleich weich. Weil dies eine gedruckte Kopie ist (eine Heliogravüre), kann ein Teil der Unschärfe vom Druck stammen."
 }

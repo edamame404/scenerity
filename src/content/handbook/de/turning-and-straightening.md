@@ -47,6 +47,8 @@ Beim Spiegeln werden links und rechts vertauscht. Auch dabei wird nichts abgesch
 
 Dann wählten 68 Personen zwischen beiden Fassungen nebeneinander. Spanische Teilnehmende, die von links nach rechts lesen, wählten in 58 Prozent der Fälle die Fassung, in der das Bild in diese Richtung verläuft. Marokkanische Teilnehmende, die Arabisch von rechts nach links lesen, wählten sie in 44 Prozent, und dieses zweite Ergebnis ist weniger sicher.
 
+[[siblings]]
+
 ## Zum Ausprobieren
 
 - Drehen Sie ein Foto, bis seine längste Linie waagerecht ist. Benennen Sie dann, was an den vier Rändern verschwunden ist.

@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why does a round plate look oval in my photo?",
+			"a": "A circle keeps its shape only when the camera looks at it from straight in front or straight above. From any other angle it turns into an oval, and the lower the camera, the flatter the oval. The article shows one plate twice: from above it is about as tall as it is wide, and at a slant only about three fifths as tall."
+		},
+		{
+			"q": "Why does a ball look stretched at the edge of the frame?",
+			"a": "A wide lens, which takes in a lot of the scene, can stretch a ball into an oval near the edge of the frame. Near the middle the ball keeps its round outline, whichever side you photograph it from. If you move the ball towards the middle and photograph it again, you can compare the two outlines."
+		},
+		{
+			"q": "Why does a box look flat in my photo?",
+			"a": "From straight in front a box can show one single face, and its depth stays hidden. A step to the side or a higher camera brings two or three faces into view. The price is the exact shape: the front is then no longer a rectangle with four right angles."
+		},
+		{
+			"q": "How do I keep a window or a picture frame rectangular in a photo?",
+			"a": "Stand straight in front of it, with the camera at the height of its middle. Then the four corners stay at 90 degrees. If that place can't be reached, editing can make the slanted rectangle straight again, which stretches part of the photo and cuts the edges. For tall buildings there is a separate article on [converging verticals](handbook:converging-verticals)."
+		},
+		{
+			"q": "Do people like round shapes more than angular ones?",
+			"a": "On average yes, by a moderate amount, as [a review of 61 studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/) found. This was clear for objects and for drawings without meaning. For rooms and buildings there was no difference, and none among experts in architecture, design and the arts. No study was found on what a round subject does to a whole photo."
+		}
+	]
+}

@@ -32,6 +32,8 @@ Licz wstecz od filmu, który chcesz mieć. Film często pokazuje 24 obrazy na se
 
 **Odstęp między zdjęciami.** Krótki odstęp daje płynniejszy ruch i więcej plików. W poradniku Nikona fotograf robił chmurom nad wzgórzami jedno zdjęcie na sekundę, a w aparacie ustawiono 900 odstępów, czyli 15 minut.
 
+[[cloud]]
+
 **Gotowy film albo pojedyncze zdjęcia.** Niektóre aparaty same łączą zdjęcia i zachowują tylko film. Przy zdjęciach z interwałem masz wszystkie zdjęcia, możesz obrobić każde z nich i połączyć je później na komputerze.
 
 **Zmienne światło.** Przy stałych ustawieniach chmura, która zasłoni słońce, przyciemnia część filmu. Przy automatycznej ekspozycji jasność może skakać między zdjęciami. Niektóre aparaty potrafią to wyrównać (w Nikonie wygładzanie ekspozycji, exposure smoothing).

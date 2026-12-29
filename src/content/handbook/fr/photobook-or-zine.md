@@ -14,6 +14,8 @@ Deux pages que l’on voit en même temps s’appellent une double page. Le phot
 
 Chaque page tournée cache une double page et montre la suivante. À côté d’une page vide, une photo est seule.
 
+[[magazine]]
+
 ## La coupe et le pli
 
 **La coupe.** Les pages sont imprimées plus grandes, puis rognées. Une image qui doit aller jusqu’au bord doit le dépasser (fond perdu), sinon un filet blanc peut apparaître. Quatre imprimeurs, Ingram, Blurb, Lulu et Amazon KDP, demandent tous un huitième de pouce, environ 3 mm. Du côté du pli, leurs règles diffèrent.

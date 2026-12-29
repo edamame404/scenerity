@@ -16,6 +16,8 @@ Auch ein kleiner Ort kann ein paar Fotos zusammenhalten. Unten bleibt die Treppe
 
 Schauen Sie alles klein und auf einmal an. Wer auf Film fotografiert, belichtet einen ganzen Film auf ein einziges Blatt, jedes Bild so klein wie sein Negativ (Kontaktabzug). Miniaturbilder auf dem Bildschirm oder billige kleine Abzüge leisten dasselbe.
 
+[[sheet]]
+
 Nehmen Sie zuerst heraus, was nicht zu dem Satz passt. Schauen Sie dann auf Fotos, die fast dasselbe sagen.
 
 [[near]]

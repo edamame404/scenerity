@@ -6,6 +6,8 @@ One photo can be printed any number of times. A limited edition print belongs to
 
 The custom came from printmaking. The photographer Jeanine Michna-Bales dates its arrival in photography to the 1970s and 1980s.
 
+[[signac]]
+
 ## What the marks mean
 
 - **2/20** is print number two of an edition of at most twenty.
@@ -36,7 +38,7 @@ This is no legal advice. The texts were read on 28 December 2026, for three plac
 
 **France, for sales tax (VAT) only.** A photograph counts as art if its author took it, printed it or oversaw the printing, signed it and numbered it within thirty copies. This version dates from 20 March 2024.
 
-In 2013 a New York court dismissed a buyer's claim after the photographer William Eggleston printed the same images again, in another size and by another method. According to the Center for Art Law, the court found that the numbers did not promise that no other edition would follow. The buyer had relied on a different article of the law from the one described above.
+In 2013 a New York court dismissed a buyer's claim after the photographer [William Eggleston](https://collections.vam.ac.uk/item/O82652/tricycle-memphis-photograph-eggleston-william/) printed the same images again, in another size and by another method. According to the Center for Art Law, the court found that the numbers did not promise that no other edition would follow. The buyer had relied on a different article of the law from the one described above.
 
 No law on editions was read for Ukraine or any other country.
 

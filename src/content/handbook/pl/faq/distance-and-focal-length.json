@@ -1,0 +1,25 @@
+{
+	"_source": "547903d400b6",
+	"items": [
+		{
+			"q": "Czy kompresja perspektywy naprawdę istnieje?",
+			"a": "Tak, na wielu zdjęciach z długich obiektywów dalekie rzeczy rzeczywiście wydają się leżeć blisko siebie, a przyczyną jest odległość, z której fotografujesz. Z jednego miejsca zoom powiększa bliskie i dalekie rzeczy razem, więc ich wielkości względem siebie się nie zmieniają. Możesz to sprawdzić: nie ruszając się, zrób zdjęcie szerokie i zdjęcie z długą ogniskową, a potem przytnij szerokie tak, żeby pasowało do drugiego."
+		},
+		{
+			"q": "Dlaczego na selfie mam duży nos?",
+			"a": "Bo telefon jest bardzo blisko, a nos jest najbliżej obiektywu. Z bliska najbliższa rzecz wygląda na dużą, a wszystko za nią na małe. W [jednym badaniu](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) twarze 18 mężczyzn sfotografowane z 45 centymetrów oceniano jako trochę mniej atrakcyjne i mniej godne zaufania niż sfotografowane ze 135."
+		},
+		{
+			"q": "Czy ogniskowa zmienia wygląd twarzy?",
+			"a": "Tak, przez odległość: z długim obiektywem cofasz się, żeby głowa miała tę samą wielkość, a wtedy bliskie i dalekie części twarzy mniej różnią się wielkością. W [jednym badaniu](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) 45 osób sfotografowano w ten sposób przy 50, 85 i 105 milimetrach. Wersję z 50 milimetrów, zrobioną z najbliższa, studenci najrzadziej wybierali jako najatrakcyjniejszą."
+		},
+		{
+			"q": "Ile pokazuje obiektyw 50 mm na aparacie z mniejszą matrycą?",
+			"a": "Na aparacie z mnożnikiem ogniskowej 1,5 pokazuje mniej więcej tyle, ile obiektyw 75 mm na aparacie pełnoklatkowym. Tę liczbę otrzymasz, mnożąc ogniskową przez mnożnik. Sam obiektyw pozostaje taki sam, a mniejsza matryca łapie tylko środek jego obrazu."
+		},
+		{
+			"q": "Czy przycięcie zdjęcia to to samo co zoom?",
+			"a": "Częściowo: z tego samego miejsca jedno i drugie pokazuje bliskie i dalekie rzeczy w tych samych wielkościach względem siebie. Przycięte zdjęcie ma mniej pikseli, czyli maleńkich punktów, z których się składa. Przycięcie zdjęcia z 18 mm do widoku obiektywu 55 mm zachowuje około 11% obrazu. Szerszego widoku nie da się w ogóle wyciąć z wąskiego zdjęcia."
+		}
+	]
+}

@@ -47,6 +47,8 @@ Voltear una foto como en un espejo cambia la izquierda por la derecha. Tampoco c
 
 Después, 68 personas eligieron entre las dos formas, puestas una al lado de la otra. Los lectores españoles, que leen de izquierda a derecha, eligieron la versión en la que la imagen va en ese sentido en el 58 % de los casos. Los lectores marroquíes, que leen árabe de derecha a izquierda, la eligieron en el 44 %, y este segundo resultado es menos seguro.
 
+[[siblings]]
+
 ## Para probar
 
 - Gira una foto hasta que su línea más larga quede a nivel. Luego nombra lo que ha desaparecido en los cuatro bordes.

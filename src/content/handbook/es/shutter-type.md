@@ -24,6 +24,8 @@ La mayoría de los obturadores electrónicos leen el sensor fila a fila (rolling
 
 Un [tiempo de exposición](handbook:shutter-speed) más corto hace más nítida cada fila, pero la curvatura se queda.
 
+[[sign]]
+
 ## Un obturador dentro del objetivo
 
 En algunas cámaras, el obturador mecánico está en el objetivo, casi siempre junto a la abertura (obturador central). Unas laminillas finas se abren desde el centro hacia fuera y se vuelven a cerrar. Lo llevan los modelos X100 de Fujifilm y también los objetivos de Hasselblad para sus cámaras X.

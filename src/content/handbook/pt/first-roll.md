@@ -20,6 +20,8 @@ Nesta ordem:
 - Abra a pequena manivela do botão e gire-a devagar no sentido horário até sentir uma leve resistência. Isso recolhe o filme que está frouxo.
 - Avance, aperte o botão do obturador e avance de novo até o contador mostrar 1. A parte do filme que ficou na luz já passou.
 
+[[loaded]]
+
 Depois, ajuste na câmera a [sensibilidade do filme](handbook:film-speed).
 
 ## Como ver se o filme avança

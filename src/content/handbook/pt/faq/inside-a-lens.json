@@ -1,0 +1,25 @@
+{
+	"_source": "a05522230f7b",
+	"items": [
+		{
+			"q": "O que significam as letras na lente?",
+			"a": "Elas variam de um fabricante para outro e indicam, entre outras coisas, o encaixe, o motor e o estabilizador. O encaixe é a peça que une lente e câmera: EF é para câmeras Canon com espelho, Z para as Nikon sem espelho. STM e USM são os nomes da Canon para motores de foco. OIS em uma lente Fujifilm quer dizer que ela estabiliza a imagem. Uma lista mais longa está [neste guia](https://expertphotography.com/what-do-the-numbers-and-letters-on-lenses-mean)."
+		},
+		{
+			"q": "Por que a minha lente parece roxa ou verde?",
+			"a": "A cor vem do tratamento antirreflexo, uma camada muito fina sobre o vidro que enfraquece os reflexos. A pouca luz que ainda é refletida muitas vezes parece roxa ou verde. Uma superfície de vidro nua devolve de 4% a 10% da luz, segundo a Zeiss. Com três camadas, a Zeiss calcula menos de 0,4%."
+		},
+		{
+			"q": "Uma lente com mais elementos faz fotos mais nítidas?",
+			"a": "Só pelo número não dá para saber. Mais elementos podem corrigir mais erros do vidro, e eles também acrescentam superfícies que refletem a luz. A Canon Prima Mini II tem 3 elementos, e o zoom Fujinon 18-55mm tem 14. Nenhum dos números escritos em uma lente diz o quanto ela é nítida."
+		},
+		{
+			"q": "O que é uma lente clara?",
+			"a": "Uma lente clara (ou rápida, em inglês fast lens) tem uma abertura máxima grande, por exemplo f/1.4. Entra mais luz, então um tempo mais curto basta para a mesma cena. A abertura grande precisa de vidro largo, e uma lente assim costuma ser maior e mais pesada. O número está escrito na lente como f/1.4 ou 1:1.4, e o que uma abertura grande faz com a imagem está em [abertura](handbook:aperture)."
+		},
+		{
+			"q": "Como saber qual tampa serve na minha lente?",
+			"a": "Procure o número depois do sinal Ø na frente da lente. Ele dá a largura da rosca em milímetros, e uma tampa com o mesmo número serve. Muitas vezes o número está também do lado de dentro da tampa antiga. Não o confunda com a distância focal, como 50mm, que também é em milímetros."
+		}
+	]
+}

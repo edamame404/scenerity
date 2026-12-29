@@ -34,6 +34,8 @@ Les bords qui se rapprochent avec la distance sont traités dans [les points de 
 
 **Air clair ou brume.** La brume sépare les plans par la luminosité. Dans un air clair, une colline lointaine garde plus de détails et de couleur.
 
+[[painted-distance]]
+
 **Un seul plan.** Un mur vu de face, ou des collines lointaines seules, donne peu de signes de profondeur. La photo paraît plus plate.
 
 ## Ce que cela coûte
@@ -44,7 +46,9 @@ Les bords qui se rapprochent avec la distance sont traités dans [les points de 
 
 ## Une carte des distances
 
-Une carte de profondeur est une image où chaque point représente une distance, par exemple clair pour proche et sombre pour lointain. Des logiciels peuvent en estimer une à partir d’une seule photo. Une telle estimation peut être fausse. Aucune carte de profondeur n’est montrée sur cette page.
+Une carte de profondeur est une image où chaque point représente une distance, par exemple clair pour proche et sombre pour lointain. Des logiciels peuvent en estimer une à partir d’une seule photo. Une telle estimation peut être fausse.
+
+[[depth-map]]
 
 ## Ce que les études ont trouvé
 

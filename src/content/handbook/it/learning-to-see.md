@@ -12,6 +12,8 @@ Un esercizio di Project Zero, un centro di ricerca sull’educazione di Harvard,
 - Scrivi dieci parole o brevi frasi su quello che vedi.
 - Guarda di nuovo e prova ad aggiungerne altre dieci.
 
+[[ten-things]]
+
 La seconda lista serve a spingerti oltre le cose evidenti. Se dieci sono troppe, la scheda suggerisce da tre a cinque. [Leggere una foto](handbook:reading-a-photo) parte da qui e si chiede che cosa può voler dire l’immagine.
 
 ## Esercizi senza fotocamera
@@ -44,6 +46,8 @@ La seconda lista serve a spingerti oltre le cose evidenti. Se dieci sono troppe,
 **Fare foto.** [In uno studio del 2017](https://faculty.wharton.upenn.edu/wp-content/uploads/2017/02/Barasch-Diehl-Silverman-Zauberman-Photographic-Memory-Psych-Science.pdf), 294 persone hanno visitato una mostra in un museo con un’audioguida. Chi aveva fotografato quello che gli piaceva ha poi risposto in modo corretto al 67 per cento delle domande sugli oggetti, gli altri al 60. Per quello che avevano ascoltato non c’era una differenza chiara. In tre prove online chi faceva foto ha ricordato di più di quello che aveva visto e di meno di quello che aveva sentito. Anche chi immaginava soltanto di fare foto ha ricordato di più di quello che aveva visto.
 
 **Quando ti dicono che cosa fotografare.** [Uno studio precedente in un museo](https://digitalcommons.fairfield.edu/psychology-facultypubs/26/) ha trovato il contrario. Degli oggetti che avevano dovuto fotografare interi le persone ricordavano meno cose. Quando ingrandivano una sola parte, la perdita non compariva. È stato letto solo il riassunto.
+
+[[whole-and-part]]
 
 **Esercizio.** [In una prova con 36 studenti di medicina](https://pubmed.ncbi.nlm.nih.gov/28781219/), metà ha seguito sei lezioni in un museo, dedicate a guardare l’arte. In seguito le loro descrizioni scritte di opere d’arte e di immagini mediche hanno avuto punteggi più alti, mentre i punteggi dell’altra metà sono scesi.
 

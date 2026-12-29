@@ -1,5 +1,5 @@
 {
-	"_source": "7e7db4ff61d4",
+	"_source": "87869431c75d",
 	"title": "La luz a lo largo del día y de la noche",
 	"summary": "El sol bajo da sombras largas y colores más cálidos, las nubes igualan la luz y por la noche toman el relevo las lámparas. La hora dorada no tiene una definición única.",
 	"figures.shadows.items.0.label": "Sombra corta",
@@ -8,6 +8,8 @@
 	"figures.shadows.items.1.note": "La sombra se alarga desde los pies hasta el borde del camino, a la derecha. También cruzan el camino sombras que vienen de fuera de la imagen.",
 	"figures.shadows.caption": "Cuanto más alto está el sol, más corta es la sombra de una misma cosa. Son dos lugares distintos, y no se anotó la hora de ninguna de las dos fotos.",
 	"figures.edge.caption": "El cielo es violeta azulado pálido arriba y casi blanco sobre las colinas. Es mucho más luminoso que el suelo, que se ha vuelto casi negro. No se anotó la hora del día.",
+	"figures.park.alt": "Una foto antigua, de tono marrón, tomada desde arriba. Un hombre y una mujer van por un camino claro entre el césped y un lago, cerca de un sauce grande. Sus sombras y la del tronco se alargan por el camino hacia la esquina inferior izquierda.",
+	"figures.park.caption": "Un parque de Los Ángeles hacia 1919, fotografiado por Taizo Kato. Las sombras de las dos personas y del tronco se extienden lejos por el camino, lo que indica un sol bajo. No se sabe qué hora era.",
 	"figures.street.caption": "Da el sol en una parte de los pisos altos, y la parte baja de la casa está en sombra. La línea sigue una parte del límite entre las dos zonas. No se anotó la hora del día.",
 	"figures.blue.caption": "El cielo es de un azul profundo y todavía más claro que las casas, que son casi negras. Las lámparas ya brillan. No se anotó la hora, y el color de una foto no demuestra qué hora era.",
 	"figures.clouds.caption": "Unas nubes pequeñas, bajas en el cielo, tienen un color cálido, y el cristal refleja algunas de ellas. En los edificios no se ve sol directo. No se anotó la hora del día.",

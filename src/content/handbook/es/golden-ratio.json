@@ -1,5 +1,5 @@
 {
-	"_source": "dc22f61f9fbc",
+	"_source": "fc4023c745de",
 	"title": "Proporción áurea",
 	"summary": "Cada línea divide el encuadre de modo que la parte mayor mide unas 1,6 veces lo que la menor. Las líneas quedan cerca de los tercios, y las pruebas sobre si la gente las prefiere no coinciden.",
 	"figures.grids.steps.0.label": "Proporción áurea",
@@ -19,5 +19,11 @@
 	"figures.move.edit": "dos recortes de la misma foto, ambos del mismo tamaño. Cada uno conserva el 49 % de la foto publicada.",
 	"figures.move.caption": "La misma flor con el mismo tamaño, primero en un cruce de los tercios y luego en un cruce de la proporción áurea.",
 	"figures.rectangle.alt": "Un barco pequeño y oscuro en el mar al atardecer, con un rectángulo áureo marcado sobre la foto. Unas franjas finas arriba y abajo están sombreadas. Una línea vertical divide el rectángulo en un cuadrado a la izquierda, con el barco dentro, y un rectángulo vertical y estrecho a la derecha.",
-	"figures.rectangle.caption": "El rectángulo áureo conserva el 93 % de esta foto 3:2. La parte a la izquierda de la línea es un cuadrado. La parte a la derecha es un rectángulo áureo más pequeño, en vertical."
+	"figures.rectangle.caption": "El rectángulo áureo conserva el 93 % de esta foto 3:2. La parte a la izquierda de la línea es un cuadrado. La parte a la derecha es un rectángulo áureo más pequeño, en vertical.",
+	"figures.dali.alt": "Un dibujo gris y sencillo del esquema de un cuadro, con las líneas de la proporción áurea encima. Una mesa ocupa todo el ancho en la parte inferior. Una figura está sentada detrás de ella, en el centro, y dos figuras están arrodilladas delante, a la izquierda y a la derecha.",
+	"figures.dali.caption": "El esquema del cuadro de Dalí, dibujado para este artículo. Dalí murió en 1989. En Ucrania y en la Unión Europea, sus obras están protegidas hasta el final de 2059, así que el cuadro en sí se puede ver en el enlace.",
+	"figures.dodecahedron.alt": "Un grabado antiguo en papel amarillento: el armazón abierto de un cuerpo de doce caras, todas ellas pentágonos. El armazón está dibujado como si fuera de vigas de madera con los lados sombreados, y por los huecos se ven las vigas del fondo.",
+	"figures.dodecahedron.caption": "El dodecaedro en el libro de Pacioli de 1509. En el cuadro de Dalí, unas vigas como estas enmarcan la vista que hay detrás de la mesa.",
+	"figures.parthenon.alt": "Una foto antigua, de tono marrón, de un templo griego en ruinas, visto desde uno de sus extremos. Ocho columnas altas sostienen una larga franja de piedra, y del frontón de arriba solo quedan trozos. Delante hay columnas rotas y bloques.",
+	"figures.parthenon.caption": "Uno de los extremos del Partenón, en Atenas, visto un poco de lado. Hay quien dice que su fachada encaja en un rectángulo áureo. Falta la mayor parte del frontón, así que en esta foto habría que adivinar el borde superior de ese rectángulo."
 }

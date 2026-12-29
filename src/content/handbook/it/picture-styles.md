@@ -39,7 +39,7 @@ Il nome di una pellicola in un menu è il nome di un aspetto. Velvia è anche un
 - In un JPEG la ricetta fa parte dell’immagine. Canon avverte che da un JPEG scattato con il suo stile in bianco e nero il colore non si può recuperare.
 - Colori e contrasto forti possono fondere tra loro le sfumature sottili, per esempio in un fiore rosso o in un cielo luminoso.
 - Un [file RAW](handbook:raw-and-jpeg) lascia aperta la scelta, e va sviluppato. Un altro programma può mostrarlo con un aspetto diverso da quello che aveva sullo schermo della fotocamera.
-- Alcuni iPhone ti permettono di cambiare lo stile più tardi nell’app Foto, se la foto è stata salvata nel formato «Alta efficienza» (High Efficiency).
+- Alcuni iPhone ti permettono di cambiare lo stile più tardi nell’app Foto, se la foto è stata salvata nel formato «Efficienza elevata».
 
 ## Che cosa è emerso dagli studi
 

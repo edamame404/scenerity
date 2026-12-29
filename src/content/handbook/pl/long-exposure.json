@@ -1,5 +1,5 @@
 {
-	"_source": "a9b3b8e936fe",
+	"_source": "d6bf2b895e4a",
 	"title": "Długie naświetlanie",
 	"summary": "Sekundy lub minuty światła wygładzają płynącą wodę, a gwiazdy zamieniają w linie. Aparat potrzebuje oparcia, a szum może wzrosnąć.",
 	"figures.moving.items.0.label": "Krople jak kreski",
@@ -8,5 +8,9 @@
 	"figures.moving.items.1.note": "Spadająca woda to gładka, blada smuga. Liście są wyraźne.",
 	"figures.moving.caption": "Woda w ruchu trochę się rozmazała obok rzeczy, które stały nieruchomo. Dłuższy czas posuwa ten sam efekt dalej. Nie wiadomo, czy te dwa zdjęcia były długo naświetlane.",
 	"figures.pond.alt": "Ciemna woda w stawie z szerokimi białymi odbiciami, które kończą się drobnymi pętlami i nitkami. Żółte i zielone liście po prawej zachowują kontur.",
-	"figures.pond.caption": "Światło odbite od poruszającej się wody zamieniło się w białe welony z drobnymi pętlami na brzegach. Liście po prawej są trochę miękkie, ale zachowują kształt. Trwało to tylko ułamek sekundy. W ciągu kilku sekund nałożyłoby się na siebie dużo więcej położeń wody i trudniej byłoby dostrzec pojedyncze pętle."
+	"figures.pond.caption": "Światło odbite od poruszającej się wody zamieniło się w białe welony z drobnymi pętlami na brzegach. Liście po prawej są trochę miękkie, ale zachowują kształt. Trwało to tylko ułamek sekundy. W ciągu kilku sekund nałożyłoby się na siebie dużo więcej położeń wody i trudniej byłoby dostrzec pojedyncze pętle.",
+	"figures.star-trails.alt": "Kościół z wysoką kopułą, nocą oświetlony na żółto, pod ciemnoniebieskim niebem. Setki długich, cienkich, zakrzywionych linii gwiazd biegną ukośnie przez niebo od lewej strony u góry do prawej u dołu. Wzdłuż dolnej krawędzi stoją domy i bezlistne drzewa.",
+	"figures.star-trails.caption": "Ślady gwiazd nad kościołem w Moguncji w Niemczech. Obraz złożono z 246 zdjęć po 30 sekund, razem to około dwóch godzin światła. Gwiazdy narysowały łuki, a kościół pozostał wyraźny.",
+	"figures.light-drawing.alt": "Uśmiechnięta twarz narysowana cienkimi, świecącymi pomarańczowymi liniami na czarnym tle: nierówny okrąg, dwoje okrągłych oczu i szerokie usta. Końce linii świecą trochę jaśniej.",
+	"figures.light-drawing.caption": "Rysunek światłem wykonany lampkami LED. Poruszano nimi w powietrzu przy otwartej migawce, a linie pokazują ich drogę. Reszta kadru pozostała czarna, a osoby, która rysowała, nie widać."
 }

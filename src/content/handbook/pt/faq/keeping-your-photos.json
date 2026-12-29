@@ -1,0 +1,25 @@
+{
+	"_source": "8a4fc429b123",
+	"items": [
+		{
+			"q": "O iCloud serve como backup das minhas fotos?",
+			"a": "Só em parte, porque o Fotos do iCloud guarda uma cópia on-line e também repete nela cada exclusão que você faz. Uma foto removida em um aparelho some de todos eles e do iCloud. [A própria Apple](https://support.apple.com/en-us/108782) aconselha manter cópias de segurança da sua fototeca. Uma cópia em um disco separado não é afetada quando você apaga uma foto no celular."
+		},
+		{
+			"q": "Como recuperar uma foto que apaguei sem querer?",
+			"a": "Com o Fotos do iCloud, abra no app Fotos a pasta Apagados, onde uma foto fica por 30 dias. Depois disso, a Apple a apaga de vez. Se você tem uma segunda cópia em um disco ou em outro lugar, copie a foto de volta de lá. Outros serviços têm regras próprias, que não foram verificadas aqui."
+		},
+		{
+			"q": "Um HD externo basta para guardar as minhas fotos?",
+			"a": "A regra 3-2-1 pede mais do que um disco: três cópias, em dois tipos de armazenamento, com uma delas fora da sua casa. O motivo é que coisas diferentes dão errado em lugares diferentes. Um disco pode quebrar, e uma cópia on-line depende da empresa e da sua senha. Abrir de vez em quando algumas fotos de cada cópia mostra que ela ainda funciona."
+		},
+		{
+			"q": "Que nome dar às pastas de fotos para achar tudo depois?",
+			"a": "Ponha primeiro o ano e depois o acontecimento em palavras, por exemplo “2025 Roma gaivotas”. Ordenadas por nome, essas pastas ficam na ordem dos anos. Os nomes das pessoas também precisam ser anotados, porque o arquivo guarda a data, mas não quem está na imagem. Em um estudo de 2010, 18 pais e mães não encontraram a foto em 28 de 71 buscas."
+		},
+		{
+			"q": "Por que os meus negativos antigos cheiram a vinagre?",
+			"a": "O cheiro significa que a base do filme, o plástico transparente que sustenta a imagem, está se decompondo. Calor e umidade aceleram o envelhecimento do filme. Mantenha esses negativos separados dos outros, em um lugar fresco e seco. Filme de cerca de 1890 a 1950 pode ser de outro tipo, o nitrato, que pega fogo com muita facilidade, então consulte um arquivo ou um conservador sobre ele."
+		}
+	]
+}

@@ -20,6 +20,8 @@ In quest’ordine:
 - Apri la piccola manovella sulla manopola e girala piano in senso orario finché non senti una leggera resistenza. Così si tende la pellicola lenta.
 - Aziona la leva, premi il pulsante e aziona ancora la leva, finché il contatore non segna 1. La pellicola che era rimasta alla luce adesso è passata oltre.
 
+[[loaded]]
+
 Poi imposta la [sensibilità della pellicola](handbook:film-speed) sulla fotocamera.
 
 ## Come vedere se la pellicola avanza

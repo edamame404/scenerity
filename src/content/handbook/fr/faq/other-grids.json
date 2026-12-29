@@ -1,0 +1,21 @@
+{
+	"_source": "69622530d624",
+	"items": [
+		{
+			"q": "C’est quoi, la règle des cinquièmes en photo ?",
+			"a": "C’est une grille de quatre lignes dans chaque sens qui partage l’image en vingt-cinq parties égales. Les lignes se trouvent à 20, 40, 60 et 80 % de la largeur et de la hauteur, et aucune ne passe par le milieu. Celles de l’extérieur placent le sujet ou l’horizon près d’un bord. On n’a trouvé aucune étude qui teste cette grille sur des photographies."
+		},
+		{
+			"q": "Quelles grilles de composition y a-t-il dans Lightroom ?",
+			"a": "Son outil de recadrage en a sept : une grille simple, les tiers, les diagonales, les triangles, le nombre d’or, la spirale d’or et les contours de plusieurs formats d’image. La lettre O fait passer de l’une à l’autre, et [Maj+O fait tourner](https://fstoppers.com/originals/dont-get-stuck-rule-thirds-lightroom-has-lot-more-offer-135275) celles qui ne sont pas symétriques. Ces informations viennent de deux guides assez anciens ; les versions plus récentes n’ont pas été vérifiées."
+		},
+		{
+			"q": "Peut-on utiliser le canon de van de Graaf pour une photo ?",
+			"a": "C’est possible, même s’il n’a été décrit que pour les livres et qu’on n’a trouvé aucun test sur des photographies. Le canon montre où se place le bloc de texte sur une page : un peu en hauteur et d’un côté, avec de l’espace tout autour. Sur une photo, ce bloc peut montrer où placer un grand sujet. Il a la même forme que la page entière et en couvre les quatre neuvièmes."
+		},
+		{
+			"q": "Est-ce important de choisir une grille de composition plutôt qu’une autre ?",
+			"a": "Avec un grand sujet, la différence est souvent petite, car les grilles sont proches les unes des autres. La ligne à 40 % est séparée de la section d’or par environ 2 % de l’image. Une grille qui a beaucoup de lignes touche aussi plus de choses par hasard : les cinquièmes ont 16 intersections, les tiers en ont 4. Pour les quarts et les cinquièmes, on n’a trouvé aucune étude sur des photographies."
+		}
+	]
+}

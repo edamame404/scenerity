@@ -1,5 +1,5 @@
 {
-	"_source": "a9b3b8e936fe",
+	"_source": "d6bf2b895e4a",
 	"title": "Lunga esposizione",
 	"summary": "Con secondi o minuti di luce l’acqua in movimento diventa liscia e le stelle diventano linee. La fotocamera ha bisogno di un appoggio, e il disturbo può aumentare.",
 	"figures.moving.items.0.label": "Gocce come trattini",
@@ -8,5 +8,9 @@
 	"figures.moving.items.1.note": "L’acqua che cade è una striscia chiara e liscia. Le foglie sono nitide.",
 	"figures.moving.caption": "Acqua in movimento, un po’ mossa accanto a cose che stavano ferme. Un tempo più lungo porta più avanti lo stesso effetto. Non risulta che queste due foto siano lunghe esposizioni.",
 	"figures.pond.alt": "Acqua scura di uno stagno con larghi riflessi bianchi che finiscono in anelli e fili sottili. A destra, foglie gialle e verdi conservano il loro contorno.",
-	"figures.pond.caption": "La luce riflessa sull’acqua in movimento è diventata un insieme di veli bianchi con anelli sottili ai bordi. Le foglie a destra sono un po’ sfocate, ma conservano la forma. È bastata una frazione di secondo. In diversi secondi si sommerebbero molte più posizioni dell’acqua, e i singoli anelli sarebbero più difficili da distinguere."
+	"figures.pond.caption": "La luce riflessa sull’acqua in movimento è diventata un insieme di veli bianchi con anelli sottili ai bordi. Le foglie a destra sono un po’ sfocate, ma conservano la forma. È bastata una frazione di secondo. In diversi secondi si sommerebbero molte più posizioni dell’acqua, e i singoli anelli sarebbero più difficili da distinguere.",
+	"figures.star-trails.alt": "Una chiesa con un’alta cupola, illuminata di giallo nella notte, sotto un cielo blu scuro. Centinaia di linee di stelle, lunghe, sottili e curve, attraversano il cielo in diagonale dall’alto a sinistra al basso a destra. Lungo il bordo inferiore ci sono case e alberi spogli.",
+	"figures.star-trails.caption": "Scie di stelle sopra una chiesa di Magonza, in Germania. L’immagine è composta da 246 foto di 30 secondi ciascuna, circa due ore di luce in tutto. Le stelle hanno disegnato archi e la chiesa è rimasta nitida.",
+	"figures.light-drawing.alt": "Una faccia sorridente disegnata con sottili linee arancioni luminose su sfondo nero: un cerchio irregolare, due occhi rotondi e una bocca larga. Le estremità delle linee brillano un po’ di più.",
+	"figures.light-drawing.caption": "Un disegno di luce fatto con luci LED. Sono state mosse nell’aria mentre l’otturatore era aperto, e le linee mostrano il loro percorso. Il resto dell’inquadratura è rimasto nero, e la persona che ha disegnato non si vede."
 }

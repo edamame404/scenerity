@@ -4,6 +4,8 @@ Ziehen Sie eine Linie von einer Ecke des Fotos zur gegenüberliegenden. Das ist 
 
 Beginnen Sie nun in einer anderen Ecke und ziehen Sie eine Linie, die im rechten Winkel auf eine Diagonale trifft. Sie heißt Reziproke, und die Stelle, an der sich beide kreuzen, heißt Auge. Zwei Diagonalen und vier Reziproken ergeben vier Augen.
 
+[[hambidge]]
+
 Die dynamische Symmetrie (englisch „dynamic symmetry“) schlägt vor, das Motiv auf ein Auge zu setzen oder eine lange Form in der Szene an einer der Linien entlanglaufen zu lassen.
 
 [[swan]]
@@ -37,6 +39,8 @@ Die [Diagonalmethode](handbook:diagonal-method) sieht ähnlich aus, aber ihre Li
 ## Was darüber bekannt ist
 
 Jay Hambidge beschrieb das System in [Büchern, die 1920](https://archive.org/details/dynamicsymmetry00hamb) und 1926 gedruckt wurden. Er vermaß griechische Bauwerke und glaubte, die Griechen hätten danach entworfen. Zwei Kritiker, [Edwin Blake](https://archive.org/details/jstor-3046381) und [Rhys Carpenter](https://archive.org/details/jstor-497887), widersprachen 1921: Die umfangreicheren Fassungen, so erklärt es [der Kunsthistoriker Michael Quick](https://catalog.hathitrust.org/Record/002563669), könnten jede beliebige Form beschreiben. 1979 bezeichnete Lee Malone die Theorien als nicht mehr haltbar. Maler wie George Bellows haben das System tatsächlich verwendet.
+
+[[bellows]]
 
 Es heißt auch, Henri Cartier-Bresson habe so gearbeitet. Wikipedia wiederholt das ohne Quelle. In einem Zitat, das eine Zeitschrift wiedergibt, hofft er, dass die „Goldene Regel“ nie in die Mattscheibe einer Kamera eingeätzt wird. Es wurde keine Äußerung von ihm über dynamische Symmetrie gefunden.
 

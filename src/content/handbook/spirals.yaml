@@ -41,6 +41,13 @@ figures:
     caption:
       en: The line follows the outer edge of the stair, and the circle marks where the upper steps run together. The frame shows less than one turn, too little to tell the kind of curve.
       uk: Лінія йде за зовнішнім краєм сходів, а кружок позначає місце, де сходяться верхні сходинки. У кадрі менше ніж один оберт, цього замало, щоб визначити вид кривої.
+  fifteen:
+    kind: photo
+    image: work:hubner-spirals
+    alt: { en: "Fifteen spirals drawn with a thin black line on white, in five rows of three. In the top row the gaps between the turns are equal. In each lower row the line opens faster, and in the bottom row a tiny curl is followed by one wide turn.", uk: "П’ятнадцять спіралей, намальованих тонкою чорною лінією на білому, п’ять рядків по три. У верхньому рядку проміжки між витками однакові. У кожному наступному рядку лінія розходиться швидше, а в нижньому після крихітного завитка йде один широкий оберт." }
+    caption:
+      en: The 15 spirals of this study. Each row is one kind, with the even one at the top and the golden one at the bottom. In the three rows between them the turns widen faster from row to row.
+      uk: 15 спіралей цього дослідження. Кожен рядок показує один вид, угорі рівномірну спіраль, унизу золоту. У трьох рядках між ними витки від рядка до рядка ширшають дедалі швидше.
 sources:
   - { name: "Spiral, Wikipedia", url: "https://en.wikipedia.org/wiki/Spiral" }
   - { name: "Archimedean spiral, Wikipedia", url: "https://en.wikipedia.org/wiki/Archimedean_spiral" }

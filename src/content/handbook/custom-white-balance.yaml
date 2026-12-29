@@ -40,12 +40,20 @@ figures:
     caption:
       en: Two points on one white canopy. In the published photo the front is almost exactly grey, and the underside leans towards yellow. The photo does not tell whether the light or the surface makes the difference.
       uk: Дві точки на одному білому навісі. На опублікованому фото передня грань майже точно сіра, а спід має жовтуватий відтінок. Із фото не видно, чи це від світла, чи від самої поверхні.
+  chart:
+    kind: photo
+    image: work:cooke-colour-chart
+    alt: { en: "An open black case on a wooden table, with rows of small coloured squares. The lower half holds four rows of six squares, and the last row runs from white through greys to black. The upper half holds eight bright colours, two rows of pale squares and a row of nearly black and nearly white ones.", uk: "На дерев’яному столі розкритий чорний футляр із рядами маленьких кольорових квадратів. У нижній половині чотири ряди по шість квадратів, останній іде від білого через сірі до чорного. У верхній вісім яскравих кольорів, два ряди блідих квадратів і ряд майже чорних та майже білих." }
+    caption:
+      en: "One example of a colour chart, made as a case that opens. The lower half has 24 patches: three rows of colours and one row from white to black."
+      uk: "Один приклад колірної шкали, зробленої як футляр, що розкривається. У нижній половині 24 поля: три ряди кольорів і один ряд від білого до чорного."
 sources:
   - { name: "Canon EOS R5 Mark II manual: custom white balance", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0200.html" }
   - { name: "Nikon Z8 reference guide: white balance, preset manual", url: "https://onlinemanual.nikonimglib.com/z8/en/white_balance_35.html" }
   - { name: "Fujifilm X-T5 manual: custom white balance", url: "https://fujifilm-dsc.com/en/manual/x-t5/menu_shooting/image_quality_setting/" }
   - { name: "OM System OM-1 Mark II manual: one-touch white balance", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/white_balance_133.html" }
   - { name: "X-Rite: creating DNG profiles for Adobe Camera Raw", url: "https://xrite.com/service-support/creating_dng_profiles_for_adobe_camera_raw" }
+  - { name: "Robert Cooke, 2013: photo of a colour chart, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:X-Rite_ColorChecker_Passport_-_27_Jan._2013.jpg" }
   - { name: "Afifi and others 2025: time-aware auto white balance, study with 20 people", url: "https://arxiv.org/html/2504.05623v2" }
   - { name: "PLOS ONE 2022: colour of silicone samples photographed with and without a grey card", url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029" }
   - { name: "Afifi and others 2019: correcting improperly white-balanced images (summary)", url: "https://research.adobe.com/publication/when-color-constancy-goes-wrong-correcting-improperly-white-balanced-images" }

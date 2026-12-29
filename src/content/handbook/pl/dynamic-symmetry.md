@@ -4,6 +4,8 @@ Poprowadź linię z jednego rogu zdjęcia do przeciwległego. To przekątna kadr
 
 Teraz zacznij od innego rogu i poprowadź linię, która spotka przekątną pod kątem prostym. To linia prostopadła do przekątnej (reciprocal), a miejsce, w którym się przecinają, nazywa się okiem. Dwie przekątne i cztery takie linie dają cztery oka.
 
+[[hambidge]]
+
 Symetria dynamiczna podpowiada, żeby główny motyw umieścić w oku albo pozwolić, by jakiś długi kształt w scenie biegł wzdłuż jednej z linii.
 
 [[swan]]
@@ -37,6 +39,8 @@ W złotym prostokącie jest to 27,6%, to samo miejsce co środek [złotej spiral
 ## Co o tym wiadomo
 
 Jay Hambidge opisał ten system w [książkach wydanych w 1920](https://archive.org/details/dynamicsymmetry00hamb) i 1926 roku. Mierzył greckie budowle i uważał, że Grecy projektowali według niego. W 1921 roku sprzeciwili się temu dwaj krytycy, [Edwin Blake](https://archive.org/details/jstor-3046381) i [Rhys Carpenter](https://archive.org/details/jstor-497887): pełniejsze wersje, jak wyjaśnia to [historyk sztuki Michael Quick](https://catalog.hathitrust.org/Record/002563669), mogły opisać dowolny kształt. W tekście z 1979 roku, podpisanym przez Lee Malone, teorie te nazwano zdyskredytowanymi. Malarze tacy jak George Bellows rzeczywiście korzystali z tego systemu.
+
+[[bellows]]
 
 Mówi się też, że tak pracował Henri Cartier-Bresson. Wikipedia powtarza to bez podania źródła. W wypowiedzi cytowanej przez pewne czasopismo ma on nadzieję, że „złota reguła” nigdy nie zostanie wytrawiona na matówce aparatu. Nie znaleziono żadnej jego wypowiedzi o symetrii dynamicznej.
 

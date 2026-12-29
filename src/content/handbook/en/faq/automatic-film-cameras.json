@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "q": "Which ISO film can I use in a point-and-shoot camera?",
+      "a": "Any speed that the camera can read from the cassette, and the light decides which one helps. In dim places a higher number needs less light and makes the flash reach further: for the O-Product, Olympus gives 4.5 m at ISO 100 and 9 m at ISO 400. The usual price is stronger grain ([film speed](handbook:film-speed)). Some cameras know only a few steps: the O-Product has 50, 100, 400 and 800, and its booklet does not say which one an ISO 200 film gets."
+    },
+    {
+      "q": "Why are photos from my compact film camera blurry?",
+      "a": "The subject may have been too near or outside the focus frame. The O-Product focuses from 0.65 m and the Canon Prima Mini II from 0.45 m, and nearer things stay soft. The O-Product's autofocus can also miss on shiny or black things and through glass. If the whole picture is smeared, the time may have been long: with the flash off, the Canon's can grow to 2 seconds."
+    },
+    {
+      "q": "Which batteries do old compact film cameras need?",
+      "a": "It depends on the model, so look in the manual or in the battery compartment. The Canon Prima Mini II takes one 3 volt CR123A battery. The Olympus O-Product takes two AAA batteries, and its flash has a battery compartment of its own. With weak batteries the motor may stop before the film is fully rewound."
+    },
+    {
+      "q": "Can I take the film out before it is finished?",
+      "a": "On both cameras described here, yes. The Olympus O-Product has a small rewind button that you press with the tip of a pen, and the motor stops by itself when the film is back in its cassette. Canon's page for the Prima Mini II also lists rewinding in the middle of a roll. Open the back only after the motor is silent."
+    }
+  ]
+}

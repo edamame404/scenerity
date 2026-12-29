@@ -42,7 +42,11 @@ In [uno studio del 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Ad
 
 [Uno storico descrive](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf) come i pittori occidentali tenessero paralleli i muri, e come nell’Ottocento molte persone negassero di vederli convergere.
 
+[[piazza]]
+
 Metti fianco a fianco due foto identiche della Torre di Pisa, e quella a destra sembra pendere di più. [Tre studiosi della visione](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf) lo spiegano così: ci aspettiamo che le torri viste dal basso convergano, perciò due torri che restano parallele sembrano allontanarsi l’una dall’altra. Non riferiscono nessuna prova fatta con osservatori.
+
+[[pisa]]
 
 ## Da provare
 

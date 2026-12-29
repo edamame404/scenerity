@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Why do my indoor photos look orange?",
+			"a": "Ordinary bulbs give orange light. Your eyes adjust to it, while the camera has to guess or be told. The preset for incandescent lamps adds blue and takes the orange away. A full correction can also remove the golden colour that lamps give an evening, so several makers offer an automatic mode that leaves some warmth."
+		},
+		{
+			"q": "Why are my photos blue?",
+			"a": "The cause can lie in the light or in a setting. Open shade on a sunny day gives bluish light, and the camera may not have corrected it. The setting for incandescent lamps also turns daylight photos blue if it is still on from indoors. The Shade and Cloudy presets add warmth."
+		},
+		{
+			"q": "Is auto white balance good enough?",
+			"a": "That depends on whether the photos have to match. In automatic mode the camera guesses from the scene, and photos of the same place can differ in colour. A preset stays the same from photo to photo, and it also stays when you walk from the street into a room."
+		},
+		{
+			"q": "Which white balance setting is for a cloudy day?",
+			"a": "The Cloudy preset is made for it and adds a little warmth. Shade adds more, and Daylight is meant for direct sun. You can also use a preset outside its own light: in the sun Shade turns a photo golden."
+		}
+	]
+}

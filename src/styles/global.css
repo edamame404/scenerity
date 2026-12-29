@@ -343,8 +343,8 @@ mark.hl { background: var(--hl-l, transparent); color: var(--hi-l, inherit); pad
 	padding: 0.2em 0.65em 0.26em; margin: 0 0 14px;
 }
 .prose h1 { margin-top: 14px; margin-bottom: 24px; }
-.prose h1::before, .lab-head h1::before { content: '> '; opacity: 0.6; }
-.prose h1::after, .lab-head h1::after { content: '_'; animation: blink 1.1s steps(1) infinite; }
+.prose h1::before, .lab-head h1::before { content: '> '; content: '> ' / ''; opacity: 0.6; }   /* the second form keeps the sign from screen readers */
+.prose h1::after, .lab-head h1::after { content: '_'; content: '_' / ''; animation: blink 1.1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .prose h1::after, .lab-head h1::after { animation: none; } }
 
@@ -634,3 +634,5 @@ html.wf-point body { cursor: help; }
 .tile img, .lightbox .pic img, .frame img, .prose img { -webkit-user-drag: none; user-drag: none; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; pointer-events: none; }
 .site-footer .rights { flex: 0 0 100%; order: 3; margin: 0; max-width: 62ch; text-transform: none; letter-spacing: 0.02em; }
 .grid .tile, .grid button.tile { background: var(--paper); }
+/* on paper: always dark text on white, because browsers leave the backgrounds out */
+@media print { :root, html[data-theme='dark'] { --paper: #fff; --card: #fff; --card-solid: #fff; --ink: #000; --title-ink: #000; --body-ink: #1f1f1f; --mute: #5a5a5a; --rule: #cfcfcf; } h1, .hb-author .name, .hb-chip:has(:checked), .chip, .an-main { background: none !important; color: #000 !important; } .fx, .mode { display: none !important; } h2, h3 { break-after: avoid; } }

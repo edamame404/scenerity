@@ -28,7 +28,7 @@ Les exemples ci-dessous viennent des pages des fabricants, lues le 28 décembre 
 
 - **Samsung :** désactiver l’optimiseur de scène dans les réglages de l’appareil photo donne une photo sans l’aide de l’IA, dit la page sur la Lune.
 - **iPhone, portrait :** l’effet peut être retiré après coup dans l’app Photos.
-- **iPhone, HDR :** sur les modèles iPhone 11 et 12 et sur le deuxième iPhone SE, on peut désactiver le HDR intelligent. La page d’Apple ne cite pas ce réglage pour les modèles suivants.
+- **iPhone, HDR :** sur les modèles iPhone 11 et 12 et sur le deuxième iPhone SE, on peut désactiver Smart HDR. La page d’Apple ne cite pas ce réglage pour les modèles suivants.
 
 Cherchez dans vos propres réglages des mots comme HDR, scène, retouche, beauté ou IA. Un réglage peut arrêter une étape et en laisser d’autres actives.
 

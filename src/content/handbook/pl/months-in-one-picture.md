@@ -2,6 +2,8 @@
 
 Solarigrafia, nazywana też solargrafią, zapisuje na jednym obrazie drogę słońca po niebie. Aparatem jest zwykle puszka po napoju z maleńką dziurką i bez obiektywu (aparat otworkowy). W środku leży arkusz czarno-białego papieru fotograficznego. Puszka stoi w jednym miejscu przez kilka dni albo miesięcy.
 
+[[sun-paths]]
+
 Silne światło samo przyciemnia ten papier, bez wywoływacza. Dzieje się to powoli, co pasuje do tak długiego naświetlania. Każdy słoneczny dzień dodaje jedną linię. Pojawiają się też budynki i drzewa, które stoją nieruchomo.
 
 [[moment]]
@@ -45,7 +47,7 @@ Zeskanuj go na skanerze płaskim, odwróć tony w pliku i, jeśli chcesz, zwięk
 - Częstym problemem jest woda. W jednym z obserwatoriów wilgoć często niszczyła zdjęcia, a papier się zwijał.
 - Według poradnika po ludziach nie zostaje ślad, chyba że stoją nieruchomo przez całe naświetlanie.
 
-W 2020 roku University of Hertfordshire poinformował o zdjęciu z tego obserwatorium, uważanym za najdłuższą ekspozycję, jaką kiedykolwiek wykonano. Regina Valkenborgh umieściła tam w 2012 roku puszkę po piwie i o niej zapomniano. Na zdjęciu widać 2953 łuki z ośmiu lat i jednego miesiąca.
+W 2020 roku University of Hertfordshire poinformował o zdjęciu z tego obserwatorium, uważanym za najdłuższą ekspozycję, jaką kiedykolwiek wykonano. [Regina Valkenborgh](https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can) umieściła tam w 2012 roku puszkę po piwie i o niej zapomniano. Na zdjęciu widać 2953 łuki z ośmiu lat i jednego miesiąca.
 
 ## Co wypróbować
 

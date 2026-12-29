@@ -19,11 +19,13 @@ La méthode porte sur un seul détail. Vous choisissez ce qui compte dans la pho
 - La méthode demande de la précision. Wikipédia mentionne une limite d’un millimètre sur une image au format A4, et signale que ce nombre n’a pas de source. C’est difficile à respecter à la prise de vue. À la retouche, on peut tracer les lignes par-dessus la photo.
 - Amener un détail sur une ligne à la retouche oblige à [recadrer](handbook:cropping). Le recadrage ci-dessus a 60 % des pixels de la photo publiée.
 - Quatre lignes couvrent une bonne partie de l’image. Dans une photo 3:2, environ 11 % de la surface se trouve à moins de 1 % de la largeur de l’une d’elles. Ce calcul a été fait pour cette page.
-- Il faut un détail à placer. Wikipédia cite le portrait et la publicité parmi les usages, et indique que les paysages et les bâtiments dépendent davantage de l’image entière ou de lignes comme l’horizon.
+- Il faut un détail à placer. Wikipédia le dit aussi, mais signale qu’une phrase à ce sujet n’a pas de source. Wikipédia cite le portrait et la publicité parmi les usages, et indique que les paysages et les bâtiments dépendent davantage de l’image entière ou de lignes comme l’horizon.
 
 ## Ce que l’on en sait
 
 [Westhoff a rapporté](https://en.wikipedia.org/wiki/Diagonal_method) que des détails importants se trouvent souvent sur ces lignes, par exemple les yeux et les mains dans des œuvres de Rembrandt. Wikipédia signale que l’affirmation sur Rembrandt n’a pas de source. Les articles de Westhoff lui-même, de 2007 et 2009, n’ont pas été lus pour cette page.
+
+[[rembrandt]]
 
 On n’a trouvé aucun test indépendant de la méthode, ni aucune étude qui demande aux gens s’ils préfèrent les photos composées ainsi. DPReview la montre sur deux versions tirées d’une même séance photo, et c’est le jugement personnel de l’auteur.
 

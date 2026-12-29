@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "Do cameras that print on receipt paper need ink?",
+      "a": "No, the paper itself turns dark where it is warmed. The printer has a row of tiny heaters, and the paper moves past them line by line. You need the right heat-sensitive rolls. A small receipt printer mostly prints black dots, and where many stand close together the eye sees grey."
+    },
+    {
+      "q": "How do I keep a photo on thermal paper from fading?",
+      "a": "You can slow it down, and a scan or a photo of the print keeps the picture itself. The University of Illinois says that thermal copies begin to darken and fade within five years even in good storage. [Ricoh, which makes such paper](https://www.rei.ricoh.com/technical-support/special-care-for-thermal-paper/), advises keeping it away from sunlight, strong fluorescent lamps, heat and water. Folders made of PVC are advised against too."
+    },
+    {
+      "q": "Is the thermal paper in a children's camera safe?",
+      "a": "We cannot say, because we found no test of the paper sold for children's cameras. Since 2020, thermal paper in the EU may hold at most 0.02 percent of bisphenol A (BPA), which amounts to a ban. The German risk institute BfR says that substitutes such as bisphenol S have been studied less. The maker can be asked which substance its rolls contain."
+    },
+    {
+      "q": "Is it dangerous to take a disposable camera apart?",
+      "a": "Yes, the flash inside can give you a painful shock. The University of Colorado warns that its capacitor, the part that stores electricity, charges to over 300 volts and can hold the charge after the battery is out. Leave the case closed."
+    },
+    {
+      "q": "How good are the photos from a Kodak Charmera?",
+      "a": "They are small: 1440 by 1080 points, or 1.6 megapixels, according to [Wikipedia](https://en.wikipedia.org/wiki/Kodak_Charmera). The sensor is of the small 1/4 inch type, and the lens has a fixed opening of f/2.4. For comparison, the Fujifilm X-T3 records about 26 megapixels. We have not tried the camera."
+    }
+  ]
+}

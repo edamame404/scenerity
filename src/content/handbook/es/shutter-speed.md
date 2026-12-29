@@ -22,9 +22,13 @@ Un mismo tiempo puede congelar una cosa y dejar movida otra. El rastro se alarga
 
 **Seguir al motivo (barrido).** Gira la cámara acompañando a un ciclista mientras el obturador está abierto. El ciclista conserva parte del detalle, y el fondo se convierte en franjas. El tiempo depende de la velocidad: para un coche de carreras puede bastar alrededor de 1/250, mientras que un corredor puede necesitar alrededor de 1/40.
 
+[[cyclist]]
+
 **Moverla a propósito (movimiento intencionado de la cámara, ICM).** Balancea, gira o sacude la cámara durante la foto. Los árboles se vuelven franjas y las farolas dibujan líneas. Son habituales los tiempos entre 1/20 y 1/2.
 
-No consta que ninguna foto de este sitio se haya hecho de una de estas dos maneras. La siguiente se acerca al barrido: la cámara y el espejo viajan juntos.
+[[bluebells]]
+
+La foto siguiente, de la autora de este sitio, se acerca al barrido: la cámara y el espejo viajan juntos.
 
 [[mirror]]
 

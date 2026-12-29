@@ -1,5 +1,5 @@
 {
-	"_source": "05bdfd428bef",
+	"_source": "394e6694faa1",
 	"title": "Grupos, números impares y cercanía",
 	"summary": "Las cosas que están juntas o se parecen se ven como un solo grupo. La regla de los impares se puso a prueba en un estudio grande, con comida en un plato, y allí no se confirmó.",
 	"figures.close.items.0.label": "Tres cisnes",
@@ -19,5 +19,7 @@
 	"figures.hearts.steps.1.alt": "La misma pared con el encuadre desplazado hacia la izquierda. Solo quedan el corazón crema y el azul, que está casi en el borde derecho.",
 	"figures.hearts.steps.1.note": "El corazón rojo queda fuera del encuadre. El hueco entre los corazones es pequeño, por eso el azul está ahora casi en el borde.",
 	"figures.hearts.edit": "dos recortes de la misma foto, ambos del mismo tamaño. Cada uno conserva el 21 % de la foto publicada.",
-	"figures.hearts.caption": "Tres corazones y dos. El número no es lo único que cambia, porque los corazones también se desplazan hacia la derecha y a la izquierda aparece un trozo de pared sin corazones."
+	"figures.hearts.caption": "Tres corazones y dos. El número no es lo único que cambia, porque los corazones también se desplazan hacia la derecha y a la izquierda aparece un trozo de pared sin corazones.",
+	"figures.scallops.alt": "Ocho platos blancos en dos filas, con cuatro vieiras doradas a la sartén en cada plato de arriba y tres en cada plato de abajo. Las columnas llevan las letras de la A a la D. En A y B las vieiras forman una línea vertical, y en C y D, un grupo suelto. Los platos son cuadrados en A y C, y redondos en B y D.",
+	"figures.scallops.caption": "Las imágenes del primer experimento. La gente comparaba el plato de arriba y el de abajo de una misma columna, y el tres solo ganó en la columna B. Las vieiras y los platos se fotografiaron y después se juntaron en un ordenador."
 }

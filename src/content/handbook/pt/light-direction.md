@@ -31,6 +31,8 @@ O olho gosta de supor que a luz vem de cima. Vire de cabeça para baixo uma foto
 
 **Luz de baixo** (luz inferior) inverte isso. As faces de baixo ficam claras, e as sombras sobem. Ao ar livre, em geral é luz devolvida pelo chão ou pela água. Dentro de casa, pode ser uma vela ou uma tela sobre a mesa. Joseph Wright pintou [uma cena noturna iluminada por uma única vela](https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump), escondida na mesa, no meio das pessoas.
 
+[[candle]]
+
 **Luz de trás** (contraluz) deixa na sombra o lado que você vê. Uma coisa maciça pode virar uma forma escura (silhueta). Folhas, cabelos, tecidos finos e água podem brilhar ou ganhar uma borda clara (luz de contorno).
 
 [[behind]]

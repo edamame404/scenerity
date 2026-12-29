@@ -1,0 +1,25 @@
+{
+	"_source": "814bf4bcc901",
+	"items": [
+		{
+			"q": "¿Por qué una parte de mi foto sale naranja y otra azul?",
+			"a": "En la foto se juntan dos tipos de luz, por ejemplo una lámpara anaranjada y la luz azulada de una ventana. El balance de blancos tiene un solo ajuste para todo el encuadre, así que al menos una de las luces conserva su tinte. Tus ojos se adaptan, y por eso una hoja de papel blanco te parece blanca en los dos sitios."
+		},
+		{
+			"q": "¿Cómo igualo el color del flash al de las lámparas de una habitación?",
+			"a": "Pon una lámina naranja (gel) sobre el flash, y su color se acercará al de la lámpara. En Nikon, el ajuste para flash corresponde a unos 5400 kelvin, y el de las bombillas incandescentes, a unos 3000. El kelvin es el número que indica el color de la luz, y uno más bajo es más naranja. La lámina deja menos luz para la foto."
+		},
+		{
+			"q": "¿Ajusto el balance de blancos para la lámpara o para la ventana?",
+			"a": "Depende de qué luz quieras que se vea neutra. Si lo ajustas para la lámpara, las cosas que están junto a la ventana se ven azules. Si lo ajustas para la ventana, la lámpara brilla en amarillo o naranja. En un estudio de 2016 con 39 personas, casi el 80 % de las elecciones fue para la versión ajustada para la luz exterior, con la habitación cálida."
+		},
+		{
+			"q": "¿Se pueden corregir dos colores de luz en una misma foto?",
+			"a": "Sí, algunos programas de edición permiten ajustar el balance de blancos de una sola [zona seleccionada](handbook:local-edits), y darktable es uno de ellos. Lleva tiempo. Donde las dos luces se mezclan en una misma pared o una misma cara, puede notarse el límite de la zona seleccionada."
+		},
+		{
+			"q": "¿Por qué desaparecen los colores bajo las farolas amarillas?",
+			"a": "Las farolas antiguas de sodio de baja presión dan casi un solo color, un amarillo anaranjado. Un abrigo azul y uno verde se distinguen entonces sobre todo por su claridad. El balance de blancos no puede devolver esos colores, porque la luz no los llevaba."
+		}
+	]
+}

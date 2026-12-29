@@ -2,6 +2,8 @@
 
 Solargrafie, auch Solarigrafie geschrieben, zeichnet den Weg der Sonne über den Himmel in einem einzigen Bild auf. Die Kamera ist meist eine Getränkedose mit einem winzigen Loch und ohne Objektiv (Lochkamera). Darin liegt ein Blatt Schwarz-Weiß-Fotopapier. Die Dose bleibt Tage oder Monate an einem Ort.
 
+[[sun-paths]]
+
 Starkes Licht schwärzt dieses Papier von selbst, ohne Entwickler. Das geht langsam, und das passt zu einer so langen Belichtung. Jeder sonnige Tag fügt eine Linie hinzu. Auch Gebäude und Bäume erscheinen, denn sie stehen still.
 
 [[moment]]
@@ -45,7 +47,7 @@ Scannen Sie es auf einem Flachbettscanner, kehren Sie in der Datei Hell und Dunk
 - Wasser ist ein häufiges Problem. An einer Sternwarte machte Feuchtigkeit oft Bilder unbrauchbar, und das Papier rollte sich ein.
 - Menschen hinterlassen laut Anleitung keine Spur, es sei denn, sie halten während der ganzen Belichtung still.
 
-2020 berichtete die University of Hertfordshire von einem Bild aus dieser Sternwarte, das als die längste je aufgenommene Belichtung gilt. Regina Valkenborgh hatte 2012 eine Bierdose angebracht, und sie wurde vergessen. Das Bild zeigt 2.953 Bögen aus acht Jahren und einem Monat.
+2020 berichtete die University of Hertfordshire von einem Bild aus dieser Sternwarte, das als die längste je aufgenommene Belichtung gilt. [Regina Valkenborgh](https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can) hatte 2012 eine Bierdose angebracht, und sie wurde vergessen. Das Bild zeigt 2.953 Bögen aus acht Jahren und einem Monat.
 
 ## Zum Ausprobieren
 

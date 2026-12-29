@@ -40,6 +40,8 @@ La regla de los impares dice que tres o cinco motivos son más interesantes que 
 
 La regla de los impares se puso a prueba en [un estudio grande](https://pmc.ncbi.nlm.nih.gov/articles/PMC4734449/), con imágenes de vieiras en un plato. En el primero de siete experimentos, 1816 personas eligieron entre tres y cuatro. El tres solo ganó cuando las vieiras formaban una línea vertical en un plato redondo. En la mayoría de los experimentos posteriores se eligió más a menudo el cuatro. En el último, 100 personas vieron platos con entre una y seis vieiras. Tendieron a elegir el plato que tenía más, y que el número fuera par o impar no influyó. Los autores no encontraron una preferencia constante por ninguno de los dos. No se ha encontrado ninguna prueba con fotografías de otros motivos.
 
+[[scallops]]
+
 [En Berkeley se estudió](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/) a qué distancia le gusta a la gente que estén las cosas, en experimentos pequeños con imágenes de dos objetos. En el primero, 18 estudiantes colocaron un objeto al lado de otro donde más les gustaba. Las cosas relacionadas, como una tarta y una botella de vino, quedaron más juntas que las que no tenían relación. Casi nunca se colocaron de modo que un objeto tapara al otro. En otro, 20 personas eligieron entre imágenes ya hechas. Prefirieron que los objetos relacionados estuvieran juntos. Con los objetos sin relación, el hueco más ancho ganó en dos series de cuatro, y en las otras dos no hubo una preferencia clara.
 
 ## Para probar

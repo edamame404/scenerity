@@ -22,6 +22,8 @@ An interpretation is a claim with a reason: "I think this is a joke about work, 
 
 Teaching sheets for old photographs ask this too. The Library of Congress asks why an image was made and who its audience was. The US National Archives asks who took it, when, and why.
 
+[[mill]]
+
 The answers may be in a caption, in an album, or in [the data inside the file](handbook:photo-data). If one cannot be found, write "not known".
 
 [[company]]
@@ -45,6 +47,8 @@ The answers may be in a caption, in an album, or in [the data inside the file](h
 [In one experiment](https://www.cogpsych.uni-konstanz.de/pdf/Thomes&Hubner_2014.pdf), 62 psychology students looked at 12 black and white photos, half with a one-word title and half marked "untitled". With a title, they found the photos more meaningful, felt they understood them better and had more thoughts about them. They also ranked titled photos a little higher. The effect on feelings was smaller.
 
 [In another study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7141085/), 42 people looked at eight paintings, and one group read a description before each one. In that group, 68 percent believed it had changed how they looked. The way the eyes moved from part to part differed for only one painting, an abstract one, and even there the difference was uncertain.
+
+[[painting]]
 
 The sheets named above are teaching tools, and the pages read for this article report no test of them. For this article, no study was found that tested whether describing first leads to a different reading.
 

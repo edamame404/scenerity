@@ -28,7 +28,7 @@
 	"deg": "{a}°, {k} % des Fotos bleiben",
 	"reset": "Wie veröffentlicht",
 	"drawn": "Linien für diesen Artikel gezeichnet.",
-	"edited": "Für diesen Artikel bearbeitet, das Originalfoto ist unverändert:",
+	"edited": "Für diesen Artikel bearbeitet, das Original ist unverändert:",
 	"from": "Album",
 	"ev": "Belichtungskorrektur {v} EV",
 	"raw": "Für diesen Artikel aus der RAW-Datei entwickelt",
@@ -95,5 +95,10 @@
 	"near": "Nichts zu „{q}“ gefunden. Artikel mit einem ähnlichen Wort: {n}",
 	"part": "Durchsucht wurden nur Überschriften und Kurztexte, weil der Rest nicht geladen werden konnte.",
 	"clear": "Löschen",
-	"more": "Alle {n} anzeigen"
+	"more": "Alle {n} anzeigen",
+	"faq": "Fragen und Antworten",
+	"author": "Über die Autorin",
+	"bio": "Ich bin Kristina. In Odesa habe ich mehrere Jahre als Korrespondentin beim Fernsehsender Suspilne gearbeitet und angefangen, mich für Fotografie zu interessieren. Ich fotografiere analog und digital und lerne Fotografie im Selbststudium. Die Beispiele im Handbuch sind meine eigenen Fotos, außer eine Bildunterschrift nennt jemand anderen.",
+	"aboutMore": "Mehr über mich",
+	"updated": "Aktualisiert am {d}"
 }

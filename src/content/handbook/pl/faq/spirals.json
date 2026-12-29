@@ -1,0 +1,21 @@
+{
+	"_source": "1d0f8bb8819d",
+	"items": [
+		{
+			"q": "Jak odróżnić na zdjęciu spiralę równomierną od rosnącej?",
+			"a": "Porównaj odstępy między zwojami wzdłuż jednej prostej linii od środka. W spirali równomiernej (Archimedesa), na przykład w zrolowanym dywanie, odstępy są stałe. W rosnącej (logarytmicznej) każdy zwój jest szerszy od poprzedniego tyle samo razy. Żeby to sprawdzić, trzeba mieć w kadrze więcej niż dwa pełne obroty."
+		},
+		{
+			"q": "Czy kręcone schody to naprawdę spirala?",
+			"a": "W ścisłym sensie nie: to linia śrubowa (helisa), czyli krzywa sprężyny, bo obraca się i jednocześnie wznosi. W matematyce spirala jest płaska, a [schody zbudowane w ten sposób](https://en.wikipedia.org/wiki/Spiral_stairs) nie nadawałyby się do wchodzenia. Na zdjęciu zrobionym prosto wzdłuż osi schody rzeczywiście spłaszczają się w prawdziwą spiralę, bo dalsze zwoje wydają się mniejsze."
+		},
+		{
+			"q": "Jak sfotografować kręcone schody, żeby było widać spiralę?",
+			"a": "Spiralę widać, gdy aparat patrzy prosto wzdłuż osi schodów, z podłogi w górę albo z góry w dół. Krok w bok sprawia, że krzywa robi się niesymetryczna, i może zasłonić jej część. Taki widok często oznacza położenie się na podłodze albo wychylenie przez poręcz."
+		},
+		{
+			"q": "Które spirale podobają się ludziom najbardziej?",
+			"a": "Gusty się różnią i żaden rodzaj nie wysunął się na prowadzenie. Gdy [118 osób oceniało narysowane spirale](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 33 wolały równomierne, 45 wolało złote i inne szybko rosnące, a 40 robiło między nimi mniejszą różnicę. Były to same linie na białym tle. Nie znaleziono badania dotyczącego zdjęć prawdziwych spiral."
+		}
+	]
+}

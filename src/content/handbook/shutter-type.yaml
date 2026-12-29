@@ -42,6 +42,13 @@ figures:
     caption:
       en: The dashed curves are calculated. They show two blades that turn clockwise by 120 degrees while the picture is read from top to bottom. This turn is exaggerated to make the bend easy to see. The blades in the photo are straight.
       uk: Штрихові криві обчислено. Вони показують дві лопаті, які повертаються за годинниковою стрілкою на 120 градусів, поки знімок читається згори вниз. Поворот перебільшено, щоб вигин було легко помітити. На самому фото лопаті прямі.
+  sign:
+    kind: photo
+    image: work:hendrixhammer-leaning-sign
+    alt: { en: "A road sign on a grey post, close to the camera. The post leans, and its top is far to the left of its foot. Behind it are heaps of earth, trees and a low grey building with upright walls, under a blue sky.", uk: "Дорожній знак на сірому стовпі близько до камери. Стовп нахилений, і його верх значно лівіше, ніж низ. За ним купи землі, дерева й невисока сіра будівля з вертикальними стінами під синім небом." }
+    caption:
+      en: The post of the road sign leans, and the building far behind it stands upright. The photographer writes that the photo was taken while driving past and that the rolling shutter makes the sign look tilted. The post leans even at a very short shutter time, about 1/3400 of a second according to the data in the photo file.
+      uk: Стовп дорожнього знака нахилений, а будівля далеко за ним стоїть рівно. Фотограф пише, що знімав, проїжджаючи повз, і що нахиленим знак здається через rolling shutter. Стовп нахилений навіть на дуже короткій витримці, за даними файлу близько 1/3400 секунди.
 sources:
   - { name: "Canon EOS R6 Mark II manual: shutter mode", url: "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-1_0370.html" }
   - { name: "Canon EOS R6 Mark II: specifications, shutter and flash speeds", url: "https://cam.start.canon/en/C012/manual/html/UG-10_Reference_0100.html" }
@@ -56,6 +63,7 @@ sources:
   - { name: "Canon EOS R System brochure: shutter durability of the EOS R3", url: "https://asia.canon/media/document/2024/01/23/8d7bc5b0e6d54fe892e26e476678bfdc_EOS+R+System+Brochure.pdf" }
   - { name: "Shrbený and others, 2026: rolling shutter and the speed of meteors (preprint)", url: "https://arxiv.org/abs/2608.28304" }
   - { name: "Bai and Reibman, 2017: distortions in still pictures from first-person videos, 50 people", url: "https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf" }
+  - { name: "HendrixHammer, 2016: rolling shutter effect on a road sign, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Rolling-shutter_effect_on_road_sign.jpg" }
   - { name: "Fstoppers: leaf shutter and focal plane shutter", url: "https://fstoppers.com/education/what-leaf-shutter-vs-focal-plane-shutter-903092" }
   - { name: "Hasselblad X2D 100C: flash with the shutter in the lens", url: "https://www.hasselblad.com/x-system/x2d-100c/" }
   - { name: "Fujifilm UK: what is sync speed, curtains and the X100 models", url: "https://www.fujifilm-x.com/en-gb/learning-centre/what-is-sync-speed/" }

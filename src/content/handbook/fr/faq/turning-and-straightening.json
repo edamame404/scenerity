@@ -1,0 +1,25 @@
+{
+	"_source": "d1bc70a1b727",
+	"items": [
+		{
+			"q": "Quelle partie de ma photo est perdue quand je la redresse ?",
+			"a": "Plus l’angle est grand, plus on coupe, parce qu’une photo tournée n’entre plus dans son ancien cadre. À format égal, une rotation de 5 degrés laisse environ 79 % d’une photo 3:2 et environ 85 % d’une photo carrée. Le lac de cet article a été tourné de 1,45 degré et a gardé environ 93 % de sa surface."
+		},
+		{
+			"q": "Faire pivoter une photo réduit-il sa qualité ?",
+			"a": "Cela dépend de l’angle. Une rotation d’exactement 90 degrés déplace les pixels et ne coupe rien. Une rotation de quelques degrés coupe les coins, et le logiciel calcule de nouveaux pixels à partir de leurs voisins (interpolation). Selon le manuel de GIMP, c’est la méthode choisie qui détermine la qualité."
+		},
+		{
+			"q": "Pourquoi ma photo s’affiche-t-elle couchée sur le côté ?",
+			"a": "Elle a probablement été prise avec l’appareil tenu verticalement. Une rotation de 90 degrés remet l’image à l’endroit et ne coupe rien. Certains logiciels, comme darktable, lisent l’orientation dans [les informations du fichier](handbook:photo-data) et tournent la photo d’eux-mêmes."
+		},
+		{
+			"q": "Peut-on redresser une photo sans couper les coins ?",
+			"a": "Certains logiciels peuvent garder l’image entière et remplir de noir les coins vides. D’habitude, les coins sont coupés, parce qu’un rectangle que l’on a tourné n’entre plus dans son ancien cadre. Si vous pensez faire pivoter une photo plus tard, vous pouvez laisser plus de place autour du sujet en la prenant."
+		},
+		{
+			"q": "Qu’est-ce qui change quand on retourne une photo en miroir ?",
+			"a": "La gauche et la droite sont échangées, et rien n’est coupé : les lettres se lisent à l’envers, les horloges tournent dans l’autre sens et une rue tourne de l’autre côté. Dans une étude, 75 personnes ont noté des images une par une, et l’effet miroir n’y a rien changé pour elles. Quand 68 personnes ont vu les deux versions côte à côte, leurs choix penchaient un peu vers le sens dans lequel elles lisent. Pour celles qui lisent de droite à gauche, c’était moins certain."
+		}
+	]
+}

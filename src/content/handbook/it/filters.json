@@ -1,7 +1,12 @@
 {
-	"_source": "dba5bdf42468",
+	"_source": "417a3cde526a",
 	"title": "Filtri sull’obiettivo",
 	"summary": "Un vetro davanti all’obiettivo che cambia la luce prima che la fotocamera la registri. Un polarizzatore riduce alcuni riflessi, un filtro scuro permette un tempo più lungo.",
+	"figures.mudflats.items.0.label": "Filtro girato in modo che i riflessi restino",
+	"figures.mudflats.items.0.alt": "Una distesa di fango bagnato sotto un cielo grigio, attraversata da un canale che forma una curva. Le sponde del canale brillano di bianco e il fango intorno appare grigio.",
+	"figures.mudflats.items.1.label": "Filtro girato in modo che i riflessi si riducano",
+	"figures.mudflats.items.1.alt": "La stessa veduta. Le sponde del canale ora sono per lo più marroni, con solchi scuri e solo piccoli punti luminosi. Anche l’acqua in primo piano appare marrone.",
+	"figures.mudflats.caption": "La stessa veduta, fotografata due volte nel giro di pochi secondi, entrambe le volte attraverso un polarizzatore che nel frattempo è stato girato. Per la foto con meno riflessi le impostazioni della fotocamera hanno fatto entrare circa il doppio della luce, quindi la differenza di luminosità non dipende solo dal filtro. Anche l’inquadratura cambia un po’.",
 	"figures.fish.items.0.label": "Sotto un riflesso",
 	"figures.fish.items.0.note": "Il riflesso chiaro copre il pesce, che appare di un colore pallido.",
 	"figures.fish.items.0.alt": "Un pesce arancione pallido sott’acqua, coperto da un riflesso grigio chiaro. Un riquadro segna il pesce, a sinistra del centro.",

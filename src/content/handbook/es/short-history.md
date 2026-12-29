@@ -12,6 +12,8 @@ La fotografía más antigua que se conserva hecha con una cámara es de Joseph N
 
 **Conservar una imagen nítida (anunciado en 1839).** La imagen de Louis Daguerre sobre una placa plateada, el daguerrotipo, era muy nítida y se hizo popular para los retratos.
 
+[[daguerre]]
+
 **Hacer copias (patentado en 1841).** El calotipo de William Henry Fox Talbot usaba un negativo de papel. De uno solo se podían sacar muchas copias.
 
 **Tener a la vez detalle fino y copias (presentado en 1851).** Frederick Scott Archer cubrió el vidrio con un líquido pegajoso, el colodión. Había que exponer y revelar la placa en unos 15 minutos, mientras seguía húmeda, así que los fotógrafos llevaban consigo una tienda o un carro oscuros.

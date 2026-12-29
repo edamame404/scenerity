@@ -6,6 +6,8 @@ Una foto si può stampare quante volte si vuole. Una stampa a tiratura limitata 
 
 L’usanza viene dalla grafica d’arte (incisioni, litografie). La fotografa Jeanine Michna-Bales colloca il suo arrivo nella fotografia negli anni Settanta e Ottanta del Novecento.
 
+[[signac]]
+
 ## Che cosa vogliono dire i segni
 
 - **2/20** è la stampa numero due di una tiratura di venti al massimo.
@@ -36,7 +38,7 @@ Questa non è una consulenza legale. I testi sono stati letti il 28 dicembre 202
 
 **Francia, solo per l’imposta sulle vendite (IVA).** Una fotografia vale come opera d’arte se l’autore l’ha scattata, l’ha stampata o ne ha seguito la stampa, l’ha firmata e l’ha numerata entro il limite di trenta copie. Questa versione è del 20 marzo 2024.
 
-Nel 2013 un tribunale di New York ha respinto la richiesta di un acquirente dopo che il fotografo William Eggleston aveva stampato di nuovo le stesse immagini, in un altro formato e con un altro metodo. Secondo il Center for Art Law, per il tribunale i numeri non promettevano che non sarebbe seguita un’altra tiratura. L’acquirente si era basato su un articolo della legge diverso da quello descritto sopra.
+Nel 2013 un tribunale di New York ha respinto la richiesta di un acquirente dopo che il fotografo [William Eggleston](https://collections.vam.ac.uk/item/O82652/tricycle-memphis-photograph-eggleston-william/) aveva stampato di nuovo le stesse immagini, in un altro formato e con un altro metodo. Secondo il Center for Art Law, per il tribunale i numeri non promettevano che non sarebbe seguita un’altra tiratura. L’acquirente si era basato su un articolo della legge diverso da quello descritto sopra.
 
 Non è stata letta nessuna legge sulle tirature per l’Ucraina o per altri paesi.
 

@@ -9,7 +9,11 @@ Zegnij tęczę w pierścień, połącz jej dwa końce purpurą, a otrzymasz koł
 
 [[close]]
 
-Istnieje więcej niż jedno koło. Na kole malarzy naprzeciw czerwonego leży zielony, naprzeciw niebieskiego pomarańczowy, a naprzeciw żółtego fioletowy. Na kole ekranów naprzeciw czerwonego leży cyjan, naprzeciw zielonego magenta, a naprzeciw niebieskiego żółty. Kolory kurtki i szafy na następnym zdjęciu są zbliżone do tej ostatniej pary.
+Istnieje więcej niż jedno koło. Na kole malarzy naprzeciw czerwonego leży zielony, naprzeciw niebieskiego pomarańczowy, a naprzeciw żółtego fioletowy.
+
+[[chevreul]]
+
+Na kole ekranów naprzeciw czerwonego leży cyjan, naprzeciw zielonego magenta, a naprzeciw niebieskiego żółty. Kolory kurtki i szafy na następnym zdjęciu są zbliżone do tej ostatniej pary.
 
 [[opposite]]
 
@@ -43,6 +47,8 @@ Dwa badania zwykłych par kolorów wskazują w różnych kierunkach.
 Gdy ludzie [dobierali kolory do okładek albumów](https://palmerlab.berkeley.edu/Harmony.html), dla zespołów o nazwach takich jak Peace (pokój) woleli pary harmonijne, a dla zespołów o nazwach takich jak Chaos pary gryzące się. Przeczytano tylko streszczenie na stronie laboratorium, w którym nie podano liczby osób.
 
 O całych obrazach wiadomo mniej. [W 2011 roku metoda komputerowa](https://doi.org/10.1109/CVPR.2011.5995539), która uwzględniała harmonię kolorów na zdjęciach, przewidywała oceny ludzi lepiej niż starsze metody. [W 2021 roku pokazywano ludziom obrazy malarskie](https://doi.org/10.1016/j.visres.2021.03.010) i sceny przyrodnicze, w których wszystkie kolory obrócono razem na kole. Zwykle woleli wersje bliskie oryginałowi. Z tych dwóch prac przeczytano tylko streszczenia. Nie znaleziono badania, w którym ludzie porównywaliby wymienione wyżej układy na całych fotografiach.
+
+[[turned]]
 
 ## Co wypróbować
 

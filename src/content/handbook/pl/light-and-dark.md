@@ -60,6 +60,8 @@ Przenieśmy teraz białą rzecz w otwarty cień, gdzie jest jedna ósma światł
 
 Na miejscu łatwo tego nie zauważyć. Na [znanym obrazku](https://www.illusionsindex.org/ir/20-checkershadow) jasne pole w cieniu i ciemne pole w świetle mają dokładnie tę samą szarość, a jasne i tak wydaje się jaśniejsze. Oczy częściowo pomijają cień. Aparat zapisuje światło takie, jakie do niego dociera, więc scena, która wydawała się równa, może wyjść na zdjęciu jako jasne i ciemne plamy. Przejście od oka do aparatu to nasze własne rozumowanie.
 
+[[checkerboard]]
+
 ## Ekspozycja decyduje, która część zachowa szczegóły
 
 Gdy słońce i cień różnią się zbyt mocno jak na jedno zdjęcie, o tym, co pozostanie widoczne, decyduje ilość światła, jaką dostanie ([ekspozycja](handbook:exposure)):
@@ -77,6 +79,8 @@ Wybór ten przesuwa to, co aparat [mierzy](handbook:metering), a [histogram](han
 Ciemne zdjęcie może przywodzić na myśl noc, tajemnicę lub smutek, a jasne powietrze i spokój. Bywa też odwrotnie: ciemność może się wydawać ciepła lub cicha, a bardzo jasne zdjęcie puste. Tate opisuje, jak Roy DeCarava robił odbitki w [najciemniejszych tonach](https://www.tate.org.uk/visit/tate-modern/display/in-the-studio/poetics-of-blackness), które skłaniają, żeby zwolnić i się przyjrzeć.
 
 Malarze mają własne słowo na mocną grę światła i ciemności: [światłocień](https://www.tate.org.uk/art/art-terms/c/chiaroscuro), po włosku chiaroscuro, czyli „jasno-ciemno”. Na obrazie Gerrita van Honthorsta [Christ before the High Priest](https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest) (Chrystus przed arcykapłanem) jedna świeca oświetla dwie twarze i niewiele więcej.
+
+[[candle]]
 
 ## Jakim kosztem
 

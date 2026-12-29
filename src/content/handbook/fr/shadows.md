@@ -62,6 +62,8 @@ Les stores, les balustrades, les feuilles et la dentelle posent un motif sur ce 
 
 Sous les arbres, les taches de lumière sont souvent rondes, alors que les trous entre les feuilles ne le sont pas. Chaque petit trou agit comme celui d’un [sténopé](handbook:pinhole-camera), et [chaque tache est une image du soleil](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). Sur une surface inclinée, elle devient un ovale. Pendant une éclipse partielle, les taches [se changent en croissants](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Un trou à 5 mètres de hauteur donne une tache d’environ 7 centimètres sur 9 sur un sol horizontal, avec le soleil à 45 degrés (notre calcul pour un trou minuscule). Le soleil avance de sa propre largeur en deux minutes environ, et les taches se déplacent avec lui.
 
+[[eclipse]]
+
 Les ouvertures plus grandes, comme les carreaux d’une fenêtre, gardent davantage leur propre forme quand le mur est proche.
 
 [[patterns]]
@@ -70,7 +72,9 @@ Les ouvertures plus grandes, comme les carreaux d’une fenêtre, gardent davant
 
 **Sur un visage,** une ombre peut cacher les yeux, par exemple sous le bord d’un chapeau, ou couper le visage en deux. Les taches de soleil à travers les feuilles rendent certaines parties très claires et d’autres sombres. [Un enseignant les évite](https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/), parce qu’elles sont difficiles à effacer à la retouche. Elles peuvent aussi être la raison d’être de l’image. Un pas de côté ou un mouvement de la tête déplace la limite.
 
-**Votre propre ombre** entre le plus facilement dans le cadre quand le soleil est bas derrière vous et que l’objectif est un grand angle. Vous pouvez l’éviter en faisant un pas de côté, en vous accroupissant, en vous plaçant dans une autre ombre ou en prenant une focale plus longue depuis plus loin. Lee Friedlander a fait l’inverse : dans les années 1960, il [a réalisé des autoportraits](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) aux ombres et aux reflets bien visibles, qui passaient pour des erreurs d’amateur.
+**Votre propre ombre** entre le plus facilement dans le cadre quand le soleil est bas derrière vous et que l’objectif est un grand angle. Vous pouvez l’éviter en faisant un pas de côté, en vous accroupissant, en vous plaçant dans une autre ombre ou en prenant une focale plus longue depuis plus loin. [Lee Friedlander](https://fundacionmapfre.org/en/art-and-culture/collections/lee-friedlander/new-york-city-04) a fait l’inverse : dans les années 1960, il [a réalisé des autoportraits](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) aux ombres et aux reflets bien visibles, qui passaient pour des erreurs d’amateur.
+
+[[own]]
 
 ## Plusieurs lampes, et la nuit
 

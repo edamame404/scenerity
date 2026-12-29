@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "How does portrait mode work?",
+			"a": "The program finds the subject, estimates how far away everything else is and blurs the far parts more. This estimate is called a depth map. Some programs only separate a person from the rest and blur the rest. The camera's own [depth of field](handbook:depth-of-field) needs no estimate, and it has to be chosen before the shot."
+		},
+		{
+			"q": "Why does portrait mode blur hair or glasses?",
+			"a": "The program only estimates the distance, so fine things can end up on the wrong side of the border. Thin branches and gaps between fingers have the same problem. On an iPhone you can make the blur weaker later or switch the effect off for that photo."
+		},
+		{
+			"q": "How do I remove dark corners from a photo?",
+			"a": "An editing program can lighten the corners with the vignette control, the same one that darkens them. Dark corners can come from the lens itself, as [traits of a lens](handbook:lens-traits) explains. Cropping the edges takes the darkest part away too. If the corners become lighter than the middle, they can look like a pale mist."
+		},
+		{
+			"q": "Does a vignette draw the eye to the middle?",
+			"a": "That advice comes from practice, and no study was found that measured it. Blur has been studied: in a paper from 2013 people looked sooner and more often at a sharp place than at a blurred one. Dark corners also darken whatever stands there, for example a face at the edge of a group."
+		}
+	]
+}

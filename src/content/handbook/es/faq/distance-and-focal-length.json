@@ -1,0 +1,25 @@
+{
+	"_source": "547903d400b6",
+	"items": [
+		{
+			"q": "¿Existe de verdad la compresión del teleobjetivo?",
+			"a": "Sí, en muchas fotos hechas con teleobjetivo las cosas lejanas parecen estar muy juntas, y la causa es la distancia a la que te pones. Desde un mismo sitio, el zoom hace crecer a la vez lo cercano y lo lejano, así que el tamaño de lo uno respecto a lo otro sigue igual. Puedes comprobarlo: haz una foto amplia y otra con teleobjetivo sin moverte del sitio, y luego recorta la amplia para que coincida."
+		},
+		{
+			"q": "¿Por qué me sale la nariz tan grande en los selfis?",
+			"a": "Porque el teléfono está muy cerca, y la nariz es lo más próximo al objetivo. De cerca, lo más próximo se ve grande y todo lo que hay detrás, pequeño. En [un estudio](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301), las caras de 18 hombres se valoraron como algo menos atractivas y menos dignas de confianza cuando se fotografiaron desde 45 centímetros que desde 135."
+		},
+		{
+			"q": "¿Cambia la distancia focal el aspecto de una cara?",
+			"a": "Sí, a través de la distancia: con un teleobjetivo retrocedes para que la cabeza conserve el mismo tamaño, y entonces las partes cercanas y lejanas de la cara se diferencian menos en tamaño. En [un estudio](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) se fotografió así a 45 personas con 50, 85 y 105 milímetros. La versión de 50 milímetros, hecha desde más cerca, fue la que los estudiantes eligieron menos veces como la más atractiva."
+		},
+		{
+			"q": "¿Qué muestra un objetivo de 50 mm en una cámara de sensor más pequeño?",
+			"a": "En una cámara con un factor de recorte de 1,5 muestra más o menos lo mismo que un objetivo de 75 mm en una de formato completo. Ese número sale de multiplicar la distancia focal por el factor de recorte. El objetivo en sí no cambia, y el sensor más pequeño recoge solo la parte central de su imagen."
+		},
+		{
+			"q": "¿Es lo mismo recortar que usar el zoom?",
+			"a": "En parte: desde el mismo sitio, los dos muestran las cosas cercanas y lejanas con el mismo tamaño unas respecto a otras. Un recorte tiene menos píxeles, los puntitos de los que está hecha una foto. Recortar una foto de 18 mm hasta la vista de un objetivo de 55 mm conserva alrededor del 11 % de la imagen. Y de una foto estrecha no se puede sacar una vista más amplia."
+		}
+	]
+}

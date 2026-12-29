@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "What is the slowest shutter speed I can hold by hand?",
+			"a": "A common habit is one divided by the focal length: about 1/50 of a second for a 50 mm lens and 1/300 for 300 mm. On a camera with a smaller sensor people often use the full frame equivalent. Hands differ, even in one person from time to time, so your own limit can lie elsewhere. Stabilisation lets you use longer times."
+		},
+		{
+			"q": "Do I turn off image stabilisation on a tripod?",
+			"a": "The makers give different answers, so the manual of your own camera is the place to look. Fujifilm, OM System and Sony suggest turning it off there. For the Z6III Nikon suggests leaving it on, and adds that off may suit some tripods."
+		},
+		{
+			"q": "Does image stabilisation help with moving people?",
+			"a": "No, stabilisation corrects only the movement of the camera, so a person who walks will smear just as much. A shorter [shutter speed](handbook:shutter-speed) lets less of any movement into the photo. It needs a wider opening, a higher ISO or more light."
+		},
+		{
+			"q": "How do I hold a camera steady without a tripod?",
+			"a": "Press your elbows against your body, or lean on a wall or a table. If the camera itself stands on the table, the two second timer lets the shake from your finger die away. A shorter shutter speed also helps, because less of the movement gets into the photo."
+		}
+	]
+}

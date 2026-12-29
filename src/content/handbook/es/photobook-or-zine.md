@@ -14,6 +14,8 @@ Dos páginas que se ven a la vez se llaman doble página. El fotógrafo y escrit
 
 Cada vez que se pasa la hoja se oculta una doble página y aparece la siguiente. Junto a una página vacía, una foto queda sola.
 
+[[magazine]]
+
 ## El corte y el pliegue
 
 **El corte.** Las páginas se imprimen más grandes y luego se recortan. Una imagen que debe llegar al borde tiene que sobrepasarlo (sangrado); si no, puede verse una línea blanca. Cuatro imprentas, Ingram, Blurb, Lulu y Amazon KDP, piden un octavo de pulgada, unos 3 mm. En el lado del pliegue sus normas son distintas.

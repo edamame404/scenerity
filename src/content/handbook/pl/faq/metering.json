@@ -1,0 +1,25 @@
+{
+	"_source": "4d3da9db6f39",
+	"items": [
+		{
+			"q": "Dlaczego biała kartka wychodzi na zdjęciu szara?",
+			"a": "Prosty światłomierz zakłada, że to, co mierzy, ma średni ton, ani jasny, ani ciemny. Biała kartka, która wypełnia kadr, zostaje więc przyciemniona, aż wygląda na szarą. Z czarną kurtką jest odwrotnie: wychodzi jaśniejsza niż w rzeczywistości. Pomiar szarej karty w tym samym świetle pozwala uniknąć jednego i drugiego."
+		},
+		{
+			"q": "Dlaczego zdjęcie robi się ciemne, gdy w kadrze jest okno?",
+			"a": "Okno jest bardzo jasne, a gdy aparat mierzy coś jasnego, przyciemnia całe zdjęcie. Ciemna wychodzi też twarz osoby na tle okna. Zmierz zamiast tego światło na twarzy albo w pokoju. W wielu telefonach wystarczy dotknąć tego miejsca na ekranie. Zdjęcie robi się wtedy jaśniejsze, ale widok za oknem może zrobić się biały."
+		},
+		{
+			"q": "Czym się różni pomiar punktowy od matrycowego?",
+			"a": "Pomiar punktowy bierze pod uwagę małą część kadru, a matrycowy wiele fragmentów całego kadru i nadaje im różną wagę. W Fujifilm X-T3 punkt obejmuje 2%. Przy pomiarze punktowym małe przesunięcie aparatu może zmienić całe zdjęcie. Przy pomiarze całego kadru zmiana jest zwykle łagodniejsza, a aparat dokonuje wyborów, których nie widzisz."
+		},
+		{
+			"q": "Co się dzieje, gdy przytrzymam palec na ekranie aparatu w telefonie?",
+			"a": "W wielu telefonach blokuje to w tym miejscu jednocześnie światło i ostrość. Na iPhonie [pojawia się napis Blokada AE/AF](https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios), a kolejne dotknięcie zdejmuje blokadę. Dopóki działa, możesz przesuwać kadr, a jasność pozostaje bez zmian. Nie zmienia się też, gdy zmienia się światło, więc pamiętaj, żeby wyłączyć blokadę."
+		},
+		{
+			"q": "Czy pomiar światła coś zmienia w trybie ręcznym?",
+			"a": "Przy stałym ISO porusza tylko wskaźnikiem, małą skalą, która pokazuje, jak daleko twoje ustawienia są od planu aparatu. Samo zdjęcie się nie zmienia. Przy automatycznym ISO już tak, bo aparat zmienia wtedy ISO, żeby nadążyć za światłem."
+		}
+	]
+}

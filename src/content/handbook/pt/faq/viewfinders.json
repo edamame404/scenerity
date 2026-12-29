@@ -1,0 +1,21 @@
+{
+	"_source": "68b6bddaf1a6",
+	"items": [
+		{
+			"q": "Por que o visor fica preto quando eu tiro uma foto?",
+			"a": "Em uma câmera com espelho (SLR), o espelho que manda a vista até o seu olho sai do caminho na hora da foto. A luz chega então ao filme ou ao sensor, e a sua vista fica escura por um instante. Em uma compacta com janelinha separada, a vista não escurece, porque a janelinha não tem nada a ver com a lente."
+		},
+		{
+			"q": "Por que a foto sai diferente do que eu vi no visor?",
+			"a": "Muitos visores mostram um pouco menos do que a câmera registra, ou veem a cena de um lugar um pouco diferente. A janelinha da Canon Prima Mini II cobre 84% da imagem, e o visor da Olympus OM-1, 97%. Além disso, uma janelinha separada fica ao lado da lente, então as coisas próximas se deslocam no quadro (paralaxe). De longe, isso quase não importa."
+		},
+		{
+			"q": "Qual é a diferença entre visor óptico e visor eletrônico?",
+			"a": "O óptico mostra a própria cena através do vidro, e o eletrônico mostra uma telinha. O visor óptico não precisa de energia e continua legível ao sol. O eletrônico pode mostrar a luminosidade e a cor como os ajustes vão deixá-las. Ele gasta a bateria, pode se atrasar um pouco em relação à cena e pode perder detalhes com luz de muito contraste."
+		},
+		{
+			"q": "O que é uma câmera telemétrica (rangefinder)?",
+			"a": "É uma câmera com uma janelinha separada que ajuda você a acertar a distância. No meio da vista há uma pequena imagem dupla, que se junta quando a distância está certa. Muitas dessas câmeras mostram também linhas luminosas que marcam o quadro e um pouco da cena fora dele. Algumas movem as linhas enquanto você foca, para corrigir o desvio entre a janelinha e a lente."
+		}
+	]
+}

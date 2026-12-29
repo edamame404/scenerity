@@ -1,0 +1,25 @@
+{
+	"_source": "3edda1cd904a",
+	"items": [
+		{
+			"q": "Jak poznać, że kolory na zdjęciu są za mocne?",
+			"a": "Spójrz najpierw na najsilniejszy kolor: gdy dochodzi do granicy tego, co mieści plik, fałdy i ślady w jego obrębie zlewają się w jedną płaską plamę. Widać to też po szarych rzeczach, takich jak kamień czy chmury, bo ich słabe zabarwienie się nasila. Osobną sprawą jest to, co się podoba. W badaniu z 1995 roku, z którego przeczytano tylko streszczenie, ludzie woleli bardziej kolorowe zdjęcia, choć wydawały im się one trochę nienaturalne."
+		},
+		{
+			"q": "Jak zmienić tylko jeden kolor na zdjęciu?",
+			"a": "Wiele programów ma osobne suwaki dla czerwieni, żółci, zieleni, błękitów i innych grup kolorów, a w każdej grupie można zmienić barwę, nasycenie i jasność. Program wybiera według koloru i nie wie, czym jest dana rzecz, więc zmiana czerwieni obejmuje też twarz albo ceglaną ścianę. Żeby zmiana dotyczyła jednej rzeczy, potrzebna jest maska ([obróbka miejscowa](handbook:local-edits))."
+		},
+		{
+			"q": "Jak wzmocnić kolory bez zmiany koloru skóry?",
+			"a": "Niektóre programy mają do tego osobne ustawienie: NX Studio firmy Nikon potrafi wzmocnić kolory i zostawić odcienie skóry w spokoju. Skóra zawiera czerwienie i żółcie, więc bez takiego ustawienia zmienia się razem z nimi. Możesz też wzmocnić tylko inną grupę, na przykład błękity, albo ograniczyć zmianę do jednego miejsca za pomocą [maski](handbook:local-edits)."
+		},
+		{
+			"q": "Dlaczego preset wygląda inaczej na moim zdjęciu?",
+			"a": "Preset to zestaw zapisanych ustawień, a twoje zdjęcie ma własne światło i własne kolory. Te same ustawienia mogą dać jeden wynik na słonecznym zdjęciu, a inny na zdjęciu zrobionym we wnętrzu. Warto spojrzeć na białe i szare rzeczy, bo mocniejsze kolory uwydatniają też ich słabe zabarwienie."
+		},
+		{
+			"q": "Co to jest color grading?",
+			"a": "Color grading to nadanie ciemnym partiom zdjęcia jednego zabarwienia, a jasnym drugiego, na przykład niebieskiego w cieniach i żółtawego w światłach. Można to też zrobić osobnymi [krzywymi](handbook:curves-and-contrast) dla czerwieni, zieleni i niebieskiego. Jeśli podniesiesz linię niebieską na jej ciemnym końcu, cienie zrobią się niebieskawe."
+		}
+	]
+}

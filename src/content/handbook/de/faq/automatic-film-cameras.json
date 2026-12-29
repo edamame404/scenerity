@@ -1,0 +1,21 @@
+{
+	"_source": "b620f51fa3b2",
+	"items": [
+		{
+			"q": "Welchen ISO-Wert darf der Film für eine Point-and-Shoot-Kamera haben?",
+			"a": "Möglich ist jede Empfindlichkeit, die die Kamera von der Patrone ablesen kann, und welche davon hilft, hängt vom Licht ab. An dunklen Orten kommt ein Film mit einer höheren Zahl mit weniger Licht aus, und der Blitz reicht damit weiter: Für die O-Product nennt Olympus 4,5 m bei ISO 100 und 9 m bei ISO 400. Der Preis dafür ist meist stärkeres Korn ([Filmempfindlichkeit](handbook:film-speed)). Manche Kameras kennen nur wenige Stufen: Die O-Product hat 50, 100, 400 und 800, und in ihrer Anleitung steht nicht, welche ein Film mit ISO 200 bekommt."
+		},
+		{
+			"q": "Warum sind Fotos aus meiner analogen Kompaktkamera unscharf?",
+			"a": "Das Motiv war vielleicht zu nah oder außerhalb des Messfelds. Die O-Product stellt ab 0,65 m scharf, die Canon Prima Mini II ab 0,45 m, und nähere Dinge bleiben unscharf. Der Autofokus der O-Product kann auch bei glänzenden oder schwarzen Dingen und durch Glas hindurch danebenliegen. Ist das ganze Bild verwischt, war die Zeit vielleicht lang: Bei ausgeschaltetem Blitz kann sie bei der Canon bis auf 2 Sekunden steigen."
+		},
+		{
+			"q": "Welche Batterien brauchen alte analoge Kompaktkameras?",
+			"a": "Das hängt vom Modell ab, sehen Sie also in der Anleitung oder im Batteriefach nach. Die Canon Prima Mini II braucht eine CR123A-Batterie mit 3 Volt. Die Olympus O-Product braucht zwei AAA-Batterien, und ihr Blitz hat ein eigenes Batteriefach. Bei schwachen Batterien bleibt der Motor vielleicht stehen, bevor der Film ganz zurückgespult ist."
+		},
+		{
+			"q": "Kann ich den Film herausnehmen, bevor er voll ist?",
+			"a": "Bei den beiden hier beschriebenen Kameras ja. Die Olympus O-Product hat einen kleinen Rückspulknopf, den Sie mit der Spitze eines Stifts drücken, und der Motor hält von selbst an, wenn der Film wieder in seiner Patrone ist. Auch Canons Seite zur Prima Mini II führt das Zurückspulen mitten im Film auf. Öffnen Sie die Rückwand erst, wenn der Motor still ist."
+		}
+	]
+}

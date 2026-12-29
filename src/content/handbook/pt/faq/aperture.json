@@ -1,0 +1,25 @@
+{
+	"_source": "b51fc174f522",
+	"items": [
+		{
+			"q": "Por que um número f pequeno quer dizer uma abertura grande?",
+			"a": "Porque o número diz quantas vezes a largura do orifício cabe na distância focal, o número em milímetros da lente. Um orifício largo cabe poucas vezes, e um estreito, muitas. Em uma lente de 50 mm, f/2 é um orifício de 25 milímetros de largura, e f/16, um de cerca de 3 milímetros."
+		},
+		{
+			"q": "Quanta luz a mais entra em f/2.8 do que em f/4?",
+			"a": "Entra o dobro da luz. Os pontos inteiros mais usados são 1.4, 2, 2.8, 4, 5.6, 8, 11, 16 e 22, e cada um deixa entrar metade da luz do anterior. De f/4 para f/8 são dois pontos, então a luz cai para um quarto."
+		},
+		{
+			"q": "Como conseguir raios em volta de um poste de luz?",
+			"a": "Use uma abertura pequena, como f/16, e mantenha a lâmpada em foco. Cada borda reta do orifício produz dois raios finos. Uma lente com seis lâminas dá seis raios, porque eles caem uns sobre os outros aos pares, e uma com sete dá quatorze. À noite, uma abertura pequena precisa de um tempo longo, então a câmera tem que ficar parada."
+		},
+		{
+			"q": "Dá para mudar a abertura no celular?",
+			"a": "Em alguns celulares não dá, porque a lente deles tem uma única abertura fixa. O desfoque que o celular acrescenta no modo retrato é feito por software e não tem nada a ver com a abertura ([o que o celular faz sozinho](handbook:what-a-phone-does)). Para deixar a foto mais clara ou mais escura, um celular desses muda o tempo e o ISO."
+		},
+		{
+			"q": "Por que minha foto fica menos nítida em f/22?",
+			"a": "A luz se espalha na borda de um orifício muito pequeno e borra os detalhes finos na foto inteira. Isso se chama difração e aparece mais cedo em um sensor pequeno. Ao mesmo tempo, uma parte maior da cena fica dentro da faixa nítida. Aumentar a nitidez na edição pode compensar um pouco dessa perda."
+		}
+	]
+}

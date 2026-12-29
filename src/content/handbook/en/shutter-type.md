@@ -24,6 +24,8 @@ Most electronic shutters read the sensor row by row (rolling shutter), so the to
 
 A shorter [shutter time](handbook:shutter-speed) makes each row sharper, but the bend stays.
 
+[[sign]]
+
 ## A shutter inside the lens
 
 In some cameras the mechanical shutter sits in the lens, usually beside the aperture (leaf shutter). Thin blades open from the middle outwards and close again. Fujifilm's X100 models have one, and so do Hasselblad's lenses for its X cameras.

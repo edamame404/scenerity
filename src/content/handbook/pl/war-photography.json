@@ -1,7 +1,14 @@
 {
-	"_source": "e6e226ce9372",
+	"_source": "77196df16c76",
 	"title": "Fotografia wojenna",
 	"summary": "Jak fotografowie zaczęli dokumentować wojnę, co zdjęcie może pokazać, a czego nie, które słynne zdjęcia są sporne i dlaczego do tej historii należą piszące reporterki, takie jak Marie Colvin i Martha Gellhorn.",
 	"figures.window.alt": "Białe okno w szarym kamiennym murze. Na prawej szybie jest papierowa śnieżynka, a pod nią wisi małe ciemne serce.",
-	"figures.window.caption": "To nie jest zdjęcie wojenne. Pokazuje okno w Wiedniu i pochodzi z serii „Okupowane dzieciństwo” na tej stronie, o dzieciństwie, które przez wojnę znalazło się poza zasięgiem. Samo zdjęcie ci tego nie powie. Mówią o tym słowa serii."
+	"figures.window.caption": "To nie jest zdjęcie wojenne. Pokazuje okno w Wiedniu i pochodzi z serii „Okupowane dzieciństwo” na tej stronie, o dzieciństwie, które przez wojnę znalazło się poza zasięgiem. Samo zdjęcie ci tego nie powie. Mówią o tym słowa serii.",
+	"figures.van.alt": "Stare, brązowawe zdjęcie zamkniętego wozu, podobnego do dużej skrzyni, na dużych drewnianych kołach i bez koni. Na boku ma namalowany napis Photographic van. Z przodu siedzi brodaty mężczyzna w czapce i kamizelce. Wokół jest naga, płaska ziemia.",
+	"figures.van.caption": "To ten wóz, sfotografowany na Krymie w 1855 roku. Na boku ma napis „Photographic van” (wóz fotograficzny), a z przodu siedzi asystent Fentona, Marcus Sparling. Oprócz ciemni było w nim miejsce do gotowania i miejsce do spania.",
+	"figures.road.items.0.label": "Kule armatnie na drodze",
+	"figures.road.items.0.alt": "Polna droga biegnie między nagimi, kamienistymi zboczami pod pustym niebem. Na drodze leżą rozrzucone ciemne kule armatnie, a w rowie na lewo od niej jest ich znacznie więcej.",
+	"figures.road.items.1.label": "Droga bez kul armatnich",
+	"figures.road.items.1.alt": "Ta sama droga między tymi samymi zboczami, widziana z tego samego miejsca. Tutaj na drodze nie ma kul armatnich. Wiele leży w rowie, a kilka na zboczu po lewej.",
+	"figures.road.caption": "Fenton zrobił oba zdjęcia na Krymie jednego dnia 1855 roku, z tego samego miejsca. Na obu w rowie leży wiele kul armatnich. Tylko na jednym z nich kule leżą także na drodze."
 }

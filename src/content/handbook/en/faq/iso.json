@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Does a higher ISO let in more light?",
+			"a": "No. The light that reaches the sensor depends on the scene, the opening of the lens and the time. ISO tells the camera how bright to make the picture from that light, so ISO 400 gives a file twice as bright as ISO 200 from the same light."
+		},
+		{
+			"q": "Does a higher ISO make a photo sharper?",
+			"a": "It can do so indirectly. With a higher ISO the camera can use a shorter time, and then moving people and shaking hands leave less blur. The price is more fine specks (noise) and less room in the bright parts. Removing the noise later also takes away some fine detail."
+		},
+		{
+			"q": "What ISO do I set indoors?",
+			"a": "It depends on how dark the room is and on what moves in it. If everything stands still and the camera lies on a table, a low ISO with a long time works. If you hold the camera or people move, the time has to be shorter, and the ISO goes up. With Auto ISO the camera chooses, and on many cameras you can set the highest value it may use."
+		},
+		{
+			"q": "How high can I set the ISO before noise shows?",
+			"a": "There is no number that holds for every camera and every scene, because most noise comes from having little light. How large you look at the photo matters as well. Photograph the same wall in a dim room at ISO 200, 1600 and 12800, and compare the photos at full size and small on a phone."
+		},
+		{
+			"q": "What is base ISO?",
+			"a": "Base ISO is the lowest normal value of a camera: 100 on many, 160 or 200 on some. Smooth areas such as sky or skin look cleaner there than at high values, and there is more room for bright parts. Some cameras also offer values below it (extended ISO). On the Fujifilm X-T3 and the OM System OM-1 Mark II these reduce the range between dark and bright that fits into the photo."
+		}
+	]
+}

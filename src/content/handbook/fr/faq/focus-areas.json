@@ -1,0 +1,21 @@
+{
+	"_source": "54b2dc893b85",
+	"items": [
+		{
+			"q": "Pourquoi le fond est-il net et la personne floue ?",
+			"a": "L’appareil a sans doute fait la mise au point sur le fond. Quand des choses proches et lointaines sont dans le même cadre, la mise au point peut se faire sur les unes ou sur les autres, et dans une zone large l’appareil choisit parmi tout ce qu’il y voit. Selon la description de Fujifilm, sa zone large cherche les choses très contrastées, et ce peut être le fond. Un petit point placé sur la personne laisse le reste de côté. Sur un téléphone, vous pouvez toucher la personne à l’écran."
+		},
+		{
+			"q": "Comment choisir où mon téléphone fait la mise au point ?",
+			"a": "Touchez l’endroit voulu sur l’écran, et la zone de mise au point s’y place. Sur un iPhone, vous pouvez garder le doigt appuyé à cet endroit jusqu’à ce que « VERROUILLAGE AE/AF » apparaisse : la mise au point et la luminosité restent alors les mêmes pour les photos suivantes. Toucher de nouveau l’écran les déverrouille."
+		},
+		{
+			"q": "À quoi sert l’autofocus sur l’œil ?",
+			"a": "L’autofocus sur l’œil cherche un œil dans l’image et y fait la mise au point, ce qui vous évite de déplacer le point. Ce qu’un appareil peut trouver dépend du modèle : un appareil plus ancien ne connaît peut-être que les visages et les yeux, d’autres trouvent aussi des animaux ou des véhicules. Il peut échouer avec des sujets très petits, trop clairs ou trop sombres, ou en partie cachés, comme le signale Canon."
+		},
+		{
+			"q": "Pourquoi l’appareil fait-il la mise au point sur une autre personne du groupe ?",
+			"a": "Quand plusieurs personnes sont dans le cadre, l’appareil peut choisir quelqu’un à qui vous ne pensiez pas. Souvent, vous pouvez toucher le bon visage sur l’écran ou passer à un autre. Vous pouvez aussi placer vous-même un petit point de mise au point sur ce visage, ce qui prend plus de temps."
+		}
+	]
+}

@@ -18,6 +18,8 @@ In entrambi i casi puoi regolare prima la messa a fuoco su una distanza fissa. [
 
 **Passare inosservati.** Le persone continuano a fare quello che stavano facendo. Per cominciare, la fotografa dell’articolo di Fujifilm suggerisce di stare più lontano, cercare geometrie o mostrare le persone come forme scure. Se le persone si innervosiscono, dice National Geographic, chiedi o vai oltre.
 
+[[paris]]
+
 La legge è una questione a parte e cambia da paese a paese. [Fotografare sconosciuti](handbook:photographing-strangers) riassume alcuni dei testi.
 
 ## Oltre la veduta più nota
@@ -43,6 +45,8 @@ Qualcosa di vicino alla fotocamera, insieme a qualcosa di lontano, dà alla foto
 - Chiedere di solito mette fine al momento spontaneo.
 - Passare inosservati vuol dire che la persona non ha potuto dire la sua.
 - Se lasci fuori la veduta nota, il luogo può essere più difficile da riconoscere.
+
+[[winter]]
 
 ## Che cosa se ne sa
 

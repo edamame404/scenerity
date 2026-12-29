@@ -1,5 +1,5 @@
 {
-	"_source": "ecf212f4f1e1",
+	"_source": "06789c40acd8",
 	"title": "Gdzie przebiega horyzont",
 	"summary": "Wysoki horyzont daje miejsce ziemi lub wodzie, niski niebu, a horyzont pośrodku dzieli kadr na dwie połowy.",
 	"figures.city.steps.0.label": "Nisko",
@@ -13,5 +13,9 @@
 	"figures.city.steps.2.note": "Linia leży na 36% wysokości, licząc od góry. Prawie dwie trzecie kadru pokazują ląd z rzędami dachów, ulicami i drzewami.",
 	"figures.city.caption": "Trzy zdjęcia jednego widoku, zrobione w odstępie kilku sekund. Przerywana linia zaznacza, gdzie dalekie wzgórza stykają się z niebem przy lewej krawędzi; dalej w prawo zasłania je chmura. Aparat obrócił się też lekko w bok. Wersja z niskim horyzontem jest mniej ostra, a ta z wysokim jaśniejsza.",
 	"figures.middle.caption": "Linia dalekiego brzegu leży prawie dokładnie pośrodku. Pływająca osoba jest w dolnej połowie, a góry i niebo w górnej.",
-	"figures.wave.caption": "Tutaj daleka krawędź wody leży tylko 8% wysokości kadru poniżej górnej krawędzi. Prawie cały pionowy kadr należy do morza."
+	"figures.wave.caption": "Tutaj daleka krawędź wody leży tylko 8% wysokości kadru poniżej górnej krawędzi. Prawie cały pionowy kadr należy do morza.",
+	"figures.reflection.alt": "Stare brązowawe zdjęcie w pionie. Za pasem jasnego brzegu stoją strome skały i wysokie drzewa. W spokojnej wodzie poniżej widać te same skały i drzewa do góry nogami.",
+	"figures.reflection.caption": "Tutaj drzewa i skały zasłaniają horyzont. Daleka krawędź wody leży trochę poniżej środka zdjęcia, a woda powtarza skały aż po szczyty.",
+	"figures.monet.alt": "Obraz przedstawiający wzburzone, zielono-niebieskie morze z ciemnymi skałami. Po lewej wysoki klif z płaskim szczytem. Przerywana linia na morskim horyzoncie biegnie też wzdłuż szczytu klifu.",
+	"figures.monet.caption": "Obraz z tego badania, z horyzontem tam, gdzie umieścił go Monet. Przerywana linia leży na horyzoncie, na 15% wysokości, licząc od góry. Płaski szczyt klifu po lewej jest prawie na tej samej wysokości."
 }

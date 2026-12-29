@@ -38,6 +38,8 @@ Cuando [la gente eligió entre varios tamaños](https://lirias.kuleuven.be/retri
 
 [Otro estudio](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) mostró a 30 personas patrones grises hechos por ordenador, de sencillos a complejos. De media, lo que más gustó fue una complejidad intermedia. La media ocultaba dos grupos: a 20 personas los patrones les gustaban menos a medida que se volvían más complejos, y a 10 les gustaban más. Eran patrones, sin fotos ni motivos.
 
+[[patterns]]
+
 En un tercero, personas reclutadas en línea [recortaron 68 fotografías](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html). Llenar el encuadre con el motivo iba unido a los recortes que eligieron, pero los autores no lo consideraron concluyente. De ese informe solo se ha leído el resumen.
 
 ## Para probar

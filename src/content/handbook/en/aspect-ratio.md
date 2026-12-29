@@ -16,6 +16,8 @@ When the camera is held upright, the numbers are often written the other way rou
 
 **The slope of the diagonal.** The line from corner to corner rises at 45 degrees in a square, at about 37 degrees in 4:3, at 34 in 3:2 and at 29 in 16:9. A slanting line in the scene can run along the diagonal in one shape and across it in another.
 
+[[silent-film]]
+
 ## Landscape or portrait
 
 Turning the camera is also a change of shape, from wide (landscape orientation) to upright (portrait orientation). It costs no pixels, because the whole sensor is used both ways. Cutting a portrait 4:5 frame out of a landscape 3:2 photo keeps only about half of the picture.

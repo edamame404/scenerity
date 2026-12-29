@@ -6,7 +6,11 @@ La [règle des tiers](handbook:rule-of-thirds) partage chaque côté de l’imag
 
 **Cinquièmes.** Quatre lignes dans chaque sens, vingt-cinq parties égales. Aucune ne passe par le milieu.
 
-**Rapports musicaux.** Deux cordes qui ne diffèrent que par la longueur sonnent bien ensemble quand leurs longueurs sont dans un rapport simple : 1:2 (une octave), 2:3 (une quinte) ou 3:4 (une quarte). Au XVe siècle, Leon Battista Alberti a proposé les mêmes rapports pour les bâtiments. Ici, chaque côté est partagé en deux parties selon ce rapport. La quinte des musiciens et un cinquième de l’image sont deux choses différentes, même si le mot « quinte » vient de « cinquième ».
+**Rapports musicaux.** Deux cordes qui ne diffèrent que par la longueur sonnent bien ensemble quand leurs longueurs sont dans un rapport simple : 1:2 (une octave), 2:3 (une quinte) ou 3:4 (une quarte). Au XVe siècle, Leon Battista Alberti a proposé les mêmes rapports pour les bâtiments.
+
+[[facade]]
+
+Pour une grille, chaque côté de l’image est partagé en deux parties selon l’un de ces rapports. La quinte des musiciens et un cinquième de l’image sont deux choses différentes, même si le mot « quinte » vient de « cinquième ».
 
 [[jetty]]
 
@@ -25,6 +29,8 @@ Un rapport peut servir deux fois de suite. 2:3 pris deux fois donne 4:6:9, car 4
 ## Le canon de la page
 
 Celui-ci vient des livres. En 1946, J. A. van de Graaf a décrit une façon de placer le bloc de texte sur une page de n’importe quel format. Les marges mesurent un neuvième de la page en haut et du côté de la reliure, deux neuvièmes en bas et du côté extérieur. Le bloc a la même forme que la page et en couvre les quatre neuvièmes.
+
+[[bible]]
 
 Sur une photo, le bloc peut montrer où placer un grand sujet : un peu en hauteur et d’un côté, avec de l’espace tout autour. La source ne parle que de livres.
 

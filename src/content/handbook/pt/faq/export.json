@@ -1,0 +1,25 @@
+{
+	"_source": "b32a616de7cb",
+	"items": [
+		{
+			"q": "De quantos pixels preciso para imprimir uma foto de 10 por 15 cm?",
+			"a": "Cerca de 1180 por 1770 pixels com 300 pixels por polegada, ou cerca de 590 por 890 com 150. Para outro tamanho, divida os centímetros por 2,54 para ter as polegadas e multiplique pelos pixels por polegada. Quantos pixels por polegada uma impressão precisa ter depende da distância a que as pessoas ficam dela, como explica [mandar imprimir uma foto](handbook:getting-a-print)."
+		},
+		{
+			"q": "Qual é a diferença entre ppi e dpi?",
+			"a": "As duas siglas muitas vezes são usadas para o mesmo número: quantos pixels da foto cabem em uma polegada de papel. Ppi quer dizer pixels por polegada (pixels per inch), e muita gente diz dpi quando fala disso. Mudar só esse número no arquivo não acrescenta nem tira pixels."
+		},
+		{
+			"q": "O que significa o número de qualidade do JPEG?",
+			"a": "Ele diz o quanto o arquivo é comprimido: um número mais baixo dá um arquivo menor e joga fora mais detalhes. Uma foto de uma folha ocupou 1074 KB com qualidade 95, 478 KB com 80 e 84 KB com 10, e nessa última, quadradinhos cobriram a parede atrás dela. O manual do darktable reserva 95 para arquivamento e impressão e sugere 90 para a web."
+		},
+		{
+			"q": "Como diminuir o tamanho do arquivo de uma foto?",
+			"a": "Salve uma cópia com menos pixels, com um número de qualidade mais baixo ou com as duas coisas. Arquivos WebP e AVIF costumam ser menores que o JPEG com uma aparência parecida, embora programas mais antigos possam não abri-los. Os detalhes perdidos na cópia pequena não voltam quando você a amplia, então uma impressão grande continua precisando do arquivo grande."
+		},
+		{
+			"q": "Por que a minha foto perde qualidade no Instagram?",
+			"a": "O site faz a própria cópia, menor. A página de ajuda do Instagram, lida em dezembro de 2026, diz que fotos com mais de 1080 pixels de largura são reduzidas a essa largura, então uma foto de 6000 por 4000 pixels passa a ter 1080 por 720, cerca de 3% dos pixels dela. Um formato mais largo que 1,91:1 ou mais alto que 3:4 é cortado. Se você mesmo fizer a cópia menor, vê o resultado antes dos outros."
+		}
+	]
+}

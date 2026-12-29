@@ -16,6 +16,8 @@ Many cameras can be set to about 30 seconds. For longer times there are two sett
 
 **Stars.** The Earth turns by about a quarter of a degree each minute, so stars slowly become short lines. In 15 minutes or more they become arcs. Many photographers add up a row of shorter photos instead of taking one very long one.
 
+[[star-trails]]
+
 ## Keeping stars as points
 
 The **500 rule** divides 500 by the focal length (full frame equivalent). With a 24 mm lens that gives about 21 seconds. The **NPF rule** also counts the aperture and the size of the pixels. For one 24 megapixel full frame camera with the same lens at f/2.8 it gives about 12 seconds.
@@ -30,7 +32,9 @@ The article with this example says that a very large print of the 21 second phot
 
 ## Drawing with a lamp
 
-In a dark place an open shutter gathers whatever a small lamp does (light painting). Pointed at the camera, a moving lamp leaves a line. Pointed at a thing, it lights only the parts it passes over. In 1949 Gjon Mili photographed Pablo Picasso like this, drawing in the air with a small electric bulb in a dark room.
+In a dark place an open shutter gathers whatever a small lamp does (light painting). Pointed at the camera, a moving lamp leaves a line. Pointed at a thing, it lights only the parts it passes over. In 1949 [Gjon Mili](https://artsandculture.google.com/story/when-picasso-put-down-his-brushes-and-painted-with-light-instead/PgXRm8J028B8KQ?hl=en) photographed Pablo Picasso like this, drawing in the air with a small electric bulb in a dark room.
+
+[[light-drawing]]
 
 Nikon suggests 30 seconds, f/8 and ISO 400 for a first try, and Canon 10 to 30 seconds at about f/11 and ISO 100 to 200. Focus on the lit subject first and then switch autofocus off, so that the lens stays where it is. A very strong lamp aimed at the lens can cause flare.
 

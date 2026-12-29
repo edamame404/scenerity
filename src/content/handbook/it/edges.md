@@ -10,6 +10,8 @@ L’inquadratura finisce da qualche parte, e per ogni cosa vicina al bordo ci so
 
 **Un taglio netto.** La cosa continua fuori dalla foto. Sembra più grande dell’inquadratura, e una parte è lasciata all’immaginazione.
 
+[[moulin-rouge]]
+
 **Un contatto.** Due linee si incontrano in un punto o si fondono. Diventa più difficile capire se la cosa finisce lì o continua. Alcune guide suggeriscono di evitarlo spostando un po’ la fotocamera, in alto, in basso o di lato.
 
 [[gull]]

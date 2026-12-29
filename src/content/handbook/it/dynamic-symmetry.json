@@ -1,7 +1,9 @@
 {
-	"_source": "f197b11cd408",
+	"_source": "aa53f3cf6ad8",
 	"title": "Simmetria dinamica e linee oblique dell’inquadratura",
 	"summary": "Le linee tracciate dagli angoli dell’inquadratura si incontrano in punti che cambiano con la sua forma. Le affermazioni sulla sua origine antica sono state screditate.",
+	"figures.hambidge.alt": "La parte superiore di un vecchio frontespizio in lettere maiuscole nere: Dynamic Symmetry, The Greek Vase, by Jay Hambidge. Più in basso, a destra, è disegnato con linee sottili un rettangolo verticale. Una linea unisce il suo angolo in basso a sinistra a quello in alto a destra. Una seconda linea parte dall’angolo in alto a sinistra, incrocia la prima e finisce sul lato destro, poco sotto la metà.",
+	"figures.hambidge.caption": "La pagina con il titolo (frontespizio) del libro in cui Jay Hambidge descrisse la simmetria dinamica nel 1920. Il suo piccolo disegno mostra una diagonale e una reciproca, la linea che parte dall’angolo in alto a sinistra. Si incrociano ad angolo retto.",
 	"figures.swan.steps.0.label": "Due diagonali",
 	"figures.swan.steps.0.alt": "Un cigno bianco sull’acqua nera accanto a una passerella, con le due linee da un angolo all’altro. Una attraversa il corpo del cigno, l’altra passa sotto la passerella inclinata.",
 	"figures.swan.steps.0.note": "Le diagonali sono inclinate di 33,7 gradi. Il corrimano della passerella è inclinato di circa 31 gradi e il bordo inferiore della ringhiera di circa 40.",
@@ -22,5 +24,7 @@
 	"figures.dragonfly.steps.2.alt": "La stessa libellula in un quadrato. Restano solo due linee, da un angolo all’altro, che si incrociano al centro dell’inquadratura, appena sopra il corpo della libellula.",
 	"figures.dragonfly.steps.2.note": "Le due linee più corte si uniscono nella seconda diagonale, e i due occhi si incontrano al centro.",
 	"figures.dragonfly.edit": "ritagliata in 16:9, che conserva l’84 per cento della foto pubblicata, e in un quadrato, che ne conserva due terzi.",
-	"figures.dragonfly.caption": "Il triangolo aureo in tre formati. Il bordo superiore della ringhiera è inclinato di circa 25 gradi in tutti e tre, e le linee disegnate ruotano quando cambia il formato."
+	"figures.dragonfly.caption": "Il triangolo aureo in tre formati. Il bordo superiore della ringhiera è inclinato di circa 25 gradi in tutti e tre, e le linee disegnate ruotano quando cambia il formato.",
+	"figures.bellows.alt": "Un dipinto di un campo da tennis verde, visto un po’ dall’alto. In basso a destra un giocatore in abiti chiari fa un affondo e allunga il braccio con la racchetta. Dietro il campo gli spettatori siedono in file, alcuni con il parasole. Più indietro ci sono prati, alberi scuri e un edificio lungo e basso sotto un cielo nuvoloso con raggi di luce. A sinistra alcune figure sono solo abbozzate sulla tela non dipinta.",
+	"figures.bellows.caption": "Una partita di tennis dipinta da George Bellows nel 1920. La National Gallery of Art di Washington scrive che il pittore usò il sistema di Hambidge nei suoi quadri sul tennis. Non è stato verificato dove passano le linee del sistema in questo quadro, quindi non ne è stata disegnata nessuna."
 }

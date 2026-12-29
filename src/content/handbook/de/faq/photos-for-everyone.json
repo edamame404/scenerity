@@ -1,0 +1,25 @@
+{
+	"_source": "8338ae5075f2",
+	"items": [
+		{
+			"q": "Wie lang sollte ein guter Alt-Text sein?",
+			"a": "Das W3C, die Gruppe hinter vielen Webstandards, spricht von [einer kurzen Wendung oder einem Satz](https://www.w3.org/WAI/tutorials/images/informative/). Darin steht, was das Bild auf dieser Seite bedeutet, dasselbe Foto kann also anderswo andere Worte brauchen. In einer Studie mit 28 blinden oder sehbehinderten Menschen wünschten sich manche mehr Einzelheiten und andere weniger. Text, der neben dem Foto steht, muss nicht wiederholt werden."
+		},
+		{
+			"q": "Welche Farben verwechseln Menschen mit Farbenblindheit?",
+			"a": "Am häufigsten Rot und Grün, so [MedlinePlus](https://medlineplus.gov/genetics/condition/color-vision-deficiency/), eine Gesundheitsseite der National Library of Medicine der USA. Bei einer selteneren Form sind Blau und Grün schwer zu unterscheiden, und Dunkelblau sieht fast wie Schwarz aus. Gar keine Farben zu sehen ist selten. Am schwierigsten sind in einem Foto zwei gleich helle Farben, weil dann kein anderer Unterschied bleibt."
+		},
+		{
+			"q": "Wie stelle ich den iPhone-Bildschirm auf Schwarz-Weiß?",
+			"a": "Öffnen Sie Einstellungen, dann Bedienungshilfen, dann Anzeige & Textgröße, und schalten Sie die Farbfilter mit der grauen Option ein. Die Fotos selbst bleiben, wie sie sind, nur der Bildschirm ändert sich. So sehen Sie schnell, ob das Motiv eines Fotos ohne Farbe verloren geht. Apple beschreibt die Schritte auf [seiner Seite](https://support.apple.com/guide/iphone/customize-the-display-iph3e2e1fb0/ios)."
+		},
+		{
+			"q": "Haben Menschen mit Farbenblindheit etwas von Farbfotos?",
+			"a": "In einem [Test von 2014](https://ideas.repec.org/a/plo/pone00/0098757.html) half ihnen die Farbe. Menschen sahen 36 Szenen je eine Sekunde lang an und sollten sie später wiedererkennen, und farbige Szenen wurden genauer wiedererkannt als schwarz-weiße. Menschen mit Farbfehlsichtigkeit half die Farbe etwa ebenso viel wie den anderen. Gelesen wurde nur die Zusammenfassung, und darin steht nicht, wie viele teilnahmen."
+		},
+		{
+			"q": "Braucht jedes Bild auf einer Webseite einen Alternativtext?",
+			"a": "Nein, ein Bild, das reine Verzierung ist, kommt ohne aus. Das W3C schlägt dafür eine leere Beschreibung vor, dann überspringt das Programm, das die Seite vorliest, das Bild. Ein Foto, das etwas erzählt, braucht seinen Satz. Dasselbe Foto kann auf einer Seite Verzierung und auf einer anderen Information sein, fragen Sie also, was es an dieser Stelle tut."
+		}
+	]
+}

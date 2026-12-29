@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "What does 1/250 mean on a camera?",
+			"a": "It means that the camera collects light for one 250th of a second. The larger the number after the slash, the shorter the time, so 1/500 is half as long and lets in half the light. On many cameras this setting is marked S or Tv."
+		},
+		{
+			"q": "What shutter speed do I need for running children or a dog?",
+			"a": "No single number fits, because the trail in the photo depends on speed, distance and direction. [Nikon's teaching notes](https://static.nikonusa.com/pdf/nikonschool/sat.pdf) suggest perhaps 1/250 for a person walking and 1/1000 for a bird in flight, so a run probably needs a time shorter than 1/250. Someone coming straight at you leaves a shorter trail than someone crossing the frame."
+		},
+		{
+			"q": "Why are the people blurred and the buildings sharp?",
+			"a": "The people moved while the camera was collecting light, and the buildings and the camera stood still. With a shorter time the people get clearer, and less light comes in. If the buildings are blurred too, the camera itself moved, which is covered in [Steady camera](handbook:camera-shake)."
+		},
+		{
+			"q": "How do I get streaks behind a cyclist?",
+			"a": "Turn the camera along with the cyclist while the shutter is open. The cyclist then keeps some detail, and the background turns into streaks. The time depends on the speed: you can try 1/60 first, then 1/30 and 1/15. Many frames may not work out."
+		},
+		{
+			"q": "Can motion blur be removed in editing?",
+			"a": "Software can reduce it a little, and it may leave false edges. The trail was recorded together with the thing that moved, so it stays in the picture. If the scene allows it, take the photo again with a shorter time."
+		}
+	]
+}

@@ -1,5 +1,5 @@
 {
-	"_source": "a2142a467515",
+	"_source": "f7f3b5bc8218",
 	"title": "Um fotolivro ou um zine",
 	"summary": "Como as fotos viram páginas. Imagens frente a frente, a dobra no meio, o corte nas bordas, grampos ou cola, e um exemplar de prova antes do resto.",
 	"figures.stack.caption": "Uma pilha de revistas em uma prateleira. As bordas viradas para a câmera são camadas de páginas finas. Daqui não se vê como elas estão presas.",
@@ -8,6 +8,8 @@
 	"figures.facing.items.1.label": "A página em frente",
 	"figures.facing.items.1.note": "Cor. Um vão claro com um barco branco, escuro dos dois lados.",
 	"figures.facing.caption": "Duas fotos de álbuns diferentes, postas lado a lado para este artigo. A faixa vertical de luz está nas duas, e o lugar, a cor e a distância são diferentes.",
+	"figures.magazine.alt": "Uma revista antiga aberta. A página da esquerda tem uma coluna de texto impresso sob o título London Cabmen. Na página da direita, dentro de linhas vermelhas finas, há uma pequena foto marrom de uma carruagem de aluguel puxada a cavalo, com o cocheiro e outro homem ao lado. Muito papel vazio cerca a foto.",
+	"figures.magazine.caption": "Uma página dupla do primeiro fascículo de Street Life in London, uma revista de 1877. O texto ocupa a página da esquerda, e uma única foto fica na página da direita. A dobra passa entre as duas.",
 	"figures.spread.steps.0.label": "Foto inteira",
 	"figures.spread.steps.0.alt": "Duas vacas marrons deitadas na grama à beira de um lago verde, com as cabeças bem próximas, perto do meio da foto.",
 	"figures.spread.steps.0.note": "As duas cabeças se encontram perto do meio.",

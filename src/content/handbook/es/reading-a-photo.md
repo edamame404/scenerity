@@ -22,6 +22,8 @@ Una interpretación es una afirmación con un motivo: «Creo que es una broma so
 
 Las fichas didácticas para fotografías antiguas también lo preguntan. La Library of Congress pregunta por qué se hizo una imagen y a qué público iba dirigida. Los US National Archives preguntan quién la tomó, cuándo y por qué.
 
+[[mill]]
+
 Las respuestas pueden estar en un pie de foto, en un álbum o en [los datos que lleva el archivo](handbook:photo-data). Si no encuentras alguna, escribe «no se sabe».
 
 [[company]]
@@ -45,6 +47,8 @@ Las respuestas pueden estar en un pie de foto, en un álbum o en [los datos que 
 [En un experimento](https://www.cogpsych.uni-konstanz.de/pdf/Thomes&Hubner_2014.pdf), 62 estudiantes de psicología miraron 12 fotos en blanco y negro, la mitad con un título de una palabra y la otra mitad con la indicación «sin título». Con título, las fotos les parecieron más llenas de sentido, sintieron que las entendían mejor y les hicieron pensar más. También colocaron las fotos con título un poco más arriba al ordenarlas. El efecto sobre los sentimientos fue menor.
 
 [En otro estudio](https://pmc.ncbi.nlm.nih.gov/articles/PMC7141085/), 42 personas miraron ocho pinturas, y un grupo leyó una descripción antes de cada una. En ese grupo, el 68 % creyó que había cambiado su manera de mirar. La forma en que los ojos pasaban de una parte a otra solo fue distinta en una pintura, una abstracta, y ni siquiera ahí la diferencia era segura.
+
+[[painting]]
 
 Las fichas citadas arriba son material didáctico, y en las páginas leídas para este artículo no consta que se hayan puesto a prueba. Para este artículo no se encontró ningún estudio que comprobara si describir primero lleva a una lectura distinta.
 

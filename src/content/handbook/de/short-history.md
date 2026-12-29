@@ -12,6 +12,8 @@ Das älteste erhaltene Foto, das in einer Kamera entstand, stammt von Joseph Nic
 
 **Ein scharfes Bild behalten (bekannt gegeben 1839).** Louis Daguerres Bild auf einer versilberten Platte, die Daguerreotypie, war sehr klar und wurde für Porträts beliebt.
 
+[[daguerre]]
+
 **Kopien machen (patentiert 1841).** Die Kalotypie von William Henry Fox Talbot verwendete ein Negativ aus Papier. Von einem ließen sich viele Abzüge machen.
 
 **Feine Einzelheiten und Kopien zugleich (vorgestellt 1851).** Frederick Scott Archer beschichtete Glas mit einer klebrigen Flüssigkeit, dem Kollodium. Die Platte musste innerhalb von etwa 15 Minuten, solange sie nass war, belichtet und entwickelt werden. Fotografen nahmen deshalb ein dunkles Zelt oder einen Wagen mit.

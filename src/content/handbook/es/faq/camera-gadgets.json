@@ -1,0 +1,25 @@
+{
+	"_source": "fe1f76e8a839",
+	"items": [
+		{
+			"q": "¿Las cámaras que imprimen en papel de recibo necesitan tinta?",
+			"a": "No, el propio papel se oscurece donde se calienta. La impresora tiene una fila de calentadores diminutos, y el papel pasa por delante de ellos línea a línea. Necesitas los rollos adecuados, de papel sensible al calor. Una impresora de recibos pequeña imprime sobre todo puntos negros, y donde hay muchos juntos el ojo ve gris."
+		},
+		{
+			"q": "¿Cómo evito que se borre una foto en papel térmico?",
+			"a": "Puedes frenarlo, y un escaneo o una foto de la copia conserva la imagen. La Universidad de Illinois dice que las copias térmicas empiezan a oscurecerse y a desvanecerse en menos de cinco años, incluso bien guardadas. [Ricoh, que fabrica este papel](https://www.rei.ricoh.com/technical-support/special-care-for-thermal-paper/), aconseja mantenerlo lejos de la luz del sol, de las lámparas fluorescentes fuertes, del calor y del agua. También se desaconsejan las fundas de PVC."
+		},
+		{
+			"q": "¿Es seguro el papel térmico de las cámaras para niños?",
+			"a": "No podemos decirlo, porque no encontramos ninguna prueba del papel que se vende para las cámaras infantiles. Desde 2020, el papel térmico en la UE puede contener como máximo un 0,02 % de bisfenol A (BPA), lo que equivale a una prohibición. El instituto alemán de evaluación de riesgos BfR dice que los sustitutos, como el bisfenol S, se han estudiado menos. Se puede preguntar al fabricante qué sustancia contienen sus rollos."
+		},
+		{
+			"q": "¿Es peligroso desmontar una cámara desechable?",
+			"a": "Sí, el flash que lleva dentro puede darte una descarga dolorosa. La Universidad de Colorado advierte de que su condensador, la pieza que almacena electricidad, se carga a más de 300 voltios y puede conservar la carga después de quitar la pila. Deja la carcasa cerrada."
+		},
+		{
+			"q": "¿Qué calidad tienen las fotos de una Kodak Charmera?",
+			"a": "Son pequeñas: 1440 por 1080 puntos, es decir, 1,6 megapíxeles, según [Wikipedia](https://en.wikipedia.org/wiki/Kodak_Charmera). El sensor es del tipo pequeño de 1/4 de pulgada, y el objetivo tiene una abertura fija de f/2,4. Para comparar, la Fujifilm X-T3 registra unos 26 megapíxeles. No hemos probado la cámara."
+		}
+	]
+}

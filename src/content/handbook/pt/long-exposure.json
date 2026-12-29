@@ -1,5 +1,5 @@
 {
-	"_source": "a9b3b8e936fe",
+	"_source": "d6bf2b895e4a",
 	"title": "Longa exposição",
 	"summary": "Segundos ou minutos de luz deixam lisa a água em movimento e transformam as estrelas em linhas. A câmera precisa de um apoio, e o ruído pode aumentar.",
 	"figures.moving.items.0.label": "Gotas como traços",
@@ -8,5 +8,9 @@
 	"figures.moving.items.1.note": "A água que cai é uma faixa lisa e pálida. As folhas estão nítidas.",
 	"figures.moving.caption": "Água em movimento, um pouco borrada, ao lado de coisas que ficaram paradas. Um tempo mais longo leva o mesmo efeito mais longe. Não se sabe se estas duas fotos são longas exposições.",
 	"figures.pond.alt": "Água escura de um lago pequeno, com reflexos brancos largos que terminam em laços e fios finos. Folhas amarelas e verdes à direita conservam o contorno.",
-	"figures.pond.caption": "A luz refletida na água em movimento virou véus brancos com laços finos nas bordas. As folhas à direita estão um pouco suaves, mas conservam a forma. Isso levou só uma fração de segundo. Ao longo de vários segundos, muito mais posições da água se somariam, e seria mais difícil distinguir cada laço."
+	"figures.pond.caption": "A luz refletida na água em movimento virou véus brancos com laços finos nas bordas. As folhas à direita estão um pouco suaves, mas conservam a forma. Isso levou só uma fração de segundo. Ao longo de vários segundos, muito mais posições da água se somariam, e seria mais difícil distinguir cada laço.",
+	"figures.star-trails.alt": "Uma igreja com uma cúpula alta, iluminada de amarelo à noite, sob um céu azul-escuro. Centenas de linhas de estrelas, longas, finas e curvas, atravessam o céu na diagonal, do alto à esquerda até embaixo à direita. Há casas e árvores sem folhas ao longo da borda de baixo.",
+	"figures.star-trails.caption": "Rastros de estrelas sobre uma igreja em Mainz, na Alemanha. A imagem foi montada com 246 fotos de 30 segundos cada uma, cerca de duas horas de luz no total. As estrelas desenharam arcos, e a igreja continuou nítida.",
+	"figures.light-drawing.alt": "Um rosto sorridente desenhado com linhas finas e brilhantes, cor de laranja, em um fundo preto: um círculo irregular, dois olhos redondos e uma boca larga. As pontas das linhas brilham um pouco mais.",
+	"figures.light-drawing.caption": "Um desenho de luz feito com luzes de LED. Elas foram movidas no ar enquanto o obturador estava aberto, e as linhas mostram o caminho que fizeram. O resto do quadro ficou preto, e não dá para ver quem desenhou."
 }

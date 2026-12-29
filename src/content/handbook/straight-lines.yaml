@@ -43,7 +43,15 @@ figures:
     caption:
       en: One window in two directions. The study of Mondrian's paintings below compared pictures in a similar way.
       uk: Одне вікно у двох напрямках. Схожим способом порівнювали картини в дослідженні про Мондріана, описаному нижче.
+  mondrian:
+    kind: photo
+    image: work:mondrian-lozenge
+    alt: { en: "A square abstract painting that stands on one corner, so that all four edges slant. Black lines, level and upright, divide it into large fields in white and very pale grey and smaller ones in yellow, black, blue and red.", uk: "Квадратна абстрактна картина, що стоїть на куті, тож усі чотири краї похилі. Чорні лінії, горизонтальні й вертикальні, ділять її на великі білі й дуже світлі сірі поля та менші: жовте, чорне, синє й червоне." }
+    caption:
+      en: "The edges of this canvas by Mondrian slant, and its black lines run level and upright. Four of the eight paintings in the study had slanting frames too. The summary does not name them, so this one may not be among them."
+      uk: "Краї цього полотна Мондріана похилі, а чорні лінії на ньому горизонтальні й вертикальні. Чотири з восьми картин у дослідженні теж мали похилі рами. У стислому викладі їх не названо, тож цієї серед них могло й не бути."
 sources:
+  - { name: "Art Institute of Chicago: Mondrian, Lozenge Composition with Yellow, Black, Blue, Red, and Gray", url: "https://www.artic.edu/artworks/109819" }
   - { name: "Oblique effect, Wikipedia", url: "https://en.wikipedia.org/wiki/Oblique_effect" }
   - { name: "Essock and others 2003: slanting patterns seen best in natural content (abstract)", url: "https://europepmc.org/article/MED/12742103" }
   - { name: "Latto, Brain and Kelly 2000: An oblique effect in aesthetics (abstract)", url: "https://journals.sagepub.com/doi/10.1068/p2352" }

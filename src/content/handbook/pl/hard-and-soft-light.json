@@ -1,5 +1,5 @@
 {
-	"_source": "ecf871e79ee8",
+	"_source": "30247d39cdc2",
 	"title": "Światło twarde i miękkie",
 	"summary": "Małe lub odległe źródło światła daje cienie o ostrych krawędziach. Duże, na przykład zachmurzone niebo, daje cienie miękkie albo prawie żadnych.",
 	"figures.soft.items.0.label": "Światło twarde",
@@ -21,5 +21,7 @@
 	"figures.parasol.caption": "Słońce oświetla tkaninę z góry, a oglądana od dołu w większości świeci. W ogrodzie z tyłu to samo słońce zostawia głęboki, ciemny cień obok jasnej trawy.",
 	"figures.curtains.caption": "Cienkie zasłony świecą na całej szerokości okna. Dwie małe jasne smugi o wyraźnych krawędziach, jedna na siedzisku, druga na podłodze, to światło, które ominęło tkaninę, prawdopodobnie przez szczelinę.",
 	"figures.chairs.caption": "Nasłoneczniona ziemia przy krzesłach jest prawie biała, a górna część wejścia za liśćmi prawie czarna. Na dole wyraźna granica oddziela słońce od cienia.",
-	"figures.subject.caption": "Plama światła ma proste boki, a roślina jest tu obecna tylko jako cień. Splot maty widać w świetle, a w ciemności prawie znika."
+	"figures.subject.caption": "Plama światła ma proste boki, a roślina jest tu obecna tylko jako cień. Splot maty widać w świetle, a w ciemności prawie znika.",
+	"figures.people.alt": "Dwie osoby w czerwieni na gołym szarym podłożu, w lewej dolnej części kadru, widziane prawie dokładnie z góry. Jedna trzyma aparat przy oczach, druga ma białą czapkę z daszkiem i plecak. Ich dwa ciemne cienie ciągną się daleko w górę kadru, a podłoże wokół jest puste.",
+	"figures.people.caption": "Tego zdjęcia nie było w badaniu. Dwie osoby widać z dużej wysokości, a ich własne cienie zajmują w kadrze znacznie więcej miejsca niż one same. Krawędzie cieni są wyraźne przy nogach i trochę bardziej miękkie przy głowach, które są dalej od ziemi."
 }

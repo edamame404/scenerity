@@ -1,5 +1,5 @@
 {
-	"_source": "4e8f26fd79a5",
+	"_source": "0372af9ce725",
 	"title": "Plusieurs vues en une seule image",
 	"summary": "Certains modes assemblent plusieurs vues : pour montrer ensemble des parties claires et sombres, pour photographier la nuit, pour obtenir plus de détails ou pour superposer des images. Ce qui bouge entre les vues peut laisser des traces.",
 	"figures.double.alt": "Un appareil photo sur un livre ouvert, en double exposition sur pellicule noir et blanc. Une ligne verticale en pointillé, un peu à droite du milieu, marque une limite. À sa droite, les plis d’un tissu se voient à travers la page, et une deuxième vue du livre est couchée sur le côté.",
@@ -16,5 +16,9 @@
 	"figures.window.steps.2.label": "Plus claire",
 	"figures.window.steps.2.alt": "La même fenêtre, éclaircie. On voit le mur rugueux à côté d’elle, tandis que le ciel et le mur de la maison, dehors, sont devenus d’un blanc uni.",
 	"figures.window.edit": "l’image entière a été assombrie de 2 crans dans une version et éclaircie de 2,5 crans dans l’autre.",
-	"figures.window.caption": "Une imitation des vues séparées que prend un mode HDR. Les deux retouches viennent d’une seule photo et ne contiennent donc aucun détail que la photo n’avait pas. De vraies prises de vue enregistreraient chacune une nouvelle lumière."
+	"figures.window.caption": "Une imitation des vues séparées que prend un mode HDR. Les deux retouches viennent d’une seule photo et ne contiennent donc aucun détail que la photo n’avait pas. De vraies prises de vue enregistreraient chacune une nouvelle lumière.",
+	"figures.stack.alt": "Une mouche grise sur une feuille verte, trois fois côte à côte. À gauche, la tête est nette, les ailes et l’arrière du corps sont flous. Au milieu, les ailes et l’arrière du corps sont nets, la tête est floue. À droite, la tête, les ailes et l’arrière du corps sont tous nets.",
+	"figures.stack.caption": "Une même mouche sur trois images. À gauche, la mise au point est sur la tête ; au milieu, sur les ailes et l’arrière du corps. L’image de droite assemble six vues, et toutes ces parties y sont donc nettes en même temps.",
+	"figures.panorama.alt": "Une photo très large et basse d’un rivage sous un ciel bleu. À gauche, de l’eau et un rocher bas ; au milieu, une plage de sable avec des roseaux ; à droite, de la roche plate et un jeune pin. Une forêt s’étend derrière.",
+	"figures.panorama.caption": "Un rivage à Hanko, en Finlande. L’appareil a été tourné pendant qu’il prenait plusieurs vues, et il les a assemblées lui-même. L’image obtenue est environ quatre fois et demie plus large que haute."
 }

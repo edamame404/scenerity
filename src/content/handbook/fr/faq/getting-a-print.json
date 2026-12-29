@@ -1,0 +1,25 @@
+{
+	"_source": "1a306b83297f",
+	"items": [
+		{
+			"q": "150 pixels par pouce suffisent-ils pour un grand tirage ?",
+			"a": "150 pixels par pouce peuvent suffire pour un grand tirage que l’on regarde de plus loin. Un laboratoire, Pro Lab, demande 300 et appelle 150 le minimum en pratique. WhiteWall cite 200 pour les grands tirages au mur. À une distance deux fois plus grande, l’œil distingue deux fois moins de détails, et les détails fins qui manquent se voient donc moins depuis l’autre bout de la pièce."
+		},
+		{
+			"q": "Un tirage à 600 pixels par pouce est-il plus net qu’un tirage à 300 ?",
+			"a": "La question n’est pas tranchée, car on n’a trouvé aucun test contrôlé comparant des tirages photo à 300 et à 600 pixels par pouce. Ctein, un photographe qui tire lui-même ses photos, trouvait 300 plus flou, mais de 600 à 900 rien ne lui paraissait nettement plus précis que ses 450 à 500 habituels. Il avertit que l’imprimante, le papier et la photo changent le résultat. Le gain dépend aussi de la distance à laquelle vous vous tenez."
+		},
+		{
+			"q": "Peut-on envoyer un fichier RAW à un laboratoire photo ?",
+			"a": "Un grand laboratoire, WhiteWall, n’accepte pas les fichiers RAW. Pour les tirages commandés en ligne, il accepte le JPG, le HEIC et le TIFF. Un [fichier RAW](handbook:raw-and-jpeg) doit d’abord être ouvert dans un logiciel de retouche et enregistré dans l’un de ces formats. D’autres laboratoires peuvent avoir d’autres listes : regardez donc la page d’envoi du vôtre."
+		},
+		{
+			"q": "Peut-on agrandir une petite photo en poster ?",
+			"a": "On peut agrandir une petite photo, et elle a alors moins de pixels par pouce de papier. WhiteWall avertit qu’ajouter des pixels dans un logiciel de retouche ordinaire peut rendre l’image floue, et renvoie à des programmes conçus pour agrandir. Une autre de ses pages dit que doubler la taille, quand c’est le laboratoire qui s’en charge, convient souvent si le fichier est bon. Un morceau découpé et imprimé à la taille finale montre à quoi s’attendre."
+		},
+		{
+			"q": "Pourquoi manque-t-il une partie de ma photo sur le tirage ?",
+			"a": "Le laboratoire a probablement coupé les bords ou imprimé la photo un peu plus grande que le papier, pour qu’il ne reste pas de liseré blanc. WHCC, par exemple, agrandit les tirages photographiques de 2 %. La partie perdue peut être bien plus grande quand la photo et le papier n’ont pas le même [format](handbook:aspect-ratio). Avant de commander, cherchez la page du laboratoire qui parle des bords, ou demandez combien il coupe."
+		}
+	]
+}

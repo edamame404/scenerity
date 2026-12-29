@@ -1,5 +1,5 @@
 {
-	"_source": "7e7db4ff61d4",
+	"_source": "87869431c75d",
 	"title": "La lumière du jour à la nuit",
 	"summary": "Un soleil bas donne de longues ombres et une couleur plus chaude, les nuages égalisent la lumière, et la nuit, les lampes prennent le relais. L’heure dorée n’a pas de définition unique.",
 	"figures.shadows.items.0.label": "Ombre courte",
@@ -8,6 +8,8 @@
 	"figures.shadows.items.1.note": "L’ombre s’étire des pieds jusqu’au bord de l’allée, à droite. Des ombres venues de l’extérieur de l’image traversent aussi l’allée.",
 	"figures.shadows.caption": "Plus le soleil est haut, plus l’ombre d’une même chose est courte. Ce sont deux endroits différents, et l’heure n’a été notée pour aucune des deux photos.",
 	"figures.edge.caption": "Le ciel est d’un bleu violet pâle en haut et presque blanc au-dessus des collines. Il est bien plus lumineux que le sol, devenu presque noir. L’heure n’a pas été notée.",
+	"figures.park.alt": "Une photo ancienne, brunâtre, prise d’en haut. Un homme et une femme marchent sur une allée claire entre une pelouse et un lac, près d’un grand saule. Leurs ombres et celle du tronc s’étirent sur l’allée vers le coin inférieur gauche.",
+	"figures.park.caption": "Un parc de Los Angeles vers 1919, photographié par Taizo Kato. Les ombres des deux personnes et du tronc s’étendent loin sur l’allée, ce qui indique un soleil bas. L’heure n’est pas connue.",
 	"figures.street.caption": "Le soleil éclaire une partie des étages supérieurs, et le bas de la maison est à l’ombre. La ligne suit une partie de la limite entre les deux. L’heure n’a pas été notée.",
 	"figures.blue.caption": "Le ciel est d’un bleu profond et reste plus clair que les maisons, qui sont presque noires. Les lampes brillent déjà. L’heure n’a pas été notée, et la couleur d’une photo ne prouve pas l’heure.",
 	"figures.clouds.caption": "De petits nuages bas dans le ciel ont une couleur chaude, et le verre en reflète quelques-uns. On ne voit pas de soleil direct sur les bâtiments. L’heure n’a pas été notée.",

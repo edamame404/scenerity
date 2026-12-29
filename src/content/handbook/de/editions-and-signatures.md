@@ -6,6 +6,8 @@ Ein Foto lässt sich beliebig oft abziehen. Ein Abzug aus einer limitierten Aufl
 
 Der Brauch stammt aus der Druckgrafik. Die Fotografin Jeanine Michna-Bales datiert seine Ankunft in der Fotografie auf die 1970er- und 1980er-Jahre.
 
+[[signac]]
+
 ## Was die Zeichen bedeuten
 
 - **2/20** ist der Abzug Nummer zwei aus einer Auflage von höchstens zwanzig.
@@ -36,7 +38,7 @@ Das ist keine Rechtsberatung. Die Texte wurden am 28. Dezember 2026 gelesen, nur
 
 **Frankreich, nur für die Mehrwertsteuer.** Eine Fotografie zählt als Kunst, wenn ihr Urheber sie aufgenommen, selbst abgezogen oder den Druck überwacht, signiert und innerhalb von dreißig Exemplaren nummeriert hat. Diese Fassung stammt vom 20. März 2024.
 
-2013 wies ein New Yorker Gericht die Klage eines Käufers ab, nachdem der Fotograf William Eggleston dieselben Bilder noch einmal hatte drucken lassen, in anderer Größe und mit einem anderen Verfahren. Nach Angaben des Center for Art Law befand das Gericht, die Zahlen hätten nicht versprochen, dass keine weitere Auflage folgt. Der Käufer hatte sich auf einen anderen Artikel des Gesetzes gestützt als den oben beschriebenen.
+2013 wies ein New Yorker Gericht die Klage eines Käufers ab, nachdem der Fotograf [William Eggleston](https://collections.vam.ac.uk/item/O82652/tricycle-memphis-photograph-eggleston-william/) dieselben Bilder noch einmal hatte drucken lassen, in anderer Größe und mit einem anderen Verfahren. Nach Angaben des Center for Art Law befand das Gericht, die Zahlen hätten nicht versprochen, dass keine weitere Auflage folgt. Der Käufer hatte sich auf einen anderen Artikel des Gesetzes gestützt als den oben beschriebenen.
 
 Für die Ukraine oder ein anderes Land wurde kein Gesetz über Auflagen gelesen.
 

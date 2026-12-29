@@ -1,5 +1,5 @@
 {
-	"_source": "c48d4900089c",
+	"_source": "903bb20f1428",
 	"title": "Come funziona la pellicola fotografica",
 	"summary": "La luce lascia un’immagine nascosta in minuscoli cristalli d’argento, e i bagni chimici la rendono visibile. Il colore viene da tre tipi di strato, e il risultato è un negativo o una diapositiva.",
 	"figures.grain.items.0.label": "Come sul sito",
@@ -12,5 +12,7 @@
 	"figures.films.items.0.note": "Sul negativo l’immagine è formata dall’argento.",
 	"figures.films.items.1.label": "Pellicola negativa a colori",
 	"figures.films.items.1.note": "Sul negativo la formano i coloranti in tre tipi di strato.",
-	"figures.films.caption": "Due uccelli acquatici su due pellicole. Tutte e due le foto sono mostrate in positivo, con i chiari e gli scuri al loro posto. I negativi non si vedono."
+	"figures.films.caption": "Due uccelli acquatici su due pellicole. Tutte e due le foto sono mostrate in positivo, con i chiari e gli scuri al loro posto. I negativi non si vedono.",
+	"figures.layers.alt": "Un disegno di due pile di strati piatti, con una freccia che va da quella di sinistra a quella di destra. A sinistra quattordici strati bianchi, grigi e neri poggiano su una spessa base grigia. Dei numeri indicano quattro gruppi dall’alto in basso: l’1 è accanto a due strati, il 2 accanto a tre, il 3 accanto a uno e il 4 accanto a tre. A destra gli stessi gruppi sono giallo, magenta, magenta chiaro e ciano.",
+	"figures.layers.caption": "I 14 strati di un’altra pellicola negativa a colori, la Fujicolor Superia, disegnati sulla loro spessa base di plastica, a sinistra prima dello sviluppo e a destra dopo. Il gruppo 1 reagisce alla luce blu, il gruppo 2 alla verde e il gruppo 4 alla rossa, e dopo lo sviluppo contengono, in quest’ordine, colorante giallo, magenta e ciano. Il numero 3 è uno strato in più per la luce verde-azzurra, e gli spessori non sono in scala."
 }

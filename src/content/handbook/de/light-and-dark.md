@@ -60,6 +60,8 @@ Stellen Sie nun das weiße Ding in den offenen Schatten, wo es ein Achtel des Li
 
 Wenn man davorsteht, übersieht man das leicht. In [einem bekannten Bild](https://www.illusionsindex.org/ir/20-checkershadow) haben ein helles Feld im Schatten und ein dunkles Feld im Licht genau dasselbe Grau, und das helle wirkt trotzdem heller. Ihre Augen rechnen den Schatten zum Teil heraus. Eine Kamera zeichnet das Licht so auf, wie es ankommt. Eine Szene, die gleichmäßig wirkte, kann deshalb auf dem Foto in helle und dunkle Flecken zerfallen. Der Schritt vom Auge zur Kamera ist unsere eigene Überlegung.
 
+[[checkerboard]]
+
 ## Die Belichtung entscheidet, wo Einzelheiten bleiben
 
 Liegen Sonne und Schatten für ein einziges Foto zu weit auseinander, entscheidet die Lichtmenge, die Sie ihm geben ([Belichtung](handbook:exposure)), was sichtbar bleibt:
@@ -77,6 +79,8 @@ Was die Kamera [misst](handbook:metering), verschiebt diese Entscheidung, und da
 Ein dunkles Foto kann an Nacht, Geheimnisse oder Traurigkeit denken lassen, ein helles an Luft und Ruhe. Es kann auch umgekehrt sein: Dunkelheit kann warm oder still wirken und ein sehr helles Bild leer. Die Tate beschreibt, wie Roy DeCarava seine Fotos in [den dunkelsten Tönen](https://www.tate.org.uk/visit/tate-modern/display/in-the-studio/poetics-of-blackness) abzog, die dazu anregen, langsamer zu werden und hinzusehen.
 
 In der Malerei gibt es für ein starkes Spiel von Hell und Dunkel ein Wort: [Chiaroscuro](https://www.tate.org.uk/art/art-terms/c/chiaroscuro), italienisch für hell-dunkel. In Gerrit van Honthorsts Gemälde [„Christus vor dem Hohepriester“](https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest) beleuchtet eine einzige Kerze zwei Gesichter und kaum mehr.
+
+[[candle]]
 
 ## Was das kostet
 

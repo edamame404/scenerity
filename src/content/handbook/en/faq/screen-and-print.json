@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "Do I have to calibrate my screen before printing photos?",
+      "a": "You can print without calibrating, and a small test print then shows the result directly. Calibrating means setting the screen exactly with a measuring device placed on it. It matters if you want a preview of the print on the screen, because that preview is only as reliable as the screen. The International Color Consortium says that repeating it about every six months is often enough."
+    },
+    {
+      "q": "Does it help to lighten a photo before printing?",
+      "a": "Lightening a photo can help when your screen is much brighter than the paper will be. How much to lighten depends on the paper and on the light where the print hangs, and no fixed number was found. A [small test print](handbook:getting-a-print) in two versions, one as it is and one a little lighter, lets you compare. The lighter file may then look too light on a screen."
+    },
+    {
+      "q": "Why do bright colours look duller on paper?",
+      "a": "Some strong colours of a screen are out of reach for ink and paper. The program or the printer then has to shift them or cut them off, and differences between them can disappear. A file that describes the paper, called a paper profile, lets an editing program imitate this on the screen before you print."
+    },
+    {
+      "q": "Do I need to convert my photo to CMYK for a photo lab?",
+      "a": "One lab, WhiteWall, asks for RGB files and advises against CMYK, the four ink colours of a printing press. It turns CMYK files back into RGB, and the colours may then change unexpectedly. It reads the [colour space](handbook:colour-space) stored in the file and treats a file without one as sRGB. Other labs may work differently, so ask yours."
+    },
+    {
+      "q": "Under which light do I check the colours of a print?",
+      "a": "The international standard for viewing prints says that the light of the place where the print will finally hang suits this purpose. The standard was renewed in 2025, and only its free preview was read. It sets a high level of light for comparing prints and a lower one for looking at a single picture. The same print looks darker in a dim corridor than by a window."
+    }
+  ]
+}

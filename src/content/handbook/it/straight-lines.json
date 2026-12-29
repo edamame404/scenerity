@@ -1,5 +1,5 @@
 {
-	"_source": "97ae6fec5473",
+	"_source": "f4ba9fa5173d",
 	"title": "Linee orizzontali, verticali e oblique",
 	"summary": "Le linee orizzontali o verticali vengono valutate con più precisione di quelle oblique. Nelle prove le disposizioni oblique sembravano meno stabili e più in movimento.",
 	"figures.window.caption": "Il davanzale, il lato superiore del telaio e i montanti della finestra si scostano al massimo di circa 1,5 gradi dall’orizzontale o dalla verticale. Le scanalature del muro ripetono la direzione orizzontale.",
@@ -12,5 +12,7 @@
 	"figures.turned.items.1.alt": "La stessa finestra ruotata di 45 gradi in senso orario e vista più da vicino. Ora il telaio della finestra e le scanalature del muro sono tutti obliqui.",
 	"figures.turned.items.1.note": "Le stesse linee, tutte oblique. Resta circa il 32 per cento della foto pubblicata.",
 	"figures.turned.edit": "ruotata di 45 gradi in senso orario e ritagliata nello stesso formato.",
-	"figures.turned.caption": "Una finestra in due direzioni. Lo studio sui quadri di Mondrian, più avanti, confrontava le immagini in modo simile."
+	"figures.turned.caption": "Una finestra in due direzioni. Lo studio sui quadri di Mondrian, più avanti, confrontava le immagini in modo simile.",
+	"figures.mondrian.alt": "Un dipinto astratto quadrato che poggia su un angolo, così che tutti e quattro i bordi sono obliqui. Linee nere, orizzontali e verticali, lo dividono in grandi campi, bianchi e di un grigio chiarissimo, e in altri più piccoli, giallo, nero, blu e rosso.",
+	"figures.mondrian.caption": "I bordi di questa tela di Mondrian sono obliqui, e le sue linee nere sono orizzontali e verticali. Anche quattro degli otto quadri dello studio avevano la cornice obliqua. Il riassunto non dice quali fossero, quindi questo potrebbe non essere tra loro."
 }

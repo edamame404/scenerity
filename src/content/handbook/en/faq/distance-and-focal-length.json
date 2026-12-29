@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Is lens compression real?",
+			"a": "Yes, far things do look close together in many long lens photos, and the cause is the distance you stand at. From one place, zooming makes near and far things grow together, so their sizes beside each other stay the same. You can test it: take a wide photo and a telephoto one without moving, then crop the wide one to match."
+		},
+		{
+			"q": "Why does my nose look big in a selfie?",
+			"a": "Because the phone is very close, and the nose is the nearest thing to the lens. Close up, the nearest thing looks large and everything behind it small. In [one study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045301) the faces of 18 men were rated slightly less attractive and less trustworthy when photographed from 45 centimetres than from 135."
+		},
+		{
+			"q": "Does the focal length change how a face looks?",
+			"a": "Yes, through distance: with a long lens you step back to keep the head the same size, and then the near and far parts of the face differ less in size. In [one study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) 45 people were photographed at 50, 85 and 105 millimetres in this way. Students chose the 50 millimetre version, taken from the closest distance, least often as the most attractive."
+		},
+		{
+			"q": "What does a 50 mm lens show on a camera with a smaller sensor?",
+			"a": "On a camera with a crop factor of 1.5 it shows about as much as a 75 mm lens on a full frame camera. You get that number by multiplying the focal length by the crop factor. The lens itself stays the same, and the smaller sensor catches only the middle of its picture."
+		},
+		{
+			"q": "Is cropping the same as zooming in?",
+			"a": "In part: from the same place both show near and far things in the same sizes beside each other. A crop has fewer pixels, the tiny dots a photo is made of. Cropping an 18 mm photo to the view of a 55 mm lens keeps about 11 percent of the picture. A wider view can't be cropped out of a narrow photo at all."
+		}
+	]
+}

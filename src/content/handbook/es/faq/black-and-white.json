@@ -1,0 +1,25 @@
+{
+	"_source": "b13ca0e87b12",
+	"items": [
+		{
+			"q": "¿Puedo recuperar el color de una foto en blanco y negro?",
+			"a": "No: si la cámara guardó solo un JPEG en blanco y negro, los colores ya no están. Todavía puedes teñirlo o cambiar su contraste. Un [archivo RAW](handbook:raw-and-jpeg) conserva los colores, así que puedes guardar RAW y JPEG a la vez: la pantalla muestra grises, y el archivo RAW sigue en color."
+		},
+		{
+			"q": "¿Por qué se ven iguales el rojo y el verde en blanco y negro?",
+			"a": "Una foto en blanco y negro solo conserva lo clara que es cada cosa, y un rojo y un verde pueden ser igual de claros. Entonces salen con el mismo gris, y solo los separan los bordes, la textura y las sombras. Un filtro de color, o los controles del rojo y del verde en un programa de edición, pueden separarlos."
+		},
+		{
+			"q": "¿Qué hace un filtro rojo en las fotos en blanco y negro?",
+			"a": "Un filtro rojo oscurece bastante el cielo azul y aclara las hojas de otoño. Deja pasar su propio color y frena los opuestos. Muchas cámaras lo imitan en un menú. Con un efecto fuerte se ven más el grano y los cuadraditos que deja la compresión del archivo, sobre todo en un cielo uniforme."
+		},
+		{
+			"q": "¿Qué es una foto en sepia?",
+			"a": "Una foto en sepia tiene un solo tinte marrón sobre todos sus grises. Esto se llama virado, y algunas cámaras ofrecen también azul y otros colores para hacerlo. También se puede teñir un JPEG en blanco y negro ya terminado, porque no hacen falta los colores de la escena."
+		},
+		{
+			"q": "¿Gustan más las fotos en blanco y negro que las de color?",
+			"a": "Los dos estudios leídos para esta página apuntan más al color. En uno, de 2023, las fotos agradables se valoraron como más agradables en color que en gris, y las desagradables, como más desagradables. En el otro, de 2019, los paisajes gustaron más en color. Solo se leyeron los resúmenes, y no dicen cuántas personas participaron."
+		}
+	]
+}

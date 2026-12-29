@@ -1,5 +1,5 @@
 {
-	"_source": "4e8f26fd79a5",
+	"_source": "0372af9ce725",
 	"title": "Várias fotos em uma",
 	"summary": "Alguns modos juntam várias fotos: para mostrar as partes claras e as escuras ao mesmo tempo, fotografar à noite, obter mais detalhe ou sobrepor imagens. O que se move entre uma foto e outra pode deixar rastros.",
 	"figures.double.alt": "Uma câmera sobre um livro aberto, em dupla exposição em filme preto e branco. Uma linha vertical tracejada, um pouco à direita do meio, marca uma borda. À direita dela, dobras de tecido aparecem através da página, e uma segunda vista do livro está deitada de lado.",
@@ -16,5 +16,9 @@
 	"figures.window.steps.2.label": "Mais clara",
 	"figures.window.steps.2.alt": "A mesma janela em versão mais clara. Dá para ver a parede áspera ao lado dela, enquanto o céu e a parede da casa lá fora ficaram totalmente brancos.",
 	"figures.window.edit": "a imagem inteira foi escurecida em 2 pontos e clareada em 2,5 pontos.",
-	"figures.window.caption": "Uma imitação das fotos separadas que um modo HDR faz. As duas edições vêm de uma única foto, por isso não têm nenhum detalhe que ela não tivesse. Em fotos reais, cada uma registraria luz nova."
+	"figures.window.caption": "Uma imitação das fotos separadas que um modo HDR faz. As duas edições vêm de uma única foto, por isso não têm nenhum detalhe que ela não tivesse. Em fotos reais, cada uma registraria luz nova.",
+	"figures.stack.alt": "Uma mosca cinza em uma folha verde, três vezes lado a lado. À esquerda, a cabeça está nítida, e as asas e a parte de trás do corpo estão desfocadas. No meio, as asas e a parte de trás estão nítidas, e a cabeça está desfocada. À direita, a cabeça, as asas e a parte de trás estão todas nítidas.",
+	"figures.stack.caption": "Uma mosca em três imagens. À esquerda, o foco está na cabeça; no meio, nas asas e na parte de trás do corpo. A imagem da direita junta seis fotos, por isso todas essas partes ficam nítidas ao mesmo tempo.",
+	"figures.panorama.alt": "Uma foto muito larga e baixa de uma praia sob um céu azul. À esquerda há água e uma rocha baixa; no meio, uma faixa de areia com juncos; à direita, rocha plana e um pinheiro jovem. Atrás deles se estende um bosque.",
+	"figures.panorama.caption": "O litoral em Hanko, na Finlândia. A câmera foi girada enquanto fazia várias fotos, e ela mesma as juntou. A largura do resultado é cerca de quatro vezes e meia a altura."
 }

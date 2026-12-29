@@ -1,5 +1,5 @@
 {
-	"_source": "ffbb9ce0cb10",
+	"_source": "2c9ecd9eea06",
 	"title": "Poziom i przechył",
 	"summary": "Jak bardzo aparat był obrócony na bok. Mały przechył łatwo zauważyć na długiej, równej linii, takiej jak morze; duży może wyglądać na zamierzony.",
 	"figures.turn.edit": "przeglądarka obraca zdjęcie i powiększa je tylko tyle, żeby nie zostały puste rogi.",
@@ -9,6 +9,8 @@
 	"figures.two.after.label": "Obrócone o 2°",
 	"figures.two.edit": "obrócono o 2 stopnie zgodnie z ruchem wskazówek zegara i przycięto do tego samego formatu.",
 	"figures.two.caption": "Ten sam brzeg w wersji ze strony i po obróceniu o 2 stopnie. Na granicy między wersjami widać, jak daleko przesuwa się linia.",
+	"figures.street.alt": "Róg ulicy w mocno przechylonym kadrze: pomnik z uskrzydloną postacią na szczycie, latarnia, biurowiec, sygnalizacja świetlna, samochody i ludzie. Wszystko, co pionowe, pochyla się w lewo, a jezdnia stromo opada.",
+	"figures.street.caption": "Zdjęcie uliczne, które jego autor nazywa kątem holenderskim. Latarnia i kolumna pomnika odchylają się od pionu o prawie 50 stopni, a jezdnia stromo opada w lewo.",
 	"figures.shore.caption": "Dwie krawędzie na dalekim brzegu, zmierzone na zdjęciu. Odchylają się od poziomu o 0,3 i 0,2 stopnia.",
 	"figures.beams.caption": "Belki są tu nachylone pod kątem od 10 do 11 stopni, a słupek odchyla się od pionu o mniej niż 1 stopień. Same skośne linie nie pokazują, czy aparat był przechylony."
 }

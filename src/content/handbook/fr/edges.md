@@ -10,6 +10,8 @@ L’image s’arrête quelque part, et chaque chose proche de son bord se retrou
 
 **Une coupe nette.** La chose continue hors de la photo. Elle paraît plus grande que le cadre, et une partie en est laissée à l’imagination.
 
+[[moulin-rouge]]
+
 **Un contact.** Deux lignes se rejoignent en un point ou se confondent. Il devient plus difficile de voir si la chose finit là ou si elle continue. Certains guides proposent de l’éviter en déplaçant un peu l’appareil, vers le haut, vers le bas ou sur le côté.
 
 [[gull]]

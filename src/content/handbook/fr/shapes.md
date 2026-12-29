@@ -37,7 +37,11 @@ Une photo est plate : ce que vous y voyez dépend donc de l’endroit où se tr
 
 Prises une à une, les études sur les pièces et les meubles ne s’accordent pas. [En 2022, 198 personnes](https://doi.org/10.3389/fpsyg.2022.933344) ont noté des images de salons créées par ordinateur : les salons aux formes arrondies ont été jugés légèrement plus beaux et ont plu légèrement plus. Le résumé précise que c’était le cas pour les pièces modernes et chez les femmes. En 2025, [deux expériences avec des images](https://pmc.ncbi.nlm.nih.gov/articles/PMC12099157/) de tables et de chaises n’ont montré aucune préférence claire pour les modèles arrondis. [Dans une autre, 196 personnes](https://doi.org/10.1038/s41598-025-23543-5) ont meublé un salon virtuel et ont choisi un peu plus souvent des meubles anguleux. Ce résultat venait surtout des hommes. De ce dernier article, lui aussi de 2025, seul le résumé (abstract) a été lu.
 
+[[living-rooms]]
+
 Les formes rondes et pointues s’associent aussi à des sons. Dans [une étude menée avec 917 personnes](https://pmc.ncbi.nlm.nih.gov/articles/PMC8591387/), environ 72 % ont associé « bouba » à une forme ronde et « kiki » à une forme pointue. Cette association était fiable dans 17 des 25 langues testées.
+
+[[bouba-kiki]]
 
 Ces tests portaient sur des formes, des objets ou des pièces présentés seuls. Aucune étude n’a été trouvée sur ce qu’un sujet rond ou anguleux apporte à une photo entière.
 

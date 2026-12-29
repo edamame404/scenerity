@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Why do fast things look bent in my photos?",
+			"a": "Most electronic shutters read the sensor row by row, and a fast thing moves on while the rows are being read. In the photo it can lean, stretch or bend. A shorter shutter speed makes each row clearer, and the bend stays. A still building can lean too when the camera turns."
+		},
+		{
+			"q": "How do I take photos without the shutter sound?",
+			"a": "Choose the electronic shutter in the camera menu, since it can be silent and has no curtains to shake the camera. The electronic first curtain is still heard. The silent shutter can bend fast things and leave stripes under some lamps."
+		},
+		{
+			"q": "Does a camera shutter wear out?",
+			"a": "A mechanical shutter does wear out: its curtains open and close for each photo. For the R3 Canon gives a figure of up to 500,000 openings. An electronic shutter starts and ends the photo on the sensor itself, without curtains."
+		},
+		{
+			"q": "Does flash work with the electronic shutter?",
+			"a": "On some cameras it doesn't: the Sony A7 IV and the Fujifilm X-T3 can't use flash with the electronic shutter. The Nikon Z6III can, at 1/60 of a second or longer. A shutter inside the lens opens the whole frame at once, and Hasselblad says that flash works at all speeds of its lens shutters."
+		}
+	]
+}

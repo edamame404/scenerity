@@ -18,6 +18,8 @@ Un laboratorio, WhiteWall, indica 300 pixel per pollice per chi guarda da vicino
 
 **Dalla macchina da stampa.** Una macchina da stampa compone le immagini con file di punti. Una regola diffusa chiede fino a due pixel per ogni fila, quindi 150 file per pollice portano a 300. In un forum di Adobe gli utenti parlano di un valore da uno e mezzo a due.
 
+[[dots]]
+
 ## Che cosa succede ai bordi
 
 Per evitare un filo bianco ai margini, un laboratorio può stampare la foto un po’ più grande della carta o tagliare la stampa finita (rifilatura). WHCC ingrandisce le stampe fotografiche del 2 per cento. Suggerisce di tenere le cose importanti a un quarto di pollice dal bordo, circa 6 mm, per le stampe non montate fino a 8 per 10 pollici, e a una distanza maggiore per quelle più grandi o montate. FinerWorks cerca di limitare la parte tagliata a circa un ottavo di pollice, 3 mm.

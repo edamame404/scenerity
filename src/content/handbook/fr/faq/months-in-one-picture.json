@@ -1,0 +1,25 @@
+{
+	"_source": "0a5560644180",
+	"items": [
+		{
+			"q": "Faut-il développer le papier d’une solargraphie ?",
+			"a": "Non, l’image est déjà sur le papier quand vous ouvrez la canette. C’est un négatif, et il n’est pas fixé : la lumière continue donc de le noircir. Ouvrez la canette dans une lumière faible, scannez la feuille avec un scanner à plat et inversez le fichier. Gardez ensuite la feuille dans le noir."
+		},
+		{
+			"q": "Quelle est la plus longue pose jamais réalisée en photo ?",
+			"a": "La plus longue que nous connaissions a duré huit ans et un mois. Regina Valkenborgh a installé en 2012 une canette de bière avec du papier photo dans un observatoire universitaire, et on l’a oubliée jusqu’en 2020. L’[université du Hertfordshire](https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can) y a compté 2 953 arcs tracés par le soleil et a écrit qu’elle est considérée comme la plus longue jamais réalisée."
+		},
+		{
+			"q": "Pourquoi un papier noir et blanc donne-t-il des couleurs en solargraphie ?",
+			"a": "Le papier a noirci tout seul à la lumière, sans révélateur, et le ton qu’il prend peut varier. Selon [Wikipédia](https://en.wikipedia.org/wiki/Solarigraphy), cela dépend de la couleur de la lumière, du papier, de la température, de l’humidité et de changements chimiques pendant la pose."
+		},
+		{
+			"q": "Peut-on laisser un appareil numérique dehors pour enregistrer le trajet du soleil ?",
+			"a": "Cela peut abîmer l’appareil. Le mode d’emploi du Canon PowerShot V10 dit que le diriger vers le soleil peut endommager le capteur ou d’autres pièces internes. Une canette avec un trou minuscule n’a pas d’objectif qui concentre la lumière du soleil en un point, et elle peut donc faire face au soleil pendant des mois."
+		},
+		{
+			"q": "Peut-on installer une canette de solargraphie dans un lieu public ?",
+			"a": "Demandez d’abord au propriétaire du lieu. Une canette scellée peut inquiéter les gens qui la trouvent : une étiquette avec vos coordonnées est donc utile, et votre propre balcon évite la question. Les passants n’apparaissent pas sur l’image, parce que seules les choses qui restent immobiles pendant toute la pose laissent une trace."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "8404baaaf388",
+	"items": [
+		{
+			"q": "Warum ist der Himmel auf meinen Fotos weiß, obwohl er blau war?",
+			"a": "Der Himmel wird weiß, wenn der Abstand zwischen Dunkel und Hell in der Szene größer ist, als die Kamera in einer Aufnahme festhalten kann. Ihre Augen passen sich an, während Sie vom Boden zum Himmel blicken, ein Foto muss beides zugleich unterbringen. Reicht das Licht für den dunklen Boden, können die Wolken und das Blau verschwinden."
+		},
+		{
+			"q": "Wie bekomme ich Himmel und Boden zusammen auf ein Foto?",
+			"a": "Sie können [mehrere Belichtungen zusammenfügen](handbook:several-frames), den Himmel mit einem Filter dämpfen, der auf einer Seite dunkel ist (Grauverlaufsfilter), oder eine Kameraeinstellung nutzen, die mehr Platz für helle Teile lässt. Zusammengefügte Aufnahmen brauchen eine unbewegte Szene, und die gerade Grenze des Filters macht auch einen Baum oder Turm dunkler, der darüber hinausragt. Fujifilm, Canon und Nikon warnen, dass eine solche Einstellung mehr Rauschen bringen kann, also feine Pünktchen im Foto."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen einer Belichtungsreihe und HDR?",
+			"a": "Bei einer Belichtungsreihe nimmt die Kamera dieselbe Ansicht mehrmals auf, dunkler und heller, und Sie behalten einzelne Fotos. HDR fügt solche Fotos zu einem zusammen, mit den hellen Teilen aus einer Aufnahme und den dunklen aus einer anderen. Ein Modell von Canon macht drei Aufnahmen, die bis zu 3 Blendenstufen von der mittleren entfernt sind, und jede Stufe verdoppelt oder halbiert das Licht. Sie können eine der Aufnahmen auswählen oder sie später zusammenfügen."
+		},
+		{
+			"q": "Gefallen HDR-Fotos den Menschen besser als normale?",
+			"a": "In einer Studie zeigten sie auf einem gewöhnlichen Bildschirm keine klare Vorliebe für HDR. Die HDR-Bilder, für einen solchen Bildschirm zusammengepresst, wurden oft nicht besser bewertet als die Einzelbelichtung, die am besten gefiel. Bilder auf einem speziellen HDR-Bildschirm wurden höher bewertet als auf einem gewöhnlichen. Gelesen wurden nur die Webseite der Autoren und ein kurzer Bericht, und Kameras haben sich seitdem verändert."
+		}
+	]
+}

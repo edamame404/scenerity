@@ -1,7 +1,12 @@
 {
-	"_source": "8b00a9d01648",
+	"_source": "a439fadfd3b1",
 	"title": "Edycje, podpisy i certyfikaty",
 	"summary": "Co znaczą 2/20, AP, vintage i certyfikat przy odbitce fotograficznej, kto składa obietnicę, która stoi za numerem, i co mówią o tym niektóre przepisy.",
 	"figures.posters.caption": "Dwa zadrukowane arkusze przyklejone do ściany. Nic na nich nie mówi, ile jest egzemplarzy. Litery pod sercem mogą być podpisem, ale zdjęcie tego nie rozstrzyga.",
+	"figures.signac.items.0.label": "Odbitka",
+	"figures.signac.items.0.alt": "Jasna odbitka z żaglowcami na żółto-zielonym morzu. Na marginesie papieru, po prawej na dole, widać mały podpis i numer.",
+	"figures.signac.items.1.label": "Prawy dolny róg",
+	"figures.signac.items.1.alt": "Ten sam róg w powiększeniu. Ołówkiem napisano P Signac, a na prawo od tego 28/40.",
+	"figures.signac.caption": "Grafika malarza Paula Signaca, mniej więcej z lat 90. XIX wieku. Na marginesie widać napisane ołówkiem podpis i numer 28/40, który odczytuje się jako odbitkę 28 z czterdziestu. Muzeum nie podaje, kiedy wpisano numer.",
 	"figures.backs.caption": "Odwrocia obrazów na targu ulicznym. Na każdym ręcznie wpisano tytuł, nazwisko i rok, a na niektórych także materiały. Takie obrazy są zwykle pojedynczymi dziełami, więc liczba egzemplarzy nie jest potrzebna. Na odbitce fotograficznej dopisuje się numer."
 }

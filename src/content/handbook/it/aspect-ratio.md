@@ -16,6 +16,8 @@ Quando si tiene la fotocamera in verticale, i numeri si scrivono spesso al contr
 
 **La pendenza della diagonale.** La linea da un angolo all’altro sale a 45 gradi in un quadrato, a circa 37 gradi nel 4:3, a 34 nel 3:2 e a 29 nel 16:9. Una linea inclinata della scena può correre lungo la diagonale in un formato e attraversarla in un altro.
 
+[[silent-film]]
+
 ## Orizzontale o verticale
 
 Anche girare la fotocamera cambia la forma. Non costa pixel, perché nei due casi si usa tutto il sensore. Ricavare un 4:5 verticale da una foto 3:2 orizzontale conserva solo circa metà dell’immagine.

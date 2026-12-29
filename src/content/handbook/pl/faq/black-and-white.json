@@ -1,0 +1,25 @@
+{
+	"_source": "b13ca0e87b12",
+	"items": [
+		{
+			"q": "Czy da się odzyskać kolor z czarno-białego zdjęcia?",
+			"a": "Nie, jeśli aparat zapisał tylko czarno-biały JPEG, kolory przepadły. Nadal możesz zabarwić zdjęcie albo zmienić jego kontrast. [Plik RAW](handbook:raw-and-jpeg) zachowuje kolory, więc możesz zapisywać RAW i JPEG razem: ekran pokazuje szarości, a plik RAW pozostaje kolorowy."
+		},
+		{
+			"q": "Dlaczego czerwony i zielony wyglądają tak samo na czarno-białym zdjęciu?",
+			"a": "Czarno-białe zdjęcie zachowuje tylko jasność każdej rzeczy, a czerwień i zieleń mogą być tak samo jasne. Wychodzą wtedy jako ta sama szarość i odróżniają je już tylko krawędzie, faktura i cienie. Rozdzielić je może filtr barwny albo suwaki czerwieni i zieleni w programie do obróbki."
+		},
+		{
+			"q": "Co daje czerwony filtr w fotografii czarno-białej?",
+			"a": "Czerwony filtr sprawia, że błękitne niebo staje się dość ciemne, a jesienne liście jaśnieją. Przepuszcza swój własny kolor, a zatrzymuje przeciwne. Wiele aparatów naśladuje go w menu. Przy mocnym efekcie łatwiej dostrzec ziarno i małe kwadraty po kompresji pliku, najbardziej na równym niebie."
+		},
+		{
+			"q": "Co to jest zdjęcie w sepii?",
+			"a": "Zdjęcie w sepii ma jeden brązowy odcień nałożony na wszystkie szarości. Nazywa się to tonowaniem, a niektóre aparaty mają do tego też niebieski i inne kolory. Tonować można również gotowy czarno-biały JPEG, bo kolory ze sceny nie są do tego potrzebne."
+		},
+		{
+			"q": "Czy ludzie wolą zdjęcia czarno-białe, czy kolorowe?",
+			"a": "Dwa badania przeczytane na potrzeby tej strony wskazują raczej na kolor. W jednym, z 2023 roku, przyjemne zdjęcia oceniano w kolorze jako przyjemniejsze niż w szarości, a nieprzyjemne jako bardziej nieprzyjemne. W drugim, z 2019 roku, krajobrazy bardziej podobały się w kolorze. Przeczytano tylko streszczenia, a nie podano w nich, ile osób wzięło udział."
+		}
+	]
+}

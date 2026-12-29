@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "How many kelvin is daylight?",
+			"a": "On one Canon camera the daylight setting stands for about 5200 K, and the setting for incandescent lamps for about 3200 K. Kelvin is the unit for the colour of light, and a higher number means bluer light. Shade lies at 7000 to 8000 K, depending on the maker."
+		},
+		{
+			"q": "Why does a higher kelvin number make the photo warmer?",
+			"a": "The number tells the camera which light to expect, and a high number stands for bluish light. The camera balances that light by adding orange, so the photo gets warmer. With a low number it expects orange light, and the photo turns bluer."
+		},
+		{
+			"q": "How do I get rid of a green cast under fluorescent lamps?",
+			"a": "Move the tint scale towards pink, because the kelvin number runs only from blue to orange. For fluorescent lamps Nikon suggests its own setting for them in place of a number. For artificial light Canon suggests a green or magenta correction where it is needed."
+		},
+		{
+			"q": "What is white balance bracketing for?",
+			"a": "It saves the same photo in several colour versions, so you can choose one later. Canon, Fujifilm and Panasonic make three and the Nikon Z8 up to nine. The cost is more files, and on Canon shorter bursts. From a [RAW file](handbook:raw-and-jpeg) you can make such versions afterwards without it."
+		}
+	]
+}

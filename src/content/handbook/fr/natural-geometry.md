@@ -14,9 +14,11 @@ En mathématiques, cela peut continuer sans fin. Dans la nature, cela s’arrêt
 
 **Les feuilles autour d’un centre.** Chez certaines plantes, chaque nouvelle partie pousse environ 137,5 degrés plus loin autour du centre que la précédente. C’est ce qu’on appelle l’angle d’or, et l’exemple habituel est celui des graines de tournesol. Il est lié au [nombre d’or](handbook:golden-ratio).
 
-[[agave]]
+[[sunflower]]
 
-**Les fissures et les alvéoles.** Dans une matière qui peut s’étirer, trois fissures se rejoignent souvent à 120 degrés. Dans une matière rigide, les nouvelles fissures ont tendance à rejoindre les anciennes à angle droit. La boue qui sèche peut présenter l’un ou l’autre dessin. Les alvéoles d’un rayon de miel ont six côtés. Les photos de cette page n’en montrent pas.
+**Les fissures et les alvéoles.** Dans une matière qui peut s’étirer, trois fissures se rejoignent souvent à 120 degrés. Dans une matière rigide, les nouvelles fissures ont tendance à rejoindre les anciennes à angle droit. La boue qui sèche peut présenter l’un ou l’autre dessin. Les alvéoles d’un rayon de miel ont six côtés. Cette page ne montre pas de rayon de miel.
+
+[[mud]]
 
 ## Ce qui change sur la photo
 
@@ -24,9 +26,11 @@ En mathématiques, cela peut continuer sans fin. Dans la nature, cela s’arrêt
 
 **Ce qu’il y a derrière.** Les lignes fines se voient sur un fond uni plus clair ou plus sombre qu’elles. Devant d’autres détails fins, elles se confondent avec eux.
 
+[[shoots]]
+
 **L’endroit où vous êtes.** Vues juste au-dessus, des feuilles autour d’un centre ressemblent à une étoile ou à une roue. Vues de côté, elles ressemblent à un éventail.
 
-[[shoots]]
+[[agave]]
 
 ## Ce que cela coûte
 

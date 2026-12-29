@@ -1,0 +1,25 @@
+{
+	"_source": "50c3e3844f0d",
+	"items": [
+		{
+			"q": "Quais são as cores quentes e quais são as frias?",
+			"a": "Vermelho, laranja e amarelo costumam ser chamados de cores quentes, e azul e azul-esverdeado, de cores frias. As fontes discordam sobre onde exatamente os dois grupos se dividem, e o verde e o roxo ficam entre eles. A luz também muda as cores: o sol do fim da tarde faz tudo o que toca parecer mais quente."
+		},
+		{
+			"q": "Que tamanho mínimo um acento de cor precisa ter?",
+			"a": "Ele pode ser muito pequeno, desde que seja claramente diferente do que está em volta. Nas fotos daqui, uma mala vermelha cobre um pouco menos de 1% do quadro, e uma folha de outono, só cerca de 0,2%. Em [um teste com um padrão simples](https://palmerlab.berkeley.edu/pdf/Poggesi-VSS2009.pdf), quanto mais o acento diferia das outras cores, menor as pessoas o faziam. Esse teste não usou fotos."
+		},
+		{
+			"q": "O vermelho chama mais a atenção do que outras cores?",
+			"a": "Isso não foi demonstrado para fotos em geral. Alguns estudos encontraram pouco ou nenhum efeito da cor sobre o lugar para onde as pessoas olham, e outro concluiu que isso depende do tipo de imagem. É fácil achar uma única coisa vermelha quando as cores em volta são poucas e discretas, e o mesmo vale para uma azul entre cores quentes."
+		},
+		{
+			"q": "Como fazer uma cor se destacar na foto?",
+			"a": "Procure um lugar onde ela esteja cercada só por uma ou duas cores discretas, como pedra cinza ou neblina. Chegar mais perto ou cortar a foto dá a ela uma parte maior do quadro. Se você deixa todas as cores mais fortes na edição, o fundo também fica mais forte."
+		},
+		{
+			"q": "Um acento de cor ainda funciona em preto e branco?",
+			"a": "Só funciona se o acento também for mais claro, mais escuro ou mais nítido do que aquilo que o cerca. Uma coisa vermelha e uma verde com a mesma luminosidade viram o mesmo cinza. Você pode verificar isso antes de decidir, olhando uma cópia da foto em preto e branco."
+		}
+	]
+}

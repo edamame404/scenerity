@@ -1,0 +1,25 @@
+{
+	"_source": "1c80fbc02901",
+	"items": [
+		{
+			"q": "¿Tengo que calibrar la pantalla antes de imprimir fotos?",
+			"a": "Puedes imprimir sin calibrar, y entonces una copia de prueba pequeña muestra directamente el resultado. Calibrar es ajustar la pantalla con exactitud mediante un aparato de medida que se coloca sobre ella. Importa si quieres una vista previa de la copia en la pantalla, porque esa vista solo es tan fiable como la pantalla. El International Color Consortium dice que muchas veces basta con repetirlo más o menos cada seis meses."
+		},
+		{
+			"q": "¿Ayuda aclarar una foto antes de imprimirla?",
+			"a": "Aclarar una foto puede ayudar cuando tu pantalla brilla mucho más de lo que brillará el papel. Cuánto aclararla depende del papel y de la luz del sitio donde cuelgue la copia, y no se encontró ningún número fijo. Una [copia de prueba pequeña](handbook:getting-a-print) en dos versiones, una tal cual y otra un poco más clara, te deja comparar. El archivo más claro puede verse después demasiado claro en una pantalla."
+		},
+		{
+			"q": "¿Por qué los colores vivos se ven apagados en papel?",
+			"a": "Algunos colores intensos de la pantalla quedan fuera del alcance de la tinta y el papel. El programa o la impresora tienen entonces que desplazarlos o cortarlos, y las diferencias entre ellos pueden desaparecer. Un archivo que describe el papel, llamado perfil de papel, permite a un programa de edición imitar esto en la pantalla antes de imprimir."
+		},
+		{
+			"q": "¿Tengo que pasar la foto a CMYK para el laboratorio?",
+			"a": "Un laboratorio, WhiteWall, pide archivos RGB y desaconseja CMYK, los cuatro colores de tinta de una imprenta. Vuelve a pasar a RGB los archivos CMYK, y entonces los colores pueden cambiar de forma inesperada. Lee el [espacio de color](handbook:colour-space) guardado en el archivo y trata como sRGB un archivo que no lo lleve. Otros laboratorios pueden trabajar de otra manera, así que pregunta al tuyo."
+		},
+		{
+			"q": "¿Con qué luz reviso los colores de una copia?",
+			"a": "La norma internacional para mirar copias dice que para esto sirve la luz del sitio donde la copia colgará finalmente. La norma se renovó en 2025, y solo se leyó su vista previa gratuita. Fija un nivel alto de luz para comparar copias y otro más bajo para mirar una sola imagen. La misma copia se ve más oscura en un pasillo en penumbra que junto a una ventana."
+		}
+	]
+}

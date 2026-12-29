@@ -60,6 +60,8 @@ Agora ponha a coisa branca na sombra aberta, com um oitavo da luz. Pelo nosso c�
 
 É fácil não notar isso quando se está no lugar. Em [uma imagem bem conhecida](https://www.illusionsindex.org/ir/20-checkershadow), um quadrado claro na sombra e um quadrado escuro na luz têm exatamente o mesmo cinza, e mesmo assim o claro parece mais claro. Os seus olhos descontam a sombra em parte. A câmera registra a luz como ela chega, por isso uma cena que parecia uniforme pode sair com manchas claras e escuras. A passagem do olho para a câmera é um raciocínio nosso.
 
+[[checkerboard]]
+
 ## A exposição decide qual parte guarda os detalhes
 
 Quando o sol e a sombra estão distantes demais para uma só foto, a quantidade de luz que você dá a ela ([exposição](handbook:exposure)) decide o que continua visível:
@@ -77,6 +79,8 @@ O que a câmera [mede](handbook:metering) desloca essa escolha, e o [histograma]
 Uma foto escura pode lembrar a noite, segredos ou tristeza, e uma clara, ar e calma. Também pode ser o contrário: a escuridão pode parecer acolhedora ou silenciosa, e uma imagem muito clara, vazia. A Tate descreve como Roy DeCarava ampliava fotos nos [tons mais escuros](https://www.tate.org.uk/visit/tate-modern/display/in-the-studio/poetics-of-blackness), que convidam as pessoas a olhar mais devagar.
 
 Os pintores têm uma palavra para um jogo forte de claro e escuro: [chiaroscuro](https://www.tate.org.uk/art/art-terms/c/chiaroscuro), "claro-escuro" em italiano. Em [Cristo diante do sumo sacerdote](https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest), de Gerrit van Honthorst, uma única vela ilumina dois rostos e pouco mais.
+
+[[candle]]
 
 ## O que isso custa
 

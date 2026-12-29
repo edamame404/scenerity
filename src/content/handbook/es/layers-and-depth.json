@@ -1,5 +1,5 @@
 {
-	"_source": "214182bf3066",
+	"_source": "c7cbe1d66874",
 	"title": "Cerca, en medio y lejos",
 	"summary": "Una foto es plana y, aun así, se ve enseguida qué está cerca y qué está lejos. Las señales vienen de la superposición, el tamaño, la textura y la neblina.",
 	"figures.bay.steps.0.label": "Tres planos",
@@ -23,5 +23,9 @@
 	"figures.roofs.edit": "se recortaron dos partes del mismo tamaño de una sola foto y se ampliaron por igual.",
 	"figures.roofs.caption": "Superposición, tamaños menores y textura más fina en una sola foto.",
 	"figures.valley.alt": "Tallos secos de hinojo y juncos verdes delante, y un valle pálido y montañas detrás. Un recuadro está sobre los juncos y el otro sobre el valle.",
-	"figures.valley.caption": "Neblina sobre un valle. En una escala de 0 a 100, entre las partes claras y las oscuras de los juncos hay una diferencia de unos 42, y entre las del valle, de unos 14. El color del recuadro de los juncos es unas nueve veces más intenso. Se midió en la foto publicada, sin contar el 5 % más claro ni el 5 % más oscuro. El sol bajo y la película pueden explicar parte de la diferencia."
+	"figures.valley.caption": "Neblina sobre un valle. En una escala de 0 a 100, entre las partes claras y las oscuras de los juncos hay una diferencia de unos 42, y entre las del valle, de unos 14. El color del recuadro de los juncos es unas nueve veces más intenso. Se midió en la foto publicada, sin contar el 5 % más claro ni el 5 % más oscuro. El sol bajo y la película pueden explicar parte de la diferencia.",
+	"figures.painted-distance.alt": "Un paisaje pintado, amplio y visto desde arriba. Delante hay suelo marrón y rocas, donde un anciano medio desnudo se arrodilla junto a una mesa de piedra con un libro abierto. Detrás hay colinas verdes, pueblos y un río sinuoso, y más lejos, una orilla azul, una bahía con barcos y montañas muy pálidas.",
+	"figures.painted-distance.caption": "En este cuadro del siglo XVI, el color y la claridad cambian con la distancia. El suelo de delante es marrón, la tierra de detrás es verde y la orilla lejana es azul. Las montañas del horizonte son casi tan claras como las nubes que tienen encima.",
+	"figures.depth-map.alt": "Una habitación cuadrada vista de frente, en tonos grises. Las paredes, el suelo y el techo son blancos en el borde delantero y se oscurecen hacia la pared del fondo, que es negra. Un bloque bajo, delante, es gris claro, y uno alto, detrás, es gris medio.",
+	"figures.depth-map.caption": "Un mapa de profundidad de una habitación con dos bloques. El bloque cercano es claro, el más lejano es más oscuro y la pared del fondo es negra. Un programa de ordenador dibujó este mapa a partir de un modelo de la habitación, así que no es una estimación hecha con una foto."
 }

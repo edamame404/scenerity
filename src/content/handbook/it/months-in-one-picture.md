@@ -2,6 +2,8 @@
 
 La solarigrafia, detta anche solargrafia, registra in una sola immagine il percorso del sole nel cielo. La fotocamera di solito è una lattina con un foro minuscolo e senza obiettivo (fotocamera a foro stenopeico). Dentro c’è un foglio di carta fotografica in bianco e nero. La lattina resta nello stesso posto per giorni o mesi.
 
+[[sun-paths]]
+
 La luce forte scurisce questa carta da sola, senza rivelatore. Lo fa lentamente, e questo va bene per una posa così lunga. Ogni giorno di sole aggiunge una linea. Compaiono anche gli edifici e gli alberi, che stanno fermi.
 
 [[moment]]
@@ -45,7 +47,7 @@ Passala in uno scanner piano, inverti il file e, se vuoi, aumenta il contrasto. 
 - L’acqua è un problema frequente. In un osservatorio l’umidità rovinava spesso le immagini, e la carta si arricciava.
 - Le persone non lasciano traccia, dice la guida, a meno che non restino ferme per tutta l’esposizione.
 
-Nel 2020 l’Università dell’Hertfordshire ha reso nota un’immagine di quell’osservatorio, ritenuta l’esposizione più lunga mai fatta. Regina Valkenborgh aveva messo una lattina di birra nel 2012, e la lattina era stata dimenticata. L’immagine mostra 2953 archi in otto anni e un mese.
+Nel 2020 l’Università dell’Hertfordshire ha reso nota un’immagine di quell’osservatorio, ritenuta l’esposizione più lunga mai fatta. [Regina Valkenborgh](https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can) aveva messo una lattina di birra nel 2012, e la lattina era stata dimenticata. L’immagine mostra 2953 archi in otto anni e un mese.
 
 ## Da provare
 

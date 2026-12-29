@@ -1,5 +1,5 @@
 {
-	"_source": "7e7db4ff61d4",
+	"_source": "87869431c75d",
 	"title": "A luz ao longo do dia e da noite",
 	"summary": "O sol baixo dá sombras longas e cores mais quentes, as nuvens uniformizam a luz e, à noite, as lâmpadas assumem. A hora dourada não tem uma definição única.",
 	"figures.shadows.items.0.label": "Sombra curta",
@@ -8,6 +8,8 @@
 	"figures.shadows.items.1.note": "A sombra se estende dos pés até a borda do caminho, à direita. Sombras vindas de fora da imagem também atravessam o caminho.",
 	"figures.shadows.caption": "Quanto mais alto está o sol, mais curta é a sombra da mesma coisa. São dois lugares diferentes, e a hora não foi anotada em nenhum dos casos.",
 	"figures.edge.caption": "O céu é azul-violeta pálido no alto e quase branco acima dos morros. Ele é muito mais claro que o chão, que ficou quase preto. A hora do dia não foi anotada.",
+	"figures.park.alt": "Uma foto antiga, em tons de marrom, tirada do alto. Um homem e uma mulher andam por um caminho claro entre um gramado e um lago, perto de um salgueiro grande. As sombras deles e a do tronco se estendem pelo caminho em direção ao canto inferior esquerdo.",
+	"figures.park.caption": "Um parque em Los Angeles por volta de 1919, fotografado por Taizo Kato. As sombras das duas pessoas e do tronco da árvore vão longe pelo caminho, o que indica um sol baixo. Não se sabe a que horas a foto foi feita.",
 	"figures.street.caption": "O sol bate em parte dos andares de cima, e a parte de baixo da casa está na sombra. A linha segue um trecho da divisa entre os dois. A hora do dia não foi anotada.",
 	"figures.blue.caption": "O céu é de um azul profundo e ainda está mais claro que as casas, que são quase pretas. As lâmpadas já brilham forte. A hora não foi anotada, e a cor em uma foto não prova que horas eram.",
 	"figures.clouds.caption": "Nuvens pequenas, baixas no céu, têm uma cor quente, e o vidro espelha algumas delas. Não se vê sol direto nos prédios. A hora do dia não foi anotada.",

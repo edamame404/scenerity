@@ -13,6 +13,10 @@ Ein Filter ist ein Stück Glas vor dem Objektiv. Er verändert das Licht, bevor 
 
 **Polfilter.** Sie drehen ihn in seiner Fassung und schauen dabei zu. Spiegelungen auf Wasser, Glas und anderen Oberflächen, die nicht aus Metall sind, werden schwächer oder stärker.
 
+[[mudflats]]
+
+Auf Wasser kann eine Spiegelung verdecken, was unter der Oberfläche liegt.
+
 [[fish]]
 
 Am stärksten ist die Wirkung, wenn Sie schräg auf die Oberfläche schauen, in einem Winkel von etwa 30 bis 40 Grad zu ihr.
@@ -61,7 +65,7 @@ Ein Himmel lässt sich später mit einer Maske abdunkeln (siehe [Nur einen Teil 
 
 ## Was darüber bekannt ist
 
-Von keinem der Fotos auf dieser Seite ist bekannt, dass es mit einem Filter aufgenommen wurde.
+Die beiden Fotos vom Watt wurden mit einem Polfilter aufgenommen. Von keinem der anderen Fotos auf dieser Seite ist bekannt, dass es mit einem Filter aufgenommen wurde.
 
 Eine kurze Suche fand keine Studie dazu, wie Menschen auf Fotos reagieren, die mit und ohne diese Filter aufgenommen sind. Der Mist-Filter ist hier nach der Übersicht seines Herstellers beschrieben.
 

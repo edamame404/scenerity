@@ -42,6 +42,8 @@ Kręcone schody obracają się i jednocześnie wznoszą, jak sprężyna (dokład
 
 [W badaniu internetowym](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/) 118 osób oceniało piękno 15 narysowanych spiral. Gusty się różniły, a autorzy wyodrębnili trzy grupy: 33 osoby wolały spirale równomierne, 45 wolało złote i inne szybko rosnące, a 40 robiło między nimi mniejszą różnicę.
 
+[[fifteen]]
+
 [W drugim teście](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/) 79 osób wybierało spośród trzech spiral, pokazywanych parami. Równomierna, rosnąca i złota zajmowały pierwsze miejsce mniej więcej równie często.
 
 Były to same linie na białym tle. W [ankiecie internetowej z 2021 roku](https://doi.org/10.47611/jsrhs.v10i1.1346) wypróbowano złotą spiralę jako wskazówkę do komponowania zdjęć. Wersji wykonanych z jej pomocą nie oceniano lepiej niż tych bez złotej proporcji. Przeczytano tylko streszczenie (abstrakt). Nie znaleziono badania dotyczącego zdjęć prawdziwych spiral.

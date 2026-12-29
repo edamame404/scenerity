@@ -1,0 +1,21 @@
+{
+	"_source": "baaea1cabc79",
+	"items": [
+		{
+			"q": "Che differenza c’è tra angolo acuto, retto e ottuso?",
+			"a": "Un angolo acuto ha meno di 90 gradi, uno retto ne ha esattamente 90 e uno ottuso è tra 90 e 180. Un giro completo ha 360 gradi. Le due lancette dell’orologio in questa pagina sono a circa 56 gradi l’una dall’altra, quindi il loro angolo è acuto."
+		},
+		{
+			"q": "Perché un angolo retto sembra storto nella mia foto?",
+			"a": "Un angolo che nella scena è retto lo è anche nella foto solo quando lo guardi esattamente di fronte. Di lato o dal basso diventa più stretto o più largo. Lo mostra il cartello giallo in questa pagina: da più lontano uno dei suoi angoli misura circa 97 gradi, e da più vicino e dal basso lo stesso angolo ne misura circa 113."
+		},
+		{
+			"q": "Come controllo l’angolo di una linea in una foto?",
+			"a": "Confronta la linea con il bordo dell’inquadratura: una linea orizzontale ha 0 gradi, una verticale 90. La linea da angolo ad angolo dà un altro riferimento, 33,7 gradi in una foto 3:2. Per un angolo che sembra retto, appoggia un foglio di carta allo schermo e guarda di quanto si scosta dai 90 gradi."
+		},
+		{
+			"q": "L’angolo in una foto è la stessa cosa dell’angolazione della fotocamera?",
+			"a": "No, qui l’angolo è inteso come in geometria: di quanto una linea è ruotata rispetto a un’altra. L’angolazione dice se la fotocamera guarda il soggetto dal basso, in piano o dall’alto, e ne parla l’articolo su [altezza e angolazione della fotocamera](handbook:camera-height). Le due cose sono legate, perché una nuova posizione della fotocamera cambia gli angoli nella foto."
+		}
+	]
+}

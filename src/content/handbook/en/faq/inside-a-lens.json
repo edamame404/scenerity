@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "What do the letters on a lens mean?",
+			"a": "They differ from maker to maker, and among other things they name the mount, the motor and the stabiliser. The mount is the fitting that joins lens and camera: EF is for Canon cameras with a mirror, Z for Nikon ones without. STM and USM are Canon's names for focus motors. OIS on a Fujifilm lens means that it steadies the picture. A longer list is in [this guide](https://expertphotography.com/what-do-the-numbers-and-letters-on-lenses-mean)."
+		},
+		{
+			"q": "Why does my lens look purple or green?",
+			"a": "The colour comes from the coating, a very thin layer on the glass that weakens reflections. The little light that is still reflected often looks purple or green. A bare glass surface sends back 4 to 10 percent of the light, according to Zeiss. With three layers Zeiss calculates less than 0.4 percent."
+		},
+		{
+			"q": "Does a lens with more glass elements take sharper photos?",
+			"a": "The number alone does not tell you. More elements can correct more errors of the glass, and they also add surfaces that reflect light. The Canon Prima Mini II has 3 elements, and the Fujinon 18-55mm zoom has 14. None of the numbers printed on a lens says how sharp it is."
+		},
+		{
+			"q": "What is a fast lens?",
+			"a": "A fast lens is one that opens wide, for example to f/1.4. More light comes in, so a shorter time is enough for the same scene. The wide opening needs wide glass, and such a lens is usually larger and heavier. The number is printed on the lens as f/1.4 or 1:1.4, and what a wide opening does to the picture is in [aperture](handbook:aperture)."
+		},
+		{
+			"q": "How do I know which lens cap fits my lens?",
+			"a": "Look for the number after the sign Ø on the front of the lens. It gives the width of the thread in millimetres, and a cap with the same number fits. The number is often printed inside the old cap as well. Do not confuse it with the focal length, such as 50mm, which is also in millimetres."
+		}
+	]
+}

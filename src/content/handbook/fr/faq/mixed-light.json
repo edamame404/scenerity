@@ -1,0 +1,25 @@
+{
+	"_source": "814bf4bcc901",
+	"items": [
+		{
+			"q": "Pourquoi une partie de ma photo est-elle orange et une autre bleue ?",
+			"a": "Deux sortes de lumière se rencontrent sur la photo, par exemple une lampe orange et la lumière bleutée d’une fenêtre. La balance des blancs n’a qu’un réglage pour toute l’image, et l’une des lumières au moins garde donc sa teinte. Vos yeux s’adaptent, et une feuille de papier vous paraît donc blanche aux deux endroits."
+		},
+		{
+			"q": "Comment accorder le flash aux lampes d’une pièce ?",
+			"a": "Placez une feuille orange (une gélatine) sur le flash, et sa couleur se rapproche de celle de la lampe. Chez Nikon, le réglage Flash correspond à environ 5400 kelvins et celui des lampes à incandescence à environ 3000. Le nombre de kelvins exprime la couleur de la lumière, et un nombre plus petit désigne une lumière plus orange. La feuille laisse moins de lumière pour la photo."
+		},
+		{
+			"q": "Faut-il régler la balance des blancs sur la lampe ou sur la fenêtre ?",
+			"a": "Cela dépend de la lumière que vous voulez voir neutre. Avec un réglage pour la lampe, les choses près de la fenêtre deviennent bleues ; avec un réglage pour la fenêtre, la lampe brille en jaune ou en orange. Dans une étude de 2016 avec 39 personnes, près de 80 % des choix sont allés à la version réglée pour la lumière extérieure, où la pièce restait chaude."
+		},
+		{
+			"q": "Peut-on corriger deux couleurs de lumière sur une même photo ?",
+			"a": "Oui, certains logiciels de retouche permettent de régler la balance des blancs d’une seule [zone sélectionnée](handbook:local-edits), et darktable en fait partie. Cela prend du temps. Là où les deux lumières se fondent sur un même mur ou un même visage, le bord de la zone sélectionnée peut se voir."
+		},
+		{
+			"q": "Pourquoi les couleurs disparaissent-elles sous les lampadaires jaunes ?",
+			"a": "Les anciennes lampes au sodium basse pression ne donnent presque qu’une seule couleur, un jaune orangé. Un manteau bleu et un manteau vert diffèrent alors surtout par leur luminosité. La balance des blancs ne peut pas faire revenir ces couleurs, car la lumière ne les contenait pas."
+		}
+	]
+}

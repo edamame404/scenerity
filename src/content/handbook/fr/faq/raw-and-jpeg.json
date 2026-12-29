@@ -1,0 +1,25 @@
+{
+	"_source": "d7b03d747408",
+	"items": [
+		{
+			"q": "Le RAW est-il utile si je ne retouche pas mes photos ?",
+			"a": "Sans retouche, on voit difficilement qu’un fichier RAW a plus de niveaux entre le sombre et le clair. Un logiciel doit le développer avant que vous puissiez l’utiliser comme image, et ses couleurs peuvent donc différer de celles du JPEG de l’appareil. Il prend aussi plus de place. Un JPEG est terminé et s’ouvre presque partout. Beaucoup d’appareils peuvent enregistrer les deux pour une même prise de vue, ce qui laisse le choix ouvert et remplit la carte plus vite."
+		},
+		{
+			"q": "Le RAW peut-il sauver une photo floue ou une mise au point ratée ?",
+			"a": "Non, la mise au point et le flou de mouvement sont fixés dans un fichier RAW comme dans un JPEG. Le RAW laisse d’autres choses ouvertes, comme la balance des blancs, le style d’image et la netteté. Il donne aussi plus de marge pour éclaircir les parties sombres. Là où le capteur était entièrement saturé de lumière, les détails manquent aussi dans le RAW."
+		},
+		{
+			"q": "Pourquoi ma photo RAW est-elle différente sur l’ordinateur ?",
+			"a": "Chaque logiciel développe un fichier RAW à sa façon, et l’image peut donc différer de l’écran de l’appareil et d’un logiciel à l’autre. Dans l’exemple de cette page, le mur est brun-rouge dans le JPEG de l’appareil et brun-jaune dans le fichier RAW, qu’un logiciel a développé sans aucune modification à la main. Les couleurs et le contraste choisis par l’appareil font partie du JPEG. Dans le fichier RAW, vous pouvez encore les choisir vous-même."
+		},
+		{
+			"q": "Un JPEG perd-il en qualité chaque fois qu’on l’enregistre ?",
+			"a": "Oui, il perd encore un peu chaque fois qu’on le modifie et qu’on l’enregistre de nouveau. Dans une étude avec plus de 150 personnes, pour la plupart des 50 images, les gens n’ont remarqué que 4 à 7 baisses de qualité sur 100 réglages de qualité. Les pertes se voyaient davantage dans un ciel lisse que dans une texture chargée. Ces images n’ont pas été retouchées après l’enregistrement."
+		},
+		{
+			"q": "Pourquoi mes photos d’iPhone ne s’ouvrent-elles pas sur un autre appareil ?",
+			"a": "Ce sont sans doute des fichiers HEIF, que moins de logiciels et d’appareils ouvrent que le JPEG. Le HEIF compresse l’image terminée d’une façon plus récente et plus efficace, et les iPhone peuvent l’enregistrer à partir de l’iPhone 7. Pour enregistrer en JPEG, ouvrez Réglages, puis Caméra, puis Formats, et choisissez Le plus compatible. Les fichiers prennent alors plus de place."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "8a4fc429b123",
+	"items": [
+		{
+			"q": "¿Sirve iCloud como copia de seguridad de mis fotos?",
+			"a": "Solo en parte, porque Fotos en iCloud guarda una copia en línea y también repite lo que borras. Una foto borrada en un dispositivo desaparece de todos y también de iCloud. La [propia Apple](https://support.apple.com/en-us/108782) aconseja tener copias de seguridad de tu fototeca. A una copia en un disco aparte no le pasa nada cuando borras una foto en el teléfono."
+		},
+		{
+			"q": "¿Cómo recupero una foto que borré por accidente?",
+			"a": "Con Fotos en iCloud, abre la carpeta Eliminados de la aplicación Fotos, donde una foto se queda 30 días. Después, Apple la borra para siempre. Si tienes una segunda copia en un disco o en otro sitio, vuelve a copiarla desde allí. Otros servicios tienen sus propias normas, que aquí no se comprobaron."
+		},
+		{
+			"q": "¿Basta un disco duro externo para guardar mis fotos?",
+			"a": "La regla 3-2-1 pide más que un disco: tres copias, en dos tipos de almacenamiento, y una de ellas fuera de casa. La razón es que en cada sitio fallan cosas distintas. Un disco puede estropearse, y una copia en línea depende de la empresa y de tu contraseña. Abrir de vez en cuando unas cuantas fotos de cada copia demuestra que todavía funciona."
+		},
+		{
+			"q": "¿Qué nombre pongo a las carpetas de fotos para encontrarlas después?",
+			"a": "Pon primero el año y luego el acontecimiento con palabras, por ejemplo «2025 Roma gaviotas». Ordenadas por nombre, esas carpetas quedan por orden de años. También hay que escribir los nombres de las personas, porque el archivo guarda la fecha y no quién sale en la foto. En un estudio de 2010, 18 padres y madres no encontraron la foto en 28 de 71 búsquedas."
+		},
+		{
+			"q": "¿Por qué huelen a vinagre mis negativos antiguos?",
+			"a": "El olor indica que el soporte de la película, el plástico transparente que lleva la imagen, se está descomponiendo. El calor y la humedad aceleran el envejecimiento de la película. Guarda esos negativos separados de los demás, en un lugar fresco y seco. La película de entre 1890 y 1950, más o menos, puede ser de otro tipo, el nitrato, que arde con mucha facilidad, así que consulta sobre ella a un archivo o a un conservador."
+		}
+	]
+}

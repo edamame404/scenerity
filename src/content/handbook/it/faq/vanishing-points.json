@@ -1,0 +1,25 @@
+{
+	"_source": "fc7e60e4ed8b",
+	"items": [
+		{
+			"q": "Come trovo il punto di fuga in un’immagine?",
+			"a": "Prendi due bordi che nella realtà sono paralleli e si allontanano da te, come i due lati di una strada, e appoggia un righello lungo ciascuno. Il punto in cui i righelli si incrociano è il punto di fuga. Può stare fuori dall’inquadratura: per un muro nella foto del cortile di questa pagina si trova a sinistra, a circa tre larghezze dell’inquadratura."
+		},
+		{
+			"q": "Perché i binari del treno sembrano incontrarsi in lontananza?",
+			"a": "Le rotaie restano alla stessa distanza tra loro, e quello spazio sembra più piccolo quanto più è lontano. Nella foto le due linee si avvicinano quindi sempre di più, finché sembrano toccarsi. Lo stesso succede con i muri di un corridoio o con i bordi di una strada."
+		},
+		{
+			"q": "Come sposto il punto di fuga in un’altra parte dell’inquadratura?",
+			"a": "Gira la fotocamera. Se giri a destra il punto va a sinistra, se giri a sinistra va a destra. Se cammini senza girarla, il punto resta nello stesso posto dell’inquadratura e cambia la grandezza delle cose vicine. Anche un ritaglio può spostarlo, e taglia via una parte della foto."
+		},
+		{
+			"q": "Il punto di fuga attira l’occhio?",
+			"a": "Secondo [uno studio con 115 foto](https://arxiv.org/abs/1505.03578) sì: lo sguardo delle persone era attirato dalla zona intorno al punto. In un esempio, una scritta nella foto attirava di più gli occhi. Un secondo articolo con un risultato simile è stato ritirato da uno dei suoi autori, e il primo non dice quante persone hanno partecipato, quindi le prove sono deboli."
+		},
+		{
+			"q": "Perché un braccio teso verso la fotocamera sembra corto?",
+			"a": "Una cosa puntata verso la fotocamera sembra più corta della stessa cosa vista di lato. Si chiama scorcio. Quanto più il braccio è puntato dritto verso di te, tanto meno vedi della sua lunghezza, e dalla sola foto è difficile giudicare quanto sia lungo davvero."
+		}
+	]
+}

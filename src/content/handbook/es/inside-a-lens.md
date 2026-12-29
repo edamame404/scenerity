@@ -28,6 +28,8 @@ El vidrio devuelve un poco de la luz que le llega. Zeiss da entre un 4 y un 10 
 
 Una capa muy fina sobre el vidrio (tratamiento antirreflejos) debilita los reflejos. Varias capas consiguen más: con tres, Zeiss calcula menos de un 0,4 % por superficie. Lo que aún se refleja suele verse morado o verde.
 
+[[glasses]]
+
 Alexander Smakula, que creció en Ucrania, desarrolló en Zeiss un tratamiento de este tipo. Se patentó en 1935. En 1950, todos los objetivos Zeiss llevaban ya uno, y desde 1972 todos sus objetivos para cámaras llevan varias capas.
 
 Zeiss construyó además un objetivo de 21 mm sin ningún tratamiento, para comparar. Tiene 26 superficies en contacto con el aire. Necesitó unas cuatro veces la luz que pedía el tratado (dos pasos), y una foto de una vela quedó cubierta de manchas claras. Es una prueba de un fabricante con su propio producto.

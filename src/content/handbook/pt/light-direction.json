@@ -1,5 +1,5 @@
 {
-	"_source": "da2f71068c61",
+	"_source": "67d30d36e747",
 	"title": "De onde vem a luz",
 	"summary": "A luz de frente mostra a cor, a luz de lado mostra a textura, e a luz de trás dá silhuetas e bordas que brilham. Paredes, água e neve devolvem luz a partir de outros lados. As sombras dizem qual dessas luzes você tem.",
 	"figures.sides.steps.0.label": "De frente",
@@ -16,6 +16,8 @@
 	"figures.sides.steps.3.note": "A folha é fina, por isso a luz a atravessa e ela brilha na frente da parede mais escura.",
 	"figures.sides.caption": "Quatro fotos de assuntos diferentes, portanto não é só a luz que muda de uma para outra. Veja onde as sombras caem em cada uma.",
 	"figures.dome.caption": "Os quadrados rebaixados de uma cúpula. No que está marcado, os degraus de cima são escuros e os de baixo são claros, o que combina com uma luz vinda de cima. A abertura redonda no alto da cúpula está fora do quadro.",
+	"figures.candle.alt": "Uma gravura antiga em preto e branco: uma sala escura à noite, com pessoas em volta de uma mesa. Um homem de cabelos longos e grisalhos está atrás de um suporte alto, que sustenta um globo de vidro com um pássaro branco dentro. Uma menina olha para cima, para o pássaro, e outra cobre os olhos. A luz vem da mesa, onde brilha um recipiente de vidro arredondado. Os rostos, as mãos e a frente das roupas estão claros, e as costas das duas pessoas mais próximas estão quase pretas.",
+	"figures.candle.caption": "Uma gravura de 1769 feita a partir da pintura de Wright. O ponto mais claro fica na altura da mesa, e o museu diz que a vela está ali, atrás de um vidro. A placa redonda embaixo do globo de vidro está iluminada por baixo, e as costas das duas pessoas mais próximas ficam escuras.",
 	"figures.behind.items.0.label": "Coisas maciças",
 	"figures.behind.items.0.note": "As pessoas e a rocha não deixam a luz passar e viram formas escuras.",
 	"figures.behind.items.1.label": "Gotas de água",

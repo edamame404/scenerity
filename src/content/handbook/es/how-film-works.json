@@ -1,5 +1,5 @@
 {
-	"_source": "c48d4900089c",
+	"_source": "903bb20f1428",
 	"title": "Cómo funciona la película",
 	"summary": "La luz deja una imagen oculta en cristales de plata diminutos, y unos productos químicos la hacen visible. El color sale de tres tipos de capa, y el resultado es un negativo o una diapositiva.",
 	"figures.grain.items.0.label": "Como se publicó",
@@ -12,5 +12,7 @@
 	"figures.films.items.0.note": "En el negativo, la imagen está formada por plata.",
 	"figures.films.items.1.label": "Película negativa en color",
 	"figures.films.items.1.note": "En el negativo la forman colorantes en tres tipos de capa.",
-	"figures.films.caption": "Dos aves acuáticas en dos películas. Las dos fotos se muestran en positivo, con lo claro y lo oscuro en su sitio. Los negativos en sí no se muestran."
+	"figures.films.caption": "Dos aves acuáticas en dos películas. Las dos fotos se muestran en positivo, con lo claro y lo oscuro en su sitio. Los negativos en sí no se muestran.",
+	"figures.layers.alt": "Un dibujo de dos pilas de capas planas, con una flecha que va de la izquierda a la derecha. En la pila izquierda, catorce capas blancas, grises y negras descansan sobre una gruesa base gris. Unos números señalan cuatro grupos de arriba abajo: el 1 está junto a dos capas, el 2 junto a tres, el 3 junto a una y el 4 junto a tres. En la pila derecha, los mismos grupos son de color amarillo, magenta, magenta claro y cian.",
+	"figures.layers.caption": "Las 14 capas de otra película negativa en color, Fujicolor Superia, dibujadas sobre su gruesa base de plástico, antes del revelado a la izquierda y después de él a la derecha. El grupo 1 reacciona a la luz azul, el 2 a la verde y el 4 a la roja, y tras el revelado contienen, en ese orden, colorante amarillo, magenta y cian. El número 3 es una capa adicional para la luz verde azulada, y los grosores no están a escala."
 }

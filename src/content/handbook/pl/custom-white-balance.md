@@ -26,6 +26,8 @@ Biały papier może być lekko kremowy albo lekko niebieski. Beton, tynk i piór
 
 Wzornik barw ma wiele pól o znanych kolorach. Fotografujesz go w tym samym świetle, a program na podstawie tych pól przygotowuje korektę dla twojego aparatu (profil aparatu). Możesz jej użyć do plików RAW w programach do obróbki, które przyjmują takie profile.
 
+[[chart]]
+
 ## Jakim kosztem
 
 - Potrzebujesz karty i nowego pomiaru za każdym razem, gdy zmieni się światło.
@@ -38,7 +40,7 @@ Przy [plikach RAW](handbook:raw-and-jpeg) możesz sfotografować kartę raz i kl
 
 W badaniu z 2025 roku [z udziałem 20 osób](https://arxiv.org/html/2504.05623v2), opisanym w artykule [Balans bieli](handbook:white-balance), zdjęcia z kolorem ustawionym na oko w 72% prób uznano za bardziej naturalne niż zdjęcia skorygowane według wzornika barw.
 
-[W badaniu z 2022 roku](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) fotografowano kawałki barwionego silikonu jednym aparatem Nikon. W skrzynce z równomiernym światłem (light box) kolory po kalibracji szarą kartą bardziej odbiegały od zmierzonych niż bez niej. W artykule nie napisano, że zdjęcia bez karty zrobiono w trybie automatycznym.
+[W badaniu z 2022 roku](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) fotografowano kawałki barwionego silikonu jednym aparatem Nikon. W małej skrzynce do fotografowania kolory po ustawieniu aparatu za pomocą szarej karty bardziej odbiegały od zmierzonych niż bez karty. W pomieszczeniach kliniki różnice były najmniejsze, gdy zdjęcia skorygowano później na komputerze według karty. W artykule nie napisano, że zdjęcia bez karty zrobiono w trybie automatycznym.
 
 ## Co wypróbować
 

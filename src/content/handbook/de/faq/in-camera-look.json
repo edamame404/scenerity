@@ -1,0 +1,21 @@
+{
+	"_source": "d08fc0461d89",
+	"items": [
+		{
+			"q": "Warum wird mein Foto hell, obwohl ich es dunkler eingestellt habe?",
+			"a": "Vielleicht hellt die Kamera die Schatten von selbst auf. Canon nennt das Auto Lighting Optimizer und schreibt, dass ein absichtlich dunkler eingestelltes Foto trotzdem hell werden kann, solange die Funktion eingeschaltet ist. Bei Nikon gibt es Active D-Lighting und bei Sony den D-Range Optimizer. Ist die Einstellung aus, bleiben tiefe Schatten und dunkle Umrisse dunkel."
+		},
+		{
+			"q": "Soll ich die Rauschreduzierung der Kamera ein- oder ausschalten?",
+			"a": "Das hängt davon ab, was Sie mehr stört, Sprenkel oder verlorene Strukturen. Die Rauschreduzierung glättet die Sprenkel, die bei einem hohen ISO-Wert sichtbar werden, und mit ihnen werden feine Einzelheiten weicher. In einem JPEG lassen sich diese Einzelheiten später nicht zurückholen. Bei der Sony A7 IV wird die Einstellung für hohe ISO-Werte auf RAW-Dateien nicht angewendet, und eine Nikon Z8 kann noch etwas Rauschen verringern, selbst wenn die Rauschreduzierung ausgeschaltet ist."
+		},
+		{
+			"q": "Was macht die Hautglättung der Kamera mit einem Porträt?",
+			"a": "Sie macht die Haut in Gesichtern weicher, und feine Strukturen verschwinden dabei. Kameras von Sony und Fujifilm bieten sie in mehreren Stufen an. In einem JPEG lässt sich die geglättete Struktur später nicht zurückholen. Bei der Sony A7 IV wirkt die Einstellung nicht auf RAW-Dateien."
+		},
+		{
+			"q": "Mögen Menschen Fotos mit mehr Kontrast und Schärfe lieber?",
+			"a": "Eine klare Antwort gibt es nicht. Eine Masterarbeit untersuchte Handyfotos mit verändertem Kontrast, veränderter Klarheit und veränderter Schärfe: Die Vorlieben hingen von der Person und vom Bild ab, und keine Änderung hatte einen klaren Vorteil. Nur die Zusammenfassung war zugänglich. Es wurde keine Studie gefunden, die die Einstellungen der Kameras selbst vergleicht."
+		}
+	]
+}

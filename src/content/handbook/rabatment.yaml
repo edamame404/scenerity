@@ -84,6 +84,15 @@ figures:
     caption:
       en: In an upright photo the squares sit at the top and at the bottom. The upper square ends where the pale wall ends. The lower one begins just above the seam under the clock.
       uk: У вертикальному фото квадрати лежать угорі та внизу. Верхній квадрат закінчується там, де закінчується світла стіна. Нижній починається трохи вище від шва під годинником.
+  giotto:
+    kind: photo
+    image: work:giotto-sultan
+    draw: [{ line: [0.4115, 0, 0.4115, 1] }, { line: [0.5885, 0, 0.5885, 1] }]
+    alt: { en: "An old black and white photo of a wall painting. In the middle a bearded man with a crown sits on a high throne under a roof carried by columns. Four men in long robes stand on the left. On the right are a large fire, a friar with a halo and another friar. Two upright lines are drawn, one down the left column of the throne, the other just inside the right column.", uk: "Старе чорно-біле фото настінного розпису. Посередині на високому троні під дахом на колонах сидить бородатий чоловік у короні. Ліворуч стоять четверо чоловіків у довгому вбранні. Праворуч великий вогонь, чернець із німбом і ще один чернець. Намальовано дві вертикальні лінії: одна йде вздовж лівої колони трону, друга одразу біля правої, з внутрішнього боку." }
+    caption:
+      en: "St Francis before the Sultan, probably the painting that The Art History Project means. The lines are the inner sides of the two squares: one runs down the left column of the throne, the other stands just beside the right column. Only the scene without its painted border is counted here; with the border the lines would stand elsewhere."
+      uk: "«Святий Франциск перед султаном», імовірно, саме той твір, про який пише The Art History Project. Лінії позначають внутрішні сторони двох квадратів: одна йде вздовж лівої колони трону, друга стоїть одразу біля правої. Тут враховано лише сцену без намальованої рамки, а разом із рамкою лінії були б в іншому місці."
 sources:
   - { name: "Rabatment of the rectangle, Wikipedia", url: "https://en.wikipedia.org/wiki/Rabatment_of_the_rectangle" }
   - { name: "The Art History Project: advanced composition techniques", url: "https://arthistoryproject.com/essays/advanced-composition-techniques" }
+  - { name: "Santa Croce, Florence: Giotto, stories of St Francis", url: "https://www.santacroceopera.it/en/catalogue-of-works/giotto-stories-of-st-francis/" }

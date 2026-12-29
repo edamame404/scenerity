@@ -1,5 +1,5 @@
 {
-	"_source": "12e9caae3a08",
+	"_source": "b9cbdf6b0bc2",
 	"title": "Edificios y habitaciones",
 	"summary": "Dónde ponerte para una fachada o una esquina, qué hacer con las ventanas luminosas y las lámparas mezcladas, y cuándo pueden importar los derechos sobre un edificio.",
 	"figures.street.alt": "La fachada clara de una iglesia con columnas y un frontón triangular al final de una calle. Las casas avanzan hacia ella por los dos lados, y la de la derecha tapa parte de la fachada y de la cúpula.",
@@ -7,5 +7,7 @@
 	"figures.window.alt": "Una silla oscura delante de una ventana alta con cortinas finas muy iluminadas, en blanco y negro. El resto de la habitación es casi negro. Hay dos recuadros dibujados, en la cortina clara y en el respaldo de la silla.",
 	"figures.window.caption": "Se ve el tejido de la cortina, y la habitación es casi negra. En una escala de 0 (negro) a 100 (blanco), la claridad media es de unos 85 en la cortina iluminada y de 14 en el respaldo de la silla.",
 	"figures.ceiling.alt": "Un techo con adornos de yeso claro y un lucernario, visto desde abajo. Hay líneas dibujadas a lo largo de los dos lados largos del lucernario; se acercan entre sí hacia la parte inferior de la foto.",
-	"figures.ceiling.caption": "El extremo inferior del lucernario tiene alrededor del 60 % del ancho del superior. Si el lucernario es un rectángulo, su extremo inferior estaba más lejos de la cámara."
+	"figures.ceiling.caption": "El extremo inferior del lucernario tiene alrededor del 60 % del ancho del superior. Si el lucernario es un rectángulo, su extremo inferior estaba más lejos de la cámara.",
+	"figures.rooms.alt": "La misma habitación cuatro veces, con un sofá, dos sillones y una mesa de cristal. Arriba a la izquierda, la ventana de la pared del fondo es más o menos tan alta como la pared; arriba a la derecha es más baja; abajo a la izquierda es una franja estrecha, y abajo a la derecha la pared no tiene ninguna. En las tres habitaciones con ventana la luz es cálida; la cerrada es más pálida.",
+	"figures.rooms.caption": "Cuatro de las imágenes del estudio, hechas por ordenador. Los autores indican ventanas del 100, el 66 y el 33 %, y la última habitación no tiene ventana. La luz de las habitaciones también es distinta."
 }

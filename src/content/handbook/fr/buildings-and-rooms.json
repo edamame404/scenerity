@@ -1,5 +1,5 @@
 {
-	"_source": "12e9caae3a08",
+	"_source": "b9cbdf6b0bc2",
 	"title": "Bâtiments et pièces",
 	"summary": "Où se placer pour une façade ou un angle, que faire des fenêtres lumineuses et des lampes de couleurs différentes, et quand les droits sur un bâtiment peuvent compter.",
 	"figures.street.alt": "Une façade d’église pâle, avec des colonnes et un fronton triangulaire, au bout d’une rue. Des maisons mènent vers elle des deux côtés, et celle de droite couvre une partie de la façade et du dôme.",
@@ -7,5 +7,7 @@
 	"figures.window.alt": "Une chaise sombre devant une haute fenêtre aux rideaux fins, vivement éclairés, en noir et blanc. Le reste de la pièce est presque noir. Deux cadres sont dessinés, sur le rideau clair et sur le dossier de la chaise.",
 	"figures.window.caption": "On voit la trame du rideau, et la pièce est presque noire. Sur une échelle de 0 (noir) à 100 (blanc), la luminosité médiane est d’environ 85 sur le rideau clair et de 14 sur le dossier de la chaise.",
 	"figures.ceiling.alt": "Un plafond avec des ornements de plâtre pâle et une verrière, vu d’en bas. Des lignes sont tracées le long des deux grands côtés de la verrière ; elles se rapprochent vers le bas de la photo.",
-	"figures.ceiling.caption": "L’extrémité inférieure de la verrière mesure environ 60 % de la largeur de l’extrémité supérieure. Si la verrière est un rectangle, son extrémité inférieure était plus loin de l’appareil."
+	"figures.ceiling.caption": "L’extrémité inférieure de la verrière mesure environ 60 % de la largeur de l’extrémité supérieure. Si la verrière est un rectangle, son extrémité inférieure était plus loin de l’appareil.",
+	"figures.rooms.alt": "La même pièce quatre fois, avec un canapé, deux fauteuils et une table en verre. En haut à gauche, la fenêtre du mur du fond est à peu près aussi haute que le mur, en haut à droite elle est moins haute, en bas à gauche c’est une bande étroite, et en bas à droite le mur n’en a pas. Dans les trois pièces avec fenêtre, la lumière est chaude ; la pièce fermée est plus pâle.",
+	"figures.rooms.caption": "Quatre des images de l’étude, créées par ordinateur. Les auteurs indiquent des fenêtres de 100, 66 et 33 %, et la dernière pièce n’a pas de fenêtre. La lumière des pièces diffère aussi."
 }

@@ -45,6 +45,8 @@ Eine Erklärung lautet, das Gehirn suche von selbst nach Quadraten, weil sie so 
 
 Die Website The Art History Project schreibt, dass Künstler die Quadrate mindestens seit der frühen Renaissance verwenden, und nennt ein Gemälde von Giotto als Beispiel.
 
+[[giotto]]
+
 ## Zum Ausprobieren
 
 - Öffnen Sie das Zuschneidewerkzeug, wählen Sie 1:1 und schieben Sie das Quadrat an ein Ende des Fotos. Merken Sie sich, was an seiner inneren Seite liegt, und brechen Sie den Zuschnitt dann ab.

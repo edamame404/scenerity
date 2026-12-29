@@ -1,0 +1,25 @@
+{
+	"_source": "6f1b7b19b670",
+	"items": [
+		{
+			"q": "Gli obiettivi radioattivi sono pericolosi?",
+			"a": "Le stime per un uso normale sono basse. Un museo statunitense della radioattività cita circa 0,007 millisievert all’anno per un fotografo medio con un obiettivo al torio, e la dose media da tutte le fonti negli Stati Uniti è di 6,2 millisievert all’anno. La preoccupazione principale del museo è questo vetro vicino all’occhio, quindi non usare l’obiettivo come lente d’ingrandimento o come oculare."
+		},
+		{
+			"q": "Un adattatore per obiettivi peggiora le foto?",
+			"a": "Un anello semplice non contiene lenti, quindi non mette nulla sul percorso della luce. Conta il suo spessore: se è appena troppo spesso, le cose lontane restano sfocate. Alcuni adattatori hanno lenti proprie, per le fotocamere su cui con un anello semplice non si riesce a mettere a fuoco lontano. Wikipedia osserva che queste lenti costano di più e possono abbassare la qualità dell’immagine."
+		},
+		{
+			"q": "I vecchi obiettivi a pellicola vanno bene su una reflex digitale?",
+			"a": "Alcuni sì, e lo decide il tiraggio: è lo spazio tra l’anello di metallo della fotocamera, dove si attacca l’obiettivo, e il sensore. Il numero più grande deve essere quello dell’obiettivo. Un obiettivo M42 (45,46 mm) lascia circa 1,5 mm per un anello su una fotocamera Canon EF (44 mm). Su una fotocamera Nikon F (46,5 mm) starebbe troppo lontano, e con un anello semplice le cose lontane resterebbero sfocate."
+		},
+		{
+			"q": "Perché la fotocamera non scatta con un vecchio obiettivo montato?",
+			"a": "La fotocamera può credere che non ci sia nessun obiettivo. Un anello adattatore semplice non ha contatti elettrici, quindi nulla segnala l’obiettivo alla fotocamera. La Fujifilm X-T3 ha nel menu un’impostazione, «Shoot without lens» (scatto senza obiettivo), che le permette di scattare in questo stato. Per altre fotocamere cerca una voce simile nel manuale."
+		},
+		{
+			"q": "Perché il mio vecchio obiettivo è diventato giallo o marrone?",
+			"a": "Una causa possibile è il torio nel vetro, un metallo leggermente radioattivo che alcuni produttori hanno usato più o meno dagli anni Cinquanta agli anni Ottanta. La sua radiazione scurisce il vetro con gli anni, e passa meno luce. Secondo [Wikipedia](https://en.wikipedia.org/wiki/Thoriated_glass) un trattamento con la luce o con il calore può forse invertire il cambiamento."
+		}
+	]
+}

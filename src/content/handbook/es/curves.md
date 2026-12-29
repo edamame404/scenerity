@@ -35,6 +35,8 @@ La curva que se enrolla alrededor de un punto tiene su propio artículo, [espira
 
 En 1753, [el pintor William Hogarth](https://www.gutenberg.org/files/51459/51459-h/51459-h.htm) ordenó las líneas según lo mucho que varían. Las rectas le parecían las menos ornamentales, y llamó línea de la belleza a una línea ondulada, hecha de dos curvas opuestas. Dibujó siete y eligió la cuarta. A las más planas las llamó pobres, y a las más abultadas, torpes.
 
+[[seven-lines]]
+
 [En 2022, 70 personas](https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/) puntuaron esas mismas siete líneas. La cuarta obtuvo la nota más alta, seguida muy de cerca por la quinta. Cuando había que elegir una, la quinta salió algo más a menudo. En dos estudios de 2023, [con 60](https://pmc.ncbi.nlm.nih.gov/articles/PMC10159058/) y [98 personas](https://pmc.ncbi.nlm.nih.gov/articles/PMC10011402/), las líneas en S de curvatura media también fueron las que más gustaron.
 
 ## Qué encontraron los estudios

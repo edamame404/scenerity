@@ -61,6 +61,8 @@ Abra o texto oficial antes de vender ou publicar; os links estão nas fontes. Do
 
 Em [um estudo de 2024](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1473520/full), 35 estudantes, a maioria de design, avaliaram imagens de cômodos feitas por computador, em uma tela e em óculos de realidade virtual. Eles acharam mais espaçosos os cômodos com janelas maiores. A forma do teto não fez diferença clara.
 
+[[rooms]]
+
 ## Para experimentar
 
 - Fotografe uma fachada de frente e da esquina.

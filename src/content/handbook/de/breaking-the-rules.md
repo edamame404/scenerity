@@ -2,13 +2,21 @@
 
 Die Regeln der Fotografie sind Gewohnheiten. Jemand bemerkte, dass eine bestimmte Arbeitsweise oft ein klares Bild ergibt, schrieb es auf, und andere wiederholten es. 1869 riet Henry Peach Robinson, [den Horizont](handbook:horizon-placement) nicht in die Mitte zu legen, und nannte [die Mitte](handbook:centre) die schwächste Stelle des Bildes. In einem Handbuch von Kodak, hier in einer Ausgabe von 1922 gelesen, steht, dass man die Kamera waagerecht halten muss, damit Gebäude nicht kippen.
 
+[[house]]
+
 Hier sind sieben Fotografinnen und Fotografen, die eine solche Gewohnheit beiseiteließen. Nur das erste dieser Werke darf hier frei gezeigt werden. Die anderen öffnen sich auf der Seite eines Museums oder des Nachlasses.
 
 ## Scharf soll es sein
 
-**Julia Margaret Cameron, Großbritannien.** Ihr Porträt von [Sir John Herschel](https://www.clevelandart.org/art/1996.345) ist von 1867. Bei Menschen wie ihm wollte sie „die Größe des Inneren“ ebenso festhalten wie das Gesicht. Sie schrieb, sie habe aufgehört, [am Objektiv zu drehen](handbook:manual-focus), sobald ihr die Ansicht schön erschien, während andere Fotografen auf einer bestimmteren Schärfe bestanden. Eine Fotozeitschrift bemängelte „Schlampigkeit“ und meinte damit auch die Flecken auf ihren Abzügen. Ihre ersten weichen Bilder nannte sie „einen Zufallstreffer“, doch dieselbe Textstelle beschreibt eine Entscheidung.
+**Julia Margaret Cameron, Großbritannien.** Ihr Porträt von [Sir John Herschel](https://www.clevelandart.org/art/1996.345) ist von 1867. Bei Menschen wie ihm wollte sie „die Größe des Inneren“ ebenso festhalten wie das Gesicht. Sie schrieb, sie habe aufgehört, [am Objektiv zu drehen](handbook:manual-focus), sobald ihr die Ansicht schön erschien, während andere Fotografen auf einer bestimmteren Schärfe bestanden.
 
 [[herschel]]
+
+Eine Fotozeitschrift bemängelte „Schlampigkeit“ und meinte damit auch die Flecken auf ihren Abzügen.
+
+[[sadness]]
+
+Ihre ersten weichen Bilder nannte sie „einen Zufallstreffer“, doch dieselbe Textstelle beschreibt eine Entscheidung.
 
 [[soft]]
 

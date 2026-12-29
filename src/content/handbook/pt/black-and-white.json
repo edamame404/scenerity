@@ -1,5 +1,5 @@
 {
-	"_source": "d7d9b7323a3f",
+	"_source": "da81f5d2334a",
 	"title": "Preto e branco",
 	"summary": "Sem cor, sobram só o claro e o escuro. Duas cores podem virar o mesmo cinza, e um filtro muda qual delas fica mais clara.",
 	"figures.rings.steps.0.label": "Como no site",
@@ -28,5 +28,7 @@
 	"figures.tint.items.1.alt": "A mesma escada e as mesmas paredes com uma tonalidade marrom-clara sobre a foto inteira.",
 	"figures.tint.items.1.note": "Uma única cor amarronzada sobre tudo.",
 	"figures.tint.edit": "uma tonalidade quente foi acrescentada à foto inteira.",
-	"figures.tint.caption": "As formas de luz e sombra são as mesmas nas duas. Só a tonalidade é diferente."
+	"figures.tint.caption": "As formas de luz e sombra são as mesmas nas duas. Só a tonalidade é diferente.",
+	"figures.acropolis.alt": "Uma foto antiga em tons de marrom. Um templo grego com fileiras de colunas fica em uma pequena elevação, entre árvores pequenas. Atrás dele há uma colina rochosa com ruínas no topo.",
+	"figures.acropolis.caption": "Uma cópia antiga em papel. Das árvores escuras ao céu claro, todos os tons são variações de um mesmo marrom. O museu a descreve como uma cópia em carvão (carbon print) de tom marrom e diz que uma imagem assim é formada por gelatina com pigmento."
 }

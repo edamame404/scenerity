@@ -1,0 +1,21 @@
+{
+	"_source": "c14101764dfd",
+	"items": [
+		{
+			"q": "Was ist der Unterschied zwischen Luminanzrauschen und Farbrauschen?",
+			"a": "Luminanzrauschen (Helligkeitsrauschen) besteht aus helleren und dunkleren Pünktchen und sieht ein wenig wie Filmkorn aus. Farbrauschen zeigt sich als grüne, violette oder rote Flecken, die in dunklen glatten Bereichen am leichtesten zu sehen sind. Programme haben oft für jedes einen eigenen Regler. Wer das Farbrauschen glättet, kann auch kleinen farbigen Dingen die Farbe nehmen."
+		},
+		{
+			"q": "Warum fügt man Fotos Filmkorn hinzu?",
+			"a": "Korn kann Stufen in einem glatten Himmel (Tonwertabrisse) verdecken und eine geglättete Stelle dem übrigen Foto ähnlicher machen. Es verdeckt auch feine Einzelheiten, und die Datei braucht mehr Speicherplatz. In einer Studie von 2024 verglichen Menschen Fotos mit unterschiedlich vielen Pünktchen und zogen jedes Mal die geringere Menge vor. Gelesen wurde nur die Zusammenfassung, und sie nennt die Zahl der Teilnehmenden nicht."
+		},
+		{
+			"q": "Wird ein Foto durch Entrauschen unschärfer?",
+			"a": "Das kann passieren, denn das Programm muss raten, welche kleinen Punkte Rauschen sind, und dabei kann feine Struktur mit verschwinden. Federn, Gras und Haare sehen für das Programm fast wie Rauschen aus, und Haut kann irgendwann wie Wachs aussehen. In einer gespeicherten Kopie kommt die geglättete Struktur nicht zurück. Eine schwächere Einstellung erhält die Struktur und zugleich mehr von den Pünktchen."
+		},
+		{
+			"q": "Kann KI beim Entrauschen Dinge hinzufügen, die es nicht gab?",
+			"a": "Das kann sie. Forschende, die solche Programme untersuchen, schreiben, dass sich ein an vielen Bildern trainiertes Netz zu sehr auf diese stützen und Einzelheiten hinzufügen kann, die es in der Szene nie gab. Von ihrer Arbeit wurde hier nur die Zusammenfassung gelesen. Der Wettbewerb World Press Photo kann eine Rauschreduzierung akzeptieren, solange sie keine neue Information hinzufügt und keine aufgenommene entfernt."
+		}
+	]
+}

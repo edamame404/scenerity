@@ -18,6 +18,8 @@ A lab, WhiteWall, names 300 pixels per inch for close viewing. For large prints 
 
 **From the printing press.** A press prints pictures in rows of dots. A common rule asks for up to two pixels for each row, so 150 rows per inch lead to 300. On an Adobe forum, users name one and a half to two.
 
+[[dots]]
+
 ## What happens at the edges
 
 To avoid a white rim, a lab may print the photo slightly larger than the paper or cut the finished print down (trimming). WHCC enlarges photographic prints by 2 percent. It suggests keeping important things a quarter of an inch, about 6 mm, away from the edge on unmounted prints up to 8 by 10 inches, and more on larger or mounted ones. FinerWorks tries to keep the part that is cut off to about an eighth of an inch, 3 mm.

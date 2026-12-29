@@ -1,0 +1,21 @@
+{
+	"_source": "adba57cbad21",
+	"items": [
+		{
+			"q": "Ist in analogem Film echtes Silber?",
+			"a": "Ja, die Kristalle, die auf Licht reagieren, sind Silber, das mit anderen Elementen verbunden ist (Silberhalogenid). In einem entwickelten Schwarz-Weiß-Negativ bestehen die dunklen Teile aus Silber. Bei Farbfilm wird das Silber während der Entwicklung entfernt, und kleine Farbstoffwolken bleiben dort, wo die Körner waren."
+		},
+		{
+			"q": "Warum sind Farbnegative orange?",
+			"a": "Das Orange ist der Rest von farbigen Stoffen, die Filmhersteller zum Ausgleich hinzufügen. Die Farbstoffe Magenta und Cyan im Film halten etwas Licht zurück, das sie durchlassen sollten, und diese Stoffe gleichen das aus. Dias sind dafür gemacht, projiziert oder direkt angesehen zu werden, deshalb haben sie keinen orangen Ton."
+		},
+		{
+			"q": "Sieht man auf dem Film schon etwas, bevor er entwickelt ist?",
+			"a": "Nein, nach der Aufnahme ist auf dem Streifen noch nichts zu sehen. In den Kristallen, die genug Licht abbekommen haben, haben sich ein paar Atome Silber gesammelt, und Kodaks Handbuch für Filmemacher nennt vier Atome als die kleinste Zahl, die ausreicht. Der Entwickler verwandelt solche Kristalle in Silber, und dann ist das Bild zu sehen. Bis dahin muss der Film im Dunkeln bleiben."
+		},
+		{
+			"q": "Verblassen Negative mit der Zeit?",
+			"a": "Farbnegative schon, denn ihre Farbstoffe verblassen bei Raumtemperatur, und kühle Lagerung verlangsamt das. Bei einem Schwarz-Weiß-Negativ besteht das Bild aus Silber. Es hält Wärme besser aus als Farbstoffe, aber Feuchtigkeit und schmutzige Luft schaden ihm."
+		}
+	]
+}

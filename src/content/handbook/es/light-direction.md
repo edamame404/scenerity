@@ -31,6 +31,8 @@ El ojo tiende a suponer que la luz viene de arriba. Pon boca abajo una foto de c
 
 **La luz desde abajo** (luz nadir) le da la vuelta a esto. Las caras inferiores quedan claras, y las sombras suben. Al aire libre suele ser luz que devuelven el suelo o el agua. En interiores puede ser una vela o una pantalla sobre una mesa. Joseph Wright pintó [una escena nocturna iluminada por una sola vela](https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump), escondida en la mesa entre la gente.
 
+[[candle]]
+
 **La luz desde detrás** (contraluz) deja en sombra el lado que ves. Una cosa maciza puede convertirse en un contorno oscuro (silueta). Las hojas, el pelo, las telas finas y el agua pueden brillar o quedar con un borde luminoso (luz de contorno).
 
 [[behind]]

@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "What is the difference between a C-curve and an S-curve?",
+			"a": "A C-curve bends the same way all along, and an S-curve bends one way and then the other. Cropping can turn one into the other: cut off an end of an S, and a C may be left. A line that goes on turning back and forth is called a wave."
+		},
+		{
+			"q": "What is the line of beauty?",
+			"a": "The line of beauty is the name that the painter William Hogarth gave in 1753 to a waving line made of two opposite bends. He drew seven versions and chose the fourth. When [70 people rated the same seven lines](https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/) in 2022, the fourth came out highest and the fifth followed closely."
+		},
+		{
+			"q": "Do people like a photo more when it has an S-curve in it?",
+			"a": "This isn't known, because no test was found that compared photos with and without an S-shaped line. Drawn lines have been tested. In two studies from 2023, with 60 and 98 people, S-shapes with a medium bend were liked most."
+		},
+		{
+			"q": "How do I make a bend in a road or a river easier to see?",
+			"a": "From higher up, for example from a bridge or a stair, a bend looks rounder, and near the ground it flattens. How much of it is in the frame counts as well: a short piece of a wide bend looks almost straight. A long piece shows the turn and takes up room that the subject then loses."
+		},
+		{
+			"q": "What is the curve of a hanging rope or chain called?",
+			"a": "It is called a catenary: the shape a rope or chain takes when it is held only at its ends. When one end hangs higher than the other, the lowest point is no longer in the middle and sits closer to the lower end."
+		}
+	]
+}

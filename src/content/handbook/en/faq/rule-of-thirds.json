@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Who invented the rule of thirds?",
+			"a": "The name was first written down by John Thomas Smith in his book Remarks on Rural Scenery in 1797. He began with a remark by the painter Joshua Reynolds about light and dark in a picture, and extended it to a landscape divided into one third and two thirds. Among his examples are sky, water and land. In 1845 George Field answered, in a book about colour, that this gives no general law."
+		},
+		{
+			"q": "Why does the rule of thirds work?",
+			"a": "Whether it works is an open question, because the studies disagree. The idea is that a subject on the lines gives a picture more tension and interest than one in the centre. In tests with pictures of single things, though, people chose the centre, and a study of highly rated photos gave the rule a minor role at most. When many people cropped 68 photos, they followed thirds more consistently than two other guidelines."
+		},
+		{
+			"q": "Does the rule of thirds apply to portraits?",
+			"a": "Yes, it is often used for people. It is common to place the body along an upright line and the eyes on a level one. When the person looks to one side, most of the extra space is usually left on that side, and [room ahead](handbook:room-ahead) shows what this space changes."
+		},
+		{
+			"q": "Can I use the rule of thirds after the photo is taken?",
+			"a": "Yes, by cropping. Turn on the grid in the crop tool and cut the frame until the subject lies on a line. This costs pixels, the small dots a photo is made of: each crop of the leaf on this page keeps 30 percent of them. While shooting, you turn the camera a little and lose nothing."
+		}
+	]
+}

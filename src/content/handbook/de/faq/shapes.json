@@ -1,0 +1,25 @@
+{
+	"_source": "4907667a2e21",
+	"items": [
+		{
+			"q": "Warum sieht ein runder Teller auf meinem Foto oval aus?",
+			"a": "Ein Kreis behält seine Form nur, wenn die Kamera genau von vorn oder genau von oben daraufschaut. Aus jedem anderen Winkel wird er zu einem Oval, und je tiefer die Kamera, desto flacher das Oval. Der Artikel zeigt einen Teller zweimal: Von oben ist er etwa so hoch wie breit, schräg gesehen nur etwa drei Fünftel so hoch."
+		},
+		{
+			"q": "Warum wird ein Ball am Bildrand in die Länge gezogen?",
+			"a": "Ein Weitwinkelobjektiv, das viel von der Szene erfasst, kann einen Ball nahe am Bildrand zu einem Oval dehnen. Nahe der Mitte behält der Ball seinen runden Umriss, egal von welcher Seite Sie ihn fotografieren. Rücken Sie den Ball zur Mitte und fotografieren Sie ihn noch einmal, dann können Sie die beiden Umrisse vergleichen."
+		},
+		{
+			"q": "Warum wirkt eine Schachtel auf meinem Foto flach?",
+			"a": "Genau von vorn zeigt eine Schachtel womöglich nur eine einzige Fläche, und ihre Tiefe bleibt verborgen. Ein Schritt zur Seite oder eine höhere Kamera bringt zwei oder drei Flächen ins Bild. Das kostet die genaue Form: Die Vorderseite ist dann kein Rechteck mit vier rechten Winkeln mehr."
+		},
+		{
+			"q": "Wie bleibt ein Fenster oder ein Bilderrahmen auf dem Foto rechteckig?",
+			"a": "Stellen Sie sich genau davor, mit der Kamera auf der Höhe seiner Mitte. Dann behalten die vier Ecken ihre 90 Grad. Kommt man an diese Stelle nicht heran, lässt sich das schräge Rechteck in der Bearbeitung wieder gerade ziehen, dabei wird ein Teil des Fotos gedehnt, und an den Rändern geht etwas verloren. Für hohe Gebäude gibt es einen eigenen Artikel über [stürzende Linien](handbook:converging-verticals)."
+		},
+		{
+			"q": "Gefallen den Menschen runde Formen besser als eckige?",
+			"a": "Im Durchschnitt ja, und zwar mäßig, wie [eine Übersichtsarbeit zu 61 Studien](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/) ergab. Deutlich war das bei Gegenständen und bei Zeichnungen ohne Bedeutung. Bei Räumen und Gebäuden fand sich kein Unterschied, ebenso wenig bei Fachleuten aus Architektur, Design und Kunst. Es wurde keine Studie dazu gefunden, was ein rundes Motiv mit einem ganzen Foto macht."
+		}
+	]
+}

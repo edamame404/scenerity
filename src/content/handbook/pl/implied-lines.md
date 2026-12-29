@@ -30,6 +30,8 @@ Twarz, wskazująca ręka albo narzędzie w dłoni nadają kierunek. Linia zaczyn
 
 **Gdzie linia się kończy.** Jeśli to, na co patrzy człowiek, jest na zdjęciu, jedno łączy się z drugim. Jeśli jest poza kadrem, zdjęcie zostawia otwarte pytanie.
 
+[[cards]]
+
 **Ile miejsca jest z przodu.** O tym jest osobny artykuł, [Miejsce przed motywem](handbook:room-ahead).
 
 **Gdzie stoisz.** Jeden krok w bok może rozciągnąć rząd albo ścisnąć go tak, że rzeczy zasłonią się nawzajem.

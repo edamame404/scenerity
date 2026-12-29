@@ -1,0 +1,25 @@
+{
+	"_source": "b13ca0e87b12",
+	"items": [
+		{
+			"q": "Si può recuperare il colore da una foto in bianco e nero?",
+			"a": "No, se la fotocamera ha salvato solo un JPEG in bianco e nero i colori sono persi. Puoi ancora dargli una tinta o cambiarne il contrasto. Un [file RAW](handbook:raw-and-jpeg) conserva i colori, quindi puoi salvare insieme RAW e JPEG: lo schermo mostra il grigio, e il file RAW resta a colori."
+		},
+		{
+			"q": "Perché rosso e verde sembrano uguali in bianco e nero?",
+			"a": "Una foto in bianco e nero conserva solo quanto è chiara ogni cosa, e un rosso e un verde possono essere chiari allo stesso modo. Così vengono dello stesso grigio, e a distinguerli restano solo i contorni, la trama delle superfici e le ombre. Un filtro colorato, o i cursori del rosso e del verde in un programma di fotoritocco, possono separarli."
+		},
+		{
+			"q": "Che effetto ha il filtro rosso nelle foto in bianco e nero?",
+			"a": "Un filtro rosso rende piuttosto scuro un cielo azzurro e schiarisce le foglie autunnali. Lascia passare il proprio colore e trattiene quelli opposti. Molte fotocamere lo imitano nel menu. Un effetto forte fa vedere di più la grana e i quadratini della compressione del file, soprattutto in un cielo uniforme."
+		},
+		{
+			"q": "Che cos’è una foto seppia?",
+			"a": "Una foto seppia ha una sola tinta marrone stesa su tutti i suoi grigi. Si chiama viraggio, e alcune fotocamere offrono anche il blu e altri colori. Si può virare anche un JPEG in bianco e nero già finito, perché non servono i colori della scena."
+		},
+		{
+			"q": "Piacciono di più le foto in bianco e nero o a colori?",
+			"a": "I due studi letti per questa pagina sono più a favore del colore. In uno del 2023 le foto piacevoli sono state giudicate più piacevoli a colori che in grigio, e quelle spiacevoli più spiacevoli. In uno del 2019 i paesaggi a colori sono piaciuti di più. Sono stati letti solo i riassunti, che non dicono quante persone hanno partecipato."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "19ac1a01c120",
+	"items": [
+		{
+			"q": "Come si scurisce solo il cielo in una foto?",
+			"a": "Stendi una sfumatura forte in alto che svanisce verso l’orizzonte, oppure usa una maschera che copre solo il cielo. La sfumatura scurisce anche quello che sporge sopra l’orizzonte, come le cime degli alberi. Una maschera può seguirne il contorno, ma per contornare rami e foglie ci vuole tempo, e una maschera automatica può saltarne qualcuno."
+		},
+		{
+			"q": "Che cosa vogliono dire schermatura e bruciatura (dodge and burn)?",
+			"a": "La schermatura (dodging) rende più chiara una parte della foto, la bruciatura (burning) ne rende più scura una parte. Le parole vengono dalla camera oscura: togliere luce a una parte della stampa la lasciava più chiara, e dare più luce a una parte la rendeva più scura. In un programma di fotoritocco fa lo stesso lavoro una maschera con un’impostazione più chiara o più scura."
+		},
+		{
+			"q": "Si riesce a capire se una foto è stata modificata?",
+			"a": "A volte. In uno studio online 707 persone hanno detto se foto di scene reali erano state alterate, e hanno risposto bene per il 66 per cento delle foto, mentre tirando a indovinare si arriverebbe al 50. In un laboratorio 120 persone hanno confrontato una foto con una copia modificata e sapevano quale oggetto guardare. Bastava una modifica di circa un quarto di stop in quell’oggetto per avere tre risposte giuste su quattro (uno stop è il doppio o la metà della luce)."
+		},
+		{
+			"q": "Si può togliere una persona o un filo da una foto?",
+			"a": "Uno strumento di ritocco può coprirli, e il programma riempie allora lo spazio con qualcosa che in quel punto la fotocamera non ha registrato. Per le foto mostrate come documento possono esserci delle regole. Il concorso World Press Photo permette di togliere la polvere del sensore, e considera manipolazione togliere piccoli oggetti, ombre o segni sul corpo."
+		}
+	]
+}

@@ -4,7 +4,7 @@ Uma mini câmera digital é uma cadeia de poucas peças. A lente projeta a image
 
 No site de consertos iFixit, uma câmera de segunda mão foi desmontada. Dentro havia uma bateria, uma placa de circuito com um chip principal, uma tela presa a um cabo flat e um minúsculo módulo de câmera de 0,3 megapixel.
 
-**Deixe a caixa fechada.** Um flash tem uma peça que armazena eletricidade (capacitor). A University of Colorado alerta que o de uma câmera descartável se carrega com mais de 300 volts e pode dar um choque doloroso mesmo depois de retirada a bateria.
+**Deixe o corpo da câmera fechado.** Um flash tem uma peça que armazena eletricidade (capacitor). A University of Colorado alerta que o de uma câmera descartável se carrega com mais de 300 volts e pode dar um choque doloroso mesmo depois de retirada a bateria.
 
 [[booth]]
 
@@ -31,7 +31,9 @@ Muitas câmeras feitas em casa juntam quatro peças compradas: um computador peq
 - **As palavras de um desconhecido.** A Descriptive Camera, de Matt Richardson, de 2012, enviava as imagens pela internet a desconhecidos pagos para isso e imprimia as descrições deles.
 - **O olho de um brinquedo antigo.** A DashBoy Camera usa o sensor de uma Game Boy Camera, da Nintendo. Quem a criou calcula cerca de 35 euros em peças, sem contar a câmera antiga.
 - **Um porta-retratos que fotografa.** A reFrame mostra uma foto em papel eletrônico de seis cores. A foto continua visível sem energia até a próxima, que leva cerca de 20 segundos para aparecer.
-- **Sem lente nenhuma.** A Paragraphica, de Bjørn Karmann, reúne o endereço, o tempo que faz e a hora do dia, e um modelo de IA desenha uma imagem a partir disso. Nenhuma luz da cena é registrada.
+- **Sem lente nenhuma.** A [Paragraphica](https://bjoernkarmann.dk/project/paragraphica/), de Bjørn Karmann, reúne o endereço, o tempo que faz e a hora do dia, e um modelo de IA desenha uma imagem a partir disso. Nenhuma luz da cena é registrada.
+
+[[toy]]
 
 Projetos gratuitos vêm com termos de uso. A licença da Poetry Camera, por exemplo, não permite uso comercial. A Health Canada diz para nunca modificar nem montar baterias de íon de lítio por conta própria.
 

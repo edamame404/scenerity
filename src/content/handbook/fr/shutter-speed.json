@@ -1,5 +1,5 @@
 {
-	"_source": "12a168feb0cd",
+	"_source": "c951fc8e02cf",
 	"title": "Vitesse d’obturation et mouvement",
 	"summary": "Le temps pendant lequel l’appareil recueille la lumière. Un temps court arrête le mouvement et laisse entrer moins de lumière ; un temps long laisse s’étaler ce qui bouge.",
 	"figures.birds.items.0.alt": "Vue rapprochée d’une mouette blanche sur un ciel gris. L’aile la plus éloignée est une tache floue et douce où l’on ne distingue pas les plumes, et les pattes rouges ont des contours dédoublés. L’œil et le bec se distinguent mieux.",
@@ -19,5 +19,12 @@
 	"figures.pond.steps.2.note": "Les reflets sont devenus des voiles blancs. Les feuilles de droite ont peu bougé et gardent leur contour.",
 	"figures.pond.caption": "Un même bassin, photographié trois fois en six secondes. Seul le temps a été modifié, et chaque photo est donc aussi plus claire que la précédente. L’eau, le poisson et le cadrage ont un peu bougé de l’une à l’autre.",
 	"figures.dog.caption": "Une seule photo, un seul temps pour tout ce qu’elle contient. La tête s’étale sur le côté, alors que l’on distingue encore les boucles du poitrail et des pattes avant.",
+	"figures.cyclist.alt": "Cycliste de course, le corps penché très bas sur un vélo bleu, de profil. Le casque, le maillot et le cadre du vélo sont nets, les jambes et les chaussures sont floues, et le mur et la route sont des traînées horizontales.",
+	"figures.cyclist.caption": "Cycliste de course à 1/35 de seconde, avec l’appareil qui tourne pour suivre le mouvement. Le casque, le maillot et le cadre du vélo gardent des détails. Les jambes tournent en plus avec les pédales, et sont donc floues.",
+	"figures.bluebells.items.0.label": "Appareil immobile, 1/40 de seconde",
+	"figures.bluebells.items.0.alt": "Un bois au printemps. Des troncs se dressent dans un tapis de fleurs bleues et de feuilles vertes, et l’on distingue des fleurs une à une.",
+	"figures.bluebells.items.1.label": "Appareil en mouvement, 1/13 de seconde",
+	"figures.bluebells.items.1.alt": "Le même bois, dessiné en bandes verticales douces. Les troncs sont de larges bandes, et les fleurs et les feuilles se sont fondues en fines lignes bleues et vertes.",
+	"figures.bluebells.caption": "Un même bois, photographié deux fois en moins d’une minute. Pour la seconde photo, l’appareil a bougé vers le haut ou vers le bas pendant que l’obturateur était ouvert, ce qui a étiré les fleurs en lignes verticales. Le temps est aussi environ trois fois plus long, et le cadrage est un peu différent.",
 	"figures.mirror.caption": "L’appareil avance avec la voiture : la route et le mur de droite se transforment en traînées, tandis que le rétroviseur garde sa forme. Le pylône électrique et le panneau routier, à gauche, sont plus loin et se sont moins déplacés dans le cadre. On distingue les barres du pylône et le nombre inscrit sur le panneau."
 }

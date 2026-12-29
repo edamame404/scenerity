@@ -10,7 +10,7 @@ Les groupes suivent le type de travail, et les noms y sont classés par ordre al
 
 Evgeniy Maloletka vient de Berdiansk et photographie la guerre depuis 2014. Il est arrivé à Marioupol environ une heure avant l’invasion à grande échelle de février 2022, avec Mstyslav Chernov, qui filmait, et la productrice Vasilisa Stepanenko. Ils travaillaient pour l’Associated Press (AP) et étaient [les derniers journalistes internationaux](https://www.pbs.org/wgbh/frontline/article/20-days-in-mariupol-filmmaker-q-and-a/) dans la ville assiégée. Selon le récit de Chernov et les entretiens de Maloletka, ils sont partis le 15 mars. Le site de Maloletka ne mentionne que le 11 mars, quand des soldats les ont fait sortir d’un hôpital.
 
-Sa photo la plus connue a été prise le 9 mars 2022, après une frappe aérienne russe sur une maternité. On y voit Iryna Kalinina, enceinte et blessée, que l’on évacue en la portant. Ni elle ni son bébé n’ont survécu. La photo est devenue la [World Press Photo de l’année 2023](https://www.worldpressphoto.org/collection/photo-contest/2023/Evgeniy-Maloletka-POY/1). Le travail fait à Marioupol a aussi reçu le trophée photo du prix Bayeux en 2022 et une part de deux prix Pulitzer en 2023. Son livre s’intitule The Siege of Mariupol.
+Sa photo la plus connue a été prise le 9 mars 2022, après une frappe aérienne russe sur une maternité. On y voit Iryna Kalinina, enceinte et blessée, que l’on évacue en la portant. Ni elle ni son bébé n’ont survécu. La photo est devenue la [World Press Photo de l’année 2023](https://www.worldpressphoto.org/collection/photo-contest/2023/Evgeniy-Maloletka-POY/1). Le travail fait à Marioupol a aussi reçu le trophée photo du prix Bayeux en 2022 et une part de deux prix Pulitzer en 2023. Son livre s’intitule [The Siege of Mariupol](https://store.ukrainer.net/en/product/mariupol-enbook/).
 
 [Dans un entretien de 2026](https://lb.ua/society/2026/04/06/730762_ievgen_malolietka_vpershe.html), il a dit qu’il n’y a pas de véritable limite à ce que l’on peut photographier, et qu’il y en a à ce que l’on peut publier. Sans une personne et un nom, a-t-il dit, il ne reste que des statistiques.
 
@@ -20,7 +20,7 @@ Des responsables russes ont affirmé que l’attaque contre l’hôpital avait �
 
 ## Pour des agences de presse
 
-- **Mstyslav Chernov**, AP, travaille en vidéo, en photographie et au cinéma. Son film 20 Days in Mariupol (20 jours à Marioupol) a reçu l’Oscar du documentaire en 2024, et [2000 Meters to Andriivka](https://kyivindependent.com/mstyslav-chernovs-film-2-000-meters-to-andriivka-wins-directors-guild-of-america-award/) (À 2000 mètres d’Andriivka) a suivi des soldats pendant la contre-offensive de 2023.
+- **Mstyslav Chernov**, AP, travaille en vidéo, en photographie et au cinéma. Son film [20 Days in Mariupol](https://www.pbs.org/wgbh/frontline/documentary/20-days-in-mariupol/) (20 jours à Marioupol) a reçu l’Oscar du documentaire en 2024, et [2000 Meters to Andriivka](https://kyivindependent.com/mstyslav-chernovs-film-2-000-meters-to-andriivka-wins-directors-guild-of-america-award/) (À 2000 mètres d’Andriivka) a suivi des soldats pendant la contre-offensive de 2023.
 - **Efrem Lukatsky**, dont le nom s’écrit aussi Yefrem Lukatskyi, travaille pour AP depuis plus de 30 ans. En 2026, AP a distingué son reportage photo sur [des vétérans qui préparent une pièce](https://united24media.com/latest-news/ukrainian-photojournalist-yefrem-lukatsky-wins-february-2026-ap-photo-contest-for-news-photography-16847) dans un théâtre de Kyiv.
 - **Roman Pilipey**, Agence France-Presse, est rentré de Chine en 2022. Il raconte comment il a photographié Kyiv et sa région ce printemps-là dans [The Road to Kyiv](https://www.ukrainianphotographers.com/en/uni-story/road-to-kyiv-pilipey). Deux sources ukrainiennes rapportent que l’association américaine des photographes de presse l’a nommé [photojournaliste national de l’année](https://united24media.com/culture/ukrainian-photographer-roman-pilipey-named-us-national-photojournalist-of-the-year-20759) en 2026.
 
@@ -33,11 +33,13 @@ Des responsables russes ont affirmé que l’attaque contre l’hôpital avait �
 - **Mykhaylo Palinchak** a photographié la région de Kyiv après l’occupation. En 2022, l’Albertina, à Vienne, a exposé 40 de ses photos de guerre à côté des estampes de Goya. [Occupation Diaries](https://www.iwm.at/documenting-ukraine/grantees/mykhaylo-palinchak) parle de personnes qui ont noté leurs journées sous l’occupation.
 - **Oksana Parafeniuk** regarde comment les gens vivent avec la guerre. Dans [War Threads](https://www.icp.org/interviews/war-threads-oksana-parafeniuks-exhibition-combines-photography-and-embroidery-family), exposé à New York en 2025, elle a brodé ses tirages d’un fil aux couleurs de camouflage.
 
+[[goya]]
+
 ## Portraits, lieux et objets
 
 - **Alena Grom**, dont le nom s’écrit aussi Olena Hrom, a quitté Donetsk en 2014. Dans [Stolen Spring](https://phmuseum.com/projects/stolen-spring), des femmes de la région de Kyiv se tiennent devant des toiles de fond décoratives, entourées de ruines. La série a reçu le prix national Chevtchenko en 2026.
 - **Yana Kononova** photographie des lieux après des combats, une occupation et des frappes, avec un appareil argentique moyen format. [Radiations of War](https://www.iwm.at/documenting-ukraine/grantees/yana-kononova) a commencé en mars 2022. La même année, la série a reçu le Benrido Award, l’un des prix du [Hariban Award](https://benrido.co.jp/haribanaward/haribanaward2022-winners) au Japon.
-- **Elena Subach** a réalisé Chairs, des sièges vides où s’étaient reposés des gens qui fuyaient la guerre, et [Hidden](https://www.overjournal.org/article/hidden), sur la façon dont les œuvres d’art ont été protégées à Lviv. À ce moment-là, elle sentait que photographier des gens serait [une intrusion dans leur douleur](https://www.e-flux.com/criticism/6782299/on-elena-subach).
+- **Elena Subach** a réalisé [Chairs](https://artreview.com/the-occupied-seats-of-ukraine/), des sièges vides où s’étaient reposés des gens qui fuyaient la guerre, et [Hidden](https://www.overjournal.org/article/hidden), sur la façon dont les œuvres d’art ont été protégées à Lviv. À ce moment-là, elle sentait que photographier des gens serait [une intrusion dans leur douleur](https://www.e-flux.com/criticism/6782299/on-elena-subach).
 
 ## Des photographes tués
 

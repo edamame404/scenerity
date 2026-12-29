@@ -1,0 +1,25 @@
+{
+	"_source": "c0f774037e13",
+	"items": [
+		{
+			"q": "In welcher Reihenfolge bearbeitet man ein Foto?",
+			"a": "Eine Möglichkeit geht vom Großen zum Kleinen: Zuschnitt, Helligkeit, Farbe des Lichts (Weißabgleich), dann einzelne Farben, einzelne Bereiche und Schärfe. Sie können auch mit der Farbe beginnen oder erst ganz am Ende zuschneiden. In Programmen, die eine Liste von Änderungen führen, legt oft das Programm selbst fest, in welcher Reihenfolge sie angewendet werden. Es wurde keine Studie gefunden, die danach fragt, ob Menschen eine bestimmte Reihenfolge bevorzugen."
+		},
+		{
+			"q": "Wie komme ich zum Originalfoto zurück?",
+			"a": "In einem Programm, das eine Liste von Änderungen speichert, ist das Original noch da, und Sie können die Änderungen wieder herausnehmen. Die App Fotos auf dem Mac hat dafür den Befehl „Zurück zum Original“. Schreibt ein Programm die Änderungen in das Bild selbst, brauchen Sie eine Kopie, die vor der ersten Änderung angelegt wurde."
+		},
+		{
+			"q": "Warum sehe ich meine Bearbeitung in einem anderen Programm nicht?",
+			"a": "Die Änderungen liegen oft als Liste neben dem Foto oder in der Bibliothek des Programms, und ein anderes Programm versteht diese Liste vielleicht nicht. Die Originaldatei ist geblieben, wie sie war. Um das Ergebnis anderswo zu zeigen, speichern Sie ein fertiges Bild ([Speichern für Bildschirm oder Druck](handbook:export))."
+		},
+		{
+			"q": "Erst entrauschen oder erst schärfen?",
+			"a": "Ein Online-Lehrbuch auf einer Website des MIT setzt das Entfernen von Rauschen an die erste Stelle, weil Schärfen das übrige Rauschen verstärkt. In unserem eigenen Test fielen die Unterschiede zwischen den Pünktchen in den Wolken fast dreimal so stark aus, wenn nach dem Hinzufügen von Korn geschärft wurde statt davor. In Programmen mit einer Liste von Änderungen legt oft das Programm selbst die Reihenfolge fest."
+		},
+		{
+			"q": "Warum sehen kopierte Einstellungen auf einem anderen Foto anders aus?",
+			"a": "Das andere Foto ist vielleicht dunkler oder heller, deshalb wirken dieselben Änderungen darauf anders. In unserem Beispiel machte die Liste, die für ein Foto angelegt war, etwa 11 Prozent davon fast reinweiß, bei einem anderen Foto etwa 3 Prozent. Manche Änderungen bleiben auch zurück: Die App Fotos auf dem Mac überträgt den Zuschnitt nicht, und darktable lässt den Weißabgleich weg, wenn Sie ihn nicht eigens auswählen."
+		}
+	]
+}

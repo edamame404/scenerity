@@ -1,0 +1,25 @@
+{
+	"_source": "b0515408f4e3",
+	"items": [
+		{
+			"q": "Pourquoi y a-t-il des taches rouges et orange sur mes photos argentiques ?",
+			"a": "De la lumière a probablement atteint la pellicule avant le développement, par exemple par le dos de l’appareil. Une telle fuite abîme en général plusieurs vues et épargne le reste de la pellicule. Là où la pellicule a reçu le plus de lumière, l’image est blanche, et du rouge, de l’orange ou du bleu peuvent apparaître au bord de cette zone. Les guides lus pour cet article n’expliquent pas ces couleurs."
+		},
+		{
+			"q": "Est-ce l’appareil ou le laboratoire qui a abîmé ma pellicule ?",
+			"a": "Les chiffres le long du bord de la pellicule donnent un premier indice, car ils n’apparaissent qu’au développement. Si la pellicule est transparente et que les chiffres sont là, elle a été développée mais n’a pas reçu de lumière dans l’appareil. Si une pellicule couleur est transparente et sans chiffres, un bain a été oublié au développement."
+		},
+		{
+			"q": "Comment distinguer un manque de lumière d’un développement insuffisant ?",
+			"a": "Regardez les ombres, qui sont les parties les plus pâles d’un négatif. Si elles ne contiennent presque rien, la pellicule a probablement reçu trop peu de lumière dans l’appareil. Si l’on y voit des détails et que le négatif entier est pâle et plat, le développement a probablement été trop court ou trop froid."
+		},
+		{
+			"q": "Pourquoi mon négatif a-t-il un aspect laiteux ?",
+			"a": "Le fixage a probablement été trop court, et cela peut souvent se corriger. Deux guides d’Evident, un fabricant de microscopes, conseillent de fixer de nouveau la pellicule dans une solution fraîche. Les consignes de sécurité de [Développer une pellicule](handbook:developing-film) valent ici aussi. La chaleur et les rayons X des aéroports peuvent également voiler une pellicule, et ces dégâts restent."
+		},
+		{
+			"q": "Pourquoi la même ligne fine revient-elle sur plusieurs de mes photos ?",
+			"a": "Il y avait probablement quelque chose de petit dans l’appareil, juste devant la pellicule, ou dans le scanner. La scène change d’une vue à l’autre, mais la ligne garde sa place. Regardez le négatif lui-même : si la ligne n’y est pas, elle est apparue pendant la numérisation."
+		}
+	]
+}

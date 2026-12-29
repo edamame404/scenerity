@@ -38,6 +38,8 @@ Als [Menschen zwischen mehreren Größen eines Dings im Bild wählten](https://l
 
 [Eine andere Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) zeigte 30 Menschen graue Computermuster, von einfach bis komplex. Im Durchschnitt gefiel eine mittlere Komplexität am besten. Hinter dem Durchschnitt verbargen sich zwei Gruppen: 20 Menschen gefielen die Muster weniger, je komplexer sie wurden, und 10 gefielen sie mehr. Das waren Muster, ohne Fotos und ohne Motive.
 
+[[patterns]]
+
 In einer dritten schnitten online angeworbene Teilnehmende [68 Fotografien](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html) zu. Dass das Motiv das Bild füllt, hing mit den gewählten Ausschnitten zusammen, die Autoren hielten das aber nicht für eindeutig. Von diesem Bericht wurde nur die Zusammenfassung gelesen.
 
 ## Zum Ausprobieren

@@ -1,5 +1,5 @@
 {
-	"_source": "2d19101da630",
+	"_source": "c65beb34e504",
 	"title": "Diagonalmethode",
 	"summary": "Aus jeder Ecke läuft eine Linie mit 45 Grad, und ein wichtiges Detail, etwa ein Auge, kommt auf eine dieser Linien. Es wurde kein unabhängiger Test der Methode gefunden.",
 	"figures.dog.steps.0.label": "Linien mit 45 Grad",
@@ -16,5 +16,7 @@
 	"figures.gull.steps.1.alt": "Dieselbe Möwe, größer in einem engeren Ausschnitt und weiter rechts. Die Linie aus der oberen rechten Ecke läuft durch die Pupille, nahe der Stelle, an der sich zwei Linien kreuzen.",
 	"figures.gull.steps.1.note": "Die Linie aus der oberen rechten Ecke läuft durch die Pupille. Zufällig liegt am Rand des Auges auch eine Kreuzung. Die Schnabelspitze liegt nicht mehr auf den Linien, und die Beine sind außerhalb des Bildes.",
 	"figures.gull.edit": "ein Ausschnitt, der 60 Prozent des veröffentlichten Fotos behält.",
-	"figures.gull.caption": "Das veröffentlichte Foto und ein Ausschnitt, der so gelegt ist, dass eine Linie auf das Auge trifft. Die Linien gehen von den Ecken aus und verschieben sich deshalb mit jedem Zuschnitt."
+	"figures.gull.caption": "Das veröffentlichte Foto und ein Ausschnitt, der so gelegt ist, dass eine Linie auf das Auge trifft. Die Linien gehen von den Ecken aus und verschieben sich deshalb mit jedem Zuschnitt.",
+	"figures.rembrandt.alt": "Ein radiertes Selbstbildnis von Rembrandt mit Barett und weitem Umhang. Er stützt einen Arm auf eine Steinbrüstung und blickt den Betrachter an. Der Raum über ihm ist leer, nur oben links stehen seine Signatur und die Jahreszahl 1639. Vier Linien kommen mit 45 Grad aus den Ecken. Eine davon kreuzt das Auge rechts im Bild, eine andere das Handgelenk des Arms auf der Brüstung.",
+	"figures.rembrandt.caption": "Eine Radierung von Rembrandt mit den vier eingezeichneten Linien. Eine Linie kreuzt den inneren Winkel des Auges rechts im Bild, neben der Pupille, während das andere Auge und die Finger abseits der Linien liegen. Die Radierung wurde für diese Seite ausgewählt, und es ist nicht bekannt, ob Westhoff sie verwendet hat."
 }

@@ -1,0 +1,21 @@
+{
+	"_source": "42cc5b0ebc90",
+	"items": [
+		{
+			"q": "Welcher Fokusmodus folgt einem bewegten Motiv?",
+			"a": "Der Modus, der meist AF-C heißt, bei Canon Servo: Er stellt immer wieder neu scharf, solange sich die Entfernung ändert. Einen festen Punkt hält er nicht, der Fokus kann also auf etwas anderes springen, wenn Sie den Bildausschnitt verschieben. Es wurde keine unabhängige Studie dazu gefunden, wie oft dieser Modus und der Einzel-AF bei bewegten Motiven danebenliegen."
+		},
+		{
+			"q": "Warum fährt der Autofokus ständig hin und her?",
+			"a": "Viele Kameras suchen die schärfsten Kanten (Kontrastmessung), und dafür muss das Objektiv über den schärfsten Punkt hinausfahren und zurückkommen. Dunkle, glänzende oder kontrastarme Dinge sind für den Autofokus schwierig, ebenso Glas und Muster, die sich wiederholen. Sie können auf eine deutliche Kante in derselben Entfernung zielen oder [von Hand scharf stellen](handbook:manual-focus)."
+		},
+		{
+			"q": "Warum löst meine Kamera nicht aus, wenn ich auf den Auslöser drücke?",
+			"a": "Vielleicht wartet die Kamera, bis der Fokus so weit ist. Ist sie so eingestellt, dass der Fokus Vorrang hat, hält sie die Aufnahme zurück, und der Moment kann vorübergehen. Hat das Auslösen Vorrang, gibt jeder Druck ein Foto, und manche davon können unscharf sein. Bei vielen Kameras lässt sich das für jeden Fokusmodus einstellen."
+		},
+		{
+			"q": "AF-S oder AF-C für Porträts?",
+			"a": "Beides kann funktionieren, und beides hat seinen Preis. Mit dem Einzel-AF können Sie scharf stellen, den Auslöser halten und den Bildausschnitt verschieben, und er bleibt auf der alten Entfernung, wenn sich die Person vorbeugt. Der kontinuierliche AF folgt der Person und kann auf etwas anderes springen, wenn Sie den Bildausschnitt verschieben. Ein Fotograf testete eine Nikon Z8 an einer unbewegten Testtafel und sah zwischen den beiden nur einen geringen Unterschied in der Schärfe."
+		}
+	]
+}

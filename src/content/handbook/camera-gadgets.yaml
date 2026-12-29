@@ -13,6 +13,13 @@ figures:
     caption:
       en: A photo booth in Barcelona shows two of these parts in a large case. The small box marks the lens and the large one the screen, which offers printing. How this booth prints is not known.
       uk: У фотобудки в Барселоні видно дві з цих частин у великому корпусі. Мала рамка позначає об’єктив, велика екран, на якому можна вибрати друк. Яким способом друкує ця будка, невідомо.
+  toy:
+    kind: photo
+    image: work:weakmassive-game-boy-car
+    alt: { en: "A pale car in coarse square dots of black, white and two greys, seen from its front corner. The wheels and the ground in front are almost entirely black. On the side of the car light grey and white dots alternate like the squares of a chessboard.", uk: "Світлий автомобіль із великих квадратних крапок чорного, білого й двох сірих тонів, вигляд спереду збоку. Колеса й земля на передньому плані майже повністю чорні. На боці автомобіля світло-сірі й білі крапки чергуються, як клітинки шахівниці." }
+    caption:
+      en: "A photo taken with the Nintendo Game Boy Camera itself, the toy whose sensor DashBoy uses. It is 128 dots wide and 112 high, enlarged here. There are only four tones: black, white and two greys."
+      uk: "Фото, зняте самою Nintendo Game Boy Camera, іграшкою, матрицю якої використовує DashBoy. Воно має 128 крапок завширшки й 112 заввишки, тут його збільшено. Тонів лише чотири: чорний, білий і два сірі."
   dots:
     kind: steps
     steps:
@@ -52,6 +59,7 @@ sources:
   - { name: "Poetry Camera, licence", url: "https://github.com/bokito-studio/poetry-camera-rpi/blob/main/LICENSE.md" }
   - { name: "Hackaday, 2012: a camera that describes a picture", url: "https://hackaday.com/2012/04/25/a-camera-that-describes-a-picture-for-you/" }
   - { name: "Raphaël Boichot: DashBoy Camera", url: "https://github.com/Raphael-Boichot/Mitsubishi-M64282FP-dashcam" }
+  - { name: "Weakmassive, 2007: photo from a Game Boy Camera, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Car_photo_taken_by_gameboy_camera_(nearest-neighbor_upscaled).png" }
   - { name: "Kaloyan Kolev: reFrame", url: "https://github.com/kaloyaan/reframe" }
   - { name: "Bjørn Karmann, 2023: Paragraphica", url: "https://bjoernkarmann.dk/project/paragraphica" }
   - { name: "fruchti: inverse thermal camera", url: "https://25120.org/post/inverse_thermal_camera/" }

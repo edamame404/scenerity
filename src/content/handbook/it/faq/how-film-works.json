@@ -1,0 +1,21 @@
+{
+	"_source": "adba57cbad21",
+	"items": [
+		{
+			"q": "Nella pellicola fotografica c’è argento vero?",
+			"a": "Sì, i cristalli che reagiscono alla luce sono argento combinato con altri elementi (alogenuro d’argento). In un negativo in bianco e nero sviluppato le parti scure sono argento. Nella pellicola a colori l’argento viene tolto durante lo sviluppo, e dove c’erano i grani restano piccole nuvole di colorante."
+		},
+		{
+			"q": "Perché i negativi a colori sono arancioni?",
+			"a": "L’arancione è quello che resta di sostanze colorate che i produttori di pellicole aggiungono come correzione. I coloranti magenta e ciano della pellicola trattengono un po’ della luce che dovrebbero lasciar passare, e queste sostanze lo compensano. Le diapositive sono fatte per essere proiettate o guardate direttamente, quindi non hanno la tinta arancione."
+		},
+		{
+			"q": "Si vede l’immagine sulla pellicola prima dello sviluppo?",
+			"a": "No, dopo lo scatto sulla striscia non si vede ancora nulla. Nei cristalli che hanno ricevuto abbastanza luce si sono raccolti alcuni atomi di argento, e la guida di Kodak per chi gira film indica quattro atomi come il minimo che funziona. Il rivelatore trasforma questi cristalli in argento, e allora l’immagine si vede. Fino a quel momento la pellicola deve restare al buio."
+		},
+		{
+			"q": "I negativi si rovinano con il tempo?",
+			"a": "Quelli a colori sì, perché i loro coloranti sbiadiscono a temperatura ambiente, e conservarli al freddo rallenta il processo. In un negativo in bianco e nero l’immagine è fatta di argento. Resiste al caldo meglio dei coloranti, ma l’umidità e l’aria sporca lo danneggiano."
+		}
+	]
+}

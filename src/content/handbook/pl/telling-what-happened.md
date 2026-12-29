@@ -2,6 +2,8 @@
 
 Fotografia dokumentalna zapisuje coś, co naprawdę się wydarzyło, albo to, jak wyglądało miejsce lub czyjeś życie. Mogą to być urodziny albo jedna ulica przez dziesięć lat. Kilka zdjęć może podzielić się tą pracą, a kilka słów mówi to, czego nie da się na nich pokazać.
 
+[[mill]]
+
 ## Szeroko, średnio i z bliska
 
 [Trzy wielkości ujęcia](handbook:subject-size) odpowiadają na trzy pytania. Materiał dydaktyczny Georgia State University proponuje zacząć fotoreportaż od szerokiego, bo pokazuje on miejsce wydarzeń.

@@ -1,0 +1,25 @@
+{
+	"_source": "8cf714762843",
+	"items": [
+		{
+			"q": "¿Cómo funciona el modo noche del móvil?",
+			"a": "El teléfono recoge luz durante más tiempo, alinea varias tomas y las une, así que hay menos ruido. En 2018, los teléfonos Pixel de Google hacían hasta 15 tomas cortas a pulso, o 6 más largas con trípode. Las personas que cruzan la escena en ese tiempo pueden salir emborronadas o dobles."
+		},
+		{
+			"q": "¿Por qué salen dobles las personas en mi foto HDR?",
+			"a": "Se movieron entre las tomas que unió la cámara. El HDR fotografía la misma vista más oscura y más clara, y todo lo que se mueve entre una toma y otra puede aparecer dos veces, emborronarse o romperse en la unión. Con personas en movimiento puedes desactivar el HDR y aceptar que una ventana luminosa o un rincón oscuro pierda detalle."
+		},
+		{
+			"q": "¿Por qué salen cortes en mi foto panorámica?",
+			"a": "Algo se movió entre las tomas, o estaba demasiado cerca de la cámara, así que los bordes no encajaron. Los fabricantes avisan de las olas, las cascadas y las cosas cercanas. Gira la cámara despacio y de manera uniforme, con los codos pegados al cuerpo o con un trípode."
+		},
+		{
+			"q": "¿Cómo hago una doble exposición sin que salga demasiado clara?",
+			"a": "Da a cada toma menos luz de la que recibiría una foto única, porque la luz de las tomas se puede sumar. Canon sugiere un paso menos para dos tomas. Cada escena se ve con más claridad donde la otra es oscura, y se desvanece donde la otra es muy clara. Otras opciones calculan la media de las tomas o conservan en cada punto solo la más clara o la más oscura. Algunas cámaras guardan solo la imagen unida, así que mira el menú si quieres conservar también las tomas sueltas."
+		},
+		{
+			"q": "¿Qué es el pixel shift?",
+			"a": "El pixel shift es un modo en el que la cámara mueve el sensor en pasos diminutos entre una toma y otra y las une en una sola foto con más detalle. En un modelo, los archivos llegan a 80 megapíxeles con trípode y a 50 a pulso. Es adecuado para escenas quietas, porque las cosas que se mueven entre las tomas pueden emborronarse o aparecer dos veces."
+		}
+	]
+}

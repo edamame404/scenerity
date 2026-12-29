@@ -1,0 +1,25 @@
+{
+	"_source": "64c2a4ea6004",
+	"items": [
+		{
+			"q": "Czy zamiast szarej karty można użyć białej kartki?",
+			"a": "Można, aparat ją przyjmie, ale papier może mieć własny kolor. Bywa lekko kremowy albo lekko niebieski. Aparat usuwa ten kolor razem z kolorem światła i całe zdjęcie przesuwa się w przeciwną stronę."
+		},
+		{
+			"q": "Jak często trzeba mierzyć szarą kartę?",
+			"a": "Nowy pomiar jest potrzebny za każdym razem, gdy zmieni się światło, na przykład gdy przechodzisz z cienia na słońce. Jeden pomiar pasuje do jednego światła, więc zdjęcia w tym samym świetle mogą z niego korzystać. Jeśli scenę oświetlają razem lampa i okno, drugie światło zachowuje zabarwienie."
+		},
+		{
+			"q": "Czy szarej karty można użyć później, na komputerze?",
+			"a": "Tak, jeśli zapisujesz pliki RAW: sfotografuj kartę raz w tym samym świetle i kliknij ją w programie do obróbki. JPEG daje mniej swobody. Po ustawieniu balansu bieli aparat jeszcze raz zmienia kolory i trudno to cofnąć."
+		},
+		{
+			"q": "Czym się różni szara karta od wzornika barw?",
+			"a": "Szara karta nie ma własnego koloru i pokazuje aparatowi tylko kolor światła. Wzornik barw ma wiele pól o znanych kolorach. Program przygotowuje na ich podstawie korektę dla twojego aparatu (profil aparatu), której można użyć do plików RAW w programach do obróbki przyjmujących takie profile."
+		},
+		{
+			"q": "Czy z szarą kartą kolory są wierniejsze?",
+			"a": "Czasem, a dowodów jest mało. W [badaniu z 2022 roku](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) jednym aparatem Nikon fotografowano barwiony silikon. W małej skrzynce do zdjęć po ustawieniu aparatu szarą kartą kolory bardziej odbiegały od zmierzonych niż bez niej, a w pomieszczeniach kliniki najmniejsze różnice dała późniejsza korekta zdjęcia z użyciem karty. W badaniu z 2025 roku 20 osób uznało zdjęcia z kolorem ustawionym na oko za naturalniejsze niż skorygowane według wzornika barw w 72% przypadków."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "8cf714762843",
+	"items": [
+		{
+			"q": "Wie funktioniert der Nachtmodus am Handy?",
+			"a": "Das Handy sammelt länger Licht, legt mehrere Aufnahmen passend übereinander und verrechnet sie, und dadurch gibt es weniger Rauschen. 2018 machten die Pixel-Handys von Google aus der Hand bis zu 15 kurze Aufnahmen oder auf dem Stativ 6 längere. Menschen, die in dieser Zeit durch die Szene gehen, können verwischt oder doppelt erscheinen."
+		},
+		{
+			"q": "Warum sind Menschen auf meinem HDR-Foto doppelt zu sehen?",
+			"a": "Sie haben sich zwischen den Aufnahmen bewegt, die die Kamera zusammengefügt hat. HDR nimmt dieselbe Ansicht dunkler und heller auf, und was sich dazwischen bewegt, kann doppelt erscheinen, verwischen oder an der Nahtstelle zerbrechen. Bei Menschen in Bewegung können Sie HDR ausschalten und hinnehmen, dass ein helles Fenster oder eine dunkle Ecke Einzelheiten verliert."
+		},
+		{
+			"q": "Warum hat mein Panorama Brüche?",
+			"a": "Etwas hat sich zwischen den Aufnahmen bewegt oder war zu nah an der Kamera, deshalb passten die Ränder nicht zusammen. Hersteller warnen vor Wellen, Wasserfällen und nahen Dingen. Drehen Sie die Kamera langsam und gleichmäßig, und halten Sie die Ellbogen am Körper oder nehmen Sie ein Stativ."
+		},
+		{
+			"q": "Wie mache ich eine Doppelbelichtung, ohne dass sie zu hell wird?",
+			"a": "Geben Sie jeder Aufnahme weniger Licht, als ein einzelnes Foto bekäme, denn das Licht der Aufnahmen kann zusammengezählt werden. Canon schlägt für zwei Aufnahmen eine Blendenstufe weniger vor. Jede Szene ist dort am deutlichsten zu sehen, wo die andere dunkel ist, und verblasst, wo die andere sehr hell ist. Andere Einstellungen bilden den Durchschnitt oder behalten an jedem Punkt nur das Hellste oder das Dunkelste. Manche Kameras behalten nur das zusammengefügte Bild, schauen Sie also ins Menü, wenn Sie auch die einzelnen Aufnahmen haben möchten."
+		},
+		{
+			"q": "Was ist Pixel-Shift?",
+			"a": "Pixel-Shift ist ein Modus, in dem die Kamera ihren Sensor zwischen den Aufnahmen um winzige Schritte verschiebt und sie zu einem Foto mit mehr Einzelheiten zusammenfügt. Bei einem Modell erreichen die Dateien 80 Megapixel auf dem Stativ und 50 aus der Hand. Der Modus eignet sich für unbewegte Szenen, denn was sich zwischen den Aufnahmen bewegt, kann verwischen oder doppelt erscheinen."
+		}
+	]
+}

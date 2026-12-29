@@ -1,0 +1,21 @@
+{
+	"_source": "cb5ff5595bde",
+	"items": [
+		{
+			"q": "Si può usare una pellicola ISO 400 con il sole?",
+			"a": "Sì, se la tua fotocamera ha un tempo abbastanza breve o un’apertura abbastanza piccola. Per il sole con ombre nette, [la scheda di Kodak per Portra 400](https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf) dà 1/500 di secondo a f/11. Se il tempo più breve della tua fotocamera è 1/250, l’apertura per la stessa luce è f/16."
+		},
+		{
+			"q": "Che differenza c’è tra una pellicola ISO 200 e una ISO 400?",
+			"a": "Una pellicola ISO 400 ha bisogno della metà della luce, cioè di uno stop in meno. Con la stessa apertura il tempo può essere la metà, per esempio 1/500 di secondo dove a ISO 200 serve 1/250. Un numero più alto di solito porta con sé una grana più forte. I valori della stessa Kodak mostrano un’eccezione: in una stampa di 4 per 6 pollici Gold 200 ha 44 e Portra 400 ha 37, e un numero più basso vuol dire grana meno visibile."
+		},
+		{
+			"q": "Che cosa succede se imposto l’ISO sbagliato su una fotocamera a pellicola?",
+			"a": "L’esposimetro misura allora per un’altra pellicola, quindi ogni fotogramma riceve troppa o troppo poca luce. Se il numero era troppo alto, un laboratorio può forse sviluppare tutto il rullino più a lungo (sviluppo push), quindi digli che cosa avevi impostato. Per i rullini di HP5 Plus esposti per errore a valori da 50 a 200, Ilford dà i tempi di sviluppo e prevede negativi utilizzabili, di qualità inferiore a quelli normali."
+		},
+		{
+			"q": "Si può cambiare ISO a metà rullino?",
+			"a": "Puoi girare la ghiera, ma il rullino si sviluppa tutto insieme, quindi una modifica dello sviluppo vale per ogni fotogramma. Per questo Ilford consiglia di usare una sola impostazione dal primo all’ultimo fotogramma. La ghiera dice soltanto all’esposimetro quale pellicola è caricata, e la sensibilità della pellicola resta la stessa. Una fotocamera digitale ti lascia cambiare [ISO](handbook:iso) a ogni foto."
+		}
+	]
+}

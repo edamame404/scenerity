@@ -1,0 +1,21 @@
+{
+	"_source": "21389e57b8b5",
+	"items": [
+		{
+			"q": "¿Puedo usar una pila LR44 en lugar de una PX625?",
+			"a": "Las fuentes no se ponen de acuerdo, y la lectura del fotómetro puede desviarse: la LR44 da 1,5 voltios, y el fotómetro se construyó en torno a 1,35. La tienda de cámaras Kamerastore dice que 1,5 voltios le van bastante bien a la mayoría de la gente, y nombra la LR44 para el adaptador MR-9, que baja el voltaje. El manual de la Olympus OM-1 dice que no se deben usar sustitutos. Ninguna de estas páginas da mediciones."
+		},
+		{
+			"q": "¿Funciona una cámara analógica antigua sin pila?",
+			"a": "Algunas sí. En la Olympus OM-1, la pila alimenta solo el fotómetro, así que la cámara hace fotos sin ninguna pila, y tú mides la luz de otra manera. En otras cámaras, la pila puede hacer más cosas, y el manual lo indica. Las dos [cámaras analógicas automáticas](handbook:automatic-film-cameras) que se describen en este sitio necesitan pilas."
+		},
+		{
+			"q": "¿Cómo sé si mi cámara se hizo para una pila de mercurio?",
+			"a": "Busca el tipo en el manual o en la tapa de la pila. PX625, PX13 o 1,35 voltios indican una pila de mercurio. La Photographic Historical Society of New England escribe que la mayoría de las cámaras de aquella época con fotómetro usaban este tipo. Nombra la Canon FTb, la Olympus OM-1, la Nikon Photomic y la Minolta SRT, y dice que las Pentax Spotmatic, menos la F, usaban otra, la PX400."
+		},
+		{
+			"q": "¿Qué hago con una pila de mercurio vieja de una cámara?",
+			"a": "Llévala a un punto de recogida de pilas, y mantenla hasta entonces lejos de los niños. El mercurio es tóxico. La EPA, la agencia de medio ambiente de Estados Unidos, escribe que cuando las pilas de botón se queman o se entierran con otros residuos, su mercurio puede pasar al aire o a las aguas subterráneas."
+		}
+	]
+}

@@ -2,13 +2,21 @@
 
 As regras da fotografia são hábitos. Alguém percebeu que certa maneira de trabalhar muitas vezes dá uma imagem fácil de entender, escreveu isso, e outros repetiram. Em 1869, Henry Peach Robinson disse aos fotógrafos que mantivessem [o horizonte](handbook:horizon-placement) fora do meio e chamou [o centro](handbook:centre) de parte mais fraca da imagem. Um manual da Kodak, lido aqui em um exemplar de 1922, diz que a câmera precisa ficar nivelada, para que as construções não se inclinem.
 
+[[house]]
+
 Aqui estão sete fotógrafos que deixaram de lado um desses hábitos. Só a primeira destas obras pode ser mostrada aqui livremente. As outras se abrem na página de um museu ou do espólio do fotógrafo.
 
 ## Mantenha a nitidez
 
-**Julia Margaret Cameron, Grã-Bretanha.** Seu retrato de [Sir John Herschel](https://www.clevelandart.org/art/1996.345) é de 1867. Ao retratar pessoas como ele, ela queria registrar “a grandeza interior” e também o rosto. Escreveu que parava de [girar a lente](handbook:manual-focus) quando a imagem lhe parecia bonita, enquanto outros fotógrafos insistiam em um foco mais definido. Uma revista de fotografia reclamou do “desleixo”, referindo-se também às manchas nas cópias dela. Ela chamou suas primeiras imagens pouco nítidas de “um acaso”, mas o mesmo trecho descreve uma escolha.
+**Julia Margaret Cameron, Grã-Bretanha.** Seu retrato de [Sir John Herschel](https://www.clevelandart.org/art/1996.345) é de 1867. Ao retratar pessoas como ele, ela queria registrar “a grandeza interior” e também o rosto. Escreveu que parava de [girar a lente](handbook:manual-focus) quando a imagem lhe parecia bonita, enquanto outros fotógrafos insistiam em um foco mais definido.
 
 [[herschel]]
+
+Uma revista de fotografia reclamou do “desleixo”, referindo-se também às manchas nas cópias dela.
+
+[[sadness]]
+
+Ela chamou suas primeiras imagens pouco nítidas de “um acaso”, mas o mesmo trecho descreve uma escolha.
 
 [[soft]]
 

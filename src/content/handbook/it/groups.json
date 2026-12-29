@@ -1,5 +1,5 @@
 {
-	"_source": "05bdfd428bef",
+	"_source": "394e6694faa1",
 	"title": "Gruppi, numeri dispari e vicinanza",
 	"summary": "Le cose che stanno vicine o si somigliano si vedono come un gruppo solo. La regola dei numeri dispari ha avuto una sola grande verifica, con del cibo su un piatto, e lì non è stata confermata.",
 	"figures.close.items.0.label": "Tre cigni",
@@ -19,5 +19,7 @@
 	"figures.hearts.steps.1.alt": "Lo stesso muro con l’inquadratura spostata a sinistra. Restano solo il cuore color crema e quello blu, che è quasi al bordo destro.",
 	"figures.hearts.steps.1.note": "Il cuore rosso è fuori dall’inquadratura. Lo spazio tra i cuori è piccolo, quindi quello blu ora è quasi sul bordo.",
 	"figures.hearts.edit": "due ritagli della stessa foto, tutti e due della stessa grandezza. Ognuno conserva il 21 per cento della foto pubblicata.",
-	"figures.hearts.caption": "Tre cuori e due. Il numero non è l’unica cosa che cambia, perché i cuori si spostano anche verso destra e a sinistra compare un pezzo di muro senza cuori."
+	"figures.hearts.caption": "Tre cuori e due. Il numero non è l’unica cosa che cambia, perché i cuori si spostano anche verso destra e a sinistra compare un pezzo di muro senza cuori.",
+	"figures.scallops.alt": "Otto piatti bianchi su due file, con quattro capesante rosolate su ogni piatto in alto e tre su ogni piatto in basso. Le colonne sono indicate con le lettere da A a D. In A e B le capesante sono in fila verticale, in C e D formano un gruppo sparso. I piatti sono quadrati in A e C, rotondi in B e D.",
+	"figures.scallops.caption": "Le immagini del primo esperimento. Le persone confrontavano il piatto in alto e quello in basso di una stessa colonna, e tre vinceva solo nella colonna B. Le capesante e i piatti sono stati fotografati e poi messi insieme al computer."
 }

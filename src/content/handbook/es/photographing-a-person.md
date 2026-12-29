@@ -24,6 +24,8 @@ Sienta a la persona con [un lado hacia la ventana](https://www.fujifilm-x.com/en
 
 Los nombres de estos esquemas de luz están en [dirección de la luz](handbook:light-direction). Una ventana en la que da el sol produce sombras más nítidas que una sin sol directo ([luz dura y luz suave](handbook:hard-and-soft-light)).
 
+[[rembrandt]]
+
 ## Trabajar con la persona
 
 Pide permiso antes y di para qué es la foto. Vuelve a pedirlo antes de publicarla. Las leyes sobre esto cambian de un país a otro y aquí no se tratan.

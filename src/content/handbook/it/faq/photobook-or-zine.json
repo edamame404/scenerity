@@ -1,0 +1,25 @@
+{
+	"_source": "6898a83e0e4f",
+	"items": [
+		{
+			"q": "Quante pagine può avere un libretto pinzato?",
+			"a": "La [stamperia di una scuola d’arte di Chicago](https://sites.saic.edu/servicebureau/home/services/saddle-stitch-books/) raccomanda da 8 a 60 pagine per un libretto pinzato, copertina compresa. Con la sua carta più sottile arriva a 100, e allora la piega è molto arrotondata. Il numero deve essere divisibile per quattro, perché un foglio piegato dà quattro pagine. Per i libri più spessi gli stampatori usano la colla lungo il dorso."
+		},
+		{
+			"q": "Quante foto servono per un fotolibro?",
+			"a": "Non è stato trovato nessun numero fisso, e il numero minimo di pagine lo stabilisce lo stampatore. I fotolibri di Blurb partono da 20 pagine, e i libri in brossura di Lulu da 32. Una foto può riempire una pagina o una doppia pagina, ed è possibile anche una pagina vuota accanto. Più pagine fanno salire il prezzo."
+		},
+		{
+			"q": "Perché c’è una riga bianca sul bordo della pagina stampata?",
+			"a": "Probabilmente la foto finiva proprio dove è stata tagliata la pagina, e il taglio è caduto un po’ fuori. Per questo gli stampatori chiedono un’immagine che superi il bordo (abbondanza). Ingram, Blurb, Lulu e Amazon KDP vogliono tutti un ottavo di pollice, circa 3 mm. Quella striscia va persa, quindi lì non può esserci niente che ti serva."
+		},
+		{
+			"q": "Si può mettere una foto su due pagine?",
+			"a": "Una foto può attraversare due pagine, e il suo centro può perdersi nella piega. RedTree, un produttore di album, calcola che in un libro che non si apre in piano si perdano circa 19 mm su ogni pagina. In un libretto pinzato le due pagine proprio al centro sono un unico foglio piano, quindi lì un’immagine si unisce senza scalino. Un volto vicino alla piega conviene controllarlo su una copia di prova."
+		},
+		{
+			"q": "Che cosa serve per fare una zine in casa?",
+			"a": "Per una piccola zine bastano foto, carta, una stampante e punti metallici nella piega. Piega insieme i fogli vuoti, numera le pagine e riaprili. Così vedi quali pagine stanno sullo stesso foglio e dove va ogni foto. Per questa prova va bene la carta da ufficio."
+		}
+	]
+}

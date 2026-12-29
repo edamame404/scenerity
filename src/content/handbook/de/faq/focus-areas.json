@@ -1,0 +1,21 @@
+{
+	"_source": "54b2dc893b85",
+	"items": [
+		{
+			"q": "Warum ist der Hintergrund scharf und die Person unscharf?",
+			"a": "Wahrscheinlich hat die Kamera auf den Hintergrund scharf gestellt. Sind nahe und ferne Dinge zusammen im Bild, kann der Fokus auf den einen oder den anderen landen, und bei einem großen Messfeld wählt die Kamera aus allem, was sie dort sieht. Fujifilm beschreibt sein großes Messfeld so, dass es Dinge mit starkem Kontrast ansteuert, und das kann der Hintergrund sein. Ein kleiner Punkt auf der Person lässt den Rest außen vor. Auf dem Handy können Sie die Person auf dem Bildschirm antippen."
+		},
+		{
+			"q": "Wie bestimme ich, worauf mein Handy scharf stellt?",
+			"a": "Tippen Sie auf die Stelle auf dem Bildschirm, dann springt das Messfeld dorthin. Auf einem iPhone können Sie den Finger auf der Stelle halten, bis „AE/AF-Sperre“ erscheint, und dann bleiben Fokus und Helligkeit für die nächsten Fotos, wie sie sind. Ein weiteres Tippen auf den Bildschirm hebt die Sperre auf."
+		},
+		{
+			"q": "Was macht der Augen-Autofokus?",
+			"a": "Der Augen-Autofokus sucht im Bild nach einem Auge und stellt darauf scharf, sodass Sie den Fokuspunkt nicht verschieben müssen. Was eine Kamera erkennt, hängt vom Modell ab: Eine ältere kennt vielleicht nur Gesichter und Augen, andere finden auch Tiere oder Fahrzeuge. Bei Motiven, die sehr klein, zu hell oder zu dunkel oder teilweise verdeckt sind, kann er versagen, wie Canon anmerkt."
+		},
+		{
+			"q": "Warum stellt die Kamera auf eine andere Person in der Gruppe scharf?",
+			"a": "Sind mehrere Menschen im Bild, wählt die Kamera vielleicht jemand anderen, als Sie meinen. Oft können Sie das richtige Gesicht auf dem Bildschirm antippen oder zu einem anderen wechseln. Sie können auch selbst einen kleinen Fokuspunkt auf dieses Gesicht legen, was länger dauert."
+		}
+	]
+}

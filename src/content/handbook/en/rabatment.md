@@ -45,6 +45,8 @@ One explanation says that the brain looks for squares by itself, because they ar
 
 The Art History Project, a website, writes that artists have used the squares since at least the early Renaissance, and names a painting by Giotto as an example.
 
+[[giotto]]
+
 ## Things to try
 
 - Open the crop tool, choose 1:1 and push the square to one end of a photo. Note what lies at its inner side, then cancel the crop.

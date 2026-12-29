@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "How do I fix a photo that is too yellow or orange?",
+			"a": "Move the temperature slider towards blue, to a lower number. If a green or pink tinge is left, the second slider (tint) is for that. You can also press the eyedropper on something that is grey in real life, and the program shifts the whole photo until that spot has no colour. Evening light and the glow of a lamp go away together with the yellow."
+		},
+		{
+			"q": "Can I change the white balance of a JPEG?",
+			"a": "Small changes are possible, and strong ones are harder, because the camera has already mixed its choice into the colours and thrown some data away. The white balance tool in Nikon's NX Studio does not take ordinary JPEGs at all. In a [RAW file](handbook:raw-and-jpeg) the white balance is stored beside the recording, so it can be changed without touching the recorded data."
+		},
+		{
+			"q": "What do I press the white balance eyedropper on?",
+			"a": "Press it on something that is grey in real life: the program treats the marked spot as colourless and shifts the whole photo to match. In our example, pressing on green water turned the swan and the sky pink. White things can have a colour of their own, so white feathers are a guess as well."
+		},
+		{
+			"q": "What is the difference between temperature and tint?",
+			"a": "Temperature moves the whole photo between blue and orange, and tint moves it between green and pink. Temperature is given in [kelvin](handbook:kelvin-and-tint), and a higher number makes the photo warmer. Tint is for a green or pink tinge that temperature cannot remove. The direction of the tint numbers differs between programs: in NX Studio and darktable higher values add green."
+		}
+	]
+}

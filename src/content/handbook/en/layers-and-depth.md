@@ -34,6 +34,8 @@ Edges that draw together with distance are covered in [vanishing points](handboo
 
 **Clear air or haze.** Haze sets the planes apart by lightness. In clear air a far hill keeps more of its detail and colour.
 
+[[painted-distance]]
+
 **Only one plane.** A wall seen straight on, or far hills alone, gives few signs of depth. The photo looks flatter.
 
 ## What it costs
@@ -44,7 +46,9 @@ Edges that draw together with distance are covered in [vanishing points](handboo
 
 ## A map of distance
 
-A depth map is a picture in which each point stands for a distance, for example light for near and dark for far. Programs can estimate one from a single photo. An estimate like this can be wrong. No depth map is shown on this page.
+A depth map is a picture in which each point stands for a distance, for example light for near and dark for far. Programs can estimate one from a single photo. An estimate like this can be wrong.
+
+[[depth-map]]
 
 ## What studies found
 

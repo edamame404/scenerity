@@ -14,9 +14,11 @@ En matemáticas esto puede seguir sin fin. En la naturaleza se detiene al cabo d
 
 **Hojas alrededor de un centro.** En algunas plantas, cada parte nueva crece girada unos 137,5 grados respecto a la anterior. Esto se llama ángulo áureo, y el ejemplo habitual son las semillas del girasol. Está relacionado con el [número áureo](handbook:golden-ratio).
 
-[[agave]]
+[[sunflower]]
 
-**Grietas y celdas.** En un material que puede estirarse, a menudo tres grietas se encuentran a 120 grados. En un material rígido, las grietas nuevas tienden a encontrarse con las antiguas en ángulo recto. El barro que se seca puede mostrar cualquiera de los dos patrones. Las celdas de un panal tienen seis lados. No aparecen en las fotos de este artículo.
+**Grietas y celdas.** En un material que puede estirarse, a menudo tres grietas se encuentran a 120 grados. En un material rígido, las grietas nuevas tienden a encontrarse con las antiguas en ángulo recto. El barro que se seca puede mostrar cualquiera de los dos patrones. Las celdas de un panal tienen seis lados. Aquí no se muestra ningún panal.
+
+[[mud]]
 
 ## Qué cambia en la foto
 
@@ -24,9 +26,11 @@ En matemáticas esto puede seguir sin fin. En la naturaleza se detiene al cabo d
 
 **Lo que hay detrás.** Las líneas finas se ven contra un fondo liso, más claro o más oscuro que ellas. Contra otros detalles finos, se mezclan con ellos.
 
+[[shoots]]
+
 **Dónde te pones.** Justo desde arriba, las hojas alrededor de un centro parecen una estrella o una rueda. De lado parecen un abanico.
 
-[[shoots]]
+[[agave]]
 
 ## Lo que cuesta
 

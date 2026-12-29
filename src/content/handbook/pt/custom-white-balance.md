@@ -26,6 +26,8 @@ O papel branco pode ser levemente creme ou levemente azul. Concreto, reboco e pe
 
 Uma cartela de cores tem muitos quadradinhos de cores conhecidas. Você a fotografa sob a mesma luz, e um programa usa os quadradinhos para fazer uma correção para a sua câmera (um perfil de câmera). Dá para aplicá-la a arquivos RAW em programas de edição que aceitam esses perfis.
 
+[[chart]]
+
 ## O que isso custa
 
 - Você precisa de um cartão e de uma nova leitura cada vez que a luz muda.
@@ -38,7 +40,7 @@ Com [arquivos RAW](handbook:raw-and-jpeg), você pode fotografar o cartão uma v
 
 Em um [estudo de 2025 com 20 pessoas](https://arxiv.org/html/2504.05623v2), descrito em [balanço de brancos](handbook:white-balance), as fotos com a cor ajustada a olho foram consideradas mais naturais do que as corrigidas com uma cartela de cores em 72% das comparações.
 
-[Um estudo de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) fotografou pedaços de silicone colorido com uma única câmera Nikon. Em uma caixa com luz uniforme (caixa de luz), as cores ficaram mais longe das medidas depois da calibração com um cartão cinza do que sem ela. O artigo não diz que as fotos sem cartão usaram o modo automático.
+[Um estudo de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) fotografou pedaços de silicone colorido com uma única câmera Nikon. Em uma pequena caixa feita para fotografar, as cores ficaram mais longe das medidas quando a câmera foi ajustada com um cartão cinza do que sem o cartão. Em salas de uma clínica, as menores diferenças apareceram quando as fotos foram corrigidas depois, no computador, com o cartão. O artigo não diz que as fotos sem cartão usaram o modo automático.
 
 ## Para experimentar
 

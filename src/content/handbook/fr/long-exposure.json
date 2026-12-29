@@ -1,5 +1,5 @@
 {
-	"_source": "a9b3b8e936fe",
+	"_source": "d6bf2b895e4a",
 	"title": "Pose longue",
 	"summary": "Des secondes ou des minutes de lumière rendent lisse l’eau qui bouge et changent les étoiles en lignes. L’appareil a besoin d’un support, et le bruit peut augmenter.",
 	"figures.moving.items.0.label": "Des gouttes en tirets",
@@ -8,5 +8,9 @@
 	"figures.moving.items.1.note": "L’eau qui tombe est une bande pâle et lisse. Les feuilles sont nettes.",
 	"figures.moving.caption": "De l’eau en mouvement, un peu étirée, à côté de choses immobiles. Un temps plus long pousse le même effet plus loin. On ne sait pas si ces deux photos sont des poses longues.",
 	"figures.pond.alt": "L’eau sombre d’un étang avec de larges reflets blancs qui se terminent en boucles et en fils fins. À droite, des feuilles jaunes et vertes gardent leur contour.",
-	"figures.pond.caption": "La lumière reflétée sur l’eau en mouvement est devenue des voiles blancs, avec de fines boucles sur les bords. Les feuilles à droite sont un peu floues mais gardent leur forme. Il n’a fallu pour cela qu’une fraction de seconde. En plusieurs secondes, beaucoup plus de positions de l’eau s’additionneraient, et il serait plus difficile de distinguer une boucle isolée."
+	"figures.pond.caption": "La lumière reflétée sur l’eau en mouvement est devenue des voiles blancs, avec de fines boucles sur les bords. Les feuilles à droite sont un peu floues mais gardent leur forme. Il n’a fallu pour cela qu’une fraction de seconde. En plusieurs secondes, beaucoup plus de positions de l’eau s’additionneraient, et il serait plus difficile de distinguer une boucle isolée.",
+	"figures.star-trails.alt": "Une église à haute coupole, éclairée en jaune dans la nuit, sous un ciel bleu foncé. Des centaines de lignes d’étoiles, longues, fines et courbes, traversent le ciel en biais, du haut à gauche vers le bas à droite. Des maisons et des arbres nus se dressent le long du bord inférieur.",
+	"figures.star-trails.caption": "Un filé d’étoiles au-dessus d’une église de Mayence, en Allemagne. L’image est assemblée à partir de 246 photos de 30 secondes chacune, soit environ deux heures de lumière en tout. Les étoiles ont tracé des arcs, et l’église est restée nette.",
+	"figures.light-drawing.alt": "Un visage souriant dessiné en fines lignes orange lumineuses sur un fond noir : un cercle irrégulier, deux yeux ronds et une large bouche. Les extrémités des lignes brillent un peu plus.",
+	"figures.light-drawing.caption": "Un dessin de lumière fait avec des lampes LED. Elles ont été déplacées dans l’air pendant que l’obturateur était ouvert, et les lignes montrent leur trajet. Le reste de l’image est resté noir, et on ne voit pas la personne qui a dessiné."
 }

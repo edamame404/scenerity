@@ -1,0 +1,21 @@
+{
+	"_source": "e23051fd016a",
+	"items": [
+		{
+			"q": "Czy wyostrzanie naprawi rozmazane zdjęcie?",
+			"a": "Nie. Wyostrzanie sprawia, że krawędzie łatwiej zauważyć, i nie dodaje nowych szczegółów, więc nieostre zdjęcie pozostaje nieostre. Niektóre programy mają osobne narzędzie, które próbuje cofnąć rozmycie pochodzące z obiektywu (deblurring). Według instrukcji darktable narzędzie tego programu nie potrafi usunąć rozmycia ruchu."
+		},
+		{
+			"q": "Czym różni się przejrzystość od ostrości?",
+			"a": "Ostrość działa na cienkie krawędzie, na przykład włosy czy gałązki, a przejrzystość na szersze obszary, na przykład fałdy, chmury czy kamienne bloki. Obie przyciemniają ciemną stronę krawędzi i rozjaśniają jasną. Przejrzystość może sprawić, że skóra będzie wyglądać na bardziej szorstką, a jasne i ciemne partie może doprowadzić do czystej bieli i czerni."
+		},
+		{
+			"q": "Co robi usuwanie zamglenia (dehaze)?",
+			"a": "To narzędzie szuka bladej zasłony nad odległymi rzeczami i część jej usuwa. W niektórych programach suwak działa też w drugą stronę i dodaje mgły. Instrukcja programu darktable ostrzega, że zdjęcie, w którym nie zostało nic z zamglenia, może wyglądać płasko i nienaturalnie."
+		},
+		{
+			"q": "Skąd się biorą jasne linie wokół rzeczy na zdjęciu?",
+			"a": "Mocne wyostrzanie rysuje wzdłuż krawędzi jasne lub ciemne linie, które nazywają się obwódkami (halo). W zapisanym pliku JPEG już zostają. Autorzy jednego z badań zwracają uwagę, że linia, która wyglądała dobrze, może zacząć przeszkadzać, gdy obraz zostanie zmniejszony albo ogląda się go z innej odległości. W ich teście z udziałem 15 osób granice u poszczególnych osób bardzo się różniły."
+		}
+	]
+}

@@ -1,5 +1,5 @@
 {
-	"_source": "5c3be0262d7a",
+	"_source": "39d6825fdbe1",
 	"title": "Rabatment",
 	"summary": "Ein Quadrat wird an ein Ende des Bildes gelegt, und seine innere Seite wird zum Platz für das Motiv oder für eine Kante. In einem Bild im Format 3:2 fällt diese Seite auf eine Drittellinie.",
 	"figures.squares.steps.0.label": "Rechtes Quadrat",
@@ -37,5 +37,7 @@
 	"figures.boardwalk.edit": "oben und unten wurde je ein Streifen abgeschnitten. Der Ausschnitt behält 87 Prozent des veröffentlichten Fotos.",
 	"figures.boardwalk.caption": "Die Linie ist die innere Seite des Quadrats am rechten Ende. In einem niedrigeren Bild ist das Quadrat kleiner, deshalb rückt die Linie nach rechts, zur Kante der Bretter hin. Wasser und Schilf füllen fast das ganze Quadrat.",
 	"figures.clock.alt": "Eine große Uhr und Reihen kleiner Glocken an einer hellen Wand über einem dunklen Durchgang. Zwei waagerechte Linien sind eingezeichnet: die obere knapp über der Fuge unter der Uhr, die untere dort, wo die helle Wand endet.",
-	"figures.clock.caption": "Bei einem Foto im Hochformat liegen die Quadrate oben und unten. Das obere Quadrat endet dort, wo die helle Wand endet. Das untere beginnt knapp über der Fuge unter der Uhr."
+	"figures.clock.caption": "Bei einem Foto im Hochformat liegen die Quadrate oben und unten. Das obere Quadrat endet dort, wo die helle Wand endet. Das untere beginnt knapp über der Fuge unter der Uhr.",
+	"figures.giotto.alt": "Ein altes Schwarz-Weiß-Foto einer Wandmalerei. In der Mitte sitzt ein bärtiger Mann mit Krone auf einem hohen Thron unter einem Dach, das von Säulen getragen wird. Links stehen vier Männer in langen Gewändern. Rechts sind ein großes Feuer, ein Ordensbruder mit Heiligenschein und ein weiterer Ordensbruder zu sehen. Zwei senkrechte Linien sind eingezeichnet: Eine verläuft an der linken Säule des Throns entlang, die andere knapp neben der rechten Säule, auf ihrer Innenseite.",
+	"figures.giotto.caption": "„Der heilige Franziskus vor dem Sultan“, vermutlich das Gemälde, das The Art History Project meint. Die Linien sind die inneren Seiten der beiden Quadrate: Eine verläuft an der linken Säule des Throns entlang, die andere steht knapp neben der rechten Säule. Berücksichtigt ist hier nur die Szene ohne ihren gemalten Rahmen, mit dem Rahmen lägen die Linien an anderer Stelle."
 }

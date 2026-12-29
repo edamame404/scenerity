@@ -1,0 +1,25 @@
+{
+	"_source": "5662609eccbb",
+	"items": [
+		{
+			"q": "Pourquoi la lumière d’une chambre noire est-elle rouge ?",
+			"a": "Le papier noir et blanc réagit à peine à la couleur de cette lampe, et vous voyez donc ce que vous faites. On l’appelle lampe inactinique, et elle peut aussi avoir d’autres couleurs : l’une de celles d’Ilford a un filtre orange. Le guide d’Ilford la place à 1,2 m au moins de la cuvette de révélateur."
+		},
+		{
+			"q": "Peut-on transformer sa salle de bains en chambre noire ?",
+			"a": "Une salle de bains peut servir de chambre noire, et le guide d’Ilford la cite parmi les pièces que des gens ont utilisées. Il faut couvrir la fenêtre d’un carton épais et boucher les bords de la porte. Prévoyez un côté sec pour l’agrandisseur et un côté humide pour les cuvettes. Aérez la pièce, tenez les produits chimiques loin des aliments et des enfants, et gardez au sec tout ce qui est électrique."
+		},
+		{
+			"q": "Pourquoi mon tirage argentique est-il trop sombre ?",
+			"a": "Le papier a reçu trop de lumière de l’agrandisseur. Donnez-lui un temps plus court, ou fermez l’objectif d’un cran, ce qui réduit la lumière de moitié. Si toutes les bandes de la feuille d’essai sont trop sombres, le guide d’Ilford dit de fermer l’objectif d’un cran et de refaire l’essai. Si une partie seulement est trop sombre, vous pouvez lui faire de l’ombre avec la main ou un morceau de carton pendant l’exposition."
+		},
+		{
+			"q": "Combien de temps faut-il pour faire un tirage noir et blanc ?",
+			"a": "Sur un papier à couche de plastique, les trois bains prennent environ deux minutes. Le lavage prend 2 minutes de plus, et dans une pièce chaude le tirage sèche en moins d’une demi-heure. S’y ajoute la recherche du bon temps avec une bande d’essai. Le papier sans plastique demande 60 minutes de lavage simple d’après la fiche d’Ilford de 2010."
+		},
+		{
+			"q": "Peut-on tirer un négatif couleur dans un labo noir et blanc ?",
+			"a": "On peut y tirer un négatif couleur, et le tirage sera en noir et blanc. Le [guide](https://www.ilfordphoto.com/wp/wp-content/uploads/2017/04/Making-your-first-print.pdf) d’Ilford dit que son papier à contraste variable donne des tirages noir et blanc acceptables à partir de négatifs couleur. Il suggère de commencer avec le filtre 3 ou 4, alors que pour un négatif noir et blanc, on commence avec le filtre 2."
+		}
+	]
+}

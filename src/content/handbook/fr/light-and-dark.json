@@ -1,5 +1,5 @@
 {
-	"_source": "fd80f2604aa3",
+	"_source": "716c1d9bcf98",
 	"title": "Clair, sombre et contraste",
 	"summary": "Certaines photos sont surtout sombres, d’autres surtout claires, et d’autres restent entre les deux. Cet article montre comment voir le clair et le sombre comme des formes simples, quel écart sépare le soleil et l’ombre, et quelle partie d’une photo garde ses détails.",
 	"figures.tones.before.label": "Version publiée",
@@ -27,6 +27,8 @@
 	"figures.steps.caption": "Les mêmes marches des deux côtés de la ligne. Sur une échelle de 0 (noir) à 100 (blanc), la face avant d’une marche a une luminosité médiane d’environ 34 au soleil et de 5 à l’ombre. Les marches à l’ombre se fondent en une seule forme sombre, et leurs bords se voient à peine.",
 	"figures.canal.alt": "Un canal étroit entre des maisons. Celles de gauche sont au soleil, celles de droite à l’ombre. Un cadre est dessiné sur un mur rougeâtre ensoleillé, à mi-distance, l’autre sur le flanc à l’ombre d’une barque claire, en bas à gauche.",
 	"figures.canal.caption": "Sur une échelle de 0 (noir) à 100 (blanc), le mur rougeâtre au soleil a une luminosité médiane d’environ 87, et le flanc à l’ombre de la barque claire d’environ 13. Ce sont les valeurs de l’image terminée, sur lesquelles le développement et la retouche ont aussi joué.",
+	"figures.checkerboard.alt": "Un damier dessiné, aux cases gris clair et gris foncé. Un cylindre vert posé dessus projette une ombre douce sur le milieu. Une case sombre hors de l’ombre porte la lettre A, une case claire dans l’ombre porte la lettre B.",
+	"figures.checkerboard.caption": "La case A est une case sombre dans la lumière, la case B une case claire dans l’ombre du cylindre. Les deux ont été mesurées dans cette image, et leur gris est le même. Cachez les cases voisines avec du papier et comparez de nouveau les deux.",
 	"figures.gap.steps.0.label": "Un cran plus sombre",
 	"figures.gap.steps.0.alt": "Un espace étroit entre deux panneaux flous laisse voir un toit et une tour à horloge. Des formes pâles et floues pendent en haut de l’image. Le ciel dans l’ouverture est gris clair, la tour est bien visible, le panneau de gauche est gris foncé et celui de droite presque noir.",
 	"figures.gap.steps.0.note": "La tour et le toit se voient bien. Plus d’un tiers de l’image est noir ou presque noir.",
@@ -37,5 +39,7 @@
 	"figures.gap.steps.2.alt": "La même vue, beaucoup plus claire. Le ciel et la plus grande partie du toit sont tout blancs, la tour a presque disparu, le panneau de gauche est gris clair, et celui de droite est gris foncé avec de fins contours noirs.",
 	"figures.gap.steps.2.note": "Les panneaux s’éclaircissent. Le ciel et la plus grande partie de la tour ont disparu.",
 	"figures.gap.edit": "l’image entière a été assombrie d’un cran ou éclaircie de deux crans ; rien d’autre n’a été changé.",
-	"figures.gap.caption": "Une imitation de trois expositions, faite à partir d’une seule image terminée. Dans un appareil, moins de lumière aurait aussi pu garder des détails que ce fichier ne contient plus."
+	"figures.gap.caption": "Une imitation de trois expositions, faite à partir d’une seule image terminée. Dans un appareil, moins de lumière aurait aussi pu garder des détails que ce fichier ne contient plus.",
+	"figures.candle.alt": "Un tableau vertical, très sombre. Un homme barbu en manteau rouge est assis à une table où brûle une seule bougie, et il lève un doigt. En face de lui se tient un homme aux cheveux longs, vêtu d’une robe claire, qui regarde vers le bas. La bougie éclaire vivement leurs visages et ne donne que peu de lumière aux personnes derrière eux.",
+	"figures.candle.caption": "Les parties claires sont celles qui sont tournées vers la flamme : les deux visages, la main levée, le livre ouvert et le devant de la robe claire. Les personnes à l’arrière reçoivent beaucoup moins de lumière, et le haut du tableau est presque entièrement sombre."
 }

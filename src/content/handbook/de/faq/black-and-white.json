@@ -1,0 +1,25 @@
+{
+	"_source": "b13ca0e87b12",
+	"items": [
+		{
+			"q": "Kann ich aus einem Schwarz-Weiß-Foto die Farbe zurückholen?",
+			"a": "Nein. Hat die Kamera nur ein Schwarz-Weiß-JPEG gespeichert, sind die Farben weg. Sie können es noch tönen oder den Kontrast ändern. Eine [RAW-Datei](handbook:raw-and-jpeg) behält die Farben, Sie können also RAW und JPEG zusammen speichern: Der Bildschirm zeigt Grautöne, und die RAW-Datei bleibt farbig."
+		},
+		{
+			"q": "Warum sehen Rot und Grün in Schwarz-Weiß gleich aus?",
+			"a": "Ein Schwarz-Weiß-Foto behält nur, wie hell jedes Ding ist, und ein Rot und ein Grün können gleich hell sein. Dann werden sie zum selben Grau, und nur Kanten, Oberflächenstruktur und Schatten trennen sie. Ein Farbfilter oder die Regler für Rot und Grün im Bearbeitungsprogramm können die beiden auseinanderrücken."
+		},
+		{
+			"q": "Was macht ein Rotfilter bei Schwarz-Weiß-Fotos?",
+			"a": "Ein Rotfilter macht einen blauen Himmel ziemlich dunkel und Herbstlaub heller. Er lässt seine eigene Farbe durch und hält die gegenüberliegenden zurück. Viele Kameras ahmen ihn im Menü nach. Bei starker Wirkung sind Korn und kleine Quadrate, die beim Packen der Datei entstehen, leichter zu sehen, vor allem in einem gleichmäßigen Himmel."
+		},
+		{
+			"q": "Was ist ein Sepiafoto?",
+			"a": "Bei einem Sepiafoto liegt eine einzige braune Tönung über allen Grautönen. Das heißt Tonung, und manche Kameras bieten dafür auch Blau und andere Farben an. Auch ein fertiges Schwarz-Weiß-JPEG lässt sich tönen, denn dafür braucht es keine Farben aus der Szene."
+		},
+		{
+			"q": "Gefallen Schwarz-Weiß-Fotos den Menschen besser als Farbfotos?",
+			"a": "Die beiden Studien, die für diese Seite gelesen wurden, sprechen eher für Farbe. In einer von 2023 wurden angenehme Fotos in Farbe als angenehmer bewertet als in Grau und unangenehme als unangenehmer. In einer von 2019 gefielen Landschaften in Farbe besser. Gelesen wurden nur die Zusammenfassungen, und darin steht nicht, wie viele Menschen teilnahmen."
+		}
+	]
+}

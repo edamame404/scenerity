@@ -1,0 +1,25 @@
+{
+	"_source": "64c2a4ea6004",
+	"items": [
+		{
+			"q": "Posso usare un foglio bianco al posto del cartoncino grigio?",
+			"a": "Puoi, e la fotocamera lo accetta, ma la carta può avere un colore proprio. Alcuni fogli sono leggermente crema, altri leggermente blu. La fotocamera toglie quel colore insieme al colore della luce, e tutta la foto si sposta nella direzione opposta."
+		},
+		{
+			"q": "Ogni quanto devo misurare il cartoncino grigio?",
+			"a": "Serve una nuova misurazione ogni volta che la luce cambia, per esempio quando passi dall’ombra al sole. Una misurazione va bene per una sola luce, quindi le foto fatte nella stessa luce possono usare la stessa. Se una lampada e una finestra illuminano insieme la scena, la seconda luce conserva la sua dominante."
+		},
+		{
+			"q": "Posso usare il cartoncino grigio più tardi al computer?",
+			"a": "Sì, se salvi file RAW: fotografa il cartoncino una volta nella stessa luce e facci clic sopra nel programma di fotoritocco. Un JPEG lascia meno margine. Dopo aver impostato il bilanciamento del bianco la fotocamera cambia ancora i colori, e tornare indietro è difficile."
+		},
+		{
+			"q": "Che differenza c’è tra cartoncino grigio e tabella di colori?",
+			"a": "Un cartoncino grigio non ha un colore proprio e mostra alla fotocamera solo il colore della luce. Una tabella di colori ha molti riquadri di colore noto. Un programma li usa per creare una correzione per la tua fotocamera (profilo della fotocamera), che si può applicare ai file RAW nei programmi di fotoritocco che accettano questi profili."
+		},
+		{
+			"q": "Con il cartoncino grigio i colori sono più fedeli?",
+			"a": "A volte, e le prove sono poche. In [uno studio del 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) una fotocamera Nikon ha fotografato silicone colorato. In una piccola scatola con luce uniforme, quando la fotocamera era regolata con un cartoncino grigio, i colori erano più lontani da quelli misurati che senza il cartoncino, mentre negli ambulatori le differenze più piccole si sono avute correggendo la foto dopo, con il cartoncino. In uno studio del 2025, 20 persone hanno giudicato più naturali le foto con il colore regolato a occhio di quelle corrette con una tabella di colori nel 72 per cento dei casi."
+		}
+	]
+}

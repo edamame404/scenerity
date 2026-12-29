@@ -36,6 +36,8 @@ A small sensor catches only the middle of what the lens projects, so the view is
 
 [Another study photographed](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) 45 women and men at 50, 85 and 105 millimetres (full frame equivalent), moving the camera so that the head stayed the same size. The 50 millimetre version, taken from nearest, was the one students chose least often as the most attractive. 119 students judged this, and others judged different traits.
 
+[[faces]]
+
 [Other researchers](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440305/) point to the viewer. They found that people tend to look at long lens photos from too near and at wide ones from too far, and explain the flat or stretched look by this. Only a news release and [a short letter](https://escholarship.org/uc/item/0g40g8j8) were read here, and neither says how many people took part.
 
 ## Things to try

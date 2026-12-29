@@ -14,7 +14,7 @@ Três coisas tornam a pergunta difícil:
 
 Não encontramos nenhum estudo em revista científica em que as pessoas tivessem de dizer qual foto era de filme. Nossa busca foi curta.
 
-O que mais se aproxima é um teste no EMULSIVE, um site dedicado ao filme. O autor fotografou 12 vistas duas vezes, uma em Kodak Tri-X 400 e outra em digital, e com um programa deu às digitais a aparência desse filme. 114 pessoas apontaram a foto de filme em cada par. Em média, acertaram 6,24 de 12, enquanto o chute dá 6. As dez pessoas que não fotografavam acertaram 4,2.
+O que mais se aproxima é um teste no [EMULSIVE](https://emulsive.org/articles/experiments/is-there-really-a-difference-between-real-and-simulated-film-photographs), um site dedicado ao filme. O autor fotografou 12 vistas duas vezes, uma em Kodak Tri-X 400 e outra em digital, e com um programa deu às digitais a aparência desse filme. 114 pessoas apontaram a foto de filme em cada par. Em média, acertaram 6,24 de 12, enquanto o chute dá 6. As dez pessoas que não fotografavam acertaram 4,2.
 
 Esse é o teste de uma pessoa só, com voluntários, arquivos JPEG nas telas deles e um único filme preto e branco. O autor diz que o resultado não deve ser estendido a outros filmes ou programas.
 

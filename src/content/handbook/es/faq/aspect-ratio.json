@@ -1,0 +1,21 @@
+{
+	"_source": "47e660e1ff93",
+	"items": [
+		{
+			"q": "¿Qué diferencia hay entre 3:2 y 4:3?",
+			"a": "Una foto 3:2 es más alargada: su lado largo mide una vez y media lo que el corto, y en 4:3 mide una vez y un tercio. 3:2 es la forma de la película de 35 mm y de muchos sensores de cámara. 4:3 es la forma de la televisión de los primeros tiempos y de muchas cámaras compactas. Un recorte de 3:2 a 4:3 conserva el 89 % de la foto."
+		},
+		{
+			"q": "¿Qué relación de aspecto tienen las copias en papel?",
+			"a": "Depende del tamaño de la copia. En los tamaños habituales medidos en pulgadas, una copia de 4 por 6 (unos 10 por 15 cm) es 3:2, una de 5 por 7 (unos 13 por 18 cm) es 7:5 y una de 8 por 10 (unos 20 por 25 cm) es 5:4. Una foto con otra forma se corta ahí o queda con franjas vacías."
+		},
+		{
+			"q": "¿Es lo mismo girar la cámara que recortar en vertical?",
+			"a": "No, cuando giras la cámara se usa todo el sensor (la parte que registra la imagen) y no se pierden píxeles. Sacar un encuadre vertical 4:5 de una foto horizontal 3:2 deja solo alrededor de la mitad. Además, en una foto vertical entra más por arriba y por abajo."
+		},
+		{
+			"q": "¿Por qué una web corta parte de mi foto?",
+			"a": "Los sitios donde se muestran fotos suelen tener su propio formato, y una foto con otra forma se corta o queda allí con franjas vacías. Si [recortas](handbook:cropping) la foto a ese formato antes de subirla, eliges tú qué parte se pierde."
+		}
+	]
+}

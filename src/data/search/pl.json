@@ -9,6 +9,18 @@
 		"desc": "Podręcznik fotografii w 150 krótkich artykułach ze zdjęciami: kompozycja, światło, ustawienia aparatu, kolor i obróbka, a także wyniki badań.",
 		"h1": "Podręcznik fotografii"
 	},
+	"about": {
+		"title": "O mnie: Kristina Shkriabina",
+		"desc": "Jestem Kristina Shkriabina. W Odesie byłam korespondentką telewizyjną i zainteresowałam się fotografią. Fotografuję na filmie i cyfrowo."
+	},
+	"street": {
+		"title": "Fotografia uliczna na filmie i cyfrowo",
+		"desc": "Fotografia uliczna z Barcelony, Rzymu, Wiednia, Lwowa, Genewy i innych miejsc. Albumy i pojedyncze zdjęcia według kraju, aparatu, obiektywu i filmu."
+	},
+	"collages": {
+		"title": "Kolaże z papieru, wycinane ręcznie",
+		"desc": "Sześć papierowych kolaży, wyciętych i sklejonych ręcznie: stare czarno-białe zdjęcia, tancerze, chmury, cyrkonie i papierowe słońce."
+	},
 	"articles": {
 		"subject-and-attention": {
 			"title": "Co przyciąga wzrok na zdjęciu: twarze i napisy",
@@ -2135,8 +2147,8 @@
 			]
 		},
 		"books-about-photography": {
-			"title": "Książki o fotografii: wybór według tematów",
-			"desc": "Książki o fotografii w siedmiu tematach, od pierwszych kroków po prawo. Co obejmuje każda i które są bezpłatne albo po ukraińsku. To nie ranking.",
+			"title": "Książki o fotografii: szukaj wśród 2700 tytułów",
+			"desc": "Ponad 2700 książek o fotografii z filtrami według tematu, języka, kraju i roku. O czym jest każda i które można przeczytać bezpłatnie albo po ukraińsku.",
 			"find": [
 				"książki fotograficzne",
 				"literatura o fotografii",

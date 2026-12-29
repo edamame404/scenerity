@@ -58,7 +58,7 @@ Kilka zdjęć pokazanych razem wpływa też na siebie nawzajem, o czym mówi art
 
 - Szczegóły utracone w małej lub mocno skompresowanej kopii nie wracają, gdy się ją powiększy.
 - Przy każdym kolejnym zapisie JPEG może stracić jeszcze trochę. Duży plik dłużej się wysyła i otwiera.
-- Miejsce, w którym zrobiono zdjęcie, może podróżować wewnątrz pliku jako dane EXIF ([co pamięta plik](handbook:photo-data)). iPhone dołącza je, gdy udostępniasz zdjęcie, chyba że w Opcjach wyłączysz położenie.
+- Miejsce, w którym zrobiono zdjęcie, może podróżować wewnątrz pliku jako dane EXIF ([co pamięta plik](handbook:photo-data)). iPhone dołącza je, gdy udostępniasz zdjęcie, chyba że w Opcjach wyłączysz Miejsce.
 
 ## Co wykazały badania
 

@@ -34,6 +34,13 @@ figures:
     caption:
       en: The sunken squares of a dome. In the marked one the upper steps are dark and the lower steps are pale, which fits light from above. The round opening at the top of the dome is outside the frame.
       uk: Заглиблені квадрати купола. У позначеному верхні сходинки темні, а нижні світлі, і це відповідає світлу згори. Круглий отвір угорі купола лишився поза кадром.
+  candle:
+    kind: photo
+    image: work:green-wright-air-pump
+    alt: { en: "An old black and white print of a dark room at night with people around a table. A man with long grey hair stands behind a tall stand that carries a glass bulb with a white bird in it. One girl looks up at the bird, another covers her eyes. The light comes from the table, where a rounded glass glows. Faces, hands and the fronts of the clothes are bright, and the backs of the two nearest people are almost black.", uk: "Стара чорно-біла гравюра: темна кімната вночі, люди навколо столу. Чоловік із довгим сивим волоссям стоїть за високою підставкою зі скляною кулею, а в кулі білий птах. Одна дівчинка дивиться вгору на птаха, друга затуляє очі. Світло йде від столу, де світиться округла скляна посудина. Обличчя, руки й передні частини одягу світлі, а спини двох найближчих людей майже чорні." }
+    caption:
+      en: "A print of 1769 that copies Wright’s painting. The brightest place is at the height of the table, and the museum says that the candle stands there behind a glass. The round plate under the glass bulb is lit on its underside, and the backs of the two nearest people stay dark."
+      uk: "Гравюра 1769 року за картиною Райта. Найсвітліше місце лежить на висоті столу, і музей пояснює, що там за скляною посудиною стоїть свічка. Кругла пластина під скляною кулею освітлена знизу, а спини двох найближчих людей лишаються темними."
   behind:
     kind: pair
     items:
@@ -95,6 +102,7 @@ sources:
   - { name: "SLR Lounge: common patterns of portrait light", url: "https://www.slrlounge.com/workshop/5-common-key-light-patterns/" }
   - { name: "Backlighting, Wikipedia", url: "https://en.wikipedia.org/wiki/Backlighting_(lighting_design)" }
   - { name: "The National Gallery: Joseph Wright of Derby, An Experiment on a Bird in the Air Pump", url: "https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump" }
+  - { name: "Rijksmuseum: Valentine Green after Joseph Wright of Derby, a print of 1769", url: "https://id.rijksmuseum.nl/200198272" }
   - { name: "Ho, Landy and Maloney 2006: direction of light and perceived roughness (summary read)", url: "https://europepmc.org/article/PMC/PMC2761220" }
   - { name: "Chen, Chen and Tyler 2013: side light and the perceived depth of faces", url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055865" }
   - { name: "Asher, Hibbard and Webb 2025: the shape of faces under changing light (summary read)", url: "https://doi.org/10.1016/j.visres.2024.108535" }

@@ -1,5 +1,5 @@
 {
-	"_source": "ffbb9ce0cb10",
+	"_source": "2c9ecd9eea06",
 	"title": "Waagerecht und geneigt",
 	"summary": "Wie weit die Kamera zur Seite gedreht war. Eine kleine Neigung fällt an einer langen waagerechten Linie wie dem Meer leicht auf, eine große kann nach Absicht aussehen.",
 	"figures.turn.edit": "Ihr Browser dreht das Foto und vergrößert es gerade so weit, dass keine leeren Ecken bleiben.",
@@ -9,6 +9,8 @@
 	"figures.two.after.label": "Um 2° gedreht",
 	"figures.two.edit": "um 2 Grad im Uhrzeigersinn gedreht und auf dasselbe Format zugeschnitten.",
 	"figures.two.caption": "Dasselbe Ufer, wie veröffentlicht und um 2 Grad gedreht. An der Grenze zwischen beiden sehen Sie, wie weit sich die Linie verschiebt.",
+	"figures.street.alt": "Eine Straßenecke in einem stark geneigten Bild, mit einem Denkmal, auf dem eine geflügelte Figur steht, einer Straßenlaterne, einem Bürogebäude, Ampeln, Autos und Menschen. Alles Aufrechte neigt sich nach links, und die Straße ist steil abschüssig.",
+	"figures.street.caption": "Ein Straßenfoto, das sein Autor als Dutch Angle bezeichnet. Der Laternenmast und die Säule des Denkmals sind um fast 50 Grad geneigt, und die Straße fällt nach links steil ab.",
 	"figures.shore.caption": "Zwei Kanten am fernen Ufer, auf dem Foto gemessen. Sie weichen 0,3 und 0,2 Grad von der Waagerechten ab.",
 	"figures.beams.caption": "Die Balken sind hier um 10 bis 11 Grad geneigt, und der Pfosten weicht weniger als 1 Grad von der Senkrechten ab. Schräge Linien allein zeigen nicht, ob eine Kamera geneigt war."
 }

@@ -47,6 +47,8 @@ Anche i gusti sono diversi. [In una prova con 18 persone](https://www.frontiersi
 
 [Nel 2026, 1001 persone](https://doi.org/10.21203/rs.3.rs-11400599/v2) hanno valutato foto di composizioni floreali giapponesi (ikebana). In Germania, nel Regno Unito e negli Stati Uniti, quelle che sembravano più simmetriche venivano anche giudicate più belle. In Giappone questo legame era vicino allo zero. L’articolo non è ancora stato controllato da altri scienziati (è un preprint), e ne è stato letto solo il riassunto.
 
+[[ikebana]]
+
 ## Da provare
 
 - Trova una porta o una finestra con i due lati uguali. Fotografala stando davanti al centro, poi un passo più a sinistra. Confronta i due lati.

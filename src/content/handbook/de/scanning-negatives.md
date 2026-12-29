@@ -16,6 +16,8 @@ Scanner werden mit einer Zahl von Pixeln pro Zoll Film verkauft (ppi, oft dpi ge
 - Flachbettscanner Epson V850: 6400 auf der Schachtel, etwa 2300 gefunden, mit anderer Software etwa 2600.
 - Filmscanner Plustek 8200i: 7200 auf der Schachtel, etwa 3250 gefunden, und das nur beim Scannen mit 7200.
 
+[[bars]]
+
 Beide Ergebnisse stammen von einer einzigen Website. Der Wert für den Plustek wurde am Vorgängermodell gemessen, das dieselbe Technik hat.
 
 [[detail]]

@@ -1,0 +1,25 @@
+{
+	"_source": "1c80fbc02901",
+	"items": [
+		{
+			"q": "Preciso calibrar a tela antes de imprimir fotos?",
+			"a": "Você pode imprimir sem calibrar, e uma impressão de teste pequena mostra então o resultado diretamente. Calibrar é ajustar a tela com exatidão, com um aparelho de medição colocado sobre ela. Isso importa se você quer uma prévia da impressão na tela, porque essa prévia só é tão confiável quanto a tela. O International Color Consortium diz que repetir a calibração a cada seis meses, mais ou menos, muitas vezes basta."
+		},
+		{
+			"q": "Clarear a foto antes de imprimir ajuda?",
+			"a": "Clarear a foto pode ajudar quando a sua tela é muito mais clara do que o papel vai ser. Quanto clarear depende do papel e da luz do lugar onde a impressão vai ficar, e não foi encontrado nenhum número fixo. Uma [impressão de teste pequena](handbook:getting-a-print) em duas versões, uma como está e outra um pouco mais clara, permite comparar. O arquivo mais claro pode então parecer claro demais em uma tela."
+		},
+		{
+			"q": "Por que as cores fortes ficam apagadas no papel?",
+			"a": "Algumas cores fortes de uma tela estão fora do alcance da tinta e do papel. O programa ou a impressora precisa então deslocá-las ou cortá-las, e as diferenças entre elas podem desaparecer. Um arquivo que descreve o papel, chamado perfil de papel, permite que um programa de edição imite isso na tela antes da impressão."
+		},
+		{
+			"q": "Preciso converter a foto para CMYK para mandar imprimir?",
+			"a": "Um laboratório, o WhiteWall, pede arquivos RGB e desaconselha CMYK, as quatro cores de tinta de uma máquina de impressão. Ele converte os arquivos CMYK de volta para RGB, e as cores podem então mudar de forma inesperada. Ele lê o [espaço de cor](handbook:colour-space) salvo no arquivo e trata como sRGB um arquivo sem essa informação. Outros laboratórios podem trabalhar de outro jeito, então pergunte ao seu."
+		},
+		{
+			"q": "Sob que luz conferir as cores de uma impressão?",
+			"a": "A norma internacional para observar impressões diz que a luz do lugar onde a impressão vai ficar no fim serve para isso. A norma foi renovada em 2025, e só a prévia gratuita dela foi lida. Ela define um nível alto de luz para comparar impressões e um mais baixo para olhar uma única imagem. A mesma impressão parece mais escura em um corredor com pouca luz do que perto de uma janela."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "13c150c2b6b1",
+	"items": [
+		{
+			"q": "¿Qué diferencia hay entre full frame y APS-C?",
+			"a": "APS-C es el sensor más pequeño. El fotograma completo (full frame) mide unos 36 por 24 mm, el tamaño de una imagen en película de 35 mm. El tamaño de APS-C depende del fabricante: 23,5 por 15,6 mm en la Fujifilm X-T3 y unos 22,2 por 14,8 mm en muchas cámaras Canon. El sensor de la X-T3 tiene alrededor del 42 % de la superficie del fotograma completo. Cómo cambia esto lo que se ve está en [distancia y distancia focal](handbook:distance-and-focal-length)."
+		},
+		{
+			"q": "¿Por qué se llama película de 35 mm si la imagen mide 24 por 36 mm?",
+			"a": "Los 35 mm son el ancho de toda la tira, agujeros incluidos. La imagen queda entre las dos filas de agujeros, así que solo tiene 24 mm de alto, y a lo largo de la tira mide 36 mm."
+		},
+		{
+			"q": "¿A cuántos megapíxeles equivale la película de 35 mm?",
+			"a": "No hay una respuesta única. Roger Clark, que comparó imágenes en película y digitales, da entre unos 10 y 16 megapíxeles para la película de diapositivas Fujichrome Velvia, y llama imprecisas a estas cifras. Otras películas tienen otros números, que él compara en [su resumen](https://clarkvision.com/articles/film.vs.digital.summary1/)."
+		},
+		{
+			"q": "¿Cuántas fotos hace una cámara de medio fotograma con un carrete?",
+			"a": "Alrededor del doble de las que dice la caja, porque en el espacio de una caben dos imágenes verticales de 18 por 24 mm. Son unas 72 con un carrete de 36 (cálculo nuestro). Cada negativo tiene la mitad de superficie, así que se amplía más para la misma copia y se ve más el grano."
+		},
+		{
+			"q": "¿Un sensor de formato medio es tan grande como la película de formato medio?",
+			"a": "Suele ser más pequeño. Un sensor habitual mide 43,8 por 32,9 mm, unas 1,7 veces la superficie del fotograma completo. Una imagen de 6×6 en película de 120 mide unos 56 por 56 mm, 3,6 veces esa superficie."
+		}
+	]
+}

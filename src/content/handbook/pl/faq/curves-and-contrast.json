@@ -1,0 +1,25 @@
+{
+	"_source": "a5e0d81f3105",
+	"items": [
+		{
+			"q": "Co robi krzywa w kształcie litery S?",
+			"a": "Dodaje kontrastu tonom średnim, a trochę odbiera go najciemniejszym i najjaśniejszym. Linia jest stroma pośrodku i płaska na obu końcach, jak litera S. Na stromym odcinku ziarno i szum nasilają się razem ze szczegółami."
+		},
+		{
+			"q": "Czym różnią się poziomy od krzywych?",
+			"a": "Poziomy mają trzy regulatory, dla czerni, dla bieli i dla środka, a na krzywej można postawić punkty w dowolnym miejscu linii. Dlatego za pomocą krzywej da się przesunąć tylko wybrane tony. Częściowo robią to samo: przesunięcie regulatorów czerni i bieli do wewnątrz daje to samo co ustawienie bardziej stromej prostej na wykresie krzywej."
+		},
+		{
+			"q": "Jak uzyskać wyblakły, matowy wygląd zdjęcia?",
+			"a": "Podnieś lewy dolny koniec krzywej, a czerń zamieni się w szarość. Im wyżej jest ten koniec, tym bledsze stają się najciemniejsze partie. Reszta linii robi się bardziej płaska, więc zdjęcie traci też trochę kontrastu."
+		},
+		{
+			"q": "Dlaczego zdjęcie jest mdłe i wyblakłe?",
+			"a": "Jego jasne i ciemne tony mogą leżeć blisko siebie, czyli kontrast jest mały. Suwak kontrastu rozsuwa je wszędzie naraz, a krzywa przesuwa tylko te tony, które wybierzesz. To, ile kontrastu się podoba, zależy od osoby: w badaniu z 2024 roku z udziałem 22 osób jedna grupa wolała mniejszy, druga znacznie większy, a trzecia trzymała się blisko oryginału."
+		},
+		{
+			"q": "Dlaczego po zwiększeniu kontrastu kolory są mocniejsze?",
+			"a": "Krzywa, która przesuwa razem czerwień, zieleń i niebieski, zwykle zmienia też siłę kolorów. Niektóre programy mają osobną krzywą dla samej jasności. Kolory można też potem osłabić, zmniejszając [nasycenie](handbook:colour-sliders)."
+		}
+	]
+}

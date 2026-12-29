@@ -5,6 +5,18 @@ summary:
 cover: malaga/13-orange-fish
 related: [long-exposure, exposure, shutter-speed, dynamic-range, local-edits, black-and-white, lens-traits, colour-sliders]
 figures:
+  mudflats:
+    kind: pair
+    items:
+      - image: work:norman-mudflats-glare
+        label: { en: "Filter turned so that the glare stays", uk: "Фільтр повернуто так, що відблиск лишається" }
+        alt: { en: "Wet mudflats with a channel curving through them, under a grey sky. The banks of the channel shine white, and the mud around them looks grey.", uk: "Мокра мулиста мілина під сірим небом, крізь неї вигинається протока. Береги протоки блищать білим, а мул навколо здається сірим." }
+      - image: work:norman-mudflats-reduced
+        label: { en: "Filter turned so that the glare is reduced", uk: "Фільтр повернуто так, що відблиск слабший" }
+        alt: { en: "The same view. The banks of the channel are now mostly brown, with dark grooves and only small bright spots. The water in front looks brown too.", uk: "Той самий краєвид. Береги протоки тепер переважно коричневі, з темними борознами й лише дрібними світлими цятками. Вода попереду теж здається коричневою." }
+    caption:
+      en: "One view, photographed twice within seconds, both times through a polariser that was turned in between. For the photo with less glare the camera settings let in about twice as much light, so the difference in brightness is not from the filter alone. The framing differs a little too."
+      uk: "Один краєвид, знятий двічі з різницею в кілька секунд, обидва рази через поляризаційний фільтр, який між знімками повернули. Для фото зі слабшим відблиском налаштування камери пропустили приблизно вдвічі більше світла, тому різниця в яскравості виникла не тільки через фільтр. Межі кадру теж трохи різні."
   fish:
     kind: pair
     items:
@@ -35,6 +47,7 @@ figures:
       en: If a graduated filter changed from dark to clear along this line, the mountain top on the right and part of the slope on the left would be darkened together with the clouds.
       uk: Якби градієнтний фільтр переходив від темного до прозорого вздовж цієї лінії, разом із хмарами потемніли б вершина праворуч і частина схилу ліворуч.
 sources:
+  - { name: "Andrew Norman, 2006: mudflats with a polariser turned two ways, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Mudflats-polariser.jpg" }
   - { name: "Canon Academy: polarising filters in practice", url: "https://www.academy.canon-cna.com/en/fundamentals/polarizing-filters-in-practice" }
   - { name: "Polarizing filter, Wikipedia", url: "https://en.wikipedia.org/wiki/Polarizing_filter_(photography)" }
   - { name: "Neutral-density filter, Wikipedia", url: "https://en.wikipedia.org/wiki/Neutral-density_filter" }

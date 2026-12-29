@@ -35,6 +35,8 @@ A curva que se enrola em torno de um ponto tem um artigo próprio, [espirais](ha
 
 Em 1753, [o pintor William Hogarth](https://www.gutenberg.org/files/51459/51459-h/51459-h.htm) ordenou as linhas pelo quanto elas variam. Ele considerava as retas as menos ornamentais e chamou de linha da beleza uma linha ondulada, feita de duas curvas opostas. Desenhou sete delas e escolheu a quarta. Às mais achatadas chamou de pobres e às mais bojudas, de desajeitadas.
 
+[[seven-lines]]
+
 [Em 2022, 70 pessoas](https://pmc.ncbi.nlm.nih.gov/articles/PMC8978312/) deram notas às mesmas sete linhas. A quarta ficou com a nota mais alta, seguida de perto pela quinta. Quando era preciso escolher uma só, a quinta foi escolhida um pouco mais vezes. Em dois estudos de 2023, [com 60](https://pmc.ncbi.nlm.nih.gov/articles/PMC10159058/) e [98 pessoas](https://pmc.ncbi.nlm.nih.gov/articles/PMC10011402/), as linhas em S com curvatura média também foram as que mais agradaram.
 
 ## O que os estudos encontraram

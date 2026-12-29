@@ -1,5 +1,5 @@
 {
-	"_source": "06d306ccb805",
+	"_source": "17693c8a3c49",
 	"title": "Obturador mecânico e eletrônico",
 	"summary": "Um obturador eletrônico pode ser silencioso e, em algumas câmeras, chega a tempos mais curtos. Ele também pode curvar coisas em movimento ou mostrar faixas sob lâmpadas. O mecânico faz som e se desgasta.",
 	"figures.rows.steps.0.label": "Primeiras linhas",
@@ -15,5 +15,7 @@
 	"figures.tower.alt": "Uma torre de sino de tijolos contra um céu azul. Um contorno tracejado da mesma torre se inclina para a direita: ele coincide com a torre na borda de baixo e se afasta dela em direção ao topo.",
 	"figures.tower.caption": "O contorno tracejado imita a inclinação. A torre poderia ficar assim se a câmera girasse para a direita enquanto as linhas eram lidas de cima para baixo. A foto em si não foi alterada.",
 	"figures.blades.alt": "Uma turbina eólica com pás retas. Duas curvas tracejadas saem do centro do rotor: a da esquerda se curva abaixo da pá esquerda, e a da direita se curva para cima, acima da pá direita.",
-	"figures.blades.caption": "As curvas tracejadas foram calculadas. Elas mostram duas pás que giram 120 graus no sentido horário enquanto a imagem é lida de cima para baixo. Esse giro é exagerado para que a curvatura seja fácil de ver. As pás na foto são retas."
+	"figures.blades.caption": "As curvas tracejadas foram calculadas. Elas mostram duas pás que giram 120 graus no sentido horário enquanto a imagem é lida de cima para baixo. Esse giro é exagerado para que a curvatura seja fácil de ver. As pás na foto são retas.",
+	"figures.sign.alt": "Uma placa de trânsito em um poste cinza, perto da câmera. O poste está inclinado, com o topo muito mais à esquerda do que o pé. Atrás dele há montes de terra, árvores e um prédio cinza e baixo, de paredes verticais, sob um céu azul.",
+	"figures.sign.caption": "O poste da placa de trânsito está inclinado, e o prédio bem atrás dele está reto. O autor da foto escreve que ela foi tirada de um veículo que passava por ali e que o rolling shutter faz a placa parecer inclinada. O poste aparece inclinado mesmo com um tempo de exposição muito curto, de cerca de 1/3400 de segundo, de acordo com os dados do arquivo da foto."
 }

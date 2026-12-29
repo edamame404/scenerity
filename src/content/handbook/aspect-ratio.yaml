@@ -40,6 +40,14 @@ figures:
     caption:
       en: The shaded part is what a crop of that shape would leave out. Each frame could also be moved, and then something else would stay.
       uk: Затемнена частина показує, що відрізав би такий формат. Кожну рамку можна пересунути, і тоді лишиться щось інше.
+  silent-film:
+    kind: photo
+    image: work:porter-train-robbery
+    alt: { en: "An old black and white film scene in an office. A man sits on a stool at a desk with his back to us. At the left edge a man in a hat points a revolver at him. A line runs from the lower left corner to the upper right one.", uk: "Давня чорно-біла сцена з фільму, контора. Чоловік сидить на табуреті за столом спиною до нас. Біля лівого краю чоловік у капелюсі цілиться в нього з револьвера. Лінія йде з нижнього лівого кута у верхній правий." }
+    draw: [{ line: [0, 1, 1, 0], dash: true }]
+    caption:
+      en: A scene from The Great Train Robbery, a silent film of 1903. The picture is almost exactly 4:3, and the dashed line shows how its diagonal rises.
+      uk: Сцена з німого фільму «Велике пограбування потяга» 1903 року. Формат зображення майже точно 4:3, а штрихова лінія показує, як піднімається його діагональ.
   turned:
     kind: pair
     items:
@@ -68,4 +76,5 @@ figures:
       uk: Лінії третин рухаються разом із краями. Висока щогла переходить від правої лінії до середини кадру, хоча в гавані нічого не зрушило.
 sources:
   - { name: "Aspect ratio (image), Wikipedia", url: "https://en.wikipedia.org/wiki/Aspect_ratio_(image)" }
+  - { name: "The Great Train Robbery, 1903: a scene printed in a book of 1931, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:The-Great-Train-Robbery-1903.jpg" }
   - { name: "Hasselblad: history of the XPan", url: "https://www.hasselblad.com/about/history/xpan" }

@@ -8,9 +8,11 @@ Halten Sie eine Kamera und drehen Sie sie wie ein Lenkrad. Diese Drehung ist die
 
 **Eine kleine Drehung** verschiebt die Enden einer langen Linie. Bei 1 Grad Neigung liegt das eine Ende einer Linie, die durch das ganze Bild geht, um etwa 1,7 Prozent der Bildbreite höher als das andere. Bei einem 6000 Pixel breiten Foto sind das rund 100 Pixel.
 
+[[two]]
+
 **Eine große Drehung** verändert das ganze Bild. Aufrechtes steht schief, und der Boden scheint wegzurutschen. Im Film heißt das Dutch Angle und wird eingesetzt, damit eine Szene Unbehagen auslöst.
 
-[[two]]
+[[street]]
 
 ## Was das kostet
 

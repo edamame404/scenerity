@@ -1,0 +1,25 @@
+{
+	"_source": "6f1b7b19b670",
+	"items": [
+		{
+			"q": "¿Son peligrosos los objetivos radiactivos?",
+			"a": "Las estimaciones para un uso normal son bajas. Un museo de la radiación de Estados Unidos cita unos 0,007 milisieverts al año para un fotógrafo medio con un objetivo con torio, y la dosis media de todas las fuentes en Estados Unidos es de 6,2 milisieverts al año. Lo que más preocupa al museo es ese vidrio cerca del ojo, así que no uses el objetivo como lupa ni como ocular."
+		},
+		{
+			"q": "¿Un adaptador de objetivos empeora las fotos?",
+			"a": "Un anillo sencillo no lleva ninguna lente, así que no pone nada en el camino de la luz. Su grosor sí importa: si es un pelo más grueso de lo debido, lo lejano queda desenfocado. Algunos adaptadores tienen lentes propias, para cámaras en las que un anillo sencillo no permite enfocar a lo lejos. Wikipedia señala que esas lentes cuestan más y pueden rebajar la calidad de la imagen."
+		},
+		{
+			"q": "¿Sirven los objetivos analógicos antiguos en una réflex digital?",
+			"a": "Algunos sí, y lo decide la distancia de registro: el espacio entre el anillo metálico de la cámara, donde se apoya el objetivo, y el sensor. El número del objetivo tiene que ser el mayor. Un objetivo M42 (45,46 mm) deja unos 1,5 mm para un anillo en una cámara Canon EF (44 mm). En una Nikon F (46,5 mm) quedaría demasiado lejos, y con un anillo sencillo lo lejano saldría desenfocado."
+		},
+		{
+			"q": "¿Por qué mi cámara no dispara con un objetivo antiguo puesto?",
+			"a": "Puede que la cámara crea que no hay ningún objetivo. Un anillo adaptador sencillo no tiene contactos eléctricos, así que la cámara no recibe ningún dato del objetivo. La Fujifilm X-T3 tiene en el menú un ajuste llamado «Shoot without lens» (disparar sin objetivo), que le permite hacer fotos en ese estado. En otras cámaras, busca en el manual una opción parecida."
+		},
+		{
+			"q": "¿Por qué mi objetivo antiguo se ha puesto amarillo o marrón?",
+			"a": "Una causa posible es que el vidrio tenga torio, un metal ligeramente radiactivo que algunos fabricantes usaron desde los años cincuenta hasta los ochenta, más o menos. Su radiación oscurece el vidrio con los años, y pasa menos luz. Según [Wikipedia](https://en.wikipedia.org/wiki/Thoriated_glass), un tratamiento con luz o con calor puede llegar a revertir el cambio."
+		}
+	]
+}

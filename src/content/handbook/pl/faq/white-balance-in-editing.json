@@ -1,0 +1,21 @@
+{
+	"_source": "a2f2fc279df6",
+	"items": [
+		{
+			"q": "Jak naprawić zbyt żółte lub pomarańczowe zdjęcie?",
+			"a": "Przesuń suwak temperatury w stronę niebieskiego, na niższą liczbę. Jeśli zostanie zielone lub różowe zabarwienie, służy do tego drugi suwak (odcień). Możesz też kliknąć pipetą coś, co w rzeczywistości jest szare, a program przesunie kolory całego zdjęcia, aż to miejsce straci zabarwienie. Razem z żółcią znikają wieczorne światło i blask lampy."
+		},
+		{
+			"q": "Czy w pliku JPEG można zmienić balans bieli?",
+			"a": "Niewielkie zmiany są możliwe, a duże trudniejsze, bo aparat wmieszał już swój wybór w kolory i odrzucił część danych. Narzędzie do balansu bieli w programie NX Studio firmy Nikon w ogóle nie obsługuje zwykłych plików JPEG. W [pliku RAW](handbook:raw-and-jpeg) balans bieli jest zapisany obok zarejestrowanego obrazu, więc można go zmienić bez naruszania zarejestrowanych danych."
+		},
+		{
+			"q": "Co kliknąć pipetą balansu bieli?",
+			"a": "Kliknij coś, co w rzeczywistości jest szare: program uznaje wskazane miejsce za pozbawione koloru i dopasowuje do niego całe zdjęcie. W naszym przykładzie po kliknięciu zielonej wody łabędź i niebo zrobiły się różowe. Białe rzeczy mogą mieć własny kolor, więc kliknięcie białych piór to też zgadywanie."
+		},
+		{
+			"q": "Czym różni się temperatura od odcienia?",
+			"a": "Temperatura przesuwa kolory całego zdjęcia między niebieskim a pomarańczowym, a odcień między zielenią a różem. Temperaturę podaje się w [kelwinach](handbook:kelvin-and-tint), a wyższa liczba ociepla zdjęcie. Odcień służy do usuwania zielonego lub różowego zabarwienia, z którym temperatura sobie nie poradzi. Kierunek liczb przy odcieniu zależy od programu: w NX Studio i darktable wyższe wartości dodają zieleni."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "0826c94090d0",
+	"items": [
+		{
+			"q": "Che cosa succede se apro la fotocamera con il rullino dentro?",
+			"a": "La luce rovina la pellicola che si trova fuori dal caricatore, il piccolo cilindro di metallo. Il caricatore non lascia passare la luce, quindi la parte ancora avvolta al suo interno è protetta. In una fotocamera ad avanzamento manuale le foto già scattate restano fuori dal caricatore finché non riavvolgi."
+		},
+		{
+			"q": "Come si capisce se c’è un rullino nella fotocamera senza aprirla?",
+			"a": "Apri la piccola manovella sulla manopola di riavvolgimento e girala piano nella direzione della freccia. Se senti presto una resistenza, dentro c’è una pellicola. Puoi anche guardare la manopola mentre fai avanzare la pellicola: gira quando la pellicola si muove. Questi segni vengono dal libretto della Olympus OM-1, e altre fotocamere possono essere diverse."
+		},
+		{
+			"q": "Si può caricare il rullino alla luce del giorno?",
+			"a": "Sì, lontano dal sole diretto. Kodak chiede una luce debole quando si mette e si toglie la pellicola. Alla luce restano solo la linguetta e il primo pezzo di pellicola, e quel pezzo lo fai passare oltre prima che il contatore segni 1. Il resto è ancora nel caricatore, che non lascia passare la luce."
+		},
+		{
+			"q": "Che cosa faccio se la leva di avanzamento è bloccata?",
+			"a": "Non forzarla, perché la pellicola può strapparsi. Il libretto della Olympus OM-1 indica due cause: la fotocamera può essere già carica, quindi prova a premere il pulsante di scatto, oppure la pellicola è finita, e allora la riavvolgi. Per capire quale delle due sia ti aiutano il contatore e il numero sulla scatola, e un rullino ha spesso 24 o 36 foto. Apri il dorso solo quando la pellicola è di nuovo nel caricatore."
+		},
+		{
+			"q": "Perché il mio primo rullino è uscito vuoto?",
+			"a": "Un motivo possibile è che la pellicola non sia avanzata affatto. Se la linguetta si sfila dal rocchetto, il contatore sale lo stesso a ogni corsa della leva, e tutte le foto finiscono su un solo pezzo di pellicola. In una fotocamera ad avanzamento manuale il segno da guardare è la manopola di riavvolgimento, perché gira solo quando la pellicola si muove."
+		}
+	]
+}

@@ -61,6 +61,8 @@ Zeigt die Kamera schräg nach oben, laufen parallele Linien an einer Decke zusam
 
 In [einer Studie von 2024](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1473520/full) bewerteten 35 Studierende, die meisten aus dem Fach Design, Computerbilder von Räumen auf einem Bildschirm und in einer VR-Brille. Räume mit größeren Fenstern wirkten auf sie geräumiger. Die Form der Decke machte keinen klaren Unterschied.
 
+[[rooms]]
+
 ## Zum Ausprobieren
 
 - Fotografieren Sie eine Fassade von vorn und von ihrer Ecke aus.

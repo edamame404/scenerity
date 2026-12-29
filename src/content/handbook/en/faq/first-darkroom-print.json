@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why is the light in a darkroom red?",
+			"a": "Black and white paper hardly reacts to the colour of that lamp, so you can see what you do. The lamp is called a safelight, and it can have other colours too: one of Ilford's has an orange filter. Ilford's guide places it at least 1.2 m from the developer tray."
+		},
+		{
+			"q": "Can I use my bathroom as a darkroom?",
+			"a": "A bathroom can serve as a darkroom, and Ilford's guide names it among the rooms people have used. The window has to be covered with thick card and the edges of the door sealed. Plan a dry side for the enlarger and a wet side for the trays. Air the room, keep the chemicals away from food and children, and keep electrical things dry."
+		},
+		{
+			"q": "Why is my darkroom print too dark?",
+			"a": "The paper got too much light from the enlarger. Give it a shorter time, or close the lens by one stop, which halves the light. If all strips of the test sheet are too dark, Ilford's guide says to close the lens by one stop and to repeat the test. If only a part is too dark, you can shade it with a hand or a piece of card during the exposure."
+		},
+		{
+			"q": "How long does it take to make one black and white print?",
+			"a": "On paper with a plastic layer the three baths take about two minutes. Washing takes 2 minutes more, and in a warm room the print dries in under half an hour. Finding the right time with a test strip comes on top. Paper without plastic needs 60 minutes of plain washing by Ilford's sheet of 2010."
+		},
+		{
+			"q": "Can I print a colour negative in a black and white darkroom?",
+			"a": "A colour negative can be printed there, and the print will be black and white. Ilford's [guide](https://www.ilfordphoto.com/wp/wp-content/uploads/2017/04/Making-your-first-print.pdf) says that its variable contrast paper gives reasonable black and white prints from colour negatives. It suggests filter 3 or 4 as a start, where a black and white negative starts with filter 2."
+		}
+	]
+}

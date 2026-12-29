@@ -30,6 +30,8 @@ A face, a pointing arm or a tool in the hand gives a direction. The line begins 
 
 **Where the line ends.** If the thing a person looks at is in the photo, the two are connected. If it is outside, the photo leaves a question open.
 
+[[cards]]
+
 **How much space lies ahead.** This has its own article, [room ahead](handbook:room-ahead).
 
 **Where you stand.** One step to the side can pull a row apart, or close it up until things cover each other.

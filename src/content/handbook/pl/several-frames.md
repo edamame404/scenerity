@@ -22,9 +22,13 @@ Na dwóch zdjęciach poniżej każdą scenę widać najwyraźniej tam, gdzie dru
 
 **Ostrość od pierwszego planu po tło (łączenie ostrości, focus stacking).** W każdym ujęciu ostrość jest ustawiona na inną odległość, a ostre części się łączy. Używa się tego przy [zbliżeniach](handbook:close-up), gdzie strefa ostrości jest cienka.
 
+[[stack]]
+
 **Szerszy widok (panorama).** Powoli obracasz aparat, a on robi wiele ujęć i łączy ich brzegi.
 
-**Tryb portretowy w telefonach** też pracuje nad obrazem po jednym naciśnięciu. Głównie dodaje programowe rozmycie. Na iPhonie można później zmienić jego siłę. O żadnym zdjęciu na tej stronie nie wiadomo, żeby powstało w trybie telefonu, w trybie wysokiej rozdzielczości, jako panorama albo przez łączenie ostrości, więc nie ma tu takich przykładów.
+[[panorama]]
+
+**Tryb portretowy w telefonach** też pracuje nad obrazem po jednym naciśnięciu. Głównie dodaje programowe rozmycie. Na iPhonie można później zmienić jego siłę. O żadnym zdjęciu na tej stronie nie wiadomo, żeby powstało w trybie telefonu lub w trybie wysokiej rozdzielczości, więc nie ma tu takich przykładów.
 
 ## Jakim kosztem
 

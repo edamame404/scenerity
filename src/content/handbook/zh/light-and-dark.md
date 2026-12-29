@@ -60,6 +60,8 @@
 
 人站在现场时，很容易忽略这一点。在[一张有名的图](https://www.illusionsindex.org/ir/20-checkershadow)里，阴影中的一个浅色方格和亮处的一个深色方格，灰度完全相同，浅色的那个看起来却仍然更亮。你的眼睛会把阴影的影响抵消掉一部分。相机则按照到来的光如实记录，所以现场看着很均匀的景色，拍出来可能是一块块亮斑和暗斑。从眼睛到相机的这一步，是我们自己的推论。
 
+[[checkerboard]]
+
 ## 曝光决定哪一部分保留细节
 
 阳光下和阴影里相差太大，一张照片装不下时，你给照片多少光（[曝光](handbook:exposure)），就决定了哪些东西还看得见：
@@ -77,6 +79,8 @@
 暗的照片可能让人想到夜晚、秘密或悲伤，亮的照片让人想到空气和平静。也可能反过来：黑暗可以显得温暖或安静，很亮的画面也可以显得空荡。泰特美术馆介绍说，罗伊·德卡拉瓦（Roy DeCarava）用[最暗的影调](https://www.tate.org.uk/visit/tate-modern/display/in-the-studio/poetics-of-blackness)印放照片，促使人们放慢脚步，仔细去看。
 
 对强烈的明暗变化，画家有一个专门的词：[明暗对照法](https://www.tate.org.uk/art/art-terms/c/chiaroscuro)（chiaroscuro），在意大利语里就是“明暗”的意思。在赫里特·范·洪特霍斯特（Gerrit van Honthorst）的[《大祭司面前的基督》](https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest)里，一支蜡烛照亮了两张脸，此外几乎没有照到别的东西。
+
+[[candle]]
 
 ## 代价是什么
 

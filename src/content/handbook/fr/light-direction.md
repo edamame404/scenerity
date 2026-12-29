@@ -31,6 +31,8 @@ L’œil suppose volontiers que la lumière vient d’en haut. Retournez une pho
 
 **La lumière d’en bas** inverse tout cela. Le dessous des choses est clair, et les ombres montent. Dehors, c’est en général de la lumière renvoyée par le sol ou l’eau. À l’intérieur, ce peut être une bougie ou un écran posé sur une table. Joseph Wright a peint [une scène de nuit éclairée par une seule bougie](https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump), cachée sur la table au milieu des personnages.
 
+[[candle]]
+
 **La lumière de derrière** (contre-jour) met dans l’ombre le côté que vous voyez. Une chose opaque peut devenir une forme sombre (silhouette). Les feuilles, les cheveux, un tissu fin et l’eau peuvent s’illuminer ou prendre un bord lumineux (liseré de lumière).
 
 [[behind]]

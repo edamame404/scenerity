@@ -1,0 +1,25 @@
+{
+	"_source": "7a666b937b29",
+	"items": [
+		{
+			"q": "Che cosa serve oltre alla fotocamera per cominciare?",
+			"a": "A molte fotocamere digitali serve una scheda di memoria, e scattano senza la maggior parte degli altri accessori. Il manuale della Fujifilm X-T3, per esempio, dice che le sue schede si vendono a parte. Un treppiede o una borsa risolvono un problema preciso, come il [mosso](handbook:camera-shake) o gli urti durante il trasporto."
+		},
+		{
+			"q": "Che differenza c’è tra U3 e V30 su una scheda di memoria?",
+			"a": "Tutte e due le sigle promettono la stessa velocità di scrittura minima costante, 30 megabyte al secondo. Vengono da due serie diverse: U3 è una classe di velocità UHS, V30 una classe di velocità video. La velocità costante conta soprattutto per i video. La SD Association ha scritto nel 2016 che le classi più lente 2, 4 e 6 vanno bene se si scattano e si salvano soltanto foto."
+		},
+		{
+			"q": "Posso cancellare le foto dalla scheda di memoria con il computer?",
+			"a": "Il manuale di Fujifilm per la X-T3 chiede di cancellarle con la fotocamera. La stessa pagina dice che rinominare i file sulla scheda può causare problemi quando si guardano le immagini. Prima copia le foto sul computer e lavora lì con le copie. Altri produttori possono dire altro, quindi controlla il manuale della tua fotocamera."
+		},
+		{
+			"q": "Perché la fotocamera dice che la scheda di memoria è bloccata?",
+			"a": "La piccola levetta di protezione sul lato della scheda è nella posizione di blocco. Una scheda bloccata non si può formattare, e non si possono salvare né cancellare immagini. Il manuale della Fujifilm X-T3 chiede di spegnere la fotocamera prima di togliere la scheda, e di spostare la levetta sul lato sbloccato prima di inserirne una."
+		},
+		{
+			"q": "Si può trasportare il treppiede con la fotocamera montata?",
+			"a": "Il produttore di treppiedi Benro lo sconsiglia: avverte di non trasportare un treppiede con sopra la fotocamera. Chiede di togliere la fotocamera, l’obiettivo e tutta l’altra attrezzatura prima di spostare il treppiede. Mette in guardia anche dal lasciare un treppiede incustodito dove qualcuno potrebbe inciamparci."
+		}
+	]
+}

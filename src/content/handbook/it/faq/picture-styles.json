@@ -1,0 +1,25 @@
+{
+	"_source": "b7aa0b2ac952",
+	"items": [
+		{
+			"q": "Posso cambiare lo stile foto dopo lo scatto?",
+			"a": "Con un [file RAW](handbook:raw-and-jpeg) sì, perché lo stile si sceglie quando il file viene sviluppato. In un JPEG la ricetta fa già parte dell’immagine, e da un JPEG scattato con uno stile in bianco e nero il colore non si può recuperare. Alcuni modelli di iPhone ti permettono di cambiare lo stile più tardi nell’app Foto, se l’immagine è stata salvata nel formato «Efficienza elevata»."
+		},
+		{
+			"q": "Quale stile foto lascia più margine per la modifica?",
+			"a": "Canon, Nikon e Sony suggeriscono i loro stili neutri per le foto da modificare in seguito. Hanno colori più pallidi e contrasto più delicato, quindi la foto sembra spenta finché non ci lavori. Colori e contrasto forti possono fondere tra loro le sfumature vicine, per esempio in un fiore rosso o in un cielo luminoso."
+		},
+		{
+			"q": "Lo stile standard vuol dire foto senza modifiche?",
+			"a": "No, anche lo stile standard è una ricetta di colore, contrasto e nitidezza. Canon descrive il suo come vivido, nitido e definito. La fotocamera lo applica quando salva un JPEG. Un file RAW contiene quello che il sensore ha registrato, e deve svilupparlo un programma."
+		},
+		{
+			"q": "Classic Chrome è una vera pellicola?",
+			"a": "No, non è mai esistita una pellicola con quel nome. Fujifilm dice che lo stile non è stato pensato per riprodurne una esistente e che punta all’atmosfera delle foto documentarie e delle riviste. Velvia è un caso diverso: è il nome di uno stile e anche di una vera pellicola per diapositive che Fujifilm ha venduto."
+		},
+		{
+			"q": "Le foto con i filtri ricevono più visualizzazioni?",
+			"a": "Su Flickr sì, in uno studio su 7,6 milioni di foto: quelle con un filtro avevano il 21 per cento di probabilità in più di essere viste e il 45 per cento in più di ricevere commenti. In un secondo studio, le foto di natura e quelle con poca luce hanno ottenuto più reazioni senza filtro. Gli autori scrivono che i loro dati non possono mostrare se la causa fossero i filtri."
+		}
+	]
+}

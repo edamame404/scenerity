@@ -31,7 +31,9 @@ Viele selbst gebaute Kameras verbinden vier gekaufte Teile: einen kleinen Comput
 - **Worte von Fremden.** Matt Richardsons Descriptive Camera von 2012 schickte Bilder an bezahlte Fremde im Internet und druckte deren Beschreibungen.
 - **Das Auge eines alten Spielzeugs.** DashBoy Camera verwendet den Sensor einer Nintendo Game Boy Camera. Der Erbauer rechnet mit etwa 35 Euro für Teile, ohne die alte Kamera.
 - **Ein Bilderrahmen, der fotografiert.** reFrame zeigt ein Foto auf elektronischem Papier in sechs Farben. Es bleibt ohne Strom sichtbar, bis das nächste kommt, das etwa 20 Sekunden zum Erscheinen braucht.
-- **Ganz ohne Objektiv.** Paragraphica von Bjørn Karmann sammelt Adresse, Wetter und Tageszeit, und ein KI-Modell zeichnet daraus ein Bild. Licht aus der Szene wird nicht aufgezeichnet.
+- **Ganz ohne Objektiv.** [Paragraphica](https://bjoernkarmann.dk/project/paragraphica/) von Bjørn Karmann sammelt Adresse, Wetter und Tageszeit, und ein KI-Modell zeichnet daraus ein Bild. Licht aus der Szene wird nicht aufgezeichnet.
+
+[[toy]]
 
 Für kostenlose Baupläne gelten Nutzungsbedingungen. Die Lizenz von Poetry Camera etwa erlaubt keine kommerzielle Nutzung. Die kanadische Gesundheitsbehörde Health Canada warnt davor, Lithium-Ionen-Akkus selbst zu verändern oder zu bauen.
 

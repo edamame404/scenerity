@@ -1,0 +1,21 @@
+{
+	"_source": "a2f2fc279df6",
+	"items": [
+		{
+			"q": "Mein Foto ist zu gelb oder orange, wie korrigiere ich das?",
+			"a": "Schieben Sie den Regler für die Temperatur in Richtung Blau, zu einer niedrigeren Zahl. Bleibt ein grüner oder rosa Schimmer, ist der zweite Regler (Farbton) dafür da. Sie können auch mit der Pipette auf etwas klicken, das in Wirklichkeit grau ist. Das Programm verschiebt dann das ganze Foto, bis diese Stelle keine Farbe mehr hat. Zusammen mit dem Gelb verschwinden auch Abendlicht und Lampenschein."
+		},
+		{
+			"q": "Kann man den Weißabgleich bei einem JPEG nachträglich ändern?",
+			"a": "Kleine Änderungen sind möglich, starke sind schwieriger, weil die Kamera ihre Wahl schon in die Farben eingerechnet und einen Teil der Daten verworfen hat. Das Werkzeug für den Weißabgleich in NX Studio von Nikon nimmt gewöhnliche JPEGs gar nicht an. Bei einer [RAW-Datei](handbook:raw-and-jpeg) ist der Weißabgleich neben der Aufzeichnung gespeichert und lässt sich ändern, ohne die aufgezeichneten Daten anzutasten."
+		},
+		{
+			"q": "Worauf klicke ich beim Weißabgleich mit der Pipette?",
+			"a": "Klicken Sie auf etwas, das in Wirklichkeit grau ist: Das Programm behandelt die markierte Stelle als farblos und passt das ganze Foto daran an. In unserem Beispiel färbte ein Klick auf grünes Wasser den Schwan und den Himmel rosa. Weiße Dinge können eine eigene Farbe haben, deshalb ist auch der Klick auf weiße Federn eine Schätzung."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen Temperatur und Farbton?",
+			"a": "Die Temperatur verschiebt das ganze Foto zwischen Blau und Orange, der Farbton zwischen Grün und Rosa. Die Temperatur wird in [Kelvin](handbook:kelvin-and-tint) angegeben, und eine höhere Zahl macht das Foto wärmer. Der Farbton ist für einen grünen oder rosa Schimmer da, den die Temperatur nicht entfernen kann. In welche Richtung seine Zahlen gehen, ist je nach Programm verschieden: In NX Studio und darktable fügen höhere Werte Grün hinzu."
+		}
+	]
+}

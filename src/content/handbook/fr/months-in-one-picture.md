@@ -2,6 +2,8 @@
 
 La solargraphie, aussi écrite solarigraphie, enregistre en une seule image le trajet du soleil dans le ciel. L’appareil est le plus souvent une canette avec un trou minuscule et sans objectif (sténopé). À l’intérieur se trouve une feuille de papier photo noir et blanc. La canette reste au même endroit pendant des jours ou des mois.
 
+[[sun-paths]]
+
 Une forte lumière noircit ce papier toute seule, sans révélateur. Cela se fait lentement, ce qui convient à une pose aussi longue. Chaque jour ensoleillé ajoute une ligne. Les bâtiments et les arbres, qui restent immobiles, apparaissent aussi.
 
 [[moment]]
@@ -45,7 +47,7 @@ Scannez-la avec un scanner à plat, inversez le fichier et, si vous le voulez, a
 - L’eau est un problème courant. Dans un observatoire, l’humidité a souvent abîmé les images, et le papier s’enroulait.
 - Les gens ne laissent aucune trace, dit le guide, sauf s’ils restent immobiles pendant toute la pose.
 
-En 2020, l’université du Hertfordshire a présenté une image de cet observatoire, considérée comme la plus longue pose jamais réalisée. Regina Valkenborgh avait installé une canette de bière en 2012, et on l’avait oubliée. L’image montre 2 953 arcs sur huit ans et un mois.
+En 2020, l’université du Hertfordshire a présenté une image de cet observatoire, considérée comme la plus longue pose jamais réalisée. [Regina Valkenborgh](https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can) avait installé une canette de bière en 2012, et on l’avait oubliée. L’image montre 2 953 arcs sur huit ans et un mois.
 
 ## À essayer
 

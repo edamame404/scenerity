@@ -39,7 +39,7 @@ Nazwa kliszy w menu to nazwa pewnego wyglądu. Velvia to także prawdziwa klisza
 - W pliku JPEG przepis jest częścią obrazu. Canon ostrzega, że ze zdjęcia JPEG zrobionego w jego stylu czarno-białym nie da się odzyskać koloru.
 - Mocny kolor i kontrast mogą zlać ze sobą subtelne odcienie, na przykład w czerwonym kwiecie albo na jasnym niebie.
 - [Plik RAW](handbook:raw-and-jpeg) zostawia wybór otwarty, ale trzeba go wywołać. Inny program może pokazać go inaczej niż ekran aparatu.
-- W niektórych iPhone’ach styl można zmienić później w aplikacji Zdjęcia, jeśli zdjęcie zapisano w formacie „Wysoka wydajność” (High Efficiency).
+- W niektórych iPhone’ach styl można zmienić później w aplikacji Zdjęcia, jeśli zdjęcie zapisano w formacie High Efficiency.
 
 ## Co wykazały badania
 

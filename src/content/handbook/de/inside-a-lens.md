@@ -28,6 +28,8 @@ Glas wirft einen kleinen Teil des Lichts zurück, das darauf fällt. Zeiss nennt
 
 Eine sehr dünne Schicht auf dem Glas (Vergütung) schwächt die Spiegelungen ab. Mehrere Schichten leisten mehr: Bei drei berechnet Zeiss weniger als 0,4 Prozent für jede Fläche. Was noch gespiegelt wird, sieht oft violett oder grün aus.
 
+[[glasses]]
+
 Alexander Smakula, der in der Ukraine aufwuchs, entwickelte bei Zeiss eine solche Vergütung. Sie wurde 1935 patentiert. Bis 1950 hatten alle Zeiss-Objektive eine, und seit 1972 haben alle Kameraobjektive der Firma mehrere Schichten.
 
 Zum Vergleich baute Zeiss auch ein 21-mm-Objektiv ganz ohne Vergütung. Es hat 26 Flächen, die an Luft grenzen. Es brauchte etwa viermal so viel Licht wie das vergütete (zwei Blendenstufen), und ein Foto einer Kerze war von hellen Flecken übersät. Das ist der Test eines Herstellers an seinem eigenen Produkt.

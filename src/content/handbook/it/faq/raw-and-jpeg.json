@@ -1,0 +1,25 @@
+{
+	"_source": "d7b03d747408",
+	"items": [
+		{
+			"q": "Mi serve il RAW se non modifico le foto?",
+			"a": "Senza modifiche si vede a fatica che un file RAW ha più gradini tra scuro e chiaro. Un programma deve svilupparlo prima che tu possa usarlo come immagine, quindi i colori possono essere diversi da quelli del JPEG della fotocamera. Inoltre occupa più spazio. Un JPEG è finito e si apre quasi ovunque. Molte fotocamere possono salvarli tutti e due da un solo scatto, e così la scelta resta aperta e la scheda si riempie prima."
+		},
+		{
+			"q": "Il RAW può salvare una foto fuori fuoco o mossa?",
+			"a": "No, la messa a fuoco e il mosso sono fissati in un file RAW come in un JPEG. Il RAW lascia aperte altre cose, come il bilanciamento del bianco, lo stile foto e la nitidezza. Dà anche più margine per schiarire le parti scure. Dove il sensore era del tutto pieno di luce, i dettagli mancano anche nel RAW."
+		},
+		{
+			"q": "Perché la mia foto RAW sembra diversa al computer?",
+			"a": "Ogni programma sviluppa un file RAW a modo suo, quindi l’immagine può essere diversa da quella sullo schermo della fotocamera e da un programma all’altro. Nell’esempio di questa pagina la parete è bruno-rossastra nel JPEG della fotocamera e bruno-giallastra nel file RAW, che un programma ha sviluppato senza modifiche fatte a mano. I colori e il contrasto scelti dalla fotocamera fanno parte del JPEG. Nel file RAW puoi ancora sceglierli tu."
+		},
+		{
+			"q": "Un JPEG perde qualità ogni volta che lo salvo?",
+			"a": "Sì, perde ancora un po’ di qualità ogni volta che viene modificato e salvato di nuovo. In uno studio con più di 150 persone, su 100 livelli di qualità la maggior parte delle 50 immagini mostrava solo da 4 a 7 cali di qualità che le persone notavano. Le perdite si vedevano di più in un cielo uniforme che in una trama fitta. Quelle immagini non sono state modificate dopo il salvataggio."
+		},
+		{
+			"q": "Perché le foto dell’iPhone non si aprono su un altro dispositivo?",
+			"a": "Probabilmente sono file HEIF, che si aprono con meno programmi e meno dispositivi rispetto ai JPEG. L’HEIF è un modo più recente e più compatto di comprimere un’immagine finita, e gli iPhone dall’iPhone 7 in poi possono salvare le foto così. Per salvare in JPEG apri Impostazioni, poi Fotocamera, poi Formati, e scegli Più compatibile. I file allora occupano più spazio."
+		}
+	]
+}

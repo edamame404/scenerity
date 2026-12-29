@@ -20,6 +20,18 @@ A frame can have this ratio too: its long side is 1.618 times the short one. Cut
 
 [[rectangle]]
 
+## A painting built on it
+
+Salvador Dalí used the ratio on purpose in [The Sacrament of the Last Supper](https://www.nga.gov/artworks/46590-sacrament-last-supper), painted in 1955. The canvas is 267 cm wide and 166.7 cm high, so the long side is 1.602 times the short one. An exact golden rectangle of this height would be less than 3 cm wider.
+
+[[dali]]
+
+The far edge of the table is at about 63 percent of the height, close to the lower golden line. Christ sits in the middle. The heads of the two figures who kneel in front are at about 30 and 71 percent of the width, further out than the golden lines. These places were measured on the museum’s photo.
+
+Behind the table Dalí painted part of a dodecahedron, a body with twelve faces. Each face is a regular pentagon, and the diagonal of such a pentagon is 1.618 times as long as its side. The same body stands in a book about the golden ratio that was printed in 1509: Divina proportione by Luca Pacioli, with pictures after Leonardo da Vinci.
+
+[[dodecahedron]]
+
 ## What it costs
 
 - Lightroom has this grid among the overlays of its crop tool, and some cameras can show it while you shoot.
@@ -28,7 +40,9 @@ A frame can have this ratio too: its long side is 1.618 times the short one. Cut
 
 ## What studies found
 
-**In history.** Salvador Dalí used the ratio on purpose, in a painting of the Last Supper. The claim that the Parthenon was built on it has largely been discredited. [A 1999 study of 565 paintings](https://arxiv.org/abs/physics/9908036) found that the long side of the canvas was on average 1.34 times the short one. The thirds are sometimes called a simplified golden ratio, but no evidence for that was found.
+**In history.** The claim that the Parthenon was built on it has largely been discredited. [A 1999 study of 565 paintings](https://arxiv.org/abs/physics/9908036) found that the long side of the canvas was on average 1.34 times the short one. The thirds are sometimes called a simplified golden ratio, but no evidence for that was found.
+
+[[parthenon]]
 
 **In tests with rectangles.** [Around 1876 Gustav Fechner](https://archive.org/details/vorschulederaest12fechuoft/page/190) found that people preferred rectangles close to this shape. [A review from 1995](https://www.yorku.ca/christo/papers/Green.golden.Perception-1995.pdf) concluded that there do seem to be real effects, easily disturbed by careless methods. [In 2010, 79 people](https://doi.org/10.1037/a0017316) had only weak preferences as a group, while single people had strong and very different ones.
 
@@ -36,7 +50,7 @@ A frame can have this ratio too: its long side is 1.618 times the short one. Cut
 
 **In photos.** In [a 2021 online survey](https://doi.org/10.47611/jsrhs.v10i1.1346) with nine pairs of photos, by authors at a high school, the golden ratio had no advantage overall. The grid shown here and the golden spiral had none either; one other layout based on the ratio was chosen more often. [A study of selfies](https://doi.org/10.1163/22134913-00002027) by non-professionals found little support for the golden ratio or the thirds.
 
-Of the studies from 1995, 2010, 2011, 2015 and 2021 and the one on selfies, only the summaries were read. The history and Fechner's result come from Wikipedia.
+Of the studies from 1995, 2010, 2011, 2015 and 2021 and the one on selfies, only the summaries were read. The facts about Pacioli’s book, the other history and Fechner's result come from Wikipedia.
 
 ## Things to try
 

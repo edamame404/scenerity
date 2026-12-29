@@ -1,5 +1,5 @@
 {
-	"_source": "a391fa6c8388",
+	"_source": "1086ffb548a6",
 	"title": "Winkel",
 	"summary": "Wie man die Neigung einer Linie und die Ecke zwischen zwei Linien benennt und misst und welche Winkel das Bild selbst hat.",
 	"figures.clock.caption": "Die beiden Zeiger stehen auf dem Foto etwa 56 Grad auseinander, das ist ein spitzer Winkel. Außen herum bilden dieselben Zeiger 304 Grad, einen überstumpfen Winkel.",
@@ -21,5 +21,9 @@
 	"figures.frames.steps.2.alt": "Der rechte Teil des Fotos als Quadrat, mit einem Ring. Die beiden Diagonalen kreuzen sich im rechten Winkel.",
 	"figures.frames.steps.2.note": "Die Diagonalen steigen mit 45 Grad an und kreuzen sich mit 90. Nur der rechte Ring ist noch da.",
 	"figures.frames.edit": "auf 16:9 und auf ein Quadrat zugeschnitten.",
-	"figures.frames.caption": "Ein Foto in drei Bildformaten, mit den Linien von Ecke zu Ecke. Die Stange ist in allen dreien gleich geneigt, der Rahmen darum herum ändert sich."
+	"figures.frames.caption": "Ein Foto in drei Bildformaten, mit den Linien von Ecke zu Ecke. Die Stange ist in allen dreien gleich geneigt, der Rahmen darum herum ändert sich.",
+	"figures.squares.alt": "Zwei etwa gleich große Quadrate, mit dünner schwarzer Linie gezeichnet. Das linke steht auf einer Seite, das rechte auf einer Ecke.",
+	"figures.squares.caption": "Die beiden Quadrate in einem Buch des Physikers Ernst Mach. Jedes hat vier rechte Winkel, und die Seiten sind bei beiden etwa gleich lang. Das rechte ist um etwa 45 Grad gedreht.",
+	"figures.mondrian.alt": "Ein fast quadratisches abstraktes Gemälde. Waagerechte und senkrechte schwarze Balken teilen es in eine große helle Fläche und in kleinere Flächen an den Rändern, in Rot, Gelb, Blau und Hellgrau.",
+	"figures.mondrian.caption": "Ein Gemälde von Piet Mondrian aus dem Jahr 1927. Alle schwarzen Balken verlaufen parallel zu den Rändern. Die Zusammenfassung der Studie sagt nicht, welche acht Gemälde es waren, also war dieses vielleicht nicht dabei."
 }

@@ -14,9 +14,11 @@ In matematica può continuare senza fine. In natura si ferma dopo pochi passaggi
 
 **Foglie intorno a un centro.** In alcune piante ogni nuova parte cresce ruotata di circa 137,5 gradi rispetto alla precedente. Questo si chiama angolo aureo, e l’esempio più citato sono i semi del girasole. È legato alla [sezione aurea](handbook:golden-ratio).
 
-[[agave]]
+[[sunflower]]
 
-**Crepe e celle.** In un materiale che può tendersi, spesso tre crepe si incontrano a 120 gradi. In un materiale rigido le crepe nuove tendono a incontrare quelle vecchie ad angolo retto. Il fango che si asciuga può mostrare l’uno o l’altro disegno. Le celle di un favo hanno sei lati. Nelle foto di questa pagina non ci sono.
+**Crepe e celle.** In un materiale che può tendersi, spesso tre crepe si incontrano a 120 gradi. In un materiale rigido le crepe nuove tendono a incontrare quelle vecchie ad angolo retto. Il fango che si asciuga può mostrare l’uno o l’altro disegno. Le celle di un favo hanno sei lati. In questa pagina non c’è la foto di un favo.
+
+[[mud]]
 
 ## Che cosa cambia nella foto
 
@@ -24,9 +26,11 @@ In matematica può continuare senza fine. In natura si ferma dopo pochi passaggi
 
 **Che cosa c’è dietro.** Le linee sottili si vedono contro uno sfondo uniforme di luminosità diversa. Contro altri dettagli fini si confondono con quelli.
 
+[[shoots]]
+
 **Dove ti metti.** Viste esattamente dall’alto, le foglie intorno a un centro sembrano una stella o una ruota. Viste di lato sembrano un ventaglio.
 
-[[shoots]]
+[[agave]]
 
 ## Che cosa costa
 

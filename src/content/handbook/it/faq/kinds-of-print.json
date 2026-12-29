@@ -1,0 +1,25 @@
+{
+	"_source": "e47ca5293216",
+	"items": [
+		{
+			"q": "Che cosa vuol dire giclée su una stampa fotografica?",
+			"a": "Giclée è un altro nome della stampa a getto d’inchiostro. Non dice se l’inchiostro è a coloranti o a pigmenti, e quello a pigmenti resiste alla luce più a lungo. Prima di comprare una stampa così, puoi chiedere quale inchiostro è stato usato e il nome della carta."
+		},
+		{
+			"q": "Che differenza c’è tra una C-print e una stampa a getto d’inchiostro?",
+			"a": "Una C-print si fa con la luce su carta sensibile alla luce, una stampa a getto d’inchiostro si fa con l’inchiostro. In una C-print i colori sono dati da coloranti, senza nessun punto. In una stampa a getto d’inchiostro una lente forte mostra piccoli punti di diversi colori. Il nome C-print si usa sia per le stampe da un negativo sia per quelle da un file."
+		},
+		{
+			"q": "Come si distingue una vera foto da una stampa fatta con la stampante?",
+			"a": "Guarda una zona uniforme, come il cielo, con una lente forte. Le stampe da camera oscura e quelle a colori su carta sensibile alla luce non hanno punti. Una stampa a getto d’inchiostro mostra piccoli punti di diversi colori, e una stampa laser mostra punti che sembrano polverosi o dai bordi netti. Nemmeno le stampe a sublimazione termica hanno punti, anche se si possono vedere quadratini o linee."
+		},
+		{
+			"q": "Come stampano le foto i chioschi fotografici?",
+			"a": "Le piccole stampanti dei chioschi usano spesso la sublimazione termica: il calore fa passare il colorante da un nastro alla carta. L’immagine sembra uniforme, senza punti. Nei riassunti delle prove dell’Image Permanence Institute, queste stampe erano abbastanza resistenti all’ozono, un gas presente nell’aria. Il NEDCC, un centro di conservazione americano, ha trovato poche informazioni su quanto durano queste stampe."
+		},
+		{
+			"q": "Si possono stampare foto con una stampante laser?",
+			"a": "Una stampante laser può stampare foto, e le compone con il toner, una polvere colorata fissata sulla carta. Un [centro di conservazione](https://nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.4-creating-long-lasting-inkjet-prints) americano scrive che queste stampe sono in genere stabili e che non si usano spesso dove si vuole una qualità fotografica. Con una lente i punti possono sembrare polverosi, e le parti stampate possono avere una lucentezza diversa dalla carta nuda."
+		}
+	]
+}

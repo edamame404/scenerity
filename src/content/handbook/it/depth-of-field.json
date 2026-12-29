@@ -1,5 +1,5 @@
 {
-	"_source": "7aec366b1a3b",
+	"_source": "572c5b86c560",
 	"title": "Che cosa è a fuoco e che cosa è sfocato",
 	"summary": "La parte della scena che sembra nitida, da vicino a lontano. A cambiarla insieme sono il diaframma, la distanza e la lunghezza focale.",
 	"figures.cars.items.0.label": "Nitido lontano",
@@ -23,5 +23,7 @@
 	"figures.sides.items.1.label": "Sfocato davanti",
 	"figures.sides.caption": "Nella prima foto la pianta sulla tazza è nitida, e il cartoncino nel libro dietro è una macchia sfocata. Nella seconda sono nitide le piccole tessere dei comignoli, e le lampadine e i cavi davanti sono sfocati.",
 	"figures.doll.caption": "Sfocatura davanti al soggetto. Il ferro battuto vicino alla fotocamera si allarga in forme pallide, mentre la bambola e l’altare dietro di lei conservano i dettagli.",
-	"figures.ring.caption": "Due anelli su una porta. Quello di destra è nitido, quello di sinistra è sfocato. Dalla sola foto non si capisce quale apertura o quale distanza abbia dato questo risultato."
+	"figures.ring.caption": "Due anelli su una porta. Quello di destra è nitido, quello di sinistra è sfocato. Dalla sola foto non si capisce quale apertura o quale distanza abbia dato questo risultato.",
+	"figures.dublin.alt": "Strade di case basse in una città, viste dall’alto. In una fascia che attraversa il centro sono nitidi le tegole, le finestre e le auto parcheggiate. Più in alto le case si sciolgono in macchie di colore sfocate, e anche i tetti in basso sono un po’ sfocati.",
+	"figures.dublin.caption": "Una foto di Dublino dall’alto. La sfocatura è stata aggiunta dopo con un programma al computer, e solo una fascia che attraversa il centro resta nitida. Nello studio sono state usate altre immagini, anch’esse sfocate al computer."
 }

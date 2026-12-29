@@ -31,7 +31,9 @@ A common piece of advice is to place the main subject off centre unless the pict
 
 [A test from 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) used photos of one thing on a plain or textured background, cropped to put it in the middle, on a line of thirds or on a crossing of thirds. There were 117 people, and 64 percent of their answers named the middle the most pleasing, for small and large objects alike.
 
-[Another team measured animals](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) in the prints of Thomas Bewick, the paintings of George Stubbs and a 13th-century book of beasts. Taken together, the animals were not shifted to the left or to the right. There was a little more space in front of them than behind, mostly for animals facing left.
+[Another team measured animals](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) in the prints of Thomas Bewick, in prints of works by George Stubbs and in a 13th-century book of beasts. Taken together, the animals were not shifted to the left or to the right. There was a little more space in front of them than behind, mostly for animals facing left.
+
+[[zebra]]
 
 The eyes go to the middle too. In [a study of where people look](handbook:subject-and-attention) in 1003 photos, 40 percent of the places where [15 people rested their eyes](https://people.csail.mit.edu/tjudd/WherePeopleLook/Docs/wherepeoplelook.pdf) lay in the central 11 percent of the picture. The authors name two possible reasons: viewers sit facing the middle of the screen, and photographers often put the interesting thing there.
 

@@ -1,0 +1,21 @@
+{
+	"_source": "80063a247ff3",
+	"items": [
+		{
+			"q": "Est-ce que recadrer une photo fait perdre de la qualité ?",
+			"a": "Cela peut arriver, parce que tout ce qui est hors du cadre est jeté et qu’il reste moins de pixels. Un cadre aux côtés deux fois plus courts en garde un quart. Sur l’écran d’un téléphone, la perte peut passer inaperçue, alors qu’un grand tirage manque plus vite de détails fins. Le flou, le bruit et le grain de la pellicule sont agrandis en même temps que le sujet."
+		},
+		{
+			"q": "Peut-on annuler un recadrage plus tard ?",
+			"a": "Oui, si le logiciel ne touche pas à l’original et garde le recadrage à côté, sous forme d’instruction. On peut alors encore modifier le cadre. Si vous enregistrez la photo recadrée par-dessus l’unique exemplaire du fichier, le reste de l’image est perdu. L’article sur [le travail sur une copie](handbook:editing-order) montre des façons de garder l’original."
+		},
+		{
+			"q": "Jusqu’où peut-on recadrer une photo avant de l’imprimer ?",
+			"a": "Cela dépend du nombre de pixels qui restent et de la taille du tirage. Le recadrage du chat dans cet article est large de 669 pixels, ce qui suffit pour un tirage de moins de 6 cm de large à 300 points par pouce. Pour faire ce calcul avec votre propre photo, voyez l’article sur [l’exportation](handbook:export)."
+		},
+		{
+			"q": "Recadrer ou s’approcher, est-ce que cela revient au même ?",
+			"a": "Non, l’arrière-plan n’a pas la même taille. Après un recadrage, les choses gardent leur taille les unes par rapport aux autres. Quand vous vous approchez à pied, les choses proches grandissent plus vite que les choses éloignées, et l’arrière-plan paraît donc plus petit à côté du sujet."
+		}
+	]
+}

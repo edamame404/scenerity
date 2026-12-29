@@ -1,0 +1,25 @@
+{
+	"_source": "c0b62b80ce5f",
+	"items": [
+		{
+			"q": "Warum sind auf meinem Porträt die Augen scharf und die Ohren unscharf?",
+			"a": "Der Bereich, der scharf wirkt, kann schmaler sein als ein Kopf. Mit einem 50-mm-Objektiv an einer Vollformatkamera wirken aus 2 Metern Entfernung bei f/2 etwa 0,2 Meter scharf und bei f/8 etwa 0,8 Meter. Gehen Sie näher heran oder nehmen Sie ein längeres Objektiv, wird der Bereich noch schmaler. Eine kleinere Blendenöffnung macht ihn tiefer und lässt weniger Licht herein, das Foto braucht dann also eine längere Zeit oder einen höheren ISO-Wert."
+		},
+		{
+			"q": "Wie bekomme ich mit der Kamera einen unscharfen Hintergrund?",
+			"a": "Nehmen Sie eine größere Blendenöffnung, gehen Sie näher an das Motiv heran oder verwenden Sie ein längeres Objektiv, denn jedes davon macht den scharfen Bereich schmaler. Stellen Sie dann auf das Motiv scharf, denn mit dem Fokus wandert auch der scharfe Bereich. Gehen Sie mit dem längeren Objektiv so weit zurück, dass das Motiv wieder so groß ist wie vorher, bleibt der scharfe Bereich fast gleich, und der ferne Hintergrund sieht trotzdem unschärfer aus. Ein schmaler scharfer Bereich lässt wenig Spielraum für einen Fokusfehler oder eine kleine Bewegung."
+		},
+		{
+			"q": "Worauf stelle ich scharf, damit eine Landschaft von nah bis fern scharf ist?",
+			"a": "Stellen Sie auf die hyperfokale Distanz scharf: Dann wirkt alles von der Hälfte dieser Entfernung bis zum Horizont scharf. Für ein 50-mm-Objektiv bei f/8 an einer Vollformatkamera beträgt sie etwa 10 Meter, der scharfe Bereich beginnt also bei etwa 5. Manche Objektive und Bildschirme haben dafür eine Skala. Eine sehr kleine Blendenöffnung bringt mehr Tiefe und macht zugleich feine Einzelheiten auf dem ganzen Foto weicher."
+		},
+		{
+			"q": "Warum sieht ein Foto auf dem Handy scharf aus und vergrößert unscharf?",
+			"a": "Ein kleiner Bildschirm verbirgt Unschärfe, die ein Zuschnitt oder ein großer Abzug zeigt. Die übliche Grenze für das, was als scharf gilt, wurde für ein ganzes Bild festgelegt, das man aus normalem Abstand betrachtet. Vergrößern Sie einen Teil davon, gilt diese Grenze nicht mehr."
+		},
+		{
+			"q": "Was ist Bokeh?",
+			"a": "Bokeh nennt man das Aussehen der unscharfen Teile eines Fotos. Ein kleines unscharfes Licht nimmt die Form des Lochs im Objektiv an. Es kann also eine runde Scheibe sein oder die Ecken der Lamellen zeigen, die dieses Loch bilden."
+		}
+	]
+}

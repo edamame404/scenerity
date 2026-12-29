@@ -1,0 +1,25 @@
+{
+	"_source": "5063e11a9dac",
+	"items": [
+		{
+			"q": "Jaki czas naświetlania wygładza wodę?",
+			"a": "To zależy od tego, jak szybko porusza się woda, więc jeden czas nie pasuje do każdego miejsca. Pewien fotograf, cytowany przez Nikona, proponuje od ćwierci do pół sekundy dla jeziora, które tylko lekko migocze, i od 15 do 30 sekund dla powolnych, spokojnych fal. To praktyka jednej osoby. Nie znaleziono badania, które sprawdzałoby, czy gładka woda podoba się ludziom bardziej niż zastygła."
+		},
+		{
+			"q": "Dlaczego zdjęcie z długim naświetlaniem wyszło całe białe?",
+			"a": "Wpadło za dużo światła: przejście z 1/125 sekundy na 8 sekund wpuszcza go około 1000 razy więcej. Mniejszy otwór i niskie ISO zabierają część, a resztę może zabrać [ciemny filtr (ND)](handbook:filters). Filtr oznaczony ND1000 zatrzymuje mniej więcej tyle, czyli dziesięć stopni, a każdy stopień to o połowę mniej światła."
+		},
+		{
+			"q": "Czy da się zrobić długie naświetlanie bez statywu?",
+			"a": "Tak, jeśli aparat ma stabilne oparcie, na przykład leży na murku albo na stole. Dzięki pilotowi lub samowyzwalaczowi nie poruszysz go palcem. W rękach aparat przez te sekundy się rusza i rozmazują się nawet nieruchome rzeczy. Do trybu nocnego w iPhonie Apple proponuje statyw albo solidną, stabilną powierzchnię."
+		},
+		{
+			"q": "Dlaczego po długim naświetlaniu nie mogę od razu zrobić następnego zdjęcia?",
+			"a": "Aparat może jeszcze usuwać szum z ostatniego zdjęcia, a to potrafi trwać tyle co samo naświetlanie. To ustawienie nazywa się redukcją szumu przy długim naświetlaniu. Canon EOS R6 Mark II nie może fotografować, dopóki nie skończy. Redukcję możesz wyłączyć w menu, a wtedy na zdjęciu mogą zostać jasne kropki."
+		},
+		{
+			"q": "Czym się różni tryb Bulb od trybu Time?",
+			"a": "W trybie Bulb (B) migawka jest otwarta tak długo, jak trzymasz przycisk. W trybie Time (T) w niektórych aparatach jedno naciśnięcie ją otwiera, a drugie zamyka, a w innych T pozwala wybrać długi czas pokrętłem. Oba służą do czasów dłuższych niż około 30 sekund, na których w wielu aparatach kończą się zwykłe ustawienia."
+		}
+	]
+}

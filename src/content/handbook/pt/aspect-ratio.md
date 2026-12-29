@@ -16,6 +16,8 @@ Quando a câmera fica na vertical, os números muitas vezes são escritos ao con
 
 **A inclinação da diagonal.** A linha de um canto ao outro sobe a 45 graus no quadrado, a cerca de 37 graus em 4:3, a 34 em 3:2 e a 29 em 16:9. Uma linha inclinada da cena pode acompanhar a diagonal em um formato e atravessá-la em outro.
 
+[[silent-film]]
+
 ## Na horizontal ou na vertical
 
 Virar a câmera também muda o formato, de paisagem para retrato ou o contrário. Isso não custa nenhum pixel, porque o sensor inteiro é usado nas duas posições. Recortar um quadro vertical 4:5 de uma foto horizontal 3:2 conserva só cerca de metade da imagem.

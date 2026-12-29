@@ -1,0 +1,21 @@
+{
+	"_source": "e23051fd016a",
+	"items": [
+		{
+			"q": "Kann man ein unscharfes Foto nachträglich scharf machen?",
+			"a": "Nein. Schärfen macht Kanten leichter erkennbar und fügt keine neuen Einzelheiten hinzu, ein unscharf aufgenommenes Foto bleibt also unscharf. Manche Programme haben ein eigenes Werkzeug, das versucht, die Unschärfe des Objektivs zurückzurechnen (Deblurring). Laut dem Handbuch von darktable kann das dortige Werkzeug Bewegungsunschärfe nicht rückgängig machen."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen Klarheit und Schärfe?",
+			"a": "Schärfe wirkt auf dünne Kanten, etwa an Haaren oder Zweigen, und Klarheit wirkt auf breitere Bereiche, etwa Falten, Wolken oder Steinblöcke. Beide machen die dunkle Seite einer Kante dunkler und die helle heller. Klarheit kann Haut rauer aussehen lassen und helle und dunkle Stellen bis zu reinem Weiß und Schwarz verschieben."
+		},
+		{
+			"q": "Was macht „Dunst entfernen“ mit einem Foto?",
+			"a": "„Dunst entfernen“ (Dehaze) sucht nach einem blassen Schleier über fernen Dingen und nimmt einen Teil davon weg. In manchen Programmen geht der Regler auch in die andere Richtung und fügt Dunst hinzu. Das Handbuch von darktable warnt, dass ein Foto ganz ohne Dunst flach und unnatürlich wirken kann."
+		},
+		{
+			"q": "Woher kommen die hellen Linien um Gegenstände in meinem Foto?",
+			"a": "Starkes Schärfen zieht helle oder dunkle Linien an den Kanten entlang, und diese Linien heißen Lichthöfe. In einem gespeicherten JPEG bleiben sie. Die Autoren einer Studie weisen darauf hin, dass eine Linie, die zunächst gut aussah, stören kann, sobald das Bild verkleinert oder aus einer anderen Entfernung betrachtet wird. In ihrem Test mit 15 Personen unterschieden sich die Grenzen von Mensch zu Mensch stark."
+		}
+	]
+}

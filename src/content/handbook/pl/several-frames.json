@@ -1,5 +1,5 @@
 {
-	"_source": "4e8f26fd79a5",
+	"_source": "0372af9ce725",
 	"title": "Kilka ujęć w jednym zdjęciu",
 	"summary": "Niektóre tryby łączą kilka ujęć: żeby pokazać razem jasne i ciemne części, fotografować nocą, uzyskać więcej szczegółów albo nałożyć obrazy na siebie. Rzeczy, które poruszą się między ujęciami, mogą zostawić ślady.",
 	"figures.double.alt": "Aparat na otwartej książce, dwa ujęcia na jednej klatce czarno-białej kliszy. Przerywana pionowa linia, trochę na prawo od środka, zaznacza krawędź. Na prawo od niej przez stronę prześwitują fałdy tkaniny, a drugi widok książki leży bokiem.",
@@ -16,5 +16,9 @@
 	"figures.window.steps.2.label": "Jaśniej",
 	"figures.window.steps.2.alt": "To samo okno, wersja rozjaśniona. Widać chropowatą ścianę obok niego, a niebo i ściana domu na zewnątrz stały się czysto białe.",
 	"figures.window.edit": "całe zdjęcie przyciemniono o 2 stopnie i rozjaśniono o 2,5 stopnia.",
-	"figures.window.caption": "Imitacja osobnych ujęć, które robi tryb HDR. Obie edycje pochodzą z jednego zdjęcia, więc nie ma w nich szczegółów, których na nim nie było. Każde prawdziwe ujęcie zapisałoby nowe światło."
+	"figures.window.caption": "Imitacja osobnych ujęć, które robi tryb HDR. Obie edycje pochodzą z jednego zdjęcia, więc nie ma w nich szczegółów, których na nim nie było. Każde prawdziwe ujęcie zapisałoby nowe światło.",
+	"figures.stack.alt": "Szara mucha na zielonym liściu, trzy razy obok siebie. Po lewej głowa jest ostra, a skrzydła i tył ciała są rozmyte. Pośrodku skrzydła i tył ciała są ostre, a głowa jest rozmyta. Po prawej ostre jest wszystko: głowa, skrzydła i tył ciała.",
+	"figures.stack.caption": "Jedna mucha na trzech zdjęciach. Po lewej ostrość ustawiono na głowę, pośrodku na skrzydła i tył ciała. Zdjęcie po prawej łączy sześć ujęć, dlatego wszystkie te części są na nim ostre jednocześnie.",
+	"figures.panorama.alt": "Bardzo szerokie i niskie zdjęcie brzegu pod niebieskim niebem. Po lewej woda i niska skała, pośrodku piaszczysta plaża z trzciną, po prawej płaska skała i młoda sosna. Za nimi ciągnie się las.",
+	"figures.panorama.caption": "Brzeg w Hanko w Finlandii. Aparat obracano, gdy robił kilka ujęć, i sam je ze sobą połączył. Gotowe zdjęcie ma szerokość około cztery i pół raza większą niż wysokość."
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "dc22f61f9fbc",
+	"_source": "fc4023c745de",
 	"title": "Proporção áurea",
 	"summary": "Cada linha divide o quadro de modo que a parte maior tenha cerca de 1,6 vez o tamanho da menor. As linhas ficam perto dos terços, e os testes sobre se as pessoas as preferem não concordam entre si.",
 	"figures.grids.steps.0.label": "Proporção áurea",
@@ -19,5 +19,11 @@
 	"figures.move.edit": "dois cortes da mesma foto, do mesmo tamanho. Cada um conserva 49% da foto publicada.",
 	"figures.move.caption": "A mesma flor no mesmo tamanho, primeiro em um cruzamento dos terços, depois em um cruzamento da proporção áurea.",
 	"figures.rectangle.alt": "Um barco pequeno e escuro no mar ao pôr do sol, com um retângulo áureo marcado sobre a foto. Faixas finas em cima e embaixo estão escurecidas. Uma linha vertical divide o retângulo em um quadrado à esquerda, com o barco dentro, e um retângulo vertical estreito à direita.",
-	"figures.rectangle.caption": "O retângulo áureo conserva 93% desta foto 3:2. A parte à esquerda da linha é um quadrado. A parte à direita é um retângulo áureo menor, na vertical."
+	"figures.rectangle.caption": "O retângulo áureo conserva 93% desta foto 3:2. A parte à esquerda da linha é um quadrado. A parte à direita é um retângulo áureo menor, na vertical.",
+	"figures.dali.alt": "Um desenho cinza simples da composição de uma pintura, com as linhas da proporção áurea por cima. Uma mesa atravessa toda a largura na parte de baixo. Uma figura está sentada atrás dela, no meio, e duas figuras estão ajoelhadas na frente dela, à esquerda e à direita.",
+	"figures.dali.caption": "O esquema da pintura de Dalí, desenhado para este artigo. Dalí morreu em 1989. Na Ucrânia e na União Europeia, as obras dele são protegidas até o fim de 2059, por isso a pintura em si está no link.",
+	"figures.dodecahedron.alt": "Uma gravura antiga em papel amarelado: a armação vazada de um sólido de doze faces, todas pentagonais. A armação é desenhada como se fosse feita de vigas de madeira, com os lados sombreados, e as vigas do fundo aparecem pelas aberturas.",
+	"figures.dodecahedron.caption": "O dodecaedro no livro de Pacioli, de 1509. Na pintura de Dalí, vigas como essas emolduram a vista atrás da mesa.",
+	"figures.parthenon.alt": "Uma foto antiga, amarronzada, de um templo grego em ruínas, visto por um dos lados curtos. Oito colunas altas sustentam uma longa faixa de pedra, e do frontão só restam pedaços no alto. Na frente há colunas quebradas e blocos caídos.",
+	"figures.parthenon.caption": "Um dos lados curtos do Partenon, em Atenas, visto um pouco de lado. Há quem diga que um retângulo áureo se encaixa em volta da fachada. Falta a maior parte do frontão, por isso nesta foto o alto desse retângulo seria um palpite."
 }

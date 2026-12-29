@@ -49,6 +49,8 @@ Ninguna de las fotos de este artículo muestra lluvia cayendo, un arcoíris ni u
 
 [En un estudio](https://pmc.ncbi.nlm.nih.gov/articles/PMC10381034/), 124 personas, en su mayoría jóvenes y del Tirol, valoraron 29 fotos amplias de los Alpes, cada una con sus nubes y con las nubes eliminadas. En 15 parejas no hubo una diferencia clara. De media, quitar unas pocas nubes de un cielo grande bajó la valoración. Quitar muchas nubes de un cielo pequeño la subió. Todas se hicieron en días de sol, y algunos cielos editados no parecían naturales.
 
+[[clouds]]
+
 [Otro estudio](https://news.exeter.ac.uk/?p=771), que se describe también en [La luz a lo largo del día](handbook:time-of-day), mostró a más de 2500 personas escenas hechas por ordenador. Los arcoíris y las tormentas cambiaron lo bonita que parecía una escena. Aquí solo se leyó la noticia de la universidad, y no dice en qué sentido.
 
 No se encontró ningún estudio que compare fotos de un mismo lugar con niebla y sin ella.

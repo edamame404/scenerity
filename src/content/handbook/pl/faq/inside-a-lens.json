@@ -1,0 +1,25 @@
+{
+	"_source": "a05522230f7b",
+	"items": [
+		{
+			"q": "Co oznaczają litery na obiektywie?",
+			"a": "Zależy to od producenta, a litery oznaczają między innymi mocowanie, silnik i stabilizację. Mocowanie łączy obiektyw z aparatem: EF jest dla lustrzanek Canon, Z dla bezlusterkowców Nikon. STM i USM to u Canona nazwy silników ustawiających ostrość. OIS na obiektywie Fujifilm oznacza, że stabilizuje on obraz. Dłuższa lista jest w [tym poradniku](https://expertphotography.com/what-do-the-numbers-and-letters-on-lenses-mean)."
+		},
+		{
+			"q": "Dlaczego obiektyw mieni się na fioletowo albo zielono?",
+			"a": "Kolor pochodzi od powłoki, bardzo cienkiej warstwy na szkle, która osłabia odbicia. Ta odrobina światła, która mimo wszystko się odbija, często wygląda na fioletową lub zieloną. Powierzchnia szkła bez powłoki odbija według firmy Zeiss od 4 do 10% światła. Przy trzech warstwach Zeiss oblicza mniej niż 0,4%."
+		},
+		{
+			"q": "Czy obiektyw z większą liczbą soczewek robi ostrzejsze zdjęcia?",
+			"a": "Sama liczba tego nie mówi. Więcej soczewek może skorygować więcej błędów szkła, ale przybywa z nimi też powierzchni, które odbijają światło. Canon Prima Mini II ma 3 soczewki, a zoom Fujinon 18-55mm ma ich 14. Żadna z liczb na obiektywie nie mówi, jak ostry on jest."
+		},
+		{
+			"q": "Co to jest jasny obiektyw?",
+			"a": "Jasny obiektyw to taki, który otwiera się szeroko, na przykład do f/1,4. Wpada więcej światła, więc przy tej samej scenie wystarcza krótszy czas. Duży otwór wymaga szerokiego szkła i taki obiektyw jest zwykle większy i cięższy. Liczba jest podana na obiektywie jako f/1,4 albo 1:1,4, a co duży otwór robi ze zdjęciem, opisuje artykuł o [przysłonie](handbook:aperture)."
+		},
+		{
+			"q": "Jak dobrać dekielek do obiektywu?",
+			"a": "Poszukaj liczby po znaku Ø z przodu obiektywu. Podaje ona średnicę gwintu w milimetrach, a pasuje dekielek z tą samą liczbą. Liczba jest też często po wewnętrznej stronie starego dekielka. Nie pomyl jej z ogniskową, na przykład 50mm, którą też podaje się w milimetrach."
+		}
+	]
+}

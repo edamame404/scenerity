@@ -62,6 +62,8 @@ Jalousien, Geländer, Blätter und Spitze legen ein Muster über alles, was dahi
 
 Unter Bäumen sind die Lichtflecken oft rund, obwohl die Lücken zwischen den Blättern es nicht sind. Jede kleine Lücke wirkt wie das Loch einer [Lochkamera](handbook:pinhole-camera), und [jeder Fleck ist ein Bild der Sonne](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). Auf einer schrägen Fläche wird er zum Oval. Bei einer teilweisen Sonnenfinsternis [werden die Flecken zu Sicheln](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Eine Lücke in 5 Metern Höhe ergibt bei einer Sonnenhöhe von 45 Grad auf ebenem Boden einen Fleck von etwa 7 mal 9 Zentimetern (unsere Berechnung für eine winzige Lücke). In etwa zwei Minuten wandert die Sonne um ihre eigene Breite weiter, und die Flecken wandern mit.
 
+[[eclipse]]
+
 Größere Öffnungen, etwa Fensterscheiben, behalten mehr von ihrer eigenen Form, wenn die Wand nah ist.
 
 [[patterns]]
@@ -70,7 +72,9 @@ Größere Öffnungen, etwa Fensterscheiben, behalten mehr von ihrer eigenen Form
 
 **Auf einem Gesicht** kann ein Schatten die Augen verbergen, zum Beispiel unter einer Hutkrempe, oder das Gesicht in zwei Teile schneiden. Sonnenflecken, die durch Blätter fallen, machen manche Stellen sehr hell und andere dunkel. [Ein Lehrer meidet sie](https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/), weil sie sich in der Bearbeitung schwer entfernen lassen. Sie können auch der Grund für das Bild sein. Ein Schritt zur Seite oder eine Drehung des Kopfes verschiebt die Grenze.
 
-**Ihr eigener Schatten** gerät am leichtesten ins Bild, wenn die Sonne tief hinter Ihnen steht und das Objektiv einen weiten Bildwinkel hat. Heraushalten lässt er sich vielleicht mit einem Schritt zur Seite, in der Hocke, von einem Platz in einem anderen Schatten aus oder mit einer längeren Brennweite aus größerer Entfernung. Lee Friedlander machte das Gegenteil: In den 1960er-Jahren [nahm er Selbstporträts auf](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf), in denen Schatten und Spiegelungen deutlich zu sehen sind. Das galt als Anfängerfehler.
+**Ihr eigener Schatten** gerät am leichtesten ins Bild, wenn die Sonne tief hinter Ihnen steht und das Objektiv einen weiten Bildwinkel hat. Heraushalten lässt er sich vielleicht mit einem Schritt zur Seite, in der Hocke, von einem Platz in einem anderen Schatten aus oder mit einer längeren Brennweite aus größerer Entfernung. [Lee Friedlander](https://fundacionmapfre.org/en/art-and-culture/collections/lee-friedlander/new-york-city-04) machte das Gegenteil: In den 1960er-Jahren [nahm er Selbstporträts auf](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf), in denen Schatten und Spiegelungen deutlich zu sehen sind. Das galt als Anfängerfehler.
+
+[[own]]
 
 ## Mehrere Lampen und die Nacht
 

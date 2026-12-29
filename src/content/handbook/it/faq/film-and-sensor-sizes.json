@@ -1,0 +1,25 @@
+{
+	"_source": "13c150c2b6b1",
+	"items": [
+		{
+			"q": "Che differenza c’è tra full frame e APS-C?",
+			"a": "APS-C è il sensore più piccolo. Il full frame misura circa 36 per 24 mm, come un’immagine su pellicola 35 mm. La misura di APS-C dipende dal produttore: 23,5 per 15,6 mm nella Fujifilm X-T3 e circa 22,2 per 14,8 mm in molte fotocamere Canon. Il sensore della X-T3 ha circa il 42 per cento della superficie del full frame. Come cambia la veduta è spiegato in [distanza e lunghezza focale](handbook:distance-and-focal-length)."
+		},
+		{
+			"q": "Perché si dice pellicola 35 mm se l’immagine è 24 per 36 mm?",
+			"a": "I 35 mm sono la larghezza di tutta la striscia, fori compresi. L’immagine sta tra le due file di fori, quindi è alta solo 24 mm, e lungo la striscia misura 36 mm."
+		},
+		{
+			"q": "A quanti megapixel equivale la pellicola 35 mm?",
+			"a": "Non c’è una risposta unica. Roger Clark, che ha confrontato immagini su pellicola e digitali, indica circa 10-16 megapixel per la pellicola per diapositive Fujichrome Velvia, e definisce approssimativi questi numeri. Altre pellicole hanno altri numeri, che confronta nel [suo riassunto](https://clarkvision.com/articles/film.vs.digital.summary1/)."
+		},
+		{
+			"q": "Quante foto fa una fotocamera mezzo formato con un rullino?",
+			"a": "Circa il doppio di quelle scritte sulla scatola, perché due immagini verticali di 18 per 24 mm entrano nello spazio di una. Con un rullino da 36 sono circa 72 (calcolo nostro). Ogni negativo ha metà della superficie, quindi per la stessa stampa viene ingrandito di più e la grana si vede di più."
+		},
+		{
+			"q": "Un sensore medio formato è grande come la pellicola medio formato?",
+			"a": "Di solito è più piccolo. Un sensore molto comune misura 43,8 per 32,9 mm, circa 1,7 volte la superficie del full frame. Un’immagine 6×6 su pellicola 120 misura circa 56 per 56 mm, 3,6 volte quella superficie."
+		}
+	]
+}

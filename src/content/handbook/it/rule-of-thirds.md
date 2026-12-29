@@ -22,7 +22,9 @@ Al centro dell’inquadratura lo spazio è uguale dai due lati. Vicino a un bord
 
 ## Che cosa è emerso dagli studi
 
-Il nome risale al 1797, quando John Thomas Smith scrisse di come dividere un paesaggio in un terzo e due terzi. Parlava di superfici, come il cielo e la terra. Nel 1845 George Field rispose che questo «non fornisce una legge generale».
+Il nome risale al 1797, quando John Thomas Smith scrisse di come dividere un paesaggio in un terzo e due terzi. Cominciò dalla luce e dall’ombra, poi applicò la stessa proporzione alle linee di un quadro, con il cielo, l’acqua e la terra come esempi. La consigliò anche per la forma e il colore. Nel 1845 George Field scrisse in un libro sul colore che questo «non fornisce una legge generale».
+
+[[smith]]
 
 [A Berkeley alcuni ricercatori](https://doi.org/10.1167/14.10.367) hanno chiesto alle persone di scegliere tra immagini di singoli oggetti messi in posizioni diverse. Gli incroci non erano i preferiti. Lo era il centro, per ogni oggetto provato. Quando un oggetto era fuori dal centro, le persone lo preferivano rivolto verso l’interno dell’inquadratura. In [una prova del 2023](https://fanglue.github.io/papers/AsiaPoster.pdf), con foto di una cosa sola, 117 persone hanno confrontato il centro con due posizioni sui terzi, e il 64 per cento delle loro risposte ha indicato il centro come la posizione più gradevole.
 

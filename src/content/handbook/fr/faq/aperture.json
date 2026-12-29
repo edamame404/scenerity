@@ -1,0 +1,25 @@
+{
+	"_source": "b51fc174f522",
+	"items": [
+		{
+			"q": "Pourquoi un petit nombre f/ correspond-il à une grande ouverture ?",
+			"a": "Parce que ce nombre dit combien de fois la largeur du trou tient dans la focale, le nombre de millimètres de l’objectif. Un trou large n’y tient que quelques fois, un trou étroit beaucoup de fois. Sur un objectif de 50 mm, f/2 est un trou large de 25 millimètres, et f/16 un trou d’environ 3 millimètres."
+		},
+		{
+			"q": "Combien de lumière en plus entre à f/2,8 par rapport à f/4 ?",
+			"a": "Deux fois plus. Les valeurs entières habituelles (crans) sont 1,4 ; 2 ; 2,8 ; 4 ; 5,6 ; 8 ; 11 ; 16 et 22, et chacune laisse entrer deux fois moins de lumière que la précédente. De f/4 à f/8, il y a deux crans, et il ne reste donc qu’un quart de la lumière."
+		},
+		{
+			"q": "Comment obtenir des rayons autour d’un réverbère ?",
+			"a": "Utilisez une petite ouverture, comme f/16, et faites la mise au point sur le réverbère. Chaque bord droit de l’ouverture crée deux fins rayons. Un objectif à six lamelles donne six rayons, parce qu’ils se superposent deux à deux, et un objectif à sept lamelles en donne quatorze. La nuit, une petite ouverture demande un temps de pose long, et l’appareil doit donc rester immobile."
+		},
+		{
+			"q": "Peut-on changer l’ouverture sur un téléphone ?",
+			"a": "Sur certains téléphones, non, car leur objectif n’a qu’une seule ouverture, qui est fixe. Le flou qu’un téléphone ajoute en mode portrait est fait par un logiciel et n’a rien à voir avec l’ouverture ([ce qu’un téléphone fait de lui-même](handbook:what-a-phone-does)). Pour rendre la photo plus claire ou plus sombre, un tel téléphone change le temps de pose et la sensibilité ISO."
+		},
+		{
+			"q": "Pourquoi ma photo est-elle moins nette à f/22 ?",
+			"a": "La lumière s’étale au bord d’un très petit trou et adoucit les détails fins sur toute la photo. Cela s’appelle la diffraction, et elle se voit plus tôt sur un petit capteur. En même temps, une plus grande partie de la scène se trouve dans la zone nette. L’accentuation de la netteté à la retouche peut compenser une petite partie de cette perte."
+		}
+	]
+}

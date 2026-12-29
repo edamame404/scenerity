@@ -1,5 +1,5 @@
 {
-	"_source": "bf2469120793",
+	"_source": "0b5158980c4f",
 	"title": "Aprender a ver",
 	"summary": "Dá para praticar a atenção, com ou sem câmera. Pequenos exercícios para uma foto, uma rua e uma janela, e o que os estudos dizem sobre olhar e lembrar.",
 	"figures.door.steps.0.label": "Primeiro olhar",
@@ -17,5 +17,13 @@
 	"figures.updown.items.0.note": "Dois filtros dos sonhos pendurados atrás das grades de uma sacada.",
 	"figures.updown.items.1.label": "Para baixo",
 	"figures.updown.items.1.note": "A sombra de uma rede de corda sobre cascalho fino.",
-	"figures.updown.caption": "Duas fotos feitas com a câmera apontada para longe da altura dos olhos, uma para cima e outra para baixo."
+	"figures.updown.caption": "Duas fotos feitas com a câmera apontada para longe da altura dos olhos, uma para cima e outra para baixo.",
+	"figures.ten-things.alt": "Uma cena de inverno pintada, vista de cima: uma larga extensão de gelo com muitíssimas figuras pequenas. Elas patinam, ficam em grupos e carregam coisas, uma está deitada no gelo, e um cavalo puxa um trenó vermelho. À esquerda há casas de tijolo, uma igreja, árvores sem folhas com pássaros e uma tábua apoiada em um pau sobre a neve.",
+	"figures.ten-things.caption": "Uma pintura de cerca de 1608, escolhida para este artigo como exemplo para experimentar o exercício. No gelo, as pessoas patinam, brincam e caem. Também há o que encontrar nas janelas, nas árvores e no céu.",
+	"figures.whole-and-part.items.0.label": "O objeto inteiro",
+	"figures.whole-and-part.items.0.alt": "Um jarro de barro pintado, com alça, diante de um fundo cinza, inteiro no quadro, da boca ao pé. Nele estão pintados, principalmente em preto, centauros correndo, faixas com padrões e gado com chifres.",
+	"figures.whole-and-part.items.1.label": "Uma parte",
+	"figures.whole-and-part.items.1.alt": "Uma pequena parte do mesmo jarro ocupa o quadro todo: um centauro correndo, metade homem e metade cavalo, e, abaixo dele, as faixas de pontos e linhas.",
+	"figures.whole-and-part.edit": "a segunda imagem foi recortada da primeira.",
+	"figures.whole-and-part.caption": "Duas tarefas desse estudo no museu: fotografar um objeto por inteiro e dar zoom em uma parte dele. Este jarro não fez parte do estudo e é só um exemplo."
 }

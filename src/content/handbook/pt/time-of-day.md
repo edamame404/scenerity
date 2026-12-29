@@ -24,9 +24,13 @@ Isso depende da estação e de quanto você está ao norte ou ao sul. Esta tabel
 
 **Sol alto.** As sombras são curtas e ficam embaixo das coisas. Em um dia de céu limpo, a luz é forte, e a diferença entre sol e sombra é grande. A claridade muda devagar: com o sol a 60 graus, o chão plano recebe só cerca do dobro da luz que recebe a 30 graus ([tabela para céu limpo](https://stjarnhimlen.se/comp/radfaq.html)).
 
-**Sol baixo.** A luz vem de lado, por isso as sombras se alongam e a textura aparece. Ela atravessou mais ar no caminho, o que tira boa parte do azul, e a cor fica mais quente. Com o sol a 10 graus, a luz passa por [5,6 vezes mais ar](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) do que quando vem bem de cima. O sol direto também é mais fraco, então a luz do céu preenche mais as sombras e [o contraste cai](https://en.wikipedia.org/wiki/Golden_hour_(photography)). O tempo logo depois do nascer do sol e antes do pôr do sol é chamado de hora dourada. André Kertész usou um sol baixo assim em [uma foto de aldeia de 1924](https://clevelandart.org/art/2021.114).
+**Sol baixo.** A luz vem de lado, por isso as sombras se alongam e a textura aparece. Ela atravessou mais ar no caminho, o que tira boa parte do azul, e a cor fica mais quente. Com o sol a 10 graus, a luz passa por [5,6 vezes mais ar](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) do que quando vem bem de cima. O sol direto também é mais fraco, então a luz do céu preenche mais as sombras e [o contraste cai](https://en.wikipedia.org/wiki/Golden_hour_(photography)).
 
 [[edge]]
+
+O tempo logo depois do nascer do sol e antes do pôr do sol é chamado de hora dourada. André Kertész usou um sol baixo assim em [uma foto de aldeia de 1924](https://clevelandart.org/art/2021.114).
+
+[[park]]
 
 Entre casas ou morros, o sol deixa primeiro o chão e por último os telhados.
 

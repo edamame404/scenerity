@@ -1,5 +1,5 @@
 {
-	"_source": "ecc73018296e",
+	"_source": "cdc80e86951a",
 	"title": "Odległość i ogniskowa",
 	"summary": "Zoom zmienia to, jaka część sceny mieści się w kadrze. Gdy podchodzisz lub się oddalasz, zmienia się to, jak duże wydają się obok siebie bliskie i dalekie rzeczy.",
 	"figures.views.steps.0.label": "18 mm, pełny kadr z aparatu",
@@ -18,5 +18,7 @@
 	"figures.rooftops.items.0.label": "Bez przybliżenia, pełny kadr z aparatu",
 	"figures.rooftops.items.1.label": "Z przybliżeniem, pełny kadr z aparatu",
 	"figures.rooftops.caption": "Dwa zdjęcia z tego samego miejsca. Ramka pokazuje w przybliżeniu, co obejmuje drugie. Na obu zdjęciach zaznaczony daszek bliskiej lukarny jest trochę mniej niż dwa razy szerszy od zaznaczonej krawędzi wieżyczki za nią. Aparat jest też skierowany w trochę inną stronę, a chmury się przesunęły.",
-	"figures.harbour.caption": "Widok jest tu tak wąski jak w ostatnim kroku z łabędziem powyżej. Łodzie, rząd budynków i ośnieżona góra wyglądają, jakby były ustawione tuż jedno za drugim. Kadr obejmuje wąski wycinek widoku, a szerokie otoczenie, które pokazałoby odległości, zostało poza nim."
+	"figures.harbour.caption": "Widok jest tu tak wąski jak w ostatnim kroku z łabędziem powyżej. Łodzie, rząd budynków i ośnieżona góra wyglądają, jakby były ustawione tuż jedno za drugim. Kadr obejmuje wąski wycinek widoku, a szerokie otoczenie, które pokazałoby odległości, zostało poza nim.",
+	"figures.faces.alt": "Dwa rzędy po trzy twarze widziane z przodu, u góry kobieta, u dołu mężczyzna, w kolumnach z napisami 50, 85 i 105 mm. W kolumnie 50 mm twarze są najwęższe, a z uszu widać tylko cienki brzeg.",
+	"figures.faces.caption": "Każdą twarz komputer złożył z portretów z tego badania, u góry z portretów kobiet, u dołu mężczyzn. Przy 50 mm aparat stał najbliżej, przy 105 mm najdalej. Od lewej do prawej twarz wydaje się coraz szersza i widać coraz większą część uszu."
 }

@@ -1,0 +1,21 @@
+{
+	"_source": "adba57cbad21",
+	"items": [
+		{
+			"q": "Tem prata de verdade no filme fotográfico?",
+			"a": "Sim, os cristais que reagem à luz são de prata combinada com outros elementos (haletos de prata). Em um negativo em preto e branco revelado, as partes escuras são prata. No filme colorido, a prata é retirada durante a revelação, e pequenas nuvens de corante ficam onde estavam os grãos."
+		},
+		{
+			"q": "Por que o negativo colorido é alaranjado?",
+			"a": "O tom alaranjado é o que sobra de substâncias coloridas que os fabricantes de filme acrescentam como correção. Os corantes magenta e ciano do filme seguram um pouco da luz que deveriam deixar passar, e essas substâncias compensam isso. Os slides são feitos para ser projetados ou vistos diretamente, por isso não têm o tom alaranjado."
+		},
+		{
+			"q": "Dá para ver a imagem no filme antes de revelar?",
+			"a": "Não, depois da foto a tira ainda não mostra nada. Nos cristais que receberam luz suficiente, alguns átomos de prata se juntaram, e o guia da Kodak para cineastas fala em quatro átomos como o mínimo que funciona. O revelador transforma esses cristais em prata, e só então a imagem pode ser vista. Até esse momento, o filme precisa ficar no escuro."
+		},
+		{
+			"q": "Os negativos desbotam com o tempo?",
+			"a": "Os coloridos, sim, porque os corantes deles desbotam à temperatura ambiente, e o armazenamento no frio retarda isso. Em um negativo em preto e branco, a imagem é feita de prata. Ela suporta melhor o calor do que os corantes, mas a umidade e o ar poluído a prejudicam."
+		}
+	]
+}

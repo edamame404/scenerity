@@ -1,0 +1,25 @@
+{
+	"_source": "d258d0312317",
+	"items": [
+		{
+			"q": "Czy drzewo to prawdziwy fraktal?",
+			"a": "Tylko w przybliżeniu. Pień dzieli się na gałęzie, a gałęzie na gałązki, więc mała część przypomina całość. W matematyce takie powtarzanie może trwać bez końca, a w przyrodzie kończy się po kilku krokach. Na przykład kształt liści paproci powtarza się na dwóch do czterech poziomach."
+		},
+		{
+			"q": "Co to jest złoty kąt?",
+			"a": "Złoty kąt to około 137,5 stopnia. U niektórych roślin każda nowa część wyrasta o tyle dalej po okręgu niż poprzednia, a zwykle podawanym przykładem są nasiona słonecznika. Żeby zobaczyć go na zdjęciu, trzeba patrzeć dokładnie z góry, bo z boku tego kąta nie da się zmierzyć."
+		},
+		{
+			"q": "Co oznacza wymiar fraktalny?",
+			"a": "To liczba, która mówi, ile drobnych szczegółów ma obrys. Gładka linia ma wartość 1. Blisko 2 linia jest tak połamana, że prawie wypełnia powierzchnię. Dla chmur to około 1,3, a dla drzew od 1,28 do 1,9."
+		},
+		{
+			"q": "Czy zdjęcia przyrody uspokajają?",
+			"a": "Niektóre badania na to wskazują. [Przegląd z 2011 roku](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00060/full) wymienia wcześniejsze prace: ludzie byli bardziej odprężeni, gdy patrzyli na naturalne krajobrazy, niż wtedy, gdy patrzyli na widoki miast, a obrazy przyrody w szpitalach łagodziły lęk i stres. W teście samych autorów 24 osoby wykonywały zadania umysłowe przed obrazem, a ich stres rósł najmniej przy wzorze o średniej ilości szczegółów. Autorzy nazywają swoje eksperymenty wstępnymi."
+		},
+		{
+			"q": "Jak sfotografować drzewo, żeby było widać cienkie gałęzie?",
+			"a": "Poszukaj jednolitego tła, jaśniejszego albo ciemniejszego od gałęzi, na przykład bladego nieba. Na tle innych drzew cienkie linie zlewają się ze szczegółami za nimi. Wiatr porusza cienkimi gałązkami, więc mogą wymagać krótszego czasu naświetlania, a na małej kopii zdjęcia mogą zniknąć."
+		}
+	]
+}

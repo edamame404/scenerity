@@ -1,0 +1,25 @@
+{
+	"_source": "b32a616de7cb",
+	"items": [
+		{
+			"q": "Quanti pixel servono per stampare una foto 10 x 15 cm?",
+			"a": "Circa 1180 per 1770 pixel a 300 pixel per pollice, oppure circa 590 per 890 a 150. Per un altro formato dividi i centimetri per 2,54, così ottieni i pollici, e moltiplica per i pixel per pollice. Quanti pixel per pollice servono a una stampa dipende da quanto è lontano chi la guarda, come spiega l’articolo su come [far stampare una foto](handbook:getting-a-print)."
+		},
+		{
+			"q": "Che differenza c’è tra ppi e dpi?",
+			"a": "Le due sigle si usano spesso per lo stesso numero: quanti pixel della foto stanno in un pollice di carta. Ppi sta per pixel per pollice, e molti dicono dpi intendendo questo. Cambiare solo questo numero nel file non aggiunge e non toglie pixel."
+		},
+		{
+			"q": "Che cosa indica il numero della qualità di un JPEG?",
+			"a": "Dice quanto viene compresso il file: un numero più basso dà un file più piccolo e scarta più dettagli. Una foto di una foglia occupava 1074 KB con qualità 95, 478 KB con 80 e 84 KB con 10, dove piccoli quadrati coprivano il muro dietro la foglia. Il manuale di darktable riserva 95 all’archivio e alla stampa, e suggerisce 90 per il web."
+		},
+		{
+			"q": "Come si riduce il peso di una foto?",
+			"a": "Salva una copia con meno pixel, con un numero di qualità più basso o con tutte e due le cose. I file WebP e AVIF sono spesso più piccoli del JPEG con un aspetto simile, anche se i programmi più vecchi possono non aprirli. I dettagli persi nella copia piccola non tornano quando la ingrandisci, quindi per una stampa grande serve ancora il file grande."
+		},
+		{
+			"q": "Perché su Instagram le foto perdono dettagli?",
+			"a": "Il sito fa una copia propria, più piccola. La pagina di aiuto di Instagram, letta nel dicembre 2026, dice che le foto più larghe di 1080 pixel vengono ridotte a quella larghezza, quindi una foto di 6000 per 4000 pixel diventa di 1080 per 720, circa il 3 per cento dei suoi pixel. Un formato più largo di 1,91:1 o più alto di 3:4 viene ritagliato. Se fai tu la copia più piccola, vedi il risultato prima degli altri."
+		}
+	]
+}

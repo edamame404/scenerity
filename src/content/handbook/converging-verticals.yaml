@@ -45,9 +45,25 @@ figures:
     caption:
       en: The part that could stay after a full correction, worked out from the leaning edges. It is about 71 percent of the published photo. The small spires at the far left and right fall outside, and the right border cuts through the large outer spire. The corrected picture itself was not made for this page.
       uk: Частина, яка могла б лишитися після повного виправлення, обчислена за нахиленими краями. Це близько 71 відсотка опублікованого фото. Малі шпилі ліворуч і праворуч біля країв кадру лишаються зовні, а права межа перетинає великий крайній шпиль. Самого виправленого знімка для цієї сторінки не зроблено.
+  piazza:
+    kind: photo
+    image: work:canaletto-san-marco
+    alt: { en: "An old painting of a wide city square with small figures of people. Long houses with rows of columns run into the distance on the left and on the right. At the far end stand a church with domes and a very tall tower with a pointed roof. The columns and the tower stand upright.", uk: "Давня картина: широка міська площа з маленькими постатями людей. Ліворуч і праворуч углиб тягнуться довгі будинки з рядами колон. У дальньому кінці стоять церква з банями й дуже висока вежа з гострим дахом. Колони й вежа стоять прямо." }
+    caption:
+      en: "Canaletto painted this square in Venice with upright walls. The columns on the left and on the right stand straight from the ground to the roof, and the picture still takes in the whole tall tower. The example was chosen for this page."
+      uk: "Каналетто намалював цю площу у Венеції з вертикальними стінами. Колони ліворуч і праворуч стоять прямо від землі до даху, і все одно на картині вмістилася вся висока вежа. Приклад дібрано для цієї сторінки."
+  pisa:
+    kind: photo
+    image: work:photochrom-pisa-twice
+    alt: { en: "Two identical old photos of the Leaning Tower of Pisa, side by side with a narrow white gap. In both, the round tower with its rings of columns leans to the right by the same angle.", uk: "Два однакові давні фото Пізанської вежі поруч, між ними вузька біла смужка. На обох кругла вежа з ярусами колон нахилена праворуч на той самий кут." }
+    caption:
+      en: "The same old photo is shown twice, and both towers lean by the same angle. Does the right one seem to you to lean more? The researchers used another photo."
+      uk: "Те саме давнє фото показано двічі, і обидві вежі нахилені на той самий кут. Чи здається вам, що права нахилена дужче? Дослідники використали інше фото."
 sources:
   - { name: "Perspective control, Wikipedia", url: "https://en.wikipedia.org/wiki/Perspective_control" }
   - { name: "darktable manual: rotate and perspective", url: "https://docs.darktable.org/usermanual/4.8/en/module-reference/processing-modules/rotate-perspective/" }
   - { name: "Bantjes 2014: Vertical Perspective Does Not Exist, a history of converging verticals", url: "https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf" }
   - { name: "Lee, Shechtman, Wang and Lee 2014: automatic upright adjustment, 50 people", url: "https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf" }
   - { name: "Kingdom, Yoonessi and Gheorghiu 2007: The Leaning Tower illusion", url: "https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf" }
+  - { name: "The Metropolitan Museum of Art: Canaletto, Piazza San Marco", url: "https://www.metmuseum.org/art/collection/search/435839" }
+  - { name: "Library of Congress: The Leaning Tower, Pisa, Italy, colour print, between 1890 and 1900", url: "https://lccn.loc.gov/2001700921" }

@@ -1,0 +1,25 @@
+{
+	"_source": "f2c5396ccd7d",
+	"items": [
+		{
+			"q": "Por que as minhas fotos coloridas antigas ficaram rosadas ou amareladas?",
+			"a": "Os corantes de uma cópia colorida desbotam em ritmos diferentes, então uma cor sobra. Na luz, enfraquecem os corantes rosa e azul-esverdeado, e fica o amarelo. Em um álbum escuro, enfraquecem os corantes azul-esverdeado e amarelo, e fica o rosa. As [cópias coloridas](handbook:kinds-of-print) feitas depois de 1990 tendem a ser muito mais estáveis."
+		},
+		{
+			"q": "Dá para recuperar as cores de uma foto desbotada?",
+			"a": "A própria cópia continua desbotada, porque a Library of Congress chama de irreversível o dano causado pela luz. As [cópias azuis feitas com sais de ferro](handbook:blueprints-and-photograms) são uma exceção, porque no escuro podem recuperar boa parte da cor. Para uma foto de valor pessoal ou histórico, a biblioteca sugere emoldurar uma cópia e guardar o original."
+		},
+		{
+			"q": "Posso descolar fotos antigas de um álbum?",
+			"a": "O US National Archives desaconselha separar uma foto que está colada na página de um álbum. O papel pode rasgar, e a camada fina que segura a imagem pode ser danificada. O [guia](https://www.archives.gov/preservation/holdings-maintenance/photographs) dele pede também que você segure as fotos pelas bordas e retire clipes, elásticos e bilhetes adesivos."
+		},
+		{
+			"q": "O que usar para escrever no verso de uma foto?",
+			"a": "Em uma cópia em papel, o US National Archives usa um lápis macio, nº 2 ou mais macio, e escreve só ao longo da borda do verso. Em papel com uma camada de plástico, ele pede uma caneta à prova d’água, resistente ao desbotamento e sem ácido. Quando possível, ele escreve no envelope, antes de pôr a foto dentro."
+		},
+		{
+			"q": "O vidro UV impede a foto de desbotar?",
+			"a": "O vidro UV em geral retarda o desbotamento sem impedi-lo, porque a luz visível comum também desbota as fotos. Em testes do Image Permanence Institute, ele protegeu as impressões mais do que o vidro comum. Outro laboratório, a Wilhelm Imaging Research, acrescenta que algumas impressões podem mudar mais cedo atrás dele, porque as cores passam a desbotar de forma desigual."
+		}
+	]
+}

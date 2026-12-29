@@ -1,0 +1,21 @@
+{
+	"_source": "d46d6052bd68",
+	"items": [
+		{
+			"q": "Was ist der Unterschied zwischen „Lichter“ und „Weiß“?",
+			"a": "Der Regler „Lichter“ macht die hellen Teile eines Fotos, etwa Wolken, heller oder dunkler. Der Regler „Weiß“ legt fest, ab wo die hellsten Teile reinweiß werden, und reines Weiß enthält keine Einzelheiten. „Tiefen“ und „Schwarz“ tun dasselbe am dunklen Ende. Namen und Richtungen unterscheiden sich von Programm zu Programm."
+		},
+		{
+			"q": "Wie kann ich ein zu dunkles Foto aufhellen?",
+			"a": "Schieben Sie den Regler „Belichtung“ nach oben, um das ganze Foto aufzuhellen, oder den Regler „Tiefen“, um nur seine dunklen Teile aufzuhellen. Bei mehr Belichtung können helle Stellen Weiß erreichen und ihre Einzelheiten verlieren. Bei aufgehellten Schatten wirkt das Foto flauer, und es zeigt sich mehr Rauschen. Wollen Sie nur einen einzelnen Gegenstand aufhellen, können Sie [nur einen Teil verändern](handbook:local-edits)."
+		},
+		{
+			"q": "Warum rauscht mein Foto, wenn ich die Schatten aufhelle?",
+			"a": "Die Körnchen (Rauschen) waren schon vorher in den dunklen Teilen, nur zu dunkel, um aufzufallen, und hellere Schatten machen sie sichtbar. Auch Streifen (Tonwertabrisse) können erscheinen. Eine [RAW-Datei](handbook:raw-and-jpeg) hat für solche Änderungen meist mehr Spielraum als ein JPEG. Die Körnchen lassen sich danach glätten, dabei kann auch etwas feine Struktur verloren gehen ([Rauschen und Korn](handbook:noise-reduction-and-grain))."
+		},
+		{
+			"q": "Lässt sich ein ausgebrannter weißer Himmel noch retten?",
+			"a": "Reines Weiß enthält keine Einzelheiten, beim Abdunkeln wird daraus ein gleichmäßiges Grau. Ist der Himmel sehr hell und noch nicht reinweiß, kann mehr von den Wolken sichtbar werden, wenn Sie die Lichter nach unten schieben. Eine RAW-Datei lässt dafür meist mehr Spielraum als ein JPEG. Das [Histogramm](handbook:histogram-and-clipping) zeigt, ob ein Teil des Fotos reinweiß geworden ist."
+		}
+	]
+}

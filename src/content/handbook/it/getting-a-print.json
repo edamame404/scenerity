@@ -1,8 +1,10 @@
 {
-	"_source": "83a1b1435e2b",
+	"_source": "b5ecd204f02e",
 	"title": "Far stampare una foto",
 	"summary": "Quanto grande si può stampare una foto dipende dai suoi pixel e da quanto vicino sta chi guarda. Un laboratorio può anche tagliare una striscia sottile ai bordi, e una piccola stampa di prova mostra il risultato prima di quella grande.",
 	"figures.wing.caption": "Un grande disegno a carboncino sulla parete di una galleria, visto da lontano, con una persona mossa che passa davanti. Da qui chi guarda abbraccia l’immagine intera. Chi gli sta proprio davanti può cercare le linee più sottili.",
+	"figures.dots.alt": "Il muso di un gatto fatto di piccoli punti rotondi azzurri, rosa, gialli e neri. Una sottile cornice rossa segna un quadratino su una parte di un occhio e sul pelo accanto. Lo stesso quadrato è mostrato molto più grande in basso a destra, dove si distinguono i singoli punti, alcuni dei quali sovrapposti.",
+	"figures.dots.caption": "Il muso di un gatto fatto di punti di quattro colori: ciano (un azzurro), magenta (un rosa che tende al viola), giallo e nero. Il quadrato con una parte dell’occhio è mostrato più grande in basso a destra. L’autore di questa immagine ha imitato al computer i punti di una macchina da stampa.",
 	"figures.trim.steps.0.label": "Foto intera",
 	"figures.trim.steps.0.alt": "Una lampada arancione fatta di paralumi rotondi sovrapposti, vista dal basso. Una striscia sottilissima di soffitto separa il paralume più grande dal bordo superiore della foto.",
 	"figures.trim.steps.0.note": "Il paralume più grande finisce appena sotto il bordo superiore.",

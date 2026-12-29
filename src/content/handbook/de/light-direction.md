@@ -31,6 +31,8 @@ Das Auge nimmt gern an, dass Licht von oben kommt. Stellen Sie ein Foto von Krat
 
 **Licht von unten** (Unterlicht) kehrt das um. Die Unterseiten sind hell, und Schatten gehen nach oben. Draußen ist es meist Licht, das Boden oder Wasser zurückwerfen. Drinnen kann es eine Kerze oder ein Bildschirm auf einem Tisch sein. Joseph Wright malte [eine nächtliche Szene im Licht einer einzigen Kerze](https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump), die zwischen den Menschen verborgen auf dem Tisch steht.
 
+[[candle]]
+
 **Licht von hinten** (Gegenlicht) lässt die Seite, die Sie sehen, im Schatten. Ein fester Gegenstand kann zu einem dunklen Umriss werden (Silhouette). Blätter, Haare, dünner Stoff und Wasser können leuchten oder einen hellen Rand bekommen (Lichtsaum).
 
 [[behind]]

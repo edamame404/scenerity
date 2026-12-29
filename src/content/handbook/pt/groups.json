@@ -1,5 +1,5 @@
 {
-	"_source": "05bdfd428bef",
+	"_source": "394e6694faa1",
 	"title": "Grupos, números ímpares e proximidade",
 	"summary": "Coisas próximas ou parecidas são vistas como um grupo só. A regra dos ímpares teve um teste grande, com comida em um prato, e não foi confirmada nele.",
 	"figures.close.items.0.label": "Três cisnes",
@@ -19,5 +19,7 @@
 	"figures.hearts.steps.1.alt": "A mesma parede com o quadro deslocado para a esquerda. Restam só o coração creme e o azul, e o azul está quase na borda direita.",
 	"figures.hearts.steps.1.note": "O coração vermelho está fora do quadro. O espaço entre os corações é pequeno, por isso o azul agora está quase na borda.",
 	"figures.hearts.edit": "dois cortes da mesma foto, do mesmo tamanho. Cada um conserva 21% da foto publicada.",
-	"figures.hearts.caption": "Três corações e dois. O número não é a única mudança, porque os corações também se deslocam para a direita e um pedaço de parede sem corações aparece à esquerda."
+	"figures.hearts.caption": "Três corações e dois. O número não é a única mudança, porque os corações também se deslocam para a direita e um pedaço de parede sem corações aparece à esquerda.",
+	"figures.scallops.alt": "Oito pratos brancos em duas fileiras, com quatro vieiras seladas na frigideira em cada prato de cima e três em cada prato de baixo. As colunas estão marcadas de A a D. Em A e B, as vieiras formam uma linha vertical; em C e D, um grupo solto. Os pratos são quadrados em A e C e redondos em B e D.",
+	"figures.scallops.caption": "As imagens do primeiro experimento. As pessoas compararam o prato de cima e o de baixo de uma mesma coluna, e três ganhou apenas na coluna B. As vieiras e os pratos foram fotografados e depois combinados no computador."
 }

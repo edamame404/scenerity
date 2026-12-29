@@ -13,5 +13,9 @@
 	"figures.city.caption": "Trois photos d’une même vue, prises à quelques secondes d’intervalle. La ligne en pointillé marque l’endroit où les collines lointaines rejoignent le ciel, au bord gauche ; plus à droite, un nuage les couvre. L’appareil a aussi un peu tourné sur le côté. La version basse est moins nette, et la version haute est plus claire.",
 	"figures.middle.caption": "La ligne de la rive lointaine passe presque exactement au milieu. La personne qui nage est dans la moitié du bas, les montagnes et le ciel dans celle du haut.",
 	"figures.wave.caption": "Ici, le bord lointain de l’eau n’est qu’à 8 % de la hauteur en partant du haut. Presque toute l’image verticale appartient à la mer.",
-	"_source": "ecf212f4f1e1"
+	"figures.reflection.alt": "Une vieille photo brunâtre, verticale. Des rochers abrupts et de grands arbres se dressent derrière une bande de rive claire. En bas, l’eau calme montre les mêmes rochers et les mêmes arbres à l’envers.",
+	"figures.reflection.caption": "Ici, les arbres et les rochers cachent l’horizon. Le bord lointain de l’eau se trouve un peu au-dessous du milieu de la photo, et l’eau répète les rochers jusqu’à leur sommet.",
+	"figures.monet.alt": "Un tableau représentant une mer agitée, verte et bleue, avec des rochers sombres. À gauche, une haute falaise au sommet plat. Une ligne en pointillé suit l’horizon de la mer et aussi le haut de la falaise.",
+	"figures.monet.caption": "Le tableau de l’étude, avec l’horizon là où Monet l’a placé. La ligne en pointillé est posée sur l’horizon, à 15 % de la hauteur en partant du haut. Le sommet plat de la falaise, à gauche, est presque à la même hauteur.",
+	"_source": "06789c40acd8"
 }

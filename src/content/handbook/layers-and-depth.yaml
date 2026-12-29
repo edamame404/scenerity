@@ -60,10 +60,26 @@ figures:
     caption:
       en: Haze over a valley. On a scale from 0 to 100, the light and dark parts of the reeds lie about 42 apart, and those of the valley about 14. The colour in the box on the reeds is about nine times as strong. Measured on the published photo, leaving out the lightest and the darkest 5 percent. The low sun and the film may account for part of the difference.
       uk: Серпанок над долиною. На шкалі від 0 до 100 світле й темне в очереті відрізняються приблизно на 42, а в долині приблизно на 14. Колір у рамці на очереті сильніший приблизно в дев’ять разів. Виміряно на опублікованому фото без 5 відсотків найсвітлішого й 5 відсотків найтемнішого. Частину різниці могли дати низьке сонце й плівка.
+  painted-distance:
+    kind: photo
+    image: work:antwerp-saint-jerome-landscape
+    alt: { en: "A wide painted landscape seen from above. In front are brown ground and rocks, where a half-naked old man kneels beside a stone table with an open book. Behind them lie green hills, villages and a winding river, and further away a blue shore, a bay with ships and very pale mountains.", uk: "Широкий намальований краєвид, вигляд згори. Спереду коричнева земля й скелі, там напівголий старий стоїть на колінах біля кам’яного стола з розгорнутою книжкою. За ними зелені пагорби, села й звивиста річка, а ще далі синій берег, затока з кораблями й дуже бліді гори." }
+    caption:
+      en: "In this painting from the 16th century colour and lightness change with distance. The ground in front is brown, the land behind it is green and the far shore is blue. The mountains at the horizon are almost as light as the clouds above them."
+      uk: "На цій картині XVI століття колір і світлість змінюються з відстанню. Земля спереду коричнева, місцевість за нею зелена, а дальній берег синій. Гори на обрії майже такі самі світлі, як хмари над ними."
+  depth-map:
+    kind: photo
+    image: work:pixelpirate-depth-map
+    alt: { en: "A square room seen from the front in shades of grey. The walls, floor and ceiling are white at the front edge and darken towards the black back wall. A low block in front is light grey, a tall one behind it is medium grey.", uk: "Квадратна кімната, вигляд спереду у відтінках сірого. Стіни, підлога й стеля біля переднього краю білі й темнішають до чорної задньої стіни. Низький блок спереду світло-сірий, високий за ним середньо-сірий." }
+    caption:
+      en: "A depth map of a room with two blocks. The near block is light, the farther one is darker and the back wall is black. A computer program drew this map from a model of the room, so it is no estimate from a photo."
+      uk: "Карта глибини кімнати з двома блоками. Ближній блок світлий, дальший темніший, а задня стіна чорна. Цю карту комп’ютерна програма намалювала за моделлю кімнати, тож це не оцінка за фото."
 sources:
   - { name: "Depth perception, Wikipedia (overlap, size, texture, haze, height)", url: "https://en.wikipedia.org/wiki/Depth_perception" }
   - { name: "Texture gradient, Wikipedia", url: "https://en.wikipedia.org/wiki/Texture_gradient" }
+  - { name: "Art Institute of Chicago: Landscape with the Penitent Saint Jerome", url: "https://www.artic.edu/artworks/111453" }
   - { name: "O'Shea, Blackburn and Ono 1994: contrast as a depth cue (summary read)", url: "https://researchportal.scu.edu.au/esploro/outputs/journalArticle/Contrast-as-a-depth-cue/991012820590902368" }
   - { name: "Rempel, Heidrich and Mantiuk 2011: contrast and perceived depth, 10 and 11 people", url: "https://www.cl.cam.ac.uk/~rkm38/pdfs/rempel11rc.pdf" }
   - { name: "Palmer Lab, Berkeley: height in the picture and distance to the horizon", url: "https://palmerlab.berkeley.edu/spatial.html" }
+  - { name: "Pixelpirate, 2026: depth map of a Cornell box, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Depth_map_of_a_Cornell_box.png" }
   - { name: "Depth Anything 3: a program that estimates depth from a photo", url: "https://github.com/ByteDance-Seed/Depth-Anything-3" }

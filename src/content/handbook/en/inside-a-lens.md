@@ -28,6 +28,8 @@ Glass sends back a little of the light that falls on it. Zeiss gives 4 to 10 per
 
 A very thin layer on the glass (coating) weakens the reflections. Several layers do more: with three, Zeiss calculates less than 0.4 percent for each surface. What is still reflected often looks purple or green.
 
+[[glasses]]
+
 Alexander Smakula, who grew up in Ukraine, developed such a coating at Zeiss. It was patented in 1935. By 1950 all Zeiss lenses had one, and since 1972 all its camera lenses have had several layers.
 
 Zeiss also built one 21 mm lens without any coating, to compare. It has 26 surfaces that touch air. It needed about four times as much light as the coated one (two stops), and a photo of a candle was covered with bright spots. This is a maker's test of its own product.

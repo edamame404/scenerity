@@ -37,3 +37,9 @@
   X-Robots-Tag: noindex
 /:lang/handbook/search.json
   X-Robots-Tag: noindex
+
+# The table of books, for the list in the article about books.
+/handbook/books.json
+  X-Robots-Tag: noindex
+/:lang/handbook/books.json
+  X-Robots-Tag: noindex

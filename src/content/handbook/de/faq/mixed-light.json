@@ -1,0 +1,25 @@
+{
+	"_source": "814bf4bcc901",
+	"items": [
+		{
+			"q": "Warum ist ein Teil meines Fotos orange und ein anderer blau?",
+			"a": "Auf dem Foto treffen zwei Arten von Licht zusammen, zum Beispiel eine orange Lampe und bläuliches Licht vom Fenster. Der Weißabgleich hat eine Einstellung für das ganze Bild, mindestens eines der Lichter behält also seine Tönung. Ihre Augen passen sich an, deshalb sieht ein Blatt weißes Papier für Sie an beiden Stellen weiß aus."
+		},
+		{
+			"q": "Wie passe ich den Blitz an die Lampen im Zimmer an?",
+			"a": "Befestigen Sie eine orange Folie (Farbfilterfolie) vor dem Blitz, dann kommt seine Farbe näher an die der Lampe. Bei Nikon steht die Einstellung für Blitzlicht für etwa 5400 Kelvin und die für Glühlampen für etwa 3000. Kelvin ist die Zahl für die Farbe von Licht, und eine niedrigere bedeutet mehr Orange. Mit der Folie bleibt weniger Licht für das Foto."
+		},
+		{
+			"q": "Soll ich den Weißabgleich auf die Lampe oder auf das Fenster einstellen?",
+			"a": "Das hängt davon ab, welches Licht einfach weiß aussehen soll. Stimmen Sie ihn auf die Lampe ab, werden Dinge am Fenster blau. Stimmen Sie ihn auf das Fenster ab, leuchtet die Lampe gelb oder orange. In einer Studie von 2016 mit 39 Personen fielen fast 80 Prozent der Entscheidungen auf die Fassung, die auf das Außenlicht abgestimmt war und in der das Zimmer warm blieb."
+		},
+		{
+			"q": "Kann ich zwei Lichtfarben in einem Foto korrigieren?",
+			"a": "Ja, in manchen Bearbeitungsprogrammen können Sie den Weißabgleich nur für einen [ausgewählten Bereich](handbook:local-edits) einstellen, darktable gehört dazu. Das braucht Zeit. Wo sich die beiden Lichter auf einer Wand oder einem Gesicht mischen, kann die Grenze des ausgewählten Bereichs zu sehen sein."
+		},
+		{
+			"q": "Warum verschwinden unter gelben Straßenlampen die Farben?",
+			"a": "Alte Natriumdampf-Niederdrucklampen geben fast nur eine einzige Farbe ab, ein gelbes Orange. Ein blauer und ein grüner Mantel unterscheiden sich dann vor allem in der Helligkeit. Der Weißabgleich kann diese Farben nicht zurückholen, denn das Licht enthielt sie nicht."
+		}
+	]
+}

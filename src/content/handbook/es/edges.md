@@ -10,6 +10,8 @@ El encuadre acaba en algún sitio, y a cada cosa que está cerca del borde le pa
 
 **Un corte claro.** La cosa sigue fuera de la foto. Parece más grande que el encuadre, y una parte queda para la imaginación.
 
+[[moulin-rouge]]
+
 **Un roce.** Dos líneas se encuentran en un punto o corren juntas. Cuesta más ver si la cosa termina ahí o continúa. Algunas guías proponen evitarlo moviendo un poco la cámara hacia arriba, hacia abajo o hacia un lado.
 
 [[gull]]

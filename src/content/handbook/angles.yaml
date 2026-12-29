@@ -57,7 +57,23 @@ figures:
     caption:
       en: One photo in three frame shapes, with the lines from corner to corner. The bar slants the same in all three, and the frame around it changes.
       uk: Одне фото у трьох форматах і лінії з кута в кут. Перекладина в усіх трьох нахилена однаково, змінюється кадр навколо неї.
+  squares:
+    kind: photo
+    image: work:mach-two-squares
+    alt: { en: "Two squares of about the same size, drawn in thin black line. The left one stands on a side, the right one on a corner.", uk: "Два квадрати приблизно однакового розміру, накреслені тонкою чорною лінією. Лівий стоїть на стороні, правий на куті." }
+    caption:
+      en: "The two squares in a book by the physicist Ernst Mach. Each has four right angles, and the sides of both are about equally long. The right one is turned by about 45 degrees."
+      uk: "Два квадрати з книжки фізика Ернста Маха. У кожного чотири прямі кути, а сторони обох приблизно однакової довжини. Правий повернуто приблизно на 45 градусів."
+  mondrian:
+    kind: photo
+    image: work:mondrian-red-yellow-blue
+    alt: { en: "An almost square abstract painting. Black bars, level and upright, divide it into a large pale field and smaller fields in red, yellow, blue and pale grey along the edges.", uk: "Майже квадратна абстрактна картина. Чорні смуги, горизонтальні й вертикальні, ділять її на велике світле поле і менші поля вздовж країв: червоні, жовте, синє та світло-сірі." }
+    caption:
+      en: "A painting by Piet Mondrian from 1927. All its black bars run parallel to the edges. The summary of the study does not name the eight paintings, so this one may not be among them."
+      uk: "Картина Піта Мондріана 1927 року. Усі чорні смуги на ній ідуть паралельно краям. У стислому викладі дослідження не названо, які вісім картин показували, тож цієї серед них могло й не бути."
 sources:
   - { name: "Angle, Wikipedia", url: "https://en.wikipedia.org/wiki/Angle" }
   - { name: "Oblique effect, Wikipedia", url: "https://en.wikipedia.org/wiki/Oblique_effect" }
   - { name: "Latto, Brain and Kelly 2000: An oblique effect in aesthetics (abstract)", url: "https://journals.sagepub.com/doi/10.1068/p2352" }
+  - { name: "Ernst Mach, The Analysis of Sensations, 1914, page 106", url: "https://archive.org/details/analysisofsensat00machuoft/page/106/mode/1up" }
+  - { name: "Cleveland Museum of Art: Mondrian, Composition with Red, Yellow, and Blue", url: "https://clevelandart.org/art/1967.215" }

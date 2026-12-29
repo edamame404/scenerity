@@ -1,6 +1,6 @@
 ## O que é a fotografia em preto e branco
 
-Uma foto em preto e branco (monocromática) conserva o quanto cada coisa é clara e deixa a cor de fora. A câmera ou o programa de edição precisa decidir em que cinza cada cor se transforma.
+Uma foto em preto e branco (monocromática) conserva o quanto cada coisa é clara e deixa a cor de fora. A câmera ou o programa de edição precisa decidir em que cinza cada cor se transforma, e você pode mudar isso com um filtro colorido.
 
 Para a maioria das pessoas, vermelho e verde são muito diferentes. Em cinza, os dois podem ficar iguais, e então só os contornos, a textura e as sombras os separam.
 
@@ -21,9 +21,13 @@ Os manuais das câmeras descrevem assim os filtros mais comuns:
 
 **O contraste.** Sem as cores, a diferença entre claro e escuro passa a ter mais peso na imagem. Aumentar o contraste também faz o efeito do filtro parecer mais forte. Há mais sobre isso em [claro, escuro e contraste](handbook:light-and-dark).
 
-**A tonalidade.** Uma única cor pode ser aplicada sobre todos os cinzas (viragem). A marrom é conhecida como sépia, e algumas câmeras também oferecem azul e outras cores.
+**A tonalidade.** Uma única cor pode ser aplicada sobre todos os cinzas (viragem).
 
 [[tint]]
+
+O marrom é conhecido como sépia, e algumas câmeras também oferecem azul e outras cores.
+
+[[acropolis]]
 
 ## O que isso custa
 

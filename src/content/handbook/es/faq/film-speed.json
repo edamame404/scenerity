@@ -1,0 +1,21 @@
+{
+	"_source": "cb5ff5595bde",
+	"items": [
+		{
+			"q": "¿Puedo usar un carrete de ISO 400 en un día de sol?",
+			"a": "Sí, si tu cámara tiene un tiempo lo bastante corto o una abertura lo bastante pequeña. Para sol con sombras marcadas, [la ficha de Kodak para Portra 400](https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf) da 1/500 de segundo a f/11. Si el tiempo más corto de tu cámara es 1/250, la abertura para la misma luz es f/16."
+		},
+		{
+			"q": "¿Qué diferencia hay entre un carrete de ISO 200 y uno de ISO 400?",
+			"a": "La película de ISO 400 necesita la mitad de luz, es decir, un paso menos. Con la misma abertura, el tiempo puede ser la mitad de largo, por ejemplo 1/500 de segundo donde ISO 200 necesita 1/250. Con un número más alto, el grano suele ser más fuerte. Los propios valores de Kodak muestran una excepción: en una copia de 4 por 6 pulgadas, Gold 200 tiene 44 y Portra 400 tiene 37, y un número más bajo significa que se ve menos el grano."
+		},
+		{
+			"q": "¿Qué pasa si pongo mal la ISO en una cámara analógica?",
+			"a": "El fotómetro mide entonces para otra película, así que cada foto recibe demasiada luz o demasiado poca. Si el número era demasiado alto, quizá un laboratorio pueda revelar todo el carrete durante más tiempo (forzarlo), así que dile qué valor estaba puesto. Para carretes de HP5 Plus expuestos por error a entre 50 y 200, Ilford da tiempos de revelado y prevé negativos utilizables, de menor calidad que los normales."
+		},
+		{
+			"q": "¿Puedo cambiar la ISO a mitad del carrete?",
+			"a": "Puedes girar el dial, pero el carrete se revela entero, así que un cambio en el revelado afecta a todas las fotos. Por eso Ilford aconseja usar un solo valor desde la primera foto hasta la última. El dial solo le dice al fotómetro qué película hay puesta, y la sensibilidad de la propia película sigue siendo la misma. Una cámara digital te deja cambiar la [ISO](handbook:iso) en cada foto."
+		}
+	]
+}

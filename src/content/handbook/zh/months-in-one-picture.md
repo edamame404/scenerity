@@ -2,6 +2,8 @@
 
 太阳轨迹摄影（solargraphy，也写作 solarigraphy），是把太阳划过天空的路线记录在一张画面里。相机通常是一个饮料罐，上面有一个极小的孔，没有镜头（针孔相机）。里面放一张黑白相纸。罐子在同一个地方放几天或几个月。
 
+[[sun-paths]]
+
 强光不需要显影液，就能让这种相纸自己变黑。这个过程很慢，正适合这么长的曝光。每个晴天都会添上一条线。静止不动的楼房和树木也会显现出来。
 
 [[moment]]
@@ -45,7 +47,7 @@
 - 进水是常见的问题。在一座天文台，画面常常被潮气毁掉，相纸也卷了起来。
 - 教程说，人不会留下痕迹，除非在整个曝光过程中一直不动。
 
-2020 年，赫特福德大学（University of Hertfordshire）报道了来自那座天文台的一张画面，认为它是有史以来曝光时间最长的。雷吉娜·瓦尔肯博格（Regina Valkenborgh）在 2012 年装上了一个啤酒罐，后来它被忘在了那里。画面上有 2953 道弧线，跨越八年零一个月。
+2020 年，赫特福德大学（University of Hertfordshire）报道了来自那座天文台的一张画面，认为它是有史以来曝光时间最长的。[雷吉娜·瓦尔肯博格（Regina Valkenborgh）](https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can)在 2012 年装上了一个啤酒罐，后来它被忘在了那里。画面上有 2953 道弧线，跨越八年零一个月。
 
 ## 可以试试
 

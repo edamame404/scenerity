@@ -24,9 +24,13 @@ Das hängt von der Jahreszeit ab und davon, wie weit nördlich oder südlich Sie
 
 **Hohe Sonne.** Die Schatten sind kurz und liegen unter den Dingen. An einem klaren Tag ist das Licht stark und der Unterschied zwischen Sonne und Schatten groß. Die Helligkeit ändert sich langsam: Bei einer Sonnenhöhe von 60 Grad bekommt ebener Boden nur etwa doppelt so viel Licht wie bei 30 Grad ([Tabelle für klaren Himmel](https://stjarnhimlen.se/comp/radfaq.html)).
 
-**Tiefe Sonne.** Das Licht kommt von der Seite, dadurch werden Schatten länger, und Oberflächenstrukturen treten hervor. Es hat einen weiteren Weg durch die Luft hinter sich, die einen großen Teil des Blaus herausnimmt, und die Farbe wird wärmer. Steht die Sonne bei 10 Grad, geht das Licht durch [5,6-mal so viel Luft](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) wie von senkrecht oben. Auch die direkte Sonne ist schwächer, das Licht vom Himmel füllt die Schatten deshalb stärker, und der [Kontrast sinkt](https://en.wikipedia.org/wiki/Golden_hour_(photography)). Die Zeit kurz nach Sonnenaufgang und vor Sonnenuntergang heißt goldene Stunde. André Kertész nutzte eine so tiefe Sonne auf [einem Dorffoto von 1924](https://clevelandart.org/art/2021.114).
+**Tiefe Sonne.** Das Licht kommt von der Seite, dadurch werden Schatten länger, und Oberflächenstrukturen treten hervor. Es hat einen weiteren Weg durch die Luft hinter sich, die einen großen Teil des Blaus herausnimmt, und die Farbe wird wärmer. Steht die Sonne bei 10 Grad, geht das Licht durch [5,6-mal so viel Luft](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) wie von senkrecht oben. Auch die direkte Sonne ist schwächer, das Licht vom Himmel füllt die Schatten deshalb stärker, und der [Kontrast sinkt](https://en.wikipedia.org/wiki/Golden_hour_(photography)).
 
 [[edge]]
+
+Die Zeit kurz nach Sonnenaufgang und vor Sonnenuntergang heißt goldene Stunde. André Kertész nutzte eine so tiefe Sonne auf [einem Dorffoto von 1924](https://clevelandart.org/art/2021.114).
+
+[[park]]
 
 Zwischen Häusern oder Hügeln verlässt die Sonne zuerst den Boden und zuletzt die Dächer.
 

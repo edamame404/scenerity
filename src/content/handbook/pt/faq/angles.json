@@ -1,0 +1,21 @@
+{
+	"_source": "baaea1cabc79",
+	"items": [
+		{
+			"q": "Qual é a diferença entre ângulo agudo, reto e obtuso?",
+			"a": "Um ângulo agudo tem menos de 90 graus, um reto tem exatamente 90, e um obtuso tem entre 90 e 180. Uma volta completa tem 360 graus. Os dois ponteiros do relógio nesta página estão a cerca de 56 graus um do outro, portanto o ângulo deles é agudo."
+		},
+		{
+			"q": "Por que um canto reto aparece torto na minha foto?",
+			"a": "Um canto que é reto na cena só é reto na foto quando você olha para ele bem de frente. De lado ou de baixo, ele fica mais fechado ou mais aberto. A placa amarela nesta página mostra isso: de mais longe, um dos cantos dela mede cerca de 97 graus, e de mais perto e de baixo o mesmo canto mede cerca de 113."
+		},
+		{
+			"q": "Como medir o ângulo de uma linha em uma foto?",
+			"a": "Compare a linha com a borda do quadro: uma linha horizontal tem 0 graus, e uma vertical, 90. A linha de canto a canto dá outra referência, 33,7 graus em uma foto 3:2. Para um canto que parece reto, encoste uma folha de papel na tela e veja a que distância o canto está dos 90 graus."
+		},
+		{
+			"q": "O ângulo em uma foto é a mesma coisa que o ângulo da câmera?",
+			"a": "Não, aqui o ângulo é entendido como na geometria: o quanto uma linha está girada em relação a outra. O ângulo da câmera diz se ela olha para o assunto de baixo para cima, na horizontal ou de cima para baixo, e disso trata o artigo sobre [altura e ângulo da câmera](handbook:camera-height). Os dois estão ligados, porque um novo lugar para a câmera muda os ângulos na foto."
+		}
+	]
+}

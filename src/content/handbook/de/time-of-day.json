@@ -1,5 +1,5 @@
 {
-	"_source": "7e7db4ff61d4",
+	"_source": "87869431c75d",
 	"title": "Licht bei Tag und Nacht",
 	"summary": "Eine tiefe Sonne gibt lange Schatten und wärmere Farben, Wolken machen das Licht gleichmäßiger, und nachts übernehmen die Lampen. Für die goldene Stunde gibt es keine einheitliche Definition.",
 	"figures.shadows.items.0.label": "Kurzer Schatten",
@@ -8,6 +8,8 @@
 	"figures.shadows.items.1.note": "Der Schatten reicht von den Füßen bis zum rechten Rand des Weges. Auch Schatten von außerhalb des Bildes ziehen sich über den Weg.",
 	"figures.shadows.caption": "Je höher die Sonne steht, desto kürzer ist der Schatten desselben Gegenstands. Es sind zwei verschiedene Orte, und bei keinem wurde die Uhrzeit notiert.",
 	"figures.edge.caption": "Der Himmel ist oben blass blauviolett und über den Hügeln fast weiß. Er ist viel heller als der Boden, der fast schwarz geworden ist. Die Tageszeit wurde nicht notiert.",
+	"figures.park.alt": "Ein altes bräunliches Foto, von oben aufgenommen. Ein Mann und eine Frau gehen auf einem hellen Weg zwischen einem Rasen und einem See, nahe bei einer großen Weide. Ihre Schatten und der Schatten des Stamms ziehen sich den Weg entlang zur unteren linken Ecke hin.",
+	"figures.park.caption": "Ein Park in Los Angeles um 1919, fotografiert von Taizo Kato. Die Schatten der beiden Menschen und des Baumstamms reichen weit den Weg entlang, das deutet auf eine tiefe Sonne hin. Die Uhrzeit ist nicht bekannt.",
 	"figures.street.caption": "Auf einem Teil der oberen Stockwerke liegt Sonne, der untere Teil des Hauses ist im Schatten. Die Linie folgt einem Teil der Grenze dazwischen. Die Tageszeit wurde nicht notiert.",
 	"figures.blue.caption": "Der Himmel ist tiefblau und noch heller als die Häuser, die fast schwarz sind. Die Lampen leuchten schon hell. Die Uhrzeit wurde nicht notiert, und die Farbe auf einem Foto beweist sie nicht.",
 	"figures.clouds.caption": "Kleine Wolken tief am Himmel haben eine warme Farbe, und das Glas spiegelt einige davon. Direkte Sonne ist auf den Gebäuden nicht zu sehen. Die Tageszeit wurde nicht notiert.",

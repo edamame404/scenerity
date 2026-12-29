@@ -1,0 +1,21 @@
+{
+	"_source": "afbdbee29f11",
+	"items": [
+		{
+			"q": "Quem inventou a regra dos terços?",
+			"a": "O nome foi escrito pela primeira vez por John Thomas Smith, no livro Remarks on Rural Scenery, de 1797. Ele partiu de uma observação do pintor Joshua Reynolds sobre o claro e o escuro em uma imagem e a estendeu a uma paisagem dividida em um terço e dois terços. Entre os exemplos dele estão céu, água e terra. Em 1845, George Field respondeu, em um livro sobre cor, que isso não fornece uma lei geral."
+		},
+		{
+			"q": "Por que a regra dos terços funciona?",
+			"a": "Se ela funciona é uma questão em aberto, porque os estudos não concordam entre si. A ideia é que um assunto sobre as linhas dá à imagem mais tensão e interesse do que um no centro. Já em testes com imagens de uma única coisa, as pessoas escolheram o centro, e um estudo com fotos bem avaliadas deu à regra, no máximo, um papel pequeno. Quando muitas pessoas cortaram 68 fotos, elas seguiram os terços com mais constância do que outras duas orientações."
+		},
+		{
+			"q": "A regra dos terços serve para retratos?",
+			"a": "Sim, ela é muito usada com pessoas. É comum colocar o corpo ao longo de uma linha vertical e os olhos em uma linha horizontal. Quando a pessoa olha para um lado, a maior parte do espaço extra costuma ficar desse lado, e o artigo sobre [espaço à frente](handbook:room-ahead) mostra o que esse espaço muda."
+		},
+		{
+			"q": "Dá para usar a regra dos terços depois que a foto foi tirada?",
+			"a": "Sim, cortando a foto. Ligue a grade na ferramenta de corte e corte o quadro até que o assunto fique em uma linha. Isso custa pixels, os pontinhos que formam uma foto: cada corte da folha nesta página conserva 30% deles. Na hora de fotografar, você vira um pouco a câmera e não perde nada."
+		}
+	]
+}

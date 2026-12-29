@@ -1,0 +1,21 @@
+{
+	"_source": "0c88f0a614b3",
+	"items": [
+		{
+			"q": "Wie funktioniert der Porträtmodus?",
+			"a": "Das Programm findet das Motiv, schätzt, wie weit alles andere entfernt ist, und zeichnet die fernen Teile stärker weich. Diese Schätzung heißt Tiefenkarte. Manche Programme trennen nur eine Person vom Rest und zeichnen den Rest weich. Die [Schärfentiefe](handbook:depth-of-field) der Kamera selbst braucht keine Schätzung, muss aber vor der Aufnahme gewählt werden."
+		},
+		{
+			"q": "Warum macht der Porträtmodus Haare oder Brillen unscharf?",
+			"a": "Das Programm schätzt die Entfernung nur, deshalb können feine Dinge auf der falschen Seite der Grenze landen. Dünne Zweige und die Lücken zwischen Fingern haben dasselbe Problem. Auf einem iPhone können Sie die Unschärfe nachträglich abschwächen oder den Effekt für dieses Foto abschalten."
+		},
+		{
+			"q": "Wie entferne ich dunkle Ecken aus einem Foto?",
+			"a": "Ein Bearbeitungsprogramm kann die Ecken mit dem Regler für die Vignette aufhellen, also mit demselben, der sie abdunkelt. Dunkle Ecken können vom Objektiv selbst kommen, wie der Artikel [Was das Objektiv hinzufügt](handbook:lens-traits) erklärt. Auch wenn Sie die Ränder abschneiden, fällt der dunkelste Teil weg. Werden die Ecken heller als die Mitte, können sie wie blasser Nebel aussehen."
+		},
+		{
+			"q": "Lenkt eine Vignette den Blick in die Bildmitte?",
+			"a": "Dieser Rat stammt aus der Praxis, und es wurde keine Studie gefunden, die das gemessen hat. Unschärfe wurde untersucht: In einer Arbeit von 2013 sahen Menschen früher und öfter auf eine scharfe Stelle als auf eine unscharfe. Dunkle Ecken verdunkeln auch, was dort steht, zum Beispiel ein Gesicht am Rand einer Gruppe."
+		}
+	]
+}

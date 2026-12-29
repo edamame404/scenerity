@@ -1,0 +1,25 @@
+{
+	"_source": "13c150c2b6b1",
+	"items": [
+		{
+			"q": "Qual é a diferença entre full frame e APS-C?",
+			"a": "O APS-C é o sensor menor. O full frame tem cerca de 36 por 24 mm, o tamanho de uma imagem em filme de 35 mm. O tamanho do APS-C depende do fabricante: 23,5 por 15,6 mm na Fujifilm X-T3 e cerca de 22,2 por 14,8 mm em muitas câmeras Canon. O sensor da X-T3 tem cerca de 42% da área do full frame. Como isso muda a vista está em [distância e distância focal](handbook:distance-and-focal-length)."
+		},
+		{
+			"q": "Por que se chama filme de 35 mm se a imagem tem 24 por 36 mm?",
+			"a": "Os 35 mm são a largura da tira inteira, incluindo os furos. A imagem fica entre as duas fileiras de furos, por isso tem só 24 mm de altura, e ao longo da tira ela tem 36 mm de comprimento."
+		},
+		{
+			"q": "Quantos megapixels tem um filme de 35 mm?",
+			"a": "Não há uma resposta única. Roger Clark, que comparou imagens em filme e digitais, fala em cerca de 10 a 16 megapixels para o filme slide Fujichrome Velvia e chama esses números de imprecisos. Outros filmes têm outros números, que ele compara no [resumo dele](https://clarkvision.com/articles/film.vs.digital.summary1/)."
+		},
+		{
+			"q": "Quantas fotos uma câmera de meio quadro faz em um rolo?",
+			"a": "Cerca do dobro do que diz a caixa, porque duas imagens verticais de 18 por 24 mm cabem no espaço de uma. Isso dá cerca de 72 em um rolo de 36 (cálculo nosso). Cada negativo tem a metade da área, por isso é mais ampliado para uma cópia do mesmo tamanho, e o grão aparece mais."
+		},
+		{
+			"q": "O sensor digital de médio formato é do tamanho do filme de médio formato?",
+			"a": "Em geral, ele é menor. Um sensor comum tem 43,8 por 32,9 mm, cerca de 1,7 vez a área do full frame. Uma imagem 6×6 em filme 120 tem cerca de 56 por 56 mm, 3,6 vezes essa área."
+		}
+	]
+}

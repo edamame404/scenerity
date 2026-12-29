@@ -44,6 +44,8 @@ Dans [une étude de 1987](https://doi.org/10.3758/bf03197032), les personnages d
 
 [Dans une troisième, 84 étudiants](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00306/full) devaient deviner la taille d’une personne vue par webcam. Ils l’ont estimée plus grande d’environ 4 centimètres quand la caméra était basse que quand elle était haute. Lors de 42 conversations vidéo suivies d’un jeu où l’on pouvait gagner de l’argent, 67 % des personnes montrées d’en bas ont choisi l’option qui leur rapportait le plus, contre 38 % de leurs partenaires montrés d’en haut. Quand on comptait par paires, le résultat était moins certain.
 
+[[webcam]]
+
 Aucune des études lues ici ne portait sur des bâtiments ou des paysages. Dans [un mémoire d’étudiant de 2017](https://digital.sandiego.edu/honors_theses/42/), des plats photographiés de biais ont été jugés plus appétissants et plus attrayants que vus de dessus. Les photos prises de dessus faisaient paraître la marque plus moderne. Seul le résumé a été lu, et il ne dit pas combien de personnes ont participé.
 
 ## À essayer

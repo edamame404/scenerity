@@ -1,5 +1,5 @@
 {
-	"_source": "12a168feb0cd",
+	"_source": "c951fc8e02cf",
 	"title": "Tempo di scatto e movimento",
 	"summary": "Per quanto tempo la fotocamera raccoglie la luce. Un tempo breve ferma il movimento e lascia entrare meno luce; con un tempo lungo le cose in movimento lasciano scie.",
 	"figures.birds.items.0.alt": "Un gabbiano bianco visto da vicino contro un cielo grigio. L’ala più lontana è una scia morbida in cui non si distinguono le piume, e le zampe rosse hanno i contorni sdoppiati. L’occhio e il becco si distinguono meglio.",
@@ -19,5 +19,12 @@
 	"figures.pond.steps.2.note": "I riflessi sono diventati veli bianchi. Le foglie a destra si sono mosse poco e conservano il loro contorno.",
 	"figures.pond.caption": "Uno stagno fotografato tre volte nel giro di sei secondi. È stato cambiato solo il tempo, perciò ogni foto è anche più chiara della precedente. Tra una e l’altra l’acqua, i pesci e l’inquadratura si sono spostati un po’.",
 	"figures.dog.caption": "Una sola foto, un solo tempo per tutto quello che contiene. La testa è mossa in senso laterale, mentre i riccioli sul petto e sulle zampe anteriori si distinguono ancora.",
+	"figures.cyclist.alt": "Ciclista da corsa con il corpo molto piegato su una bicicletta azzurra, di profilo. Il casco, la maglia e il telaio sono nitidi, le gambe e le scarpe sono mosse, e il muro e la strada sono strisce orizzontali.",
+	"figures.cyclist.caption": "Ciclista da corsa a 1/35 di secondo, con la fotocamera che gira seguendo il movimento. Il casco, la maglia e il telaio della bicicletta conservano i dettagli. Le gambe girano anche con i pedali, quindi sono mosse.",
+	"figures.bluebells.items.0.label": "Fotocamera ferma, 1/40 di secondo",
+	"figures.bluebells.items.0.alt": "Un bosco in primavera. I tronchi si alzano da un tappeto di fiori blu e foglie verdi, e si distinguono i singoli fiori.",
+	"figures.bluebells.items.1.label": "Fotocamera in movimento, 1/13 di secondo",
+	"figures.bluebells.items.1.alt": "Lo stesso bosco disegnato a strisce verticali morbide. I tronchi sono fasce larghe, e i fiori e le foglie si sono fusi in linee sottili blu e verdi.",
+	"figures.bluebells.caption": "Un bosco fotografato due volte nel giro di un minuto. Nella seconda foto la fotocamera si è mossa verso l’alto o verso il basso mentre l’otturatore era aperto, e questo ha allungato i fiori in linee verticali. Inoltre il tempo è circa tre volte più lungo, e l’inquadratura è un po’ diversa.",
 	"figures.mirror.caption": "La fotocamera viaggia insieme all’auto, quindi la strada e il muro a destra si trasformano in strisce, mentre lo specchietto conserva la sua forma. Il traliccio dell’alta tensione e il cartello stradale a sinistra sono più lontani e si sono spostati meno nell’inquadratura. Si distinguono le sbarre del traliccio e il numero sul cartello."
 }

@@ -62,6 +62,8 @@ Persianas, grades, folhas e rendas põem um padrão sobre o que está atrás del
 
 Embaixo das árvores, as manchas de luz muitas vezes são redondas, embora os vãos entre as folhas não sejam. Cada vão pequeno funciona como o furo de uma [câmera pinhole](handbook:pinhole-camera), e [cada mancha é uma imagem do sol](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). Em uma superfície inclinada, ela vira uma oval. Durante um eclipse parcial, as manchas [viram meias-luas](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). Um vão a 5 metros de altura dá uma mancha de cerca de 7 por 9 centímetros em chão plano, com o sol a 45 graus (cálculo nosso para um vão minúsculo). O sol avança a própria largura em cerca de dois minutos, e as manchas andam com ele.
 
+[[eclipse]]
+
 Vãos maiores, como os vidros de uma janela, conservam mais da própria forma quando a parede está perto.
 
 [[patterns]]
@@ -70,7 +72,9 @@ Vãos maiores, como os vidros de uma janela, conservam mais da própria forma qu
 
 **Em um rosto,** uma sombra pode esconder os olhos, por exemplo embaixo da aba de um chapéu, ou cortar o rosto em dois. Manchas de sol entre as folhas deixam algumas partes muito claras e outras escuras. [Um professor as evita](https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/), porque são difíceis de desfazer na edição. Elas também podem ser a razão da foto. Um passo para o lado, ou virar a cabeça, muda a divisa de lugar.
 
-**A sua própria sombra** entra no quadro com mais facilidade quando o sol está baixo atrás de você e a lente é grande-angular. Dar um passo para o lado, agachar-se, ficar dentro de outra sombra ou usar uma lente mais longa a uma distância maior pode deixá-la de fora. Lee Friedlander fez o contrário: nos anos 1960, ele [fez autorretratos](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) com sombras e reflexos evidentes, que eram tidos como erros de amador.
+**A sua própria sombra** entra no quadro com mais facilidade quando o sol está baixo atrás de você e a lente é grande-angular. Dar um passo para o lado, agachar-se, ficar dentro de outra sombra ou usar uma lente mais longa a uma distância maior pode deixá-la de fora. [Lee Friedlander](https://fundacionmapfre.org/en/art-and-culture/collections/lee-friedlander/new-york-city-04) fez o contrário: nos anos 1960, ele [fez autorretratos](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) com sombras e reflexos evidentes, que eram tidos como erros de amador.
+
+[[own]]
 
 ## Várias lâmpadas, e a noite
 

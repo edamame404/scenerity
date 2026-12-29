@@ -1,0 +1,21 @@
+{
+	"_source": "be9bf93c5394",
+	"items": [
+		{
+			"q": "Quelle est la différence entre la spirale d’or et la spirale de Fibonacci ?",
+			"a": "C’est presque la même courbe, obtenue de deux façons. La spirale d’or s’élargit régulièrement, d’environ 1,618 fois à chaque quart de tour. La spirale de Fibonacci est faite de quarts de cercle placés dans des carrés, et les côtés de ces carrés sont des nombres de Fibonacci. À chaque carré ajouté, elle se rapproche de la spirale d’or exacte. Les logiciels de retouche dessinent en général la version faite de quarts de cercle."
+		},
+		{
+			"q": "La coquille du nautile est-elle une spirale d’or ?",
+			"a": "En général non, car la plupart des coquilles de nautile s’élargissent à un rythme nettement différent de celui de la spirale d’or. Elles grandissent bien selon une spirale de la même famille, que les mathématiciens appellent logarithmique. On cite souvent aussi les galaxies en exemple, mais leurs bras ne suivent pas exactement la spirale d’or non plus."
+		},
+		{
+			"q": "Comment utiliser la spirale d’or en photo ?",
+			"a": "Placez le sujet près du centre de la spirale et cherchez dans la scène des lignes qui suivent la courbe jusqu’à lui. À la retouche, affichez la spirale dans l’outil de recadrage, si votre logiciel en a une, et faites-la passer par ses quatre positions avant de déplacer le cadre. Y adapter une photo déjà prise en coupe une partie : l’escalier sur cette page en perd environ la moitié."
+		},
+		{
+			"q": "Peut-on mettre la spirale d’or sur une photo de n’importe quel format ?",
+			"a": "Elle ne s’adapte exactement qu’à un rectangle d’or, dont le grand côté mesure 1,618 fois le petit. Dans une image d’un autre [format](handbook:aspect-ratio), les logiciels de retouche étirent la spirale. Son centre garde alors la même place en pourcentage : 27,6 % de la largeur et de la hauteur à partir d’un coin."
+		}
+	]
+}

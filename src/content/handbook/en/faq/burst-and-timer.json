@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Can a burst miss the moment I want?",
+			"a": "Yes, there are gaps between the photos of a burst. At 12 photos a second and 1/500 of a second each, the shutter is open for only about 2 percent of the time. The touch of a ball on a bat can fall between two frames. A faster burst makes the gaps shorter and leaves more files to look through."
+		},
+		{
+			"q": "How do I take a photo of myself with a camera?",
+			"a": "Put the camera on something steady and use the ten second timer, which gives you time to walk into the frame. With a remote or a phone app you choose the moment yourself without touching the camera. The timer can't react to what happens in the last second."
+		},
+		{
+			"q": "Why does my camera slow down during a burst?",
+			"a": "The camera first puts the photos into a fast memory, the buffer, and slows down when it is full. How soon that happens depends on the speed and the files. For one of its models Canon gives about 85 RAW files with a standard card at 12 photos a second, and 74 at 40 a second."
+		},
+		{
+			"q": "How do I take burst photos on an iPhone?",
+			"a": "Drag the shutter button to the left and lift your finger to stop. You can also hold the volume up button after turning on Use Volume Up for Burst in the camera settings. Later, tap the burst in the thumbnail and pick the photos you want to keep; grey dots mark the ones the phone suggests."
+		},
+		{
+			"q": "Who picks the nicer profile photo, me or a stranger?",
+			"a": "In one study the photos that strangers picked made a more favourable impression than the ones people picked of themselves. 102 students chose from 12 photos of their own face and 12 of a stranger, and other people rated the choices online. In the first experiment this held only for photos meant for work networks. In the second the difference was in trust and competence, with no clear one in attractiveness."
+		}
+	]
+}

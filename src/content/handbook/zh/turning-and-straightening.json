@@ -1,5 +1,5 @@
 {
-	"_source": "d2a123e2db0a",
+	"_source": "95a71c62b9e5",
 	"title": "旋转与拉直",
 	"summary": "旋转照片，可以让一条线变水平，也可以让它更斜。四角会被裁掉，角度越大，损失越多。",
 	"figures.lake.before.label": "网站原样",
@@ -14,5 +14,11 @@
 	"figures.corners.items.1.alt": "同样的柱子，顺时针转了 8 度并放大。右边的柱子接近竖直，左边的向右歪，下边缘只露出鸟的一点尖端。",
 	"figures.corners.edit": "顺时针旋转 8 度，并裁成原来的形状。",
 	"figures.corners.caption": "画出的框以外的部分全都没有了，画面还剩约 69%。那只飞鸟正好在框的下边缘上，所以旋转会把它切掉一部分。",
-	"figures.letters.caption": "这张照片没有翻转。如果做镜像翻转，海鸥和灯会移到右边，字也会变成反的。"
+	"figures.letters.caption": "这张照片没有翻转。如果做镜像翻转，海鸥和灯会移到右边，字也会变成反的。",
+	"figures.siblings.items.0.label": "博物馆原样",
+	"figures.siblings.items.0.alt": "椭圆形金色画框里的一张老肖像。左边坐着一个女孩，右边站着一个男孩。男孩一只手搭在女孩肩上，另一只手握着她的手，头的位置比她高。",
+	"figures.siblings.items.1.label": "镜像翻转",
+	"figures.siblings.items.1.alt": "同一张肖像的镜像。女孩现在坐在右边，站着的男孩在左边。",
+	"figures.siblings.edit": "第二张照片做了左右翻转。",
+	"figures.siblings.caption": "这张法国肖像不在那项研究里，放在这里作为例子。对这样的双人照，研究从位置更高的那个人算起，确定画面的方向。博物馆原样是从右往左，镜像翻转后是从左往右。"
 }

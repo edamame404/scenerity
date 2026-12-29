@@ -13,6 +13,10 @@ Um filtro é um pedaço de vidro na frente da lente. Ele muda a luz antes que el
 
 **Polarizador.** Você o gira no aro e observa. Os reflexos na água, no vidro e em outras superfícies que não são de metal ficam mais fracos ou mais fortes.
 
+[[mudflats]]
+
+Na água, um reflexo pode cobrir o que está abaixo da superfície.
+
 [[fish]]
 
 O efeito é mais forte quando você olha a superfície de forma inclinada, em um ângulo de cerca de 30 a 40 graus com ela.
@@ -61,7 +65,7 @@ Um céu pode ser escurecido depois com uma máscara ([edição de só uma parte]
 
 ## O que se sabe sobre isso
 
-Não se sabe de nenhuma foto desta página que tenha sido feita com um filtro.
+As duas fotos da planície de lama foram feitas com um polarizador. Não se sabe de nenhuma outra foto desta página que tenha sido feita com um filtro.
 
 Uma busca curta não encontrou nenhum estudo sobre como as pessoas reagem a fotos feitas com e sem esses filtros. O filtro mist é descrito aqui a partir da tabela do fabricante.
 

@@ -1,5 +1,5 @@
 {
-	"_source": "7aec366b1a3b",
+	"_source": "572c5b86c560",
 	"title": "Qué sale nítido y qué sale desenfocado",
 	"summary": "La parte de la escena que se ve nítida, de lo cercano a lo lejano. La abertura, la distancia y la distancia focal la cambian entre las tres.",
 	"figures.cars.items.0.label": "Lo lejano, nítido",
@@ -23,5 +23,7 @@
 	"figures.sides.items.1.label": "Desenfoque delante",
 	"figures.sides.caption": "En la primera foto, la planta de la taza se ve nítida, y la tarjeta que hay detrás, en el libro, es una mancha. En la segunda se ven nítidas las teselas de las chimeneas, y las bombillas y los cables que tienen delante están desenfocados.",
 	"figures.doll.caption": "Desenfoque delante del motivo. La reja cercana a la cámara se deshace en formas pálidas, mientras que la muñeca y el altar que tiene detrás conservan el detalle.",
-	"figures.ring.caption": "Dos aros en una misma puerta. El de la derecha se ve nítido y el de la izquierda, desenfocado. La foto por sí sola no dice qué abertura o qué distancia produjo esto."
+	"figures.ring.caption": "Dos aros en una misma puerta. El de la derecha se ve nítido y el de la izquierda, desenfocado. La foto por sí sola no dice qué abertura o qué distancia produjo esto.",
+	"figures.dublin.alt": "Calles de casas bajas en una ciudad, vistas desde arriba. En una franja que cruza el centro se ven nítidas las tejas, las ventanas y los coches aparcados. Más arriba, las casas se deshacen en manchas suaves de color, y los tejados de abajo también están un poco desenfocados.",
+	"figures.dublin.caption": "Una foto de Dublín desde arriba. El desenfoque se añadió después con un programa de ordenador, y solo queda nítida una franja que cruza el centro. En el estudio se usaron otras imágenes, también desenfocadas por ordenador."
 }

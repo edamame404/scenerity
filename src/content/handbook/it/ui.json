@@ -27,7 +27,7 @@
 	"deg": "{a}°, parte di foto che resta: {k}%",
 	"reset": "Come sul sito",
 	"drawn": "Linee disegnate per questo articolo.",
-	"edited": "Modifica fatta per questo articolo, la foto originale è rimasta invariata:",
+	"edited": "Modifica fatta per questo articolo, l’originale è rimasto invariato:",
 	"from": "Album",
 	"ev": "compensazione dell’esposizione {v} EV",
 	"raw": "Sviluppata dal file RAW per questo articolo",
@@ -95,5 +95,10 @@
 	"near": "Nessun risultato per «{q}». Articoli con una parola simile: {n}",
 	"part": "La ricerca ha riguardato solo titoli e riassunti, perché il resto non si è caricato.",
 	"clear": "Cancella",
-	"more": "Mostra tutti ({n})"
+	"more": "Mostra tutti ({n})",
+	"faq": "Domande e risposte",
+	"author": "L’autrice",
+	"bio": "Sono Kristina. A Odesa ho lavorato per qualche anno come corrispondente della televisione Suspilne e lì mi sono appassionata alla fotografia. Fotografo in pellicola e in digitale e studio fotografia da sola. Gli esempi del manuale sono foto mie, a meno che la didascalia non indichi qualcun altro.",
+	"aboutMore": "Altro su di me",
+	"updated": "Aggiornato il {d}"
 }

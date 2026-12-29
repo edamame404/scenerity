@@ -80,7 +80,7 @@ Ce qui compte, c’est l’étendue de tissu éclairée. Si la lampe est juste d
 - La lumière dure peut laisser côte à côte des parties très claires et des parties très sombres, et l’appareil peut perdre des détails dans les unes ou dans les autres.
 - La lumière douce donne peu d’ombres nettes, et les choses plates peuvent donc paraître encore plus plates. La [direction de la lumière](handbook:light-direction) est aussi plus difficile à voir.
 - Un tissu devant une lampe ou devant le soleil retient une partie de la lumière. Celui de [cette leçon](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) retenait deux crans, ce qui laisse un quart. La photo demande alors un temps de pose plus long, une ouverture plus grande ou une sensibilité ISO plus élevée.
-- Les curseurs de retouche éclaircissent ou assombrissent les ombres et laissent leur forme et leur bord tels qu’ils ont été enregistrés. Peindre sur une image peut changer les deux. Sur des tirages de Bill Brandt, [un musée a trouvé](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) de la peinture noire qui rendait des ombres plus denses, et des ombres peintes là où il n’y en avait pas.
+- Les curseurs de retouche éclaircissent ou assombrissent les ombres et laissent leur forme et leur bord tels qu’ils ont été enregistrés. Peindre sur une image peut changer les deux. Sur des tirages de [Bill Brandt](https://www.moma.org/artists/740-bill-brandt), [un musée a trouvé](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) de la peinture noire qui rendait des ombres plus denses, et des ombres peintes là où il n’y en avait pas.
 
 La photo suivante a des parties très claires et des parties très sombres proches les unes des autres.
 
@@ -99,6 +99,8 @@ Une ombre peut porter une photo sans la chose qui l’a produite. Elle réduit c
 [Dans une autre étude, 67 étudiants](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) ont regardé de petites surfaces. Quand un côté était plus sombre, ils prenaient le plus souvent un bord net pour la limite d’un objet et un bord flou pour une ombre.
 
 [Une troisième étude](https://hrcak.srce.hr/305501) a suivi les yeux de 31 personnes devant sept photos. Sur une photo qui montrait une personne et la grande ombre d’une tour, leur regard s’est arrêté plus souvent sur l’ombre que sur la personne. Sur les autres photos, le résultat variait. Une grande surface reçoit plus d’arrêts du regard du seul fait de sa taille, et l’étude ne dit pas qu’elle en a tenu compte.
+
+[[people]]
 
 ## À essayer
 

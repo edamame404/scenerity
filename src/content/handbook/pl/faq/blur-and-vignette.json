@@ -1,0 +1,21 @@
+{
+	"_source": "0c88f0a614b3",
+	"items": [
+		{
+			"q": "Jak działa tryb portretowy w telefonie?",
+			"a": "Program znajduje motyw, szacuje, jak daleko jest wszystko inne, i mocniej rozmywa dalsze części. Takie oszacowanie nazywa się mapą głębi. Niektóre programy tylko oddzielają osobę od reszty i tę resztę rozmywają. [Głębia ostrości](handbook:depth-of-field) samego aparatu nie wymaga szacowania, ale trzeba ją wybrać przed zrobieniem zdjęcia."
+		},
+		{
+			"q": "Dlaczego tryb portretowy rozmywa włosy lub okulary?",
+			"a": "Program tylko szacuje odległość, więc drobne rzeczy mogą trafić na niewłaściwą stronę granicy. Ten sam kłopot jest z cienkimi gałęziami i szparami między palcami. Na iPhonie możesz później osłabić rozmycie albo wyłączyć ten efekt dla danego zdjęcia."
+		},
+		{
+			"q": "Jak usunąć ciemne rogi ze zdjęcia?",
+			"a": "Program do obróbki może rozjaśnić rogi suwakiem winiety, tym samym, którym się je przyciemnia. Ciemne rogi mogą pochodzić z samego obiektywu, co wyjaśnia artykuł o [wadach optycznych](handbook:lens-traits). Przycięcie krawędzi też usuwa najciemniejszą część. Jeśli rogi staną się jaśniejsze niż środek, mogą wyglądać jak blada mgiełka."
+		},
+		{
+			"q": "Czy winieta przyciąga wzrok do środka zdjęcia?",
+			"a": "Ta rada pochodzi z praktyki i nie znaleziono badania, w którym by to zmierzono. Zbadano natomiast rozmycie: w pracy z 2013 roku ludzie szybciej i częściej patrzyli na miejsce ostre niż na rozmyte. Ciemne rogi przyciemniają też to, co się w nich znajduje, na przykład twarz na skraju grupy."
+		}
+	]
+}

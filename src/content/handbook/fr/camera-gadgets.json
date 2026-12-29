@@ -1,9 +1,11 @@
 {
-	"_source": "c0555a1e91c6",
+	"_source": "d65da2ed68d0",
 	"title": "Appareils photo gadgets : comment ils sont construits, vendus et faits maison",
 	"summary": "Ce que contient un petit appareil numérique, quels modèles ludiques sont vendus aujourd’hui, ce que les gens construisent eux-mêmes, et comment une imprimante à tickets dessine une photo avec des points noirs.",
 	"figures.booth.alt": "Une cabine photo jaune couverte de bandes de photos imprimées. Un petit cadre marque l’objectif rond et noir au milieu, un cadre plus grand l’écran sombre en dessous.",
 	"figures.booth.caption": "Une cabine photo à Barcelone montre deux de ces éléments dans un grand boîtier. Le petit cadre marque l’objectif et le grand l’écran, qui propose l’impression. On ne sait pas comment cette cabine imprime.",
+	"figures.toy.alt": "Une voiture claire faite de gros points carrés en noir, en blanc et en deux gris, vue de trois quarts avant. Les roues et le sol au premier plan sont presque entièrement noirs. Sur le côté de la voiture, des points gris clair et des points blancs alternent comme les cases d’un échiquier.",
+	"figures.toy.caption": "Une photo prise avec la Game Boy Camera de Nintendo elle-même, le jouet dont DashBoy utilise le capteur. Elle fait 128 points de large et 112 de haut, et elle est agrandie ici. Elle n’a que quatre tons : du noir, du blanc et deux gris.",
 	"figures.dots.steps.0.label": "Gris",
 	"figures.dots.steps.0.alt": "Un chien blanc à taches sombres sur du gravier au soleil, en gris continus du clair au sombre.",
 	"figures.dots.steps.0.note": "Recadrée, sinon identique à la version publiée.",

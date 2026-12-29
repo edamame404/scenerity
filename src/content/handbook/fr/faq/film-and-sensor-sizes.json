@@ -1,0 +1,25 @@
+{
+	"_source": "13c150c2b6b1",
+	"items": [
+		{
+			"q": "Quelle est la différence entre plein format et APS-C ?",
+			"a": "L’APS-C est le plus petit des deux capteurs. Le plein format mesure environ 36 mm sur 24, la taille d’une image sur film 35 mm. La taille de l’APS-C dépend du fabricant : 23,5 mm sur 15,6 dans le Fujifilm X-T3 et environ 22,2 mm sur 14,8 dans beaucoup d’appareils Canon. Le capteur du X-T3 a environ 42 % de la surface du plein format. Ce que cela change au champ est expliqué dans [Distance et focale](handbook:distance-and-focal-length)."
+		},
+		{
+			"q": "Pourquoi dit-on film 35 mm si l’image mesure 24 × 36 mm ?",
+			"a": "Les 35 mm sont la largeur de toute la bande, perforations comprises. L’image se trouve entre les deux rangées de perforations : elle n’a donc que 24 mm de haut, et dans le sens de la bande elle mesure 36 mm de long."
+		},
+		{
+			"q": "À combien de mégapixels correspond un film 35 mm ?",
+			"a": "Il n’y a pas de réponse unique. Roger Clark, qui a comparé des images sur film et des images numériques, donne environ 10 à 16 mégapixels pour le film pour diapositives Fujichrome Velvia, et qualifie ces chiffres d’approximatifs. D’autres films ont d’autres nombres, qu’il compare dans [son résumé](https://clarkvision.com/articles/film.vs.digital.summary1/)."
+		},
+		{
+			"q": "Combien de photos fait un appareil demi-format par pellicule ?",
+			"a": "Environ deux fois plus que ce qu’indique la boîte, parce que deux images verticales de 18 mm sur 24 tiennent à la place d’une seule. Cela fait environ 72 photos sur une pellicule de 36 (notre calcul). Chaque négatif a une surface deux fois plus petite : il est donc plus agrandi pour un même tirage, et le grain se voit davantage."
+		},
+		{
+			"q": "Un capteur numérique moyen format est-il aussi grand que le film moyen format ?",
+			"a": "Il est en général plus petit. Un capteur courant mesure 43,8 mm sur 32,9, soit environ 1,7 fois la surface du plein format. Une image 6×6 sur film 120 mesure environ 56 mm sur 56, soit 3,6 fois cette surface."
+		}
+	]
+}

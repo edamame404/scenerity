@@ -1,0 +1,21 @@
+{
+	"_source": "10463437ab52",
+	"items": [
+		{
+			"q": "¿Qué es un megapíxel?",
+			"a": "Un megapíxel es un millón de los puntos que forman una imagen digital (píxeles). La Fujifilm X-T3 tiene unos 26 millones, así que es una cámara de 26 megapíxeles. El número cuenta los puntos y no dice nada de lo grandes que son ni de cuánta luz recibe cada uno. Lo que cambia con el tamaño del sensor está en [tamaños de película y de sensor](handbook:film-and-sensor-sizes)."
+		},
+		{
+			"q": "¿Qué diferencia hay entre un sensor CMOS y un CCD?",
+			"a": "Los dos convierten la luz en señales eléctricas, y la diferencia está en cómo se lee la carga. En un sensor CMOS, cada detector de luz tiene su propio amplificador. En un CCD, las cargas se llevan primero al borde del chip. [Canon, que fabrica sensores CMOS](https://global.canon/en/technology/s_labo/light/003/05.html), escribe que gastan menos energía, se leen más deprisa y cuesta menos fabricarlos. Nombra el ruido eléctrico como su punto débil habitual."
+		},
+		{
+			"q": "¿En qué se diferencian los sensores X-Trans y Bayer?",
+			"a": "Tienen un patrón distinto de filtros de color sobre los puntos. El patrón de Bayer repite un cuadrado de cuatro: dos verdes, uno rojo y uno azul. X-Trans, que usan muchas cámaras Fujifilm, repite seis por seis puntos, con 20 verdes, 8 rojos y 8 azules. La idea es que el patrón menos regular interfiera menos a menudo con los dibujos finos de la escena, y sus colores son más difíciles de calcular."
+		},
+		{
+			"q": "¿Qué es una cámara monocromática?",
+			"a": "Es una cámara hecha solo para fotos en blanco y negro, sin filtros de color sobre el sensor. Cada punto mide la claridad, así que no hay colores que calcular ni motas de color por un error en el cálculo. Una cámara en color también da imágenes en [blanco y negro](handbook:black-and-white), y en ese caso el programa parte de colores calculados."
+		}
+	]
+}

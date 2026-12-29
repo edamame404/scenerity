@@ -44,6 +44,8 @@ In [a study from 1987](https://doi.org/10.3758/bf03197032), characters in pictur
 
 [In a third, 84 students](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00306/full) guessed a person seen by webcam to be about 4 centimetres taller when the camera was low than when it was high. In 42 video talks followed by a game for money, 67 percent of those shown from below chose the option that paid them more, against 38 percent of their partners shown from above. Counted by pairs, the result was less certain.
 
+[[webcam]]
+
 None of the studies read here tested buildings or landscapes. In [a student thesis from 2017](https://digital.sandiego.edu/honors_theses/42/), food photographed at a slant was rated tastier and more attractive than from straight above. Photos from straight above made the brand seem more modern. Only the summary was read, and it does not say how many people took part.
 
 ## Things to try

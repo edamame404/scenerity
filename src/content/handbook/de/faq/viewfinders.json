@@ -1,0 +1,21 @@
+{
+	"_source": "68b6bddaf1a6",
+	"items": [
+		{
+			"q": "Warum wird der Sucher schwarz, wenn ich auslöse?",
+			"a": "Bei einer Kamera mit Spiegel (SLR) klappt der Spiegel, der das Bild zu Ihrem Auge lenkt, für die Aufnahme weg. Das Licht erreicht dann den Film oder den Sensor, und für einen Moment sehen Sie nichts. Bei einer Kompaktkamera mit eigenem Fenster wird es nicht dunkel, weil das Fenster nichts mit dem Objektiv zu tun hat."
+		},
+		{
+			"q": "Warum sieht man auf dem Foto etwas anderes als im Sucher?",
+			"a": "Viele Sucher zeigen etwas weniger, als die Kamera aufzeichnet, oder sehen die Szene von einer leicht anderen Stelle. Das Fenster der Canon Prima Mini II zeigt 84 Prozent des Bildes, der Sucher der Olympus OM-1 zeigt 97. Ein eigenes Fenster sitzt außerdem neben dem Objektiv, deshalb verschieben sich nahe Dinge im Bild (Parallaxe). In der Ferne macht das kaum etwas aus."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen einem optischen und einem elektronischen Sucher?",
+			"a": "Ein optischer Sucher zeigt die Szene selbst durch Glas, ein elektronischer zeigt einen kleinen Bildschirm. Der optische braucht keinen Strom und bleibt auch bei Sonne ablesbar. Der elektronische kann Helligkeit und Farbe so zeigen, wie die Einstellungen sie ergeben werden. Er verbraucht Akkuladung, kann der Szene ein wenig hinterherhinken und bei sehr kontrastreichem Licht Einzelheiten verlieren."
+		},
+		{
+			"q": "Was ist eine Messsucherkamera?",
+			"a": "Das ist eine Kamera mit einem eigenen Fenster, das beim Einstellen der Entfernung hilft. In der Mitte der Ansicht sehen Sie ein kleines doppeltes Bild, das zusammenrückt, wenn die Entfernung stimmt. Viele dieser Kameras zeigen auch helle Linien für den Bildausschnitt und ein wenig von der Szene außerhalb davon. Manche verschieben die Linien beim Scharfstellen, um den Versatz zwischen Fenster und Objektiv auszugleichen."
+		}
+	]
+}

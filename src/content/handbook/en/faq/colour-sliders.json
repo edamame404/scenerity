@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "How can I see that the colours are too strong?",
+			"a": "Look at the strongest colour first: when it reaches the limit of what the file can hold, folds and marks inside it melt into one flat patch. Grey things such as stone or clouds show it too, because their weak tints get stronger. Liking is a separate matter. In a study from 1995, of which only the summary was read, people preferred more colourful pictures although these looked somewhat unnatural to them."
+		},
+		{
+			"q": "How do I change only one colour in a photo?",
+			"a": "Many programs have separate controls for reds, yellows, greens, blues and other groups of colours, each with hue, saturation and lightness. The program picks by colour and does not know what a thing is, so a change to the reds also reaches a face or a brick wall. To keep the change on one thing, you need a mask ([local edits](handbook:local-edits))."
+		},
+		{
+			"q": "How do I make colours stronger without changing the skin?",
+			"a": "Some programs have a setting for this: Nikon's NX Studio can make colours stronger and leave skin tones alone. Skin holds reds and yellows, so without such a setting it changes along with those colours. You can also raise only another group, such as the blues, or limit the change to one area with a [mask](handbook:local-edits)."
+		},
+		{
+			"q": "Why does a preset look different on my photo?",
+			"a": "A preset is a set of saved settings, and your photo has its own light and colours. The same settings can give one result on a sunny photo and another on one taken indoors. White and grey things are a good place to look, because stronger colours also bring out the weak tints in them."
+		},
+		{
+			"q": "What does colour grading mean?",
+			"a": "Colour grading means giving the dark parts of a photo one tint and the light parts another, for example blue in the shadows and yellowish in the highlights. Separate [curves](handbook:curves-and-contrast) for red, green and blue can do this as well. If you raise the blue line at its dark end, the shadows turn bluish."
+		}
+	]
+}

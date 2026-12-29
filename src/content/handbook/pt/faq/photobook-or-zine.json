@@ -1,0 +1,25 @@
+{
+	"_source": "6898a83e0e4f",
+	"items": [
+		{
+			"q": "Quantas páginas pode ter um livreto grampeado?",
+			"a": "A [gráfica de uma escola de arte em Chicago](https://sites.saic.edu/servicebureau/home/services/saddle-stitch-books/) recomenda de 8 a 60 páginas para um livreto grampeado, contando a capa. Ela chega a 100 com o papel mais fino que tem, e a dobra fica então muito arredondada. O número precisa ser divisível por quatro, porque uma folha dobrada dá quatro páginas. Para livros mais grossos, as gráficas usam cola ao longo da lombada."
+		},
+		{
+			"q": "Quantas fotos são necessárias para um fotolivro?",
+			"a": "Não foi encontrado nenhum número fixo, e é a gráfica que define o mínimo de páginas. Os fotolivros da Blurb começam em 20 páginas, e os livros de capa mole da Lulu, em 32. Uma foto pode ocupar uma página ou uma página dupla, e também é possível deixar uma página vazia ao lado dela. Mais páginas aumentam o preço."
+		},
+		{
+			"q": "Por que aparece uma linha branca na borda da página impressa?",
+			"a": "A foto provavelmente terminava bem onde a página foi cortada, e o corte caiu um pouco para fora dela. Por isso as gráficas pedem uma imagem que passe da borda (sangria). Ingram, Blurb, Lulu e Amazon KDP querem todas um oitavo de polegada, cerca de 3 mm. Essa tira se perde, então nada de que você precise pode ficar nela."
+		},
+		{
+			"q": "Uma foto pode ocupar duas páginas?",
+			"a": "Uma foto pode atravessar duas páginas, e o meio dela pode se perder na dobra. A RedTree, que fabrica álbuns, conta cerca de 19 mm perdidos em cada página de um livro que não abre totalmente plano. Em um livreto grampeado, as duas páginas bem do meio são uma única folha plana, então ali as metades da imagem se encontram sem degrau. Vale a pena conferir um rosto perto da dobra em um exemplar de prova."
+		},
+		{
+			"q": "Do que preciso para fazer um zine em casa?",
+			"a": "Fotos, papel, uma impressora e grampos na dobra bastam para um zine pequeno. Dobre as folhas vazias juntas, numere as páginas e desdobre tudo de novo. Assim você vê que páginas dividem a mesma folha e onde entra cada foto. Papel comum de escritório serve para esse teste."
+		}
+	]
+}

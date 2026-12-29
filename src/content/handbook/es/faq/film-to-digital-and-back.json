@@ -1,0 +1,21 @@
+{
+	"_source": "77af5fefa4c7",
+	"items": [
+		{
+			"q": "¿Qué significa «exponer para las sombras»?",
+			"a": "Mides la luz en la parte oscura de la escena que te importa y ajustas la cámara según esa lectura. En la película negativa, una zona oscura que recibió muy poca luz guarda poco o nada, y un escaneo no puede añadirlo. La película de diapositivas es la excepción, porque sus partes claras se pierden con facilidad. Esto se aprende como una costumbre, y no hemos encontrado ninguna página de un fabricante de cámaras que lo dé como regla."
+		},
+		{
+			"q": "¿Por qué con carrete se ven las nubes y en mi foto digital el cielo sale blanco?",
+			"a": "Un sensor tiene un límite tajante, y un cielo más claro que ese límite se queda vacío en el archivo. La película negativa lleva bien la luz de más: para su Gold 200, Kodak da hasta tres pasos de más, y un paso es el doble de luz. La película de diapositivas tiene mucho menos margen, y sus partes claras también se pierden con facilidad. En una cámara digital, el [histograma](handbook:histogram-and-clipping) muestra después de la primera foto si el cielo se ha perdido."
+		},
+		{
+			"q": "¿Puedo practicar para la película con una cámara digital?",
+			"a": "Sí, puedes acostumbrarte a trabajar con una sola ISO y un solo ajuste de color. Deja fijos la ISO y el balance de blancos durante un día entero, como haría un carrete, y no mires la pantalla. Las zonas claras saldrán distintas de todos modos, porque un sensor las pierde por encima de un límite tajante y la película negativa tiene ahí más margen. Cómo leer la escena sin pantalla se explica en [medir la luz sin vista previa](handbook:light-without-preview)."
+		},
+		{
+			"q": "¿Las cámaras analógicas guardan los ajustes de cada foto?",
+			"a": "La mayoría de las antiguas no. Si más tarde quieres saber qué estaba puesto, apunta el número de la foto, la abertura y el tiempo mientras haces las fotos. Con esas notas puedes comparar los escaneos de una misma escena hechos con distintas cantidades de luz."
+		}
+	]
+}

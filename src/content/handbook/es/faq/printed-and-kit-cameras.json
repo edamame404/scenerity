@@ -1,0 +1,25 @@
+{
+	"_source": "6c43f31530af",
+	"items": [
+		{
+			"q": "¿Se pueden hacer fotos de verdad con una cámara impresa en 3D?",
+			"a": "Sí, en película. La impresora hace la caja oscura y algunas piezas móviles, y el objetivo, los tornillos y los muelles suelen comprarse. Un redactor de la revista de Raspberry Pi imprimió una cámara así e hizo fotos con ella en placas de 4 por 5 pulgadas. Su plástico blanco dejaba pasar algo de luz, así que lo pintó de negro por dentro y por fuera."
+		},
+		{
+			"q": "¿Qué objetivo lleva una cámara impresa en 3D?",
+			"a": "Depende del diseño. La Pioneer tiene un solo objetivo sencillo de 60 mm de un proveedor de óptica, y la MRF2 está hecha para objetivos Mamiya Press. La caja tiene que corresponder al objetivo: cada uno necesita una distancia fija hasta la película, o lo lejano no sale nítido. Antes de imprimir, busca en la lista de piezas para qué objetivo se dibujó la cámara."
+		},
+		{
+			"q": "¿Cómo mido la luz con una cámara hecha en casa?",
+			"a": "Con una aplicación de fotómetro en el teléfono, por ejemplo. Un redactor de [la revista de Raspberry Pi](https://magazine.raspberrypi.com/articles/print-yourself-a-large-format-camera) pone en la aplicación la sensibilidad de la película, apunta el teléfono a la escena y copia el tiempo y la abertura en la cámara. Otras maneras, como la tabla de luz del fabricante de la película, están en [medir la luz sin vista previa](handbook:light-without-preview)."
+		},
+		{
+			"q": "¿Puedo vender una cámara que imprimí con archivos gratuitos?",
+			"a": "Solo si la licencia de los archivos lo permite. El 28 de diciembre de 2026, la GPL 3.0 de la MRF2 lo permitía, según sus condiciones. La licencia de la Pioneer prohíbe el uso comercial, y Goodman permite el uso solo para fines propios. Esto no es asesoramiento jurídico, así que lee la licencia que viene con tus archivos."
+		},
+		{
+			"q": "¿Se puede derretir una cámara impresa en 3D dentro de un coche al sol?",
+			"a": "Puede perder la forma si es de PLA, un plástico habitual para imprimir. El fabricante de impresoras Prusa dice que el PLA se ablanda por encima de 60 °C y que la luz ultravioleta lo degrada. El calor también daña la película que hay dentro, como muestra [conservar la película](handbook:keeping-film)."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "1c80fbc02901",
+	"items": [
+		{
+			"q": "Czy przed drukowaniem zdjęć trzeba skalibrować monitor?",
+			"a": "Można drukować bez kalibracji, a wynik pokaże wtedy bezpośrednio mała odbitka próbna. Kalibracja to dokładne ustawienie ekranu za pomocą urządzenia pomiarowego, które się do niego przykłada. Ma znaczenie, jeśli chcesz oglądać na ekranie podgląd odbitki, bo ten podgląd jest tylko tak wiarygodny jak ekran. International Color Consortium podaje, że często wystarcza powtarzać ją mniej więcej co sześć miesięcy."
+		},
+		{
+			"q": "Czy warto rozjaśnić zdjęcie przed drukiem?",
+			"a": "Rozjaśnienie może pomóc, gdy twój ekran jest znacznie jaśniejszy, niż będzie papier. O ile rozjaśnić, zależy od papieru i od światła w miejscu, w którym zawiśnie odbitka, a ustalonej liczby nie znaleziono. Porównać pozwala [mała odbitka próbna](handbook:getting-a-print) w dwóch wersjach: jednej bez zmian i jednej trochę jaśniejszej. Jaśniejszy plik może potem wyglądać na ekranie zbyt jasno."
+		},
+		{
+			"q": "Dlaczego jaskrawe kolory są na papierze przygaszone?",
+			"a": "Niektóre mocne kolory z ekranu są nieosiągalne dla tuszu i papieru. Program albo drukarka musi je wtedy przesunąć lub obciąć i różnice między nimi mogą zniknąć. Plik, który opisuje papier, czyli profil papieru, pozwala programowi do obróbki imitować to na ekranie, zanim zaczniesz drukować."
+		},
+		{
+			"q": "Czy do laboratorium trzeba zamienić zdjęcie na CMYK?",
+			"a": "Jedno z laboratoriów, WhiteWall, prosi o pliki RGB i odradza CMYK, czyli cztery kolory farb maszyny drukarskiej. Pliki CMYK zamienia z powrotem na RGB, a kolory mogą się przy tym nieoczekiwanie zmienić. Odczytuje [przestrzeń barw](handbook:colour-space) zapisaną w pliku, a plik bez niej traktuje jak sRGB. Inne laboratoria mogą pracować inaczej, więc zapytaj w swoim."
+		},
+		{
+			"q": "W jakim świetle sprawdzać kolory odbitki?",
+			"a": "Międzynarodowa norma oglądania odbitek mówi, że nadaje się do tego światło miejsca, w którym odbitka będzie ostatecznie wisieć. Normę odnowiono w 2025 roku, a przeczytano tylko jej bezpłatny fragment. Ustala ona wysoki poziom światła do porównywania odbitek i niższy do oglądania pojedynczego obrazu. Ta sama odbitka wygląda w ciemnym korytarzu ciemniej niż przy oknie."
+		}
+	]
+}

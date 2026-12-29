@@ -1,6 +1,8 @@
 {
 	"title": "Symétrie dynamique et lignes obliques propres à l’image",
 	"summary": "Des lignes tracées depuis les coins de l’image se croisent à des endroits qui changent avec sa forme. L’idée de leur origine antique a été discréditée.",
+	"figures.hambidge.alt": "La partie supérieure d’une page de titre ancienne, en capitales noires : Dynamic Symmetry, The Greek Vase, by Jay Hambidge. Plus bas, à droite, un rectangle vertical est dessiné en traits fins. Une ligne relie son coin inférieur gauche à son coin supérieur droit. Une seconde ligne part du coin supérieur gauche, croise la première et se termine sur le côté droit, un peu au-dessous du milieu.",
+	"figures.hambidge.caption": "La page de titre du livre dans lequel Jay Hambidge a décrit la symétrie dynamique en 1920. Son petit dessin montre une diagonale et une réciproque, la ligne qui part du coin supérieur gauche. Elles se croisent à angle droit.",
 	"figures.swan.steps.0.label": "Deux diagonales",
 	"figures.swan.steps.0.alt": "Un cygne blanc sur une eau noire, près d’une passerelle, avec les deux lignes d’un coin à l’autre. L’une traverse le corps du cygne, l’autre passe sous la passerelle oblique.",
 	"figures.swan.steps.0.note": "Les diagonales sont inclinées de 33,7 degrés. La barre du haut de la passerelle est inclinée d’environ 31 degrés, et le bord inférieur de son garde-corps d’environ 40.",
@@ -22,5 +24,7 @@
 	"figures.dragonfly.steps.2.note": "Les deux lignes plus courtes se rejoignent pour former la seconde diagonale, et les deux yeux se retrouvent au milieu.",
 	"figures.dragonfly.edit": "recadrée en 16:9, ce qui garde 84 % de la photo publiée, et en carré, ce qui en garde les deux tiers.",
 	"figures.dragonfly.caption": "Le triangle d’or dans trois formats. Le bord supérieur de la rambarde est incliné d’environ 25 degrés dans les trois, et les lignes dessinées tournent quand le format change.",
-	"_source": "f197b11cd408"
+	"figures.bellows.alt": "Un tableau d’un court de tennis vert, vu légèrement d’en haut. En bas à droite, un joueur en vêtements clairs fait un grand pas en avant et tend le bras qui tient la raquette. Derrière le court, des spectateurs sont assis en rangées, certains avec une ombrelle. Plus loin, il y a des pelouses, des arbres sombres et un long bâtiment bas sous un ciel nuageux traversé de rayons de lumière. À gauche, certains personnages sont seulement esquissés sur la toile nue.",
+	"figures.bellows.caption": "Un match de tennis peint par George Bellows en 1920. La National Gallery of Art de Washington écrit qu’il a utilisé le système de Hambidge dans ses tableaux de tennis. On n’a pas vérifié où passent les lignes de ce système dans ce tableau, et aucune n’est donc tracée.",
+	"_source": "aa53f3cf6ad8"
 }

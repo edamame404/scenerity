@@ -1,0 +1,25 @@
+{
+	"_source": "c0f774037e13",
+	"items": [
+		{
+			"q": "Dans quel ordre retoucher une photo ?",
+			"a": "Une façon de faire va du plus grand au plus petit : le recadrage, la luminosité, la couleur de la lumière (balance des blancs), puis les couleurs une à une, les parties de l’image une à une et la netteté. On peut aussi commencer par la couleur, ou recadrer tout à la fin. Dans les logiciels qui gardent une liste de modifications, c’est souvent le logiciel qui décide dans quel ordre elles s’appliquent. On n’a trouvé aucune étude qui demande si les gens préfèrent un ordre à un autre."
+		},
+		{
+			"q": "Comment retrouver la photo d’origine après une retouche ?",
+			"a": "Dans un logiciel qui enregistre une liste de modifications, l’original est toujours là, et vous pouvez retirer les modifications. Sur Mac, Photos a une commande pour cela, Revenir à l’original. Si un logiciel écrit les modifications dans l’image elle-même, il vous faut une copie faite avant la première modification."
+		},
+		{
+			"q": "Pourquoi mes retouches n’apparaissent-elles pas dans un autre logiciel ?",
+			"a": "Les modifications sont souvent enregistrées sous forme de liste à côté de la photo ou dans la bibliothèque du logiciel, et un autre logiciel peut ne pas comprendre cette liste. Le fichier d’origine, lui, est resté tel quel. Pour montrer le résultat ailleurs, enregistrez une image terminée ([exportation](handbook:export))."
+		},
+		{
+			"q": "Faut-il réduire le bruit avant ou après l’accentuation ?",
+			"a": "Un manuel en ligne, sur un site du MIT, place la réduction du bruit en premier, parce que l’accentuation de la netteté renforce le bruit qui reste. Dans notre propre test, les écarts entre les points dans les nuages étaient presque trois fois plus forts quand l’accentuation venait après l’ajout de grain que quand elle venait avant. Dans les logiciels à liste, c’est souvent le logiciel lui-même qui fixe l’ordre."
+		},
+		{
+			"q": "Pourquoi des retouches copiées donnent-elles un autre résultat sur une autre photo ?",
+			"a": "L’autre photo est peut-être plus sombre ou plus claire, et les mêmes modifications agissent alors autrement sur elle. Dans notre exemple, avec la liste faite pour une photo, environ 11 % de celle-ci sont devenus d’un blanc presque pur, contre environ 3 % d’une autre. Certaines modifications peuvent aussi ne pas suivre : sur Mac, Photos ne copie pas le recadrage, et darktable laisse de côté la balance des blancs, sauf si vous la choisissez."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "960a0594a700",
+	"items": [
+		{
+			"q": "Dlaczego szybkie rzeczy wychodzą na zdjęciach wygięte?",
+			"a": "Większość migawek elektronicznych odczytuje matrycę rząd po rzędzie, a szybka rzecz przesuwa się dalej, gdy rzędy są odczytywane. Na zdjęciu może się pochylić, rozciągnąć albo wygiąć. Krótszy czas naświetlania sprawia, że każdy rząd jest wyraźniejszy, a wygięcie zostaje. Nieruchomy budynek też może się pochylić, gdy aparat się obraca."
+		},
+		{
+			"q": "Jak robić zdjęcia bez dźwięku migawki?",
+			"a": "Wybierz w menu aparatu migawkę elektroniczną, bo może działać bezgłośnie i nie ma kurtyn, które poruszałyby aparatem. Elektroniczną pierwszą kurtynę nadal słychać. Bezgłośna migawka może wyginać szybkie rzeczy i zostawiać pasy pod niektórymi lampami."
+		},
+		{
+			"q": "Czy migawka w aparacie się zużywa?",
+			"a": "Migawka mechaniczna się zużywa: jej kurtyny otwierają się i zamykają przy każdym zdjęciu. Dla modelu R3 Canon podaje do 500 000 otwarć. Migawka elektroniczna zaczyna i kończy zdjęcie na samej matrycy, bez kurtyn."
+		},
+		{
+			"q": "Czy lampa błyskowa działa z migawką elektroniczną?",
+			"a": "W niektórych aparatach nie: Sony A7 IV i Fujifilm X-T3 nie mogą używać lampy z migawką elektroniczną. Nikon Z6III może, przy 1/60 sekundy lub dłuższym czasie. Migawka w obiektywie odsłania cały kadr naraz, a Hasselblad podaje, że lampa działa przy wszystkich czasach jego migawek w obiektywach."
+		}
+	]
+}

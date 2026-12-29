@@ -12,6 +12,8 @@ Fotografowie mówią o „uczeniu się patrzenia” albo o sztuce widzenia, a ch
 - Zapisz dziesięć słów lub zwrotów o tym, co widzisz.
 - Spójrz jeszcze raz i spróbuj dodać dziesięć kolejnych.
 
+[[ten-things]]
+
 Druga lista ma cię wyprowadzić poza rzeczy oczywiste. Jeśli dziesięć to za dużo, karta ćwiczenia proponuje od trzech do pięciu. Artykuł [Jak czytać zdjęcie](handbook:reading-a-photo) idzie stąd dalej i pyta, co obraz może znaczyć.
 
 ## Ćwiczenia bez aparatu
@@ -44,6 +46,8 @@ Druga lista ma cię wyprowadzić poza rzeczy oczywiste. Jeśli dziesięć to za 
 **Robienie zdjęć.** [W badaniu z 2017 roku](https://faculty.wharton.upenn.edu/wp-content/uploads/2017/02/Barasch-Diehl-Silverman-Zauberman-Photographic-Memory-Psych-Science.pdf) 294 osoby przeszły przez wystawę w muzeum z audioprzewodnikiem. Ci, którzy fotografowali, co im się podobało, odpowiedzieli potem poprawnie na 67% pytań o przedmioty, pozostali na 60%. W tym, co usłyszeli, nie było wyraźnej różnicy. W trzech testach internetowych osoby robiące zdjęcia zapamiętywały więcej z tego, co widziały, a mniej z tego, co słyszały. Osoby, które tylko wyobrażały sobie robienie zdjęć, też zapamiętywały więcej z tego, co widziały.
 
 **Gdy ktoś mówi, co fotografować.** [Wcześniejsze badanie w muzeum](https://digitalcommons.fairfield.edu/psychology-facultypubs/26/) dało odwrotny wynik. Ludzie pamiętali mniej o przedmiotach, które kazano im sfotografować w całości. Gdy przybliżali jedną część, tej straty nie było. Przeczytano tylko streszczenie.
+
+[[whole-and-part]]
 
 **Ćwiczenie.** [W badaniu z udziałem 36 studentów medycyny](https://pubmed.ncbi.nlm.nih.gov/28781219/) połowa miała sześć lekcji oglądania sztuki w muzeum. Ich pisemne opisy dzieł sztuki i obrazów medycznych oceniono potem wyżej, a wyniki drugiej połowy spadły.
 

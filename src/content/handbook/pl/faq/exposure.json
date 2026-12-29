@@ -1,0 +1,21 @@
+{
+	"_source": "c74f6af67fb2",
+	"items": [
+		{
+			"q": "Czy ekspozycja to to samo co jasność zdjęcia?",
+			"a": "To pojęcia bliskie i jedno prowadzi do drugiego. Ekspozycja to ilość światła, którą zdjęcie dostaje przez otwór w obiektywie w czasie, gdy pozostaje on otwarty. To, jak jasne wyjdzie zdjęcie, zależy też od ISO, które rozjaśnia je bez dodawania światła, i od tego, co zrobisz później w obróbce."
+		},
+		{
+			"q": "Co ustawić najpierw: przysłonę, czas naświetlania czy ISO?",
+			"a": "Zacznij od tego ustawienia, którego skutek uboczny ma dla ciebie na tym zdjęciu znaczenie. Od przysłony zależy, ile jest ostre od bliska do daleka, od czasu naświetlania to, jak wygląda ruch, a od ISO to, ile widać drobnych kropek (szumu). Pozostałe dwa wyrównują wtedy ilość światła albo ustawia je za ciebie aparat."
+		},
+		{
+			"q": "Czy da się uratować prześwietlone zdjęcie?",
+			"a": "Częściowo, i zależy to od pliku. W gotowym pliku JPEG obszary, które stały się czystą bielą, straciły szczegóły na zawsze. [Plik RAW](handbook:raw-and-jpeg), który zachowuje więcej z tego, co zapisała matryca, może jeszcze część z nich zawierać. Za ciemne zdjęcie można rozjaśnić, a wtedy w cieniach pojawia się szum."
+		},
+		{
+			"q": "Czy istnieje jedna prawidłowa ekspozycja?",
+			"a": "Żadna pojedyncza jasność nie pasuje do każdej sceny, uznali autorzy [badania](https://doi.org/10.1117/12.768438), w którym ludzie układali w kolejności po pięć ekspozycji każdej z 64 scen. Przeczytano tylko jego streszczenie. W [innym badaniu](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) 24 osoby oceniały zdjęcia jako za ciemne, prawidłowe lub za jasne i liczyło się również to, co jest na zdjęciu. Która część twojego zdjęcia zachowa szczegóły, wybierasz ty."
+		}
+	]
+}

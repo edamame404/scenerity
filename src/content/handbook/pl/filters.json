@@ -1,7 +1,12 @@
 {
-	"_source": "dba5bdf42468",
+	"_source": "417a3cde526a",
 	"title": "Filtry na obiektywie",
 	"summary": "Szkło przed obiektywem, które zmienia światło, zanim aparat je zapisze. Filtr polaryzacyjny usuwa część odbić, a ciemny filtr pozwala na dłuższy czas.",
+	"figures.mudflats.items.0.label": "Filtr obrócony tak, że odblask zostaje",
+	"figures.mudflats.items.0.alt": "Mokry, błotnisty brzeg pod szarym niebem, przez który biegnie zakrzywione koryto. Brzegi koryta błyszczą na biało, a błoto wokół nich wygląda na szare.",
+	"figures.mudflats.items.1.label": "Filtr obrócony tak, że odblask jest słabszy",
+	"figures.mudflats.items.1.alt": "Ten sam widok. Brzegi koryta są teraz przeważnie brązowe, z ciemnymi bruzdami i tylko małymi jasnymi punktami. Woda na pierwszym planie też wygląda na brązową.",
+	"figures.mudflats.caption": "Jeden widok sfotografowany dwa razy w odstępie kilku sekund, za każdym razem przez filtr polaryzacyjny, który między zdjęciami obrócono. Przy zdjęciu ze słabszym odblaskiem ustawienia aparatu wpuściły około dwa razy więcej światła, więc różnica w jasności nie wynika z samego filtra. Kadr też jest trochę inny.",
 	"figures.fish.items.0.label": "Pod odbiciem",
 	"figures.fish.items.0.note": "Jasne odbicie leży na rybie, a jej kolor wydaje się blady.",
 	"figures.fish.items.0.alt": "Bladopomarańczowa ryba pod wodą, a nad nią jasnoszare odbicie. Ramka zaznacza rybę, na lewo od środka.",

@@ -1,9 +1,13 @@
 {
-	"_source": "5f028297c06f",
+	"_source": "27a12e52d9a9",
 	"title": "Paredes que se inclinan",
 	"summary": "Cuando la cámara apunta hacia arriba o hacia abajo, las paredes verticales se inclinan unas hacia otras. Un programa puede enderezarlas, pero corta parte de la imagen.",
 	"figures.facade.caption": "Tres bordes verticales, prolongados hasta la parte superior del encuadre. El de la izquierda se inclina 9 grados hacia la derecha; el del medio, 2,5; y el de la derecha, 8 hacia la izquierda. La línea discontinua sigue el borde superior de la pared de cristal, que se aleja de la cámara, así que es otro tipo de inclinación.",
 	"figures.cathedral.caption": "Cinco bordes verticales de una misma fachada, de izquierda a derecha. Se inclinan hacia la derecha 20, 13 y 0,5 grados, y luego hacia la izquierda 5 y 23.",
 	"figures.belfry.caption": "Esta torre se fotografió más o menos desde su propia altura, y el mar queda detrás de su parte superior. Los dos bordes marcados junto a la campana se desvían como mucho 1,5 grados de la vertical.",
-	"figures.kept.caption": "La parte que podría quedar tras una corrección completa, calculada a partir de los bordes inclinados. Es alrededor del 71 % de la foto publicada. Las agujas pequeñas de los extremos izquierdo y derecho quedan fuera, y el límite derecho corta la aguja exterior grande. La imagen corregida no se hizo para esta página."
+	"figures.kept.caption": "La parte que podría quedar tras una corrección completa, calculada a partir de los bordes inclinados. Es alrededor del 71 % de la foto publicada. Las agujas pequeñas de los extremos izquierdo y derecho quedan fuera, y el límite derecho corta la aguja exterior grande. La imagen corregida no se hizo para esta página.",
+	"figures.piazza.alt": "Una pintura antigua: una amplia plaza de ciudad con pequeñas figuras de personas. A la izquierda y a la derecha, largos edificios con filas de columnas se alejan hacia el fondo. En el extremo más lejano hay una iglesia con cúpulas y una torre muy alta con el tejado en punta. Las columnas y la torre están verticales.",
+	"figures.piazza.caption": "Canaletto pintó esta plaza de Venecia con las paredes verticales. Las columnas de la izquierda y de la derecha están rectas desde el suelo hasta el tejado, y aun así la alta torre cabe entera en el cuadro. El ejemplo se eligió para esta página.",
+	"figures.pisa.alt": "Dos fotos antiguas idénticas de la torre inclinada de Pisa, una al lado de la otra, separadas por una estrecha franja blanca. En las dos, la torre redonda, con sus anillos de columnas, se inclina hacia la derecha el mismo ángulo.",
+	"figures.pisa.caption": "La misma foto antigua aparece dos veces, y las dos torres se inclinan el mismo ángulo. ¿Te parece que la de la derecha se inclina más? Los investigadores usaron otra foto."
 }

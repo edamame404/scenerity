@@ -11,19 +11,19 @@ const sitemap = {
 	name: 'sitemap',
 	hooks: {
 		'astro:build:done': ({ dir, pages }) => {
-			/** @type {Record<string, string[]>} */
+			/** @type {Record<string, [string, string | undefined][]>} */
 			const byLang = {};
 			for (const { pathname } of pages) {
 				if (pathname && !pathname.endsWith('/')) continue;
 				const html = readFileSync(new URL(`${pathname}index.html`, dir), 'utf8');
 				const own = /<link rel="canonical" href="([^"]+)"/.exec(html)?.[1];
 				if (!own || /http-equiv="refresh"|<meta name="robots" content="[^"]*noindex/.test(html)) continue;
-				(byLang[/<html lang="([^"]+)"/.exec(html)?.[1] ?? 'en'] ??= []).push(own);
+				(byLang[/<html lang="([^"]+)"/.exec(html)?.[1] ?? 'en'] ??= []).push([own, /"dateModified":"([^"]+)"/.exec(html)?.[1]]);
 			}
-			const xml = (/** @type {string} */ tag, /** @type {string} */ item, /** @type {string[]} */ urls) =>
-				`<?xml version="1.0" encoding="UTF-8"?>\n<${tag} xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<${item}><loc>${u}</loc></${item}>`).join('\n')}\n</${tag}>\n`;
+			const xml = (/** @type {string} */ tag, /** @type {string} */ item, /** @type {[string, string | undefined][]} */ urls) =>
+				`<?xml version="1.0" encoding="UTF-8"?>\n<${tag} xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, changed]) => `<${item}><loc>${u}</loc>${changed ? `<lastmod>${changed}</lastmod>` : ''}</${item}>`).join('\n')}\n</${tag}>\n`;
 			for (const [lang, urls] of Object.entries(byLang)) writeFileSync(new URL(`sitemap-${lang}.xml`, dir), xml('urlset', 'url', urls.sort()));
-			writeFileSync(new URL('sitemap.xml', dir), xml('sitemapindex', 'sitemap', Object.keys(byLang).sort().map((l) => `https://scenerity.org/sitemap-${l}.xml`)));
+			writeFileSync(new URL('sitemap.xml', dir), xml('sitemapindex', 'sitemap', Object.keys(byLang).sort().map((l) => [`https://scenerity.org/sitemap-${l}.xml`, undefined])));
 		},
 	},
 };

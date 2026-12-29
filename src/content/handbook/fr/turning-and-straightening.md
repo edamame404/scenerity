@@ -47,6 +47,8 @@ L’effet miroir échange la gauche et la droite. Il ne coupe rien non plus, mai
 
 Ensuite, 68 personnes ont choisi entre les deux versions placées côte à côte. Les lecteurs espagnols, qui lisent de gauche à droite, ont choisi la version où l’image va dans ce sens dans 58 % des cas. Les lecteurs marocains, qui lisent l’arabe de droite à gauche, l’ont choisie dans 44 % des cas, et ce second résultat est moins certain.
 
+[[siblings]]
+
 ## À essayer
 
 - Faites tourner une photo jusqu’à ce que sa ligne la plus longue soit horizontale. Dites ensuite ce qui a disparu aux quatre bords.

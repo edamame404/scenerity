@@ -1,0 +1,25 @@
+{
+	"_source": "7a666b937b29",
+	"items": [
+		{
+			"q": "O que comprar além da câmera para começar?",
+			"a": "Muitas câmeras digitais precisam de um cartão de memória e fazem fotos sem a maioria dos outros acessórios. O manual da Fujifilm X-T3, por exemplo, diz que os cartões são vendidos separadamente. Um tripé ou uma bolsa resolve um problema específico, como a [foto tremida](handbook:camera-shake) ou as pancadas no caminho."
+		},
+		{
+			"q": "Qual é a diferença entre U3 e V30 no cartão de memória?",
+			"a": "Os dois sinais prometem a mesma velocidade constante mínima de gravação, 30 megabytes por segundo. Eles vêm de dois conjuntos diferentes: U3 é uma classe de velocidade UHS, e V30 é uma classe de velocidade de vídeo. A velocidade constante importa principalmente para vídeo. A SD Association escreveu em 2016 que as classes mais lentas 2, 4 e 6 funcionam bem para apenas fazer e guardar fotos."
+		},
+		{
+			"q": "Posso apagar as fotos do cartão de memória no computador?",
+			"a": "O manual da Fujifilm para a X-T3 pede que você as apague com a câmera. A mesma página diz que renomear arquivos no cartão pode causar problemas na hora de ver as fotos. Copie antes as fotos para o computador e trabalhe com as cópias ali. Outros fabricantes podem dizer outra coisa, então consulte o manual da sua câmera."
+		},
+		{
+			"q": "Por que a câmera diz que o cartão de memória está protegido?",
+			"a": "A pequena trava de proteção contra gravação na lateral do cartão está na posição travada. Um cartão travado não pode ser formatado, e nenhuma foto pode ser salva nele nem apagada dele. O manual da Fujifilm X-T3 pede que você desligue a câmera antes de tirar o cartão e que deslize a trava para o lado destravado antes de pôr um cartão."
+		},
+		{
+			"q": "Posso carregar o tripé com a câmera em cima?",
+			"a": "A Benro, fabricante de tripés, desaconselha carregar o tripé com a câmera em cima. Ela pede que você tire a câmera, a lente e todo o resto do equipamento antes de mover o tripé. Também desaconselha deixar um tripé sem ninguém por perto onde alguém possa tropeçar nele."
+		}
+	]
+}

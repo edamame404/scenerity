@@ -84,25 +84,33 @@ export function follower(forget = 6) {
 }
 
 // ---------- the picked frame ----------
-/** A picked frame, kept as the place and the size the subject has in it. `cutX` and `cutY` say that the edge of the picture cut the subject off when the frame was picked, so its true extent there is not known. */
-export interface Goal { x: number; y: number; w: number; h: number; cutX: boolean; cutY: boolean }
+/** Frames are kept in shares of the picture, so a frame of another shape than the picture has a height that differs from its width. `steepOf` is that height for a width of 1: `ratio` and `picture` are width : height, and a ratio of 0 is the shape of the picture. */
+export const steepOf = (ratio: number, picture: number) => (ratio ? picture / ratio : 1);
+/** The width of the largest frame of a shape, as a share of the picture's width. */
+export const widest = (steep: number) => Math.min(1, 1 / steep);
+/** The largest frame of a shape, in the middle of the picture. What it covers is what a photo of that shape will show. */
+export function windowOf(steep: number): Box { const w = widest(steep), h = Math.min(1, w * steep); return [(1 - w) / 2, (1 - h) / 2, (1 + w) / 2, (1 + h) / 2]; }
+/** A picked frame, kept as the place and the size the subject has in it. `steep` is its shape, as in `steepOf`. `cutX` and `cutY` say that the edge of the picture cut the subject off when the frame was picked, so its true extent there is not known. */
+export interface Goal { x: number; y: number; w: number; h: number; steep: number; cutX: boolean; cutY: boolean }
 const cut = (lo: number, hi: number) => lo < 0.008 || hi > 0.992;
-/** `frame` and `subject` are in shares of the live picture, and the frame has the shape of the picture. */
-export function goalOf(frame: Box, subject: Box): Goal { const [x, y] = mid(subject), w = wide(frame), h = tall(frame); return { x: (x - frame[0]) / w, y: (y - frame[1]) / h, w: wide(subject) / w, h: tall(subject) / h, cutX: cut(subject[0], subject[2]), cutY: cut(subject[1], subject[3]) }; }
+/** Whether the edge of the picture cuts a box off. */
+export const cutOff = (b: Box) => cut(b[0], b[2]) || cut(b[1], b[3]);
+/** `frame` and `subject` are in shares of the live picture. */
+export function goalOf(frame: Box, subject: Box): Goal { const [x, y] = mid(subject), w = wide(frame), h = tall(frame); return { x: (x - frame[0]) / w, y: (y - frame[1]) / h, w: wide(subject) / w, h: tall(subject) / h, steep: h / w, cutX: cut(subject[0], subject[2]), cutY: cut(subject[1], subject[3]) }; }
 /** Where the picked frame lies now, after a new reading. Between readings it travels with the scene, and `now` is where that brought it; the subject then puts it right.
  *  A direction in which the subject is cut off, now or when the frame was picked, says nothing, so there the frame stays where the scene took it. It can reach outside the picture. */
 export function frameNow(g: Goal, subject: Box, now: Box): Box {
-	const okX = !g.cutX && !cut(subject[0], subject[2]), okY = !g.cutY && !cut(subject[1], subject[3]), kx = wide(subject) / g.w, ky = tall(subject) / g.h, [sx, sy] = mid(subject), [nx, ny] = mid(now);
-	const s = okX && okY ? Math.sqrt(kx * ky) : okX ? kx : okY ? ky : wide(now), x = okX ? sx + (0.5 - g.x) * s : nx, y = okY ? sy + (0.5 - g.y) * s : ny;
-	return [x - s / 2, y - s / 2, x + s / 2, y + s / 2];
+	const okX = !g.cutX && !cut(subject[0], subject[2]), okY = !g.cutY && !cut(subject[1], subject[3]), kx = wide(subject) / g.w, ky = tall(subject) / g.h / g.steep, [sx, sy] = mid(subject), [nx, ny] = mid(now);
+	const s = okX && okY ? Math.sqrt(kx * ky) : okX ? kx : okY ? ky : wide(now), h = s * g.steep, x = okX ? sx + (0.5 - g.x) * s : nx, y = okY ? sy + (0.5 - g.y) * h : ny;
+	return [x - s / 2, y - h / 2, x + s / 2, y + h / 2];
 }
 
-/** What is left between the picture and the picked frame. `across` is 1 when the frame lies further right, `down` is 1 when it lies lower, `size` is the frame's width as a share of the picture's. */
+/** What is left between the picture and the picked frame. `across` is 1 when the frame lies further right, `down` is 1 when it lies lower, `size` is the frame's width as a share of the widest frame of its shape. */
 export type Way = { id: 'aim'; across: -1 | 0 | 1; down: -1 | 0 | 1; dx: number; dy: number } | { id: 'closer' | 'back'; size: number } | { id: 'same' };
 const AIM = 0.035, SIZE = 0.07;       // within these limits the two count as the same; leaving that state takes a little more, so the words do not flicker
-/** The next thing between the picture and the frame, in one fixed order: where the camera points, then the distance. `was` is the last answer. */
-export function wayTo(frame: Box, was: Way | null = null): Way {
-	const [cx, cy] = mid(frame), size = wide(frame), dx = cx - 0.5, dy = cy - 0.5, held = was && was.id !== 'aim' ? 1.6 : 1, side = (d: number, on: boolean): -1 | 0 | 1 => (Math.abs(d) > AIM * (on ? 0.8 : held) ? (d > 0 ? 1 : -1) : 0);
+/** The next thing between the picture and the frame, in one fixed order: where the camera points, then the distance. `was` is the last answer, `full` the width of the widest frame of this shape. */
+export function wayTo(frame: Box, was: Way | null = null, full = 1): Way {
+	const [cx, cy] = mid(frame), size = wide(frame) / full, dx = cx - 0.5, dy = cy - 0.5, held = was && was.id !== 'aim' ? 1.6 : 1, side = (d: number, on: boolean): -1 | 0 | 1 => (Math.abs(d) > AIM * (on ? 0.8 : held) ? (d > 0 ? 1 : -1) : 0);
 	const aim = was?.id === 'aim' ? was : null, across = side(dx, !!aim?.across), down = side(dy, !!aim?.down);
 	if (across || down) return { id: 'aim', across, down, dx, dy };
 	const lim = was?.id === 'same' ? SIZE * 1.6 : SIZE;
@@ -116,13 +124,13 @@ export function holder<T>(least = 1500) {
 /** How long the worker rests before the next reading: never less than it worked, so a slow phone spends at most half of its time on this. */
 export const restAfter = (ms: number) => Math.max(300, ms);
 
-/** A frame in the shape of the picture, drawn from one corner to another, inside the picture. */
-export function drawn(from: [number, number], to: [number, number], least = 0.2): Box {
-	const sx = to[0] < from[0] ? -1 : 1, sy = to[1] < from[1] ? -1 : 1, room = Math.min(sx > 0 ? 1 - from[0] : from[0], sy > 0 ? 1 - from[1] : from[1]), s = Math.max(least, Math.min(room, Math.max(Math.abs(to[0] - from[0]), Math.abs(to[1] - from[1]))));
-	return placed(from[0] + sx * s / 2, from[1] + sy * s / 2, s);
+/** A frame of one shape, drawn from one corner to another, inside the picture. `least` is a share of the widest frame of that shape. */
+export function drawn(from: [number, number], to: [number, number], least = 0.2, steep = 1): Box {
+	const sx = to[0] < from[0] ? -1 : 1, sy = to[1] < from[1] ? -1 : 1, room = Math.min(sx > 0 ? 1 - from[0] : from[0], (sy > 0 ? 1 - from[1] : from[1]) / steep), s = Math.max(least * widest(steep), Math.min(room, Math.max(Math.abs(to[0] - from[0]), Math.abs(to[1] - from[1]) / steep)));
+	return placed(from[0] + sx * s / 2, from[1] + sy * s * steep / 2, s / widest(steep), steep);
 }
-/** A frame of the given size around a point, moved inside the picture where it would stick out. */
-export function placed(cx: number, cy: number, size: number): Box { const s = clip(size, 0.05, 1), x = clip(cx - s / 2, 0, 1 - s), y = clip(cy - s / 2, 0, 1 - s); return [x, y, x + s, y + s]; }
+/** A frame of one shape around a point, moved inside the picture where it would stick out. `size` is a share of the widest frame of that shape. */
+export function placed(cx: number, cy: number, size: number, steep = 1): Box { const w = clip(size, 0.05, 1) * widest(steep), h = w * steep, x = clip(cx - w / 2, 0, 1 - w), y = clip(cy - h / 2, 0, Math.max(0, 1 - h)); return [x, y, x + w, y + h]; }
 
 /** When the tilt is told to a screen reader: at first, after a change of a degree or more, and whenever a new value has stood still for `rest` ms. What is told is always the value on the screen at that moment. */
 export function leanTeller(rest = 1500) {

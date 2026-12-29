@@ -1,9 +1,13 @@
 {
-	"_source": "5f028297c06f",
+	"_source": "27a12e52d9a9",
 	"title": "Muri che pendono",
 	"summary": "Quando la fotocamera punta in alto o in basso, i muri verticali pendono l’uno verso l’altro. Un programma può raddrizzarli, e taglia via una parte dell’immagine.",
 	"figures.facade.caption": "Tre bordi verticali, prolungati fino al lato superiore dell’inquadratura. Quello a sinistra pende verso destra di 9 gradi, quello al centro di 2,5, e quello a destra pende verso sinistra di 8. La linea tratteggiata segue il bordo superiore della parete di vetro, che si allontana dalla fotocamera: è quindi un’inclinazione di altro tipo.",
 	"figures.cathedral.caption": "Cinque bordi verticali di una stessa facciata, da sinistra a destra. Pendono verso destra di 20, 13 e 0,5 gradi, poi verso sinistra di 5 e 23.",
 	"figures.belfry.caption": "Questa torre è stata fotografata più o meno dalla sua stessa altezza, e dietro la sua parte alta c’è il mare. I due bordi segnati ai lati della campana si scostano dalla verticale di non più di 1,5 gradi.",
-	"figures.kept.caption": "La parte che potrebbe restare dopo una correzione completa, calcolata a partire dai bordi che pendono. È circa il 71 per cento della foto pubblicata. Le piccole guglie all’estrema sinistra e all’estrema destra restano fuori, e il bordo destro taglia la grande guglia esterna. L’immagine corretta vera e propria non è stata realizzata per questa pagina."
+	"figures.kept.caption": "La parte che potrebbe restare dopo una correzione completa, calcolata a partire dai bordi che pendono. È circa il 71 per cento della foto pubblicata. Le piccole guglie all’estrema sinistra e all’estrema destra restano fuori, e il bordo destro taglia la grande guglia esterna. L’immagine corretta vera e propria non è stata realizzata per questa pagina.",
+	"figures.piazza.alt": "Un dipinto antico: un’ampia piazza di città con piccole figure di persone. A sinistra e a destra lunghi palazzi con file di colonne si allontanano verso il fondo. All’estremità più lontana ci sono una chiesa con le cupole e una torre molto alta con il tetto a punta. Le colonne e la torre sono verticali.",
+	"figures.piazza.caption": "Canaletto ha dipinto questa piazza di Venezia con i muri verticali. Le colonne a sinistra e a destra sono dritte da terra fino al tetto, e l’alta torre entra comunque tutta nel dipinto. L’esempio è stato scelto per questa pagina.",
+	"figures.pisa.alt": "Due foto antiche identiche della Torre di Pisa, una accanto all’altra, separate da una sottile striscia bianca. In tutte e due la torre rotonda, con i suoi anelli di colonne, pende verso destra dello stesso angolo.",
+	"figures.pisa.caption": "La stessa foto antica compare due volte, e le due torri pendono dello stesso angolo. Ti sembra che quella a destra penda di più? Gli studiosi hanno usato un’altra foto."
 }

@@ -1,0 +1,25 @@
+{
+	"_source": "4d3da9db6f39",
+	"items": [
+		{
+			"q": "¿Por qué el papel blanco sale gris en mi foto?",
+			"a": "Un fotómetro sencillo supone que lo que mide es un tono medio, ni claro ni oscuro. Por eso, un papel blanco que llena el encuadre se oscurece hasta que parece gris. Con una chaqueta negra pasa lo contrario, y sale más clara de lo que es. Medir una tarjeta gris con la misma luz evita las dos cosas."
+		},
+		{
+			"q": "¿Por qué se oscurece la foto cuando hay una ventana en el encuadre?",
+			"a": "La ventana es muy luminosa, y cuando la cámara mide algo claro oscurece toda la foto. También se oscurece la cara de una persona que está delante de la ventana. Mide en su lugar la cara o la habitación, en muchos teléfonos con un toque en ese sitio. Entonces la foto se aclara, pero lo que se ve fuera puede quedar blanco."
+		},
+		{
+			"q": "¿Qué diferencia hay entre medición puntual y matricial?",
+			"a": "La medición puntual mira una zona pequeña del encuadre, y la matricial mira muchas partes de todo el encuadre y da un peso a cada una. En la Fujifilm X-T3, la zona puntual abarca el 2 %. Con la puntual, mover un poco la cámara puede cambiar toda la foto. Con todo el encuadre el cambio suele ser más suave, y la cámara toma decisiones que no puedes ver."
+		},
+		{
+			"q": "¿Qué pasa si mantengo pulsada la pantalla del móvil al hacer una foto?",
+			"a": "En muchos teléfonos esto bloquea a la vez la luz y el enfoque en ese sitio. En un iPhone [aparecen las palabras Bloqueo de AE/AF](https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios), y otro toque lo desbloquea. Mientras está bloqueado, puedes mover el encuadre y la luminosidad se mantiene. También se mantiene cuando cambia la luz, así que acuérdate de quitarlo."
+		},
+		{
+			"q": "¿Sirve de algo la medición en modo manual?",
+			"a": "Con una ISO fija solo mueve el indicador, una escala pequeña que muestra cuánto se apartan tus ajustes de lo que haría la cámara. La foto en sí no cambia. Con ISO automática sí cambia, porque la cámara modifica entonces la ISO para seguir a la luz."
+		}
+	]
+}

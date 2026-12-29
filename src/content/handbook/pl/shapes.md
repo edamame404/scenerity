@@ -37,7 +37,11 @@ Zdjęcie jest płaskie, więc to, co na nim widać, zależy od miejsca, w który
 
 Pojedyncze badania wnętrz i mebli nie są zgodne. [W 2022 roku 198 osób](https://doi.org/10.3389/fpsyg.2022.933344) oceniało wygenerowane komputerowo obrazy salonów i te zaokrąglone dostały nieco wyższe oceny za piękno i za to, jak bardzo się podobają. W streszczeniu podano, że dotyczyło to nowoczesnych wnętrz i kobiet. W 2025 roku [dwa eksperymenty z obrazami](https://pmc.ncbi.nlm.nih.gov/articles/PMC12099157/) stołów i krzeseł nie wykazały, żeby ludzie wyraźnie woleli zaokrąglone. [W innym badaniu 196 osób](https://doi.org/10.1038/s41598-025-23543-5) urządzało wirtualny salon i trochę częściej wybierało meble kanciaste. Wynikało to głównie z wyborów mężczyzn. Z tej ostatniej pracy, także z 2025 roku, przeczytano tylko streszczenie (abstrakt).
 
+[[living-rooms]]
+
 Okrągłe i kolczaste kształty kojarzą się też z dźwiękami. W [badaniu z udziałem 917 osób](https://pmc.ncbi.nlm.nih.gov/articles/PMC8591387/) około 72% połączyło „bouba” z kształtem okrągłym, a „kiki” z kolczastym. To skojarzenie było wiarygodne w 17 z 25 sprawdzonych języków.
+
+[[bouba-kiki]]
 
 W tych badaniach pokazywano pojedyncze figury, przedmioty albo wnętrza. Nie znaleziono badania o tym, co okrągły lub kanciasty motyw robi z całym zdjęciem.
 

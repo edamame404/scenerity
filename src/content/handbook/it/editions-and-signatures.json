@@ -1,7 +1,12 @@
 {
-	"_source": "8b00a9d01648",
+	"_source": "a439fadfd3b1",
 	"title": "Tirature, firme e certificati",
 	"summary": "Che cosa significano 2/20, AP, vintage e un certificato su una stampa fotografica, chi fa la promessa dietro il numero e che cosa ne dicono alcune leggi.",
 	"figures.posters.caption": "Due fogli stampati incollati su un muro. Niente dice quante copie ce ne siano. Le lettere sotto il cuore possono essere una firma, ma la foto non lo dice.",
+	"figures.signac.items.0.label": "La stampa",
+	"figures.signac.items.0.alt": "Una stampa chiara con velieri su un mare giallo e verde. Sul margine della carta, in basso a destra, ci sono una piccola firma e un numero.",
+	"figures.signac.items.1.label": "L’angolo in basso a destra",
+	"figures.signac.items.1.alt": "Lo stesso angolo ingrandito. A matita c’è scritto P Signac e, a destra, 28/40.",
+	"figures.signac.caption": "Una stampa del pittore Paul Signac, più o meno degli anni Novanta dell’Ottocento. Sul margine, a matita, ci sono una firma e il numero 28/40, che si legge come stampa 28 di quaranta. Il museo non dice quando è stato scritto il numero.",
 	"figures.backs.caption": "Il retro di alcuni dipinti in un mercato all’aperto. Su ognuno sono scritti a mano un titolo, un nome e un anno, e su alcuni anche i materiali. Dipinti come questi sono di solito pezzi unici, quindi non serve un numero di copie. Su una stampa fotografica il numero si aggiunge."
 }

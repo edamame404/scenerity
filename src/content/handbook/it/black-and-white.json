@@ -1,5 +1,5 @@
 {
-	"_source": "d7d9b7323a3f",
+	"_source": "da81f5d2334a",
 	"title": "Bianco e nero",
 	"summary": "Senza colore restano solo chiaro e scuro. Due colori possono diventare lo stesso grigio, e un filtro cambia quale dei due è più chiaro.",
 	"figures.rings.steps.0.label": "Come sul sito",
@@ -28,5 +28,7 @@
 	"figures.tint.items.1.alt": "Le stesse scale e gli stessi muri con una leggera tinta marrone su tutta la foto.",
 	"figures.tint.items.1.note": "Un solo colore brunastro su tutto.",
 	"figures.tint.edit": "a tutta la foto è stata aggiunta una tinta calda.",
-	"figures.tint.caption": "Le forme di luce e ombra sono le stesse in tutte e due. Cambia solo la tinta."
+	"figures.tint.caption": "Le forme di luce e ombra sono le stesse in tutte e due. Cambia solo la tinta.",
+	"figures.acropolis.alt": "Una vecchia fotografia in toni marroni. Un tempio greco con file di colonne sorge su una bassa altura, tra piccoli alberi. Dietro c’è una collina rocciosa con rovine in cima.",
+	"figures.acropolis.caption": "Una vecchia stampa su carta. Dagli alberi scuri al cielo chiaro, tutti i suoi toni sono sfumature di un unico marrone. Il museo la descrive come una stampa al carbone di tono marrone e spiega che un’immagine di questo tipo è formata da gelatina che contiene pigmento."
 }

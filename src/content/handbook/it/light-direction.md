@@ -31,6 +31,8 @@ L’occhio tende a supporre che la luce venga dall’alto. Capovolgi una foto di
 
 **La luce dal basso** fa il contrario. Le parti inferiori sono chiare e le ombre vanno verso l’alto. All’aperto di solito è luce rimandata dal terreno o dall’acqua. Al chiuso può essere una candela o uno schermo su un tavolo. Joseph Wright dipinse [una scena notturna illuminata da una sola candela](https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump), nascosta sul tavolo in mezzo alle persone.
 
+[[candle]]
+
 **La luce da dietro** (controluce) lascia in ombra il lato che vedi. Una cosa compatta può diventare una forma scura (sagoma, silhouette). Foglie, capelli, stoffe sottili e acqua possono accendersi o prendere un bordo luminoso (luce di contorno).
 
 [[behind]]

@@ -1,0 +1,25 @@
+{
+	"_source": "fc7e60e4ed8b",
+	"items": [
+		{
+			"q": "Wie finde ich den Fluchtpunkt in einem Bild?",
+			"a": "Nehmen Sie zwei Kanten, die in Wirklichkeit parallel sind und von Ihnen wegführen, etwa die beiden Seiten einer Straße, und legen Sie an jede ein Lineal. Wo sich die Lineale kreuzen, ist der Fluchtpunkt. Er kann außerhalb des Bildes liegen: Bei einer Wand auf dem Foto des Innenhofs hier liegt er ungefähr drei Bildbreiten weiter links."
+		},
+		{
+			"q": "Warum scheinen sich Bahnschienen in der Ferne zu treffen?",
+			"a": "Die Schienen behalten denselben Abstand, und dieser Abstand sieht umso kleiner aus, je weiter er entfernt ist. Auf dem Foto rücken die beiden Linien deshalb immer näher zusammen, bis sie sich zu berühren scheinen. Dasselbe geschieht mit den Wänden eines Flurs oder den Rändern einer Straße."
+		},
+		{
+			"q": "Wie verschiebe ich den Fluchtpunkt an eine andere Stelle im Bild?",
+			"a": "Drehen Sie die Kamera. Drehen Sie nach rechts, wandert der Punkt nach links, und drehen Sie nach links, wandert er nach rechts. Gehen Sie, ohne die Kamera zu drehen, bleibt er an derselben Stelle im Bild, und nahe Dinge ändern ihre Größe. Auch Zuschneiden kann ihn verschieben, und dabei fällt ein Teil des Fotos weg."
+		},
+		{
+			"q": "Zieht der Fluchtpunkt den Blick an?",
+			"a": "Laut [einer Studie mit 115 Fotos](https://arxiv.org/abs/1505.03578) ja: Der Bereich um den Punkt zog die Blicke der Menschen an. In einem Beispiel zog Schrift auf dem Foto die Blicke stärker an. Eine zweite Arbeit mit ähnlichem Ergebnis wurde von einem ihrer Autoren zurückgezogen, und in der ersten steht nicht, wie viele Menschen teilnahmen. Die Belege sind also dünn."
+		},
+		{
+			"q": "Warum sieht ein zur Kamera gestreckter Arm kurz aus?",
+			"a": "Etwas, das auf die Kamera zeigt, sieht kürzer aus als dasselbe Ding von der Seite. Das heißt perspektivische Verkürzung. Je direkter der Arm auf Sie zeigt, desto weniger sehen Sie von seiner Länge, und allein am Foto lässt sich seine wirkliche Länge schwer einschätzen."
+		}
+	]
+}

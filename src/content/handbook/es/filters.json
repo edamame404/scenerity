@@ -1,7 +1,12 @@
 {
-	"_source": "dba5bdf42468",
+	"_source": "417a3cde526a",
 	"title": "Filtros en el objetivo",
 	"summary": "Cristal delante del objetivo que cambia la luz antes de que la cámara la registre. Un polarizador quita algunos reflejos, y un filtro oscuro permite un tiempo más largo.",
+	"figures.mudflats.items.0.label": "Filtro girado de modo que el brillo se mantiene",
+	"figures.mudflats.items.0.alt": "Llanura de barro mojada bajo un cielo gris, atravesada por un canal que forma una curva. Las orillas del canal brillan en blanco, y el barro de alrededor se ve gris.",
+	"figures.mudflats.items.1.label": "Filtro girado de modo que el brillo se reduce",
+	"figures.mudflats.items.1.alt": "La misma vista. Las orillas del canal son ahora en su mayor parte marrones, con surcos oscuros y solo pequeños puntos brillantes. El agua de delante también parece marrón.",
+	"figures.mudflats.caption": "Una misma vista, fotografiada dos veces en cuestión de segundos, las dos con un polarizador que se giró entre una foto y otra. En la foto con menos brillo, los ajustes de la cámara dejaron entrar más o menos el doble de luz, así que la diferencia de claridad no se debe solo al filtro. El encuadre también cambia un poco.",
 	"figures.fish.items.0.label": "Bajo un reflejo",
 	"figures.fish.items.0.note": "El reflejo claro queda sobre el pez, y su color se ve pálido.",
 	"figures.fish.items.0.alt": "Un pez naranja pálido bajo el agua, con un reflejo gris claro encima. Un recuadro marca el pez, a la izquierda del centro.",

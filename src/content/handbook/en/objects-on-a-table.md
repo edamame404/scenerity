@@ -22,6 +22,8 @@ You see clear glass mainly by its edges. How they look depends on what stands be
 
 **Dark background.** Put a lit white card on each side, a little behind the glass. The edges turn bright (white line), and it is easier to see that the glass is round.
 
+[[glassware]]
+
 Either way, keep the lamp from shining straight on the glass.
 
 [[bottles]]

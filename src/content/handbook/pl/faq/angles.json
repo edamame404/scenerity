@@ -1,0 +1,21 @@
+{
+	"_source": "baaea1cabc79",
+	"items": [
+		{
+			"q": "Czym się różni kąt ostry od prostego i rozwartego?",
+			"a": "Kąt ostry ma mniej niż 90 stopni, kąt prosty ma dokładnie 90, a rozwarty od 90 do 180. Pełny obrót ma 360 stopni. Dwie wskazówki zegara na tej stronie dzieli około 56 stopni, więc tworzą kąt ostry."
+		},
+		{
+			"q": "Dlaczego kąt prosty na zdjęciu nie wygląda na prosty?",
+			"a": "Róg, który w scenie jest prosty, na zdjęciu jest prosty tylko wtedy, gdy patrzysz na niego dokładnie na wprost. Z boku albo z dołu robi się ostrzejszy lub szerszy. Pokazuje to żółty szyld na tej stronie: z większej odległości jeden z jego rogów ma około 97 stopni, a z bliska i z dołu ten sam róg ma około 113."
+		},
+		{
+			"q": "Jak sprawdzić kąt nachylenia linii na zdjęciu?",
+			"a": "Porównaj linię z krawędzią kadru: linia pozioma ma 0 stopni, a pionowa 90. Kolejnym punktem odniesienia jest linia od rogu do rogu, która w formacie 3:2 ma 33,7 stopnia. Gdy róg wygląda na prosty, przyłóż do ekranu kartkę papieru i zobacz, o ile ten róg różni się od 90 stopni."
+		},
+		{
+			"q": "Czy kąt na zdjęciu to to samo co kąt ustawienia aparatu?",
+			"a": "Nie, kąt oznacza tutaj to samo co w geometrii: jak bardzo jedna linia jest odwrócona od drugiej. Kąt ustawienia aparatu mówi, czy aparat patrzy na motyw z dołu, na wprost, czy z góry, i o tym jest artykuł [Wysokość i kąt ustawienia aparatu](handbook:camera-height). Jedno wiąże się z drugim, bo nowe miejsce aparatu zmienia kąty na zdjęciu."
+		}
+	]
+}

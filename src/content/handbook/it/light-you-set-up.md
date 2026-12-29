@@ -63,6 +63,8 @@ Una finestra non si può spostare, quindi si spostano il soggetto e la fotocamer
 
 I consigli sono diversi. La guida di Fujifilm schiarisce il lato scuro del volto con un cartoncino bianco o con un foglio di alluminio. [Un fotografo sul sito di Nikon](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/using-shadows-and-light-in-your-photographs) usa soltanto la luce della finestra, regola l’esposizione su quella e tiene le ombre come contrasto.
 
+[[window]]
+
 ## Un cartoncino bianco
 
 Tieni un cartoncino bianco dal lato opposto alla lampada, appena fuori dall’inquadratura. Raccoglie una parte della luce e la rimanda nelle ombre. Più è vicino, più le schiarisce. Secondo i nostri calcoli, per un cartoncino di 42 per 59 centimetri illuminato in modo uniforme e rivolto verso il soggetto, arriva questa parte di luce rispetto a un punto a contatto con il cartoncino:

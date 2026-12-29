@@ -1,5 +1,5 @@
 {
-	"_source": "a2142a467515",
+	"_source": "f7f3b5bc8218",
 	"title": "Faire un livre photo ou un zine",
 	"summary": "Comment des photos deviennent des pages : les images qui se font face, le pli au milieu, la coupe aux bords, les agrafes ou la colle, et un exemplaire d’épreuve avant les autres.",
 	"figures.stack.caption": "Une pile de magazines sur une étagère. Les bords tournés vers l’appareil sont des couches de pages minces. On ne voit pas d’ici comment elles tiennent ensemble.",
@@ -8,6 +8,8 @@
 	"figures.facing.items.1.label": "La page en face",
 	"figures.facing.items.1.note": "Couleur. Une ouverture claire avec un bateau blanc, sombre des deux côtés.",
 	"figures.facing.caption": "Deux photos d’albums différents, mises côte à côte pour cet article. La bande de lumière verticale est dans les deux ; le lieu, la couleur et la distance diffèrent.",
+	"figures.magazine.alt": "Une revue ancienne, ouverte. Sur la page de gauche, une colonne de texte imprimé sous le titre London Cabmen. Sur la page de droite, entre de fines lignes rouges, une petite photo brune : un fiacre avec son cocher et un autre homme à côté. Autour de la photo, il reste beaucoup de papier vide.",
+	"figures.magazine.caption": "Une double page de la première partie de Street Life in London, une revue de 1877. Le texte remplit la page de gauche, et une seule photo se trouve sur la page de droite. Le pli passe entre les deux.",
 	"figures.spread.steps.0.label": "Photo entière",
 	"figures.spread.steps.0.alt": "Deux vaches brunes couchées dans l’herbe au bord d’un lac vert, leurs têtes proches l’une de l’autre vers le milieu de la photo.",
 	"figures.spread.steps.0.note": "Les deux têtes se rejoignent près du milieu.",

@@ -1,5 +1,5 @@
 {
-	"_source": "7e7db4ff61d4",
+	"_source": "87869431c75d",
 	"title": "La luce tra il giorno e la notte",
 	"summary": "Il sole basso dà ombre lunghe e colori più caldi, le nuvole rendono la luce uniforme, e di notte subentrano le luci artificiali. L’ora d’oro non ha una definizione unica.",
 	"figures.shadows.items.0.label": "Ombra corta",
@@ -8,6 +8,8 @@
 	"figures.shadows.items.1.note": "L’ombra si allunga dai piedi fino al bordo del vialetto, a destra. Il vialetto è attraversato anche da ombre che vengono da fuori dell’immagine.",
 	"figures.shadows.caption": "Più il sole è alto, più è corta l’ombra della stessa cosa. Sono due luoghi diversi, e per nessuna delle due foto è stata annotata l’ora.",
 	"figures.edge.caption": "Il cielo è di un pallido blu violaceo in alto e quasi bianco sopra le colline. È molto più luminoso del terreno, che è diventato quasi nero. L’ora del giorno non è stata annotata.",
+	"figures.park.alt": "Una vecchia foto brunastra scattata dall’alto. Un uomo e una donna camminano su un vialetto chiaro tra un prato e un lago, vicino a un grande salice. Le loro ombre e quella del tronco si allungano sul vialetto verso l’angolo in basso a sinistra.",
+	"figures.park.caption": "Un parco di Los Angeles intorno al 1919, fotografato da Taizo Kato. Le ombre delle due persone e del tronco arrivano lontano sul vialetto, e questo indica un sole basso. L’ora non è nota.",
 	"figures.street.caption": "Il sole è su una parte dei piani alti, e la parte bassa della casa è in ombra. La linea segue un tratto del confine tra le due. L’ora del giorno non è stata annotata.",
 	"figures.blue.caption": "Il cielo è di un blu profondo e ancora più chiaro delle case, che sono quasi nere. Le lampade sono già luminose. L’ora non è stata annotata, e il colore di una foto non la dimostra.",
 	"figures.clouds.caption": "Piccole nuvole basse nel cielo hanno un colore caldo, e il vetro ne riflette alcune. Sugli edifici non si vede sole diretto. L’ora del giorno non è stata annotata.",

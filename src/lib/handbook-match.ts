@@ -50,7 +50,7 @@ function slips(a: string, b: string, max: number) {
 	return one[b.length];
 }
 /** Two forms of one word: витримка and витримки, lighting and light, crop and cropping. */
-function kin(lang: string) {
+export function kin(lang: string) {
 	const list = (s = '') => new Set(s.split(' ').map((e) => fold(e).s).concat('')), wide = list(ENDINGS[lang]);
 	const close = (NEAR_ENDINGS[lang] ?? []).map((g) => { const l = list(g); if ((lang === 'es' || lang === 'pt') && !g.startsWith('s')) l.delete(''); return l; });   // sol and solo
 	const pairs = (APART[lang] ?? '').split(' ').filter(Boolean).map((p) => p.split('/').map((w) => fold(w).s)).map(([x, y]) => (x.startsWith(y) ? [y, x] : [x, y]));

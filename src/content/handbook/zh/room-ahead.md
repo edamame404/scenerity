@@ -44,7 +44,13 @@
 
 [让人们自己摆放人物](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf)时，看向侧面的人物会被放在能望向画面里面的位置。直视观看者的人物，则没有特定的位置。[对于侧面的脸](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf)，在宽度不同的画面里，前面的空间与后面的空间之比大致不变。这两项研究都只读了摘要。
 
-在 [357 幅单个动物的旧时图画](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf)里，平均来看，前面的空间比后面多，朝左的动物更明显。在 [1831 幅侧面的肖像画](https://doi.org/10.1111/cogs.12866)里，这种情况也很常见（只读了摘要）。两项研究都没有测试观看者喜欢什么。
+在 [357 幅单个动物的旧时图画](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf)里，平均来看，前面的空间比后面多，朝左的动物更明显。
+
+[[dog]]
+
+在 [1831 幅侧面的肖像画](https://doi.org/10.1111/cogs.12866)里，这种情况也很常见（只读了摘要）。两项研究都没有测试观看者喜欢什么。
+
+[[portrait]]
 
 ## 可以试试
 

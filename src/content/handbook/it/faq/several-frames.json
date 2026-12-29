@@ -1,0 +1,25 @@
+{
+	"_source": "8cf714762843",
+	"items": [
+		{
+			"q": "Come funziona la modalità notte del telefono?",
+			"a": "Il telefono raccoglie la luce più a lungo, allinea più fotogrammi e li fonde, così c’è meno disturbo. Nel 2018 i telefoni Pixel di Google scattavano fino a 15 fotogrammi brevi a mano libera, o 6 più lunghi su un treppiede. Le persone che in quel tempo attraversano la scena possono venire mosse o doppie."
+		},
+		{
+			"q": "Perché nella mia foto HDR le persone compaiono due volte?",
+			"a": "Si sono mosse tra gli scatti che la fotocamera ha unito. L’HDR riprende la stessa veduta più scura e più chiara, e tutto ciò che si muove nel frattempo può comparire due volte, lasciare una scia o spezzarsi nel punto di giunzione. Per le persone in movimento puoi disattivare l’HDR e accettare che una finestra luminosa o un angolo scuro perdano dettagli."
+		},
+		{
+			"q": "Perché la foto panoramica viene spezzata?",
+			"a": "Qualcosa si è mosso tra un fotogramma e l’altro, o era troppo vicino alla fotocamera, quindi i bordi non combaciavano. I produttori mettono in guardia da onde, cascate e cose vicine. Gira la fotocamera lentamente e in modo regolare, e tieni i gomiti stretti al corpo o usa un treppiede."
+		},
+		{
+			"q": "Come faccio una doppia esposizione senza che venga troppo chiara?",
+			"a": "Dai a ogni scatto meno luce di quella che riceverebbe una foto singola, perché la luce degli scatti si può sommare. Per due scatti Canon suggerisce uno stop in meno. Ogni scena si vede meglio dove l’altra è scura, e svanisce dove l’altra è molto chiara. Altre impostazioni fanno la media degli scatti, oppure in ogni punto tengono solo il più chiaro o il più scuro. Alcune fotocamere conservano solo l’immagine unita, quindi controlla il menu se vuoi anche gli scatti singoli."
+		},
+		{
+			"q": "Che cos’è il pixel shift?",
+			"a": "Il pixel shift è una modalità in cui la fotocamera sposta il sensore di passi minuscoli tra uno scatto e l’altro e unisce gli scatti in una sola foto con più dettagli. Su un modello i file arrivano a 80 megapixel su un treppiede e a 50 a mano libera. È adatto a scene ferme, perché le cose che si muovono tra gli scatti possono lasciare una scia o comparire due volte."
+		}
+	]
+}

@@ -19,11 +19,13 @@ Il metodo riguarda un solo dettaglio. Scegli che cosa conta nella foto e sposti 
 - Il metodo richiede precisione. Wikipedia parla di un limite di un millimetro su un’immagine in formato A4 e segnala che per quel numero manca una fonte. Mentre si scatta è difficile riuscirci. Quando modifichi la foto, le linee si possono disegnare sopra l’immagine.
 - Spostare un dettaglio su una linea durante la modifica vuol dire [ritagliare](handbook:cropping). Il ritaglio qui sopra ha il 60 per cento dei pixel della foto pubblicata.
 - Quattro linee coprono una buona parte dell’inquadratura. In una foto 3:2 circa l’11 per cento della superficie si trova a non più dell’1 per cento della larghezza da una di loro. Il calcolo è stato fatto per questa pagina.
-- Serve un dettaglio da collocare. Wikipedia cita tra gli usi i ritratti e la pubblicità, e dice che i paesaggi e gli edifici dipendono di più dall’immagine intera o da linee come l’orizzonte.
+- Serve un dettaglio da collocare. Lo dice anche Wikipedia, ma segnala che per una frase su questo punto manca una fonte. Cita tra gli usi i ritratti e la pubblicità, e dice che i paesaggi e gli edifici dipendono di più dall’immagine intera o da linee come l’orizzonte.
 
 ## Che cosa se ne sa
 
 [Westhoff ha riferito](https://en.wikipedia.org/wiki/Diagonal_method) che i dettagli importanti si trovano spesso su queste linee, per esempio gli occhi e le mani nelle opere di Rembrandt. Wikipedia segnala che per l’affermazione su Rembrandt manca una fonte. Gli articoli dello stesso Westhoff, del 2007 e del 2009, non sono stati letti per questa pagina.
+
+[[rembrandt]]
 
 Non è stata trovata nessuna verifica indipendente del metodo, e nessuno studio che abbia chiesto alle persone se preferiscono le foto composte così. DPReview lo mostra su due versioni della stessa sessione fotografica, e il giudizio è quello dell’autore.
 

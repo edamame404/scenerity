@@ -1,7 +1,14 @@
 {
-	"_source": "e6e226ce9372",
+	"_source": "77196df16c76",
 	"title": "Photographie de guerre",
 	"summary": "Comment des photographes ont commencé à montrer la guerre, ce qu’une image peut montrer ou non, quelles photos célèbres sont contestées, et pourquoi des journalistes de presse écrite comme Marie Colvin et Martha Gellhorn font partie de cette histoire.",
 	"figures.window.alt": "Une fenêtre blanche dans un mur de pierre grise. Un flocon de neige en papier est sur la vitre de droite, et un petit cœur sombre est accroché en dessous.",
-	"figures.window.caption": "Ceci n’est pas une photo de guerre. On y voit une fenêtre à Vienne, dans la série Enfance occupée de ce site, sur une enfance que la guerre a mise hors de portée. L’image seule ne vous le dit pas. Les mots de la série le disent."
+	"figures.window.caption": "Ceci n’est pas une photo de guerre. On y voit une fenêtre à Vienne, dans la série Enfance occupée de ce site, sur une enfance que la guerre a mise hors de portée. L’image seule ne vous le dit pas. Les mots de la série le disent.",
+	"figures.van.alt": "Une vieille photo brunâtre d’un fourgon fermé, semblable à une grande caisse, sur de grandes roues en bois et sans chevaux. Les mots « Photographic Van » sont peints sur le côté. Un homme barbu, en casquette et en gilet, est assis à l’avant. Autour, le terrain est plat et nu.",
+	"figures.van.caption": "Voici le fourgon, photographié en Crimée en 1855. « Photographic Van » (fourgon photographique) est peint sur le côté, et l’assistant de Fenton, Marcus Sparling, est assis à l’avant. En plus de la chambre noire, il y avait un endroit pour cuisiner et un autre pour dormir.",
+	"figures.road.items.0.label": "Des boulets de canon sur la route",
+	"figures.road.items.0.alt": "Une route de terre passe entre des pentes nues et pierreuses, sous un ciel vide. Des boulets de canon sombres sont éparpillés sur la route, et beaucoup d’autres se trouvent dans le fossé à sa gauche.",
+	"figures.road.items.1.label": "Pas de boulets de canon sur la route",
+	"figures.road.items.1.alt": "La même route entre les mêmes pentes, vue du même endroit. Ici, il n’y a aucun boulet de canon sur la route. Beaucoup sont dans le fossé, et quelques-uns sur la pente à gauche.",
+	"figures.road.caption": "Fenton a pris les deux photos en Crimée, le même jour de 1855 et du même endroit. Sur les deux, beaucoup de boulets de canon se trouvent dans le fossé. Une seule en montre aussi sur la route."
 }

@@ -13,6 +13,10 @@ Un filtro è un pezzo di vetro davanti all’obiettivo. Cambia la luce prima che
 
 **Polarizzatore.** Lo giri nella sua montatura e guardi. I riflessi sull’acqua, sul vetro e su altre superfici non metalliche diventano più deboli o più forti.
 
+[[mudflats]]
+
+Sull’acqua, un riflesso può coprire ciò che si trova sotto la superficie.
+
 [[fish]]
 
 L’effetto è più forte quando guardi la superficie di sbieco, a circa 30-40 gradi da essa.
@@ -61,7 +65,7 @@ Un cielo si può scurire dopo con una maschera ([modifiche locali](handbook:loca
 
 ## Che cosa se ne sa
 
-Di nessuna foto di questa pagina si sa che sia stata scattata con un filtro.
+Le due foto della distesa di fango sono state scattate con un polarizzatore. Di nessuna delle altre foto di questa pagina si sa che sia stata scattata con un filtro.
 
 Una breve ricerca non ha trovato studi su come le persone reagiscono a foto scattate con e senza questi filtri. Il filtro mist è descritto qui in base alla tabella del suo produttore.
 

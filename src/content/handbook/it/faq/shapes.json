@@ -1,0 +1,25 @@
+{
+	"_source": "4907667a2e21",
+	"items": [
+		{
+			"q": "Perché un piatto rotondo sembra ovale nella mia foto?",
+			"a": "Un cerchio conserva la sua forma solo quando la fotocamera lo guarda esattamente di fronte o esattamente dall’alto. Da qualsiasi altra angolazione diventa un ovale, e più bassa è la fotocamera, più l’ovale è schiacciato. L’articolo mostra due volte lo stesso piatto: dall’alto è alto circa quanto è largo, di sbieco la sua altezza è solo circa tre quinti della larghezza."
+		},
+		{
+			"q": "Perché una palla sembra allungata al bordo dell’inquadratura?",
+			"a": "Un grandangolo, che inquadra una parte ampia della scena, può allungare una palla in un ovale vicino al bordo dell’inquadratura. Vicino al centro la palla conserva il contorno rotondo, da qualunque lato la fotografi. Se sposti la palla verso il centro e la fotografi di nuovo, puoi confrontare i due contorni."
+		},
+		{
+			"q": "Perché una scatola sembra piatta nella mia foto?",
+			"a": "Vista esattamente di fronte, una scatola può mostrare una sola faccia, e la sua profondità resta nascosta. Con un passo di lato o con la fotocamera più in alto se ne vedono due o tre. In cambio si perde la forma esatta: la faccia davanti non è più un rettangolo con quattro angoli retti."
+		},
+		{
+			"q": "Come faccio a fotografare una finestra o un quadro senza deformarli?",
+			"a": "Mettiti esattamente di fronte, con la fotocamera all’altezza del loro centro. Così i quattro angoli restano di 90 gradi. Se da lì non si può fotografare, quando modifichi la foto puoi raddrizzare il rettangolo storto: una parte della foto viene stirata e i bordi vengono tagliati. Per gli edifici alti c’è un articolo a parte sulle [verticali convergenti](handbook:converging-verticals)."
+		},
+		{
+			"q": "Le forme rotonde piacciono più di quelle spigolose?",
+			"a": "In media sì, in misura moderata, come ha trovato [una rassegna di 61 studi](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/). Il risultato era chiaro per gli oggetti e per i disegni senza significato. Per stanze ed edifici non c’era nessuna differenza, e nemmeno tra gli esperti di architettura, design e arte. Non è stato trovato nessuno studio su che cosa fa un soggetto rotondo a una foto intera."
+		}
+	]
+}

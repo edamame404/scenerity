@@ -14,11 +14,11 @@ Co to robi z widokiem i jaka liczba to opisuje (mnożnik ogniskowej, crop factor
 
 **Średni format.** Na [kliszy 120](handbook:choosing-a-film) o długości obrazu decyduje aparat. Nazwy to zaokrąglone centymetry:
 
-- 6×4,5: około 56 na 42 mm, 2,7 razy większa powierzchnia niż przy 35 mm
-- 6×6: około 56 na 56 mm, 3,6 razy
+- 6×4,5: około 56 na 42 mm, 2,7 raza większa powierzchnia niż przy 35 mm
+- 6×6: około 56 na 56 mm, 3,6 raza
 - 6×7: 56 na 67 albo 56 na 70 mm, zależnie od źródła, ponad 4 razy
 
-W aparatach cyfrowych te same słowa często oznaczają mniej. Jedna z popularnych matryc średnioformatowych ma 43,8 na 32,9 mm, czyli około 1,7 razy więcej niż pełna klatka.
+W aparatach cyfrowych te same słowa często oznaczają mniej. Jedna z popularnych matryc średnioformatowych ma 43,8 na 32,9 mm, czyli około 1,7 raza więcej niż pełna klatka.
 
 **Wielki format.** Pojedyncze arkusze, na przykład 4 na 5 cali (około 10 na 13 cm).
 

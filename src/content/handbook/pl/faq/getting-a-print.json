@@ -1,0 +1,25 @@
+{
+	"_source": "1a306b83297f",
+	"items": [
+		{
+			"q": "Czy 150 pikseli na cal wystarczy na dużą odbitkę?",
+			"a": "150 pikseli na cal może wystarczyć na dużą odbitkę, którą ogląda się z większej odległości. Jedno z laboratoriów, Pro Lab, prosi o 300, a 150 nazywa praktycznym minimum. WhiteWall podaje 200 dla dużych odbitek na ścianie. Z dwa razy większej odległości oko rozróżnia o połowę mniej szczegółów, więc z drugiego końca pokoju mniej widać, że brakuje tych drobnych."
+		},
+		{
+			"q": "Czy odbitka w 600 pikselach na cal wygląda ostrzej niż w 300?",
+			"a": "Tego nie rozstrzygnięto, bo nie znaleziono kontrolowanego testu, w którym porównano odbitki fotograficzne przy 300 i przy 600. Ctein, fotograf, który sam drukuje swoje prace, widział 300 jako mniej ostre, ale od 600 do 900 nic nie wydawało mu się wyraźnie ostrzejsze niż jego zwykłe 450 do 500. Ostrzega, że wynik zmieniają drukarka, papier i zdjęcie. Zysk zależy też od tego, z jak bliska patrzysz."
+		},
+		{
+			"q": "Czy można wysłać plik RAW do laboratorium fotograficznego?",
+			"a": "Jedno duże laboratorium, WhiteWall, nie przyjmuje plików RAW. Do odbitek zamawianych przez internet przyjmuje JPG, HEIC i TIFF. [Plik RAW](handbook:raw-and-jpeg) trzeba najpierw otworzyć w programie do obróbki i zapisać w jednym z tych formatów. Inne laboratoria mogą mieć inne listy, więc zajrzyj na stronę, na której twoje przyjmuje pliki."
+		},
+		{
+			"q": "Czy z małego zdjęcia da się zrobić plakat?",
+			"a": "Małe zdjęcie można powiększyć, a na każdy cal papieru przypada wtedy mniej pikseli. WhiteWall ostrzega, że dodawanie pikseli w zwykłym programie do obróbki może dać rozmyty obraz, i wskazuje programy stworzone do powiększania. Inna strona tej firmy mówi, że podwojenie rozmiaru, wykonane przez laboratorium, przy dobrym pliku często się udaje. Czego się spodziewać, pokazuje wycięty fragment wydrukowany w docelowej wielkości."
+		},
+		{
+			"q": "Dlaczego na odbitce brakuje części zdjęcia?",
+			"a": "Laboratorium prawdopodobnie przycięło krawędzie albo wydrukowało zdjęcie trochę większe niż papier, żeby nie został biały brzeg. WHCC na przykład powiększa odbitki fotograficzne o 2%. Znacznie więcej może zniknąć, gdy zdjęcie i papier mają różne [proporcje boków](handbook:aspect-ratio). Przed zamówieniem poszukaj strony laboratorium o krawędziach albo zapytaj, ile się obcina."
+		}
+	]
+}

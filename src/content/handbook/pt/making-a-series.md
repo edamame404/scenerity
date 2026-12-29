@@ -16,6 +16,8 @@ Um lugar pequeno também pode unir algumas fotos. Abaixo, os degraus são sempre
 
 Olhe para tudo em tamanho pequeno e de uma vez. Quem fotografa com filme imprime um rolo inteiro em uma folha, cada imagem do tamanho do negativo (folha de contato). Miniaturas na tela ou impressões pequenas e baratas fazem o mesmo trabalho.
 
+[[sheet]]
+
 Primeiro, tire o que não combina com a frase. Depois, olhe para as fotos que dizem quase a mesma coisa.
 
 [[near]]

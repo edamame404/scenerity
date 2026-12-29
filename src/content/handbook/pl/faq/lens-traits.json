@@ -1,0 +1,21 @@
+{
+	"_source": "365c1a0acffb",
+	"items": [
+		{
+			"q": "Dlaczego rogi moich zdjęć są ciemne?",
+			"a": "Do brzegów kadru dociera mniej światła niż do środka, co nazywa się winietowaniem. Część przyciemnienia często znika, gdy otwór jest mniejszy o 2 do 3 stopni, a każdy stopień to o połowę mniej światła. Rogi może też zasłaniać gruby filtr albo niepasująca osłona przeciwsłoneczna. Wiele aparatów i programów potrafi je rozjaśnić, a wtedy szum może być bardziej widoczny."
+		},
+		{
+			"q": "Skąd się biorą kolorowe obwódki wokół gałęzi na zdjęciach?",
+			"a": "To kolorowe krawędzie, czyli aberracja chromatyczna. Szkło załamuje każdy kolor trochę inaczej, więc tam, gdzie ciemne styka się z jasnym, na przykład gałąź z niebem, może się pojawić cienka kolorowa linia. Mniejszy otwór osłabia niektóre z nich, a te, które rosną ku rogom, zostają. Wiele aparatów i programów do obróbki potrafi je usunąć."
+		},
+		{
+			"q": "Jak uniknąć flary na zdjęciach?",
+			"a": "Odwróć się od światła albo, jeśli jest ono poza kadrem, zacień obiektyw osłoną lub dłonią. Filtr dodaje powierzchnie, które też mogą odbijać światło, więc możesz spróbować zrobić zdjęcie bez niego. Gdy lampa lub słońce jest na zdjęciu, plamy przesuwają się wraz z ruchem aparatu."
+		},
+		{
+			"q": "Czy da się wyprostować wygięte linie przy krawędzi zdjęcia?",
+			"a": "Tak, wiele aparatów i programów do obróbki potrafi je wyprostować. Korekcja trochę obcina brzegi i lekko zmniejsza widoczną szczegółowość, jak podaje Canon. W jednym z modeli Canona trzeba ją włączyć przed zrobieniem zdjęcia, a z plikiem RAW można to zrobić później w programie. Ściany, które się pochylają i pozostają proste, opisuje artykuł [Pochylone ściany](handbook:converging-verticals)."
+		}
+	]
+}

@@ -1,13 +1,17 @@
 {
-	"_source": "bec40228abaa",
+	"_source": "8b1a167c1acf",
 	"title": "Rua e viagem",
 	"summary": "Na fotografia de rua e de viagem, não cabe a você montar a cena. Esperar ou ir junto, perguntar ou passar despercebido, e mostrar um lugar além da vista mais conhecida.",
 	"figures.stage.alt": "Em preto e branco. Um par de olhos enorme ocupa a metade de cima. Abaixo, formas escuras de visitantes estão diante de imagens em uma parede, um deles com a mão levantada.",
 	"figures.stage.caption": "Os olhos grandes formam o fundo, e os visitantes ficam embaixo como formas escuras. Não está registrado se houve uma espera antes desta foto.",
+	"figures.paris.alt": "Uma foto antiga de uma rua larga e molhada, com árvores dos dois lados. Uma mulher de vestido escuro e comprido caminha sozinha com uma trouxa debaixo do braço. Atrás dela vêm uma pessoa com varas compridas no ombro e uma carruagem. À esquerda, atrás de um corrimão, há uma grande figura escura em pé.",
+	"figures.paris.caption": "Uma rua em Paris, fotografada por Alfred Stieglitz em 1911. A mulher é vista a certa distância, e a maioria das pessoas aparece escura contra a rua molhada. As fontes lidas aqui não dizem se as pessoas perceberam a câmera.",
 	"figures.colosseum.items.0.label": "A construção",
 	"figures.colosseum.items.0.note": "Parede e céu, pedra, tijolo e furos.",
 	"figures.colosseum.items.1.label": "A rua",
 	"figures.colosseum.items.1.note": "Venezianas, luminárias e placas vêm primeiro. O Coliseu fecha a rua lá no fundo.",
 	"figures.colosseum.caption": "Uma foto trata de como o Coliseu foi construído; a outra, da cidade em volta dele.",
-	"figures.behind.caption": "A Sagrada Família aparece pequena e pálida ao longe. Uma figura de pedra com um pombo na cabeça ocupa a frente."
+	"figures.behind.caption": "A Sagrada Família aparece pequena e pálida ao longe. Uma figura de pedra com um pombo na cabeça ocupa a frente.",
+	"figures.winter.alt": "Uma foto antiga de uma rua da cidade coberta de neve espessa, com prédios cinzentos e a ponta de uma torre que se perdem ao longe. Uma carruagem escura puxada por cavalos vem em direção à câmera, com o cocheiro no alto. Marcas de rodas cortam a neve na frente.",
+	"figures.winter.caption": "A Quinta Avenida, em Nova York, em 22 de fevereiro de 1893. Alfred Stieglitz escreveu que ficou ali três horas em uma nevasca, à espera do momento certo."
 }

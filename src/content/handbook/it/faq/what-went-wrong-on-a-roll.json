@@ -1,0 +1,25 @@
+{
+	"_source": "b0515408f4e3",
+	"items": [
+		{
+			"q": "Perché sulle mie foto su pellicola ci sono macchie rosse e arancioni?",
+			"a": "Una causa probabile è che la pellicola abbia preso luce prima dello sviluppo, per esempio dal dorso della fotocamera. Un’infiltrazione di questo tipo di solito rovina diversi fotogrammi e lascia intatto il resto del rullino. Dove è arrivata più luce l’immagine è bianca, e lungo il margine di quella zona possono comparire il rosso, l’arancione o il blu. Le guide lette per questo articolo non spiegano questi colori."
+		},
+		{
+			"q": "La mia pellicola l’ha rovinata la fotocamera o il laboratorio?",
+			"a": "Un primo indizio lo danno i numeri lungo il bordo della pellicola, perché compaiono solo con lo sviluppo. Se la pellicola è trasparente e i numeri ci sono, è stata sviluppata ma nella fotocamera non ha ricevuto luce. Se una pellicola a colori è trasparente e senza numeri, nello sviluppo è stato saltato un bagno."
+		},
+		{
+			"q": "Come capisco se la luce è stata troppo poca o lo sviluppo insufficiente?",
+			"a": "Guarda le ombre, che sono le parti più pallide di un negativo. Se lì non c’è quasi nulla, probabilmente la pellicola ha ricevuto troppo poca luce nella fotocamera. Se i dettagli ci sono e tutto il negativo è pallido e piatto, probabilmente lo sviluppo è stato troppo breve o troppo freddo."
+		},
+		{
+			"q": "Perché il mio negativo ha un aspetto lattiginoso?",
+			"a": "Probabilmente il fissaggio è durato troppo poco, e spesso si può rimediare. Due guide di Evident, un produttore di microscopi, consigliano di fissare di nuovo la pellicola in una soluzione fresca. Valgono anche qui le note di sicurezza di [Sviluppare la pellicola](handbook:developing-film). Anche il calore e i raggi X degli aeroporti possono velare una pellicola, e quel danno resta."
+		},
+		{
+			"q": "Perché su più foto c’è la stessa linea sottile?",
+			"a": "Probabilmente c’era qualcosa di piccolo nella fotocamera, proprio davanti alla pellicola, oppure nello scanner. La scena cambia da un fotogramma all’altro e la linea resta nello stesso punto. Guarda il negativo stesso: se lì la linea non c’è, è comparsa durante la scansione."
+		}
+	]
+}

@@ -34,6 +34,8 @@ Um Kanten, die mit der Entfernung zusammenlaufen, geht es unter [Fluchtpunkte](h
 
 **Klare Luft oder Dunst.** Dunst trennt die Ebenen durch ihre Helligkeit. In klarer Luft behält ein ferner Hügel mehr Einzelheiten und Farbe.
 
+[[painted-distance]]
+
 **Nur eine Ebene.** Eine Wand direkt von vorn oder nur ferne Hügel geben wenige Hinweise auf Tiefe. Das Foto wirkt flacher.
 
 ## Was das kostet
@@ -44,7 +46,9 @@ Um Kanten, die mit der Entfernung zusammenlaufen, geht es unter [Fluchtpunkte](h
 
 ## Eine Karte der Entfernungen
 
-Eine Tiefenkarte ist ein Bild, in dem jeder Punkt für eine Entfernung steht, zum Beispiel hell für nah und dunkel für fern. Programme können eine solche Karte aus einem einzigen Foto schätzen. So eine Schätzung kann falsch sein. Auf dieser Seite ist keine Tiefenkarte zu sehen.
+Eine Tiefenkarte ist ein Bild, in dem jeder Punkt für eine Entfernung steht, zum Beispiel hell für nah und dunkel für fern. Programme können eine solche Karte aus einem einzigen Foto schätzen. So eine Schätzung kann falsch sein.
+
+[[depth-map]]
 
 ## Was Studien ergeben haben
 

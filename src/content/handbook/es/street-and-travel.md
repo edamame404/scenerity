@@ -16,7 +16,9 @@ En los dos casos puedes fijar de antemano el enfoque a una distancia. [Enfocar a
 
 **Preguntar.** Los consejos difieren. [Un artículo de Fujifilm](https://www.fujifilm-x.com/global/stories/street-smarts/) propone acercarse con la cámara en la mano, para que quede claro a qué vienes. [National Geographic](https://www.nationalgeographic.com/photography/article/travel-photography-tips) dice que primero hables y saques la cámara después. Fujifilm añade: acepta un no, trabaja rápido y enseña las fotos al terminar. National Geographic propone aprender «hola» y «puedo hacer una foto» en el idioma del lugar.
 
-**Pasar desapercibido.** La gente sigue con lo que estaba haciendo. Para empezar, el fotógrafo del artículo de Fujifilm propone ponerse más lejos, buscar la geometría o mostrar a las personas como formas oscuras. Si la gente se pone nerviosa, dice National Geographic, pregunta o sigue tu camino.
+**Pasar desapercibido.** La gente sigue con lo que estaba haciendo. Para empezar, la fotógrafa del artículo de Fujifilm propone ponerse más lejos, buscar la geometría o mostrar a las personas como formas oscuras. Si la gente se pone nerviosa, dice National Geographic, pregunta o sigue tu camino.
+
+[[paris]]
 
 La ley es otra cuestión y cambia de un país a otro. [Fotografiar a desconocidos](handbook:photographing-strangers) resume algunos de los textos.
 
@@ -43,6 +45,8 @@ Algo cercano a la cámara y algo lejano también dan [profundidad](handbook:laye
 - Preguntar suele acabar con el momento espontáneo.
 - Pasar desapercibido significa que la persona no ha podido opinar.
 - Si dejas fuera la vista conocida, puede costar más reconocer el lugar.
+
+[[winter]]
 
 ## Qué se sabe de ello
 

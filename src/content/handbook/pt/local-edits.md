@@ -12,7 +12,7 @@ Há várias maneiras de fazer uma máscara:
 - Escolher pela luminosidade ou pela cor, por exemplo, só os azuis.
 - Deixar o programa procurar o céu ou o assunto, se ele souber fazer isso.
 
-No laboratório fotográfico, antes dos computadores, segurar a luz sobre uma parte da cópia em papel deixava essa parte mais clara (dodging), e dar mais luz a uma parte a deixava mais escura (burning, daí o nome dodge and burn).
+No laboratório fotográfico, antes dos computadores, fazer chegar menos luz a uma parte da cópia em papel deixava essa parte mais clara (dodging), e dar mais luz a uma parte a deixava mais escura (burning, daí o nome dodge and burn).
 
 ## O que muda quando você mexe nisso
 

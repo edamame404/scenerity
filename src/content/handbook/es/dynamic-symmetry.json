@@ -1,7 +1,9 @@
 {
-	"_source": "f197b11cd408",
+	"_source": "aa53f3cf6ad8",
 	"title": "La simetría dinámica y las líneas inclinadas del propio encuadre",
 	"summary": "Las líneas trazadas desde las esquinas del encuadre se cruzan en puntos que cambian con su formato. Las afirmaciones sobre su origen antiguo están desacreditadas.",
+	"figures.hambidge.alt": "La parte superior de una página de título antigua, en mayúsculas negras: Dynamic Symmetry, The Greek Vase, by Jay Hambidge. Más abajo, a la derecha, hay un rectángulo vertical dibujado con líneas finas. Una línea une sus esquinas inferior izquierda y superior derecha. Una segunda línea sale de la esquina superior izquierda, cruza la primera y termina en el lado derecho, un poco por debajo de la mitad.",
+	"figures.hambidge.caption": "La página de título del libro en el que Jay Hambidge describió la simetría dinámica en 1920. Su pequeño dibujo muestra una diagonal y una recíproca, la línea que sale de la esquina superior izquierda. Se cruzan en ángulo recto.",
 	"figures.swan.steps.0.label": "Dos diagonales",
 	"figures.swan.steps.0.alt": "Un cisne blanco en agua negra junto a una pasarela, con las dos líneas de esquina a esquina. Una de ellas atraviesa el cuerpo del cisne, y la otra pasa por debajo de la pasarela inclinada.",
 	"figures.swan.steps.0.note": "Las diagonales tienen una inclinación de 33,7 grados. El pasamanos de la pasarela tiene unos 31, y el borde inferior de la barandilla, unos 40.",
@@ -22,5 +24,7 @@
 	"figures.dragonfly.steps.2.alt": "La misma libélula en un cuadrado. Solo quedan dos líneas, de esquina a esquina, que se cruzan en el centro del encuadre, justo por encima del cuerpo de la libélula.",
 	"figures.dragonfly.steps.2.note": "Las dos líneas más cortas se unen y forman la segunda diagonal, y los dos ojos se juntan en el centro.",
 	"figures.dragonfly.edit": "recortada a 16:9, que conserva el 84 % de la foto publicada, y a un cuadrado, que conserva dos tercios.",
-	"figures.dragonfly.caption": "El triángulo áureo en tres formatos de encuadre. El borde superior de la barandilla tiene una inclinación de unos 25 grados en los tres, y las líneas dibujadas giran cuando cambia el encuadre."
+	"figures.dragonfly.caption": "El triángulo áureo en tres formatos de encuadre. El borde superior de la barandilla tiene una inclinación de unos 25 grados en los tres, y las líneas dibujadas giran cuando cambia el encuadre.",
+	"figures.bellows.alt": "Un cuadro de una pista de tenis verde, vista un poco desde arriba. Abajo a la derecha, un jugador con ropa clara da una gran zancada y estira el brazo con la raqueta. Detrás de la pista hay filas de espectadores sentados, algunos con sombrilla. Más atrás se ven zonas de césped, árboles oscuros y un edificio largo y de poca altura, con un cielo nublado y rayos de luz. Algunas figuras de la izquierda solo están esbozadas sobre el lienzo sin pintar.",
+	"figures.bellows.caption": "Un partido de tenis que George Bellows pintó en 1920. La National Gallery of Art de Washington escribe que el pintor usó el sistema de Hambidge en sus cuadros de tenis. No se ha comprobado por dónde pasan las líneas del sistema en este cuadro, así que no se ha dibujado ninguna."
 }

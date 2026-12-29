@@ -42,7 +42,11 @@
 
 [ある歴史家](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf)は、西洋の画家たちが壁を平行に描き続けたことや、19世紀には、壁が互いに近づいて見えることを否定する人が多かったことを書いています。
 
+[[piazza]]
+
 ピサの斜塔のまったく同じ写真を2枚並べると、右の塔のほうが大きく傾いて見えます。[3人の視覚研究者の説明](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf)はこうです。下から見た塔は上で近づくものと私たちは予想しているので、2つの塔が平行のままだと、離れていくように見えます。見る人を集めた実験については、報告されていません。
+
+[[pisa]]
 
 ## 試してみること
 

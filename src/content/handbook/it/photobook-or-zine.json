@@ -1,5 +1,5 @@
 {
-	"_source": "a2142a467515",
+	"_source": "f7f3b5bc8218",
 	"title": "Un fotolibro o una zine",
 	"summary": "Come le foto diventano pagine. Immagini affiancate, la piega al centro, il taglio ai bordi, punti metallici o colla, e una copia di prova prima delle altre.",
 	"figures.stack.caption": "Una pila di riviste su uno scaffale. I bordi rivolti verso la fotocamera sono strati di pagine sottili. Da qui non si vede come sono tenute insieme.",
@@ -8,6 +8,8 @@
 	"figures.facing.items.1.label": "La pagina di fronte",
 	"figures.facing.items.1.note": "Colore. Un’apertura luminosa con una barca bianca, buio ai due lati.",
 	"figures.facing.caption": "Due foto di album diversi, affiancate per questo articolo. La striscia verticale di luce c’è in tutte e due; il luogo, il colore e la distanza sono diversi.",
+	"figures.magazine.alt": "Una vecchia rivista aperta. Nella pagina di sinistra c’è una colonna di testo stampato sotto il titolo London Cabmen. Nella pagina di destra, dentro sottili linee rosse, c’è una piccola foto marrone: una carrozza a cavalli con il suo vetturino e un altro uomo accanto. Intorno alla foto c’è molta carta vuota.",
+	"figures.magazine.caption": "Una doppia pagina della prima parte di Street Life in London, una rivista del 1877. Il testo riempie la pagina di sinistra, e in quella di destra c’è una sola foto. Tra le due passa la piega.",
 	"figures.spread.steps.0.label": "Foto intera",
 	"figures.spread.steps.0.alt": "Due mucche marroni sdraiate sull’erba vicino a un lago verde, con le teste vicine tra loro quasi al centro della foto.",
 	"figures.spread.steps.0.note": "Le due teste si incontrano vicino al centro.",

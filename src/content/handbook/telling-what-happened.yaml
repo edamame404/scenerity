@@ -5,6 +5,13 @@ summary:
 cover: tuscany/26-pasta-table
 related: [making-a-series, subject-size, reading-a-photo, photographing-a-person, photographing-strangers, photo-data]
 figures:
+  mill:
+    kind: photo
+    image: work:hine-mill-girl
+    alt: { en: "An old brownish photo of a long room in a factory. In the middle of the aisle stands a young girl in a simple dress with rolled-up sleeves and looks straight into the camera. Rows of spinning machines run past her on both sides, and tufts of cotton lie on the floor.", uk: "Давнє коричнювате фото довгого фабричного цеху. Посеред проходу стоїть маленька дівчинка в простій сукні з підкоченими рукавами й дивиться просто в камеру. Обабіч неї тягнуться ряди прядильних машин, на підлозі лежать жмутки бавовни." }
+    caption:
+      en: "Lewis Hine photographed this girl in a cotton mill in the United States in 1908. His note adds what the photo does not show. She had been tending the machines, and afterwards the overseer told him that she had “just happened in”."
+      uk: "Льюїс Гайн сфотографував цю дівчинку на бавовнопрядильній фабриці у США 1908 року. Його нотатка додає те, чого на фото не видно. Дівчинка працювала біля машин, а наглядач потім сказав, що вона «просто випадково зайшла»."
   class:
     kind: steps
     steps:
@@ -42,6 +49,7 @@ figures:
       en: The photo is the same three times. Only the words from this site change.
       uk: Тричі те саме фото. Змінюються лише слова, взяті з цього сайту.
 sources:
+  - { name: "Lewis Hine, 1908: photo of a girl in a cotton mill with his note, Library of Congress, copy on Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Lewis_Hine,_A_little_spinner_in_the_Mollahan_Mills,_Newberry,_S.C._(LOC_nclc.01451).jpg" }
   - { name: "Georgia State University, 2016: wide, medium and close-up shots (student sheet)", url: "https://sites.gsu.edu/assignmedia/files/2016/08/StuDoc_Photo-Composition_82016-scp431.pdf" }
   - { name: "World Press Photo: what is required in captions, 2027 contest", url: "https://www.worldpressphoto.org/contest/what-is-required-in-captions" }
   - { name: "World Press Photo: what counts as manipulation, 2027 contest", url: "https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation" }

@@ -1,0 +1,25 @@
+{
+	"_source": "c9d0714eb1b0",
+	"items": [
+		{
+			"q": "¿Qué diferencia hay entre un patrón y una textura?",
+			"a": "Un patrón está hecho de cosas que se pueden contar, como ventanas, baldosas o sillas. La textura es el aspecto de una superficie, áspera o lisa, y sus detalles son demasiado pequeños para contarlos uno a uno. Una fila de troncos es un patrón, y la corteza de uno de ellos es una textura."
+		},
+		{
+			"q": "¿Por qué salen rayas onduladas en la ropa de mis fotos?",
+			"a": "La trama fina de la tela choca con la cuadrícula del sensor de la cámara, y aparecen rayas que no estaban en la escena. Esto se llama moaré. [Nikon sugiere](https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/moire-false-color) girar un poco la cámara, cambiar de posición, de zoom (distancia focal) o de enfoque, o usar un orificio más pequeño en el objetivo (abertura). Mira también la foto a tamaño completo, porque una pantalla que la reduce puede añadir rayas propias."
+		},
+		{
+			"q": "¿Cómo hago que un patrón parezca infinito en una foto?",
+			"a": "Deja que se salga por los cuatro bordes del encuadre, y puede parecer que continúa fuera de la foto. Si se ve un final, ves un grupo de cosas en un lugar concreto. Un encuadre lleno de esta manera puede dejar de mostrar qué tamaño tienen las cosas o dónde están."
+		},
+		{
+			"q": "¿Cómo hago que se note lo áspera que es una pared o una piedra?",
+			"a": "Fotografíala cuando la luz llegue desde un lado. La luz roza la superficie y da a cada relieve una pequeña sombra. En una pared exterior puede ocurrir cuando el sol está bajo. Desde más cerca aparecen detalles más finos."
+		},
+		{
+			"q": "¿Por qué llama la atención lo que es distinto en una fila?",
+			"a": "Porque todo lo que lo rodea es parecido. En [pruebas de búsqueda](https://doi.org/10.1016/0010-0285%2880%2990005-5), la gente encontró una cosa que se distinguía por un solo rasgo sencillo, como el color o la dirección, casi igual de rápido entre pocas que entre muchas. Eso sí, se les había dicho qué debían buscar, y no se ha encontrado ninguna prueba con un patrón roto en fotografías."
+		}
+	]
+}

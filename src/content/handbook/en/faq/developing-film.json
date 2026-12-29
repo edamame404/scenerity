@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "How long does it take to develop film?",
+      "a": "At a lab, a colour roll takes one or two working days plus any time in the post, says the 2026 guide of a New York shop. For black and white it gives up to five days. At home, Ilford's black and white example needs 12 minutes in the developer, at least 3 minutes of fixing and 5 to 10 minutes of washing. Then the film still has to dry."
+    },
+    {
+      "q": "Can I develop film without a darkroom?",
+      "a": "Yes. Only the loading needs complete darkness, and a lightproof bag is enough for that. Once the film is wound onto the spiral and the tank is closed, the rest happens in room light. Making prints from the negatives is a separate job, described in [first darkroom print](handbook:first-darkroom-print)."
+    },
+    {
+      "q": "Can I develop colour film at home?",
+      "a": "Yes, and it leaves less room for error than black and white. Wikipedia's table for the C-41 process gives the developer 3 minutes 15 seconds at 37.8 °C, give or take 0.15 °C, so you need a way to hold the temperature. With a home kit, follow its own leaflet. Kodak's safety sheet for a C-41 developer warns of allergic skin reactions and asks for good ventilation."
+    },
+    {
+      "q": "Can a colour lab develop black and white film?",
+      "a": "Some black and white films, yes: Ilford XP2 Super, for example, goes through the colour process C-41. Most others have a process of their own, so ask whether the lab runs it before you send the roll. In the price guide of a New York shop, black and white costs $3 to $8 more than colour, because it is developed by hand."
+    },
+    {
+      "q": "Is it cheaper to develop film at home?",
+      "a": "Per roll, yes: a New York shop's 2026 guide gives $1 to $3 at home and $12 to $25 for a colour roll with scans at a lab. The first equipment and chemicals cost $80 to $100, so with these prices they are paid for after about 4 to 12 rolls (our calculation). A scanner and your time are not counted."
+    }
+  ]
+}

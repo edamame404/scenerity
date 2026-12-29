@@ -1,0 +1,25 @@
+{
+	"_source": "db429048d421",
+	"items": [
+		{
+			"q": "Combien de photos faut-il pour une série ?",
+			"a": "Les sources lues pour cet article ne donnent pas de nombre fixe. Avec moins de photos, chacune a plus de poids, et avec davantage il y a de la place pour les chemins de traverse. L’article montre trois photos des mêmes marches au bord de la mer et huit photos de goélands tirées d’un album de 41. Pour sentir la différence, réduisez 30 photos à quinze, puis à huit."
+		},
+		{
+			"q": "Comment choisir entre deux photos presque identiques ?",
+			"a": "Demandez-vous ce que chacune apporte. Les deux peuvent rester si chacune montre quelque chose qui manque à l’autre. Les goûts diffèrent ici : dans [une étude](https://pixl.cs.princeton.edu/pubs/Chang_2016_ATF/chang2016-triage-preprint.pdf), dix propriétaires d’albums ont choisi leur photo préférée dans 551 groupes de photos semblables. Dans 358 groupes, des inconnus avaient voté pour la même, et dans un tiers environ ce n’était donc pas le cas."
+		},
+		{
+			"q": "Faut-il la même retouche pour toutes les photos d’une série ?",
+			"a": "Les photos d’une série n’ont pas besoin de la même retouche, mais un aspect commun est l’une des choses qui peuvent les relier. Des photos prises avec un seul appareil, un seul objectif et une seule pellicule sont déjà proches les unes des autres. Quand les sources sont variées, [une même retouche pour toutes](handbook:editing-order) peut les rapprocher. Trop de répétition rend les images difficiles à distinguer."
+		},
+		{
+			"q": "Peut-on faire une série avec des photos déjà prises ?",
+			"a": "Oui, les étapes peuvent se suivre à rebours. Les huit photos de goélands de cet article ont été choisies dans un album déjà terminé. Écrivez une phrase sur ce qui relie les photos, comme « des goélands et de vieilles pierres dans une seule ville », et retirez ce qui ne correspond pas à cette phrase. Ce qui manque peut devenir une raison de ressortir."
+		},
+		{
+			"q": "L’ordre des photos dans une série est-il important ?",
+			"a": "L’ordre semble compter un peu, si l’on en croit un test. En [2015](https://www.cs.ubc.ca/~lsigal/Publications/wacv2015sadeghi.pdf), des personnes choisissaient un album de photos de vacances parmi quatre. L’album choisi et ordonné par une personne l’a emporté dans 32,8 % des cas, et les mêmes photos mélangées dans 28 %, alors que le hasard donne 25 %. On peut aussi ignorer l’ordre, puisque les visiteurs parcourent une exposition dans les deux sens et que les lecteurs feuillettent les livres à l’envers."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "7a666b937b29",
+	"items": [
+		{
+			"q": "¿Qué necesito para empezar además de la cámara?",
+			"a": "Muchas cámaras digitales necesitan una tarjeta de memoria, y hacen fotos sin la mayoría de los demás accesorios. El manual de la Fujifilm X-T3, por ejemplo, dice que las tarjetas se venden por separado. Un trípode o una bolsa resuelven un problema concreto, como la [trepidación](handbook:camera-shake) o los golpes por el camino."
+		},
+		{
+			"q": "¿Qué diferencia hay entre U3 y V30 en una tarjeta de memoria?",
+			"a": "Los dos signos prometen la misma velocidad mínima de escritura sostenida, 30 megabytes por segundo. Vienen de dos series distintas: U3 es una clase de velocidad UHS, y V30, una clase de velocidad de vídeo. La velocidad sostenida importa sobre todo en vídeo. La SD Association escribió en 2016 que las clases más lentas, 2, 4 y 6, funcionan bien si solo se hacen y se guardan fotos."
+		},
+		{
+			"q": "¿Puedo borrar las fotos de la tarjeta desde el ordenador?",
+			"a": "El manual de Fujifilm para la X-T3 pide borrarlas con la cámara. La misma página dice que cambiar el nombre de los archivos de la tarjeta puede dar problemas al ver las imágenes. Copia primero las fotos en el ordenador y trabaja allí con las copias. Otros fabricantes pueden decir otra cosa, así que mira el manual de tu cámara."
+		},
+		{
+			"q": "¿Por qué la cámara dice que la tarjeta de memoria está bloqueada?",
+			"a": "La pequeña pestaña de protección contra escritura del lateral de la tarjeta está en la posición de bloqueo. Una tarjeta bloqueada no se puede formatear, y no se puede guardar ni borrar ninguna foto en ella. El manual de la X-T3 de Fujifilm pide apagar la cámara antes de sacar la tarjeta, y mover la pestaña a la posición de desbloqueo antes de poner una tarjeta."
+		},
+		{
+			"q": "¿Es seguro llevar el trípode con la cámara puesta?",
+			"a": "El fabricante de trípodes Benro advierte de que no se debe llevar un trípode con la cámara puesta. Pide quitar la cámara, el objetivo y todo el resto del equipo antes de mover el trípode. También advierte de que no hay que dejar un trípode sin vigilancia donde alguien pueda tropezar con él."
+		}
+	]
+}

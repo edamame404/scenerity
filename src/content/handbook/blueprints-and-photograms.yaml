@@ -11,6 +11,13 @@ figures:
     caption:
       en: The wall works here like the paper of a photogram, only it keeps nothing. The palm stands away from the wall, so the edges of its shadow are soft. A leaf pressed flat on paper gives sharper ones.
       uk: Стіна тут працює як папір для фотограми, тільки нічого не зберігає. Пальма стоїть не впритул до стіни, тому краї тіні м’які. Листок, притиснутий до паперу, дає різкіші.
+  algae:
+    kind: photo
+    image: work:atkins-dictyota
+    alt: { en: "A blue page with pale shapes of seaweed. A large one with many flat, forked branches fills the middle, and several small ones with thin threads lie above it. Handwritten at the foot: Dictyota dichotoma, in the young state, & in fruit.", uk: "Синя сторінка зі світлими обрисами водоростей. Посередині велика, з багатьма пласкими роздвоєними гілками, над нею кілька малих із тонкими нитками. Унизу від руки написано: Dictyota dichotoma, in the young state, & in fruit." }
+    caption:
+      en: "A page of Anna Atkins’s book, from about 1843 to 1853. Each seaweed lay on the paper and left its shape. Where its parts overlap, less light came through, and the shape is paler."
+      uk: "Сторінка з книжки Анни Аткінс, близько 1843–1853 років. Кожна водорість лежала на папері й лишила свій обрис. Де її частини накладаються одна на одну, світла пройшло менше, і обрис там світліший."
   blue:
     kind: compare
     before:
@@ -23,10 +30,11 @@ figures:
       alt: { en: "The same shadow is now a light blue shape on dark blue gravel.", uk: "Та сама тінь тепер світло-блакитна на темно-синьому гравії." }
     edit: { en: "light and dark were swapped, the contrast was raised and the picture was tinted blue.", uk: "світле й темне поміняно місцями, контраст посилено, зображення тоновано в синій." }
     caption:
-      en: An imitation of the logic of a blue photogram. What was in shadow stays pale, and what was lit turns blue. No real blueprint is shown in this article.
-      uk: Імітація того, як влаштована синя фотограма. Що було в тіні, лишається світлим, а що було на світлі, синіє. Справжнього синього відбитка в цій статті немає.
+      en: An imitation of the logic of a blue photogram. What was in shadow stays pale, and what was lit turns blue. The page of seaweed further up is a real blueprint.
+      uk: Імітація того, як влаштована синя фотограма. Що було в тіні, лишається світлим, а що було на світлі, синіє. Сторінка з водоростями вище є справжнім синім відбитком.
 sources:
   - { name: "V&A: cameraless photography", url: "https://www.vam.ac.uk/articles/cameraless-photography" }
+  - { name: "Rijksmuseum: Anna Atkins, Dictyota dichotoma, page 144 of Photographs of British Algae", url: "https://www.rijksmuseum.nl/nl/collectie/object/RP-F-2016-133-144--254dcd95afa49026f3a6fed60478edac" }
   - { name: "Jacquard: cyanotype kit, instruction booklet (maker's leaflet)", url: "https://static1.squarespace.com/static/5ac4eb022971149bb6d709d3/t/65f464dcc0b6002f9553d9e4/1710515428118/Cyanotype+Kit+-+INSTRUCTION+BOOKLET.pdf" }
   - { name: "University of Illinois, PSAP: cyanotype, salt, platinum and carbon prints", url: "https://psap.library.illinois.edu/format-id-guide/photoprint" }
   - { name: "George Eastman Museum: glossary of photographic processes", url: "https://www.eastman.org/sites/default/files/GEM-Glossary%20of%20photographic%20processes-UPDATE.pdf" }

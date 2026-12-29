@@ -1,0 +1,21 @@
+{
+	"_source": "afbdbee29f11",
+	"items": [
+		{
+			"q": "Qui a inventé la règle des tiers ?",
+			"a": "Le premier à avoir écrit ce nom est John Thomas Smith, dans son livre Remarks on Rural Scenery, en 1797. Il est parti d’une remarque du peintre Joshua Reynolds sur le clair et le sombre dans un tableau, et l’a étendue à un paysage partagé en un tiers et deux tiers. Parmi ses exemples, il y a le ciel, l’eau et la terre. En 1845, George Field a répondu, dans un livre sur la couleur, que cela ne donne pas de loi générale."
+		},
+		{
+			"q": "Pourquoi la règle des tiers fonctionne-t-elle ?",
+			"a": "La question de savoir si elle fonctionne reste ouverte, car les études se contredisent. L’idée est qu’un sujet sur les lignes donne à l’image plus de tension et d’intérêt qu’un sujet au centre. Dans des tests avec des images d’une seule chose, pourtant, les gens ont choisi le centre, et une étude de photos très bien notées n’a accordé à la règle qu’un rôle mineur, tout au plus. Quand de nombreuses personnes ont recadré 68 photos, elles ont suivi les tiers de façon plus constante que deux autres principes."
+		},
+		{
+			"q": "Peut-on utiliser la règle des tiers pour un portrait ?",
+			"a": "Oui, on l’utilise souvent pour les personnes. Il est courant de placer le corps le long d’une ligne verticale et les yeux sur une ligne horizontale. Quand la personne regarde d’un côté, c’est en général de ce côté que l’on laisse la plus grande partie de l’espace supplémentaire. L’article sur [l’espace devant le sujet](handbook:room-ahead) montre ce que cet espace change."
+		},
+		{
+			"q": "Peut-on appliquer la règle des tiers après avoir pris la photo ?",
+			"a": "Oui, en recadrant. Affichez la grille de l’outil de recadrage et coupez l’image jusqu’à ce que le sujet se trouve sur une ligne. Cela coûte des pixels, les petits points dont une photo est faite : chaque recadrage de la feuille sur cette page en garde 30 %. À la prise de vue, on tourne un peu l’appareil et on ne perd rien."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "b620f51fa3b2",
+	"items": [
+		{
+			"q": "Quelle sensibilité ISO choisir pour la pellicule d’un compact argentique ?",
+			"a": "Toute sensibilité que l’appareil peut lire sur la cartouche, et c’est la lumière qui décide laquelle aide. Dans les endroits sombres, un nombre plus élevé demande moins de lumière et fait porter le flash plus loin : pour l’O-Product, Olympus donne 4,5 m à ISO 100 et 9 m à ISO 400. En échange, le grain est en général plus fort ([sensibilité d’une pellicule](handbook:film-speed)). Certains appareils ne connaissent que quelques paliers : l’O-Product a 50, 100, 400 et 800, et son mode d’emploi ne dit pas lequel reçoit une pellicule ISO 200."
+		},
+		{
+			"q": "Pourquoi les photos de mon compact argentique sont-elles floues ?",
+			"a": "Le sujet était peut-être trop près, ou hors du petit cadre de mise au point. L’O-Product fait la mise au point à partir de 0,65 m et le Canon Prima Mini II à partir de 0,45 m, et ce qui est plus près reste flou. L’autofocus de l’O-Product peut aussi se tromper sur des choses brillantes ou noires et à travers une vitre. Si toute l’image a bougé, le temps de pose était peut-être long : sans flash, celui du Canon peut s’allonger jusqu’à 2 secondes."
+		},
+		{
+			"q": "Quelles piles pour un vieux compact argentique ?",
+			"a": "Cela dépend du modèle : regardez donc dans le mode d’emploi ou dans le compartiment à piles. Le Canon Prima Mini II prend une pile CR123A de 3 volts. L’Olympus O-Product prend deux piles AAA, et son flash a son propre compartiment à piles. Avec des piles faibles, le moteur peut s’arrêter avant que la pellicule soit entièrement rembobinée."
+		},
+		{
+			"q": "Peut-on retirer la pellicule avant la fin ?",
+			"a": "Sur les deux appareils décrits ici, oui. L’Olympus O-Product a un petit bouton de rembobinage sur lequel on appuie avec la pointe d’un stylo, et le moteur s’arrête tout seul quand la pellicule est rentrée dans sa cartouche. La page de Canon pour le Prima Mini II cite aussi le rembobinage en cours de pellicule. N’ouvrez le dos que lorsque le moteur s’est tu."
+		}
+	]
+}

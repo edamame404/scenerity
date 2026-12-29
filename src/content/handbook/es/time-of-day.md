@@ -24,9 +24,13 @@ Depende de la estación y de lo al norte o al sur que estés. Esta tabla da la a
 
 **Sol alto.** Las sombras son cortas y quedan debajo de las cosas. En un día despejado la luz es intensa, y la diferencia entre sol y sombra es grande. La luminosidad cambia despacio: con el sol a 60 grados, un suelo llano recibe solo alrededor del doble de luz que a 30 grados ([tabla para cielo despejado](https://stjarnhimlen.se/comp/radfaq.html)).
 
-**Sol bajo.** La luz llega de lado, así que las sombras se alargan y se nota la textura. Por el camino ha atravesado más aire, que le quita buena parte del azul, y el color se vuelve más cálido. Con el sol a 10 grados, la luz atraviesa [5,6 veces la cantidad de aire](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) que cruzaría si viniera de justo encima. El sol directo también es más débil, de modo que la luz del cielo rellena más las sombras y [el contraste baja](https://en.wikipedia.org/wiki/Golden_hour_(photography)). El rato que sigue al amanecer y el que precede a la puesta de sol se llaman hora dorada. André Kertész aprovechó un sol así de bajo en [una foto de un pueblo de 1924](https://clevelandart.org/art/2021.114).
+**Sol bajo.** La luz llega de lado, así que las sombras se alargan y se nota la textura. Por el camino ha atravesado más aire, que le quita buena parte del azul, y el color se vuelve más cálido. Con el sol a 10 grados, la luz atraviesa [5,6 veces la cantidad de aire](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) que cruzaría si viniera de justo encima. El sol directo también es más débil, de modo que la luz del cielo rellena más las sombras y [el contraste baja](https://en.wikipedia.org/wiki/Golden_hour_(photography)).
 
 [[edge]]
+
+El rato que sigue al amanecer y el que precede a la puesta de sol se llaman hora dorada. André Kertész aprovechó un sol así de bajo en [una foto de un pueblo de 1924](https://clevelandart.org/art/2021.114).
+
+[[park]]
 
 Entre casas o colinas, el sol abandona primero el suelo y al final los tejados.
 

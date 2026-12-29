@@ -1,8 +1,10 @@
 {
-	"_source": "83a1b1435e2b",
+	"_source": "b5ecd204f02e",
 	"title": "Encargar una copia en papel",
 	"summary": "El tamaño al que se puede imprimir una foto depende de sus píxeles y de lo cerca que se ponga la gente. Además, un laboratorio puede cortar una tira estrecha de los bordes, y una prueba pequeña muestra el resultado antes que la copia grande.",
 	"figures.wing.caption": "Un dibujo grande al carboncillo en la pared de una galería, visto de lejos, con una persona borrosa que pasa por delante. Desde aquí se abarca la imagen entera. Quien se ponga justo delante puede buscar las líneas más finas.",
+	"figures.dots.alt": "La cara de un gato formada por pequeños puntos redondos de color azul claro, rosa, amarillo y negro. Un fino marco rojo señala un cuadrado pequeño sobre una parte de un ojo y el pelo de al lado. El mismo cuadrado aparece mucho más grande abajo a la derecha, donde se distinguen puntos sueltos, algunos de ellos superpuestos.",
+	"figures.dots.caption": "La cara de un gato hecha con puntos de cuatro colores: cian (un azul claro), magenta (un rosa que tira a morado), amarillo y negro. El cuadrado con una parte del ojo se ve ampliado abajo a la derecha. El autor de esta imagen imitó por ordenador los puntos de una imprenta.",
 	"figures.trim.steps.0.label": "Foto entera",
 	"figures.trim.steps.0.alt": "Una lámpara naranja de pantallas redondas superpuestas, vista desde abajo. Una tira muy fina de techo separa la pantalla más grande del borde superior de la foto.",
 	"figures.trim.steps.0.note": "La pantalla más grande termina justo debajo del borde superior.",

@@ -1,5 +1,5 @@
 {
-	"_source": "a777bb846f6c",
+	"_source": "cfb56ec2ed2d",
 	"title": "Farben im Zusammenspiel",
 	"summary": "Manche Fotos enthalten eine Farbe, manche benachbarte, und manche stellen weit auseinanderliegende Farben gegeneinander. Dieser Artikel zeigt, wie man sie am Farbkreis abliest und wo sich Studien über Harmonie uneinig sind.",
 	"figures.close.items.0.label": "Eine Farbe",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Nachbarn",
 	"figures.close.items.1.note": "Rot, Orange und Gelb. Neun Zehntel der farbigen Fläche liegen innerhalb von etwa 34 Grad.",
 	"figures.close.caption": "Ein schmales und ein breiteres Stück des Farbkreises. Die Gradzahlen wurden an den veröffentlichten Fotos gemessen, im Farbkreis der Bildschirme, und gerundet.",
+	"figures.chevreul.alt": "Ein Ring aus 72 schmalen Keilen auf vergilbtem Papier, jeder in einer eigenen Farbe. Oben liegt Grün. Im Uhrzeigersinn folgen Gelb, Orange, unten Rot, dann Violett und Blau. In der Mitte steht ein französischer Titel.",
+	"figures.chevreul.caption": "Ein Farbkreis mit 72 Farben von Michel Eugène Chevreul, 1864 in Paris veröffentlicht. Die Farben derselben drei Paare liegen sich darin gegenüber. Die Namen am Rand sind französisch: vert heißt Grün, rouge Rot, bleu Blau und jaune Gelb.",
 	"figures.opposite.alt": "Eine Person in einer hellblauen Jeansjacke vor einem leuchtend gelben Metallschrank, dahinter eine graublaue Wand. Drei Punkte sind markiert: auf dem Schrank, auf der Jacke und auf der Wand.",
 	"figures.opposite.caption": "Gelb mit zweierlei Blau. An den markierten Punkten liegt der Schrank bei etwa 51 Grad, die Jacke bei etwa 202 und die Wand bei etwa 212. Gelb und die Jacke liegen rund 150 Grad auseinander, bei genau gegenüberliegenden Farben wären es 180.",
 	"figures.three.alt": "Eine helle Steinstatue zwischen rosa Blüten und grünen spitzen Blättern unter blauem Himmel. Drei Punkte sind markiert: auf einer rosa Blüte unten links, auf einem hohen Blatt über der Statue und auf dem Himmel rechts.",
@@ -21,5 +23,11 @@
 	"figures.strength.steps.2.alt": "Dieselbe Ansicht in Grautönen. Das Seil ist dunkelgrau und geht oben teilweise im dunklen Netz unter.",
 	"figures.strength.steps.2.note": "Vor dem hellen Teil des Netzes bleibt das Seil deutlich. Weiter oben geht es in den dunklen Maschen unter.",
 	"figures.strength.edit": "nur die Farbstärke wurde verringert, erst auf die Hälfte und dann auf null.",
-	"figures.strength.caption": "Rot und Grün mit drei Stufen der Farbstärke. Die Helligkeit blieb, wie sie war."
+	"figures.strength.caption": "Rot und Grün mit drei Stufen der Farbstärke. Die Helligkeit blieb, wie sie war.",
+	"figures.turned.items.0.label": "Wie im Museum",
+	"figures.turned.items.0.alt": "Ein Gemälde mit zwei hohen Pappeln in Orange, Gelb und Grün vor blassen Hügeln. Der Himmel darüber ist tiefblau mit weißen und gelben Pinselstrichen, unten liegt ein heller Weg.",
+	"figures.turned.items.1.label": "Farben gedreht",
+	"figures.turned.items.1.alt": "Dasselbe Gemälde in anderen Farben. Die Pappeln sind blau und violett, der Himmel ist gelbbraun, und die Hügel sind leicht rosa. Die hellen und dunklen Stellen sind dieselben.",
+	"figures.turned.edit": "die Farben des zweiten Bildes wurden im Farbraum CIELAB um 180 Grad gedreht, die Helligkeit blieb gleich. Auf etwa 9 Prozent der Bildfläche können gewöhnliche Bildschirme die neue Farbe nicht zeigen, deshalb wurde dort eine blassere verwendet.",
+	"figures.turned.caption": "Ein Gemälde von Vincent van Gogh aus dem Jahr 1889 und eine Kopie, in der alle Farben um einen halben Kreis gedreht sind. Der blaue Himmel wurde gelbbraun, die orangefarbenen und grünen Bäume wurden blau und violett. Ob die Studie von 2021 dieses Gemälde verwendet hat, ist nicht bekannt."
 }

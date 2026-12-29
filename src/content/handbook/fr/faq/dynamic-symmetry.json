@@ -1,0 +1,21 @@
+{
+	"_source": "72c7b30fe58f",
+	"items": [
+		{
+			"q": "C’est quoi, le triangle d’or en photo ?",
+			"a": "C’est un dessin de trois lignes posé sur l’image : une diagonale d’un coin à l’autre, et une ligne qui part de chacun des deux autres coins et la rencontre à angle droit. Elles partagent l’image en quatre triangles. Le sujet peut remplir l’un d’eux, ou un élément oblique de la scène peut suivre une ligne. Photoshop propose ce dessin parmi ses grilles de recadrage."
+		},
+		{
+			"q": "Quelle est la différence entre la symétrie dynamique et la règle des tiers ?",
+			"a": "Les lignes des tiers sont horizontales et verticales, celles de la symétrie dynamique sont obliques. Les [tiers](handbook:rule-of-thirds) restent aux mêmes pourcentages dans toutes les photos. Les lignes obliques partent des coins, et un recadrage dans un autre format les déplace donc. Les endroits où elles se croisent à angle droit, appelés yeux, sont à 30,8 % des côtés les plus proches dans une photo 3:2 et à 24 % en 16:9."
+		},
+		{
+			"q": "Henri Cartier-Bresson utilisait-il la symétrie dynamique ?",
+			"a": "On le dit, mais on n’a trouvé aucune parole de lui sur la symétrie dynamique. Wikipédia répète cette affirmation sans source. Dans des propos cités par un magazine, il espère que la règle d’or ne sera jamais gravée sur le verre de visée d’un appareil photo, le verre sur lequel on cadre l’image."
+		},
+		{
+			"q": "Les Grecs de l’Antiquité utilisaient-ils la symétrie dynamique ?",
+			"a": "Rien ne le prouve. Jay Hambidge a mesuré des bâtiments grecs et a écrit dans les années 1920 que les Grecs s’en étaient servis pour les concevoir. Deux critiques ont contesté cette idée en 1921 : selon eux, les versions les plus complètes du système pouvaient décrire n’importe quelle forme. En 1979, un texte disait ces théories discréditées."
+		}
+	]
+}

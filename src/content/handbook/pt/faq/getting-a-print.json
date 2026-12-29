@@ -1,0 +1,25 @@
+{
+	"_source": "1a306b83297f",
+	"items": [
+		{
+			"q": "150 pixels por polegada bastam para uma impressão grande?",
+			"a": "150 pixels por polegada podem bastar para uma impressão grande que as pessoas veem de mais longe. Um laboratório, o Pro Lab, pede 300 e chama 150 de mínimo prático. O WhiteWall fala em 200 para impressões grandes na parede. Com o dobro da distância, o olho distingue a metade dos detalhes, então a falta de detalhes finos aparece menos do outro lado da sala."
+		},
+		{
+			"q": "Uma impressão com 600 pixels por polegada fica mais nítida do que uma com 300?",
+			"a": "Isso não está resolvido, porque não foi encontrado nenhum teste controlado que comparasse impressões fotográficas em 300 e em 600. Para Ctein, um fotógrafo que imprime o próprio trabalho, 300 parecia menos nítido, mas de 600 a 900 nada lhe pareceu claramente mais nítido do que os 450 a 500 que ele costuma usar. Ele avisa que a impressora, o papel e a foto mudam o resultado. O ganho depende também da distância a que você fica."
+		},
+		{
+			"q": "Posso mandar um arquivo RAW para o laboratório imprimir?",
+			"a": "Um laboratório grande, o WhiteWall, não aceita arquivos RAW. Para impressões encomendadas on-line, ele aceita JPG, HEIC e TIFF. Um [arquivo RAW](handbook:raw-and-jpeg) precisa antes ser aberto em um programa de edição e salvo em um desses formatos. Outros laboratórios podem ter outras listas, então veja a página de envio do seu."
+		},
+		{
+			"q": "Dá para ampliar uma foto pequena para fazer um pôster?",
+			"a": "Uma foto pequena pode ser ampliada, e então tem menos pixels para cada polegada de papel. O WhiteWall avisa que acrescentar pixels em um programa de edição comum pode deixar a imagem borrada e indica programas feitos para ampliar. Outra página dele diz que dobrar o tamanho, quando o laboratório faz isso, muitas vezes dá certo com um arquivo bom. Um pedaço cortado e impresso no tamanho final mostra o que esperar."
+		},
+		{
+			"q": "Por que falta uma parte da foto na impressão?",
+			"a": "O laboratório provavelmente cortou as bordas ou imprimiu a foto um pouco maior que o papel, para não sobrar uma margem branca. A WHCC, por exemplo, amplia as impressões fotográficas em 2%. Muito mais pode sumir quando a foto e o papel têm [proporções](handbook:aspect-ratio) diferentes. Antes de encomendar, procure a página do laboratório sobre as bordas ou pergunte quanto ele corta."
+		}
+	]
+}

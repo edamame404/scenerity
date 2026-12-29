@@ -1,7 +1,9 @@
 {
-	"_source": "f197b11cd408",
+	"_source": "aa53f3cf6ad8",
 	"title": "Dynamische Symmetrie und die schrägen Linien des Bildes",
 	"summary": "Linien, die von den Ecken des Bildes ausgehen, treffen sich an Stellen, die sich mit dem Bildformat ändern. Die Behauptungen über ihren antiken Ursprung gelten als nicht haltbar.",
+	"figures.hambidge.alt": "Der obere Teil einer alten Titelseite mit schwarzen Großbuchstaben: Dynamic Symmetry, The Greek Vase, by Jay Hambidge. Weiter unten rechts ist mit dünnen Linien ein hochkant stehendes Rechteck gezeichnet. Eine Linie verbindet seine Ecken links unten und rechts oben. Eine zweite Linie beginnt in der Ecke links oben, kreuzt die erste und endet auf der rechten Seite, etwas unterhalb der Mitte.",
+	"figures.hambidge.caption": "Die Titelseite des Buches, in dem Jay Hambidge 1920 die dynamische Symmetrie beschrieb. Die kleine Zeichnung darauf zeigt eine Diagonale und eine Reziproke, die Linie aus der Ecke links oben. Die beiden kreuzen sich im rechten Winkel.",
 	"figures.swan.steps.0.label": "Zwei Diagonalen",
 	"figures.swan.steps.0.alt": "Ein weißer Schwan auf schwarzem Wasser neben einem Fußgängersteg, darüber die zwei Linien von Ecke zu Ecke. Eine davon verläuft durch den Körper des Schwans, die andere unterhalb des schrägen Stegs.",
 	"figures.swan.steps.0.note": "Die Diagonalen sind um 33,7 Grad geneigt. Der Handlauf des Stegs ist um etwa 31 Grad geneigt, die Unterkante seines Geländers um etwa 40.",
@@ -22,5 +24,7 @@
 	"figures.dragonfly.steps.2.alt": "Dieselbe Libelle in einem Quadrat. Nur zwei Linien sind übrig, von Ecke zu Ecke, und sie kreuzen sich in der Bildmitte, knapp über dem Körper der Libelle.",
 	"figures.dragonfly.steps.2.note": "Die beiden kürzeren Linien verbinden sich zur zweiten Diagonale, und beide Augen treffen sich in der Mitte.",
 	"figures.dragonfly.edit": "auf 16:9 zugeschnitten, dabei bleiben 84 Prozent des veröffentlichten Fotos, und auf ein Quadrat, dabei bleiben zwei Drittel.",
-	"figures.dragonfly.caption": "Das Goldene Dreieck in drei Bildformaten. Die Oberkante des Geländers ist in allen dreien um etwa 25 Grad geneigt, und die gezeichneten Linien drehen sich, wenn sich das Format ändert."
+	"figures.dragonfly.caption": "Das Goldene Dreieck in drei Bildformaten. Die Oberkante des Geländers ist in allen dreien um etwa 25 Grad geneigt, und die gezeichneten Linien drehen sich, wenn sich das Format ändert.",
+	"figures.bellows.alt": "Ein Gemälde von einem grünen Tennisplatz, leicht von oben gesehen. Rechts unten macht ein Spieler in heller Kleidung einen weiten Ausfallschritt und streckt den Arm mit dem Schläger aus. Hinter dem Platz sitzen Zuschauer in Reihen, einige mit Sonnenschirmen. Weiter hinten sind Rasenflächen, dunkle Bäume und ein langes, niedriges Gebäude unter einem bewölkten Himmel mit Lichtstrahlen. Einige Figuren links sind nur auf der unbemalten Leinwand skizziert.",
+	"figures.bellows.caption": "Ein Tennisspiel, das George Bellows 1920 malte. Die National Gallery of Art in Washington schreibt, dass er in seinen Tennisbildern das System von Hambidge verwendet hat. Wo die Linien des Systems in diesem Gemälde verlaufen, wurde nicht geprüft, deshalb sind keine eingezeichnet."
 }

@@ -38,6 +38,8 @@ Gdy [ludzie wybierali między kilkoma wielkościami](https://lirias.kuleuven.be/
 
 [W innym badaniu](https://pmc.ncbi.nlm.nih.gov/articles/PMC4796011/) pokazano 30 osobom szare wzory komputerowe, od prostych do złożonych. Średnio najbardziej podobała się umiarkowana złożoność. Średnia ukrywała dwie grupy: 20 osobom wzory podobały się tym mniej, im bardziej były złożone, a 10 osobom odwrotnie, tym bardziej. Były to same wzory, bez fotografii i bez głównego motywu.
 
+[[patterns]]
+
 W trzecim badaniu osoby zaproszone przez internet [przycinały 68 fotografii](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html). Wypełnienie kadru głównym motywem szło w parze z wybieranymi przez nie kadrami, ale autorzy nie uznali tego za rozstrzygające. Przeczytano tylko streszczenie tego raportu.
 
 ## Co wypróbować

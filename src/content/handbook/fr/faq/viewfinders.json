@@ -1,0 +1,21 @@
+{
+	"_source": "68b6bddaf1a6",
+	"items": [
+		{
+			"q": "Pourquoi le viseur devient-il noir quand je prends une photo ?",
+			"a": "Dans un appareil à miroir (reflex), le miroir qui envoie la vue à votre œil s’écarte pour la prise de vue. La lumière atteint alors la pellicule ou le capteur, et le viseur reste noir un instant. Un compact à fenêtre séparée ne s’assombrit pas, parce que sa fenêtre n’a rien à voir avec l’objectif."
+		},
+		{
+			"q": "Pourquoi ma photo ne correspond-elle pas à ce que je voyais dans le viseur ?",
+			"a": "Beaucoup de viseurs montrent un peu moins que ce que l’appareil enregistre, ou voient la scène depuis un endroit légèrement différent. La fenêtre du Canon Prima Mini II couvre 84 % de l’image, et le viseur de l’Olympus OM-1 en couvre 97 %. De plus, une fenêtre séparée se trouve à côté de l’objectif, et les choses proches se décalent donc dans le cadre (parallaxe). De loin, cela ne compte guère."
+		},
+		{
+			"q": "Quelle est la différence entre un viseur optique et un viseur électronique ?",
+			"a": "Un viseur optique montre la scène elle-même à travers du verre, et un viseur électronique montre un petit écran. Le viseur optique n’a pas besoin d’énergie et reste lisible au soleil. Le viseur électronique peut montrer la luminosité et les couleurs telles que les réglages les donneront. Il consomme de la batterie, peut avoir un léger retard sur la scène et peut perdre des détails dans une lumière très contrastée."
+		},
+		{
+			"q": "Qu’est-ce qu’un appareil télémétrique ?",
+			"a": "C’est un appareil avec une fenêtre séparée qui vous aide à régler la distance. Au milieu de la vue se trouve une petite image double, qui se fond en une seule quand la distance est bonne. Beaucoup de ces appareils montrent aussi des lignes claires qui délimitent le cadre, et un peu de la scène en dehors. Certains déplacent ces lignes pendant la mise au point, pour corriger le décalage entre la fenêtre et l’objectif."
+		}
+	]
+}

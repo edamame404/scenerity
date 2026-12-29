@@ -1,0 +1,25 @@
+{
+	"_source": "c0f774037e13",
+	"items": [
+		{
+			"q": "W jakiej kolejności obrabiać zdjęcie?",
+			"a": "Jedna z dróg prowadzi od rzeczy dużych do małych: przycięcie, jasność, kolor światła (balans bieli), potem pojedyncze kolory, pojedyncze fragmenty i ostrość. Można też zacząć od koloru albo przyciąć zdjęcie na samym końcu. W programach, które prowadzą listę zmian, o kolejności ich stosowania często decyduje sam program. Nie znaleziono badania, w którym sprawdzano by, czy ludzie wolą jedną kolejność od innej."
+		},
+		{
+			"q": "Jak wrócić do oryginalnego zdjęcia po obróbce?",
+			"a": "W programie, który zapisuje listę zmian, oryginał nadal istnieje, a zmiany można cofnąć. Aplikacja Zdjęcia na Macu ma do tego polecenie (Revert to Original). Jeśli program zapisuje zmiany w samym obrazie, potrzebna jest kopia zrobiona przed pierwszą zmianą."
+		},
+		{
+			"q": "Dlaczego w innym programie nie widać mojej obróbki?",
+			"a": "Zmiany są często zapisane jako lista obok zdjęcia albo we własnej bibliotece programu, a inny program może tej listy nie zrozumieć. Oryginalny plik pozostał taki, jaki był. Żeby pokazać wynik gdzie indziej, zapisz gotowy obraz ([eksport](handbook:export))."
+		},
+		{
+			"q": "Najpierw odszumianie czy wyostrzanie?",
+			"a": "W internetowym podręczniku na stronie MIT usuwanie szumu stoi przed wyostrzaniem, bo wyostrzanie wzmacnia szum, który pozostał. W naszej własnej próbie różnice między kropkami w chmurach wyszły prawie trzy razy silniejsze, gdy wyostrzanie następowało po dodaniu ziarna, niż gdy je poprzedzało. W programach z listą zmian kolejność często ustala sam program."
+		},
+		{
+			"q": "Dlaczego skopiowane ustawienia wyglądają inaczej na drugim zdjęciu?",
+			"a": "Drugie zdjęcie może być ciemniejsze lub jaśniejsze, więc te same zmiany działają na nie inaczej. W naszym przykładzie lista zrobiona dla jednego zdjęcia zamieniła około 11% jego powierzchni w prawie czystą biel, a na innym zdjęciu około 3%. Niektóre zmiany mogą się też nie skopiować: aplikacja Zdjęcia na Macu nie kopiuje przycięcia, a darktable pomija balans bieli, jeśli go nie zaznaczysz."
+		}
+	]
+}

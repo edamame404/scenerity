@@ -1,0 +1,21 @@
+{
+	"_source": "77af5fefa4c7",
+	"items": [
+		{
+			"q": "O que quer dizer “expor para as sombras”?",
+			"a": "Você mede a luz na parte escura da cena que importa para você e ajusta a câmera por ela. No filme negativo, um lugar escuro que recebeu pouca luz guarda pouco ou nada, e a digitalização não consegue acrescentar o que falta. O filme slide é a exceção, porque as partes claras dele se perdem com facilidade. As pessoas aprendem isso como um costume, e não encontramos nenhuma página de fabricante de câmeras que o apresente como regra."
+		},
+		{
+			"q": "Por que o filme mantém as nuvens e a minha foto digital sai com o céu branco?",
+			"a": "Um sensor tem um limite rígido, e um céu mais claro do que isso fica vazio no arquivo. O filme negativo aceita bem luz a mais: para o Gold 200, a Kodak fala em até três pontos a mais, e um ponto é o dobro da luz. O filme slide tem muito menos margem, e as partes claras dele também se perdem com facilidade. Em uma câmera digital, o [histograma](handbook:histogram-and-clipping) mostra depois da primeira foto se o céu se perdeu."
+		},
+		{
+			"q": "Dá para treinar a fotografia com filme usando uma câmera digital?",
+			"a": "Sim, você pode se acostumar a trabalhar com um só ISO e um só ajuste de cor. Deixe o ISO e o balanço de brancos fixos por um dia inteiro, como faria um rolo de filme, e não olhe para a tela. As partes claras ainda vão sair diferentes, porque um sensor as perde acima de um limite rígido, e o filme negativo tem mais margem ali. Como ler a cena sem a tela está descrito em [medir a luz sem ver a foto](handbook:light-without-preview)."
+		},
+		{
+			"q": "As câmeras de filme registram os ajustes de cada foto?",
+			"a": "A maioria das mais antigas não registra. Se você quiser saber depois o que foi ajustado, anote o número da foto, a abertura e o tempo enquanto fotografa. Com essas anotações, dá para comparar as digitalizações de uma mesma cena feita com quantidades diferentes de luz."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "77af5fefa4c7",
+	"items": [
+		{
+			"q": "Che cosa significa «esporre per le ombre»?",
+			"a": "Misuri la luce nella parte scura della scena che ti interessa e imposti la fotocamera in base a quella. Sulla pellicola negativa una zona scura che ha ricevuto troppo poca luce contiene poco o niente, e una scansione non può aggiungere quello che manca. La pellicola per diapositive fa eccezione, perché le sue parti chiare si perdono facilmente. Si impara come abitudine, e non abbiamo trovato nessuna pagina di un produttore di fotocamere che la presenti come una regola."
+		},
+		{
+			"q": "Perché la pellicola conserva le nuvole e la mia foto digitale ha il cielo bianco?",
+			"a": "Un sensore ha un limite netto, e un cielo più luminoso di quel limite resta vuoto nel file. La pellicola negativa sopporta bene la luce in più: per la sua Gold 200 Kodak indica fino a tre stop di troppo, e uno stop è il doppio della luce. La pellicola per diapositive ha molto meno margine, e anche le sue parti chiare si perdono facilmente. Su una fotocamera digitale l’[istogramma](handbook:histogram-and-clipping) mostra dopo la prima foto se il cielo è perso."
+		},
+		{
+			"q": "Ci si può esercitare per la pellicola con una fotocamera digitale?",
+			"a": "Sì, puoi abituarti a lavorare con un solo ISO e una sola impostazione del colore. Tieni fissi l’ISO e il bilanciamento del bianco per un giorno intero, come farebbe un rullino, e non guardare lo schermo. I punti luminosi verranno comunque diversi, perché un sensore li perde oltre un limite netto e la pellicola negativa lì ha più margine. Come leggere la scena senza schermo è spiegato in [misurare la luce senza anteprima](handbook:light-without-preview)."
+		},
+		{
+			"q": "Le fotocamere a pellicola salvano le impostazioni di ogni foto?",
+			"a": "La maggior parte di quelle vecchie no. Se più tardi vuoi sapere che cosa avevi impostato, annota mentre scatti il numero del fotogramma, l’apertura e il tempo. Con questi appunti puoi confrontare le scansioni di una stessa scena ripresa con quantità di luce diverse."
+		}
+	]
+}

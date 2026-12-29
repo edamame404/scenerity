@@ -6,6 +6,8 @@ La cianotipia è una tecnica che dà un’immagine blu con sali di ferro, luce e
 
 John Herschel inventò la cianotipia nel 1842. Un anno dopo Anna Atkins, una botanica, la usò per un libro sulle alghe britanniche. Dagli anni Ottanta dell’Ottocento servì a copiare i disegni degli ingegneri, e da qui viene la parola inglese «blueprint». László Moholy-Nagy cominciò a fare fotogrammi nel 1922.
 
+[[algae]]
+
 ## Come si fa una stampa blu
 
 Questi passaggi vengono dal libretto di un solo kit, quello di Jacquard.

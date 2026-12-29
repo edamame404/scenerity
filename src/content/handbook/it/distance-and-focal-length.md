@@ -36,6 +36,8 @@ Un sensore piccolo raccoglie solo la parte centrale di quello che l’obiettivo 
 
 In [un altro studio](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) 45 donne e uomini sono stati fotografati a 50, 85 e 105 millimetri (equivalenti nel pieno formato), spostando la fotocamera in modo che la testa restasse della stessa grandezza. La versione a 50 millimetri, ripresa più da vicino, è quella che gli studenti hanno scelto meno spesso come la più attraente. A giudicare questo aspetto sono stati 119 studenti, mentre altri hanno giudicato caratteristiche diverse.
 
+[[faces]]
+
 [Altri ricercatori](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440305/) guardano a chi osserva la foto. Hanno trovato che le persone tendono a guardare le foto fatte con teleobiettivi da troppo vicino e quelle fatte con grandangoli da troppo lontano, e spiegano così l’aspetto appiattito o stirato. Qui sono stati letti solo un comunicato stampa e [una breve lettera a una rivista](https://escholarship.org/uc/item/0g40g8j8), e nessuno dei due dice quante persone hanno partecipato.
 
 ## Da provare

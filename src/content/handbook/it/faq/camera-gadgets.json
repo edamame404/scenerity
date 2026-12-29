@@ -1,0 +1,25 @@
+{
+	"_source": "fe1f76e8a839",
+	"items": [
+		{
+			"q": "Le fotocamere che stampano su carta da scontrini hanno bisogno di inchiostro?",
+			"a": "No, è la carta stessa a scurirsi dove viene scaldata. La stampante ha una fila di minuscoli elementi che scaldano, e la carta ci passa davanti riga per riga. Servono i rotoli giusti, sensibili al calore. Una piccola stampante per scontrini di solito stampa punti neri, e dove ce ne sono molti vicini l’occhio vede grigio."
+		},
+		{
+			"q": "Come si evita che una foto su carta termica sbiadisca?",
+			"a": "Puoi rallentare il processo, e una scansione o una foto della stampa conserva l’immagine stessa. L’Università dell’Illinois dice che le copie termiche cominciano a scurirsi e a sbiadire entro cinque anni, anche se conservate bene. [Ricoh, che produce questa carta](https://www.rei.ricoh.com/technical-support/special-care-for-thermal-paper/), consiglia di tenerla lontana da luce del sole, forti lampade fluorescenti, calore e acqua. Sono sconsigliate anche le cartelline in PVC."
+		},
+		{
+			"q": "La carta termica delle fotocamere per bambini è sicura?",
+			"a": "Non possiamo dirlo, perché non abbiamo trovato nessun test sulla carta venduta per le fotocamere per bambini. Dal 2020 nell’UE la carta termica può contenere al massimo lo 0,02 per cento di bisfenolo A (BPA), il che equivale a un divieto. L’istituto tedesco per la valutazione dei rischi BfR dice che i sostituti, come il bisfenolo S, sono stati studiati meno. Al produttore si può chiedere quale sostanza contengono i suoi rotoli."
+		},
+		{
+			"q": "È pericoloso smontare una fotocamera usa e getta?",
+			"a": "Sì, il flash al suo interno può darti una scossa dolorosa. L’Università del Colorado avverte che il condensatore, la parte che accumula elettricità, si carica a oltre 300 volt e può restare carico anche dopo che la batteria è stata tolta. Lascia chiuso l’involucro."
+		},
+		{
+			"q": "Come sono le foto della Kodak Charmera?",
+			"a": "Sono piccole: 1440 per 1080 punti, cioè 1,6 megapixel, secondo [Wikipedia](https://en.wikipedia.org/wiki/Kodak_Charmera). Il sensore è del piccolo tipo da 1/4 di pollice, e l’obiettivo ha un’apertura fissa di f/2,4. Per fare un confronto, la Fujifilm X-T3 registra circa 26 megapixel. Non abbiamo provato la fotocamera."
+		}
+	]
+}

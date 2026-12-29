@@ -1,0 +1,25 @@
+{
+	"_source": "b13ca0e87b12",
+	"items": [
+		{
+			"q": "Peut-on retrouver les couleurs d’une photo en noir et blanc ?",
+			"a": "Non, si l’appareil n’a enregistré qu’un JPEG en noir et blanc, les couleurs sont perdues. Vous pouvez encore le teinter ou changer son contraste. Un [fichier RAW](handbook:raw-and-jpeg) garde les couleurs, et vous pouvez donc enregistrer à la fois en RAW et en JPEG : l’écran montre des gris, et le fichier RAW reste en couleur."
+		},
+		{
+			"q": "Pourquoi le rouge et le vert se ressemblent-ils en noir et blanc ?",
+			"a": "Une photo en noir et blanc ne garde que la luminosité de chaque chose, et un rouge et un vert peuvent être aussi clairs l’un que l’autre. Ils donnent alors le même gris, et seuls les contours, la texture et les ombres les distinguent. Un filtre de couleur ou les curseurs du rouge et du vert d’un logiciel de retouche peuvent les séparer."
+		},
+		{
+			"q": "Que fait un filtre rouge en photo noir et blanc ?",
+			"a": "Un filtre rouge rend un ciel bleu assez sombre et éclaircit les feuilles d’automne. Il laisse passer sa propre couleur et retient les couleurs opposées. Beaucoup d’appareils l’imitent dans un menu. Un effet fort rend plus visibles le grain et les petits carrés dus à la compression du fichier, surtout dans un ciel uni."
+		},
+		{
+			"q": "C’est quoi, une photo sépia ?",
+			"a": "Une photo sépia a une seule teinte brune posée sur tous ses gris. Cela s’appelle le virage, et certains appareils proposent aussi pour cela le bleu et d’autres couleurs. On peut aussi teinter un JPEG terminé en noir et blanc, car cela ne demande aucune couleur de la scène."
+		},
+		{
+			"q": "Aime-t-on plus les photos en noir et blanc que celles en couleur ?",
+			"a": "Les deux études lues pour cette page penchent plutôt pour la couleur. Dans l’une, de 2023, les photos agréables ont été jugées plus agréables en couleur qu’en gris, et les désagréables plus désagréables. Dans l’autre, de 2019, les paysages en couleur ont plu davantage. Seuls les résumés ont été lus, et ils ne disent pas combien de personnes ont participé."
+		}
+	]
+}

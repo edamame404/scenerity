@@ -36,6 +36,8 @@ Um sensor pequeno capta só o meio do que a lente projeta, por isso a vista é m
 
 [Outro estudo fotografou](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149313) 45 mulheres e homens a 50, 85 e 105 milímetros (em equivalência a full frame), movendo a câmera para que a cabeça ficasse sempre do mesmo tamanho. A versão de 50 milímetros, feita de mais perto, foi a que os estudantes escolheram menos vezes como a mais atraente. Isso foi julgado por 119 estudantes, e outros julgaram características diferentes.
 
+[[faces]]
+
 [Outros pesquisadores](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440305/) apontam para quem olha a foto. Eles constataram que as pessoas tendem a olhar as fotos feitas com teleobjetiva de perto demais e as feitas com grande-angular de longe demais, e explicam com isso a aparência achatada ou esticada. Aqui foram lidos apenas uma nota à imprensa e [uma carta curta](https://escholarship.org/uc/item/0g40g8j8), e nenhuma das duas diz quantas pessoas participaram.
 
 ## Para experimentar

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "What shutter count is too high for a used camera?",
+      "a": "We found no maker's text that gives such a number, and we leave out the figures from shops and photo sites. The count itself can be inexact: the manual of the Fujifilm X-HF1 calls its number approximate, because switching off or looking at photos can also raise it. Some cameras show no count at all. Test photos and trying every button show the state of this one camera."
+    },
+    {
+      "q": "How can I tell whether an old family camera still works?",
+      "a": "First make sure that no film is inside, because opening the back would spoil it. Then look for crust in the battery compartment, shine a torch through the lens, and compare the 1 second setting with your watch. Open the back and fire at several speeds to see the shutter move. Some faults show only on film, so the last test is [a first roll](handbook:first-roll)."
+    },
+    {
+      "q": "Is dust inside a used lens a problem?",
+      "a": "A little dust is fine for the dealer Japan Camera Hunter, who turns down lenses with mould. [Mould](handbook:camera-care) grows on the glass as thin threads. A milky haze can also be plain dirt on the outside. Shine a small torch through the lens to see what is there."
+    },
+    {
+      "q": "Is it worth repairing an old film camera?",
+      "a": "It depends on the fault and on what the camera means to you, because a repair may cost more than the camera. A workshop can name a price first. Some faults are cheap to mend: iFixit replaced the foam that keeps light out of an Olympus OM-2n with a sheet for about 7 euros. Oil on the blades of the aperture can point to a larger repair."
+    },
+    {
+      "q": "What is the crust in the battery compartment of an old camera?",
+      "a": "It is most likely residue from a battery that leaked. Do not touch it with bare skin and keep it away from your eyes. Philips says to wash at once with soap and water if you touch it, and to see a doctor immediately if it gets into an eye or is swallowed. Ask the seller whether the camera still works with a fresh battery."
+    }
+  ]
+}

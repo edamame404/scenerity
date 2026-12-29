@@ -1,5 +1,5 @@
 {
-	"_source": "e2aa3c31f346",
+	"_source": "64fc1657666d",
 	"title": "Una foto, una ráfaga o el disparador automático",
 	"summary": "Una ráfaga da más momentos entre los que elegir y más archivos que ordenar. El disparador automático te permite soltar la cámara.",
 	"figures.gull.items.0.label": "Primera pulsación",
@@ -7,5 +7,15 @@
 	"figures.gull.items.1.label": "Segunda pulsación",
 	"figures.gull.items.1.note": "La gaviota ha llegado al borde derecho, que le corta el pico y un ala.",
 	"figures.gull.caption": "Dos fotos seguidas, con menos de un segundo entre ellas. La cámara estaba ajustada para hacer una foto por pulsación, así que esto no es una ráfaga. Entre una y otra también giró la cámara, y por eso se desplazó el letrero. La primera es la versión del álbum y se ve más clara; la segunda está tal como salió de la cámara.",
-	"figures.sparrows.caption": "Gorriones en un plato que alguien dejó. Las cabezas y las colas se giran de un momento a otro, y dos fotos hechas muy seguidas pueden ser distintas. No se sabe si esta fue una foto suelta o parte de una ráfaga."
+	"figures.sparrows.caption": "Gorriones en un plato que alguien dejó. Las cabezas y las colas se giran de un momento a otro, y dos fotos hechas muy seguidas pueden ser distintas. No se sabe si esta fue una foto suelta o parte de una ráfaga.",
+	"figures.cloud.steps.0.label": "Inicio del vídeo",
+	"figures.cloud.steps.0.alt": "Una gran nube blanca que termina en punta por la derecha, sobre unos árboles y una cadena de montañas lejana. El sol brilla arriba a la derecha.",
+	"figures.cloud.steps.0.note": "La nube termina en punta por la derecha. El sol sigue dentro del encuadre, junto al borde superior.",
+	"figures.cloud.steps.1.label": "A los 10 segundos del vídeo",
+	"figures.cloud.steps.1.alt": "La misma vista. El extremo derecho de la nube está más alto, redondeado y deshilachado. Del sol solo se ve ya una pequeña parte en el borde superior.",
+	"figures.cloud.steps.1.note": "El extremo derecho de la nube se ha vuelto redondo y deshilachado.",
+	"figures.cloud.steps.2.label": "A los 20 segundos del vídeo",
+	"figures.cloud.steps.2.alt": "La misma vista. La nube llega al borde superior y allí se deshace en trozos pequeños. Del sol solo queda el resplandor en la esquina, y a la derecha hay una nube blanca y plana sobre los árboles.",
+	"figures.cloud.steps.2.note": "La nube llega al borde superior, y el sol ha salido del encuadre. Los árboles siguen donde estaban.",
+	"figures.cloud.caption": "Tres momentos de un time-lapse de otro fotógrafo, que hizo una foto cada 4 segundos. Entre un momento y el siguiente pasan unos 16 minutos. Es un cálculo: 10 segundos de vídeo a 24 imágenes por segundo son 240 fotos."
 }

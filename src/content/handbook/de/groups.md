@@ -40,6 +40,8 @@ Die Regel der ungeraden Zahl besagt, dass drei oder fünf Motive interessanter s
 
 Zur Regel der ungeraden Zahl gab es [eine große Untersuchung](https://pmc.ncbi.nlm.nih.gov/articles/PMC4734449/), mit Bildern von Jakobsmuscheln auf einem Teller. Im ersten von sieben Experimenten wählten 1816 Menschen zwischen drei und vier. Drei gewannen nur, wenn sie in einer senkrechten Reihe auf einem runden Teller lagen. In den meisten späteren Experimenten wurden häufiger vier gewählt. Im letzten sahen 100 Menschen Teller mit einer bis sechs Jakobsmuscheln. Sie wählten eher den Teller mit mehr davon, und ob die Zahl gerade oder ungerade war, machte keinen Unterschied. Die Autoren fanden für keine von beiden eine durchgängige Vorliebe. Ein Test mit Fotografien anderer Motive wurde nicht gefunden.
 
+[[scallops]]
+
 Wie nah beieinander Dinge den Menschen gefallen, [wurde in Berkeley geprüft](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/), in kleinen Experimenten mit Bildern von zwei Gegenständen. Im ersten setzten 18 Studierende einen Gegenstand so neben einen anderen, wie es ihnen am besten gefiel. Zusammengehörige Dinge, etwa ein Kuchen und eine Flasche Wein, rückten sie näher zusammen als solche, die nichts miteinander zu tun haben. Überlappen ließen sie die Gegenstände fast nie. In einem anderen wählten 20 Menschen zwischen fertigen Bildern. Zusammengehörige Gegenstände gefielen ihnen nah beieinander besser. Bei nicht zusammengehörigen gewann in zwei von vier Bildreihen der größere Abstand, und die beiden anderen zeigten keine klare Vorliebe.
 
 ## Zum Ausprobieren

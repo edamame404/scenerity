@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Do I have to develop the paper from a solargraph?",
+			"a": "No, the picture is already on the paper when you open the can. It is a negative and it is not fixed, so light goes on darkening it. Open the can in dim light, scan the sheet on a flatbed scanner and invert the file. Then keep the sheet in the dark."
+		},
+		{
+			"q": "What is the longest exposure ever taken?",
+			"a": "The longest one we know of lasted eight years and one month. Regina Valkenborgh put up a beer can with photo paper at a university observatory in 2012, and it was forgotten until 2020. The [University of Hertfordshire](https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can) counted 2,953 arcs of the sun in it and wrote that it is thought to be the longest ever."
+		},
+		{
+			"q": "Why does black and white paper show colours in a solargraph?",
+			"a": "The paper has darkened by itself in the light, without a developer, and the tone it takes can vary. According to [Wikipedia](https://en.wikipedia.org/wiki/Solarigraphy) it depends on the colour of the light, the paper, the temperature, the damp and chemical changes during the exposure."
+		},
+		{
+			"q": "Can I leave a digital camera outside to record the sun's path?",
+			"a": "That can damage the camera. The manual of the Canon PowerShot V10 says that pointing the camera at the sun may damage the sensor or other parts inside. A can with a tiny hole has no lens that gathers sunlight to a point, so it can face the sun for months."
+		},
+		{
+			"q": "Can I put a solargraphy can in a public place?",
+			"a": "Ask the owner of the place first. A sealed can may worry people who find it, so a label with your contact details helps, and your own balcony avoids the question. Passers-by do not show up in the picture, because only things that keep still for the whole exposure leave a trace."
+		}
+	]
+}

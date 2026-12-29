@@ -1,0 +1,25 @@
+{
+	"_source": "b7aa0b2ac952",
+	"items": [
+		{
+			"q": "¿Puedo cambiar el estilo de imagen después de hacer la foto?",
+			"a": "Con un [archivo RAW](handbook:raw-and-jpeg) sí, porque el estilo se elige al revelar el archivo. En un JPEG la receta ya forma parte de la imagen, y un JPEG hecho con un estilo en blanco y negro no puede recuperar el color. Algunos modelos de iPhone te permiten cambiar el estilo más tarde en Fotos, si la imagen se guardó en el formato de alta eficiencia."
+		},
+		{
+			"q": "¿Qué estilo de imagen elijo si voy a editar la foto?",
+			"a": "Canon, Nikon y Sony proponen sus estilos neutros para las fotos que se van a editar. Tienen colores más pálidos y un contraste más suave, así que la foto se ve poco vistosa hasta que la trabajas. Un color y un contraste fuertes pueden juntar matices muy próximos, por ejemplo en una flor roja o en un cielo luminoso."
+		},
+		{
+			"q": "¿El estilo estándar es una foto sin editar?",
+			"a": "No, el estilo estándar también es una receta de color, contraste y nitidez. Canon describe el suyo como vivo, nítido y definido. La cámara lo aplica cuando guarda un JPEG. Un archivo RAW contiene lo que registró el sensor, y un programa tiene que revelarlo."
+		},
+		{
+			"q": "¿Classic Chrome es una película de verdad?",
+			"a": "No, nunca hubo una película con ese nombre. Fujifilm dice que el estilo no se hizo para copiar una película existente y que busca el ambiente de las fotos documentales y las revistas. El caso de Velvia es distinto: es el nombre de un estilo y también el de una película de diapositivas de verdad que Fujifilm vendía."
+		},
+		{
+			"q": "¿Tienen más visitas las fotos con filtros?",
+			"a": "En Flickr sí, según un estudio con 7,6 millones de fotos: las que llevaban filtro tuvieron un 21 % más de probabilidades de ser vistas y un 45 % más de recibir comentarios. En un segundo estudio, las fotos de naturaleza y las hechas con poca luz tuvieron más respuesta sin filtro. Sus autores escriben que sus datos no pueden mostrar si la causa fueron los filtros."
+		}
+	]
+}

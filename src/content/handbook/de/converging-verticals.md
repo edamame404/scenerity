@@ -42,7 +42,11 @@ In [einer Studie von 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-
 
 [Ein Historiker beschreibt](https://people.stfx.ca/rbantjes/Publications/Vertical_Perspective_online.pdf), wie westliche Maler Wände parallel ließen und wie viele Menschen im 19. Jahrhundert bestritten, dass sie sie zusammenlaufen sahen.
 
+[[piazza]]
+
 Legt man zwei identische Fotos des Schiefen Turms von Pisa nebeneinander, scheint sich der rechte stärker zu neigen. [Drei Forschende](https://www.mvr.mcgill.ca/Fred/Papers/KingdomYoonessiGheorghiu_2007.pdf), die sich mit dem Sehen beschäftigen, erklären das so: Von Türmen, die man von unten sieht, erwarten wir, dass sie zusammenlaufen. Bleiben zwei parallel, sieht es aus, als strebten sie auseinander. Von einem Test mit Betrachtern berichten sie nicht.
+
+[[pisa]]
 
 ## Zum Ausprobieren
 

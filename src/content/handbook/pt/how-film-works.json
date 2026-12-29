@@ -1,5 +1,5 @@
 {
-	"_source": "c48d4900089c",
+	"_source": "903bb20f1428",
 	"title": "Como funciona o filme fotográfico",
 	"summary": "A luz deixa uma imagem escondida em cristais minúsculos de prata, e produtos químicos a tornam visível. A cor vem de três tipos de camada, e o resultado é um negativo ou um slide.",
 	"figures.grain.items.0.label": "Como no site",
@@ -12,5 +12,7 @@
 	"figures.films.items.0.note": "No negativo, é a prata que forma a imagem.",
 	"figures.films.items.1.label": "Filme negativo colorido",
 	"figures.films.items.1.note": "No negativo, ela é formada por corantes em três tipos de camada.",
-	"figures.films.caption": "Duas aves aquáticas em dois filmes. As duas fotos aparecem como positivos, com o claro e o escuro no lugar certo. Os negativos em si não são mostrados."
+	"figures.films.caption": "Duas aves aquáticas em dois filmes. As duas fotos aparecem como positivos, com o claro e o escuro no lugar certo. Os negativos em si não são mostrados.",
+	"figures.layers.alt": "Um desenho de duas pilhas de camadas planas, com uma seta da pilha da esquerda para a da direita. À esquerda, catorze camadas brancas, cinza e pretas ficam sobre uma base cinza grossa. Números marcam quatro grupos de cima para baixo: 1 ao lado de duas camadas, 2 ao lado de três, 3 ao lado de uma e 4 ao lado de três. À direita, os mesmos grupos aparecem em amarelo, magenta, magenta-claro e ciano.",
+	"figures.layers.caption": "As 14 camadas de outro filme negativo colorido, o Fujicolor Superia, desenhadas sobre a base grossa de plástico, antes da revelação à esquerda e depois dela à direita. O grupo 1 reage à luz azul, o grupo 2 à verde e o grupo 4 à vermelha, e depois da revelação eles contêm, nessa ordem, corante amarelo, magenta e ciano. O número 3 é uma camada a mais, para a luz verde-azulada, e as espessuras não estão em escala."
 }

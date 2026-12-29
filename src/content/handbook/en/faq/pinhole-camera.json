@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "Why is the picture in a pinhole camera upside down?",
+      "a": "Light travels in straight lines, and all of it has to pass through the same tiny hole. Light from the top of a tree goes down through the hole and lands low on the back wall, and light from the foot of the tree lands high. Left and right change places in the same way."
+    },
+    {
+      "q": "What is the difference between a pinhole camera and a camera obscura?",
+      "a": "Both let light through a small opening into a dark space, where an upside-down picture appears. A camera obscura is mostly used for looking at that picture or tracing it, and a pinhole camera records it on photo paper or film. According to [Wikipedia](https://en.wikipedia.org/wiki/Pinhole_camera), camera obscuras with a lens were popular drawing aids in the 17th century, and the first photographic cameras were built on that model."
+    },
+    {
+      "q": "Can I turn a digital camera into a pinhole camera?",
+      "a": "Yes, if its lens can be taken off. A pinhole, bought or made at home, then goes where the lens was, on a camera with a mirror or a mirrorless one. You see each result at once and find the time by trying. So little light comes through the hole that the camera has to stand still, and the picture stays soft."
+    },
+    {
+      "q": "Can I take a pinhole photo without a darkroom?",
+      "a": "Yes, there is a slow way: strong light darkens photo paper by itself, without a developer. A can with such paper stands outside for days or months, and it shows the path of the sun and the still things around it. The steps are in [months in one picture](handbook:months-in-one-picture). For ordinary short exposures the paper has to be developed in chemicals."
+    },
+    {
+      "q": "Can I watch a solar eclipse with a pinhole?",
+      "a": "Yes, if you look at the picture the hole throws and keep your eyes off the sun. [NASA](https://science.nasa.gov/eclipses/safety/) describes it this way: stand with the sun at your back and let its light fall through a small hole in a card onto a surface in front of you. A small picture of the sun appears there. Do not look at the sun through the hole."
+    }
+  ]
+}

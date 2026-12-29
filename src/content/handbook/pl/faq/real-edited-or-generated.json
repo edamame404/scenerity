@@ -1,0 +1,25 @@
+{
+	"_source": "d288d2dfd981",
+	"items": [
+		{
+			"q": "Jak rozpoznać, czy zdjęcie zrobiła sztuczna inteligencja?",
+			"a": "Często nie da się tego rozpoznać samym patrzeniem, nawet uważnym. W [teście z udziałem ponad 50 000 osób](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes) wygenerowane obrazy rozpoznawano w 72% przypadków po jednej sekundzie i w 80% po dziesięciu. Badacze wymieniają takie oznaki, jak woskowa skóra albo cienie, które nie pasują. Inny sposób to sprawdzić, kto opublikował obraz pierwszy."
+		},
+		{
+			"q": "Czy program potrafi wykryć obraz wygenerowany przez AI?",
+			"a": "Programy często takie obrazy przepuszczają, podaje [omówienie z Northwestern University](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes), zwłaszcza gdy obraz potem przycięto lub skompresowano. Niektóre aparaty i programy dodają do pliku podpisaną historię, która może powiedzieć, czy brała w tym udział AI. Tę historię można usunąć, a plik bez niej nie jest dowodem fałszerstwa."
+		},
+		{
+			"q": "Czy obrobione zdjęcie to fałszywka?",
+			"a": "Czy obrobione zdjęcie uznać za fałszywe, zależy od tego, co zmieniono i co ten obraz obiecuje. Agencja informacyjna Associated Press dopuszcza przycinanie i niewielkie zmiany tonów, a nie przyjmuje takich, które istotnie zmieniają scenę. Obraz, który otwarcie pokazuje, że został złożony, nie obiecuje wiernego zapisu. Podpis może powiedzieć, co tam było i co zostało zmienione."
+		},
+		{
+			"q": "Czy na konkurs fotografii prasowej można wysłać zdjęcie z telefonu?",
+			"a": "World Press Photo przyjmuje zdjęcia z telefonu, jeśli zrobiono je w trybie standardowym. [Strona konkursu](https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation), przeczytana w grudniu 2026 roku, wyklucza HDR, tryb portretowy i panoramę w telefonie oraz dodane przez niego efekty świetlne. Zabronione są wygenerowane części, a także powiększanie za pomocą AI. Inne konkursy mają własne zasady."
+		},
+		{
+			"q": "Czy trzeba oznaczać obraz AI wrzucony do internetu?",
+			"a": "W UE zależy to od tego, kim jesteś i co obraz pokazuje. Od 2 sierpnia 2026 roku osoba lub organizacja, która tworzy deepfake za pomocą AI, musi to ujawnić, a przepisy pomijają osobistą działalność niezawodową. Nie sprawdzano, gdzie kończy się taka działalność, i nie przeczytano zasad innych krajów ani poszczególnych serwisów. To nie jest porada prawna."
+		}
+	]
+}

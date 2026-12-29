@@ -49,6 +49,8 @@ Ein Zuschnitt oder ein großer Abzug zeigt Unschärfe, die ein kleiner Bildschir
 
 In [einer anderen Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/) ließ starke Unschärfe ein markiertes Gebäude auf dem Bild einer Stadt näher erscheinen. Zehn Menschen nahmen teil, die Antworten von sieben wurden gewertet. Änderte sich die Unschärfe nur von links nach rechts, war der Effekt viel kleiner.
 
+[[dublin]]
+
 ## Zum Ausprobieren
 
 - Stellen Sie drei Gegenstände in 1, 2 und 3 Metern Entfernung auf und stellen Sie auf den mittleren scharf. Machen Sie ein Foto mit der kleinsten Blendenzahl des Objektivs und eines mit f/16. Vergleichen Sie den ersten und den dritten Gegenstand.

@@ -1,5 +1,5 @@
 {
-	"_source": "66eae5a036d9",
+	"_source": "1aa1ebaa6413",
 	"title": "Spirale aurea",
 	"summary": "Una curva che a ogni quarto di giro diventa circa 1,6 volte più larga. Il soggetto va vicino al suo centro. Nell’unica prova su foto che è stata trovata, la spirale non ha avuto alcun vantaggio.",
 	"figures.positions.steps.0.label": "In basso a destra",
@@ -24,5 +24,7 @@
 	"figures.stairs.edit": "un ritaglio, stesso formato.",
 	"figures.stairs.caption": "Una scala che gira, con la spirale sopra. La curva della scala non è stata misurata, perciò questa pagina non la chiama aurea.",
 	"figures.gull.alt": "Un gabbiano in piedi su un cartello giallo con la scritta «Genève Pâquis», con una spirale aurea disegnata sulla foto. La spirale si avvolge sull’ala chiusa del gabbiano.",
-	"figures.gull.caption": "Il centro della spirale cade sull’ala chiusa del gabbiano. La parte esterna della curva attraversa il cielo e la riva lontana, e lì niente nella scena la segue."
+	"figures.gull.caption": "Il centro della spirale cade sull’ala chiusa del gabbiano. La parte esterna della curva attraversa il cielo e la riva lontana, e lì niente nella scena la segue.",
+	"figures.nautilus.alt": "Una conchiglia di nautilo tagliata a metà. Le sue camere si avvolgono attorno a un piccolo centro in alto a sinistra e diventano più grandi a ogni giro, e a destra c’è un’ampia apertura vuota. La spirale disegnata parte dalla punta esterna dell’apertura, passa ben all’interno del bordo esterno della conchiglia e taglia le camere.",
+	"figures.nautilus.caption": "Una conchiglia di nautilo tagliata a metà, con una spirale aurea disegnata dalla punta esterna dell’apertura fino al centro. A ogni giro completo la distanza del bordo di questa conchiglia dal centro diventa circa tre volte più grande, secondo una misura fatta su questa foto. Nella spirale aurea diventa quasi sette volte più grande."
 }

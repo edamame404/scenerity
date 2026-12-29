@@ -1,0 +1,25 @@
+{
+	"_source": "c0f774037e13",
+	"items": [
+		{
+			"q": "¿En qué orden se edita una foto?",
+			"a": "Una manera va de lo grande a lo pequeño: recorte, luminosidad, el color de la luz (balance de blancos), y luego los colores sueltos, las partes sueltas y la nitidez. También puedes empezar por el color, o recortar al final del todo. En los programas que guardan una lista de cambios, a menudo es el propio programa el que decide en qué orden se aplican. No se ha encontrado ningún estudio que preguntara si la gente prefiere un orden a otro."
+		},
+		{
+			"q": "¿Cómo recupero la foto original después de editarla?",
+			"a": "En un programa que guarda una lista de cambios, el original sigue ahí, y puedes volver a quitar los cambios. Fotos, en el Mac, tiene una orden para eso, Volver al original. Si un programa escribe los cambios en la propia imagen, necesitas una copia hecha antes del primer cambio."
+		},
+		{
+			"q": "¿Por qué no veo mis cambios al abrir la foto en otro programa?",
+			"a": "Los cambios suelen guardarse como una lista junto a la foto o en la biblioteca del propio programa, y puede que otro programa no entienda esa lista. El archivo original se ha quedado como estaba. Para mostrar el resultado en otro sitio, guarda una imagen terminada ([exportar](handbook:export))."
+		},
+		{
+			"q": "¿Se quita el ruido antes o después de aumentar la nitidez?",
+			"a": "Un libro de texto en línea, en un sitio del MIT, pone primero la eliminación del ruido, porque el aumento de nitidez refuerza el ruido que quede. En nuestra propia prueba, las diferencias entre las motas de las nubes salieron casi tres veces más fuertes cuando la nitidez se aumentó después de añadir el grano que cuando se aumentó antes. En los programas con una lista de cambios, a menudo es el programa el que fija el orden."
+		},
+		{
+			"q": "¿Por qué los ajustes copiados se ven distintos en otra foto?",
+			"a": "Como la otra foto puede ser más oscura o más clara, los mismos cambios actúan en ella de otra manera. En nuestro ejemplo, la lista hecha para una foto volvió casi blanco puro alrededor del 11 % de esa foto, y alrededor del 3 % de otra. Puede que algunos cambios no se copien: Fotos, en el Mac, no copia el recorte, y darktable omite el balance de blancos si no lo eliges."
+		}
+	]
+}

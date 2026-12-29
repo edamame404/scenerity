@@ -50,6 +50,13 @@ figures:
     caption:
       en: The shapes of light and shadow are the same in both. Only the tint differs.
       uk: Фігури світла й тіні в обох однакові. Відрізняється тільки відтінок.
+  acropolis:
+    kind: photo
+    image: work:braun-acropolis
+    alt: { en: "An old photograph in brown tones. A Greek temple with rows of columns stands on a low rise among small trees. Behind it is a rocky hill with ruins on top.", uk: "Старе фото в коричневих тонах. На невисокому пагорбі серед невеликих дерев стоїть грецький храм із рядами колон. За ним скелястий пагорб із руїнами нагорі." }
+    caption:
+      en: "An old print on paper. From the dark trees to the light sky, all its tones are shades of one brown. The museum calls it a brown-toned carbon print and says that such a picture is formed from gelatin with pigment in it."
+      uk: "Старий відбиток на папері. Від темних дерев до світлого неба всі його тони є відтінками одного коричневого. Музей описує його як вугільний друк коричневого тону і пояснює, що таке зображення складається з желатину з пігментом."
 sources:
   - { name: "Canon EOS R5 Mark II manual: Picture Style, filter effect and toning effect", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0120.html" }
   - { name: "Nikon Z8 manual: Picture Controls, filter effects and toning", url: "https://onlinemanual.nikonimglib.com/z8/en/picture_controls_37.html" }
@@ -58,3 +65,4 @@ sources:
   - { name: "Wichmann, Sharpe and Gegenfurtner 2002: colour and memory for scenes (press release)", url: "https://www.eurekalert.org/news-releases/921090" }
   - { name: "Lin, Mottaghi and Shams 2023: colour, saturation and the enjoyment of real-life images (abstract)", url: "https://doi.org/10.3758/s13423-023-02357-4" }
   - { name: "Luo and others 2019: three colour schemes in landscape preference tests (abstract)", url: "https://doi.org/10.3846/jeelm.2019.9805" }
+  - { name: "Cleveland Museum of Art: View of the Acropolis, a carbon print", url: "https://clevelandart.org/art/2021.58" }

@@ -1,0 +1,25 @@
+{
+	"_source": "fa8a3b7afc6e",
+	"items": [
+		{
+			"q": "Enthalten Fotos Standortdaten?",
+			"a": "Das kann sein: In einer Fotodatei ist Platz für den Ort der Aufnahme, und ein Handy oder eine Kamera kann ihn eintragen. Ein iPhone tut das, wenn seine Kamera-App den Standort verwenden darf. 2010 sahen sich zwei Forschende 68.729 Fotos an, die in Verkaufsanzeigen verlinkt waren, und etwa 1,3 Prozent davon enthielten einen Ort."
+		},
+		{
+			"q": "Wie entferne ich auf dem iPhone den Standort aus einem Foto?",
+			"a": "Öffnen Sie das Foto in der App „Fotos“, lassen Sie sich die Informationen dazu anzeigen und tippen Sie auf „Informationen anpassen“, dann auf „Ort anpassen“ und „Kein Standort“. Soll der Ort nur in der Kopie fehlen, die Sie verschicken, tippen Sie beim Teilen auf „Optionen“ und schalten den Standort aus. Auf dem Bild selbst kann trotzdem ein Straßenschild oder ein bekanntes Gebäude zu sehen sein."
+		},
+		{
+			"q": "Löschen Instagram und andere Seiten die Exif-Daten?",
+			"a": "Das ist von Website zu Website verschieden. Bei einem Test von 2019 waren in Kopien von Twitter keine Angaben mehr übrig, Facebook behielt einige zu den Rechten, und Dropbox und Google Drive gaben die Originaldatei weiter. Instagram bot keine Kopie zum Prüfen an. Heute kann das anders sein. Sie können sich also selbst ein Foto schicken und nachsehen, was in der Kopie noch steht."
+		},
+		{
+			"q": "Warum steht bei meinem Foto das falsche Datum?",
+			"a": "Das Datum kommt von der Uhr in der Kamera. Geht sie falsch, bekommt jedes neue Foto ein falsches Datum. Bei gescanntem Film kann es der Tag des Scannens sein. Der Exif-Standard hat getrennte Felder für den Tag, an dem das Bild entstand, und den Tag, an dem es als digitale Daten gespeichert wurde, und die beiden können sich unterscheiden."
+		},
+		{
+			"q": "Warum stehen bei meinem Foto keine Kameradaten?",
+			"a": "Sie sind vielleicht beim Speichern einer Kopie verloren gegangen, denn ein Programm kann alle Angaben behalten, einige oder gar keine. Auch Dienste zum Teilen von Fotos entfernen möglicherweise einen Teil oder alles. Die meisten älteren Filmkameras zeichnen weder die Einstellungen noch das Datum auf. Ein Scan von Film enthält deshalb nur die Angaben, die beim Scannen hinzugekommen sind."
+		}
+	]
+}

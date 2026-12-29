@@ -1,0 +1,21 @@
+{
+	"_source": "10463437ab52",
+	"items": [
+		{
+			"q": "Che cosa sono i megapixel?",
+			"a": "Un megapixel è un milione dei punti che formano un’immagine digitale (pixel). La Fujifilm X-T3 ne ha circa 26 milioni, quindi è una fotocamera da 26 megapixel. Il numero conta i punti e non dice nulla su quanto sono grandi o quanta luce riceve ciascuno. Che cosa cambia con la grandezza del sensore è spiegato in [formati di pellicola e sensore](handbook:film-and-sensor-sizes)."
+		},
+		{
+			"q": "Che differenza c’è tra un sensore CMOS e uno CCD?",
+			"a": "Tutti e due trasformano la luce in segnali elettrici, e la differenza sta nel modo in cui viene letta la carica. In un sensore CMOS ogni rivelatore di luce ha il suo amplificatore. In un CCD le cariche vengono prima spostate fino al bordo del chip. [Canon, che produce sensori CMOS](https://global.canon/en/technology/s_labo/light/003/05.html), scrive che consumano meno energia, si leggono più in fretta e costano meno da produrre. Come loro solito punto debole indica il disturbo elettrico."
+		},
+		{
+			"q": "Che differenza c’è tra i sensori X-Trans e Bayer?",
+			"a": "Hanno uno schema diverso di filtri colorati sopra i punti. Lo schema Bayer ripete un quadrato di quattro: due verdi, uno rosso e uno blu. X-Trans, usato in molte fotocamere Fujifilm, ripete sei punti per sei con 20 verdi, 8 rossi e 8 blu. Lo schema meno regolare dovrebbe entrare meno spesso in conflitto con i motivi fini della scena, e i suoi colori sono più difficili da calcolare."
+		},
+		{
+			"q": "Che cos’è una fotocamera monocromatica?",
+			"a": "È una fotocamera fatta solo per le foto in bianco e nero, senza filtri colorati sopra il sensore. Ogni punto misura la luminosità, quindi non ci sono colori da ricavare né puntini colorati dovuti a un errore di calcolo. Anche una fotocamera a colori dà immagini in [bianco e nero](handbook:black-and-white), e lì il programma parte da colori calcolati."
+		}
+	]
+}

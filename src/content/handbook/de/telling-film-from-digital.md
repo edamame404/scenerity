@@ -14,7 +14,7 @@ Drei Dinge machen die Frage schwierig:
 
 Wir haben in keiner wissenschaftlichen Zeitschrift eine Studie gefunden, in der Menschen sagen sollten, welches Foto auf Film aufgenommen ist. Unsere Suche war kurz.
 
-Am nächsten kommt dem ein Quiz auf EMULSIVE, einer Website über das Fotografieren auf Film. Der Autor nahm 12 Ansichten je zweimal auf, einmal auf Kodak Tri-X 400 und einmal digital, und gab den digitalen mit einem Programm das Aussehen dieses Films. 114 Menschen wählten in jedem Paar das Foto auf Film. Im Durchschnitt lagen sie bei 6,24 von 12 richtig, bloßes Raten ergibt 6. Die zehn Teilnehmenden, die nicht fotografierten, kamen auf 4,2.
+Am nächsten kommt dem ein Quiz auf [EMULSIVE](https://emulsive.org/articles/experiments/is-there-really-a-difference-between-real-and-simulated-film-photographs), einer Website über das Fotografieren auf Film. Der Autor nahm 12 Ansichten je zweimal auf, einmal auf Kodak Tri-X 400 und einmal digital, und gab den digitalen mit einem Programm das Aussehen dieses Films. 114 Menschen wählten in jedem Paar das Foto auf Film. Im Durchschnitt lagen sie bei 6,24 von 12 richtig, bloßes Raten ergibt 6. Die zehn Teilnehmenden, die nicht fotografierten, kamen auf 4,2.
 
 Das ist der Test eines Einzelnen mit Freiwilligen, mit JPEG-Dateien auf ihren eigenen Bildschirmen und einem einzigen Schwarz-Weiß-Film. Der Autor schreibt, man solle das Ergebnis nicht auf andere Filme oder Programme ausdehnen.
 

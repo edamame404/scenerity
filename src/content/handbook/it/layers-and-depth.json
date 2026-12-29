@@ -1,5 +1,5 @@
 {
-	"_source": "214182bf3066",
+	"_source": "c7cbe1d66874",
 	"title": "Vicino, nel mezzo e lontano",
 	"summary": "Una foto è piatta, eppure si vede subito che cosa è vicino e che cosa è lontano. A dare i segni sono la sovrapposizione, la grandezza, la trama e la foschia.",
 	"figures.bay.steps.0.label": "Tre piani",
@@ -23,5 +23,9 @@
 	"figures.roofs.edit": "due parti della stessa grandezza sono state ritagliate da una sola foto e ingrandite allo stesso modo.",
 	"figures.roofs.caption": "Sovrapposizione, grandezze minori e trama più fine in una sola foto.",
 	"figures.valley.alt": "Steli secchi di finocchio e canne verdi davanti, una valle pallida e montagne dietro. Un riquadro è sulle canne, l’altro sulla valle.",
-	"figures.valley.caption": "Foschia su una valle. Su una scala da 0 a 100, le parti chiare e quelle scure delle canne distano circa 42, quelle della valle circa 14. Il colore nel riquadro sulle canne è circa nove volte più intenso. Misurato sulla foto pubblicata, senza contare il 5 per cento più chiaro e il 5 per cento più scuro. Una parte della differenza può dipendere dal sole basso e dalla pellicola."
+	"figures.valley.caption": "Foschia su una valle. Su una scala da 0 a 100, le parti chiare e quelle scure delle canne distano circa 42, quelle della valle circa 14. Il colore nel riquadro sulle canne è circa nove volte più intenso. Misurato sulla foto pubblicata, senza contare il 5 per cento più chiaro e il 5 per cento più scuro. Una parte della differenza può dipendere dal sole basso e dalla pellicola.",
+	"figures.painted-distance.alt": "Un ampio paesaggio dipinto, visto dall’alto. Davanti ci sono terreno marrone e rocce, dove un vecchio seminudo è in ginocchio accanto a un tavolo di pietra con un libro aperto. Dietro ci sono colline verdi, villaggi e un fiume sinuoso, e più lontano una riva blu, una baia con navi e montagne molto pallide.",
+	"figures.painted-distance.caption": "In questo dipinto del XVI secolo il colore e la chiarezza dei toni cambiano con la distanza. Il terreno davanti è marrone, la terra dietro è verde e la riva lontana è blu. Le montagne all’orizzonte sono chiare quasi quanto le nuvole che le sovrastano.",
+	"figures.depth-map.alt": "Una stanza quadrata vista di fronte, in toni di grigio. Le pareti, il pavimento e il soffitto sono bianchi sul bordo anteriore e si scuriscono verso la parete di fondo, che è nera. Un blocco basso davanti è grigio chiaro, uno alto dietro è grigio medio.",
+	"figures.depth-map.caption": "Una mappa di profondità di una stanza con due blocchi. Il blocco vicino è chiaro, quello più lontano è più scuro e la parete di fondo è nera. Un programma per computer ha disegnato questa mappa da un modello della stanza, quindi non è una stima ricavata da una foto."
 }

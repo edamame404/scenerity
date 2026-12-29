@@ -1,5 +1,5 @@
 {
-	"_source": "661d2c8b79d7",
+	"_source": "9f30ba2a63a5",
 	"title": "L’intérieur d’un objectif photo, et ce que veulent dire ses chiffres",
 	"summary": "Un objectif photo est un empilement de verres façonnés autour d’un trou réglable. Les chiffres inscrits dessus indiquent son champ, sa plus grande ouverture et les filtres qui s’y adaptent.",
 	"figures.ring.steps.0.label": "Photo entière",
@@ -21,5 +21,7 @@
 	"figures.reflection.steps.1.label": "Reflet",
 	"figures.reflection.steps.1.alt": "La partie marquée, agrandie. Des lumières bleues et blanches et une ligne de lettres blanches floues recouvrent la pierre, que l’on voit encore à travers.",
 	"figures.reflection.edit": "la seconde étape est une partie de la photo, découpée et agrandie.",
-	"figures.reflection.caption": "Le verre de la fenêtre laisse voir la statue et renvoie aussi un peu de la lumière venue du côté du photographe. Le verre nu d’un objectif fait la même chose à chaque surface."
+	"figures.reflection.caption": "Le verre de la fenêtre laisse voir la statue et renvoie aussi un peu de la lumière venue du côté du photographe. Le verre nu d’un objectif fait la même chose à chaque surface.",
+	"figures.glasses.alt": "Deux photos de lunettes sur une surface brune, l’une au-dessus de l’autre. Dans le verre du haut, on voit deux taches de lumière blanches et la silhouette sombre d’une personne. Dans celui du bas, les deux taches sont vertes et aucune silhouette n’est visible.",
+	"figures.glasses.caption": "Deux paires de lunettes différentes remplacent ici des objectifs photo. Le photographe écrit que le verre du haut n’a pas de traitement et que celui du bas en a un. Celui du haut reflète les lampes en blanc et le photographe sous forme de silhouette peu distincte, celui du bas reflète les lampes en vert."
 }

@@ -1,0 +1,21 @@
+{
+	"_source": "1d0f8bb8819d",
+	"items": [
+		{
+			"q": "Comment distinguer une spirale régulière d’une spirale croissante sur une photo ?",
+			"a": "Regardez les écarts entre les tours le long d’une même ligne droite partant du centre. Dans une spirale régulière (d’Archimède), comme un tapis roulé, les écarts restent les mêmes. Dans une spirale croissante (logarithmique), chaque tour est plus large que le précédent, toujours dans la même proportion. Pour le vérifier, il faut plus de deux tours complets dans l’image."
+		},
+		{
+			"q": "Un escalier en colimaçon est-il vraiment une spirale ?",
+			"a": "Au sens strict, non : c’est une hélice, la courbe d’un ressort, car il monte en tournant. En mathématiques, une spirale est plate, et [un escalier construit ainsi](https://en.wikipedia.org/wiki/Spiral_stairs) ne servirait à rien pour monter. Sur une photo prise dans l’axe de son milieu, l’escalier s’aplatit bien en une vraie spirale, car les tours plus éloignés paraissent plus petits."
+		},
+		{
+			"q": "Comment photographier un escalier en colimaçon pour qu’on voie la spirale ?",
+			"a": "La spirale se voit quand l’appareil regarde dans l’axe du milieu de l’escalier, du sol vers le haut ou du haut vers le bas. Un pas de côté rend la courbe asymétrique et peut en cacher une partie. Pour avoir cette vue, il faut souvent s’allonger par terre ou se pencher par-dessus une rambarde."
+		},
+		{
+			"q": "Quelles spirales les gens trouvent-ils les plus belles ?",
+			"a": "Les goûts diffèrent, et aucun type n’est arrivé en tête. Quand [118 personnes ont noté des spirales dessinées](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 33 préféraient les spirales régulières, 45 la spirale d’or et d’autres à croissance rapide, et 40 faisaient moins de différence entre elles. C’étaient de simples lignes sur fond blanc. On n’a trouvé aucune étude sur des photos de spirales réelles."
+		}
+	]
+}

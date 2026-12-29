@@ -49,6 +49,8 @@ Un ritaglio o una stampa grande mostrano una sfocatura che uno schermo piccolo n
 
 In [un altro studio](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/), una forte sfocatura faceva sembrare più vicino un edificio segnato nell’immagine di una città. Hanno partecipato dieci persone, e sono state contate le risposte di sette. Quando la sfocatura cambiava solo da sinistra a destra, l’effetto era molto più piccolo.
 
+[[dublin]]
+
 ## Da provare
 
 - Metti tre oggetti a 1, 2 e 3 metri e metti a fuoco quello di mezzo. Scatta una foto con il numero più basso dell’obiettivo e una a f/16. Confronta il primo e il terzo oggetto.

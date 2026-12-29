@@ -1,0 +1,21 @@
+{
+	"_source": "21389e57b8b5",
+	"items": [
+		{
+			"q": "Posso usar uma LR44 no lugar da PX625?",
+			"a": "As fontes discordam, e a medição do fotômetro pode sair errada: a LR44 dá 1,5 volt, e o fotômetro foi construído em torno de 1,35. A loja de câmeras Kamerastore diz que 1,5 volt funciona bem o bastante para a maioria das pessoas e indica a LR44 para o adaptador MR-9, que reduz a tensão. O manual da Olympus OM-1 diz que não se devem usar substitutos. Nenhuma dessas páginas apresenta medições."
+		},
+		{
+			"q": "Câmera analógica antiga funciona sem bateria?",
+			"a": "Algumas funcionam. Na Olympus OM-1, a bateria alimenta só o fotômetro, então a câmera fotografa sem bateria nenhuma, e você mede a luz de outro jeito. Em outras câmeras, a bateria pode fazer mais coisas, e o manual informa isso. As duas [câmeras analógicas automáticas](handbook:automatic-film-cameras) descritas neste site precisam de pilhas ou baterias."
+		},
+		{
+			"q": "Como saber se a minha câmera foi feita para bateria de mercúrio?",
+			"a": "Procure o tipo no manual ou na tampa da bateria. PX625, PX13 ou 1,35 volt apontam para uma bateria de mercúrio. A Photographic Historical Society of New England escreve que a maioria das câmeras daquela época com fotômetro usava esse tipo. Ela cita a Canon FTb, a Olympus OM-1, a Nikon Photomic e a Minolta SRT e diz que as Pentax Spotmatic, menos a F, usavam outro, o PX400."
+		},
+		{
+			"q": "O que fazer com uma bateria de mercúrio velha de câmera?",
+			"a": "Leve-a a um ponto de coleta de baterias e, até lá, mantenha-a longe das crianças. O mercúrio é venenoso. A agência ambiental dos Estados Unidos, a EPA, escreve que, quando baterias-botão são queimadas ou enterradas com outros resíduos, o mercúrio delas pode chegar ao ar ou à água subterrânea."
+		}
+	]
+}

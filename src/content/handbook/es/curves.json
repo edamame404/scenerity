@@ -1,5 +1,5 @@
 {
-	"_source": "a821249bd07d",
+	"_source": "febf8f8becb4",
 	"title": "Curvas",
 	"summary": "Una curva puede girar hacia un solo lado, cambiar de dirección una vez como la letra S o seguir como una onda. En muchas pruebas, las formas curvas gustaron más que las angulosas, aunque no con todo tipo de cosas.",
 	"figures.shore.caption": "El borde del agua se curva hacia un solo lado, como una letra C vista en un espejo. El lado cercano es largo y de pendiente suave. El giro en sí es corto y está a la derecha.",
@@ -12,5 +12,13 @@
 	"figures.mosaic.items.1.alt": "La misma foto sin el 30 % superior, sin la franja más baja y sin el lado izquierdo, donde estaban los dos visitantes. La línea sobre el borde de la escultura se abomba ahora solo hacia la derecha.",
 	"figures.mosaic.items.1.note": "Queda una sola curva. El recorte conserva el 36 % de la foto publicada.",
 	"figures.mosaic.edit": "un recorte, con el mismo formato.",
-	"figures.mosaic.caption": "El borde izquierdo de una escultura alta. Con toda la altura en el encuadre cambia de dirección una vez; en la versión recortada no cambia."
+	"figures.mosaic.caption": "El borde izquierdo de una escultura alta. Con toda la altura en el encuadre cambia de dirección una vez; en la versión recortada no cambia.",
+	"figures.seven-lines.items.0.label": "La lámina entera",
+	"figures.seven-lines.items.0.alt": "Un grabado antiguo. En el centro hay un patio lleno de estatuas. Lo rodea una orla de recuadros pequeños con candeleros, flores, patas de silla, corsés y cabezas. Un recuadro de la fila de arriba, a la izquierda del centro, está señalado con un marco.",
+	"figures.seven-lines.items.0.note": "Las patas de silla de arriba y los corsés de abajo también están numerados del 1 al 7.",
+	"figures.seven-lines.items.1.label": "El recuadro señalado",
+	"figures.seven-lines.items.1.alt": "Siete líneas onduladas verticales, una al lado de otra, numeradas del 1 al 7. Cada una se abomba hacia la izquierda arriba y hacia la derecha más abajo. La línea 1 es casi recta y la línea 7 parece una letra S ancha.",
+	"figures.seven-lines.items.1.note": "La curvatura aumenta de la línea 1 a la línea 7. La línea 4 es la que Hogarth llamó línea de la belleza.",
+	"figures.seven-lines.edit": "el recuadro señalado se ha recortado de la lámina y se ha ampliado.",
+	"figures.seven-lines.caption": "La primera lámina del libro de Hogarth de 1753. Las siete líneas ocupan un solo recuadro pequeño en la parte de arriba."
 }

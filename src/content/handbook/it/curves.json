@@ -1,5 +1,5 @@
 {
-	"_source": "a821249bd07d",
+	"_source": "febf8f8becb4",
 	"title": "Curve",
 	"summary": "Una curva può piegare da una sola parte, cambiare direzione una volta come la lettera S o continuare come un’onda. In molte prove le forme curve sono piaciute più di quelle appuntite, ma non con ogni tipo di cosa.",
 	"figures.shore.caption": "Il bordo dell’acqua curva da una sola parte, come una lettera C vista allo specchio. Il lato vicino è lungo e ha una pendenza leggera. La svolta vera e propria è breve e si trova a destra.",
@@ -12,5 +12,13 @@
 	"figures.mosaic.items.1.alt": "La stessa foto senza il 30 per cento in alto, senza la striscia più bassa e senza il lato sinistro, dove stavano i due visitatori. La linea lungo il bordo della scultura ora sporge solo a destra.",
 	"figures.mosaic.items.1.note": "Resta una sola curva. Il ritaglio conserva il 36 per cento della foto pubblicata.",
 	"figures.mosaic.edit": "un ritaglio, stesso formato.",
-	"figures.mosaic.caption": "Il bordo sinistro di un’alta scultura. Con tutta l’altezza nell’inquadratura cambia direzione una volta, nella versione ritagliata non la cambia."
+	"figures.mosaic.caption": "Il bordo sinistro di un’alta scultura. Con tutta l’altezza nell’inquadratura cambia direzione una volta, nella versione ritagliata non la cambia.",
+	"figures.seven-lines.items.0.label": "La tavola intera",
+	"figures.seven-lines.items.0.alt": "Una vecchia incisione. Al centro c’è un cortile pieno di statue. Tutt’intorno corre un bordo di piccoli riquadri con candelieri, fiori, gambe di sedia, corsetti e teste. Un riquadro nella fila in alto, a sinistra del centro, è segnato con una cornice.",
+	"figures.seven-lines.items.0.note": "Anche le gambe di sedia in alto e i corsetti in basso sono numerati da 1 a 7.",
+	"figures.seven-lines.items.1.label": "Il riquadro segnato",
+	"figures.seven-lines.items.1.alt": "Sette linee ondulate verticali, una accanto all’altra, numerate da 1 a 7. Ognuna sporge a sinistra in alto e a destra più in basso. La linea 1 è quasi dritta, la linea 7 somiglia a una larga lettera S.",
+	"figures.seven-lines.items.1.note": "La curvatura cresce dalla linea 1 alla linea 7. La linea 4 è quella che Hogarth chiamò linea della bellezza.",
+	"figures.seven-lines.edit": "il riquadro segnato è stato ritagliato dalla tavola e ingrandito.",
+	"figures.seven-lines.caption": "La prima tavola del libro di Hogarth del 1753. Le sette linee occupano un solo piccolo riquadro in alto."
 }

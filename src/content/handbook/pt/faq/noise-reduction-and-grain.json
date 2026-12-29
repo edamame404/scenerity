@@ -1,0 +1,21 @@
+{
+	"_source": "c14101764dfd",
+	"items": [
+		{
+			"q": "Qual é a diferença entre ruído de luminância e ruído de cor?",
+			"a": "O ruído de luminância é feito de pontinhos mais claros e mais escuros e lembra um pouco o grão do filme. O ruído de cor aparece como manchas verdes, roxas ou vermelhas, mais fáceis de ver em partes lisas e escuras. Os programas muitas vezes têm um controle para cada um. Suavizar o ruído de cor também pode desbotar coisas coloridas pequenas."
+		},
+		{
+			"q": "Por que as pessoas colocam grão nas fotos?",
+			"a": "O grão pode esconder degraus em um céu liso (banding) e deixar uma parte suavizada mais parecida com o resto da foto. Ele também cobre detalhes finos, e o arquivo ocupa mais espaço. Em um estudo de 2024, as pessoas compararam fotos com quantidades diferentes de pontinhos e preferiram sempre a quantidade menor. Só o resumo foi lido, e ele não informa o número de pessoas."
+		},
+		{
+			"q": "A redução de ruído tira a nitidez da foto?",
+			"a": "Pode tirar, porque o programa precisa adivinhar quais pontos pequenos são ruído, e a textura fina pode ir junto com eles. Para ele, penas, grama e cabelo se parecem muito com ruído, e a pele pode começar a parecer cera. Em uma cópia salva, a textura suavizada não volta. Um ajuste mais fraco conserva a textura e também mais pontinhos."
+		},
+		{
+			"q": "A redução de ruído com IA pode inventar detalhes?",
+			"a": "Pode. Pesquisadores que estudam esses programas escrevem que uma rede treinada com muitas imagens pode se apoiar demais nelas e acrescentar detalhes que nunca existiram na cena. Aqui foi lido só o resumo do artigo deles. O concurso World Press Photo pode aceitar a redução de ruído, desde que ela não acrescente informação nova nem retire nada do que foi captado."
+		}
+	]
+}

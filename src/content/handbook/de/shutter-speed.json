@@ -1,5 +1,5 @@
 {
-	"_source": "12a168feb0cd",
+	"_source": "c951fc8e02cf",
 	"title": "Verschlusszeit und Bewegung",
 	"summary": "Wie lange die Kamera Licht sammelt. Eine kurze Zeit hält Bewegung an und nimmt weniger Licht auf, eine lange lässt Bewegtes verwischen.",
 	"figures.birds.items.0.alt": "Nahansicht einer weißen Möwe vor grauem Himmel. Der hintere Flügel ist weich verwischt, einzelne Federn sind nicht zu erkennen, und die roten Füße haben doppelte Kanten. Auge und Schnabel sind besser zu erkennen.",
@@ -19,5 +19,12 @@
 	"figures.pond.steps.2.note": "Die Spiegelungen sind zu weißen Schleiern geworden. Die Blätter rechts haben sich wenig bewegt und behalten ihren Umriss.",
 	"figures.pond.caption": "Ein Teich, innerhalb von sechs Sekunden dreimal fotografiert. Verändert wurde nur die Zeit, daher ist jedes Foto auch heller als das vorige. Das Wasser, die Fische und der Bildausschnitt haben sich dazwischen ein wenig verschoben.",
 	"figures.dog.caption": "Ein Foto, eine Verschlusszeit für alles darauf. Der Kopf ist seitlich verwischt, während die Locken an Brust und Vorderbeinen noch zu erkennen sind.",
+	"figures.cyclist.alt": "Eine Person fährt tief gebeugt auf einem blauen Rennrad, von der Seite gesehen. Helm, Trikot und Rahmen sind klar, Beine und Schuhe sind verwischt, und die Mauer und die Straße sind waagerechte Streifen.",
+	"figures.cyclist.caption": "Ein Radrennen, aufgenommen mit 1/35 Sekunde und mitgezogener Kamera. Am Helm, am Trikot und am Fahrradrahmen bleiben Einzelheiten erhalten. Die Beine drehen sich zusätzlich mit den Pedalen, deshalb sind sie verwischt.",
+	"figures.bluebells.items.0.label": "Kamera ruhig, 1/40 Sekunde",
+	"figures.bluebells.items.0.alt": "Ein Wald im Frühling. Baumstämme stehen in einem Teppich aus blauen Blüten und grünen Blättern, und einzelne Blüten sind zu erkennen.",
+	"figures.bluebells.items.1.label": "Kamera bewegt, 1/13 Sekunde",
+	"figures.bluebells.items.1.alt": "Derselbe Wald, in weiche senkrechte Streifen aufgelöst. Die Stämme sind breite Bänder, und Blüten und Blätter sind zu dünnen blauen und grünen Linien verlaufen.",
+	"figures.bluebells.caption": "Ein Wald, innerhalb einer Minute zweimal fotografiert. Beim zweiten Foto bewegte sich die Kamera nach oben oder unten, während der Verschluss offen war. Dadurch wurden die Blüten zu senkrechten Linien gezogen. Die Zeit ist außerdem etwa dreimal so lang, und der Bildausschnitt ist ein wenig anders.",
 	"figures.mirror.caption": "Die Kamera fährt im Auto mit, deshalb werden die Straße und die Mauer rechts zu Streifen, während der Spiegel seine Form behält. Der Strommast und das Verkehrsschild links sind weiter entfernt und haben sich im Bild weniger verschoben. Die Streben des Masts und die Zahl auf dem Schild sind zu erkennen."
 }

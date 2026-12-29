@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why won't my camera focus when I get close?",
+			"a": "Every lens has a shortest distance at which it can focus, and closer than that the photo stays blurred however you turn the ring. Move back until the camera focuses again. You can then crop the photo, or use a macro lens or an extension tube, which let you come closer."
+		},
+		{
+			"q": "Can I take macro photos with a phone?",
+			"a": "Some phones can: certain iPhone models switch to the Ultra Wide camera and take photos from as close as 2 centimetres. A button on the screen turns this switch off. On other phones you can take the photo from the shortest distance that still gives focus and crop it."
+		},
+		{
+			"q": "Do I need a macro lens for close-up photos?",
+			"a": "No, there are other ways, and each gives something up. An extension tube is a ring without glass between the camera and the lens. It lets an ordinary lens focus closer, and far things can't be focused then. Cropping needs no gear and only enlarges what the photo already holds."
+		},
+		{
+			"q": "What does 1:1 mean on a macro lens?",
+			"a": "1:1 means life size: a beetle 1 centimetre long also takes up 1 centimetre on the sensor. A zoom lens used for one photo on this page reaches 0.15 of life size at most. One 105 mm macro lens gets to 1:1 at 29 centimetres from the sensor."
+		},
+		{
+			"q": "Why is only a small part of the flower sharp?",
+			"a": "The sharp layer gets very thin when you come close. On a full frame camera at f/8 it is about 5 centimetres deep at a tenth of life size, 2 to 3 millimetres at half and about 1 millimetre at life size. A smaller opening makes it deeper and needs a longer time or a higher ISO."
+		}
+	]
+}

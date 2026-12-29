@@ -61,6 +61,8 @@ Open the official text before you sell or publish; the links are in the sources.
 
 In [a study from 2024](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1473520/full), 35 students, mostly of design, rated computer pictures of rooms on a screen and in a headset. Rooms with larger windows looked more spacious to them. The shape of the ceiling made no clear difference.
 
+[[rooms]]
+
 ## Things to try
 
 - Photograph one front straight on and from its corner.

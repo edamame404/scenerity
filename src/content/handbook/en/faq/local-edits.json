@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "How do I darken only the sky?",
+			"a": "Lay a gradient that is strong at the top and fades out towards the horizon, or use a mask that covers only the sky. A gradient also darkens whatever rises above the horizon, such as the tops of trees. A mask can follow their outline, but branches and leaves are slow to outline, and an automatic mask may miss some."
+		},
+		{
+			"q": "What do dodging and burning mean?",
+			"a": "Dodging makes one part of a photo lighter, and burning makes one part darker. The words come from the darkroom: holding light back from a part of the print kept it lighter, and giving a part more light made it darker. In an editing program a mask with a lighter or darker setting does the same work."
+		},
+		{
+			"q": "Can people tell if a photo has been edited?",
+			"a": "Sometimes. In an online study 707 people said whether photos of real scenes had been altered, and they were right for 66 percent of the photos, where guessing would give 50. In a laboratory 120 people compared a photo with an edited copy and knew which object to look at. A change of about a quarter of a stop in that object was enough for three right answers in four (one stop is twice or half the light)."
+		},
+		{
+			"q": "Can I remove a person or a wire from a photo?",
+			"a": "A repair tool can cover them, and the program then fills the place with something the camera did not record there. For photos shown as a record there can be rules. The World Press Photo contest permits removing sensor dust, and counts removing small objects, shadows or marks on a body as manipulation."
+		}
+	]
+}

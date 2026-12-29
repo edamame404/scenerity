@@ -80,7 +80,7 @@ Liczy się to, jak duża część tkaniny jest oświetlona. Jeśli lampa stoi tu
 - Twarde światło może zostawić obok siebie bardzo jasne i bardzo ciemne miejsca, a aparat może w jednych z nich stracić szczegóły.
 - Miękkie światło daje niewiele wyraźnych cieni, więc płaskie rzeczy mogą wyglądać na jeszcze bardziej płaskie. Trudniej też dostrzec [kierunek światła](handbook:light-direction).
 - Tkanina przed lampą lub słońcem zabiera część światła. Ta z [tej lekcji](https://digital-photography-school.com/portraits-in-the-middle-of-the-day/) zabrała dwa stopnie, czyli zostawiła jedną czwartą. Zdjęcie wymaga wtedy dłuższego czasu, szerzej otwartej przysłony albo wyższej czułości ISO.
-- Suwaki w obróbce rozjaśniają lub przyciemniają cienie, a ich kształt i krawędź zostawiają takie, jakie zostały zapisane. Malowanie na zdjęciu może zmienić jedno i drugie. Na odbitkach Billa Brandta [muzeum znalazło](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) czarną farbę, która pogłębiała cienie, a miejscami tworzyła je tam, gdzie ich nie było.
+- Suwaki w obróbce rozjaśniają lub przyciemniają cienie, a ich kształt i krawędź zostawiają takie, jakie zostały zapisane. Malowanie na zdjęciu może zmienić jedno i drugie. Na odbitkach [Billa Brandta](https://www.moma.org/artists/740-bill-brandt) [muzeum znalazło](https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf) czarną farbę, która pogłębiała cienie, a miejscami tworzyła je tam, gdzie ich nie było.
 
 Na następnym zdjęciu bardzo jasne i bardzo ciemne miejsca leżą blisko siebie.
 
@@ -99,6 +99,8 @@ Cień może wystarczyć za całe zdjęcie, bez rzeczy, która go rzuca. Zamienia
 [W innym badaniu 67 studentów](https://pmc.ncbi.nlm.nih.gov/articles/PMC11888429/) oglądało małe wycinki. Gdy jedna strona była ciemniejsza, ostrą krawędź brali najczęściej za granicę przedmiotu, a rozmytą za cień.
 
 [W trzecim badaniu](https://hrcak.srce.hr/305501) śledzono wzrok 31 osób patrzących na siedem zdjęć. Na zdjęciu z człowiekiem i dużym cieniem wieży wzrok zatrzymywał się na cieniu częściej niż na człowieku. Przy pozostałych zdjęciach wyniki były różne. Duży obszar zbiera więcej zatrzymań wzroku przez samą swoją wielkość, a w badaniu nie napisano, żeby wzięto to pod uwagę.
+
+[[people]]
 
 ## Co wypróbować
 

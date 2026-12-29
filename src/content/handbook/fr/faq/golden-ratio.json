@@ -1,0 +1,25 @@
+{
+	"_source": "89a4da070427",
+	"items": [
+		{
+			"q": "Le nombre d’or et la règle des tiers, est-ce la même chose ?",
+			"a": "Non, ce sont deux grilles proches l’une de l’autre. Les lignes d’or se trouvent à 38 et 62 % de l’image, les [lignes des tiers](handbook:rule-of-thirds) à 33 et 67 %. Un grand sujet touche souvent les deux. On dit parfois que les tiers sont un nombre d’or simplifié, mais on n’en a trouvé aucune preuve."
+		},
+		{
+			"q": "Le nombre d’or est-il un mythe ?",
+			"a": "Le nombre existe bel et bien, mais certaines des histoires que l’on raconte à son sujet sont douteuses. L’idée que le Parthénon aurait été construit d’après ce nombre est largement discréditée, et les tests qui cherchent à savoir si les gens le préfèrent dans des images se contredisent. Salvador Dalí, lui, l’a utilisé volontairement, dans un tableau de la Cène."
+		},
+		{
+			"q": "Quel est le lien entre le nombre d’or et la suite de Fibonacci ?",
+			"a": "Dans la suite de Fibonacci, chaque nombre est la somme des deux précédents : 1, 1, 2, 3, 5, 8, 13. Divisez l’un d’eux par celui qui le précède : plus vous avancez, plus vous vous approchez de 1,618, le nombre d’or. Ainsi, 8 divisé par 5 donne 1,6, et 13 divisé par 8 donne 1,625. Simon Jacob l’a remarqué au XVIe siècle, et Johannes Kepler l’a redécouvert en 1608."
+		},
+		{
+			"q": "Léonard de Vinci a-t-il utilisé le nombre d’or dans La Joconde ?",
+			"a": "Les écrits de Léonard lui-même ne confirment pas cette idée. Il a dessiné les illustrations d’un livre de Luca Pacioli sur ce rapport, imprimé en 1509, et l’on en a déduit qu’il l’utilisait aussi dans ses tableaux. Son dessin d’un homme dans un cercle et un carré est souvent présenté lui aussi avec ce rapport, mais ses proportions n’y correspondent pas."
+		},
+		{
+			"q": "Comment afficher la grille du nombre d’or sur ma photo ?",
+			"a": "Dans Lightroom, ouvrez l’outil de recadrage et appuyez sur la lettre O jusqu’à ce que la grille apparaisse. Certains appareils peuvent l’afficher à l’écran pendant la prise de vue. Si votre logiciel n’a pas cette grille, repérez 38 et 62 % de la largeur et de la hauteur, et tracez les lignes à ces endroits."
+		}
+	]
+}

@@ -1,9 +1,13 @@
 {
-	"_source": "5f028297c06f",
+	"_source": "27a12e52d9a9",
 	"title": "Stürzende Linien",
 	"summary": "Zeigt die Kamera nach oben oder unten, neigen sich senkrechte Wände auf dem Foto zueinander. Software kann sie aufrichten und schneidet dabei einen Teil des Bildes ab.",
 	"figures.facade.caption": "Drei senkrechte Kanten, bis zum oberen Bildrand verlängert. Die linke neigt sich um 9 Grad nach rechts, die mittlere um 2,5 Grad, und die rechte neigt sich um 8 Grad nach links. Die gestrichelte Linie folgt der Oberkante der Glaswand. Diese Kante läuft von der Kamera weg, ihre Schräge hat also eine andere Ursache.",
 	"figures.cathedral.caption": "Fünf senkrechte Kanten einer Fassade, von links nach rechts. Sie neigen sich um 20, 13 und 0,5 Grad nach rechts, dann um 5 und 23 Grad nach links.",
 	"figures.belfry.caption": "Dieser Turm wurde ungefähr aus seiner eigenen Höhe fotografiert, und hinter seinem oberen Teil liegt das Meer. Die beiden markierten Kanten neben der Glocke weichen höchstens 1,5 Grad von der Senkrechten ab.",
-	"figures.kept.caption": "Der Teil, der nach einer vollständigen Korrektur bleiben könnte, aus den geneigten Kanten berechnet. Es sind etwa 71 Prozent des veröffentlichten Fotos. Die kleinen Türmchen ganz links und ganz rechts liegen außerhalb, und die rechte Grenze schneidet durch das große äußere Türmchen. Das korrigierte Bild selbst wurde für diese Seite nicht erstellt."
+	"figures.kept.caption": "Der Teil, der nach einer vollständigen Korrektur bleiben könnte, aus den geneigten Kanten berechnet. Es sind etwa 71 Prozent des veröffentlichten Fotos. Die kleinen Türmchen ganz links und ganz rechts liegen außerhalb, und die rechte Grenze schneidet durch das große äußere Türmchen. Das korrigierte Bild selbst wurde für diese Seite nicht erstellt.",
+	"figures.piazza.alt": "Ein altes Gemälde: ein weiter Platz in einer Stadt, darauf kleine Figuren von Menschen. Links und rechts ziehen sich lange Häuser mit Säulenreihen in die Tiefe. Am hinteren Ende stehen eine Kirche mit Kuppeln und ein sehr hoher Turm mit spitzem Dach. Die Säulen und der Turm stehen senkrecht.",
+	"figures.piazza.caption": "Canaletto malte diesen Platz in Venedig mit senkrechten Wänden. Die Säulen links und rechts stehen vom Boden bis zum Dach gerade, und trotzdem passt der ganze hohe Turm ins Bild. Das Beispiel wurde für diese Seite ausgewählt.",
+	"figures.pisa.alt": "Zwei identische alte Fotos des Schiefen Turms von Pisa nebeneinander, dazwischen ein schmaler weißer Spalt. Auf beiden neigt sich der runde Turm mit seinen Ringen aus Säulen um denselben Winkel nach rechts.",
+	"figures.pisa.caption": "Dasselbe alte Foto ist zweimal zu sehen, und beide Türme neigen sich um denselben Winkel. Kommt es Ihnen so vor, als neige sich der rechte stärker? Die Forschenden verwendeten ein anderes Foto."
 }

@@ -6,7 +6,11 @@ Die [Drittelregel](handbook:rule-of-thirds) teilt jede Seite des Bildes in drei 
 
 **Fünftel.** Vier Linien in jeder Richtung, fünfundzwanzig gleiche Felder. Keine Linie verläuft durch die Mitte.
 
-**Musikalische Verhältnisse.** Zwei Saiten, die sich nur in der Länge unterscheiden, klingen gut zusammen, wenn ihre Längen in einem einfachen Verhältnis stehen: 1:2 (Oktave), 2:3 (Quinte) oder 3:4 (Quarte). Im 15. Jahrhundert schlug Leon Battista Alberti dieselben Verhältnisse für Gebäude vor. Hier wird jede Seite in diesem Verhältnis in zwei Teile geteilt. Die Quinte und ein Fünftel des Bildes sind verschiedene Dinge, auch wenn der Name Quinte vom lateinischen Wort für „die Fünfte“ kommt.
+**Musikalische Verhältnisse.** Zwei Saiten, die sich nur in der Länge unterscheiden, klingen gut zusammen, wenn ihre Längen in einem einfachen Verhältnis stehen: 1:2 (Oktave), 2:3 (Quinte) oder 3:4 (Quarte). Im 15. Jahrhundert schlug Leon Battista Alberti dieselben Verhältnisse für Gebäude vor.
+
+[[facade]]
+
+Für ein Gitter wird jede Seite des Bildes in einem dieser Verhältnisse in zwei Teile geteilt. Die Quinte und ein Fünftel des Bildes sind verschiedene Dinge, auch wenn der Name Quinte vom lateinischen Wort für „die Fünfte“ kommt.
 
 [[jetty]]
 
@@ -25,6 +29,8 @@ Ein Verhältnis lässt sich zweimal hintereinander anwenden. 2:3 zweimal ergibt 
 ## Der Seitenkanon
 
 Dieser Kanon kommt aus dem Buchdruck. 1946 beschrieb J. A. van de Graaf, wie sich der Textblock (Satzspiegel) auf einer Seite von beliebigem Format platzieren lässt. Die Ränder betragen oben und am Bund ein Neuntel der Seite, unten und außen zwei Neuntel. Der Block hat dieselbe Form wie die Seite und bedeckt vier Neuntel davon.
+
+[[bible]]
 
 Auf einem Foto kann der Block zeigen, wo ein großes Motiv Platz finden könnte: etwas nach oben und zu einer Seite gerückt, mit Raum ringsum. In der Quelle geht es nur um Bücher.
 

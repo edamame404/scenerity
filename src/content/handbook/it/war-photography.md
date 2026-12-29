@@ -2,13 +2,15 @@
 
 La fotografia di guerra documenta i conflitti armati e quello che fanno alle persone e ai luoghi. Ne fanno parte gli ospedali, le strade vuote e gli anni che vengono dopo.
 
-Qui non c’è nessuna foto di guerra. Alcune delle pagine collegate contengono immagini di persone ferite o morte. Chi documenta la guerra della Russia contro l’Ucraina ha [un articolo a parte](handbook:ukrainian-war-photographers).
+Le foto di guerra mostrate qui sono del 1855, e nessuna delle persone ritratte è ferita. Alcune delle pagine collegate contengono immagini di persone ferite o morte. Chi documenta la guerra della Russia contro l’Ucraina ha [un articolo a parte](handbook:ukrainian-war-photographers).
 
 [[window]]
 
 ## Come è cominciata
 
 Nel 1855 [Roger Fenton](https://blogs.loc.gov/picturethis/2017/03/witness-to-history-roger-fentons-photographs-of-the-crimean-war/) lavorò in Crimea con un carro che gli serviva da camera oscura. Le sue esposizioni erano troppo lunghe per i combattimenti, e lasciò fuori i morti. Nel 1862 Alexander Gardner fotografò [il campo di battaglia di Antietam](https://www.nps.gov/anti/learn/historyculture/photography.htm), negli Stati Uniti, prima che i morti fossero sepolti. I giornali non potevano ancora stampare fotografie, quindi i lettori vedevano incisioni su legno (xilografie).
+
+[[van]]
 
 Chi venne dopo si avvicinò di più:
 
@@ -25,6 +27,9 @@ Una foto può mostrare che una cosa era lì, e più tardi altri possono esaminar
 I termini sono spiegati in [reale, modificata o generata](handbook:real-edited-or-generated).
 
 - **Molto probabilmente preparata.** Fenton scattò [due foto della stessa strada](https://publicdomainreview.org/collection/roger-fenton-valley-of-the-shadow-of-death/), con le palle di cannone sulla carreggiata e senza. I sassolini sul pendio fanno pensare che quella con le palle sia venuta per seconda. Chi le abbia spostate non si sa.
+
+[[road]]
+
 - **Preparata, con una didascalia falsa.** A Gettysburg, nel 1863, Gardner e Timothy O’Sullivan [spostarono un soldato morto](https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter/) e lo fotografarono di nuovo. I National Archives degli Stati Uniti definiscono impossibile la storia raccontata nella didascalia.
 - **Questione aperta.** The Falling Soldier di Capa (il miliziano colpito a morte), del 1936, è stata a lungo collocata a Cerro Muriano. Il ricercatore José Manuel Susperregui [ha confrontato le colline](https://www2.oberlin.edu/faculty/sfaber/FallingSoldier.pdf), la colloca vicino a Espejo e pensa che sia stata messa in posa. Nel 2009 una delle persone che curano l’archivio di Capa [non ne era convinta](https://www.nzherald.co.nz/world/battlelines-redrawn-over-war-photo/6QUGVWPHAYLNXWZ3W7RLAONOYQ/). Che sia in posa non è dimostrato.
 - **Reale, autore contestato.** Nessuno dubita che sia autentica The Terror of War (il terrore della guerra), scattata in Vietnam nel 1972. L’Associated Press [continua ad attribuirla a Nick Ut](https://ny1.com/nyc/all-boroughs/ap-top-news/2025/05/06/associated-press-finds-no-definitive-evidence-to-change-credit-for-famous-vietnam-war-photo). World Press Photo [ha sospeso l’attribuzione nel 2025](https://www.worldpressphoto.org/news/2025/authorship-attribution-suspended-for-the-terror-of-war). Ha detto che altri due fotografi potrebbero essersi trovati in un punto più probabile, ma non l’ha attribuita a nessuno dei due.

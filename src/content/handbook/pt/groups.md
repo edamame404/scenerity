@@ -1,6 +1,6 @@
 ## O que são os princípios da Gestalt
 
-As pessoas raramente veem uma cena como uma lista de coisas separadas. Elas veem grupos: um casal, um bando, uma fileira de xícaras. Os psicólogos chamam aquilo que une uma cena desse modo de princípios de agrupamento (princípios da Gestalt). Quatro deles aparecem aqui, e a regra dos ímpares vem em seguida.
+As pessoas raramente veem uma cena como uma lista de coisas separadas. Elas veem grupos: um casal, um bando, uma fileira de xícaras. Os psicólogos chamam aquilo que une uma cena desse modo de princípios de agrupamento (princípios da Gestalt). Quatro deles aparecem aqui, e em seguida vem a regra dos ímpares, que trata do número de coisas em um grupo.
 
 **Proximidade.** Coisas que estão perto umas das outras parecem um grupo só, mesmo quando têm formas e tamanhos diferentes.
 
@@ -39,6 +39,8 @@ Segundo essa regra, três ou cinco assuntos são mais interessantes do que dois 
 ## O que os estudos encontraram
 
 A regra dos ímpares teve [um teste grande](https://pmc.ncbi.nlm.nih.gov/articles/PMC4734449/), com imagens de vieiras em um prato. No primeiro de sete experimentos, 1.816 pessoas escolheram entre três e quatro. Três ganhou apenas quando as vieiras estavam em uma linha vertical em um prato redondo. Na maioria dos experimentos seguintes, quatro foi escolhido mais vezes. No último, 100 pessoas viram pratos com uma a seis vieiras. Elas tenderam a escolher o prato que tinha mais, e o número ser ímpar ou par não fez diferença. Os autores não encontraram preferência constante por nenhum dos dois. Não foi encontrado nenhum teste com fotografias de outros assuntos.
+
+[[scallops]]
 
 A que distância as pessoas gostam de ver as coisas [foi testado em Berkeley](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485813/), em experimentos pequenos com imagens de dois objetos. No primeiro, 18 estudantes puseram um objeto ao lado de outro, no lugar que mais lhes agradava. Coisas relacionadas, como um bolo e uma garrafa de vinho, ficaram mais próximas do que coisas sem relação. Os objetos quase nunca foram sobrepostos. Em outro, 20 pessoas escolheram entre imagens prontas. Elas preferiram os objetos relacionados próximos um do outro. Com objetos sem relação, o espaço maior ganhou em dois de quatro conjuntos, e os outros dois não mostraram preferência clara.
 

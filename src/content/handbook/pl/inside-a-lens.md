@@ -28,6 +28,8 @@ Szkło odbija trochę światła, które na nie pada. Zeiss podaje od 4 do 10% dl
 
 Bardzo cienka warstwa na szkle (powłoka przeciwodblaskowa) osłabia odbicia. Kilka warstw daje więcej: przy trzech Zeiss oblicza mniej niż 0,4% na każdą powierzchnię. To, co mimo wszystko się odbija, często wygląda na fioletowe lub zielone.
 
+[[glasses]]
+
 Taką powłokę opracował w firmie Zeiss Alexander Smakula, który dorastał w Ukrainie. Opatentowano ją w 1935 roku. Do 1950 roku miały ją wszystkie obiektywy Zeissa, a od 1972 roku wszystkie jego obiektywy fotograficzne mają kilka warstw.
 
 Dla porównania Zeiss zbudował też jeden obiektyw 21 mm bez żadnej powłoki. Ma on 26 powierzchni, które stykają się z powietrzem. Potrzebował około cztery razy więcej światła niż ten z powłoką (dwa stopnie), a zdjęcie świecy pokryły jasne plamy. Jest to test producenta na jego własnym produkcie.

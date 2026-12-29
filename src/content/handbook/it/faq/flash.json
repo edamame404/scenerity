@@ -1,0 +1,25 @@
+{
+	"_source": "52bc4e913558",
+	"items": [
+		{
+			"q": "Perché con il flash lo sfondo viene nero?",
+			"a": "La luce di un flash si indebolisce in fretta con la distanza: una cosa due volte più lontana ne riceve circa un quarto. Così un volto vicino è chiaro e la stanza alle sue spalle resta scura. Un tempo di scatto più lungo raccoglie più luce tra quella che c’è già nella stanza, e una persona che si muove in quel tempo può venire mossa."
+		},
+		{
+			"q": "Come evito gli occhi rossi nelle foto con il flash?",
+			"a": "Allontana il flash dall’obiettivo o puntalo verso una parete o un soffitto, così la sua luce non torna dritta indietro dall’interno dell’occhio. Se il flash è incorporato, cerca un’impostazione contro gli occhi rossi: alcune fotocamere accendono una lampada subito prima della foto per far restringere le pupille. Questo attenua il rosso e può non toglierlo."
+		},
+		{
+			"q": "Il flash fa male agli animali?",
+			"a": "In due studi il flash in sé ha avuto poco effetto. Per 14 specie di pesci non contava più della vicinanza delle persone. Le femmine di una specie di lucertola si comportavano allo stesso modo dopo un flash, e si scambiavano segnali meno spesso dopo il suono dell’otturatore. Sono stati letti solo i riassunti, e non è stato trovato nessuno studio controllato sugli uccelli."
+		},
+		{
+			"q": "Perché nella foto con il flash c’è una fascia scura?",
+			"a": "Il tempo di scatto era più breve di quello che la tua fotocamera può usare con il flash, quindi il lampo ha illuminato solo una parte della foto. Questo limite si chiama tempo di sincronizzazione del flash: sulla Nikon Z6III è di 1/200 s, o di 1/60 s con l’otturatore elettronico. Con un tempo più lungo la fascia sparisce. Alcuni flash possono anche lampeggiare molto velocemente durante la foto (sincronizzazione ad alta velocità), e la loro portata è allora molto più breve."
+		},
+		{
+			"q": "Perché usare il flash di giorno?",
+			"a": "Di giorno un flash può schiarire un volto vicino che si trova in ombra, per esempio quando il sole è dietro la persona. Si chiama flash di schiarita (fill-in). La sua luce si indebolisce in fretta, quindi aiuta solo vicino alla fotocamera. Il tempo di scatto non può essere più breve del limite di sincronizzazione, a meno che il flash non abbia una modalità ad alta velocità."
+		}
+	]
+}

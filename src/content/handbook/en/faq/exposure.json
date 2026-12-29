@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Is exposure the same as brightness?",
+			"a": "They are close, and one leads to the other. Exposure is the amount of light the photo gets through the opening of the lens and during the time it is open. How bright the picture comes out also depends on ISO, which makes it brighter without adding light, and on what you do later in editing."
+		},
+		{
+			"q": "What do I set first: aperture, shutter speed or ISO?",
+			"a": "Start with the one whose side effect you care about in this photo. The aperture changes how much is sharp from near to far, the shutter speed changes how movement looks, and ISO changes how many specks (noise) you see. The other two then make up for the light, or the camera sets them for you."
+		},
+		{
+			"q": "Can I rescue a photo that came out too bright?",
+			"a": "Partly, and it depends on the file. In a finished JPEG, areas that turned pure white have lost their detail for good. A [RAW file](handbook:raw-and-jpeg), which keeps more of what the sensor recorded, may still hold some of it. A photo that is too dark can be made brighter, and then noise shows in the shadows."
+		},
+		{
+			"q": "Is there one correct exposure?",
+			"a": "No single brightness fits every scene, concluded the authors of [a study](https://doi.org/10.1117/12.768438) in which people ranked five exposures of each of 64 scenes. Only its summary was read. In [another study](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf) 24 people judged photos as too dark, correct or too light, and what was in the picture mattered as well. Which part of your photo keeps its detail is your choice."
+		}
+	]
+}

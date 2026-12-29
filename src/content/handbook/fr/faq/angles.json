@@ -1,0 +1,21 @@
+{
+	"_source": "baaea1cabc79",
+	"items": [
+		{
+			"q": "Quelle est la différence entre un angle aigu, un angle droit et un angle obtus ?",
+			"a": "Un angle aigu fait moins de 90 degrés, un angle droit en fait exactement 90, et un angle obtus entre 90 et 180. Un tour complet en compte 360. Les deux aiguilles de l’horloge sur cette page sont écartées d’environ 56 degrés, et leur angle est donc aigu."
+		},
+		{
+			"q": "Pourquoi un angle droit paraît-il déformé sur ma photo ?",
+			"a": "Un coin d’équerre dans la scène ne l’est sur la photo que si on le regarde bien en face. Vu de côté ou d’en bas, il devient plus pointu ou plus ouvert. Le panneau jaune sur cette page le montre : de plus loin, un de ses coins mesure environ 97 degrés, et de plus près et d’en bas, le même coin en mesure environ 113."
+		},
+		{
+			"q": "Comment mesurer l’inclinaison d’une ligne sur une photo ?",
+			"a": "Comparez la ligne avec le bord de l’image : une ligne horizontale est à 0 degré, une ligne verticale à 90. La ligne qui va d’un coin à l’autre donne un autre repère, 33,7 degrés dans une photo 3:2. Pour un coin qui a l’air droit, posez une feuille de papier contre l’écran et voyez de combien il s’écarte de 90 degrés."
+		},
+		{
+			"q": "Un angle dans une photo et un angle de prise de vue, est-ce la même chose ?",
+			"a": "Non, un angle est ici compris comme en géométrie : de combien une ligne est tournée par rapport à une autre. L’angle de prise de vue dit si l’appareil est dirigé vers le haut, à l’horizontale ou vers le bas pour montrer le sujet, et l’article [Hauteur et angle de prise de vue](handbook:camera-height) en parle. Les deux sont liés, car déplacer l’appareil change les angles dans la photo."
+		}
+	]
+}

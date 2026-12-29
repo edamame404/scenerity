@@ -1,0 +1,25 @@
+{
+	"_source": "c0b62b80ce5f",
+	"items": [
+		{
+			"q": "¿Por qué salen nítidos los ojos y desenfocadas las orejas en mi retrato?",
+			"a": "La parte que se ve nítida puede ser más fina que una cabeza. Con un objetivo de 50 mm en una cámara de formato completo a 2 metros, se ven nítidos unos 0,2 metros a f/2 y unos 0,8 metros a f/8. Si te acercas o usas un objetivo más largo, se estrecha aún más. Un orificio más pequeño en el objetivo (abertura) le da más profundidad y deja entrar menos luz, así que la foto necesita un tiempo más largo o una ISO más alta."
+		},
+		{
+			"q": "¿Cómo consigo un fondo desenfocado con una cámara?",
+			"a": "Usa una abertura más amplia, acércate al motivo o pon un objetivo más largo, porque cada una de estas cosas estrecha la parte que se ve nítida. Después enfoca el motivo, porque la parte nítida se mueve con el enfoque. Si con el objetivo más largo retrocedes hasta que el motivo se vea tan grande como antes, la parte nítida es casi la misma, y el fondo lejano sigue viéndose más desenfocado. Una parte nítida estrecha deja poco margen para un error de enfoque o un pequeño movimiento."
+		},
+		{
+			"q": "¿Dónde enfoco para que un paisaje salga nítido de cerca a lejos?",
+			"a": "Enfoca a la distancia hiperfocal: entonces se ve nítido todo desde la mitad de esa distancia hasta el horizonte. Con un objetivo de 50 mm a f/8 en una cámara de formato completo son unos 10 metros, así que la parte nítida empieza a unos 5. Algunos objetivos y pantallas tienen una escala para esto. Un orificio muy pequeño en el objetivo da más profundidad y también suaviza los detalles finos en toda la foto."
+		},
+		{
+			"q": "¿Por qué una foto se ve nítida en el móvil y borrosa al ampliarla?",
+			"a": "Una pantalla pequeña oculta una falta de nitidez que se ve en un recorte o en una copia grande en papel. El límite habitual de lo que se considera nítido se calculó para una imagen entera vista a una distancia normal. Cuando amplías una parte, ese límite deja de valer."
+		},
+		{
+			"q": "¿Qué es el bokeh?",
+			"a": "Bokeh es el nombre que recibe el aspecto de las partes desenfocadas de una foto. Una luz pequeña desenfocada toma la forma del orificio del objetivo, así que puede ser un disco redondo o mostrar las esquinas de las láminas que forman ese orificio."
+		}
+	]
+}

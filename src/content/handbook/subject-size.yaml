@@ -30,8 +30,16 @@ figures:
     caption:
       en: One plant photographed twice, with the lens zoomed out and then in. The box shows roughly what the second photo takes in. The camera also points a little further to the right there. The flat stems overlap in much the same way in both.
       uk: Одна рослина на двох знімках, спершу без наближення, потім із наближенням зумом. Рамка показує приблизно те, що потрапило на друге фото. Камеру там ще й повернуто трохи правіше. Пласкі стебла перекривають одне одного майже однаково на обох.
+  elephant:
+    kind: photo
+    image: work:bewick-elephant
+    alt: { en: "An old engraving of an elephant seen from the side. It reaches from one edge of the picture almost to the other and takes most of the height. Small huts and palm trees stand far behind it.", uk: "Давня гравюра: слон, вигляд збоку. Він займає картинку майже від краю до краю і більшу частину її висоти. Далеко позаду стоять маленькі хатини й пальми." }
+    caption:
+      en: "An elephant by Thomas Bewick, one of the examples printed in the study of old animal pictures, takes about 96 percent of the width. In 218 pictures by Bewick, the average was 82 percent. An animal one metre longer in real life took about 2 percent more on average."
+      uk: "Слон Томаса Б’юїка, один із прикладів, надрукованих у дослідженні давніх зображень тварин, займає близько 96 відсотків ширини. На 218 зображеннях Б’юїка середнє значення було 82 відсотки. Тварина, яка в житті на метр довша, займала в середньому приблизно на 2 відсотки більше."
 sources:
   - { name: "Konkle and Oliva 2011: the size at which things are drawn, imagined and preferred", url: "https://tkonkle.github.io/Konklab/Papers/Konkle_2011_JEPHPP.pdf" }
   - { name: "Linsen, Leyssen, Sammartino and Palmer 2011: which size in the frame people like", url: "https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf" }
   - { name: "Bertamini, Bennett and Bode 2011, Laterality: 357 historical pictures of animals", url: "https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf" }
+  - { name: "Thomas Bewick, A General History of Quadrupeds, 1792, scan of the Smithsonian Libraries", url: "https://archive.org/details/generalhistory00bewi" }
   - { name: "Technical report EECS-2012-94, University of California, Berkeley: crops of 68 photographs", url: "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html" }

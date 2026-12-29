@@ -1,0 +1,25 @@
+{
+	"_source": "3ee64bd82be3",
+	"items": [
+		{
+			"q": "Peut-on scanner des négatifs avec un téléphone ?",
+			"a": "Oui, vous pouvez photographier un négatif avec un téléphone, mais nos sources ne contiennent aucun test de la qualité du résultat. On procède comme avec un appareil photo : le négatif est posé devant une lumière uniforme, vous le photographiez de très près, et un logiciel échange le clair et le sombre. Sur un [blog de la Bibliothèque du Congrès](https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/), l’auteur a répondu en 2014 à un lecteur que des images prises au téléphone pourraient suffire pour une consultation rapide, mais pas pour une copie durable de la plus haute qualité."
+		},
+		{
+			"q": "Un scanner à plat ordinaire peut-il numériser des négatifs ?",
+			"a": "Seulement s’il a une lampe dans le couvercle, pour que la lumière traverse le film. Un tel scanner prend plusieurs bandes à la fois, et aussi des films plus grands. Dans le test d’un site, le scanner à plat Epson V850 gardait séparées des lignes fines jusqu’à environ 2 300 pixels par pouce, alors que la boîte annonce 6 400."
+		},
+		{
+			"q": "Quelle est la différence entre un scan de laboratoire et un scan fait chez soi ?",
+			"a": "Avec un laboratoire, vous avez le moins de travail, et c’est lui qui décide en premier de la luminosité et des couleurs. Chez vous, vous décidez vous-même, et cela prend du temps : dans les tests d’un site, un scanner de film mettait environ 1,5 minute par vue, et un scanner à plat avec élimination des poussières environ 2 heures pour une pellicule de 36 vues. Dans le test d’un blog avec deux négatifs, les scans de l’appareil photo et ceux du laboratoire étaient difficiles à distinguer, et un scanner à plat moins cher donnait une image plus douce."
+		},
+		{
+			"q": "Faut-il garder les négatifs après les avoir scannés ?",
+			"a": "Oui, si vous pensez scanner ou tirer de nouveau la photo plus tard. [Harman, un fabricant de pellicules](https://harmanphoto.co.uk/faq), appelle les négatifs une archive physique et conseille de les récupérer au laboratoire, quelle que soit la pellicule utilisée. Un fichier a la taille et les couleurs choisies le jour du scan. Pour toucher les bandes, les Archives nationales des États-Unis conseillent de porter des gants propres et de tenir les bords."
+		},
+		{
+			"q": "Comment enlever la poussière des négatifs avant de les scanner ?",
+			"a": "Utilisez un pinceau doux ou une poire soufflante, comme les Archives nationales des États-Unis le conseillent pour les photographies. Elles demandent de porter des gants propres et de tenir les bords, et déconseillent les bombes d’air comprimé. Certains scanners repèrent aussi la poussière à l’aide d’une lumière infrarouge. Selon Epson, cela ne fonctionne ni avec les diapositives Kodachrome, ni avec les films noir et blanc dont l’image est faite d’argent."
+		}
+	]
+}

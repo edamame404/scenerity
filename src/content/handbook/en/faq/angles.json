@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "What is the difference between an acute, a right and an obtuse angle?",
+			"a": "An acute angle has less than 90 degrees, a right angle has exactly 90, and an obtuse one has between 90 and 180. A full turn has 360 degrees. The two hands of the clock on this page stand about 56 degrees apart, so their angle is acute."
+		},
+		{
+			"q": "Why does a square corner look slanted in my photo?",
+			"a": "A corner that is square in the scene is square in the photo only when you look at it straight on. From the side or from below it becomes sharper or wider. The yellow sign on this page shows it: from farther away one of its corners measures about 97 degrees, and from closer and below the same corner measures about 113."
+		},
+		{
+			"q": "How can I check the angle of a line in a photo?",
+			"a": "Compare the line with the edge of the frame: a level line has 0 degrees and an upright one 90. The line from corner to corner gives another mark, 33.7 degrees in a 3:2 photo. For a corner that looks square, hold a sheet of paper against the screen and see how far the corner is from 90 degrees."
+		},
+		{
+			"q": "Is an angle in a photo the same as a camera angle?",
+			"a": "No, an angle here is taken as in geometry: how far one line is turned away from another. A camera angle tells whether the camera looks up, level or down at the subject, and [camera height and angle](handbook:camera-height) is about that. The two are linked, because a new place for the camera changes the angles in the photo."
+		}
+	]
+}

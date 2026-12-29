@@ -27,7 +27,7 @@
 	"deg": "{a}°, zostaje {k}% zdjęcia",
 	"reset": "Jak na stronie",
 	"drawn": "Linie narysowane na potrzeby tego artykułu.",
-	"edited": "Edycja wykonana na potrzeby tego artykułu, oryginalne zdjęcie pozostaje bez zmian:",
+	"edited": "Edycja wykonana na potrzeby tego artykułu, oryginał pozostaje bez zmian:",
 	"from": "Album",
 	"ev": "kompensacja ekspozycji {v} EV",
 	"raw": "Wywołane z pliku RAW na potrzeby tego artykułu",
@@ -95,5 +95,10 @@
 	"near": "Nic nie znaleziono dla „{q}”. Artykuły z podobnym słowem: {n}",
 	"part": "Przeszukano tylko nagłówki i streszczenia, bo reszta się nie wczytała.",
 	"clear": "Wyczyść",
-	"more": "Pokaż wszystkie ({n})"
+	"more": "Pokaż wszystkie ({n})",
+	"faq": "Pytania i odpowiedzi",
+	"author": "O autorce",
+	"bio": "Jestem Kristina. W Odesie przez kilka lat pracowałam jako korespondentka telewizji Suspilne i tam zainteresowałam się fotografią. Fotografuję na filmie i cyfrowo, a fotografii uczę się samodzielnie. Przykłady w podręczniku to moje zdjęcia, chyba że podpis wymienia kogoś innego.",
+	"aboutMore": "Więcej o mnie",
+	"updated": "Zaktualizowano {d}"
 }

@@ -1,0 +1,21 @@
+{
+	"_source": "a2f2fc279df6",
+	"items": [
+		{
+			"q": "Comment corriger une photo trop jaune ou trop orange ?",
+			"a": "Déplacez le curseur de température vers le bleu, donc vers un nombre plus petit. S’il reste une nuance verte ou rose, le second curseur (teinte) est fait pour cela. Vous pouvez aussi cliquer avec la pipette sur quelque chose qui est gris dans la réalité, et le logiciel décale toute la photo jusqu’à ce que cet endroit n’ait plus de couleur. La lumière du soir et la lueur d’une lampe disparaissent en même temps que le jaune."
+		},
+		{
+			"q": "Peut-on changer la balance des blancs d’un JPEG ?",
+			"a": "De petits changements sont possibles, et les grands sont plus difficiles, parce que l’appareil a déjà mêlé son choix aux couleurs et jeté une partie des données. L’outil de balance des blancs de NX Studio, de Nikon, n’accepte pas du tout les JPEG ordinaires. Dans un [fichier RAW](handbook:raw-and-jpeg), la balance des blancs est notée à côté de l’enregistrement : on peut donc la modifier sans toucher aux données enregistrées."
+		},
+		{
+			"q": "Où cliquer avec la pipette de balance des blancs ?",
+			"a": "Cliquez sur quelque chose qui est gris dans la réalité : le logiciel considère cet endroit comme sans couleur et décale toute la photo en conséquence. Dans notre exemple, un clic sur de l’eau verte a rendu roses le cygne et le ciel. Les choses blanches peuvent avoir leur propre couleur : des plumes blanches sont donc, elles aussi, un choix au jugé."
+		},
+		{
+			"q": "Quelle est la différence entre température et teinte ?",
+			"a": "La température déplace toute la photo entre le bleu et l’orange, et la teinte la déplace entre le vert et le rose. La température est donnée en [kelvins](handbook:kelvin-and-tint), et un nombre plus grand rend la photo plus chaude. La teinte sert contre une nuance verte ou rose que la température ne peut pas supprimer. Le sens des valeurs de teinte varie selon les logiciels : dans NX Studio et darktable, des valeurs plus élevées ajoutent du vert."
+		}
+	]
+}

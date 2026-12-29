@@ -1,0 +1,21 @@
+{
+	"_source": "c14101764dfd",
+	"items": [
+		{
+			"q": "Czym różni się szum jasności od szumu koloru?",
+			"a": "Szum jasności (luminancji) to jaśniejsze i ciemniejsze kropki, trochę podobne do ziarna kliszy. Szum koloru (chrominancji) to zielone, fioletowe lub czerwone plamy, najłatwiejsze do zauważenia w ciemnych, gładkich miejscach. Programy często mają osobny suwak dla każdego z nich. Wygładzanie szumu koloru może też sprawić, że małe kolorowe rzeczy zblakną."
+		},
+		{
+			"q": "Po co dodaje się ziarno do zdjęć?",
+			"a": "Ziarno może ukryć stopnie na gładkim niebie (banding), a wygładzona część może dzięki niemu mniej różnić się od reszty zdjęcia. Zakrywa też drobne szczegóły, a plik zajmuje więcej miejsca. W badaniu z 2024 roku ludzie porównywali zdjęcia z różną ilością kropek i za każdym razem woleli mniejszą. Przeczytano tylko streszczenie, w którym nie podano liczby osób."
+		},
+		{
+			"q": "Czy odszumianie zmniejsza ostrość zdjęcia?",
+			"a": "Może zmniejszyć, bo program musi zgadywać, które małe punkty są szumem, i razem z nimi może zniknąć drobna faktura. Pióra, trawa i włosy są dla niego bardzo podobne do szumu, a skóra może zacząć wyglądać jak z wosku. W zapisanej kopii wygładzona faktura nie wraca. Słabsze ustawienie zachowuje fakturę, a razem z nią więcej kropek."
+		},
+		{
+			"q": "Czy odszumianie AI może dodać coś, czego nie było?",
+			"a": "Może. Badacze, którzy zajmują się takimi programami, piszą, że sieć wytrenowana na wielu obrazach może zbyt mocno się na nich opierać i dodawać szczegóły, których w scenie nigdy nie było. Przeczytano tu tylko streszczenie ich pracy. Konkurs World Press Photo może dopuścić redukcję szumu, o ile nie dodaje ona nowych informacji i nie usuwa tych, które zarejestrowano."
+		}
+	]
+}

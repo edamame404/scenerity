@@ -1,0 +1,21 @@
+{
+	"_source": "be9bf93c5394",
+	"items": [
+		{
+			"q": "Che differenza c’è tra spirale aurea e spirale di Fibonacci?",
+			"a": "Sono quasi la stessa curva, costruita in due modi. La spirale aurea si allarga in modo costante, circa 1,618 volte a ogni quarto di giro. La spirale di Fibonacci è composta da quarti di cerchio dentro dei quadrati, e i lati dei quadrati sono numeri di Fibonacci. Con ogni quadrato che si aggiunge, si avvicina di più alla spirale aurea esatta. I programmi di fotoritocco di solito disegnano la versione fatta di quarti di cerchio."
+		},
+		{
+			"q": "La conchiglia del nautilo è una spirale aurea?",
+			"a": "Di solito no, perché quasi tutte le conchiglie del nautilo si allargano a un ritmo chiaramente diverso da quello della spirale aurea. Crescono però secondo una spirale della stessa famiglia, che i matematici chiamano logaritmica. Anche le galassie vengono spesso citate come esempio, e neanche i loro bracci seguono la spirale aurea con esattezza."
+		},
+		{
+			"q": "Come si usa la spirale aurea in una foto?",
+			"a": "Metti il soggetto vicino al centro della spirale e cerca nella scena linee che seguano la curva verso il soggetto. Quando modifichi la foto, attiva la spirale nello strumento di ritaglio, se il tuo programma ce l’ha, e ribaltala nelle sue quattro posizioni prima di spostare l’inquadratura. Adattarle una foto già fatta ne taglia via una parte: la scala in questa pagina perde circa metà dell’immagine."
+		},
+		{
+			"q": "La spirale aurea va bene per foto di qualsiasi formato?",
+			"a": "Si adatta con esattezza solo a un rettangolo aureo, che ha il lato lungo pari a 1,618 volte quello corto. In un’inquadratura di qualsiasi altro [formato](handbook:aspect-ratio) i programmi di fotoritocco deformano la spirale. Il suo centro mantiene allora la stessa posizione in percentuale: il 27,6 per cento della larghezza e dell’altezza a partire da un angolo."
+		}
+	]
+}

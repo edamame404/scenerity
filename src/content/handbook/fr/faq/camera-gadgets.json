@@ -1,0 +1,25 @@
+{
+	"_source": "fe1f76e8a839",
+	"items": [
+		{
+			"q": "Un appareil photo qui imprime sur du papier de ticket de caisse a-t-il besoin d’encre ?",
+			"a": "Non, c’est le papier lui-même qui noircit là où on le chauffe. L’imprimante a une rangée de minuscules éléments chauffants, et le papier défile devant eux ligne par ligne. Il faut les bons rouleaux de papier sensible à la chaleur. En général, une petite imprimante à tickets fait des points noirs, et là où ils sont nombreux et serrés, l’œil voit du gris."
+		},
+		{
+			"q": "Comment éviter qu’une photo sur papier thermique pâlisse ?",
+			"a": "On peut ralentir le phénomène, et un scan ou une photo du tirage garde l’image elle-même. L’université de l’Illinois dit que les copies thermiques commencent à noircir et à pâlir en moins de cinq ans, même bien conservées. [Ricoh, qui fabrique ce genre de papier](https://www.rei.ricoh.com/technical-support/special-care-for-thermal-paper/), conseille de le garder loin du soleil, des lampes fluorescentes fortes, de la chaleur et de l’eau. Les pochettes en PVC sont déconseillées elles aussi."
+		},
+		{
+			"q": "Le papier thermique des appareils photo pour enfants est-il sans danger ?",
+			"a": "Nous ne pouvons pas le dire, car nous n’avons trouvé aucun test du papier vendu pour les appareils photo d’enfants. Depuis 2020, le papier thermique ne peut contenir dans l’UE que 0,02 % de bisphénol A (BPA) au maximum, ce qui revient à une interdiction. L’institut allemand d’évaluation des risques, le BfR, dit que des substituts comme le bisphénol S ont été moins étudiés. On peut demander au fabricant quelle substance ses rouleaux contiennent."
+		},
+		{
+			"q": "Est-il dangereux de démonter un appareil photo jetable ?",
+			"a": "Oui, le flash à l’intérieur peut vous donner une décharge douloureuse. L’université du Colorado avertit que son condensateur, l’élément qui stocke l’électricité, se charge à plus de 300 volts et peut garder cette charge une fois la pile retirée. Laissez le boîtier fermé."
+		},
+		{
+			"q": "Que valent les photos du Kodak Charmera ?",
+			"a": "Elles sont petites : 1 440 points sur 1 080, soit 1,6 mégapixel, d’après [Wikipédia](https://en.wikipedia.org/wiki/Kodak_Charmera). Le capteur est petit, de type 1/4 de pouce, et l’objectif a une ouverture fixe de f/2,4. À titre de comparaison, le Fujifilm X-T3 enregistre environ 26 mégapixels. Nous n’avons pas essayé cet appareil."
+		}
+	]
+}

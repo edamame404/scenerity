@@ -51,6 +51,24 @@ figures:
     caption:
       en: The balls look round although the camera is below them. The chimneys narrow towards the top like cones, but flat sides meet along their edges, so they are closer to pyramids.
       uk: Кулі виглядають круглими, хоча камера нижче від них. Димарі звужуються догори, як конуси, але їхні пласкі боки сходяться на ребрах, тож вони ближчі до пірамід.
+  living-rooms:
+    kind: photo
+    image: work:tawil-living-rooms
+    alt:
+      en: "Four versions of one living room, made on a computer, in two rows of two. On the left the windows and the wall picture are rectangles, and the chairs, tables and sofas have straight edges and corners. On the right the windows have round tops, the wall picture is round, and the furniture has curves."
+      uk: "Чотири варіанти однієї вітальні, створені на комп’ютері, у два ряди по два. Ліворуч вікна й картина на стіні прямокутні, а стільці, столи й дивани мають прямі краї та кути. Праворуч верх вікон заокруглений, картина кругла, а меблі мають вигнуті лінії."
+    caption:
+      en: "Four of the 20 pictures from the 2022 study: angular rooms on the left, rounded ones on the right. The upper two are modern in style, the lower two classic. The letters are the study’s own marks."
+      uk: "Чотири з 20 зображень із дослідження 2022 року: ліворуч кутасті кімнати, праворуч заокруглені. Дві верхні в сучасному стилі, дві нижні в класичному. Літерами їх позначили самі дослідники."
+  bouba-kiki:
+    kind: photo
+    image: work:dunn-bouba-kiki
+    alt:
+      en: "Two grey shapes with dark outlines, side by side. The left one is a star with seven sharp points of different lengths, the right one a blob with seven rounded arms."
+      uk: "Дві сірі фігури з темним контуром, одна біля одної. Ліва схожа на зірку із сімома гострими кінцями різної довжини, права на пляму із сімома округлими виступами."
+    caption:
+      en: "Most people matched a shape like the left one with “kiki” and one like the right one with “bouba”. The study showed two black shapes with almost the same outlines as these."
+      uk: "Фігуру, схожу на ліву, більшість людей поєднала з «кікі», а схожу на праву з «буба». У дослідженні показували дві чорні фігури з майже такими самими контурами."
 sources:
   - { name: "Ellipse, Wikipedia: a circle seen from the side", url: "https://en.wikipedia.org/wiki/Ellipse" }
   - { name: "Perspective, Wikipedia: a ball stretched into an oval", url: "https://en.wikipedia.org/wiki/Perspective_(graphical)" }

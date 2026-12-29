@@ -1,5 +1,5 @@
 {
-	"_source": "06d306ccb805",
+	"_source": "17693c8a3c49",
 	"title": "Otturatore meccanico ed elettronico",
 	"summary": "Un otturatore elettronico può essere silenzioso e su alcune fotocamere arriva a tempi più brevi, ma può piegare le cose in movimento o mostrare strisce sotto le lampade. Quello meccanico fa rumore e si consuma.",
 	"figures.rows.steps.0.label": "Prime righe",
@@ -15,5 +15,7 @@
 	"figures.tower.alt": "Un campanile di mattoni contro un cielo blu. Un contorno tratteggiato dello stesso campanile pende verso destra: coincide con il campanile al bordo inferiore e se ne allontana salendo.",
 	"figures.tower.caption": "Il contorno tratteggiato imita l’inclinazione. Il campanile potrebbe apparire così se la fotocamera girasse verso destra mentre le righe vengono lette dall’alto in basso. La foto in sé è rimasta invariata.",
 	"figures.blades.alt": "Una turbina eolica con le pale dritte. Dal mozzo partono due curve tratteggiate: quella di sinistra si piega sotto la pala sinistra, quella di destra si piega verso l’alto sopra la pala destra.",
-	"figures.blades.caption": "Le curve tratteggiate sono calcolate. Mostrano due pale che girano di 120 gradi in senso orario mentre l’immagine viene letta dall’alto in basso. La rotazione è esagerata, perché la piega si veda bene. Nella foto le pale sono dritte."
+	"figures.blades.caption": "Le curve tratteggiate sono calcolate. Mostrano due pale che girano di 120 gradi in senso orario mentre l’immagine viene letta dall’alto in basso. La rotazione è esagerata, perché la piega si veda bene. Nella foto le pale sono dritte.",
+	"figures.sign.alt": "Un cartello stradale su un palo grigio, vicino alla fotocamera. Il palo pende, e la sua cima è molto più a sinistra della base. Dietro ci sono mucchi di terra, alberi e un edificio grigio e basso con i muri verticali, sotto un cielo azzurro.",
+	"figures.sign.caption": "Il palo del cartello stradale pende, mentre l’edificio molto più lontano, sullo sfondo, è dritto. Il fotografo scrive che la foto è stata scattata da un veicolo che passava davanti e che il cartello sembra inclinato a causa del rolling shutter. Il palo pende anche con un tempo di scatto molto breve, circa 1/3400 di secondo in base ai dati nel file della foto."
 }

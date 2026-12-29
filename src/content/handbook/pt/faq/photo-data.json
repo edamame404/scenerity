@@ -1,0 +1,25 @@
+{
+	"_source": "fa8a3b7afc6e",
+	"items": [
+		{
+			"q": "As fotos guardam o lugar onde foram tiradas?",
+			"a": "Podem guardar: o arquivo de uma foto tem espaço para o lugar onde ela foi tirada, e um celular ou uma câmera pode preenchê-lo. O iPhone faz isso quando o app Câmera tem permissão para usar a sua localização. Em 2010, dois pesquisadores examinaram 68.729 fotos vinculadas a anúncios de venda, e cerca de 1,3% delas continham um lugar."
+		},
+		{
+			"q": "Como tirar a localização de uma foto no iPhone?",
+			"a": "Abra a foto no app Fotos, mostre as informações dela e toque em Ajustar Informações, Ajustar Localização e Sem Localização. Para deixar o lugar de fora só na cópia que você envia, toque em Opções ao compartilhar e desative Localização. A própria imagem ainda pode mostrar uma placa de rua ou um prédio conhecido."
+		},
+		{
+			"q": "O Instagram e outros sites apagam os dados EXIF das fotos?",
+			"a": "Varia de um site para outro. Em um teste de 2019, as cópias salvas do Twitter não tinham mais nenhuma anotação, o Facebook conservou algumas sobre direitos, e o Dropbox e o Google Drive entregaram o arquivo original. O Instagram não oferecia nenhuma cópia para conferir. Hoje isso pode ser diferente, então você pode enviar uma foto para você mesmo e ver o que a cópia ainda contém."
+		},
+		{
+			"q": "Por que a data da minha foto está errada?",
+			"a": "A data vem do relógio da câmera, por isso um relógio errado grava uma data errada em cada foto nova. Em filme digitalizado, a data pode ser a do dia da digitalização. O padrão Exif tem campos separados para o dia em que a imagem foi feita e para o dia em que ela foi gravada como dados digitais, e os dois podem ser diferentes."
+		},
+		{
+			"q": "Por que a minha foto não mostra os dados da câmera?",
+			"a": "Eles podem ter se perdido quando uma cópia foi salva, porque um programa pode manter todas as anotações, algumas ou nenhuma. Serviços de compartilhamento de fotos também podem retirar uma parte ou tudo. A maioria das câmeras de filme mais antigas não registra nem os ajustes nem a data, então uma digitalização de filme só tem as anotações acrescentadas ao digitalizar."
+		}
+	]
+}

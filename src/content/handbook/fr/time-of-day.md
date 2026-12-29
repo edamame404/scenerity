@@ -24,9 +24,13 @@ Cela dépend de la saison et de la distance qui vous sépare de l’équateur, a
 
 **Soleil haut.** Les ombres sont courtes et se trouvent sous les choses. Par temps clair, la lumière est forte, et l’écart entre le soleil et l’ombre est grand. La luminosité change lentement : avec le soleil à 60 degrés, un sol horizontal ne reçoit qu’environ deux fois plus de lumière qu’à 30 degrés ([tableau pour un ciel dégagé](https://stjarnhimlen.se/comp/radfaq.html)).
 
-**Soleil bas.** La lumière vient de côté : les ombres s’allongent et la texture se voit. Cette lumière a traversé plus d’air, ce qui lui enlève une grande partie du bleu, et la couleur devient plus chaude. Avec le soleil à 10 degrés, la lumière traverse [5,6 fois plus d’air](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) que lorsqu’elle vient de juste au-dessus. Le soleil direct est aussi plus faible, la lumière du ciel remplit donc davantage les ombres et [le contraste baisse](https://en.wikipedia.org/wiki/Golden_hour_(photography)). On appelle heure dorée le moment qui suit de peu le lever du soleil et celui qui précède son coucher. André Kertész s’est servi d’un soleil aussi bas dans [une photo de village de 1924](https://clevelandart.org/art/2021.114).
+**Soleil bas.** La lumière vient de côté : les ombres s’allongent et la texture se voit. Cette lumière a traversé plus d’air, ce qui lui enlève une grande partie du bleu, et la couleur devient plus chaude. Avec le soleil à 10 degrés, la lumière traverse [5,6 fois plus d’air](https://en.wikipedia.org/wiki/Air_mass_(solar_energy)) que lorsqu’elle vient de juste au-dessus. Le soleil direct est aussi plus faible, la lumière du ciel remplit donc davantage les ombres et [le contraste baisse](https://en.wikipedia.org/wiki/Golden_hour_(photography)).
 
 [[edge]]
+
+On appelle heure dorée le moment qui suit de peu le lever du soleil et celui qui précède son coucher. André Kertész s’est servi d’un soleil aussi bas dans [une photo de village de 1924](https://clevelandart.org/art/2021.114).
+
+[[park]]
 
 Entre des maisons ou des collines, le soleil quitte d’abord le sol et en dernier les toits.
 

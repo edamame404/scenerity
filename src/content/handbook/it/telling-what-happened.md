@@ -2,6 +2,8 @@
 
 La fotografia documentaria registra qualcosa che è successo davvero, o com’erano un luogo o una vita. Vale per un compleanno, e vale per una stessa strada nel corso di dieci anni. Più foto possono dividersi il lavoro, e poche parole dicono quello che loro non possono mostrare.
 
+[[mill]]
+
 ## Da lontano, a media distanza e da vicino
 
 [Tre grandezze del soggetto](handbook:subject-size) rispondono a tre domande. Una scheda didattica della Georgia State University suggerisce di cominciare un racconto fotografico con la veduta ampia, perché presenta la scena.

@@ -26,7 +26,9 @@ Salire più in alto, da solo, non sposta quella linea. Apre invece alla vista il
 
 ## I riflessi
 
-L’acqua ferma ripete quello che le sta sopra. Con l’orizzonte a metà, la scena e il suo riflesso hanno lo stesso spazio. Nessuna foto di questo articolo mostra un riflesso completo.
+L’acqua ferma ripete quello che le sta sopra. Con l’orizzonte a metà, la scena e il suo riflesso hanno lo stesso spazio.
+
+[[reflection]]
 
 ## Che cosa costa
 
@@ -37,7 +39,7 @@ L’acqua ferma ripete quello che le sta sopra. Con l’orizzonte a metà, la sc
 
 ## Che cosa se ne sa
 
-Il consiglio di non mettere l’orizzonte a metà è vecchio. Nel 1797 John Thomas Smith suggerì di dare al cielo circa un terzo o due terzi di un paesaggio. Nel 1845 George Field dubitò che questa fosse una legge generale.
+Il consiglio di non mettere l’orizzonte a metà è vecchio. Nel 1797 John Thomas Smith suggerì di dare al cielo circa un terzo o due terzi di un paesaggio. Nel 1845 George Field, in un libro sul colore, dubitò che questa fosse una legge generale.
 
 [Uno studio del 2014](https://doi.org/10.1016/j.jenvp.2014.01.005) si è chiesto se la posizione dell’orizzonte e la sezione aurea influiscano su quali foto di paesaggio piacciono alle persone. È stato possibile aprire solo una scheda con il titolo, perciò qui il risultato non è riportato.
 
@@ -46,6 +48,8 @@ Il consiglio di non mettere l’orizzonte a metà è vecchio. Nel 1797 John Thom
 [In un altro studio 52 persone](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full) hanno dato un voto a delle scene. La posizione dell’orizzonte non era tra le caratteristiche che aiutavano a prevedere quali foto sarebbero piaciute.
 
 [A Melbourne 35 persone](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) hanno confrontato versioni di un quadro di Monet in cui l’orizzonte del mare era stato abbassato. Quelle con l’orizzonte più basso sono piaciute di più. La spiegazione degli autori è che nell’originale l’orizzonte è allineato con la cima di una scogliera.
+
+[[monet]]
 
 ## Da provare
 

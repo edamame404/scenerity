@@ -36,6 +36,8 @@ Bei Bildern von Alltagsdingen war die Wirkung klein oder fehlte. [In Berkeley br
 
 [Ein Team in London](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485801/) berechnete den Gleichgewichtspunkt von 455 künstlerischen Fotografien aus ihren hellen und dunklen Teilen. Er lag etwas näher an den Linien durch die Mitte (senkrecht, waagerecht oder diagonal) als bei zufällig aufgenommenen Fotos. Ausschnitte, die 51 Menschen gewählt hatten, zeigten dasselbe. Als aber 38 Menschen fast gleiche Ausschnitte verglichen, wählten sie den mit dem Gleichgewichtspunkt auf einer solchen Linie in 43 Prozent der Fälle, also seltener als nach dem Zufall. In einem Test legten 36 Menschen einen Rahmen um zwei Scheiben. Wurde eine Scheibe kleiner oder blasser, änderte das kaum, wohin der Rahmen kam.
 
+[[balance-point]]
+
 [Eine spätere Arbeit ergab](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00704/full): In den Ausschnitten, die Menschen wählten, lagen die auffälligen Teile im Mittel näher an der Bildmitte als in denen, die sie mieden ([Zuschneiden](handbook:cropping)).
 
 [Eine Studie](https://doi.org/10.1111/j.2044-8295.1985.tb01955.x) kam laut späteren Arbeiten zu dem Ergebnis, dass Dinge oben und rechts mehr wiegen und dass Rot das Gleichgewicht stärker beeinflusst als Blau. In ihrer eigenen Zusammenfassung steht, dass die Höhe keinen Unterschied machte und dass die Position mehr zählte als die Farbe. [Eine andere fand ebenfalls mehr Gewicht](https://doi.org/10.1007/bf02765191) oben, aber keinen Unterschied zwischen links und rechts. Diese beiden Studien und die von 2005 wurden nicht vollständig gelesen, nur ihre Zusammenfassungen oder das, was spätere Arbeiten über sie sagen.

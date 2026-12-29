@@ -34,6 +34,8 @@ As bordas que se aproximam com a distância são o tema de [pontos de fuga](hand
 
 **Ar limpo ou névoa.** A névoa separa os planos pelo quanto cada um é claro. Com o ar limpo, um morro distante conserva mais do detalhe e da cor.
 
+[[painted-distance]]
+
 **Só um plano.** Uma parede vista bem de frente, ou só morros distantes, dá poucos sinais de profundidade. A foto parece mais plana.
 
 ## O que isso custa
@@ -44,7 +46,9 @@ As bordas que se aproximam com a distância são o tema de [pontos de fuga](hand
 
 ## Um mapa da distância
 
-Um mapa de profundidade é uma imagem em que cada ponto representa uma distância, por exemplo claro para perto e escuro para longe. Há programas que conseguem estimar um mapa desses a partir de uma única foto. Uma estimativa assim pode estar errada. Nenhum mapa de profundidade é mostrado nesta página.
+Um mapa de profundidade é uma imagem em que cada ponto representa uma distância, por exemplo claro para perto e escuro para longe. Há programas que conseguem estimar um mapa desses a partir de uma única foto. Uma estimativa assim pode estar errada.
+
+[[depth-map]]
 
 ## O que os estudos encontraram
 

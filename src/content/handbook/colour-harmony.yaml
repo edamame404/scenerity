@@ -17,6 +17,13 @@ figures:
     caption:
       en: A narrow and a wider piece of the wheel. The degrees were measured on the published photos, on the wheel used by screens, and rounded.
       uk: Вузька й ширша частина кола. Градуси виміряно на опублікованих фото за колом, яким користуються екрани, і заокруглено.
+  chevreul:
+    kind: photo
+    image: work:chevreul-colour-circle
+    alt: { en: "A ring of 72 narrow wedges on yellowed paper, each in its own colour. Green is at the top. Clockwise follow yellow, orange, red at the bottom, violet and blue. A French title stands in the middle.", uk: "Кільце з 72 вузьких клинів на пожовклому папері, кожен має свій колір. Угорі зелений. Далі за годинниковою стрілкою жовтий, помаранчевий, унизу червоний, потім фіолетовий і синій. Посередині французька назва." }
+    caption:
+      en: "A circle of 72 colours by Michel Eugène Chevreul, published in Paris in 1864. The colours of the same three pairs stand opposite each other on it. The names on the edge are French: vert is green, rouge red, bleu blue and jaune yellow."
+      uk: "Коло з 72 кольорів Мішеля Ежена Шевреля, видане в Парижі 1864 року. Кольори тих самих трьох пар стоять на ньому один навпроти одного. Підписи з краю французькі: vert це зелений, rouge червоний, bleu синій, jaune жовтий."
   opposite:
     kind: photo
     image: shot:denim-and-yellow
@@ -52,6 +59,19 @@ figures:
     caption:
       en: Red and green with three strengths of colour. The lightness was left as it was.
       uk: Червоне й зелене з трьома рівнями сили кольору. Світлість лишилася такою, як була.
+  turned:
+    kind: pair
+    items:
+      - image: work:van-gogh-poplars
+        label: { en: As in the museum, uk: Як у музеї }
+        alt: { en: "A painting of two tall poplars in orange, yellow and green in front of pale hills. The sky above them is deep blue with white and yellow strokes, and a pale path lies below.", uk: "На картині дві високі тополі, помаранчеві, жовті й зелені, на тлі блідих пагорбів. Над ними насичено-синє небо з білими й жовтими мазками, унизу світла стежка." }
+      - image: work:van-gogh-poplars-turned
+        label: { en: Colours turned, uk: Кольори повернуто }
+        alt: { en: "The same painting in other colours. The poplars are blue and violet, the sky is yellow-brown and the hills are pinkish. The light and dark places are the same.", uk: "Та сама картина в інших кольорах. Тополі сині й фіолетові, небо жовто-коричневе, пагорби рожевуваті. Світлі й темні місця ті самі." }
+    edit: { en: "the colours of the second picture were turned by 180 degrees in the CIELAB colour space, with the same lightness. In about 9 percent of the picture ordinary screens cannot show the new colour, so a paler one was used.", uk: "кольори другого зображення повернуто на 180 градусів у колірному просторі CIELAB, світлість лишилася такою самою. Приблизно на 9 відсотках зображення звичайні екрани не можуть показати новий колір, тому там узято блідіший." }
+    caption:
+      en: A painting by Vincent van Gogh from 1889, and a copy with all colours turned by half a circle. The blue sky became yellow-brown, and the orange and green trees became blue and violet. It is not known whether the study of 2021 used this painting.
+      uk: Картина Вінсента ван Гога 1889 року і копія, де всі кольори повернуто на пів кола. Синє небо стало жовто-коричневим, а помаранчево-зелені дерева синіми й фіолетовими. Чи була ця картина в дослідженні 2021 року, невідомо.
 sources:
   - { name: "Schloss and Palmer 2011: colour pairs, preference and harmony, 48 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488" }
   - { name: "Forni, Darmon and Benzaquen 2026, iScience: colour pairs and landscape pictures, 346 responses (authors’ open copy)", url: "https://arxiv.org/html/2508.15777v3" }
@@ -60,3 +80,5 @@ sources:
   - { name: "Naturalness and aesthetics of colors, 2021: paintings and natural scenes with turned colours (abstract)", url: "https://doi.org/10.1016/j.visres.2021.03.010" }
   - { name: "Harmony (color), Wikipedia: schemes and colour wheels", url: "https://en.wikipedia.org/wiki/Harmony_(color)" }
   - { name: "Complementary colors, Wikipedia: opposite pairs on two wheels", url: "https://en.wikipedia.org/wiki/Complementary_colors" }
+  - { name: "Science History Institute: Chevreul, first chromatic circle, 1864", url: "https://digital.sciencehistory.org/works/d217qp656" }
+  - { name: "Cleveland Museum of Art: Van Gogh, Two Poplars in the Alpilles near Saint-Rémy", url: "https://www.clevelandart.org/art/1958.32" }

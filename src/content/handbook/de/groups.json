@@ -1,5 +1,5 @@
 {
-	"_source": "05bdfd428bef",
+	"_source": "394e6694faa1",
 	"title": "Gruppen, ungerade Zahlen und Nähe",
 	"summary": "Dinge, die nah beieinander sind oder sich ähneln, werden als eine Gruppe gesehen. Zur Regel der ungeraden Zahl gab es eine große Untersuchung, mit Essen auf einem Teller, und dort bestätigte sie sich nicht.",
 	"figures.close.items.0.label": "Drei Schwäne",
@@ -19,5 +19,7 @@
 	"figures.hearts.steps.1.alt": "Dieselbe Wand, der Ausschnitt ist nach links verschoben. Nur das cremefarbene und das blaue Herz sind noch da, und das blaue ist fast am rechten Rand.",
 	"figures.hearts.steps.1.note": "Das rote Herz ist außerhalb des Bildes. Der Abstand zwischen den Herzen ist klein, deshalb ist das blaue jetzt fast am Rand.",
 	"figures.hearts.edit": "zwei Ausschnitte aus demselben Foto, beide gleich groß. Jeder behält 21 Prozent des veröffentlichten Fotos.",
-	"figures.hearts.caption": "Drei Herzen und zwei. Es ändert sich nicht nur die Anzahl, denn die Herzen rücken auch nach rechts, und links erscheint ein Stück Wand ohne Herzen."
+	"figures.hearts.caption": "Drei Herzen und zwei. Es ändert sich nicht nur die Anzahl, denn die Herzen rücken auch nach rechts, und links erscheint ein Stück Wand ohne Herzen.",
+	"figures.scallops.alt": "Acht weiße Teller in zwei Reihen, mit vier gebratenen Jakobsmuscheln auf jedem oberen und drei auf jedem unteren Teller. Die Spalten sind mit A bis D bezeichnet. In A und B liegen die Muscheln in einer senkrechten Reihe, in C und D in einer lockeren Gruppe. Die Teller sind in A und C quadratisch, in B und D rund.",
+	"figures.scallops.caption": "Die Bilder des ersten Experiments. Verglichen wurden jeweils der obere und der untere Teller einer Spalte, und drei gewannen nur in Spalte B. Die Muscheln und die Teller wurden fotografiert und dann am Computer zusammengesetzt."
 }

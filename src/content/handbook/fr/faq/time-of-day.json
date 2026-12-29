@@ -1,0 +1,25 @@
+{
+	"_source": "e250f8a5432d",
+	"items": [
+		{
+			"q": "À quelle heure commence l’heure dorée ?",
+			"a": "Elle n’a pas d’heure fixe, car elle suit le lever et le coucher du soleil du jour. Si l’on compte à partir d’un soleil à 6 degrés de hauteur, celle du soir commence à Lviv 51 minutes avant le coucher du soleil fin juin, 42 fin mars et 57 fin décembre. Un outil de planification compte plutôt à partir de 10 degrés : elle commence alors plus tôt."
+		},
+		{
+			"q": "Quelle est la différence entre l’heure dorée et l’heure bleue ?",
+			"a": "À l’heure dorée, le soleil est bas et éclaire en général encore les choses : les ombres sont longues et la couleur est chaude. À l’heure bleue, il est sous l’horizon. La lumière vient alors du ciel, elle est surtout bleue, et les ombres n’ont pas de bords nets. Les deux reviennent deux fois par jour, autour du lever et du coucher du soleil."
+		},
+		{
+			"q": "Que fait le soleil de midi à une photo ?",
+			"a": "Quand le soleil est haut, les ombres sont courtes et se trouvent sous les choses, et par temps clair l’écart entre le soleil et l’ombre est grand. L’un des deux peut alors perdre des détails sur la photo. Fin décembre, à Lviv, le soleil de midi ne monte qu’à 17 degrés : en hiver, midi peut donc ressembler à une fin d’après-midi d’été."
+		},
+		{
+			"q": "Combien de temps peut-on encore photographier après le coucher du soleil ?",
+			"a": "Il n’y a pas de limite fixe, car l’appareil peut recueillir la lumière plus longtemps. Par ciel dégagé, à Lviv, fin mars, la lumière diminue de moitié toutes les 4 à 5 minutes environ, et après 32 minutes le sol en reçoit environ 130 fois moins qu’au coucher. Une plus grande ouverture de l’objectif (diaphragme) aide aussi, tout comme une sensibilité ISO plus élevée, qui rend l’image plus claire."
+		},
+		{
+			"q": "Est-ce dangereux de photographier le soleil ?",
+			"a": "Cela peut être dangereux pour vos yeux. Regarder le soleil peut les blesser, et [la NASA avertit](https://science.nasa.gov/eclipses/safety/) qu’à travers l’objectif d’un appareil sans filtre solaire, la lésion est immédiate et grave. Pour savoir où sera le soleil, utilisez un outil de planification, ou mesurez sa hauteur sur un bâtiment sans regarder le soleil."
+		}
+	]
+}

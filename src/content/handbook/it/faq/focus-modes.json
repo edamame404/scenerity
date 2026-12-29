@@ -1,0 +1,21 @@
+{
+	"_source": "42cc5b0ebc90",
+	"items": [
+		{
+			"q": "Quale modalità di messa a fuoco segue un soggetto in movimento?",
+			"a": "Quella che di solito si chiama AF-C, o Servo su Canon: continua a regolare la messa a fuoco mentre la distanza cambia. Non mantiene un punto fisso, quindi quando sposti l’inquadratura la messa a fuoco può passare a qualcos’altro. Non è stato trovato nessuno studio indipendente su quante volte questa modalità e quella singola sbagliano quando il soggetto si muove."
+		},
+		{
+			"q": "Perché la messa a fuoco della fotocamera va avanti e indietro?",
+			"a": "Molte fotocamere cercano i contorni più nitidi (rilevamento del contrasto), e per trovarli l’obiettivo deve superare il punto più nitido e tornare indietro. Le cose scure, lucide o poco contrastate creano difficoltà, e così anche i vetri e i motivi che si ripetono. Puoi puntare su un contorno chiaro alla stessa distanza o [mettere a fuoco a mano](handbook:manual-focus)."
+		},
+		{
+			"q": "Perché la fotocamera non scatta quando premo il pulsante?",
+			"a": "Forse la fotocamera aspetta che la messa a fuoco sia pronta. Se è impostata per dare la priorità alla messa a fuoco, trattiene lo scatto, e il momento può passare. Se è impostata per dare la priorità allo scatto, ogni pressione produce una foto, e qualcuna può essere sfocata. Molte fotocamere ti permettono di sceglierlo per ogni modalità di messa a fuoco."
+		},
+		{
+			"q": "AF singolo o AF continuo per un ritratto?",
+			"a": "Possono funzionare tutti e due, e ognuno ha il suo prezzo. L’AF singolo ti permette di mettere a fuoco, tenere premuto il pulsante e spostare l’inquadratura, e resta alla distanza di prima se la persona si sporge in avanti. L’AF continuo segue la persona e può passare a qualcos’altro quando sposti l’inquadratura. Un fotografo ha provato una Nikon Z8 su una mira ottica ferma e tra i due ha visto poca differenza di nitidezza."
+		}
+	]
+}

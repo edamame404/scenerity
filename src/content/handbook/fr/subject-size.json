@@ -1,5 +1,5 @@
 {
-	"_source": "0827e2b5c863",
+	"_source": "77d6f28c3c68",
 	"title": "Taille du sujet dans l’image",
 	"summary": "S’approcher remplit l’image de détails. Rester loin montre le lieu autour. Des études relient la taille que les gens aiment sur une image à la taille réelle de la chose.",
 	"figures.stump.items.0.label": "Avec l’herbe autour",
@@ -11,5 +11,7 @@
 	"figures.pears.items.0.note": "Les sept fruits alignés occupent environ un dixième de la largeur. Le sol et les buissons sont dans l’image.",
 	"figures.pears.items.1.label": "Zoom avant",
 	"figures.pears.items.1.note": "Les sept mêmes fruits occupent près d’un tiers de la largeur. Les épines et les points blancs se voient mieux, et le sol est hors du cadre.",
-	"figures.pears.caption": "Une plante photographiée deux fois, d’abord en zoom arrière, puis en zoom avant. Le rectangle montre à peu près ce que contient la seconde photo. L’appareil y est aussi dirigé un peu plus vers la droite. Les tiges plates se chevauchent à peu près de la même façon sur les deux."
+	"figures.pears.caption": "Une plante photographiée deux fois, d’abord en zoom arrière, puis en zoom avant. Le rectangle montre à peu près ce que contient la seconde photo. L’appareil y est aussi dirigé un peu plus vers la droite. Les tiges plates se chevauchent à peu près de la même façon sur les deux.",
+	"figures.elephant.alt": "Une gravure ancienne : un éléphant vu de côté. Il va presque d’un bord à l’autre de l’image et occupe la plus grande partie de la hauteur. De petites huttes et des palmiers se dressent loin derrière lui.",
+	"figures.elephant.caption": "Un éléphant de Thomas Bewick, l’un des exemples imprimés dans l’étude sur les images anciennes d’animaux, occupe environ 96 % de la largeur. Dans 218 images de Bewick, la moyenne était de 82 %. Un animal qui mesure en réalité un mètre de plus en longueur occupait en moyenne environ 2 % de plus."
 }

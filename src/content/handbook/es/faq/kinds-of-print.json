@@ -1,0 +1,25 @@
+{
+	"_source": "e47ca5293216",
+	"items": [
+		{
+			"q": "¿Qué significa giclée en una copia fotográfica?",
+			"a": "Giclée es otra palabra para una copia de inyección de tinta. No dice si la tinta es de colorante o de pigmento, y la de pigmento resiste la luz más tiempo. Antes de comprar una copia así, puedes preguntar por la tinta y por el nombre del papel."
+		},
+		{
+			"q": "¿Qué diferencia hay entre un C-print y una impresión de inyección de tinta?",
+			"a": "Un C-print se hace con luz sobre papel sensible a la luz, y una copia de inyección de tinta se hace con tinta. En un C-print, los colores son colorantes sin ningún punto. En una copia de inyección, una lupa potente muestra puntos pequeños de varios colores. El nombre C-print se usa tanto para copias hechas a partir de un negativo como para las hechas a partir de un archivo."
+		},
+		{
+			"q": "¿Cómo distingo una foto de verdad de una impresa?",
+			"a": "Mira una zona lisa, como el cielo, con una lupa potente. Las copias de cuarto oscuro y las copias en color sobre papel sensible a la luz no tienen puntos. Una copia de inyección de tinta muestra puntos pequeños de varios colores, y una de láser, puntos que parecen polvorientos o tienen el borde muy marcado. Las copias por sublimación de tinta tampoco tienen puntos, aunque puede que se vean cuadraditos o líneas."
+		},
+		{
+			"q": "¿Cómo imprime las fotos un quiosco de fotos?",
+			"a": "Las impresoras pequeñas de los quioscos suelen usar la sublimación de tinta: el calor lleva el colorante de una cinta al papel. La imagen se ve lisa, sin puntos. En resúmenes de pruebas del Image Permanence Institute, estas copias resistieron bastante bien el ozono, un gas del aire. NEDCC, un centro de conservación estadounidense, encontró poca información sobre cuánto duran estas copias."
+		},
+		{
+			"q": "¿Puedo imprimir fotos en una impresora láser?",
+			"a": "Una impresora láser puede imprimir fotos, y las forma con tóner, un polvo de color fijado al papel. Un [centro de conservación](https://nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.4-creating-long-lasting-inkjet-prints) estadounidense escribe que esas copias son en general estables y que no se usan a menudo cuando se busca calidad fotográfica. Con una lupa, los puntos pueden parecer polvorientos, y las partes impresas pueden brillar de otra manera que el papel desnudo."
+		}
+	]
+}

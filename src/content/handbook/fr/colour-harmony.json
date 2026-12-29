@@ -1,5 +1,5 @@
 {
-	"_source": "a777bb846f6c",
+	"_source": "cfb56ec2ed2d",
 	"title": "Les couleurs ensemble",
 	"summary": "Certaines photos contiennent une seule couleur, d’autres des couleurs voisines, et d’autres opposent des couleurs éloignées. Cet article montre comment les lire sur un cercle chromatique, et où les études se contredisent au sujet de l’harmonie.",
 	"figures.close.items.0.label": "Une seule couleur",
@@ -7,6 +7,8 @@
 	"figures.close.items.1.label": "Des voisines",
 	"figures.close.items.1.note": "Rouge, orange et jaune. Neuf dixièmes de la surface colorée tiennent dans environ 34 degrés.",
 	"figures.close.caption": "Un morceau étroit du cercle et un morceau plus large. Les degrés ont été mesurés sur les photos publiées, sur le cercle utilisé par les écrans, puis arrondis.",
+	"figures.chevreul.alt": "Un anneau de 72 secteurs étroits sur un papier jauni, chacun d’une couleur différente. Le vert est en haut. Dans le sens des aiguilles d’une montre viennent ensuite le jaune, l’orange, le rouge en bas, le violet et le bleu. Au centre se trouve un titre en français.",
+	"figures.chevreul.caption": "Un cercle de 72 couleurs de Michel Eugène Chevreul, publié à Paris en 1864. Les couleurs des trois mêmes paires s’y font face. Des noms de couleurs sont écrits sur le bord, dont vert, rouge, bleu et jaune.",
 	"figures.opposite.alt": "Une personne en veste de jean bleu pâle devant une armoire métallique jaune vif, avec un mur gris-bleu derrière. Trois points sont marqués : sur l’armoire, sur la veste et sur le mur.",
 	"figures.opposite.caption": "Du jaune avec deux bleus. Aux points marqués, l’armoire se situe près de 51 degrés, la veste près de 202 et le mur près de 212. Le jaune et la veste sont à environ 150 degrés l’un de l’autre, et des couleurs exactement opposées seraient à 180 degrés.",
 	"figures.three.alt": "Une statue de pierre pâle parmi des fleurs roses et des feuilles vertes pointues, sous un ciel bleu. Trois points sont marqués : sur une fleur rose en bas à gauche, sur une longue feuille au-dessus de la statue et sur le ciel à droite.",
@@ -21,5 +23,11 @@
 	"figures.strength.steps.2.alt": "La même vue en gris. La corde est gris foncé et se confond en partie avec le filet sombre en haut.",
 	"figures.strength.steps.2.note": "Devant la partie pâle du filet, la corde reste nette. Près du haut, elle se confond avec les mailles sombres.",
 	"figures.strength.edit": "seule l’intensité des couleurs a été réduite, de moitié puis à zéro.",
-	"figures.strength.caption": "Du rouge et du vert avec trois intensités de couleur. La luminosité a été laissée telle quelle."
+	"figures.strength.caption": "Du rouge et du vert avec trois intensités de couleur. La luminosité a été laissée telle quelle.",
+	"figures.turned.items.0.label": "Comme au musée",
+	"figures.turned.items.0.alt": "Un tableau avec deux hauts peupliers orange, jaunes et verts devant des collines pâles. Au-dessus, le ciel est d’un bleu profond avec des coups de pinceau blancs et jaunes, et un chemin clair se trouve en bas.",
+	"figures.turned.items.1.label": "Couleurs tournées",
+	"figures.turned.items.1.alt": "Le même tableau dans d’autres couleurs. Les peupliers sont bleus et violets, le ciel est d’un brun jaunâtre et les collines sont rosées. Les zones claires et sombres sont les mêmes.",
+	"figures.turned.edit": "les couleurs de la seconde image ont été tournées de 180 degrés dans l’espace colorimétrique CIELAB, avec la même luminosité. Sur environ 9 % de l’image, les écrans ordinaires ne peuvent pas afficher la nouvelle couleur, et une couleur plus pâle a donc été utilisée.",
+	"figures.turned.caption": "Un tableau de Vincent van Gogh de 1889, et une copie où toutes les couleurs ont été tournées d’un demi-cercle. Le ciel bleu est devenu d’un brun jaunâtre, et les arbres orange et verts sont devenus bleus et violets. On ne sait pas si l’étude de 2021 a utilisé ce tableau."
 }

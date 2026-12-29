@@ -1,0 +1,21 @@
+{
+	"_source": "13c6b68c7bbb",
+	"items": [
+		{
+			"q": "Que veulent dire Av et Tv sur un appareil photo ?",
+			"a": "[Av vient de « aperture value » (valeur d’ouverture) et Tv de « time value » (valeur de temps)](https://en.wikipedia.org/wiki/Mode_dial). En Av, vous choisissez l’ouverture de l’objectif et l’appareil choisit le temps de pose. En Tv, vous choisissez le temps et l’appareil choisit l’ouverture. D’autres fabricants écrivent A et S pour ces deux mêmes modes."
+		},
+		{
+			"q": "Faut-il forcément utiliser le mode manuel ?",
+			"a": "Non. Le mode ne laisse aucune trace sur la photo : la même ouverture, le même temps et la même valeur ISO donnent la même exposition dans tous les modes. Le mode manuel est utile quand vous voulez que les réglages restent tels quels alors que la lumière ou la scène change. En échange, c’est à vous de surveiller la lumière."
+		},
+		{
+			"q": "Quelle est la différence entre le mode P et le mode Auto ?",
+			"a": "Dans les deux, l’appareil choisit l’ouverture de l’objectif et le temps de pose. En P, vous pouvez en général régler vous-même la sensibilité ISO, et sur beaucoup d’appareils tourner une molette pour obtenir une autre paire de même luminosité. En Auto, l’appareil décide de presque tout."
+		},
+		{
+			"q": "Pourquoi mes photos sont-elles trop sombres en priorité à la vitesse ?",
+			"a": "Le temps que vous avez réglé est peut-être si court que l’objectif ne peut pas s’ouvrir assez. Certains appareils vous avertissent : le Fujifilm X-T3 affiche l’ouverture en rouge. Vous pouvez choisir un temps plus long, augmenter la sensibilité ISO ou ajouter de la lumière."
+		}
+	]
+}

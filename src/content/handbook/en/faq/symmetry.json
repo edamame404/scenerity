@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "What is radial symmetry?",
+			"a": "A shape has radial symmetry when it repeats as it turns around a point, like the petals of a flower or the spokes of a wheel. Mirror symmetry works across a line: the two halves match when you fold the picture along it. According to [a review from 2014](https://www.mdpi.com/2073-8994/6/4/975/htm), people are more sensitive to mirror symmetry."
+		},
+		{
+			"q": "Why do the two halves of my symmetrical photo look different?",
+			"a": "The camera may have stood a little to one side of the middle, which makes the nearer half larger. Things at different depths then also slide past each other. The scene can be the reason too, because in many places the two halves are only almost alike."
+		},
+		{
+			"q": "Why is the reflection in the water broken up?",
+			"a": "Ripples stretch the copy and break it into pieces, and smooth water gives a clear one. The photo of the swan in the article shows this: its neck and head appear again in the water, darker and broken up."
+		},
+		{
+			"q": "Do people find symmetrical photos more beautiful?",
+			"a": "It depends on what is in the photo. In two studies people preferred landscapes as they were to versions made symmetrical by mirroring one half, and about faces the two studies disagree. Abstract shapes were liked more when symmetrical. Reflections in a lake weren't part of these tests."
+		},
+		{
+			"q": "What happens when one thing breaks the symmetry?",
+			"a": "A thing without a pair can stand out: a person, an open shutter or a cat on a window sill. The closer the two halves match, the more easily a small tilt of the camera is noticed as well. You can photograph the same place empty and then with something in one half, and compare."
+		}
+	]
+}

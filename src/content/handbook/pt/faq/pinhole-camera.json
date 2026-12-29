@@ -1,0 +1,25 @@
+{
+	"_source": "91e1f3c2b83a",
+	"items": [
+		{
+			"q": "Por que a imagem da câmera pinhole fica de cabeça para baixo?",
+			"a": "A luz anda em linha reta, e toda ela precisa passar pelo mesmo furo minúsculo. A luz do alto de uma árvore desce pelo furo e cai embaixo, na parede do fundo, e a luz do pé da árvore cai em cima. A esquerda e a direita trocam de lugar do mesmo jeito."
+		},
+		{
+			"q": "Qual é a diferença entre câmera pinhole e câmera escura?",
+			"a": "As duas deixam a luz entrar por uma pequena abertura em um espaço escuro, onde aparece uma imagem de cabeça para baixo. A câmera escura (camera obscura) serve principalmente para olhar essa imagem ou decalcá-la, e a câmera pinhole a registra em papel fotográfico ou filme. Segundo a [Wikipédia](https://en.wikipedia.org/wiki/Pinhole_camera), câmeras escuras com lente eram um auxílio popular para desenhar no século XVII, e as primeiras câmeras fotográficas foram construídas segundo esse modelo."
+		},
+		{
+			"q": "Dá para transformar uma câmera digital em pinhole?",
+			"a": "Sim, se a lente dela puder ser retirada. O furo, em uma peça comprada ou feita em casa, fica então no lugar da lente, em uma câmera com espelho ou em uma mirrorless. Você vê cada resultado na hora e acha o tempo por tentativas. Passa tão pouca luz pelo furo que a câmera precisa ficar parada, e a imagem continua pouco nítida."
+		},
+		{
+			"q": "Dá para fazer uma foto pinhole sem laboratório?",
+			"a": "Sim, há um jeito lento: a luz forte escurece o papel fotográfico sozinha, sem revelador. Uma lata com esse papel fica ao ar livre por dias ou meses e mostra o caminho do sol e as coisas imóveis em volta. Os passos estão em [meses em uma só imagem](handbook:months-in-one-picture). Para exposições curtas comuns, o papel precisa ser revelado em produtos químicos."
+		},
+		{
+			"q": "Posso ver um eclipse solar com uma pinhole?",
+			"a": "Sim, se você olhar a imagem que o furo projeta e mantiver os olhos longe do sol. A [NASA](https://science.nasa.gov/eclipses/safety/) descreve assim: fique de costas para o sol e deixe a luz dele passar por um furo pequeno em um cartão e cair em uma superfície na sua frente. Ali aparece uma pequena imagem do sol. Não olhe para o sol pelo furo."
+		}
+	]
+}

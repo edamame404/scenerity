@@ -1,0 +1,21 @@
+{
+	"_source": "0c88f0a614b3",
+	"items": [
+		{
+			"q": "Como funciona o modo retrato do celular?",
+			"a": "O programa encontra o assunto, estima a que distância está todo o resto e desfoca mais as partes distantes. Essa estimativa se chama mapa de profundidade. Alguns programas apenas separam uma pessoa do resto e desfocam o resto. A [profundidade de campo](handbook:depth-of-field) da própria câmera não precisa de estimativa e tem de ser escolhida antes da foto."
+		},
+		{
+			"q": "Por que o modo retrato desfoca o cabelo ou os óculos?",
+			"a": "O programa só estima a distância, por isso coisas finas podem acabar do lado errado do contorno. Galhos finos e vãos entre os dedos têm o mesmo problema. No iPhone, você pode diminuir o desfoque mais tarde ou desligar o efeito naquela foto."
+		},
+		{
+			"q": "Como tirar os cantos escuros de uma foto?",
+			"a": "Um programa de edição pode clarear os cantos com o controle de vinheta, o mesmo que os escurece. Os cantos escuros podem vir da própria lente, como explica [o que a lente acrescenta](handbook:lens-traits). Cortar as bordas também tira a parte mais escura. Se os cantos ficarem mais claros que o meio, podem parecer uma névoa pálida."
+		},
+		{
+			"q": "A vinheta leva o olhar para o meio da foto?",
+			"a": "Esse conselho vem da prática, e não foi encontrado nenhum estudo que medisse isso. O desfoque foi estudado: em um artigo de 2013, as pessoas olharam mais cedo e mais vezes para um lugar nítido do que para um desfocado. Os cantos escuros escurecem também o que está neles, por exemplo um rosto na ponta de um grupo."
+		}
+	]
+}

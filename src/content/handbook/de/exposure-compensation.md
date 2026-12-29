@@ -1,6 +1,6 @@
 ## Was ist die Belichtungskorrektur?
 
-Die Kamera [misst das Licht](handbook:metering) und plant, wie hell das Foto wird. Mit der Belichtungskorrektur sagen Sie ihr „heller als das“ oder „dunkler als das“. Sie ist ein Rad oder eine Taste mit Plus und Minus. Auf einem iPhone ist es die kleine Sonne neben dem Fokusrahmen.
+Die Kamera [misst das Licht](handbook:metering) und plant, wie hell das Foto wird. Mit der Belichtungskorrektur sagen Sie ihr „heller als das“ oder „dunkler als das“. Sie ist ein Rad oder eine Taste mit Plus und Minus. Auf einem iPhone ist es die kleine Sonne neben dem Fokusrahmen. Bei den Pro-Modellen des iPhone 18 und beim iPhone Duo werden Fokus und Helligkeit getrennt voneinander eingestellt, und für die Helligkeit gibt es den Regler „Belichtung“.
 
 Die Zahlen sind Blendenstufen (EV). Plus 1 macht das Foto so hell, wie es doppelt so viel Licht tun würde, minus 1 so hell wie halb so viel Licht. Viele Kameras gehen in Dritteln vor: 1/3, 2/3, 1.
 

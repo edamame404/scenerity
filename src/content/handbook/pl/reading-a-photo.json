@@ -1,5 +1,5 @@
 {
-	"_source": "a1c328692ff8",
+	"_source": "941cdb7f35db",
 	"title": "Jak czytać zdjęcie",
 	"summary": "Trzy pytania do każdego zdjęcia. Co na nim jest, co może znaczyć oraz kto je zrobił i dla kogo? Jeden obraz pokazuje, jak zmieniają się odpowiedzi.",
 	"figures.look.steps.0.label": "Pierwsze spojrzenie",
@@ -13,11 +13,15 @@
 	"figures.look.steps.2.note": "Tytuł brzmi „Kierowcy”. Można go odczytać tak, jakby wskazywał dwie maskotki, jakby to była ich praca.",
 	"figures.look.edit": "w drugim kroku zdjęcie przycięto do przedniej szyby.",
 	"figures.look.caption": "Jedno zdjęcie obejrzane trzy razy. W pierwszym i ostatnim kroku obraz jest ten sam, dochodzi tylko tytuł.",
+	"figures.mill.alt": "Stare brązowawe zdjęcie długiej hali fabrycznej. Mała dziewczynka w prostej sukience stoi w przejściu między dwoma rzędami maszyn przędzalniczych i patrzy w aparat. Na podłodze leżą kłaczki bawełny.",
+	"figures.mill.caption": "Te pytania można wypróbować na tym zdjęciu. Lewis Hine zrobił je w przędzalni bawełny w Karolinie Południowej w 1908 roku. Pracował dla komitetu, który sprzeciwiał się pracy dzieci w Stanach Zjednoczonych, i wierzył, że ludzie, którzy zobaczą takie zdjęcia, zażądają ustaw, które położą jej kres.",
 	"figures.company.items.0.label": "Ciężarówka",
 	"figures.company.items.0.alt": "Czerwona ciężarówka z jasną plandeką. Za przednią szybą siedzą pluszowy miś i mała jasna maskotka.",
 	"figures.company.items.0.note": "Wśród zdjęć miasta można ją odczytać jako mały żart na ulicy.",
 	"figures.company.items.1.label": "Z cyklu",
 	"figures.company.items.1.alt": "Trzy duże pluszowe misie, dwa jasne i jeden różowy, wiszą za szybą automatów z nagrodami, w różowym świetle neonów.",
 	"figures.company.items.1.note": "Duże pluszowe misie wiszą za szybą automatów z nagrodami.",
-	"figures.company.caption": "Ciężarówka jest na tej stronie w dwóch albumach. Jeden pokazuje Wiedeń. Drugi to cykl o dzieciństwie, które wojna uczyniła nieosiągalnym, i tam widać ją obok innych pluszowych zabawek za szybą."
+	"figures.company.caption": "Ciężarówka jest na tej stronie w dwóch albumach. Jeden pokazuje Wiedeń. Drugi to cykl o dzieciństwie, które wojna uczyniła nieosiągalnym, i tam widać ją obok innych pluszowych zabawek za szybą.",
+	"figures.painting.alt": "Malowany portret młodej kobiety, widzianej z przodu. Ma na sobie duży jasny kapelusz przekrzywiony na bok, biały kołnierzyk i czerwoną chustkę pod szyją. Patrzy prosto na widza. Tło jest ciemnobrązowe.",
+	"figures.painting.caption": "Jeden z ośmiu obrazów z tego badania, autoportret Louise Jopling z 1877 roku. Obrazu abstrakcyjnego, przy którym różnica była niepewna, tu nie pokazano."
 }

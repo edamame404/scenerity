@@ -1,0 +1,25 @@
+{
+	"_source": "89a4da070427",
+	"items": [
+		{
+			"q": "Czy złoty podział to to samo co zasada trójpodziału?",
+			"a": "Nie, to dwie siatki, które leżą blisko siebie. Linie złotego podziału są na 38 i 62% kadru, a [linie trójpodziału](handbook:rule-of-thirds) na 33 i 67%. Duży motyw często dotyka obu. Trójpodział nazywa się czasem uproszczonym złotym podziałem, ale nie znaleziono na to dowodów."
+		},
+		{
+			"q": "Czy złoty podział to mit?",
+			"a": "Sama liczba jest prawdziwa, a niektóre historie o niej budzą wątpliwości. Twierdzenie, że zbudowano według niej Partenon, zostało w dużej mierze podważone, a testy tego, czy ludzie wolą ją w obrazach, dają sprzeczne wyniki. Salvador Dalí użył jej świadomie w obrazie przedstawiającym Ostatnią Wieczerzę."
+		},
+		{
+			"q": "Co złoty podział ma wspólnego z liczbami Fibonacciego?",
+			"a": "Liczby Fibonacciego tworzą ciąg, w którym każda liczba jest sumą dwóch poprzednich: 1, 1, 2, 3, 5, 8, 13. Podziel jedną z nich przez poprzednią: im dalej pójdziesz, tym bliżej będzie do 1,618, czyli do złotej proporcji. Tak więc 8 podzielone przez 5 daje 1,6, a 13 podzielone przez 8 daje 1,625. Zauważył to Simon Jacob w XVI wieku, a Johannes Kepler odkrył to ponownie w 1608 roku."
+		},
+		{
+			"q": "Czy Leonardo użył złotego podziału w Mona Lisie?",
+			"a": "Zapiski samego Leonarda tego nie potwierdzają. Narysował ilustracje do książki Luki Paciolego o tej proporcji, wydanej w 1509 roku, i stąd wzięło się przypuszczenie, że stosował ją też w swoich obrazach. Razem ze złotą proporcją często pokazuje się również jego rysunek człowieka w kole i kwadracie, a proporcje tego rysunku się z nią nie zgadzają."
+		},
+		{
+			"q": "Jak nałożyć siatkę złotego podziału na zdjęcie?",
+			"a": "W Lightroomie otwórz narzędzie kadrowania i naciskaj klawisz O, aż pojawi się ta siatka. Niektóre aparaty potrafią wyświetlać ją na ekranie podczas fotografowania. Jeśli twój program nie ma takiej siatki, zaznacz 38 i 62% szerokości i wysokości i poprowadź tam linie."
+		}
+	]
+}

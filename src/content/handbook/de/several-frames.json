@@ -1,5 +1,5 @@
 {
-	"_source": "4e8f26fd79a5",
+	"_source": "0372af9ce725",
 	"title": "Mehrere Aufnahmen in einem Bild",
 	"summary": "Manche Modi fügen mehrere Aufnahmen zusammen: um Helles und Dunkles zugleich zu zeigen, nachts zu fotografieren, mehr Einzelheiten zu bekommen oder Bilder übereinanderzulegen. Was sich zwischen den Aufnahmen bewegt, kann Spuren hinterlassen.",
 	"figures.double.alt": "Eine Kamera auf einem aufgeschlagenen Buch, doppelt belichtet auf Schwarz-Weiß-Film. Eine gestrichelte senkrechte Linie etwas rechts der Mitte markiert eine Kante. Rechts davon scheinen Stofffalten durch die Buchseite, und eine zweite Ansicht des Buches liegt quer.",
@@ -16,5 +16,9 @@
 	"figures.window.steps.2.label": "Heller",
 	"figures.window.steps.2.alt": "Dasselbe Fenster, heller gemacht. Die raue Wand daneben ist zu erkennen, der Himmel und die Hauswand draußen sind rein weiß geworden.",
 	"figures.window.edit": "das ganze Bild um 2 Blendenstufen abgedunkelt und um 2,5 Blendenstufen aufgehellt.",
-	"figures.window.caption": "Eine Nachahmung der einzelnen Aufnahmen, die ein HDR-Modus macht. Beide Bearbeitungen stammen aus einem Foto und enthalten deshalb keine Einzelheiten, die dieses Foto nicht hatte. Echte Aufnahmen würden jedes Mal neues Licht aufzeichnen."
+	"figures.window.caption": "Eine Nachahmung der einzelnen Aufnahmen, die ein HDR-Modus macht. Beide Bearbeitungen stammen aus einem Foto und enthalten deshalb keine Einzelheiten, die dieses Foto nicht hatte. Echte Aufnahmen würden jedes Mal neues Licht aufzeichnen.",
+	"figures.stack.alt": "Eine graue Fliege auf einem grünen Blatt, dreimal nebeneinander. Links ist der Kopf scharf, Flügel und Hinterleib sind unscharf. In der Mitte sind Flügel und Hinterleib scharf, der Kopf ist unscharf. Rechts sind Kopf, Flügel und Hinterleib alle scharf.",
+	"figures.stack.caption": "Eine Fliege auf drei Bildern. Links liegt der Fokus auf dem Kopf, in der Mitte auf den Flügeln und dem Hinterleib. Das rechte Bild ist aus sechs Aufnahmen zusammengefügt, deshalb sind dort alle diese Teile zugleich scharf.",
+	"figures.panorama.alt": "Ein sehr breites, niedriges Foto eines Ufers unter blauem Himmel. Links sind Wasser und ein niedriger Felsen, in der Mitte ein Sandstrand mit Schilf, rechts flacher Fels und eine junge Kiefer. Dahinter zieht sich ein Wald entlang.",
+	"figures.panorama.caption": "Ein Ufer bei Hanko in Finnland. Die Kamera wurde gedreht, während sie mehrere Aufnahmen machte, und sie hat diese selbst zusammengefügt. Das Ergebnis ist etwa viereinhalbmal so breit wie hoch."
 }

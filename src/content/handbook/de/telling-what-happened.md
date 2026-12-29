@@ -2,6 +2,8 @@
 
 Dokumentarfotografie hält etwas fest, das wirklich geschehen ist, oder wie ein Ort oder ein Leben aussah. Ein Geburtstag zählt dazu und ebenso eine Straße über zehn Jahre hinweg. Mehrere Fotos können sich die Arbeit teilen, und ein paar Worte sagen, was sie nicht zeigen können.
 
+[[mill]]
+
 ## Weit, mittel und nah
 
 [Drei Bildgrößen](handbook:subject-size) beantworten drei Fragen. Ein Lehrblatt der Georgia State University schlägt vor, einen Fotoessay mit der weiten Ansicht zu beginnen, weil sie den Schauplatz zeigt.

@@ -48,7 +48,11 @@ Drobny, regularny wzór, na przykład tkanina, siatka albo odległa fasada, moż
 
 W [badaniu internetowym](https://elinevg.github.io/publications/2021_PACA_NeatlyOrganized.html) 421 osób wybierało z par obrazków przedstawiających starannie ułożone przedmioty. Na to, co się podobało, wpływały i porządek, i złożoność. W drugiej części, z udziałem 84 z tych osób, obrazki uporządkowane i proste oceniano jako bardziej kojące, a uporządkowane i złożone jako bardziej fascynujące. Badani różnili się tym, jak często wybierali obrazek bardziej uporządkowany. Przeczytano tu tylko streszczenie.
 
+[[arranged]]
+
 [Przegląd badań mózgu](https://www.mdpi.com/2073-8994/6/4/975/htm) podaje, że zwykłe powtórzenie wywołuje nieco słabszą reakcję niż [symetria osiowa](handbook:symmetry). Były to wzory abstrakcyjne.
+
+[[dots]]
 
 [W testach wyszukiwania](https://doi.org/10.1016/0010-0285%2880%2990005-5) rzecz, która różni się jedną prostą cechą, na przykład kolorem lub kierunkiem, znajduje się mniej więcej równie szybko wśród niewielu i wśród wielu innych. Uczestnikom mówiono, czego mają szukać.
 

@@ -22,6 +22,13 @@ figures:
     caption:
       en: The same shore, as published and turned by 2 degrees. At the border between the two you can see how far the line moves.
       uk: Той самий берег, як на сайті і після повороту на 2 градуси. На межі між ними видно, наскільки зсувається лінія.
+  street:
+    kind: photo
+    image: work:thunderchild-dutch-angle
+    alt: { en: "A street corner in a strongly tilted frame, with a monument topped by a winged figure, a lamp post, an office building, traffic lights, cars and people. Everything upright leans to the left, and the road slopes steeply.", uk: "Ріг вулиці в дуже нахиленому кадрі. Видно пам’ятник із крилатою фігурою вгорі, ліхтарний стовп, офісну будівлю, світлофори, машини й людей. Усе вертикальне хилиться ліворуч, а дорога круто йде вниз." }
+    caption:
+      en: A street photo that its author calls a Dutch angle. The lamp post and the column of the monument lean by almost 50 degrees, and the road runs steeply down to the left.
+      uk: Вуличне фото, автор якого назвав його голландським кутом. Ліхтарний стовп і колона пам’ятника нахилені майже на 50 градусів, а дорога круто спускається ліворуч.
   shore:
     kind: photo
     image: geneva/26-fisherman-and-the-far-shore
@@ -38,6 +45,7 @@ figures:
       uk: Балки тут мають нахил 10–11 градусів, а стійка відхиляється від вертикалі менш ніж на 1 градус. Самі лише скісні лінії не показують, чи була нахилена камера.
 sources:
   - { name: "Oblique effect, Wikipedia", url: "https://en.wikipedia.org/wiki/Oblique_effect" }
-  - { name: "Dutch angle, Wikipedia", url: "https://en.wikipedia.org/wiki/Dutch_angle" }
-  - { name: "Epidemic Sound: what is a Dutch angle", url: "https://www.epidemicsound.com/blog/what-is-a-dutch-angle/" }
+  - { name: "Verkantung (the tilted picture), film dictionary of Kiel University, in German", url: "https://filmlexikon.uni-kiel.de/doku.php/v:verkantung-1911" }
+  - { name: "Dutch, film dictionary of Kiel University, in German", url: "https://filmlexikon.uni-kiel.de/doku.php/dutch" }
+  - { name: "Thunderchild7, 2006: street photo with a Dutch angle, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:South_African_War_Memorial,_Newcastle_upon_Tyne,_25_February_2006.jpg" }
   - { name: "Latto, Brain and Kelly 2000: An oblique effect in aesthetics", url: "https://journals.sagepub.com/doi/10.1068/p2352" }

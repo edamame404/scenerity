@@ -48,7 +48,11 @@ Un motivo fine e regolare, come un tessuto, una rete o una facciata lontana, pu�
 
 In [uno studio online](https://elinevg.github.io/publications/2021_PACA_NeatlyOrganized.html), 421 persone hanno scelto tra coppie di immagini di oggetti disposti con ordine. Sia l’ordine sia la complessità influivano su che cosa piaceva. In una seconda parte, con 84 di loro, le immagini ordinate e semplici sono state giudicate più rilassanti, quelle ordinate e complesse più affascinanti. Le persone differivano nella frequenza con cui sceglievano l’immagine più ordinata. Qui è stato letto solo un riassunto.
 
+[[arranged]]
+
 [Una rassegna di studi sul cervello](https://www.mdpi.com/2073-8994/6/4/975/htm) riferisce che la semplice ripetizione dà una risposta un po’ più debole della [simmetria speculare](handbook:symmetry). Si trattava di motivi astratti.
+
+[[dots]]
 
 [Nelle prove di ricerca visiva](https://doi.org/10.1016/0010-0285%2880%2990005-5), una cosa che si distingue per una sola caratteristica semplice, come il colore o la direzione, si trova più o meno con la stessa rapidità tra poche o tra molte altre. In quelle prove le persone sapevano che cosa cercare.
 

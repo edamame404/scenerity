@@ -31,7 +31,9 @@ Wiele domowych aparatów łączy cztery kupione części: mały komputer, moduł
 - **Słowa nieznajomych.** Descriptive Camera Matta Richardsona z 2012 roku wysyłała obrazy przez internet do obcych ludzi, którym za to płacono, i drukowała ich opisy.
 - **Oko starej zabawki.** DashBoy Camera używa matrycy z Nintendo Game Boy Camera. Jej twórca liczy około 35 euro za części, bez starej kamery.
 - **Ramka, która robi zdjęcia.** reFrame pokazuje jedno zdjęcie na papierze elektronicznym w sześciu kolorach. Zdjęcie pozostaje widoczne bez zasilania aż do następnego, które pojawia się po około 20 sekundach.
-- **Bez obiektywu.** Paragraphica Bjørna Karmanna zbiera adres, pogodę i porę dnia, a model AI rysuje na ich podstawie obraz. Światło ze sceny w ogóle nie jest zapisywane.
+- **Bez obiektywu.** [Paragraphica](https://bjoernkarmann.dk/project/paragraphica/) Bjørna Karmanna zbiera adres, pogodę i porę dnia, a model AI rysuje na ich podstawie obraz. Światło ze sceny w ogóle nie jest zapisywane.
+
+[[toy]]
 
 Darmowe plany mają warunki korzystania. Licencja Poetry Camera nie pozwala na przykład na użycie komercyjne. Kanadyjskie ministerstwo zdrowia (Health Canada) mówi, żeby nigdy samodzielnie nie przerabiać ani nie budować baterii litowo-jonowych.
 

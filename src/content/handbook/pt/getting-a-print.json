@@ -1,8 +1,10 @@
 {
-	"_source": "83a1b1435e2b",
+	"_source": "b5ecd204f02e",
 	"title": "Mandar imprimir uma foto",
 	"summary": "O tamanho em que uma foto pode ser impressa depende dos pixels dela e da distância de quem olha. Um laboratório também pode cortar uma faixa estreita das bordas, e uma impressão de teste pequena mostra o resultado antes da grande.",
 	"figures.wing.caption": "Um desenho grande a carvão na parede de uma galeria, visto de longe, com uma pessoa borrada passando na frente. Daqui se vê a imagem inteira. Quem está bem na frente dele pode procurar as linhas mais finas.",
+	"figures.dots.alt": "O rosto de um gato formado por pequenos pontos redondos em azul-claro, rosa, amarelo e preto. Uma moldura vermelha fina marca um quadrado pequeno sobre parte de um dos olhos e o pelo ao lado. O mesmo quadrado aparece muito maior embaixo, à direita, onde dá para ver os pontos um a um, alguns deles sobrepostos.",
+	"figures.dots.caption": "O rosto de um gato formado por pontos de quatro cores: ciano (um azul-claro), magenta (um rosa arroxeado), amarelo e preto. O quadrado com parte do olho aparece ampliado embaixo, à direita. O autor desta imagem imitou no computador os pontos de uma máquina de impressão.",
 	"figures.trim.steps.0.label": "Foto inteira",
 	"figures.trim.steps.0.alt": "Um lustre laranja de cúpulas redondas empilhadas, visto de baixo. Uma faixa muito fina de teto separa a cúpula maior da borda de cima da foto.",
 	"figures.trim.steps.0.note": "A cúpula maior termina logo abaixo da borda de cima.",

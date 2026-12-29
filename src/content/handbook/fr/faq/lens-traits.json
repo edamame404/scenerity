@@ -1,0 +1,21 @@
+{
+	"_source": "365c1a0acffb",
+	"items": [
+		{
+			"q": "Pourquoi les coins de mes photos sont-ils sombres ?",
+			"a": "Il arrive moins de lumière sur les bords de l’image qu’au milieu, ce qui s’appelle le vignetage. Une partie disparaît souvent quand l’ouverture est plus petite de 2 ou 3 crans, et chaque cran divise la lumière par deux. Un filtre épais ou un pare-soleil inadapté peut aussi cacher les coins. Beaucoup d’appareils et de logiciels de retouche peuvent les éclaircir, et le bruit peut alors se voir davantage."
+		},
+		{
+			"q": "Que sont ces lignes colorées autour des branches sur mes photos ?",
+			"a": "Ce sont des contours colorés, que l’on appelle aberration chromatique. Le verre dévie chaque couleur un peu différemment, et une fine ligne colorée peut donc apparaître là où le sombre touche le clair, par exemple là où une branche se détache sur le ciel. Une ouverture plus petite en atténue certains, et ceux qui augmentent vers les coins restent. Beaucoup d’appareils et de logiciels de retouche peuvent les supprimer."
+		},
+		{
+			"q": "Comment éviter les reflets dans l’objectif (flare) ?",
+			"a": "Détournez-vous de la lumière, ou faites de l’ombre sur l’objectif avec un pare-soleil ou la main si la lumière est hors du cadre. Un filtre ajoute lui aussi des surfaces qui peuvent réfléchir la lumière : vous pouvez donc essayer la photo sans lui. Quand la lampe ou le soleil est dans l’image, les taches se déplacent avec l’appareil."
+		},
+		{
+			"q": "Peut-on redresser des lignes courbées près du bord d’une photo ?",
+			"a": "Oui, beaucoup d’appareils et de logiciels de retouche peuvent les redresser. La correction rogne un peu les bords et réduit légèrement les détails visibles, dit Canon. Sur un modèle de Canon, il faut l’activer avant la photo, et avec un fichier RAW on peut la faire plus tard dans un logiciel de retouche. Des murs qui penchent et restent droits sont des [verticales convergentes](handbook:converging-verticals)."
+		}
+	]
+}

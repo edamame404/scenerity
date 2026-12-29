@@ -2,13 +2,15 @@
 
 戦争写真は、武力紛争と、それが人や場所に何をもたらすかを記録する写真です。病院や、人のいない通りや、その後の年月も含まれます。
 
-ここには戦争の写真は載せていません。リンク先のページには、負傷した人や亡くなった人の写真があるものもあります。ロシアによるウクライナへの戦争を記録している写真家については、[別の記事](handbook:ukrainian-war-photographers)があります。
+ここに載せた戦争の写真は1855年のもので、傷ついた人は写っていません。リンク先のページには、負傷した人や亡くなった人の写真があるものもあります。ロシアによるウクライナへの戦争を記録している写真家については、[別の記事](handbook:ukrainian-war-photographers)があります。
 
 [[window]]
 
 ## 始まり
 
 1855年、[ロジャー・フェントン](https://blogs.loc.gov/picturethis/2017/03/witness-to-history-roger-fentons-photographs-of-the-crimean-war/)（Roger Fenton）は、暗室として使う馬車とともに、クリミアで撮影をしました。露光時間が長すぎて戦闘は撮れず、死者は写しませんでした。1862年にはアメリカで、アレクサンダー・ガードナー（Alexander Gardner）が、死者が埋葬される前の[アンティータムの戦場](https://www.nps.gov/anti/learn/historyculture/photography.htm)を撮りました。新聞はまだ写真を印刷できなかったので、読者が目にしたのは木版画でした。
+
+[[van]]
 
 その後の写真家たちは、もっと近づきました。
 
@@ -25,6 +27,9 @@
 用語については、[本物の写真、編集、AI生成画像](handbook:real-edited-or-generated)の記事で説明しています。
 
 - **演出の可能性がとても高いもの。** フェントンは[同じ道を2枚](https://publicdomainreview.org/collection/roger-fenton-valley-of-the-shadow-of-death/)撮りました。1枚には道の上に砲弾があり、もう1枚にはありません。斜面の小さな石の様子から、砲弾のあるほうがあとに撮られたと考えられます。誰が砲弾を動かしたのかは、わかっていません。
+
+[[road]]
+
 - **演出で、キャプションも偽りのもの。** 1863年のゲティスバーグで、ガードナーとティモシー・オサリヴァン（Timothy O'Sullivan）は、[亡くなった兵士を動かし](https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter/)、もう一度撮りました。アメリカ国立公文書館は、キャプションに書かれた話はありえないとしています。
 - **決着していないもの。** キャパの「崩れ落ちる兵士」（1936年）は、長い間、セロ・ムリアーノで撮られたとされてきました。研究者のホセ・マヌエル・ススペレギ（José Manuel Susperregui）は[丘の形を比べ](https://www2.oberlin.edu/faculty/sfaber/FallingSoldier.pdf)、場所はエスペホの近くで、ポーズをとらせたものだと考えています。キャパのアーカイブのキュレーターは2009年に、[納得していない](https://www.nzherald.co.nz/world/battlelines-redrawn-over-war-photo/6QUGVWPHAYLNXWZ3W7RLAONOYQ/)と述べました。ポーズをとらせたことは、証明されていません。
 - **本物で、撮影者に争いがあるもの。** 1972年にベトナムで撮られた「戦争の恐怖」（The Terror of War）が本物であることは、誰も疑っていません。AP通信は[撮影者をニック・ウトとする表記を続けています](https://ny1.com/nyc/all-boroughs/ap-top-news/2025/05/06/associated-press-finds-no-definitive-evidence-to-change-credit-for-famous-vietnam-war-photo)。世界報道写真財団（World Press Photo）は[2025年にこの表記を停止しました](https://www.worldpressphoto.org/news/2025/authorship-attribution-suspended-for-the-terror-of-war)。ほかの2人の写真家のほうが、撮影した可能性の高い位置にいたかもしれないとしましたが、どちらも撮影者とは認めませんでした。

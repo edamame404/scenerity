@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Which colour is the opposite of red?",
+			"a": "It depends on the colour wheel you use. On the painters' wheel red faces green, and on the wheel of screens it faces cyan, a greenish light blue. Colours that face each other are called complementary, and strong ones look more vivid side by side."
+		},
+		{
+			"q": "Do opposite colours go well together?",
+			"a": "Studies disagree. In [one from 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488) people mostly found pairs of similar colours more harmonious and liked them more. In [one from 2026](https://arxiv.org/html/2508.15777v3) roughly opposite colours came out ahead on average. Both used plain colour pairs, and no study was found that compared such schemes in whole photographs."
+		},
+		{
+			"q": "Is a photo in one colour the same as a black and white photo?",
+			"a": "No. A one-colour photo still has a colour, for example many lighter, darker and paler blues. In black and white the colour is gone, and only light and dark are left. In both, a subject that is as light as its background has little to separate it."
+		},
+		{
+			"q": "Is it bad to have many colours in one photo?",
+			"a": "That is for you to decide. Several strong colours can all ask for attention at once, and when colours are similar, light, shadow and shape do more of the work. No study was found in which people compared colour schemes in whole photographs. If the colours distract you, another place to stand can put a quieter background behind the subject."
+		},
+		{
+			"q": "How do I find out where a colour sits on the colour wheel?",
+			"a": "Open the photo in an editor and click on the colour with the colour picker. It shows a hue number from 0 to 360, which is the place on the wheel of screens. Compare the numbers of two areas, and you see how far apart their colours are. Exact opposites are 180 degrees apart. In one photo on this page, a yellow cabinet and a pale blue jacket are about 150 degrees apart."
+		}
+	]
+}

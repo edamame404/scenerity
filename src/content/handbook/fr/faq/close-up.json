@@ -1,0 +1,25 @@
+{
+	"_source": "816c11aab1f5",
+	"items": [
+		{
+			"q": "Pourquoi mon appareil ne fait-il plus la mise au point quand je m’approche ?",
+			"a": "Chaque objectif a une distance minimale à laquelle il peut faire la mise au point, et plus près, la photo reste floue, quelle que soit la position de la bague. Reculez jusqu’à ce que l’appareil fasse de nouveau la mise au point. Vous pouvez ensuite recadrer la photo, ou utiliser un objectif macro ou une bague-allonge, qui permettent de s’approcher davantage."
+		},
+		{
+			"q": "Peut-on faire de la macro avec un téléphone ?",
+			"a": "Certains téléphones le peuvent : plusieurs modèles d’iPhone passent à l’ultra grand-angle et prennent des photos à partir de 2 centimètres. Un bouton à l’écran désactive ce changement. Avec d’autres téléphones, vous pouvez prendre la photo à la distance la plus courte qui permet encore la mise au point, puis la recadrer."
+		},
+		{
+			"q": "Faut-il un objectif macro pour photographier de très près ?",
+			"a": "Non, il existe d’autres moyens, et chacun fait perdre quelque chose. Une bague-allonge est une bague sans verre entre l’appareil et l’objectif. Elle permet à un objectif ordinaire de faire la mise au point de plus près, et la mise au point sur les choses éloignées devient alors impossible. Recadrer ne demande aucun matériel et agrandit seulement ce que la photo contient déjà."
+		},
+		{
+			"q": "Que veut dire 1:1 sur un objectif macro ?",
+			"a": "1:1 veut dire grandeur nature : un scarabée de 1 centimètre de long occupe aussi 1 centimètre sur le capteur. Un zoom utilisé pour l’une des photos de cette page atteint au plus 0,15 fois la grandeur nature. Un objectif macro de 105 mm atteint 1:1 à 29 centimètres du capteur."
+		},
+		{
+			"q": "Pourquoi seule une petite partie de la fleur est-elle nette ?",
+			"a": "La tranche nette devient très mince quand on s’approche. Sur un appareil plein format à f/8, elle est profonde d’environ 5 centimètres à un dixième de la grandeur nature, de 2 à 3 millimètres à la moitié et d’environ 1 millimètre en grandeur nature. Une ouverture plus petite la rend plus profonde et demande un temps plus long ou une sensibilité ISO plus élevée."
+		}
+	]
+}

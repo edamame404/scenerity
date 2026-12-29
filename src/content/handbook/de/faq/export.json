@@ -1,0 +1,25 @@
+{
+	"_source": "b32a616de7cb",
+	"items": [
+		{
+			"q": "Wie viele Pixel braucht ein Foto für einen Abzug in 10 x 15 cm?",
+			"a": "Etwa 1180 mal 1770 Pixel bei 300 Pixeln pro Zoll oder etwa 590 mal 890 bei 150. Für eine andere Größe teilen Sie die Zentimeter durch 2,54, das ergibt Zoll, und multiplizieren mit den Pixeln pro Zoll. Wie viele Pixel pro Zoll ein Druck braucht, hängt davon ab, aus welcher Entfernung man ihn betrachtet, wie der Artikel [Fotos drucken lassen](handbook:getting-a-print) erklärt."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen ppi und dpi?",
+			"a": "Beide Abkürzungen werden oft für dieselbe Zahl verwendet: wie viele Pixel des Fotos auf einen Zoll Papier kommen. Ppi steht für „pixels per inch“ (Pixel pro Zoll), und viele Leute sagen dpi, wenn sie das meinen. Wird nur diese Zahl in der Datei geändert, kommen keine Pixel hinzu und es gehen keine verloren."
+		},
+		{
+			"q": "Was bedeutet die Qualitätszahl beim Speichern als JPEG?",
+			"a": "Sie gibt an, wie stark die Datei komprimiert wird: Eine niedrigere Zahl ergibt eine kleinere Datei und wirft mehr Einzelheiten weg. Bei Qualität 95 brauchte ein Foto eines Blatts 1074 KB, bei 80 waren es 478 KB und bei 10 noch 84 KB, und kleine Quadrate überzogen dort die Wand hinter dem Blatt. Das Handbuch von darktable sieht 95 für Archiv und Druck vor und schlägt 90 für das Web vor."
+		},
+		{
+			"q": "Wie mache ich eine Fotodatei kleiner?",
+			"a": "Speichern Sie eine Kopie mit weniger Pixeln, mit einer niedrigeren Qualitätszahl oder mit beidem. WebP und AVIF sind bei ähnlichem Aussehen oft kleiner als JPEG, ältere Programme können sie aber unter Umständen nicht öffnen. Einzelheiten, die in der kleinen Kopie verloren gegangen sind, kommen beim Vergrößern nicht zurück. Ein großer Druck braucht deshalb weiterhin die große Datei."
+		},
+		{
+			"q": "Warum verliert mein Foto auf Instagram an Qualität?",
+			"a": "Die Plattform macht eine eigene, kleinere Kopie. Auf der Hilfeseite von Instagram, gelesen im Dezember 2026, steht, dass Fotos mit mehr als 1080 Pixeln Breite auf diese Breite verkleinert werden. Aus 6000 mal 4000 Pixeln werden also 1080 mal 720, etwa 3 Prozent der Pixel. Ein Format, das breiter als 1,91:1 oder höher als 3:4 ist, wird zugeschnitten. Machen Sie die kleinere Kopie selbst, sehen Sie das Ergebnis vor den anderen."
+		}
+	]
+}

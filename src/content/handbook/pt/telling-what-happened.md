@@ -2,6 +2,8 @@
 
 A fotografia documental registra algo que de fato aconteceu, ou como era um lugar ou uma vida. Um aniversário conta, e uma mesma rua ao longo de dez anos também. Várias fotos podem dividir o trabalho, e algumas palavras dizem o que elas não podem mostrar.
 
+[[mill]]
+
 ## Amplo, médio e próximo
 
 [Três tamanhos de plano](handbook:subject-size) respondem a três perguntas. Uma ficha de ensino da Georgia State University sugere começar um ensaio fotográfico pelo amplo, porque ele apresenta a cena.

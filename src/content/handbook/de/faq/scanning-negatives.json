@@ -1,0 +1,25 @@
+{
+	"_source": "3ee64bd82be3",
+	"items": [
+		{
+			"q": "Kann ich Negative mit dem Handy scannen?",
+			"a": "Ja, Sie können ein Negativ mit dem Handy abfotografieren, in unseren Quellen gibt es allerdings keinen Test dazu, wie gut das Ergebnis ist. Das Vorgehen ist dasselbe wie mit einer Kamera: Das Negativ liegt über einem gleichmäßigen Licht, Sie fotografieren es aus großer Nähe, und ein Programm vertauscht Hell und Dunkel. In einem [Blog der Library of Congress](https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/) heißt es 2014 in der Antwort auf eine Leserfrage, Handybilder könnten zum schnellen Nachsehen gut genug sein, für eine dauerhafte Kopie in höchster Qualität aber nicht."
+		},
+		{
+			"q": "Kann ein normaler Flachbettscanner Negative scannen?",
+			"a": "Nur wenn er eine Lampe im Deckel hat, sodass Licht durch den Film fällt. Ein solcher Scanner nimmt mehrere Streifen auf einmal auf und auch größeren Film. Im Test einer Website hielt der Flachbettscanner Epson V850 feine Linien bis zu etwa 2300 Pixeln pro Zoll auseinander, obwohl auf der Schachtel 6400 steht."
+		},
+		{
+			"q": "Negative im Labor scannen lassen oder selbst scannen: Was ist der Unterschied?",
+			"a": "Mit einem Labor haben Sie am wenigsten Arbeit, und über Helligkeit und Farbe entscheidet zuerst das Labor. Zu Hause entscheiden Sie selbst, und es braucht Zeit: In den Tests einer Website brauchte ein Filmscanner für ein Bild etwa 1,5 Minuten und ein Flachbettscanner mit Staubentfernung für einen Film mit 36 Bildern etwa 2 Stunden. In einem Blogtest mit zwei Negativen waren die Scans von Kamera und Labor kaum auseinanderzuhalten, und ein günstigerer Flachbettscanner war weicher."
+		},
+		{
+			"q": "Muss ich die Negative nach dem Scannen aufheben?",
+			"a": "Ja, wenn Sie das Foto vielleicht noch einmal scannen oder abziehen möchten. [Der Filmhersteller Harman](https://harmanphoto.co.uk/faq) nennt Negative ein physisches Archiv und rät, sie vom Labor abzuholen, egal welchen Film Sie verwenden. Eine Datei hat die Größe und die Farben, die am Tag des Scannens gewählt wurden. Wenn Sie die Streifen anfassen, raten die National Archives der USA zu sauberen Handschuhen und dazu, sie an den Rändern zu halten."
+		},
+		{
+			"q": "Wie entferne ich Staub von Negativen vor dem Scannen?",
+			"a": "Nehmen Sie einen weichen Pinsel oder einen Blasebalg, wie es die National Archives der USA für Fotografien empfehlen. Sie verlangen saubere Handschuhe und das Anfassen an den Rändern und raten von Druckluft aus der Dose ab. Manche Scanner finden Staub auch mit Infrarotlicht. Laut Epson funktioniert das nicht bei Kodachrome-Dias und nicht bei Schwarz-Weiß-Film, dessen Bild aus Silber besteht."
+		}
+	]
+}

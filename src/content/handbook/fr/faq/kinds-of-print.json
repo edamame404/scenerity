@@ -1,0 +1,25 @@
+{
+	"_source": "e47ca5293216",
+	"items": [
+		{
+			"q": "Que veut dire « giclée » pour un tirage photo ?",
+			"a": "« Giclée » est un autre mot pour un tirage à jet d’encre. Il ne dit pas si l’encre est à colorant ou à pigment, et l’encre à pigment résiste plus longtemps à la lumière. Avant d’acheter un tel tirage, vous pouvez demander le type d’encre et le nom du papier."
+		},
+		{
+			"q": "Quelle est la différence entre un C-print et un tirage jet d’encre ?",
+			"a": "Un C-print est fait avec de la lumière sur du papier photosensible, et un tirage à jet d’encre avec de l’encre. Dans un C-print, les couleurs sont des colorants, sans aucun point. Sur un tirage à jet d’encre, une loupe puissante montre de petits points de plusieurs couleurs. Le nom C-print s’emploie pour des tirages faits à partir d’un négatif et pour des tirages faits à partir d’un fichier."
+		},
+		{
+			"q": "Comment distinguer une vraie photo d’une impression ?",
+			"a": "Regardez une surface unie, comme le ciel, avec une loupe puissante. Les tirages de laboratoire et les tirages couleur sur papier photosensible n’ont pas de points. Un tirage à jet d’encre montre de petits points de plusieurs couleurs, et une impression laser des points à l’aspect poudreux ou aux bords très nets. Les tirages par sublimation thermique n’ont pas de points non plus, mais des carrés ou des lignes sont parfois visibles."
+		},
+		{
+			"q": "Comment une borne photo imprime-t-elle les images ?",
+			"a": "Les petites imprimantes des bornes utilisent souvent la sublimation thermique : la chaleur fait passer le colorant d’un ruban dans le papier. L’image paraît lisse, sans points. Selon des résumés de tests de l’Image Permanence Institute, ces tirages étaient assez résistants à l’ozone, un gaz présent dans l’air. Le NEDCC, un centre de conservation américain, a trouvé peu d’informations sur leur durée de vie."
+		},
+		{
+			"q": "Peut-on imprimer des photos avec une imprimante laser ?",
+			"a": "Une imprimante laser peut imprimer des photos, et elle les compose avec du toner, une poudre colorée fixée sur le papier. Un [centre de conservation](https://nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.4-creating-long-lasting-inkjet-prints) américain écrit que ces tirages sont en général stables et qu’on ne les utilise pas souvent quand on veut une qualité photo. À la loupe, les points peuvent avoir un aspect poudreux, et les parties imprimées peuvent briller autrement que le papier nu."
+		}
+	]
+}

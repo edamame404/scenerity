@@ -1,0 +1,25 @@
+{
+	"_source": "d12bb5874f57",
+	"items": [
+		{
+			"q": "Wie viel Belichtungskorrektur brauche ich bei Schnee?",
+			"a": "Eine einzelne Zahl, die immer passt, gibt es nicht, denn Kameras, die die ganze Szene gewichten, gleichen einen Teil davon selbst aus. Schnee verlangt Plus: Ein einfacher Belichtungsmesser erwartet einen mittleren Ton und macht eine überwiegend weiße Szene deshalb zu dunkel. Sie können dieselbe Ansicht mit 0, plus 1 und plus 2 aufnehmen und vergleichen, welches Foto aussieht wie der Schnee vor Ihnen. Zu viel Plus macht helle Bereiche rein weiß, und wenn Sie das Foto später abdunkeln, kommen ihre Einzelheiten nicht zurück."
+		},
+		{
+			"q": "Funktioniert die Belichtungskorrektur im manuellen Modus?",
+			"a": "Im manuellen Modus mit festem ISO-Wert ändert sie nichts: Zeit und Öffnung haben Sie schon selbst eingestellt, für die Kamera bleibt also nichts mehr zu verstellen. Mit ISO-Automatik kann die Korrektur wirken, weil sich der ISO-Wert noch ändern kann. So beschreibt es das Handbuch der Canon EOS R6 Mark II."
+		},
+		{
+			"q": "Ist die Belichtungskorrektur dasselbe wie ein anderer ISO-Wert?",
+			"a": "Nein, die Korrektur ist eine Anweisung, das Foto heller oder dunkler zu machen, und eine andere Einstellung führt sie aus. Je nach Modus und Kamera kann das die Zeit, die Öffnung des Objektivs oder der ISO-Wert sein. Bei der Zeitautomatik (Sie wählen die Blende) mit festem ISO-Wert macht plus 1 zum Beispiel die Zeit doppelt so lang."
+		},
+		{
+			"q": "Stellt sich die Belichtungskorrektur von selbst auf null zurück?",
+			"a": "Bei vielen Kameras bleibt der Wert, bis Sie ihn zurückstellen. Die Canon EOS R6 Mark II behält ihn sogar nach dem Ausschalten, das Plus von gestern kann also die Fotos von heute zu hell machen. Auf einem iPhone gilt der Wert, den Sie mit dem Belichtungsregler eingestellt haben, bis Sie die Kamera-App das nächste Mal öffnen. Länger bleibt er, wenn Sie in den Kameraeinstellungen unter „Einstellungen beibehalten“ die „Belichtungsanpassung“ einschalten."
+		},
+		{
+			"q": "Wie mache ich ein Foto auf dem iPhone schon vor der Aufnahme heller?",
+			"a": "Tippen Sie auf die Stelle, die scharf werden soll, und ziehen Sie dann neben dem Fokusrahmen, wo die kleine Sonne ist, nach oben oder unten, bis das Bild so hell ist, wie Sie es möchten. Bei den Pro-Modellen des iPhone 18 und beim iPhone Duo gibt es für die Helligkeit einen eigenen Regler „Belichtung“, getrennt vom Fokus. Soll das für die nächsten Fotos so bleiben, halten Sie den Finger auf der Stelle, bis „AE/AF-Sperre“ erscheint. Tippen Sie noch einmal auf den Bildschirm, um die Sperre aufzuheben."
+		}
+	]
+}

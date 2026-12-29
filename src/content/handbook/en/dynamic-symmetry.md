@@ -4,6 +4,8 @@ Draw a line from one corner of the photo to the opposite one. That is the diagon
 
 Now start from another corner and draw a line that meets a diagonal at a right angle. It is called a reciprocal, and the place where they cross an eye. Two diagonals and four reciprocals give four eyes.
 
+[[hambidge]]
+
 Dynamic symmetry suggests putting the subject on an eye, or letting a long shape in the scene run along one of the lines.
 
 [[swan]]
@@ -37,6 +39,8 @@ The [diagonal method](handbook:diagonal-method) looks similar, but its lines alw
 ## What is known about it
 
 Jay Hambidge described the system in [books printed in 1920](https://archive.org/details/dynamicsymmetry00hamb) and 1926. He measured Greek buildings and believed the Greeks had designed with it. Two critics, [Edwin Blake](https://archive.org/details/jstor-3046381) and [Rhys Carpenter](https://archive.org/details/jstor-497887), argued against this in 1921: the fuller versions, as [the art historian Michael Quick](https://catalog.hathitrust.org/Record/002563669) explains it, could describe any shape. In 1979 Lee Malone called the theories discredited. Painters such as George Bellows did use the system.
+
+[[bellows]]
 
 It is also said that Henri Cartier-Bresson worked this way. Wikipedia repeats this without a source. In a magazine's quotation he hopes that the “Golden Rule” will never be etched on the viewing screen of a camera. No words of his about dynamic symmetry were found.
 

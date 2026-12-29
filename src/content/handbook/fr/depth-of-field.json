@@ -23,5 +23,7 @@
 	"figures.sides.caption": "Sur la première photo, la plante qui orne le gobelet est nette, et la carte dans le livre, derrière, est floue. Sur la seconde, les petits carreaux des cheminées sont nets, et les lampes et les fils devant elles sont flous.",
 	"figures.doll.caption": "Du flou devant le sujet. La grille en fer forgé, tout près de l’appareil, s’étale en formes pâles, tandis que la poupée et l’autel derrière elle gardent leurs détails.",
 	"figures.ring.caption": "Deux anneaux sur une même porte. Celui de droite est net, celui de gauche est flou. La photo seule ne dit pas quelle ouverture ni quelle distance ont donné ce résultat.",
-	"_source": "7aec366b1a3b"
+	"_source": "572c5b86c560",
+	"figures.dublin.alt": "Des rues bordées de maisons basses dans une ville, vues d’en haut. Dans une bande qui traverse le milieu, les tuiles, les fenêtres et les voitures garées sont nettes. Plus haut, les maisons se fondent en taches de couleur floues, et les toits du bas sont un peu flous eux aussi.",
+	"figures.dublin.caption": "Une photo de Dublin vue d’en haut. Le flou a été ajouté plus tard avec un logiciel, et seule une bande qui traverse le milieu reste nette. L’étude a utilisé d’autres images, elles aussi rendues floues par ordinateur."
 }

@@ -14,6 +14,8 @@ Due pagine che si vedono insieme si chiamano doppia pagina. Il fotografo e autor
 
 Ogni volta che giri pagina, una doppia pagina si nasconde e compare la successiva. Accanto a una pagina vuota una foto sta da sola.
 
+[[magazine]]
+
 ## Il taglio e la piega
 
 **Il taglio.** Le pagine si stampano più grandi e poi si rifilano. Un’immagine che deve arrivare fino al bordo deve superarlo (abbondanza), altrimenti può comparire una riga bianca. Quattro stampatori, Ingram, Blurb, Lulu e Amazon KDP, chiedono tutti un ottavo di pollice, circa 3 mm. Dal lato della piega le loro regole sono diverse.

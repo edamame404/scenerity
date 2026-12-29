@@ -2,13 +2,21 @@
 
 Zasady fotografii to nawyki. Ktoś zauważył, że pewien sposób pracy często daje czytelne zdjęcie, zapisał to, a inni powtórzyli. W 1869 roku Henry Peach Robinson radził fotografom nie prowadzić [horyzontu](handbook:horizon-placement) przez środek, a [środek](handbook:centre) nazwał najsłabszą częścią obrazu. Podręcznik Kodaka, który na potrzeby artykułu przeczytano w egzemplarzu z 1922 roku, mówi, że aparat trzeba trzymać poziomo, żeby budynki się nie pochylały.
 
+[[house]]
+
 Oto siedmioro fotografów, którzy odłożyli taki nawyk na bok. Tylko pierwszą z tych prac wolno tu swobodnie pokazać. Pozostałe otwierają się na stronie muzeum albo spadkobierców.
 
 ## Zdjęcie ma być ostre
 
-**Julia Margaret Cameron, Wielka Brytania.** Jej portret [Sir Johna Herschela](https://www.clevelandart.org/art/1996.345) pochodzi z 1867 roku. Portretując takich ludzi jak on, chciała zapisać „wielkość wnętrza” na równi z twarzą. Pisała, że przestawała [obracać obiektyw](handbook:manual-focus), gdy obraz wydawał jej się piękny, podczas gdy inni fotografowie upierali się przy wyraźniejszej ostrości. Pismo fotograficzne narzekało na „niechlujstwo”, mając na myśli także plamy na jej odbitkach. Swoje pierwsze miękkie zdjęcia nazwała „szczęśliwym trafem”, ale ten sam fragment opisuje wybór.
+**Julia Margaret Cameron, Wielka Brytania.** Jej portret [Sir Johna Herschela](https://www.clevelandart.org/art/1996.345) pochodzi z 1867 roku. Portretując takich ludzi jak on, chciała zapisać „wielkość wnętrza” na równi z twarzą. Pisała, że przestawała [obracać obiektyw](handbook:manual-focus), gdy obraz wydawał jej się piękny, podczas gdy inni fotografowie upierali się przy wyraźniejszej ostrości.
 
 [[herschel]]
+
+Pismo fotograficzne narzekało na „niechlujstwo”, mając na myśli także plamy na jej odbitkach.
+
+[[sadness]]
+
+Swoje pierwsze miękkie zdjęcia nazwała „szczęśliwym trafem”, ale ten sam fragment opisuje wybór.
 
 [[soft]]
 

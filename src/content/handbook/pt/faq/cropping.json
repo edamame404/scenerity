@@ -1,0 +1,21 @@
+{
+	"_source": "80063a247ff3",
+	"items": [
+		{
+			"q": "Cortar uma foto diminui a qualidade?",
+			"a": "Pode diminuir, porque tudo o que está fora do quadro é jogado fora e sobram menos pixels. Um quadro com lados que medem a metade conserva um quarto deles. Na tela de um celular, a perda pode não aparecer, enquanto em uma impressão grande os detalhes finos se esgotam antes. O desfoque, o ruído e o grão do filme aumentam junto com o assunto."
+		},
+		{
+			"q": "Dá para desfazer o corte de uma foto depois?",
+			"a": "Sim, se o programa não mexe no original e guarda o corte ao lado dele como uma instrução. Nesse caso, o quadro pode ser mudado de novo. Se você salvar a foto cortada por cima da única cópia do arquivo, o resto da imagem se perde. O artigo sobre [trabalhar em uma cópia](handbook:editing-order) mostra maneiras de conservar o original."
+		},
+		{
+			"q": "Quanto posso cortar uma foto antes de imprimir?",
+			"a": "Depende de quantos pixels sobram e do tamanho que a impressão vai ter. O corte do gato neste artigo tem 669 pixels de largura, o bastante para uma impressão com menos de 6 cm de largura a 300 pontos por polegada. Como fazer essa conta para a sua própria foto está explicado em [exportar uma foto](handbook:export)."
+		},
+		{
+			"q": "Cortar a foto dá o mesmo resultado que chegar mais perto?",
+			"a": "Não, o fundo sai com outro tamanho. Depois de um corte, as coisas mantêm o tamanho que têm umas em relação às outras. Quando você chega mais perto, as coisas próximas crescem mais rápido que as distantes, por isso o fundo parece menor ao lado do assunto."
+		}
+	]
+}

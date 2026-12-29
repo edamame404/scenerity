@@ -14,7 +14,7 @@ Tres cosas hacen difícil la pregunta:
 
 No encontramos ningún estudio en una revista científica que pidiera a la gente decir qué foto fija era de película. Nuestra búsqueda fue breve.
 
-Lo más parecido es un test del sitio web EMULSIVE, dedicado a la película. Su autor hizo 12 vistas dos veces, una en Kodak Tri-X 400 y otra en digital, y dio a las digitales el aspecto de esa película con un programa. 114 personas eligieron la foto de película de cada pareja. De media acertaron 6,24 de 12, y al azar se aciertan 6. Las diez personas que no hacían fotos acertaron 4,2.
+Lo más parecido es un test del sitio web [EMULSIVE](https://emulsive.org/articles/experiments/is-there-really-a-difference-between-real-and-simulated-film-photographs), dedicado a la película. Su autor hizo 12 vistas dos veces, una en Kodak Tri-X 400 y otra en digital, y dio a las digitales el aspecto de esa película con un programa. 114 personas eligieron la foto de película de cada pareja. De media acertaron 6,24 de 12, y al azar se aciertan 6. Las diez personas que no hacían fotos acertaron 4,2.
 
 Es la prueba de una sola persona, con voluntarios, archivos JPEG en sus propias pantallas y una única película en blanco y negro. El autor dice que el resultado no debe extenderse a otras películas ni a otros programas.
 

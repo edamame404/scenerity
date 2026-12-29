@@ -1,0 +1,21 @@
+{
+	"_source": "cb36aec223c3",
+	"items": [
+		{
+			"q": "¿Cuántos pasos de rango dinámico tiene la película?",
+			"a": "No hay una cifra única, porque depende de lo que todavía se cuente como visible. Para Kodak Gold 200, Roger Clark contó unos 7 pasos con detalle fino, y 10 o más si solo se tienen que ver las formas grandes. DxO Labs escribe que, si el rango se lee en la curva, salen unos 9 pasos para las películas corrientes, 12 para las profesionales y hasta 14 para las de blanco y negro. Un paso es el doble de luz."
+		},
+		{
+			"q": "¿Se pueden recuperar las luces quemadas en un negativo?",
+			"a": "A veces, y solo en parte. Las luces quemadas son zonas claras que recibieron tanta luz que salen de un blanco liso. Una nube que recibió demasiada luz queda densa en el negativo y con poco contraste, pero puede que parte de su forma siga ahí para el escaneo o para la copia. La película de diapositivas tiene mucho menos margen, y en un sensor se pierde todo lo que pasa del límite."
+		},
+		{
+			"q": "¿Qué es la latitud de exposición?",
+			"a": "Es cuánta luz de más o de menos admite una película antes de que la imagen se resienta claramente. [La guía de Kodak para cineastas](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf) dice que la película negativa tiene una latitud amplia, y la de diapositivas, una muy estrecha. El contraste de la escena gasta una parte de ese margen, así que una escena con poco contraste deja más."
+		},
+		{
+			"q": "¿Por qué las luces altas son más suaves en película que en digital?",
+			"a": "La película negativa reacciona cada vez más despacio a medida que aumenta la luz, así que una nube clara pasa al blanco en escalones pequeños. Un sensor da un escalón igual por la misma cantidad de luz y después se detiene en su límite. Una cámara o un programa puede doblar después la línea del sensor con una [curva de tonos](handbook:curves-and-contrast), y entonces el paso al blanco puede parecer más suave."
+		}
+	]
+}

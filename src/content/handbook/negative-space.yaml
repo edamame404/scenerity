@@ -39,6 +39,15 @@ figures:
     caption:
       en: Here nearly the whole frame is filled with leaves, grass, reflections and birds. The ducks have to be found among them.
       uk: Тут майже весь кадр заповнений листям, травою, відображеннями й птахами. Качок серед них доводиться шукати.
+  patterns:
+    kind: photo
+    image: work:gucluturk-patterns
+    alt:
+      en: "Twelve square patterns in shades of grey, in three rows of four. The columns are made of circles, hexagons, squares and triangles. The top row looks like fine speckle, the middle row mixes small and medium shapes, and the bottom row has a few large shapes among many small ones."
+      uk: "Дванадцять квадратних візерунків у відтінках сірого, три ряди по чотири. Стовпці складено з кругів, шестикутників, квадратів і трикутників. Верхній ряд схожий на дрібні цятки, у середньому малі фігури змішано із середніми, у нижньому кілька великих фігур серед багатьох малих."
+    caption:
+      en: "Twelve of the 144 patterns from the study, each made of one kind of shape. In the top row all the shapes are tiny, in the bottom row a few are large. Overall, patterns with larger shapes seemed simpler to the people who rated them."
+      uk: "Дванадцять зі 144 візерунків із дослідження, кожен складено з фігур одного виду. У верхньому ряду всі фігури крихітні, у нижньому кілька великих. Загалом візерунки з більшими фігурами здавалися простішими людям, які їх оцінювали."
 sources:
   - { name: "Negative space, Wikipedia", url: "https://en.wikipedia.org/wiki/Negative_space" }
   - { name: "Composition (visual arts), Wikipedia: positive and negative space, simplification", url: "https://en.wikipedia.org/wiki/Composition_(visual_arts)" }

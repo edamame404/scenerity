@@ -1,0 +1,25 @@
+{
+	"_source": "fa8a3b7afc6e",
+	"items": [
+		{
+			"q": "Czy zdjęcia mają zapisaną lokalizację?",
+			"a": "Mogą mieć: w pliku zdjęcia jest pole na miejsce, w którym je zrobiono, a telefon lub aparat może je wypełnić. iPhone robi to, gdy aplikacja Aparat ma zgodę na używanie położenia. W 2010 roku dwaj badacze sprawdzili 68 729 zdjęć, do których prowadziły ogłoszenia sprzedaży, i około 1,3% z nich zawierało miejsce."
+		},
+		{
+			"q": "Jak usunąć lokalizację ze zdjęcia na iPhonie?",
+			"a": "Otwórz zdjęcie w aplikacji Zdjęcia, pokaż informacje o nim, a potem stuknij kolejno w Dostosuj informacje, Skoryguj miejsce i Brak położenia. Żeby pominąć miejsce tylko w wysyłanej kopii, przy udostępnianiu stuknij w Opcje i wyłącz Miejsce. Na samym zdjęciu nadal może być widać tabliczkę z nazwą ulicy albo znany budynek."
+		},
+		{
+			"q": "Czy Instagram i inne serwisy usuwają dane EXIF?",
+			"a": "Zależy to od serwisu. W teście z 2019 roku kopie zapisane z Twittera nie miały już żadnych danych, Facebook zostawiał kilka dotyczących praw, a Dropbox i Google Drive przekazywały oryginalny plik. Instagram nie udostępniał kopii do sprawdzenia. Dziś może to wyglądać inaczej, więc możesz wysłać zdjęcie do siebie i zobaczyć, co kopia jeszcze zawiera."
+		},
+		{
+			"q": "Dlaczego zdjęcie ma złą datę?",
+			"a": "Data pochodzi z zegara w aparacie, więc źle ustawiony zegar wpisuje złą datę do każdego nowego zdjęcia. Przy zeskanowanej kliszy może to być data skanowania. Standard Exif ma osobne pola na dzień powstania obrazu i na dzień zapisania go w postaci cyfrowej, a te daty mogą się różnić."
+		},
+		{
+			"q": "Dlaczego w zdjęciu nie ma danych o aparacie?",
+			"a": "Mogły zniknąć przy zapisywaniu kopii, bo program może zachować wszystkie dane, część z nich albo żadnych. Serwisy do udostępniania zdjęć też mogą usuwać część danych lub wszystkie. Większość starszych aparatów na kliszę nie zapisuje ani ustawień, ani daty, więc skan kliszy ma tylko dane dodane podczas skanowania."
+		}
+	]
+}

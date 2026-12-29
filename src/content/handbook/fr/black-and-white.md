@@ -1,6 +1,6 @@
 ## Qu’est-ce qu’une photo en noir et blanc ?
 
-Une photo en noir et blanc (monochrome) garde la luminosité de chaque chose et abandonne sa couleur. L’appareil ou le logiciel de retouche doit décider quel gris devient chaque couleur.
+Une photo en noir et blanc (monochrome) garde la luminosité de chaque chose et abandonne sa couleur. L’appareil ou le logiciel de retouche doit décider quel gris devient chaque couleur, et vous pouvez changer cela avec un filtre de couleur.
 
 Le rouge et le vert paraissent très différents à la plupart des gens. En gris, ils peuvent devenir identiques, et seuls les contours, la texture et les ombres les distinguent encore.
 
@@ -21,9 +21,13 @@ Les manuels d’appareils photo décrivent ainsi les filtres habituels :
 
 **Le contraste.** Une fois les couleurs disparues, l’écart entre le clair et le sombre compte davantage dans l’image. Augmenter le contraste renforce aussi l’effet apparent d’un filtre. L’article [clair, sombre et contraste](handbook:light-and-dark) en dit plus.
 
-**La teinte.** On peut poser une seule couleur sur tous les gris (virage). Le brun s’appelle sépia, et certains appareils proposent aussi le bleu et d’autres couleurs.
+**La teinte.** On peut poser une seule couleur sur tous les gris (virage).
 
 [[tint]]
+
+Le brun s’appelle sépia, et certains appareils proposent aussi le bleu et d’autres couleurs.
+
+[[acropolis]]
 
 ## Ce que cela coûte
 

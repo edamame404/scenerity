@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "Why are the corners of my photos dark?",
+			"a": "Less light reaches the edges of the frame than the middle, which is called vignetting. Part of it often goes when the opening is 2 to 3 stops smaller, and each stop halves the light. A thick filter or an unsuitable lens hood can also block the corners. Many cameras and editors can lighten them, and noise may then show more."
+		},
+		{
+			"q": "What are the coloured lines around branches in my photos?",
+			"a": "They are colour fringes, known as chromatic aberration. Glass bends each colour a little differently, so a thin coloured line can appear where dark meets light, for example where a branch meets the sky. A smaller opening weakens some of them, and those that grow towards the corners stay. Many cameras and editors can remove them."
+		},
+		{
+			"q": "How do I avoid lens flare?",
+			"a": "Turn away from the light, or shade the lens with a hood or your hand if the light is outside the frame. A filter adds surfaces that can reflect light too, so you can try the photo without it. When the lamp or the sun is in the picture, the spots shift as you move the camera."
+		},
+		{
+			"q": "Can bent lines near the edge of a photo be straightened?",
+			"a": "Yes, many cameras and editors can straighten them. The correction trims the edges a little and slightly lowers visible detail, says Canon. On one Canon model it has to be switched on before the photo, and with a RAW file it can be done later in an editor. Walls that lean and stay straight are [converging verticals](handbook:converging-verticals)."
+		}
+	]
+}

@@ -1,5 +1,5 @@
 {
-	"_source": "da2f71068c61",
+	"_source": "67d30d36e747",
 	"title": "De dónde viene la luz",
 	"summary": "La luz de frente muestra el color, la de lado muestra la textura y la que llega desde detrás da contornos y bordes que brillan. Las paredes, el agua y la nieve devuelven luz desde otros lados. Las sombras te dicen cuál tienes.",
 	"figures.sides.steps.0.label": "De frente",
@@ -16,6 +16,8 @@
 	"figures.sides.steps.3.note": "La hoja es fina, así que la luz la atraviesa y brilla delante de la pared, más oscura.",
 	"figures.sides.caption": "Cuatro fotos de motivos distintos, así que entre ellas cambia algo más que la luz. Mira dónde caen las sombras en cada una.",
 	"figures.dome.caption": "Los cuadrados hundidos de una cúpula. En el marcado, los escalones de arriba son oscuros y los de abajo, claros, lo que encaja con una luz que viene de arriba. La abertura redonda de lo alto de la cúpula queda fuera del encuadre.",
+	"figures.candle.alt": "Una estampa antigua en blanco y negro: una habitación oscura, de noche, con gente alrededor de una mesa. Un hombre de pelo largo y gris está detrás de un soporte alto que sostiene una esfera de cristal con un pájaro blanco dentro. Una niña mira hacia arriba, al pájaro, y otra se tapa los ojos. La luz viene de la mesa, donde brilla un recipiente de cristal redondeado. Las caras, las manos y la parte delantera de la ropa son claras, y las espaldas de las dos personas más cercanas son casi negras.",
+	"figures.candle.caption": "Una estampa de 1769 hecha a partir del cuadro de Wright. La zona más clara está a la altura de la mesa, y el museo dice que allí está la vela, detrás de un recipiente de cristal. La placa redonda que hay bajo la esfera de cristal está iluminada por debajo, y las espaldas de las dos personas más cercanas quedan oscuras.",
 	"figures.behind.items.0.label": "Cosas macizas",
 	"figures.behind.items.0.note": "Las personas y la roca no dejan pasar la luz y se convierten en formas oscuras.",
 	"figures.behind.items.1.label": "Gotas de agua",

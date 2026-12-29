@@ -2,7 +2,7 @@
 
 Uma espiral dá voltas em torno de um ponto e vai se abrindo. A espiral áurea cresce sempre do mesmo jeito: a cada quarto de volta, a largura dela é multiplicada por cerca de 1,618. Esse número se chama proporção áurea.
 
-Os programas de edição costumam desenhá-la com quartos de círculo dentro de quadrados, como aqui. Essa versão, muitas vezes chamada de espiral de Fibonacci, é quase igual à curva exata. O centro fica no mesmo lugar.
+Os programas de edição costumam desenhá-la com quartos de círculo dentro de quadrados, como aqui. Essa versão é quase igual à curva exata. O centro fica no mesmo lugar.
 
 Como forma de organizar uma foto, ela sugere duas coisas: o assunto fica perto do centro da espiral, e outras linhas da cena acompanham a curva em direção a ele.
 
@@ -37,6 +37,8 @@ Foi encontrado um teste com fotos, [uma pesquisa on-line de 2021](https://doi.or
 [Um estudo on-line](https://pmc.ncbi.nlm.nih.gov/articles/PMC11005508/) mostrou a 106 pessoas só as curvas, sem fotos. Cerca de quatro em cada cinco preferiram a espiral áurea a uma parecida, feita de quartos de círculo (a espiral de Fibonacci). Quem relata isso é a Wikipédia; o estudo em si não foi lido para esta página.
 
 Costuma-se dizer que essa espiral está nas conchas do náutilo e nas galáxias. As conchas de fato crescem em uma espiral da mesma família, mas a maioria em um ritmo claramente diferente. Os braços das galáxias também não a seguem com exatidão.
+
+[[nautilus]]
 
 ## Para experimentar
 

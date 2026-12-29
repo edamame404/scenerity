@@ -62,6 +62,8 @@ Blinds, railings, leaves and lace lay a pattern over whatever is behind them. It
 
 Under trees the spots of light are often round, although the gaps between the leaves are not. Each small gap works like the hole of a [pinhole camera](handbook:pinhole-camera), and [each spot is a picture of the sun](https://natureinstitute.org/in-context-48/henrike-holdrege/shadows-and-the-sun). On a slanting surface it becomes an oval. During a partial eclipse the spots [turn into crescents](https://science.nasa.gov/image-article/apod-1999-august-13-eclipse-in-the-shade/). A gap 5 metres up gives a spot about 7 by 9 centimetres on level ground with the sun at 45 degrees (our calculation for a tiny gap). The sun moves on by its own width in about two minutes, and the spots move with it.
 
+[[eclipse]]
+
 Larger openings, such as window panes, keep more of their own shape when the wall is near.
 
 [[patterns]]
@@ -70,7 +72,9 @@ Larger openings, such as window panes, keep more of their own shape when the wal
 
 **On a face** a shadow can hide the eyes, for example under a hat brim, or cut the face in two. Spots of sun through leaves make some parts very bright and others dark. [One teacher avoids them](https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/), because they are hard to undo in editing. They can also be the reason for the picture. A step to the side, or a turn of the head, moves the border.
 
-**Your own shadow** enters the frame most easily when the sun is low behind you and the lens is wide. Stepping aside, crouching, standing in another shadow or using a longer lens from further back can keep it out. Lee Friedlander did the opposite: in the 1960s he [made self-portraits](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) with obvious shadows and reflections, which counted as mistakes of amateurs.
+**Your own shadow** enters the frame most easily when the sun is low behind you and the lens is wide. Stepping aside, crouching, standing in another shadow or using a longer lens from further back can keep it out. [Lee Friedlander](https://fundacionmapfre.org/en/art-and-culture/collections/lee-friedlander/new-york-city-04) did the opposite: in the 1960s he [made self-portraits](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/robert-slifkin-on-lee-friedlander-in-among-others.pdf) with obvious shadows and reflections, which counted as mistakes of amateurs.
+
+[[own]]
 
 ## Several lamps, and night
 

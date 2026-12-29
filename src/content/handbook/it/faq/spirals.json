@@ -1,0 +1,21 @@
+{
+	"_source": "1d0f8bb8819d",
+	"items": [
+		{
+			"q": "Come distinguo in una foto una spirale regolare da una crescente?",
+			"a": "Guarda gli spazi tra i giri lungo una sola linea dritta che parte dal centro. In una spirale regolare (di Archimede), come un tappeto arrotolato, gli spazi restano uguali. In una crescente (logaritmica) ogni giro è più largo del precedente sempre dello stesso numero di volte. Per controllarlo servono più di due giri completi nell’inquadratura."
+		},
+		{
+			"q": "Una scala a chiocciola è davvero una spirale?",
+			"a": "In senso stretto no: è un’elica, la curva di una molla, perché sale mentre gira. In matematica una spirale è piatta, e [una scala costruita così](https://en.wikipedia.org/wiki/Spiral_stairs) non servirebbe a salire. In una foto scattata esattamente lungo l’asse, però, la scala si appiattisce in una vera spirale, perché i giri più lontani sembrano più piccoli."
+		},
+		{
+			"q": "Come fotografo una scala a chiocciola in modo che si veda la spirale?",
+			"a": "La spirale si vede quando la fotocamera guarda esattamente lungo l’asse della scala, dal pavimento verso l’alto o dalla cima verso il basso. Un passo di lato rende la curva asimmetrica e può nasconderne una parte. Per questa veduta spesso bisogna sdraiarsi a terra o sporgersi da una ringhiera."
+		},
+		{
+			"q": "Quali spirali piacciono di più alle persone?",
+			"a": "I gusti sono diversi, e nessun tipo è risultato in testa. Quando [118 persone hanno valutato spirali disegnate](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), 33 preferivano quelle regolari, 45 quelle auree e altre che crescono in fretta, e 40 facevano meno differenza tra le une e le altre. Erano semplici linee su fondo bianco. Non è stato trovato nessuno studio su foto di spirali reali."
+		}
+	]
+}

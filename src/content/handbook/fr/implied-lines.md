@@ -30,6 +30,8 @@ Un visage, un bras tendu ou un outil dans la main donnent une direction. La lign
 
 **L’endroit où la ligne finit.** Si ce qu’une personne regarde est sur la photo, les deux sont reliés. Si c’est en dehors, la photo laisse une question ouverte.
 
+[[cards]]
+
 **L’espace qui reste devant.** Il a son propre article, [l’espace devant le sujet](handbook:room-ahead).
 
 **L’endroit où vous êtes.** Un pas de côté peut écarter les éléments d’un rang, ou les resserrer jusqu’à ce qu’ils se cachent les uns les autres.

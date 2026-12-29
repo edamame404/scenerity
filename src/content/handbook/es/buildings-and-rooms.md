@@ -61,6 +61,8 @@ Abre el texto oficial antes de vender o publicar; los enlaces están en las fuen
 
 En [un estudio de 2024](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1473520/full), 35 estudiantes, en su mayoría de diseño, valoraron imágenes de habitaciones hechas por ordenador en una pantalla y en un visor de realidad virtual. Las habitaciones con ventanas más grandes les parecieron más espaciosas. La forma del techo no supuso una diferencia clara.
 
+[[rooms]]
+
 ## Para probar
 
 - Fotografía una fachada de frente y desde su esquina.

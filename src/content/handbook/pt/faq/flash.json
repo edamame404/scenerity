@@ -1,0 +1,25 @@
+{
+	"_source": "52bc4e913558",
+	"items": [
+		{
+			"q": "Por que o fundo sai preto nas minhas fotos com flash?",
+			"a": "A luz do flash enfraquece depressa com a distância: uma coisa duas vezes mais distante recebe cerca de um quarto dela. Por isso, um rosto próximo fica claro, e a sala atrás dele continua escura. Um tempo de exposição mais longo recolhe mais da luz que já está na sala, e uma pessoa que se mexe durante esse tempo pode sair borrada."
+		},
+		{
+			"q": "Como evitar olhos vermelhos nas fotos com flash?",
+			"a": "Afaste o flash da lente ou aponte-o para uma parede ou um teto, para que a luz dele não volte direto de dentro do olho. Se o flash é embutido, procure um ajuste para olhos vermelhos: algumas câmeras acendem uma lâmpada logo antes da foto para que as pupilas diminuam. Isso enfraquece o vermelho e pode não eliminá-lo."
+		},
+		{
+			"q": "O flash faz mal aos animais?",
+			"a": "Em dois estudos, o flash em si teve pouco efeito. Para 14 tipos de peixe, ele não pesou mais do que a presença de pessoas por perto. As fêmeas de uma espécie de lagarto se comportaram do mesmo jeito depois de um flash e trocaram sinais entre si com menos frequência depois do som do obturador. Só os resumos foram lidos, e não foi encontrado nenhum estudo controlado sobre aves."
+		},
+		{
+			"q": "Por que aparece uma faixa escura na minha foto com flash?",
+			"a": "O tempo de exposição foi mais curto do que a sua câmera consegue usar com flash, então o disparo iluminou só parte da foto. Esse limite se chama velocidade de sincronismo: na Nikon Z6III, é de 1/200 s, ou de 1/60 s com o obturador eletrônico. Com um tempo mais longo, a faixa some. Alguns flashes também conseguem piscar muito rápido durante a foto (sincronismo de alta velocidade), e o alcance deles fica então muito mais curto."
+		},
+		{
+			"q": "Para que usar flash durante o dia?",
+			"a": "De dia, o flash pode clarear um rosto próximo que está na sombra, por exemplo quando o sol está atrás da pessoa. Isso se chama flash de preenchimento. A luz dele enfraquece depressa, então só ajuda perto da câmera. O tempo de exposição não pode ser mais curto que o limite de sincronismo, a não ser que o flash tenha um modo de alta velocidade."
+		}
+	]
+}

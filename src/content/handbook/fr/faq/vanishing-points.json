@@ -1,0 +1,25 @@
+{
+	"_source": "fc7e60e4ed8b",
+	"items": [
+		{
+			"q": "Comment trouver le point de fuite dans une image ?",
+			"a": "Prenez deux bords parallèles dans la réalité qui s’éloignent de vous, comme les deux côtés d’une rue, et posez une règle le long de chacun. L’endroit où les règles se croisent est le point de fuite. Il peut se trouver hors du cadre : pour l’un des murs de la cour, sur la photo de cette page, il est à environ trois largeurs d’image vers la gauche."
+		},
+		{
+			"q": "Pourquoi les rails semblent-ils se rejoindre au loin ?",
+			"a": "Les rails restent à la même distance l’un de l’autre, et cet écart paraît d’autant plus petit qu’il est loin. Sur la photo, les deux lignes se rapprochent donc de plus en plus, jusqu’à sembler se toucher. Il en va de même pour les murs d’un couloir ou les bords d’une route."
+		},
+		{
+			"q": "Comment déplacer le point de fuite dans l’image ?",
+			"a": "Tournez l’appareil. Si vous tournez vers la droite, le point va vers la gauche, et si vous tournez vers la gauche, il va vers la droite. Marcher sans tourner l’appareil le laisse au même endroit dans l’image et change la taille des choses proches. Le recadrage peut le déplacer aussi, et il enlève une partie de la photo."
+		},
+		{
+			"q": "Le point de fuite attire-t-il l’œil ?",
+			"a": "D’après [une étude avec 115 photos](https://arxiv.org/abs/1505.03578), oui : le regard des gens était attiré vers la zone autour du point. Dans un exemple, un texte présent sur la photo attirait davantage les yeux. Un second article au résultat semblable a été retiré par l’un de ses auteurs, et le premier ne dit pas combien de personnes ont participé. Les données sont donc peu nombreuses."
+		},
+		{
+			"q": "Pourquoi un bras tendu vers l’appareil paraît-il court ?",
+			"a": "Une chose pointée vers l’appareil paraît plus courte que la même chose vue de côté. C’est ce qu’on appelle un raccourci. Plus le bras pointe directement vers vous, moins on voit sa longueur, et d’après la photo seule, sa vraie longueur est difficile à évaluer."
+		}
+	]
+}

@@ -63,6 +63,8 @@
 
 各家的建议并不一样。Fujifilm 的指南用白卡纸或锡箔提亮脸上暗的一侧。[Nikon 网站上的一位摄影师](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/using-shadows-and-light-in-your-photographs)只用窗的光，按它设置曝光，保留阴影作为对比。
 
+[[window]]
+
 ## 一张白卡纸
 
 把白卡纸举在背着灯的那一侧，刚好在画面外面。它接住一部分光，再反射到阴影里。离得越近，阴影就越亮。设想一张 42 × 59 厘米的卡纸，受光均匀，正对着主体。按我们的计算，和紧贴卡纸的位置相比，照到主体的光是：

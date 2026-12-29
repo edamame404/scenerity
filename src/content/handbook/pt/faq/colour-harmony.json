@@ -1,0 +1,25 @@
+{
+	"_source": "ebdbdd155e18",
+	"items": [
+		{
+			"q": "Qual é a cor oposta ao vermelho?",
+			"a": "Depende do círculo cromático que você usa. No círculo dos pintores, o vermelho fica de frente para o verde, e no das telas, para o ciano, um azul-claro esverdeado. Cores que ficam frente a frente se chamam complementares, e as fortes parecem mais vivas lado a lado."
+		},
+		{
+			"q": "Cores opostas combinam?",
+			"a": "Os estudos discordam. Em [um de 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488), as pessoas em geral acharam mais harmoniosos os pares de cores parecidas e gostaram mais deles. Em [um de 2026](https://arxiv.org/html/2508.15777v3), cores mais ou menos opostas ficaram na frente em média. Os dois usaram pares de cores lisas, e não foi encontrado nenhum estudo que comparasse esses esquemas em fotografias inteiras."
+		},
+		{
+			"q": "Uma foto de uma cor só é a mesma coisa que uma foto em preto e branco?",
+			"a": "Não. Uma foto de uma cor só ainda tem uma cor, por exemplo muitos azuis mais claros, mais escuros e mais pálidos. Em preto e branco, já não há cor, e sobram só o claro e o escuro. Nas duas, um assunto tão claro quanto o fundo tem pouco que o separe dele."
+		},
+		{
+			"q": "É ruim ter muitas cores em uma foto?",
+			"a": "Quem decide isso é você. Várias cores fortes podem pedir atenção ao mesmo tempo, e quando as cores são parecidas, a luz, a sombra e a forma fazem uma parte maior do trabalho. Não foi encontrado nenhum estudo em que pessoas comparassem esquemas de cores em fotografias inteiras. Se as cores distraem você, fotografar de outro lugar pode pôr um fundo mais discreto atrás do assunto."
+		},
+		{
+			"q": "Como descobrir onde uma cor fica no círculo cromático?",
+			"a": "Abra a foto em um programa de edição e clique na cor com o conta-gotas. Ele mostra um número de matiz, de 0 a 360, que é o lugar no círculo das telas. Compare os números de duas áreas, e você vê a que distância as cores delas estão uma da outra. Entre cores exatamente opostas há 180 graus. Em uma foto desta página, entre um armário amarelo e uma jaqueta azul-clara há cerca de 150."
+		}
+	]
+}

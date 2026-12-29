@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "q": "Is there real silver in photographic film?",
+      "a": "Yes, the crystals that react to light are silver combined with other elements (silver halide). In a developed black and white negative the dark parts are silver. In colour film the silver is removed during development, and small clouds of dye stay where the grains were."
+    },
+    {
+      "q": "Why are colour negatives orange?",
+      "a": "The orange is what is left of coloured substances that film manufacturers add as a correction. The magenta and cyan dyes in the film hold back some light that they should let through, and these substances make up for it. Slides are made to be projected or looked at directly, so they have no orange tint."
+    },
+    {
+      "q": "Can you see the picture on film before it is developed?",
+      "a": "No, after the shot the strip shows nothing yet. In the crystals that caught enough light a few atoms of silver have gathered, and Kodak's guide for film-makers gives four atoms as the least that works. The developer turns such crystals into silver, and then the picture can be seen. Until that moment the film has to stay in the dark."
+    },
+    {
+      "q": "Do negatives fade over time?",
+      "a": "Colour negatives do, because their dyes fade at room temperature, and cold storage slows this. In a black and white negative the picture is made of silver. It lasts better in warmth than dyes do, but damp and dirty air harm it."
+    }
+  ]
+}

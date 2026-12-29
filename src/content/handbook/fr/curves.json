@@ -1,5 +1,5 @@
 {
-	"_source": "a821249bd07d",
+	"_source": "febf8f8becb4",
 	"title": "Courbes",
 	"summary": "Une courbe peut tourner dans un seul sens, en changer une fois comme la lettre S, ou continuer en vague. Dans de nombreux tests, les gens ont préféré les formes courbes aux formes anguleuses, mais pas pour tous les types d’objets.",
 	"figures.shore.caption": "Le bord de l’eau tourne dans un seul sens, comme une lettre C vue dans un miroir. Le côté proche est long et en pente douce. Le virage lui-même est court et se trouve à droite.",
@@ -12,5 +12,13 @@
 	"figures.mosaic.items.1.alt": "La même photo sans ses 30 % du haut, sans la bande tout en bas et sans le côté gauche, où se tenaient les deux visiteurs. La ligne le long du bord de la sculpture ne se bombe plus que vers la droite.",
 	"figures.mosaic.items.1.note": "Il reste une seule courbure. Le recadrage garde 36 % de la photo publiée.",
 	"figures.mosaic.edit": "un recadrage, au même format.",
-	"figures.mosaic.caption": "Le bord gauche d’une haute sculpture. Quand toute la hauteur est dans le cadre, il change de sens une fois ; dans la version recadrée, il n’en change pas."
+	"figures.mosaic.caption": "Le bord gauche d’une haute sculpture. Quand toute la hauteur est dans le cadre, il change de sens une fois ; dans la version recadrée, il n’en change pas.",
+	"figures.seven-lines.items.0.label": "La planche entière",
+	"figures.seven-lines.items.0.alt": "Une gravure ancienne. Au milieu se trouve une cour pleine de statues. Tout autour court une bordure de petites cases avec des chandeliers, des fleurs, des pieds de chaise, des corsets et des têtes. Une case de la rangée du haut, à gauche du milieu, est marquée par un cadre.",
+	"figures.seven-lines.items.0.note": "Les pieds de chaise en haut et les corsets en bas sont eux aussi numérotés de 1 à 7.",
+	"figures.seven-lines.items.1.label": "La case marquée",
+	"figures.seven-lines.items.1.alt": "Sept lignes ondulées verticales, côte à côte, numérotées de 1 à 7. Chacune se bombe vers la gauche en haut et vers la droite plus bas. La ligne 1 est presque droite, la ligne 7 ressemble à une large lettre S.",
+	"figures.seven-lines.items.1.note": "La courbure augmente de la ligne 1 à la ligne 7. La ligne 4 est celle que Hogarth appelait la ligne de beauté.",
+	"figures.seven-lines.edit": "la case marquée est découpée dans la planche et agrandie.",
+	"figures.seven-lines.caption": "La première planche du livre de Hogarth de 1753. Les sept lignes tiennent dans une seule petite case, en haut."
 }

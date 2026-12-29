@@ -24,6 +24,20 @@ figures:
     caption:
       en: Light reflected on moving water became white veils with fine loops at the edges. The leaves on the right are a little soft but keep their shape. This took only a fraction of a second. Over several seconds, many more positions of the water would add up, and single loops would be harder to make out.
       uk: Світло, відбите від рухомої води, стало білими серпанками з тонкими петлями по краях. Листя праворуч злегка нерізке, але зберігає форму. Це зайняло лише частку секунди. За кілька секунд склалося б разом набагато більше положень води, і окремі петлі було б важче розрізнити.
+  star-trails:
+    kind: photo
+    image: work:winzig-star-trails-mainz
+    alt: { en: "A church with a tall dome, lit yellow at night, under a dark blue sky. Hundreds of long thin curved lines of stars slope across the sky from the upper left to the lower right. Houses and bare trees stand along the lower edge.", uk: "Церква з високою банею, підсвічена жовтим уночі, під темно-синім небом. Сотні довгих тонких вигнутих ліній від зір тягнуться через небо згори ліворуч донизу праворуч. Уздовж нижнього краю стоять будинки й голі дерева." }
+    caption:
+      en: "Star trails over a church in Mainz, Germany. The picture is put together from 246 photos of 30 seconds each, about two hours of light in all. The stars drew arcs, and the church stayed clear."
+      uk: "Сліди зір над церквою в Майнці, Німеччина. Знімок складено з 246 фото по 30 секунд, разом це близько двох годин світла. Зорі накреслили дуги, а церква лишилася чіткою."
+  light-drawing:
+    kind: photo
+    image: work:van-der-wel-light-drawing
+    alt: { en: "A smiling face drawn with thin glowing orange lines on a black background: an uneven circle, two round eyes and a wide mouth. The ends of the lines shine a little brighter.", uk: "Усміхнене обличчя з тонких яскравих помаранчевих ліній на чорному тлі: нерівне коло, двоє круглих очей і широкий рот. Кінці ліній світяться трохи яскравіше." }
+    caption:
+      en: "A light drawing made with LED lights. They were moved through the air while the shutter was open, and the lines show the way they went. The rest of the frame stayed black, and the person who drew cannot be seen."
+      uk: "Світловий малюнок, зроблений світлодіодами. Їх рухали в повітрі, доки затвор був відкритий, і лінії показують їхній шлях. Решта кадру лишилася чорною, і людини, яка малювала, не видно."
 sources:
   - { name: "Canon EOS R6 Mark II manual: bulb exposures", url: "https://cam.start.canon/en/C012/manual/html/UG-03_CustomShooting_0070.html" }
   - { name: "Canon EOS R6 Mark II manual: long exposure noise reduction", url: "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-1_0290.html" }
@@ -35,9 +49,11 @@ sources:
   - { name: "National Parks at Night 2019: the 500, 400 and NPF rules", url: "https://www.nationalparksatnight.com/blog/2019/4/13/new-rule-for-shooting-the-sharpest-stars-in-the-sky" }
   - { name: "Long-exposure photography, Wikipedia", url: "https://en.wikipedia.org/wiki/Long-exposure_photography" }
   - { name: "Star trail, Wikipedia", url: "https://en.wikipedia.org/wiki/Star_trail" }
+  - { name: "Willi Winzig, 2024: star trails over a church in Mainz, 246 photos of 30 seconds, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Christuskirche_I_(53568438469).jpg" }
   - { name: "Neutral-density filter, Wikipedia", url: "https://en.wikipedia.org/wiki/Neutral-density_filter" }
   - { name: "Planetary Society: night sky photography for beginners", url: "https://www.planetary.org/articles/night-sky-photography-for-beginners" }
   - { name: "Google Arts & Culture, LIFE collection: Gjon Mili photographs Picasso drawing with light, 1949", url: "https://artsandculture.google.com/story/when-picasso-put-down-his-brushes-and-painted-with-light-instead/PgXRm8J028B8KQ?hl=en" }
+  - { name: "Sander van der Wel, 2010: a face drawn with LED lights, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:(15-365)_Keep_smiling!!_(5188282386).jpg" }
   - { name: "Nikon USA: painting with light", url: "https://www.nikonusa.com/en/learn-and-explore/a/tips-and-techniques/lighting-techniques-light-painting.html" }
   - { name: "Canon Canada, 2025: light painting for beginners", url: "https://www.canon.ca/en/Articles/2025/beginner-guide-light-painting-photography" }
   - { name: "Kodak Alaris, October 2021: Tri-X data sheet F-4017", url: "https://kodakprofessional.com/sites/default/files/wysiwyg/film/f4017_trix_320400.pdf" }

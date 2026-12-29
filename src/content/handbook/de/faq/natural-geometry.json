@@ -1,0 +1,25 @@
+{
+	"_source": "d258d0312317",
+	"items": [
+		{
+			"q": "Ist ein Baum ein echtes Fraktal?",
+			"a": "Nur annähernd. Der Stamm teilt sich in Äste und die Äste in Zweige, ein kleiner Teil ähnelt also dem Ganzen. In der Mathematik kann eine solche Wiederholung endlos weitergehen, in der Natur hört sie nach wenigen Schritten auf. Bei Farnblättern zum Beispiel wiederholt sich die Form auf zwei bis vier Stufen."
+		},
+		{
+			"q": "Was ist der Goldene Winkel?",
+			"a": "Der Goldene Winkel beträgt etwa 137,5 Grad. Bei manchen Pflanzen wächst jeder neue Teil um so viel weiter herum als der vorige, und das übliche Beispiel sind die Kerne einer Sonnenblume. Um ihn auf einem Foto zu sehen, brauchen Sie einen Blick genau von oben, denn von der Seite lässt sich der Winkel nicht messen."
+		},
+		{
+			"q": "Was bedeutet fraktale Dimension?",
+			"a": "Das ist eine Zahl, die angibt, wie viele feine Einzelheiten ein Umriss hat. Eine glatte Linie hat den Wert 1. Nahe 2 ist die Linie so zerklüftet, dass sie die Fläche fast füllt. Für Wolken wurden etwa 1,3 gemessen und für Bäume 1,28 bis 1,9."
+		},
+		{
+			"q": "Wirken Naturbilder beruhigend?",
+			"a": "Einige Studien weisen in diese Richtung. [Eine Übersichtsarbeit von 2011](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00060/full) nennt frühere Arbeiten: Menschen waren beim Betrachten von Naturlandschaften entspannter als bei Stadtansichten, und Naturbilder in Krankenhäusern linderten Angst und Stress. Im eigenen Test der Autoren lösten 24 Menschen vor einem Bild Denkaufgaben, und ihr Stress stieg bei einem Muster mit einer mittleren Menge an Einzelheiten am wenigsten. Die Autoren nennen ihre Experimente vorläufig."
+		},
+		{
+			"q": "Wie fotografiere ich einen Baum so, dass die dünnen Zweige zu sehen sind?",
+			"a": "Suchen Sie einen ruhigen Hintergrund, der heller oder dunkler ist als die Zweige, etwa einen blassen Himmel. Vor anderen Bäumen vermischen sich die feinen Linien mit den Einzelheiten dahinter. Wind bewegt dünne Zweige, sie brauchen deshalb eventuell eine kürzere Verschlusszeit, und wenn das Foto klein gezeigt wird, können sie verschwinden."
+		}
+	]
+}

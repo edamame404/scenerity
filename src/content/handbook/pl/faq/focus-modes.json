@@ -1,0 +1,21 @@
+{
+	"_source": "42cc5b0ebc90",
+	"items": [
+		{
+			"q": "Który tryb autofokusa śledzi ruchomy motyw?",
+			"a": "Ten, który zwykle nazywa się AF-C, a u Canona Servo: wciąż poprawia ostrość, gdy odległość się zmienia. Nie trzyma się stałego punktu, więc gdy przesuwasz kadr, ostrość może przejść na coś innego. Nie znaleziono niezależnego badania o tym, jak często ten tryb i tryb pojedynczy chybiają, gdy motyw się porusza."
+		},
+		{
+			"q": "Dlaczego aparat wciąż łapie i gubi ostrość?",
+			"a": "Wiele aparatów szuka najostrzejszych krawędzi (detekcja kontrastu), a żeby je znaleźć, obiektyw musi minąć najostrzejszy punkt i wrócić. Trudne są dla aparatu rzeczy ciemne, błyszczące lub mało kontrastowe, a także szyba i powtarzające się wzory. Możesz wycelować w wyraźną krawędź w tej samej odległości albo [ustawić ostrość ręcznie](handbook:manual-focus)."
+		},
+		{
+			"q": "Dlaczego aparat nie robi zdjęcia, gdy naciskam spust?",
+			"a": "Być może aparat czeka, aż ostrość będzie gotowa. Jeśli w ustawieniach pierwszeństwo ma ostrość, wstrzymuje zdjęcie i chwila może minąć. Jeśli pierwszeństwo ma zdjęcie, każde naciśnięcie daje zdjęcie, ale niektóre mogą być nieostre. W wielu aparatach można to wybrać dla każdego trybu autofokusa."
+		},
+		{
+			"q": "AF-S czy AF-C do portretu?",
+			"a": "Można użyć jednego i drugiego, a każdy ma swoją cenę. Pojedynczy AF pozwala ustawić ostrość, przytrzymać spust i przesunąć kadr, ale ostrość zostaje na dawnej odległości, gdy ktoś pochyli się do przodu. Ciągły AF podąża za człowiekiem i może przejść na coś innego, gdy przesuwasz kadr. Jeden fotograf sprawdził Nikona Z8 na nieruchomej tablicy testowej i zobaczył niewielką różnicę ostrości między nimi."
+		}
+	]
+}

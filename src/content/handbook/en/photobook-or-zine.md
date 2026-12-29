@@ -14,6 +14,8 @@ Two pages seen at once are called a spread. The photographer and writer Jörg Co
 
 Each page turn hides one spread and shows the next. Beside an empty page a photo stands alone.
 
+[[magazine]]
+
 ## The cut and the fold
 
 **The cut.** Pages are printed larger and then trimmed. A picture that is meant to reach the edge has to run past it (bleed), or a white line may show. Four printers, Ingram, Blurb, Lulu and Amazon KDP, all ask for an eighth of an inch, about 3 mm. On the side of the fold their rules differ.

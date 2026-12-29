@@ -1,5 +1,5 @@
 {
-	"_source": "2d19101da630",
+	"_source": "c65beb34e504",
 	"title": "Método de las diagonales",
 	"summary": "De cada esquina sale una línea a 45°, y un detalle importante, como un ojo, se coloca sobre una de ellas. No se ha encontrado ninguna prueba independiente del método.",
 	"figures.dog.steps.0.label": "Líneas a 45°",
@@ -16,5 +16,7 @@
 	"figures.gull.steps.1.alt": "La misma gaviota, más grande en un recorte más cerrado y más a la derecha. La línea de la esquina superior derecha pasa por la pupila, cerca del punto donde se cruzan dos líneas.",
 	"figures.gull.steps.1.note": "La línea de la esquina superior derecha pasa por la pupila. Da la casualidad de que hay un cruce en el borde del ojo. La punta del pico queda fuera de las líneas, y las patas, fuera del encuadre.",
 	"figures.gull.edit": "un recorte que conserva el 60 % de la foto publicada.",
-	"figures.gull.caption": "La foto publicada y un recorte colocado para que una línea pase por el ojo. Las líneas salen de las esquinas, así que se mueven con cada recorte."
+	"figures.gull.caption": "La foto publicada y un recorte colocado para que una línea pase por el ojo. Las líneas salen de las esquinas, así que se mueven con cada recorte.",
+	"figures.rembrandt.alt": "Un autorretrato de Rembrandt al aguafuerte, con boina y una capa ancha. Apoya un brazo en un antepecho de piedra y mira al espectador. El espacio que hay por encima de él está vacío, salvo por su firma y el año 1639, arriba a la izquierda. De las esquinas salen cuatro líneas a 45 grados. Una cruza el ojo de la derecha y otra, la muñeca del brazo apoyado en el antepecho.",
+	"figures.rembrandt.caption": "Un aguafuerte de Rembrandt con las cuatro líneas dibujadas encima. Una línea cruza el lagrimal del ojo de la derecha, al lado de la pupila, mientras que el otro ojo y los dedos quedan apartados de las líneas. El aguafuerte se eligió para esta página, y no se sabe si Westhoff lo utilizó."
 }

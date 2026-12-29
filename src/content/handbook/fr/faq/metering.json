@@ -1,0 +1,25 @@
+{
+	"_source": "4d3da9db6f39",
+	"items": [
+		{
+			"q": "Pourquoi une feuille blanche sort-elle grise sur ma photo ?",
+			"a": "Une cellule simple suppose que ce qu’elle mesure est un ton moyen, ni clair ni foncé. Une feuille blanche qui remplit le cadre est donc assombrie jusqu’à paraître grise. Avec une veste noire, c’est l’inverse : elle sort plus claire qu’elle ne l’est. Mesurer une carte grise dans la même lumière évite les deux."
+		},
+		{
+			"q": "Pourquoi ma photo devient-elle sombre quand il y a une fenêtre dans le cadre ?",
+			"a": "La fenêtre est très lumineuse, et quand l’appareil mesure quelque chose de clair, il assombrit toute la photo. Le visage d’une personne devant la fenêtre devient sombre lui aussi. Mesurez plutôt le visage ou la pièce ; sur beaucoup de téléphones, il suffit de toucher cet endroit. La photo devient alors plus claire, mais la vue au-dehors peut devenir blanche."
+		},
+		{
+			"q": "Quelle est la différence entre mesure spot et mesure matricielle ?",
+			"a": "La mesure spot regarde une petite partie de l’image, et la mesure matricielle regarde de nombreuses parties de toute l’image et leur donne plus ou moins de poids. Sur le Fujifilm X-T3, la zone spot couvre 2 % de l’image. Avec elle, un léger mouvement de l’appareil peut changer toute la photo. Avec l’image entière, le changement est en général plus doux, et l’appareil fait des choix que l’on ne voit pas."
+		},
+		{
+			"q": "Que se passe-t-il quand je garde le doigt appuyé sur l’écran du téléphone ?",
+			"a": "Sur beaucoup de téléphones, cela verrouille à la fois la lumière et la mise au point à cet endroit. Sur un iPhone, [la mention « VERROUILLAGE AE/AF » apparaît](https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios), et toucher de nouveau l’écran les déverrouille. Pendant le verrouillage, vous pouvez déplacer le cadre, et la luminosité reste la même. Elle reste aussi la même quand la lumière change : pensez donc à désactiver le verrouillage."
+		},
+		{
+			"q": "La mesure de la lumière sert-elle à quelque chose en mode manuel ?",
+			"a": "Avec une sensibilité ISO fixe, elle ne fait bouger que l’indicateur, une petite échelle qui montre l’écart entre vos réglages et ce que prévoit l’appareil. La photo elle-même ne change pas. Avec l’ISO auto, elle change, car l’appareil modifie alors la sensibilité ISO pour suivre la lumière."
+		}
+	]
+}

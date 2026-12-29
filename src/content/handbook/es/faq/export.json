@@ -1,0 +1,25 @@
+{
+	"_source": "b32a616de7cb",
+	"items": [
+		{
+			"q": "¿Cuántos píxeles necesito para una copia de 10 por 15 cm?",
+			"a": "Unos 1180 por 1770 píxeles a 300 píxeles por pulgada, o unos 590 por 890 a 150. Para otro tamaño, divide los centímetros entre 2,54 para obtener las pulgadas y multiplica por los píxeles por pulgada. Cuántos píxeles por pulgada necesita una copia depende de a qué distancia se mira, como explica [encargar una copia en papel](handbook:getting-a-print)."
+		},
+		{
+			"q": "¿Qué diferencia hay entre ppp y dpi?",
+			"a": "Las dos siglas se usan a menudo para el mismo número: cuántos píxeles de la foto caben en una pulgada de papel. Ppp significa píxeles por pulgada (en inglés, ppi), y mucha gente dice dpi cuando se refiere a eso. Cambiar solo este número en el archivo no añade ni quita píxeles."
+		},
+		{
+			"q": "¿Qué significa el número de calidad de un JPEG?",
+			"a": "Indica cuánto se comprime el archivo: un número más bajo da un archivo más pequeño y descarta más detalle. Una foto de una hoja ocupó 1074 KB con calidad 95, 478 KB con 80 y 84 KB con 10, y con 10 la pared de detrás se llenó de cuadraditos. El manual de darktable reserva el 95 para archivar e imprimir, y propone 90 para la web."
+		},
+		{
+			"q": "¿Cómo hago que una foto pese menos?",
+			"a": "Guarda una copia con menos píxeles, con un número de calidad más bajo o con las dos cosas. Los archivos WebP y AVIF suelen ocupar menos que un JPEG con un aspecto parecido, aunque puede que los programas antiguos no los abran. El detalle perdido en la copia pequeña no vuelve al ampliarla, así que una copia grande en papel sigue necesitando el archivo grande."
+		},
+		{
+			"q": "¿Por qué mis fotos pierden calidad al subirlas a Instagram?",
+			"a": "El sitio hace su propia copia, más pequeña. La página de ayuda de Instagram, leída en diciembre de 2026, dice que las fotos de más de 1080 píxeles de ancho se reducen a ese ancho, así que una foto de 6000 por 4000 píxeles se queda en 1080 por 720, alrededor del 3 % de sus píxeles. Un formato más ancho que 1,91:1 o más alto que 3:4 se recorta. Si haces tú la copia pequeña, ves el resultado antes que los demás."
+		}
+	]
+}

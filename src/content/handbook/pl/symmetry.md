@@ -47,6 +47,8 @@ Różnią się też gusta. W [teście wzorów narysowanych komputerowo](https://
 
 [W 2026 roku 1001 osób](https://doi.org/10.21203/rs.3.rs-11400599/v2) oceniało zdjęcia japońskich kompozycji kwiatowych (ikebany). W Niemczech, Wielkiej Brytanii i Stanach Zjednoczonych te, które wydawały się bardziej symetryczne, oceniano też jako piękniejsze. W Japonii ten związek był bliski zera. Pracy nie sprawdzili jeszcze inni naukowcy (to preprint), a przeczytano tylko jej streszczenie.
 
+[[ikebana]]
+
 ## Co wypróbować
 
 - Znajdź drzwi albo okno o dwóch pasujących do siebie stronach. Sfotografuj je z miejsca naprzeciwko środka, a potem o krok w lewo. Porównaj obie strony.

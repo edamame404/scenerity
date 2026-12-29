@@ -1,5 +1,5 @@
 {
-	"_source": "1816ef6a307f",
+	"_source": "cb7b720c0753",
 	"title": "Regla de los tercios",
 	"summary": "Dos líneas de lado a lado y dos de arriba abajo dividen el encuadre en nueve partes iguales, y el motivo va sobre una línea o donde se cruzan dos.",
 	"figures.swan.steps.0.label": "Tercios",
@@ -19,5 +19,7 @@
 	"figures.leaf.steps.2.alt": "La misma hoja en el centro de un recorte del mismo tamaño, dentro de la parte central de la cuadrícula.",
 	"figures.leaf.steps.2.note": "La misma cantidad de agua a cada lado.",
 	"figures.leaf.edit": "dos recortes de la misma foto, ambos del mismo tamaño. Cada uno conserva el 30 % de la foto publicada.",
-	"figures.leaf.caption": "Una hoja en tres sitios. Entre los dos recortes solo cambia la posición de la hoja; su tamaño es el mismo."
+	"figures.leaf.caption": "Una hoja en tres sitios. Entre los dos recortes solo cambia la posición de la hoja; su tamaño es el mismo.",
+	"figures.smith.alt": "Parte de una página antigua impresa en inglés. Un recuadro dibujado señala en la primera línea las palabras Rule of thirds, regla de los tercios.",
+	"figures.smith.caption": "Parte de la página 16 del libro de Smith, Remarks on Rural Scenery. En la primera línea nombra la regla, Rule of thirds, y añade «si se me permite llamarla así». Más abajo da al cielo alrededor de dos tercios de un paisaje, o alrededor de un tercio."
 }

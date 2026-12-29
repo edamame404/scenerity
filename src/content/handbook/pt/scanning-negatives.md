@@ -16,6 +16,8 @@ Os scanners são vendidos com um número de pixels por polegada de filme (ppi, m
 - Epson V850, scanner de mesa: 6400 na caixa, cerca de 2300 encontrados, ou cerca de 2600 com outro programa.
 - Plustek 8200i, scanner de filme: 7200 na caixa, cerca de 3250 encontrados, e só ao digitalizar em 7200.
 
+[[bars]]
+
 Os dois resultados vêm de um mesmo site. O número do Plustek foi medido no modelo anterior, que tem o mesmo hardware.
 
 [[detail]]

@@ -26,6 +26,8 @@ El papel blanco puede ser un poco crema o un poco azul. El hormigón, el yeso y 
 
 Una carta de color tiene muchos cuadros de colores conocidos. La fotografías con la misma luz, y un programa usa los cuadros para crear una corrección para tu cámara (perfil de cámara). Puedes aplicarla a archivos RAW en los programas de edición que admiten estos perfiles.
 
+[[chart]]
+
 ## Lo que cuesta
 
 - Necesitas una tarjeta, y una lectura nueva cada vez que cambia la luz.
@@ -38,7 +40,7 @@ Con [archivos RAW](handbook:raw-and-jpeg) puedes fotografiar la tarjeta una vez 
 
 En un [estudio de 2025 con 20 personas](https://arxiv.org/html/2504.05623v2), descrito en [balance de blancos](handbook:white-balance), las fotos con el color ajustado a ojo se consideraron más naturales que las corregidas con una carta de color en el 72 % de las comparaciones.
 
-En [un estudio de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) se fotografiaron piezas de silicona de colores con una cámara Nikon. En una caja con luz uniforme (caja de luz), los colores quedaron más lejos de los medidos después de calibrar con una tarjeta gris que sin ella. El artículo no dice que las fotos sin tarjeta usaran el modo automático.
+En [un estudio de 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) se fotografiaron piezas de silicona de colores con una cámara Nikon. En una caja pequeña para hacer fotos, los colores quedaron más lejos de los medidos después de ajustar la cámara con una tarjeta gris que sin la tarjeta. En las fotos hechas en salas de una clínica, las diferencias más pequeñas se obtuvieron al corregirlas más tarde en el ordenador con la tarjeta. El artículo no dice que las fotos sin tarjeta usaran el modo automático.
 
 ## Para probar
 

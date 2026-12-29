@@ -1,0 +1,14 @@
+---
+// Questions and answers under an article. In an answer [words](handbook:slug) links to an article and [words](https://...) to a source.
+import type { Lang } from '../../i18n';
+import { handbookHref } from '../../lib/handbook-langs';
+import { hbWords } from '../../lib/handbook';
+interface Props { lang: Lang; items: { q: string; a: string }[] }
+const { lang, items } = Astro.props;
+const safe = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const html = (t: string) => safe(t).replace(/\[([^\]]+)\]\((handbook:)?([^)]+)\)/g, (_, words, own, to) => (own ? `<a href="${handbookHref(lang, to)}">${words}</a>` : `<a href="${to}" rel="noopener">${words}</a>`));
+---
+<section class="hb-faq" id="faq">
+	<h2>{hbWords(lang).faq}</h2>
+	{items.map((x) => <div class="qa"><h3>{x.q}</h3><p set:html={html(x.a)} /></div>)}
+</section>

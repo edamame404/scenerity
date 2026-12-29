@@ -2,6 +2,8 @@
 
 Documentary photography records something that really happened, or how a place or a life looked. A birthday counts, and so does one street over ten years. Several photos can share the work, and a few words say what they cannot show.
 
+[[mill]]
+
 ## Wide, middle and near
 
 [Three sizes of view](handbook:subject-size) answer three questions. A teaching sheet from Georgia State University suggests starting a photo essay with the wide one, because it sets the scene.

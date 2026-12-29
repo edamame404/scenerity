@@ -30,6 +30,8 @@ Una cara, un brazo que señala o una herramienta en la mano dan una dirección. 
 
 **Dónde termina la línea.** Si lo que mira una persona está en la foto, los dos quedan unidos. Si está fuera, la foto deja una pregunta abierta.
 
+[[cards]]
+
 **Cuánto espacio hay delante.** Esto tiene su propio artículo, [espacio delante](handbook:room-ahead).
 
 **Dónde te colocas.** Un paso hacia un lado puede separar los elementos de una fila o juntarlos hasta que unos tapen a otros.

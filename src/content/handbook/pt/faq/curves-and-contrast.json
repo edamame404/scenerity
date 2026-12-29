@@ -1,0 +1,25 @@
+{
+	"_source": "a5e0d81f3105",
+	"items": [
+		{
+			"q": "Para que serve a curva em S em uma foto?",
+			"a": "Ela dá mais contraste aos tons médios e tira um pouco dos mais escuros e dos mais claros. A linha é íngreme no meio e plana nas duas pontas, como a letra S. No trecho íngreme, o grão e o ruído ficam mais fortes junto com os detalhes."
+		},
+		{
+			"q": "Qual é a diferença entre níveis e curvas?",
+			"a": "Os níveis têm três controles, um para o preto, um para o branco e um para o meio, enquanto em uma curva você pode pôr pontos em qualquer lugar da linha. Com uma curva, portanto, dá para mudar só os tons que você escolhe. Os dois têm algo em comum: levar os controles do preto e do branco dos níveis para dentro faz o mesmo que deixar uma linha reta mais íngreme."
+		},
+		{
+			"q": "Como deixar a foto com aquele aspecto desbotado, fosco?",
+			"a": "Levante a ponta de baixo da curva, à esquerda, e o preto vira cinza. Quanto mais alto essa ponta vai, mais pálidas ficam as partes mais escuras. O resto da linha fica mais plano, por isso a foto também perde um pouco de contraste."
+		},
+		{
+			"q": "Por que a minha foto está sem graça e lavada?",
+			"a": "Os tons claros e os escuros dela podem estar próximos uns dos outros, e é isso que pouco contraste quer dizer. Um controle de contraste os afasta em toda parte de uma vez, e uma curva move só os tons que você escolhe. O quanto agrada varia de pessoa para pessoa: em um estudo de 2024 com 22 pessoas, um grupo preferiu menos contraste, outro, muito mais, e outro ficou perto do original."
+		},
+		{
+			"q": "Por que as cores ficam mais fortes quando aumento o contraste?",
+			"a": "Uma curva que move o vermelho, o verde e o azul juntos costuma mudar também a força das cores. Alguns programas têm uma curva separada só para a luminosidade. As cores também podem ser enfraquecidas de novo com a [saturação](handbook:colour-sliders)."
+		}
+	]
+}

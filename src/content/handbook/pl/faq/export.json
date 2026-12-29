@@ -1,0 +1,25 @@
+{
+	"_source": "b32a616de7cb",
+	"items": [
+		{
+			"q": "Ile pikseli potrzeba na odbitkę 10 na 15 cm?",
+			"a": "Około 1180 na 1770 pikseli przy 300 pikselach na cal albo około 590 na 890 przy 150. Dla innego rozmiaru podziel centymetry przez 2,54, żeby otrzymać cale, i pomnóż przez liczbę pikseli na cal. To, ilu pikseli na cal potrzebuje odbitka, zależy od odległości, z jakiej się na nią patrzy, co wyjaśnia artykuł o [zamawianiu odbitek](handbook:getting-a-print)."
+		},
+		{
+			"q": "Czym różni się ppi od dpi?",
+			"a": "Oba skróty często oznaczają tę samą liczbę: ile pikseli zdjęcia przypada na jeden cal papieru. Ppi to piksele na cal (pixels per inch), a wiele osób mówi dpi, mając na myśli właśnie to. Zmiana samej tej liczby w pliku nie dodaje ani nie usuwa pikseli."
+		},
+		{
+			"q": "Co oznacza liczba przy jakości JPEG?",
+			"a": "Określa, jak mocno skompresowany jest plik: niższa liczba daje mniejszy plik i odrzuca więcej szczegółów. Jedno zdjęcie liścia zajęło 1074 KB przy jakości 95, 478 KB przy 80 i 84 KB przy 10, a przy tej ostatniej ścianę za liściem pokryły małe kwadraty. Instrukcja programu darktable przeznacza 95 do archiwum i druku, a do internetu proponuje 90."
+		},
+		{
+			"q": "Jak zmniejszyć rozmiar pliku ze zdjęciem?",
+			"a": "Zapisz kopię z mniejszą liczbą pikseli, z niższą jakością albo z jednym i drugim. Pliki WebP i AVIF przy podobnym wyglądzie są często mniejsze niż JPEG, choć starsze programy mogą ich nie otworzyć. Szczegóły utracone w małej kopii nie wracają, gdy się ją powiększy, więc do dużej odbitki nadal potrzebny jest duży plik."
+		},
+		{
+			"q": "Dlaczego Instagram psuje jakość zdjęć?",
+			"a": "Serwis robi własną, mniejszą kopię. Strona pomocy Instagrama, przeczytana w grudniu 2026 roku, podaje, że zdjęcia szersze niż 1080 pikseli są zmniejszane do tej szerokości, więc zdjęcie o wymiarach 6000 na 4000 pikseli zmienia się w 1080 na 720, czyli zostaje około 3% jego pikseli. Kadr szerszy niż 1,91:1 albo wyższy niż 3:4 jest przycinany. Jeśli zrobisz mniejszą kopię samodzielnie, zobaczysz wynik wcześniej niż inni."
+		}
+	]
+}

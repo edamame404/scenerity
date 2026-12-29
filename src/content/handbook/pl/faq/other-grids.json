@@ -1,0 +1,21 @@
+{
+	"_source": "69622530d624",
+	"items": [
+		{
+			"q": "Na czym polega zasada piątych części w fotografii?",
+			"a": "Zasada piątych części (rule of fifths) to siatka czterech linii w każdym kierunku, która dzieli kadr na dwadzieścia pięć równych części. Linie leżą na 20, 40, 60 i 80% szerokości i wysokości, a żadna nie przechodzi przez środek. Skrajne linie umieszczają motyw lub horyzont blisko krawędzi. Nie znaleziono badania, które sprawdzałoby tę siatkę na fotografiach."
+		},
+		{
+			"q": "Jakie siatki kompozycyjne ma Lightroom?",
+			"a": "Jego narzędzie kadrowania ma ich siedem: zwykłą siatkę, trójpodział, przekątne, trójkąty, złoty podział, złotą spiralę i zarysy kilku formatów kadru. Klawisz O przełącza je po kolei, a [Shift+O obraca](https://fstoppers.com/originals/dont-get-stuck-rule-thirds-lightroom-has-lot-more-offer-135275) te, które nie są symetryczne. Tak podają dwa starsze przewodniki; nowszych wersji nie sprawdzono."
+		},
+		{
+			"q": "Czy kanonu van de Graafa można użyć w fotografii?",
+			"a": "Można, choć opisano go tylko dla książek i nie znaleziono żadnego testu na fotografiach. Kanon pokazuje, gdzie na stronie znajduje się blok tekstu: trochę wyżej i z boku, z wolnym miejscem dookoła. Na zdjęciu taki blok może pokazać, gdzie mógłby się znaleźć duży motyw. Ma kształt całej strony i zajmuje cztery dziewiąte jej powierzchni."
+		},
+		{
+			"q": "Czy to ważne, której siatki kompozycyjnej użyję?",
+			"a": "Przy dużym motywie różnica jest często niewielka, bo siatki leżą blisko siebie. Linię na 40% dzieli od złotego podziału około 2% kadru. Siatka z wieloma liniami dotyka też przypadkiem większej liczby rzeczy: siatka piątych części ma 16 przecięć, a siatka trójpodziału 4. Nie znaleziono badania, które sprawdzałoby na fotografiach ćwiartki i piąte części."
+		}
+	]
+}

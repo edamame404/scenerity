@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "How much of my photo do I lose when I straighten it?",
+			"a": "The bigger the angle, the more is cut off, because a turned photo no longer fits its old frame. If the shape stays the same, a turn of 5 degrees leaves about 79 percent of a 3:2 photo and about 85 percent of a square one. The lake in this article was turned by 1.45 degrees and kept about 93 percent."
+		},
+		{
+			"q": "Does rotating a photo reduce its quality?",
+			"a": "It depends on the angle. A turn by exactly 90 degrees moves the pixels to new places and cuts nothing. A turn by a few degrees cuts off the corners, and the program works out new pixels from their neighbours (interpolation). GIMP's manual says that the chosen method decides the quality."
+		},
+		{
+			"q": "Why is my photo lying on its side?",
+			"a": "It was probably taken with the camera held upright. A turn by 90 degrees puts the picture right and cuts nothing off. Some programs, such as darktable, read the direction from the [notes in the file](handbook:photo-data) and turn the photo by themselves."
+		},
+		{
+			"q": "Can I straighten a photo without cutting off the corners?",
+			"a": "Some editors can keep the whole picture and fill the empty corners with black. Usually the corners are cut off, because a turned rectangle no longer fits its old frame. If you may want to turn a photo later, you can leave extra room around the subject when you take it."
+		},
+		{
+			"q": "What changes when I flip a photo horizontally?",
+			"a": "Left and right swap places, and nothing is cut off: letters read backwards, clocks run the other way, and a street bends to the other side. In one study 75 people rated pictures one at a time, and it made no difference to them whether a picture was mirrored. When 68 people saw both versions side by side, their choices leaned a little towards the direction in which they read. For those who read from right to left this was less certain."
+		}
+	]
+}

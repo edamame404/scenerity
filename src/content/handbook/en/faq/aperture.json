@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Why does a small f-number mean a large opening?",
+			"a": "Because the number tells how many times the width of the hole fits into the focal length, the millimetre number of the lens. A wide hole fits in only a few times, and a narrow one many times. On a 50 mm lens, f/2 is a hole 25 millimetres wide, and f/16 is one of about 3 millimetres."
+		},
+		{
+			"q": "How much more light does f/2.8 let in than f/4?",
+			"a": "Twice as much. The usual full steps are 1.4, 2, 2.8, 4, 5.6, 8, 11, 16 and 22, and each one lets in half the light of the one before. From f/4 to f/8 there are two steps, so the light falls to a quarter."
+		},
+		{
+			"q": "How do I get rays around a street lamp?",
+			"a": "Use a small opening, such as f/16, and keep the lamp in focus. Each straight edge of the opening makes two thin rays. A lens with six blades gives six rays, because pairs fall on each other, and one with seven gives fourteen. At night a small opening needs a long time, so the camera has to stand still."
+		},
+		{
+			"q": "Can I change the aperture on a phone?",
+			"a": "On some phones you can't, because their lens has one fixed opening. The blur that a phone adds in portrait mode is made by software and has nothing to do with the opening ([what a phone does by itself](handbook:what-a-phone-does)). To make the photo brighter or darker, such a phone changes the time and the ISO."
+		},
+		{
+			"q": "Why is my photo softer at f/22?",
+			"a": "Light spreads at the edge of a very small hole and blurs fine detail across the whole photo. This is called diffraction, and it shows earlier on a small sensor. More of the scene is within the sharp range at the same time. Sharpening in editing can make up for a little of the softness."
+		}
+	]
+}

@@ -38,6 +38,8 @@ Es wurde ein Test mit Fotos gefunden, [eine Online-Umfrage aus dem Jahr 2021](ht
 
 Oft heißt es, die Spirale stecke in den Schalen des Nautilus und in Galaxien. Solche Schalen wachsen tatsächlich in einer Spirale aus derselben Familie, die meisten aber mit deutlich anderem Tempo. Auch die Arme von Galaxien folgen ihr nicht genau.
 
+[[nautilus]]
+
 ## Zum Ausprobieren
 
 - Nehmen Sie ein vorhandenes Foto, öffnen Sie das Zuschneidewerkzeug und suchen Sie die Spirale unter den Hilfslinien. Sehen Sie sich durch Spiegeln alle vier Lagen an, bevor Sie den Rahmen verschieben.

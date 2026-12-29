@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "How do I get rid of reflections in a window or on water?",
+			"a": "A polarising filter weakens them: you turn it in its ring and watch the picture. It works most strongly when you look at the surface at about 30 to 40 degrees. Without a filter you can walk around or crouch down and watch how the reflection changes."
+		},
+		{
+			"q": "What is the difference between an ND filter and a polariser?",
+			"a": "An ND filter is evenly dark, so less light reaches the camera and the photo needs a longer time or a wider opening. A polariser takes out part of the reflections and can darken a blue sky. It also takes up to two stops of light, so the photo may need a longer time with it too."
+		},
+		{
+			"q": "What do the numbers on ND filters mean?",
+			"a": "The number says how many times less light comes through: an ND8 lets in an eighth, which is 3 stops, and one stop halves the light. ND64 is 6 stops and ND1000 is 10. Some filters carry another number for the same thing, and 0.9 means ND8."
+		},
+		{
+			"q": "Can a photo editor replace a polarising filter?",
+			"a": "Only in part. Canon says that no program can repeat what a polariser does, above all with reflections. A sky can be darkened later with a mask ([local edits](handbook:local-edits)) if its bright parts still hold detail."
+		},
+		{
+			"q": "Is it safe to look at the sun through an ND filter?",
+			"a": "No, looking at the sun through a dark photo filter is not safe. It may let infrared and ultraviolet light through, and your eyes hardly see that light or do not see it at all. A dark view does not mean that the eye is protected."
+		}
+	]
+}

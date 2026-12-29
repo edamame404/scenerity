@@ -18,6 +18,8 @@ Dans les deux cas, vous pouvez régler à l’avance la mise au point sur une di
 
 **Passer inaperçu.** Les gens continuent ce qu’ils faisaient. Pour débuter, la photographe de l’article de Fujifilm suggère de se tenir plus loin, de chercher la géométrie ou de montrer les gens comme des formes sombres. Si les gens deviennent nerveux, dit National Geographic, demandez ou passez votre chemin.
 
+[[paris]]
+
 La loi est une question à part, et elle varie selon les pays. [Photographier des inconnus](handbook:photographing-strangers) résume certains des textes.
 
 ## Au-delà de la vue la plus connue
@@ -43,6 +45,8 @@ Quelque chose de proche et quelque chose de lointain donnent aussi de la [profon
 - Demander met en général fin au moment spontané.
 - Passer inaperçu signifie que la personne n’a pas eu son mot à dire.
 - Laisser de côté la vue bien connue peut rendre le lieu plus difficile à reconnaître.
+
+[[winter]]
 
 ## Ce que l’on en sait
 

@@ -1,5 +1,5 @@
 {
-	"_source": "1816ef6a307f",
+	"_source": "cb7b720c0753",
 	"title": "Regra dos terços",
 	"summary": "Duas linhas na horizontal e duas na vertical dividem o quadro em nove partes iguais, e o assunto fica em uma linha ou onde duas linhas se cruzam.",
 	"figures.swan.steps.0.label": "Terços",
@@ -19,5 +19,7 @@
 	"figures.leaf.steps.2.alt": "A mesma folha no meio de um corte do mesmo tamanho, dentro da parte central da grade.",
 	"figures.leaf.steps.2.note": "A mesma quantidade de água de cada lado.",
 	"figures.leaf.edit": "dois cortes da mesma foto, do mesmo tamanho. Cada um conserva 30% da foto publicada.",
-	"figures.leaf.caption": "Uma folha em três lugares. Entre os dois cortes, só o lugar da folha muda; o tamanho dela continua o mesmo."
+	"figures.leaf.caption": "Uma folha em três lugares. Entre os dois cortes, só o lugar da folha muda; o tamanho dela continua o mesmo.",
+	"figures.smith.alt": "Parte de uma página impressa antiga, em inglês. Um retângulo desenhado marca, na primeira linha, as palavras Rule of thirds, ou seja, regra dos terços.",
+	"figures.smith.caption": "Parte da página 16 do livro de Smith, Remarks on Rural Scenery. Na primeira linha, ele dá o nome da regra, Rule of thirds, e acrescenta “se me for permitido chamá-la assim”. Mais abaixo, ele dá ao céu cerca de dois terços de uma paisagem, ou cerca de um terço."
 }

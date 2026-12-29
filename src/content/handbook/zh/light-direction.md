@@ -31,6 +31,8 @@
 
 **光从下方来**（底光），情形就倒过来：朝下的面亮，影子往上走。在室外，这通常是地面或水面反射回来的光。在室内，可能是桌上的一支蜡烛或一块屏幕。约瑟夫·赖特（Joseph Wright）画过[一幅由一支蜡烛照亮的夜景](https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump)，蜡烛藏在桌上，周围围着人。
 
+[[candle]]
+
 **光从背后来**（逆光），你看到的那一面就在阴影里。不透光的东西可能变成一个深色的轮廓（剪影）。叶子、头发、薄布和水可能会透出光来，或者镶上一道亮边（轮廓光）。
 
 [[behind]]

@@ -1,0 +1,21 @@
+{
+	"_source": "d46d6052bd68",
+	"items": [
+		{
+			"q": "¿En qué se diferencian las luces altas y los blancos?",
+			"a": "El control de luces altas aclara u oscurece las partes claras de una foto, como las nubes. El de blancos fija a partir de dónde las partes más claras pasan a ser blanco puro, y el blanco puro no guarda ningún detalle. Sombras y negros hacen lo mismo en el extremo oscuro. Los nombres y el sentido del movimiento cambian de un programa a otro."
+		},
+		{
+			"q": "¿Cómo aclaro una foto oscura?",
+			"a": "Sube el control de exposición para aclarar toda la foto, o el de sombras para aclarar solo sus partes oscuras. Con más exposición, los sitios claros pueden llegar al blanco y perder el detalle. Con las sombras más claras, la foto parece más plana y se ve más ruido. Para aclarar una sola cosa están las [ediciones por zonas](handbook:local-edits)."
+		},
+		{
+			"q": "¿Por qué sale grano en mi foto cuando aclaro las sombras?",
+			"a": "Las motas (ruido) ya estaban en las partes oscuras, demasiado oscuras para notarse, y al aclarar las sombras se hacen visibles. También pueden aparecer franjas (bandas). Un [archivo RAW](handbook:raw-and-jpeg) suele tener más margen para estos cambios que un JPEG. Las motas se pueden suavizar después, y con ellas puede irse algo de textura fina ([ruido y grano](handbook:noise-reduction-and-grain))."
+		},
+		{
+			"q": "¿Se puede recuperar el detalle de un cielo que salió blanco?",
+			"a": "El blanco puro no guarda ningún detalle, así que al oscurecerlo queda un gris uniforme. Si el cielo es muy claro y no ha llegado al blanco puro, bajar las luces altas puede mostrar algo más de las nubes. Un archivo RAW suele dejar más margen para esto que un JPEG. El [histograma](handbook:histogram-and-clipping) muestra si una parte de la foto ha pasado a ser blanco puro."
+		}
+	]
+}

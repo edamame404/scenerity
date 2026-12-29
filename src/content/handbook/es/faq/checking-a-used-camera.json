@@ -1,0 +1,25 @@
+{
+	"_source": "fc69cb950f08",
+	"items": [
+		{
+			"q": "¿Cuántos disparos son demasiados en una cámara de segunda mano?",
+			"a": "No hemos encontrado ningún texto de un fabricante que dé un número así, y no recogemos las cifras de tiendas y sitios de fotografía. El propio contador puede ser inexacto: el manual de la Fujifilm X-HF1 llama aproximado a su número, porque también puede subir al apagar la cámara o al ver las fotos. Algunas cámaras no muestran ningún contador. Hacer fotos de prueba y probar todos los botones muestra el estado de esa cámara en concreto."
+		},
+		{
+			"q": "¿Cómo sé si todavía funciona una cámara antigua de la familia?",
+			"a": "Asegúrate primero de que no haya película dentro, porque se estropearía al abrir la tapa trasera. Después busca costras en el compartimento de la pila, ilumina el objetivo con una linterna y compara el ajuste de 1 segundo con tu reloj. Abre la tapa trasera y dispara a varias velocidades para ver moverse el obturador. Algunos fallos solo se ven en la película, así que la última prueba es [un primer carrete](handbook:first-roll)."
+		},
+		{
+			"q": "¿Es un problema que haya polvo dentro de un objetivo usado?",
+			"a": "Un poco de polvo le parece bien al vendedor Japan Camera Hunter, que rechaza los objetivos con moho. El [moho](handbook:camera-care) crece sobre el cristal en forma de hilos finos. Un velo lechoso también puede ser simple suciedad por fuera. Ilumina el objetivo con una linterna pequeña para ver qué hay."
+		},
+		{
+			"q": "¿Vale la pena reparar una cámara analógica antigua?",
+			"a": "Depende del fallo y de lo que la cámara signifique para ti, porque una reparación puede costar más que la cámara. Un taller puede darte antes un precio. Algunos fallos son baratos de arreglar: iFixit cambió la espuma que impide que entre la luz en una Olympus OM-2n con una lámina de unos 7 euros. El aceite en las láminas de la abertura puede ser señal de una reparación mayor."
+		},
+		{
+			"q": "¿Qué es la costra que hay en el compartimento de la pila de una cámara vieja?",
+			"a": "Lo más probable es que sean restos de una pila que perdió líquido. No la toques con la piel y mantenla lejos de los ojos. Philips dice que, si la tocas, te laves enseguida con agua y jabón, y que acudas al médico de inmediato si entra en un ojo o si alguien la traga. Pregunta al vendedor si la cámara todavía funciona con una pila nueva."
+		}
+	]
+}

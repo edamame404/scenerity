@@ -1,0 +1,25 @@
+{
+	"_source": "3edda1cd904a",
+	"items": [
+		{
+			"q": "Como saber se exagerei nas cores de uma foto?",
+			"a": "Olhe primeiro para a cor mais forte: quando ela chega ao limite do que o arquivo consegue guardar, as dobras e as marcas dentro dela se fundem em uma mancha lisa. Coisas cinzentas, como pedra ou nuvens, também mostram isso, porque os tons fracos de cor que elas têm ficam mais fortes. O gosto é outra questão. Em um estudo de 1995, do qual só o resumo foi lido, as pessoas preferiram as imagens mais coloridas, embora elas lhes parecessem um tanto artificiais."
+		},
+		{
+			"q": "Como mudar só uma cor em uma foto?",
+			"a": "Muitos programas têm controles separados para vermelhos, amarelos, verdes, azuis e outros grupos de cores, cada um com matiz, saturação e luminosidade. O programa escolhe pela cor e não sabe o que é cada coisa, então uma mudança nos vermelhos atinge também um rosto ou uma parede de tijolos. Para limitar a mudança a uma coisa só, você precisa de uma máscara ([edições com máscara](handbook:local-edits))."
+		},
+		{
+			"q": "Como deixar as cores mais fortes sem alterar o tom da pele?",
+			"a": "Alguns programas têm um ajuste para isso: o NX Studio, da Nikon, pode deixar as cores mais fortes e não mexer nos tons de pele. A pele contém vermelhos e amarelos, por isso, sem um ajuste assim, ela muda junto com essas cores. Você também pode aumentar só outro grupo, como os azuis, ou limitar a mudança a uma área com uma [máscara](handbook:local-edits)."
+		},
+		{
+			"q": "Por que o preset fica diferente na minha foto?",
+			"a": "Um preset (predefinição) é um conjunto de ajustes salvos, e a sua foto tem luz e cores próprias. Os mesmos ajustes podem dar um resultado em uma foto ensolarada e outro em uma feita dentro de casa. Isso se vê bem nas coisas brancas e cinzentas, porque cores mais fortes também realçam os tons fracos que há nelas."
+		},
+		{
+			"q": "O que é color grading?",
+			"a": "Color grading é dar uma tonalidade às partes escuras de uma foto e outra às partes claras, por exemplo, azul nas sombras e amarelada nos realces. [Curvas](handbook:curves-and-contrast) separadas para o vermelho, o verde e o azul também conseguem fazer isso. Se você levanta a linha do azul na ponta escura, as sombras ficam azuladas."
+		}
+	]
+}

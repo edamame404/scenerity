@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "Is iCloud a backup of my photos?",
+      "a": "Only in part, because iCloud Photos keeps a copy online and also repeats what you delete. A photo removed on one device disappears from all of them and from iCloud. [Apple itself](https://support.apple.com/en-us/108782) advises keeping backup copies of your library. A copy on a separate disk is not touched when you delete a photo on the phone."
+    },
+    {
+      "q": "How do I get back a photo that I deleted by accident?",
+      "a": "With iCloud Photos, open the Recently Deleted folder in the Photos app, where a photo stays for 30 days. After that Apple deletes it for good. If you have a second copy on a disk or in another place, copy it back from there. Other services have their own rules, which were not checked here."
+    },
+    {
+      "q": "Is one external hard drive enough for my photos?",
+      "a": "The 3-2-1 rule asks for more than one drive: three copies, on two kinds of storage, with one of them outside your home. The reason is that different things go wrong with different places. A disk can break, and an online copy depends on the company and on your password. Opening a few photos from each copy now and then shows that it still works."
+    },
+    {
+      "q": "How do I name photo folders so that I find things later?",
+      "a": "Put the year first and then the event in words, for example \"2025 Rome gulls\". Sorted by name, such folders stand in order of years. The names of the people have to be written down as well, because the file stores the date and not who is in the picture. In a 2010 study 18 parents did not find the photo in 28 of 71 searches."
+    },
+    {
+      "q": "Why do my old negatives smell of vinegar?",
+      "a": "The smell means that the film base, the clear plastic that carries the picture, is breaking down. Heat and damp speed up the ageing of film. Keep such negatives apart from the others, in a cool and dry place. Film from about 1890 to 1950 may be of another kind, nitrate, which burns very easily, so ask an archive or a conservator about it."
+    }
+  ]
+}

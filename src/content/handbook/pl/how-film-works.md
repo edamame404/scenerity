@@ -38,6 +38,8 @@ Klisza kolorowa ma trzy rodzaje warstw, jedna nad drugą. Jedna reaguje na świa
 
 Powszechnie przyjęte wyjaśnienie ukrytego obrazu pochodzi z pracy Ronalda Gurneya i Nevilla Motta z 1938 roku. W 1989 roku badacz z Fuji Photo Film opisał najmniejszą działającą drobinkę jako trzy lub cztery atomy. W tym samym artykule pokazano przekrój kolorowej kliszy negatywowej: 14 warstw na grubości około dwóch setnych milimetra.
 
+[[layers]]
+
 ## Co wypróbować
 
 - Chwyć wywołany negatyw za brzegi i obejrzyj go na tle białego ekranu. Znajdź niebo i najciemniejszy cień.

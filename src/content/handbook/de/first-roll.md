@@ -20,6 +20,8 @@ In dieser Reihenfolge:
 - Klappen Sie die kleine Kurbel am Knopf aus und drehen Sie sie langsam im Uhrzeigersinn, bis Sie leichten Widerstand spüren. So wird loser Film gestrafft.
 - Spannen Sie, drücken Sie den Auslöser und spannen Sie wieder, bis das Zählwerk 1 zeigt. Der Film, der im Licht lag, ist jetzt vorbeigezogen.
 
+[[loaded]]
+
 Stellen Sie danach an der Kamera die [Filmempfindlichkeit](handbook:film-speed) ein.
 
 ## Woran man sieht, dass der Film läuft

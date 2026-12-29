@@ -1,5 +1,5 @@
 {
-	"_source": "1816ef6a307f",
+	"_source": "cb7b720c0753",
 	"title": "Zasada trójpodziału",
 	"summary": "Dwie linie poziome i dwie pionowe dzielą kadr na dziewięć równych części, a główny motyw trafia na linię albo w miejsce, gdzie dwie linie się przecinają.",
 	"figures.swan.steps.0.label": "Trójpodział",
@@ -19,5 +19,7 @@
 	"figures.leaf.steps.2.alt": "Ten sam liść pośrodku przyciętego kadru tej samej wielkości, w środkowym polu siatki.",
 	"figures.leaf.steps.2.note": "Z każdej strony tyle samo wody.",
 	"figures.leaf.edit": "dwa przycięte kadry z tego samego zdjęcia, oba tej samej wielkości. Każdy zachowuje 30% opublikowanego zdjęcia.",
-	"figures.leaf.caption": "Jeden liść w trzech miejscach. Dwa przycięte kadry różnią się tylko położeniem liścia, jego wielkość jest ta sama."
+	"figures.leaf.caption": "Jeden liść w trzech miejscach. Dwa przycięte kadry różnią się tylko położeniem liścia, jego wielkość jest ta sama.",
+	"figures.smith.alt": "Fragment starej drukowanej strony po angielsku. Narysowana ramka zaznacza w pierwszym wierszu słowa Rule of thirds, czyli zasada trójpodziału.",
+	"figures.smith.caption": "Fragment strony 16 książki Smitha „Remarks on Rural Scenery”. W pierwszym wierszu autor podaje nazwę zasady, Rule of thirds, i dodaje: „jeśli wolno mi tak ją nazwać”. Niżej przeznacza na niebo około dwóch trzecich pejzażu albo około jednej trzeciej."
 }

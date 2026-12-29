@@ -10,6 +10,8 @@ The frame ends somewhere, and each thing near its edge ends up in one of three w
 
 **A clear cut.** The thing goes on outside the photo. It looks larger than the frame, and part of it is left to the imagination.
 
+[[moulin-rouge]]
+
 **A touch.** Two lines meet at one point or run together. It becomes harder to see whether the thing ends there or goes on. Some guides suggest avoiding this by moving the camera a little, up, down or to either side.
 
 [[gull]]

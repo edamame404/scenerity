@@ -1,0 +1,25 @@
+{
+	"_source": "6f1b7b19b670",
+	"items": [
+		{
+			"q": "Lentes radioativas são perigosas?",
+			"a": "As estimativas para o uso comum são baixas. Um museu da radiação dos Estados Unidos cita cerca de 0,007 milisievert por ano para um fotógrafo médio com uma lente de tório, e a dose média de todas as fontes nos Estados Unidos é de 6,2 milisieverts por ano. A principal preocupação do museu é esse vidro perto do olho, então não use a lente como lupa nem como ocular."
+		},
+		{
+			"q": "O adaptador de lente piora as fotos?",
+			"a": "Um anel simples não tem vidro, então não põe nada no caminho da luz. A espessura dele importa: se ele for grosso demais por um fio de cabelo, as coisas distantes continuam sem nitidez. Alguns adaptadores têm lentes próprias, para câmeras em que um anel simples não alcança o foco distante. A Wikipédia observa que esse vidro custa mais e pode diminuir a qualidade da imagem."
+		},
+		{
+			"q": "Lentes antigas de filme servem em uma DSLR?",
+			"a": "Algumas servem, e quem decide é a distância de flange: o espaço entre o anel de metal da câmera, onde a lente se encaixa, e o sensor. O número maior precisa ser o da lente. Uma lente M42 (45,46 mm) deixa cerca de 1,5 mm para um anel em uma câmera Canon EF (44 mm). Em uma câmera Nikon F (46,5 mm), ela ficaria longe demais, e com um anel simples as coisas distantes continuariam sem nitidez."
+		},
+		{
+			"q": "Por que a câmera não tira foto com uma lente antiga?",
+			"a": "A câmera pode entender que não há nenhuma lente. Um anel adaptador simples não tem contatos elétricos, então nada informa a câmera sobre a lente. A Fujifilm X-T3 tem um ajuste no menu chamado “Shoot without lens” (fotografar sem lente), que permite a ela fazer fotos nesse estado. Em outras câmeras, procure um item parecido no manual."
+		},
+		{
+			"q": "Por que a minha lente antiga ficou amarela ou marrom?",
+			"a": "Uma causa possível é o tório no vidro, um metal levemente radioativo que alguns fabricantes usaram mais ou menos dos anos 1950 aos 1980. A radiação dele escurece o vidro com os anos, e passa menos luz. Segundo a [Wikipédia](https://en.wikipedia.org/wiki/Thoriated_glass), um tratamento com luz ou calor talvez possa reverter a mudança."
+		}
+	]
+}

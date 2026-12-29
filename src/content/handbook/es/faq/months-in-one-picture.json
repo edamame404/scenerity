@@ -1,0 +1,25 @@
+{
+	"_source": "0a5560644180",
+	"items": [
+		{
+			"q": "¿Hay que revelar el papel de una solarigrafía?",
+			"a": "No, la imagen ya está en el papel cuando abres la lata. Es un negativo y no está fijado, así que la luz lo sigue oscureciendo. Abre la lata con luz tenue, escanea la hoja en un escáner plano e invierte el archivo. Después guarda la hoja a oscuras."
+		},
+		{
+			"q": "¿Cuál es la foto con la exposición más larga de la historia?",
+			"a": "La más larga que conocemos duró ocho años y un mes. Regina Valkenborgh colocó una lata de cerveza con papel fotográfico en el observatorio de una universidad en 2012, y quedó olvidada hasta 2020. La [Universidad de Hertfordshire](https://web.archive.org/web/20210308/https://www.herts.ac.uk/about-us/media-centre/news/2020/longest-known-exposure-photograph-ever-captured-using-a-beer-can) contó en ella 2953 arcos del sol y escribió que se considera la más larga que se haya hecho."
+		},
+		{
+			"q": "¿Por qué salen colores en una solarigrafía si el papel es en blanco y negro?",
+			"a": "El papel se ha oscurecido por sí solo con la luz, sin revelador, y el tono que toma puede variar. Según [Wikipedia](https://en.wikipedia.org/wiki/Solarigraphy), depende del color de la luz, del papel, de la temperatura, de la humedad y de los cambios químicos durante la exposición."
+		},
+		{
+			"q": "¿Puedo dejar una cámara digital fuera para registrar el recorrido del sol?",
+			"a": "Eso puede dañar la cámara. El manual de la Canon PowerShot V10 dice que apuntar la cámara al sol puede dañar el sensor u otras piezas del interior. Una lata con un agujero diminuto no tiene un objetivo que concentre la luz del sol en un punto, así que puede mirar al sol durante meses."
+		},
+		{
+			"q": "¿Puedo dejar una lata de solarigrafía en un lugar público?",
+			"a": "Pide antes permiso a quien sea dueño del lugar. Una lata sellada puede preocupar a quien la encuentre, así que ayuda ponerle una etiqueta con tu contacto, y con tu propio balcón te ahorras la pregunta. La gente que pasa no aparece en la imagen, porque solo dejan rastro las cosas que están quietas durante toda la exposición."
+		}
+	]
+}

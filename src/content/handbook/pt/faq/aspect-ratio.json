@@ -1,0 +1,21 @@
+{
+	"_source": "47e660e1ff93",
+	"items": [
+		{
+			"q": "Qual é a diferença entre 3:2 e 4:3?",
+			"a": "Uma foto 3:2 é mais comprida: o lado maior tem uma vez e meia o comprimento do menor, e em 4:3 tem uma vez e um terço. 3:2 é o formato do filme de 35 mm e de muitos sensores de câmera. 4:3 é o formato da televisão dos primeiros tempos e de muitas câmeras compactas. Cortar uma foto 3:2 para 4:3 conserva 89% dela."
+		},
+		{
+			"q": "Qual é a proporção das fotos impressas?",
+			"a": "Depende do tamanho da impressão. Nos tamanhos comuns medidos em polegadas, uma foto de 4 por 6 (cerca de 10 por 15 cm) é 3:2, uma de 5 por 7 (cerca de 13 por 18 cm) é 7:5, e uma de 8 por 10 (cerca de 20 por 25 cm) é 5:4. Uma foto de outro formato é cortada na impressão ou ganha faixas vazias."
+		},
+		{
+			"q": "Virar a câmera é a mesma coisa que cortar a foto na vertical?",
+			"a": "Não, quando você vira a câmera, o sensor inteiro (a parte que registra a imagem) é usado, e nenhum pixel se perde. Recortar um quadro vertical 4:5 de uma foto horizontal 3:2 deixa só cerca de metade dela. Uma foto na vertical também pega mais do que está em cima e embaixo."
+		},
+		{
+			"q": "Por que o site corta uma parte da minha foto?",
+			"a": "Os lugares onde se mostram fotos muitas vezes têm um formato próprio, e ali uma foto de outro formato é cortada ou ganha faixas vazias. Se você [cortar](handbook:cropping) a foto nesse formato antes de enviá-la, é você quem escolhe a parte que fica de fora."
+		}
+	]
+}

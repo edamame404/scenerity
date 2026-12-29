@@ -22,9 +22,13 @@ Ten sam czas może zatrzymać jedną rzecz, a rozmazać inną. Ślad jest dłuż
 
 **Podążanie za motywem (panoramowanie).** Obracaj aparat za rowerzystą, gdy migawka jest otwarta. Rowerzysta zachowuje część szczegółów, a tło zamienia się w smugi. Czas zależy od prędkości: dla samochodu wyścigowego może wystarczyć około 1/250, a dla biegacza może być potrzebne około 1/40.
 
+[[cyclist]]
+
 **Celowe poruszenie (intentional camera movement, ICM).** Podczas robienia zdjęcia zamachnij się aparatem, obróć go albo nim potrząśnij. Drzewa stają się pasami, a lampy rysują linie. Często używa się czasów od 1/20 do 1/2.
 
-O żadnym zdjęciu na tej stronie nie wiadomo, żeby powstało jednym z tych sposobów. Następne jest bliskie podążaniu za motywem: aparat i lusterko jadą razem.
+[[bluebells]]
+
+Następne zdjęcie, zrobione przez autorkę tej strony, jest bliskie podążaniu za motywem: aparat i lusterko jadą razem.
 
 [[mirror]]
 

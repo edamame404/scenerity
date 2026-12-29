@@ -1,0 +1,21 @@
+{
+	"_source": "1d0f8bb8819d",
+	"items": [
+		{
+			"q": "Wie erkenne ich auf einem Foto, ob eine Spirale gleichmäßig ist oder wächst?",
+			"a": "Schauen Sie auf die Abstände zwischen den Windungen entlang einer geraden Linie vom Mittelpunkt aus. Bei einer gleichmäßigen (archimedischen) Spirale, etwa einem aufgerollten Teppich, bleiben die Abstände gleich. Bei einer wachsenden (logarithmischen) ist jede Windung um denselben Faktor weiter als die vorige. Um das zu prüfen, brauchen Sie mehr als zwei volle Windungen im Bild."
+		},
+		{
+			"q": "Ist eine Wendeltreppe wirklich eine Spirale?",
+			"a": "Genau genommen nicht: Sie ist eine Helix, die Kurve einer Sprungfeder, weil sie ansteigt, während sie sich dreht. In der Mathematik ist eine Spirale flach, und [eine so gebaute Treppe](https://en.wikipedia.org/wiki/Spiral_stairs) würde zum Steigen nichts taugen. Auf einem Foto genau entlang der Mitte wird die Treppe tatsächlich zu einer echten, flachen Spirale, weil die ferneren Windungen kleiner aussehen."
+		},
+		{
+			"q": "Wie fotografiere ich eine Wendeltreppe so, dass man die Spirale sieht?",
+			"a": "Die Spirale zeigt sich, wenn die Kamera genau entlang der Mitte der Treppe schaut, vom Boden nach oben oder von oben nach unten. Ein Schritt zur Seite macht die Kurve ungleichmäßig und kann einen Teil davon verdecken. Für diese Ansicht muss man sich oft auf den Boden legen oder über ein Geländer lehnen."
+		},
+		{
+			"q": "Welche Spiralen finden Menschen am schönsten?",
+			"a": "Die Geschmäcker gehen auseinander, und keine Art lag vorn. Als [118 Menschen gezeichnete Spiralen bewerteten](https://pmc.ncbi.nlm.nih.gov/articles/PMC12328553/), bevorzugten 33 gleichmäßige, 45 goldene und andere schnell wachsende, und 40 machten weniger Unterschied zwischen ihnen. Das waren bloße Linien auf weißem Grund. Zu Fotos von echten Spiralen wurde keine Studie gefunden."
+		}
+	]
+}

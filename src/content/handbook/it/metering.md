@@ -1,6 +1,6 @@
 ## Che cos’è la misurazione dell’esposizione
 
-Prima dello scatto la fotocamera misura quanta luce arriva dalla scena (misurazione dell’esposizione). In base a questo decide quanto sarà chiara la foto. Un esposimetro semplice non sa che cosa ha davanti. Dà per scontato che la parte misurata sia un tono medio, né chiaro né scuro, e si regola di conseguenza.
+Prima dello scatto la fotocamera misura quanta luce arriva dalla scena (misurazione dell’esposizione). In base a questo decide quanto sarà chiara la foto, e la modalità di misurazione stabilisce quale parte della scena conta. Un esposimetro semplice non sa che cosa ha davanti. Dà per scontato che la parte misurata sia un tono medio, né chiaro né scuro, e si regola di conseguenza.
 
 Per molte scene funziona. Un cigno bianco e un cappotto nero non sono toni medi, quindi il calcolo può risultare sbagliato.
 

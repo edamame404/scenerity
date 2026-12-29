@@ -1,5 +1,5 @@
 {
-	"_source": "da7c3085cff4",
+	"_source": "e525451d5ecd",
 	"title": "Padrões, ritmo e textura",
 	"summary": "Formas repetidas podem encher um quadro por igual. Um elemento diferente quebra a fileira e atrai a atenção para si.",
 	"figures.dome.caption": "Cavidades quadradas em anéis, um anel acima do outro. No meio da foto, uma cavidade do anel completo mais baixo tem quase o dobro da largura de uma do anel completo mais alto. As fileiras também se curvam, e todas elas passam das bordas.",
@@ -24,5 +24,12 @@
 	"figures.ivy.caption": "A mesma parede com e sem uma quebra no padrão.",
 	"figures.bottle.caption": "Fileiras de frascos com quase a mesma forma. O que está no balcão também tem essa forma, mas fica separado das fileiras, parece maior e tem bordas mais nítidas que os frascos à esquerda.",
 	"figures.stump.caption": "Várias texturas lado a lado. O musgo é macio e fino, a madeira cortada tem linhas curvas e rachaduras, e a parte externa do toco é áspera. A grama atrás está desfocada, por isso a textura dela é mais fraca.",
-	"figures.mesh.caption": "Uma tela de janela é o tipo de coisa fina e regular que pode causar listras falsas. Nenhuma foi vista nesta foto em tamanho real. Se você notar faixas largas aqui, elas podem vir do modo como a sua tela reduz a imagem."
+	"figures.mesh.caption": "Uma tela de janela é o tipo de coisa fina e regular que pode causar listras falsas. Nenhuma foi vista nesta foto em tamanho real. Se você notar faixas largas aqui, elas podem vir do modo como a sua tela reduz a imagem.",
+	"figures.arranged.alt": "Uma foto antiga em tons de marrom de objetos de vidro em três prateleiras, diante de um fundo escuro. Há cinco peças na prateleira de cima e sete em cada uma das duas de baixo, todas separadas umas das outras.",
+	"figures.arranged.caption": "Objetos bem arrumados, um exemplo escolhido para este artigo. Cada prateleira tem uma peça no meio, e as peças à esquerda dela têm outras parecidas à direita. Esta foto não fazia parte do estudo.",
+	"figures.dots.items.0.label": "Simetria de espelho",
+	"figures.dots.items.0.alt": "Um disco branco com pontos cinza e pretos de vários tamanhos, onze de cada lado. Os pontos da direita são a imagem espelhada dos pontos da esquerda.",
+	"figures.dots.items.1.label": "Simples repetição",
+	"figures.dots.items.1.alt": "O mesmo tipo de disco branco. À esquerda há uma coluna sinuosa de onze pontos cinza e pretos, e à direita aparece de novo a mesma coluna, voltada para o mesmo lado.",
+	"figures.dots.caption": "Dois dos padrões mostrados na revisão, redesenhados para este artigo. Em um, a metade direita espelha a esquerda; no outro, o mesmo grupo de pontos aparece duas vezes, lado a lado. A revisão os chama de reflexão (reflection) e translação (translation)."
 }

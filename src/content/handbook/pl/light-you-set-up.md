@@ -63,6 +63,8 @@ Okna nie da się przesunąć, więc przemieszczają się motyw i aparat. Obróć
 
 Rady bywają różne. Poradnik Fujifilm rozjaśnia ciemną stronę twarzy białym kartonem albo folią. [Fotograf na stronie Nikona](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/using-shadows-and-light-in-your-photographs) korzysta tylko ze światła z okna, ustawia ekspozycję na nie i zostawia cienie jako kontrast.
 
+[[window]]
+
 ## Biały karton
 
 Trzymaj biały karton po stronie przeciwnej do lampy, tuż poza kadrem. Łapie część światła i odsyła ją w cienie. Im bliżej, tym mocniej je rozjaśnia. Z naszych obliczeń dla równo oświetlonego kartonu 42 na 59 centymetrów, zwróconego do motywu, wynika, że w porównaniu z miejscem tuż przy kartonie dociera tyle światła:

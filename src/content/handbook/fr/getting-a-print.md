@@ -18,6 +18,8 @@ Un laboratoire, WhiteWall, indique 300 pixels par pouce pour regarder de près.
 
 **De l’imprimerie.** Une presse imprime les images en rangées de points. Une règle courante demande jusqu’à deux pixels par rangée : 150 rangées par pouce mènent donc à 300. Sur un forum d’Adobe, des utilisateurs parlent de un et demi à deux.
 
+[[dots]]
+
 ## Ce qui se passe aux bords
 
 Pour éviter un liseré blanc, un laboratoire peut imprimer la photo un peu plus grande que le papier ou couper le tirage terminé (rognage). WHCC agrandit les tirages photographiques de 2 %. Il suggère de garder les choses importantes à un quart de pouce du bord, environ 6 mm, sur les tirages non montés jusqu’à 8 × 10 pouces, et davantage sur les tirages plus grands ou montés. FinerWorks essaie de limiter la partie coupée à environ un huitième de pouce, 3 mm.

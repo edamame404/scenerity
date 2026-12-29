@@ -22,7 +22,9 @@ Au milieu de l’image, l’espace est le même des deux côtés. Près d’un b
 
 ## Ce que les études ont trouvé
 
-Le nom remonte à 1797, quand John Thomas Smith a décrit le partage d’un paysage en un tiers et deux tiers. Il parlait de surfaces, comme le ciel et la terre. En 1845, George Field lui a répondu que cela « ne fournit pas une loi générale ».
+Le nom remonte à 1797, quand John Thomas Smith a décrit le partage d’un paysage en un tiers et deux tiers. Il a commencé par l’ombre et la lumière, puis il a appliqué la même proportion aux lignes d’un tableau, avec le ciel, l’eau et la terre comme exemples. Il la conseillait aussi pour la forme et la couleur. En 1845, George Field a écrit dans un livre sur la couleur que cela « ne fournit pas une loi générale ».
+
+[[smith]]
 
 [Des chercheurs de Berkeley](https://doi.org/10.1167/14.10.367) ont demandé à des personnes de choisir entre des images d’un seul objet, placé à différents endroits. Les intersections n’étaient pas les préférées. La place préférée était le centre, pour chacun des objets testés. Quand un objet était décentré, les gens préféraient qu’il soit tourné vers l’intérieur du cadre. Dans [un test de 2023](https://fanglue.github.io/papers/AsiaPoster.pdf) avec des photos d’un seul objet, 117 personnes ont comparé le milieu à deux emplacements sur les tiers, et dans 64 % des réponses, c’est le milieu qui a été jugé le plus agréable.
 

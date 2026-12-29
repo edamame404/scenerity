@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "In what order do I edit a photo?",
+			"a": "One way goes from large to small: crop, brightness, the colour of the light (white balance), then single colours, single parts and sharpness. You can also start with colour or crop at the very end. In programs that keep a list of changes, the program often decides itself in which order they are applied. No study was found that asked whether people prefer one order over another."
+		},
+		{
+			"q": "How do I get back to the original photo?",
+			"a": "In a program that saves a list of changes, the original is still there, and you can take the changes out again. Photos on a Mac has a command for this, Revert to Original. If a program writes the changes into the picture itself, you need a copy made before the first change."
+		},
+		{
+			"q": "Why don't I see my edits in another program?",
+			"a": "The changes are often stored as a list beside the photo or in the program's own library, and another program may not understand that list. The original file has stayed as it was. To show the result elsewhere, save a finished picture ([export](handbook:export))."
+		},
+		{
+			"q": "Does noise reduction come before or after sharpening?",
+			"a": "An online textbook on an MIT site puts noise removal first, because sharpening strengthens any noise that is left. In our own test the differences between specks in the clouds came out almost three times as strong when sharpening came after the added grain as when it came before. In programs with a list of changes, the program often sets the order itself."
+		},
+		{
+			"q": "Why do copied edits look different on another photo?",
+			"a": "Because the other photo may be darker or brighter, the same changes act on it differently. In our example, the list made for one photo turned about 11 percent of it almost pure white, and about 3 percent of another photo. Some changes may also stay behind: Photos on a Mac does not copy the crop, and darktable leaves out white balance unless you choose it."
+		}
+	]
+}

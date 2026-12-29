@@ -1,0 +1,21 @@
+{
+	"_source": "19ac1a01c120",
+	"items": [
+		{
+			"q": "Jak przyciemnić samo niebo na zdjęciu?",
+			"a": "Nałóż gradient, który u góry działa mocno, a w stronę horyzontu zanika, albo użyj maski, która obejmuje tylko niebo. Gradient przyciemnia też wszystko, co wystaje ponad horyzont, na przykład czubki drzew. Maska może biec wzdłuż ich obrysu, ale obrysowanie gałęzi i liści zajmuje dużo czasu, a automatyczna maska może część z nich pominąć."
+		},
+		{
+			"q": "Co to jest dodge and burn?",
+			"a": "Dodge to rozjaśnianie jednej części zdjęcia, a burn to jej ściemnianie. Słowa pochodzą z ciemni: przysłonięcie części odbitki przed światłem sprawiało, że zostawała jaśniejsza, a doświetlenie jakiejś części ją przyciemniało. W programie do obróbki to samo robi maska z jaśniejszym lub ciemniejszym ustawieniem."
+		},
+		{
+			"q": "Czy da się poznać, że zdjęcie było przerabiane?",
+			"a": "Czasami. W badaniu internetowym 707 osób mówiło, czy zdjęcia prawdziwych scen zostały zmienione, i miało rację przy 66% zdjęć, a zgadywanie dałoby 50%. W laboratorium 120 osób porównywało zdjęcie ze zmienioną kopią i wiedziało, na który przedmiot patrzeć. Zmiana tego przedmiotu o mniej więcej ćwierć stopnia wystarczała, żeby trzy odpowiedzi na cztery były prawidłowe (jeden stopień to dwa razy więcej albo dwa razy mniej światła)."
+		},
+		{
+			"q": "Czy da się usunąć ze zdjęcia człowieka albo przewód?",
+			"a": "Można je zakryć narzędziem do retuszu, a program wypełnia wtedy to miejsce czymś, czego aparat tam nie zapisał. Dla zdjęć pokazywanych jako dokument mogą obowiązywać zasady. Konkurs World Press Photo zezwala na usuwanie kurzu z matrycy, a usuwanie drobnych przedmiotów, cieni lub znamion na ciele uznaje za manipulację."
+		}
+	]
+}

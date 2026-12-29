@@ -6,7 +6,7 @@ import { getEntry, type CollectionEntry } from 'astro:content';
 import { langOf, langInfo, href } from '../../i18n';
 import { albumWords, photoWords } from '../../album-words';
 import { orderPhotos, photoMeta } from '../../lib';
-import { FREE, hbWords, picture, settingsOf, workOf, type Said, type Shape } from '../../lib/handbook';
+import { FREE, hbWords, licenceUrl, picture, settingsOf, workOf, type Said, type Shape } from '../../lib/handbook';
 interface Props { id: string; figure: CollectionEntry<'handbook'>['data']['figures'][string]; eager?: boolean }
 const { id, figure: f, eager = false } = Astro.props;
 const lang = langOf(Astro.url.pathname), W = hbWords(lang);
@@ -19,16 +19,16 @@ const ratio = (ref: string) => { const p = picture(ref); return p.w / p.h; };
 if (f.kind === 'compare' && Math.abs(ratio(f.before.image) - ratio(f.after.image)) > 0.01) throw new Error(`Handbook figure "${id}": both versions of a comparison need the same shape`);
 // who took what with what: the album says the camera, the lens and the film, the file says the settings if it kept them
 const all = await Promise.all([...new Set(shots.map((s) => picture(s.image).photo))].map(async (ref) => {
-	if (ref.startsWith('work:')) { const k = workOf(ref), say = (v: string | number | Said) => (typeof v === 'object' ? v[lang] : v); return { url: k.url, album: '', caption: [k.by, k.title, k.year].map(say).join(lang === 'zh' ? '，' : lang === 'ja' ? '、' : ', '), gear: `${say(k.credit)}${stop}${k.licence === FREE.en ? FREE[lang] : k.licence}` }; }
+	if (ref.startsWith('work:')) { const k = workOf(ref), say = (v: string | number | Said) => (typeof v === 'object' ? v[lang] : v); return { url: k.url, album: '', caption: [k.by, k.title, k.year].map(say).join(lang === 'zh' ? '，' : lang === 'ja' ? '、' : ', '), gear: say(k.credit), terms: k.licence === FREE.en ? FREE[lang] : say(k.licence), at: typeof k.licence === 'string' && k.licence.startsWith('CC') ? licenceUrl(k.licence) : '' }; }
 	const read = settingsOf(ref), s = read?.aperture ? read : undefined;
 	const mm = lang === 'uk' ? 'мм' : 'mm', sec = lang === 'uk' ? 'с' : 's';
 	const values = s ? [s.aperture, s.shutter && `${s.shutter}\u00a0${sec}`, s.iso && `ISO\u00a0${s.iso}`, s.focal && `${Number(s.focal).toLocaleString(tag)}\u00a0${mm}${s.focal35 ? ` (${W.eq.replace('{n}', String(s.focal35))})` : ''}`, s.compensation && W.ev.replace('{v}', `${s.compensation > 0 ? '+' : '−'}${Math.abs(s.compensation).toLocaleString(tag)}`)] : [read ? W.noSettings : W.unknown];
 	// a camera file that is in no album: its settings alone, after the names its versions have in this figure
-	if (ref.startsWith('shot:')) return { url: '', album: '', caption: shots.flatMap((x, i) => (picture(x.image).photo === ref ? [x.label?.[lang] ?? (f.kind === 'compare' ? [W.before, W.after][i] : '')] : [])).filter(Boolean).join(', '), gear: values.filter(Boolean).join(', ') + (read?.raw ? stop + W.raw : '') };
+	if (ref.startsWith('shot:')) return { url: '', album: '', terms: '', at: '', caption: shots.flatMap((x, i) => (picture(x.image).photo === ref ? [x.label?.[lang] ?? (f.kind === 'compare' ? [W.before, W.after][i] : '')] : [])).filter(Boolean).join(', '), gear: values.filter(Boolean).join(', ') + (read?.raw ? stop + W.raw : '') };
 	const [album, file] = ref.split('/');
 	const entry = (await getEntry('series', album))!, p = entry.data.photos.find((x) => x.file === file)!, m = photoMeta(entry.data, p);
 	return {
-		caption: photoWords(lang, album, p).caption, album: albumWords(lang, entry).title,
+		terms: '', at: '', caption: photoWords(lang, album, p).caption, album: albumWords(lang, entry).title,
 		url: href(lang, `/street-photography/${album}/#${orderPhotos(album, entry.data.photos).findIndex((x) => x.file === file) + 1}`),
 		gear: [m.camera.join(', '), ...(s ? [] : [m.lenses.length === 1 ? m.lenses[0] : '']), m.film.length === 1 ? m.film[0] : '', ...values].filter(Boolean).join(', ').replace(/^\p{Ll}/u, (c) => c.toLocaleUpperCase(tag)),   // it follows a full stop
 	};
@@ -41,7 +41,7 @@ const photos = all.filter((p) => p.url || same(p)[0] === p).map((p) => (p.url ? 
 	{(f.kind === 'photo') && <Pic image={f.image} alt={f.alt} draw={f.draw} eager={eager} />}
 	{f.kind === 'pair' && (
 		<div class="hb-pair" style={`grid-template-columns:${f.items.map((s) => `minmax(0, ${ratio(s.image).toFixed(4)}fr)`).join(' ')}`}>
-			{f.items.map((s) => <div><Pic image={s.image} alt={s.alt} draw={s.draw} eager={eager} sizes="(max-width: 960px) 60vw, 560px" />{s.label && <span class="hb-tag">{s.label[lang]}</span>}{s.note && <span class="hb-note">{s.note[lang]}</span>}</div>)}
+			{f.items.map((s) => <div><Pic image={s.image} alt={s.alt} draw={s.draw} eager={eager} sizes="(max-width: 440px) 240px, (max-width: 560px) 100vw, (max-width: 960px) 45vw, 450px" />{s.label && <span class="hb-tag">{s.label[lang]}</span>}{s.note && <span class="hb-note">{s.note[lang]}</span>}</div>)}
 		</div>
 	)}
 	{f.kind === 'steps' && (
@@ -50,7 +50,7 @@ const photos = all.filter((p) => p.url || same(p)[0] === p).map((p) => (p.url ? 
 				<legend>{W.pick}</legend>
 				{f.steps.map((s, i) => <label class="hb-chip"><input type="radio" name={`hb-${id}`} value={i} checked={i === 0} />{s.label[lang]}</label>)}
 			</fieldset>
-			{f.steps.map((s) => <div class="hb-step"><Pic image={s.image} alt={s.alt} draw={s.draw} eager={eager} />{s.note && <span class="hb-note">{s.note[lang]}</span>}</div>)}
+			{f.steps.map((s, i) => <div class="hb-step"><Pic image={s.image} alt={s.alt} draw={s.draw} eager={eager && i === 0} />{s.note && <span class="hb-note">{s.note[lang]}</span>}</div>)}
 		</>
 	)}
 	{f.kind === 'compare' && (
@@ -75,6 +75,6 @@ const photos = all.filter((p) => p.url || same(p)[0] === p).map((p) => (p.url ? 
 	<figcaption>
 		<p>{f.caption[lang]}</p>
 		{(f.edit || drawn) && <p class="hb-made">{f.edit && `${W.edited}${gap}${f.edit[lang]}`}{f.edit && drawn && gap}{drawn && W.drawn}</p>}
-		{photos.map((p) => <p class="hb-meta">{p.url ? <><a href={p.url}>{p.caption}</a>{stop}</> : photos.length > 1 && p.caption && `${p.caption}: `}{p.gear}{stop.trim()}</p>)}
+		{photos.map((p) => <p class="hb-meta">{p.url ? <><a href={p.url}>{p.caption}</a>{stop}</> : photos.length > 1 && p.caption && `${p.caption}: `}{p.url || (photos.length > 1 && p.caption) ? p.gear : p.gear.replace(/^\p{Ll}/u, (c) => c.toLocaleUpperCase(tag))}{p.terms && <>{stop}{p.at ? <a href={p.at} rel="license">{p.terms}</a> : p.terms}</>}{stop.trim()}</p>)}
 	</figcaption>
 </figure>

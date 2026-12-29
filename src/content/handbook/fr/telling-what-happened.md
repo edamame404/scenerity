@@ -2,6 +2,8 @@
 
 La photographie documentaire garde la trace de quelque chose qui a vraiment eu lieu, ou de l’aspect d’un lieu ou d’une vie. Un anniversaire compte, et une même rue pendant dix ans aussi. Plusieurs photos peuvent se partager le travail, et quelques mots disent ce qu’elles ne peuvent pas montrer.
 
+[[mill]]
+
 ## Large, moyen et proche
 
 [Trois tailles de vue](handbook:subject-size) répondent à trois questions. Une fiche de cours de l’université d’État de Géorgie, aux États-Unis, suggère de commencer un reportage photo par la vue large, parce qu’elle plante le décor.

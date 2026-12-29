@@ -1,0 +1,25 @@
+{
+	"_source": "13c150c2b6b1",
+	"items": [
+		{
+			"q": "Was ist der Unterschied zwischen Vollformat und APS-C?",
+			"a": "APS-C ist der kleinere Sensor. Vollformat ist etwa 36 × 24 mm groß, so groß wie ein Bild auf Kleinbildfilm (35 mm). Die Größe von APS-C hängt vom Hersteller ab: 23,5 × 15,6 mm in der Fujifilm X-T3 und etwa 22,2 × 14,8 mm in vielen Canon-Kameras. Der Sensor der X-T3 hat etwa 42 Prozent der Fläche von Vollformat. Was das mit dem Bildausschnitt macht, steht in [Entfernung und Brennweite](handbook:distance-and-focal-length)."
+		},
+		{
+			"q": "Warum heißt es 35-mm-Film, wenn das Bild 24 × 36 mm misst?",
+			"a": "Die 35 mm sind die Breite des ganzen Streifens, die Löcher mitgerechnet. Das Bild liegt zwischen den beiden Lochreihen und ist deshalb nur 24 mm hoch. In Längsrichtung des Streifens ist es 36 mm lang."
+		},
+		{
+			"q": "Wie viele Megapixel hat ein 35-mm-Film?",
+			"a": "Darauf gibt es keine einzelne Antwort. Roger Clark, der Bilder auf Film und digitale Bilder verglichen hat, nennt für den Diafilm Fujichrome Velvia etwa 10 bis 16 Megapixel und bezeichnet diese Zahlen als unscharf. Für andere Filme gelten andere Zahlen, die er in [seiner Zusammenfassung](https://clarkvision.com/articles/film.vs.digital.summary1/) vergleicht."
+		},
+		{
+			"q": "Wie viele Fotos macht eine Halbformatkamera mit einem Film?",
+			"a": "Etwa doppelt so viele, wie auf der Schachtel steht, denn auf den Platz eines Bildes passen zwei hochkant stehende von 18 × 24 mm. Bei einer Rolle mit 36 Bildern sind das etwa 72 (unsere Berechnung). Jedes Negativ hat die halbe Fläche. Für einen gleich großen Abzug wird es deshalb stärker vergrößert, und das Korn ist mehr zu sehen."
+		},
+		{
+			"q": "Ist ein digitaler Mittelformatsensor so groß wie Mittelformatfilm?",
+			"a": "Meist ist er kleiner. Ein verbreiteter Sensor misst 43,8 × 32,9 mm, etwa das 1,7-Fache der Fläche von Vollformat. Ein 6×6-Bild auf 120er-Film misst etwa 56 × 56 mm, das 3,6-Fache dieser Fläche."
+		}
+	]
+}

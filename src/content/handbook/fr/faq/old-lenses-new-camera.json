@@ -1,0 +1,25 @@
+{
+	"_source": "6f1b7b19b670",
+	"items": [
+		{
+			"q": "Les objectifs radioactifs sont-ils dangereux ?",
+			"a": "Les estimations pour un usage ordinaire sont basses. Un musée américain consacré à la radioactivité cite environ 0,007 millisievert par an pour un photographe moyen avec un objectif au thorium, alors que la dose moyenne, toutes sources confondues, est de 6,2 millisieverts par an aux États-Unis. La principale inquiétude du musée concerne ce verre tout près de l’œil : n’utilisez donc pas l’objectif comme loupe ni comme oculaire."
+		},
+		{
+			"q": "Une bague d’adaptation fait-elle baisser la qualité des photos ?",
+			"a": "Une bague simple ne contient pas de verre et ne met donc rien sur le trajet de la lumière. Son épaisseur compte : si elle est trop épaisse d’un cheveu, les choses lointaines restent floues. Certaines bagues ont leurs propres lentilles, pour les appareils sur lesquels une bague simple ne permet pas la mise au point au loin. Wikipédia note que ce verre coûte plus cher et peut faire baisser la qualité de l’image."
+		},
+		{
+			"q": "Peut-on monter de vieux objectifs argentiques sur un reflex numérique ?",
+			"a": "Certains, oui, et tout dépend du tirage mécanique, c’est-à-dire de l’espace entre l’anneau métallique de l’appareil, où se fixe l’objectif, et le capteur. Le tirage de l’objectif doit être le plus grand des deux. Un objectif M42 (45,46 mm) laisse environ 1,5 mm pour une bague sur un appareil Canon EF (44 mm). Sur un appareil Nikon F (46,5 mm), il se trouverait trop loin, et avec une bague simple les choses lointaines resteraient floues."
+		},
+		{
+			"q": "Pourquoi mon appareil ne déclenche-t-il pas avec un vieil objectif ?",
+			"a": "L’appareil croit peut-être qu’aucun objectif n’est monté. Une bague simple n’a pas de contacts électriques, et rien ne renseigne donc l’appareil sur l’objectif. Le Fujifilm X-T3 a dans son menu un réglage appelé « Shoot without lens » (photographier sans objectif), qui lui permet de prendre des photos dans cet état. Pour d’autres appareils, cherchez une option semblable dans le mode d’emploi."
+		},
+		{
+			"q": "Pourquoi mon vieil objectif a-t-il jauni ou bruni ?",
+			"a": "Une cause possible est le thorium contenu dans le verre, un métal légèrement radioactif que certains fabricants ont utilisé des années 1950 aux années 1980 environ. Son rayonnement assombrit le verre au fil des ans, et moins de lumière passe. Selon [Wikipédia](https://en.wikipedia.org/wiki/Thoriated_glass), un traitement par la lumière ou la chaleur pourrait inverser ce changement."
+		}
+	]
+}

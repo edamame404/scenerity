@@ -1,5 +1,5 @@
 {
-	"_source": "12a168feb0cd",
+	"_source": "c951fc8e02cf",
 	"title": "Velocidad de obturación y movimiento",
 	"summary": "Cuánto tiempo recoge luz la cámara. Un tiempo corto detiene el movimiento y deja entrar menos luz; con uno largo, las cosas que se mueven dejan una estela borrosa.",
 	"figures.birds.items.0.alt": "Una gaviota blanca vista de cerca contra un cielo gris. El ala más alejada es una mancha suave en la que no se separan las plumas, y las patas rojas tienen los bordes dobles. El ojo y el pico se distinguen mejor.",
@@ -19,5 +19,12 @@
 	"figures.pond.steps.2.note": "Los reflejos se han convertido en velos blancos. Las hojas de la derecha se movieron poco y conservan su contorno.",
 	"figures.pond.caption": "Un mismo estanque, fotografiado tres veces en seis segundos. Solo se cambió el tiempo, así que cada foto es también más clara que la anterior. El agua, el pez y el encuadre se movieron un poco entre una y otra.",
 	"figures.dog.caption": "Una sola foto, un mismo tiempo para todo lo que hay en ella. La cabeza sale movida hacia los lados, mientras que los rizos del pecho y de las patas delanteras todavía se distinguen.",
+	"figures.cyclist.alt": "Ciclista de carreras con el cuerpo muy inclinado sobre una bicicleta azul, de perfil. El casco, el maillot y el cuadro se ven nítidos, las piernas y las zapatillas salen movidas, y el muro y la carretera son franjas horizontales.",
+	"figures.cyclist.caption": "Ciclista de carreras a 1/35 de segundo, con la cámara girando para acompañar el movimiento. El casco, el maillot y el cuadro de la bicicleta conservan detalle. Las piernas, además, giran con los pedales, por eso salen movidas.",
+	"figures.bluebells.items.0.label": "Cámara quieta, 1/40 de segundo",
+	"figures.bluebells.items.0.alt": "Un bosque en primavera. Los troncos se alzan en una alfombra de flores azules y hojas verdes, y se distinguen flores sueltas.",
+	"figures.bluebells.items.1.label": "Cámara en movimiento, 1/13 de segundo",
+	"figures.bluebells.items.1.alt": "El mismo bosque dibujado con franjas verticales suaves. Los troncos son bandas anchas, y las flores y las hojas se han fundido en líneas finas azules y verdes.",
+	"figures.bluebells.caption": "Un mismo bosque, fotografiado dos veces en menos de un minuto. En la segunda foto la cámara se movió hacia arriba o hacia abajo mientras el obturador estaba abierto, y eso alargó las flores en líneas verticales. Además, el tiempo es unas tres veces más largo, y el encuadre cambia un poco.",
 	"figures.mirror.caption": "La cámara viaja con el coche, así que la carretera y el muro de la derecha se convierten en franjas, mientras que el retrovisor conserva su forma. La torre eléctrica y la señal de tráfico de la izquierda están más lejos y se desplazaron menos por el encuadre. Se distinguen las barras de la torre y el número de la señal."
 }

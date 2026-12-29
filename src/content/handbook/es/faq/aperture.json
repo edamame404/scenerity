@@ -1,0 +1,25 @@
+{
+	"_source": "b51fc174f522",
+	"items": [
+		{
+			"q": "¿Por qué un número f pequeño es una abertura grande?",
+			"a": "Porque el número dice cuántas veces cabe el ancho del orificio en la distancia focal, los milímetros del objetivo. Un orificio ancho cabe solo unas pocas veces, y uno estrecho, muchas. En un objetivo de 50 mm, f/2 es un orificio de 25 milímetros de ancho, y f/16, uno de unos 3 milímetros."
+		},
+		{
+			"q": "¿Cuánta luz más deja entrar f/2,8 que f/4?",
+			"a": "El doble. Los pasos completos habituales son f/1,4, f/2, f/2,8, f/4, f/5,6, f/8, f/11, f/16 y f/22, y cada uno deja entrar la mitad de luz que el anterior. De f/4 a f/8 hay dos pasos, así que la luz baja a la cuarta parte."
+		},
+		{
+			"q": "¿Cómo consigo que salgan rayos alrededor de una farola?",
+			"a": "Usa un orificio pequeño, como f/16, y mantén la farola enfocada. Cada borde recto del orificio produce dos rayos finos. Un objetivo con seis láminas da seis rayos, porque caen unos sobre otros por parejas, y uno con siete da catorce. De noche, un orificio pequeño necesita un tiempo largo, así que la cámara tiene que estar quieta."
+		},
+		{
+			"q": "¿Se puede cambiar la abertura en un móvil?",
+			"a": "En algunos teléfonos no, porque su objetivo tiene una sola abertura fija. El desenfoque que añade un teléfono en el modo retrato lo hace un programa y no tiene nada que ver con la abertura ([lo que un teléfono hace por su cuenta](handbook:what-a-phone-does)). Para aclarar u oscurecer la foto, un teléfono así cambia el tiempo y la ISO."
+		},
+		{
+			"q": "¿Por qué mi foto sale menos nítida a f/22?",
+			"a": "La luz se dispersa en el borde de un orificio muy pequeño y suaviza los detalles finos en toda la foto. Esto se llama difracción, y en un sensor pequeño se nota antes. Al mismo tiempo, queda dentro de la zona nítida una parte mayor de la escena. Aumentar la nitidez al editar puede compensar un poco esa pérdida."
+		}
+	]
+}

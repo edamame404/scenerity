@@ -2,13 +2,21 @@
 
 Les règles de la photographie sont des habitudes. Quelqu’un a remarqué qu’une certaine façon de faire donne souvent une image claire, l’a écrit, et d’autres l’ont répété. En 1869, Henry Peach Robinson disait aux photographes de ne pas mettre [l’horizon](handbook:horizon-placement) au milieu et appelait [le centre](handbook:centre) la partie la plus faible de l’image. Un manuel Kodak, lu ici dans un exemplaire de 1922, dit que l’appareil doit être tenu de niveau, pour que les bâtiments ne penchent pas.
 
+[[house]]
+
 Voici sept photographes qui ont laissé une telle habitude de côté. Seule la première de ces œuvres peut être montrée librement ici. Les autres s’ouvrent sur la page d’un musée ou des ayants droit du photographe.
 
 ## Faire une photo nette
 
-**Julia Margaret Cameron, Grande-Bretagne.** Son portrait de [Sir John Herschel](https://www.clevelandart.org/art/1996.345) date de 1867. Avec des modèles comme lui, elle voulait montrer « la grandeur de l’être intérieur » autant que le visage. Elle a écrit qu’elle cessait de [tourner l’objectif](handbook:manual-focus) quand la vue lui paraissait belle, alors que d’autres photographes insistaient pour une mise au point plus précise. Une revue de photographie se plaignait de sa « négligence », en pensant aussi aux taches sur ses tirages. Elle disait de ses premières images floues qu’elles étaient « un coup de chance », mais le même passage décrit un choix.
+**Julia Margaret Cameron, Grande-Bretagne.** Son portrait de [Sir John Herschel](https://www.clevelandart.org/art/1996.345) date de 1867. Avec des modèles comme lui, elle voulait montrer « la grandeur de l’être intérieur » autant que le visage. Elle a écrit qu’elle cessait de [tourner l’objectif](handbook:manual-focus) quand la vue lui paraissait belle, alors que d’autres photographes insistaient pour une mise au point plus précise.
 
 [[herschel]]
+
+Une revue de photographie se plaignait de sa « négligence », en pensant aussi aux taches sur ses tirages.
+
+[[sadness]]
+
+Elle disait de ses premières images floues qu’elles étaient « un coup de chance », mais le même passage décrit un choix.
 
 [[soft]]
 

@@ -1,0 +1,24 @@
+{
+	"items": [
+		{
+			"q": "Does every photo need a focal point?",
+			"a": "No, a pattern or a wide view can do without one. The focal point is the place people look at first, and without a single thing that stands out, different people tend to look in different places. With one clear subject, there is little doubt what the photo shows."
+		},
+		{
+			"q": "Can a photo have two subjects?",
+			"a": "Yes, a photo can have two subjects. Two things in one frame invite a comparison: the viewer may connect them, or look at one and miss the other. Leaving the second thing out makes the subject clearer, and what the second thing told about the place is gone."
+		},
+		{
+			"q": "What do people look at first in a photo?",
+			"a": "Faces are among the first things people look at. In one study, more than 80 percent of the time a face was among the first two places where people's eyes stopped (only its summary was read). In another study people also looked at text, animals, cars and hands, and the middle of the picture drew them strongly."
+		},
+		{
+			"q": "How can I find out where people look in my photo?",
+			"a": "Show the photo to someone for two seconds, hide it and ask what they saw. On your own you can half close your eyes, so that only the large differences in light and colour are left. There are also computer programs that guess such places and make them glow on a copy of the picture (an attention map)."
+		},
+		{
+			"q": "Does the eye go to the brightest part of a photo?",
+			"a": "Sometimes: a bright spot can draw the eye, though contrast explains only a part of where people look. In a study with 65 people, the places where their eyes stopped matched the parts of a photo that carried meaning more closely than the parts with strong contrast. No study was found that tested bright spots near the edge on their own."
+		}
+	]
+}

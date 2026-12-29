@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "q": "Is 150 pixels per inch enough for a large print?",
+      "a": "150 pixels per inch can be enough for a large print that people see from further away. One lab, Pro Lab, asks for 300 and calls 150 the practical minimum. WhiteWall names 200 for large prints on a wall. At twice the distance the eye tells apart half as many details, so missing fine detail shows less from across the room."
+    },
+    {
+      "q": "Does a print at 600 pixels per inch look sharper than one at 300?",
+      "a": "This is not settled, because no controlled test was found that compared photo prints at 300 and at 600. Ctein, a photographer who prints his own work, saw 300 as fuzzier, but from 600 to 900 nothing looked obviously sharper to him than his usual 450 to 500. He warns that the printer, the paper and the photo change the result. The gain also depends on how close you stand."
+    },
+    {
+      "q": "Can I send a raw file to a photo lab?",
+      "a": "One large lab, WhiteWall, does not take raw files. For prints ordered online it accepts JPG, HEIC and TIFF. A [raw file](handbook:raw-and-jpeg) first has to be opened in an editing program and saved in one of these formats. Other labs may have other lists, so look at the upload page of yours."
+    },
+    {
+      "q": "Can a small photo be enlarged into a poster?",
+      "a": "A small photo can be enlarged, and it then has fewer pixels for each inch of paper. WhiteWall warns that adding pixels in an ordinary editing program can make the picture blurry, and it points to programs built for enlarging. Another of its pages says that doubling the size, done by the lab, is often fine with a good file. A cut-out piece printed at the final size shows what to expect."
+    },
+    {
+      "q": "Why is part of my photo missing on the print?",
+      "a": "The lab probably cut the edges or printed the photo slightly larger than the paper, so that no white rim is left. WHCC, for example, enlarges photographic prints by 2 percent. Much more can go when the photo and the paper have different [shapes](handbook:aspect-ratio). Before you order, look for the lab's page about edges or ask how much it cuts."
+    }
+  ]
+}

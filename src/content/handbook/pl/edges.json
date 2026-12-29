@@ -1,5 +1,5 @@
 {
-	"_source": "c4aafff68986",
+	"_source": "31f981ce95be",
 	"title": "Krawędzie kadru",
 	"summary": "Rzecz może zostać cała, być ucięta albo tylko dotykać krawędzi. Artykuł pokazuje, co daje każda z tych możliwości. Zwykłe rady na ten temat to zwyczaj w nauczaniu i nie znaleziono testu, który by je sprawdzał.",
 	"figures.gondola.steps.0.label": "Miejsce",
@@ -13,6 +13,8 @@
 	"figures.gondola.steps.2.note": "Dachu nie ma. Nic nie pokazuje, jak daleko w górę sięga koło.",
 	"figures.gondola.edit": "trzy przycięte kadry tej samej wielkości, przesuwane krok po kroku w dół. Każdy zachowuje 41% opublikowanego zdjęcia.",
 	"figures.gondola.caption": "Zmienia się tylko miejsce przycięcia. Na wszystkich trzech dolna krawędź ucina koło.",
+	"figures.moulin-rouge.alt": "Namalowana sala taneczna w przyćmionym świetle. Wokół białego stołu siedzą mężczyźni w ciemnych kapeluszach i dwie kobiety. Przy prawej krawędzi, blisko widza, jest kobieta o żółtych włosach, niebieskozielonej twarzy i czerwonych ustach. Krawędź obrazu odcina jedną stronę jej twarzy i ciała.",
+	"figures.moulin-rouge.caption": "Prawa krawędź ucina twarz kobiety na pierwszym planie, artystki estradowej May Milton, a ludzie przy stole siedzą dalej od krawędzi. Później malarz albo jego marszand przyciął płótno, a do 1914 roku część z tą kobietą z powrotem dołączono.",
 	"figures.gull.items.0.label": "Jak na stronie",
 	"figures.gull.items.0.note": "Górna krawędź ucina oba skrzydła. Dziób i nogi są w kadrze.",
 	"figures.gull.items.1.label": "Następne zdjęcie",

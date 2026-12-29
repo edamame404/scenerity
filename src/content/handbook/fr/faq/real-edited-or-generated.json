@@ -1,0 +1,25 @@
+{
+	"_source": "d288d2dfd981",
+	"items": [
+		{
+			"q": "Comment reconnaître une image faite par une IA ?",
+			"a": "Souvent, on ne peut pas le dire rien qu’en regardant, même avec attention. Dans un [test avec plus de 50 000 personnes](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes), les images générées ont été reconnues dans 72 % des cas après une seconde et dans 80 % après dix. Les chercheurs citent des signes comme une peau cireuse ou des ombres incohérentes. Une deuxième façon est de chercher qui a publié l’image en premier."
+		},
+		{
+			"q": "Un logiciel peut-il détecter les images d’IA ?",
+			"a": "Les logiciels les laissent souvent passer, dit un [compte rendu de la Northwestern University](https://insight.kellogg.northwestern.edu/article/are-we-any-good-at-spotting-ai-fakes), surtout quand une image a ensuite été recadrée ou compressée. Certains appareils et programmes ajoutent au fichier un historique signé, qui peut dire si une IA est intervenue. Cet historique peut être supprimé, et un fichier qui n’en a pas n’est pas la preuve d’un faux."
+		},
+		{
+			"q": "Une photo retouchée est-elle un faux ?",
+			"a": "Cela dépend de ce qui a été modifié et de ce que promet l’image. L’agence de presse Associated Press accepte le recadrage et de petites modifications des tons, et elle refuse celles qui changent la scène de façon importante. Une image qui montre ouvertement qu’elle a été assemblée ne prétend pas rendre compte de ce qui était là. Une légende peut dire ce qui était là et ce que vous avez modifié."
+		},
+		{
+			"q": "Peut-on présenter une photo de téléphone à un concours de photo de presse ?",
+			"a": "World Press Photo accepte les photos de téléphone si elles ont été prises en mode standard. La [page du concours](https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation), lue en décembre 2026, exclut le HDR, le mode portrait et le panorama sur un téléphone, ainsi que les effets de lumière ajoutés par celui-ci. Les parties générées sont interdites, et l’agrandissement par IA aussi. D’autres concours ont leurs propres règles."
+		},
+		{
+			"q": "Faut-il signaler une image d’IA que l’on publie en ligne ?",
+			"a": "Dans l’UE, cela dépend de qui vous êtes et de ce que montre l’image. Depuis le 2 août 2026, une personne ou une organisation qui fabrique un hypertrucage (deepfake) avec une IA doit le dire, et la loi laisse de côté les activités personnelles et non professionnelles. Nous n’avons pas examiné où elles s’arrêtent, et nous n’avons lu ni les règles d’autres pays ni celles de chaque site web. Ceci n’est pas un conseil juridique."
+		}
+	]
+}

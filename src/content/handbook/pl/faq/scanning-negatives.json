@@ -1,0 +1,25 @@
+{
+	"_source": "3ee64bd82be3",
+	"items": [
+		{
+			"q": "Czy da się zeskanować negatywy telefonem?",
+			"a": "Tak, negatyw można sfotografować telefonem, choć w naszych źródłach nie ma testu, który by pokazał, jak dobry jest wynik. Sposób jest taki sam jak z aparatem: negatyw leży nad równomiernym światłem, fotografujesz go z bardzo bliska, a program odwraca jasne i ciemne. Na [blogu Biblioteki Kongresu](https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/) autor odpowiedział czytelnikowi w 2014 roku, że zdjęcia z telefonu mogą wystarczyć do szybkiego podglądu, ale nie jako trwała kopia najwyższej jakości."
+		},
+		{
+			"q": "Czy zwykłym skanerem płaskim da się skanować negatywy?",
+			"a": "Tylko jeśli ma lampę w pokrywie, tak żeby światło przechodziło przez kliszę. Taki skaner mieści kilka pasków naraz, a także większe klisze. W teście jednej ze stron internetowych płaski Epson V850 rozdzielał cienkie linie do około 2300 pikseli na cal, choć na pudełku podano 6400."
+		},
+		{
+			"q": "Czym różni się skan z laboratorium od domowego?",
+			"a": "Skan z laboratorium to dla ciebie najmniej pracy, a o jasności i kolorze najpierw decyduje laboratorium. W domu decydujesz ty, ale zajmuje to czas: w testach jednej ze stron internetowych skaner do klisz potrzebował na klatkę około 1,5 minuty, a płaski z usuwaniem kurzu około 2 godzin na kliszę z 36 klatkami. W teście na blogu, z dwoma negatywami, skany z aparatu i z laboratorium trudno było odróżnić, a tańszy skaner płaski dawał obraz mniej ostry."
+		},
+		{
+			"q": "Czy po zeskanowaniu negatywy są jeszcze potrzebne?",
+			"a": "Tak, jeśli bierzesz pod uwagę ponowne skanowanie zdjęcia albo zrobienie odbitki. [Harman, producent klisz](https://harmanphoto.co.uk/faq), nazywa negatywy fizycznym archiwum i radzi odbierać je z laboratorium bez względu na to, jakiej kliszy używasz. Plik ma rozmiar i kolory wybrane w dniu skanowania. Przy dotykaniu pasków Archiwa Narodowe USA radzą zakładać czyste rękawiczki i trzymać za krawędzie."
+		},
+		{
+			"q": "Jak usunąć kurz z negatywów przed skanowaniem?",
+			"a": "Użyj miękkiego pędzelka albo ręcznej gruszki, jak przy fotografiach radzą Archiwa Narodowe USA. Zalecają też czyste rękawiczki i trzymanie za krawędzie, a odradzają sprężone powietrze w puszce. Niektóre skanery znajdują kurz także za pomocą podczerwieni. Według firmy Epson nie działa to ze slajdami Kodachrome ani z kliszą czarno-białą, której obraz jest ze srebra."
+		}
+	]
+}

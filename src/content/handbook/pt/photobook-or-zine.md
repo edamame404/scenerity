@@ -14,6 +14,8 @@ Duas páginas vistas ao mesmo tempo se chamam página dupla (em inglês, spread)
 
 Cada virada de página esconde uma página dupla e mostra a seguinte. Ao lado de uma página vazia, uma foto fica sozinha.
 
+[[magazine]]
+
 ## O corte e a dobra
 
 **O corte.** As páginas são impressas maiores e depois aparadas. Uma imagem que deve chegar até a borda precisa passar dela (sangria), senão pode aparecer uma linha branca. Quatro gráficas, Ingram, Blurb, Lulu e Amazon KDP, pedem todas um oitavo de polegada, cerca de 3 mm. No lado da dobra, as regras delas diferem.

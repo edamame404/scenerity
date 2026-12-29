@@ -1,0 +1,25 @@
+{
+	"_source": "61a4f53954f6",
+	"items": [
+		{
+			"q": "Um ISO mais alto deixa entrar mais luz?",
+			"a": "Não. A luz que chega ao sensor depende da cena, da abertura da lente e do tempo. O ISO diz à câmera o quanto clarear a imagem a partir dessa luz, então, com a mesma luz, ISO 400 dá um arquivo duas vezes mais claro que ISO 200."
+		},
+		{
+			"q": "Um ISO mais alto deixa a foto mais nítida?",
+			"a": "Pode deixar, de forma indireta. Com um ISO mais alto, a câmera pode usar um tempo mais curto, e então pessoas em movimento e mãos trêmulas deixam menos borrão. O preço são mais pontinhos finos (ruído) e menos margem nas partes claras. Remover o ruído depois também tira parte dos detalhes finos."
+		},
+		{
+			"q": "Qual ISO usar em ambientes fechados?",
+			"a": "Depende de quanto o cômodo é escuro e do que se move nele. Se tudo está parado e a câmera está apoiada em uma mesa, um ISO baixo com um tempo longo funciona. Se você segura a câmera ou as pessoas se movem, o tempo precisa ser mais curto, e o ISO sobe. Com o ISO automático, a câmera escolhe, e em muitas câmeras você pode definir o valor mais alto que ela pode usar."
+		},
+		{
+			"q": "Até quanto posso subir o ISO antes de aparecer ruído?",
+			"a": "Não há um número que valha para todas as câmeras e todas as cenas, porque a maior parte do ruído vem de haver pouca luz. Também importa em que tamanho você olha a foto. Fotografe a mesma parede em um cômodo com pouca luz, com ISO 200, 1600 e 12800, e compare as fotos em tamanho real e pequenas, no celular."
+		},
+		{
+			"q": "O que é ISO base?",
+			"a": "ISO base é o valor normal mais baixo de uma câmera: 100 em muitas, 160 ou 200 em algumas. Áreas lisas, como o céu ou a pele, parecem mais limpas nele do que em valores altos, e há mais margem para as partes claras. Algumas câmeras oferecem também valores abaixo dele (ISO estendido). Na Fujifilm X-T3 e na OM System OM-1 Mark II, eles reduzem o intervalo entre o escuro e o claro que cabe na foto."
+		}
+	]
+}

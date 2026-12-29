@@ -12,6 +12,8 @@ Uma “primeira” pode querer dizer três coisas: a primeira feita, a primeira 
 
 **Guardar uma imagem nítida (anunciado em 1839).** A imagem de Louis Daguerre em uma placa prateada, o daguerreótipo, era muito nítida e se tornou popular para retratos.
 
+[[daguerre]]
+
 **Fazer cópias (patenteado em 1841).** O calótipo de William Henry Fox Talbot usava um negativo de papel. De um só negativo, dava para fazer muitas cópias.
 
 **Ter detalhes finos e cópias ao mesmo tempo (apresentado em 1851).** Frederick Scott Archer cobriu vidro com um líquido viscoso, o colódio. A placa precisava ser exposta e revelada em cerca de 15 minutos, enquanto estava úmida, por isso os fotógrafos levavam uma barraca escura ou uma carroça.

@@ -1,0 +1,25 @@
+{
+	"_source": "8a4fc429b123",
+	"items": [
+		{
+			"q": "iCloud est-il une sauvegarde de mes photos ?",
+			"a": "En partie seulement, car Photos iCloud garde une copie en ligne et répète aussi ce que vous supprimez. Une photo supprimée sur un appareil disparaît de tous les autres et d’iCloud. [Apple elle-même](https://support.apple.com/en-us/108782) conseille de garder des copies de sauvegarde de votre photothèque. Une copie sur un disque séparé n’est pas touchée quand vous supprimez une photo sur le téléphone."
+		},
+		{
+			"q": "Comment récupérer une photo supprimée par erreur ?",
+			"a": "Avec Photos iCloud, ouvrez le dossier « Supprimées récemment » dans l’app Photos, où une photo reste 30 jours. Ensuite, Apple l’efface définitivement. Si vous avez une deuxième copie sur un disque ou ailleurs, recopiez-la à partir de là. D’autres services ont leurs propres règles, qui n’ont pas été vérifiées ici."
+		},
+		{
+			"q": "Un seul disque dur externe suffit-il pour mes photos ?",
+			"a": "La règle 3-2-1 demande plus d’un disque : trois copies, sur deux types de stockage, dont une hors de chez vous. La raison est que chaque endroit a ses propres pannes. Un disque peut casser, et une copie en ligne dépend de l’entreprise et de votre mot de passe. Ouvrir de temps en temps quelques photos de chaque copie montre qu’elle fonctionne encore."
+		},
+		{
+			"q": "Comment nommer ses dossiers de photos pour s’y retrouver ?",
+			"a": "Mettez l’année d’abord, puis l’événement avec des mots, par exemple « 2025 Rome goélands ». Triés par nom, de tels dossiers se suivent dans l’ordre des années. Il faut aussi noter les noms des personnes, car le fichier enregistre la date et ne dit pas qui est sur l’image. Dans une étude de 2010, 18 parents n’ont pas trouvé la photo dans 28 recherches sur 71."
+		},
+		{
+			"q": "Pourquoi mes vieux négatifs sentent-ils le vinaigre ?",
+			"a": "Cette odeur signifie que le support du film, le plastique transparent qui porte l’image, se décompose. La chaleur et l’humidité accélèrent le vieillissement du film. Gardez ces négatifs à l’écart des autres, dans un endroit frais et sec. Les films d’environ 1890 à 1950 peuvent être d’une autre sorte, au nitrate, qui brûle très facilement : demandez donc conseil à un service d’archives ou à un restaurateur."
+		}
+	]
+}

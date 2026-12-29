@@ -31,7 +31,9 @@ Many home-made cameras join four bought parts: a small computer, a camera module
 - **A stranger's words.** Matt Richardson's Descriptive Camera of 2012 sent pictures to paid strangers online and printed their descriptions.
 - **An old toy's eye.** DashBoy Camera uses the sensor of a Nintendo Game Boy Camera. Its maker counts about 35 euros for parts, without the old camera.
 - **A frame that shoots.** reFrame shows one photo on electronic paper in six colours. The photo stays visible without power until the next one, which takes about 20 seconds to appear.
-- **No lens at all.** Paragraphica by Bjørn Karmann collects the address, weather and time of day, and an AI model draws a picture from them. No light from the scene is recorded.
+- **No lens at all.** [Paragraphica](https://bjoernkarmann.dk/project/paragraphica/) by Bjørn Karmann collects the address, weather and time of day, and an AI model draws a picture from them. No light from the scene is recorded.
+
+[[toy]]
 
 Free plans come with terms of use. The licence of Poetry Camera, for example, allows no commercial use. Health Canada says never to change or build lithium-ion batteries yourself.
 

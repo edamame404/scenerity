@@ -1,0 +1,21 @@
+{
+	"_source": "960a0594a700",
+	"items": [
+		{
+			"q": "Pourquoi les objets rapides paraissent-ils tordus sur mes photos ?",
+			"a": "La plupart des obturateurs électroniques lisent le capteur ligne par ligne, et un objet rapide continue d’avancer pendant la lecture des lignes. Sur la photo, il peut pencher, s’étirer ou se courber. Un temps de pose plus court rend chaque ligne plus nette, mais la déformation reste. Un bâtiment immobile peut pencher lui aussi quand l’appareil pivote."
+		},
+		{
+			"q": "Comment prendre des photos sans le bruit du déclencheur ?",
+			"a": "Choisissez l’obturateur électronique dans le menu de l’appareil : il peut être silencieux et n’a pas de rideaux qui font vibrer l’appareil. L’obturateur électronique au premier rideau s’entend encore. L’obturateur silencieux peut courber les choses rapides et laisser des bandes sous certaines lampes."
+		},
+		{
+			"q": "L’obturateur d’un appareil photo s’use-t-il ?",
+			"a": "Oui, un obturateur mécanique s’use : ses rideaux s’ouvrent et se ferment pour chaque photo. Pour le R3, Canon annonce jusqu’à 500 000 déclenchements. Un obturateur électronique commence et termine la photo sur le capteur lui-même, sans rideaux."
+		},
+		{
+			"q": "Peut-on utiliser un flash avec l’obturateur électronique ?",
+			"a": "Sur certains appareils, non : le Sony A7 IV et le Fujifilm X-T3 ne peuvent pas utiliser le flash avec l’obturateur électronique. Le Nikon Z6III le peut, à 1/60 de seconde ou plus lentement. Un obturateur placé dans l’objectif découvre toute l’image en même temps, et Hasselblad dit que le flash fonctionne à toutes les vitesses de ses obturateurs d’objectif."
+		}
+	]
+}

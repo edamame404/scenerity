@@ -1,0 +1,25 @@
+{
+	"_source": "fa8a3b7afc6e",
+	"items": [
+		{
+			"q": "Est-ce qu’une photo contient le lieu où elle a été prise ?",
+			"a": "Elle peut le contenir : le fichier a une place prévue pour le lieu de la prise de vue, et un téléphone ou un appareil peut la remplir. Un iPhone le fait quand son app Caméra a le droit d’utiliser votre position. En 2010, deux chercheurs ont examiné 68 729 photos vers lesquelles renvoyaient des petites annonces de vente, et environ 1,3 % d’entre elles contenaient un lieu."
+		},
+		{
+			"q": "Comment supprimer la localisation d’une photo sur iPhone ?",
+			"a": "Ouvrez la photo dans l’app Photos, affichez ses informations, puis touchez Ajuster les infos, Ajuster le lieu et Aucun lieu. Pour ne retirer le lieu que de la copie que vous envoyez, touchez Options au moment du partage et désactivez Localisation. L’image elle-même peut encore montrer une plaque de rue ou un bâtiment connu."
+		},
+		{
+			"q": "Instagram et les autres sites suppriment-ils les données Exif ?",
+			"a": "Cela varie d’un site à l’autre. Dans un test de 2019, les copies enregistrées depuis Twitter n’avaient plus aucune information, Facebook en gardait quelques-unes sur les droits, et Dropbox et Google Drive transmettaient le fichier d’origine. Instagram ne proposait aucune copie à vérifier. Il peut en être autrement aujourd’hui : vous pouvez donc vous envoyer une photo et regarder ce que la copie contient encore."
+		},
+		{
+			"q": "Pourquoi ma photo affiche-t-elle une mauvaise date ?",
+			"a": "La date vient de l’horloge de l’appareil : une horloge mal réglée écrit donc une date fausse dans chaque nouvelle photo. Pour une pellicule numérisée, la date peut être celle du jour de la numérisation. La norme Exif a deux champs distincts, l’un pour le jour où l’image a été faite, l’autre pour celui où elle a été enregistrée sous forme de données numériques, et les deux peuvent différer."
+		},
+		{
+			"q": "Pourquoi n’y a-t-il aucune information sur l’appareil dans ma photo ?",
+			"a": "Elle a pu se perdre à l’enregistrement d’une copie, car un logiciel peut garder toutes les informations, une partie ou aucune. Les services de partage de photos peuvent aussi en supprimer une partie ou la totalité. La plupart des anciens appareils argentiques n’enregistrent ni les réglages ni la date : la numérisation d’une pellicule ne contient donc que les informations ajoutées à ce moment-là."
+		}
+	]
+}

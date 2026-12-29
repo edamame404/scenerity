@@ -25,6 +25,13 @@ figures:
     caption:
       en: Cloud touches the upper left side of the rock and hides its edge there. The right edge stands out sharply, and the green branches in front keep their colour.
       uk: Хмара торкається скелі вгорі ліворуч і ховає там її край. Правий край видно чітко, а зелені гілки попереду зберігають колір.
+  clouds:
+    kind: photo
+    image: work:eurac-clouds
+    alt: { en: "Two wide strips, one above the other, show the same Alpine valley between dark wooded mountains, with a grassy slope on the right. White clouds stand in the upper sky, and the lower sky is plain blue.", uk: "Дві широкі смуги, одна над одною, показують ту саму альпійську долину між темними лісистими горами, праворуч трав’янистий схил. На верхній у небі білі хмари, на нижній небо суцільно блакитне." }
+    caption:
+      en: One view from this study, as photographed (1A) and after the researchers had removed the clouds (1B). In this pair the version with clouds was rated higher.
+      uk: Один із краєвидів цього дослідження, як його зняли (1A) і після того, як дослідники прибрали хмари (1B). У цій парі вищу оцінку отримав варіант із хмарами.
 sources:
   - { name: "Met Office: what is fog", url: "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog" }
   - { name: "US National Weather Service: rainbows", url: "https://www.weather.gov/fgz/Rainbow" }

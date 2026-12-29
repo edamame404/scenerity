@@ -24,6 +24,13 @@ figures:
     caption:
       en: The light seems to come from the bright opening at the left edge. The nearer woman's face is light on that side, and the far cheek is darker. No white card or second lamp can be seen in the frame.
       uk: Світло, здається, падає зі світлого отвору біля лівого краю. Обличчя ближчої жінки з того боку світле, а дальша щока темніша. Білого картону чи другої лампи в кадрі не видно.
+  rembrandt:
+    kind: photo
+    image: work:rembrandt-at-a-window
+    alt: { en: "An old print. A man in a tall hat sits at a table and draws. On the left is a large window with a hill, trees and houses outside. His forehead is lighter on the window side, and the room behind him is almost black.", uk: "Давній відбиток. Чоловік у високому капелюсі сидить за столом і малює. Ліворуч велике вікно, за ним пагорб, дерева й будинки. Лоб із боку вікна світліший, а кімната позаду майже чорна." }
+    caption:
+      en: In this self-portrait of 1648 Rembrandt sits with one side to the window and looks at the viewer. His forehead is lighter on that side, and the far cheek fades into the dark room. The picture is an etching, so its light and shadow are made of lines that were drawn by hand and then printed.
+      uk: На цьому автопортреті 1648 року Рембрандт сидить боком до вікна й дивиться на глядача. Лоб із того боку світліший, а дальша щока зливається з темною кімнатою. Це офорт, тож світло й тінь на ньому складаються з ліній, які провели від руки, а потім надрукували.
   group:
     kind: pair
     items:
@@ -46,3 +53,4 @@ sources:
   - { name: "Todorov and Porter 2014: different photos of the same person", url: "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/f/3051/files/2021/02/TodorovPorter_PS2014.pdf" }
   - { name: "White, Sutherland and Burton 2017: choosing profile photos", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5391387/" }
   - { name: "Berger and Barasch 2018: candid and posed photos", url: "http://www.stern.nyu.edu/sites/default/files/assets/documents/BergerandBarasch2018SPPS.pdf" }
+  - { name: "Cleveland Museum of Art: Rembrandt, Self-Portrait Drawing at a Window", url: "https://www.clevelandart.org/art/1934.350" }

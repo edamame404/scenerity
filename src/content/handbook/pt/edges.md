@@ -10,6 +10,8 @@ Toda foto termina em algum lugar, e é o enquadramento que decide onde. Cada coi
 
 **Um corte claro.** A coisa continua fora da foto. Ela parece maior que o quadro, e uma parte dela fica para a imaginação.
 
+[[moulin-rouge]]
+
 **Um toque.** Duas linhas se encontram em um ponto ou correm juntas. Fica mais difícil ver se a coisa termina ali ou continua. Alguns guias sugerem evitar isso movendo um pouco a câmera, para cima, para baixo ou para um dos lados.
 
 [[gull]]

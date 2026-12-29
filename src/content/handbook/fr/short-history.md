@@ -12,6 +12,8 @@ Une « première » peut vouloir dire trois choses : première réalisée, pr
 
 **Garder une image nette (annoncé en 1839).** L’image de Louis Daguerre sur une plaque argentée, le daguerréotype, était très précise et a eu du succès pour les portraits.
 
+[[daguerre]]
+
 **Faire des copies (breveté en 1841).** Le calotype de William Henry Fox Talbot utilisait un négatif sur papier. On pouvait en tirer de nombreuses épreuves.
 
 **Obtenir à la fois des détails fins et des copies (présenté en 1851).** Frederick Scott Archer recouvrait le verre d’un liquide collant, le collodion. Il fallait exposer et développer la plaque en 15 minutes environ, tant qu’elle était humide : les photographes emportaient donc une tente obscure ou une charrette.

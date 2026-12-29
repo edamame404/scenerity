@@ -1,0 +1,25 @@
+{
+	"_source": "c99accfa88f7",
+	"items": [
+		{
+			"q": "¿Cuánto se tarda en revelar un carrete?",
+			"a": "En un laboratorio, un carrete en color tarda uno o dos días laborables, más el tiempo que pase en el correo, dice la guía de 2026 de una tienda de Nueva York. Para el blanco y negro da hasta cinco días. En casa, el ejemplo en blanco y negro de Ilford necesita 12 minutos en el revelador, al menos 3 minutos de fijado y de 5 a 10 minutos de lavado. Después la película todavía tiene que secarse."
+		},
+		{
+			"q": "¿Puedo revelar un carrete sin cuarto oscuro?",
+			"a": "Sí. Solo la carga necesita oscuridad completa, y para eso basta una bolsa opaca. Cuando la película está enrollada en la espiral y el tanque está cerrado, el resto se hace con la luz encendida. Hacer copias en papel de los negativos es otro trabajo, que se describe en [la primera copia en el cuarto oscuro](handbook:first-darkroom-print)."
+		},
+		{
+			"q": "¿Puedo revelar carretes en color en casa?",
+			"a": "Sí, y deja menos margen de error que el blanco y negro. La tabla de Wikipedia para el proceso C-41 da al revelador 3 minutos y 15 segundos a 37,8 °C, con 0,15 °C de margen hacia arriba o hacia abajo, así que necesitas una manera de mantener la temperatura. Con un kit para casa, sigue su propio folleto. La ficha de seguridad de Kodak de un revelador C-41 advierte de reacciones alérgicas en la piel y pide una buena ventilación."
+		},
+		{
+			"q": "¿Un laboratorio de color puede revelar película en blanco y negro?",
+			"a": "Algunas películas en blanco y negro, sí: Ilford XP2 Super, por ejemplo, se revela en el proceso de color C-41. La mayoría de las demás tienen su propio proceso, así que pregunta si el laboratorio lo hace antes de enviar el carrete. En la guía de precios de una tienda de Nueva York, el blanco y negro cuesta entre 3 y 8 dólares más que el color, porque se revela a mano."
+		},
+		{
+			"q": "¿Sale más barato revelar en casa?",
+			"a": "Por carrete, sí: la guía de 2026 de una tienda de Nueva York da entre 1 y 3 dólares en casa y entre 12 y 25 por un carrete en color con escaneos en un laboratorio. El primer equipo y los productos químicos cuestan entre 80 y 100 dólares, así que con esos precios quedan amortizados después de unos 4 a 12 carretes (cálculo nuestro). No se cuentan ni un escáner ni tu tiempo."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "d12bb5874f57",
+	"items": [
+		{
+			"q": "Jaką kompensację ekspozycji ustawić na śnieg?",
+			"a": "Nie ma jednej liczby, która zawsze pasuje, bo aparaty, które oceniają całą scenę, część tego poprawiają same. Śnieg wymaga plusa: prosty światłomierz spodziewa się średniego tonu, więc scena w większości biała wychodzi za ciemna. Możesz sfotografować ten sam widok przy 0, plus 1 i plus 2 i porównać zdjęcia, żeby zobaczyć, które przypomina śnieg przed tobą. Za duży plus zmienia jasne obszary w czystą biel, a późniejsze przyciemnienie zdjęcia nie przywraca ich szczegółów."
+		},
+		{
+			"q": "Czy kompensacja ekspozycji działa w trybie ręcznym?",
+			"a": "W trybie ręcznym ze stałym ISO niczego nie zmienia: czas i otwór są już ustawione przez ciebie, więc aparatowi nie zostaje nic do zmiany. Przy automatycznym ISO może działać, bo czułość nadal może się zmieniać. Tak opisuje to instrukcja aparatu Canon EOS R6 Mark II."
+		},
+		{
+			"q": "Czy kompensacja ekspozycji to to samo co zmiana ISO?",
+			"a": "Nie, kompensacja to polecenie, żeby zdjęcie było jaśniejsze albo ciemniejsze, a wykonuje je inne ustawienie. Może to być czas, otwór obiektywu albo ISO, zależnie od trybu i aparatu. Na przykład w preselekcji przysłony ze stałym ISO plus 1 wydłuża czas dwukrotnie."
+		},
+		{
+			"q": "Czy kompensacja ekspozycji sama wraca do zera?",
+			"a": "W wielu aparatach pozostaje, dopóki jej nie cofniesz. Canon EOS R6 Mark II pamięta wartość nawet po wyłączeniu, więc wczorajszy plus może sprawić, że dzisiejsze zdjęcia wyjdą za jasne. Na iPhonie poziom ustawiony suwakiem ekspozycji utrzymuje się do następnego otwarcia aplikacji Aparat, chyba że w sekcji „Zachowaj ustawienia” włączysz opcję „Korekcja ekspozycji”."
+		},
+		{
+			"q": "Jak rozjaśnić zdjęcie na iPhonie, zanim je zrobię?",
+			"a": "Dotknij ekranu tam, gdzie ma być ostrość, a potem przeciągnij palcem w górę lub w dół obok ramki ostrości, tam, gdzie jest małe słońce, aż obraz będzie tak jasny, jak chcesz. W modelach iPhone 18 Pro i w iPhonie Duo jasność ustawia się osobno od ostrości, narzędziem Ekspozycja. Żeby zachować to na następne zdjęcia, przytrzymaj palec w tym miejscu, aż pojawi się napis Blokada AE/AF. Dotknij ekranu jeszcze raz, żeby zdjąć blokadę."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "0c88f0a614b3",
+	"items": [
+		{
+			"q": "¿Cómo funciona el modo retrato?",
+			"a": "El programa busca el motivo, estima a qué distancia está todo lo demás y desenfoca más las partes lejanas. Esa estimación se llama mapa de profundidad. Algunos programas solo separan a una persona del resto y desenfocan ese resto. La [profundidad de campo](handbook:depth-of-field) de la propia cámara no necesita ninguna estimación, y hay que elegirla antes de hacer la foto."
+		},
+		{
+			"q": "¿Por qué el modo retrato desenfoca el pelo o las gafas?",
+			"a": "El programa solo estima la distancia, así que las cosas finas pueden acabar en el lado equivocado del límite. Con las ramas finas y los huecos entre los dedos pasa lo mismo. En un iPhone puedes reducir el desenfoque más tarde o desactivar el efecto en esa foto."
+		},
+		{
+			"q": "¿Cómo quito las esquinas oscuras de una foto?",
+			"a": "Un programa de edición puede aclarar las esquinas con el control de viñeta, el mismo que las oscurece. Las esquinas oscuras pueden venir del propio objetivo, como se explica en [lo que añade el objetivo](handbook:lens-traits). Recortar los bordes también quita la parte más oscura. Si las esquinas quedan más claras que el centro, pueden parecer una bruma pálida."
+		},
+		{
+			"q": "¿Una viñeta lleva la mirada al centro de la foto?",
+			"a": "Ese consejo viene de la práctica, y no se ha encontrado ningún estudio que lo midiera. El desenfoque sí se ha estudiado: en un artículo de 2013, la gente miró antes y más a menudo una zona nítida que una desenfocada. Las esquinas oscuras oscurecen también lo que haya en ellas, por ejemplo una cara en el extremo de un grupo."
+		}
+	]
+}

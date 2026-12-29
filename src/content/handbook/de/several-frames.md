@@ -22,9 +22,13 @@ Auf den beiden Fotos unten ist jede Szene dort am deutlichsten zu sehen, wo die 
 
 **Scharf von vorn bis hinten (Fokus-Stacking).** Jede Aufnahme ist auf eine andere Entfernung scharf gestellt, und die scharfen Teile werden zusammengefügt. Das nutzt man bei [Nahaufnahmen](handbook:close-up), bei denen der scharfe Bereich schmal ist.
 
+[[stack]]
+
 **Eine breitere Ansicht (Panorama).** Sie drehen die Kamera langsam, während sie viele Aufnahmen macht und deren Ränder verbindet.
 
-**Der Porträtmodus von Handys** bearbeitet das Bild ebenfalls nach einmaligem Auslösen. Vor allem fügt er per Software Unschärfe hinzu. Auf einem iPhone können Sie die Stärke später ändern. Von keinem Foto hier ist bekannt, dass es mit einem Handymodus, einem hochauflösenden Modus, als Panorama oder durch Fokus-Stacking entstanden ist, deshalb wird keines gezeigt.
+[[panorama]]
+
+**Der Porträtmodus von Handys** bearbeitet das Bild ebenfalls nach einmaligem Auslösen. Vor allem fügt er per Software Unschärfe hinzu. Auf einem iPhone können Sie die Stärke später ändern. Von keinem Foto hier ist bekannt, dass es mit einem Handymodus oder einem hochauflösenden Modus entstanden ist, deshalb wird keines gezeigt.
 
 ## Was das kostet
 

@@ -1,5 +1,5 @@
 {
-	"_source": "ecc73018296e",
+	"_source": "cdc80e86951a",
 	"title": "Distância e distância focal",
 	"summary": "O zoom muda quanto da cena cabe no quadro. Andar muda o tamanho que as coisas próximas e distantes parecem ter umas ao lado das outras.",
 	"figures.views.steps.0.label": "18 mm, como foi tirada",
@@ -18,5 +18,7 @@
 	"figures.rooftops.items.0.label": "Zoom aberto, como foi tirada",
 	"figures.rooftops.items.1.label": "Zoom fechado, como foi tirada",
 	"figures.rooftops.caption": "Duas fotos do mesmo lugar. A caixa mostra mais ou menos o que a segunda abrange. O telhadinho marcado da janela de mansarda próxima tem um pouco menos que o dobro da largura da borda marcada da torrinha atrás dela, nas duas fotos. A câmera também aponta em uma direção um pouco diferente, e as nuvens se moveram.",
-	"figures.harbour.caption": "A vista aqui é tão estreita quanto no último passo do cisne, acima. Os barcos, a fileira de prédios e a montanha com neve parecem empilhados um atrás do outro. O quadro contém uma fatia estreita da vista, e o entorno amplo, que mostraria as distâncias, ficou de fora."
+	"figures.harbour.caption": "A vista aqui é tão estreita quanto no último passo do cisne, acima. Os barcos, a fileira de prédios e a montanha com neve parecem empilhados um atrás do outro. O quadro contém uma fatia estreita da vista, e o entorno amplo, que mostraria as distâncias, ficou de fora.",
+	"figures.faces.alt": "Duas fileiras de três rostos vistos de frente, uma mulher em cima e um homem embaixo, em colunas com os títulos 50, 85 e 105 mm. Na coluna de 50 mm os rostos são os mais estreitos, e só aparece uma borda fina das orelhas.",
+	"figures.faces.caption": "Cada rosto foi composto por computador a partir dos retratos desse estudo, os das mulheres em cima e os dos homens embaixo. A câmera estava no ponto mais próximo a 50 mm e no mais distante a 105 mm. Da esquerda para a direita, o rosto parece mais largo, e se vê uma parte maior das orelhas."
 }

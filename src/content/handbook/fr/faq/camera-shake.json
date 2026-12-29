@@ -1,0 +1,21 @@
+{
+	"_source": "21fb7a696a02",
+	"items": [
+		{
+			"q": "Jusqu’à quelle vitesse puis-je photographier à main levée ?",
+			"a": "Une habitude courante consiste à diviser un par la focale : environ 1/50 de seconde pour un objectif de 50 mm et 1/300 pour un 300 mm. Sur un appareil à capteur plus petit, on utilise souvent la focale équivalente en plein format. Les mains diffèrent, et même chez une seule personne d’un moment à l’autre : votre propre limite peut donc être ailleurs. La stabilisation permet des temps plus longs."
+		},
+		{
+			"q": "Faut-il désactiver la stabilisation sur un trépied ?",
+			"a": "Les fabricants donnent des réponses différentes, et c’est donc dans le manuel de votre propre appareil qu’il faut regarder. Fujifilm, OM System et Sony recommandent de la désactiver dans ce cas. Pour le Z6III, Nikon recommande de la laisser activée et ajoute que la désactiver peut convenir avec certains trépieds."
+		},
+		{
+			"q": "La stabilisation aide-t-elle quand les gens bougent ?",
+			"a": "Non, la stabilisation ne corrige que le mouvement de l’appareil, et une personne qui marche sera donc tout aussi floue. Une [vitesse d’obturation](handbook:shutter-speed) plus rapide laisse entrer moins de mouvement dans la photo, quel qu’il soit. Elle demande une ouverture plus grande, une sensibilité ISO plus élevée ou plus de lumière."
+		},
+		{
+			"q": "Comment tenir l’appareil bien stable sans trépied ?",
+			"a": "Serrez les coudes contre le corps, ou appuyez-vous contre un mur ou une table. Si l’appareil lui-même est posé sur la table, le retardateur de deux secondes laisse aux vibrations dues à votre doigt le temps de s’éteindre. Une vitesse d’obturation plus rapide aide aussi, car moins de mouvement entre dans la photo."
+		}
+	]
+}

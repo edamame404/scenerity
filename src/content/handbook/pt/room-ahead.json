@@ -1,5 +1,5 @@
 {
-	"_source": "ef842bd9e115",
+	"_source": "19745efa28f4",
 	"title": "Espaço à frente",
 	"summary": "Quanto do quadro fica na frente de um assunto que olha ou se move para um lado, e quanto fica atrás dele.",
 	"figures.swan.caption": "A linha contínua é o espaço à frente do bico, 38% da largura. A linha tracejada é o espaço atrás da cauda, 27%.",
@@ -15,5 +15,9 @@
 	"figures.places.edit": "três cortes do mesmo tamanho. Cada um conserva cerca de 44% da foto publicada.",
 	"figures.places.caption": "O cisne mantém o tamanho e a altura no quadro. De uma versão para a outra, só o quadro se move para a direita.",
 	"figures.ducks.caption": "Dois patos estão virados para lados opostos, então cada um tem o seu próprio espaço à frente. O da frente tem 37% da largura diante do bico, o de trás tem 39%.",
-	"figures.gull.caption": "A gaivota está voltada para a borda próxima. Cerca de 18% da largura fica à frente do bico, e 57% atrás da cauda. Ela também está no alto do quadro, com a placa embaixo."
+	"figures.gull.caption": "A gaivota está voltada para a borda próxima. Cerca de 18% da largura fica à frente do bico, e 57% atrás da cauda. Ela também está no alto do quadro, com a placa embaixo.",
+	"figures.dog.alt": "Uma xilogravura antiga em papel amarelado: um cachorro grande de peito branco está de pé no terreiro de uma fazenda, visto de lado e virado para a esquerda. No espaço à frente dele há um porco com leitões e três cachorros pequenos. O rabo levantado quase chega ao fim da cena, à direita.",
+	"figures.dog.caption": "Um cachorro gravado por Thomas Bewick, no livro de onde vieram 218 das 357 imagens do estudo. A linha contínua à frente do focinho ocupa cerca de 24% da largura da gravura, e a linha tracejada atrás do rabo, cerca de 5%. Em média, a diferença nesse livro era menor: os animais virados para a esquerda tinham cerca de 10% da largura na frente e 7% atrás.",
+	"figures.portrait.alt": "Retrato pintado de uma mulher vista exatamente de lado, virada para a esquerda, diante de uma cortina verde-escura. Ela usa um véu branco sobre o cabelo claro, duas voltas de pérolas e um vestido escuro com faixas douradas. Na borda esquerda, além da cortina, aparecem uma tira de céu e uma cidade.",
+	"figures.portrait.caption": "Um exemplo de retrato de perfil, pintado por Ercole de’ Roberti. A linha contínua à frente do nariz ocupa cerca de um quarto da largura, e a linha tracejada atrás do véu, cerca de um décimo. Não se sabe se esta pintura estava entre os 1.831 retratos."
 }

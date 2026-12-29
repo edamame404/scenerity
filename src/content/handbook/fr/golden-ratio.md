@@ -20,6 +20,18 @@ Une image peut elle aussi avoir ce rapport : son grand côté mesure alors 1,61
 
 [[rectangle]]
 
+## Un tableau construit sur le nombre d’or
+
+Salvador Dalí a utilisé ce rapport volontairement dans [La Cène](https://www.nga.gov/artworks/46590-sacrament-last-supper), peinte en 1955. La toile mesure 267 cm de large et 166,7 cm de haut : le grand côté fait donc 1,602 fois le petit. Un rectangle d’or exact de cette hauteur aurait moins de 3 cm de plus en largeur.
+
+[[dali]]
+
+Le bord arrière de la table est à environ 63 % de la hauteur, près de la ligne inférieure du nombre d’or. Le Christ est assis au milieu. Les deux personnages agenouillés devant la table ont la tête à environ 30 et 71 % de la largeur, plus loin du milieu que les lignes du nombre d’or. Ces positions ont été mesurées sur la photo publiée par le musée.
+
+Derrière la table, Dalí a peint une partie d’un dodécaèdre, un solide à douze faces. Chaque face est un pentagone régulier, et la diagonale d’un tel pentagone mesure 1,618 fois son côté. Le même solide se trouve dans un livre sur le nombre d’or, imprimé en 1509 : Divina proportione de Luca Pacioli, avec des images d’après Léonard de Vinci.
+
+[[dodecahedron]]
+
 ## Ce que cela coûte
 
 - Lightroom propose cette grille parmi celles de son outil de recadrage, et certains appareils peuvent l’afficher pendant la prise de vue.
@@ -28,7 +40,9 @@ Une image peut elle aussi avoir ce rapport : son grand côté mesure alors 1,61
 
 ## Ce que les études ont trouvé
 
-**Dans l’histoire.** Salvador Dalí a utilisé ce rapport volontairement, dans un tableau de la Cène. L’idée que le Parthénon aurait été construit sur lui est aujourd’hui largement discréditée. En 1999, [une étude de 565 tableaux](https://arxiv.org/abs/physics/9908036) a montré que le grand côté de la toile mesurait en moyenne 1,34 fois le petit. On dit parfois que les tiers sont un nombre d’or simplifié, mais on n’en a trouvé aucune preuve.
+**Dans l’histoire.** L’idée que le Parthénon aurait été construit sur le nombre d’or est aujourd’hui largement discréditée. En 1999, [une étude de 565 tableaux](https://arxiv.org/abs/physics/9908036) a montré que le grand côté de la toile mesurait en moyenne 1,34 fois le petit. On dit parfois que les tiers sont un nombre d’or simplifié, mais on n’en a trouvé aucune preuve.
+
+[[parthenon]]
 
 **Dans des tests avec des rectangles.** [Vers 1876, Gustav Fechner](https://archive.org/details/vorschulederaest12fechuoft/page/190) a constaté que les gens préféraient les rectangles proches de cette forme. [Une synthèse de 1995](https://www.yorku.ca/christo/papers/Green.golden.Perception-1995.pdf) a conclu qu’il semble bien exister des effets réels, facilement perturbés par des méthodes peu soigneuses. [En 2010, 79 personnes](https://doi.org/10.1037/a0017316) n’avaient en tant que groupe que de faibles préférences, alors que chacune en avait de fortes, très différentes de l’une à l’autre.
 
@@ -36,7 +50,7 @@ Une image peut elle aussi avoir ce rapport : son grand côté mesure alors 1,61
 
 **Dans des photos.** Dans [une enquête en ligne de 2021](https://doi.org/10.47611/jsrhs.v10i1.1346) avec neuf paires de photos, menée par des auteurs d’un lycée, le nombre d’or n’a eu aucun avantage dans l’ensemble. La grille montrée ici et la spirale d’or n’en ont pas eu non plus ; une autre disposition fondée sur ce rapport a été choisie plus souvent. [Une étude de selfies](https://doi.org/10.1163/22134913-00002027) pris par des non-professionnels a trouvé peu d’éléments en faveur du nombre d’or ou des tiers.
 
-Pour les études de 1995, 2010, 2011, 2015 et 2021 et pour celle sur les selfies, seuls les résumés ont été lus. La partie historique et le résultat de Fechner viennent de Wikipédia.
+Pour les études de 1995, 2010, 2011, 2015 et 2021 et pour celle sur les selfies, seuls les résumés ont été lus. Les informations sur le livre de Pacioli, le reste de la partie historique et le résultat de Fechner viennent de Wikipédia.
 
 ## À essayer
 

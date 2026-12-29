@@ -1,5 +1,5 @@
 {
-	"_source": "bf2469120793",
+	"_source": "0b5158980c4f",
 	"title": "Jak uczyć się patrzeć",
 	"summary": "Uważne patrzenie można ćwiczyć, z aparatem i bez niego. Małe ćwiczenia na jedno zdjęcie, jedną ulicę i jedno okno oraz to, co badania mówią o patrzeniu i zapamiętywaniu.",
 	"figures.door.steps.0.label": "Pierwsze spojrzenie",
@@ -17,5 +17,13 @@
 	"figures.updown.items.0.note": "Za prętami balkonu wiszą dwa łapacze snów.",
 	"figures.updown.items.1.label": "W dół",
 	"figures.updown.items.1.note": "Na drobnym żwirze leży cień siatki z lin.",
-	"figures.updown.caption": "Dwa zdjęcia zrobione aparatem, który nie jest skierowany na wprost: jedno w górę, drugie w dół."
+	"figures.updown.caption": "Dwa zdjęcia zrobione aparatem, który nie jest skierowany na wprost: jedno w górę, drugie w dół.",
+	"figures.ten-things.alt": "Malowany zimowy krajobraz, widziany z góry: szeroka tafla lodu, a na niej mnóstwo małych postaci. Ludzie jeżdżą na łyżwach, stoją w grupkach i niosą ładunki, ktoś leży na lodzie, a koń ciągnie czerwone sanie. Po lewej są ceglane domy, kościół, nagie drzewa z ptakami i deska podparta kijem na śniegu.",
+	"figures.ten-things.caption": "Obraz namalowany około 1608 roku, wybrany do tego artykułu jako przykład, na którym można wypróbować ćwiczenie. Na lodzie ludzie jeżdżą na łyżwach, bawią się i przewracają. Jest też co znaleźć w oknach, na drzewach i na niebie.",
+	"figures.whole-and-part.items.0.label": "Cały przedmiot",
+	"figures.whole-and-part.items.0.alt": "Malowany gliniany dzban z uchem na szarym tle, widoczny w całości, od brzegu wylewu po stopkę. Namalowano na nim, głównie na czarno, biegnące centaury, pasy wzoru i rogate bydło.",
+	"figures.whole-and-part.items.1.label": "Jedna część",
+	"figures.whole-and-part.items.1.alt": "Cały kadr wypełnia mały fragment tego samego dzbana: biegnący centaur, pół człowiek, pół koń, a pod nim pasy z kropek i linii.",
+	"figures.whole-and-part.edit": "drugie zdjęcie wycięto z pierwszego.",
+	"figures.whole-and-part.caption": "Dwa zadania z tego badania w muzeum: sfotografować cały przedmiot i przybliżyć zoomem jedną jego część. Tego dzbana w badaniu nie było, jest tu tylko przykładem."
 }

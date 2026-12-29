@@ -12,6 +12,8 @@ An exercise from Harvard's Project Zero, a research centre for education, is cal
 - Write down ten words or phrases about what you see.
 - Look again and try to add ten more.
 
+[[ten-things]]
+
 The second list is meant to push you beyond the obvious things. If ten are too many, the sheet suggests three to five. [Reading a photo](handbook:reading-a-photo) goes on from there and asks what the picture may mean.
 
 ## Exercises without a camera
@@ -44,6 +46,8 @@ The second list is meant to push you beyond the obvious things. If ten are too m
 **Taking photos.** [In a 2017 study](https://faculty.wharton.upenn.edu/wp-content/uploads/2017/02/Barasch-Diehl-Silverman-Zauberman-Photographic-Memory-Psych-Science.pdf), 294 people walked through a museum exhibition with an audio guide. Those who photographed what they liked later answered 67 percent of the questions about objects correctly, the others 60. For what they had heard there was no clear difference. In three online tests, people who took photos remembered more of what they saw and less of what they heard. People who only imagined taking photos also remembered more of what they saw.
 
 **Being told what to photograph.** [An earlier museum study](https://digitalcommons.fairfield.edu/psychology-facultypubs/26/) found the opposite. People remembered less about objects that they had been told to photograph whole. When they zoomed in on one part, the loss did not appear. Only the abstract was read.
+
+[[whole-and-part]]
 
 **Practice.** [In a trial with 36 medical students](https://pubmed.ncbi.nlm.nih.gov/28781219/), half had six lessons of looking at art in a museum. Afterwards their written descriptions of artworks and medical pictures scored higher, while the scores of the other half fell.
 

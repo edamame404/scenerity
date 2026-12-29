@@ -26,7 +26,9 @@ Climbing higher does not move that line by itself. It opens up the ground below 
 
 ## Reflections
 
-Still water repeats what stands above it. With the horizon in the middle, the scene and its reflection get equal room. No photo in this article shows a complete reflection.
+Still water repeats what stands above it. With the horizon in the middle, the scene and its reflection get equal room.
+
+[[reflection]]
 
 ## What it costs
 
@@ -37,7 +39,7 @@ Still water repeats what stands above it. With the horizon in the middle, the sc
 
 ## What is known about it
 
-The advice to keep the horizon out of the middle is old. In 1797 John Thomas Smith suggested giving the sky about one third or two thirds of a landscape. In 1845 George Field doubted that this was a general law.
+The advice to keep the horizon out of the middle is old. In 1797 John Thomas Smith suggested giving the sky about one third or two thirds of a landscape. In 1845 George Field doubted, in a book about colour, that this was a general law.
 
 [A study from 2014](https://doi.org/10.1016/j.jenvp.2014.01.005) asked whether the position of the horizon and the golden section affect which landscape photos people like. Only a record with its title could be opened, so its result is not given here.
 
@@ -46,6 +48,8 @@ The advice to keep the horizon out of the middle is old. In 1797 John Thomas Smi
 [In another study 52 people](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full) rated scenes. The position of the horizon was not among the features that helped to predict which photos they liked.
 
 [In Melbourne, 35 people](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) compared versions of a Monet painting in which the sea horizon had been lowered. They liked the lower ones more. The authors’ explanation is that in the original the horizon lines up with the top of a cliff.
+
+[[monet]]
 
 ## Things to try
 

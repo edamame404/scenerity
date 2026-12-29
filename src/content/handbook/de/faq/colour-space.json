@@ -1,0 +1,25 @@
+{
+	"_source": "b4f6e0347598",
+	"items": [
+		{
+			"q": "sRGB oder Adobe RGB: Was stelle ich in der Kamera ein?",
+			"a": "Das hängt davon ab, wo die Fotos landen sollen. sRGB ist im Web üblich und wird weithin unterstützt, und Canon empfiehlt es für normales Fotografieren. Canon und Nikon nennen Adobe RGB für den gewerblichen Druck. Es enthält mehr Farben, vor allem Grüntöne, und braucht einen Bildschirm, einen Drucker und Programme, die damit umgehen können."
+		},
+		{
+			"q": "Warum sehen meine Fotos im Web blass aus?",
+			"a": "Eine mögliche Ursache ist ein Foto, das in Adobe RGB gespeichert wurde, ohne dass ein Vermerk darauf hinweist. Ein Browser liest ein Foto ohne diesen Vermerk (das Farbprofil) als sRGB, und dann wirken die Farben schwächer. Sie können den Farbraum im Kameramenü prüfen oder sRGB wählen, wenn Sie das Foto [exportieren](handbook:export)."
+		},
+		{
+			"q": "Warum hat der Himmel auf meinem Foto Streifen?",
+			"a": "Für einen so allmählichen Übergang gibt es zu wenige Farbstufen, und der Himmel zerfällt in Streifen. Ein gewöhnliches JPEG hat für jede Farbe 256 Stufen. Starke Bearbeitung zieht die Stufen auseinander, deshalb können Streifen in einer Datei auftauchen, die vorher glatt aussah. Korn und Rauschen verdecken die Grenzen dazwischen."
+		},
+		{
+			"q": "Ist die Einstellung für den Farbraum bei RAW wichtig?",
+			"a": "Für die RAW-Datei selbst ist der Farbraum noch offen: Sie wählen ihn, wenn Sie das Foto [exportieren](handbook:export). Bei einem JPEG zählt die Einstellung sofort. Wandeln Sie ein fertiges JPEG später in einen größeren Farbraum um, kommen die verlorenen Farben nicht zurück."
+		},
+		{
+			"q": "Wird ein JPEG glatter, wenn ich es in 16 Bit umwandle?",
+			"a": "Nein, Stufen, die schon verloren sind, kommen nicht zurück, wenn ein fertiges JPEG in 16 Bit umgewandelt wird. Die Datei wird nur größer. RAW-Dateien haben oft von Anfang an 12 oder 14 Bit, das sind 4096 oder 16.384 Stufen für jede Farbe."
+		}
+	]
+}

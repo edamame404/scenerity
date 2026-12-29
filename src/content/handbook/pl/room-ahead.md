@@ -44,7 +44,13 @@ W [dwóch późniejszych testach](https://pmc.ncbi.nlm.nih.gov/articles/PMC34858
 
 Gdy [ludzie sami rozmieszczali postacie](https://perception.yale.edu/papers/18-Chen-EtAl-Cognition.pdf), te patrzące w bok ustawiali tak, żeby patrzyły do wnętrza obrazu. Postacie patrzące prosto na widza nie dostawały żadnego szczególnego miejsca. [Przy twarzy z profilu](https://perception.yale.edu/papers/21-Forman-EtAl-APP.pdf) stosunek przestrzeni z przodu do przestrzeni z tyłu pozostawał mniej więcej taki sam w kadrach o różnej szerokości. Z tych dwóch badań przeczytano tylko streszczenia.
 
-Na [357 dawnych obrazach pojedynczych zwierząt](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) było średnio więcej miejsca z przodu niż z tyłu, wyraźniej u zwierząt zwróconych w lewo. Podobnie było zwykle na [1831 malowanych portretach z profilu](https://doi.org/10.1111/cogs.12866) (przeczytano tylko streszczenie). Żadne z tych dwóch badań nie sprawdza, co podoba się widzom.
+Na [357 dawnych obrazach pojedynczych zwierząt](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf) było średnio więcej miejsca z przodu niż z tyłu, wyraźniej u zwierząt zwróconych w lewo.
+
+[[dog]]
+
+Podobnie było zwykle na [1831 malowanych portretach z profilu](https://doi.org/10.1111/cogs.12866) (przeczytano tylko streszczenie). Żadne z tych dwóch badań nie sprawdza, co podoba się widzom.
+
+[[portrait]]
 
 ## Co wypróbować
 

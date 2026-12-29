@@ -1,0 +1,21 @@
+{
+	"_source": "d08fc0461d89",
+	"items": [
+		{
+			"q": "Dlaczego zdjęcie i tak wychodzi jasne, choć je przyciemniam?",
+			"a": "Być może aparat sam rozjaśnia cienie. Canon nazywa to Auto Lighting Optimizer i pisze, że gdy ta funkcja jest włączona, zdjęcie przyciemnione celowo i tak może wyjść jasne. Nikon ma Active D-Lighting, a Sony D-Range Optimizer. Gdy ustawienie jest wyłączone, głębokie cienie i ciemne sylwetki pozostają ciemne."
+		},
+		{
+			"q": "Włączyć czy wyłączyć redukcję szumu w aparacie?",
+			"a": "To zależy od tego, co bardziej ci przeszkadza: kropki czy utrata faktury. Redukcja szumu wygładza kropki, które widać przy wysokim ISO, a razem z nimi zmiękcza drobne szczegóły. W pliku JPEG nie da się ich później przywrócić. W Sony A7 IV ustawienie dla wysokiego ISO nie obejmuje plików RAW, a Nikon Z8 może usuwać część szumu, nawet gdy redukcja jest wyłączona (Off)."
+		},
+		{
+			"q": "Co robi z portretem wygładzanie skóry w aparacie?",
+			"a": "Zmiękcza skórę na twarzach, a razem z nią znika drobna faktura. Aparaty Sony i Fujifilm mają kilka poziomów tego ustawienia. W pliku JPEG wygładzonej faktury nie da się później przywrócić. W Sony A7 IV ustawienie nie działa na pliki RAW."
+		},
+		{
+			"q": "Czy ludzie wolą zdjęcia z większym kontrastem i ostrością?",
+			"a": "Nie ma na to jasnej odpowiedzi. W pracy magisterskiej badano zdjęcia z telefonu ze zmienionym kontrastem, przejrzystością i ostrością: preferencje zależały od osoby i od zdjęcia i żadna zmiana nie miała wyraźnej przewagi. Można było przeczytać tylko jej streszczenie. Nie znaleziono badania, które porównywałoby ustawienia samych aparatów."
+		}
+	]
+}

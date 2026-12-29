@@ -26,7 +26,9 @@ Wer höher steigt, verschiebt diese Linie allein dadurch nicht. Dafür öffnet s
 
 ## Spiegelungen
 
-Ruhiges Wasser wiederholt, was darüber steht. Liegt der Horizont in der Mitte, bekommen die Szene und ihr Spiegelbild gleich viel Platz. Kein Foto in diesem Artikel zeigt eine vollständige Spiegelung.
+Ruhiges Wasser wiederholt, was darüber steht. Liegt der Horizont in der Mitte, bekommen die Szene und ihr Spiegelbild gleich viel Platz.
+
+[[reflection]]
 
 ## Was das kostet
 
@@ -37,7 +39,7 @@ Ruhiges Wasser wiederholt, was darüber steht. Liegt der Horizont in der Mitte, 
 
 ## Was darüber bekannt ist
 
-Der Rat, den Horizont nicht in die Mitte zu legen, ist alt. 1797 schlug John Thomas Smith vor, dem Himmel etwa ein Drittel oder zwei Drittel einer Landschaft zu geben. 1845 bezweifelte George Field, dass das ein allgemeines Gesetz ist.
+Der Rat, den Horizont nicht in die Mitte zu legen, ist alt. 1797 schlug John Thomas Smith vor, dem Himmel etwa ein Drittel oder zwei Drittel einer Landschaft zu geben. 1845 bezweifelte George Field in einem Buch über Farbe, dass das ein allgemeines Gesetz ist.
 
 [Eine Studie von 2014](https://doi.org/10.1016/j.jenvp.2014.01.005) fragte, ob die Lage des Horizonts und der Goldene Schnitt beeinflussen, welche Landschaftsfotos Menschen gefallen. Nur ein Eintrag mit ihrem Titel ließ sich öffnen, deshalb steht ihr Ergebnis hier nicht.
 
@@ -46,6 +48,8 @@ Der Rat, den Horizont nicht in die Mitte zu legen, ist alt. 1797 schlug John Tho
 [In einer anderen Studie](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00632/full) bewerteten 52 Menschen Szenen. Die Lage des Horizonts gehörte nicht zu den Merkmalen, mit denen sich besser vorhersagen ließ, welche Fotos ihnen gefielen.
 
 [In Melbourne verglichen 35 Menschen](https://www.optometry.org.au/wp-content/uploads/States/VIC/SRCOnline/SRC-Online-2021-Anderson-et-al-Generic-Viewpoints.pdf) Fassungen eines Gemäldes von Monet, in denen der Meereshorizont tiefer gelegt war. Die tieferen gefielen ihnen besser. Die Autoren erklären das damit, dass der Horizont im Original auf einer Höhe mit der Oberkante einer Klippe liegt.
+
+[[monet]]
 
 ## Zum Ausprobieren
 

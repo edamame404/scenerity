@@ -1,0 +1,21 @@
+{
+	"_source": "3d29b803ed6b",
+	"items": [
+		{
+			"q": "Qu’est-ce qui peut servir de cadre dans une photo ?",
+			"a": "Tout ce qui, dans la scène, entoure le sujet : une fenêtre, une porte ouverte ou entrouverte, une arche, une ouverture dans un mur ou les branches d’un arbre. [Un guide](https://digital-photography-school.com/frame-within-a-frame-photography/) utilise aussi la lumière et l’ombre, et des choses floues devant l’objectif. Le cadre peut avoir n’importe quelle forme, et il peut aussi se trouver derrière le sujet."
+		},
+		{
+			"q": "Le cadre doit-il faire tout le tour du sujet ?",
+			"a": "Non, il peut rester ouvert. Des branches en haut et un tronc d’un côté forment déjà un cadre partiel. Sur une photo de cette page, des pierres floues ferment la vue sur trois côtés, et le haut est ouvert."
+		},
+		{
+			"q": "Un cadre dans le cadre donne-t-il de la profondeur à une photo ?",
+			"a": "Des guides disent que c’est possible, car un cadre proche et une vue lointaine forment deux [plans](handbook:layers-and-depth). On n’a trouvé aucune étude qui compare la même scène avec et sans fenêtre ou arche. Quand le cadre et le sujet sont tous deux de simples formes noires, rien ne montre lequel est le plus proche."
+		},
+		{
+			"q": "Peut-on avoir le cadre et la vue derrière lui nets tous les deux ?",
+			"a": "C’est possible, et un trou plus petit dans l’objectif (l’ouverture) réduit la différence de netteté entre les deux. Le cadre et la vue sont souvent à des distances très différentes, et l’un des deux peut donc être flou. Quand vous faites la mise au point sur la vue, un cadre proche de l’objectif peut se fondre en taches de couleur. L’article [Profondeur de champ](handbook:depth-of-field) en dit plus."
+		}
+	]
+}

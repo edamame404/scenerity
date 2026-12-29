@@ -1,0 +1,20 @@
+{
+	"items": [
+		{
+			"q": "What is the difference between the golden spiral and the Fibonacci spiral?",
+			"a": "They are almost the same curve, made in two ways. The golden spiral widens evenly, about 1.618 times with every quarter turn. The Fibonacci spiral is put together from quarter circles inside squares, and the sides of the squares are Fibonacci numbers. With every square that is added, it comes closer to the exact golden spiral. Editing programs usually draw the version made of quarter circles."
+		},
+		{
+			"q": "Is a nautilus shell a golden spiral?",
+			"a": "Usually it is not, because most nautilus shells widen at a clearly different rate from the golden spiral. They do grow in a spiral of the same family, which mathematicians call logarithmic. Galaxies are often named as an example too, and their arms do not follow the golden spiral exactly either."
+		},
+		{
+			"q": "How do you use the golden spiral in a photo?",
+			"a": "Put the subject near the centre of the spiral and look for lines in the scene that follow the curve towards it. In editing, turn on the spiral in the crop tool, if your program has one, and flip it through its four places before you move the frame. Fitting a finished photo to it cuts part of the photo off: the stairs on this page lose about half."
+		},
+		{
+			"q": "Does the golden spiral fit a photo of any shape?",
+			"a": "It fits exactly only in a golden rectangle, whose long side is 1.618 times the short one. In a frame of any other [shape](handbook:aspect-ratio), editing programs stretch the spiral. Its centre then keeps the same place in percent: 27.6 percent of the width and of the height from a corner."
+		}
+	]
+}

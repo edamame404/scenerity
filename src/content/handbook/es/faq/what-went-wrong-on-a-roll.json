@@ -1,0 +1,25 @@
+{
+	"_source": "b0515408f4e3",
+	"items": [
+		{
+			"q": "¿Por qué hay manchas rojas y naranjas en mis fotos de carrete?",
+			"a": "Una causa probable es que a la película le llegara luz antes del revelado, por ejemplo por la tapa trasera de la cámara. Una entrada de luz así suele estropear varios fotogramas y dejar intacto el resto del carrete. Donde cayó más luz, la imagen queda blanca, y en el borde de esa zona puede verse rojo, naranja o azul. Las guías leídas para este artículo no explican estos colores."
+		},
+		{
+			"q": "¿Quién estropeó mi carrete, la cámara o el laboratorio?",
+			"a": "Los números del borde de la película dan una primera pista, porque solo aparecen con el revelado. Si la película está transparente y los números se ven, se reveló, pero no recibió luz en la cámara. Si una película en color está transparente y no tiene números, en el revelado se saltó un baño."
+		},
+		{
+			"q": "¿Cómo distingo la falta de luz de un revelado insuficiente?",
+			"a": "Mira las sombras, que son las partes más pálidas de un negativo. Si en ellas no hay casi nada, probablemente la película no recibió suficiente luz en la cámara. Si hay detalle y todo el negativo está pálido y con poco contraste, probablemente el revelado fue demasiado corto o demasiado frío."
+		},
+		{
+			"q": "¿Por qué mi negativo tiene un aspecto lechoso?",
+			"a": "Probablemente el fijado fue demasiado corto, y eso muchas veces se puede corregir. Dos guías del fabricante de microscopios Evident aconsejan volver a fijar la película en una solución nueva. Aquí también valen las notas de seguridad de [Revelar un carrete](handbook:developing-film). El calor y los rayos X de los aeropuertos también pueden velar una película, y ese daño se queda."
+		},
+		{
+			"q": "¿Por qué sale la misma línea fina en varias de mis fotos?",
+			"a": "Probablemente había algo pequeño dentro de la cámara, justo delante de la película, o en el escáner. La escena cambia de un fotograma a otro y la línea sigue en el mismo sitio. Mira el propio negativo: si ahí no está la línea, apareció al escanear."
+		}
+	]
+}

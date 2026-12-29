@@ -1,0 +1,25 @@
+{
+	"_source": "64c2a4ea6004",
+	"items": [
+		{
+			"q": "Kann ich statt einer Graukarte weißes Papier nehmen?",
+			"a": "Ja, die Kamera nimmt es an, aber das Papier kann eine eigene Farbe haben. Manches Papier ist leicht cremefarben, manches leicht blau. Die Kamera entfernt diese Farbe zusammen mit der Farbe des Lichts, und das ganze Foto verschiebt sich in die Gegenrichtung."
+		},
+		{
+			"q": "Wie oft muss ich mit der Graukarte neu messen?",
+			"a": "Sie brauchen jedes Mal eine neue Messung, wenn sich das Licht ändert, zum Beispiel wenn Sie vom Schatten in die Sonne gehen. Eine Messung passt zu einem Licht, für alle Fotos im selben Licht genügt also eine. Beleuchten eine Lampe und ein Fenster die Szene gemeinsam, behält das zweite Licht seine Tönung."
+		},
+		{
+			"q": "Kann ich die Graukarte auch später am Computer verwenden?",
+			"a": "Ja, wenn Sie RAW-Dateien speichern: Fotografieren Sie die Karte einmal im selben Licht und klicken Sie sie im Bearbeitungsprogramm an. Ein JPEG lässt dafür weniger Spielraum. Nach dem Weißabgleich verändert die Kamera die Farben noch einmal, und das lässt sich schwer rückgängig machen."
+		},
+		{
+			"q": "Was ist der Unterschied zwischen Graukarte und Farbkarte?",
+			"a": "Eine Graukarte hat keine eigene Farbe und zeigt der Kamera nur die Farbe des Lichts. Eine Farbkarte hat viele Felder mit bekannten Farben. Ein Programm berechnet daraus eine Korrektur für Ihre Kamera (ein Kameraprofil), die sich in Bearbeitungsprogrammen, die solche Profile annehmen, auf RAW-Dateien anwenden lässt."
+		},
+		{
+			"q": "Werden Farben mit einer Graukarte genauer?",
+			"a": "Manchmal, und die Belege sind dünn. Für [eine Studie von 2022](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273029) wurde farbiges Silikon mit einer Nikon-Kamera fotografiert. In einer kleinen Lichtbox lagen die Farben nach dem Abgleich mit einer Graukarte weiter von den gemessenen entfernt als ohne die Karte, in Klinikräumen dagegen ergab die nachträgliche Korrektur mit der Karte die kleinsten Unterschiede. In einer Studie von 2025 nannten 20 Personen Fotos, deren Farbe nach Augenmaß eingestellt war, in 72 Prozent der Fälle natürlicher als Fotos, die mit einer Farbkarte korrigiert waren."
+		}
+	]
+}

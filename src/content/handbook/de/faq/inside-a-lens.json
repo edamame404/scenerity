@@ -1,0 +1,25 @@
+{
+	"_source": "a05522230f7b",
+	"items": [
+		{
+			"q": "Was bedeuten die Buchstaben auf einem Objektiv?",
+			"a": "Sie sind von Hersteller zu Hersteller verschieden und nennen unter anderem das Bajonett, den Motor und den Bildstabilisator. Das Bajonett ist der Anschluss, der Objektiv und Kamera verbindet: EF steht für Canon-Kameras mit Spiegel, Z für Nikon-Kameras ohne. STM und USM sind Canons Namen für Fokusmotoren. OIS auf einem Fujifilm-Objektiv heißt, dass es das Bild stabilisiert. Eine längere Liste steht in [dieser Anleitung](https://expertphotography.com/what-do-the-numbers-and-letters-on-lenses-mean)."
+		},
+		{
+			"q": "Warum schimmert mein Objektiv violett oder grün?",
+			"a": "Die Farbe kommt von der Vergütung, einer sehr dünnen Schicht auf dem Glas, die Spiegelungen abschwächt. Das wenige Licht, das noch gespiegelt wird, sieht oft violett oder grün aus. Eine unbehandelte Glasfläche wirft laut Zeiss 4 bis 10 Prozent des Lichts zurück. Bei drei Schichten berechnet Zeiss weniger als 0,4 Prozent."
+		},
+		{
+			"q": "Macht ein Objektiv mit mehr Linsen schärfere Fotos?",
+			"a": "Die Zahl allein verrät das nicht. Mehr Linsen können mehr Fehler des Glases ausgleichen, und sie bringen auch mehr Flächen mit, die spiegeln. Die Canon Prima Mini II hat 3 Linsen, das Zoomobjektiv Fujinon 18-55mm hat 14. Keine der Zahlen auf einem Objektiv sagt, wie scharf es ist."
+		},
+		{
+			"q": "Was ist ein lichtstarkes Objektiv?",
+			"a": "Ein lichtstarkes Objektiv lässt sich weit öffnen, zum Beispiel bis f/1.4. Es kommt mehr Licht herein, für dieselbe Szene reicht deshalb eine kürzere Zeit. Die große Öffnung braucht breites Glas, und ein solches Objektiv ist meist größer und schwerer. Auf dem Objektiv steht die Zahl als f/1.4 oder 1:1.4. Was eine große Öffnung mit dem Bild macht, steht unter [Blende](handbook:aperture)."
+		},
+		{
+			"q": "Welcher Objektivdeckel passt auf mein Objektiv?",
+			"a": "Suchen Sie die Zahl nach dem Zeichen Ø vorn am Objektiv. Sie gibt die Breite des Gewindes in Millimetern an, und ein Deckel mit derselben Zahl passt. Oft steht sie auch innen im alten Deckel. Verwechseln Sie sie nicht mit der Brennweite, etwa 50mm, die ebenfalls in Millimetern angegeben ist."
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"_source": "c74f6af67fb2",
+	"items": [
+		{
+			"q": "¿Exposición y luminosidad son lo mismo?",
+			"a": "Son cosas cercanas, y una lleva a la otra. La exposición es la cantidad de luz que recibe la foto a través del orificio del objetivo y durante el tiempo que está abierto. Lo clara que sale la imagen depende también de la ISO, que la aclara sin añadir luz, y de lo que hagas después al editar."
+		},
+		{
+			"q": "¿Qué ajusto primero: la abertura, la velocidad de obturación o la ISO?",
+			"a": "Empieza por el ajuste cuyo efecto secundario te importe en esa foto. La abertura cambia cuánto sale nítido de lo cercano a lo lejano, la velocidad de obturación cambia cómo se ve el movimiento, y la ISO, cuántas motas (ruido) se ven. Los otros dos compensan después la luz, o la cámara los ajusta por ti."
+		},
+		{
+			"q": "¿Puedo salvar una foto que ha salido demasiado clara?",
+			"a": "En parte, y depende del archivo. En un JPEG ya terminado, las zonas que se volvieron blanco puro han perdido el detalle para siempre. Un [archivo RAW](handbook:raw-and-jpeg), que guarda más de lo que registró el sensor, puede conservar todavía una parte. Una foto demasiado oscura se puede aclarar, y entonces aparece el ruido en las sombras."
+		},
+		{
+			"q": "¿Existe una exposición correcta?",
+			"a": "No hay una única luminosidad que sirva para todas las escenas, según concluyeron los autores de [un estudio](https://doi.org/10.1117/12.768438) en el que la gente ordenó cinco exposiciones de cada una de 64 escenas. Solo se ha leído el resumen. En [otro estudio](https://graphics.unizar.es/papers/CEIG08_exposure_low.pdf), 24 personas juzgaron si las fotos eran demasiado oscuras, correctas o demasiado claras, y también importó lo que había en la imagen. Qué parte de tu foto conserva el detalle lo eliges tú."
+		}
+	]
+}

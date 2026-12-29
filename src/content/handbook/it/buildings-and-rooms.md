@@ -61,6 +61,8 @@ Prima di vendere o pubblicare apri il testo ufficiale; i link sono nelle fonti. 
 
 In [uno studio del 2024](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1473520/full) 35 studenti, soprattutto di design, hanno valutato immagini di stanze create al computer, su uno schermo e con un visore. Le stanze con finestre più grandi sembravano loro più spaziose. La forma del soffitto non faceva una differenza chiara.
 
+[[rooms]]
+
 ## Da provare
 
 - Fotografa la stessa facciata di fronte e dal suo angolo.

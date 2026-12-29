@@ -1,0 +1,25 @@
+{
+	"_source": "776f2459b24e",
+	"items": [
+		{
+			"q": "Pourquoi les bâtiments ont-ils l’air de tomber en arrière sur les photos ?",
+			"a": "Parce que l’appareil était dirigé vers le haut. Le haut du mur est alors plus éloigné dans la direction de la visée et apparaît plus petit, et les murs se rapprochent donc vers le haut. Quand l’appareil est de niveau, les murs verticaux restent parallèles sur la photo."
+		},
+		{
+			"q": "À quoi sert la correction de l’effet trapézoïdal ?",
+			"a": "Cette correction étire une photo à la retouche jusqu’à ce que les murs qui penchent soient parallèles. La photo étirée a des bords obliques, que l’on coupe, et les détails fins de la partie la plus éloignée du bâtiment deviennent plus doux. Un simple étirement peut donner au bâtiment un air trapu, et certains logiciels corrigent donc aussi la hauteur. Dans le logiciel gratuit darktable, vous pouvez tracer des lignes le long des murs ou laisser le logiciel les chercher."
+		},
+		{
+			"q": "À quoi sert un objectif à décentrement ?",
+			"a": "Un objectif à décentrement peut coulisser vers le haut pendant que l’appareil reste de niveau. Le haut du bâtiment entre dans l’image et les murs restent parallèles : il n’y a donc rien à étirer plus tard. Sans un tel objectif, vous pouvez garder l’appareil de niveau, laisser dans l’image le sol en trop et le couper au recadrage."
+		},
+		{
+			"q": "Les murs doivent-ils être parfaitement droits sur une photo ?",
+			"a": "C’est à vous de décider. Le manuel du logiciel darktable dit qu’une correction de 80 ou 90 % peut parfois paraître plus naturelle. Dans [une étude de 2014](https://cg.postech.ac.kr/papers/06_Automatic-Upright-Adjustment-of-Photographs-with-Robust-Camera-Calibration.pdf), les gens ont choisi la version redressée dans 75 ou 80 % des comparaisons, et pour quelques photos, l’original leur a plu autant ou davantage. Les auteurs avaient eux-mêmes conçu le logiciel qui redressait les photos."
+		},
+		{
+			"q": "Combien perd-on de la photo en redressant les murs ?",
+			"a": "Cela dépend de l’inclinaison des murs. Pour la photo de la cathédrale dans cet article, environ 71 % pourraient rester après une correction complète, et les petites flèches des deux côtés seraient coupées. Si vous pensez redresser une photo plus tard, laissez de la place en plus autour du bâtiment à la prise de vue."
+		}
+	]
+}

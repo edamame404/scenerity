@@ -24,6 +24,8 @@ Seat the person with [one side to the window](https://www.fujifilm-x.com/en-gb/s
 
 The names for these patterns are in [light direction](handbook:light-direction). A window in direct sun gives sharper shadows than one without it ([hard and soft light](handbook:hard-and-soft-light)).
 
+[[rembrandt]]
+
 ## Working with the person
 
 Ask first, and say what the photo is for. Ask again before you publish it. The laws on this differ between countries and are not covered here.

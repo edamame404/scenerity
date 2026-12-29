@@ -1,0 +1,21 @@
+{
+	"_source": "d46d6052bd68",
+	"items": [
+		{
+			"q": "Qual è la differenza tra luci e bianchi?",
+			"a": "Il cursore Luci rende più chiare o più scure le parti chiare di una foto, come le nuvole. Il cursore Bianchi stabilisce da che punto le parti più chiare diventano bianco puro, e il bianco puro non contiene dettagli. Ombre e Neri fanno lo stesso all’estremità scura. I nomi e il verso cambiano da un programma all’altro."
+		},
+		{
+			"q": "Come si schiarisce una foto troppo scura?",
+			"a": "Alza il cursore Esposizione per schiarire tutta la foto, oppure il cursore Ombre per schiarire solo le parti scure. Con più esposizione i punti chiari possono arrivare al bianco e perdere i dettagli. Con le ombre più chiare la foto sembra più piatta e si vede più disturbo. Per schiarire una cosa sola ci sono le [modifiche locali](handbook:local-edits)."
+		},
+		{
+			"q": "Perché la foto diventa sgranata quando schiarisco le ombre?",
+			"a": "I puntini (disturbo) erano già nelle parti scure, troppo scuri per notarli, e le ombre più chiare li rendono visibili. Possono comparire anche delle bande (banding). Un [file RAW](handbook:raw-and-jpeg) di solito lascia più margine di un JPEG per modifiche di questo tipo. I puntini si possono levigare dopo, e con loro può andarsene un po’ di trama fine ([disturbo e grana](handbook:noise-reduction-and-grain))."
+		},
+		{
+			"q": "Si possono recuperare i dettagli in un cielo venuto bianco?",
+			"a": "Il bianco puro non contiene dettagli, quindi se lo scurisci ottieni un grigio uniforme. Se il cielo è molto chiaro ma non è arrivato al bianco puro, abbassare le luci può far vedere di più le nuvole. Un file RAW di solito lascia più margine di un JPEG per farlo. L’[istogramma](handbook:histogram-and-clipping) mostra se una parte della foto è diventata bianco puro."
+		}
+	]
+}

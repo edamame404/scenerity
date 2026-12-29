@@ -1,0 +1,21 @@
+{
+	"_source": "2c19498aa635",
+	"items": [
+		{
+			"q": "Quantos kelvin tem a luz do dia?",
+			"a": "Em uma câmera da Canon, o ajuste de luz do dia corresponde a cerca de 5200 K, e o de lâmpadas incandescentes, a cerca de 3200 K. Kelvin é a unidade usada para a cor da luz, e um número mais alto quer dizer luz mais azul. A sombra fica entre 7000 e 8000 K, dependendo do fabricante."
+		},
+		{
+			"q": "Por que um número kelvin mais alto deixa a foto mais quente?",
+			"a": "O número diz à câmera que luz esperar, e um número alto corresponde a uma luz azulada. A câmera compensa essa luz acrescentando laranja, por isso a foto fica mais quente. Com um número baixo, ela espera uma luz alaranjada, e a foto fica mais azul."
+		},
+		{
+			"q": "Como tirar a dominante verde das fotos feitas sob lâmpadas fluorescentes?",
+			"a": "Leve a tonalidade em direção ao rosa, porque o número em kelvin vai só do azul ao laranja. Para lâmpadas fluorescentes, a Nikon sugere o ajuste próprio para elas no lugar de um número. Para luz artificial, a Canon sugere uma correção de verde ou magenta onde for preciso."
+		},
+		{
+			"q": "Para que serve o bracketing de balanço de brancos?",
+			"a": "Ele salva a mesma foto em várias versões de cor, para que você possa escolher uma depois. A Canon, a Fujifilm e a Panasonic fazem três, e a Nikon Z8, até nove. O preço são mais arquivos e, na Canon, sequências de disparo contínuo mais curtas. A partir de um [arquivo RAW](handbook:raw-and-jpeg), você pode criar essas versões depois, sem ele."
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"_source": "db429048d421",
+	"items": [
+		{
+			"q": "Ile zdjęć powinien mieć cykl?",
+			"a": "Źródła przeczytane na potrzeby tego artykułu nie podają ustalonej liczby. Im mniej zdjęć, tym więcej waży każde z nich, a więcej zdjęć zostawia miejsce na wątki poboczne. W artykule są trzy zdjęcia tych samych schodów nad morzem i osiem zdjęć mew wybranych z albumu liczącego 41 zdjęć. Żeby poczuć różnicę, ogranicz 30 zdjęć do piętnastu, a potem do ośmiu."
+		},
+		{
+			"q": "Jak wybrać jedno z dwóch prawie takich samych zdjęć?",
+			"a": "Zapytaj, co dodaje każde z nich. Oba mogą zostać, jeśli każde pokazuje coś, czego nie ma na drugim. Gusty się tu różnią: w [jednym badaniu](https://pixl.cs.princeton.edu/pubs/Chang_2016_ATF/chang2016-triage-preprint.pdf) dziesięcioro właścicieli albumów wskazało swoje ulubione zdjęcie w 551 grupach podobnych ujęć. W 358 grupach obce osoby głosowały na to samo, więc mniej więcej w jednej trzeciej na inne."
+		},
+		{
+			"q": "Czy wszystkie zdjęcia w cyklu muszą mieć taką samą obróbkę?",
+			"a": "Zdjęcia w cyklu nie muszą mieć takiej samej obróbki, choć wspólny wygląd to jedna z rzeczy, które mogą je łączyć. Zdjęcia z jednego aparatu, jednego obiektywu i jednej kliszy są już do siebie podobne. Gdy źródła są różne, zbliżyć je może [jednakowa obróbka wszystkich](handbook:editing-order). Gdy powtórzeń jest zbyt wiele, zdjęcia trudno od siebie odróżnić."
+		},
+		{
+			"q": "Czy cykl można ułożyć ze zdjęć, które już mam?",
+			"a": "Tak, można iść od końca. Osiem zdjęć mew w tym artykule wybrano z gotowego albumu. Napisz jedno zdanie o tym, co łączy zdjęcia, na przykład „mewy i stare kamienie w jednym mieście”, i wyjmij to, co do niego nie pasuje. To, czego brakuje, może być powodem, żeby wyjść z aparatem jeszcze raz."
+		},
+		{
+			"q": "Czy kolejność zdjęć w cyklu ma znaczenie?",
+			"a": "Wydaje się, że kolejność ma pewne, choć niewielkie znaczenie, sądząc po jednym teście. W [2015 roku](https://www.cs.ubc.ca/~lsigal/Publications/wacv2015sadeghi.pdf) ludzie wybierali jeden z czterech albumów ze zdjęciami z wakacji. Album wybrany i ułożony przez człowieka wygrywał w 32,8% przypadków, a te same zdjęcia w losowej kolejności w 28%, przy czym czysty los daje 25%. Oglądający mogą też kolejność zignorować, bo po wystawie chodzą w obie strony, a książki kartkują od tyłu."
+		}
+	]
+}

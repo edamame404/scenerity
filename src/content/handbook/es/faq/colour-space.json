@@ -1,0 +1,25 @@
+{
+	"_source": "b4f6e0347598",
+	"items": [
+		{
+			"q": "¿Elijo sRGB o Adobe RGB en la cámara?",
+			"a": "Depende de adónde vayan a ir las fotos. sRGB es el espacio habitual en la web y lo admiten muchísimas pantallas, impresoras y programas, y Canon lo recomienda para las fotos normales. Canon y Nikon mencionan Adobe RGB para la impresión comercial. Contiene más colores, sobre todo verdes, y necesita una pantalla, una impresora y programas que lo entiendan."
+		},
+		{
+			"q": "¿Por qué mis fotos se ven apagadas en internet?",
+			"a": "Una causa posible es una foto guardada en Adobe RGB sin una nota que lo diga. Un navegador lee como sRGB una foto sin esa nota (el perfil de color), y entonces los colores se ven más débiles. Puedes mirar el espacio de color en el menú de la cámara, o elegir sRGB al [exportar](handbook:export) la foto."
+		},
+		{
+			"q": "¿Por qué sale el cielo con franjas en mi foto?",
+			"a": "Hay muy pocos escalones de color para un cambio tan gradual, y el cielo se rompe en franjas (bandas). Un JPEG corriente tiene 256 escalones para cada color. Las ediciones fuertes separan los escalones, así que pueden aparecer bandas en un archivo que antes se veía liso. El grano y el ruido disimulan los límites entre ellas."
+		},
+		{
+			"q": "¿Importa el espacio de color de la cámara si disparo en RAW?",
+			"a": "En el propio archivo RAW todavía no está decidido: eliges el espacio al [exportar](handbook:export) la foto. Para un JPEG, el ajuste cuenta desde el primer momento. Si más tarde pasas un JPEG terminado a un espacio más amplio, los colores perdidos no vuelven."
+		},
+		{
+			"q": "¿Se ve más suave un JPEG si lo paso a 16 bits?",
+			"a": "No, los escalones que ya se han perdido no vuelven cuando un JPEG terminado se pasa a 16 bits. El archivo solo se hace más grande. Los archivos RAW tienen a menudo 12 o 14 bits desde el principio, que son 4096 o 16 384 escalones para cada color."
+		}
+	]
+}

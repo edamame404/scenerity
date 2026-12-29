@@ -1,0 +1,21 @@
+{
+	"_source": "cb36aec223c3",
+	"items": [
+		{
+			"q": "Quanti stop di gamma dinamica ha la pellicola?",
+			"a": "Non c’è un numero unico, perché dipende da che cosa si considera ancora visibile. Per Kodak Gold 200 Roger Clark ha contato circa 7 stop con i dettagli fini, e 10 o più se basta distinguere le forme grandi. DxO Labs scrive che leggendo la gamma dalla curva si ottengono circa 9 stop per le pellicole comuni, 12 per quelle professionali e fino a 14 per il bianco e nero. Uno stop è il doppio della luce."
+		},
+		{
+			"q": "Si possono recuperare le luci bruciate su un negativo?",
+			"a": "A volte, e solo in parte. Le luci bruciate sono punti chiari che hanno ricevuto così tanta luce da venire di un bianco uniforme. Una nuvola che ha ricevuto troppa luce è densa sul negativo e ha poco contrasto, eppure una parte della sua forma può esserci ancora per la scansione o per la stampa. La pellicola per diapositive ha molto meno margine, e su un sensore tutto quello che supera il limite è perso."
+		},
+		{
+			"q": "Che cos’è la latitudine di posa?",
+			"a": "È quanta luce in più o in meno una pellicola può sopportare prima che l’immagine ne risenta chiaramente. [La guida di Kodak per chi gira film](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf) dice che la pellicola negativa ha una latitudine ampia e quella per diapositive una molto stretta. Il contrasto della scena consuma una parte di quel margine, quindi una scena poco contrastata ne lascia di più."
+		},
+		{
+			"q": "Perché su pellicola le parti chiare sfumano in modo più morbido che in una foto digitale?",
+			"a": "La pellicola negativa reagisce sempre più lentamente man mano che la luce cresce, quindi una nuvola luminosa passa al bianco a piccoli gradini. Un sensore fa un gradino uguale per una luce uguale, poi si ferma al suo limite. Una fotocamera o un programma può piegare in un secondo momento la linea del sensore con una [curva di viraggio](handbook:curves-and-contrast), e allora il passaggio al bianco può sembrare più morbido."
+		}
+	]
+}

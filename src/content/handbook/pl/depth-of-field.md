@@ -49,6 +49,8 @@ Przycięte zdjęcie albo duża odbitka pokazują miękkość, którą mały ekra
 
 [W innym badaniu](https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/) silne rozmycie sprawiało, że zaznaczony budynek na obrazie miasta wydawał się bliższy. Wzięło w nim udział dziesięć osób, a uwzględniono odpowiedzi siedmiu. Gdy rozmycie zmieniało się tylko od lewej do prawej, efekt był znacznie mniejszy.
 
+[[dublin]]
+
 ## Co wypróbować
 
 - Postaw trzy przedmioty w odległości 1, 2 i 3 metrów i ustaw ostrość na środkowy. Zrób jedno zdjęcie przy najniższej liczbie przysłony obiektywu i jedno przy f/16. Porównaj pierwszy i trzeci przedmiot.

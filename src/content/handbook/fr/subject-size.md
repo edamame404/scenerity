@@ -32,6 +32,8 @@ Une vue large montre le sujet et le lieu. Une vue moyenne montre le sujet avec u
 
 [Dans une étude, neuf personnes](https://tkonkle.github.io/Konklab/Papers/Konkle_2011_JEPHPP.pdf) ont réglé 100 images d’un seul objet à la taille qui leur plaisait le plus. Les petits objets, comme un œuf, ont été réglés plus petits à l’écran que les grands, comme un réfrigérateur. Mesurée d’un coin à l’autre, la taille moyenne était de 36 % de l’écran. Quand 64 autres personnes ont dessiné des objets de mémoire, elles ont elles aussi dessiné les grandes choses plus grandes. Dans [des images anciennes d’animaux](https://www.liverpool.ac.uk/~kmb/MyPublishedPapers/Bertamini2011.pdf), les plus gros animaux occupaient une plus grande part de l’image dans deux collections sur trois.
 
+[[elephant]]
+
 [Une autre équipe a demandé](https://palmerlab.berkeley.edu/Linsen_et_al.CanonicalSize.pdf) laquelle de deux tailles plaisait le plus. Le lien avec la taille réelle est apparu chez 23 personnes qui ont vu les douze objets, et chez 84 qui n’en ont vu qu’un seul chacune. Avec des images simplifiées pour avoir autant de détails les unes que les autres, 28 personnes le montraient encore, mais plus faiblement.
 
 Ces tests utilisaient des objets seuls sur un fond vide. [Dans une autre étude](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-94.html), des personnes ont recadré 68 vraies photographies. Remplir le cadre allait de pair avec les recadrages choisis, mais le résultat n’était pas concluant. Seul le résumé de ce rapport a été lu.

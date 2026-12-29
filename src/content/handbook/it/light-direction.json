@@ -1,5 +1,5 @@
 {
-	"_source": "da2f71068c61",
+	"_source": "67d30d36e747",
 	"title": "Da dove viene la luce",
 	"summary": "La luce di fronte mostra i colori, quella di lato la trama delle superfici, quella da dietro dà sagome e bordi luminosi. Muri, acqua e neve rimandano luce da altre parti. Le ombre ti dicono di quale luce si tratta.",
 	"figures.sides.steps.0.label": "Di fronte",
@@ -16,6 +16,8 @@
 	"figures.sides.steps.3.note": "La foglia è sottile, quindi la luce la attraversa e la fa risplendere davanti al muro più scuro.",
 	"figures.sides.caption": "Quattro foto di soggetti diversi, quindi dall’una all’altra non cambia solo la luce. In ognuna guarda dove cadono le ombre.",
 	"figures.dome.caption": "I riquadri incavati di una cupola. In quello segnato i gradini superiori sono scuri e quelli inferiori chiari, come succede con la luce dall’alto. L’apertura rotonda in cima alla cupola è fuori dall’inquadratura.",
+	"figures.candle.alt": "Una vecchia stampa in bianco e nero: una stanza buia, di notte, con persone intorno a un tavolo. Un uomo dai lunghi capelli grigi sta dietro un alto sostegno che regge una sfera di vetro con dentro un uccello bianco. Una bambina guarda in su verso l’uccello, un’altra si copre gli occhi. La luce viene dal tavolo, dove brilla un recipiente di vetro tondeggiante. I volti, le mani e la parte davanti dei vestiti sono chiari, e le schiene delle due persone più vicine sono quasi nere.",
+	"figures.candle.caption": "Una stampa del 1769 tratta dal dipinto di Wright. Il punto più luminoso è all’altezza del tavolo, e il museo dice che la candela si trova lì, dietro un recipiente di vetro. La piastra rotonda sotto la sfera di vetro è illuminata da sotto, e le schiene delle due persone più vicine restano scure.",
 	"figures.behind.items.0.label": "Cose compatte",
 	"figures.behind.items.0.note": "Le persone e la roccia non lasciano passare la luce e diventano forme scure.",
 	"figures.behind.items.1.label": "Gocce d’acqua",

@@ -1,7 +1,7 @@
 title: { en: Books about photography, uk: Книжки про фотографію }
 summary:
-  en: Nineteen books in seven subjects, with a line on what each one covers. Marked are those that can be read in Ukrainian or for free.
-  uk: Дев’ятнадцять книжок на сім тем і кілька слів про те, що є в кожній. Позначено ті, які можна прочитати українською або безкоштовно.
+  en: More than 2,700 books with a search and filters by topic, language, country and year. The list says what each one covers and which can be read in Ukrainian or for free.
+  uk: Понад 2700 книжок із пошуком і фільтрами за темою, мовою, країною та роком. Список каже, про що кожна і які можна прочитати українською або безкоштовно.
 cover: rome/40-reading
 related: [reading-a-photo, learning-to-see, talking-about-photos, making-a-series, how-film-works, who-owns-a-photo]
 figures:
@@ -11,9 +11,25 @@ figures:
     caption:
       en: A design book open at the page about the Olympus O-Product, with the camera itself lying on it. Two exposures overlap on the film, so a second page shows through on the right.
       uk: Книжка про дизайн, розгорнута на сторінці про Olympus O-Product, а на ній сама камера. Два знімки на плівці накладаються, тому праворуч проступає друга сторінка.
+  seaweed:
+    kind: photo
+    image: work:atkins-seaweed
+    alt: { en: "A page of an open book. A branching seaweed stands pale on an even blue ground, and its name, Cystoseira granulata, is written on a label at the lower right.", uk: "Сторінка розгорнутої книжки. Гілляста водорість світліє на рівному синьому тлі, а її назву, Cystoseira granulata, написано на етикетці праворуч унизу." }
+    caption:
+      en: This is what such a blue print looks like. The page, from about 1853, belongs to Photographs of British Algae by Anna Atkins. That book stands further down, under "Books of photographs".
+      uk: Так виглядає синій відбиток на солях заліза. Ця сторінка, зроблена близько 1853 року, належить до книжки Анни Аткінс Photographs of British Algae. Сама книжка стоїть нижче, у розділі «Книжки з фотографіями».
+  open-door:
+    kind: photo
+    image: work:talbot-open-door
+    alt: { en: "A brown-toned photograph of a stone doorway in sunlight. A broom leans in front of a half-open wooden door, a lantern hangs on the wall to the right, and the room behind the door is dark.", uk: "Фотографія в коричневих тонах: кам’яний дверний отвір на сонці. Перед напіввідчиненими дерев’яними дверима стоїть мітла, праворуч на стіні висить ліхтар, а в приміщенні за дверима темно." }
+    caption:
+      en: The Open Door by William Henry Fox Talbot, from before May 1844. The same picture is plate 6 in The Pencil of Nature, the first book in the list above. Both the negative and the print are on paper.
+      uk: «Відчинені двері» Вільяма Генрі Фокса Телбота, до травня 1844 року. Той самий знімок стоїть під номером 6 у The Pencil of Nature, першій книжці списку вище. І негатив, і відбиток зроблено на папері.
 sources:
   - { name: "Library of Congress catalogue: record of Sontag, On Photography", url: "https://lccn.loc.gov/77011916" }
   - { name: "Libris, the catalogue of Swedish libraries: years of first editions", url: "https://libris.kb.se/" }
   - { name: "ArtHuss: books about photography in Ukrainian", url: "https://www.arthuss.com.ua/" }
   - { name: "MOKSOP, Museum of the Kharkiv School of Photography: books", url: "https://moksop.org/" }
   - { name: "Project Gutenberg: The Pencil of Nature and its licence", url: "https://www.gutenberg.org/ebooks/33447" }
+  - { name: "The Metropolitan Museum of Art: Talbot, The Open Door", url: "https://www.metmuseum.org/art/collection/search/283068" }
+  - { name: "The Metropolitan Museum of Art: Atkins, Photographs of British Algae, the whole book", url: "https://www.metmuseum.org/art/collection/search/286656" }

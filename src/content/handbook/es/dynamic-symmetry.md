@@ -4,6 +4,8 @@ Dibuja una línea desde una esquina de la foto hasta la opuesta. Es la diagonal 
 
 Ahora empieza en otra esquina y dibuja una línea que llegue a una diagonal en ángulo recto. Se llama recíproca, y el sitio donde se cruzan, ojo. Dos diagonales y cuatro recíprocas dan cuatro ojos.
 
+[[hambidge]]
+
 La simetría dinámica propone poner el motivo en un ojo, o hacer que una forma alargada de la escena vaya a lo largo de una de las líneas.
 
 [[swan]]
@@ -37,6 +39,8 @@ El [método de las diagonales](handbook:diagonal-method) se parece, pero sus lí
 ## Qué se sabe de ella
 
 Jay Hambidge describió el sistema en [libros impresos en 1920](https://archive.org/details/dynamicsymmetry00hamb) y 1926. Midió edificios griegos y creía que los griegos los habían diseñado con él. Dos críticos, [Edwin Blake](https://archive.org/details/jstor-3046381) y [Rhys Carpenter](https://archive.org/details/jstor-497887), lo rebatieron en 1921: las versiones más completas, según lo explica [el historiador del arte Michael Quick](https://catalog.hathitrust.org/Record/002563669), podían describir cualquier forma. En 1979, Lee Malone dijo que esas teorías estaban desacreditadas. Pintores como George Bellows sí usaron el sistema.
+
+[[bellows]]
 
 También se dice que Henri Cartier-Bresson trabajaba así. Wikipedia lo repite sin citar ninguna fuente. En unas palabras suyas que recoge una revista, espera que la «regla de oro» no llegue nunca a grabarse en la pantalla de enfoque de una cámara. No se ha encontrado ninguna declaración suya sobre la simetría dinámica.
 
