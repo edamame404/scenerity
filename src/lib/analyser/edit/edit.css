@@ -34,7 +34,7 @@
 .an-ed-pcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin: 12px 0; } .an-ed-preset { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--rule); } .an-ed-preset .an-card { flex: 1; border: 0; overflow-wrap: anywhere; } .an-ed-preset canvas { max-width: 100%; max-height: 100%; } .an-ed-preset > .an-chip { margin: 0 12px 12px; align-self: flex-start; }
 /* matching other photos to the open one */
 .an-ed-mhead { margin-top: 18px; } .an-ed-mhead .an-chips { margin: 8px 0 14px; }
-.an-ed-mrow { padding: 14px 0; border-top: 1px solid var(--rule); } .an-ed-mname { display: flex; align-items: center; justify-content: space-between; gap: 10px; } .an-ed-mfull { flex: none; } .an-ed-mname > b { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; font-weight: 500; } .an-ed-mrow > p { margin: 8px 0 0; } .an-ed-mrow > p:empty { display: none; }
+.an-ed-mrow { padding: 14px 0; border-top: 1px solid var(--rule); } .an-ed-mname { display: flex; align-items: center; justify-content: space-between; gap: 10px; } .an-ed-mfull { flex: none; } .an-ed-mtick { display: flex; align-items: center; gap: 8px; min-width: 0; min-height: 28px; cursor: pointer; } .an-ed-mtick input { flex: none; width: 16px; height: 16px; margin: 0; accent-color: var(--ink); } .an-ed-mname b { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; font-weight: 500; } .an-ed-mrow > p { margin: 8px 0 0; } .an-ed-mrow > p:empty { display: none; }
 .an-ed-mcells { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 8px; }
 .an-ed-mcell { display: flex; flex-direction: column; gap: 6px; min-width: 0; padding: 4px 4px 6px; font: 400 12px/1.3 var(--ui); text-align: left; color: var(--ink); background: transparent; border: 1px solid var(--rule); border-radius: 2px; cursor: pointer; } .an-ed-mcell[aria-pressed='true'] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
 .an-ed-mpic { display: grid; place-items: center; aspect-ratio: 1; } .an-ed-mpic canvas { max-width: 100%; max-height: 100%; }
@@ -77,3 +77,8 @@ html.an-viewing { overflow: hidden; }
 @media (max-height: 520px) { .an-view-foot > p { display: none; } }
 /* one colour at a time: only the sliders of the chosen colour are shown */
 .an-ed-band[hidden] { display: none; } .an-ed-hues { margin-top: 12px; }
+.an-view-will:empty { display: none; } .an .an-view .an-view-will { color: var(--ink); }
+/* on a phone the ways stand in one line that slides sideways, so the photo keeps its room */
+@media (max-width: 860px) { .an-view-do > .an-chips:first-child { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; scrollbar-width: none; } .an-view-do > .an-chips:first-child .an-chip { flex: none; } }
+/* and the words under it scroll by themselves on a small screen */
+@media (max-width: 860px), (max-height: 560px) { .an-view-foot { flex: none; max-height: 40dvh; overflow-y: auto; } .an-view-top { flex-wrap: wrap; } }

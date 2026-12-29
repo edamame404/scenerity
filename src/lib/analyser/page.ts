@@ -861,6 +861,11 @@ const ed = editPart($<HTMLDetailsElement>('.an-ed'), lang, { el, fill, slider, t
 			const before = new Map<Shot, Before>(); for (const { key: k, set, balance } of list1) { const s = shots.find((x) => x.key === k); if (!s || s === here) continue; const was = { light: s.light, choice: s.choice?.balance, balance: s.balance }; s.light = withCopied(s.light, set, { model: here!.name }); if (coloursKey(balanceOf(s), null) !== coloursKey(balance, null)) setBalance(s, { ...(s.choice?.balance ?? s.balance ?? { places: [], whole: null }), settings: balance, hand: balance, touched: true }); before.set(s, { ...was, now: stamp(s) }); dress(s); }
 			lastMatch = { model: here!, before }; markRows(); paintGet();
 		},
+		async save(list1, heard) {
+			if (packing) return null; const list2 = list1.map(({ key: k, got }) => { const s = shots.find((x) => x.key === k)!; return { s, cut: got ? cutWith(s, withCopied(s.light, got.set, { model: here!.name }), got.balance) : s.cut }; });
+			return getAll(list2, heard);
+		},
+		halt() { if (performance.now() - began > 400) halt = true; },
 		matched: () => !!lastMatch && lastMatch.model === here,
 		unmatch() {
 			let back = 0, kept = 0; for (const [s, was] of lastMatch?.before ?? []) { if (!shots.includes(s)) continue; if (stamp(s) !== was.now) { kept++; continue; } s.light = was.light && s.light ? withReasons(was.light, s.light) : was.light;
@@ -1078,9 +1083,11 @@ let lastMatch: { model: Shot; before: Map<Shot, Before> } | null = null;
 /** The white balance of a photo of the list that is not open. */
 const balanceOf = (s: Shot): BalanceSettings => (s.choice?.balance ?? s.balance)?.settings ?? null, stamp = (s: Shot) => JSON.stringify([coloursKey(balanceOf(s), null), coloursKey((s.choice?.balance ?? s.balance)?.hand ?? null, null), s.light && stepsOf(s.light).map(({ id, on, set }) => [id, on, set])]);
 function setBalance(s: Shot, b: Balance) { if (s.choice) s.choice = { ...s.choice, balance: b }; else s.balance = b; }
+/** What a saved copy of a photo of the list would be with this light, colour and white balance. Its crop and rotation stay. */
+function cutWith(s: Shot, light: History | null, balance: BalanceSettings): Cut | null { const look = settingsOf(light), c = s.cut; return look || balance || c?.words ? { ...(c ?? { turn: 0, rect: [0, 0, 1, 1], tag: '', words: '' }), look, balance } : null; }
 /** What a saved copy of a photo that is not open would be, after another one gave it light and colour. Its small picture is made again when its row is in view. */
 function dress(s: Shot) {
-	const look = settingsOf(s.light), balance = balanceOf(s), c = s.cut; s.cut = look || balance || c?.words ? { ...(c ?? { turn: 0, rect: [0, 0, 1, 1], tag: '', words: '' }), look, balance } : null;
+	s.cut = cutWith(s, s.light, balanceOf(s));
 	s.shown = ''; peeper.unobserve(s.row); peeper.observe(s.row);
 }
 /** What the visitor chose for one photo. It is put away when they go to another one and comes back with it. */
@@ -1198,26 +1205,30 @@ const getAlso = el('label', { class: 'an-small an-also' }, el('input', { type: '
 $('.an-get').append(getButton, getNone, getAlso, getOthers);
 const HALF = 1.9e9;       // a ZIP of this kind and some browsers stop at 2 GB or a little over, so a larger set comes in several files
 function give(blob: Blob, name: string) { const a = el('a', { href: URL.createObjectURL(blob), download: name }) as HTMLAnchorElement; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 120_000); }
-async function getAll() {
-	if (packing) return;
-	catchUp(); halt = false; told = ''; toldBad = 0; began = performance.now(); packing = L.saving(1, shots.filter((s) => s.cut || also).length); paintGet();
+/** Without a list, everything the button under the photos names. The matching gives a list of its own: the photos ticked there, each with the version chosen for it. `heard` follows the progress there, and the answer is what the visitor is told at the end. */
+async function getAll(only: { s: Shot; cut: Cut | null }[] | null = null, heard?: (words: string) => void): Promise<string> {
+	if (packing) return '';
+	const says = (i: number, n: number) => { packing = L.saving(i, n); paintGet(); heard?.(packing); };
+	catchUp(); halt = false; told = ''; toldBad = 0; began = performance.now(); says(1, only?.length ?? shots.filter((s) => s.cut || also).length);
 	while (stale && !halt) await new Promise((r) => setTimeout(r, 40));       // a photo that was just turned is measured first
-	const list = shots.filter((s) => s.cut || also).map((s) => ({ s, cut: s.cut })), zips = [new Zip()], bad: string[] = [], less: string[] = [], done: [Shot, string][] = [];
+	const list = only ?? shots.filter((s) => s.cut || also).map((s) => ({ s, cut: s.cut })); let alone: { blob: Blob; name: string } | null = null; const zips = [new Zip()], bad: string[] = [], less: string[] = [], done: [Shot, string][] = [];
 	const top = new Set(shots.map((s) => (s.path.includes('/') ? s.path.split('/')[0] : ''))), name = `${top.size === 1 && !top.has('') ? [...top][0] : L.file}-${L.edited}`;
 	for (const [i, { s, cut }] of list.entries()) {
-		if (halt) break; packing = L.saving(i + 1, list.length); paintGet();
+		if (halt) break; says(i + 1, list.length);
 		try {
 			const f = cut ? await save({ blob: s.file, name: s.name }, cut.turn, cut.rect, tagged([cut.tag, wb.words.fileTag(cut.balance)].filter(Boolean).join('-'), cut.look), cut.balance, cut.look) : { blob: s.file as Blob, name: s.name, smaller: false };
 			if (halt) break;
-			if (zips.at(-1)!.count && zips.at(-1)!.size + f.blob.size > HALF) zips.push(new Zip());
-			await zips.at(-1)!.add(folderOf(s.path) + f.name, f.blob); if (f.smaller) less.push(s.name); done.push([s, copy(cut)]);
+			if (only?.length === 1) alone = f;       // one photo needs no ZIP
+			else { if (zips.at(-1)!.count && zips.at(-1)!.size + f.blob.size > HALF) zips.push(new Zip()); await zips.at(-1)!.add(folderOf(s.path) + f.name, f.blob); }
+			 if (f.smaller) less.push(s.name); done.push([s, copy(cut)]);
 		} catch { bad.push(s.name); }
 	}
 	const stopped = halt, files = stopped ? [] : zips.filter((z) => z.count).map((z, i, a) => [z, `${name}${a.length > 1 ? `-${i + 1}` : ''}.zip`] as const);
 	for (const [z, n] of files) { give(z.done(), n); if (files.length > 1) await new Promise((r) => setTimeout(r, 800)); }
-	if (files.length) { for (const [s, c] of done) { s.got = c; if (!c) liveCam.saved(s.file); } if (photo && res && now) paintBar(); }       // a photo from the camera that went in without changes is saved now
-	toldBad = 0; told = [stopped ? L.halted : files.length ? L.got(done.length, files.map((f) => f[1]).join(', ')) : '', less.length ? L.less(less.join(', ')) : '', bad.length ? L.lost(bad.join(', ')) : ''].filter(Boolean).join(' ');
-	packing = ''; paintGet();
+	if (alone && !stopped) give(alone.blob, alone.name);
+	if (files.length || (alone && !stopped)) { for (const [s, c] of done) { s.got = c; if (!c) liveCam.saved(s.file); } if (photo && res && now) paintBar(); }       // a photo from the camera that went in without changes is saved now
+	toldBad = 0; const words = [stopped ? L.halted : alone ? ed.words.match.gotOne(alone.name) : files.length ? L.got(done.length, files.map((f) => f[1]).join(', ')) : '', less.length ? L.less(less.join(', ')) : '', bad.length ? L.lost(bad.join(', ')) : ''].filter(Boolean).join(' ');
+	if (!only) told = words; packing = ''; paintGet(); return words;
 }
 // the arrow keys go through the list, and Enter opens a photo
 $('.an-reel').addEventListener('keydown', (e) => {

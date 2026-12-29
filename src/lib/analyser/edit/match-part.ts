@@ -34,6 +34,9 @@ export interface MatchPage {
 	/** The turn and the crop of a photo of the list, which its vignette follows. */
 	keptOf(key: number): Place['kept'];
 	match(list: Matched[]): void;
+	/** Downloads photos of the list, each with these settings, or as it is now where `got` is null. One comes as a picture, several come in a ZIP. The answer is what to tell the visitor, or null when another download is running. */
+	save(list: { key: number; got: Matched | null }[], heard: (words: string) => void): Promise<string | null>;
+	halt(): void;
 	/** Whether the last matching was made with the open photo as the model and can be taken back. */
 	matched(): boolean;
 	/** Takes the last matching back. Photos that were changed since keep what they have (`kept`). */
@@ -48,10 +51,12 @@ const LONG = 8, LEAST = 0.005;       // LEAST: a change of the white or black sh
 export function matchPart(E: EditText, lang: Lang, { el, slider, tell }: Pick<Tools, 'el' | 'slider' | 'tell'>, page: MatchPage) {
 	const M = E.match, small = (words: string) => el('p', { class: 'an-small' }, words), chip = (k: string, label: string, run: () => void) => el('button', { type: 'button', class: 'an-chip', 'data-k': k, onclick: run }, label);
 	const box = el('details', { class: 'an-ed-fold an-ed-match', hidden: true }, el('summary', {}, M.title)) as HTMLDetailsElement;
-	let rows: Row[] = [], bad: string[] = [], strength = 1, job = 0, blind = false, running = '', said = '', of = '', built = false, frame = 0;
-	const start = chip('ed-mgo', M.go, () => { if (running) stop(); else void run(); }), line = el('p', { class: 'an-small an-ed-mline' }), list = el('div', { class: 'an-ed-mrows' }), every = el('div', { class: 'an-chips', role: 'group', 'aria-label': M.all }), use = chip('ed-muse', M.use(0), give), back = chip('ed-mback', M.back, takeBack), head = el('div', { class: 'an-ed-mhead', hidden: true }), foot = el('div', { class: 'an-ed-mfoot' }, el('div', { class: 'an-chips' }, use, back), line);
+	let rows: Row[] = [], bad: string[] = [], strength = 1, job = 0, blind = false, running = '', saving = '', said = '', of = '', built = false, frame = 0;
+	const start = chip('ed-mgo', M.go, () => { if (running) stop(); else void run(); }), line = el('p', { class: 'an-small an-ed-mline' }), list = el('div', { class: 'an-ed-mrows' }), every = el('div', { class: 'an-chips', role: 'group', 'aria-label': M.all }), use = chip('ed-muse', M.use(0), give), back = chip('ed-mback', M.back, takeBack), get = chip('ed-mget', M.get(0), () => void download()), head = el('div', { class: 'an-ed-mhead', hidden: true }), foot = el('div', { class: 'an-ed-mfoot' }, el('div', { class: 'an-chips' }, use, get, back), line);
+	/** The photos ticked for the download, by key. They stay ticked when the versions are worked out again. */
+	const ticks = new Set<number>();
 	const view = matchView(E, el, {
-		count: () => rows.length, name: (i) => rows[i].name, look: (i, w) => (w ? lookIn(rows[i], w) : page.lookOf(rows[i].key)), says: (i, w) => says(rows[i], w), picked: (i) => rows[i].pick, pick: (i, w) => { rows[i].pick = w; said = ''; paint(); },
+		count: () => rows.length, name: (i) => rows[i].name, look: (i, w) => (w ? lookIn(rows[i], w) : page.lookOf(rows[i].key)), says: (i, w) => says(rows[i], w), picked: (i) => rows[i].pick, pick: (i, w) => { rows[i].pick = w; said = ''; paint(); }, ticked: (i) => ticks.has(rows[i].key), tick: (i, on) => tick([rows[i]], on),
 		source: (i) => ({ file: page.fileOf(rows[i].key), kept: page.keptOf(rows[i].key) }), model: () => ({ ...page.open(), look: page.modelLook() }), closed: (i) => { const b = rows[i]?.box.querySelector<HTMLElement>('.an-ed-mfull'); b?.scrollIntoView({ block: 'center' }); b?.focus({ preventScroll: true }); },
 	});
 	let force: ReturnType<Tools['slider']> | null = null;
@@ -59,7 +64,7 @@ export function matchPart(E: EditText, lang: Lang, { el, slider, tell }: Pick<To
 		built = true; box.append(tipBox(M.line, lang).box, el('div', { class: 'an-chips' }, start), head, list, foot,
 			el('details', { class: 'an-ed-mabout' }, el('summary', {}, M.about), ...WAYS.map((w) => el('p', {}, el('b', {}, `${M.ways[w].name}. `), `${M.ways[w].does} `, el('b', {}, `${E.costs}: `), M.ways[w].costs)), small(M.limits), small(M.kept)), view.box);
 		head.append(el('span', { class: 'label' }, M.all), every); every.append(...WAYS.map((w) => chip(`ed-mall-${w}`, M.ways[w].name, () => pickAll(w))), chip('ed-mall-none', M.none, () => pickAll(null)));
-		force = slider('.an-ed-mhead', 'ed-mforce', M.strength, [0, 100, 1], (v) => { strength = v / 100; said = ''; frame ||= requestAnimationFrame(() => { frame = 0; paint(); }); }); head.append(small(M.strengthNote));
+		force = slider('.an-ed-mhead', 'ed-mforce', M.strength, [0, 100, 1], (v) => { strength = v / 100; said = ''; frame ||= requestAnimationFrame(() => { frame = 0; paint(); }); }); head.append(small(M.strengthNote), el('span', { class: 'label' }, M.some), small(M.someNote), el('div', { class: 'an-chips' }, chip('ed-mevery', M.every, () => tick(rows, true)), chip('ed-mnobody', M.nobody, () => tick(rows, false))));
 	}
 
 	// ---------- working it out ----------
@@ -87,7 +92,7 @@ export function matchPart(E: EditText, lang: Lang, { el, slider, tell }: Pick<To
 	}
 	function add(r: Row) {
 		const full = (k: Way | null) => void view.open(rows.indexOf(r), k), cell = (k: Way | null) => el('div', { class: 'an-ed-mone' }, el('button', { type: 'button', class: 'an-ed-mcell', 'data-way': k ?? 'now', 'data-k': `ed-m${r.key}-${k ?? 'now'}`, 'aria-label': `${r.name}: ${k ? M.ways[k].name : M.now}`, onclick: () => { r.pick = r.pick === k ? null : k; said = ''; paint(); if (r.pick) tell(says(r)); } }, el('span', { class: 'an-ed-mpic' }, canvas(1, 1)), el('span', {}, k ? M.ways[k].name : M.now)), k && el('button', { type: 'button', class: 'an-ed-mbig', tabindex: -1, 'aria-label': M.view.openWay(r.name, M.ways[k].name), title: M.view.open, onclick: () => full(k) }, '⤢'));
-		r.box = el('div', { class: 'an-ed-mrow', role: 'group', 'aria-label': r.name }, el('div', { class: 'an-ed-mname' }, el('b', { title: r.name }, r.name), el('button', { type: 'button', class: 'an-chip an-ed-mfull', 'data-k': `ed-mfull-${r.key}`, 'aria-label': M.view.openOf(r.name), onclick: () => full(null) }, M.view.open)), el('div', { class: 'an-ed-mcells' }, cell(null), ...WAYS.map(cell)), el('p', { class: 'an-small' })); rows.push(r); list.append(r.box); watch.observe(r.box);
+		r.box = el('div', { class: 'an-ed-mrow', role: 'group', 'aria-label': r.name }, el('div', { class: 'an-ed-mname' }, el('label', { class: 'an-ed-mtick' }, el('input', { type: 'checkbox', 'data-k': `ed-mtick-${r.key}`, 'aria-label': M.tickOf(r.name), onchange: (e: Event) => tick([r], (e.target as HTMLInputElement).checked) }), el('b', { title: r.name }, r.name)), el('button', { type: 'button', class: 'an-chip an-ed-mfull', 'data-k': `ed-mfull-${r.key}`, 'aria-label': M.view.openOf(r.name), onclick: () => full(null) }, M.view.open)), el('div', { class: 'an-ed-mcells' }, cell(null), ...WAYS.map(cell)), el('p', { class: 'an-small' })); rows.push(r); list.append(r.box); watch.observe(r.box);
 	}
 
 	// ---------- choosing ----------
@@ -95,9 +100,19 @@ export function matchPart(E: EditText, lang: Lang, { el, slider, tell }: Pick<To
 	const settings = (r: Row, w: Way): Settings => ({ ...Object.fromEntries(ALL.map((k) => [k, r.from[k]])), ...mixOf(r.from, r.ways[w].set, strength) });
 	const lookIn = (r: Row, w: Way): Look => ({ ...page.lookOf(r.key), ...settings(r, w) });
 	function pickAll(w: Way | null) { for (const r of rows) r.pick = w; said = ''; paint(); tell(w ? M.allNow(M.ways[w].name, rows.length) : M.noneNow); }
+	function tick(some: Row[], on: boolean) { for (const r of some) if (on) ticks.add(r.key); else ticks.delete(r.key); said = ''; paint(); }
+	const ticked = () => rows.filter((r) => ticks.has(r.key));
+	/** What a photo of the list gets in the version that is chosen for it. */
+	function chosenFor(r: Row): Matched { const { temperature = 0, tint = 0, ...set } = settings(r, r.pick!); return { key: r.key, set, balance: temperature || tint ? { temperature, tint } : null }; }
+	/** The ticked photos as files. The list itself stays as it is: a version goes to the photo only with “Use”. */
+	async function download() {
+		if (saving) { page.halt(); return; } const some = ticked(); if (!some.length) { said = M.noTick; paint(); tell(said); return; }
+		saving = M.halt; try { said = await page.save(some.map((r) => ({ key: r.key, got: r.pick && chosenFor(r) })), (words) => { saving = words; paint(); }) ?? M.busy; } catch { said = E.said.failed; }
+		saving = ''; paint(); tell(said);
+	}
 	function give() {
 		const chosen = rows.filter((r) => r.pick); if (!chosen.length) { said = M.nothing; paint(); tell(said); return; }
-		page.match(chosen.map((r) => { const { temperature = 0, tint = 0, ...set } = settings(r, r.pick!); return { key: r.key, set, balance: temperature || tint ? { temperature, tint } : null }; }));
+		page.match(chosen.map(chosenFor));
 		for (const r of chosen) r.pick = null; said = M.used(chosen.length); paint(); tell(said);
 	}
 	function takeBack() { const { back: n, kept } = page.unmatch(); said = [M.returned(n), kept && M.changed(kept)].filter(Boolean).join(' '); paint(); tell(said); (use.hidden ? start : use).focus({ preventScroll: true }); }
@@ -122,14 +137,14 @@ export function matchPart(E: EditText, lang: Lang, { el, slider, tell }: Pick<To
 	function paint() {
 		const others = page.others(); box.hidden = !others.length; if (!box.open || !others.length) return; if (!built) build();
 		if (of && of !== page.modelKey()) { const had = rows.length || running; of = ''; forget(had ? M.stale : ''); }
-		const n = rows.filter((r) => r.pick).length; start.textContent = running ? M.halt : rows.length ? M.again : M.go; head.hidden = !rows.length; foot.classList.toggle('an-ed-mready', !!rows.length); use.hidden = !rows.length; back.hidden = !page.matched(); use.textContent = M.use(n); use.setAttribute('aria-disabled', String(!n));
+		const n = rows.filter((r) => r.pick).length; start.textContent = running ? M.halt : rows.length ? M.again : M.go; head.hidden = !rows.length; foot.classList.toggle('an-ed-mready', !!rows.length); use.hidden = !rows.length; back.hidden = !page.matched(); get.hidden = !rows.length && !saving; get.textContent = saving ? M.halt : M.get(ticked().length); get.setAttribute('aria-disabled', String(!saving && !ticked().length)); use.textContent = M.use(n); use.setAttribute('aria-disabled', String(!n));
 		for (const b of every.children as HTMLCollectionOf<HTMLElement>) { const w = b.dataset.k!.slice(8); b.setAttribute('aria-pressed', String(rows.length > 0 && rows.every((r) => (r.pick ?? 'none') === w))); }
-		const words = running || said || (rows.length && !n ? M.choose : ''); if (line.textContent !== words) line.textContent = words; force?.set(Math.round(strength * 100), `${Math.round(strength * 100)}%`); for (const r of rows) {
-			for (const b of r.box.querySelectorAll<HTMLElement>('.an-ed-mcell')) b.setAttribute('aria-pressed', String((b.dataset.way === 'now' ? null : b.dataset.way) === r.pick)); if (r.seen) draw(r);
+		const words = saving || running || said || (rows.length && !n ? M.choose : ''); if (line.textContent !== words) line.textContent = words; force?.set(Math.round(strength * 100), `${Math.round(strength * 100)}%`); for (const r of rows) {
+			r.box.querySelector('input')!.checked = ticks.has(r.key); for (const b of r.box.querySelectorAll<HTMLElement>('.an-ed-mcell')) b.setAttribute('aria-pressed', String((b.dataset.way === 'now' ? null : b.dataset.way) === r.pick)); if (r.seen) draw(r);
 		}
 	}
 	box.addEventListener('toggle', () => { if (box.open) paint(); else if (running) stop(); });
-	return { box, paint, /** Another photo is open. */ reset() { forget(); of = ''; } };
+	return { box, paint, /** Another photo is open. */ reset() { forget(); of = ''; ticks.clear(); } };
 }
 /** The settings of `l` without anything at 0, for a photo of the list that has none yet. */
 export const lookWith = (l: Look | null, b: BalanceSettings): Look => ({ ...(l ?? plain()), temperature: b?.temperature ?? 0, tint: b?.tint ?? 0 });

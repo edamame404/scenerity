@@ -25,7 +25,7 @@ export type { History, Change };
 export interface Other { key: number; name: string; has: boolean }
 /** What this part asks of the page, besides what the white balance asks too. `swap`: light and colour began to differ from the photo as shot, or no longer do, so the other part draws or rests.
  *  `centre` is where the window at full size starts, in shares of the photo as shot, and null while the photo is being measured. `copy` gives a change to other photos. */
-export interface Page extends Omit<BalancePage, 'mixed'> { swap(): void; balance(): BalanceSettings; setBalance(s: BalanceSettings): void; centre(): XY | null; others(): Other[]; copy(keys: number[], set: Change): void; list: Pick<MatchPage, 'glance' | 'things' | 'thingsDone' | 'fileOf' | 'open' | 'keptOf' | 'lookOf' | 'match' | 'matched' | 'unmatch'> }
+export interface Page extends Omit<BalancePage, 'mixed'> { swap(): void; balance(): BalanceSettings; setBalance(s: BalanceSettings): void; centre(): XY | null; others(): Other[]; copy(keys: number[], set: Change): void; list: Pick<MatchPage, 'glance' | 'things' | 'thingsDone' | 'fileOf' | 'open' | 'keptOf' | 'lookOf' | 'match' | 'matched' | 'unmatch' | 'save' | 'halt'> }
 
 const SMALL = 480, SKETCH = 1200, DRAFT = 640, CARD = 700;      // long sides: the grid of single pixels that is counted, the copy that follows a moving slider, the one for a slow device, and the one the small pictures are cut from
 const THUMB = 220;       // long side of the small picture of a preset

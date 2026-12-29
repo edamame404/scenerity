@@ -13,6 +13,8 @@ export interface ViewPage {
 	count(): number; name(i: number): string;
 	look(i: number, w: Way | null): Look; says(i: number, w: Way): string;
 	picked(i: number): Way | null; pick(i: number, w: Way | null): void;
+	/** Whether the photo is ticked for the download. */
+	ticked(i: number): boolean; tick(i: number, on: boolean): void;
 	source(i: number): Source; model(): Source & { name: string; look: Look };
 	/** The visitor is back on the page and looked at this photo last. */
 	closed(i: number): void;
@@ -26,8 +28,8 @@ export function matchView(E: EditText, el: Tools['el'], page: ViewPage) {
 	const pic = el('div', { class: 'an-view-pic', role: 'slider', tabindex: 0, 'data-k': 'ed-vline', 'aria-label': V.line, 'aria-valuemin': 0, 'aria-valuemax': 100 }, was, then, el('i', {}), left, right), wait = el('p', { class: 'an-view-wait' });
 	const model = el('div', { class: 'an-view-model', hidden: true }, like, el('span', { class: 'an-view-tag an-view-l' }, V.model)), stage = el('div', { class: 'an-view-stage' }, model, pic, wait);
 	const name = el('b', {}), nth = el('span', { class: 'an-small' }), prev = chip('ed-vprev', '‹', () => go(-1), { 'aria-label': V.prev }), next = chip('ed-vnext', '›', () => go(1), { 'aria-label': V.next });
-	const by = chip('ed-vmodel', V.beside, () => { beside = !beside; paint(); if (beside) void showModel(); }), ways = el('div', { class: 'an-chips', role: 'group', 'aria-label': V.ways }, ...WAYS.map((w) => chip(`ed-v-${w}`, M.ways[w].name, () => { way = w; paint(); void draw(); }))), take = chip('ed-vtake', V.take, () => { page.pick(i, page.picked(i) === way ? null : way); paint(); }), line = el('p', { class: 'an-small', role: 'status' });
-	const box = el('dialog', { class: 'an-view', 'aria-label': V.title }, el('div', { class: 'an-view-top' }, el('div', { class: 'an-chips' }, prev, next), el('div', { class: 'an-view-name' }, name, nth), by, chip('ed-vclose', V.close, () => box.close())), stage, el('div', { class: 'an-view-foot' }, el('div', { class: 'an-view-do' }, ways, take), line, el('p', { class: 'an-small an-view-hint' }, V.hint))) as HTMLDialogElement;
+	const by = chip('ed-vmodel', V.beside, () => { beside = !beside; paint(); if (beside) void showModel(); }), ways = el('div', { class: 'an-chips', role: 'group', 'aria-label': V.ways }, ...WAYS.map((w) => chip(`ed-v-${w}`, M.ways[w].name, () => { way = w; paint(); void draw(); }))), take = chip('ed-vtake', V.take, () => { page.pick(i, page.picked(i) === way ? null : way); paint(); }), mark = chip('ed-vtick', M.tick, () => { page.tick(i, !page.ticked(i)); paint(); }), line = el('p', { class: 'an-small', role: 'status' }), will = el('p', { class: 'an-small an-view-will', role: 'status' });
+	const box = el('dialog', { class: 'an-view', 'aria-label': V.title }, el('div', { class: 'an-view-top' }, el('div', { class: 'an-chips' }, prev, next), el('div', { class: 'an-view-name' }, name, nth), by, chip('ed-vclose', V.close, () => box.close())), stage, el('div', { class: 'an-view-foot' }, el('div', { class: 'an-view-do' }, ways, el('div', { class: 'an-chips' }, take, mark)), will, line, el('p', { class: 'an-small an-view-hint' }, V.hint))) as HTMLDialogElement;
 
 	// ---------- the line ----------
 	function place(v: number) { at = Math.max(0, Math.min(1, v)); pic.style.setProperty('--x', String(at)); const n = Math.round(at * 100); pic.setAttribute('aria-valuenow', String(n)); pic.setAttribute('aria-valuetext', V.share(n)); left.hidden = at < 0.16; right.hidden = at > 0.84; }
@@ -81,7 +83,7 @@ export function matchView(E: EditText, el: Tools['el'], page: ViewPage) {
 	new ResizeObserver(fit).observe(stage);
 	function paint() {
 		const n = page.count(), chosen = page.picked(i) === way; name.textContent = name.title = page.name(i); nth.textContent = V.nth(i + 1, n); prev.setAttribute('aria-disabled', String(i === 0)); next.setAttribute('aria-disabled', String(i === n - 1));
-		for (const b of ways.children as HTMLCollectionOf<HTMLElement>) b.setAttribute('aria-pressed', String(b.dataset.k === `ed-v-${way}`)); right.textContent = M.ways[way].name; take.setAttribute('aria-pressed', String(chosen)); by.setAttribute('aria-pressed', String(beside)); model.hidden = !beside; line.textContent = page.says(i, way); fit();
+		for (const b of ways.children as HTMLCollectionOf<HTMLElement>) { const on = b.dataset.k === `ed-v-${way}`; b.setAttribute('aria-pressed', String(on)); if (on && ways.scrollWidth > ways.clientWidth) ways.scrollLeft = b.offsetLeft - ways.offsetLeft - (ways.clientWidth - b.offsetWidth) / 2; } right.textContent = M.ways[way].name; take.setAttribute('aria-pressed', String(chosen)); mark.setAttribute('aria-pressed', String(page.ticked(i))); by.setAttribute('aria-pressed', String(beside)); model.hidden = !beside; line.textContent = page.says(i, way); const p = page.picked(i); will.textContent = page.ticked(i) ? M.willGet(p ? M.ways[p].name : M.now) : ''; fit();
 	}
 	function go(step: number) { const to = i + step; if (to < 0 || to >= page.count()) return; i = to; paint(); void load(); }
 	box.addEventListener('close', () => { job++; modelJob++; got = null; done = new Map(); was.width = then.width = like.width = 0; shown = false; if (mine && document.fullscreenElement) void document.exitFullscreen().catch(() => {}); mine = false; document.documentElement.classList.remove('an-viewing'); page.closed(i); });
