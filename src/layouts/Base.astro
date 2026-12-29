@@ -31,7 +31,7 @@ const nav = [
 	[href(lang, '/street-photography/'), L.photographs],
 	[href(lang, '/collages/'), L.collages],
 	...(HANDBOOK_LANGS.includes(lang) ? [[handbookHref(lang), L.handbook]] : []),
-	...(PAGE_LANGS.includes(lang) ? [[href(lang, '/analyser/'), L.analyser]] : []),
+	...(PAGE_LANGS.includes(lang) ? [[href(lang, '/editor/'), L.analyser]] : []),
 	[href(lang, '/about/'), L.about],
 ];
 const others = LANGS.filter((l) => l !== 'en');

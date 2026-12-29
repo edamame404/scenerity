@@ -1,3 +1,7 @@
 /photographs /street-photography/ 301
 /photographs/ /street-photography/ 301
 /photographs/* /street-photography/:splat 301
+/analyser /editor/ 301
+/analyser/ /editor/ 301
+/uk/analyser /uk/editor/ 301
+/uk/analyser/ /uk/editor/ 301

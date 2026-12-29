@@ -72,9 +72,9 @@ The list of languages is `LANGUAGES` in `src/i18n.ts`. English has no prefix; ev
 
 ## Photo editor (called analyser in the code)
 
-Visitors read "Photo editor" and «Редактор фото» since 29 December 2026. The address `/analyser/` and the names in the code stay.
+Visitors read "Photo editor" and «Редактор фото» since 29 December 2026. The page is at `/editor/` and `/uk/editor/`; the old addresses `/analyser/` and `/uk/analyser/` lead there (`public/_redirects`). The names in the code and the folder of the models, `/analyser/<file>`, stay.
 
-`/analyser/` and `/uk/analyser/`. Everything runs in the visitor's browser and the photo never leaves the device. The goal, the rule of the app and the open questions are in `~/src/photo-analyser` (`CLAUDE.md`, `PRODUCT.md`).
+Everything runs in the visitor's browser and the photo never leaves the device. The goal, the rule of the app and the open questions are in `~/src/photo-analyser` (`CLAUDE.md`, `PRODUCT.md`).
 
 - The rule: the page shows what is possible and never says which option is best. No score, no ranking, nothing preselected.
 - Texts are in `src/lib/analyser/strings.ts`, English and Ukrainian side by side. Everyday words first, the photography term in brackets, no detail left out. The readings are called measurements there, because the Ukrainian word for a reading would also mean a scientific study. A direction is always given as the rotation that levels the photo.

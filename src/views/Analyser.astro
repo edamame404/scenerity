@@ -26,7 +26,7 @@ const model = statSync(join(process.cwd(), 'public', MODEL)).size, runtime = sta
 	<div class="wrap an" id="an" data-model={MODEL} data-bytes={model} data-runtime={runtime} data-more={JSON.stringify(MORE)}>
 		<div class="lab-head">
 			<p class="an-back" hidden><a href="/">{T.back}</a></p>
-			<div class="an-title"><a class="an-logo" href={href(lang, '/analyser/')} aria-label={T.title}><AnalyserLogo /></a><h1 class="display">{T.title}</h1></div>
+			<div class="an-title"><a class="an-logo" href={href(lang, '/editor/')} aria-label={T.title}><AnalyserLogo /></a><h1 class="display">{T.title}</h1></div>
 			<Tip tip={T.line} more={T.more} />
 		</div>
 		<div class="an-open">
