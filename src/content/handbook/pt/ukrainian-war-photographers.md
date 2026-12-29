@@ -4,7 +4,7 @@ São ucranianos que registram a guerra da Rússia contra o próprio país deles,
 
 Os grupos seguem o tipo de trabalho, e dentro deles os nomes estão em ordem alfabética. Nenhuma foto dessas pessoas é mostrada aqui. Os links levam às páginas delas, e muitas têm imagens de pessoas feridas ou mortas. O artigo [fotografia de guerra](handbook:war-photography) conta como essa área começou e que regras ela tem.
 
-[[chalk]]
+[[soldier]]
 
 ## Evgeniy Maloletka
 

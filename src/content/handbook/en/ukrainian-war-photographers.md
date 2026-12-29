@@ -4,7 +4,7 @@ They are Ukrainians who record Russia's war against their own country, some of t
 
 The groups follow the kind of work, and names inside them are alphabetical. No photo by these people is shown here. The links lead to their pages, and many of those hold pictures of wounded or dead people. How the field began and which rules it has is told in [war photography](handbook:war-photography).
 
-[[chalk]]
+[[soldier]]
 
 ## Evgeniy Maloletka
 

@@ -4,7 +4,7 @@ Es sind Ukrainerinnen und Ukrainer, die Russlands Krieg gegen ihr eigenes Land f
 
 Die Gruppen richten sich nach der Art der Arbeit, innerhalb der Gruppen stehen die Namen alphabetisch. Von diesen Menschen wird hier kein Foto gezeigt. Die Links führen zu ihren Seiten, und auf vielen davon sind Bilder von verletzten oder toten Menschen zu sehen. Wie das Gebiet entstand und welche Regeln es hat, steht im Artikel [Kriegsfotografie](handbook:war-photography).
 
-[[chalk]]
+[[soldier]]
 
 ## Evgeniy Maloletka
 

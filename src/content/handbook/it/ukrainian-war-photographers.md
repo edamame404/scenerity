@@ -4,7 +4,7 @@ Sono ucraine e ucraini che documentano la guerra della Russia contro il loro pae
 
 I gruppi seguono il tipo di lavoro, e al loro interno i nomi sono in ordine alfabetico. Qui non c’è nessuna foto di queste persone. I link portano alle loro pagine, e molte contengono immagini di persone ferite o morte. Come è nata la fotografia di guerra e quali regole ha lo racconta l’articolo [fotografia di guerra](handbook:war-photography).
 
-[[chalk]]
+[[soldier]]
 
 ## Evgeniy Maloletka
 

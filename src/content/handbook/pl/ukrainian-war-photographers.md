@@ -4,7 +4,7 @@ To Ukrainki i Ukraińcy, którzy dokumentują wojnę Rosji przeciwko ich własne
 
 Grupy ułożono według rodzaju pracy, a nazwiska w nich alfabetycznie. Nie ma tu żadnego zdjęcia tych osób. Odnośniki prowadzą do ich stron, a na wielu z nich są zdjęcia rannych lub zabitych. O początkach tej dziedziny i jej zasadach mówi artykuł [Fotografia wojenna](handbook:war-photography).
 
-[[chalk]]
+[[soldier]]
 
 ## Evgeniy Maloletka
 

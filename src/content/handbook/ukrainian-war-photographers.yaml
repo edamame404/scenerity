@@ -2,16 +2,16 @@ title: { en: Ukrainian war photographers, uk: Українські воєнні 
 summary:
   en: Evgeniy Maloletka and fifteen other photographers who record Russia's war against Ukraine. What each of them made, and where to see the work.
   uk: Євген Малолєтка та ще п’ятнадцятеро фотографів, які фіксують війну росії проти України. Що зробив кожен із них і де побачити ці роботи.
-cover: occupied-childhood/04-chalk-hearts
+cover: occupied-childhood/01-soldier-claw-machine
 related: [war-photography, reading-a-photo, making-a-series, telling-what-happened, photographing-strangers]
 figures:
-  chalk:
+  soldier:
     kind: photo
-    image: occupied-childhood/04-chalk-hearts
-    alt: { en: "Chalk drawings on grey paving stones: a cat, two hearts and a star. Dry leaves lie around them, and a black shoe stands at the lower edge.", uk: "Крейдяні малюнки на сірій бруківці: кіт, два серця й зірка. Навколо лежить сухе листя, а біля нижнього краю видно чорний черевик." }
+    image: occupied-childhood/01-soldier-claw-machine
+    alt: { en: "A soldier with a crutch plays a claw machine at night. In the bright machine beside him sits a large white teddy bear with a yellow bow, and people wait behind him in the dark.", uk: "Солдат із милицею грає на автоматі з іграшками вночі. Поруч у яскраво освітленому автоматі сидить великий білий ведмедик із жовтим бантом, а позаду в темряві чекають люди." }
     caption:
-      en: This is no war photo, and none of the people in this article took it. It is a picture of chalk drawings on a pavement in Odesa from the series Occupied Childhood on this site, about a childhood that war has put out of reach.
-      uk: Це не воєнне фото, і зробив його не хтось із людей, про яких ця стаття. На знімку крейдяні малюнки на тротуарі в Одесі. Він належить до серії «Окуповане дитинство» на цьому сайті, про дитинство, яке війна зробила недосяжним.
+      en: "None of the people in this article took this photo. It is from the series Occupied Childhood on this site, about a childhood that war has put out of reach. It was taken in 2024 in Truskavets, a Ukrainian town where wounded soldiers come to recover."
+      uk: "Це фото зробив не хтось із людей, про яких ця стаття. Воно із серії «Окуповане дитинство» на цьому сайті, про дитинство, яке війна зробила недосяжним. Його знято 2024 року в Трускавці, куди поранені військові приїжджають відновлюватися."
   goya:
     kind: photo
     image: work:goya-i-saw-it
