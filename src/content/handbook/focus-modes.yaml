@@ -20,7 +20,7 @@ figures:
   runner:
     kind: photo
     image: geneva/19-runner-at-the-colonnade
-    draw: [{ box: [0.73, 0.545, 0.09, 0.145] }]
+    draw: [{ box: [0.777, 0.553, 0.082, 0.13] }]
     caption:
       en: A runner on a park road, marked with a box. Someone coming towards the camera at 3 metres a second is 60 centimetres nearer after a fifth of a second.
       uk: Бігун на парковій дорозі, позначений рамкою. Той, хто біжить до камери зі швидкістю 3 метри за секунду, за п’яту частину секунди стає ближчим на 60 сантиметрів.

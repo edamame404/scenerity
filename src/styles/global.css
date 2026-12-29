@@ -129,12 +129,10 @@ dialog.lightbox.idle .bar > *, dialog.lightbox.idle .foot > * { pointer-events: 
 .lightbox .cap { font: 400 13px/1.5 var(--ui); background: var(--paper); padding: 6px 10px; border-radius: 3px; }
 .lightbox #lb-count { background: var(--paper); padding: 6px 10px; border-radius: 3px; color: var(--ink); white-space: nowrap; }
 
-/* the analyser's logo (src/components/AnalyserLogo.astro): a black tile in both themes. In the viewer its name shows under it on pointing */
+/* the analyser's logo (src/components/AnalyserLogo.astro): a black tile in both themes. */
 .an-logo { position: relative; display: inline-block; flex: none; width: 52px; height: 32px; border: 1px solid var(--ink); border-radius: 3px; background: #000; color: var(--ink); text-decoration: none; }
 .an-logo::after { content: ''; position: absolute; inset: -7px -3px; }
 .an-logo > svg { position: absolute; inset: -1px; width: 52px; height: 32px; overflow: hidden; }
-.an-logo > span { position: absolute; z-index: 1; top: calc(100% + 8px); left: 0; padding: 7px 9px; font: 400 12px/1 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; background: var(--paper); border: 1px solid var(--ink); border-radius: 3px; opacity: 0; pointer-events: none; }
-.an-logo:is(:hover, :focus-visible) > span { opacity: 1; }
 .an-logo path { fill: none; stroke: var(--accent); stroke-width: 2; } .an-logo rect { fill: #f4ffd6; }
 .an-logo :is(path, rect, .m) { transition: transform 0.22s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.16s linear; }
 .an-logo .c { opacity: 0; transform: translateX(9px); }

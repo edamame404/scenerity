@@ -2,13 +2,11 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Tile from '../components/Tile.astro';
-import AnalyserLogo from '../components/AnalyserLogo.astro';
 import { fmtRange, orderPhotos, albumMeta, photoMeta, ratioOf, pad } from '../lib';
 import sizes from '../data/photo-sizes.json';
 import { langOf, href, t, tr } from '../i18n';
 import { albumWords, photoWords } from '../album-words';
 import { pageWords } from '../lib/search';
-import { PAGE_LANGS } from '../lib/analyser/strings';
 const lang = langOf(Astro.url.pathname);
 const L = t(lang);
 
@@ -102,7 +100,6 @@ else if (!S && !wide && summary.length > 160) desc = summary.slice(0, summary.la
 			<div class="bar">
 				<span class="label" id="lb-count"></span>
 				<div class="tools">
-					{!art && <a class="lb-an an-logo" href={href(PAGE_LANGS.includes(lang) ? lang : 'en', '/analyser/')} hreflang={PAGE_LANGS.includes(lang) ? undefined : 'en'}><AnalyserLogo /><span>{L.analyser}{!PAGE_LANGS.includes(lang) && ' (EN)'}</span></a>}
 					<button type="button" id="lb-out" aria-label={L.zoomOut}>-</button>
 					<button type="button" id="lb-in" aria-label={L.zoomIn}>+</button>
 					<button type="button" id="lb-full">{L.fullscreen}</button>
@@ -311,11 +308,9 @@ else if (!S && !wide && summary.length > 160) desc = summary.slice(0, summary.la
 	</script>
 	<script>
 		import { attachTileFx } from '../lib/view-fx';
-		import { attachAnalyser } from '../lib/analyser/viewer-link';
 		// collages stay as they are: no mark placing and no photo study
 		if (!document.querySelector('.wrap[data-kind="collages"]')) {
 			attachTileFx();
-			attachAnalyser();
 			// the photo study is on trial: local preview only
 			import('../lib/photo-study').then((m) => m.attachStudy());
 		}
