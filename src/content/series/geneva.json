@@ -17,16 +17,6 @@
 	},
 	"photos": [
 		{
-			"file": "32-tree-in-the-window",
-			"alt": "Bare branches and a few leaves reflected in a window pane that cuts the frame diagonally, dark ground above it and the blurred ribs of a white radiator in the corner",
-			"caption": "Tree in the window",
-			"place": "Zurich",
-			"uk": {
-				"alt": "Голі гілки з поодинокими листками відбиваються у віконній шибці, яка перетинає кадр по діагоналі, над нею темна земля, у кутку розмиті ребра білого радіатора",
-				"caption": "Дерево у вікні"
-			}
-		},
-		{
 			"file": "29-les-corsaires",
 			"alt": "Three boats on stands seen bow-on, two covered and marked Les Corsaires and a small yellow one between them, dark clouds over the lake",
 			"caption": "Les Corsaires",
@@ -314,6 +304,16 @@
 			"uk": {
 				"alt": "Двоє людей рибалять на краю помосту з блакитною сумкою-холодильником, через озеро будівлі набережної й гори в хмарах",
 				"caption": "Двоє на помості"
+			}
+		},
+		{
+			"file": "32-tree-in-the-window",
+			"alt": "Bare branches and a few leaves reflected in a window pane that cuts the frame diagonally, dark ground above it and the blurred ribs of a white radiator in the corner",
+			"caption": "Tree in the window",
+			"place": "Zurich",
+			"uk": {
+				"alt": "Голі гілки з поодинокими листками відбиваються у віконній шибці, яка перетинає кадр по діагоналі, над нею темна земля, у кутку розмиті ребра білого радіатора",
+				"caption": "Дерево у вікні"
 			}
 		},
 		{
