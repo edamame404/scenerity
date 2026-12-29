@@ -82,3 +82,10 @@ html.an-viewing { overflow: hidden; }
 @media (max-width: 860px) { .an-view-do > .an-chips:first-child { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; scrollbar-width: none; } .an-view-do > .an-chips:first-child .an-chip { flex: none; } }
 /* and the words under it scroll by themselves on a small screen */
 @media (max-width: 860px), (max-height: 560px) { .an-view-foot { flex: none; max-height: 40dvh; overflow-y: auto; } .an-view-top { flex-wrap: wrap; } }
+/* full screen: the arrows to the other photos stand on both sides of the photo, on a narrow window in the top line */
+.an-view-mid { flex: 1; min-height: 0; display: flex; gap: 10px; } .an-view-mid > .an-view-stage { min-width: 0; }
+.an .an-view-step { flex: none; width: 56px; padding: 0; border: 1px solid var(--mute); background: none; color: var(--ink); font: 400 32px/1 var(--ui); cursor: pointer; } .an .an-view-step:hover { border-color: var(--ink); } .an .an-view-step[aria-disabled='true'] { opacity: 0.35; cursor: default; border-color: var(--mute); }
+@media (min-width: 861px) { .an-view-top > .an-chips:first-child { display: none; } }
+@media (max-width: 860px) { .an .an-view-step { display: none; } }
+/* a phone held sideways: the name stays in the top line, so the photo gets that height */
+@media (max-width: 960px) and (max-height: 520px) { .an-view-top { flex-wrap: nowrap; } .an-view-top .an-view-name { order: 0; flex-basis: 0; } }

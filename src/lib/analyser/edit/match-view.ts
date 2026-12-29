@@ -1,5 +1,6 @@
 // One photo of the matching in the whole window: the photo as it is now on the left of a line, one version on the right of it, and the line goes along with the cursor. The model can stand beside it.
 // Looking and choosing are two things: the buttons of the ways only show, and “Choose this version” chooses. The pictures have every setting in them, sharpness and noise too, so they are what will be saved, in the size of the screen.
+// The left and right keys and the arrows beside the photo go to another photo and keep the way that is shown; the up and down keys move the line.
 import type { Tools } from '../whitebalance-part.ts';
 import { large, type Large } from '../cut.ts';
 import { farWhile } from '../whitebalance-far.ts';
@@ -28,8 +29,10 @@ export function matchView(E: EditText, el: Tools['el'], page: ViewPage) {
 	const pic = el('div', { class: 'an-view-pic', role: 'slider', tabindex: 0, 'data-k': 'ed-vline', 'aria-label': V.line, 'aria-valuemin': 0, 'aria-valuemax': 100 }, was, then, el('i', {}), left, right), wait = el('p', { class: 'an-view-wait' });
 	const model = el('div', { class: 'an-view-model', hidden: true }, like, el('span', { class: 'an-view-tag an-view-l' }, V.model)), stage = el('div', { class: 'an-view-stage' }, model, pic, wait);
 	const name = el('b', {}), nth = el('span', { class: 'an-small' }), prev = chip('ed-vprev', '‹', () => go(-1), { 'aria-label': V.prev }), next = chip('ed-vnext', '›', () => go(1), { 'aria-label': V.next });
+	// the same two beside the photo, where there is room for them; edit.css shows one pair at a time
+	const side = (k: string, sign: string, label: string, step: number) => el('button', { type: 'button', class: 'an-view-step', 'data-k': k, 'aria-label': label, title: label, onclick: () => go(step) }, sign), back = side('ed-vback', '‹', V.prev, -1), forth = side('ed-vforth', '›', V.next, 1);
 	const by = chip('ed-vmodel', V.beside, () => { beside = !beside; paint(); if (beside) void showModel(); }), ways = el('div', { class: 'an-chips', role: 'group', 'aria-label': V.ways }, ...WAYS.map((w) => chip(`ed-v-${w}`, M.ways[w].name, () => { way = w; paint(); void draw(); }))), take = chip('ed-vtake', V.take, () => { page.pick(i, page.picked(i) === way ? null : way); paint(); }), mark = chip('ed-vtick', M.tick, () => { page.tick(i, !page.ticked(i)); paint(); }), line = el('p', { class: 'an-small', role: 'status' }), will = el('p', { class: 'an-small an-view-will', role: 'status' });
-	const box = el('dialog', { class: 'an-view', 'aria-label': V.title }, el('div', { class: 'an-view-top' }, el('div', { class: 'an-chips' }, prev, next), el('div', { class: 'an-view-name' }, name, nth), by, chip('ed-vclose', V.close, () => box.close())), stage, el('div', { class: 'an-view-foot' }, el('div', { class: 'an-view-do' }, ways, el('div', { class: 'an-chips' }, take, mark)), will, line, el('p', { class: 'an-small an-view-hint' }, V.hint))) as HTMLDialogElement;
+	const box = el('dialog', { class: 'an-view', 'aria-label': V.title }, el('div', { class: 'an-view-top' }, el('div', { class: 'an-chips' }, prev, next), el('div', { class: 'an-view-name', role: 'status' }, name, nth), by, chip('ed-vclose', V.close, () => box.close())), el('div', { class: 'an-view-mid' }, back, stage, forth), el('div', { class: 'an-view-foot' }, el('div', { class: 'an-view-do' }, ways, el('div', { class: 'an-chips' }, take, mark)), will, line, el('p', { class: 'an-small an-view-hint' }, V.hint))) as HTMLDialogElement;
 
 	// ---------- the line ----------
 	function place(v: number) { at = Math.max(0, Math.min(1, v)); pic.style.setProperty('--x', String(at)); const n = Math.round(at * 100); pic.setAttribute('aria-valuenow', String(n)); pic.setAttribute('aria-valuetext', V.share(n)); left.hidden = at < 0.16; right.hidden = at > 0.84; }
@@ -37,7 +40,7 @@ export function matchView(E: EditText, el: Tools['el'], page: ViewPage) {
 	stage.addEventListener('pointermove', follow); stage.addEventListener('pointerdown', (e) => { follow(e); if (e.pointerType !== 'mouse') stage.setPointerCapture(e.pointerId); });
 	box.addEventListener('keydown', (e) => {
 		e.stopPropagation(); if (e.ctrlKey || e.metaKey || e.altKey) return;       // the page behind has keys of its own
-		const to = { ArrowLeft: at - 0.05, ArrowDown: at - 0.05, ArrowRight: at + 0.05, ArrowUp: at + 0.05, Home: 0, End: 1 }[e.key]; if (to !== undefined) { e.preventDefault(); place(to); }
+		const to = { ArrowDown: at - 0.05, ArrowUp: at + 0.05, Home: 0, End: 1 }[e.key], step = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (step) { e.preventDefault(); go(step); } if (to !== undefined) { e.preventDefault(); place(to); }
 	});
 
 	// ---------- the pictures ----------
@@ -82,7 +85,7 @@ export function matchView(E: EditText, el: Tools['el'], page: ViewPage) {
 	}
 	new ResizeObserver(fit).observe(stage);
 	function paint() {
-		const n = page.count(), chosen = page.picked(i) === way; name.textContent = name.title = page.name(i); nth.textContent = V.nth(i + 1, n); prev.setAttribute('aria-disabled', String(i === 0)); next.setAttribute('aria-disabled', String(i === n - 1));
+		const n = page.count(), chosen = page.picked(i) === way; name.textContent = name.title = page.name(i); nth.textContent = V.nth(i + 1, n); for (const b of [prev, back]) b.setAttribute('aria-disabled', String(i === 0)); for (const b of [next, forth]) b.setAttribute('aria-disabled', String(i === n - 1));
 		for (const b of ways.children as HTMLCollectionOf<HTMLElement>) { const on = b.dataset.k === `ed-v-${way}`; b.setAttribute('aria-pressed', String(on)); if (on && ways.scrollWidth > ways.clientWidth) ways.scrollLeft = b.offsetLeft - ways.offsetLeft - (ways.clientWidth - b.offsetWidth) / 2; } right.textContent = M.ways[way].name; take.setAttribute('aria-pressed', String(chosen)); mark.setAttribute('aria-pressed', String(page.ticked(i))); by.setAttribute('aria-pressed', String(beside)); model.hidden = !beside; line.textContent = page.says(i, way); const p = page.picked(i); will.textContent = page.ticked(i) ? M.willGet(p ? M.ways[p].name : M.now) : ''; fit();
 	}
 	function go(step: number) { const to = i + step; if (to < 0 || to >= page.count()) return; i = to; paint(); void load(); }

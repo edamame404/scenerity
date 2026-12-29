@@ -111,7 +111,7 @@ const en = {
 		step: (name: string) => `to match ${name}`,
 		view: {
 			open: 'Full screen', openOf: (name: string) => `${name}: look at it full screen`, openWay: (name: string, way: string) => `${name}, ${way}: look at it full screen`, title: 'The photo now and in one version', line: 'The line between the photo as it is now and the version', share: (n: number) => `${n}% as it is now, ${100 - n}% the version`,
-			hint: 'Move the cursor or a finger across the photo. Left of the line it is as it is now, right of the line it is this version.', prev: 'Photo before', next: 'Next photo', nth: (i: number, n: number) => `${i} of ${n}`, ways: 'The version you see', take: 'Choose this version', beside: 'Model beside it', model: 'Model', close: 'Close', wait: 'The photo is being prepared.',
+			hint: 'Move the cursor or a finger across the photo. Left of the line it is as it is now, right of the line it is this version. The keys ← and → show the other photos, ↑ and ↓ move the line.', prev: 'Photo before', next: 'Next photo', nth: (i: number, n: number) => `${i} of ${n}`, ways: 'The version you see', take: 'Choose this version', beside: 'Model beside it', model: 'Model', close: 'Close', wait: 'The photo is being prepared.',
 		},
 	},
 	/** For the page around the part. */
@@ -217,7 +217,7 @@ const uk: EditText = {
 		step: (name) => `щоб було схоже на ${name}`,
 		view: {
 			open: 'На весь екран', openOf: (name) => `${name}: відкрити на весь екран`, openWay: (name, way) => `${name}, «${way}»: відкрити на весь екран`, title: 'Фото зараз і в одному з варіантів', line: 'Лінія між фото, яким воно є зараз, і варіантом', share: (n) => `${n}% як зараз, ${100 - n}% варіант`,
-			hint: 'Ведіть по фото курсором або пальцем. Ліворуч від лінії воно таке, як зараз, праворуч таке, як у цьому варіанті.', prev: 'Попереднє фото', next: 'Наступне фото', nth: (i, n) => `${i} з ${n}`, ways: 'Варіант, який ви бачите', take: 'Обрати цей варіант', beside: 'Зразок поруч', model: 'Зразок', close: 'Закрити', wait: 'Готую фото.',
+			hint: 'Ведіть по фото курсором або пальцем. Ліворуч від лінії воно таке, як зараз, праворуч таке, як у цьому варіанті. Клавіші ← і → показують інші фото, ↑ і ↓ рухають лінію.', prev: 'Попереднє фото', next: 'Наступне фото', nth: (i, n) => `${i} з ${n}`, ways: 'Варіант, який ви бачите', take: 'Обрати цей варіант', beside: 'Зразок поруч', model: 'Зразок', close: 'Закрити', wait: 'Готую фото.',
 		},
 	},
 	page: {
