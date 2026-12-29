@@ -31,7 +31,7 @@ figures:
       - label: { en: As published, uk: Як на сайті }
         image: geneva/07-leaf-on-water
         alt: { en: "An orange leaf on pale green water with soft ripples.", uk: "Помаранчевий листок на світло-зеленій воді з м’якими брижами." }
-        note: { en: "Nearly all of the photo, 95 percent, lies in the middle step.", uk: "Майже все фото, 95 відсотків, лежить на середньому ступені." }
+        note: { en: "Nearly all of the photo, 96 percent, lies in the middle step.", uk: "Майже все фото, 96 відсотків, лежить на середньому ступені." }
       - label: { en: Half the contrast, uk: Контраст удвічі менший }
         image: edit:light-and-dark/leaf-lower-contrast
         alt: { en: "The same leaf with half the contrast. The water is an almost even green, and the ripples are faint.", uk: "Той самий листок із контрастом, удвічі меншим. Вода майже рівно зелена, брижі ледь видно." }

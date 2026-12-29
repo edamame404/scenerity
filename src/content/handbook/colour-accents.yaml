@@ -24,8 +24,8 @@ figures:
         note: { en: "The leaf covers about 2.3 percent.", uk: "Листок займає близько 2,3 відсотка." }
     edit: { en: "cropped to 9 percent of the published photo; the colours were left as they are.", uk: "обрізано до 9 відсотків опублікованого фото, кольори лишилися такими, як були." }
     caption:
-      en: One warm accent on cool green, with two shares of the frame.
-      uk: Один теплий акцент на холодному зеленому з двома частками кадру.
+      en: One warm accent on muted green, with two shares of the frame.
+      uk: Один теплий акцент на приглушеному зеленому з двома частками кадру.
   fondue:
     kind: compare
     before: { image: geneva/14-fondue, label: { en: As published, uk: Як на сайті } }

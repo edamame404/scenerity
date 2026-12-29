@@ -1,5 +1,5 @@
 {
-	"_source": "45e40f748002",
+	"_source": "ed0583fc9bb5",
 	"title": "亮、暗与对比度",
 	"summary": "有些照片以暗为主，有些以亮为主，有些介于中间。这篇文章讲怎样把亮部和暗部看成简单的形状，阳光下和阴影里相差多少，以及照片的哪一部分会保留细节。",
 	"figures.tones.before.label": "网站原样",
@@ -14,7 +14,7 @@
 	"figures.range.caption": "两张黑白照片，亮的比例几乎相同，暗的比例差别很大。数字是在网站上的照片上测量的，经过四舍五入。",
 	"figures.contrast.steps.0.label": "网站原样",
 	"figures.contrast.steps.0.alt": "浅绿色水面上一片橙色叶子，水面有柔和的波纹。",
-	"figures.contrast.steps.0.note": "几乎整张照片都在中间一级，占 95%。",
+	"figures.contrast.steps.0.note": "几乎整张照片都在中间一级，占 96%。",
 	"figures.contrast.steps.1.label": "一半对比度",
 	"figures.contrast.steps.1.alt": "同一片叶子，对比度减半。水面几乎是均匀的绿色，波纹很淡。",
 	"figures.contrast.steps.1.note": "波纹几乎消失，叶子主要靠颜色显出来。",
