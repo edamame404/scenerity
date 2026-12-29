@@ -9,24 +9,24 @@ figures:
     kind: steps
     steps:
       - label: { en: As published, uk: Як на сайті }
-        image: geneva/03-swan-by-the-wall
+        image: geneva/02-swan-under-footbridge
         alt: { en: "A white swan on dark water below a stained concrete wall. Three points are marked: on the feathers, on the pale upper part of the wall and on a brown stain.", uk: "Білий лебідь на темній воді під бетонною стіною з плямами. Позначено три точки: на пір’ї, на світлій верхній частині стіни й на бурій плямі." }
-        draw: [{ point: [0.42, 0.61] }, { point: [0.35, 0.1] }, { point: [0.3, 0.27] }]
+        draw: [{ point: [0.448, 0.731] }, { point: [0.423, 0.319] }, { point: [0.405, 0.456] }]
         note: { en: "The three places used in the next steps. All of them lean towards yellow, the stain most of all.", uk: "Три місця для наступних кроків. Усі мають жовтуватий відтінок, пляма найсильніший." }
       - label: { en: Feathers as grey, uk: Пір’я як сіре }
         image: edit:custom-white-balance/from-the-feathers
         alt: { en: "The same photo with a small shift to blue. The feathers have no tint, and the wall is still slightly yellow. The marked point is on the swan's body.", uk: "Те саме фото з малим зсувом до синього. Пір’я без відтінку, а стіна ще трохи жовтувата. Точка стоїть на тілі лебедя." }
-        draw: [{ point: [0.42, 0.61] }]
+        draw: [{ point: [0.448, 0.731] }]
         note: { en: "The feathers lose their tint. The wall keeps some yellow.", uk: "Пір’я втрачає відтінок. На стіні лишається трохи жовтого." }
       - label: { en: Wall as grey, uk: Стіна як сіра }
         image: edit:custom-white-balance/from-the-wall
         alt: { en: "The same photo, a little cooler. The pale part of the wall is plain grey, and the feathers are slightly blue. The marked point is on the pale part of the wall.", uk: "Те саме фото, трохи холодніше. Світла частина стіни просто сіра, а пір’я трохи синювате. Точка стоїть на світлій частині стіни." }
-        draw: [{ point: [0.35, 0.1] }]
+        draw: [{ point: [0.423, 0.319] }]
         note: { en: "The pale concrete turns plain grey. The feathers become slightly blue.", uk: "Світлий бетон стає просто сірим. Пір’я набуває легкої синяви." }
       - label: { en: Stain as grey, uk: Пляма як сіра }
         image: edit:custom-white-balance/from-the-stain
         alt: { en: "The same photo, clearly blue. The marked stain is grey, while the pale wall, the railing and the feathers look blue.", uk: "Те саме фото, помітно синє. Позначена пляма сіра, а світла стіна, поручні й пір’я здаються синіми." }
-        draw: [{ point: [0.3, 0.27] }]
+        draw: [{ point: [0.405, 0.456] }]
         note: { en: "The brown stain turns grey, and everything pale turns blue.", uk: "Бура пляма стає сірою, а все світле синіє." }
     edit: { en: "red, green and blue were made stronger or weaker across the whole picture, until the marked place had no tint.", uk: "червоний, зелений і синій на всьому знімку посилено або послаблено, доки позначене місце не втратило відтінок." }
     caption:

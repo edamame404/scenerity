@@ -365,26 +365,26 @@
 		]
 	},
 	"sharpening/swan-plain": {
-		"photo": "geneva/03-swan-by-the-wall",
+		"photo": "geneva/02-swan-under-footbridge",
 		"ops": [
 			[
 				"crop",
-				0.25,
-				0.4,
-				0.55,
-				0.3
+				0.3872,
+				0.5615,
+				0.1976,
+				0.2427
 			]
 		]
 	},
 	"sharpening/swan-fine": {
-		"photo": "geneva/03-swan-by-the-wall",
+		"photo": "geneva/02-swan-under-footbridge",
 		"ops": [
 			[
 				"crop",
-				0.25,
-				0.4,
-				0.55,
-				0.3
+				0.3872,
+				0.5615,
+				0.1976,
+				0.2427
 			],
 			[
 				"sharpen",
@@ -394,14 +394,14 @@
 		]
 	},
 	"sharpening/swan-strong": {
-		"photo": "geneva/03-swan-by-the-wall",
+		"photo": "geneva/02-swan-under-footbridge",
 		"ops": [
 			[
 				"crop",
-				0.25,
-				0.4,
-				0.55,
-				0.3
+				0.3872,
+				0.5615,
+				0.1976,
+				0.2427
 			],
 			[
 				"sharpen",
@@ -411,14 +411,14 @@
 		]
 	},
 	"sharpening/swan-wide": {
-		"photo": "geneva/03-swan-by-the-wall",
+		"photo": "geneva/02-swan-under-footbridge",
 		"ops": [
 			[
 				"crop",
-				0.25,
-				0.4,
-				0.55,
-				0.3
+				0.3872,
+				0.5615,
+				0.1976,
+				0.2427
 			],
 			[
 				"sharpen",
@@ -724,11 +724,24 @@
 		]
 	},
 	"custom-white-balance/from-the-feathers": {
-		"photo": "geneva/03-swan-by-the-wall",
+		"photo": "geneva/02-swan-under-footbridge",
 		"ops": [
 			[
 				"warmth",
-				-0.28
+				-0.33
+			],
+			[
+				"tint",
+				0.15
+			]
+		]
+	},
+	"custom-white-balance/from-the-wall": {
+		"photo": "geneva/02-swan-under-footbridge",
+		"ops": [
+			[
+				"warmth",
+				-0.7
 			],
 			[
 				"tint",
@@ -736,29 +749,16 @@
 			]
 		]
 	},
-	"custom-white-balance/from-the-wall": {
-		"photo": "geneva/03-swan-by-the-wall",
-		"ops": [
-			[
-				"warmth",
-				-0.57
-			],
-			[
-				"tint",
-				0.17
-			]
-		]
-	},
 	"custom-white-balance/from-the-stain": {
-		"photo": "geneva/03-swan-by-the-wall",
+		"photo": "geneva/02-swan-under-footbridge",
 		"ops": [
 			[
 				"warmth",
-				-1.25
+				-1.49
 			],
 			[
 				"tint",
-				0.44
+				0.49
 			]
 		]
 	},

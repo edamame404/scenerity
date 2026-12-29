@@ -330,24 +330,24 @@
 	},
 	"custom-white-balance/from-the-feathers": {
 		"size": [
-			1066,
-			1600
+			1600,
+			1066
 		],
-		"photo": "geneva/03-swan-by-the-wall"
+		"photo": "geneva/02-swan-under-footbridge"
 	},
 	"custom-white-balance/from-the-stain": {
 		"size": [
-			1066,
-			1600
+			1600,
+			1066
 		],
-		"photo": "geneva/03-swan-by-the-wall"
+		"photo": "geneva/02-swan-under-footbridge"
 	},
 	"custom-white-balance/from-the-wall": {
 		"size": [
-			1066,
-			1600
+			1600,
+			1066
 		],
-		"photo": "geneva/03-swan-by-the-wall"
+		"photo": "geneva/02-swan-under-footbridge"
 	},
 	"depth-of-field/chandelier-first": {
 		"size": [
@@ -1338,31 +1338,31 @@
 	},
 	"sharpening/swan-fine": {
 		"size": [
-			822,
-			673
+			553,
+			453
 		],
-		"photo": "geneva/03-swan-by-the-wall"
+		"photo": "geneva/02-swan-under-footbridge"
 	},
 	"sharpening/swan-plain": {
 		"size": [
-			822,
-			673
+			553,
+			453
 		],
-		"photo": "geneva/03-swan-by-the-wall"
+		"photo": "geneva/02-swan-under-footbridge"
 	},
 	"sharpening/swan-strong": {
 		"size": [
-			822,
-			673
+			553,
+			453
 		],
-		"photo": "geneva/03-swan-by-the-wall"
+		"photo": "geneva/02-swan-under-footbridge"
 	},
 	"sharpening/swan-wide": {
 		"size": [
-			822,
-			673
+			553,
+			453
 		],
-		"photo": "geneva/03-swan-by-the-wall"
+		"photo": "geneva/02-swan-under-footbridge"
 	},
 	"sharpening/valley-more-contrast": {
 		"size": [
