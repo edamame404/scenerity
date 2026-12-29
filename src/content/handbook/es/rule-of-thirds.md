@@ -17,7 +17,7 @@ En el centro del encuadre, el espacio es igual a ambos lados. Cerca de un borde,
 ## Lo que cuesta
 
 - Al hacer la foto no se pierde nada: giras un poco la cámara y entran otras cosas en el encuadre.
-- Al editar, mover el motivo significa cortar. Cada recorte de arriba conserva el 30 % de la foto publicada, así que también tiene el 30 % de los píxeles.
+- Al editar, mover el motivo significa cortar. Cada recorte de la hoja de arriba conserva el 30 % de la foto publicada, así que también tiene el 30 % de los píxeles.
 - Hay otras cuadrículas muy parecidas a esta. Un motivo situado cerca de un cruce puede estar también cerca de las líneas de otro método, de modo que su posición por sí sola no dice cuál se usó.
 
 ## Qué encontraron los estudios

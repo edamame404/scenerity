@@ -9,15 +9,16 @@ figures:
     kind: steps
     steps:
       - label: { en: Thirds, uk: Третини }
-        image: geneva/02-swan-under-footbridge
+        image: edit:rule-of-thirds/swan-closer
         alt: { en: "A white swan on black water beside a footbridge, with the lines of thirds drawn over the photo. The lower left crossing lies near the body of the swan.", uk: "Білий лебідь на чорній воді біля містка, поверх фото намальовано лінії третин. Нижній лівий перетин лежить біля тіла лебедя." }
         draw: [thirds]
         note: { en: "Lines at 33.3 and 66.7 percent of the width and the height.", uk: "Лінії на 33,3 і 66,7 відсотка ширини та висоти." }
       - label: { en: Golden section, uk: Золотий перетин }
-        image: geneva/02-swan-under-footbridge
+        image: edit:rule-of-thirds/swan-closer
         alt: { en: "The same swan with the lines of the golden section, which stand a little closer to the middle. The lower left crossing is still near the swan.", uk: "Той самий лебідь із лініями золотого перетину, які стоять трохи ближче до середини. Нижній лівий перетин і тут лежить біля лебедя." }
         draw: [golden-section]
         note: { en: "Lines at 38.2 and 61.8 percent, a little closer to the middle.", uk: "Лінії на 38,2 і 61,8 відсотка, трохи ближче до середини." }
+    edit: { en: "cropped tighter, which keeps 41 percent of the published photo.", uk: "обрізано тісніше, лишається 41 відсоток опублікованого фото." }
     caption:
       en: The swan's body lies around the lower left crossing in both grids. The two grids are about 5 percent of the frame apart, which is less than the size of the bird.
       uk: Тіло лебедя лежить біля нижнього лівого перетину в обох сітках. Відстань між сітками близько 5 відсотків кадру, а це менше за самого птаха.

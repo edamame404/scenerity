@@ -17,7 +17,7 @@ Au milieu de l’image, l’espace est le même des deux côtés. Près d’un b
 ## Ce que cela coûte
 
 - À la prise de vue, on ne perd rien : on tourne un peu l’appareil, et d’autres choses entrent dans le cadre.
-- Au moment de la retouche, déplacer le sujet oblige à couper. Chacun des recadrages ci-dessus garde 30 % de la photo publiée, et donc aussi 30 % de ses pixels.
+- Au moment de la retouche, déplacer le sujet oblige à couper. Chacun des recadrages de la feuille ci-dessus garde 30 % de la photo publiée, et donc aussi 30 % de ses pixels.
 - Plusieurs autres grilles sont proches de celle-ci. Un sujet situé près d’une intersection peut aussi se trouver près des lignes d’une autre méthode : sa place ne suffit pas à dire laquelle a été utilisée.
 
 ## Ce que les études ont trouvé

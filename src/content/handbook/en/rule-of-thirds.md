@@ -17,7 +17,7 @@ In the middle of the frame, the space is equal on both sides. Close to an edge, 
 ## What it costs
 
 - While shooting, nothing is lost: you turn the camera a little and other things enter the frame.
-- In editing, moving the subject means cutting. Each crop above keeps 30 percent of the published photo, so it also has 30 percent of the pixels.
+- In editing, moving the subject means cutting. Each crop of the leaf above keeps 30 percent of the published photo, so it also has 30 percent of the pixels.
 - Several other grids lie close to this one. A subject near a crossing may be near the lines of another method too, so its place alone does not tell which method was used.
 
 ## What studies found

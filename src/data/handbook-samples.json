@@ -405,6 +405,13 @@
 		],
 		"photo": "vienna/15-dragonfly"
 	},
+	"dynamic-symmetry/swan-closer": {
+		"size": [
+			1600,
+			1066
+		],
+		"photo": "geneva/02-swan-under-footbridge"
+	},
 	"edges/gondola-cut": {
 		"size": [
 			1600,
@@ -902,6 +909,20 @@
 		],
 		"photo": "low-sun-on-the-water/06-boat-at-sunset"
 	},
+	"light-and-dark/gap-darker": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "warsaw/02-window-slit"
+	},
+	"light-and-dark/gap-lighter": {
+		"size": [
+			1600,
+			1061
+		],
+		"photo": "warsaw/02-window-slit"
+	},
 	"light-and-dark/leaf-higher-contrast": {
 		"size": [
 			1600,
@@ -1210,6 +1231,13 @@
 		],
 		"photo": "geneva/07-leaf-on-water"
 	},
+	"rule-of-thirds/swan-closer": {
+		"size": [
+			1600,
+			1066
+		],
+		"photo": "geneva/02-swan-under-footbridge"
+	},
 	"scanning-negatives/flowers-fine-detail": {
 		"size": [
 			560,
@@ -1279,6 +1307,27 @@
 			1600
 		],
 		"photo": "tuscany/03-window-to-valley"
+	},
+	"shadows/one-stop": {
+		"size": [
+			1089,
+			1600
+		],
+		"photo": "tuscany/31-vespa"
+	},
+	"shadows/two-borders": {
+		"size": [
+			1143,
+			700
+		],
+		"photo": "tuscany/31-vespa"
+	},
+	"shadows/two-stops": {
+		"size": [
+			1089,
+			1600
+		],
+		"photo": "tuscany/31-vespa"
 	},
 	"sharpening/steamer-sharpened": {
 		"size": [
@@ -1504,6 +1553,13 @@
 		],
 		"photo": "vienna/09-japanese-design"
 	},
+	"what-went-wrong-on-a-roll/wave-as-negative": {
+		"size": [
+			1600,
+			1073
+		],
+		"photo": "cote-d-azur/15-wave-rocks"
+	},
 	"white-balance-in-editing/press-swan": {
 		"size": [
 			1600,
@@ -1517,47 +1573,5 @@
 			1067
 		],
 		"photo": "geneva/01-swan-preening"
-	},
-	"shadows/one-stop": {
-		"size": [
-			1089,
-			1600
-		],
-		"photo": "tuscany/31-vespa"
-	},
-	"shadows/two-stops": {
-		"size": [
-			1089,
-			1600
-		],
-		"photo": "tuscany/31-vespa"
-	},
-	"shadows/two-borders": {
-		"size": [
-			1143,
-			700
-		],
-		"photo": "tuscany/31-vespa"
-	},
-	"light-and-dark/gap-darker": {
-		"size": [
-			1600,
-			1061
-		],
-		"photo": "warsaw/02-window-slit"
-	},
-	"light-and-dark/gap-lighter": {
-		"size": [
-			1600,
-			1061
-		],
-		"photo": "warsaw/02-window-slit"
-	},
-	"what-went-wrong-on-a-roll/wave-as-negative": {
-		"size": [
-			1600,
-			1073
-		],
-		"photo": "cote-d-azur/15-wave-rocks"
 	}
 }

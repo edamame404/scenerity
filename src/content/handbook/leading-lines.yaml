@@ -35,10 +35,10 @@ figures:
   bridge:
     kind: photo
     image: geneva/02-swan-under-footbridge
-    draw: [{ line: [0.446, 0.291, 1, 0.997] }]
+    draw: [{ line: [0.538, 0.486, 0.941, 1] }]
     caption:
-      en: The lower edge of the footbridge starts beside the wall and leaves the frame in the lower right corner. It passes the swan and separates the dark water from the bright bridge.
-      uk: Нижній край містка починається біля стіни й виходить із кадру в нижньому правому куті. Він минає лебедя й відділяє темну воду від світлого містка.
+      en: The lower edge of the footbridge starts beside the wall and leaves the frame near the lower right corner. It passes the swan and separates the dark water from the bright bridge.
+      uk: Нижній край містка починається біля стіни й виходить із кадру біля нижнього правого кута. Він минає лебедя й відділяє темну воду від світлого містка.
 sources:
   - { name: "Chuang, Tseng and Chiang 2024, Journal of Eye Movement Research: leading lines, 34 people", url: "https://bop.unibe.ch/JEMR/article/view/11513" }
   - { name: "Torabi and Teeravarunyou 2021: how experts and beginners look at photos, 30 people", url: "https://soad.kmutt.ac.th/wp-content/uploads/2021/06/2021INTC3.pdf" }

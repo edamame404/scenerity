@@ -17,7 +17,7 @@ In der Bildmitte ist der Platz auf beiden Seiten gleich. Dicht am Rand liegt er 
 ## Was das kostet
 
 - Beim Fotografieren geht nichts verloren: Sie drehen die Kamera ein wenig, und anderes kommt ins Bild.
-- In der Bearbeitung lässt sich das Motiv nur verschieben, indem man etwas wegschneidet. Jeder Zuschnitt oben behält 30 Prozent des veröffentlichten Fotos und damit auch 30 Prozent der Pixel.
+- In der Bearbeitung lässt sich das Motiv nur verschieben, indem man etwas wegschneidet. Jeder Zuschnitt des Blatts oben behält 30 Prozent des veröffentlichten Fotos und damit auch 30 Prozent der Pixel.
 - Mehrere andere Gitter liegen dicht bei diesem. Ein Motiv nahe einem Schnittpunkt kann auch nahe an den Linien einer anderen Methode liegen. Der Ort allein verrät also nicht, welche Methode verwendet wurde.
 
 ## Was Studien ergeben haben

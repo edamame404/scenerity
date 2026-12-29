@@ -17,7 +17,7 @@ Al centro dell’inquadratura lo spazio è uguale dai due lati. Vicino a un bord
 ## Che cosa costa
 
 - Mentre scatti non si perde nulla: giri un po’ la fotocamera e nell’inquadratura entrano altre cose.
-- Quando modifichi la foto, spostare il soggetto vuol dire tagliare. Ogni ritaglio qui sopra conserva il 30 per cento della foto pubblicata, quindi ha anche il 30 per cento dei pixel.
+- Quando modifichi la foto, spostare il soggetto vuol dire tagliare. Ogni ritaglio della foglia qui sopra conserva il 30 per cento della foto pubblicata, quindi ha anche il 30 per cento dei pixel.
 - Diverse altre griglie passano vicino a questa. Un soggetto accanto a un incrocio può essere vicino anche alle linee di un altro metodo, perciò la sola posizione non dice quale metodo è stato usato.
 
 ## Che cosa è emerso dagli studi

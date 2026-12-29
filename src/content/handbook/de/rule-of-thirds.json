@@ -1,5 +1,5 @@
 {
-	"_source": "cb7b720c0753",
+	"_source": "4d513b09d4d5",
 	"title": "Drittelregel",
 	"summary": "Zwei waagerechte und zwei senkrechte Linien teilen das Bild in neun gleiche Felder, und das Motiv kommt auf eine Linie oder dorthin, wo sich zwei Linien kreuzen.",
 	"figures.swan.steps.0.label": "Drittel",
@@ -8,6 +8,7 @@
 	"figures.swan.steps.1.label": "Goldener Schnitt",
 	"figures.swan.steps.1.alt": "Derselbe Schwan mit den Linien des Goldenen Schnitts, die etwas näher an der Mitte liegen. Der Schnittpunkt unten links ist immer noch nahe am Schwan.",
 	"figures.swan.steps.1.note": "Linien bei 38,2 und 61,8 Prozent, etwas näher an der Mitte.",
+	"figures.swan.edit": "enger zugeschnitten, dabei bleiben 41 Prozent des veröffentlichten Fotos.",
 	"figures.swan.caption": "Der Körper des Schwans liegt in beiden Gittern um den Schnittpunkt unten links. Die beiden Gitter sind etwa 5 Prozent des Bildes voneinander entfernt, das ist weniger als die Größe des Vogels.",
 	"figures.leaf.steps.0.label": "Wie veröffentlicht",
 	"figures.leaf.steps.0.alt": "Ein kleines orangefarbenes Blatt auf blassgrünem Wasser, etwas unterhalb und rechts vom unteren rechten Schnittpunkt der Drittel.",

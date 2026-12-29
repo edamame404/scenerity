@@ -1,5 +1,5 @@
 {
-	"_source": "cb7b720c0753",
+	"_source": "4d513b09d4d5",
 	"title": "三分法",
 	"summary": "两条横线和两条竖线把画面分成九个相等的部分，主体放在线上，或放在两条线相交的地方。",
 	"figures.swan.steps.0.label": "三分线",
@@ -8,6 +8,7 @@
 	"figures.swan.steps.1.label": "黄金分割",
 	"figures.swan.steps.1.alt": "同一只天鹅，照片上画了黄金分割线，这些线离中间稍近一些。左下方的交叉点仍然靠近天鹅。",
 	"figures.swan.steps.1.note": "线位于 38.2% 和 61.8% 处，离中间稍近一些。",
+	"figures.swan.edit": "裁剪得更紧，保留网站上那张照片的 41%。",
 	"figures.swan.caption": "在两种网格里，天鹅的身体都在左下方交叉点周围。两种网格相距约为画面的 5%，比这只鸟还小。",
 	"figures.leaf.steps.0.label": "网站原样",
 	"figures.leaf.steps.0.alt": "浅绿色水面上一片小小的橙色叶子，在三分线右下交叉点的右下方不远处。",

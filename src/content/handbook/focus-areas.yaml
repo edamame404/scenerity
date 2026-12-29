@@ -11,12 +11,12 @@ figures:
       - label: { en: Point, uk: Точка }
         image: geneva/02-swan-under-footbridge
         alt: { en: "A white swan on dark water beside a mesh footbridge. A small box is drawn around the head of the swan.", uk: "Білий лебідь на темній воді біля сітчастого містка. Навколо голови лебедя намальовано малу рамку." }
-        draw: [{ box: [0.265, 0.488, 0.05, 0.09] }]
+        draw: [{ box: [0.419, 0.609, 0.036, 0.064] }]
         note: { en: "The head and a little of the neck are inside. A small slip puts the box on the wall or on the water.", uk: "Усередині голова й трохи шиї. Від малого зсуву рамка опиниться на стіні або на воді." }
       - label: { en: Zone, uk: Зона }
         image: geneva/02-swan-under-footbridge
         alt: { en: "The same photo with a medium box that holds the whole swan, some water and a part of the wall.", uk: "Те саме фото із середньою рамкою, у якій увесь лебідь, трохи води й частина стіни." }
-        draw: [{ box: [0.2, 0.43, 0.3, 0.32] }]
+        draw: [{ box: [0.379, 0.565, 0.195, 0.22] }]
         note: { en: "The whole bird fits in, with some wall and water. The camera picks the spot inside.", uk: "Уміщується весь птах, трохи стіни й води. Місце всередині вибирає камера." }
       - label: { en: Wide area, uk: Широка зона }
         image: geneva/02-swan-under-footbridge

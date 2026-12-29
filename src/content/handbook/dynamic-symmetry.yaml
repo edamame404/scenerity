@@ -16,20 +16,21 @@ figures:
     kind: steps
     steps:
       - label: { en: Two diagonals, uk: Дві діагоналі }
-        image: geneva/02-swan-under-footbridge
+        image: edit:dynamic-symmetry/swan-closer
         alt: { en: "A white swan on black water beside a footbridge, with the two lines from corner to corner. One of them runs through the swan's body, the other passes below the slanting footbridge.", uk: "Білий лебідь на чорній воді біля містка, поверх фото дві лінії з кута в кут. Одна проходить через тіло лебедя, друга йде нижче від похилого містка." }
         draw: [diagonals]
         note: { en: "The diagonals slant by 33.7 degrees. The top rail of the footbridge slants by about 31 and the lower edge of its railing by about 40.", uk: "Діагоналі нахилені на 33,7 градуса. Верхній поручень містка нахилений приблизно на 31, нижній край огорожі приблизно на 40." }
       - label: { en: Dynamic symmetry, uk: Динамічна симетрія }
-        image: geneva/02-swan-under-footbridge
+        image: edit:dynamic-symmetry/swan-closer
         alt: { en: "The same photo with the diagonals and four steeper lines that meet them at right angles. The lower left crossing is on the swan, where its body meets the water.", uk: "Те саме фото з діагоналями і чотирма крутішими лініями, які перетинають їх під прямим кутом. Нижній лівий перетин лежить на лебеді, там, де тіло торкається води." }
         draw: [diagonals, { line: [0, 0, 0.4444, 1] }, { line: [1, 1, 0.5556, 0] }, { line: [0, 1, 0.4444, 0] }, { line: [1, 0, 0.5556, 1] }, { point: [0.3077, 0.6923] }, { point: [0.6923, 0.3077] }, { point: [0.3077, 0.3077] }, { point: [0.6923, 0.6923] }]
         note: { en: "Four more lines, one from each corner. The circles mark the four eyes. The lower left one is on the swan, at the waterline.", uk: "Ще чотири лінії, по одній з кожного кута. Кружечками позначено чотири «ока». Нижнє ліве лежить на лебеді, біля самої води." }
       - label: { en: Harmonic armature, uk: Гармонічна арматура }
-        image: geneva/02-swan-under-footbridge
+        image: edit:dynamic-symmetry/swan-closer
         alt: { en: "The same photo under a dense net of 14 slanting lines between the corners and the middles of the sides. One of the marked crossings is on the lower part of the swan's body.", uk: "Те саме фото під густою сіткою з 14 похилих ліній між кутами й серединами сторін. Один із позначених перетинів лежить на нижній частині тіла лебедя." }
         draw: [diagonals, { line: [0, 0, 0.5, 1] }, { line: [0, 0, 1, 0.5] }, { line: [1, 0, 0.5, 1] }, { line: [1, 0, 0, 0.5] }, { line: [0, 1, 0.5, 0] }, { line: [0, 1, 1, 0.5] }, { line: [1, 1, 0.5, 0] }, { line: [1, 1, 0, 0.5] }, { line: [0.5, 0, 1, 0.5] }, { line: [1, 0.5, 0.5, 1] }, { line: [0.5, 1, 0, 0.5] }, { line: [0, 0.5, 0.5, 0] }, { point: [0.3333, 0.6667] }, { point: [0.6667, 0.3333] }, { point: [0.3333, 0.3333] }, { point: [0.6667, 0.6667] }]
         note: { en: "14 lines between the corners and the middles of the sides. The circles mark crossings that fall on the thirds.", uk: "14 ліній між кутами й серединами сторін. Кружечками позначено перетини, які припадають на третини." }
+    edit: { en: "cropped tighter, which keeps 41 percent of the published photo.", uk: "обрізано тісніше, лишається 41 відсоток опублікованого фото." }
     caption:
       en: One photo under three sets of lines. In the second and in the third, a marked crossing falls on the swan.
       uk: Одне фото під трьома наборами ліній. У другому і в третьому позначений перетин припадає на лебедя.

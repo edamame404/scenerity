@@ -17,7 +17,7 @@ No meio do quadro, o espaço é igual dos dois lados. Perto de uma borda, quase 
 ## O que isso custa
 
 - Na hora de fotografar, nada se perde: você vira um pouco a câmera e outras coisas entram no quadro.
-- Na edição, mudar o assunto de lugar significa cortar. Cada corte acima conserva 30% da foto publicada, portanto tem também 30% dos pixels.
+- Na edição, mudar o assunto de lugar significa cortar. Cada corte da folha acima conserva 30% da foto publicada, portanto tem também 30% dos pixels.
 - Várias outras grades ficam bem perto desta. Um assunto próximo de um cruzamento pode estar perto também das linhas de outro método, então o lugar dele, sozinho, não diz qual método foi usado.
 
 ## O que os estudos encontraram

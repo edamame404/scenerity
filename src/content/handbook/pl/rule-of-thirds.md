@@ -17,7 +17,7 @@ Pośrodku kadru miejsca po obu stronach jest tyle samo. Tuż przy krawędzi praw
 ## Jakim kosztem
 
 - Podczas fotografowania niczego nie tracisz: lekko obracasz aparat i w kadrze pojawia się coś innego.
-- W obróbce przesunięcie motywu oznacza przycięcie zdjęcia. Każdy z przyciętych kadrów powyżej zachowuje 30% opublikowanego zdjęcia, więc ma też 30% jego pikseli.
+- W obróbce przesunięcie motywu oznacza przycięcie zdjęcia. Każdy z przyciętych kadrów z liściem powyżej zachowuje 30% opublikowanego zdjęcia, więc ma też 30% jego pikseli.
 - Kilka innych siatek przebiega blisko tej. Motyw położony przy przecięciu może leżeć także blisko linii innej metody, więc samo miejsce nie zdradza, której metody użyto.
 
 ## Co wykazały badania

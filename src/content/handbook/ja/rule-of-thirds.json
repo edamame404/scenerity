@@ -1,5 +1,5 @@
 {
-	"_source": "cb7b720c0753",
+	"_source": "4d513b09d4d5",
 	"title": "三分割法",
 	"summary": "横2本、縦2本の線で画面を9等分し、被写体を線の上か、線が交わるところに置く方法です。",
 	"figures.swan.steps.0.label": "三分割",
@@ -8,6 +8,7 @@
 	"figures.swan.steps.1.label": "黄金分割",
 	"figures.swan.steps.1.alt": "同じ白鳥に、三分割より少し中央寄りの黄金分割の線を引いたもの。左下の交点は、ここでも白鳥の近くにある。",
 	"figures.swan.steps.1.note": "線の位置は38.2%と61.8%で、少し中央寄りです。",
+	"figures.swan.edit": "より狭くトリミングしました。掲載写真の41%を残しています。",
 	"figures.swan.caption": "どちらの格子でも、左下の交点のあたりに白鳥の体があります。2つの格子のずれは画面の約5%で、白鳥の大きさより小さい幅です。",
 	"figures.leaf.steps.0.label": "掲載時のまま",
 	"figures.leaf.steps.0.alt": "淡い緑色の水に浮かぶ小さなオレンジ色の葉。三分割の右下の交点より、少し下、少し右にある。",

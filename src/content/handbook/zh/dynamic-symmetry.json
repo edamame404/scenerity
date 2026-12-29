@@ -1,5 +1,5 @@
 {
-	"_source": "aa53f3cf6ad8",
+	"_source": "befb4d8d40d1",
 	"title": "动态对称与画面自身的斜线",
 	"summary": "从画面四个角画出的线，相交的位置会随画面形状而变。关于它起源于古代的说法，已经被否定。",
 	"figures.hambidge.alt": "一本旧书扉页的上半部分，黑色大写字母写着“Dynamic Symmetry, The Greek Vase, by Jay Hambidge”。下方靠右用细线画着一个竖立的长方形。一条线连接它的左下角和右上角。另一条线从左上角出发，与第一条相交，止于右边中点稍下的位置。",
@@ -13,6 +13,7 @@
 	"figures.swan.steps.2.label": "和谐骨架",
 	"figures.swan.steps.2.alt": "同一张照片，上面是一张由 14 条斜线组成的密网，连接四个角和各边的中点。标出的交叉点里，有一个在天鹅身体的下部。",
 	"figures.swan.steps.2.note": "14 条线，连接四个角和各边的中点。圆圈标出的是落在三分线交叉点上的位置。",
+	"figures.swan.edit": "裁剪得更紧，保留网站上那张照片的 41%。",
 	"figures.swan.caption": "一张照片，三套线。在第二套和第三套里，都有一个标出的交叉点落在天鹅身上。",
 	"figures.dragonfly.steps.0.label": "3:2",
 	"figures.dragonfly.steps.0.alt": "倾斜的木栏杆上一只红蜻蜓，照片上画了一条向右上升的对角线，还有两条与它成直角相交的线。对角线穿过蜻蜓。标出的交叉点一个在木头上，另一个在模糊的芦苇上。",
