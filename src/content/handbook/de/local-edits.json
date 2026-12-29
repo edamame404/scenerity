@@ -1,5 +1,5 @@
 {
-	"_source": "ecd6af26da78",
+	"_source": "cf1425c64fe2",
 	"title": "Nur einen Teil verändern",
 	"summary": "Mit einer Maske wirkt eine Änderung nur auf einen Bereich, etwa den Himmel oder das Motiv. Ein weicher Rand verbirgt die Änderung, ein scharfer kann eine sichtbare Grenze hinterlassen.",
 	"figures.sky.items.0.label": "Belichtung unverändert",
@@ -10,7 +10,7 @@
 	"figures.sky.items.1.note": "Dieselben beiden Stellen haben jetzt 91 und 33.",
 	"figures.sky.caption": "Eine RAW-Datei, zweimal entwickelt, nur der Belichtungswert wurde geändert. Das Programm hellte den dunklen Rasen um mehr als zwei Blendenstufen auf und die Wolken um etwas weniger. Die Linie ist ein grober Umriss des Himmels. Mit ihr als Maske könnte der Himmel aus der ersten Fassung stammen und alles darunter aus der zweiten. Die meisten kahlen Äste liegen über der Linie, sie blieben also so dunkel wie in der ersten Fassung.",
 	"figures.edge.before.label": "Wie veröffentlicht",
-	"figures.edge.after.alt": "Dieselbe Bank und dieselbe Mauer, überall mit halb so viel Licht. Die sonnenbeschienene gelbe Mauer ist matt, und die schattige Ecke ist fast schwarz.",
+	"figures.edge.after.alt": "Dieselbe Bank und dieselbe Mauer, überall mit halb so viel Licht. Die sonnenbeschienene gelbe Mauer ist matt, und die schattige Ecke ist sehr dunkel.",
 	"figures.edge.after.label": "Dunkler",
 	"figures.edge.edit": "Das Licht des ganzen Fotos wurde halbiert.",
 	"figures.edge.caption": "Die Grenze, die Sie verschieben, wirkt wie eine Maske mit scharfem Rand. In der Mitte verläuft sie neben der Schattenkante auf dem oberen Teil der Mauer und ist dort schwer zu sehen, während sie auf dem sonnigen Boden als Stufe erscheint. Schieben Sie sie nach rechts, dann erscheint die Stufe auch auf der Mauer.",

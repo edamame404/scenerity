@@ -1,5 +1,5 @@
 {
-	"_source": "ecd6af26da78",
+	"_source": "cf1425c64fe2",
 	"title": "Mudar só uma parte",
 	"summary": "Com uma máscara, a mudança atinge só uma área, como o céu ou o assunto. Uma borda suave esconde a mudança; uma borda dura pode deixar uma divisa visível.",
 	"figures.sky.items.0.label": "Exposição sem mudança",
@@ -10,7 +10,7 @@
 	"figures.sky.items.1.note": "Os mesmos dois lugares agora têm 91 e 33.",
 	"figures.sky.caption": "Um arquivo RAW revelado duas vezes, mudando só o valor da exposição. O programa clareou o gramado escuro em mais de dois pontos e as nuvens em um pouco menos. A linha é um contorno aproximado do céu. Com ela como máscara, o céu poderia vir da primeira versão, e tudo abaixo dele, da segunda. A maioria dos galhos sem folhas está acima da linha, por isso eles continuariam tão escuros quanto na primeira versão.",
 	"figures.edge.before.label": "Como no site",
-	"figures.edge.after.alt": "O mesmo banco e a mesma parede com metade da luz em toda parte. A parede amarela ao sol está apagada, e o canto na sombra é quase preto.",
+	"figures.edge.after.alt": "O mesmo banco e a mesma parede com metade da luz em toda parte. A parede amarela ao sol está apagada, e o canto na sombra está muito escuro.",
 	"figures.edge.after.label": "Mais escuro",
 	"figures.edge.edit": "a luz da foto inteira foi reduzida à metade.",
 	"figures.edge.caption": "A divisa que você move funciona como uma máscara de borda dura. No meio, ela passa ao lado do limite da sombra na parte de cima da parede e ali é difícil de ver, enquanto no chão ensolarado aparece como um degrau. Mova-a para a direita, e o degrau aparece também na parede.",

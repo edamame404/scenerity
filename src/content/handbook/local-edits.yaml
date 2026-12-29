@@ -24,7 +24,7 @@ figures:
   edge:
     kind: compare
     before: { image: low-sun-on-the-water/03-bench, label: { en: As published, uk: Як на сайті } }
-    after: { image: "edit:local-edits/bench-darker", alt: { en: "The same bench and wall with half the light everywhere. The sunlit yellow wall is dull, and the shaded corner is almost black.", uk: "Та сама лавка і стіна, де світла всюди вдвічі менше. Освітлена жовта стіна стала тьмяною, а затінений кут майже чорним." }, label: { en: Darker, uk: Темніше } }
+    after: { image: "edit:local-edits/bench-darker", alt: { en: "The same bench and wall with half the light everywhere. The sunlit yellow wall is dull, and the shaded corner is very dark.", uk: "Та сама лавка і стіна, де світла всюди вдвічі менше. Освітлена жовта стіна стала тьмяною, а затінений кут дуже темним." }, label: { en: Darker, uk: Темніше } }
     edit: { en: "the light of the whole photo was halved.", uk: "світло всього фото зменшено вдвічі." }
     caption:
       en: The border you move works like a mask with a sharp edge. In the middle it runs beside the edge of the shadow on the upper wall and is hard to see there, while on the sunny ground it shows as a step. Move it to the right, and the step appears on the wall too.

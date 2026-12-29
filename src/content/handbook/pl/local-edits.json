@@ -1,5 +1,5 @@
 {
-	"_source": "ecd6af26da78",
+	"_source": "cf1425c64fe2",
 	"title": "Zmiana tylko jednej części",
 	"summary": "Dzięki masce zmiana obejmuje tylko jeden obszar, na przykład niebo albo główny motyw. Miękka krawędź ukrywa zmianę, a ostra może zostawić widoczną granicę.",
 	"figures.sky.items.0.label": "Ekspozycja bez zmian",
@@ -10,7 +10,7 @@
 	"figures.sky.items.1.note": "W tych samych dwóch miejscach jest teraz 91 i 33.",
 	"figures.sky.caption": "Jeden plik RAW wywołany dwa razy, zmieniono tylko wartość ekspozycji. Program rozjaśnił ciemny trawnik o ponad dwa stopnie, a chmury o trochę mniej. Linia to przybliżony obrys nieba. Gdyby posłużyła za maskę, niebo mogłoby pochodzić z pierwszej wersji, a wszystko poniżej z drugiej. Większość nagich gałęzi leży nad linią, więc zostałyby tak ciemne jak w pierwszej wersji.",
 	"figures.edge.before.label": "Jak na stronie",
-	"figures.edge.after.alt": "Ta sama ławka i ściana, wszędzie o połowę mniej światła. Nasłoneczniona żółta ściana jest przygaszona, a zacieniony kąt prawie czarny.",
+	"figures.edge.after.alt": "Ta sama ławka i ściana, wszędzie o połowę mniej światła. Nasłoneczniona żółta ściana jest przygaszona, a zacieniony kąt bardzo ciemny.",
 	"figures.edge.after.label": "Ciemniej",
 	"figures.edge.edit": "ilość światła na całym zdjęciu zmniejszono o połowę.",
 	"figures.edge.caption": "Granica, którą przesuwasz, działa jak maska z ostrą krawędzią. Pośrodku biegnie obok krawędzi cienia na górnej części ściany i trudno ją tam dostrzec, a na nasłonecznionej ziemi widać ją jako uskok. Przesuń ją w prawo, a uskok pojawi się też na ścianie.",
