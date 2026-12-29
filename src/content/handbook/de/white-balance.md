@@ -29,11 +29,18 @@ Unter Lampen kann eine genaue Korrektur die goldene Farbe des Abends wegnehmen. 
 
 Mit der Automatik können Fotos vom selben Ort unterschiedliche Farben haben. Eine Voreinstellung oder eine Zahl bleibt von Bild zu Bild gleich. Manche Kameras können auch den automatischen Wert festhalten. Bei der Sony A7 IV geht das, solange der Auslöser halb gedrückt ist, und während einer Serienaufnahme.
 
+## Auf Film
+
+Bei einem Film gibt es keine solche Einstellung. Welches Licht er als weiß behandelt, wird bei der Herstellung festgelegt, für Tageslicht oder für Lampen ([Einen Film auswählen](handbook:choosing-a-film)). Um ihn im anderen Licht zu verwenden, setzt man einen farbigen [Filter vor das Objektiv](handbook:filters):
+
+- **Tageslichtfilm unter Lampen.** Das Datenblatt von Fujifilm für den Diafilm Velvia 50 verlangt unter Studiolampen mit 3200 K einen blauen Filter (80A) und 1 2/3 Blendenstufen mehr Licht. Bei gewöhnlichen Zimmerlampen kommt ein zweiter, bläulicher Filter hinzu, und es sind insgesamt 2 Stufen.
+- **Kunstlichtfilm bei Tageslicht.** Der 800T von CineStill ist für Lampen mit 3200 K gemacht. Er lässt sich auch bei Tageslicht verwenden, und die Farben kann man später korrigieren. Ein orangefarbener Filter (85) kann laut Hersteller helfen, das Bild wärmer zu machen. Auch dieser Filter schluckt etwas Licht.
+
 ## Was das kostet
 
 - Eine Einstellung passt zu einem Licht. Sind eine Lampe und ein Fenster im selben Bild ([Mischlicht](handbook:mixed-light)), kann mindestens eines von beiden einen Farbstich behalten.
 - Eine feste Einstellung bleibt bestehen, wenn Sie von der Straße in ein Zimmer gehen.
-- Die Farbe lässt sich [in der Bearbeitung ändern](handbook:white-balance-in-editing). Eine RAW-Datei lässt diese Wahl offen, ein JPEG erlaubt weniger.
+- Die Farbe lässt sich [später in der Bearbeitung ändern](handbook:white-balance-in-editing). Eine RAW-Datei lässt diese Wahl offen, ein JPEG erlaubt weniger.
 
 ## Was Studien ergeben haben
 

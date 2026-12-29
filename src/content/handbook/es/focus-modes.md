@@ -1,9 +1,9 @@
 ## Qué son los modos de enfoque AF-S y AF-C
 
-Cuando pulsas el disparador hasta la mitad, la cámara mide a qué distancia está el motivo y mueve el objetivo para ajustarse a ella. El modo de enfoque decide qué pasa después.
+Cuando pulsas el disparador hasta la mitad, la cámara averigua en qué posición del objetivo se ve nítido el motivo y lo mueve hasta ella (enfoque automático, AF). El modo de enfoque decide qué pasa después.
 
 - **Enfocar una vez.** La cámara enfoca y mantiene esa distancia mientras el botón siga a medio pulsar. El nombre habitual es AF-S (AF único); Canon lo llama One-Shot.
-- **Seguir enfocando.** La cámara continúa enfocando a medida que cambia la distancia. Es el AF-C (AF continuo); Canon lo llama Servo o AI Servo.
+- **Seguir enfocando.** La cámara continúa enfocando a medida que cambia la distancia. Es el AF-C (AF continuo); Canon lo llama Servo.
 - **Que decida la cámara.** Empieza con el primero y pasa al segundo cuando algo se mueve (AF-A, AI Focus). No todas las cámaras lo tienen.
 
 [[still]]
@@ -17,6 +17,16 @@ Cuando pulsas el disparador hasta la mitad, la cámara mide a qué distancia est
 La dirección también cuenta. Quien cruza la escena de un lado a otro se mantiene casi a la misma distancia. Quien camina hacia ti, no.
 
 [[runner]]
+
+## Cómo encuentra el enfoque la cámara
+
+**Comparar dos vistas** (detección de fase). La luz que entra por bordes opuestos del objetivo da dos vistas algo distintas. Cuando no coinciden, su desplazamiento le dice a la cámara hacia dónde mover el objetivo y más o menos cuánto. Las cámaras con espejo (réflex) tienen un sensor aparte para esto. Muchas cámaras sin espejo lo hacen con píxeles del propio sensor de imagen.
+
+**Buscar los bordes más nítidos** (detección de contraste). La cámara mueve el objetivo y observa cuánto se diferencian lo claro y lo oscuro. Una sola imagen no muestra hacia dónde hay que ir, así que el objetivo se pasa del punto más nítido y vuelve. Puede que veas la imagen perder nitidez y recuperarla (en inglés, hunting). Así es más difícil seguir un motivo en movimiento.
+
+**Las dos a la vez** (sistema híbrido). Las dos vistas acercan el objetivo al punto, y los bordes resuelven el resto.
+
+Las dos maneras necesitan algo de detalle para trabajar, y una pared lisa ofrece poco.
 
 ## Otras dos opciones
 
@@ -46,4 +56,5 @@ Estas descripciones proceden de los manuales de los fabricantes, que dicen para 
 
 - Pide a alguien que camine hacia ti. Haz diez fotos con cada modo y cuenta en cuáles salen nítidos los ojos.
 - Enfoca una vez una taza, mantén el botón a medio pulsar y da un paso atrás. Mira la taza en la foto.
+- Apunta la cámara a una pared lisa y luego al borde de una puerta, y pulsa a medias cada vez. Observa si la imagen pierde nitidez antes de quedar nítida.
 - Usa solo el botón trasero durante un paseo. Después busca las fotos en las que se te olvidó.

@@ -1,4 +1,5 @@
 {
+	"_source": "86e4c3816676",
 	"title": "Ce que le fichier garde en mémoire",
 	"summary": "Une photo peut contenir sa vitesse d’obturation, son ouverture, sa sensibilité ISO, sa date et son lieu. Ces informations montrent comment elle a été faite, et le lieu est peut-être une chose à garder pour soi.",
 	"figures.lunch.items.0.label": "Temps de pose court",
@@ -8,6 +9,5 @@
 	"figures.kept.items.0.note": "La vitesse d’obturation, l’ouverture et la sensibilité ISO sont là. Les informations propres au fabricant ont disparu.",
 	"figures.kept.items.1.label": "Plus aucune information de l’appareil",
 	"figures.kept.items.1.note": "Le fichier contient l’image, sans aucun réglage de l’appareil.",
-	"figures.kept.caption": "Deux photos prises avec le même modèle d’appareil. Les fichiers lus pour cet article ont moins de pixels que cet appareil n’en enregistre, et il leur manque des informations : ils ont donc probablement été réenregistrés après la prise de vue. Ils n’en ont pas gardé la même quantité.",
-	"_source": "34e9a43a6acc"
+	"figures.kept.caption": "Deux photos prises avec le même modèle d’appareil. Les fichiers lus pour cet article ont moins de pixels que cet appareil n’en enregistre, et il leur manque des informations : ils ont donc probablement été réenregistrés après la prise de vue. Ils n’en ont pas gardé la même quantité."
 }

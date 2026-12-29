@@ -1,6 +1,6 @@
 ## Quelle est la différence entre AF-S et AF-C ?
 
-Quand vous appuyez à mi-course sur le déclencheur, l’appareil mesure la distance du sujet et règle l’objectif en conséquence. Le mode de mise au point détermine ce qui se passe ensuite.
+Quand vous appuyez à mi-course sur le déclencheur, l’appareil détermine la position de l’objectif qui rend le sujet net et l’y amène (autofocus, AF). Le mode de mise au point détermine ce qui se passe ensuite.
 
 - **Faire la mise au point une fois.** L’appareil fait la mise au point et garde cette distance tant que le déclencheur reste enfoncé à mi-course. Le nom habituel est AF-S (autofocus ponctuel) ; Canon l’appelle One-Shot.
 - **Continuer à suivre.** L’appareil ajuste sans cesse la mise au point quand la distance change. C’est l’AF-C (autofocus continu), ou Servo chez Canon.
@@ -17,6 +17,16 @@ Quand vous appuyez à mi-course sur le déclencheur, l’appareil mesure la dist
 La direction compte aussi. Une personne qui traverse le champ reste presque à la même distance. Une personne qui marche vers vous, non.
 
 [[runner]]
+
+## Comment l’appareil trouve la mise au point
+
+**Comparer deux vues** (détection de phase). La lumière qui passe par deux bords opposés de l’objectif donne deux vues légèrement différentes. Quand elles ne coïncident pas, leur décalage indique à l’appareil dans quel sens déplacer l’objectif, et à peu près de combien. Les appareils à miroir (reflex) ont pour cela un capteur séparé. Beaucoup d’appareils sans miroir le font avec des pixels du capteur d’image.
+
+**Chercher les contours les plus nets** (détection de contraste). L’appareil déplace l’objectif et observe l’écart entre le clair et le sombre. Une seule image ne montre pas dans quel sens aller : l’objectif dépasse donc le point le plus net, puis revient. Vous verrez peut-être l’image devenir floue, puis de nouveau nette (pompage). Un sujet qui bouge est plus difficile à suivre de cette façon.
+
+**Les deux ensemble** (autofocus hybride). Les deux vues amènent l’objectif près du but, et les contours règlent le reste.
+
+Les deux méthodes ont besoin de détails, et un mur uni en offre peu.
 
 ## Deux autres choix
 
@@ -46,4 +56,5 @@ Les descriptions données ici viennent des manuels des fabricants, qui disent po
 
 - Demandez à quelqu’un de marcher vers vous. Prenez dix photos avec chaque mode et comptez celles où les yeux sont nets.
 - Faites la mise au point une fois sur une tasse, gardez le déclencheur à mi-course et reculez d’un pas. Regardez la tasse sur la photo.
+- Pointez l’appareil vers un mur uni, puis vers le bord d’une porte, et appuyez chaque fois à mi-course. Observez si l’image devient floue avant d’être nette.
 - Utilisez seulement le bouton arrière pendant toute une promenade. Cherchez ensuite les photos où vous l’avez oublié.

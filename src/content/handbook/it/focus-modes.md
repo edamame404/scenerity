@@ -1,6 +1,6 @@
 ## Che cosa sono l’AF singolo e l’AF continuo
 
-Quando premi il pulsante di scatto a metà corsa, la fotocamera misura quanto è lontano il soggetto e regola l’obiettivo su quella distanza (autofocus, AF). La modalità di messa a fuoco decide che cosa succede dopo.
+Quando premi il pulsante di scatto a metà corsa, la fotocamera calcola in quale posizione l’obiettivo rende nitido il soggetto e lo sposta lì (autofocus, AF). La modalità di messa a fuoco decide che cosa succede dopo.
 
 - **Mettere a fuoco una volta.** La fotocamera mette a fuoco e mantiene quella distanza finché il pulsante resta premuto a metà. Il nome abituale è AF-S (AF singolo); Canon lo chiama One-Shot.
 - **Continuare a seguire.** La fotocamera continua a mettere a fuoco mentre la distanza cambia. È l’AF-C (AF continuo), o Servo su Canon.
@@ -17,6 +17,16 @@ Quando premi il pulsante di scatto a metà corsa, la fotocamera misura quanto è
 Conta anche la direzione. Chi attraversa la scena camminando resta quasi alla stessa distanza. Chi cammina verso di te no.
 
 [[runner]]
+
+## Come la fotocamera trova la messa a fuoco
+
+**Confrontare due vedute** (rilevamento di fase). La luce che passa dai bordi opposti dell’obiettivo dà due vedute leggermente diverse. Quando non coincidono, il loro scarto dice alla fotocamera in quale direzione muovere l’obiettivo e di quanto, più o meno. Le fotocamere con lo specchio (reflex, SLR) hanno per questo un sensore a parte. Molte fotocamere senza specchio lo fanno con dei pixel sul sensore dell’immagine.
+
+**Cercare i contorni più nitidi** (rilevamento del contrasto). La fotocamera muove l’obiettivo e osserva quanto è forte la differenza tra chiaro e scuro. Una sola immagine non mostra da che parte andare, quindi l’obiettivo supera il punto più nitido e torna indietro. A volte vedi l’immagine diventare sfocata e poi di nuovo nitida (in inglese hunting). Un soggetto in movimento è più difficile da seguire in questo modo.
+
+**Tutti e due insieme** (ibrido). Le due vedute portano l’obiettivo vicino al punto giusto, e i contorni fanno il resto.
+
+Tutti e due i modi hanno bisogno di qualche dettaglio su cui lavorare, e un muro uniforme ne offre pochi.
 
 ## Altre due scelte
 
@@ -46,4 +56,5 @@ Le descrizioni di questo articolo vengono dai manuali dei produttori, che dicono
 
 - Chiedi a qualcuno di camminare verso di te. Scatta dieci foto con ogni modalità e conta quelle in cui gli occhi sono nitidi.
 - Metti a fuoco una volta su una tazza, tieni il pulsante premuto a metà e fai un passo indietro. Guarda la tazza nella foto.
+- Punta la fotocamera su un muro uniforme, poi sul bordo di una porta, e ogni volta premi il pulsante a metà. Osserva se l’immagine diventa sfocata prima di diventare nitida.
 - Usa solo il pulsante posteriore per una passeggiata intera. Poi cerca le foto in cui te ne sei dimenticato.

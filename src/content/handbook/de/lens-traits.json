@@ -1,5 +1,5 @@
 {
-	"_source": "673603736214",
+	"_source": "2af5323ebdbe",
 	"title": "Was das Objektiv hinzufügt",
 	"summary": "Ein Objektiv kann gerade Linien biegen, Ecken abdunkeln und Farbsäume oder Blendenflecke hinzufügen. Korrekturen entfernen einen Teil davon und können Einzelheiten kosten oder Rauschen hinzufügen.",
 	"figures.corners.caption": "Helligkeit des Himmels an den drei Punkten, auf einer Skala bis 100: 80 links, 97 in der Mitte, 78 rechts. Ein ähnlicher Abfall auf beiden Seiten passt zu einem Objektiv. Das Foto allein schließt nicht aus, dass das Licht am Himmel, der Scan des Films oder eine spätere Bearbeitung die Ursache ist.",
@@ -21,5 +21,13 @@
 	"figures.flare.steps.2.label": "Form mit Ecken",
 	"figures.flare.steps.2.alt": "Die Form am rechten Rand, vergrößert und aufgehellt. Ihr Umriss besteht aus kurzen, fast geraden Seiten, die in stumpfen Ecken zusammentreffen.",
 	"figures.flare.edit": "der zweite und der dritte Schritt sind Ausschnitte aus dem Foto, der dritte wurde außerdem aufgehellt.",
-	"figures.flare.caption": "Blendenflecke und Streulicht, von der Kamera aufgezeichnet, mit tief stehender Sonne am oberen Bildrand."
+	"figures.flare.caption": "Blendenflecke und Streulicht, von der Kamera aufgezeichnet, mit tief stehender Sonne am oberen Bildrand.",
+	"figures.halation.steps.0.label": "Ganzes Foto",
+	"figures.halation.steps.0.alt": "Eine angestrahlte Kirche bei Nacht. Drei Kästen markieren Lampen: eine große vor der Kuppel und zwei kleine neben einer beleuchteten Säule am linken Rand.",
+	"figures.halation.steps.0.note": "Die Kästen markieren drei Lampen, um die herum es dunkel ist.",
+	"figures.halation.steps.1.label": "Zwei kleine Lampen",
+	"figures.halation.steps.1.alt": "Die beiden kleinen Lampen, vergrößert. Jede hat eine weiße Mitte und einen dünnen rötlichen Saum, der ins Dunkle ausläuft, und die obere hat links schwache Strahlen.",
+	"figures.halation.steps.1.note": "Jede Lampe hat einen rötlichen Saum.",
+	"figures.halation.edit": "der zweite Schritt ist ein Ausschnitt aus dem Foto.",
+	"figures.halation.caption": "Lampen auf Farbfilm. Ein rötlicher Saum passt zu einem Lichtschein durch den Film. Das Foto allein kann ihn nicht vom Objektiv, von der Farbe der Lampen oder vom Scan trennen."
 }

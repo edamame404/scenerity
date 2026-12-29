@@ -9,9 +9,19 @@ Es gibt zwei Arten von Bildrauschen, und zum Entfernen haben Programme oft für 
 
 [[strong]]
 
+## Worin sich Korn vom Rauschen unterscheidet
+
+Die Nahansicht oben stammt aus einem Foto, das mit einer Filmkamera gemacht wurde, der Olympus OM-1n. Ihre Pünktchen waren also ursprünglich Korn. Einzelne Klümpchen lassen sich in dieser Größe nicht ausmachen.
+
+**Korn** entsteht aus unterschiedlich großen Silberkristallen, die im Film in Gruppen liegen. Was an einem Punkt geschieht, hängt mit den Punkten daneben zusammen. Mehr über die Kristalle steht in [Wie Film funktioniert](handbook:how-film-works).
+
+**Rauschen** beginnt in jedem Pixel für sich, ein Pixel verrät also nichts über das nächste. Das Programm, das aus der Aufzeichnung ein Bild macht, verändert dieses Muster, und im fertigen Foto können sich auch diese Pünktchen ausgebreitet haben. [Ingenieure von DxO Labs](https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf) schreiben, dass weichgezeichnetes Pixelrauschen ähnlich wie Korn aussehen kann.
+
+In derselben Arbeit von 2012 haben sie mehrere Filme und Digitalkameras gemessen. Gleichmäßige Flächen wirkten auf Film viel körniger als auf einem digitalen Sensor, auch ohne Rauschreduzierung. DxO stellt Fotosoftware her und testet Kameras.
+
 ## Was sich ändert, wenn man es verändert
 
-**Mehr Glättung** (Rauschreduzierung, Entrauschen) macht Himmel, Wände und Schatten gleichmäßig. Ein Programm muss raten, welche kleinen Punkte Rauschen sind und welche zur Szene gehören. Federn, Gras und Haare sehen für das Programm dem Rauschen sehr ähnlich.
+**Mehr Glättung** (Rauschreduzierung, Entrauschen) macht Himmel, Wände und Schatten gleichmäßig. Ein Programm muss raten, welche kleinen Punkte Rauschen sind und welche zur Szene gehören. Federn, Gras und Haare sehen für das Programm fast wie Rauschen aus.
 
 **Weniger Glättung** erhält beides, die Pünktchen und die feine Struktur.
 
@@ -34,7 +44,7 @@ In einem glatten Himmel können statt eines gleichmäßigen Übergangs Stufen zu
 
 ## Werkzeuge, die an Fotos gelernt haben
 
-Manche Programme entfernen Rauschen mit einem Netz, das an vielen Bildern trainiert wurde (maschinelles Lernen, oft als KI verkauft). Sie können ein Foto säubern und dabei mehr von seinen Kanten erhalten. [Forschende auf diesem Gebiet](https://arxiv.org/abs/2201.00429) schreiben, dass sich ein solches Netz zu sehr auf seine Trainingsbilder stützen und Einzelheiten hinzufügen kann, die es nie gab. Von ihrer Arbeit wurde hier nur die Zusammenfassung gelesen.
+Manche Programme entfernen Rauschen mit einem neuronalen Netz, das an vielen Bildern trainiert wurde (maschinelles Lernen, oft als KI verkauft). Sie können ein Foto säubern und dabei mehr von seinen Kanten erhalten. [Forschende auf diesem Gebiet](https://arxiv.org/abs/2201.00429) schreiben, dass sich ein solches Netz zu sehr auf seine Trainingsbilder stützen und Einzelheiten hinzufügen kann, die es nie gab. Von ihrer Arbeit wurde hier nur die Zusammenfassung gelesen.
 
 World Press Photo, ein Wettbewerb für Nachrichten- und Dokumentarfotografie, nennt die Rauschreduzierung unter den intelligenten Werkzeugen, die er akzeptieren kann, solange sie dem Foto keine neue Information hinzufügen und keine aufgenommene entfernen.
 

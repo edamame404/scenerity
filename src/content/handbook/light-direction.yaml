@@ -1,9 +1,9 @@
 title: { en: Where the light comes from, uk: Звідки падає світло }
 summary:
-  en: Light from the front shows colour, light from the side shows texture, and light from behind gives outlines and glowing edges. The shadows tell you which one you have.
-  uk: Світло спереду показує колір, збоку показує фактуру, а ззаду дає силуети й сяйливі контури. Що саме перед вами, підкажуть тіні.
+  en: Light from the front shows colour, light from the side shows texture, and light from behind gives outlines and glowing edges. Walls, water and snow send light back from other sides. The shadows tell you which one you have.
+  uk: Світло спереду показує колір, збоку показує фактуру, а ззаду дає силуети й сяйливі контури. Стіни, вода й сніг відбивають світло з інших боків. Що саме перед вами, підкажуть тіні.
 cover: cote-d-azur/30-palm-leaf
-related: [hard-and-soft-light, time-of-day, light-and-dark, separation, metering, flash]
+related: [shadows, hard-and-soft-light, time-of-day, light-and-dark, separation, metering, flash]
 figures:
   sides:
     kind: steps
@@ -27,6 +27,13 @@ figures:
     caption:
       en: Four photos of different subjects, so more than the light changes between them. Look at where the shadows fall in each one.
       uk: Чотири фото різних об’єктів, тож між ними змінюється не лише світло. Подивіться, куди на кожному падають тіні.
+  dome:
+    kind: photo
+    image: rome/02-pantheon-dome
+    draw: [{ box: [0.418, 0.398, 0.104, 0.175] }]
+    caption:
+      en: The sunken squares of a dome. In the marked one the upper steps are dark and the lower steps are pale, which fits light from above. The round opening at the top of the dome is outside the frame.
+      uk: Заглиблені квадрати купола. У позначеному верхні сходинки темні, а нижні світлі, і це відповідає світлу згори. Круглий отвір угорі купола лишився поза кадром.
   behind:
     kind: pair
     items:
@@ -39,9 +46,41 @@ figures:
     caption:
       en: The light comes from behind in both photos. In the first the people are darker than the sky. In the second the sun is near the upper right corner, and the spray shines.
       uk: На обох фото світло йде ззаду. На першому люди темніші за небо. На другому сонце біля правого верхнього кута, і бризки сяють.
+  hull:
+    kind: photo
+    image: low-sun-on-the-water/01-catamaran
+    draw: [{ box: [0.15, 0.30, 0.85, 0.25] }]
+    caption:
+      en: Thin bright lines on the side of the boat, in the marked part. They are light that the ripples send up from the water.
+      uk: Тонкі світлі лінії на борту човна, у позначеній частині. Це світло, яке брижі відсилають угору від води.
+  detour:
+    kind: photo
+    image: tuscany/27-number-23
+    draw: [{ box: [0.57, 0.13, 0.42, 0.74] }]
+    caption:
+      en: A bright patch with blurred bars lies on a wall that is otherwise in shade. Its shape suggests a window. Whether the sun came through one or was sent back by one cannot be told from the photo.
+      uk: Яскрава пляма з розмитими смугами лежить на стіні, решта якої в тіні. Її форма нагадує вікно. З фото не видно, чи сонце пройшло крізь вікно, чи відбилося від нього.
+  eyes:
+    kind: photo
+    image: lviv/04-poodle
+    draw: [{ point: [0.47, 0.346] }, { point: [0.598, 0.366] }]
+    caption:
+      en: Both eyes mirror something bright. The spot in the eye on the left is small and clear, the one on the right is wider and much dimmer. What made them cannot be read from the photo.
+      uk: Обидва ока відбивають щось яскраве. Пляма в оці ліворуч мала й чітка, в оці праворуч ширша й значно тьмяніша. Що саме її дало, з фото не видно.
 sources:
-  - { name: "Ho, Landy and Maloney 2006: direction of light and perceived roughness (summary read)", url: "https://europepmc.org/article/PMC/PMC2761220" }
-  - { name: "Roelofs and others 2022: lighting, exposure and rated attractiveness (summary read)", url: "https://europepmc.org/article/MED/34919069" }
-  - { name: "Chen, Chen and Tyler 2013: side light and the perceived depth of faces (summary read)", url: "https://europepmc.org/article/MED/23457484" }
+  - { name: "Albedo, Wikipedia: how much light surfaces send back", url: "https://en.wikipedia.org/wiki/Albedo" }
+  - { name: "Fresnel equations, Wikipedia: the formula used for smooth water", url: "https://en.wikipedia.org/wiki/Fresnel_equations" }
+  - { name: "Nikon USA: how to shoot a silhouette", url: "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/how-to-shoot-a-silhouette" }
+  - { name: "Nikon UK: light from behind at golden hour", url: "https://www.nikon.co.uk/en_GB/learn-and-explore/magazine/tips-and-tricks/make-the-most-of-golden-hour-with-backlighting" }
+  - { name: "Apple: focus and exposure on iPhone", url: "https://support.apple.com/guide/iphone/iph3dc593597/ios" }
+  - { name: "Digital Photography School: catchlights in portraits", url: "https://digital-photography-school.com/catchlights-in-portraiture/" }
   - { name: "SLR Lounge: common patterns of portrait light", url: "https://www.slrlounge.com/workshop/5-common-key-light-patterns/" }
   - { name: "Backlighting, Wikipedia", url: "https://en.wikipedia.org/wiki/Backlighting_(lighting_design)" }
+  - { name: "The National Gallery: Joseph Wright of Derby, An Experiment on a Bird in the Air Pump", url: "https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump" }
+  - { name: "Ho, Landy and Maloney 2006: direction of light and perceived roughness (summary read)", url: "https://europepmc.org/article/PMC/PMC2761220" }
+  - { name: "Chen, Chen and Tyler 2013: side light and the perceived depth of faces", url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055865" }
+  - { name: "Asher, Hibbard and Webb 2025: the shape of faces under changing light (summary read)", url: "https://doi.org/10.1016/j.visres.2024.108535" }
+  - { name: "Hill and Bruce 1996: light from above and below and recognising heads (summary read)", url: "https://doi.org/10.1037//0096-1523.22.4.986" }
+  - { name: "Huttunen 2022: direction of light on a face, a pilot study", url: "https://doi.org/10.2478/bsmr-2022-0020" }
+  - { name: "Roelofs and others 2022: lighting, exposure and rated attractiveness (summary read)", url: "https://europepmc.org/article/MED/34919069" }
+  - { name: "Liaw and Palmer 2026: reflections in the eyes and gaze (summary read)", url: "https://doi.org/10.1177/09567976261446892" }

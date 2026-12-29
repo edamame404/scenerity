@@ -40,7 +40,7 @@ Eine Weißabgleichsreihe speichert Kopien mit unterschiedlicher Farbe. Canon, Fu
 
 ## Dieselbe Zahl an einer anderen Kamera
 
-Dieselbe Zahl kann an zwei Kameras unterschiedlich aussehen. Es wurde kein Test gefunden, der das direkt verglichen hat. Die fertigen Einstellungen unterscheiden sich jedenfalls: „Schatten“ steht bei Canon für 7000 K, bei OM System für 7500 K und bei Nikon für 8000 K.
+Dieselbe Zahl kann an zwei Kameras unterschiedlich aussehen. Es wurde kein Test gefunden, der das direkt verglichen hat. Die fertigen Einstellungen unterscheiden sich jedenfalls: „Schatten“ steht bei Canon für 7000 K, bei OM System für 7500 K und bei Nikon für 8000 K. Bei einer Canon steht Tageslicht für etwa 5200 K und die Einstellung für Glühlampen für etwa 3200 K.
 
 ## Was Studien ergeben haben
 

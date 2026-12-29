@@ -53,7 +53,7 @@ Das Gegenteil heißt Pullen: zu viel Licht, danach kürzere Entwicklung. [Kodak 
 
 ## Was darüber bekannt ist
 
-Diese Zahlen stammen aus Tests der Hersteller selbst. Es wurde keine Studie gefunden, in der Betrachter gepushte und normal entwickelte Fotos vergleichen.
+Diese Zahlen stammen aus Tests der Hersteller selbst. Es wurde keine Studie gefunden, in der Betrachter gepushte und normal entwickelte Fotos vergleichen. Tests dazu, wie Menschen Korn sehen, stehen unter [Rauschen und Korn](handbook:noise-reduction-and-grain).
 
 ## Zum Ausprobieren
 

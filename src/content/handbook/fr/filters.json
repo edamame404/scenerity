@@ -1,4 +1,5 @@
 {
+	"_source": "dba5bdf42468",
 	"title": "Filtres devant l’objectif",
 	"summary": "Un verre placé devant l’objectif, qui modifie la lumière avant que l’appareil l’enregistre. Un filtre polarisant supprime certains reflets, et un filtre sombre permet un temps de pose plus long.",
 	"figures.fish.items.0.label": "Sous un reflet",
@@ -9,6 +10,5 @@
 	"figures.fish.items.1.alt": "Une eau noire avec des reflets blancs. Un rectangle marque un poisson orange foncé en bas à droite, un autre plus petit marque une partie d’un deuxième poisson à gauche, près d’un reflet blanc.",
 	"figures.fish.caption": "Deux photos de poissons sous l’eau. On ne sait pas si un filtre a été utilisé pour l’une ou l’autre. Elles montrent ce qu’un reflet recouvre, et elles ne peuvent pas montrer ce qu’un filtre polarisant aurait supprimé.",
 	"figures.swan.caption": "Près de l’appareil, là où le regard plonge davantage, on voit des parties du fond. Plus loin, la surface paraît plus grise et en cache davantage. La profondeur de l’eau peut aussi être différente.",
-	"figures.valley.caption": "Si un filtre dégradé passait du sombre au transparent le long de cette ligne, le sommet de la montagne à droite et une partie de la pente à gauche seraient assombris en même temps que les nuages.",
-	"_source": "2588449aa2be"
+	"figures.valley.caption": "Si un filtre dégradé passait du sombre au transparent le long de cette ligne, le sommet de la montagne à droite et une partie de la pente à gauche seraient assombris en même temps que les nuages."
 }

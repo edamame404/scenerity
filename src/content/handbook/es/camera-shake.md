@@ -12,7 +12,7 @@ Es algo distinto de un motivo en movimiento, en el que el motivo sale borroso y 
 
 **Estabilización.** Unas piezas del objetivo o el sensor se mueven en sentido contrario al movimiento de la cámara (IS, VR, SteadyShot). Permite tiempos más largos a pulso. Una persona que camina sale igual de borrosa que antes, porque solo corrige el movimiento de la cámara.
 
-**Apoyo.** Un trípode, una pared, una mesa o los codos contra el cuerpo ayudan. Con un trípode, un disparador automático de dos segundos da tiempo a que se apague la vibración que causa el dedo.
+**Apoyo.** Un trípode, una pared, una mesa o los codos contra el cuerpo ayudan. Con un trípode, un disparador automático de dos segundos da tiempo a que se apague la vibración que causa el dedo. Subir la columna central da altura y hace menos estable el trípode. Una revista de fotografía y el fabricante de trípodes Benro aconsejan extender primero las patas, y los tramos más gruesos antes que los finos.
 
 [[burners]]
 

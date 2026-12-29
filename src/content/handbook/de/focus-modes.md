@@ -1,6 +1,6 @@
 ## Was ist der Unterschied zwischen AF-S und AF-C?
 
-Wenn Sie den Auslöser halb herunterdrücken, misst die Kamera, wie weit das Motiv entfernt ist, und stellt das Objektiv darauf ein. Der Fokusmodus legt fest, was danach geschieht.
+Wenn Sie den Auslöser halb herunterdrücken, ermittelt die Kamera, in welcher Stellung des Objektivs das Motiv scharf wird, und bewegt es dorthin (Autofokus, AF). Der Fokusmodus legt fest, was danach geschieht.
 
 - **Einmal fokussieren.** Die Kamera stellt scharf und hält diese Entfernung, solange der Auslöser halb gedrückt bleibt. Der übliche Name ist AF-S (Einzel-AF), Canon nennt es One-Shot.
 - **Weiter nachführen.** Die Kamera stellt immer wieder neu scharf, wenn sich die Entfernung ändert. Das ist AF-C (kontinuierlicher AF), bei Canon Servo.
@@ -17,6 +17,16 @@ Wenn Sie den Auslöser halb herunterdrücken, misst die Kamera, wie weit das Mot
 Auch die Richtung zählt. Wer quer durchs Bild geht, bleibt fast in derselben Entfernung. Wer auf Sie zukommt, nicht.
 
 [[runner]]
+
+## Wie die Kamera den Fokus findet
+
+**Zwei Ansichten vergleichen** (Phasenvergleich, Phasen-AF). Licht, das durch gegenüberliegende Ränder des Objektivs kommt, ergibt zwei leicht verschiedene Ansichten. Decken sie sich nicht, verrät ihre Verschiebung der Kamera, in welche Richtung sie das Objektiv bewegen muss und ungefähr wie weit. Spiegelreflexkameras (SLR) haben dafür einen eigenen Sensor. Viele Kameras ohne Spiegel erledigen das mit Pixeln auf dem Bildsensor.
+
+**Die schärfsten Kanten suchen** (Kontrastmessung, Kontrast-AF). Die Kamera bewegt das Objektiv und beobachtet, wie stark sich Hell und Dunkel unterscheiden. Ein einzelnes Bild zeigt nicht, in welche Richtung es gehen muss, deshalb fährt das Objektiv über den schärfsten Punkt hinaus und kommt zurück. Dabei kann das Bild sichtbar weich und wieder scharf werden (Pumpen). Einem bewegten Motiv lässt sich so schwerer folgen.
+
+**Beides zusammen** (Hybrid-AF). Die zwei Ansichten bringen das Objektiv in die Nähe, und die Kanten erledigen den Rest.
+
+Beide Verfahren brauchen Einzelheiten, mit denen sie arbeiten können, und eine gleichmäßige Wand bietet wenig davon.
 
 ## Zwei weitere Einstellungen
 
@@ -46,4 +56,5 @@ Die Beschreibungen hier stammen aus den Handbüchern der Hersteller, in denen st
 
 - Bitten Sie jemanden, auf Sie zuzugehen. Machen Sie mit jedem Modus zehn Fotos und zählen Sie die, auf denen die Augen scharf sind.
 - Fokussieren Sie einmal auf eine Tasse, halten Sie den Auslöser halb gedrückt und gehen Sie einen Schritt zurück. Schauen Sie sich die Tasse auf dem Foto an.
+- Richten Sie die Kamera auf eine gleichmäßige Wand, dann auf die Kante einer Tür, und drücken Sie den Auslöser jedes Mal halb. Beobachten Sie, ob das Bild weich wird, bevor es scharf wird.
 - Benutzen Sie auf einem Spaziergang nur die Taste auf der Rückseite. Suchen Sie danach die Fotos, bei denen Sie sie vergessen haben.

@@ -1,6 +1,6 @@
 ## Qué son el obturador mecánico y el electrónico
 
-El obturador inicia y detiene el registro de la luz. Una cámara puede ofrecer varios tipos.
+El obturador inicia y detiene el registro de la luz. Una cámara puede ofrecer varios tipos, cada uno con sus ventajas y sus inconvenientes.
 
 - **Mecánico.** Unas cortinas situadas delante del sensor se abren y se cierran.
 - **Primera cortina electrónica.** El sensor empieza la foto por sí mismo, y una cortina real la termina.
@@ -14,7 +14,7 @@ La mayoría de los obturadores electrónicos leen el sensor fila a fila (rolling
 
 **Sonido y vibración.** El obturador electrónico puede ser silencioso, y ninguna cortina hace vibrar la cámara. La primera cortina electrónica se oye, pero [mueve la cámara](handbook:camera-shake) menos que el obturador mecánico.
 
-**El tiempo más corto.** En las cinco cámaras consultadas para este artículo, el obturador mecánico llega como máximo a 1/8000 de segundo. El electrónico tiene ese mismo límite en la Panasonic S5II y la Sony A7 IV. Alcanza 1/16000 en la Canon R6 Mark II y la Nikon Z6III, y 1/32000 en la Fujifilm X-T3.
+**El tiempo más corto.** En las cinco cámaras consultadas para este artículo, el obturador mecánico llega como máximo a 1/8000 de segundo. El electrónico tiene ese mismo límite en la Panasonic S5II y la Sony A7 IV. Alcanza 1/16000 en la Canon EOS R6 Mark II y la Nikon Z6III, y 1/32000 en la Fujifilm X-T3.
 
 **Cosas en movimiento.** Mientras se leen las filas, un motivo rápido sigue avanzando, así que puede salir inclinado, estirado o curvado. Un edificio quieto también puede salir inclinado si la cámara gira.
 
@@ -23,6 +23,14 @@ La mayoría de los obturadores electrónicos leen el sensor fila a fila (rolling
 [[blades]]
 
 Un [tiempo de exposición](handbook:shutter-speed) más corto hace más nítida cada fila, pero la curvatura se queda.
+
+## Un obturador dentro del objetivo
+
+En algunas cámaras, el obturador mecánico está en el objetivo, casi siempre junto a la abertura (obturador central). Unas laminillas finas se abren desde el centro hacia fuera y se vuelven a cerrar. Lo llevan los modelos X100 de Fujifilm y también los objetivos de Hasselblad para sus cámaras X.
+
+**Con flash.** Toda la imagen queda al descubierto a la vez, así que no hay una rendija en movimiento que pueda dejar una banda oscura. Hasselblad dice que el flash funciona con todas las velocidades de los obturadores de sus objetivos. Con cortinas hay un límite, 1/180 o 1/250 en la mayoría de las cámaras X de Fujifilm ([flash](handbook:flash)). Con los tiempos más cortos de todos, las laminillas pueden cerrarse antes de que termine un destello largo, y se pierde parte de su luz.
+
+**Qué más cambia.** Hace poco ruido y apenas hace vibrar la cámara. El tiempo más corto suele ser más largo que con cortinas: alrededor de 1/500 en muchos objetivos antiguos, y 1/2000 o 1/4000 en los de Hasselblad. En algunos objetivos se alarga todavía más con la abertura al máximo. Si los objetivos se pueden cambiar, cada uno necesita su propio obturador, y eso aumenta el tamaño y el precio.
 
 ## Franjas bajo las lámparas
 

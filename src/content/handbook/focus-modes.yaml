@@ -38,3 +38,7 @@ sources:
   - { name: "Nikon Z6III manual: AF activation", url: "https://onlinemanual.nikonimglib.com/z6III/en/csma_af_activation_219.html" }
   - { name: "Nikon Z6III manual: focus tracking with lock-on", url: "https://onlinemanual.nikonimglib.com/z6III/en/csma_focus_tracking_with_lock-on_216.html" }
   - { name: "Edward Dozier, 2025: Nikon Z8, manual focus at 400 percent zoom against autofocus", url: "https://www.photoartfromscience.com/single-post/nikon-z8-400-zoom-manual-focus-vs-autofocus-accuracy" }
+  - { name: "Stanford University, 2014: autofocus by comparing two views (phase detection)", url: "https://graphics.stanford.edu/courses/cs178-14/applets/autofocusPD.html" }
+  - { name: "Stanford University, 2014: autofocus by contrast", url: "https://graphics.stanford.edu/courses/cs178-14/applets/autofocusCD.html" }
+  - { name: "Digital Camera World: phase detection on the picture sensor", url: "https://www.digitalcameraworld.com/uk/features/what-is-dual-pixel-af-and-why-is-it-important" }
+  - { name: "Autofocus, Wikipedia: the two ways together", url: "https://en.wikipedia.org/wiki/Autofocus" }

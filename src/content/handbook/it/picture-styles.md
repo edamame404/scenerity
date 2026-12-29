@@ -28,6 +28,12 @@ La maggior parte degli stili si può regolare. I comandi più comuni sono la for
 
 Alcune fotocamere aggiungono effetti accanto allo stile. Sulla Fujifilm X-T5, Color Chrome Effect conserva più sfumature nei rossi, nei gialli e nei verdi molto intensi. Grain Effect aggiunge puntini simili alla grana della pellicola, di cui si possono scegliere intensità e grandezza.
 
+## Nomi di pellicole per aspetti digitali
+
+Il nome di una pellicola in un menu è il nome di un aspetto. Velvia è anche una vera pellicola per diapositive che Fujifilm ha venduto. Classic Chrome non è mai stata una pellicola: [Fujifilm dice](https://www.fujifilm-x.com/en-gb/stories/film-simulation-classic-chrome/) che non è stata pensata per riprodurne una esistente, e che punta all’atmosfera delle foto documentarie e delle riviste. Quanto gli altri aspetti si avvicinino alle loro pellicole non è stato verificato per questo articolo.
+
+**L’alone intorno alle lampade.** Sulla pellicola la luce che rimbalza da dietro può lasciare un alone intorno alle lampade forti, spesso rosso sulla pellicola a colori ([alone della pellicola](handbook:lens-traits)). Un sensore non lo produce, e alcuni programmi di fotoritocco lo imitano. Un [filtro mist](handbook:filters), o diffusore, sparge la luce in un altro modo, davanti all’obiettivo.
+
 ## Che cosa costa
 
 - In un JPEG la ricetta fa parte dell’immagine. Canon avverte che da un JPEG scattato con il suo stile in bianco e nero il colore non si può recuperare.

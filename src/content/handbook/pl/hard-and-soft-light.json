@@ -1,6 +1,6 @@
 {
-	"_source": "ca1445a12850",
-	"title": "Światło twarde i miękkie oraz cienie",
+	"_source": "f3b8a48ad569",
+	"title": "Światło twarde i miękkie",
 	"summary": "Małe lub odległe źródło światła daje cienie o ostrych krawędziach. Duże, na przykład zachmurzone niebo, daje cienie miękkie albo prawie żadnych.",
 	"figures.soft.items.0.label": "Światło twarde",
 	"figures.soft.items.0.note": "Stolik rzuca na ziemię i na siedzisko krzesła ciemny cień o wyraźnej granicy.",
@@ -12,5 +12,12 @@
 	"figures.edges.items.1.label": "Miękkie krawędzie",
 	"figures.edges.items.1.note": "Wąskie części liści zlewają się ze sobą, a krawędzie zanikają na ścianie.",
 	"figures.edges.caption": "Cienie dwóch roślin na jasnych ścianach w słońcu, jeden ostry, drugi o zanikających krawędziach. Nie wiadomo, jak daleko od ściany była każda z roślin.",
+	"figures.statues.items.0.label": "Słońce",
+	"figures.statues.items.0.note": "Cień o wyraźnej granicy biegnie w dół po piersi i boku klęczącej postaci.",
+	"figures.statues.items.1.label": "Zachmurzone niebo",
+	"figures.statues.items.1.note": "W fałdach i pod ramionami kamień ciemnieje stopniowo, a żaden rzucony cień nie ma ostrej granicy.",
+	"figures.statues.caption": "Dwie rzeźby pod dwoma rodzajami nieba. Różnią się też kamień, miejsce i forma, a ciemne zacieki na drugiej należą do jej powierzchni, więc ta para pokazuje dwa wyglądy i nie jest testem.",
+	"figures.parasol.caption": "Słońce oświetla tkaninę z góry, a oglądana od dołu w większości świeci. W ogrodzie z tyłu to samo słońce zostawia głęboki, ciemny cień obok jasnej trawy.",
+	"figures.curtains.caption": "Cienkie zasłony świecą na całej szerokości okna. Dwie małe jasne smugi o wyraźnych krawędziach, jedna na siedzisku, druga na podłodze, to światło, które ominęło tkaninę, prawdopodobnie przez szczelinę.",
 	"figures.subject.caption": "Plama światła ma proste boki, a roślina jest tu obecna tylko jako cień. Splot maty widać w świetle, a w ciemności prawie znika."
 }

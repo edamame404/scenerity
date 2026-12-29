@@ -26,6 +26,24 @@ Anche una raffica ha dei vuoti. Con 12 foto al secondo e un tempo di 1/500, l’
 
 **Scatto a intervalli.** La fotocamera fa una foto ogni tot secondi o minuti, per esempio di un fiore che si apre o delle nuvole. Le foto si possono unire in un breve filmato (time-lapse). Aiutano un appoggio stabile e una batteria carica.
 
+## Creare un time-lapse
+
+Conta all’indietro a partire dal filmato che vuoi. Un filmato mostra spesso 24 immagini al secondo, quindi per 10 secondi servono 240 foto. Con una foto ogni 5 secondi ci vogliono 20 minuti.
+
+**L’intervallo tra le foto.** Un intervallo breve dà un movimento più fluido e più file. In una guida di Nikon un fotografo ha ripreso le nuvole sopra le colline con una foto al secondo e la fotocamera impostata su 900 intervalli, cioè 15 minuti.
+
+**Un filmato pronto o foto singole.** Alcune fotocamere uniscono le foto da sole e conservano solo il filmato. Con lo scatto a intervalli conservi ogni foto, puoi modificarle una per una e unirle più tardi al computer.
+
+**La luce che cambia.** Con impostazioni fisse, una nuvola davanti al sole rende più scura una parte del filmato. Con l’esposizione automatica la luminosità può saltare da una foto all’altra. Alcune fotocamere possono attenuare questi salti (uniformità dell’esposizione, exposure smoothing, per Nikon).
+
+## Primi passi nel video
+
+Un video è una fila di foto mostrate in fretta, spesso 24, 25 o 30 al secondo (frequenza dei fotogrammi). Ognuna ha il suo [tempo di scatto](handbook:shutter-speed), che non può essere più lungo della sua parte di secondo.
+
+Un’abitudine diffusa nel cinema è tenere aperto l’otturatore per metà di quella parte (angolo di otturazione di 180 gradi). Con 24 immagini al secondo è circa 1/48, e molte fotocamere offrono 1/50. RED, che produce cineprese digitali, scrive che un tempo più lungo fa sembrare il movimento più impastato, e uno più breve più a scatti.
+
+Al sole 1/50 lascia entrare molta luce. Possono compensarla un’apertura più piccola, un ISO più basso o un [filtro ND](handbook:filters) scuro.
+
 ## Che cosa costa
 
 - Cinque secondi a 12 foto al secondo producono 60 file da guardare.
@@ -44,3 +62,4 @@ Le foto scelte da una persona sconosciuta facevano un’impressione più favorev
 - Fotografa una persona che salta, cinque volte con uno scatto singolo e cinque con una raffica. Confronta l’altezza del salto in ogni foto.
 - Fai una raffica di dieci ritratti. Scegline uno, poi chiedi di scegliere alla persona ritratta e a un amico, senza dire qual è la tua scelta.
 - Metti la fotocamera su un tavolo vicino a una finestra e fai una foto al minuto per un’ora.
+- Filma qualcuno che passa a piedi per dieci secondi a 1/50, poi a 1/500. Guarda un fotogramma fermo di ognuno, poi fai scorrere tutti e due.

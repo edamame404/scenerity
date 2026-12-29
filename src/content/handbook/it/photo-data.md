@@ -28,6 +28,16 @@ Ogni volta che un programma salva una copia, può conservare tutte le annotazion
 
 Il file del cigno ha circa un quinto dei pixel che questa fotocamera registra. È stato ritagliato o rimpicciolito, e le sue annotazioni non dicono quale delle due cose. Le foto negli album di questo sito portano solo il nome dell’autrice, una riga di copyright e l’indirizzo del sito.
 
+## La pellicola non tiene annotazioni
+
+La maggior parte delle fotocamere a pellicola più vecchie non registra né le impostazioni né la data. Quello che vuoi sapere più tardi va scritto mentre scatti:
+
+- **Su un taccuino**, una riga per ogni foto: il suo numero sulla pellicola, il diaframma e il tempo di scatto.
+- **Con un telefono.** Una foto della stessa scena conserva l’ora, e il luogo se la funzione è attiva. Va bene anche una nota vocale.
+- **Sulla pellicola stessa.** Se la prima foto mostra un cartoncino con la data e il nome della pellicola, più tardi sai di quale rullino si tratta.
+
+Una scansione è un file nuovo, con annotazioni sue. La data può essere quella del giorno della scansione, e la fotocamera indicata può essere lo scanner. Lo standard Exif ha due campi separati: uno per il momento in cui è stata fatta l’immagine originale, uno per il momento in cui è stata salvata come dati digitali. Non dà esempi su come datare la pellicola scansionata, quindi usare il primo campo per il giorno dello scatto e il secondo per quello della scansione è una nostra lettura.
+
 ## Che cosa costa
 
 **Il luogo.** Una foto scattata a casa può portare fino a casa. La guida di Sony avverte che condividere file online può rivelare ad altri un luogo memorizzato.
@@ -51,3 +61,4 @@ Non è stato trovato nessuno studio che dica se leggere le impostazioni aiuta a 
 - Apri dieci foto che ti piacciono e annota il tempo di scatto di ognuna.
 - Mandati una foto nei modi in cui le condividi di solito. Guarda che cosa ricorda ancora ogni copia.
 - Controlla se la tua ultima foto fatta a casa contiene un luogo.
+- Se hai scansioni di pellicola, aprine una e guarda quale data e quale fotocamera indica.

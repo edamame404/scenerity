@@ -1,4 +1,4 @@
-## Co to są metadane zdjęcia
+## Co to są metadane zdjęcia i dane EXIF
 
 Razem z obrazem aparat zapisuje w pliku informacje o nim (metadane, a część, którą wypełnia aparat, to dane EXIF). Mogą to być czas naświetlania, przysłona, ISO, ogniskowa, aparat, obiektyw, data i godzina. Jest też pole na miejsce, nazwisko autora i wiersz o prawach autorskich.
 
@@ -28,6 +28,16 @@ Za każdym razem, gdy program zapisuje kopię, może zachować wszystkie dane, c
 
 Plik z łabędziem ma około jednej piątej pikseli, które zapisuje ten aparat. Zdjęcie przycięto albo zmniejszono, a z danych nie wynika, które z tych dwóch. Zdjęcia w albumach tej strony zawierają tylko nazwisko autorki, wiersz o prawach autorskich i adres strony.
 
+## Klisza nie prowadzi notatek
+
+Większość starszych aparatów na kliszę nie zapisuje ani ustawień, ani daty. To, co chcesz później wiedzieć, trzeba zanotować podczas fotografowania:
+
+- **W zeszycie**, po jednym wierszu na zdjęcie: jego numer na kliszy, przysłona i czas naświetlania.
+- **Telefonem.** Zdjęcie tej samej sceny zachowuje godzinę, a także miejsce, jeśli ta funkcja jest włączona. Notatka głosowa też się sprawdza.
+- **Na samej kliszy.** Pierwsze zdjęcie, na którym jest kartka z datą i nazwą kliszy, powie ci później, która to rolka.
+
+Skan to nowy plik z własnymi danymi. Jego datą może być dzień skanowania, a podanym w nim aparatem skaner. Standard Exif ma dwa osobne pola: jedno na czas powstania oryginalnego obrazu i jedno na czas zapisania go w postaci cyfrowej. Nie podaje przykładu datowania zeskanowanej kliszy, więc użycie pierwszego pola na dzień zrobienia zdjęcia, a drugiego na dzień skanowania, to nasze odczytanie standardu.
+
 ## Jakim kosztem
 
 **Miejsce.** Zdjęcie zrobione w domu może do tego domu doprowadzić. Przewodnik Sony ostrzega, że udostępnianie plików w internecie może ujawnić innym zapisane miejsce.
@@ -51,3 +61,4 @@ Nie znaleziono badania o tym, czy czytanie ustawień pomaga szybciej nauczyć si
 - Otwórz dziesięć zdjęć, które ci się podobają, i zapisz czas naświetlania każdego z nich.
 - Wyślij do siebie zdjęcie tymi sposobami, którymi zwykle je udostępniasz. Zobacz, co każda kopia jeszcze pamięta.
 - Sprawdź, czy w twoim ostatnim zdjęciu z domu zapisano miejsce.
+- Jeśli masz skany klisz, otwórz jeden i zobacz, jaką podaje datę i jaki aparat.

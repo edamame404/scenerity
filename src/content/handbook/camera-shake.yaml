@@ -57,3 +57,5 @@ sources:
   - { name: "Nikon Z6III manual: vibration reduction", url: "https://onlinemanual.nikonimglib.com/z6III/en/psm_vibration_reduction_159.html" }
   - { name: "Sony A7 IV help guide: SteadyShot and tripods", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
   - { name: "OM System OM-1 Mark II manual: image stabiliser", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/image_stabilizer_119.html" }
+  - { name: "Digital Camera World: tripod stability", url: "https://www.digitalcameraworld.com/tutorials/7-golden-rules-of-tripod-stability" }
+  - { name: "Benro: manual for EX tripods", url: "https://benrousa.com/content/pdf-manuals/benro_ex_tripod_manual.pdf" }

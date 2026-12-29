@@ -180,27 +180,27 @@
 			"term": "planos e profundidade"
 		},
 		"light-and-dark": {
-			"title": "High key e low key na fotografia: claro e escuro",
-			"desc": "High key é uma foto quase toda clara; low key, quase toda escura. Como ver o claro e o escuro como formas e mudar o contraste diante da cena.",
-			"term": "high key e low key"
+			"term": "high key e low key",
+			"title": "High key e low key na fotografia: contraste",
+			"desc": "High key e low key: como ver o claro e o escuro como formas simples, quantos pontos separam o sol da sombra e qual parte da foto guarda os detalhes."
 		},
 		"light-direction": {
+			"term": "direção da luz",
 			"title": "Direção da luz na foto: frente, lado e contraluz",
-			"desc": "Direção da luz: de frente, ela mostra a cor; de lado, a textura; de trás (contraluz), dá silhuetas. Nomes no retrato: borboleta, loop, Rembrandt.",
-			"term": "direção da luz"
+			"desc": "Direção da luz: de frente, de lado, de cima, de baixo e contraluz, luz devolvida por paredes e água, silhueta passo a passo e como achar a luz na foto."
 		},
 		"hard-and-soft-light": {
 			"title": "Luz dura e luz suave na fotografia: a diferença",
-			"desc": "A luz dura vem de uma fonte pequena ou distante e dá sombras nítidas; a luz suave vem de uma fonte grande. Como passar de uma para a outra."
+			"desc": "A luz dura dá sombras de bordas nítidas, a luz suave as dissolve. Luzes comuns, do sol à janela, em números, e como a luz enfraquece com a distância."
 		},
 		"shadows": {
 			"title": "Sombras na fotografia: borda, comprimento, cor",
 			"desc": "Sombras na fotografia: por que têm uma borda pálida, por que parecem azuladas ao ar livre, que comprimento têm e como abrir uma ou deixá-la preta."
 		},
 		"time-of-day": {
-			"title": "Hora dourada, hora azul e noite na fotografia",
-			"desc": "A hora dourada não tem uma definição única: para uma ferramenta, ela começa com o sol a 6 graus de altura; para outra, a 10. Sombras, nuvens e noite.",
-			"term": "hora dourada e hora azul"
+			"term": "hora dourada e hora azul",
+			"title": "Hora dourada, hora azul e meio-dia nas fotos",
+			"desc": "Hora dourada e hora azul: quanto duram, como a luz muda do meio-dia à noite, até que altura o sol sobe em cada estação e como saber onde ele estará."
 		},
 		"colour-harmony": {
 			"title": "Harmonia das cores e círculo cromático na foto",

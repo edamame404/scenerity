@@ -53,7 +53,7 @@ Lo contrario se llama subrevelar (en inglés, «pull»): demasiada luz y luego u
 
 ## Qué se sabe de ello
 
-Estas cifras vienen de las pruebas de los propios fabricantes. No se ha encontrado ningún estudio que pida a la gente comparar fotos con revelado forzado y con revelado normal.
+Estas cifras vienen de las pruebas de los propios fabricantes. No se ha encontrado ningún estudio que pida a la gente comparar fotos con revelado forzado y con revelado normal. Las pruebas sobre cómo se percibe el grano están en [ruido y grano](handbook:noise-reduction-and-grain).
 
 ## Para probar
 

@@ -1,6 +1,6 @@
 ## Was ist ein mechanischer, was ein elektronischer Verschluss?
 
-Der Verschluss startet und beendet die Aufzeichnung des Lichts. Eine Kamera kann mehrere Arten davon anbieten.
+Der Verschluss startet und beendet die Aufzeichnung des Lichts. Eine Kamera kann mehrere Arten davon anbieten, jede mit ihren Vor- und Nachteilen.
 
 - **Mechanisch.** Vorhänge vor dem Sensor öffnen und schließen sich.
 - **Elektronischer erster Verschlussvorhang.** Der Sensor beginnt das Foto selbst, und ein echter Vorhang beendet es.
@@ -14,7 +14,7 @@ Die meisten elektronischen Verschlüsse lesen den Sensor Zeile für Zeile aus (R
 
 **Geräusch und Erschütterung.** Der elektronische Verschluss kann lautlos sein, und kein Vorhang erschüttert die Kamera. Der elektronische erste Verschlussvorhang ist zu hören, [erschüttert die Kamera](handbook:camera-shake) aber weniger als der mechanische Verschluss.
 
-**Kürzeste Zeit.** Bei fünf Kameras, die hier geprüft wurden, ist mit dem mechanischen Verschluss bei 1/8000 Sekunde Schluss. Das gilt auch für den elektronischen bei der Panasonic S5II und der Sony A7 IV. Bei der Canon R6 Mark II und der Nikon Z6III erreicht er 1/16000, bei der Fujifilm X-T3 1/32000.
+**Kürzeste Zeit.** Bei fünf Kameras, die hier geprüft wurden, ist mit dem mechanischen Verschluss bei 1/8000 Sekunde Schluss. Das gilt auch für den elektronischen bei der Panasonic S5II und der Sony A7 IV. Bei der Canon EOS R6 Mark II und der Nikon Z6III erreicht er 1/16000, bei der Fujifilm X-T3 1/32000.
 
 **Bewegte Dinge.** Während die Zeilen ausgelesen werden, bewegt sich ein schnelles Motiv weiter. Es kann deshalb schief, gestreckt oder verbogen aussehen. Auch ein Gebäude, das stillsteht, kann schief werden, wenn die Kamera schwenkt.
 
@@ -23,6 +23,14 @@ Die meisten elektronischen Verschlüsse lesen den Sensor Zeile für Zeile aus (R
 [[blades]]
 
 Eine kürzere [Verschlusszeit](handbook:shutter-speed) macht jede Zeile schärfer, aber die Verbiegung bleibt.
+
+## Ein Verschluss im Objektiv
+
+Bei manchen Kameras sitzt der mechanische Verschluss im Objektiv, meist neben der Blende (Zentralverschluss). Dünne Lamellen öffnen sich von der Mitte nach außen und schließen sich wieder. Die X100-Modelle von Fujifilm haben einen, ebenso die Objektive von Hasselblad für die X-Kameras.
+
+**Mit Blitz.** Das ganze Bild liegt gleichzeitig frei, deshalb kann kein wandernder Schlitz einen dunklen Streifen hinterlassen. Hasselblad schreibt, dass der Blitz mit allen Zeiten seiner Zentralverschlüsse funktioniert. Bei Vorhängen gibt es eine Grenze, 1/180 oder 1/250 bei den meisten X-Kameras von Fujifilm ([Blitz](handbook:flash)). Bei den allerkürzesten Zeiten können sich die Lamellen schließen, bevor ein langer Blitz zu Ende ist, und ein Teil seines Lichts geht verloren.
+
+**Was sonst noch anders ist.** Er ist leise und erschüttert die Kamera kaum. Die kürzeste Zeit ist meist länger als mit Vorhängen: etwa 1/500 bei vielen älteren Objektiven, 1/2000 oder 1/4000 bei denen von Hasselblad. Bei manchen Objektiven wird sie noch länger, wenn die Blende ganz offen ist. Lassen sich die Objektive wechseln, braucht jedes einen eigenen Verschluss, und das erhöht Größe und Preis.
 
 ## Streifen unter Lampen
 

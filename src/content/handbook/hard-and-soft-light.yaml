@@ -1,9 +1,9 @@
-title: { en: "Hard and soft light, and shadows", uk: "Жорстке й м’яке світло та тіні" }
+title: { en: Hard and soft light, uk: Жорстке й м’яке світло }
 summary:
   en: A small or distant light gives shadows with sharp edges. A large light, such as a cloudy sky, gives soft ones or almost none.
   uk: Мале або далеке джерело світла дає тіні з чіткими краями. Велике, як-от хмарне небо, дає м’які тіні або майже жодних.
 cover: cote-d-azur/09-bamboo-shadow
-related: [light-direction, time-of-day, light-and-dark, flash]
+related: [shadows, light-direction, light-you-set-up, light-and-dark, flash]
 figures:
   soft:
     kind: pair
@@ -29,6 +29,33 @@ figures:
     caption:
       en: Two plant shadows on pale walls in sunlight, one crisp and one with fading edges. How far each plant was from its wall is not known.
       uk: Дві тіні рослин на світлих стінах у сонячному світлі, одна чітка, друга з розмитими краями. Як далеко кожна рослина була від стіни, невідомо.
+  statues:
+    kind: pair
+    items:
+      - image: barcelona/42-kiss-of-death
+        label: { en: Sun, uk: Сонце }
+        draw: [{ box: [0.45, 0.38, 0.09, 0.4] }]
+        note: { en: "A shadow with a clear border runs down the chest and side of the kneeling figure.", uk: "Тінь із чіткою межею йде вниз по грудях і боку постаті, що стоїть навколішки." }
+      - image: rome/18-bridge-sculpture
+        label: { en: Cloudy sky, uk: Хмарне небо }
+        note: { en: "The stone gets darker step by step in the folds and under the arms, and no thrown shadow has a sharp border.", uk: "Камінь поступово темнішає у складках і під руками, і жодна падаюча тінь не має різкої межі." }
+    caption:
+      en: Two statues under two skies. The stone, the place and the form differ too, and the dark stains on the second one belong to its surface, so the pair shows two looks and is no test.
+      uk: Дві скульптури під двома небесами. Камінь, місце й форма теж різні, а темні плями на другій належать самій поверхні, тож пара показує два вигляди й не є перевіркою.
+  parasol:
+    kind: photo
+    image: tuscany/14-umbrella-flamingo
+    draw: [{ box: [0, 0, 1, 0.4] }]
+    caption:
+      en: The sun lights the cloth from above, and from below most of it glows. In the garden behind, the same sun leaves deep, dark shade beside bright grass.
+      uk: Сонце освітлює тканину згори, а знизу світиться більша її частина. У саду позаду те саме сонце лишає глибоку темну тінь поруч із яскравою травою.
+  curtains:
+    kind: photo
+    image: tuscany/05-chair-and-curtains
+    draw: [{ box: [0.22, 0, 0.6, 0.62] }, { box: [0.55, 0.69, 0.07, 0.05] }, { box: [0.6, 0.965, 0.05, 0.035] }]
+    caption:
+      en: The thin curtains glow across the width of the window. Two small bright streaks with clear edges, one on the seat and one on the floor, are light that came past the cloth, probably through a gap.
+      uk: Тонкі завіси світяться на всю ширину вікна. Дві малі яскраві смужки з чіткими краями, на сидінні й на підлозі, це світло, що пройшло повз тканину, імовірно крізь щілину.
   subject:
     kind: photo
     image: vienna/08-shadow-on-mat
@@ -41,3 +68,13 @@ sources:
   - { name: "Rademacher 2002: Measuring the perceived visual realism of images (chapters 5 and 7 read)", url: "https://techreports.cs.unc.edu/papers/03-031.pdf" }
   - { name: "DiMattina and others 2025: how people tell shadows from edges, 67 people", url: "https://europepmc.org/article/PMC/PMC11888429" }
   - { name: "Štampfl and others 2023: light and shadow in photographs, 31 people", url: "https://doi.org/10.17559/tv-20221014154132" }
+  - { name: "Broncolor: five features of light", url: "https://broncolor.swiss/news/famous-five-what-is-coverage-edge-transfer-shadow-definition-shadow-contrast-highlights" }
+  - { name: "A-series light bulb, Wikipedia (a common bulb is 60 mm wide)", url: "https://en.wikipedia.org/wiki/A-series_light_bulb" }
+  - { name: "Inverse-square law, Wikipedia: light and distance", url: "https://en.wikipedia.org/wiki/Inverse-square_law" }
+  - { name: "Ryer 1997: Light Measurement Handbook, chapter 6 (light and distance)", url: "https://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/RYER/ch06.html" }
+  - { name: "Danish Building Research Institute 2006: daylight in simple rooms (figure 6 and the room sizes read)", url: "https://vbn.aau.dk/ws/files/14465282/SBi_2006-08.pdf" }
+  - { name: "Kodak: Portra 400 data sheet, exposure table", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf" }
+  - { name: "Digital Photography School: portraits in the shade", url: "https://digital-photography-school.com/why-taking-portraits-in-the-shade-can-be-ideal/" }
+  - { name: "Digital Photography School: portraits in the middle of the day", url: "https://digital-photography-school.com/portraits-in-the-middle-of-the-day/" }
+  - { name: "Adorama: photographing fog and mist", url: "https://www.adorama.com/alc/better-fog-and-mist-fall-photography/" }
+  - { name: "Museum of Modern Art: Bill Brandt, Shadow and Light (extract, the part on his prints)", url: "https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3176/Brandt_PREVIEW.pdf" }

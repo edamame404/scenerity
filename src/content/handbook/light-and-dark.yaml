@@ -1,9 +1,9 @@
 title: { en: "Light, dark and contrast", uk: "Світле, темне й контраст" }
 summary:
-  en: Some photos are mostly dark, some mostly bright, and some stay in between. This article shows how to see the light and dark areas of a photo as simple shapes.
-  uk: Одні фото переважно темні, інші переважно світлі, а деякі тримаються посередині. Ця стаття показує, як побачити світлі й темні ділянки фото як прості фігури.
+  en: Some photos are mostly dark, some mostly bright, and some stay in between. This article shows how to see light and dark as simple shapes, how far apart sun and shade are, and which part of a photo keeps its detail.
+  uk: Одні фото переважно темні, інші переважно світлі, а деякі тримаються посередині. Ця стаття показує, як побачити світле й темне як прості фігури, наскільки тінь темніша за сонячне місце і яка частина фото збереже деталі.
 cover: vienna/18-pillow
-related: [histogram-and-clipping, balance, curves-and-contrast, light-direction, shapes, separation, black-and-white]
+related: [shadows, exposure, dynamic-range, histogram-and-clipping, curves-and-contrast, light-direction, shapes, separation, balance, black-and-white]
 figures:
   tones:
     kind: compare
@@ -44,7 +44,54 @@ figures:
     caption:
       en: One photo with three amounts of contrast. The colours were left as they are.
       uk: Одне фото з трьома рівнями контрасту. Кольори лишилися такими, як були.
+  steps:
+    kind: photo
+    image: day-in-bratislava/18-white-building
+    alt: { en: "A tree with few leaves in front of a white stone building, with wide steps at the bottom. A drawn line follows the slanting border between the sunlit left part of the steps and the shaded right part. One box lies on each side of it.", uk: "Дерево з рідким листям перед білою кам’яною будівлею, унизу широкі сходи. Намальована лінія йде похилою межею між освітленою лівою частиною сходів і затіненою правою. По обидва боки від неї по одній рамці." }
+    draw: [{ line: [0.675, 0.87, 0.35, 0.995] }, { box: [0.34, 0.913, 0.12, 0.012] }, { box: [0.72, 0.913, 0.12, 0.012] }]
+    caption:
+      en: "The same steps on both sides of the line. On a scale from 0 (black) to 100 (white), the front of one step has a middle lightness of about 34 in the sun and 5 in the shade. The shaded steps join into one dark shape, and their edges show only faintly."
+      uk: "Ті самі сходи по обидва боки лінії. На шкалі від 0 (чорне) до 100 (біле) передня грань однієї сходинки має серединну світлість близько 34 на сонці і 5 у тіні. Затінені сходинки зливаються в одну темну фігуру, а їхні краї ледь видно."
+  canal:
+    kind: photo
+    image: dolomites-venice-milan/02-venice-canal
+    alt: { en: "A narrow canal between houses. The houses on the left are in the sun, those on the right in shade. One box is drawn on a sunlit reddish wall in the middle distance, the other on the shaded side of a pale boat at the bottom left.", uk: "Вузький канал між будинками. Ліві будинки на сонці, праві в тіні. Одну рамку намальовано на освітленій червонуватій стіні посередині, другу на затіненому боці світлого човна внизу ліворуч." }
+    draw: [{ box: [0.33, 0.44, 0.03, 0.04] }, { box: [0.12, 0.84, 0.08, 0.03] }]
+    caption:
+      en: "On a scale from 0 (black) to 100 (white), the reddish wall in the sun has a middle lightness of about 87, and the shaded side of the pale boat about 13. These are values of the finished picture, and developing and editing also shaped them."
+      uk: "На шкалі від 0 (чорне) до 100 (біле) червонувата стіна на сонці має серединну світлість близько 87, а затінений бік світлого човна близько 13. Це значення готового знімка, і на них вплинули також проявлення й обробка."
+  gap:
+    kind: steps
+    steps:
+      - label: { en: One stop darker, uk: На ступінь темніше }
+        image: edit:light-and-dark/gap-darker
+        alt: { en: "A narrow gap between two blurred panels shows a roof and a clock tower. Pale blurred shapes hang across the top. The sky in the gap is light grey, the tower is clear, the left panel is dark grey and the right one almost black.", uk: "Вузька щілина між двома розмитими панелями, у ній дах і вежа з годинником. Угорі нависають світлі розмиті форми. Небо в щілині світло-сіре, вежу добре видно, ліва панель темно-сіра, а права майже чорна." }
+        note: { en: "The tower and the roof show well. More than a third of the picture is black or nearly black.", uk: "Вежу й дах добре видно. Понад третину знімка займає чорне або майже чорне." }
+      - label: { en: As published, uk: Як на сайті }
+        image: warsaw/02-window-slit
+        alt: { en: "The same view. The sky in the gap is nearly white, the tower is pale but clear, the left panel is mid-grey and the right one very dark grey.", uk: "Той самий вид. Небо в щілині майже біле, вежа бліда, але чітка, ліва панель середньо-сіра, а права дуже темно-сіра." }
+        note: { en: "The view keeps its detail, and the right panel is very dark.", uk: "Краєвид зберігає деталі, а права панель дуже темна." }
+      - label: { en: Two stops lighter, uk: На два ступені світліше }
+        image: edit:light-and-dark/gap-lighter
+        alt: { en: "The same view, much lighter. The sky and most of the roof are plain white, the tower has nearly vanished, the left panel is light grey, and the right one is dark grey with thin black outlines on it.", uk: "Той самий вид, значно світліший. Небо й більша частина даху суцільно білі, вежа майже зникла, ліва панель світло-сіра, а права темно-сіра з тонкими чорними обрисами." }
+        note: { en: "The panels open up. The sky and most of the tower are gone.", uk: "Панелі відкриваються. Небо й більша частина вежі зникли." }
+    edit: { en: "the whole picture was made one stop darker or two stops lighter; nothing else was changed.", uk: "увесь знімок зроблено на ступінь темнішим або на два ступені світлішим, більше нічого не змінено." }
+    caption:
+      en: "An imitation of three exposures, made from one finished picture. In a camera, less light could also have kept detail that this file no longer holds."
+      uk: "Імітація трьох експозицій, зроблена з одного готового знімка. У камері менша кількість світла могла б зберегти й ті деталі, яких у цьому файлі вже немає."
 sources:
   - { name: "Rule of thirds, Wikipedia (Reynolds 1783 and Smith 1797 on light and dark)", url: "https://en.wikipedia.org/wiki/Rule_of_thirds" }
   - { name: "Schloss and Palmer 2011: preference for colour pairs, 48 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488" }
   - { name: "Judd and others: where people look", url: "https://people.csail.mit.edu/tjudd/WherePeopleLook/index.html" }
+  - { name: "Exposure value, Wikipedia: table of typical scenes after American standard guides", url: "https://en.wikipedia.org/wiki/Exposure_value" }
+  - { name: "Kodak Portra 400 data sheet E-4050: sun, cloud and open shade", url: "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf" }
+  - { name: "Benjamin Moore: a white paint that returns 90 percent of the light", url: "https://www.benjaminmoore.com/en-us/paint-colors/color/oc-65/chantilly-lace" }
+  - { name: "Resene: light reflectance values of paints, black and white", url: "https://www.resene.co.nz/homeown/problem-solver/light-reflectance-values-LRV.htm" }
+  - { name: "The Illusions Index: the checker-shadow illusion", url: "https://www.illusionsindex.org/ir/20-checkershadow" }
+  - { name: "Hillis and Brainard 2007: the same picture as shadow and as paint, 10 people", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2772872/" }
+  - { name: "Lakens and others 2013: brightness and how pictures are rated (summary read)", url: "https://doi.org/10.1080/02699931.2013.781501" }
+  - { name: "Poland 2015, thesis: one film in three kinds of light, 162 people (summary read)", url: "https://engagedscholarship.csuohio.edu/etdarchive/379/" }
+  - { name: "Hermens and Zdravković 2015: where people look on half-shaded faces (summary read)", url: "https://doi.org/10.1016/j.visres.2015.05.019" }
+  - { name: "Tate: Poetics of Blackness, Roy DeCarava and Dawoud Bey", url: "https://www.tate.org.uk/visit/tate-modern/display/in-the-studio/poetics-of-blackness" }
+  - { name: "Tate: chiaroscuro", url: "https://www.tate.org.uk/art/art-terms/c/chiaroscuro" }
+  - { name: "National Gallery: Gerrit van Honthorst, Christ before the High Priest", url: "https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest" }

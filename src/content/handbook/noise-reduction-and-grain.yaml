@@ -52,3 +52,4 @@ sources:
   - { name: "Kurihara and others 2011: noise and sharpness (abstract read)", url: "https://doi.org/10.2352/j.imagingsci.technol.2011.55.3.030504" }
   - { name: "Analysis of User Preferences for Film Grain Noise, Electronic Imaging 2024 (abstract read)", url: "https://doi.org/10.2352/ei.2024.36.11.hvei-230" }
   - { name: "World Press Photo: what counts as manipulation", url: "https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation" }
+  - { name: "Cao and others 2012, DxO Labs: noise of film and digital sensors", url: "https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf" }

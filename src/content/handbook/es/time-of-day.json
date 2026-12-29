@@ -1,5 +1,5 @@
 {
-	"_source": "93d755a9b54c",
+	"_source": "8a96ff40d5b2",
 	"title": "La luz a lo largo del día y de la noche",
 	"summary": "El sol bajo da sombras largas y colores más cálidos, las nubes igualan la luz y por la noche toman el relevo las lámparas. La hora dorada no tiene una definición única.",
 	"figures.shadows.items.0.label": "Sombra más larga",
@@ -7,10 +7,14 @@
 	"figures.shadows.items.1.label": "Sombra más corta",
 	"figures.shadows.items.1.note": "La sombra del perro, a la derecha, termina dentro del encuadre. La forma oscura de la izquierda viene de algo que está fuera de la foto.",
 	"figures.shadows.caption": "Cuanto más baja está la luz, más larga es la sombra de una misma cosa. No se sabe a qué hora se hizo ninguna de las dos fotos.",
+	"figures.edge.caption": "El cielo es violeta azulado pálido arriba y casi blanco sobre las colinas. Es mucho más luminoso que el suelo, que se ha vuelto casi negro. No se anotó la hora del día.",
+	"figures.street.caption": "Da el sol en una parte de los pisos altos, y la parte baja de la casa está en sombra. La línea sigue una parte del límite entre las dos zonas. No se anotó la hora del día.",
+	"figures.clouds.caption": "Unas nubes pequeñas, bajas en el cielo, tienen un color cálido, y el cristal refleja algunas de ellas. En los edificios no se ve sol directo. No se anotó la hora del día.",
+	"figures.lamps.caption": "Por la noche, las lámparas deciden qué se ve. La puerta y el triángulo que tiene encima (frontón) están iluminados, las ramas aparecen como líneas oscuras y el resto del edificio se hunde en la oscuridad.",
 	"figures.columns.items.0.label": "Cielo pálido",
 	"figures.columns.items.0.note": "El cielo es casi blanco, y las columnas destacan como una forma más oscura.",
 	"figures.columns.items.1.label": "Cielo azul",
 	"figures.columns.items.1.note": "El cielo tiene color propio, y el sol sobre la piedra separa sus partes claras y oscuras.",
 	"figures.columns.caption": "Las mismas tres columnas desde dos sitios y bajo dos cielos.",
-	"figures.lamps.caption": "Por la noche, las lámparas deciden qué se ve. La puerta y el triángulo que tiene encima (frontón) están iluminados, las ramas aparecen como líneas oscuras y el resto del edificio se hunde en la oscuridad."
+	"figures.floor.caption": "Una mancha de sol cruza las baldosas y una alfombra, y la mayor parte de la habitación sigue oscura. En la parte marcada se ven los cordones de la alfombra, porque la luz llega inclinada."
 }

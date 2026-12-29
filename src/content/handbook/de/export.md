@@ -24,7 +24,7 @@ Dieselbe Zahl ergibt bei verschiedenen Fotos verschieden große Dateien.
 
 **Farbe.** Viele Bildschirme sind auf den Farbumfang von sRGB eingestellt. Eine Datei, die in [einem größeren Farbraum](handbook:colour-space) gespeichert ist, kann in einem Programm, das dies nicht beachtet, anders aussehen.
 
-## Größe auf Papier
+## Auflösung und Größe auf Papier
 
 Die Auflösung in Pixeln pro Zoll (ppi, oft dpi genannt) verbindet die Größe auf Papier mit der Zahl der Pixel. Teilen Sie die Pixel durch die Auflösung, erhalten Sie die Größe in Zoll. Ein 3000 Pixel breites Foto ergibt bei 300 pro Zoll 10 Zoll, etwa 25 cm. Bei 150 sind es 20 Zoll, etwa 51 cm.
 
@@ -37,6 +37,22 @@ Tinte verläuft auf Papier ein wenig, deshalb kann ein Druck weicher aussehen al
 Ein Bildschirm leuchtet selbst, Papier wirft Licht nur zurück. Ist der Bildschirm bei der Bearbeitung sehr hell, kann der Druck dunkel ausfallen.
 
 [[darker]]
+
+## Was Foto-Plattformen mit einer Datei machen
+
+Eine Plattform kann aus dem, was Sie hochladen, eine eigene Kopie machen. Auf der Hilfeseite von Instagram, gelesen im Dezember 2026, steht, dass Fotos mit mehr als 1080 Pixeln Breite auf diese Breite verkleinert und Fotos mit weniger als 320 auf 320 vergrößert werden. Ein Format, das breiter als 1,91:1 oder höher als 3:4 ist, wird zugeschnitten. Aus einem Foto mit 6000 mal 4000 Pixeln wird eines mit 1080 mal 720, das sind etwa 3 Prozent seiner Pixel.
+
+Machen Sie die kleinere Kopie und den Zuschnitt selbst, sehen Sie das Ergebnis vor den anderen.
+
+Auch die Angaben in der Datei können verschwinden. In [einem Test von 2019](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/) enthielten Kopien, die von Twitter gespeichert wurden, keine mehr, und Facebook behielt einige zu den Rechten. Dropbox und Google Drive gaben die Originaldatei weiter. Plattformen ändern sich, heute kann das also anders sein.
+
+## Wege, Ihre Fotos zu zeigen
+
+- **Auf einer Foto-Plattform** sind schon Menschen. Sie bestimmt die Größe und oft auch die Reihenfolge, in der Fotos zu sehen sind.
+- **Auf einer eigenen Website** wählen Sie Größe, Reihenfolge und Worte. Sie kümmern sich darum, und die Menschen müssen sie erst finden.
+- **Ein Abzug, ein Buch oder eine Wand** hat eine feste Größe und Reihenfolge. Weniger Menschen sehen es, und das Licht im Raum spielt eine Rolle. Siehe [Fotos drucken lassen](handbook:getting-a-print).
+
+Mehrere Fotos, die zusammen gezeigt werden, beeinflussen sich auch gegenseitig. Darum geht es in [Eine Fotoserie zusammenstellen](handbook:making-a-series).
 
 ## Was das kostet
 

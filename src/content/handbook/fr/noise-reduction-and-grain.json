@@ -1,4 +1,5 @@
 {
+	"_source": "b9379660426c",
 	"title": "Bruit et grain",
 	"summary": "Lisser le bruit lisse aussi la texture fine. Le grain peut être ajouté volontairement, et il cache certains défauts.",
 	"figures.smoothing.steps.0.label": "Version publiée",
@@ -21,6 +22,5 @@
 	"figures.added.after.alt": "Les trois mêmes colonnes avec du grain ajouté. Les points se voient facilement dans le ciel bleu et se distinguent moins bien sur la pierre usée par le temps.",
 	"figures.added.after.label": "Grain ajouté",
 	"figures.added.edit": "des points répartis au hasard ont été ajoutés à la luminosité de toute la photo, avec la même force partout.",
-	"figures.added.caption": "Le même grain partout. Il se voit bien dans le ciel lisse et sur le dessous sombre de la poutre de pierre, et il se distingue moins bien sur la pierre rugueuse.",
-	"_source": "969e9d70da5b"
+	"figures.added.caption": "Le même grain partout. Il se voit bien dans le ciel lisse et sur le dessous sombre de la poutre de pierre, et il se distingue moins bien sur la pierre rugueuse."
 }

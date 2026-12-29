@@ -1,6 +1,6 @@
-## Qué es el modo de disparo
+## Qué son el modo de disparo y el modo ráfaga
 
-Este ajuste decide qué hace una pulsación del botón. La cámara puede hacer una foto, seguir haciendo fotos mientras mantienes pulsado el botón (modo ráfaga), esperar antes unos segundos (disparador automático o temporizador) o hacer una foto cada cierto tiempo por sí sola (disparo a intervalos).
+El modo de disparo es el ajuste que decide qué hace una pulsación del botón. La cámara puede hacer una foto, seguir haciendo fotos mientras mantienes pulsado el botón (modo ráfaga), esperar antes unos segundos (disparador automático o temporizador) o hacer una foto cada cierto tiempo por sí sola (disparo a intervalos).
 
 [[gull]]
 
@@ -26,6 +26,24 @@ En una ráfaga también hay huecos. A 12 fotos por segundo y 1/500, el obturador
 
 **Intervalos.** La cámara hace una foto cada pocos segundos o minutos, por ejemplo de una flor que se abre o de las nubes. Las fotos se pueden unir en un vídeo corto (time-lapse). Ayudan un apoyo firme y una batería llena.
 
+## Hacer un time-lapse
+
+Calcula hacia atrás a partir del vídeo que quieres. Es frecuente que un vídeo muestre 24 imágenes por segundo, así que 10 segundos necesitan 240 fotos. Con una foto cada 5 segundos, eso lleva 20 minutos.
+
+**El intervalo entre fotos.** Un intervalo corto da un movimiento más fluido y más archivos. En una guía de Nikon, un fotógrafo captó las nubes sobre unas colinas a una foto por segundo, con la cámara ajustada a 900 intervalos, que son 15 minutos.
+
+**Un vídeo terminado o fotos sueltas.** Algunas cámaras unen ellas mismas las fotos y conservan solo el vídeo. Con el disparo a intervalos conservas todas las fotos, puedes editar cada una y unirlas después en un ordenador.
+
+**La luz que cambia.** Con ajustes fijos, una nube que tapa el sol oscurece una parte del vídeo. Con exposición automática, la luminosidad puede dar saltos de una foto a otra. Algunas cámaras pueden igualarla (suavizado de exposición en Nikon).
+
+## Primeros pasos en vídeo
+
+Un vídeo es una serie de fotos que se muestran deprisa, a menudo 24, 25 o 30 por segundo (velocidad de fotogramas). Cada una tiene su propia [velocidad de obturación](handbook:shutter-speed), y su tiempo de exposición no puede ser más largo que la parte del segundo que le toca.
+
+Una costumbre frecuente en el cine es dejar abierto el obturador durante la mitad de esa parte (ángulo de obturación de 180 grados). A 24 imágenes por segundo es alrededor de 1/48, y muchas cámaras ofrecen 1/50. El fabricante de cámaras RED escribe que un tiempo más largo hace que el movimiento se vea más borroso, y uno más corto, más entrecortado.
+
+Al sol, 1/50 deja entrar mucha luz. Se puede compensar con una abertura más pequeña, una ISO más baja o un [filtro](handbook:filters) oscuro (de densidad neutra, ND).
+
 ## Lo que cuesta
 
 - Cinco segundos a 12 fotos por segundo dan 60 archivos que revisar.
@@ -44,3 +62,4 @@ Las fotos escogidas por una persona desconocida causaron una impresión más fav
 - Fotografía a alguien que salta, cinco veces con una sola pulsación y cinco con una ráfaga. Compara la altura en cada una.
 - Haz una ráfaga de diez retratos. Elige uno y luego pide a la persona retratada y a un amigo que elijan, sin decirles cuál has elegido tú.
 - Pon la cámara en una mesa junto a una ventana y haz una foto cada minuto durante una hora.
+- Graba a alguien que pasa andando, diez segundos a 1/50 y luego a 1/500. Mira un fotograma detenido de cada vídeo y después reproduce los dos.

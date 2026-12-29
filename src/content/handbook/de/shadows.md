@@ -13,7 +13,7 @@ Es gibt zwei Arten:
 
 In der Mitte eines Schattens ist die Lichtquelle ganz verdeckt (Kernschatten). Ringsum liegt ein blasserer Rand, in dem [nur ein Teil der Lichtquelle verdeckt ist](https://van.physics.illinois.edu/ask/listing/2068) (Halbschatten). Eine Ameise, die in diesem Rand sitzt, sähe neben dem Blatt ein Stück der Sonne.
 
-Je weiter das Ding von der Fläche entfernt ist, desto breiter ist der Rand. Ab einem bestimmten Abstand verschwindet die dunkle Mitte, und nur ein blasser, verschwommener Fleck bleibt. Im Sonnenlicht geschieht das nach unserer Berechnung aus der Größe der Sonne beim etwa 107-Fachen der Breite des Dings: bei gut 1 Meter für einen 1 Zentimeter dicken Zweig und bei fast 11 Metern für einen Ast von 10 Zentimetern.
+Je weiter das Ding von der Fläche entfernt ist, desto breiter ist der Rand. Zahlen für die Sonne und für Lampen stehen unter [Hartes und weiches Licht](handbook:hard-and-soft-light). Ab einem bestimmten Abstand verschwindet die dunkle Mitte, und nur ein blasser, verschwommener Fleck bleibt. Im Sonnenlicht geschieht das nach unserer Berechnung aus der Größe der Sonne beim etwa 107-Fachen der Breite des Dings: bei gut 1 Meter für einen 1 Zentimeter dicken Zweig und bei fast 11 Metern für einen Ast von 10 Zentimetern.
 
 [[borders]]
 
@@ -44,7 +44,7 @@ Auf ebenem Boden hängt das nur davon ab, wie hoch das Ding ist und wie hoch die
 - **10 Grad:** 5,7-mal
 - **5 Grad:** 11-mal
 
-Ihr eigener Schatten ist ein Messgerät: Ist er kürzer als Sie, steht die Sonne höher als 45 Grad. Auf Boden, der von der Sonne weg abfällt, werden Schatten länger. Die Länge allein verrät die Uhrzeit nicht, denn sie hängt auch vom Datum und vom Ort ab.
+Ihr eigener Schatten ist ein Messgerät: Ist er kürzer als Sie, steht die Sonne höher als 45 Grad. Auf Boden, der von der Sonne weg abfällt, werden Schatten länger. Die Länge allein verrät die Uhrzeit nicht, denn sie hängt auch vom Datum und vom Ort ab. Wie hoch die Sonne steigt, steht unter [Licht bei Tag und Nacht](handbook:time-of-day).
 
 ## Warum sind Schatten im Freien bläulich?
 
@@ -52,7 +52,7 @@ Das Ding hält die Sonne ab, aber der blaue Himmel beleuchtet den Schatten weite
 
 Warme, sonnige Stellen neben einem Schatten lassen ihn [noch blauer wirken](https://opg.optica.org/ao/abstract.cfm?URI=AO-33-21-4719). Trotzdem sehen die meisten Menschen einen solchen Schatten als farblos, weil das Sehen die Lichtfarbe ausgleicht (von dieser Arbeit wurde nur die Zusammenfassung gelesen). Eine Kamera, die auf Tageslicht eingestellt ist, gleicht sie nicht aus. Viele Kameras haben eine Einstellung für Schatten ([Weißabgleich](handbook:white-balance)), und für wie viel Kelvin sie steht, ist von Hersteller zu Hersteller verschieden.
 
-Auch anderes färbt einen Schatten. Was in der Nähe steht, kann Licht in seiner eigenen Farbe hineinwerfen. Haben zwei Lampen verschiedene Farben, beleuchtet jede den Schatten der anderen, und die Schatten [haben verschiedene Farben](https://en.wikipedia.org/wiki/Shadow).
+Auch anderes färbt einen Schatten. Was in der Nähe steht, kann [Licht in seiner eigenen Farbe](handbook:light-direction) hineinwerfen. Haben zwei Lampen verschiedene Farben, beleuchtet jede den Schatten der anderen, und die Schatten [haben verschiedene Farben](https://en.wikipedia.org/wiki/Shadow).
 
 ## Muster und runde Sonnenflecken
 

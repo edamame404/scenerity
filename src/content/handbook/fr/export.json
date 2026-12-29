@@ -1,4 +1,5 @@
 {
+	"_source": "f09b4baa1cf3",
 	"title": "Enregistrer pour l’écran ou pour l’impression",
 	"summary": "Un fichier plus léger s’ouvre plus vite et perd des détails. Un écran et un tirage demandent une taille, une netteté et des couleurs différentes.",
 	"figures.size.before.alt": "Un détail d’une feuille de palmier devant un mur de pierre. De fines lignes courent le long des lames vertes, et un grain fin est visible sur le mur.",
@@ -16,6 +17,5 @@
 	"figures.darker.after.alt": "La même feuille de palmier avec deux fois moins de lumière. Le vert est plus terne, et les buissons à droite se fondent dans l’obscurité.",
 	"figures.darker.after.label": "Plus sombre",
 	"figures.darker.edit": "toute la photo a été assombrie d’un cran (1 IL), soit deux fois moins de lumière.",
-	"figures.darker.caption": "Une imitation d’un tirage qui sort plus sombre que l’écran. L’ampleur de la différence dépend de l’écran, du papier et de la lumière de la pièce.",
-	"_source": "d6897f9fb172"
+	"figures.darker.caption": "Une imitation d’un tirage qui sort plus sombre que l’écran. L’ampleur de la différence dépend de l’écran, du papier et de la lumière de la pièce."
 }

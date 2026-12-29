@@ -51,6 +51,22 @@ figures:
     caption:
       en: Flare recorded by the camera, with the sun low at the top edge.
       uk: Відблиски, які записала камера, коли сонце було низько біля верхнього краю.
+  halation:
+    kind: steps
+    steps:
+      - label: { en: Whole photo, uk: Усе фото }
+        image: lviv/11-dominican-church
+        alt: { en: "A floodlit church at night. Three boxes mark lamps: a large one in front of the dome, and two small ones near a lit column at the left edge.", uk: "Підсвічений собор уночі. Три рамки позначають лампи: велику на тлі бані й дві малі поруч з освітленою колоною біля лівого краю." }
+        draw: [{ box: [0.28, 0.2, 0.11, 0.13] }, { box: [0.135, 0.615, 0.06, 0.06] }, { box: [0.09, 0.715, 0.045, 0.06] }]
+        note: { en: "The boxes mark three lamps with dark areas around them.", uk: "Рамки позначають три лампи, навколо яких темно." }
+      - label: { en: Two small lamps, uk: Дві малі лампи }
+        image: edit:lens-traits/film-glow
+        alt: { en: "The two small lamps enlarged. Each has a white middle and a thin reddish rim that fades into the dark, and the upper one has faint rays on its left.", uk: "Дві малі лампи збільшено. У кожної біла середина й тонка червонувата облямівка, що тане в темряві, а від верхньої ліворуч ідуть слабкі промені." }
+        note: { en: "Each lamp has a reddish rim.", uk: "Навколо кожної лампи є червонувата облямівка." }
+    edit: { en: "the second step is cut out of the photo.", uk: "другий крок вирізано з фото." }
+    caption:
+      en: Lamps on colour film. A reddish rim fits a glow from the film. The photo alone cannot separate it from the lens, the colour of the lamps or the scan.
+      uk: Лампи на кольоровій плівці. Червонувата облямівка відповідає сяйву від плівки. Саме лише фото не дає відрізнити його від впливу об’єктива, кольору ламп чи сканування.
 sources:
   - { name: "Canon EOS R5 Mark II manual: lens aberration correction", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0220.html" }
   - { name: "Nikon Z8 guide: vignette control", url: "https://onlinemanual.nikonimglib.com/z8/en/psm_vignette_control_134.html" }
@@ -61,3 +77,7 @@ sources:
   - { name: "Chromatic aberration, Wikipedia", url: "https://en.wikipedia.org/wiki/Chromatic_aberration" }
   - { name: "Lens flare, Wikipedia", url: "https://en.wikipedia.org/wiki/Lens_flare" }
   - { name: "Bai and Reibman, 2017: distortions in still pictures from first-person videos, 50 people", url: "https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf" }
+  - { name: "Anti-halation backing, Wikipedia", url: "https://en.wikipedia.org/wiki/Anti-halation_backing" }
+  - { name: "CineStill 800Tungsten: the maker on the glow round lamps", url: "https://cinestillfilm.com/collections/best-selling-products/products/800tungsten-c41-36exp-35mm-high-speed-color-negative-135" }
+  - { name: "Tilt–shift photography, Wikipedia", url: "https://en.wikipedia.org/wiki/Tilt%E2%80%93shift_photography" }
+  - { name: "RED: understanding anamorphic lenses", url: "https://www.reddigitalcinema.com/red-101/anamorphic-lenses" }

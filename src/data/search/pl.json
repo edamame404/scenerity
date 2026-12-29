@@ -180,27 +180,27 @@
 			"term": "pierwszy plan, drugi plan, tło"
 		},
 		"light-and-dark": {
+			"term": "high key, low key",
 			"title": "High key i low key w fotografii: ton i kontrast",
-			"desc": "High key to zdjęcie w większości jasne, low key w większości ciemne. Jak zobaczyć scenę jako jasne i ciemne kształty i co zmienia większy kontrast.",
-			"term": "high key, low key"
+			"desc": "High key to zdjęcie w większości jasne, low key w większości ciemne. Ile stopni dzieli słońce i cień i która część zdjęcia zachowa szczegóły."
 		},
 		"light-direction": {
+			"term": "kierunek światła",
 			"title": "Kierunek światła w fotografii: przód, bok, tył",
-			"desc": "Światło z przodu pokazuje kolor, z boku fakturę, a z tyłu daje sylwetki i świecące krawędzie. Co mówi cień i jak nazywa się światła w portrecie.",
-			"term": "kierunek światła"
+			"desc": "Kierunek światła w fotografii: z przodu, z boku, z góry, z dołu i pod światło. Jak znaleźć go na zdjęciu i jak krok po kroku zrobić sylwetkę."
 		},
 		"hard-and-soft-light": {
-			"title": "Światło miękkie i twarde w fotografii: cienie",
-			"desc": "Małe źródło światła daje twarde cienie, a duże miękkie. Od czego zależy krawędź cienia i jak zmiękczyć światło zasłoną, chmurą lub białą ścianą."
+			"title": "Światło miękkie i twarde w fotografii",
+			"desc": "Twarde światło daje cienie o ostrych krawędziach, miękkie je rozmywa. Codzienne światła od słońca po okno w liczbach i jak światło słabnie z odległością."
 		},
 		"shadows": {
 			"title": "Cienie w fotografii: krawędź, długość, kolor",
 			"desc": "Cienie w fotografii: skąd ich blada granica, czemu na dworze są niebieskawe, jak długie się robią i jak rozjaśnić cień albo pozwolić mu sczernieć."
 		},
 		"time-of-day": {
+			"term": "złota i niebieska godzina",
 			"title": "Złota i niebieska godzina w fotografii",
-			"desc": "Złota godzina to czas niskiego słońca, niebieska przypada po zachodzie i przed wschodem. Dlaczego narzędzia podają różne pory i jak wygląda południe i noc.",
-			"term": "złota i niebieska godzina"
+			"desc": "Złota godzina, niebieska godzina, południe i noc: jak zmienia się światło, jak wysoko stoi słońce w różnych porach roku i jak to sprawdzić."
 		},
 		"colour-harmony": {
 			"title": "Kolory dopełniające w fotografii i koło barw",

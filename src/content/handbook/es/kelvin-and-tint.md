@@ -40,7 +40,7 @@ El horquillado del balance de blancos guarda copias con distinto color. Canon, F
 
 ## El mismo número en otra cámara
 
-El mismo número puede verse distinto en dos cámaras. No se encontró ninguna prueba que lo comparara directamente. Los ajustes preestablecidos sí difieren: Sombra es 7000 K en Canon, 7500 K en OM System y 8000 K en Nikon.
+El mismo número puede verse distinto en dos cámaras. No se encontró ninguna prueba que lo comparara directamente. Los ajustes preestablecidos sí difieren: Sombra es 7000 K en Canon, 7500 K en OM System y 8000 K en Nikon. En una Canon, Luz de día equivale a unos 5200 K, y el ajuste para bombillas corrientes, a unos 3200 K.
 
 ## Qué encontraron los estudios
 

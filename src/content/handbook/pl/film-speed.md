@@ -53,7 +53,7 @@ Działanie odwrotne nazywa się pull: za dużo światła, a potem krótsze wywo�
 
 ## Co o tym wiadomo
 
-Te liczby pochodzą z własnych testów producentów. Nie znaleziono badania, w którym oglądający porównywaliby zdjęcia forsowane i wywołane normalnie.
+Te liczby pochodzą z własnych testów producentów. Nie znaleziono badania, w którym oglądający porównywaliby zdjęcia forsowane i wywołane normalnie. Testy tego, jak ludzie widzą ziarno, opisuje artykuł [Szum i ziarno](handbook:noise-reduction-and-grain).
 
 ## Co wypróbować
 

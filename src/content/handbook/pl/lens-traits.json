@@ -1,5 +1,5 @@
 {
-	"_source": "673603736214",
+	"_source": "2af5323ebdbe",
 	"title": "Co dodaje obiektyw",
 	"summary": "Obiektyw może wygiąć proste linie, przyciemnić rogi, dodać kolorowe krawędzie albo flarę. Korekcje usuwają część z tego i mogą kosztować szczegóły lub dodać szum.",
 	"figures.corners.caption": "Jasność nieba w trzech punktach, w skali do 100: 80 po lewej, 97 pośrodku, 78 po prawej. Podobny spadek po obu stronach pasuje do obiektywu. Samo zdjęcie nie wyklucza jednak światła na niebie, skanowania kliszy ani późniejszej obróbki.",
@@ -21,5 +21,13 @@
 	"figures.flare.steps.2.label": "Kształt z rogami",
 	"figures.flare.steps.2.alt": "Kształt przy prawej krawędzi, powiększony i rozjaśniony. Jego obrys tworzą krótkie, prawie proste boki, które spotykają się w tępych rogach.",
 	"figures.flare.edit": "drugi i trzeci krok to fragmenty wycięte ze zdjęcia, a trzeci dodatkowo rozjaśniono.",
-	"figures.flare.caption": "Flara zapisana przez aparat, ze słońcem nisko przy górnej krawędzi."
+	"figures.flare.caption": "Flara zapisana przez aparat, ze słońcem nisko przy górnej krawędzi.",
+	"figures.halation.steps.0.label": "Całe zdjęcie",
+	"figures.halation.steps.0.alt": "Oświetlony reflektorami kościół w nocy. Trzy ramki zaznaczają lampy: dużą przed kopułą i dwie małe obok oświetlonej kolumny przy lewej krawędzi.",
+	"figures.halation.steps.0.note": "Ramki zaznaczają trzy lampy z ciemnym otoczeniem.",
+	"figures.halation.steps.1.label": "Dwie małe lampy",
+	"figures.halation.steps.1.alt": "Dwie małe lampy w powiększeniu. Każda ma biały środek i cienką czerwonawą obwódkę, która przechodzi w ciemność, a górna ma po lewej słabe promienie.",
+	"figures.halation.steps.1.note": "Każda lampa ma czerwonawą obwódkę.",
+	"figures.halation.edit": "drugi krok to fragment wycięty ze zdjęcia.",
+	"figures.halation.caption": "Lampy na kliszy kolorowej. Czerwonawa obwódka pasuje do poświaty od kliszy. Na podstawie samego zdjęcia nie da się jej odróżnić od wpływu obiektywu, koloru lamp ani skanowania."
 }

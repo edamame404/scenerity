@@ -8,11 +8,11 @@ Com um assunto em movimento é diferente: o assunto fica borrado, e as coisas pa
 
 ## O que muda quando você mexe nisso
 
-**Tempo mais curto.** Cabe menos movimento na foto. Um hábito antigo, ensinado no próprio material de aula da Nikon, divide um pela distância focal: cerca de 1/50 de segundo com uma lente de 50 mm, 1/300 com uma de 300 mm. As lentes longas ampliam a cena e, com ela, a trepidação. Em uma câmera com sensor menor, é comum usar a distância focal equivalente em full frame.
+**Tempo mais curto.** Cabe menos movimento na foto. Um hábito antigo, ensinado no próprio material de aula da Nikon, divide um pela distância focal (regra da recíproca): cerca de 1/50 de segundo com uma lente de 50 mm, 1/300 com uma de 300 mm. As lentes longas ampliam a cena e, com ela, a trepidação. Em uma câmera com sensor menor, é comum usar a distância focal equivalente em full frame.
 
 **Estabilização de imagem.** Partes da lente ou o sensor se movem contra a trepidação (IS, VR, SteadyShot). Isso permite um tempo mais longo com a câmera na mão. Uma pessoa andando continua tão borrada quanto antes, porque só o movimento da câmera é corrigido.
 
-**Apoio.** Um tripé, uma parede, uma mesa ou os cotovelos junto ao corpo ajudam. Com um tripé, um temporizador de dois segundos dá tempo para que a vibração causada pelo dedo desapareça.
+**Apoio.** Um tripé, uma parede, uma mesa ou os cotovelos junto ao corpo ajudam. Com um tripé, um temporizador de dois segundos dá tempo para que a vibração causada pelo dedo desapareça. Levantar a coluna do meio dá mais altura e deixa o tripé menos firme. Uma revista de fotografia e a Benro, fabricante de tripés, aconselham estender primeiro as pernas, as partes mais grossas antes das finas.
 
 [[burners]]
 

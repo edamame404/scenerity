@@ -13,7 +13,7 @@ There are two kinds:
 
 In the middle of a shadow the light source is covered completely. Around it lies a paler border, where [only a part of the source is covered](https://van.physics.illinois.edu/ask/listing/2068) (penumbra). An ant sitting in that border would see a piece of the sun beside the leaf.
 
-The further the thing is from the surface, the wider the border. At some distance the dark middle disappears and only a pale blur is left. In sunlight that happens at about 107 times the width of the thing, by our calculation from the size of the sun: just over 1 metre for a twig 1 centimetre thick, and almost 11 metres for a branch of 10 centimetres.
+The further the thing is from the surface, the wider the border. Numbers for the sun and for lamps are in [hard and soft light](handbook:hard-and-soft-light). At some distance the dark middle disappears and only a pale blur is left. In sunlight that happens at about 107 times the width of the thing, by our calculation from the size of the sun: just over 1 metre for a twig 1 centimetre thick, and almost 11 metres for a branch of 10 centimetres.
 
 [[borders]]
 
@@ -44,7 +44,7 @@ On level ground it depends only on the height of the thing and of the sun. The s
 - **10 degrees:** 5.7 times
 - **5 degrees:** 11 times
 
-Your own shadow is a gauge: if it is shorter than you, the sun is higher than 45 degrees. On ground that slopes down away from the sun, shadows get longer. The length alone does not give the hour, because it also depends on the date and the place.
+Your own shadow is a gauge: if it is shorter than you, the sun is higher than 45 degrees. On ground that slopes down away from the sun, shadows get longer. The length alone does not give the hour, because it also depends on the date and the place. How high the sun climbs is in [time of day](handbook:time-of-day).
 
 ## Why are shadows outdoors bluish?
 
@@ -52,7 +52,7 @@ The thing holds back the sun, but the blue sky still lights the shadow. [One mak
 
 Warm sunlit parts beside a shadow make it [look bluer still](https://opg.optica.org/ao/abstract.cfm?URI=AO-33-21-4719). Even so, most people see such a shadow as colourless, because sight corrects for the light (only the summary of this paper was read). A camera set to daylight does not correct it. Many cameras have a setting for shade ([white balance](handbook:white-balance)), and what it stands for in kelvin differs from maker to maker.
 
-Other things colour a shadow too. Whatever stands nearby can send light of its own colour into it. When two lamps differ in colour, each lights the other one's shadow, and the shadows [differ in colour](https://en.wikipedia.org/wiki/Shadow).
+Other things colour a shadow too. Whatever stands nearby can send [light of its own colour](handbook:light-direction) into it. When two lamps differ in colour, each lights the other one's shadow, and the shadows [differ in colour](https://en.wikipedia.org/wiki/Shadow).
 
 ## Patterns, and round spots of sun
 

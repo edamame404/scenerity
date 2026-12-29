@@ -1,5 +1,5 @@
 {
-	"_source": "93d755a9b54c",
+	"_source": "8a96ff40d5b2",
 	"title": "Światło w ciągu dnia i nocy",
 	"summary": "Niskie słońce daje długie cienie i cieplejszy kolor, chmury wyrównują światło, a nocą jego rolę przejmują lampy. Złota godzina nie ma jednej definicji.",
 	"figures.shadows.items.0.label": "Dłuższy cień",
@@ -7,10 +7,14 @@
 	"figures.shadows.items.1.label": "Krótszy cień",
 	"figures.shadows.items.1.note": "Cień psa, po prawej, kończy się w kadrze. Ciemny kształt po lewej pochodzi od czegoś spoza zdjęcia.",
 	"figures.shadows.caption": "Im niżej znajduje się światło, tym dłuższy cień tej samej rzeczy. Dla żadnego z tych zdjęć nie jest znana pora dnia.",
+	"figures.edge.caption": "Niebo jest u góry bladofioletowoniebieskie, a nad wzgórzami prawie białe. Jest dużo jaśniejsze niż ziemia, która zrobiła się niemal czarna. Pory dnia nie zapisano.",
+	"figures.street.caption": "Słońce oświetla część wyższych pięter, a dolna część domu jest w cieniu. Linia biegnie wzdłuż fragmentu granicy między nimi. Pory dnia nie zapisano.",
+	"figures.clouds.caption": "Małe chmury nisko na niebie mają ciepły kolor, a niektóre odbijają się w szkle. Na budynkach nie widać bezpośredniego słońca. Pory dnia nie zapisano.",
+	"figures.lamps.caption": "Nocą to lampy decydują o tym, co widać. Drzwi i trójkąt nad nimi (fronton) są jasne, gałęzie rysują się jako ciemne linie, a reszta budynku tonie w ciemności.",
 	"figures.columns.items.0.label": "Blade niebo",
 	"figures.columns.items.0.note": "Niebo jest prawie białe, a kolumny odcinają się od niego jako ciemniejszy kształt.",
 	"figures.columns.items.1.label": "Niebieskie niebo",
 	"figures.columns.items.1.note": "Niebo ma własny kolor, a słońce na kamieniu oddziela jego jasne części od ciemnych.",
 	"figures.columns.caption": "Te same trzy kolumny z dwóch miejsc i przy dwóch rodzajach nieba.",
-	"figures.lamps.caption": "Nocą to lampy decydują o tym, co widać. Drzwi i trójkąt nad nimi (fronton) są jasne, gałęzie rysują się jako ciemne linie, a reszta budynku tonie w ciemności."
+	"figures.floor.caption": "Plama słońca przecina płytki i dywanik, a większość pokoju pozostaje ciemna. W zaznaczonej części widać prążki dywanika, bo światło pada ukośnie."
 }

@@ -1,8 +1,8 @@
-## Co to jest styl obrazów
+## Czym są style obrazów i symulacje filmu
 
 Z tego, co zarejestrowała matryca, aparat musi zrobić gotowe zdjęcie. Styl obrazów to gotowy przepis na kolor, kontrast i ostrość. Aparat stosuje go, gdy zapisuje JPEG.
 
-Każdy producent nazywa to po swojemu: Picture Style (Canon), Picture Control (Nikon), Creative Look (Sony), Film Simulation (Fujifilm). W iPhonie nazywa się to Photographic Styles.
+Każdy producent nazywa to po swojemu: Picture Style (Canon), Picture Control (Nikon), Creative Look (Sony), Film Simulation (Fujifilm). W iPhonie są to style fotograficzne (Photographic Styles).
 
 [[recipes]]
 
@@ -28,12 +28,18 @@ Większość stylów można dostosować. Zwykle zmienia się siłę koloru (nasy
 
 Niektóre aparaty mają oprócz stylu dodatkowe efekty. W Fujifilm X-T5 Color Chrome Effect zachowuje więcej odcieni w bardzo mocnych czerwieniach, żółciach i zieleniach. Grain Effect dodaje kropki podobne do ziarna kliszy, a ich siłę i wielkość można wybrać.
 
+## Nazwy klisz w cyfrowych stylach
+
+Nazwa kliszy w menu to nazwa pewnego wyglądu. Velvia to także prawdziwa klisza slajdowa, którą sprzedawało Fujifilm. Kliszy Classic Chrome nigdy nie było: [Fujifilm pisze](https://www.fujifilm-x.com/en-gb/stories/film-simulation-classic-chrome/), że tego stylu nie zaprojektowano po to, żeby odtwarzał istniejącą kliszę, i że ma on oddawać nastrój zdjęć dokumentalnych i czasopism. Na potrzeby tego artykułu nie sprawdzono, jak bliskie swoim kliszom są pozostałe style.
+
+**Poświata wokół lamp.** Na kliszy światło odbite od jej tylnej strony może zostawić wokół jasnych lamp obwódkę, na kolorowej często czerwoną ([poświata z samej kliszy](handbook:lens-traits)). Matryca jej nie tworzy, a niektóre programy do obróbki ją naśladują. [Filtr mgiełkowy](handbook:filters) rozprasza światło inaczej, przed obiektywem.
+
 ## Jakim kosztem
 
 - W pliku JPEG przepis jest częścią obrazu. Canon ostrzega, że ze zdjęcia JPEG zrobionego w jego stylu czarno-białym nie da się odzyskać koloru.
 - Mocny kolor i kontrast mogą zlać ze sobą subtelne odcienie, na przykład w czerwonym kwiecie albo na jasnym niebie.
 - [Plik RAW](handbook:raw-and-jpeg) zostawia wybór otwarty, ale trzeba go wywołać. Inny program może pokazać go inaczej niż ekran aparatu.
-- W niektórych iPhone’ach styl można zmienić później w aplikacji Zdjęcia, jeśli zdjęcie zapisano w formacie High Efficiency (o wysokiej wydajności).
+- W niektórych iPhone’ach styl można zmienić później w aplikacji Zdjęcia, jeśli zdjęcie zapisano w formacie „Wysoka wydajność” (High Efficiency).
 
 ## Co wykazały badania
 

@@ -21,13 +21,13 @@ Was jeder Platz mit Form und Oberfläche und mit einem Gesicht macht, steht im A
 
 [[low]]
 
-Es geht auch umgekehrt, und Sie können am fertigen Foto herausfinden, wo die Lampe stand. Der Schatten des Glases unten verrät es.
+Es geht auch umgekehrt, und Sie können [am fertigen Foto herausfinden, wo die Lampe stand](handbook:light-direction). Der Schatten des Glases unten verrät es.
 
 [[jar]]
 
 ## Wie weit die Lampe entfernt ist
 
-Das Licht einer Lampe wird mit der Entfernung schwächer, und das verändert auch den Hintergrund. Angenommen, die Wand ist 3 Meter hinter dem Motiv. Nach unserer Berechnung bekommt sie diesen Teil des Lichts, das auf das Motiv fällt:
+Das Licht einer Lampe [wird mit der Entfernung schwächer](handbook:hard-and-soft-light), und das verändert auch den Hintergrund. Angenommen, die Wand ist 3 Meter hinter dem Motiv. Nach unserer Berechnung bekommt sie diesen Teil des Lichts, das auf das Motiv fällt:
 
 - Lampe einen halben Meter vom Motiv entfernt: etwa 1/50
 - Lampe 1 Meter entfernt: 1/16
@@ -52,7 +52,7 @@ Eine nackte Glühbirne ist klein und gibt klare Schatten. Ein Lampenschirm oder 
 
 Ein Fenster lässt sich nicht verschieben, also bewegen sich stattdessen Motiv und Kamera. Drehen Sie das Motiv mit der Vorderseite zum Fenster, wird das Licht gleichmäßig. Drehen Sie es seitlich, gibt es eine helle und eine dunkle Hälfte. Stellen Sie sich mit dem Rücken zum Fenster oder daneben und sehen Sie, wie sich die Schatten ändern.
 
-- **Ohne direkte Sonne** ist das Fenster eine große Lichtquelle, die den Himmel zeigt.
+- **Ohne direkte Sonne** ist das Fenster eine große Lichtquelle, die den Himmel zeigt. Ob und wann in ein Fenster nach Norden, Süden, Osten oder Westen die Sonne scheint, steht unter [Licht bei Tag und Nacht](handbook:time-of-day).
 - **Nahe am Fenster** unterscheiden sich die beiden Seiten eines Gesichts stark. [Weiter im Raum](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/) ist der Unterschied kleiner, und es wird dunkler.
 - **Fast zugezogene Vorhänge** lassen einen schmalen Lichtstreifen übrig.
 - **Zimmerlampen** fügen eigene Schatten hinzu und oft eine andere Farbe. Sind sie aus, bleibt nur das Fenster.
@@ -96,7 +96,7 @@ Mit zwei gleichen kleinen Lampen lässt sich das über die Entfernung einstellen
 
 **Glanz auf der Haut.** Ein Blitz, der direkt von der Kamera aus auf jemanden gerichtet ist, kann ihn verursachen. Geht sein Licht [über die Decke oder eine Wand](https://imaging.nikon.com/support/digitutor/d850/techniques/201701_15_01_sl.html), gibt es weniger Glanz und weichere Schatten.
 
-**Farbe, die Sie nicht gewählt haben.** Verschiedene Arten von Lampen oder eine Lampe und ein Fenster können verschiedene Farben haben ([Mischlicht](handbook:mixed-light)). Wände fügen die Farbe des Lichts hinzu, das sie zurückwerfen, und am deutlichsten ist sie in den Schatten. Ein weißer Karton zwischen Wand und Motiv deckt sie ab, und weiter von der Wand entfernt wird sie schwächer.
+**Farbe, die Sie nicht gewählt haben.** Verschiedene Arten von Lampen oder eine Lampe und ein Fenster können verschiedene Farben haben ([Mischlicht](handbook:mixed-light)). Wände fügen die Farbe [des Lichts hinzu, das sie zurückwerfen](handbook:light-direction), und am deutlichsten ist sie in den Schatten. Ein weißer Karton zwischen Wand und Motiv deckt sie ab, und weiter von der Wand entfernt wird sie schwächer.
 
 [[red]]
 

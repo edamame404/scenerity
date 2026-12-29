@@ -53,7 +53,7 @@ O contrário se chama pull: luz a mais e depois uma revelação mais curta. [A K
 
 ## O que se sabe sobre isso
 
-Esses números vêm de testes dos próprios fabricantes. Não foi encontrado nenhum estudo que peça às pessoas para comparar fotos de filme puxado e de revelação normal.
+Esses números vêm de testes dos próprios fabricantes. Não foi encontrado nenhum estudo que peça às pessoas para comparar fotos de filme puxado e de revelação normal. Os testes sobre como as pessoas veem o grão estão em [ruído e grão](handbook:noise-reduction-and-grain).
 
 ## Para experimentar
 

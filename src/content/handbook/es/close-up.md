@@ -18,8 +18,8 @@ El tamaño con que se registra una cosa se puede escribir con un número (amplia
 
 ## Maneras de acercarse más
 
-- **Un objetivo macro** está hecho para enfocar muy cerca. Uno de 105 mm alcanza el tamaño natural a 29 centímetros del sensor.
-- **Un anillo entre la cámara y el objetivo** (tubo de extensión) no lleva cristal dentro. Permite que el objetivo enfoque más cerca. Un anillo de 25 mm suma alrededor de 0,5 a la ampliación de un objetivo de 50 mm, y las cosas lejanas ya no se pueden enfocar.
+- **Un objetivo macro** está hecho para enfocar muy cerca. Uno de 105 mm alcanza el tamaño natural a 29 centímetros del sensor.
+- **Un anillo entre la cámara y el objetivo** (tubo de extensión) no lleva cristal dentro. Permite que el objetivo enfoque más cerca. Un anillo de 25 mm suma alrededor de 0,5 a la ampliación de un objetivo de 50 mm, y las cosas lejanas ya no se pueden enfocar.
 - **Un teléfono** puede cambiar de cámara por su cuenta. Algunos iPhone usan la cámara ultra gran angular desde solo 2 centímetros, y un botón de la pantalla lo desactiva.
 - **Recortar** no requiere ningún equipo. Amplía lo que ya está en la foto.
 
@@ -27,9 +27,10 @@ El tamaño con que se registra una cosa se puede escribir con un número (amplia
 
 ## Lo que cuesta
 
-- Luz. Muy de cerca, llega menos al sensor. La abertura máxima de ese objetivo de 105 mm es f/2,8 para las cosas lejanas y f/4,5 a su distancia mínima.
+- Luz. Muy de cerca, llega menos al sensor. La abertura máxima de ese objetivo de 105 mm es f/2,8 para las cosas lejanas y f/4,5 a su distancia mínima.
 - Una abertura más pequeña hace más profunda la franja nítida. También necesita un tiempo más largo o una ISO más alta.
 - La cámara o tu mano pueden dar sombra al motivo.
+- En una cámara con una ventanita aparte, la ventanita y el objetivo ven imágenes un poco distintas (paralaje). Cuanto más cerca está el motivo, mayor es el desplazamiento, así que los bordes pueden caer en otro sitio que el que viste. Consulta [El visor](handbook:viewfinders).
 - Se pueden unir varias fotos enfocadas a distancias distintas (apilado de enfoque), pero lo que se mueve entre una y otra puede dejar rastros. Hay más en [varias tomas en una foto](handbook:several-frames).
 
 ## Qué se sabe de ello

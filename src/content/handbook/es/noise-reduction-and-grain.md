@@ -2,12 +2,22 @@
 
 Las motas finas que no estaban en la escena se llaman ruido en una foto digital y grano en la película. En las fotos digitales se notan más cuando había poca luz, como explica el artículo sobre la [ISO](handbook:iso).
 
-Hay dos tipos, y los programas suelen tener un control de reducción de ruido para cada uno:
+Hay dos tipos, y los programas suelen tener un control para cada uno:
 
 - **Ruido de luminosidad** (luminancia): motas más claras y más oscuras. Se parece un poco al grano de la película.
 - **Ruido de color** (crominancia): manchas verdes, moradas o rojas, que se ven mejor en las partes oscuras y lisas.
 
 [[strong]]
+
+## En qué se diferencia el grano del ruido
+
+La vista ampliada de arriba es de una foto hecha con una cámara de película, la Olympus OM-1n, así que sus motas empezaron siendo grano. A este tamaño no se distinguen los grupos de cristales por separado.
+
+**El grano** viene de cristales de plata de distintos tamaños, que están en la película formando grupos. Lo que pasa en un punto está ligado a los puntos de al lado. Hay más sobre los cristales en [Cómo funciona la película](handbook:how-film-works).
+
+**El ruido** empieza por separado en cada píxel, así que un píxel no dice nada del siguiente. El programa que convierte el registro en una imagen cambia este dibujo, y en una foto terminada las motas también pueden haberse extendido. [Ingenieros de DxO Labs](https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf) escriben que el ruido de los píxeles, una vez suavizado, puede parecerse al grano.
+
+En el mismo artículo, de 2012, midieron varias películas y cámaras digitales. Las zonas uniformes tenían un aspecto mucho más granuloso en película que en un sensor digital, también sin reducción de ruido. DxO hace programas de fotografía y prueba cámaras.
 
 ## Qué cambia cuando lo cambias
 

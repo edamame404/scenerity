@@ -1,7 +1,7 @@
 {
-	"_source": "29446a7d081c",
+	"_source": "96d8cac834e8",
 	"title": "De onde vem a luz",
-	"summary": "A luz de frente mostra a cor, a luz de lado mostra a textura, e a luz de trás dá silhuetas e bordas que brilham. As sombras dizem qual delas você tem.",
+	"summary": "A luz de frente mostra a cor, a luz de lado mostra a textura, e a luz de trás dá silhuetas e bordas que brilham. Paredes, água e neve devolvem luz a partir de outros lados. As sombras dizem qual dessas luzes você tem.",
 	"figures.sides.steps.0.label": "De frente",
 	"figures.sides.steps.0.alt": "Um campanário de tijolos contra o céu azul. As duas paredes visíveis estão ao sol e são quase todas de um laranja uniforme. Há sombras embaixo das saliências, dentro dos arcos e ao lado das pequenas barras de metal.",
 	"figures.sides.steps.0.note": "O sol está do lado de quem fotografa. As duas paredes estão iluminadas, e é fácil ver a cor dos tijolos.",
@@ -15,9 +15,13 @@
 	"figures.sides.steps.3.alt": "Uma folha de palmeira em forma de leque, de um verde vivo e luminoso, na frente de uma parede e de arbustos escuros e desfocados.",
 	"figures.sides.steps.3.note": "A folha é fina, por isso a luz a atravessa e ela brilha na frente da parede mais escura.",
 	"figures.sides.caption": "Quatro fotos de assuntos diferentes, portanto não é só a luz que muda de uma para outra. Veja onde as sombras caem em cada uma.",
+	"figures.dome.caption": "Os quadrados rebaixados de uma cúpula. No que está marcado, os degraus de cima são escuros e os de baixo são claros, o que combina com uma luz vinda de cima. A abertura redonda no alto da cúpula está fora do quadro.",
 	"figures.behind.items.0.label": "Coisas maciças",
 	"figures.behind.items.0.note": "As pessoas e a rocha não deixam a luz passar e viram formas escuras.",
 	"figures.behind.items.1.label": "Gotas de água",
 	"figures.behind.items.1.note": "Os respingos deixam a luz passar e a espalham, por isso são mais claros que a maior parte do mar em volta.",
-	"figures.behind.caption": "Nas duas fotos, a luz vem de trás. Na primeira, as pessoas estão mais escuras que o céu. Na segunda, o sol está perto do canto superior direito, e os respingos brilham."
+	"figures.behind.caption": "Nas duas fotos, a luz vem de trás. Na primeira, as pessoas estão mais escuras que o céu. Na segunda, o sol está perto do canto superior direito, e os respingos brilham.",
+	"figures.hull.caption": "Linhas claras e finas no costado do barco, na parte marcada. São luz que as ondulações mandam da água para cima.",
+	"figures.detour.caption": "Uma mancha clara com barras desfocadas está em uma parede que, no resto, fica na sombra. A forma dela sugere uma janela. Pela foto, não dá para saber se o sol passou por uma janela ou foi devolvido por uma.",
+	"figures.eyes.caption": "Os dois olhos espelham algo claro. O ponto no olho da esquerda é pequeno e nítido, e o do olho da direita é mais largo e bem mais fraco. Pela foto, não dá para saber o que os produziu."
 }

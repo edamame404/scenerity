@@ -42,3 +42,7 @@ sources:
   - { name: "Tiffen: triangle of diffusion, a chart of its filters", url: "https://cdn.shopify.com/s/files/1/2560/2536/files/Tiffen_Triangle_of_Diffusion.pdf" }
   - { name: "OM System OM-1 Mark II manual: live ND", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/live_nd_shooting_142.html" }
   - { name: "OM System OM-1 Mark II manual: live GND", url: "https://learning.omsystem.com/OM-1MarkII/zz_html_manual/en/live_gnd_shooting_143.html" }
+  - { name: "Fujifilm: Velvia 50 data sheet, the 80A filter", url: "https://asset.fujifilm.com/www/uk/files/2019-09/3d88b84d7cbd43d8c3a32ca72d107ae4/films_velvia-50_datasheet_01.pdf" }
+  - { name: "Museum conservation techniques, a guide hosted by the Center for Astrophysics, Harvard and Smithsonian: infrared and ultraviolet", url: "https://waps.cfa.harvard.edu/microobservatory/spectrum/large_files/Museum%20Conservation%20Technique%20Description.pdf" }
+  - { name: "Ilford, June 2010: SFX 200 data sheet (copy at a shop)", url: "https://www.freestylephoto.com/pdf/product_pdfs/ilford/Ilford_SFX200.pdf" }
+  - { name: "Stanford University: ultraviolet light safety in laboratories", url: "https://ehs-library.stanford.edu/topic/radiation-safety/ultraviolet-uv-light" }

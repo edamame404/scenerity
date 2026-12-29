@@ -40,7 +40,7 @@ Le bracketing de la balance des blancs enregistre des copies aux couleurs diffé
 
 ## Le même nombre sur un autre appareil
 
-Le même nombre peut donner un aspect différent sur deux appareils. On n’a trouvé aucun test qui compare cela directement. Les préréglages, eux, diffèrent bien : l’ombre est à 7000 K chez Canon, à 7500 K chez OM System et à 8000 K chez Nikon.
+Le même nombre peut donner un aspect différent sur deux appareils. On n’a trouvé aucun test qui compare cela directement. Les préréglages, eux, diffèrent bien : l’ombre est à 7000 K chez Canon, à 7500 K chez OM System et à 8000 K chez Nikon. Sur un appareil Canon, la lumière du jour est à environ 5200 K et le réglage pour les ampoules ordinaires à environ 3200 K.
 
 ## Ce que les études ont trouvé
 

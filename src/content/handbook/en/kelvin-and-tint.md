@@ -40,7 +40,7 @@ White balance bracketing saves copies with different colour. Canon, Fujifilm and
 
 ## The same number on another camera
 
-The same number may look different on two cameras. No test that compared this directly was found. The ready-made settings do differ: Shade is 7000 K on Canon, 7500 K on OM System and 8000 K on Nikon.
+The same number may look different on two cameras. No test that compared this directly was found. The ready-made settings do differ: Shade is 7000 K on Canon, 7500 K on OM System and 8000 K on Nikon. On one Canon, Daylight is about 5200 K and the setting for ordinary bulbs about 3200 K.
 
 ## What studies found
 

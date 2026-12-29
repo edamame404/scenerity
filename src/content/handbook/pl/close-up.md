@@ -30,6 +30,7 @@ To, jak duża rzecz zostaje zapisana, można wyrazić liczbą (skala odwzorowani
 - Światło. Z bardzo bliska mniej go dociera do matrycy. Największy otwór wspomnianego obiektywu 105 mm to f/2,8 dla dalekich rzeczy i f/4,5 przy najmniejszej odległości.
 - Mniejszy otwór pogłębia ostrą warstwę. Wymaga też dłuższego czasu albo wyższego ISO.
 - Aparat lub twoja ręka mogą rzucać cień na główny motyw.
+- W aparacie z osobnym okienkiem okienko i obiektyw widzą trochę inne obrazy (paralaksa). Im bliżej motyw, tym większe przesunięcie, więc krawędzie kadru mogą wypaść gdzie indziej, niż było widać. Zobacz [Wizjer: patrzenie przez aparat](handbook:viewfinders).
 - Kilka zdjęć z ostrością ustawioną na różne odległości można połączyć (łączenie ostrości, focus stacking), ale wszystko, co się między nimi poruszy, może zostawić ślady. Więcej o tym w artykule [Kilka ujęć w jednym zdjęciu](handbook:several-frames).
 
 ## Co o tym wiadomo

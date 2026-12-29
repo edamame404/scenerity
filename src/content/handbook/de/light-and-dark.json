@@ -1,7 +1,7 @@
 {
-	"_source": "f6deba44f481",
+	"_source": "fd80f2604aa3",
 	"title": "Hell, Dunkel und Kontrast",
-	"summary": "Manche Fotos sind überwiegend dunkel, manche überwiegend hell, und manche bleiben dazwischen. Dieser Artikel zeigt, wie man die hellen und dunklen Bereiche eines Fotos als einfache Formen sieht.",
+	"summary": "Manche Fotos sind überwiegend dunkel, manche überwiegend hell, und manche bleiben dazwischen. Dieser Artikel zeigt, wie man Hell und Dunkel als einfache Formen sieht, wie weit Sonne und Schatten auseinanderliegen und in welchem Teil eines Fotos die Einzelheiten bleiben.",
 	"figures.tones.before.label": "Wie veröffentlicht",
 	"figures.tones.after.alt": "Dieselbe Ansicht in drei glatten Grautönen. Boden und Bäume sind eine einzige dunkle Form, der obere Himmel und die Villa sind hell, der untere Himmel ist mittelgrau.",
 	"figures.tones.after.label": "Drei Grautöne",
@@ -22,5 +22,20 @@
 	"figures.contrast.steps.2.alt": "Dasselbe Blatt mit doppeltem Kontrast. Die kleinen Wellen sind scharf und dunkel, und der linke Rand des Wassers ist fast schwarz.",
 	"figures.contrast.steps.2.note": "Die kleinen Wellen werden kräftig und ziehen neben dem Blatt mehr Aufmerksamkeit auf sich.",
 	"figures.contrast.edit": "nur die Helligkeitsunterschiede wurden verkleinert oder vergrößert, um den mittleren Ton dieses Fotos herum.",
-	"figures.contrast.caption": "Ein Foto mit drei Kontraststärken. Die Farben blieben, wie sie waren."
+	"figures.contrast.caption": "Ein Foto mit drei Kontraststärken. Die Farben blieben, wie sie waren.",
+	"figures.steps.alt": "Ein Baum mit wenigen Blättern vor einem weißen Steingebäude, unten breite Stufen. Eine eingezeichnete Linie folgt der schrägen Grenze zwischen dem sonnigen linken und dem schattigen rechten Teil der Stufen. Auf jeder Seite davon liegt ein Kästchen.",
+	"figures.steps.caption": "Dieselben Stufen auf beiden Seiten der Linie. Auf einer Skala von 0 (Schwarz) bis 100 (Weiß) hat die Vorderseite einer Stufe in der Sonne eine mittlere Helligkeit von etwa 34 und im Schatten von 5. Die Stufen im Schatten verbinden sich zu einer dunklen Form, und ihre Kanten sind nur schwach zu sehen.",
+	"figures.canal.alt": "Ein schmaler Kanal zwischen Häusern. Die Häuser links liegen in der Sonne, die rechts im Schatten. Ein Kästchen ist auf einer sonnigen rötlichen Wand in mittlerer Entfernung eingezeichnet, das andere auf der Schattenseite eines hellen Bootes unten links.",
+	"figures.canal.caption": "Auf einer Skala von 0 (Schwarz) bis 100 (Weiß) hat die rötliche Wand in der Sonne eine mittlere Helligkeit von etwa 87 und die Schattenseite des hellen Bootes von etwa 13. Das sind Werte des fertigen Bildes, auch Entwicklung und Bearbeitung haben sie geprägt.",
+	"figures.gap.steps.0.label": "Eine Stufe dunkler",
+	"figures.gap.steps.0.alt": "Ein schmaler Spalt zwischen zwei unscharfen Flächen gibt den Blick auf ein Dach und einen Uhrturm frei. Oben hängen helle, unscharfe Formen. Der Himmel im Spalt ist hellgrau, der Turm ist klar, die linke Fläche dunkelgrau und die rechte fast schwarz.",
+	"figures.gap.steps.0.note": "Turm und Dach sind gut zu sehen. Mehr als ein Drittel des Bildes ist schwarz oder fast schwarz.",
+	"figures.gap.steps.1.label": "Wie veröffentlicht",
+	"figures.gap.steps.1.alt": "Dieselbe Ansicht. Der Himmel im Spalt ist fast weiß, der Turm blass, aber klar, die linke Fläche mittelgrau und die rechte sehr dunkelgrau.",
+	"figures.gap.steps.1.note": "Der Ausblick behält seine Einzelheiten, und die rechte Fläche ist sehr dunkel.",
+	"figures.gap.steps.2.label": "Zwei Stufen heller",
+	"figures.gap.steps.2.alt": "Dieselbe Ansicht, viel heller. Der Himmel und der größte Teil des Daches sind reinweiß, der Turm ist fast verschwunden, die linke Fläche ist hellgrau und die rechte dunkelgrau mit dünnen schwarzen Umrissen darauf.",
+	"figures.gap.steps.2.note": "Die Flächen werden heller und zeigen mehr. Der Himmel und der größte Teil des Turms sind weg.",
+	"figures.gap.edit": "das ganze Bild wurde um eine Stufe dunkler oder um zwei Stufen heller gemacht, sonst wurde nichts verändert.",
+	"figures.gap.caption": "Eine Nachahmung von drei Belichtungen, gemacht aus einem fertigen Bild. In einer Kamera hätte weniger Licht auch Einzelheiten bewahren können, die in dieser Datei nicht mehr enthalten sind."
 }

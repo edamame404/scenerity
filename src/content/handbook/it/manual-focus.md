@@ -1,6 +1,6 @@
 ## Che cos’è la messa a fuoco manuale
 
-La fotocamera lascia a te la distanza (messa a fuoco manuale, MF). Giri un anello sull’obiettivo, e la parte nitida della scena si avvicina o si allontana. Su alcuni telefoni un cursore fa la stessa cosa.
+La fotocamera lascia a te la distanza (messa a fuoco manuale, MF). Giri un anello sull’obiettivo (ghiera), e la parte nitida della scena si avvicina o si allontana. Su alcuni telefoni un cursore fa la stessa cosa.
 
 [[flowers]]
 
@@ -19,6 +19,8 @@ Questo aiuta quando la fotocamera fatica a scegliere: al buio, attraverso una re
 **I contorni colorati (focus peaking)** segnano i bordi che alla fotocamera sembrano nitidi. Un livello più alto segna più bordi, anche quelli un po’ sfocati. I contorni reagiscono al contrasto, quindi una guancia liscia può restare senza segni mentre un manifesto stampato si accende. Non vengono salvati nella foto.
 
 **Frecce e immagini divise.** Alcune fotocamere mostrano in che direzione girare. Altre dividono il centro della vista in strisce che si allineano quando la messa a fuoco è giusta.
+
+**Una doppia immagine.** Alcune fotocamere a pellicola con una finestrella separata mostrano al centro della vista una seconda immagine, piccola (macchia del telemetro). Giri l’anello finché le due immagini si sovrappongono. Questa finestrella è descritta in [Mirino: guardare attraverso la fotocamera](handbook:viewfinders).
 
 [[helpers]]
 

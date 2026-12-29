@@ -1,8 +1,8 @@
 ## O que são os metadados de uma foto
 
-A câmera grava anotações no arquivo, junto com a imagem (metadados, ou Exif, no caso da parte que as câmeras preenchem). Elas podem trazer a velocidade do obturador, a abertura, o ISO, a distância focal, a câmera, a lente, a data e a hora. Também há espaço para um lugar, o nome do autor e uma linha sobre direitos autorais.
+A câmera grava anotações no arquivo, junto com a imagem (metadados, ou dados EXIF, no caso da parte que as câmeras preenchem). Elas podem trazer a velocidade do obturador, a abertura, o ISO, a distância focal, a câmera, a lente, a data e a hora. Também há espaço para um lugar, o nome do autor e uma linha sobre direitos autorais.
 
-Os fabricantes acrescentam anotações próprias, por exemplo, qual [aparência da imagem](handbook:in-camera-look) foi escolhida na câmera.
+Os fabricantes acrescentam anotações próprias, por exemplo, quais [ajustes de contraste, nitidez e ruído](handbook:in-camera-look) do JPEG foram escolhidos na câmera.
 
 ## Onde olhar
 
@@ -28,6 +28,16 @@ Cada vez que um programa salva uma cópia, ele pode manter todas as anotações,
 
 O arquivo do cisne tem cerca de um quinto dos pixels que essa câmera registra. Ele foi cortado ou diminuído, e as anotações não dizem qual das duas coisas aconteceu. As fotos nos álbuns deste site trazem só o nome da autora, uma linha de direitos autorais e o endereço do site.
 
+## O filme não guarda anotações
+
+A maioria das câmeras de filme mais antigas não registra nem os ajustes nem a data. O que você quiser saber depois precisa ser anotado enquanto fotografa:
+
+- **Em um caderno**, uma linha para cada foto: o número dela no filme, a abertura e a velocidade do obturador.
+- **Com um celular.** Uma foto da mesma cena guarda a hora, e também o lugar, se isso estiver ligado. Uma nota de voz também serve.
+- **No próprio filme.** Uma primeira foto de um cartão com a data e o nome do filme diz depois de que rolo se trata.
+
+Uma digitalização é um arquivo novo, com anotações próprias. A data dela pode ser o dia da digitalização, e a câmera citada nela pode ser o scanner. O padrão Exif tem dois campos separados: um para quando a imagem original foi feita e outro para quando ela foi gravada como dados digitais. Ele não dá nenhum exemplo de como datar filme digitalizado, por isso usar o primeiro campo para o dia da foto e o segundo para o dia da digitalização é uma interpretação nossa.
+
 ## O que isso custa
 
 **O lugar.** Uma foto tirada em casa pode levar até a casa. O guia da Sony avisa que compartilhar arquivos na internet pode revelar a outras pessoas um lugar gravado neles.
@@ -51,3 +61,4 @@ Não foi encontrado nenhum estudo sobre se ler os ajustes ajuda as pessoas a apr
 - Abra dez fotos de que você gosta e anote a velocidade do obturador de cada uma.
 - Envie uma foto para você mesmo pelos meios que costuma usar para compartilhar. Veja do que cada cópia ainda se lembra.
 - Confira se a sua última foto tirada em casa guarda um lugar.
+- Se você tem filme digitalizado, abra um arquivo e veja que data e que câmera ele cita.

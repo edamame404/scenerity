@@ -21,13 +21,13 @@ Qué hace cada sitio con la forma y la textura, y con una cara, se cuenta en el 
 
 [[low]]
 
-También puedes ir al revés y encontrar la lámpara a partir de una foto ya hecha. La sombra del tarro de abajo la delata.
+También puedes ir al revés y [encontrar la lámpara a partir de una foto ya hecha](handbook:light-direction). La sombra del tarro de abajo la delata.
 
 [[jar]]
 
 ## A qué distancia está la lámpara
 
-La luz de una lámpara se debilita con la distancia, y esto cambia también el fondo. Supón que la pared está 3 metros por detrás del motivo. Según nuestro cálculo, la pared recibe esta parte de la luz que recibe el motivo:
+La luz de una lámpara [se debilita con la distancia](handbook:hard-and-soft-light), y esto cambia también el fondo. Supón que la pared está 3 metros por detrás del motivo. Según nuestro cálculo, la pared recibe esta parte de la luz que recibe el motivo:
 
 - lámpara a medio metro del motivo: alrededor de 1/50
 - lámpara a 1 metro: 1/16
@@ -52,7 +52,7 @@ Una bombilla desnuda es pequeña y da sombras definidas. Una pantalla o un globo
 
 Una ventana no se puede mover, así que se mueven el motivo y la cámara. Pon a la persona de cara a la ventana si quieres una luz uniforme. Ponla de lado para tener una mitad clara y otra oscura. Colócate de espaldas a la ventana, o junto a ella, y mira cómo cambian las sombras.
 
-- **Sin sol directo**, la ventana es una luz grande que deja ver el cielo.
+- **Sin sol directo**, la ventana es una luz grande que deja ver el cielo. Si a una ventana al norte, al sur, al este o al oeste le da el sol, y cuándo, se dice en [la luz a lo largo del día y de la noche](handbook:time-of-day).
 - **Cerca de la ventana**, los dos lados de una cara se diferencian mucho. [Más adentro en la habitación](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/) la diferencia es menor, y hay menos luz.
 - **Unas cortinas casi cerradas** dejan una franja estrecha de luz.
 - **Las lámparas de la habitación** añaden sus propias sombras y a menudo otro color. Si las apagas, solo queda la ventana.
@@ -96,7 +96,7 @@ Con dos lámparas pequeñas iguales puedes ajustarlo con la distancia. Una lámp
 
 **Brillos en la piel.** Un flash que apunta de frente desde la cámara puede causarlos. Si se dirige [al techo o a una pared](https://imaging.nikon.com/support/digitutor/d850/techniques/201701_15_01_sl.html), la luz que rebota da menos brillos y sombras más suaves.
 
-**Un color que no elegiste.** Las lámparas de distinto tipo, o una lámpara y una ventana, pueden tener colores distintos ([varios tipos de luz a la vez](handbook:mixed-light)). Las paredes añaden el color de la luz que devuelven, que se nota sobre todo en las sombras. Una cartulina blanca entre la pared y el motivo la tapa, y más lejos de la pared se debilita.
+**Un color que no elegiste.** Las lámparas de distinto tipo, o una lámpara y una ventana, pueden tener colores distintos ([varios tipos de luz a la vez](handbook:mixed-light)). Las paredes añaden el color de [la luz que devuelven](handbook:light-direction), que se nota sobre todo en las sombras. Una cartulina blanca entre la pared y el motivo la tapa, y más lejos de la pared se debilita.
 
 [[red]]
 

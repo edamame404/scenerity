@@ -1,6 +1,6 @@
 {
-	"_source": "ca1445a12850",
-	"title": "Luz dura, luz suave e sombras",
+	"_source": "f3b8a48ad569",
+	"title": "Luz dura e luz suave",
 	"summary": "Uma luz pequena ou distante dá sombras com bordas nítidas. Uma luz grande, como um céu nublado, dá sombras suaves ou quase nenhuma.",
 	"figures.soft.items.0.label": "Luz dura",
 	"figures.soft.items.0.note": "A mesa projeta uma sombra escura, de contorno nítido, no chão e no assento de uma cadeira.",
@@ -12,5 +12,12 @@
 	"figures.edges.items.1.label": "Bordas suaves",
 	"figures.edges.items.1.note": "As partes estreitas das folhas se misturam umas com as outras, e as bordas se dissolvem na parede.",
 	"figures.edges.caption": "Duas sombras de plantas em paredes claras ao sol, uma bem nítida e outra com bordas que se dissolvem. Não se sabe a que distância cada planta estava da parede.",
+	"figures.statues.items.0.label": "Sol",
+	"figures.statues.items.0.note": "Uma sombra de contorno nítido desce pelo peito e pela lateral da figura ajoelhada.",
+	"figures.statues.items.1.label": "Céu nublado",
+	"figures.statues.items.1.note": "A pedra escurece aos poucos nas dobras e embaixo dos braços, e nenhuma sombra projetada tem contorno nítido.",
+	"figures.statues.caption": "Duas estátuas sob dois céus. A pedra, o lugar e a forma também são diferentes, e as manchas escuras da segunda são da própria superfície, por isso o par mostra duas aparências e não é um teste.",
+	"figures.parasol.caption": "O sol ilumina o tecido por cima e, visto de baixo, quase todo ele brilha. No jardim atrás, o mesmo sol deixa uma sombra funda e escura ao lado da grama clara.",
+	"figures.curtains.caption": "As cortinas finas brilham em toda a largura da janela. Dois riscos claros, pequenos e de bordas nítidas, um no assento e outro no chão, são luz que passou ao lado do tecido, provavelmente por uma fresta.",
 	"figures.subject.caption": "A mancha de luz tem lados retos, e a planta só está aqui como sombra. A trama da esteira aparece na luz e quase some no escuro."
 }

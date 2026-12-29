@@ -8,11 +8,11 @@ To coś innego niż ruch motywu: wtedy rozmazuje się motyw, a nieruchome rzeczy
 
 ## Co się zmienia wraz z czasem i podparciem
 
-**Krótszy czas.** Na zdjęciu mieści się mniej ruchu. Stary zwyczaj, obecny także w materiałach szkoleniowych Nikona, to jeden podzielone przez ogniskową: około 1/50 sekundy z obiektywem 50 mm, 1/300 z obiektywem 300 mm. Długie obiektywy powiększają scenę, a razem z nią drgania. W aparacie z mniejszą matrycą często bierze się ogniskową w przeliczeniu na pełną klatkę.
+**Krótszy czas.** Na zdjęciu mieści się mniej ruchu. Stary zwyczaj, obecny także w materiałach szkoleniowych Nikona, to czas równy jedynce podzielonej przez ogniskową (zasada odwrotności ogniskowej): około 1/50 sekundy z obiektywem 50 mm, 1/300 z obiektywem 300 mm. Długie obiektywy powiększają scenę, a razem z nią drgania. W aparacie z mniejszą matrycą często bierze się ogniskową w przeliczeniu na pełną klatkę.
 
 **Stabilizacja obrazu.** Elementy obiektywu lub matryca poruszają się przeciwnie do drgań (IS, VR, SteadyShot). Pozwala to na dłuższy czas przy fotografowaniu z ręki. Idąca osoba pozostaje tak samo rozmyta jak wcześniej, bo stabilizacja koryguje tylko ruch aparatu.
 
-**Podparcie.** Pomagają statyw, ściana, stół albo łokcie oparte o tułów. Na statywie samowyzwalacz ustawiony na dwie sekundy daje czas, żeby drgania wywołane palcem ustały.
+**Podparcie.** Pomagają statyw, ściana, stół albo łokcie oparte o tułów. Na statywie samowyzwalacz ustawiony na dwie sekundy daje czas, żeby drgania wywołane palcem ustały. Podniesienie środkowej kolumny dodaje wysokości, ale statyw stoi wtedy mniej stabilnie. Magazyn fotograficzny i producent statywów Benro radzą najpierw wysunąć nogi, grubsze części przed cieńszymi.
 
 [[burners]]
 

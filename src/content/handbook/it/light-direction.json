@@ -1,7 +1,7 @@
 {
-	"_source": "29446a7d081c",
+	"_source": "96d8cac834e8",
 	"title": "Da dove viene la luce",
-	"summary": "La luce di fronte mostra i colori, quella di lato la trama delle superfici, quella da dietro dà sagome e bordi luminosi. Le ombre ti dicono quale hai davanti.",
+	"summary": "La luce di fronte mostra i colori, quella di lato la trama delle superfici, quella da dietro dà sagome e bordi luminosi. Muri, acqua e neve rimandano luce da altre parti. Le ombre ti dicono di quale luce si tratta.",
 	"figures.sides.steps.0.label": "Di fronte",
 	"figures.sides.steps.0.alt": "Un campanile di mattoni contro un cielo azzurro. I due muri visibili sono al sole e quasi tutti di un arancione uniforme. Ci sono ombre sotto le cornici, dentro gli archi e accanto alle piccole barre di metallo.",
 	"figures.sides.steps.0.note": "Il sole è dalla parte di chi fotografa. I due muri sono illuminati, e il colore dei mattoni si vede bene.",
@@ -15,9 +15,13 @@
 	"figures.sides.steps.3.alt": "Una foglia di palma a ventaglio, di un verde luminoso, davanti a un muro e a cespugli scuri e sfocati.",
 	"figures.sides.steps.3.note": "La foglia è sottile, quindi la luce la attraversa e la fa risplendere davanti al muro più scuro.",
 	"figures.sides.caption": "Quattro foto di soggetti diversi, quindi dall’una all’altra non cambia solo la luce. In ognuna guarda dove cadono le ombre.",
+	"figures.dome.caption": "I riquadri incavati di una cupola. In quello segnato i gradini superiori sono scuri e quelli inferiori chiari, come succede con la luce dall’alto. L’apertura rotonda in cima alla cupola è fuori dall’inquadratura.",
 	"figures.behind.items.0.label": "Cose compatte",
 	"figures.behind.items.0.note": "Le persone e la roccia non lasciano passare la luce e diventano forme scure.",
 	"figures.behind.items.1.label": "Gocce d’acqua",
 	"figures.behind.items.1.note": "Gli spruzzi lasciano passare la luce e la diffondono, quindi sono più chiari di gran parte del mare intorno.",
-	"figures.behind.caption": "In tutte e due le foto la luce viene da dietro. Nella prima le persone sono più scure del cielo. Nella seconda il sole è vicino all’angolo in alto a destra, e gli spruzzi brillano."
+	"figures.behind.caption": "In tutte e due le foto la luce viene da dietro. Nella prima le persone sono più scure del cielo. Nella seconda il sole è vicino all’angolo in alto a destra, e gli spruzzi brillano.",
+	"figures.hull.caption": "Sottili linee luminose sul fianco della barca, nella parte segnata. Sono luce che le increspature mandano in su dall’acqua.",
+	"figures.detour.caption": "Una macchia luminosa con barre sfocate si trova su un muro per il resto in ombra. La sua forma fa pensare a una finestra. Dalla foto non si può dire se il sole sia passato attraverso una finestra o se una finestra lo abbia rimandato.",
+	"figures.eyes.caption": "Entrambi gli occhi riflettono qualcosa di luminoso. Il punto nell’occhio a sinistra è piccolo e netto, quello a destra è più largo e molto meno intenso. Dalla foto non si può capire che cosa li abbia prodotti."
 }

@@ -17,7 +17,7 @@ A la cámara hay que decírselo, o tiene que adivinarlo. El balance de blancos i
 - Sombra añade más calidez.
 - Tungsteno o Incandescente, para las bombillas antiguas, añade azul.
 
-Estos ajustes también funcionan con una luz para la que no se hicieron. A pleno sol, Sombra da a la foto un aspecto dorado, y Tungsteno la vuelve azul. También puedes indicar la luz con un número, la [temperatura de color](handbook:kelvin-and-tint), o [medirla con una tarjeta gris o blanca](handbook:custom-white-balance).
+Estos ajustes también funcionan con una luz para la que no se hicieron. A pleno sol, Sombra da a la foto un aspecto dorado, y Tungsteno la vuelve azul. También puedes indicar la luz con un número en kelvin, la [temperatura de color](handbook:kelvin-and-tint), o [medirla con una tarjeta gris o blanca](handbook:custom-white-balance).
 
 ## Conservar la luz cálida
 
@@ -28,6 +28,13 @@ Con lámparas, una corrección exacta puede quitar el color dorado de la noche. 
 ## Mantenerlo en una serie
 
 En modo automático, las fotos de un mismo lugar pueden tener colores distintos. Un ajuste preestablecido o un número se mantiene igual de una foto a otra. Algunas cámaras también pueden bloquear el valor automático. En la Sony A7 IV puede mantenerse mientras el disparador está pulsado hasta la mitad y durante una ráfaga.
+
+## En película
+
+Una película no tiene un ajuste así. La luz que trata como blanca queda fijada al fabricarla, para la luz del día o para lámparas ([elegir una película](handbook:choosing-a-film)). Para usarla con la otra luz, se pone un [filtro](handbook:filters) de color en el objetivo:
+
+- **Película de luz de día con lámparas.** La ficha de Fujifilm para la película de diapositivas Velvia 50 pide un filtro azul (80A) con lámparas de estudio de 3200 K, y 1 2/3 pasos más de luz. Las lámparas corrientes de una habitación necesitan un segundo filtro azulado, y 2 pasos en total.
+- **Película para lámparas con luz de día.** La 800T de CineStill está hecha para lámparas de 3200 K. También se puede usar con luz de día y corregir los colores después. El fabricante dice que un filtro naranja (85) puede ayudar a dar calidez a la imagen. Este filtro también quita algo de luz.
 
 ## Lo que cuesta
 

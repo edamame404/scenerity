@@ -1,5 +1,5 @@
 {
-	"_source": "93d755a9b54c",
+	"_source": "8a96ff40d5b2",
 	"title": "A luz ao longo do dia e da noite",
 	"summary": "O sol baixo dá sombras longas e cores mais quentes, as nuvens uniformizam a luz e, à noite, as lâmpadas assumem. A hora dourada não tem uma definição única.",
 	"figures.shadows.items.0.label": "Sombra mais longa",
@@ -7,10 +7,14 @@
 	"figures.shadows.items.1.label": "Sombra mais curta",
 	"figures.shadows.items.1.note": "A sombra do cachorro, à direita, termina dentro do quadro. A forma escura à esquerda vem de algo que está fora da foto.",
 	"figures.shadows.caption": "Quanto mais baixa está a luz, mais longa é a sombra da mesma coisa. Não se sabe a hora do dia de nenhuma das duas fotos.",
+	"figures.edge.caption": "O céu é azul-violeta pálido no alto e quase branco acima dos morros. Ele é muito mais claro que o chão, que ficou quase preto. A hora do dia não foi anotada.",
+	"figures.street.caption": "O sol bate em parte dos andares de cima, e a parte de baixo da casa está na sombra. A linha segue um trecho da divisa entre os dois. A hora do dia não foi anotada.",
+	"figures.clouds.caption": "Nuvens pequenas, baixas no céu, têm uma cor quente, e o vidro espelha algumas delas. Não se vê sol direto nos prédios. A hora do dia não foi anotada.",
+	"figures.lamps.caption": "À noite, as lâmpadas decidem o que se pode ver. A porta e o triângulo acima dela (frontão) estão claros, os galhos aparecem como linhas escuras, e o resto do prédio mergulha no escuro.",
 	"figures.columns.items.0.label": "Céu pálido",
 	"figures.columns.items.0.note": "O céu é quase branco, e as colunas se destacam como uma forma mais escura.",
 	"figures.columns.items.1.label": "Céu azul",
 	"figures.columns.items.1.note": "O céu tem cor própria, e o sol na pedra separa as partes claras das escuras.",
 	"figures.columns.caption": "As mesmas três colunas, de dois lugares e sob dois céus.",
-	"figures.lamps.caption": "À noite, as lâmpadas decidem o que se pode ver. A porta e o triângulo acima dela (frontão) estão claros, os galhos aparecem como linhas escuras, e o resto do prédio mergulha no escuro."
+	"figures.floor.caption": "Uma mancha de sol atravessa os ladrilhos e um tapete, e a maior parte do cômodo continua escura. O trecho marcado mostra os relevos do tapete, porque a luz entra inclinada."
 }

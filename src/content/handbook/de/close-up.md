@@ -30,6 +30,7 @@ Wie groß etwas aufgenommen wird, lässt sich als Zahl angeben (Abbildungsmaßst
 - Licht. Sehr nah am Motiv kommt weniger davon am Sensor an. Die größte Öffnung des genannten 105-mm-Objektivs ist f/2.8 für ferne Dinge und f/4.5 bei der kürzesten Entfernung.
 - Eine kleinere Öffnung macht die scharfe Schicht tiefer. Sie braucht auch eine längere Zeit oder einen höheren ISO-Wert.
 - Die Kamera oder Ihre Hand kann einen Schatten auf das Motiv werfen.
+- Bei einer Kamera mit eigenem Sucherfenster sehen das Fenster und das Objektiv leicht verschiedene Bilder (Parallaxe). Je näher das Motiv, desto größer die Verschiebung. Die Bildränder können also anderswo liegen, als Sie es gesehen haben. Siehe [Sucher](handbook:viewfinders).
 - Mehrere Aufnahmen mit verschiedenen Fokusentfernungen lassen sich zusammensetzen (Fokus-Stacking), aber was sich dazwischen bewegt, kann Spuren hinterlassen. Mehr dazu steht unter [mehrere Aufnahmen in einem Bild](handbook:several-frames).
 
 ## Was darüber bekannt ist

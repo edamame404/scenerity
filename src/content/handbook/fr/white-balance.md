@@ -29,6 +29,13 @@ Sous des lampes, une correction exacte peut faire disparaître la couleur dorée
 
 En mode automatique, des photos du même endroit peuvent avoir des couleurs différentes. Un préréglage ou un nombre reste le même d’une image à l’autre. Certains appareils peuvent aussi verrouiller la valeur automatique. Sur le Sony A7 IV, elle peut rester fixe tant que le déclencheur est enfoncé à mi-course et pendant une rafale.
 
+## Sur pellicule
+
+Une pellicule n’a pas ce réglage. La lumière qu’elle traite comme blanche est fixée à la fabrication : celle du jour ou celle des lampes ([choisir une pellicule](handbook:choosing-a-film)). Pour l’utiliser sous l’autre lumière, on place un [filtre](handbook:filters) coloré devant l’objectif :
+
+- **Pellicule lumière du jour sous des lampes.** Pour des lampes de studio à 3200 K, la fiche de Fujifilm sur la pellicule diapositive Velvia 50 demande un filtre bleu (80A) et 1 cran 2/3 de lumière en plus. Les lampes ordinaires d’une pièce demandent un second filtre bleuté, et 2 crans au total.
+- **Pellicule pour lampes à la lumière du jour.** La 800T de CineStill est faite pour des lampes à 3200 K. On peut aussi l’utiliser à la lumière du jour et corriger les couleurs plus tard. Le fabricant dit qu’un filtre orange (85) peut aider à réchauffer l’image. Ce filtre retient lui aussi un peu de lumière.
+
 ## Ce que cela coûte
 
 - Un réglage convient à une seule lumière. Avec une lampe et une fenêtre dans la même image ([lumières mélangées](handbook:mixed-light)), l’une des deux au moins peut garder une dominante.

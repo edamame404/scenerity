@@ -40,7 +40,7 @@ O bracketing de balanço de brancos salva cópias com cores diferentes. As câme
 
 ## O mesmo número em outra câmera
 
-O mesmo número pode dar cores diferentes em duas câmeras. Não foi encontrado nenhum teste que comparasse isso diretamente. Já os ajustes prontos diferem: Sombra é 7000 K na Canon, 7500 K na OM System e 8000 K na Nikon.
+O mesmo número pode dar cores diferentes em duas câmeras. Não foi encontrado nenhum teste que comparasse isso diretamente. Já os ajustes prontos diferem: Sombra é 7000 K na Canon, 7500 K na OM System e 8000 K na Nikon. Em uma Canon, Luz do dia fica em cerca de 5200 K, e o ajuste para lâmpadas comuns, em cerca de 3200 K.
 
 ## O que os estudos encontraram
 

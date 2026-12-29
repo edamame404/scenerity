@@ -28,6 +28,16 @@ Chaque fois qu’un logiciel enregistre une copie, il peut garder toutes les inf
 
 Le fichier du cygne contient environ un cinquième des pixels que cet appareil enregistre. Il a été recadré ou réduit, et ses informations ne disent pas lequel des deux. Les photos des albums de ce site ne portent que le nom de l’auteur, une ligne de droits d’auteur et l’adresse du site.
 
+## Une pellicule ne garde pas de notes
+
+La plupart des anciens appareils argentiques n’enregistrent ni les réglages ni la date. Ce que vous voudrez savoir plus tard, il faut l’écrire pendant que vous photographiez :
+
+- **Dans un carnet**, une ligne par photo : son numéro sur la pellicule, l’ouverture et la vitesse d’obturation.
+- **Avec un téléphone.** Une photo de la même scène garde l’heure, et le lieu si cette fonction est activée. Une note vocale convient aussi.
+- **Sur la pellicule elle-même.** Une première photo d’un carton avec la date et le nom du film vous dira plus tard de quelle pellicule il s’agit.
+
+Une numérisation est un nouveau fichier, avec ses propres informations. Sa date peut être celle du jour de la numérisation, et l’appareil qui y est nommé peut être le scanner. La norme Exif a deux champs distincts : l’un pour le moment où l’image d’origine a été faite, l’autre pour celui où elle a été enregistrée sous forme de données numériques. Elle ne donne pas d’exemple de datation d’un film numérisé : utiliser le premier champ pour le jour de la prise de vue et le second pour celui de la numérisation est donc notre lecture de cette norme.
+
 ## Ce que cela coûte
 
 **Le lieu.** Une photo prise chez soi peut mener jusque chez soi. Le guide de Sony avertit que partager des fichiers en ligne peut révéler à d’autres un lieu enregistré.
@@ -51,3 +61,4 @@ On n’a trouvé aucune étude qui dise si lire les réglages aide à apprendre 
 - Ouvrez dix photos que vous aimez et notez la vitesse d’obturation de chacune.
 - Envoyez-vous une photo par les moyens que vous utilisez d’habitude pour partager. Regardez ce que chaque copie a gardé en mémoire.
 - Vérifiez si votre dernière photo prise chez vous contient un lieu.
+- Si vous avez des numérisations de pellicules, ouvrez-en une et regardez quelle date et quel appareil elle indique.

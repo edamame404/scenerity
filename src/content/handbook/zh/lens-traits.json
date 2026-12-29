@@ -1,8 +1,8 @@
 {
-	"_source": "673603736214",
+	"_source": "2af5323ebdbe",
 	"title": "镜头会添上什么",
 	"summary": "镜头可能会让直线变弯、角落变暗，也可能添上彩色边缘或眩光。校正能去掉其中一部分，但可能损失细节或增加噪点。",
-	"figures.corners.caption": "天空在三个点上的明度，满分为 100：左边 80，中间 97，右边 78。两侧下降得差不多，这与镜头造成的暗角相符。只看照片，不能排除天空本身的光线、胶片扫描或后期处理的影响。",
+	"figures.corners.caption": "天空在三个点上的明度，从 0（黑）到 100（白）：左边 80，中间 97，右边 78。两侧下降得差不多，这与镜头造成的暗角相符。只看照片，不能排除天空本身的光线、胶片扫描或后期处理的影响。",
 	"figures.bend.steps.0.label": "直线",
 	"figures.bend.steps.0.alt": "一座庭院，远处的墙上横着一条砖带。一条直线沿着砖带的下缘。",
 	"figures.bend.steps.0.note": "照片宽 2800 像素，砖带的边缘与直线相差不超过约 1 像素。",
@@ -21,5 +21,13 @@
 	"figures.flare.steps.2.label": "带棱角的形状",
 	"figures.flare.steps.2.alt": "右边缘的形状，经过放大和提亮。它的轮廓由几条短而近乎笔直的边组成，边与边相接处是钝角。",
 	"figures.flare.edit": "第二步和第三步是从照片里裁出来的，第三步还做了提亮。",
-	"figures.flare.caption": "相机记录下来的眩光，低垂的太阳在画面上缘。"
+	"figures.flare.caption": "相机记录下来的眩光，低垂的太阳在画面上缘。",
+	"figures.halation.steps.0.label": "整张照片",
+	"figures.halation.steps.0.alt": "夜里被泛光灯照亮的教堂。三个方框标出灯：圆顶前面有一盏大的，左边缘被照亮的柱子旁有两盏小的。",
+	"figures.halation.steps.0.note": "方框标出三盏灯，它们周围是暗的。",
+	"figures.halation.steps.1.label": "两盏小灯",
+	"figures.halation.steps.1.alt": "放大后的两盏小灯。每盏中间是白色，外面有一圈细细的、偏红的边，渐渐融进黑暗里；上面那盏的左侧有淡淡的光芒。",
+	"figures.halation.steps.1.note": "每盏灯都有一圈偏红的边。",
+	"figures.halation.edit": "第二步是从照片里裁出来的。",
+	"figures.halation.caption": "彩色胶片上的灯。偏红的边与来自胶片的光晕相符。只看照片，无法把它和镜头、灯光颜色或扫描的影响区分开。"
 }

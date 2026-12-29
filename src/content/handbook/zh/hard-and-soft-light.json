@@ -1,6 +1,6 @@
 {
-	"_source": "ca1445a12850",
-	"title": "硬光、柔光与影子",
+	"_source": "f3b8a48ad569",
+	"title": "硬光和柔光",
 	"summary": "小的或远的光源，投下边缘清晰的影子。大的光源，比如阴天的天空，投下的影子很柔和，或者几乎没有影子。",
 	"figures.soft.items.0.label": "硬光",
 	"figures.soft.items.0.note": "桌子在地面和一把椅子的座面上投下深色的影子，边界清楚。",
@@ -12,5 +12,12 @@
 	"figures.edges.items.1.label": "柔和的边缘",
 	"figures.edges.items.1.note": "叶子细窄的部分互相融在一起，边缘渐渐消失在墙面上。",
 	"figures.edges.caption": "阳光下，浅色墙上的两处植物影子，一处清晰，一处边缘渐淡。两株植物离墙各有多远，不得而知。",
+	"figures.statues.items.0.label": "阳光",
+	"figures.statues.items.0.note": "跪着的人像胸前和身侧，有一道边界清楚的影子。",
+	"figures.statues.items.1.label": "阴天的天空",
+	"figures.statues.items.1.note": "在衣褶里和手臂下面，石头一点点变暗，投下的影子都没有清晰的边界。",
+	"figures.statues.caption": "两座雕像，两种天空。石头、地点和造型也不同，第二座上的深色污迹是它表面本来就有的，所以这两张展示的是两种样子，算不上测试。",
+	"figures.parasol.caption": "太阳从上面照亮伞布，从下面看，大部分伞布透着光。在后面的花园里，同样的阳光在明亮的草地旁留下很深的阴影。",
+	"figures.curtains.caption": "薄窗帘在整扇窗的宽度上都透着光。有两小道边缘清楚的亮痕，一道在椅面上，一道在地板上，是从布旁边漏过来的光，很可能穿过了一道缝隙。",
 	"figures.subject.caption": "这块光斑的边是直的，植物在这里只以影子出现。席子的编织纹路在亮处看得见，在暗处几乎消失。"
 }

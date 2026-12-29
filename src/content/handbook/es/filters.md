@@ -1,11 +1,13 @@
 ## Qué es un filtro fotográfico
 
-Un filtro es una pieza de cristal que se pone delante del objetivo. Cambia la luz antes de que se registre. El cristal de color se describe en [blanco y negro](handbook:black-and-white). Aquí se tratan otros cuatro tipos:
+Un filtro es una pieza de cristal que se pone delante del objetivo. Cambia la luz antes de que se registre. Los cristales amarillo, naranja, rojo y verde se describen en [blanco y negro](handbook:black-and-white). Aquí se tratan otros seis tipos:
 
 - uno que quita algunos reflejos (polarizador)
 - uno oscuro por igual (densidad neutra, ND)
 - uno oscuro en un extremo y transparente en el otro (degradado)
 - uno que extiende un resplandor alrededor de los puntos brillantes (difusor o de efecto niebla)
+- uno que adapta el color de la luz a una película (filtro de conversión)
+- uno que deja pasar sobre todo luz que el ojo apenas ve o no ve (filtro infrarrojo)
 
 ## Qué cambia cuando usas uno
 
@@ -33,6 +35,16 @@ En ese tiempo el agua en movimiento sale borrosa, como en una [exposición prolo
 
 **Filtro difusor.** La luz se extiende alrededor de las lámparas y otros puntos brillantes, y el contraste baja. Uno de ellos, el Tiffen Black Pro-Mist, se vende en intensidades de 1/8 a 3.
 
+**Filtro de conversión.** Una película se fabrica para la luz del día o para lámparas, y el 80A, azul, permite usar película de luz de día con lámparas de estudio. Cuesta alrededor de 1 2/3 pasos de luz. Una cámara digital hace esto con el [balance de blancos](handbook:white-balance), y en ese artículo están los ejemplos con película.
+
+## Infrarrojo y ultravioleta
+
+Más allá del rojo y del violeta que ve la gente están la luz infrarroja y la ultravioleta. Un sensor reacciona un poco a las dos, así que los fabricantes le ponen delante un filtro que las bloquea. Si se quita ese filtro, una cámara puede registrar infrarrojo hasta unos 1000 nanómetros, bastante más allá del extremo rojo de lo que ve la gente. Los museos usan cámaras así para buscar dibujos debajo de la pintura.
+
+También hay película que ve más allá en el rojo. La SFX 200 de Ilford llega a 740 nanómetros, y la propia Ilford la distingue de la película infrarroja de verdad. Con un filtro rojo muy oscuro, un cielo azul puede volverse casi negro, y las hojas verdes, casi blancas. Ese filtro cuesta 4 pasos, y enfocar a través de él es casi imposible. Algunos objetivos enfocan además la luz roja a una distancia un poco distinta, y una abertura pequeña ayuda a compensarlo.
+
+**Lámparas ultravioletas.** Algunos materiales brillan bajo ellas en colores visibles, y una cámara corriente con un filtro que no deja pasar el ultravioleta puede fotografiar ese brillo. La página de seguridad para laboratorios de la Universidad de Stanford advierte de que la luz ultravioleta puede dañar los ojos y la piel. Los síntomas suelen aparecer horas después, y unas gafas corrientes pueden no detenerla. Las instrucciones de la propia lámpara dicen qué protección necesita.
+
 ## Filtros dentro de la cámara
 
 Algunas cámaras imitan un filtro mediante cálculos. Una cámara de OM System une varias exposiciones para actuar como un filtro de ND2 a ND128, o como uno degradado de 1 a 3 pasos. El sensor sigue recibiendo toda la luz, así que las cosas muy brillantes pueden quedar blancas, advierte su manual.
@@ -43,7 +55,7 @@ Algunas cámaras imitan un filtro mediante cálculos. Una cámara de OM System u
 - Con un gran angular, un polarizador puede dejar el cielo claro a un lado y oscuro al otro.
 - Los filtros oscuros baratos pueden añadir un color.
 - Un filtro oscuro cuya intensidad se cambia girándolo (ND variable) está hecho con dos polarizadores y cuesta algo de calidad de imagen.
-- Mirar al sol a través de un filtro fotográfico oscuro no es seguro. Puede dejar pasar luz infrarroja y ultravioleta.
+- Mirar al sol a través de un filtro fotográfico oscuro no es seguro para los ojos. Pueden atravesarlo la luz infrarroja y la ultravioleta.
 
 Un cielo se puede oscurecer después con una máscara ([ediciones por zonas](handbook:local-edits)), si sus partes claras todavía conservan el detalle. Canon dice que ningún programa puede copiar lo que hace un polarizador, sobre todo con los reflejos.
 

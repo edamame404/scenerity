@@ -1,6 +1,6 @@
-## Was sind Abbildungsfehler?
+## Was sind Abbildungsfehler, Vignettierung und Streulicht?
 
-Ein Objektiv hinterlässt auf einem Bild eigene Spuren. Viele davon nennt man Abbildungsfehler.
+Ein Objektiv hinterlässt auf einem Bild eigene Spuren. Einige davon nennt man Abbildungsfehler.
 
 **Dunkle Ecken** (Vignettierung). An den Bildrändern kommt weniger Licht an als in der Mitte.
 
@@ -27,6 +27,24 @@ Ein Objektiv hinterlässt auf einem Bild eigene Spuren. Viele davon nennt man Ab
 **Wo das Licht steht.** Blendenflecke wandern mit der Kamera und werden schwächer, wenn Sie sich vom Licht wegdrehen. Liegt das Licht außerhalb des Bildes, kann eine Gegenlichtblende oder eine Hand das Glas abschatten. Ein [Filter](handbook:filters) bringt zusätzliche Flächen mit, die spiegeln können.
 
 **Korrekturen in der Kamera.** Viele Kameras können Ecken aufhellen, Linien begradigen, Farbsäume entfernen und schärfen, was die Beugung weicher gemacht hat (Objektivkorrektur). Bei einem Canon-Modell muss das vor der Aufnahme eingeschaltet sein. Ein Bearbeitungsprogramm kann bei einer [RAW-Datei](handbook:raw-and-jpeg) später weitgehend dasselbe tun.
+
+## Lichtschein durch den Film (Halation)
+
+Auf Film kann ein Lichtschein um eine Lampe auch vom Film selbst kommen. Sehr helles Licht geht durch die lichtempfindlichen Schichten hindurch, wird an der Rückseite zurückgeworfen und trifft sie ein zweites Mal. Viele Filme haben eine dunkle Schicht, die dieses Licht schluckt (Lichthofschutzschicht). Was trotzdem zurückkommt, hinterlässt einen Schein um helle Punkte und Kanten.
+
+Auf Farbfilm ist der Schein oft rot. Wikipedia erklärt das mit der Reihenfolge [der Schichten im Film](handbook:how-film-works): Die Schicht für rotes Licht liegt der Rückseite am nächsten, zurückkehrendes Licht trifft also zuerst auf sie.
+
+[[halation]]
+
+CineStill verkauft 800Tungsten, einen Film, dessen dunkle Rückschicht vorab entfernt wurde. Der Hersteller beschreibt einen rosa oder roten Schein um scharf abgebildete, überbelichtete Lampen, der vor dunklem Hintergrund am deutlichsten zu sehen ist. Ein digitaler Sensor hat keine Filmschichten, dieser Schein entsteht dort also nicht. In der Bearbeitung lässt er sich nachahmen. Siehe auch [Bildstile und Filmlooks](handbook:picture-styles).
+
+## Objektive, die neigen oder stauchen
+
+**Neigen** (Tilt-Objektiv). Bei einem gewöhnlichen Objektiv liegt der scharfe Bereich parallel zum Sensor. Wird das Objektiv geneigt, liegt er schräg. Er kann einem Feld von nahen Blumen bis zu fernen Hügeln folgen oder die Szene so durchschneiden, dass nur ein schmaler Teil scharf ist. Eine von oben gesehene Straße kann dann wie ein Modell wirken. Bearbeitungsprogramme können das mit Unschärfe nachahmen. Viele solche Objektive lassen sich auch seitlich oder nach oben verschieben (Shift), wie unter [Stürzende Linien](handbook:converging-verticals) beschrieben.
+
+**Stauchen** (anamorphotisches Objektiv). Es drückt eine weite Ansicht von den Seiten her zusammen, meist auf die halbe Breite, und später wird das Bild wieder gedehnt. Gebaut wurde es für das Kino, damit ein sehr breites Bild das ganze Filmbild ausfüllen konnte. Unscharfe Lampen werden zu langen Ovalen, und Blendenflecke können als bläulicher Streifen quer durchs Bild laufen. Auf einem digitalen Sensor, der schon breit ist, muss unter Umständen ein Teil der Seiten abgeschnitten werden.
+
+Bei keinem Foto dieser Website ist aufgezeichnet, dass es mit einem dieser Objektive entstand.
 
 ## Was das kostet
 

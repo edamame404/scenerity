@@ -21,13 +21,13 @@ L’article [D’où vient la lumière](handbook:light-direction) montre ce que 
 
 [[low]]
 
-Vous pouvez aussi faire le chemin inverse et retrouver la lampe sur une photo terminée. Ci-dessous, c’est l’ombre du bocal qui la trahit.
+Vous pouvez aussi faire le chemin inverse et [retrouver la lampe sur une photo terminée](handbook:light-direction). Ci-dessous, c’est l’ombre du bocal qui la trahit.
 
 [[jar]]
 
 ## À quelle distance se trouve la lampe
 
-La lumière d’une lampe faiblit avec la distance, et cela change aussi le fond. Supposons que le mur soit à 3 mètres derrière le sujet. D’après notre calcul, le mur reçoit cette part de la lumière qui arrive sur le sujet :
+La lumière d’une lampe [faiblit avec la distance](handbook:hard-and-soft-light), et cela change aussi le fond. Supposons que le mur soit à 3 mètres derrière le sujet. D’après notre calcul, le mur reçoit cette part de la lumière qui arrive sur le sujet :
 
 - lampe à un demi-mètre du sujet : environ 1/50
 - lampe à 1 mètre : 1/16
@@ -52,7 +52,7 @@ Une ampoule nue est petite et donne des ombres nettes. Un abat-jour ou un globe 
 
 Une fenêtre ne se déplace pas : ce sont le sujet et l’appareil qui bougent. Tournez le sujet face à la fenêtre pour une lumière égale. Tournez-le de profil pour une moitié claire et une moitié sombre. Placez-vous dos à la fenêtre, puis à côté d’elle, et regardez comment les ombres changent.
 
-- **Sans soleil direct,** la fenêtre est une grande source qui laisse voir le ciel.
+- **Sans soleil direct,** la fenêtre est une grande source qui laisse voir le ciel. Pour savoir si une fenêtre au nord, au sud, à l’est ou à l’ouest reçoit du soleil, et quand, voyez [la lumière du jour à la nuit](handbook:time-of-day).
 - **Près de la fenêtre,** les deux côtés d’un visage diffèrent beaucoup. [Plus loin dans la pièce](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/), l’écart est plus petit, et il fait plus sombre.
 - **Des rideaux presque fermés** laissent une étroite bande de lumière.
 - **Les lampes de la pièce** ajoutent leurs propres ombres et souvent une autre couleur. Lampes éteintes, il ne reste que la fenêtre.
@@ -96,7 +96,7 @@ Avec deux petites lampes identiques, la distance permet de régler ce rapport. U
 
 **La peau qui brille.** Un flash dirigé droit devant depuis l’appareil peut en être la cause. Renvoyée [par le plafond ou un mur](https://imaging.nikon.com/support/digitutor/d850/techniques/201701_15_01_sl.html), sa lumière donne moins de brillance et des ombres plus douces.
 
-**Une couleur que vous n’avez pas choisie.** Des lampes de types différents, ou une lampe et une fenêtre, peuvent avoir des couleurs différentes ([plusieurs sortes de lumière à la fois](handbook:mixed-light)). Les murs ajoutent la couleur de la lumière qu’ils renvoient, et elle se voit surtout dans les ombres. Un carton blanc entre le mur et le sujet la cache, et elle faiblit quand on s’éloigne du mur.
+**Une couleur que vous n’avez pas choisie.** Des lampes de types différents, ou une lampe et une fenêtre, peuvent avoir des couleurs différentes ([plusieurs sortes de lumière à la fois](handbook:mixed-light)). Les murs ajoutent la couleur de [la lumière qu’ils renvoient](handbook:light-direction), et elle se voit surtout dans les ombres. Un carton blanc entre le mur et le sujet la cache, et elle faiblit quand on s’éloigne du mur.
 
 [[red]]
 

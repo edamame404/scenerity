@@ -24,9 +24,9 @@ Le même nombre donne des fichiers différents selon les photos.
 
 **La couleur.** Beaucoup d’écrans sont réglés pour l’étendue de couleurs sRVB (sRGB). Un fichier enregistré dans un [espace colorimétrique](handbook:colour-space) plus large peut avoir un aspect différent dans un logiciel qui n’en tient pas compte.
 
-## La taille sur papier
+## La résolution et la taille sur papier
 
-Les pixels par pouce (ppp, souvent appelés dpi) relient la taille sur papier et les pixels. Divisez le nombre de pixels par ce nombre pour obtenir des pouces. À 300 pixels par pouce, une photo large de 3 000 pixels donne 10 pouces, environ 25 cm. À 150, elle donne 20 pouces, environ 51 cm.
+La résolution en pixels par pouce (ppp, souvent appelés dpi) relie la taille sur papier et les pixels. Divisez le nombre de pixels par ce nombre pour obtenir des pouces. À 300 pixels par pouce, une photo large de 3 000 pixels donne 10 pouces, environ 25 cm. À 150, elle donne 20 pouces, environ 51 cm.
 
 Changer seulement ce nombre dans le fichier n’ajoute et n’enlève aucun pixel. Un grand tirage au mur se regarde de plus loin : il peut donc se contenter de moins de pixels par pouce qu’un petit que l’on tient à la main.
 
@@ -37,6 +37,22 @@ L’encre s’étale un peu sur le papier, et un tirage peut donc paraître plus
 Un écran émet de la lumière, alors que le papier ne fait que la réfléchir. Si l’écran est très lumineux pendant la retouche, le tirage peut sortir sombre.
 
 [[darker]]
+
+## Ce que les sites de partage font d’un fichier
+
+Un site peut créer sa propre copie de ce que vous envoyez. La page d’aide d’Instagram, lue en décembre 2026, dit que les photos larges de plus de 1 080 pixels sont réduites à cette largeur, et que celles de moins de 320 pixels sont agrandies à 320. Une forme plus large que 1,91:1 ou plus haute que 3:4 est recadrée. Une photo de 6 000 pixels sur 4 000 devient une photo de 1 080 sur 720, soit environ 3 % de ses pixels.
+
+Si vous faites vous-même la petite copie et le recadrage, vous voyez le résultat avant les autres.
+
+Les informations contenues dans le fichier peuvent disparaître aussi. Dans [un test de 2019](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/), les copies enregistrées depuis Twitter n’en avaient plus aucune, et Facebook en gardait quelques-unes sur les droits. Dropbox et Google Drive transmettaient le fichier d’origine. Les sites changent, et il peut en être autrement aujourd’hui.
+
+## Des façons de montrer son travail
+
+- **Un site de partage** a déjà son public. Il fixe la taille, et souvent l’ordre dans lequel on voit les photos.
+- **Un site à vous** vous laisse choisir la taille, l’ordre et les mots. C’est vous qui l’entretenez, et les gens doivent le trouver.
+- **Un tirage, un livre ou un mur** a une taille et un ordre fixes. Moins de gens le voient, et la lumière de la pièce compte. Voir [Faire tirer une photo](handbook:getting-a-print).
+
+Plusieurs photos montrées ensemble agissent aussi les unes sur les autres. C’est le sujet de l’article [Composer une série](handbook:making-a-series).
 
 ## Ce que cela coûte
 

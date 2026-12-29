@@ -8,11 +8,11 @@ Nessuno tiene una fotocamera perfettamente ferma. Mentre l’otturatore è apert
 
 ## Che cosa cambia quando intervieni
 
-**Tempo più breve.** Nella foto entra meno movimento. Una vecchia abitudine, insegnata nelle dispense dei corsi Nikon, usa uno diviso per la lunghezza focale: circa 1/50 di secondo con un obiettivo da 50 mm, 1/300 con uno da 300 mm. Gli obiettivi lunghi ingrandiscono la scena, e con lei il tremolio. Su una fotocamera con un sensore più piccolo si usa spesso la lunghezza focale equivalente nel pieno formato.
+**Tempo più breve.** Nella foto entra meno movimento. Una vecchia abitudine, insegnata nelle dispense dei corsi Nikon, usa uno diviso per la lunghezza focale (regola del reciproco): circa 1/50 di secondo con un obiettivo da 50 mm, 1/300 con uno da 300 mm. Gli obiettivi lunghi ingrandiscono la scena, e con lei il tremolio. Su una fotocamera con un sensore più piccolo si usa spesso la lunghezza focale equivalente nel pieno formato.
 
 **Stabilizzazione dell’immagine.** Alcune parti dell’obiettivo o il sensore si muovono in senso contrario al tremolio (IS, VR, SteadyShot). Permette un tempo più lungo a mano libera. Una persona che cammina resta mossa come prima, perché viene corretta solo la fotocamera.
 
-**Appoggio.** Aiutano un treppiede, un muro, un tavolo o i gomiti stretti al corpo. Con un treppiede, un autoscatto di due secondi lascia il tempo alle vibrazioni del tuo dito di spegnersi.
+**Appoggio.** Aiutano un treppiede, un muro, un tavolo o i gomiti stretti al corpo. Con un treppiede, un autoscatto di due secondi lascia il tempo alle vibrazioni del tuo dito di spegnersi. Alzare la colonna centrale aggiunge altezza e rende il treppiede meno stabile. Una rivista di fotografia e il produttore di treppiedi Benro consigliano di allungare prima le gambe, cominciando dalle sezioni più spesse.
 
 [[burners]]
 

@@ -9,6 +9,16 @@ Ce ne sono due tipi, e i programmi hanno spesso un cursore di riduzione del rumo
 
 [[strong]]
 
+## In che cosa la grana è diversa dal disturbo
+
+La parte ingrandita qui sopra viene da una foto scattata con una fotocamera a pellicola, la Olympus OM-1n, quindi i suoi puntini sono nati come grana. A questa grandezza i singoli grumi non si distinguono.
+
+**La grana** viene da cristalli d’argento di grandezze diverse, che nella pellicola sono raccolti in grumi. Quello che succede in un punto è legato ai punti vicini. Dei cristalli si parla più a lungo in [Come funziona la pellicola fotografica](handbook:how-film-works).
+
+**Il disturbo** nasce separatamente in ogni pixel, quindi un pixel non dice nulla di quello accanto. Il programma che trasforma la registrazione in un’immagine cambia questa trama, e in una foto finita anche i puntini possono essersi allargati. [Gli ingegneri di DxO Labs](https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf) scrivono che il disturbo dei pixel, una volta ammorbidito, può somigliare alla grana.
+
+Nello stesso articolo, del 2012, hanno misurato diverse pellicole e fotocamere digitali. Le zone uniformi apparivano molto più granulose sulla pellicola che su un sensore digitale, anche senza riduzione del disturbo. DxO produce programmi per le foto e fa test sulle fotocamere.
+
 ## Che cosa cambia quando lo modifichi
 
 **Più levigatura** (riduzione del disturbo) rende uniformi cieli, muri e ombre. Il programma deve indovinare quali macchioline sono disturbo e quali fanno parte della scena. Piume, erba e capelli per lui somigliano molto al disturbo.

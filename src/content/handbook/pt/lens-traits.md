@@ -1,6 +1,6 @@
 ## O que são distorção de lente, vinheta e flare
 
-Uma lente deixa marcas próprias na imagem.
+Uma lente deixa marcas próprias na imagem, e algumas delas são chamadas de aberrações.
 
 **Cantos escuros** (vinheta). Chega menos luz às bordas do quadro do que ao meio.
 
@@ -27,6 +27,24 @@ Uma lente deixa marcas próprias na imagem.
 **Onde está a luz.** O flare muda de lugar com a câmera e enfraquece quando você se vira para longe da luz. Quando a luz está fora do quadro, um para-sol ou a mão pode fazer sombra no vidro. Um [filtro](handbook:filters) acrescenta superfícies que podem refletir.
 
 **Correções na câmera.** Muitas câmeras podem clarear os cantos, endireitar as linhas, tirar os contornos coloridos e recuperar a nitidez que a difração reduziu (correção ou compensação da lente). Em um modelo da Canon, isso precisa estar ligado antes da foto. Um programa de edição pode fazer quase o mesmo depois, com um [arquivo RAW](handbook:raw-and-jpeg).
+
+## O brilho que vem do filme (halação)
+
+Em filme, um halo em volta de uma lâmpada também pode vir do próprio filme. Uma luz muito forte atravessa as camadas sensíveis à luz, reflete na parte de trás e chega a elas uma segunda vez. Muitos filmes têm uma camada escura que absorve essa luz (camada anti-halo). O que mesmo assim volta deixa um halo em volta de pontos e bordas claros.
+
+Em filme colorido, o halo costuma ser vermelho. A Wikipédia explica isso pela ordem das camadas ([como funciona o filme fotográfico](handbook:how-film-works)): a da luz vermelha fica mais perto da parte de trás, por isso a luz que volta a encontra primeiro.
+
+[[halation]]
+
+A CineStill vende o 800Tungsten, um filme do qual a camada escura foi retirada de antemão. O fabricante descreve um halo rosa ou vermelho em volta de lâmpadas nítidas e superexpostas, mais visível contra um fundo escuro. Um sensor digital não tem camadas de filme, por isso não produz esse halo. Ele pode ser imitado na edição. Veja também [estilos de imagem e aparência de filme](handbook:picture-styles).
+
+## Lentes que inclinam ou comprimem
+
+**Inclinar** (lente tilt). Em uma lente comum, a zona nítida fica paralela ao sensor. Quando a lente é inclinada, essa zona fica em ângulo. Ela pode acompanhar um campo das flores próximas até as colinas distantes, ou atravessar a cena de modo que só uma parte estreita fique nítida. Uma rua vista de cima pode então parecer uma maquete. Programas de edição podem imitar isso com desfoque. Muitas dessas lentes também deslizam para o lado ou para cima (shift), como descreve o artigo sobre [verticais convergentes](handbook:converging-verticals).
+
+**Comprimir** (lente anamórfica). Ela espreme uma vista ampla pelos lados, em geral até a metade da largura, e a imagem é esticada de novo mais tarde. Foi feita para o cinema, para que uma imagem muito larga pudesse encher o quadro inteiro do filme. Lâmpadas fora de foco viram ovais compridos, e o flare pode atravessar o quadro como um risco azulado. Em um sensor digital que já é largo, talvez seja preciso cortar uma parte dos lados.
+
+Nenhuma foto deste site está registrada como feita com uma dessas lentes.
 
 ## O que isso custa
 

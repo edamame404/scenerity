@@ -30,6 +30,7 @@ Quanto grande viene registrata una cosa si può scrivere con un numero (ingrandi
 - Luce. Molto da vicino ne arriva meno al sensore. L’apertura massima di quell’obiettivo da 105 mm è f/2,8 per le cose lontane e f/4,5 alla distanza minima.
 - Un’apertura più piccola rende più profonda la fetta nitida. Richiede anche un tempo più lungo o un ISO più alto.
 - La fotocamera o la tua mano possono fare ombra al soggetto.
+- In una fotocamera con una finestrella separata, la finestrella e l’obiettivo vedono immagini un po’ diverse (parallasse). Più il soggetto è vicino, più grande è lo spostamento, quindi i bordi possono cadere in un punto diverso da quello che hai visto. Vedi [Mirino](handbook:viewfinders).
 - Più scatti messi a fuoco a distanze diverse si possono unire (focus stacking), ma quello che si muove tra l’uno e l’altro può lasciare tracce. Se ne parla in [più scatti in una foto](handbook:several-frames).
 
 ## Che cosa se ne sa

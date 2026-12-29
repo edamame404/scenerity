@@ -1,7 +1,7 @@
 {
-	"_source": "f6deba44f481",
+	"_source": "fd80f2604aa3",
 	"title": "Chiaro, scuro e contrasto",
-	"summary": "Alcune foto sono quasi tutte scure, altre quasi tutte chiare, altre ancora restano nel mezzo. Questo articolo mostra come vedere le zone chiare e scure di una foto come forme semplici.",
+	"summary": "Alcune foto sono quasi tutte scure, altre quasi tutte chiare, altre ancora restano nel mezzo. Questo articolo mostra come vedere chiaro e scuro come forme semplici, quanto sono distanti sole e ombra e quale parte di una foto conserva i dettagli.",
 	"figures.tones.before.label": "Come sul sito",
 	"figures.tones.after.alt": "La stessa veduta in tre grigi uniformi. Il terreno e gli alberi sono un’unica forma scura, la parte alta del cielo e la villa sono chiare, e la parte bassa del cielo è grigio medio.",
 	"figures.tones.after.label": "Tre grigi",
@@ -22,5 +22,20 @@
 	"figures.contrast.steps.2.alt": "La stessa foglia con il doppio del contrasto. Le increspature sono nette e scure, e il bordo sinistro dell’acqua è quasi nero.",
 	"figures.contrast.steps.2.note": "Le increspature diventano forti e attirano più attenzione accanto alla foglia.",
 	"figures.contrast.edit": "sono state ridotte o aumentate solo le differenze di chiarezza, intorno al tono medio di questa foto.",
-	"figures.contrast.caption": "Una foto con tre livelli di contrasto. I colori sono rimasti com’erano."
+	"figures.contrast.caption": "Una foto con tre livelli di contrasto. I colori sono rimasti com’erano.",
+	"figures.steps.alt": "Un albero con poche foglie davanti a un edificio di pietra bianca, con larghi gradini in basso. Una linea disegnata segue il confine obliquo tra la parte sinistra dei gradini, al sole, e quella destra, in ombra. C’è un riquadro da ogni lato della linea.",
+	"figures.steps.caption": "Gli stessi gradini dai due lati della linea. Su una scala da 0 (nero) a 100 (bianco), il lato anteriore di un gradino ha una chiarezza mediana di circa 34 al sole e di 5 all’ombra. I gradini in ombra si uniscono in un’unica forma scura, e i loro bordi si vedono appena.",
+	"figures.canal.alt": "Un canale stretto tra le case. Le case a sinistra sono al sole, quelle a destra in ombra. Un riquadro è disegnato su un muro rossastro al sole, a media distanza, l’altro sul fianco in ombra di una barca chiara in basso a sinistra.",
+	"figures.canal.caption": "Su una scala da 0 (nero) a 100 (bianco), il muro rossastro al sole ha una chiarezza mediana di circa 87, il fianco in ombra della barca chiara di circa 13. Sono valori dell’immagine finita, su cui hanno influito anche lo sviluppo e le modifiche.",
+	"figures.gap.steps.0.label": "Uno stop più scura",
+	"figures.gap.steps.0.alt": "Una fessura stretta tra due pannelli sfocati lascia vedere un tetto e una torre con l’orologio. In alto pendono forme chiare sfocate. Il cielo nella fessura è grigio chiaro, la torre è ben visibile, il pannello di sinistra è grigio scuro e quello di destra quasi nero.",
+	"figures.gap.steps.0.note": "La torre e il tetto si vedono bene. Più di un terzo dell’immagine è nero o quasi nero.",
+	"figures.gap.steps.1.label": "Come sul sito",
+	"figures.gap.steps.1.alt": "La stessa veduta. Il cielo nella fessura è quasi bianco, la torre è pallida ma ben visibile, il pannello di sinistra è grigio medio e quello di destra grigio molto scuro.",
+	"figures.gap.steps.1.note": "La veduta conserva i dettagli, e il pannello di destra è molto scuro.",
+	"figures.gap.steps.2.label": "Due stop più chiara",
+	"figures.gap.steps.2.alt": "La stessa veduta, molto più chiara. Il cielo e gran parte del tetto sono bianco uniforme, la torre è quasi sparita, il pannello di sinistra è grigio chiaro e quello di destra grigio scuro, con sottili contorni neri.",
+	"figures.gap.steps.2.note": "I pannelli si aprono. Il cielo e gran parte della torre sono spariti.",
+	"figures.gap.edit": "l’intera immagine è stata resa più scura di uno stop o più chiara di due stop; nient’altro è cambiato.",
+	"figures.gap.caption": "Un’imitazione di tre esposizioni, ricavata da una sola immagine finita. In una fotocamera, meno luce avrebbe potuto anche conservare dettagli che in questo file non ci sono più."
 }

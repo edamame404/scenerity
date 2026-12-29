@@ -30,7 +30,7 @@ const all = await Promise.all([...new Set(shots.map((s) => picture(s.image).phot
 	return {
 		caption: photoWords(lang, album, p).caption, album: albumWords(lang, entry).title,
 		url: href(lang, `/street-photography/${album}/#${orderPhotos(album, entry.data.photos).findIndex((x) => x.file === file) + 1}`),
-		gear: [m.camera.join(', '), ...(s ? [] : [m.lenses.length === 1 ? m.lenses[0] : '']), m.film.length === 1 ? m.film[0] : '', ...values].filter(Boolean).join(', '),
+		gear: [m.camera.join(', '), ...(s ? [] : [m.lenses.length === 1 ? m.lenses[0] : '']), m.film.length === 1 ? m.film[0] : '', ...values].filter(Boolean).join(', ').replace(/^\p{Ll}/u, (c) => c.toLocaleUpperCase(tag)),   // it follows a full stop
 	};
 }));
 // versions of one shot with the same settings share a line

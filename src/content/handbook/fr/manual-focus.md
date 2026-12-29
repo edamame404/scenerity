@@ -4,7 +4,7 @@ L’appareil vous laisse régler la distance (mise au point manuelle, ou MF). Vo
 
 [[flowers]]
 
-## Ce qui change quand on la modifie
+## Ce qui change quand on tourne la bague
 
 Tournez la bague dans un sens, et la zone nette vient vers vous. Tournez-la dans l’autre, et elle s’éloigne, jusqu’aux choses si lointaines que la distance ne compte plus (l’infini). Elle reste où vous l’avez laissée, même quand quelqu’un traverse le champ.
 
@@ -19,6 +19,8 @@ C’est utile quand l’appareil a du mal à choisir : dans l’obscurité, à 
 **Des contours colorés (mise en relief de la mise au point, ou focus peaking)** signalent les bords qui paraissent nets à l’appareil. Un niveau plus élevé en signale davantage, y compris certains qui sont un peu flous. Les contours réagissent au contraste : une joue lisse peut donc rester sans marque alors qu’une affiche imprimée s’illumine. Ils ne sont pas enregistrés sur la photo.
 
 **Flèches et images divisées.** Certains appareils indiquent dans quel sens tourner. D’autres divisent le milieu de la vue en bandes, qui s’alignent quand la mise au point est bonne.
+
+**Une image double.** Certains appareils argentiques à fenêtre séparée montrent une petite seconde image au milieu de la vue (plage du télémètre). On tourne la bague jusqu’à ce que les deux images se superposent. L’article sur le [viseur](handbook:viewfinders) décrit cette fenêtre.
 
 [[helpers]]
 

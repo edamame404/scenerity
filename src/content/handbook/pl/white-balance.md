@@ -1,6 +1,6 @@
 ## Co to jest balans bieli
 
-Światło ma kolor. Tradycyjna żarówka świeci na pomarańczowo, a w cieniu w słoneczny dzień światło jest niebieskawe. Rzadko to zauważasz, bo oczy się przyzwyczajają i biała kartka nadal wygląda na białą.
+Światło ma kolor. Tradycyjna żarówka świeci na pomarańczowo, a w otwartym cieniu w słoneczny dzień światło jest niebieskawe. Rzadko to zauważasz, bo oczy się przyzwyczajają i biała kartka nadal wygląda na białą.
 
 Aparat musi się tego dowiedzieć od ciebie albo zgadnąć. Balans bieli wskazuje światło, które ma uchodzić za białe. Aparat przesuwa wtedy wszystkie kolory tak, żeby białe i szare rzeczy w tym świetle wyszły bez zabarwienia. Zabarwienie, które mimo to zostaje, nazywa się dominantą barwną (zafarbem).
 
@@ -29,11 +29,18 @@ Przy lampach dokładna korekcja może odebrać wieczorowi złoty kolor. Kilku pr
 
 W trybie automatycznym zdjęcia tego samego miejsca mogą różnić się kolorem. Gotowe ustawienie albo liczba pozostają takie same na każdym zdjęciu. Niektóre aparaty potrafią też zablokować wartość wybraną automatycznie. W Sony A7 IV może się ona utrzymywać, gdy spust migawki jest wciśnięty do połowy, i podczas zdjęć seryjnych.
 
+## Na kliszy
+
+Klisza nie ma takiego ustawienia. To, które światło traktuje jako białe, ustala się przy produkcji: dzienne albo światło lamp ([wybór kliszy](handbook:choosing-a-film)). Żeby użyć jej w tym drugim świetle, na obiektyw zakłada się kolorowy [filtr](handbook:filters):
+
+- **Klisza do światła dziennego przy lampach.** Karta Fujifilm dla kliszy slajdowej Velvia 50 zaleca pod lampami studyjnymi 3200 K niebieski filtr (80A) i o 1 2/3 stopnia więcej światła. Przy zwykłych lampach pokojowych potrzebny jest drugi niebieskawy filtr, a razem 2 stopnie.
+- **Klisza do światła lamp w świetle dziennym.** 800T firmy CineStill powstała do lamp 3200 K. Można jej też używać w świetle dziennym, a kolory skorygować później. Producent pisze, że w ociepleniu obrazu może pomóc pomarańczowy filtr (85). Ten filtr też zabiera trochę światła.
+
 ## Jakim kosztem
 
-- Jedno ustawienie pasuje do jednego światła. Gdy lampa i okno są w tym samym kadrze ([światło mieszane](handbook:mixed-light)), przynajmniej jedno z nich może zachować zabarwienie.
+- Jedno ustawienie pasuje do jednego światła. Gdy lampa i okno są w tym samym kadrze ([kilka rodzajów światła naraz](handbook:mixed-light)), przynajmniej jedno z nich może zachować zabarwienie.
 - Stałe ustawienie nie zmieni się samo, gdy wejdziesz z ulicy do pokoju.
-- Kolor można zmienić później ([balans bieli w obróbce](handbook:white-balance-in-editing)). Plik RAW zostawia ten wybór otwarty, a JPEG pozwala na mniej.
+- Kolor można zmienić później ([balans bieli po zrobieniu zdjęcia](handbook:white-balance-in-editing)). Plik RAW zostawia ten wybór otwarty, a JPEG pozwala na mniej.
 
 ## Co wykazały badania
 

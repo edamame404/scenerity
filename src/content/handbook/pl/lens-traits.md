@@ -1,4 +1,4 @@
-## Co to są wady optyczne obiektywów
+## Co to są wady optyczne obiektywów, winietowanie i flara
 
 Obiektyw zostawia na zdjęciu własne ślady, a wady optyczne, które je powodują, mają swoje nazwy.
 
@@ -16,7 +16,7 @@ Obiektyw zostawia na zdjęciu własne ślady, a wady optyczne, które je powoduj
 
 [[flare]]
 
-**Miękkość od małego otworu** (dyfrakcja). Za bardzo małym otworem światło się rozchodzi, więc drobne szczegóły rozmywają się wszędzie.
+**Miękki obraz przy małym otworze** (dyfrakcja). Za bardzo małym otworem światło się rozchodzi, więc drobne szczegóły rozmywają się wszędzie.
 
 ## Co się zmienia i od czego
 
@@ -27,6 +27,24 @@ Obiektyw zostawia na zdjęciu własne ślady, a wady optyczne, które je powoduj
 **Położenie światła.** Flara przesuwa się razem z aparatem i słabnie, gdy odwracasz się od światła. Gdy światło jest poza kadrem, szkło może zacienić osłona przeciwsłoneczna albo dłoń. [Filtr](handbook:filters) dodaje powierzchnie, które mogą odbijać światło.
 
 **Korekcje w aparacie.** Wiele aparatów potrafi rozjaśnić rogi, wyprostować linie, usunąć kolorowe krawędzie i wyostrzyć to, co zmiękczyła dyfrakcja (korekcja lub kompensacja obiektywu). W jednym z modeli Canona trzeba ją włączyć przed zrobieniem zdjęcia. W programie do obróbki można później zrobić prawie to samo z [plikiem RAW](handbook:raw-and-jpeg).
+
+## Poświata od kliszy (halacja)
+
+Na kliszy poświata wokół lampy może też pochodzić od samej kliszy. Bardzo jasne światło przechodzi przez warstwy światłoczułe, odbija się od tylnej strony i dociera do nich drugi raz. Wiele klisz ma ciemną warstwę, która to światło pochłania (warstwa przeciwhalacyjna). To, co mimo to wraca, zostawia poświatę wokół jasnych punktów i krawędzi.
+
+Na kliszy kolorowej poświata jest często czerwona. Wikipedia tłumaczy to kolejnością warstw ([jak działa klisza](handbook:how-film-works)): warstwa czuła na czerwone światło leży najbliżej tylnej strony, więc wracające światło trafia najpierw na nią.
+
+[[halation]]
+
+CineStill sprzedaje 800Tungsten, kliszę, z której ciemną warstwę usunięto wcześniej. Producent opisuje różową lub czerwoną poświatę wokół ostrych, prześwietlonych lamp, najwyraźniejszą na ciemnym tle. Cyfrowa matryca nie ma warstw kliszy, więc takiej poświaty nie tworzy. Można ją naśladować w obróbce. Zobacz też [Style obrazów i wygląd kliszy](handbook:picture-styles).
+
+## Obiektywy, które się pochylają albo ściskają obraz
+
+**Pochylanie** (obiektyw typu tilt). W zwykłym obiektywie strefa ostrości leży równolegle do matrycy. Gdy obiektyw się pochyli, strefa ustawia się pod kątem. Może biec wzdłuż pola, od bliskich kwiatów po dalekie wzgórza, albo przecinać scenę tak, że ostry jest tylko wąski fragment. Ulica widziana z góry może wtedy wyglądać jak makieta. Programy do obróbki potrafią to naśladować rozmyciem. Wiele takich obiektywów przesuwa się też na boki lub w górę (shift), co opisuje artykuł [Pochylone ściany](handbook:converging-verticals).
+
+**Ściskanie** (obiektyw anamorficzny). Ściska szeroki widok z boków, zwykle do połowy szerokości, a obraz później rozciąga się z powrotem. Powstał dla kina, żeby bardzo szeroki obraz mógł wypełnić całą klatkę taśmy filmowej. Nieostre lampy zamieniają się w wysokie owale, a flara może przebiegać przez kadr jako niebieskawa smuga. Na matrycy cyfrowej, która i tak jest szeroka, czasem trzeba odciąć część boków.
+
+Przy żadnym zdjęciu na tej stronie nie zapisano, że zrobiono je jednym z tych obiektywów.
 
 ## Jakim kosztem
 

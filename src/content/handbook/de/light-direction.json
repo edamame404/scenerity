@@ -1,7 +1,7 @@
 {
-	"_source": "29446a7d081c",
+	"_source": "96d8cac834e8",
 	"title": "Woher das Licht kommt",
-	"summary": "Licht von vorn zeigt Farbe, Licht von der Seite zeigt Oberflächenstruktur, und Licht von hinten ergibt Umrisse und leuchtende Ränder. An den Schatten erkennen Sie, welches Licht Sie gerade haben.",
+	"summary": "Licht von vorn zeigt Farbe, Licht von der Seite zeigt Oberflächenstruktur, und Licht von hinten ergibt Umrisse und leuchtende Ränder. Wände, Wasser und Schnee werfen Licht von anderen Seiten zurück. An den Schatten erkennen Sie, welches Licht Sie gerade haben.",
 	"figures.sides.steps.0.label": "Von vorn",
 	"figures.sides.steps.0.alt": "Ein Glockenturm aus Backstein vor blauem Himmel. Beide sichtbaren Wände liegen in der Sonne und sind größtenteils gleichmäßig orange. Schatten liegen unter den Simsen, in den Bögen und neben den kleinen Metallstangen.",
 	"figures.sides.steps.0.note": "Die Sonne steht auf der Seite der Kamera. Beide Wände sind beleuchtet, und die Farbe der Backsteine ist gut zu sehen.",
@@ -15,9 +15,13 @@
 	"figures.sides.steps.3.alt": "Ein fächerförmiges Palmenblatt leuchtet hellgrün vor einer dunklen, unscharfen Wand und Sträuchern.",
 	"figures.sides.steps.3.note": "Das Blatt ist dünn, deshalb geht Licht hindurch, und es leuchtet vor der dunkleren Wand.",
 	"figures.sides.caption": "Vier Fotos mit verschiedenen Motiven, es ändert sich also mehr als nur das Licht. Schauen Sie bei jedem, wohin die Schatten fallen.",
+	"figures.dome.caption": "Die vertieften Quadrate einer Kuppel. In dem markierten sind die oberen Stufen dunkel und die unteren hell, das passt zu Licht von oben. Die runde Öffnung im Scheitel der Kuppel liegt außerhalb des Bildes.",
 	"figures.behind.items.0.label": "Feste Dinge",
 	"figures.behind.items.0.note": "Menschen und Felsen lassen kein Licht durch und werden zu dunklen Formen.",
 	"figures.behind.items.1.label": "Wassertropfen",
 	"figures.behind.items.1.note": "Die Gischt lässt Licht durch und streut es, deshalb ist sie heller als der größte Teil des Meeres ringsum.",
-	"figures.behind.caption": "Auf beiden Fotos kommt das Licht von hinten. Auf dem ersten sind die Menschen dunkler als der Himmel. Auf dem zweiten steht die Sonne nahe der oberen rechten Ecke, und die Gischt leuchtet."
+	"figures.behind.caption": "Auf beiden Fotos kommt das Licht von hinten. Auf dem ersten sind die Menschen dunkler als der Himmel. Auf dem zweiten steht die Sonne nahe der oberen rechten Ecke, und die Gischt leuchtet.",
+	"figures.hull.caption": "Dünne helle Linien an der Bootswand, im markierten Teil. Sie sind Licht, das die kleinen Wellen vom Wasser nach oben werfen.",
+	"figures.detour.caption": "Auf einer Wand, die sonst im Schatten liegt, ist ein heller Fleck mit unscharfen Streifen. Seine Form lässt an ein Fenster denken. Ob die Sonne durch ein Fenster kam oder von einem zurückgeworfen wurde, lässt sich am Foto nicht erkennen.",
+	"figures.eyes.caption": "In beiden Augen spiegelt sich etwas Helles. Der Punkt im linken Auge ist klein und klar, der im rechten breiter und viel matter. Wodurch sie entstanden sind, lässt sich am Foto nicht ablesen."
 }

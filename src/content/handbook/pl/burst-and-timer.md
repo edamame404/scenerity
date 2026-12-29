@@ -1,4 +1,4 @@
-## Co to są zdjęcia seryjne i samowyzwalacz
+## Co to jest tryb wyzwalania migawki i zdjęcia seryjne
 
 W aparacie można ustawić, co robi jedno naciśnięcie spustu (tryb wyzwalania migawki). Aparat może zrobić jedno zdjęcie, robić je dalej, dopóki trzymasz spust (zdjęcia seryjne), najpierw odczekać kilka sekund (samowyzwalacz) albo sam robić zdjęcie co pewien czas (zdjęcia z interwałem).
 
@@ -26,6 +26,24 @@ W serii też są przerwy. Przy 12 zdjęciach na sekundę i czasie 1/500 migawka 
 
 **Interwał.** Aparat robi zdjęcie co kilka sekund lub minut, na przykład otwierającego się kwiatu albo chmur. Zdjęcia można połączyć w krótki film (time-lapse, film poklatkowy). Przydają się stabilne podparcie i pełna bateria.
 
+## Jak zrobić film poklatkowy
+
+Licz wstecz od filmu, który chcesz mieć. Film często pokazuje 24 obrazy na sekundę, więc 10 sekund wymaga 240 zdjęć. Przy jednym zdjęciu co 5 sekund zajmuje to 20 minut.
+
+**Odstęp między zdjęciami.** Krótki odstęp daje płynniejszy ruch i więcej plików. W poradniku Nikona fotograf robił chmurom nad wzgórzami jedno zdjęcie na sekundę, a w aparacie ustawiono 900 odstępów, czyli 15 minut.
+
+**Gotowy film albo pojedyncze zdjęcia.** Niektóre aparaty same łączą zdjęcia i zachowują tylko film. Przy zdjęciach z interwałem masz wszystkie zdjęcia, możesz obrobić każde z nich i połączyć je później na komputerze.
+
+**Zmienne światło.** Przy stałych ustawieniach chmura, która zasłoni słońce, przyciemnia część filmu. Przy automatycznej ekspozycji jasność może skakać między zdjęciami. Niektóre aparaty potrafią to wyrównać (w Nikonie wygładzanie ekspozycji, exposure smoothing).
+
+## Pierwsze kroki w filmowaniu
+
+Film to szereg zdjęć pokazywanych szybko po sobie, często 24, 25 lub 30 na sekundę (liczba klatek na sekundę). Każde ma własny [czas naświetlania](handbook:shutter-speed), który nie może być dłuższy niż przypadająca na nie część sekundy.
+
+W kinie często przyjmuje się, że migawka jest otwarta przez połowę tej części (kąt migawki 180 stopni). Przy 24 obrazach na sekundę to około 1/48, a wiele aparatów ma 1/50. Producent kamer RED pisze, że przy dłuższym czasie ruch wygląda na bardziej rozmazany, a przy krótszym na bardziej szarpany.
+
+W słońcu 1/50 wpuszcza dużo światła. Mogą to wyrównać mniejszy otwór przysłony, niższe ISO albo ciemny [filtr szary (ND)](handbook:filters).
+
 ## Jakim kosztem
 
 - Pięć sekund przy 12 zdjęciach na sekundę daje 60 plików do przejrzenia.
@@ -44,3 +62,4 @@ Zdjęcia wybrane przez kogoś nieznajomego robiły korzystniejsze wrażenie niż
 - Sfotografuj kogoś w skoku, pięć razy pojedynczym naciśnięciem i pięć razy serią. Porównaj wysokość skoku na zdjęciach.
 - Zrób serię dziesięciu portretów. Wybierz jeden, a potem poproś o wybór sfotografowaną osobę i kogoś znajomego, nie zdradzając swojego.
 - Postaw aparat na stole przy oknie i przez godzinę rób jedno zdjęcie co minutę.
+- Filmuj przechodzącą osobę przez dziesięć sekund przy 1/50, a potem przy 1/500. Obejrzyj po jednej zatrzymanej klatce z każdego filmu, a potem odtwórz oba.

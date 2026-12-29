@@ -1,11 +1,13 @@
 ## Co to są filtry fotograficzne
 
-Przed obiektywem można umieścić kawałek szkła, który zmienia światło, zanim zostanie ono zapisane (filtr fotograficzny). Kolorowe szkła opisuje artykuł [Zdjęcia czarno-białe](handbook:black-and-white). Tutaj są cztery inne rodzaje:
+Przed obiektywem można umieścić kawałek szkła, który zmienia światło, zanim zostanie ono zapisane (filtr fotograficzny). Żółte, pomarańczowe, czerwone i zielone szkła opisuje artykuł [Zdjęcia czarno-białe](handbook:black-and-white). Tutaj jest sześć innych rodzajów:
 
 - taki, który usuwa część odbić (filtr polaryzacyjny)
 - taki, który jest równomiernie ciemny (filtr szary, ND)
 - taki, który z jednej strony jest ciemny, a z drugiej przezroczysty (filtr połówkowy, gradientowy)
 - taki, który rozprowadza poświatę wokół jasnych punktów (filtr mgiełkowy lub dyfuzyjny, mist)
+- taki, który dopasowuje kolor światła do kliszy (filtr konwersyjny)
+- taki, który przepuszcza głównie światło słabo widoczne lub niewidoczne dla oka (filtr podczerwony)
 
 ## Co się zmienia, gdy używasz filtra
 
@@ -33,6 +35,16 @@ W takim czasie płynąca woda się rozmywa, jak przy [długim naświetlaniu](han
 
 **Filtr mgiełkowy.** Światło rozlewa się wokół lamp i innych jasnych punktów, a kontrast spada. Jeden z takich filtrów, Tiffen Black Pro-Mist, jest sprzedawany w stopniach mocy od 1/8 do 3.
 
+**Filtr konwersyjny.** Kliszę produkuje się do światła dziennego albo do światła lamp, a niebieski filtr 80A pozwala używać kliszy do światła dziennego pod lampami studyjnymi. Kosztuje to około 1 2/3 stopnia światła. Aparat cyfrowy robi to za pomocą [balansu bieli](handbook:white-balance), a w tamtym artykule są przykłady dla klisz.
+
+## Podczerwień i ultrafiolet
+
+Poza czerwienią i fioletem, które widzi człowiek, leżą podczerwień i ultrafiolet. Matryca reaguje trochę na jedno i drugie, więc producenci umieszczają nad nią filtr, który je zatrzymuje. Po jego usunięciu aparat może zapisywać podczerwień do około 1000 nanometrów, daleko poza czerwonym krańcem tego, co widzą ludzie. Muzea używają takich aparatów, żeby szukać rysunków pod farbą.
+
+Są też klisze, które sięgają dalej w czerwień. SFX 200 firmy Ilford dochodzi do 740 nanometrów, a sam Ilford odróżnia ją od prawdziwej kliszy podczerwonej. Z bardzo ciemnym czerwonym filtrem niebieskie niebo może się zrobić prawie czarne, a zielone liście prawie białe. Filtr ten kosztuje 4 stopnie, a ustawienie przez niego ostrości jest prawie niemożliwe. Niektóre obiektywy skupiają też czerwone światło w trochę innej odległości, a mały otwór przysłony pomaga to wyrównać.
+
+**Lampy ultrafioletowe.** Niektóre materiały świecą pod nimi widzialnymi kolorami, a tę poświatę można sfotografować zwykłym aparatem z filtrem, który zatrzymuje ultrafiolet. Strona Stanford University o bezpieczeństwie w laboratoriach ostrzega, że ultrafiolet może uszkodzić oczy i skórę. Objawy pojawiają się często dopiero po kilku godzinach, a zwykłe okulary mogą go nie zatrzymać. Jaka ochrona jest potrzebna, podaje instrukcja lampy.
+
 ## Filtry w aparacie
 
 Niektóre aparaty naśladują filtr obliczeniami. Jeden z aparatów OM System łączy kilka ekspozycji tak, żeby działały jak filtr od ND2 do ND128 albo jak filtr połówkowy od 1 do 3 stopni. Matryca nadal dostaje całe światło, więc bardzo jasne rzeczy mogą stać się białe, ostrzega instrukcja.
@@ -45,7 +57,7 @@ Niektóre aparaty naśladują filtr obliczeniami. Jeden z aparatów OM System ł
 - Ciemny filtr, którego moc zmienia się przez obracanie (zmienny filtr szary, variable ND), składa się z dwóch filtrów polaryzacyjnych i trochę pogarsza jakość obrazu.
 - Patrzenie na słońce przez ciemny filtr fotograficzny nie jest bezpieczne. Może przez niego przechodzić podczerwień i ultrafiolet.
 
-Niebo można później przyciemnić za pomocą maski ([obróbka miejscowa](handbook:local-edits)), jeśli w jego jasnych częściach są jeszcze szczegóły. Canon pisze, że żaden program nie odtworzy tego, co robi filtr polaryzacyjny, przede wszystkim z odbiciami.
+Niebo można później przyciemnić za pomocą maski ([zmiana tylko jednej części](handbook:local-edits)), jeśli w jego jasnych częściach są jeszcze szczegóły. Canon pisze, że żaden program nie odtworzy tego, co robi filtr polaryzacyjny, przede wszystkim z odbiciami.
 
 ## Co o tym wiadomo
 

@@ -1,7 +1,7 @@
 {
-	"_source": "f6deba44f481",
+	"_source": "fd80f2604aa3",
 	"title": "Clair, sombre et contraste",
-	"summary": "Certaines photos sont surtout sombres, d’autres surtout claires, et d’autres restent entre les deux. Cet article montre comment voir les zones claires et sombres d’une photo comme des formes simples.",
+	"summary": "Certaines photos sont surtout sombres, d’autres surtout claires, et d’autres restent entre les deux. Cet article montre comment voir le clair et le sombre comme des formes simples, quel écart sépare le soleil et l’ombre, et quelle partie d’une photo garde ses détails.",
 	"figures.tones.before.label": "Version publiée",
 	"figures.tones.after.alt": "La même vue en trois gris unis. Le sol et les arbres forment une seule masse sombre, le haut du ciel et la villa sont clairs, et le bas du ciel est gris moyen.",
 	"figures.tones.after.label": "Trois gris",
@@ -22,5 +22,20 @@
 	"figures.contrast.steps.2.alt": "La même feuille avec un contraste deux fois plus fort. Les rides sont nettes et sombres, et le bord gauche de l’eau est presque noir.",
 	"figures.contrast.steps.2.note": "Les rides de l’eau deviennent marquées et prennent plus d’attention à côté de la feuille.",
 	"figures.contrast.edit": "seules les différences de luminosité ont été réduites ou augmentées, autour du ton moyen de cette photo.",
-	"figures.contrast.caption": "Une photo avec trois niveaux de contraste. Les couleurs ont été laissées telles quelles."
+	"figures.contrast.caption": "Une photo avec trois niveaux de contraste. Les couleurs ont été laissées telles quelles.",
+	"figures.steps.alt": "Un arbre presque sans feuilles devant un bâtiment de pierre blanche, avec de larges marches en bas. Une ligne suit la limite oblique entre la partie gauche des marches, au soleil, et la partie droite, à l’ombre. Un cadre est dessiné de chaque côté.",
+	"figures.steps.caption": "Les mêmes marches des deux côtés de la ligne. Sur une échelle de 0 (noir) à 100 (blanc), la face avant d’une marche a une luminosité médiane d’environ 34 au soleil et de 5 à l’ombre. Les marches à l’ombre se fondent en une seule forme sombre, et leurs bords se voient à peine.",
+	"figures.canal.alt": "Un canal étroit entre des maisons. Celles de gauche sont au soleil, celles de droite à l’ombre. Un cadre est dessiné sur un mur rougeâtre ensoleillé, à mi-distance, l’autre sur le flanc à l’ombre d’une barque claire, en bas à gauche.",
+	"figures.canal.caption": "Sur une échelle de 0 (noir) à 100 (blanc), le mur rougeâtre au soleil a une luminosité médiane d’environ 87, et le flanc à l’ombre de la barque claire d’environ 13. Ce sont les valeurs de l’image terminée, sur lesquelles le développement et la retouche ont aussi joué.",
+	"figures.gap.steps.0.label": "Un cran plus sombre",
+	"figures.gap.steps.0.alt": "Un espace étroit entre deux panneaux flous laisse voir un toit et une tour à horloge. Des formes pâles et floues pendent en haut de l’image. Le ciel dans l’ouverture est gris clair, la tour est bien visible, le panneau de gauche est gris foncé et celui de droite presque noir.",
+	"figures.gap.steps.0.note": "La tour et le toit se voient bien. Plus d’un tiers de l’image est noir ou presque noir.",
+	"figures.gap.steps.1.label": "Version publiée",
+	"figures.gap.steps.1.alt": "La même vue. Le ciel dans l’ouverture est presque blanc, la tour est pâle mais bien visible, le panneau de gauche est gris moyen et celui de droite gris très foncé.",
+	"figures.gap.steps.1.note": "La vue garde ses détails, et le panneau de droite est très sombre.",
+	"figures.gap.steps.2.label": "Deux crans plus clair",
+	"figures.gap.steps.2.alt": "La même vue, beaucoup plus claire. Le ciel et la plus grande partie du toit sont tout blancs, la tour a presque disparu, le panneau de gauche est gris clair, et celui de droite est gris foncé avec de fins contours noirs.",
+	"figures.gap.steps.2.note": "Les panneaux s’éclaircissent. Le ciel et la plus grande partie de la tour ont disparu.",
+	"figures.gap.edit": "l’image entière a été assombrie d’un cran ou éclaircie de deux crans ; rien d’autre n’a été changé.",
+	"figures.gap.caption": "Une imitation de trois expositions, faite à partir d’une seule image terminée. Dans un appareil, moins de lumière aurait aussi pu garder des détails que ce fichier ne contient plus."
 }

@@ -1,5 +1,5 @@
 {
-	"_source": "93d755a9b54c",
+	"_source": "8a96ff40d5b2",
 	"title": "La lumière du jour à la nuit",
 	"summary": "Un soleil bas donne de longues ombres et une couleur plus chaude, les nuages égalisent la lumière, et la nuit, les lampes prennent le relais. L’heure dorée n’a pas de définition unique.",
 	"figures.shadows.items.0.label": "Ombre plus longue",
@@ -7,10 +7,14 @@
 	"figures.shadows.items.1.label": "Ombre plus courte",
 	"figures.shadows.items.1.note": "L’ombre du chien, à droite, se termine dans le cadre. La forme sombre à gauche vient de quelque chose qui est en dehors de la photo.",
 	"figures.shadows.caption": "Plus la source de lumière est basse, plus l’ombre d’une même chose est longue. On ne connaît l’heure d’aucune des deux photos.",
+	"figures.edge.caption": "Le ciel est d’un bleu violet pâle en haut et presque blanc au-dessus des collines. Il est bien plus lumineux que le sol, devenu presque noir. L’heure n’a pas été notée.",
+	"figures.street.caption": "Le soleil éclaire une partie des étages supérieurs, et le bas de la maison est à l’ombre. La ligne suit une partie de la limite entre les deux. L’heure n’a pas été notée.",
+	"figures.clouds.caption": "De petits nuages bas dans le ciel ont une couleur chaude, et le verre en reflète quelques-uns. On ne voit pas de soleil direct sur les bâtiments. L’heure n’a pas été notée.",
+	"figures.lamps.caption": "La nuit, ce sont les lampes qui décident de ce que l’on voit. La porte et le triangle au-dessus d’elle (fronton) sont clairs, des branches apparaissent comme des lignes sombres, et le reste du bâtiment se perd dans le noir.",
 	"figures.columns.items.0.label": "Ciel pâle",
 	"figures.columns.items.0.note": "Le ciel est presque blanc, et les colonnes s’en détachent comme une forme plus sombre.",
 	"figures.columns.items.1.label": "Ciel bleu",
 	"figures.columns.items.1.note": "Le ciel a une couleur à lui, et le soleil fait ressortir les parties claires et sombres de la pierre.",
 	"figures.columns.caption": "Les trois mêmes colonnes, vues de deux endroits et sous deux ciels.",
-	"figures.lamps.caption": "La nuit, ce sont les lampes qui décident de ce que l’on voit. La porte et le triangle au-dessus d’elle (fronton) sont clairs, des branches apparaissent comme des lignes sombres, et le reste du bâtiment se perd dans le noir."
+	"figures.floor.caption": "Une tache de soleil traverse les carreaux et un tapis, et la plus grande partie de la pièce reste sombre. La partie marquée montre les côtes du tapis, parce que la lumière arrive en biais."
 }

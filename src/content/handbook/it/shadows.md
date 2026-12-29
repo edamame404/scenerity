@@ -13,7 +13,7 @@ Ce ne sono due tipi:
 
 Al centro di un’ombra la sorgente di luce è coperta del tutto. Intorno c’è un bordo più chiaro, dove [è coperta solo una parte della sorgente](https://van.physics.illinois.edu/ask/listing/2068) (penombra). Una formica seduta su quel bordo vedrebbe un pezzo di sole accanto alla foglia.
 
-Più la cosa è lontana dalla superficie, più il bordo è largo. A una certa distanza il centro scuro scompare e resta solo una macchia chiara e sfocata. Al sole succede a circa 107 volte la larghezza della cosa, secondo i nostri calcoli basati sulla grandezza del sole: poco più di 1 metro per un rametto spesso 1 centimetro, e quasi 11 metri per un ramo di 10 centimetri.
+Più la cosa è lontana dalla superficie, più il bordo è largo. I numeri per il sole e per le lampade sono in [luce dura e luce morbida](handbook:hard-and-soft-light). A una certa distanza il centro scuro scompare e resta solo una macchia chiara e sfocata. Al sole succede a circa 107 volte la larghezza della cosa, secondo i nostri calcoli basati sulla grandezza del sole: poco più di 1 metro per un rametto spesso 1 centimetro, e quasi 11 metri per un ramo di 10 centimetri.
 
 [[borders]]
 
@@ -44,7 +44,7 @@ Su un terreno in piano dipende solo dall’altezza della cosa e da quella del so
 - **10 gradi:** 5,7 volte
 - **5 gradi:** 11 volte
 
-La tua ombra è uno strumento di misura: se è più corta di te, il sole è più alto di 45 gradi. Su un terreno che scende dalla parte opposta al sole le ombre si allungano. La lunghezza da sola non dice l’ora, perché dipende anche dalla data e dal luogo.
+La tua ombra è uno strumento di misura: se è più corta di te, il sole è più alto di 45 gradi. Su un terreno che scende dalla parte opposta al sole le ombre si allungano. La lunghezza da sola non dice l’ora, perché dipende anche dalla data e dal luogo. Quanto sale il sole è in [la luce tra il giorno e la notte](handbook:time-of-day).
 
 ## Perché all’aperto le ombre sono azzurrognole
 
@@ -52,7 +52,7 @@ La cosa ferma il sole, ma il cielo azzurro illumina ancora l’ombra. [Un produt
 
 Le parti calde al sole accanto a un’ombra la fanno [sembrare ancora più azzurra](https://opg.optica.org/ao/abstract.cfm?URI=AO-33-21-4719). Eppure la maggior parte delle persone vede un’ombra così come incolore, perché la vista si adatta alla luce (di questo articolo è stato letto solo il riassunto). Una fotocamera impostata sulla luce diurna non la corregge. Molte fotocamere hanno un’impostazione per l’ombra ([bilanciamento del bianco](handbook:white-balance)), e i kelvin a cui corrisponde variano da un produttore all’altro.
 
-Ci sono altre cose che colorano un’ombra. Qualunque cosa vicina può mandarvi luce del proprio colore. Quando due lampade hanno colori diversi, ognuna illumina l’ombra dell’altra, e le ombre [hanno colori diversi](https://en.wikipedia.org/wiki/Shadow).
+Ci sono altre cose che colorano un’ombra. Qualunque cosa vicina può mandarvi [luce del proprio colore](handbook:light-direction). Quando due lampade hanno colori diversi, ognuna illumina l’ombra dell’altra, e le ombre [hanno colori diversi](https://en.wikipedia.org/wiki/Shadow).
 
 ## Disegni d’ombra e macchie di sole rotonde
 

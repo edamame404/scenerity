@@ -1,13 +1,13 @@
 {
-	"_source": "29446a7d081c",
+	"_source": "96d8cac834e8",
 	"title": "Skąd pada światło",
-	"summary": "Światło z przodu pokazuje kolor, światło z boku fakturę, a światło z tyłu daje sylwetki i świecące krawędzie. Cienie mówią, z którym masz do czynienia.",
+	"summary": "Światło z przodu pokazuje kolor, światło z boku fakturę, a światło z tyłu daje sylwetki i świecące krawędzie. Ściany, woda i śnieg odbijają światło z innych stron. Cienie mówią, z którym światłem masz do czynienia.",
 	"figures.sides.steps.0.label": "Z przodu",
 	"figures.sides.steps.0.alt": "Ceglana dzwonnica na tle błękitnego nieba. Obie widoczne ściany są w słońcu i mają w większości równy pomarańczowy kolor. Cienie leżą pod gzymsami, wewnątrz łuków i obok małych metalowych prętów.",
 	"figures.sides.steps.0.note": "Słońce stoi po stronie fotografa. Obie ściany są oświetlone i dobrze widać kolor cegły.",
 	"figures.sides.steps.1.label": "Z boku",
-	"figures.sides.steps.1.alt": "Osoba z profilu, zwrócona w lewo, w swetrze z warkoczowym splotem. Czoło i przód twarzy są jasne, policzek przy uchu i bok szyi są w cieniu. Dwa pnie drzew z tyłu też są jaśniejsze z lewej strony, a ciemniejsze z prawej.",
-	"figures.sides.steps.1.note": "Słońce świeci z lewej. Lewa strona twarzy i pni drzew jest jasna, reszta jest w cieniu. Drobne cienie pokazują splot swetra.",
+	"figures.sides.steps.1.alt": "Osoba z profilu, zwrócona w lewo, w swetrze w warkocze. Czoło i przód twarzy są jasne, policzek przy uchu i bok szyi są w cieniu. Dwa pnie drzew z tyłu też są jaśniejsze z lewej strony, a ciemniejsze z prawej.",
+	"figures.sides.steps.1.note": "Słońce świeci z lewej. Lewa strona twarzy i pni drzew jest jasna, reszta jest w cieniu. Drobne cienie pokazują wzór swetra.",
 	"figures.sides.steps.2.label": "Z góry",
 	"figures.sides.steps.2.alt": "Trzy serca z małych klocków na żłobionej ścianie. Górne powierzchnie klocków są jasne, dolne ciemne, a pod każdym sercem leży cień.",
 	"figures.sides.steps.2.note": "Klocki są jasne od góry i ciemne od spodu. Cień każdego serca leży pod nim.",
@@ -15,9 +15,13 @@
 	"figures.sides.steps.3.alt": "Wachlarzowaty liść palmy świeci jasną zielenią na tle ciemnej, rozmytej ściany i krzewów.",
 	"figures.sides.steps.3.note": "Liść jest cienki, więc światło przez niego przechodzi i liść świeci na tle ciemniejszej ściany.",
 	"figures.sides.caption": "Cztery zdjęcia różnych motywów, więc różni je nie tylko światło. Na każdym zobacz, gdzie padają cienie.",
+	"figures.dome.caption": "Zagłębione kwadraty kopuły. W zaznaczonym górne stopnie są ciemne, a dolne jasne, co pasuje do światła z góry. Okrągły otwór na szczycie kopuły jest poza kadrem.",
 	"figures.behind.items.0.label": "Rzeczy nieprzezroczyste",
 	"figures.behind.items.0.note": "Ludzie i skała nie przepuszczają światła i zmieniają się w ciemne kształty.",
 	"figures.behind.items.1.label": "Krople wody",
 	"figures.behind.items.1.note": "Rozbryzgana woda przepuszcza i rozprasza światło, więc jest jaśniejsza niż większość morza wokół niej.",
-	"figures.behind.caption": "Na obu zdjęciach światło pada z tyłu. Na pierwszym ludzie są ciemniejsi niż niebo. Na drugim słońce jest blisko prawego górnego rogu, a rozbryzgana woda błyszczy."
+	"figures.behind.caption": "Na obu zdjęciach światło pada z tyłu. Na pierwszym ludzie są ciemniejsi niż niebo. Na drugim słońce jest blisko prawego górnego rogu, a rozbryzgana woda błyszczy.",
+	"figures.hull.caption": "Cienkie jasne linie na burcie łodzi, w zaznaczonej części. To światło, które zmarszczki na wodzie odsyłają w górę.",
+	"figures.detour.caption": "Na ścianie, która poza tym jest w cieniu, leży jasna plama z rozmytymi pasami. Jej kształt przypomina okno. Ze zdjęcia nie da się odczytać, czy słońce przeszło przez okno, czy się od niego odbiło.",
+	"figures.eyes.caption": "W obu oczach odbija się coś jasnego. Punkt w oku po lewej jest mały i wyraźny, ten po prawej szerszy i dużo słabszy. Ze zdjęcia nie da się odczytać, skąd się wzięły."
 }

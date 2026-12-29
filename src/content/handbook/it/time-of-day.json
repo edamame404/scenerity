@@ -1,5 +1,5 @@
 {
-	"_source": "93d755a9b54c",
+	"_source": "8a96ff40d5b2",
 	"title": "La luce tra il giorno e la notte",
 	"summary": "Il sole basso dà ombre lunghe e colori più caldi, le nuvole rendono la luce uniforme, e di notte subentrano le luci artificiali. L’ora d’oro non ha una definizione unica.",
 	"figures.shadows.items.0.label": "Ombra più lunga",
@@ -7,10 +7,14 @@
 	"figures.shadows.items.1.label": "Ombra più corta",
 	"figures.shadows.items.1.note": "L’ombra del cane, a destra, finisce dentro l’inquadratura. La forma scura a sinistra viene da qualcosa fuori dalla foto.",
 	"figures.shadows.caption": "Più la luce è bassa, più è lunga l’ombra della stessa cosa. Di nessuna delle due foto si conosce l’ora del giorno.",
+	"figures.edge.caption": "Il cielo è di un pallido blu violaceo in alto e quasi bianco sopra le colline. È molto più luminoso del terreno, che è diventato quasi nero. L’ora del giorno non è stata annotata.",
+	"figures.street.caption": "Il sole è su una parte dei piani alti, e la parte bassa della casa è in ombra. La linea segue un tratto del confine tra le due. L’ora del giorno non è stata annotata.",
+	"figures.clouds.caption": "Piccole nuvole basse nel cielo hanno un colore caldo, e il vetro ne riflette alcune. Sugli edifici non si vede sole diretto. L’ora del giorno non è stata annotata.",
+	"figures.lamps.caption": "Di notte sono le luci artificiali a decidere che cosa si vede. La porta e il triangolo che la sovrasta (frontone) sono luminosi, i rami appaiono come linee scure, e il resto dell’edificio sprofonda nel buio.",
 	"figures.columns.items.0.label": "Cielo pallido",
 	"figures.columns.items.0.note": "Il cielo è quasi bianco, e le colonne risaltano come una forma più scura.",
 	"figures.columns.items.1.label": "Cielo blu",
 	"figures.columns.items.1.note": "Il cielo ha un colore suo, e il sole sulla pietra separa le parti chiare da quelle scure.",
 	"figures.columns.caption": "Le stesse tre colonne da due punti e sotto due cieli.",
-	"figures.lamps.caption": "Di notte sono le luci artificiali a decidere che cosa si vede. La porta e il triangolo che la sovrasta (frontone) sono luminosi, i rami appaiono come linee scure, e il resto dell’edificio sprofonda nel buio."
+	"figures.floor.caption": "Una macchia di sole attraversa le piastrelle e un tappeto, e gran parte della stanza resta scura. La parte segnata mostra le coste del tappeto, perché la luce arriva obliqua."
 }

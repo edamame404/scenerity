@@ -28,6 +28,16 @@ Jedes Mal, wenn ein Programm eine Kopie speichert, kann es alle Angaben behalten
 
 Die Datei mit dem Schwan hat etwa ein Fünftel der Pixel, die diese Kamera aufzeichnet. Sie wurde zugeschnitten oder verkleinert, und was davon zutrifft, steht nicht in ihren Angaben. Die Fotos in den Alben dieser Website enthalten nur den Namen der Urheberin, eine Zeile zum Urheberrecht und die Adresse der Website.
 
+## Film merkt sich nichts
+
+Die meisten älteren Filmkameras zeichnen weder die Einstellungen noch das Datum auf. Was Sie später wissen möchten, muss beim Fotografieren notiert werden:
+
+- **In einem Notizbuch**, eine Zeile für jedes Foto: seine Nummer auf dem Film, die Blende und die Verschlusszeit.
+- **Mit dem Handy.** Ein Foto derselben Szene hält die Uhrzeit fest und auch den Ort, wenn das eingeschaltet ist. Eine Sprachnotiz geht ebenfalls.
+- **Auf dem Film selbst.** Ein erstes Foto von einer Karte mit dem Datum und dem Namen des Films verrät Ihnen später, welcher Film es ist.
+
+Ein Scan ist eine neue Datei mit eigenen Angaben. Ihr Datum kann der Tag des Scannens sein, und die darin genannte Kamera kann der Scanner sein. Der Exif-Standard hat zwei getrennte Felder: eines dafür, wann das ursprüngliche Bild entstand, und eines dafür, wann es als digitale Daten gespeichert wurde. Ein Beispiel für die Datierung von gescanntem Film gibt er nicht. Das erste Feld für den Tag der Aufnahme und das zweite für den Tag des Scans zu nutzen, ist also unsere Lesart.
+
 ## Was das kostet
 
 **Der Ort.** Ein zu Hause aufgenommenes Foto kann zur Wohnung führen. Sonys Anleitung warnt, dass beim Teilen von Dateien im Internet ein gespeicherter Ort für andere sichtbar werden kann.
@@ -51,3 +61,4 @@ Es wurde keine Studie dazu gefunden, ob man schneller fotografieren lernt, wenn 
 - Öffnen Sie zehn Fotos, die Ihnen gefallen, und schreiben Sie von jedem die Verschlusszeit auf.
 - Schicken Sie sich selbst ein Foto auf den Wegen, die Sie sonst zum Teilen nutzen. Sehen Sie nach, was in jeder Kopie noch gespeichert ist.
 - Prüfen Sie, ob in Ihrem letzten Foto von zu Hause ein Ort gespeichert ist.
+- Wenn Sie Scans von Film haben, öffnen Sie einen und sehen Sie nach, welches Datum und welche Kamera er nennt.

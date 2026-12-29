@@ -36,3 +36,12 @@ sources:
   - { name: "Long-exposure photography, Wikipedia", url: "https://en.wikipedia.org/wiki/Long-exposure_photography" }
   - { name: "Star trail, Wikipedia", url: "https://en.wikipedia.org/wiki/Star_trail" }
   - { name: "Neutral-density filter, Wikipedia", url: "https://en.wikipedia.org/wiki/Neutral-density_filter" }
+  - { name: "Planetary Society: night sky photography for beginners", url: "https://www.planetary.org/articles/night-sky-photography-for-beginners" }
+  - { name: "Google Arts & Culture, LIFE collection: Gjon Mili photographs Picasso drawing with light, 1949", url: "https://artsandculture.google.com/story/when-picasso-put-down-his-brushes-and-painted-with-light-instead/PgXRm8J028B8KQ?hl=en" }
+  - { name: "Nikon USA: painting with light", url: "https://www.nikonusa.com/en/learn-and-explore/a/tips-and-techniques/lighting-techniques-light-painting.html" }
+  - { name: "Canon Canada, 2025: light painting for beginners", url: "https://www.canon.ca/en/Articles/2025/beginner-guide-light-painting-photography" }
+  - { name: "Kodak Alaris, October 2021: Tri-X data sheet F-4017", url: "https://kodakprofessional.com/sites/default/files/wysiwyg/film/f4017_trix_320400.pdf" }
+  - { name: "Kodak Alaris, February 2016: T-MAX 400 data sheet F-4043", url: "https://kodakprofessional.com/sites/default/files/wysiwyg/pro/resources/f4043_TMax_400.pdf" }
+  - { name: "Fujifilm: Velvia 50 data sheet", url: "https://asset.fujifilm.com/www/uk/files/2019-09/3d88b84d7cbd43d8c3a32ca72d107ae4/films_velvia-50_datasheet_01.pdf" }
+  - { name: "Fujifilm: Provia 100F data sheet", url: "https://asset.fujifilm.com/www/uk/files/2019-09/4ca5dfc19ecbea6b26c635b5079d6ff3/films_provia-100f_datasheet_01.pdf" }
+  - { name: "Cao and others 2012, DxO Labs: response of film and sensors", url: "https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf" }

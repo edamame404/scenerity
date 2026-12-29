@@ -13,7 +13,7 @@ Są dwa rodzaje cieni:
 
 W środku cienia źródło światła jest całkowicie zasłonięte. Dookoła leży jaśniejsza granica, w której [zasłonięta jest tylko część źródła](https://van.physics.illinois.edu/ask/listing/2068) (półcień). Mrówka siedząca na tej granicy widziałaby obok liścia kawałek słońca.
 
-Im dalej rzecz jest od powierzchni, tym szersza ta granica. W pewnej odległości ciemny środek znika i zostaje tylko blada, rozmyta plama. W słońcu dzieje się to w odległości około 107 szerokości rzeczy, jak wynika z naszego obliczenia na podstawie wielkości słońca: trochę ponad 1 metr dla gałązki grubości 1 centymetra i prawie 11 metrów dla gałęzi grubości 10 centymetrów.
+Im dalej rzecz jest od powierzchni, tym szersza ta granica. Liczby dla słońca i lamp podaje artykuł [Światło twarde i miękkie](handbook:hard-and-soft-light). W pewnej odległości ciemny środek znika i zostaje tylko blada, rozmyta plama. W słońcu dzieje się to w odległości około 107 szerokości rzeczy, jak wynika z naszego obliczenia na podstawie wielkości słońca: trochę ponad 1 metr dla gałązki grubości 1 centymetra i prawie 11 metrów dla gałęzi grubości 10 centymetrów.
 
 [[borders]]
 
@@ -44,7 +44,7 @@ Na poziomej ziemi zależy to tylko od wysokości rzeczy i wysokości słońca. O
 - **10 stopni:** 5,7 wysokości
 - **5 stopni:** 11 wysokości
 
-Miarką jest twój własny cień: jeśli jest krótszy od ciebie, słońce stoi wyżej niż 45 stopni. Na ziemi, która opada w stronę przeciwną do słońca, cienie się wydłużają. Sama długość nie zdradza godziny, bo zależy też od daty i miejsca.
+Miarką jest twój własny cień: jeśli jest krótszy od ciebie, słońce stoi wyżej niż 45 stopni. Na ziemi, która opada w stronę przeciwną do słońca, cienie się wydłużają. Sama długość nie zdradza godziny, bo zależy też od daty i miejsca. Jak wysoko wznosi się słońce, opisuje artykuł o [świetle w ciągu dnia i nocy](handbook:time-of-day).
 
 ## Dlaczego cienie na dworze są niebieskawe
 
@@ -52,7 +52,7 @@ Rzecz zatrzymuje słońce, ale błękitne niebo nadal oświetla cień. [Jeden z 
 
 Przy ciepłych, nasłonecznionych miejscach cień [wydaje się jeszcze bardziej niebieski](https://opg.optica.org/ao/abstract.cfm?URI=AO-33-21-4719). Mimo to większość ludzi widzi taki cień jako bezbarwny, bo wzrok uwzględnia światło (z tej pracy przeczytano tylko streszczenie). Aparat ustawiony na światło dzienne tego nie koryguje. Wiele aparatów ma ustawienie dla cienia ([balans bieli](handbook:white-balance)), a to, ilu kelwinom odpowiada, zależy od producenta.
 
-Cień barwią też inne rzeczy. Wszystko, co stoi w pobliżu, może wysłać w niego światło we własnym kolorze. Gdy dwie lampy różnią się kolorem, każda oświetla cień, który powstaje od drugiej, i cienie [mają różne kolory](https://en.wikipedia.org/wiki/Shadow).
+Cień barwią też inne rzeczy. Wszystko, co stoi w pobliżu, może wysłać w niego [światło we własnym kolorze](handbook:light-direction). Gdy dwie lampy różnią się kolorem, każda oświetla cień, który powstaje od drugiej, i cienie [mają różne kolory](https://en.wikipedia.org/wiki/Shadow).
 
 ## Wzory i okrągłe plamki słońca
 

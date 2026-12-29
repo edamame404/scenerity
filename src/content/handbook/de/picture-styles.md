@@ -1,4 +1,4 @@
-## Was sind Bildstile?
+## Was sind Bildstile und Filmsimulationen?
 
 Die Kamera muss aus dem, was der Sensor aufgezeichnet hat, ein fertiges Bild machen. Ein Bildstil ist ein fertiges Rezept für Farbe, Kontrast und Schärfe. Die Kamera wendet es an, wenn sie ein JPEG speichert.
 
@@ -27,6 +27,12 @@ Die meisten Stile lassen sich anpassen. Üblich sind Regler für die Stärke der
 [[adjusted]]
 
 Manche Kameras bieten neben dem Stil weitere Effekte an. An der Fujifilm X-T5 erhält „Farbe Chrome-Effekt“ (Color Chrome Effect) mehr Abstufungen in sehr kräftigem Rot, Gelb und Grün. Der Körnungseffekt (Grain Effect) fügt Sprenkel wie bei Film hinzu, deren Stärke und Größe man wählen kann.
+
+## Filmnamen für digitale Looks
+
+Ein Filmname im Menü ist der Name eines Looks. Velvia ist auch ein echter Diafilm, den Fujifilm verkauft hat. Einen Film namens Classic Chrome gab es nie: [Fujifilm schreibt](https://www.fujifilm-x.com/en-gb/stories/film-simulation-classic-chrome/), dass dieser Look keinen vorhandenen Film nachbilden sollte und dass er auf die Stimmung von Dokumentarfotos und Zeitschriften zielt. Wie nahe die anderen Looks ihren Filmen kommen, wurde für diesen Artikel nicht geprüft.
+
+**Das Leuchten um Lampen.** Auf Film kann Licht, das von hinten zurückgeworfen wird, um helle Lampen einen Lichthof hinterlassen, auf Farbfilm oft einen roten ([Lichtschein durch den Film](handbook:lens-traits)). Ein Sensor erzeugt ihn nicht, und manche Bearbeitungsprogramme ahmen ihn nach. Ein [Mist-Filter](handbook:filters) streut das Licht auf andere Weise, vor dem Objektiv.
 
 ## Was das kostet
 

@@ -43,3 +43,5 @@ sources:
   - { name: "Apple: sharing a photo without its location", url: "https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web" }
   - { name: "MCL-JCI: a test of JPEG quality with more than 150 people", url: "https://mcl.usc.edu/mcl-jci-dataset" }
   - { name: "Jin and others 2016: how many steps of JPEG quality people see, 50 pictures", url: "https://mcl.usc.edu/wp-content/uploads/2015/11/2016_HVEI_paper_final_v5.pdf" }
+  - { name: "Instagram help: picture sizes and shapes", url: "https://help.instagram.com/1631821640426723" }
+  - { name: "IPTC 2019: which sites keep the notes in a photo", url: "https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/" }

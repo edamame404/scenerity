@@ -176,18 +176,18 @@
 			"term": "depth and layers"
 		},
 		"light-and-dark": {
+			"term": "high key and low key",
 			"title": "Tonal contrast in photography, high and low key",
-			"desc": "Tonal contrast is how far apart the lightest and darkest parts of a photo are. High key and low key, and how to see light and dark as simple shapes.",
-			"term": "high key and low key"
+			"desc": "High key and low key explained: how to see light and dark as simple shapes, how many stops lie between sun and shade, and which part keeps its detail."
 		},
 		"light-direction": {
 			"title": "Photography lighting angles: front, side, back",
-			"desc": "Front light shows colour, side light texture, backlight outlines. How the shadows in a photo tell you the lighting angle, and what each one costs.",
+			"desc": "Front, side, top, low and backlight, light sent back by walls and water, silhouettes step by step, and how to find the light in a finished photo.",
 			"term": "front, side and backlight"
 		},
 		"hard-and-soft-light": {
-			"title": "Hard vs soft light in photography, and shadows",
-			"desc": "Hard light gives shadows with sharp edges, soft light gives blurred ones or almost none. Why the size of the light matters, and ways to soften it."
+			"title": "Hard vs soft light in photography",
+			"desc": "Hard light gives shadows with sharp edges, soft light blurs them. Everyday lights from sun to window with numbers, and how light fades with distance."
 		},
 		"shadows": {
 			"title": "Shadows in photography: edge, length, colour",
@@ -195,7 +195,7 @@
 		},
 		"time-of-day": {
 			"title": "Golden hour, blue hour and midday in photography",
-			"desc": "How light changes from midday to golden hour, blue hour and night: shadow length, colour and brightness. Golden hour has no single definition.",
+			"desc": "How light changes from midday to golden hour, blue hour and night, how high the sun climbs by season, and how to look up where it will stand.",
 			"term": "golden hour, blue hour"
 		},
 		"colour-harmony": {

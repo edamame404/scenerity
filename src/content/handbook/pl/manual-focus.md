@@ -20,6 +20,8 @@ Pomaga to, gdy aparat ma kłopot z wyborem: w ciemności, przez płot lub szybę
 
 **Strzałki i dzielony obraz.** Niektóre aparaty pokazują, w którą stronę obracać. Inne dzielą środek podglądu na paski, które schodzą się w jedną całość, gdy ostrość jest ustawiona.
 
+**Podwójny obraz.** Niektóre aparaty na kliszę z osobnym okienkiem pokazują pośrodku podglądu mały drugi obraz (plamka dalmierza). Obracasz pierścień, aż oba obrazy nałożą się na siebie. To okienko opisuje artykuł [Wizjer: patrzenie przez aparat](handbook:viewfinders).
+
 [[helpers]]
 
 Niektóre aparaty potrafią też łączyć oba sposoby. Najpierw ostrość ustawia aparat, a ty poprawiasz ją pierścieniem, trzymając spust wciśnięty do połowy (DMF w Sony, AF+MF w Fujifilm).

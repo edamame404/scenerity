@@ -1,11 +1,13 @@
 ## Was ist ein Filter in der Fotografie?
 
-Ein Filter ist ein Stück Glas vor dem Objektiv. Er verändert das Licht, bevor es aufgezeichnet wird. Um farbiges Glas geht es unter [Schwarz-Weiß](handbook:black-and-white). Hier sind vier andere Arten:
+Ein Filter ist ein Stück Glas vor dem Objektiv. Er verändert das Licht, bevor es aufgezeichnet wird. Um gelbes, oranges, rotes und grünes Glas geht es unter [Schwarz-Weiß](handbook:black-and-white). Hier sind sechs andere Arten:
 
 - einer, der manche Spiegelungen abschwächt (Polfilter)
 - einer, der gleichmäßig dunkel ist (Graufilter, ND-Filter)
 - einer, der an einem Ende dunkel und am anderen klar ist (Grauverlaufsfilter)
 - einer, der um helle Stellen einen Lichtschein legt (Mist- oder Diffusionsfilter)
+- einer, der die Farbe des Lichts an einen Film anpasst (Konversionsfilter)
+- einer, der vor allem Licht durchlässt, das das Auge kaum oder gar nicht sieht (Infrarotfilter)
 
 ## Was sich ändert, wenn man einen verwendet
 
@@ -33,13 +35,23 @@ In dieser Zeit verwischt bewegtes Wasser, wie bei einer [Langzeitbelichtung](han
 
 **Mist-Filter.** Um Lampen und andere helle Stellen breitet sich Licht aus, und der Kontrast sinkt. Einer davon, Tiffen Black Pro-Mist, wird in Stärken von 1/8 bis 3 verkauft.
 
+**Konversionsfilter.** Ein Film ist für Tageslicht oder für Lampen gemacht, und mit dem blauen 80A lässt sich Tageslichtfilm unter Studiolampen verwenden. Er kostet etwa 1 2/3 Blendenstufen Licht. Eine Digitalkamera erledigt das mit dem [Weißabgleich](handbook:white-balance), dort stehen auch die Beispiele mit Film.
+
+## Infrarot und Ultraviolett
+
+Jenseits von Rot und Violett, den Enden dessen, was Menschen sehen, liegen infrarotes und ultraviolettes Licht. Ein Sensor reagiert auf beides ein wenig, deshalb setzen die Hersteller einen Filter davor, der es abhält. Wird dieser Filter ausgebaut, kann eine Kamera Infrarot bis etwa 1000 Nanometer aufzeichnen, weit über das rote Ende dessen hinaus, was Menschen sehen. Museen suchen mit solchen Kameras nach Zeichnungen unter der Malschicht.
+
+Es gibt auch Film, der weiter ins Rote hinein sieht. Der SFX 200 von Ilford reicht bis 740 Nanometer, und Ilford selbst unterscheidet ihn von echtem Infrarotfilm. Mit einem sehr dunklen Rotfilter kann ein blauer Himmel fast schwarz und grünes Laub fast weiß werden. Dieser Filter kostet 4 Stufen, und durch ihn scharf zu stellen ist fast unmöglich. Manche Objektive stellen rotes Licht außerdem in einer etwas anderen Entfernung scharf, und eine kleine Blendenöffnung hilft, das auszugleichen.
+
+**UV-Lampen.** Manche Materialien leuchten unter ihnen in sichtbaren Farben, und eine gewöhnliche Kamera mit einem Filter, der das Ultraviolett abhält, kann dieses Leuchten fotografieren. Die Seite der Stanford University zur Sicherheit in Laboren warnt, dass ultraviolettes Licht Augen und Haut schädigen kann. Die Anzeichen kommen oft erst Stunden später, und eine gewöhnliche Brille hält es vielleicht nicht ab. Welchen Schutz die Lampe verlangt, steht in ihrer Anleitung.
+
 ## Filter in der Kamera
 
 Manche Kameras ahmen einen Filter rechnerisch nach. Eine Kamera von OM System setzt mehrere Belichtungen so zusammen, dass sie wie ND2 bis ND128 wirken oder wie ein Grauverlaufsfilter mit 1 bis 3 Stufen. Der Sensor bekommt weiterhin das ganze Licht, sehr helle Dinge können also weiß werden, warnt das Handbuch der Kamera.
 
 ## Was das kostet
 
-- Ein Polfilter nimmt bis zu zwei Blendenstufen Licht weg. Das Foto braucht dann eine längere Zeit, eine weiter offene Blende oder einen höheren ISO-Wert.
+- Ein Polfilter nimmt bis zu zwei Blendenstufen Licht weg. Das Foto braucht dann eine längere Zeit, eine weiter geöffnete Blende oder einen höheren ISO-Wert.
 - Mit einem Weitwinkelobjektiv kann ein Polfilter den Himmel auf einer Seite hell und auf der anderen dunkel aussehen lassen.
 - Billige dunkle Filter können einen Farbstich erzeugen.
 - Ein dunkler Filter, dessen Stärke man durch Drehen ändert (variabler ND-Filter), besteht aus zwei Polfiltern und kostet etwas Bildqualität.

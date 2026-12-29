@@ -178,27 +178,27 @@
 			"term": "Vordergrund und Hintergrund"
 		},
 		"light-and-dark": {
+			"term": "High Key, Low Key",
 			"title": "High Key und Low Key in der Fotografie",
-			"desc": "High Key heißt überwiegend hell, Low Key überwiegend dunkel. Wie Sie die hellen und dunklen Bereiche eines Fotos als einfache Formen sehen können.",
-			"term": "High Key, Low Key"
+			"desc": "High Key heißt überwiegend hell, Low Key überwiegend dunkel. Wie viele Stufen zwischen Sonne und Schatten liegen und wo Einzelheiten erhalten bleiben."
 		},
 		"light-direction": {
+			"term": "Gegenlicht, Seitenlicht",
 			"title": "Lichtrichtungen im Foto: Gegenlicht, Seitenlicht",
-			"desc": "Licht von vorn zeigt Farbe, Seitenlicht zeigt Struktur, Gegenlicht ergibt Umrisse und leuchtende Ränder. Dazu Rembrandt- und Butterfly-Licht im Porträt.",
-			"term": "Gegenlicht, Seitenlicht"
+			"desc": "Frontlicht, Seitenlicht, Licht von oben und unten, Gegenlicht. Eine Silhouette Schritt für Schritt und wie Sie auf einem Foto sehen, woher das Licht kam."
 		},
 		"hard-and-soft-light": {
 			"title": "Hartes und weiches Licht in der Fotografie",
-			"desc": "Eine kleine oder ferne Lichtquelle gibt Schatten mit scharfen Rändern, eine große gibt weiches Licht. Womit sich hartes Licht weicher machen lässt."
+			"desc": "Hartes Licht gibt Schatten mit scharfen Rändern, weiches lässt sie verschwimmen. Alltagslicht von Sonne bis Fenster in Zahlen und was Entfernung ändert."
 		},
 		"shadows": {
 			"title": "Schatten in der Fotografie: Rand, Länge, Farbe",
 			"desc": "Schatten in der Fotografie: warum sie blasse Ränder haben und draußen bläulich wirken, wie lang sie werden und wie man sie aufhellt oder schwarz lässt."
 		},
 		"time-of-day": {
+			"term": "goldene und blaue Stunde",
 			"title": "Goldene und blaue Stunde in der Fotografie",
-			"desc": "Eine tiefe Sonne gibt lange Schatten und wärmere Farben. Für die goldene Stunde gibt es mehrere Definitionen. Dazu blaue Stunde, Mittag, Wolken und Nacht.",
-			"term": "goldene und blaue Stunde"
+			"desc": "Goldene und blaue Stunde, Mittag und Nacht: wie sich das Licht ändert, wie hoch die Sonne je nach Jahreszeit steigt und wo Sie ihren Stand nachschlagen."
 		},
 		"colour-harmony": {
 			"title": "Farbharmonie in der Fotografie: der Farbkreis",

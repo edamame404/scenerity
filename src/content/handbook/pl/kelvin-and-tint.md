@@ -40,7 +40,7 @@ Bracketing balansu bieli zapisuje kopie o różnych kolorach. Canon, Fujifilm i 
 
 ## Ta sama liczba w innym aparacie
 
-Ta sama liczba może dać różny wygląd w dwóch aparatach. Nie znaleziono testu, który porównywałby to bezpośrednio. Gotowe ustawienia rzeczywiście się różnią: cień to 7000 K w aparatach Canon, 7500 K w OM System i 8000 K w Nikonach.
+Ta sama liczba może dać różny wygląd w dwóch aparatach. Nie znaleziono testu, który porównywałby to bezpośrednio. Gotowe ustawienia rzeczywiście się różnią: cień to 7000 K w aparatach Canon, 7500 K w OM System i 8000 K w Nikonach. W jednym z aparatów Canon światło dzienne to około 5200 K, a ustawienie dla zwykłych żarówek około 3200 K.
 
 ## Co wykazały badania
 

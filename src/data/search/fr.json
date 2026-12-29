@@ -180,27 +180,27 @@
 			"term": "premier plan, arrière-plan"
 		},
 		"light-and-dark": {
+			"term": "high key, low key",
 			"title": "High key et low key en photo : clair et sombre",
-			"desc": "Une photo surtout claire est dite high key, une photo surtout sombre low key. Comment repérer les formes claires et sombres, et ce que change le contraste.",
-			"term": "high key, low key"
+			"desc": "High key et low key expliqués : voir le clair et le sombre comme des formes, compter les crans entre soleil et ombre, choisir ce qui garde ses détails."
 		},
 		"light-direction": {
+			"term": "contre-jour, lumière de côté",
 			"title": "Contre-jour, lumière de face ou de côté en photo",
-			"desc": "De face, la lumière montre la couleur, de côté la texture, et à contre-jour elle donne des silhouettes. Comment lire sa direction sur une photo.",
-			"term": "contre-jour, lumière de côté"
+			"desc": "Contre-jour, lumière de face, de côté, d’en haut ou d’en bas : ce que chacune montre, comment la retrouver sur une photo et réussir une silhouette."
 		},
 		"hard-and-soft-light": {
 			"title": "Lumière dure ou douce en photo : lire l’ombre",
-			"desc": "Une ombre au bord net, c’est une lumière dure ; une ombre qui s’efface, une lumière douce. D’où vient la différence, et comment adoucir une lumière dure."
+			"desc": "La lumière dure donne des ombres aux bords nets, la lumière douce les estompe. Du soleil à la fenêtre, en chiffres, et comment la lumière faiblit."
 		},
 		"shadows": {
 			"title": "Ombres en photographie : bord, longueur, couleur",
 			"desc": "Les ombres en photographie : leur bordure pâle, leur teinte bleutée dehors, leur longueur selon le soleil, et comment les éclaircir ou les laisser noires."
 		},
 		"time-of-day": {
-			"title": "Heure dorée, heure bleue en photo : définitions",
-			"desc": "L’heure dorée n’a pas de définition unique : selon l’outil, elle commence avec un soleil à 6 ou 10 degrés de hauteur. La lumière, du plein jour à la nuit.",
-			"term": "heure dorée, heure bleue"
+			"term": "heure dorée, heure bleue",
+			"title": "Heure dorée, heure bleue et midi en photo",
+			"desc": "Heure dorée et heure bleue : combien de temps elles durent, jusqu’où monte le soleil selon la saison, et comment trouver d’avance sa position."
 		},
 		"colour-harmony": {
 			"title": "Harmonie des couleurs en photo : que sait-on ?",

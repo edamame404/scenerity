@@ -8,11 +8,11 @@ Bei einem bewegten Motiv ist das anders: Dort verwischt das Motiv, und die unbew
 
 ## Was sich ändert, wenn man etwas verändert
 
-**Kürzere Zeit.** Es passt weniger Bewegung ins Foto. Eine alte Gewohnheit, die auch in Nikons eigenen Kursunterlagen steht, setzt eins geteilt durch die Brennweite an: etwa 1/50 Sekunde mit einem 50-mm-Objektiv, 1/300 mit einem 300-mm-Objektiv. Lange Brennweiten vergrößern die Szene und mit ihr die Verwacklung. Bei einer Kamera mit kleinerem Sensor nimmt man oft die auf Kleinbild bezogene Brennweite.
+**Kürzere Zeit.** Es passt weniger Bewegung ins Foto. Eine alte Gewohnheit, die auch in Nikons eigenen Kursunterlagen steht, setzt eins geteilt durch die Brennweite an (Kehrwertregel): etwa 1/50 Sekunde mit einem 50-mm-Objektiv, 1/300 mit einem 300-mm-Objektiv. Lange Brennweiten vergrößern die Szene und mit ihr die Verwacklung. Bei einer Kamera mit kleinerem Sensor nimmt man oft die auf Kleinbild bezogene Brennweite.
 
 **Bildstabilisator.** Teile des Objektivs oder der Sensor bewegen sich der Verwacklung entgegen (IS, VR, SteadyShot). Das erlaubt aus der Hand eine längere Zeit. Ein gehender Mensch bleibt so verwischt wie zuvor, denn ausgeglichen wird nur die Bewegung der Kamera.
 
-**Halt.** Ein Stativ, eine Wand, ein Tisch oder an den Körper gedrückte Ellbogen helfen. Auf dem Stativ lässt ein Selbstauslöser mit zwei Sekunden das Zittern abklingen, das Ihr Finger auslöst.
+**Halt.** Ein Stativ, eine Wand, ein Tisch oder an den Körper gedrückte Ellbogen helfen. Auf dem Stativ lässt ein Selbstauslöser mit zwei Sekunden das Zittern abklingen, das Ihr Finger auslöst. Wird die Mittelsäule ausgezogen, gewinnt das Stativ an Höhe und steht weniger ruhig. Eine Fotozeitschrift und der Stativhersteller Benro raten beide, zuerst die Beine auszuziehen, die dicksten Teile vor den dünnen.
 
 [[burners]]
 

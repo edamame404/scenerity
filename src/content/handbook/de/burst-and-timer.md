@@ -26,6 +26,24 @@ Auch eine Serie hat Lücken. Bei 12 Fotos pro Sekunde und 1/500 ist der Verschlu
 
 **Intervall.** Die Kamera macht alle paar Sekunden oder Minuten ein Foto, zum Beispiel von einer Blüte, die sich öffnet, oder von Wolken. Die Fotos lassen sich zu einem kurzen Film zusammensetzen (Zeitraffer). Ein fester Stand und ein voller Akku helfen.
 
+## Einen Zeitraffer aufnehmen
+
+Rechnen Sie von dem Film zurück, den Sie haben möchten. Ein Film zeigt oft 24 Bilder pro Sekunde, 10 Sekunden brauchen also 240 Fotos. Mit einem Foto alle 5 Sekunden dauert das 20 Minuten.
+
+**Der Abstand zwischen den Fotos.** Ein kurzer Abstand ergibt eine flüssigere Bewegung und mehr Dateien. In einer Anleitung von Nikon nahm ein Fotograf Wolken über Hügeln mit einem Foto pro Sekunde auf. Die Kamera war auf 900 Abstände eingestellt, das sind 15 Minuten.
+
+**Ein fertiger Film oder einzelne Fotos.** Manche Kameras setzen die Fotos selbst zusammen und behalten nur den Film. Bei der Intervallaufnahme bleibt jedes Foto erhalten, Sie können jedes bearbeiten und sie später am Computer zusammensetzen.
+
+**Wechselndes Licht.** Bei festen Einstellungen macht eine Wolke vor der Sonne einen Teil des Films dunkler. Bei automatischer Belichtung kann die Helligkeit von Foto zu Foto springen. Manche Kameras können das ausgleichen (bei Nikon auf Englisch „exposure smoothing“).
+
+## Erste Schritte beim Filmen
+
+Ein Video ist eine Reihe von Fotos, die schnell hintereinander gezeigt werden, oft 24, 25 oder 30 pro Sekunde (Bildrate). Jedes hat seine eigene [Verschlusszeit](handbook:shutter-speed), und die kann nicht länger sein als sein Anteil an der Sekunde.
+
+Im Kino ist es üblich, den Verschluss für die Hälfte dieses Anteils offen zu halten (Verschlusswinkel oder Shutter Angle von 180 Grad). Bei 24 Bildern pro Sekunde ist das etwa 1/48, und viele Kameras bieten 1/50 an. Der Kamerahersteller RED schreibt, dass Bewegung mit einer längeren Zeit verwischter und mit einer kürzeren abgehackter wirkt.
+
+Bei Sonnenschein lässt 1/50 viel Licht herein. Eine kleinere Öffnung, ein niedrigerer ISO-Wert oder ein dunkler [Filter vor dem Objektiv (Graufilter, ND)](handbook:filters) kann das ausgleichen.
+
 ## Was das kostet
 
 - Fünf Sekunden mit 12 Fotos pro Sekunde ergeben 60 Dateien, die Sie durchsehen müssen.
@@ -44,3 +62,4 @@ Fotos, die eine fremde Person ausgesucht hatte, machten einen günstigeren Eindr
 - Fotografieren Sie jemanden beim Springen, fünfmal mit einem einzelnen Foto und fünfmal mit einer Serie. Vergleichen Sie, wie hoch die Person jeweils zu sehen ist.
 - Machen Sie eine Serie von zehn Porträts. Suchen Sie eines aus. Lassen Sie dann die porträtierte Person und jemanden aus Ihrem Freundeskreis auswählen, ohne Ihre Wahl zu verraten.
 - Stellen Sie die Kamera auf einen Tisch am Fenster und machen Sie eine Stunde lang jede Minute ein Foto.
+- Filmen Sie jemanden, der vorbeigeht, zehn Sekunden lang mit 1/50 und dann mit 1/500. Sehen Sie sich von beiden ein angehaltenes Bild an und lassen Sie dann beide laufen.

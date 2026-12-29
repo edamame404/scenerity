@@ -30,6 +30,7 @@ La taille à laquelle une chose est enregistrée peut s’écrire avec un nombre
 - De la lumière. De très près, il en arrive moins sur le capteur. L’ouverture maximale de ce même 105 mm est de f/2,8 pour les choses éloignées et de f/4,5 à la distance la plus courte.
 - Une ouverture plus petite rend la tranche nette plus profonde. Elle demande aussi un temps de pose plus long ou une sensibilité ISO plus élevée.
 - L’appareil ou votre main peut faire de l’ombre sur le sujet.
+- Sur un appareil à fenêtre séparée, la fenêtre et l’objectif voient des images légèrement différentes (parallaxe). Plus le sujet est proche, plus l’écart est grand : les bords de la photo peuvent donc tomber ailleurs que là où vous les aviez vus. Voir l’article sur le [viseur](handbook:viewfinders).
 - On peut réunir plusieurs photos dont la mise au point est faite à des distances différentes (focus stacking), mais tout ce qui bouge entre elles peut laisser des traces. L’article [Plusieurs vues en une seule image](handbook:several-frames) en dit plus.
 
 ## Ce que l’on en sait

@@ -24,6 +24,14 @@ Most electronic shutters read the sensor row by row (rolling shutter), so the to
 
 A shorter [shutter time](handbook:shutter-speed) makes each row sharper, but the bend stays.
 
+## A shutter inside the lens
+
+In some cameras the mechanical shutter sits in the lens, usually beside the aperture (leaf shutter). Thin blades open from the middle outwards and close again. Fujifilm's X100 models have one, and so do Hasselblad's lenses for its X cameras.
+
+**With flash.** The whole picture is open at once, so no moving slit can leave a dark band. Hasselblad says that flash works at all speeds of its lens shutters. With curtains there is a limit, 1/180 or 1/250 on most Fujifilm X cameras ([flash](handbook:flash)). At the very shortest times the blades may close before a long flash has ended, and part of its light is lost.
+
+**What else differs.** It is quiet and hardly shakes the camera. The shortest time is usually longer than with curtains: about 1/500 on many older lenses, 1/2000 or 1/4000 on Hasselblad's. On some lenses it gets longer still when the aperture is wide open. If lenses can be changed, each one needs a shutter of its own, which adds size and price.
+
 ## Stripes under lamps
 
 Many lamps get brighter and darker 100 or 120 times a second (flicker). An electronic shutter can record some rows in a bright moment and others in a dark one (stripes). With a reading time of 1/30 of a second and 100 flickers a second, about three dark stripes fit into the photo. A mechanical shutter at short times can also give uneven brightness. No photo here is known to show this.

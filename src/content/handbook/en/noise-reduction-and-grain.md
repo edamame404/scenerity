@@ -9,6 +9,16 @@ There are two kinds, and programs often have a slider for each:
 
 [[strong]]
 
+## How grain differs from noise
+
+The close view above comes from a photo taken with a film camera, the Olympus OM-1n, so its specks began as grain. At this size single clumps cannot be made out.
+
+**Grain** comes from silver crystals of different sizes, which lie in the film in clusters. What happens at one point is tied to the points beside it. More about the crystals is in [how film works](handbook:how-film-works).
+
+**Noise** starts separately in each pixel, so one pixel does not tell anything about the next. The program that turns the recording into a picture changes this pattern, and in a finished photo the specks may have spread too. [Engineers at DxO Labs](https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf) write that softened pixel noise can look similar to grain.
+
+In the same paper, from 2012, they measured several films and digital cameras. Even areas looked much grainier on film than on a digital sensor, also without noise reduction. DxO makes photo software and tests cameras.
+
 ## What changes when you change it
 
 **More smoothing** (noise reduction) makes skies, walls and shadows even. A program has to guess which small spots are noise and which belong to the scene. Feathers, grass and hair look much like noise to it.

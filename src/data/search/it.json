@@ -175,27 +175,27 @@
 			"term": "profondità nelle foto"
 		},
 		"light-and-dark": {
-			"title": "High key e low key in fotografia: chiaro e scuro",
-			"desc": "High key è una foto quasi tutta chiara, low key una foto quasi tutta scura. Come vedere le zone chiare e scure come forme, e che cosa fa il contrasto.",
-			"term": "high key e low key"
+			"term": "high key e low key",
+			"title": "High key e low key: il contrasto dei toni",
+			"desc": "High key e low key in fotografia: come vedere chiaro e scuro come forme, quanti stop separano sole e ombra e quale parte della foto conserva i dettagli."
 		},
 		"light-direction": {
-			"title": "Direzione della luce in fotografia e controluce",
-			"desc": "La direzione della luce cambia una foto: di fronte mostra i colori, di lato la trama delle superfici, in controluce dà sagome e bordi luminosi.",
-			"term": "controluce, luce laterale"
+			"term": "controluce, luce laterale",
+			"title": "Direzione della luce: controluce, luce laterale",
+			"desc": "Controluce, luce frontale, laterale, dall’alto e dal basso: come fare una silhouette passo per passo e come trovare da dove viene la luce in una foto."
 		},
 		"hard-and-soft-light": {
-			"title": "Luce dura e luce morbida: differenza e ombre",
-			"desc": "La differenza tra luce dura e luce morbida si vede dal bordo delle ombre. Dipende da quanto appare grande la luce: una lampadina, una finestra, il cielo."
+			"title": "Luce dura e luce morbida in fotografia",
+			"desc": "Luce dura e luce morbida: la prima dà ombre nette, la seconda le sfuma. Le luci di ogni giorno in numeri e quanto la luce cala con la distanza."
 		},
 		"shadows": {
 			"title": "Ombre in fotografia: bordo, lunghezza, colore",
 			"desc": "Ombre in fotografia: perché hanno un bordo chiaro, perché all’aperto sembrano azzurre, quanto sono lunghe e come schiarirle o lasciarle nere."
 		},
 		"time-of-day": {
-			"title": "Ora d’oro e ora blu in fotografia: quando sono",
-			"desc": "Ora d’oro e ora blu in fotografia: le altezze del sole che le definiscono, su cui gli strumenti non concordano. E la luce a sole alto, nuvolosa o di notte.",
-			"term": "ora d’oro, ora blu"
+			"term": "ora d’oro, ora blu",
+			"title": "Ora d’oro, ora blu e mezzogiorno in fotografia",
+			"desc": "Ora d’oro e ora blu in fotografia: come cambia la luce da mezzogiorno alla notte, quanto sale il sole nelle stagioni e come sapere dove si troverà."
 		},
 		"colour-harmony": {
 			"title": "Colori complementari nelle foto: ruota e armonia",

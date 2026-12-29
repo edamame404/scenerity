@@ -1,6 +1,6 @@
-## Co to są tryby autofokusa
+## Czym są tryby autofokusa AF-S i AF-C
 
-Gdy wciskasz spust migawki do połowy, aparat mierzy odległość do głównego motywu i odpowiednio przesuwa soczewki w obiektywie. Tryb ustawiania ostrości (tryb autofokusa) mówi, co dzieje się potem.
+Gdy wciskasz spust migawki do połowy, aparat ustala, przy jakim położeniu obiektywu główny motyw będzie ostry, i przesuwa go tam (autofokus, AF). Tryb autofokusa mówi, co dzieje się potem.
 
 - **Ustaw raz.** Aparat ustawia ostrość i trzyma tę odległość, dopóki spust jest wciśnięty do połowy. Zwykle nazywa się to AF-S, u Canona One-Shot.
 - **Śledź dalej.** Aparat wciąż poprawia ostrość, gdy odległość się zmienia. To AF-C, u Canona Servo.
@@ -17,6 +17,16 @@ Gdy wciskasz spust migawki do połowy, aparat mierzy odległość do głównego 
 Liczy się też kierunek. Ktoś, kto idzie w poprzek kadru, pozostaje prawie w tej samej odległości. Ktoś, kto idzie w twoją stronę, już nie.
 
 [[runner]]
+
+## Jak aparat znajduje ostrość
+
+**Porównywanie dwóch widoków** (detekcja fazy). Światło, które przechodzi przez przeciwległe brzegi obiektywu, daje dwa trochę różne widoki. Gdy się nie pokrywają, ich przesunięcie mówi aparatowi, w którą stronę i mniej więcej jak daleko przesunąć obiektyw. Lustrzanki (SLR) mają do tego osobny czujnik. Wiele aparatów bez lustra robi to za pomocą pikseli na samej matrycy.
+
+**Szukanie najostrzejszych krawędzi** (detekcja kontrastu). Aparat przesuwa obiektyw i sprawdza, jak mocno różnią się miejsca jasne i ciemne. Jeden obraz nie pokazuje, w którą stronę iść, więc obiektyw mija najostrzejszy punkt i wraca. Możesz wtedy zobaczyć, jak obraz robi się miękki i znów ostry (polowanie na ostrość, hunting). Motyw w ruchu trudniej w ten sposób śledzić.
+
+**Jedno i drugie** (autofokus hybrydowy). Dwa widoki doprowadzają obiektyw w pobliże, a resztę ustalają krawędzie.
+
+Oba sposoby potrzebują jakichś szczegółów, a gładka ściana daje ich niewiele.
 
 ## Dwa dodatkowe wybory
 
@@ -46,4 +56,5 @@ Opisy pochodzą z instrukcji producentów, które mówią, do czego stworzono ka
 
 - Poproś kogoś, żeby szedł w twoją stronę. Zrób po dziesięć zdjęć w każdym trybie i policz te, na których oczy są ostre.
 - Ustaw raz ostrość na kubek, trzymaj spust wciśnięty do połowy i zrób krok w tył. Obejrzyj kubek na zdjęciu.
+- Skieruj aparat na gładką ścianę, potem na krawędź drzwi i za każdym razem wciśnij spust do połowy. Zobacz, czy obraz robi się miękki, zanim stanie się ostry.
 - Przez jeden spacer ustawiaj ostrość tylko tylnym przyciskiem. Potem poszukaj zdjęć, przy których zdarzyło ci się o nim zapomnieć.

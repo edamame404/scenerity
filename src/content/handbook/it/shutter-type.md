@@ -1,6 +1,6 @@
 ## Che cosa sono l’otturatore meccanico e quello elettronico
 
-L’otturatore fa iniziare e finire la registrazione della luce. Una fotocamera può offrirne diversi tipi.
+L’otturatore fa iniziare e finire la registrazione della luce. Una fotocamera può offrirne diversi tipi, ognuno con i suoi pro e i suoi contro.
 
 - **Meccanico.** Davanti al sensore si aprono e si chiudono delle tendine.
 - **Prima tendina elettronica.** Il sensore comincia la foto da solo, e una tendina vera la conclude.
@@ -14,7 +14,7 @@ La maggior parte degli otturatori elettronici legge il sensore riga per riga (ro
 
 **Suono e vibrazioni.** L’otturatore elettronico può essere silenzioso, e nessuna tendina fa vibrare la fotocamera. La prima tendina elettronica si sente, ma [fa vibrare la fotocamera](handbook:camera-shake) meno dell’otturatore meccanico.
 
-**Il tempo più breve.** Sulle cinque fotocamere controllate per questo articolo, l’otturatore meccanico si ferma a 1/8000 di secondo. Lo stesso vale per quello elettronico sulla Panasonic S5II e sulla Sony A7 IV. Arriva invece a 1/16000 sulla Canon R6 Mark II e sulla Nikon Z6III, e a 1/32000 sulla Fujifilm X-T3.
+**Il tempo più breve.** Sulle cinque fotocamere controllate per questo articolo, l’otturatore meccanico si ferma a 1/8000 di secondo. Lo stesso vale per quello elettronico sulla Panasonic S5II e sulla Sony A7 IV. Arriva invece a 1/16000 sulla Canon EOS R6 Mark II e sulla Nikon Z6III, e a 1/32000 sulla Fujifilm X-T3.
 
 **Le cose in movimento.** Mentre le righe vengono lette, un soggetto veloce continua a spostarsi, perciò può apparire inclinato, allungato o piegato. Anche un edificio fermo può apparire inclinato, se la fotocamera sta girando.
 
@@ -23,6 +23,14 @@ La maggior parte degli otturatori elettronici legge il sensore riga per riga (ro
 [[blades]]
 
 Un [tempo di scatto](handbook:shutter-speed) più breve rende più nitida ogni riga, ma la deformazione resta.
+
+## Un otturatore dentro l’obiettivo
+
+In alcune fotocamere l’otturatore meccanico sta nell’obiettivo, di solito accanto al diaframma (otturatore centrale, in inglese leaf shutter). Lamelle sottili si aprono dal centro verso l’esterno e si richiudono. Ce l’hanno i modelli X100 di Fujifilm, e anche gli obiettivi di Hasselblad per le sue fotocamere X.
+
+**Con il flash.** Tutta l’immagine è scoperta nello stesso momento, quindi non c’è una fessura in movimento che possa lasciare una fascia scura. Hasselblad dice che il flash funziona con tutti i tempi dei suoi otturatori nell’obiettivo. Con le tendine c’è un limite, 1/180 o 1/250 sulla maggior parte delle fotocamere Fujifilm X ([flash](handbook:flash)). Con i tempi più brevi in assoluto le lamelle possono chiudersi prima che un lampo lungo sia finito, e una parte della sua luce va persa.
+
+**Che cos’altro è diverso.** È silenzioso e quasi non fa vibrare la fotocamera. Il tempo più breve è di solito più lungo che con le tendine: circa 1/500 su molti obiettivi vecchi, 1/2000 o 1/4000 su quelli di Hasselblad. Su alcuni obiettivi si allunga ancora a tutta apertura. Se gli obiettivi si possono cambiare, ognuno ha bisogno di un otturatore suo, e questo aggiunge ingombro e costo.
 
 ## Strisce sotto le lampade
 

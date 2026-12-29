@@ -1,5 +1,5 @@
 {
-	"_source": "673603736214",
+	"_source": "2af5323ebdbe",
 	"title": "O que a lente acrescenta",
 	"summary": "Uma lente pode curvar linhas retas, escurecer os cantos, acrescentar contornos coloridos ou flare. As correções tiram uma parte disso e podem custar detalhes ou acrescentar ruído.",
 	"figures.corners.caption": "Luminosidade do céu nos três pontos, de 0 a 100: 80 à esquerda, 97 no meio, 78 à direita. Uma queda parecida dos dois lados combina com o efeito de uma lente. A foto, sozinha, não exclui a própria luz do céu, a digitalização do filme ou um trabalho posterior.",
@@ -21,5 +21,13 @@
 	"figures.flare.steps.2.label": "Forma com cantos",
 	"figures.flare.steps.2.alt": "A forma da borda direita, ampliada e clareada. O contorno dela é feito de lados curtos, quase retos, que se encontram em cantos pouco marcados.",
 	"figures.flare.edit": "a segunda e a terceira etapa são recortes da foto, e a terceira também foi clareada.",
-	"figures.flare.caption": "Flare registrado pela câmera, com o sol baixo na borda de cima."
+	"figures.flare.caption": "Flare registrado pela câmera, com o sol baixo na borda de cima.",
+	"figures.halation.steps.0.label": "Foto inteira",
+	"figures.halation.steps.0.alt": "Uma igreja iluminada por holofotes à noite. Três retângulos marcam lâmpadas: uma grande na frente da cúpula e duas pequenas perto de uma coluna iluminada na borda esquerda.",
+	"figures.halation.steps.0.note": "Os retângulos marcam três lâmpadas com áreas escuras em volta.",
+	"figures.halation.steps.1.label": "Duas lâmpadas pequenas",
+	"figures.halation.steps.1.alt": "As duas lâmpadas pequenas ampliadas. Cada uma tem o meio branco e uma borda fina avermelhada que se desfaz no escuro, e a de cima tem raios fracos à esquerda.",
+	"figures.halation.steps.1.note": "Cada lâmpada tem uma borda avermelhada.",
+	"figures.halation.edit": "a segunda etapa é um recorte da foto.",
+	"figures.halation.caption": "Lâmpadas em filme colorido. Uma borda avermelhada combina com um halo vindo do filme. A foto, sozinha, não permite separá-lo do efeito da lente, da cor das lâmpadas ou da digitalização."
 }

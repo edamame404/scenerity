@@ -20,6 +20,8 @@ This helps when the camera has trouble choosing: in the dark, through a fence or
 
 **Arrows and split pictures.** Some cameras show which way to turn. Others split the middle of the view into strips that line up when the focus fits.
 
+**A double image.** Some film cameras with a separate window show a small second image in the middle of the view (rangefinder patch). You turn the ring until the two images lie on top of each other. [Viewfinders](handbook:viewfinders) describes this window.
+
 [[helpers]]
 
 Some cameras can also mix the two ways. The camera focuses first, and you correct with the ring while the button is halfway down (DMF at Sony, AF+MF at Fujifilm).

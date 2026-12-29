@@ -1,4 +1,5 @@
 {
+	"_source": "e8a6cd26bab0",
 	"title": "Balance des blancs",
 	"summary": "La lumière d’une lampe, celle du soleil et celle de l’ombre ont des couleurs différentes. La balance des blancs indique à l’appareil laquelle traiter comme blanche.",
 	"figures.house.steps.0.label": "Telle qu’enregistrée",
@@ -11,6 +12,5 @@
 	"figures.house.steps.2.alt": "La même maison, plus froide. Le mur et le ciel sont bleus, et les conduits de la cheminée sont toujours orange.",
 	"figures.house.steps.2.note": "Balance des blancs à 4000 K. Le mur et le ciel deviennent bleus. Les conduits de la cheminée restent orange.",
 	"figures.house.caption": "Un même fichier RAW développé trois fois. Seule la balance des blancs diffère, et toutes les couleurs se décalent ensemble, celles du ciel comme celles du mur. Les couleurs sont ici celles du logiciel : un JPEG de l’appareil aurait un autre aspect.",
-	"figures.lamp.caption": "L’orange remplit cette photo. L’image seule ne dit pas quelle part vient de l’ampoule, des abat-jour, du plafond ou de la façon dont la photo a été traitée.",
-	"_source": "2aa8bddabf08"
+	"figures.lamp.caption": "L’orange remplit cette photo. L’image seule ne dit pas quelle part vient de l’ampoule, des abat-jour, du plafond ou de la façon dont la photo a été traitée."
 }

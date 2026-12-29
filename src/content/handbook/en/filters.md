@@ -1,11 +1,13 @@
 ## What is a lens filter?
 
-A filter is a piece of glass in front of the lens. It changes the light before it is recorded. Coloured glass is described in [black and white](handbook:black-and-white). Here are four other kinds:
+A filter is a piece of glass in front of the lens. It changes the light before it is recorded. Yellow, orange, red and green glass is described in [black and white](handbook:black-and-white). Here are six other kinds:
 
 - one that cuts some reflections (polariser)
 - one that is evenly dark (neutral density, ND)
 - one that is dark at one end and clear at the other (graduated filter)
 - one that spreads a glow around bright spots (mist or diffusion filter)
+- one that fits the colour of the light to a film (conversion filter)
+- one that lets through mainly light the eye hardly sees or does not see (infrared filter)
 
 ## What changes when you use one
 
@@ -32,6 +34,16 @@ In that time moving water blurs, as in a [long exposure](handbook:long-exposure)
 [[valley]]
 
 **Mist filter.** Light spreads around lamps and other bright spots, and contrast falls. One of them, Tiffen Black Pro-Mist, is sold in strengths from 1/8 to 3.
+
+**Conversion filter.** A film is made for daylight or for lamps, and the blue 80A lets daylight film be used under studio lamps. It costs about 1 2/3 stops of light. A digital camera does this with [white balance](handbook:white-balance), where the film examples are.
+
+## Infrared and ultraviolet
+
+Beyond the red and the violet that people see lie infrared and ultraviolet light. A sensor reacts to a little of both, so makers put a filter over it that blocks them. When that filter is taken out, a camera can record infrared up to about 1000 nanometres, well past the red end of what people see. Museums use such cameras to look for drawings under paint.
+
+There is also film that sees further into the red. Ilford's SFX 200 reaches 740 nanometres, which Ilford itself sets apart from true infrared film. With a very deep red filter a blue sky can turn almost black and green leaves almost white. That filter costs 4 stops, and it is almost impossible to focus through. Some lenses also focus red light at a slightly different distance, and a small aperture helps to cover this.
+
+**Ultraviolet lamps.** Some materials glow in visible colours under them, and an ordinary camera with a filter that keeps out the ultraviolet can photograph the glow. Stanford University's safety page for laboratories warns that ultraviolet light can harm eyes and skin. The signs often come hours later, and ordinary glasses may not stop it. The lamp's own instructions say what protection it needs.
 
 ## Filters inside the camera
 

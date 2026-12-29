@@ -1,4 +1,4 @@
-## O que é um estilo de imagem
+## O que são estilos de imagem e simulações de filme
 
 A câmera precisa transformar em imagem pronta aquilo que o sensor registrou. Um estilo de imagem é uma receita pronta de cor, contraste e nitidez. A câmera a aplica quando salva um JPEG.
 
@@ -27,6 +27,12 @@ A maioria dos estilos pode ser ajustada. Os controles mais comuns são a força 
 [[adjusted]]
 
 Algumas câmeras acrescentam efeitos além do estilo. Na Fujifilm X-T5, o Color Chrome Effect conserva mais nuances em vermelhos, amarelos e verdes muito fortes. O Grain Effect acrescenta pontinhos como os do filme, com escolha de força e tamanho.
+
+## Nomes de filme em aparências digitais
+
+Um nome de filme em um menu é o nome de uma aparência. Velvia é também um filme de slides de verdade, que a Fujifilm já vendeu. O Classic Chrome nunca foi um filme: [a Fujifilm diz](https://www.fujifilm-x.com/en-gb/stories/film-simulation-classic-chrome/) que ele não foi criado para reproduzir um filme existente e que busca o clima das fotos documentais e das revistas. Não foi verificado para este artigo o quanto as outras aparências chegam perto dos filmes que lhes dão nome.
+
+**O brilho em volta das lâmpadas.** No filme, a luz que bate na parte de trás e volta pode deixar um halo em volta de lâmpadas fortes, muitas vezes vermelho no filme colorido ([brilho que vem do filme](handbook:lens-traits)). Um sensor não o produz, e alguns programas de edição o imitam. Um [filtro mist](handbook:filters) espalha a luz de outro jeito, na frente da lente.
 
 ## O que isso custa
 

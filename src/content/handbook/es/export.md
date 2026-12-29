@@ -24,7 +24,7 @@ El mismo número da archivos distintos con fotos distintas.
 
 **El color.** Muchas pantallas están preparadas para la gama de colores sRGB. Un archivo guardado en [un espacio de color más amplio](handbook:colour-space) puede verse distinto en un programa que no lo tenga en cuenta.
 
-## El tamaño en papel
+## Resolución y tamaño en papel
 
 La resolución para imprimir se da en píxeles por pulgada (ppp, a menudo llamados dpi) y relaciona el tamaño en papel con los píxeles. Divide los píxeles entre ese número y tendrás las pulgadas. Una foto de 3000 píxeles de ancho da 10 pulgadas, unos 25 cm, a 300 por pulgada. A 150 da 20 pulgadas, unos 51 cm.
 
@@ -38,11 +38,27 @@ Una pantalla emite luz, y el papel solo la refleja. Si la pantalla está muy bri
 
 [[darker]]
 
+## Qué hacen con un archivo los sitios para compartir
+
+Un sitio puede hacer su propia copia de lo que envías. La página de ayuda de Instagram, leída en diciembre de 2026, dice que las fotos de más de 1080 píxeles de ancho se reducen a ese ancho y que las de menos de 320 se amplían a 320. Un formato más ancho que 1,91:1 o más alto que 3:4 se recorta. Una foto de 6000 por 4000 píxeles se queda en 1080 por 720, alrededor del 3 % de sus píxeles.
+
+Si haces tú la copia pequeña y el recorte, ves el resultado antes que los demás.
+
+Los datos de dentro del archivo también pueden perderse. En [una prueba de 2019](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/), a las copias guardadas desde Twitter no les quedaba ninguno, y Facebook conservaba unos pocos sobre los derechos. Dropbox y Google Drive entregaban el archivo original. Los sitios cambian, así que hoy puede ser distinto.
+
+## Maneras de mostrar tus fotos
+
+- **En un sitio para compartir** ya hay gente. El sitio decide el tamaño y, a menudo, el orden en que se ven las fotos.
+- **En un sitio propio** eliges el tamaño, el orden y las palabras. Lo mantienes tú, y la gente tiene que encontrarlo.
+- **Una copia en papel, un libro o una pared** tienen un tamaño y un orden fijos. Los ve menos gente, y la luz de la habitación influye. Consulta [Encargar una copia en papel](handbook:getting-a-print).
+
+Varias fotos que se muestran juntas también influyen unas en otras, y de eso trata [Hacer una serie](handbook:making-a-series).
+
 ## Lo que cuesta
 
 - El detalle perdido en una copia pequeña o muy comprimida no vuelve al ampliarla.
 - Cada vez que se guarda de nuevo un JPEG puede perderse un poco más. Un archivo grande tarda más en enviarse y en abrirse.
-- El lugar donde se hizo la foto puede viajar dentro del archivo, en sus [metadatos](handbook:photo-data). Un iPhone lo incluye cuando compartes una foto, a no ser que desactives Ubicación en Opciones.
+- El lugar donde se hizo la foto puede viajar dentro del archivo, en sus [metadatos EXIF](handbook:photo-data). Un iPhone lo incluye cuando compartes una foto, a no ser que desactives Ubicación en Opciones.
 
 ## Qué encontraron los estudios
 

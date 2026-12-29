@@ -13,7 +13,7 @@ Há dois tipos:
 
 No meio de uma sombra, a fonte de luz fica totalmente coberta. Em volta há uma borda mais pálida, onde [só uma parte da fonte está coberta](https://van.physics.illinois.edu/ask/listing/2068) (penumbra). Uma formiga parada nessa borda veria um pedaço do sol ao lado da folha.
 
-Quanto mais longe a coisa está da superfície, mais larga é a borda. A certa distância, o meio escuro desaparece, e sobra só um borrão pálido. À luz do sol, isso acontece a cerca de 107 vezes a largura da coisa, pelo nosso cálculo a partir do tamanho do sol: pouco mais de 1 metro para um raminho de 1 centímetro de espessura e quase 11 metros para um galho de 10 centímetros.
+Quanto mais longe a coisa está da superfície, mais larga é a borda. Os números para o sol e para as lâmpadas estão em [luz dura e luz suave](handbook:hard-and-soft-light). A certa distância, o meio escuro desaparece, e sobra só um borrão pálido. À luz do sol, isso acontece a cerca de 107 vezes a largura da coisa, pelo nosso cálculo a partir do tamanho do sol: pouco mais de 1 metro para um raminho de 1 centímetro de espessura e quase 11 metros para um galho de 10 centímetros.
 
 [[borders]]
 
@@ -44,7 +44,7 @@ Em chão plano, isso depende só da altura da coisa e da altura do sol. Para sab
 - **10 graus:** 5,7
 - **5 graus:** 11
 
-A sua própria sombra serve de medida: se ela é mais curta que você, o sol está acima de 45 graus. Em um chão que desce para o lado oposto ao do sol, as sombras ficam mais longas. O comprimento sozinho não dá a hora, porque depende também da data e do lugar.
+A sua própria sombra serve de medida: se ela é mais curta que você, o sol está acima de 45 graus. Em um chão que desce para o lado oposto ao do sol, as sombras ficam mais longas. O comprimento sozinho não dá a hora, porque depende também da data e do lugar. Até que altura o sol sobe está em [a luz ao longo do dia e da noite](handbook:time-of-day).
 
 ## Por que as sombras ao ar livre são azuladas?
 
@@ -52,7 +52,7 @@ A coisa barra o sol, mas o céu azul continua iluminando a sombra. [Um fabricant
 
 Partes quentes ao sol, ao lado de uma sombra, fazem com que ela [pareça ainda mais azul](https://opg.optica.org/ao/abstract.cfm?URI=AO-33-21-4719). Mesmo assim, a maioria das pessoas vê uma sombra dessas como se não tivesse cor, porque a visão corrige a luz (só o resumo desse trabalho foi lido). Uma câmera ajustada para luz do dia não faz essa correção. Muitas câmeras têm um ajuste para sombra ([balanço de brancos](handbook:white-balance)), e o valor em kelvin que ele representa varia de um fabricante para outro.
 
-Outras coisas também dão cor a uma sombra. O que está por perto pode mandar para dentro dela luz da sua própria cor. Quando duas lâmpadas têm cores diferentes, cada uma ilumina a sombra da outra, e as sombras [têm cores diferentes](https://en.wikipedia.org/wiki/Shadow).
+Outras coisas também dão cor a uma sombra. O que está por perto pode mandar para dentro dela [luz da sua própria cor](handbook:light-direction). Quando duas lâmpadas têm cores diferentes, cada uma ilumina a sombra da outra, e as sombras [têm cores diferentes](https://en.wikipedia.org/wiki/Shadow).
 
 ## Padrões e manchas redondas de sol
 

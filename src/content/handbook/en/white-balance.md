@@ -29,6 +29,13 @@ Under lamps, an exact correction can take away the golden colour of the evening.
 
 In automatic mode, photos of the same place may differ in colour. A preset or a number stays the same from frame to frame. Some cameras can also lock the automatic value. On the Sony A7 IV it can hold while the shutter button is pressed halfway and during a burst.
 
+## On film
+
+A film has no such setting. The light it treats as white is fixed when it is made, for daylight or for lamps ([choosing a film](handbook:choosing-a-film)). To use it in the other light, people put a coloured [filter](handbook:filters) on the lens:
+
+- **Daylight film under lamps.** Fujifilm's sheet for the slide film Velvia 50 asks for a blue filter (80A) under studio lamps of 3200 K and 1 2/3 stops more light. Ordinary room lamps need a second bluish filter, and 2 stops in total.
+- **Lamp film in daylight.** CineStill's 800T is made for lamps of 3200 K. It can be used in daylight too, and the colours corrected later. The maker says an orange filter (85) can help to warm the picture. This filter also takes some light.
+
 ## What it costs
 
 - One setting fits one light. With [a lamp and a window in the same frame](handbook:mixed-light), at least one of them can keep a cast.

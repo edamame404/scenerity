@@ -40,7 +40,7 @@ Il bracketing del bilanciamento del bianco salva copie con colori diversi. Canon
 
 ## Lo stesso numero su un’altra fotocamera
 
-Lo stesso numero può dare un aspetto diverso su due fotocamere. Non è stata trovata nessuna prova che faccia questo confronto in modo diretto. Le impostazioni pronte, invece, sono diverse: Ombra vale 7000 K per Canon, 7500 K per OM System e 8000 K per Nikon.
+Lo stesso numero può dare un aspetto diverso su due fotocamere. Non è stata trovata nessuna prova che faccia questo confronto in modo diretto. Le impostazioni pronte, invece, sono diverse: Ombra vale 7000 K per Canon, 7500 K per OM System e 8000 K per Nikon. Su una Canon la luce diurna vale circa 5200 K e l’impostazione per le normali lampadine circa 3200 K.
 
 ## Che cosa è emerso dagli studi
 

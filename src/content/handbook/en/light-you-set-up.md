@@ -21,13 +21,13 @@ What each place does to shape and texture, and to a face, is in the article on [
 
 [[low]]
 
-You can also work backwards and find the lamp from a finished photo. The shadow of the jar below gives it away.
+You can also work backwards and [find the lamp from a finished photo](handbook:light-direction). The shadow of the jar below gives it away.
 
 [[jar]]
 
 ## How far away the lamp stands
 
-The light of a lamp fades with distance, and this also changes the background. Say the wall is 3 metres behind the subject. By our calculation the wall gets this much of the subject's light:
+The light of a lamp [fades with distance](handbook:hard-and-soft-light), and this also changes the background. Say the wall is 3 metres behind the subject. By our calculation the wall gets this much of the subject's light:
 
 - lamp half a metre from the subject: about 1/50
 - lamp 1 metre away: 1/16
@@ -52,7 +52,7 @@ A bare bulb is small and gives clear shadows. A shade or a globe of milky glass 
 
 A window cannot be moved, so the subject and the camera move instead. Turn the subject to face the window for even light. Turn them side on for one bright half and one dark half. Stand with your back to the window, or beside it, and see how the shadows change.
 
-- **Without direct sun** the window is a large light that shows the sky.
+- **Without direct sun** the window is a large light that shows the sky. Whether a window to the north, south, east or west gets sun, and when, is in [time of day](handbook:time-of-day).
 - **Near the window** the two sides of a face differ strongly. [Further into the room](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/) the difference is smaller, and it gets darker.
 - **Curtains drawn almost shut** leave a narrow strip of light.
 - **Room lamps** add their own shadows and often another colour. With the lamps off, only the window is left.
@@ -96,7 +96,7 @@ With two equal small lamps you can set this by distance. A fill lamp 1.4 times a
 
 **Shine on skin.** A flash aimed straight from the camera can cause it. Sent [off the ceiling or a wall](https://imaging.nikon.com/support/digitutor/d850/techniques/201701_15_01_sl.html), its light gives less shine and softer shadows.
 
-**Colour that you did not choose.** Lamps of different kinds, or a lamp and a window, can differ in colour ([mixed light](handbook:mixed-light)). Walls add the colour of the light they send back, and it shows most in the shadows. A white card between wall and subject covers it, and further from the wall it gets weaker.
+**Colour that you did not choose.** Lamps of different kinds, or a lamp and a window, can differ in colour ([mixed light](handbook:mixed-light)). Walls add the colour of [the light they send back](handbook:light-direction), and it shows most in the shadows. A white card between wall and subject covers it, and further from the wall it gets weaker.
 
 [[red]]
 

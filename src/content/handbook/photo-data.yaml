@@ -35,3 +35,4 @@ sources:
   - { name: "Sony help guide: notes on location information", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
   - { name: "Friedland and Sommer 2010: privacy and places stored in photos", url: "https://static.usenix.org/events/hotsec10/tech/full_papers/Friedland.pdf" }
   - { name: "IPTC 2019: which sites keep the notes in a photo", url: "https://iptc.org/news/social-media-sites-photo-metadata-test-results/" }
+  - { name: "Exif 2.31, 2016, English translation: the two date fields", url: "https://people.cs.umass.edu/~liberato/courses/2017-spring-compsci365/files/DC-008-Translation-2016-E.pdf" }

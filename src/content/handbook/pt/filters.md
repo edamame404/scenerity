@@ -1,11 +1,13 @@
 ## O que são filtros de lente
 
-Um filtro é um pedaço de vidro na frente da lente. Ele muda a luz antes que ela seja registrada. Os vidros coloridos são tratados em [preto e branco](handbook:black-and-white). Aqui estão outros quatro tipos:
+Um filtro é um pedaço de vidro na frente da lente. Ele muda a luz antes que ela seja registrada. Os vidros amarelo, laranja, vermelho e verde são descritos em [preto e branco](handbook:black-and-white). Aqui estão outros seis tipos:
 
 - um que corta parte dos reflexos (polarizador)
 - um que é escuro por igual (densidade neutra, ND)
 - um que é escuro em uma ponta e transparente na outra (filtro graduado)
 - um que espalha um brilho em volta dos pontos claros (filtro mist ou de difusão)
+- um que adapta a cor da luz a um filme (filtro de conversão)
+- um que deixa passar sobretudo a luz que o olho mal vê ou não vê (filtro infravermelho)
 
 ## O que muda quando você usa um
 
@@ -32,6 +34,16 @@ Nesse tempo, a água em movimento sai borrada, como em uma [longa exposição](h
 [[valley]]
 
 **Filtro mist.** A luz se espalha em volta de lâmpadas e outros pontos claros, e o contraste cai. Um deles, o Tiffen Black Pro-Mist, é vendido em intensidades de 1/8 a 3.
+
+**Filtro de conversão.** Um filme é feito para luz do dia ou para lâmpadas, e o 80A, azul, permite usar filme para luz do dia sob lâmpadas de estúdio. Ele custa cerca de 1 2/3 ponto de luz. Uma câmera digital faz isso com o [balanço de brancos](handbook:white-balance), onde estão os exemplos com filme.
+
+## Infravermelho e ultravioleta
+
+Além do vermelho e do violeta que as pessoas veem ficam a luz infravermelha e a ultravioleta. Um sensor reage um pouco às duas, por isso os fabricantes põem sobre ele um filtro que as bloqueia. Quando esse filtro é retirado, a câmera pode registrar o infravermelho até cerca de 1.000 nanômetros, bem além da ponta vermelha do que as pessoas veem. Museus usam câmeras assim para procurar desenhos embaixo da tinta.
+
+Também há filme que enxerga mais longe no vermelho. O SFX 200 da Ilford chega a 740 nanômetros, e a própria Ilford o distingue do filme infravermelho de verdade. Com um filtro vermelho muito escuro, um céu azul pode ficar quase preto, e as folhas verdes, quase brancas. Esse filtro custa 4 pontos, e é quase impossível focar através dele. Algumas lentes também focam a luz vermelha a uma distância um pouco diferente, e uma abertura pequena ajuda a compensar isso.
+
+**Lâmpadas ultravioleta.** Alguns materiais brilham em cores visíveis sob elas, e uma câmera comum com um filtro que barra o ultravioleta pode fotografar esse brilho. A página de segurança para laboratórios da Universidade Stanford alerta que a luz ultravioleta pode ferir os olhos e a pele. Os sinais muitas vezes aparecem horas depois, e óculos comuns podem não barrá-la. As instruções da própria lâmpada dizem que proteção ela exige.
 
 ## Filtros dentro da câmera
 

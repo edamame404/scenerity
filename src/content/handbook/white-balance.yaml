@@ -35,3 +35,5 @@ sources:
   - { name: "Sony help guide for the ILCE-7M4: Priority Set in AWB, Shutter AWB Lock", url: "https://helpguide.sony.net/ilc/2110/v1/en/print.html" }
   - { name: "Afifi and others 2025: time-aware auto white balance, study with 20 people", url: "https://arxiv.org/html/2504.05623v2" }
   - { name: "Cheng and others 2016: two kinds of light in one photo, study with 39 people", url: "https://openaccess.thecvf.com/content_cvpr_2016/papers/Cheng_Two_Illuminant_Estimation_CVPR_2016_paper.pdf" }
+  - { name: "Fujifilm: Velvia 50 data sheet", url: "https://asset.fujifilm.com/www/uk/files/2019-09/3d88b84d7cbd43d8c3a32ca72d107ae4/films_velvia-50_datasheet_01.pdf" }
+  - { name: "CineStill: 800T, film for lamp light", url: "https://cinestillfilm.com/collections/best-selling-products/products/800tungsten-c41-36exp-35mm-high-speed-color-negative-135" }

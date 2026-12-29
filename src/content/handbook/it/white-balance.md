@@ -29,11 +29,18 @@ Alla luce delle lampade, una correzione esatta può togliere il colore dorato de
 
 In modalità automatica, le foto dello stesso posto possono avere colori diversi. Un’impostazione pronta o un numero restano uguali da uno scatto all’altro. Alcune fotocamere possono anche bloccare il valore automatico. Sulla Sony A7 IV può restare fermo mentre il pulsante di scatto è premuto a metà e durante una raffica.
 
+## Su pellicola
+
+Una pellicola non ha questa impostazione. La luce che considera bianca è stabilita quando la si fabbrica, per la luce diurna o per le lampade ([scegliere una pellicola](handbook:choosing-a-film)). Per usarla nell’altra luce si mette un [filtro](handbook:filters) colorato sull’obiettivo:
+
+- **Pellicola per luce diurna sotto le lampade.** Per la pellicola per diapositive Velvia 50, la scheda di Fujifilm chiede un filtro blu (80A) sotto lampade da studio di 3200 K e 1 2/3 stop di luce in più. Le normali lampade di casa richiedono un secondo filtro bluastro, e 2 stop in tutto.
+- **Pellicola per lampade alla luce del giorno.** La 800T di CineStill è fatta per lampade di 3200 K. Si può usare anche alla luce del giorno, correggendo i colori più tardi. Il produttore dice che un filtro arancione (85) può aiutare a rendere l’immagine più calda. Anche questo filtro toglie un po’ di luce.
+
 ## Che cosa costa
 
 - Un’impostazione va bene per una sola luce. Con [una lampada e una finestra nella stessa inquadratura](handbook:mixed-light), almeno una delle due può conservare una dominante.
 - Un’impostazione fissa resta la stessa quando passi dalla strada a una stanza.
-- Il colore si può [cambiare dopo lo scatto](handbook:white-balance-in-editing). Un file RAW lascia aperta questa scelta, un JPEG permette meno.
+- Il colore si può [cambiare più tardi, quando modifichi la foto](handbook:white-balance-in-editing). Un file RAW lascia aperta questa scelta, un JPEG permette meno.
 
 ## Che cosa è emerso dagli studi
 

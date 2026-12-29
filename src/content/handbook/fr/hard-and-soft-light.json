@@ -1,6 +1,6 @@
 {
-	"_source": "ca1445a12850",
-	"title": "Lumière dure, lumière douce et ombres",
+	"_source": "f3b8a48ad569",
+	"title": "Lumière dure et lumière douce",
 	"summary": "Une source de lumière petite ou éloignée donne des ombres aux bords nets. Une grande source, comme un ciel nuageux, donne des ombres douces ou presque aucune.",
 	"figures.soft.items.0.label": "Lumière dure",
 	"figures.soft.items.0.note": "La table projette une ombre sombre aux limites nettes sur le sol et sur l’assise d’une chaise.",
@@ -12,5 +12,12 @@
 	"figures.edges.items.1.label": "Bords doux",
 	"figures.edges.items.1.note": "Les parties étroites des feuilles se fondent les unes dans les autres, et les bords s’estompent sur le mur.",
 	"figures.edges.caption": "Deux ombres de plantes sur des murs clairs au soleil, l’une nette et l’autre aux bords estompés. On ne sait pas à quelle distance du mur se trouvait chaque plante.",
+	"figures.statues.items.0.label": "Soleil",
+	"figures.statues.items.0.note": "Une ombre à la limite nette descend le long de la poitrine et du flanc de la figure agenouillée.",
+	"figures.statues.items.1.label": "Ciel nuageux",
+	"figures.statues.items.1.note": "La pierre s’assombrit peu à peu dans les plis et sous les bras, et aucune ombre portée n’a de limite nette.",
+	"figures.statues.caption": "Deux statues sous deux ciels. La pierre, le lieu et la forme diffèrent aussi, et les taches sombres de la seconde appartiennent à sa surface : ces deux photos montrent deux aspects et ne sont pas un test.",
+	"figures.parasol.caption": "Le soleil éclaire la toile par-dessus et, vue d’en dessous, elle est lumineuse sur presque toute sa surface. Dans le jardin, derrière, le même soleil laisse une ombre dense et sombre à côté d’une herbe claire.",
+	"figures.curtains.caption": "Les rideaux fins sont lumineux sur toute la largeur de la fenêtre. Deux petites traînées claires aux bords nets, l’une sur l’assise et l’autre au sol, sont de la lumière passée à côté du tissu, sans doute par une fente.",
 	"figures.subject.caption": "La tache de lumière a des côtés droits, et la plante n’est présente que par son ombre. Le tissage de la natte se voit dans la lumière et disparaît presque dans le sombre."
 }

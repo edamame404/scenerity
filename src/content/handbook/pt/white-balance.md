@@ -2,7 +2,7 @@
 
 A luz tem cor. Uma lâmpada das antigas dá uma luz alaranjada, e a sombra aberta (com céu aberto acima) em um dia de sol é azulada. Você raramente percebe, porque os olhos se adaptam e o papel branco continua parecendo branco.
 
-A câmera precisa que alguém lhe diga isso, ou então tem de adivinhar. O balanço de brancos indica qual luz deve contar como branca. A câmera então desloca todas as cores para que as coisas brancas e cinza sob essa luz saiam sem nenhum tom de cor. O tom que ainda sobra é chamado de dominante de cor.
+Já a câmera precisa ser informada sobre a cor da luz, ou então tem de adivinhar. O balanço de brancos indica qual luz deve contar como branca. A câmera então desloca todas as cores para que as coisas brancas e cinza sob essa luz saiam sem nenhum tom de cor. O tom que ainda sobra é chamado de dominante de cor.
 
 [[house]]
 
@@ -28,6 +28,13 @@ Um ajuste pronto também funciona em uma luz para a qual não foi feito. Sob o s
 ## Manter o mesmo ajuste em uma série
 
 No modo automático, fotos do mesmo lugar podem sair com cores diferentes. Um ajuste pronto ou um número continua igual de uma foto para a outra. Algumas câmeras também conseguem travar o valor automático. Na Sony A7 IV, ele pode ficar fixo enquanto o botão do obturador está pressionado até a metade e durante o disparo contínuo.
+
+## No filme
+
+Um filme não tem esse ajuste. A luz que ele trata como branca é definida na fabricação, para luz do dia ou para lâmpadas ([como escolher um filme](handbook:choosing-a-film)). Para usá-lo com a outra luz, as pessoas põem um [filtro](handbook:filters) colorido na lente:
+
+- **Filme para luz do dia sob lâmpadas.** A ficha da Fujifilm para o filme de slide Velvia 50 pede um filtro azul (80A) sob lâmpadas de estúdio de 3200 K e 1 2/3 ponto a mais de luz. As lâmpadas comuns de casa exigem um segundo filtro azulado e 2 pontos no total.
+- **Filme para lâmpadas à luz do dia.** O 800T da CineStill é feito para lâmpadas de 3200 K. Ele também pode ser usado à luz do dia, com as cores corrigidas depois. O fabricante diz que um filtro laranja (85) pode ajudar a deixar a imagem mais quente. Esse filtro também tira um pouco de luz.
 
 ## O que isso custa
 

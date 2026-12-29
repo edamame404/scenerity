@@ -21,13 +21,13 @@ Che cosa fa ogni posizione alla forma, alla trama e a un volto è nell’articol
 
 [[low]]
 
-Puoi anche procedere a ritroso e trovare la lampada a partire da una foto finita. Qui sotto la rivela l’ombra del barattolo.
+Puoi anche procedere a ritroso e [trovare la lampada a partire da una foto finita](handbook:light-direction). Qui sotto la rivela l’ombra del barattolo.
 
 [[jar]]
 
 ## A che distanza sta la lampada
 
-La luce di una lampada si indebolisce con la distanza, e questo cambia anche lo sfondo. Mettiamo che la parete sia 3 metri dietro al soggetto. Secondo i nostri calcoli la parete riceve questa parte della luce del soggetto:
+La luce di una lampada [si indebolisce con la distanza](handbook:hard-and-soft-light), e questo cambia anche lo sfondo. Mettiamo che la parete sia 3 metri dietro al soggetto. Secondo i nostri calcoli la parete riceve questa parte della luce del soggetto:
 
 - lampada a mezzo metro dal soggetto: circa 1/50
 - lampada a 1 metro: 1/16
@@ -52,7 +52,7 @@ Una lampadina nuda è piccola e dà ombre nette. Un paralume o un globo di vetro
 
 Una finestra non si può spostare, quindi si spostano il soggetto e la fotocamera. Per una luce uniforme gira il soggetto verso la finestra. Per avere una metà chiara e una scura mettilo di fianco. Mettiti con le spalle alla finestra, o accanto, e guarda come cambiano le ombre.
 
-- **Senza sole diretto** la finestra è una luce grande che mostra il cielo.
+- **Senza sole diretto** la finestra è una luce grande che mostra il cielo. Se e quando una finestra a nord, sud, est o ovest riceve il sole è in [la luce tra il giorno e la notte](handbook:time-of-day).
 - **Vicino alla finestra** i due lati di un volto sono molto diversi. [Più in fondo alla stanza](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/) la differenza è minore, e c’è meno luce.
 - **Le tende quasi chiuse** lasciano una striscia di luce stretta.
 - **Le lampade della stanza** aggiungono le loro ombre e spesso un altro colore. Con le lampade spente resta solo la finestra.
@@ -96,7 +96,7 @@ Con due lampade piccole uguali puoi regolare il rapporto con la distanza. Una la
 
 **Pelle lucida.** Può causarla un flash puntato dritto dalla fotocamera. Se [rimbalza sul soffitto o su una parete](https://imaging.nikon.com/support/digitutor/d850/techniques/201701_15_01_sl.html), la sua luce dà meno lucido e ombre più morbide.
 
-**Un colore che non hai scelto.** Lampade di tipo diverso, o una lampada e una finestra, possono avere colori diversi ([luce mista](handbook:mixed-light)). Le pareti aggiungono il colore della luce che rimandano, e si nota di più nelle ombre. Un cartoncino bianco tra la parete e il soggetto lo copre, e più lontano dalla parete si attenua.
+**Un colore che non hai scelto.** Lampade di tipo diverso, o una lampada e una finestra, possono avere colori diversi ([luce mista](handbook:mixed-light)). Le pareti aggiungono il colore della [luce che rimandano](handbook:light-direction), e si nota di più nelle ombre. Un cartoncino bianco tra la parete e il soggetto lo copre, e più lontano dalla parete si attenua.
 
 [[red]]
 

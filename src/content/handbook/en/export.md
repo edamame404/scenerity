@@ -38,6 +38,22 @@ A screen gives off light, and paper only reflects it. If the screen is very brig
 
 [[darker]]
 
+## What sharing sites do to a file
+
+A site may make its own copy of what you send. Instagram’s help page, read in December 2026, says that photos wider than 1080 pixels are reduced to that width, and photos narrower than 320 are enlarged to 320. A shape wider than 1.91:1 or taller than 3:4 is cropped. A photo of 6000 by 4000 pixels becomes 1080 by 720, about 3 percent of its pixels.
+
+If you make the smaller copy and the crop yourself, you see the result before others do.
+
+The notes inside the file may go too. In [a test from 2019](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/), copies saved from Twitter had none left, and Facebook kept a few about rights. Dropbox and Google Drive passed on the original file. Sites change, so this may be different now.
+
+## Ways to show your work
+
+- **A sharing site** has people on it already. It sets the size, and often the order in which photos are seen.
+- **A site of your own** lets you choose size, order and words. You look after it, and people have to find it.
+- **A print, a book or a wall** has a fixed size and order. Fewer people see it, and the light in the room matters. See [getting a print made](handbook:getting-a-print).
+
+Several photos shown together also affect each other, which is the subject of [making a series](handbook:making-a-series).
+
 ## What it costs
 
 - Detail lost in a small or tightly packed copy does not come back when you enlarge it.

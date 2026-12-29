@@ -1,6 +1,7 @@
 {
+	"_source": "96d8cac834e8",
 	"title": "D’où vient la lumière",
-	"summary": "La lumière de face montre la couleur, la lumière de côté montre la texture, et la lumière de derrière donne des silhouettes et des bords lumineux. Les ombres vous disent à laquelle vous avez affaire.",
+	"summary": "La lumière de face montre la couleur, la lumière de côté la texture, et la lumière de derrière donne des silhouettes et des bords lumineux. Les murs, l’eau et la neige renvoient la lumière depuis d’autres côtés. Les ombres vous disent à laquelle vous avez affaire.",
 	"figures.sides.steps.0.label": "De face",
 	"figures.sides.steps.0.alt": "Un clocher de briques devant un ciel bleu. Les deux murs visibles sont au soleil et presque partout d’un orange uniforme. Il y a des ombres sous les corniches, à l’intérieur des arcs et à côté des petites barres de métal.",
 	"figures.sides.steps.0.note": "Le soleil est du côté du photographe. Les deux murs sont éclairés, et la couleur de la brique se voit bien.",
@@ -14,10 +15,13 @@
 	"figures.sides.steps.3.alt": "Une feuille de palmier en éventail, d’un vert vif et lumineux, devant un mur et des buissons sombres et flous.",
 	"figures.sides.steps.3.note": "La feuille est fine : la lumière la traverse, et elle s’illumine devant le mur plus sombre.",
 	"figures.sides.caption": "Quatre photos de sujets différents : la lumière n’est donc pas la seule chose qui change de l’une à l’autre. Regardez dans chacune où tombent les ombres.",
+	"figures.dome.caption": "Les carrés en creux d’une coupole. Dans celui qui est marqué, les gradins du haut sont sombres et ceux du bas sont pâles, ce qui correspond à une lumière venue d’en haut. L’ouverture ronde au sommet de la coupole est hors du cadre.",
 	"figures.behind.items.0.label": "Choses opaques",
 	"figures.behind.items.0.note": "Les personnes et la roche ne laissent pas passer la lumière et deviennent des formes sombres.",
 	"figures.behind.items.1.label": "Gouttes d’eau",
 	"figures.behind.items.1.note": "Les embruns laissent passer la lumière et la dispersent. Ils sont donc plus clairs que la plus grande partie de la mer autour d’eux.",
 	"figures.behind.caption": "Sur les deux photos, la lumière vient de derrière. Sur la première, les personnes sont plus sombres que le ciel. Sur la seconde, le soleil est près du coin supérieur droit, et les embruns brillent.",
-	"_source": "29446a7d081c"
+	"figures.hull.caption": "De fines lignes claires sur le flanc du bateau, dans la partie marquée. C’est de la lumière que les rides de l’eau renvoient vers le haut.",
+	"figures.detour.caption": "Une tache claire aux barreaux flous se trouve sur un mur qui, pour le reste, est à l’ombre. Sa forme fait penser à une fenêtre. La photo ne permet pas de dire si le soleil est passé à travers une fenêtre ou s’il a été renvoyé par une fenêtre.",
+	"figures.eyes.caption": "Les deux yeux reflètent quelque chose de lumineux. Le point dans l’œil de gauche est petit et net, celui de droite est plus large et beaucoup moins vif. La photo ne dit pas ce qui les a produits."
 }

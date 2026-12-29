@@ -1,7 +1,7 @@
 {
-	"_source": "f6deba44f481",
+	"_source": "fd80f2604aa3",
 	"title": "Jasne, ciemne i kontrast",
-	"summary": "Niektóre zdjęcia są w większości ciemne, inne w większości jasne, a jeszcze inne pośrednie. Ten artykuł pokazuje, jak zobaczyć jasne i ciemne obszary zdjęcia jako proste kształty.",
+	"summary": "Niektóre zdjęcia są w większości ciemne, inne w większości jasne, a jeszcze inne pośrednie. Ten artykuł pokazuje, jak zobaczyć jasne i ciemne jako proste kształty, jak bardzo różnią się słońce i cień i która część zdjęcia zachowa szczegóły.",
 	"figures.tones.before.label": "Jak na stronie",
 	"figures.tones.after.alt": "Ten sam widok w trzech jednolitych szarościach. Ziemia i drzewa tworzą jeden ciemny kształt, górna część nieba i willa są jasne, a dolna część nieba średnio szara.",
 	"figures.tones.after.label": "Trzy szarości",
@@ -22,5 +22,20 @@
 	"figures.contrast.steps.2.alt": "Ten sam liść przy kontraście dwa razy większym. Zmarszczki są ostre i ciemne, a lewy skraj wody prawie czarny.",
 	"figures.contrast.steps.2.note": "Zmarszczki stają się wyraźne i obok liścia przyciągają więcej uwagi.",
 	"figures.contrast.edit": "zmniejszono lub zwiększono tylko różnice jasności, względem średniego tonu tego zdjęcia.",
-	"figures.contrast.caption": "Jedno zdjęcie przy trzech poziomach kontrastu. Kolory pozostawiono bez zmian."
+	"figures.contrast.caption": "Jedno zdjęcie przy trzech poziomach kontrastu. Kolory pozostawiono bez zmian.",
+	"figures.steps.alt": "Drzewo z nielicznymi liśćmi przed białym kamiennym budynkiem, na dole szerokie schody. Narysowana linia biegnie wzdłuż skośnej granicy między oświetloną słońcem lewą częścią schodów a zacienioną prawą. Po każdej jej stronie jest jedna ramka.",
+	"figures.steps.caption": "Te same schody po obu stronach linii. W skali od 0 (czerń) do 100 (biel) przód jednego stopnia ma środkową jasność około 34 w słońcu i 5 w cieniu. Zacienione stopnie łączą się w jeden ciemny kształt, a ich krawędzie ledwo widać.",
+	"figures.canal.alt": "Wąski kanał między domami. Domy po lewej są w słońcu, te po prawej w cieniu. Jedna ramka jest narysowana na oświetlonej słońcem czerwonawej ścianie na drugim planie, druga na zacienionej burcie jasnej łodzi w lewym dolnym rogu.",
+	"figures.canal.caption": "W skali od 0 (czerń) do 100 (biel) czerwonawa ściana w słońcu ma środkową jasność około 87, a zacieniona burta jasnej łodzi około 13. To wartości z gotowego zdjęcia, na które wpłynęły też wywołanie i obróbka.",
+	"figures.gap.steps.0.label": "O stopień ciemniej",
+	"figures.gap.steps.0.alt": "Wąska szczelina między dwiema rozmytymi płaszczyznami odsłania dach i wieżę zegarową. U góry wiszą blade, rozmyte kształty. Niebo w szczelinie jest jasnoszare, wieża wyraźna, lewa płaszczyzna ciemnoszara, a prawa prawie czarna.",
+	"figures.gap.steps.0.note": "Wieżę i dach dobrze widać. Ponad jedna trzecia zdjęcia jest czarna lub prawie czarna.",
+	"figures.gap.steps.1.label": "Jak na stronie",
+	"figures.gap.steps.1.alt": "Ten sam widok. Niebo w szczelinie jest prawie białe, wieża blada, ale wyraźna, lewa płaszczyzna średnio szara, a prawa bardzo ciemnoszara.",
+	"figures.gap.steps.1.note": "Widok zachowuje szczegóły, a prawa płaszczyzna jest bardzo ciemna.",
+	"figures.gap.steps.2.label": "O dwa stopnie jaśniej",
+	"figures.gap.steps.2.alt": "Ten sam widok, dużo jaśniejszy. Niebo i większość dachu są zupełnie białe, wieża prawie zniknęła, lewa płaszczyzna jest jasnoszara, a prawa ciemnoszara, z cienkimi czarnymi konturami.",
+	"figures.gap.steps.2.note": "Płaszczyzny się rozjaśniają. Niebo i większa część wieży znikają.",
+	"figures.gap.edit": "całe zdjęcie przyciemniono o jeden stopień albo rozjaśniono o dwa stopnie; nic więcej nie zmieniono.",
+	"figures.gap.caption": "Imitacja trzech ekspozycji, wykonana z jednego gotowego zdjęcia. W aparacie mniejsza ilość światła mogłaby też zachować szczegóły, których w tym pliku już nie ma."
 }

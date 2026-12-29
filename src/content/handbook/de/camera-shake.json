@@ -1,4 +1,5 @@
 {
+	"_source": "0a075188490e",
 	"title": "Ruhige Kamera",
 	"summary": "Kleine Bewegungen der Hände machen das ganze Bild unscharf. Eine kürzere Zeit, ein Bildstabilisator oder fester Halt verringern das, und alles hat seinen Preis.",
 	"figures.burners.steps.0.label": "Wie aufgenommen",
@@ -21,6 +22,5 @@
 	"figures.roofs.items.1.alt": "Dasselbe Dach, dunkler. Einzelne Ziegel lassen sich unterscheiden, und die Fenstersprossen haben klare Kanten.",
 	"figures.roofs.items.1.label": "Kürzere Zeit",
 	"figures.roofs.edit": "aus zwei Fotos wurde derselbe Teil ausgeschnitten, Licht und Farbe blieben unberührt.",
-	"figures.roofs.caption": "Das Dach steht still, es ist also nicht durch eigene Bewegung verwischt. Eine wahrscheinliche Ursache ist, dass sich die Kamera während der längeren Zeit bewegt hat, aber wie sie gehalten wurde, ist nicht bekannt. Auch Öffnung, ISO und Bildausschnitt sind verschieden, und das linke Foto ist heller.",
-	"_source": "df5d43901bfd"
+	"figures.roofs.caption": "Das Dach steht still, es ist also nicht durch eigene Bewegung verwischt. Eine wahrscheinliche Ursache ist, dass sich die Kamera während der längeren Zeit bewegt hat, aber wie sie gehalten wurde, ist nicht bekannt. Auch Öffnung, ISO und Bildausschnitt sind verschieden, und das linke Foto ist heller."
 }

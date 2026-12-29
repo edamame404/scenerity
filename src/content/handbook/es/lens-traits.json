@@ -1,5 +1,5 @@
 {
-	"_source": "673603736214",
+	"_source": "2af5323ebdbe",
 	"title": "Lo que añade el objetivo",
 	"summary": "Un objetivo puede curvar las líneas rectas, oscurecer las esquinas y añadir bordes de color o destellos. Las correcciones quitan una parte y pueden costar detalle o añadir ruido.",
 	"figures.corners.caption": "Claridad del cielo en los tres puntos, de 0 a 100: 80 a la izquierda, 97 en el centro, 78 a la derecha. Una caída parecida a ambos lados encaja con un efecto del objetivo. La foto por sí sola no descarta la luz del cielo, el escaneado de la película ni una edición posterior.",
@@ -21,5 +21,13 @@
 	"figures.flare.steps.2.label": "Forma con esquinas",
 	"figures.flare.steps.2.alt": "La forma del borde derecho, ampliada y aclarada. Su contorno se compone de lados cortos y casi rectos que se unen en esquinas poco marcadas.",
 	"figures.flare.edit": "el segundo y el tercer paso son recortes de la foto, y el tercero, además, se aclaró.",
-	"figures.flare.caption": "Destellos registrados por la cámara, con el sol bajo junto al borde superior."
+	"figures.flare.caption": "Destellos registrados por la cámara, con el sol bajo junto al borde superior.",
+	"figures.halation.steps.0.label": "Foto entera",
+	"figures.halation.steps.0.alt": "Una iglesia iluminada con focos, de noche. Tres recuadros marcan lámparas: una grande delante de la cúpula y dos pequeñas cerca de una columna iluminada, en el borde izquierdo.",
+	"figures.halation.steps.0.note": "Los recuadros marcan tres lámparas rodeadas de zonas oscuras.",
+	"figures.halation.steps.1.label": "Dos lámparas pequeñas",
+	"figures.halation.steps.1.alt": "Las dos lámparas pequeñas, ampliadas. Cada una tiene el centro blanco y un borde fino rojizo que se pierde en la oscuridad, y la de arriba tiene unos rayos tenues a su izquierda.",
+	"figures.halation.steps.1.note": "Cada lámpara tiene un borde rojizo.",
+	"figures.halation.edit": "el segundo paso es un recorte de la foto.",
+	"figures.halation.caption": "Lámparas en una película en color. Un borde rojizo encaja con un resplandor de la película. La foto por sí sola no permite distinguirlo del que causan el objetivo, el color de las lámparas o el escaneado."
 }

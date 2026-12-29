@@ -12,7 +12,7 @@ O modo de disparo diz o que acontece quando você aperta o botão uma vez. A câ
 
 Mesmo assim, uma sequência tem lacunas. Com 12 fotos por segundo e 1/500, o obturador fica aberto durante cerca de 2% do tempo. O toque da bola no taco pode cair entre duas fotos.
 
-**Fotos de antes do aperto.** Algumas câmeras começam a juntar fotos enquanto o botão está pressionado até a metade e guardam algumas de logo antes de você apertá-lo até o fim (pré-captura, pre-shot). Isso ajuda com coisas às quais você só consegue reagir, como um pássaro que sai de um galho.
+**Fotos de antes do clique.** Algumas câmeras começam a juntar fotos enquanto o botão está pressionado até a metade e guardam algumas de logo antes de você apertá-lo até o fim (pré-captura, pre-shot). Isso ajuda com coisas às quais você só consegue reagir, como um pássaro que sai de um galho.
 
 [[sparrows]]
 
@@ -25,6 +25,24 @@ Mesmo assim, uma sequência tem lacunas. Com 12 fotos por segundo e 1/500, o obt
 **Um controle remoto ou um aplicativo no celular.** Você escolhe o momento sem tocar na câmera. Isso ajuda também quando a câmera está em um lugar onde você não pode ficar.
 
 **Intervalo.** A câmera faz uma foto a cada tantos segundos ou minutos, por exemplo de uma flor se abrindo ou de nuvens. As fotos podem ser reunidas em um filme curto (time-lapse). Um apoio firme e a bateria cheia ajudam.
+
+## Fazer um time-lapse
+
+Conte de trás para a frente, a partir do filme que você quer. Um filme costuma mostrar 24 imagens por segundo, então 10 segundos precisam de 240 fotos. Com uma foto a cada 5 segundos, isso leva 20 minutos.
+
+**O intervalo entre as fotos.** Um intervalo curto dá um movimento mais suave e mais arquivos. Em um guia da Nikon, um fotógrafo registrou nuvens sobre colinas com uma foto por segundo e a câmera ajustada para 900 intervalos, o que dá 15 minutos.
+
+**Um filme pronto ou fotos separadas.** Algumas câmeras juntam elas mesmas as fotos e guardam só o filme. Com a fotografia com intervalo, você fica com todas as fotos, pode editar cada uma e juntá-las depois em um computador.
+
+**Luz que muda.** Com ajustes fixos, uma nuvem na frente do sol escurece uma parte do filme. Na exposição automática, a luminosidade pode dar saltos de uma foto para outra. Algumas câmeras conseguem atenuar isso (suavização de exposição, na Nikon).
+
+## Primeiros passos em vídeo
+
+Um vídeo é uma sequência de fotos mostradas depressa, muitas vezes 24, 25 ou 30 por segundo (taxa de quadros). Cada uma tem a sua própria [velocidade do obturador](handbook:shutter-speed), e o tempo não pode ser mais longo que a parte do segundo que cabe a ela.
+
+Um hábito comum no cinema é deixar o obturador aberto durante metade dessa parte (ângulo do obturador de 180 graus). Com 24 imagens por segundo, isso é cerca de 1/48, e muitas câmeras oferecem 1/50. A RED, fabricante de câmeras, escreve que um tempo mais longo deixa o movimento mais borrado, e um mais curto o deixa mais entrecortado.
+
+Sob o sol, 1/50 deixa entrar muita luz. Uma abertura menor, um ISO mais baixo ou um [filtro](handbook:filters) escuro (ND) podem compensar.
 
 ## O que isso custa
 
@@ -41,6 +59,7 @@ As fotos escolhidas por uma pessoa desconhecida causaram uma impressão mais fav
 
 ## Para experimentar
 
-- Fotografe alguém pulando, cinco vezes com um único aperto e cinco vezes com disparo contínuo. Compare a altura em cada foto.
+- Fotografe alguém pulando, cinco vezes com um único clique e cinco vezes com disparo contínuo. Compare a altura em cada foto.
 - Faça uma sequência de dez retratos. Escolha um e depois peça à pessoa e a um amigo que escolham, sem contar qual foi o seu.
 - Ponha a câmera em uma mesa perto de uma janela e faça uma foto por minuto durante uma hora.
+- Filme alguém passando por dez segundos a 1/50 e depois a 1/500. Olhe para um quadro parado de cada filme e depois veja os dois em movimento.

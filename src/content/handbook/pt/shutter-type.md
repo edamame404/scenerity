@@ -1,6 +1,6 @@
 ## O que são o obturador mecânico e o eletrônico
 
-O obturador começa e termina o registro da luz. Uma câmera pode oferecer um ou vários tipos.
+O obturador começa e termina o registro da luz. Uma câmera pode oferecer vários tipos, cada um com vantagens e desvantagens.
 
 - **Mecânico.** Cortinas na frente do sensor se abrem e se fecham.
 - **Primeira cortina eletrônica.** O sensor começa a foto sozinho, e uma cortina de verdade a termina.
@@ -14,7 +14,7 @@ A maioria dos obturadores eletrônicos lê o sensor linha por linha (rolling shu
 
 **Som e trepidação.** O obturador eletrônico pode ser silencioso, e nenhuma cortina faz a câmera tremer. A primeira cortina eletrônica faz som, mas causa menos [trepidação](handbook:camera-shake) que o obturador mecânico.
 
-**Tempo mais curto.** Em cinco câmeras verificadas aqui, o obturador mecânico vai até 1/8000 de segundo. O eletrônico da Panasonic S5II e da Sony A7 IV também. Ele chega a 1/16000 na Canon R6 Mark II e na Nikon Z6III, e a 1/32000 na Fujifilm X-T3.
+**Tempo mais curto.** Em cinco câmeras verificadas aqui, o obturador mecânico vai até 1/8000 de segundo. O eletrônico da Panasonic S5II e da Sony A7 IV também. Ele chega a 1/16000 na Canon EOS R6 Mark II e na Nikon Z6III, e a 1/32000 na Fujifilm X-T3.
 
 **Coisas em movimento.** Enquanto as linhas são lidas, um assunto rápido continua andando, por isso pode sair inclinado, esticado ou curvado. Um prédio parado também pode sair inclinado quando a câmera gira.
 
@@ -23,6 +23,14 @@ A maioria dos obturadores eletrônicos lê o sensor linha por linha (rolling shu
 [[blades]]
 
 Um [tempo de exposição](handbook:shutter-speed) mais curto deixa cada linha mais nítida, mas a curvatura continua.
+
+## Um obturador dentro da lente
+
+Em algumas câmeras, o obturador mecânico fica na lente, em geral ao lado do diafragma (obturador central, em inglês leaf shutter). Lâminas finas se abrem do meio para fora e se fecham de novo. Os modelos X100 da Fujifilm têm um, e as lentes da Hasselblad para as câmeras X dela também.
+
+**Com flash.** A imagem inteira fica aberta ao mesmo tempo, então não há uma fresta em movimento que possa deixar uma faixa escura. A Hasselblad diz que o flash funciona em todas as velocidades dos obturadores das suas lentes. Com cortinas há um limite, de 1/180 ou 1/250 na maioria das câmeras Fujifilm X ([flash](handbook:flash)). Nos tempos mais curtos de todos, as lâminas podem se fechar antes que um flash longo termine, e parte da luz dele se perde.
+
+**O que mais é diferente.** Ele é discreto e quase não faz a câmera tremer. O tempo mais curto costuma ser mais longo do que com cortinas: cerca de 1/500 em muitas lentes antigas, 1/2000 ou 1/4000 nas da Hasselblad. Em algumas lentes, ele fica ainda mais longo com a abertura toda aberta. Se as lentes podem ser trocadas, cada uma precisa do seu próprio obturador, o que aumenta o tamanho e o preço.
 
 ## Faixas sob lâmpadas
 

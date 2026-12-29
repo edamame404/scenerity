@@ -1,5 +1,5 @@
 {
-	"_source": "91f9fc1855da",
+	"_source": "98ffc4a5cac1",
 	"title": "Estilos de imagen y aspecto de película",
 	"summary": "Una receta ya preparada de color y contraste que la cámara aplica a su JPEG. Un archivo RAW conserva los datos originales.",
 	"figures.recipes.steps.0.label": "Como se publicó",
@@ -22,5 +22,5 @@
 	"figures.adjusted.before.label": "Color +1",
 	"figures.adjusted.after.alt": "La misma vista, más oscura y con colores más fuertes. El césped es verde intenso, las hojas son de un naranja intenso y los arbustos son casi negros.",
 	"figures.adjusted.after.label": "Color +4",
-	"figures.adjusted.caption": "Una foto que la cámara guardó dos veces con el mismo estilo, Classic Chrome. Cambió algo más que el color: el tono de las sombras pasó de 0 a +2; el de las luces altas, de +1 a -1, y la nitidez, de 0 a +4. La segunda versión es además más oscura en conjunto, y su archivo no dice por qué."
+	"figures.adjusted.caption": "Una foto que la cámara guardó dos veces con el mismo estilo, Classic Chrome. Cambió algo más que el color: el tono de las sombras pasó de 0 a +2; el de las luces altas, de +1 a −1, y la nitidez, de 0 a +4. La segunda versión es además más oscura en conjunto, y su archivo no dice por qué."
 }

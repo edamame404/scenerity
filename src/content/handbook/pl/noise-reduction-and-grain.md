@@ -9,6 +9,16 @@ Są dwa rodzaje szumu, a do odszumiania programy często mają osobny suwak dla 
 
 [[strong]]
 
+## Czym ziarno różni się od szumu
+
+Zbliżenie powyżej pochodzi ze zdjęcia zrobionego aparatem na kliszę, Olympusem OM-1n, więc jego kropki były na początku ziarnem. W tej wielkości nie da się rozróżnić pojedynczych grudek.
+
+**Ziarno** pochodzi od kryształków srebra różnej wielkości, które leżą w kliszy w skupiskach. To, co dzieje się w jednym punkcie, jest powiązane z punktami obok. Więcej o kryształkach jest w artykule [Jak działa klisza](handbook:how-film-works).
+
+**Szum** powstaje w każdym pikselu osobno, więc jeden piksel nic nie mówi o następnym. Program, który zamienia zapis w obraz, zmienia ten układ, dlatego na gotowym zdjęciu kropki też mogą być rozlane. [Inżynierowie z DxO Labs](https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf) piszą, że zmiękczony szum pikseli może wyglądać podobnie do ziarna.
+
+W tej samej pracy, z 2012 roku, zmierzyli kilka klisz i aparatów cyfrowych. Jednolite powierzchnie były na kliszy znacznie bardziej ziarniste niż na matrycy, także bez redukcji szumu. DxO tworzy programy do zdjęć i testuje aparaty.
+
 ## Co się zmienia wraz z siłą wygładzania
 
 **Mocniejsze wygładzanie** (redukcja szumu) wyrównuje niebo, ściany i cienie. Program musi zgadywać, które małe punkty są szumem, a które należą do sceny. Pióra, trawa i włosy są dla niego bardzo podobne do szumu.
@@ -34,7 +44,7 @@ Na gładkim niebie zamiast równego przejścia tonów mogą być widoczne stopni
 
 ## Narzędzia, które uczyły się na zdjęciach
 
-Niektóre programy usuwają szum za pomocą sieci wytrenowanej na wielu obrazach (uczenie maszynowe, często sprzedawane jako AI). Potrafią oczyścić zdjęcie i zachować przy tym więcej krawędzi. [Badacze, którzy się tym zajmują](https://arxiv.org/abs/2201.00429), piszą, że taka sieć może zbyt mocno opierać się na obrazach, na których ją trenowano, i dodawać szczegóły, których nigdy nie było. Na potrzeby tej strony przeczytano tylko streszczenie ich pracy.
+Niektóre programy usuwają szum za pomocą sieci wytrenowanej na wielu obrazach (uczenie maszynowe, często sprzedawane jako AI). Potrafią oczyścić zdjęcie i zachować przy tym więcej krawędzi. [Badacze, którzy się tym zajmują](https://arxiv.org/abs/2201.00429), piszą, że taka sieć może zbyt mocno opierać się na obrazach, na których ją trenowano, i dodawać szczegóły, których nigdy nie było. Na potrzeby tego artykułu przeczytano tylko streszczenie ich pracy.
 
 World Press Photo, konkurs fotografii prasowej i dokumentalnej, wymienia redukcję szumu wśród inteligentnych narzędzi, które może dopuścić, o ile nie dodają do zdjęcia nowych informacji i nie usuwają tych, które zarejestrowano.
 

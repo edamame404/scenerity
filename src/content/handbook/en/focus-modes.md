@@ -1,6 +1,6 @@
 ## What are AF-S and AF-C?
 
-When you press the shutter button halfway, the camera measures how far away the subject is and moves the lens to match (autofocus, AF). The focus mode says what happens next.
+When you press the shutter button halfway, the camera works out which position of the lens makes the subject sharp and moves it there (autofocus, AF). The focus mode says what happens next.
 
 - **Focus once.** The camera focuses and holds that distance while the button stays halfway down. The usual name is AF-S; Canon calls it One-Shot.
 - **Keep following.** The camera goes on focusing as the distance changes. This is AF-C, or Servo on Canon.
@@ -17,6 +17,16 @@ When you press the shutter button halfway, the camera measures how far away the 
 The direction matters too. Someone walking across the view stays at nearly the same distance. Someone walking towards you does not.
 
 [[runner]]
+
+## How the camera finds focus
+
+**Comparing two views** (phase detection). Light that comes through opposite edges of the lens gives two slightly different views. When they do not line up, their shift tells the camera which way to move the lens and about how far. Mirror cameras (SLR) have a separate sensor for this. Many cameras without a mirror do it with pixels on the picture sensor.
+
+**Looking for the sharpest edges** (contrast detection). The camera moves the lens and watches how strongly light and dark differ. One picture alone does not show which way to go, so the lens passes the sharpest point and comes back. You may see the picture go soft and sharp again (hunting). A moving subject is harder to follow like this.
+
+**Both together** (hybrid). The two views bring the lens close, and the edges settle the rest.
+
+Both ways need some detail to work with, and an even wall offers little.
 
 ## Two more choices
 
@@ -46,4 +56,5 @@ The descriptions here come from the makers' manuals, which say what each mode wa
 
 - Ask someone to walk towards you. Take ten photos with each mode and count the ones where the eyes are sharp.
 - Focus once on a cup, keep the button halfway down and take a step back. Look at the cup in the photo.
+- Point the camera at an even wall, then at the edge of a door, and press halfway each time. Watch whether the picture goes soft before it gets sharp.
 - Use only the back button for one walk. Afterwards look for photos where you forgot it.

@@ -1,6 +1,6 @@
 ## Che cosa sono aberrazione cromatica, distorsione e flare
 
-Un obiettivo lascia nell’immagine segni suoi.
+Un obiettivo lascia nell’immagine segni suoi, e alcuni di questi si chiamano aberrazioni.
 
 **Angoli scuri** (vignettatura). Ai bordi dell’inquadratura arriva meno luce che al centro.
 
@@ -27,6 +27,24 @@ Un obiettivo lascia nell’immagine segni suoi.
 **La posizione della luce.** I riflessi si spostano con la fotocamera e si attenuano quando ti giri dall’altra parte rispetto alla luce. Quando la luce è fuori dall’inquadratura, un paraluce o una mano possono fare ombra al vetro. Un [filtro](handbook:filters) aggiunge superfici che possono riflettere.
 
 **Le correzioni nella fotocamera.** Molte fotocamere possono schiarire gli angoli, raddrizzare le linee, togliere i bordi colorati e rendere più nitido quello che la diffrazione ha ammorbidito (correzione o compensazione dell’obiettivo). Su un modello Canon la funzione va attivata prima dello scatto. Un programma di fotoritocco può fare più o meno lo stesso, più tardi, su un [file RAW](handbook:raw-and-jpeg).
+
+## Il bagliore che viene dalla pellicola (alone, halation)
+
+Su pellicola, il bagliore intorno a una lampada può venire anche dalla pellicola stessa. Una luce molto forte attraversa gli strati sensibili alla luce, rimbalza sul retro e li raggiunge una seconda volta. Molte pellicole hanno uno strato scuro che assorbe questa luce (strato antialo). Quella che torna indietro comunque lascia un bagliore intorno ai punti e ai bordi luminosi.
+
+Sulla pellicola a colori il bagliore è spesso rosso. Wikipedia lo spiega con l’ordine degli [strati della pellicola](handbook:how-film-works): quello per la luce rossa è il più vicino al retro, quindi è il primo che la luce incontra tornando.
+
+[[halation]]
+
+CineStill vende la 800Tungsten, una pellicola a cui lo strato scuro sul retro è stato tolto in anticipo. Il produttore descrive un bagliore rosa o rosso intorno a lampade nitide e sovraesposte, che si vede più chiaramente su uno sfondo scuro. Un sensore digitale non ha gli strati della pellicola, quindi non produce questo bagliore. Si può imitare nella modifica. Vedi anche [Stili foto e simulazioni pellicola](handbook:picture-styles).
+
+## Obiettivi che si inclinano o che comprimono l’immagine
+
+**Inclinare** (obiettivo basculante, tilt). In un obiettivo comune la zona nitida è parallela al sensore. Quando l’obiettivo viene inclinato, quella zona sta di traverso. Può seguire un campo dai fiori vicini alle colline lontane, oppure tagliare la scena in modo che sia nitida solo una parte stretta. Una strada vista dall’alto può allora sembrare un modellino. I programmi di fotoritocco possono imitarlo con la sfocatura. Molti obiettivi di questo tipo scorrono anche di lato o verso l’alto (decentramento, shift), come descritto in [Muri che pendono](handbook:converging-verticals).
+
+**Comprimere** (obiettivo anamorfico). Stringe dai lati una veduta larga, di solito a metà della sua larghezza, e più tardi l’immagine viene allargata di nuovo. È nato per il cinema, perché un’immagine molto larga potesse riempire tutto il fotogramma della pellicola. Le lampade fuori fuoco diventano lunghi ovali, e i riflessi (flare) possono attraversare l’inquadratura come una striscia bluastra. Su un sensore digitale che è già largo può essere necessario tagliare via una parte dei lati.
+
+Per nessuna foto di questo sito è registrato l’uso di uno di questi due tipi di obiettivo.
 
 ## Che cosa costa
 

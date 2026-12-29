@@ -13,7 +13,7 @@ Il y en a deux sortes :
 
 Au milieu d’une ombre, la source de lumière est entièrement cachée. Autour se trouve une bordure plus pâle, où [seule une partie de la source est cachée](https://van.physics.illinois.edu/ask/listing/2068) (pénombre). Une fourmi assise dans cette bordure verrait un morceau de soleil dépasser de la feuille.
 
-Plus la chose est loin de la surface, plus la bordure est large. À partir d’une certaine distance, le milieu sombre disparaît et il ne reste qu’une tache pâle et floue. Au soleil, cela arrive à environ 107 fois la largeur de la chose, d’après notre calcul à partir de la taille du soleil : un peu plus de 1 mètre pour une brindille de 1 centimètre d’épaisseur, et presque 11 mètres pour une branche de 10 centimètres.
+Plus la chose est loin de la surface, plus la bordure est large. Les nombres pour le soleil et pour les lampes sont dans [lumière dure et lumière douce](handbook:hard-and-soft-light). À partir d’une certaine distance, le milieu sombre disparaît et il ne reste qu’une tache pâle et floue. Au soleil, cela arrive à environ 107 fois la largeur de la chose, d’après notre calcul à partir de la taille du soleil : un peu plus de 1 mètre pour une brindille de 1 centimètre d’épaisseur, et presque 11 mètres pour une branche de 10 centimètres.
 
 [[borders]]
 
@@ -44,7 +44,7 @@ Sur un sol horizontal, elle ne dépend que de la hauteur de la chose et de celle
 - **10 degrés :** 5,7 fois
 - **5 degrés :** 11 fois
 
-Votre propre ombre sert de repère : si elle est plus courte que vous, le soleil est à plus de 45 degrés. Sur un sol qui descend du côté opposé au soleil, les ombres s’allongent. La longueur seule ne donne pas l’heure, car elle dépend aussi de la date et du lieu.
+Votre propre ombre sert de repère : si elle est plus courte que vous, le soleil est à plus de 45 degrés. Sur un sol qui descend du côté opposé au soleil, les ombres s’allongent. La longueur seule ne donne pas l’heure, car elle dépend aussi de la date et du lieu. La hauteur qu’atteint le soleil est dans [la lumière du jour à la nuit](handbook:time-of-day).
 
 ## Pourquoi les ombres sont-elles bleutées dehors ?
 
@@ -52,7 +52,7 @@ La chose arrête le soleil, mais le ciel bleu éclaire encore l’ombre. [Un fab
 
 Des parties ensoleillées et chaudes à côté d’une ombre la font [paraître encore plus bleue](https://opg.optica.org/ao/abstract.cfm?URI=AO-33-21-4719). Malgré cela, la plupart des gens voient une telle ombre sans couleur, parce que la vue compense la lumière (seul le résumé de cet article a été lu). Un appareil réglé sur la lumière du jour ne la compense pas. Beaucoup d’appareils ont un réglage pour l’ombre ([balance des blancs](handbook:white-balance)), et sa valeur en kelvins diffère d’un fabricant à l’autre.
 
-D’autres choses colorent aussi une ombre. Tout ce qui se trouve à côté peut y envoyer une lumière de sa propre couleur. Quand deux lampes ont des couleurs différentes, chacune éclaire l’ombre de l’autre, et les ombres [n’ont pas la même couleur](https://en.wikipedia.org/wiki/Shadow).
+D’autres choses colorent aussi une ombre. Tout ce qui se trouve à côté peut y envoyer [une lumière de sa propre couleur](handbook:light-direction). Quand deux lampes ont des couleurs différentes, chacune éclaire l’ombre de l’autre, et les ombres [n’ont pas la même couleur](https://en.wikipedia.org/wiki/Shadow).
 
 ## Des motifs, et des taches de soleil rondes
 

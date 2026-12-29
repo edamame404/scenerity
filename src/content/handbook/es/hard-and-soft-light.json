@@ -1,6 +1,6 @@
 {
-	"_source": "ca1445a12850",
-	"title": "Luz dura, luz suave y sombras",
+	"_source": "f3b8a48ad569",
+	"title": "Luz dura y luz suave",
 	"summary": "Una luz pequeña o lejana da sombras de bordes nítidos. Una luz grande, como un cielo nublado, las da suaves o casi no las da.",
 	"figures.soft.items.0.label": "Luz dura",
 	"figures.soft.items.0.note": "La mesa proyecta una sombra oscura de borde bien definido en el suelo y en el asiento de una silla.",
@@ -12,5 +12,12 @@
 	"figures.edges.items.1.label": "Bordes suaves",
 	"figures.edges.items.1.note": "Las partes estrechas de las hojas se funden unas con otras, y los bordes se desvanecen en la pared.",
 	"figures.edges.caption": "Las sombras de dos plantas en paredes claras al sol, una nítida y otra con los bordes difuminados. No se sabe a qué distancia de la pared estaba cada planta.",
+	"figures.statues.items.0.label": "Sol",
+	"figures.statues.items.0.note": "Una sombra de borde bien definido baja por el pecho y el costado de la figura arrodillada.",
+	"figures.statues.items.1.label": "Cielo nublado",
+	"figures.statues.items.1.note": "La piedra se oscurece poco a poco en los pliegues y bajo los brazos, y ninguna sombra proyectada tiene el borde nítido.",
+	"figures.statues.caption": "Dos estatuas bajo dos cielos. También son distintos la piedra, el lugar y la forma, y las manchas oscuras de la segunda son de su superficie, así que la pareja muestra dos aspectos y no es una prueba.",
+	"figures.parasol.caption": "El sol ilumina la tela desde arriba, y vista desde abajo brilla casi entera. En el jardín de detrás, el mismo sol deja una sombra profunda y oscura junto a hierba luminosa.",
+	"figures.curtains.caption": "Las cortinas finas brillan a todo el ancho de la ventana. Dos rayas pequeñas y claras de bordes nítidos, una en el asiento y otra en el suelo, son luz que pasó junto a la tela, probablemente por una rendija.",
 	"figures.subject.caption": "La mancha de luz tiene los lados rectos, y de la planta solo aparece la sombra. El tejido de la estera se ve en la luz y casi desaparece en lo oscuro."
 }

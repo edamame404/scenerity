@@ -21,13 +21,13 @@ Co każde z tych miejsc robi z kształtem, fakturą i twarzą, opisuje artykuł 
 
 [[low]]
 
-Można też pójść w drugą stronę i znaleźć lampę na podstawie gotowego zdjęcia. Poniżej zdradza ją cień słoika.
+Można też pójść w drugą stronę i [znaleźć lampę na podstawie gotowego zdjęcia](handbook:light-direction). Poniżej zdradza ją cień słoika.
 
 [[jar]]
 
 ## Jak daleko stoi lampa
 
-Światło lampy słabnie z odległością, a to zmienia również tło. Powiedzmy, że ściana jest 3 metry za motywem. Z naszych obliczeń wynika, że dociera do niej taka część światła, które pada na motyw:
+Światło lampy [słabnie z odległością](handbook:hard-and-soft-light), a to zmienia również tło. Powiedzmy, że ściana jest 3 metry za motywem. Z naszych obliczeń wynika, że dociera do niej taka część światła, które pada na motyw:
 
 - lampa pół metra od motywu: około 1/50
 - lampa w odległości 1 metra: 1/16
@@ -52,7 +52,7 @@ Goła żarówka jest mała i daje wyraźne cienie. Abażur albo klosz z mleczneg
 
 Okna nie da się przesunąć, więc przemieszczają się motyw i aparat. Obróć osobę twarzą do okna, żeby światło było równe. Obróć ją bokiem, żeby jedna połowa była jasna, a druga ciemna. Stań plecami do okna albo obok niego i zobacz, jak zmieniają się cienie.
 
-- **Bez bezpośredniego słońca** okno jest dużym światłem, w którym widać niebo.
+- **Bez bezpośredniego słońca** okno jest dużym światłem, w którym widać niebo. Czy do okna na północ, południe, wschód lub zachód zagląda słońce i kiedy, opisuje artykuł o [świetle w ciągu dnia i nocy](handbook:time-of-day).
 - **Blisko okna** obie strony twarzy mocno się różnią. [Dalej w głębi pokoju](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/) różnica jest mniejsza i robi się ciemniej.
 - **Prawie zasunięte zasłony** zostawiają wąski pas światła.
 - **Lampy w pokoju** dodają własne cienie, a często też inny kolor. Gdy są zgaszone, zostaje tylko okno.
@@ -96,7 +96,7 @@ Przy dwóch jednakowych małych lampach można to ustawić odległością. Lampa
 
 **Połysk na skórze.** Może go powodować błysk skierowany prosto od strony aparatu. Światło [odbite od sufitu lub ściany](https://imaging.nikon.com/support/digitutor/d850/techniques/201701_15_01_sl.html) daje mniej połysku i bardziej miękkie cienie.
 
-**Kolor, którego nikt nie planował.** Lampy różnych rodzajów albo lampa i okno mogą się różnić kolorem ([kilka rodzajów światła naraz](handbook:mixed-light)). Ściany dodają kolor światła, które odbijają, a najbardziej widać go w cieniach. Biały karton między ścianą a motywem zasłania ścianę, a dalej od niej kolor słabnie.
+**Kolor, którego nikt nie planował.** Lampy różnych rodzajów albo lampa i okno mogą się różnić kolorem ([kilka rodzajów światła naraz](handbook:mixed-light)). Ściany dodają kolor [światła, które odbijają](handbook:light-direction), a najbardziej widać go w cieniach. Biały karton między ścianą a motywem zasłania ścianę, a dalej od niej kolor słabnie.
 
 [[red]]
 

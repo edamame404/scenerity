@@ -53,7 +53,7 @@ Il contrario si chiama sviluppo pull: troppa luce, poi uno sviluppo più breve. 
 
 ## Che cosa se ne sa
 
-Questi dati vengono dai test degli stessi produttori. Non si è trovato nessuno studio che chieda a chi guarda di confrontare foto con sviluppo push e foto sviluppate normalmente.
+Questi dati vengono dai test degli stessi produttori. Non si è trovato nessuno studio che chieda a chi guarda di confrontare foto con sviluppo push e foto sviluppate normalmente. Le prove su come le persone vedono la grana sono in [disturbo e grana](handbook:noise-reduction-and-grain).
 
 ## Da provare
 

@@ -1,6 +1,6 @@
-## O que são os modos de foco
+## O que são os modos de foco AF-S e AF-C
 
-Quando você pressiona o botão do obturador até a metade, a câmera mede a distância até o assunto e move a lente de acordo com ela. O modo de foco define o que acontece em seguida.
+Quando você pressiona o botão do obturador até a metade, a câmera descobre em que posição a lente deixa o assunto nítido e a leva até lá (foco automático, AF). O modo de foco define o que acontece em seguida.
 
 - **Focar uma vez.** A câmera foca e mantém essa distância enquanto o botão continua pressionado até a metade. O nome mais comum é AF-S; a Canon chama de One-Shot.
 - **Continuar acompanhando.** A câmera segue focando enquanto a distância muda. É o AF-C, ou Servo na Canon.
@@ -17,6 +17,16 @@ Quando você pressiona o botão do obturador até a metade, a câmera mede a dis
 A direção também conta. Quem atravessa a cena de um lado a outro fica quase à mesma distância. Quem anda na sua direção, não.
 
 [[runner]]
+
+## Como a câmera encontra o foco
+
+**Comparar duas vistas** (detecção de fase). A luz que passa por bordas opostas da lente dá duas vistas um pouco diferentes. Quando elas não coincidem, o deslocamento entre as duas diz à câmera para que lado mover a lente e mais ou menos quanto. As câmeras com espelho (SLR) têm um sensor separado para isso. Muitas câmeras sem espelho fazem isso com pixels do próprio sensor de imagem.
+
+**Procurar os contornos mais nítidos** (detecção de contraste). A câmera move a lente e observa o quanto o claro e o escuro se diferenciam. Uma imagem só não mostra para que lado ir, por isso a lente passa do ponto mais nítido e volta. Você pode ver a imagem perder a nitidez e recuperá-la (em inglês, hunting). É mais difícil acompanhar assim um assunto em movimento.
+
+**As duas juntas** (híbrido). As duas vistas levam a lente até perto do foco, e os contornos resolvem o resto.
+
+As duas maneiras precisam de algum detalhe para trabalhar, e uma parede lisa oferece pouco.
 
 ## Mais duas escolhas
 
@@ -46,4 +56,5 @@ As descrições daqui vêm dos manuais dos fabricantes, que dizem para que cada 
 
 - Peça a alguém que ande na sua direção. Faça dez fotos com cada modo e conte aquelas em que os olhos estão nítidos.
 - Foque uma vez em uma xícara, mantenha o botão pressionado até a metade e dê um passo para trás. Olhe para a xícara na foto.
+- Aponte a câmera para uma parede lisa e depois para a borda de uma porta, pressionando o botão até a metade a cada vez. Observe se a imagem perde a nitidez antes de ficar nítida.
 - Use só o botão traseiro durante um passeio. Depois, procure as fotos em que você se esqueceu dele.

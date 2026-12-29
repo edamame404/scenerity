@@ -21,13 +21,13 @@ O que cada lugar faz com a forma, com a textura e com um rosto está no artigo s
 
 [[low]]
 
-Você também pode fazer o caminho inverso e encontrar a lâmpada em uma foto pronta. A sombra do pote abaixo a denuncia.
+Você também pode fazer o caminho inverso e [encontrar a lâmpada em uma foto pronta](handbook:light-direction). A sombra do pote abaixo a denuncia.
 
 [[jar]]
 
 ## A que distância fica a lâmpada
 
-A luz de uma lâmpada enfraquece com a distância, e isso muda também o fundo. Digamos que a parede esteja 3 metros atrás do assunto. Pelo nosso cálculo, a parede recebe esta parte da luz que chega ao assunto:
+A luz de uma lâmpada [enfraquece com a distância](handbook:hard-and-soft-light), e isso muda também o fundo. Digamos que a parede esteja 3 metros atrás do assunto. Pelo nosso cálculo, a parede recebe esta parte da luz que chega ao assunto:
 
 - lâmpada a meio metro do assunto: cerca de 1/50
 - lâmpada a 1 metro: 1/16
@@ -52,7 +52,7 @@ Uma lâmpada sem cúpula é pequena e dá sombras nítidas. Uma cúpula ou um gl
 
 Não dá para mover uma janela, então quem muda de lugar são o assunto e a câmera. Vire o assunto de frente para a janela para ter uma luz uniforme. Vire-o de lado para ter uma metade clara e outra escura. Fique de costas para a janela, ou ao lado dela, e veja como as sombras mudam.
 
-- **Sem sol direto,** a janela é uma luz grande que mostra o céu.
+- **Sem sol direto,** a janela é uma luz grande que mostra o céu. Se uma janela voltada para o norte, o sul, o leste ou o oeste recebe sol, e quando, está em [a luz ao longo do dia e da noite](handbook:time-of-day).
 - **Perto da janela,** os dois lados de um rosto são bem diferentes. [Mais para dentro do cômodo](https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/), a diferença é menor, e fica mais escuro.
 - **Cortinas quase fechadas** deixam uma faixa estreita de luz.
 - **As lâmpadas do cômodo** acrescentam as suas próprias sombras e, muitas vezes, outra cor. Com elas apagadas, fica só a janela.
@@ -96,7 +96,7 @@ Com duas lâmpadas pequenas iguais, você pode acertar isso pela distância. Uma
 
 **Brilho na pele.** Um flash apontado direto da câmera pode causá-lo. Mandada [para o teto ou para uma parede](https://imaging.nikon.com/support/digitutor/d850/techniques/201701_15_01_sl.html), a luz dele dá menos brilho e sombras mais suaves.
 
-**Cor que você não escolheu.** Lâmpadas de tipos diferentes, ou uma lâmpada e uma janela, podem ter cores diferentes ([luz mista](handbook:mixed-light)). As paredes acrescentam a cor da luz que devolvem, e ela aparece mais nas sombras. Um cartão branco entre a parede e o assunto a cobre, e longe da parede ela enfraquece.
+**Cor que você não escolheu.** Lâmpadas de tipos diferentes, ou uma lâmpada e uma janela, podem ter cores diferentes ([luz mista](handbook:mixed-light)). As paredes acrescentam a cor da [luz que devolvem](handbook:light-direction), e ela aparece mais nas sombras. Um cartão branco entre a parede e o assunto a cobre, e longe da parede ela enfraquece.
 
 [[red]]
 

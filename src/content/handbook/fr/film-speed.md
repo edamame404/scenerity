@@ -53,7 +53,7 @@ L’opération inverse s’appelle retenir (pull) : trop de lumière, puis un d
 
 ## Ce que l’on en sait
 
-Ces chiffres viennent des essais des fabricants eux-mêmes. On n’a trouvé aucune étude qui demande à des observateurs de comparer des photos poussées et des photos développées normalement.
+Ces chiffres viennent des essais des fabricants eux-mêmes. On n’a trouvé aucune étude qui demande à des observateurs de comparer des photos poussées et des photos développées normalement. Des tests sur la façon dont les gens voient le grain se trouvent dans [Bruit et grain](handbook:noise-reduction-and-grain).
 
 ## À essayer
 

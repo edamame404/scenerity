@@ -1,6 +1,6 @@
 ## Czym się różni migawka mechaniczna od elektronicznej
 
-Migawka zaczyna i kończy zapis światła. Od jej rodzaju zależy, czy robią to kurtyny, czy sama matryca. Jeden aparat może mieć kilka rodzajów migawki.
+Migawka zaczyna i kończy zapis światła. Jeden aparat może mieć kilka rodzajów migawki, a każdy ma swoje zalety i wady.
 
 - **Mechaniczna.** Kurtyny przed matrycą otwierają się i zamykają.
 - **Elektroniczna pierwsza kurtyna.** Matryca sama zaczyna zdjęcie, a kończy je prawdziwa kurtyna.
@@ -14,7 +14,7 @@ Większość migawek elektronicznych odczytuje matrycę rząd po rzędzie (rolli
 
 **Dźwięk i drgania.** Migawka elektroniczna może działać bezgłośnie i żadna kurtyna nie porusza aparatem. Elektroniczną pierwszą kurtynę słychać, ale [drgania aparatu](handbook:camera-shake) są przy niej mniejsze niż przy migawce mechanicznej.
 
-**Najkrótszy czas.** W pięciu sprawdzonych tu aparatach migawka mechaniczna dochodzi do 1/8000 sekundy. Tak samo elektroniczna w Panasonicu S5II i Sony A7 IV. W Canonie R6 Mark II i Nikonie Z6III dochodzi ona do 1/16000, a w Fujifilm X-T3 do 1/32000.
+**Najkrótszy czas.** W pięciu sprawdzonych tu aparatach migawka mechaniczna dochodzi do 1/8000 sekundy. Tak samo elektroniczna w Panasonicu S5II i Sony A7 IV. W Canonie EOS R6 Mark II i Nikonie Z6III dochodzi ona do 1/16000, a w Fujifilm X-T3 do 1/32000.
 
 **Rzeczy w ruchu.** Podczas odczytu rzędów szybki motyw przesuwa się dalej, więc może się na zdjęciu pochylić, rozciągnąć albo wygiąć. Nieruchomy budynek też może się pochylić, gdy szybko obraca się aparat.
 
@@ -23,6 +23,14 @@ Większość migawek elektronicznych odczytuje matrycę rząd po rzędzie (rolli
 [[blades]]
 
 Przy krótszym [czasie naświetlania](handbook:shutter-speed) każdy rząd jest ostrzejszy, ale wygięcie zostaje.
+
+## Migawka w obiektywie
+
+W niektórych aparatach migawka mechaniczna znajduje się w obiektywie, zwykle obok przysłony (migawka centralna, leaf shutter). Cienkie listki otwierają się od środka na zewnątrz i znowu się zamykają. Mają ją modele Fujifilm X100, a także obiektywy Hasselblada do aparatów serii X.
+
+**Z lampą błyskową.** Cały obraz jest odsłonięty naraz, więc nie ma ruchomej szczeliny, która mogłaby zostawić ciemny pas. Hasselblad podaje, że lampa błyskowa działa przy wszystkich czasach jego migawek w obiektywach. Przy kurtynach istnieje granica, w większości aparatów Fujifilm X to 1/180 albo 1/250 ([lampa błyskowa](handbook:flash)). Przy najkrótszych czasach listki mogą się zamknąć, zanim skończy się długi błysk, i część jego światła przepada.
+
+**Co jeszcze jest inne.** Migawka centralna jest cicha i prawie nie porusza aparatem. Jej najkrótszy czas jest zwykle dłuższy niż przy kurtynach: około 1/500 w wielu starszych obiektywach, 1/2000 lub 1/4000 w obiektywach Hasselblada. W niektórych obiektywach wydłuża się jeszcze bardziej przy szeroko otwartej przysłonie. Jeśli obiektywy są wymienne, każdy potrzebuje własnej migawki, co zwiększa rozmiar i cenę.
 
 ## Pasy w świetle lamp
 
@@ -42,7 +50,7 @@ Wiele lamp jaśnieje i ciemnieje 100 albo 120 razy na sekundę (migotanie świat
 
 Producenci rzadko podają, jak długo trwa odczyt. [Astronomowie zmierzyli](https://arxiv.org/abs/2608.28304) od około 14 do 39 tysięcznych sekundy w 11 typach kamer wideo. Aparatów fotograficznych nie sprawdzano, a przeczytano tylko wersję sprzed recenzji naukowej.
 
-W [badaniu na Purdue University](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf) 50 osób porównywało nieruchome obrazy, z których część pochylono o około 4 do 12 stopni, jakby aparat się obrócił. Przy takim samym rozmyciu obraz bardziej pochylony często oceniano niżej. Efekt był słabszy w scenie z wieloma zakrzywionymi krawędziami. Nie znaleziono badania o wygiętych łopatach ani o najmniejszym pochyleniu, jakie ludzie zauważają.
+W [badaniu na Purdue University](https://engineering.purdue.edu/VADL/publications/Bai_hvei17.pdf) 50 osób porównywało nieruchome obrazy, z których część pochylono o około 4 do 12 stopni, jakby aparat się obrócił. Przy takim samym rozmyciu obraz bardziej pochylony często oceniano niżej. Efekt był słabszy w scenie z wieloma zakrzywionymi krawędziami. Nie znaleziono badania o wygiętych łopatkach ani o najmniejszym pochyleniu, jakie ludzie zauważają.
 
 ## Co wypróbować
 

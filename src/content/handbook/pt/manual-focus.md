@@ -1,6 +1,6 @@
 ## O que é o foco manual
 
-A câmera deixa a distância por sua conta (foco manual, ou MF). Você gira um anel na lente, e a parte nítida da cena se aproxima ou se afasta. Em alguns celulares, um controle deslizante faz o mesmo.
+No foco manual (MF), a câmera deixa a distância por sua conta. Você gira um anel na lente, e a parte nítida da cena se aproxima ou se afasta. Em alguns celulares, um controle deslizante faz o mesmo.
 
 [[flowers]]
 
@@ -19,6 +19,8 @@ Isso ajuda quando a câmera tem dificuldade para escolher: no escuro, através d
 **Os contornos coloridos (peaking)** marcam as bordas que parecem nítidas para a câmera. Um nível mais alto marca mais bordas, inclusive as que estão um pouco fora de foco. Os contornos reagem ao contraste, por isso uma bochecha lisa pode ficar sem marcas enquanto um cartaz impresso se enche delas. Eles não são salvos na foto.
 
 **Setas e imagens divididas.** Algumas câmeras mostram para que lado girar. Outras dividem o meio da imagem em faixas que se alinham quando o foco está certo.
+
+**Uma imagem dupla.** Algumas câmeras de filme com uma janelinha separada mostram uma segunda imagem pequena no meio da vista (telêmetro). Você gira o anel até que as duas imagens fiquem uma sobre a outra. O artigo sobre o [visor](handbook:viewfinders) descreve essa janelinha.
 
 [[helpers]]
 

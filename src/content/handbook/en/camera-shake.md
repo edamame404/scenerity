@@ -12,7 +12,7 @@ This is a different thing from a moving subject, where the subject smears and th
 
 **Stabilisation.** Parts of the lens or the sensor move against the shake (IS, VR, SteadyShot). It allows a longer time by hand. A walking person stays as blurred as before, because it corrects only the camera.
 
-**Support.** A tripod, a wall, a table or elbows against the body all help. With a tripod, a two second timer lets the shaking from your finger fade away.
+**Support.** A tripod, a wall, a table or elbows against the body all help. With a tripod, a two second timer lets the shaking from your finger fade away. Raising the middle column adds height and makes the tripod less steady. A photo magazine and the tripod maker Benro both advise extending the legs first, the thickest parts before the thin ones.
 
 [[burners]]
 

@@ -30,6 +30,7 @@ How large a thing is recorded can be written as a number (magnification). At 1:1
 - Light. Very near, less of it reaches the sensor. The widest opening of that 105 mm lens is f/2.8 for far things and f/4.5 at its nearest.
 - A smaller opening makes the sharp slice deeper. It also needs a longer time or a higher ISO.
 - The camera or your hand can shade the subject.
+- On a camera with a separate window, the window and the lens see slightly different pictures (parallax). The nearer the subject, the larger the shift, so the edges may fall elsewhere than you saw. See [viewfinders](handbook:viewfinders).
 - Several shots focused at different distances can be joined (focus stacking), but whatever moves between them can leave traces. More is in [several frames in one](handbook:several-frames).
 
 ## What is known about it

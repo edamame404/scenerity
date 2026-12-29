@@ -20,6 +20,8 @@ Esto ayuda cuando a la cámara le cuesta elegir: en la oscuridad, a través de u
 
 **Flechas e imágenes partidas.** Algunas cámaras indican hacia qué lado girar. Otras dividen el centro de la imagen en franjas que se alinean cuando el enfoque es correcto.
 
+**Una imagen doble.** Algunas cámaras analógicas con una ventanita aparte muestran una segunda imagen pequeña en el centro de la vista (telémetro). Giras el anillo hasta que las dos imágenes quedan una encima de la otra. Esa ventanita se describe en [El visor](handbook:viewfinders).
+
 [[helpers]]
 
 Algunas cámaras también pueden mezclar las dos formas. Primero enfoca la cámara, y tú corriges con el anillo mientras el botón está a medio pulsar (DMF en Sony, AF+MF en Fujifilm).

@@ -3,7 +3,7 @@ summary:
   en: A low sun gives long shadows and warmer colour, clouds even the light out, and at night lamps take over. Golden hour has no single definition.
   uk: Низьке сонце дає довгі тіні й тепліший колір, хмари вирівнюють світло, а вночі його дають лампи. Єдиного визначення золотої години немає.
 cover: rome/20-scuola-pontificia
-related: [hard-and-soft-light, light-direction, white-balance, mixed-light, long-exposure]
+related: [shadows, hard-and-soft-light, light-direction, white-balance, mixed-light, long-exposure]
 figures:
   shadows:
     kind: pair
@@ -17,6 +17,31 @@ figures:
     caption:
       en: The lower the light stands, the longer the shadow of the same thing. The time of day is not known for either photo.
       uk: Що нижче стоїть світло, то довша тінь тієї самої речі. Час доби для обох фото невідомий.
+  edge:
+    kind: photo
+    image: tuscany/22-yellow-house
+    caption:
+      en: The sky is pale violet-blue at the top and nearly white above the hills. It is far brighter than the ground, which has turned almost black. The time of day was not written down.
+      uk: Угорі небо блідо-фіолетово-синє, а над пагорбами майже біле. Воно значно світліше за землю, яка стала майже чорною. Час доби не записано.
+  street:
+    kind: photo
+    image: malaga/16-red-light
+    draw: [{ line: [0.70, 0.652, 0.565, 0.762] }]
+    caption:
+      en: Sun lies on part of the upper floors, and the lower part of the house is in shade. The line follows part of the border between them. The time of day was not written down.
+      uk: Сонце лежить на частині верхніх поверхів, а нижня частина будинку в тіні. Лінія йде вздовж частини межі між ними. Час доби не записано.
+  clouds:
+    kind: photo
+    image: vienna/01-glass-facade
+    caption:
+      en: Small clouds low in the sky have a warm colour, and the glass mirrors some of them. No direct sun can be seen on the buildings. The time of day was not written down.
+      uk: Невеликі хмари низько в небі мають теплий колір, і скло віддзеркалює деякі з них. Прямого сонця на будівлях не видно. Час доби не записано.
+  lamps:
+    kind: photo
+    image: rome/20-scuola-pontificia
+    caption:
+      en: At night the lamps decide what can be seen. The door and the triangle above it (pediment) are bright, branches show as dark lines, and the rest of the building sinks into the dark.
+      uk: Уночі від ламп залежить, що буде видно. Двері й трикутник над ними (фронтон) яскраві, гілки видно як темні лінії, а решта будівлі тоне в темряві.
   columns:
     kind: pair
     items:
@@ -29,16 +54,32 @@ figures:
     caption:
       en: The same three columns from two places and under two skies.
       uk: Ті самі три колони з двох місць і під різним небом.
-  lamps:
+  floor:
     kind: photo
-    image: rome/20-scuola-pontificia
+    image: tuscany/02-sun-on-floor
+    draw: [{ box: [0.25, 0.58, 0.45, 0.32] }]
     caption:
-      en: At night the lamps decide what can be seen. The door and the triangle above it (pediment) are bright, branches show as dark lines, and the rest of the building sinks into the dark.
-      uk: Уночі від ламп залежить, що буде видно. Двері й трикутник над ними (фронтон) яскраві, гілки видно як темні лінії, а решта будівлі тоне в темряві.
+      en: A patch of sun crosses the tiles and a rug, and most of the room stays dark. The marked part shows the ribs of the rug, because the light comes in at a slant.
+      uk: Сонячна пляма перетинає плитку й килимок, а більша частина кімнати лишається темною. У позначеній частині видно рубчики килимка, бо світло падає навскіс.
 sources:
   - { name: "Golden hour, Wikipedia", url: "https://en.wikipedia.org/wiki/Golden_hour_(photography)" }
   - { name: "Blue hour, Wikipedia", url: "https://en.wikipedia.org/wiki/Blue_hour" }
   - { name: "Spitschan and others 2016: outdoor light and the height of the sun", url: "https://www.nature.com/articles/srep26756" }
   - { name: "Exposure value, Wikipedia (light in common scenes)", url: "https://en.wikipedia.org/wiki/Exposure_value" }
-  - { name: "Canon: white balance presets in kelvin", url: "https://cam.start.canon/en/C017/manual/html/UG-03_Shooting-1_0190.html" }
   - { name: "Smalley and White 2023: sunrise, sunset and weather in landscapes, 2,509 people (abstract read)", url: "https://doi.org/10.1016/j.jenvp.2023.101955" }
+  - { name: "timeanddate.com: sun tables for Lviv, June 2026", url: "https://www.timeanddate.com/sun/ukraine/lviv?month=6&year=2026" }
+  - { name: "timeanddate.com: sun tables for Lviv, December 2026", url: "https://www.timeanddate.com/sun/ukraine/lviv?month=12&year=2026" }
+  - { name: "timeanddate.com: sun tables for Vienna, June 2026", url: "https://www.timeanddate.com/sun/austria/vienna?month=6&year=2026" }
+  - { name: "timeanddate.com: sun tables for Vienna, December 2026", url: "https://www.timeanddate.com/sun/austria/vienna?month=12&year=2026" }
+  - { name: "timeanddate.com: sun tables for Málaga, June 2026", url: "https://www.timeanddate.com/sun/spain/malaga?month=6&year=2026" }
+  - { name: "timeanddate.com: sun tables for Málaga, December 2026", url: "https://www.timeanddate.com/sun/spain/malaga?month=12&year=2026" }
+  - { name: "PVEducation: height of the sun at noon", url: "https://pveducation.org/pvcdrom/properties-of-sunlight/elevation-angle" }
+  - { name: "NOAA: equations for the position of the sun, used for the minutes", url: "https://gml.noaa.gov/grad/solcalc/solareqns.PDF" }
+  - { name: "Paul Schlyter: light on the ground by height of the sun", url: "https://stjarnhimlen.se/comp/radfaq.html" }
+  - { name: "Air mass, Wikipedia: how much air sunlight crosses", url: "https://en.wikipedia.org/wiki/Air_mass_(solar_energy)" }
+  - { name: "timeanddate.com: blue hour", url: "https://www.timeanddate.com/astronomy/blue-hour.html" }
+  - { name: "US National Weather Service: twilight", url: "https://www.weather.gov/fsd/twilight" }
+  - { name: "NOAA: azimuth and elevation, glossary", url: "https://gml.noaa.gov/grad/solcalc/glossary.html" }
+  - { name: "timeanddate.com: measuring the sky with your hand", url: "https://www.timeanddate.com/astronomy/measuring-the-sky-by-hand.html" }
+  - { name: "NASA: looking at the sun and eye safety", url: "https://science.nasa.gov/eclipses/safety/" }
+  - { name: "Cleveland Museum of Art: André Kertész, Tisza-Szalka", url: "https://clevelandart.org/art/2021.114" }

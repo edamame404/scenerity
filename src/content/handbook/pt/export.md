@@ -24,11 +24,11 @@ O mesmo número dá arquivos diferentes para fotos diferentes.
 
 **Cor.** Muitas telas são ajustadas para a gama de cores sRGB. Um arquivo salvo em um [espaço de cor](handbook:colour-space) mais amplo pode parecer diferente em um programa que ignora isso.
 
-## O tamanho no papel
+## Resolução e tamanho no papel
 
-A resolução para impressão, contada em pixels por polegada (ppi, muitas vezes chamados de dpi), liga o tamanho no papel aos pixels. Divida os pixels por esse número e você terá as polegadas. Uma foto com 3000 pixels de largura dá 10 polegadas, cerca de 25 cm, com 300 por polegada. Com 150, dá 20 polegadas, cerca de 51 cm.
+A resolução em pixels por polegada (ppi, muitas vezes chamada de dpi) liga o tamanho no papel aos pixels. Divida os pixels por esse número e você terá as polegadas. Uma foto com 3000 pixels de largura dá 10 polegadas, cerca de 25 cm, com 300 por polegada. Com 150, dá 20 polegadas, cerca de 51 cm.
 
-Mudar só esse número no arquivo não acrescenta nem tira pixels. Uma impressão grande na parede é vista de mais longe, por isso pode se virar com menos pixels por polegada do que uma pequena na mão.
+Mudar só esse número no arquivo não acrescenta nem tira pixels. Uma impressão grande na parede é vista de mais longe, por isso pode ter menos pixels por polegada do que uma pequena na mão.
 
 ## Nitidez e luz no papel
 
@@ -38,11 +38,27 @@ Uma tela emite luz, e o papel só a reflete. Se a tela estiver muito clara duran
 
 [[darker]]
 
+## O que os sites de compartilhamento fazem com um arquivo
+
+Um site pode fazer a própria cópia do que você envia. A página de ajuda do Instagram, lida em dezembro de 2026, diz que fotos com mais de 1080 pixels de largura são reduzidas a essa largura, e fotos com menos de 320 são ampliadas para 320. Um formato mais largo que 1,91:1 ou mais alto que 3:4 é cortado. Uma foto de 6000 por 4000 pixels passa a ter 1080 por 720, cerca de 3% dos pixels dela.
+
+Se você mesmo fizer a cópia menor e o corte, vê o resultado antes dos outros.
+
+As anotações dentro do arquivo também podem sumir. Em [um teste de 2019](https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/), as cópias salvas do Twitter não tinham mais nenhuma, e o Facebook conservou algumas sobre direitos. O Dropbox e o Google Drive entregaram o arquivo original. Os sites mudam, por isso hoje pode ser diferente.
+
+## Maneiras de mostrar o seu trabalho
+
+- **Um site de compartilhamento** já tem gente nele. Ele define o tamanho e, muitas vezes, a ordem em que as fotos são vistas.
+- **Um site próprio** deixa você escolher tamanho, ordem e palavras. É você quem cuida dele, e as pessoas precisam encontrá-lo.
+- **Uma impressão, um livro ou uma parede** tem tamanho e ordem fixos. Menos gente vê, e a luz do ambiente importa. Veja [mandar imprimir uma foto](handbook:getting-a-print).
+
+Várias fotos mostradas juntas também influenciam umas às outras, e disso trata [montar uma série](handbook:making-a-series).
+
 ## O que isso custa
 
 - Os detalhes perdidos em uma cópia pequena ou muito comprimida não voltam quando você a amplia.
 - Cada vez que um JPEG é salvo de novo, ele pode perder mais um pouco. Um arquivo grande demora mais para ser enviado e aberto.
-- O lugar onde a foto foi tirada pode ir dentro do arquivo, nos [metadados da foto](handbook:photo-data). Um iPhone inclui esse dado quando você compartilha uma foto, a não ser que você desative Localização em Opções.
+- O lugar onde a foto foi tirada pode ir [dentro do arquivo, nos dados EXIF](handbook:photo-data). Um iPhone inclui esse dado quando você compartilha uma foto, a não ser que você desative Localização em Opções.
 
 ## O que os estudos encontraram
 

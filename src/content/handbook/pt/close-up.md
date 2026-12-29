@@ -1,6 +1,6 @@
 ## O que é a fotografia macro
 
-Você chega tão perto que uma coisa pequena ocupa boa parte do quadro: uma flor, um inseto, um anel. Toda lente tem uma distância mínima em que ainda consegue focar. Mais perto que isso, a foto fica sem nitidez, não importa para onde você gire o anel de foco.
+Em um close-up, você chega tão perto que uma coisa pequena ocupa boa parte do quadro: uma flor, um inseto, um anel. Toda lente tem uma distância mínima em que ainda consegue focar. Mais perto que isso, a foto fica sem nitidez, não importa para onde você gire o anel de foco.
 
 O tamanho com que uma coisa é registrada pode ser escrito como um número (ampliação). Em 1:1, ou tamanho real, um besouro de 1 centímetro ocupa também 1 centímetro no sensor. A palavra macro é muito usada para essa faixa. A lente zoom com que foi feita a libélula mais abaixo chega a 0,15 do tamanho real, e uma lente macro chega a 1:1.
 
@@ -30,6 +30,7 @@ O tamanho com que uma coisa é registrada pode ser escrito como um número (ampl
 - Luz. Muito de perto, menos luz chega ao sensor. A maior abertura daquela lente de 105 mm é f/2.8 para coisas distantes e f/4.5 na distância mínima.
 - Uma abertura menor deixa a fatia nítida mais profunda. Ela também exige um tempo mais longo ou um ISO mais alto.
 - A câmera ou a sua mão pode fazer sombra no assunto.
+- Em uma câmera com janelinha separada, a janelinha e a lente veem imagens um pouco diferentes (paralaxe). Quanto mais perto o assunto, maior o desvio, por isso as bordas podem cair em um lugar diferente do que você viu. Veja [visor: olhar através da câmera](handbook:viewfinders).
 - Várias fotos focadas em distâncias diferentes podem ser unidas (empilhamento de foco), mas o que se mexe entre uma e outra pode deixar rastros. Há mais sobre isso em [várias fotos em uma](handbook:several-frames).
 
 ## O que se sabe sobre isso

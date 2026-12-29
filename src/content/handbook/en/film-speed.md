@@ -53,7 +53,7 @@ The opposite is called pulling: too much light, then shorter development. [Kodak
 
 ## What is known about it
 
-These figures come from the makers' own tests. No study was found that asks viewers to compare pushed and normally developed photos.
+These figures come from the makers' own tests. No study was found that asks viewers to compare pushed and normally developed photos. Tests of how people see grain are in [noise and grain](handbook:noise-reduction-and-grain).
 
 ## Things to try
 

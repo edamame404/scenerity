@@ -9,6 +9,16 @@ Há dois tipos, e os programas muitas vezes têm um controle de redução de ru�
 
 [[strong]]
 
+## Qual é a diferença entre grão e ruído
+
+A imagem ampliada acima vem de uma foto feita com uma câmera de filme, a Olympus OM-1n, então os pontinhos dela começaram como grão. Neste tamanho, não dá para distinguir cada aglomerado.
+
+**O grão** vem de cristais de prata de tamanhos diferentes, que ficam agrupados no filme. O que acontece em um ponto está ligado aos pontos vizinhos. Há mais sobre os cristais em [como funciona o filme fotográfico](handbook:how-film-works).
+
+**O ruído** começa em cada pixel separadamente, por isso um pixel não diz nada sobre o seguinte. O programa que transforma o registro em imagem altera esse padrão, e em uma foto pronta os pontinhos também podem ter se espalhado. [Engenheiros do DxO Labs](https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf) escrevem que o ruído dos pixels, quando suavizado, pode ficar parecido com grão.
+
+No mesmo artigo, de 2012, eles mediram vários filmes e câmeras digitais. As áreas lisas pareceram muito mais granuladas no filme do que em um sensor digital, também sem redução de ruído. A DxO faz programas de edição de fotos e testa câmeras.
+
 ## O que muda quando você mexe nisso
 
 **Mais suavização** (redução de ruído) deixa céus, paredes e sombras uniformes. O programa precisa adivinhar quais pontos pequenos são ruído e quais pertencem à cena. Para ele, penas, grama e cabelo se parecem muito com ruído.

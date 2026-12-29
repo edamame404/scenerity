@@ -28,6 +28,12 @@ Most styles can be adjusted. Colour strength (saturation) and contrast are the u
 
 Some cameras add effects beside the style. On the Fujifilm X-T5, Color Chrome Effect keeps more shades in very strong reds, yellows and greens. Grain Effect adds specks like those of film, with a choice of strength and size.
 
+## Film names on digital looks
+
+A film name on a menu is the name of a look. Velvia is also a real slide film that Fujifilm has sold. Classic Chrome never was a film: [Fujifilm says](https://www.fujifilm-x.com/en-gb/stories/film-simulation-classic-chrome/) it was not designed to reproduce an existing one, and that it aims at the mood of documentary photos and magazines. How close the other looks come to their films was not checked for this article.
+
+**The glow round lamps.** On film, light that bounces back from behind can leave a halo round bright lamps, often a red one on colour film ([glow from the film](handbook:lens-traits)). A sensor does not make it, and some editing programs imitate it. A [mist filter](handbook:filters) spreads light in another way, in front of the lens.
+
 ## What it costs
 
 - In a JPEG the recipe is part of the picture. Canon warns that colour cannot be brought back from a JPEG shot in its black and white style.

@@ -1,4 +1,4 @@
-## Qué son los estilos de imagen
+## Qué son los estilos de imagen y las simulaciones de película
 
 La cámara tiene que convertir lo que registró el sensor en una imagen terminada. Un estilo de imagen es una receta ya preparada de color, contraste y nitidez. La cámara la aplica cuando guarda un JPEG.
 
@@ -22,11 +22,17 @@ Los estilos sin color se describen en [blanco y negro](handbook:black-and-white)
 
 ## Hacer tu propia receta
 
-La mayoría de los estilos se pueden ajustar. Los controles habituales son la intensidad del color (saturación) y el contraste. Canon numera ambos de -4 a +4. Hay más sobre esto en [contraste y nitidez](handbook:in-camera-look). Muchas cámaras pueden guardar una receta modificada con un nombre o un número propio (ajuste preestablecido).
+La mayoría de los estilos se pueden ajustar. Los controles habituales son la intensidad del color (saturación) y el contraste. Canon numera ambos de −4 a +4. Hay más sobre esto en [contraste y nitidez](handbook:in-camera-look). Muchas cámaras pueden guardar una receta modificada con un nombre o un número propio (ajuste preestablecido).
 
 [[adjusted]]
 
 Algunas cámaras añaden efectos aparte del estilo. En la Fujifilm X-T5, Color Chrome Effect conserva más matices en los rojos, amarillos y verdes muy intensos. Grain Effect añade motas como las de la película, y se pueden elegir su intensidad y su tamaño.
+
+## Nombres de películas en aspectos digitales
+
+El nombre de una película en un menú es el nombre de un aspecto. Velvia es también una película de diapositivas de verdad, que Fujifilm ha vendido. Classic Chrome nunca fue una película: [Fujifilm dice](https://www.fujifilm-x.com/en-gb/stories/film-simulation-classic-chrome/) que no se diseñó para reproducir una existente y que busca el ambiente de las fotos documentales y las revistas. Para este artículo no se comprobó cuánto se acercan los demás aspectos a sus películas.
+
+**El resplandor alrededor de las lámparas.** En la película, la luz que rebota desde detrás puede dejar un halo alrededor de las lámparas intensas, a menudo rojo en la película en color ([Lo que añade el objetivo](handbook:lens-traits) trata también de este halo). Un sensor no lo produce, y algunos programas de edición lo imitan. Un [filtro difusor](handbook:filters) extiende la luz de otra manera, delante del objetivo.
 
 ## Lo que cuesta
 

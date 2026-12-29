@@ -1,13 +1,23 @@
-## Qu’est-ce que le bruit numérique ?
+## Que sont le bruit numérique et le grain ?
 
-De petits points qui n’étaient pas dans la scène s’appellent du bruit sur une photo numérique et du grain sur un film. Sur les photos numériques, ils se voient surtout quand il y avait peu de lumière, comme l’explique l’article sur la [sensibilité ISO](handbook:iso).
+De petits points qui n’étaient pas dans la scène s’appellent du bruit sur une photo numérique et du grain sur une pellicule. Sur les photos numériques, ils se voient surtout quand il y avait peu de lumière, comme l’explique l’article sur la [sensibilité ISO](handbook:iso).
 
 Il y en a deux sortes, et les logiciels ont souvent un curseur pour chacune :
 
-- **Le bruit de luminosité** (luminance) : des points plus clairs et plus sombres. Il ressemble un peu au grain d’un film.
+- **Le bruit de luminosité** (luminance) : des points plus clairs et plus sombres. Il ressemble un peu au grain d’une pellicule.
 - **Le bruit de couleur** (chrominance) : des taches vertes, violettes ou rouges, plus faciles à voir dans les parties sombres et lisses.
 
 [[strong]]
+
+## En quoi le grain diffère du bruit
+
+La vue agrandie ci-dessus vient d’une photo prise avec un appareil argentique, l’Olympus OM-1n : ses points étaient donc du grain au départ. À cette taille, on ne distingue pas les amas un par un.
+
+**Le grain** vient de cristaux d’argent de tailles différentes, répartis en amas dans la pellicule. Ce qui se passe en un point est lié aux points voisins. [Comment fonctionne la pellicule](handbook:how-film-works) en dit plus sur ces cristaux.
+
+**Le bruit** naît séparément dans chaque pixel, et un pixel ne dit donc rien du suivant. Le programme qui transforme l’enregistrement en image modifie ce motif, et sur une photo terminée les points ont pu s’étaler eux aussi. [Des ingénieurs de DxO Labs](https://corp.dxomark.com/wp-content/uploads/2017/11/2012-Film_vs_Digital_final_copyright.pdf) écrivent qu’un bruit de pixels adouci peut ressembler au grain.
+
+Dans le même article, de 2012, ils ont mesuré plusieurs pellicules et plusieurs appareils numériques. Les surfaces unies paraissaient beaucoup plus granuleuses sur pellicule que sur un capteur numérique, même sans réduction du bruit. DxO fabrique des logiciels de photo et teste des appareils.
 
 ## Ce qui change quand on les modifie
 

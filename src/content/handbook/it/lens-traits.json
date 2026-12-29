@@ -1,5 +1,5 @@
 {
-	"_source": "673603736214",
+	"_source": "2af5323ebdbe",
 	"title": "Che cosa aggiunge l’obiettivo",
 	"summary": "Un obiettivo può curvare le linee dritte, scurire gli angoli, aggiungere bordi colorati o riflessi. Le correzioni ne tolgono una parte e possono costare dettagli o aggiungere disturbo.",
 	"figures.corners.caption": "Chiarezza del cielo nei tre punti, su una scala fino a 100: 80 a sinistra, 97 al centro, 78 a destra. Un calo simile dai due lati è compatibile con l’effetto di un obiettivo. La sola foto non esclude che dipenda dalla luce del cielo, dalla scansione della pellicola o da interventi successivi.",
@@ -21,5 +21,13 @@
 	"figures.flare.steps.2.label": "Forma con angoli",
 	"figures.flare.steps.2.alt": "La forma al bordo destro, ingrandita e schiarita. Il suo contorno è fatto di lati corti, quasi dritti, che si incontrano in angoli smussati.",
 	"figures.flare.edit": "il secondo e il terzo passaggio sono ritagliati dalla foto, e il terzo è stato anche schiarito.",
-	"figures.flare.caption": "Riflessi (flare) registrati dalla fotocamera, con il sole basso al bordo superiore."
+	"figures.flare.caption": "Riflessi (flare) registrati dalla fotocamera, con il sole basso al bordo superiore.",
+	"figures.halation.steps.0.label": "Foto intera",
+	"figures.halation.steps.0.alt": "Una chiesa illuminata di notte. Tre riquadri segnano delle lampade: una grande davanti alla cupola e due piccole vicino a una colonna illuminata al bordo sinistro.",
+	"figures.halation.steps.0.note": "I riquadri segnano tre lampade con zone scure intorno.",
+	"figures.halation.steps.1.label": "Due lampade piccole",
+	"figures.halation.steps.1.alt": "Le due lampade piccole ingrandite. Ognuna ha il centro bianco e un sottile contorno rossastro che sfuma nel buio, e quella in alto ha deboli raggi alla sua sinistra.",
+	"figures.halation.steps.1.note": "Ogni lampada ha un contorno rossastro.",
+	"figures.halation.edit": "il secondo passaggio è ritagliato dalla foto.",
+	"figures.halation.caption": "Lampade su pellicola a colori. Un contorno rossastro è compatibile con un bagliore della pellicola. La sola foto non permette di distinguerlo dall’effetto dell’obiettivo, dal colore delle lampade o dalla scansione."
 }

@@ -20,6 +20,8 @@ Das hilft, wenn der Kamera die Wahl schwerfällt: im Dunkeln, durch einen Zaun o
 
 **Pfeile und geteilte Bilder.** Manche Kameras zeigen an, in welche Richtung Sie drehen müssen. Andere teilen die Bildmitte in Streifen, die zusammenpassen, wenn der Fokus stimmt.
 
+**Ein doppeltes Bild.** Manche Filmkameras mit eigenem Sucherfenster zeigen in der Mitte ein kleines zweites Bild (Messfleck des Entfernungsmessers). Sie drehen den Ring, bis die beiden Bilder genau übereinanderliegen. Dieses Fenster beschreibt der Artikel über [Sucher](handbook:viewfinders).
+
 [[helpers]]
 
 Manche Kameras können beides auch verbinden. Zuerst fokussiert die Kamera, dann korrigieren Sie mit dem Ring, während der Auslöser halb gedrückt ist (DMF bei Sony, AF+MF bei Fujifilm).

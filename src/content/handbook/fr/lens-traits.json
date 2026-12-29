@@ -1,4 +1,5 @@
 {
+	"_source": "2af5323ebdbe",
 	"title": "Ce que l’objectif ajoute",
 	"summary": "Un objectif peut courber les lignes droites, assombrir les coins, ajouter des contours colorés ou des reflets. Les corrections en suppriment une partie et peuvent coûter des détails ou ajouter du bruit.",
 	"figures.corners.caption": "Luminosité du ciel aux trois points, sur 100 : 80 à gauche, 97 au milieu, 78 à droite. Une baisse semblable des deux côtés correspond à ce que fait un objectif. La photo seule n’exclut pas la lumière du ciel, la numérisation du film ou un travail ultérieur.",
@@ -21,5 +22,12 @@
 	"figures.flare.steps.2.alt": "La forme au bord droit, agrandie et éclaircie. Son contour est fait de côtés courts, presque droits, qui se rejoignent en angles émoussés.",
 	"figures.flare.edit": "les deuxième et troisième étapes sont découpées dans la photo, et la troisième a aussi été éclaircie.",
 	"figures.flare.caption": "Des reflets dans l’objectif (flare) enregistrés par l’appareil, avec le soleil bas au bord supérieur.",
-	"_source": "673603736214"
+	"figures.halation.steps.0.label": "Photo entière",
+	"figures.halation.steps.0.alt": "Une église éclairée par des projecteurs, la nuit. Trois rectangles marquent des lampes : une grande devant la coupole, et deux petites près d’une colonne éclairée au bord gauche.",
+	"figures.halation.steps.0.note": "Les rectangles marquent trois lampes entourées de zones sombres.",
+	"figures.halation.steps.1.label": "Deux petites lampes",
+	"figures.halation.steps.1.alt": "Les deux petites lampes agrandies. Chacune a un centre blanc et un mince bord rougeâtre qui s’efface dans le noir, et celle du haut a de faibles rayons à sa gauche.",
+	"figures.halation.steps.1.note": "Chaque lampe a un bord rougeâtre.",
+	"figures.halation.edit": "la seconde étape est découpée dans la photo.",
+	"figures.halation.caption": "Des lampes sur film couleur. Un bord rougeâtre correspond à une lueur venue du film. La photo seule ne permet pas de la distinguer d’un effet de l’objectif, de la couleur des lampes ou de la numérisation."
 }

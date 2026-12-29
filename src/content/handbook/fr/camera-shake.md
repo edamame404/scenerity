@@ -8,11 +8,11 @@ C’est autre chose qu’un sujet qui bouge : dans ce cas, le sujet s’étale 
 
 ## Ce qui change quand on intervient
 
-**Un temps plus court.** Moins de mouvement entre dans la photo. Une vieille habitude, enseignée dans les notes de cours de Nikon, consiste à prendre un divisé par la focale : environ 1/50 s avec un objectif de 50 mm, 1/300 s avec un objectif de 300 mm. Les longues focales agrandissent la scène, et le bougé avec elle. Sur un appareil à capteur plus petit, on utilise souvent la focale équivalente en plein format.
+**Un temps plus court.** Moins de mouvement entre dans la photo. Une vieille habitude, enseignée dans les notes de cours de Nikon, consiste à diviser 1 par la focale (règle de l’inverse de la focale) : environ 1/50 s avec un objectif de 50 mm, 1/300 s avec un objectif de 300 mm. Les longues focales agrandissent la scène, et le bougé avec elle. Sur un appareil à capteur plus petit, on utilise souvent la focale équivalente en plein format.
 
 **La stabilisation.** Des éléments de l’objectif ou le capteur se déplacent en sens inverse du bougé (IS, VR, SteadyShot). Elle permet un temps plus long à main levée. Une personne qui marche reste aussi floue qu’avant, car seul le mouvement de l’appareil est corrigé.
 
-**Un appui.** Un trépied, un mur, une table ou les coudes contre le corps aident tous. Avec un trépied, un retardateur de deux secondes laisse aux vibrations dues à votre doigt le temps de s’éteindre.
+**Un appui.** Un trépied, un mur, une table ou les coudes contre le corps aident tous. Avec un trépied, un retardateur de deux secondes laisse aux vibrations dues à votre doigt le temps de s’éteindre. Sortir la colonne centrale donne de la hauteur et rend le trépied moins stable. Un magazine de photographie et le fabricant de trépieds Benro conseillent tous deux de déployer d’abord les jambes, les sections les plus épaisses avant les plus fines.
 
 [[burners]]
 
