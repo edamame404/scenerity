@@ -1,0 +1,38 @@
+{
+	"title": "Winter in Odesa",
+	"date": "2026-12-30",
+	"dateLabel": "2026.12",
+	"place": "Odesa",
+	"countries": [
+		"Ukraine"
+	],
+	"summary": "Odesa in December: a flower stall with spruce branches and a coffee sign glowing behind bars.",
+	"camera": "Fujifilm X-T3",
+	"lenses": [
+		"Viltrox AF 28mm f/4.5"
+	],
+	"uk": {
+		"title": "Зима в Одесі",
+		"summary": "Одеса в грудні: квітковий прилавок із ялиновими гілками та вивіска кав’ярні, що світиться за ґратами."
+	},
+	"photos": [
+		{
+			"file": "01-flower-stall",
+			"alt": "Bouquets of roses and chrysanthemums in plastic wrap on a street stall, cut spruce branches in front, a person in a white padded coat turned away on the cobbled street",
+			"caption": "Flowers and spruce",
+			"uk": {
+				"alt": "Букети троянд і хризантем у прозорій плівці на вуличному прилавку, попереду зрізані ялинові гілки, на бруківці спиною до камери людина в білому пуховику",
+				"caption": "Квіти і ялина"
+			}
+		},
+		{
+			"file": "02-coffee-sign",
+			"alt": "A coffee sign made of small lights behind a metal grid, a blue cup on the left and red letters streaked across dusty glass",
+			"caption": "Coffee sign",
+			"uk": {
+				"alt": "Вивіска «кава» з маленьких лампочок за металевою сіткою, ліворуч синя чашка, червоні літери розпливаються на запиленому склі",
+				"caption": "Вивіска «кава»"
+			}
+		}
+	]
+}

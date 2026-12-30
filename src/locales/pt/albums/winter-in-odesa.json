@@ -1,0 +1,14 @@
+{
+  "title": "Inverno em Odesa",
+  "summary": "Odesa em dezembro: uma banca de flores com ramos de abeto e um letreiro de café que brilha atrás de uma grade.",
+  "photos": {
+    "01-flower-stall": {
+      "alt": "Buquês de rosas e crisântemos embrulhados em plástico numa banca de rua, ramos de abeto cortados na frente, uma pessoa de costas com casaco acolchoado branco sobre os paralelepípedos",
+      "caption": "Flores e abeto"
+    },
+    "02-coffee-sign": {
+      "alt": "Um letreiro de café feito de luzes pequenas atrás de uma grade de metal, uma xícara azul à esquerda e letras vermelhas borradas no vidro empoeirado",
+      "caption": "Letreiro de café"
+    }
+  }
+}

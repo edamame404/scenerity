@@ -1,0 +1,14 @@
+{
+  "title": "Invierno en Odesa",
+  "summary": "Odesa en diciembre: un puesto de flores con ramas de abeto y un letrero de café que brilla tras una reja.",
+  "photos": {
+    "01-flower-stall": {
+      "alt": "Ramos de rosas y crisantemos envueltos en plástico en un puesto callejero, ramas de abeto cortadas delante, una persona de espaldas con abrigo acolchado blanco sobre los adoquines",
+      "caption": "Flores y abeto"
+    },
+    "02-coffee-sign": {
+      "alt": "Un letrero de café hecho de luces pequeñas tras una reja metálica, una taza azul a la izquierda y letras rojas corridas sobre el cristal polvoriento",
+      "caption": "Letrero de café"
+    }
+  }
+}

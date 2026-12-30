@@ -1,0 +1,14 @@
+{
+  "title": "Hiver à Odesa",
+  "summary": "Odesa en décembre : un étal de fleurs avec des branches de sapin et une enseigne de café qui brille derrière une grille.",
+  "photos": {
+    "01-flower-stall": {
+      "alt": "Des bouquets de roses et de chrysanthèmes sous plastique sur un étal de rue, des branches de sapin coupées devant, une personne en doudoune blanche de dos sur les pavés",
+      "caption": "Fleurs et sapin"
+    },
+    "02-coffee-sign": {
+      "alt": "Une enseigne de café en petites lumières derrière une grille métallique, une tasse bleue à gauche et des lettres rouges étirées sur le verre poussiéreux",
+      "caption": "Enseigne de café"
+    }
+  }
+}

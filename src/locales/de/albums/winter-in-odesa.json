@@ -1,0 +1,14 @@
+{
+  "title": "Winter in Odesa",
+  "summary": "Odesa im Dezember: ein Blumenstand mit Fichtenzweigen und ein Kaffeeschild, das hinter Gittern leuchtet.",
+  "photos": {
+    "01-flower-stall": {
+      "alt": "Rosen und Chrysanthemen in Folie an einem Straßenstand, davor geschnittene Fichtenzweige, auf dem Pflaster eine abgewandte Person in weißer Steppjacke",
+      "caption": "Blumen und Fichtenzweige"
+    },
+    "02-coffee-sign": {
+      "alt": "Ein Kaffeeschild aus kleinen Lichtern hinter einem Metallgitter, links eine blaue Tasse, rote Buchstaben verlaufen auf staubigem Glas",
+      "caption": "Kaffeeschild"
+    }
+  }
+}
